@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/505_505_505"
 title: "Convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF 1980) (avec prot. et appendices)"
 short: "COTIF"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20010701-fr-pdf-a.pdf"
+version: "2004-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20040706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20040706-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,18 +18,23 @@ Approuvée par l’Assemblée fédérale le 24 juin 19831
 Instrument de ratification déposé par la Suisse le 8 novembre 1983
 Entrée en vigueur pour la Suisse le 1er mai 1985
 
-(Etat le 3 juillet 2001)
+(Etat le 8 mars 2005)
 
 Les parties contractantes,
-réunies en application de l’article 69, § 1 de la Convention internationale concernant
-le transport des marchandises par chemins de fer (CIM)2 et de l’article 64, § 1 de la
+réunies en application de l’art. 69, § 1 de la Convention internationale concernant le
+transport des marchandises par chemins de fer (CIM)2 et de l’art. 64, § 1 de la
 Convention internationale concernant le transport des voyageurs et des bagages par
-chemins de fer (CIV) du 7 février 19703 ainsi qu’en application de l’article 27 de la
+chemins de fer (CIV) du 7 février 19703 ainsi qu’en application de l’art. 27 de la
 Convention additionnelle à la CIV relative à la responsabilité du chemin de fer pour
 la mort et les blessures de voyageurs du 26 février 19664,
-– convaincues de l’utilité d’une organisation internationale,
-– reconnaissant la nécessité d’adapter les dispositions du droit des transports aux
-besoins économiques et techniques,
+–
+
+convaincues de l’utilité d’une organisation internationale,
+
+–
+
+reconnaissant la nécessité d’adapter les dispositions du droit des transports
+aux besoins économiques et techniques,
 sont convenues de ce qui suit:
 
 Titre premier
@@ -72,8 +77,10 @@ Art. 2
 
 But de l’Organisation
 
-§ 1. L’Organisation a essentiellement pour but d’établir un régime de droit uniforme applicable aux transports des voyageurs, des bagages et des marchandises en
-trafic international direct entre les Etats membres, empruntant des lignes ferroviaires, ainsi que de faciliter l’exécution et le développement de ce régime.
+§ 1. L’Organisation a essentiellement pour but d’établir un régime de droit uniforme
+applicable aux transports des voyageurs, des bagages et des marchandises en trafic
+international direct entre les Etats membres, empruntant des lignes ferroviaires, ainsi
+que de faciliter l’exécution et le développement de ce régime.
 § 2. Le régime de droit prévu au § 1 peut également être appliqué aux transports
 internationaux directs empruntant, en sus des lignes ferroviaires, des lignes sur les
 voies terrestres et maritimes et les voies d’eau intérieures.5
@@ -91,9 +98,8 @@ Convention;
 
 aux «Règles uniformes concernant le contrat de transport international ferroviaire des marchandises (CIM)», formant l’Appendice B à la Convention.
 
-§ 2. Les lignes visées à l’article 2, sur lesquelles s’effectuent ces transports, sont
-inscrites sur deux listes: liste des lignes CIV et liste des lignes CIM.6
-§ 3. Les entreprises dont relèvent les lignes visées à l’article 2, § 2, inscrites sur ces
+§ 2. Les lignes visées à l’art. 2, sur lesquelles s’effectuent ces transports, sont inscrites sur deux listes: liste des lignes CIV et liste des lignes CIM.6
+§ 3. Les entreprises dont relèvent les lignes visées à l’art. 2, § 2, inscrites sur ces
 listes, ont les mêmes droits et obligations que ceux qui découlent pour les chemins
 de fer des Règles uniformes CIV et CIM, sous réserve des dérogations résultant des
 conditions d’exploitation propres à chaque mode de transport et publiées dans les
@@ -104,8 +110,8 @@ Art. 48
 
 Définition de la notion «Convention»
 
-Dans les textes ci-après, l’expression «Convention» couvre la Convention proprement dite, le Protocole visé à l’article premier, § 2, alinéa 2 et les Appendices A et
-B, y compris leurs Annexes, visés à l’article 3, §§ 1 et 4.
+Dans les textes ci-après, l’expression «Convention» couvre la Convention proprement dite, le Protocole visé à l’art. 1, § 2, al. 2 et les Appendices A et B, y compris
+leurs Annexes, visés à l’art. 3, §§ 1 et 4.
 
 5
 6
@@ -162,8 +168,8 @@ a)
 
 b)
 
-détermine la composition du Comité administratif conformément à l’article
-7, § 1;
+détermine la composition du Comité administratif conformément à l’art. 7,
+§ 1;
 
 c)
 
@@ -178,7 +184,8 @@ limitation de ces dépenses;
 
 e)
 
-décide, conformément à l’article 19, § 2, sur les propositions tendant à modifier la Convention;
+décide, conformément à l’art. 19, § 2, sur les propositions tendant à modifier
+la Convention;
 
 f)
 
@@ -187,13 +194,13 @@ l’article 23, § 2;
 
 g)
 
-décide sur les autres questions inscrites à l’ordre du jour conformément au §
-3.
+décide sur les autres questions inscrites à l’ordre du jour conformément au
+§ 3.
 
 § 3. L’Office central convoque l’Assemblée générale une fois tous les cinq ans ou à
-la demande d’un tiers des Etats membres, ainsi que dans les cas prévus aux articles
-19, § 2 et 23, § 2 et adresse aux Etats membres le projet de l’ordre du jour, au plus
-tard trois mois avant l’ouverture de la session.
+la demande d’un tiers des Etats membres, ainsi que dans les cas prévus aux art. 19,
+§ 2 et 23, § 2 et adresse aux Etats membres le projet de l’ordre du jour, au plus tard
+trois mois avant l’ouverture de la session.
 § 4. A l’Assemblée générale, le quorum est atteint lorsque la majorité des Etats
 membres y sont représentés.
 Un Etat membre peut se faire représenter par un autre Etat membre; toutefois, un
@@ -207,16 +214,17 @@ Etat ne peut représenter plus de deux autres Etats.
 Chemin de fer
 
 Toutefois, pour l’application du § 2 d) et du § 2 e), dans ce dernier cas lorsqu’il
-s’agit des propositions de modification de la Convention proprement dite et du Protocole, la majorité requise est celle des deux tiers.
+s’agit des propositions de modification de la Convention proprement dite et du
+Protocole, la majorité requise est celle des deux tiers.
 § 6. En accord avec la majorité des Etats membres, l’Office central invite aussi des
 Etats non membres à participer, avec voix consultative, aux sessions de l’Assemblée
 générale.
 En accord avec la majorité des Etats membres, l’Office central invite à participer,
-avec voix consultative, aux sessions de l’Assemblée générale, des organisations internationales ayant compétence en matière de transport ou s’occupant de problèmes
-inscrits à l’ordre du jour.
+avec voix consultative, aux sessions de l’Assemblée générale, des organisations
+internationales ayant compétence en matière de transport ou s’occupant de problèmes inscrits à l’ordre du jour.
 § 7 Avant les sessions de l’Assemblée générale et suivant les directives du Comité
 administratif, la Commission de révision est convoquée pour procéder à l’examen
-préliminaire des propositions visées à l’article l9, § 2.
+préliminaire des propositions visées à l’art. l9, § 2.
 Art. 7
 
 Comité administratif
@@ -225,7 +233,8 @@ Comité administratif
 La Confédération suisse dispose d’un siège permanent et assume la présidence du
 Comité. Les autres Etats sont nommés pour cinq ans. La composition du Comité est
 déterminée pour chaque période quinquennale, en tenant compte notamment d’une
-équitable répartition géographique. Aucun Etat membre ne peut faire partie du Comité pendant plus de deux périodes consécutives.
+équitable répartition géographique. Aucun Etat membre ne peut faire partie du
+Comité pendant plus de deux périodes consécutives.
 Si une vacance se produit, le Comité désigne un autre Etat membre pour le reste de
 la période.9
 Chaque Etat membre faisant partie du Comité désigne un délégué; il peut également
@@ -244,8 +253,8 @@ du personnel de l’Office central;
 d)12 nomme, en tenant compte de la compétence des candidats et d’une équitable
 répartition géographique, le directeur général, le vice-directeur général, les
 conseillers et les conseillers-adjoints de l’Office central; celui-ci informe en
-temps utile les Etats membres de toute vacance relative à ces postes; le Gouvernement suisse présente des candidatures pour les postes de directeur général et de vice-directeur général;
-e)
+temps utile les Etats membres de toute vacance relative à ces postes; le Gouvernement suisse présente des candidatures pour les postes de directeur
+général et de vice-directeur général;
 
 9
 10
@@ -253,9 +262,6 @@ e)
 12
 
 4
-
-contrôle l’activité de l’Office central tant sur le plan administratif que sur le
-plan financier;
 
 Voir aussi la modification de cette disposition au RS 0.742.403.11 art. I.
 Voir aussi la modification de cette disposition au RS 0.742.403.11 art. I.
@@ -266,10 +272,16 @@ Transports internationaux – Conv.
 
 0.742.403.1
 
+e)
+
+contrôle l’activité de l’Office central tant sur le plan administratif que sur le
+plan financier;
+
 f)
 
 veille à la bonne application, par l’Office central, de la Convention ainsi que
-des décisions prises par les autres organes; il préconise, s’il y a lieu, les mesures propres à faciliter l’application de la Convention et de ces décisions;
+des décisions prises par les autres organes; il préconise, s’il y a lieu, les
+mesures propres à faciliter l’application de la Convention et de ces décisions;
 
 g)
 
@@ -311,28 +323,29 @@ avec voix consultative.
 § 2. La Commission de révision
 a)
 
-décide, conformément à l’article 19, § 3, sur les propositions tendant à modifier la Convention;
+décide, conformément à l’art. 19, § 3, sur les propositions tendant à modifier
+la Convention;
 
 b)
 
-examine, conformément à l’article 6, § 7, les propositions soumises à
-l’Assemblée générale.
+examine, conformément à l’art. 6, § 7, les propositions soumises à l’Assemblée générale.
 
 La Commission d’experts
-décide, conformément à l’article 19, § 4, sur les propositions tendant à modifier la
+décide, conformément à l’art. 19, § 4, sur les propositions tendant à modifier la
 Convention.
-§ 3. L’Office central convoque les Commissions soit de sa propre initiative, soit à la
-demande de cinq Etats membres ainsi que dans le cas prévu à l’article 6, § 7 et
-adresse le projet d’ordre du jour aux Etats membres au plus tard deux mois avant
-l’ouverture de la session.
-§ 4. A la Commission de révision, le quorum est atteint lorsque la majorité des Etats
-membres y sont représentés; à la Commission d’experts, le quorum est atteint lorsqu’un tiers des Etats membres y sont représentés.
+
 5
 
 0.742.403.1
 
 Chemin de fer
 
+§ 3. L’Office central convoque les Commissions soit de sa propre initiative, soit à la
+demande de cinq Etats membres ainsi que dans le cas prévu à l’art. 6, § 7 et adresse
+le projet d’ordre du jour aux Etats membres au plus tard deux mois avant l’ouverture
+de la session.
+§ 4. A la Commission de révision, le quorum est atteint lorsque la majorité des Etats
+membres y sont représentés; à la Commission d’experts, le quorum est atteint lorsqu’un tiers des Etats membres y sont représentés.
 Un Etat membre peut se faire représenter par un autre Etat membre; toutefois, un
 Etat ne peut représenter plus de deux autres Etats.
 § 5. Chaque Etat membre représenté a droit à une voix; le vote a lieu à main levée
@@ -355,7 +368,9 @@ experts indépendants peuvent être invités aux sessions de la Commission d’e
 § 8. Les délibérations ont lieu dans les langues de travail. Les exposés faits en
 séance dans l’une des langues de travail sont traduits en substance dans l’autre; les
 propositions et les décisions sont traduites intégralement.
-§ 9. Les procès-verbaux résument les délibérations. Les propositions et les décisions sont reproduites intégralement. En ce qui concerne les décisions, le texte français fait foi.
+§ 9. Les procès-verbaux résument les délibérations. Les propositions et les décisions
+sont reproduites intégralement. En ce qui concerne les décisions, le texte français fait
+foi.
 Les procès-verbaux sont distribués aux Etats membres.
 § 10. Les Commissions peuvent désigner des groupes de travail chargés de traiter
 des questions déterminées.
@@ -367,15 +382,18 @@ Office central
 § 1. L’Office central des transports internationaux ferroviaires assume le secrétariat
 de l’Organisation.
 § 2. L’Office central notamment:
+a)
 
 6
-
-a)
 
 exécute les tâches qui lui sont confiées par les autres organes de
 l’Organisation;
 
+Transports internationaux – Conv.
+
 b)
+
+0.742.403.1
 
 instruit les propositions de modification de la Convention en ayant recours,
 le cas échéant, à l’assistance d’experts;
@@ -391,11 +409,7 @@ aux sessions des divers organes;
 
 e)
 
-tient à jour et publie les listes des lignes prévues à l’article 3, § 2;
-
-Transports internationaux – Conv.
-
-0.742.403.1
+tient à jour et publie les listes des lignes prévues à l’art. 3, § 2;
 
 f)
 
@@ -416,7 +430,8 @@ représente l’Organisation auprès d’autres organisations internationales co
 
 j)
 
-élabore le projet de budget annuel de l’Organisation et le soumet pour approbation au Comité administratif;
+élabore le projet de budget annuel de l’Organisation et le soumet pour
+approbation au Comité administratif;
 
 k)
 
@@ -432,7 +447,8 @@ transport ou usagers – un avis sur les différends nés de l’interprétation
 l’application de la Convention;
 n)
 
-collabore au règlement de litiges par voie d’arbitrage, conformément au titre III;
+collabore au règlement de litiges par voie d’arbitrage, conformément au
+titre III;
 
 o)
 
@@ -446,35 +462,38 @@ Art. 10
 
 Listes des lignes
 
-§ 1. Les Etats membres adressent à l’Office central leurs communications concernant l’inscription ou la radiation de lignes sur les listes prévues à l’article 3, § 2.
-Les lignes visées à l’article 2, § 2, dans la mesure où elles relient des Etats membres,
-ne sont inscrites qu’après accord de ces Etats; pour la radiation d’une telle ligne, la
+§ 1. Les Etats membres adressent à l’Office central leurs communications concernant l’inscription ou la radiation de lignes sur les listes prévues à l’art. 3, § 2.
+Les lignes visées à l’art. 2, § 2, dans la mesure où elles relient des Etats membres, ne
+sont inscrites qu’après accord de ces Etats; pour la radiation d’une telle ligne, la
 communication d’un seul de ces Etats suffit.
 L’Office central notifie l’inscription ou la radiation d’une ligne à tous les Etats
 membres.
-§ 2. Une ligne est soumise à la Convention à l’expiration d’un mois à compter de la
-date de la notification de son inscription.
-§ 3. Une ligne cesse d’être soumise à la Convention à l’expiration d’un mois à
-compter de la date de la notification de sa radiation, sauf en ce qui concerne les
-transports en cours, qui doivent être achevés.
 
 7
 
 0.742.403.1
 
-Art. 11
-
 Chemin de fer
+
+§ 2. Une ligne est soumise à la Convention à l’expiration d’un mois à compter de la
+date de la notification de son inscription.
+§ 3. Une ligne cesse d’être soumise à la Convention à l’expiration d’un mois à
+compter de la date de la notification de sa radiation, sauf en ce qui concerne les
+transports en cours, qui doivent être achevés.
+Art. 11
 
 Finances
 
 § 1. Le montant des dépenses de l’Organisation est arrêté, pour chaque exercice, par
 le Comité administratif, sur proposition de l’Office central.
-Les dépenses de l’Organisation sont supportées par les Etats membres proportionnellement à la longueur des lignes inscrites. Toutefois, les lignes sur les voies maritimes et voies d’eau intérieures ne sont comptées que pour la moitié de leurs longueurs; pour les autres lignes exploitées dans des conditions particulières, la contribution peut être réduite de moitié au maximum par accord entre le Gouvernement
-intéressé et l’Office central, sous réserve de l’approbation du Comité administratif.
-§ 2. Lors de l’envoi aux Etats membres du rapport de gestion et du relevé des
-comptes annuels, l’Office central les invite à verser leur part contributive aux dépenses de l’exercice écoulé, dans le plus bref délai possible et au plus tard le
-31 décembre de l’année de l’envoi.
+Les dépenses de l’Organisation sont supportées par les Etats membres proportionnellement à la longueur des lignes inscrites. Toutefois, les lignes sur les voies maritimes
+et voies d’eau intérieures ne sont comptées que pour la moitié de leurs longueurs;
+pour les autres lignes exploitées dans des conditions particulières, la contribution
+peut être réduite de moitié au maximum par accord entre le Gouvernement intéressé
+et l’Office central, sous réserve de l’approbation du Comité administratif.
+§ 2. Lors de l’envoi aux Etats membres du rapport de gestion et du relevé des comptes annuels, l’Office central les invite à verser leur part contributive aux dépenses de
+l’exercice écoulé, dans le plus bref délai possible et au plus tard le 31 décembre de
+l’année de l’envoi.
 Après cette date, les sommes dues portent intérêt à raison de cinq pour cent l’an.
 Si, deux ans après cette date, un Etat membre n’a pas payé sa part contributive, son
 droit de vote est suspendu jusqu’à ce qu’il ait satisfait à l’obligation de paiement.
@@ -482,7 +501,7 @@ A l’expiration d’un délai supplémentaire de deux ans, l’Assemblée gén�
 si l’attitude de cet Etat doit être considérée comme une dénonciation tacite de la
 Convention, en en fixant, le cas échéant, la date d’effet.
 § 3. Les contributions échues restent dues dans les cas de dénonciation visés au § 2
-et à l’article 25 ainsi que dans les cas de suspension du droit de vote.
+et à l’art. 25 ainsi que dans les cas de suspension du droit de vote.
 § 4. Les montants non recouvrés doivent, autant que possible, être couverts par des
 crédits de l’Organisation; ils peuvent être répartis sur quatre exercices. Tout reliquat
 du déficit est porté sur un compte spécial au débit des autres Etats membres, dans la
@@ -491,20 +510,18 @@ report est effectué proportionnellement à la longueur de leurs lignes inscrite
 de l’ouverture du compte spécial.
 § 5. L’Etat qui a dénoncé la Convention peut devenir à nouveau Etat membre par
 adhésion, sous réserve qu’il ait payé les sommes dont il est débiteur.
-§ 6. L’Organisation perçoit une rémunération pour couvrir les frais particuliers résultant des activités prévues à l’article 9, § 2, l) à n); dans les cas prévus à l’article 9,
-§ 2, l) et m), cette rémunération est fixée par le Comité administratif, sur proposition
-de l’Office central; dans le cas prévu à l’article 9, § 2, n), l’article 15, § 2 est applicable.
-§ 7. La concordance des écritures et pièces comptables est vérifiée par le Gouvernement suisse qui présente un rapport au Comité administratif.13
-
-13
+§ 6. L’Organisation perçoit une rémunération pour couvrir les frais particuliers
+résultant des activités prévues à l’art. 9, § 2, l) à n); dans les cas prévus à l’art. 9, § 2,
+l) et m), cette rémunération est fixée par le Comité administratif, sur proposition de
+l’Office central; dans le cas prévu à l’art. 9, § 2, n), l’art. 15, § 2 est applicable.
 
 8
-
-Voir aussi la modification de cette disposition au RS 0.742.403.11 art. I.
 
 Transports internationaux – Conv.
 
 0.742.403.1
+
+§ 7. La concordance des écritures et pièces comptables est vérifiée par le Gouvernement suisse qui présente un rapport au Comité administratif.13
 
 Titre III
 Arbitrage
@@ -513,9 +530,8 @@ Art. 12
 Compétence
 
 § 1. Les litiges entre Etats membres, nés de l’interprétation ou de l’application de la
-Convention ainsi que les litiges entre Etats membres et l’Organisation, nés de
-l’interprétation ou de l’application du Protocole sur les privilèges et immunités peuvent, à la demande d’une des parties, être soumis à un tribunal arbitral. Les parties
-déterminent librement la composition du tribunal arbitral et la procédure arbitrale.
+Convention ainsi que les litiges entre Etats membres et l’Organisation, nés de l’interprétation ou de l’application du Protocole sur les privilèges et immunités peuvent, à
+la demande d’une des parties, être soumis à un tribunal arbitral. Les parties déterminent librement la composition du tribunal arbitral et la procédure arbitrale.
 § 2. Les litiges
 a)
 
@@ -532,7 +548,8 @@ entre usagers,
 nés de l’application des Règles uniformes CIV et des Règles uniformes CIM, s’ils
 n’ont pas été réglés à l’amiable ou soumis à la décision des tribunaux ordinaires,
 peuvent, par accord entre les parties intéressées, être soumis à un tribunal arbitral.
-Les articles 13 à 16 s’appliquent pour la composition du tribunal arbitral et la procédure arbitrale.
+Les art. 13 à 16 s’appliquent pour la composition du tribunal arbitral et la procédure
+arbitrale.
 § 3. Chaque Etat peut, au moment où il signe la Convention ou dépose son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, se réserver le droit
 de ne pas appliquer tout ou partie des dispositions du § 1 et du § 2.
 § 4. Chaque Etat ayant fait une réserve en application du § 3 peut y renoncer, à tout
@@ -559,25 +576,30 @@ le lieu convenu comme siège du tribunal.
 
 Le compromis doit être communiqué à l’Office central qui assume les fonctions de
 greffe.
+
+13
+
+Voir aussi la modification de cette disposition au RS 0.742.403.11 art. I.
+
+9
+
+0.742.403.1
 Art. 14
+
+Chemin de fer
 
 Arbitres
 
 § 1. Une liste d’arbitres est établie et tenue à jour par l’Office central. Chaque Etat
 membre peut faire inscrire sur la liste d’arbitres deux de ses ressortissants spécialistes du droit international des transports.
-
-9
-
-0.742.403.1
-
-Chemin de fer
-
-§ 2. Le tribunal arbitral se compose d’un, de trois ou de cinq arbitres, conformément au compromis.
-Les arbitres sont choisis parmi les personnes figurant sur la liste visée au § 1. Toutefois, si le compromis prévoit cinq arbitres, chacune des parties peut choisir un arbitre en dehors de la liste.
+§ 2. Le tribunal arbitral se compose d’un, de trois ou de cinq arbitres, conformément
+au compromis.
+Les arbitres sont choisis parmi les personnes figurant sur la liste visée au § 1. Toutefois, si le compromis prévoit cinq arbitres, chacune des parties peut choisir un arbitre
+en dehors de la liste.
 Si le compromis prévoit un arbitre unique, celui-ci est choisi d’un commun accord
 par les parties.
-Si le compromis prévoit trois ou cinq arbitres, chacune des parties choisit un ou
-deux arbitres, selon le cas; ceux-ci désignent d’un commun accord le troisième ou le
+Si le compromis prévoit trois ou cinq arbitres, chacune des parties choisit un ou deux
+arbitres, selon le cas; ceux-ci désignent d’un commun accord le troisième ou le
 cinquième arbitre, qui préside le tribunal arbitral.
 En cas de désaccord entre les parties sur la désignation de l’arbitre unique ou entre
 les arbitres choisis sur celle du troisième ou du cinquième arbitre, cette désignation
@@ -590,7 +612,8 @@ Art. 15
 
 Procédure. Frais
 
-§ 1. Le tribunal arbitral décide de la procédure à suivre en tenant compte notamment des dispositions ci-après:
+§ 1. Le tribunal arbitral décide de la procédure à suivre en tenant compte notamment
+des dispositions ci-après:
 a)
 
 il instruit et juge les causes d’après les éléments fournis par les parties, sans
@@ -614,19 +637,20 @@ définitive.
 § 2. Les honoraires des arbitres sont fixés par le directeur général de l’Office central.
 La sentence arbitrale fixe les frais et dépens et décide de leur répartition entre les
 parties, ainsi que de celle des honoraires des arbitres.
-Art. 16
-
-Prescription. Force exécutoire
-
-§ 1. La mise en œuvre de la procédure arbitrale a, quant à l’interruption de la prescription, le même effet que celui prévu par le droit matériel applicable pour l’introduction de l’action devant le juge ordinaire.
 
 10
 
 Transports internationaux – Conv.
 
+Art. 16
+
 0.742.403.1
 
-§ 2. La sentence du tribunal arbitral envers des entreprises de transport ou des usagers acquiert force exécutoire dans chacun des Etats membres après l’accomplissement des formalités prescrites dans l’Etat où l’exécution doit avoir lieu. La révision du fond de l’affaire n’est pas admise.
+Prescription. Force exécutoire
+
+§ 1. La mise en œuvre de la procédure arbitrale a, quant à l’interruption de la prescription, le même effet que celui prévu par le droit matériel applicable pour l’introduction de l’action devant le juge ordinaire.
+§ 2. La sentence du tribunal arbitral envers des entreprises de transport ou des
+usagers acquiert force exécutoire dans chacun des Etats membres après l’accomplissement des formalités prescrites dans l’Etat où l’exécution doit avoir lieu. La révision du fond de l’affaire n’est pas admise.
 
 Titre IV
 Dispositions diverses
@@ -641,11 +665,13 @@ l’Office central pour en faciliter le recouvrement; à cet effet, il met l’e
 transport débitrice en demeure de régler la somme due ou de fournir les motifs de
 son refus de payer.
 § 2. Si l’Office central estime que les motifs du refus sont suffisamment fondés, il
-propose aux parties de se pourvoir soit devant le juge compétent, soit devant le tribunal arbitral conformément à l’article 12, § 2.
+propose aux parties de se pourvoir soit devant le juge compétent, soit devant le
+tribunal arbitral conformément à l’art. 12, § 2.
 § 3. Si l’Office central estime que la totalité ou une partie de la somme est réellement due, il peut, après avoir éventuellement consulté un expert, déclarer que l’entreprise de transport débitrice est tenue de verser à l’Office central tout ou partie de
 la créance; la somme ainsi versée doit rester consignée jusqu’à la décision définitive
 sur le fond par le juge compétent ou par le tribunal arbitral.
-§ 4. Si l’entreprise ne verse pas, dans la quinzaine, la somme déterminée par l’Office central, celui-ci adresse une nouvelle mise en demeure, avec indication des conséquences du refus.
+§ 4. Si l’entreprise ne verse pas, dans la quinzaine, la somme déterminée par l’Office central, celui-ci adresse une nouvelle mise en demeure, avec indication des
+conséquences du refus.
 § 5. Si cette nouvelle mise en demeure reste infructueuse pendant deux mois,
 l’Office central adresse à l’Etat membre dont relève l’entreprise un avis motivé
 l’invitant à prendre des mesures et notamment à examiner s’il doit maintenir sur la
@@ -660,16 +686,16 @@ Jugements. Saisies. Cautions
 
 § 1. Lorsque les jugements prononcés en vertu des dispositions de la Convention,
 contradictoirement ou par défaut, par le juge compétent, sont devenus exécutoires
-d’après les lois appliquées par ce juge, ils acquièrent force exécutoire dans chacun
-des autres Etats membres après l’accomplissement des formalités prescrites dans
-l’Etat où l’exécution doit avoir lieu. La révision du fond de l’affaire n’est pas admise.
-
 11
 
 0.742.403.1
 
 Chemin de fer
 
+d’après les lois appliquées par ce juge, ils acquièrent force exécutoire dans chacun
+des autres Etats membres après l’accomplissement des formalités prescrites dans
+l’Etat où l’exécution doit avoir lieu. La révision du fond de l’affaire n’est pas
+admise.
 Cette disposition ne s’applique ni aux jugements qui ne sont exécutoires que provisoirement, ni aux condamnations à des dommages-intérêts qui seraient prononcées,
 en sus des dépens, contre un demandeur en raison du rejet de sa demande.
 L’alinéa premier s’applique également aux transactions judiciaires.
@@ -678,7 +704,8 @@ entreprise de transport sur une autre entreprise de transport qui ne relève pas
 même Etat membre, ne peuvent être saisies qu’en vertu d’un jugement rendu par
 l’autorité judiciaire de l’Etat membre dont relève l’entreprise titulaire des créances à
 saisir.
-§ 3. Le matériel roulant du chemin de fer, ainsi que les objets de toute nature servant au transport et lui appartenant, tels que conteneurs, agrès de chargement et bâches, ne peuvent être saisis, sur un territoire autre que celui de l’Etat membre dont
+§ 3. Le matériel roulant du chemin de fer, ainsi que les objets de toute nature servant au transport et lui appartenant, tels que conteneurs, agrès de chargement et
+bâches, ne peuvent être saisis, sur un territoire autre que celui de l’Etat membre dont
 relève le chemin de fer propriétaire, qu’en vertu d’un jugement rendu par l’autorité
 judiciaire de cet Etat.
 Les wagons de particuliers ainsi que les objets de toute nature servant au transport
@@ -694,44 +721,45 @@ Art. 19
 
 Compétence
 
-§ 1. Les Etats membres adressent leurs propositions de modification de la Convention à l’Office central qui les porte immédiatement à la connaissance des Etats membres.
+§ 1. Les Etats membres adressent leurs propositions de modification de la Convention à l’Office central qui les porte immédiatement à la connaissance des Etats
+membres.
 § 2. L’Assemblée générale décide sur les propositions de modification relatives aux
 dispositions de la Convention non prévues aux §§ 3 et 4.
 L’inscription d’une proposition de modification à l’ordre du jour d’une session de
 l’Assemblée générale doit recueillir l’accord d’un tiers des Etats membres.
 Saisie d’une proposition de modification, l’Assemblée générale peut décider, à la
-majorité prévue à l’article 6, § 5, qu’une telle proposition présente un caractère
-d’étroite connexité avec une ou plusieurs dispositions dont la modification entre
-dans la compétence de la Commission de révision conformément au § 3. Dans ce
-cas, l’Assemblée générale est habilitée à décider également sur la modification de
-cette ou de ces dispositions.
-
+majorité prévue à l’art. 6, § 5, qu’une telle proposition présente un caractère d’étroite
+connexité avec une ou plusieurs dispositions dont la modification entre dans la
+compétence de la Commission de révision conformément au § 3. Dans ce cas,
+l’Assemblée générale est habilitée à décider également sur la modification de cette
+ou de ces dispositions.
 12
 
 Transports internationaux – Conv.
 
 0.742.403.1
 
-§ 3. Sous réserve des décisions de l’Assemblée générale prises selon le § 2, alinéa 3, la Commission de révision décide sur les propositions de modification relatives aux dispositions énumérées ci-après:
+§ 3. Sous réserve des décisions de l’Assemblée générale prises selon le § 2, al. 3, la
+Commission de révision décide sur les propositions de modification relatives aux
+dispositions énumérées ci-après:
 a)
 
 Règles uniformes CIV:
-– Article premier, § 3; article 4, § 2; articles 5 (sauf § 2), 6, 9 à 14, 15
-(sauf § 6), 16 à 21, 22, § 3; articles 23 à 25, 37, 43 (sauf §§ 2 et 4), 48,
-49, 56 à 58, 61;
-– les montants exprimés en unités de compte aux articles 30, 31, 38, 40 et
-41, lorsque la modification vise à une majoration de ces montants;
+– Article premier, § 3; art. 4, § 2; art. 5 (sauf § 2), 6, 9 à 14, 15 (sauf § 6),
+16 à 21, 22, § 3; articles 23 à 25, 37, 43 (sauf §§ 2 et 4), 48, 49, 56 à 58,
+61;
+– les montants exprimés en unités de compte aux art. 30, 31, 38, 40 et 41,
+lorsque la modification vise à une majoration de ces montants;
 
 b)
 
 Règles uniformes CIM:
-– Article premier, § 2; article 3, §§ 2 à 5; articles 4, 5, 6 (sauf § 3), 7, 8,
-11 à 13, 14 (sauf § 7), 15 à 17, 19 (sauf § 4), 20 (sauf § 3), 21 à 24, 25
-(sauf § 3), 26 (sauf § 2), 27, 28, §§ 3 et 6; articles 29, 30 (sauf § 3), 31,
-32 (sauf § 3), 33 (sauf § 5), 34, 38, 39, 41, 45, 46, 47 (sauf § 3), 48
-(dans la mesure où il ne s’agit que de procéder à une adaptation au droit
-de transport international maritime), 52, 53, 59 à 61, 64, 65;
-– le montant exprimé en unités de compte à l’article 40, lorsque la modification vise à une majoration de ce montant;
+– Art. 1, § 2; art. 3, §§ 2 à 5; art. 4, 5, 6 (sauf § 3), 7, 8, 11 à 13, 14 (sauf
+§ 7), 15 à 17, 19 (sauf § 4), 20 (sauf § 3), 21 à 24, 25 (sauf § 3), 26
+(sauf § 2), 27, 28, §§ 3 et 6; art. 29, 30 (sauf § 3), 31, 32 (sauf § 3), 33
+(sauf § 5), 34, 38, 39, 41, 45, 46, 47 (sauf § 3), 48 (dans la mesure où il
+ne s’agit que de procéder à une adaptation au droit de transport international maritime), 52, 53, 59 à 61, 64, 65;
+– le montant exprimé en unités de compte à l’art. 40, lorsque la modification vise à une majoration de ce montant;
 – Règlement concernant le transport international ferroviaire des wagons
 de particuliers (RIP), Annexe II;
 – Règlement concernant le transport international ferroviaire des conteneurs (RICo), Annexe III;
@@ -747,7 +775,8 @@ Décisions de l’Assemblée générale
 
 § 1. Les modifications décidées par l’Assemblée générale sont consignées dans un
 protocole signé par les représentants des Etats membres. Ce protocole est soumis à
-ratification, acceptation ou approbation; les instruments de ratification, d’acceptation ou d’approbation sont déposés le plus tôt possible auprès du Gouvernement dépositaire.
+ratification, acceptation ou approbation; les instruments de ratification, d’acceptation
+ou d’approbation sont déposés le plus tôt possible auprès du Gouvernement dépositaire.
 § 2. Lorsque le protocole aura été ratifié, accepté ou approuvé par plus des deux
 tiers des Etats membres, l’entrée en vigueur des décisions a lieu à l’expiration du
 délai fixé par l’Assemblée générale.
@@ -755,7 +784,7 @@ délai fixé par l’Assemblée générale.
 vigueur des décisions, pour le trafic avec et entre les Etats membres qui n’auront pas
 encore déposé leur instrument de ratification, d’acceptation ou d’approbation un
 mois avant la date prévue pour cette entrée en vigueur. L’Office central notifie aux
-14
+Etats membres cette suspension; celle-ci prend fin à l’expiration d’un mois à comp14
 
 Voir aussi la modification de cette disposition au RS 0.742.403.11 art. I.
 
@@ -765,7 +794,7 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. I.
 
 Chemin de fer
 
-Etats membres cette suspension; celle-ci prend fin à l’expiration d’un mois à compter de la date de la notification par l’Office central de la ratification, l’acceptation ou
+ter de la date de la notification par l’Office central de la ratification, l’acceptation ou
 l’approbation desdites décisions par les Etats en cause.
 Cette suspension n’a pas d’effet pour les Etats membres qui ont communiqué à
 l’Office central qu’ils appliquent, sans avoir déposé leur instrument de ratification,
@@ -791,7 +820,8 @@ Art. 22
 Signature, ratification, acceptation,
 approbation de la Convention
 
-§ 1. La Convention demeure ouverte à Berne, auprès du Gouvernement suisse, jusqu’au 31 décembre 1980, à la signature des Etats qui ont été invités à la huitième
+§ 1. La Convention demeure ouverte à Berne, auprès du Gouvernement suisse,
+jusqu’au 31 décembre 1980, à la signature des Etats qui ont été invités à la huitième
 Conférence de révision ordinaire des Conventions CIM et CIV.
 § 2. La Convention est soumise à ratification, acceptation ou approbation; les instruments de ratification, d’acceptation ou d’approbation sont déposés auprès du
 Gouvernement suisse, gouvernement dépositaire.
@@ -799,11 +829,12 @@ Art. 23
 
 Adhésion à la Convention
 
-§ 1. Les Etats qui, invités à la huitième Conférence de révision ordinaire des Conventions CIM et CIV, n’ont pas signé la Convention dans le délai prévu à l’article
-22, § 1, peuvent cependant notifier leur adhésion à la Convention avant sa mise en
+§ 1. Les Etats qui, invités à la huitième Conférence de révision ordinaire des Conventions CIM et CIV, n’ont pas signé la Convention dans le délai prévu à l’art. 22,
+§ 1, peuvent cependant notifier leur adhésion à la Convention avant sa mise en
 vigueur. L’instrument d’adhésion est déposé auprès du Gouvernement dépositaire.
 § 2. Tout Etat qui désire adhérer à la Convention après sa mise en vigueur adresse
 au Gouvernement dépositaire une demande et une note sur la situation de ses entreprises de transport ferroviaire au regard des transports internationaux. Le Gouvernement dépositaire les communique aux Etats membres et à l’Office central.
+
 14
 
 Transports internationaux – Conv.
@@ -812,7 +843,8 @@ Transports internationaux – Conv.
 
 La demande est admise de plein droit six mois après la communication ci-dessus,
 sauf opposition formulée auprès du Gouvernement dépositaire par cinq Etats membres. Le Gouvernement dépositaire en avise l’Etat demandeur ainsi que les Etats
-membres et l’Office central. Le nouvel Etat membre se conforme sans délai aux dispositions de l’article 10.
+membres et l’Office central. Le nouvel Etat membre se conforme sans délai aux
+dispositions de l’art. 10.
 En cas d’opposition, le Gouvernement dépositaire soumet la demande d’adhésion à
 l’Assemblée générale qui en décide.
 Après le dépôt de l’instrument d’adhésion, celle-ci prend effet le premier jour du
@@ -824,24 +856,25 @@ Art. 24
 
 Mise en vigueur de la Convention
 
-§ 1. Lorsque les instruments de ratification, d’acceptation, d’approbation ou
-d’adhésion ont été déposés par quinze Etats, le Gouvernement dépositaire se met en
-rapport avec les Gouvernements intéressés en vue de convenir de l’entrée en vigueur
-de la Convention.
+§ 1. Lorsque les instruments de ratification, d’acceptation, d’approbation ou d’adhésion ont été déposés par quinze Etats, le Gouvernement dépositaire se met en rapport
+avec les Gouvernements intéressés en vue de convenir de l’entrée en vigueur de la
+Convention.
 § 2. L’entrée en vigueur de la Convention entraîne l’abrogation des Conventions
 internationales concernant le transport par chemins de fer des marchandises (CIM)15
 et des voyageurs et des bagages (CIV) du 7 février 197016 ainsi que de la Convention additionnelle à la CIV relative à la responsabilité du chemin de fer pour la mort
-et les blessures de voyageurs du 26 février l96617.
+et les blessures de voyageurs du 26 février 196617.
 Art. 25
 
 Dénonciation de la Convention
 
-Tout Etat membre qui désire dénoncer la Convention en avise le Gouvernement dépositaire. La dénonciation prend effet le 31 décembre de l’année suivante.
+Tout Etat membre qui désire dénoncer la Convention en avise le Gouvernement
+dépositaire. La dénonciation prend effet le 31 décembre de l’année suivante.
 Art. 26
 
 Fonctions du Gouvernement dépositaire
 
-Le Gouvernement dépositaire avise les Etats invités à la huitième Conférence de révision ordinaire des Conventions CIM et CIV, les autres Etats ayant adhéré à la
+Le Gouvernement dépositaire avise les Etats invités à la huitième Conférence de
+révision ordinaire des Conventions CIM et CIV, les autres Etats ayant adhéré à la
 Convention, ainsi que l’Office central:
 
 15
@@ -856,12 +889,12 @@ d’acceptation, d’approbation ou d’adhésion et des notifications de dénon
 b)
 
 de la date à laquelle la Convention entre en vigueur en application de
-l’article 24;
+l’art. 24;
 
 c)
 
-du dépôt des instruments de ratification , d’acceptation ou d’approbation des
-protocoles visés à l’article 20.
+du dépôt des instruments de ratification, d’acceptation ou d’approbation des
+protocoles visés à l’art. 20.
 
 [RO 1975 189]
 [RO 1975 268]
@@ -870,7 +903,6 @@ protocoles visés à l’article 20.
 15
 
 0.742.403.1
-
 Art. 27
 
 Chemin de fer
@@ -883,7 +915,8 @@ Art. 28
 Textes de la Convention
 
 La Convention est conclue et signée en langue française.
-Au texte français sont jointes des traductions officielles en langues allemande, anglaise, arabe, italienne et néerlandaise.
+Au texte français sont jointes des traductions officielles en langues allemande,
+anglaise, arabe, italienne et néerlandaise.
 Seul le texte français fait foi.
 En foi de quoi, les soussignés dûment autorisés par leurs Gouvernements respectifs,
 ont signé la présente Convention.
@@ -907,7 +940,8 @@ Art. 1
 de juridiction et d’exécution sauf:
 a)
 
-dans la mesure où l’Organisation aurait expressément renoncé à une telle immunité dans un cas particulier;
+dans la mesure où l’Organisation aurait expressément renoncé à une telle
+immunité dans un cas particulier;
 
 b)
 
@@ -918,7 +952,8 @@ transport précité;
 
 c)
 
-en cas de demande reconventionnelle directement liée à une procédure entamée à titre principal par l’Organisation;
+en cas de demande reconventionnelle directement liée à une procédure
+entamée à titre principal par l’Organisation;
 
 d)
 
@@ -926,8 +961,10 @@ en cas de saisie, ordonnée par décision judiciaire sur les traitements, salair
 et autres émoluments dus par l’Organisation à un membre de son personnel.
 
 § 2. Les avoirs et biens de l’Organisation, quel que soit le lieu où ils se trouvent,
-bénéficient de l’immunité à l’égard de toute forme de réquisition, confiscation, séquestre et autre forme de saisie ou de contrainte, sauf dans la mesure où le nécessitent temporairement la prévention des accidents mettant en cause des véhicules automoteurs appartenant à l’Organisation ou circulant pour le compte de celle-ci et les
-enquêtes auxquelles peuvent donner lieu les dits accidents.
+bénéficient de l’immunité à l’égard de toute forme de réquisition, confiscation,
+séquestre et autre forme de saisie ou de contrainte, sauf dans la mesure où le nécessitent temporairement la prévention des accidents mettant en cause des véhicules
+automoteurs appartenant à l’Organisation ou circulant pour le compte de celle-ci et
+les enquêtes auxquelles peuvent donner lieu les dits accidents.
 Toutefois, si une expropriation est nécessaire à des fins d’utilité publique, toutes
 dispositions appropriées doivent être prises afin d’empêcher qu’elle ne constitue un
 obstacle à l’exercice des activités de l’Organisation et une indemnité préalable,
@@ -935,8 +972,8 @@ prompte et adéquate doit être versée.
 § 3. Chaque Etat membre exonère des impôts directs l’Organisation, ses biens et
 revenus, pour l’exercice de ses activités officielles. Lorsque des achats ou services
 d’un montant important qui sont strictement nécessaires pour l’exercice des activités
-officielles de l’Organisation sont effectués ou utilisés par l’Organisation et lorsque
-le prix de ces achats ou services comprend des taxes ou droits, des dispositions appropriées sont prises par les Etats membres, chaque fois qu’il est possible, en vue de
+officielles de l’Organisation sont effectués ou utilisés par l’Organisation et lorsque le
+prix de ces achats ou services comprend des taxes ou droits, des dispositions appropriées sont prises par les Etats membres, chaque fois qu’il est possible, en vue de
 l’exonération des taxes ou droits de cette nature ou en vue du remboursement de leur
 montant.
 Aucune exonération n’est accordée en ce qui concerne les impôts et taxes qui ne
@@ -958,10 +995,11 @@ propres des membres du personnel de l’Organisation.
 cédés, ni utilisés autrement qu’aux conditions fixées par les Etats membres qui ont
 accordé les exonérations.
 § 5. Les activités officielles de l’Organisation visées par le présent Protocole sont
-les activités répondant aux buts définis à l’article 2 de la Convention.
+les activités répondant aux buts définis à l’art. 2 de la Convention.
 Art. 2
-§ 1. L’Organisation peut recevoir et détenir tous fonds, devises, numéraires ou valeurs mobilières; elle peut en disposer librement pour tous usages prévus par la Convention et avoir des comptes en n’importe quelle monnaie dans la mesure nécessaire
-pour faire face à ses engagements.
+§ 1. L’Organisation peut recevoir et détenir tous fonds, devises, numéraires ou
+valeurs mobilières; elle peut en disposer librement pour tous usages prévus par la
+Convention et avoir des comptes en n’importe quelle monnaie dans la mesure nécessaire pour faire face à ses engagements.
 § 2. Pour ses communications officielles et le transfert de tous ses documents,
 l’Organisation bénéficie d’un traitement non moins favorable que celui accordé par
 chaque Etat membre aux autres organisations internationales comparables.
@@ -977,8 +1015,8 @@ a)
 immunité de juridiction, même après la fin de leur mission, pour les actes, y
 compris leurs paroles et écrits, accomplis par eux dans l’exercice de leurs
 fonctions; cette immunité ne joue cependant pas en cas de dommages résultant d’un accident causé par un véhicule automoteur ou tout autre moyen de
-transport appartenant à un représentant d’un Etat ou conduit par lui ou en
-cas d’infraction à la réglementation de la circulation intéressant le moyen de
+transport appartenant à un représentant d’un Etat ou conduit par lui ou en cas
+d’infraction à la réglementation de la circulation intéressant le moyen de
 transport précité;
 
 b)
@@ -1014,11 +1052,13 @@ Les membres du personnel de l’Organisation jouissent, dans l’exercice de leu
 fonctions, des privilèges et immunités suivants sur le territoire de chaque Etat membre:
 a)
 
-immunité de juridiction pour les actes, y compris leurs paroles et écrits, accomplis dans l’exercice de leurs fonctions et dans les limites de leurs attributions, même après qu’ils ont cessé d’être au service de l’Organisation; cette
-immunité ne joue cependant pas en cas de dommages résultant d’un accident
-causé par un véhicule automoteur ou tout autre moyen de transport appartenant à un membre du personnel de l’Organisation ou conduit par lui ou en
-cas d’infraction à la réglementation de la circulation intéressant le moyen de
-transport précité;
+immunité de juridiction pour les actes, y compris leurs paroles et écrits,
+accomplis dans l’exercice de leurs fonctions et dans les limites de leurs attributions, même après qu’ils ont cessé d’être au service de l’Organisation;
+cette immunité ne joue cependant pas en cas de dommages résultant d’un
+accident causé par un véhicule automoteur ou tout autre moyen de transport
+appartenant à un membre du personnel de l’Organisation ou conduit par lui
+ou en cas d’infraction à la réglementation de la circulation intéressant le
+moyen de transport précité;
 
 b)
 
@@ -1027,7 +1067,8 @@ inviolabilité de tous leurs papiers et documents officiels;
 c)
 
 mêmes exceptions aux dispositions limitant l’immigration et réglant
-l’enregistrement des étrangers que celles généralement reconnues aux membres du personnel des organisations internationales; les membres de leur famille faisant partie de leur ménage jouissent des mêmes facilités;
+l’enregistrement des étrangers que celles généralement reconnues aux membres du personnel des organisations internationales; les membres de leur
+famille faisant partie de leur ménage jouissent des mêmes facilités;
 
 d)
 
@@ -1050,23 +1091,25 @@ en période de crise internationale, mêmes facilités de rapatriement pour eux
 et les membres de leur famille faisant partie de leur ménage que celles généralement reconnues aux membres du personnel des organisations internationales.
 
 Art. 5
-Les experts auxquels l’Organisation fait appel, lorsqu’ils exercent des fonctions auprès de l’Organisation ou accomplissent des missions pour cette dernière, jouissent
-des privilèges et immunités suivants, dans la mesure où ceux-ci leur sont nécessaires
-pour l’exercice de leurs fonctions, y compris durant les voyages effectués dans
+Les experts auxquels l’Organisation fait appel, lorsqu’ils exercent des fonctions
+auprès de l’Organisation ou accomplissent des missions pour cette dernière, jouissent des privilèges et immunités suivants, dans la mesure où ceux-ci leur sont nécessaires pour l’exercice de leurs fonctions, y compris durant les voyages effectués dans
 l’exercice de ces fonctions ou au cours de ces missions:
 a)
 
-immunité de juridiction pour les actes, y compris leurs paroles et écrits, accomplis par eux dans l’exercice de leurs fonctions; cette immunité ne joue
-cependant pas en cas de dommages résultant d’un accident causé par un véhicule automoteur ou tout autre moyen de transport appartenant à un expert
+immunité de juridiction pour les actes, y compris leurs paroles et écrits,
+accomplis par eux dans l’exercice de leurs fonctions; cette immunité ne joue
+cependant pas en cas de dommages résultant d’un accident causé par un
+
 19
 
 0.742.403.1
 
 Chemin de fer
 
-ou conduit par lui ou en cas d’infraction à la réglementation de la circulation
-intéressant le moyen de transport précité; les experts continuent de bénéficier de cette immunité même après la cessation de leurs fonctions auprès de
-l’Organisation;
+véhicule automoteur ou tout autre moyen de transport appartenant à un
+expert ou conduit par lui ou en cas d’infraction à la réglementation de la circulation intéressant le moyen de transport précité; les experts continuent de
+bénéficier de cette immunité même après la cessation de leurs fonctions
+auprès de l’Organisation;
 b)
 
 inviolabilité de tous leurs papiers et documents officiels;
@@ -1084,7 +1127,8 @@ Art. 6
 afin d’assurer, en toutes circonstances, le libre fonctionnement de l’Organisation et
 la complète indépendance des personnes auxquelles ils sont accordés. Les autorités
 compétentes lèvent toute immunité dans tous les cas où son maintien est susceptible
-d’entraver l’action de la justice et où elle peut être levée sans porter atteinte à la réalisation de l’objectif pour lequel elle a été accordée.
+d’entraver l’action de la justice et où elle peut être levée sans porter atteinte à la
+réalisation de l’objectif pour lequel elle a été accordée.
 § 2. Les autorités compétentes selon le § 1 sont:
 –
 
@@ -1104,34 +1148,37 @@ Art. 7
 possède chaque Etat membre de prendre toutes les précautions utiles dans l’intérêt
 de sa sécurité publique.
 § 2. L’Organisation coopère en tout temps avec les autorités compétentes des Etats
-membres en vue de faciliter une bonne administration de la justice, d’assurer le respect des lois et règlements des Etats membres concernés et d’empêcher tout abus
+membres en vue de faciliter une bonne administration de la justice, d’assurer le
+respect des lois et règlements des Etats membres concernés et d’empêcher tout abus
 auquel pourraient donner lieu les privilèges et immunités prévus dans ce Protocole.
 Art. 8
 Aucun Etat membre n’est tenu d’accorder les privilèges et immunités mentionnés
 dans ce Protocole
-–
-
-à l’article 3, à l’exception de la lettre d),
-
-–
-
-à l’article 4, à l’exception des lettres a), b) et d),
-
-–
-
-à l’article 5, à l’exception des lettres a) et b)
-
-à ses propres ressortissants ou aux personnes qui ont leur résidence permanente dans
-cet Etat.
 
 20
+
+–
+
+à l’art. 3, à l’exception de la let. d),
+
+–
+
+à l’art. 4, à l’exception des let. a), b) et d),
+
+–
+
+à l’art. 5, à l’exception des let. a) et b)
 
 Transports internationaux – Conv.
 
 0.742.403.1
 
+à ses propres ressortissants ou aux personnes qui ont leur résidence permanente dans
+cet Etat.
 Art. 9
-L’Organisation peut conclure avec un ou plusieurs Etats membres des accords complémentaires en vue de l’application des dispositions de ce Protocole en ce qui concerne cet Etat membre ou ces Etats membres, ainsi que d’autres accords en vue
+L’Organisation peut conclure avec un ou plusieurs Etats membres des accords
+complémentaires en vue de l’application des dispositions de ce Protocole en ce qui
+concerne cet Etat membre ou ces Etats membres, ainsi que d’autres accords en vue
 d’assurer le bon fonctionnement de l’Organisation.
 
 21
@@ -1148,10 +1195,9 @@ Annexe A18
 
 Voir la teneur de cette annexe au RS 0.742.403.11 art. I.
 
-0.742.403.1
-
 Transports internationaux – Conv.
 
+0.742.403.1
 Appendice A)19
 
 Règles uniformes
@@ -1163,13 +1209,15 @@ Art. 1
 
 Champ d’application
 
-§ 1. Sous réserve des exceptions prévues aux articles 2, 3 et 33, les Règles uniformes s’appliquent à tous les transports de voyageurs et de bagages effectués avec des
+§ 1. Sous réserve des exceptions prévues aux art. 2, 3 et 33, les Règles uniformes
+s’appliquent à tous les transports de voyageurs et de bagages effectués avec des
 titres de transport internationaux établis pour un parcours empruntant les territoires
 d’au moins deux Etats et comprenant exclusivement des lignes inscrites sur la liste
-prévue aux articles 3 et 10 de la Convention.20
+prévue aux art. 3 et 10 de la Convention.20
 Les Règles uniformes s’appliquent également, en ce qui concerne la responsabilité
 du chemin de fer en cas de mort et de blessures de voyageurs, aux convoyeurs des
-envois effectués conformément aux Règles uniformes concernant le contrat de transport international ferroviaire des marchandises (CIM).21
+envois effectués conformément aux Règles uniformes concernant le contrat de
+transport international ferroviaire des marchandises (CIM).21
 § 2. Les tarifs internationaux fixent les relations pour lesquelles des titres de transport internationaux sont délivrés.
 § 3. Dans les Règles uniformes, le terme «gare» couvre: les gares ferroviaires, les
 ports des services de navigation et tous autres établissements des entreprises de
@@ -1179,7 +1227,8 @@ Art. 2
 Exceptions du champ d’application
 
 § 1. Les transports dont la gare de départ et la gare de destination sont situées sur le
-territoire d’un même Etat et qui n’empruntent le territoire d’un autre Etat qu’en transit ne sont pas soumis aux Règles uniformes:
+territoire d’un même Etat et qui n’empruntent le territoire d’un autre Etat qu’en
+transit ne sont pas soumis aux Règles uniformes:
 a)
 
 si les lignes par lesquelles s’effectue le transit sont exclusivement exploitées
@@ -1206,7 +1255,6 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
 23
 
 0.742.403.1
-
 Art. 3
 
 Chemin de fer
@@ -1217,16 +1265,17 @@ de voyageurs
 § 1. Chaque Etat peut, au moment où il signe la Convention ou dépose son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, se réserver le droit
 de ne pas appliquer aux voyageurs victimes d’accidents survenus sur son territoire
 l’ensemble des dispositions relatives à la responsabilité du chemin de fer en cas de
-mort et de blessures de voyageurs, lorsque ceux-ci sont ses ressortissants ou des personnes ayant leur résidence habituelle dans cet Etat.
+mort et de blessures de voyageurs, lorsque ceux-ci sont ses ressortissants ou des
+personnes ayant leur résidence habituelle dans cet Etat.
 § 2. Chaque Etat ayant fait la réserve ci-dessus peut y renoncer à tout moment en
-informant le Gouvernement dépositaire. La renonciation à la réserve produit ses effets un mois après la date à laquelle le Gouvernement suisse en donne connaissance
-aux Etats.
+informant le Gouvernement dépositaire. La renonciation à la réserve produit ses
+effets un mois après la date à laquelle le Gouvernement suisse en donne connaissance aux Etats.
 Art. 4
 
 Obligation de transporter
 
-§ 1. Le chemin de fer est tenu d’effectuer, aux conditions des Règles uniformes,
-tout transport de voyageurs et de bagages, pourvu que:
+§ 1. Le chemin de fer est tenu d’effectuer, aux conditions des Règles uniformes, tout
+transport de voyageurs et de bagages, pourvu que:
 a)
 
 le voyageur se conforme aux Règles uniformes, aux dispositions complémentaires et aux tarifs internationaux;
@@ -1248,7 +1297,8 @@ Art. 5
 
 Tarifs. Accords particuliers
 
-§ 1. Les tarifs internationaux doivent contenir toutes les conditions spéciales applicables au transport, notamment les éléments nécessaires au calcul du prix de transport et des frais accessoires et, le cas échéant, les conditions de conversion des monnaies.
+§ 1. Les tarifs internationaux doivent contenir toutes les conditions spéciales applicables au transport, notamment les éléments nécessaires au calcul du prix de transport et des frais accessoires et, le cas échéant, les conditions de conversion des
+monnaies.
 Les conditions des tarifs internationaux ne peuvent déroger aux Règles uniformes
 que si celles-ci le prévoient expressément.
 § 2. Les tarifs internationaux doivent être appliqués à tous aux mêmes conditions.
@@ -1273,9 +1323,11 @@ publication. Les majorations de prix et autres dispositions qui auraient pour ef
 rendre plus rigoureuses les conditions de transport prévues par ces tarifs entrent en
 vigueur au plus tôt six jours après leur publication.
 Les modifications apportées aux prix de transport et frais accessoires prévus dans les
-tarifs internationaux pour tenir compte des fluctuations de change ainsi que les rectifications d’erreurs manifestes entrent en vigueur le lendemain de leur publication.
-§ 5. Dans chaque gare ouverte au trafic international, le voyageur peut prendre connaissance des tarifs internationaux ou de leurs extraits indiquant les prix des billets
-internationaux qui y sont en vente et les taxes correspondantes pour les bagages.
+tarifs internationaux pour tenir compte des fluctuations de change ainsi que les
+rectifications d’erreurs manifestes entrent en vigueur le lendemain de leur publication.
+§ 5. Dans chaque gare ouverte au trafic international, le voyageur peut prendre
+connaissance des tarifs internationaux ou de leurs extraits indiquant les prix des
+billets internationaux qui y sont en vente et les taxes correspondantes pour les bagages.
 Art. 6
 
 Unité de compte. Cours de conversion ou d’acceptation
@@ -1300,15 +1352,16 @@ proche que possible de celle qui résulterait de l’application du § 1.
 § 4. Les Etats, dans les trois mois qui suivent la mise en vigueur de la Convention et
 chaque fois qu’un changement se produit dans leur méthode de calcul ou dans la
 valeur de leur monnaie nationale par rapport à l’unité de compte, communiquent à
-l’Office central leur méthode de calcul conformément au § 2 ou les résultats de la
-conversion conformément au § 3.
-L’Office central notifie ces informations aux Etats.
+
 25
 
 0.742.403.1
 
 Chemin de fer
 
+l’Office central leur méthode de calcul conformément au § 2 ou les résultats de la
+conversion conformément au § 3.
+L’Office central notifie ces informations aux Etats.
 § 5. Le chemin de fer doit publier les cours auxquels:
 a)
 
@@ -1322,9 +1375,8 @@ Art. 7
 
 Dispositions complémentaires
 
-§ 1. Deux ou plusieurs Etats ou deux ou plusieurs chemins de fer peuvent établir
-des dispositions complémentaires pour l’exécution des Règles uniformes. Elles ne
-peuvent déroger aux Règles uniformes que si celles-ci le prévoient expressément.
+§ 1. Deux ou plusieurs Etats ou deux ou plusieurs chemins de fer peuvent établir des
+dispositions complémentaires pour l’exécution des Règles uniformes. Elles ne peuvent déroger aux Règles uniformes que si celles-ci le prévoient expressément.
 § 2. Les dispositions complémentaires sont mises en vigueur et publiées dans les
 formes prévues par les lois et règlements de chaque Etat. Les dispositions complémentaires et leur mise en vigueur sont communiquées à l’Office central.
 Art. 8
@@ -1356,24 +1408,25 @@ Art. 10
 Exclusion du transport. Admission sous condition
 
 § 1. Sont exclues du transport ou peuvent en être exclues en cours de route:
-a)
 
 26
 
-les personnes en état d’ivresse, celles qui se conduisent d’une manière inconvenante ou qui n’observent pas les prescriptions en vigueur dans chaque
-Etat; ces personnes n’ont droit au remboursement ni du prix de leur billet, ni
-du prix qu’elles ont payé pour le transport de leurs bagages;
-
 Transports internationaux – Conv.
 
-b)
-
 0.742.403.1
+
+a)
+
+les personnes en état d’ivresse, celles qui se conduisent d’une manière
+inconvenante ou qui n’observent pas les prescriptions en vigueur dans chaque Etat; ces personnes n’ont droit au remboursement ni du prix de leur billet, ni du prix qu’elles ont payé pour le transport de leurs bagages;
+
+b)
 
 les personnes qui, en raison d’une maladie ou pour d’autres causes, paraîtraient devoir incommoder leurs voisins, à moins qu’un compartiment entier
 n’ait été réservé pour elles ou ne puisse être mis à leur disposition contre
 paiement. Toutefois, les personnes tombées malades en cours de route doivent être transportées au moins jusqu’à la première gare où il est possible de
-leur donner les soins nécessaires; le prix du voyage leur est remboursé conformément à l’article 25, après déduction de la part afférente au parcours
+leur donner les soins nécessaires; le prix du voyage leur est remboursé
+conformément à l’art. 25, après déduction de la part afférente au parcours
 effectué; le cas échéant, il en est de même en ce qui concerne le transport des
 bagages.
 
@@ -1419,29 +1472,29 @@ la durée de validité.
 un billet unique au sens des Règles uniformes.
 § 5. Sauf exception prévue par les tarifs internationaux, le billet est cessible s’il
 n’est pas nominatif et si le voyage n’a pas commencé.
-§ 6. Le voyageur doit s’assurer, à la réception du billet, que celui-ci a été établi selon ses indications.
+§ 6. Le voyageur doit s’assurer, à la réception du billet, que celui-ci a été établi
+selon ses indications.
 § 7. La durée de validité des billets et les arrêts en cours de route sont réglés par les
 tarifs internationaux.
-Art. 12
-
-Droit au transport. Voyageur sans billet valable
-
-§ 1. Dès le commencement du voyage, le voyageur doit être muni d’un billet valable; il doit le conserver pendant tout le cours du voyage et, s’il en est requis, le pré-
 
 27
 
 0.742.403.1
+Art. 12
 
 Chemin de fer
 
-senter à tout agent du chemin de fer chargé du contrôle et le rendre à la fin du
+Droit au transport. Voyageur sans billet valable
+
+§ 1. Dès le commencement du voyage, le voyageur doit être muni d’un billet valable; il doit le conserver pendant tout le cours du voyage et, s’il en est requis, le présenter à tout agent du chemin de fer chargé du contrôle et le rendre à la fin du
 voyage. Les tarifs internationaux peuvent prévoir des exceptions.
-§ 2. Les billets ayant subi une modification illicite ne sont pas valables et sont retirés par les agents du chemin de fer chargés du contrôle.
+§ 2. Les billets ayant subi une modification illicite ne sont pas valables et sont
+retirés par les agents du chemin de fer chargés du contrôle.
 § 3. Le voyageur qui ne peut présenter un billet valable doit payer, outre le prix du
 transport, une surtaxe calculée conformément aux prescriptions applicables par le
 chemin de fer qui exige le paiement de la surtaxe.
-§ 4. Le voyageur qui refuse le paiement immédiat du prix du transport ou de la surtaxe peut être exclu du transport. Le voyageur exclu ne peut exiger que ses bagages
-soient mis à sa disposition à une gare autre que la gare de destination.
+§ 4. Le voyageur qui refuse le paiement immédiat du prix du transport ou de la
+surtaxe peut être exclu du transport. Le voyageur exclu ne peut exiger que ses bagages soient mis à sa disposition à une gare autre que la gare de destination.
 Art. 13
 
 Réduction de prix pour les enfants
@@ -1449,30 +1502,26 @@ Réduction de prix pour les enfants
 § 1. Jusqu’à l’âge de cinq ans révolus, les enfants pour lesquels il n’est pas réclamé
 une place distincte sont transportés gratuitement et sans billet.
 § 2. Les enfants âgés de plus de cinq ans jusqu’à dix ans révolus et les enfants plus
-jeunes pour lesquels une place distincte est réclamée sont transportés à des prix réduits. Ceux-ci ne peuvent excéder la moitié des prix perçus pour les billets d’adultes,
-sauf en ce qui concerne les suppléments perçus pour l’utilisation de certains trains
-ou de certaines voitures, sans préjudice de l’arrondissement des sommes effectué
-conformément aux prescriptions applicables par le chemin de fer émetteur du billet.
+jeunes pour lesquels une place distincte est réclamée sont transportés à des prix
+réduits. Ceux-ci ne peuvent excéder la moitié des prix perçus pour les billets
+d’adultes, sauf en ce qui concerne les suppléments perçus pour l’utilisation de certains trains ou de certaines voitures, sans préjudice de l’arrondissement des sommes
+effectué conformément aux prescriptions applicables par le chemin de fer émetteur
+du billet.
 Cette réduction n’est pas obligatoirement applicable aux prix des billets qui en comportent déjà une autre par rapport au prix normal du billet simple.
 § 3. Toutefois, les tarifs internationaux peuvent prévoir des limites d’âge différentes
 de celles des §§ 1 et 2, dans la mesure où ces limites ne sont inférieures ni à quatre
-ans révolus, en ce qui concerne la gratuité de transport visée au § 1, ni à dix ans révolus dans le cas d’application des prix réduits visés au § 2.
+ans révolus, en ce qui concerne la gratuité de transport visée au § 1, ni à dix ans
+révolus dans le cas d’application des prix réduits visés au § 2.
 Art. 14
 
 Occupation des places
 
-§ 1. L’occupation, l’attribution et la réservation des places dans les trains sont réglées par les prescriptions applicables par le chemin de fer.22
+§ 1. L’occupation, l’attribution et la réservation des places dans les trains sont
+réglées par les prescriptions applicables par le chemin de fer.22
 § 2. Dans les conditions fixées par les tarifs internationaux, le voyageur peut utiliser
 une place d’une classe supérieure ou un train d’une catégorie de prix supérieure à
 celles mentionnées sur le billet ou faire modifier l’itinéraire.
-Art. 15
 
-Introduction de colis à main et d’animaux
-dans les voitures
-
-§ 1. Le voyageur peut prendre gratuitement avec lui dans les voitures des objets faciles à porter (colis à main).
-Chaque voyageur ne dispose pour ses colis à main que de l’espace situé au-dessus et
-en dessous de la place qu’il occupe, ou d’un autre espace correspondant lorsque les
 22
 
 28
@@ -1481,14 +1530,25 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
 
 Transports internationaux – Conv.
 
+Art. 15
+
 0.742.403.1
 
-voitures sont d’un type spécial, notamment lorsqu’elles comportent une soute à bagages.
+Introduction de colis à main et d’animaux
+dans les voitures
+
+§ 1. Le voyageur peut prendre gratuitement avec lui dans les voitures des objets
+faciles à porter (colis à main).
+Chaque voyageur ne dispose pour ses colis à main que de l’espace situé au-dessus et
+en dessous de la place qu’il occupe, ou d’un autre espace correspondant lorsque les
+voitures sont d’un type spécial, notamment lorsqu’elles comportent une soute à
+bagages.
 § 2. Ne peuvent être introduits dans les voitures:
 a)
 
-les matières et objets exclus du transport comme bagages en vertu de l’article 18 e), sauf exception prévue par les dispositions complémentaires ou les
-tarifs;
+les matières et objets exclus du transport comme bagages en vertu de
+l’art. 18 e), sauf exception prévue par les dispositions complémentaires ou
+les tarifs;
 
 b)
 
@@ -1514,10 +1574,10 @@ deux témoins étrangers au chemin de fer.
 la voiture lui incombe, sauf quand il ne peut l’exercer du fait qu’il se trouve dans
 une voiture de type spécial visé au § 1.
 § 6. Le voyageur est responsable de tout dommage causé par les objets ou les animaux qu’il prend avec lui dans la voiture, à moins qu’il ne prouve que le dommage a
-été causé par une faute du chemin de fer, par une faute d’un tiers ou par des circonstances que le voyageur ne pouvait pas éviter et aux conséquences desquelles il
-ne pouvait pas obvier.
+été causé par une faute du chemin de fer, par une faute d’un tiers ou par des circonstances que le voyageur ne pouvait pas éviter et aux conséquences desquelles il ne
+pouvait pas obvier.
 Cette disposition n’affecte pas la responsabilité qui peut incomber au chemin de fer
-en vertu de l’article 26.
+en vertu de l’art. 26.
 Art. 16
 
 Correspondance manquée. Suppression de trains
@@ -1525,20 +1585,19 @@ Correspondance manquée. Suppression de trains
 § 1. Lorsque par suite du retard d’un train la correspondance avec un autre train est
 manquée ou lorsqu’un train est supprimé sur tout ou partie de son parcours et que le
 voyageur veut continuer son voyage, le chemin de fer doit acheminer le voyageur
-avec ses colis à main et ses bagages, dans la mesure du possible et sans aucune surtaxe, par un train se dirigeant vers la même gare de destination, par la même ligne ou
-par une autre ligne relevant des chemins de fer participant à l’itinéraire de transport
-primitif, de façon à permettre au voyageur d’arriver à destination avec le moindre
-retard.
-§ 2. Le chemin de fer doit, s’il y a lieu, certifier sur le billet que la correspondance a
-été manquée ou le train supprimé, prolonger la validité du billet dans la mesure nécessaire et le rendre valable pour le nouvel itinéraire, pour une classe supérieure ou
+avec ses colis à main et ses bagages, dans la mesure du possible et sans aucune
 29
 
 0.742.403.1
 
 Chemin de fer
 
-pour un train d’une catégorie de prix supérieure. Toutefois, les tarifs ou les horaires
-peuvent exclure l’utilisation de certains trains.
+surtaxe, par un train se dirigeant vers la même gare de destination, par la même ligne
+ou par une autre ligne relevant des chemins de fer participant à l’itinéraire de transport primitif, de façon à permettre au voyageur d’arriver à destination avec le moindre retard.
+§ 2. Le chemin de fer doit, s’il y a lieu, certifier sur le billet que la correspondance a
+été manquée ou le train supprimé, prolonger la validité du billet dans la mesure
+nécessaire et le rendre valable pour le nouvel itinéraire, pour une classe supérieure
+ou pour un train d’une catégorie de prix supérieure. Toutefois, les tarifs ou les horaires peuvent exclure l’utilisation de certains trains.
 
 Chapitre II
 Transport de bagages
@@ -1551,12 +1610,17 @@ contenus dans des malles, paniers, valises, sacs de voyage et autres emballages 
 genre, ainsi que les emballages eux-mêmes.
 § 2. Les tarifs internationaux peuvent admettre sous certaines conditions, comme
 bagages, des animaux et des objets non visés au § 1, notamment des véhicules automobiles accompagnés remis au transport avec ou sans remorque.23
-§ 3. . . .
+§ 3. ...
 Art. 18
 
 Objets exclus
 
 Sont exclus du transport comme bagages:
+
+23
+
+30
+
 a)
 
 les objets dont le transport est interdit, ne fût-ce que sur l’un des territoires à
@@ -1583,7 +1647,13 @@ radioactives ou corrosives ainsi que les matières répugnantes ou infectieuses;
 les tarifs internationaux peuvent admettre sous condition, comme bagages,
 certains de ces matières et objets.
 
+Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
+
+Transports internationaux – Conv.
+
 Art. 19
+
+0.742.403.1
 
 Enregistrement et transport des bagages
 
@@ -1591,24 +1661,14 @@ Enregistrement et transport des bagages
 Lorsque les tarifs prévoient que des bagages peuvent être admis au transport sans
 présentation de billets, les dispositions des Règles uniformes fixant les droits et
 obligations du voyageur relatifs à ses bagages s’appliquent par analogie à l’expéditeur de bagages.
-
-23
-
-30
-
-Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
-
-Transports internationaux – Conv.
-
-0.742.403.1
-
 § 2. Le chemin de fer se réserve la possibilité d’acheminer les bagages par un itinéraire différent de celui emprunté par le voyageur.
 A la gare de départ, de même que dans les gares de correspondance où le bagage
 doit être transbordé, l’acheminement a lieu par le premier train approprié assurant le
 transport régulier des bagages.
 L’acheminement des bagages ne peut avoir lieu dans les conditions indiquées cidessus que si les formalités exigées au départ ou en cours de route par les douanes
 ou d’autres autorités administratives ne s’y opposent pas.
-§ 3. Sauf exception prévue par les tarifs internationaux, le prix du transport des bagages doit être payé lors de l’enregistrement.
+§ 3. Sauf exception prévue par les tarifs internationaux, le prix du transport des
+bagages doit être payé lors de l’enregistrement.
 § 4. Les tarifs ou les horaires peuvent exclure ou limiter le transport de bagages
 dans certains trains ou certaines catégories de trains ou à destination et en provenance de certaines gares.
 § 5. Les formalités d’enregistrement des bagages non régies par le présent article
@@ -1647,6 +1707,11 @@ le nombre et la masse des colis;
 f)
 
 le prix du transport et les autres frais.
+31
+
+0.742.403.1
+
+Chemin de fer
 
 § 5. Le voyageur doit s’assurer, à la réception du bulletin de bagages, que celui-ci a
 été établi selon ses indications.
@@ -1654,14 +1719,12 @@ Art. 21
 
 Etat, conditionnement, emballage et marquage des bagages
 
-§ 1. Les colis dont l’état ou le conditionnement est défectueux ou l’emballage insuffisant ou qui présentent des signes manifestes d’avaries peuvent être refusés par
-le chemin de fer. Si néanmoins celui-ci les accepte, il peut apporter une mention appropriée sur le bulletin de bagages. L’acceptation par le voyageur du bulletin de ba31
-
-0.742.403.1
-
-Chemin de fer
-
-gages portant une telle mention est considérée comme preuve que le voyageur a reconnu l’exactitude de cette mention.
+§ 1. Les colis dont l’état ou le conditionnement est défectueux ou l’emballage
+insuffisant ou qui présentent des signes manifestes d’avaries peuvent être refusés par
+le chemin de fer. Si néanmoins celui-ci les accepte, il peut apporter une mention
+appropriée sur le bulletin de bagages. L’acceptation par le voyageur du bulletin de
+bagages portant une telle mention est considérée comme preuve que le voyageur a
+reconnu l’exactitude de cette mention.
 § 2. Le voyageur doit indiquer sur chaque colis, en un endroit bien visible, dans des
 conditions de fixité suffisantes, d’une manière claire et de façon indélébile ne permettant aucune confusion:
 a)
@@ -1679,14 +1742,15 @@ Art. 22
 Responsabilité du voyageur. Vérification. Surtaxe
 
 § 1. Le voyageur est responsable de toutes les conséquences de l’inobservation des
-articles 17, 18 et 21, § 2.
+art. 17, 18 et 21, § 2.
 § 2. Le chemin de fer a le droit, en cas de présomption grave de contravention, de
 vérifier si le contenu des bagages répond aux prescriptions lorsque les lois et règlements de l’Etat où la vérification doit avoir lieu ne l’interdisent pas. Le voyageur
 doit être invité à assister à la vérification. S’il ne se présente pas ou s’il ne peut être
 atteint, la vérification doit se faire en présence de deux témoins étrangers au chemin
 de fer.
 § 3. Si une infraction est constatée, le voyageur doit payer les frais occasionnés par
-la vérification. En cas d’infraction aux articles l7 et 18, le chemin de fer peut percevoir une surtaxe fixée par les tarifs internationaux, sans préjudice du paiement de la
+la vérification. En cas d’infraction aux art. 17 et 18, le chemin de fer peut percevoir
+une surtaxe fixée par les tarifs internationaux, sans préjudice du paiement de la
 différence du prix de transport et d’une indemnité pour le dommage éventuel.
 Art. 23
 
@@ -1697,6 +1761,13 @@ Livraison
 sans y être tenu, de vérifier si le détenteur du bulletin a qualité pour prendre livraison.
 § 2. Sont assimilés à la livraison au détenteur du bulletin, lorsqu’ils sont effectués
 conformément aux prescriptions en vigueur à la gare chargée de la livraison:
+
+32
+
+Transports internationaux – Conv.
+
+0.742.403.1
+
 a)
 
 la remise des bagages aux autorités de douane ou d’octroi dans leurs locaux
@@ -1712,26 +1783,21 @@ destination la livraison des bagages aussitôt que s’est écoulé, après l’
 par lequel les bagages devaient être transportés, le temps nécessaire pour la mise à
 disposition ainsi que, le cas échéant, pour l’accomplissement des formalités exigées
 par les douanes ou d’autres autorités administratives.
-
-32
-
-Transports internationaux – Conv.
-
-0.742.403.1
-
 § 4. A défaut de remise du bulletin, le chemin de fer n’est tenu de livrer les bagages
 qu’à celui qui justifie de son droit; si cette justification semble insuffisante, le chemin de fer peut exiger une caution.
 § 5. Les bagages sont livrés à la gare pour laquelle ils ont été enregistrés. Toutefois,
 à la demande du détenteur du bulletin faite en temps utile, si les circonstances le
-permettent et si les prescriptions des douanes ou d’autres autorités administratives
-ne s’y opposent pas, les bagages peuvent être restitués à la gare de départ ou livrés à
+permettent et si les prescriptions des douanes ou d’autres autorités administratives ne
+s’y opposent pas, les bagages peuvent être restitués à la gare de départ ou livrés à
 une gare intermédiaire contre remise du bulletin de bagages et, en outre, si les tarifs
 l’exigent, contre présentation du billet.
 § 6. Le détenteur du bulletin auquel les bagages ne sont pas livrés conformément au
-§ 3 peut exiger la constatation, sur le bulletin, du jour et de l’heure auxquels il a demandé la livraison.
+§ 3 peut exiger la constatation, sur le bulletin, du jour et de l’heure auxquels il a
+demandé la livraison.
 § 7. S’il en est requis par l’ayant droit, le chemin de fer doit procéder en sa présence
 à la vérification des bagages, en vue de constater un dommage allégué. L’ayant droit
-peut refuser la réception des bagages, si le chemin de fer ne donne pas suite à sa demande.
+peut refuser la réception des bagages, si le chemin de fer ne donne pas suite à sa
+demande.
 § 8. Pour le surplus, la livraison des bagages est effectuée conformément aux prescriptions en vigueur à la gare chargée de la livraison.
 
 Chapitre III
@@ -1743,14 +1809,20 @@ Accomplissement des formalités administratives
 
 Le voyageur doit se conformer aux prescriptions des douanes ou d’autres autorités
 administratives, tant en ce qui concerne sa personne et les animaux qu’il prend avec
-lui que la visite de ses colis à main et bagages. Il doit assister à cette visite, sauf exception prévue par les lois et règlements de chaque Etat. Le chemin de fer n’est pas
-responsable, à l’égard du voyageur, du dommage résultant du fait que le voyageur ne
-tient pas compte de ces obligations.
+lui que la visite de ses colis à main et bagages. Il doit assister à cette visite, sauf
+exception prévue par les lois et règlements de chaque Etat. Le chemin de fer n’est
+pas responsable, à l’égard du voyageur, du dommage résultant du fait que le voyageur ne tient pas compte de ces obligations.
 Art. 25
 
 Remboursement, restitution et paiement supplémentaire
 
 § 1. Le prix de transport est remboursé en totalité ou en partie, lorsque:
+33
+
+0.742.403.1
+
+Chemin de fer
+
 a)
 
 le billet n’a pas été utilisé ou l’a été partiellement;
@@ -1767,24 +1839,20 @@ les bagages ont été retirés à la gare de départ ou livrés à une gare inte
 § 2. Les tarifs internationaux fixent les pièces et attestations à produire à l’appui de
 la demande de remboursement, les montants à rembourser, ainsi que les taxes à en
 déduire.
-
-33
-
-0.742.403.1
-
-Chemin de fer
-
 Dans des cas déterminés, ces tarifs peuvent exclure le remboursement du prix de
 transport ou le subordonner à certaines conditions.
 § 3. Toute demande de remboursement fondée sur les paragraphes précédents et
-l’article 10, § 1, b) est irrecevable si elle n’a pas été présentée au chemin de fer dans
-les six mois. Le délai commence à courir, pour les billets, du jour suivant l’expiration de leur validité et, pour les bulletins de bagages, du jour de leur émission.
+l’art. 10, § 1, b) est irrecevable si elle n’a pas été présentée au chemin de fer dans les
+six mois. Le délai commence à courir, pour les billets, du jour suivant l’expiration de
+leur validité et, pour les bulletins de bagages, du jour de leur émission.
 § 4. En cas d’application irrégulière d’un tarif ou d’erreur dans le calcul ou la perception du prix de transport et d’autres frais, le trop-perçu n’est restitué par le chemin de fer ou le moins-perçu versé à celui-ci que si la différence excède 2 unités de
 compte par billet ou par bulletin de bagages.
-§ 5. Pour le calcul du trop-perçu ou du moins-perçu, il convient d’appliquer le
-cours du change officiel du jour où le prix de transport a été perçu. Si le paiement en
-est effectué dans une monnaie autre que la monnaie de perception, le cours applicable est celui du jour où ce paiement a lieu.
-§ 6. Dans tous les cas non prévus par cet article et à défaut d’accords entre les chemins de fer, les prescriptions en vigueur dans l’Etat de départ sont applicables.
+§ 5. Pour le calcul du trop-perçu ou du moins-perçu, il convient d’appliquer le cours
+du change officiel du jour où le prix de transport a été perçu. Si le paiement en est
+effectué dans une monnaie autre que la monnaie de perception, le cours applicable
+est celui du jour où ce paiement a lieu.
+§ 6. Dans tous les cas non prévus par cet article et à défaut d’accords entre les
+chemins de fer, les prescriptions en vigueur dans l’Etat de départ sont applicables.
 
 Titre III
 Responsabilité
@@ -1804,6 +1872,10 @@ soit sur lui, soit avec lui comme colis à main, y compris les animaux.
 
 34
 
+Transports internationaux – Conv.
+
+0.742.403.1
+
 a)
 
 si l’accident a été causé par des circonstances extérieures à l’exploitation que
@@ -1818,19 +1890,16 @@ normale des voyageurs;
 
 c)
 
-si l’accident est dû au comportement d’un tiers que le chemin de fer, en dépit de la diligence requise d’après les particularités de l’espèce, ne pouvait
-pas éviter et aux conséquences duquel il ne pouvait pas obvier; si la respon-
+si l’accident est dû au comportement d’un tiers que le chemin de fer, en dépit
+de la diligence requise d’après les particularités de l’espèce, ne pouvait pas
+éviter et aux conséquences duquel il ne pouvait pas obvier; si la responsabilité du chemin de fer n’est pas exclue de ce fait, il répond pour le tout dans les
+limites des Règles uniformes et sans préjudice de son recours éventuel
+contre le tiers.
 
-Transports internationaux – Conv.
-
-0.742.403.1
-
-sabilité du chemin de fer n’est pas exclue de ce fait, il répond pour le tout
-dans les limites des Règles uniformes et sans préjudice de son recours éventuel contre le tiers.
 § 3. Les Règles uniformes n’affectent pas la responsabilité qui peut incomber au
 chemin de fer pour les cas non prévus au § 1.
 § 4. Le chemin de fer responsable au sens de ce chapitre est celui qui d’après la liste
-des lignes prévue aux articles 3 et 10 de la Convention, exploite la ligne sur laquelle
+des lignes prévue aux art. 3 et 10 de la Convention, exploite la ligne sur laquelle
 l’accident s’est produit. Si, d’après cette liste, il y a coexploitation par deux chemins
 de fer, chacun d’eux est responsable.
 Art. 27
@@ -1845,12 +1914,14 @@ corps, d’inhumation et d’incinération;
 
 b)
 
-si la mort n’est pas survenue immédiatement, les dommages-intérêts prévus à
-l’article 28.
+si la mort n’est pas survenue immédiatement, les dommages-intérêts prévus
+à l’art. 28.
 
-§ 2. Si, par la mort du voyageur, des personnes envers lesquelles il avait ou aurait
-eu à l’avenir une obligation alimentaire, en vertu de la loi, sont privées de leur soutien, il y a également lieu de les indemniser de cette perte. L’action en dommagesintérêts des personnes dont le voyageur assumait l’entretien sans y être tenu par la
-loi reste soumise au droit national.
+§ 2. Si, par la mort du voyageur, des personnes envers lesquelles il avait ou aurait eu
+à l’avenir une obligation alimentaire, en vertu de la loi, sont privées de leur soutien,
+il y a également lieu de les indemniser de cette perte. L’action en dommages-intérêts
+des personnes dont le voyageur assumait l’entretien sans y être tenu par la loi reste
+soumise au droit national.
 Art. 28
 
 Dommages-intérêts en cas de blessures
@@ -1865,29 +1936,27 @@ b)
 
 la réparation du préjudice causé, soit par l’incapacité de travail totale ou partielle, soit par l’accroissement des besoins.
 
+35
+
+0.742.403.1
 Art. 29
+
+Chemin de fer
 
 Réparation d’autres préjudices
 
 Le droit national détermine si et dans quelle mesure le chemin de fer doit verser des
-dommages-intérêts pour des préjudices autres que ceux prévus aux articles 27 et 28,
+dommages-intérêts pour des préjudices autres que ceux prévus aux art. 27 et 28,
 notamment les préjudices moral et physique (pretium doloris) et esthétique.
 Art. 30
 
 Forme et limitation des dommages-intérêts en cas
 de mort et de blessures
 
-§ 1. Les dommages-intérêts prévus aux articles 27, § 2 et 28 b) doivent être alloués
-sous forme de capital. Toutefois, si le droit national permet l’allocation d’une rente,
-ils sont alloués sous cette forme lorsque le voyageur lésé ou les ayants droit visés à
-l’article 27, § 2, le demandent.
-
-35
-
-0.742.403.1
-
-Chemin de fer
-
+§ 1. Les dommages-intérêts prévus aux art. 27, § 2 et 28 b) doivent être alloués sous
+forme de capital. Toutefois, si le droit national permet l’allocation d’une rente, ils
+sont alloués sous cette forme lorsque le voyageur lésé ou les ayants droit visés à
+l’art. 27, § 2, le demandent.
 § 2. Le montant des dommages-intérêts à allouer en vertu du § 1 est déterminé selon
 le droit national. Toutefois, pour l’application des Règles uniformes, il est fixé une
 limite maximale de 70 000 unités de compte en capital ou en rente annuelle correspondant à ce capital, pour chaque voyageur, dans le cas où le droit national prévoit
@@ -1897,8 +1966,8 @@ Art. 31
 Limitation des dommages-intérêts en cas de perte ou d’avarie
 d’objets
 
-Lorsque le chemin de fer est responsable en vertu de l’article 26, § 1, 2e alinéa, il
-doit réparer le dommage jusqu’à concurrence de 700 unités de compte pour chaque
+Lorsque le chemin de fer est responsable en vertu de l’art. 26, § 1, al. 2, il doit
+réparer le dommage jusqu’à concurrence de 700 unités de compte pour chaque
 voyageur.
 Art. 32
 
@@ -1908,33 +1977,32 @@ Les dispositions tarifaires et celles des accords particuliers conclus entre le 
 de fer et le voyageur, qui tendent à exonérer d’avance, totalement ou partiellement,
 le chemin de fer de sa responsabilité en cas de mort et de blessures de voyageurs, ou
 qui ont pour effet de renverser le fardeau de la preuve incombant au chemin de fer,
-ou qui établissent des limites inférieures à celles fixées aux articles 30, § 2 et 31,
-sont nulles de plein droit. Toutefois, cette nullité n’entraîne pas celle du contrat de
-transport.
+ou qui établissent des limites inférieures à celles fixées aux art. 30, § 2 et 31, sont
+nulles de plein droit. Toutefois, cette nullité n’entraîne pas celle du contrat de transport.
 Art. 33
 
 Transports mixtes
 
 § 1. Sous réserve du § 2, les dispositions relatives à la responsabilité du chemin de
 fer en cas de mort et de blessures de voyageurs ne sont pas applicables aux dommages survenus pendant le transport sur des lignes non ferroviaires inscrites sur la liste
-des lignes prévue aux articles 3 et 10 de la Convention.
+des lignes prévue aux art. 3 et 10 de la Convention.
 § 2. Toutefois, lorsque les véhicules ferroviaires sont transportés par ferry-boat, les
-dispositions relatives à la responsabilité du chemin de fer en cas de mort et de blessures de voyageurs sont applicables aux dommages visés à l’article 26, § 1, causés
-par un accident en relation avec l’exploitation ferroviaire survenu pendant que le
-voyageur séjourne dans lesdits véhicules, qu’il y entre ou qu’il en sort.
-Pour l’application de l’alinéa ci-dessus, on entend par «Etat sur le territoire duquel
-l’accident survenu au voyageur s’est produit», l’Etat dont le ferry-boat bat le pavillon.
-§ 3. Lorsque, par suite de circonstances exceptionnelles, le chemin de fer se trouve
-dans l’obligation d’interrompre provisoirement son exploitation et transporte ou fait
-transporter les voyageurs par un autre moyen de transport, il est responsable d’après
-le droit afférent à ce moyen de transport. Néanmoins, l’article 18 de la Convention et
-les articles 8, 48 à 53 et 55 des Règles uniformes demeurent applicables.
+dispositions relatives à la responsabilité du chemin de fer en cas de mort et de blessures de voyageurs sont applicables aux dommages visés à l’art. 26, § 1, causés par
+un accident en relation avec l’exploitation ferroviaire survenu pendant que le voyageur séjourne dans lesdits véhicules, qu’il y entre ou qu’il en sort.
 
 36
 
 Transports internationaux – Conv.
 
 0.742.403.1
+
+Pour l’application de l’alinéa ci-dessus, on entend par «Etat sur le territoire duquel
+l’accident survenu au voyageur s’est produit», l’Etat dont le ferry-boat bat le pavillon.
+§ 3. Lorsque, par suite de circonstances exceptionnelles, le chemin de fer se trouve
+dans l’obligation d’interrompre provisoirement son exploitation et transporte ou fait
+transporter les voyageurs par un autre moyen de transport, il est responsable d’après
+le droit afférent à ce moyen de transport. Néanmoins, l’art. 18 de la Convention et
+les art. 8, 48 à 53 et 55 des Règles uniformes demeurent applicables.
 
 Chapitre II
 Responsabilité du chemin de fer pour les bagages
@@ -1947,8 +2015,7 @@ de bagages est responsable de l’exécution du transport sur le parcours total 
 la livraison.
 § 2. Chaque chemin de fer subséquent, par le fait même de la prise en charge des
 bagages, participe au contrat de transport et assume les obligations qui en résultent,
-sans préjudice des dispositions de l’article 51, § 3 concernant le chemin de fer de
-destination.
+sans préjudice des dispositions de l’art. 51, § 3 concernant le chemin de fer de destination.
 Art. 35
 
 Etendue de la responsabilité
@@ -1976,33 +2043,34 @@ Art. 36
 
 Charge de la preuve
 
-§ 1. La preuve que la perte, l’avarie ou le retard à la livraison, a eu pour cause un
-des faits prévus à l’article 35, § 2, incombe au chemin de fer.
+§ 1. La preuve que la perte, l’avarie ou le retard à la livraison a eu pour cause un des
+faits prévus à l’art. 35, § 2, incombe au chemin de fer.
 § 2. Lorsque le chemin de fer établit que la perte ou l’avarie a pu résulter, étant
 donné les circonstances de fait, d’un ou de plusieurs des risques particuliers prévus à
-l’article 35, § 3, il y a présomption qu’elle en résulte. L’ayant droit conserve toutefois le droit de prouver que le dommage n’a pas eu pour cause, totalement ou partiellement, l’un de ces risques.
-Art. 37
-
-Présomption de perte des bagages
-
-§ 1. L’ayant droit peut, sans avoir à fournir d’autres preuves, considérer un colis
-comme perdu quand il n’a pas été livré ou tenu à sa disposition dans les quatorze
-jours qui suivent la demande de livraison présentée conformément à l’article 23, § 3.
-
 37
 
 0.742.403.1
 
 Chemin de fer
 
+l’art. 35, § 3, il y a présomption qu’elle en résulte. L’ayant droit conserve toutefois
+le droit de prouver que le dommage n’a pas eu pour cause, totalement ou partiellement, l’un de ces risques.
+Art. 37
+
+Présomption de perte des bagages
+
+§ 1. L’ayant droit peut, sans avoir à fournir d’autres preuves, considérer un colis
+comme perdu quand il n’a pas été livré ou tenu à sa disposition dans les quatorze
+jours qui suivent la demande de livraison présentée conformément à l’art. 23, § 3.
 § 2. Si un colis réputé perdu est retrouvé au cours de l’année qui suit la demande de
 livraison, le chemin de fer doit aviser l’ayant droit, lorsque son adresse est connue
 ou peut être découverte.
-§ 3. Dans les trente jours qui suivent la réception de cet avis, l’ayant droit peut exiger que le colis lui soit livré à l’une des gares du parcours. Dans ce cas, il doit payer
-les frais afférents au transport du colis depuis la gare de départ jusqu’à celle où a
-lieu la livraison et restituer l’indemnité reçue, déduction faite des frais qui auraient
-été compris dans cette indemnité. Néanmoins, il conserve ses droits à indemnité
-pour retard à la livraison prévus à l’article 40.
+§ 3. Dans les trente jours qui suivent la réception de cet avis, l’ayant droit peut
+exiger que le colis lui soit livré à l’une des gares du parcours. Dans ce cas, il doit
+payer les frais afférents au transport du colis depuis la gare de départ jusqu’à celle
+où a lieu la livraison et restituer l’indemnité reçue, déduction faite des frais qui
+auraient été compris dans cette indemnité. Néanmoins, il conserve ses droits à
+indemnité pour retard à la livraison prévus à l’article 40.
 § 4. Si le colis retrouvé n’a pas été réclamé dans le délai prévu au § 3 ou si le colis
 est retrouvé plus d’un an après la demande de livraison, le chemin de fer en dispose
 conformément aux lois et règlements de l’Etat dont il relève.
@@ -2036,10 +2104,16 @@ autres dommages-intérêts, une indemnité équivalente à la dépréciation des
 § 2. L’indemnité ne peut excéder:
 a)
 
+38
+
 si la totalité des bagages est dépréciée par l’avarie, le montant qu’elle aurait
 atteint en cas de perte totale;
 
+Transports internationaux – Conv.
+
 b)
+
+0.742.403.1
 
 si une partie seulement des bagages est dépréciée par l’avarie, le montant
 qu’elle aurait atteint en cas de perte de la partie dépréciée.
@@ -2048,21 +2122,15 @@ Art. 40
 
 Indemnité en cas de retard à la livraison
 
-§ 1. En cas de retard à la livraison des bagages, le chemin de fer doit payer, par période indivisible de vingt-quatre heures à compter de la demande de livraison, mais
-avec un maximum de quatorze jours:
-
-38
-
-Transports internationaux – Conv.
-
-0.742.403.1
-
+§ 1. En cas de retard à la livraison des bagages, le chemin de fer doit payer, par
+période indivisible de vingt-quatre heures à compter de la demande de livraison,
+mais avec un maximum de quatorze jours:
 a)
 
 si l’ayant droit prouve qu’un dommage, y compris une avarie, en est résulté,
 une indemnité égale au montant du dommage jusqu’à un maximum de
-0,40 unité de compte par kilogramme de masse brute des bagages ou de 7
-unités de compte par colis, livrés en retard;
+0,40 unité de compte par kilogramme de masse brute des bagages ou de
+7 unités de compte par colis, livrés en retard;
 
 b)
 
@@ -2071,14 +2139,14 @@ forfaitaire de 0,07 unité de compte par kilogramme de masse brute des bagages o
 
 Le mode d’indemnisation, par kilogramme ou par colis, est déterminé par les tarifs
 internationaux.
-§ 2. En cas de perte totale des bagages, l’indemnité prévue au § 1 ne peut se cumuler avec celle de l’article 38.
+§ 2. En cas de perte totale des bagages, l’indemnité prévue au § 1 ne peut se cumuler avec celle de l’art. 38.
 § 3. En cas de perte partielle des bagages, l’indemnité prévue au § 1 est payée pour
 la partie non perdue.
-§ 4. En cas d’avarie des bagages ne résultant pas du retard à la livraison,
-l’indemnité prévue au § 1 se cumule, s’il y a lieu, avec celle de l’article 39.
-§ 5. En aucun cas, le cumul de l’indemnité prévue au § 1 avec celles des articles 38
-et 39 ne peut donner lieu au paiement d’une indemnité supérieure à celle qui serait
-due en cas de perte totale des bagages.
+§ 4. En cas d’avarie des bagages ne résultant pas du retard à la livraison, l’indemnité
+prévue au § 1 se cumule, s’il y a lieu, avec celle de l’art. 39.
+§ 5. En aucun cas, le cumul de l’indemnité prévue au § 1 avec celles des art. 38 et
+39 ne peut donner lieu au paiement d’une indemnité supérieure à celle qui serait due
+en cas de perte totale des bagages.
 Art. 4124
 
 Véhicules automobiles accompagnés
@@ -2087,17 +2155,13 @@ Véhicules automobiles accompagnés
 ou de retard à la livraison d’un véhicule automobile accompagné, le chemin de fer
 doit payer, lorsque l’ayant droit prouve qu’un dommage en est résulté, une indemnité dont le montant ne peut excéder le prix de transport du véhicule.
 § 2. Si l’ayant droit renonce au contrat de transport, en cas de retard dans le chargement pour une cause imputable au chemin de fer, le prix de transport du véhicule
-et des voyageurs est remboursé à l’ayant droit. En outre, celui-ci peut réclamer, lorsqu’il prouve qu’un dommage est résulté de ce retard, une indemnité dont le montant
-ne peut excéder le prix de transport du véhicule.
+et des voyageurs est remboursé à l’ayant droit. En outre, celui-ci peut réclamer,
+lorsqu’il prouve qu’un dommage est résulté de ce retard, une indemnité dont le
+montant ne peut excéder le prix de transport du véhicule.
 § 3. En cas de perte totale ou partielle d’un véhicule, l’indemnité à payer à l’ayant
 droit pour le dommage prouvé est calculée d’après la valeur usuelle du véhicule et
 ne peut excéder 8000 unités de compte. Une remorque avec ou sans chargement est
 considérée comme un véhicule.
-§ 4. En ce qui concerne les objets laissés dans le véhicule, le chemin de fer n’est
-responsable que du dommage causé par sa faute. L’indemnité totale à payer ne peut
-excéder 1000 unités de compte.
-En ce qui concerne les objets laissés sur le véhicule, le chemin de fer n’est pas responsable.
-§ 5. Les autres dispositions concernant la responsabilité pour les bagages sont également applicables au transport des véhicules automobiles accompagnés.
 24
 
 Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
@@ -2108,6 +2172,13 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
 
 Chemin de fer
 
+§ 4. En ce qui concerne les objets laissés dans le véhicule, le chemin de fer n’est
+responsable que du dommage causé par sa faute. L’indemnité totale à payer ne peut
+excéder 1000 unités de compte.
+En ce qui concerne les objets laissés sur le véhicule, le chemin de fer n’est pas responsable.
+§ 5. Les autres dispositions concernant la responsabilité pour les bagages sont
+également applicables au transport des véhicules automobiles accompagnés.
+
 Chapitre III
 Dispositions communes relatives à la responsabilité
 Art. 4225
@@ -2115,22 +2186,24 @@ Art. 4225
 Indemnité en cas de dol ou de faute lourde
 
 Lorsque le dommage résulte d’un dol ou d’une faute lourde imputable au chemin de
-fer, les dispositions des articles 30, 31 et 38 à 41 des Règles uniformes ou celles
-prévues par le droit national, qui limitent les indemnités à un montant déterminé, ne
+fer, les dispositions des art. 30, 31 et 38 à 41 des Règles uniformes ou celles prévues
+par le droit national, qui limitent les indemnités à un montant déterminé, ne
 s’appliquent pas.
-En cas de faute lourde, l’indemnité pour perte, avarie ou retard à la livraison des bagages est toutefois limitée au double des maxima prévus aux articles 38 à 41.
+En cas de faute lourde, l’indemnité pour perte, avarie ou retard à la livraison des
+bagages est toutefois limitée au double des maxima prévus aux art. 38 à 41.
 Art. 4326
 
 Intérêts de l’indemnité
 
 § 1. L’ayant droit peut demander des intérêts de l’indemnité, calculés à raison de
-cinq pour cent l’an, à partir du jour de la réclamation prévue à l’article 49 ou, s’il
-n’y a pas eu de réclamation, du jour de la demande en justice.
-§ 2. Toutefois, pour les indemnités dues en vertu des articles 27 et 28, les intérêts ne
+cinq pour cent l’an, à partir du jour de la réclamation prévue à l’art. 49 ou, s’il n’y a
+pas eu de réclamation, du jour de la demande en justice.
+§ 2. Toutefois, pour les indemnités dues en vertu des art. 27 et 28, les intérêts ne
 courent que du jour où les faits qui ont servi à la détermination de leur montant se
 sont produits, si ce jour est postérieur à celui de la réclamation ou de la demande en
 justice.
-§ 3. En ce qui concerne les bagages, les intérêts ne sont dus que si l’indemnité excède 8 unités de compte par bulletin de bagages.
+§ 3. En ce qui concerne les bagages, les intérêts ne sont dus que si l’indemnité
+excède 8 unités de compte par bulletin de bagages.
 § 4. En ce qui concerne les bagages, si l’ayant droit ne remet pas au chemin de fer,
 dans un délai convenable qui lui est fixé, les pièces justificatives nécessaires pour la
 liquidation définitive de la réclamation, les intérêts ne courent pas entre l’expiration
@@ -2139,19 +2212,11 @@ Art. 44
 
 Responsabilité en cas d’accident nucléaire
 
-Le chemin de fer est déchargé de la responsabilité qui lui incombe en vertu des Règles uniformes lorsque le dommage a été causé par un accident nucléaire et qu’en
+Le chemin de fer est déchargé de la responsabilité qui lui incombe en vertu des
+Règles uniformes lorsque le dommage a été causé par un accident nucléaire et qu’en
 application des lois et règlements d’un Etat réglant la responsabilité dans le domaine
-de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre personne qui lui est substituée est responsable de ce dommage.
-Art. 45
-
-Responsabilité du chemin de fer pour ses agents
-
-Le chemin de fer est responsable de ses agents et des autres personnes qu’il emploie
-pour l’exécution du transport.
-Toutefois, si à la demande d’un voyageur, ces agents et autres personnes rendent des
-services qui n’incombent pas au chemin de fer, ils sont considérés comme agissant
-pour le compte du voyageur auquel ils rendent ces services.
-
+de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre personne
+qui lui est substituée est responsable de ce dommage.
 25
 26
 
@@ -2162,24 +2227,36 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
 
 Transports internationaux – Conv.
 
-Art. 46
+Art. 45
 
 0.742.403.1
+
+Responsabilité du chemin de fer pour ses agents
+
+Le chemin de fer est responsable de ses agents et des autres personnes qu’il emploie
+pour l’exécution du transport.
+Toutefois, si à la demande d’un voyageur, ces agents et autres personnes rendent des
+services qui n’incombent pas au chemin de fer, ils sont considérés comme agissant
+pour le compte du voyageur auquel ils rendent ces services.
+Art. 46
 
 Autres actions
 
 Dans tous les cas où les Règles uniformes s’appliquent, toute action en responsabilité, à quelque titre que ce soit, ne peut être exercée contre le chemin de fer que dans
 les conditions et limitations desdites Règles.
 Il en est de même pour toute action exercée contre les agents et autres personnes
-dont le chemin de fer répond en vertu de l’article 45.
+dont le chemin de fer répond en vertu de l’art. 45.
 Art. 47
 
 Dispositions spéciales
 
-§ 1. Sous réserve de l’article 41, la responsabilité du chemin de fer pour le dommage causé par le retard ou la suppression d’un train ou par une correspondance
-manquée reste soumise aux lois et règlements de l’Etat où le fait s’est produit.
-§ 2. Sous réserve de l’article 26, le chemin de fer n’est responsable que du dommage causé par sa faute, en ce qui concerne les objets et les animaux dont la surveillance incombe au voyageur conformément à l’article 15, § 5 et les objets que le
-voyageur a sur lui.
+§ 1. Sous réserve de l’art. 41, la responsabilité du chemin de fer pour le dommage
+causé par le retard ou la suppression d’un train ou par une correspondance manquée
+reste soumise aux lois et règlements de l’Etat où le fait s’est produit.
+§ 2. Sous réserve de l’art. 26, le chemin de fer n’est responsable que du dommage
+causé par sa faute, en ce qui concerne les objets et les animaux dont la surveillance
+incombe au voyageur conformément à l’art. 15, § 5 et les objets que le voyageur a
+sur lui.
 § 3. Les autres articles du Titre III et le Titre IV ne sont pas applicables aux cas des
 §§ 1 et 2.
 
@@ -2198,15 +2275,16 @@ Une copie de ce procès-verbal doit être remise gratuitement à l’ayant droit
 demander que l’état et la masse des bagages ainsi que la cause et le montant du
 dommage soient constatés par un expert nommé par les parties ou par voie judiciaire. La procédure est soumise aux lois et règlements de l’Etat où la constatation a
 lieu.
-§ 3. En cas de perte de colis, l’ayant droit doit, pour faciliter les recherches du chemin de fer, donner une description aussi exacte que possible des colis perdus.
 
 41
 
 0.742.403.1
 
-Art. 49
-
 Chemin de fer
+
+§ 3. En cas de perte de colis, l’ayant droit doit, pour faciliter les recherches du
+chemin de fer, donner une description aussi exacte que possible des colis perdus.
+Art. 49
 
 Réclamations
 
@@ -2215,8 +2293,8 @@ de blessures de voyageurs doivent être adressées par écrit à l’un des chem
 suivants:
 a)
 
-le chemin de fer responsable; si selon l’article 26, § 4, deux chemins de fer
-sont responsables à l’un d’eux;
+le chemin de fer responsable; si selon l’art. 26, § 4, deux chemins de fer sont
+responsables à l’un d’eux;
 
 b)
 
@@ -2233,41 +2311,44 @@ autant que le siège social de ce chemin de fer est situé sur le territoire d�
 Etat membre.
 
 § 2. Les autres réclamations relatives au contrat de transport doivent être adressées
-par écrit au chemin de fer désigné à l’article 51, §§ 2 et 3.
+par écrit au chemin de fer désigné à l’art. 51, §§ 2 et 3.
 Lors du règlement de la réclamation, le chemin de fer peut exiger la restitution des
 billets ou des bulletins de bagages.
 § 3. Le droit de présenter une réclamation appartient aux personnes qui ont le droit
-d’actionner le chemin de fer en vertu de l’article 50.
+d’actionner le chemin de fer en vertu de l’art. 50.
 § 4. Les billets, bulletins de bagages et autres pièces que l’ayant droit juge utile de
-joindre à la réclamation doivent être présentés soit en originaux, soit en copies, celles-ci dûment légalisées si le chemin de fer le demande.
+joindre à la réclamation doivent être présentés soit en originaux, soit en copies,
+celles-ci dûment légalisées si le chemin de fer le demande.
 Art. 50
 
 Personnes qui peuvent actionner le chemin de fer
 
 L’action judiciaire contre le chemin de fer appartient à celui qui produit le billet ou
-le bulletin de bagages, suivant le cas, ou qui, à défaut, justifie de son droit d’une autre manière.
+le bulletin de bagages, suivant le cas, ou qui, à défaut, justifie de son droit d’une
+autre manière.
 Art. 51
 
 Chemins de fer qui peuvent être actionnés
 
 § 1. L’action judiciaire fondée sur la responsabilité du chemin de fer en cas de mort
-et de blessures de voyageurs ne peut être exercée que contre le chemin de fer responsable, au sens de l’article 26, § 4. En cas de coexploitation par deux chemins de
-fer, le demandeur a le choix entre eux.
+et de blessures de voyageurs ne peut être exercée que contre le chemin de fer responsable, au sens de l’art. 26, § 4. En cas de coexploitation par deux chemins de fer,
+le demandeur a le choix entre eux.
 § 2. L’action judiciaire en répétition d’une somme payée en vertu du contrat de
 transport peut être exercée contre le chemin de fer qui a perçu cette somme ou contre
 celui au profit duquel elle a été perçue.
 § 3. Les autres actions judiciaires qui naissent du contrat de transport peuvent être
 exercées contre le chemin de fer de départ, le chemin de fer de destination ou contre
 celui sur lequel s’est produit le fait générateur de l’action.
-Le chemin de fer de destination peut être actionné, même s’il n’a pas reçu les bagages.
-§ 4. Si le demandeur a le choix entre plusieurs chemins de fer, son droit d’option
-s’éteint dès que l’action est intentée contre l’un d’eux.
+
 42
 
 Transports internationaux – Conv.
 
 0.742.403.1
 
+Le chemin de fer de destination peut être actionné, même s’il n’a pas reçu les bagages.
+§ 4. Si le demandeur a le choix entre plusieurs chemins de fer, son droit d’option
+s’éteint dès que l’action est intentée contre l’un d’eux.
 § 5. L’action judiciaire peut être exercée contre un chemin de fer autre que ceux
 visés aux §§ 2 et 3, lorsqu’elle est présentée comme demande reconventionnelle ou
 comme exception dans l’instance relative à une demande principale fondée sur le
@@ -2296,8 +2377,8 @@ blessures de voyageurs
 § 1. Toute action de l’ayant droit fondée sur la responsabilité du chemin de fer en
 cas de mort et de blessures de voyageurs est éteinte s’il ne signale pas l’accident
 survenu au voyageur, dans les trois mois à compter de la connaissance du dommage,
-à l’un des chemins de fer auxquels une réclamation peut être présentée selon l’article
-49, § 1.27
+à l’un des chemins de fer auxquels une réclamation peut être présentée selon
+l’art. 49, § 1.27
 Lorsque l’ayant droit signale verbalement l’accident au chemin de fer, celui-ci doit
 lui délivrer une attestation de cet avis verbal.
 § 2. Toutefois, l’action n’est pas éteinte si:
@@ -2307,20 +2388,17 @@ lui délivrer une attestation de cet avis verbal.
 a)
 
 dans le délai prévu au § 1, l’ayant droit a présenté une réclamation auprès de
-l’un des chemins de fer désignés à l’article 49, § 1;
+l’un des chemins de fer désignés à l’art. 49, § 1;
 
 b)
 
-dans le délai prévu au § 1, le chemin de fer responsable ou si, selon l’article 26, § 4, deux chemins de fer sont responsables, l’un d’eux, a eu connaissance, par une autre voie, de l’accident survenu au voyageur;
+dans le délai prévu au § 1, le chemin de fer responsable ou si, selon l’art. 26,
+§ 4, deux chemins de fer sont responsables, l’un d’eux, a eu connaissance,
+par une autre voie, de l’accident survenu au voyageur;
 
 c)
 
 l’accident n’a pas été signalé ou a été signalé tardivement, à la suite de circonstances qui ne sont pas imputables à l’ayant droit;
-
-d)
-
-l’ayant droit prouve que l’accident a eu pour cause une faute du chemin de
-fer
 
 Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
 
@@ -2328,9 +2406,14 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
 
 0.742.403.1
 
-Art. 54
-
 Chemin de fer
+
+d)
+
+l’ayant droit prouve que l’accident a eu pour cause une faute du chemin de
+fer
+
+Art. 54
 
 Extinction de l’action née du contrat de transport des bagages
 
@@ -2341,24 +2424,24 @@ livraison.
 a)
 
 en cas de perte partielle ou d’avarie, si
-1° la perte ou l’avarie a été constatée avant la réception des bagages par
-l’ayant droit conformément à l’article 48;
-2° la constatation qui aurait dû être faite conformément à l’article 48 n’a
-été omise que par la faute du chemin de fer;
+1. la perte ou l’avarie a été constatée avant la réception des bagages par
+l’ayant droit conformément à l’art. 48;
+2. la constatation qui aurait dû être faite conformément à l’art. 48 n’a été
+omise que par la faute du chemin de fer;
 
 b)
 
-en cas de dommage non apparent dont l’existence est constatée après la réception des bagages par l’ayant droit, si celui-ci
-1° demande la constatation conformément à l’article 48 immédiatement
-après la découverte du dommage et au plus tard dans les trois jours qui
-suivent la réception des bagages, et
-2° prouve, en outre, que le dommage s’est produit entre l’acceptation au
+en cas de dommage non apparent dont l’existence est constatée après la
+réception des bagages par l’ayant droit, si celui-ci
+1. demande la constatation conformément à l’art. 48 immédiatement après
+la découverte du dommage et au plus tard dans les trois jours qui suivent la réception des bagages, et
+2. prouve, en outre, que le dommage s’est produit entre l’acceptation au
 transport et la livraison;
 
 c)
 
 en cas de retard à la livraison, si l’ayant droit a, dans les vingt et un jours,
-fait valoir ses droits auprès de l’un des chemins de fer désignés à l’article 51,
+fait valoir ses droits auprès de l’un des chemins de fer désignés à l’art. 51,
 § 3;
 
 d)
@@ -2393,14 +2476,9 @@ b)
 sur un cas de fraude.28
 
 § 3. La prescription prévue au § 2 court pour l’action:
-a)
-
 28
 
 44
-
-en indemnité pour perte totale: du quatorzième jour qui suit l’expiration du
-délai prévu à l’article 23, § 3;
 
 Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
 
@@ -2408,10 +2486,15 @@ Transports internationaux – Conv.
 
 0.742.403.1
 
+a)
+
+en indemnité pour perte totale: du quatorzième jour qui suit l’expiration du
+délai prévu à l’art. 23, § 3;
+
 b)
 
-en indemnité pour perte partielle, avarie ou retard à la livraison: du jour où
-la livraison a eu lieu;
+en indemnité pour perte partielle, avarie ou retard à la livraison: du jour où la
+livraison a eu lieu;
 
 c)
 
@@ -2432,16 +2515,17 @@ l’expiration de la validité du billet.
 
 Le jour indiqué comme point de départ de la prescription n’est jamais compris dans
 le délai.
-§ 4. En cas de réclamation adressée au chemin de fer conformément à l’article 49
-avec les pièces justificatives nécessaires, la prescription est suspendue jusqu’au jour
-où le chemin de fer rejette la réclamation par écrit et restitue les pièces. En cas d’acceptation partielle de la réclamation, la prescription reprend son cours pour la partie
+§ 4. En cas de réclamation adressée au chemin de fer conformément à l’art. 49 avec
+les pièces justificatives nécessaires, la prescription est suspendue jusqu’au jour où le
+chemin de fer rejette la réclamation par écrit et restitue les pièces. En cas d’acceptation partielle de la réclamation, la prescription reprend son cours pour la partie
 de la réclamation qui reste litigieuse. La preuve de la réception de la réclamation ou
-de la réponse et celle de la restitution des pièces sont à la charge de la partie qui invoque ce fait.
+de la réponse et celle de la restitution des pièces sont à la charge de la partie qui
+invoque ce fait.
 Les réclamations ultérieures ayant le même objet ne suspendent pas la prescription.
 § 5. L’action prescrite ne peut plus être exercée, même sous forme d’une demande
 reconventionnelle ou d’une exception.
-§ 6. Sous réserve des dispositions qui précèdent, la suspension et l’interruption de
-la prescription sont réglées par le droit national.
+§ 6. Sous réserve des dispositions qui précèdent, la suspension et l’interruption de la
+prescription sont réglées par le droit national.
 
 Titre V
 Rapports des chemins de fer entre eux
@@ -2455,25 +2539,25 @@ Art. 57
 
 Recours en cas de perte ou d’avarie
 
-§ 1. Le chemin de fer qui a payé une indemnité pour perte totale ou partielle ou
-pour avarie de bagages, en vertu des Règles uniformes, a un droit de recours contre
-les chemins de fer ayant participé au transport conformément aux dispositions suivantes:
+§ 1. Le chemin de fer qui a payé une indemnité pour perte totale ou partielle ou pour
+avarie de bagages, en vertu des Règles uniformes, a un droit de recours contre les
+chemins de fer ayant participé au transport conformément aux dispositions suivantes:
 a)
 
 le chemin de fer qui a causé le dommage en est seul responsable;
 
-b)
-
-lorsque le dommage a été causé par plusieurs chemins de fer, chacun d’eux
-répond du dommage qu’il a causé; si la distinction est impossible,
-l’indemnité est répartie entre eux conformément au c);
 45
 
 0.742.403.1
 
-c)
-
 Chemin de fer
+
+b)
+
+lorsque le dommage a été causé par plusieurs chemins de fer, chacun d’eux
+répond du dommage qu’il a causé; si la distinction est impossible, l’indemnité est répartie entre eux conformément au c);
+
+c)
 
 s’il ne peut être prouvé que le dommage a été causé par un ou plusieurs chemins de fer, l’indemnité est répartie entre tous les chemins de fer ayant participé au transport, à l’exception de ceux qui prouvent que le dommage n’a
 pas été causé sur leurs lignes; la répartition est faite proportionnellement aux
@@ -2481,19 +2565,19 @@ distances kilométriques d’application des tarifs.
 
 § 2. Dans le cas d’insolvabilité de l’un de ces chemins de fer, la part lui incombant
 et non payée par lui est répartie entre tous les autres chemins de fer ayant participé
-au transport, proportionnellement aux distances kilométriques d’application des tarifs.
+au transport, proportionnellement aux distances kilométriques d’application des
+tarifs.
 Art. 58
 
 Recours en cas de retard à la livraison
 
-L’article 57 est applicable en cas d’indemnité payée pour retard à la livraison. Si
-celui-ci a été causé par plusieurs chemins de fer, l’indemnité est répartie entre ces
-chemins de fer proportionnellement à la durée du retard sur leurs lignes respectives.
+L’art. 57 est applicable en cas d’indemnité payée pour retard à la livraison. Si celuici a été causé par plusieurs chemins de fer, l’indemnité est répartie entre ces chemins de fer proportionnellement à la durée du retard sur leurs lignes respectives.
 Art. 59
 
 Procédure de recours
 
-§ 1. Le bien-fondé du paiement effectué par le chemin de fer exerçant l’un des recours prévus aux articles 57 et 58 ne peut être contesté par le chemin de fer contre
+§ 1. Le bien-fondé du paiement effectué par le chemin de fer exerçant l’un des
+recours prévus aux art. 57 et 58 ne peut être contesté par le chemin de fer contre
 lequel le recours est exercé, lorsque l’indemnité a été fixée judiciairement et que ce
 dernier chemin de fer, dûment assigné, a été mis à même d’intervenir au procès. Le
 juge saisi de l’action principale fixe les délais impartis pour la signification de l’assignation et pour l’intervention.
@@ -2514,17 +2598,19 @@ exclusivement compétente pour toutes les actions en recours.
 § 2. Lorsque l’action doit être intentée contre plusieurs chemins de fer, le chemin de
 fer demandeur a le droit de choisir, entre les juridictions compétentes en vertu du
 § 1, celle devant laquelle il porte sa demande.
-Art. 61
-
-Accords au sujet des recours
-
-Les chemins de fer peuvent déroger par des accords aux dispositions de recours réciproques de ce Titre, à l’exception de celle de l’article 59, § 5.
 
 46
 
 Transports internationaux – Conv.
 
+Art. 61
+
 0.742.403.1
+
+Accords au sujet des recours
+
+Les chemins de fer peuvent déroger par des accords aux dispositions de recours
+réciproques de ce Titre, à l’exception de celle de l’art. 59, § 5.
 
 Titre VI
 Dispositions exceptionnelles
@@ -2553,10 +2639,10 @@ Art. 1
 
 Champ d’application
 
-§ 1. Sous réserve des exceptions prévues à l’article 2, les Règles uniformes s’appliquent à tous les envois de marchandises remis au transport avec une lettre de voiture
+§ 1. Sous réserve des exceptions prévues à l’art. 2, les Règles uniformes s’appliquent à tous les envois de marchandises remis au transport avec une lettre de voiture
 directe établie pour un parcours empruntant les territoires d’au moins deux Etats et
-comprenant exclusivement des lignes inscrites sur la liste prévue aux articles 3 et 10
-de la Convention.30
+comprenant exclusivement des lignes inscrites sur la liste prévue aux art. 3 et 10 de
+la Convention.30
 § 2. Dans les Règles uniformes, le terme «gare» couvre: les gares ferroviaires, les
 ports des services de navigation et tous autres établissements des entreprises de
 transport, ouverts au public pour l’exécution du contrat de transport.
@@ -2564,8 +2650,9 @@ Art. 2
 
 Exceptions du champ d’application
 
-§ 1. Les envois dont la gare expéditrice et la gare destinataire sont situées sur le territoire d’un même Etat et qui n’empruntent le territoire d’un autre Etat qu’en transit
-ne sont pas soumis aux Règles uniformes:
+§ 1. Les envois dont la gare expéditrice et la gare destinataire sont situées sur le
+territoire d’un même Etat et qui n’empruntent le territoire d’un autre Etat qu’en
+transit ne sont pas soumis aux Règles uniformes:
 a)
 
 si les lignes par lesquelles s’effectue le transit sont exclusivement exploitées
@@ -2584,8 +2671,8 @@ Art. 3
 
 Obligation de transporter
 
-§ 1. Le chemin de fer est tenu d’effectuer, aux conditions des Règles uniformes,
-tout transport de marchandises par wagons complets, pourvu que:
+§ 1. Le chemin de fer est tenu d’effectuer, aux conditions des Règles uniformes, tout
+transport de marchandises par wagons complets, pourvu que:
 a)
 
 29
@@ -2668,12 +2755,10 @@ d)
 les matières et objets exclus du transport en vertu du Règlement concernant
 le transport international ferroviaire des marchandises dangereuses (RID),
 Annexe I aux Règles uniformes, sous réserve des dérogations prévues à
-l’article 5, § 2.
-
+l’art. 5, § 2.
 49
 
 0.742.403.1
-
 Art. 5
 
 Chemin de fer
@@ -2683,32 +2768,37 @@ Objets admis au transport sous condition
 § 1. Sont admis au transport sous condition:
 a)
 
-les matières et objets admis au transport aux conditions du RID ou des accords et des clauses tarifaires prévus au § 2;
+les matières et objets admis au transport aux conditions du RID ou des
+accords et des clauses tarifaires prévus au § 2;
 
 b)
 
-les transports funéraires, les véhicules de chemin de fer roulant sur leurs propres roues, les animaux vivants, les envois dont le transport présente des
-difficultés particulières en raison de leurs dimensions, de leur masse ou de
-leur conditionnement: aux conditions des dispositions complémentaires;
-celles-ci peuvent déroger aux Règles uniformes.
+les transports funéraires, les véhicules de chemin de fer roulant sur leurs propres roues, les animaux vivants, les envois dont le transport présente des difficultés particulières en raison de leurs dimensions, de leur masse ou de leur
+conditionnement: aux conditions des dispositions complémentaires; celles-ci
+peuvent déroger aux Règles uniformes.
 Les animaux vivants doivent être accompagnés d’un convoyeur fourni par
 l’expéditeur. Un convoyeur n’est toutefois pas exigé lorsque cela est prévu
 dans les tarifs internationaux ou lorsque les chemins de fer participant au
-transport y ont renoncé à la demande de l’expéditeur; dans ce cas, sauf convention contraire, le chemin de fer est déchargé de sa responsabilité pour
+transport y ont renoncé à la demande de l’expéditeur; dans ce cas, sauf
+convention contraire, le chemin de fer est déchargé de sa responsabilité pour
 toute perte ou avarie qui résulte d’un risque que l’escorte avait pour but
 d’éviter.
 
 § 2. Deux ou plusieurs Etats, par des accords, ou deux ou plusieurs chemins de fer,
 par des clauses tarifaires, peuvent convenir des conditions auxquelles doivent satisfaire certaines matières ou certains objets exclus du transport par le RID, pour être
 néanmoins admis.
-Les Etats ou les chemins de fer peuvent, dans les mêmes formes, rendre moins rigoureuses les conditions d’admission prévues par le RID.
-Ces accords et clauses tarifaires doivent être publiés et communiqués à l’Office central, qui les notifie aux Etats.
+Les Etats ou les chemins de fer peuvent, dans les mêmes formes, rendre moins
+rigoureuses les conditions d’admission prévues par le RID.
+Ces accords et clauses tarifaires doivent être publiés et communiqués à l’Office
+central, qui les notifie aux Etats.
 Art. 6
 
 Tarifs. Accords particuliers
 
-§ 1. Le prix de transport et les frais accessoires sont calculés conformément aux tarifs légalement en vigueur et dûment publiés dans chaque Etat, valables au moment
-de la conclusion du contrat de transport, même si le prix de transport est calculé séparément sur différentes sections du parcours.
+§ 1. Le prix de transport et les frais accessoires sont calculés conformément aux
+tarifs légalement en vigueur et dûment publiés dans chaque Etat, valables au
+moment de la conclusion du contrat de transport, même si le prix de transport est
+calculé séparément sur différentes sections du parcours.
 § 2. Les tarifs doivent contenir toutes les conditions spéciales applicables au transport, notamment les éléments nécessaires au calcul du prix de transport et des frais
 accessoires et, le cas échéant, les conditions de conversion des monnaies.
 Les conditions des tarifs ne peuvent déroger aux Règles uniformes que si celles-ci le
@@ -2729,12 +2819,14 @@ La publication des mesures prises en vertu du premier et du deuxième alinéa n�
 pas obligatoire.
 § 5. Les tarifs internationaux peuvent être déclarés obligatoirement applicables en
 trafic international, à l’exclusion des tarifs intérieurs.
-L’application d’un tarif international peut être subordonnée à sa revendication expresse dans la lettre de voiture.
+L’application d’un tarif international peut être subordonnée à sa revendication
+expresse dans la lettre de voiture.
 § 6. Les tarifs et les modifications de tarifs sont considérés comme dûment publiés
 au moment où le chemin de fer en met tous les détails à la disposition des usagers.
 La publication des tarifs internationaux n’est obligatoire que dans les Etats dont les
 chemins de fer participent à ces tarifs comme réseau de départ ou de destination.
-§ 7. Les majorations de prix des tarifs internationaux et autres dispositions qui auraient pour effet de rendre plus rigoureuses les conditions de transport prévues par
+§ 7. Les majorations de prix des tarifs internationaux et autres dispositions qui
+auraient pour effet de rendre plus rigoureuses les conditions de transport prévues par
 ces tarifs entrent en vigueur au plus tôt quinze jours après leur publication, sauf dans
 les cas suivants:
 a)
@@ -2744,11 +2836,11 @@ total, les délais de publication de ce tarif intérieur sont applicables
 
 b)
 
-si les majorations des prix d’un tarif international sont consécutives à un relèvement général des prix des tarifs intérieurs d’un chemin de fer participant,
-elles entrent en vigueur le lendemain de leur publication, à condition que
-l’adaptation des prix du tarif international qu’entraîne ce relèvement ait été
-annoncée au moins quinze jours à l’avance; cette annonce ne peut toutefois
-pas être antérieure à la date de la publication du relèvement des prix des tarifs intérieurs en cause;
+si les majorations des prix d’un tarif international sont consécutives à un
+relèvement général des prix des tarifs intérieurs d’un chemin de fer participant, elles entrent en vigueur le lendemain de leur publication, à condition
+que l’adaptation des prix du tarif international qu’entraîne ce relèvement ait
+été annoncée au moins quinze jours à l’avance; cette annonce ne peut toutefois pas être antérieure à la date de la publication du relèvement des prix des
+tarifs intérieurs en cause;
 
 c)
 
@@ -2758,11 +2850,13 @@ si des erreurs manifestes doivent être rectifiées, ces modifications et rectif
 § 8. Dans les Etats où il n’existe pas d’obligation de publier certains tarifs, ni de les
 appliquer à tous les usagers aux mêmes conditions, les dispositions de cet article ne
 font pas règle dans la mesure où elles comportent une telle obligation.
-§ 9. Le chemin de fer ne peut percevoir, en sus du prix de transport et des frais accessoires prévus par les tarifs, aucune somme autre que les dépenses faites par lui.
+§ 9. Le chemin de fer ne peut percevoir, en sus du prix de transport et des frais
+accessoires prévus par les tarifs, aucune somme autre que les dépenses faites par lui.
 Ces dépenses doivent être dûment constatées et décomptées à part sur la lettre de
 voiture, avec toutes justifications utiles. Quand ces justifications ont été fournies par
-des pièces jointes à la lettre de voiture et si le paiement des dépenses correspondantes incombe à l’expéditeur, ces pièces ne sont pas livrées au destinataire avec la lettre de voiture, mais sont remises à l’expéditeur avec le compte de frais mentionné à
-l’article 15, § 7.
+des pièces jointes à la lettre de voiture et si le paiement des dépenses correspondantes incombe à l’expéditeur, ces pièces ne sont pas livrées au destinataire avec la
+lettre de voiture, mais sont remises à l’expéditeur avec le compte de frais mentionné
+à l’art. 15, § 7.
 Art. 7
 
 Unité de compte. Cours de conversion ou
@@ -2810,7 +2904,8 @@ Art. 8
 Dispositions spéciales à certains transports
 
 § 1. Pour le transport des wagons de particuliers, des dispositions spéciales sont
-prévues par le Règlement concernant le transport international ferroviaire des wagons de particuliers (RIP), Annexe II aux Règles uniformes.
+prévues par le Règlement concernant le transport international ferroviaire des
+wagons de particuliers (RIP), Annexe II aux Règles uniformes.
 § 2. Pour le transport des conteneurs, des dispositions spéciales sont prévues par le
 Règlement concernant le transport international ferroviaire des conteneurs (RICo),
 Annexe III aux Règles uniformes.
@@ -2862,9 +2957,8 @@ Art. 9
 
 Dispositions complémentaires
 
-§ 1. Deux ou plusieurs Etats ou deux ou plusieurs chemins de fer peuvent établir
-des dispositions complémentaires pour l’exécution des Règles uniformes. Elles ne
-peuvent déroger aux Règles uniformes que si celles-ci le prévoient expressément.
+§ 1. Deux ou plusieurs Etats ou deux ou plusieurs chemins de fer peuvent établir des
+dispositions complémentaires pour l’exécution des Règles uniformes. Elles ne peuvent déroger aux Règles uniformes que si celles-ci le prévoient expressément.
 § 2. Les dispositions complémentaires sont mises en vigueur et publiées dans les
 formes prévues par les lois et règlements de chaque Etat. Les dispositions complémentaires et leur mise en vigueur sont communiquées à l’Office central.
 Art. 10
@@ -2887,10 +2981,8 @@ constatée par l’apposition sur la lettre de voiture et, le cas échéant, sur
 complémentaire, du timbre de la gare expéditrice ou de l’indication de la machine
 comptable, portant la date de l’acceptation.
 § 2. Le traitement conforme au § 1 doit avoir lieu immédiatement après la remise au
-transport de la totalité de la marchandise faisant l’objet de la lettre de voiture et,
-dans la mesure où les prescriptions en vigueur à la gare expéditrice le prévoient, le
-paiement des frais que l’expéditeur prend à sa charge ou le dépôt d’une garantie
-conformément à l’article 15, § 7.
+transport de la totalité de la marchandise faisant l’objet de la lettre de voiture et, dans
+la mesure où les prescriptions en vigueur à la gare expéditrice le prévoient, le paiement des frais que l’expéditeur prend à sa charge ou le dépôt d’une garantie conformément à l’art. 15, § 7.
 § 3. Après l’apposition du timbre ou de l’indication de la machine comptable, la
 lettre de voiture fait preuve de la conclusion et du contenu du contrat de transport.
 
@@ -2907,8 +2999,8 @@ portées sur la lettre de voiture relatives à la masse de la marchandise ou au 
 des colis ne font preuve contre le chemin de fer que si ce dernier a vérifié cette
 masse ou ce nombre et l’a constaté sur la lettre de voiture. Le cas échéant, ces inscriptions peuvent être prouvées par d’autres moyens.
 S’il est évident qu’aucun manque effectif ne correspond à la différence de masse ou
-de nombre des colis par rapport aux inscriptions portées sur la lettre de voiture, celles-ci ne font pas preuve contre le chemin de fer. Il en est notamment ainsi lorsque le
-wagon est remis au destinataire avec des sceaux d’origine intacts.
+de nombre des colis par rapport aux inscriptions portées sur la lettre de voiture,
+celles-ci ne font pas preuve contre le chemin de fer. Il en est notamment ainsi lorsque le wagon est remis au destinataire avec des sceaux d’origine intacts.
 § 5. Le chemin de fer doit certifier sur le duplicata de la lettre de voiture, par l’apposition du timbre à date ou de l’indication de la machine comptable, la réception de
 la marchandise et la date de l’acceptation au transport, avant de restituer ce duplicata
 à l’expéditeur.
@@ -2928,10 +3020,10 @@ prescrire, dans les tarifs, l’emploi d’une lettre de voiture de modèle simp
 Pour certains trafics avec des pays qui n’ont pas adhéré à la présente Convention, les
 tarifs peuvent prévoir le recours à une procédure spéciale.
 § 3. La lettre de voiture doit être imprimée dans deux ou éventuellement trois langues, dont l’une au moins doit être choisie parmi les langues de travail de l’Organisation.
-Les tarifs internationaux peuvent déterminer la langue dans laquelle doivent être rédigées les inscriptions portées sur la lettre de voiture par l’expéditeur. A défaut, elles
-doivent l’être dans une des langues officielles de l’Etat de départ et une traduction
-dans une des langues de travail de l’Organisation doit être jointe, à moins que les
-inscriptions ne soient rédigées dans une de ces langues.
+Les tarifs internationaux peuvent déterminer la langue dans laquelle doivent être
+rédigées les inscriptions portées sur la lettre de voiture par l’expéditeur. A défaut,
+elles doivent l’être dans une des langues officielles de l’Etat de départ et une traduction dans une des langues de travail de l’Organisation doit être jointe, à moins que
+les inscriptions ne soient rédigées dans une de ces langues.
 Les inscriptions portées sur la lettre de voiture par l’expéditeur doivent être rédigées
 en caractères latins, sauf dérogations prévues par les dispositions complémentaires
 ou les tarifs internationaux.
@@ -2977,19 +3069,22 @@ pour les marchandises dont le chargement incombe à l’expéditeur;
 
 g)
 
-l’énumération détaillée des pièces requises par les douanes ou d’autres autorités administratives, jointes à la lettre de voiture ou mentionnées comme tenues à la disposition du chemin de fer dans une gare désignée ou dans un
+l’énumération détaillée des pièces requises par les douanes ou d’autres autorités administratives, jointes à la lettre de voiture ou mentionnées comme
+tenues à la disposition du chemin de fer dans une gare désignée ou dans un
 bureau de douane ou de toute autre autorité;
 
 h)
 
 le nom et l’adresse de l’expéditeur; une seule personne physique ou autre
-sujet de droit doit être inscrit comme expéditeur; si les prescriptions en vigueur à la gare expéditrice l’exigent, l’expéditeur doit ajouter à son nom et à
-son adresse sa signature manuscrite, imprimée ou apposée au moyen d’un
+sujet de droit doit être inscrit comme expéditeur; si les prescriptions en
+vigueur à la gare expéditrice l’exigent, l’expéditeur doit ajouter à son nom et
+à son adresse sa signature manuscrite, imprimée ou apposée au moyen d’un
 timbre.
 
 Les prescriptions en vigueur à la gare expéditrice déterminent, pour l’ensemble du
 parcours, les notions de «wagon complet» et d’«envoi de détail».
-§ 2. La lettre de voiture doit, s’il y a lieu, contenir toutes les autres inscriptions prévues par les Règles uniformes. Elle ne peut comporter d’autres inscriptions que si
+§ 2. La lettre de voiture doit, s’il y a lieu, contenir toutes les autres inscriptions
+prévues par les Règles uniformes. Elle ne peut comporter d’autres inscriptions que si
 elles sont imposées ou admises par les lois et règlements d’un Etat, les dispositions
 complémentaires ou les tarifs, et ne sont pas contraires aux Règles uniformes.
 § 3. Toutefois, l’expéditeur peut insérer dans l’emplacement de la lettre de voiture
@@ -3030,8 +3125,9 @@ c)
 l’indication du paiement de tout ou partie des frais jusqu’à X (X désignant
 nommément le point où se fait la soudure des tarifs des pays limitrophes).
 
-§ 3. Le chemin de fer ne peut, hors les cas visés à l’article 3, §§ 4 et 5 et à l’article 33, § 1, effectuer le transport par un itinéraire différent de celui prescrit par
-l’expéditeur qu’à la double condition:
+§ 3. Le chemin de fer ne peut, hors les cas visés à l’art. 3, §§ 4 et 5 et à l’art. 33, § 1,
+effectuer le transport par un itinéraire différent de celui prescrit par l’expéditeur qu’à
+la double condition:
 a)
 
 que les formalités exigées par les douanes ou d’autres autorités administratives, ainsi que les soins spéciaux à donner à la marchandise, aient toujours
@@ -3057,7 +3153,7 @@ fer doit choisir l’itinéraire ou les tarifs qui lui paraissent les plus avant
 l’expéditeur.
 § 7. Le chemin de fer n’est responsable du dommage résultant du choix effectué
 conformément au § 6 qu’en cas de dol ou de faute lourde.
-§ 8. . . .
+§ 8. ...
 Art. 15
 
 Paiement des frais
@@ -3065,39 +3161,41 @@ Paiement des frais
 § 1. Les frais (prix de transport, frais accessoires, droits de douane et autres frais
 survenant à partir de l’acceptation au transport jusqu’à la livraison) sont payés soit
 par l’expéditeur, soit par le destinataire, conformément aux dispositions ci-dessous.
-Pour l’application de ces dispositions, sont considérés comme prix de transport les
-droits qui, d’après le tarif applicable, doivent être ajoutés aux prix résultant des barèmes ou aux prix exceptionnels lors du calcul du prix de transport.
+
 56
 
 Transports internationaux – Conv.
 
 0.742.403.1
 
+Pour l’application de ces dispositions, sont considérés comme prix de transport les
+droits qui, d’après le tarif applicable, doivent être ajoutés aux prix résultant des
+barèmes ou aux prix exceptionnels lors du calcul du prix de transport.
 § 2. L’expéditeur qui prend à sa charge la totalité ou une partie des frais doit l’indiquer dans la lettre de voiture en utilisant l’une des mentions suivantes:
 a)
 
-1°
-2°
+1.
+2.
 
-3°
-
-4°
+3.
+4.
 
 «franco de port», s’il prend à sa charge uniquement le prix du transport;
-«franco de port y compris . . .», s’il prend à sa charge des frais en sus du
+«franco de port y compris ...», s’il prend à sa charge des frais en sus du
 prix de transport: il doit désigner exactement ces frais: les adjonctions,
 qui ne peuvent concerner que des frais accessoires ou autres frais survenant à partir de l’acceptation au transport jusqu’à la livraison, ainsi
-que les sommes perçues par les douanes ou d’autres autorités administratives, ne doivent pas avoir pour effet de diviser le montant total
-d’une même catégorie de frais (par exemple le montant total des droits
-de douane et des autres sommes à payer à la douane, la taxe sur la valeur ajoutée étant considérée comme une catégorie séparée);
+que les sommes perçues par les douanes ou d’autres autorités administratives, ne doivent pas avoir pour effet de diviser le montant total d’une
+même catégorie de frais (par exemple le montant total des droits de
+douane et des autres sommes à payer à la douane, la taxe sur la valeur
+ajoutée étant considérée comme une catégorie séparée);
 «franco de port jusqu’à X» (X désignant nommément le point où se fait
 la soudure des tarifs des pays limitrophes), s’il prend à sa charge le prix
 de transport jusqu’à X;
-«franco de port y compris . . . jusqu’à X» (X désignant nommément le
+«franco de port y compris ... jusqu’à X» (X désignant nommément le
 point où se fait la soudure des tarifs des pays limitrophes), s’il prend à
 sa charge des frais en sus du prix de transport jusqu’à X, à l’exclusion
 de tous frais se rapportant au pays ou au chemin de fer subséquent; les
-dispositions du 2° sont applicables par analogie:
+dispositions du ch. 2 sont applicables par analogie:
 
 b)
 
@@ -3106,34 +3204,40 @@ frais accessoires, droits de douane et autres frais);
 
 c)
 
-«franco pour . . .», s’il prend à sa charge une somme déterminée; sauf dispositions contraires dans les tarifs, cette somme doit être exprimée dans la
-monnaie du pays de départ.
+«franco pour ...», s’il prend à sa charge une somme déterminée; sauf dispositions contraires dans les tarifs, cette somme doit être exprimée dans la monnaie du pays de départ.
 
 Les frais accessoires et autres frais qui, selon les prescriptions en vigueur à la gare
 expéditrice, doivent être calculés pour tout le parcours intéressé, ainsi que la taxe
-d’intérêt à la livraison prévue à l’article 16, § 2, sont toujours payés en totalité par
-l’expéditeur en cas de paiement des frais selon a) 4°.
+d’intérêt à la livraison prévue à l’art. 16, § 2, sont toujours payés en totalité par
+l’expéditeur en cas de paiement des frais selon a) 4.
 § 3. Les tarifs internationaux peuvent prescrire, en matière de paiement des frais,
 l’emploi exclusif de certaines mentions indiquées au § 2 ou l’emploi d’autres mentions.
 § 4. Les frais que l’expéditeur n’a pas pris à sa charge sont considérés comme mis à
-la charge du destinataire. Toutefois, les frais sont toujours à la charge de l’expéditeur lorsque le destinataire n’a pas retiré la lettre de voiture, ni fait valoir ses droits
-conformément à l’article 28, § 4, ni modifié le contrat de transport conformément à
-l’article 31.
-§ 5. Les frais accessoires, tels que droits de stationnement, de magasinage, de pesage, dont la perception résulte d’un fait imputable au destinataire ou d’une demande qu’il a présentée, sont toujours payés par lui.
-§ 6. Le chemin de fer expéditeur peut exiger de l’expéditeur l’avance des frais lorsqu’il s’agit de marchandises qui, d’après son appréciation, sont sujettes à prompte
-détérioration ou qui, à cause de leur valeur minime ou de leur nature, ne lui garantissent pas suffisamment le paiement des frais.
+la charge du destinataire. Toutefois, les frais sont toujours à la charge de l’expéditeur
+lorsque le destinataire n’a pas retiré la lettre de voiture, ni fait valoir ses droits
+conformément à l’art. 28, § 4, ni modifié le contrat de transport conformément à
+l’art. 31.
+§ 5. Les frais accessoires, tels que droits de stationnement, de magasinage, de
+pesage, dont la perception résulte d’un fait imputable au destinataire ou d’une
+demande qu’il a présentée, sont toujours payés par lui.
+
 57
 
 0.742.403.1
 
 Chemin de fer
 
+§ 6. Le chemin de fer expéditeur peut exiger de l’expéditeur l’avance des frais
+lorsqu’il s’agit de marchandises qui, d’après son appréciation, sont sujettes à
+prompte détérioration ou qui, à cause de leur valeur minime ou de leur nature, ne lui
+garantissent pas suffisamment le paiement des frais.
 § 7. Si le montant des frais que l’expéditeur prend à sa charge ne peut être fixé
 exactement au moment de la remise au transport, ces frais sont portés sur un bulletin
 d’affranchissement, qui doit faire l’objet d’un règlement de compte avec
 l’expéditeur au plus tard trente jours après l’expiration du délai de livraison. Le
-chemin de fer peut exiger à titre de garantie le dépôt contre reçu d’une somme représentant approximativement les frais. Un compte de frais détaillé dressé d’après les
-indications du bulletin d’affranchissement est délivré à l’expéditeur contre restitution du reçu.
+chemin de fer peut exiger à titre de garantie le dépôt contre reçu d’une somme
+représentant approximativement les frais. Un compte de frais détaillé dressé d’après
+les indications du bulletin d’affranchissement est délivré à l’expéditeur contre restitution du reçu.
 § 8. La gare expéditrice doit spécifier, dans la lettre de voiture et dans le duplicata,
 les frais perçus en port payé, sauf si les prescriptions en vigueur à ladite gare disposent que ces frais ne doivent être spécifiés que dans le duplicata. Dans le cas prévu
 au § 7, ces frais ne doivent être spécifiés ni dans la lettre de voiture, ni dans le duplicata.
@@ -3157,22 +3261,22 @@ prévoir des exceptions.
 trente jours à partir de ce versement; des intérêts à cinq pour cent l’an sont dus à
 dater de l’expiration de ce délai.
 § 3. Si la marchandise a été livrée, en tout ou en partie, au destinataire sans encaissement préalable du remboursement, le chemin de fer doit payer à l’expéditeur le
-montant du dommage jusqu’à concurrence du montant du remboursement, sauf recours contre le destinataire.
+montant du dommage jusqu’à concurrence du montant du remboursement, sauf
+recours contre le destinataire.
 § 4. L’envoi contre remboursement donne lieu à la perception d’une taxe fixée par
 les tarifs; cette taxe est due même si le remboursement est annulé ou diminué par
-une modification du contrat de transport conformément à l’article 30, § 1.
+une modification du contrat de transport conformément à l’art. 30, § 1.
 § 5. Les débours ne sont admis qu’en application des prescriptions en vigueur à la
 gare expéditrice.
-§ 6. Le montant du remboursement et celui des débours doivent être inscrits en
-chiffres sur la lettre de voiture.
-
 58
 
 Transports internationaux – Conv.
 
-Art. 1831
-
 0.742.403.1
+
+§ 6. Le montant du remboursement et celui des débours doivent être inscrits en
+chiffres sur la lettre de voiture.
+Art. 1831
 
 Responsabilité pour les inscriptions portées sur la lettre de voiture
 
@@ -3193,7 +3297,8 @@ sur la lettre de voiture.
 l’emballer de telle sorte qu’elle soit préservée de perte totale ou partielle et d’avarie
 en cours de transport et qu’elle ne risque pas de porter dommage aux personnes, au
 matériel ou aux autres marchandises.
-L’emballage doit, en outre, être conforme aux prescriptions en vigueur à la gare expéditrice.
+L’emballage doit, en outre, être conforme aux prescriptions en vigueur à la gare
+expéditrice.
 § 3. Si l’expéditeur ne s’est pas conformé au § 2, le chemin de fer peut soit refuser
 la marchandise, soit exiger que l’expéditeur reconnaisse, sur la lettre de voiture,
 l’absence d’emballage ou l’état défectueux de l’emballage en donnant une description exacte de celui-ci.
@@ -3202,7 +3307,7 @@ par le chemin de fer. A défaut d’inscription portée sur la lettre de voiture
 de l’absence d’emballage ou de son état défectueux incombe au chemin de fer.
 § 5. Les dispositions complémentaires ou les tarifs règlent le marquage des colis par
 l’expéditeur.
-§ 6. . . .
+§ 6. ...
 Art. 20
 
 Remise au transport et chargement de la marchandise
@@ -3212,8 +3317,6 @@ prescriptions en vigueur à la gare expéditrice.
 § 2. Le chargement incombe soit au chemin de fer, soit à l’expéditeur, selon les
 prescriptions en vigueur à la gare expéditrice, à moins que les Règles uniformes ne
 contiennent d’autres dispositions ou que la lettre de voiture ne mentionne une convention spéciale entre l’expéditeur et le chemin de fer.
-Lorsque le chargement incombe à l’expéditeur, celui-ci doit respecter la limite de
-charge. Si les lignes empruntées comportent des limites de charge différentes, la limite la plus faible est valable pour le parcours total. Les dispositions indiquant les
 31
 
 Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
@@ -3224,17 +3327,24 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
 
 Chemin de fer
 
+Lorsque le chargement incombe à l’expéditeur, celui-ci doit respecter la limite de
+charge. Si les lignes empruntées comportent des limites de charge différentes, la
+limite la plus faible est valable pour le parcours total. Les dispositions indiquant les
 limites de charge à observer sont publiées dans les mêmes formes que les tarifs. Le
 chemin de fer indique à l’expéditeur, à sa demande, la limite de charge à observer.
-§ 3. L’expéditeur est responsable de toutes les conséquences d’un chargement défectueux effectué par lui et doit notamment réparer le dommage subi de ce fait par le
-chemin de fer. Toutefois, l’article 15 s’applique au paiement des frais occasionnés
+§ 3. L’expéditeur est responsable de toutes les conséquences d’un chargement
+défectueux effectué par lui et doit notamment réparer le dommage subi de ce fait par
+le chemin de fer. Toutefois, l’art. 15 s’applique au paiement des frais occasionnés
 par la réfection d’un chargement défectueux. La preuve du chargement défectueux
 incombe au chemin de fer.
-§ 4. Les marchandises doivent être transportées en wagons couverts, en wagons découverts, en wagons découverts bâchés ou en wagons spéciaux aménagés, selon les
-tarifs internationaux, à moins que les Règles uniformes ne contiennent d’autres dispositions à cet égard. S’il n’y a pas de tarifs internationaux ou s’ils ne contiennent
+§ 4. Les marchandises doivent être transportées en wagons couverts, en wagons
+découverts, en wagons découverts bâchés ou en wagons spéciaux aménagés, selon
+les tarifs internationaux, à moins que les Règles uniformes ne contiennent d’autres
+dispositions à cet égard. S’il n’y a pas de tarifs internationaux ou s’ils ne contiennent
 pas de dispositions à ce sujet, les prescriptions en vigueur à la gare expéditrice sont
 valables pour tout le parcours.
-§ 5. L’apposition des sceaux sur les wagons est régie par les prescriptions en vigueur à la gare expéditrice.
+§ 5. L’apposition des sceaux sur les wagons est régie par les prescriptions en
+vigueur à la gare expéditrice.
 L’expéditeur doit inscrire sur la lettre de voiture le nombre et la désignation des
 sceaux qu’il appose sur les wagons.
 Art. 21
@@ -3256,20 +3366,20 @@ Si l’envoi ne répond pas aux inscriptions portées sur la lettre de voiture o
 dispositions relatives au transport des marchandises admises sous condition n’ont
 pas été respectées, les frais occasionnés par la vérification grèvent la marchandise, à
 moins qu’ils n’aient été payés immédiatement.
+
+60
+
+Transports internationaux – Conv.
+
 Art. 22
+
+0.742.403.1
 
 Constatation de la masse et du nombre des colis.
 
 § 1. Les prescriptions en vigueur dans chaque Etat déterminent les conditions dans
 lesquelles le chemin de fer doit constater la masse de la marchandise ou le nombre
 des colis, ainsi que la tare réelle des wagons.
-
-60
-
-Transports internationaux – Conv.
-
-0.742.403.1
-
 Le chemin de fer doit mentionner sur la lettre de voiture le résultat de ces constatations.
 § 2. Si un pesage opéré par le chemin de fer après la conclusion du contrat de transport fait apparaître une différence, la masse constatée par la gare expéditrice ou, à
 défaut, la masse déclarée par l’expéditeur reste déterminante pour le calcul du prix
@@ -3290,9 +3400,9 @@ Surcharge
 § 1. Quand la surcharge d’un wagon est constatée par la gare expéditrice ou par une
 gare intermédiaire, l’excédent de charge peut être retiré du wagon, même si aucune
 surtaxe ne doit être perçue. Le cas échéant, l’expéditeur ou, en cas de modification
-du contrat de transport conformément à l’article 31, le destinataire est invité sans
-délai à donner des instructions concernant l’excédent de charge.
-§ 2. Sans préjudice du paiement des surtaxes prévues à l’article 24, la surcharge est
+du contrat de transport conformément à l’art. 31, le destinataire est invité sans délai à
+donner des instructions concernant l’excédent de charge.
+§ 2. Sans préjudice du paiement des surtaxes prévues à l’art. 24, la surcharge est
 taxée, pour le parcours effectué, d’après le prix de transport appliqué au chargement
 principal. En cas de déchargement de l’excédent de charge, les frais de cette opération sont perçus d’après les tarifs du chemin de fer qui l’effectue.
 Si l’ayant droit prescrit d’expédier l’excédent de charge à la gare destinataire du
@@ -3301,7 +3411,8 @@ Art. 24
 
 Surtaxes
 
-§ 1. Sans préjudice du paiement de la différence du prix de transport et d’une indemnité pour dommage éventuel, le chemin de fer peut percevoir:
+§ 1. Sans préjudice du paiement de la différence du prix de transport et d’une
+indemnité pour dommage éventuel, le chemin de fer peut percevoir:
 a)
 
 une surtaxe égale à 1 unité de compte par kg de masse brute du colis entier:
@@ -3312,19 +3423,18 @@ objets admis au transport sous condition en vertu du RID, ou
 d’inobservation de ses conditions.
 Les dispositions complémentaires peuvent prévoir d’autres modes de calcul
 de la surtaxe, notamment une surtaxe forfaitaire pour les wagons de particuliers vides.
-
-b)
-
-une surtaxe égale à 5 unités de compte par 100 kg de masse excédant la limite de charge, lorsque le wagon a été chargé par l’expéditeur.
-
-§ 2. Les surtaxes grèvent la marchandise, quel que soit le lieu où ont été constatés
-les faits qui justifient leur perception.
 61
 
 0.742.403.1
+b)
 
 Chemin de fer
 
+une surtaxe égale à 5 unités de compte par 100 kg de masse excédant la
+limite de charge, lorsque le wagon a été chargé par l’expéditeur.
+
+§ 2. Les surtaxes grèvent la marchandise, quel que soit le lieu où ont été constatés
+les faits qui justifient leur perception.
 § 3. Le montant des surtaxes et le motif de leur perception doivent être mentionnés
 sur la lettre de voiture.
 § 4. Les dispositions complémentaires précisent les cas dans lesquels aucune surtaxe ne peut être perçue.
@@ -3335,7 +3445,8 @@ Fermeture par la douane
 
 § 1. L’expéditeur doit joindre à la lettre de voiture les pièces nécessaires à l’accomplissement, avant la livraison de la marchandise, des formalités exigées par les
 douanes ou d’autres autorités administratives. Ces pièces doivent concerner uniquement les marchandises faisant l’objet d’une même lettre de voiture, à moins que les
-prescriptions des douanes ou d’autres autorités administratives ou les tarifs n’en disposent autrement.
+prescriptions des douanes ou d’autres autorités administratives ou les tarifs n’en
+disposent autrement.
 Cependant, lorsque ces pièces ne sont pas jointes à la lettre de voiture ou si elles
 doivent être fournies par le destinataire, l’expéditeur doit inscrire sur la lettre de
 voiture la gare, le bureau de douane ou de toute autre autorité où les pièces respectives seront mises à la disposition du chemin de fer et où les formalités doivent être
@@ -3349,31 +3460,33 @@ du chemin de fer.
 Le chemin de fer est responsable, en cas de faute, des conséquences de la perte, du
 défaut d’utilisation ou de l’utilisation irrégulière des pièces énumérées sur la lettre
 de voiture qui accompagnent celle-ci, ou qui lui ont été confiées; toutefois,
-l’indemnité éventuelle ne doit jamais excéder celle prévue en cas de perte de la marchandise.
-§ 4. L’expéditeur doit se conformer aux prescriptions des douanes ou d’autres autorités administratives au sujet de l’emballage et du bâchage des marchandises.
-Si l’expéditeur n’a pas emballé ou bâché les marchandises conformément à ces prescriptions, le chemin de fer peut y pourvoir; les frais consécutifs grèvent la marchandise.
+l’indemnité éventuelle ne doit jamais excéder celle prévue en cas de perte de la
+marchandise.
+§ 4. L’expéditeur doit se conformer aux prescriptions des douanes ou d’autres
+autorités administratives au sujet de l’emballage et du bâchage des marchandises.
+Si l’expéditeur n’a pas emballé ou bâché les marchandises conformément à ces
+prescriptions, le chemin de fer peut y pourvoir; les frais consécutifs grèvent la marchandise.
 § 5. Le chemin de fer peut refuser les envois dont les sceaux apposés par les douanes ou d’autres autorités administratives sont endommagés ou défectueux.
-Art. 26
-
-Accomplissement des formalités administratives
-
-§ 1. En cours de route, les formalités exigées par les douanes ou d’autres autorités
-administratrives sont accomplies par le chemin de fer. Néanmoins, celui-ci peut en
-confier le soin à un mandataire.
 
 62
 
 Transports internationaux – Conv.
 
+Art. 26
+
 0.742.403.1
 
+Accomplissement des formalités administratives
+
+§ 1. En cours de route, les formalités exigées par les douanes ou d’autres autorités
+administratives sont accomplies par le chemin de fer. Néanmoins, celui-ci peut en
+confier le soin à un mandataire.
 § 2. Dans l’accomplissement de ces formalités, le chemin de fer répond de sa faute
 ou de celle de son mandataire; toutefois, l’indemnité éventuelle ne doit jamais excéder celle prévue en cas de perte de la marchandise.
-§ 3. L’expéditeur, par une inscription portée sur la lettre de voiture, ou le destinataire qui donne un ordre conformément à l’article 31, peut demander:
+§ 3. L’expéditeur, par une inscription portée sur la lettre de voiture, ou le destinataire qui donne un ordre conformément à l’art. 31, peut demander:
 a)
 
-d’assister lui-même à ces formalités ou de s’y faire représenter par un mandataire, pour fournir tous renseignements et formuler toutes observations
-utiles;
+d’assister lui-même à ces formalités ou de s’y faire représenter par un mandataire, pour fournir tous renseignements et formuler toutes observations utiles;
 
 b)
 
@@ -3382,7 +3495,8 @@ s’effectuer le permettent;
 
 c)
 
-de procéder au paiement des droits de douane et autres frais, lorsque luimême ou son mandataire assiste aux formalités ou les accomplit, dans la mesure où les lois et règlements de l’Etat où elles s’effectuent permettent ce
+de procéder au paiement des droits de douane et autres frais, lorsque luimême ou son mandataire assiste aux formalités ou les accomplit, dans la
+mesure où les lois et règlements de l’Etat où elles s’effectuent permettent ce
 paiement.
 
 Ni l’expéditeur, ni le destinataire qui a le droit de disposition, ni leur mandataire ne
@@ -3391,18 +3505,26 @@ peuvent prendre possession de la marchandise.
 les prescriptions en vigueur ne permettent pas de les accomplir, ou bien s’il a prescrit, pour ces formalités, tout autre mode de procéder qui ne peut pas être exécuté, le
 chemin de fer opère de la façon qui lui paraît être la plus favorable aux intérêts de
 l’ayant droit et fait connaître à l’expéditeur les mesures prises.
-Si l’expéditeur a utilisé dans la lettre de voiture une mention d’affranchissement englobant les droits de douane, le chemin de fer peut accomplir les formalités douanières à son choix soit en cours de route, soit à la gare destinataire.
+Si l’expéditeur a utilisé dans la lettre de voiture une mention d’affranchissement
+englobant les droits de douane, le chemin de fer peut accomplir les formalités
+douanières à son choix soit en cours de route, soit à la gare destinataire.
 § 5. Sous réserve de l’exception prévue au § 4, deuxième alinéa, le destinataire peut
 accomplir les formalités douanières à la gare destinataire pourvue d’un bureau de
 douane, si le dédouanement à l’arrivée est demandé dans la lettre de voiture ou si, en
 l’absence de cette demande, la marchandise arrive sous régime de douane. Le destinataire peut également accomplir ces formalités à la gare destinataire non pourvue
-d’un bureau de douane, si les lois et règlements de l’Etat le permettent ou s’il y a
-une autorisation préalable du chemin de fer et de la douane. L’exercice de l’un de
-ces droits implique le paiement préalable des frais grevant la marchandise.
+d’un bureau de douane, si les lois et règlements de l’Etat le permettent ou s’il y a une
+autorisation préalable du chemin de fer et de la douane. L’exercice de l’un de ces
+droits implique le paiement préalable des frais grevant la marchandise.
 Toutefois, le chemin de fer peut procéder conformément au § 4 si le destinataire n’a
 pas retiré la lettre de voiture dans le délai prévu par les prescriptions en vigueur à la
 gare destinataire.
+
+63
+
+0.742.403.1
 Art. 27
+
+Chemin de fer
 
 Délais de livraison
 
@@ -3410,13 +3532,6 @@ Délais de livraison
 fer participant au transport ou par les tarifs internationaux applicables depuis la gare
 expéditrice jusqu’à la gare destinataire. Pour certains trafics particuliers et sur certaines relations, ces délais peuvent également être établis sur la base des plans de
 transport applicables entre les chemins de fer intéressés, dans ce cas, il doivent être
-
-63
-
-0.742.403.1
-
-Chemin de fer
-
 repris dans des tarifs internationaux ou des conventions spéciales, qui prévoient
 éventuellement les dérogations aux §§ 3 à 9 ci-dessous.
 Tous ces délais ne peuvent être supérieurs à ceux résultant des paragraphes suivants.
@@ -3440,9 +3555,11 @@ délai de transport, par fraction indivisible de 200 km
 24 heures;
 24 heures.
 
-Toutes les distances se rapportent aux distances kilométriques d’application des tarifs.
+Toutes les distances se rapportent aux distances kilométriques d’application des
+tarifs.
 § 3. Le délai d’expédition n’est compté qu’une fois, quel que soit le nombre de
-chemins de fer empruntés. Le délai de transport est calculé sur la distance totale entre la gare expéditrice et la gare destinataire.
+chemins de fer empruntés. Le délai de transport est calculé sur la distance totale
+entre la gare expéditrice et la gare destinataire.
 § 4. Le chemin de fer peut fixer des délais supplémentaires d’une durée déterminée
 dans les cas suivants:
 a)
@@ -3474,10 +3591,13 @@ durée du séjour nécessité par:
 
 64
 
+Transports internationaux – Conv.
+
+0.742.403.1
+
 a)
 
-la vérification conforme aux articles 21 et 22, § 1, qui fait apparaître des
-différences par rapport aux inscriptions portées sur la lettre de voiture;
+la vérification conforme aux art. 21 et 22, § 1, qui fait apparaître des différences par rapport aux inscriptions portées sur la lettre de voiture;
 
 b)
 
@@ -3485,15 +3605,11 @@ l’accomplissement des formalités exigées par les douanes ou d’autres autor
 
 c)
 
-la modification du contrat de transport conformément aux articles 30 ou 31;
+la modification du contrat de transport conformément aux art. 30 ou 31;
 
 d)
 
 les soins spéciaux à donner à la marchandise;
-
-Transports internationaux – Conv.
-
-0.742.403.1
 
 e)
 
@@ -3535,7 +3651,8 @@ Art. 28
 Livraison
 
 § 1. Le chemin de fer doit remettre la lettre de voiture et livrer la marchandise au
-destinataire, à la gare destinataire, contre décharge et paiement des créances du chemin de fer mises à la charge du destinataire.
+destinataire, à la gare destinataire, contre décharge et paiement des créances du
+chemin de fer mises à la charge du destinataire.
 L’acceptation de la lettre de voiture oblige le destinataire à payer au chemin de fer le
 montant des créances mises à sa charge.
 § 2. Sont assimilés à la livraison au destinataire, lorsqu’ils sont effectués conformément aux prescriptions en vigueur à la gare destinataire:
@@ -3545,7 +3662,12 @@ la remise de la marchandise aux autorités de douane ou d’octroi dans leurs
 locaux d’expédition ou dans leurs entrepôts, lorsque ceux-ci ne se trouvent
 pas sous la garde du chemin de fer.
 
+65
+
+0.742.403.1
 b)
+
+Chemin de fer
 
 l’entreposage auprès du chemin de fer de la marchandise ou de son dépôt
 chez un commissionnaire-expéditeur ou dans un entrepôt public.
@@ -3556,20 +3678,16 @@ la marchandise ailleurs qu’à la gare destinataire, soit sur embranchement par
 soit à son domicile, soit dans un dépôt du chemin de fer. Si celui-ci remet ou fait
 remettre la marchandise sur un embranchement particulier, à domicile ou dans un
 dépôt, la livraison est réputée effectuée au moment de cette remise. Sauf convention
-
-65
-
-0.742.403.1
-
-Chemin de fer
-
 contraire entre le chemin de fer et l’utilisateur d’un embranchement particulier, les
 opérations effectuées par le chemin de fer, pour le compte et sous la direction de cet
 utilisateur, ne sont pas couvertes par le contrat de transport.
-§ 4. Après l’arrivée de la marchandise à la gare destinataire, le destinataire peut demander au chemin de fer de lui remettre la lettre de voiture et de lui livrer la marchandise.
+§ 4. Après l’arrivée de la marchandise à la gare destinataire, le destinataire peut
+demander au chemin de fer de lui remettre la lettre de voiture et de lui livrer la
+marchandise.
 Si la perte de la marchandise est établie ou si la marchandise n’est pas arrivée à
-l’expiration du délai prévu à l’article 39, § 1, le destinataire peut faire valoir en son
-propre nom, à l’encontre du chemin de fer, les droits qui résultent pour lui du contrat de transport.
+l’expiration du délai prévu à l’art. 39, § 1, le destinataire peut faire valoir en son
+propre nom, à l’encontre du chemin de fer, les droits qui résultent pour lui du contrat
+de transport.
 § 5. L’ayant droit peut refuser l’acceptation de la marchandise, même après réception de la lettre de voiture et paiement des frais, tant qu’il n’a pas été procédé aux
 vérifications qu’il a requises en vue de constater un dommage allégué.
 § 6. Pour le surplus, la livraison de la marchandise est effectuée conformément aux
@@ -3583,15 +3701,21 @@ Le moins-perçu n’est versé et le trop-perçu n’est restitué que s’ils e
 de compte par lettre de voiture. La restitution est effectuée d’office.
 § 2. Le paiement au chemin de fer des moins-perçus incombe à l’expéditeur si la
 lettre de voiture n’est pas retirée. Lorsque la lettre de voiture a été acceptée par le
-destinataire ou le contrat de transport modifié conformément à l’article 31, l’expéditeur n’est tenu au paiement d’un moins-perçu que dans la mesure où celui-ci porte
-sur les frais à sa charge en vertu de la mention d’affranchissement utilisée dans la
-lettre de voiture. Le complément du moins-perçu est à la charge du destinataire.
+destinataire ou le contrat de transport modifié conformément à l’art. 31, l’expéditeur
+n’est tenu au paiement d’un moins-perçu que dans la mesure où celui-ci porte sur les
+frais à sa charge en vertu de la mention d’affranchissement utilisée dans la lettre de
+voiture. Le complément du moins-perçu est à la charge du destinataire.
 § 3. Les sommes dues en vertu de cet article portent intérêt à cinq pour cent l’an à
-partir du jour de la réception de la mise en demeure de payer ou du jour de la réclamation prévue à l’article 53 ou, s’il n’y a eu ni mise en demeure ni réclamation, du
-jour de la demande en justice.
+partir du jour de la réception de la mise en demeure de payer ou du jour de la réclamation prévue à l’art. 53 ou, s’il n’y a eu ni mise en demeure ni réclamation, du jour
+de la demande en justice.
 Si l’ayant droit ne remet pas au chemin de fer, dans un délai convenable qui lui est
 fixé, les pièces justificatives nécessaires pour la liquidation définitive de la réclamation, les intérêts ne courent pas entre l’expiration du délai fixé et la remise effective
 des pièces.
+66
+
+Transports internationaux – Conv.
+
+0.742.403.1
 
 Titre III
 Modification du contrat de transport
@@ -3601,10 +3725,6 @@ Modification par l’expéditeur
 
 § 1. L’expéditeur peut, par des ordres ultérieurs, modifier le contrat de transport en
 prescrivant:
-66
-
-Transports internationaux – Conv.
-
 a)
 
 le retrait de la marchandise à la gare expéditrice,
@@ -3612,8 +3732,6 @@ le retrait de la marchandise à la gare expéditrice,
 b)
 
 l’arrêt de la marchandise en cours de route,
-
-0.742.403.1
 
 c)
 
@@ -3643,22 +3761,22 @@ l’augmentation, la diminution ou l’annulation d’un remboursement,
 i)
 
 la mise à sa charge de frais d’un envoi non affranchi ou l’augmentation de
-ceux pris en charge conformément à l’article 15, § 2.
+ceux pris en charge conformément à l’art. 15, § 2.
 
 Les tarifs du chemin de fer expéditeur peuvent prévoir que les ordres visés sous g) à
 i) ne sont pas admis.
 Les dispositions complémentaires ou les tarifs internationaux en vigueur entre les
-chemins de fer participant au transport peuvent admettre des ordres non énumérés
-ci-dessus.
+chemins de fer participant au transport peuvent admettre des ordres non énumérés cidessus.
 En aucun cas, les ordres ne doivent avoir pour effet de diviser l’envoi.
 § 2. Ces ordres doivent être donnés au moyen d’une déclaration, dans la forme
 prescrite par le chemin de fer.
 Cette déclaration doit être reproduite et signée par l’expéditeur sur le duplicata de la
-lettre de voiture, qui doit être présenté au chemin de fer. La signature peut être imprimée ou remplacée par le timbre de l’expéditeur.
+lettre de voiture, qui doit être présenté au chemin de fer. La signature peut être
+imprimée ou remplacée par le timbre de l’expéditeur.
 Tout ordre donné dans une forme autre que celle prescrite est nul.
-§ 3. Si le chemin de fer donne suite aux ordres de l’expéditeur sans exiger la présentation du duplicata, alors que ce dernier a été transmis au destinataire, le chemin
-de fer est responsable envers celui-ci du dommage en résultant. Toutefois,
-l’indemnité éventuelle ne doit jamais excéder celle prévue en cas de perte de la marchandise.
+§ 3. Si le chemin de fer donne suite aux ordres de l’expéditeur sans exiger la présentation du duplicata, alors que ce dernier a été transmis au destinataire, le chemin de
+fer est responsable envers celui-ci du dommage en résultant. Toutefois, l’indemnité
+éventuelle ne doit jamais excéder celle prévue en cas de perte de la marchandise.
 § 4. Le droit pour l’expéditeur, même en possession du duplicata de la lettre de
 voiture, de modifier le contrat de transport s’éteint dans les cas où le destinataire:
 a)
@@ -3671,22 +3789,19 @@ a accepté la marchandise;
 
 c)
 
-a fait valoir ses droits conformément à l’article 28, §4;
-
-d)
-
-est autorisé, conformément à l’article 31, à donner des ordres, dès que
-l’envoi est entré dans le territoire douanier du pays de destination.
-
-A partir de ce moment, le chemin de fer doit se conformer aux ordres et aux instructions du destinataire.
-
+a fait valoir ses droits conformément à l’art. 28, §4;
 67
 
 0.742.403.1
-
-Art. 31
+d)
 
 Chemin de fer
+
+est autorisé, conformément à l’art. 31, à donner des ordres, dès que l’envoi
+est entré dans le territoire douanier du pays de destination.
+
+A partir de ce moment, le chemin de fer doit se conformer aux ordres et aux instructions du destinataire.
+Art. 31
 
 Modification par le destinataire
 
@@ -3714,11 +3829,10 @@ contraires des tarifs internationaux,
 
 e)
 
-l’accomplissement des formalités exigées par les douanes ou d’autres autorités administratives conformément à l’article 26, § 3.
+l’accomplissement des formalités exigées par les douanes ou d’autres autorités administratives conformément à l’art. 26, § 3.
 
 Les dispositions complémentaires ou les tarifs internationaux en vigueur entre les
-chemins de fer participant au transport peuvent admettre des ordres non énumérés
-ci-dessus.
+chemins de fer participant au transport peuvent admettre des ordres non énumérés cidessus.
 En aucun cas, les ordres ne doivent avoir pour effet de diviser l’envoi.
 Les ordres du destinataire ne sont exécutoires qu’après l’entrée de l’envoi dans le
 territoire douanier du pays de destination.
@@ -3737,31 +3851,32 @@ accepté la marchandise;
 
 c)
 
-fait valoir ses droits conformément à l’article 28, § 4;
+fait valoir ses droits conformément à l’art. 28, § 4;
 
 d)
 
 désigné conformément au § 1 c) une personne et que celle-ci a retiré la lettre
 de voiture, accepté la marchandise ou fait valoir ses droits conformément à
-l’article 28, § 4.
+l’art. 28, § 4.
 
 § 4. Si le destinataire a prescrit de livrer la marchandise à une autre personne, celleci n’est pas autorisée à modifier le contrat de transport.
+
+68
+
+Transports internationaux – Conv.
+
 Art. 32
+
+0.742.403.1
 
 Exécution des ordres ultérieurs
 
 § 1. Le chemin de fer ne peut refuser d’exécuter les ordres donnés conformément
-aux articles 30 et 31, ni en retarder l’exécution, sauf si:
+aux art. 30 et 31, ni en retarder l’exécution, sauf si:
 a)
-
-68
 
 elle n’est plus possible au moment où les ordres parviennent à la gare qui
 doit les exécuter;
-
-Transports internationaux – Conv.
-
-0.742.403.1
 
 b)
 
@@ -3775,15 +3890,16 @@ des douanes ou d’autres autorités administratives;
 d)
 
 la valeur de la marchandise, lorsqu’il s’agit d’un changement de la gare destinataire, ne couvre pas, selon l’appréciation du chemin de fer, tous les frais
-dont la marchandise sera grevée à l’arrivée à sa nouvelle destination, à
-moins que ces frais ne soient payés ou que leur paiement ne soit garanti immédiatement.
+dont la marchandise sera grevée à l’arrivée à sa nouvelle destination, à moins
+que ces frais ne soient payés ou que leur paiement ne soit garanti immédiatement.
 
 Celui qui a donné des ordres est avisé le plus tôt possible des empêchements à leur
 exécution.
-Si le chemin de fer n’est pas à même de prévoir ces empêchements, celui qui a donné des ordres supporte toutes les conséquences résultant du commencement de leur
-exécution.
+Si le chemin de fer n’est pas à même de prévoir ces empêchements, celui qui a
+donné des ordres supporte toutes les conséquences résultant du commencement de
+leur exécution.
 § 2. Les frais nés de l’exécution d’un ordre, à l’exception de ceux résultant d’une
-faute du chemin de fer, doivent être payés conformément à l’article 15.
+faute du chemin de fer, doivent être payés conformément à l’art. 15.
 § 3. Sous réserve du § 1, le chemin de fer est responsable, en cas de faute de sa part,
 des conséquences de l’inexécution d’un ordre ou de son exécution défectueuse.
 Toutefois, l’indemnité éventuelle ne doit jamais excéder celle prévue en cas de perte
@@ -3794,38 +3910,45 @@ Empêchement au transport
 
 § 1. En cas d’empêchement au transport, le chemin de fer décide s’il est préférable
 de transporter d’office la marchandise en modifiant l’itinéraire ou s’il convient, dans
-l’intérêt de l’expéditeur, de lui demander des instructions en lui fournissant les informations utiles dont le chemin de fer dispose.
+l’intérêt de l’expéditeur, de lui demander des instructions en lui fournissant les
+informations utiles dont le chemin de fer dispose.
 Sauf faute de sa part, le chemin de fer peut percevoir le prix du transport applicable
 par l’itinéraire emprunté et dispose des délais correspondants à ce dernier.
 § 2. Si la continuation du transport n’est pas possible, le chemin de fer demande des
-instructions à l’expéditeur. Cette demande n’est pas obligatoire dans les cas d’empêchements temporaires résultant des mesures prises en application de l’article 3, § 4.
+instructions à l’expéditeur. Cette demande n’est pas obligatoire dans les cas d’empêchements temporaires résultant des mesures prises en application de l’art. 3, § 4.
 § 3. L’expéditeur peut donner dans la lettre de voiture des instructions pour le cas
 où un empêchement au transport se présenterait.
-Si le chemin de fer estime que ces instructions ne peuvent être exécutées, il en demande de nouvelles.
-§ 4. Si les instructions de l’expéditeur modifient la désignation du destinataire ou de
-la gare destinataire ou sont données à la gare où se trouve la marchandise, l’expéditeur doit les inscrire sur le duplicata de la lettre de voiture et présenter celui-ci au
-chemin de fer.
-§ 5. Si le chemin de fer donne suite aux instructions de l’expéditeur sans exiger la
-présentation du duplicata, alors que ce dernier a été transmis au destinataire, le chemin de fer est responsable envers celui-ci du dommage en résultant. Toutefois,
+Si le chemin de fer estime que ces instructions ne peuvent être exécutées, il en
+demande de nouvelles.
+
 69
 
 0.742.403.1
 
 Chemin de fer
 
-l’indemnité éventuelle ne doit jamais excéder celle prévue en cas de perte de la marchandise.
-§ 6. Si l’expéditeur avisé d’un empêchement au transport ne donne pas, dans un délai raisonnable, des instructions exécutables, le chemin de fer procède conformément
-aux prescriptions relatives aux empêchements à la livraison en vigueur au lieu où la
-marchandise a été retenue.
-Si la marchandise a été vendue, le produit de la vente, déduction faite des frais grevant la marchandise, doit être tenu à la disposition de l’expéditeur. Si le produit est
-inférieur à ces frais, l’expéditeur doit payer la différence.
+§ 4. Si les instructions de l’expéditeur modifient la désignation du destinataire ou de
+la gare destinataire ou sont données à la gare où se trouve la marchandise, l’expéditeur doit les inscrire sur le duplicata de la lettre de voiture et présenter celui-ci au
+chemin de fer.
+§ 5. Si le chemin de fer donne suite aux instructions de l’expéditeur sans exiger la
+présentation du duplicata, alors que ce dernier a été transmis au destinataire, le
+chemin de fer est responsable envers celui-ci du dommage en résultant. Toutefois,
+l’indemnité éventuelle ne doit jamais excéder celle prévue en cas de perte de la
+marchandise.
+§ 6. Si l’expéditeur avisé d’un empêchement au transport ne donne pas, dans un
+délai raisonnable, des instructions exécutables, le chemin de fer procède conformément aux prescriptions relatives aux empêchements à la livraison en vigueur au lieu
+où la marchandise a été retenue.
+Si la marchandise a été vendue, le produit de la vente, déduction faite des frais
+grevant la marchandise, doit être tenu à la disposition de l’expéditeur. Si le produit
+est inférieur à ces frais, l’expéditeur doit payer la différence.
 § 7. Lorsque l’empêchement au transport cesse avant l’arrivée des instructions de
 l’expéditeur, la marchandise est acheminée sur sa destination sans attendre les instructions; l’expéditeur est prévenu le plus tôt possible.
-§ 8. Lorsque l’empêchement au transport intervient après que le destinataire a modifié le contrat de transport conformément à l’article 31, le chemin de fer doit aviser
-ce destinataire. Les §§ 1, 2, 6, 7 et 9 sont applicables par analogie.
+§ 8. Lorsque l’empêchement au transport intervient après que le destinataire a
+modifié le contrat de transport conformément à l’art.e 31, le chemin de fer doit
+aviser ce destinataire. Les §§ 1, 2, 6, 7 et 9 sont applicables par analogie.
 § 9. Sauf faute de sa part, le chemin de fer, en cas d’empêchement au transport, peut
 percevoir des droits de stationnement.
-§ 10. L’article 32 est applicable aux transports effectués conformément à l’article 33.
+§ 10. L’art. 32 est applicable aux transports effectués conformément à l’art. 33.
 Art. 34
 
 Empêchement à la livraison
@@ -3836,20 +3959,23 @@ en prévenir sans délai l’expéditeur pour lui demander des instructions.
 l’expéditeur à la gare destinataire, la marchandise est livrée au destinataire. L’expéditeur doit en être avisé sans délai.
 § 3. En cas de refus de la marchandise par le destinataire, l’expéditeur a le droit de
 donner des instructions, même s’il ne peut produire le duplicata de la lettre de voiture.
-§ 4. Par une inscription portée sur la lettre de voiture, l’expéditeur peut aussi demander que la marchandise lui soit renvoyée d’office s’il survient un empêchement à
-la livraison. En dehors de ce cas, son consentement exprès est nécessaire.
+§ 4. Par une inscription portée sur la lettre de voiture, l’expéditeur peut aussi
+demander que la marchandise lui soit renvoyée d’office s’il survient un empêchement à la livraison. En dehors de ce cas, son consentement exprès est nécessaire.
 § 5. Pour tout ce qui n’est pas prévu ci-dessus, le chemin de fer chargé de la livraison procède conformément aux prescriptions en vigueur au lieu de la livraison.
-Si la marchandise a été vendue, le produit de la vente, déduction faite des frais grevant la marchandise, doit être tenu à la disposition de l’expéditeur. Si le produit est
-inférieur à ces frais, l’expéditeur doit payer la différence.
-§ 6. Lorsque l’empêchement à la livraison intervient après que le destinataire a modifié le contrat de transport conformément à l’article 31, le chemin de fer doit aviser
-ce destinataire. Les §§ 1, 2 et 6 sont applicables par analogie.
-§ 7. L’article 32 est applicable aux transports effectués conformément à l’article 34.
 
 70
 
 Transports internationaux – Conv.
 
 0.742.403.1
+
+Si la marchandise a été vendue, le produit de la vente, déduction faite des frais
+grevant la marchandise, doit être tenu à la disposition de l’expéditeur. Si le produit
+est inférieur à ces frais, l’expéditeur doit payer la différence.
+§ 6. Lorsque l’empêchement à la livraison intervient après que le destinataire a
+modifié le contrat de transport conformément à l’art. 31, le chemin de fer doit aviser
+ce destinataire. Les §§ 1, 2 et 6 sont applicables par analogie.
+§ 7. L’art. 32 est applicable aux transports effectués conformément à l’art. 34.
 
 Titre IV
 Responsabilité
@@ -3862,17 +3988,19 @@ voiture, est responsable de l’exécution du transport sur le parcours total ju
 livraison.
 § 2. Chaque chemin de fer subséquent, par le fait même de la prise en charge de la
 marchandise avec la lettre de voiture, participe au contrat de transport, conformément aux stipulations de ce document, et assume les obligations qui en résultent,
-sans préjudice des dispositions de l’article 55, § 3 concernant le chemin de fer destinataire.
+sans préjudice des dispositions de l’art. 55, § 3 concernant le chemin de fer destinataire.
 Art. 36
 
 Etendue de la responsabilité
 
 § 1. Le chemin de fer est responsable du dommage résultant de la perte totale ou
-partielle et de l’avarie de la marchandise survenues à partir de l’acceptation au transport jusqu’à la livraison, ainsi que du dommage résultant du dépassement du délai
-de livraison.
+partielle et de l’avarie de la marchandise survenues à partir de l’acceptation au transport jusqu’à la livraison, ainsi que du dommage résultant du dépassement du délai de
+livraison.
 § 2. Le chemin de fer est déchargé de cette responsabilité si la perte, l’avarie ou le
-dépassement du délai de livraison a eu pour cause une faute de l’ayant droit, un ordre de celui-ci ne résultant pas d’une faute du chemin de fer, un vice propre de la
-marchandise (détérioration intérieure, déchet, etc.) ou des circonstances que le chemin de fer ne pouvait pas éviter et aux conséquences desquelles il ne pouvait pas
+dépassement du délai de livraison a eu pour cause une faute de l’ayant droit, un
+ordre de celui-ci ne résultant pas d’une faute du chemin de fer, un vice propre de la
+marchandise (détérioration intérieure, déchet, etc.) ou des circonstances que le
+chemin de fer ne pouvait pas éviter et aux conséquences desquelles il ne pouvait pas
 obvier.
 § 3. Le chemin de fer est déchargé de cette responsabilité lorsque la perte ou l’avarie résulte des risques particuliers inhérents à un ou plusieurs des faits ci-après:
 a)
@@ -3887,6 +4015,12 @@ absence ou défectuosité de l’emballage pour les marchandises exposées par
 leur nature à des pertes ou avaries quand elles ne sont pas emballées ou sont
 mal emballées;
 
+71
+
+0.742.403.1
+
+Chemin de fer
+
 c)
 
 opération de chargement par l’expéditeur ou de déchargement par le destinataire en vertu des dispositions applicables ou de conventions entre
@@ -3896,18 +4030,13 @@ conventions entre le destinataire et le chemin de fer;
 d)
 
 chargement défectueux lorsque ce chargement a été effectué par l’expéditeur
-en vertu des dispositions applicables ou de conventions entre lui et le chemin de fer et indiquées dans la lettre de voiture;
+en vertu des dispositions applicables ou de conventions entre lui et le chemin
+de fer et indiquées dans la lettre de voiture;
 
 e)
 
 accomplissement par l’expéditeur, le destinataire ou un mandataire de l’un
 d’eux, des formalités exigées par les douanes ou d’autres autorités administratives;
-
-71
-
-0.742.403.1
-
-Chemin de fer
 
 f)
 
@@ -3937,11 +4066,12 @@ Art. 37
 Charge de la preuve
 
 § 1. La preuve que la perte, l’avarie ou le dépassement du délai de livraison a eu
-pour cause un des faits prévus à l’article 36, § 2 incombe au chemin de fer.
+pour cause un des faits prévus à l’art. 36, § 2 incombe au chemin de fer.
 § 2. Lorsque le chemin de fer établit que la perte ou l’avarie a pu résulter, étant
 donné les circonstances de fait, d’un ou de plusieurs des risques particuliers prévus à
-l’article 36, § 3, il y a présomption qu’elle en résulte. L’ayant droit conserve toutefois le droit de prouver que le dommage n’a pas eu pour cause, totalement ou partiellement, l’un de ces risques.
-Cette présomption n’est pas applicable dans le cas prévu à l’article 36, § 3 a) s’il y a
+l’art. 36, § 3, il y a présomption qu’elle en résulte. L’ayant droit conserve toutefois
+le droit de prouver que le dommage n’a pas eu pour cause, totalement ou partiellement, l’un de ces risques.
+Cette présomption n’est pas applicable dans le cas prévu à l’art. 36, § 3 a) s’il y a
 perte d’une importance anormale ou perte de colis.
 Art. 38
 
@@ -3951,9 +4081,17 @@ Présomption en cas de réexpédition
 d’une réexpédition soumise aux mêmes Règles et qu’une perte partielle ou une avarie est constatée après cette réexpédition, il y a présomption qu’elle s’est produite
 sous l’empire du dernier contrat de transport, si l’envoi est resté sous la garde du
 chemin de fer et a été réexpédié tel qu’il est arrivé à la gare de réexpédition.
-§ 2. Cette présomption est également applicable lorsque le contrat de transport antérieur à la réexpédition n’était pas soumis aux Règles uniformes, si celles-ci avaient
-été applicables en cas d’expédition directe entre la première gare expéditrice et la
-dernière gare destinataire.
+
+72
+
+Transports internationaux – Conv.
+
+0.742.403.1
+
+§ 2. Cette présomption est également applicable lorsque le contrat de transport
+antérieur à la réexpédition n’était pas soumis aux Règles uniformes, si celles-ci
+avaient été applicables en cas d’expédition directe entre la première gare expéditrice
+et la dernière gare destinataire.
 Cette présomption est en outre applicable lorsque le contrat de transport antérieur à
 la réexpédition était soumis à une convention internationale comparable sur le transport international ferroviaire direct, et que celle-ci contient une même présomption
 de droit en faveur des envois expédiés conformément aux Règles uniformes.
@@ -3963,36 +4101,44 @@ Présomption de perte de la marchandise
 
 § 1. L’ayant droit peut, sans avoir à fournir d’autres preuves, considérer la marchandise comme perdue quand elle n’a pas été livrée au destinataire ou tenue à sa
 disposition dans les trente jours qui suivent l’expiration des délais de livraison.
-
-72
-
-Transports internationaux – Conv.
-
-0.742.403.1
-
-§ 2. L’ayant droit, en recevant le paiement de l’indemnité pour la marchandise perdue, peut demander par écrit à être avisé sans délai dans le cas où la marchandise est
-retrouvée au cours de l’année qui suit le paiement de l’indemnité. Le chemin de fer
-donne acte par écrit de cette demande.
+§ 2. L’ayant droit, en recevant le paiement de l’indemnité pour la marchandise
+perdue, peut demander par écrit à être avisé sans délai dans le cas où la marchandise
+est retrouvée au cours de l’année qui suit le paiement de l’indemnité. Le chemin de
+fer donne acte par écrit de cette demande.
 § 3. Dans les trente jours qui suivent la réception de cet avis, l’ayant droit peut exiger que la marchandise lui soit livrée à l’une des gares du parcours. Dans ce cas, il
 doit payer les frais afférents au transport depuis la gare expéditrice jusqu’à celle où a
 lieu la livraison et restituer l’indemnité reçue, déduction faite des frais qui auraient
-été compris dans cette indemnité. Néanmoins, il conserve ses droits à indemnité
-pour dépassement du délai de livraison prévus aux articles 43 et 46.
+été compris dans cette indemnité. Néanmoins, il conserve ses droits à indemnité pour
+dépassement du délai de livraison prévus aux art. 43 et 46.
 § 4. A défaut soit de la demande prévue au § 2, soit d’instructions données dans le
 délai prévu au § 3, ou encore si la marchandise est retrouvée plus d’un an après le
-paiement de l’indemnité, le chemin de fer en dispose conformément aux lois et règlements de l’Etat dont il relève.
+paiement de l’indemnité, le chemin de fer en dispose conformément aux lois et
+règlements de l’Etat dont il relève.
 Art. 40
 
 Indemnité en cas de perte
 
 § 1. En cas de perte totale ou partielle de la marchandise, le chemin de fer doit
 payer, à l’exclusion de tous autres dommages-intérêts, une indemnité calculée
-d’après le cours à la bourse, à défaut d’après le prix courant sur le marché et, à défaut de l’un et de l’autre, d’après la valeur usuelle des marchandises de mêmes nature et qualité, aux jour et lieu où la marchandise a été acceptée au transport.
+d’après le cours à la bourse, à défaut d’après le prix courant sur le marché et, à
+défaut de l’un et de l’autre, d’après la valeur usuelle des marchandises de mêmes
+nature et qualité, aux jour et lieu où la marchandise a été acceptée au transport.
 § 2. L’indemnité ne peut excéder 17 unités de compte par kilogramme manquant de
-masse brute, sous réserve de la limitation prévue à l’article 45.32
+masse brute, sous réserve de la limitation prévue à l’art. 45.32
 § 3. Le chemin de fer doit restituer, en outre, le prix de transport, les droits de
 douane et les autres sommes déboursées à l’occasion du transport de la marchandise
 perdue.
+
+32
+
+Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
+
+73
+
+0.742.403.1
+
+Chemin de fer
+
 § 4. Lorsque le calcul de l’indemnité implique la conversion des sommes exprimées
 en unités monétaires étrangères, celle-ci est faite d’après le cours aux jour et lieu du
 paiement de l’indemnité.33
@@ -4001,12 +4147,9 @@ Art. 41
 Responsabilité en cas de déchet de route
 
 § 1. En ce qui concerne les marchandises qui, en raison de leur nature, subissent
-généralement un déchet de route par le seul fait du transport, le chemin de fer ne répond que de la partie du déchet qui dépasse, quel que soit le parcours effectué, les
+généralement un déchet de route par le seul fait du transport, le chemin de fer ne
+répond que de la partie du déchet qui dépasse, quel que soit le parcours effectué, les
 tolérances ci-dessous:
-
-32
-33
-
 a)
 
 deux pour cent de la masse pour les marchandises liquides ou remises au
@@ -4016,15 +4159,6 @@ b)
 
 un pour cent de la masse pour toutes les autres marchandises sèches.
 
-Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
-Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
-
-73
-
-0.742.403.1
-
-Chemin de fer
-
 § 2. La restriction de responsabilité prévue au § 1 ne peut être invoquée s’il est
 prouvé, étant donné les circonstances de fait, que la perte ne résulte pas des causes
 qui justifient la tolérance.
@@ -4032,7 +4166,7 @@ qui justifient la tolérance.
 le déchet de route est calculé pour chaque colis lorsque sa masse au départ est indiquée séparément sur la lettre de voiture ou peut être constatée d’une autre manière.
 § 4. En cas de perte totale de la marchandise ou en cas de perte de colis, il n’est fait
 aucune déduction résultant du déchet de route pour le calcul de l’indemnité.
-§ 5. Cet article ne déroge pas aux articles 36 et 37.
+§ 5. Cet article ne déroge pas aux art. 36 et 37.
 Art. 42
 
 Indemnité en cas d’avarie
@@ -4040,8 +4174,8 @@ Indemnité en cas d’avarie
 § 1. En cas d’avarie de la marchandise, le chemin de fer doit payer, à l’exclusion de
 tous autres dommages-intérêts, une indemnité équivalente à la dépréciation de la
 marchandise. Son montant est calculé en appliquant à la valeur de la marchandise
-définie conformément à l’article 40, le pourcentage de dépréciation constaté au lieu
-de destination.
+définie conformément à l’art. 40, le pourcentage de dépréciation constaté au lieu de
+destination.
 § 2. L’indemnité ne peut excéder:
 a)
 
@@ -4054,25 +4188,9 @@ si une partie seulement de l’envoi est dépréciée par l’avarie, le montant
 qu’elle aurait atteint en cas de perte de la partie dépréciée.
 
 § 3. Le chemin de fer doit restituer, en outre, dans la proportion déterminée au § 1,
-les frais prévus à l’article 40, § 3.
-Art. 43
+les frais prévus à l’art. 40, § 3.
 
-Indemnité en cas de dépassement du délai de livraison
-
-§ 1. Si un dommage, y compris une avarie, résulte du dépassement du délai de livraison, le chemin de fer doit payer une indemnité qui ne peut excéder le triple du
-prix de transport.34
-§ 2. En cas de perte totale de la marchandise, l’indemnité prévue au § 1 ne peut se
-cumuler avec celle de l’article 40.
-§ 3. En cas de perte partielle de la marchandise, l’indemnité prévue au § 1 ne peut
-excéder le triple du prix de transport de la partie non perdue de l’envoi.
-§ 4. En cas d’avarie de la marchandise ne résultant pas du dépassement du délai de
-livraison, l’indemnité prévue au § 1 se cumule, s’il y a lieu, avec celle de l’article
-42.
-§ 5. En aucun cas, le cumul de l’indemnité prévue au § 1 avec celles des articles 40
-et 42 ne peut donner lieu au paiement d’une indemnité supérieure à celle qui serait
-due en cas de perte totale de la marchandise.
-
-34
+33
 
 74
 
@@ -4080,11 +4198,27 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
 
 Transports internationaux – Conv.
 
+Art. 43
+
 0.742.403.1
 
-§ 6. Le chemin de fer peut prévoir, dans des tarifs internationaux ou des conventions spéciales, d’autres modalités d’indemnisation que celles prévues au § 1 lorsque, conformément à l’article 27, § 1, le délai de livraison est établi sur la base des
+Indemnité en cas de dépassement du délai de livraison
+
+§ 1. Si un dommage, y compris une avarie, résulte du dépassement du délai de
+livraison, le chemin de fer doit payer une indemnité qui ne peut excéder le triple du
+prix de transport.34
+§ 2. En cas de perte totale de la marchandise, l’indemnité prévue au § 1 ne peut se
+cumuler avec celle de l’art. 40.
+§ 3. En cas de perte partielle de la marchandise, l’indemnité prévue au § 1 ne peut
+excéder le triple du prix de transport de la partie non perdue de l’envoi.
+§ 4. En cas d’avarie de la marchandise ne résultant pas du dépassement du délai de
+livraison, l’indemnité prévue au § 1 se cumule, s’il y a lieu, avec celle de l’art. 42.
+§ 5. En aucun cas, le cumul de l’indemnité prévue au § 1 avec celles des art. 40 et
+42 ne peut donner lieu au paiement d’une indemnité supérieure à celle qui serait due
+en cas de perte totale de la marchandise.
+§ 6. Le chemin de fer peut prévoir, dans des tarifs internationaux ou des conventions spéciales, d’autres modalités d’indemnisation que celles prévues au § 1 lorsque, conformément à l’art. 27, § 1, le délai de livraison est établi sur la base des
 plans de transport.
-Si, dans ce cas, les délais de livraison prévus à l’article 27, § 2 sont dépassés, l’ayant
+Si, dans ce cas, les délais de livraison prévus à l’art. 27, § 2 sont dépassés, l’ayant
 droit peut demander soit l’indemnité prévue au § 1 ci-dessus, soit celle fixée par le
 tarif international ou la convention spéciale appliqué.
 Art. 4435
@@ -4095,7 +4229,7 @@ Lorsque la perte, l’avarie ou le dépassement du délai de livraison ou bien l
 par les Règles uniformes ont pour cause un dol ou une faute lourde imputable au
 chemin de fer, celui-ci doit complètement indemniser l’ayant droit pour le dommage
 prouvé.
-En cas de faute lourde, l’indemnité est toutefois limitée au double des maxima prévus aux articles 25, 26, 30, 32, 33, 40, 42, 43, 45 et 46.
+En cas de faute lourde, l’indemnité est toutefois limitée au double des maxima prévus aux art. 25, 26, 30, 32, 33, 40, 42, 43, 45 et 46.
 Art. 45
 
 Limitation de l’indemnité par certains tarifs
@@ -4105,26 +4239,9 @@ tarifs spéciaux ou exceptionnels comportant une réduction sur le prix de trans
 calculé d’après les tarifs généraux, il peut limiter l’indemnité due à l’ayant droit en
 cas de dépassement du délai de livraison, dans la mesure où une telle limitation est
 indiquée dans le tarif.
-Art. 46
 
-Indemnité en cas d’intérêt à la livraison
-
-En cas de déclaration d’intérêt à la livraison, il peut être demandé, outre les indemnités prévues aux articles 40, 42, 43 et 45, la réparation du dommage supplémentaire
-prouvé jusqu’à concurrence du montant déclaré.
-Art. 4736
-
-Intérêts de l’indemnité
-
-§ 1. L’ayant droit peut demander des intérêts de l’indemnité, calculés à raison de
-cinq pour cent l’an, à partir du jour de la réclamation prévue à l’article 53 ou, s’il
-n’y a pas eu de réclamation, du jour de la demande en justice.
-§ 2. Les intérêts ne sont dus que si l’indemnité excède 4 unités de compte par lettre
-de voiture.
-§ 3. Si l’ayant droit ne remet pas au chemin de fer, dans un délai convenable qui lui
-est fixé, les pièces justificatives nécessaires pour la liquidation définitive de la réclamation, les intérêts ne courent pas entre l’expiration du délai fixé et la remise effective des pièces.
-
+34
 35
-36
 
 Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
 Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
@@ -4132,20 +4249,43 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
 75
 
 0.742.403.1
-
-Art. 48
+Art. 46
 
 Chemin de fer
 
+Indemnité en cas d’intérêt à la livraison
+
+En cas de déclaration d’intérêt à la livraison, il peut être demandé, outre les indemnités prévues aux art. 40, 42, 43 et 45, la réparation du dommage supplémentaire
+prouvé jusqu’à concurrence du montant déclaré.
+Art. 4736
+
+Intérêts de l’indemnité
+
+§ 1. L’ayant droit peut demander des intérêts de l’indemnité, calculés à raison de
+cinq pour cent l’an, à partir du jour de la réclamation prévue à l’art. 53 ou, s’il n’y a
+pas eu de réclamation, du jour de la demande en justice.
+§ 2. Les intérêts ne sont dus que si l’indemnité excède 4 unités de compte par lettre
+de voiture.
+§ 3. Si l’ayant droit ne remet pas au chemin de fer, dans un délai convenable qui lui
+est fixé, les pièces justificatives nécessaires pour la liquidation définitive de la
+réclamation, les intérêts ne courent pas entre l’expiration du délai fixé et la remise
+effective des pièces.
+Art. 48
+
 Responsabilité en trafic fer-mer
 
-§ 1. Dans les transports fer-mer empruntant les lignes visées à l’article 2, § 2 de la
+§ 1. Dans les transports fer-mer empruntant les lignes visées à l’art. 2, § 2 de la
 Convention, chaque Etat peut, en demandant que la mention utile soit portée sur la
-liste des lignes soumises aux Règles uniformes, ajouter l’ensemble des causes d’exonération ci-après à celles prévues à l’article 36.
+liste des lignes soumises aux Règles uniformes, ajouter l’ensemble des causes d’exonération ci-après à celles prévues à l’art. 36.
 Le transporteur ne peut s’en prévaloir que s’il fait la preuve que la perte, l’avarie ou
 le dépassement du délai de livraison est survenu sur le parcours maritime, depuis le
 chargement de la marchandise à bord du navire jusqu’à son déchargement du navire.
 Ces causes d’exonération sont les suivantes:
+
+36
+
+76
+
 a)
 
 actes, négligence ou défaut du capitaine, marin, pilote, ou des préposés du
@@ -4155,8 +4295,10 @@ b)
 
 innavigabilité du navire, à condition que le transporteur fasse la preuve que
 cette innavigabilité n’est pas imputable à un manque de diligence raisonnable de sa part à mettre le navire en état de navigabilité ou à lui assurer un
-armement, un équipement et un approvisionnement convenables, ou à approprier et mettre en bon état toutes parties du navire où la marchandise est
-chargée, de façon qu’elles soient aptes à la réception, au transport et à la préservation de la marchandise;
+armement, un équipement et un approvisionnement convenables, ou à
+approprier et mettre en bon état toutes parties du navire où la marchandise
+est chargée, de façon qu’elles soient aptes à la réception, au transport et à la
+préservation de la marchandise;
 
 c)
 
@@ -4172,7 +4314,13 @@ e)
 
 sauvetage ou tentative de sauvetage de vies ou de biens en mer;
 
+Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
+
+Transports internationaux – Conv.
+
 f)
+
+0.742.403.1
 
 chargement de la marchandise sur le pont du navire, à condition qu’elle ait
 été chargée sur le pont avec le consentement de l’expéditeur donné dans la
@@ -4183,16 +4331,14 @@ armement, un équipement et un approvisionnement convenables, ou pour approprier
 et mettre en bon état toutes parties du navire où la marchandise est chargée, de façon
 qu’elles soient aptes à la réception, au transport et à la préservation de la marchandise.
 Lorsque le transporteur fait valoir les causes d’exonération qui précèdent, il reste
-néanmoins responsable si l’ayant droit fait la preuve que la perte, l’avarie ou le dépassement du délai de livraison est dû à une faute du transporteur, du capitaine, marin, pilote ou de ses préposés, faute autre que celle qui est prévue sous a).
-§ 2. Lorsqu’un même parcours maritime est desservi par plusieurs entreprises inscrites sur la liste mentionnée aux articles 3 et 10 de la Convention, le régime de responsabilité applicable à ce parcours doit être le même pour toutes ces entreprises.
+néanmoins responsable si l’ayant droit fait la preuve que la perte, l’avarie ou le
+dépassement du délai de livraison est dû à une faute du transporteur, du capitaine,
+marin, pilote ou de ses préposés, faute autre que celle qui est prévue sous a).
+§ 2. Lorsqu’un même parcours maritime est desservi par plusieurs entreprises
+inscrites sur la liste mentionnée aux art. 3 et 10 de la Convention, le régime de
+responsabilité applicable à ce parcours doit être le même pour toutes ces entreprises.
 En outre, lorsque ces entreprises ont été inscrites sur la liste à la demande de plusieurs Etats, l’adoption de ce régime doit au préalable faire l’objet d’un accord entre
 ces Etats.
-76
-
-Transports internationaux – Conv.
-
-0.742.403.1
-
 § 3. Les mesures prises en conformité de cet article sont communiquées à l’Office
 central. Elles entrent en vigueur, au plus tôt, à l’expiration d’un délai de trente jours
 à partir de la date de la lettre par laquelle l’Office central les notifie aux autres Etats.
@@ -4201,9 +4347,11 @@ Art. 49
 
 Responsabilité en cas d’accident nucléaire
 
-Le chemin de fer est déchargé de la responsabilité qui lui incombe en vertu des Règles uniformes lorsque le dommage a été causé par un accident nucléaire et qu’en
+Le chemin de fer est déchargé de la responsabilité qui lui incombe en vertu des
+Règles uniformes lorsque le dommage a été causé par un accident nucléaire et qu’en
 application des lois et règlements d’un Etat réglant la responsabilité dans le domaine
-de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre personne qui lui est substituée est responsable de ce dommage.
+de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre personne
+qui lui est substituée est responsable de ce dommage.
 Art. 50
 
 Responsabilité du chemin de fer pour ses agents
@@ -4213,14 +4361,20 @@ pour l’exécution du transport.
 Toutefois, si à la demande d’un intéressé, ces agents et autres personnes établissent
 les lettres de voiture, font des traductions ou rendent d’autres services qui n’incombent pas au chemin de fer, ils sont considérés comme agissant pour le compte de la
 personne à laquelle ils rendent ces services.
+
+77
+
+0.742.403.1
 Art. 51
+
+Chemin de fer
 
 Autres actions
 
 Dans tous les cas où les Règles uniformes s’appliquent, toute action en responsabilité, à quelque titre que ce soit, ne peut être exercée contre le chemin de fer que dans
 les conditions et limitations desdites Règles.
 Il en est de même pour toute action exercée contre les agents et autres personnes
-dont le chemin de fer répond en vertu de l’article 50.
+dont le chemin de fer répond en vertu de l’art. 50.
 
 Titre V
 Exercice des droits
@@ -4233,25 +4387,17 @@ chemin de fer ou que l’ayant droit en allègue l’existence, le chemin de fer
 possible, l’importance du dommage, sa cause et le moment où il s’est produit.
 Une copie de ce procès-verbal doit être remise gratuitement à l’ayant droit.
 § 2. Lorsque l’ayant droit n’accepte pas les constatations du procès-verbal, il peut
-demander que l’état et la masse de la marchandise ainsi que la cause et le montant
-du dommage soient constatés par un expert nommé par les parties ou par voie judi-
-
-77
-
-0.742.403.1
-
-Chemin de fer
-
-ciaire. La procédure est soumise aux lois et règlements de l’Etat où la constatation a
+demander que l’état et la masse de la marchandise ainsi que la cause et le montant du
+dommage soient constatés par un expert nommé par les parties ou par voie judiciaire. La procédure est soumise aux lois et règlements de l’Etat où la constatation a
 lieu.
 Art. 53
 
 Réclamations
 
 § 1. Les réclamations relatives au contrat de transport doivent être adressées par
-écrit au chemin de fer désigné à l’article 55.
+écrit au chemin de fer désigné à l’art. 55.
 § 2. Le droit de présenter une réclamation appartient aux personnes qui ont le droit
-d’actionner le chemin de fer en vertu de l’article 54.
+d’actionner le chemin de fer en vertu de l’art. 54.
 § 3. L’expéditeur, pour présenter la réclamation, doit produire le duplicata de la
 lettre de voiture. A défaut, il doit produire l’autorisation du destinataire ou apporter
 la preuve que celui-ci a refusé l’envoi.
@@ -4263,39 +4409,40 @@ celles-ci dûment légalisées si le chemin de fer le demande.
 Lors du règlement de la réclamation, le chemin de fer peut exiger la présentation en
 original de la lettre de voiture, du duplicata ou du bulletin de remboursement en vue
 d’y porter la constatation du règlement.
+
+78
+
+Transports internationaux – Conv.
+
 Art. 54
+
+0.742.403.1
 
 Personnes qui peuvent actionner le chemin de fer
 
 § 1. L’action judiciaire en restitution d’une somme payée en vertu du contrat de
 transport n’appartient qu’à celui qui a effectué le paiement.
-§ 2. L’action judiciaire relative aux remboursements prévus à l’article 17 n’appartient qu’à l’expéditeur.
+§ 2. L’action judiciaire relative aux remboursements prévus à l’art. 17 n’appartient
+qu’à l’expéditeur.
 § 3. Les autres actions judiciaires qui naissent du contrat de transport appartiennent:
-
-78
-
 a)
 
 à l’expéditeur jusqu’au moment où le destinataire a:
-1° retiré la lettre de voiture,
-2° accepté la marchandise, ou
-3° fait valoir les droits qui lui appartiennent en vertu de l’article 28, § 4 ou
-de l’article 3l;
+1. retiré la lettre de voiture,
+2. accepté la marchandise, ou
+3. fait valoir les droits qui lui appartiennent en vertu de l’art. 28, § 4 ou de
+l’art. 31;
 
 b)
 
 au destinataire à partir du moment où il a:
-1° retiré la lettre de voiture,
-2° accepté la marchandise,
-3° fait valoir les droits qui lui appartiennent en vertu de l’article 28, § 4,
-ou
-4° fait valoir les droits qui lui appartiennent en vertu de l’article 31; toutefois, le droit d’exercer cette action est éteint dès que la personne désignée par le destinataire conformément à l’article 3l, § 1 c) a retiré la
-lettre de voiture, accepté la marchandise ou fait valoir les droits qui lui
-appartiennent en vertu de l’article 28, § 4.
-
-Transports internationaux – Conv.
-
-0.742.403.1
+1. retiré la lettre de voiture,
+2. accepté la marchandise,
+3. fait valoir les droits qui lui appartiennent en vertu de l’art. 28, § 4, ou
+4. fait valoir les droits qui lui appartiennent en vertu de l’art. 31; toutefois,
+le droit d’exercer cette action est éteint dès que la personne désignée
+par le destinataire conformément à l’art. 31, § 1 c) a retiré la lettre de
+voiture, accepté la marchandise ou fait valoir les droits qui lui appartiennent en vertu de l’art. 28, § 4.
 
 § 4. L’expéditeur, pour exercer les actions, doit produire le duplicata de la lettre de
 voiture. A défaut, pour l’exercice des actions visées au § 3 a), il doit produire l’autorisation du destinataire ou apporter la preuve que celui-ci a refusé l’envoi.
@@ -4308,14 +4455,21 @@ Chemins de fer qui peuvent être actionnés
 § 1. L’action judiciaire en restitution d’une somme payée en vertu du contrat de
 transport peut être exercée contre le chemin de fer qui a perçu cette somme ou contre
 celui au profit duquel elle a été perçue.
-§ 2. L’action judiciaire relative au remboursement prévu à l’article 17 peut être
-exercée uniquement contre le chemin de fer expéditeur.
+§ 2. L’action judiciaire relative au remboursement prévu à l’art. 17 peut être exercée
+uniquement contre le chemin de fer expéditeur.
 § 3. Les autres actions judiciaires qui naissent du contrat de transport peuvent être
 exercées contre le chemin de fer expéditeur, contre le chemin de fer destinataire ou
 contre celui sur lequel s’est produit le fait générateur de l’action.
 Le chemin de fer destinataire peut être actionné, même s’il n’a reçu ni la marchandise, ni la lettre de voiture.
 § 4. Si le demandeur a le choix entre plusieurs chemins de fer, son droit d’option
 s’éteint dès que l’action est intentée contre l’un d’eux.
+
+79
+
+0.742.403.1
+
+Chemin de fer
+
 § 5. L’action judiciaire peut être exercée contre un chemin de fer autre que ceux
 visés aux §§ 1, 2 et 3, lorsqu’elle est présentée comme demande reconventionnelle
 ou comme exception dans l’instance relative à une demande principale fondée sur le
@@ -4342,45 +4496,43 @@ dépassement du délai de livraison.
 a)
 
 en cas de perte partielle ou d’avarie, si
-1° la perte ou l’avarie a été constatée avant l’acceptation de la marchandise
-par l’ayant droit conformément à l’article 52;
-
-79
-
-0.742.403.1
-
-2°
-
-Chemin de fer
-
-la constatation qui aurait dû être faite conformément à l’article 52 n’a
-été omise que par la faute du chemin de fer;
+1. la perte ou l’avarie a été constatée avant l’acceptation de la marchandise
+par l’ayant droit conformément à l’art. 52;
+2. la constatation qui aurait dû être faite conformément à l’art. 52 n’a été
+omise que par la faute du chemin de fer;
 
 b)
 
 en cas de dommage non apparent dont l’existence est constatée après
 l’acceptation de la marchandise par l’ayant droit, si celui-ci
-1° demande la constatation conformément à l’article 52 immédiatement
-après la découverte du dommage et au plus tard dans les sept jours qui
-suivent l’acceptation de la marchandise, et
-2° prouve, en outre, que le dommage s’est produit entre l’acceptation au
+1. demande la constatation conformément à l’art. 52 immédiatement après
+la découverte du dommage et au plus tard dans les sept jours qui suivent
+l’acceptation de la marchandise, et
+2. prouve, en outre, que le dommage s’est produit entre l’acceptation au
 transport et la livraison;
 
 c)
 
 en cas de dépassement du délai de livraison, si l’ayant droit a, dans les
 soixante jours, fait valoir ses droits auprès de l’un des chemins de fer visés à
-l’article 55, § 3;
+l’art. 55, § 3;
 
 d)
 
 si l’ayant droit prouve que le dommage a pour cause un dol ou une faute
 lourde imputable au chemin de fer.
 
-§ 3. Si la marchandise a été réexpédiée conformément à l’article 38, § 1, les actions
-en cas de perte partielle ou d’avarie nées de l’un des contrats de transport antérieurs
+§ 3. Si la marchandise a été réexpédiée conformément à l’art. 38, § 1, les actions en
+cas de perte partielle ou d’avarie nées de l’un des contrats de transport antérieurs
 s’éteignent comme s’il s’agissait d’un contrat unique.
+
+80
+
+Transports internationaux – Conv.
+
 Art. 58
+
+0.742.403.1
 
 Prescription de l’action
 
@@ -4406,17 +4558,13 @@ fondée sur un cas de fraude;
 e)
 
 fondée sur l’un des contrats de transport antérieurs à la réexpédition, dans le
-cas prévu à l’article 38, § 1.37
+cas prévu à l’art. 38, § 1.37
 
 § 2. La prescription court pour l’action:
-
-37
-
-80
-
 a)
 
-en indemnité pour perte totale: du trentième jour qui suit l’expiration du délai de livraison;
+en indemnité pour perte totale: du trentième jour qui suit l’expiration du
+délai de livraison;
 
 b)
 
@@ -4426,23 +4574,11 @@ c)
 
 en paiement ou en restitution du prix de transport, de frais accessoires,
 d’autres frais ou de surtaxes, ou en rectification en cas d’application irrégulière d’un tarif ou d’erreur dans le calcul ou la perception:
-1° s’il y a eu paiement: du jour du paiement;
-
-Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
-
-Transports internationaux – Conv.
-
-2°
-
-3°
-
-0.742.403.1
-
-s’il n’y a pas eu paiement: du jour de l’acceptation de la marchandise
-au transport si le paiement incombe à l’expéditeur, ou du jour où le
-destinataire a retiré la lettre de voiture si le paiement lui incombe;
-s’il s’agit de sommes affranchies à l’aide d’un bulletin d’affranchissement: du jour où le chemin de fer remet à l’expéditeur le compte de
-frais prévu à l’article 15, § 7; à défaut de cette remise, le délai pour les
+1. s’il y a eu paiement: du jour du paiement;
+2. s’il n’y a pas eu paiement: du jour de l’acceptation de la marchandise au
+transport si le paiement incombe à l’expéditeur, ou du jour où le destinataire a retiré la lettre de voiture si le paiement lui incombe;
+3. s’il s’agit de sommes affranchies à l’aide d’un bulletin d’affranchissement: du jour où le chemin de fer remet à l’expéditeur le compte de
+frais prévu à l’art. 15, § 7; à défaut de cette remise, le délai pour les
 créances du chemin de fer court à partir du trentième jour qui suit
 l’expiration du délai de livraison;
 
@@ -4454,8 +4590,7 @@ l’ayant droit: du jour de la demande de restitution;
 
 e)
 
-relative au remboursement prévu à l’article 17: du trentième jour qui suit
-l’expiration du délai de livraison;
+relative au remboursement prévu à l’art. 17: du trentième jour qui suit l’expiration du délai de livraison;
 
 f)
 
@@ -4472,16 +4607,27 @@ dans tous les autres cas: du jour où le droit peut être exercé.
 
 Le jour indiqué comme point de départ de la prescription n’est jamais compris dans
 le délai.
-§ 3. En cas de réclamation adressée au chemin de fer conformément à l’article 53
-avec les pièces justificatives nécessaires, la prescription est suspendue jusqu’au jour
-où le chemin de fer rejette la réclamation par écrit et restitue les pièces. En cas d’acceptation partielle de la réclamation, la prescription reprend son cours pour la partie
+37
+
+Voir aussi la modification de cette disposition au RS 0.742.403.11 art. III.
+
+81
+
+0.742.403.1
+
+Chemin de fer
+
+§ 3. En cas de réclamation adressée au chemin de fer conformément à l’art. 53 avec
+les pièces justificatives nécessaires, la prescription est suspendue jusqu’au jour où le
+chemin de fer rejette la réclamation par écrit et restitue les pièces. En cas d’acceptation partielle de la réclamation, la prescription reprend son cours pour la partie
 de la réclamation qui reste litigieuse. La preuve de la réception de la réclamation ou
-de la réponse et celle de la restitution des pièces sont à la charge de la partie qui invoque ce fait.
+de la réponse et celle de la restitution des pièces sont à la charge de la partie qui
+invoque ce fait.
 Les réclamations ultérieures ayant le même objet ne suspendent pas la prescription.
 § 4. L’action prescrite ne peut plus être exercée, même sous forme d’une demande
 reconventionnelle ou d’une exception.
-§ 5. Sous réserve des dispositions qui précèdent, la suspension et l’interruption de
-la prescription sont réglées par le droit national.
+§ 5. Sous réserve des dispositions qui précèdent, la suspension et l’interruption de la
+prescription sont réglées par le droit national.
 
 Titre VI
 Rapports des chemins de fer entre eux
@@ -4490,30 +4636,28 @@ Art. 59
 Règlement des comptes entre chemins de fer
 
 § 1. Tout chemin de fer qui a encaissé soit au départ, soit à l’arrivée, les frais ou
-autres créances résultant du contrat de transport, doit payer aux chemins de fer intéressés la part qui leur revient.
+autres créances résultant du contrat de transport, doit payer aux chemins de fer
+intéressés la part qui leur revient.
 Les modalités de paiement sont fixées par accords entre chemins de fer.
-
-81
-
-0.742.403.1
-
-Chemin de fer
-
 § 2. Le chemin de fer expéditeur est responsable du prix de transport et des autres
-frais qu’il n’a pas encaissés, alors que l’expéditeur les avait pris à sa charge conformément à l’article 15.
+frais qu’il n’a pas encaissés, alors que l’expéditeur les avait pris à sa charge conformément à l’art.15.
 § 3. Si le chemin de fer destinataire livre la marchandise sans recouvrer les frais ou
 autres créances résultant du contrat de transport, il est responsable de ces montants.
 § 4. En cas de carence de paiement de l’un des chemins de fer constatée par l’Office
 central à la demande de l’un des chemins de fer créanciers, les conséquences en sont
 supportées par tous les autres chemins de fer ayant participé au transport, proportionnellement à leur part dans le prix de transport.
-Le droit de recours contre le chemin de fer dont la carence a été constatée reste réservé.
+Le droit de recours contre le chemin de fer dont la carence a été constatée reste
+réservé.
 Art. 60
 
 Recours en cas de perte ou d’avarie
 
-§ 1. Le chemin de fer qui a payé une indemnité pour perte totale ou partielle ou
-pour avarie, en vertu des Règles uniformes, a un droit de recours contre les chemins
-de fer ayant participé au transport conformément aux dispositions suivantes:
+§ 1. Le chemin de fer qui a payé une indemnité pour perte totale ou partielle ou pour
+avarie, en vertu des Règles uniformes, a un droit de recours contre les chemins de fer
+ayant participé au transport conformément aux dispositions suivantes:
+
+82
+
 a)
 
 le chemin de fer qui a causé le dommage en est seul responsable;
@@ -4521,10 +4665,13 @@ le chemin de fer qui a causé le dommage en est seul responsable;
 b)
 
 lorsque le dommage a été causé par plusieurs chemins de fer, chacun d’eux
-répond du dommage qu’il a causé; si la distinction est impossible,
-l’indemnité est répartie entre eux conformément au c);
+répond du dommage qu’il a causé; si la distinction est impossible, l’indemnité est répartie entre eux conformément au c);
+
+Transports internationaux – Conv.
 
 c)
+
+0.742.403.1
 
 s’il ne peut être prouvé que le dommage a été causé par un ou plusieurs chemins de fer, l’indemnité est répartie entre tous les chemins de fer ayant participé au transport, à l’exception de ceux qui prouvent que le dommage n’a
 pas été causé sur leurs lignes; la répartition est faite proportionnellement aux
@@ -4532,37 +4679,29 @@ distances kilométriques d’application des tarifs.
 
 § 2. Dans le cas d’insolvabilité de l’un de ces chemins de fer, la part lui incombant
 et non payée par lui est répartie entre tous les autres chemins de fer ayant participé
-au transport, proportionnellement aux distances kilométriques d’application des tarifs.
+au transport, proportionnellement aux distances kilométriques d’application des
+tarifs.
 Art. 61
 
 Recours en cas de dépassement du délai de livraison
 
-§ 1. L’article 60 est applicable en cas d’indemnité payée pour dépassement du délai
-de livraison. Si celui-ci a été causé par plusieurs chemins de fer, l’indemnité est répartie entre ces chemins de fer proportionnellement à la durée du retard sur leurs
-lignes respectives.
-§ 2. Les délais de livraison fixés par l’article 27 sont partagés de la manière suivante:
-
-82
-
+§ 1. L’art. 60 est applicable en cas d’indemnité payée pour dépassement du délai de
+livraison. Si celui-ci a été causé par plusieurs chemins de fer, l’indemnité est répartie
+entre ces chemins de fer proportionnellement à la durée du retard sur leurs lignes
+respectives.
+§ 2. Les délais de livraison fixés par l’art. 27 sont partagés de la manière suivante:
 a)
 
 lorsque deux chemins de fer ont participé au transport
-1° le délai d’expédition est partagé par moitié;
-2° le délai de transport est partagé proportionnellement aux distances kilométriques d’application des tarifs;
+1. le délai d’expédition est partagé par moitié;
+2. le délai de transport est partagé proportionnellement aux distances
+kilométriques d’application des tarifs;
 
 b)
 
 lorsque trois chemins de fer ou plus ont participé au transport
-
-Transports internationaux – Conv.
-
-1°
-2°
-
-0.742.403.1
-
-le délai d’expédition est partagé par moitié entre le chemin de fer expéditeur et le chemin de fer destinataire;
-le délai de transport est partagé entre tous les chemins de fers:
+1. le délai d’expédition est partagé par moitié entre le chemin de fer expéditeur et le chemin de fer destinataire;
+2. le délai de transport est partagé entre tous les chemins de fers:
 – pour un tiers en parts égales,
 – pour deux tiers proportionnellement aux distances kilométriques
 d’application des tarifs.
@@ -4576,10 +4715,18 @@ Art. 62
 
 Procédure de recours
 
-§ 1. Le bien-fondé du paiement effectué par le chemin de fer exerçant l’un des recours prévus aux articles 60 et 61 ne peut être contesté par le chemin de fer contre
+§ 1. Le bien-fondé du paiement effectué par le chemin de fer exerçant l’un des
+recours prévus aux art. 60 et 61 ne peut être contesté par le chemin de fer contre
 lequel le recours est exercé, lorsque l’indemnité a été fixée judiciairement et que ce
 dernier chemin de fer, dûment assigné, a été mis à même d’intervenir au procès. Le
 juge saisi de l’action principale fixe les délais impartis pour la signification de l’assignation et pour l’intervention.
+
+83
+
+0.742.403.1
+
+Chemin de fer
+
 § 2. Le chemin de fer qui exerce son recours doit former sa demande dans une seule
 et même instance contre tous les chemins de fer avec lesquels il n’a pas transigé,
 sous peine de perdre son recours contre ceux qu’il n’aurait pas assignés.
@@ -4601,13 +4748,8 @@ Art. 64
 
 Accords au sujet des recours
 
-Les chemins de fer peuvent déroger par des accords aux dispositions de recours réciproques de ce Titre, à l’exception de celle de l’article 62, § 5.
-
-83
-
-0.742.403.1
-
-Chemin de fer
+Les chemins de fer peuvent déroger par des accords aux dispositions de recours
+réciproques de ce Titre, à l’exception de celle de l’art. 62, § 5.
 
 Titre VII
 Dispositions exceptionnelles
@@ -4616,8 +4758,12 @@ Art. 65
 Dérogations temporaires
 
 § 1. Si la situation économique et financière d’un Etat est de nature à provoquer de
-graves difficultés pour l’application du Titre VI, deux ou plusieurs autres Etats peuvent, par des accords, déroger aux articles 15, 17 et 30 en décidant, pour le trafic
+graves difficultés pour l’application du Titre VI, deux ou plusieurs autres Etats
+peuvent, par des accords, déroger aux art. 15, 17 et 30 en décidant, pour le trafic
 avec l’Etat en difficulté, que:
+
+84
+
 a)
 
 les envois au départ de chacun d’eux doivent obligatoirement être affranchis
@@ -4637,19 +4783,25 @@ d)
 l’expéditeur ne peut modifier le contrat de transport en ce qui concerne le
 pays de destination, l’affranchissement et le remboursement.
 
+Transports internationaux – Conv.
+
+0.742.403.1
+
 § 2. Sous les conditions fixées au § 1 et avec l’autorisation de leurs Gouvernements,
 les chemins de fer qui sont en relation avec le chemin de fer de l’Etat en difficulté
-peuvent convenir d’une dérogation aux articles 15, 17, 30 et 31 dans leur trafic réciproque avec le chemin de fer de l’Etat en difficulté.
+peuvent convenir d’une dérogation aux art. 15, 17, 30 et 31 dans leur trafic réciproque avec le chemin de fer de l’Etat en difficulté.
 Une telle dérogation est décidée à la majorité des deux tiers des chemins de fer en
 relation avec le chemin de fer de l’Etat en difficulté.
 § 3. Les mesures prises conformément aux §§ 1 et 2 sont communiquées à l’Office
 central.
-Les mesures énumérées au § 1 entrent en vigueur au plus tôt à l’expiration d’un délai de huit jours à compter de la date de la lettre par laquelle l’Office central a notifié
+Les mesures énumérées au § 1 entrent en vigueur au plus tôt à l’expiration d’un délai
+de huit jours à compter de la date de la lettre par laquelle l’Office central a notifié
 ces mesures aux autres Etats.
-Les mesures énumérées au § 2 entrent en vigueur au plus tôt à l’expiration d’un délai de deux jours à compter de la date de leur publication dans les Etats intéressés.
+Les mesures énumérées au § 2 entrent en vigueur au plus tôt à l’expiration d’un délai
+de deux jours à compter de la date de leur publication dans les Etats intéressés.
 § 4. Les envois en cours de route ne sont pas affectés par ces mesures.
 § 5. Nonobstant les dispositions du présent article, chaque Etat peut prendre des
-mesures unilatérales conformément à l’article 3, § 4, lettre b).
+mesures unilatérales conformément à l’art. 3, § 4, let. b).
 Art. 66
 
 Dérogations
@@ -4658,65 +4810,49 @@ Les dispositions des Règles uniformes ne peuvent prévaloir contre celles que c
 traités tels que les Traités relatifs à la Communauté européenne du charbon et de
 l’acier et à la Communauté économique européenne.
 
-84
-
-0.742.403.1
-
-Transports internationaux – Conv.
-
-Annexe I
-(Articles 4 et 5)
-
-Règlement concernant le transport international ferroviaire
-des marchandises dangereuses (RID)
-Cette Annexe reçoit la version que la Commission d’experts arrête, selon l’article 69, § 4 de la Convention internationale concernant le transport des marchandises
-par chemins de fer (CIM) du 7 février 197038, pour le Règlement international concernant le transport des marchandises dangereuses par chemins de fer (RID)39, Annexe I à la CIM. La Commission d’experts en adapte également le texte, du point de
-vue rédactionnel, à celui de la Convention relative aux transports internationaux ferroviaires du 9 mai 1980.
-
-38
-39
-
-[RO 1975 189 245]
-Ce règlement a été restructuré avec effet au 1er juillet 2001 (voir RO 2001 1609).
-
 85
 
 0.742.403.1
 
 Chemin de fer
 
+Annexe I
+(Art. 4 et 5)
+
+Règlement concernant le transport international ferroviaire
+des marchandises dangereuses (RID)
+Cette Annexe reçoit la version que la Commission d’experts arrête, selon l’art. 69,
+§ 4 de la Convention internationale concernant le transport des marchandises par
+chemins de fer (CIM) du 7 février 197038, pour le Règlement international concernant le transport des marchandises dangereuses par chemins de fer (RID)39, Annexe
+I à la CIM. La Commission d’experts en adapte également le texte, du point de vue
+rédactionnel, à celui de la Convention relative aux transports internationaux ferroviaires du 9 mai 1980.
+
+38
+39
+
+86
+
+[RO 1975 189 245]
+Non publié au RO, ce règlement ne figure pas au présent recueil.
+Il peut être obtenu auprès de l’OFCL, diffusion des publications, 3003 Berne
+(voir RO 2000 1656, 2001 1609, 2004 2967 3631).
+
+Transports internationaux – Conv.
+
+0.742.403.1
 Annexe II
-(Article 8, § 1)
+(Art. 8, § 1)
 
 Règlement concernant le transport international ferroviaire
 des wagons de particuliers (RIP)
-Cette Annexe reçoit la version que la Commission d’experts arrête, selon l’article 69, § 4 de la Convention internationale concernant le transport des marchandises
-par chemins de fer (CIM) du 7 février l97040, pour le Règlement international concernant le transport des wagons de particuliers (RIP), Annexe IV à la CIM. La Commission d’experts en adapte également le texte, du point de vue rédactionnel, à celui
+Cette Annexe reçoit la version que la Commission d’experts arrête, selon l’art. 69,
+§ 4 de la Convention internationale concernant le transport des marchandises par
+chemins de fer (CIM) du 7 février 197040, pour le Règlement international concernant le transport des wagons de particuliers (RIP), Annexe IV à la CIM. La Commission d’experts en adapte également le texte, du point de vue rédactionnel, à celui
 de la Convention relative aux transports internationaux ferroviaires du 9 mai 1980.
 
 40
 
-86
-
 [RO 1975 189 252]
-
-0.742.403.1
-
-Transports internationaux – Conv.
-
-Annexe III
-(Article 8, § 2)
-
-Règlement concernant le transport international ferroviaire
-des conteneurs (RICo)
-Cette Annexe reçoit la version que la Commission d’experts arrête, selon l’article 69, § 4 de la Convention internationale concernant le transport des marchandises
-par chemins de fer (CIM) du 7 février l97041, pour le Règlement international concernant le transport des conteneurs (RICo), Annexe V à la CIM. La Commission
-d’experts en adapte également le texte, du point de vue rédactionnel, à celui de la
-Convention relative aux transports internationaux ferroviaires du 9 mai 1980.
-
-41
-
-[RO 1975 189 259]
 
 87
 
@@ -4724,8 +4860,26 @@ Convention relative aux transports internationaux ferroviaires du 9 mai 1980.
 
 Chemin de fer
 
+Annexe III
+(Art. 8, § 2)
+
+Règlement concernant le transport international ferroviaire
+des conteneurs (RICo)
+Cette Annexe reçoit la version que la Commission d’experts arrête, selon l’art. 69,
+§ 4 de la Convention internationale concernant le transport des marchandises par
+chemins de fer (CIM) du 7 février 197041, pour le Règlement international concernant le transport des conteneurs (RICo), Annexe V à la CIM. La Commission d’experts en adapte également le texte, du point de vue rédactionnel, à celui de la Convention relative aux transports internationaux ferroviaires du 9 mai 1980.
+
+41
+
+88
+
+[RO 1975 189 259]
+
+Transports internationaux – Conv.
+
+0.742.403.1
 Annexe IV
-(Article 8, § 3)
+(Art. 8, § 3)
 
 Règlement concernant le transport international ferroviaire
 des colis express (RlEx)
@@ -4733,14 +4887,16 @@ des colis express (RlEx)
 d’une manière particulièrement rapide aux conditions d’un tarif international.
 Ne peuvent être admises comme colis express que les marchandises qui peuvent
 normalement être chargées dans le fourgon des trains de voyageurs. Les tarifs internationaux peuvent déroger à cette règle.
-§ 2. Sont exclus du transport comme colis express les objets désignés à l’article 4
-des Règles uniformes. Les matières et objets énumérés dans le RID ou ceux qui sont
-visés par les accords et clauses tarifaires conclus en vertu de l’article 5, § 2 des Règles uniformes, ne sont admis au transport comme colis express que si ce mode de
-transport est expressément prévu par le RID ou par lesdits accords ou clauses tarifaires. Les tarifs internationaux déterminent si d’autres marchandises peuvent également être exclues du transport ou être admises sous condition.
+§ 2. Sont exclus du transport comme colis express les objets désignés à l’art. 4 des
+Règles uniformes. Les matières et objets énumérés dans le RID ou ceux qui sont
+visés par les accords et clauses tarifaires conclus en vertu de l’art. 5, § 2 des Règles
+uniformes, ne sont admis au transport comme colis express que si ce mode de transport est expressément prévu par le RID ou par lesdits accords ou clauses tarifaires.
+Les tarifs internationaux déterminent si d’autres marchandises peuvent également
+être exclues du transport ou être admises sous condition.
 § 3. Les colis express peuvent être remis au transport avec un document autre que
-celui qui est fixé en application de l’article 12, § 2 des Règles uniformes. Le modèle
-à utiliser et les inscriptions qui doivent ou peuvent y être portées sont déterminées
-par les tarifs internationaux. Ce document doit obligatoirement comporter:
+celui qui est fixé en application de l’art. 12, § 2 des Règles uniformes. Le modèle à
+utiliser et les inscriptions qui doivent ou peuvent y être portées sont déterminées par
+les tarifs internationaux. Ce document doit obligatoirement comporter:
 a)
 
 la désignation des gares expéditrice et destinataire;
@@ -4761,203 +4917,18 @@ e)
 
 l’énumération détaillée des pièces requises par les douanes ou d’autres autorités administratives, jointes au document de transport.
 
-§ 4. Les colis express doivent être transportés par des moyens rapides dans les délais prévus aux tarifs internationaux. Les délais de livraison doivent, en tout cas, être
-plus réduits que les délais appliqués en vertu de l’article 27 des Règles uniformes.42
+§ 4. Les colis express doivent être transportés par des moyens rapides dans les
+délais prévus aux tarifs internationaux. Les délais de livraison doivent, en tout cas,
+être plus réduits que les délais appliqués en vertu de l’art. 27 des Règles uniformes.42
 § 5. Les tarifs internationaux peuvent aussi prévoir des dérogations aux Règles
 uniformes autres que celles qui sont spécifiées ci-dessus. Il ne peut toutefois pas être
-dérogé aux articles 35 à 38, 40 à 42, 44 et 47 à 58 des Règles uniformes.
+dérogé aux art. 35 à 38, 40 à 42, 44 et 47 à 58 des Règles uniformes.
 § 6. Si les dispositions qui précèdent et celles des tarifs internationaux ne s’y opposent pas, les Règles uniformes sont applicables au transport des colis express.
 
 42
 
-88
-
-Nouvelle teneur de la phrase selon les décisions de la Commission de révision du 31 mai
-1990, en vigueur depuis le 1er juin 1991 (RO 1991 1592).
-
-0.742.403.1
-
-Transports internationaux – Conv.
-
-Champ d’application de la convention le 1er avril 1993
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Albanie*
-Allemagne
-Autriche*
-Belgique
-Bulgarie*
-Danemark*
-Espagne
-Finlande*
-France
-Grande-Bretagne
-Grèce
-Hongrie
-Irak*
-Iran*
-Irlande
-Italie
-Liban
-Liechtenstein
-Luxembourg
-Maroc
-Monaco
-Norvège
-Pays-Bas*
-Pologne*
-Portugal*
-Roumanie*
-Suède*
-Suisse
-Syrie
-Tchécoslovaquie*
-Tunisie*
-Turquie
-Yougoslavie
-
-1er juin
-27 février
-8 mars
-2 juin
-15 juillet
-18 juin
-15 janvier
-15 août
-3 septembre
-10 mai
-23 septembre
-14 janvier
-8 novembre
-12 avril
-9 septembre
-1er mars
-1er décembre
-30 janvier
-27 juillet
-2 juin
-6 décembre
-12 septembre
-15 janvier
-7 janvier
-7 juillet
-14 juin
-25 mars
-8 novembre
-11 octobre
-28 janvier
-2 juillet
-20 juin
-2 août
-
-Entrée en vigueur
-
-1984 A
-1985
-1983
-1983
-1982
-1981
-1982
-1984
-1982
-1983
-1986
-1982
-1984
-1985
-1986
-1985
-1983
-1985
-1983
-1987
-1989 A
-1984
-1982
-1985
-1986
-1983
-1985
-1983
-1985
-1983
-1984
-1985
-1982
-
-1er mai
-1er mai
-1er mai
-1er mai
-1er mai
-1er mai
-1er mai
-1er mai
-1er mai
-1er mai
-1er novembre
-1er mai
-1er mai
-1er octobre
-1er novembre
-1er mai
-1er mai
-1er mai
-1er mai
-1er août
-1er février
-1er mai
-1er mai
-1er mai
-1er novembre
-1er mai
-1er mai
-1er mai
-1er juin
-1er mai
-1er mai
-1er octobre
-1er mai
-
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1986
-1985
-1985
-1985
-1986
-1985
-1985
-1985
-1985
-1987
-1990
-1985
-1985
-1985
-1986
-1985
-1985
-1985
-1986
-1985
-1985
-1985
-1985
-
-Réserves et déclarations, voir ci-après
+Nouvelle teneur de la phrase selon les décisions de la Commission de révision du
+31 mai 1990, en vigueur depuis le 1er juin 1991 (RO 1991 1592).
 
 89
 
@@ -4965,62 +4936,255 @@ Réserves et déclarations, voir ci-après
 
 Chemin de fer
 
-Réserves et déclarations
-Albanie
-1. La République populaire socialiste d’Albanie déclare que, pour soumettre un
-différend à l’arbitrage, l’accord de toutes les parties au différend est nécessaire dans
-chaque cas particulier.
-2. Les lignes ferroviaires de la République populaire socialiste d’Albanie sont ouvertes seulement pour le trafic international des marchandises.
-3. L’adhésion de la République populaire socialiste d’Albanie sera effective après la
-liaison des chemins de fer albanais avec le réseau ferroviaire international.
-Autriche
-La République d’Autriche se réserve le droit, conformément à l’article 3, paragraphe
-1, de l’appendice A de la convention, de ne pas appliquer les dispositions concernant la responsabilité du chemin de fer en cas de mort et de blessures de voyageurs,
-lorsque l’accident est survenu sur son territoire et que le voyageur est ressortissant
-autrichien ou séjourne en Autriche de façon habituelle.
+Champ d’application de la convention le 6 juillet 2004
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Albanie*
+Algérie
+Allemagne
+Autriche*
+Belgique
+Bosnie et Herzégovine
 Bulgarie
-Conformément à l’article 12, paragraphe 3, de la convention, la Bulgarie déclare
-qu’elle ne se considère pas liée par l’article 12, paragraphe 1, de la convention, selon lequel tout différend entre les Etats parties peut être soumis à un tribunal arbitral.
-La Bulgarie se réserve le droit, conformément à l’article 3, paragraphe 1, de l’appendice A de la convention, de ne pas appliquer les dispositions concernant la responsabilité du chemin de fer en cas de mort et de blessures de voyageurs, lorsque
-l’accident aurait lieu sur son territoire et que le voyageur est ressortissant de la Bulgarie ou a sa résidence habituelle en Bulgarie.
+Croatie
 Danemark
-Même réserve que l’Autriche.
-Finlande
-Même réserve que l’Autriche.
-Irak
-Mêmes réserves que la Bulgarie.
-Iran
-Même réserve que l’Autriche.
-Pays-Bas
-La convention s’applique au Royaume en Europe.
+Espagne
+Finlande*
+France
+Grèce
+Hongrie
+Iran*
+Iraq*
+Irlande
+Italie
+Lettonie*
+Liban
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Maroc
+Monaco
+Norvège
+Pays-Bas*
+Pologne
+Portugal*
+République tchèque*
+Roumanie*
+Royaume-Uni
+Serbie-et-Monténégro
+Slovaquie*
+Slovénie
+Suède*
+Suisse
+Syrie
+
+1er juin
+28 novembre
+27 février
+8 mars
+2 juin
+5 août
+15 juillet
+30 septembre
+18 juin
+15 janvier
+15 août
+3 septembre
+23 septembre
+14 janvier
+12 avril
+8 novembre
+9 septembre
+1er mars
+23 février
+1er décembre
+30 janvier
+22 septembre
+27 juillet
+27 février
+2 juin
+6 décembre
+12 septembre
+15 janvier
+7 janvier
+7 juillet
+13 décembre
+14 juin
+10 mai
+24 janvier
+24 mars
+15 décembre
+25 mars
+8 novembre
+11 octobre
 
 90
 
-Transports internationaux – Conv.
+Entrée en vigueur
+
+1984 A
+1991
+1985
+1983
+1983
+1996 A
+1982
+1992 A
+1981
+1982
+1984
+1982
+1986
+1982
+1985
+1984
+1986
+1985
+2000 A
+1983
+1985
+1995 A
+1983
+1996 A
+1987
+1989 A
+1984
+1982
+1985
+1986
+1993 A
+1983
+1983
+2001 A
+1994 A
+1992 A
+1985
+1983
+1985
+
+1er mai
+1er mars
+1er mai
+1er mai
+1er mai
+1er octobre
+1er mai
+1er décembre
+1er mai
+1er mai
+1er mai
+1er mai
+1er novembre
+1er mai
+1er octobre
+1er mai
+1er novembre
+1er mai
+1er septembre
+1er mai
+1er mai
+1er novembre
+1er mai
+1er juin
+1er août
+1er février
+1er mai
+1er mai
+1er mai
+1er novembre
+1er février
+1er mai
+1er mai
+1er août
+1er juin
+1er février
+1er mai
+1er mai
+1er juin
+
+1985
+1992
+1985
+1985
+1985
+1996
+1985
+1992
+1985
+1985
+1985
+1985
+1986
+1985
+1985
+1985
+1986
+1985
+2000
+1985
+1985
+1995
+1985
+1996
+1987
+1990
+1985
+1985
+1985
+1986
+1994
+1985
+1985
+2001
+1994
+1993
+1985
+1985
+1986
 
 0.742.403.1
 
-Pologne
-La République populaire de Pologne déclare, en vertu de l’article 12, paragraphe 3,
-de la convention, qu’elle n’appliquera pas les dispositions contenues dans les paragraphes 1 et 2 dudit article.
-La République populaire de Pologne déclare, en vertu de l’article 3, paragraphe 1,
-de l’appendice A de la convention, qu’elle n’appliquera pas l’ensemble des dispositions relatives à la responsabilité du chemin de fer en cas de mort et de blessures de
-voyageurs, lorsque l’accident aurait lieu sur son territoire et que le voyageur est ressortissant polonais ou a sa résidence habituelle en Pologne.
-Portugal
-1. Conformément à l’article 12, paragraphe 3, de la COTIF, le recours à l’arbitrage
-ne sera pas admis pour régler des différends découlant de l’application des Règles
-uniformes CIV et des Règles uniformes CIM, selon le paragraphe 2 du même article.
-2. Conformément à l’article 3, paragraphe 1, des Règles uniformes CIV, l’ensemble
-des dispositions de ces Règles sur la responsabilité du chemin de fer en cas de mort
-ou de blessures de voyageurs ne sera pas applicable pour des accidents survenant en
-territoire portugais, lorsque les personnes sinistrées sont des ressortissants nationaux
-ou des étrangers résidant habituellement au Portugal.
-Roumanie
-Mêmes réserves que la Bulgarie.
-Suède
-Même réserve que l’Autriche.
-Tchécoslovaquie
-Mêmes réserves que la Bulgarie.
+Transports internationaux – Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Tunisie
+Turquie
+Ukraine*
+
+2 juillet
+20 juin
+11 septembre
+
+*
+
+Entrée en vigueur
+
+1984
+1985
+2003 A
+
+1er mai
+1er octobre
+1er janvier
+
+1985
+1985
+2004
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
+en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
+intergouvernementale pour les transports internationaux ferroviaires: www.otif.org
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 91
 
