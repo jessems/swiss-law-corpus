@@ -4,8 +4,8 @@ sr: "0.455"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/802_802_802"
 title: "Übereinkommen vom 19. September 1979 über die Erhaltung der europäischen wildlebenden Pflanzen und Tiere und ihrer natürlichen Lebensräume (mit Anhängen)"
 lang: "de"
-version: "1999-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/19990306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-802_802_802-19990306-de-pdf-a.pdf"
+version: "2004-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20040806/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20040806-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19802
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1981
 In Kraft getreten für die Schweiz am 1. Juni 1982
 
-(Stand am 15. November 2007)
+(Stand am 14. Dezember 2004)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Unterzeichner dieses
@@ -561,11 +561,13 @@ Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
 
-Geltungsbereich des Übereinkommens am 15. November 20073
+Geltungsbereich des Übereinkommens am 6. August 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+In-Kraft-Treten
 
 Albanien
 Andorra
@@ -607,6 +609,9 @@ Slowakei*
 Slowenien*
 Spanien*
 Tschechische Republik*
+Tunesien*
+Türkei*
+Ukraine*
 
 13. Januar
 13. Oktober
@@ -678,6 +683,9 @@ Tschechische Republik*
 29. September
 27. Mai
 25. Februar
+12. Januar
+2. Mai
+5. Januar
 
 1982
 1985
@@ -709,6 +717,9 @@ Tschechische Republik*
 1999
 1986
 1998
+1996 B
+1984
+1999
 
 1. September
 1. April
@@ -740,6 +751,9 @@ Tschechische Republik*
 1. Januar
 1. September
 1. Juni
+1. Mai
+1. September
+1. Mai
 
 1982
 1986
@@ -771,14 +785,9 @@ Tschechische Republik*
 2000
 1986
 1998
-
-3
-
-Inkrafttreten
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
-
+1996
+1984
+1999
 13
 
 0.455
@@ -790,23 +799,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Tunesien*
-Türkei*
-Ukraine*
 Ungarn*
 Vereinigtes Königreich*
-Akrotiri und Dhekelia*
-Insel Man
 Jersey
 Zypern*
 
-12. Januar
-2. Mai
-5. Januar
 16. November
 28. Mai
-24. Oktober
-24. August
 25. Oktober
 16. Mai
 
@@ -815,49 +814,34 @@ Zypern*
 
 14
 
-Inkrafttreten
+In-Kraft-Treten
 
-1996 B
-1984
-1999
 1989 B
 1982
-2001
-1992
 2002
 1988
 
-1. Mai
-1. September
-1. Mai
 1. März
 1. September
-24. Oktober
-24. August
 25. Oktober
 1. September
 
-1996
-1984
-1999
 1990
 1982
-2001
-1992
 2002
 1988
 
 Vorbehalte und Erklärungen siehe hiernach.
 Einwendungen siehe hiernach.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite des Europarates:
-http://conventions.coe.int/treaty/FR/v3MenuTraites.asp eingesehen oder bei der Direktion
+Die französischen und englischen Texte können auf der Internet-Seite des Europarates:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der Direktion
 für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-Anhang I4
+Anhang I3
 
 Streng geschützte Pflanzenarten
 (Med.) = im Mittelmeer
@@ -890,9 +874,9 @@ Culcita macrocarpa C. Presl
 Dryopteridaceae
 Dryopteris corleyi Fraser-Jenk.
 
-4
+3
 
-Fassung gemäss der Änd. vom 5. Dez. 1997, in Kraft seit 6. März 1998 (AS 2008 3257).
+Fassung gemäss der Änd. vom 6. Dez. 1996, in Kraft seit 7. März 1997 (AS 1998 1129).
 
 15
 
@@ -918,10 +902,7 @@ Ophioglossum polyphyllum A. Braun
 Salviniaceae
 Salvinia natans (L.) All.
 
-Gymnospermae
-Cupressaceae
-Tetraclinis articulata (Vahl) Masters
-Pinaceae
+Gymnospinaceae
 Abies nebrodensis (Lojac.) Mattei
 
 Angiospermae
@@ -934,16 +915,17 @@ Leucojum nicaeense Ard.
 Narcissus angustifolius Curt.
 Narcissus longispathus Pugsley
 Narcissus nevadensis Pugsley
+Narcissus scaberulus Henriq.
+Narcissus triandrus L.
+Narcissus viridiflorus Schousboe
+Sternbergia candida B. Mathew & Baytop
+
 16
 
 Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
 
-Narcissus scaberulus Henriq.
-Narcissus triandrus L.
-Narcissus viridiflorus Schousboe
-Sternbergia candida B. Mathew & Baytop
 Apocynaceae
 Rhazya orientalis (Decaisne) A. DC.
 Araceae
@@ -954,7 +936,7 @@ Asclepiadaceae
 Vincetoxicum pannonicum (Borhidi) Holub
 Boraginaceae
 Alkanna pinardii Boiss.
-Anchusa crispa Viv. (inclu. A. litoreae Moris)
+Anchusa crispa Viv. (inclu. A. litoreae)
 Lithodora nitida (H. Ern) R. Fernandes
 Myosotis praecox Hulphers
 Myosotis rehsteineri Wartm.
@@ -980,15 +962,15 @@ Campanula sabatia De Not.
 Jasione lusitanica A. DC.
 Physoplexis comosa (L.) Schur
 Trachelium asperuloides Boiss. & Orph.
+Caryophyllaceae
+Arenaria nevadensis Boiss. & Reuter
+Arenaria provincialis Chater & Halliday
 17
 
 0.455
 
 Natur- und Heimatschutz
 
-Caryophyllaceae
-Arenaria nevadensis Boiss. & Reuter
-Arenaria provincialis Chater & Halliday
 Cerastium alsinifolium Tausch
 Dianthus hypanicus Andrz.
 Dianthus nitidus Waldst. et Kit.
@@ -1022,13 +1004,17 @@ Silene velutina Pourret ex Loisel.
 Chenopodiaceae
 Beta adanensis Pamuk. apud Aellen
 Beta trojana Pamuk. apud Aellen
-Cremnophyton lanfrancoi Brullo et Pavone
 Kalidiopsis wagenitzii Aellen
 Kochia saxicola Guss.
 Microcnemum coralloides (Loscos & Pardo) subsp. anatolicum Wagenitz
 Salicornia veneta Pignatti & Lausi
 Salsola anatolica Aellen
 Suaeda cucullata Aellen
+Cistaceae
+Helianthemum alypoides Losa & Rivas Goday
+Helianthemum arcticum (Grosser) Janch.
+Helianthemum caput-felis Boiss.
+Tuberaria major (Willk.) Pinto da Silva & Roseira
 
 18
 
@@ -1036,11 +1022,6 @@ Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
 
-Cistaceae
-Helianthemum alypoides Losa & Rivas Goday
-Helianthemum arcticum (Grosser) Janch.
-Helianthemum caput-felis Boiss.
-Tuberaria major (Willk.) Pinto da Silva & Roseira
 Compositae
 Achillea glaberrima Klok.
 Achillea thracica Velen.
@@ -1062,7 +1043,7 @@ Centaurea alba L. subsp. heldreichii (Halacsy) Dostal
 (Centaurea heldreichii Halacsy)
 Centaurea alba L. subsp. princeps (Boiss. & Heldr.)
 Gugler (Centaurea princeps Boiss. & Heldr.)
-Centaurea akamatis Th. Georgiades & G. Chatzikiriakou
+Centaurea akamatis
 Centaurea attica Nyman subsp. megarensis (Halacsy & Hayek) Dostal
 (Centaurea megarensis Halacsy & Hayek)
 Centaurea balearica J. D. Rodriguez
@@ -1081,24 +1062,22 @@ Centaurea peucedanifolia Boiss. & Orph.
 Centaurea pineticola Iljin.
 Centaurea pinnata Pau
 Centaurea pontica Prodan & E. I. Nayardy
-19
-
-0.455
-
-Natur- und Heimatschutz
-
 Centaurea pseudoleucolepis Kleop
 Centaurea pulvinata (G. Blanca) G. Blanca
 Centaurea tchihatcheffii Fich. & Mey.
 Crepis crocifolia Boiss. & Heldr.
 Crepis granatensis (Willk.) G. Blanca & M. Cueto
 Crepis purpurea Willd. Bieb.
+19
+
+0.455
+
+Natur- und Heimatschutz
+
 Dendranthema zawadskyi (Herb.) Tzvel.
 Erigeron frigidus Boiss. ex DC.
-Helichrysum melitense (Pignatti) Brulo, Lanfranco, Pavone et Ronsisvalle
 Helichrysum sibthorpii Rouy
 Hymenostemma pseudanthemis (Kunze) Willd.
-Hyoseris frutescens Brullo et Pavone
 Jurinea cyanoides (L.) Reichenb.
 Jurinea fontqueri Cuatrec.
 Lagoseris purpurea (Willd.) Boiss.
@@ -1107,7 +1086,6 @@ Leontodon boryi Boiss. ex DC.
 Leontodon microcephalus (Boiss. ex DC.) Boiss.
 Leontodon siculus (Guss.) Finch & Sell
 Ligularia sibirica (L.) Cass.
-Palaeocyanus crassifolius (Bertoloni) Dostál
 Picris willkommii (Schultz Bip.) Nyman
 Santolina elegans Boiss. ex DC.
 Senecio elodes Boiss. ex DC.
@@ -1132,14 +1110,8 @@ Brassica hilarionis Post
 Brassica insularis Moris
 Brassica macrocarpa Guss.
 Brassica sylvestris (I.) Mill. subsp. taurica Tzvel.
-20
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
-
-0.455
-
 Braya purpurasceus (R. Br.) Bunge
-Cochlearia polonica Fröhlich
+Cochlearia polonica Frohlich
 Coincya rupestris Rouy (Hutera rupestris P. Porta)
 Coronopus navasii Pau
 Crambe koktebelica (Junge) N. Busch.
@@ -1147,6 +1119,12 @@ Crambe litwinonowii K. Gross.
 Diplotaxis ibicensis (Pau) Gomez-Campo
 Diplotaxis siettiana Maire
 Draba dorneri Heuffel
+20
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+
+0.455
+
 Erucastrum palustre (Pirona) Vis.
 Erysimum pieninicum (Zapal.) Pawl.
 Iberis arbuscula Runemark
@@ -1162,7 +1140,6 @@ Sisymbrium supinum L.
 Thlaspi cariense A. Carlström
 Thlaspi jankae A. Kern
 Cyperaceae
-Carex secalina Willd. ex Wahlenb.
 Eleocharis carniolica Koch
 Dioscoreaceae
 Borderea chouardii (Gaussen) Heslot
@@ -1177,12 +1154,6 @@ Euphorbia margalidiana Kuhbier & Lewejohann
 Euphorbia nevadensis Boiss. & Reuter
 Gentianaceae
 Centaurium rigualii Esteve Chueca
-21
-
-0.455
-
-Natur- und Heimatschutz
-
 Centaurium somedanum Lainz
 Gentiana liguistica R. de Vilm. Chopinet
 Gentianella anglica (Pugsley) E. F. Warburg
@@ -1191,6 +1162,13 @@ Erodium astragaloides Boiss. & Reuter
 Erodium chrysanthum L’Herit. ex DC.
 Erodium paularense Fernandez-Gonzalez & Izco
 Erodium rupicola Boiss.
+
+21
+
+0.455
+
+Natur- und Heimatschutz
+
 Gesneriaceae
 Haberlea rhodopensis Friv.
 Jankaea heldreichii (Boiss.) Boiss.
@@ -1223,20 +1201,20 @@ Hypericum salsugineum Robson & Hub.-Mor.
 Iridaceae
 Crocus abantensis T. Baytop & Mathew
 Crocus cyprius Boiss. & Kotschy
+Crocus etruscus Parl.
+Crocus hartmannianus Holmboe
+Crocus robertianus C. D. Brickell
+Gladiolus felicis Mirek
+Iris marsica Ricci & Colasante
+
 22
 
 Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
 
-Crocus etruscus Parl.
-Crocus hartmannianus Holmboe
-Crocus robertianus C. D. Brickell
-Gladiolus felicis Mirek
-Iris marsica Ricci & Colasante
 Labiatae
 Dracocephalum austriacum L.
-Dracocephalum ruyschiana L.
 Micromeria taygetea P. H. Davis
 Nepeta dirphya (Boiss.) Heldr. ex Halacsy
 Nepeta sphaciotica P. H. Davis
@@ -1274,18 +1252,18 @@ Astragalus physocalyx Fischer
 Astragalus psedopurpureus Gusul.
 Astragalus setosulus Gontsch.
 Astragalus tanaiticus C. Koch.
-23
-
-0.455
-
-Natur- und Heimatschutz
-
 Astragalus tremolsianus Pau
 Astragalus verrucosus Moris
 Cytisus aeolicus Guss. ex Lindl.
 Genista dorycnifolia Font Quer
 Genista holopetala (Fleischm. ex Koch) Baldacci
 Genista tetragona Bess.
+23
+
+0.455
+
+Natur- und Heimatschutz
+
 Glycyrrhiza iconica Hub.-Mor.
 Hedysarum razoumovianum Fisch. et Helm.
 Ononis maweana Ball
@@ -1325,18 +1303,18 @@ Fritillaria euboeica (Rix Doerfler) Rix
 Fritillaria graeca Boiss.
 Fritillaria gussichiae (Degen & Doerfler) Rix
 Fritillaria montana Hoppe.
-24
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
-
-0.455
-
 Fritillaria obliqua Ker-Gawl.
 Fritillaria rhodocanakis Orph. ex Baker
 Fritillaria tuntasia Heldr. ex Halacsy
 Lilium jankae A. Kerner
 Lilium rhodopaeum Delip.
 Muscari gussonei (Parl.) Tod.
+24
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+
+0.455
+
 Ornithogalum reverchonii Lange
 Scilla morrisii Meikle
 Scilla odorata Link
@@ -1370,19 +1348,17 @@ Ophrys isaura Renz & Taub.
 Ophrys kotschyi Fleischm. & Soo
 Ophrys lunulata Parl.
 Ophrys lycia Renz & Taub.
-Ophrys oestrifera Bieb.
+Orchis punctulata Stev. ex Lindl.
+Platanthera obtusata (Pursh) Lindl. subsp. oligantha (Turcz.) Hulten
+Spiranthes aestivalis (Poiret) L. C. M. Richard
+Steveniella satyrioides (Stev.) Schlechter.
+
 25
 
 0.455
 
 Natur- und Heimatschutz
 
-Ophrys taurica (Aggeenko) Nevski
-Orchis provincialis Balb.
-Orchis punctulata Stev. ex Lindl.
-Platanthera obtusata (Pursh) Lindl. subsp. oligantha (Turcz.) Hulten
-Spiranthes aestivalis (Poiret) L. C. M. Richard
-Steveniella satyrioides (Stev.) Schlechter.
 Paeoniaceae
 Paeonia cambessedesii (Willk.) Willk.
 Paeonia clusii F. C. Stern subsp. rhodia (Stearn) Tzanoudakis
@@ -1407,24 +1383,26 @@ Polygonaceae
 Polygonum praelongum Coode & Cullen
 Rheum rhaponticum L.**
 Rumex rupestris Le Gall
-Posidonaceae
+Potamogetonaceae
+Cymodocea nodosa (Med.)
 Posidonia oceanica (Med.)
+Zostera marina (Med.)
 Primulaceae
 Androsace cylindrica DC.
 Androsace mathildae Levier
 Androsace pyrenaica Lam.
 Cyclamen coum Mill.
 Cyclamen kuznetzovii Kotov et Czernova.
+Cyclamen mirabile Hildebr.
+Lysimachia minoricensis J. D. Rodriguez
+Primula apennina Widmer
+Primula deorum Velen.
 26
 
 Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
 
-Cyclamen mirabile Hildebr.
-Lysimachia minoricensis J. D. Rodriguez
-Primula apennina Widmer
-Primula deorum Velen.
 Primula frondosa Janka
 Primula egaliksensis Wormsk.
 Primula glaucescens Moretti
@@ -1462,14 +1440,15 @@ Potentilla delphinensis Gren. & Godron
 Potentilla emilii-popii E. I. Nayardy
 Potentilla silesiaca Uechtr.
 Pyrus anatolica Browicz
-Rubiaceae
-Galium cracoviense Ehrend.
+
 27
 
 0.455
 
 Natur- und Heimatschutz
 
+Rubiaceae
+Galium cracoviense Ehrend.
 Galium globuliferum Hub.-Mor. & Reese
 Galium litorale Guss.
 Galium moldavicum (Dobrescu) Franco
@@ -1494,7 +1473,6 @@ Linaria ficalhoana Rouy
 Linaria flava (Poiret) Desf.
 Linaria hellenica Turril
 Linaria loeselii Schweigger
-Linaria pseudolaxiflora Lojacono
 Linaria ricardoi Cout.
 Linaria tursica B. Valdes & Cabezudo
 Lindernia procumbens (Krocker) Philcox
@@ -1509,8 +1487,6 @@ Verbascum stepporum Hub.-Mor.
 Veronica euxina Turrill
 Veronica oetaea L.-A. Gustavsson
 Veronica turrilliana Stoj. et Stef.
-Selaginaceae
-Globularia stygia Orph. ex Boiss.
 
 28
 
@@ -1518,6 +1494,8 @@ Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
 
+Selaginaceae
+Globularia stygia Orph. ex Boiss.
 Solanaceae
 Atropa baetica Willk.
 Mandragora officinarum L.
@@ -1554,15 +1532,16 @@ Petagnia saniculifolia Guss.
 Rouya polygama (Desf.) Coincy
 Seseli intricatum Boiss.
 Thorella verticillatinundata (Thore) Briq.
-Valerianaceae
-Centranthus kellererii (Stoj. Stef. et Georg.) J.K.B. Richardson
-Centranthus trinervis (Viv.) Beguinot
+
 29
 
 0.455
 
 Natur- und Heimatschutz
 
+Valerianaceae
+Centranthus kellererii (Stoj. Stef. et Georg.) Stoj. et Stef.
+Centranthus trinervis (Viv.) Beguinot
 Violaceae
 Viola athois W. Becker
 Viola cazorlensis Gandoger
@@ -1570,10 +1549,6 @@ Viola cryana Gillot
 Viola delphinantha Boiss.
 Viola hispida Lam.
 Viola jaubertiana Mares & Vigineix
-Zannichelliacea
-Cymodocea nodosa (Med.)
-Zosteracea
-Zostera marina (Med.)
 
 Bryophyta
 Bryopsida: Anthocerotae
@@ -1593,14 +1568,15 @@ Gymnomitriaceae
 Marsupella profunda Lindb.
 Jungermanniaceae
 Jungermannia handelii (Schiffn.) Amak.
-Ricciaceae
-Riccia breidleri Jur. ex Steph.
+
 30
 
 Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
 
+Ricciaceae
+Riccia breidleri Jur. ex Steph.
 Riellaceae
 Riella helicophylla (Mont.) Hook.
 Scapaniaceae
@@ -1629,8 +1605,6 @@ Orthotrichaceae
 Orthotrichum rogeri Brid.
 Sphagnaceae
 Sphagnum pylaisii Brid.
-Splachnaceae
-Tayloria rudolphiana (Garov.) B. S. G.
 
 31
 
@@ -1638,18 +1612,27 @@ Tayloria rudolphiana (Garov.) B. S. G.
 
 Natur- und Heimatschutz
 
+Splachnaceae
+Tayloria rudolphiana (Garov.) B. S. G.
+
+32
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+
+0.455
+
 Einheimische Arten der makaronesischen Gegend
 Pteridophyta
 Aspleniaceae
-Asplenium azoricum Lovis, Rasbach & Reichstein
+Asplenium azoricum Lovis
 Dryopteridaceae
 Polystichum drepanum (Swartz) C. Presl
 Hymenophyllaceae
-Hymenophyllum maderensis Gibby & Lowis
+Hymenophyllum maderensis
 Isoetaceae
 Isoetes azorica Durieu ex Milde
 Lycopodiaceae
-Diphasium maderense (Wilce.) Rothm.
+Diphasium madeirense (Wilee.) Rothm.
 Marsileaceae
 Marsilea azorica Launert
 
@@ -1665,15 +1648,16 @@ Caralluma burchardii N. E. Brown
 Ceropegia chrysantha Svent.
 Berberidaceae
 Berberis maderensis Lowe
-Boraginaceae
-Echium gentianoides Webb ex Coincy
-Echium handiense Svent.
-32
 
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+33
 
 0.455
 
+Natur- und Heimatschutz
+
+Boraginaceae
+Echium gentianoides Webb ex Coincy
+Echium handiense Svent.
 Echium pininana Webb et Berth.
 Myosotis azorica H. C. Watson
 Myosotis maritima Hochst. ex Seub.
@@ -1711,17 +1695,16 @@ Cheirolophus tagananensis (Svent.) Holub
 Helichrysum monogynum B. L. Burth. & Sunding
 Helichrysum gossypinum Webb
 Hypochoeris oligocephala (Svent. & D. Bramwell) Lack
+34
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+
+0.455
+
 Lactuca watsoniana Trelease
 Leotodon filii (Hochst. ex Seub.) Paiva & Orm.
 Onopordum carduelinum Bolle
 Onopordum nogalesii Svent.
-
-33
-
-0.455
-
-Natur- und Heimatschutz
-
 Pericallis hadrosomus Svent.
 Pericallis malvifolia (L’Hér) B. Nord.
 Phagnalon benetii Lowe
@@ -1757,15 +1740,16 @@ Scabiosa nitens Roem. & Schult.
 Ericaceae
 Daboecia azorica Tutin & Warb.
 Erica scoparia L. subsp. azorica (Hochst.) D. A. Webb
-Euphorbiaceae
-Euphorbia bourgaeana Gay ex Boiss.
-Euphorbia handiensis Burchard
-34
 
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+35
 
 0.455
 
+Natur- und Heimatschutz
+
+Euphorbiaceae
+Euphorbia bourgaeana Gay ex Boiss.
+Euphorbia handiensis Burchard
 Euphorbia lambii Svent.
 Euphorbia stygiana H. C. Watson
 Geraniaceae
@@ -1803,14 +1787,14 @@ Vicia dennesiana H. C. Watson
 Liliaceae
 Androcymbium psammophilum Svent.
 Smilax divaricata Sol. ex Wats.
-Myricaceae
-Myrica rivas-martinezii Santos.
-35
+36
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
 
-Natur- und Heimatschutz
-
+Myricaceae
+Myrica rivas-martinezii Santos.
 Oleaceae
 Jasminium azoricum L.
 Picconia azorica (Tutin) Knbol.
@@ -1827,7 +1811,7 @@ Plumbaginaceae
 Limonium arborescens (Brouss.) Kuntze
 Limonium dendroides Svent.
 Limonium fruticans (Webb) O. Kuntze
-Limonium perezii (Stapf) Hubb
+Limonium perezii Stapf
 Limonium preauxii (Webb et Berth.) O. Kuntze
 Limonium spectabile (Svent.) Kunkel & Sunding
 Limonium sventenii Santos & Fernandez Galvan
@@ -1843,15 +1827,15 @@ Chamaemeles coriacea Lindl.
 Dendriopoterium pulidoi Svent.
 Marcetella maderensis (Bornm.) Svent.
 Prunus lusitanica subsp. azorica (Moui.). Franco
-Rutaceae
-Ruta microcarpa Svent.
 
-36
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+37
 
 0.455
 
+Natur- und Heimatschutz
+
+Rutaceae
+Ruta microcarpa Svent.
 Santalaceae
 Kunkeliella canariensis Stearn
 Kunkeliella psilotoclada (Svent.) Stearn
@@ -1881,28 +1865,28 @@ Sanicula azorica Gunthn. ex Seub.
 Violaceae
 Viola paradoxa Lowe
 
-Bryophyta
-Bryopsida: Musci
-Echinodiaceae
-Echinodium spinosum (Mitt.) Jur.
-
-37
-
-0.455
-
-Natur- und Heimatschutz
-
-Pottiaceae
-Bryoerythrophyllum machadoanum (Sergio) M. Hill
-Thamniaceae
-Thamnobryum fernandesii Sergio
-
 38
 
 Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-Anhang II5
+
+Bryophyta
+Bryopsida: Musci
+Echinodiaceae
+Echinodium spinosum (Mitt.) Jur.
+Pottiaceae
+Bryoerythrophyllum machadoanum (Sergio) M. Hill
+Thamniaceae
+Thamnobryum fernandesii Sergio
+
+39
+
+0.455
+
+Natur- und Heimatschutz
+
+Anhang II4
 
 Streng geschützte Tierarten
 Wirbeltiere
@@ -1936,15 +1920,15 @@ Microtus cabrerae
 Microtus tatricus
 Spalax graecus
 
-5
+4
 
-Fassung gemäss der Änd. vom 1. Dez. 2001, in Kraft seit 1. März 2002 (AS 2008 3257).
+40
 
-39
+Fassung gemäss der Änd. vom 6. Dez. 1996, in Kraft seit 7. März 1997 (AS 1998 1129).
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Gliridae
 Dryomis laniger
@@ -1987,11 +1971,11 @@ Bovidae
 Capra aegagrus
 Capra pyrenaica pyrenaica
 Gazella subgutturosa
-40
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+41
 
 0.455
+
+Natur- und Heimatschutz
 
 Gazella dorcas
 Ovibos moschatus
@@ -2035,11 +2019,11 @@ Balaenidae
 Balaena mysticetus
 Eubalaena glacialis
 
-41
+42
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Vögel
 Gaviiformes
@@ -2081,11 +2065,11 @@ alle Arten
 Threskiornithidae
 alle Arten
 
-42
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+43
 
 0.455
+
+Natur- und Heimatschutz
 
 Phoenicopteridae
 Phoenicopterus ruber
@@ -2125,11 +2109,11 @@ Porzana parva
 Otididae
 alle Arten
 
-43
+44
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Charadriiformes
 Charadriidae
@@ -2175,11 +2159,11 @@ Larus melanocephalus
 Larus minutus
 Larus (Xenia) sabini
 Pagophila eburnea
-44
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+45
 
 0.455
+
+Natur- und Heimatschutz
 
 Sterna albifrons
 Sterna dougallii
@@ -2218,11 +2202,11 @@ Coracias garrulus
 Upopidae
 Upopa epops
 
-45
+46
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Piciformes
 alle Arten
@@ -2265,11 +2249,11 @@ Monticola saxatilis
 Monticola solitarius
 Oenanthe finischii
 Oenanthe hispanica
-46
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+47
 
 0.455
+
+Natur- und Heimatschutz
 
 Oenanthe isabellina
 Oenanthe leucura
@@ -2315,11 +2299,11 @@ Carduelis cannabina
 Carduelis carduelis
 Carduelis chloris
 Carduelis flammea
-47
+48
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Carduelis flavirostris
 Carduelis hornemanni
@@ -2361,11 +2345,11 @@ Emydidae
 Emys orbicularis
 Mauremys caspica1*)
 
-48
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+49
 
 0.455
+
+Natur- und Heimatschutz
 
 Dermochelyidae
 Dermochelys coriacea
@@ -2411,11 +2395,11 @@ Lacerta schreiberi
 Lacerta trilineata
 Lacerta viridis
 Ophisops elegans
-49
+50
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Podarcis erhardii
 Podarcis filfolensis
@@ -2462,11 +2446,11 @@ Vipera kaznakovi
 Vipera latasti
 Vipera lebetina4*)
 Vipera pontica
-50
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+51
 
 0.455
+
+Natur- und Heimatschutz
 
 Vipera ursinii
 Vipera wagneri
@@ -2511,11 +2495,11 @@ Discoglossus sardus
 Neurergus crocatus
 Neurergus strauchi
 
-51
+52
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Pelobatidae
 Pelobates cultripes
@@ -2555,11 +2539,11 @@ Huso huso (Med.)
 Salmoniformes
 Umbridae
 Umbra krameri
-52
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+53
 
 0.455
+
+Natur- und Heimatschutz
 
 Cypriniformes
 Cyprinidae
@@ -2578,11 +2562,11 @@ Perciformes
 Percidae
 Zingel asper
 
-53
+54
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Wirbellose
 Gliederfüssler
@@ -2626,11 +2610,11 @@ Erebia calcaria
 Erebia christi
 Erebia sudetica
 Eriogaster catax
-54
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+55
 
 0.455
+
+Natur- und Heimatschutz
 
 Euphydryas (Eurodryas) aurinia
 Fabriciana elisa
@@ -2674,11 +2658,11 @@ Luria lurida (= Cypraea lurida) (Med.)
 Mitra zonata (Med.)
 Ranella olearia (Med.)
 Schilderia achatidea (Med.)
-55
+56
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Tonna galea (Med.)
 Zonaria pyrum (Med.)
@@ -2717,11 +2701,11 @@ Ophidiaster ophidianus (Med.)
 Echinidae
 Centrostephanus longispinus (Med.)
 
-56
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+57
 
 0.455
+
+Natur- und Heimatschutz
 
 Cnidaria
 Hydrozoa
@@ -2737,11 +2721,11 @@ Asbestopluma hypogea (Med.)
 Axinelle polyploides (Med.)
 Petrobiona massiliana (Med.)
 
-57
+58
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Bemerkungen zu Anhang II
 Am 3. Dezember 1993 hat der Ständige Ausschuss des Übereinkommens die folgende Empfehlung (Nr. 39 [1993]) angenommen:
@@ -2775,12 +2759,13 @@ Salamandra lanzai (Salamandra atra lanzai)
 sie nur aufgrund einiger weniger Exemplare beschrieben worden war; sie ist nun
 anerkannt als eine andere Art von Discus.
 
-58
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+59
 
 0.455
-Anhang III6
+
+Natur- und Heimatschutz
+
+Anhang III5
 
 Geschützte Tierarten
 Wirbeltiere
@@ -2809,19 +2794,20 @@ Microtidae
 Microtus ratticeps (oeconomus)
 Microtus nivalis (librunii)
 Microtus cabrerae
-Cetacea
-alle nicht in Anhang II aufgeführten Arten
-6
 
-Fassung gemäss der Änd. vom 5. Dez. 1997, in Kraft seit 6. März 1998
-(AS 2008 3257).
+5
 
-59
+60
+
+Fassung gemäss der Änd. vom 26. Jan. 1996, in Kraft seit 27. April 1996
+(AS 1996 2560).
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
 
-Natur- und Heimatschutz
-
+Cetacea
+alle nicht in Anhang II aufgeführten Arten
 Carnivora
 Mustelidae
 Meles meles
@@ -2854,6 +2840,12 @@ Capra pyrenaica
 Rupicapra rupicapra
 Bison bonasus
 
+61
+
+0.455
+
+Natur- und Heimatschutz
+
 Vögel
 Alle nicht in Anhang II aufgeführten Arten, ausser:
 Larus marinus
@@ -2861,14 +2853,8 @@ Larus fuscus
 Larus argentatus
 Columba palumbus
 Passer domesticus
-60
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
-
-0.455
-
 Sturnus vulgaris
-Garrulus glandarius
+Farrulus glandarius
 Pica pica
 Corvus monedula
 Corvus frugilegus
@@ -2881,17 +2867,6 @@ Amphibien
 Alle nicht in Anhang II aufgeführten Arten
 
 Fische
-Pleurotremata
-Lamnidae
-Isurus oxyrinchus (Méd.)
-Lamna nasus (Méd.)
-Carcharhinidae
-Prionace glauca (Méd.)
-Squatinidae
-Squatina squatina (Méd.)
-Hypotremata
-Rajidae
-Raja alba (Méd.)
 Petromyzoniformes
 Petromyzonidae
 Eudontomyzon hellenicum
@@ -2902,16 +2877,17 @@ Lampetra planeri
 Lampetra zanandreai
 Petromyzon marinus
 
-61
+62
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Acipenseriformes
 Acipenseridae
 Acipenser ruthenus
 Acipenser stellatus
+Acipenser sturio
 Huso huso
 Clupeiformes
 Clupeidae
@@ -2926,7 +2902,7 @@ Thymallidae
 Thymallus thymallus
 Salmonidae
 Hucho hucho
-Salmo salar7
+Salmo salar1)
 Cypriniformes
 Cyprinidae
 Abramis ballerus
@@ -2940,22 +2916,19 @@ Barbus comiza
 Barbus meridionalis
 Barbus microcephalus
 Barbus peloponesis
+
+63
+
+0.455
+
+Natur- und Heimatschutz
+
 Barbus plebejus
 Barbus sclateri
 Barbus steindachneri
 Chalcalburnus chalcoides
 Chondrostoma genei
 Chondrostoma kneri
-7
-
-62
-
-Die Bestimmungen dieses Anhangs gelten nicht für die Lachse im Meer.
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
-
-0.455
-
 Chondrostoma lemingi
 Chondrostoma lusitanicum
 Chondrostoma nasus
@@ -2984,6 +2957,12 @@ Phoxinellus adspersus
 Phoxinellus hispanicus
 Pseudophoxinus marathonicus
 Pseudophoxinus stymphalicus
+64
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+
+0.455
+
 Rhodeus sericeus
 Rutilus alburnoides
 Rutilus arcasii
@@ -3003,12 +2982,6 @@ Cobitis paludicola
 Cobitis taenia
 Cobitis trichonica
 Misgurnis fossilis
-63
-
-0.455
-
-Natur- und Heimatschutz
-
 Sabanejewia aurata
 Sabanejewia calderoni
 Siluriformes
@@ -3019,6 +2992,13 @@ Atheriniformes
 Cyprinodontidae
 Aphanius fasciatus
 Aphanius iberus
+
+65
+
+0.455
+
+Natur- und Heimatschutz
+
 Gasterosteiformes
 Syngnathidae
 Syngnathus abaster
@@ -3031,11 +3011,6 @@ Cottidae
 Cottus poecilopus
 Myoxocephalus quadricornis
 Perciformes
-Serranidae
-Epinephelus marginatus (Méd.)
-Sciaeniddae
-Sciaena umbra (Méd.)
-Umbrina cirrosa (Méd.)
 Percidae
 Gymnocephalus baloni
 Gymnocephalus schraetzer
@@ -3044,12 +3019,6 @@ Zingel zingel
 Zingel streber
 Blenniidae
 Blennius fluviatilis
-64
-
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
-
-0.455
-
 Gobiidae
 Gobius fluviatilis
 Gobius kessleri
@@ -3064,6 +3033,12 @@ Pomatoschistus microps
 Pomatoschistus minutus
 Proterorhinus marmoratus
 
+66
+
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+
+0.455
+
 Wirbellose
 Gliederfüssler
 Insecta
@@ -3076,18 +3051,6 @@ Decapoda
 Astacus astacus
 Austropotamobius pallipes
 Austropotamobius torrentium
-Homarus gammarus (Méd.)
-Maja squinado (Méd.)
-Palinurus elephas (Méd.)
-Scyllarides latus (Méd.)
-Scyllarides pigmaeus (Méd.)
-Scyllarus arctus (Méd.)
-
-65
-
-0.455
-
-Natur- und Heimatschutz
 
 Mollusken
 Gastropoda
@@ -3104,30 +3067,13 @@ Hirudinea
 Arhynchobdellae
 Hirudo medicinalis
 
-Echinodermes
-Echinoidea
-Paracentrotus lividu (Méd.)
-
-Cnidaires
-Hexacorallia
-Antipathes sp. plur. (Méd.)
-Alcionaria
-Corallium rubrun (Méd.)
-
-Eponges
-Porifera
-Hippospongia communis (Méd.)
-Spongia agaricina (Méd.)
-Spongia officinalis (Méd.)
-Spongia zimocca (Méd.)
-
-66
+67
 
 0.455
 
-Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
+Natur- und Heimatschutz
 
-Anhang IV8
+Anhang IV6
 
 Verbotene Mittel und Methoden des Tötens, Fangens und
 anderer Formen der Nutzung
@@ -3141,16 +3087,16 @@ Spiegel und andere blendende Vorrichtungen
 Vorrichtungen zur Beleuchtung der Ziele
 Visiervorrichtungen für das Schiessen bei Nacht mit elektronischem Bildverstärker
 oder Bildumwandler
-Sprengstoffe9
-Netze10
-Fallen11
+Sprengstoffe7
+Netze8
+Fallen9
 Gift und vergiftete oder betäubende Köder
 Begasen und Ausräuchern
 Halbautomatische oder automatische Waffen, deren Magazin mehr als zwei Patronen aufnehmen kann
 Flugzeuge
 Fahrende Kraftfahrzeuge
 Vögel
-Schlingen12
+Schlingen10
 Leimruten
 Haken
 Als Lockmittel verwendete geblendete oder verstümmelte lebende Vögel
@@ -3165,11 +3111,13 @@ Sprengstoffe
 Netze
 Fallen
 Gift und vergiftete oder betäubende Köder
+6
+7
 8
 9
 10
-11
-12
+
+68
 
 Bereinigt gemäss der Änd. vom 24. März 1995, in Kraft seit 25. Juni 1995
 (AS 1996 727).
@@ -3178,11 +3126,9 @@ Soweit Tiere in Mengen und/oder wahllos gefangen oder getötet werden.
 Soweit Tiere in Mengen und/oder wahllos gefangen oder getötet werden.
 Ausser Lagopus nördlich des 58. Breitengrads N
 
-67
+Europäische wildlebende Pflanzen und Tiere und ihre natürlichen Lebensräume
 
 0.455
-
-Natur- und Heimatschutz
 
 Halbautomatische oder automatische Waffen, deren Magazin mehr als zwei Patronen aufnehmen kann
 Flugzeuge
@@ -3198,4 +3144,10 @@ Krebse (Decapoda)
 Sprengstoffe
 Gifte
 
-68
+69
+
+0.455
+
+70
+
+Natur- und Heimatschutz
