@@ -1,0 +1,208 @@
+---
+jurisdiction: "BL"
+number: "790.424"
+title: "Verordnung über das Naturschutzgebiet «Fröschenegg», Muttenz"
+lang: "de"
+version: "1999-02-01"
+source: "https://www.lexfind.ch/tolv/17406/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4013"
+format: "pdf"
+---
+
+1
+
+790.424
+
+Verordnung
+über das Naturschutzgebiet «Fröschenegg», Muttenz
+Vom 15. Dezember 1998 (Stand 1. Januar 2007)
+
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+beschliesst:
+§ 1
+Schutzgebiet
+1
+Das Gebiet «Fröschenegg», Muttenz, bestehend aus einem Anteil der Parzelle Nr. 1026, im Eigentum der Bürgergemeinde Muttenz, wird als Objekt von lokaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+2
+Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
+der kantonalen Naturschutzfachstelle eingesehen werden kann.3 Die Gesamtfläche des Naturschutzgebietes beträgt 1.28 ha.
+§ 2
+Schutzziel
+1
+Für das Naturschutzgebiet gelten folgende Schutzziele:
+a.
+Erhaltung und Förderung der standortgemässen Waldgesellschaften mit
+ihrer typischen Fauna und Flora;
+b.
+Erhaltung des Altholzbestandes als Altholzinsel im Altholzverbundsystem
+mit Rütihard-Rothallen und Dürrain;
+c.
+Erhaltung als Lebensraum für störungsempfindliche sowie für Alt- und
+Totholz bewohnende Arten.
+§ 3
+Schutzmassnahmen
+1
+Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
+Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+2
+Verboten sind insbesondere:
+a.
+Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
+jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
+b.
+Campieren, Lagern in Gruppen;
+1) GS 31.59, SGS 790
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.473
+
+2
+
+790.424
+
+c.
+
+Durchführen von sportlichen Veranstaltungen abseits der bezeichneten
+Wege;
+d.
+Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+e.
+Entfachen von Feuer ohne Bewilligung;
+f.
+Betreten mit Hunden, Reiten sowie Befahren mit Mountainbikes;
+g.
+Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
+h.
+Erstellen neuer Wald- und Maschinenwege;
+i.
+Entfernen von Gehölzen, soweit dies im Nutzungs- und Pflegeplan nicht
+vorgesehen ist.
+3
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutzungsund Pflegekonzept.
+§ 4
+Aufsicht, Pflege und Unterhalt
+1
+Aufsicht, Pflege und Unterhalt obliegen den Grundeigentümern in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 1) über den
+Natur- und Landschaftsschutz bleiben massgebend.
+2
+Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten
+übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
+3
+Das von der Einwohnergemeinde Muttenz, der Grundeigentümerin, der kantonalen Naturschutzfachstelle und dem Forstamt gemeinsam erarbeitete Pflegeund Nutzungskonzept bildet die Grundlage für Nutzung, Pflege und Unterhalt
+des geschützten Gebietes.
+4
+Das Pflege- und Nutzungskonzept ist nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
+5
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden.
+§ 5
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+2
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+
+1) GS 31.59, SGS 790
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.473
+
+3
+
+790.424
+
+§ 6
+Waldareal
+1
+Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
+des naturnahen Waldbaus.
+2
+Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Waldwirtschaftsplanes in die forstliche Planung zu integrieren.
+3
+Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
+§ 7
+Jagd
+1
+Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
+2
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
+verjüngt werden können.
+§ 8
+Veränderungen im Schutzgebiet
+1
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+§ 9
+Übertretungen
+1
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+2
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+§ 10
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Februar 1999. in Kraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.473
+
+790.424
+
+4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.12.1998
+
+01.02.1999
+
+Erlass
+
+Erstfassung
+
+GS 33.473
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.473
+
+790.424
+
+5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+15.12.1998
+
+01.02.1999
+
+Erstfassung
+
+GS 33.473
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.473
