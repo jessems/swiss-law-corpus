@@ -4,8 +4,8 @@ sr: "837.063.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1822_1822_1822"
 title: "Ordonnance du 28 novembre 1983 sur les systèmes d'information et de paiement de l'assurance-chômage"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1822_1822_1822/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1822_1822_1822-20010101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1822_1822_1822/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1822_1822_1822-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ de l’assurance-chômage
 
 837.063.1
 
-du 28 novembre 1983 (Etat le 19 décembre 2000)
+du 28 novembre 1983 (Etat le 10 décembre 2002)
 
 Le Conseil fédéral suisse,
-vu les articles 83, 1er alinéa, lettres h et i, 97 et 109, de la loi du 25 juin 19821 sur
-l’assurance-chômage (LACI),
+vu les art. 83, al. 1, let. h et i, 96b, 96c et 109 de la loi du 25 juin 1982
+sur l’assurance-chômage (LACI)1,2
 arrête:
 
 Art. 1
@@ -59,7 +59,7 @@ Art. 2
 
 Tâches du seco
 
-1 Le Secrétariat d’Etat à l’économie2 (seco) assure, en sa qualité d’organe de com-
+1 Le Secrétariat d’Etat à l’économie3 (seco) assure, en sa qualité d’organe de com-
 
 pensation de l’assurance-chômage, le fonctionnement du SIAC.
 2 Il règle la saisie et la transmission des données par les offices cantonaux du travail
@@ -73,11 +73,13 @@ Tâches de l’office du travail et de la caisse de chômage
 
 l’article 5 et les transmettent au SIAC ainsi qu’aux SIPAC, en utilisant à cet effet les
 supports de données prescrits par le seco.
-
 RO 1983 1822
 1
 RS 837.0
 2
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3949).
+3
 Nouvelle dénomination selon l’art. 22 al. 1 ch. 17 de l’O du 17 nov. 1999, en vigueur
 depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
 tout le présent texte.
@@ -103,13 +105,13 @@ et survivants (CC)
 1 La CC contrôle les numéros AVS qui sont communiqués par le SIAC ainsi que les
 numéros des caisses de compensation AVS qui sont compétentes pour la tenue des
 comptes individuels.
-2 L’article 35, 2e alinéa, de l’ordonnance du 31 août 19833 sur l’assurance-chômage
+2 L’article 35, 2e alinéa, de l’ordonnance du 31 août 19834 sur l’assurance-chômage
 est applicable au décompte des cotisations AVS/AI/APG.
 3 La CC fournit au SIAC les données nécessaires au recensement statistique des
 
 chômeurs en fin de droit. Le seco et l’Office fédéral des assurances sociales (OFAS)
 déterminent d’un commun accord la nature et la forme des données qui doivent être
-fournies.4
+fournies.5
 Art. 5
 
 Données utilisées
@@ -165,8 +167,8 @@ m. Caisse de chômage.
 2 Les caisses de chômage ainsi que leurs SIPAC fournissent au SIAC les données
 
 suivantes concernant les assurés:
-3
 4
+5
 
 2
 
@@ -255,30 +257,33 @@ doivent contenir aucun renseignement permettant d’identifier une personne.
 3 Des résultats statistiques ne peuvent être communiqués qu’à la condition qu’il ne
 
 soit pas possible de faire des déductions relatives aux assurés.
-Art. 75
+Art. 76
 
 Communication de données; droits de la personne concernée
 
-Les art. 96b à 97a LACI sont applicables à la communication de données à des tiers
-et aux droits des personnes concernées.
+Les art. 33 et 47 de la loi du 6 octobre 2000 sur la partie générale du droit des assurances sociales7 et l’art. 97a LACI sont applicables à la communication de données
+à des tiers et aux droits des personnes concernées.
+
+6
+7
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3949).
+RS 830.1
+
+3
+
+837.063.1
+
 Art. 8
+
+Assurance-chômage
 
 Radiation et archivage
 
 1 Les données concernant les assurés sont radiées du SIAC et des SIPAC au plus
 
 tard trois ans après l’expiration du délai-cadre relatif à la période d’indemnisation.
-5
-
-Nouvelle teneur selon le ch. II de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2921).
-
-3
-
-837.063.1
-
-Assurance-chômage
-
 2 Les données en question sont conservées au Centre de calcul électronique de l’ad-
 
 ministration fédérale ou au seco, à la disposition des organes d’exécution de l’assurance-chômage et des organismes responsables des autres branches des assurances
