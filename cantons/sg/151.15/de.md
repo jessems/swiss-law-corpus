@@ -1,0 +1,59 @@
+---
+jurisdiction: "SG"
+number: "151.15"
+title: "Regierungsratsbeschluss über die Änderung des Gemeindenamens Henau in Uzwil"
+lang: "de"
+version: "1964-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/151.15/versions/1305/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/14698"
+format: "lexwork"
+---
+
+151.15
+
+Regierungsratsbeschluss über die Änderung des Gemeindenamens Henau in Uzwil
+
+vom 24.02.1964 (Stand 01.03.1964)
+
+Landammann und Regierungsrat des Kantons St.Gallen
+
+erlassen
+
+gestützt auf den Beschluss der Bürgerschaft der politischen Gemeinde Henau vom 23. März 1962, in Übereinstimmung mit dem Beschluss des Schweizerischen Bundesrates vom 31. Januar 1964[^1]
+
+als Beschluss:[^2]
+
+###### Ziff. 1
+
+<sup>1</sup> Der Name der politischen Gemeinde Henau wird in «Uzwil» geändert.
+
+###### Ziff. 2
+
+<sup>1</sup> Der Name Uzwil ist auch bei der Ausstellung von Auszügen aus Registern zu verwenden.
+
+<sup>2</sup> Bestehende Registereinträge müssen nicht geändert werden.
+
+###### Ziff. 3
+
+<sup>1</sup> Der Name der Ortsgemeinde Henau bleibt von der Änderung des Namens der politischen Gemeinde unberührt.
+
+###### Ziff. 4
+
+<sup>1</sup> Dieser Beschluss gelangt ab 1. März 1964 zur Anwendung.
+
+nGS 3, 50
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 3, 50 | 24.02.1964 | 01.03.1964 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 24.02.1964 | 01.03.1964 | Erlass | Grunderlass | 3, 50 |
+
+[^1]: BRB über Orts-, Gemeinde- und Stationsnamen vom 5. Februar 1954, AS 1954, 333 (aufgehoben); siehe nunmehr BRB über Orts-, Gemeinde- und Stationsnamen vom 30. Dezember 1970, SR 510.625.
+[^2]: nGS 3, 50. Vom Bundesrat genehmigt am 31. Januar 1964; in Vollzug ab 1. März 1964.
