@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377"
 title: "Ordonnance du 12 avril 1995 sur les subsides fédéraux destinés à la réduction de primes dans l'assurance-maladie (ORPM)"
 short: "ORPM"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20020601-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de primes dans l’assurance-maladie
 832.112.4
 
 (ORPM)1
-du 12 avril 1995 (Etat le 14 mai 2002)
+du 12 avril 1995 (Etat le 10 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 66 et 96 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie2 (loi),
@@ -43,9 +43,9 @@ Art. 33
 
 Mode de répartition
 
-1 Les contributions fédérales et cantonales selon l’art. 66 de la loi sont réparties en-
+1 Les contributions fédérales et cantonales selon l’art. 66 de la loi sont réparties
 
-tre les cantons d’après les éléments suivants:
+entre les cantons d’après les éléments suivants:
 a.
 
 Indice de la capacité financière du canton [ICFin.];
@@ -70,10 +70,10 @@ le 1er janv. 1997 (RO 1996 1978).
 4
 Abrogée par le ch. I de l’O du 3 juillet 2001 (RO 2001 2314).
 5
-Nouvelle teneur selon le ch. I de l'O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 927).
 6
-Nouvelle teneur selon le ch. I de l'O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 927).
 
 1
@@ -124,7 +124,8 @@ Bases de calcul
 
 population résidante moyenne.
 1bis Le nombre des frontaliers assurés et des membres de leur famille mentionnés à
-l’art. 3, al. 1, let. c, est déterminé par les chiffres résultant de la dernière enquête auprès des assureurs selon la feuille de statistique de l’Office fédéral des assurances
+l’art. 3, al. 1, let. c, est déterminé par les chiffres résultant de la dernière enquête
+auprès des assureurs selon la feuille de statistique de l’Office fédéral des assurances
 sociales (OFAS). L’OFAS communique ces chiffres à l’Administration fédérale des
 finances (AFF) par canton pour la publication des montants maximal et minimal des
 subsides fédéraux et cantonaux prévue à l’al. 4.11
@@ -150,7 +151,7 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 
 (RO 2002 927).
 Nouvelle teneur selon le ch. I de l’O du 17 juin 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 1978).
-Introduit par le ch. I de l'O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 927).
 RS 613.1
 Abrogé par le ch. I de l’O du 3 juillet 2001 (RO 2001 2314).
@@ -161,7 +162,9 @@ dans l'assurance-maladie
 832.112.4
 
 4 L’OFAS, en collaboration avec l’AFF, publie en avril de chaque année les montants maximal et minimal des subsides fédéraux pour l’année suivante.14 Pendant les
-années durant lesquelles la capacité financière est recalculée, ces montants sont applicables, à titre provisoire, jusqu’à la fixation du nouvel indice de la capacité financière.
+années durant lesquelles la capacité financière est recalculée, ces montants sont
+applicables, à titre provisoire, jusqu’à la fixation du nouvel indice de la capacité
+financière.
 
 Art. 5
 
@@ -182,18 +185,14 @@ Art. 6
 Versement
 
 Les subsides fédéraux sont versés comme il suit:
-a.
-
-80 % des subsides dans l’année en cours sur la base du relevé prévu à
-l’art. 5, al. 1, en trois versements;
-
+a.15 77 % des subsides en trois versements dans l’année en cours, sur la base du
+relevé prévu à l’art. 5, al. 1;
 b.
-
-les subsides restant l’année suivante, en règle générale au plus tard trois
-mois après réception du décompte final.
 
 Art. 7
 
+les subsides restant l’année suivante, en règle générale au plus tard trois
+mois après réception du décompte final.
 Décompte
 
 1 Le décompte relatif aux subsides fédéraux et cantonaux porte sur l’année civile et
@@ -207,7 +206,22 @@ bénéficiaires, laquelle est établie par l’OFAS après consultation des cant
 
 réduction contrôlent les décomptes des communes et en établissent un récapitulatif à
 l’intention de l’OFAS, conformément aux instructions de celui-ci.
-Art. 7a15
+
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
+Nouvelle teneur selon le ch. I de l'O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3913)
+
+3
+
+832.112.4
+
+Art. 7a16
+
+Assurance-maladie
 
 Report des différences de montants
 
@@ -215,20 +229,6 @@ Report des différences de montants
 
 sur l’année suivante les différences de montants entre les subsides demandés selon
 l’art. 5 et les subsides effectivement versés.
-
-14
-15
-
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 927).
-Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 141).
-
-3
-
-832.112.4
-
-Assurance-maladie
-
 2 Seules les différences de montants dues aux écarts entre les subsides demandés et
 
 ceux effectivement versés peuvent être reportées. Ces différences peuvent s’élever
@@ -242,7 +242,7 @@ Contrôle
 
 date et l’étendue de la révision entreprise, les constatations faites et les conclusions à
 en tirer. L’OFAS peut exiger des rapports complémentaires de l’organe de révision.
-2 L’OFAS s’assure, au sens de l’art. 25 de la loi du 5 octobre 199016 sur les subventions, que les subsides fédéraux sont utilisés conformément à la loi.
+2 L’OFAS s’assure, au sens de l’art. 25 de la loi du 5 octobre 199017 sur les subventions, que les subsides fédéraux sont utilisés conformément à la loi.
 3 Les cantons sont tenus de fournir à l’OFAS, selon l’art. 11 de la loi du 5 octobre
 1990 sur les subventions, tous les renseignements nécessaires; ils doivent aussi lui
 permettre de consulter les dossiers et d’accéder aux lieux.
@@ -253,7 +253,7 @@ Restitution; mesures d’ordre
 
 1 Les subsides versés à tort doivent être restitués conformément aux art. 28 et 30 de
 
-la loi du 5 octobre 199017 sur les subventions.
+la loi du 5 octobre 199018 sur les subventions.
 2 Si un décompte est incomplet ou présente des inexactitudes, ou si les dispositions
 
 de la loi ou de la présente ordonnance ou les instructions y relatives n’ont pas été
@@ -267,16 +267,18 @@ Compétence
 
 aux réductions des primes existe pour toute la durée de l’année civile selon le droit
 du canton dans lequel les assurés avaient leur domicile au 1er janvier.
-2 La réglementation de l’al. 1 s’applique par analogie aux assurés mentionnés à l’art.
-65a, let. a et b, de la loi, dont le point d’attache avec un canton donné est transféré
-vers un autre canton.18
+2 La réglementation de l’al. 1 s’applique par analogie aux assurés mentionnés à
+l’art. 65a, let. a et b, de la loi, dont le point d’attache avec un canton donné est
+transféré vers un autre canton.19
 
 16
 17
 18
+19
 
 4
 
+Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 141).
 RS 616.1
 RS 616.1
 Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
@@ -285,7 +287,7 @@ Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin
 Subsides fédéraux destinés à la réduction des primes
 dans l'assurance-maladie
 
-Art. 10a19
+Art. 10a20
 
 832.112.4
 
@@ -314,13 +316,13 @@ Art. 11
 
 Dispositions finales
 
-1 L’ordonnance du 31 août 199220 sur les subsides aux cantons pour la réduction de
+1 L’ordonnance du 31 août 199221 sur les subsides aux cantons pour la réduction de
 
 cotisations dans l’assurance-maladie est abrogée.
 2 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-19
 20
+21
 
 Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 927).

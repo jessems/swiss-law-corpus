@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377"
 title: "Ordinanza del 12 aprile 1995 concernente i sussidi della Confederazione per la riduzione dei premi nell'assicurazione malattie (ORPM)"
 short: "ORPM"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20020601-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente i sussidi della Confederazione
 per la riduzione dei premi nell’assicurazione malattie
 (ORPM)1
-del 12 aprile 1995 (Stato 14 maggio 2002)
+del 12 aprile 1995 (Stato 10 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 66 e 96 della legge federale sull’assicurazione malattie2 (legge),
@@ -97,7 +97,8 @@ sussidio medio svizzero pro capite per i sussidi della Confederazione e dei
 Cantoni secondo la capacità finanziaria [m];
 
 h.7 costante stabilita ogni volta per il calcolo delle quote in modo tale che la
-somma delle quote di tutti i Cantoni corrisponda esattamente al sussidio federale da ripartire (c).
+somma delle quote di tutti i Cantoni corrisponda esattamente al sussidio
+federale da ripartire (c).
 2 L’intero sussidio federale (s) è ripartito tra i Cantoni secondo la seguente chiave:
 
 –
@@ -105,8 +106,9 @@ somma delle quote di tutti i Cantoni corrisponda esattamente al sussidio federal
 quota di ogni Cantone a s (cf) in franchi = 2,71828 (a * icf* - 0.00503) * s(cf)*
 (pop + fro) * c.8
 
-3 I Cantoni integrano i sussidi federali mediante sussidi propri cosicché i sussidi federali e cantonali pro capite (m) siano almeno equivalenti in ogni Cantone giusta la
-seguente formula:
+3 I Cantoni integrano i sussidi federali mediante sussidi propri cosicché i sussidi
+federali e cantonali pro capite (m) siano almeno equivalenti in ogni Cantone giusta
+la seguente formula:
 
 –
 
@@ -168,7 +170,8 @@ Richiesta dei sussidi federali
 1 I Cantoni devono inoltrare all’UFAS entro il 31 gennaio, mediante l’apposito for-
 
 mulario, la distinta dei sussidi di riduzione previsti per l’anno corrente. Indicano
-all’UFAS le disposizioni di diritto cantonale sulle quali si basa il versamento di questi sussidi.
+all’UFAS le disposizioni di diritto cantonale sulle quali si basa il versamento di
+questi sussidi.
 2 I Cantoni che riducono il loro sussidio secondo l’articolo 66 capoverso 5 della leg-
 
 ge devono comunicare all’UFAS la percentuale della riduzione contemporaneamente all’inoltro della distinta di cui al capoverso 1. L’UFAS tiene conto di questa
@@ -178,18 +181,14 @@ Art. 6
 Versamento
 
 I sussidi federali sono versati come segue:
-a.
-
-80 per cento sulla base della distinta prevista all’articolo 5 capoverso 1, in
+a.15 77 per cento sulla base della distinta prevista all’articolo 5 capoverso 1, in
 tre rate durante l’anno corrente;
-
 b.
-
-i rimanenti sussidi nell’anno successivo, di regola al più tardi 3 mesi dopo il
-ricevimento del conteggio finale.
 
 Art. 7
 
+i rimanenti sussidi nell’anno successivo, di regola al più tardi 3 mesi dopo il
+ricevimento del conteggio finale.
 Conteggio
 
 1 Il conteggio relativo ai sussidi federali e cantonali si riferisce ogni volta a un anno
@@ -201,13 +200,7 @@ il sesso, l’età, il reddito e la composizione delle economie domestiche dei b
 
 riduzione devono controllare i conteggi comunali e redigerne la ricapitolazione per
 l’UFAS conformemente alle sue istruzioni.
-Art. 7a15
 
-Riporto delle differenze
-
-1 I Cantoni che chiedono il massimo dei sussidi federali possono riportare all’anno
-
-seguente le differenze tra i sussidi richiesti secondo l’articolo 5 e quelli effettivamente versati.
 13
 14
 15
@@ -215,17 +208,26 @@ seguente le differenze tra i sussidi richiesti secondo l’articolo 5 e quelli e
 Abrogato dal n. I dell’O del 3 lug. 2001 (RU 2001 2314).
 Nuovo testo del per. giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° giu. 2002
 (RU 2002 927).
-Introdotto dal n. I dell’O dell’11 dic. 2000 (RU 2001 141).
+Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3913)
 
 3
 
 832.112.4
 
+Art. 7a16
+
 Assicurazione contro le malattie
 
+Riporto delle differenze
+
+1 I Cantoni che chiedono il massimo dei sussidi federali possono riportare all’anno
+
+seguente le differenze tra i sussidi richiesti secondo l’articolo 5 e quelli effettivamente versati.
 2 Possono venir riportate solo le differenze risultanti dalle divergenze tra i sussidi
 richiesti e quelli effettivamente versati. Può essere riportato al massimo il 10 per
-cento dei sussidi federali richiesti. I sussidi riportati decadono se non vengono utilizzati nell’anno del riporto.
+cento dei sussidi federali richiesti. I sussidi riportati decadono se non vengono
+utilizzati nell’anno del riporto.
 
 Art. 8
 
@@ -234,7 +236,7 @@ Controllo
 1 Con il conteggio deve essere inoltrato un rapporto di revisione nel quale siano in-
 
 dicati la data e la portata della revisione, gli accertamenti effettuati e le relative conclusioni. L’UFAS può richiedere agli uffici di revisione rapporti supplementari.
-2 L’UFAS esamina, giusta l’articolo 25 della legge del 5 ottobre 199016 sui sussidi,
+2 L’UFAS esamina, giusta l’articolo 25 della legge del 5 ottobre 199017 sui sussidi,
 
 se i sussidi federali sono impiegati conformemente alla legge.
 3 I Cantoni devono comunicare all’UFAS ai sensi dell’articolo 11 della legge sui
@@ -247,10 +249,11 @@ Rimborso, riduzione e dilazione dei versamenti dei sussidi
 
 1 I sussidi indebitamente versati devono essere restituiti ai sensi degli articoli 28 e 30
 
-della legge 5 ottobre 199017 sui sussidi.
+della legge 5 ottobre 199018 sui sussidi.
 2 Se un conteggio è incompleto o inesatto, oppure se le disposizioni della legge,
 
-della presente ordinanza o le relative istruzioni sono disattese, i sussidi possono essere bloccati oppure ridotti ai sensi dell’articolo 28 capoverso 2 della legge del 5 ottobre 1990 sui sussidi finché non vi sia posto rimedio.
+della presente ordinanza o le relative istruzioni sono disattese, i sussidi possono essere bloccati oppure ridotti ai sensi dell’articolo 28 capoverso 2 della legge del 5
+ottobre 1990 sui sussidi finché non vi sia posto rimedio.
 Art. 10
 
 Competenza
@@ -261,14 +264,7 @@ riduzione dei premi sussiste per tutta la durata dell’anno civile secondo il d
 Cantone nel quale l’assicurato era domiciliato al 1° gennaio.
 2 La regola di cui al capoverso 1 si applica per analogia agli assicurati menzionati
 nell’articolo 65a lettere a e b della legge, il cui nesso con un determinato Cantone
-passa ad un altro Cantone.18
-
-Art. 10a19
-
-Disposizione transitoria della modifica del 3 luglio 2001
-
-Per i primi tre anni civili successivi all’entrata in vigore della modifica della presente ordinanza si applicano le seguenti regole:
-a.
+passa ad un altro Cantone.19
 
 16
 17
@@ -277,19 +273,27 @@ a.
 
 4
 
-per la determinazione del numero dei frontalieri assicurati di cui all’articolo
-3 capoverso 1 lettera c sono determinanti le cifre dell’ultimo censimento del
-Servizio di statistica (Registro centrale degli stranieri) dell’Ufficio federale
-degli stranieri, ripartite secondo il luogo di lavoro e il Paese di residenza;
+Introdotto dal n. I dell’O dell’11 dic. 2000 (RU 2001 141).
 RS 616.1
 RS 616.1
-Introdotto dal n. I dell’O del 3 lug. 2001, in vigore dal 1° giu. 2002 (RU 2002 927).
 Introdotto dal n. I dell’O del 3 lug. 2001, in vigore dal 1° giu. 2002 (RU 2002 927).
 
 Sussidi della Confederazione per la riduzione dei premi nell’assicurazione
 malattie
 
+Art. 10a20
+
 832.112.4
+
+Disposizione transitoria della modifica del 3 luglio 2001
+
+Per i primi tre anni civili successivi all’entrata in vigore della modifica della presente ordinanza si applicano le seguenti regole:
+a.
+
+per la determinazione del numero dei frontalieri assicurati di cui all’articolo
+3 capoverso 1 lettera c sono determinanti le cifre dell’ultimo censimento del
+Servizio di statistica (Registro centrale degli stranieri) dell’Ufficio federale
+degli stranieri, ripartite secondo il luogo di lavoro e il Paese di residenza;
 
 b.
 
@@ -305,13 +309,15 @@ Art. 11
 
 Disposizioni finali
 
-1 L’ordinanza del 31 agosto 199220 sui sussidi ai Cantoni per la riduzione dei premi
+1 L’ordinanza del 31 agosto 199221 sui sussidi ai Cantoni per la riduzione dei premi
 
 nell’assicurazione malattia è abrogata.
 2 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
 20
+21
 
+Introdotto dal n. I dell’O del 3 lug. 2001, in vigore dal 1° giu. 2002 (RU 2002 927).
 [RU 1992 1744, 1994 2477, 1995 225]
 
 5
