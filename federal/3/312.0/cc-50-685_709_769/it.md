@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/685_709_769"
 title: "Legge federale del 15 giugno 1934 sulla procedura penale"
 short: "PP"
 lang: "it"
-version: "2000-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20001215/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20001215-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 

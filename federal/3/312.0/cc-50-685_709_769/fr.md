@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/685_709_769"
 title: "Loi fédérale du 15 juin 1934 sur la procédure pénale"
 short: "PPF"
 lang: "fr"
-version: "2000-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20001215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20001215-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
