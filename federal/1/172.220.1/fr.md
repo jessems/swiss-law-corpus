@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Loi du 24 mars 2000 sur le personnel de la Confédération (LPers)"
 short: "LPers"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le personnel de la Confédération
 172.220.1
 
 (LPers)
-du 24 mars 2000 (Etat le 27 mars 2001)
+du 24 mars 2000 (Etat le 28 décembre 2001)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -69,7 +69,7 @@ de la loi fédérale du 20 décembre 1968 sur la procédure administrative7;
 
 g.
 
-du Tribunal fédéral au sens de la loi fédérale du 16 décembre 1943 d'organisation judiciaire8.
+du Tribunal fédéral au sens de la loi fédérale du 16 décembre 1943 d’organisation judiciaire8.
 
 RO 2001 894
 1
@@ -460,9 +460,9 @@ Art. 14
 
 Violation des dispositions sur la résiliation
 
-1 L’employeur propose à l’employé de le réintégrer dans l’emploi qu’il occupait
+1 L’employeur propose à l’employé de le réintégrer dans l’emploi qu’il occupait jus-
 
-jusqu’alors ou, en cas d’impossibilité, lui propose un autre travail pouvant raisonnablement être exigé de lui, si l’employé, dans les 30 jours après avoir eu connaissance
+qu’alors ou, en cas d’impossibilité, lui propose un autre travail pouvant raisonnablement être exigé de lui, si l’employé, dans les 30 jours après avoir eu connaissance
 d’une possible cause de nullité, indique à l’employeur par écrit et de manière plausible que la résiliation concernée est nulle parce qu’elle:
 a.
 
@@ -477,8 +477,7 @@ c.
 a eu lieu en temps inopportun en vertu de l’art. 336c CO14.
 
 2 Si, dans les 30 jours à compter de la réception de la lettre par laquelle l’employé
-fait valoir que la résiliation est nulle, l’employeur ne demande pas à l’autorité de
-recours de vérifier la validité de ladite résiliation, celle-ci est nulle, et l’employé est
+fait valoir que la résiliation est nulle, l’employeur ne demande pas à l’autorité de recours de vérifier la validité de ladite résiliation, celle-ci est nulle, et l’employé est
 14
 
 6
@@ -575,13 +574,14 @@ Autres prestations de l’employeur
 
 savoir les instruments de travail, les tenues de service et le matériel nécessaires à
 l’exécution des tâches.
-2 Elles réglementent en outre le remboursement des frais et le versement d'indemnités pour les inconvénients subis.
+2 Elles réglementent en outre le remboursement des frais et le versement d’indemni-
 
+tés pour les inconvénients subis.
 Art. 19
 
 Mesures en cas de résiliation du contrat de travail
 
-1 Avant de résilier le contrat de travail sans qu’il y ait faute de l’employé, l'em-
+1 Avant de résilier le contrat de travail sans qu’il y ait faute de l’employé, l’em-
 
 ployeur prend toutes les mesures qui peuvent être raisonnablement exigées de lui
 pour garder l’employé à son service.
@@ -598,9 +598,8 @@ s’il est employé de longue date ou qu’il a déjà un certain âge.
 
 3 Si la nullité de la résiliation au sens de l’art. 14, al. 1, est confirmée ou que la rési-
 
-liation a été annulée en vertu de l’al. 3, let. a, l’employé reçoit une indemnité
-lorsqu’aucun emploi ne peut lui être assuré auprès d’un des employeurs visés à l’art.
-3 et que cette impossibilité ne lui est pas imputable.
+liation a été annulée en vertu de l’al. 3, let. a, l’employé reçoit une indemnité lorsqu’aucun emploi ne peut lui être assuré auprès d’un des employeurs visés à l’art. 3
+et que cette impossibilité ne lui est pas imputable.
 4 Si la résiliation est annulée en vertu de l’art. 14, al. 3, let. b, l’employé reçoit une
 indemnité lorsque l’employeur ne peut le réintégrer dans l’emploi qu’il occupait
 jusqu’alors.
@@ -625,7 +624,8 @@ Loi sur le personnel de la Confédération
 
 172.220.1
 
-7 Pour les cas visés aux al. 2, 3 et 5, les dispositions d’exécution peuvent aussi réglementer la déduction des prestations légales dues au titre des assurances obligatoires.
+7 Pour les cas visés aux al. 2, 3 et 5, les dispositions d’exécution peuvent aussi
+réglementer la déduction des prestations légales dues au titre des assurances obligatoires.
 8 Les dispositions d’exécution peuvent prévoir le versement de l’indemnité sous
 forme de rente.
 
@@ -653,7 +653,8 @@ résider en un lieu donné;
 b.
 
 occuper un appartement de fonction; les dispositions d’exécution peuvent
-réglementer les rapports juridiques à des conditions pouvant déroger à la législation sur le droit de bail;
+réglementer les rapports juridiques à des conditions pouvant déroger à la
+législation sur le droit de bail;
 
 c.
 
@@ -693,9 +694,9 @@ Agents fédéraux
 
 Restriction des droits du personnel
 
-1 Si la sécurité de l’Etat, la sauvegarde d’intérêts importants commandés par les re-
+1 Si la sécurité de l’Etat, la sauvegarde d’intérêts importants commandés par les
 
-lations extérieures ou la garantie de l’approvisionnement du pays en biens et services vitaux l’exigent, le Conseil fédéral peut limiter ou supprimer le droit de grève
+relations extérieures ou la garantie de l’approvisionnement du pays en biens et services vitaux l’exigent, le Conseil fédéral peut limiter ou supprimer le droit de grève
 pour certaines catégories d’employés.
 2 Pour les mêmes motifs, il peut:
 
@@ -712,10 +713,11 @@ Art. 25
 
 Manquements aux obligations professionnelles
 
-1 Les dispositions d’exécution définissent les mesures destinées à rétablir l'exécution
+1 Les
 
-correcte des tâches lorsque des manquements aux obligations professionnelles sont
-constatés.
+dispositions d’exécution définissent les mesures destinées à rétablir
+l’exécution correcte des tâches lorsque des manquements aux obligations professionnelles sont constatés.
+
 2 Si l’employé a agi par négligence, les dispositions d’exécution peuvent prévoir
 l’avertissement, le blâme ou un changement du domaine d’activité.
 3 Si l’employé a commis une négligence grave ou a agi intentionnellement, les dispositions d’exécution peuvent en outre imposer une réduction de salaire, une
@@ -857,7 +859,9 @@ l’employé.
 économiques ou de mesures d’exploitation, l’employeur met en place un plan social.
 Lorsque les rapports de travail sont régis par une convention collective de travail en
 vertu de l’art. 38, cette dernière réglemente le plan social. Si les parties ne parviennent pas à s’entendre, le plan social est établi par le tribunal arbitral (art. 38, al. 3).
-5 Les dispositions d’exécution peuvent instituer d’autres prestations et d’autres mesures de protection sociale, en particulier des mesures d’aide à la réorientation professionnelle ou des prestations en cas de retraite anticipée.
+5 Les dispositions d’exécution peuvent instituer d’autres prestations et d’autres
+mesures de protection sociale, en particulier des mesures d’aide à la réorientation
+professionnelle ou des prestations en cas de retraite anticipée.
 
 Art. 32
 
@@ -1003,9 +1007,10 @@ Art. 37
 
 Dispositions d’exécution
 
-1 Le Conseil fédéral édicte les dispositions d’exécution. Il veille à ce qu’elles ne li-
+1 Le Conseil fédéral édicte les dispositions d’exécution. Il veille à ce qu’elles ne
 
-mitent pas l’autonomie dont doit disposer l’employeur dans l’exécution de ses tâches.
+limitent pas l’autonomie dont doit disposer l’employeur dans l’exécution de ses
+tâches.
 2 Les dispositions d’exécution visées à l’al. 1 s’appliquent également au personnel
 des services du Parlement et du Tribunal fédéral, pour autant que l’Assemblée fédérale ou le Tribunal fédéral n’édictent pas de dispositions contraires ou complémentaires pour leur personnel.
 3 Le Conseil fédéral peut déléguer le pouvoir d’édicter les dispositions d’exécution
@@ -1038,7 +1043,8 @@ de statuer sur d’autres désaccords entre les parties.
 
 a.
 
-que des organes à définir statueront en lieu et place des organes étatiques ordinaires sur les litiges entre les parties; lorsque la CCT ne prévoit pas de
+que des organes à définir statueront en lieu et place des organes étatiques
+ordinaires sur les litiges entre les parties; lorsque la CCT ne prévoit pas de
 confier le règlement des litiges à des organes contractuels, la Commission
 fédérale de recours en matière de personnel statue en dernier ressort;
 
@@ -1067,8 +1073,7 @@ Art. 40
 
 Modification du droit en vigueur
 
-1. La loi fédérale du 20 décembre 1968 sur la procédure administrative19 est
-modifiée comme suit:
+1. La loi fédérale du 20 décembre 1968 sur la procédure administrative19 est modifiée comme suit:
 Préambule
 ...
 Art. 71c, al. 4
@@ -1107,6 +1112,14 @@ Préambule
 ...
 Art. 2 et 2a
 Abrogés
+Art. 41
+
+Dispositions transitoires
+
+1 Jusqu’à l’entrée en vigueur des dispositions portant exécution de la présente loi
+
+édictées en vertu de l’art. 37 ou de la convention collective de travail visée à
+l’art. 38, les rapports de travail seront régis par:
 
 20
 21
@@ -1120,16 +1133,8 @@ RS 611.010. Les dispositions mentionnées ci-dessous sont insérées dans ladite
 
 Loi sur le personnel de la Confédération
 
-Art. 41
-
 172.220.1
 
-Dispositions transitoires
-
-1 Jusqu’à l’entrée en vigueur des dispositions portant exécution de la présente loi
-
-édictées en vertu de l’art. 37 ou de la convention collective de travail visée à
-l’art. 38, les rapports de travail seront régis par:
 a.
 
 le règlement des employés du 10 novembre 195923, dans les départements, à
@@ -1145,6 +1150,7 @@ c.
 le règlement des employés PTT25, au sein de la Poste Suisse.
 
 2 Le Conseil fédéral peut maintenir en application, pour une durée limitée, d’autres
+
 actes législatifs se fondant sur le statut des fonctionnaires du 30 juin 192726.
 3 Si un litige relatif à des prétentions découlant des rapports de travail a donné lieu à
 une décision rendue avant l’entrée en vigueur de la présente loi, la procédure de recours est régie par l’ancien droit.
@@ -1157,22 +1163,37 @@ Art. 42
 Entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur; il peut mettre la loi en vigueur par étapes ou échelonner sa mise en application par catégories de personnel.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur; il peut mettre la loi en
+vigueur par étapes ou échelonner sa mise en application par catégories de personnel.
 
-Date de l'entrée en vigueur
+Date de l’entrée en vigueur
 pour les CFF: 1er janvier 200127
+pour l’administration fédérale, les unités administratives décentralisées, les commissions
+fédérales de recours et d’arbitrage, le Tribunal fédéral et les Services du Parlement:
+1er janvier 200228
+Pour la Poste: 1er janvier 200229
 
 23
+
 24
 25
 26
 27
+28
+29
 
-RS 172.221.104
+[RO 1959 1221, 1962 295 1276, 1968 133 1720, 1971 105, 1972 196, 1973 157,
+1974 7, 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197
+2097, 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397
+1642, 1992 6, 1993 820 annexe ch. 2 1565 art. 13 al. 3 2819 2936, 1994 6 279 366,
+1995 9 3867 annexe ch. 10 5099, 1997 237 305 804, 1998 732, 2000 457 annexe 2958.
+RO 2001 2197 annexe ch. I 4]
 RS 742.389.21
 RS 781.611/.637
 RS 172.221.10
-ACF du 20 déc. 2000 (RO 2001 911).
+Art. 1 al. 1 de l’O du 20 déc. 2000 (RS 172.220.112).
+Art. 1 al. 1 de l’O du 3 juillet 2001 (RS 172.220.111.2)
+Art. 1 al. 1 de l’O du 21 nov. 2001 (RS 172.220.116)
 
 17
 
