@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordonnance du 3 février 1993 concernant l'organisation et la procédure des commissions fédérales de recours et d'arbitrage"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20030101-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des commissions fédérales de recours et d’arbitrage
 
 173.31
 
-du 3 février 1993 (Etat le 24 décembre 2002)
+du 3 février 1993 (Etat le 22 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 71a à 71c de la loi fédérale du 20 décembre 1968
@@ -80,8 +80,7 @@ Les professeurs d’universités cantonales qui n’ont pas la citoyenneté suis
 que président d’une commission ou d’une chambre.
 2 Les présidents de commissions ou de chambres et les juges exerçant leurs fonctions
 à plein temps doivent avoir des connaissances juridiques étendues. Les autres juges
-doivent avoir des connaissances juridiques étendues ou être spécialisés dans le
-domaine d’activité de la commission.
+doivent avoir des connaissances juridiques étendues ou être spécialisés dans le domaine d’activité de la commission.
 
 Art. 4
 
@@ -93,8 +92,7 @@ vice régis par le droit fédéral.
 2 Les juges suppléants et le personnel administratif du Tribunal fédéral et du Tribu-
 
 nal fédéral des assurances ne peuvent faire partie d’une commission qui statue
-comme autorité inférieure. Pour faire partie d’une autre commission, ils doivent
-obtenir l’autorisation du tribunal dont ils relèvent.
+comme autorité inférieure. Pour faire partie d’une autre commission, ils doivent obtenir l’autorisation du tribunal dont ils relèvent.
 3 Les personnes au service d’une autorité cantonale ne peuvent faire partie d’une
 commission dont la compétence s’étend au domaine d’activité de cette autorité.
 4 Les juges ne peuvent exercer aucune activité susceptible de compromettre l’ac-
@@ -142,11 +140,8 @@ de l’annexe 1.
 
 sentent équitablement les milieux concernés, les quatre communautés linguistiques,
 les régions du pays ainsi que les deux sexes.
-3 Le département consulte la commission avant de proposer la nomination de rem-
-
-plaçants ou de juges supplémentaires.
+3 Le département consulte la commission avant de proposer la nomination de remplaçants ou de juges supplémentaires.
 4 Il fait publier, dans la Feuille fédérale, les nom, prénom, profession et domicile des
-
 juges nommés pour la première fois et, dans l’Annuaire fédéral, la liste complète des
 membres des commissions et des chambres.
 5 Le texte publié doit également indiquer qu’un juge est président ou vice-président
@@ -167,13 +162,9 @@ fondé sur l’entretien avec le collaborateur et l’évaluation de ses prestat
 al. 3, LPers) n’est pas applicable.5
 3 Pour les juges qui exercent leurs fonctions à temps partiel, la période administra-
 
-tive est fixée, sous réserve de l’art. 2, al. 4, selon l’ordonnance du 2 mars 19776
-réglant les fonctions de commissions extra-parlementaires, d’autorités et de délégations de la Confédération; leurs indemnités sont calculées conformément à
+tive est fixée, sous réserve de l’art. 2, al. 4, selon l’ordonnance du 2 mars 19776 réglant les fonctions de commissions extra-parlementaires, d’autorités et de délégations de la Confédération; leurs indemnités sont calculées conformément à
 l’ordonnance du 1er octobre 19737 sur les indemnités versées aux membres des
 commissions, aux experts et aux personnes chargées d’assumer un autre mandat.
-4 Lorsqu’un juge exerçant ses fonctions à plein temps se retire et qu’il est nommé en
-qualité de juge exerçant ses fonctions à temps partiel, la durée des fonctions exercées
-à plein temps n’est pas imputée sur sa nouvelle période administrative.
 
 4
 5
@@ -197,6 +188,9 @@ indemnités versées aux membres des commissions extra-parlementaires (RS 172.31
 
 Autorités judiciaires fédérales
 
+4 Lorsqu’un juge exerçant ses fonctions à plein temps se retire et qu’il est nommé en
+qualité de juge exerçant ses fonctions à temps partiel, la durée des fonctions exercées
+à plein temps n’est pas imputée sur sa nouvelle période administrative.
 5 Le Conseil fédéral statue en première instance ou en instance unique sur les rap-
 
 ports de service des juges.
@@ -227,13 +221,11 @@ montant de 5000 francs;
 
 b.
 
-le refus d’entrer en matière sur des recours ou des actions manifestement
-irrecevables;
+le refus d’entrer en matière sur des recours ou des actions manifestement irrecevables;
 
 c.
 
-le rejet de recours ou d’actions manifestement infondés et l’admission de
-recours ou d’actions manifestement fondés;
+le rejet de recours ou d’actions manifestement infondés et l’admission de recours ou d’actions manifestement fondés;
 
 d.
 
@@ -252,28 +244,20 @@ présidents de ces dernières. Sont réservés les cas dans lesquels le droit f�
 2 Un secrétariat commun est institué pour les commissions présidées par la même
 personne.
 3 Les secrétariats sont composés de secrétaires-juristes et d’autres personnes.
-4 Les rapports de travail du personnel des secrétariats sont régis par la LPers8 et par
-ses dispositions d’exécution.9 Si le nombre de recours traités dans une langue offi-
-
-8
-9
 
 4
-
-RS 172.220.1
-Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
-la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
-(RS 172.220.111.2; RO 2001 3597).
 
 Organisation et procédure des commissions fédérales de recours
 et d’arbitrage
 
 173.31
 
-cielle en l’espace d’une année ne justifie pas l’engagement de personnel pour une
+4 Les rapports de travail du personnel des secrétariats sont régis par la LPers8 et par
+ses dispositions d’exécution.9 Si le nombre de recours traités dans une langue officielle en l’espace d’une année ne justifie pas l’engagement de personnel pour une
 fraction déterminée de la durée de travail hebdomadaire, le département peut, pour la
 langue concernée, indemniser selon les besoins un secrétaire-juriste ou d’autres personnes du secrétariat, dans la mesure où il n’est pas possible d’instaurer avec une
 autre commission un secrétariat commun.10
+
 Art. 12
 
 Secrétaires-juristes
@@ -293,11 +277,8 @@ c.
 
 gestion de la documentation, information des juges et mise à jour rédactionnelle des décisions destinées à la publication.
 
-2 Les juges chargés de l’instruction peuvent demander le concours de secrétaires-
-
-juristes.
+2 Les juges chargés de l’instruction peuvent demander le concours de secrétairesjuristes.
 3 Les secrétaires-juristes ont voix consultative lors des débats dont ils tiennent le
-
 procès-verbal.
 4 Les secrétaires-juristes ne peuvent faire partie simultanément d’une autre entité
 administrative de la Confédération dont l’activité touche le domaine de la commission. L’art. 4, al. 4, est applicable par analogie.
@@ -309,22 +290,18 @@ Information
 1 La commission informe le public de sa jurisprudence. Elle publie notamment des
 
 décisions de principe dans la «Jurisprudence des autorités administratives de la Confédération» ou, d’entente avec la Chancellerie fédérale, dans d’autres organes officiels ou non officiels qui diffusent des informations relatives à la juridiction administrative.
-2 Les noms des personnes intervenues en qualité de parties ou ayant représenté
-exclusivement des intérêts privés, ainsi que les indications permettant d’identifier ces
+2 Les noms des personnes intervenues en qualité de parties ou ayant représenté exclusivement des intérêts privés, ainsi que les indications permettant d’identifier ces
 personnes ne peuvent être divulgués qu’avec le consentement de ces dernières.
 
-Art. 14
-
-Coordination
-
-1 Lorsqu’une chambre envisage, à propos d’une question de droit controversée, de
-
-déroger à la jurisprudence d’une autre chambre de la même commission, le président
-de cette commission procède conformément aux dispositions applicables au Tribunal
-fédéral (art. 16 OJ).
+8
+9
 
 10
 
+RS 172.220.1
+Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
+la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
+(RS 172.220.111.2; RO 2001 3597).
 Phrase introduite par le ch. I de l’O du 25 août 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 2736). Elle est toutefois applicable dès le 1er juillet 1993 pour la Commission
 fédérale de la protection des données et pour la Commission de recours des EPF (ch. II de
@@ -334,8 +311,17 @@ ladite modification).
 
 173.31
 
+Art. 14
+
 Autorités judiciaires fédérales
 
+Coordination
+
+1 Lorsqu’une chambre envisage, à propos d’une question de droit controversée, de
+
+déroger à la jurisprudence d’une autre chambre de la même commission, le président
+de cette commission procède conformément aux dispositions applicables au Tribunal
+fédéral (art. 16 OJ).
 2 Les présidents des commissions procèdent, sous la direction du président le plus
 ancien en exercice, à des échanges de vues périodiques sur des questions d’intérêt
 commun.
@@ -411,7 +397,6 @@ Prescriptions particulières aux commissions d’arbitrage
 d’arbitrage, le recours est remplacé par l’action, le recourant par le demandeur et
 l’autorité inférieure par le défendeur.
 2 La procédure devant les commissions d’arbitrage admet l’intervention accessoire,
-
 le cumul d’actions, la consorité et la demande reconventionnelle; dans ces cas, les
 commissions appliquent par analogie les art. 15, 24, 26 et 31 de la loi fédérale de
 procédure civile fédérale du 4 décembre 194713.
@@ -430,8 +415,7 @@ Ouverture de la procédure
 
 1 Le président de la commission ouvre la procédure en confirmant par écrit la récep-
 
-tion du recours et, lorsque la commission se compose de plusieurs chambres, en
-désignant la chambre compétente.
+tion du recours et, lorsque la commission se compose de plusieurs chambres, en désignant la chambre compétente.
 2 Si le président de la commission ou de la chambre estime que le recours n’est pas
 
 d’emblée irrecevable, il invite l’autorité inférieure et les parties adverses à présenter
@@ -443,13 +427,7 @@ compétente (art. 8, al. 1, PA).
 4 Lorsque la compétence de la commission est controversée, il incombe à la commis-
 
 sion de trancher (art. 9, PA).
-5 Lorsqu’un recours, au demeurant recevable, ne satisfait
 
-pas aux conditions de
-représentation, de contenu ou de forme, le président prend, avant ou après avoir
-recueilli les observations responsives, les décisions incidentes nécessaires à sa régularisation (art. 11, 11a et 51 à 53 PA); il prend les décisions en matière de mesures
-provisionnelles, d’avances de frais et d’assistance judiciaire (art. 45, al. 2, let. g et h,
-55, 56, 63, al. 4, 65, al. 1 et 2, PA).
 13
 14
 15
@@ -463,9 +441,13 @@ Phrase introduite par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er
 
 173.31
 
-Art. 21
-
 Autorités judiciaires fédérales
+
+5 Lorsqu’un recours, au demeurant recevable, ne satisfait pas aux conditions de représentation, de contenu ou de forme, le président prend, avant ou après avoir recueilli les observations responsives, les décisions incidentes nécessaires à sa régularisation (art. 11, 11a et 51 à 53 PA); il prend les décisions en matière de mesures
+provisionnelles, d’avances de frais et d’assistance judiciaire (art. 45, al. 2, let. g et h,
+55, 56, 63, al. 4, 65, al. 1 et 2, PA).
+
+Art. 21
 
 Composition requise pour la décision
 
@@ -477,9 +459,9 @@ juges.
 2 Lorsque la décision relève de trois ou de cinq juges, le président désigne les juges
 
 qui participent à la décision et, parmi eux, le juge chargé de l’instruction.
-3 Le président communique la composition de la commission aux parties. Il leur
+3 Le président communique la composition de la commission aux parties. Il leur im-
 
-impartit un bref délai pour formuler une éventuelle demande de récusation d’un juge.
+partit un bref délai pour formuler une éventuelle demande de récusation d’un juge.
 La commission statue sur la demande de récusation dans une composition de trois
 juges, en l’absence du juge visé (art. 10, al. 2, PA).
 Art. 22
@@ -500,22 +482,13 @@ Art. 23
 Procédure orale et publicité des débats
 
 1 Les décisions collégiales sont en règle générale rendues par voie de circulation.
-2 Le président de la commission ou de la chambre ou le juge unique ordonne des
-débats publics s’il s’agit de prétentions de caractère civil ou d’accusations en matière
+2 Le président de la commission ou de la chambre ou le juge unique ordonne des dé-
+
+bats publics s’il s’agit de prétentions de caractère civil ou d’accusations en matière
 pénale au sens de l’art. 6, ch. 1, de la Convention de sauvegarde des droits de
 l’homme et des libertés fondamentales, du 4 novembre 195016 et, dans ce cas, il rend
-la décision publiquement. Il peut ordonner le huis clos total ou partiel lorsque la
-sûreté de l’Etat, l’ordre public, les bonnes mœurs, ou l’intérêt d’une partie ou d’une
+la décision publiquement. Il peut ordonner le huis clos total ou partiel lorsque la sûreté de l’Etat, l’ordre public, les bonnes mœurs, ou l’intérêt d’une partie ou d’une
 personne en cause l’exigent.
-3 Les parties peuvent renoncer à des débats publics.
-
-Art. 24
-
-Annonce des débats
-
-Les parties, les personnes appelées à fournir des renseignements, les témoins et les
-experts sont convoqués, à temps et par écrit, aux débats et avertis des conséquences
-d’une absence injustifiée.
 
 16
 
@@ -526,17 +499,28 @@ RS 0.101
 Organisation et procédure des commissions fédérales de recours
 et d’arbitrage
 
-Art. 25
-
 173.31
+
+3 Les parties peuvent renoncer à des débats publics.
+
+Art. 24
+
+Annonce des débats
+
+Les parties, les personnes appelées à fournir des renseignements, les témoins et les
+experts sont convoqués, à temps et par écrit, aux débats et avertis des conséquences
+d’une absence injustifiée.
+Art. 25
 
 Rédaction et notification des décisions
 
-1 Avant notification, le président de la commission ou de la chambre examine et
+1 Avant notification, le président de la commission ou de la chambre examine et ap-
 
-approuve, en règle générale de manière indépendante, les projets de décisions collégiales; il peut toutefois demander aux autres juges d’examiner, par voie de circulation, certaines questions que soulève la rédaction.
-2 Les juges ayant participé à la décision ainsi que le secrétaire-juriste compétent
-doivent y être mentionnés nommément; le secrétaire-juriste signe la décision avec le
+prouve, en règle générale de manière indépendante, les projets de décisions collégiales; il peut toutefois demander aux autres juges d’examiner, par voie de circulation,
+certaines questions que soulève la rédaction.
+2 Les juges ayant participé à la décision ainsi que le secrétaire-juriste compétent doi-
+
+vent y être mentionnés nommément; le secrétaire-juriste signe la décision avec le
 président de la commission ou de la chambre ou avec le juge unique.
 3 La notification écrite détermine le moment où le délai de recours commence à cou-
 
@@ -565,16 +549,6 @@ nes de dernière instance des établissements ou des entreprises autonomes de la
 commission de recours ou qu’ils ont participé à une procédure devant une commission d’arbitrage.
 2 Au demeurant, l’art. 103 OJ est applicable.
 
-Section 4
-
-Entrée en vigueur
-
-Art. 29
-1 Les dispositions d’organisation de la présente ordonnance entrent en vigueur le
-
-1er mars 1993, dans la mesure où leur exécution incombe au Conseil fédéral et aux
-départements. Le Conseil fédéral et les départements appliquent ces dispositions
-
 17
 
 RS 172.041.0
@@ -583,8 +557,17 @@ RS 172.041.0
 
 173.31
 
+Section 4
+
 Autorités judiciaires fédérales
 
+Entrée en vigueur
+
+Art. 29
+1 Les dispositions d’organisation de la présente ordonnance entrent en vigueur le
+
+1er mars 1993, dans la mesure où leur exécution incombe au Conseil fédéral et aux
+départements. Le Conseil fédéral et les départements appliquent ces dispositions
 avec effet au 1er janvier 1994, pour la Commission de recours des EPF et pour la
 Commission fédérale de la protection des données avec effet au 1er juillet 199318.
 2 Les autres dispositions d’organisation et les dispositions de procédure entrent en
@@ -622,15 +605,14 @@ pour les personnes résidant à l’étranger
 Commission de recours en matière de prestations collectives de l’assurance-vieillesse
 et invalidité
 Commission de recours en matière de prévoyance professionnelle vieillesse,
-survi-vants et invalidité
+survivants et invalidité
 Commission de recours en matière de liste des spécialités de l’assurance-maladie
 Commission de recours en matière d’assurance-accidents
 Commission de recours en matière de produits thérapeutiques
 Département fédéral de justice et police
 Commission de recours en matière de propriété intellectuelle
-Commission de recours en matière de surveillance des assurances privées
 Commission de recours en matière de maisons de jeu
-Commission de recours en matière d'intermédiaires en vue de l'adoption
+Commission de recours en matière d’intermédiaires en vue de l’adoption
 Département fédéral de la défense, de la protection de la population et des sports
 Commission de recours DDPS
 Commission de recours en matière de protection civile
@@ -643,8 +625,9 @@ Mise à jour selon l’art. 72 ch. 1 de l’O du 11 déc. 1995 sur les marchés 
 sur l’accès au réseau ferroviaire (RS 742.122), le ch. I de l’O du 31 mai 1999
 (RO 1999 3497), le ch. II de l’O du 22 nov. 2000 (RO 2000 2847), le ch. I de l’O du
 24 oct. 2001 (RO 2001 2747), le ch. II 1 de l’O du 17 oct. 2001 (RO 2001 3294), le
-ch. I de l’O du 11 sept. 2002 (RO 2002 3635) et l'art. 25 de l'O du 29 nov. 2002 sur l'activité d'intermédiaire en vue de l'adoption, en vigueur depuis le 1er janv. 2003
-(RS 211.221.36).
+ch. I de l’O du 11 sept. 2002 (RO 2002 3635), l’art. 25 de l’O du 29 nov. 2002 sur
+l’activité d’intermédiaire en vue de l’adoption (RS 211.221.36) et le ch. II 3 de l'O du
+25 juin 2003 (RO 2003 2122).
 
 11
 
@@ -659,6 +642,7 @@ Commission de recours en matière de douanes
 Commission de recours en matière d’alcool
 Commission de recours en matière de marchés publics
 Commission de recours en matière de responsabilité de l’Etat
+Commission de recours en matière de surveillance des assurances privées
 Département fédéral de l’économie
 Commission de recours DFE
 Commission de recours pour les questions de concurrence
@@ -723,8 +707,8 @@ blés et Commission fédérale de recours en matière de douane)
 
 Autorités judiciaires fédérales
 
-9. Ordonnance du 12 novembre 198429 concernant la Commission fédérale de
-recours en matière de prévoyance professionnelle vieillesse, survivants et
+9. Ordonnance du 12 novembre 198429 concernant la Commission fédérale
+de recours en matière de prévoyance professionnelle vieillesse, survivants et
 invalidité
 10. Ordonnance du 20 septembre 198230 concernant la Commission fédérale de
 recours pour la délimitation des zones
@@ -845,8 +829,7 @@ Art. 124
 13. Ordonnance du 3 décembre 197344 sur les droits de timbre (OT)
 Art. 6, al. 3
 Abrogé
-14. Ordonnance d’exécution du 19 décembre 196645 de la loi fédérale sur l’impôt
-anticipé
+14. Ordonnance du 19 décembre 196645 sur l’impôt anticipé (OIA)
 Art. 10, al. 3
 Abrogé
 
