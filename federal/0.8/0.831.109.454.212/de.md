@@ -1,0 +1,129 @@
+---
+jurisdiction: "CH"
+sr: "0.831.109.454.212"
+eli: "https://fedlex.data.admin.ch/eli/cc/1975/1463_1463_1463"
+title: "Verwaltungsvereinbarung vom 25. Februar 1974 über die Durchführung der Zusatzvereinbarung vom 4. Juli 1969 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über Soziale Sicherheit sowie die Ergänzung und Änderung der Verwaltungsvereinbarung vom 18. Dezember 1963"
+lang: "de"
+version: "1973-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1463_1463_1463/19730701/de/xml/fedlex-data-admin-ch-eli-cc-1975-1463_1463_1463-19730701-de-xml-2.xml"
+format: "akn"
+---
+
+0.831.109.454.212
+
+<sup></sup>AS **1975** 1463
+
+Übersetzung*[^1]*
+
+Verwaltungsvereinbarung<br>über die Durchführung der Zusatzvereinbarung<br>vom 4. Juli 1969 sowie die Ergänzung und Änderung<br>der Verwaltungsvereinbarung vom 18. Dezember 1963
+
+Abgeschlossen am 25. Februar 1974
+
+In Anwendung von Artikel 18 Absatz 2 Buchstaben a und b des am 14. Dezember 1962[^2] zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik abgeschlossenen Abkommens über Soziale Sicherheit haben die zuständigen Behörden, vertreten durch
+
+- – schweizerischerseits:<br> Cristoforo Motta, bevollmächtigter Minister, Delegierter des Bundesrates für Sozialversicherungsabkommen;
+- – italienischerseits:<br> Gino Bertoldi, Minister für Arbeit und soziale Vorsorge,
+
+die nachstehenden Bestimmungen über die Durchführung der Zusatzvereinbarung vom 4. Juli 1969[^3] zum genannten Abkommen und die Änderung der Verwaltungsvereinbarung vom 18. Dezember 1963[^4] vereinbart:
+
+# Erstes Kapitel Bestimmungen über die Durchführung der Zusatzvereinbarung<br>vom 4. Juli 1969
+
+###### Art. 1
+
+<sup>1</sup> Italienische Staatsangehörige, die in Anwendung von Artikel 1 Absätze 1 und 2 der Zusatzvereinbarung die Überweisung der Beiträge verlangen, haben ihr Gesuch bei der zuständigen Provinzialstelle des INPS[^5] einzureichen und zu diesem Zweck das besondere Formular für Überweisungsgesuche zu benutzen.
+
+<sup>2</sup> Die Schweizerische Ausgleichskasse entscheidet über das Gesuch und stellt ihre Verfügung dem Gesuchsteller zu; eine Durchschrift sendet sie an die zuständige Provinzialstelle des INPS und nimmt gegebenenfalls die beantragte Überweisung vor.
+
+<sup>3</sup> Artikel 8 der Verwaltungsvereinbarung vom 18. Dezember 1963 gilt entsprechend.
+
+<sup>4</sup> Gleichzeitig mit der Überweisung der Beiträge an die Generaldirektion des INPS übermittelt die Schweizerische Ausgleichskasse dieser in zweifacher Ausfertigung ein Verzeichnis der Versicherten, zu deren Gunsten die Beiträge überwiesen worden sind.
+
+###### Art. 2
+
+Italienische Staatsangehörige, die nach Artikel 2 der Zusatzvereinbarung die Überweisung der Arbeitgeberbeiträge verlangen können, reichen ihr Gesuch bei der zuständigen Provinzialstelle des INPS ein. Artikel 1 Absätze 2 bis 4 dieser Verwaltungsvereinbarung gilt entsprechend.
+
+###### Art. 3
+
+<sup>1</sup> In den Fällen von Artikel 3 Absatz 1 der Zusatzvereinbarung gelten die Artikel 5 bis 8 der Verwaltungsvereinbarung vom 18. Dezember 1963 entsprechend.
+
+<sup>2</sup> In den Fällen von Artikel 3 Absatz 2 der Zusatzvereinbarung gelten die Artikel 22 bis 25 der Verwaltungsvereinbarung vom 18. Dezember 1963 entsprechend.
+
+###### Art. 4
+
+<sup>1</sup> Die Mutter eines Kindes, das an einem Geburtsgebrechen leidet, bezieht das Antragsformular für die Gewährung der in Artikel 4 der Zusatzvereinbarung vorgesehenen Leistungen bei der Invalidenversicherungskommission ihres Wohnsitzkantons.
+
+<sup>2</sup> Die schweizerischen Invalidenversicherungskommissionen setzen sich unmittelbar mit den italienischen Ärzten und Spitälern in Verbindung, um die Art der angewandten Behandlung zu erfahren; in Italien gewährte Krankenpflegeleistungen werden bis zur Höhe der schweizerischen Tarife erstattet.
+
+###### Art. 5
+
+<sup>1</sup> Für die Anwendung von Artikel 5 der Zusatzvereinbarung teilt die Schweizerische Ausgleichskasse der zuständigen Provinzialstelle des INPS auf deren Ersuchen die in der schweizerischen Versicherung zurückgelegten Versicherungszeiten sowie die drei letzten im Zeitpunkt des Gesuches im individuellen Konto eingetragenen Jahreseinkommen aus unselbständiger Erwerbstätigkeit mit. Zu diesem Zweck stellt die Provinzialstelle der Schweizerischen Ausgleichskasse ein Formular zur Verfügung, auf dem Name und Geburtsdatum des Antragstellers, seine schweizerische Versichertennummer sowie Name und Adresse seines Arbeitgebers (oder seiner Arbeitgeber) in der Schweiz enthalten sind.
+
+<sup>2</sup> Die Schweizerische Ausgleichskasse gibt in der Folge der zuständigen Provinzialstelle des INPS auf Ersuchen die Einkommen aus unselbständiger Erwerbstätigkeit bekannt, die allenfalls nach der in Absatz 1 erwähnten Mitteilung noch auf dem individuellen Konto des Antragstellers eingetragen worden sind.
+
+# Zweites Kapitel Bestimmungen über die Änderung der Verwaltungsvereinbarung<br>vom 18. Dezember 1963
+
+###### Art. 6
+
+I
+
+Artikel 5 Absatz 4 der Verwaltungsvereinbarung vom 18. Dezember 1963 wird wie folgt geändert:
+
+…[^6]
+
+II
+
+Artikel 6 der Verwaltungsvereinbarung vom 18. Dezember 1963 wird durch folgende Bestimmung ersetzt:
+
+…[^7]
+
+III
+
+Artikel 39 der Verwaltungsvereinbarung vom 18. Dezember 1963 wird wie folgt geändert:
+
+<sup>1</sup> Absatz 2 wird durch folgende Bestimmung ersetzt:
+
+…[^8]
+
+<sup>2</sup> Absatz 4 wird aufgehoben.
+
+IV
+
+Artikel 50 Absatz 2 der Verwaltungsvereinbarung vom 18. Dezember 1963 wird durch folgende Bestimmung ersetzt:
+
+…[^9]
+
+V
+
+Artikel 53 der Verwaltungsvereinbarung vom 18. Dezember 1963 wird aufgehoben.
+
+# Drittes Kapitel Bestimmungen über die Ergänzung<br>der Verwaltungsvereinbarung vom 18. Dezember 1963
+
+###### Art. 7
+
+Die Verwaltungsvereinbarung vom 18. Dezember 1963 wird durch folgende Bestimmungen ergänzt:
+
+### Art. 51<sup>bis</sup>–51<sup>quater</sup>
+
+….[^10]
+
+###### Art. 8
+
+Diese Vereinbarung tritt gleichzeitig mit der Zusatzvereinbarung vom 4. Juli 1969 zu dem am 14. Dezember 1962 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik abgeschlossenen Abkommen über Soziale Sicherheit in Kraft[^11]. Sie gilt während der gleichen Dauer wie diese Zusatzvereinbarung.
+
+Geschehen zu Bern und Rom am 25. Februar 1974 in zweifacher Ausfertigung, in französischer und italienischer Sprache, wobei jeder Wortlaut gleichermassen authentisch ist.
+
+| Für das Bundesamt<br>für Sozialversicherung: | Für das Ministerium für<br>Arbeit und soziale Vorsorge: |
+|---|---|
+| C. Motta | G. Bertoldi |
+
+[^1]: Der französische und italienische Originaltext findet sich unter der gleichen Nummer in den entsprechenden Ausgaben dieser Sammlung.
+[^2]: SR 0.831.109.454.2
+[^3]: SR 0.831.109.454.21
+[^4]: SR 0.831.109.454.23
+[^5]: Istituto Nazionale della Previdenza Sociale
+[^6]: Text eingefügt in der genannten Vereinb.
+[^7]: Text eingefügt in der genannten Vereinb.
+[^8]: Text eingefügt in der genannten Vereinb.
+[^9]: Text eingefügt in der genannten Vereinb.
+[^10]: Text eingefügt in der genannten Vereinb.
+[^11]: 1. Juli 1973.
