@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021001-de-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 8. Oktober 2002)
+vom 7. Dezember 1998 (Stand am 29. Oktober 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -76,7 +76,6 @@ Elektronische Verzollung
 
 Verzollung der Einfuhr von landwirtschaftlichen Erzeugnissen hat mittels
 elektronischer Datenverarbeitung zu erfolgen.
-
 2 Die Eidgenössische Zollverwaltung kann im Einvernehmen mit dem Bundesamt
 
 Ausnahmen, wie bei Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Verzollung gestatten.
@@ -205,12 +204,11 @@ Landwirtschaft
 
 erfolgen und ist dem Bundesamt vom Zollkontingentanteilsinhaber vor der Einfuhrabfertigung schriftlich zu melden.8
 3 In der Zolldeklaration ist die GEB-Nummer derjenigen zollkontingentanteilsberechtigten Person anzugeben, welche das landwirtschaftliche Erzeugnis einführt.
-4 Bei
-
-der Zuteilung der Zollkontingentsanteile nach Massgabe der Einfuhren
+4 Bei der Zuteilung der Zollkontingentsanteile nach Massgabe der Einfuhren
 (Importvergleichszahlen) und bei der Zuteilung entsprechend der Reihenfolge des
 Eingangs der Bewilligungsgesuche (soweit Einschränkungen vorgesehen sind) wird
 die eingeführte Menge derjenigen Person angerechnet, über deren GEB das landwirtschaftliche Erzeugnis nach Absatz 3 einzuführen ist.
+
 Art. 15
 
 Veröffentlichung
@@ -372,7 +370,6 @@ Sendungen
 
 serhalb des Zollkontingents in Mengen bis 20 kg brutto oder 20 Liter ohne GEB eingeführt werden.
 2 Die Bewilligungsstelle kann einmalige Einfuhren in geringen Mengen und auf
-
 Grund besonderer Verhältnisse, namentlich für Ausstellungen oder ähnliche Veranstaltungen sowie Einfuhren mit Freipassabfertigungen zu Versuchszwecken:
 
 9
@@ -6181,8 +6178,6 @@ Tiere der Schweinegattung
 100
 
 04
-04.1
-04.2
 
 Zollkontingent Nr. 04 wird wie folgt
 unterteilt:
@@ -6198,6 +6193,45 @@ Tiere der Ziegengattung
 500
 100
 
+04.1
+04.2
+
+30
+
+40
+
+Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuhr
+(SR 916.357.1), Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I der V des BLW
+vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom
+6. Nov. 2000 (AS 2000 2926), Ziff. I Abs. 2 der V vom 10. Jan. 2001 (AS 2001 299),
+Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 4 der V vom 3. Juli 2001
+(AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), der V vom 8.
+März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789) und Ziff. I
+der V vom EVD vom 14. Okt. 2002 (AS 2002 3353).
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des Zollkontingentes (Stück)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
 12
 
 Samen von Stieren
@@ -6210,23 +6244,6 @@ Samen von Stieren
 800 000
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-
-30
-
-40
-
-Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuhr
-(SR 916.357.1), Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I der V des BLW
-vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom
-6. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2926), Ziff. I Abs. 2 der V vom
-10. Jan. 2001 (AS 2001 299), Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang
-Ziff. 4 der V vom 3. Juli 2001 (AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001
-(AS 2001 2583), Ziff. I der V des EVD vom 1. Mai 2002 (AS 2002 934), der V vom
-8. März 2002 (AS 2002 1482) und Ziff. II der V vom 26. Juni 2002 (AS 2002 1789).
-
-916.01
-
-Agrareinfuhrverordnung
 
 3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
 Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
@@ -6292,19 +6309,6 @@ Schafgattung
 4110
 4210
 4310
-0206. 8010
-9010
-Halalfleisch von Tieren der
-0201. 1011
-Rindviehgattung
-1091
-2011
-2091
-3011
-3091
-0202. 1011
-1091
-2011
 
 05.1
 
@@ -6312,8 +6316,6 @@ Rindviehgattung
 05.3
 
 05.4
-
-05.5
 
 22 500
 
@@ -6323,8 +6325,6 @@ Rindviehgattung
 295
 
 10
-
-200
 
 41
 
@@ -6351,6 +6351,11 @@ Zollkontingentes
 
 [1]
 
+05.5
+
+Halalfleisch von Tieren der
+Rindviehgattung
+
 05.6
 
 Halalfleisch von Tieren der
@@ -6362,6 +6367,17 @@ Schafgattung
 
 42
 
+0206. 8010
+9010
+0201. 1011
+1091
+2011
+2091
+3011
+3091
+0202. 1011
+1091
+2011
 2091
 3011
 3091
@@ -6404,17 +6420,8 @@ Schafgattung
 3010
 4110
 4210
-4310
-5010
-0205. 0010
-0206. 1011
-1021
-1091
-2110
-2210
-2910
-3091
-4191
+
+200
 
 20
 
@@ -6443,6 +6450,17 @@ Zollkontingentes
 
 [1]
 
+4310
+5010
+0205. 0010
+0206. 1011
+1021
+1091
+2110
+2210
+2910
+3091
+4191
 4991
 8010
 9010
@@ -6457,8 +6475,6 @@ Zollkontingentes
 05.712
 
 05.713
-
-05.72
 
 davon Rindfleisch der unter 05.711,
 05.712 und 05.713 folgenden Tarifnummern:
@@ -6497,17 +6513,6 @@ davon Rest:
 0206. 1011
 2110
 
-davon Schaffleisch der folgenden Tarif- 0204. 1010
-nummern:
-2110
-2210
-2310
-3010
-4110
-4210
-4310
-[d] im Sinne einer Mindestmenge
-
 2000
 [a]
 
@@ -6518,9 +6523,6 @@ nummern:
 [c]
 
 –
-
-4500
-[d]
 
 43
 
@@ -6546,6 +6548,22 @@ Zollkontingentes
 [1]
 
 [1]
+
+05.72
+
+davon Schaffleisch der folgenden Tarif- 0204. 1010
+nummern:
+2110
+2210
+2310
+3010
+4110
+4210
+4310
+[d] im Sinne einer Mindestmenge
+
+4500
+[d]
 
 05.73
 
@@ -6591,19 +6609,9 @@ Geflügel
 0210. 9931
 9941
 9951
-9961
-9971
-9981
-1601 0031
-1602. 3110
-3210
-3910
-vom Schwein, inkl. Pâté, Fleisch0103. 9120
-granulat zur Suppenherstellung und
-9220
-Schlachtschweine (Freizonen)
-0203. 1191
-1291
+
+4000
+[e]
 
 06
 06.1
@@ -6614,8 +6622,6 @@ Schlachtschweine (Freizonen)
 
 44
 
-4000
-[e]
 54 500
 583
 
@@ -6623,9 +6629,6 @@ Schlachtschweine (Freizonen)
 3148
 50 698
 42 200
-[2]
-
-8498
 [2]
 
 916.01
@@ -6651,6 +6654,20 @@ Zollkontingentes
 
 [1]
 
+vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
+Schlachtschweine (Freizonen)
+
+9961
+9971
+9981
+1601 0031
+1602. 3110
+3210
+3910
+0103. 9120
+9220
+0203. 1191
+1291
 1981
 2191
 2291
@@ -6660,6 +6677,10 @@ Zollkontingentes
 9012
 1602. 4210
 4910
+
+8498
+[2]
+
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Richtmenge
 
@@ -6714,10 +6735,6 @@ Verschiedene Milchprodukte
 
 Butter
 frisch, nicht gesalzen
-andere
-...
-andere Fettstoffe aus der Milch
-«Fontalkontingent»
 
 Umfang des
 Zollkontingentes
@@ -6732,32 +6749,13 @@ Zollkontingentes
 [3]
 (Tonnen)
 
-07.41.1
-07.42
-07.5
+0405. 1011
 
 [4]
 200
 [5]
 
-0405. 1011
-1091
-
 1100
-
-0405. 9010
-ex 0406. 9051
-ex
-9059
-
-10
-2 624
-[7]
-
-Inbegriffen im präfenziellen Zollkontingent Nr. 121 von 5000 t gemäss Verordnung über die Ein- und Ausfuhr von Käse
-im Verkehr mit der Europäischen
-Gemeinschaft vom 8. März 2002, SR
-632.110.411
 
 45
 
@@ -6774,13 +6772,43 @@ Erzeugnis
 
 [1]
 
+07.41.1
+07.42
+07.5
+
+andere
+...
+andere Fettstoffe aus der Milch
+«Fontalkontingent»
+
 07.6
 
+Inbegriffen im präfenziellen Zollkontingent Nr. 121 von 5000 t gemäss Verordnung über die Ein- und Ausfuhr von Käse
+im Verkehr mit der Europäischen
+Gemeinschaft vom 8. März 2002, SR
+632.110.411
 Übrige Milchprodukte
+
+46
 
 Tarifnummer(n)
 
 [1]
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+[1]
+
+1091
+0405. 9010
+ex 0406. 9051
+ex
+9059
+
+10
+2 624
+[7]
 
 0401. 3010
 3020
@@ -6826,12 +6854,30 @@ ex
 9091
 9099
 
+[8]
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+[1]
+
+[1]
+
+Tarifnummer(n)
+
 Umfang des
 Zollkontingentes
 (Tonnen)
+
 [1]
 
-[8]
+[1]
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] ohne 0401.1090, 2090; 0402.2119, 2919; 0403.1010 (Schoggigesetz); 0403.1099, 9049,
@@ -6842,12 +6888,6 @@ Zollkontingentes
 [6] ...
 [7] in Milchäquivalenten: 26 240 Tonnen
 [8] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-46
-
-916.01
-
-Agrareinfuhrverordnung
 
 5. Marktordnung Eier und Eiprodukte
 Nummer des
@@ -6934,6 +6974,12 @@ Schnittblumen
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
+47
+
+916.01
+
+Landwirtschaft
+
 7. Marktordnung Kartoffeln, inklusive Saatkartoffeln, sowie
 Kartoffelprodukte
 Nummer des
@@ -6958,93 +7004,59 @@ Zollkontingentes
 14
 
 Kartoffeln, inklusive Saatkartoffeln,
-sowie Kartoffelprodukte
-davon:
+sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 
-0701. 1010
+0701.1010
 9010
-
-18 250
-
-14.1
-
-47
-
-916.01
-
-Landwirtschaft
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-
-[1]
-
-[1]
-
-[1]
-
-[1]
-
-14.1.1
-
-Vorübergehende Erhöhung des Zollkontingentes für 200231
-
-0701. 1010
+0701.1010
 9010
-
-2 500
-
-14.2
-
-Kartoffelprodukte
-
-0710. 1010
+0710.1010
 9021
-0712. 9021
-1105. 1011
+0712.9021
+1105.1011
 2011
-2001. 9031
-2004. 1011
+2001.9031
+2004.1011
 1091
 9028
 9051
-2005. 2021
+2005.2021
 2022
 2092
 2093
 9021
 9051
 
+18 250
+
+14.1
+14.1.1
+14.2
+
+Vorübergehende Erhöhung des Zollkontingentes für 200231
+Kartoffelprodukte
+
+2 000
 4 000
 
-[1]
-
-Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
+[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 8. Marktordnung Gemüse
 Nummer des
 Zollkontingentes
 
-Erzeugnis
-
 15
-
-Gemüse
 
 31
 
-gültig ab 3. Mai 2002
-
 48
+
+Erzeugnis
+
+Gemüse
+
+gültig ab 1. November 2002
 
 Tarifnummer(n)
 
@@ -7067,13 +7079,6 @@ Zollkontingentes
 0703. 1011
 1013
 1020
-1021
-1030
-1031
-1040
-1041
-1050
-1051
 
 166 076
 [2]
@@ -7097,6 +7102,13 @@ Zollkontingentes
 
 [1]
 
+1021
+1030
+1031
+1040
+1041
+1050
+1051
 1060
 1061
 1070
@@ -7144,13 +7156,6 @@ Zollkontingentes
 1921
 1930
 1931
-1940
-1941
-1950
-1951
-1990
-1991
-2110
 
 49
 
@@ -7173,6 +7178,13 @@ Zollkontingentes
 
 [1]
 
+1940
+1941
+1950
+1951
+1990
+1991
+2110
 2111
 2910
 2911
@@ -7221,13 +7233,6 @@ ex
 1011
 1020
 1021
-2010
-2021
-2028
-2031
-2038
-2041
-2048
 
 50
 
@@ -7250,6 +7255,13 @@ Zollkontingentes
 
 [1]
 
+2010
+2021
+2028
+2031
+2038
+2041
+2048
 2091
 2098
 9080
