@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020101-de-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 5. Februar 2002)
+vom 20. September 1999 (Stand am 12. März 2002)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -64,10 +64,6 @@ b.
 für Mastelterntiere nach der Zahl der geschlachteten Masttiere, wobei je
 Masttier ein Futterverbrauch von 600 g angenommen wird.
 
-4 Anspruch auf Rückerstattung haben inländische bäuerliche Geflügelmäster, die im
-
-eigenen Betrieb mit eingeführten Futtermitteln jährlich mindestens 500 kg Gefügel
-(Lebendgewicht) erzeugen.
 AS 1999 2474
 1
 Abkürzung eingefügt durch Ziff. I der V des EFD vom 5. Dez. 2000 (AS 2001 129).
@@ -80,8 +76,12 @@ Fassung gemäss Ziff. I der V des EFD vom 10. Dez. 1999 (AS 2000 209).
 
 631.146.31
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
+4 Anspruch auf Rückerstattung haben inländische bäuerliche Geflügelmäster, die im
+
+eigenen Betrieb mit eingeführten Futtermitteln jährlich mindestens 500 kg Gefügel
+(Lebendgewicht) erzeugen.
 5 Die Rückerstattungsgesuche sind dem Bundesamt für Landwirtschaft einzureichen.
 
 Art. 3
@@ -232,13 +232,14 @@ V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 2001 984 1070),
 vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651), vom 31. Juli
 2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268), vom 28. Sept. 2001 (AS
 2001 2448), vom 29. Okt. 2001 (AS 2001 2556), vom 29. Nov. 2001 (AS 2001 2980),
-vom 23. Nov. 2001 (AS 2001 3077) und vom 20. Dez. 2001 (AS 2002 206).
+vom 23. Nov. 2001 (AS 2001 3077), vom 20. Dez. 2001 (AS 2002 206) und vom 28.
+Feb. 2002 (AS 2002 327).
 
 3
 
 631.146.31
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
 Tarifnummer
 
@@ -298,7 +299,6 @@ Früchte, nicht gekocht oder in Wasser
 1001.
 Hartweizen, nicht denaturiert
 10 39
-
 a
 
 zu technischen
@@ -485,7 +485,7 @@ Tarifnummer
 
 1102.
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
@@ -702,7 +702,7 @@ Ernährung
 
 Tarifnummer
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
@@ -773,7 +773,6 @@ Malz, auch geröstet
 1108.
 Stärke
 11 90 – Weizenstärke
-11 90 – Weizenstärke
 
 8
 
@@ -784,7 +783,7 @@ brutto
 40.—
 4.00
 10.—
-14.40
+13.20
 10.—
 10.—
 10.—
@@ -809,10 +808,8 @@ Nahrungsmittel
 
 zur Herstellung von
 Dextrin und Glukose
-zu anderen technischen
 
 1.—
-1.70
 
 631.146.31
 
@@ -822,6 +819,7 @@ Tarifnummer
 
 Warenbezeichnung
 
+11 90 – Weizenstärke
 12 90 – Maisstärke
 12 90 – Maisstärke
 13 90 – Kartoffelstärke
@@ -866,12 +864,10 @@ Fette von Tieren der Rindvieh-, Schaf00 91 oder Ziegengattung, roh oder
 mit Lösungsmitteln ausgezogen
 00 91
 00 99
-1503.
-Schmalzstearin, Schmalzöl, Oleostearin,
-00 91 Oleomargarin und Talgöl, weder
 
 Verwendung
 
+zu anderen technischen
 Zwecken
 zur Herstellung von
 Dextrin und Glukose
@@ -908,6 +904,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+1.70
 1.—
 1.50
 1.—
@@ -936,10 +933,6 @@ Speisefetten
 
 zu technischen
 Zwecken
-zu technischen
-Zwecken
-
-1.—
 
 1.—
 
@@ -951,10 +944,14 @@ Zwecken
 
 Tarifnummer
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
+1503.
+
+Schmalzstearin, Schmalzöl, Oleostearin,
+00 91 Oleomargarin und Talgöl, weder
 00 99 emulgiert, vermischt noch in anderer
 Weise zubereitet
 1504.
@@ -1008,6 +1005,11 @@ Verwendung
 Zollansatz
 Fr. je 100 kg
 brutto
+
+zu technischen
+Zwecken
+
+1.—
 
 zu technischen
 Zwecken
@@ -1179,7 +1181,7 @@ den Einzelverkauf genügt nicht.
 
 Tarifnummer
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
@@ -1389,7 +1391,7 @@ Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen
 
 Tarifnummer
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
@@ -1427,13 +1429,19 @@ Getreidekörner, gebrochen und
 40 10
 51 10
 90 11
-2008.
 
-Pulpen
+*
 
 9090
 
 14
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zu technischen
+Zwecken
 
 1.—
 
@@ -1454,32 +1462,6 @@ zu technischen
 Zwecken
 
 7.—
-
-zur Herstellung von
-Konfitüren, Marmeladen oder Fruchtgrundstoffen zur Weiterverarbeitung
-
-6.—
-3.—
-3.—
-frei
-
-frei
-4.50
-
-10.—
-
-Bemerkungen
-
-1904.
-
-8
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-zu technischen
-Zwecken
 
 zur Herstellung von
 Corn Flakes und dergleichen
@@ -1510,12 +1492,19 @@ koch- oder tafelfertigen
 in Behältnissen von mehr als 5 kg
 Suppen und Saucen
 
-20 00
-30 10
-70 10
-70 90
-80 00
-*
+6.—
+3.—
+3.—
+frei
+
+frei
+4.50
+
+Bemerkungen
+
+1904.
+
+8
 
 Verwendung
 
@@ -1533,23 +1522,16 @@ Tarifnummer
 
 Warenbezeichnung
 
-2009.
-
-Traubensaft, nicht eingedickt, nicht
-61 11 gegoren, ohne Zusatz von Alkohol, in
-Behältnissen mit einem Fassungsvermögen von mehr als 3 l
-2102.
-Hefesuspensionen «Metiozim»
-10 99
-Sojasauce
-
-2103.
-
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
+2008.
+
+Pulpen
+
+zur Herstellung von
+Konfitüren, Marmeladen oder Fruchtgrundstoffen zur Weiterverarbeitung
+
+10.—
 
 zur Herstellung von
 alkoholfreiem Traubensaft
@@ -1560,6 +1542,27 @@ zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)�
 zur Weiterverarbeitung
 
 1.—
+
+20 00
+30 10
+70 10
+70 90
+80 00
+2009.
+
+Traubensaft, nicht eingedickt, nicht
+61 11 gegoren, ohne Zusatz von Alkohol, in
+Behältnissen mit einem Fassungsvermögen von mehr als 3 l
+2102.
+Hefesuspensionen «Metiozim»
+10 99
+2103.
+
+Sojasauce
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 10.—
 
@@ -1594,12 +1597,6 @@ Ethylalkohol, nicht denaturiert, mit
 90 10 einem Alkoholgehalt von weniger als
 80 % Vol
 
-2302.
-
-Weizenkleie
-30 10
-30 10 Weizenmalzkleie, aromatisiert
-
 *
 
 zur Herstellung von
@@ -1623,12 +1620,6 @@ Alkoholverwaltung
 direkt an alcosuisse
 Profitcenter der Eidg.
 Alkoholverwaltung eingehend, für Pflichtlager
-zu diätetischen
-Zwecken für die
-menschliche
-Ernährung
-zur Verwendung als
-Brotbackhilfsmittel
 
 10.—
 
@@ -1641,8 +1632,6 @@ Brotbackhilfsmittel
 
 15.—
 
-70.—
-
 Bemerkungen
 
 2106. 90 30 Waren aus der Europäischen Gemeinschaft Fr. 5.–.
@@ -1651,7 +1640,7 @@ Bemerkungen
 
 631.146.31
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
 Tarifnummer
 
@@ -1659,12 +1648,20 @@ Warenbezeichnung
 
 Verwendung
 
-2309.
+2302.
 
-Tierfutterzubereitungen ohne Futterwert
+Weizenkleie
+
+70.—
 
 3824.
 
+zu diätetischen
+Zwecken für die
+menschliche
+Ernährung
+zur Verwendung als
+Brotbackhilfsmittel
 zur Verwendung als
 technischem Hilfsstoff
 für Tierfutter für Tiere
@@ -1682,6 +1679,8 @@ zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
 
+10.—
+
 4104.
 
 zur Herstellung von
@@ -1692,6 +1691,11 @@ oder mattierten Folien
 für das grafische Gewerbe
 zum Gerben
 
+30 10
+30 10 Weizenmalzkleie, aromatisiert
+2309.
+
+Tierfutterzubereitungen ohne Futterwert
 *90 81
 *90 82
 *90 89
@@ -1730,7 +1734,6 @@ frei
 1.—
 
 —.03
-10.—
 
 —.30
 
@@ -1741,7 +1744,6 @@ frei
 31 00/
 40 00/
 91 00
-
 *
 
 2309.
@@ -1894,7 +1896,7 @@ Tarifnummer
 
 5208.
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
@@ -2123,7 +2125,7 @@ Stickerei
 
 Tarifnummer
 
-Grundlagen der Zollerhebung
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 

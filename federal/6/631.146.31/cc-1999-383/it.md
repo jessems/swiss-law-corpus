@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020101-it-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 5 febbraio 2002)
+del 20 settembre 1999 (Stato 12 marzo 2002)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -212,8 +212,7 @@ peso lordo
 
 a
 
-Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e
-caprina nonché i conigli e il pollame domestico
+Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e caprina nonché i conigli e il pollame domestico
 
 6
 
@@ -226,8 +225,8 @@ dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF dell’
 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del 25 mag. 2001 (RU 2001
 1487), del 29 giu. 2001 (RU 2001 1651), del 31 lug. 2001 (RU 2001 1974), del 28 ago.
 2001 (RU 2001 2268), del 28 set. 2001 (RU 2001 2448), del 29 ott. 2001 (RU 2001
-2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 2001 (RU 2001 3077) e del 20 dic.
-2001 (RU 20002 206).
+2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 2001 (RU 2001 3077), del 20 dic.
+2001 (RU 2002 206) e del 28 feb. 2002 (RU 2002 327).
 
 3
 
@@ -332,8 +331,7 @@ Osservazioni
 
 1.—
 
-Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e
-caprina nonché i conigli e il pollame domestico
+Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e caprina nonché i conigli e il pollame domestico
 
 *
 
@@ -500,6 +498,26 @@ per la fabbricazione
 di amido
 per usi tecnici
 
+10. —
+
+per usi tecnici
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+
+10.—
+40.—
+20.—
+
 90 29
 1008.
 
@@ -545,20 +563,6 @@ o di triticale
 
 6
 
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
 Dazio di
 favore
 Fr. / 100 kg
@@ -566,13 +570,9 @@ peso lordo
 
 10. —
 
-10. —
-
 —.60
 40.—
-10.—
-40.—
-20.—
+
 20.—
 40.—
 20.—
@@ -585,8 +585,7 @@ per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la produzione di
-alcol o per usi tecnici
+per la produzione di alcol o per usi tecnici
 
 48.—
 
@@ -840,7 +839,7 @@ per il foraggiamento
 40.—
 
 10.—
-14.40
+13.20
 
 10.—
 10.—
@@ -903,8 +902,7 @@ Semi di girasole
 
 1213.
 
-Paglia e lolla di cereali, non per usi
-00 99 tecnici e non lavorata come paglia
+Paglia e lolla di cereali, non per usi tec00 99 nici e non lavorata come paglia
 
 1404.
 
@@ -1125,8 +1123,6 @@ Impiego
 
 Grassi e oli vegetali, greggi
 
-1.—
-
 1507/
 1515
 
@@ -1156,15 +1152,6 @@ ai sensi degli art. 114–
 derrate alimentari
 per usi tecnici
 
-per la fabbricazione
-di grassi o di oli
-commestibili
-per la fabbricazione di
-grassi o di oli
-commestibili
-
-139.70
-
 1508.
 
 Frazioni dell’olio di arachide, non
@@ -1192,6 +1179,13 @@ Olio di palma e sue frazioni, semiraffi90 98 nati, ma non modificati chimicament
 1508.
 .
 
+per la fabbricazione
+di grassi o di oli
+commestibili
+per la fabbricazione di
+grassi o di oli
+commestibili
+
 Dazio di
 favore
 Fr. / 100 kg
@@ -1200,6 +1194,10 @@ peso lordo
 1.—
 
 1.—
+
+1.—
+
+139.70
 
 per usi tecnici
 
@@ -1502,9 +1500,7 @@ per usi tecnici
 1.—
 
 per la fabbricazione di
-mannite, sorbite, dei
-loro esteri e di acido
-gluconico
+mannite, sorbite, dei loro esteri e di acido gluconico
 per la raffinazione
 
 20.58
@@ -1582,8 +1578,7 @@ Legumi da granella, sgranati, precotti o
 per la produzione di
 evaporati, disseccati, in recipienti di più minestre e salse pronte
 di 5 kg
-per la cottura o il
-consumo
+per la cottura o il consumo
 Polpe
 per la fabbricazione
 di confettura, marmellata o elementi di frutta
@@ -1683,8 +1678,7 @@ per scorte obbligatorie
 per la denaturazione da
 parte dell’alcosuisse,
 centro di profitto della
-Regia federale degli
-alcool
+Regia federale degli alcool
 all’alcosuisse, centro di
 profitti della Regia
 federale degli alcool,
@@ -1811,8 +1805,7 @@ Preparazioni a base di caolino
 Altre lastre, altri fogli e pellicole di
 10 00/ materie plastiche non alveolari, diversi
 71 90 da quelli di fibra vulcanizzata, non
-73 00/ rinforzati né stratificati, né parimenti
-99 00 associati a altre materie, senza supporto
+73 00/ rinforzati né stratificati, né parimenti as99 00 sociati a altre materie, senza supporto
 
 4104.
 
@@ -2039,8 +2032,7 @@ meno, non condizionati per la vendita al
 minuto
 5402.
 Filati da multifilamenti, di colore bianco
-20 00 greggio o tinti nella massa, aventi un
-titolo variante da 1100 a 5500 decitex
+20 00 greggio o tinti nella massa, aventi un titolo variante da 1100 a 5500 decitex
 5402.
 Cordura, filati testurizzati, di poliam31 00 midi, aventi un titolo variante tra 180 e
 370 dtex
@@ -2301,8 +2293,7 @@ guarniture di carde
 5. —
 
 per la sfilacciatura o per
-la fabbricazione di
-strofinacci
+la fabbricazione di strofinacci
 
 —.03
 
