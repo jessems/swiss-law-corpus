@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20010101-it-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20010301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 19 dicembre 2000)
+del 7 dicembre 1998 (Stato 20 febbraio 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
-capoverso 3 della legge sull’agricoltura1;
+capoverso 3 della legge del 29 aprile 19981 sull’agricoltura;
 ordina:
 
 Capitolo 1
@@ -63,8 +63,8 @@ Scaglionamento temporale dei contingenti doganali
 contingente (ADC), senza che l’Ufficio federale dell’agricoltura (Ufficio federale)
 abbia liberato parti del contingente doganale per l’importazione:
 
-RU 1998 3244
 1
+
 RS 910.1
 
 1
@@ -130,7 +130,7 @@ la proporzione della merce importata da quest’ultimo all’ADC e all’ADFC
 
 RS 632.10 allegato
 RS 916.01
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
+Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
 392).
 Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
 392).
@@ -179,12 +179,9 @@ b.
 il giorno seguente la data stabilita giusta l’articolo 4 capoverso 1 lettera b,
 oppure
 
-c.
-
-il giorno seguente la fine del periodo, di durata limitata, durante il quale
-l’importazione del quantitativo parziale di contingente doganale è autorizzata senza attribuzioni (allegato 2 dell’O del 7 dic. 19987 sulla liberazione
-secondo l’OIEVFF).
-
+c.7 il giorno seguente la fine del periodo, di durata limitata, durante il quale
+l’importazione della parte di contingente doganale è autorizzata senza attribuzioni (allegato 2 dell’O del 12 gen. 20008 sulla liberazione secondo
+l’OIEVFF).
 2 Per quantità di merce disponibile si intendono quelle in commercio al momento
 
 considerato; non sono considerate le quantità di merce situate nei locali di vendita
@@ -195,11 +192,12 @@ massimo precedente il momento considerato.
 
 6
 7
+8
 
 Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
 392).
-[RU 1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2720 3046 3667, 2000
-185. RU 2000 394 art. 6]. Vedi ora l'O del 12 gen. 2000 (RS 916.121.100).
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 330).
+RS 916.121.100
 
 3
 
@@ -374,13 +372,11 @@ Art. 19
 
 Ufficio federale dell’agricoltura
 
-L’Ufficio federale fissa in un’ordinanza le date previste negli articoli 4 capoverso 1
+L’ufficio federale fissa in un’ordinanza le date previste negli articoli 4 capoverso 1
 lettera b, 6 capoverso 1 lettera a e 14 capoverso 4 e le parti dei contingenti doganali
-previsti nell’articolo 5 capoversi 1 e 3 lettera b.8 Pubblica il contenuto della presente
-ordinanza e le relative modifiche presso gli uffici doganali. Può inoltre diffonderle
-mediante mezzi elettronici. Le modifiche dell’ordinanza non sono pubblicate nella
-Raccolta ufficiale delle leggi federali, ma vi sono menzionate a scadenze mensili. Il
-testo completo delle modifiche può essere consultato o ottenuto presso l’Ufficio federale.
+previsti nell’articolo 5 capoversi 1 e 3 lettera b e nell’articolo 12 capoverso 3.9 Pubblica il contenuto della presente ordinanza e le relative modifiche presso gli uffici
+doganali. Può inoltre diffonderle mediante mezzi elettronici. Le modifiche dell’ordinanza non sono pubblicate nella Raccolta ufficiale delle leggi federali, ma vi sono
+menzionate a scadenze mensili. Il testo completo delle modifiche può essere consultato o ottenuto presso l’Ufficio federale.
 Art. 20
 
 Servizio del controllo di conformità
@@ -392,12 +388,12 @@ conformità alle norme CEE/ONU.
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un mandato di
 controllo della conformità.
-8
+9
 
 6
 
-Nuovo testo del per. giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000
-(RU 2000 392).
+Nuovo testo del per. giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001
+330).
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
@@ -419,7 +415,7 @@ Art. 21
 
 Rilevazione dei dati
 
-I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 19989 sulle importazioni agricole.
+I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 199810 sulle importazioni agricole.
 Art. 22
 
 Servizi di coordinazione
@@ -428,7 +424,7 @@ Servizi di coordinazione
 
 Cantoni conformemente all’articolo 21 e assegnare loro altri compiti.
 2 Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente
-all’articolo 28 dell’ordinanza del 7 dicembre 199810 sulle importazioni agricole.
+all’articolo 28 dell’ordinanza del 7 dicembre 199811 sulle importazioni agricole.
 3 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato
@@ -444,8 +440,8 @@ Art. 23
 Fatti salvi altri provvedimenti, il titolare di un PGI, che non osserva gli oneri di cui
 agli articoli 6 capoverso 2 e 7, può essere tenuto a:
 
-9
 10
+11
 
 a.
 
@@ -504,7 +500,7 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-Allegato 1
+Allegato 112
 (art. 1 e 2)
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -577,15 +573,13 @@ essiccati, imbianchiti, tinti, impregnati o altrimenti preparati:
 
 Ortaggi e legumi freschi e frutta fresche
 0702.
-Pomodori, freschi o refrigerati:
 0702.0010/0019
+12
+
+Pomodori, freschi o refrigerati:
 – pomodori ciliegia (cherry)
-0702.0020/0029
-– pomodori peretti (di forma allungata)
-0702.0030/0039
-– altri pomodori, con diametro di 80 mm o più (pomodori carnosi)
-0702.0090/0099
-– altri pomodori
+
+Aggiornato giusta il n. II dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 330).
 
 9
 
@@ -596,6 +590,9 @@ Agricoltura
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
 
+0702.0020/0029
+0702.0030/0039
+0702.0090/0099
 0703.
 0703.1011/1019
 0703.1020/1029
@@ -631,10 +628,12 @@ Voce di tariffa
 0705.1940/1949
 0705.1950/1959
 0705.1990/1999
-0705.2110/2119
 
 10
 
+– pomodori peretti (di forma allungata)
+– altri pomodori, con diametro di 80 mm o più (pomodori carnosi)
+– altri pomodori
 Cipolle, porri e altri ortaggi agliacei, freschi o refrigerati:
 – cipolle:
 – – cipolline da semina
@@ -684,9 +683,6 @@ Lattughe (Lactuca sativa) e cicorie (Cichorium spp.), fresche o refrigerate:
 – – – – lollo, diverso da quello rosso
 – – – – altre
 – – – altre
-– cicorie:
-– – Witloof (Cichorium intybus var. foliosum)
-– – altre:
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
@@ -695,6 +691,7 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
 
+0705.2110/2119
 0705.2910/2919
 0705.2920/2929
 0705.2930/2939
@@ -729,10 +726,10 @@ Voce di tariffa
 0709.1010/1019
 0709.2010/2019
 0709.3010/3019
-0709.4010/4019
-0709.4020/4029
-0709.4090/4099
 
+– cicorie:
+– – Witloof (Cichorium intybus var. foliosum)
+– – altre:
 – – – indivia scarola
 – – – indivia riccia
 – – – cicorino rosso:
@@ -779,9 +776,6 @@ Altri ortaggi, freschi o refrigerati:
 – – asparagi verdi
 – melanzane
 – sedano, esclusi i sedani-rapa:
-– – sedano coste verde
-– – sedano coste bianco
-– – altro
 
 11
 
@@ -792,6 +786,9 @@ Agricoltura
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
 
+0709.4010/4019
+0709.4020/4029
+0709.4090/4099
 0709.7010/7019
 0709.9011/9019
 0709.9020/9029
@@ -818,6 +815,9 @@ Voce di tariffa
 0810.2020/2029
 0810.3010/3019
 
+– – sedano coste verde
+– – sedano coste bianco
+– – altro
 – spinaci, tetragonie (spinaci della Nuova Zelanda) e atreplici
 (bietoloni rossi o dei giardini)
 – altri:
@@ -835,18 +835,20 @@ Mele, pere e cotogne, fresche:
 – – altre pere e cotogne:
 – – – alla rinfusa o in imballaggio aperto
 – – – in altro imballaggio
-Albicocche, ciliegie, pesche (comprese le pesche noci), prugne e prugnole, fresche, escluse quelle che si sono deteriorate o che, durante il
-trasporto, hanno iniziato a fermentare o si sono schiacciate:
+Albicocche, ciliege, pesche (comprese le pesche noci) e prugne e
+prugnole fresche, esclusi i frutti spappolati e quelli che sono stati
+schiacciati durante il trasporto:
 – albicocche:
-– – alla rinfusa o in imballaggio aperto
-– – in altro imballaggio
+– alla rinfusa o in imballaggio aperto
+– in altro imballaggio
 – ciliegie
 – prugne e prugnole:
-– – alla rinfusa o in imballaggio aperto:
-– – – susine (comprese le prugne)
-– – in altro imballaggio:
-– – – susine (comprese le prugne)
-Altre frutta fresche, escluse quelle che si sono deteriorate o che, durante il trasporto, hanno iniziato a fermentare o si sono schiacciate:
+– alla rinfusa o in imballaggio aperto:
+– susine (comprese le prugne)
+– alla rinfusa o in altro imballaggio:
+– susine (comprese le prugne)
+Altre frutta fresche, escluse quelle spappolate o quelle che sono state
+schiacciate durante il trasporto:
 – fragole
 – lamponi
 – more di rovo o di gelso
@@ -870,19 +872,17 @@ Ortaggi o legumi, anche cotti in acqua o al vapore, congelati:
 – – carote, cavolfiori, cavoletti di Bruxelles, broccoli, cavoli rapa,
 scorzonera, coste, lattuga romana, porri, rabarbaro, sedano,
 cipolle mangerecce e zucchine
-– miscele di ortaggi o di legumi:
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-Organizzazione del mercato
+Organizzazione del mercato Designazione della merce
 Voce di tariffa
-
-Designazione della merce
 
 0710.9011/9019
 
+– miscele di ortaggi o di legumi:
 – – aventi tenore, in peso, di 10% o più di piselli, fagioli, spinaci,
 tetragonie (spinaci della Nuova Zelanda) e carote, cavolfiori,
 cavoletti di Bruxelles, broccoli, cavoli rapa, scorzonera, coste,
@@ -958,12 +958,19 @@ fermentati, senza aggiunta di alcole, con o senza aggiunta di zuccheri o di altr
 
 Agricoltura
 
-Organizzazione del mercato
+Organizzazione del mercato Designazione della merce
 Voce di tariffa
 
-Designazione della merce
-
 2202.
+
+2202.9021/9029
+
+2202.9051/9059
+2202.9071/9079
+2206.
+2206.0011/0019
+
+14
 
 Acque, comprese le acque minerali e le acque gassate, con aggiunta
 di zuccheri o di altri dolcificanti o aromatizzate, e altre bevande non
@@ -978,16 +985,6 @@ alcoliche, esclusi i succhi di frutta o di ortaggi o legumi della voce
 di frutta a granelli
 – – – succhi di ortaggi o legumi:
 – – – – miscugli contenenti succhi di frutta a granelli
-
-2202.9021/9029
-
-2202.9051/9059
-2202.9071/9079
-2206.
-2206.0011/0019
-
-14
-
 Altre bevande fermentate (p. es. sidro, sidro di pere, idromele);
 miscugli di bevande fermentate e miscugli di bevande fermentate
 e di bevande non alcoliche, non nominati né compresi altrove:
@@ -997,7 +994,7 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-Allegato 211
+Allegato 213
 (art. 1 e 9)
 Organizzazione del mercato
 N. di tariffa
@@ -1140,7 +1137,7 @@ Legumi freschi e frutti freschi
 0810.1010/1019
 0810.2010/2019
 
-11
+13
 
 Nuovo testo giusta il n. I dell’O dell'UFAG del 24 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2928).
