@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20020501-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 29 gennaio 1997 (Stato 7 maggio 2002)
+del 29 gennaio 1997 (Stato 25 marzo 2003)
 
 Il Consiglio federale svizzero,
 visto il decreto del 9 ottobre 1981 sulle preferenze tariffali1,
@@ -47,10 +47,11 @@ Art. 3
 
 Contingenti doganali
 
-1 Nel quadro dei contingenti tariffari e delle condizioni elencati qui di seguito, l’im-
+1 Nel quadro dei contingenti tariffari e delle condizioni elencati qui
 
-portazione dei seguenti prodotti originari provenienti da Paesi in sviluppo è esente
-dai dazi doganali:
+di seguito,
+l’importazione dei seguenti prodotti originari provenienti da Paesi in sviluppo è
+esente dai dazi doganali:
 
 RU 1997 466
 1
@@ -128,7 +129,8 @@ Assegnazione delle quote di contingenti doganali
 
 devono inoltrare alla Direzione generale delle dogane una richiesta di assegnazione
 di una quota di contingente. L’assegnazione avviene sotto forma di autorizzazione di
-importazione generale. D’intesa con il Dipartimento federale delle finanze, il Dipartimento federale dell’economia stabilisce le quantità massime per importatore.
+importazione generale. D’intesa con il Dipartimento federale delle finanze, il
+Dipartimento federale dell’economia stabilisce le quantità massime per importatore.
 2 Se le quantità chieste dagli importatori superano la quantità annua di un contin-
 
 gente, le richieste vengono considerate proporzionalmente.
@@ -159,7 +161,8 @@ Art. 5
 
 Sdoganamento all’importazione
 
-Per lo sdoganamento all’importazione valgono le disposizioni procedurali della legislazione doganale.
+Per lo sdoganamento all’importazione valgono le disposizioni procedurali della
+legislazione doganale.
 Art. 5a8
 
 Delega del ricorso alla clausola preferenziale
@@ -175,7 +178,8 @@ economica esterna.
 dell’agricoltura e il Segretariato di Stato dell’economia stabiliscono criteri comuni.
 3 Se le preferenze tariffali sono sospese in virtù del capoverso 1, l’aliquota preferen-
 
-ziale applicabile ai Paesi in sviluppo menzionati nell’allegato 2 si applica per la durata della sospensione a tutti i PMP per quanto concerne le linee tariffali interessate.
+ziale applicabile ai Paesi in sviluppo menzionati nell’allegato 2 si applica per la
+durata della sospensione a tutti i PMP per quanto concerne le linee tariffali interessate.
 4 Nell’ambito del suo rapporto sulle misure tariffali il Consiglio federale presenta
 all’Assemblea federale un rendiconto delle misure prese in virtù del capoverso 1.
 
@@ -187,8 +191,10 @@ amministrativa
 1 Per le regole d’origine, l’assistenza amministrativa e la cooperazione amministrativa vale l’ordinanza del 17 aprile 199610 sulle regole d’origine.
 2 Il Dipartimento federale dell’economia può sospendere tutte le preferenze tariffali
 
-concesse a un Paese beneficiario se tale Paese non fornisce la collaborazione amministrativa in materia di controllo delle prove dell’origine e di lotta contro le pratiche
-fraudolente prevista dall’ordinanza del 17 aprile 1996 sulle regole d’origine.11
+concesse a un Paese beneficiario se tale Paese non fornisce la collaborazione
+amministrativa in materia di controllo delle prove dell’origine e di lotta contro le
+pratiche fraudolente prevista dall’ordinanza del 17 aprile 1996 sulle regole
+d’origine.11
 Art. 7
 
 Abrogazione e modifica del diritto vigente
@@ -247,8 +253,9 @@ Allegato 116
 
 Questo all. (e le sue modificazioni) non è pubblicato nella RS. Per il suo testo,
 vedi RU 1997 469, 1998 1592 art. 4, 1999 314 art 7, 1514 art. 4, 3582 art. 1, 2001 2091
-all. n. 12. Le aliquote menzionate figurano parimente nella Tariffa delle dogane svizzere
-che può essere ottenuta presso la Direzione generale delle dogane, 3003 Berna.
+all. n. 12, 2003 529 allegato n. 5. Le aliquote menzionate figurano parimente nella Tariffa
+delle dogane svizzere che può essere ottenuta presso la Direzione generale delle dogane,
+3003 Berna o presso l’UFCL, Distribuzioni pubblicazioni, 3003 Berna.
 
 5
 
@@ -263,10 +270,10 @@ Elenco dei Paesi e territori in sviluppo cui sono accordate
 le aliquote di dazio preferenziali
 Europa
 Gibilterra
-Jugoslavia, Repubblica federale
 
 Malta
 
+Serbia e Montenegro
 Stati della CSI
 Armenia
 Arzebaigian
@@ -302,7 +309,6 @@ Etiopia
 Gabon
 Gambia
 Ghana
-Gibuti
 17
 
 6
@@ -329,7 +335,6 @@ Sahara occidentale
 Sant’Elena
 Sao Tomé e Principe
 Senegal
-Seychelles
 
 Aggiornato giusta il n. I dell’O del 28 set. 1998 (RU 1998 2679), il n. I dell’O del 14 giu.
 1999 (RU 1999 1694), il n. I dell’O del 5 ott. 1998 (RU 1999 3584), il n. II dell’O del 31
@@ -340,6 +345,7 @@ dell’O del 15 giugno 2001, in vigore dal 1° maggio 2002 (RU 2002 740).
 
 Ordinanza sulle preferenze tariffali
 
+Gibuti
 Sierra Leone
 Somalia
 Sudan
@@ -347,6 +353,7 @@ Swaziland
 Tanzania
 Terre australi francesi
 
+Seychelles
 Togo
 Tunisia
 Uganda
@@ -360,7 +367,7 @@ Arabia Saudita
 Bahrein
 Bangladesh
 Bhutan
-Campucea
+Cambogia
 Cinaa)18
 Corea (Nord)b)
 Filippine
@@ -406,7 +413,6 @@ Ecuador
 El Salvador
 Georgia del Sud e Isole Sandwich
 Giamaica
-Grenada
 18
 
 Guatemala
@@ -428,7 +434,6 @@ Turks e Caicos, Isole
 Uruguay
 Venezuela
 Vergini americane, Isole
-Vergini britanniche, Isole
 
 Note a piè di pagina vedi alla fine dell’allegato.
 
@@ -436,7 +441,11 @@ Note a piè di pagina vedi alla fine dell’allegato.
 
 632.911
 
+Grenada
+
 Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Vergini britanniche, Isole
 
 Australia e Oceania
 Cook, Isole
@@ -507,7 +516,6 @@ Cambogia
 Laos
 America
 Haiti
-
 8
 
 Maldive

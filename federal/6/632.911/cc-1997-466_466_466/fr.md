@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20020501-fr-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20030401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 29 janvier 1997 (Etat le 7 mai 2002)
+du 29 janvier 1997 (Etat le 25 mars 2003)
 
 Le Conseil fédéral suisse,
 vu l’arrêté fédéral du 9 octobre 19811, sur les préférences tarifaires,
@@ -263,8 +263,9 @@ Annexe 117
 
 Cette annexe et ses modifications ne sont pas reproduites au RS. Des tirés à part peuvent
 être obtenus auprès de la Direction générale des douanes ou de l’Office fédéral des
-constructions et de la logistique, diffusion des publications, 3003 Berne (voir RO 1997
-469, 1998 1592 art. 4, 1999 314 art. 7 1514 art. 4 3582 art. 1, 2001 2091 annexe ch. 12).
+constructions et de la logistique, Diffusion publications, 3003 Berne (voir RO 1997 469,
+1998 1592 art. 4, 1999 314 art. 7 1514 art. 4 3582 art. 1, 2001 2091 annexe ch. 12,
+2003 529 annexe ch. 5).
 
 5
 
@@ -279,7 +280,7 @@ Europe
 Gibraltar
 Malte
 
-Yougoslavie, République fédérale
+Serbie Monténégro
 
 Etats de la CEI
 Arménie
@@ -346,7 +347,7 @@ Somalie
 
 Mise à jour selon le ch. I des O du 28 sept. 1998 (RO 1998 2679), du 14 juin 1999
 (RO 1999 1694), du 5 oct. 1998 (RO 1999 3584), le ch. II de l’O du 31 janv. 2001
-(RO 2001 720), le ch. I de l’O du 21 nov. 2001 (RO 2001 3380) et le ch. III de l'O du 15
+(RO 2001 720), le ch. I de l’O du 21 nov. 2001 (RO 2001 3380) et le ch. III de l’O du 15
 juin 2001, en vigueur depuis le 1er mai 2002 (RO 2002 740).
 
 632.911
