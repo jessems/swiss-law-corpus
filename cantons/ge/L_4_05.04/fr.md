@@ -1,0 +1,208 @@
+---
+jurisdiction: "GE"
+number: "L 4 05.04"
+title: "Règlement sur la conservation de la végétation arborée"
+lang: "fr"
+version: "1999-11-04"
+source: "https://www.lexfind.ch/tolv/170952/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
+format: "pdf"
+---
+
+Règlement sur la conservation de la végétation
+arborée
+
+L 4 05.04
+
+Tableau historique
+du 27 octobre 1999
+(Entrée en vigueur : 4 novembre 1999)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu l'article 36 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
+vu l'article 2 du règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites, du 29 novembre 1976,
+arrête :
+
+Chapitre I Assujettissement
+Art. 1 But
+Le présent règlement a pour but d'assurer la conservation, à savoir la protection, le maintien et le renouvellement de la végétation formant les éléments majeurs du paysage.
+Art. 2 Champ d'application
+1 Le règlement est applicable aux arbres situés en dehors de la forêt, telle que définie à l'article 2 de la loi sur les forêts, du 20 mai 1999, ainsi qu'aux haies vives et boqueteaux
+présentant un intérêt biologique ou paysager.
+2 Les arbres et les lisières de la forêt sont soumis aux lois fédérale et cantonale en la matière.
+3 La suppression d'arbres n'est pas soumise à autorisation dans les pépinières et les vergers de culture intensive (basses tiges).
+Art. 3 Autorisation
+Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département de l'intérieur, de l'agriculture et de
+l'environnement (ci-après : département).
+
+Chapitre II Procédure
+Art. 4 Requête en abattage ou en défrichage
+1 La requête doit être adressée au département et comporter les indications suivantes :
+a) le nom, le prénom ou la raison sociale et l'adresse du propriétaire;
+b) le nom, le prénom ou la raison sociale et l'adresse du requérant si celui-ci est autre que le propriétaire;
+c) le nom, le prénom ou la raison sociale et l'adresse du mandataire;
+d) l'adresse des travaux (nom de la commune, nom et numéro de l'artère, numéro de la parcelle);
+e) la localisation, sur un plan, des arbres à abattre, de la haie vive ou du boqueteau à couper ou défricher, permettant leur identification formelle;
+f) les motifs de l'intervention requise;
+g) les emplacements réservés à des compensations.
+2 Lorsque la requête est liée à un projet de construction, elle doit, en outre :
+a) comporter l'indication du numéro du dossier d'autorisation de construire;
+b) être accompagnée d'un plan précis, élaboré sur la base des directives qui seront annexées au présent règlement.
+3 Les requêtes doivent être signées par le propriétaires des arbres concernés.
+4 Les requêtes incomplètes sont retournées au requérant.
+Art. 5 Publication
+1 Les requêtes sont publiées dans la Feuille d'avis officielle.
+2 La publication des requêtes en autorisation de construire impliquant des abattages d'arbres vaut publication au sens de l'alinéa 1.
+Art. 6 Observations
+Pendant un délai de 30 jours à compter de la publication de la requête, les tiers intéressés, la commune du lieu de situation et les associations d'importance cantonale ou actives
+depuis plus de 3 ans, qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives à l'aménagement du territoire, à la protection de l'environnement ou à la
+protection des monuments, de la nature ou des sites, peuvent consulter le dossier au service des forêts, de la protection de la nature et du paysage (ci-après : le service) et lui
+transmettre leurs observations par une déclaration écrite.
+Art. 7 Autorisations
+1 Toutes les autorisations d'abattage et de défrichage, sauf celles délivrées en vertu des articles 10 et 11, sont publiées dans la Feuille d'avis officielle et comportent l'indication des
+délais et voies de recours.
+2 Elles ne sont exécutoires qu'après leur entrée en force, soit après l'expiration du délai de recours, soit après l'épuisement des voies de recours, y compris devant une juridiction
+fédérale.
+Art. 8 Coordination avec les plans localisés de quartiers
+1 Les préavis délivrés par le service, dans le cadre d'un plan localisé de quartier, sous réserve de modifications ultérieures de ce dernier, fixent à la fois le principe des abattages des
+arbres dont la conservation n'est pas prévue expressément, et celui des plantations à créer, au sens des articles 3, alinéa 1, lettre e, de la loi sur l'extension des voies de communication
+et l'aménagement des quartiers ou localités, du 9 mars 1929 et 3, alinéa 1, lettre e, de la loi générale sur les zones de développement, du 29 juin 1957.
+2 Les arbres à conserver doivent être relevés avec précision, avant d'être reportés sur les plans localisés de quartier.
+3 Les abattages nécessaires à la réalisation des constructions elles-mêmes sont, pour le surplus, soumis à la procédure des articles 4 à 7 du présent règlement.
+4 Lorsqu'une modification d'un plan localisé de quartier intervient, le département de l'aménagement, de l'équipement et du logement en informe le service, de manière à ce que ce
+dernier puisse se prononcer.
+Art. 9 Coordination avec les autorisations de construire
+1 Les autorisations d'abattage ou de défrichage liées à un projet de construction sont publiées simultanément aux autorisations définitives de construire, de la compétence du
+département de l'aménagement, de l'équipement et du logement.
+2 Elles ne sont exécutoires qu'après l'entrée en force des autorisations de construire, soit après l'expiration des délais de recours, soit après l'épuisement des voies de recours, y
+compris devant une juridiction fédérale.
+Art. 10 Cas de peu d'importance
+1 Le département détermine, en fonction de l'espèce, des dimensions et de l'emplacement des végétaux, ainsi que du motif invoqué et en se fondant sur les directives qui seront
+annexées au présent règlement, les cas de peu d'importance.
+2 Les autorisations relatives à ces cas sont dispensées de publication.
+Art. 11 Arbres dangereux
+1 Le département peut délivrer immédiatement une autorisation d'abattage ou d'élagage lorsqu'il constate, par lui-même, sur avis du propriétaire ou d'un tiers, qu'un arbre présente un
+danger imminent pour les personnes ou les biens sis alentour.
+2 Le département notifie aux intéressés, par lettre recommandée, les mesures qu'il ordonne et fixe un délai pour leur exécution, à moins qu'il n'invoque l'urgence.
+3 Les articles 50 à 55 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (ci-après : la loi), relatifs, en particulier, à la procédure de mise en demeure et
+de travaux d'office, sont applicables.
+Art. 12 Requête en élagage
+1 La requête doit être adressée au département et comporter les indications suivantes :
+a) le nom, le prénom ou la raison sociale et l'adresse du propriétaire;
+b) le nom, le prénom et l'adresse ou la raison sociale du requérant si celui-ci est autre que le propriétaire;
+c) le nom, le prénom et l'adresse ou la raison sociale du mandataire;
+d) l'adresse des travaux à effectuer (nom de la commune, nom et numéro de l'artère);
+e) la localisation, sur un plan, des arbres à élaguer, permettant leur identification formelle;
+f) les motifs de l'élagage.
+2 Les travaux d'élagage doivent être exécutés selon les directives édictées par le département.
+3 Pour des élagages nécessitant un soin tout particulier, le département peut recommander des entreprises agréées.
+
+4 La taille d'entretien régulière des arbres urbains, telle que précisée dans les directives, n'est pas soumise à requête.
+Art. 13 Caducité
+1 L'autorisation devient caduque si les abattages, coupes, défrichages ou élagages ne sont pas entrepris dans le délai de deux ans dès son entrée en force; l'article 4, alinéa 6, de la loi
+sur les constructions et les installations diverses, du 14 avril 1988 est réservé.
+2 Lorsque la demande en est présentée un mois au moins avant l'échéance du délai fixé à l'alinéa précédent, le département peut prolonger d'une année la validité de l'autorisation;
+dans ce cas, la présentation des pièces prévues aux articles 4 et 12 n'est pas nécessaire.
+3 La prolongation est renouvelable pour une année au maximum, dans les mêmes conditions. La décision refusant une nouvelle prolongation n'est pas susceptible de recours.
+4 La décision accordant une prolongation d'autorisation d'abattage ou de défrichage est publiée dans la Feuille d'avis officielle; elle n'est pas susceptible de recours.
+5 Les autorisations d'abattage ou d'élagage liées à une autorisation de construire sont prolongées simultanément à cette dernière; la publication de la décision de prolongation de
+l'autorisation de construire, prévue à l'article 4, alinéa 9, de la loi sur les constructions et les installations diverses, du 14 avril 1988, vaut également pour la prolongation des
+autorisations d'abattage ou d'élagage.
+
+Chapitre III Conservation et remplacement des arbres, haies vives et boqueteaux
+Art. 14 Principe
+1 Les propriétaires, mandataires, requérants, constructeurs ou autres usagers de terrains sont tenus de veiller avec la plus grande attention à la préservation des arbres, haies vives et
+boqueteaux existants.
+2 Il leur incombe :
+a) de traiter les arbres malades ou dépérissants;
+b) de prendre, notamment lors de travaux, toutes précautions utiles pour assurer la survie des arbres, haies vives et boqueteaux, en se conformant aux directives édictées par le
+département.
+Art. 15 Conditions de l'autorisation
+1 L'autorisation d'abattage d'arbres ou de défrichage de haies vives et de boqueteaux est assortie, en principe, de l'obligation de réaliser des mesures compensatoires.
+2 Une valeur de remplacement est attribuée aux végétaux dont l'abattage ou le défrichage est autorisé.
+3 Le département exige une garantie bancaire appropriée, visant à assurer l'exécution correcte de ces compensations, lorsque la valeur fixée à l'alinéa 2 dépasse 20 000 F. Cette
+garantie doit parvenir au département avant l'exécution des abattages ou défrichages autorisés.
+Art. 16 Directives
+Le département édicte des directives en matière de sauvegarde des végétaux maintenus, de leur mise en valeur et de l'exécution correcte des mesures compensatoires.
+Art. 17 Compensation
+1 Les compensations doivent être exécutées dans un délai raisonnable, conformément aux conditions de l'autorisation, selon les directives du département et sur la base de plans de
+replantation.
+2 Lorsque ces compensations ont été exécutées, le bénéficiaire de l'autorisation ou toute autre personne concernée, sont tenus d'en aviser le département et de lui fournir les
+justificatifs utiles.
+3 Les végétaux de compensation doivent être traités avec soin pour assurer leur pérennité. En cas de disparition ou de dépérissement, le département exige leur remplacement.
+Art. 18 Contributions de remplacement
+1 Lorsque les conditions nécessaires à des compensations en nature ne sont pas ou que partiellement réunies, le département perçoit, en lieu et place, une contribution correspondant
+en tout ou partie à la valeur de remplacement fixée à l'article 15, alinéa 2. Cette contribution doit parvenir au département avant l'exécution des abattages autorisés.
+2 Une contribution de remplacement est également perçue par le département, après sommation et sans préjudice des sanctions prévues par la loi, en cas d'inexécution ou de
+mauvaise exécution des compensations en nature.
+3 Le produit des contributions de remplacement, qui est versé au fonds de compensation, est destiné au financement d'autres mesures, telles les toitures végétalisées, encouragées ou
+réalisées par le département, conformément au but du présent règlement.
+Art. 19 Responsabilité
+1 Le propriétaire est responsable vis-à-vis du département de l'exécution des compensations en nature et, lorsque ces dernières ne sont pas réalisables, du paiement des montants
+compensatoires.
+2 En cas de changement de propriétaire, cette responsabilité incombe au nouveau propriétaire.
+Art. 20 Commission des arbres
+1 Une commission technique de 3 spécialistes assiste le département en matière de conservation et de renouvellement du patrimoine arboré.
+2 En particulier, elle participe à l'élaboration des directives émises par le département.
+
+Chapitre IV Emoluments
+Art. 21 Bases de calcul
+1 Pour toute requête d'abattage, d'élagage d'arbres ou de défrichage de haies vives et de boqueteaux, le département perçoit un émolument calculé comme suit :
+a) requête d'abattage :
+
+minimum
+maximum
+
+50 F
+1 000 F
+
+b) requête d'élagage :
+
+minimum
+maximum
+
+50 F
+250 F
+
+c) requête de défrichage : minimum
+maximum
+
+100 F
+1 000 F
+
+d) prolongation :
+
+forfaitaire
+
+50 F
+
+2 L'émolument est fixé en fonction de :
+a) l'ampleur des abattages, élagages, coupes ou défrichages projetés;
+b) l'importance de l'examen et du suivi du dossier.
+3 L'émolument n'est pas remboursable en cas d'inexécution des travaux autorisés.
+
+Chapitre V Mesures, sanctions et recours
+Art. 22 Mesures administratives et sanctions
+Les articles 50 à 61 de la loi sont applicables en cas de violation des dispositions du présent règlement ou des directives du département.
+Art. 23 Voies de recours
+Les articles 62 et 63 de la loi sont applicables aux décisions du département prises en application du présent règlement.
+Art. 24 Clause abrogatoire
+Le règlement sur la protection des arbres, du 28 décembre 1976, est abrogé.
+
+RSG
+
+Intitulé
+
+L 4 05.04
+
+R sur la conservation de la végétation arborée
+
+Modification : néant
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+
+Date d'adoption
+27.10.1999
+
+Entrée en vigueur
+04.11.1999
