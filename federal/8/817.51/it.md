@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759"
 title: "Ordinanza del 1° marzo 1995 concernente gli emolumenti per il controllo delle derrate alimentari (OEDerr)"
 short: "OEDerr"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20040501-it-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20041101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle derrate alimentari
 817.51
 
 (OEDerr)
-del 1° marzo 1995 (Stato 2 marzo 2004)
+del 1° marzo 1995 (Stato 9 novembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 45 capoverso 3 della legge del 9 ottobre 19921 sulle derrate
@@ -337,8 +337,8 @@ enologici ammessi
 8
 9
 
-Aggiornato giusta il n. I dell’O del 27 mar. 2002 (RU 2002 679) e del 15 dic. 2003,
-in vigore dal 1° mag. 2004 (RU 2004 1115).
+Aggiornato giusta il n. I dell’O del 27 mar. 2002 (RU 2002 679), del 15 dic. 2003 (RU
+2004 1115) e giusta l'art. 20 cpv. 2 dell'O del 27 ott. 2004 sul tabacco (RS 817.06).
 RS 817.02
 RS 817.021.55
 RS 817.022.291
@@ -395,15 +395,16 @@ in quantità non inoffensive per la salute dei bambini
 3.5 Tabacco e prodotti di tabacco
 4
 
-Autorizzazione per i prodotti giusta l’articolo 16 capoverso 1
-dell’ordinanza sul tabacco del 1° marzo 199511
+Articoli per fumatori con succedanei del tabacco
+Autorizzazione per prodotti giusta l’articolo 3 capoverso 1
+dell’ordinanza del 27 ottobre 200411 sul tabacco
 
 10
 11
 
+6
+
 RS 817.04
 RS 817.06
 
-6
-
-200-2000
+500–5000
