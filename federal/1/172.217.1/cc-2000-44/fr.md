@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordonnance du 6 décembre 1999 sur l'organisation du Département fédéral de l'environnement, des transports, de l'énergie et de la communication (Org DETEC)"
 short: "Org DETEC"
 lang: "fr"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20001101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20001101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et de la communication
 172.217.1
 
 (Org DETEC)
-du 6 décembre 1999 (Etat le 14 novembre 2000)
+du 6 décembre 1999 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 43, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -46,15 +46,14 @@ protéger et préserver les ressources naturelles (aspect écologique);
 
 b.
 
-dans l’intérêt de la population et de l’économie, offrir des prestations attrayantes dans les domaines des transports, de l’énergie, de l’eau, de la
-poste, des télécommunications et des médias électroniques (aspect économique);
+dans l’intérêt de la population et de l’économie, offrir des prestations attrayantes dans les domaines des transports, de l’énergie, de l’eau, de la poste,
+des télécommunications et des médias électroniques (aspect économique);
 
 c.
 
 assurer à tous les groupes de population et dans toutes les régions les mêmes
 conditions d’accès aux ressources naturelles et aux services publics; assurer
-la protection des personnes contre les dangers et contre les atteintes à la
-santé (aspect social).
+la protection des personnes contre les dangers et contre les atteintes à la santé (aspect social).
 
 3 Le département gère les domaines d’activité suivants:
 
@@ -70,6 +69,10 @@ c.
 
 approvisionnement en énergie;
 
+d.
+
+services postaux, médias électroniques et télécommunications;
+
 RO 2000 243
 RS 172.010
 RS 172.010.1
@@ -82,10 +85,6 @@ RS 172.010.1
 172.217.1
 
 Chancellerie fédérale et départements fédéraux
-
-d.
-
-services postaux, médias électroniques et télécommunications;
 
 e.
 
@@ -130,15 +129,18 @@ Coopération
 
 Dans l’accomplissement de leurs tâches, les unités administratives représentent la
 Suisse au sein d’organisations internationales, participent aux travaux de groupes
-d’experts au niveau national et international, préparent et appliquent les traités internationaux, dans le cadre des objectifs de la politique extérieure suisse et en accord
-avec les autres départements et offices fédéraux.
+d’experts au niveau national et international, préparent et appliquent les traités
+internationaux, dans le cadre des objectifs de la politique extérieure suisse et en
+accord avec les autres départements et offices fédéraux.
 
 Chapitre 2
 Offices et autres unités de l’administration fédérale centrale
 Section 1
 Secrétariat général
 Art. 5
-1 Le Secrétariat général exerce les fonctions définies à l’art. 42 LOGA et les fonctions centrales suivantes:
+1 Le Secrétariat général exerce les fonctions définies à l’art. 42 LOGA et les fonc-
+
+tions centrales suivantes:
 
 3
 4
@@ -180,11 +182,12 @@ a.5 ...
 b.
 
 assumer les tâches relevant de la puissance publique, conformément à la loi
-fédérale du 30 avril 1997 sur la poste6 et à la loi du 30 avril 1997 sur l'organisation de la Poste7;
+fédérale du 30 avril 1997 sur la poste6 et à la loi du 30 avril 1997 sur l’organisation de la Poste7;
 
 c.
 
-défendre les intérêts des propriétaires face aux entreprises publiques ou semi-publiques;
+défendre les intérêts des propriétaires face aux entreprises publiques ou
+semi-publiques;
 
 d.
 
@@ -235,7 +238,7 @@ e.
 
 accroître l’efficacité des transports publics;
 
-Abrogée par le ch. I de l'O du 18 oct. 2000 (RO 2000 2611).
+Abrogée par le ch. I de l’O du 18 oct. 2000 (RO 2000 2611).
 RS 783.0
 RS 783.1
 RS 784.10
@@ -243,7 +246,6 @@ RS 784.10
 3
 
 172.217.1
-
 f.
 
 Chancellerie fédérale et départements fédéraux
@@ -357,7 +359,7 @@ garantir une utilisation durable de l’énergie hydraulique;
 
 d.
 
-garantir un niveau de sécurité élevé dans le domaine des ouvrages d'accumulation;
+garantir un niveau de sécurité élevé dans le domaine des ouvrages d’accumulation;
 
 e.
 
@@ -374,7 +376,8 @@ liaison avec la mer;
 
 b.
 
-préparer et appliquer des décisions en vue d’une politique cohérente en matière de police des eaux, notamment dans les domaines de la protection contre les crues et de la sécurité des ouvrages d’accumulation;
+préparer et appliquer des décisions en vue d’une politique cohérente en matière de police des eaux, notamment dans les domaines de la protection
+contre les crues et de la sécurité des ouvrages d’accumulation;
 
 c.
 
@@ -415,7 +418,6 @@ des combustibles et carburants liquides ou gazeux;
 5
 
 172.217.1
-
 d.
 
 Chancellerie fédérale et départements fédéraux
@@ -462,6 +464,7 @@ Office fédéral des routes
 
 fédéral des routes (OFROU) est l’autorité compétente en matière
 d’infrastructure routière et de transport routier individuel.
+
 2 Conformément à son mandat politique, il poursuit notamment les objectifs sui-
 
 vants:
@@ -494,17 +497,19 @@ a.
 6
 
 préparer et appliquer des décisions en vue d’une politique nationale et internationale cohérente dans les domaines de la circulation routière, y compris le
-transport de marchandises, et de la sécurité, notamment en ce qui concerne
-la construction, l’entretien et l’exploitation des routes nationales, l'application de la réglementation relative à l’utilisation de la part de l’impôt sur les
-huiles minérales destinée au trafic routier, les exigences posées aux véhicules et aux personnes participant au trafic, le comportement des usagers de la
+transport de marchandises, et de la sécurité, notamment en ce qui concerne la
+construction, l’entretien et l’exploitation des routes nationales, l’application
+de la réglementation relative à l’utilisation de la part de l’impôt sur les huiles
+minérales destinée au trafic routier, les exigences posées aux véhicules et
+aux personnes participant au trafic, le comportement des usagers de la route,
 
 Organisation du Département fédéral de l'environnement, des transports,
 de l'énergie et de la communication
 
 172.217.1
 
-route, les chemins pour piétons et de randonnée pédestre, les pistes cyclables
-et les voies de communication historiques (trafic lent);
+les chemins pour piétons et de randonnée pédestre, les pistes cyclables et les
+voies de communication historiques (trafic lent);
 b.
 
 exercer la haute surveillance sur les routes d’importance nationale;
@@ -549,10 +554,9 @@ d’encaissement des redevances de radio-télévision;
 
 b.
 
-assurer l’attribution des fréquences ainsi que les droits suisses d’utilisation
-et les positions orbitales des satellites de télécommunication, à savoir notamment la planification et la gestion des fréquences, ainsi que l’octroi et la
-surveillance des concessions destinées aux services de télécommunication et
-de radiocommunication;
+assurer l’attribution des fréquences ainsi que les droits suisses d’utilisation et
+les positions orbitales des satellites de télécommunication, à savoir notamment la planification et la gestion des fréquences, ainsi que l’octroi et la surveillance des concessions destinées aux services de télécommunication et de
+radiocommunication;
 
 c.
 
@@ -571,7 +575,6 @@ RS 741.01
 7
 
 172.217.1
-
 Art. 12
 
 Chancellerie fédérale et départements fédéraux
@@ -582,6 +585,7 @@ Office fédéral de l’environnement, des forêts et du paysage
 
 fédéral de l’environnement, des forêts et du paysage (OFEFP) est
 l’autorité compétente en matière de protection de l’environnement.
+
 2 Conformément à son mandat politique, il poursuit notamment les objectifs sui-
 
 vants:
@@ -601,7 +605,7 @@ chutes de pierre.
 
 a.
 
-préparer et appliquer des décisions en vue d’une politique de l'environnement globale et cohérente;
+préparer et appliquer des décisions en vue d’une politique de l’environnement globale et cohérente;
 
 b.
 
@@ -656,7 +660,6 @@ e.
 
 développer les liaisons entre ville et campagne et prendre en considération
 les intérêts des espaces ruraux;
-
 Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2611).
 
 Organisation du Département fédéral de l'environnement, des transports,
@@ -686,10 +689,9 @@ c.
 
 il assure la coordination sur le plan fédéral des activités qui ont des effets sur
 l’organisation du territoire et les transports. En particulier: il participe à
-l’élaboration de conceptions et de plans sectoriels de la Confédération; il
-établit les données de base de la planification et de la politique des transports qui sont nécessaires à une politique des transports coordonnée de la
-Confédération; il veille à ce que le principe du développement durable soit
-mieux pris en compte dans les politiques sectorielles de la Confédération;
+l’élaboration de conceptions et de plans sectoriels de la Confédération; il établit les données de base de la planification et de la politique des transports
+qui sont nécessaires à une politique des transports coordonnée de la Confédération; il veille à ce que le principe du développement durable soit mieux
+pris en compte dans les politiques sectorielles de la Confédération;
 
 d.
 
@@ -708,8 +710,8 @@ part, de la mise en œuvre de la Convention alpine;
 
 g.
 
-il veille conjointement avec les cantons à une application correcte du droit
-de l’aménagement du territoire.
+il veille conjointement avec les cantons à une application correcte du droit de
+l’aménagement du territoire.
 
 Chapitre 3
 Section 1
@@ -734,16 +736,21 @@ RS 742.101
 9
 
 172.217.1
-
-Art. 14
+Art. 13a13
 
 Chancellerie fédérale et départements fédéraux
 
+Autorité de régulation postale
+
+L’autorité de régulation postale (art. 40 de l’O du 26 nov. 2003 sur la poste, OPO14)
+est rattachée administrativement au Secrétariat général.
+Art. 14
+
 Secrétariats des commissions indépendantes
 
-1 Le secrétariat de l’Autorité indépendante d’examen des plaintes en matière de ra-
+1 Le secrétariat de l’Autorité indépendante d’examen des plaintes en matière de
 
-dio-télévision est rattaché administrativement au Secrétariat général.
+radio-télévision est rattaché administrativement au Secrétariat général.
 2 Le secrétariat de la Commission fédérale de la communication est rattaché admi-
 
 nistrativement à l’OFCOM.
@@ -759,24 +766,24 @@ Art. 15
 
 Instances de recours
 
-1 La Commission fédérale sur les accidents d’aviation (art. 26 LA13) est rattachée
+1 La Commission fédérale sur les accidents d’aviation (art. 26 LA15) est rattachée
 
 administrativement au Secrétariat général.
 2 L’Autorité
 
 indépendante d’examen des plaintes en matière de radio-télévision
-(art. 58 de la LF du 21 juin 1991 sur la radio et la télévision, LRTV14) est rattachée
+(art. 58 de la LF du 21 juin 1991 sur la radio et la télévision, LRTV16) est rattachée
 administrativement au Secrétariat général.
 Art. 16
 
 Commission de la communication
 
-La Commission de la communication (art. 56 LTC15) est rattachée administrativement à l’OFCOM.
+La Commission de la communication (art. 56 LTC17) est rattachée administrativement à l’OFCOM.
 Art. 17
 
 Commission d’arbitrage dans le domaine des chemins de fer
 
-La Commission d’arbitrage dans le domaine des chemins de fer (art. 40a LCdF16)
+La Commission d’arbitrage dans le domaine des chemins de fer (art. 40a LCdF18)
 est rattachée administrativement à l’OFT.
 
 Chapitre 4
@@ -788,19 +795,18 @@ Art. 18
 Abrogation et modification du droit en vigueur
 
 Le droit en vigueur est abrogé ou modifié conformément à l’annexe.
-Art. 19
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2000.
-
 13
 14
 15
 16
+17
+18
 
 10
 
+Introduit par l’art. 46 de l’O du 26 nov. 2003 sur la poste, en vigueur depuis le
+1er janv. 2004 (RS 783.01).
+RS 783.01
 RS 748.0
 RS 784.40
 RS 784.10
@@ -809,41 +815,13 @@ RS 742.101
 Organisation du Département fédéral de l'environnement, des transports,
 de l'énergie et de la communication
 
+Art. 19
+
 172.217.1
 
-Annexe
-(art. 18)
+Entrée en vigueur
 
-Abrogation et modification du droit en vigueur
-1. L’ordonnance du 12 juin 1995 sur le service hydrologique et géologique
-national17 est abrogée.
-2. L’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration18 est modifiée comme suit:
-Annexe
-...
-3. L’ordonnance du 9 mai 1979 réglant les tâches des départements,des groupements
-et des offices19 est modifiée comme suit:
-Art. 4, let. i
-Abrogée
-Section 8 (art. 14 et 15)
-Abrogée
-4. L’ordonnance du 28 mars 1990 donnant aux départements et aux services qui leur
-sont subordonnés la compétence de régler certaines affaires20 est modifiée comme
-suit:
-Art. 7
-Abrogé
-Section 7 (art. 22 à 26)
-Abrogée
-
-17
-18
-19
-20
-
-[RO 1995 3186]
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 172.010.15
-RS 172.011
+La présente ordonnance entre en vigueur le 1er janvier 2000.
 
 11
 
@@ -851,15 +829,62 @@ RS 172.011
 
 Chancellerie fédérale et départements fédéraux
 
-5. L’ordonnance du 2 novembre 1994 sur l’aménagement des cours d’eau21 est modifiée comme suit:
+Annexe
+(art. 18)
+
+Abrogation et modification du droit en vigueur
+1. L’ordonnance du 12 juin 1995 sur le service hydrologique et géologique
+national19 est abrogée.
+2. L’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
+l’administration20 est modifiée comme suit:
+Annexe
+...
+3. L’ordonnance du 9 mai 1979 réglant les tâches des départements,des groupements
+et des offices21 est modifiée comme suit:
+Art. 4, let. i
+Abrogée
+Section 8 (art. 14 et 15)
+Abrogée
+4. L’ordonnance du 28 mars 1990 donnant aux départements et aux services qui leur
+sont subordonnés la compétence de régler certaines affaires22 est modifiée comme
+suit:
+Art. 7
+Abrogé
+Section 7 (art. 22 à 26)
+Abrogée
+
+19
+20
+21
+
+22
+
+12
+
+[RO 1995 3186]
+RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366 art.
+31 al. 2, 1994 1080, 1998 650, 1999 909, 2179 art. 17 al. 2, 2000 291 annexe ch. II 2 330
+art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267 art. 32 let. a]
+[RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 291 annexe ch. II
+3 1239 art. 12 ch. 2 1837 art. 19 ch. 2. RO 2001 267 art. 32 let. c]
+
+Organisation du Département fédéral de l'environnement, des transports,
+de l'énergie et de la communication
+
+172.217.1
+
+5. L’ordonnance du 2 novembre 1994 sur l’aménagement des cours d’eau23 est
+modifiée comme suit:
 Art. 18a
 ...
 Art. 26, al. 2
 ...
-6. L’ordonnance du 13 novembre 1962 sur les règles de la circulation routière22 est
+6. L’ordonnance du 13 novembre 1962 sur les règles de la circulation routière24 est
 modifiée comme suit:
 Remplacement d’expressions
 1 A l’art. 67, al. 9, «Département fédéral de l’environnement, des transports, de
+
 l’énergie et de la communication» est remplacé par «Office fédéral des routes
 (OFROU)».
 2 Aux art. 77, al. 3, 83, al. 2, 3e phrase, et à l’art. 84, al. 1, «Département fédéral de
@@ -877,66 +902,16 @@ Art. 83, al. 3
 Art. 97, al. 1, 2e phrase
 ...
 7. Le règlement du 11 janvier 1918 concernant l’ordonnance et la tenue du registre
-des gages sur les entreprises de chemins de fer et de navigation23 est modifié comme
+des gages sur les entreprises de chemins de fer et de navigation25 est modifié comme
 suit:
-Titre précédant l’art. 21a
-...
-21
-22
+
 23
-
-12
-
-RS 721.100.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 741.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 742.211.1. Les modifications mentionnées ci-dessous sont insérées dans ledit
-règlement.
-
-Organisation du Département fédéral de l'environnement, des transports,
-de l'énergie et de la communication
-
-172.217.1
-
-Art. 21a
-...
-8. L’ordonnance du 5 septembre 1979 sur la signalisation routière24 est modifiée
-comme suit:
-Remplacement d’expressions
-1 Aux art. 12, al. 3, 29, al. 1, 58, al. 4, let. c, 61, 89, al. 8, et 109, al. 2, «DETEC»
-
-est remplacé par «OFROU».
-2 A l’art. 108, al. 1
-
-. . . Ne concerne que les textes allemand et italien.
-
-Art. 115
-...
-9. L’ordonnance du 18 décembre 1991 concernant les routes de grand transit25 est
-modifiée comme suit:
-Art. 6, al. 2
-...
-10. L’ordonnance du 20 novembre 1959 sur l’assurance des véhicules26 est modifiée
-comme suit:
-Remplacement d’une expression
-A l’art. 76a, al. 1, 1re phrase, à l’annexe 2, let. A, ch. 2, à l’annexe 3, let. A, ch. 2,
-let. d, et ch. 7, «Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication» est remplacé par «Office fédéral des routes»
-11. L’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules à la circulation routière27 est modifiée comme suit:
-
 24
 25
-26
-27
 
-RS 741.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 741.272. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 741.31. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 741.51. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+RS 721.100.1. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 741.11. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 742.211.1. Les modifications mentionnées ci-dessous sont insérées dans ledit règlement.
 
 13
 
@@ -944,19 +919,63 @@ ordonnance.
 
 Chancellerie fédérale et départements fédéraux
 
+Titre précédant l’art. 21a
+...
+Art. 21a
+...
+8. L’ordonnance du 5 septembre 1979 sur la signalisation routière26 est modifiée
+comme suit:
+Remplacement d’expressions
+1 Aux art. 12, al. 3, 29, al. 1, 58, al. 4, let. c, 61, 89, al. 8, et 109, al. 2, «DETEC» est
+
+remplacé par «OFROU».
+2 A l’art. 108, al. 1 . . . Ne concerne que les textes allemand et italien.
+
+Art. 115
+...
+9. L’ordonnance du 18 décembre 1991 concernant les routes de grand transit27 est
+modifiée comme suit:
+Art. 6, al. 2
+...
+10. L’ordonnance du 20 novembre 1959 sur l’assurance des véhicules28 est modifiée
+comme suit:
+Remplacement d’une expression
+A l’art. 76a, al. 1, 1re phrase, à l’annexe 2, let. A, ch. 2, à l’annexe 3, let. A, ch. 2,
+let. d, et ch. 7, «Département fédéral de l’environnement, des transports, de l’énergie
+et de la communication» est remplacé par «Office fédéral des routes»
+11. L’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des
+véhicules à la circulation routière29 est modifiée comme suit:
+26
+27
+28
+29
+
+14
+
+RS 741.21. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 741.272. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 741.31. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 741.51. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+
+Organisation du Département fédéral de l'environnement, des transports,
+de l'énergie et de la communication
+
+172.217.1
+
 Remplacement d’expressions
 1 Aux art. 14, al. 4, 17c, 19, al. 3 et 4, let. d, 50, al. 1, 51, al. 1, phrase introductive
-et al. 4, 55, al. 3, 57, 2e phrase, 83, al. 1, 2e phrase, et al. 4, 133, 137, al. 2, 141,
-al. 1, 2e phrase, et 150, al. 6, «le département» est remplacé par «l'office».
-2 A l’art. 3, al. 3, let. h, «Office fédéral des routes (OFROU)» est remplacé par «of-
 
-fice».
+et al. 4, 55, al. 3, 57, 2e phrase, 83, al. 1, 2e phrase, et al. 4, 133, 137, al. 2, 141,
+al. 1, 2e phrase, et 150, al. 6, «le département» est remplacé par «l’office».
+2 A l’art. 3, al. 3, let. h, «Office fédéral des routes (OFROU)» est remplacé par
+
+«office».
 3 A l’art. 150, al. 2 et 7, «OFROU» est remplacé par «office».
 4 Aux art. 17, al. 3, 43, al. 3, 45, al. 1, 5 et 7, 50, al. 1, 59, al. 1, 74, al. 1, let. a,
+
 ch. 2, 75, al. 5, 92, al. 4, 116, al. 5, 118, al. 1, phrase introductive, 1bis, 2, 3 et 4,
 121, al. 4 (al. 6, ne concerne que l’allemand), 127, al. 4, 128, al. 1, et 129, al. 1,
 «Office fédéral des routes» est remplacé par «office».
-
 Art. 2, al. 2, premier tiret
 ...
 Art. 85, al. 5
@@ -965,20 +984,26 @@ Art. 94, al. 7
 ...
 Art. 130, al. 4
 ...
-12. L’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers28
+12. L’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers30
 est modifiée comme suit:
 Art. 45, al. 1
 ...
 13. L’ordonnance du 6 mai 1981 sur la durée du travail et du repos des conducteurs
 professionnels de véhicules légers affectés au transport de personnes et de voitures
-de tourisme lourdes29 est modifiée comme suit:
+de tourisme lourdes31 est modifiée comme suit:
 Art. 32
 ...
 
-28
-29
-
-14
+30
+31
 
 RS 741.511. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 822.222. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+
+15
+
+172.217.1
+
+16
+
+Chancellerie fédérale et départements fédéraux
