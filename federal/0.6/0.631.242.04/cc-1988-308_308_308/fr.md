@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.)"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20010701-fr-pdf-a.pdf"
+version: "2002-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20021127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20021127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
