@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l'importation de poudre de lait entier"
 lang: "fr"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20030301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20030301-fr-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20030501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20030501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFE
 concernant le montant des aides pour les produits laitiers
 et les dispositions relatives au beurre et à l’importation
 de poudre de lait entier
-du 7 décembre 1998 (Etat le 18 février 2003)
+du 7 décembre 1998 (Etat le 20 mai 2003)
 
 Le Département fédéral de l’économie,
 vu les art. 9 et 14 de l’ordonnance du 7 décembre 1998 concernant le prix-cible,
@@ -57,14 +57,14 @@ selon le procédé direct.
 garantir l’homogénéité et une répartition suffisante de l’eau. Les procédés et les installations utilisés doivent permettre d’obtenir du beurre parfaitement sec (contrôle au
 moyen de papier indicateur). Le beurre ne peut être moulé sans avoir été remalaxé.
 
-RO 1999 1220
 1
-RS 916.350.2
 2
-RS 916.350.3
 3
-RS 916.355.1
 4
+
+RS 916.350.2
+RS 916.350.3
+RS 916.355.1
 Nouvelle teneur selon le ch. I de l’O du DFE du 21 déc. 2001, en vigueur depuis le
 1er mai 2002 (RO 2002 1100).
 
@@ -176,7 +176,7 @@ Dénomination du produit
 
 Aide
 en fr./kg
-à partir du 1er mars 2003
+à partir du 1er mai 2003
 
 1
 
@@ -212,10 +212,6 @@ Matière grasse du lait contenue dans les glaces
 
 1.5
 
-5
-
-4
-
 Lait écrémé
 – affouragé à l’état frais
 – succédanés du lait
@@ -233,6 +229,14 @@ Poudre de lait entier et lait concentré
 (lait concentré art. 16, al. 4, de l’ordonnance
 concernant la réorganisation du marché laitier)
 
+2
+
+Aides à l’exportation
+
+2.1
+
+Fromages exportés vers l’UE
+
 0.08
 0.08
 0.88
@@ -244,8 +248,21 @@ concernant la réorganisation du marché laitier)
 
 0.80
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 17 déc. 2002, en vigueur depuis le
-1er mars 2003 (RO 2003 340).
+Numéros du tarif
+
+– emmental
+– emmental
+5
+
+4
+
+ex 0406.9099
+ex 0406.9099
+
+0.45
+–.–– dès 1.10.2003
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 9 mai 2003 (RO 2003 1144).
 
 916.350.21
 
@@ -253,30 +270,17 @@ Montant des aides pour les produits laitiers
 
 Dénomination du produit
 
-2
-
-Aides à l’exportation
-
-2.1
-
-Fromages exportés vers l’UE
-
-Aide
-en fr./kg
-à partir du 1er mars 2003
-
-Numéros du tarif
-
-– emmental
 – sbrinz
 – fromage à pâte molle
 2.2
 
-ex 0406.9099
+Aide
+en fr./kg
+à partir du 1er mai 2003
+
 ex 0406.9099
 0406.4029, 9019
 
-0.45
 1.00
 0.60
 
@@ -302,16 +306,16 @@ ex 0406.9099
 – autres fromages
 0406.4089, 9099
 
-1.80
-1.80
-1.00
-1.80
-0.60
-0.60
-1.80
-0.60
-0.60
-0.60
+2.30
+2.30
+1.50
+2.30
+1.10
+1.10
+2.30
+1.10
+1.10
+1.10
 
 5
 
