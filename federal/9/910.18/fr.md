@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordonnance du 22 septembre 1997 sur l'agriculture biologique et la désignation des produits et des denrées alimentaires biologiques (Ordonnance sur l'agriculture biologique)"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-19990101-fr-pdf-a.pdf"
+version: "1999-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/19990801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-19990801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ biologiques
 910.18
 
 (Ordonnance sur l'agriculture biologique)
-du 22 septembre 1997 (Etat le 26 janvier 1999)
+du 22 septembre 1997 (Etat le 10 août 1999)
 
 Le Conseil fédéral suisse,
 vu les art. 14, al. 1, let. a, 15 et 177 de la loi sur l’agriculture1;
@@ -276,6 +276,7 @@ du sol. A cet effet, il convient de prendre notamment les mesures suivantes:
 12
 13
 14
+15
 
 4
 
@@ -293,28 +294,31 @@ c.
 planifier la rotation et les parts des différentes cultures ainsi que l'exploitation
 des prairies et du sol de manière à éviter les problèmes liés à la rotation des
 cultures, l'érosion du sol, le ruissellement et le lessivage d'éléments nutritifs
-et de produits de traitement des plantes;
+et de produits phytosanitaires15;
 
 d.
 
 garantir, dans la culture des champs, une couverture végétale permettant de
 réduire au minimum l'érosion ainsi que les pertes d'éléments nutritifs et de
-produits de traitement des plantes;
-
-e.
-
-différencier l'intensité de l'exploitation des cultures fourragères et l'adapter au
-milieu.
+produits phytosanitaires;
 
 Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
 Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
 RS 910.13
+Nouvelle expression selon le ch. 6 de l'annexe 2 à l'O du 23 juin 1999 sur les produits
+phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161). Il a été tenu compte de
+cette modification dans tout le présent texte.
 
 Ordonnance sur l’agriculture biologique
 
-Art. 11
+e.
 
 910.18
+
+différencier l'intensité de l'exploitation des cultures fourragères et l'adapter au
+milieu.
+
+Art. 11
 
 Protection des végétaux
 
@@ -343,13 +347,13 @@ e.
 créer des conditions propres à la promotion et à la protection des auxiliaires
 (p. ex. haies, sites de nidification, dissémination d'organismes utiles).
 
-2 Le département détermine les produits de traitement des plantes autorisés et la ma-
+2 Le département détermine les produits phytosanitaires autorisés et la manière de les
 
-nière de les utiliser. La procédure d'autorisation prévue dans l'ordonnance du 26
-janvier 199415 sur les produits de traitement des plantes est réservée.
-3 Les produits de traitement des plantes ne peuvent être utilisés qu'en cas de danger
+utiliser. La procédure d'autorisation prévue dans l'ordonnance du 23 juin 1999 sur les
+produits phytosanitaires16 17 est réservée.
+3 Les produits phytosanitaires ne peuvent être utilisés qu'en cas de danger immédiat
 
-immédiat menaçant les cultures.
+menaçant les cultures.
 4 L'utilisation de régulateurs de croissance, de produits de défanage et d'herbicides
 
 n'est pas autorisée.
@@ -367,7 +371,7 @@ que la manière de les utiliser.
 
 équilibré, compte tenu du besoin des végétaux observé sur le lieu de production
 (potentiel de rendement) et des réserves d’éléments nutritifs dans le sol. Il y a lieu de
-prendre en considération les résultats d’analyses reconnues du sol ou des végétaux.16
+prendre en considération les résultats d’analyses reconnues du sol ou des végétaux.18
 4 La quantité d'éléments nutritifs épandus par hectare (engrais de ferme produits dans
 
 l'exploitation ou provenant d'autres exploitations, engrais achetés) doit correspondre,
@@ -375,25 +379,27 @@ dans les meilleures conditions en plaine, à 2,5 unités de gros bétail-fumure 
 au maximum. Elle doit être échelonnée selon la résistance du sol, l'altitude et les
 conditions topographiques. Si le canton a fixé les maxima à un niveau inférieur,
 conformément à la législation relative à la protection des eaux, ces maxima font foi.
-5 Des produits appropriés à base de micro-organismes ou de végétaux, comme les
 
-préparations bio-dynamiques, et des farines de pierre (poudres de roche) peuvent être
-utilisés pour activer le compost ou le sol.17
-
-15
 16
 17
+18
 
-RS 916.161
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
+RS 916.161.
+Nouvelle expression selon le ch. 6 de l'annexe 2 à l'O du 23 juin 1999 sur les produits
+phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161).
 Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
 
 5
 
 910.18
-Art. 13
 
 Agriculture
+
+5 Des produits appropriés à base de micro-organismes ou de végétaux, comme les
+
+préparations bio-dynamiques, et des farines de pierre (poudres de roche) peuvent être
+utilisés pour activer le compost ou le sol.19
+Art. 13
 
 Semences, plants et matériel de multiplication végétatif
 
@@ -404,10 +410,10 @@ d'exploitations biologiques.
 
 cas du matériel de multiplication végétatif, doivent être produites selon les règles
 fixées dans le présent chapitre pendant au moins une génération et, s’il s’agit de
-cultures pérennes, durant deux périodes de végétation.18
+cultures pérennes, durant deux périodes de végétation.20
 3 En dérogation à l’al. 1, du matériel végétal multiplié in vitro et certifié conformément
 
-à l’ordonnance du 7 décembre 1998 sur les semences19 peut être utilisé.20
+à l’ordonnance du 7 décembre 1998 sur les semences21 peut être utilisé.22
 4 Les exigences fixées dans l'ordonnance sur les semences sont réservées.
 
 Art. 14
@@ -428,9 +434,8 @@ la cueillette ne porte pas préjudice à la stabilité du milieu naturel, ni à 
 
 2 L'aire de cueillette doit être délimitée sur le plan géographique.
 3 Il convient de documenter soigneusement la cueillette.
-4
+4 La procédure de contrôle prévue pour les exploitations biologiques est applicable
 
-La procédure de contrôle prévue pour les exploitations biologiques est applicable
 par analogie.
 
 Section 4: Garde d'animaux de rente
@@ -440,7 +445,24 @@ Principe
 
 Si des animaux de rente sont gardés dans l'exploitation biologique, les règles généralement admises de l'agriculture biologique doivent être respectées. L'office peut
 édicter des directives en la matière.
+
+19
+20
+21
+22
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
+RS 916.151
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
+
+Ordonnance sur l’agriculture biologique
+
 Art. 16
+
+910.18
 
 Alimentation
 
@@ -450,20 +472,6 @@ tation.
 2 L'achat d'aliments issus de la culture biologique pour compléter la base fourragère
 
 de l'exploitation est autorisé.
-18
-19
-20
-
-6
-
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
-RS 916.151
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
-
-Ordonnance sur l’agriculture biologique
-
-910.18
-
 3 La part des aliments achetés ne provenant pas de la culture biologique peut atteindre
 
 annuellement, en matière sèche organique:
@@ -498,7 +506,7 @@ d.
 le nom ou le numéro de code de l'organisme de certification compétent pour
 l'entreprise est indiqué sur l'emballage.
 
-Section 2:21 Denrées alimentaires
+Section 2:23 Denrées alimentaires
 Art. 18
 
 Désignation dans la dénomination spécifique
@@ -507,7 +515,7 @@ Désignation dans la dénomination spécifique
 
 biologiques dans la dénomination spécifique que:
 
-21
+23
 
 a.
 
@@ -519,6 +527,14 @@ b.
 
 si 5 pour cent au plus du poids des ingrédients d’origine agricole ne sont pas
 issus de la production biologique. Le département détermine ces ingrédients;
+
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
+
+7
+
+910.18
+
+Agriculture
 
 c.
 
@@ -533,14 +549,6 @@ auxiliaires technologiques autorisés par le département en accord avec le DFI;
 e.
 
 si le produit ou ses ingrédients n’ont pas été soumis à des rayonnements ionisants;
-
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
-
-7
-
-910.18
-
-Agriculture
 
 f.
 
@@ -645,14 +653,14 @@ indications complémentaires au sens de l'article 19. Cependant, ils ne peuvent 
 en compte dans le calcul de la part minimale visée à l'article 19, lettre a.
 6 La dénomination spécifique ne peut faire référence à l’agriculture biologique que si
 
-le produit ne contient pas plus d’un ingrédient d’origine agricole.22
+le produit ne contient pas plus d’un ingrédient d’origine agricole.24
 7 Les produits provenant d'une exploitation qui se reconvertit par étapes à l'agriculture
 
 biologique peuvent être désignés sans mention de la reconversion si la parcelle
 concernée est en reconversion depuis deux ans au moins et que toutes les branches de
 l'exploitation sont en reconversion.
 
-22
+24
 
 Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
 
@@ -790,16 +798,17 @@ agricole ainsi que les pièces justificatives et les certificats d'importation n
 l'organisme de certification.
 3 Au demeurant, les dispositions de l'annexe 1 sont applicables.
 
-11
-
-910.18
 Art. 27
-
-Agriculture
 
 Entreprises de commercialisation
 
 1 Les entreprises de commercialisation doivent:
+
+11
+
+910.18
+
+Agriculture
 
 a.
 
@@ -824,7 +833,7 @@ Exigences
 
 1 Les organismes de certification doivent être accrédités pour leur activité confor-
 
-mément à l'ordonnance du 17 juin 199623 sur l'accréditation et la désignation.
+mément à l'ordonnance du 17 juin 199625 sur l'accréditation et la désignation.
 2 Ils doivent disposer d'une organisation réglée ainsi que d'une procédure de certifi-
 
 cation et de contrôle (programme de contrôle type). Dans le cadre de cette procédure,
@@ -855,30 +864,28 @@ c.
 
 qu'ils connaissent la législation suisse pertinente.
 
-3 L'article 18, 3e alinéa, de la loi fédérale du 6 octobre 199524 sur les entraves tech-
+3 L'article 18, 3e alinéa, de la loi fédérale du 6 octobre 199526 sur les entraves tech-
 
 niques au commerce est réservé.
-
-23
-24
-
-12
-
-RS 946.512
-RS 946.51
-
-Ordonnance sur l’agriculture biologique
-
-910.18
-
 4 L'office peut accorder la reconnaissance pour une durée limitée et la subordonner à
 
 des charges. Il peut notamment imposer à l'organisme de certification les charges
 suivantes:
 a.
 
+25
+26
+
+12
+
 accepter les contrôles de l'office portant sur les activités exercées en Suisse et
 coopérer à ces contrôles;
+RS 946.512
+RS 946.51
+
+Ordonnance sur l’agriculture biologique
+
+910.18
 
 b.
 
@@ -941,6 +948,8 @@ des produits non autorisés ont été utilisés pour la dernière fois sur ces p
 5 Ils transmettent à l'office, le 31 janvier de chaque année au plus tard, la liste des
 
 entreprises qui étaient soumises à leur contrôle le 31 décembre de l'année précédente
+et de celles inscrites pour l'année en cours, et lui présentent chaque année un rapport
+de synthèse.
 
 13
 
@@ -948,14 +957,12 @@ entreprises qui étaient soumises à leur contrôle le 31 décembre de l'année 
 
 Agriculture
 
-et de celles inscrites pour l'année en cours, et lui présentent chaque année un rapport
-de synthèse.
 6 Ils notifient aux autorités cantonales compétentes et à l’office les irrégularités qui
 
 pourraient entraîner des mesures administratives visées à l’art. 169 de la loi sur
-l’agriculture25.26
+l’agriculture27.28
 
-Chapitres 6 et 7:27 ...
+Chapitres 6 et 7:29 ...
 Art. 31 et 32
 
 Chapitre 8: Dispositions finales
@@ -979,10 +986,10 @@ c.
 
 enregistre les infractions constatées et les sanctions infligées;
 
-d.28
+d.30
 
 informe les services cantonaux concernés et les organismes de certification
-des mesures prises en vertu de l’art. 169 de la loi sur l’agriculture29.
+des mesures prises en vertu de l’art. 169 de la loi sur l’agriculture31.
 
 2 Il surveille les organismes de certification, à moins que la surveillance soit garantie
 
@@ -998,22 +1005,22 @@ Cantons
 Les cantons exécutent la présente ordonnance dans le cadre des compétences
 d'exécution qui leur sont accordées par la législation relative aux denrées alimentaires.
 
-25
-
-26
 27
+
 28
 29
+30
+31
 
 14
 
-[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1977 2249 ch. I 921 942
-931, 1979 2060, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 2611, 1992 1986 art.
-36 al. 1, 1993 1571, 1994 28, 1995 1837 3517 ch. I 2, 1997 1187 1190, 1998 1822 art. 15;
-RS 220 disp. fin. et trans. tit. X, art. 6 ch. 7, 211.412.11 art. 92 ch. 4, 414.71 annexe ch. 2,
-431.01 annexe ch. 11, 616.1 appendice ch. 25, 814.20 art. 75 ch. 5, 817.0 art. 59 ch. 3,
-832.20 annexe ch. 6. RS 910.1 annexe let. c]. voir actuellement la loi du 29 avril 1998 (RS
-910.1).
+[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1977 2249 ch. I 921
+942 931, 1979 2060, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 2611, 1992
+1986 art. 36 al. 1, 1993 1571, 1994 28, 1995 1837 3517 ch. I 2, 1997 1187 1190, 1998
+1822 art. 15; RS 220 disp. fin. et trans. tit. X, art. 6 ch. 7, 211.412.11 art. 92 ch. 4, 414.71
+annexe ch. 2, 431.01 annexe ch. 11, 616.1 appendice ch. 25, 814.20 art. 75 ch. 5, 817.0
+art. 59 ch. 3, 832.20 annexe ch. 6. RS 910.1 annexe let. c]. voir actuellement la loi du 29
+avril 1998 (RS 910.1).
 Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
 Abrogés par le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
 Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
@@ -1025,12 +1032,12 @@ Ordonnance sur l’agriculture biologique
 
 2 Si le chimiste cantonal constate des infractions à l'article 18b de la loi sur l'agri-
 
-culture30 dans son domaine de compétences, il en informe l'office et les organismes
+culture32 dans son domaine de compétences, il en informe l'office et les organismes
 de certification.
 
 Section 2: Modification du droit en vigueur
 Art. 35
-L'ordonnance du 24 janvier 199631 sur les contributions écologiques est modifiée
+L'ordonnance du 24 janvier 199633 sur les contributions écologiques est modifiée
 comme suit:
 Art. 23
 ...
@@ -1066,8 +1073,8 @@ plus tard.
 1998 ou dans le cadre d'une prolongation visée au 2e alinéa ne répond pas aux exigences fixées dans la présente ordonnance, il ne peut être proposé aux consommateurs
 que jusqu'au 31 décembre 2000.
 
-30
-31
+32
+33
 
 RS 910.1
 [RO 1996 1007; RS 451.35 art. 12]
@@ -1078,7 +1085,7 @@ RS 910.1
 
 Agriculture
 
-Art. 36a32
+Art. 36a34
 
 Alimentation
 
@@ -1113,7 +1120,7 @@ Viticulture et production de plants
 
 biologique indépendamment du reste de l’exploitation jusqu’au 31 décembre 2006,
 pour autant que les prestations écologiques requises en vertu des art. 5 à 10 et 12 à 16
-OPD33 soient fournies sur les autres parcelles.34
+OPD35 soient fournies sur les autres parcelles.36
 2 La réglementation visée au 1er alinéa s'applique à la production de plants jusqu'au 31
 
 décembre 1998.
@@ -1124,16 +1131,16 @@ autorisées. Le département peut fixer les exigences minimales concernant ces m
 de contrôle.
 4 L’organisme de certification notifie à l’office les exploitations visées à l’al. 1 dès le
 
-début de la procédure de contrôle.35
+début de la procédure de contrôle.37
 
-32
-33
 34
 35
+36
+37
 
 16
 
-Introduit par le ch. I de l'O du 7 déc. 1998, en vigueur depuis le 1 er janv. 1998 (RO 1999
+Introduit par le ch. I de l'O du 7 déc. 1998, en vigueur depuis le 1er janv. 1998 (RO 1999
 399).
 RS 910.13
 Nouvelle teneur selon le ch. I de l'O du 7 déc. 1998 (RO 1999 399).
@@ -1151,9 +1158,9 @@ Jusqu'au 31 décembre 2000, des semences et du matériel de multiplication vég�
 qui ne sont pas produits selon l'article 13, 1er et 2e alinéas, peuvent être utilisés lorsqu'il
 est prouvé que du matériel pour une variété appropriée n'est pas disponible sur le
 marché. Il convient alors d'utiliser si possible du matériel qui n'a pas été traité avec
-des engrais et des produits de traitement des plantes non autorisés. Ces exceptions
-doivent être notifiées à l'organisme de certification. L'office peut édicter les
-instructions pertinentes.
+des engrais et des produits phytosanitaires non autorisés. Ces exceptions doivent être
+notifiées à l'organisme de certification. L'office peut édicter les instructions
+pertinentes.
 
 Section 4: Entrée en vigueur
 Art. 40
@@ -1251,10 +1258,9 @@ Si une exploitation pratiquant la culture fruitière ou la viticulture, ou opér
 une reconversion par étapes, n'exploite pas toutes ses parcelles conformément
 aux règles de production fixées dans la présente ordonnance, les parcelles affectées à la culture de végétaux ne relevant pas de la présente ordonnance ainsi
 que les aires de stockage de matières nécessaires à l'exploitation (comme les
-fertilisants, les produits de traitement des plantes, les semences) sont
-également soumises à la réglementation relative aux contrôles prévue aux
-chiffres 1 à 4. Seuls des végétaux nettement distinguables peuvent être
-cultivés sur ces parcelles.
+fertilisants, les produits phytosanitaires, les semences) sont également
+soumises à la réglementation relative aux contrôles prévue aux chiffres 1 à 4.
+Seuls des végétaux nettement distinguables peuvent être cultivés sur ces parcelles.
 Exceptionnellement, les mêmes variétés peuvent être cultivées dans la même
 exploitation selon des règles de production différentes dans les cas de la viticulture, de la production de plants et sur des superficies dont l'affectation à la
 recherche agronomique a été approuvée, lorsque:
@@ -1362,9 +1368,9 @@ doutes levés, à moins que les produits ne soient commercialisés sans référe
 
 Agriculture
 
-Annexe 236
+Annexe 238
 
-36
+38
 
 22
 
