@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/996_996_996"
 title: "Finanzhaushaltverordnung vom 11. Juni 1990 (FHV)"
 short: "FHV"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20000401-de-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20010201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 611.01
 
 (FHV)
-vom 11. Juni 1990 (Stand am 16. Mai 2000)
+vom 11. Juni 1990 (Stand am 13. Februar 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 6. Oktober 19891 über den eidgenössischen
@@ -271,14 +271,20 @@ nung von Erbschaften, Vermächtnissen und Schenkungen (Zuwendungen), die mit
 wesentlichen Bedingungen oder Auflagen verbunden sind.6
 2 Über Zuwendungen, für die nicht das Eidgenössische Finanzdepartement zuständig
 
-oder eine andere gesetzliche Regelung vorgesehen ist, entscheidet:7
-a.8 die Eidgenössische Finanzverwaltung, wenn sie in Bargeld, Wertpapieren
-oder Grundstücken bestehen;
+oder eine andere gesetzliche Regelung vorgesehen ist, entscheidet:
+a.
+
+die Eidgenössische Finanzverwaltung, wenn sie in Bargeld oder Wertpapieren bestehen;
+
 b.
 
-in den übrigen Fällen das Departement, in dessen Aufgabenbereich die Zuwendung fällt; die Departemente können die Zuständigkeit auf nachgeordnete Stellen übertragen.
+das Bundesamt für Bauten und Logistik, wenn sie Grundstücke zum Gegenstand haben;
 
-3 ...9
+c.
+
+in den übrigen Fällen das Departement, in dessen Aufgabenbereich die Zuwendung fällt; die Departemente können die Zuständigkeit auf nachgeordnete Stellen übertragen.7
+
+3 ...8
 4 Fehlt eine Zweckbestimmung oder lässt sich diese nicht mehr verwirklichen, so
 entscheidet die zur Annahme zuständige Stelle über die Verwendung der Mittel.
 
@@ -301,23 +307,17 @@ und der Einnahmenschätzungen
 (Art. 16 Abs. 1 FHG)
 
 Bei Zahlungs- und Verpflichtungskrediten und bei den Einnahmen muss die Verwaltungseinheit:
+
 6
 
 7
-
 8
 
-9
-
 Fassung gemäss Ziff. I 42 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
-Fassung gemäss Ziff. I 42 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
-Fassung gemäss Ziff. I 42 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
+Fassung gemäss Art. 33 Ziff. 2 der Organisationsverordnung für das EFD vom
+11. Dez. 2000, in Kraft seit 1. Febr. 2001 (SR 172.215.1).
 Aufgehoben durch Ziff. I 42 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung (AS 1996 2243).
 
@@ -484,7 +484,7 @@ Voranschlagskredite und Zahlungen für Mobilien
 1 Voranschlagskredite
 
 für die Beschaffung von Mobilien, die den Betrag von
-100 000 Franken pro Einzelobjekt überschreiten, sind in der Regel bei den Investitionsausgaben einzustellen.10 11 Die Finanzverwaltung kann in Absprache mit der Finanzkontrolle die Abgrenzung der Investitionen für einzelne Ausgaben abweichend
+100 000 Franken pro Einzelobjekt überschreiten, sind in der Regel bei den Investitionsausgaben einzustellen.9 10 Die Finanzverwaltung kann in Absprache mit der Finanzkontrolle die Abgrenzung der Investitionen für einzelne Ausgaben abweichend
 regeln.
 
 2 Die Zahlungen sind unabhängig von der Betragshöhe pro Einzelobjekt jener Ru-
@@ -516,8 +516,8 @@ die Erhebung von Haushaltsperspektiven für die folgenden Jahre.
 
 Sachplanung in ihrem Aufgabenbereich ergeben.
 
+9
 10
-11
 
 8
 
@@ -540,7 +540,7 @@ Art. 28
 Verknüpfung mit den Regierungsrichtlinien
 
 Bundeskanzlei und Finanzverwaltung sorgen gemeinsam für die sachliche und zeitliche Verknüpfung der Richtlinien der Regierungspolitik und des Finanzplanes der
-Legislaturperiode (Art. 45bis Abs. 3 Geschäftsverkehrsgesetz12).
+Legislaturperiode (Art. 45bis Abs. 3 Geschäftsverkehrsgesetz11).
 
 Fünftes Kapitel: Verpflichtungskredite
 Art. 29
@@ -573,7 +573,7 @@ Kreditbetrag einzelne Verpflichtungskredite ausscheiden kann.
 während des Voranschlagsjahres im Rahmen des bewilligten Kredites finanzielle
 Leistungen zuzusichern.
 
-12
+11
 
 SR 171.11
 
@@ -590,8 +590,8 @@ Voraussetzung, Bewilligung, Verfahren
 1 Verpflichtungskredite werden entweder aufgrund einer Botschaft mit besonderem
 
 Bundesbeschluss oder zusammen mit dem Voranschlag oder seinen Nachträgen bewilligt. Begehren um Objektkredite für Grundstücke und Bauten richten sich nach
-dem Bundesbeschluss vom 6. Oktober 198913 über Objektkreditbegehren für Grundstücke und Bauten und nach der Verordnung vom 14. Dezember 199814 über das
-Immobilienmanagement und die Logistik des Bundes.15
+dem Bundesbeschluss vom 6. Oktober 198912 über Objektkreditbegehren für Grundstücke und Bauten und nach der Verordnung vom 14. Dezember 199813 über das
+Immobilienmanagement und die Logistik des Bundes.14
 2 Fehlen Bestimmungen, so entscheidet die Finanzverwaltung nach Anhörung der
 
 betroffenen Verwaltungseinheit, ob die Voraussetzungen für einen Verpflichtungskredit erfüllt sind und in welcher Form dieser beantragt werden muss.
@@ -631,9 +631,9 @@ Verpflichtungskontrolle
 
 Die Verwaltungseinheiten führen für jeden Verpflichtungskredit eine Kontrolle, aus
 welcher jederzeit ersichtlich sind:
+12
 13
 14
-15
 
 10
 
@@ -684,7 +684,7 @@ Rechnungswesen abgewickelt. Die Finanzverwaltung kann Ausnahmen bewilligen.
 
 2 Alle Zahlungsaufträge müssen von der Finanzverwaltung mit Doppelunterschrift
 
-unterzeichnet werden. Dienststellen mit einer Ausnahmebewilligung der Finanzverwaltung unterzeichnen ihre Zahlungsaufträge mit Doppelunterschrift; bei den Auslandvertretungen genügt die Einzelunterschrift.16
+unterzeichnet werden. Dienststellen mit einer Ausnahmebewilligung der Finanzverwaltung unterzeichnen ihre Zahlungsaufträge mit Doppelunterschrift; bei den Auslandvertretungen genügt die Einzelunterschrift.15
 Art. 36
 
 Buchhaltung des Bundes
@@ -696,7 +696,7 @@ System der doppelten Buchhaltung.
 2 Die Finanzverwaltung trifft die buchungstechnischen Anordnungen.
 3 Die Abteilung Kassen- und Rechnungswesen bewahrt die Buchungsbelege während zehn Jahren auf.
 
-16
+15
 
 Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3204).
 
@@ -714,11 +714,11 @@ Buchhaltung der Verwaltungseinheiten
 1 Die Verwaltungseinheiten fassen die Rechnungsbelege für jede Rubrik und für je-
 
 des Konto gesondert mindestens einmal im Monat zu Anweisungen zusammen und
-stellen sie der Finanzverwaltung zu.17
+stellen sie der Finanzverwaltung zu.16
 2 Die Finanzkontrolle prüft die Anweisungen stichprobenweise, bevor die Finanz-
 
 verwaltung sie zahlt und verbucht. Sie bezeichnet die Ausgabenrubriken und Bestandesrechnungskonten sowie die Perioden, für die ihr die Verwaltungseinheiten
-die Belege zustellen müssen.18
+die Belege zustellen müssen.17
 3 Die Verwaltungseinheiten führen ihre Buchhaltung aufgrund der Anweisungen, der
 
 Buchungsanzeigen und der Belege nach dem System der direkten Kontenführung.
@@ -726,7 +726,7 @@ Buchungsanzeigen und der Belege nach dem System der direkten Kontenführung.
 
 Verwaltungseinheiten, deren Leistungen der Mehrwertsteuer unterliegen, bewahren
 die Belege während sechs Jahren auf. Verwaltungseinheiten, die ermächtigt sind, der
-Post und den Banken direkte Zahlungsaufträge zu erteilen, bewahren die entsprechenden Zahlungsunterlagen während zehn Jahren auf.19
+Post und den Banken direkte Zahlungsaufträge zu erteilen, bewahren die entsprechenden Zahlungsunterlagen während zehn Jahren auf.18
 Art. 38
 
 Anweisungen und Rechnungsbelege; Zuständigkeit
@@ -742,10 +742,10 @@ zu seinen Gunsten selber unterzeichnen, wenn er einem Departementsvorsteher dire
 3 Die elektronische Unterschrift ist gültig. Die Finanzverwaltung erlässt im Einver-
 
 nehmen mit dem Informatikstrategieorgan Bund und der Finanzkontrolle Weisungen
-über die technischen Anforderungen.20
+über die technischen Anforderungen.19
 4 Namen und Unterschriften der Zeichnungsberechtigten sind der Finanzverwaltung
 
-mitzuteilen.21
+mitzuteilen.20
 Art. 39
 
 Anweisungen und Rechnungsbelege; Verantwortung
@@ -758,11 +758,11 @@ Richtigkeit verantwortlich.
 2 Der Unterzeichner der Anweisung ist für deren formelle Richtigkeit verantwortlich.
 
 Liegen keine Rechnungsbelege vor, so ist er auch für die materielle Richtigkeit verantwortlich.
+16
 17
 18
 19
 20
-21
 
 12
 
@@ -864,7 +864,7 @@ benbereich das Geschäft fällt.
 5 Die Finanzverwaltung erlässt Weisungen über die formellen Anforderungen an die
 
 Bestellung und Verwaltung der Sicherstellungen.
-Art. 43a22
+Art. 43a21
 
 Risikotragung und Schadenerledigung
 (Art. 34 Abs. 1 FHG)
@@ -892,7 +892,7 @@ die finanzielle Erledigung von Sach- und Vermögensschäden.
 
 3 Der ETH-Rat erlässt entsprechende Weisungen für den ETH-Bereich und seine
 
-Anstalten.23
+Anstalten.22
 Art. 44
 
 Zentrale Inkassostelle
@@ -921,13 +921,13 @@ des Bundes durchführen.
 
 der Finanzverwaltung.
 
+21
 22
-23
 
 14
 
 Eingefügt durch Ziff. I der V vom 25. Nov. 1996 (AS 1996 3043).
-Eingefügt durch Art. 32 Ziff. 1 der V ETH-Bereich vom 6 Dez. 1999 (RS 414.110.3).
+Eingefügt durch Art. 32 Ziff. 1 der V ETH-Bereich vom 6 Dez. 1999 (SR 414.110.3).
 
 611.01
 
@@ -943,7 +943,7 @@ Geldbeschaffung und Verzinsung
 
 haben beim Bund, soweit sie nicht in Gesetzen, Verordnungen oder Verträgen festgelegt sind. Sie berücksichtigt dabei die Marktverhältnisse sowie die Art und die
 Dauer der Guthaben.
-Art. 46a24
+Art. 46a23
 
 Darlehen und Vorschüsse an Bundesbetriebe und Anstalten
 (Art. 35 Abs. 2 FHG)
@@ -995,7 +995,7 @@ Verjährte Anleihensschulden
 der Finanzverwaltung nachträglich noch einlösen, wenn er unverschuldet verhindert
 war, seine Rechte fristgemäss wahrzunehmen, oder dies aus entschuldbarer Unerfahrenheit unterliess.
 
-24
+23
 
 Eingefügt durch Ziff. I der V vom 25. Nov. 1996 (AS 1996 3043).
 
@@ -1049,10 +1049,10 @@ erstklassigen Banken, Finanzgesellschaften und Industrieunternehmungen.
 lich bei Schuldnern im Sinne von Absatz 2 angelegt werden.
 4 Die Anlagen im Ausland dürfen durchschnittlich 30 Prozent aller Anlagen nicht
 
-überschreiten. Im Zusammenhang mit Massnahmen zur Absicherung gegen Wechselkursrisiken kann in besonderen Fällen die Limite für Anlagen im Ausland überschritten werden.25
+überschreiten. Im Zusammenhang mit Massnahmen zur Absicherung gegen Wechselkursrisiken kann in besonderen Fällen die Limite für Anlagen im Ausland überschritten werden.24
 
 Siebentes Kapitel: ...
-Art. 51–5226
+Art. 51–5225
 
 Achtes Kapitel: Schlussbestimmungen
 Art. 53
@@ -1060,8 +1060,8 @@ Art. 53
 Vollzug
 
 Die Finanzverwaltung vollzieht diese Verordnung.
+24
 25
-26
 
 16
 
@@ -1077,7 +1077,7 @@ Art. 54
 
 Aufhebung bisherigen Rechts
 
-Die Finanzhaushaltverordnung vom 15. Januar 198627 wird aufgehoben.
+Die Finanzhaushaltverordnung vom 15. Januar 198626 wird aufgehoben.
 Art. 55
 
 Übergangsbestimmung und Inkrafttreten
@@ -1085,17 +1085,17 @@ Art. 55
 1 Die Staatsrechnung 1990 wird noch nach dem bisherigen Recht abgeschlossen.
 2 Diese Verordnung tritt am 1. Juli 1990 in Kraft.
 
-Schlussbestimmung der Änderung vom 27. Juni 199528
+Schlussbestimmung der Änderung vom 27. Juni 199527
 Für den Voranschlag 1996 und die Staatsrechnung 1996 erfolgt die Abgrenzung der
 Investitionsausgaben noch nach den bisherigen Bestimmungen von Artikel 26 Absatz 1.
-Art. 26 Absatz 1 in der Fassung vom 1. Juli 199029
+Art. 26 Absatz 1 in der Fassung vom 1. Juli 199028
 1 Voranschlagskredite für die Beschaffung von Mobilien, die den Betrag von 50 000
 
 Franken pro Einzelobjekt überschreiten, sind in der Regel bei den Investitionsausgaben einzustellen. ...
 
+26
 27
 28
-29
 
 [AS 1986 154]
 AS 1995 3204

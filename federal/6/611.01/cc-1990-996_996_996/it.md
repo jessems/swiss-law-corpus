@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/996_996_996"
 title: "Ordinanza dell'11 giugno 1990 sulle finanze della Confederazione (OFC)"
 short: "OFC"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20000401-it-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20010201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.01
 
 (OFC)
-dell’11 giugno 1990 (Stato 16 maggio 2000)
+dell’11 giugno 1990 (Stato 13 febbraio 2001)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 6 ottobre 19891 sulle finanze della Confederazione (LFC),
@@ -263,16 +263,23 @@ Art. 14
 1 Il Dipartimento federale delle finanze decide di accettare o di rifiutare eredità, le-
 
 gati e donazioni (liberalità), vincolate a condizioni o a oneri gravi.6
-2 Riguardo alle liberalità, di cui il Dipartimento federale delle finanze non è competente o per le quali é previsto un altro regime giuridico, decide:7
+2 Riguardo alle liberalità di cui il Dipartimento federale delle finanze non è competente o per le quali è previsto un altro regime giuridico decide:
 
-a.8 l’Amministrazione federale delle finanze, qualora si tratti di denaro liquido,
-di carte valori o di fondi;
+a.
+
+l’Amministrazione federale delle finanze, qualora si tratti di denaro liquido o
+di titoli di credito;
+
 b.
 
-il dipartimento, nel cui campo di attività rientra la liberalità, negli altri casi;
-tale dipartimento può demandarne la competenza a servizi subordinati.
+l’Ufficio federale delle costruzioni e della logistica, qualora si tratti di fondi;
 
-3 ...9
+c.
+
+il dipartimento nel cui campo di attività rientra la liberalità, negli altri casi;
+tale dipartimento può demandarne la competenza a servizi subordinati.7
+
+3 ...8
 4 Se manca la determinazione dello scopo o se quella prevista è inattuabile, sull’uti-
 
 lizzazione dei mezzi finanziari decide l’organo competente per l’accettazione.
@@ -297,24 +304,21 @@ Valutazione e giustificazione dei crediti chiesti e delle entrate presunte
 
 Per quanto concerne i crediti di pagamento, i crediti d’impegno e le entrate, l’unità
 amministrativa deve:
+a.
 
 6
 
 7
-
 8
 
-9
+calcolare gli importi preventivati in base a una stima diligente delle spese,
+degli impegni e degli introiti presunti;
 
 Nuovo testo giusta il n. I 42 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
 competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
 (RU 1996 2243).
-Nuovo testo giusta il n. I 42 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
-competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
-(RU 1996 2243).
-Nuovo testo giusta il n. I 42 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
-competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
-(RU 1996 2243).
+Nuovo testo giusta l’art. 33 n. 2 dell’O dell’11 dic. 2000 sull’organizzazione del
+Dipartimento federale delle finanze, in vigore dal 1° feb. 2001 (RS 172.215.1).
 Abrogato dal n. I 42 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
 decisionali nell’Amministrazione federale (RU 1996 2243).
 
@@ -323,11 +327,6 @@ decisionali nell’Amministrazione federale (RU 1996 2243).
 611.01
 
 Gestione finanziaria
-
-a.
-
-calcolare gli importi preventivati in base a una stima diligente delle spese,
-degli impegni e degli introiti presunti;
 
 b.
 
@@ -346,7 +345,7 @@ motivazione della domanda di credito le spese totali presunte.
 Art. 17
 
 Riscontro delle domande di credito
-(art. 34 cp. 2 LFC)
+(art. 34 cpv. 2 LFC)
 
 1 L’Amministrazione delle finanze esamina le domande di credito delle unità ammi-
 
@@ -377,21 +376,21 @@ Rimunerazioni tra unità amministrative
 
 L’Amministrazione delle finanze può accordare deroghe al divieto delle rimunerazioni tra unità amministrative. Essa ne informa il controllo delle finanze.
 
+Sezione 2: Crediti di pagamento
+Art. 20
+
+Crediti di pagamento e crediti di preventivo
+(art. 15 cpv. 1 LFC)
+
+1 Il credito di pagamento autorizza l’unità amministrativa ad eseguire, durante
+l’anno finanziario e a debito di una rubrica determinata, pagamenti per gli scopi indicati e sino a concorrenza dell’importo stanziato.
+2 Il credito di preventivo è un credito di pagamento stanziato con il preventivo.
+
 6
 
 611.01
 
 Ordinanza
-
-Sezione 2: Crediti di pagamento
-Art. 20
-
-Crediti di pagamento e crediti di preventivo
-(art. 15 cp. 1 LFC)
-
-1 Il credito di pagamento autorizza l’unità amministrativa ad eseguire, durante
-l’anno finanziario e a debito di una rubrica determinata, pagamenti per gli scopi indicati e sino a concorrenza dell’importo stanziato.
-2 Il credito di preventivo è un credito di pagamento stanziato con il preventivo.
 
 Art. 21
 
@@ -438,13 +437,6 @@ e i sorpassi di credito
 1 Se per una spesa inevitabile non è disponibile un credito di preventivo sufficiente,
 
 l’unità amministrativa chiede senza indugio un credito aggiuntivo, un riporto di credito o un sorpasso di credito.
-
-7
-
-611.01
-
-Gestione finanziaria
-
 2 Le anticipazioni ordinarie sono stanziate soltanto se il pagamento non può essere
 
 differito sino all’approvazione dei crediti aggiuntivi. Le anticipazioni urgenti sono
@@ -457,7 +449,13 @@ cambio ecc.). Dev’essere fornita la prova che la spesa non ha potuto essere pr
 tempestivamente, che il differimento del pagamento provocherebbe svantaggi notevoli e che non può essere indugiato sino al prossimo preventivo.
 4 Le domande devono essere presentate all’Amministrazione delle finanze.
 
+7
+
+611.01
+
 Art. 25
+
+Gestione finanziaria
 
 Credito globale e cessione di credito
 
@@ -476,8 +474,8 @@ Crediti di preventivo e pagamenti di beni mobili
 
 1 I crediti di preventivo per l’acquisto di beni mobili, che superano l’importo di
 
-100000 franchi per singolo oggetto, sono di regola iscritti nelle spese d’investimento.10 D’intesa con il Controllo delle finanze, l’Amministrazione delle finanze
-può stabilire deroghe ai limiti degli investimenti per determinate spese.
+100000 franchi per singolo oggetto, sono di regola iscritti nelle spese d’investimento.9 D’intesa con il Controllo delle finanze, l’Amministrazione delle finanze può
+stabilire deroghe ai limiti degli investimenti per determinate spese.
 2 Indipendentemente dal prezzo unitario dei beni, i pagamenti devono essere addebi-
 
 tati alla rubrica per la quale sono stati stanziati i fondi corrispondenti.
@@ -491,10 +489,6 @@ Competenze e procedura
 
 1 Il Consiglio federale determina i principi per:
 
-10
-
-8
-
 a.
 
 l’elaborazione di un piano finanziario della legislatura;
@@ -506,13 +500,6 @@ la revisione della pianificazione finanziaria durante la legislatura;
 c.
 
 l’allestimento di previsioni finanziarie per gli anni seguenti.
-
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204). Vedi anche le disp.
-fin. di detta modificazione alla fine del presente testo.
-
-611.01
-
-Ordinanza
 
 2 Le unità amministrative stimano le entrate e le uscite consecutive alla pianificazio-
 
@@ -528,7 +515,19 @@ Art. 28
 Coordinazione con le linee direttive della politica di governo
 
 La Cancelleria federale e l’Amministrazione delle finanze provvedono congiuntamente per la coordinazione materiale e temporale delle linee direttive della politica
-di governo con il piano finanziario della legislatura (art. 45bis cpv. 3 della L sui rapporti fra i Consigli11.
+
+9
+
+8
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204). Vedi anche le disp.
+fin. di detta modificazione alla fine del presente testo.
+
+611.01
+
+Ordinanza
+
+di governo con il piano finanziario della legislatura (art. 45bis cpv. 3 della L sui rapporti fra i Consigli10.
 
 Capitolo 5: Crediti d’impegno
 Art. 29
@@ -555,18 +554,7 @@ sino all’importo del credito stanziato.
 
 tivo, di assegnare, durante l’anno di previsione e nell’ambito del credito stanziato,
 determinate prestazioni finanziarie.
-
-11
-
-RS 171.11
-
-9
-
-611.01
-
 Art. 30
-
-Gestione finanziaria
 
 Presupposti, autorizzazione, procedura
 
@@ -574,9 +562,26 @@ Presupposti, autorizzazione, procedura
 
 creto federale particolare, sia congiuntamente con il preventivo o le sue aggiunte. Le
 domande di crediti d’opera per fondi e costruzioni sono rette dal decreto federale del
-6 ottobre 198912 concernente le domande di crediti d’opera per acquisti di fondi e
-per costruzioni e dall’ordinanza del 14 dicembre 199813 sulla gestione immobiliare e
-la logistica della Confederazione.14
+6 ottobre 198911 concernente le domande di crediti d’opera per acquisti di fondi e
+per costruzioni e dall’ordinanza del 14 dicembre 199812 sulla gestione immobiliare e
+la logistica della Confederazione.13
+
+10
+11
+12
+13
+
+RS 171.11
+RS 611.017
+RS 172.010.21
+Nuovo testo del per. giusta il n. 5 dell’all. all’O del 14 dic. 1998 sulla gestione immobiliare e la logistica della Confederazione (RS 172.010.21).
+
+9
+
+611.01
+
+Gestione finanziaria
+
 2 In difetto di disposizioni in materia, spetta all’Amministrazione delle finanze di
 determinare, udita l’unità amministrativa interessata, se i presupposti per un credito
 d’impegno sono adempiuti e in quale forma esso dev’essere domandato.
@@ -609,27 +614,15 @@ dito d’impegno iniziale.
 3 Se l’esecuzione o la prosecuzione di un progetto non può essere differita, il Consi-
 
 glio federale, con il consenso della Delegazione delle finanze, può autorizzare l’assunzione dell’impegno prima dello stanziamento del credito aggiuntivo. Si può prescindere da questo consenso soltanto eccezionalmente e in caso di particolare urgenza, qualora con l’assunzione dell’impegno sia impossibile indugiare sino alla decisione della Delegazione delle finanze. Il Consiglio federale chiede successivamente, nella procedura ordinaria, l’approvazione delle Camere federali.
-
-12
-13
-14
-
-10
-
-RS 611.017
-RS 172.010.21
-Nuovo testo del per. giusta il n. 5 dell’all. all’O del 14 dic. 1998 sulla gestione immobiliare e la logistica della Confederazione (RS 172.010.21).
-
-611.01
-
-Ordinanza
-
 Art. 33
 
 Controllo degli impegni
 (art. 29 LFC)
 
 Le unità amministrative tengono, per ogni credito d’impegno, un controllo che indica in ogni momento:
+
+10
+
 a.
 
 il saldo del credito;
@@ -642,6 +635,10 @@ probabili;
 c.
 
 il volume totale dei pagamenti eseguiti.
+
+611.01
+
+Ordinanza
 
 Capitolo 6: Gestione finanziaria
 Art. 34
@@ -667,7 +664,7 @@ cassa e contabilità. L’Amministrazione delle finanze può autorizzare deroghe
 2 Tutti i mandati di pagamento firmati dall’Amministrazione delle finanze devono
 essere muniti di firma doppia. Quelli dei servizi beneficianti di una deroga
 dell’Amministrazione delle finanze sono parimenti muniti di firma doppia, tenuto
-però conto che nel caso di rappresentanze all’estero basta la firma singola.15
+però conto che nel caso di rappresentanze all’estero basta la firma singola.14
 
 Art. 36
 
@@ -680,17 +677,7 @@ contabilità a partita doppia.
 2 L’Amministrazione delle finanze prende le disposizioni di tecnica contabile.
 3 La Divisione cassa e contabilità conserva i documenti contabili durante dieci anni.
 
-15
-
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
-
-11
-
-611.01
-
 Art. 37
-
-Gestione finanziaria
 
 Contabilità delle unità amministrative
 (art. 35 cpv. 1 e 4 LFC)
@@ -698,18 +685,32 @@ Contabilità delle unità amministrative
 1 Le unità amministrative raggruppano separatamente, almeno una volta al mese, i
 
 documenti contabili per ogni rubrica e ogni conto, al fine di compilare i mandati di
-pagamento che trasmettono all’Amministrazione delle finanze.16
+pagamento che trasmettono all’Amministrazione delle finanze.15
 2 Il Controllo delle finanze verifica i mandati di pagamento sulla base di sondaggi
 
 prima del loro pagamento e della loro contabilizzazione da parte dell’Amministrazione delle finanze. Esso indica le rubriche delle spese e i conti del bilancio nonché i
-periodi per i quali le unità amministrative devono consegnargli i documenti contabili.17
+periodi per i quali le unità amministrative devono consegnargli i documenti contabili.16
+14
+15
+16
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
+
+11
+
+611.01
+
+Gestione finanziaria
+
 3 Le unità amministrative tengono la loro contabilità in base ai mandati di pagamento, agli avvisi contabili e ai giustificativi, secondo il sistema della registrazione
 diretta.
 4 Le unità amministrative conservano di regola le contabilità e i documenti contabili
 
 durante cinque anni. La durata di conservazione si estende a sei anni per le unità
 amministrative le cui prestazioni sottostanno all’imposta sul valore aggiunto. Le
-autorità amministrative che sono autorizzate a conferire mandati di pagamento direttamente alla posta o alle banche conservano i relativi documenti di pagamento durante dieci anni.18
+autorità amministrative che sono autorizzate a conferire mandati di pagamento direttamente alla posta o alle banche conservano i relativi documenti di pagamento durante dieci anni.17
 Art. 38
 
 Mandati di pagamento e documenti contabili; competenza
@@ -723,39 +724,20 @@ firmati da una persona diversa da quella che attesta l’esattezza materiale dei
 
 3 La firma elettronica è valida. L’Amministrazione delle finanze emana istruzioni
 
-sulle esigenze tecniche, d’intesa con l’Organo strategia informatica della Confederazione e il Controllo delle finanze.19
+sulle esigenze tecniche, d’intesa con l’Organo strategia informatica della Confederazione e il Controllo delle finanze.18
 4 I nomi e le firme dei funzionari autorizzati sono comunicati all’Amministrazione
-delle finanze.20
+delle finanze.19
 
 Art. 39
 
 Mandati di pagamento e documenti contabili; responsabilità
 
-1 Il funzionario che firma i documenti contabili ne è responsabile dell’esatezza for-
+1 Il funzionario che firma i documenti contabili ne è responsabile dell'esattezza for-
 
 male e materiale.
-
-16
-17
-18
-19
-20
-
-12
-
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
-Nuovo testo giusta il n. II 13 dell'all. dell'O del 23 feb. 2000 sull'informatica
-nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
-
-611.01
-
-Ordinanza
-
 2 Il funzionario che firma il mandato di pagamento ne è responsabile dell’esattezza
-formale. In difetto di documenti contabili, risponde parimente dell’esatezza materiale.
+
+formale. In difetto di documenti contabili, risponde parimente dell'esattezza materiale.
 3 Nel caso di mandati di pagamento su supporti informatici, il funzionario che firma
 
 gli ordini accompagnatori ne risponde dell’esattezza formale. In difetto di documenti
@@ -767,6 +749,21 @@ Controllo dei debitori e dei creditori
 1 Le unità amministrative tengono il controllo dei debitori e dei creditori.
 2 I crediti sono contabilizzati di principio alla data in cui hanno origine. I servizi, le
 cui operazioni su conti debitori sono esigue, possono tenere una semplice classificazione dei giustificativi, contabilizzando le entrate a titolo di incassi.
+
+17
+18
+19
+
+12
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
+Nuovo testo giusta il n. II 13 dell'all. dell'O del 23 feb. 2000 sull'informatica
+nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
+Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 3204).
+
+611.01
+
+Ordinanza
 
 Art. 41
 
@@ -824,13 +821,7 @@ e.
 
 polizze di assicurazione sulla vita con valore di riscatto;
 
-13
-
-611.01
-
 f.
-
-Gestione finanziaria
 
 obbligazioni in franchi svizzeri, quotate in borsa, di debitori svizzeri, come
 anche obbligazioni di cassa emesse da banche svizzere.
@@ -840,7 +831,13 @@ anche obbligazioni di cassa emesse da banche svizzere.
 l’operazione.
 5 L’Amministrazione delle finanze emana istruzioni sulle esigenze formali concernenti la costituzione e la gestione di garanzie.
 
-Art. 43a21
+13
+
+611.01
+
+Gestione finanziaria
+
+Art. 43a20
 
 Assunzione del rischio e liquidazione dei danni
 (art. 34 cpv. 1 LFC)
@@ -870,7 +867,7 @@ alla liquidazione finanziaria dei danni materiali e patrimoniali.
 
 3 Il Consiglio dei PF emana corrispondenti istruzioni per il settore dei PF e i suoi
 
-istituti.22
+istituti.21
 Art. 44
 
 Servizio centrale d’incasso
@@ -880,7 +877,7 @@ Servizio centrale d’incasso
 2 Se la diffida di pagamento rimane infruttuosa, l’unità amministrativa incarica il
 servizio centrale d’incasso dell’esazione del credito e gli trasmette al riguardo l’incarto completo.
 3 L’Amministrazione delle finanze emana le istruzioni necessarie e decide circa
-l’ammortamento dei crediti irricuperabili e degli attestati di carenza di beni.
+l’ammortamento dei crediti irrecuperabili e degli attestati di carenza di beni.
 
 Art. 45
 
@@ -890,19 +887,6 @@ Provvedimenti inerenti al diritto di esecuzione
 1 Nel caso di atti esecutivi contro la Confederazione, le unità amministrative prendo-
 
 no adeguati provvedimenti urgenti. In particolare, fanno opposizione. D’intesa con
-
-21
-22
-
-14
-
-Introdotto dal n. I dell’O del 25 nov. 1996 (RU 1996 3043).
-Introdotto dall'art. 32 n. 1 dell'O del 6 dic. 1999 sul settore dei PF (RS 414.110.3).
-
-611.01
-
-Ordinanza
-
 l’Amministrazione delle finanze, possono provvedere all’esecuzione per crediti della
 Confederazione.
 2 Del rimanente, i provvedimenti inerenti ad esecuzioni in favore della Confedera-
@@ -916,12 +900,25 @@ Raccolta e rimunerazione dei fondi finanziari
 1 L’Amministrazione delle finanze provvede per la raccolta dei fondi finanziari da
 
 parte della Confederazione.
+
+20
+21
+
+14
+
+Introdotto dal n. I dell’O del 25 nov. 1996 (RU 1996 3043).
+Introdotto dall'art. 32 n. 1 dell’O del 6 dic. 1999 sul settore dei PF (RS 414.110.3).
+
+611.01
+
+Ordinanza
+
 2 Stabilisce i tassi d’interesse applicabili ai fondi speciali e agli altri averi collocati
 
 presso la Confederazione, a meno che non siano già stati stabiliti in via legislativa,
 regolamentare o contrattuale. Al riguardo, tiene conto della situazione del mercato,
 come anche della natura e della durata degli averi.
-Art. 46a23
+Art. 46a22
 
 Prestiti e anticipi ad aziende e istituti federali
 (art. 35 cpv. 2 LFC)
@@ -965,18 +962,7 @@ cassa di risparmio per il personale dell’Amministrazione generale della Confed
 2 Il Dipartimento federale delle finanze emana un regolamento per la cassa di ri-
 
 sparmio.
-
-23
-
-Introdotto dal n. I dell’O del 25 nov. 1996 (RU 1996 3043).
-
-15
-
-611.01
-
 Art. 48
-
-Gestione finanziaria
 
 Prestiti obbligazionari scaduti
 
@@ -989,6 +975,16 @@ per inesperienza scusabile.
 3 I titoli devono però essere incassati entro venti anni, i tagliandi d’interesse, entro
 
 dieci anni dopo la scadenza.
+22
+
+Introdotto dal n. I dell’O del 25 nov. 1996 (RU 1996 3043).
+
+15
+
+611.01
+
+Gestione finanziaria
+
 Art. 49
 
 Ricavi dai collocamenti
@@ -1025,20 +1021,10 @@ presso debitori di cui al capoverso 2.
 
 collocamenti. Nell’ambito dei provvedimenti volti a garantire la copertura dei rischi
 di cambio è possibile eccedere, in casi speciali, il limite fissato per i collocamenti
-all’estero.24
-
-24
-
-16
-
-Per. introdotto dal n. I dell’O del 25 nov. 1996 (RU 1996 3043).
-
-611.01
-
-Ordinanza
+all’estero.23
 
 Capitolo 7: ...
-Art. 51 e 5225
+Art. 51 e 5224
 
 Capitolo 8: Disposizioni finali
 Art. 53
@@ -1050,8 +1036,15 @@ Art. 54
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 15 gennaio 198626 sulla gestione finanziaria della Confederazione è
+L’ordinanza del 15 gennaio 198625 sulla gestione finanziaria della Confederazione è
 abrogata.
+
+16
+
+611.01
+
+Ordinanza
+
 Art. 55
 
 Disposizione transitoria ed entrata in vigore
@@ -1059,7 +1052,7 @@ Disposizione transitoria ed entrata in vigore
 1 Il consuntivo 1990 viene allestito ancora secondo il diritto previgente.
 2 La presente ordinanza entra in vigore il 1° luglio 1990.
 
-Disposizione finale della modificazione del 27 giugno 199527
+Disposizione finale della modificazione del 27 giugno 199526
 La delimitazione delle spese d’investimento avviene ancora, per il bilancio preventivo 1996 e il conto di Stato 1996, conformemente alle disposizioni del previgente
 articolo 26 capoverso 1.
 Testo dell’articolo 26 capoverso 1:
@@ -1067,10 +1060,12 @@ Testo dell’articolo 26 capoverso 1:
 50 000 franchi per singolo oggetto, sono di regola iscritti nelle spese d’investimento.
 D’intesa con il Controllo delle finanze, l’Amministrazione delle finanze può stabilire deroghe ai limiti degli investimenti per determinate spese.
 
+23
+24
 25
 26
-27
 
+Per. introdotto dal n. I dell’O del 25 nov. 1996 (RU 1996 3043).
 Abrogati dall’art. 4 dell’all. dell’O del 13 gen. 1993 sul settore dei Politecnici
 [RU 1993 820].
 [RU 1986 154]
