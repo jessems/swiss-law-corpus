@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "131.4"
 title: "Verordnung des Regierungsrates über die Gemeindearchive"
 lang: "de"
-version: "1992-05-12"
-source: "https://www.lexfind.ch/tolv/86772/de"
+version: "1992-06-01"
+source: "https://www.lexfind.ch/tolv/184569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17633"
 format: "pdf"
 ---
@@ -13,68 +13,86 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die
 Gemeindearchive
-vom 9. Februar 1948
+vom 9. Februar 1948 (Stand 1. Juni 1992)
 
 § 1
-Die Bestände der Archive der Munizipal-, Orts- und Bürgergemeinden
-sind deren unveräusserliches, öffentliches Eigentum.
+1 Die Bestände der Archive der Munizipal-, Orts- und Bürgergemeinden sind deren
+unveräusserliches, öffentliches Eigentum.
 § 2
-Jede Gemeinde hat für die gute Aufbewahrung ihrer Archivalien Sorge
-zu tragen, wobei der Sicherheit vor Nässe und Feuer sowie dem
-Verschluss genügende Aufmerksamkeit zu widmen ist.
+1 Jede Gemeinde hat für die gute Aufbewahrung ihrer Archivalien Sorge zu tragen,
+wobei der Sicherheit vor Nässe und Feuer sowie dem Verschluss genügende Auf merksamkeit zu widmen ist.
 § 3
-Jedes Gemeindearchiv ist nach einem bestimmten Plane zu ordnen.
-Diesem Plane hat die laufende Registratur der Gemeindekanzlei im
-wesentlichen zu entsprechen, so dass die laufende Registerführung für
-die Archivierung übernommen werden kann.
+1 Jedes Gemeindearchiv ist nach einem bestimmten Plane zu ordnen. Diesem Plane
+hat die laufende Registratur der Gemeindekanzlei im wesentlichen zu entsprechen,
+so dass die laufende Registerführung für die Archivierung übernommen werden
+kann.
 § 4
-Aufgrund des Archivplanes ist ein Archivinventar zu erstellen, das die
-alten und wichtigen Akten sowie alle Urkunden, Verträge, Pläne und
-Bücher einzeln verzeichnet, während die neueren Akten nach den einzelnen Geschäften und bei geringem Wert nach Sachgruppen und Jahrgängen eingetragen werden können.
+1 Aufgrund des Archivplanes ist ein Archivinventar zu erstellen, das die alten und
+wichtigen Akten sowie alle Urkunden, Verträge, Pläne und Bücher einzeln verzeichnet, während die neueren Akten nach den einzelnen Geschäften und bei geringem
+Wert nach Sachgruppen und Jahrgängen eingetragen werden können.
 § 5
-Die älteren Teile der Kanzleiregistratur sind in regelmässigen Zeitabständen im Archiv einzuordnen und das Archivinventar ist jeweilen
-unverzüglich nachzuführen.
+1 Die älteren Teile der Kanzleiregistratur sind in regelmässigen Zeitabständen im Archiv einzuordnen und das Archivinventar ist jeweilen unverzüglich nachzuführen.
 § 6
-Die Ausscheidung wertloser Archivalien und deren Vernichtung hat nach
-den Weisungen des Staatsarchivars zu erfolgen.
+1 Die Ausscheidung wertloser Archivalien und deren Vernichtung hat nach den Weisungen des Staatsarchivars zu erfolgen.
 
-2/1998
+* Änderungstabelle am Schluss des Erlasses
 
 1
 
 131.4
 
-Gemeindearchive – RRV
+Gemeindearchive - RRV
 
 § 7
-Über jede Entnahme, Herausgabe und Rückgabe von Archivalien ist eine
-genaue Kontrolle zu führen. Im Amtsverkehr ist besonders darauf zu
-achten, dass entnommene Archivstücke nicht mit neuen Akten abgelegt,
-sondern an ihrem alten Orte eingereiht werden.
+Über jede Entnahme, Herausgabe und Rückgabe von Archivalien ist eine genaue
+Kontrolle zu führen. Im Amtsverkehr ist besonders darauf zu achten, dass entnommene Archivstücke nicht mit neuen Akten abgelegt, sondern an ihrem alten Orte eingereiht werden.
+1
+
 § 8
-Eine Einsichtnahme in Archivalien zu nichtamtlichen Zwecken ist nur
-zulässig, soweit nicht der Schutz der Sittlichkeit, des religiösen Friedens,
-der privaten Geheimsphäre und des allgemeinen Staatswohles Einschränkungen erfordert. Sofort zugänglich sind nur die Protokolle der Gemeindeversammlungen und der Wahlen und Abstimmungen. Alle anderen
-Archivalien sind erst nach dreissig Jahren benutzbar, sofern nicht ein
-rechtliches Interesse oder die wissenschaftliche Bearbeitung nachgewiesen werden.
+1 Eine Einsichtnahme in Archivalien zu nichtamtlichen Zwecken ist nur zulässig, soweit nicht der Schutz der Sittlichkeit, des religiösen Friedens, der privaten Geheimsphäre und des allgemeinen Staatswohles Einschränkungen erfordert. Sofort zugänglich sind nur die Protokolle der Gemeindeversammlungen und der Wahlen und Abstimmungen. Alle anderen Archivalien sind erst nach dreissig Jahren benutzbar, sofern nicht ein rechtliches Interesse oder die wissenschaftliche Bearbeitung nachgewiesen werden.
 § 9
-Eine Ausleihe an Private ausserhalb der Gemeinde findet nur ausnahmsweise statt. Wichtige Archivalien werden nur an Amtsstellen ausgeliehen, bei denen sie der Gesuchsteller einsehen kann.
-§ 10 1)
-1 Die Gemeindearchive unterstehen der Aufsicht des Departementes für
-Inneres und Volkswirtschaft.
-2 Das Staatsarchiv führt Inspektionen durch, erteilt die notwendigen Weisungen und sorgt für die Ausbildung der Gemeindearchivare. Es ist bei
-den Amtsübergaben der Gemeindeammänner, Ortsvorsteher und Bürgerpräsidenten beizuziehen.
+1 Eine Ausleihe an Private ausserhalb der Gemeinde findet nur ausnahmsweise statt.
+Wichtige Archivalien werden nur an Amtsstellen ausgeliehen, bei denen sie der Gesuchsteller einsehen kann.
+§ 10 *
+1 Die Gemeindearchive unterstehen der Aufsicht des Departementes für Inneres und
+Volkswirtschaft.
+2 Das Staatsarchiv führt Inspektionen durch, erteilt die notwendigen Weisungen und
+sorgt für die Ausbildung der Gemeindearchivare. Es ist bei den Amtsübergaben der
+Gemeindeammänner, Ortsvorsteher und Bürgerpräsidenten beizuziehen.
 § 11
-Durch diese Verordnung werden die Verordnung des Regierungsrates
-über die Bereinigung der Gemeindearchive vom 11. Mai 1861, die Anleitung des Departementes des Innern für die Bereinigung der Gemeindearchive vom 26. Oktober 1861 und die Zirkularweisung des Departements für die inneren Angelegenheiten betreffend die Bereinigung der
-Archivalien aus neuerer Zeit vom 1. September 1863 aufgehoben. Das
-Departement des Innern erlässt die in bezug auf diese Verordnung
-notwendigen neuen Weisungen.
+1 Durch diese Verordnung werden die Verordnung des Regierungsrates über die Bereinigung der Gemeindearchive vom 11. Mai 1861, die Anleitung des Departementes des Innern für die Bereinigung der Gemeindearchive vom 26. Oktober 1861 und
+die Zirkularweisung des Departements für die inneren Angelegenheiten betreffend
+die Bereinigung der Archivalien aus neuerer Zeit vom 1. September 1863 aufgehoben. Das Departement des Innern erlässt die in bezug auf diese Verordnung notwendigen neuen Weisungen.1)
 
 1)
 
 2
 
-Fassung gemäss RRV vom 12. Mai 1992.
+In Kraft getreten am 14. Februar 1948.
 
-2/1998
+131.4
+
+Gemeindearchive - RRV
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 10
+
+Beschluss
+09.02.1948
+12.05.1992
+
+Inkrafttreten
+09.02.1948
+01.06.1992
+
+Änderung
+Erstfassung
+geändert
+
+Amtsblatt
+keine Angabe
+19/1992
+
+3
