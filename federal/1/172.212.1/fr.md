@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20030701-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 8 juillet 2003)
+du 28 juin 2000 (Etat le 20 janvier 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -80,7 +80,6 @@ RS 172.010.1
 1
 
 172.212.1
-
 Art. 2
 
 Chancellerie fédérale et départements
@@ -117,12 +116,15 @@ Offices et autres unités de l’administration fédérale centrale
 Section 1
 Secrétariat général
 Art. 3
-1 Le Secrétariat général exerce les fonctions définies à l’art. 42 LOGA et les fonctions centrales suivantes:
 
+Fonctions3
+
+1 Le Secrétariat général exerce les fonctions définies à l’art. 42 LOGA et les fonc-
+
+tions centrales suivantes:
 a.
 
-soutien du chef de département dans ses fonctions de membre du Conseil
-fédéral et de chef du département;
+soutien du chef de département dans ses fonctions de membre du Conseil fédéral et de chef du département;
 
 b.
 
@@ -134,8 +136,7 @@ recherche d’informations, planification de l’information et communication;
 
 d.
 
-coordination des besoins en matière de ressources, fourniture de services
-logistiques et informatiques;
+coordination des besoins en matière de ressources, fourniture de services logistiques et informatiques;
 
 e.
 
@@ -143,6 +144,8 @@ application du droit, jurisprudence, conseils juridiques et suivi des travaux
 législatifs.
 
 2 Il accomplit en outre les tâches particulières suivantes:
+
+3
 
 2
 
@@ -158,11 +161,20 @@ c.
 
 secrétariat de la Commission fédérale contre le racisme.
 
+Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RS 151.31).
+
 Organisation du Département fédéral de l’intérieur
 
-Section 2
+Art. 3a4
 
 172.212.1
+
+Bureau fédéral de l’égalité pour les personnes handicapées
+
+Le Bureau fédéral de l’égalité pour les personnes handicapées accomplit les tâches
+qui lui incombent en vertu de la loi du 13 décembre 2002 sur l’égalité pour les handicapés5 et de l’ordonnance du 19 novembre 2003 sur l’égalité pour les handicapés6.
+
+Section 2
 
 Dispositions communes aux offices
 
@@ -173,14 +185,17 @@ unités administratives du département les lignes directrices qui servent à l�
 fédérale.
 2 La préparation des actes normatifs fédéraux et des conventions internationales re-
 
-levant de leur propre domaine incombe en principe aux offices; dans le domaine
-international, ils consultent au préalable le Département fédéral des affaires étrangères (DFAE) et le DFE (affaires économiques extérieures).
-3 Dans leur domaine, les offices assument les tâches d’exécution qui leur sont dévolues par la législation fédérale et par les conventions de droit international public.
+levant de leur propre domaine incombe en principe aux offices; dans le domaine international, ils consultent au préalable le Département fédéral des affaires étrangères
+(DFAE) et le DFE (affaires économiques extérieures).
+3 Dans leur domaine, les offices assument les tâches d’exécution qui leur sont dévo-
+
+lues par la législation fédérale et par les conventions de droit international public.
 4 Dans l’accomplissement de leurs tâches et dans le cadre des objectifs de la Suisse
+
 en matière de politique extérieure, les offices, après entente avec le DFAE, le DFE
-(affaires économiques extérieures) et, le cas échéant, d’autres départements ou
-offices, représentent la Suisse au sein d’organisations internationales et participent
-aux travaux de groupes d’experts nationaux et internationaux ainsi qu’à l’élaboration et à l’application de conventions internationales.
+(affaires économiques extérieures) et, le cas échéant, d’autres départements ou offices, représentent la Suisse au sein d’organisations internationales et participent aux
+travaux de groupes d’experts nationaux et internationaux ainsi qu’à l’élaboration et à
+l’application de conventions internationales.
 
 Section 3
 
@@ -195,6 +210,10 @@ Bureau fédéral de l’égalité entre femmes et hommes
 pétente pour toutes les questions relevant de l’égalité entre les sexes.
 2 Il poursuit notamment les objectifs suivants:
 
+4
+5
+6
+
 a.
 
 lutter contre toute forme de discrimination directe ou indirecte entre les
@@ -204,6 +223,16 @@ b.
 
 encourager et garantir l’égalité entre les sexes dans tous les domaines de la
 vie.
+
+Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RS 151.31).
+RS 151.3
+RS 151.31
+
+3
+
+172.212.1
+
+Chancellerie fédérale et départements
 
 3 Dans ce cadre, le BFEG exerce les fonctions suivantes:
 
@@ -222,18 +251,12 @@ c.
 informer et sensibiliser l’opinion publique en participant à des projets d’importance nationale ou internationale, en organisant des colloques, en éditant
 des publications et en gérant un centre de documentation;
 
-3
-
-172.212.1
-
-Chancellerie fédérale et départements
-
 4 Il accomplit en outre les tâches particulières suivantes:
 
 a.
 
 examiner les demandes d’aides financières prévues par la loi fédérale du
-24 mars 1995 sur l’égalité entre femmes et hommes3 et surveiller la mise en
+24 mars 1995 sur l’égalité entre femmes et hommes7 et surveiller la mise en
 œuvre des programmes d’encouragement;
 
 b.
@@ -242,8 +265,8 @@ b.
 féminines.
 
 5 L’Office fédéral du personnel est compétent pour les questions d’égalité entre
-femmes et hommes au sein de l’administration fédérale.
 
+femmes et hommes au sein de l’administration fédérale.
 Art. 6
 
 Office fédéral de la culture
@@ -262,6 +285,10 @@ b.
 conserver et entretenir le patrimoine culturel, encourager les échanges culturels en Suisse et avec l’étranger ainsi que la compréhension entre les communautés linguistiques et culturelles.
 
 3 Dans ce cadre, l’OFC exerce les fonctions suivantes:
+
+7
+
+4
 
 a.
 
@@ -283,17 +310,19 @@ d.
 
 réglementer le transfert des biens culturels;
 
+RS 151.1
+
+Organisation du Département fédéral de l’intérieur
+
 e.
+
+172.212.1
 
 gérer et encourager les institutions qui ont pour mission de collecter, conserver, exploiter ou rendre accessibles les biens culturels.
 
 4 Il accomplit en outre les tâches particulières suivantes:
 
 a.
-
-3
-
-4
 
 participer à l’élaboration et à la mise en œuvre de la politique en faveur de la
 jeunesse;
@@ -306,13 +335,7 @@ c.
 
 soutenir la minorité culturelle des Yéniches.
 
-RS 151.1
-
-Organisation du Département fédéral de l’intérieur
-
 Art. 7
-
-172.212.1
 
 Archives fédérales
 
@@ -352,8 +375,7 @@ compétence;
 
 d.
 
-déterminer la valeur archivistique des documents en se fondant sur leur
-valeur historique et scientifique;
+déterminer la valeur archivistique des documents en se fondant sur leur valeur historique et scientifique;
 
 e.
 
@@ -377,9 +399,14 @@ b.
 
 fournir des prestations tenant compte des besoins des régions géographiques
 et linguistiques et collaborer avec les autres services fédéraux ainsi qu’avec
+5
+
+172.212.1
+
+Chancellerie fédérale et départements
+
 les institutions nationales (notamment les cantons, les communes, les hautes
 écoles, l’armée et la Centrale nationale d’alarme) et internationales.
-
 3 Dans ce cadre, MétéoSuisse exerce les fonctions suivantes:
 
 a.
@@ -391,12 +418,6 @@ b.
 
 mettre à la disposition du service de la navigation aérienne des informations
 de météorologie aéronautique;
-
-5
-
-172.212.1
-
-Chancellerie fédérale et départements
 
 c.
 
@@ -416,8 +437,8 @@ Office fédéral de la santé publique
 
 1 L’Office fédéral de la santé publique (OFSP) est l’autorité compétente en matière
 
-de santé humaine et de politique nationale de la santé; il est en charge de la collaboration de la Suisse à la politique internationale de la santé et des domaines de la
-protection des consommateurs qui lui ont été délégués.
+de santé humaine et de politique nationale de la santé; il est en charge de la collaboration de la Suisse à la politique internationale de la santé, de la sécurité sociale dans
+le domaine de la maladie et des accidents et des domaines de la protection des consommateurs qui lui ont été délégués.8
 2 Il poursuit notamment les objectifs suivants:
 
 a.
@@ -437,17 +458,35 @@ sur les questions concernant la santé et l’évolution de cette dernière;
 
 d.
 
-protéger les consommateurs contre les fraudes dans son domaine d’activité.
+protéger les consommateurs contre les fraudes dans son domaine d’activité;
 
+e.9 garantir et développer durablement la sécurité sociale en ce qui concerne les
+conséquences de la maladie et des accidents;
+f.10 garantir à l’ensemble de la population l’accès à des soins médicaux complets
+et de bonne qualité, à des coûts qui restent supportables.
 3 Dans ce cadre, l’OFSP exerce les fonctions suivantes:
-
-6
 
 a.
 
-participer à la préparation et à l’élaboration des actes normatifs concernant
-la santé publique; surveiller et coordonner leur exécution, notamment dans
-les domaines suivants:
+8
+9
+10
+
+6
+
+participer à la préparation et à l’élaboration des actes normatifs concernant la
+santé publique et la sécurité sociale pour ce qui est des conséquences de la
+
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+Introduite par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+
+Organisation du Département fédéral de l’intérieur
+
+172.212.1
+
+maladie et des accidents; surveiller et coordonner leur exécution, notamment
+dans les domaines suivants: 11
 1. la lutte contre les maladies transmissibles, les maladies très répandues
 ou particulièrement dangereuses, et plus particulièrement la prévention
 des dépendances ainsi que les mesures de surveillance dans ce domaine,
@@ -456,23 +495,16 @@ des dépendances ainsi que les mesures de surveillance dans ce domaine,
 4. les denrées alimentaires, sous réserve de la compétence l’Office vétérinaire fédéral (OVF), ainsi que les produits thérapeutiques, les stupéfiants, les organismes, les produits chimiques et les objets susceptibles
 de constituer un danger pour la santé,
 5. la formation, la formation postgrade et la formation continue dans les
+filières médicales universitaires,
+6.12 assurance-maladie et assurance-accidents;
+b.13 piloter la recherche dans le domaine sanitaire, dans les domaines de
+l’assurance-maladie et de l’assurance-accidents, et dans les domaines de la
+formation, de la formation postgrade et de la formation continue dans les
 filières médicales universitaires;
-
-b.
-
-piloter la recherche dans le domaine sanitaire et la recherche liée à la formation, à la formation postgrade et à la formation continue dans les filières médicales universitaires;
-
-c.
-
-participer au pilotage de processus importants en matière de politique de la
-santé et à l’élaboration des bases nécessaires à cet égard;
-
-d.
-
-fournir des informations sur la protection de la santé et des consommateurs;
-
-Organisation du Département fédéral de l’intérieur
-
+c.14 participer au pilotage de processus importants en matière de politique de la
+santé et de politique sociale et à l’élaboration des bases nécessaires à cet
+égard;
+d.15 fournir des informations sur la protection de la santé, des assurés et des consommateurs;
 e.
 
 étudier les effets des mesures législatives et autres sur la santé;
@@ -483,8 +515,6 @@ assurer une collaboration active sur le plan international.
 
 Art. 10
 
-172.212.1
-
 Office fédéral de la statistique
 
 1 L’Office fédéral de la statistique (OFS) est l’autorité compétente en matière de sta-
@@ -493,6 +523,13 @@ tistique officielle suisse.
 2 Il poursuit notamment les objectifs suivants de manière indépendante sur le plan
 
 technique et selon des principes scientifiques:
+
+11
+12
+13
+14
+15
+
 a.
 
 produire et diffuser des résultats statistiques représentatifs sur l’état et
@@ -503,7 +540,18 @@ b.
 
 fournir les informations statistiques nécessaires au débat public, aux processus décisionnels politiques et économiques, à la planification et à l’évaluation de l’Etat et de la société ainsi qu’à la recherche;
 
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+Introduit par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+
+7
+
+172.212.1
 c.
+
+Chancellerie fédérale et départements
 
 coordonner et harmoniser la statistique officielle de la Confédération, des
 cantons et des communes.
@@ -546,18 +594,9 @@ Office fédéral des assurances sociales
 tière de sécurité sociale.
 2 Il poursuit notamment les objectifs suivants:
 
-a.
-
-garantir la sécurité sociale, en particulier en ce qui concerne les conséquences de la vieillesse, de l’invalidité, de la maladie, des accidents et du décès
-du soutien de famille ainsi que la perte de gain des personnes devant effectuer le service militaire, le service civil ou la protection civile, à l’exclusion
-de l’assurance militaire et de l’assurance-chômage;
-
-7
-
-172.212.1
-
-Chancellerie fédérale et départements
-
+a.16 garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de
+gain des personnes devant effectuer le service militaire, le service civil ou la
+protection civile.
 b.
 
 développer durablement les assurances sociales en tenant compte de la conjoncture économique et sociale et de son évolution;
@@ -569,8 +608,7 @@ jeunes et de la maternité;
 
 d.
 
-garantir à l’ensemble de la population l’accès à des soins médicaux complets
-et de bonne qualité, à des coûts qui restent supportables;
+... 17
 
 e.
 
@@ -578,20 +616,31 @@ s’employer à réaliser un équilibre social entre les catégories ayant des c
 
 3 Dans ce cadre, l’OFAS exerce les fonctions suivantes:
 
+16
+17
+
+8
+
 a.
 
-préparer les décisions visant à assurer une politique cohérente des assurances sociales dans les domaines relevant de sa compétence et les mettre en
-œuvre;
+préparer les décisions visant à assurer une politique cohérente des assurances
+sociales dans les domaines relevant de sa compétence et les mettre en œuvre;
 
 b.
 
 préparer pour les instances politiques les bases décisionnelles et la documentation nécessaires sur la sécurité sociale et encourager les recherches en
 la matière;
 
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+Abrogée par le ch. I de l’O du 15 déc. 2003 (RO 2003 5009).
+
+Organisation du Département fédéral de l’intérieur
+
+172.212.1
+
 c.
 
-fournir des conseils et des informations dans le domaine des assurances
-sociales;
+fournir des conseils et des informations dans le domaine des assurances sociales;
 
 d.
 
@@ -604,28 +653,21 @@ Art. 12
 
 Office fédéral de l’assurance militaire
 
-1 L’Office fédéral de l’assurance militaire (OFAM)
+1 L’Office fédéral de l’assurance militaire (OFAM) est l’autorité compétente en ma-
 
-est l’autorité compétente en
-
-matière d’assurance militaire.
+tière d’assurance militaire.
 2 Il poursuit notamment les objectifs suivants:
 
 a.
 
 garantir la couverture d’assurance prévue par la loi fédérale du 19 juin 1992
-sur l’assurance militaire4;
+sur l’assurance militaire18;
 
 b.
 
 encourager la réadaptation des personnes couvertes par l’assurance militaire.
 
 3 Dans ce cadre, l’OFAM exerce les fonctions suivantes:
-
-4
-5
-
-8
 
 a.
 
@@ -638,12 +680,7 @@ effets de celle-ci.
 
 c.
 
-...5
-
-RS 833.1
-Abrogée par le ch. I de l'O du 25 juin 2003 (RO 2003 1879).
-
-Organisation du Département fédéral de l’intérieur
+...19
 
 Section 4
 
@@ -653,24 +690,36 @@ Art. 13
 
 Objectifs du Groupement de la science et de la recherche
 
-172.212.1
-
 1 Le Groupement de la science et de la recherche (GSR) se compose du Secrétariat
 
 d’Etat (art. 14) et de l’Office fédéral de l’éducation et de la science (OFES, art. 15);
-le Conseil des écoles polytechniques fédérales (Conseil des EPF, art. 16) lui est rattaché.
-2 Le
+le domaine des EPF (art. 16) lui est rattaché.20
+2 Le GSR traite, en collaboration avec les autres services fédéraux concernés, no-
 
-GSR traite, en collaboration avec les autres services fédéraux concernés,
-notamment l’Office fédéral de la formation et de la technologie (OFFT), toutes les
+tamment l’Office fédéral de la formation et de la technologie (OFFT), toutes les
 questions relevant de la politique nationale et internationale en matière de science,
 de recherche, d’éducation et d’enseignement universitaire.
 3 Il poursuit notamment les objectifs suivants:
 
 a.
 
+18
+19
+20
+
 promouvoir l’excellence et l’efficacité de la recherche, de l’enseignement et
 des prestations de service dans les universités suisses et les écoles polytechniques fédérales;
+
+RS 833.1
+Abrogée par le ch. I de l’O du 25 juin 2003 (RO 2003 1879).
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 19 nov. 2003 sur le domaine des
+EPF, en vigueur depuis le 1er janv. 2004 (RS 414.110.3).
+
+9
+
+172.212.1
+
+Chancellerie fédérale et départements
 
 b.
 
@@ -684,9 +733,7 @@ supérieur et de recherche;
 
 d.
 
-développer le secteur de l’enseignement supérieur et de la recherche en
-visant une répartition claire des tâches, le resserrement des liens entre les
-hautes écoles et une coopération étroite;
+développer le secteur de l’enseignement supérieur et de la recherche en visant une répartition claire des tâches, le resserrement des liens entre les hautes écoles et une coopération étroite;
 
 e.
 
@@ -697,10 +744,9 @@ Art. 14
 Secrétariat d’Etat
 
 1 Le Secrétariat d’Etat est dirigé par le secrétaire d’Etat.
-2 Le
-
-secrétaire d’Etat exerce les fonctions suivantes, conformément à l’art. 46
+2 Le secrétaire d’Etat exerce les fonctions suivantes, conformément à l’art. 46
 OLOGA:
+
 a.
 
 diriger le secteur de la politique de la science, de la recherche et de l’enseignement universitaire;
@@ -715,23 +761,18 @@ c.
 représenter le chef de département dans ce domaine sur les plans interne et
 externe;
 
-d.
-
-assurer la coordination entre le département et le Conseil des EPF (art. 16);
-
+d.21 assurer la coordination entre le département et le domaine des EPF (art. 16);
 e.
 
 coordonner les activités liées à la politique de la science, de la recherche, de
-la formation et de l’enseignement universitaire au sein du département et
-entre les départements.
+la formation et de l’enseignement universitaire au sein du département et entre les départements.
 
-9
+3 Le Secrétaire d’Etat exerce en outre les fonctions suivantes:22
 
-172.212.1
+21
+22
 
-Chancellerie fédérale et départements
-
-3 Le Secrétariat d’Etat exerce en outre les fonctions suivantes:
+10
 
 a.
 
@@ -751,12 +792,18 @@ d.
 
 s’occuper de la coopération à l’échelle internationale et la coordination interdépartementale dans le domaine spatial;
 
-e.
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 19 nov. 2003 sur le domaine des
+EPF, en vigueur depuis le 1er janv. 2004 (RS 414.110.3).
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 19 nov. 2003 sur le domaine des
+EPF, en vigueur depuis le 1er janv. 2004 (RS 414.110.3).
 
-servir d’interlocuteur au Conseil des EPF (art. 16) pour les affaires relevant
-de la politique suisse de la science et pour les questions concernant la gestion du Conseil des EPF par le Conseil fédéral et le département; préparer le
+Organisation du Département fédéral de l’intérieur
+
+172.212.1
+
+e.23 servir d’interlocuteur au domaine des EPF (art. 16) pour les affaires relevant
+de la politique suisse de la science et pour les questions concernant la gestion du domaine des EPF par le département et le Conseil fédéral; préparer le
 mandat de prestations et en contrôler la mise en œuvre;
-
 f.
 
 servir d’interlocuteur aux institutions scientifiques nationales pour les questions relevant de la politique de la science, de la recherche et de l’enseignement universitaire.
@@ -771,14 +818,11 @@ de la Confédération pour les questions nationales et internationales relevant 
 l’éducation en général et de la formation universitaire ainsi que de la recherche.
 2 Dans le cadre des objectifs énoncés à l’art. 13, il exerce les fonctions suivantes:
 
-10
-
 a.
 
 préparer et mettre en œuvre la politique dans les secteurs de la science, de la
-recherche, de l’enseignement universitaire et de l’éducation; préparer
-notamment les contrats et les mandats de prestations et en contrôler la mise
-en œuvre;
+recherche, de l’enseignement universitaire et de l’éducation; préparer notamment les contrats et les mandats de prestations et en contrôler la mise en
+œuvre;
 
 b.
 
@@ -798,30 +842,31 @@ encourager les contacts scientifiques au niveau international; défendre en
 particulier les intérêts de la Suisse au sein des organisations scientifiques et
 des programmes de coopération internationaux.
 
-Organisation du Département fédéral de l’intérieur
-
 Chapitre 3
 
 Unités de l’administration fédérale décentralisée
 
-Art. 16
+Art. 1624
 
-Conseil des écoles polytechniques fédérales
+Domaine des EPF
+
+Le domaine des EPF participe à la politique fédérale de l’enseignement supérieur, de
+la recherche et de la technologie.
+
+23
+24
+
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 19 nov. 2003 sur le domaine des
+EPF, en vigueur depuis le 1er janv. 2004 (RS 414.110.3).
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 19 nov. 2003 sur le domaine des
+EPF, en vigueur depuis le 1er janv. 2004 (RS 414.110.3).
+
+11
 
 172.212.1
+Art. 16a25
 
-1 Le Conseil des EPF est subordonné au département.
-2 Il garantit l’excellence de l’enseignement, de la recherche et des prestations en
-comparaison internationale et assure la collaboration des institutions du domaine des
-EPF avec d’autres institutions suisses et étrangères d’enseignement universitaire et
-de recherche.
-3 Dans ce cadre, il participe à la définition de la politique de la Confédération en
-matière d’enseignement universitaire, de recherche et de technologie et la met en
-œuvre dans le domaine des EPF.
-4 La composition, la mission et les compétences du Conseil des EPF sont réglées
-dans la loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales6.
-
-Art. 16a7
+Chancellerie fédérale et départements
 
 Swissmedic, Institut suisse des produits thérapeutiques
 
@@ -831,10 +876,11 @@ Institut suisse des produits thérapeutiques (institut), est l’autorité
 chargée de l’autorisation de mise sur le marché, du contrôle de la fabrication et de la
 qualité ainsi que de la surveillance du marché des produits thérapeutiques. L’institut
 est subordonné au département.
+
 2 Les tâches, le mandat et le contrat de prestations, l’organisation et les compétences
 
-de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques8 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
-suisse des produits thérapeutiques9.
+de l’institut sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques26 et par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
+suisse des produits thérapeutiques27.
 
 Chapitre 4
 
@@ -850,41 +896,44 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes10 est abrogée.
-
-6
-7
-8
-9
-10
-
-RS 414.110
-Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
-des produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.216).
-RS 812.21
-RS 812.216
-[RO 1988 408]
-
-11
-
-172.212.1
-
+hommes28 est abrogée.
 Art. 19
-
-Chancellerie fédérale et départements
 
 Modification du droit en vigueur
 
 Les actes législatifs ci-dessous sont modifiés comme suit:
 1. Ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements
-et des offices11
+et des offices29
 Section 3 (art. 4 et 5)
 Abrogée
-2. Ordonnance du 28 mars 1990 sur la délégation de compétences12
+
+25
+26
+27
+28
+29
+
+12
+
+Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
+des produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.216).
+RS 812.21
+RS 812.216
+[RO 1988 408]
+[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366
+art. 31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3 291
+annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267 art. 32
+let. a]
+
+Organisation du Département fédéral de l’intérieur
+
+172.212.1
+
+2. Ordonnance du 28 mars 1990 sur la délégation de compétences30
 Section 2 (art. 5 à 8)
 Abrogée
 3. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration13
+l’administration31
 Annexe
 ...
 Art. 20
@@ -893,17 +942,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-11
+30
+31
 
-12
-13
-
-12
-
-[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366
-art. 31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3
-291 annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267
-art. 32 let. a]
 [RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 243 annexe ch. 4
 291 annexe ch. II 3 1239 art. 12 ch. 2 1837 art. 19 ch. 2. RO 2001 267 art. 32 let.c]
 RS 172.010.1. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+
+13
+
+172.212.1
+
+14
+
+Chancellerie fédérale et départements
