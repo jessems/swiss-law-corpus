@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordinanza del 28 maggio 1997 sull'approntamento delle prove d'origine"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020501-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’approntamento delle prove d’origine
 
 632.411.3
 
-del 28 maggio 1997 (Stato 7 maggio 2002)
+del 28 maggio 1997 (Stato 17 giugno 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 capoverso 2 della legge federale sulle dogane1;
@@ -333,8 +333,8 @@ k.
 Accordo del 29 marzo 199320 tra gli Stati dell’AELS e la Repubblica di
 Bulgaria; protocollo B;
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001 (RU 2001 3376). Aggiornato giusta il
-n. III 1 dell'O del 15 giu. 2001, in vigore dal 1°mag. 2002 (RU 2002 740).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2003
+1594).
 RS 0.632.31
 RS 0.632.401
 RS 0.632.401.3
@@ -343,7 +343,8 @@ RS 0.632.317.411. Nuova versione secondo il protocollo di successione della Repu
 slovacca del 19 aprile 1993 all’Accordo tra gli Stati dell’AELS e la Repubblica federativa
 ceca e slovacca (RS 0.632.317.411.11).
 RS 0.632.317.411. Nuova versione secondo il protocollo di successione della Repubblica
-ceca del 19 aprile 1993 all’Accordo tra gli Stati dell’AELS e la Repubblica federativa ceca e slovacca (RS 0.632.317.411.21).
+ceca del 19 aprile 1993 all’Accordo tra gli Stati dell’AELS e la Repubblica federativa
+ceca e slovacca (RS 0.632.317.411.21).
 RS 0.632.314.491
 RS 0.632.316.631
 RS 0.632.316.491
@@ -356,8 +357,9 @@ RS 0.632.312.141
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Accordo del 12 gennaio 199421 tra il Governo svizzero da una parte, il Governo della Danimarca ed il Governo autonomo delle Isole Färöer dall’altra,
-sul libero scambio tra la Svizzera e le Isole Färöer; protocollo n. 3;
+Accordo del 12 gennaio 199421 tra il Governo svizzero da una parte, il
+Governo della Danimarca ed il Governo autonomo delle Isole Färöer
+dall’altra, sul libero scambio tra la Svizzera e le Isole Färöer; protocollo n. 3;
 
 l.
 
@@ -375,6 +377,7 @@ Slovenia; protocollo B;
 29
 30
 31
+32
 
 6
 
@@ -393,7 +396,7 @@ Accordo in forma di scambio di lettere del 10 maggio 199625 tra la Confederazion
 
 q.
 
-Accordo dell’8 dicembre 199526 tra gli Stati dell’AELS e la Repubblica di
+Accordo del 7 dicembre 199526 tra gli Stati dell’AELS e la Repubblica di
 Lettonia; protocollo B;
 
 r.
@@ -418,26 +421,27 @@ v.
 Accordo in forma di scambio di lettere del 19 giugno 199731 tra la Confederazione Svizzera e il Regno del Marocco relativo al commercio di prodotti
 agricoli; allegato III;
 
-RS 0.632.313.141
-FF 1996 I 702
-FF 1996 I 720
-FF 1997 II 111
-FF 1997 II 129
-FF 1997 II 138
-FF 1997 II 156
-FF 1997 II 158
-FF 1997 II 177
-FF 1998 706
-FF 1998 723
-
-Approntamento delle prove d’origine
-
-632.411.3
-
 w.
 
 Accordo interinale del 30 novembre 199832 tra gli Stati dell’AELS e l’OLP,
 per conto dell’Autorità palestinese; protocollo B;
+
+RS 0.632.313.141
+FF 1996 I 702
+FF 1996 I 720
+RS 0.632.313.341
+RS 0.632.313.341
+RS 0.632.314.871.2
+RS 0.632.314.871.2
+RS 0.632.315.162
+RS 0.632.315.162
+FF 1998 706
+FF 1998 723
+FF 1999 1085
+
+Approntamento delle prove d’origine
+
+632.411.3
 
 x.
 
@@ -461,9 +465,12 @@ ad. Accordo in forma di scambio di lettere del 21 giugno 200139 tra la Confedera
 ae. Accordo del 19 giugno 200040 tra gli Stati dell’AELS e la Repubblica di
 Macedonia; protocollo B;
 af. Accordo in forma di scambio di lettere del 19 giugno 200041 tra la Confederazione Svizzera e la Repubblica di Macedonia relativo al commercio di
-prodotti agricoli; allegato III.
+prodotti agricoli; allegato III;
+ag. Accordo del 26 giugno 200242 tra gli Stati dell’AELS e la Repubblica di
+Singapore; allegato I;
+ah. Accordo agricolo del 26 giugno 200243 tra la Confederazione Svizzera e la
+Repubblica di Singapore; allegato III;
 
-32
 33
 34
 35
@@ -473,17 +480,20 @@ prodotti agricoli; allegato III.
 39
 40
 41
+42
+43
 
-FF 1999 1085
 FF 1999 1120
 FF 2001 1633
 FF 2001 1695
-FF 2002 1242
-FF 2002 1242
-FF 2002 1173
-FF 2002 1173
+RS 0.632.312.911
+RS 0.632.312.911
+FF 2002 1182
+FF 2002 1217
 FF 2001 859
 FF 2001 893
+FF 2002 5986
+FF 2002 6055
 
 7
 

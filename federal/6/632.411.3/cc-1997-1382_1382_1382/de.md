@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Verordnung vom 28. Mai 1997 über die Ausstellung von Ursprungsnachweisen"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020501-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 632.411.3
 
-vom 28. Mai 1997 (Stand am 7. Mai 2002)
+vom 28. Mai 1997 (Stand am 17. Juni 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 Absatz 2 des Zollgesetzes1
@@ -237,7 +237,8 @@ Art. 14
 
 Änderung bisherigen Rechts
 
-Der Anhang (Gebührentarif) zur Verordnung vom 22. August 19848 über die Gebühren der Zollverwaltung wird wie folgt geändert:
+Der Anhang (Gebührentarif) zur Verordnung vom 22. August 19848 über die
+Gebühren der Zollverwaltung wird wie folgt geändert:
 Ziffern 103 und 104
 ...
 Art. 15
@@ -298,8 +299,7 @@ der Türkei; Protokoll B zum Abkommen;
 
 d.
 
-Abkommen vom 20. März 199214 zwischen den EFTA-Staaten und der
-Slowakischen Republik; Protokoll B zum Abkommen;
+Abkommen vom 20. März 199214 zwischen den EFTA-Staaten und der Slowakischen Republik; Protokoll B zum Abkommen;
 
 e.
 
@@ -331,18 +331,18 @@ k.
 Abkommen vom 29. März 199320 zwischen den EFTA-Staaten und der
 Republik Bulgarien; Protokoll B zum Abkommen;
 
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001 (AS 2001 3376). Bereinigt gemäss Ziff.
-III 1 der V vom 15. Juni 2001, in Kraft seit 1. Mai 2002 (AS 2002 740).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2003 1594).
 SR 0.632.31
 SR 0.632.401
 SR 0.632.401.3
 SR 0.632.317.631
 SR 0.632.317.411. Neue Fassung gemäss Prot. vom 19. April 1993 betreffend die
-Nachfolge der Slowakischen Republik im Abkommen zwischen den EFTA-Staaten
-und der CSFR (SR 0.632.317.411.11)
+Nachfolge der Slowakischen Republik im Abk. zwischen den EFTA-Staaten und der
+CSFR (SR 0.632.317.411.11).
 SR 0.632.317.411. Neue Fassung gemäss Prot. vom 19. April 1993 betreffend die
-Nachfolge der Tschechischen Republik im Abkommen zwischen den EFTA-Staaten
-und der CSFR (SR 0.632.317.411.21)
+Nachfolge der Tschechischen Republik im Abk. zwischen den EFTA-Staaten und der
+CSFR (SR 0.632.317.411.21).
 SR 0.632.314.491
 SR 0.632.316.631
 SR 0.632.316.491
@@ -409,7 +409,7 @@ Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
 
 s.
 
-Abkommen vom 8. Dezember 199528 zwischen den EFTA-Staaten und der
+Abkommen vom 7. Dezember 199528 zwischen den EFTA-Staaten und der
 Republik Litauen; Protokoll B zum Abkommen;
 
 t.
@@ -437,12 +437,12 @@ und der PLO, handelnd zu Gunsten der Palästinensischen Behörde; Protokoll B zu
 SR 0.632.313.141
 BBl 1996 I 837
 BBl 1996 I 855
-BBl 1997 II 152
-BBl 1997 II 173
-BBl 1997 II 182
-BBl 1997 II 201
-BBl 1997 II 203
-BBl 1997 II 222
+SR 0.632.313.341
+SR 0.632.313.341
+SR 0.632.314.871.2
+SR 0.632.314.871.2
+SR 0.632.315.162
+SR 0.632.315.162
 BBl 1998 979
 BBl 1998 999
 BBl 1999 1293
@@ -463,8 +463,9 @@ Abkommen;
 
 z.
 
-Landwirtschaftsabkommen vom 27. November 200035 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten;
-Anhang III zum Abkommen;
+Landwirtschaftsabkommen vom 27. November 200035 zwischen der
+Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen
+Staaten; Anhang III zum Abkommen;
 
 aa. Abkommen vom 21. Juni 200136 zwischen den EFTA-Staaten und der
 Republik Kroatien; Annex III zum Abkommen;
@@ -481,6 +482,10 @@ Republik Mazedonien; Protokoll B zum Abkommen;
 af. Vereinbarung in Form eines Briefwechsels vom 19. Juni 200041 zwischen
 der Schweizerischen Eidgenossenschaft und der Reupblik Mazedonien über
 Abmachungen im Agrarbereich; Anhang III zur Vereinbarung.
+ag. Abkommen vom 26. Juni 200242 zwischen den EFTA-Staaten und der
+Republik Singapur; Anhang I zum Abkommen;
+ah. Landwirtschaftsabkommen vom 26. Juni 200243 zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur; Anhang III zum
+Abkommen.
 
 33
 34
@@ -491,16 +496,20 @@ Abmachungen im Agrarbereich; Anhang III zur Vereinbarung.
 39
 40
 41
+42
+43
 
 BBl 1999 1331
 BBl 2001 1872
 BBl 2001 1938
-BBl 2002 1379
-BBl 2002 1421
+SR 0.632.312.911
+SR 0.632.312.911
 BBl 2002 1307
 BBl 2002 1344
 BBl 2001 977
 BBl 2001 1014
+BBl 2002 6725
+BBl 2002 6798
 
 7
 
