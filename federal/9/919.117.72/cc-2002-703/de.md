@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Ausdehnung der Selbsthilfemassnahmen
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und Produzentenorganisationen)
-vom 30. Oktober 2002 (Stand am 24. Dezember 2002)
+vom 30. Oktober 2002 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -47,8 +47,7 @@ Ausarbeitung von bundesrechtskonformen Standardverträgen und Handelsusanzen;
 
 e.
 
-Anpassung der Produktion und des Angebots an die Erfordernisse des
-Marktes;
+Anpassung der Produktion und des Angebots an die Erfordernisse des Marktes;
 
 f.
 
@@ -84,7 +83,9 @@ Landwirtschaft
 3 Die Massnahmen nach Absatz 2 Buchstabe b und c müssen von einer Branchen-
 
 organisation oder, wenn keine Branchenorganisation existiert, von einer Produzentenorganisation beschlossen werden.
-4 Erzeugnisse, die von den Produzentinnen und Produzenten direkt an den Endverbraucher für dessen Haushalt verkauft werden, sind den Selbsthilfemassnahmen
+4 Erzeugnisse, die von den Produzentinnen und Produzenten direkt an den End-
+
+verbraucher für dessen Haushalt verkauft werden, sind den Selbsthilfemassnahmen
 nicht unterworfen.
 
 2. Abschnitt: Branchen- und Produzentenorganisationen
@@ -96,10 +97,11 @@ Rechtsform
 
 massnahmen stellen, wenn sie ein körperschaftlich organisierter Zusammenschluss
 von Personen ist und die Bedingungen von Artikel 8 LwG erfüllt.
-2 Eine Produzentenorganisation kann ein Begehren um Ausdehnung von Selbsthilfemassnahmen stellen, wenn sie ein körperschaftlich organisierter Zusammenschluss
+2 Eine Produzentenorganisation kann ein Begehren um Ausdehnung von Selbsthil-
+
+femassnahmen stellen, wenn sie ein körperschaftlich organisierter Zusammenschluss
 von Produzenten oder Produzentengemeinschaften ist. Eine Produzentengemeinschaft ist eine Gruppe von Bewirtschaftern, die das gleiche Produkt oder die gleiche
 Produktegruppe herstellen.
-
 Art. 3
 
 Vertretung des Produkts
@@ -127,8 +129,8 @@ Ausdehnungsbegehren gestellt wird;
 
 c.
 
-die Regionen, in denen das Produkt oder die Produktegruppe produziert
-oder verarbeitet wird, in der Organisation angemessen vertreten sind;
+die Regionen, in denen das Produkt oder die Produktegruppe produziert oder
+verarbeitet wird, in der Organisation angemessen vertreten sind;
 
 d.
 
@@ -154,8 +156,8 @@ des Produkts oder der Produktegruppe produzieren;
 
 b.
 
-ihr mindestens 60 Prozent derjenigen Bewirtschafterinnen bzw. Bewirtschafter angeschlossen sind, die von der Selbsthilfemassnahme betroffen
-sind, für die ein Ausdehnungsbegehren gestellt wird;
+ihr mindestens 60 Prozent derjenigen Bewirtschafterinnen bzw. Bewirtschafter angeschlossen sind, die von der Selbsthilfemassnahme betroffen sind, für
+die ein Ausdehnungsbegehren gestellt wird;
 
 c.
 
@@ -169,9 +171,7 @@ der Organisation persönlich in der Produktion des Produkts oder der Produktegru
 
 e.
 
-die Vertreter an der Versammlung der Produzentenorganisation von der
-Versammlung ihrer Gemeinschaft oder von der Gesamtheit der Mitglieder
-ernannt werden.
+die Vertreter an der Versammlung der Produzentenorganisation von der Versammlung ihrer Gemeinschaft oder von der Gesamtheit der Mitglieder ernannt werden.
 
 Art. 6
 
@@ -204,7 +204,8 @@ deren Ausdehnung.
 men auf den Stufen Produktion, Verarbeitung und gegebenenfalls Handel.
 4 Vereinigt ein Betrieb zwei Drittel oder mehr der Stimmberechtigten seiner Stufe
 
-auf sich, werden die Stimmen der übrigen Stimmenden derselben Stufe ebenfalls berücksichtigt.
+auf sich, werden die Stimmen der übrigen Stimmenden derselben Stufe ebenfalls
+berücksichtigt.
 
 3
 
@@ -244,13 +245,12 @@ Massnahme klar dargelegt und auf jeder Stufe mit Zweidrittelmehrheit genehmigt w
 e.
 
 detaillierte Beschreibung der Umsetzung, der Finanzierung und der Kontrolle der Massnahme, insbesondere der Art und Weise, wie die Organisation
-die Direktverkäufe zu berücksichtigen gedenkt, die der Massnahme nicht
-unterworfenen sind;
+die Direktverkäufe zu berücksichtigen gedenkt, die der Massnahme nicht unterworfenen sind;
 
 f.
 
-Budget und genaue Beschreibung der Mittelzuteilung, wenn die Ausdehnung die Finanzierung einer Selbsthilfemassnahme nach Artikel 1 Absatz 1
-Buchstabe f zum Gegenstand hat.
+Budget und genaue Beschreibung der Mittelzuteilung, wenn die Ausdehnung
+die Finanzierung einer Selbsthilfemassnahme nach Artikel 1 Absatz 1 Buchstabe f zum Gegenstand hat.
 
 Art. 9
 
@@ -261,6 +261,7 @@ Veröffentlichung der Begehren
 eingereichten Begehren um Ausdehnung einer Massnahme im Schweizerischen
 Handelsamtsblatt.
 2 Jedermann kann dem Bundesamt binnen 30 Tagen nach der Veröffentlichung eines
+
 Begehrens seine Stellungnahme dazu übermitteln.
 
 4
@@ -324,8 +325,11 @@ Durchführung der Massnahmen
 Massnahmen.
 2 Sie stellen den Nichtmitgliedern die Beiträge in Rechnung.
 3 Betriebe oder Organisationen können beim Vollzug mitwirken.
-4 Die Branchen- und Produzentenorganisationen verfügen die Durchführung der
+4 Die
+
+Branchen- und Produzentenorganisationen verfügen die Durchführung der
 Massnahmen, wenn die Betroffenen diese nicht ausführen. Sie verfügen die Beiträge, wenn die Betroffenen dies verlangen.
+
 5 In den Anhängen ist festgelegt, ob die Branchen- und Produzentenorganisationen
 
 Verwaltungsmassnahmen treffen können.
@@ -333,7 +337,6 @@ Verwaltungsmassnahmen treffen können.
 5
 
 919.117.72
-
 Art. 13
 
 Landwirtschaft
@@ -346,9 +349,9 @@ Art. 14
 
 Datenübermittlung
 
-1 Die in den Anhängen erwähnten Dienststellen übermitteln den Branchen- und Pro-
+1 Die in den Anhängen erwähnten Dienststellen übermitteln den Branchen- und
 
-duzentenorganisationen auf Anfrage die für den Vollzug der Massnahmen erforderlichen Daten. Sie können ihre Kosten in Rechnung stellen.
+Produzentenorganisationen auf Anfrage die für den Vollzug der Massnahmen erforderlichen Daten. Sie können ihre Kosten in Rechnung stellen.
 2 Die Daten dürfen nur für die in den Anhängen vorgesehenen Massnahmen ver-
 
 wendet werden.
@@ -363,7 +366,8 @@ Art. 16
 
 Übergangsbestimmungen
 
-Gesuche, die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind, werden nach dem neuen Recht behandelt.
+Gesuche, die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind,
+werden nach dem neuen Recht behandelt.
 Art. 17
 
 Inkrafttreten
@@ -379,13 +383,13 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 Branchen- und Produzentenorganisationen
 
 919.117.72
-
-Anhang 1
+Anhang 13
 (Art. 10)
 
 Branchenorganisation Interprofession du Gruyère
 1. Markierung
-Jeder Käselaib muss beim Affineur bei der Einlagerung mit einer Brandmarke versehen werden, welche die Zulassungsnummer des Betriebes und den Produktionsmonat angibt.
+Jeder Käselaib muss beim Affineur bei der Einlagerung mit einer Brandmarke
+versehen werden, welche die Zulassungsnummer des Betriebes und den Produktionsmonat angibt.
 2. Sanktionssystem
 2.1. Hersteller von Gruyère, die Nichtmitglieder der Interprofession du Gruyère
 sind und die Anforderungen des Pflichtenheftes des AOC-Gruyère in Bezug auf
@@ -421,57 +425,75 @@ Taxation
 150.–
 
 2.2. Die Beträge sind von der Interprofession du Gruyère einzuziehen.
-2.3. Nach Abzug der allgemeinen Kosten sind die Beträge dem Bund zu überweisen.
-3. Weitergabe von Daten
-3.1. Die Treuhandstelle Milch (TSM) übermittelt der Interprofession du Gruyère
-auf Anfrage folgende Daten:
+2.3. Nach Abzug der Kosten für das Inkasso sind die Beträge dem Bund zu überweisen.
+
+3
+
+Bereinigt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4983).
+
+7
+
+919.117.72
+
+Landwirtschaft
+
+3. Informationen über den in Gruyère Käsereien hergestellten anderen Käse
+Die Gruyère Hersteller melden der Interprofession du Gruyère auf Anfrage die
+Mengen an anderem fabriziertem Käse, den Namen des Käufers und die Bezeichnung des Produkts.
+4. Weitergabe von Daten
+4.1. Die Treuhandstelle Milch (TSM) übermittelt der Interprofession du Gruyère auf
+Anfrage folgende Daten von jedem Betrieb, der Gruyère oder «übrige Hartkäse
+vollfett» gemäss Produkteliste der Administrationsstelle Milchbeihilfen (ASMB)
+nach Buchstabe d herstellt:
 a.
 
 die Adressen der Hersteller und, falls vorhanden, der Affineure;
 
 b.
 
-die hergestellte Menge Gruyère;
-
-7
-
-919.117.72
+die hergestellte Menge Gruyère (Grüngewicht) und Anzahl Laibe;
 
 c.
 
-die Mengen Gruyère, die direkt vermarktet wurden;
+die zu Gruyère verarbeitete Milchmenge;
 
 d.
 
-die unpasteurisierte zu Käse verarbeitete Milchmenge.
+die hergestellte Menge «übrige Hartkäse vollfett» mit einem Laibgewicht
+von 15 bis 62 Kilogramm (Grüngewicht) und Anzahl Laibe;
 
-Landwirtschaft
+e.
 
-3.2. Die Interprofession du Gruyère kann den regionalen milchwirtschaftlichen Inspektions- und Beratungsdiensten und der Eidg. Forschungsanstalt für Milchwirtschaft die nötigen Daten und Ergebnisse von Analysen weiterleiten.
-4. Geltungsdauer
-Die Massnahmen dieses Anhangs gelten bis zum 31. Dezember 2003.
+die zu «übrige Hartkäse vollfett» mit einem Laibgewicht von 15 bis 62 Kilogramm verarbeitete Milchmenge.
+
+4.2. Die Interprofession du Gruyère kann den regionalen milchwirtschaftlichen
+Inspektions- und Beratungsdiensten und der Eidg. Forschungsanstalt für Milchwirtschaft die nötigen Daten und Ergebnisse von Analysen weiterleiten.
+5. Geltungsdauer
+Die Massnahmen gelten bis zum 31. Dezember 2005.
 
 8
 
 Branchen- und Produzentenorganisationen
 
 919.117.72
-
-Anhang 2
+Anhang 24
 (Art. 11)
 
 A. Produzentenorganisation Schweizer Milchproduzenten
 1. Höhe der Beiträge
 Der Verband der Schweizer Milchproduzenten (SMP) als Produzentenorganisation
-nach Artikel 2 wird ermächtigt, folgende Beiträge von Nichtmitgliedern einzuziehen:
+nach Artikel 2 Absatz 2 wird ermächtigt, folgende Beiträge von Nichtmitgliedern
+einzuziehen:
 a.
 
-höchstens 2 Rappen je Kilogramm vermarktete Milch zugunsten der Massnahmen nach Ziffer 2.1.;
+höchstens 1,5 Rappen je Kilogramm vermarktete Milch zugunsten der
+Massnahmen nach Ziffer 2.1;
 
 b.
 
-höchstens 0.6 Rappen je Kilogramm vermarktete Milch zugunsten der
-Massnahmen nach Ziffer 2.3.
+höchstens 0,525 Rappen je Kilogramm vermarktete Milch zugunsten der
+Massnahmen nach Ziffer 2.5.
 
 2. Verwendung der Beiträge
 2.1. Der nach Ziffer 1a erhobene Beitrag muss für folgende Massnahmen eingesetzt
@@ -482,19 +504,27 @@ Stützungsaktionen für einzelne Milchprodukte;
 
 b.
 
-Förderung der Ausfuhr von Nahrungsmitteln mit hohem Milch- oder Milchprodukteanteil;
+Förderung der Ausfuhr von Nahrungsmitteln mit hohem Milch- oder
+Milchprodukteanteil;
 
 c.
 
 Erschliessung neuer Märkte.
 
 2.2. Bevor Massnahmen nach Ziffer 2.1 getroffen werden, sind die Organisation der
-gewerblichen Milchverarbeiter (Fromarte) und die Vereinigung der Schweizer Milchindustrie (VMI) zu konsultieren.
-2.3. Der nach Ziffer 1b eingezogene Beitrag muss für folgende nationale oder regionale Selbsthilfemassnahmen zur markenneutralen Absatzförderung eingesetzt
-werden:
+gewerblichen Milchverarbeiter (Fromarte) und die Vereinigung der Schweizer
+Milchindustrie (VMI) zu konsultieren.
+2.3. Wenn es technisch möglich ist, muss für Massnahmen nach Ziffer 2.1 eine Ausschreibung stattfinden.
+2.4. Mit dem Jahresbericht nach Artikel 13 sind die eingesetzten Mittel pro Firma
+zuhanden der Verwaltung mitzuteilen.
+2.5. Der nach Ziffer 1 Buchstabe b eingezogene Beitrag muss für folgende nationale
+oder regionale Selbsthilfemassnahmen zur markenneutralen Absatzförderung eingesetzt werden:
+
+4
+
 a.
 
-Marketingforschung;
+Marktforschung;
 
 b.
 
@@ -509,15 +539,17 @@ d.
 Öffentlichkeitsarbeit über ernährungsphysiologischen Wert, Frische und
 Qualität von Milch und Milchprodukten;
 
-e.
-
-Branchenübergreifende Massnahmen in Zusammenarbeit mit der AgroMarketing Suisse AMS.
+Bereinigt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4983).
 
 9
 
 919.117.72
+e.
 
 Landwirtschaft
+
+Branchenübergreifende Massnahmen in Zusammenarbeit mit der Agro-Marketing Suisse AMS.
 
 3. Weitergabe von Daten
 Die Administrationsstellen Milchkontingentierung und die TSM übermitteln dem
@@ -531,7 +563,7 @@ b.
 die Milchmenge, welche die Produzentinnen und Produzenten den Milchverwertern verkauft haben.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2003.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
 
 B. Produzentenorganisation Schweizerischer Bauernverband
 1. Höhe der Beiträge
@@ -554,14 +586,14 @@ höchstens 1 Rappen pro geborenes Tier der Ziegengattung.
 
 2. Verwendung der Beiträge
 Die nach Ziffer 1 erhobenen Beiträge müssen für die Marketing-Kommunikation
-Schweizer Landwirtschaft gestützt auf Artikel 1 der landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 19983 eingesetzt werden.
+Schweizer Landwirtschaft gestützt auf Artikel 1 der landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 19985 eingesetzt werden.
 3. Weitergabe von Daten
 Das Bundesamt übermittelt dem SBV auf Anfrage die Adressen der Tierhalter sowie
 deren Tierbestände.
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2003.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
 
-3
+5
 
 10
 
@@ -573,37 +605,36 @@ Branchen- und Produzentenorganisationen
 
 C. Produzentenorganisation GalloSuisse
 1. Höhe der Beiträge
-Der GalloSuisse als Produzentenorganisation nach Artikel 2 wird ermächtigt, von
-Nichtmitgliedern folgende Beiträge zu erheben:
+Der GalloSuisse als Produzentenorganisation nach Artikel 2 Absatz 2 wird ermächtigt, von Nichtmitgliedern folgende Beiträge zu erheben:
 a.
 
-bei Käufern von Hennenküken oder Junghennen höchstens 25 Rappen je
+bei Käufern von Hennenküken oder Junghennen höchstens 30 Rappen je
 Tier;
 
 b.
 
-bei Käufern von Bruteiern höchstens 10 Rappen pro Ei.
+bei Käufern von Bruteiern höchstens 12 Rappen pro Ei.
 
-Die Beitragspflicht gilt nur für Käufer, die mindestens 500 Legehennen halten.
+Die Beitragspflicht gilt nur für Käufer, die mindestens 500 Aufzuchttiere (der Legelinien) oder 500 Legehennen halten.
 2. Verwendung der Beiträge
 Die nach Ziffer 1 erhobenen Beiträge müssen für die Marketing-Kommunikation
-Schweizer Ei gestützt auf Artikel 1 der landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 19984 eingesetzt werden.
+Schweizer Ei gestützt auf Artikel 1 der landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 19986 eingesetzt werden.
 3. Weitergabe von Daten
 Das Bundesamt übermittelt dem GalloSuisse auf Anfrage folgende Daten:
 a.
 
-die Adressen von inländischen Eierproduzentinnen und -produzenten, die
-mehr als 500 Legehennen halten, und die Zahl der effektiv gehaltenen Tiere;
+die Adressen von inländischen Produzentinnen und Produzenten, die mindestens 500 Aufzuchttiere der Legelinien oder 500 Legehennen halten,
+sowie die Zahl der effektiv gehaltenen Tiere;
 
 b.
 
 die Adressen der Importeure von Bruteiern, Küken und Junghennen sowie
-deren eingeführte Mengen.
+die von ihnen eingeführten Mengen.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2003.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
 
-4
+6
 
 SR 916.010
 
@@ -615,9 +646,120 @@ Landwirtschaft
 
 D. Branchenorganisation Emmentaler Switzerland
 1. Höhe der Beiträge
-Die «Emmentaler Switzerland» (ES) als Branchenorganisation nach Artikel 1 wird
-ermächtigt, einen Beitrag von höchstens 55 Rappen je Kilogramm produziertem
-Emmentaler von Nichtmitgliedern einzuziehen.
+1.1. Die «Emmentaler Switzerland» (ES) als Branchenorganisation nach Artikel 2
+Absatz 1 wird ermächtigt, von den Herstellern, die Nichtmitglieder sind, einen
+Beitrag von höchstens 17 Rappen je Kilogramm produzierten Emmentalers einzuziehen.
+1.2. Wird der Beitrag auf Grund der zu Emmentaler verarbeiteten Milchmenge
+berechnet, so ist ein Ausbeutefaktor von 8,15 anzuwenden.
+2. Verwendung der Beiträge
+Der nach Ziffer 1 erhobene Beitrag muss für folgende Massnahmen eingesetzt
+werden:
+a.
+
+Werbung;
+
+b.
+
+Public Relations;
+
+c.
+
+Messen und Ausstellungen.
+
+3. Weitergabe von Daten
+Die Treuhandstelle Milch (TSM) übermittelt der ES auf Anfrage folgende Daten von
+jedem Betrieb, der Emmentaler oder «übrige Hartkäse vollfett» gemäss Produkteliste ASMB nach Buchstabe d herstellt:
+a.
+
+die Adressen der Hersteller und, falls vorhanden, der Affineure;
+
+b.
+
+die hergestellte Menge Emmentaler (Grüngewicht) und Anzahl Laibe;
+
+c.
+
+die zu Emmentaler verarbeitete Milchmenge;
+
+d.
+
+die hergestellte Menge «übrige Hartkäse vollfett» mit einem Laibgewicht
+von mehr als 70 Kilogramm (Grüngewicht) und Anzahl Laibe;
+
+e.
+
+die zu «übrige Hartkäse vollfett» mit einem Laibgewicht von mehr als
+70 Kilogramm verarbeitete Milchmenge.
+
+4. Geltungsdauer
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
+
+12
+
+Branchen- und Produzentenorganisationen
+
+919.117.72
+
+E. Branchenorganisation Interprofession du Vacherin Fribourgeois
+1. Höhe der Beiträge
+1.1. Die Interprofession du Vacherin Fribourgeois als Branchenorganisation nach
+Artikel 2 Absatz 1 wird ermächtigt, von den Herstellern, die Nichtmitglieder sind,
+einen Beitrag von höchstens 80 Rappen je Kilogramm Vacherin Fribourgeois einzuziehen.
+1.2. Wird der Beitrag auf Grund der zu Vacherin Fribourgeois verarbeiteten Milchmenge berechnet, so ist ein Ausbeutefaktor von 11.026 anzuwenden.
+2. Selbsthilfemassnahme
+Der nach Ziffer 1 erhobene Beitrag muss für folgende Massnahmen eingesetzt
+werden:
+a.
+
+Werbung;
+
+b.
+
+Public Relations;
+
+c.
+
+Messen und Ausstellungen.
+
+3. Weitergabe von Daten
+Die Treuhandstelle Milch (TSM) übermittelt der Interprofession du Vacherin Fribourgeois auf Anfrage folgende Daten von jedem Betrieb, der Vacherin Fribourgeois oder «übrige Halbhartkäse vollfett» gemäss Produkteliste ASMB nach Buchstabe d herstellt:
+a.
+
+die Adressen der Hersteller und, falls vorhanden, der Affineure;
+
+b.
+
+die hergestellte Menge Vacherin fribourgeois (Grüngewicht) und Anzahl
+Laibe;
+
+c.
+
+die zu Vacherin fribourgeois verarbeitete Milchmenge;
+
+d.
+
+die hergestellte Menge «übrige Halbhartkäse vollfett» mit einem Laibgewicht von 5 bis 12 Kilogramm (Grüngewicht) und Anzahl Laibe;
+
+e.
+
+die zu «übrige Halbhartkäse vollfett» mit einem Laibgewicht von 5 bis
+12 Kilogramm verarbeitete Milchmenge.
+
+4. Geltungsdauer
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
+
+13
+
+919.117.72
+
+Landwirtschaft
+
+F. Branchenorganisation Sbrinz Käse GmbH
+1. Höhe der Beiträge
+1.1. Die Sbrinz GmbH als Branchenorganisation nach Artikel 2 Absatz 1 wird
+ermächtigt, von den Herstellern, die Nichtmitglieder sind, einen Beitrag von höchstens 1,15 Franken je Kilogramm produzierten Sbrinz einzuziehen.
+1.2. Wird der Beitrag auf Grund der zu Sbrinz verarbeiteten Milchmenge berechnet,
+so ist ein Ausbeutefaktor von 7.8 anzuwenden.
 2. Verwendung der Beiträge
 Der nach Ziffer 1 erhobene Beitrag muss für folgende Massnahmen eingesetzt werden:
 a.
@@ -626,77 +768,38 @@ Werbung;
 
 b.
 
-Public Relations;
+Kommunikation;
 
 c.
 
 Messen und Ausstellungen.
 
 3. Weitergabe von Daten
-Die Treuhandstelle Milch (TSM) übermittelt der ES auf Anfrage folgende Daten:
+Die Treuhandstelle Milch (TSM) übermittelt der Sbrinz Käse GmbH auf Anfrage
+folgende Daten von jedem Betrieb, der Sbrinz oder «übrige Hartkäse vollfett»
+gemäss Produkteliste ASMB nach Buchstabe d herstellt:
 a.
 
 die Adressen der Hersteller und, falls vorhanden, der Affineure;
 
 b.
 
-die hergestellte Menge Emmentaler;
+die hergestellte Menge Sbrinz (Grüngewicht) und Anzahl Laibe;
 
 c.
 
-die Mengen Emmentaler, die direkt vermarktet werden.
+die zu Sbrinz verarbeitete Milchmenge;
+
+d.
+
+die hergestellte Menge «übrige Hartkäse vollfett» mit einem Laibgewicht
+von 20 bis 50 Kilogramm (Grüngewicht) und Anzahl Laibe;
+
+e.
+
+die zu «übrige Hartkäse vollfett» mit einem Laibgewicht von 20 bis 50 Kilogramm verarbeitete Milchmenge.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2003.
-
-E. Branchenorganisation Interprofession du Vacherin Fribourgeois
-1. Beiträge zur Unterstützung von Selbsthilfemassnahmen
-Die Interprofession du Vacherin Fribourgeois als Branchenorganisation nach Artikel
-1 wird ermächtigt, von den Herstellern, die Nichtmitglieder sind, einen Beitrag von
-höchstens 80 Rappen je Kilogramm Vacherin Fribourgeois einzuziehen.
-2. Selbsthilfemassnahme
-Der nach Ziffer 1 erhobene Beitrag muss für folgende Massnahmen eingesetzt werden:
-
-12
-
-a.
-
-Werbung;
-
-b.
-
-Public Relations;
-
-c.
-
-Messen und Ausstellungen.
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
-3. Weitergabe von Daten
-Die TSM übermittelt der Interprofession du Vacherin Fribourgeois auf Anfrage
-folgende Daten:
-a.
-
-die Adressen der Hersteller und, falls vorhanden, der Affineure;
-
-b.
-
-die hergestellte Menge Vacherin Fribourgeois;
-
-c.
-
-die Mengen Vacherin Fribourgeois, die direkt vermarktet werden.
-
-4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2003.
-
-13
-
-919.117.72
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
 
 14
-
-Landwirtschaft
