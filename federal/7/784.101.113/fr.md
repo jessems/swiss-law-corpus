@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20010901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20010901-fr-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20011001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 17 avril 2001)
+du 9 décembre 1997 (Etat le 11 septembre 2001)
 
 L’Office fédéral de la communication,
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1;
@@ -74,8 +74,8 @@ universel
 
 3.
 
-Prescriptions techniques et administratives concernant l’acheminement des
-appels d’urgence et leur localisation (3e édition)
+Prescriptions techniques et administratives concernant l’acheminement et la
+localisation des appels d’urgence (4e édition)
 
 4
 
@@ -88,8 +88,9 @@ taxes
 
 Mise à jour selon le ch. I des O de l’OFCOM du 15 déc. 1998 (RO 1999 600),
 du 17 avril 2000 (RO 2000 1056), le ch. II des O de l’OFCOM du 22 mai 2000
-(RO 2000 1486), du 4 sept. 2000 (RO 2000 2229) et le ch. I de l’O de l’OFCOM
-du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3009).
+(RO 2000 1486), du 4 sept. 2000 (RO 2000 2229), le ch. I des O de l’OFCOM
+du 27 nov. 2000 (RO 2000 3009) et du 2 juillet 2001, en vigueur depuis le 1er oct. 2001
+(RO 2001 2145).
 Le texte des prescriptions techniques et administratives n’est publié ni au RO ni au RS.
 Il peut être obtenu auprès de l’OFCOM, rue de l’Avenir 44, case postale, 2501 Bienne
 
@@ -120,7 +121,7 @@ Plan de numérotation X.12112
 
 5.
 
-Prescriptions techniques et administratives concernant l’utilisation d’indicatifs sans attribution formelle
+Prescriptions techniques et administratives concernant l’utilisation d’indicatifs sans attribution formelle (2e édition)
 
 6.
 
@@ -157,7 +158,8 @@ Mise à jour selon le ch. I des O de l’OFCOM du 15 déc. 1998 (RO 1999 600),
 du 1er sept. 1999 (RO 1999 2470), du 5 nov. 1999 (RO 1999 3589), du 17 avril 2000
 (RO 2000 1056), du 4 août 2000 (RO 2000 2066), le ch. II de l’O de l’OFCOM
 du 4 sept. 2000 (RO 2000 2229), le ch. I des O de l’OFCOM du 27 nov. 2000
-(RO 2000 3009) et du 27 fév. 2001, en vigueur depuis le 1er avril 2001 (RO 2001 1024).
+(RO 2000 3009), du 27 fév. 2001 (RO 2001 1024) et du 2 juillet 2001, en vigueur depuis
+le 1er oct. 2001 (RO 2001 2145).
 Le texte des plans nationaux de numérotation et des prescriptions techniques et
 administratives n’est publié ni au RO ni au RS. Il peut être obtenu auprès de l’OFCOM,
 rue de l’Avenir 44, case postale, 2501 Bienne.
