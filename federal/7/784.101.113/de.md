@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20020101-de-pdf-a.pdf"
+version: "2002-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20020901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 18. Dezember 2001)
+vom 9. Dezember 1997 (Stand am 27. August 2002)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
@@ -72,7 +72,7 @@ Technische und administrative Vorschriften zur Dienstqualität der Grundversorgu
 3.
 
 Technische und administrative Vorschriften für die Leitweglenkung und die
-Standortidentifikation der Notrufe (Ausgabe 5)
+Standortidentifikation der Notrufe (Ausgabe 6)
 
 4.
 
@@ -88,8 +88,14 @@ Technische und administrative Vorschriften betreffend den Gebührennachweis (Aus
 Technische und administrative Vorschriften betreffend die Eigenschaften
 von Schnittstellen der Grundversorgung (Ausgabe 1) 7
 
+7.
+
+Technische und administrative Vorschriften betreffend die Identifikation des
+anrufenden Anschlusses (Ausgabe 1)
+
 Der Text der technischen und administrativen Vorschriften wird in der AS und SR
-nicht publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel (AS 2001 3130).
+nicht publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation,
+Zukunftstrasse 44, Postfach, 2501 Biel (AS 2001 3130, 2002 2673).
 Tritt am 1. Jan. 2003 in Kraft.
 Tritt am 1. Jan. 2003 in Kraft.
 
@@ -145,9 +151,9 @@ Rufnummern ohne formelle Zuteilung
 10. Technische und administrative Vorschriften für die Einzelnummerzuteilung
 (Ausgabe 3)
 11. Technische und administrative Vorschriften betreffend die Einführung des
-Nummerierungsplans E.164/2002 (Ausgabe 2)
+Nummerierungsplans E.164./2002 (Ausgabe 3)
 12. Technische und administrative Vorschriften betreffend die Kurznummern für
-die Auskunftsdienste über die Verzeichnisse (Ausgabe 1)
+die Auskunftsdienste über die Verzeichnisse (Ausgabe 2)
 
 8
 
@@ -159,7 +165,7 @@ die Auskunftsdienste über die Verzeichnisse (Ausgabe 1)
 Der Text der nationalen Nummerierungspläne und der technischen und administrativen
 Vorschriften wird in der AS und SR nicht publiziert. Er kann bezogen werden beim
 Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel (AS 1999 600
-2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130).
+2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673).
 Von der Eidgenössischen Kommunikationskommission genehmigt am 25. Oktober 1999
 Von der Eidgenössischen Kommunikationskommission genehmigt am 20. Juni 2000
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
