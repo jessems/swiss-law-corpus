@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/706_706_706"
 title: "Ordinanza del 16 novembre 1994 sull'organizzazione dell'esercito (OOE)"
 short: "OOE"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20020101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.11
 
 (OOE)
-del 16 novembre 1994 (Stato 28 dicembre 2001)
+del 16 novembre 1994 (Stato 7 maggio 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 6, 60 capoverso 3, 95 capoverso 3, 104 capoverso 3,
@@ -322,7 +322,9 @@ nale del Servizio della Croce Rossa, sempreché il diritto federale non preveda 
 
 (art. 17 cpv. 1), in quali funzioni può essere incorporato il personale del Servizio
 della Croce Rossa.
-3 Un passaggio dal Servizio della Croce Rossa nell’esercito è possibile soltanto attraverso il reclutamento ordinario previsto per i futuri militari donne.9
+3 Un passaggio dal Servizio della Croce Rossa all’esercito è possibile soltanto attra-
+
+verso il reclutamento ordinario per i futuri militari donne.9
 
 Capitolo 5: Aiuti di comando, specialisti e ufficiali specialisti10
 Art. 13
@@ -347,7 +349,6 @@ Incorporazione e impiego degli ufficiali di stato maggiore generale
 maggiore generale sono accolti nel Corpo degli ufficiali di stato maggiore generale.
 Di regola, essi vi rimangono fino al proscioglimento dall’obbligo di prestare servizio
 militare.
-2 Per principio, essi sono incorporati negli stati maggiori delle Grandi Unità in qualità di aiuti di comando.
 
 8
 9
@@ -355,7 +356,8 @@ militare.
 
 Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
-Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 85).
+Introdotto dal n. I dell’O del 24 nov. 1999 (RU 2000 85). Nuovo testo giusta il n. 5
+dell'all. 2 all'O del 10 apr. 2002 sul reclutamento (RS 511.11).
 Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
 
@@ -365,6 +367,7 @@ Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 199
 
 Organizzazione dell’esercito
 
+2 Per principio, essi sono incorporati negli stati maggiori delle Grandi Unità in qualità di aiuti di comando.
 3 Nella misura del possibile, agli ufficiali di stato maggiore generale deve essere data
 
 la possibilità, in ogni grado, di esercitare un comando o una funzione corrispondente.
@@ -940,8 +943,8 @@ della riserva di personale;
 e.32 ogni anno, d’intesa con i Cantoni interessati, ordina le nuove incorporazioni
 necessarie per equilibrare gli effettivi e per sfruttare le conoscenze acquisite
 sia nella vita civile sia nell’esercito;
-f.33 in base alle sue conoscenze sugli effettivi del personale e sulla loro evoluzione, in collaborazione con i Cantoni e gli organi interessati dell’amministrazione militare della Confederazione, fissa ogni anno, per le singole funzioni, il fabbisogno di reclute che devono essere reclutate nelle zone o nei
-circondari di reclutamento e nei Cantoni (registro dei contingenti).
+f.33 fissa ogni anno, per le singole funzioni, il fabbisogno di reclute che devono
+essere reclutate nei centri di reclutamento (registro dei contingenti).
 Art. 36
 
 Uffici incaricati dell’amministrazione e della tenuta del controllo
@@ -964,6 +967,9 @@ Principi
 1 I dati raccolti e utilizzati per assolvere il compito, stabilito dalla legge, di equili-
 
 brare gli effettivi (art. 95 cpv. 5 LM), possono essere trattati unicamente nella misura in cui ciò è necessario per la pianificazione e la gestione degli effettivi del personale dell’esercito.35
+2 Sempreché i dati personali non siano assolutamente necessari per la gestione degli
+effettivi, vengono raccolti e utilizzati dati anonimi.
+3 I dati personali devono in primo luogo essere ricavati dal PISA.
 
 32
 33
@@ -974,8 +980,7 @@ brare gli effettivi (art. 95 cpv. 5 LM), possono essere trattati unicamente nell
 
 Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
-163).
+Nuovo testo giusta il n. 5 dell'all. 2 all'O del 10 apr. 2002 sul reclutamento (RS 511.11).
 Nuova espressione giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU
 1996 163). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
@@ -985,9 +990,6 @@ Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 199
 
 O
 
-2 Sempreché i dati personali non siano assolutamente necessari per la gestione degli
-effettivi, vengono raccolti e utilizzati dati anonimi.
-3 I dati personali devono in primo luogo essere ricavati dal PISA.
 4 Gli uffici competenti per la pianificazione e la gestione degli effettivi dell’esercito
 non acquisiscono da sé dati personali per tali scopi né tengono collezioni permanenti
 di dati personali.
@@ -1037,7 +1039,12 @@ sono esclusi dati personali particolarmente degni di protezione.
 3 I dati possono essere resi accessibili con una procedura di richiamo (per esempio
 
 trasferimento elettronico di dati).
+4 Il trattamento dei dati per la pianificazione e la gestione degli effettivi del perso-
 
+nale dell’esercito sottostà alle stesse disposizioni legali sulla protezione dei dati valide per il trattamento da parte dei rispettivi detentori della collezione di dati.
+5 Detti dati personali devono essere resi anonimi o distrutti il più tardi due anni dopo
+
+il ricevimento.
 36
 37
 38
@@ -1053,15 +1060,9 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 200
 
 513.11
 
-Organizzazione dell’esercito
-
-4 Il trattamento dei dati per la pianificazione e la gestione degli effettivi del perso-
-
-nale dell’esercito sottostà alle stesse disposizioni legali sulla protezione dei dati valide per il trattamento da parte dei rispettivi detentori della collezione di dati.
-5 Detti dati personali devono essere resi anonimi o distrutti il più tardi due anni dopo
-
-il ricevimento.
 Art. 40
+
+Organizzazione dell’esercito
 
 Comunicazione di dati
 
@@ -1101,8 +1102,6 @@ zione dati di base alle truppe e alle unità amministrative del DDPS allacciate 
 ai sistemi di condotta dell’esercito.
 2 Sono trattati i seguenti dati di base anonimi dell’esercito:
 
-16
-
 a.
 
 dati sulle Armi, segnatamente sul genere di Arma;
@@ -1120,22 +1119,25 @@ d.
 
 collegamenti tra i dati sulle Armi, sui tipi di formazioni e sulle unità;
 
-513.11
-
-O
-
 e.
-
-Art. 43
 
 altri dati, concernenti segnatamente organi incaricati dell’amministrazione,
 opere, installazioni, materiale, località e vie di comunicazione.
+
+Art. 43
+
 Banca di dati delle truppe
 
 1 La banca di dati delle truppe (TRPB) è lo strumento di base, di controllo, di infor-
 
 mazione e di lavoro per gli organi del DDPS incaricati dell’amministrazione che vi
 sono collegati, segnatamente anche per il PISA.
+16
+
+513.11
+
+O
+
 2 I seguenti dati anonimi dell’esercito sono trattati in quattro banche centrali di dati
 (Armi, tipi di formazioni, unità, organi incaricati dell’amministrazione):
 
@@ -1188,14 +1190,7 @@ Titolare delle banche di dati
 
 Il Gruppo del personale dell’esercito è titolare delle collezioni di dati ZDA, TRPB e
 FISAO.
-
-17
-
-513.11
-
 Art. 46
-
-Organizzazione dell’esercito
 
 Utenti e diritto d’accesso
 
@@ -1204,6 +1199,12 @@ Utenti e diritto d’accesso
 del personale dell’esercito incaricati della pianificazione e della gestione degli effettivi. Hanno pure diritto d’accesso gli organi responsabili della manutenzione dei sistemi.
 2 Gli utenti e gli aventi diritto hanno accesso unicamente ai dati e ai sistemi necessari
 all’adempimento dei loro compiti legali.
+
+17
+
+513.11
+
+Organizzazione dell’esercito
 
 Sezione 5: Sicurezza e protezione dei dati
 Art. 47
@@ -1308,7 +1309,7 @@ ticolo 12 capoverso 3 hanno già prestato servizio militare, possono, entro un a
 
 Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
-[RU 1993 2040; RS 510.104.4 art. 12 n. 1]
+[RU 1993 2031 art. 12 n. 1 2040]
 Non pubblicato nella RU.
 [RU 1985 1072, 1991 64 2593]
 Abrogati dal n. I dell’O del 24 nov. 1999 (RU 2000 85).
