@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS)"
 short: "LAVS"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20010101-it-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20010201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e per i superstiti
 831.10
 
 (LAVS)1
-del 20 dicembre 1946 (Stato 5 dicembre 2000)
+del 20 dicembre 1946 (Stato 13 febbraio 2001)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34quater della Costituzione federale2;3
@@ -44,7 +44,6 @@ I cittadini svizzeri che lavorano all’estero:
 1. al servizio della Confederazione;
 2. al servizio di organizzazioni internazionali con le quali il Consiglio federale ha concluso un accordo di sede e che sono considerate come
 datori di lavoro ai sensi dell’articolo 12;
-3. al servizio di organizzazioni private di assistenza sostenute in modo sostanziale dalla Confederazione conformemente all’articolo 11 della leg-
 
 CS 8 437
 1
@@ -73,8 +72,11 @@ Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 200
 
 Assicurazione per la vecchiaia e per i superstiti
 
-ge federale del 19 marzo 19768 sulla cooperazione allo sviluppo e
+3.
+
+al servizio di organizzazioni private di assistenza sostenute in modo sostanziale dalla Confederazione conformemente all’articolo 11 della legge federale del 19 marzo 19768 sulla cooperazione allo sviluppo e
 l’aiuto umanitario internazionale.
+
 1bis Il Consiglio federale disciplina i particolari dell’articolo 1 lettera c.9
 2 Non sono assicurati:
 
@@ -183,7 +185,6 @@ Persone tenute al pagamento dei contributi
 tività lucrativa. Se non esercitano un’attività lucrativa, l’obbligo contributivo inizia
 il 1° gennaio dell’anno successivo a quello in cui compiono i 20 anni e dura sino
 alla fine del mese in cui le donne compiono i 64 anni, gli uomini i 65 anni.18
-2 Non sono tenuti a pagare i contributi:
 
 14
 15
@@ -206,6 +207,8 @@ Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), 
 831.10
 
 Assicurazione per la vecchiaia e per i superstiti
+
+2 Non sono tenuti a pagare i contributi:
 
 a.19 gli adolescenti che esercitano un’attività lucrativa, fino al 31 dicembre dell’anno in cui compiono i 17 anni;
 b. e c....20
@@ -242,14 +245,7 @@ i redditi provenienti da un’attività lucrativa esercitata all’estero;
 
 b.25 i redditi provenienti da un’attività lucrativa ottenuti dalle donne dopo i 64
 anni e dagli uomini dopo i 65 anni, fino a una volta e mezzo l’importo minimo della rendita di vecchiaia secondo l’articolo 34 capoverso 5.
-Art. 5
 
-Contributi sul reddito di un’attività dipendente
-1. Regola
-
-1 Dal reddito di un’attività dipendente, chiamato qui di seguito «salario determi-
-
-nante», è prelevato un contributo del 4,2 per cento.26
 19
 20
 21
@@ -257,7 +253,6 @@ nante», è prelevato un contributo del 4,2 per cento.26
 23
 24
 25
-26
 
 4
 
@@ -273,13 +268,19 @@ Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), 
 1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466 2490 FF 1990 II 1).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
 
 831.10
 
 LAVS
 
+Art. 5
+
+Contributi sul reddito di un’attività dipendente
+1. Regola
+
+1 Dal reddito di un’attività dipendente, chiamato qui di seguito «salario determi-
+
+nante», è prelevato un contributo del 4,2 per cento.26
 2 Il salario determinante comprende qualsiasi retribuzione del lavoro a dipendenza
 
 d’altri per un tempo determinato od indeterminato. Esso comprende inoltre le indennità di rincaro e altre indennità aggiunte al salario, le provvigioni, le gratificazioni,
@@ -315,15 +316,17 @@ pagare i contributi sono fissati al 7,8 per cento del salario determinante. Per 
 contributo è ridotto fino al 4,2 per cento secondo una tavola scalare stabilita dal
 Consiglio federale.30
 2 I contributi degli assicurati il cui datore di lavoro non è soggetto a contribuzione
-possono essere percepiti, d’intesa con lo stesso, secondo il metodo previsto dall’articolo 14 capoverso 1. In simili casi, il tasso del contributo è del 4,2 per cento del salario determinante, tanto per il datore di lavoro quanto per l’assicurato.31
+possono essere percepiti, d’intesa con lo stesso, secondo il metodo previsto dall’arti-
 
+26
 27
 28
 
 29
 30
-31
 
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466 2490 FF 1990 II 1).
 Introdotto dal n. I della LF del 21 dic. 1956 (RU 1957 275). Nuovo testo giusta il n. I
@@ -333,8 +336,6 @@ Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), 
 1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
 Nuovo testo del per. giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2677 2681; FF 1999 4303).
-Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen.
-1997 (RU 1996 2466 2490; FF 1990 II 1).
 
 5
 
@@ -342,6 +343,7 @@ Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigo
 
 Assicurazione per la vecchiaia e per i superstiti
 
+colo 14 capoverso 1. In simili casi, il tasso del contributo è del 4,2 per cento del salario determinante, tanto per il datore di lavoro quanto per l’assicurato.31
 Art. 7
 
 3. Salari complessivi
@@ -373,6 +375,13 @@ reddito che non sia mercede per lavoro a dipendenza d’altri.
 2 Il reddito proveniente da un’attività lucrativa indipendente è stabilito deducendo
 dal reddito lordo:
 
+31
+32
+33
+34
+
+6
+
 a.
 
 le spese generali necessarie per conseguire il reddito lordo;
@@ -386,32 +395,23 @@ c.
 
 le perdite commerciali subite e allibrate;
 
-d.35 le elargizioni fatte dal titolare dell’azienda, durante il periodo di computo, a
-scopo di beneficenza al proprio personale, sempre che sia garantito che siffatte elargizioni non possano ulteriormente servire ad altro uso, e le elargizioni fatte a scopo esclusivamente di utilità pubblica. Non sono deducibili i
-contributi da versare in conformità all’articolo 8 e quelli previsti dalla legge
-federale del 19 giugno 195936 su l’assicurazione per l’invalidità (LAI) e
-32
-33
-34
-35
-36
-
-6
-
+Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen.
+1997 (RU 1996 2466 2490; FF 1990 II 1).
 Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
 1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
 Nuovo testo del per. giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2677 2681; FF 1999 4303).
 Nuovo testo del per. giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2677 2681; FF 1999 4303).
-Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
-1° gen. 1997 (RU 1996 2466 2490 FF 1990 II 1).
-RS 831.20
 
 831.10
 
 LAVS
 
+d.35 le elargizioni fatte dal titolare dell’azienda, durante il periodo di computo, a
+scopo di beneficenza al proprio personale, sempre che sia garantito che siffatte elargizioni non possano ulteriormente servire ad altro uso, e le elargizioni fatte a scopo esclusivamente di utilità pubblica. Non sono deducibili i
+contributi da versare in conformità all’articolo 8 e quelli previsti dalla legge
+federale del 19 giugno 195936 su l’assicurazione per l’invalidità (LAI) e
 dalla legge federale del 25 settembre 195237 sulle indennità di perdita di
 guadagno in caso di servizio militare o di protezione civile;
 e.38 i versamenti personali fatti a istituzioni di previdenza, per quanto equivalgano alla quota generalmente assunta dal datore di lavoro;
@@ -431,15 +431,8 @@ Il Consiglio federale può adeguare all’indice delle rendite secondo l’artic
 limiti della tavola scalare dei contributi, fissati negli articoli 6 e 8, e il contributo
 minimo di cui agli articoli 2 e 8.
 
-III. Contributi degli assicurati che non esercitano un’attività lucrativa
-Art. 1043
-1 Le persone che non esercitano un’attività lucrativa pagano, secondo le loro condi-
-
-zioni sociali, un contributo da 324 a 8400 franchi l’anno. Gli assicurati che esercitano un’attività lucrativa e che, durante un anno civile, pagano, incluso il contributo
-di un eventuale datore di lavoro, contributi inferiori a 324 franchi, sono considerati
-non esercitanti un’attività lucrativa.44 Per gli assicurati la cui attività lucrativa non è
-durevolmente esercitata a pieno tempo il Consiglio federale può aumentare questo
-importo in funzione delle loro condizioni sociali. L’articolo 9bis è applicabile.
+35
+36
 37
 38
 39
@@ -447,9 +440,9 @@ importo in funzione delle loro condizioni sociali. L’articolo 9bis è applicab
 41
 42
 
-43
-44
-
+Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
+1° gen. 1997 (RU 1996 2466 2490 FF 1990 II 1).
+RS 831.20
 RS 834.1
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466 2490 FF 1990 II 1).
@@ -462,10 +455,6 @@ FF 1990 II 1).
 Introdotto dal n. I della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391 419;
 FF 1976 III 1). Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen.
 2001 (RU 2000 2677 2681; FF 1999 4303).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
-Nuovo testo del per. 1 e 2 giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen.
-2001 (RU 2000 2677 2681; FF 1999 4303).
 
 7
 
@@ -473,6 +462,15 @@ Nuovo testo del per. 1 e 2 giusta il n. I della LF del 23 giu. 2000, in vigore d
 
 Assicurazione per la vecchiaia e per i superstiti
 
+III. Contributi degli assicurati che non esercitano un’attività lucrativa
+Art. 1043
+1 Le persone che non esercitano un’attività lucrativa pagano, secondo le loro condi-
+
+zioni sociali, un contributo da 324 a 8400 franchi l’anno. Gli assicurati che esercitano un’attività lucrativa e che, durante un anno civile, pagano, incluso il contributo
+di un eventuale datore di lavoro, contributi inferiori a 324 franchi, sono considerati
+non esercitanti un’attività lucrativa.44 Per gli assicurati la cui attività lucrativa non è
+durevolmente esercitata a pieno tempo il Consiglio federale può aumentare questo
+importo in funzione delle loro condizioni sociali. L’articolo 9bis è applicabile.
 2 Gli studenti e gli assicurati che non esercitano un’attività lucrativa, se mantenuti o
 assistiti da enti pubblici o da terzi, pagano il contributo minimo. Il Consiglio federale può prescrivere il contributo minimo per altre persone che non esercitano un’attività lucrativa e alle quali il pagamento di contributi più alti non potrebbe essere
 ragionevolmente richiesto.
@@ -495,6 +493,27 @@ mento non potrebbe essere ragionevolmente richiesto alle persone assicurate obbl
 2 Il contributo minimo il cui pagamento costituirebbe un onere troppo grave per le
 
 persone assicurate obbligatoriamente può essere condonato, a richiesta motivata e
+
+43
+44
+45
+46
+
+8
+
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
+Nuovo testo del per. 1 e 2 giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen.
+2001 (RU 2000 2677 2681; FF 1999 4303).
+Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen.
+1997 (RU 1996 2466 2490; FF 1990 II 1).
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
+
+831.10
+
+LAVS
+
 previa consultazione dell’autorità designata dal Cantone di domicilio. Per questi assicurati il Cantone di domicilio paga il contributo minimo. I Cantoni possono far
 contribuire i Comuni di domicilio al pagamento di questo contributo.
 
@@ -506,21 +525,6 @@ Datori di lavoro tenuti al pagamento dei contributi
 1 È considerato datore di lavoro chiunque paghi, a persone obbligatoriamente assicu-
 
 rate, una retribuzione giusta l’articolo 5 capoverso 2.
-
-45
-46
-
-8
-
-Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal 1° gen.
-1997 (RU 1996 2466 2490; FF 1990 II 1).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
-
-831.10
-
-LAVS
-
 2 Sono tenuti al pagamento dei contributi tutti i datori di lavoro che hanno uno stabi-
 
 limento d’impresa in Svizzera o che, nella loro economia domestica, impiegano personale di servizio obbligatoriamente assicurato.47
@@ -554,7 +558,19 @@ d’ufficio.
 47
 48
 49
-50
+
+Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
+1° gen. 1997 (RU 1996 2466 2490 FF 1990 II 1).
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
+Nuovo testo giusta il n. I della LF del 30 set. 1953, in vigore dal 1° gen. 1954 (RU 1954
+102; FF 1953 449).
+
+9
+
+831.10
+
+Assicurazione per la vecchiaia e per i superstiti
 
 a.
 
@@ -576,22 +592,7 @@ e.
 
 la riscossione di interessi di mora e il pagamento di interessi rimunerativi.50
 
-Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
-1° gen. 1997 (RU 1996 2466 2490 FF 1990 II 1).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
-Nuovo testo giusta il n. I della LF del 30 set. 1953, in vigore dal 1° gen. 1954 (RU 1954
-102; FF 1953 449).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
-
-9
-
-831.10
-
 Art. 15
-
-Assicurazione per la vecchiaia e per i superstiti
 
 Esecuzione per crediti di contributi dovuti
 
@@ -621,15 +622,7 @@ passata in giudicato.55 56 Durante la procedura d’inventario chiesta dagli ere
 580 e segg. CC57) o la moratoria concordataria, il corso del termine rimane sospeso.
 Se allo spirare del termine è in corso una procedura di esecuzione o di fallimento, il
 termine spira alla chiusura di tale procedura. L’articolo 149 capoverso 5 della legge
-federale sulla esecuzione e sul fallimento58 non è applicabile. Il credito per contributi non estinto alla nascita del diritto alla rendita può in ogni caso essere ancora
-compensato conformemente all’articolo 20 capoverso 359.
-3 Il diritto alla restituzione dei contributi indebitamente pagati si prescrive in un an-
-
-no a contare dal momento in cui la persona tenuta a pagare i contributi ha avuto conoscenza dell’indebito pagamento e in ogni caso in cinque anni a contare dalla fine
-dell’anno civile in cui ha avuto luogo il pagamento indebito. Se sono stati pagati dei
-contributi paritetici su prestazioni sottoposte all’imposta federale diretta sul reddito
-netto delle persone giuridiche, il diritto alla restituzione si prescrive in un anno a
-
+federale sulla esecuzione e sul fallimento58 non è applicabile. Il credito per contri50
 51
 52
 53
@@ -638,10 +631,11 @@ netto delle persone giuridiche, il diritto alla restituzione si prescrive in un 
 56
 57
 58
-59
 
 10
 
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
 RS 281.1
 Nuovo testo giusta il n. I della LF del 30 set. 1953, in vigore dal 1° gen. 1954 (RU 1954
 102; FF 1953 449).
@@ -655,13 +649,19 @@ Vedi anche le disp. fin della modificazione del 7 ott. 1994 (10a revisione dell�
 fine del presente testo.
 RS 210
 RS 281.1
-All’art. 20 cpv. 3, nel testo del 30 set. 1953 (RU 1954 102), corrisponde ora l’art. 20
-cpv. 2, nel testo del 7 ott. 1994.
 
 831.10
 
 LAVS
 
+buti non estinto alla nascita del diritto alla rendita può in ogni caso essere ancora
+compensato conformemente all’articolo 20 capoverso 359.
+3 Il diritto alla restituzione dei contributi indebitamente pagati si prescrive in un an-
+
+no a contare dal momento in cui la persona tenuta a pagare i contributi ha avuto conoscenza dell’indebito pagamento e in ogni caso in cinque anni a contare dalla fine
+dell’anno civile in cui ha avuto luogo il pagamento indebito. Se sono stati pagati dei
+contributi paritetici su prestazioni sottoposte all’imposta federale diretta sul reddito
+netto delle persone giuridiche, il diritto alla restituzione si prescrive in un anno a
 contare dal momento in cui la tassazione relativa all’imposta predetta è passata in
 giudicato.60 61
 Art. 1762
@@ -688,16 +688,17 @@ particolare quelle concluse con Stati la cui legislazione accorda ai cittadini s
 ai loro superstiti vantaggi pressappoco equivalenti a quelli della presente legge.64
 3 In caso di domicilio all’estero, i contributi pagati in conformità agli articoli 5, 6, 8,
 
-10 o 13 da stranieri, originari di Stati con i quali non è stata conclusa una convenzione internazionale, possono essere rimborsati agli stessi o ai loro superstiti. Il
-Consiglio federale disciplina i dettagli e in particolare l’entità del rimborso.65
+10 o 13 da stranieri, originari di Stati con i quali non è stata conclusa una conven-
 
+59
 60
 61
 62
 63
 64
-65
 
+All’art. 20 cpv. 3, nel testo del 30 set. 1953 (RU 1954 102), corrisponde ora l’art. 20
+cpv. 2, nel testo del 7 ott. 1994.
 Nuovo testo del per. giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in
 vigore dal 1° gen. 1997 (RU 1996 2466 2490; FF 1990 II 1)
 Nuovo testo giusta il n. I della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972
@@ -707,8 +708,6 @@ Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), 
 1° gen. 1997 (RU 1996 2466 2490 FF 1990 II 1).
 Vedi anche le disp. fin della modificazione del 7 ott. 1994 (10a revisione dell’AVS) alla
 fine del presente testo.
-Vedi anche le disp. fin della modificazione del 7 ott. 1994 (10a revisione dell’AVS) alla
-fine del presente testo.
 
 11
 
@@ -716,6 +715,8 @@ fine del presente testo.
 
 Assicurazione per la vecchiaia e per i superstiti
 
+zione internazionale, possono essere rimborsati agli stessi o ai loro superstiti. Il
+Consiglio federale disciplina i dettagli e in particolare l’entità del rimborso.65
 Art. 1966
 Art. 2067
 
@@ -763,6 +764,7 @@ le donne che hanno compiuto i 64 anni.
 quello in cui è stata compiuta l’età stabilita nel capoverso 1. Esso si estingue con la
 morte del beneficiario.
 
+65
 66
 67
 68
@@ -772,6 +774,8 @@ morte del beneficiario.
 
 12
 
+Vedi anche le disp. fin della modificazione del 7 ott. 1994 (10a revisione dell’AVS) alla
+fine del presente testo.
 Abrogato dal n. I della LF del 19 dic. 1963 (RU 1964 277; FF 1963 1209).
 Nuovo testo giusta il n. I della LF del 19 dic. 1963 (RU 1964 277; FF 1963 1209).
 RS 831.20
@@ -792,9 +796,10 @@ Rendita completiva
 
 1 Gli uomini e le donne che hanno beneficiato di una rendita completiva dell’assicu-
 
-razione per l’invalidità fino al sorgere del diritto alla rendita di vecchiaia, continuano a ricevere la rendita completiva fino al momento in cui il coniuge acquisisce il
-diritto alla rendita di vecchiaia o di invalidità. La persona divorziata è parificata alla
-persona coniugata, se provvede in maniera preponderante ai figli che le sono assegnati e non può pretendere per sé una rendita d’invalidità o di vecchiaia.74
+razione per l’invalidità fino al sorgere del diritto alla rendita di vecchiaia, continuano a ricevere la rendita completiva fino al momento in cui il coniuge acquisisce
+il diritto alla rendita di vecchiaia o di invalidità. La persona divorziata è parificata
+alla persona coniugata, se provvede in maniera preponderante ai figli che le sono
+assegnati e non può pretendere per sé una rendita d’invalidità o di vecchiaia.74
 2 Se il coniuge che ha diritto a una rendita non provvede al sostentamento della fa-
 
 miglia o se i coniugi vivono separati, la rendita completiva va versata, su richiesta,
@@ -3603,7 +3608,6 @@ tutte le entrate nel senso dell’articolo 102 e addebitate tutte le prestazioni
 2 La Confederazione e i Cantoni versano ogni mese i loro contributi al Fondo di
 
 compensazione.283
-
 3 Il Fondo di compensazione non deve, di regola, scendere sotto un importo uguale a
 
 quello delle uscite di un anno.284
@@ -3613,10 +3617,12 @@ Impiego di capitali e contabilità
 
 1 L’attivo del Fondo di compensazione deve essere impiegato in modo che sia ga-
 
-rantita la sua integrità e frutti un interesse conveniente. La partecipazione ad aziende
-svizzere che pubblicano la loro contabilità è autorizzata, in misura limitata. In ogni
-tempo, devono essere tenute a disposizione liquidità sufficienti per poter versare alle
+rantita la sua integrità e frutti un rendimento ottimale corrispondente al mercato. In
+ogni tempo, devono essere tenute a disposizione liquidità sufficienti per versare alle
 casse di compensazione i saldi dei conti a loro favore e per accordare loro anticipi.285
+2 Il conto d’esercizio, il bilancio e un conto particolareggiato della situazione patri-
+
+moniale devono essere pubblicati.
 
 281
 
@@ -3628,8 +3634,8 @@ Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), 
 284 Introdotto dal n. I della LF del 4 ott. 1968 (RU 1969 120; FF 1968 I 671). Nuovo testo
 giusta il n. I della LF del 30 giu. 1972, in vigore dal 1° gen. 1973 (RU 1972 2314;
 FF 1971 II 729).
-285 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
-1° gen. 1997 (RU 1996 2466 2490 FF 1990 II 1).
+285 Nuovo testo giusta il n. I della LF del 6 ott. 2000, in vigore dal 1° feb. 2001 (RU 2001
+292 293; FF 2000 3447).
 282
 283
 
@@ -3639,9 +3645,6 @@ FF 1971 II 729).
 
 LAVS
 
-2 Il conto d’esercizio, il bilancio e un conto particolareggiato della situazione patri-
-
-moniale devono essere pubblicati.
 Art. 109
 
 Amministrazione
