@@ -1,0 +1,18 @@
+---
+jurisdiction: "FR"
+number: "913.9.0"
+title: "Tierschutz"
+lang: "de"
+version: "1000-01-01"
+source: "https://www.lexfind.ch/tolv/20088/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4622"
+format: "pdf"
+---
+
+913.9.0
+
+Tierschutz
+
+→ 725
+
+1
