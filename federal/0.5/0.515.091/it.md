@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (con Protocolli I-IV)"
 lang: "it"
-version: "2003-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20030828/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20030828-it-pdf-a.pdf"
+version: "2004-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20040719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20040719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 19 marzo 19822
 Istrumenti di ratificazione depositati dalla Svizzera il 20 agosto 1982
 Entrata in vigore per la Svizzera il 2 dicembre 1983
 
-(Stato 16 dicembre 2003)
+(Stato 31 agosto 2004)
 
 Le Alte Parti contraenti,
 Ricordando che ogni Stato ha il dovere, in conformità della Carta delle Nazioni
@@ -50,8 +50,8 @@ generale e completo, sotto controllo internazionale stretto ed efficace.
 
 RU 1983 1499; FF 1981 III 253
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1983 1497
 3
@@ -61,7 +61,7 @@ RS 0.120
 
 0.515.091
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 Riaffermando la necessità di continuare la codificazione e lo sviluppo progressivo
 delle regole del diritto internazionale applicabili nei conflitti armati,
@@ -77,19 +77,20 @@ Tenuto inoltre presente che il Comitato del disarmo può decidere di esaminare l
 questione dell’adozione di nuove misure per evitare o limitare l’impiego di certe
 armi classiche,
 hanno convenuto quanto segue:
-Art. 1
+Art. 14
 
 Campo d’applicazione
 
 La presente Convenzione e i Protocolli allegati si applicano nelle situazioni previste
-nell’articolo 2 comune alle Convenzioni di Ginevra del 12 agosto 19494 relative alla
+nell’articolo 2 comune alle Convenzioni di Ginevra del 12 agosto 19495 relative alla
 protezione delle vittime della guerra, comprese le situazioni descritte nel paragrafo 4
-dell’articolo 1 del I Protocollo aggiuntivo5 a dette Convenzioni.
+dell’articolo 1 del I Protocollo aggiuntivo6 a dette Convenzioni.
 Art. 2
 
 Relazioni con altri accordi internazionali
 
-Nessuna disposizione della presente Convenzione o dei Protocolli allegati sarà interpretata nel senso di sminuire altri obblighi imposti alle Parti dal diritto internazionale umanitario applicabile in caso di conflitto armato.
+Nessuna disposizione della presente Convenzione o dei Protocolli allegati sarà
+interpretata nel senso di sminuire altri obblighi imposti alle Parti dal diritto internazionale umanitario applicabile in caso di conflitto armato.
 Art. 3
 
 Firma
@@ -107,9 +108,11 @@ parte dei Firmatari. Ogni Stato che non abbia firmato la Convenzione potrà ader
 presso il Depositario.
 4
 5
+6
 
 2
 
+Vedi anche RS 0.515.091.3.
 RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 RS 0.518.521
 
@@ -162,7 +165,7 @@ Protocollo allegato che sia in vigore per essa, in qualsiasi situazione contempl
 
 0.515.091
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 nell’articolo 1, nei riguardi di qualsiasi Stato che non sia parte della presente
 Convenzione o che non sia legato dal Protocollo allegato pertinente, se quest’ultimo
@@ -172,7 +175,7 @@ notifica al Depositario.
 qualsiasi notifica ricevuta ai sensi del paragrafo 2 del presente articolo.
 4. La presente Convenzione e i Protocolli allegati dai quali un’Alta Parte contraente
 è legata si applicano a qualsiasi conflitto armato contro la detta Parte contraente del
-tipo indicato nel paragrafo 4 dell’articolo 1 del I Protocollo aggiuntivo alle Convenzione di Ginevra del 12 agosto 19496 relativo alla protezione delle vittime della
+tipo indicato nel paragrafo 4 dell’articolo 1 del I Protocollo aggiuntivo alle Convenzione di Ginevra del 12 agosto 19497 relativo alla protezione delle vittime della
 guerra:
 a)
 
@@ -199,7 +202,7 @@ Convenzioni di Ginevra.
 Art. 8
 1. a)
 
-6
+7
 
 4
 
@@ -274,7 +277,7 @@ articolo, nessuna conferenza fosse stata convocata conformemente al
 
 0.515.091
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 comma a) del paragrafo 1 o al comma a) del paragrafo 2 del presente articolo.
 Art. 9
@@ -349,7 +352,7 @@ Stati.
 
 0.515.091
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 Protocollo
 relativo alle schegge non localizzabili
@@ -366,7 +369,7 @@ Divieto e limitazione dell’impiego di talune armi classiche - Conv.
 Protocollo
 sul divieto o la limitazione dell’impiego
 di mine, trappole e altri dispositivi
-Protocollo II
+Protocollo II8
 Art. 1
 
 Campo di applicazione materiale
@@ -380,6 +383,9 @@ Art. 2
 Definizioni
 
 Ai fini del presente Protocollo, si intende:
+
+8
+
 1.
 
 Per «mina», un ordigno qualsiasi collocato sotto o sopra il suolo o altra
@@ -418,12 +424,14 @@ tecnico destinata a raccogliere, per annotarle nei documenti ufficiali, tutte le
 informazioni disponibili che permettano di localizzare facilmente i campi
 minati, le mine e le trappole.
 
+Vedi anche RS 0.515.091.2
+
 9
 
 0.515.091
 Art. 3
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 Restrizioni generali circa l’impiego di mine, trappole
 e altri dispositivi
@@ -558,7 +566,7 @@ x) animali o loro carcasse.
 
 0.515.091
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 2. È vietato in qualsiasi circostanza di impiegare trappole che siano concepite per
 provocare mali superflui o sofferenze inutili.
@@ -653,7 +661,7 @@ mine e le trappole installate durante il conflitto.
 
 0.515.091
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 Allegato tecnico al Protocollo II
 Principi per la registrazione
@@ -743,7 +751,7 @@ militare.
 0.515.091
 Art. 2
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 Protezione dei civili e dei beni di carattere civile
 
@@ -769,9 +777,9 @@ Divieto e limitazione dell’impiego di talune armi classiche - Conv.
 
 Protocollo
 relativo alle armi laser accecanti
-Protocollo IV7
+Protocollo IV9
 
-7
+9
 
 Il protocollo IV è pubblicato nella presente Raccolta con il numero RS 0.515.091.1.
 
@@ -779,7 +787,7 @@ Il protocollo IV è pubblicato nella presente Raccolta con il numero RS 0.515.09
 
 0.515.091
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 Campo d’applicazione della convenzione e dei protocolli il 28 agosto
 2003
@@ -1240,7 +1248,7 @@ Entrata in vigore
 
 0.515.091
 
-Prevenzione della guerra
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 Stati partecipanti
 
@@ -1287,9 +1295,9 @@ Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e ingl
 possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Questo Stato non si ritiene legato dal Protocollo II.
-Questo Stato non si ritiene legato dal Protocollo III.
-Questo Stato non si ritiene legato dal Protocollo I.
+Questo Stato non si ritiene legato dal Prot. II.
+Questo Stato non si ritiene legato dal Prot. III.
+Questo Stato non si ritiene legato dal Prot. I.
 
 1983
 1996
