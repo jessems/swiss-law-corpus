@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/522"
 title: "Ordinanza del 9 novembre 2001 sugli emolumenti dell'Istituto svizzero per gli agenti terapeutici (OEAT)"
 short: "OEAT"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20020101-it-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20021101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per gli agenti terapeutici
 812.214.5
 
 (OEAT)
-del 9 novembre 2001 (Stato 28 dicembre 2001)
+del 9 novembre 2001 (Stato 22 ottobre 2002)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Istituto),
 visto l’articolo 72 lettera f della legge del 15 dicembre 20001 sugli agenti terapeutici
@@ -48,7 +48,8 @@ di servizio;
 d.
 
 nell’ambito degli stupefacenti, delle sostanze psicotrope, dei precursori e di
-altri prodotti chimici impiegati nella fabbricazione di stupefacenti e di sostanze psicotrope: per autorizzazioni, controlli e prestazioni di servizio;
+altri prodotti chimici impiegati nella fabbricazione di stupefacenti e di
+sostanze psicotrope: per autorizzazioni, controlli e prestazioni di servizio;
 
 e.
 
@@ -66,7 +67,7 @@ Assoggettamento
 
 a.
 
-richiede una prestazione di cui all’articolo 1 lettere a-d;
+richiede una prestazione di cui all’articolo 1 lettere a–d;
 
 b.
 
@@ -207,7 +208,8 @@ Anticipo
 
 1 In casi fondati, segnatamente in caso di domicilio o sede sociale all’estero, oppure
 
-in caso di mora, l’Istituto può esigere dagli assoggettati un congruo anticipo per autorizzazioni, controlli o prestazioni di servizio.
+in caso di mora, l’Istituto può esigere dagli assoggettati un congruo anticipo per
+autorizzazioni, controlli o prestazioni di servizio.
 2 Possono essere chiesti acconti sull’emolumento per la vendita. Questi non possono
 superare i due terzi dell’emolumento stimato per l’anno civile.
 
@@ -241,7 +243,8 @@ dalla notifica della decisione all’assoggettato;
 
 b.
 
-se la decisione è impugnata, a partire dal momento in cui la decisione su ricorso è passata in giudicato.
+se la decisione è impugnata, a partire dal momento in cui la decisione su
+ricorso è passata in giudicato.
 
 2 Il termine di pagamento è di 30 giorni a decorrere dall’esigibilità.
 
@@ -265,67 +268,113 @@ Emolumenti dell’Istituto svizzero per gli agenti terapeutici
 
 812.214.5
 
-Allegato
-(art. 4-7)
+Allegato4
+(art. 4–7)
 
 I. Emolumenti concernenti i medicamenti per uso umano
 franchi
 1 Esame di una domanda per il rilascio di un’autorizzazione di
 omologazione per
-a. un medicamento a base di un principio attivo nuovo
-b. un medicamento a base di un principio attivo nuovo con
+
+a.
+
+un medicamento a base di un principio attivo nuovo
+
+25 000.–
+
+b.
+
+un medicamento a base di un principio attivo nuovo con
 procedura accelerata
+
+60 000.–
+
 c. un procedimento di fabbricazione
-2 Esame di una domanda per il rilascio di un’autorizzazione di
-omologazione con procedura semplificata per
-a. un medicamento a base di principi attivi noti
-b. un medicamento a base di principi attivi noti con procedura
+2 Esame di una domanda per il rilascio di un’autorizzazione di omologazione con procedura semplificata per
+
+25 000.–
+
+a.
+
+un medicamento a base di principi attivi noti
+
+7 000.–
+
+b.
+
+un medicamento a base di principi attivi noti con procedura
 accelerata
-c. un medicamento della medicina complementare a base di un
+
+35 000.–
+
+un medicamento della medicina complementare a base di un
 principio attivo nuovo
-d. un medicamento della medicina complementare a base di
+
+6 000.–
+
+un medicamento della medicina complementare a base di
 principi attivi noti
-e. un medicamento in co-marketing
-f. un medicamento importato secondo l’articolo 14 capoverso 2
+
+3 000.–
+
+e.
+
+un medicamento in co-marketing
+
+1 000.–
+
+f.
+
+un medicamento importato secondo l’articolo 14 capoverso 2
 LATer
-g. un medicamento che si basa su di un Formularium riconosciuto
-dall’Istituto
+
+1 000.–
+
+c.
+d.
+
+g.
+
+un medicamento che si basa su di un Formularium riconosciuto dall’Istituto
 3 Esame di una domanda per l’esecuzione di una procedura di
 omologazione accelerata per un medicamento
 4 Controllo degli oneri e delle condizioni in caso di Monitored
 Release di un medicamento
-a. a base di un principio attivo nuovo o di principi attivi noti
-b. della medicina complementare
-5 Esame di una domanda per
-a. la modifica di un medicamento con procedura accelerata
-b. la modifica di un medicamento soggetta all’obbligo di autorizzazione
-c. la modifica di un medicamento soggetta all’obbligo di
-autorizzazione, senza perizia scientifica
-d. la modifica di un medicamento della medicina complementare
-soggetta all’obbligo di autorizzazione
-e. la modifica di un’autorizzazione di omologazione per un
-procedimento di fabbricazione
 
-25 000.–
-60 000.–
-25 000.–
-
-7 000.–
-35 000.–
-6 000.–
-3 000.–
-1 000.–
-1 000.–
 3 000.–
 5 000.–
 
+a.
+
+a base di un principio attivo nuovo o di principi attivi noti
+
 5 000.–
+
+b.
+
+della medicina complementare
+
 2 500.–
+
+5 Esame di una domanda per
+
+4
+
+a.
+
+la modifica di un medicamento con procedura accelerata
+
 35 000.–
+
+b.
+
+la modifica di un medicamento soggetta all’obbligo di
+autorizzazione
+
 2 000.–
-1 000.–
-1 000.–
-2 000.–
+
+Aggiornato dal n. I dell’O dell’Istituto del 12 set. 2002, in vigore dal 1° nov. 2002
+(RU 2002 3321).
 
 5
 
@@ -334,118 +383,219 @@ procedimento di fabbricazione
 Sostanze terapeutiche
 
 franchi
+
+c.
+
+la modifica di un medicamento soggetta all’obbligo di
+autorizzazione nell’ambito di una domanda cumulativa
+– per il primo medicamento
+– per ogni altro medicamento
+
+2 000.–
+250.–
+
+d.
+
+la modifica di un medicamento soggetta all’obbligo di
+autorizzazione senza perizia scientifica
+
+1 000.–
+
+e.
+
+la modifica di un medicamento soggetta all’obbligo di
+autorizzazione nell’ambito di una domanda cumulativa,
+senza perizia scientifica
+– per il primo medicamento
+– per ogni altro medicamento
+
+1 000.–
+250.–
+
+f.
+
+la modifica di un medicamento della medicina complementare
+soggetta all’obbligo di autorizzazione
+
+1 000.–
+
+g.
+
+la modifica di un medicamento della medicina complementare
+soggetta all’obbligo di autorizzazione nell’ambito di una
+domanda cumulativa
+– per il primo medicamento
+– per ogni altro medicamento
+
+1 000.–
+250.–
+
+h.
+
+la modifica di un’autorizzazione di omologazione per una
+procedura di fabbricazione
+
+la modifica di dati e testi sui contenitori e sul materiale
+d’imballaggio di un medicamento (escluso il foglietto
+illustrativo) soggetta all’obbligo di autorizzazione
 6 Esame di una domanda di riconoscimento di
 
-a. un Formularium
-b. una monografia dei preparati di un Formularium
-c. modifiche di un Formularium o di una monografia dei preparati
-di un Formularium
+2 000.–
+
+i
+
+250.–
+
+a.
+
+un Formularium
+
+1 000.–
+
+b.
+
+una monografia dei preparati di un Formularium
+
+3 000.–
+
+c.
+
+modifiche di un Formularium o di una monografia dei preparati di un Formularium
 7 Esame di una domanda di autorizzazione per
-a. un esperimento clinico con un medicamento
-b. una pubblicità di medicamenti
-c. la liberazione di partite
-d. l’importazione o l’esportazione di un medicamento, di sangue o
-di un suo derivato
+
+1 000.–
+
+a.
+
+un esperimento clinico con un medicamento
+
+1 500.–
+
+b.
+
+una pubblicità di medicamenti
+
+1 000.–
+
+c.
+
+la liberazione di partite
+
+2 000.–
+
+d.
+
+l’importazione o l’esportazione di un medicamento, di sangue
+o di un suo derivato
 8 Esame di una domanda per il trasferimento in un’altra categoria di
 dispensazione di
-a. un medicamento
-b. un medicamento della medicina complementare
-9 Esame di una domanda di proroga
-a. dell’omologazione di un medicamento
-b. dell’autorizzazione di omologazione per un procedimento di
-fabbricazione
-c. di un’autorizzazione per l’importazione o l’esportazione di un
-medicamento, di sangue o di un suo derivato
-10 Notifica di medicamenti tradizionalmente omeopatici o antroposofici senza l’indicazione di un campo di applicazione o della
-posologia raccomandata
-11 Ricezione di
-a. una modifica di un medicamento soggetta a notifica
-b. un esperimento clinico con un medicamento
-12 Rilascio o conferma di
-a. un certificato d’esercizio, di liberazione di partite, d’importazione o d’esportazione
-b. un certificato per un prodotto
-c. un allegato a un certificato
 
 6
 
-1 000.–
-3 000.–
-1 000.–
-1 500.–
-1 000.–
-2 000.–
 100.–
+
+a.
+
+un medicamento
 
 6 000.–
-2 000.–
-500.–
-500.–
-100.–
 
-200.–
-500.–
-1 000.–
-100.–
-200.–
-100.–
+b.
+
+un medicamento della medicina complementare
+
+2 000.–
 
 Emolumenti dell’Istituto svizzero per gli agenti terapeutici
 
 812.214.5
 
+franchi
+9 Esame di una domanda di proroga
+
+a.
+
+dell’omologazione di un medicamento
+
+500.–
+
+b.
+
+dell’autorizzazione di omologazione per un procedimento di
+fabbricazione
+
+500.–
+
+di un’autorizzazione per l’importazione o l’esportazione di un
+medicamento, di sangue o di un suo derivato
+10 Notifica di medicamenti tradizionalmente omeopatici o antroposofici senza l’indicazione di un campo di applicazione o della posologia raccomandata
+11 Ricezione di
+c.
+
+a.
+
+una modifica di un medicamento soggetta a notifica
+
+b.
+
+un esperimento clinico con un medicamento
+
+100.–
+
+200.–
+500.–
+1 000.–
+
+12 Rilascio o conferma di
+
+a.
+
+un certificato d’esercizio, di liberazione di partite, d’importazione o d’esportazione
+
+100.–
+
+b.
+
+un certificato per un prodotto
+
+200.–
+
+c.
+
+un allegato a un certificato
+
+100.–
+
 II. Emolumenti per stupefacenti, sostanze psicotrope, precursori o altri
 prodotti chimici impiegati nella fabbricazione di stupefacenti e di
 sostanze psicotrope
 franchi
-
 1 Esame di una domanda di autorizzazione per un’unica importazione
+
 o esportazione
-2 Esame di una domanda per un’autorizzazione generale d’importazione o d’esportazione
 
 75.–
+
+2 Esame di una domanda per un’autorizzazione generale d’importa-
+
+zione o d’esportazione
+
 200.–
 
 III. Emolumenti per dispositivi medici
 franchi
 
 1 Designazione di un servizio di valutazione della conformità per
+
 dispositivi medici
+
+5 000.–
+
 2 Modifica nella designazione di un servizio di valutazione della
+
 conformità per dispositivi medici
-3 Ricezione di una notifica di esperimenti clinici con dispositivi
-medici
-4 Esame di una domanda per la concessione di un’autorizzazione
-eccezionale per l’immissione in commercio di un dispositivo medico
-non conforme
-5 Rilascio di un certificato d’importazione o d’esportazione per un
-dispositivo medico
-
-5 000.–
-1 000.–
-1 000.–
 
 1 000.–
-100.–
-
-IV. Emolumenti per medicamenti per uso veterinario
-franchi
-1 Esame di una domanda per un’autorizzazione generale
-d’importazione o d’esportazione per
-a. un medicamento a base di un principio attivo nuovo
-b. un medicamento a base di un principio attivo noto
-c. un medicamento in co-marketing
-2 Esame di una domanda per il riconoscimento di
-a. un Formularium
-b. una monografia per un preparato di un Formularium
-c. modifiche di un Formularium o di una monografia per preparati
-di un Formularium
-
-5 000.–
-1 500.–
-500.–
-1 000.–
-1 500.–
-500.–
 
 7
 
@@ -454,27 +604,145 @@ di un Formularium
 Sostanze terapeutiche
 
 franchi
+3 Ricezione di una notifica di esperimenti clinici con dispositivi
+
+medici
+4 Esame di una domanda per la concessione di un’autorizzazione
+eccezionale per l’immissione in commercio di un dispositivo medico
+non conforme
+5 Rilascio di un certificato d’importazione o d’esportazione per un
+dispositivo medico
+
+1 000.–
+
+1 000.–
+100.–
+
+IV. Emolumenti per medicamenti per uso veterinario
+franchi
+1 Esame di una domanda per un’autorizzazione generale
+
+d’importazione o d’esportazione per
+a.
+
+un medicamento a base di un principio attivo nuovo
+
+5 000.–
+
+b.
+
+un medicamento a base di un principio attivo noto
+
+1 500.–
+
+c. un medicamento in co-marketing
+2 Esame di una domanda per il riconoscimento di
+
+500.–
+
+a.
+
+un Formularium
+
+1 000.–
+
+b.
+
+una monografia per un preparato di un Formularium
+
+1 500.–
+
+c.
+
+modifiche di un Formularium o di una monografia per preparati di un Formularium
+
+500.–
+
 3 Esame di una domanda per
 
-a. la modifica soggetta ad autorizzazione di un medicamento
-b. la proroga dell’omologazione di un medicamento
-4 Controllo degli oneri e delle condizioni in caso di Monitored
-Release
-5 Ricezione della modifica di un medicamento soggetta a notifica
-6 Rilascio o conferma di
+8
+
+a.
+
+la modifica di un medicamento soggetta all’obbligo di
+autorizzazione
+
+b.
+
+la modifica di un medicamento soggetta all’obbligo di
+autorizzazione nell’ambito di una domanda cumulativa
+– per il primo medicamento
+– per ogni altro medicamento
 
 1 000.–
 250.–
-750.–
+
+c.
+
+la modifica di un medicamento soggetta all’obbligo di
+autorizzazione, senza perizia scientifica
+
 500.–
 
-a. un certificato d’esercizio, di liberazione di partite,
+d.
+
+la modifica di un medicamento soggetta all’obbligo di
+autorizzazione, senza perizia scientifica nell’ambito di una
+domanda cumulativa
+– per il primo medicamento
+– per ogni altro medicamento
+
+e.
+
+la proroga dell’omologazione di un medicamento
+
+f.
+
+la modifica di dati e testi sui contenitori e sul materiale
+
+1 000.–
+
+500.–
+250.–
+250.–
+
+812.214.5
+
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+
+franchi
+
+d’imballaggio di un medicamento (escluso il foglietto
+illustrativo) soggetta all’obbligo di autorizzazione
+4 Controllo degli oneri e delle condizioni in caso di Monitored
+Release
+
+250.–
+750.–
+
+5 Ricezione della modifica di un medicamento soggetta a notifica
+
+250.–
+
+6 Rilascio o conferma di
+
+a.
+
+un certificato d’esercizio, di liberazione di partite,
 d’importazione o d’esportazione
-b. un certificato per un prodotto
-c. un allegato a un certificato
 
 100.–
+
+b.
+
+un certificato per un prodotto
+
 200.–
+
+c.
+
+un allegato a un certificato
+
 100.–
 
 V. Emolumenti per la vendita
@@ -482,9 +750,7 @@ Livello
 
 Prezzo di fabbrica per la consegna di un medicamento, in franchi
 
-Emolumento per
-confezione venduta,
-in franchi
+Emolumento per confezione venduta, in franchi
 
 1
 2
@@ -500,18 +766,18 @@ in franchi
 12
 13
 
-0 - 1.99
-2 - 4.99
-5 - 10.99
-11 - 16.99
-17 - 21.99
-22 - 27.99
-28 - 41.99
-42 - 55.99
-65 - 90.99
-91 - 121.99
-122 - 194.99
-195 - 364.99
+0–1.99
+2–4.99
+5–10.99
+11–16.99
+17–21.99
+22–27.99
+28–41.99
+42–55.99
+65–90.99
+91–121.99
+122–194.99
+195–364.99
 da 365
 
 –.01
@@ -528,80 +794,155 @@ da 365
 1.0
 1.5
 
-8
-
-Emolumenti dell’Istituto svizzero per gli agenti terapeutici
-
-812.214.5
-
 VI. Emolumenti per autorizzazioni d’esercizio e ispezioni
 franchi
-
 1 Esame della domanda per il rilascio o la proroga di
+
 un’autorizzazione d’esercizio per
-a. la fabbricazione di medicamenti
-b. il commercio all’ingrosso di medicamenti
-c. l’importazione di medicamenti pronti per l’uso
-d. l’esportazione di medicamenti pronti per l’uso
-e. il commercio di medicamenti all’estero dalla Svizzera
-f. il prelievo di sangue per trasfusioni o per la fabbricazione di
-medicamenti di cui all’articolo 34 LATer
-g. la fabbricazione e la lavorazione di stupefacenti
-h. la coltivazione di piante o di funghi per l’ottenimento di
-stupefacenti
-i. il commercio e la fornitura di stupefacenti
-j. il commercio di prodotti chimici precursori
-2 Esame di una domanda per la modifica di un’autorizzazione
-d’esercizio per
-a. la fabbricazione di medicamenti
-b. il commercio all’ingrosso di medicamenti
-c. l’importazione di medicamenti pronti per l’uso
-d. l’esportazione di medicamenti pronti per l’uso
-e. il commercio di medicamenti all’estero dalla Svizzera
-f. il prelievo di sangue per trasfusioni o per la fabbricazione di
-medicamenti di cui all’articolo 34 LATer
-g. la fabbricazione e la lavorazione di stupefacenti
-h. la coltivazione di piante o di funghi per l’ottenimento di
-stupefacenti
-i. il commercio e la fornitura di stupefacenti
-j. il commercio di prodotti chimici precursori
-3 Ispezione, per mezza giornata e per ispettore
+a.
+
+la fabbricazione di medicamenti
 
 500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-200.–
 
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-100.–
-800.–
+b.
 
+il commercio all’ingrosso di medicamenti
+
+500.–
+
+c.
+
+l’importazione di medicamenti pronti per l’uso
+
+500.–
 9
 
 812.214.5
 
 Sostanze terapeutiche
 
+franchi
+
+d.
+
+l’esportazione di medicamenti pronti per l’uso
+
+500.–
+
+e.
+
+il commercio di medicamenti all’estero dalla Svizzera
+
+500.–
+
+f.
+
+il prelievo di sangue per trasfusioni o per la fabbricazione di
+medicamenti di cui all’articolo 34 LATer
+
+500.–
+
+g.
+
+la fabbricazione e la lavorazione di stupefacenti
+
+500.–
+
+h.
+
+la coltivazione di piante o di funghi per l’ottenimento di stupefacenti
+
+500.–
+
+i.
+
+il commercio e la fornitura di stupefacenti
+
+500.–
+
+j.
+
+il commercio di prodotti chimici precursori
+
+200.–
+
+2 Esame di una domanda per la modifica di un’autorizzazione
+
+d’esercizio per
+a.
+
+la fabbricazione di medicamenti
+
+200.–
+
+b.
+
+il commercio all’ingrosso di medicamenti
+
+200.–
+
+c.
+
+l’importazione di medicamenti pronti per l’uso
+
+200.–
+
+d.
+
+l’esportazione di medicamenti pronti per l’uso
+
+200.–
+
+e.
+
+il commercio di medicamenti all’estero dalla Svizzera
+
+200.–
+
+f.
+
+il prelievo di sangue per trasfusioni o per la fabbricazione di
+medicamenti di cui all’articolo 34 LATer
+
+200.–
+
+g.
+
+la fabbricazione e la lavorazione di stupefacenti
+
+200.–
+
+h.
+
+la coltivazione di piante o di funghi per l’ottenimento di stupefacenti
+
+200.–
+
+il commercio e la fornitura di stupefacenti
+
+200.–
+
+j. il commercio di prodotti chimici precursori
+3 Ispezione, per mezza giornata e per ispettore
+
+100.–
+800.–
+
+i.
+
 VII. Emolumenti amministrativi
 franchi
 
 Emolumento in funzione delle spese, all’ora
 
+10
+
 200.–
+
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+
+812.214.5
 
 VIII. Emolumenti per provvedimenti amministrativi particolari
 franchi
@@ -616,6 +957,12 @@ franchi
 
 Emolumento per informazioni scritte in funzione delle spese, all’ora
 
-10
-
 200.–
+
+11
+
+812.214.5
+
+12
+
+Sostanze terapeutiche

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/522"
 title: "Ordonnance du 9 novembre 2001 sur les émoluments de l'Institut suisse des produits thérapeutiques (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)"
 short: "OEPT"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20020101-fr-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20021101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20021101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits thérapeutiques
 812.214.5
 
 (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)
-du 9 novembre 2001 (Etat le 28 décembre 2001)
+du 9 novembre 2001 (Etat le 22 octobre 2002)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 72, let. f, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -272,7 +272,7 @@ Emoluments des produits thérapeutiques
 
 812.214.5
 
-Annexe
+Annexe4
 (art. 4 à 7)
 
 I. Emoluments pour médicaments à usage humain
@@ -368,6 +368,8 @@ de la médecine complémentaire
 
 5 Examen d’une demande
 
+4
+
 a.
 
 de modification d’un médicament en procédure rapide
@@ -376,22 +378,12 @@ de modification d’un médicament en procédure rapide
 
 b.
 
-de modification d’un médicament, soumise à approbation
+de modification d’un médicament soumise à approbation
 
 2 000.–
 
-c.
-
-de modification d’un médicament soumise à approbation,
-sans expertise scientifique
-
-1 000.–
-
-d.
-
-de modification d’un médicament de la médecine complémentaire, soumise à approbation
-
-1 000.–
+Mise à jour selon le ch. I de l’O de l’institut du 12 sept. 2002, en vigueur depuis
+le 1er nov. 2002 (RO 2002 3321).
 
 5
 
@@ -401,12 +393,64 @@ Substances thérapeutiques
 
 Francs
 
+c.
+
+de modification d’un médicament soumise à approbation,
+dans le cadre d’une demande groupée
+– pour le premier médicament
+– pour tout médicament suivant
+
+2 000.–
+250.–
+
+d.
+
+de modification d’un médicament soumise à approbation,
+sans expertise scientifique
+
+1 000.–
+
 e.
+
+de modification d’un médicament soumise à approbation,
+sans expertise scientifique, dans le cadre d’une demande
+groupée
+– pour le premier médicament
+– pour tout médicament suivant
+
+1 000.–
+250.–
+
+f.
+
+de modification d’un médicament de la médecine complémentaire, soumise à approbation
+
+1 000.–
+
+g.
+
+de modification d’un médicament de la médecine complémentaire, soumise à approbation, dans le cadre d’une demande
+groupée
+– pour le premier médicament
+– pour tout médicament suivant
+
+1 000.–
+250.–
+
+h.
 
 de modification d’une autorisation pour un procédé de
 fabrication
 
+i
+
+de modification soumise à approbation des données et textes
+figurant sur l’emballage primaire et sur le matériel d’emballage
+d’un médicament (à l’exception de la notice d’emballage)
+
 2 000.–
+
+250.–
 
 6 Examen d’une demande de reconnaissance pour
 
@@ -430,6 +474,8 @@ monographie d’un formulaire pharmaceutique
 1 000.–
 
 7 Examen d’une demande d’autorisation pour
+
+6
 
 a.
 
@@ -456,6 +502,11 @@ d’un produit sanguin labile
 
 100.–
 
+Emoluments des produits thérapeutiques
+
+812.214.5
+
+Francs
 8 Examen d’une demande de transfert dans une autre catégorie de
 
 remise pour
@@ -515,8 +566,6 @@ d’une annonce d’essai clinique de médicament
 
 a.
 
-6
-
 d’un certificat d’exploitation, de libération de lots,
 d’importation ou d’exportation
 
@@ -534,9 +583,11 @@ d’une annexe à un certificat
 
 100.–
 
-Emoluments des produits thérapeutiques
+7
 
 812.214.5
+
+Substances thérapeutiques
 
 II. Emoluments pour stupéfiants, substances psychotropes,
 précurseurs ou autres produits chimiques utilisés pour la
@@ -604,6 +655,8 @@ un médicament en co-marketing
 
 2 Examen d’une demande de reconnaissance pour
 
+8
+
 a.
 
 un formulaire pharmaceutique
@@ -623,25 +676,59 @@ monographie d’un formulaire pharmaceutique
 
 500.–
 
+Emoluments des produits thérapeutiques
+
+812.214.5
+
+Francs
 3 Examen d’une demande
 
 a.
 
-de modification soumise à approbation pour un médicament
+de modification d’un médicament soumise à approbation
+
+1 000.–
 
 b.
 
-de prolongation de l’autorisation d’un médicament
+de modification d’un médicament soumise à approbation,
+dans le cadre d’une demande groupée
+– pour le premier médicament
+– pour tout médicament suivant
 
 1 000.–
 250.–
-7
 
-812.214.5
+de modification d’un médicament soumise à approbation ,
+sans expertise scientifique
 
-Substances thérapeutiques
+500.–
 
-Francs
+c.
+d.
+
+de modification d’un médicament soumise à approbation ,
+sans expertise scientifique, dans le cadre d’une demande
+groupée
+– pour le premier médicament
+– pour tout médicament suivant
+
+e.
+
+de prolongation de l’autorisation d’un médicament
+
+500.–
+250.–
+250.–
+
+f.
+
+de modification soumise à approbation des données et textes
+figurant sur l’emballage primaire et sur le matériel d’emballage
+d’un médicament (à l’exception de la notice d’emballage)
+
+250.–
+
 4 Contrôle des charges et des conditions Monitored Release pour
 
 un médicament
@@ -652,7 +739,7 @@ un médicament
 
 d’annoncer
 
-500.–
+250.–
 
 6 Etablissement ou confirmation
 
@@ -675,6 +762,12 @@ d’une annexe à un certificat
 
 100.–
 
+9
+
+812.214.5
+
+Substances thérapeutiques
+
 V. Emoluments de vente
 Echelon
 
@@ -686,88 +779,48 @@ par emballage vendu
 en francs
 
 1
-
-0–
-
-1.99
-
-–.01
-
 2
-
-2–
-
-4.99
-
-–.03
-
 3
-
-5 – 10.99
-
-–.06
-
 4
-
-11 – 16.99
-
-–.1
-
 5
-
-17 – 21.99
-
-–.14
-
 6
-
-22 – 27.99
-
-–.18
-
 7
-
-28 – 41.99
-
-–.25
-
 8
-
-42 – 55.99
-
-–.35
-
 9
-
-65 – 90.99
-
-–.4
-
 10
-
-91 – 121.99
-
-–.5
-
 11
-
-122 – 194.99
-
-–.7
-
 12
-
-195 – 364.99
-
-1.0
-
 13
 
+0– 1.99
+2– 4.99
+5– 10.99
+11– 16.99
+17– 21.99
+22– 27.99
+28– 41.99
+42– 55.99
+65– 90.99
+91–121.99
+122–194.99
+195–364.99
 dès 365
 
+–.01
+–.03
+–.06
+–.1
+–.14
+–.18
+–.25
+–.35
+–.4
+–.5
+–.7
+1.0
 1.5
 
-8
+10
 
 Emoluments des produits thérapeutiques
 
@@ -910,7 +963,7 @@ le commerce de précurseurs
 
 800.–
 
-9
+11
 
 812.214.5
 
@@ -935,6 +988,6 @@ Francs
 
 Emolument pour renseignements écrits, par heure
 
-10
+12
 
 200.–
