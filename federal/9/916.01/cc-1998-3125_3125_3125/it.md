@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20000701-it-pdf-a.pdf"
+version: "2000-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20000715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20000715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 11 luglio 2000)
+del 7 dicembre 1998 (Stato 25 luglio 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -74,9 +74,10 @@ Sdoganamento elettronico
 1 Lo sdoganamento dei prodotti agricoli importati deve avvenire mediante elabora-
 
 zione dati elettronica.
-2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può concedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
-importazioni occasionali.
+2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può con-
 
+cedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
+importazioni occasionali.
 Art. 4
 
 Invii
@@ -188,6 +189,7 @@ Condizione generale per l’attribuzione di quote di contingente
 doganale
 
 1 Le quote di contingente doganale possono essere attribuite a persone con domicilio
+
 o sede sul territorio doganale svizzero.
 2 Per l’attribuzione di una quota di contingente doganale è necessario un PGI.
 
@@ -203,10 +205,11 @@ quota di contingente doganale del titolare.
 2 L’accordo sull’utilizzazione deve avvenire prima dell’accettazione della dichiarazione doganale e deve essere annunciato per scritto all’Ufficio federale prima delle
 operazioni di sdoganamento.
 3 Nella dichiarazione doganale occorre riportare il numero di PGI della persona
+
 avente diritto a una quota di contingente doganale che importa il prodotto agricolo.
 4 Nell’attribuzione di quote di contingente doganale in funzione delle importazioni
-(cifre comparative d’importazione) e nell’attribuzione in funzione dell’ordine di entrata delle domande di permesso (sempreché siano previste limitazioni) il quantitativo importato è addebitato alla persona sulla base del cui PGI doveva essere importato il prodotto agricolo, conformemente al capoverso 3.
 
+(cifre comparative d’importazione) e nell’attribuzione in funzione dell’ordine di entrata delle domande di permesso (sempreché siano previste limitazioni) il quantitativo importato è addebitato alla persona sulla base del cui PGI doveva essere importato il prodotto agricolo, conformemente al capoverso 3.
 Art. 15
 
 Pubblicazione
@@ -317,12 +320,14 @@ prodotti specifici.
 Agricoltura
 
 3 Le esigenze qualitative sono rispettate quando i prodotti agricoli corrispondono ai
+
 criteri qualitativi formulati dalle ditte o delle organizzazioni che l’Ufficio federale ha
 incaricato della vigilanza.
 4 Un prodotto agricolo indigeno può essere oggetto una sola volta di una prestazione
 
 all’interno del Paese.
 5 Se l’importazione all’ADC è vincolata alla condizione che il titolare della quota di
+
 contingente doganale fornisca una prestazione all’interno del Paese entro una determinata quantità ed entro il periodo di contingentamento, l’importatore ha la possibilità di continuare ad importare prodotti agricoli all’ADC, anche se il contingente
 doganale è già esaminato.
 
@@ -458,6 +463,7 @@ Art. 33
 1 D’intesa con il Dipartimento federale delle finanze (Amministrazione federale
 delle dogane) il DFE adotta i provvedimenti organizzativi necessari per un’applicazione tempestiva ed efficace delle clausole di salvaguardia previste da accordi internazionali nel settore agricolo.
 2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
+
 federale, il DFE decide dell’applicazione.
 3 Se si può supporre che tutte le relative condizioni siano soddisfatte, è possibile ri-
 
@@ -6010,10 +6016,9 @@ doganale
 
 48
 
-Aggiornato giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628), il n. I dell’O
-dell’UFAG del 17 dic. 1999 (RU 2000 180), il n. I dell’O del DFE del 14 feb. 2000
-(RU 2000 620) e il n. I dell'O del 31 mag. 2000, in vigore dal 1° lug. 2000 (RU 2000
-1488).
+Aggiornato giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628), il n. I dell’O del DFE
+del 14 feb. 2000 (RU 2000 620), il n. I dell’O del 31 mag. 2000 (RU 2000 1488) e il n. I
+dell’O dell’UFAG del 6 lug. 2000 (RU 2000 1885).
 
 916.01
 
@@ -6672,6 +6677,12 @@ Latticini diversi
 
 0403.
 
+200
+[5]
+
+0404.
+0405.
+
 1091
 9041
 9051
@@ -6679,43 +6690,53 @@ Latticini diversi
 9081
 2010
 
-200
-[5]
+Burro
+fresco, non salato
+0405.
+Altro
+0405.
+Aumento temporaneo del contingente doganale 0405.
+per il 2000
+0405.
 
-0405.1011
-0405. 9010
-0406. 9051
-9059
+1011
+1091
+1011
+1091
 
 1100
-10
-2624
-[7]
 
-0404.
-0405.
 07.4
 07.41
+07.41.1
+
+(tonnellate)
+[4]
+
+2000
+
 07.42
 07.5
 
-Burro
-fresco, non salato
 altre materie grasse del latte
 "Contingente Fontal"
+
+0405.
+0406.
+
+9010
+9051
+9059
+
+10
+2624
+[7]
 
 07.6
 
 Altri latticini
 
 0401.
-0402.
-
-0403.
-
-0404.
-
-0406.
 
 3010
 3020
@@ -6740,15 +6761,16 @@ Altri latticini
 1020
 1090
 2010
-2090
-3010
-3090
-4010
-
-(tonnellate)
-[4]
 
 [8]
+
+0402.
+
+0403.
+
+0404.
+
+0406.
 
 55
 
@@ -6775,6 +6797,10 @@ doganale
 (tonnellate)
 [1]
 
+2090
+3010
+3090
+4010
 4021
 4029
 4081
