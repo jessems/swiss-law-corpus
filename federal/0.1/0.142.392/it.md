@@ -1,0 +1,147 @@
+---
+jurisdiction: "CH"
+sr: "0.142.392"
+eli: "https://fedlex.data.admin.ch/eli/cc/2004/63"
+title: "Accordo del 21 marzo 2000 sulla concessione del transito di cittadini jugoslavi obbligati a partire (con allegati)"
+lang: "it"
+version: "2000-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/63/20000420/it/xml/fedlex-data-admin-ch-eli-cc-2004-63-20000420-it-xml-2.xml"
+format: "akn"
+---
+
+0.142.392
+
+RU **2004** 667
+
+Testo originale
+
+Accordo<br>sulla concessione del transito di cittadini jugoslavi<br>obbligati a partire
+
+Concluso a Berlino il 21 marzo 2000
+
+Entrato in vigore per la Svizzera il 20 aprile 2000
+
+(Stato 20 aprile 2000)
+
+Il Governo della Repubblica d’Albania,<br>il Consiglio dei ministri di Bosnia e Erzegovina,<br>il Governo della Repubblica federale di Germania,<br>il Governo della Repubblica Italiana,<br>il Governo della Repubblica di Croazia,<br>il Governo federale della Repubblica d’Austria,<br>il Consiglio federale svizzero,<br>il Governo della Repubblica di Slovenia,<br>il Governo della Repubblica di Ungheria,
+
+hanno convenuto quanto segue:
+
+###### Art. 1 Transito a scopo di rimpatrio
+
+<sup>(1)</sup> Le Parti contraenti autorizzano un unico transito volontario, attraverso il proprio territorio nazionale a scopo di rimpatrio, di cittadini jugoslavi[^1] soggiornanti nel territorio nazionale di una Parte contraente che non adempiono le condizioni vigenti per un’ulteriore dimora. Ciò non vale nei casi in cui uno Stato di transito ha pronunciato un divieto d’entrata nei confronti della persona interessata.
+
+<sup>(2)</sup> Presupposto per il transito è il possesso di un passaporto o documento sostitutivo del passaporto della Repubblica federale di Jugoslavia[^2] valido giusta il diritto jugoslavo vigente in materia di passaporti. Per il rimpatrio da uno Stato di partenza attraverso il territorio nazionale di una Parte contraente verso il Kosovo si può, se del caso, rilasciare un documento nazionale sostitutivo del passaporto della Parte contraente oppure un documento internazionale sostitutivo del passaporto (lasciapassare UE). I modelli dei documenti sostitutivi del passaporto nazionale o internazionale menzionati figurano nell’allegato 1[^3] del presente accordo. L’esame dell’idoneità di tali documenti di viaggio per il rimpatrio è a carico dello Stato di partenza. Nel documento di viaggio è riportata una menzione (contrassegno) sulla qualità di rimpatriato verso la Jugoslavia con una validità di tre mesi. I modelli della menzione (contrassegno) figurano nell’allegato 2 del presente accordo.
+
+<sup>(3)</sup> Lo Stato di partenza si impegna a riammettere la persona per cui non è garantita la prosecuzione volontaria del viaggio attraverso possibili Stati di transito oppure l’ingresso nello Stato di destinazione. In questo caso gli Stati di transito permettono un ulteriore transito. All’occorrenza, le autorità competenti dello Stato di transito in questione rilasciano un documento sostitutivo di viaggio per il ritorno nello Stato di partenza della persona interessata. I modelli di questi documenti sostitutivi di viaggio figurano nell’allegato 3 del presente accordo.
+
+<sup>(4)</sup> Le Parti contraenti devono fare in modo che il transito dei cittadini jugoslavi avvenga per la via più diretta possibile. Le autorità competenti dello Stato di partenza annotano nel documento di viaggio della persona interessata gli Stati previsti per il transito.
+
+<sup>(5)</sup> Non è necessario un visto di transito delle Parti contraenti.
+
+<sup>(6)</sup> Il presente accordo non tange le disposizioni della legislazione doganale delle Parti contraenti.
+
+<sup>(7)</sup> Gli Stati di transito possono registrare i dati personali (cognome, nome, data di nascita, luogo di nascita, tipo e numero del documento di viaggio) come anche luogo e orario dell’entrata e dell’uscita della persona interessata.
+
+###### Art. 2 Riammissione
+
+<sup>(1)</sup> Per l’adempimento dell’obbligo di riammissione conformemente all’articolo 1 paragrafo 3, gli Stati di partenza registrano i dati personali (cognome, nome, data di nascita, luogo di nascita), il tipo e il numero del documento di viaggio menzionato nell’articolo 1 paragrafo 2 come anche altri dati necessari all’identificazione in caso di perdita del documento di viaggio (ad es. copia del documento di viaggio, compresa fotografia).
+
+<sup>(2)</sup> I costi a carico di una Parte contraente per la riammissione giusta l’articolo 1 paragrafo 3 causati da trasporto, accompagnamento necessario, vitto e alloggio e altro sono assunti dallo Stato di partenza. Il rimborso dei costi avviene entro 60 giorni dal ricevimento della fattura.
+
+###### Art. 3 Protezione dei dati
+
+<sup>(1)</sup>
+
+Nella misura in cui per l’esecuzione del presente accordo sono registrati o trasmessi dati personali, questi ultimi possono concernere esclusivamente informazioni riguardo a:
+
+- 1. dati personali delle persone transitanti (cognome, nome, se del caso cognome precedente, soprannomi o pseudonimi, data e luogo di nascita, sesso, cittadinanza attuale e precedente),
+- 2. dati sui documenti di viaggio (tipo, numero, durata di validità, data, autorità e luogo di rilascio, ecc.),
+- 3. su richiesta di una Parte contraente, altri dati necessari all’identificazione della persona in questione.
+
+<sup>(2)</sup>
+
+Nella misura in cui in base al presente accordo vengono trasmessi dati personali in conformità al diritto nazionale, le seguenti disposizioni si applicano quale complemento, in osservanza della legislazione vigente per ciascuna Parte contraente:
+
+- 1. I dati personali comunicati al destinatario possono essere trattati soltanto allo scopo indicato e alle condizioni fissate dall’autorità mittente.
+- 2. Il destinatario informa l’autorità mittente, su richiesta, in merito all’utilizzazione dei dati trasmessi e dei risultati così ottenuti.
+- 3. I dati personali vanno trasmessi esclusivamente ai servizi competenti. Una trasmissione successiva ad altri servizi può essere fatta soltanto previa approvazione del servizio mittente.
+- 4. Il servizio mittente deve accertarsi dell’esattezza dei dati da trasmettere come anche della necessità e della proporzionalità rispetto allo scopo perseguito con la comunicazione. A questo proposito, deve essere tenuto conto dei divieti di trasmissione vigenti secondo il diritto nazionale applicabile. Se risulta che sono stati trasmessi dati inesatti o che la trasmissione era indebita, il mittente deve avvertire immediatamente il destinatario. Quest’ultimo è obbligato a procedere alla rettificazione o alla distruzione dei dati in questione.
+- 5. I servizi mittenti e destinatari sono obbligati a documentare la trasmissione e la ricezione di dati personali.
+- 6. I servizi mittenti e destinatari sono obbligati a proteggere efficacemente i dati personali trasmessi contro l’accesso non autorizzato, le modifiche abusive e la comunicazione non autorizzata.
+- 7. La persona interessata, su richiesta, deve essere informata sui suoi dati personali trasmessi e sull’utilizzazione prevista. L’obbligo d’informare non sussiste se risulta che l’interesse pubblico a non comunicare informazioni è preponderante rispetto all’interesse della persona in questione ad essere informata. Per il rimanente, il diritto della persona interessata a ricevere informazioni sui dati che la concernono personalmente si basa sul diritto nazionale della Parte contraente sul cui territorio nazionale è stata chiesta l’informazione.
+- 8. Nella misura in cui il diritto nazionale applicabile agli organi mittenti preveda, in merito ai dati personali trasmessi, speciali termini di cancellazione, il servizio mittente lo comunica al destinatario. Indipendentemente da questi termini, i dati personali trasmessi devono essere cancellati non appena non sono più necessari per lo scopo per cui sono stati comunicati.
+
+###### Art. 4 Organi competenti
+
+<sup>(1)</sup> Gli organi competenti per la ricezione delle richieste, la verifica e l’esecuzione della riammissione giusta l’articolo 1 paragrafo 3 e l’articolo 2 sono per
+
+- 1. il Governo della Repubblica d’Albania<br> Ministria e Rendit Publik<br> Departament i Policise se Huayve<br> Sheshi Skenderbej 3<br> Tirana<br> Tel.: +355 42 28098 (centro)<br> +355 42 26801 (centralino)<br> Fax: +355 42 63607
+- 2. il Consiglio dei ministri di Bosnia e Erzegovina<br> Ministarstvo civilnih poslova i kommunikacija<br> Sektor za izbjeglice<br> Ulica Musala Br. 9<br> Sarajevo, 71000<br> Tel./fax: +387 71 442 870 e 650 068
+- 3. il Governo della Repubblica federale di Germania<br> Grenzschutzdirektion<br> Roonstrasse 13<br> D-56068 Coblenza<br> Tel.: +49261/399-0 (centralino)<br> Fax: +49261/399-218
+- 4. il Governo della Repubblica Italiana<br> Ministero dell’Interno<br> Dipartimento della Pubblica Sicurezza<br> Direzione Centrale della Polizia Stradale,<br> Ferroviaria, di Frontiera e Postale<br> Servizio Immigrazione e Polizia di Frontiera<br> Via Cavour 6<br> I-00184 Roma<br> Tel.: +39 465 39625 o +39 06 465 39669<br> Fax: +39 06 465 39993 o +39 06 465 39994
+- 5. il Governo della Repubblica di Croazia<br> Ministarstvo unutarnjih poslova Republike Hrvatske <br> Sektor policije<br> Odjel granicne policije<br> Savska cesta 39<br> HR-10 000 Zagabria<br> Tel.: +385 1 61 22479<br> Fax: +385 1 61 22836
+- 6. il Governo federale della Repubblica d’Austria<br> Bundesministerium für Inneres <br> Abteilung III/16<br> Am Hof 4<br> A-1014 Vienna<br> Tel.: +431/53126 interno: 4621<br> Fax: +431/53126 interno: 4648
+- 7. il Consiglio federale svizzero<br> Dipartimento federale di giustizia e polizia<br> Ufficio federale dei rifugiati (UFR)[^4]<br> Taubenstrasse 16, CH - 3003 Berna-Wabern<br> Tel.: 0041 31 325 94 14<br> Fax: 0041 31 325 91 15
+- 8. il Governo della Repubblica di Slovenia<br> Ministrstvo za Notranje Zadeve<br> Stefanova 2<br> SL-1501 Lubiana<br> Tel.: +386 61 217 580<br> Fax: +386 61 217 450
+- 9. Il Governo della Repubblica di Ungheria<br> Belügyminisztérium<br> Bevándorlási és Állampolgársági Hivatal<br> Budafoki út 60. <br> Pf.:314<br> H-1903 Budapest<br> Tel.: +36 1 463 9152<br> Fax: +36 1 463 9153
+
+<sup>(2)</sup> Gli organi competenti rispondono immediatamente alle domande sottoposte nel quadro del presente accordo, al più tardi però entro due settimane dalla ricezione.
+
+###### Art. 5 Obbligo di consultazione
+
+Le Parti contraenti si impegnano a risolvere di comune accordo i problemi che sorgono dall’applicazione del presente accordo e a trasmettersi tutte le informazioni necessarie. Ciascuna Parte contraente può, all’occorrenza, indire senza indugio <br>colloqui volti a risolvere i problemi sorti nell’applicazione del presente accordo.
+
+###### Art. 6 Priorità degli accordi internazionali
+
+Il presente accordo non tange gli impegni delle Parti contraenti derivanti da altri accordi internazionali.
+
+###### Art. 7 Durata di validità, entrata in vigore, depositario
+
+<sup>(1)</sup> Il presente accordo è concluso a tempo indeterminato.
+
+<sup>(2)</sup> Per le Parti contraenti che hanno firmato il presente accordo e non devono adempiere altre condizioni di diritto interno, il presente accordo entra in vigore 30 giorni successivi alla firma.
+
+<sup>(3)</sup> Per le Parti contraenti che devono adempiere altre condizioni di diritto interno, il presente accordo entra in vigore il primo giorno del secondo mese successivo al giorno in cui l’ultima Parte contraente ha notificato al depositario giusta il paragrafo 5 del presente articolo che dal canto suo sono adempiute le necessarie condizioni di diritto interno.
+
+<sup>(4)</sup> Le Parti contraenti di cui al paragrafo 3 applicano provvisoriamente il presente accordo a contare dal trentesimo giorno dalla firma conformemente alla dichiarazione allegata. La dichiarazione in allegato è parte integrante del presente accordo.
+
+<sup>(5)</sup> Il Governo della Repubblica federale di Germania è depositario del presente accordo.
+
+###### Art. 8 Adesione di Stati terzi
+
+<sup>(1)</sup> Le Parti contraenti convengono che possono aderire al presente accordo anche altri Stati.
+
+<sup>(2)</sup> Dopo ricezione della domanda d’adesione, il depositario avverte immediatamente per via diplomatica le altre Parti contraenti. Le Parti contraenti si esprimono sulla domanda d’adesione entro 30 giorni dalla ricezione della comunicazione da parte del depositario.
+
+<sup>(3)</sup> Per lo Stato aderente, l’accordo entra in vigore 30 giorni dopo la ricezione presso il depositario dell’ultima approvazione delle altre Parti contraenti. Il depositario informa tutte le Parti contraenti riguardo all’entrata in vigore.
+
+###### Art. 9 Sospensione, denuncia
+
+<sup>(1)</sup> Ciascuna Parte contraente può, per importanti motivi, in particolare in caso di disturbo o pericolo per la sicurezza o la salute pubbliche, dopo consultazione con le altre Parti contraenti sospendere o denunciare il presente accordo mediante notifica indirizzata al depositario.
+
+<sup>(2)</sup> La sospensione entra in vigore il giorno dopo la ricezione della notifica di sospensione; la denuncia il primo giorno del mese successivo alla ricezione della notifica di denuncia da parte del depositario.
+
+Fatto a Berlino, in data 21 marzo 2000 in un esemplare originale nelle lingue albanese, bosniaca, tedesca, italiana, croata, slovena e ungherese, tutti i testi facenti <br>parimenti fede.
+
+(Seguono le firme)
+
+Allegato
+
+# Dichiarazione<br>conformemente all’articolo 7 paragrafo 4 dell’Accordo
+
+I Governi di Albania, Bosnia e Erzegovina, Croazia, Slovenia e Ungheria dichiarano di applicare provvisoriamente il presente accordo fino all’adempimento delle necessarie condizioni di diritto interno.
+
+Campo d’applicazione dell’accordo il 26 agosto 2003
+
+| Stati partecipanti | Ratifica<br>Firmato senza riserva<br>di ratificazione (F) | Entrata in vigore |  |  |  |
+|---|---|---|---|---|---|
+| Austria | 21 marzo | 2000 | F | 20 aprile | 2000 |
+| Germania | 21 marzo | 2000 | F | 20 aprile | 2000 |
+| Italia | 21 marzo | 2000 | F | 20 aprile | 2000 |
+| Svizzera | 21 marzo | 2000 | F | 20 aprile | 2000 |
+
+[^1]: Attualmente: cittadini di Serbia e Montenegro.
+[^2]: Attualmente: Serbia e Montenegro.
+[^3]: Gli all. 1, 2 e 3 non sono pubblicati nella RU.
+[^4]: Ora: Segreteria di Stato della migrazione (SEM) (vedi RU 2014 4451). Quellenweg 6 CH-3003 Berna-Wabern. Tel. +41 58 465 11 11, Fax +41 58 465 93 79
