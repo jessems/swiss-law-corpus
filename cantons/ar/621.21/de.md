@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "621.21"
 title: "Verordnung über die amtlichen Grundstückschätzungen (Steuer- und Pfandschätzungen)"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/187012/de"
+version: "1995-01-01"
+source: "https://www.lexfind.ch/tolv/187015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2051"
 format: "pdf"
 ---
 
-466
+488
 
 Ausserrhodische Gesetzessammlung
 
@@ -18,71 +18,19 @@ Ausserrhodische Gesetzessammlung
 Verordnung
 über die amtlichen Grundstückschätzungen
 (Steuer- und Pfandschätzungen)
-Änderung vom 6. Dezember 19931)
-Der Kantonsrat des Kantons Appenzell A.Rh.
+Änderung vom 31. Mai 1994
+Der Regierungsrat des Kantons Appenzell A.Rh.
 beschliesst:
 I.
 Die Verordnung vom 3. Januar 1984 über die amtlichen Grundstückschätzungen (Steuer- und Pfandschätzungen) wird wie folgt geändert:
-Ingess
-Der Regierungsrat des Kantons Appenzell A.Rh., gestützt auf ... sowie Art. 8
-Abs. 1 der Verordnung vom ... zum Bundesgesetz vom 4. Oktober 1991
-über das bäuerliche Bodenrecht, verordnet ...
-Art. 1
+Art. 48
 
-Geltungsbereich
+Rechtsmittelinstanz
 
-Diese Verordnung findet Anwendung auf die Grundstückschätzungen für die
-Steuerveranlagung, die Errichtung von Gülten und Schuldbriefen sowie auf
-die Schätzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht.
-Art. 10
-
-Landwirtschaftliche Grundstücke
-
+Abs. 1 unverändert.
 2
+Die Behandlung von Rekursen obliebt dem Regierungsrat. Er kann einen
+oder mehrere Experten einsetzen und gestützt auf deren Gutachten entscheiden. Der Regierungsrat ist nicht an die Begehren der Parteien gebunden und kann die Schätzungsergebnisse auch zum Nachteil eines Rekurrenten abändern.
 
-Die dem Bundesgesetz über das bäuerliche Bodenrecht unterstellten
-Grundstücke gelten als landwirtschaftliche Grundstücke.
-Art. 12
-
-Wertgrössen
-
-Buchstabe b, Satz 2, aufgehoben.
-
-————————————
-1)
-
-Änderung gemäss Art. 10 Ziffer 1 der Verordnung vom 6. Dezember 1993 zum
-Bundesgesetz über das bäuerliche Bodenrecht
-
-621.21
-Art. 15
-
-Steuer- und Pfandschätzungen
-
-466
-
-Ertragswert der landwirtschaftlichen Grundstücke
-
-2
-
-Der Ertragswert wird nach den Bestimmungen des Bundesgesetzes über
-das bäuerliche Bodenrecht geschätzt.
-Art. 16
-
-Schätzungswert nach LEG
-
-aufgehoben.
-Art. 44
-
-Eröffnung des Schätzungsergebnisses
-
-Absatz 2:
-b) bei landwirtschaftlichen Grundstücken:
-den Ertragswert, zuzüglich allfälliger Verkehrswertzuschläge, die Belastungsgrenze und den Verkehrswert.
 II.
-Die Änderung tritt nach der Genehmigung durch das Eidg. Justiz- und Polizeidepartement1) am 1. Januar 1994 in Kraft.
-
-————————————
-1)
-
-21. Dezember 1993
+Die Änderung tritt am 1. Januar 1995 in Kraft.
