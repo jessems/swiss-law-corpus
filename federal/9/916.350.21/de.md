@@ -4,31 +4,27 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20031201-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.350.21
 Verordnung des EVD
 über die Höhe der Beihilfen für Milchprodukte
-sowie über Vorschriften für den Buttersektor
-und die Einfuhr von Vollmilchpulver
-
-916.350.21
-
-vom 7. Dezember 1998 (Stand am 25. November 2003)
+und Vorschriften für die Einfuhr von Vollmilchpulver1
+vom 7. Dezember 1998 (Stand am 30. Dezember 2003)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf die Artikel 9 und 14 der Verordnung vom 7. Dezember 19981
-über Zielpreis, Zulagen und Beihilfen im Milchbereich (MSV),
-und auf die Artikel 9 Absatz 2, 10 Absatz 3, 12 Absatz 4, 14 Absatz 2 und
-16 Absatz 2 der Verordnung vom 7. Dezember 19982 für den Übergang zur neuen
-Milchmarktordnung (Übergangsverordnung Milch),
-sowie auf Artikel 4 Absatz 2 der Verordnung vom 7. Dezember 19983
-über die Einfuhr von Milch und Milchprodukten, Speiseölen und Speisefetten
-sowie von Kasein und Kaseinaten (VEMSK),
+gestützt auf die Artikel 9 und 14 der Verordnung vom 7. Dezember 19982 über
+Zulagen und Beihilfen im Milchbereich (MSV),
+auf Artikel 10 Absatz 3 der Verordnung vom 7. Dezember 19983 für den Übergang
+zur neuen Milchmarktordnung (Übergangsverordnung Milch)
+und auf Artikel 4 Absatz 2 der Verordnung vom 7. Dezember 19984 über dieEinfuhr
+von Milch und Milchprodukten, Speiseölen und Speisefetten sowie von Kasein und
+Kaseinaten (VEMSK),5
 verordnet:
-Art. 14
+Art. 16
 
 Höhe der Beihilfen
 
@@ -37,38 +33,41 @@ Höhe der Beihilfen
 sowie die Höhe der Ausfuhrbeihilfen für Käse sind im Anhang festgelegt.
 2 Die Ausfuhrbeihilfe für Milchprodukte nach Artikel 12 Absatz 1 Buchstabe b der
 
-MSV beträgt 31 Rappen je Gehaltsäquivalent. Ein Gehaltsäquivalent entspricht dem
-Fett- und Proteingehalt eines Kilogramms Milch (73 g).
-Art. 2
-
-Verfahren zur Herstellung von Buttermischungen
-
-1 Für die Herstellung der Buttermischungen sind folgende Verfahren zugelassen:
-
+MSV beträgt je Gehaltsäquivalent:
 a.
 
-Mischung von gelagerter Butter;
+31 Rappen vom 1. Januar 2004 bis zum 30. April 2004;
 
 b.
 
-direktes Verfahren.
+29 Rappen ab 1. Mai 2004.7
 
-2 Bei der Mischung von gelagerter Butter müssen die Butterkomponenten mecha-
+3 Ein Gehaltsäquivalent entspricht dem Fett- und Proteingehalt eines Kilogramms
 
-nisch so behandelt werden, dass der Strukturbruch überwunden und eine ausreichende Wasserverteilung erreicht wird. Die Butter muss vollständig trocken geknetet
-werden (Prüfung mit Indikator-Papier). Ohne vorgängige Umarbeitung darf die
-Buttermischung nicht ausgeformt werden.
+Milch (73 g).8
 
 AS 1999 1220
 1
-SR 916.350.2
+Fassung gemäss Ziff. I der V des EVD vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5495).
 2
-SR 916.350.3
+SR 916.350.2
 3
-SR 916.355.1
+SR 916.350.3
 4
+SR 916.355.1
+5
+Fassung gemäss Ziff. I der V des EVD vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5495).
+6
 Fassung gemäss Ziff. I der V des EVD vom 21. Dez. 2001, in Kraft seit 1. Mai 2002
 (AS 2002 1100).
+7
+Fassung gemäss Ziff. I der V des EVD vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5495).
+8
+Eingefügt durch Ziff. I der V des EVD vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5495).
 
 1
 
@@ -76,30 +75,7 @@ Fassung gemäss Ziff. I der V des EVD vom 21. Dez. 2001, in Kraft seit 1. Mai 20
 
 Landwirtschaft
 
-3 Im direkten Verfahren wird:
-
-a.
-
-Die Vorzugsbutter unmittelbar nach ihrer Herstellung mit der Importbutter
-oder mit der Sirtenrahmbutter oder mit beiden Buttersorten vermischt; oder
-
-b.
-
-der Milch- mit dem Sirtenrahm direkt vermischt.
-
-4 Es darf nur ungesäuerte Sirtenrahmbutter beigemischt werden.
-
-Art. 3
-
-Aufgaben im Buttersektor
-
-1 Die Qualitätskontrolle der Vorzugsbutter sowie deren Bewertung nach Anhang 2
-
-der Übergangsverordnung Milch werden von der Organisation der Butterhersteller
-durchgeführt.
-2 Die Qualitätskontrolle und die Verwaltung der Marke «Die Butter» werden von der
-
-Organisation der Butterhersteller wahrgenommen.
+Art. 2─39
 Art. 4
 
 Inlandleistung für die Einfuhr von Vollmilchpulver
@@ -139,9 +115,6 @@ Art. 5
 Nachweis der Erfüllung der Übernahmepflicht
 
 Eine Inlandleistung gilt als erbracht, wenn der Importeur nachweist, dass er die entsprechende Menge inländisches Vollmilchpulver oder Milchkondensat
-
-2
-
 a.
 
 an einzelne Verarbeiter verkauft hat; oder
@@ -150,12 +123,7 @@ b.
 
 in seinem eigenen Betrieb weiterverarbeitet hat.
 
-Beihilfen für Milchprodukte, Vorschriften für den Buttersektor
-und die Einfuhr von Vollmilchpulver
-
 Art. 6
-
-916.350.21
 
 Vollzug
 
@@ -166,13 +134,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 
-3
+9
+
+2
+
+Aufgehoben durch Ziff. I der V des EVD vom 26. Nov. 2003, mit Wirkung seit 1. Jan.
+2004 (AS 2003 5495).
 
 916.350.21
 
-Landwirtschaft
+Beihilfen für Milchprodukte und Vorschriften
+für die Einfuhr von Vollmilchpulver
 
-Anhang5
+Anhang10
 (Art. 1 Abs. 1)
 
 Höhe der Beihilfen
@@ -180,7 +154,7 @@ Produktebezeichnung
 
 Beihilfe
 in Franken je Kilogramm
-ab 1. Dezember 2003
+ab 1. Januar 2004
 
 1
 
@@ -188,35 +162,40 @@ Beihilfen zur Förderung des Inlandabsatzes
 
 1.1
 
-Butter
-– Buttermischungen
-– Kleinpackungen (bis 1 Kilogramm)
-– Grosspackungen (ab 1 Kilogramm)
+Butter (Verwendung in Gewerbe und Industrie)
+– Grosspackungen (1 Kilogramm oder mehr)
+– Grosspackungen (1 Kilogramm oder mehr)
 
--.-2.95
+2.95
+2.74 ab 1.5.2004
 
 Entwässerte Butter
 – Eingesottene Butter (EB) und Milchfettfraktionen
+– Eingesottene Butter (EB) und Milchfettfraktionen
+– Bratcrème
 – Bratcrème
 
 4.30
+4.06 ab 1.5.2004
 4.30
+4.06 ab 1.5.2004
 
 Milchfett im Speiseeis
 – Zu Speiseeis verarbeiteter Rahm 35 % Fett
+– Zu Speiseeis verarbeiteter Rahm 35 % Fett
 
 1.51
+1.42 ab 1.5.2004
 
 1.2
 
 1.3
+
 1.4
 
 1.5
 
-5
-
-4
+10
 
 Magermilch
 – frisch verfüttert
@@ -225,16 +204,26 @@ Magermilch
 – je kg Magermilchpulver
 – je Kilogramm Magermilch bei Verarbeitung zu:
 – Säurekasein
+– Säurekasein
+– Labkasein
 – Labkasein
 – Kaseinaten
+– Kaseinaten
 – Promilk ®
+– Promilk ®
+– Miprotein ®
 – Miprotein ®
 
 0.115
+0.11 ab 1.5.2004
 0.115
+0.11 ab 1.5.2004
 0.115
+0.11 ab 1.5.2004
 0.115
+0.11 ab 1.5.2004
 0.115
+0.11 ab 1.5.2004
 
 Vollmilchpulver und Milchkondensat
 – Vollmilchpulver (VMP) 26 % FiT
@@ -246,82 +235,114 @@ bei Importverzicht
 0.08
 0.88
 
-Fassung gemäss Ziff. I der V des EVD vom 17. Nov. 2003 (AS 2003 4071).
+Fassung gemäss Ziff. II der V des EVD vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5495).
+
+3
 
 916.350.21
 
-Beihilfen für Milchprodukte, Vorschriften für den Buttersektor
-und die Einfuhr von Vollmilchpulver
+Landwirtschaft
 
 Produktebezeichnung
 
+Beihilfe
+in Franken je Kilogramm
+ab 1. Januar 2004
+
+– Vollmilchpulver (VMP) 26 % FiT
+bei Importverzicht
 2
 
 Ausfuhrbeihilfen
 
 2.1
 
-Käseausfuhren in die EG
+Käseausfuhren in die EU
 
-Beihilfe
-in Franken je Kilogramm
-ab 1. Dezember 2003
+0.70 ab 1.5.2004
 
-Tarifnummern6
-
-2.2
-
-6
+Tarifnummern
 
 – Sbrinz
+– Sbrinz
 – Weichkäse
+– Weichkäse
+2.2
+
+4
 
 ex 0406.9099
+ex 0406.9099
+0406.4029, 9019
 0406.4029, 9019
 
 1.00
+–.— ab 1.5.2004
 0.60
+–.— ab 1.5.2004
 
 Käseausfuhren in andere Länder
+(ohne Beitrittsländer EU-Erweiterung
+vom 1. Mai 2004)
 – Emmentaler
+ex 0406.9099
+– Emmentaler
+ex 0406.9099
 – Switzerland Swiss
+ex 0406.9099
+– Switzerland Swiss
+ex 0406.9099
 – Gruyère
+ex 0406.9099
+– Gruyère
+ex 0406.9099
 – Sbrinz
+ex 0406.9099
+– Sbrinz
+ex 0406.9099
 – Frischkäse
-– Reibkäse
-– Schmelzkäse
-– Weichkäse
-– Halbhartkäse
-– Andere Käse
-
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
 0406.10
+– Frischkäse
+0406.10
+– Reibkäse
 0406.20
+– Reibkäse
+0406.20
+– Schmelzkäse
 0406.30
+– Schmelzkäse
+0406.30
+– Weichkäse
 0406.4029, 9019
+– Weichkäse
+0406.4029, 9019
+– Halbhartkäse
 0406.4081, 9091
+– Halbhartkäse
+0406.4081, 9091
+– Andere Käse
+0406.4089, 9099
+– Andere Käse
 0406.4089, 9099
 
 2.30
+1.80 ab 1.5.2004
 2.30
+1.80 ab 1.5.2004
 1.50
+1.00 ab 1.5.2004
 2.30
+1.80 ab 1.5.2004
 1.10
+0.60 ab 1.5.2004
 1.10
+0.60 ab 1.5.2004
 2.30
+1.80 ab 1.5.2004
 1.10
+0.60 ab 1.5.2004
 1.10
+0.60 ab 1.5.2004
 1.10
-
-SR 632.10 Anhang
-
-5
-
-916.350.21
-
-6
-
-Landwirtschaft
+0.60 ab 1.5.2004
