@@ -4,8 +4,8 @@ sr: "910.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/176"
 title: "Ordonnance de l'OFAG du 29 mars 2000 sur la gestion des exploitations d'estivage"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20020501-fr-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20030501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20030501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des exploitations d’estivage
 
 910.133.2
 
-du 29 mars 2000 (Etat le 16 juillet 2002)
+du 29 mars 2000 (Etat le 29 avril 2003)
 
 L’Office fédéral de l’agriculture,
 vu les art. 4, al. 3, 6, al. 5, 7, al. 3, et 9, al. 1, de l’ordonnance du 29 mars 2000 sur
@@ -252,160 +252,111 @@ Agriculture
 Annexe4
 (art. 4)
 
-Charge maximale en moutons
-Emplacement
+Charge maximale des pâturages en moutons
+Emplacement:
 Altitude
 Topographie
 Végétation
 
-Organisation du pacage
+Au-dessous de
+la limite de la forêt:
+Terrains en pente
+moyenne, rendements
+et composition botanique moyens
 
 Système de pacage
 
-Rendement
-fourrager
-Matière sèche
-(dt par ha)
+Charge maximalea par ha
+de surface pâturable nette
+Moutonsb
 
-Charge maximale par ha
-de surface pâturable
-nette
-Moutons* UGB
+UGB
 
-Au-dessous de la
-limite de la forêt
-Terrains en pente
-moyenne,
-végétation
-abondante à
-rendement élevé
+jusqu’à 1000 m
+1000 à 1400 m
+plus de 1400 m
 
-Au-dessus de la
-limite de la forêt
-Dans les zones
-encore favorables
-au pacage du bétail
-bovin, terrains en
-pente moyenne,
-végétation
-abondante à
-rendement élevé
-
-Bonne gestion
-des troupeaux,
-délimitation
-systématique
-des surfaces
-
-Troupeau sous
-la surveillance
-permanente
-d’un berger
-ou pâturage
+Troupeau sous sur6–10
+veillance permanente 5– 8
+d’un berger ou pâturage
+3– 6
 tournant
 
-36–40
+0,5–0,9
+0,4–0,7
+0,3–0,5
 
-6–7
+jusqu’à 1000 m
+1000 à 1400 m
+plus de 1400 m
 
-0,5–0,6
+Autres pâturages
 
-Gestion
-insuffisante des
-troupeaux,
-délimitation non
-systématique des
-surfaces
+4–7
+3–5
+2–3
 
-Autres
-pâturages
+0,3–0,6
+0,3–0,4
+0,2–0,3
 
-22–24
+Au-dessus de
+la limite de la forêt:
+Dans les zones encore
+favorables au pacage
+de bétail bovin; terrains
+en pente moyenne, rendements et composition
+botanique moyens
 
-3–4
-
-0,25–0,35
-
-Bonne gestion
-des troupeaux,
-délimitation
-systématique
-des surfaces
-
-Troupeau sous
-la surveillance
-permanente
-d’un berger
-ou pâturage
+Troupeau sous sur4–5
+veillance permanente
+d’un berger ou pâturage
 tournant
-
-23–25
-
-4–5
 
 0,3–0,5
 
-Gestion
-insuffisante des
-troupeaux,
-délimitation non
-systématique des
-surfaces
-
-Autres
-pâturages
-
-16–18
+Autres pâturages
 
 2–3
 
 0,2–0,3
 
-Troupeau sous
-la surveillance
-permanente
-d’un berger
-ou pâturage
+Surfaces d’altitude:
+En-dessus des zones
+encore favorables au
+pacage du bétail bovin;
+terrains en pente
+moyenne, rendements et
+composition botanique
+moyens
+
+Troupeau sous sur2–3
+veillance permanente
+d’un berger ou pâturage
 tournant
 
-9–11
-
-2–3
-
 0,2–0,3
 
-Autres
-pâturages
+Autres pâturages
 
-3–4
+0,1–0,2
 
-0,5–1,8 0,1–0,2
+0,5–1,8
 
-Surfaces d’altitude Bonne gestion
-des troupeaux,
-Au-dessus des
-délimitation
-zones encore
-systématique
-favorables au
-des surfaces
-pacage du bétail
-bovin, terrains en
-pente moyenne,
-Gestion
-végétation
-insuffisante des
-abondante à
-troupeaux,
-rendement élevé
-délimitation non
-systématique des
-surfaces
+a
 
-* Moyenne pondérée des moutons estivés = 0,0861 UGB
+La charge maximale se réfère à des sites moyens en ce qui concerne le rendement
+en fourrages et l’utilisation. Aux endroits très favorables aux rendements abondants,
+cette charge peut être augmentée de 50% au maximum, à condition que le troupeau
+soit sous la surveillance permanente d’un berger ou qu’il s’agisse d’un pâturage tournant.
+Lorsqu’une augmentation est demandée, elle doit être justifiée par une attestation de
+spécialistes concernant l’estimation du potentiel de rendement et l’aptitude des surfaces.
+Les valeurs inférieures s’appliquent en principe pour les sites défavorables
+(raides, ombrageux, humides ou secs).
+b Moyenne pondérée des moutons estivés = 0,0861 UGB
 
 4
 
 4
 
-Nouvelle teneur selon le ch. II de l'O de l'OFAG du 24 avril 2002 (RO 2002 1782).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 15 avril 2003 (RO 2003 861).

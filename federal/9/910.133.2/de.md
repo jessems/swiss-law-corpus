@@ -4,8 +4,8 @@ sr: "910.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/176"
 title: "Verordnung des BLW vom 29. März 2000 über die Bewirtschaftung von Sömmerungsbetrieben"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20020501-de-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20030501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ von Sömmerungsbetrieben
 
 910.133.2
 
-vom 29. März 2000 (Stand am 16. Juli 2002)
+vom 29. März 2000 (Stand am 29. April 2003)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf die Artikel 4 Absatz 3, 6 Absatz 5, 7 Absatz 3 und 9 Absatz 1 der
@@ -80,7 +80,8 @@ einen allfälligen Sanierungsplan für die Unkrautbekämpfung;
 
 h.
 
-allfällige Aufzeichnungen über Bestossung, Düngung, Zufütterung und Unkrautbekämpfung.
+allfällige Aufzeichnungen über Bestossung, Düngung, Zufütterung und
+Unkrautbekämpfung.
 
 Art. 2
 
@@ -250,119 +251,109 @@ Anhang4
 Höchstbesatz für Schafweiden
 Standort:
 Höhenlage
-Topografie
+Topographie
 Vegetation
 
 Unterhalb der
 Waldgrenze:
 Mässig steiles
-Gelände, ertragreiche, dichte
+Gelände, mittlere
+Ertragslagen bzw.
 Pflanzenbestände
+
+Weidesystem
+
+Höchstbesatza pro ha
+Nettoweidefläche
+Schafeb
+
+GVE
+
+bis 1000 m
+1000–1400 m
+über 1400 m
+
+Herde mit ständiger
+Behirtung oder Umtriebsweide
+
+6–10
+5– 8
+3– 6
+
+0,5–0,9
+0,4–0,7
+0,3–0,5
+
+bis 1000 m
+1000–1400 m
+über 1400 m
+
+Übrige Weiden
+
+4–7
+3–5
+2–3
+
+0,3–0,6
+0,3–0,4
+0,2–0,3
 
 Oberhalb der
 Waldgrenze:
 Noch im Bereich
 der Rinderalpen,
-mässig steiles
-Gelände, ertragreiche, dichte
-Pflanzenbestände
-Hohe Lagen:
-Oberhalb des
-Bereichs der
-Rinderalpen,
-mässig steiles
-Gelände, ertragreiche, dichte
-Pflanzenbestände
+mässig steiles Gelände,
+mittlere Ertragslagen
+bzw. Pflanzenbestände
 
-Weideorganisation
-
-Weidesystem
-
-Futterertrag
-Trockenmasse
-(dt je ha)
-
-Höchstbesatz pro ha
-Nettoweidefläche
-Schafe*
-
-GVE
-
-Gute Herdenführung, konsequente Flächenausscheidung
-
-Herde mit
-36–40
-ständiger
-Behirtung oder
-Umtriebsweide
-
-6–7
-
-0,5–0,6
-
-Ungenügende
-Herdenführung,
-keine konsequente
-Flächenausscheidung
-
-Übrige Weiden 22–24
-
-3–4
-
-0,25–0,35
-
-Gute Herdenführung, konsequente Flächenausscheidung
-
-Herde mit
-23–25
-ständiger
-Behirtung oder
-Umtriebsweide
+Herde mit ständiger
+Behirtung oder Umtriebsweide
 
 4–5
 
 0,3–0,5
 
-Ungenügende
-Herdenführung,
-keine konsequente
-Flächenausscheidung
-
-Übrige Weiden 16–18
+Übrige Weiden
 
 2–3
 
 0,2–0,3
 
-Gute Herdenführung, konsequente Flächenausscheidung
+Hohe Lagen:
+Oberhalb des Bereichs
+der Rinderalpen,
+mässig steiles Gelände,
+mittlere Ertragslagen
+bzw. Pflanzenbestände
 
-Herde mit
-9–11
-ständiger
-Behirtung oder
-Umtriebsweide
+Herde mit ständiger
+Behirtung oder Umtriebsweide
 
 2–3
 
 0,2–0,3
 
-Ungenügende
-Herdenführung,
-keine konsequente
-Flächenausscheidung
-
-Übrige Weiden 3–4
+Übrige Weiden
 
 0,5–1,8
 
 0,1–0,2
 
-*
+a
 
+b
+
+Der Höchstbesatz bezieht sich vom Futterertrag und von der Nutzung her auf mittlere
+Standorte. Bei sehr günstigen, ertragreichen Standorten kann der Höchstbesatz bei
+ständiger Behirtung oder Umtriebsweide um maximal 50 Prozent erhöht werden. Wird
+eine Erhöhung geltend gemacht, ist deren Berechtigung über eine von Fachleuten
+vorgenommene Schätzung des Ertragspotentials und Abklärung der Flächeneignung
+nachzuweisen.
+Bei ungünstigen Standorten (steile, schattige, nasse oder trockene Lagen) sind grundsätzlich die tieferen Werte massgebend.
 Mittleres Alpschaf zu 0,0861 GVE
 
 4
 
-Fassung gemäss Ziff. II der V des BLW vom 24. April 2002 (AS 2002 1782).
+Fassung gemäss Ziff. I der V des BLW vom 15. April 2003 (AS 2003 861).
 
 4

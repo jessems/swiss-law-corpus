@@ -4,8 +4,8 @@ sr: "910.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/176"
 title: "Ordinanza dell'UFAG del 29 marzo 2000 concernente la gestione di aziende d'estivazione"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20020501-it-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20030501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20030501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ concernente la gestione di aziende d’estivazione
 
 910.133.2
 
-del 29 marzo 2000 (Stato 16 luglio 2002)
+del 29 marzo 2000 (Stato 29 aprile 2003)
 
 L’Ufficio federale dell’agricoltura,
-visti gli articoli 4 capoverso 3, 6 capoverso 5, 7 capoverso 3 e 9 capoverso 1 dell’ordinanza del 29 marzo 20001 sui contributi d’estivazione,2
+visti gli articoli 4 capoverso 3, 6 capoverso 5, 7 capoverso 3 e 9 capoverso 1
+dell’ordinanza del 29 marzo 20001 sui contributi d’estivazione,2
 ordina:
 
 Art. 1
@@ -28,7 +29,8 @@ Piano di gestione
 
 a.
 
-le superfici su cui possono e le superfici su cui non possono pascolare animali;
+le superfici su cui possono e le superfici su cui non possono pascolare
+animali;
 
 b.
 
@@ -91,7 +93,6 @@ a.
 
 nei boschi, eccettuate le forme di bosco in cui pascolano tradizionalmente
 animali, come i cosiddetti pascoli boschivi del Giura o i boschi di larici poco
-declivi delle regioni centrali alpine, che non esplicano una funzione protettiva e per i quali non vi è pericolo di erosione;
 
 RU 2000 1113
 1
@@ -103,9 +104,10 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 24 apr. 2002 (RU 2002 1782).
 
 910.133.2
 
-b.
-
 Agricoltura
+
+declivi delle regioni centrali alpine, che non esplicano una funzione protettiva e per i quali non vi è pericolo di erosione;
+b.
 
 sulle superfici con composizioni botaniche sensibili e vegetazione pioniera
 su suoli semiaperti;
@@ -178,24 +180,24 @@ viene tenuto un registro dei pascoli.
 
 3 Vi è un pascolo da rotazione se:
 
+a.
+
 3
 
 2
 
-a.
-
 il pascolo avviene, per tutta la durata dell’estivazione, in parchi cintati o
 chiaramente delimitati da elementi naturali;
-
-b.
-
-l’utilizzo del pascolo è adeguato e omogeneo, senza segni di sovrasfruttamento;
 
 Nuovo testo giusta il n. I dell’O dell’UFAG del 24 apr. 2002 (RU 2002 1782).
 
 Gestione di aziende d’estivazione
 
 910.133.2
+
+b.
+
+l’utilizzo del pascolo è adeguato e omogeneo, senza segni di sovrasfruttamento;
 
 c.
 
@@ -219,15 +221,18 @@ viene tenuto un registro dei pascoli.
 segue:
 a.
 
-il pascolo può iniziare al più presto 20 giorni dopo lo scioglimento delle nevi;
+il pascolo può iniziare al più presto 20 giorni dopo lo scioglimento delle
+nevi;
 
 b.
 
-è autorizzato l’impiego di reti in materiale sintetico soltanto per la recinzione dei rifugi per la notte nonché quale supporto, di breve durata, della gestione del pascolo durante il periodo di permanenza consentito.
+è autorizzato l’impiego di reti in materiale sintetico soltanto per la recinzione dei rifugi per la notte nonché quale supporto, di breve durata, della
+gestione del pascolo durante il periodo di permanenza consentito.
 
-5 I Cantoni possono rinunciare alla limitazione della durata di pascolo di cui al ca-
+5 I Cantoni possono rinunciare alla limitazione della durata di pascolo di cui al
 
-poverso 3 lettera d per pascoli circoscritti, situati ad altitudine elevata e caricati dopo il 1o agosto, se sono adempiute le altre esigenze.
+capoverso 3 lettera d per pascoli circoscritti, situati ad altitudine elevata e caricati
+dopo il 1o agosto, se sono adempiute le altre esigenze.
 Art. 5
 
 Entrata in vigore
@@ -244,113 +249,109 @@ Allegato4
 
 Densità massima per i pascoli destinati agli ovini
 Ubicazione:
-altitudine
-topografia
+altitudine,
+topografia,
 vegetazione
 
-Organizzazione del
-pascolo
+Sotto il limite del
+bosco:
+terreni con declività
+moderata, resa o vegetazione media
 
 Sistema di pascolo
 
-Resa in foraggio Densità massima per ha
-sostanza secca
+Densità massimaa per ha
 di superficie di pascolo
-(q per ha)
 netta
-Ovini*
+Ovinib
 
 UBG
 
-Buona gestione
-Gregge perma- 36–40
-del gregge, classifi- nentemente
-cazione sistematica sorvegliato o
-Terreni con
-delle superfici
-pascolo da rotadeclività moderata,
-zione
-vegetazione fitta
-con resa elevata
-Gestione insuffiAltri pascoli
-22–24
-ciente del gregge,
-classificazione non
-sistematica delle
-superfici
+fino a 1000 m
+1000–1400 m
+sopra i 1400 m
 
-6–7
+gregge permanentemente sorvegliato o
+pascolo da rotazione
 
-0,5–0,6
+6–10
+5– 8
+3– 6
 
-3–4
+0,5–0,9
+0,4–0,7
+0,3–0,5
 
-0,25–0,35
+fino a 1000 m
+
+altri pascoli
+
+4–7
+3–5
+2–3
+
+0,3–0,6
+0,3–0,4
+0,2–0,3
 
 Sopra il limite del
 bosco:
+zone in cui possono
+ancora pascolare i
+bovini, terreni con
+declività moderata, resa
+o vegetazione media
 
-Gregge perma- 23–25
-nentemente
-sorvegliato o
+gregge permanentemente sorvegliato o
 pascolo da rotazione
 
 4–5
 
 0,3–0,5
 
-16–18
+altri pascoli
 
 2–3
 
 0,2–0,3
 
-Gregge perma- 9–11
-nentemente
-sorvegliato o
+Superfici in altitudine:
+oltre le zone in cui possono ancora pascolare i
+bovini, terreni con
+declività moderata, resa
+o vegetazione media
+
+gregge permanentemente sorvegliato o
 pascolo da rotazione
 
 2–3
 
 0,2–0,3
 
-Altri pascoli
+altri pascoli
 
-0,5–1,8 0,1–0,2
+0,5–1,8
 
-Sotto il limite del
-bosco:
+0,1–0,2
 
-Buona gestione del
-gregge, classificazione sistematica
-delle superfici
+1000–1400 m
+sopra i 1400 m
 
-In zone in cui possono ancora pascolare i bovini,
-terreni con declività Gestione insuffiAltri pascoli
-moderata, vegeta- ciente del gregge,
-zione fitta con resa classificazione non
-elevata
-sistematica delle
-superfici
-Superfici in altitudine:
+a
 
-Buona gestione del
-gregge, classificazione sistematica
-Sopra le zone in cui delle superfici
-possono ancora
-pascolare i bovini,
-terreni con declività Gestione insuffimoderata, vegeta- ciente del gregge,
-zione fitta con resa classificazione non
-elevata
-sistematica delle
-superfici
+b
 
-3–4
-
-* Media ponderata per ovino estivato = 0,0861 UBG
+La densità massima si riferisce ad ubicazioni medie per quanto concerne la resa in foraggio e la gestione. In luoghi molto favorevoli e con resa elevata, in caso di sorveglianza
+permanente o pascolo da rotazione, la densità massima può essere aumentata del 50 per
+cento al massimo. Qualora venisse rivendicato un aumento, la sua legittimità dev’essere
+comprovata da una stima del potenziale di resa e da una valutazione dell’idoneità della
+superficie, effettuate da specialisti.
+In luoghi sfavorevoli (superfici declive, ombrose, umide o secche) sono determinanti, per
+principio, i valori più bassi.
+Media ponderata per ovino estivato = 0,0861 UBG
 
 4
 
-4
+Nuovo testo giusta il n. I dell’O dell’UFAG del 15 apr. 2003 (RU 2003 861).
 
-Nuovo testo giusta il n. II dell'O dell'UFAG del 24 apr. 2002 (RU 2002 1782).
+4
