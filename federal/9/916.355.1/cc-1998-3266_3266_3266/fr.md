@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266"
 title: "Ordonnance du 7 décembre 1998 sur l'importation de lait et de produits laitiers, d'huiles et de graisses comestibles, ainsi que de caséines et de caséinates (Ordonnance sur l'importation de lait et d'huiles comestibles, OILHGC)"
 short: "OILHGC"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20030801-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,11 @@ d’huiles et de graisses comestibles, ainsi que de caséines
 et de caséinates
 (Ordonnance sur l’importation de lait et d’huiles comestibles,
 OILHGC)
-du 7 décembre 1998 (Etat le 22 juillet 2003)
+du 7 décembre 1998 (Etat le 27 janvier 2004)
 
 Le Conseil fédéral suisse,
-vu l’art. 177 de la loi sur l’agriculture1,
+vu l’art. 177 de la loi du 29 avril 1998 sur l’agriculture1,
 arrête:
-
 Art. 1
 
 Objet
@@ -50,7 +49,7 @@ Permis général d’importation
 1 Le permis général d’importation (PGI) pour les huiles et les graisses comestibles
 
 ainsi que pour les matières premières et les semi-produits servant à leur fabrication
-est délivré par la réservesuisse.3
+est délivré par la réserve suisse.3
 2 Peuvent être importés sans PGI:
 
 a.
@@ -76,13 +75,12 @@ RS 910.1
 2
 RS 632.10 annexe
 3
-Nouvelle teneur selon le ch. 10 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
 matière d’approvisionnement économique du pays (RS 531.12).
 
 1
 
 916.355.1
-
 Art. 3
 
 Agriculture
@@ -106,13 +104,10 @@ prise en charge. La prise en charge peut être ordonnée à raison d’une propo
 maximale de quatre parts de marchandise suisse pour une part de produits importés.
 Le Département fédéral de l’économie (DFE) détermine la proportion de prise en
 charge et édicte les dispositions d’exécution.
-3 Les parts du CTP no 7.3 sont attribuées selon l’ordre de réception des demandes
-déposées auprès de l’autorité délivrant les permis d’importation. Chaque ayant droit
-reçoit une part de 25 % au plus du contingent tarifaire partiel total. Le jour où le
-contingent tarifaire partiel est épuisé, le solde est réparti proportionnellement aux
-demandes déposées ce jour-là auprès de l’autorité délivrant les permis d’importation.
-4 Les parts du CTP no 7.5 sont réparties par voie d’adjudication. Chaque ayant droit
-reçoit une part de 25 % au plus du contingent tarifaire partiel total.
+3 Les parts du CTP n° 7.3 sont attribuées selon l’ordre de réception des demandes
+
+déposées auprès de l’autorité délivrant les permis d’importation.7
+4 Les parts du CTP n° 7.5 sont réparties par voie d’adjudication.8
 5 La répartition du CTP no 7.6 n’est pas réglementée.
 
 Art. 5
@@ -123,50 +118,58 @@ Importations de fromage
 
 9051 et 9091 faisant l’objet de conventions spéciales relatives à la formation des
 prix, bénéficie du droit de douane réduit à condition qu’il présente un titre pour
-l’exportation. Celle-ci doit confirmer que les conventions précitées sont respectées
-et que le fromage a été envoyé directement du pays d’origine en Suisse.
+l’exportation. Celle-ci doit confirmer que les conventions précitées sont respectées et
+que le fromage a été envoyé directement du pays d’origine en Suisse.
 2 Quiconque importe du fromage fondu du numéro du tarif 0406.3010 doit présenter
+
 une attestation confirmant que l’ensemble des produits laitiers utilisés dans la fabrication a été produit dans le pays d’origine et que le fromage a été envoyé directement de ce pays en Suisse.
-3 ...7
+3 ...9
 
 4
 5
 6
 7
+8
+9
 
 2
 
 RS 632.10 annexe
 RS 916.01
 RS 0.631.256.934.953
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 569).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er mai 2004
+(RO 2004 569).
 Abrogé par l’art. 6 al. 2 de l’O du 8 mars 2002 sur le commerce de fromage avec la CE
 (RS 632.110.411).
 
-Importation de lait et d’huiles comestibles
+Importation de lait et d'huiles comestibles
 
 916.355.1
 
 4 Le DFE définit le contenu des attestations et certificats mentionnés aux al. 1 et 2 et
 
-reconnaît les services chargés de délivrer ces documents.8
-5 et 6 ... 9
+reconnaît les services chargés de délivrer ces documents.10
+5 et 6 ... 11
 
 Art. 6
 
 Importation de caséines, de caséinates, d’autres dérivés de caséine et
 de colles de caséine
 
-La répartition du contingent tarifaire prévu pour la caséine à l’annexe 2 du tarif général (CT no 8) n’est pas réglementée.
-Art. 710
+La répartition du contingent tarifaire prévu pour la caséine à l’annexe 2 du tarif
+général (CT no 8) n’est pas réglementée.
+Art. 712
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-8
-9
 10
+11
+12
 
 Nouvelle teneur selon l’art. 6 al. 2 de l’O du 8 mars 2002 sur le commerce de fromage
 avec la CE, en vigueur du 1er juin 2002 jusqu’au 31 mai 2007 (RS 632.110.411).
@@ -181,9 +184,9 @@ Abrogé par l’art. 6 al. 2 de l’O du 8 mars 2002 sur le commerce de fromage 
 
 Agriculture
 
-Annexe11
+Annexe13
 
-11
+13
 
 4
 
