@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/811_811_811"
 title: "Ordinanza del 31 gennaio 1996 sul finanziamento dell'assicurazione contro la disoccupazione (OFAD)"
 short: "OFAD"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/811_811_811/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-811_811_811-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/811_811_811/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-811_811_811-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ contro la disoccupazione
 837.141
 
 (OFAD)
-del 31 gennaio 1996 (Stato 12 marzo 2002)
+del 31 gennaio 1996 (Stato 17 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 109 della legge del 25 giugno 19821 sull’assicurazione contro la disoccupazione (legge),
@@ -73,8 +73,8 @@ Art. 66
 
 Importo del sussidio
 
-L’importo del sussidio della Confederazione ammonta al 5 per cento delle spese
-globali. Per il 2002, è però del 2,5 per cento.
+Per il 2003 l’importo del sussidio della Confederazione ammonta allo 0,1 per cento
+delle spese globali.
 Art. 7
 
 Pagamenti parziali
@@ -116,7 +116,6 @@ Interessi, durata e conversione
 
 ne e Cantoni ad un tasso fisso destinato a coprire i costi di ricostituzione finanziaria
 della Confederazione al momento della contrazione dei mutui. L’Amministrazione
-
 5
 6
 7
@@ -125,9 +124,10 @@ della Confederazione al momento della contrazione dei mutui. L’Amministrazione
 
 Abrogata dal n. II 2 dell’O del 18 dic. 1996 (RU 1997 60). Nuovo testo giusta il n. II
 dell’O del 12 nov. 1997 (RU 1997 2446).
-Nuovo testo giusta il n. I dell’O del 30 gen. 2002 (RU 2002 342).
-Nuova denominazione giusta l’art. 22 cpv. 1 n. 18 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4059).
+Nuova denominazione giusta l’art. 22 cpv. 1 n. 18 dell’O del 17 nov. 1999, in vigore
+dal 1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
 presente testo.
 
 Finanziamento dell’assicurazione contro la disoccupazione

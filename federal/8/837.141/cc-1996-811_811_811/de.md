@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/811_811_811"
 title: "Verordnung vom 31. Januar 1996 über die Finanzierung der Arbeitslosenversicherung (AVFV)"
 short: "AVFV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/811_811_811/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-811_811_811-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/811_811_811/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-811_811_811-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Arbeitslosenversicherung
 837.141
 
 (AVFV)
-vom 31. Januar 1996 (Stand am 12. März 2002)
+vom 31. Januar 1996 (Stand am 17. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 109 des Arbeitslosenversicherungsgesetzes1 (Gesetz),
@@ -48,7 +48,7 @@ Rechnungsnachweis
 
 Sämtliche finanziellen Transaktionen nach Artikel 1 sind in der Rechnung des Ausgleichsfonds einzeln auszuweisen.
 
-2. Abschnitt: 4 ...
+2. Abschnitt:4 ...
 Art. 3 - 5
 
 AS 1996 811
@@ -75,8 +75,7 @@ Art. 66
 
 Höhe des Beitrages
 
-Die Höhe des Beitrages des Bundes beträgt 5 Prozent der Gesamtausgaben. Für das
-Jahr 2002 wird dieser Beitrag auf 2,5 Prozent festgelegt
+Für das Jahr 2003 beläuft sich der Beitrag des Bundes auf 0,1 Prozent der Gesamtausgaben.
 Art. 7
 
 Teilzahlungen
@@ -126,7 +125,8 @@ diesen Satz einheitlich für den Bund und die Kantone fest.
 
 Aufgehoben durch Ziff. II 2 der V vom 18. Dez. 1996 (AS 1997 60). Fassung gemäss
 Ziff. II der V vom 12. Nov. 1997 (AS 1997 2446).
-Fassung gemäss Ziff. I der V vom 30. Jan. 2002 (AS 2002 342).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+4059).
 Ausdruck gemäss Art. 22 Abs. 1 Ziff. 18 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
 1999 (AS 2000 187). Diese Änd. ist im gesamten Erlass berücksichtigt.
 

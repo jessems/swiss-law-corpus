@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/811_811_811"
 title: "Ordonnance du 31 janvier 1996 sur le financement de l'assurance-chômage (OFAC)"
 short: "OFAC"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/811_811_811/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-811_811_811-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/811_811_811/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-811_811_811-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le financement de l’assurance-chômage
 837.141
 
 (OFAC)
-du 31 janvier 1996 (Etat le 12 mars 2002)
+du 31 janvier 1996 (Etat le 17 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 109 de la loi du 25 juin 1982 sur l’assurance-chômage1 (loi),
@@ -81,8 +81,8 @@ Art. 66
 
 Montant de la contribution
 
-Le montant de la contribution de la Confédération s’élève à 5 % des dépenses globales. Pour l'année 2002, le taux de participation de la Confédération est fixé
-à 2.5 %.
+Pour l’année 2003, le montant de la contribution de la Confédération s’élève à 0,1 %
+des dépenses globales.
 Art. 7
 
 Versements échelonnés
@@ -133,7 +133,8 @@ sera le même pour la Confédération et pour les cantons.
 
 Abrogée par le ch. II 2 de l’O du 18 déc. 1996 (RO 1997 60). Nouvelle teneur selon le ch.
 II de l’O du 12 nov. 1997 (RO 1997 2446).
-Nouvelle teneur selon le ch. I de l'O du 30 janv. 2002 (RO 2002 342).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4059).
 Nouvelle dénomination selon l’art. 22 al. 1 ch. 18 de l’O du 17 nov. 1999, en vigueur depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
 tout le présent texte.
 
