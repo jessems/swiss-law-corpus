@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l'importation de poudre de lait entier"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020501-fr-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFE
 concernant le montant des aides pour les produits laitiers
 et les dispositions relatives au beurre et à l’importation
 de poudre de lait entier
-du 7 décembre 1998 (Etat le 21 mai 2002)
+du 7 décembre 1998 (Etat le 16 juillet 2002)
 
 Le Département fédéral de l’économie,
 vu les art. 9 et 14 de l’ordonnance du 7 décembre 1998 concernant le prix-cible,
@@ -171,7 +171,7 @@ Dénomination du produit
 
 Aide
 en fr./kg
-à partir du 1er mai 2002
+à partir du 1er juillet 2002
 
 1
 
@@ -205,12 +205,6 @@ Matière grasse du lait contenue dans les glaces
 1.3
 1.4
 
-1.5
-
-5
-
-4
-
 Lait écrémé
 – affouragé à l’état frais
 – succédanés du lait
@@ -222,11 +216,6 @@ Lait écrémé
 – caséinates
 – Promilk ®
 – Miprotein ®
-Poudre de lait entier et lait concentré
-– PLE 26 % MG/ES, en cas de renonciation à
-l’importation
-(lait concentré art. 16, al. 4, de l’O du 7 déc. 1998
-concernant la réorganisation du marché laitier)
 
 0.08
 0.08
@@ -237,10 +226,18 @@ concernant la réorganisation du marché laitier)
 0.115
 0.115
 
-0.70
+1.5
 
-Nouvelle teneur selon le ch. II de l’O du DFE du 21 déc. 2001, en vigueur depuis le
-1er mai 2002 (RO 2002 1100).
+Poudre de lait entier et lait concentré
+– PLE 26 % MG/ES, en cas de renonciation à l’impor- 0.90
+tation
+(lait concentré art. 16, al. 4, de l’ordonnance concernant la réorganisation du marché laitier)
+
+5
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 24 juin 2002 (RO 2002 1793).
+
+4
 
 916.350.21
 
@@ -258,7 +255,7 @@ Fromages exportés vers l’UE
 
 Aide
 en fr./kg
-à partir du 1er mai 2002
+à partir du 1er juillet 2002
 
 Numéros du tarif6
 

@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordinanza del DFE del 7 dicembre 1998 concernente l'importo degli aiuti per i latticini e le prescrizioni relative all'importazione di latte intero in polvere"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020501-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFE
 concernente l’importo degli aiuti per i latticini
 nonché le prescrizioni relative al settore del burro
 e all’importazione di latte intero in polvere
-del 7 dicembre 1998 (Stato 21 maggio 2002)
+del 7 dicembre 1998 (Stato 16 luglio 2002)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19981 concernente il prezzo
@@ -174,10 +174,6 @@ Allegato5
 Importo degli aiuti
 Designazione del prodotto
 
-Aiuto in franchi
-al chilogrammo
-dal 1o maggio 2002
-
 1
 
 Aiuti per promuovere lo smercio all’interno del Paese
@@ -188,23 +184,6 @@ Burro
 – Mescolanze di burro
 – piccoli imballaggi (fino a 1 chilogrammo)
 – grandi imballaggi (a partire da 1 chilogrammo)
-
-1.12
-3.16
-
-Burro disidratato
-– Burro fuso (BF) e frazioni semplici del grasso
-del latte
-– Crema per arrostire
-
-4.84
-7.27
-
-Grasso di latte nel gelato commestibile
-– Trasformazione di panna 35% grasso in gelato
-commestibile
-
-2.20
 
 1.2
 
@@ -218,6 +197,13 @@ commestibile
 
 4
 
+Burro disidratato
+– Burro fuso (BF) e frazioni semplici del grasso
+del latte
+– Crema per arrostire
+Grasso di latte nel gelato commestibile
+– Trasformazione di panna 35% grasso in gelato
+commestibile
 Latte scremato
 – Somministrato fresco agli animali
 – Succedanei del latte da foraggio
@@ -231,9 +217,19 @@ Latte scremato
 – Miprotein ®
 Latte intero in polvere e latte condensato
 – Latte intero in polvere 26% grasso s.s., in caso
-di rinuncia all’ importazione
-(Latte condensato art.16 cpv. 4 O del 7 dic. 1998
-di transizione nel settore del latte)
+di rinuncia all’importazione
+(latte condensato art.16 cpv. 4 ordinanza di transizione
+nel settore del latte)
+
+Aiuto in franchi
+al chilogrammo
+dal 1° maggio 2002
+
+1.12
+3.16
+4.84
+7.27
+2.20
 
 0.08
 0.08
@@ -243,11 +239,9 @@ di transizione nel settore del latte)
 0.115
 0.115
 0.115
+0.90
 
-0.70
-
-Nuovo testo giusta il n. II dell’O del DFE del 21 dic. 2001, del 1° mag. 2002
-(RU 2002 1100).
+Nuovo testo giusta il n. I dell’O del DFE del 24 giu. 2002 (RU 2002 1793).
 
 916.350.21
 
@@ -266,16 +260,17 @@ Esportazione di formaggio nella CE
 
 Aiuto in franchi
 al chilogrammo
-dal 1o maggio 2002
+dal 1° maggio 2002
 
 Voci di tariffa6
 
-– Emmental
-– Sbrinz
-– Formaggio a pasta molle
 2.2
 
 6
+
+– Emmentaler
+– Sbrinz
+– Formaggio a pasta molle
 
 ex 0406.9099
 ex 0406.9099
@@ -285,26 +280,28 @@ ex 0406.9099
 1.00
 0.60
 
-Esportazione di formaggio in altri Paesi
+Esportazione di formaggio
+in altri Paesi
 – Emmental
-ex 0406.9099
 – Switzerland Swiss
-ex 0406.9099
-– Groviera
-ex 0406.9099
+– Gruyère
 – Sbrinz
-ex 0406.9099
 – Formaggio fresco
-0406.10
 – Formaggio grattugiato
-0406.20
 – Formaggio fuso
-0406.30
 – Formaggio a pasta molle
-0406.4029, 9019
 – Formaggio a pasta semidura
-0406.4081, 9091
 – Altri formaggi
+
+ex 0406.9099
+ex 0406.9099
+ex 0406.9099
+ex 0406.9099
+0406.10
+0406.20
+0406.30
+0406.4029, 9019
+0406.4081, 9091
 0406.4089, 9099
 
 1.80
@@ -318,7 +315,7 @@ ex 0406.9099
 0.60
 0.60
 
-RS 632.10, All.
+RS 632.10 allegato
 
 5
 
