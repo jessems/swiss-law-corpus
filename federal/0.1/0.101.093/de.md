@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protokoll Nr. 13 vom 3. Mai 2002 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die vollständige Abschaffung der Todesstrafe"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20030701-de-pdf-a.pdf"
+version: "2004-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20040326/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20040326-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,13 @@ Abgeschlossen in Wilna am 3. Mai 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 2002
 In Kraft getreten für die Schweiz am 1. Juli 2003
 
-(Stand am 19. August 2003)
+(Stand am 3. August 2004)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 in der Überzeugung, dass in einer demokratischen Gesellschaft das Recht jedes
 Menschen auf Leben einen Grundwert darstellt und die Abschaffung der Todesstrafe
-für den Schutz dieses Rechts und für die volle Anerkennung der allen Menschen innewohnenden Würde von wesentlicher Bedeutung ist;
+für den Schutz dieses Rechts und für die volle Anerkennung der allen Menschen
+innewohnenden Würde von wesentlicher Bedeutung ist;
 in dem Wunsch, den Schutz des Rechts auf Leben, der durch die am 4. November
 19502 in Rom unterzeichnete Konvention zum Schutz der Menschenrechte und
 Grundfreiheiten (im Folgenden als «Konvention» bezeichnet) gewährleistet wird, zu
@@ -37,7 +38,6 @@ Todesstrafe nicht für Taten ausschliesst, die in Kriegszeiten oder bei unmittel
 Kriegsgefahr begangen werden;
 entschlossen, den letzten Schritt zu tun, um die Todesstrafe vollständig abzuschaffen,
 haben Folgendes vereinbart:
-
 Art. 1
 
 Abschaffung der Todesstrafe
@@ -61,7 +61,6 @@ SR 0.101.06
 1
 
 0.101.093
-
 Art. 3
 
 Menschenrechte und Grundfreiheiten
@@ -92,9 +91,10 @@ Art. 6
 
 Unterzeichnung und Ratifikation
 
-Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, welche die Konvention unterzeichnet haben, zur Unterzeichnung auf. Es bedarf der Ratifikation, Annahme oder Genehmigung. Ein Mitgliedstaat des Europarats kann dieses Protokoll
-nur ratifizieren, annehmen oder genehmigen, wenn er die Konvention gleichzeitig
-ratifiziert oder bereits zu einem früheren Zeitpunkt ratifiziert hat. Die Ratifikations-,
+Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, welche die Konvention
+unterzeichnet haben, zur Unterzeichnung auf. Es bedarf der Ratifikation, Annahme
+oder Genehmigung. Ein Mitgliedstaat des Europarats kann dieses Protokoll nur
+ratifizieren, annehmen oder genehmigen, wenn er die Konvention gleichzeitig ratifiziert oder bereits zu einem früheren Zeitpunkt ratifiziert hat. Die Ratifikations-,
 Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 Art. 7
 
@@ -136,8 +136,9 @@ jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Protokoll.
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
-Geschehen zu Wilna am 3. Mai 2002 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv
-des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen
+Geschehen zu Wilna am 3. Mai 2002 in englischer und französischer Sprache, wobei
+jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des
+Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen
 Mitgliedstaaten des Europarats beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
@@ -147,80 +148,120 @@ Mitgliedstaaten des Europarats beglaubigte Abschriften.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich des Protokolls am 10. Juli 2003
+Geltungsbereich des Protokolls am 13. Juli 2004
 Vertragsstaaten
 
 Ratifikation
 
 Andorra
-Belgien
-Bulgarien
-Dänemark a
-Georgien b
-Irland
-Kroatien
-Liechtenstein
-Malta
-Rumänien
-San Marino
-Schweden
-Schweiz
-Ukraine
-Zypern
-
 26. März
+Belgien
 23. Juni
+Bosnien und Herzegowina29. Juli
+Bulgarien
 13. Februar
+Dänemark
 28. November
+Färöer
+1. November
+Grönland
+1. Mai
+Estland
+25. Februar
+Georgien*
 22. Mai
+Irland
 3. Mai
+Kroatien
 3. Februar
+Liechtenstein
 5. Dezember
+Litauen
+29. Januar
+Malta
 3. Mai
+Mazedonien
+13. Juli
+Österreich
+12. Januar
+Portugal
+3. Oktober
+Rumänien
 7. April
+San Marino
 25. April
+Schweden
 22. April
+Schweiz
 3. Mai
+Serbien und Montenegro 3. März
+Slowenien
+4. Dezember
+Ukraine
 11. März
+Ungarn
+16. Juli
+Vereinigtes Königreicha 10. Oktober
+Zypern
 12. März
-
-a
-b
-
-4
+*
 
 In-Kraft-Treten
 
 2003
 2003
 2003
+2003
 2002
+2003
+2004
+2004
 2003
 2002
 2003
 2002
+2004
 2002
+2004
+2004
+2003
 2003
 2003
 2003
 2002
+2004
+2003
+2003
+2003
 2003
 2003
 
 1. Juli
 1. Oktober
+1. November
 1. Juli
 1. Juli
+1. November
+1. Mai
+1. Juni
 1. September
 1. Juli
 1. Juli
 1. Juli
+1. Mai
 1. Juli
+1. November
+1. Mai
+1. Februar
 1. August
 1. August
 1. August
 1. Juli
 1. Juli
+1. April
+1. Juli
+1. November
+1. Februar
 1. Juli
 
 2003
@@ -229,17 +270,33 @@ In-Kraft-Treten
 2003
 2003
 2003
+2004
+2004
 2003
 2003
 2003
 2003
+2004
+2003
+2004
+2004
+2004
 2003
 2003
 2003
 2003
+2004
+2004
+2003
+2003
+2004
 2003
 
-Das Protokoll gilt nicht für die Färöer und Grönland.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite des Europarates:
+Vorbehalte und Erklärungen siehe hiernach.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite des Europarates:
 http://conventions.coe.int/treaty/FR/cadreprincipal eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Protokoll gilt für das Kerngebiet des Vereinigten Königreichs und Nordirlands.
+
+4
