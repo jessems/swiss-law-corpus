@@ -4,8 +4,8 @@ sr: "173.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/46_46_46"
 title: "Regolamento del Tribunale federale del 14 dicembre 1978"
 lang: "it"
-version: "1999-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/19991001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-19991001-it-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20000701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ del Tribunale federale
 
 173.111.1
 
-del 14 dicembre 1978 (Stato 14 dicembre 1999)
+del 14 dicembre 1978 (Stato 12 settembre 2000)
 
 Il Tribunale federale,
 fondandosi sulla legge federale sull’organizzazione giudiziaria1 (OG),
 adotta il regolamento seguente:
 
-Titolo primo:2 Organizzazione dell’attività giudiziaria
+Titolo primo: Organizzazione dell’attività giudiziaria2
 Capo primo: Composizione delle sezioni
 Art. 1
 1 La Prima corte di diritto pubblico si compone di sette membri.
@@ -28,7 +28,7 @@ Art. 1
 
 compongono di sei membri; tre membri della Seconda corte civile costituiscono la
 Camera delle esecuzioni e dei fallimenti.3
-3 La Corte di cassazione penale si compone di cinque membri. 4
+3 La Corte di cassazione penale si compone di cinque membri.4
 4
 
 e 5...5
@@ -110,7 +110,7 @@ le azioni di diritto pubblico;
 4.
 
 i ricorsi di diritto pubblico, in particolare per violazione dell'articolo 4 della
-Costituzione federale6, non attribuiti a una diversa sezione del Tribunale. 7
+Costituzione federale6, non attribuiti a una diversa sezione del Tribunale.7
 
 2 Essa esercita la vigilanza sulla gestione delle Commissioni federali di stima e dei
 
@@ -166,10 +166,14 @@ Regolamento del Tribunale federale
 –
 –
 –
+2.
+
+9
+10
 
 173.111.1
 
-diritto dei funzionari,
+diritto dei funzionari (inclusa la responsabilità, ad eccezione della responsabilità dello Stato per attività medica), 9
 istruzione e formazione,
 acquisto di fondi da parte di persone all'estero,
 cinematografia,
@@ -178,8 +182,7 @@ difesa nazionale (servizio militare, protezione civile e difesa economica),
 sovvenzioni,
 imposte e tributi (contributi di miglioria, tasse di allacciamento, tasse,
 ecc.),
-circolazione stradale (eccettuate le revoche a scopo di ammonimento
-della licenza di condurre),
+circolazione stradale (eccettuate le revoche della licenza di condurre), 10
 navigazione,
 trasporti (strade, ferrovia, navigazione aerea, eccettuate la pianificazione, l'espropriazione o la costruzione di impianti),
 poste e telecomunicazioni,
@@ -201,40 +204,41 @@ cartelli e sorveglianza dei prezzi,
 commercio con l'estero,
 libere professioni;
 
-2.
-
 i ricorsi di diritto pubblico per violazione;
 – della libertà di credenza e di coscienza così come della libertà di culto,
 – della libertà di esprimersi nella propria lingua,
 – della libertà di commercio e d'industria;
 
-3.
+Nuovo testo giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
+Nuovo testo giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
 
-le azioni di diritto amministrativo (riservata la competenza della Prima corte
-civile);
-
-4.
-
-i processi diretti ai sensi dell'articolo 42 OG (in quanto concernono la responsabilità dei Cantoni per la loro attività amministrativa);
 3
 
 173.111.1
 
-5.
-
-Art. 49
+3.
 
 Giurisdizione del Tribunale federale
 
+le azioni di diritto amministrativo (riservata la competenza della Prima corte
+civile);
+
+4.11 i processi diretti ai sensi dell’articolo 42 OG (in quanto concernono la responsabilità dei Cantoni per la loro attività amministrativa, con eccezione
+della responsabilità dello Stato per attività medica);
+5.
+
 gli altri ricorsi di diritto amministrativo nelle materie non attribuite a una diversa sezione del Tribunale o al Tribunale federale delle assicurazioni.
+
+Art. 412
+
 Prima corte civile
 
 La Prima corte civile giudica:
 
-9
-10
 11
 12
+13
+14
 
 4
 
@@ -250,8 +254,9 @@ delle cause dipendenti dal contratto d'assicurazione contro la responsabilità c
 
 2.
 
-i ricorsi di diritto pubblico che concernono le materie menzionate nel numero 1 del presente articolo o la relativa procedura cantonale, incluso il diritto cantonale dell'esecuzione forzata:
-– per violazione dell'articolo 4 della Costituzione federale10,
+i ricorsi di diritto pubblico concernenti la responsabilità dello Stato per attività medica, come pure i ricorsi di diritto pubblico che concernono le materie
+menzionate nel numero 1 del presente articolo o la relativa procedura cantonale, incluso il diritto cantonale dell’esecuzione forzata:13
+– per violazione dell'articolo 4 della Costituzione federale14,
 – per violazione della garanzia del foro del domicilio,
 – per violazione di concordati o di trattati internazionali (art. 84 cpv. 1
 lett. b e c OG),
@@ -270,35 +275,39 @@ alla Seconda corte di diritto pubblico o alla Seconda corte civile;
 
 le azioni di diritto amministrativo basate sulla responsabilità della Confederazione in materie simili a quelle menzionate nel numero 1 del presente articolo;
 
-5.
-
-come pure nelle seguenti cause:
-– le cause civili previste dall'articolo 69 capoverso 1 lettera a della legge
-federale del 23 dicembre 195311 sulla Banca nazionale svizzera, che si
-riferiscono a materie disciplinate dal diritto civile federale,
-
-–
-
-le cause deferite al Tribunale federale dagli articoli 26 e 44 della legge federale del 25 settembre 191712 concernente la costituzione di pegni sulle imprese di strade ferrate e di navigazione e la liquidazione forzata di queste imNuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
-[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della cost.
-del 18 apr. 1999 (RS 101).
-RS 951.11
-RS 742.211
+Nuovo testo giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
+Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
+Nuovo testo giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
+[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della Cost.
+federale del 18 apr. 1999 (RS 101).
 
 Regolamento del Tribunale federale
 
+5.
+
 173.111.1
 
-prese, in quanto si tratti di materia menzionate nel numero 1 del presente articolo.
-Art. 513
+come pure nelle seguenti cause:
+– le cause civili previste dall'articolo 69 capoverso 1 lettera a della legge
+federale del 23 dicembre 195315 sulla Banca nazionale svizzera, che si
+riferiscono a materie disciplinate dal diritto civile federale,
+– le cause deferite al Tribunale federale dagli articoli 26 e 44 della legge
+federale del 25 settembre 191716 concernente la costituzione di pegni
+sulle imprese di strade ferrate e di navigazione e la liquidazione forzata
+di queste imprese, in quanto si tratti di materia menzionate nel numero 1
+del presente articolo.
+
+Art. 517
 
 Seconda corte civile
 
 1 La Seconda corte civile giudica:
 
-13
-14
 15
+16
+17
+18
+19
 
 1.
 
@@ -316,7 +325,7 @@ condotta e in materia nucleare;
 2.
 
 i ricorsi di diritto pubblico che concernono le materie menzionate nel numero 1 del presente articolo o la relativa procedura cantonale, incluso il diritto cantonale dell'esecuzione forzata:
-– per violazione dell'articolo 4 della Costituzione federale 14,
+– per violazione dell'articolo 4 della Costituzione federale18,
 – per violazione della garanzia del foro del domicilio,
 – per violazione di concordati o di trattati internazionali (art. 84 cpv. 1
 lett. b e c OG),
@@ -325,7 +334,20 @@ competenza delle autorità per materia o territorio (art. 84 cpv. 1 lett. d
 OG),
 – in materia di arbitrati, inclusi i ricorsi ai sensi dell'articolo 85 lettera c
 OG,
-– i ricorsi di diritto pubblico che concernono il riconoscimento e l'esecuzione di decisioni straniere (art. 25 segg. LDIP 15);
+– i ricorsi di diritto pubblico che concernono il riconoscimento e l'esecuzione di decisioni straniere (art. 25 segg. LDIP19);
+
+RS 951.11
+RS 742.211
+Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
+[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della Cost.
+federale del 18 apr. 1999 (RS 101).
+RS 291
+
+5
+
+173.111.1
+
+Giurisdizione del Tribunale federale
 
 3.
 
@@ -339,37 +361,21 @@ i ricorsi di diritto amministrativo:
 – in materia di collocamento in vista d'adozione e in materia di affiliazione,
 – in materia di diritto fondiario rurale e di misure contro la speculazione
 fondiaria,
-
-Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
-[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della cost.
-del 18 apr. 1999 (RS 101).
-RS 291
-
-5
-
-173.111.1
-
-Giurisdizione del Tribunale federale
-
-–
-
-contro le decisioni delle autorità di vigilanza sulle fondazioni, esclusi
+– contro le decisioni delle autorità di vigilanza sulle fondazioni, esclusi
 gli istituti di previdenza (di competenza della Seconda corte di diritto
 pubblico),
-contro decisioni delle autorità cantonali di vigilanza in materia di registro dello stato civile, di registro dei pegni sul bestiame, di registro fondiario e di registro sul naviglio;
-
-–
+– contro decisioni delle autorità cantonali di vigilanza in materia di registro dello stato civile, di registro dei pegni sul bestiame, di registro fondiario e di registro sul naviglio;
 
 5.
 
 le seguenti cause:
-– le cause deferite al Tribunale federale dalla legge federale del 25 settembre 191716 concernente la costituzione di pegni sulle imprese di
+– le cause deferite al Tribunale federale dalla legge federale del 25 settembre 191720 concernente la costituzione di pegni sulle imprese di
 strade ferrate e di navigazione e la liquidazione forzata di queste imprese, riservata la competenza della Prima corte civile; con riserva della
 competenza della Camera delle esecuzioni e dei fallimenti, la Corte
 statuisce pure in merito ai concordati concernenti queste imprese;
 – i ricorsi contro le decisioni dell'autorità di concordato che omologano i
 concordati proposti da banche (art. 19 del Regolamento del Tribunale
-federale dell'11 aprile 193517 concernente la procedura del concordato
+federale dell'11 aprile 193521 concernente la procedura del concordato
 per le banche e le casse di risparmio);
 
 2 Essa è competente:
@@ -381,7 +387,7 @@ per rifiutare la convocazione dell'assemblea dei creditori nei prestiti per obbl
 –
 
 per dichiarare obbligatori dei concordati in virtù dell'articolo 3 capoverso 4
-della legge federale del 4 dicembre 194718 sull'esecuzione per debiti contro i
+della legge federale del 4 dicembre 194722 sull'esecuzione per debiti contro i
 Comuni e altri enti di diritto pubblico cantonale.
 
 Art. 6
@@ -390,85 +396,104 @@ Camera delle esecuzioni e dei fallimenti
 
 1 La Camera delle esecuzioni e dei fallimenti:
 
-16
-17
-18
-19
+1.
+
 20
 21
 22
+23
 
 6
 
-1.
-
 giudica i ricorsi e i reclami previsti dall’articolo 19 della legge federale sulla
-esecuzione e sul fallimento19;
-
-2.
-
-esercita le attribuzioni conferite al Tribunale federale dalla legge federale del
-4 dicembre 194720 sull’esecuzione per debiti contro i Comuni e gli altri enti
-di diritto pubblico cantonale, in quanto l'oggetto della controversia non sia
-attribuito alla Seconda corte civile; 21
-
-3.
-
-esercita le attribuzioni seguenti conferite al Tribunale federale dalla legge federale del 25 settembre 191722 concernente la costituzione di pegni su imprese di strade ferrate e di navigazione e la liquidazione forzata di queste imprese:
+esecuzione e sul fallimento23;
 
 RS 742.211
 RS 952.831
 RS 282.11
 RS 281.1
-RS 282.11
-Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
-RS 742.211
 
 Regolamento del Tribunale federale
 
-a.
-b.
-c.
-
 173.111.1
 
-l’inizio della liquidazione forzata, come pure la nomina, la direzione e
+2.
+
+esercita le attribuzioni conferite al Tribunale federale dalla legge federale del
+4 dicembre 194724 sull’esecuzione per debiti contro i Comuni e gli altri enti
+di diritto pubblico cantonale, in quanto l'oggetto della controversia non sia
+attribuito alla Seconda corte civile;25
+
+3.
+
+esercita le attribuzioni seguenti conferite al Tribunale federale dalla legge federale del 25 settembre 191726 concernente la costituzione di pegni su imprese di strade ferrate e di navigazione e la liquidazione forzata di queste imprese:
+a. l’inizio della liquidazione forzata, come pure la nomina, la direzione e
 la sorveglianza del liquidatore,
-la concessione della moratoria, come pure la nomina, la direzione e la
+b. la concessione della moratoria, come pure la nomina, la direzione e la
 sorveglianza del commissario,
-la nomina, la direzione e la sorveglianza del commissario incaricato
+c. la nomina, la direzione e la sorveglianza del commissario incaricato
 dell’incanto, giusta l’articolo 48;
 
-4.23 giudica i ricorsi ai sensi dell'articolo 53 capoverso 2 del regolamento del 30
-agosto 196124 d'esecuzione della legge federale sulle banche e le casse di risparmio, riservata la competenza della Seconda corte civile.
+4.27 giudica i ricorsi ai sensi dell'articolo 53 capoverso 2 del regolamento del 30
+agosto 196128 d'esecuzione della legge federale sulle banche e le casse di risparmio, riservata la competenza della Seconda corte civile.
 2 Essa è incaricata degli affari che competono al Tribunale federale come autorità di
 
 vigilanza in materia di esecuzione e di fallimento.
-Art. 725
+Art. 729
 
 Corte di cassazione penale
 
 La Corte di cassazione penale giudica:
+
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+
 1.
 
 i ricorsi per cassazione contro decisioni emanate nei Cantoni dai tribunali
 penali e dalle autorità di rinvio a giudizio (art. 268 della legge federale sulla
-procedura penale26);
+procedura penale30);
 
 2.
 
 i ricorsi di diritto pubblico per violazione dell'articolo 4 della Costituzione
-federale27 connessi con un ricorso per cassazione pendente;
+federale31 connessi con un ricorso per cassazione pendente;
 
 3.
 
 i ricorsi di diritto amministrativo concernenti:
 – l'esecuzione delle pene (pene, misure di sicurezza e altre misure previste
 dal Codice penale),
-– le revoche a scopo di ammonimento della licenza di condurre ai sensi
-degli articoli 16 e 17 della legge federale sulla circolazione stradale 28.
+– le revoche della licenza di condurre ai sensi della legge federale del 19
+dicembre 195832 sulla circolazione stradale. 33
+
+RS 282.11
+Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
+RS 742.211
+Introdotto dall’O del TF del 24 nov. 1992 (RU 1992 3165).
+RS 952.821
+Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
+RS 312.0
+[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della Cost.
+federale del 18 apr. 1999 (RS 101).
+RS 741.01
+Nuovo testo del trattino giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
+
+7
+
+173.111.1
 
 Art. 8
+
+Giurisdizione del Tribunale federale
 
 Collaborazione tra le sezioni del Tribunale
 
@@ -480,45 +505,21 @@ preponderante.
 
 derogato ove la natura dell’affare, la sua connessione con altri o la suddivisione
 equitativa del lavoro lo giustifichino.
-3 I presidenti delle sezioni s’intendono in tali casi sulla ripartizione. In caso di dub-
-
-bio o di disaccordo, decide il presidente del Tribunale.
-
-23
-24
-25
-26
-27
-28
-
-Introdotto dall’O del TF del 24 nov. 1992 (RU 1992 3165).
-RS 952.821
-Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
-RS 312.0
-[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della cost.
-del 18 apr. 1999 (RS 101).
-RS 741.01
-
-7
-
-173.111.1
-
-Giurisdizione del Tribunale federale
-
+3 I presidenti delle sezioni s’intendono in tali casi sulla ripartizione. In caso di dubbio o di disaccordo, decide il presidente del Tribunale.
 4 La Corte plenaria può attribuire temporaneamente gruppi di affari in deroga alle
 
 regole previste dagli articoli 2 a 7 del presente regolamento, allo scopo di equilibrare
 la suddivisione del lavoro.
 
-Capo terzo: Funzionamento del Tribunale 29
+Capo terzo: Funzionamento del Tribunale34
 Art. 9
 
 Ripartizione del lavoro
 
 1 I presidenti delle sezioni ripartiscono gli affari tra i membri della propria sezione.
-2 ...30
+2 ...35
 
-Art. 1031
+Art. 1036
 
 Cancellieri, segretari e collaboratori personali
 
@@ -528,7 +529,7 @@ Cancellieri, segretari e collaboratori personali
 funzioni ufficiali per le sezioni o per l’insieme del Tribunale.
 2 I cancellieri, i segretari e i collaboratori personali possono essere chiamati a colla-
 
-borare nell'allestimento di rapporti. 32
+borare nell'allestimento di rapporti.37
 3 I collaboratori personali dei giudici possono essere incaricati dei compiti menzio-
 
 nati nel capoverso 1, sempreché abbiano prestato giuramento come i cancellieri o i
@@ -543,7 +544,24 @@ indicando l’ordine del giorno.
 2 Gli inserti degli affari da trattare debbono essere messi a disposizione dei giudici al
 
 più tardi dal momento della convocazione.
+
+34
+35
+36
+37
+
+8
+
+Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Abrogato dall'O del TF del 24 nov. 1992 (RU 1992 3165).
+Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l'O del TF del 24 nov. 1992 (RU 1993 3165).
+
+Regolamento del Tribunale federale
+
 Art. 12
+
+173.111.1
 
 Deliberazione
 
@@ -555,24 +573,7 @@ elezione al Tribunale federale; gli eletti contemporaneamente, secondo la loro e
 agli altri giudici. Egli stesso prende la parola per ultimo. Il giudice che intende fare
 una controproposta può presentarla immediatamente dopo che sia stato esposto il
 rapporto. Il redattore ha voto consultivo.
-
-29
-30
-31
-32
-
-8
-
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Abrogato dall'O del TF del 24 nov. 1992 (RU 1992 3165).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'O del TF del 24 nov. 1992 (RU 1993 3165).
-
-Regolamento del Tribunale federale
-
 Art. 13
-
-173.111.1
 
 Tenuta
 
@@ -591,7 +592,7 @@ membri di ciascuna delle sezioni interessate sono presenti.
 delle sezioni riunite un rapporto; è designato altresì un secondo giudice relatore.
 3 In caso di parità di voti, è mantenuta la giurisprudenza in vigore.
 
-Art. 15 e 16...33
+Art. 15 e 16...38
 Art. 17
 
 Approvazione dei progetti di decisione
@@ -600,9 +601,8 @@ Approvazione dei progetti di decisione
 
 dapprima al giudice relatore e poi agli altri giudici che hanno partecipato alla deliberazione. A richiesta di un giudice o del redattore, la sezione si pronuncia in seduta
 sui cambiamenti di testo proposti.
-2 Nelle cause semplici o in caso di particolare urgenza, basta l’approvazione del re-
+2 Nelle cause semplici o in caso di particolare urgenza, basta l’approvazione del relatore e del presidente.
 
-latore e del presidente.
 Art. 18
 
 Pubblicazione
@@ -610,25 +610,9 @@ Pubblicazione
 Ogni sezione determina quali delle proprie decisioni debbano essere pubblicate nella
 raccolta ufficiale delle decisioni del Tribunale federale; essa può delegare tale compito a una commissione, al proprio presidente o a uno dei propri membri.
 
-Titolo secondo34: Amministrazione del Tribunale
-Capo quarto: Corte plenaria 35
-Art. 1936
-
-Competenza
-
-1 La Corte plenaria, composta dai giudici ordinari eletti dall’Assemblea federale, è
-
-competente per:
-
-33
-34
-35
-36
+38
 
 Abrogati dall’O del TF del 24 nov. 1992 (RU 1993 3165).
-Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 
 9
 
@@ -636,6 +620,15 @@ Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU
 
 Giurisdizione del Tribunale federale
 
+Titolo secondo: Amministrazione del Tribunale39
+Capo quarto: Corte plenaria40
+Art. 1941
+
+Competenza
+
+1 La Corte plenaria, composta dai giudici ordinari eletti dall’Assemblea federale, è
+
+competente per:
 1.
 
 procedere alle nomine attribuite al Tribunale federale da leggi diverse da
@@ -666,7 +659,7 @@ procedere alla nomina dei cancellieri, dei segretari e dei collaboratori persona
 risolvere problemi giuridici che concernono tutte le sezioni del Tribunale
 (art. 16 cpv. 1 OG);
 
-7.37 nominare i membri della Commissione amministrativa, della Commissione di
+7.42 nominare i membri della Commissione amministrativa, della Commissione di
 ricorso, come pure i loro presidenti e il Segretario generale;
 8.
 
@@ -679,7 +672,7 @@ decidere su osservazioni e questioni amministrative particolarmente importanti, 
 2 Ogni membro può esigere che un altro affare amministrativo sia trattato dalla Corte
 
 plenaria.
-Art. 2038
+Art. 2043
 
 Decisioni
 
@@ -689,7 +682,27 @@ atti.
 2 In seduta, per le nomine e per gli affari amministrativi ha luogo il voto segreto, se
 
 così richiesto da almeno tre giudici.
-Art. 2139
+
+39
+40
+41
+42
+43
+
+10
+
+Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l'art. 17 n. 1 dell'O del TF del 27 set. 1999 relativa all'applicazione
+della legge sull'archiviazione (RS 152.21).
+Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+
+Regolamento del Tribunale federale
+
+Art. 2144
+
+173.111.1
 
 Verbali
 
@@ -698,29 +711,13 @@ Commissione amministrativa e delle commissioni incaricate di compiti concernenti
 l’amministrazione del Tribunale possono essere consultati dai giudici in qualsiasi
 momento.
 
-37
-38
-39
-
-10
-
-Nuovo testo giusta l’art. 17 n. 1 dell’O del TF del 27 set. 1999 relativa all’applicazione
-della legge sull’archiviazione (RS 152.21).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-
-Regolamento del Tribunale federale
-
-173.111.1
-
-Capo quinto40: Il Presidente del Tribunale federale
-Art. 2241
+Capo quinto: Il Presidente del Tribunale federale45
+Art. 2246
 
 Attribuzioni
 
 1 Il Presidente dirige le sedute della Corte plenaria e della Conferenza dei presidenti.
 2 Il Presidente rappresenta il Tribunale federale dinanzi all’Assemblea federale, al
-
 Consiglio federale, ai capi dei dipartimenti e ad altre autorità superiori negli affari
 concernenti l’insieme del Tribunale, come pure, d’intesa con la Commissione amministrativa, in affari amministrativi importanti.
 3 Egli è tenuto informato degli affari amministrativi importanti attraverso i verbali
@@ -728,23 +725,24 @@ concernenti l’insieme del Tribunale, come pure, d’intesa con la Commissione 
 della Commissione amministrativa e ha il diritto di partecipare con voto consultivo
 alle sedute di tale commissione e a quelle delle commissioni tecniche.
 
-Capo sesto42 : Conferenza dei presidenti
-Art. 2343
+Capo sesto : Conferenza dei presidenti47
+Art. 2348
 
 Composizione
 
 La Conferenza dei presidenti è composta dai presidenti delle due corti di diritto pubblico, delle due corti civili e della corte di cassazione penale.
-Art. 2444
+Art. 2449
 
 Competenza
 
 La Conferenza dei presidenti è competente per:
 
-40
-41
-42
-43
 44
+45
+46
+47
+48
+49
 
 1.
 
@@ -768,6 +766,19 @@ accordare congedi ai membri del Tribunale (art. 20 cpv. 2 OG);
 
 autorizzare le funzioni di arbitro o di perito;
 
+Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+
+11
+
+173.111.1
+
+Giurisdizione del Tribunale federale
+
 7.
 
 formulare le osservazioni, nel quadro di scambi di opinioni, su disegni di
@@ -781,19 +792,7 @@ decidere sulla partecipazione a congressi internazionali e sull’adesione ad as
 
 emanare direttive concernenti l’accreditamento dei giornalisti.
 
-Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-
-11
-
-173.111.1
-
-Art. 2545
-
-Giurisdizione del Tribunale federale
+Art. 2550
 
 Collaborazione con la Commissione amministrativa
 
@@ -806,13 +805,13 @@ giudiziaria del Tribunale.
 giuristi tra le sezioni, la Conferenza dei presidenti sollecita l’accordo della Commissione amministrativa.
 3 La Conferenza dei presidenti sottopone alla Commissione amministrativa e al Se-
 
-gretario generale i bisogni comuni delle sezioni.46 A richiesta della Commissione
+gretario generale i bisogni comuni delle sezioni.51 A richiesta della Commissione
 amministrativa, la Conferenza dei presidenti decide quali membri e collaboratori
 qualificati devono essere messi a disposizione del Tribunale da parte delle sezioni
 per l’adempimento di compiti d’interesse generale.
 
-Capo settimo47: Commissione amministrativa
-Art. 2648
+Capo settimo: Commissione amministrativa52
+Art. 2653
 
 Composizione
 
@@ -821,35 +820,18 @@ Composizione
 Commissione amministrativa è composta da tre giudici ordinari eletti dalla
 Corte plenaria per due anni e, di regola, rieleggibili due volte; ogni due anni deve
 nondimeno essere eletto un nuovo membro.
-
-2 La Commissione amministrativa è diretta dal presidente designato dalla Corte ple-
-
-naria e, in caso d’impedimento, dal giudice con maggiore anzianità di servizio. Il
-Segretario generale assiste alle sedute con voto consultivo. 49
+2 La Commissione amministrativa è diretta dal presidente designato dalla Corte plenaria e, in caso d’impedimento, dal giudice con maggiore anzianità di servizio. Il
+Segretario generale assiste alle sedute con voto consultivo.54
 3I
 
 membri della Commissione amministrativa sono sollevati in misura adeguata
 dalla loro attività presso la sezione di cui fanno parte.
-Art. 2750
 
-Attribuzioni
-
-1 Alla Commissione amministrativa incombe l’alta direzione dell’amministrazione,
-
-nella misura in cui essa non sia riservata alla Corte plenaria e alla Conferenza dei
-presidenti. Essa vigila sull’attività del Segretario generale.51
-2 La Commissione amministrativa pianifica il modo di provvedere per far fronte al
-
-volume degli affari e adotta le misure necessarie a tal fine. Si occupa del reclutamento, della formazione e della carriera dei collaboratori giuristi e provvede perché i
-servizi scientifici e amministrativi soddisfino ai bisogni del Tribunale.
-
-45
-46
-47
-48
-49
 50
 51
+52
+53
+54
 
 12
 
@@ -858,14 +840,24 @@ Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Nuovo testo del per. giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
-Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo del per. giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
 
 Regolamento del Tribunale federale
 
-Art. 2852
+Art. 2755
 
 173.111.1
+
+Attribuzioni
+
+1 Alla Commissione amministrativa incombe l’alta direzione dell’amministrazione,
+
+nella misura in cui essa non sia riservata alla Corte plenaria e alla Conferenza dei
+presidenti. Essa vigila sull’attività del Segretario generale.56
+2 La Commissione amministrativa pianifica il modo di provvedere per far fronte al
+
+volume degli affari e adotta le misure necessarie a tal fine. Si occupa del reclutamento, della formazione e della carriera dei collaboratori giuristi e provvede perché i
+servizi scientifici e amministrativi soddisfino ai bisogni del Tribunale.
+Art. 2857
 
 Competenza
 
@@ -879,10 +871,10 @@ proposte destinate all’Assemblea federale;
 
 emanare direttive e norme uniformi per l’allestimento degli incarti;
 
-3.53 occuparsi di tutte le ulteriori questioni amministrative non attribuite o delegate ad altri organi, al Segretario generale o ad altri funzionari.
+3.58 occuparsi di tutte le ulteriori questioni amministrative non attribuite o delegate ad altri organi, al Segretario generale o ad altri funzionari.
 
-Capo ottavo 54 : Cancelleria e servizi scientifici
-Art. 2955
+Capo ottavo59 : Cancelleria e servizi scientifici
+Art. 2960
 
 Segretario generale
 
@@ -917,47 +909,50 @@ fissare le ferie giudiziarie e adottare disposizioni complementari per il person
 
 3 La Commissione amministrativa disciplina la supplenza.
 
-Art. 30
-
-Firma
-
-1 Il Segretario generale impegna il Tribunale federale con la sua firma in tutti gli af-
-
-fari amministrativi.56
-2 Egli firma a due: - insieme con il Presidente del Tribunale federale, negli affari di
-
-competenza della Corte plenaria o della Conferenza dei presidenti o laddove il Presidente del Tribunale federale rappresenti quest’ultimo nei rapporti esterni (art. 22
-cpv. 2);
-–
-
-52
-53
-54
 55
 56
+57
+58
+59
+60
 
-insieme con il Presidente del Tribunale federale, negli affari di competenza
-della Corte plenaria o della Conferenza dei presidenti o laddove il Presidente
+Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo del per. giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
 Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
 
 13
 
 173.111.1
 
+Art. 30
+
 Giurisdizione del Tribunale federale
 
+Firma
+
+1 Il Segretario generale impegna il Tribunale federale con la sua firma in tutti gli af-
+
+fari amministrativi.61
+2 Egli firma a due: - insieme con il Presidente del Tribunale federale, negli affari di
+
+competenza della Corte plenaria o della Conferenza dei presidenti o laddove il Presidente del Tribunale federale rappresenti quest’ultimo nei rapporti esterni (art. 22
+cpv. 2);
+–
+
+insieme con il Presidente del Tribunale federale, negli affari di competenza
+della Corte plenaria o della Conferenza dei presidenti o laddove il Presidente
 del Tribunale federale rappresenti quest’ultimo nei rapporti esterni (art. 22
 cpv. 2);
+
 –
 
 insieme con il presidente della Commissione amministrativa, negli affari di
 competenza di tale commissione.
 
-Art. 3157
+Art. 3162
 
 Stampa
 
@@ -971,7 +966,7 @@ pendenti. Ai giornalisti che esercitano la professione a titolo principale nell'
 della giurisdizione federale, il tribunale offre servizi supplementari.
 3 Le direttive di accreditamento regolano i particolari.
 
-Capo nono:58 Funzionari e impiegati
+Capo nono:63 Funzionari e impiegati
 Art. 32
 
 Nomina, promozione, licenziamento
@@ -985,10 +980,27 @@ la Commissione amministrativa è competente quando si tratti di collaboratori
 giuristi e scientifici, come pure di responsabili di servizi amministrativi, con
 riserva della competenza spettante alla Corte plenaria (art. 19 cpv. 1 n. 5);
 
-2.59 quando si tratti di altri funzionari o impiegati, è competente il Segretario generale.
+2.64 quando si tratti di altri funzionari o impiegati, è competente il Segretario generale.
 2 I presidenti delle sezioni possono presentare proposte per quanto concerne i loro
 
 collaboratori. I capi dei servizi sono sentiti previamente.
+61
+62
+63
+64
+
+14
+
+Nuovo testo giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
+Nuovo testo giusta il n. I dell'O del TF del 14 gen. 1994, in vigore dal 1° mar. 1994 (RU
+1994 294).
+Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
+
+Regolamento del Tribunale federale
+
+173.111.1
+
 3 Per la nomina e l’attribuzione dei collaboratori personali devono essere consultati i
 
 giudici interessati.
@@ -998,37 +1010,19 @@ Condizioni di lavoro, disciplina
 
 1 La Commissione amministrativa e il Segretario generale decidono sulle domande di
 
-congedo,60 sulle condizioni di lavoro particolari in singoli casi, sulle attività accessorie e sulle misure disciplinari che concernono i funzionari e gli impiegati.
-
-57
-58
-59
-60
-
-14
-
-Nuovo testo giusta il n. I dell'O del TF del 14 gen. 1994, in vigore dal 1° mar. 1994 (RU
-1994 294).
-Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
-Nuovo testo del per. giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
-
-Regolamento del Tribunale federale
-
-173.111.1
-
+congedo,65 sulle condizioni di lavoro particolari in singoli casi, sulle attività accessorie e sulle misure disciplinari che concernono i funzionari e gli impiegati.
 2 I presidenti delle sezioni vigilano sui cancellieri, sui segretari e sugli altri collabo-
 
 ratori attribuiti alla loro sezione, nella misura in cui tale vigilanza non incomba al
-Segretario generale o al suo personale.61
+Segretario generale o al suo personale.66
 
-Capo decimo:62 Commissione di ricorso63
-Art. 3464
+Capo decimo:67 Commissione di ricorso68
+Art. 3469
 
 Composizione
 
 La Commissione di ricorso è costituita da tre giudici ordinari scelti dalla Corte plenaria ma non facenti parte della Commissione amministrativa.
-Art. 3565
+Art. 3570
 
 Competenza
 
@@ -1036,32 +1030,25 @@ Competenza
 
 rio concernenti il personale è esperibile il ricorso alla Commissione di ricorso. Questo ricorso non è ammissibile contro decisioni della Corte plenaria.
 2 Il ricorso in affari concernenti il personale è in particolare ammissibile negli ambiti
-seguenti:
 
+seguenti:
 1. prolungamento del periodo di prova, nomina quale impiegato permanente,
 promozione;
 2. rifiuto di rinnovare la nomina, licenziamento e disdetta del rapporto di servizio;
 3. provvedimenti disciplinari;
 4. trasferimento ad altro servizio, attribuzione di un’altra attività o diniego d’autorizzazione di un’attività accessoria.
 3 La Commissione di ricorso decide inoltre nelle controversie previste dall’art. 16
-dell’ordinanza del Tribunale federale del 27 settembre 199966 relativa all’applicazione della legge sull’archiviazione in materia di diniego o restrizione della consultazione di documenti archiviati nel Tribunale federale.
 
-Art. 36
-
-Procedura
-
-La procedura di ricorso è disciplinata conformemente alle disposizioni della legge
-federale sulla procedura amministrativa67 (art. 1 cpv. 2 lett. b ed art. 44 segg.).
-
-61
-62
-63
-64
-65
+dell’ordinanza del Tribunale federale del 27 settembre 199971 relativa all’applicazio65
 66
 67
+68
+69
+70
+71
 
-Nuovo testo del per. giusta l’O del TF dell’8 dic. 1992 (RU1993 3165).
+Nuovo testo del per. giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
+Nuovo testo del per. giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Nuovo testo giusta l'art. 17 n. 1 dell'O del TF del 27 set. 1999 relativa all'applicazione
 della legge sull'archiviazione (RS 152.21).
@@ -1070,7 +1057,6 @@ della legge sull'archiviazione (RS 152.21).
 Nuovo testo giusta l'art. 17 n. 1 dell'O del TF del 27 set. 1999 relativa all'applicazione
 della legge sull'archiviazione (RS 152.21).
 RS 152.21
-RS 172.021
 
 15
 
@@ -1078,32 +1064,42 @@ RS 172.021
 
 Giurisdizione del Tribunale federale
 
-Disposizioni finali68
-Art. 3769
+ne della legge sull’archiviazione in materia di diniego o restrizione della consultazione di documenti archiviati nel Tribunale federale.
+Art. 36
+
+Procedura
+
+La procedura di ricorso è disciplinata conformemente alle disposizioni della legge
+federale sulla procedura amministrativa72 (art. 1 cpv. 2 lett. b ed art. 44 segg.).
+
+Disposizioni finali73
+Art. 3774
 
 Disposizioni finali del regolamento del 14 dicembre 1978
 
-1 Il regolamento del Tribunale federale svizzero del 21 ottobre 1944 70 è abrogato.
+1 Il regolamento del Tribunale federale svizzero del 21 ottobre 194475 è abrogato.
 2 Il presente regolamento entra in vigore il 1° febbraio 1979.
 
-Art. 3871
+Art. 3876
 
-Disposizione finale della modifica del 6 settembre 199072
+Disposizione finale della modifica del 6 settembre 199077
 
-1 Gli articoli 10 e 19 a 26 del regolamento del 14 dicembre 197873, come pure il regolamento del 6 luglio 193274 concernente la cancelleria del Tribunale federale, sono
+1 Gli articoli 10 e 19 a 26 del regolamento del 14 dicembre 197878, come pure il regolamento del 6 luglio 193279 concernente la cancelleria del Tribunale federale, sono
 abrogati.
 2 La presente modificazione entra in vigore il 1° gennaio 1991.
 
-68
-69
-70
-71
 72
 73
 74
+75
+76
+77
+78
+79
 
 16
 
+RS 172.021
 Precedevano, originariamente, l’art. 26.
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 [CS 3 547; RU 1948 1096, 1964 188 316, 1969 975, 1970 933]
