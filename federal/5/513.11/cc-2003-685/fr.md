@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordonnance du 26 novembre 2003 sur l'organisation de l'armée (OOA)"
 short: "OOA"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.11
 
 (OOA)
-du 26 novembre 2003 (Etat le 22 décembre 2003)
+du 26 novembre 2003 (Etat le 21 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 60, al. 3, 102, al. 1bis, et 150, al. 1, de la loi du 3 février 1995 sur l’armée
@@ -62,7 +62,8 @@ maximum 15 % de l’effectif réglementaire de l’armée. Le DDPS détermine la
 réserve de la disponibilité de tous les corps de troupe et de toutes les formations.
 4 Les fonctions ne peuvent être créées et maintenues que s’il existe un concept
 
-d’engagement clair les concernant, si les moyens nécessaires en personnel et en matériel sont disponibles et si l’instruction est assurée.
+d’engagement clair les concernant, si les moyens nécessaires en personnel et en
+matériel sont disponibles et si l’instruction est assurée.
 
 RO 2003 4731
 1
@@ -73,10 +74,9 @@ RS 513.1
 1
 
 513.11
+Art. 3
 
 Organisation de l'armée
-
-Art. 3
 
 Militaires qui ne sont pas incorporés dans une formation
 
@@ -90,10 +90,7 @@ raison de leurs connaissances particulières, sont régulièrement engagés en
 qualité de spécialistes au sein de l’administration du secteur départemental
 de la défense du DDPS;
 
-b.
-
-les personnes attribuées et affectées selon l’art. 6 LAAM;
-
+b.3 les personnes affectées selon l’art. 6 LAAM;
 c.
 
 les Suisses en congé à l’étranger: les militaires astreints au service qui ont
@@ -107,7 +104,7 @@ d’appui ou du service actif;
 e.
 
 les temporaires: les militaires astreints au service dont la situation personnelle n’est pas en règle selon l’art. 66 de l’ordonnance du 19 novembre 2003
-concernant les obligations militaires3 et qui, par conséquent, ne peuvent
+concernant les obligations militaires4 et qui, par conséquent, ne peuvent
 donc provisoirement pas être affectés à une fonction au sein de la troupe;
 
 f.
@@ -124,7 +121,8 @@ peuvent pas être incorporés dans la réserve pour des raisons d’effectif.
 l’armée est garanti.
 3 Les militaires astreints au service conformément à l’al. 1, let. e, ne peuvent être
 
-convoqués pour accomplir du service qu’au sein de l’administration du secteur départemental de la défense du DDPS.
+convoqués pour accomplir du service qu’au sein de l’administration du secteur
+départemental de la défense du DDPS.
 Art. 4
 
 Structure de l’armée
@@ -133,6 +131,11 @@ Structure de l’armée
 
 lation des corps de troupe et des formations.
 2 Font notamment partie intégrante de la structure:
+
+3
+4
+
+2
 
 a.
 
@@ -148,19 +151,16 @@ c.
 l’affectation totale ou partielle des éléments de la structure au sein de
 l’armée active ou de la réserve.
 
-3 Les brigades, les régions territoriales et les formations d’application sont considé-
-
-rées comme des Grandes Unités.
-3
-
-2
-
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5047).
 RS 512.21
 
 513.11
 
 Ordonnance
 
+3 Les brigades, les régions territoriales, les formations d’application et la sécurité
+
+militaire sont considérées comme des Grandes Unités.5
 4 Le DDPS règle les subordinations particulières des corps de troupes et des forma-
 
 tions dans les domaines de l’instruction et des affaires personnelles.
@@ -196,13 +196,13 @@ porter leur dernier grade avec la mention «hors du service» ou «hors S».
 a.
 
 les militaires qui ont été exclus de l’armée ou du service militaire en vertu de
-la LAAM ou du code pénal militaire du 13 juin 19274;
+la LAAM ou du code pénal militaire du 13 juin 19276;
 
 b.
 
 le personnel militaire dont les rapports de travail auprès du DDPS ont été
 résiliés en vertu de l’art. 12, al. 6, let. a à d, ou 7 de la loi du 24 mars 2000
-sur le personnel de la Confédération5.
+sur le personnel de la Confédération7.
 
 Art. 7
 
@@ -215,25 +215,22 @@ Art. 8
 Abrogation du droit en vigueur
 
 Sont abrogées:
-a.
 
-l’ordonnance du 16 novembre 1994 sur l’organisation de l’armée6;
-
-b.
-
-l’ordonnance du 22 juin 1994 concernant l’état-major de l’armée7.
-
-Art. 9
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2004.
-
-4
 5
 6
 7
+8
+9
 
+a.
+
+l’ordonnance du 16 novembre 1994 sur l’organisation de l’armée8;
+
+b.
+
+l’ordonnance du 22 juin 1994 concernant l’état-major de l’armée9.
+
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5047).
 RS 321.0
 RS 172.220.1
 [RO 1995 706, 1996 163, 2000 85 2860, 2001 3333, 2002 723 appendice 2 ch. 5]
@@ -242,14 +239,30 @@ RS 172.220.1
 3
 
 513.11
+Art. 9
 
 Organisation de l'armée
 
-Appendice8
-(art. 4, al. 1)
+Entrée en vigueur
 
-8
+La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 4
 
-Cet appendice et ses modifications ne sont pas publiés dans le RO.
+Ordonnance
+
+513.11
+Appendice10
+(art. 4, al. 1)
+
+10
+
+Cet appendice et ses modifications ne sont pas publiés dans le RO (voir RO 2004 5047).
+
+5
+
+513.11
+
+6
+
+Organisation de l'armée
