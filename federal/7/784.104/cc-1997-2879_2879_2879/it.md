@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT)"
 short: "ORAT"
 lang: "it"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20030301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20030301-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -162,13 +162,9 @@ Informazioni sugli elementi d’indirizzo
 d’indirizzo attribuiti, sulla loro destinazione e sul nome e l’indirizzo del loro
 titolare. Esso può rendere accessibili queste informazioni mediante una procedura di
 richiamo.6
-2 Qualora l’utente che ha ricorso alle prestazioni del titolare di un numero del tele-
+2 Il principio di accessibilità al pubblico non si applica ai numeri attribuiti indivi-
 
-chiosco (090x) attribuito individualmente riesce a dimostrare in modo verosimile
-che il titolare di tale numero potrebbe aver violato il diritto in vigore, in particolare
-le disposizioni civili, penali o relative alla concorrenza sleale, oppure che il numero
-in questione è stato utilizzato in modo abusivo, l’Ufficio federale può, su richiesta,
-rivelare l’identità del titolare.7
+dualmente della categoria 0878.7
 Art. 10
 
 Decisioni dell’Ufficio federale
@@ -189,21 +185,10 @@ parametri di comunicazione lo richiede;
 b.8 il titolare degli elementi d’indirizzo viola il diritto applicabile, in particolare
 le disposizioni della presente ordinanza, le prescrizioni dell’Ufficio federale
 o le disposizioni della decisione d’attribuzione;
+
 6
 7
 8
-
-Per. introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I
-dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002 (RU 2002 273).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
-(RU 2002 273).
-
-3
-
-784.104
-
-Telecomunicazioni
 
 c.
 
@@ -213,7 +198,19 @@ d.
 
 egli non paga le tasse amministrative;
 
+Per. introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726).
+Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I
+dell’O del 19 feb. 2003, in vigore dal 1° apr. 2003 (RU 2003 397).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
+(RU 2002 273).
+
+3
+
+784.104
+
 e.
+
+Telecomunicazioni
 
 lo esigono altri motivi importanti quali ad esempio raccomandazioni, norme
 o altre misure d’armonizzazione internazionali.
@@ -256,6 +253,15 @@ Forma della delega
 
 La delega della gestione e dell’attribuzione di elementi d’indirizzo a terzi deve
 essere effettuata sotto forma di autorizzazione o di contratto.
+Art. 13b
+
+Durata della delega
+
+1 L’Ufficio federale rilascia l’autorizzazione o conclude il contratto per una durata
+
+determinata. Fissa tale durata in funzione del tipo e dell’importanza dei compiti
+delegati di gestione e attribuzione di elementi d’indirizzo.
+2 Esso può rinnovare l’autorizzazione o il contratto.
 
 9
 10
@@ -269,19 +275,9 @@ Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 200
 
 Elementi d’indirizzo
 
-Art. 13b
+Art. 13c
 
 784.104
-
-Durata della delega
-
-1 L’Ufficio federale rilascia l’autorizzazione o conclude il contratto per una durata
-
-determinata. Fissa tale durata in funzione del tipo e dell’importanza dei compiti
-delegati di gestione e attribuzione di elementi d’indirizzo.
-2 Esso può rinnovare l’autorizzazione o il contratto.
-
-Art. 13c
 
 Trasferimento di compiti essenziali
 
@@ -331,18 +327,21 @@ Obbligo d’informare
 menti necessari all’esecuzione della presente ordinanza e delle sue disposizioni
 d’esecuzione. L’Ufficio federale può in particolare esigere la lista degli elementi
 d’indirizzo attribuiti e una copia del giornale delle attività.
+2 I delegati sono tenuti a trasmettere gratuitamente all’Ufficio federale le informazioni necessarie per allestire una statistica ufficiale. Per il rimanente sono applicabili
+per analogia gli articoli 73–80 dell’ordinanza del 31 ottobre 200111 sui servizi di
+telecomunicazione.
+
+11
+
+RS 784.101.1
 
 5
 
 784.104
 
-Telecomunicazioni
-
-2 I delegati sono tenuti a trasmettere gratuitamente all’Ufficio federale le informazioni necessarie per allestire una statistica ufficiale. Per il rimanente sono applicabili
-per analogia gli articoli 73–80 dell’ordinanza del 31 ottobre 200111 sui servizi di
-telecomunicazione.
-
 Art. 13h
+
+Telecomunicazioni
 
 Prezzi
 
@@ -379,10 +378,6 @@ Misure di vigilanza
 
 1 Se un delegato non rispetta più i suoi obblighi, l’Ufficio federale può:
 
-11
-
-6
-
 a.
 
 intimargli di sanare il vizio o di adottare le misure necessarie per impedire la
@@ -398,13 +393,7 @@ c.
 
 completare con oneri suppletivi l’autorizzazione o il contratto;
 
-RS 784.101.1
-
-Elementi d’indirizzo
-
 d.
-
-784.104
 
 limitare o sospendere l’autorizzazione o il contratto oppure revocare, con
 effetto immediato, l’autorizzazione o disdire il contratto in virtù
@@ -419,6 +408,12 @@ Fine dell’attività delegata
 1 L’Ufficio federale revoca l’autorizzazione o disdice il contratto senza indennizzo
 
 se un delegato non soddisfa più le condizioni per lo svolgimento dell’attività
+6
+
+Elementi d’indirizzo
+
+784.104
+
 delegata, cessa ogni attività o va in fallimento. Può revocare l’autorizzazione o
 disdire il contratto versando un indennizzo appropriato al delegato se le condizioni
 di fatto o di diritto sono cambiate e se la revoca o la disdetta è necessaria per tutelare
@@ -456,6 +451,17 @@ all’ottenimento del pagamento dovuto per le loro prestazioni.
 il rimanente il trattamento delle informazioni da parte dei delegati e la
 vigilanza esercitata su di essi sono disciplinati dalle disposizioni applicabili agli
 organi federali della legge federale del 19 giugno 199212 sulla protezione dei dati.
+Art. 13m
+
+Prescrizioni tecniche e amministrative
+
+1 L’Ufficio federale può obbligare i delegati a proporre piani di numerazione o
+
+prescrizioni di gestione di parametri di comunicazione oppure a collaborare alla loro
+elaborazione.
+2 Esso stabilisce i piani di numerazione ed emana le prescrizioni di gestione dei
+
+parametri di comunicazione proposte dai delegati. Li rende pubblici.
 
 12
 
@@ -465,18 +471,7 @@ RS 235.1
 
 784.104
 
-Art. 13m
-
 Telecomunicazioni
-
-Prescrizioni tecniche e amministrative
-
-1 L’Ufficio federale può obbligare i delegati a proporre piani di numerazione o
-
-prescrizioni di gestione di parametri di comunicazione oppure a collaborare alla loro
-elaborazione.
-2 Esso stabilisce i piani di numerazione ed emana le prescrizioni di gestione dei
-parametri di comunicazione proposte dai delegati. Li rende pubblici.
 
 Sezione 2:
 
@@ -498,8 +493,6 @@ Gestore del registro
 
 diritto amministrativo.
 2 Il gestore del registro ha segnatamente i seguenti compiti:
-
-8
 
 a.
 
@@ -539,11 +532,7 @@ g.
 nell’ambito dei suoi compiti d’attribuzione e di gestione dei domini «.ch»,
 contribuire a garantire la stabilità del sistema dei nomi di dominio.
 
-Elementi d’indirizzo
-
 Art. 14b
-
-784.104
 
 Obblighi del gestore del registro
 
@@ -551,14 +540,19 @@ Obblighi del gestore del registro
 
 conoscenze professionali necessarie a svolgere i compiti di cui all’articolo 14a
 capoverso 2. Nomina un responsabile tecnico.
-2 Esso deve attestare di aver stipulato le assicurazioni che garantiscono una coper-
-
-tura sufficiente delle sue attività di gestione e di attribuzione di nomi di dominio.
+2 Esso deve attestare di aver stipulato le assicurazioni che garantiscono una copertura sufficiente delle sue attività di gestione e di attribuzione di nomi di dominio.
 3 Fatti salvi i casi di mancato pagamento e di solvibilità dubbia, il gestore del regi-
 
 stro è tenuto a offrire i suoi servizi a tutti gli utenti Internet. In caso di mancato
 pagamento o di solvibilità dubbia, può esigere delle garanzie rimunerate al tasso
 d’interesse applicato ai conti di risparmio. L’importo di queste garanzie non può
+
+8
+
+Elementi d’indirizzo
+
+784.104
+
 eccedere quello necessario alla copertura del rischio presumibile del gestore del
 registro.
 4 Il gestore del registro è tenuto a fornire ai terzi che intendono diventare agenti
@@ -594,6 +588,23 @@ approva il contratto prima della firma.
 2 Partecipa assieme all’Ufficio federale ai lavori dei forum e degli organismi internazionali esperti in materia che si occupano di questioni relative ai nomi di dominio
 e tutela gli interessi della Svizzera in questo settore.
 
+Art. 14e
+
+Contratto
+
+1 Il contratto è concluso in forma scritta per una durata determinata. Il gestore del
+
+registro fornisce all’Ufficio federale le indicazioni e i documenti necessari a stipulare tale contratto.
+2 Ogni
+
+cambiamento delle condizioni che hanno giustificato la conclusione del
+contratto deve essere comunicato all’Ufficio federale.
+3 Le domande di rinnovo del contratto devono essere presentate almeno tre mesi
+
+prima della sua scadenza.
+4 L’Ufficio federale può disdire il contratto in ogni momento, con un termine di
+disdetta di almeno dodici mesi, se lo esigono bisogni di società e del mondo economico o lo stato della tecnica (art. 14i).
+
 13
 14
 
@@ -604,23 +615,9 @@ RS 0.275.11
 
 784.104
 
-Art. 14e
+Art. 14f
 
 Telecomunicazioni
-
-Contratto
-
-1 Il contratto è concluso in forma scritta per una durata determinata. Il gestore del
-
-registro fornisce all’Ufficio federale le indicazioni e i documenti necessari a stipulare tale contratto.
-2 Ogni cambiamento delle condizioni che hanno giustificato la conclusione del
-contratto deve essere comunicato all’Ufficio federale.
-3 Le domande di rinnovo del contratto devono essere presentate almeno tre mesi
-prima della sua scadenza.
-4 L’Ufficio federale può disdire il contratto in ogni momento, con un termine di
-disdetta di almeno dodici mesi, se lo esigono bisogni di società e del mondo economico o lo stato della tecnica (art. 14i).
-
-Art. 14f
 
 Gestione e attribuzione di nomi di dominio
 
@@ -660,13 +657,7 @@ devono essere approvate dall’Ufficio federale. Quest’ultimo si consulta prev
 l’Istituto federale della proprietà intellettuale e l’Ufficio federale di giustizia.
 4 È fatta salva un’azione legale dinanzi al giudice civile.
 
-10
-
-Elementi d’indirizzo
-
 Art. 14h
-
-784.104
 
 Dati messi a disposizione del pubblico
 
@@ -674,6 +665,9 @@ Dati messi a disposizione del pubblico
 
 seguenti dati devono figurare nella banca dati pubblica centralizzata di cui
 all’articolo 14a capoverso 2 lettera d:
+
+10
+
 a.
 
 l’indicazione del nome di dominio attribuito;
@@ -693,6 +687,10 @@ d.
 
 se il titolare è una persona giuridica, una società in nome collettivo o in
 accomandita, il nome delle persone fisiche autorizzate a rappresentarlo;
+
+Elementi d’indirizzo
+
+784.104
 
 e.
 
@@ -732,18 +730,7 @@ Formato
 
 Gli indicativi constano di norma di due cifre precedute dal prefisso 0 (formato=0xx).
 L’Ufficio federale può aggiungere cifre supplementari.
-15
-
-Raccomandazione dell’UIT-T, che può essere ottenuta presso l’Unione internazionale
-delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-
-11
-
-784.104
-
 Art. 17
-
-Telecomunicazioni
 
 Attribuzione
 
@@ -764,6 +751,19 @@ c.
 assicurare l’esercizio interno della rete da parte del fornitore di servizi;
 
 d.16 indirizzi di istradamento (routing numbers).
+15
+16
+
+Raccomandazione dell’UIT-T, che può essere ottenuta presso l’Unione internazionale
+delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Introdotta dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
+
+11
+
+784.104
+
+Telecomunicazioni
+
 2 Gli indicativi sono attribuiti unicamente se non esistono altre soluzioni per
 perseguire gli obiettivi di cui al capoverso 1 o se queste soluzioni comportano
 conseguenze inaccettabili per il fornitore di servizi di telecomunicazione o per i suoi
@@ -803,21 +803,10 @@ del piano di numerazione E.164.
 ria se:
 a.
 
-16
-17
-
-12
-
 il fornitore di servizi di telecomunicazione dimostra di avere attribuito ai
 suoi utenti, in media, almeno il 50 per cento dei numeri gestiti, oppure
-Introdotta dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-
-Elementi d’indirizzo
 
 b.
-
-784.104
 
 lo giustificano importanti motivi tecnici o economici.
 
@@ -828,6 +817,11 @@ Art. 21
 Contenuto della domanda
 
 La domanda deve specificare:
+
+17
+
+12
+
 a.
 
 il genere di servizio di telecomunicazione che il richiedente intende fornire;
@@ -840,6 +834,12 @@ dell’offerta;
 c.
 
 la data in cui il servizio verrà messo in funzione;
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
+
+Elementi d’indirizzo
+
+784.104
 
 d.
 
@@ -902,6 +902,13 @@ gli forniscano le informazioni di cui all’articolo 22.
 numeri ai servizi prepagati, deve sorvegliare che tali numeri siano utilizzati. Se
 durante 24 mesi non vengono stabilite comunicazioni da e verso uno di questi numeri, il titolare deve mettere tale numero fuori servizio e, al più tardi 12 mesi dopo,
 metterlo a disposizione per l’attribuzione a un nuovo cliente.19
+Art. 24
+
+Revoca
+
+L’Ufficio federale può revocare l’attribuzione di una serie di numeri se, per un
+periodo di due anni civili consecutivi, gli utenti del fornitore di servizi di telecomunicazione hanno utilizzato meno del 5 per cento dei numeri attribuiti.
+
 18
 19
 
@@ -912,15 +919,9 @@ Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
 
 784.104
 
-Art. 24
+Art. 24a20
 
 Telecomunicazioni
-
-Revoca
-
-L’Ufficio federale può revocare l’attribuzione di una serie di numeri se, per un
-periodo di due anni civili consecutivi, gli utenti del fornitore di servizi di telecomunicazione hanno utilizzato meno del 5 per cento dei numeri attribuiti.
-Art. 24a20
 
 Impiego di numeri di chiamata senza attribuzione formale
 
@@ -970,11 +971,17 @@ conformemente alle disposizioni del diritto civile.
 
 zione alfanumerica annunciata al momento dell’attribuzione. Per la pubblicazione
 del numero, il titolare può completare questa indicazione aggiungendo alla fine altri
+segni alfanumerici. Per lo stabilimento della comunicazione, i fornitori di servizi di
+telecomunicazione sono tenuti ad ignorare i segni aggiunti.23
+7 L’Ufficio federale stabilisce le condizioni d’utilizzazione dei numeri attribuiti e, se
+del caso, emana le necessarie prescrizioni tecniche e amministrative.24
 
 20
 21
 
 22
+23
+24
 
 14
 
@@ -983,15 +990,13 @@ Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° set. 2001 (RU 20
 L’Ufficio federale può modificare la data d’entrata in vigore in caso di ritardi giustificati
 nell’adattamento dell’infrastruttura della rete.
 Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
+Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
 
 Elementi d’indirizzo
 
 784.104
 
-segni alfanumerici. Per lo stabilimento della comunicazione, i fornitori di servizi di
-telecomunicazione sono tenuti ad ignorare i segni aggiunti.23
-7 L’Ufficio federale stabilisce le condizioni d’utilizzazione dei numeri attribuiti e, se
-del caso, emana le necessarie prescrizioni tecniche e amministrative.24
 7bis Il fornitore di servizi di telecomunicazione presso il quale è messo in servizio un
 
 numero attribuito individualmente, deve annunciare all’Ufficio federale la data in
@@ -1035,15 +1040,11 @@ tipo 00800 devono essere gratuite per chi chiama.
 contratto d’abbonamento, per esempio un telefono pubblico o un collegamento
 mobile con costi della comunicazione prepagati.
 
-23
-24
 25
 26
 27
 28
 
-Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
-Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
 Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
 Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
 Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
@@ -1274,6 +1275,9 @@ b.
 
 la destinazione dei numeri;
 
+c.
+
+la quantità di abbonati effettivi e pianificati;
 Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
 Abrogati dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
 Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
@@ -1283,15 +1287,11 @@ delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
 
 Elementi d’indirizzo
 
-c.
-
-la quantità di abbonati effettivi e pianificati;
-
 d.
 
-i diversi servizi offerti.
-
 784.104
+
+i diversi servizi offerti.
 
 3 I rimanenti nove decimi di DNIC sono riservati per le esigenze future, in linea di
 
@@ -1345,6 +1345,8 @@ che questo nome non sia stato attribuito a nessun altro utente in Svizzera.
 3 Il titolare di un nome RDN definisce la struttura della parte a lui subordinata del
 
 DIT svizzero.
+4 Se intende esercitare un first level DSA, è tenuto a:
+
 42
 
 Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
@@ -1354,8 +1356,6 @@ Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
 784.104
 
 Telecomunicazioni
-
-4 Se intende esercitare un first level DSA, è tenuto a:
 
 a.
 
@@ -1796,38 +1796,78 @@ La presente ordinanza entra in vigore il 1° gennaio 1998.
 
 Introdotto dal n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002 (RU 2002 273).
 
-784.104
-
 Elementi d’indirizzo
+
+784.104
 
 Allegato80
 (art. 1)
 
 Termini e abbreviazioni
 ADMD (Administration Management Domain). Nomi ADMD: nomi di fornitori di
-servizi di messaggeria X.400a/ISO 10021b;
+servizi di messaggeria X.40081/ISO 1002182;
 banca dati pubblica centralizzata: banca dati che fornisce agli interessati un accesso
 in tempo reale ai dati sui titolari di nomi di dominio;
 codice del fabbricante (code du prestataire, Herstellercode): codice utilizzato dalle
-procedure di controllo degli apparecchi telefax del gruppo 3 (mezzi non normalizzati) e la cui struttura è specificata nella raccomandazione UIT-Ta T.35;
+procedure di controllo degli apparecchi telefax del gruppo 3 (mezzi non normalizzati) e la cui struttura è specificata nella raccomandazione UIT-T83 T.35;
 codice Interlock CUG (Closed User Group Interlock Code): parametro del sistema di
-segnalazione n. 7 secondo le raccomandazioni dell’UIT-T della serie Q.700a;
+segnalazione n. 7 secondo le raccomandazioni dell’UIT-T della serie Q.70084;
 DCC (Data Country Code): il formato di un indirizzo NSAP per reti OSI nazionali;
 DIT (Directory Information Tree): la struttura integrale dell’elenco globale UIT-T
-X.500a/ISO 9594b;
+X.50085/ISO 959486;
 DNIC (Data Network Identification Code): il codice per l’identificazione di una rete
-di trasmissione dati secondo la raccomandazione UIT-Z X.121a;
+di trasmissione dati secondo la raccomandazione UIT-Z X.12187;
 DSA (Directory System Agent)
+
+80
+
+81
+82
+83
+84
+85
+86
+87
+88
+89
+
 –
 
 first level DSA: il sistema di elenchi che permette l’accesso all’elenco
-globale conformemente alla raccomandazione UIT-T X.500a e alla norma
-ISO/IEC 9594b;
+globale conformemente alla raccomandazione UIT-T X.50088 e alla norma
+ISO/IEC 959489;
 
 –
 
 second level DSA: il sistema di elenchi subordinato gerarchicamente al first
 level DSA;
+Aggiornato giusta il n. II delle O del 14 dic. 1998 (RU 1999 378), del 31 ott. 2001
+(RU 2001 2726), del 19 dic. 2001 (RU 2002 273) e giusta il n. II dell’O del 19 feb. 2003
+(RU 2003 397).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
+internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
+internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20
+Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
+internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+
+27
+
+784.104
+
+Telecomunicazioni
 
 ETSI (European Telecommunications Standard Institute): Istituto europeo delle
 norme di telecomunicazione;
@@ -1837,24 +1877,9 @@ gestore del registro: organo incaricato di garantire la gestione del servizio de
 sistema di nomi di dominio e di allestire l’infrastruttura, l’organizzazione, l’amministrazione e la gestione di domini «.ch»;
 ICD (International Code Designator): il formato dell’indirizzo NSAP per reti OSI
 internazionali;
-a Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-b Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
-internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
-
-80
-
-Nuovo testo giusta il n. II dell’O del 19 feb. 2003 (RU 2003 397).
-
-27
-
-784.104
-
-Telecomunicazioni
-
 IEC (International Electrotechnical Commission): Commissione Elettrotecnica Internazionale (CEI);
 IIN (Issuer Identifier Number): il numero di identificazione dell’emittente di carte di
-credito internazionali per le telecomunicazioni conformemente alla raccomandazione UIT-T E.118 a e alla norma ISO 7812-2 b;
+credito internazionali per le telecomunicazioni conformemente alla raccomandazione UIT-T E.11890 e alla norma ISO 7812-291;
 indirizzo Internet o IP (Internetworking Protocol Addresses): parametro di comunicazione digitale che permette d’identificare un dominio Internet composto da
 computer o da server di rete, come pure i computer degli utenti che partecipano alle
 comunicazioni su questa rete;
@@ -1862,9 +1887,9 @@ in servizio: nell’ambito dei numeri attribuiti individualmente, quest’espres
 significa che il numero è attivo costantemente o temporaneamente nella rete svizzera
 di telecomunicazione;
 ISO (International Organisation for Standardization): l’Organizzazione internazionale per la standardizzazione;
-ISPC (International Signalling Point Code): il codice di punto di segnalazione internazionale conformemente alla raccomandazione UIT-T Q.708 a;
+ISPC (International Signalling Point Code): il codice di punto di segnalazione internazionale conformemente alla raccomandazione UIT-T Q.70892;
 MNC (Mobile Network Code): codice che identifica una rete mobile terrestre
-pubblica conformemente alla raccomandazione UIT-T E.212 a;
+pubblica conformemente alla raccomandazione UIT-T E.21293;
 NI (Network Indicator); indicatore di rete che serve a distinguere le differenti reti di
 segnalazione;
 nome di dominio: parametro di comunicazione alfanumerico che, associato a un
@@ -1873,6 +1898,25 @@ computer o da server di rete, come pure i computer degli utenti che partecipano 
 comunicazioni su tale rete;
 NSAP (Network Service Access Point). Indirizzo NSAP: l’informazione che serve a
 identificare un punto di accesso a una rete OSI;
+90
+91
+92
+93
+
+28
+
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
+internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa norma può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+
+Elementi d’indirizzo
+
+784.104
+
 NSPC (National Signalling Point Code): il codice di punto di segnalazione
 nazionale;
 object identifier (identificateur d’objet, Objektbezeichner): il valore numerico che
@@ -1882,30 +1926,23 @@ PAMR (Public Access Mobile Radio): sistema radiomobile ad uso collettivo, come
 TETRA (Terrestrial Trunked Radio), che corrisponde a una norma stabilita
 dall’ETSI;
 PMR (Private Mobile Radio): radiotelefonia mobile privata;
-a Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-b Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
-internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
-
-28
-
-Elementi d’indirizzo
-
-784.104
-
 PRMD (Private Management Domain). Nomi PRMD: i nomi dei gestori di servizi
-privati di messaggeria X.40 a /ISO 10021 b;
+privati di messaggeria X.4094/ISO 1002195;
 RDN (Relative Distinguished Name). Nomi RDN: i nomi delle iscrizioni negli elenchi la cui univocità si riferisce a una determinata iscrizione e che sono parte di un
 nome di elenco (Directory name);
 rete intermedia (réseau intermédiaire, Zwischennetz): rete utilizzata per disaccoppiare reti di segnalazione SS7 (Signalling System Number 7) conformemente alle
-raccomandazioni della serie UIT-T Q.700 a;
+raccomandazioni della serie UIT-T Q.70096;
 T-MNC (Tetra Mobile Network Code): codice d’identificazione di una rete di radiocomunicazione PMR/PAMR conformemente alla norma ETS 300 392-1 dell’ETSI;
 UIT-T: settore della standardizzazione dell’Unione internazionale delle telecomunicazioni.
 
-a Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-b Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
+94
+95
+96
+
+Questa norma può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
 internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+Questa norma può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
 
 29
 
