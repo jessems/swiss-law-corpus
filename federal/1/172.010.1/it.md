@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20030701-it-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20031201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 22 luglio 2003)
+del 25 novembre 1998 (Stato 2 dicembre 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge del 21 marzo 19971 sull’organizzazione del
@@ -28,9 +28,9 @@ Dibattiti
 (art. 13, 16 cpv. 1 e 4, 17 LOGA)
 
 1 Le sedute del Consiglio federale si svolgono di massima una volta la settimana.
-2 Gli affari preponderanti o di rilevanza politica sono discussi e decisi singolar-
+2 Gli affari preponderanti o di rilevanza politica sono discussi e decisi singolarmente.
 
-mente. Le questioni di ampia importanza possono essere trattate in sedute speciali.
+Le questioni di ampia importanza possono essere trattate in sedute speciali.
 3 Se sono incontestati, gli altri affari possono essere evasi globalmente, senza dibat-
 
 tito singolo, o sbrigati in procedura scritta. Sono fatte salve le decisioni presidenziali
@@ -39,7 +39,7 @@ secondo l’articolo 26 capoverso 4 LOGA.
 
 può anche dibattere singoli affari secondo il capoverso 2 per scritto o con altri
 mezzi. Queste decisioni sono parificate a quelle delle sedute. Sono fatte salve le
-decisioni presidenziali secondo l’articolo 26 capoversi 1–3 LOGA.
+decisioni presidenziali secondo l’articolo 26 capoversi 1 a 3 LOGA.
 5 Le decisioni vengono messe per scritto separatamente per ogni affare.
 
 Art. 2
@@ -61,7 +61,6 @@ RS 172.010
 1
 
 172.010.1
-
 Art. 3
 
 Organizzazione dell’Amministrazione federale
@@ -121,6 +120,32 @@ Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
+Capitolo 1a:2
+Richieste di informazioni dei parlamentari e delle commissioni
+parlamentari
+Art. 5a
+1 Il dipartimento competente decide in merito alle richieste di informazioni presenta-
+
+te da parlamentari e da commissioni parlamentari secondo gli articoli 7 e 150 della
+legge del 13 dicembre 20023 sul Parlamento. Se tra il richiedente e il dipartimento
+competente non vi è unanimità di vedute circa l’estensione dei diritti d’informazione, decide il Consiglio federale.
+2 Il Consiglio federale decide in ogni caso:
+
+a.
+
+su proposta della Cancelleria federale, quando si tratta di informazioni che
+servono direttamente alla formazione dell’opinione in seno al Collegio
+governativo,
+
+b.
+
+su proposta del dipartimento competente, quando si tratta di informazioni
+che concernono il settore della protezione dello Stato e dei servizi di informazione strategica.
+
+3 Le richieste di consultazione delle decisioni del Consiglio federale sono esaminate
+
+ed evase dalla Cancelleria federale d’intesa con il dipartimento competente.
+
 Capitolo 2: L’Amministrazione
 Sezione 1: L’Amministrazione federale
 Art. 6
@@ -129,6 +154,11 @@ Composizione
 (art. 2 cpv. 1-3 LOGA)
 
 1 L’Amministrazione federale si compone delle seguenti unità amministrative:
+
+2
+3
+4
+5
 
 a.
 
@@ -149,57 +179,53 @@ gli uffici, nonché le loro ulteriori suddivisioni;
 e.
 
 le commissioni di autorità (senza le commissioni di ricorso secondo gli
-articoli 71a–71d della legge federale del 20 dicembre 19682 sulla procedura
-amministrativa, rispettivamente l’ordinanza del 3 febbraio 19933 concernente l’organizzazione e la procedura delle commissioni federali di ricorso e
+articoli 71a a 71d della legge federale del 20 dicembre 19684 sulla procedura
+amministrativa, rispettivamente l’ordinanza del 3 febbraio 19935 concernente l’organizzazione e la procedura delle commissioni federali di ricorso e
 d’arbitrato), nonché altre unità amministrativamente aggregate;
 
 f.
 
 gli istituti e le aziende autonomi;
+Introdotto dal n. I dell'O del 19. nov. 2003 (RU 2003 4117).
+RS 171.10
+RS 172.021
+RS 173.31
+
+3
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 2 Sono equiparate a queste unità quelle con altre designazioni ma con le stesse
 
 funzioni.
 3 Le unità amministrative secondo il capoverso 1 lettere a-d costituiscono l’Ammi-
 
-nistrazione federale centrale; quelle secondo il capoverso 1 lettere e e f, l’Amministrazione federale decentralizzata.4
-4 Le unità amministrative dell’Amministrazione federale centrale (senza le suddivisioni interne degli uffici) e le unità più importanti dell’Amministrazione federale
-decentralizzata sono elencate nell’allegato.5
+nistrazione federale centrale; quelle secondo il capoverso 1 lettere e e f, l’Amministrazione federale decentralizzata.6
+4 Le unità amministrative dell’Amministrazione federale centrale (senza le suddivi-
 
+sioni interne degli uffici) e le unità più importanti dell’Amministrazione federale
+decentralizzata sono elencate nell’allegato.7
 Art. 7
 
 L’Amministrazione federale centrale
 (art. 2, 43 e 44 LOGA)
 
-1 Le unità amministrative dell’Amministrazione federale centrale adempiono i
+1 Le
+
+unità amministrative dell’Amministrazione federale centrale adempiono i
 compiti necessari per le funzioni governative. Assicurano la coerenza e la continuità
 dell’attività amministrativa. Dipendono dalle istruzioni del dipartimento e gli sono
 subordinate.
-2 Gli uffici sono direttamente subordinati al dipartimento. Possono essere riuniti in
 
+2 Gli uffici sono direttamente subordinati al dipartimento. Possono essere riuniti in
 gruppi, se la gestione del dipartimento ne può risultare agevolata.
 3 Per le unità gestite con mandato di prestazioni e budget globale (unità GEMAP), il
 
 Consiglio federale decide il mandato di prestazioni pluriennale dopo aver sentito le
 competenti commissioni del Parlamento (art. 33).
-2
-3
-4
-5
-
-RS 172.021
-RS 173.31
-Primitivo cpv. 4.
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 2827).
-
-3
-
-172.010.1
-
 Art. 8
-
-Organizzazione dell’Amministrazione federale
 
 L’Amministrazione federale decentralizzata
 
@@ -215,7 +241,22 @@ concerne la gestione delle risorse, all’Amministrazione federale centrale; non
 dica e propri organi e costituiscono un’entità contabile distinta.
 
 Sezione 2: ...
-Art. 9 – 106
+Art. 9 a 108
+
+6
+7
+8
+
+4
+
+Primitivo cpv. 4.
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 2827).
+Abrogati dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
 
 Capitolo 3: Direzione dell’attività del Governo e dell’Amministrazione
 Sezione 1: Principi
@@ -247,11 +288,6 @@ Principi della direzione dell’Amministrazione
 1 A tutti i livelli, i responsabili della direzione operano fondandosi sui principi
 
 seguenti:
-
-6
-
-4
-
 a.
 
 dirigono negoziando gli obiettivi e i risultati da conseguire;
@@ -264,12 +300,6 @@ collaboratori;
 c.
 
 adeguano tempestivamente le procedure e l’organizzazione ai nuovi bisogni;
-
-Abrogati dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
-
-Organizzazione del Governo e dell’Amministrazione - O
-
-172.010.1
 
 d.
 
@@ -297,10 +327,18 @@ federale centrale
 1 La competenza decisionale secondo l’articolo 47 capoverso 1 LOGA è attribuita in
 
 funzione dell’importanza dell’affare.
-2 Di massima, l’attribuzione è effettuata all’unità presso cui è concentrata la necessaria competenza politica e materiale. L’attribuzione a unità al di sotto del livello
+2 Di massima, l’attribuzione è effettuata all’unità presso cui è concentrata la necessa-
+
+ria competenza politica e materiale. L’attribuzione a unità al di sotto del livello
 dell’ufficio è effettuata soltanto in casi eccezionali, debitamente motivati.
 3 Eccezionalmente, un affare viene sottoposto all’unità superiore per decisione o per
 ottenere istruzioni se la sua importanza o la sua complessità particolare lo richiede.
+
+5
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 Sezione 2: Collaborazione
 Art. 14
@@ -311,6 +349,7 @@ Collaborazione tra le unità amministrative
 
 vicenda.
 2 Coordinano la loro attività e l’armonizzano con la politica globale del Consiglio
+
 federale.
 3 Danno ad altre unità amministrative le informazioni necessarie per l’adempimento
 
@@ -323,21 +362,13 @@ Partecipazione di unità amministrative cointeressate
 
 zione delle loro decisioni le unità amministrative garantiscono la partecipazione di
 tutte le unità cointeressate.
-2 La partecipazione è effettuata sotto forma di audizione, a meno che una corrispon-
-
-dente base giuridica preveda l’approvazione. Di massima l’audizione è effettuata per
+2 La partecipazione è effettuata sotto forma di audizione, a meno che una corrispondente base giuridica preveda l’approvazione. Di massima l’audizione è effettuata per
 scritto.
-3 Se è necessaria l’approvazione, le divergenze vengono appianate dalle unità
-amministrative interessate. In casi eccezionali, queste ultime possono domandare un
+3 Se è necessaria l’approvazione, le divergenze vengono appianate dalle unità ammi-
+
+nistrative interessate. In casi eccezionali, queste ultime possono domandare un
 appianamento delle divergenze al livello immediatamente superiore.
-
-5
-
-172.010.1
-
 Art. 16
-
-Organizzazione dell’Amministrazione federale
 
 Conferenza dei segretari generali
 (art. 53 LOGA)
@@ -365,12 +396,17 @@ zioni.
 
 a.
 
-pianificazioni globali che comprendono tutti gli ambiti della politica della
-Confederazione; ne fanno parte le linee direttive della politica di governo
-secondo l’articolo 18 e gli obiettivi annui del Consiglio federale secondo
-l’articolo 19 come pianificazioni materiali, nonché le pianificazioni finanziarie previste dalla legge federale del 6 ottobre 19897 sulle finanze della
-Confederazione e dalla relativa ordinanza dell’11 giugno 19908;
+6
 
+pianificazioni globali che comprendono tutti gli ambiti della politica della
+Confederazione; ne fanno parte le linee direttive della politica di governo secondo l’articolo 18 e gli obiettivi annui del Consiglio federale secondo l’articolo 19 come pianificazioni materiali, nonché le pianificazioni finanziarie
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
+
+previste dalla legge federale del 6 ottobre 19899 sulle finanze della
+Confederazione e dalla relativa ordinanza dell’11 giugno 199010;
 b.
 
 pianificazioni specifiche relative a singoli ambiti della politica della Confederazione o a settori di questi ambiti;
@@ -379,9 +415,9 @@ c.
 
 se necessario, ulteriori pianificazioni.
 
-3 Le pianificazioni
+3 Le
 
-materiali e le pianificazioni finanziarie vengono armonizzate
+pianificazioni materiali e le pianificazioni finanziarie vengono armonizzate
 nella misura del possibile dal punto di vista temporale e materiale. Le singole sfere
 di competenza sono raggruppate in ambiti politici.
 
@@ -395,25 +431,12 @@ Consiglio federale, rispettivamente dei Dipartimenti.
 Art. 18
 
 Linee direttive della politica di Governo
-(art. 45bis LRC9)
+(art. 45bis LRC11)
 
 1 Le linee direttive della politica di Governo danno un orientamento politico globale
+
 per l’attività governativa nella legislatura.
 2 Fanno un bilancio della legislatura trascorsa.
-7
-8
-9
-
-6
-
-RS 611.0
-RS 611.01
-RS 171.11
-
-Organizzazione del Governo e dell’Amministrazione - O
-
-172.010.1
-
 3 Stabiliscono gli obiettivi, i risultati perseguiti, nonché i provvedimenti prioritari e
 
 designano gli ambiti in cui l’offerta statale di prestazioni deve essere oggetto di un
@@ -432,9 +455,32 @@ e designano gli affari da licenziare a destinazione delle Camere federali.
 obiettivi annui costituiscono la base per la pianificazione degli affari del
 Consiglio federale secondo l’articolo 2, per la supervisione secondo l’articolo 21,
 per la vigilanza secondo la sezione 5, nonché per la presentazione del rapporto
-annuo di gestione secondo l’articolo 45 della legge del 23 marzo 196210 sui rapporti
+annuo di gestione secondo l’articolo 45 della legge del 23 marzo 196212 sui rapporti
 fra i Consigli (LRC).
+
+9
+10
+11
+
+12
+
+RS 611.0
+RS 611.01
+[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1, 1978 570
+688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600 art.
+16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344, 1994 360
+2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4, 1998 646
+1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all. n. 1, 2003
+2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul Parlamento (RS
+171.10).
+Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
+
+7
+
+172.010.1
 Art. 20
+
+Organizzazione dell’Amministrazione federale
 
 Obiettivi annui dei dipartimenti e della Cancelleria federale
 (art. 51 LOGA)
@@ -443,8 +489,8 @@ Obiettivi annui dei dipartimenti e della Cancelleria federale
 
 pianificazioni del Consiglio federale e glieli sottopongono per conoscenza.
 2 Riferiscono sulla loro attività nel quadro della presentazione del rapporto annuo di
-gestione del Consiglio federale in virtù dell’articolo 45 LRC11.
 
+gestione del Consiglio federale in virtù dell’articolo 45 LRC13.
 Art. 21
 
 Supervisione
@@ -468,38 +514,41 @@ Documentazione dell’attività amministrativa
 degli atti. Prendono i provvedimenti organizzativi, amministrativi e tecnici necessari
 per una regolare costituzione e gestione degli atti.
 2 L’Archivio federale coordina e controlla la gestione degli atti e assiste le unità
-
 amministrative.
-
-10
-11
-
-RS 171.11
-RS 171.11
-
-7
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
-3 L’Ufficio federale dell’informatica coordina e sostiene l’impiego di mezzi informatici per la gestione degli atti, segnatamente nel campo della burotica.
+3 L’Ufficio federale dell’informatica e della telecomunicazione14 coordina e sostiene
+l’impiego di mezzi informatici per la gestione degli atti, segnatamente nel campo
+della burotica.
 4 Per il resto si applica la legislazione federale sull’archiviazione.
 
 Sezione 4: Informazione e comunicazione
-(art. 10, 10a, 11, 34, 40 e 54 LOGA)12
+(art. 10, 10a, 11, 34, 40 e 54 LOGA)15
 
 Art. 23
 1 La Cancelleria federale è competente, in collaborazione con i dipartimenti, per
 
 l’informazione dell’Assemblea federale, dei Cantoni e del pubblico su decisioni,
 intenzioni e provvedimenti del Consiglio federale. Provvede alla necessaria pianificazione ed elabora i principi per una politica di comunicazione del Consiglio federale.
-2 I dipartimenti e la Cancelleria federale sono responsabili dell’informazione e della
+13
+14
+15
 
+8
+
+Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 2827).
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
+
+2 I dipartimenti e la Cancelleria federale sono responsabili dell’informazione e della
 comunicazione interna ed esterna relativa ai loro affari. Vi provvedono tenendo
 conto del contesto globale della politica di comunicazione del Consiglio federale.
 Regolano i compiti d’informazione delle unità loro subordinate.
 3 La Cancelleria federale è competente per il coordinamento dell’informazione e
+
 della comunicazione in collaborazione con la Conferenza dei servizi d’informazione
 della Confederazione e a questo scopo può emanare istruzioni.
 4 In caso di necessità, il Consiglio federale può centralizzare l’informazione e la
@@ -522,19 +571,7 @@ di cui negli articoli 11 e 12.
 
 zione e sulle persone conformemente all’articolo 2 capoverso 4 LOGA è disciplinata, quanto all’oggetto, all’estensione e ai principi, dalla legislazione speciale e
 rispetta il corrispondente grado di autonomia.
-
-12
-
-8
-
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 2827).
-
-Organizzazione del Governo e dell’Amministrazione - O
-
 Art. 25
-
-172.010.1
 
 Controllo
 (art. 8 cpv. 3 e 4 LOGA)
@@ -543,28 +580,37 @@ Controllo
 
 a.
 
-alla chiarificazione approfondita di particolari interrogativi risultanti da
-avvenimenti attuali o da disfunzioni constatate;
+alla chiarificazione approfondita di particolari interrogativi risultanti da avvenimenti attuali o da disfunzioni constatate;
 
 b.
 
 all’esame periodico di particolari settori.
 
-2 I controlli sono affidati
+2 I controlli sono affidati di massima a speciali servizi indipendenti dalle unità am-
 
-di massima a speciali servizi indipendenti dalle unità
-
-amministrative controllate.
-Art. 2613
+ministrative controllate.
+Art. 2616
 
 Controllo da parte del Consiglio federale
 (art. 8 cpv. 3 e 4, 25 cpv. 2 lett. c e d, 32 lett. e LOGA)
 
 Nell’esercizio dei compiti legali di controllo, il Consiglio federale e il presidente
 della Confederazione sono assistiti dalla Cancelleria federale. Per chiarire questioni
+
+16
+
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 2827).
+
+9
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 interdipartimentali è possibile ricorrere a gruppi di lavoro giusta l’articolo 56 LOGA
 o a una consulenza esterna ai sensi dell’articolo 57 LOGA.
-Art. 2714
+Art. 2717
 
 Controllo dei compiti della Confederazione
 (art. 5 LOGA)
@@ -575,6 +621,7 @@ unità amministrative controllano periodicamente e sistematicamente i loro
 compiti, le loro prestazioni, le loro procedure e la loro organizzazione in funzione
 delle necessità e della conformità ai principi degli articoli 11 e 12; provvedono
 affinché vengano prese le corrispondenti misure di adeguamento e di rinuncia.
+
 2 La Conferenza dei Segretari generali assume un ruolo di coordinamento.
 
 Capitolo 4: Disposizioni finali
@@ -587,10 +634,6 @@ dei dipartimenti e della Cancelleria federale
 
 Il Consiglio federale emana un’ordinanza sull’organizzazione di ogni dipartimento e
 della Cancelleria federale. Vi disciplina in particolare:
-
-13
-14
-
 a.
 
 gli obiettivi, i principi e le competenze dei dipartimenti, rispettivamente
@@ -600,22 +643,10 @@ b.
 
 gli obiettivi, i compiti e le competenze dei gruppi e degli uffici;
 
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 2827).
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 2827).
-
-9
-
-172.010.1
-
 c.
 
-Organizzazione dell’Amministrazione federale
-
 l’attribuzione delle unità dell’Amministrazione decentralizzata, nonché,
-nella misura in cui non siano disciplinati in altro modo, i loro obiettivi,
-compiti e competenze.
+nella misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti e competenze.
 
 Art. 29
 
@@ -638,15 +669,29 @@ c.
 
 la procura a firmare;
 
-d.15 il ricorso a consulenti esterni da parte di gruppi e uffici.
+d.18 il ricorso a consulenti esterni da parte di gruppi e uffici.
+
+17
+18
+
+10
+
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 2827).
+Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
+
 2 Per
 
 i compiti interdipartimentali, i dipartimenti competenti, rispettivamente la
 Cancelleria federale possono emanare un regolamento interno comune.
 
 3 I regolamenti interni sono accessibili al pubblico; non sono però pubblicati nella
-Raccolta ufficiale delle leggi federali.
 
+Raccolta ufficiale delle leggi federali.
 Art. 30
 
 Istruzioni e documenti ausiliari
@@ -657,19 +702,13 @@ timenti o la Cancelleria federale provvedono con istruzioni e documenti ausiliar
 buon funzionamento dell’Amministrazione.
 2 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 
-15
-16
-17
-
-10
-
 a.
 
 la preparazione degli affari del Consiglio federale;
 
 b.
 
-...16
+...19
 
 c.
 
@@ -686,7 +725,7 @@ i principi dell’attribuzione delle competenze al livello adeguato;
 f.
 
 la procedura legislativa preliminare, nella misura in cui non sia disciplinata
-nell’ordinanza del 17 giugno 199117 sulla procedura di consultazione;
+nell’ordinanza del 17 giugno 199120 sulla procedura di consultazione;
 
 g.
 
@@ -699,12 +738,6 @@ la composizione e la nomina, i mandati, la procedura degli organi di stato
 maggiore, di pianificazione e di coordinamento, nonché i loro rapporti con il
 resto dell’Amministrazione;
 
-Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
-Abrogata dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
-RS 172.062
-
-Organizzazione del Governo e dell’Amministrazione - O
-
 i.
 
 la cura dei rapporti internazionali dell’Amministrazione federale;
@@ -712,8 +745,6 @@ la cura dei rapporti internazionali dell’Amministrazione federale;
 j.
 
 l’attività commerciale accessoria delle unità amministrative;
-
-172.010.1
 
 k.
 
@@ -725,12 +756,24 @@ le abilitazioni del presidente della Confederazione in applicazione dell’artic
 
 m. il coordinamento dell’informazione e della comunicazione.
 
+19
+20
+
+Abrogata dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
+RS 172.062
+
+11
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 Sezione 2:
-Autorizzazioni secondo l’articolo 271 numero 1 del Codice penale18
+Autorizzazioni secondo l’articolo 271 numero 1 del Codice penale21
 Art. 31
 1 Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle
 
-autorizzazioni secondo l’articolo 271 numero 1 del Codice penale19 a compiere atti
+autorizzazioni secondo l’articolo 271 numero 1 del Codice penale22 a compiere atti
 per conto di uno Stato estero.
 2 Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al
 
@@ -741,7 +784,7 @@ le decisioni vanno comunicate alla Cancelleria federale, al Ministero
 pubblico della Confederazione e ai dipartimenti cointeressati.
 
 Sezione 3: ...
-Art. 3220
+Art. 3223
 
 Sezione 4:
 Gestione con mandato di prestazioni e budget globale (GEMAP)
@@ -753,23 +796,10 @@ Art. 33
 condizioni quadro minime:
 a.
 
-18
-19
-20
-
 in base al mandato di prestazioni del Consiglio federale, i dipartimenti
 concludono con ogni unità GEMAP una convenzione annuale sulle prestazioni. Se soltanto una parte di un ufficio è retta secondo i principi GEMAP,
 il dipartimento può delegare all’ufficio la conclusione della convenzione; in
 merito è fatta salva l’approvazione del dipartimento;
-RS 311.0
-RS 311.0
-Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
-
-11
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 b.
 
@@ -780,14 +810,26 @@ c.
 le unità GEMAP tengono un conto dei costi e delle prestazioni, definiscono
 prodotti e gruppi di prodotti nonché indicatori delle prestazioni.
 
-2 Il Consiglio federale determina nel mandato di
-
-prestazioni se le prestazioni a
+2 Il Consiglio federale determina nel mandato di prestazioni se le prestazioni a
 favore di altre unità amministrative sono conteggiate pro forma o effettivamente.
-
 3 Le unità GEMAP possono concludere speciali accordi tra di loro o con altre unità
 
 amministrative. Le controversie risultanti da questi accordi vengono appianate dal
+
+21
+22
+23
+
+12
+
+RS 311.0
+RS 311.0
+Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
+
 dipartimento responsabile della questione dopo aver sentito gli altri dipartimenti
 interessati. È fatta salva la decisione del Consiglio federale.
 4 Queste disposizioni vengono riesaminate al più tardi in base al rapporto di valuta-
@@ -796,7 +838,7 @@ zione secondo l’articolo 65 LOGA.
 
 Sezione 5: Diritto previgente: abrogazione
 Art. 34
-Il decreto del Consiglio federale del 7 luglio 197121 che dà facoltà ai Dipartimenti e
+Il decreto del Consiglio federale del 7 luglio 197124 che dà facoltà ai Dipartimenti e
 alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271
 numero 1 del Codice penale svizzero è abrogato.
 
@@ -804,21 +846,22 @@ Sezione 6: Entrata in vigore
 Art. 35
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
 2 Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio
-199922 sull’organizzazione della Cancelleria federale.
 
-21
-22
+199925 sull’organizzazione della Cancelleria federale.
 
-12
+24
+25
 
 [RU 1971 1053]
 RS 172.210.10, in vigore dal 1° giu. 1999.
 
+13
+
 172.010.1
 
-Organizzazione del Governo e dell’Amministrazione - O
+Organizzazione dell’Amministrazione federale
 
-Allegato23
+Allegato26
 (art. 6 cpv. 3)
 
 Elenco delle unità amministrative dell’Amministrazione federale
@@ -835,7 +878,9 @@ Eidgenössischer Datenschutzbeauftragter
 Préposé fédéral à la protection des données
 Incumbensà federal per la protecziun da datas
 
-23
+26
+
+14
 
 Aggiornato giusta l’art. 17 cpv. 4 dell’O del 14 giu. 1999 (RS 172.216.1), il n. 2 dell’all.
 all’O del 6 dic. 1999 sull’organizzazione del DATEC (RS 172.217.1), il n. II 5 dell’all.
@@ -850,13 +895,11 @@ dell’immagine della Svizzera all’estero (RS 194.11), l’art. 12 cpv. 2 dell
 dal 1° feb. 2001 (RS 172.215.1), l’art. 13 n. 1 dell’O del 28 set. 2001 concernente
 l’organizzazione dell’Istituto svizzero per gli agenti terapeutici (RS 812.216), il n.
 II delle O del 10 apr. 2002 (RU 2002 1155), del 1° mag. 2002 (RU 2002 1453), del
-21 ago. 2002 (RU 2002 2827) ed il n. II 1 dell'O del 25 giu. 2003 (RU 2003 2122).
+21 ago. 2002 (RU 2002 2827) ed il n. II 1 dell’O del 25 giu. 2003 (RU 2003 2122).
 
-13
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 B. Dipartimenti:
 Die Departemente:
@@ -898,11 +941,11 @@ Präsenz Schweiz
 Présence Suisse
 Preschientscha Svizra
 
-14
-
-Organizzazione del Governo e dell’Amministrazione - O
+15
 
 172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 Dipartimento federale dell’interno
 Eidgenössisches Departement des Innern
@@ -946,11 +989,11 @@ Bundesamt für Militärversicherung
 Office fédéral de l’assurance militaire
 Uffizi federal d’assicuranza militara
 
-15
+16
+
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Aggruppamento per la scienza e la ricerca
 Gruppe für Wissenschaft und Forschung
@@ -993,11 +1036,11 @@ Gewässerschutz
 Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
 Institut federal per provediment, serenaziun e protecziun da las auas
 
-16
-
-Organizzazione del Governo e dell’Amministrazione - O
+17
 
 172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 Swissmedic, Schweizerisches Heilmittelinstitut
@@ -1005,11 +1048,11 @@ Swissmedic, Institut Suisse des produits thérapeutiques
 Swissmedic, Institut svizzer per products terapeutics
 Swissmedic, Swiss Agency for Therapeutic Products
 
-17
+18
+
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Dipartimento federale di giustizia e polizia
 Eidgenössisches Justiz- und Polizeidepartement
@@ -1031,7 +1074,7 @@ Uffizi federal da polizia
 Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione
 Bundesamt für Zuwanderung, Integration und Auswanderung (IMES)
 Office fédéral de l’immigration, de l’intégration et de l’émigration
-Uffizi federal d’immigraziun, d’integraziun e d’emigraziun24
+Uffizi federal d’immigraziun, d’integraziun e d’emigraziun27
 Ufficio federale di metrologia e di accreditamento
 Bundesamt für Metrologie und Akkreditierung
 Office fédéral de métrologie et d’accréditation
@@ -1051,27 +1094,27 @@ Schweizerisches Institut für Rechtsvergleichung
 Institut suisse de droit comparé
 Institut svizzer da dretg cumparativ
 
-24
-
-18
+27
 
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
-
-Organizzazione del Governo e dell’Amministrazione - O
-
-172.010.1
-
-Istituto Federale della Proprietà Intellettuale
-Eidgenössisches Institut für Geistiges Eigentum
-Institut Fédéral de la Propriété Intellectuelle
-Institut Federal da Proprietad Intellectuala
 
 19
 
 172.010.1
 
 Organizzazione dell’Amministrazione federale
+
+Istituto Federale della Proprietà Intellettuale
+Eidgenössisches Institut für Geistiges Eigentum
+Institut Fédéral de la Propriété Intellectuelle
+Institut Federal da Proprietad Intellectuala
+
+20
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
 
 Dipartimento federale della difesa, della protezione della popolazione
 e dello sport
@@ -1116,12 +1159,11 @@ Servizio informazioni militare di Stato maggiore generale
 Militärischer Nachrichtendienst des Generalstabes
 Renseignement militaire de l’état-major général
 Servetsch d’infurmaziun militar dal stab general
-
-20
-
-Organizzazione del Governo e dell’Amministrazione - O
+21
 
 172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 Gruppo operazioni di Stato maggiore generale
 Untergruppe Operationen des Generalstabes
@@ -1167,11 +1209,11 @@ Bundesamt für Betriebe des Heeres
 Office fédéral des exploitations des Forces terrestres
 Uffizi federal per manaschis da truppas terrestras
 
-21
+22
+
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Comando del Corpo della guardia delle fortificazioni
 Kommando Festungswachtkorps
@@ -1214,11 +1256,11 @@ Bundesamt für Betriebe der Luftwaffe
 Office fédéral des exploitations des Forces aériennes
 Uffizi federal per manaschis d’aviatica militara
 
-22
-
-Organizzazione del Governo e dell’Amministrazione - O
+23
 
 172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 Aggruppamento dell’armamento
 Gruppe Rüstung
@@ -1248,11 +1290,11 @@ Uffizi federal da topografia
 2. Unità dell’Amministrazione federale decentralizzata:
 Nessuna
 
-23
+24
+
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Dipartimento federale delle finanze
 Eidgenössisches Finanzdepartement
@@ -1295,14 +1337,15 @@ Ufficio federale delle assicurazioni private
 Bundesamt für Privatversicherungen
 Office fédéral des assurances privées
 Uffizi federal d’assicuranzas privatas
-2. Unità amministrative dell’Amministrazione federale decentralizzata:
-Ne fanno parte segnatamente:
-24
 
-Organizzazione del Governo e dell’Amministrazione - O
+25
 
 172.010.1
 
+Organizzazione dell’Amministrazione federale
+
+2. Unità amministrative dell’Amministrazione federale decentralizzata:
+Ne fanno parte segnatamente:
 Regìa federale degli alcool
 Eidgenössische Alkoholverwaltung
 Régie fédérale des alcools
@@ -1320,11 +1363,11 @@ Pensionskasse des Bundes PUBLICA
 Caisse fédérale de pensions PUBLICA
 Cassa federala da pensiun PUBLICA
 
-25
+26
+
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Dipartimento federale dell’economia
 Eidgenössisches Volkswirtschaftsdepartement
@@ -1368,13 +1411,13 @@ Ne fa parte segnatamente:
 Commissione della concorrenza
 Wettbewerbskommission
 Commission de la concurrence
-Cummissiun da concurrenza
-26
-
-Organizzazione del Governo e dell’Amministrazione - O
+27
 
 172.010.1
 
+Organizzazione dell’Amministrazione federale
+
+Cummissiun da concurrenza
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni
 Eidgenössisches Departement für Umwelt, Verkehr, Energie
@@ -1416,15 +1459,16 @@ Bundesamt für Umwelt, Wald und Landschaft
 Office fédéral de l’environnement, des forêts et du paysage
 Uffizi federal d’ambient, guaud e cuntrada
 Ufficio federale dello sviluppo territoriale
-Bundesamt für Raumentwicklung
-Office fédéral du développement territorial
-Uffizi federal da svilup dal territori
-27
+
+28
+
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-Organizzazione dell’Amministrazione federale
-
+Bundesamt für Raumentwicklung
+Office fédéral du développement territorial
+Uffizi federal da svilup dal territori
 2. Unità dell’Amministrazione federale decentralizzata:
 Ne fanno parte segnatamente:
 Ufficio d’inchiesta sugli infortuni aeronautici e Ufficio d’inchiesta sugli
@@ -1456,4 +1500,10 @@ Service chargé de la surveillance de la correspondance par poste
 et télécommunication
 Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
 
-28
+29
+
+172.010.1
+
+30
+
+Organizzazione dell’Amministrazione federale
