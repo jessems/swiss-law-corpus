@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20001001-fr-pdf-a.pdf"
+version: "2000-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20001101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20001101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 3 octobre 2000)
+du 7 décembre 1998 (Etat le 31 octobre 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 5, 24, al. 1, 177 et 185, al. 3, de la loi sur
@@ -3305,9 +3305,6 @@ Agriculture
 
 13. Organisations de marché: semences de céréales, aliments pour animaux et
 oléagineux
-
-13. Organisations de marché: semences de céréales,
-aliments pour animaux et oléagineux
 Numéro
 du tarif
 
@@ -3359,6 +3356,11 @@ du tarif
 1104.2993
 1104.3039
 1104.3093
+1106.2010
+1107.1091
+1107.2091
+1108.1210
+1108.1410
 
 28
 
@@ -3417,6 +3419,11 @@ du tarif
 36.00 * 1104.3011
 95.30 1104.3070
 22.00 1105.1021
+28.00 1106.3010
+10.35 1107.1094
+10.35 1107.2094
+10.35 1108.1220
+10.35 1108.1420
 
 Droit de
 douane
@@ -3473,6 +3480,11 @@ du tarif
 83.55 1104.3012
 28.00 1104.3081
 24.00 1105.2021
+22.00 1107.1011
+22.00 * 1107.2011
+24.00 * 1108.1110
+4.00 * 1108.1310
+8.00 1108.1911
 
 Droit de
 douane
@@ -3529,6 +3541,11 @@ du tarif
 77.70 1104.3021
 27.50 1104.3091
 23.00 1106.1010
+1.85 1107.1013
+1.85 1107.2013
+10.35 1108.1120
+6.35 1108.1320
+6.35 1108.1912
 
 Droit de
 douane
@@ -3582,6 +3599,11 @@ douane
 40.10
 10.35
 25.00
+21.00 *
+23.00 *
+2.00 *
+0.00
+10.00
 
 916.01
 
@@ -3590,11 +3612,6 @@ Importations agricoles
 Numéro
 du tarif
 
-1106.2010
-1107.1091
-1107.2091
-1108.1210
-1108.1410
 1108.1991
 1201.0010
 1201.0026
@@ -3646,6 +3663,11 @@ du tarif
 1702.3033
 1703.9091
 2102.2011
+2301.1019
+2302.2019
+2302.4022
+2303.1018
+2305.0010
 
 Droit de
 douane
@@ -3654,11 +3676,6 @@ douane
 Numéro
 du tarif
 
-28.00 1106.3010
-10.35 1107.1094
-10.35 1107.2094
-10.35 1108.1220
-10.35 1108.1420
 10.35 1108.1992
 17.00 * 1201.0021
 0.10 * 1201.0027
@@ -3710,6 +3727,11 @@ du tarif
 0.00 1702.4011
 9.00 * 1802.0010
 0.00 2102.2021
+18.00 * 2301.2010
+22.00 2302.3021
+23.00 2302.5010
+6.00 * 2303.2010
+15.00 2306.1010
 
 Droit de
 douane
@@ -3718,11 +3740,6 @@ douane
 Numéro
 du tarif
 
-22.00 1107.1011
-22.00 * 1107.2011
-24.00 * 1108.1110
-4.00 * 1108.1310
-8.00 1108.1911
 10.00 1108.2010
 0.10 * 1201.0023
 0.10 * 1201.0091
@@ -3774,6 +3791,11 @@ du tarif
 0.00 1702.6022
 0.00 1905.9021
 0.00 * 2103.3011
+0.00 2302.1010
+23.00 2302.3022
+23.00 2303.1011
+23.00 2303.3010
+5.00 2306.2010
 
 Droit de
 douane
@@ -3782,11 +3804,6 @@ douane
 Numéro
 du tarif
 
-1.85 1107.1013
-1.85 1107.2013
-10.35 1108.1120
-6.35 1108.1320
-6.35 1108.1912
 10.35 1108.2020
 24.70 * 1201.0024
 1.70 * 1202.1010
@@ -3838,16 +3855,16 @@ du tarif
 6.00 1702.9011
 16.00 2102.1091
 23.00 2301.1011
+23.00 2302.2011
+23.00 2302.4021
+0.00 2303.1012
+29.00 * 2304.0010
+17.00 2306.3010
 
 Droit de
 douane
 [1]
 
-21.00 *
-23.00 *
-2.00 *
-0.00
-10.00
 11.00
 18.90 *
 22.00
@@ -3899,6 +3916,11 @@ douane
 0.00
 0.00
 4.00 *
+21.00
+23.00
+25.00
+10.00 *
+17.00
 
 29
 
@@ -3907,11 +3929,6 @@ douane
 Numéro
 du tarif
 
-2301.1019
-2302.2019
-2302.4022
-2303.1018
-2305.0010
 2306.4010
 2306.9010
 2308.9022
@@ -3936,11 +3953,17 @@ douane
 Numéro
 du tarif
 
-18.00 * 2301.2010
-22.00 2302.3021
-23.00 2302.5010
-6.00 * 2303.2010
-15.00 2306.1010
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
 13.00 * 2306.5010
 6.00 2308.1010
 18.00 2308.9028
@@ -3949,11 +3972,6 @@ du tarif
 22.00 3823.1910
 34.00
 
-0.00
-23.00
-23.00
-23.00
-5.00
 17.00
 19.00
 13.00
@@ -3961,11 +3979,6 @@ du tarif
 31.00
 26.00
 
-2302.1010
-2302.3022
-2303.1011
-2303.3010
-2306.2010
 2306.6010
 2308.9011
 2309.9011
@@ -3973,44 +3986,30 @@ du tarif
 3809.1010
 3824.1010
 
-[1] Les droits de douane modifiés sont signalés par un «*»
+19.00
+11.00
+28.00
+28.00
+37.00
+34.00
 
-30
+2306.7010
+2308.9021
+2309.9041
+3505.1010
+3823.1110
+3824.9021
 
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-23.00 2302.2011
-23.00 2302.4021
-0.00 2303.1012
-29.00 * 2304.0010
-17.00 2306.3010
-19.00 2306.7010
-11.00 2308.9021
-28.00 2309.9041
-28.00 3505.1010
-37.00 3823.1110
-34.00 3824.9021
-
-Droit de
-douane
-[1]
-
-21.00
-23.00
-25.00
-10.00 *
-17.00
 20.00
 16.00
 0.00
 2.00
 22.00
 32.00
+
+[1] Les droits de douane modifiés sont signalés par un «*»
+
+30
 
 916.01
 
@@ -6577,8 +6576,8 @@ italiques gras
 
 Mise à jour selon l'art. 8 de l'O de l’OFAG du 30 mars 1999 concernant l’importation de
 beurre (RS 916.357.1), le ch. II de l'O du 17 nov. 1999 (RO 1999 3628), le ch. I de l'O du
-DFE du 14 fév. 2000 (RO 2000 620), le ch. I de l'O du 31 mai 2000 (RO 2000 1488) et
-de l'O de l'OFAG du 18 sept. 2000 (RO 2000 2378).
+DFE du 14 fév. 2000 (RO 2000 620), le ch. I de l'O du 31 mai 2000 (RO 2000 1488), des
+O de l'OFAG du 18 sept. 2000 (RO 2000 2378) et du 17 oct. 2000 (RO 2000 2580).
 
 51
 
@@ -7153,6 +7152,8 @@ Augmentation temporaire du contingent
 tarifaire pour l’an 2000
 Augmentation temporaire du contingent
 tarifaire pour l'an 2000
+Augmentation temporaire du contingent
+tarifaire pour l'an 2000
 autres matières grasses du lait
 «Contingent fontal»
 
@@ -7162,6 +7163,7 @@ Autres produits laitiers
 
 07.41.1
 0.7.41.2
+0.7.41.3
 
 58
 
@@ -7193,6 +7195,8 @@ par jour)
 1091
 1011 1000
 1091
+1011 2500
+1091
 9010 10
 ex 0406.9051 2 624
 ex
@@ -7210,8 +7214,6 @@ ex
 9031
 9039
 9061
-9069
-9071
 
 916.01
 
@@ -7236,6 +7238,8 @@ tarifaire
 (tonnes)
 [1]
 
+9069
+9071
 0404.1000
 9011
 9019

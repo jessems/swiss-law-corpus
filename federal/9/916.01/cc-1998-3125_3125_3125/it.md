@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20001001-it-pdf-a.pdf"
+version: "2000-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20001101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20001101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 3 ottobre 2000)
+del 7 dicembre 1998 (Stato 31 ottobre 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -576,8 +576,8 @@ che divergono dalla tariffa generale
 10
 
 Nuovo testo giusta il n. II dell'O del 17 nov. 1999, in vigore dal 1° gen. 2000 (RU 1999
-3628). Aggiornato giusta il n. I dell'O del 13 dic. 1999 (RU 1999 3622),
-dell'O dell'UFAG del 25 set. 2000 (RU 2000 2380).
+3628). Aggiornato giusta il n. I dell'O del 13 dic. 1999 (RU 1999 3622), dell'O
+dell'UFAG del 25 set. 2000 (RU 2000 2380).
 
 916.01
 
@@ -6112,8 +6112,9 @@ Sperma di toro
 
 Aggiornato giusta l'O dell’UFAG del 30 marzo 1999 concernente l’importazione di burro
 (RS 916.357.1), il n. II dell'O del 17 nov. 1999 (RU 1999 3628), il n. I dell'O del DFE del
-14 feb. 2000 (RU 2000 620), il n. I dell'O del 31 mag. 2000 (RU 2000 1488), e il n. I
-dell'O dell'UFAG del 18 set. 2000 (RU 2000 2378).
+14 feb. 2000 (RU 2000 620), il n. I dell'O del 31 mag. 2000 (RU 2000 1488), il n. I
+dell'O dell'UFAG del 18 set. 2000 (RU 2000 2378) e il n. I dell'O dell'UFAG del 17 ott.
+2000 (RU 2000 2580).
 
 39
 
@@ -6702,6 +6703,8 @@ Latticini diversi
 1091
 1011
 1091
+1011
+1091
 9010
 
 1100
@@ -6715,6 +6718,10 @@ Altro
 0405.
 Aumento temporaneo del contingente doganale 0405.
 per il 2000
+0405.
+Aumento temporaneo del
+0405.
+contingente doganale per il 2000
 0405.
 Aumento temporaneo del
 0405.
@@ -6759,10 +6766,6 @@ Altri latticini
 1000
 9011
 9019
-9099
-1010
-1020
-1090
 
 [8]
 
@@ -6770,14 +6773,13 @@ Altri latticini
 07.41
 07.41.1
 07.41.2
+07.41.3
 
 0402.
 
 0403.
 
 0404.
-
-0406.
 
 44
 
@@ -6786,6 +6788,7 @@ Altri latticini
 
 2000
 1000
+2500
 10
 
 916.01
@@ -6806,11 +6809,17 @@ tariffa
 
 [1]
 
+0406.
+
 Contingente
 doganale
 (tonnellate)
 [1]
 
+9099
+1010
+1020
+1090
 2010
 2090
 3010
@@ -6830,6 +6839,7 @@ doganale
 9060
 9091
 9099
+
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] Escluse le voci 0401.1090, 2090; 0402.2119, 2919; 0403.1010;
 0403.1099, 9049, 9059, 9099; 0404.9081; 0405.1019, 1099, 2090, 9090.
@@ -6889,14 +6899,11 @@ Prodotti di uova, essiccati
 
 1110
 9110
-1110
 
 977
 
 [1]
 [1]
-
-3502.
 
 Contingente
 doganale
@@ -6916,21 +6923,26 @@ doganale
 
 Prodotti
 
-11
-
-Altri prodotti di uova
-
 Voce/i di tariffa
 [1]
 
 [1]
 
-0408.
+11
+
+Altri prodotti di uova
+
 3502.
+
+1110
+
+0408.
 
 1910
 9910
 1910
+
+3502.
 
 Contingente
 doganale
@@ -7022,10 +7034,6 @@ Prodotti a base di patate
 9021
 0712.9021
 1105.1011
-2011
-2001.9031
-2004.1011
-1091
 
 25 750
 4 000
@@ -7055,6 +7063,10 @@ doganale
 
 [1]
 
+2011
+2001.9031
+2004.1011
+1091
 9028
 9051
 2005.2021
@@ -7088,8 +7100,6 @@ Ortaggi o legumi
 
 0703.
 
-0704.
-
 Contingente
 doganale
 (tonnellate)
@@ -7119,10 +7129,6 @@ doganale
 1071
 9010
 9011
-9020
-9021
-9090
-1010
 
 166.076
 [2]
@@ -7148,6 +7154,8 @@ di tariffa
 [1]
 
 0704.
+
+0704.
 0705.
 
 48
@@ -7157,6 +7165,10 @@ doganale
 (tonnellate)
 [1]
 
+9020
+9021
+9090
+1010
 1011
 1020
 1021
@@ -7208,10 +7220,6 @@ doganale
 2921
 2930
 2931
-2940
-2941
-2950
-2951
 
 916.01
 
@@ -7244,6 +7252,10 @@ doganale
 (tonnellate)
 [1]
 
+2940
+2941
+2950
+2951
 2960
 2961
 2970
@@ -7295,10 +7307,6 @@ doganale
 1011
 2010
 2011
-2090
-3010
-3011
-4010
 
 49
 
@@ -7327,6 +7335,10 @@ doganale
 (tonnellate)
 [1]
 
+2090
+3010
+3011
+4010
 4011
 4020
 4021
@@ -7497,10 +7509,8 @@ di tariffa
 20
 
 Frutta da sidro e per la distillazione
-ex
 
 0808. 1011
-2011
 
 Contingente
 doganale
@@ -7513,12 +7523,12 @@ doganale
 
 916.01
 
-Agricoltura
-
 Numero del
 contingente
 doganale
 [1]
+
+Agricoltura
 
 Prodotto
 
@@ -7529,6 +7539,7 @@ di tariffa
 
 [1]
 
+ex
 21
 
 Prodotti a base di frutta a granella
@@ -7546,6 +7557,7 @@ Prodotti a base di frutta a granella
 (in equivalenti di frutta a granella)
 contingente doganale autonomo
 
+2011
 2009. 7018
 7021
 7031
