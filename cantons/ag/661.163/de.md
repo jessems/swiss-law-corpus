@@ -1,0 +1,106 @@
+---
+jurisdiction: "AG"
+number: "661.163"
+title: "Verordnung über die Erhebung von Parkplatzgebühren auf dem Areal des Kantonsspitals Baden"
+lang: "de"
+version: "2001-05-28"
+source: "https://www.lexfind.ch/tolv/1076/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/353"
+format: "pdf"
+---
+
+661.163
+
+Verordnung
+über die Erhebung von Parkplatzgebühren auf dem Areal
+des Kantonsspitals Baden (Parkplatzverordnung KSB)
+Vom 11. April 2001 (Stand 28. Mai 2001)
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf die §§ 1 Abs. 2 lit. e und 2 Abs. 1 des Dekrets über die durch den Staat
+zu beziehenden Gebühren vom 23. November 1977 1),
+beschliesst:
+§ 1
+Geltungsbereich
+Diese Verordnung regelt die Gebührenerhebung für die Benützung der öffentlich
+zugänglichen Parkplätze auf dem Areal des Kantonsspitals Baden.
+
+1
+
+§ 2
+Gebührenfreie Parkplätze
+Nicht gebührenpflichtig ist das Parkieren durch:
+a)
+Notfallpatientinnen und -patienten;
+b)
+Diensttuende des Freiwilligenfahrdienstes des Schweizerischen Roten
+Kreuzes;
+c)
+Blutspendende;
+d)
+Gehbehinderte Personen mit Ausweis;
+e)
+Lieferanten und externe Dienstanbietende.
+
+1
+
+§ 3
+Gebühren
+Parkplatzgebühren werden täglich zwischen 08.00 Uhr und 20.00 Uhr erhoben.
+2
+Sie betragen:
+a)
+bis 2 Stunden: Fr. 1.00
+b)
+über 2 bis 3 Stunden: Fr. 3.00
+c)
+über 3 bis 4 Stunden: Fr. 5.00
+1
+
+1)
+
+SAR 661.110
+
+AGS 2001 S. 113
+
+1
+
+661.163
+d)
+
+ab der 5. Stunde: Fr. 2.50 pro angebrochene weitere Stunde, höchstens jedoch
+insgesamt Fr. 25.– pro Tag.
+
+§ 4
+Verletzung der Gebührenpflicht
+1
+Wer trotz Gebührenpflicht ohne Bezahlung parkiert oder die bezahlte Parkzeit
+überschreitet, erhält Gelegenheit zur Nachzahlung einer pauschalen
+Benützungsgebühr von Fr. 30.–.
+2
+Bei Nichtbezahlung innert 30 Tagen entfällt sie und es wird das Strafverfahren
+eingeleitet.
+§ 5
+Vollzug
+Das Kantonsspital Baden stellt den Vollzug dieser Verordnung sicher.
+
+1
+
+§ 6
+Publikation und Inkrafttreten
+Diese Verordnung wird in der Gesetzessammlung publiziert. Sie tritt 10 Tage nach
+der Publikation in Kraft.
+
+1
+
+Aarau, 11. April 2001
+
+Regierungsrat Aargau
+Landammann
+WERNLI
+Staatsschreiber
+PFIRTER
+
+Veröffentlichung: 18. Mai 2001
+
+2
