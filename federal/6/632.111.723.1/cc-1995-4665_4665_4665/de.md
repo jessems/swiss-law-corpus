@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010101-de-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 21. November 2000)
+vom 26. Oktober 1995 (Stand am 6. März 2001)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten,
+gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951 über die
+Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten,
 verordnet:
 
 Art. 12
@@ -37,9 +38,9 @@ ex
 2010/2090
 3020
 
-010.80
-029.60b
-260.80b
+9.—
+30.10b
+265.70b
 
 ex 0402.1000
 ex
@@ -53,12 +54,12 @@ ex
 ex
 9110/9910
 
-221.50
-348.50
-316.10c
-623.40
-120.60
-109.40c
+221.80
+335.30
+296.60c
+576.50
+116.10
+102.70c
 
 ex 0405.1011/1019
 ex
@@ -74,7 +75,7 @@ ex
 1910/1990
 
 215.15
-082.95d
+82.95d
 
 ex
 
@@ -88,21 +89,21 @@ Fr.
 9910/9990
 
 156.73
-043.23
+43.23
 
 1101.0029
 
-103.30
+103.—
 
 1102.1029
 
-103.30
+103.—
 
 1103.1199
 1919
 
-103.30
-103.30
+103.—
+103.—
 
 ex 1104.1919
 ex
@@ -112,8 +113,8 @@ ex
 ex
 3089
 
-103.30
-103.30
+103.—
+103.—
 94.30e
 64.80f
 
@@ -121,9 +122,9 @@ ex
 1200
 9999
 
-040.40
-040.40
-040.20
+40.40
+40.40
+40.20
 
 ex
 
@@ -133,8 +134,8 @@ AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 24. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2669).
+Fassung gemäss Ziff. I der V des EFD vom 15. Febr. 2001, in Kraft seit 1. April 2001
+(AS 2001 507).
 
 1
 
@@ -220,14 +221,13 @@ SR 632.10 Anhang
 Zur Herstellung von Speiseeis:
 Ansatz
 ex 0401.2010/2090
-0–.—
+0
+–.—
 ex 0401.3020
-0–.—
+–.—
 Bei Importverzicht
-Zur Herstellung von Mayonnaise,
-1.05
-Salatsaucen oder ähnlichen Produkten
-im Sinne der Art. 114 – 117 der Lebensmittelverordnung (SR 817.02)
+Zur Herstellung von Mayonnaise, Salatsaucen oder ähnlichen
+Produkten im Sinne der Art. 114–117 der Lebensmittelverordnung (SR 817.02) 1.05
 Für Waren der Tarif-Nr. 1904.10
 Für andere Waren der Kap. 15-22
 In Sirupform
