@@ -4,8 +4,8 @@ sr: "0.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112"
 title: "Convenzione di Vienna del 23 maggio 1969 sul diritto dei trattati (con. All.)"
 lang: "it"
-version: "1990-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/19900606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-19900606-it-pdf-a.pdf"
+version: "2003-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1112_1112_1112/20030918/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1112_1112_1112-20030918-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 15 dicembre 19892
 Istrumento d’adesione depositato dalla Svizzera il 7 maggio 1990
 Entrata in vigore per la Svizzera il 6 giugno 1990
 
-(Stato 4 marzo 2009)
+(Stato 25 novembre 2003)
 
 Gli Stati parti della presente convenzione,
 considerando l’importanza fondamentale dei trattati nella storia delle relazioni
@@ -67,10 +67,11 @@ Campo di applicazione della presente convenzione
 
 La presente convenzione si applica ai trattati tra Stati.
 Art. 2
+1.
 
 Espressioni e termini usati
 
-1. Ai fini della presente convenzione:
+Ai fini della presente convenzione:
 a)
 
 il termine «trattato» indica un accordo internazionale concluso per iscritto tra
@@ -94,8 +95,7 @@ un trattato o per compiere ogni altro atto riguardante il trattato stesso;
 d)
 
 il termine «riserva» indica una dichiarazione unilaterale, quale che sia la sua
-formulazione o indicazione, fatta da uno Stato al momento in cui firma, ratifica, accetta, approva un trattato o vi aderisce, mediante la quale mira ad
-escludere o a modificare l’effetto giuridico di alcune disposizioni del trattato
+formulazione o indicazione, fatta da uno Stato al momento in cui firma, ratifica, accetta, approva un trattato o vi aderisce, mediante la quale mira ad escludere o a modificare l’effetto giuridico di alcune disposizioni del trattato
 nella loro applicazione a tale Stato;
 
 e)
@@ -105,9 +105,7 @@ abbia partecipato all’elaborazione e all’adozione del testo del trattato;
 
 f)
 
-l’espressione «Stato contraente» indica uno Stato che ha acconsentito ad
-essere vincolato dal trattato, indipendentemente dal fatto che il trattato sia
-entrato in vigore o meno;
+l’espressione «Stato contraente» indica uno Stato che ha acconsentito ad essere vincolato dal trattato, indipendentemente dal fatto che il trattato sia entrato in vigore o meno;
 
 g)
 
@@ -129,11 +127,11 @@ può venir loro dato nel diritto interno di uno Stato.
 
 2
 
-0.111
-
-Conv. di Vienna
+Convenzione di Vienna
 
 Art. 3
+
+0.111
 
 Accordi internazionali che non rientrano nel quadro della presente
 convenzione
@@ -151,8 +149,7 @@ l’applicazione a tali accordi di ogni norma enunciata nella presente convenzio
 
 c)
 
-l’applicazione della convenzione ai rapporti fra Stati regolati da accordi
-internazionali dei quali sono egualmente parti altri soggetti di diritto internazionale.
+l’applicazione della convenzione ai rapporti fra Stati regolati da accordi internazionali dei quali sono egualmente parti altri soggetti di diritto internazionale.
 
 Art. 4
 
@@ -231,9 +228,9 @@ Adozione del testo
 
 1. L’adozione del testo di un trattato si compie con il consenso di tutti gli Stati
 partecipanti alla sua elaborazione, salvo i casi previsti dal paragrafo 2.
-2. L’adozione del testo di un trattato in una conferenza internazionale si compie con
-la maggioranza dei due terzi degli Stati presenti e votanti, a meno che detti Stati non
-decidano, con la stessa maggioranza, di applicare una norma diversa.
+2. L’adozione del testo di un trattato in una conferenza internazionale si compie
+con la maggioranza dei due terzi degli Stati presenti e votanti, a meno che detti Stati
+non decidano, con la stessa maggioranza, di applicare una norma diversa.
 Art. 10
 
 Autenticazione del testo
@@ -245,8 +242,7 @@ in base alla procedura stabilita in tale testo o convenuta dagli Stati partecipa
 
 b)
 
-in mancanza di tale procedura, con la firma, la firma ad referendum o la
-parafatura, da parte dei rappresentanti di detti Stati, del testo del trattato o
+in mancanza di tale procedura, con la firma, la firma ad referendum o la parafatura, da parte dei rappresentanti di detti Stati, del testo del trattato o
 dell’atto finale di una conferenza nel quale il testo venga depositato.
 
 Art. 11
@@ -258,32 +254,34 @@ firma, lo scambio di strumenti che formano il trattato, la ratifica, l’accetta
 l’approvazione o l’adesione, o con ogni altro mezzo convenuto.
 4
 
-0.111
-
-Conv. di Vienna
+Convenzione di Vienna
 
 Art. 12
+
+0.111
 
 Espressione, mediante la firma, del consenso ad essere vincolati
 da un trattato
 
 1. Il consenso di uno Stato ad essere vincolato da un trattato viene espresso con la
 firma del rappresentante di tale Stato:
+
+2.
+
 a)
 
 quando il trattato prevede che la firma abbia tale effetto;
 
 b)
 
-quando sia stato accertato che gli Stati che hanno partecipato ai negoziati
-avevano convenuto che la firma avrebbe avuto tale effetto; o
+quando sia stato accertato che gli Stati che hanno partecipato ai negoziati avevano convenuto che la firma avrebbe avuto tale effetto; o
 
 c)
 
 quando l’intenzione dello Stato di dare tale effetto alla firma risulti dai pieni
 poteri del suo rappresentante o sia stata espressa nel corso dei negoziati.
 
-2. Ai fini del paragrafo 1:
+Ai fini del paragrafo 1:
 a)
 
 la parafatura di un testo equivale alla firma di un trattato quando sia
@@ -364,8 +362,7 @@ tale Stato con l’adesione;
 
 c)
 
-quando tutte le parti abbiano convenuto successivamente che il consenso
-avrebbe potuto essere espresso da tale Stato con l’adesione.
+quando tutte le parti abbiano convenuto successivamente che il consenso avrebbe potuto essere espresso da tale Stato con l’adesione.
 
 Art. 16
 
@@ -394,8 +391,8 @@ e scelta tra disposizioni diverse
 1. Fatte salve le disposizioni degli articoli da 19 a 23, il consenso di uno Stato ad
 essere vincolato da una parte di un trattato non ha efficacia se il trattato non lo
 prevede o se gli altri Stati contraenti non vi consentono.
-2. Il consenso di uno Stato ad essere vincolato da un trattato che permetta di scegliere fra disposizioni diverse non produce effetti se le disposizioni sulle quali si basa
-non sono chiaramente indicate.
+2. Il consenso di uno Stato ad essere vincolato da un trattato che permetta di scegliere fra disposizioni diverse non produce effetti se le disposizioni sulle quali si
+basa non sono chiaramente indicate.
 Art. 18
 
 Obbligo di non privare un trattato del suo oggetto e del suo scopo
@@ -409,8 +406,7 @@ oggetto e del suo scopo:
 a)
 
 quando ha firmato il trattato o scambiato gli strumenti costituenti il trattato,
-con riserva di ratifica, di accettazione o di approvazione, finché non ha
-manifestato la propria intenzione di non divenire parte del trattato; o
+con riserva di ratifica, di accettazione o di approvazione, finché non ha manifestato la propria intenzione di non divenire parte del trattato; o
 
 b)
 
@@ -418,9 +414,9 @@ quando ha espresso il proprio consenso ad essere vincolato da un trattato, nel
 periodo che precede l’entrata in vigore del trattato e a condizione che questa
 non sia indebitamente ritardata.
 
-0.111
+Convenzione di Vienna
 
-Conv. di Vienna
+0.111
 
 Sezione 2
 Riserve
@@ -450,16 +446,15 @@ Accettazione delle riserve ed obiezioni alle stesse
 
 1. Una riserva autorizzata espressamente da un trattato non deve essere accettata
 successivamente dagli altri Stati contraenti, a meno che il trattato non lo preveda.
-2. Quando risulti dal numero limitato degli Stati che hanno partecipato ai negoziati,
-nonché dall’oggetto e dallo scopo del trattato stesso, che l’applicazione dei trattato
-nella sua interezza tra tutte le parti è condizione essenziale per il consenso di
-ciascuna di esse ad essere vincolata dal trattato, una riserva deve essere accettata da
-tutte le Parti.
+2. Quando risulti dal numero limitato degli Stati che hanno partecipato ai
+negoziati, nonché dall’oggetto e dallo scopo del trattato stesso, che l’applicazione
+dei trattato nella sua interezza tra tutte le parti è condizione essenziale per il
+consenso di ciascuna di esse ad essere vincolata dal trattato, una riserva deve essere
+accettata da tutte le Parti.
 3. Quando un trattato è un atto costitutivo di una Organizzazione internazionale, ed
 a meno che in esso non sia altrimenti previsto, una riserva esige anche l’accettazione
 dell’organo competente dell’organizzazione in questione.
-4. Nei casi diversi da quelli previsti dai paragrafi precedenti e a meno che il trattato
-non disponga altrimenti:
+4. Nei casi diversi da quelli previsti dai paragrafi precedenti e a meno che il trattato non disponga altrimenti:
 a)
 
 l’accettazione di una riserva da parte di un altro Stato contraente rende lo
@@ -506,9 +501,8 @@ relazioni con lo Stato autore della riserva.
 
 2. La riserva non modifica le disposizioni del trattato per le altre parti del trattato
 nei loro rapporti inter se.
-3. Quando uno Stato che ha formulato un’obiezione ad una riserva non si è opposto
-all’entrata in vigore del trattato tra se stesso e lo Stato autore della riserva, le disposizioni oggetto della riserva non si applicano tra i due Stati, nella misura prevista
-dalla riserva stessa.
+3. Quando uno Stato che ha formulato un’obiezione ad una riserva non si è opposto all’entrata in vigore del trattato tra se stesso e lo Stato autore della riserva, le
+disposizioni oggetto della riserva non si applicano tra i due Stati, nella misura prevista dalla riserva stessa.
 Art. 22
 
 Ritiro delle riserve e delle obiezioni alle riserve
@@ -525,9 +519,8 @@ soltanto a partire dal momento in cui tale Stato ne ha ricevuto notifica;
 
 b)
 
-il ritiro di un’obiezione ad una riserva ha efficacia soltanto a partire dal
-momento in cui lo Stato che ha formulato la riserva ha ricevuto notifica di
-detto ritiro.
+il ritiro di un’obiezione ad una riserva ha efficacia soltanto a partire dal momento in cui lo Stato che ha formulato la riserva ha ricevuto notifica di detto
+ritiro.
 
 Art. 23
 
@@ -546,12 +539,12 @@ riserva o un’obiezione ad una riserva che siano anteriori alla conferma di que
 
 8
 
+Convenzione di Vienna
+
 0.111
 
-Conv. di Vienna
-
-4. Il ritiro di una riserva o di una obiezione ad una riserva deve essere formulato per
-iscritto.
+4. Il ritiro di una riserva o di una obiezione ad una riserva deve essere formulato
+per iscritto.
 
 Sezione 3
 Entrata in vigore dei trattati ed applicazione a titolo provvisorio
@@ -564,8 +557,10 @@ negoziati.
 2. In mancanza di tali disposizioni o di un tale accordo, un trattato entra in vigore
 quando sia stato accertato il consenso di tutti gli Stati che hanno partecipato ai
 negoziati ad essere vincolati dal trattato.
-3. Quando il consenso di uno Stato ad essere vincolato da un trattato sia stato accertato in una data posteriore all’entrata in vigore di detto trattato, esso, a meno che non
-sia disposto altrimenti, entra in vigore nei confronti di tale Stato in quella stessa data.
+3. Quando il consenso di uno Stato ad essere vincolato da un trattato sia stato
+accertato in una data posteriore all’entrata in vigore di detto trattato, esso, a meno
+che non sia disposto altrimenti, entra in vigore nei confronti di tale Stato in quella
+stessa data.
 4. Le disposizioni di un trattato che regolamentano l’autenticazione del testo,
 l’accertamento dei consenso degli Stati ad esserne vincolati, le modalità o la data
 della sua entrata in vigore, le riserve, le funzioni del depositario, nonché tutti gli altri
@@ -586,10 +581,10 @@ b)
 quando gli Stati che hanno partecipato ai negoziati avevano in qualche altro
 modo così convenuto.
 
-2. A meno che il trattato non disponga altrimenti o gli Stati che hanno partecipato ai
-negoziati non abbiano convenuto altrimenti, l’applicazione a titolo provvisorio di un
-trattato o di una parte di esso nei confronti di uno Stato viene a cessare qualora tale
-Stato notifichi agli altri Stati, fra i quali il trattato è applicato provvisoriamente,
+2. A meno che il trattato non disponga altrimenti o gli Stati che hanno partecipato
+ai negoziati non abbiano convenuto altrimenti, l’applicazione a titolo provvisorio di
+un trattato o di una parte di esso nei confronti di uno Stato viene a cessare qualora
+tale Stato notifichi agli altri Stati, fra i quali il trattato è applicato provvisoriamente,
 l’intenzione di non volerne diventare parte.
 
 9
@@ -645,9 +640,9 @@ misura in cui le sue disposizioni siano compatibili con quelle del trattato post
 
 10
 
-0.111
+Convenzione di Vienna
 
-Conv. di Vienna
+0.111
 
 4. Quando le parti di un trattato anteriore non sono tutte parti del trattato posteriore:
 a)
@@ -658,8 +653,7 @@ quella enunciata al paragrafo 3;
 b)
 
 nelle relazioni tra uno Stato parte di entrambi i trattati e uno Stato parte di
-uno solo dei due, il trattato del quale entrambi gli Stati sono parti regola i
-reciproci diritti ed obblighi.
+uno solo dei due, il trattato del quale entrambi gli Stati sono parti regola i reciproci diritti ed obblighi.
 
 5. Il paragrafo 4 si applica, senza pregiudizio delle disposizioni dell’articolo 41, di
 ogni problema relativo alla estinzione o alla sospensione dell’applicazione di un
@@ -679,17 +673,19 @@ attribuire ai termini del trattato nel loro contesto ed alla luce dei suo oggett
 suo scopo.
 2. Ai fini dell’interpretazione di un trattato, il contesto comprende, oltre al testo,
 preambolo e allegati inclusi:
+
+3.
+
 a)
 
-ogni accordo relativo al trattato e che sia intervenuto tra tutte le parti in
-occasione della sua conclusione;
+ogni accordo relativo al trattato e che sia intervenuto tra tutte le parti in occasione della sua conclusione;
 
 b)
 
 ogni strumento disposto da una o più parti in occasione della conclusione del
 trattato ed accettato dalle altre parti in quanto strumento relativo al trattato.
 
-3. Verrà tenuto conto, oltre che del contesto:
+Verrà tenuto conto, oltre che del contesto:
 a)
 
 di ogni accordo ulteriore intervenuto tra le parti circa l’interpretazione del
@@ -740,8 +736,8 @@ fra loro che, in caso di divergenza, prevarrà un determinato testo.
 2. La traduzione di un trattato in una lingua diversa da una di quelle nelle quali il
 testo è stato autenticato non sarà ritenuta testo autentico qualora il trattato non lo
 preveda o le parti non abbiano così convenuto.
-3. Si presume che i termini e le espressioni di un trattato abbiano lo stesso senso nei
-vari testi autentici.
+3. Si presume che i termini e le espressioni di un trattato abbiano lo stesso senso
+nei vari testi autentici.
 4. Ad eccezione del caso in cui un determinato testo prevalga in conformità del
 paragrafo 1, quando il confronto fra i testi autentici renda evidente una differenza di
 significato che l’applicazione degli articoli 31 e 32 non permette di eliminare, verrà
@@ -773,9 +769,9 @@ quando lo Stato terzo acconsente. Si presume che vi sia consenso fintanto che no
 esista una contraria indicazione, a meno che il trattato non preveda altrimenti.
 12
 
-0.111
+Convenzione di Vienna
 
-Conv. di Vienna
+0.111
 
 2. Uno Stato che eserciti un diritto in base al paragrafo 1, è tenuto a rispettare, per
 quanto riguarda l’esercizio del diritto stesso, le condizioni che sono previste dal
@@ -812,9 +808,9 @@ Art. 40
 
 Emendamento dei trattati multilaterali
 
-1. A meno che il trattato non disponga altrimenti, l’emendamento dei trattati multilaterali è regolato dai paragrafi seguenti.
-2. Ogni proposta tendente ad emendare un trattato multilaterale per quanto riguarda
-i rapporti fra tutte le sue parti, deve essere notificata a tutti gli Stati contraenti, e
+1. A meno che il trattato non disponga altrimenti, l’emendamento dei trattati
+multilaterali è regolato dai paragrafi seguenti.
+2. Ogni proposta tendente ad emendare un trattato multilaterale per quanto riguarda i rapporti fra tutte le sue parti, deve essere notificata a tutti gli Stati contraenti, e
 ciascuno di essi ha il diritto di prendere parte:
 a)
 
@@ -837,8 +833,8 @@ Diritto dei trattati
 4. L’accordo che reca emendamenti non vincola gli Stati che sono già parti del
 trattato e che non divengono parti di detto accordo; nei confronti di tali Stati si
 applica il comma b) dei paragrafo 4 dell’articolo 30.
-5. Ogni Stato che divenga parte del trattato dopo l’entrata in vigore dell’accordo che
-reca emendamenti, a meno che non abbia espresso una diversa intenzione, viene
+5. Ogni Stato che divenga parte del trattato dopo l’entrata in vigore dell’accordo
+che reca emendamenti, a meno che non abbia espresso una diversa intenzione, viene
 considerato come:
 a)
 
@@ -854,8 +850,8 @@ Art. 41
 Accordi aventi lo scopo di modificare trattati multilaterali soltanto
 nei rapporti fra alcune delle parti
 
-1. Due o più parti di un trattato multilaterale possono concludere un accordo avente
-lo scopo di modificare il trattato soltanto nei loro reciproci rapporti:
+1. Due o più parti di un trattato multilaterale possono concludere un accordo
+avente lo scopo di modificare il trattato soltanto nei loro reciproci rapporti:
 a)
 
 se la possibilità di una tale modifica è prevista dal trattato; o
@@ -868,7 +864,9 @@ derivanti dal trattato né l’adempimento dei loro obblighi; e
 ii) non verta su di una disposizione dalla quale non si possa derogare senza che vi sia una incompatibilità con effettiva realizzazione dell’oggetto
 e dello scopo dei trattato.
 
-2. A meno che, nel caso previsto dal comma a) del paragrafo 1, il trattato non preveda altrimenti, le parti in questione devono notificare alle altre parti la loro intenzione di concludere l’accordo e le modifiche che quest’ultimo reca al trattato.
+2. A meno che, nel caso previsto dal comma a) del paragrafo 1, il trattato non
+preveda altrimenti, le parti in questione devono notificare alle altre parti la loro
+intenzione di concludere l’accordo e le modifiche che quest’ultimo reca al trattato.
 
 Parte V
 Nullità, estinzione e sospensione dell’applicazione dei trattati
@@ -885,11 +883,11 @@ aver luogo che in applicazione delle disposizioni del trattato o della presente 
 
 14
 
+Convenzione di Vienna
+
+Articolo 43
+
 0.111
-
-Conv. di Vienna
-
-Art. 43
 
 Obblighi imposti dal diritto internazionale indipendentemente
 dai trattati
@@ -900,18 +898,19 @@ della presente convenzione od alle disposizioni del trattato, non pregiudicano i
 alcun modo il dovere di uno Stato di adempiere ogni obbligo che sia enunciato nel
 trattato, al quale sia soggetto in base al diritto internazionale indipendentemente dal
 trattato stesso.
-Art. 44
+Articolo 44
 
 Scindibilità delle disposizioni di un trattato
 
 1. Il diritto di una parte, previsto nel trattato o derivante dall’articolo 56, di denunciare il trattato, di ritirarsi da esso o di sospenderne l’applicazione, non può essere
 esercitato che nei confronti del trattato stesso nel suo insieme, a meno che
 quest’ultimo non disponga o le parti non convengano altrimenti.
-2. Un motivo di nullità o di estinzione di un trattato, o di ritiro di una delle parti o di
-sospensione dell’applicazione del trattato, riconosciuto ai sensi della presente convenzione, non può essere invocato che nei confronti del trattato nel suo insieme,
+2. Un motivo di nullità o di estinzione di un trattato, o di ritiro di una delle parti o
+di sospensione dell’applicazione del trattato, riconosciuto ai sensi della presente
+convenzione, non può essere invocato che nei confronti del trattato nel suo insieme,
 fatte salve le condizioni previste dai paragrafi seguenti o dall’articolo 60.
 3. Se il motivo in questione si riferisce soltanto ad alcune clausole particolari, esso
-può essere invocato nei confronti di quelle sole clausole quando:4
+non può essere invocato nei confronti di quelle sole clausole quando:
 a)
 
 tali clausole si possano scindere dal resto del trattato per quanto attiene alla
@@ -920,9 +919,9 @@ loro esecuzione;
 b)
 
 risulti dal trattato o sia altrimenti accertato che l’accettazione delle suddette
-clausole non abbia costituito per l’altra parte o per le altre parti del trattato
-una base essenziale del loro consenso ad essere vincolate dal trattato nel suo
-insieme; e5
+clausole abbia costituito per l’altra parte o per le altre parti del trattato, la
+base essenziale del loro consenso ad essere vincolate dal trattato nel suo
+insieme; e
 
 c)
 
@@ -942,26 +941,18 @@ Uno Stato non può più invocare una causa di nullità di un trattato o un motiv
 porre termine ad esso, di ritirarsi dal trattato o di sospenderne l’applicazione in base
 agli articoli da 46 a 50 od agli articoli 60 e 62 se, dopo essere venuto a conoscenza
 dei fatti, tale Stato:
-4
-5
+a)
 
-RU 2011 3783
-RU 2011 3783
-
+abbia esplicitamente accettato di considerare che, a seconda del caso, il trattato sia o valido, o in vigore, od ancora applicabile; o
 15
 
 0.111
 
 Diritto dei trattati
 
-a)
-
-abbia esplicitamente accettato di considerare che, a seconda del caso, il trattato sia o valido, o in vigore, od ancora applicabile; o
-
 b)
 
-debba, a motivo della propria condotta, essere considerato come avente
-accettato, a seconda del caso, la validità del trattato o il suo mantenimento in
+debba, a motivo della propria condotta, essere considerato come avente accettato, a seconda del caso, la validità del trattato o il suo mantenimento in
 vigore o in applicazione.
 
 Sezione 2
@@ -1002,20 +993,19 @@ ad essere vincolato dal trattato.
 condotta a tale errore o quando le circostanze siano state tali che esso avrebbe dovuto essere a conoscenza della possibilità di un errore.
 3. Un errore che riguardi soltanto il modo in cui il testo di un trattato è redatto non
 ne pregiudica la validità; in tal caso viene applicato l’articolo 79.
-
-16
-
-0.111
-
-Conv. di Vienna
-
 Art. 49
 
 Dolo
 
 Ove uno Stato sia stato spinto a concludere un trattato dalla condotta fraudolenta di
 un altro Stato che ha partecipato ai negoziati, esso può invocare il dolo come suscettibile di viziare il proprio consenso ad essere vincolato dal trattato.
+16
+
+Convenzione di Vienna
+
 Art. 50
+
+0.111
 
 Corruzione del rappresentante di uno Stato
 
@@ -1066,6 +1056,7 @@ b)
 
 in ogni momento, con il consenso di tutte le parti, previa consultazione degli
 altri Stati contraenti.
+
 17
 
 0.111
@@ -1121,9 +1112,6 @@ con l’accordo fra alcune delle parti
 
 1. Due o più parti di un trattato multilaterale possono concludere un accordo che
 abbia lo scopo di sospendere l’applicazione delle disposizioni del trattato temporaneamente e soltanto tra di loro:
-
-18
-
 a)
 
 qualora la possibilità di una tale sospensione sia prevista dal trattato; o
@@ -1137,12 +1125,15 @@ non rechi pregiudizio né al godimento dei diritti previsti dal trattato per
 altre parti né all’adempimento dei loro obblighi; e
 ii) non sia incompatibile con l’oggetto e lo scopo del trattato.
 
-0.111
-
-Conv. di Vienna
-
 2. Ove, nel caso previsto al comma a) del paragrafo 1, il trattato non disponga
 altrimenti, le parti in questione dovranno notificare alle altre parti la loro intenzione
+
+18
+
+Convenzione di Vienna
+
+0.111
+
 di concludere l’accordo e le disposizioni del trattato delle quali intendono sospendere l’applicazione.
 Art. 59
 
@@ -1161,8 +1152,8 @@ se le disposizioni del trattato successivo sono incompatibili con quelle dei
 trattato precedente in modo tale che non sia possibile applicare due trattati
 contemporaneamente.
 
-2. Il trattato precedente viene considerato semplicemente sospeso quando risulti dal
-trattato successivo o sia in altro modo accertato che questa era l’intenzione delle
+2. Il trattato precedente viene considerato semplicemente sospeso quando risulti
+dal trattato successivo o sia in altro modo accertato che questa era l’intenzione delle
 parti.
 Art. 60
 
@@ -1174,29 +1165,37 @@ autorizza l’altra parte a invocare la violazione come motivo per porre termine
 trattato o sospenderne completamente o parzialmente l’applicazione.
 2. Una sostanziale violazione di un trattato multilaterale da parte di una delle parti
 autorizza:
+
+3.
+
 a)
 
 le altre parti, che agiscono di comune accordo, a sospenderne completamente
 o parzialmente l’applicazione o a porvi termine:
-i) sia nelle relazioni fra di loro e lo Stato autore della violazione;
+i)
+sia nelle relazioni fra di loro e lo Stato autore della violazione;
 ii) che fra tutte le parti;
 
 b)
 
-una parte particolarmente danneggiata dalla violazione, ad invocare detta violazione come motivo di sospensione dell’applicazione completa o parziale
-del trattato nelle relazioni fra di essa e lo Stato autore della violazione;
+una parte particolarmente danneggiata dalla violazione, ad invocare detta
+violazione come motivo di sospensione dell’applicazione completa o parziale del trattato nelle relazioni fra di essa e lo Stato autore della violazione;
 
 c)
 
 qualsiasi parte diversa dallo Stato autore della violazione, ad invocare la violazione come motivo per sospendere l’applicazione dei trattato completamente o parzialmente per quanto la riguarda, se detto trattato è di natura tale
-che una violazione sostanziale delle disposizioni compiuta da una parte
-modifichi radicalmente la situazione di ciascuna delle parti relativamente al
+che una violazione sostanziale delle disposizioni compiuta da una parte modifichi radicalmente la situazione di ciascuna delle parti relativamente al
 successivo adempimento dei propri obblighi in base al trattato.
 
-3. Ai fini dei presente articolo, per violazione sostanziale di un trattato si intende:
+Ai fini dei presente articolo, per violazione sostanziale di un trattato si intende:
 a)
 
 un rifiuto del trattato che non sia autorizzato dalla presente convenzione; o
+
+b)
+
+la violazione di una disposizione essenziale per la realizzazione dell’oggetto
+o dello scopo del trattato.
 
 19
 
@@ -1204,13 +1203,8 @@ un rifiuto del trattato che non sia autorizzato dalla presente convenzione; o
 
 Diritto dei trattati
 
-b)
-
-la violazione di una disposizione essenziale per la realizzazione dell’oggetto
-o dello scopo del trattato.
-
-4. I paragrafi precedenti non pregiudicano nessuna delle disposizioni del trattato che
-si possa applicare in caso di violazione.
+4. I paragrafi precedenti non pregiudicano nessuna delle disposizioni del trattato
+che si possa applicare in caso di violazione.
 5. I paragrafi da 1 a 3 non si applicano alle disposizioni riguardanti la protezione
 della persona umana che sono contenute nei trattati di carattere umanitario ed in
 particolare non si applicano alle disposizioni che escludono ogni forma di rappresaglia esercitata nei confronti di persone che sono protette dai summenzionati
@@ -1262,13 +1256,14 @@ internazionale nei confronti di qualunque altro Stato che sia parte del trattato
 mutamento delle circostanze quale motivo per porre termine ad un trattato o per
 ritirarsi da questo, essa può anche invocarla soltanto per sospendere l’applicazione
 del trattato.
+
 20
 
-0.111
-
-Conv. di Vienna
+Convenzione di Vienna
 
 Art. 63
+
+0.111
 
 Rottura delle relazioni diplomatiche o consolari
 
@@ -1302,12 +1297,12 @@ dall’articolo 67 il provvedimento che ha deciso di adottare.
 3. Qualora tuttavia un’altra parte avesse sollevato obiezione, le parti dovranno
 cercare una soluzione facendo uso dei mezzi indicati nell’articolo 33 della Carta
 delle Nazioni Unite.
-4. Nulla di quanto contenuto nei precedenti paragrafi è suscettibile di ledere i diritti
-o gli obblighi delle parti che derivino da qualsiasi disposizione in vigore tra di loro
-circa la composizione delle controversie.
-5. Fatte salve le disposizioni dell’articolo 45, il fatto che uno Stato non abbia inviato
-la notifica prescritta dal paragrafo 1 non impedisce di redigere detta notifica in
-risposta ad un’altra parte che chieda l’esecuzione del trattato o che ne adduca la
+4. Nulla di quanto contenuto nei precedenti paragrafi è suscettibile di ledere i
+diritti o gli obblighi delle parti che derivino da qualsiasi disposizione in vigore tra di
+loro circa la composizione delle controversie.
+5. Fatte salve le disposizioni dell’articolo 45, il fatto che uno Stato non abbia
+inviato la notifica prescritta dal paragrafo 1 non impedisce di redigere detta notifica
+in risposta ad un’altra parte che chieda l’esecuzione del trattato o che ne adduca la
 violazione.
 Art. 66
 
@@ -1343,13 +1338,16 @@ Strumenti aventi lo scopo di dichiarare la nullità di un trattato,
 di porvi termine, di effettuarne il ritiro o di sospenderne
 l’applicazione.
 
-1. La notifica prevista al paragrafo 1 dell’articolo 65 deve essere fatta per iscritto.
-2. Qualsiasi atto che dichiari la nullità di un trattato, vi ponga termine o attui il ritiro
-o la sospensione dell’applicazione di un trattato in base alle disposizioni in esso
-contenute o in base alle disposizioni dei paragrafi 2 e 3 dell’articolo 65, deve essere
-redatto in uno strumento comunicato alle altre parti. Se lo strumento non è firmato
-dal Capo dello Stato, dal Capo del Governo o dal Ministro degli affari esteri, il
-rappresentante dello Stato che fa la comunicazione può essere invitato ad esibire i
+1.
+
+La notifica prevista al paragrafo 1 dell’articolo 65 deve essere fatta per iscritto.
+
+2. Qualsiasi atto che dichiari la nullità di un trattato, vi ponga termine o attui il
+ritiro o la sospensione dell’applicazione di un trattato in base alle disposizioni in
+esso contenute o in base alle disposizioni dei paragrafi 2 e 3 dell’articolo 65, deve
+essere redatto in uno strumento comunicato alle altre parti. Se lo strumento non è
+firmato dal Capo dello Stato, dal Capo del Governo o dal Ministro degli affari esteri,
+il rappresentante dello Stato che fa la comunicazione può essere invitato ad esibire i
 suoi pieni poteri.
 Art. 68
 
@@ -1368,10 +1366,11 @@ Conseguenze della nullità di un trattato
 
 1. Un trattato la cui nullità sia stata accertata in base alla presente convenzione è
 nullo. Le disposizioni di un trattato nullo non hanno valore giuridico.
-2. Qualora, tuttavia, degli atti siano stati compiuti in base ad un tale trattato:
+2.
 
 22
 
+Qualora, tuttavia, degli atti siano stati compiuti in base ad un tale trattato:
 a)
 
 qualsiasi parte può chiedere ad ogni altra parte di accertare, per quanto possibile, la situazione che sarebbe esistita nelle loro reciproche relazioni se tali
@@ -1382,20 +1381,21 @@ b)
 gli atti compiuti in buona fede prima che venisse invocata la nullità non sono
 resi illeciti per il solo fatto della nullità del trattato.
 
-0.111
+Convenzione di Vienna
 
-Conv. di Vienna
+0.111
 
 3. Nei casi di cui agli articoli 49 e 50, 51 o 52, il paragrafo 2 non si applica nei
 confronti della parte cui è imputabile il dolo, l’atto di corruzione o la violenza.
-4. Nei casi in cui il consenso di un particolare Stato ad essere vincolato da un trattato multilaterale sia infirmato, le norme precedenti si applicano nelle relazioni fra il
-detto Stato e le parti dei trattato.
+4. Nei casi in cui il consenso di un particolare Stato ad essere vincolato da un
+trattato multilaterale sia infirmato, le norme precedenti si applicano nelle relazioni
+fra il detto Stato e le parti dei trattato.
 Art. 70
 
 Conseguenze dell’estinzione di un trattato
 
-1. A meno che il trattato non disponga altrimenti o le parti non convengano altrimenti, la cessazione di un trattato in base alle disposizioni in esso contenute o in
-base alla presente convenzione:
+1. A meno che il trattato non disponga altrimenti o le parti non convengano altrimenti, la cessazione di un trattato in base alle disposizioni in esso contenute o in base
+alla presente convenzione:
 a)
 
 libera le parti dall’obbligo di continuare a dare esecuzione al trattato;
@@ -1417,8 +1417,7 @@ l. Nel caso di un trattato che sia nullo in base all’articolo 53, le parti son
 a)
 
 ad eliminare, per quanto possibile, le conseguenze di ogni atto compiuto in
-base ad una disposizione che sia in contrasto con la norma imperativa di
-diritto internazionale generale; e
+base ad una disposizione che sia in contrasto con la norma imperativa di diritto internazionale generale; e
 
 b)
 
@@ -1503,16 +1502,16 @@ fatto che un trattato non sia entrato in vigore tra alcune delle parti o che vi 
 divergenza tra uno Stato ed il depositario circa l’esercizio delle funzioni di quest’ultimo non deve influire su tale obbligo.
 24
 
-0.111
-
-Conv. di Vienna
+Convenzione di Vienna
 
 Art. 77
 
+0.111
+
 Funzioni dei depositari
 
-1. Le funzioni di un depositario, a meno che il trattato non disponga altrimenti o non
-sia altrimenti convenuto dagli Stati, sono le seguenti:
+1. Le funzioni di un depositario, a meno che il trattato non disponga altrimenti o
+non sia altrimenti convenuto dagli Stati, sono le seguenti:
 a)
 
 assicurare la custodia del testo originale dei trattato e dei pieni poteri che gli
@@ -1521,8 +1520,7 @@ verranno consegnati;
 b)
 
 preparare delle copie certificate conformi al testo originale e tutti gli altri
-testi in altre lingue che possono essere richiesti nel trattato, e comunicarli
-alle parti del trattato ed agli Stati che possono diventare parti del trattato;
+testi in altre lingue che possono essere richiesti nel trattato, e comunicarli alle parti del trattato ed agli Stati che possono diventare parti del trattato;
 
 c)
 
@@ -1530,8 +1528,8 @@ ricevere tutte le firme apposte al trattato, ricevere e custodire tutti gli stru
 
 d)
 
-verificare se tutte le firme, tutti gli strumenti, tutte le notifiche o tutte le
-comunicazioni relative al trattato sono in buona e debita forma e, ove occorra, sottoporre la questione all’attenzione dello Stato interessato;
+verificare se tutte le firme, tutti gli strumenti, tutte le notifiche o tutte le comunicazioni relative al trattato sono in buona e debita forma e, ove occorra,
+sottoporre la questione all’attenzione dello Stato interessato;
 
 e)
 
@@ -1575,18 +1573,18 @@ non si ritiene che sia stata fatta dallo Stato in questione che a partire dal
 momento del suo ricevimento da parte dello Stato al quale è stata trasmessa
 o, se del caso, da parte del depositario;
 
+c)
+
+se viene trasmessa ad un depositario, non viene considerata come ricevuta
+dallo Stato al quale è destinata che a partire dal momento in cui tale Stato
+
 25
 
 0.111
 
 Diritto dei trattati
 
-c)
-
-se viene trasmessa ad un depositario, non viene considerata come ricevuta
-dallo Stato al quale è destinata che a partire dal momento in cui tale Stato
 avrà ricevuto dal depositario l’informazione prevista al comma e) del paragrafo 1 dell’articolo 77.
-
 Art. 79
 
 Correzione degli errori contenuti nei testi o nelle copie certificate
@@ -1627,8 +1625,7 @@ e agli Stati contraenti.
 3. Le norme di cui ai paragrafi 1 e 2 si applicano del pari quando un testo sia stato
 autenticato in due o più lingue ed esista una discordanza che gli Stati firmatari e gli
 Stati contraenti convengano debba essere corretta.
-4. Il testo corretto sostituisce, ab initio, il testo errato, a meno che gli Stati firmatari
-e gli Stati contraenti non decidano altrimenti.
+4. Il testo corretto sostituisce, ab initio, il testo errato, a meno che gli Stati firmatari e gli Stati contraenti non decidano altrimenti.
 5. La correzione del testo di un trattato che sia stato registrato viene notificata al
 Segretariato dell’Organizzazione delle Nazioni Unite.
 6. Quando venga rilevato un errore in una copia certificata conforme di un trattato,
@@ -1638,15 +1635,18 @@ Art. 80
 
 Registrazione e pubblicazione dei trattati
 
-1. Dopo la loro entrata in vigore, i trattati vengono trasmessi al Segretariato dell’Organizzazione delle Nazioni Unite perché siano, a seconda dei casi, registrati, classificati o iscritti al repertorio, nonché pubblicati.
+1. Dopo la loro entrata in vigore, i trattati vengono trasmessi al Segretariato
+dell’Organizzazione delle Nazioni Unite perché siano, a seconda dei casi, registrati,
+classificati o iscritti al repertorio, nonché pubblicati.
+
 26
+
+Convenzione di Vienna
 
 0.111
 
-Conv. di Vienna
-
-2. La designazione di un depositario autorizza quest’ultimo a compiere gli atti di cui
-al paragrafo precedente.
+2. La designazione di un depositario autorizza quest’ultimo a compiere gli atti di
+cui al paragrafo precedente.
 
 Parte VIII
 Disposizioni finali
@@ -1656,8 +1656,7 @@ Firma
 
 La presente convenzione sarà aperta alla firma di tutti gli Stati membri dell’Organizzazione delle Nazioni Unite o di un istituto specializzato o dell’Agenzia internazionale dell’energia atomica, nonché di tutti gli Stati parti dello Statuto della Corte
 internazionale di giustizia e di ogni altro Stato che sia invitato dall’Assemblea generale delle Nazioni Unite a diventare parte della convenzione, nel modo seguente:
-sino al 30 novembre 1969 presso il Ministero federale degli affari esteri della
-Repubblica di Austria ed in seguito sino al 30 aprile 1970 presso la Sede dell’Organizzazione delle Nazioni Unite a New York.
+sino al 30 novembre 1969 presso il Ministero federale degli affari esteri della Repubblica di Austria ed in seguito sino al 30 aprile 1970 presso la Sede dell’Organizzazione delle Nazioni Unite a New York.
 Art. 82
 
 Ratifica
@@ -1688,30 +1687,26 @@ Testi autentici
 L’originale della presente convenzione, i cui testi inglese, cinese, spagnolo, francese
 e russo sono ugualmente autentici, sarà depositata presso il Segretario generale delle
 Nazioni Unite.
+In fede di che, i sottoscritti plenipotenziari, debitamente autorizzati dai rispettivi
+Governi, hanno firmato la presente convenzione.
 
 27
 
 0.111
-
-Diritto dei trattati
-
-In fede di che, i sottoscritti plenipotenziari, debitamente autorizzati dai rispettivi
-Governi, hanno firmato la presente convenzione.
 Fatto a Vienna, il ventitré maggio millenovecentosessantanove.
 (Seguono le firme)
 
 28
 
-Conv. di Vienna
+Diritto dei trattati
+
+Convenzione di Vienna
 
 0.111
 Allegato
 
-1. Il Segretario generale delle Nazioni Unite redige e conserva una lista di conciliatori composta da giuristi qualificati. A tale scopo, ogni Stato, membro dell’Organizzazione delle Nazioni Unite o parte della presente convenzione è invitato a designare
-due conciliatori, e i nomi delle persone in tal modo designate formeranno la lista. La
-designazione dei conciliatori, compresi coloro che sono designati per coprire un
-posto vacante, viene fatta per un periodo di cinque anni che potrà essere rinnovato.
-Allo spirare del periodo per il quale saranno stati designati, i conciliatori continueranno ad esercitare le funzioni per le quali saranno stati scelti in base al paragrafo
+1. Il Segretario generale delle Nazioni Unite redige e conserva una lista di conciliatori composta da giuristi qualificati. A tale scopo, ogni Stato, membro dell’Organizzazione delle Nazioni Unite o parte della presente convenzione è invitato a designare due conciliatori, e i nomi delle persone in tal modo designate formeranno la
+lista. La designazione dei conciliatori, compresi coloro che sono designati per coprire un posto vacante, viene fatta per un periodo di cinque anni che potrà essere rinnovato. Allo spirare del periodo per il quale saranno stati designati, i conciliatori continueranno ad esercitare le funzioni per le quali saranno stati scelti in base al paragrafo
 seguente.
 2. Quando viene sottoposta una richiesta al Segretario generale, in base all’articolo 66, il Segretario generale sottopone la controversia ad una Commissione di
 conciliazione composta come segue:
@@ -1754,10 +1749,11 @@ Diritto dei trattati
 
 5. La Commissione ascolta le parti, esamina le richieste e le obiezioni e rivolge
 delle proposte alle parti allo scopo di aiutarle a giungere ad una composizione amichevole della controversia.
-6. La Commissione redige un rapporto entro i dodici mesi successivi alla sua costituzione. Detto rapporto viene depositato presso il Segretario generale e comunicato
-alle parti della controversia. Il rapporto della Commissione, ivi inclusa ogni conclusione contenuta in esso riguardante i fatti o i problemi legali, non è vincolante per le
-parti e non avrà altro carattere che quello di raccomandazioni sottoposte allo studio
-delle parti allo scopo di facilitare una amichevole composizione della controversia.
+6. La Commissione redige un rapporto entro i dodici mesi successivi alla sua
+costituzione. Detto rapporto viene depositato presso il Segretario generale e comunicato alle parti della controversia. Il rapporto della Commissione, ivi inclusa ogni
+conclusione contenuta in esso riguardante i fatti o i problemi legali, non è vincolante
+per le parti e non avrà altro carattere che quello di raccomandazioni sottoposte allo
+studio delle parti allo scopo di facilitare una amichevole composizione della controversia.
 7. Il Segretario generale fornisce alla Commissione l’assistenza e le facilitazioni di
 cui possa aver bisogno. Le spese della Commissione sono a carico dell’Organizzazione delle Nazioni Unite.
 
@@ -1765,9 +1761,9 @@ cui possa aver bisogno. Le spese della Commissione sono a carico dell’Organizz
 
 0.111
 
-Conv. di Vienna
+Convenzione di Vienna
 
-Campo d'applicazione il 4 marzo 20096
+Campo d’applicazione della convenzione il 18 settembre 2003
 Stati partecipanti
 
 Ratifica
@@ -1776,23 +1772,18 @@ Dichiarazione di
 successione (S)
 
 Albania
-Algeria* **
-Andorra
+Algeria*
 Arabia Saudita*
 Argentina*
-Armenia*
 Australia
-Austria**
+Austria*
 Barbados
 Belarus*
-Belgio*
 Bosnia e Erzegovina
-Bulgaria
-Burkina Faso
+Bulgaria*
 Camerun
-Canada* **
-Ceca, Repubblica
-Cile* **
+Canada*
+Cile*
 Cina*
 Cipro
 Colombia*
@@ -1802,35 +1793,38 @@ Corea (Sud)
 Costa Rica*
 Croazia
 Cuba*
-Danimarca* **
-Ecuador*
-Egitto**
+Danimarca*
+Egitto*
 Estonia
 Filippine
-Finlandia* **
-Gabon
+Finlandia*
 Georgia
-Germania* **
+Germania*
 Giamaica
-Giappone**
+Giappone*
+Grecia
+Guatemala*
+Haiti
+Honduras
+Italia
+Kazakstan
+Kirghizistan
+Kuwait
+Laos
+Lesotho
 
 27 giugno
 8 novembre
-5 aprile
 14 aprile
 5 dicembre
-17 maggio
 13 giugno
 30 aprile
 24 giugno
 1° maggio
 1° settembre
-1° settembre
 21 aprile
-25 maggio
 23 ottobre
 14 ottobre
-22 febbraio
 9 aprile
 3 settembre
 28 dicembre
@@ -1843,37 +1837,38 @@ Giappone**
 9 settembre
 1° giugno
 11 febbraio
-11 febbraio
 21 ottobre
 15 novembre
 19 agosto
-5 novembre
 8 giugno
 21 luglio
 28 luglio
 2 luglio
-
-6
+30 ottobre
+21 luglio
+25 agosto
+20 settembre
+25 luglio
+5 gennaio
+11 maggio
+11 novembre
+31 marzo
+3 marzo
 
 Entrata in vigore
 
 2001 A
 1988 A
-2004 A
 2003 A
 1972
-2005 A
 1974 A
 1979 A
 1971
 1986 A
-1992 A
 1993 S
 1987 A
-2006 A
 1991 A
 1970 A
-1993 S
 1981
 1997 A
 1976 A
@@ -1885,34 +1880,37 @@ Entrata in vigore
 1992 S
 1998 A
 1976
-2005
 1982 A
 1991 A
 1972
 1977
-2004 A
 1995 A
 1987
 1970
 1981 A
+1974 A
+1997
+1980 A
+1979
+1974
+1994 A
+1999 A
+1975 A
+1998 A
+1972 A
 
 27 luglio
 8 dicembre
-5 maggio
 14 maggio
 27 gennaio
-16 giugno
 27 gennaio
 27 gennaio
 27 gennaio
 31 maggio
-1° ottobre
 6 marzo
 21 maggio
-24 giugno
 22 novembre
 27 gennaio
-1° gennaio
 9 maggio
 3 ottobre
 27 gennaio
@@ -1925,33 +1923,36 @@ Entrata in vigore
 9 ottobre
 27 gennaio
 13 marzo
-13 marzo
 20 novembre
 27 gennaio
 27 gennaio
-5 dicembre
 8 luglio
 20 agosto
 27 gennaio
 1° agosto
+27 gennaio
+20 agosto
+24 settembre
+27 gennaio
+27 gennaio
+4 febbraio
+10 giugno
+27 gennaio
+30 aprile
+27 gennaio
 
 2001
 1988
-2004
 2003
 1980
-2005
 1980
 1980
 1980
 1986
 1992
-1992
 1987
-2006
 1991
 1980
-1993
 1981
 1997
 1980
@@ -1963,20 +1964,24 @@ Entrata in vigore
 1991
 1998
 1980
-2005
 1982
 1991
 1980
 1980
-2004
 1995
 1987
 1980
 1981
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
+1980
+1997
+1980
+1980
+1980
+1994
+1999
+1980
+1998
+1980
 31
 
 0.111
@@ -1990,82 +1995,65 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Grecia
-Guatemala*
-Guinea
-Guyana
-Haiti
-Honduras
-Irlanda
-Italia
-Kazakstan
-Kirghizistan
-Kiribati
-Kuwait
-Laos
-Lesotho
 Lettonia
 Liberia
-Libia
 Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
 Malawi
 Malaysia
-Maldive
 Mali
 Marocco*
 Maurizio
 Messico
 Moldova
 Mongolia*
-Montenegro
 Mozambico
 Myanmar
 Nauru
 Niger
 Nigeria
-Nuova Zelanda**
+Nuova Zelanda*
 Oman*
-Paesi Bassi* **
+Paesi Bassi*
 Panama
 Paraguay
 Perù*
 Polonia
-Portogallo*
+Regno Unito*
+Rep. Centrafricana
+Repubblica Ceca
+Ruanda
+Russia*
+Saint Vincent e Grenadine
+Salomone, Isole
+Santa Sede
+Senegal
+Serbia e Montenegro
+Siria*
+Slovacchia
+Slovenia
+Spagna*
+Sudan
+Suriname
+Svezia*
+Svizzera
 
-30 ottobre
-21 luglio
-16 settembre
-15 settembre
-25 agosto
-20 settembre
-7 agosto
-25 luglio
-5 gennaio
-11 maggio
-15 settembre
-11 novembre
-31 marzo
-3 marzo
 4 maggio
 29 agosto
-22 dicembre
 8 febbraio
 15 gennaio
 25 maggio
 8 luglio
 23 agosto
 27 luglio
-14 settembre
 31 agosto
 26 settembre
 18 gennaio
 25 settembre
 26 gennaio
 16 maggio
-23 ottobre
 8 maggio
 16 settembre
 5 maggio
@@ -2078,188 +2066,9 @@ Portogallo*
 3 febbraio
 14 settembre
 2 luglio
-6 febbraio
-
-32
-
-Entrata in vigore
-
-1974 A
-1997
-2005 A
-2005
-1980 A
-1979
-2006 A
-1974
-1994 A
-1999 A
-2005 A
-1975 A
-1998 A
-1972 A
-1993 A
-1985
-2008 A
-1990 A
-1992 A
-2003
-1999 S
-1983 A
-1994 A
-2005 A
-1998 A
-1972
-1973 A
-1974
-1993 A
-1988 A
-2006 S
-2001 A
-1998 A
-1978 A
-1971 A
-1969
-1971
-1990 A
-1985 A
-1980 A
-1972 A
-2000
-1990 A
-2004 A
-
-27 gennaio
-20 agosto
-16 ottobre
-15 ottobre
-24 settembre
-27 gennaio
-6 settembre
-27 gennaio
-4 febbraio
-10 giugno
-15 ottobre
-27 gennaio
-30 aprile
-27 gennaio
-3 giugno
-28 settembre
-21 gennaio
-10 marzo
-14 febbraio
-22 giugno
-17 novembre
-22 settembre
-26 agosto
-14 ottobre
-30 settembre
-27 gennaio
-27 gennaio
-27 gennaio
-25 febbraio
-15 giugno
-3 giugno
-7 giugno
-16 ottobre
-27 gennaio
-27 gennaio
-27 gennaio
-27 gennaio
-17 novembre
-9 maggio
-27 agosto
-27 gennaio
-14 ottobre
-1° agosto
-7 marzo
-
-1980
-1997
-2005
-2005
-1980
-1980
-2006
-1980
-1994
-1999
-2005
-1980
-1998
-1980
-1993
-1985
-2009
-1990
-1992
-2003
-1991
-1983
-1994
-2005
-1998
-1980
-1980
-1980
-1993
-1988
-2006
-2001
-1998
-1980
-1980
-1980
-1980
-1990
-1985
-1980
-1980
-2000
-1990
-2004
-
-0.111
-
-Conv. di Vienna
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Regno Unito* **
-Rep. Centrafricana
-Ruanda
-Russia*
-Saint Vincent e Grenadine
-Salomone, Isole
-Santa Sede
-Senegal
-Serbia
-Siria*
-Slovacchia
-Slovenia
-Spagna*
-Sudan
-Suriname
-Svezia**
-Svizzera
-Tagikistan
-Tanzania*
-Togo
-Tunisia*
-Turkmenistan
-Ucraina*
-Ungheria*
-Uruguay
-Uzbekistan
-Vietnam*
-
 25 giugno
 10 dicembre
+22 febbraio
 3 gennaio
 29 aprile
 27 aprile
@@ -2275,24 +2084,40 @@ Vietnam*
 31 gennaio
 4 febbraio
 7 maggio
-6 maggio
-12 aprile
-28 dicembre
-23 giugno
-4 gennaio
-14 maggio
-19 giugno
-5 marzo
-12 luglio
-10 ottobre
 
-*
-**
+32
 
 Entrata in vigore
 
+1993 A
+1985
+1990 A
+1992 A
+2003
+1999 S
+1983 A
+1994 A
+1998 A
+1972
+1973 A
+1974
+1993 A
+1988 A
+2001 A
+1998 A
+1978 A
+1971 A
+1969
+1971
+1990 A
+1985 A
+1980 A
+1972 A
+2000
+1990 A
 1971
 1971 A
+1993 S
 1980 A
 1986 A
 1999 A
@@ -2308,19 +2133,36 @@ Entrata in vigore
 1991 A
 1975
 1990 A
-1996 A
-1976 A
-1979 A
-1971 A
-1996 A
-1986 A
-1987 A
-1982
-1995 A
-2001 A
 
+3 giugno
+28 settembre
+10 marzo
+14 febbraio
+22 giugno
+17 novembre
+22 settembre
+26 agosto
+30 settembre
 27 gennaio
 27 gennaio
+27 gennaio
+25 febbraio
+15 giugno
+7 giugno
+16 ottobre
+27 gennaio
+27 gennaio
+27 gennaio
+27 gennaio
+17 novembre
+9 maggio
+27 agosto
+27 gennaio
+14 ottobre
+1° agosto
+27 gennaio
+27 gennaio
+1° gennaio
 2 febbraio
 29 maggio
 27 maggio
@@ -2336,19 +2178,36 @@ Entrata in vigore
 2 marzo
 27 gennaio
 6 giugno
-5 giugno
-27 gennaio
-27 gennaio
-27 gennaio
-3 febbraio
-13 giugno
-19 luglio
-4 aprile
-11 agosto
-9 novembre
 
+1993
+1985
+1990
+1992
+2003
+1991
+1983
+1994
+1998
 1980
 1980
+1980
+1993
+1988
+2001
+1998
+1980
+1980
+1980
+1980
+1990
+1985
+1980
+1980
+2000
+1990
+1980
+1980
+1993
 1980
 1986
 1999
@@ -2364,6 +2223,66 @@ Entrata in vigore
 1991
 1980
 1990
+
+0.111
+
+Convenzione di Vienna
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Tagikistan
+Tanzania*
+Togo
+Tunisia*
+Turkmenistan
+Ucraina*
+Ungheria*
+Uruguay
+Uzbekistan
+Vietnam*
+
+6 maggio
+12 aprile
+28 dicembre
+23 giugno
+4 gennaio
+14 maggio
+19 giugno
+5 marzo
+12 luglio
+10 ottobre
+
+*
+
+Entrata in vigore
+
+1996 A
+1976 A
+1979 A
+1971 A
+1996 A
+1986 A
+1987 A
+1982
+1995 A
+2001 A
+
+5 giugno
+27 gennaio
+27 gennaio
+27 gennaio
+3 febbraio
+13 giugno
+19 luglio
+4 aprile
+11 agosto
+9 novembre
+
 1996
 1980
 1980
@@ -2375,12 +2294,10 @@ Entrata in vigore
 1995
 2001
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni, non sono pubblicate nella RU. Il testo, in
-francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
-Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi francese e
+inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
+Unite: http://untreaty.un.org/ o ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 33
 
