@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2003-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20030610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20030610-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 10. Juni 2003)
+vom 14. Juni 2002 (Stand am 30. Dezember 2003)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
@@ -23,7 +23,6 @@ gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
 und auf die Artikel 3 Absätze 1 und 2, 7 Absatz 4, 9 Absatz 4, 11 Absatz 3 und 31
 Absatz 1 der Verordnung vom 14. Juni 20022 über Fernmeldeanlagen (FAV),
 verordnet:
-
 Art. 1
 
 Grundlegende Anforderungen und Schnittstellen
@@ -31,9 +30,11 @@ Grundlegende Anforderungen und Schnittstellen
 1 Die im Sinne von Artikel 7 FAV anwendbaren grundlegenden Anforderungen und
 
 die betroffenen Fernmeldeanlagen oder Anlagenklassen sind in Anhang 1 aufgeführt.
-2 Die vorgeschriebenen Schnittstellen gemäss Artikel 3 FAV sind in Anhang 2 auf-
+2 Die
 
-geführt.
+vorgeschriebenen Schnittstellen gemäss Artikel 3 FAV sind in Anhang 2
+aufgeführt.
+
 3 Die Vorschriften betreffend die Lage der vorgeschriebenen Schnittstellen sind in
 
 Anhang 1 der Verordnung des BAKOM vom 9. Dezember 19973 über Fernmeldedienste und Adressierungselemente aufgeführt.
@@ -43,8 +44,7 @@ Notifikation der Funkanlagen
 
 1 Notifiziert eine Person eine Funkanlage gemäss Artikel 9 FAV, so gilt die Notifi-
 
-kation für alle Anlagen dieser Person, die mit der notifizierten Anlage identisch
-sind.
+kation für alle Anlagen dieser Person, die mit der notifizierten Anlage identisch sind.
 2 Die Notifikation ist nicht übertragbar und verleiht der notifizierenden Person kein
 
 ausschliessliches Recht.
@@ -123,8 +123,9 @@ notifizierende Person ihm diese vorübergehend unentgeltlich zur Verfügung zu s
 
 notifizierende Person dem Bundesamt alle in den Absätzen 3 und 4 aufgeführten
 Informationen eingereicht hat.
-6 Die Notifikation muss in einer der Amtssprachen der Schweiz oder in Englisch abgefasst sein.
+6 Die Notifikation muss in einer der Amtssprachen der Schweiz oder in Englisch
 
+abgefasst sein.
 Art. 3
 
 Benutzerinformationen
@@ -147,7 +148,8 @@ das Betreiben der Anlage gegebenenfalls Einschränkungen, einer Konzession oder 
 3 Die
 
 Fernmeldeendeinrichtungen müssen mit hinreichenden Informationen zur
-Identifizierung der Schnittstellen der Fernmeldenetze versehen sein, an die sie angeschlossen werden können.
+Identifizierung der Schnittstellen der Fernmeldenetze versehen sein, an die sie
+angeschlossen werden können.
 
 4
 
@@ -170,8 +172,11 @@ Identifikationsnummer
 
 1 Für die Identifikationsnummer der verantwortlichen Konformitätsbewertungsstelle
 
-für das Verfahren interne Fertigungskontrolle und spezifische Geräteprüfungen (Anhang III FAV), sofern die wesentlichen Funktestreihen von der Stelle gewählt worden sind, für das Verfahren Konstruktionsunterlagen (Anhang IV FAV) und für das
-Verfahren umfassende Qualitätssicherung (Anhang V FAV) wird folgende Darstellung benutzt:
+für das Verfahren interne Fertigungskontrolle und spezifische Geräteprüfungen
+(Anhang III FAV), sofern die wesentlichen Funktestreihen von der Stelle gewählt
+worden sind, für das Verfahren Konstruktionsunterlagen (Anhang IV FAV) und für
+das Verfahren umfassende Qualitätssicherung (Anhang V FAV) wird folgende
+Darstellung benutzt:
 a.
 
 für das Bundesamt:
@@ -228,8 +233,9 @@ ausserordentlichen Lagen handelnde Organisationen (Art. 31 Abs. 5 FMG) abgegeben
 
 Fernmeldeverkehr
 
-2 Die im Handel erhältlichen, neuen oder gebrauchten Sendeanlagen für die Teilnahme am Amateurfunk dürfen nur abgegeben werden an:
+2 Die im Handel erhältlichen, neuen oder gebrauchten Sendeanlagen für die Teil-
 
+nahme am Amateurfunk dürfen nur abgegeben werden an:
 a.
 
 Inhaberinnen und Inhaber einer Amateurfunkkonzession im Sinne von Artikel 23 der Verordnung vom 6. Oktober 19975 über Frequenzmanagement
@@ -247,6 +253,9 @@ wenn die Anlagen per Post zugestellt werden.
 4 Wer eine der in den Absätzen 1 und 2 erwähnten Fernmeldeanlagen abgibt, muss
 
 die Quittung zwei Jahre aufbewahren.
+5 Die in Artikel 6 Absatz 4 FAV bezeichneten Fernmeldeanlagen dürfen lediglich
+
+Behörden der Strafverfolgung, des Straf- und Massnahmenvollzuges sowie Polizeibehörden angeboten und abgegeben werden.6
 Art. 7
 
 Regelung bei Änderung der technischen Normen
@@ -259,7 +268,8 @@ seit dem Inkrafttreten der Änderung Gegenstand einer Konformitätsbewertung war
 2 Die auf den alten technischen Normen basierenden Anlagen, für die beim Ablauf
 
 der in Absatz 1 vorgesehenen Frist eine Konformitätsbewertung hängig ist, können
-weiterhin angeboten und in Verkehr gebracht werden, sofern der eingereichte Antrag den gesetzlichen Anforderungen entspricht und die Anlagen die entsprechenden
+weiterhin angeboten und in Verkehr gebracht werden, sofern der eingereichte Antrag
+den gesetzlichen Anforderungen entspricht und die Anlagen die entsprechenden
 Normen erfüllen.
 Art. 8
 
@@ -268,33 +278,45 @@ Anforderungen
 
 Entscheidet das Bundesamt, dass zusätzliche grundlegende Anforderungen im Sinne
 von Artikel 7 Absatz 4 FAV zur Anwendung gelangen, so dürfen die betroffenen
-Fernmeldeanlagen, sofern keine gegenteilige Regelung vorliegt, innerhalb eines Jahres seit dem Inkrafttreten der Entscheidung noch angeboten und in Verkehr gebracht
-werden, auch wenn sie die neuen grundlegenden Anforderungen nicht erfüllen.
+Fernmeldeanlagen, sofern keine gegenteilige Regelung vorliegt, innerhalb eines
+Jahres seit dem Inkrafttreten der Entscheidung noch angeboten und in Verkehr
+gebracht werden, auch wenn sie die neuen grundlegenden Anforderungen nicht
+erfüllen.
 Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19976 über
+Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19977 über
 Fernmeldeanlagen wird aufgehoben.
-Art. 10
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 2002 in Kraft.
-
 5
 6
 
 4
 
 SR 784.102.1
-[AS 1998 485, 2000 1077 3017, 2001 968 2881]
+Eingefügt durch Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193).
 
 Fernmeldeanlagen - V des BAKOM
 
+Art. 10
+
 784.101.21
 
-Anhang 1
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juli 2002 in Kraft.
+
+7
+
+[AS 1998 485, 2000 1077 3017, 2001 968 2881]
+
+5
+
+784.101.21
+
+Fernmeldeverkehr
+
+Anhang 18
 (Art. 1 Abs. 1)
 
 Im Sinne von Artikel 7 Absatz 3 FAV
@@ -304,43 +326,63 @@ Nr.
 
 Titel der technischen Anforderung
 
-PTA 01 Technische und administrative Anforderungen
-Ed. 2 betreffend die Funkanlagen, die der regionalen
-Vereinbarung über den Binnenschifffahrtsfunk
-unterliegen.
-PTA 02 Technische und administrative Anforderungen
-ED. 2 betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen
-unterliegenden Seeschiffen zwecks Teilnahme am
-weltweiten Seenot- und Sicherheitsfunksystem
-(GMDSS) bestimmt sind und nicht unter die
-Richtlinie 96/98/EG7 des Rates über Schiffsausrüstung fallen.
-PTA 03 Technische und administrative Anforderungen
-Ed. 2 betreffend Lawinenverschüttetensuchgeräte mit
-einer Betriebsfrequenz von 457 kHz.
-
-7
-
 Betroffene Fernmeldeanlagen oder
 Anlagenklassen/Anwendbare
 grundlegende Anforderung(en)
 
-Funkanlagen für die Binnenschifffahrt/Art. 6 Abs. 3 Bst. e
-FAV
-Funkanlagen für die Hochseeschifffahrt/Art. 6 Abs. 3 Bst. e
-FAV
+PTA 01
+Ed. 2
 
-Lawinenverschüttetensuchgeräte/Art. 6 Abs. 3 Bst. e FAV
+Technische und administrative Anforderungen
+betreffend die Funkanlagen, die der regionalen
+Vereinbarung über den Binnenschifffahrtsfunk
+unterliegen.
+Technische und administrative Anforderungen
+betreffend die Seefunkanlagen, die für die
+Ausrüstung von nicht dem SOLAS-Übereinkommen
+unterliegenden Seeschiffen zwecks Teilnahme am
+weltweiten Seenot- und Sicherheitsfunksystem
+(GMDSS) bestimmt sind und nicht unter die
+Richtlinie 96/98/EG9 des Rates über Schiffsausrüstung fallen.
+Technische und administrative Anforderungen
+betreffend Lawinenverschüttetensuchgeräte mit
+einer Betriebsfrequenz von 457 kHz.
+Technische und administrative Anforderungen
+betreffend Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS), die auf nicht dem
+SOLAS-Übereinkommen unterliegenden Schiffen
+installiert sind.
 
-Abl. Nr. L 46 vom 17. Februar 1997. Der Text der Richtlinie kann beim Bundesamt für
+Funkanlagen für die Binnenschifffahrt/Art. 6 Abs. 3
+Bst. e FAV
+
+PTA 02
+Ed. 2
+
+PTA 03
+Ed. 2
+PTA 04
+
+8
+9
+
+6
+
+Funkanlagen für die Hochseeschifffahrt/Art. 6 Abs. 3
+Bst. e FAV
+
+Lawinenverschüttetensuchgeräte/Art. 6 Abs. 3
+Bst. e FAV
+Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS)/Art. 6 Abs. 3
+Bst. e FAV
+
+Fassung gemäss Ziff. II Abs. 1 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193).
+Abl. Nr. L 46 vom 17. Febr. 1997. Der Text der Richtlinie kann beim Bundesamt für
 Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
-5
+Fernmeldeanlagen - V des BAKOM
 
 784.101.21
-
-Fernmeldeverkehr
-
-Anhang 28
+Anhang 210
 (Art. 1 Abs. 2)
 
 Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV
@@ -381,7 +423,6 @@ RIR1011
 RIR1012
 RIR1013
 RIR1020
-RIR1021
 
 Leitfaden zu den technischen Schnittstellenanforderungen
 Bodenfunkstellen des Flugfunkdienstes
@@ -416,35 +457,42 @@ Hochfrequenz-Identifikationsanlagen (SRD)
 Strassentransport-und Verkehrstelematik (SRD)
 Drahtlose Audioanlagen (SRD)
 Drahtlose Videoübertragung (SRD)
-Fernsteuerung, Fernmessung und Datenübertragung mit höheren
-Leistungen
 
-8
-
-6
-
-Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490).
+10
 
 Ausgabe
 
-Fernmeldeanlagen - V des BAKOM
+2
 
-Nr
+2
+2
+2
 
-Titel der technischen Anforderung
+2
 
-784.101.21
+2
 
-Ausgabe
+2
 
-RIR1022 Biotelemetrie-Anwendungen (SRD)
-RIR1101 Amateurfunkanlagen
-RIR1102 CB-Funkanlagen
+Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
+durch Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193).
 
 7
 
 784.101.21
 
+Nr
+
+Titel der technischen Anforderung
+
+RIR1021 Fernsteuerung, Fernmessung und Datenübertragung mit höheren
+Leistungen
+RIR1022 Biotelemetrie-Anwendungen (SRD)
+RIR1101 Amateurfunkanlagen
+RIR1102 CB-Funkanlagen
+
 8
 
 Fernmeldeverkehr
+
+Ausgabe
