@@ -4,28 +4,25 @@ sr: "0.192.030"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/772_769_797"
 title: "Satzung des Europarates vom 5. Mai 1949"
 lang: "de"
-version: "1999-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/19990427/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-772_769_797-19990427-de-pdf-a.pdf"
+version: "2001-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20010125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20010125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung aus dem französischen und englischen Originaltext1
 
-Satzung des Europarates
-
 0.192.030
 
+Satzung des Europarates
 Angenommen in London am 5. Mai 1949
 Von der Bundesversammlung genehmigt am 19. März 19632
 Schweizerische Beitrittsurkunde hinterlegt am 6. Mai 1963
 In Kraft getreten für die Schweiz am 6. Mai 1963
 
-(Stand am 19. März 2002)
+(Stand am 18. Januar 2005)
 
 Die Regierungen des Königreichs Belgien, des Königreichs Dänemark, der
-Französischen Republik, der Republik Irland, der Italienischen Republik, des
-Grossherzogtums Luxemburg, des Königreichs der Niederlande, des Königreichs
-Norwegen, des Königreichs Schweden und des Vereinigten Königreichs von
+Französischen Republik, der Republik Irland, der Italienischen Republik, des Grossherzogtums Luxemburg, des Königreichs der Niederlande, des Königreichs Norwegen, des Königreichs Schweden und des Vereinigten Königreichs von
 Grossbritannien und Nordirland haben,
 in der Überzeugung, dass die Festigung des Friedens auf den Grundlagen der Gerechtigkeit und internationalen Zusammenarbeit für die Erhaltung der menschlichen
 Gesellschaft und der Zivilisation von lebenswichtigem Interesse ist;
@@ -45,9 +42,7 @@ und zu diesem Zweck diese Satzung angenommen.
 Kapitel I
 Aufgabe des Europarates
 Art. 1
-(a) Der Europarat hat zur Aufgabe, eine engere Verbindung zwischen seinen Mitgliedern zum Schutze und zur Förderung der Ideale und Grundsätze, die ihr gemeinsames Erbe bilden, herzustellen und ihren wirtschaftlichen und sozialen Fortschritt
-zu fördern.
-AS 1963 772; BBl 1963 I 113
+(a) Der Europarat hat zur Aufgabe, eine engere Verbindung zwischen seinen Mitgliedern zum Schutze und zur Förderung der Ideale und Grundsätze, die ihr gemeinAS 1963 772; BBl 1963 I 113
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
 Ausgabe dieser Sammlung.
@@ -60,9 +55,13 @@ AS 1963 771
 
 Internationale Organisationen
 
-(b) Diese Aufgabe wird von den Organen des Rates erfüllt durch Beratung von Fragen von gemeinsamem Interesse, durch den Abschluss von Abkommen und durch
-gemeinschaftliches Vorgehen auf wirtschaftlichem, sozialem, kulturellem und wissenschaftlichem Gebiet und auf den Gebieten des Rechts und der Verwaltung sowie
-durch den Schutz und die Fortentwicklung der Menschenrechte und Grundfreiheiten.
+sames Erbe bilden, herzustellen und ihren wirtschaftlichen und sozialen Fortschritt
+zu fördern.
+(b) Diese Aufgabe wird von den Organen des Rates erfüllt durch Beratung von
+Fragen von gemeinsamem Interesse, durch den Abschluss von Abkommen und
+durch gemeinschaftliches Vorgehen auf wirtschaftlichem, sozialem, kulturellem und
+wissenschaftlichem Gebiet und auf den Gebieten des Rechts und der Verwaltung
+sowie durch den Schutz und die Fortentwicklung der Menschenrechte und Grundfreiheiten.
 (c) Die Beteiligung der Mitglieder an den Arbeiten des Europarates darf ihre Mitwirkung am Werk der Vereinten Nationen und der anderen internationalen Organisationen oder Vereinigungen, denen sie angehören, nicht beeinträchtigen.
 (d) Fragen der nationalen Verteidigung gehören nicht zur Zuständigkeit des Europarates.
 
@@ -84,13 +83,13 @@ Art. 5
 auf diese Weise eingeladene Land erwirbt die Eigenschaft eines assoziierten Mitgliedes mit der in seinem Namen erfolgenden Hinterlegung einer Urkunde über die
 Annahme dieser Satzung beim Generalsekretär. Die assoziierten Mitglieder können
 nur in der Beratenden Versammlung vertreten sein.
-(b) In dieser Satzung umfasst der Ausdruck «Mitglied» auch die assoziierten Mitglieder, soweit es sich nicht um die Vertretung im Ministerkomitee handelt.
 2
 
 Satzung des Europarates
 
 0.192.030
 
+(b) In dieser Satzung umfasst der Ausdruck «Mitglied» auch die assoziierten Mitglieder, soweit es sich nicht um die Vertretung im Ministerkomitee handelt.
 Art. 6
 Vor der Absendung einer der in den Artikeln 4 oder 5 vorgesehenen Einladungen
 setzt das Ministerkomitee die Zahl der dem zukünftigen Mitglied in der Beratenden
@@ -102,13 +101,12 @@ ersten Monate dieses Jahres, und mit dem Ende des folgenden Rechnungsjahres,
 wenn sie in den drei letzten Monaten dieses Jahres abgegeben worden ist.
 Art. 8
 Einem Mitglied des Europarates, das sich einer schweren Verletzung der Bestimmungen des Artikels 3 schuldig macht, kann sein Recht auf Vertretung vorläufig
-entzogen und es kann vom Ministerkomitee aufgefordert werden, gemäss den in Artikel 7 vorgesehenen Bestimmungen seinen Austritt zu erklären. Kommt es dieser
+entzogen und es kann vom Ministerkomitee aufgefordert werden, gemäss den in
+Artikel 7 vorgesehenen Bestimmungen seinen Austritt zu erklären. Kommt es dieser
 Aufforderung nicht nach, so kann das Komitee beschliessen, dass das Mitglied von
 einem vom Komitee bestimmten Zeitpunkt an dem Rat nicht mehr angehört.
 Art. 9
-Erfüllt ein Mitglied seine finanziellen Verpflichtungen nicht, so kann ihm das
-Ministerkomitee das Recht auf Vertretung im Komitee und in der Beratenden Versammlung entziehen, und zwar für so lange, als es seinen Verpflichtungen nicht
-nachkommt.
+Erfüllt ein Mitglied seine finanziellen Verpflichtungen nicht, so kann ihm das Ministerkomitee das Recht auf Vertretung im Komitee und in der Beratenden Versammlung entziehen, und zwar für so lange, als es seinen Verpflichtungen nicht nachkommt.
 
 Kapitel III
 Allgemeine Bestimmungen
@@ -117,8 +115,6 @@ Die Organe des Europarates sind
 (i) das Ministerkomitee;
 (ii) die Beratende Versammlung.
 Diesen beiden Organen steht das Sekretariat des Europarates zur Seite.
-Art. 11
-Der Europarat hat seinen Sitz in Strassburg.
 
 3
 
@@ -126,6 +122,8 @@ Der Europarat hat seinen Sitz in Strassburg.
 
 Internationale Organisationen
 
+Art. 11
+Der Europarat hat seinen Sitz in Strassburg.
 Art. 12
 Die Amtssprachen des Europarates sind Französisch und Englisch. Die Geschäftsordnungen des Ministerkomitees und der Beratenden Versammlung bestimmen die
 Umstände und Voraussetzungen, unter denen andere Sprachen verwendet werden
@@ -190,8 +188,7 @@ Empfehlungen nach Artikel 15 (b);
 (iii) Fragen nach Artikel 21 (a) (i) und (b);
 (iv) Fragen nach Artikel 33;
 (v) Empfehlungen für die Änderung der Artikel 1 (d), 7, 15, 20 und 22; und
-(vi) alle sonstigen Fragen, für die das Komitee wegen ihrer Bedeutung durch
-eine unter den Voraussetzungen des nachstehenden Absatzes (d) angenommene Entschliessung gegebenenfalls die Einstimmigkeit vorschreibt.
+(vi) alle sonstigen Fragen, für die das Komitee wegen ihrer Bedeutung durch eine unter den Voraussetzungen des nachstehenden Absatzes (d) angenommene Entschliessung gegebenenfalls die Einstimmigkeit vorschreibt.
 (b) Fragen aus dem Bereich der Geschäftsordnung oder der Haushalts- oder Verwaltungsordnungen können den Gegenstand einer Entschliessung bilden, die mit einfacher Mehrheit der Stimmen aller Vertreter, die Anspruch auf einen Sitz im Ministerkomitee haben, gefasst wird.
 (c) Die in Anwendung der Artikel 4 und 5 gefassten Entschliessungen des Komitees
 bedürfen der Annahme durch eine Zweidrittelmehrheit aller Vertreter, die Anspruch
@@ -288,7 +285,10 @@ Art. 265
 Die Mitglieder haben Anrecht auf die nachstehend angegebene Zahl von Sitzen:
 Albanien
 Andorra
+Armenien
+Aserbaidschan
 Belgien
+Bosnien und Herzegowina
 Bulgarien
 Deutschland
 Dänemark
@@ -311,7 +311,10 @@ Republik Mazedonien»
 
 4
 2
+4
+6
 7
+5
 6
 18
 5
@@ -330,7 +333,8 @@ Republik Mazedonien»
 3
 3
 
-Moldova
+Moldau
+Monaco
 Niederlande
 Norwegen
 Österreich
@@ -339,6 +343,7 @@ Portugal
 Rumänien
 Russland
 San Marino
+Serbien und Montenegro
 Slowakei
 Slowenien
 Spanien
@@ -348,11 +353,11 @@ Tschechische Republik
 Türkei
 Ukraine
 Ungarn
-Vereinigtes Königreich
-Grossbritannien und Nordirland
+Vereinigtes Königreich Grossbritannien und Nordirland
 Zypern
 
 5
+2
 7
 5
 6
@@ -360,6 +365,7 @@ Zypern
 7
 10
 18
+7
 2
 5
 3
@@ -383,32 +389,34 @@ ergreifen können, unterliegen den einschlägigen Bestimmungen der Geschäftsord
 Art. 28
 a) Die Beratende Versammlung gibt sich ihre Geschäftsordnung. Sie wählt aus ihrer
 Mitte ihren Präsidenten, der bis zur Eröffnung der folgenden ordentlichen Sitzungsperiode im Amt bleibt.
-(b) Der Präsident leitet die Arbeiten, nimmt aber weder an den Aussprachen noch an
-der Abstimmung teil. Der Ersatzmann des Präsidenten ist befugt, an seiner Stelle an
-den Sitzungen teilzunehmen, das Wort zu ergreifen und abzustimmen.
 5
 
 6
 
 8
 
-Fassung genehmigt vom Ministerkomitee am 24. März 1999 sowie von der Parlamentarischen Versammlung am 27. Jan. 1999, für die Schweiz in Kraft seit 27. April 1999 (AS
-2002 374).
+Fassung genehmigt vom Ministerkomitee am 7. Nov. 2000 und 2. Sept. 2004 sowie von
+der Parlamentarischen Versammlung am 28. Juni 2000 und 27. April 2004, in Kraft seit
+25. Jan. 2001 und 5. Okt. 2004 (AS 2005 105).
 Fassung vom Mai 1951.
 
 Satzung des Europarates
 
 0.192.030
 
+(b) Der Präsident leitet die Arbeiten, nimmt aber weder an den Aussprachen noch an
+der Abstimmung teil. Der Ersatzmann des Präsidenten ist befugt, an seiner Stelle an
+den Sitzungen teilzunehmen, das Wort zu ergreifen und abzustimmen.
 (c) Die Geschäftsordnung regelt insbesondere:
 (i)
 
 die zur Beschlussfähigkeit notwendige Mitgliederzahl;
 
-(ii) das Verfahren für die Wahl und die Dauer des Mandates des Präsidenten
-und der anderen Mitglieder des Büros;
+(ii) das Verfahren für die Wahl und die Dauer des Mandates des Präsidenten und
+der anderen Mitglieder des Büros;
 (iii) das Verfahren für die Aufstellung der Tagesordnung und für deren Bekanntgabe an die Vertreter;
-(iv) Zeitpunkt und Verfahren der Bekanntgabe der Namen der Vertreter und ihrer Ersatzleute.
+(iv) Zeitpunkt und Verfahren der Bekanntgabe der Namen der Vertreter und ihrer
+Ersatzleute.
 Art. 29
 Unter Vorbehalt der Bestimmungen des Artikels 30 bedürfen alle Entschliessungen
 der Beratenden Versammlung der Zweidrittelmehrheit der abgegebenen Stimmen,
@@ -429,16 +437,17 @@ Art. 31
 Die Beratungen über die dem Ministerkomitee zu unterbreitenden Vorschläge über
 die Aufnahme einer Frage auf die Tagesordnung der Beratenden Versammlung dürfen sich nach Abgrenzung des Gegenstandes der Frage nur auf die Gründe beziehen,
 die für oder gegen diese Aufnahme sprechen.
-Art. 32
-Die Beratende Versammlung tritt alljährlich zu einer ordentlichen Sitzungsperiode
-zusammen, deren Zeitpunkt und Dauer von der Versammlung so festgesetzt werden,
-dass jedes Zusammentreffen mit den Sitzungsperioden der Parlamente der Mitglieder und der Generalversammlung der Vereinten Nationen nach Möglichkeit vermieden wird. Die Dauer der ordentlichen Sitzungsperioden darf einen Monat nicht
+
 9
 
 0.192.030
 
 Internationale Organisationen
 
+Art. 32
+Die Beratende Versammlung tritt alljährlich zu einer ordentlichen Sitzungsperiode
+zusammen, deren Zeitpunkt und Dauer von der Versammlung so festgesetzt werden,
+dass jedes Zusammentreffen mit den Sitzungsperioden der Parlamente der Mitglieder und der Generalversammlung der Vereinten Nationen nach Möglichkeit vermieden wird. Die Dauer der ordentlichen Sitzungsperioden darf einen Monat nicht
 überschreiten, es sei denn, dass die Versammlung und das Ministerkomitee in beiderseitigem Einvernehmen etwas anderes beschliessen.
 Art. 33
 Die ordentlichen Sitzungsperioden der Beratenden Versammlung finden am Sitze
@@ -458,13 +467,7 @@ Art. 36
 (b) Der Generalsekretär und der stellvertretende Generalsekretär werden von der Beratenden Versammlung auf Empfehlung des Ministerkomitees ernannt.
 (c) Die übrigen Mitglieder des Sekretariats werden vom Generalsekretär nach Massgabe der Verwaltungsordnung ernannt.
 (d) Kein Mitglied des Sekretariats kann eine entgeltliche Stellung bei einer Regierung innehaben, Mitglied der Beratenden Versammlung oder eines nationalen Parlaments sein oder eine Tätigkeit ausüben, die mit seinen Pflichten unvereinbar ist.
-(e) Jeder Angehörige des Personals des Sekretariats hat in einer feierlichen Erklärung seine Treuepflicht gegenüber dem Europarat zu bekräftigen und zu geloben,
-dass er die Pflichten seiner Stellung gewissenhaft erfüllen wird, ohne sich dabei
-durch Erwägungen nationaler Art beeinflussen zu lassen, und dass er Weisungen im
-Zusammenhang mit der Erfüllung seiner Aufgaben von keiner Regierung und keiner
-anderen Behörde als dem Rat anfordern oder entgegennehmen und sich jeder
-Handlung enthalten wird, die mit seiner Stellung als eines internationalen, ausschliesslich dem Rat verantwortlichen Beamten unvereinbar ist. Der Generalsekretär
-und der stellvertretende Generalsekretär geben diese Erklärung vor dem Komitee ab;
+
 7
 
 10
@@ -475,8 +478,14 @@ Satzung des Europarates
 
 0.192.030
 
-die übrigen Mitglieder des Personals geben die Erklärung vor dem Generalsekretär
-ab.
+(e) Jeder Angehörige des Personals des Sekretariats hat in einer feierlichen Erklärung seine Treuepflicht gegenüber dem Europarat zu bekräftigen und zu geloben,
+dass er die Pflichten seiner Stellung gewissenhaft erfüllen wird, ohne sich dabei
+durch Erwägungen nationaler Art beeinflussen zu lassen, und dass er Weisungen im
+Zusammenhang mit der Erfüllung seiner Aufgaben von keiner Regierung und keiner
+anderen Behörde als dem Rat anfordern oder entgegennehmen und sich jeder Handlung enthalten wird, die mit seiner Stellung als eines internationalen, ausschliesslich
+dem Rat verantwortlichen Beamten unvereinbar ist. Der Generalsekretär und der
+stellvertretende Generalsekretär geben diese Erklärung vor dem Komitee ab; die
+übrigen Mitglieder des Personals geben die Erklärung vor dem Generalsekretär ab.
 (f) Jedes Mitglied hat den ausschliesslich internationalen Charakter der Aufgaben
 des Generalsekretärs und des Personals des Sekretariats zu achten und davon Abstand zu nehmen, diese Personen bei der Erfüllung ihrer Aufgaben zu beeinflussen.
 Art. 37
@@ -499,6 +508,13 @@ der Haushaltsordnung dem Komitee zur Genehmigung unterbreitet.
 Versammlung, die geeignet sind, Ausgaben zu verursachen, welche den Betrag der
 im Haushalt für die Versammlung und ihre Arbeiten bereits bewilligten Kredite
 überschreiten.
+
+11
+
+0.192.030
+
+Internationale Organisationen
+
 (e)8 Der Generalsekretär unterbreitet dem Ministerkomitee ferner einen Voranschlag
 der Ausgaben, die mit der Durchführung jeder der dem Komitee vorgelegten Empfehlungen verbunden sind. Ein Beschluss, dessen Durchführung zusätzliche Ausgaben verursacht, gilt erst dann als vom Ministerkomitee angenommen, wenn dieses
 die daraus bezüglichen zusätzlichen Kostenvoranschläge genehmigt hat.
@@ -506,15 +522,6 @@ Art. 39
 Der Generalsekretär gibt alljährlich den Regierungen der Mitglieder die Höhe ihres
 Beitrages bekannt. Die Beiträge sind mit dem Tage dieser Bekanntgabe fällig; sie
 sind dem Generalsekretär innerhalb von sechs Monaten zu überweisen.
-8
-
-Eingefügt im Mai 1951.
-
-11
-
-0.192.030
-
-Internationale Organisationen
 
 Kapitel VIII
 Vorrechte und Immunitäten
@@ -538,18 +545,23 @@ unter den in Artikel 23 vorgesehenen Bedingungen, der Beratenden Versammlung
 unterbreitet werden.
 (b) Das Komitee empfiehlt die von ihm für wünschenswert erachteten Änderungen
 der Satzungen und sorgt für ihre Aufnahme in ein Protokoll.
+
+8
+
+12
+
+Eingefügt im Mai 1951.
+
+Satzung des Europarates
+
+0.192.030
+
 (c) Jedes Änderungsprotokoll tritt in Kraft, sobald es von zwei Dritteln der Mitglieder ratifiziert ist.
 (d) Unbeschadet der Bestimmungen der vorstehenden Absätze dieses Artikels treten
 die Änderungen der Artikel 23 bis 35, 38 und 39 nach ihrer jeweiligen Billigung
 durch das Komitee und die Versammlung mit dem Datum des vom Generalsekretär
 errichteten Sonderprotokolls, das den Regierungen der Mitglieder zu übersenden ist
 und die Billigung der genannten Änderungen beglaubigt, in Kraft. Die Bestimmungen dieses Absatzes können erst vom Schluss der zweiten ordentlichen Sitzungsperiode der Versammlung an Anwendung finden.
-
-12
-
-Satzung des Europarates
-
-0.192.030
 
 Kapitel X
 Schlussbestimmungen
@@ -574,17 +586,18 @@ diese übersendet beglaubigte Abschriften den anderen Unterzeichnerregierungen.
 
 Internationale Organisationen
 
-Geltungsbereich der Satzung am 19. Juni 2001
+Geltungsbereich der Satzung am 5. November 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
-
 Albanien
 Andorra
+Armenien
+Aserbaidschan
 Belgien
+Bosnien und Herzegowina
 Bulgarien
 Dänemark
 Deutschland
@@ -603,7 +616,8 @@ Litauen
 Luxemburg
 Malta
 Mazedonien
-Moldova
+Moldau
+Monaco
 Niederlande
 Norwegen
 Österreich
@@ -614,88 +628,112 @@ Russland
 San Marino
 Schweden
 Schweiz
+Serbien und Montenegro
 Slowakei
 Slowenien
 Spanien
 Tschechische Republik
 Türkei
 Ukraine
-Ungarn
-Vereinigtes Königreich
-Zypern
-
-13. Juli
-1995 B
-10. November 1994 B
-8. August
-1949
-7. Mai
-1992 B
-14. Juli
-1949
-13. Juli
-1950 B
-14. Mai
-1993 B
-5. Mai
-1989 B
-4. August
-1949
-27. April
-1999 B
-28. November 1974 B
-2. August
-1949
-7. März
-1950 B
-3. August
-1949
-6. November 1996 B
-10. Februar 1995 B
-23. November 1978 B
-14. Mai
-1993 B
-3. August
-1949
-29. April
-1965 B
-9. November 1995 B
-13. Juli
-1995 B
-5. August
-1949
-30. Juli
-1949
-16. April
-1956 B
-26. November 1991 B
-22. September 1976 B
-7. Oktober 1993 B
-28. Februar 1996 B
-16. November 1988 B
-20. Juli
-1949
-6. Mai
-1963 B
-30. Juni
-1993 B
-14. Mai
-1993 B
-24. November 1977 B
-30. Juni
-1993 B
-13. April
-1950 B
-9. November 1995 B
-6. November 1990 B
-26. Juli
-1949
-24. Mai
-1961 B
 
 13. Juli
 10. November
+25. Januar
+25. Januar
 8. August
+24. April
+7. Mai
+14. Juli
+13. Juli
+14. Mai
+5. Mai
+4. August
+27. April
+28. November
+2. August
+7. März
+3. August
+6. November
+10. Februar
+23. November
+14. Mai
+3. August
+29. April
+9. November
+13. Juli
+5. Oktober
+5. August
+30. Juli
+16. April
+26. November
+22. September
+7. Oktober
+28. Februar
+16. November
+20. Juli
+6. Mai
+3. April
+30. Juni
+14. Mai
+24. November
+30. Juni
+13. April
+9. November
+
+14
+
+In-Kraft-Treten
+
+1995 B
+1994 B
+2001 B
+2001 B
+1949
+2002 B
+1992 B
+1949
+1950 B
+1993 B
+1989 B
+1949
+1999 B
+1974 B
+1949
+1950 B
+1949
+1996 B
+1995 B
+1978 B
+1993 B
+1949
+1965 B
+1995 B
+1995 B
+2004 B
+1949
+1949
+1956 B
+1991 B
+1976 B
+1993 B
+1996 B
+1988 B
+1949
+1963 B
+2003 B
+1993 B
+1993 B
+1977 B
+1993 B
+1950 B
+1995 B
+
+13. Juli
+10. November
+25. Januar
+25. Januar
+8. August
+24. April
 7. Mai
 3. August
 13. Juli
@@ -715,6 +753,7 @@ Zypern
 29. April
 9. November
 13. Juli
+5. Oktober
 5. August
 3. August
 16. April
@@ -725,21 +764,20 @@ Zypern
 16. November
 3. August
 6. Mai
+3. April
 30. Juni
 14. Mai
 24. November
 30. Juni
 13. April
 9. November
-6. November
-3. August
-24. Mai
-
-14
 
 1995
 1994
+2001
+2001
 1949
+2002
 1992
 1949
 1950
@@ -759,6 +797,7 @@ Zypern
 1965
 1995
 1995
+2004
 1949
 1949
 1956
@@ -769,12 +808,49 @@ Zypern
 1988
 1949
 1963
+2003
 1993
 1993
 1977
 1993
 1950
 1995
+
+0.192.030
+
+Satzung des Europarates
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Ungarn
+Vereinigtes Königreich
+Zypern
+
+6. November
+26. Juli
+24. Mai
+
+In-Kraft-Treten
+
+1990 B
+1949
+1961 B
+
+6. November
+3. August
+24. Mai
+
 1990
 1949
 1961
+
+15
+
+0.192.030
+
+16
+
+Internationale Organisationen
