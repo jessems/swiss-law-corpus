@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3329_3329_3329"
 title: "Nährwertverordnung des EDI vom 26. Juni 1995 (NwV)"
 short: "NwV"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3329_3329_3329/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3329_3329_3329-20040501-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3329_3329_3329/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3329_3329_3329-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Nährwertverordnung des EDI1
 817.021.55
 
 (NwV)
-vom 26. Juni 1995 (Stand am 2. März 2004)
+vom 26. Juni 1995 (Stand am 29. Juni 2004)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 6 und 36 Absatz 3 der Lebensmittelverordnung
@@ -119,6 +119,7 @@ Zulässige Angaben
 
 Angaben über den Energiewert und die Nährstoffe eines Lebensmittels gemacht
 werden.
+
 2 Sie können durch Angaben über den Gehalt an Stärke, mehrwertigen Alkoholen,
 
 Cholesterin sowie einfach oder mehrfach ungesättigten Fettsäuren des betreffenden
@@ -144,6 +145,7 @@ Fett, gesättigten Fettsäuren, Nahrungsfasern und Natrium.5
 2 Wird der Gehalt an Zucker, mehrwertigen Alkoholen oder Stärke angegeben, so
 
 muss diese Angabe unmittelbar nach der Angabe des Kohlenhydratgehalts in folgender Weise aufgeführt werden:
+
 4
 5
 
@@ -225,7 +227,6 @@ Artikel 4 Absatz 1 Buchstabe b genannten Angaben aufzuführen.
 Lebensmittelpolizei und Gebrauchsgegenstände
 
 2 Bezieht sich die werbemässige Hervorhebung auf Vitamine, Mineralstoffe oder
-
 Stoffe, die einer der in Artikel 3 Absatz 2 genannten Nährstoffgruppen angehören
 oder deren Bestandteil bilden, so muss deren Gehalt in der Nährwertkennzeichnung
 aufgeführt werden.
@@ -309,8 +310,7 @@ Säuglingsanfangsnahrung und Folgenahrung (Art. 182 LMV) sowie bei
 Getreidebeikost und anderer Beikost für Säuglinge und Kleinkinder (Art. 183 LMV)
 kann auf die Angabe des prozentualen Anteils der Vitamine und Mineralstoffe an
 der empfohlenen Tagesdosis verzichtet werden.8
-
-5 Bei Nahrungsergänzungen (Art. 184b LMV) haben die Angaben nach den Absätzen 2 und 3 zusätzlich je Portion (z. B. je Tablette) zu erfolgen.9
+5 Bei Nahrungsergänzungen (Art. 184b LMV) haben die Angaben nach den Absätzen 2 und 3 pro Tagesration zu erfolgen.9
 
 3. Abschnitt: Zusatz von essentiellen oder physiologisch nützlichen
 Stoffen zu Lebensmitteln
@@ -330,11 +330,12 @@ wird.12 Vorbehalten bleiben die Absätze 3 und 4.
 darf der Anfangsgehalt für jedes Vitamin in der Tagesration höchstens das Dreifache
 der empfohlenen Tagesdosis betragen. Bei Vitamin A ist nur eine Überdosierung bis
 zu 100 Prozent, bei Vitamin D bis zu 50 Prozent gestattet.
-4 Bei Speziallebensmitteln nach den Artikeln 184 und 184b LMV darf die empfohlene Tagesdosis an Vitaminen um das Dreifache überschritten werden. Bezüglich
-des Zusatzes der Vitamine A und D gilt Absatz 3.
-5 Das
 
-Bundesamt für Gesundheit kann auf Gesuch hin weitere essenzielle oder
+4 Bei Speziallebensmitteln nach den Artikeln 184 und 184b LMV darf die empfoh-
+
+lene Tagesdosis an Vitaminen um das Dreifache überschritten werden. Bezüglich
+des Zusatzes der Vitamine A und D gilt Absatz 3.
+5 Das Bundesamt für Gesundheit kann auf Gesuch hin weitere essenzielle oder
 physiologisch nützliche Stoffe zulassen.13 Es prüft die gesundheitliche Unbedenklichkeit, die Zweckmässigkeit, die Kennzeichnung sowie die Anpreisung der betreffenden Zusätze. Artikel 3 Absätze 3–4 und 6–8 LMV gilt sinngemäss.
 
 8
@@ -346,8 +347,8 @@ physiologisch nützliche Stoffe zulassen.13 Es prüft die gesundheitliche Unbede
 
 Eingefügt durch Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 294). Fassung gemäss
 Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 777).
-Eingefügt durch Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 777).
+Eingefügt durch Ziff. I der V des EDI vom 27. März 2002 (AS 2002 777). Fassung
+gemäss Ziff. I der V des EDI vom 7. Juni 2004 (AS 2004 3043).
 Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 777).
 Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
@@ -369,6 +370,7 @@ Zusätze zu Speisesalz und Trinkwasser
 1 Dem Speisesalz dürfen Fluoride, Jodide oder Jodate und dem Trinkwasser Fluoride
 
 zugesetzt werden, soweit dies aus Gründen der Volksgesundheit angezeigt ist.
+
 2 Speisesalz nach Absatz 1 muss pro kg 20–30 mg Jodid oder Jodat, berechnet als
 
 Jod, oder 250 mg Fluorid, berechnet als Fluor, enthalten.14 Trinkwasser nach
@@ -435,13 +437,19 @@ importiert und gekennzeichnet werden. Sie dürfen darüber hinaus noch bis zum
 Ablauf des Haltbarkeitsdatums an Konsumentinnen und Konsumenten abgegeben
 werden.
 
+Schlussbestimmung der Änderung vom 7. Juni 200421
+Lebensmittel dürfen noch bis zum 31. Dezember 2005 nach bisherigem Recht an
+Konsumentinnen oder Konsumenten abgegeben werden.
+
 18
 19
 20
+21
 
 AS 1998 294
 AS 1995 3329
 AS 2002 777
+AS 2004 3043
 
 7
 
@@ -449,7 +457,7 @@ AS 2002 777
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 121
+Anhang 122
 (Art. 5 Abs. 2, 8 Abs. 3 und 9 Abs. 1 und 2)
 
 Empfohlene Tagesdosen
@@ -503,7 +511,7 @@ Selen
 150
 50
 
-21
+22
 
 8
 
@@ -536,7 +544,7 @@ Fassung gemäss Ziff. II der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 2
 
 Nährwertverordnung
 
-Anhang 222
+Anhang 223
 (Art. 5 Abs. 2 und 9 Abs. 2)
 
 Tagesrationen
@@ -577,7 +585,7 @@ warme Getränke
 30
 10
 
-22
+23
 
 30
 100
