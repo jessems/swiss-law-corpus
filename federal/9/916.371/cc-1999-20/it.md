@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/20"
 title: "Ordinanza del 7 dicembre 1998 concernente il mercato delle uova (Ordinanza sulle uova, OU)"
 short: "OU"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/20/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-20-20000301-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/20/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-20-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,13 @@ concernente il mercato delle uova
 916.371
 
 (Ordinanza sulle uova, OU)
-del 7 dicembre 1998 (Stato 22 febbraio 2000)
+del 7 dicembre 1998 (Stato 30 ottobre 2001)
 
 Il Consiglio federale svizzero,
-visti gli articoli 21 capoverso 2 e 177 della legge sull’agricoltura 1;
-visto l’articolo 21 capoverso 2 della legge sulle derrate alimentari2,
+visti gli articoli 21 capoverso 2 e 177 della legge del 29 aprile 19981
+sull’agricoltura (LAgr);
+visto l’articolo 21 capoverso 2 della legge del 9 ottobre 19922
+sulle derrate alimentari (LDerr),3
 ordina:
 
 Sezione 1: Campo d’applicazione
@@ -30,94 +32,54 @@ consumo e uova di trasformazione), ai prodotti di uova essiccati e ad altri prod
 uova delle voci di tariffa riportate nell’allegato.
 
 Sezione 2:
-Importazione di uova di galline “Gallus domesticus” destinate al consumo
-Art. 2
+Importazione di uova di galline «Gallus domesticus»
+destinate al consumo
+Art. 24
 
 Assegnazione delle quote del contingente doganale
 
-1 Il contingente doganale parziale per le uova destinate al consumo è ripartito nei
-
-seguenti quantitativi parziali:
-a.
-
-36 per cento per il primo quadrimestre (gennaio-aprile);
-
-b.
-
-28 per cento per il secondo quadrimestre (maggio-agosto);
-
-c.
-
-36 per cento per il terzo quadrimestre (settembre-dicembre).
-
-2 Le quote del contingente doganale parziale per le uova destinate al consumo sono
-
-assegnate per ogni quadrimestre sulla base della prestazione all’interno del Paese del
-singolo richiedente in rapporto alla prestazione globale all’interno del Paese legittimamente fatta valere.
-3 Per una prestazione all’interno del Paese inferiore a 100 000 uova di gallina per
-
-quadrimestre non è assegnata alcuna quota del contingente doganale.
-
-RU 1999 126
-RS 910.1
-RS 817.0
-
-1
-2
-
-1
-
-916.371
-Art. 3
-
-Agricoltura
-
-Prestazione all’interno del Paese
-
-Per prestazione all’interno del Paese si intende il numero di uova di gallina indigene
-di almeno 53 grammi di peso che il richiedente ha acquistato direttamente o al massimo attraverso un unico stadio intermedio di commercializzazione dai produttori di
-uova di gallina nel corso del corrispondente quadrimestre dell’anno precedente. I
-produttori possono far valere quale prestazione all’interno del Paese anche le uova
-di gallina vendute direttamente ai consumatori.
-Art. 4
-
-Domande volte a ottenere quote del contingente doganale
-
-1 Gli aventi diritto alle quote del contingente doganale devono inoltrare le domande
-
-volte a ottenere quote del contingente doganale unitamente alla prova della prestazione all’interno del Paese, entro il 20 del mese seguente il termine del quadrimestre, utilizzando il formulario previsto a tal fine o il supporto di dati autorizzato
-dall’Ufficio federale dell’agricoltura (Ufficio federale).
-2 I documenti che accompagnano la domanda devono indicare chiaramente il produttore di uova di gallina. In caso di acquisto attraverso uno stadio intermedio di
-commercializzazione vi deve essere la conferma del venditore che non fa valere
-l’uovo di gallina quale prestazione all’interno del Paese.
-
+Le quote del contingente doganale parziale per le uova destinate al consumo sono
+assegnate secondo l’ordine di accettazione delle dichiarazioni d’importazione.
+Art. 3 e 45
 Art. 5
 
 Mercati e commercio ambulante
 
 1 Per ogni persona e per giorno di mercato possono essere importate su strada,
 
-all’aliquota di dazio del contingente (ADC), al massimo 50 chilogrammi lordi di
-uova destinate al consumo provenienti dalle zone estere di confine, per la vendita a
-mercati o per il commercio ambulante, senza permesso generale di importazione
-(PGI) e senza computo sul quantitativo del contingente doganale parziale da assegnare.
-2 Le uova destinate al consumo provenienti dalle zone franche dell’Alta Savoia e del
-
-Paese di Gex, che conformemente al lodo di Territet sono esenti da dazi, possono
-essere importate senza PGI e senza computo sul quantitativo del contingente doganale parziale da assegnare.
-
-Sezione 3:
-Importazione di uova destinate al consumo che non provengono
-da galline “Gallus domesticus”
-Art. 6
-Le uova destinate al consumo che non provengono da galline “Gallus domesticus”
-possono essere importate all’ADC senza essere computate sul quantitativo del contingente doganale parziale da assegnare.
-
+all’aliquota di dazio del contingente (ADC), al massimo 50 chilogrammi lordi di uoRU 1999 126
+1
+RS 910.1
 2
+RS 817.0
+3
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2513).
+4
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2513).
+5
+Abrogati dal n. I dell’O del 21 set. 2001 (RU 2001 2513).
+
+1
 
 916.371
 
-O sulle uova
+Agricoltura
+
+va destinate al consumo provenienti dalle zone estere di confine, per la vendita a
+mercati o per il commercio ambulante, senza permesso generale di importazione
+(PGI) e senza computo sul quantitativo del contingente doganale parziale da assegnare.
+2 Le uova destinate al consumo provenienti dalle zone franche dell’Alta Savoia e del
+Paese di Gex, che conformemente al lodo di Territet sono esenti da dazi, possono essere importate senza PGI e senza computo sul quantitativo del contingente doganale
+parziale da assegnare.
+
+Sezione 3:
+Importazione di uova destinate al consumo che non provengono
+da galline «Gallus domesticus»
+Art. 6
+Le uova destinate al consumo che non provengono da galline “Gallus domesticus”
+possono essere importate all’ADC senza essere computate sul quantitativo del contingente doganale parziale da assegnare.
 
 Sezione 4: Importazione di uova di trasformazione
 Art. 7
@@ -127,54 +89,39 @@ doganale
 
 Le quote del contingente doganale parziale per le uova di trasformazione sono assegnate soltanto a persone che trasformano o fanno trasformare professionalmente le
 uova in prodotti di uova.
-Art. 8
+Art. 86
 
 Assegnazione delle quote del contingente doganale
 
-1 Le quote del contingente doganale parziale per le uova di trasformazione sono as-
-
-segnate conformemente all’ordine d’entrata delle domande di permesso all’Ufficio
-federale. Il quantitativo di una domanda e la somma dei quantitativi di tutte le domande di un richiedente non possono superare il quantitativo del contingente doganale parziale.
-2 Il giorno in cui il contingente doganale parziale è esaurito, il quantitativo rima-
-
-nente è ripartito proporzionalmente alle domande di permesso pervenute in quello
-stesso giorno.
-3 Se un richiedente importa nel periodo di contingentamento meno del 95 per cento
-
-del quantitativo assegnatogli, nel successivo periodo di contingentamento gli è assegnato al massimo il 50 per cento del quantitativo importato. Nel calcolo della quantità da importare sono comprese le uova indigene che il richiedente ha trasformato in
-prodotti a base d’uovo, prove alla mano, durante il periodo di contingentamento. 3
-Art. 9
-
-Domande volte a ottenere quote del contingente doganale
-
-Le domande volte a ottenere quote del contingente doganale possono essere inoltrate
-all’Ufficio federale al più presto il primo giorno feriale del dicembre precedente il
-periodo di contingentamento.
+Le quote del contingente doganale parziale per le uova di trasformazione sono assegnate secondo l’ordine di accettazione delle dichiarazioni d’importazione.
+Art. 97
 Art. 10
 
 Disposizioni reversali
 
 Le uova di trasformazione importate devono essere trasformate in prodotti di uova;
-la trasformazione deve essere documentata. Le importazioni sottostanno alle disposizioni reversali dell’articolo 18 della legge sulle dogane 4.
+la trasformazione deve essere documentata. Le importazioni sottostanno alle disposizioni reversali dell’articolo 18 della legge sulle dogane8.
 
-Sezione 5: Importazione di prodotti di uova
-Art. 11
-La ripartizione dei contingenti doganali n. 10 (prodotti di uova essiccati) e n. 11
-(altri prodotti di uova) non è disciplinata.
-3
-4
+6
+7
+8
 
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
-410).
+2
+
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2513).
+Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2513).
 RS 631.0
-
-3
 
 916.371
 
-Agricoltura
+O sulle uova
 
-Sezione 6: Stampigliatura delle uova di galline “Gallus domesticus”
+Sezione 5: Importazione di prodotti di uova
+Art. 11
+La ripartizione dei contingenti doganali n. 10 (prodotti di uova essiccati) e n. 11 (altri prodotti di uova) non è disciplinata.
+
+Sezione 6: Stampigliatura delle uova di galline «Gallus domesticus»
 Art. 12
 1 Le uova indigene devono essere stampigliate singolarmente prima della messa in
 
@@ -187,13 +134,13 @@ Paese di provenienza, in tutte lettere oppure in forma abbreviata e comprensibil
 Sezione 7:
 Cassa di compensazione dei prezzi delle uova e dei prodotti di uova
 Art. 13
+
+Impiego dei mezzi finanziari9
+
 1 La cassa di compensazione dei prezzi delle uova e dei prodotti di uova serve:
 
-a.
-
-dopo la scadenza della disposizione transitoria di cui all’articolo 15, al finanziamento completivo dei pagamenti diretti a favore delle aziende contadine che detengono ovaiole in modo particolarmente rispettoso della vita
-animale conformemente all’articolo 76 della legge sull’agricoltura5;
-
+a.10 al finanziamento completivo dei pagamenti diretti a favore delle aziende che
+detengono ovaiole in modo particolarmente rispettoso degli animali conformemente all’articolo 76 LAgr;
 b.
 
 al cofinanziamento di azioni di spezzatura o di altri provvedimenti di commercializzazione in caso di eccedenze stagionali di uova di gallina svizzere;
@@ -201,94 +148,105 @@ al cofinanziamento di azioni di spezzatura o di altri provvedimenti di commercia
 c.
 
 al cofinanziamento di esperimenti su pollame conformi alla pratica, alla divulgazione dei relativi risultati nell’ambito della formazione e consulenza
-nonché mediante l’informazione.
+nonché mediante l’informazione;
 
-2 L’Ufficio federale amministra la cassa di compensazione dei prezzi delle uova e
+d.11 al versamento di contributi d’investimento a favore delle aziende con sistemi
+di detenzione particolarmente rispettosi degli animali.
+2 L’Ufficio federale dell’agricoltura (Ufficio federale) amministra la cassa di compensazione dei prezzi delle uova e dei prodotti di uova, decide delle domande di
+contributi sulla base dei mezzi finanziari disponibili e versa i contributi ai beneficiari.12
+9
+10
+11
+12
 
-dei prodotti di uova, decide delle domande di contributi sulla base dei mezzi disponibili e versa i contributi ai beneficiari.
+Introdotto dal n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2513).
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2513).
+Introdotto dal n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2513).
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2513).
+
+3
+
+916.371
+
+Art. 13a13
+
+Agricoltura
+
+Contributo d’investimento
+
+1 Su domanda, i produttori che hanno diritto ai pagamenti diretti in virtù dell’arti-
+
+colo 2 dell’ordinanza del 7 dicembre 199814 sui pagamenti diretti (OPD) e soddisfano le condizioni previste dal capitolo 4 titolo 3 OPD ricevono un contributo
+d’investimento per la ristrutturazione o la costruzione di una stalla. Esso viene versato esclusivamente per stalle con ovaiole, pollastrelle, galline e galli da allevamento
+(razze ovaiole e da ingrasso).
+2 Non viene versato alcun contributo d’investimento per stalle con meno di una unità
+di bestiame grosso (UBG) e se per la ristrutturazione o la costruzione sono stati concessi crediti d’investimento giusta l’ordinanza del 7 dicembre 199815 sui miglioramenti strutturali.
+3 Il contributo d’investimento ammonta a 600 franchi per UBG, al massimo tuttavia
+
+alla metà dei costi di costruzione.
+4 La domanda dev’essere presentata all’Ufficio federale prima dell’inizio dei lavori
+utilizzando il modulo previsto a tal fine e fornendo informazioni utili. Dal 1o ottobre
+2006 non potranno più essere presentate domande.
+5 L’Ufficio federale versa il 50 per cento del contributo d’investimento dopo l’inizio
+dei lavori e il rimanente 50 per cento a progetto di costruzione ultimato. Il richiedente deve provare all’Ufficio federale l’inizio e la conclusione del progetto di costruzione inoltrando un’attestazione scritta della competente autorità comunale.
 
 Sezione 8: Disposizioni finali
 Art. 14
 
 Esecuzione
 
-L’Ufficio federale esegue la presente ordinanza, nella misura in cui non ne siano
-incaricate altre autorità.
+L’Ufficio federale esegue la presente ordinanza, nella misura in cui non ne siano incaricate altre autorità.
 Art. 15
 
 Disposizioni transitorie concernenti i contributi per incentivare
 la riconversione
 
-1 Su domanda, i produttori di uova che soddisfano le condizioni previste dal capitolo
-
-4 titolo 3 dell’ordinanza del 7 dicembre 19986 sui pagamenti diretti ricevono, per
-5
-6
+1 Su domanda, i produttori di uova che soddisfano le condizioni previste dal capitolo 4 titolo 3 OPD16 ricevono, per tre anni nel periodo 1997-2003, un contributo di
+riconversione, che ammonta a 7.50 franchi l’anno per gallina ovaiola, prelevato dalla
+cassa di compensazione dei prezzi delle uova e dei prodotti di uova. Hanno diritto ai
+contributi esclusivamente i produttori di uova che già prima del 2002 avevano ricevuto almeno una volta un contributo di riconversione.17
+2 Se l’effettivo di ovaiole è inferiore a 500 unità, non vengono versati contributi.
+13
+14
+15
+16
+17
 
 4
 
-RS 910.1
+Introdotto dal n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 fino al 31 dic. 2006
+(RU 2001 2513).
 RS 910.13
+RS 913.1
+RS 910.13
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2513).
 
 916.371
 
 O sulle uova
 
-tre anni nel corso di un periodo di transizione sino al 2001 compreso e quale contributo di riconversione per ridurre i costi di produzione, 3 centesimi al massimo per
-ogni uovo prodotto destinato al consumo, prelevati dalla cassa di compensazione dei
-prezzi delle uova e dei prodotti di uova.
-2 Se l’effettivo di ovaiole è inferiore a 500 unità, non vengono versati contributi.
-3 Il singolo produttore di uova ha diritto
+3 Il singolo produttore di uova ha diritto a contributi per un massimo di 2400 ovaio-
 
-a contributi per un massimo di 2400
-
-ovaiole.
+le.
 4 Le domande volte a ottenere contributi devono essere inviate all’Ufficio federale
+entro il 30 aprile dell’anno di contribuzione mediante il formulario previsto a tal fine.
+5 ...18
 
-entro il 30 aprile dell’anno di contribuzione mediante il formulario previsto a tal
-fine.
-5 L’importo dei contributi è fissato dall’Ufficio federale mediante ordinanza. Esso
-
-può graduarli in funzione della dimensione dell’azienda.
-Art. 16
-
-Disposizione transitoria concernente i contributi ai costi di raccolta
-e di cernita
-
-1 Su domanda, durante un periodo transitorio sino al 2001 compreso, gli aventi di-
-
-ritto a quote del contingente doganale o, su mandato di questi ultimi, le aziende di
-prestazione di servizi ricevono, per il ritiro di uova indigene destinate al consumo da
-produttori di uova finora protetti, un contributo di 6 centesimi al massimo per uovo,
-prelevato dalla cassa di compensazione dei prezzi delle uova e dei prodotti di uova e
-destinato a ridurre gli elevati costi di raccolta e di cernita di tali aziende.
-2 L’importo dei contributi nell’ambito dei quantitativi decisi in virtù dell’ordinanza
-
-del 15 agosto 1990 7 sulle uova è fissato dall’Ufficio federale mediante ordinanza.
-Art. 17
-
-Disposizione transitoria concernente la cassa di compensazione
-dei prezzi delle uova
-
-Il 1° gennaio 1999, i mezzi provenienti dalla previgente cassa di compensazione dei
-prezzi delle uova sono versati alla cassa di compensazione dei prezzi delle uova e
-dei prodotti di uova.
-Art. 18
-
-Disposizione transitoria concernente i contingenti doganali
-
-Nel 1999 le quote del contingente doganale sono assegnate conformemente all’ordinanza del 24 gennaio 1996 8 sulle uova.
+Art. 16 a 1819
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-7
-8
+18
+19
 
-[RU 1990 1549, 1995 1624 2093; RS 817.02 art. 440 n. 1. RU 1996 838 art. 20]
-[RU 1996 838 3484. RU 1999 295 art. 3 lett. n]
+Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2513).
+Abrogati dal n. I dell’O del 21 set. 2001 (RU 2001 2513).
 
 5
 
@@ -298,37 +256,42 @@ Agricoltura
 
 Allegato
 (art. 1)
-Voce di tariffa9
+Voce di tariffa20
 
 Designazione della merce
 
 0407.0010
 0407.0090
+
+Uova di volatili in guscio
+altre (importate al di fuori del contingente doganale)
+
 0408.1110
 0408.9110
 3502.1100
+
+Prodotti di uova essiccati
+
 0408.1190
 0408.9190
 3502.1190
+
+altri (importati al di fuori del contingente doganale)
+
 0408.1910
 0408.9910
 3502.1910
+
+Altri prodotti di uova
+
 0408.1990
 0408.9990
 3502.1990
 
-Uova di volatili in guscio
-altre (importate al di fuori del contingente doganale)
-Prodotti di uova essiccati
+altri (importati al di fuori del contingente doganale)
 
-9
+20
 
 6
-
-altri (importati al di fuori del contingente doganale)
-
-Altri prodotti di uova
-
-altri (importati al di fuori del contingente doganale)
 
 RS 632.10 allegato
