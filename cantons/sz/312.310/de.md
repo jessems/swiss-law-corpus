@@ -1,0 +1,900 @@
+---
+jurisdiction: "SZ"
+number: "312.310"
+title: "Gesetz über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung"
+lang: "de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/82329/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16700"
+format: "pdf"
+---
+
+312.310
+Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie
+1
+Einzelmassnahmen zur Bodenverbesserung
+(Vom 28. Juni 1979)
+
+Der Kantonsrat des Kantons Schwyz,
+gestützt auf § 68 des Einführungsgesetzes vom 14. September 1978 zum
+2
+schweizerischen Zivilgesetzbuch, § 8 des kantonalen Landwirtschaftsgesetzes
+3
+vom 5. Februar 1976 sowie § 10 der Allgemeinen Landwirtschaftsverordnung
+4
+vom 27. April 1977,
+
+beschliesst:
+
+I. Geltungsbereich
+§1
+
+1. Grundsatz und Ausnahme
+
+1
+
+Diese Verordnung regelt die gemeinschaftlichen Zusammenschlüsse zur Verbesserung und Erschliessung des Bodens und zum Unterhalt solcher Werke,
+sofern der Kanton daran Beiträge leistet.
+2
+Ausnahmsweise können gemeinschaftliche Massnahmen vertraglich durchgeführt werden, sofern daran nur wenige Grundeigentümer beteiligt sind und der
+Regierungsrat diesem Vorgehen zustimmt. Der Vertrag muss alle den Bau und
+Unterhalt betreffenden Einzelheiten regeln.
+3
+Diese Verordnung gilt ausserdem für Einzelmassnahmen zur Bodenverbesserung, sofern der Kanton daran Beiträge leistet.
+§2
+
+5
+
+2. Zuständigkeiten
+
+1
+
+Unter Vorbehalt nachfolgender Bestimmungen ist das Meliorationsamt für
+landwirtschaftliche und das Kantonsforstamt für forstwirtschaftliche Massnahmen zuständig.
+2
+Bei Massnahmen, welche den Aufgabenbereich beider Ämter betreffen, entscheidet das Departement über die Zuständigkeit.
+
+II. Gemeinschaftliche Massnahmen
+
+1. Allgemeine Bestimmungen über Flurgenossenschaften
+§3
+
+I. Vorprüfung
+1. Gesuch
+
+1
+
+Wer für eine Bodenverbesserungsmassnahme Kantonsbeiträge beansprucht,
+hat beim zuständigen Amt ein schriftliches Gesuch einzureichen.
+
+SRSZ 1.2.2005
+
+1
+
+312.310
+2
+
+Das Gesuch muss enthalten:
+a) Name, Vorname, Beruf und Wohnort des Gesuchstellers;
+b) Bezeichnung des mutmasslichen Einzugsgebietes;
+c) Art und Umfang der Massnahme.
+3
+Das Amt kann weitere Unterlagen verlangen.
+4
+Nach der Einreichung des Gesuches dürfen auf den beteiligten Grundstücken
+keine Veränderungen mehr vorgenommen werden, welche die Ausführung des
+Unternehmens erschweren könnten.
+§4
+
+2. Prüfung
+
+1
+
+Das zuständige Amt prüft das Gesuch auf Zweckmässigkeit, sachliche und
+zeitliche Dringlichkeit sowie Subventionierbarkeit.
+2
+Es kann eine Gesamtplanung anordnen und die wirtschaftliche Tragfähigkeit
+durch einen Fachmann überprüfen lassen.
+§5
+
+3. Entscheid
+
+Das Departement entscheidet über die Einleitung des Projektierungsverfahrens.
+§6
+
+II. Projektierung
+1. Vorprojekt
+
+1
+
+Wird das Projektierungsverfahren eingeleitet, ordnet das zuständige Amt die
+Ausarbeitung eines Vorprojektes an.
+2
+Das Vorprojekt wird den Gesuchstellern zur Stellungnahme unterbreitet.
+§7
+
+2. Entscheid
+
+Das Departement entscheidet über die Fortsetzung des Projektierungsverfahrens.
+§8
+
+3. Kosten
+
+Wird das Projektierungsverfahren nicht fortgesetzt, übernimmt der Kanton die
+Kosten des Vorprojektes. Wird das Verfahren aus Gründen, welche die Gesuchsteller verschuldet haben, nicht fortgesetzt, tragen diese die Kosten des Vorprojektes.
+§9
+1
+
+III. Gründungsverfahren
+1. Vorbereitung
+
+Wird das Projektierungsverfahren fortgesetzt, führt das zuständige Amt eine
+Orientierung aller Beteiligten durch.
+2
+Anschliessend wird an den Gemeinderat jener Gemeinde, in der sich das Land
+ganz oder zum grösseren Teile befindet, das Begehren um Durchführung der
+Gründung gerichtet. Darin sind der Zweck, die Art der Durchführung, das mutmassliche Einzugsgebiet auf einem Grundbuchplan, die Namen und Adressen
+der Grund- und Werkeigentümer und die Möglichkeiten der Finanzierung darzu2
+
+312.310
+legen; das Begehren enthält ausserdem einen Statutenentwurf und das Vorprojekt mit Kostenschätzung.
+3
+Der Gemeinderat lädt die beteiligten Eigentümer schriftlich oder, wenn ihr
+Aufenthaltsort unbekannt ist, öffentlich mindestens 20 Tage zum voraus und
+mit dem Hinweis, dass die eingereichten Unterlagen auf der Gemeindekanzlei
+eingesehen werden können, zur Gründungsversammlung ein.
+§ 10
+
+2. Gründungsbeschluss, Annahme der Statuten und Wahlen
+
+1
+
+Ein Mitglied des Gemeinderates leitet die Gründungsversammlung; der Gemeindeschreiber oder ein Stellvertreter führt hierüber das Protokoll.
+2
+Ein Vertreter des zuständigen Amtes nimmt an der Gründungsversammlung
+mit beratender Stimme teil.
+3
+Der Gründungsbeschluss richtet sich nach § 68 Absatz 2 des Einführungsgesetzes zum Zivilgesetzbuch. Wer an der Beschlussfassung nicht mitwirkt, jedoch ordnungsgemäss eingeladen wurde, gilt als zustimmend.
+4
+Anschliessend ist über den Statutenentwurf zu beraten und abzustimmen;
+nach Annahme der Statuten sind die statutarischen Organe zu bestellen.
+5
+Unter Vorbehalt des Gründungsbeschlusses werden alle Beschlüsse mit der
+Mehrheit der an der Abstimmung teilnehmenden Stimmberechtigten gefasst.
+Miteigentümer stimmen dabei nach Bruchteilen entsprechend ihren Anteilen;
+Gesamteigentümer haben einen Vertreter zu bestellen.
+6
+Jeder Stimmberechtigte kann sich durch eine handlungsfähige Person mit
+schriftlicher Vollmacht vertreten lassen; ein Bevollmächtigter darf nicht mehr
+als einen Stimmberechtigten vertreten.
+7
+Innerhalb von 20 Tagen nach Durchführung der Gründungsversammlung kann
+gegen deren Beschlüsse Beschwerde beim Regierungsrat geführt werden; darauf
+sind die Mitglieder bereits bei der Einladung zur Gründungsversammlung hinzuweisen.
+§ 11
+
+3. Genehmigung des Regierungsrates
+
+1
+
+Das Protokoll der Gründungsversammlung, die Statuten, das Vorprojekt und
+das Gründungsgesuch sind dem Regierungsrat einzureichen.
+2
+Der Regierungsrat genehmigt die Gründung und die Statuten, wenn das Unternehmen eine gemeinschaftliche Mitwirkung erfordert, wenn der Aufwand in
+einem angemessenen Verhältnis zu dessen Nutzen steht und wenn die Statuten
+Bestimmungen enthalten über:
+1. den Namen, Sitz und Zweck der Genossenschaft;
+2. die Umschreibung des Einzugsgebietes mit Angabe der Beteiligten;
+3. die Rechte und Pflichten der Genossenschafter;
+4. die Organe der Genossenschaft, nämlich die Generalversammlung, den
+Vorstand, die Rechnungsprüfungskommission und die Schätzungskommission, deren Mitglieder nicht Mitglieder der Genossenschaft sein dürfen;
+5. die Deckung der Bau- und Unterhaltskosten;
+6. die Haftung der Genossenschaft und allenfalls ihrer Mitglieder;
+7. die Ausführung, die Benützung und den Unterhalt des Werkes;
+8. die Auflösung der Genossenschaft.
+SRSZ 1.2.2005
+
+3
+
+312.310
+3
+
+Mit der Genehmigung des Regierungsrates wird die Genossenschaft zur juristischen Person des öffentlichen Rechtes; sie steht unter der Aufsicht des Regierungsrates.
+
+§ 12
+
+IV. Ausführung des Unternehmens
+1. Ausführungsprojekt
+
+1
+
+Nach der Genehmigung des Regierungsrates (§ 11 Abs. 3) veranlasst der
+Vorstand in Zusammenarbeit mit dem zuständigen Amt die Ausarbeitung eines
+Ausführungsprojektes mit Kostenvoranschlag durch Fachleute und die Anmerkung der Mitgliedschaft im Grundbuch.
+2
+Im Ausführungsprojekt sind soweit als möglich Eigenleistungen der Genossenschafter vorzusehen.
+3
+Der Vertrag zwischen der Genossenschaft und dem Projektverfasser ist vom
+zuständigen Amt vor Ausarbeitung des Ausführungsprojektes zu genehmigen.
+4
+Das zuständige Amt prüft das eingereichte Ausführungsprojekt und verlangt
+nötigenfalls dessen Abänderung oder Ergänzung.
+
+§ 13
+1
+
+2. Kostenverteilplan
+
+Die Schätzungskommission arbeitet einen Plan für die Verteilung der Erstellungs- und Unterhaltskosten aus.
+2
+Soweit die Genossenschafter nicht zum voraus eine Kostenverteilung vereinbart haben, ermittelt die Schätzungskommission den Nutzen des Unternehmens
+für das einzelne beteiligte Grundstück und Werk und erstellt den Kostenverteilplan unter Berücksichtigung der nachfolgenden Richtlinien.
+3
+Bei Weganlagen sind für die Verteilung von Bau- und Unterhaltskosten zu
+berücksichtigen:
+1. die Länge der benützbaren Wegstrecke;
+2. der Ertragswert bzw. Verkehrswert der einbezogenen Grundstücke;
+3. die voraussehbare Intensität der Benützung unter Berücksichtigung der
+Zubringerdienste;
+4. die besonderen Umstände, welche sich auf das Interesse am Unternehmen
+auswirken.
+4
+Für Wasserversorgungen und Abwasseranlagen verteilen sich die Baukosten
+nach dem Ertragswert bzw. dem Verkehrswert der angeschlossenen Grundstükke, die Betriebs- und Unterhaltskosten nach dem Wasserverbrauch. Diese Regeln sind sinngemäss auch auf andere Versorgungsanlagen anzuwenden.
+5
+Bei Entwässerungen werden die Bau- und Unterhaltskosten für gemeinsame
+Anlagen gleichmässig nach Massgabe des entwässerten Gebietes verteilt; für
+die übrigen Anlagen nach Massgabe der Kosten, welche auf die Grundstücke
+entfallen.
+6
+Landwirtschaftliche Grundstücke werden nach dem Ertragswert, nichtlandwirtschaftliche Grundstücke nach dem Verkehrswert geschätzt, wobei die steueramtlichen Schätzungen beigezogen werden können.
+4
+
+312.310
+§ 14
+
+3. Auflage- und Einspracheverfahren
+
+1
+
+Der Vorstand legt das Ausführungsprojekt, bei etappenweiser Ausführung aber
+mindestens das generelle Projekt, und den Kostenvoranschlag zusammen mit
+dem Kostenverteilplan während 20 Tagen auf der Gemeindekanzlei öffentlich
+auf; muss der Plan des Einzugsgebietes aufgrund des Ausführungsprojektes
+geändert werden, ist dieser ebenfalls aufzulegen.
+2
+Die Auflage ist in gleicher Weise wie die Gründungsversammlung vom Vorstand bekanntzumachen mit der Aufforderung, Einsprachen während der Auflagefrist dem Vorstand schriftlich einzureichen.
+3
+Kommt über eine Einsprache keine Einigung zustande, trifft der Vorstand
+einen schriftlichen Einspracheentscheid, der beim Regierungsrat angefochten
+werden kann.
+§ 15
+
+4. Beschlussfassung, Beschwerden
+
+1
+
+Nach Abschluss des Einspracheverfahrens und der sich daraus ergebenden
+Bereinigungen unterbreitet der Vorstand das Ausführungsprojekt, den Kostenvoranschlag und den Plan des Einzugsgebietes den Mitgliedern der Genossenschaft zur Beschlussfassung.
+2
+Gegen Beschlüsse der Versammlung kann innert 20 Tagen, gerechnet ab dem
+Zeitpunkt der Versammlung, Beschwerde beim Regierungsrat geführt werden.
+§ 16
+
+5. Genehmigung des Regierungsrates; Wirkungen
+
+1
+
+Der Vorstand unterbreitet die aufgelegten Unterlagen dem Regierungsrat.
+Der Regierungsrat genehmigt das Ausführungsprojekt und den Plan des Einzugsgebietes sowie den Kostenvoranschlag, wenn die Voraussetzungen des § 11
+Absatz 2 weiterhin gegeben sind.
+3
+Die Genossenschaft ist aufgrund der Genehmigung berechtigt, nach Massgabe
+der Statuten und des Kostenverteilplanes Beiträge zu erheben. Sie kann
+zwangsweise Rechte erwerben, sofern hierüber keine Einigung zustande kommt;
+über die Entschädigung entscheidet die kantonale Schätzungskommission in
+Enteignungssachen.
+2
+
+§ 17
+
+6
+
+6. Beiträge
+
+1
+
+Mit der Genehmigung des Ausführungsprojektes setzt der Regierungsrat den
+Kantonsbeitrag fest.
+2
+Das zuständige Amt stellt die Unterlagen dem Bezirksrat zu, welcher den
+Bezirksbeitrag festsetzt. Der Bezirksrat stellt seine Verfügung dem Gesuchsteller und dem Amt zu.
+...
+4
+Nach Vorliegen der Beitragsverfügungen gemäss den Absätzen 1 und 2 leitet
+das Amt die Unterlagen an die zuständige Bundesstelle zur Festsetzung des
+Bundesbeitrages weiter.
+SRSZ 1.2.2005
+
+5
+
+312.310
+§ 18
+
+7. Grundbuchliche Behandlung
+
+1
+
+Nach Vorlage der Subventionszusicherungen veranlasst das zuständige Amt
+die Anmerkung des Zweckentfremdungsverbotes sowie der Bewirtschaftungsund Unterhaltspflicht im Grundbuch gemäss der Bundesgesetzgebung.
+2
+Die Anmerkung wird unter dem Kennwort «Bodenverbesserung» im Grundbuch
+angebracht.
+3
+Im Grundbuchbeleg sind die Auflagen der Beitragszusicherung zu erwähnen.
+4
+Der Grundbuchverwalter meldet dem Departement jede Handänderung sowie
+jede ihm bekannte Zweckentfremdung des Grundstückes, zu dessen Lasten eine
+Bodenverbesserung angemerkt ist.
+§ 19
+
+8. Kosten
+
+1
+
+Wird das Projekt ausgeführt, sind die bisher entstandenen Kosten, namentlich
+des Vor- und Ausführungsprojektes, der Baurechnung zu belasten.
+2
+Wird das Projekt nicht ausgeführt, gilt § 8 sinngemäss. Die auf die Genossenschafter entfallenden Treffnisse werden von der Schätzungskommission festgesetzt.
+§ 20
+
+9. Bauarbeiten
+a) Baubeginn
+
+1
+
+Mit den Bauarbeiten darf erst begonnen werden, wenn alle Subventionszusi7
+cherungen und die erforderlichen Bewilligungen rechtskräftig sind.
+2
+Ausnahmsweise können die Bauarbeiten mit Bewilligung des zuständigen
+Amtes des Bundes und des Kantons vorzeitig begonnen werden.
+3
+Bei längerdauernden Arbeiten setzt das kantonale Amt im Einvernehmen mit
+dem zuständigen Bundesamt den Beginn der Arbeiten für die einzelnen Etappen
+fest.
+4
+Ohne Bewilligung vorzeitig in Angriff genommene Arbeiten werden nicht subventioniert.
+5
+Das zuständige Amt nimmt an der Offertöffnung teil und erteilt die nötigen
+Weisungen für die Vergebung.
+§ 21
+
+b) Bauleitung
+
+1
+
+Die Bauleitung ist einem Fachmann zu übertragen.
+Der zwischen Bauleitung und Subventionsnehmer abzuschliessende Vertrag ist
+vom kantonalen Amt zu genehmigen.
+2
+
+§ 22
+1
+
+c) Baukontrolle
+
+Das zuständige Amt kann die Bauarbeiten jederzeit einer Kontrolle unterziehen und technische Weisungen erteilen.
+2
+Subventionsnehmer und Bauleiter sind verhalten, dem Amt die gewünschten
+Auskünfte zu erteilen und Einsicht in die Baubelege zu gewähren.
+6
+
+312.310
+§ 23
+
+d) Projektänderungen
+
+1
+
+Wesentliche Projektänderungen, die vor oder während der Ausführung des
+Unternehmens vorgenommen werden, sind dem zuständigen Amt vor Beginn der
+Arbeiten zu melden.
+2
+Verursachen die beabsichtigten Projektänderungen voraussichtlich gegenüber
+dem Kostenvoranschlag Mehrkosten, holt das Amt die Genehmigung der Subventionsbehörden ein.
+3
+Kommt der Subventionsnehmer seiner Meldepflicht nicht oder verspätet nach,
+kann der Regierungsrat den Kantonsbeitrag, der Bezirksrat den Bezirksbeitrag
+herabsetzen.
+§ 24
+
+e) Fristverlängerung
+
+Kann die von den Subventionsbehörden für die Ausführung des Unternehmens
+oder für die Einreichung der Schlussabrechnung angesetzte Frist nicht eingehalten werden, hat der Subventionsnehmer rechtzeitig beim zuständigen Amt ein
+Fristerstreckungsgesuch einzureichen.
+§ 25
+
+f) Abnahme des Werkes
+
+1
+
+Nach Abschluss der Arbeiten wird das Werk vom zuständigen Amt in Gegenwart des Bauherrn und des Bauleiters abgenommen.
+2
+Das Amt kann anstelle einer Abnahme einen Abnahmebericht des Bauleiters
+verlangen.
+§ 26
+
+V. Auszahlung der Beiträge
+1. Schlussabrechnung
+
+1
+
+Nach Abschluss des Unternehmens reicht der Subventionsnehmer eine
+Schlussabrechnung ein.
+2
+Diese Abrechnung muss die von der Bundesgesetzgebung geforderten Angaben
+und Unterlagen enthalten.
+3
+Bei umfangreichen Unternehmungen sind über vollständig ausgeführte Teilprojekte Schlussabrechnungen einzureichen.
+4
+Kostenüberschreitungen sind in der Abrechnung zu begründen.
+§ 27
+
+2. Prüfung
+
+1
+
+Das zuständige Amt prüft die Abrechnung und scheidet nicht subventionierbare Kosten aus.
+2
+Dafür sind die einschlägigen Bestimmungen des Bundesrechtes für Kantonsund Bezirksbeiträge sinngemäss anwendbar.
+3
+Unvollständige oder mangelhafte Abrechnungen werden an den Rechnungssteller zur Verbesserung zurückgewiesen.
+§ 28
+
+3. Genehmigung
+
+1
+
+Das zuständige Amt unterbreitet die bereinigte Schlussabrechnung dem Departement.
+
+SRSZ 1.2.2005
+
+7
+
+312.310
+2
+
+Weist die Schlussabrechnung gegenüber dem Voranschlag eine Kostenüberschreitung auf, die während der Erstellung des Werkes nicht gemeldet wurde,
+kann eine Nachsubventionierung herabgesetzt oder verweigert werden.
+3
+Ebenso entfällt eine Nachsubvention gegenüber Werken, die pauschal subventioniert wurden.
+§ 29
+
+4. Auszahlung der Staatsbeiträge
+
+1
+
+Das zuständige Amt veranlasst die Ausrichtung des Bundes-, des Kantons- und
+des Bezirksbeitrages sowie die Anmerkung der Schlusszahlung im Grundbuch.
+2
+Nötigenfalls trifft es Massnahmen, damit die Staatsbeiträge unmittelbar zur
+Deckung der Forderungen der Unternehmer verwendet werden.
+§ 30
+
+5. Teilzahlungen
+
+Bei langdauernden Unternehmen kann das Departement Teilzahlungen anordnen.
+§ 31
+
+VI. Unterhalt des Werkes
+1. Allgemeines
+
+1
+
+Das gemeinschaftliche Werk ist ordnungsgemäss zu unterhalten.
+Für den Unterhalt sind die für die Gründung und Ausführung geltenden Bestimmungen sinngemäss anzuwenden; der Vorstand beschliesst über dringende
+Unterhaltsarbeiten.
+3
+Das zuständige Amt führt periodisch Kontrollen über den Unterhalt und die
+Bewirtschaftung der mit öffentlichen Mitteln unterstützten Unternehmen durch.
+2
+
+§ 32
+
+2. Sanktion
+
+1
+
+Bei Verletzung der Unterhaltspflicht setzt das zuständige Amt Frist zur Behebung der Beanstandungen.
+2
+Kommt der Verantwortliche den Ermahnungen nicht oder nicht rechtzeitig
+nach, verfügt das Departement die Rückerstattung des Kantons- und Bezirksbeitrages ganz oder teilweise.
+3
+Die Verfügung ist dem zuständigen Bundesamt zuzustellen.
+§ 33
+
+3. Strassen
+
+Bei Strassen, die mit öffentlichen Mitteln unterstützt wurden, können der Vorstand oder das Departement dem Regierungsrat öffentliche Verkehrsbeschränkungen beantragen.
+§ 34
+
+8
+
+§ 35
+
+9
+
+8
+
+312.310
+§ 36
+
+VIII. Nachträgliche Änderungen
+
+1
+
+Die Genossenschaftsversammlung beschliesst über Änderungen der Statuten,
+des Einzugsgebietes und des Ausführungsprojektes; diese bedürfen der Genehmigung des Regierungsrates.
+2
+Der Einbezug von Grundstücken ausserhalb des bisherigen Einzugsgebietes
+und der Einbezug neuer Werke bedarf der Zustimmung der betroffenen Eigentümer; wird die Zustimmung nicht erteilt, ist das Gründungsverfahren anzuwenden.
+3
+Die Auflösung der Genossenschaft bewilligt der Regierungsrat nur, wenn der
+Unterhalt des Werkes geregelt und sichergestellt ist.
+4
+Ändert sich die Bewirtschaftung oder Nutzung eines beteiligten Grundstückes
+und wirkt sich diese Änderung auf das Interesse eines einzelnen Genossenschafters aus, ist das Kostentreffnis auf Antrag der Schätzungskommission vom
+Vorstand neu festzusetzen. Ergibt sich daraus eine Mehrbelastung der übrigen
+Genossenschafter, ist das Verfahren nach § 14 durchzuführen.
+§ 37
+
+IX. Verweis auf anwendbares Recht
+
+1
+
+Für das Einsprache- und Beschwerdeverfahren gilt die Verordnung über die
+Verwaltungsrechtspflege.
+2
+Enthalten im übrigen diese Verordnung oder die gestützt darauf erlassenen
+Statuten keine Regelung, finden die Bestimmungen des Gemeindeorganisationsgesetzes sinngemäss Anwendung.
+§ 38
+
+X. Bestehende Flurgenossenschaften
+
+1
+
+Vor Inkrafttreten dieser Verordnung bestehende Flurgenossenschaften unterstehen dieser Verordnung.
+2
+Soweit erforderlich, kann die Aufsichtsbehörde Anpassungen der Statuten
+verlangen.
+
+2. Güterzusammenlegungen
+§ 39
+
+1. Allgemeines
+
+1
+
+Durch die Güterzusammenlegung werden vereinzelte Parzellen zu einer oder
+wenigen Parzellen so zusammengefasst oder ungünstige Formen von Grundstükken so verbessert, dass die neuen Parzellen für die Bewirtschaftung eine möglichst zweckmässige Lage, Form und Wegsamkeit erhalten.
+2
+In die Zusammenlegung werden alle Grundstücke innerhalb eines natürlichen
+oder wirtschaftlich abgegrenzten Gebietes einbezogen, welche erfasst werden
+müssen, um das Unternehmen in zweckentsprechender Weise durchzuführen.
+3
+In der Regel sind in land- und forstwirtschaftliche Zusammenlegungen kein
+Bau-, Garten- und Rebland sowie keine Grundstücke, auf denen Wohnhäuser
+oder gewerbliche Bauten stehen oder auf denen Steine, Kies, Lehm usw. gewerblich ausgebeutet wird, einzubeziehen.
+SRSZ 1.2.2005
+
+9
+
+312.310
+§ 40
+
+2. Durchführung
+a) Reihenfolge
+
+Nach Erteilung der Genehmigung gemäss § 11 dieser Verordnung sollen die
+Durchführungsarbeiten in folgender Reihenfolge vorgenommen werden:
+a) Aufnahme und Bonitierung des alten Besitzstandes;
+b) Erstellen des generellen Projektes für neue gemeinsame Anlagen;
+c) Ausarbeitung des generellen Kostenvoranschlages, des Entwurfes zu einem
+Kostenverteilplan und des Ausführungsprojektes;
+d) Aufstellen des Zuteilungsentwurfes;
+e) Vermarkung, Vermessung und Aufstellen der Geldausgleichstabelle;
+f) Aufstellung der Schlussabrechnung und des endgültigen Kostenverteilplanes.
+§ 41
+
+b) Richtlinien
+
+Die Schätzungskommission berücksichtigt bei der Bonitierung des alten Besitzstandes insbesondere:
+a) die Beschaffenheit des Bodens und die Oberflächengestaltung;
+b) die klimatischen Verhältnisse, die Besonnung und Wasserführung;
+c) die Verkehrslage und die bestehende Erschliessung;
+d) die Beschränkungen der Bewirtschaftungsmöglichkeiten;
+e) den Ertragswert der Obstbäume;
+f) bei Waldungen den Vorratswert.
+§ 42
+1
+
+3. Auflage, Einsprache- und Beschwerdeverfahren
+
+Nach dem jeweiligen Stand des Verfahrens sind auf der Gemeindekanzlei
+öffentlich aufzulegen:
+a) das Register über den alten Besitzstand, das Bonitierungsregister mit dem
+Bericht der Schätzungskommission, das generelle Projekt und der generelle
+Kostenvoranschlag;
+b) der Zuteilungsentwurf;
+c) das Ausführungsprojekt;
+d) der definitive Kostenverteilplan.
+2
+Jedem Mitglied ist die öffentliche Auflage mit einer Rechtsmittelbelehrung
+mitzuteilen und für sein Grundstück ein Auszug aus dem Register des alten
+Besitzstandes mit Bonitierung sowie die Fläche und der Bonitierungswert des
+neuen Besitzstandes und das endgültige Kostentreffnis mitzuteilen.
+3
+Innert 20 Tagen nach Zustellung der Mitteilung gemäss Absatz 2 können die
+Genossenschafter gegen die in Absatz 1 erwähnten Anordnungen beim Vorstand
+Einsprache erheben; dasselbe Recht steht dem Berechtigten an einer Grundlast,
+an einer Dienstbarkeit, an einem vorgemerkten oder angemerkten Rechte zu,
+soweit es sich um die Bereinigung solcher Rechte handelt.
+4
+Das Beschwerdeverfahren richtet sich nach § 14 Absatz 3.
+10
+
+312.310
+§ 43
+
+4. Grundsätze der Neuzuteilung
+
+1
+
+Durch die Neuzuteilung soll jedem Grundeigentümer Boden im Bonitätswerte
+seiner einbezogenen Grundstücke in möglichst wenigen und entsprechend ausgedehnten Stücken zugewiesen werden und zwar, soweit das unter Wahrung der
+Gleichheit durchführbar ist, in der Lage, in der sich die Schwerpunkte des alten
+Besitzstandes befunden haben.
+2
+Eine Entschädigung in Geld kann ausgerichtet werden:
+a) zur Ausgleichung kleiner Wertunterschiede zwischen altem und neuem
+Besitzstand;
+b) wenn nur ein kleines Grundstück von geringem Wert einbezogen wurde und
+es an geeignetem Boden zum Ersatz fehlt.
+3
+Werden mit der Zusammenlegung andere Bodenverbesserungen durchgeführt,
+wird der dadurch geschaffene Mehrwert bei der Neuzuteilung berücksichtigt.
+§ 44
+
+5. Gemeinsame Anlagen
+
+1
+
+Bei der Ausführung von gemeinsamen Anlagen wie Strassen, Wege, Kanalisationen und Wasserleitungen ist nach Genehmigung der Vorarbeiten durch den
+Regierungsrat (§11) sinngemäss wie bei den übrigen Bodenverbesserungsmassnahmen (§§ 12 ff.) vorzugehen.
+2
+Für die Erstellung solcher Anlagen sind der Landbedarf zu ermitteln und bei
+den Grundstücken vom Bonitierungswert ein gleichmässiger Abzug vorzunehmen.
+3
+Die Beiträge der Beteiligten können sofort oder im Rahmen der Abrechnung
+über die gesamte Güterzusammenlegung erhoben werden.
+§ 45
+
+6. Genehmigung des Regierungsrates
+
+1
+
+Die einzelnen Anordnungen gemäss § 42 Absatz 1 dieser Verordnung sind dem
+Regierungsrat nach Abschluss des Einsprache- und Beschwerdeverfahrens zur
+Genehmigung einzureichen.
+2
+Mit der Genehmigung der Neuzuteilung durch den Regierungsrat gehen die
+neuen Grundstücke ins Eigentum jener Person über, denen sie zugeteilt sind;
+damit tritt auch die Neuordnung der Dienstbarkeiten, Grundlasten, An- und
+Vormerkungen in Kraft. Der Regierungsrat kann zudem den Zeitpunkt des Besitzüberganges festsetzen.
+§ 46
+
+7. Grundbuchliche Behandlung
+
+1
+
+Die neuzugeteilten und die gemeinsamen Anlagen werden vermarkt und vermessen.
+2
+Der Vorstand meldet die aus der Güterzusammenlegung sich ergebenden
+Rechtsänderungen dem Grundbuchamt.
+3
+Der Grundbuchverwalter nimmt die Bereinigung der Grundpfandrechte vor (Art.
+802 bis 804 ZGB).
+4
+Soweit das eidgenössische Grundbuch noch nicht angelegt ist, ordnet der
+Regierungsrat die vorzeitige Einführung an.
+SRSZ 1.2.2005
+
+11
+
+312.310
+
+3. Grenzverbesserungen
+§ 47
+
+1. Zuständigkeit
+
+Streitigkeiten im Zusammenhang mit Grenzverbesserungen im Sinne von Art.
+81 des Landwirtschaftsgesetzes des Bundes beurteilt der Richter im ordentlichen Verfahren.
+§ 48
+
+2. Gebühren
+
+Für die Beurkundung von Rechtsgeschäften über Grenzveränderungen und für
+die Grundbucheintragungen sind die ordentlichen Gebühren um die Hälfte
+herabzusetzen.
+
+4. Integralprojekte
+§ 49
+
+I. Geltungsbereich
+
+1
+
+Die nachfolgenden Bestimmungen gelten für Verbesserungsmassnahmen,
+welche eine grössere zusammenhängende Landschaft umfassen, sofern sie von
+Bund und Kanton als Integralprojekte anerkannt werden.
+2
+Die Integralprojekte können neben land- und forstwirtschaftlichen Massnahmen auch Verbauungsmassnahmen umfassen.
+§ 50
+
+II. Verfahren
+1. Grundsatz
+
+Für das Verfahren sind die allgemeinen Bestimmungen über Flurgenossenschaften und Güterzusammenlegungen sinngemäss anzuwenden, soweit die nachfolgenden Bestimmungen keine Abweichungen vorsehen.
+§ 51
+
+2. Vorverfahren
+
+1
+
+Bevor ein lntegralprojekt an die Hand genommen werden kann, haben die
+zuständigen Amtsstellen auf Weisung des Regierungsrates umfassende Abklärungen zu treffen über die Notwendigkeit und die Möglichkeiten eines Integralprojektes und die in Frage kommenden Beitragsleistungen.
+2
+Der Regierungsrat entscheidet über die Ausarbeitung eines Vorprojektes.
+§ 52
+1
+
+3. Vorprojekt
+
+Das Vorprojekt gemäss § 6 dieser Verordnung umfasst alle Massnahmen,
+welche im Rahmen des Integralprojektes zur Durchführung gelangen sollen,
+sowie den mutmasslichen Zeitpunkt ihrer Verwirklichung.
+2
+Es ist so auszuarbeiten, dass es die Grundlage für die Erstellung des Kostenverteilplanes bilden kann.
+
+12
+
+312.310
+§ 53
+
+III. Ausführung des Unternehmens
+1. Kostenschätzung und Bauprogramm
+
+Nach Genehmigung der Gründung lässt der Vorstand in Zusammenarbeit mit
+den zuständigen Amtsstellen eine Kostenschätzung und ein Bauprogramm
+erstellen, das Aufschluss über die Reihenfolge und den Zeitpunkt der Verwirklichung der einzelnen Massnahmen gibt.
+§ 54
+
+2. Kostenverteilplan
+
+1
+
+Die Schätzungskommission ermittelt aufgrund des Vorprojektes den Kostenverteilplan.
+2
+Der Plan ist so auszugestalten, dass die auf die einzelnen Beteiligten entfallenden Treffnisse während der ganzen Zeit der Verwirklichung des Unternehmens möglichst gleichmässig ausfallen.
+3
+Ergeben sich bei der Verwirklichung des Vorprojektes oder der Ausarbeitung
+der Detailprojekte erhebliche Abweichungen gegenüber den ursprünglichen
+Vorhaben, oder ist der Nutzen einzelner am lntegralprojekt Beteiligter wesentlich anders, als dies nach dem Vorprojekt anzunehmen war, ordnet die Schätzungskommission eine Neuüberprüfung des Kostenverteilplanes an; Abweichungen gegenüber dem ersten Kostenverteilplan unterliegen dem Auflage- und
+Einspracheverfahren gemäss § 14 und § 15.
+§ 55
+
+3. Auflage-, Einsprache- und Beschwerdeverfahren; weiteres
+Vorgehen und Wirkungen
+
+1
+
+Der Vorstand legt den Plan des Einzugsgebietes, das Vorprojekt, die Kostenschätzung und den Kostenverteilplan öffentlich auf.
+2
+Das weitere Verfahren richtet sich nach den §§ 14 bis 16 dieser Verordnung.
+3
+Mit der Genehmigung der in Absatz 1 erwähnten Unterlagen durch den Regierungsrat treten die in § 16 Absatz 3 genannten Wirkungen ein.
+§ 56
+
+4. Ausführungsprojekte
+
+1
+
+Die Ausführungsprojekte werden entsprechend dem Baufortschritt ausgearbeitet.
+2
+Das Auflage- und Einspracheverfahren richtet sich nach § 14 dieser Verordnung; die Auflage ist öffentlich und den unmittelbar Betroffenen schriftlich
+anzuzeigen.
+3
+Nach Abschluss des Verfahrens gemäss Absatz 2 unterbreitet der Vorstand das
+Projekt dem Regierungsrat zur Genehmigung.
+III. Einzelmassnahmen
+§ 57
+
+1. Grundsatz
+
+Für Einzelmassnahmen finden die allgemeinen Bestimmungen über die Flurgenossenschaften sinngemäss Anwendung.
+SRSZ 1.2.2005
+
+13
+
+312.310
+§ 58
+
+2. Abweichende Bestimmungen
+
+1
+
+Das Gesuch an das zuständige Amt gemäss § 3 dieser Verordnung muss enthalten:
+a) Name, Vorname, Beruf und Wohnort des Gesuchstellers;
+b) Bezeichnung der dem Gesuchsteller zu Eigentum gehörenden und der in
+Pacht genommenen Grundstücke;
+c) Art und Umfang der Massnahme;
+d) grundpfandliche Belastung des Grundstückes;
+e) Angaben über die Vermögens- und Einkommensverhältnisse des Gesuchstellers.
+2
+Der Gesuchsteller hat das Amt zu ermächtigen, in die Steuerakten Einsicht zu
+nehmen. Das Amt kann weitere Unterlagen verlangen.
+IV. Schlussbestimmungen
+§ 59
+
+1. Aufhebung bisherigen Rechts
+
+Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom
+8. April 1968 betreffend den Vollzug des Gesetzes über Staatsbeiträge an land10
+wirtschaftliche Meliorationsmassnahmen aufgehoben.
+§ 60
+
+2. Inkrafttreten
+
+1
+
+Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Absatz 1
+der Kantonsverfassung unterstellt.
+2
+Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+11
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+1
+
+GS 17-137 mit Änderungen vom 28. November 1985 (GS 17-582), vom 8. Mai 1996 (GS 19126) und vom 26. November 2003 (LandwirtschaftsG; Abl 2003 1923).
+2
+SRSZ 210.100.
+3
+4
+5
+6
+7
+8
+9
+
+SRSZ 312.100.
+SRSZ 312.110.
+Abs. 1 in der Fassung vom 26. November 2003.
+Abs. 3 aufgehoben am 26. November 2003.
+Abs. 1 in der Fassung vom 8. Mai 1996.
+Aufhebung vom 28. November 1985.
+Aufhebung vom 28. November 1985.
+
+10
+
+GS 15-487.
+
+11
+
+Am 1. September 1979 (Abl 1979 740) und Änderungen vom 28. November 1985 am 1. Januar 1986 (Abl 1986 35), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738) und vom 26.
+November 2003 am 1. Januar 2005 (Abl 2004 1834) in Kraft getreten.
+
+14
