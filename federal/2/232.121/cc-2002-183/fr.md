@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes)"
 short: "ODes"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20020701-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.121
 
 (Ordonnance sur les designs, ODes)
-du 8 mars 2002 (Etat le 28 mai 2002)
+du 8 mars 2002 (Etat le 21 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 2, 23, al. 2, 24, al. 2 et 4, et 27, al. 2 et 3, de la loi fédérale
@@ -36,9 +36,10 @@ Compétence
 1 L’Institut fédéral de la Propriété intellectuelle (Institut) exécute les travaux admi-
 
 nistratifs découlant de la loi sur les designs et de la présente ordonnance.
-2 L’exécution des art. 46 à 49 de la loi sur les designs et des art. 36 à 39 de la présente ordonnance n’incombe pas à l’Institut mais à l’Administration fédérale des
-douanes.
+2 L’exécution des art. 46 à 49 de la loi sur les designs et des art. 36 à 39 de la pré-
 
+sente ordonnance n’incombe pas à l’Institut mais à l’Administration fédérale des
+douanes.
 Art. 2
 
 Délais
@@ -50,12 +51,9 @@ Art. 3
 
 Langue
 
-1 Les
-
-écrits adressés à l’Institut doivent être rédigés dans une langue officielle
-suisse.
-
+1 Les écrits adressés à l’Institut doivent être rédigés dans une langue officielle suisse.
 2 L’Institut peut exiger qu’une traduction des documents justificatifs qui ne sont pas
+
 rédigés dans une langue officielle lui soit remise, ainsi qu’une attestation de la conformité de celle-ci. Si, après sommation, il ne se voit remettre ni traduction d’un
 document justificatif ni attestation de la conformité de celle-ci, il ne prend pas en
 considération le document en question.
@@ -69,7 +67,6 @@ RS 172.010.31
 1
 
 232.121
-
 Art. 4
 
 Propriété industrielle
@@ -80,9 +77,9 @@ d’un design
 1 Si plusieurs personnes déposent un design (ci-après déposants) ou en sont les titu-
 
 laires, l’Institut les invite à constituer un mandataire commun.
-2 Tant que les déposants ou les titulaires n’ont pas constitué de mandataire, ils
+2 Tant que les déposants ou les titulaires n’ont pas constitué de mandataire, ils doi-
 
-doivent intervenir conjointement auprès de l’Institut.
+vent intervenir conjointement auprès de l’Institut.
 Art. 5
 
 Procuration
@@ -94,22 +91,18 @@ Art. 6
 Signature
 
 1 Les documents doivent être signés.
-2 Si un document est dépourvu de signature valable, l’Institut reconnaît la date de
+2 Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été
+présenté est reconnue à condition qu’un document au contenu identique et signé soit
+fourni dans le délai d’un mois suivant l’injonction de l’Institut.3
+3 Il n’est pas obligatoire de signer la demande d’enregistrement. L’Institut peut dési-
 
-remise de celui-ci, à condition qu’un document de même contenu et signé soit produit dans le mois suivant la sommation de l’Institut.
-3 Il n’est pas nécessaire que la demande d’enregistrement soit signée. L’Institut peut
-définir d’autres documents pour lesquels la signature n’est pas requise.
+gner d’autres documents qui ne doivent pas obligatoirement être signés.4
+Communication électronique
 
-Art. 7
+Art. 75
 
-Transactions administratives par voie électronique
-
-1 L’Institut peut autoriser les transactions administratives par voie électronique dans
-
-le cadre des dispositions générales régissant l’organisation judiciaire fédérale.
-2 Il peut rendre ses données accessibles à des tiers au moyen d’outils de consultation
-
-électronique; il peut offrir ce service à titre onéreux.
+1 L’Institut peut autoriser la communication électronique.
+2 Il détermine les modalités techniques et les publie de façon appropriée.
 
 Chapitre 2
 Section 1
@@ -129,6 +122,10 @@ Demande d’enregistrement
 
 1 La demande d’enregistrement doit contenir:
 
+3
+4
+5
+
 2
 
 a.
@@ -142,14 +139,17 @@ le nom et le prénom ou la raison sociale du déposant ainsi que son adresse;
 c.
 
 le nombre de designs déposés;
-
-d.
-
-un numéro attribué à chaque design déposé;
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
 
 232.121
 
 Designs - O
+
+d.
+
+un numéro attribué à chaque design déposé;
 
 e.
 
@@ -157,7 +157,7 @@ une représentation au moins de chaque design déposé;
 
 f.
 
-la désignation des produits pour lesquels les designs seront utilisés;.
+la désignation des produits pour lesquels les designs seront utilisés;
 
 g.
 
@@ -185,12 +185,13 @@ al. 4, de la loi sur les designs; le texte doit pouvoir être déchiffré au moy
 d’un système de lecture optique.
 
 3 Si l’ajournement de la publication d’un design à deux dimensions (dessin) a été
+
 requis conformément à l’art. 26 de la loi sur les designs, un exemplaire du design
 peut être remis à la place de sa représentation (art. 19, al. 3, de la loi sur les designs).
 4 L’Institut autorise la publication des représentations cinq jours après réception de
+
 la demande d’enregistrement, si aucune requête d’ajournement de la publication n’a
 été présentée à l’Institut dans ce délai.
-
 Art. 10
 
 Exigences quant aux représentations du design et à la taille d’un
@@ -198,15 +199,15 @@ dépôt multiple
 
 1 Les représentations du design doivent se prêter à la reproduction.
 2 Un dépôt multiple ne peut peser plus de 5 kg et ses dimensions ne peuvent excéder
-30 cm, quel que soit le nombre de designs déposés.
 
+30 cm, quel que soit le nombre de designs déposés.
 Art. 11
 
 Déclaration et document de priorité
 
 1 La déclaration de priorité au sens de la Convention d’Union de Paris du 20 mars
 
-1883 pour la protection de la propriété industrielle3 doit indiquer:
+1883 pour la protection de la propriété industrielle6 doit indiquer:
 a.
 
 la date du premier dépôt;
@@ -225,14 +226,13 @@ les pays pour lesquels le premier dépôt a été effectué.
 et indique le numéro de dépôt ou le numéro d’enregistrement du design. Il peut être
 remis en anglais.
 
-3
+6
 
 RS 0.232.01/.04
 
 3
 
 232.121
-
 Art. 12
 
 Propriété industrielle
@@ -262,8 +262,8 @@ Date du dépôt et date de la remise
 
 al. 1, de la loi sur les designs sont remis.
 2 Pour les envois postaux, est réputée date de la remise le jour auquel l’envoi a été
-remis à la Poste suisse à l’adresse de l’Institut.
 
+remis à la Poste suisse à l’adresse de l’Institut.
 Art. 15
 
 Examen formel
@@ -273,9 +273,9 @@ Examen formel
 art. 19, al. 1, et 20, de la loi sur les designs, ainsi qu’aux art. 9 et 10 de la présente
 ordonnance, l’Institut impartit un délai au déposant afin qu’il complète sa demande
 ou qu’il la corrige.
-2 Si l’irrégularité n’est pas corrigée dans le délai imparti, l’Institut juge tout ou par-
+2 Si l’irrégularité n’est pas corrigée dans le délai imparti, l’Institut juge tout ou partie
 
-tie de la demande d’enregistrement irrecevable.
+de la demande d’enregistrement irrecevable.
 Art. 16
 
 Examen matériel
@@ -318,6 +318,7 @@ la taxe d’ajournement de la publication si l’ajournement a été requis.
 Designs - O
 
 3 Si le déposant a requis l’ajournement de la publication du design, il doit s’acquitter
+
 de la taxe d’ajournement visée à l’al. 2, let. d, à la place de la taxe de publication
 visée à l’al. 2, let. b.
 4 Si l’enregistrement doit être publié à l’expiration de l’ajournement, le déposant
@@ -342,6 +343,7 @@ Publication au terme de l’ajournement
 rappeler au titulaire inscrit au registre ou à son mandataire qu’il doit payer la taxe de
 publication.
 2 Si l’ajournement de la publication d’un design à deux dimensions (dessin) a été
+
 requis conformément à l’art. 26 de la loi sur les designs et si un exemplaire du
 design a été remis à la place d’une représentation, l’Institut peut, quatre mois avant
 l’expiration de l’ajournement, rappeler au titulaire inscrit au registre ou à son mandataire qu’il doit remettre une représentation du design.
@@ -349,7 +351,9 @@ l’expiration de l’ajournement, rappeler au titulaire inscrit au registre ou 
 
 peut, après l’expiration de l’ajournement, être maintenue sur requête pour certains
 designs.
-4 Si la taxe de publication n’est pas payée au plus tard le dernier jour de l’ajournement ou si les représentations requises ne sont pas remises au moins deux mois
+4 Si la taxe de publication n’est pas payée au plus tard le dernier jour de l’ajour-
+
+nement ou si les représentations requises ne sont pas remises au moins deux mois
 avant l’expiration de l’ajournement, l’Institut radie l’enregistrement.
 
 Section 2
@@ -402,9 +406,10 @@ Contenu
 
 trement et toutes les inscriptions dans le registre.
 2 Les titres probants contenant des secrets de fabrication ou d’affaires ainsi que
+
 d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête ou d’office. Ce classement à part est mentionné
 dans le dossier.
-3 Le dossier peut être géré sous forme électronique.
+3 ...7
 
 Art. 23
 
@@ -424,18 +429,25 @@ droit sur le design déposé ou qu’il les met en garde contre une telle violat
 
 c.
 
-d’autres personnes, moyennant l’autorisation expresse du déposant ou de
-son mandataire.
+d’autres personnes, moyennant l’autorisation expresse du déposant ou de son
+mandataire.
 
-2 Les personnes mentionnées à l’al. 1 peuvent aussi consulter les pièces des demandes d’enregistrement qui ont été retirées ou que l’Institut a rejetées ou jugées irrecevables.
+2 Les personnes mentionnées à l’al. 1 peuvent aussi consulter les pièces des deman-
+
+des d’enregistrement qui ont été retirées ou que l’Institut a rejetées ou jugées irrecevables.
 3 Après l’enregistrement du design dans le registre, toute personne peut consulter le
+
 dossier, à moins que l’ajournement de la publication n’ait été requis.
 4 La consultation des documents justificatifs classés à part (art. 21, al. 2) relève de la
 
 compétence de l’Institut, qui se prononce après avoir consulté le titulaire.
 5 L’Institut peut percevoir une taxe de consultation.
 
+7
+
 6
+
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
 
 232.121
 
@@ -450,12 +462,11 @@ Conservation des pièces
 une copie des pièces relatives à cet enregistrement pendant cinq ans à compter de la
 radiation.
 2 Lorsque une demande d’enregistrement a été retirée ou lorsque l’Institut l’a rejetée
+
 ou jugée irrecevable, ce dernier conserve les pièces originales ou une copie de ces
 pièces pendant cinq ans à compter du retrait, du rejet ou de l’irrecevabilité.
-3 Les pièces peuvent être conservées sous forme électronique.
-4 Sur requête et contre paiement d’une taxe, l’Institut rend au titulaire les représen-
-
-tations et les exemplaires des designs déposés après l’expiration du délai de conservation. La requête doit être présentée au plus tard deux mois après l’expiration du
+3 ...8
+4 Sur requête et contre paiement d’une taxe, l’Institut rend au titulaire les représentations et les exemplaires des designs déposés après l’expiration du délai de conservation. La requête doit être présentée au plus tard deux mois après l’expiration du
 délai de conservation.
 
 Section 2
@@ -527,19 +538,21 @@ une description du design.
 
 a.
 
+8
+
 la prolongation de la protection et l’indication de la date à laquelle celle-ci
 prend effet;
-
-b.
-
-la radiation complète ou partielle de l’enregistrement et l’indication du motif
-de la radiation;
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
 
 7
 
 232.121
+b.
 
 Propriété industrielle
+
+la radiation complète ou partielle de l’enregistrement et l’indication du motif
+de la radiation;
 
 c.
 
@@ -547,10 +560,10 @@ le transfert de tout ou partie du droit sur le design;
 
 d.
 
-l’octroi d’une licence ou d’une sous-licence et l’indication du nom et du
-prénom ou de la raison sociale du preneur de licence ainsi que de son
-adresse; lorsqu’il s’agit d’une licence exclusive, cette précision est aussi inscrite, tout comme l’est la spécification des droits octroyés dans le cas d’une
-licence partielle;
+l’octroi d’une licence ou d’une sous-licence et l’indication du nom et du prénom ou de la raison sociale du preneur de licence ainsi que de son adresse;
+lorsqu’il s’agit d’une licence exclusive, cette précision est aussi inscrite, tout
+comme l’est la spécification des droits octroyés dans le cas d’une licence
+partielle;
 
 e.
 
@@ -566,7 +579,7 @@ g.
 les modifications des inscriptions figurant dans le registre.
 
 4 L’Institut peut inscrire d’autres indications d’intérêt public.
-5 Le registre peut être tenu sous forme électronique.
+5 ...9
 
 Art. 26
 
@@ -579,6 +592,7 @@ publication a été ajournée.
 
 extraits.
 3 L’Institut peut percevoir des taxes pour les consultations, les informations et les
+
 extraits.
 
 Section 3
@@ -594,17 +608,21 @@ Transfert
 design (acquéreur) de présenter la requête d’inscription du transfert.
 2 Celle-ci doit contenir:
 
+9
+
 8
 
 a.
 
-une déclaration expresse de l’ancien titulaire ou toute autre pièce jugée suffisante de laquelle ressort le transfert de tout ou partie du droit sur le design
-à l’acquéreur;
+une déclaration expresse de l’ancien titulaire ou toute autre pièce jugée suffisante de laquelle ressort le transfert de tout ou partie du droit sur le design à
+l’acquéreur;
 
 b.
 
 le nom et le prénom ou la raison sociale de l’acquéreur et son adresse, ainsi
 que ceux de son mandataire s’il en a constitué un.
+
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
 
 232.121
 
@@ -618,6 +636,7 @@ Licence
 
 incombe au titulaire ou au preneur de licence de présenter la requête
 d’inscription d’une licence.
+
 2 Celle-ci doit contenir:
 
 a.
@@ -676,21 +695,21 @@ Rectifications
 1 Les inscriptions erronées sont rectifiées sur requête.
 2 S’il commet une erreur par inadvertance, l’Institut rectifie l’inscription d’office.
 
-Art. 32
-
-Requête et taxes
-
-1 La requête de modification ou de rectification doit être présentée par écrit.
-2 Elle est soumise à une taxe.
-3 Si plusieurs modifications se référant au même design sont requises simultanément, la taxe ne sera perçue qu’une seule fois.
-
 9
 
 232.121
-
-Art. 33
+Art. 32
 
 Propriété industrielle
+
+Requête et taxes
+
+1 ...10
+2 La requête de modification ou de rectification est soumise à une taxe.11
+3 Si plusieurs modifications se référant au même design sont requises simultané-
+
+ment, la taxe ne sera perçue qu’une seule fois.
+Art. 33
 
 Modifications inscrites à titre gratuit
 
@@ -719,9 +738,10 @@ Section 4
 Radiation du design
 
 Art. 34
-1 La requête de radiation du design doit être présentée par écrit.
-2 Si la requête se fonde sur un jugement, il faut y annexer une copie dudit jugement
-et un document attestant son entrée en force.
+1 ...12
+2 Si la requête de radiation du design se fonde sur un jugement, il faut y annexer une
+
+copie dudit jugement et un document attestant son entrée en force.13
 3 L’Institut radie le design:
 
 a.
@@ -741,6 +761,22 @@ remise.
 4 En cas de radiation en vertu de l’al. 3, l’Institut informe le titulaire.
 5 La radiation d’un design est gratuite.
 
+10
+11
+12
+13
+
+10
+
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+
+232.121
+
+Designs - O
+
 Chapitre 4
 
 Publications de l’Institut
@@ -750,9 +786,6 @@ Art. 35
 Objet de la publication
 
 A moins que l’ajournement de la publication n’ait été requis, l’Institut publie:
-
-10
-
 a.
 
 l’enregistrement du design et les indications énumérées à l’art. 25, al. 1, let a
@@ -763,20 +796,14 @@ b.
 les indications énumérées à l’art. 25, al. 3 et 4, si leur publication paraît
 appropriée.
 
-232.121
+Art. 3614
 
-Designs - O
-
-Art. 36
-
-Organe de publication, forme de la publication et publication
-déterminante
+Organe de publication
 
 1 L’Institut détermine l’organe de publication.
-2 La publication peut se faire par voie électronique.
-3 La version électronique ne fait foi que si les données sont publiées exclusivement
+2 Sur demande et contre indemnisation des frais, l’Institut établit des copies sur
 
-sous forme électronique.
+papier de données publiées exclusivement sous forme électronique.
 
 Chapitre 5
 
@@ -807,10 +834,11 @@ présenter directement au bureau de douane où les objets fabriqués illicitemen
 importés ou exportés ou par laquelle ils transiteront.
 
 2 Le requérant doit prouver son droit au moyen d’un extrait du registre et faire valoir
+
 son intérêt à le protéger.
 3 La demande est valable deux ans, à moins qu’elle ne spécifie une durée de validité
-plus courte. Elle peut être renouvelée.
 
+plus courte. Elle peut être renouvelée.
 Art. 39
 
 Rétention des objets
@@ -821,25 +849,26 @@ d’une taxe ou il les entrepose chez un tiers aux frais du requérant.
 2 Le requérant est habilité à inspecter les objets retenus. La personne habilitée à en
 
 disposer peut assister à l’inspection.
-3 S’il s’avère, avant l’échéance des délais visés à l’art. 48, al. 2 ou 3, de la loi sur les
-designs, que le requérant ne pourra pas obtenir des mesures provisionnelles, les
-objets doivent être restitués sans délai.
+14
 
-Art. 40
-
-Taxes
-
-L’ordonnance du 22 août 1984 sur les taxes de l’Administration des douanes4 fixe
-les taxes de traitement de la demande d’intervention et de stockage des objets retenus.
-4
-
-RS 631.152.1
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
 
 11
 
 232.121
 
 Propriété industrielle
+
+3 S’il s’avère, avant l’échéance des délais visés à l’art. 48, al. 2 ou 3, de la loi sur les
+
+designs, que le requérant ne pourra pas obtenir des mesures provisionnelles, les
+objets doivent être restitués sans délai.
+Art. 40
+
+Taxes
+
+L’ordonnance du 22 août 1984 sur les taxes de l’Administration des douanes15 fixe
+les taxes de traitement de la demande d’intervention et de stockage des objets retenus.
 
 Chapitre 6
 
@@ -849,7 +878,7 @@ Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels5 est abrogée.
+L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels16 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
@@ -867,17 +896,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-5
+15
+16
 
 12
 
+RS 631.152.1
 [RS 2 874; RO 1956 863, 1962 467, 1968 627, 1970 256, 1972 2501, 1977 1994,
 1978 20, 1995 1789 5161]
 
 Designs - O
 
 232.121
-
 Annexe
 (art. 42)
 
@@ -885,14 +915,14 @@ Modifications du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
 
 1. Ordonnance du 26 avril 1993 sur la protection des topographies de
-produits semi-conducteurs (Ordonnance sur les topographies, OTo)6
+produits semi-conducteurs (Ordonnance sur les topographies, OTo)17
 Art. 7, let. g
 ...
 Art. 11
 ...
 
 2. Ordonnance du 19 octobre 1977 relative aux brevets d’invention
-(Ordonnance sur les brevets, OBI)7
+(Ordonnance sur les brevets, OBI)18
 Art. 6
 ...
 Art. 108, al. 1
@@ -902,8 +932,8 @@ Art. 109, al. 1, 2e phrase
 Art. 121, al. 2, 2e phrase
 ...
 
-6
-7
+17
+18
 
 RS 231.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -916,11 +946,11 @@ ordonnance.
 
 Propriété industrielle
 
-3. Ordonnance du 11 mai 1977 sur la protection des variétés8
+3. Ordonnance du 11 mai 1977 sur la protection des variétés19
 Art. 40, al. 1, phrase introductive, al. 2 et 3
 ...
 
-8
+19
 
 14
 
