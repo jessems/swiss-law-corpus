@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020701-de-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20021001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 23. Juli 2002)
+vom 20. September 1999 (Stand am 15. Oktober 2002)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -218,15 +218,16 @@ Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom
 209), Ziff. I der V des EFD vom 19. Januar 2000 (AS 2000 321), vom 30. März 2000
 (AS 2000 1016), vom 7. April 2000 (AS 2000 1133), vom 24. Mai 2000 (AS 2000
 1432), vom 29. Juni 2000 (AS 2000 1752), vom 12. Sept. 2000 (AS 2000 2483), vom
-29. Sept. 2000 (AS 2000 2533), II der V des EFD vom 5. Dez. 2000 (AS 2001 129), I der
-V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 2001 984 1070),
-vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651), vom 31. Juli
-2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268), vom 28. Sept. 2001 (AS
-2001 2448), vom 29. Okt. 2001 (AS 2001 2556), vom 29. Nov. 2001 (AS 2001 2980),
-vom 23. Nov. 2001 (AS 2001 3077), vom 20. Dez. 2001 (AS 2002 206), vom 28. Febr.
-2002 (AS 2002 327), vom 27. März 2002 (AS 2002 568), vom 29. Mai 2002 (AS 2002
-1472), vom 31. Mai 2002 (AS 2002 1473 1475), vom 27. Juni 2002 (AS 2002 1768) und
-vom 28. Juni 2002 (AS 2002 1927).
+29. Sept. 2000 (AS 2000 2533), Ziff. II der V des EFD vom 5. Dez. 2000 (AS 2001 129),
+Ziff. I der V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 2001
+984 1070), vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651), vom
+31. Juli 2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268), vom 28. Sept. 2001
+(AS 2001 2448), vom 29. Okt. 2001 (AS 2001 2556), vom 29. Nov. 2001 (AS 2001
+2980), vom 23. Nov. 2001 (AS 2001 3077), vom 20. Dez. 2001 (AS 2002 206), vom
+28. Febr. 2002 (AS 2002 327), vom 27. März 2002 (AS 2002 568), vom 29. Mai 2002
+(AS 2002 1472), vom 31. Mai 2002 (AS 2002 1473 1475), vom 27. Juni 2002 (AS 2002
+1768), vom 28. Juni 2002 (AS 2002 1927), vom 20. Aug. 2002 (AS 2002 2711), vom
+13. Sept. 2002 (AS 2002 3000) und vom 30. Sept. 2002 (AS 2002 3173).
 
 3
 
@@ -565,12 +566,12 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-8.00
+8.—
 —.60
-6.00
+6.—
 1.50
-8.00
-11.50
+8.—
+12.50
 12.50
 —.60
 40.—
@@ -749,7 +750,7 @@ Ernährung ohne Futtermittelanfall
 zur Herstellung von
 Corn-Flakes
 
-10.80
+13.20
 
 zu technischen
 Zwecken
@@ -808,9 +809,9 @@ Ernährung ohne Futtermittelanfall
 zur menschlichen
 Ernährung ohne Futtermittelanfall
 
-4.00
+4.—
 10.—
-15.00
+18.—
 10.—
 10.—
 
@@ -836,15 +837,13 @@ Malz, auch geröstet
 – geröstet
 20 12 – – nicht zerkleinert
 20 93 – – anderes
-Malz
-1107.
-10 12 – nicht geröstet
-20 12 – geröstet
-1107.
-Malz, auch geröstet
-10 12
+1107. 10 12 Malz
+20 12 – nicht geröstet
+– geröstet
+1107. 10 12 Malz, auch geröstet
 20 12
 1108.
+
 Stärke
 11 90 – Weizenstärke
 11 90 – Weizenstärke
@@ -895,8 +894,8 @@ brutto
 1.50
 10.—
 
-7.70
 8.75
+9.80
 1.85
 
 zur Herstellung von
@@ -1542,11 +1541,11 @@ Mannit, Sorbit, deren
 Ester und Gluconsäure
 
 1.—
-20.58
+27.58
 
 zur Raffinierung
 
-35.05
+41.40
 
 zu technischen
 Zwecken
@@ -1767,10 +1766,47 @@ Tarifnummer
 Warenbezeichnung
 
 30 10 Weizenmalzkleie, aromatisiert
+2309.
 
-Verwendung
+Tierfutterzubereitungen ohne Futterwert
+*90 81
+*90 82
+*90 89
+
+2903.
+
+Chloroform (Trichlormethan),
+13 00 technisches
+
+3823.
+
+Stearinsäure
+11 90
 
 3824.
+
+Zubereitungen auf der Basis von Kaolin
+90 98 (Slurry)
+3906.
+Acrylnitril-Methacrylat-Pfropfcopolymer
+9090 auf Butadien/Acrylnitril-Elastomer
+3920. 10 00 Fasermasse aus Polyethylenfibrillen,
+in Form von rechteckigen, mit Wasser
+getränkten Platten
+3920.
+Andere Platten, Blätter und Folien aus
+10 00/ kompakten Kunststoffen, andere als aus
+71 90 Vulkanfiber, weder verstärkt,
+73 00/ geschichtet noch auf ähnliche Weise mit
+99 00 anderen Stoffen vereinigt, ohne Unterlage
+
+4104.
+
+Nasse an- oder vorgegerbte Leder, mit
+11 00/ mehr als 50 Gewichtsprozent Wasser
+19 00
+
+Verwendung
 
 zur Verwendung als
 Brotbackhilfsmittel
@@ -1791,51 +1827,6 @@ zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
 
-4104.
-
-zur Herstellung von
-Verpackungsfolien
-zur Herstellung von
-fotografischen Filmen,
-auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten
-oder beschichteten Folien zum Bedrucken oder
-Beschriften
-zum Gerben
-
-2309.
-
-Tierfutterzubereitungen ohne Futterwert
-*90 81
-*90 82
-*90 89
-
-2903.
-
-Chloroform (Trichlormethan),
-13 00 technisches
-
-3823.
-
-Stearinsäure
-11 90
-
-Zubereitungen auf der Basis von Kaolin
-90 98 (Slurry)
-3906.
-Acrylnitril-Methacrylat-Pfropfcopolymer
-9090 auf Butadien/Acrylnitril-Elastomer
-3920.
-Andere Platten, Blätter und Folien aus
-10 00/ kompakten Kunststoffen, andere als aus
-71 90 Vulkanfiber, weder verstärkt,
-73 00/ geschichtet noch auf ähnliche Weise mit
-99 00 anderen Stoffen vereinigt, ohne Unterlage
-
-Nasse an- oder vorgegerbte Leder, mit
-11 00/ mehr als 50 Gewichtsprozent Wasser
-19 00
-
 Zollansatz
 Fr. je 100 kg
 brutto
@@ -1847,18 +1838,29 @@ frei
 1.—
 
 —.03
+
+zur Herstellung von Verpackungsfolien
+zur Herstellung von
+Faserzement
+
 –.10
+
+zur Herstellung von
+fotografischen Filmen,
+auch lediglich Auftragen einer Haftschicht
+für die lichtempfindliche Emulsion; Herstellung von antistatisierten
+oder beschichteten Folien zum Bedrucken oder
+Beschriften
+zum Gerben
+
 10.—
+
+3.80
 
 —.30
 
 4105.
 10 00
-4106.
-21 00/
-31 00/
-40 00/
-91 00
 
 *
 
@@ -1875,15 +1877,13 @@ In der Einfuhrdeklaration ist der Produktename gemäss Bewilligung der Eidg.
 
 631.146.31
 
-Zollordnung im allgemeinen
-
 Tarifnummer
+
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
 Verwendung
-
-4703.
 
 Sulfat-Holzzellstoff, anderer als solcher
 zum Auflösen
@@ -1892,6 +1892,16 @@ zur Herstellung von
 Papier und Pappe oder
 Windeln und dgl.
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+4106.
+21 00/
+31 00/
+40 00/
+91 00
+4703.
 21 00
 29 00
 4705.
@@ -1939,14 +1949,6 @@ Kammgarngewebe aus Wolle oder aus
 19 90
 90 10
 90 90
-5208.
-Batist-, Calicot-, Cambric-, Mousseline-,
-11 00/ Nansooc-, Percal- und Voilegewebe aus
-19 00 Baumwolle, roh, mit einem Quadratmetergewicht von nicht mehr als 60 g
-5208.
-Batist-, Calicot-, Cambric-, Mousseline-,
-12 00/ Nansooc-, Percal- und Voilegewebe aus
-19 00 Baumwolle, roh, mit einem Quadratmetergewicht als 60 bis 120 g
 
 18
 
@@ -1965,10 +1967,6 @@ zur Herstellung von
 Verpackungen
 gewerbsmässige
 Stickerei
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 —.10
 —.35
@@ -1996,55 +1994,25 @@ Stickerei
 
 25.—
 
-gewerbsmässige
-Stickerei
-
-50.—
-
-gewerbsmässige
-Stickerei
-
-10.—
-
 631.146.31
 
 Zollbegünstigungsverordnung
 
 Tarifnummer
 
-5208.
-
 Warenbezeichnung
 
+5208.
+
+Batist-, Calicot-, Cambric-, Mousseline-,
+11 00/ Nansooc-, Percal- und Voilegewebe aus
+19 00 Baumwolle, roh, mit einem Quadratmetergewicht von nicht mehr als 60 g
+5208.
+Batist-, Calicot-, Cambric-, Mousseline-,
+12 00/ Nansooc-, Percal- und Voilegewebe aus
+19 00 Baumwolle, roh, mit einem Quadratmetergewicht als 60 bis 120 g
+5208.
 Gewebe aus Baumwolle, roh oder roh12 00/ cremiert, mit einem Quadratmeterge19 00 wicht von mehr als 120 g
-
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-gewerbsmässige
-Stickerei
-
-20.—
-
-zur Herstellung von
-Seilen, Kordeln,
-Bändern und Gurten
-zum Umspinnen oder
-Umzwirnen
-
-40.—
-
-zur Herstellung von
-Seilen, Kordeln, Bänder
-und Gurten
-zum Zwirnen oder
-Weben
-
-8.—
-
 5209.
 11 00/
 19 00
@@ -2058,10 +2026,9 @@ Weben
 11 00
 21 00
 5402.
-5402.
-
 Multifilament-Garne, rohweiss, im
 10 00 Titerbereich von 940 bis 1880 dtex
+5402.
 
 Synthetische Filamentgarne (andere als
 10 00 Nähgarne) aus Polyamid, roh, gebleicht
@@ -2090,9 +2057,43 @@ texturiert, nicht in Aufmachung für den
 Einzelverkauf
 5404.
 Monofile (Elastomerfäden) aus Polyuret10 00 han, roh, gebleicht oder weiss mattiert
-Synthetische Monofile in Längen von
-höchstens 1,5 m, auch in Bündeln mit
-anderen Fasern gemischt
+
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+gewerbsmässige
+Stickerei
+
+50.—
+
+gewerbsmässige
+Stickerei
+
+10.—
+
+gewerbsmässige
+Stickerei
+
+20.—
+
+zur Herstellung von
+Seilen, Kordeln,
+Bändern und Gurten
+zum Umspinnen oder
+Umzwirnen
+
+40.—
+
+zur Herstellung von
+Seilen, Kordeln, Bänder
+und Gurten
+zum Zwirnen oder
+Weben
+
+8.—
 
 10.—
 
@@ -2109,17 +2110,11 @@ Umzwirnen
 
 zum Umspinnen oder
 Umzwirnen
-zur Herstellung von
-Bürsten- und Pinsel
-waren, Besen und
-Staubwischern
 
 10.—
 
 70.—
 10.—
-
-30.—
 
 19
 
@@ -2132,6 +2127,19 @@ Tarifnummer
 Zollordnung im allgemeinen
 
 Warenbezeichnung
+
+Verwendung
+
+Synthetische Monofile in Längen von
+höchstens 1,5 m, auch in Bündeln mit
+anderen Fasern gemischt
+
+zur Herstellung von
+Bürsten- und Pinsel
+waren, Besen und
+Staubwischern
+gewerbsmässige
+Stickerei
 
 Gewebe aus synthetischen
 41 00 Filamentgarnen, roh, gebleicht, weiss
@@ -2183,14 +2191,11 @@ Quadratmetergewicht von
 
 20
 
-Verwendung
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
-gewerbsmässige
-Stickerei
+30.—
 
 100.—
 

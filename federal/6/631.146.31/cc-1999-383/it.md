@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020701-it-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20021001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 23 luglio 2002)
+del 20 settembre 1999 (Stato 15 ottobre 2002)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -77,6 +77,7 @@ Nuovo testo giusta il n. I dell’O del DFF del 10 dic. 1999 (RU 2000 209).
 Fondamenti per la riscossione del dazio
 
 4 Hanno diritto a una restituzione gli agricoltori indigeni ingrassatori di volatili che
+
 producono annualmente nella propria azienda almeno 500 kg di volatili (peso vivo)
 nutriti con foraggi importati.
 5 Le domande di restituzione vanno presentate all’Ufficio federale dell’agricoltura.
@@ -163,10 +164,6 @@ o di lepri o di selvaggina, congelate
 foraggio per animali
 diversi da quelli da
 redditoa
-Siero di latte in polvere, demineralizzato per la fabbricazione di
-prodotti alimentari o
-come foraggio di complemento per animali
-giovani
 
 —.10
 
@@ -195,8 +192,6 @@ Frattaglie commestibili di animali
 0208.
 10 00
 90 10
-0404.
-10 00
 
 Dazio di
 favore
@@ -206,8 +201,6 @@ peso lordo
 —.10
 
 —.10
-
-50.—
 
 a
 
@@ -228,8 +221,9 @@ dell’8 gen. 2001 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del
 del 29 ott. 2001 (RU 2001 2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 2001
 (RU 2001 3077), del 20 dic. 2001 (RU 2002 206), del 28 feb. 2002 (RU 2002 327), del
 27 mar. 2002 (RU 2002 568), del 29 mag. 2002 (RU 2002 1472), del 31 mag. 2002
-(RU 2002 1473 1475), del 27 giu. 2002 (RU 2002 1768) e del 28 giu. 2002 (RU 2002
-1927).
+(RU 2002 1473 1475), del 27 giu. 2002 (RU 2002 1768), del 28 giu. 2002 (RU 2002
+1927), del 20 ago. 2002 (RU 2002 2711), del 13 set. 2002 (RU 2002 3000) e del 30 set.
+2002 (RU 2002 3173).
 
 3
 
@@ -243,10 +237,15 @@ Designazione della merce
 
 Impiego
 
-0407.
+0404.
 
-Uova di volatili, in guscio, fresche
+Siero di latte in polvere, demineralizzato
 
+per la fabbricazione di
+prodotti alimentari o
+come foraggio di
+complemento per
+animali giovani
 come uova di trasformazione destinate
 all’industria alimentare
 come uova di trasformazione destinate
@@ -275,7 +274,13 @@ per la fabbricazione di
 confettura
 per l’ulteriore lavorazione
 
+10 00
+
+0407.
+
+Uova di volatili, in guscio, fresche
 00 10
+
 0407.
 
 Uova di volatili, in guscio, fresche
@@ -306,12 +311,9 @@ Frutta, anche cotte in acqua o al vapore,
 *10 00 congelate, senza aggiunta di zucchero o
 *20 90 di altri dolcificanti, all’ingrosso
 *90 10
-1001.
-Frumento (grano) duro, non denaturato
-10 39
-
 a
 
+35.—
 1.—
 
 1.—
@@ -322,23 +324,19 @@ a
 3.—
 10.—
 
-3.—
-
 Osservazioni
 
 0811.
 
 4
 
-35.—
+50.—
 
 Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e caprina nonché i conigli e il pollame domestico
 
 *
 
 7
-
-per usi tecnici
 
 Dazio di
 favore
@@ -362,7 +360,18 @@ Designazione della merce
 
 Impiego
 
-1001
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+1001.
+
+Frumento (grano) duro, non denaturato
+
+per usi tecnici
+
+3.—
 
 Frumento (grano) duro, non denaturato
 
@@ -383,6 +392,10 @@ per la fabbricazione
 di amido
 per usi tecnici
 
+3.—
+
+10 39
+1001
 *10 39
 
 1001
@@ -421,11 +434,6 @@ Segala
 Orzo
 00 69
 
-1005.
-
-Granoturco
-90 29
-
 a
 
 per la fabbricazione di
@@ -437,15 +445,6 @@ per usi tecnici
 per la fabbricazione di
 estratti di malto per
 alimenti
-per la fabbricazione
-di pop–corn
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-3.—
 
 11.—
 20.—
@@ -458,7 +457,6 @@ esenti
 2.—
 28.—
 1.85
-—.50
 
 Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e caprina nonché i conigli e il pollame domestico
 
@@ -494,10 +492,12 @@ Designazione della merce
 
 Impiego
 
-1007.
+1005.
 
-Sorgo a grani
+Granoturco
 
+per la fabbricazione
+di pop–corn
 per la fabbricazione di
 derrate alimentari, con
 residui per il foraggiamento
@@ -524,7 +524,12 @@ per la fabbricazione
 di amido
 per usi tecnici
 
+90 29
+1007.
+
+Sorgo a grani
 00 29
+
 1008.
 
 Grano saraceno
@@ -587,6 +592,7 @@ favore
 Fr. / 100 kg
 peso lordo
 
+—.50
 8. —
 
 —.60
@@ -597,7 +603,7 @@ peso lordo
 
 8.—
 
-11.50
+12.50
 
 12.50
 
@@ -829,7 +835,7 @@ per il foraggiamento
 per la fabbricazione di
 corn-flakes
 
-10.80
+13.20
 
 per usi tecnici
 
@@ -873,7 +879,7 @@ per usi tecnici
 40.—
 
 10.—
-15.00
+18.00
 
 10.—
 10.—
@@ -988,8 +994,8 @@ peso lordo
 1.50
 10.—
 
-7.70
 8.75
+9.80
 1.85
 
 1.—
@@ -1604,7 +1610,7 @@ per la fabbricazione di
 mannite, sorbite, dei loro esteri e di acido gluconico
 per la raffinazione
 
-20.58
+27.58
 
 per usi tecnici
 
@@ -1642,7 +1648,7 @@ evaporati, disseccati, in recipienti di più minestre e salse pronte
 di 5 kg
 per la cottura o il consumo
 
-35.05
+41.40
 
 6.—
 3.—
@@ -1844,6 +1850,9 @@ Preparazioni a base di caolino
 90 98 (slurry)
 3906.
 Copolimero aggiunto di acrilonitrile90 90 metacrilato su elastomero di butadine/acrilonitrile
+3920 10 00 Massa fibrosa costituita da fibrille
+di polietilene, sotto forma di lastre
+rettangolari inzuppate d’acqua
 3920.
 Altre lastre, altri fogli e pellicole di
 10 00/ materie plastiche non alveolari, diversi
@@ -1882,17 +1891,6 @@ detta «autocopiante»
 per l’ulteriore lavorazione
 per la fabbricazione di
 fogli d’imballaggio
-per la fabbricazione di
-pellicole fotografiche,
-anche con semplice
-spalmatura di uno strato
-adesivo per l’emulsione
-sensibilizzata;
-per la fabbricazione di
-film antistatici o con
-trattamento di superficie, su uno o ambedue i
-lati
-per la concia
 
 Dazio di
 favore
@@ -1908,6 +1906,24 @@ esenti
 
 —.03
 —.10
+
+per la fabbricazione di
+fibre-cemento
+
+3.80
+
+per la fabbricazione di
+pellicole fotografiche,
+anche con semplice
+spalmatura di uno strato
+adesivo per l’emulsione
+sensibilizzata;
+per la fabbricazione di
+film antistatici o con
+trattamento di superficie, su uno o ambedue i
+lati
+per la concia
+
 10.—
 
 —.30
