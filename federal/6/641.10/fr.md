@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Loi fédérale du 27 juin 1973 sur les droits de timbre (LT)"
 short: "LT"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-19990101-fr-pdf-a-1.pdf"
+version: "1999-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/19990401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-19990401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les droits de timbre
 641.10
 
 (LT)
-du 27 juin 1973 (Etat le 15 décembre 1998)
+du 27 juin 1973 (Etat le 30 mars 1999)
 
 L'Assemblée fédérale de la Confédération suisse,
 vu l'article 41bis, 1er alinéa, lettre a, 2e et 3e alinéas, de la constitution fédérale1;
@@ -90,7 +90,7 @@ Art. 3
 Les documents que la présente loi soumet à un droit de timbre ou qu'elle déclare
 exonérés ne peuvent être frappés par les cantons de droits de timbre ou de droits
 d'enregistrement du même genre. Le Tribunal fédéral connaît en instance unique des
-contestations relatives à cette disposition (art. 116 OJ8.
+contestations relatives à cette disposition (art. 116 OJ8).
 
 IV. Définitions
 Art. 4
@@ -115,7 +115,7 @@ par un gage immobilier, conformément à l'article 875 du code civil9, les titre
 2
 
 Abrogé par le ch. I de la LF du 5 oct. 1984 (RO 1985 1963; FF 1981 III 705).
-RS 173.100
+RS 173.110
 RS 210
 
 641.10
@@ -178,15 +178,15 @@ b.
 
 ...16
 
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993 (RO 1993
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
 222 227; FF 1991 IV 481 505).
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
 222 227; FF 1991 IV 481 505).
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993 (RO 1993
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
 222 227; FF 1991 IV 481 505).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
 (RO 1993 222 227; FF 1991 IV 481 505).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
 (RO 1993 222 227; FF 1991 IV 481 505).
 5e tiret introduit par l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1 er juillet
 1992 (RS 220 in fine).
@@ -261,7 +261,7 @@ affecté à des buts semblables, en cas de dissolution de la société;
 Nouvelle teneur selon l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1 er juillet
 1992 (RS 220 in fine).
 Abrogée par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993 (RO 1993
 222 227; FF 1991 IV 481 505).
 
 641.10
@@ -368,22 +368,34 @@ droits de participation: lors du versement ou du transfert;
 f.33 Pour les obligations et les papiers monétaires: lors de leur émission;
 2 ...34
 
+30
+31
+32
+33
+34
+
+6
+
+Nouvelle teneur selon l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juillet
+1992 (RS 220 in fine).
+Introduite par l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1 er juillet 1992 (RS
+220 in fine).
+Abrogée par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés (RO 1998 669; FF 1997 II 1058).
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
+222 227; FF 1991 IV 481 505).
+Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+
+641.10
+
+LT
+
 III. Taux et base de calcul du droit
 Art. 8
 
 Droits de participation35
 
 1 Le droit d’émission sur les droits de participation s'élève à 1 pour cent et se calcule:36
-
-30
-31
-32
-33
-34
-35
-36
-
-6
 
 a.
 
@@ -394,24 +406,6 @@ sur la valeur nominale;
 b.
 
 Pour les versements supplémentaires: sur le montant du versement;
-
-Nouvelle teneur selon l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1 er juillet
-1992 (RS 220 in fine).
-Introduite par l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1 er juillet 1992 (RS
-220 in fine).
-Abrogée par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés (RO 1998 669; FF 1997 II 1058).
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
-222 227; FF 1991 IV 481 505).
-Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
-(RO 1993 222 227; FF 1991 IV 481 505).
-Nouvelle teneur selon le ch. I 3 de LF du 10 oct. 1997 sur la réforme 1997 de l’imposition
-des sociétés, en vigueur depuis le 1er avril 1998 (RO 1998 669 677; FF 1997 II 1058).
-
-641.10
-
-LT
 
 c.
 
@@ -448,20 +442,38 @@ Sur les bons de jouissance émis gratuitement: à 3 francs par bon de jouissance
 2 Les versements effectués au cours d'un exercice sur le capital social d'une société
 
 coopérative ne sont soumis au droit d'émission que dans la mesure où ils sont supérieurs aux remboursements de capital social effectués durant le même exercice.
-Art. 9a42
 
-Obligations et papiers monétaires
-
-Le droit d'émission sur les obligations et les papiers monétaires (art. 4, 3e à 5e al.) se
-calcule sur la valeur nominale et s'élève:
-
+35
+36
 37
 38
 39
 40
 41
-42
 
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
+(RO 1993 222 227; FF 1991 IV 481 505).
+Nouvelle teneur selon le ch. I 3 de LF du 10 oct. 1997 sur la réforme 1997 de l’imposition
+des sociétés, en vigueur depuis le 1er avril 1998 (RO 1998 669 677; FF 1997 II 1058).
+Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Abrogée par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés (RO 1998 669; FF 1997 II 1058).
+Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Nouvelle teneur selon l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juillet
+1992 (RS 220 in fine).
+
+7
+
+641.10
+Art. 9a42
+
+Impôts
+
+Obligations et papiers monétaires
+
+Le droit d'émission sur les obligations et les papiers monétaires (art. 4, 3e à 5e al.) se
+calcule sur la valeur nominale et s'élève:
 a.
 
 Pour les obligations d'emprunt, les titres de rente, les lettres de gage et les
@@ -476,22 +488,6 @@ c.
 
 Pour les papiers monétaires: à 0,6 pour mille calculé pour chaque jour de la
 durée à 1/360e de ce taux.
-
-Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Abrogée par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés (RO 1998 669; FF 1997 II 1058).
-Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Nouvelle teneur selon l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1 er juillet
-1992 (RS 220 in fine).
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
-222 227; FF 1991 IV 481 505).
-
-7
-
-641.10
-
-Impôts
 
 IV. Obligation fiscale
 Art. 10
@@ -514,25 +510,19 @@ Art. 11
 Le droit d'émission échoit:
 a.
 
-Sur les parts sociales de sociétés coopératives: trente jours après la taxation
-officielle;
-
-b.47 Sur les droits de participation, les obligations de caisse et les papiers monétaires qui sont émis de façon continue48: 30 jours après l'expiration du trimestre
-durant lequel la créance fiscale est née (art. 7);
-c.
-
+42
 43
 44
 45
 46
-47
-48
 
 8
 
-Dans tous les autres cas: trente jours après la naissance de la créance fiscale
-(art. 7).
+Sur les parts sociales de sociétés coopératives: trente jours après la taxation
+officielle;
 
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
+222 227; FF 1991 IV 481 505).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
 (RO 1993 222 227; FF 1991 IV 481 505).
 Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
@@ -540,14 +530,17 @@ Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 
 222 227; FF 1991 IV 481 505).
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
 222 227; FF 1991 IV 481 505).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
-(RO 1993 222 227; FF 1991 IV 481 505).
-Adapté par la Commission de rédaction de l'Ass. féd. à la modification du 4 oct. 1991 du
-droit des sociétés anonymes (CO – RS 220 et art. 33 LREC – RS 171.11).
 
 641.10
 
 LT
+
+b.47 Sur les droits de participation, les obligations de caisse et les papiers monétaires qui sont émis de façon continue48: 30 jours après l'expiration du trimestre
+durant lequel la créance fiscale est née (art. 7);
+c.
+
+Dans tous les autres cas: trente jours après la naissance de la créance fiscale
+(art. 7).
 
 VI. Sursis à la perception et remise du droit
 Art. 12
@@ -562,16 +555,22 @@ Règle
 
 1 Le droit de négociation a pour objet le transfert à titre onéreux de la propriété des
 
-documents indiqués au 2e alinéa, si l'un des contractants ou l'un des intermédiaires est
-un commerçant suisse de titres.
+documents indiqués à l'alinéa 2, si l'un des contractants ou l'un des intermédiaires est
+un commerçant de titres au sens de l'al. 3.49
 2 Sont des documents imposables:
+
+47
+48
+49
+
+50
 
 a.
 
 Les titres suivants émis par une personne domiciliée en Suisse:
 1. Les obligations (art. 4, 3e et 4e al.);
 2. Les actions, les parts sociales de sociétés à responsabilité limitée et de
-sociétés coopératives, les bons de participation49, les bons de jouissance;
+sociétés coopératives, les bons de participation50, les bons de jouissance;
 3. Les parts de fonds de placement;
 
 b.
@@ -580,76 +579,105 @@ Les titres émis par une personne domiciliée à l'étranger et remplissant les 
 fédéral doit exonérer du droit l'émission de titres étrangers, si la situation
 monétaire ou le marché des capitaux l'exige;
 
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
+(RO 1993 222 227; FF 1991 IV 481 505).
+Adapté par la Commission de rédaction de l'Ass. féd. à la modification du 4 oct. 1991 du
+droit des sociétés anonymes (CO – RS 220 et art. 33 LREC – RS 171.11).
+Nouvelle teneur selon le ch. I de l'AF du 19 mars 1999 concernant des mesures urgentes
+dans le domaine du droit de timbre de négociation, en vigueur au plus tard jusqu'au 31 déc.
+2002 (RO 1999 1287; FF 1999 899).
+Adapté par la Commission de rédaction de l'Ass. féd. à la modification du 4 oct. 1991 du
+droit des sociétés anonymes (CO – RS 220 et art. 33 LREC – RS 171.11).
+
+9
+
+641.10
 c.
 
+Impôts
+
 Les documents relatifs à des sous-participations à des titres au sens des lettres
-a et b.50
+a et b.51
 
 3 Sont des commerçants de titres:
-
-49
-50
-51
 
 a.
 
 Les banques et les sociétés financières à caractère bancaire au sens de la loi
-fédérale sur les banques et les caisses d'épargne51, ainsi que la Banque nationale suisse;
+fédérale sur les banques et les caisses d'épargne52, ainsi que la Banque nationale suisse;
 
 b.
 
 Les personnes physiques et morales et les sociétés de personnes suisses, ainsi
 que les établissements et les succursales suisses d'entreprises étrangères qui
 ne tombent pas sous le coup de la lettre a, et dont l'activité consiste exclusivement, ou pour une part essentielle,
-
-Adapté par la Commission de rédaction de l'Ass. féd. à la modification du 4 oct. 1991 du
-droit des sociétés anonymes (CO – RS 220 et art. 33 LREC – RS 171.11).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
-(RO 1993 222 227; FF 1991 IV 481 505).
-RS 952.0
-
-9
-
-641.10
-
-Impôts
-
-1.
-
-A exercer pour le compte de tiers le commerce de documents imposables
+1. A exercer pour le compte de tiers le commerce de documents imposables
 (commerçants), ou
-A s'entremettre en tant que conseiller en placement ou gérant de fortune
+2. A s'entremettre en tant que conseiller en placement ou gérant de fortune
 dans l'achat et la vente de documents imposables (intermédiaires);
 
-2.
-c.
-
-Les directions de fonds de placement;
-
-d.
-
-Les sociétés anonymes, les sociétés en commandite par actions, les sociétés à
-responsabilité limitée et les sociétés coopératives qui ne tombent pas sous le
-coup des lettres a et b et dont l'actif se compose, d'après le dernier bilan, pour
-plus de 10 millions de francs de documents imposables au sens du 2e alinéa.52
-
+c.53 Les directions suisses de fonds de placement;
+d.54 Les sociétés anonymes, les sociétés en commandite par actions, les sociétés à
+responsabilité limitée et les sociétés coopératives suisses qui ne tombent pas
+sous le coup des let. a et b et dont l'actif se compose, d'après le dernier bilan,
+pour plus de 10 millions de francs de documents imposables au sens de l'al.
+2.;
+e.55 Les membres étrangers d'une bourse suisse pour les titres suisses traités à cette
+bourse.56
 Art. 14
 
 Exceptions
 
 1 Ne sont pas soumis au droit de négociation:
 
-a.53 L'émission d'actions, de parts sociales de sociétés à responsabilité limitée et
-de sociétés coopératives, de bons de participation54, de bons de jouissance et
+a.57 L'émission d'actions, de parts sociales de sociétés à responsabilité limitée et
+de sociétés coopératives, de bons de participation58, de bons de jouissance et
 de parts de fonds de placement d'obligations et de papiers monétaires suisses,
+51
+52
+53
+
+54
+
+55
+
+56
+57
+58
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
+(RO 1993 222 227; FF 1991 IV 481 505).
+RS 952.0
+Nouvelle teneur selon le ch. I de l'AF du 19 mars 1999 concernant des mesures urgentes
+dans le domaine du droit de timbre de négociation, en vigueur au plus tard jusqu'au 31 déc.
+2002 (RO 1999 1287; FF 1999 899).
+Nouvelle teneur selon le ch. I de l'AF du 19 mars 1999 concernant des mesures urgentes
+dans le domaine du droit de timbre de négociation, en vigueur au plus tard jusqu'au 31 déc.
+2002 (RO 1999 1287; FF 1999 899).
+Introduite par le ch. I de l'AF du 19 mars 1999 concernant des mesures urgentes dans le
+domaine du droit de timbre de négociation, en vigueur au plus tard jusqu'au 31 déc. 2002
+(RO 1999 1287; FF 1999 899).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
+(RO 1993 222 227; FF 1991 IV 481 505).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
+(RO 1993 222 227; FF 1991 IV 481 505).
+Adapté par la Commission de rédaction de l'Ass. féd. à la modification du 4 oct. 1991 du
+droit des sociétés anonymes (CO – RS 220 et art. 33 LREC – RS 171.11).
+
+641.10
+
+LT
+
 y compris la prise ferme par une banque ou une société de participation et la
 répartition des titres à l'occasion de leur émission ultérieure;
-b.55 L'apport de titres servant à la libération d'actions, de parts sociales de sociétés
+b.59 L'apport de titres servant à la libération d'actions, de parts sociales de sociétés
 à responsabilité limitée et de sociétés coopératives, de bons de participation et
 de parts de fonds de placement suisses;
 c.
 
-...56
+...60
 
 d.
 
@@ -659,55 +687,58 @@ e.
 
 La remise de titres en vue de leur remboursement;
 
-f.57
+f.61
 
 L'émission d'obligations de débiteurs domiciliés à l'étranger libellées en monnaie étrangère (euro-obligations), ainsi que celle de droits de participation à
 des sociétés étrangères; seuls sont des euro-obligations les titres pour lesquels
 le versement d'intérêts aussi bien que le remboursement du capital interviennent en monnaie étrangère;
 
-g.58 Le commerce de papiers monétaires suisses et étrangers;
+g.62 Le commerce de papiers monétaires suisses et étrangers;
+h.63 L'achat et la vente d'obligations étrangères ainsi que l'entremise dans l'achat
+et la vente pour l'acheteur ou le vendeur lorsqu'il est partie contractante
+étrangère.
+2 ...64
+3 Le commerçant de titres professionnel au sens de l'article 13, 3e alinéa, lettres a et b,
 
-52
-53
-54
-55
-56
-57
-58
+chiffre 1er, est exempté de la partie des droits qui le concerne lorsqu'il vend des titres
+de son stock commercial ou qu'il en acquiert en vue d'augmenter ce stock. Est
+considéré comme stock commercial le stock de titres composé de documents imposables
+résultant de l'activité commerciale du commerçant professionnel, à l'exclusion des participations et des stocks présentant les caractéristiques d'un placement.65
 
-10
+II. Naissance de la créance fiscale
+Art. 15
+1 La créance fiscale prend naissance au moment de la conclusion de l'opération.
 
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
-(RO 1993 222 227; FF 1991 IV 481 505).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993
-(RO 1993 222 227; FF 1991 IV 481 505).
-Adapté par la Commission de rédaction de l'Ass. féd. à la modification du 4 oct. 1991 du
-droit des sociétés anonymes (CO – RS 220 et art. 33 LREC – RS 171.11).
-Nouvelle teneur selon l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juillet
+59
+60
+61
+62
+63
+
+64
+65
+
+Nouvelle teneur selon l'art. 7 ch. 1 disp. fin. tit. XXVI CO, en vigueur depuis le 1 er juillet
 1992 (RS 220 in fine).
 Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
 222 227; FF 1991 IV 481 505).
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
 222 227; FF 1991 IV 481 505).
+Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 222 227; FF 1991 IV 481 505).
+Nouvelle teneur selon le ch. I de l'AF du 19 mars 1999 concernant des mesures urgentes
+dans le domaine du droit de timbre de négociation, en vigueur au plus tard jusqu'au 31 déc.
+2002 (RO 1999 1287; FF 1999 899).
+Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
+222 227; FF 1991 IV 481 505).
+
+11
 
 641.10
 
-LT
+Impôts
 
-h.59 L'entremise dans l'achat et la vente d'obligations étrangères entre deux parties
-contractantes étrangères.
-2 ...60
-3 Le commerçant de titres professionnel au sens de l'article 13, 3e alinéa, lettres a et b,
-
-chiffre 1er, est exempté de la partie des droits qui le concerne lorsqu'il vend des titres
-de son stock commercial ou qu'il en acquiert en vue d'augmenter ce stock. Est
-considéré comme stock commercial le stock de titres composé de documents imposables
-résultant de l'activité commerciale du commerçant professionnel, à l'exclusion des participations et des stocks présentant les caractéristiques d'un placement.61
-
-II. Naissance de la créance fiscale
-Art. 15
-1 La créance fiscale prend naissance au moment de la conclusion de l'opération.
 2 Pour les opérations conditionnelles ou accordant un droit d'option, la créance fiscale
 
 prend naissance au moment de l'exécution de l'opération.
@@ -715,46 +746,21 @@ prend naissance au moment de l'exécution de l'opération.
 III. Taux et base de calcul du droit
 Art. 16
 
-Règle62
+Règle66
 
 1 Le droit de négociation est calculé sur la contre-valeur et s'élève à
 
 a.
 
-1,5 pour mille63 pour les titres émis par une personne domiciliée en Suisse;
+1,5 pour mille67 pour les titres émis par une personne domiciliée en Suisse;
 
 b.
 
-3 pour mille64 pour les titres émis par une personne domiciliée à l'étranger.
+3 pour mille68 pour les titres émis par une personne domiciliée à l'étranger.
 
 2 Si la contre-valeur n'est pas constituée par une somme d'argent, la valeur vénale de
 
 la contre-prestation convenue est déterminante.
-
-59
-60
-61
-62
-63
-64
-
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
-222 227; FF 1991 IV 481 505).
-Abrogé(e) par le ch. I de la LF du 4 oct. 1991 (RO 1993 222; FF 1991 IV 481 505).
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
-222 227; FF 1991 IV 481 505).
-Introduit par le ch, I de la LF du 7 oct. 1977, en vigueur depuis le 1er avril 1978 (RO 1978
-201 202; FF 1977 II 1419).
-Nouveau taux selon le ch. I de la LF du 7 oct. 1977, en vigueur depuis le 1 er avril 1978 (RO
-1978 201 202; FF 1977 II 1419).
-Nouveau taux selon le ch. I de la LF du 7 oct. 1977, en vigueur depuis le 1er avril 1978 (RO
-1978 201 202; FF 1977 II 1419).
-
-11
-
-641.10
-
-Impôts
 
 IV. Obligation fiscale
 Art. 17
@@ -788,6 +794,31 @@ c.
 
 S'il cède les titres le jour même de leur acquisition.
 
+4 Le droit dû par les commerçants de titres au sens de l'art. 13, al. 3, let. e, est acquitté
+
+par la bourse suisse concernée.69
+
+66
+67
+68
+69
+
+12
+
+Introduit par le ch, I de la LF du 7 oct. 1977, en vigueur depuis le 1 er avril 1978 (RO 1978
+201 202; FF 1977 II 1419).
+Nouveau taux selon le ch. I de la LF du 7 oct. 1977, en vigueur depuis le 1er avril 1978 (RO
+1978 201 202; FF 1977 II 1419).
+Nouveau taux selon le ch. I de la LF du 7 oct. 1977, en vigueur depuis le 1 er avril 1978 (RO
+1978 201 202; FF 1977 II 1419).
+Introduit par le ch. I de l'AF du 19 mars 1999 concernant des mesures urgentes dans le
+domaine du droit de timbre de négociation, en vigueur au plus tard jusqu'au 31 déc. 2002
+(RO 1999 1287; FF 1999 899).
+
+641.10
+
+LT
+
 Art. 18
 
 Opérations d'émission
@@ -801,30 +832,22 @@ commerçant de titres et qu'il les replace pendant l'émission, il est exempté 
 partie des droits qui le concerne.
 3 Le commerçant de titres est en outre considéré comme contractant s'il émet des do-
 
-cuments relatifs à des sous-participations à des créances provenant de prêts.65
-Art. 1966 Opérations conclues avec des banques ou des agents de change étrangers
-Si, lors de la conclusion d'une opération sur titres étrangers, un des contractants est
-une banque étrangère ou un agent de change étranger, le (demi-) droit qui concerne ce
-contractant n'est pas dû.
+cuments relatifs à des sous-participations à des créances provenant de prêts.70
+Art. 1971 Opérations conclues avec des banques ou des agents de change étrangers
+1 Si, lors de la conclusion d'une opération sur titres étrangers, un des contractants est
+
+une banque étrangère ou un agent de change étranger, le demi-droit qui concerne ce
+contractant n'est pas dû. Il en va de même pour les titres suisses et étrangers repris ou
+livrés en tant que contrepartie par une bourse lors de l'exercice de produits dérivés
+standardisés.
+2 Le demi-droit concernant un membre étranger d'une bourse suisse n'est pas dû non
+
+plus pour autant que ce dernier traite des titres suisses pour son propre compte.
 
 V. Echéance de la créance fiscale
 Art. 20
 Le droit de négociation échoit trente jours après l'expiration du trimestre durant lequel
 la créance fiscale est née (art. 15).
-
-65
-66
-
-12
-
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1 er avril 1993 (RO 1993
-222 227; FF 1991 IV 481 505).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993
-(RO 1993 222 227; FF 1991 IV 481 505).
-
-641.10
-
-LT
 
 Chapitre troisième: Droit de timbre sur les primes d'assurance
 I. Objet du droit
@@ -833,6 +856,10 @@ Art. 21
 Règle
 
 Le droit a pour objet les paiements de primes pour des assurances:
+
+70
+71
+
 a.
 
 Qui font partie du portefeuille suisse d'un assureur soumis à la surveillance de
@@ -843,25 +870,29 @@ b.
 Qu'un preneur d'assurance suisse a conclues avec un assureur étranger qui
 n'est pas soumis à la surveillance de la Confédération.
 
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er avril 1993 (RO 1993
+222 227; FF 1991 IV 481 505).
+Nouvelle teneur selon le ch. I de l'AF du 19 mars 1999 concernant des mesures urgentes
+dans le domaine du droit de timbre de négociation, en vigueur au plus tard jusqu'au 31 déc.
+2002 (RO 1999 1287; FF 1999 899).
+
+13
+
+641.10
 Art. 22
+
+Impôts
 
 Exceptions
 
 Ne sont pas soumis au droit les paiements de primes:
-a.67 De l’assurance sur la vie non susceptible de rachat ainsi que de l’assurance sur
+a.72 De l’assurance sur la vie non susceptible de rachat ainsi que de l’assurance sur
 la vie susceptible de rachat dont le paiement des primes est périodique; le
 Conseil fédéral fixe par voie d’ordonnance les délimitations nécessaires;
-abis.68 De l’assurance sur la vie, pour autant que cette assurance serve à la prévoyance professionnelle au sens de la loi fédérale du 25 juin 198269 sur la
+abis.73 De l’assurance sur la vie, pour autant que cette assurance serve à la prévoyance professionnelle au sens de la loi fédérale du 25 juin 198274 sur la
 prévoyance professionnelle vieillesse, survivants et invalidité;
-ater.70 De l’assurance sur la vie contractée par un preneur d’assurance domicilié à
+ater.75 De l’assurance sur la vie contractée par un preneur d’assurance domicilié à
 l’étranger;
-
-67
-68
-69
-70
-71
-
 b.
 
 De l'assurance-maladie et invalidité;
@@ -896,8 +927,26 @@ De la réassurance;
 
 k.
 
-De l'assurance de corps des aéronefs et bateaux, décrits dans l'ordonnance71,
+De l'assurance de corps des aéronefs et bateaux, décrits dans l'ordonnance76,
 qui servent essentiellement au transport professionnel de personnes et de marchandises à l'étranger;
+
+l.
+
+De l'assurance contre le feu, le vol, le bris de glaces, les dégâts des eaux, de
+l'assurance du crédit, des machines et des bijoux, si le contribuable établit que
+la chose assurée se trouve à l'étranger.
+
+II. Naissance de la créance fiscale
+Art. 23
+La créance fiscale prend naissance au moment du paiement de la prime.
+
+72
+73
+74
+75
+76
+
+14
 
 Nouvelle teneur selon le ch. I 3 de LF du 10 oct. 1997 sur la réforme 1997 de l’imposition
 des sociétés, en vigueur depuis le 1er avril 1998 (RO 1998 669 677; FF 1997 II 1058).
@@ -908,26 +957,15 @@ Introduite par le ch. I 3 de LF du 10 oct. 1997 sur la réforme 1997 de l’impo
 sociétés, en vigueur depuis le 1er avril 1998 (RO 1998 669 677; FF 1997 II 1058).
 RS 641.101
 
-13
-
 641.10
-l.
 
-Impôts
-
-De l'assurance contre le feu, le vol, le bris de glaces, les dégâts des eaux, de
-l'assurance du crédit, des machines et des bijoux, si le contribuable établit que
-la chose assurée se trouve à l'étranger.
-
-II. Naissance de la créance fiscale
-Art. 23
-La créance fiscale prend naissance au moment du paiement de la prime.
+LT
 
 III. Taux et base de calcul du droit
 Art. 24
 1 Le droit calculé sur la prime nette au comptant s'élève à 5 pour cent; pour l’assurance
 
-sur la vie, il s’élève à 2,5 pour cent.72
+sur la vie, il s’élève à 2,5 pour cent.77
 2 Les contribuables sont tenus, pour chaque branche d'assurance, de faire figurer dans
 
 leur comptabilité les primes imposables et les primes exonérées.
@@ -942,17 +980,6 @@ Art. 26
 Le droit échoit trente jours après l'expiration du trimestre durant lequel la créance
 fiscale est née (art. 23).
 
-72
-
-14
-
-Nouvelle teneur selon le ch. I 3 de LF du 10 oct. 1997 sur la réforme 1997 de l’imposition
-des sociétés, en vigueur depuis le 1er avril 1998 (RO 1998 669 677; FF 1997 II 1058).
-
-641.10
-
-LT
-
 Chapitre quatrième:
 Dispositions générales pour tous les droits de timbre
 I. Fixation des droits
@@ -966,6 +993,17 @@ employées par les intéressés.
 peuvent pas être élucidés avec certitude, ils doivent être reconstitués sur la base d'une
 appréciation d'office des constatations faites.
 
+77
+
+Nouvelle teneur selon le ch. I 3 de LF du 10 oct. 1997 sur la réforme 1997 de l’imposition
+des sociétés, en vigueur depuis le 1er avril 1998 (RO 1998 669 677; FF 1997 II 1058).
+
+15
+
+641.10
+
+Impôts
+
 II. Conversion de monnaies étrangères
 Art. 28
 1 Si la somme déterminante pour le calcul du droit est exprimée en monnaie étrangère,
@@ -977,7 +1015,7 @@ elle doit être calculée en francs suisses au moment de la naissance de la cré
 sur la base du cours moyen de l'offre et de la demande au dernier jour ouvrable
 précédant la naissance de la créance fiscale.
 
-III.73 Intérêt moratoire74
+III.78 Intérêt moratoire79
 Art. 29
 Un intérêt moratoire est dû, sans sommation, sur le montant du droit dès que les délais
 fixés aux articles 11, 20 et 26 sont échus. Le Département fédéral des finances fixe le
@@ -988,20 +1026,6 @@ Art. 30
 1 La créance fiscale se prescrit par cinq ans dès la fin de l'année civile au cours de
 
 laquelle elle a pris naissance (art. 7, 15, 23).
-
-73
-74
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1 er janv. 1996
-(RO 1995 4259 4260; FF 1995 I 85).
-Rectifié par la Commission de rédaction de l'Ass. féd. (art. 33 LREC - RS 171.11).
-
-15
-
-641.10
-
-Impôts
-
 2 La prescription ne court pas, ou elle est suspendue, tant que la créance fiscale est
 
 l'objet d'une garantie ou d'un sursis, ou tant qu'aucune des personnes tenues au
@@ -1013,6 +1037,19 @@ créance est porté à la connaissance d'une personne tenue au paiement. A chaqu
 4 La suspension et l'interruption ont effet à l'égard de toutes les personnes tenues au
 
 paiement.
+
+78
+79
+
+16
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1 er janv. 1996
+(RO 1995 4259 4260; FF 1995 I 85).
+Rectifié par la Commission de rédaction de l'Ass. féd. (art. 33 LREC - RS 171.11).
+
+641.10
+
+LT
 
 Chapitre cinquième: Autorités et procédure
 A. Autorités
@@ -1043,19 +1080,22 @@ sauvegardé.
 
 matière de renseignements sont jugés par le Conseil fédéral; les différends relatifs à
 l'obligation des autorités des cantons, districts, cercles et communes en matière de
-
-16
-
-641.10
-
-LT
-
 renseignements sont jugés par le Tribunal fédéral, si le gouvernement cantonal a rejeté
-la demande de renseignements (art. 116 et s. OJ75.
+la demande de renseignements (art. 116 et s. OJ80.
 4 Les organisations auxquelles ont été confiées des tâches relevant de l'administration
 
 publique sont, dans les limites de ces tâches, astreintes en matière de renseignements
 aux mêmes obligations que les autorités. Le 3e alinéa est applicable par analogie.
+
+80
+
+RS 173.110
+
+17
+
+641.10
+
+Impôts
 
 III. Secret
 Art. 33
@@ -1074,7 +1114,7 @@ S'il s'agit de prêter l'assistance prévue à l'article 32, 1er alinéa, ou de 
 b.
 
 A l'égard des organes judiciaires ou administratifs qui ont été autorisés par le
-Conseil fédéral d'une manière générale ou par le Département fédéral des finances76 dans un cas particulier, à demander des renseignements officiels aux
+Conseil fédéral d'une manière générale ou par le Département fédéral des finances81 dans un cas particulier, à demander des renseignements officiels aux
 autorités chargées de l'exécution de la présente loi.
 
 B. Procédure
@@ -1092,24 +1132,8 @@ de s'inscrire auprès de l'Administration fédérale des contributions sans atte
 tration fédérale des contributions, sans attendre d'y être invité, le relevé prescrit accompagné des pièces justificatives, et en même temps payer le montant du droit.
 3 Le droit d'émission sur les parts sociales et les versements supplémentaires faits à
 
-des sociétés coopératives est fixé et perçu par l'Administration fédérale des contributions; l'ordonnance77 règle la procédure.
-75
-76
-
-77
-
-RS 173.110
-Nouvelle dénomination selon l'art. 1er de l'ACF du 23 avril 1980 concernant l'adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
-RS 641.101
-
-17
-
-641.10
+des sociétés coopératives est fixé et perçu par l'Administration fédérale des contributions; l'ordonnance82 règle la procédure.
 Art. 35
-
-Impôts
 
 Renseignements du contribuable
 
@@ -1118,8 +1142,22 @@ Renseignements du contribuable
 butions sur tous les faits qui peuvent avoir de l'importance pour déterminer l'assujettissement ou les bases de calcul du droit; il doit en particulier:
 a.
 
+81
+
+82
+
+18
+
 Remplir complètement et exactement les relevés et déclarations d'impôt, ainsi
 que les questionnaires;
+Nouvelle dénomination selon l'art. 1er de l'ACF du 23 avril 1980 concernant l'adaptation
+des dispositions du droit fédéral aux nouvelles dénominations des départements et des
+offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
+RS 641.101
+
+641.10
+
+LT
 
 b.
 
@@ -1142,7 +1180,7 @@ Renseignements de tiers
 fondation ou à l'augmentation de capital d'une société doivent renseigner en conscience l'Administration fédérale des contributions, à sa demande, sur tous les faits
 qui peuvent avoir de l'importance pour déterminer l'assujettissement ou calculer le
 droit d'émission.
-2 Si l'obligation de donner des renseignements est contestée, l'article 35, 3e alinéa, est
+2 Si l'obligation de donner des renseignements est contestée, l'article 35, 3 e alinéa, est
 
 applicable.
 Art. 37
@@ -1165,26 +1203,24 @@ décision.
 5 Les constatations faites à l'occasion d'un contrôle selon le 1er ou le 2e alinéa auprès
 
 d'une banque ou caisse d'épargne au sens de la loi fédérale sur les banques et les
-caisses d'épargne78, auprès de la Banque nationale suisse ou auprès d'une centrale des
+caisses d'épargne83, auprès de la Banque nationale suisse ou auprès d'une centrale des
 lettres de gage ne doivent être utilisées que pour l'application des droits de timbre. Le
 secret bancaire doit être respecté.
-
-78
-
-18
-
-RS 952.0
-
-641.10
-
-LT
 
 II. Décisions de l'Administration fédérale des contributions
 Art. 38
 L'Administration fédérale des contributions rend toutes les décisions qui sont nécessaires pour la perception des droits de timbre; elle rend une décision, en particulier:
 a.
+83
 
 Lorsque la créance fiscale ou la responsabilité solidaire est contestée;
+RS 952.0
+
+19
+
+641.10
+
+Impôts
 
 b.
 
@@ -1215,35 +1251,40 @@ tions revoit sa décision sans être liée par les conclusions présentées.
 s'il y a des indices que la décision attaquée n'est pas conforme à la loi.
 5 La décision sur réclamation doit être motivée et indiquer la voie de recours.
 
-Art. 39a79 Commission de recours
+Art. 39a84 Commission de recours
 Les décisions sur réclamation prises par l'Administration fédérale des contributions
 peuvent faire l'objet d'un recours devant la commission fédérale de recours en matière
 de contributions, dans les 30 jours à compter de leur notification conformément aux
-articles 44 et suivants de la loi fédérale sur la procédure administrative80. Font
+articles 44 et suivants de la loi fédérale sur la procédure administrative85. Font
 exception les décisions sur réclamation concernant le sursis à la perception et la remise
 du droit.
-
-79
-80
-
-Introduit par le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1 er janv. 1994
-(RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-RS 172.021
-
-19
-
-641.10
-Art. 4081
-
-Impôts
+Art. 4086
 
 Tribunal fédéral
 
 1 Les décisions prises par la commission de recours peuvent faire l'objet d'un recours
 
 de droit administratif devant le Tribunal fédéral dans les 30 jours à compter de leur
-notification, conformément à la loi fédérale d'organisation judiciaire82 (art. 97 et s).
+notification, conformément à la loi fédérale d'organisation judiciaire87 (art. 97 et s).
 2 L'administration fédérale des contributions a également qualité pour recourir.
+
+84
+85
+86
+87
+
+20
+
+Introduit par le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1 er janv. 1994
+(RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+RS 172.021
+Nouvelle teneur selon le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1 er
+janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+RS 173.110
+
+641.10
+
+LT
 
 IV. Frais
 Art. 41
@@ -1268,9 +1309,8 @@ Art. 43
 
 Sûretés
 
-1 L'Administration fédérale des contributions peut demander des sûretés pour
+1 L'Administration fédérale des contributions peut demander des sûretés pour les
 
-les
 droits, intérêts et frais, même s'ils ne sont pas encore fixés par une décision passée en
 force ou ne sont pas encore échus:
 a.
@@ -1290,67 +1330,19 @@ Lorsque le débiteur du droit est en demeure ou qu'il a été en demeure à plus
 
 garantir, ainsi que l'office qui reçoit les sûretés. Si la demande de sûretés se fonde sur
 le 1er alinéa, lettre a ou b, elle vaut ordonnance de séquestre au sens de l'article 274 de
-
-81
-82
-
-20
-
-Nouvelle teneur selon le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er
-janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-RS 173.110
-
-641.10
-
-LT
-
-la loi fédérale sur la poursuite pour dettes et la faillite83; l'opposition à l'ordonnance
-de séquestre est exclue.84
+la loi fédérale sur la poursuite pour dettes et la faillite88; l'opposition à l'ordonnance
+de séquestre est exclue.89
 3 Les demandes de sûretés de l'Administration fédérale des contributions peuvent faire
 
 l'objet d'un recours devant la commission fédérale de recours en matière de
 contributions, dans les 30 jours à compter de leur notification, conformément aux
-articles 44 et suivants de la loi fédérale sur la procédure administrative85. Le recours
-ne suspend pas l’exécution des demandes.86
-4 Les décisions prises par la commission de recours peuvent faire l'objet d'un recours
 
-de droit administratif devant le Tribunal fédéral, dans les 30 jours à compter de leur
-notification, conformément à la loi fédérale d'organisation judiciaire87 (art. 97 et s).
-Le recours ne suspend pas l'exécution des demandes.88
-5 L'administration fédérale des contributions a également qualité pour recourir.89
-
-C. Révision et interprétation de décisions
-Art. 44
-1 Les articles 66 à 69 de la loi fédérale du 20 décembre 196890 sur la procédure ad-
-
-ministrative sont applicables par analogie à la révision et à l'interprétation des décisions de l'Administration fédérale des contributions.
-2 La révision et l'interprétation des arrêts du Tribunal fédéral sont réglées par la loi
-
-fédérale d'organisation judiciaire du 16 décembre 194391 (art. 136 et s.).
-
-83
-84
-85
-86
-87
 88
 89
-90
-91
 
 RS 281.1
 Nouvelle teneur selon le ch. 10 de l'annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-RS 172.021
-Nouvelle teneur selon le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1 er
-janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-RS 173.110
-Introduit par le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1 er janv. 1994
-(RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Introduit par le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1 er janv. 1994
-(RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-RS 172.021
-RS 173.110
 
 21
 
@@ -1358,19 +1350,68 @@ RS 173.110
 
 Impôts
 
+articles 44 et suivants de la loi fédérale sur la procédure administrative90. Le recours
+ne suspend pas l’exécution des demandes.91
+4 Les décisions prises par la commission de recours peuvent faire l'objet d'un recours
+
+de droit administratif devant le Tribunal fédéral, dans les 30 jours à compter de leur
+notification, conformément à la loi fédérale d'organisation judiciaire92 (art. 97 et s).
+Le recours ne suspend pas l'exécution des demandes.93
+5 L'administration fédérale des contributions a également qualité pour recourir.94
+
+C. Révision et interprétation de décisions
+Art. 44
+1 Les articles 66 à 69 de la loi fédérale du 20 décembre 196895 sur la procédure ad-
+
+ministrative sont applicables par analogie à la révision et à l'interprétation des décisions de l'Administration fédérale des contributions.
+2 La révision et l'interprétation des arrêts du Tribunal fédéral sont réglées par la loi
+
+fédérale d'organisation judiciaire du 16 décembre 194396 (art. 136 et s.).
+
 Chapitre sixième: Dispositions pénales
 A. Infractions
-I. Soustraction d'impôt92
+I. Soustraction d'impôt97
 Art. 45
 1 Celui qui, intentionnellement ou par négligence, à son propre avantage ou à celui
 
 d'un tiers, soustrait des droits de timbre à la Confédération ou obtient d'une autre
 manière, pour lui-même ou pour un tiers, un avantage fiscal illicite, encourt pour
 soustraction d'impôt, si la disposition pénale de l'article 14 de la loi fédérale sur le
-droit pénal administratif93 n'est pas applicable, une amende pouvant aller jusqu'à
+droit pénal administratif98 n'est pas applicable, une amende pouvant aller jusqu'à
+
+90
+91
+92
+93
+94
+95
+96
+97
+98
+
+22
+
+RS 172.021
+Nouvelle teneur selon le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1 er
+janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+RS 173.110
+Introduit par le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1 er janv. 1994
+(RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Introduit par le ch. 26 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994
+(RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+RS 172.021
+RS 173.110
+Nouvelle teneur selon le ch. 8 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
+313.0).
+RS 313.0
+
+641.10
+
+LT
+
 30 000 francs ou jusqu'au triple du droit soustrait ou de l'avantage illicite, si ce triple
-dépasse 30 000 francs.94
-2 à 4 ...95
+dépasse 30 000 francs.99
+2 à 4 ...100
 
 II. Mise en péril des droits de timbre
 Art. 46
@@ -1388,17 +1429,8 @@ En donnant des indications inexactes ou en celant des faits importants dans
 une déclaration, un état ou relevé, dans une demande d'exonération, de restitution, de sursis à la perception ou de remise de droits, ou en présentant des
 pièces justificatives inexactes à l'appui de faits importants;
 
-c.96 En donnant des renseignements inexacts en qualité de contribuable ou de tiers
-astreint à donner des renseignements;
-
-92
-93
-94
-95
-96
-
-22
-
+c.101 En donnant des renseignements inexacts en qualité de contribuable ou de
+tiers astreint à donner des renseignements;
 d.
 
 En contrevenant à l'obligation de tenir régulièrement et de conserver des livres, registres et pièces justificatives;
@@ -1408,28 +1440,38 @@ e.
 En rendant plus difficile, en empêchant ou en rendant impossible l'exécution
 régulière d'un examen des livres ou d'autres contrôles officiels, ou
 
-Nouvelle teneur selon le ch. 8 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
-313.0).
-RS 313.0
-Nouvelle teneur selon le ch. 8 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
-313.0).
-Abrogés par le ch. 8 de l'annexe au DPA (RS 313.0).
-Nouvelle teneur selon le ch. 8 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
-313.0).
-
-641.10
-
-LT
-
 f.
 
 En déclarant, contrairement à la vérité, qu'il est un commerçant de titres ou en
 omettant de retirer sa déclaration après avoir été radié du registre des commerçants de titres,
-encourt une amende pouvant aller jusqu'à 20 000 francs, si l'une des dispositions pénales des articles 14 à 16 de la loi fédérale sur le droit pénal administratif97 n'est pas applicable.98
+encourt une amende pouvant aller jusqu'à 20 000 francs, si l'une des dispositions pénales des articles 14 à 16 de la loi fédérale sur le droit pénal administratif102 n'est pas applicable.103
 
 2 Lorsqu'il s'agit d'une infraction au sens du 1er alinéa, lettre e, la poursuite pénale
 
-selon l'article 285 du code pénal suisse99 est réservée.
+selon l'article 285 du code pénal suisse104 est réservée.
+
+99
+100
+101
+102
+103
+104
+
+Nouvelle teneur selon le ch. 8 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
+313.0).
+Abrogés par le ch. 8 de l'annexe au DPA (RS 313.0).
+Nouvelle teneur selon le ch. 8 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
+313.0).
+RS 313.0
+Nouvelle teneur de la dernière phrase selon le ch. 8 de l'annexe au DPA, en vigueur depuis
+le 1er janv. 1975 (RS 313.0).
+RS 311.0
+
+23
+
+641.10
+
+Impôts
 
 III. Inobservation de prescriptions d'ordre
 Art. 47
@@ -1443,48 +1485,46 @@ encourt une amende pouvant aller jusqu'à 5000 francs.
 2 Est aussi punissable celui qui aura agi par négligence.
 
 IV. Dispositions générales
-Art. 48 et 49100
+Art. 48 et 49105
 
-B. Relation avec la loi sur le droit pénal administratif101
+B. Relation avec la loi sur le droit pénal administratif106
 Art. 50
-1 La loi fédérale sur le droit pénal administratif102 est applicable; l'Administration fé-
+1 La loi fédérale sur le droit pénal administratif107 est applicable; l'Administration fé-
 
 dérale des contributions est l'autorité administrative compétente pour poursuivre et
-juger.103
-97
-98
-99
-100
-101
-102
-103
+juger.108
+2 ...109
 
-RS 313.0
-Nouvelle teneur de la dernière phrase selon le ch. 8 de l'annexe au DPA, en vigueur depuis
-le 1er janv. 1975 (RS 313.0).
-RS 311.0
+Chapitre septième: Dispositions finales et transitoires
+I. Imputation des droits d'émission acquittés
+Art. 51110
+
+105
+106
+107
+108
+109
+110
+
+24
+
 Abrogés par le ch. 8 de l'annexe au DPA (RS 313.0).
 Nouvelle teneur selon le ch. 8 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
 313.0).
 RS 313.0
-Nouvelle teneur selon le ch. 8 de l'annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS
+Nouvelle teneur selon le ch. 8 de l'annexe au DPA, en vigueur depuis le 1 er janv. 1975 (RS
 313.0).
-
-23
+Abrogé par le ch. I de la LF du 5 oct. 1984 (RO 1985 1963; FF 1981 III 705).
+Abrogé par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés (RO 1998 669; FF 1997 II 1058).
 
 641.10
 
-Impôts
-
-2 ...104
-
-Chapitre septième: Dispositions finales et transitoires
-I. Imputation des droits d'émission acquittés
-Art. 51105
+LT
 
 II. Modification de la loi sur l'impôt anticipé
 Art. 52
-La loi fédérale du 13 octobre 1965106 sur l'impôt anticipé est modifiée comme il suit:
+La loi fédérale du 13 octobre 1965111 sur l'impôt anticipé est modifiée comme il suit:
 Art. 59
 ...
 Art. 60, tit. marg. et 1er al.
@@ -1496,63 +1536,51 @@ Art. 53
 
 a.
 
-La loi fédérale du 4 octobre 1917107 sur les droits de timbre;
+La loi fédérale du 4 octobre 1917112 sur les droits de timbre;
 
 b.
 
-La loi fédérale du 15 février 1921108 concernant la remise de droits de timbre
+La loi fédérale du 15 février 1921113 concernant la remise de droits de timbre
 et le sursis à leur perception;
 
 c.
 
-La loi fédérale du 24 juin 1937109 complétant et modifiant la législation fédérale sur les droits de timbre.
+La loi fédérale du 24 juin 1937114 complétant et modifiant la législation fédérale sur les droits de timbre.
 
 2 Les dispositions qui ont cessé d'être en vigueur restent applicables, même après
 
 l'entrée en vigueur de la présente loi, aux créances qui ont pris naissance, aux faits qui
 se sont produits et aux rapports juridiques qui se sont formés avant cette date.
 
-104
-105
-106
-107
-108
-109
+IV. Exécution
+Art. 54
+Le Conseil fédéral édicte les dispositions d'exécution nécessaires.
 
-24
+111
+112
+113
+114
 
-Abrogé par le ch. I de la LF du 5 oct. 1984 (RO 1985 1963; FF 1981 III 705).
-Abrogé par le ch. I 3 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés (RO 1998 669; FF 1997 II 1058).
 RS 642.21. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [RS 6 103; RO 1966 385 art. 68 ch. I]
 [RS 6 128]
 [RS 6 168; RO 1966 385 art. 68 ch. II]
 
-641.10
-
-LT
-
-IV. Exécution
-Art. 54
-Le Conseil fédéral édicte les dispositions d'exécution nécessaires.
-
-V. Entrée en vigueur
-Art. 55
-Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi.
-Date de l'entrée en vigueur: 1er juillet 1974110
-Art. 21 à 26: 1er janvier 1975111
-
-110
-111
-
-ACF du 30 oct. 1973 (RO 1974 32)
-ACF du 30 oct. 1973 (RO 1974 32)
-
 25
 
 641.10
+V. Entrée en vigueur
+Art. 55
+Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi.
+Date de l'entrée en vigueur: 1er juillet 1974115
+Art. 21 à 26: 1er janvier 1975116
+
+115
+116
 
 26
+
+ACF du 30 oct. 1973 (RO 1974 32)
+ACF du 30 oct. 1973 (RO 1974 32)
 
 Impôts
