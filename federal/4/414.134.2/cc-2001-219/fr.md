@@ -4,8 +4,8 @@ sr: "414.134.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/219"
 title: "Ordonnance du 13 décembre 1999 sur la postformation à l'Ecole polytechnique fédérale de Lausanne"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/219/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-219-20020701-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/219/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-219-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur la postformation à l’Ecole polytechnique fédérale
 de Lausanne
-de 13 décembre 1999 (Etat le 10 septembre 2002)
+du 13 décembre 1999 (Etat le 12 octobre 2004)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne,
 vu l’art. 28, al. 4, let. a, de la loi du 4 octobre 1991 sur les EPF1,
@@ -48,8 +48,9 @@ c.
 le doctorat, régi par l’ordonnance du 26 janvier 1998 sur le doctorat délivré
 par l’Ecole polytechnique fédérale de Lausanne4.
 
-3 Les conférences, séminaires et autres journées d’étude, ainsi que l’activité d’assistant, les stages (après le diplôme ou le doctorat) constituent des formes de postformation non régies par la présente ordonnance.
+3 Les conférences, séminaires et autres journées d’étude, ainsi que l’activité d’assis-
 
+tant, les stages (après le diplôme ou le doctorat) constituent des formes de postformation non régies par la présente ordonnance.
 Art. 2
 
 Définition et buts de la postformation
@@ -65,7 +66,8 @@ RO 2001 1499
 1
 RS 414.110
 2
-RS 414.110.3
+[RO 2000 198, 2001 2197 annexe ch. 5. RO 2004 305 annexe ch I 1]. Voir actuellement
+l’O du 19 nov. 2003 (RS 414.110.3).
 3
 Non publiées au RO
 4
@@ -74,7 +76,6 @@ RS 414.133.2
 1
 
 414.134.2
-
 Art. 3
 
 Haute école
@@ -88,8 +89,7 @@ a.
 études postgrades:
 les enseignements destinés à élargir ou à approfondir les connaissances, à
 améliorer la maîtrise des problèmes, ainsi qu’à favoriser la réorientation et
-l’évolution de carrière par rapport à l’émergence de nouveaux métiers et
-profils professionnels;
+l’évolution de carrière par rapport à l’émergence de nouveaux métiers et profils professionnels;
 
 b.
 
@@ -105,7 +105,8 @@ le module est un élément de formation thématiquement ciblé et intrinsèqueme
 b.
 
 le module peut inclure des enseignements théoriques, des travaux dirigés,
-pratiques et de groupe. Il peut prévoir une évaluation des connaissances acquises;
+pratiques et de groupe. Il peut prévoir une évaluation des connaissances
+acquises;
 
 c.
 
@@ -139,18 +140,21 @@ Art. 45
 
 Compétences et organisation
 
-1 Le vice-président pour la formation est responsable de la postformation. Sur pré-
+1 Le vice-président pour les affaires académiques6 est responsable de la postforma-
 
-avis du doyen de la postformation, le vice-président pour la formation approuve les
-règlements des programmes d’études postgrades. Il notifie les décisions d’admission
-aux cycles et cours postgrades.
-
+tion. Sur préavis du doyen de la postformation, le vice-président pour les affaires
+académiques approuve les règlements des programmes d’études postgrades. Il
+notifie les décisions d’admission aux cycles et cours postgrades.
 5
+6
 
 2
 
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er juillet 2002
 (RO 2002 2764).
+Nouvelle expression selon le ch. 3 de l’annexe II à l’O de la direction de l’EPFL du
+14 juin 2004 sur la formation à l’EPFL, en vigueur depuis le 1er janv. 2005
+(RS 414.132.3). Il a été tenu compte de cette modification dans tout le présent texte.
 
 Postformation à l'Ecole polytechnique fédérale de Lausanne
 
@@ -158,7 +162,8 @@ Postformation à l'Ecole polytechnique fédérale de Lausanne
 
 2 En règle générale, les enseignements de postformation, habilités par le vice-prési-
 
-dent pour la formation, sont conçus et réalisés sous la responsabilité d’un professeur.
+dent pour les affaires académiques, sont conçus et réalisés sous la responsabilité
+d’un professeur.
 3 Le doyen de la postformation:
 
 a.
@@ -179,8 +184,8 @@ se prononce sur l’affectation des finances de cours et autres taxes afférente
 aux études postgrades.
 
 4 Le service académique assure la perception des finances de cours et autres taxes
-afférentes aux études postgrades.
 
+afférentes aux études postgrades.
 Art. 5
 
 Partenariats
@@ -188,18 +193,20 @@ Partenariats
 1 La postformation s’organise autant que possible dans le cadre de réseaux universi-
 
 taires existants ou ad hoc.
-2 Les programmes organisés en partenariat doivent faire l’objet de conventions spécifiques approuvées et signées par les directions des institutions partenaires.
+2 Les programmes organisés en partenariat doivent faire l’objet de conventions spé-
+
+cifiques approuvées et signées par les directions des institutions partenaires.
 3 Sur proposition des responsables de programmes de postformation, des éléments
 
 de formation organisés par les institutions partenaires peuvent être validés par le
 doyen de la postformation comme modules EPFL équivalents et intégrés dans les
-programmes concernés.6
+programmes concernés.7
 Art. 6
 
 Finances de cours et autres taxes
 
 Les finances de cours et autres taxes, ainsi que d’éventuelles dispenses, sont réglées
-par l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF7.
+par l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF8.
 
 Section 2
 
@@ -211,23 +218,27 @@ Admission
 
 1 Peuvent être admis à suivre régulièrement des études postgrades, les titulaires d’un
 
-diplôme EPF ou d’un diplôme universitaire reconnu équivalent. Des candidats ne
-satisfaisant pas à ces conditions d’admissibilité mais témoignant d’un niveau de
-qualification élevé peuvent, à titre exceptionnel, être déclarés admissibles.
-2 Accès des diplômés HES aux études postgrades EPFL:
-
-6
+diplôme ou master EPF9 ou d’un diplôme universitaire reconnu équivalent. Des
+candidats ne satisfaisant pas à ces conditions d’admissibilité mais témoignant d’un
+niveau de qualification élevé peuvent, à titre exceptionnel, être déclarés admissibles.
 7
+8
+9
 
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 1er juillet 2002
 (RO 2002 2764).
 RS 414.131.7
+Nouvelle expression selon le ch. 3 de l’annexe II à l’O de la direction de l’EPFL du
+14 juin 2004 sur la formation à l’EPFL, en vigueur depuis le 1er janv. 2005
+(RS 414.132.3).
 
 3
 
 414.134.2
 
 Haute école
+
+2 Accès des diplômés HES aux études postgrades EPFL:
 
 a.
 
@@ -250,28 +261,29 @@ Plans d’études, contrôle des connaissances acquises
 
 1 Les cycles et cours postgrades sont structurés selon des plans d’études correspon-
 
-dants aux objectifs définis (art. 3). Si la matière le permet, l’organisation choisie facilitera une fréquentation à temps partiel ou par modules successifs.
+dants aux objectifs définis (art. 3). Si la matière le permet, l’organisation choisie
+facilitera une fréquentation à temps partiel ou par modules successifs.
 2 Les directions des cycles et cours postgrades établissent des règlements d’études
 
 spécifiques. Le contrôle des connaissances acquises est exercé selon les modalités
 fixées dans ces règlements. Les projets prévus dans le cadre des cours postgrades
 constituent un élément de l’évaluation des connaissances.
 3 Les éléments de formation (modules) acquis peuvent donner lieu à l’attribution de
-
 crédits.
+
 Art. 9
 
 Travail postgrade
 
-1 Le travail postgrade est effectué, sous la responsabilité d’un enseignant agréé par
+1 Le travail postgrade est effectué, sous la responsabilité d’un enseignant agréé par la
 
-la direction du cycle concerné, soit dans une institution du domaine des EPF, soit
-dans une institution universitaire partenaire, soit dans une entreprise privée ou publique.
+direction du cycle concerné, soit dans une institution du domaine des EPF, soit dans
+une institution universitaire partenaire, soit dans une entreprise privée ou publique.
 2 Le candidat rédige un mémoire sur son travail postgrade. Ce mémoire est apprécié
-
 par une commission d’examen composée d’au moins un membre de la direction du
 cycle concerné, d’un expert extérieur et de l’enseignant responsable du suivi du travail postgrade; des personnes ayant effectivement participé au suivi du travail postgrade peuvent également faire partie de la commission d’examen par décision de la
 direction du cycle.
+
 Art. 10
 
 Certificats et attestations
@@ -281,9 +293,10 @@ Certificats et attestations
 comme étudiants réguliers, ayant satisfait aux modalités fixées par le règlement du
 contrôle des études d’un cycle postgrade complet et ayant présenté avec succès un
 travail postgrade. Ce diplôme précise le domaine étudié.
-2 L’EPFL délivre un certificat de spécialisation postgrade, précisant le domaine étudié, aux participants ayant été admis comme étudiants réguliers, ayant satisfait aux
-modalités fixées par le règlement du contrôle des études :
+2 L’EPFL délivre un certificat de spécialisation postgrade, précisant le domaine étu-
 
+dié, aux participants ayant été admis comme étudiants réguliers, ayant satisfait aux
+modalités fixées par le règlement du contrôle des études:
 4
 
 Postformation à l'Ecole polytechnique fédérale de Lausanne
@@ -310,7 +323,6 @@ Formation continue
 
 Art. 11
 1 La formation continue peut être suivie par les titulaires de diplômes universitaires,
-
 ainsi que par des spécialistes qualifiés.
 2 Les organisateurs de la formation continue statuent sur l’admission de participants,
 
