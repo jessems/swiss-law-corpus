@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1954/599_613_499"
 title: "Nationalbankgesetz vom 23. Dezember 1953 (NBG)"
 short: "NBG"
 lang: "de"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/599_613_499/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-599_613_499-20000501-de-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/599_613_499/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-599_613_499-20040201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Nationalbankgesetz (NBG)1
 
 951.11
 
-vom 23. Dezember 1953 (Stand am 2. Mai 2000)
+vom 23. Dezember 1953 (Stand am 20. Januar 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31quinquies, 39 und 64bis der Bundesverfassung2,3
@@ -29,7 +29,7 @@ tralen Notenbank übertragen, die unter dem Namen
 «Schweizerische Nationalbank»
 «Banque nationale suisse»
 «Banca nazionale svizzera»
-«Banca naziunala swizra»
+«Banca naziunala svizra»
 besteht.5
 2 Sie ist mit dem Rechte der juristischen Persönlichkeit ausgestattet und wird unter
 
@@ -42,7 +42,6 @@ Kredit- und Währungspolitik zu führen. Sie berät die Bundesbehörden in Währ
 2 Bundesrat und Nationalbank unterrichten sich vor Entscheidungen von wesentli-
 
 cher konjunkturpolitischer und monetärer Bedeutung über ihre Absichten und Stimmen ihre Massnahmen aufeinander ab.6
-
 AS 1954 599
 1
 Fassung gemäss Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
@@ -100,7 +99,7 @@ Art. 5
 in 100 000 auf den Namen lautende Aktien von 500 Franken.
 2 Das Grundkapital ist zur Hälfte einbezahlt. Die Einzahlung des Restes oder von
 
-Teilbeträgen hat auf Beschluss des Bankrates auf den von ihm Sechs Monate im voraus bekanntzugebenden Zeitpunkt zu erfolgen.
+Teilbeträgen hat auf Beschluss des Bankrates auf den von ihm sechs Monate im voraus bekanntzugebenden Zeitpunkt zu erfolgen.
 3 Aktionäre, die mit der Leistung von Einzahlungen säumig sind, haben Verzugszin-
 
 sen zu 5 Prozent zu bezahlen. Sie können, nachdem sie durch eingeschriebenen Brief
@@ -128,8 +127,8 @@ erhöht werden. Der Beschluss bedarf der Genehmigung durch die Bundesversammlung
 
 sichtigen, so dass jedem Zeichner mindestens eine Aktie zugeteilt wird.
 Art. 7
-Nur Schweizer Bürger und schweizerische öffentlich-rechtliche Körperschaften sowie Kollektiv- und Kommanditgesellschaften und juristische Personen, deren
-Hauptniederlassung sich in der Schweiz befindet, können zur Eintragung ins Aktienbuch oder zur Zeichnung neuer Aktien zugelassen werden.
+Nur Schweizer Bürger und schweizerische öffentlich-rechtliche Körperschaften sowie Kollektiv- und Kommanditgesellschaften und juristische Personen, deren Hauptniederlassung sich in der Schweiz befindet, können zur Eintragung ins Aktienbuch
+oder zur Zeichnung neuer Aktien zugelassen werden.
 Art. 8
 1 Die Übertragung der Aktien geschieht durch Übergabe des Titels in Verbindung
 
@@ -138,6 +137,7 @@ mit einem Indossament.
 
 nicht wenigstens sechs Mitglieder des Bankausschusses zu, so entscheidet der Bankrat.
 3 Im Falle der Genehmigung lässt der Bankausschuss den Übergang der Aktie auf
+
 dem Titel vormerken und in das Aktienbuch eintragen.
 4 Mit der Eintragung im Aktienbuch wird der Übergang der Aktie gegenüber der
 
@@ -191,9 +191,10 @@ Bank,
 von belehnbaren Schuldverschreibungen auf die Schweiz sowie von eidgenössischen Schuldbuchforderungen.
 Die Verfallzeit der diskontierten Forderungen darf sechs Monate nicht überschreiten;
 2.11 An- und Verkauf sowie Pensionierung
-von Schatzanweisungen und Schuldverschreibungen des Bundes sowie von
-eidgenössischen Schuldbuchforderungen, von Schuldverschreibungen der
-Kantone und der Kantonalbanken im Sinne des Bankengesetzes12,
+von Schatzanweisungen und Schuldverschreibungen des Bundes sowie
+von eidgenössischen Schuldbuchforderungen, von Schuldverschreibungen
+der Kantone und der Kantonalbanken im Sinne des Bankengesetzes vom
+8. November 193412,
 
 8
 9
@@ -227,8 +228,7 @@ mit einer Verfallzeit von höchstens sechs Monaten,
 von leicht realisierbaren Schuldverschreibungen ausländischer Staaten, internationaler Organisationen oder ausländischer Banken,
 von andern Guthaben auf das Ausland mit einer Verfallzeit von höchstens
 zwölf Monaten,
-von Derivaten (Optionen, Futures, Forward Rate Agreements), soweit sie
-dazu bestimmt sind, Marktrisiken auf den Schuldverschreibungen und Guthaben auf das Ausland zu steuern;
+von Derivaten (Optionen, Futures, Forward Rate Agreements), soweit sie dazu bestimmt sind, Marktrisiken auf den Schuldverschreibungen und Guthaben auf das Ausland zu steuern;
 4.15 Gewährung von verzinslichen Darlehen in laufender Rechnung mit höchstens zehntägiger Kündigungsfrist gegen Verpfändung von Schuldverschreibungen auf die Schweiz, von eidgenössischen Schuldbuchforderungen, von
 diskontierbaren Wechseln sowie von Gold (Lombardvorschüsse). Aktien und
 Genossenschaftsanteile sind von der Belehnung ausgeschlossen;
@@ -237,9 +237,8 @@ Genossenschaftsanteile sind von der Belehnung ausgeschlossen;
 Erteilung von zeitlich beschränkten Diskont- und Lombardzusagen für Forderungen und Wertpapiere, die gemäss den Ziffern 1 und 4 diskontierbar
 bzw. lombardierbar sind;
 
-6.16 Annahme von Geldern in unverzinslicher Rechnung; nur die Gelder des
-Bundes, des eignen Personals, der eigenen Fürsorgeeinrichtungen sowie die
-aus der Verwaltung von Wertschriften für Rechnung Dritter anfallenden Erträgnisse dürfen verzinst werden;
+6.16 Annahme von Geldern in unverzinslicher Rechnung; nur die Gelder des Bundes, des eignen Personals, der eigenen Fürsorgeeinrichtungen sowie die aus
+der Verwaltung von Wertschriften für Rechnung Dritter anfallenden Erträgnisse dürfen verzinst werden;
 7.
 
 Besorgung des Giro-, Abrechnungs- und Inkassoverkehrs;
@@ -307,7 +306,6 @@ Art. 16a22
 
 rellen Entwicklung kann die Nationalbank die Banken verpflichten, Mindestreserven
 bei ihr zu unterhalten.
-
 18
 19
 20
@@ -388,6 +386,10 @@ werden.
 treuhänderischen Verpflichtungen der Banken sind in die Berechnung der
 Mindestreserven einzubeziehen.
 
+5 Mindestreserven können gleichzeitig auf dem Bestand und dem Zuwachs oder nur
+
+auf dem Bestand oder dem Zuwachs erhoben werden.
+
 23
 24
 25
@@ -404,9 +406,6 @@ Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (A
 
 Kredit
 
-5 Mindestreserven können gleichzeitig auf dem Bestand und dem Zuwachs oder nur
-
-auf dem Bestand oder dem Zuwachs erhoben werden.
 6 Die Nationalbank setzt die Stichtage fest, von denen an der Zuwachs der Einlagen
 
 berechnet wird. Der früheste Stichtag darf im Zeitpunkt der Anordnung der Mindestreserven nicht mehr als drei Monate zurückliegen.
@@ -415,11 +414,13 @@ Art. 16d26
 
 fremder Währung und ihr Zuwachs für die Berechnung der Mindestreserven von den
 Auslandeinlagen in fremder Währung und deren Zuwachs abgezogen werden dürfen.
-2 Als Auslandeinlagen gelten auch Einlagen von Gläubigern, die ihren Wohnsitz
+2 Als
+
+Auslandeinlagen gelten auch Einlagen von Gläubigern, die ihren Wohnsitz
 oder Sitz im Inland haben, wenn sie für Rechnung von Dritten mit Wohnsitz oder
 Sitz im Ausland gehalten werden.
-
 Art. 16e27
+
 1 Die Mindestreserven werden periodisch neu berechnet.
 2 Die Nationalbank setzt die Fristen für die Abrechnung über die Mindestreserven
 
@@ -467,11 +468,10 @@ stimmten Zeitraum bewilligt werden.
 
 erlässt die Nationalbank darüber eine Verfügung.
 Art. 16h31
-1 Innerhalb des festgesetzten Gesamtbetrages entscheidet
+1 Innerhalb des festgesetzten Gesamtbetrages entscheidet eine vom Bundesrat ge-
 
-eine vom Bundesrat gewählte Kommission von neun bis elf Mitgliedern über die einzelnen Gesuche. Den
+wählte Kommission von neun bis elf Mitgliedern über die einzelnen Gesuche. Den
 Vorsitz führt ein Mitglied des Direktoriums der Nationalbank.
-
 2 Die Kommission berücksichtigt die unterschiedlichen wirtschaftlichen Entwicklun-
 
 gen der einzelnen Gebiete des Landes.
@@ -493,8 +493,8 @@ Bundesrat
 
 die Verzinsung der auf Schweizerfranken lautenden Guthaben von Personen
 mit Wohnsitz oder Sitz im Ausland bei inländischen Banken einschränken
-oder verbieten und anordnen, dass auf solchen Guthaben dem Bunde abzuliefernde Kommissionen zu erheben sind; auf Postcheckkonti von Personen
-mit Wohnsitz oder Sitz im Ausland können die Massnahmen sinngemäss angewendet werden;
+oder verbieten und anordnen, dass auf solchen Guthaben dem Bunde abzuliefernde Kommissionen zu erheben sind; auf Postcheckkonti von Personen mit
+Wohnsitz oder Sitz im Ausland können die Massnahmen sinngemäss angewendet werden;
 
 Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
 983 993; BBl 1978 I 769).
@@ -541,7 +541,9 @@ die Einfuhr ausländischer Banknoten einschränken;
 die Nationalbank zum Abschluss von Devisentermingeschäften mit einer
 Verfallzeit bis zu 24 Monaten ermächtigen.
 
-2 Der Vollzug der Massnahmen obliegt der Nationalbank. Sie erlässt die erforderlichen Ausführungsbestimmungen.
+2 Der Vollzug der Massnahmen obliegt der Nationalbank. Sie erlässt die erforderli-
+
+chen Ausführungsbestimmungen.
 3 Der Bundesrat kann anordnen, dass eidgenössische und kantonale Amtsstellen bei
 
 der Überwachung und dem Vollzug mitwirken.
@@ -559,6 +561,7 @@ an die Nationalbank, und halten das Ergebnis im Revisionsbericht fest. Die Natio
 auch andern Revisoren besondere Revisionsaufträge erteilen. Stellen sie Verstösse
 gegen die erlassenen Vorschriften oder unrichtige Meldungen fest, so benachrichtigen sie die Nationalbank und die Eidgenössische Bankenkommission.
 3 Hat die Nationalbank einen Revisionsauftrag erteilt, so trägt sie die Kosten. Wird
+
 ein Verstoss gegen die Vorschriften festgestellt, so hat die Nationalbank ein Rückgriffsrecht.
 4 Über Meldungen, Unterlagen und Auskünfte sowie über Feststellungen, die bei
 
@@ -584,7 +587,9 @@ Art. 17 - 2436
 IV. Rechnungstellung, Reservefonds und Gewinnverteilung
 Art. 25
 1 Die Rechnungen der Nationalbank werden mit dem Kalenderjahre abgeschlossen.
-2 Die Jahresbilanzen sind nach den Grundsätzen des Obligationenrechtes37 aufzustellen.
+2 Die Jahresbilanzen sind nach den Grundsätzen des Obligationenrechtes37 aufzu-
+
+stellen.
 3 Die
 
 Jahresrechnungen sind vor ihrer Veröffentlichung und vor ihrer Abnahme
@@ -617,9 +622,8 @@ b.
 ein alsdann verbleibender Überschuss fällt zu einem Drittel dem Bund und
 zu zwei Dritteln der Kantonen zu.
 
-4 Der den Kantonen zufallende Überschuss wird zu 5/
-
-8 unter Berücksichtigung ihrer
+4 Der den Kantonen zufallende Überschuss wird zu 5/ unter Berücksichtigung ihrer
+8
 Wohnbevölkerung und zu 3/8 ihrer Finanzkraft verteilt. Der Bundesrat regelt die
 Einzelheiten nach Anhören der Kantone.38
 
@@ -680,12 +684,11 @@ zen.
 
 Anträge zu setzen, die dem Bankrat vor Erlass der Einladung von mindestens zehn
 Aktionären schriftlich eingereicht werden.
-4 Über
+4 Über Gegenstände, die nicht auf der Tagesordnung stehen, können Beschlüsse nicht
 
-Gegenstände, die nicht auf der Tagesordnung stehen, können Beschlüsse
-nicht gefasst werden. Ausgenommen ist der in einer Generalversammlung selbst gestellte Antrag auf Einberufung einer ausserordentlichen Generalversammlung. Zur
-Stellung von Anträgen und zu Verhandlungen ohne Beschlussfassung bedarf es der
-Ankündigung in der Tagesordnung nicht.
+gefasst werden. Ausgenommen ist der in einer Generalversammlung selbst gestellte
+Antrag auf Einberufung einer ausserordentlichen Generalversammlung. Zur Stellung
+von Anträgen und zu Verhandlungen ohne Beschlussfassung bedarf es der Ankündigung in der Tagesordnung nicht.
 
 12
 
@@ -733,6 +736,7 @@ auf die erste Einladung hin eine beschlussfähige Generalversammlung
 nicht zustande, so ist sofort eine neue Generalversammlung anzuberaumen, die dann
 ohne Rücksicht auf die Zahl der anwesenden Aktionäre und der vertretenen Aktien
 beschlussfähig ist.
+
 3 Vorbehalten bleibt Artikel 39.
 
 Art. 35
@@ -768,9 +772,9 @@ der Rechnungsperiode.
 4 Ausserordentliche Generalversammlungen finden statt, wenn der Bankrat oder die
 
 Revisionskommission es für notwendig erachtet.
-5 Ausserdem müssen
+5 Ausserdem
 
-ausserordentliche Generalversammlungen einberufen werden
+müssen ausserordentliche Generalversammlungen einberufen werden
 auf Beschluss einer Generalversammlung oder wenn Aktionäre, deren Aktien zusammen mindestens den zehnten Teil des Grundkapitals ausmachen, dies in einer
 von ihnen unterzeichneten Eingabe unter Anführung des Zweckes verlangen.
 Art. 38
@@ -788,8 +792,9 @@ Wahl der Revisionskommission;
 
 3.
 
-Beschlussfassung über alle Angelegenheiten, die ihr der Bankrat von sich
-aus zum Entscheid vorlegt oder die gemäss Artikel 37 Absatz 5 an sie gebracht werden;
+Beschlussfassung über alle Angelegenheiten, die ihr der Bankrat von sich aus
+zum Entscheid vorlegt oder die gemäss Artikel 37 Absatz 5 an sie gebracht
+werden;
 
 4.
 
@@ -903,7 +908,6 @@ Art. 44
 1 Über die Verhandlungen des Bankrates ist ein Protokoll zu führen, das nach der
 
 Genehmigung vom Vorsitzenden und vom Protokollführer zu unterzeichnen ist.
-
 39
 40
 41
@@ -1004,6 +1008,7 @@ Art. 50
 
 die der Bankrat vorzugsweise aus Wirtschaftskreisen ihres Gebietes für eine Amtsdauer von vier Jahren ernennt.47
 1bis Die Lokalkomitees begutachten die Kredittaxationen und prüfen periodisch die
+
 diskontierten Wechsel und Lombardvorschüsse ihres Sitzes oder ihrer Zweiganstalt.
 
 43
@@ -1123,7 +1128,6 @@ Bankausschuss zu ernennen sind. Die Anstellungen sind dem Direktorium zur Genehm
 4 Alle Beamten und Angestellten der Zweiganstalt sind dem Direktor unmittelbar
 
 unterstellt.
-
 50
 51
 52
@@ -1149,13 +1153,12 @@ Art. 5653
 Die Mitglieder des Direktoriums, ihre Stellvertreter, die Direktoren bei den Sitzen
 und Zweiganstalten sowie die stellvertretenden Direktoren dürfen nicht der Bundesversammlung, einer kantonalen Regierung oder dem Bankrat angehören.
 Art. 57
-1 Zur verbindlichen Zeichnung namens der Nationalbank ist die Unterschrift
-
-von
+1 Zur verbindlichen Zeichnung namens der Nationalbank ist die Unterschrift von
 
 zwei zur Führung der Unterschrift berechtigten Personen erforderlich.
-2 Für den laufenden Geschäftsverkehr kann der Bankausschuss abweichende Vorschriften erlassen.54
+2 Für den laufenden Geschäftsverkehr kann der Bankausschuss abweichende Vor-
 
+schriften erlassen.54
 Art. 58
 Die Mitglieder der Bankbehörden sowie die Beamten und Angestellten der Nationalbank sind verpflichtet, über die geschäftlichen Beziehungen der Bank zu Dritten
 sowie über Angelegenheiten und Einrichtungen der Bank, die ihrer Natur nach oder
@@ -1191,11 +1194,18 @@ der Mitglieder des Direktoriums, ihrer Stellvertreter sowie der Direktoren der Z
 Wahlbehörde festgesetzt.
 2 Die Ausrichtung von Tantiemen ist ausgeschlossen.
 
+Art. 62a55
+Für das Honorar der Mitglieder des Bankrates und für die Besoldung der Mitglieder
+des Direktoriums und des Personals, das in vergleichbarer Weise besoldet wird,
+sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt
+Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 200056 sinngemäss.
+
 VI. Mitwirkung und Aufsicht des Bundes
 Art. 63
 Die verfassungsmässige Mitwirkung und Aufsicht des Bundes wird ausgeübt:
 
 55
+
 56
 57
 
@@ -1214,33 +1224,41 @@ der Direktoren der Zweiganstalten (Art. 53 und 54);
 c. durch den Entscheid bei Widerspruch zwischen einem Kanton und der
 Nationalbank wegen Errichtung einer Zweiganstalt oder Agentur (Art. 4
 Abs. 2);
-d.-f. ...55
-g. durch die endgültige Bestimmung der Anteile der Kantone (Art. 27
-Abs. 3);
-h. durch die Genehmigung der vom Bankrat erlassenen Reglemente
-(Art. 61);
-i. durch die Genehmigung des Geschäftsberichtes und der Jahresrechnung
-(Art. 25);
-k. durch die Berichterstattung an die Bundesversammlung;
-l.56 durch die Befugnisse bei Massnahmen von wesentlicher konjunkturpolitischer und monetärer Bedeutung nach Artikel 2 Absatz 2.
+d.-f. ...57
 
-3.
-
-...57
-
+Eingefügt durch Ziff. I 6 des BG vom 20. Juni 2003 über die Entlöhnung und weitere
+Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe von
+Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297 300;
+BBl 2002 7496 7514).
+SR 172.220.1
 Aufgehoben durch Anhang Ziff. 4 des BG vom 22. Dez. 1999 über die Währung und die
 Zahlungsmittel (SR 941.10).
-Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
-983 993; BBl 1978 I 769).
-Aufgehoben durch Ziff. I des BG vom 15. Dez. 1978 (AS 1979 983; BBl 1978 I 769).
 
 Nationalbankgesetz
 
+g.
+h.
+i.
+k.
+l.58
+3.
+
 951.11
 
+durch die endgültige Bestimmung der Anteile der Kantone (Art. 27
+Abs. 3);
+durch die Genehmigung der vom Bankrat erlassenen Reglemente
+(Art. 61);
+durch die Genehmigung des Geschäftsberichtes und der Jahresrechnung
+(Art. 25);
+durch die Berichterstattung an die Bundesversammlung;
+durch die Befugnisse bei Massnahmen von wesentlicher konjunkturpolitischer und monetärer Bedeutung nach Artikel 2 Absatz 2.
+
+...59
+
 VII. Strafbestimmungen
-Art. 64 - 6558
-Art. 65a59
+Art. 64 - 6560
+Art. 65a61
 1.
 
 Wer entgegen den vom Bundesrat oder der Nationalbank auf Grund dieses
@@ -1258,30 +1276,18 @@ Franken bestraft.
 
 2.
 
-Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 100 000 Franken.
-
-Art. 65b60
-1.
-
-Wer entgegen den Vorschriften dieses Gesetzes
-a. der Pflicht zur Einreichung von Meldungen und Abrechnungen, zur
-Erteilung von Auskünften und zur Vorlage von Geschäftsbüchern und
-Belegen nicht nachkommt oder unrichtige oder unvollständige Angaben
-macht,
-b. die ordnungsgemässe Durchführung einer amtlichen Kontrolle, insbesondere einer Buchprüfung, erschwert, behindert oder verunmöglicht,
-c. als anerkannte Revisionsstelle bei der Revision oder bei Erstattung des
-Revisionsberichtes die ihm durch dieses Gesetz oder die Ausführungsbestimmungen auferlegten Pflichten verletzt, namentlich im Revisionsbericht falsche Angaben macht oder wesentliche Tatsachen verschweigt,
-wird mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 200 000
-Franken bestraft.
-
 58
 59
 60
+61
 
-Aufgehoben durch Anhang Ziff. 4 des BG vom 22. Dez. 1999 über die Währung und die
-Zahlungsmittel (SR 941.10).
+Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 100 000 Franken.
+
 Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
 983 993; BBl 1978 I 769).
+Aufgehoben durch Ziff. I des BG vom 15. Dez. 1978 (AS 1979 983; BBl 1978 I 769).
+Aufgehoben durch Anhang Ziff. 4 des BG vom 22. Dez. 1999 über die Währung und die
+Zahlungsmittel (SR 941.10).
 Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
 983 993; BBl 1978 I 769).
 
@@ -1291,24 +1297,57 @@ Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (A
 
 Kredit
 
+Art. 65b62
+1.
+
+Wer entgegen den Vorschriften dieses Gesetzes
+a. der Pflicht zur Einreichung von Meldungen und Abrechnungen, zur Erteilung von Auskünften und zur Vorlage von Geschäftsbüchern und Belegen nicht nachkommt oder unrichtige oder unvollständige Angaben
+macht,
+b. die ordnungsgemässe Durchführung einer amtlichen Kontrolle, insbesondere einer Buchprüfung, erschwert, behindert oder verunmöglicht,
+c. als anerkannte Revisionsstelle bei der Revision oder bei Erstattung des
+Revisionsberichtes die ihm durch dieses Gesetz oder die Ausführungsbestimmungen auferlegten Pflichten verletzt, namentlich im Revisionsbericht falsche Angaben macht oder wesentliche Tatsachen verschweigt,
+wird mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 200 000
+Franken bestraft.
+
 2.
 
 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 100 000 Franken.
 
 3.
 
-Bei einer Widerhandlung im Sinne von Ziffer 1 Buchstabe b bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches61 vorbehalten.
+Bei einer Widerhandlung im Sinne von Ziffer 1 Buchstabe b bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches63 vorbehalten.
 
-Art. 65c62
+Art. 65c64
 Der Bundesrat kann für Übertretungen seiner Ausführungsvorschriften Haft oder
 Busse bis zu 200 000 Franken androhen, soweit nicht Artikel 65a gilt.
-Art. 65d63
-1. Widerhandlungen nach den Artikeln 65a – 65c werden nach den Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes64 durch das Eidgenössische Finanzdepartement verfolgt und beurteilt.
+Art. 65d65
+1. Widerhandlungen nach den Artikeln 65a – 65c werden nach den Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 197466 durch das Eidgenössische Finanzdepartement verfolgt und beurteilt.
 Der zweite Titel des Verwaltungsstrafrechtes ist anwendbar.
 Erhält die Nationalbank Kenntnis von solchen Widerhandlungen, benachrichtigt sie
 unverzüglich das Eidgenössische Finanzdepartement.
 2. Die Verfolgung von Übertretungen verjährt in fünf Jahren. Die Verjährungsfrist
 kann durch Unterbrechung nicht um mehr als die Hälfte hinausgeschoben werden.
+
+62
+63
+64
+65
+66
+
+24
+
+Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
+983 993; BBl 1978 I 769).
+SR 311.0
+Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
+983 993; BBl 1978 I 769).
+Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
+983 993; BBl 1978 I 769).
+SR 313.0
+
+Nationalbankgesetz
+
+951.11
 
 VIII. Dauer des Privilegiums
 Art. 66
@@ -1322,25 +1361,6 @@ Streitfall, durch Entscheid des Bundesgerichts aufgestellten Bilanz. Diese Über
 3 In gleicher Weise kann der Bund die Nationalbank übernehmen, wenn die General-
 
 versammlung die Auflösung beschliesst.
-
-61
-62
-63
-64
-
-24
-
-SR 311.0
-Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
-983 993; BBl 1978 I 769).
-Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
-983 993; BBl 1978 I 769).
-SR 313.0
-
-Nationalbankgesetz
-
-951.11
-
 Art. 67
 Ohne Beschluss der Bundesversammlung im Sinne von Artikel 66 bleibt die Ausgabe von Banknoten für weitere drei Jahre der Nationalbank übertragen. Ein entgegenstehender Auflösungsbeschluss der Nationalbank ist rechtsunwirksam.
 Art. 68
@@ -1352,28 +1372,40 @@ Grundkapital, samt Zins zu 5 Prozent für die Dauer der Liquidation, zurückbeza
 2 Der Reservefonds wird, soweit er nicht zur Deckung von Verlusten in Anspruch
 
 genommen werden muss, in folgender Weise verteilt:
-zu einem Drittel, jedoch nur bis zu 10 Prozent des einbezahlten Grundkapitals, an
-die Aktionäre,
+zu einem Drittel, jedoch nur bis zu 10 Prozent des einbezahlten Grundkapitals, an die
+Aktionäre,
 der Rest je zur Hälfte an den Bund zuhanden der neuen Notenbank und an die Kantone nach Massgabe der Bevölkerung.
 3 Der Überschuss an Aktiven geht in das Eigentum der neuen Notenbank des Bundes
+
 über.
 
-IX. Rechtsschutz und Vollstreckbarkeit65
-Art. 68a66
+IX. Rechtsschutz und Vollstreckbarkeit67
+Art. 68a68
 1 Gegen die auf Grund der Artikel 16f, 16g Absatz 3, 16i und 16k dieses Gesetzes
 
 oder der entsprechenden Ausführungsbestimmungen erlassenen Verfügungen der
 Nationalbank ist die Verwaltungsgerichtsbeschwerde an das Bundesgericht zulässig.
-2 Rechtskräftige Verfügungen der Nationalbank stehen vollstreckbaren Gerichtsur-
+67
+68
 
-teilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes67
-gleich.
+Fassung gemäss Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
+983 993: BBl 1978 I 769).
+Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
+983 993; BBl 1978 I 769).
+
+25
+
+951.11
+
+Kredit
+
+2 Rechtskräftige
+
+Verfügungen der Nationalbank stehen vollstreckbaren Gerichtsurteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes vom
+11. April 188969 gleich.
+
 Art. 69
 1 Das Bundesgericht beurteilt als einzige Instanz:
-
-65
-66
-67
 
 a.
 
@@ -1388,18 +1420,6 @@ c.
 
 Streitigkeiten betreffend Feststellung der Bilanz bei Übergang der Nationalbank an den Bund.
 
-Fassung gemäss Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
-983 993: BBl 1978 I 769).
-Eingefügt durch Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Aug. 1979 (AS 1979
-983 993; BBl 1978 I 769).
-SR 281.1
-
-25
-
-951.11
-
-Kredit
-
 2 Alle
 
 andern Rechtsstreitigkeiten der Nationalbank finden auf dem ordentlichen
@@ -1408,19 +1428,21 @@ Prozessweg ihre Erledigung.
 X. Schlussbestimmungen
 Art. 70
 Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
-das Bundesgesetz vom 7. April 192168 über die Schweizerische Nationalbank;
-die Artikel 1 und 2 des Bundesratsbeschlusses vom 27. September 193669 betreffend
+das Bundesgesetz vom 7. April 192170 über die Schweizerische Nationalbank;
+die Artikel 1 und 2 des Bundesratsbeschlusses vom 27. September 193671 betreffend
 Währungsmassnahmen.
 Art. 71
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. Juli 195470
+Datum des Inkrafttretens: 1. Juli 195472
 
-68
 69
 70
+71
+72
 
 26
 
+SR 281.1
 [BS 6 74]
 [BS 6 99; AS 1953 209 Art. 19]
 BRB vom 18. Mai 1954 (AS 1954 618)
