@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Verordnung des EFD vom 10. Februar 1993 über den Abzug der Berufskosten unselbstständig Erwerbstätiger bei der direkten Bundessteuer (Berufskostenverordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ bei der direkten Bundessteuer
 
 642.118.1
 
-vom 10. Februar 1993 (Stand am 16. September 2003)
+vom 10. Februar 1993 (Stand am 3. August 2004)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 26 des Bundesgesetzes vom 14. Dezember 19901
 über die direkte Bundessteuer (DBG)
 sowie Artikel 1 Buchstabe a der Verordnung vom 18. Dezember 19912
-über Kompetenzzuweisungen bei der direkten Bundessteuer an das Finanzdepartement,
+über Kompetenzzuweisungen bei der direkten Bundessteuer an das
+Finanzdepartement,
 verordnet:
 Art. 1
 
@@ -201,17 +202,17 @@ Abzug von Berufskosten der unselbständigen Erwerbstätigkeit
 
 Anhang4
 (Art. 3)
-Die Pauschalansätze nach Artikel 3 betragen für das Bemessungsjahr 2004:
+Die Pauschalansätze nach Artikel 3 betragen für das Bemessungsjahr 2005:
 Fahrkosten privater Fahrzeuge
 (Art. 5 Abs. 3)
 – Fahrräder,
 Motorfahrräder,
 im Jahr
-Kleinmotorräder5
-– Motorräder6
-pro Fahrkilometer7
+Kleinmotorrädera
+– Motorräderb
+pro Fahrkilometerc
 – Autos
-pro Fahrkilometer8
+pro Fahrkilometerc
 Mehrkosten für Verpflegung
 a. Bei auswärtiger Verpflegung
 bzw. Schicht- oder Nachtarbeit
@@ -230,7 +231,7 @@ b. Bei auswärtigem Wochenaufenthalt
 im Tag
 im Jahr
 im Tag
-– Gekürzter Abzug9
+– Gekürzter Abzugd
 im Jahr
 
 Fr.
@@ -258,16 +259,13 @@ Gelegentlicher Nebenerwerb
 20 % der Nettoeinkünfte,
 mindestens im Jahr
 höchstens im Jahr
+a
+b
+c
+
+d
 
 4
-
-5
-6
-7
-
-8
-
-9
 
 1900.—
 3800.—
@@ -275,19 +273,17 @@ höchstens im Jahr
 700.—
 2200.—
 
-Eingefügt durch Ziff. I der V des EFD vom 29. Juni 1994 (AS 1994 1673). Fassung
-gemäss Ziff. I der V des EFD vom 21. Aug. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 3309).
 Hubraum bis 50 cm3, Kontrollschild mit gelbem Grund.
 Hubraum über 50 cm3, Kontrollschild mit weissem Grund.
 Vorbehalten bleibt Art. 5 Abs. 4 (Abstufung im Verhältnis zur Fahrleistung,
 Beschränkung für Hin- und Rückfahrt über Mittag auf den vollen Abzug für auswärtige
 Verpflegung).
-Vorbehalten bleibt Art. 5 Abs. 4 (Abstufung im Verhältnis zur Fahrleistung,
-Beschränkung für Hin- und Rückfahrt über Mittag auf den vollen Abzug für auswärtige
-Verpflegung).
-Der gekürzte Abzug ist anzuwenden, wenn gemäss Art. 6 Abs. 2 für eine der beiden
+Der gekürzte Abzug ist anzuwenden, wenn gemäss Art. 6 Ab. 2 für eine der beiden
 täglichen Hauptmahlzeiten nur ein halber Abzug zulässig ist.
+
+Eingefügt durch Ziff. I der V des EFD vom 29. Juni 1994 (AS 1994 1673). Fassung
+gemäss Ziff. I der V des EFD vom 22. Juli 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 3559).
 
 5
 

@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordinanza del DFF del 10 febbraio 1993 sulla deduzione delle spese professionali delle persone esercitanti un'attività lucrativa dipendente ai fini dell'imposta federale diretta (Ordinanza sulle spese professionali)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dipendente ai fini dell’imposta federale diretta
 
 642.118.1
 
-del 10 febbraio 1993 (Stato 16 settembre 2003)
+del 10 febbraio 1993 (Stato 3 agosto 2004)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 26 della legge federale del 14 dicembre 19901 sull’imposta federale
@@ -197,17 +197,17 @@ Imposte
 
 Appendice4
 (art. 3)
-Le deduzioni forfettarie secondo l’art. 3 ammontano per l’anno di calcolo 2004 a:
+Le deduzioni forfettarie secondo l’art. 3 ammontano per l’anno di calcolo 2005 a:
 Spese di trasporto del veicolo privato
 (art. 5 cpv. 3)
 – bicicletta,
 ciclomotore,
 l’anno
-motoleggera5
-– motocicletta6
-il km7
+motoleggeraa
+il kmc
+– motociclettab
 – automobile
-il km8
+il km
 Spese supplementari per pasti
 a. Per i pasti presi fuori casa,
 rispettivamente in caso di lavoro a turni o notturno
@@ -226,7 +226,7 @@ b. Per soggiorno fuori domicilio
 al giorno
 l’anno
 al giorno
-– deduzione parziale9
+– deduzione parzialed
 l’anno
 
 Fr.
@@ -262,26 +262,23 @@ massimo l’anno
 700.—
 2200.—
 
-4
-5
-6
-7
+a
+b
+c
 
-8
-
-9
+d
 
 4
 
-Introdotta dal n. I dell’O del DFF del 29 giu. 1994 (RU 1994 1673). Nuovo testo giusta il
-n. I dell’O del DFF del 21 ago. 2003, in vigore dal 1° gen. 2004 (RU 2003 3309).
+4
+
 Cilindrata fino a 50 cm3, targa di controllo su fondo giallo.
 Cilindrata oltre 50 cm3, targa di controllo su fondo bianco.
-È salvo l’art. 5 cpv. 4 (tariffa graduale delle deduzioni forfettarie in rapporto ai chilometri
-percorsi, deduzione per il viaggio di andata e ritorno a mezzogiorno limitata alla
-deduzione massima accordata per pasti presi fuori casa).
 È salvo l’art. 5 cpv. 4 (tariffa graduale delle deduzioni forfettarie in rapporto
 ai chilometri percorsi, deduzione per il viaggio di andata e ritorno a mezzogiorno limitata
 alla deduzione massima accordata per pasti presi fuori casa).
 La deduzione parziale dev’essere applicata se, conformemente all’art. 6 cpv. 2, per uno
 dei pasti principali è concessa soltanto la mezza deduzione.
+
+Introdotta dal n. I dell’O del DFF del 29 giu. 1994 (RU 1994 1673). Nuovo testo giusta il
+n. I dell’O del DFF del 22 lug. 2004, in vigore dal 1° gen. 2005 (RU 2004 3560).
