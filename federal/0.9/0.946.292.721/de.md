@@ -4,315 +4,192 @@ sr: "0.946.292.721"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/634_635_641"
 title: "Abkommen vom 18. Oktober 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kongo-Brazzaville"
 lang: "de"
-version: "1964-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/634_635_641/19640711/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-634_635_641-19640711-de-pdf-a.pdf"
-format: "pdf"
+version: "1964-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/634_635_641/19640806/de/xml/fedlex-data-admin-ch-eli-cc-1964-634_635_641-19640806-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
-Abkommen
-
 0.946.292.721
 
-über den Handelsverkehr, den Investitionsschutz
-und die technische Zusammenarbeit zwischen der Schweizerischen
-Eidgenossenschaft und der Republik Kongo-Brazzaville2
+AS **1964** 634; BBl **1963** I 233
+
+Übersetzung*[^1]*
+
+Abkommen<br>über den Handelsverkehr, den Investitionsschutz<br>und die technische Zusammenarbeit zwischen der Schweizerischen<br>Eidgenossenschaft und der Republik Kongo‑Brazzaville**[^2]**
+
 Abgeschlossen am 18. Oktober 1962
-Von der Bundesversammlung genehmigt am 18. Juni 19633
+
+Von der Bundesversammlung genehmigt am 18. Juni 1963[^3]
+
 Datum des Inkrafttretens: 11. Juli 1964
 
-Die Regierung der Schweizerischen Eidgenossenschaft und die Regierung der Republik Kongo-Brazzaville,
+(Stand am 6. August 1964)
+
+Die Regierung der Schweizerischen Eidgenossenschaft<br>und <br>die Regierung der Republik Kongo‑Brazzaville,
+
 vom Wunsche geleitet, die zwischen den beiden Ländern bestehenden Freundschaftsbande enger zu knüpfen,
+
 im Bestreben, die wirtschaftliche und technische Zusammenarbeit sowie ihren Handelsverkehr in grösstmöglichem Masse zu fördern,
+
 haben folgendes vereinbart:
 
-Art. 1
+###### Art. 1 Wirtschaftliche und technische Zusammenarbeit
 
-Wirtschaftliche und technische Zusammenarbeit
+Die Regierung der Schweizerischen Eidgenossenschaft und die Regierung der Republik Kongo‑Brazzaville verpflichten sich, im Hinblick auf die Entwicklung ihrer Staaten insbesondere auf wirtschaftlichem und technischem Gebiet gemäss ihrer Gesetzgebung und nach Massgabe ihrer Möglichkeiten zusammenzuarbeiten und einander zu helfen, auch durch Förderung von Investitionen aller Art, mit Einschluss, derjenigen, die Rückerstattungen in natura umfassen.
 
-Die Regierung der Schweizerischen Eidgenossenschaft und die Regierung der Republik Kongo-Brazzaville verpflichten sich, im Hinblick auf die Entwicklung ihrer
-Staaten insbesondere auf wirtschaftlichem und technischem Gebiet gemäss ihrer Gesetzgebung und nach Massgabe ihrer Möglichkeiten zusammenzuarbeiten und einander zu helfen, auch durch Förderung von Investitionen aller Art, mit Einschluss,
-derjenigen, die Rückerstattungen in natura umfassen.
-Art. 2
+###### Art. 2 Meistbegünstigung
 
-Meistbegünstigung
+a. Die beiden Hohen Vertragsparteien kommen überein, einander in allen ihren wirtschaftlichen Beziehungen, einschliesslich auf dem Gebiete des Zolles, die Meistbegünstigung zu gewähren.
 
-a. Die beiden Hohen Vertragsparteien kommen überein, einander in allen ihren
-wirtschaftlichen Beziehungen, einschliesslich auf dem Gebiete des Zolles, die
-Meistbegünstigung zu gewähren.
 Die Meistbegünstigung bezieht sich jedoch nicht auf die tarifarischen Vorteile, Zugeständnisse und Befreiungen, die jede der Hohen Vertragsparteien
-–
 
-den angrenzenden Staaten im Grenzverkehr,
+- – den angrenzenden Staaten im Grenzverkehr,
+- – den Staaten, die mit ihr einer Zollunion oder einer Freihandelszone angehören, die bereits bestehen oder in Zukunft geschaffen werden, gewährt oder gewähren wird.
 
-–
+b. Die beiden Regierungen werden es im Rahmen der in ihren Ländern gültigen Bestimmungen unterlassen, jegliche diskriminatorische Massnahmen in bezug auf den gegenseitigen Austausch von Waren, Dienstleistungen, Kapital und Zahlungen zu treffen.
 
-den Staaten, die mit ihr einer Zollunion oder einer Freihandelszone angehören, die bereits bestehen oder in Zukunft geschaffen werden, gewährt oder
-gewähren wird.
+###### Art. 3 Einfuhrregelung in der Schweiz
 
-AS 1964 634; BBl 1963 I 233
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
-Heute: Volksrepublik Kongo
-3
-AS 1964 633
+Die Regierung der Schweizerischen Eidgenossenschaft gewährt weiterhin für die Einfuhr der Erzeugnisse kongolesischen Ursprungs und kongolesischer Herkunft, insbesondere derjenigen, die auf der beiliegenden Liste C aufgeführt sind, dieselbe liberale Regelung, wie sie heute besteht.
 
-1
+###### Art. 4 Einfuhrregelung in Kongo‑Brazzaville
 
-0.946.292.721
+Die Regierung der Republik Kongo‑Brazzaville bewilligt die Einfuhr von Erzeugnissen schweizerischen Ursprungs und schweizerischer Herkunft und insbesondere derjenigen, die auf der beiliegenden Liste S aufgeführt sind, bis zur Höhe der bei jedem Posten angegebenen Werte. Sie lässt ferner die schweizerischen Erzeugnisse an den Einfuhrbefreiungen oder an den für die Einfuhr ausländischer Erzeugnisse eröffneten Globalkontingenten teilhaben. Die schweizerischen Waren werden im Rahmen des Systems der Globalkontingente denjenigen drittländischen Ursprungs gleichgestellt.
 
-Handel
+###### Art. 5 Handelsauskünfte
 
-b. Die beiden Regierungen werden es im Rahmen der in ihren Ländern gültigen Bestimmungen unterlassen, jegliche diskriminatorische Massnahmen in bezug auf den
-gegenseitigen Austausch von Waren, Dienstleistungen, Kapital und Zahlungen zu
-treffen.
-Art. 3
+Die zuständigen Stellen beider Regierungen erteilen einander innert nützlicher Frist alle zweckdienlichen Auskünfte über den Handelsverkehr, insbesondere die Ein‑ und Ausfuhrstatistiken und den Ausnützungsstand der im Abkommen aufgeführten Kontingente. Jede Prüfung des Warenverkehrs sowie der Handelsbilanz zwischen den beiden Ländern beruht beiderseits auf den Einfuhrstatistiken.
 
-Einfuhrregelung in der Schweiz
+###### Art. 6 Zahlungsregelung
 
-Die Regierung der Schweizerischen Eidgenossenschaft gewährt weiterhin für die
-Einfuhr der Erzeugnisse kongolesischen Ursprungs und kongolesischer Herkunft,
-insbesondere derjenigen, die auf der beiliegenden Liste C aufgeführt sind, dieselbe
-liberale Regelung, wie sie heute besteht.
-Art. 4
+Die Zahlungen zwischen der Schweizerischen Eidgenossenschaft und der Republik Kongo‑Brazzaville, einschliesslich der aus dem Warenverkehr im Rahmen des vorliegenden Abkommens sich ergebenden Zahlungen, erfolgen in freien Devisen.
 
-Einfuhrregelung in Kongo-Brazzaville
+###### Art. 7 Schutz der Investitionen
 
-Die Regierung der Republik Kongo-Brazzaville bewilligt die Einfuhr von Erzeugnissen schweizerischen Ursprungs und schweizerischer Herkunft und insbesondere
-derjenigen, die auf der beiliegenden Liste S aufgeführt sind, bis zur Höhe der bei jedem Posten angegebenen Werte. Sie lässt ferner die schweizerischen Erzeugnisse an
-den Einfuhrbefreiungen oder an den für die Einfuhr ausländischer Erzeugnisse eröffneten Globalkontingenten teilhaben. Die schweizerischen Waren werden im
-Rahmen des Systems der Globalkontingente denjenigen drittländischen Ursprungs
-gleichgestellt.
-Art. 5
+Den Investitionen sowie den Vermögenswerten, Rechten und Interessen, die direkt oder indirekt den Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften einer der Hohen Vertragsparteien auf dem Gebiet der andern gehören, wird eine gerechte und billige Behandlung zuteil, die mindestens derjenigen gleichkommt, welche jede Vertragspartei ihren eigenen Angehörigen zuerkennt, oder aber die den Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften der meistbegünstigten Nation gewährte Behandlung, wenn diese günstiger ist.
 
-Handelsauskünfte
+Jede Vertragspartei verpflichtet sich, den freien Transfer des Ertrages aus der auf ihrem Gebiete durch die Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften der andern Vertragspartei ausgeübten Arbeit und geschäftlichen Tätigkeit sowie den freien Transfer der Zinsen, Dividenden und anderer Einkünfte, der Amortisationsbeträge und, im Falle der teilweisen oder gänzlichen Liquidation, des Erlöses aus derselben, zu bewilligen.
 
-Die zuständigen Stellen beider Regierungen erteilen einander innert nützlicher Frist
-alle zweckdienlichen Auskünfte über den Handelsverkehr, insbesondere die Einund Ausfuhrstatistiken und den Ausnützungsstand der im Abkommen aufgeführten
-Kontingente. Jede Prüfung des Warenverkehrs sowie der Handelsbilanz zwischen
-den beiden Ländern beruht beiderseits auf den Einfuhrstatistiken.
-Art. 6
+Falls eine Vertragspartei Vermögenswerte, Rechte oder Interessen, die direkt oder indirekt den Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften der anderen Vertragspartei gehören, enteignet oder verstaatlicht oder gegen diese Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften irgendeine andere Massnahme der direkten oder indirekten Besitzentziehung ergreift, muss sie gemäss Völkerrecht für die Zahlung einer effektiven und angemessenen Entschädigung Vorsorge treffen. Der Betrag dieser Entschädigung, welcher zur Zeit der Enteignung, Verstaatlichung oder Besitzentziehung festzusetzen ist, wird in einer transferierbaren Währung ausbezahlt und dem Berechtigten ohne ungerechtfertigten Verzug überwiesen, welches auch sein Wohnort sei. Die Massnahmen der Enteignung, Verstaatlichung oder Besitzentziehung dürfen jedoch weder diskriminierend sein noch im Widerspruch zu einer bestimmten Verpflichtung stehen.
 
-Zahlungsregelung
+###### Art. 8 Schiedsgerichtsklausel zum Schutze der Investitionen
 
-Die Zahlungen zwischen der Schweizerischen Eidgenossenschaft und der Republik
-Kongo-Brazzaville, einschliesslich der aus dem Warenverkehr im Rahmen des vorliegenden Abkommens sich ergebenden Zahlungen, erfolgen in freien Devisen.
-Art. 7
+Entsteht zwischen den Hohen Vertragsparteien eine Streitigkeit bezüglich der Auslegung oder Durchführung der Bestimmungen des obigen Artikels 7 und kann diese Streitigkeit nicht auf diplomatischem Wege innerhalb von 6 Monaten befriedigend beigelegt werden, so wird sie auf Begehren der einen oder anderen Vertragspartei einem aus drei Mitgliedern bestehenden Schiedsgericht unterbreitet. Jede Vertragspartei bezeichnet einen Schiedsrichter. Die beiden bezeichneten Schiedsrichter ernennen einen Oberschiedsrichter, der Angehöriger eines dritten Staates zu sein hat.
 
-Schutz der Investitionen
+Hat eine der Vertragsparteien ihren Schiedsrichter nicht bezeichnet und ist sie der Einladung seitens der andern Vertragspartei, innerhalb von zwei Monaten diese Bezeichnung vorzunehmen, nicht nachgekommen, so wird der Schiedsrichter auf Begehren dieser letzteren Vertragspartei vom Präsidenten des Internationalen Gerichtshofes ernannt.
 
-Den Investitionen sowie den Vermögenswerten, Rechten und Interessen, die direkt
-oder indirekt den Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften
-einer der Hohen Vertragsparteien auf dem Gebiet der andern gehören, wird eine gerechte und billige Behandlung zuteil, die mindestens derjenigen gleichkommt, welche jede Vertragspartei ihren eigenen Angehörigen zuerkennt, oder aber die den
-Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften der meistbegünstigten Nation gewährte Behandlung, wenn diese günstiger ist.
+Können die beiden Schiedsrichter sich innerhalb von zwei Monaten nach ihrer Bezeichnung nicht über die Wahl des Oberschiedsrichters einigen, so wird dieser auf Begehren einer der Vertragsparteien vom Präsidenten des Internationalen Gerichtshofes ernannt.
 
-2
-
-Handelsverkehr. Investitionsschutz.
-Technische Zusammenarbeit – Abk. mit Kongo-Brazzaville
-
-0.946.292.721
-
-Jede Vertragspartei verpflichtet sich, den freien Transfer des Ertrages aus der auf
-ihrem Gebiete durch die Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften der andern Vertragspartei ausgeübten Arbeit und geschäftlichen Tätigkeit
-sowie den freien Transfer der Zinsen, Dividenden und anderer Einkünfte, der Amortisationsbeträge und, im Falle der teilweisen oder gänzlichen Liquidation, des Erlöses aus derselben, zu bewilligen.
-Falls eine Vertragspartei Vermögenswerte, Rechte oder Interessen, die direkt oder
-indirekt den Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften der
-anderen Vertragspartei gehören, enteignet oder verstaatlicht oder gegen diese Staatsangehörigen, Stiftungen, Vereinigungen oder Gesellschaften irgendeine andere
-Massnahme der direkten oder indirekten Besitzentziehung ergreift, muss sie gemäss
-Völkerrecht für die Zahlung einer effektiven und angemessenen Entschädigung Vorsorge treffen. Der Betrag dieser Entschädigung, welcher zur Zeit der Enteignung,
-Verstaatlichung oder Besitzentziehung festzusetzen ist, wird in einer transferierbaren
-Währung ausbezahlt und dem Berechtigten ohne ungerechtfertigten Verzug überwiesen, welches auch sein Wohnort sei. Die Massnahmen der Enteignung, Verstaatlichung oder Besitzentziehung dürfen jedoch weder diskriminierend sein noch im
-Widerspruch zu einer bestimmten Verpflichtung stehen.
-Art. 8
-
-Schiedsgerichtsklausel zum Schutze der Investitionen
-
-Entsteht zwischen den Hohen Vertragsparteien eine Streitigkeit bezüglich der Auslegung oder Durchführung der Bestimmungen des obigen Artikels 7 und kann diese
-Streitigkeit nicht auf diplomatischem Wege innerhalb von 6 Monaten befriedigend
-beigelegt werden, so wird sie auf Begehren der einen oder anderen Vertragspartei
-einem aus drei Mitgliedern bestehenden Schiedsgericht unterbreitet. Jede Vertragspartei bezeichnet einen Schiedsrichter. Die beiden bezeichneten Schiedsrichter ernennen einen Oberschiedsrichter, der Angehöriger eines dritten Staates zu sein hat.
-Hat eine der Vertragsparteien ihren Schiedsrichter nicht bezeichnet und ist sie der
-Einladung seitens der andern Vertragspartei, innerhalb von zwei Monaten diese Bezeichnung vorzunehmen, nicht nachgekommen, so wird der Schiedsrichter auf Begehren dieser letzteren Vertragspartei vom Präsidenten des Internationalen Gerichtshofes ernannt.
-Können die beiden Schiedsrichter sich innerhalb von zwei Monaten nach ihrer Bezeichnung nicht über die Wahl des Oberschiedsrichters einigen, so wird dieser auf
-Begehren einer der Vertragsparteien vom Präsidenten des Internationalen Gerichtshofes ernannt.
-Ist in den Fällen, die in den Absätzen 2 und 3 dieses Artikels erwähnt sind, der Präsident des Internationalen Gerichtshofes verhindert, oder ist er Angehöriger einer
-der Vertragsparteien, so erfolgen die Ernennungen durch den Vizepräsidenten. Ist
-dieser verhindert oder Angehöriger einer der Vertragsparteien, so erfolgen die Ernennungen durch das älteste Mitglied des Gerichtshofes, das nicht Angehöriger
-einer der Vertragsparteien ist.
-
-3
-
-0.946.292.721
-
-Handel
+Ist in den Fällen, die in den Absätzen 2 und 3 dieses Artikels erwähnt sind, der Präsident des Internationalen Gerichtshofes verhindert, oder ist er Angehöriger einer der Vertragsparteien, so erfolgen die Ernennungen durch den Vizepräsidenten. Ist dieser verhindert oder Angehöriger einer der Vertragsparteien, so erfolgen die Ernennungen durch das älteste Mitglied des Gerichtshofes, das nicht Angehöriger einer der Vertragsparteien ist.
 
 Sofern die Vertragsparteien es nicht anders bestimmen, setzt das Gericht sein Verfahren selber fest.
+
 Die Entscheide des Gerichts sind für die Vertragsparteien verbindlich.
-Art. 9
 
-Gemischte Kommission
+###### Art. 9 Gemischte Kommission
 
-Eine gemischte Kommission tritt auf Verlangen der einen oder andern der beiden
-Vertragsparteien zusammen. Sie überwacht die Anwendung dieses Abkommens,
-sucht nach Lösungen für Schwierigkeiten, die sich aus der Anwendung dieses Abkommens ergeben könnten, und verständigt sich über alle die wirtschaftlichen Beziehungen zwischen beiden Staaten fördernden Anordnungen.
-Art. 10
+Eine gemischte Kommission tritt auf Verlangen der einen oder andern der beiden Vertragsparteien zusammen. Sie überwacht die Anwendung dieses Abkommens, sucht nach Lösungen für Schwierigkeiten, die sich aus der Anwendung dieses Abkommens ergeben könnten, und verständigt sich über alle die wirtschaftlichen Beziehungen zwischen beiden Staaten fördernden Anordnungen.
 
-Anwendung des Abkommens auf Liechtenstein
+###### Art. 10 Anwendung des Abkommens auf Liechtenstein
 
-Dieses Abkommen ist auf das Fürstentum Liechtenstein anwendbar, solange dieses
-mit der Schweizerischen Eidgenossenschaft durch einen Zollanschlussvertrag4 verbunden ist.
-Art. 11
+Dieses Abkommen ist auf das Fürstentum Liechtenstein anwendbar, solange dieses mit der Schweizerischen Eidgenossenschaft durch einen Zollanschlussvertrag[^4] verbunden ist.
 
-Inkrafttreten und Erneuerung
+###### Art. 11 Inkrafttreten und Erneuerung
 
-Dieses Abkommen ist gültig bis zum 31. Dezember 1964. Es wird von Jahr zu Jahr
-stillschweigend für ein weiteres Jahr erneuert, sofern es nicht von der einen oder andern Vertragspartei drei Monate vor Ablauf schriftlich gekündigt wird.
-Es ist von seiner Unterzeichnung an provisorisch anwendbar und tritt einen Monat
-nach dem Zeitpunkt in Kraft, an dem die letzte der beiden Vertragsparteien der andern die Erfüllung der ihr eigenen Formvorschriften bezüglich der Ratifikation notifiziert hat.
-Im Falle der Kündigung bleiben die in den obigen Artikeln 7 und 8 vorgesehenen
-Bestimmungen noch während zehn Jahren auf die vor der Kündigung vorgenommenen Investitionen anwendbar.
+Dieses Abkommen ist gültig bis zum 31. Dezember 1964. Es wird von Jahr zu Jahr stillschweigend für ein weiteres Jahr erneuert, sofern es nicht von der einen oder andern Vertragspartei drei Monate vor Ablauf schriftlich gekündigt wird.
+
+Es ist von seiner Unterzeichnung an provisorisch anwendbar und tritt einen Monat nach dem Zeitpunkt in Kraft, an dem die letzte der beiden Vertragsparteien der andern die Erfüllung der ihr eigenen Formvorschriften bezüglich der Ratifikation notifiziert hat.
+
+Im Falle der Kündigung bleiben die in den obigen Artikeln 7 und 8 vorgesehenen Bestimmungen noch während zehn Jahren auf die vor der Kündigung vorgenommenen Investitionen anwendbar.
+
 Geschehen in Bern in doppelter Ausfertigung am 18. Oktober 1962.
 
-Für die schweizerische Regierung:
+| Für die schweizerische Regierung: O. Long | Für die kongolesische Regierung: G. Bicoumat |
+|---|---|
 
-Für die kongolesische Regierung:
+Liste C
 
-O. Long
+# Kongolesische Waren, die im Rahmen der bestehenden schweizerischen Regelung ohne Einfuhrbeschränkung in die Schweiz eingeführt werden können[^5].
 
-G. Bicoumat
-
-4
-
-4
-
-SR 0.631.112.514
-
-Handelsverkehr. Investitionsschutz.
-Technische Zusammenarbeit – Abk. mit Kongo-Brazzaville
-
-0.946.292.721
-
-Liste C5
-Kongolesische Waren, die im Rahmen der bestehenden schweizerischen
-Regelung ohne Einfuhrbeschränkung in die Schweiz eingeführt werden
-können6.
 Rohholz,
+
 Bearbeitetes Holz (Holz gesägt, geschält oder gemessert, usw.),
+
 Kaffee,
+
 Kakao,
+
 Palmkerne,
+
 Palmöl,
+
 Erdnüsse,
+
 Erdnussöl,
+
 Bananen,
+
 Ananas,
+
 Mangofrüchte,
-Avogado-Birnen,
+
+Avogado‑Birnen,
+
 Pomelos,
+
 Orangen,
+
 Naturkautschuk,
-Diverse Erzprodukte: Eisen, Kupfer, Blei, Zink, usw.,
-Gold, Diamanten, usw.
+
+Diverse Erzprodukte: Eisen, Kupfer, Blei, Zink, usw., Gold, Diamanten, usw.
+
 Diverse Extrakte,
+
 Elfenbein,
-«Ongokéa»-Samen,
+
+«Ongokéa»‑Samen,
+
 Kopal,
+
 Diverse natürliche Gummiarten,
+
 Ölkuchen,
+
 Tabak,
+
 Häute, Felle und Leder von Tieren der Rindviehgattung, Antilopen, Schlangen,
+
 Iguamen (Eidechsen), Krokodilen (Kaïman), Panthern,
+
 Sperrholzplatten,
-Korbmacher- und Flechtwaren.
 
-5
-6
-
-AS 1964 691
-Nicht einschränkende Liste
-
-5
-
-0.946.292.721
-
-Handel
+Korbmacher‑ und Flechtwaren.
 
 Liste S
-Einfuhr von schweizerischen Waren in der Republik Kongo7
-OrdnungsNr.
 
-1
-2
-3
+# Einfuhr von schweizerischen Waren in der Republik Kongo[^6]
 
-4
-5
-6
+| Ordnungs-Nr. | Bezeichnung der Waren | Jahreskontingente in1000 sFr. |
+|---|---|---|
+| 1 | Medizinalmilch, Kondensmilch, sterilisierte, pasteurisierte Milch usw. | 300 |
+| 2 | Käse | 100 |
+| 3 | Diverse chemische Produkte, wovon pharmazeutische Produkte und Farbstoffe | 200 (+ s. b.)[^7] |
+| 4 | Diverse Textilprodukte, wovon bedruckte Baumwollgewebe und Taschentücher | 300 |
+| 5 | Schuhe | 100 |
+| 6 | Diverses mechanisches und elektrisches Ausrüstungsmaterial | 200 (+ s. b.)[^8] |
+| 7 | Hauhaltnähmaschinen | 100 |
+| 8 | Schreibmaschinen, Rechenmaschinen, Registrierkassen | 100 |
+| 9 | Kinematographische Apparate (Projektoren und Kameras), photographische Apparate und Zubehörteile, Grammophone, pick-up, Motoren, Plattenspieler, Plattenwechsler usw. | 50 |
+| 10 | Diverse elektrische Apparate und Instrumente, einschliesslich Radioapparate und geodätische Instrumente | 100 |
+| 11 | Diverse Uhrmacherwaren, wovon Uhren, fertige Uhrenwerke und Bestandteile zu Reparaturzwecken | 200 |
+| 12 | Verschiedenes, einschliesslich Ersatzteile | 250 |
+|  | Total: | 2000 |
 
-7
-8
-9
-
-10
-
-11
-12
-
-Bezeichnung der Waren
-
-Jahreskontingente
-in 1000 sFr.
-
-Medizinalmilch, Kondensmilch, sterilisierte,
-pasteurisierte Milch usw.
-Käse
-Diverse chemische Produkte, wovon pharmazeutische
-Produkte und Farbstoffe
-Diverse Textilprodukte, wovon bedruckte Baumwollgewebe und Taschentücher
-Schuhe
-Diverses mechanisches und elektrisches Ausrüstungsmaterial
-Hauhaltnähmaschinen
-Schreibmaschinen, Rechenmaschinen, Registrierkassen
-Kinematographische Apparate (Projektoren und
-Kameras), photographische Apparate und Zubehörteile,
-Grammophone, pick-up, Motoren, Plattenspieler,
-Plattenwechsler usw.
-Diverse elektrische Apparate und Instrumente,
-einschliesslich Radioapparate und geodätische
-Instrumente
-Diverse Uhrmacherwaren, wovon Uhren, fertige
-Uhrenwerke und Bestandteile zu Reparaturzwecken
-Verschiedenes, einschliesslich Ersatzteile
-Total:
-
-7
-8
-9
-
-6
-
-nicht einschränkende Liste
-s. b. = gemäss Bedarf
-s. b. = gemäss Bedarf
-
-300
-100
-200
-(+ s. b.)8
-300
-100
-200
-(+ s. b.)9
-100
-100
-
-50
-
-100
-200
-250
-2000
+[^1]: Übersetzung des französischen Originaltextes.
+[^2]: Heute: Volksrepublik Kongo
+[^3]: AS 1964 633
+[^4]: SR 0.631.112.514
+[^5]: Nicht einschränkende Liste
+[^6]: nicht einschränkende Liste
+[^7]: s. b. = gemäss Bedarf
+[^8]: s. b. = gemäss Bedarf
