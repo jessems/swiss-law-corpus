@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF)"
 short: "BGF"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20000101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz
 923.0
 
 (BGF)1
-vom 21. Juni 1991 (Stand am 21. Dezember 1999)
+vom 21. Juni 1991 (Stand am 22. Dezember 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 24sexies und 25 der Bundesverfassung2,
-nach Einsicht in eine Botschaft des Bundesrates vom 25. Mai 1988 3,
+gestützt auf die Artikel 24sexies und 25 der Bundesverfassung2,3
+nach Einsicht in eine Botschaft des Bundesrates vom 25. Mai 19884,
 beschliesst:
 
 1. Abschnitt: Zweck und Geltungsbereich
@@ -59,9 +59,7 @@ Geltungsbereich
 2 Für Fischzuchtanlagen und für diejenigen künstlich angelegten privaten Gewässer,
 
 in die Fische und Krebse aus offenen Gewässern auf natürliche Weise nicht gelangen
-können, gelten nur die Bestimmungen über die fremden Arten, Rassen und Varietäten (Art. 6 und 16 Bst. c und d). Für Fischzuchtanlagen gelten zusätzlich die
-Bestimmungen über technische Eingriffe (Art. 8–10).
-
+können, gelten nur die Bestimmungen über die fremden Arten, Rassen und Varietäten (Art. 6 und 16 Bst. c und d). Für Fischzuchtanlagen gelten zusätzlich die Bestimmungen über technische Eingriffe (Art. 8–10).
 AS 1991 2259
 1
 Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und
@@ -71,6 +69,9 @@ BBl 1998 2591).
 [BS 1 3; AS 1962 749, 1988 352]. Den genannten Bestimmungen entsprechen heute die
 Art. 78 und 79 der BV vom 18. April 1999 (SR 101).
 3
+Fassung gemäss Anhang Ziff. 11 des Gentechnikgesetzes vom 21. März 2003, in Kraft
+seit 1. Jan. 2004 (SR 814.91).
+4
 BBl 1988 II 1333
 
 1
@@ -154,6 +155,7 @@ Gefährdete Arten und Rassen
 1 Der Bundesrat bezeichnet die Arten und Rassen von Fischen und Krebsen, die ge-
 
 fährdet sind.
+
 2 Die Kantone ergreifen die erforderlichen Massnahmen zum Schutz der Lebens-
 
 räume von gefährdeten Arten und Rassen. Sie können weitere Massnahmen, insbesondere Fangverbote, anordnen.
@@ -175,8 +177,8 @@ Bundesgesetz
 
 b.
 
-das Einsetzen standortfremder Arten, Rassen und Varietäten von Fischen
-und Krebsen.
+das Einsetzen standortfremder Arten, Rassen und Varietäten von Fischen und
+Krebsen.
 
 2 Die Bewilligung wird erteilt, wenn der Gesuchsteller nachweist, dass:
 
@@ -190,7 +192,6 @@ keine unerwünschte Veränderung der Fauna erfolgt.
 
 3 Der Bundesrat kann Ausnahmen von der Bewilligungspflicht vorsehen.
 4 Landes- und standortfremde Arten, Rassen und Varietäten dürfen nicht als lebende
-
 Köderfische abgegeben oder verwendet werden.
 
 3. Abschnitt: Schutz der Lebensräume
@@ -213,12 +214,13 @@ Bewilligung für technische Eingriffe
 in die Ufer und den Grund von Gewässern brauchen eine Bewilligung der für die
 Fischerei zuständigen kantonalen Behörde (fischereirechtliche Bewilligung), soweit
 sie die Interessen der Fischerei berühren können.
-2 ...4
+
+2 ...5
 3 Eine Bewilligung brauchen insbesondere:
 
-4
-
 a.
+
+5
 
 die Nutzung der Wasserkräfte;
 
@@ -273,18 +275,18 @@ Verkehrsanlagen;
 m. Fischzuchtanlagen.
 4 Keine Bewilligung nach diesem Gesetz ist erforderlich für Wasserentnahmen nach
 
-Artikel 29 des Bundesgesetzes vom 24. Januar 19915 über den Schutz der Gewässer
+Artikel 29 des Bundesgesetzes vom 24. Januar 19916 über den Schutz der Gewässer
 gegen Verunreinigung.
+
 5 Anlagen, die erweitert oder wieder instandgestellt werden, gelten als Neuanlagen.
 
 Art. 9
 
 Massnahmen für Neuanlagen
 
-1 Die zur Erteilung der fischereirechtlichen Bewilligung zuständigen Behörden ha-
+1 Die zur Erteilung der fischereirechtlichen Bewilligung zuständigen Behörden haben
 
-ben unter Berücksichtigung der natürlichen Gegebenheiten und allfälliger anderer
-Interessen alle Massnahmen vorzuschreiben, die geeignet sind:
+unter Berücksichtigung der natürlichen Gegebenheiten und allfälliger anderer Interessen alle Massnahmen vorzuschreiben, die geeignet sind:
 a.
 
 günstige Lebensbedingungen für die Wassertiere zu schaffen hinsichtlich:
@@ -307,9 +309,7 @@ d.
 
 zu verhindern, dass Fische und Krebse durch bauliche Anlagen oder Maschinen getötet oder verletzt werden.
 
-2 Lassen sich bei den vorgesehenen Eingriffen in die Gewässer, ihren Wasserhaus-
-
-halt oder ihren Verlauf sowie bei Eingriffen in die Ufer und den Grund von Gewässern keine Massnahmen finden, die schwerwiegende Beeinträchtigungen von Interessen der Fischerei im Sinne von Artikel 1 verhindern können, so muss nach der
+2 Lassen sich bei den vorgesehenen Eingriffen in die Gewässer, ihren Wasserhaushalt oder ihren Verlauf sowie bei Eingriffen in die Ufer und den Grund von Gewässern keine Massnahmen finden, die schwerwiegende Beeinträchtigungen von Interessen der Fischerei im Sinne von Artikel 1 verhindern können, so muss nach der
 Abwägung der Gesamtinteressenlage entschieden werden.
 3 Massnahmen nach Absatz 1 müssen bereits bei der Projektierung der technischen
 
@@ -320,7 +320,7 @@ Massnahmen für bestehende Anlagen
 
 Die Kantone sorgen dafür, dass bei bestehenden Anlagen Massnahmen nach Artikel 9 Absatz 1 getroffen werden, soweit sie wirtschaftlich tragbar sind.
 
-5
+6
 
 4
 
@@ -331,7 +331,7 @@ SR 814.20
 Bundesgesetz
 
 4. Abschnitt: Grundlagenbeschaffung
-Art. 116
+Art. 117
 Die Kantone führen eine Fischereistatistik nach den Grundsätzen des Bundes.
 
 5. Abschnitt: Förderung der Fischerei
@@ -343,13 +343,11 @@ Finanzhilfen
 
 a.
 
-Massnahmen zur Verbesserung der Lebensbedingungen der Wassertiere
-sowie zur lokalen Wiederherstellung zerstörter Lebensräume (Art. 7 Abs. 2);
+Massnahmen zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur lokalen Wiederherstellung zerstörter Lebensräume (Art. 7 Abs. 2);
 
 b.
 
-Forschungsarbeiten über die Artenvielfalt und den Bestand der Fische,
-Krebse und Fischnährtiere sowie deren Lebensräume;
+Forschungsarbeiten über die Artenvielfalt und den Bestand der Fische, Krebse und Fischnährtiere sowie deren Lebensräume;
 
 c.
 
@@ -358,17 +356,19 @@ die Information der Bevölkerung über die Pflanzen- und Tierwelt in Gewässern.
 2 Die Finanzhilfen des Bundes betragen zwischen 25 und 40 Prozent der anrechen-
 
 baren Kosten, abgestuft nach der wirtschaftlichen Leistungsfähigkeit des Empfängers.
-3 Der Bund gewährt in der Regel Finanzhilfen an Dritte nur, wenn die Kantone ent-
 
-sprechend ihrer Finanzkraft ebenfalls einen Beitrag gewähren.
+3 Der Bund gewährt in der Regel Finanzhilfen an Dritte nur, wenn die Kantone entsprechend ihrer Finanzkraft ebenfalls einen Beitrag gewähren.
+
 Art. 13
 
 Aus- und Weiterbildung
 
-1 Das Bundesamt für Umwelt, Wald und Landschaft (Bundesamt) unterstützt die zu-
+1 Das
 
-ständigen Behörden bei der Organisation der notwendigen Kurse für die fachliche
-Ausbildung der Berufsfischer und Fischzüchter.7
+Bundesamt für Umwelt, Wald und Landschaft (Bundesamt) unterstützt die
+zuständigen Behörden bei der Organisation der notwendigen Kurse für die fachliche
+Ausbildung der Berufsfischer und Fischzüchter.8
+
 2 Es kann Weiterbildungskurse für die mit der Fischereiaufsicht betrauten Organe
 
 organisieren.
@@ -377,15 +377,15 @@ Art. 14
 Kinderzulagen für Berufsfischer
 
 Die hauptberuflich tätigen Berufsfischer haben Anspruch auf Kinderzulagen nach
-dem Bundesgesetz vom 20. Juni 1952 8 über die Familienzulagen in der Landwirtschaft.
+dem Bundesgesetz vom 20. Juni 19529 über die Familienzulagen in der Landwirtschaft.
 
-6
 7
-
 8
 
-Fassung gemäss Anhang Ziff. 12 des Bundesstatistikgesetzes vom 9. Okt. 1992 (SR
-431.01).
+9
+
+Fassung gemäss Anhang Ziff. 12 des Bundesstatistikgesetzes vom 9. Okt. 1992
+(SR 431.01).
 Fassung gemäss Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
@@ -449,15 +449,14 @@ die Schonbestimmungen missachtet;
 
 b.
 
-Fische, Krebse oder Fischnährtiere, von denen er weiss oder annehmen
-muss, dass sie durch eine strafbare Handlung erlangt worden sind, erwirbt,
-sich schenken lässt oder absetzt;
+Fische, Krebse oder Fischnährtiere, von denen er weiss oder annehmen muss,
+dass sie durch eine strafbare Handlung erlangt worden sind, erwirbt, sich
+schenken lässt oder absetzt;
 
 c.
 
-in anderer Weise vorsätzlich diesem Gesetz, den Vorschriften des Bundesrates, deren Verletzung dieser mit Strafe bedroht, oder einer unter Hinweis
-auf die Strafandrohung dieses Artikels an ihn gerichteten Einzelverfügung
-zuwiderhandelt.
+in anderer Weise vorsätzlich diesem Gesetz, den Vorschriften des Bundesrates, deren Verletzung dieser mit Strafe bedroht, oder einer unter Hinweis auf
+die Strafandrohung dieses Artikels an ihn gerichteten Einzelverfügung zuwiderhandelt.
 
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Handelt der Täter fahrlässig, so ist die Strafe Busse.
@@ -472,7 +471,8 @@ Art. 18
 
 Anwendbarkeit des Verwaltungsstrafrechts
 
-Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes9 gelten sinngemäss für strafbare Handlungen nach diesem Gesetz.
+Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197410 gelten
+sinngemäss für strafbare Handlungen nach diesem Gesetz.
 Art. 19
 
 Verbot der Fischereiausübung
@@ -481,9 +481,9 @@ Verbot der Fischereiausübung
 
 tungen kann der Richter dem Täter als Nebenstrafe die Ausübung der Fischerei für
 eine Dauer bis zu fünf Jahren verbieten.
-2 Der administrative Entzug der Fischereiberechtigung durch die zuständige kanto-
 
-nale Behörde bleibt vorbehalten.
+2 Der administrative Entzug der Fischereiberechtigung durch die zuständige kantonale Behörde bleibt vorbehalten.
+
 Art. 20
 
 Strafverfolgung
@@ -491,12 +491,11 @@ Strafverfolgung
 1 Die Verfolgung und Verurteilung von Widerhandlungen ist Sache der Kantone.
 2 Widerhandlungen bei der Einfuhr verfolgt und beurteilt das Bundesamt für Veteri-
 
-närwesen. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz10 vor, so
-führt die Zollverwaltung die Untersuchung durch und trifft den Strafbescheid.
+närwesen. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 1. Oktober 192511 vor, so führt die Zollverwaltung die Untersuchung durch und trifft den
+Strafbescheid.
 3 Stellt eine Handlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche
-
-Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 9. März 197811, das Zollgesetz, das Lebensmittelgesetz12 oder das
-Tierseuchengesetz vom 1. Juli 196613 dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
+Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 9. März 197812, das Zollgesetz, das Lebensmittelgesetz13 oder das
+Tierseuchengesetz vom 1. Juli 196614 dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
 
 8. Abschnitt: Vollzug
 Art. 21
@@ -505,25 +504,26 @@ Bund
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen.
 2 Er beaufsichtigt den kantonalen Vollzug dieses Gesetzes.
-3 Die eidgenössischen Grenzwächter müssen die kantonalen Organe, die mit der Fi-
+3 Die
 
-schereiaufsicht in den schweizerischen Grenzgewässern betraut sind, bei der Erfüllung ihrer Aufgaben unterstützen, soweit es der Zolldienst gestattet.
+eidgenössischen Grenzwächter müssen die kantonalen Organe, die mit der
+Fischereiaufsicht in den schweizerischen Grenzgewässern betraut sind, bei der Erfüllung ihrer Aufgaben unterstützen, soweit es der Zolldienst gestattet.
 4
 
 Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staatsvertrag vollzieht, ist bei der Erfüllung dieser Aufgabe auch für den Vollzug des Bundesgesetzes
 über die Fischerei zuständig. Sie hört vor ihrem Entscheid die betroffenen Kantone
-an. Das Bundesamt und die übrigen betroffenen Bundesstellen wirken nach den Ar-
-
-9
+an. Das Bundesamt und die übrigen betroffenen Bundesstellen wirken nach den
 10
 11
 12
 13
+14
 
 SR 313.0
 SR 631.0
 SR 455
-SR 817.0
+[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
+Art. 58 Bst. a]. Siehe heute: das Lebensmittelgesetz vom 9. Okt. 1992 (SR 817.0).
 SR 916.40
 
 7
@@ -532,12 +532,12 @@ SR 916.40
 
 Fischerei
 
-tikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21.
-März 199714 beim Vollzug mit.15
+Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom
+21. März 199715 beim Vollzug mit.16
 5
 
 Eignet sich das Verfahren nach Absatz 4 für bestimmte Aufgaben nicht, so regelt
-der Bundesrat den Vollzug durch die betroffenen Bundesstellen. 16
+der Bundesrat den Vollzug durch die betroffenen Bundesstellen.17
 
 Art. 22
 
@@ -546,7 +546,7 @@ Kantone
 1 Die Kantone vollziehen dieses Gesetz, soweit nicht der Bund dafür zuständig ist.
 2 Sie erlassen die erforderlichen Vorschriften.
 
-Art. 22a17
+Art. 22a18
 
 Information und Beratung
 
@@ -562,10 +562,12 @@ Fischereiaufsicht
 1 Die Kantone sorgen für eine wirkungsvolle Fischereiaufsicht sowie für die Aus-
 
 und Weiterbildung der Aufsichtsorgane.
+
 2 Die Aufsichtsorgane und die von ihnen zugezogenen Sachverständigen haben, so-
 
 weit es zur Erfüllung ihrer Aufgabe nötig ist, jederzeit Zutritt zu allen Werkanlagen
 und Grundstücken.
+
 3 Jedermann ist verpflichtet, die für den Vollzug dieses Gesetzes notwendigen Aus-
 
 künfte zu erteilen.
@@ -585,12 +587,12 @@ Internationale Gewässer
 Der Bundesrat ist nach Anhören der betroffenen Kantone ermächtigt, mit andern
 Staaten über die Fischerei in den schweizerischen Grenzgewässern Vereinbarungen
 abzuschliessen. Diese können von diesem Gesetz abweichende Bestimmungen enthalten.
-14
 15
-
 16
 
 17
+
+18
 
 8
 
@@ -601,8 +603,8 @@ BBl 1998 2591).
 Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
-Eingefügt durch Anhang Ziff. 3 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS
-1997 1155 1174; BBl 1993 II 1445).
+Eingefügt durch Anhang Ziff. 3 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155 1174; BBl 1993 II 1445).
 
 923.0
 
@@ -628,7 +630,22 @@ gefährdete Arten und Rassen (Art. 5).
 
 2 Vorschriften mit einer Dauer bis zu drei Monaten brauchen keine Genehmigung.
 
-Art. 26a18
+Art. 26a19
+
+Rechtspflege
+
+1 Das Beschwerdeverfahren richtet sich nach dem Bundesgesetz vom 20. Dezember
+
+196820 über das Verwaltungsverfahren und nach dem Bundesrechtspflegegesetz vom
+16. Dezember 194321.
+2 Gegen
+
+Verfügungen des Bundesamtes kann bei der Rekurskommission UVEK
+Beschwerde geführt werden.
+3 Die erstinstanzlichen Rechtsmittelbehörden hören vor ihrem Entscheid das Bun-
+
+desamt an.
+Art. 26b22
 
 Behördenbeschwerde
 
@@ -637,9 +654,7 @@ Behördenbeschwerde
 Das Bundesamt ist berechtigt, gegen Verfügungen der kantonalen Behörden in
 Anwendung dieses Gesetzes und seiner Ausführungsbestimmungen die Rechtsmittel
 des eidgenössischen und des kantonalen Rechts zu ergreifen.
-
 2
-
 Letzte kantonale Instanzen eröffnen ihre Verfügungen, die mit Verwaltungsbeschwerde beim Bundesrat oder mit Verwaltungsgerichtsbeschwerde beim Bundesgericht anfechtbar sind, sofort und unentgeltlich dem Bundesamt.
 
 9. Abschnitt: Schlussbestimmungen
@@ -647,31 +662,23 @@ Art. 27
 
 Aufhebung und Änderung von Bundesgesetzen
 
-1. Das Bundesgesetz vom 14. Dezember 197319 über die Fischerei wird aufgehoben.
-2. Das Bundesgesetz vom 19. April 197820 über die Berufsbildung wird wie folgt
-geändert:
-Art. 1 Abs. 321
-...
-3. Das Bundesrechtspflegegesetz22 wird wie folgt geändert:
-Art. 99 Bst. d
-...23
-
-18
+1. Das Bundesgesetz vom 14. Dezember 197323 über die Fischerei wird aufgehoben.
 
 19
 20
 21
 22
+
 23
 
-Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-[AS 1975 2345, 1985 660 Ziff. I 81, 1991 362 Ziff. III; SR 814.20 Art. 75 Ziff. 1]
-SR 412.10
-Dieser Abs. hat heute eine neue Fassung.
+Eingefügt durch Anhang Ziff. 11 des Gentechnikgesetzes vom 21. März 2003, in Kraft
+seit 1. Jan. 2004 (SR 814.91).
+SR 172.021
 SR 173.110
-Text eingefügt im genannten BG.
+Bisheriger Art. 26a. Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
+(AS 1999 3071 3124; BBl 1998 2591).
+[AS 1975 2345, 1985 660 Ziff. I 81, 1991 362 Ziff. III; SR 814.20 Art. 75 Ziff. 1]
 
 9
 
@@ -679,6 +686,13 @@ Text eingefügt im genannten BG.
 
 Fischerei
 
+2. Das Bundesgesetz vom 19. April 197824 über die Berufsbildung wird wie folgt
+geändert:
+Art. 1 Abs. 3
+...
+3. Das Bundesrechtspflegegesetz vom 16. Dezember 194325 wird wie folgt geändert:
+Art. 99 Bst. d
+...26
 Art. 28
 
 Übergangsbestimmung
@@ -693,8 +707,7 @@ Referendum und Inkrafttreten
 
 a.
 
-welcher der Frist von zwei Jahren nach dem unbenützten Ablauf der
-Referendumsfrist oder
+welcher der Frist von zwei Jahren nach dem unbenützten Ablauf der Referendumsfrist oder
 
 b.
 
@@ -706,10 +719,19 @@ folgt.
 tritt nach dem unbenützten Ablauf der Referendumsfrist oder mit der
 Gutheissung des Gesetzes durch das Volk in Kraft.
 
-Datum des Inkrafttretens: 1. Januar 1994 24
+Datum des Inkrafttretens: 1. Januar 199427
 
 24
 
+25
+26
+27
+
 10
 
+[AS 1985 660 Ziff. I 21, 1987 600 Art. 17 Zif. 3, 1991 857 Anhang Ziff. 4, 1992 288
+Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 208 2588 Anhang Ziff. 1, 1998 1822 Art. 2,
+1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2]
+SR 173.110
+Text eingefügt im genannten BG.
 BRB vom 1. Okt. 1991 (AS 1991 2268).
