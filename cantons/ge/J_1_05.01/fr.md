@@ -1,0 +1,709 @@
+---
+jurisdiction: "GE"
+number: "J 1 05.01"
+title: "Règlement d'application de la loi sur l'inspection et les relations du travail"
+lang: "fr"
+version: "2005-03-03"
+source: "https://www.lexfind.ch/tolv/174483/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
+format: "pdf"
+---
+
+Règlement d'application de la loi sur l'inspection
+et les relations du travail (RIRT)
+
+J 1 05.01
+
+Tableau historique
+du 23 février 2005
+(Entrée en vigueur : 3 mars 2005)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu la loi fédérale dans l'industrie, l'artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : loi sur le travail);
+vu l'ordonnance 1 relative à la loi sur le travail (OLT1), du 10 mai 2000;
+vu l'ordonnance 3 relative à la loi sur le travail (OLT3), du 18 août 1993;
+vu l'ordonnance 4 relative à la loi sur le travail (OLT4), du 18 août 1993;
+vu la loi fédérale sur le travail à domicile (LTrD), du 20 mars 1981;
+vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail (LECCT), du 28 septembre 1956,
+arrête :
+
+Chapitre I Dispositions générales
+Art. 1 Missions
+L'office cantonal de l'inspection et des relations du travail (ci-après : l'office) est notamment chargé :
+d'effectuer dans les entreprises les contrôles qui relèvent de sa compétence;
+d'intervenir en cas d'inobservation d'une prescription ou d'une décision et de prendre toutes les mesures utiles pour rétablir l'ordre légal;
+d'infliger les sanctions de sa compétence et de dénoncer pour le surplus aux autorités pénales les cas qui doivent l'être;
+de gérer l'information nécessaire à ses activités, notamment sous forme électronique.
+Art. 2 Moyens
+1 Les représentants de l'office sont notamment habilités à :
+accéder à toute heure aux locaux et installations des entreprises ainsi qu'à tout autre lieu de travail;
+interroger les travailleurs hors de la présence de l'employeur;
+consulter et se faire remettre tous les documents et informations nécessaires à l'accomplissement de leur mission;
+prélever des échantillons.
+2 Toute entrave à l'une de ces actions est passible des sanctions prévues par le droit fédéral et par la loi sur l'inspection et les relations du travail, du 12 mars 2004 (ci-après : la
+loi).
+Art. 3 Promotion des activités de l'office
+1 En sus de ses tâches d'exécution des lois, l'office peut :
+organiser des séminaires de formation ou d'information en lien avec sa mission;
+publier des ouvrages ayant trait à ses domaines d'activité.
+2 Les séminaires sont destinés en priorité aux employeurs, cadres et travailleurs des entreprises genevoises.
+3 Une contribution financière peut être exigée de la part des personnes inscrites.
+4 L'office participe aux groupes de travail et aux programmes de recherche entrant dans sa sphère de compétence, afin de répondre au mieux à sa mission.
+Art. 4 Coordination des décisions
+Lorsque plusieurs services ou départements sont amenés à rendre des décisions qui concernent un même cas ou qui ont entre elles un lien matériel étroit, les autorités en charge des
+différentes procédures prennent toutes les mesures utiles en vue d'une notification simultanée de leurs décisions.
+
+Chapitre II Inspection du travail
+Section 1 Protection de la santé et sécurité au travail
+Art. 5 Compétences générales de l'office
+L'office est chargé notamment :
+d'effectuer les tâches prévues à l'article 1 du présent règlement;
+de veiller à la protection de la santé physique et psychique ainsi qu'à la sécurité des travailleurs, en particulier en conseillant les employeurs et les travailleurs;
+d'encourager le développement d'une politique de prévention des risques professionnels et d'autocontrôle dans les entreprises;
+de procéder aux investigations appropriées, en particulier aux enquêtes et audits découlant de la directive n o 6508 de la Commission fédérale de coordination pour la sécurité au travail
+relative à l'appel à des médecins et autres spécialistes de la sécurité au travail.
+Art. 6 Médecine du travail
+Dans une perspective de médecine du travail, l'office :
+veille à la protection de la santé des travailleurs, prodigue des conseils et procède aux contrôles nécessaires;
+encourage les entreprises à avoir recours à des spécialistes, tels que médecins du travail et infirmières de santé au travail;
+mène des actions de sensibilisation du corps médical en matière de santé et de sécurité au travail, en concertation avec le département de l'action sociale et de la santé;
+procède aux investigations et consultations appropriées dans ses locaux ou ceux de l'entreprise.
+Art. 7 Déclaration d'accident
+Tout accident ou autre sinistre au sein d'une entreprise, ayant nécessité l'intervention d'un médecin ou l'évacuation d'un blessé, doit être immédiatement annoncé à l'office.
+Art. 8 Autorités fédérales
+La commission de coordination, au sens de l'article 5 alinéa 2 de la loi, est la Commission fédérale de coordination pour la sécurité au travail (CFST).
+
+Section 2 Approbation des plans et autorisation d'exploiter
+Art. 9 Coordination
+1 L'article 3A de la loi sur les constructions et installations diverses, du 14 avril 1988, (ci-après : loi sur les constructions) est applicable.
+2 Dans les autres cas, les différentes autorités désignent préalablement l'autorité directrice, conformément aux législations en vigueur.
+Art. 10 Principes
+1 Tout projet de construction, transformation, reprise ou aménagement de locaux de travail, de locaux sanitaires ou d'entrepôts doit faire l'objet d'un visa d'approbation de l'office.
+2 L'office peut toutefois s'abstenir de viser les plans et de rendre une décision pour certaines entreprises non industrielles, notamment lorsque leurs activités présentent de faibles
+risques.
+3 L'office se prononce sur les plans relatifs à toute demande d'autorisation de construire, au sens de l'article 2 de la loi sur les constructions, à l'exception des demandes préalables
+prévues par l'article 5 de cette même loi.
+4 L'office peut exiger la réalisation d'une expertise technique aux frais du requérant lorsqu'il existe de sérieux motifs de douter que l'installation projetée résiste aux charges et aux
+contraintes auxquelles elle sera soumise lors d'une utilisation conforme aux prescriptions, conformément à l'article 3 de l'ordonnance 4 relative à la loi sur le travail (OLT4), du 18 août
+1993.
+5 L'article 33 du présent règlement est au surplus applicable aux entreprises soumises à la loi sur la protection de l'environnement, du 7 octobre 1983, ainsi qu'à ses ordonnances
+d'application. L'office examine ces aspects d'office.
+Art. 11 Mandataires et sous-traitants
+L'employeur doit informer spontanément tout tiers appelé à concevoir, construire, modifier ou remettre en état des installations de son entreprise, sur les exigences de l'approbation des
+plans et sur toutes les particularités, les besoins ou les risques inhérents à ses activités.
+Art. 12 Autorisation de construire
+1 Les plans relatifs à la demande d'autorisation de construire doivent être adressés à l'office en deux exemplaires avec les pièces requises par les articles 38 et 39 OLT4, avant d'être
+présentés au département de l'aménagement, de l'équipement et du logement. L'office peut renoncer aux exigences de l'article 39 OLT4 et solliciter un seul exemplaire des plans pour
+les entreprises non industrielles ainsi que pour les entreprises soumises uniquement à la loi fédérale sur l'assurance-accidents, du 20 mars 1981 (ci-après : loi sur l'assuranceaccidents).
+2 Conformément à l'article 9, alinéa 4, du règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, le département de l'aménagement, de
+
+l'équipement et du logement ne prend en considération une requête en autorisation de construire que lorsque les plans portent le visa d'approbation de l'office.
+3 L'office examine les plans et, s'il s'agit d'entreprises industrielles ou assimilées, au sens de l'article 1, alinéa 2, OLT4, requiert les préavis nécessaires, conformément à l'article 7,
+alinéa 1, de la loi fédérale dans l'industrie, l'artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : loi sur le travail).
+4 S'il accepte les plans, l'office y appose son visa d'approbation et communique sa décision au requérant.
+5 Lorsqu'une entreprise n'est pas soumise à la loi sur le travail, mais uniquement à la loi sur l'assurance-accidents, ou lorsque la demande porte sur des locaux non attribués, l'office
+peut assortir son visa d'approbation de réserves ou de recommandations.
+Art. 13 Etendue de l'examen des plans
+1 L'office examine les plans des entreprises non industrielles au regard de l'article 6 de la loi sur le travail, de l'ordonnance 3 relative à la loi sur le travail (ci-après : OLT3), du 18 août
+1993, ainsi que de l'ordonnance sur la prévention des accidents et des maladies professionnelles (ordonnance sur la prévention des accidents, OPA), du 19 décembre 1983, à
+l'exception de son article 20.
+2 Il examine les plans des entreprises soumises uniquement à la loi sur l'assurance-accidents au regard de l'ordonnance sur la prévention des accidents, à l'exception de son article
+20.
+3 La compétence de la Caisse nationale suisse d'assurances en cas d'accidents (ci-après : CNA) est réservée.
+4 L'article 33 est réservé.
+Art. 14 Prévention incendie
+1 Afin de garantir la protection des travailleurs, les compétences de l'office en matière de prévention incendie se limitent au contrôle du respect :
+des dispositions y relatives de l'ordonnance 4 relative à la loi sur le travail ainsi que des articles 36 et 40 OPA, s'agissant des entreprises industrielles ou assimilées, au sens de l'article
+1, alinéa 2, OLT4. L'office peut requérir l'avis technique du service sécurité-salubrité dépendant du département de l'aménagement, de l'équipement et du logement;
+des articles 36 et 40 OPA uniquement, s'agissant des entreprises non-industrielles ou soumises à la loi sur l'assurance-accidents uniquement (mesures de protection des travailleurs
+contre un danger d'explosion ou d'incendie, accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs).
+2 Les compétences du département de l'aménagement, de l'équipement et du logement ainsi que celles du département de justice, police et sécurité sont réservées pour le surplus.
+Art. 15 Autorisation d'exploiter
+1 Une fois l'aménagement terminé, la demande d'autorisation d'exploiter une entreprise industrielle ou assimilée doit être adressée à l'office.
+2 Celui-ci requiert le préavis du secrétariat d'Etat à l'économie et, si nécessaire, celui de la CNA.
+3 L'autorisation d'exploiter est délivrée par l'office. Elle réserve les dispositions de la loi sur les constructions et de son règlement d'application relatives au permis d'occuper.
+
+Section 3 Durée du travail et du repos
+Art. 16 Autorisations et dérogations
+1 L'office délivre les autorisations ou dérogations suivantes (art. 17 al. 5 LTr et 40 de l'ordonnance 1 relative à la loi sur le travail (OLT1), du 10 mai 2000) :
+travail temporaire de nuit (art. 17 al. 3 LTr et 27 OLT1);
+travail temporaire du dimanche (art. 19 al. 3 LTr et 27 OLT1);
+travail continu temporaire (art. 24 al. 3 LTr et 36 à 39 OLT1).
+2 Le secrétariat d'Etat à l'économie délivre les autorisations ou dérogations suivantes (art. 17 al. 5 LTr) :
+travail régulier ou périodique de nuit (art. 17 al. 2 LTr et 28 OLT1);
+travail régulier ou périodique du dimanche (art. 19 al. 2 LTr et 28 OLT1);
+travail continu régulier ou périodique (art. 24 al. 2 LTr et 36 à 39 OLT1).
+Art. 17 Forme de la demande
+1 La demande, conforme aux exigences des articles 49 LTr, 41 et 42 OLT1, doit être adressée à l'office, dans un délai lui permettant de statuer, au moyen d'une formule type mise à
+disposition des requérants sous format papier ou informatique, par le biais du site internet de l'office.
+2 Les décisions y relatives sont adressées au demandeur et publiées sur le site internet de l'office.
+Art. 18 Travail de nuit
+Le médecin-inspecteur du travail peut procéder à un examen de l'état de santé des travailleurs qui effectuent du travail de nuit, afin d'exiger de l'employeur des mesures d'organisation à
+adopter au niveau de l'entreprise.
+Art. 19 Obligation d'information
+1 A l'instar des autorisations de travail accordées, les horaires de travail doivent être portés à la connaissance des travailleurs par tout moyen approprié, de même que les dispositions
+de protection spéciales liées aux horaires ou aux autorisations de travail, conformément aux articles 47 LTr et 69 OLT1.
+2 Toute modification apportée à l'horaire doit être annoncée suffisamment tôt aux travailleurs, en principe au minimum deux semaines avant le changement.
+3 Les travailleurs ou leurs représentants dans l'entreprise ont le droit d'être informés et consultés sur les affaires concernant la sécurité et la protection de la santé, l'organisation du
+travail et l'aménagement des horaires de travail, ainsi que les mesures prévues à l'article 17e LTr concernant le travail de nuit, conformément aux articles 48 LTr, 70 et 71 OLT1.
+4 A leur demande, les travailleurs ou leurs représentants dans l'entreprise doivent être associés d'une manière appropriée aux visites et investigations de l'office, conformément à
+l'article 6 OLT3.
+
+Section 4 Protections spéciales
+Art. 20 Protection des jeunes travailleurs
+1 L'employeur est tenu de déclarer à l'office tout engagement et toute cessation d'emploi de jeunes gens et d'apprentis, au sens des articles 29, alinéa 1, LTr et 123, alinéa 2, de la loi
+sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985.
+2 Pour ce faire, il utilise et tient à la disposition de l'office sur formule officielle le registre des jeunes gens qu'il emploie.
+3 Le jeune travailleur est tenu de présenter à son futur employeur une attestation d'âge, au sens de l'article 74 OLT1.
+4 L'employeur doit, en vue de l'engagement de l'apprenti ou d'un jeune travailleur, exiger le certificat médical prévu à l'article 124 de la loi sur l'orientation, la formation professionnelle et
+le travail des jeunes gens, du 21 juin 1985.
+5 L'employeur veille au respect des dispositions en faveur des jeunes travailleurs, notamment en matière de santé, de moralité et de durée du travail et du repos, au sens des articles
+29 à 32 LTr et 47 à 59 OLT1.
+
+Section 5 Autres compétences de l'office
+Art. 21 Travail à domicile
+1 L'office tient le registre des employeurs, prévu par l'article 15, alinéa 3, de la loi fédérale sur le travail à domicile (LTrD), du 20 mars 1981, et 10 de son ordonnance d'application, du
+20 décembre 1982. Il prépare le rapport prévu par les articles 15, alinéa 4, LTrD et 11, alinéa 3, de son ordonnance.
+2 Il rend les décisions prévues par l'article 2 LTrD.
+3 Il procède aux contrôles prévus par l'article 11 LTrD.
+4 Les décisions prises par l'office en application de la loi fédérale sur le travail à domicile peuvent faire l'objet d'un recours au Tribunal administratif, dans les 30 jours à partir de leur
+notification.
+5 Les décisions prises par le Tribunal administratif en dernière instance cantonale peuvent être déférées à la Commission de recours DFE, conformément à l'article 16 LTrD.
+6 Les litiges relevant du contrat de travail, au sens de l'article 343 CO, sont soumis à la juridiction compétente.
+Art. 22 Sécurité d'installations et d'appareils techniques
+1 Dans le cadre de ses observations, l'office notifie au secrétariat d'Etat à l'économie (ci-après : seco) et aux organes de contrôle compétents, au sens de l'article 12, alinéas 1 et 2, de
+l'ordonnance sur la sécurité d'installations et d'appareils techniques (OSIT), du 12 juin 1995, les dossiers relatifs :
+aux installations et appareils techniques présentant ou supposés présenter des défectuosités;
+aux installations et appareils techniques qui, nouvellement mis sur le marché, présentent des risques.
+2 Les organes de contrôle, au sens de l'alinéa précédent, sont :
+la Caisse nationale suisse d'assurances en cas d'accidents (CNA);
+le Bureau suisse de prévention des accidents (bpa);
+la fondation Agri-Sécurité Suisse (agriss);
+la Société Suisse de l'Industrie du Gaz et des Eaux (SSIGE);
+l'Association suisse pour la technique du soudage (ASS);
+l'Association suisse d'inspection technique (ASIT);
+l'Organe de contrôle du Concordat intercantonal pour téléphériques et skilifts (IKSS).
+
+Art. 23 Générateurs de vapeur et récipients de vapeur ou sous pression
+1 Toute installation ou modification de générateurs de vapeur et de récipients de vapeur ou sous pression, au sens des articles 32 de l'ordonnance concernant l'établissement et
+l'exploitation des générateurs de vapeur et des récipients de vapeur, du 9 avril 1925, et 16, alinéa 2, de l'ordonnance concernant l'installation et l'exploitation des récipients sous
+pression, du 19 mars 1938, située dans le périmètre d'une entreprise soumise à la loi sur le travail ou à la loi sur l'assurance-accidents, doit faire l'objet d'une demande d'autorisation.
+2 L'autorisation est délivrée par l'office.
+Art. 24 Examen de la demande
+1 La demande présentée à l'office doit contenir les pièces mentionnées aux articles 33 de l'ordonnance concernant l'établissement et l'exploitation des générateurs de vapeur et des
+récipients de vapeur, du 9 avril 1925, et 17 de l'ordonnance concernant l'installation et l'exploitation des récipients sous pression, du 19 mars 1938.
+2 Les demandes concernant les générateurs et les récipients de vapeur ou sous pression pour l'air, l'eau ou la vapeur d'eau sont transmises à l'ASIT.
+3 Les demandes concernant tout autre fluide de remplissage, relatives à une entreprise industrielle, sont transmises au seco, soit pour lui l'Inspection fédérale du travail (IFT).
+4 Les demandes concernant tout autre fluide de remplissage, relatives à une entreprise non industrielle, sont transmises à la CNA.
+5 La CNA est compétente pour statuer sur la demande émanant d'une entreprise non industrielle ou soumise à la loi sur l'assurance-accidents ; une copie de sa décision est adressée à
+l'office.
+6 Dans les autres cas, la CNA transmet le dossier à l'office, lequel est compétent pour statuer sur la demande, en mentionnant toute réserve utile, le cas échéant.
+Art. 25 Inspection
+1 L'ASIT est l'autorité chargée de l'inspection et de l'exécution de l'ordonnance concernant l'établissement et l'exploitation des générateurs de vapeur et des récipients de vapeur, du 9
+avril 1925, et de l'ordonnance concernant l'installation et l'exploitation des récipients sous pression, du 19 mars 1938.
+2 Les compétences de l'ASIT sont déterminées par le règlement concernant l'installation et l'exploitation des générateurs de vapeur et des récipients de vapeur et autres récipients sous
+pression, du 24 juillet 1925.
+Art. 26 Règlements d'entreprise
+1 Sont réputées industrielles, au sens de l'article 15 de la loi, les entreprises soumises à la procédure d'assujettissement selon les articles 5 LTr et 1 OLT4.
+2 Les entreprises non industrielles peuvent établir un règlement d'entreprise, conformément aux articles 37 à 39 LTr, ainsi que 67 et 68 OLT1.
+3 L'employeur peut convenir par écrit du texte du règlement avec une délégation librement élue par les travailleurs, ou l'établir de son propre chef en respectant la procédure prévue par
+l'article 67 OLT1.
+4 Le règlement doit être soumis à l'office qui en contrôle la compatibilité avec la loi. Si l'office constate une incompatibilité, il rend une décision invitant l'entreprise à le modifier.
+5 L'employeur doit fournir à l'office :
+le règlement contresigné par un représentant de la délégation élue, ou
+le règlement établi unilatéralement, accompagné des commentaires des travailleurs. Dans ce dernier cas, l'employeur doit démontrer que le règlement a été communiqué aux
+travailleurs et qu'un délai de quatre semaines leur a été donné pour se déterminer.
+6 L'employeur affiche le règlement d'entreprise à un endroit bien en vue ou le distribue aux travailleurs. Il remet copie de sa version finale à l'office.
+Art. 27 Contenu des règlements d'entreprise
+1 Le règlement d'entreprise doit être établi en conformité avec l'article 38 de la loi sur le travail.
+2 Il peut contenir des dispositions sur :
+la protection de la santé et la prévention des accidents, notamment en ce qui concerne les obligations des travailleurs, l'utilisation des équipements de protection, le comportement à
+adopter et le signalement en cas d'incidents particuliers ou d'accidents;
+le comportement dans l'entreprise, en tant que cela est nécessaire;
+l'ordre dans l'entreprise, en tant que cela est nécessaire.
+3 Si des sanctions disciplinaires sont envisagées, elles doivent impérativement figurer dans le règlement d'entreprise.
+Art. 28 Logement des travailleurs
+Par logement convenable et salubre, au sens de l'article 16 de la loi, il faut entendre un logement répondant notamment aux normes d'hygiène et de sécurité en vigueur. Le nombre de
+personnes qui l'occupent ne doit pas être supérieur à sa capacité, au regard de sa surface et de ses installations sanitaires.
+
+Chapitre III Protection de l'environnement des entreprises
+Art. 29 Définition
+Une entreprise comprend les installations fixes, telles que les constructions et les autres équipements fixes, ainsi que les installations mobiles qui en font partie, comme les véhicules et
+les appareils, formant un ensemble spatial et fonctionnel (aire de l'entreprise).
+Art. 30 Décisions rendues par l'office
+L'office rend les décisions qui relèvent de sa compétence en application :
+du règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement, du 11 avril 2001 (annexe n o 80.8);
+du règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l'environnement, du 21 août 2001;
+du règlement sur la protection de l'air, du 19 juin 2002;
+du règlement sur la protection contre le bruit et les vibrations, du 12 février 2003;
+de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, pour les situations non soumises à la demande d'autorisation de construire, telles que le changement
+d'installations à l'intérieur d'une entreprise.
+Art. 31 Préavis rendus par l'office
+L'office émet les préavis qui relèvent de sa compétence dans les procédures relatives :
+aux autorisations concernant les laboratoires d'analyses médicales ou de fabrication de produits destinés à la recherche ou à l'analyse médicale, au sens de l'article 94 de la loi sur
+l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001;
+aux études d'impact sur l'environnement, au sens du règlement d'application de l'ordonnance fédérale relative à l'étude d'impact sur l'environnement, du 11 avril 2001;
+aux législations mentionnées dans le règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour
+l'environnement, du 21 août 2001;
+au règlement sur la protection de l'air, du 19 juin 2002, concernant notamment la taxe d'incitation sur les composés organiques volatils;
+à la gestion des sites contaminés, conformément à l'article 8, alinéa 2, de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003;
+à la délivrance d'une autorisation d'exploiter un établissement régi par la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987;
+aux autorisations d'exploiter délivrées conformément à la loi sur la gestion des déchets, du 20 mai 1999.
+Art. 32 Procédure en matière de préavis
+1 Il incombe à l'autorité compétente pour la procédure directrice de requérir de l'office son préavis dans tous les cas où cela est nécessaire.
+2 L'office peut faire valoir ses observations auprès de l'autorité compétente pour la procédure directrice, notamment par la voie de demandes de compléments ou de modifications à
+transmettre au requérant.
+3 Les alinéas 1 et 2 sont applicables par analogie à l'office lorsqu'il doit requérir des préavis du département de l'intérieur, de l'agriculture et de l'environnement ou de tout autre
+département concerné.
+Art. 33 Approbation des plans
+1 Quiconque détient ou exploite une entreprise est tenu de requérir l'approbation de l'office pour toute construction, transformation, reprise ou aménagement d'installations, au sens de
+l'article 10 du présent règlement.
+2 Les plans présentés font l'objet d'un examen au regard des dispositions de protection de l'environnement relevant de la compétence de l'office, notamment en matière de protection
+de l'air, de protection contre le bruit, de protection contre les accidents majeurs et de sécurité biologique.
+3 La procédure décrite aux articles 9 et 10 est applicable.
+4 L'office sollicite tout document complémentaire nécessaire et requiert les préavis utiles avant de rendre une décision.
+5 L'office communique au département de l'aménagement, de l'équipement et du logement sa décision concernant :
+tout projet d'aménagement nécessitant une coordination particulière avec ledit département;
+les projets ayant fait l'objet d'une étude d'impact sur l'environnement;
+les établissements publics régis par la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
+Art. 34 Risques industriels et biologiques
+1 L'office établit et tient à jour le cadastre cantonal des risques, conformément à l'article 9 lettre c du règlement d'application des dispositions fédérales relatives à la protection contre
+les accidents majeurs et les organismes dangereux pour l'environnement, du 21 août 2001.
+2 Sur demande, il fournit aux services concernés et à la population des renseignements, dans les limites prescrites par le règlement précité.
+3 Le cadastre des risques est constitué notamment par l'ensemble des données récoltées dans le cadre des missions décrites dans ce même règlement.
+
+Art. 35 Moyens
+1 Dans le cadre de ses compétences précitées, l'office peut notamment :
+procéder à l'examen des rapports succincts, à l'évaluation des estimations de danger ou à l'évaluation d'analyses de risques;
+effectuer des contrôles des mesures de sécurité générales et particulières;
+requérir les plans d'intervention des entreprises et contrôler leur recevabilité;
+effectuer les mesures et analyses nécessaires;
+faire procéder, par sondage, aux prises d'échantillons afin de tester les mesures de confinement, au sens de l'ordonnance sur l'utilisation des organismes en milieu confiné, du 25 août
+1999.
+2 L'office peut déléguer ces tâches à des tiers, conformément à l'article 43 de la loi sur la protection de l'environnement, du 7 octobre 1983.
+
+Chapitre IV Relations du travail
+Section 1 Observation du marché du travail
+Art. 36 Conseil de surveillance
+La loi sur le service de l'emploi et la location de services, du 18 septembre 1992, ainsi que son règlement d'exécution, définissent la composition et le mode d'organisation du conseil de
+surveillance du marché de l'emploi (ci-après : conseil de surveillance) en sa qualité de commission tripartite, au sens de la loi fédérale sur les conditions minimales de travail et de
+salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (ci-après : loi sur les travailleurs détachés).
+Art. 37 Saisine du conseil de surveillance
+1 Le conseil de surveillance intervient d'office ou sur plainte.
+2 Une fois saisi, le conseil de surveillance veille à statuer dans les meilleurs délais.
+Art. 38 Compétences en matière de mesures d'accompagnement
+1 Le conseil de surveillance prend les décisions suivantes :
+ouverture d'une enquête;
+constatation d'une sous-enchère salariale abusive et répétée;
+proposition d'une mesure d'accompagnement à l'autorité compétente;
+clôture d'une enquête ou classement sans suite d'une plainte.
+2 Conformément à l'article 360b, alinéa 5, CO, le conseil de surveillance ou l'office, lorsqu'il agit sur délégation de ce dernier, ont le droit d'obtenir des renseignements et de consulter
+tout document nécessaire à l'exécution de l'enquête.
+3 L'autorité compétente, au sens de l'article 360b, alinéa 5, CO, est la chambre des relations collectives de travail.
+Art. 39 Délégation à la commission des mesures d'accompagnement
+1 Le conseil de surveillance délègue à la commission des mesures d'accompagnement instituée par le règlement d'exécution de la loi sur le service de l'emploi et la location de
+services, du 14 décembre 1992, la compétence de chercher un accord avec les employeurs concernés, conformément à l'article 360b, alinéa 3, CO.
+2 Si un accord paraît d'emblée exclu ou si la tentative d'accord échoue avant l'écoulement du délai de deux mois, la commission en informe le conseil de surveillance, afin qu'il prenne
+des mesures immédiates.
+
+Section 2 Conditions de travail et prestations sociales en usage
+Art. 40 Attestation du respect des usages
+1 La durée de validité de l'attestation délivrée par l'office est d'un mois, sous réserve de dispositions légales ou réglementaires prévoyant une durée inférieure.
+2 L'office peut exonérer certaines entreprises de l'obligation de signer un engagement à respecter les usages, notamment lorsque, à la connaissance de l'office, elles sont liées par une
+convention collective de travail en vigueur à Genève et en respectent les conditions.
+3 Ces entreprises peuvent néanmoins faire l'objet de contrôles en tout temps par les organes compétents.
+Art. 41 Contrôle du respect des usages
+1 L'office effectue un premier contrôle au moment de la signature de l'engagement à respecter les usages. Par la suite, il effectue des contrôles réguliers.
+2 Dans les secteurs couverts par une convention collective étendue, l'office effectue un premier contrôle au moment de la signature de l'engagement à respecter les usages. Il effectue
+au moins un deuxième contrôle dans les douze mois qui suivent. En cas d'accord entre le département et la commission paritaire concernée, ce contrôle et les contrôles ultérieurs sont
+effectués par cette dernière sur la base d'un contrat de prestation.
+3 Le contrat de prestation précise notamment le type, la fréquence et les modalités de contrôle ainsi que l'indemnisation prévue.
+Art. 42 Etendue du contrôle
+1 Dans le cadre du contrôle du respect des usages, l'employeur est tenu de donner l'accès à ses locaux à l'office ou à la commission paritaire compétente.
+2 Il tient à leur disposition ou fournit à leur demande toutes pièces utiles à l'établissement du respect des usages.
+3 Par pièces utiles, il faut entendre notamment :
+le règlement d'entreprise;
+l'organigramme de l'entreprise;
+les contrats de travail;
+les horaires effectifs détaillés (durée du travail, début et fin du travail, pauses, jours de congé, vacances);
+les attestations de salaire détaillées;
+les décomptes de cotisations sociales.
+4 L'office, agissant dans le cadre des contrôles qui relèvent de sa compétence, ou sur requête motivée de la commission paritaire compétente, peut au surplus consulter ou se faire
+remettre toute autre pièce utile, notamment :
+les documents comptables, tels que le grand livre, les livres annexes, le rapport de l'organe de révision, les bilans signés ainsi que toute pièce probante permettant d'en vérifier
+l'exactitude;
+les contrats d'assurance;
+les déclarations de sinistre.
+
+Section 3 Conventions collectives de travail
+Art. 43 Compétences fédérales
+Les décisions de caractère intercantonal ou fédéral sont du ressort du Conseil fédéral (art. 7, al. 1, de la loi fédérale permettant d'étendre le champ d'application de la convention
+collective de travail, du 28 septembre 1956).
+Art. 44 Compétences du Conseil d'Etat
+Le Conseil d'Etat prononce les décisions d'extension de caractère cantonal.
+Art. 45 Compétences de l'office
+1 L'office se tient à la disposition des organisations professionnelles pour la conclusion ou le renouvellement de conventions collectives. Il conseille les associations d'employeurs et de
+salariés dans l'application de la procédure d'extension.
+2 Il procède pour le compte du Conseil d'Etat à l'instruction des requêtes d'extension ordinaires ou facilitées, dans le cadre de la loi fédérale permettant d'étendre le champ d'application
+de la convention collective de travail (LECCT), du 28 septembre 1956.
+3 A cette fin, l'office recueille de la part des organisations professionnelles tous les renseignements utiles et procède à toutes les vérifications et analyses qu'il juge nécessaires. Il
+s'assure en particulier que les quorums sont atteints.
+4 Il prépare le texte des décisions de caractère cantonal.
+Art. 46 Requête d'extension ordinaire
+1 L'extension doit être demandée par toutes les parties signataires et adressée au Conseil d'Etat avec copie pour l'office.
+2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 LECCT.
+3 Le Conseil d'Etat statue relativement aux frais engendrés par la procédure d'extension. Cette décision est assimilée à un jugement exécutoire, conformément à l'article 15 LECCT.
+Art. 47 Requête d'extension facilitée
+L'extension prévue par l'article 29 de la loi doit être demandée par le conseil de surveillance, agissant avec l'accord des parties signataires. Elle est adressée au Conseil d'Etat, avec
+copie à l'office.
+
+Art. 48 Organe de contrôle spécial
+1 Les employeurs et les travailleurs auxquels la convention est étendue peuvent demander en tout temps à la chambre des relations collectives de travail de désigner, en lieu et place
+de l'organe de contrôle institué par la convention, un organe de contrôle indépendant des parties. Cet organe peut également être désigné à la demande des parties à la convention,
+lorsqu'un employeur ou un travailleur auquel la convention est étendue refuse de se soumettre à un contrôle de l'organe paritaire.
+2 La loi concernant la chambre des relations collectives de travail, du 29 avril 1999, et son règlement d'application, du 7 juillet 1999, précisent la procédure applicable à la nomination
+de l'organe spécial.
+3 Les frais de contrôle sont supportés par l'employeur ou le travailleur qui a demandé un contrôle spécial. Toutefois, lorsque des circonstances particulières le justifient, la chambre des
+relations collectives de travail peut mettre les frais entièrement ou partiellement à la charge des parties.
+Art. 49 Documentation
+Afin d'être en mesure de mettre à la disposition des intéressés (organismes officiels et associations professionnelles) par le biais du réseau internet la documentation relative à la
+situation sociale dans le canton, notamment en matière de conventions collectives, l'office doit :
+recevoir gratuitement des parties signataires, en format électronique et en trois exemplaires papier conformes à l'original, dans les quinze jours qui suivent leur signature, toutes les
+conventions collectives conclues sur le territoire du canton;
+recevoir gratuitement de toute association concernée, en format électronique et en trois exemplaires papier conformes à l'original, dans les quinze jours qui suivent leur signature, toute
+convention collective dont le champ d'application dépasse celui du canton de Genève;
+déterminer, pour chaque convention collective, les associations d'employeurs et d'employés signataires, ainsi que les adhésions individuelles et en tenir les listes et statistiques à jour;
+tenir à la disposition des intéressés toutes les décisions des extensions du champ d'application des conventions collectives ainsi que les contrats types en vigueur dans le canton;
+communiquer d'office au greffe de la juridiction des prud'hommes toutes les conventions collectives.
+
+Section 4 Contrats types de travail
+Art. 50 Procédure
+La procédure d'adoption des contrats types de travail est régie par le règlement d'application de la loi concernant la chambre des relations collectives de travail, du 7 juillet 1999.
+Art. 51 Commission tripartite
+Le fonctionnement du conseil de surveillance, en qualité de commission tripartite, est régi par les articles 36 à 39 du présent règlement ainsi que par la loi sur le service de l'emploi et la
+location de services, du 18 septembre 1992, et son règlement d'application, du 14 décembre 1992.
+
+Section 5 Travailleurs détachés
+Art. 52 Organes compétents
+Les différents organes compétents, au sens de l'article 35 de la loi, sont :
+a) l'office;
+b) l'office cantonal de la population dépendant du département de justice, police et sécurité;
+c) l'office de la main-d'œuvre étrangère dépendant du département de l'économie, de l'emploi et des affaires extérieures;
+d) le conseil de surveillance;
+e) les commissions paritaires instituées par les conventions collectives de travail étendues.
+Art. 53 Procédure
+Les organes compétents communiquent à l'office un rapport circonstancié accompagné des pièces justificatives utiles, afin qu'il puisse prononcer les mesures administratives et
+sanctions adéquates. L'office peut en tout temps exiger un complément d'enquête ou des pièces justificatives supplémentaires.
+Art. 54 Traitement de l'obligation d'annonce des travailleurs détachés
+1 L'office transmet les annonces aux organes concernés dès qu'il est en possession des données nécessaires à leur traitement, au sens de l'article 6, alinéa 5, de l'ordonnance sur les
+travailleurs détachés, du 21 mai 2003.
+2 En cas de doute, sur demande de l'office, les partenaires sociaux intéressés doivent déterminer dans un délai de deux jours ouvrables quelle est la commission paritaire compétente
+en matière de contrôle.
+3 L'office porte à la connaissance de l'employeur les conditions minimales de travail et de salaire obligatoires pendant toute la durée de la mission. L'employeur atteste qu'il a pris
+connaissance de ces conditions et s'engage à les respecter, conformément à l'article 6, alinéa 2, de la loi fédérale sur les travailleurs détachés, du 8 octobre 1999.
+4 Sur demande de l'employeur, l'office confirme l'enregistrement de l'annonce.
+Art. 55 Contrôles exercés par les commissions paritaires
+1 En application de l'article 9 de l'ordonnance sur les travailleurs détachés, du 21 mai 2003, le département indemnise, sur la base d'un contrat de prestation, les commissions
+paritaires chargées du contrôle des conditions minimales de travail et de salaire obligatoires. Cette indemnisation porte sur les contrôles qui interviennent en sus de ceux entrepris dans
+l'exécution habituelle de la convention collective.
+2 Le contrat de prestation précise notamment le type, la fréquence et les modalités des contrôles à effectuer.
+3 Pour l'établissement initial du contrat de prestation, le département peut exiger de la commission paritaire la liste et l'étendue des contrôles effectués durant l'année écoulée.
+Art. 56 Etendue du devoir de renseigner
+1 Dans le cadre d'un contrôle, l'employeur est tenu de fournir aux organes compétents tout document utile à l'établissement du respect des conditions de travail et de salaire des
+travailleurs détachés ainsi que toute pièce probante permettant d'en vérifier l'exactitude, au sens de l'article 42 du présent règlement.
+2 Les compétences respectives des organes de contrôle sont réglées par l'article 42, alinéas 3 et 4.
+
+Chapitre V Répertoire des entreprises
+Art. 57 Définition
+Le répertoire des entreprises du canton de Genève (ci-après : le répertoire) est une base de données cantonale qui contient des informations relatives à toutes les entités exerçant une
+activité dans le canton de Genève et les établissements qui en dépendent, quelle que soit leur forme juridique.
+Art. 58 But
+Le répertoire vise en particulier à :
+rationaliser la gestion des services de l'administration;
+fournir des informations aux particuliers et à l'administration, dans les limites des articles 61 et 62 du présent règlement;
+mettre à jour le registre fédéral des entreprises et établissements;
+servir de base à des travaux statistiques.
+Art. 59 Contenu
+Chaque entreprise ou entité fait l'objet d'un enregistrement contenant les données suivantes :
+numéro d'identification;
+nom, raison sociale ou enseigne;
+adresse topographique;
+case postale;
+nature juridique;
+activité économique;
+taille de l'entreprise ou de l'établissement;
+type d'entreprise;
+type de locaux;
+mention « établissement industriel », le cas échéant;
+données propres au registre du commerce;
+numéro de téléphone;
+numéro de télécopieur;
+adresse de messagerie électronique;
+données relatives à l'emploi;
+données relatives aux conventions collectives de travail et aux usages;
+données de gestion propres au répertoire et qui ne peuvent être considérées comme confidentielles au niveau de l'entreprise.
+Art. 60 Droit des personnes concernées
+1 Toute personne ou entreprise a le droit de consulter les données qui la concernent contenues dans le répertoire et d'en obtenir un extrait.
+2 Elle peut demander que les données inexactes ou incomplètes soient rectifiées ou détruites. En cas de refus, l'office rend une décision.
+3 Ces renseignements et les travaux de rectification qui peuvent en résulter sont gratuits.
+
+Art. 61 Diffusion des données publiques
+1 Sont publiques les données mentionnées à l'article 59, lettres a à n. Elles peuvent être librement consultées par tout intéressé par le biais du réseau internet.
+2 Le réseau internet permet une recherche par raison sociale, enseigne ou par numéro d'entreprise. Il ne permet pas de recherches selon d'autres critères, ou par recoupement.
+3 Sur demande, l'office fournit des listes d'entreprises sur la base de critères déterminés. L'article 71 fixe les émoluments y relatifs.
+4 L'utilisation de listes équivalant à l'essentiel de la base de données à des fins commerciales est prohibée, sous peine des sanctions prévues par l'article 46 de la loi.
+Art. 62 Diffusion des données non publiques
+1 Ne sont pas publiques les données mentionnées à l'article 59, lettres o à q.
+2 L'office peut communiquer librement les données non publiques au sein du département de l'économie, de l'emploi et des affaires extérieures.
+3 Le Conseil d'Etat peut, sur demande, autoriser la communication d'informations non publiques, dans les limites de la loi sur les informations traitées automatiquement par ordinateur,
+du 17 décembre 1981, et de son règlement d'exécution, du 22 décembre 1982.
+Art. 63 Mesures de sécurité
+Les mesures administratives et techniques propres à assurer la sécurité des données sont prises, notamment afin de prévenir leur perte, d'empêcher qu'elles ne soient traitées sans
+autorisation et d'interdire tout accès aux données ainsi qu'aux installations à des personnes non autorisées.
+Art. 64 Responsabilité de l'Etat
+L'Etat n'encourt aucune responsabilité du fait de l'introduction dans le répertoire d'éléments non conformes à la réalité ou de l'introduction non immédiate de modifications annoncées.
+Art. 65 Obligation de renseigner
+1 Pour garantir l'exactitude des données contenues dans le répertoire, ainsi que leur mise à jour, des informations peuvent être demandées aux entités concernées par tout moyen
+approprié, notamment par le biais du réseau internet, par téléphone ou par l'envoi de questionnaires.
+2 Les modifications annoncées sont introduites dans le répertoire dans les meilleurs délais.
+3 Les entreprises ont l'obligation de fournir gratuitement à l'office, spontanément ou sur demande, des renseignements complets et précis, sous peine des sanctions prévues par l'article
+46 de la loi.
+
+Chapitre VI Contrôles, mesures et sanctions
+Section 1 Emoluments et indemnisations
+Art. 66 Dispositions générales
+1 L'office peut percevoir des émoluments et indemnités pour toute prestation effectuée ou sanction infligée en application de la loi et du présent règlement.
+2 Pour ce faire, il applique les articles 67 à 72 du présent règlement.
+3 Pour le surplus, l'office applique par analogie le règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal, du 30 mars 1994.
+4 Les émoluments relatifs aux amendes administratives ou pénales sont, selon le stade de la procédure, les suivants :
+a) amende 0 à 200 F
+b) bordereau après jugement 30 F
+c) rappel 20 F
+5 Aucun émolument n'est perçu pour les requêtes émanant de l'administration cantonale.
+6 Les émoluments et indemnités sont payables par le requérant ou son mandataire. Ils font en règle générale l'objet d'une facture exigible à 30 jours. La possibilité d'un paiement
+comptant est toutefois réservée.
+7 L'office peut refuser d'entrer en matière sur une requête lorsque le requérant est débiteur de l'office pour des émoluments impayés.
+Art. 67 Approbation des plans et autorisation d'exploiter
+1 L'office perçoit un émolument de 80 F à 1 300 F pour toute approbation de plans concernant la construction, la transformation ou l'aménagement de locaux de travail, locaux
+sanitaires ou entrepôts pour entreprises industrielles et non industrielles.
+2 L'émolument est calculé en fonction de la surface des locaux soumis, sur la base du calcul effectué par le requérant et joint à la requête, selon le barème suivant :
+m2
+
+F
+
+0 à
+
+200
+
+80
+
+201 à
+
+400
+
+90
+
+401 à
+
+800 100
+
+801 à
+
+1200 120
+
+1201 à
+
+1600 140
+
+1601 à
+
+2000 160
+
+2001 à
+
+2400 180
+
+2401 à
+
+2800 200
+
+2801 à
+
+3200 220
+
+3201 à
+
+3600 240
+
+3601 à
+
+4000 260
+
+4001 à
+
+4500 300
+
+4501 à
+
+5200 340
+
+5201 à
+
+6000 380
+
+6001 à
+
+6800 420
+
+6801 à
+
+7600 460
+
+7601 à
+
+8400 500
+
+8401 à
+
+9200 540
+
+9201 à 10000 580
+10001 à 11000 620
+11001 à 12000 660
+
+12001 à 13500 710
+13501 à 15500 760
+15501 à 17000 810
+17001 à 19000 860
+19001 à 21000 910
+21001 à 23000 960
+23001 à 25000 1000
+25001 à 27000 1100
+27001 à 32000 1200
+dès 32001
+
+1300
+
+3 Il est perçu un émolument de 80 F pour la délivrance d'une autorisation d'exploiter.
+4 Il est perçu un émolument de 80 F pour la délivrance d'une autorisation en matière d'installation de récipient ou de chaudière à vapeur ou sous pression.
+5 Dans les autres cas, il est perçu un émolument de 60 F/heure, mais au minimum une heure, en particulier pour toute transformation, notamment technique, d'installations à l'intérieur
+du périmètre de l'entreprise, la réaffectation de locaux ou le réaménagement de postes de travail.
+Art. 68 Modifications et prolongations de la durée du travail
+1 L'office perçoit, pour tout permis délivré à une entreprise industrielle ou non industrielle concernant le travail temporaire de nuit, le travail temporaire du dimanche, le travail continu
+temporaire, un émolument calculé en fonction du nombre d'heures à effectuer. Ce nombre s'obtient en multipliant le nombre de travailleurs par le nombre d'heures quotidiennes et par
+le nombre de jours. Le calcul effectué est joint à la requête.
+2 Le barème des émoluments est le suivant :
+Heures à effectuer
+
+F
+
+1 à
+
+20 20
+
+21 à
+
+50 40
+
+51 à
+
+100
+
+50
+
+101 à
+
+500
+
+90
+
+501 à
+
+1000 120
+
+1001 à
+
+2000 210
+
+2001 à
+
+3000 360
+
+plus 190 F par tranche de 1000 heures jusqu'à concurrence d'un maximum de 1 300 F.
+Art. 69 Relations du travail
+L'office perçoit un émolument de 20 F pour la délivrance de l'attestation prévue par l'article 25 de la loi.
+Art. 70 Protection de l'environnement des entreprises
+L'office applique les tarifs prévus à l'article 67 du présent règlement pour les prestations qu'il effectue en application des articles 30 et suivants du présent règlement.
+Art. 71 Répertoire des entreprises du canton de Genève
+1 La fourniture de listes d'adresses ou d'étiquettes par l'office est soumise à des émoluments.
+2 Les tarifs sont les suivants :
+confection de listes sur mesure, 20 centimes par adresse, mais au minimum 50 F;
+fourniture régulière de listes selon un modèle préétabli, 5 centimes par adresse, mais au minimum 20 F;
+impression d'étiquettes autocollantes : tarif selon lettre a plus 30 F de supplément par tranche de mille entreprises;
+impression de listes sur papier ou de formules préimprimées : tarif selon lettre a plus 10 F de supplément par tranche de 1000 entreprises.
+3 La communication de données sur support papier ou électronique aux services fédéraux, cantonaux, communaux et aux établissements de droit public est gratuite. L'office peut
+également, sur demande, communiquer des données gratuitement aux organismes poursuivant un but non lucratif.
+Art. 72 Indemnisation d'autres organes de contrôle
+Le salaire-horaire des membres de l'organe de contrôle spécial, au sens de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail (LECCT), du
+28 septembre 1956, est fixé à 140 F.
+
+Section 2 Exécution forcée et mesures administratives
+Art. 73 Frais des travaux imposés d'office
+1 Les frais résultant de l'exécution forcée ou du recours à des tiers, au sens de l'article 44 de la loi, sont mis à la charge des intéressés par la notification d'un bordereau.
+2 Ce bordereau peut être frappé d'un recours, conformément à l'article 47 de la loi.
+3 La créance de l'office est productive d'intérêts au taux légal à partir de la date d'échéance du bordereau.
+Art. 74 Poursuites
+1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions définitives infligeant une amende, ainsi que les bordereaux
+définitifs relatifs aux frais de travaux réalisés d'office ou aux émoluments administratifs, sont assimilés à des jugements exécutoires, au sens de l'article 80 de la loi fédérale sur la
+poursuite pour dettes et faillite, du 11 avril 1889.
+2 Le recouvrement s'effectue conformément à la loi fédérale sur la poursuite pour dettes et faillite, du 11 avril 1889, et aux traités internationaux en vigueur, le cas échéant.
+Art. 75 Amendes administratives
+1 L'amende prévue par l'article 46 de la loi peut être infligée à toute personne qui, de quelque manière que ce soit, entrave ou tente d'entraver la mission de l'autorité compétente.
+2 L'employeur répond solidairement des comportements adoptés par ses travailleurs ou ses auxiliaires.
+3 Lorsque l'enquête rendrait nécessaire à l'égard des personnes punissables selon l'alinéa 1 des mesures d'instruction hors de proportion avec la peine encourue, il est loisible de
+renoncer à poursuivre ces personnes et de condamner à leur place au paiement de l'amende la personne morale, la société en nom collectif ou en commandite ou l'entreprise
+individuelle.
+4 L'alinéa 1 est applicable par analogie aux entités sans personnalité juridique.
+5 Dans la fixation du montant de l'amende administrative prévue par la loi ou le présent règlement, il est tenu compte du degré de gravité de l'infraction. Le dessein de lucre et les cas
+de récidive constituent notamment des circonstances aggravantes.
+6 L'amende se prescrit par cinq ans à compter de sa notification.
+Art. 76 Violation du devoir de renseigner
+Constituent des violations du devoir de renseigner :
+a) le refus de fournir des renseignements;
+b) la transmission de renseignements de nature à induire en erreur;
+
+c) tout procédé manifestement dilatoire.
+
+Section 3 Sanctions pénales
+Art. 77 Contraventions
+L'office est compétent pour infliger les amendes pénales prévues à l'article 48 de la loi.
+
+Chapitre VII Dispositions finales et transitoires
+Art. 78 Clause abrogatoire
+Sont abrogés :
+le règlement instituant un répertoire des entreprises du canton de Genève, du 28 juin 1989;
+le règlement d'application de la loi instituant un service des relations du travail, du 1 er décembre 1943;
+le règlement d'application de la loi fédérale sur le travail à domicile, du 5 mai 1970;
+le règlement d'exécution de la loi d'application de la loi fédérale sur le travail, du 20 décembre 1972;
+le règlement d'exécution de la loi fédérale sur la sécurité d'installations et d'appareils techniques, du 10 mars 1980;
+le règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-accidents, du 23 novembre 1988.
+Art. 79 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
+RSG
+
+Intitulé
+
+J 1 05.01
+
+R d’application de la loi sur l'inspection et les relations du travail (RIRT)
+
+Modification : néant
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+
+Date d'adoption
+23.02.2005
+
+Entrée en vigueur
+03.03.2005
