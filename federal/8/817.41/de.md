@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1751_1751_1751"
 title: "Verordnung vom 1. März 1995 über die Einfuhr, Durchfuhr und Ausfuhr von Lebensmitteln und Gebrauchsgegenständen (VEDALG)"
 short: "VEDALG"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1751_1751_1751/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1751_1751_1751-20020501-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1751_1751_1751/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1751_1751_1751-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Lebensmitteln und Gebrauchsgegenständen
 817.41
 
 (VEDALG)
-vom 1. März 1995 (Stand am 30. April 2002)
+vom 1. März 1995 (Stand am 29. Juni 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6 Absatz 2, 32 und 37 des Lebensmittelgesetzes1 (LMG),
@@ -95,7 +95,9 @@ Art. 4
 
 Warenprüfung
 
-Die Prüfung von Waren und Tierarzneimitteln findet im Rahmen der Zollabfertigung statt. Die Zollämter prüfen stichprobenweise, ob die Waren und Tierarzneimittel den Anforderungen der Lebensmittelgesetzgebung entsprechen.
+Die Prüfung von Waren und Tierarzneimitteln findet im Rahmen der Zollabfertigung
+statt. Die Zollämter prüfen stichprobenweise, ob die Waren und Tierarzneimittel den
+Anforderungen der Lebensmittelgesetzgebung entsprechen.
 Art. 5
 
 Probenerhebung
@@ -103,17 +105,25 @@ Probenerhebung
 1 Die Zollämter können Warenproben erheben. Das Bundesamt für Gesundheitswe-
 
 sen (Bundesamt) kann nach Absprache mit der Oberzolldirektion die Probenerhebung für bestimmte Waren verlangen.
+
 2 Die Erhebung der Proben richtet sich nach der Verordnung vom 4. Juni 19842
-über die Probenerhebung von Lebensmitteln und Gebrauchsgegenständen (PEV).
+
+die Probenerhebung von Lebensmitteln und Gebrauchsgegenständen (PEV).
+
+über
+
 3 Bei jeder Probenerhebung erstellt das Zollamt ein Formular «Erhebungsrapport»
 
-(LMR). Die Bescheinigung über die Probenerhebung wird auf einem amtlichen Dokument bestätigt.
+(LMR). Die Bescheinigung über die Probenerhebung wird auf einem amtlichen
+Dokument bestätigt.
+
 4 Die Zollämter senden die Proben an die Lebensmittelkontrolle des Bestimmungs-
 
 kantons der Waren.
-5 Das Bundesamt kann die Zollämter anweisen, Proben bestimmter Waren einem be-
+5 Das Bundesamt kann die Zollämter anweisen, Proben bestimmter Waren einem
 
-sonders geeigneten Laboratorium zuzustellen. Diese Laboratorien werden im Einvernehmen mit der kantonalen Lebensmittelkontrolle bezeichnet.
+besonders geeigneten Laboratorium zuzustellen. Diese Laboratorien werden im
+Einvernehmen mit der kantonalen Lebensmittelkontrolle bezeichnet.
 Art. 6
 
 Beanstandungen
@@ -123,9 +133,10 @@ Beanstandungen
 che die Anforderungen der schweizerischen Lebensmittelgesetzgebung nicht erfüllen. Sie teilen den Grund der Beanstandung und die Art der ergriffenen Massnahmen
 der zollmeldepflichtigen Person oder der Importeurin oder dem Importeur schriftlich
 mit.
-2 Werden Waren durch die kantonale Lebensmittelkontrolle beanstandet, so kann
 
+2 Werden Waren durch die kantonale Lebensmittelkontrolle beanstandet, so kann
 diese die Gebühren nach Artikel 45 Absatz 2 Buchstabe c LMG direkt bei der Importeurin oder dem Importeur erheben.
+
 Art. 7
 
 Massnahmen
@@ -162,8 +173,9 @@ Konsumenten erforderlich ist und:
 oder
 3. die Waren zurückgewiesen und innert der von den Zollämtern festgesetzten Frist nicht weggeführt worden sind.
 
-2 Werden beanstandete Waren zur näheren Prüfung an die kantonale Lebensmittelkontrolle überwiesen, so entscheidet diese über:
+2 Werden beanstandete Waren zur näheren Prüfung an die kantonale Lebensmittel-
 
+kontrolle überwiesen, so entscheidet diese über:
 a.
 
 die weiteren zu treffenden Massnahmen im Sinne der Artikel 28-31 LMG;
@@ -195,28 +207,27 @@ Angaben über die Herkunft des Fleisches oder der Fleischerzeugnisse;
 
 c.
 
-die Firma oder den Namen und die Adresse des Empfängers oder der Empfängerin in der Schweiz;
+die Firma oder den Namen und die Adresse des Empfängers oder der
+Empfängerin in der Schweiz;
 
 d.
 
 sanitätspolizeiliche Angaben;
 
-e.
-
-eine Bestätigung, dass das Fleisch oder Fleischerzeugnis kein Risikomaterial
-nach den Artikeln 181 Absatz 1 und 182 Absatz 1 der Tierseuchenverordnung vom 27. Juni 19954 enthält.
-
+e.4 eine Bestätigung, dass das Fleisch oder Fleischerzeugnis kein spezifiziertes
+Risikomaterial nach den Artikeln 179d Absatz 1 und 180c Absatz 1 der Tierseuchenverordnung vom 27. Juni 19955 enthält.
 2 Einfuhrsendungen nach Absatz 1, für die kein Gesundheits- und Genusstauglich-
 
 keitszeugnis vorgelegt wird, werden an der Grenze zurückgewiesen.
-
 3
 
 4
+5
 
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 675). Lebensmittel nach Abs. 1 dürfen noch bis zum 31. Juli 2002 ohne
 Gesundheits- und Genusstauglichkeitszeugnis eingeführt werden (Ziff. II dieser Änd.).
+Fassung gemäss Ziff. II 2 der V vom 23. Juni 2004 (AS 2004 3065).
 SR 916.401
 
 3
@@ -281,7 +292,8 @@ Anerkennung als Ausfuhrbetrieb
 
 1 Gesuche um amtliche Anerkennung als Ausfuhrbetrieb und Zuteilung einer Aus-
 
-fuhr-Kontrollnummer sind an das Bundesamt zu richten. Gleichzeitig mit dem Gesuch sind einzureichen:
+fuhr-Kontrollnummer sind an das Bundesamt zu richten. Gleichzeitig mit dem
+Gesuch sind einzureichen:
 a.
 
 4
@@ -300,8 +312,7 @@ der Anforderungen des Bestimmungslandes.
 
 2 Mit dem Gesuch erklärt sich der Ausfuhrbetrieb bereit, Vertreterinnen oder Vertre-
 
-ter des Bestimmungslandes im Rahmen der Inspektion durch die kantonale Lebensmittelkontrolle Zutritt zu gewähren. Sie unterstehen der Schweigepflicht nach
-Artikel 42 LMG.
+ter des Bestimmungslandes im Rahmen der Inspektion durch die kantonale Lebensmittelkontrolle Zutritt zu gewähren. Sie unterstehen der Schweigepflicht nach Artikel 42 LMG.
 Art. 14
 
 Ausfuhrkontrolle
@@ -331,6 +342,7 @@ Art. 18
 1 Gegen Verfügungen, welche die Zollämter gestützt auf diese Verordnung erlassen
 
 haben, kann beim Bundesamt Beschwerde erhoben werden.
+
 2 Die Beschwerdefrist richtet sich nach Artikel 55 Absatz 2 LMG.
 
 5
@@ -347,11 +359,11 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 28. Oktober 19325 über die Ausübung der Grenzkontrolle im Verkehr mit Lebensmittel und Gebrauchsgegenständen;
+die Verordnung vom 28. Oktober 19326 über die Ausübung der Grenzkontrolle im Verkehr mit Lebensmittel und Gebrauchsgegenständen;
 
 b.
 
-das Reglement vom 30. Dezember 19256 betreffend Anstellung, Ausbildung
+das Reglement vom 30. Dezember 19257 betreffend Anstellung, Ausbildung
 und die Funktionen der mit der Grenzkontrolle von Lebensmitteln und Gebrauchsgegenständen betrauten Zollbeamten.
 
 Art. 20
@@ -360,8 +372,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-5
 6
+7
 
 6
 
