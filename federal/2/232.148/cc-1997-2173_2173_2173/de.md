@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173"
 title: "Gebührenordnung vom 28. April 1997 des Eidgenössischen Instituts für Geistiges Eigentum (IGE-GebO)"
 short: "IGE-GebO"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20000101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ format: "pdf"
 Gebührenordnung
 des Eidgenössischen Instituts für Geistiges Eigentum
 (IGE-GebO)
-vom 28. April 1997 (Stand am 2. November 1999)
+vom 28. April 1997 (Stand am 2. Oktober 2001)
 Vom Bundesrat genehmigt am 17. September 1997
 
 Das Eidgenössische Institut für Geistiges Eigentum,
-gestützt auf Artikel 13 des Bundesgesetzes vom 24. März 19951 über Statut und
-Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG),
+gestützt auf Artikel 13 des Bundesgesetzes vom 24. März 19951
+über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
+(IGEG),
 verordnet:
 
 Art. 1
@@ -33,27 +34,20 @@ Art. 2
 
 Festsetzung der Gebühren
 
-1
+1 Die Gebühren, die nach dem IGEG sowie nach dem Topographiengesetz vom
 
-Die Gebühren, die nach dem IGEG sowie nach dem Topographiengesetz vom 9.
-Oktober 19922, dem Markenschutzgesetz vom 28. August 19923, dem Bundesgesetz
-vom 30. März 19004 betreffend die gewerblichen Muster und Modelle, dem Patentgesetz vom 25. Juni 19545 und aufgrund der zugehörigen Verordnungen zu zahlen
-sind (Gebühren), sind im Anhang festgesetzt.
-2
+9. Oktober 19922, dem Markenschutzgesetz vom 28. August 19923, dem Bundesgesetz vom 30. März 19004 betreffend die gewerblichen Muster und Modelle, dem
+Patentgesetz vom 25. Juni 19545 und aufgrund der zugehörigen Verordnungen zu
+zahlen sind (Gebühren), sind im Anhang festgesetzt.
+2 Für besondere Anträge kann das Institut eine Entschädigung verlangen; massge-
 
-Für besondere Anträge kann das Institut eine Entschädigung verlangen; massgebend sind der Zeitaufwand und die entstandenen Kosten.
+bend sind der Zeitaufwand und die entstandenen Kosten.
 Art. 3
-
-1
 
 Zahlung
 
-Die Gebühren sind bis zu dem vom Institut angegebenen Termin zu zahlen.
-
-2
-
-Die Bestimmungen des Topographiengesetzes vom 9. Oktober 19926, des Markenschutzgesetzes vom 28. August 19927, des Bundesgesetzes vom 30. März 19008 betreffend die gewerblichen Muster und Modelle, des Patentgesetzes vom 25. Juni
-19549 und der zugehörigen Verordnungen bleiben vorbehalten.
+1 Die Gebühren sind bis zu dem vom Institut angegebenen Termin zu zahlen.
+2 Die Bestimmungen des Topographiengesetzes vom 9. Oktober 19926, des Markenschutzgesetzes vom 28. August 19927, des Bundesgesetzes vom 30. März 19008 be-
 
 AS 1997 2173
 1
@@ -72,15 +66,16 @@ SR 231.2
 SR 232.11
 8
 SR 232.12
-9
-SR 232.14
 
 1
 
 232.148
-Art. 4
 
 Gewerblicher Rechtsschutz
+
+treffend die gewerblichen Muster und Modelle, des Patentgesetzes vom 25. Juni
+19549 und der zugehörigen Verordnungen bleiben vorbehalten.
+Art. 4
 
 Zahlungsarten
 
@@ -97,117 +92,111 @@ Art. 5
 
 Angaben über die Zahlung
 
-1
+1 Jede Zahlung muss den Namen der zahlenden Person und die Angaben enthalten,
 
-Jede Zahlung muss den Namen der zahlenden Person und die Angaben enthalten,
 die den Zweck der Zahlung ohne weiteres erkennen lassen.
-
-2
-
-Fehlen diese Angaben, so fordert das Institut die einzahlende Person auf, ihm den
+2 Fehlen diese Angaben, so fordert das Institut die einzahlende Person auf, ihm den
 Zweck der Zahlung schriftlich mitzuteilen. Kommt die Person der Aufforderung
 nicht bis zu dem vom Institut angegebenen Termin nach, so gilt die Zahlung als
 nicht ausgeführt. Artikel 8 bleibt vorbehalten.
-Art. 6
 
-1
+Art. 6
 
 Eingang und Gültigkeit der Zahlung
 
-Als Zahlungseingang gilt die Gutschrift auf einem Konto des Instituts.
-
-2
-
-Wird eine Zahlung nach dem vom Institut angegebenen Termin gutgeschrieben, so
+1 Als Zahlungseingang gilt die Gutschrift auf einem Konto des Instituts.
+2 Wird eine Zahlung nach dem vom Institut angegebenen Termin gutgeschrieben, so
 gilt ein früheres Datum als Zahlungseingang, wenn es durch den Poststempel einer
 schweizerischen Poststelle auf dem Einzahlungsschein, dem Girobeleg, der Anweisung oder durch ein gleichwertiges Dokument einer schweizerischen Poststelle
 nachgewiesen ist.
+3 Bei Zahlungsaufträgen mit Valutadatum nach dem Zahlungstermin (Art. 3) gilt
 
-3
-
-Bei Zahlungsaufträgen mit Valutadatum nach dem Zahlungstermin (Art. 3) gilt
 Absatz 2 nicht.
-
-4
-
-Die Zahlung durch Check ist nur gültig, wenn der Check von der Bank, auf die er
+4 Die Zahlung durch Check ist nur gültig, wenn der Check von der Bank, auf die er
 gezogen ist, eingelöst wird.
+
+Art. 6a10
+
+Zahlung mit Kreditkarte
+
+1 Bei Zahlung mit Kreditkarte gilt als Zahlungseingang der Eingang der Belastungs-
+
+ermächtigung beim Institut. Die Zahlung ist nur gültig, wenn der Betrag abzüglich
+der vom Kreditkartenunternehmen erhobenen Kommission einem Konto des Instituts gutgeschrieben wird.
+2 Wird das Institut nach einer Beanstandung der Karteninhaberin oder des Karteninhabers verpflichtet, die Gebühr ganz oder teilweise dem Kreditkartenunternehmen
+zurückzuerstatten, so gilt die Zahlung als nicht ausgeführt. Räumt das Institut der
+zahlungspflichtigen Person eine weitere Frist zur Zahlung der Gebühr ein, so kann
+
+9
+10
+
+2
+
+SR 232.14
+Eingefügt durch Ziff. I der V des IGE vom 22. Mai 2001, vom BR genehmigt
+am 5. Sept. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2385).
+
+Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
+
+232.148
+
+es eine besondere Bearbeitungsgebühr verlangen; diese beträgt 10 Prozent des geschuldeten Betrages, mindestens aber 50 Franken.
 Art. 7
 
 Rechtzeitige Zahlung
 
-1
+1 Wird die Gebühr nicht bis zum angegebenen Termin in voller Höhe bezahlt, so gilt
 
-Wird die Gebühr nicht bis zum angegebenen Termin in voller Höhe bezahlt, so gilt
 die Zahlung als nicht ausgeführt. Artikel 8 bleibt vorbehalten.
+2 Den Beweis für rechtzeitige Zahlung hat die zahlungspflichtige Person zu erbrin-
 
-2
+gen.
+3 Reicht das Guthaben am Tag der Belastung des Kontos nicht aus, so gilt die Zah-
 
-Den Beweis für rechtzeitige Zahlung hat die zahlungspflichtige Person zu erbringen.
-
-3
-
-Reicht das Guthaben am Tag der Belastung des Kontos nicht aus, so gilt die Zahlung als ausgeführt, wenn der Gesamtbetrag am Tag der Zahlung gedeckt war und
+lung als ausgeführt, wenn der Gesamtbetrag am Tag der Zahlung gedeckt war und
 der Fehlbetrag bis zu dem vom Institut angegebenen Termin nachgezahlt wird.
 Art. 8
 
 Rückerstattung von Zahlungen
 
 Bei der Rückerstattung eines nicht geschuldeten oder nicht vollständig bezahlten
-Betrages kann das Institut eine Bearbeitungsgebühr verrechnen; diese beträgt 10
-Prozent des rückzuerstattenden Betrages, mindestens aber 50 Franken.
-
-2
-
-Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
-
-Art. 8a10
-
-232.148
+Betrages kann das Institut eine Bearbeitungsgebühr verrechnen; diese beträgt
+10 Prozent des rückzuerstattenden Betrages, mindestens aber 50 Franken.
+Art. 8a11
 
 Gebührenreduktion bei elektronischer Kommunikation
 
-1 Das
+1 Das Institut kann bei elektronischer Kommunikation eine Gebührenreduktion ge-
 
-Institut kann bei elektronischer Kommunikation eine Gebührenreduktion
-gewähren.
-2 Die
+währen.
+2 Die Reduktion darf 20 Prozent der ursprünglich geschuldeten Gebühr nicht über-
 
-Reduktion darf 20 Prozent der ursprünglich geschuldeten Gebühr nicht
-übersteigen und höchstens 100 Franken betragen.
+steigen und höchstens 100 Franken betragen.
 Art. 9
 
 Übergangsbestimmungen
 
-1
+1 Höhe und Zahlungsmodalitäten von Gebühren, die von einem Ereignis ausgelöst
 
-Höhe und Zahlungsmodalitäten von Gebühren, die von einem Ereignis ausgelöst
 worden sind, das vor Inkrafttreten dieser Gebührenordnung eintrat, richten sich nach
 altem Recht.
+2 Wird eine Gebühr zu Unrecht nach altem Recht gezahlt, so gilt für Zahlungsein-
 
-2
-
-Wird eine Gebühr zu Unrecht nach altem Recht gezahlt, so gilt für Zahlungseingänge innert der ersten sechs Monate nach Inkrafttreten dieser Gebührenordnung die
+gänge innert der ersten sechs Monate nach Inkrafttreten dieser Gebührenordnung die
 Zahlungsfrist als eingehalten, wenn der Fehlbetrag bis zu dem vom Institut angegebenen Termin nachgezahlt wird.
+3 Für
 
-3
-
-Für Patentanmeldungen, die vor Inkrafttreten der Änderung vom 25. Oktober
-199511 der Patentverordnung vom 19. Oktober 197712 (PatV) eingereicht worden
+Patentanmeldungen, die vor Inkrafttreten der Änderung vom 25. Oktober
+199512 der Patentverordnung vom 19. Oktober 197713 (PatV) eingereicht worden
 sind, ist keine Prüfungsgebühr im Sinne von Artikel 61a PatV zu zahlen. Artikel 71
 Absatz 3 PatV ist nicht anwendbar.
-Art. 10
 
-Inkrafttreten
-
-Diese Gebührenordnung tritt am 1. Januar 1998 in Kraft.
-
-10
 11
 12
+13
 
-Eingefügt durch Ziff. I der V des IGE vom 15. Mai 1999, vom BR genehmigt am 11.
-Aug. 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2632).
+Eingefügt durch Ziff. I der V des IGE vom 15. Mai 1999, vom BR genehmigt am
+11. Aug. 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2632).
 AS 1995 5164. Diese Änderung trat am 1. Jan. 1996 in Kraft.
 SR 232.141
 
@@ -215,9 +204,21 @@ SR 232.141
 
 232.148
 
+Art. 10
+
 Gewerblicher Rechtsschutz
 
-Anhang 13
+Inkrafttreten
+
+Diese Gebührenordnung tritt am 1. Januar 1998 in Kraft.
+
+4
+
+232.148
+
+Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
+
+Anhang14
 (Art. 2 Abs. 1)
 
 I. Gebühren für Marken
@@ -230,10 +231,10 @@ Fr.
 Art. 28 Abs. 3
 Art. 18 Abs. 1
 
-MSchG14 Hinterlegungsgebühr
-MSchV15
+MSchG15 Hinterlegungsgebühr
+MSchV16
 
-800.–
+700.–
 
 Art. 18 Abs. 2
 
@@ -270,15 +271,19 @@ Widerspruchsgebühr
 800.–
 
 Art. 10 Abs. 2
+Art. 26 Abs. 4
 Art. 26 Abs. 5
 
 MSchG
 MSchV
+MSchV
 
 Verlängerungsgebühr
+
+700.–
+
 – zusätzliche Gebühr
 
-800.–
 200.–
 
 Art. 33
@@ -288,8 +293,7 @@ MSchV
 Gebühr für Eintragung einer Übertragung oder
 Lizenz
 – für jede zusätzliche Marke des gleichen
-Inhabers, wenn gleichzeitig dieselbe
-Änderung beantragt wird
+Inhabers, wenn gleichzeitig dieselbe Änderung beantragt wird
 
 100.–
 
@@ -303,57 +307,60 @@ Gebühr für Eintragung einer sonstigen
 Inhabers, wenn gleichzeitig dieselbe
 Änderung beantragt wird
 
-50.–
-100.–
-50.–
-
 Art. 33
 
-MSchV
-
-Gebühr für Eintragung einer Vertreteränderung
-– für jede zusätzliche Marke des gleichen
-Inhabers, wenn gleichzeitig dieselbe
-Änderung beantragt wird
-
-100.–
-
 Art. 33
-
-MSchV
-
-Gebühr für Berichtigung einer Eintragung
-– für jede zusätzliche Marke des gleichen
-Inhabers, wenn gleichzeitig dieselbe
-Berichtigung beantragt wird
-
-100.–
 
 Art. 35
 
+14
+
+15
+16
+
 MSchV
+
+MSchV
+
+MSchV
+
+50.–
+100.–
+50.–
+
+Gebühr für Eintragung einer Vertreteränderung
+– für jede zusätzliche Marke des gleichen
+Inhabers, wenn gleichzeitig dieselbe Änderung beantragt wird
+
+100.–
+
+Gebühr für Berichtigung einer Eintragung
+– für jede zusätzliche Marke des gleichen
+Inhabers, wenn gleichzeitig dieselbe Berichtigung beantragt wird
+
+100.–
 
 Gebühr für teilweise Löschung der Markeneintragung (Einschränkung des Waren- und
 Dienstleistungsverzeichnisses) für jede Marke
 
-13
-14
-15
-
-4
-
 50.–
 
 50.–
 
 100.–
 
-Eingefügt durch Ziff. II der V des IGE vom 15. Mai 1999, vom BR genehmigt am 11.
-Aug. 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2632).
+Fassung gemäss Ziff. II der V des IGE vom 15. Mai 1999, vom BR genehmigt am
+11. Aug. 1999 (AS 1999 2632). Bereinigt gemäss Ziff. II der V des IGE vom
+22. Mai 2001, vom BR genehmigt am 5. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2385).
 SR 232.11
 SR 232.111
 
-Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
+5
+
+232.148
+
+Gewerblicher Rechtsschutz
 
 Artikel
 
@@ -361,18 +368,15 @@ Art. 26 Abs. 2
 
 Art. 41 Abs. 1
 
-232.148
-
 Gegenstand
 
-VwVG16
+VwVG17
 
 MSchV
 
 Fr.
 
-Gebühr für Einsichtnahme ins Aktenheft
-erledigter Eintragungsgesuche
+Gebühr für Einsichtnahme ins Aktenheft erledigter Eintragungsgesuche
 – für jede Marke, in deren Aktenheft Einsicht
 genommen wird
 – Mindestbetrag
@@ -418,17 +422,15 @@ Art. 41a
 
 MSchV
 
+100.–
+10.–
+
 Gebühr für die Erstellung eines Prioritätsbeleges
 – für jedes Schutzrecht, für das ein Beleg
 verlangt wird
+100.–
 – für jedes zusätzliche Exemplar des gleichen
-Beleges, das im selben Auftrag verlangt wird
-
-100.–
-10.–
-
-100.–
-10.–
+Beleges, das im selben Auftrag verlangt wird 10.–
 
 Art. 17a
 
@@ -452,7 +454,7 @@ Art. 45 Abs. 2
 Art. 8 Abs. 7
 
 MSchG
-MMP17
+MMP18
 
 Individuelle Gebühr für die Benennung der
 Schweiz
@@ -462,27 +464,29 @@ für die Erneuerung
 – für zwei Klassen
 – für jede weitere Klasse
 
-16
 17
+18
 
-600.–
-50.–
-600.–
-50.–
+6
 
 SR 172.021
 SR 0.232.112.4
 
-5
+600.–
+50.–
+600.–
+50.–
+
+Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
 
 232.148
-
-Gewerblicher Rechtsschutz
 
 II. Gebühren für Muster und Modelle
 Artikel
 
 Gegenstand
+
+MMG19
 
 Art. 10
 Art. 15 Abs. 2
@@ -490,7 +494,9 @@ Ziff. 2
 Art. 1 Ziff. 3
 Art. 20bis
 
-MMG18
+MMG
+MMV20
+MMV
 
 Art. 11
 Art. 8 Abs. 1
@@ -502,10 +508,6 @@ MMG
 MMV
 MMV
 MMV
-MMV
-
-MMG
-MMV19
 MMV
 
 Fr.
@@ -565,39 +567,40 @@ Art. 14 Abs. 7
 Bst. b
 
 MMG
-MMV
 
 Art. 21bis
 
 MMV
 
 Gebühr für Wiederherstellung
-– eines Hinterlegungsgesuchs, einer
-Hinterlegung eines Gesuchs um Verlängerung
-des Schutzes wegen Fristversäumnis
+– eines Hinterlegungsgesuchs, einer Hinterlegung eines Gesuchs um Verlängerung des
+Schutzes wegen Fristversäumnis
 200.–
-– einer Hinterlegung, die wegen nicht rechtzeitiger Bezahlung der
-Schutzverlängerungsgebühr erloschen ist
+– einer Hinterlegung, die wegen nicht rechtzeitiger Bezahlung der Schutzverlängerungsgebühr erloschen ist
 200.–
 
 Art. 15 Abs. 2
 
 MMV
 
-18
 19
+20
 
-6
-
-SR 232.12
-SR 232.121
+MMV
 
 Gebühr für eine dem Institut nachträglich
 zukommende Rechtsnachfolgeerklärung
 
 100.–
 
-Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
+SR 232.12
+SR 232.121
+
+7
+
+232.148
+
+Gewerblicher Rechtsschutz
 
 Artikel
 
@@ -608,8 +611,6 @@ Art. 24 Abs. 1
 Art. 24 Abs. 1
 
 Art. 24 Abs. 2
-
-232.148
 
 Gegenstand
 
@@ -637,8 +638,7 @@ Modelle
 – für jede Hinterlegung
 – Mindestbetrag
 Gebühr für die Erstellung eines Prioritätsbeleges
-– für jedes Schutzrecht, für das ein Beleg
-verlangt wird
+– für jedes Schutzrecht, für das ein Beleg verlangt wird
 – für jedes zusätzliche Exemplar des gleichen
 Beleges, das im selben Auftrag verlangt
 wird
@@ -673,33 +673,32 @@ Art. 118 Abs. 1
 Bst. a
 Art. 124 Abs. 1
 
-20
 21
+22
+
+8
+
+SR 232.14
+SR 232.141
 
 Gegenstand
 
 Anmeldegebühr
+PatG21
+PatV22
+PatV
+PatV
+PatV
+PatV
+PatV
 
 Fr.
 
 200.–
 
-PatG20
-PatV21
-PatV
-PatV
-PatV
-PatV
-PatV
-
-SR 232.14
-SR 232.141
-
-7
+Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
 
 232.148
-
-Gewerblicher Rechtsschutz
 
 Artikel
 
@@ -711,8 +710,7 @@ PatV
 Art. 21 Abs. 3bis
 Bst. a
 PatV
-Art. 47 Bst. b
-PatV
+Art. 47 Bst. b PatV
 Art. 49
 PatV
 Art. 51 Abs. 4 PatV
@@ -788,20 +786,6 @@ ab dem 5. Jahr nach der Anmeldung bis zum
 
 200.–
 
-Art. 46a Abs. 2 PatG
-
-Weiterbehandlungsgebühr
-
-200.–
-
-Art. 15 Abs. 2
-
-Wiedereinsetzungsgebühr
-
-500.–
-
-8
-
 PatV
 PatV
 PatV
@@ -819,13 +803,28 @@ Fr.
 50.–
 
 PatV
+
+Art. 46a Abs. 2 PatG
+
+Weiterbehandlungsgebühr
+
+200.–
+
+Art. 15 Abs. 2
+
+Wiedereinsetzungsgebühr
+
+500.–
+
 PatV
 
-Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
-
-Artikel
+9
 
 232.148
+
+Gewerblicher Rechtsschutz
+
+Artikel
 
 Gegenstand
 
@@ -923,6 +922,8 @@ PatV
 Gebühr für die Behandlung einer Erklärung
 teilweisen Verzichts
 
+500.–
+
 Art. 104 Abs. 2 PatV
 Art. 105 Abs. 5 PatV
 Art. 106
@@ -930,33 +931,26 @@ PatV
 
 Gebühr für eine Änderung im Aktenheft oder
 im Patentregister
-– jedes zusätzliche Patentgesuch, Patent, Zertifikatsgesuch oder Zertifikat des gleichen
+100.–
+– jedes zusätzliche Patentgesuch, Patent,
+Zertifikatsgesuch oder Zertifikat des gleichen
 Inhabers, wenn gleichzeitig dieselbe
 Änderung beantragt wird
+50.–
 
 Art. 140h
-
-PatG
 
 Anmeldegebühr für ergänzende Schutzzertifikate
 
-Art. 140h
+10
 
 PatG
 
-Jahresgebühren für ergänzende Schutz-
-
-500.–
-100.–
-
-50.–
 2500.–
 
-9
+Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
 
 232.148
-
-Gewerblicher Rechtsschutz
 
 Artikel
 
@@ -964,12 +958,14 @@ Gegenstand
 
 Fr.
 
+Art. 140h
+PatG
 Art. 127b Abs. 2 PatV
 Art. 127l
 PatV
 Art. 140h Abs. 3 PatG
 
-zertifikate
+Jahresgebühren für ergänzende Schutzzertifikate
 für das 1. Jahr bis zum 5. Jahr, jährlich
 – Zuschlag
 
@@ -992,13 +988,13 @@ Fr.
 
 Art. 14 Abs. 2
 
-ToG22
+ToG23
 
 Anmeldegebühr
 
 Art. 12 Abs. 2
 
-ToV23
+ToV24
 
 Gebühr für eine Änderung der Eintragung
 – für jede Topographie
@@ -1021,13 +1017,8 @@ Art. 14
 
 Art. 16
 
-22
 23
-
-10
-
-SR 231.2
-SR 231.21
+24
 
 ToG
 ToV
@@ -1058,9 +1049,14 @@ verlangt wird
 100.–
 2.–
 
-Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
+SR 231.2
+SR 231.21
+
+11
 
 232.148
+
+Gewerblicher Rechtsschutz
 
 V. Verschiedene Kanzleigebühren
 Gegenstand
@@ -1093,10 +1089,4 @@ Zuschlag bei dringlichen Aufträgen
 
 50.–
 
-11
-
-232.148
-
 12
-
-Gewerblicher Rechtsschutz

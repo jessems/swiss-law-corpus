@@ -5,48 +5,49 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173"
 title: "Regolamento del 28 aprile 1997 sulle tasse dell'Istituto federale della proprietà intellettuale (RT-IPI)"
 short: "RT-IPI"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20000101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Regolamento sulle tasse dell’Istituto federale della
-proprietà intellettuale
+Regolamento sulle tasse dell’Istituto federale
+della proprietà intellettuale
 
 232.148
 
 (RT-IPI)
-del 28 aprile 1997 (Stato 2 novembre 1999)
+del 28 aprile 1997 (Stato 2 ottobre 2001)
 Approvato dal Consiglio federale il 17 settembre 1997
 
-L'Istituto federale della proprietà intellettuale,
-visto l’articolo 13 della legge federale del 24 marzo 19951 sullo statuto e sui compiti
-dell'Istituto federale della proprietà intellettuale (LIPI),
+L’Istituto federale della proprietà intellettuale,
+visto l’articolo 13 della legge federale del 24 marzo 19951
+sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale (LIPI),
 ordina:
 
 Art. 1
 
-Campo d'applicazione
+Campo d’applicazione
 
-Il presente regolamento si applica alle tasse che l'Istituto federale della proprietà intellettuale (Istituto) riscuote per la sua attività autonoma; sono salve le convenzioni
+Il presente regolamento si applica alle tasse che l’Istituto federale della proprietà intellettuale (Istituto) riscuote per la sua attività autonoma; sono salve le convenzioni
 internazionali applicabili.
 Art. 2
 
 Determinazione delle tasse
 
-1 Le tasse che devono essere pagate giusta la LIPI, come anche giusta la legge del 9
+1 Le tasse che devono essere pagate giusta la LIPI, come anche giusta la legge del
 
-ottobre 19922 sulle topografie, la legge del 28 agosto 19923 sulla protezione dei
-marchi, la legge del 30 marzo 19004 sui disegni e modelli industriali, la legge del 25
-giugno 19545 sui brevetti e sulla base delle rispettive ordinanze, sono stabilite nell'allegato.
-2 Per richieste speciali l'Istituto può chiedere un indennizzo; sono determinanti il
+9 ottobre 19922 sulle topografie, la legge del 28 agosto 19923 sulla protezione dei
+marchi, la legge del 30 marzo 19004 sui disegni e modelli industriali, la legge del
+25 giugno 19545 sui brevetti e sulla base delle rispettive ordinanze, sono stabilite
+nell’allegato.
+2 Per richieste speciali l’Istituto può chiedere un indennizzo; sono determinanti il di-
 
-dispendio di tempo e i costi risultanti.
+spendio di tempo e i costi risultanti.
 Art. 3
 
 Pagamento
 
-1 Le tasse devono essere pagate entro il termine stabilito dall'Istituto.
+1 Le tasse devono essere pagate entro il termine stabilito dall’Istituto.
 2 Sono salve le disposizioni della legge del 9 ottobre 19926 sulle topografie, della
 
 legge del 28 agosto 19927 sulla protezione dei marchi, della legge del 30 marzo
@@ -76,6 +77,7 @@ RS 232.14
 1
 
 232.148
+
 Art. 4
 
 Proprietà industriale
@@ -97,58 +99,72 @@ Dati inerenti al pagamento
 
 1 Per ogni pagamento devono essere indicati il nome della persona che lo effettua
 
-nonché i dati che permettono di determinare facilmente l'oggetto del pagamento.
-2 Se i dati necessari mancano, l'Istituto invita la persona che ha effettuato il paga-
+nonché i dati che permettono di determinare facilmente l’oggetto del pagamento.
+2 Se i dati necessari mancano, l’Istituto invita la persona che ha effettuato il paga-
 
-mento a comunicare per scritto l'oggetto del pagamento. Se essa non dà seguito a
-questo invito entro il termine stabilito dall'Istituto, il pagamento è considerato non
-avvenuto. È salvo l'articolo 8.
+mento a comunicare per scritto l’oggetto del pagamento. Se essa non dà seguito a
+questo invito entro il termine stabilito dall’Istituto, il pagamento è considerato non
+avvenuto. È salvo l’articolo 8.
 Art. 6
 
 Data e validità del pagamento
 
-1 È considerato giorno del pagamento quello in cui il conto dell'Istituto è stato ac-
+1 È considerato giorno del pagamento quello in cui il conto dell’Istituto è stato ac-
 
 creditato.
-2 Se un pagamento è accreditato dopo il termine stabilito dall'Istituto, è considerato
-
+2 Se un pagamento è accreditato dopo il termine stabilito dall’Istituto, è considerato
 giorno del pagamento una data antecedente se è comprovata da un timbro postale di
 un ufficio postale svizzero su un bollettino di versamento, un tagliando di girata, un
 vaglia o un documento analogo di un ufficio postale svizzero.
 3 Per gli ordini di pagamento con data di valuta oltre il termine di pagamento (art. 3)
-
 il capoverso 2 non si applica.
 4 Il pagamento tramite assegno bancario è valido soltanto se detto assegno è pagato
-
 dalla banca sulla quale è tratto.
+
+Art. 6a10
+
+Pagamento mediante carta di credito
+
+1 In caso di pagamento mediante carta di credito è considerato giorno del pagamento
+
+quello in cui l’Istituto riceve l’autorizzazione di addebitare. Il pagamento è valido
+unicamente se la somma, dedotta la commissione riscossa dalla società emittente
+della carta di credito, è accreditata su un conto dell’Istituto.
+2 Se, in seguito a un reclamo del titolare della carta, l’Istituto è obbligato a rimborsare tutta o parte della tassa alla società emittente della carta di credito, il pagamento
+è considerato non avvenuto. Se concede alla persona che deve effettuare il pagamento un nuovo termine per procedere al pagamento della tassa, l’Istituto può richiedere una tassa speciale per lavoro amministrativo; quest’ultima ammonta al
+10 per cento della somma dovuta, al minimo però a 50 franchi.
+
+10
+
+2
+
+Introdotto dal n. I dell’O dell’IPI del 22 mag. 2001, approvata dal CF il 5 set. 2001 e in
+vigore dal 1° gen. 2002 (RU 2001 2385).
+
+Tasse dell’Istituto federale della proprietà intellettuale
+
 Art. 7
+
+232.148
 
 Pagamento tempestivo
 
 1 Se la tassa non è pagata nella sua totalità entro il termine stabilito, il pagamento è
 
-considerato non avvenuto. È salvo l'articolo 8.
+considerato non avvenuto. È salvo l’articolo 8.
 2 La persona che deve effettuare il pagamento deve comprovare la tempestività del
-
 pagamento.
-3 Se l'avere in conto non è sufficiente il giorno dell'addebitamento, il pagamento è
+3 Se l’avere in conto non è sufficiente il giorno dell’addebitamento, il pagamento è
+comunque considerato effettuato se l’intero ammontare era coperto il giorno del pagamento e la somma mancante è stata pagata entro il termine stabilito dall’Istituto.
 
-comunque considerato effettuato se l'intero ammontare era coperto il giorno del pagamento e la somma mancante è stata pagata entro il termine stabilito dall'Istituto.
 Art. 8
 
 Restituzione dei pagamenti
 
-All'atto della restituzione di una somma non dovuta o non completamente pagata,
-l'Istituto può fatturare una tassa per lavoro amministrativo; questa tassa è pari al 10
+All’atto della restituzione di una somma non dovuta o non completamente pagata,
+l’Istituto può fatturare una tassa per lavoro amministrativo; questa tassa è pari al 10
 per cento della somma da restituire, al minimo però 50 franchi.
-
-2
-
-Tasse dell’Istituto federale della proprietà intellettuale
-
-Art. 8a10
-
-232.148
+Art. 8a11
 
 Riduzione delle tasse in caso di comunicazione
 per via elettronica
@@ -163,29 +179,31 @@ Art. 9
 
 Disposizioni transitorie
 
-1 L'ammontare e le modalità di pagamento delle tasse dovute per un evento antece-
+1 L’ammontare e le modalità di pagamento delle tasse dovute per un evento antece-
 
-dente l'entrata in vigore del presente regolamento si fondano sul diritto previgente.
+dente l’entrata in vigore del presente regolamento si fondano sul diritto previgente.
 2 Se una tassa è pagata, a torto, secondo il diritto previgente, nei sei mesi successivi
 
-all'entrata in vigore del presente regolamento il termine di pagamento è ritenuto osservato se il saldo è versato entro il termine stabilito dall'Istituto.
-3 Per le domande di brevetto presentate prima dell'entrata in vigore della modifica
+all’entrata in vigore del presente regolamento il termine di pagamento è ritenuto osservato se il saldo è versato entro il termine stabilito dall’Istituto.
+3 Per le domande di brevetto presentate prima dell’entrata in vigore della modifica
 
-del 25 ottobre 199511 dell'ordinanza del 19 ottobre 197712 sui brevetti (OBI) non
-sono riscosse tasse di esame ai sensi dell'articolo 61a OBI. L'articolo 71 capoverso 3
-OBI non è applicabile.
+del 25 ottobre 199512 dell’ordinanza del 19 ottobre 197713 sui brevetti (OBI) non
+sono riscosse tasse di esame ai sensi dell’articolo 61a OBI. L’articolo 71 capoverso
+3 OBI non è applicabile.
 Art. 10
 
 Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° gennaio 1998.
 
-10
 11
-12
 
-Introdotto dal n. I del R dell'Istituto federale della proprietà intellettuale del 15 mag.
-1999, approvato dal CF l'11 ago. 1999 e in vigore dal 1° gen. 2000 (RU 1999 2632).
+12
+13
+
+Introdotto dal n. I del R dell’Istituto federale della proprietà intellettuale del
+15 mag. 1999, approvato dal CF l’11 ago. 1999 e in vigore dal 1° gen. 2000
+(RU 1999 2632).
 RU 1995 5164. La modifica è entrata in vigore il 1° gennaio 1996.
 RS 232.141
 
@@ -195,7 +213,7 @@ RS 232.141
 
 Proprietà industriale
 
-Allegato13
+Allegato14
 (art. 2 cpv. 1)
 
 I. Tasse riscosse in materia di marchi
@@ -209,19 +227,21 @@ Art. 18 cpv. 2
 Art. 18a
 Art. 43
 
-LPM14
-OPM15
+LPM15
+OPM16
 OPM
 OPM
 LPM
 
 Art. 31 cpv. 2
 Art. 10 cpv. 2
+Art. 26 cpv. 4
 Art. 26 cpv. 5
 Art. 33
 
 LPM
 LPM
+OPM
 OPM
 OPM
 
@@ -243,18 +263,18 @@ OPM
 
 Art. 26 cpv. 2
 
-PA16
+PA17
 
 Art. 41 cpv. 1
 
 Art. 38 cpv. 1
 Art. 41 cpv. 2
 
-13
-
 14
+
 15
 16
+17
 
 4
 
@@ -267,14 +287,17 @@ Fr.
 
 Tassa di deposito
 
-800.–
+700.–
 
 Tassa di classe
 Tassa per la procedura d’esame accelerata
-Tassa d’approvazione in caso di modifica del
-regolamento
+Tassa d’approvazione in caso di modifica del regolamento
 Tassa d’opposizione
 Tassa di proroga
+
+100.–
+400.–
+
 – supplemento
 Tassa per la registrazione di un trasferimento
 o di una licenza
@@ -305,12 +328,12 @@ l’informazione
 – importo minimo
 – informazioni telefoniche, al minuto
 
-100.–
-400.–
-100.–
-800.–
-800.–
 200.–
+
+100.–
+800.–
+700.–
+
 100.–
 50.–
 100.–
@@ -329,9 +352,9 @@ l’informazione
 100.–
 2.–
 
-Nuovo testo giusta il n. II del R dell'Istituto federale della proprietà intellettuale del 15
-mag. 1999, approvato dal CF l'11 ago. 1999 e in vigore dal 1° gen. 2000 (RU 1999
-2632).
+Nuovo testo giusta il n. II del R dell’IPI del 15 mag. 1999, approvato dal CF
+l’11 ago. 1999 (RU 1999 2632). Aggiornato dal n. II del R dell’IPI del 22 mag. 2001,
+approvato dal CF il 5 set. 2001 e in vigore dal 1° gen. 2002 (RU 2001 2385).
 RS 232.11
 RS 232.111
 RS 172.021
@@ -362,7 +385,7 @@ OPM
 LPM
 OPM
 LPM
-PM17
+PM18
 
 Tassa per gli estratti del registro
 – per ogni diritto di protezione
@@ -414,30 +437,27 @@ Art. 21bis
 
 Art. 13 cpv. 4
 
-Art. 13 cpv. 5
-17
 18
 19
+20
 
 Oggetto
 
-LDMI18
+LDMI19
 LDMI
-ODMI19
+ODMI20
 ODMI
 
 LDMI
 ODMI
 ODMI
 ODMI
-ODMI
-
 ODMI
 
 ODMI
 
 Tassa di deposito
-– per il primo periodo (1° - 5° anno)
+– per il primo periodo (1°–5° anno)
 – per un disegno o modello depositato separatamente
 oppure per il primo disegno o modello
 contenuto in un pacchetto
@@ -445,8 +465,8 @@ contenuto in un pacchetto
 contenuto in un pacchetto
 ma al massimo
 Tassa di proroga della protezione
-– per il secondo periodo (6° - 10° anno) e il terzo
-periodo (11° - 15° anno):
+– per il secondo periodo (6°–10° anno) e il terzo
+periodo (11°–15° anno):
 – per un disegno o modello depositato separatamente
 o per il primo disegno o modello
 contenuto in un pacchetto
@@ -458,7 +478,6 @@ a un deposito di disegno o di modello
 – per ogni ulteriore deposito del medesimo titolare,
 se la medesima modifica è domandata in pari
 tempo
-Tassa di cambiamento di mandatario
 
 Fr.
 
@@ -471,7 +490,6 @@ Fr.
 520.–
 100.–
 50.–
-100.–
 
 RS 0.232.112.4
 RS 232.12
@@ -485,14 +503,20 @@ Proprietà industriale
 
 Articolo
 
+Oggetto
+
+Art. 13 cpv. 5
+
+ODMI
+
 Art. 11 cpv. 2
 Art. 14 cpv. 7
 lett. b
-Art. 21bis
-
-Oggetto
 
 LDMI
+
+Art. 21bis
+
 ODMI
 
 Art. 15 cpv. 2
@@ -516,6 +540,7 @@ ODMI
 
 ODMI
 
+Tassa di cambiamento di mandatario
 – per ogni ulteriore deposito del medesimo titolare,
 se la medesima modifica è domandata in pari
 tempo
@@ -543,10 +568,12 @@ di disegni o modelli
 Tassa per il rilascio di un documento di priorità
 – per ogni diritto di protezione per il quale è richiesto
 un documento
-– per ogni esemplare suppletivo dello stesso documento richiesto nell’ambito della stessa domanda
+– per ogni esemplare suppletivo dello stesso documento
+richiesto nell’ambito della stessa domanda
 
 Fr.
 
+100.–
 50.–
 
 200.–
@@ -579,12 +606,9 @@ Art. 49 cpv. 1
 Art. 118 cpv. 1
 lett. a
 Art. 124 cpv. 1
-Art. 17a cpv. 1
-lett. b
-Art. 21 cpv. 3bis
-lett. a
-20
+
 21
+22
 
 6
 
@@ -593,35 +617,31 @@ RS 232.141
 
 Oggetto
 
-LBI20
-
-Fr.
+LBI21
+OBI22
+OBI
+OBI
+OBI
+OBI
+OBI
 
 Tassa di deposito
 
+Fr.
+
 200.–
-
-Tassa di rivendicazione per ogni rivendicazione
-a contare dall’undicesima
-
-50.–
-
-OBI21
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
 
 Tasse dell’Istituto federale della proprietà intellettuale
 
 Articolo
 
+Art. 17a cpv. 1
+lett. b
+Art. 21 cpv. 3bis
+lett. a
 Art. 47 lett. b
 Art. 49
-Art. 51 cpv.4
+Art. 51 cpv. 4
 Art. 139 cpv. 2
 Art. 17a cpv. 2
 lett. a
@@ -661,18 +681,23 @@ Art. 37 cpv. 1
 Art. 43a
 
 Art. 63 cpv. 2
-Art. 91 cpv. 1
-
-232.148
 
 Oggetto
 
+232.148
+
+Fr.
+
+OBI
+
+Tassa di rivendicazione per ogni rivendicazione
+a contare dall’undicesima
+
+OBI
 OBI
 OBI
 OBI
 LBI
-
-Fr.
 
 Tassa di ricerca
 
@@ -686,11 +711,24 @@ Tassa d’esame
 
 500.–
 
+OBI
+OBI
+
 Tassa annuale
 per il 5° anno a contare dal deposito fino al 20° anno
 a contare dal deposito, annualmente
 
 420.–
+
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
 
 – soprattassa
 
@@ -705,18 +743,13 @@ un documento
 – per ogni esemplare dello stesso documento richiesto
 nell’ambito della stessa domanda
 Tassa per la procedura d’esame accelerata
-Tassa d’informazione
-– per ogni domanda di brevetto, brevetto, domanda
-di certificato o certificato sui quali nella sua
-risposta a una domanda d’informazione l’Istituto
-informa di sua iniziativa o su richiesta
-– importo minimo
-– informazioni telefoniche, al minuto
 
 200.–
 500.–
 100.–
 
+50.–
+
 OBI
 OBI
 OBI
@@ -728,17 +761,7 @@ OBI
 OBI
 OBI
 OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
+
 OBI
 LBI
 OBI
@@ -746,15 +769,10 @@ OBI
 OBI
 
 OBI
-OBI
 
 100.–
 10.–
 200.–
-
-10.–
-100.–
-2.–
 
 7
 
@@ -764,7 +782,11 @@ Proprietà industriale
 
 Articolo
 
+Art. 91 cpv. 1
+
 Oggetto
+
+OBI
 
 Art. 90 cpv. 1
 e3
@@ -774,8 +796,6 @@ Art. 95 cpv. 1
 OBI
 OBI
 OBI
-
-Tassa per la consultazione dell’inserto
 
 Art. 95 cpv. 2
 
@@ -812,6 +832,20 @@ LBI
 OBI
 
 Fr.
+
+Tassa d’informazione
+– per ogni domanda di brevetto, brevetto, domanda
+di certificato o certificato sui quali nella sua
+risposta a una domanda d’informazione l’Istituto
+informa di sua iniziativa o su richiesta
+– importo minimo
+– informazioni telefoniche, al minuto
+
+10.–
+100.–
+2.–
+
+Tassa per la consultazione dell’inserto
 
 100.–
 
@@ -859,13 +893,8 @@ Articolo
 Art. 14 cpv. 2
 Art. 12 cpv. 2
 
-Art. 16
-
-Art. 16
-Art. 14
-
-22
 23
+24
 
 8
 
@@ -874,26 +903,14 @@ RS 231.21
 
 Oggetto
 
-LTo22
-OTo23
-
-LTo
-
-LTo
-OTo
+LTo23
+OTo24
 
 Tassa per il deposito della domanda d’iscrizione
 Tassa per una modifica dell’iscrizione
 – per ogni topografia
 – per ogni ulteriore topografia del medesimo titolare,
 se la stessa modifica è domandata in pari tempo
-Tassa per la consultazione del registro delle topografie
-e dell’inserto
-– per ogni topografia
-– importo minimo
-Tassa per estratti del registro
-– per ogni diritto di protezione per il quale è richiesto
-un estratto
 
 Fr.
 
@@ -901,23 +918,33 @@ Fr.
 100.–
 50.–
 
-10.–
-100.–
-
-100.–
-
 Tasse dell’Istituto federale della proprietà intellettuale
 
 Articolo
 
 Art. 16
 
-232.148
+Art. 16
+Art. 14
+
+Art. 16
 
 Oggetto
 
 LTo
 
+LTo
+OTo
+
+LTo
+
+Tassa per la consultazione del registro delle topografie
+e dell’inserto
+– per ogni topografia
+– importo minimo
+Tassa per estratti del registro
+– per ogni diritto di protezione per il quale è richiesto
+un estratto
 – per ogni esemplare suppletivo dello stesso estratto
 richiesto nell’ambito della stessa domanda
 Tassa per informazioni
@@ -926,8 +953,14 @@ l’informazione
 – importo minimo
 – informazioni telefoniche, al minuto
 
+232.148
+
 Fr.
 
+10.–
+100.–
+
+100.–
 10.–
 10.–
 100.–
