@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/442"
 title: "Ordonnance du 25 août 1999 sur l'utilisation d'organismes dans l'environnement (Ordonnance sur la dissémination dans l'environnement, ODE)"
 short: "ODE"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20020101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/442/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-442-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,18 @@ sur l’utilisation d’organismes dans l’environnement
 814.911
 
 (Ordonnance sur la dissémination dans l’environnement, ODE)
-du 25 août 1999 (Etat le 28 décembre 2001)
+du 25 août 1999 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
-vu les art. 29b, al. 3, 29c, al. 2 et 3, 29e, al. 2 et 3, 29g, 38, al. 3, 39, al. 1, 41, al. 2,
-44, al. 3, 46, al. 2 et 3, 48, al. 2 et 59b de la loi fédérale du 7 octobre 1983
-sur la protection de l’environnement (LPE)1;
-vu les art. 29a, al. 2 et 3, et 29d de la loi du 18 décembre 1970 sur les épidémies2;
-vu l’art. 19 de la Convention du 5 juin 1992 sur la diversité biologique3;
+vu les art. 29c, al. 2 et 3, 29d, al. 2 et 4, 29f, 38, al. 3, 39, al. 1, 41, al. 2 et 3,
+44, al. 3, 46, al. 2 et 3, 48, al. 2, et 59b de la loi du 7 octobre 1983 sur la protection
+de l’environnement (LPE)1,
+vu les art. 11, al. 2, 12, al. 2, 14, 19, 20, 24, al. 2 et 3, 25 et 34 de la loi du 21 mars
+2003 sur le génie génétique (LGG)2,
+vu les art. 29a, al. 2 et 3, et 29d de la loi du 18 décembre 1970 sur les épidémies3,
+vu l’art. 19 de la Convention du 5 juin 1992 sur la diversité biologique4,
 vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
-(LETC)4,
+(LETC)5,6
 arrête:
 
 Chapitre 1
@@ -47,25 +49,26 @@ Objet et champ d’application
 1 La présente ordonnance règle l’utilisation d’organismes, en particulier l’utilisation
 
 d’organismes génétiquement modifiés ou pathogènes, dans l’environnement.
-2 L’utilisation d’organismes en milieu confiné est réglée par l’ordonnance du
-25 août 1999 sur l’utilisation confinée5.
-3 La protection des travailleurs qui utilisent des microorganismes est réglée par
-l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques
-liés aux microorganismes6.
+2 L’utilisation d’organismes en milieu confiné est réglée par l’ordonnance du 25 août
+
+1999 sur l’utilisation confinée7.
 
 RO 1999 2748
 1
 RS 814.01
 2
-RS 818.101
+RS 814.91
 3
-RS 0.451.43
+RS 818.101
 4
-RS 946.51
+RS 0.451.43
 5
-RS 814.912
+RS 946.51
 6
-RS 832.321
+Nouvelle teneur selon le ch. I 2 de l’O du 19 nov. 2003 sur les modifications d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004
+(RO 2003 4793).
+7
+RS 814.912
 
 1
 
@@ -73,10 +76,14 @@ RS 832.321
 
 Protection de l'équilibre écologique
 
+3 La protection des travailleurs qui utilisent des microorganismes est réglée par
+
+l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés
+aux microorganismes8.
 4 La mise dans le commerce d’organismes pathogènes, mais non génétiquement mo-
 
-difiés, utilisés comme produits phytosanitaires est réglée par l’ordonnance du
-23 juin 1999 sur les produits phytosanitaires7.
+difiés, utilisés comme produits phytosanitaires est réglée par l’ordonnance du 23 juin
+1999 sur les produits phytosanitaires9.
 5 La présente ordonnance ne s’applique pas à l’utilisation:
 
 a.
@@ -87,7 +94,7 @@ b.
 
 des organismes pathogènes, mais non génétiquement modifiés, mentionnés
 aux annexes 1 et 2 de l’ordonnance du 28 février 2001 sur la protection des
-végétaux8.9
+végétaux10.11
 
 Art. 3
 
@@ -95,9 +102,10 @@ Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
-7
 8
 9
+10
+11
 
 2
 
@@ -117,7 +125,8 @@ une activité biologique leur sont assimilés;
 c.
 
 organismes génétiquement modifiés, les organismes dont le matériel génétique a été modifié par les techniques de modification génétique décrites à
-l’annexe 1, d’une manière qui ne se produit pas naturellement par croisement ou par recombinaison naturelle;
+l’annexe 1, d’une manière qui ne se produit pas naturellement par croisement
+ou par recombinaison naturelle;
 
 d.
 
@@ -135,7 +144,7 @@ l’échange, le don, la location, le prêt et l’envoi à condition ainsi que
 l’importation à des fins d’utilisation dans l’environnement; la remise en vue
 de réaliser des disséminations expérimentales n’est pas considérée comme
 une mise dans le commerce.
-
+RS 832.321
 RS 916.161
 RS 916.20
 Nouvelle teneur selon l’art. 51 ch. 2 de l’O du 28 fév. 2001 sur la protection des
@@ -213,7 +222,7 @@ modifiés, pathogènes ou considérés comme potentiellement dangereux au sens d
 
 Protection de l'équilibre écologique
 
-l’art. 5 de l’ordonnance du 25 août 1999 sur l’utilisation confinée10, doit avoir une
+l’art. 5 de l’ordonnance du 25 août 1999 sur l’utilisation confinée12, doit avoir une
 autorisation de l’Office fédéral de l’environnement, des forêts et du paysage
 (OFEFP).
 2 Ne sont pas soumises à autorisation, les disséminations expérimentales:
@@ -269,9 +278,10 @@ organismes.
 
 dignes d’être protégés ne sont autorisées que si l’utilisation des organismes concernés dans l’environnement sert à éviter ou à éliminer des effets nuisibles ou incommodants pour l’homme, les animaux, les plantes ou l’environnement.
 3 Sont considérées comme des biotopes particulièrement sensibles ou dignes d’être
+
 protégés:
 
-10
+12
 
 4
 
@@ -294,7 +304,7 @@ c.
 
 les eaux souterraines et le secteur de captage S1 des zones de protection des
 eaux souterraines (art. 29, al. 2, de l’O du 28 oct. 1998 sur la protection des
-eaux11);
+eaux13);
 
 d.
 
@@ -303,8 +313,8 @@ les forêts.
 4 Les
 
 disséminations expérimentales effectuées avec des organismes pathogènes
-pour l’homme des groupes 3 et 4 au sens de l’art. 6 de l’ordonnance du 25 août
-1999 sur l’utilisation confinée12 sont interdites.
+pour l’homme des groupes 3 et 4 au sens de l’art. 6 de l’ordonnance du 25 août 1999
+sur l’utilisation confinée14 sont interdites.
 Art. 9
 
 Demande d’autorisation
@@ -316,7 +326,7 @@ a.
 
 pour les organismes génétiquement modifiés, les informations décrites à
 l’annexe II de la directive 90/220/CEE du Conseil du 23 avril 1990 sur la
-dissémination volontaire d’organismes génétiquement modifiés dans l’environnement13 ou, pour les organismes pathogènes, mais non génétiquement
+dissémination volontaire d’organismes génétiquement modifiés dans l’environnement15 ou, pour les organismes pathogènes, mais non génétiquement
 modifiés, les informations décrites à l’annexe 3.1 de la présente ordonnance;
 
 b.
@@ -342,16 +352,15 @@ la preuve que l’obligation de fournir des garanties est remplie.
 expérimentale est effectuée plusieurs fois au cours d’une période limitée dans le
 temps ou sur différents sites, avec les mêmes organismes et le même objectif.
 3 Une procédure d’autorisation simplifiée (art. 21) peut être demandée lorsqu’une
+
 autorisation a déjà été accordée pour une dissémination expérimentale ayant des effets potentiels comparables sur l’homme ou l’environnement, notamment si elle
 concerne les mêmes organismes. Une évaluation du risque selon l’annexe 4 doit
 dans tous les cas être présentée.
-4 La demande doit être complétée lorsque de nouvelles connaissances pourraient né-
+4 La demande doit être complétée lorsque de nouvelles connaissances pourraient nécessiter une réévaluation du risque.
 
-cessiter une réévaluation du risque.
-
-11
-12
 13
+14
+15
 
 RS 814.201
 RS 814.912
@@ -363,7 +372,6 @@ Disponible auprès de l’OFEFP, 3003 Berne.
 5
 
 814.911
-
 Art. 10
 
 Protection de l'équilibre écologique
@@ -373,11 +381,9 @@ Obligation de fournir des garanties
 1 Le requérant doit fournir des garanties financières suffisantes pour la détermina-
 
 tion, la protection ou l’élimination des éventuels effets nuisibles ou incommodants.
-2 La responsabilité civile légale
+2 La responsabilité civile légale (art. 59a et 59abis LPE, art. 30 LGG)16 doit être cou-
 
-(art. 59a LPE) doit être couverte à hauteur de
-
-20 millions de francs.
+verte à hauteur de 20 millions de francs.
 3 L’obligation de fournir des garanties peut être remplie par:
 
 a.
@@ -408,6 +414,7 @@ les nouvelles connaissances qui pourraient nécessiter une réévaluation du
 risque.
 
 2 Simultanément, les mesures indiquées dans l’autorisation doivent être vérifiées et
+
 les mesures nécessaires pour protéger l’homme et l’environnement doivent être prises.
 3 L’OFEFP informe les services spécialisés concernés (art. 18, al. 4).
 
@@ -421,6 +428,18 @@ tard 90 jours après la fin de la dissémination expérimentale. Ce rapport comp
 notamment les données et les résultats concernant la surveillance des effets de la dissémination expérimentale sur l’homme et l’environnement.
 2 L’OFEFP informe les services spécialisés concernés.
 
+16
+
+6
+
+Nouvelle teneur de la parenthèse selon le ch. I 2 de l’O du 19 nov. 2003
+sur les modifications d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4793).
+
+814.911
+
+Dissémination dans l'environnement
+
 Section 3
 Mise dans le commerce d’organismes génétiquement modifiés
 ou pathogènes
@@ -432,79 +451,59 @@ Autorisation obligatoire et procédure d’autorisation applicable
 
 fiés ou pathogènes, pour la première fois ou pour un nouveau type d’application, à
 des fins d’utilisation dans l’environnement, doit avoir une autorisation.
-2 L’autorisation est délivrée par l’un des offices fédéraux ci-après, selon l’usage prévu pour les organismes, dans le cadre de la procédure d’autorisation applicable:
+2 L’autorisation est délivrée par l’un des offices fédéraux ci-après, selon l’usage
 
-6
-
-814.911
-
-Dissémination dans l'environnement
-
+prévu pour les organismes, dans le cadre de la procédure d’autorisation applicable:
 Usage prévu
 
 Autorité compétente
 
 Procédure d’autorisation applicable
 
-a.14 médicaments contenant des
+a.17 médicaments contenant des
 organismes génétiquement
 modifiés
 b. denrées alimentaires
 
-Institut suisse des ordonnance du 17 octobre 2001
-produits thérapeu- sur les médicaments15
+Institut suisse des ordonnance du 17 octobre 2001 sur
+produits thérapeu- les médicaments18
 tiques
-OFSP
-ordonnance du 1er mars 1995 sur
-les denrées alimentaires16
-c.17 matériel végétal de multiOFEFP
+Office fédéral de la ordonnance du 1er mars 1995 sur
+les denrées alimentaires19
+santé publique
+(OFSP)
+OFEFP
 ordonnance du 25 août 1999 sur la
+c.20 matériel végétal de multiplication pour les utilisations
 dissémination dans
-plication pour les utilisations
 sylvicoles exclusivement
 l’environnement
 d. matériel végétal de multiOffice fédéral de ordonnance du 7 décembre 1998
 plication pour tout autre
 l’agriculture
-sur les semences18
+sur les semences21
 usage
 (OFAG)
 e.
 produits phytosanitaires qui OFAG
-ordonnance du 23 juin 1999 sur
+ordonnance du 23 juin 1999 sur les
 contiennent des organismes
-les produits phytosanitaires19
+produits phytosanitaires22
 génétiquement modifiés
 f.
 engrais
 OFAG
 ordonnance du 10 janvier 2001
-sur les engrais20 21
+sur les engrais23 24
 g. aliments pour animaux
 OFAG
-ordonnance du 26 mai 1999 sur
-les aliments pour animaux22
-h.23 médicaments immunologiques Office vétérinaire ordonnance du 17 octobre 2001
+ordonnance du 26 mai 1999 sur les
+aliments pour animaux25
+h.26 médicaments immunologiques Office vétérinaire ordonnance du 17 octobre 2001 sur
 à usage vétérinaire qui con- fédéral
-sur les médicaments
+les médicaments
 tiennent des organismes gé- (OVF)
 nétiquement modifiés
-i24 importation d’organismes nui- OFAG
-ordonnance du 28 février 2001 sur
-sibles non génétiquement mola protection des végétaux25
-difiés qui ne sont pas
-particulièrement dangereux
-pour les cultures agricoles et
-de l’horticulture productrice
-j.26 autres usages prévus
-OFEFP
-ordonnance du 25 août 1999
-sur la dissémination dans
-l’environnement
-
-14
-15
-16
 17
 18
 19
@@ -516,7 +515,7 @@ l’environnement
 25
 26
 
-Nouvelle teneur selon le ch. II 9 de l'O du 17 oct. 2001, en vigueur depuis le
+Nouvelle teneur selon le ch. II 9 de l’O du 17 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3294).
 RS 812.212.21
 RS 817.02
@@ -528,12 +527,8 @@ RS 916.171
 Nouvelle expression selon le ch. 4 de l’annexe à l’O du 10 janv. 2001 sur les engrais,
 en vigueur depuis le 1er mars 2001 (RS 916.171).
 RS 916.307
-Nouvelle teneur selon le ch. II 9 de l'O du 17 oct. 2001, en vigueur depuis le
+Nouvelle teneur selon le ch. II 9 de l’O du 17 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3294).
-Introduite par l’art. 51 ch. 2 de l’O du 28 fév. 2001 sur la protection des végétaux,
-en vigueur depuis le 1er juillet 2001 (RS 916.20).
-RS 916.20
-Anciennement let. i.
 
 7
 
@@ -541,9 +536,35 @@ Anciennement let. i.
 
 Protection de l'équilibre écologique
 
-3 Aucune autorisation n’est requise pour la mise dans le commerce de matériel végétal de multiplication selon l’art. 14a de l’ordonnance du 7 décembre 1998 sur les
-semences27.28
+Usage prévu
 
+Autorité compétente
+
+i27
+
+importation d’organismes
+OFAG
+nuisibles non génétiquement
+modifiés qui ne sont pas
+particulièrement dangereux
+pour les cultures agricoles et
+de l’horticulture productrice
+j.29 autres usages prévus
+OFEFP
+
+Procédure d’autorisation applicable
+
+ordonnance du 28 février 2001 sur
+la protection des végétaux28
+
+ordonnance du 25 août 1999
+sur la dissémination dans
+l’environnement
+
+3 Aucune autorisation n’est requise pour la mise dans le commerce de matériel vé-
+
+gétal de multiplication selon l’art. 14a de l’ordonnance du 7 décembre 1998 sur les
+semences30.31
 Art. 14
 
 Demande d’autorisation
@@ -557,6 +578,9 @@ mise dans le commerce pour l’homme et l’environnement:
 27
 28
 29
+30
+31
+32
 
 8
 
@@ -564,8 +588,7 @@ a.
 
 pour les organismes génétiquement modifiés, les informations décrites aux
 annexes II et III de la directive 90/220/CEE du Conseil du 23 avril 1990 relative à la dissémination volontaire d’organismes génétiquement modifiés
-dans l’environnement29 ou, pour les organismes pathogènes mais non génétiquement modifiés, les informations prévues à l’annexe 3.2 de la présente
-ordonnance;
+dans l’environnement32 ou, pour les organismes pathogènes mais non génétiquement modifiés, les informations prévues à l’annexe 3.2 de la présente ordonnance;
 
 b.
 
@@ -581,6 +604,21 @@ organismes;
 d.
 
 une évaluation du risque selon l’annexe 4;
+
+Introduite par l’art. 51 ch. 2 de l’O du 28 fév. 2001 sur la protection des végétaux,
+en vigueur depuis le 1er juillet 2001 (RS 916.20).
+RS 916.20
+Anciennement let. i.
+RS 916.151
+Introduit par le ch. II de l’O du 5 juin 2000 (RO 2000 1646).
+JOCE No L 117 du 8 mai 1990, p. 15, modifiée par les directives:
+– 94/15/CE (JOCE No L 103 du 22 avril 1994, p. 20),
+– 97/35/CE (JOCE No L 169 du 18 juin 1997, p. 72).
+Disponible auprès de l’OFEFP, 3003 Berne.
+
+Dissémination dans l'environnement
+
+814.911
 
 e.
 
@@ -609,17 +647,6 @@ i.
 les informations concernant les mesures à prendre en cas d’utilisation abusive des organismes ou de dissémination dans l’environnement différente
 des cas prévus.
 
-RS 916.151
-Introduit par le ch. II de l’O du 5 juin 2000 (RO 2000 1646).
-JOCE No L 117 du 8 mai 1990, p. 15, modifiée par les directives:
-– 94/15/CE (JOCE No L 103 du 22 avril 1994, p. 20),
-– 97/35/CE (JOCE No L 169 du 18 juin 1997, p. 72).
-Disponible auprès de l’OFEFP, 3003 Berne.
-
-Dissémination dans l'environnement
-
-814.911
-
 2 Les requérants doivent avoir un domicile ou un siège social en Suisse.
 3 Les informations prévues à l’al. 1 doivent être remises dans le nombre d’exemplai-
 
@@ -634,8 +661,8 @@ Nouvelles connaissances
 
 pétente en matière d’autorisation s’il acquiert de nouvelles connaissances qui pourraient nécessiter une réévaluation du risque.
 2 Simultanément, les mesures indiquées dans l’autorisation doivent être vérifiées et
-les mesures nécessaires pour protéger l’homme et l’environnement doivent être prises.
 
+les mesures nécessaires pour protéger l’homme et l’environnement doivent être prises.
 Art. 16
 
 Etiquetage des organismes génétiquement modifiés
@@ -643,8 +670,9 @@ Etiquetage des organismes génétiquement modifiés
 1 Quiconque met dans le commerce des organismes génétiquement modifiés est tenu
 
 d’informer le preneur à l’aide d’un étiquetage bien visible, ou sous une forme équivalente, du fait qu’il s’agit d’organismes de ce type.
-2 Les indications prévues à l’al. 1 ne sont pas requises pour les mélanges ou les objets qui ne contiennent des organismes génétiquement modifiés:
+2 Les indications prévues à l’al. 1 ne sont pas requises pour les mélanges ou les ob-
 
+jets qui ne contiennent des organismes génétiquement modifiés:
 a.
 
 qu’en faibles quantités, impossibles à éviter avec les précautions habituelles;
@@ -654,8 +682,15 @@ b.
 qu’à l’état de traces, ou qui n’en contiennent pas du tout; dans ce cas, le preneur peut être informé du fait que les mélanges ou les objets ne contiennent
 pas d’organismes génétiquement modifiés.
 
+9
+
+814.911
+
+Protection de l'équilibre écologique
+
 3 Les dispositions concernant l’étiquetage des organismes génétiquement modifiés
-de la législation sur les denrées alimentaires, de la législation sur les produits thérapeutiques et de la législation sur les matières auxiliaires agricoles restent réservées.30
+
+de la législation sur les denrées alimentaires, de la législation sur les produits thérapeutiques et de la législation sur les matières auxiliaires agricoles restent réservées.33
 
 Section 4
 
@@ -664,7 +699,8 @@ Exportation d’organismes génétiquement modifiés
 Art. 17
 1 Quiconque entend exporter pour la première fois vers un pays déterminé des orga-
 
-nismes génétiquement modifiés à des fins d’utilisation dans l’environnement est tenu:
+nismes génétiquement modifiés à des fins d’utilisation dans l’environnement est
+tenu:
 a.
 
 de le notifier au préalable au pays d’importation, et
@@ -674,17 +710,6 @@ b.
 de remettre à l’OFEFP une copie de la notification.
 
 2 Les informations suivantes au moins devront être fournies au pays d’importation:
-
-30
-
-Nouvelle teneur selon le ch. II 9 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-
-9
-
-814.911
-
-Protection de l'équilibre écologique
 
 a.
 
@@ -732,10 +757,24 @@ Art. 18
 Vérification des documents relatifs à la demande,
 publication et information
 
-1 L’OFEFP vérifie si la documentation soumise en vue de l’évaluation de la demande est complète. Le cas échéant, il la renvoie au requérant afin qu’elle soit complétée ou remaniée.
-2 Il publie le dépôt de la demande, dès que celle-ci est complète, dans la Feuille fédérale, et veille à ce que les documents non confidentiels puissent être consultés
-pendant 30 jours:
+1 L’OFEFP vérifie si la documentation soumise en vue de l’évaluation de la de-
 
+mande est complète. Le cas échéant, il la renvoie au requérant afin qu’elle soit complétée ou remaniée.
+33
+
+10
+
+Nouvelle teneur selon le ch. II 9 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+
+Dissémination dans l'environnement
+
+814.911
+
+2 Il publie le dépôt de la demande, dès que celle-ci est complète, dans la Feuille fé-
+
+dérale, et veille à ce que les documents non confidentiels puissent être consultés
+pendant 30 jours:
 a.
 
 à l’OFEFP;
@@ -747,15 +786,10 @@ lieu.
 
 3 Pendant ce délai, quiconque peut donner son avis sur les documents. Cet avis ne
 
-confère pas de droits plus étendus que ceux prévus par la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)31.
+confère pas de droits plus étendus que ceux prévus par la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)34.
 4 Simultanément, l’OFEFP transmet la demande aux services spécialisés suivants
 
 pour avis dans les 50 jours:
-
-31
-
-10
-
 a.
 
 à l’OFSP, l’OVF et l’OFAG;
@@ -764,13 +798,7 @@ b.
 
 à la Commission fédérale pour la sécurité biologique (CFSB) et à la Commission fédérale d’éthique pour le génie génétique dans le domaine non humain (CENH);
 
-RS 172.021
-
-Dissémination dans l'environnement
-
 c.
-
-814.911
 
 au service spécialisé désigné par le canton concerné.
 
@@ -778,8 +806,8 @@ au service spécialisé désigné par le canton concerné.
 
 tionale suisse d’assurance en cas d’accidents (CNA).
 6 Il peut participer à des manifestations d’information, ou en organiser librement ou
-sur demande du canton.
 
+sur demande du canton.
 Art. 19
 
 Octroi de l’autorisation
@@ -800,18 +828,29 @@ l’OFSP, l’OVF et l’OFAG approuvent la réalisation de la dissémination ex
 l’évaluation du risque.
 
 2 Si, lors de l’examen, il s’avère que les documents soumis ne sont pas suffisants
+
 pour évaluer la demande, l’OFEFP peut exiger du requérant des informations complémentaires; le délai est alors prolongé en conséquence.
 3 L’OFEFP lie l’autorisation aux conditions et aux obligations relatives à la protection de l’homme et de l’environnement. Il peut, en particulier:
 
 a.
 
+34
+
 exiger, pour le site d’expérimentation, un marquage, la pose de clôtures ou
 d’autres types de protection;
+RS 172.021
+
+11
+
+814.911
+
+Protection de l'équilibre écologique
 
 b.
 
-ordonner, aux frais du requérant, en complément du plan de surveillance
-(art. 9, al. 1, let. d), une surveillance du site d’expérimentation et des alentours pendant et après la dissémination expérimentale, et le prélèvement
+ordonner, aux frais du requérant, en complément du plan de surveillance (art.
+9, al. 1, let. d), une surveillance du site d’expérimentation et des alentours
+pendant et après la dissémination expérimentale, et le prélèvement
 d’échantillons à des fins d’analyse;
 
 c.
@@ -837,12 +876,6 @@ peut, en particulier, exiger:
 a.
 
 la révision de l’évaluation du risque (art. 9, al. 1, let. c);
-
-11
-
-814.911
-
-Protection de l'équilibre écologique
 
 b.
 
@@ -890,6 +923,10 @@ tient toutes les données relatives à l’environnement (art. 14, al. 1). Le ca
 elle renvoie les documents au requérant afin qu’ils soient complétés.
 2 Elle soumet les données relatives à l’environnement pour avis:
 
+12
+
+Dissémination dans l'environnement
+
 a.
 
 à l’OFSP et à l’OFEFP, et
@@ -899,6 +936,8 @@ b.
 à l’OVF et à l’OFAG, lorsqu’elles ressortissent à leurs compétences.
 
 Art. 23
+
+814.911
 
 Transmission et publication des données relatives à l’environnement
 
@@ -911,7 +950,7 @@ les données nécessaires à l’évaluation et permet la consultation des docum
 confidentiels pendant 30 jours.
 3 Pendant ce délai, quiconque peut donner son avis sur les documents. Cet avis ne
 
-confère pas de droits plus étendus que ceux prévus par la PA32.
+confère pas de droits plus étendus que ceux prévus par la PA35.
 Art. 24
 
 Octroi de l’autorisation
@@ -920,17 +959,7 @@ Octroi de l’autorisation
 
 a.
 
-32
-
-12
-
 les exigences de la procédure d’autorisation applicable sont remplies;
-
-RS 172.021
-
-Dissémination dans l'environnement
-
-814.911
 
 b.
 
@@ -946,8 +975,7 @@ la mise dans le commerce.
 
 dissémination expérimentale si les données relatives à l’environnement ne prouvent
 pas de manière suffisante que la mise dans le commerce est sans danger pour
-l’homme et l’environnement. Ils peuvent lier leur approbation à des obligations,
-notamment:
+l’homme et l’environnement. Ils peuvent lier leur approbation à des obligations, notamment:
 a.
 
 limiter l’utilisation des organismes ou la subordonner à certaines conditions;
@@ -955,20 +983,30 @@ limiter l’utilisation des organismes ou la subordonner à certaines conditions
 b.
 
 exiger du requérant qu’il effectue à ses frais, en plus du plan de surveillance
-(art. 14, al. 1, let. e), d’autres analyses afin de mettre en évidence d’éventuels effets à long terme pour l’homme ou l’environnement, et qu’il en fasse
-rapport.
+(art. 14, al. 1, let. e), d’autres analyses afin de mettre en évidence d’éventuels
+effets à long terme pour l’homme ou l’environnement, et qu’il en fasse rapport.
 
 3 La durée de l’autorisation ou de l’approbation basée sur l’évaluation des données
+
 relatives à l’environnement est limitée à dix ans. L’autorisation est prolongée de dix
 ans si l’autorité compétente en matière d’autorisation, après avoir acquis de nouvelles connaissances, conclut que les exigences de l’art. 24, al. 1, let. b et c, sont toujours remplies.
-
 Art. 25
 
 Nouvelles connaissances
 
 1 Si un office qui doit approuver l’octroi de l’autorisation sur la base de l’évaluation
 
-des données relatives à l’environnement acquiert ultérieurement de nouvelles connaissances, il peut notamment exiger de l’autorité compétente en matière d’autorisation:
+des données relatives à l’environnement acquiert ultérieurement de nouvelles con35
+
+RS 172.021
+
+13
+
+814.911
+
+Protection de l'équilibre écologique
+
+naissances, il peut notamment exiger de l’autorité compétente en matière d’autorisation:
 a.
 
 la modification des conditions de mise dans le commerce;
@@ -998,13 +1036,7 @@ d’organismes dans l’environnement.
 2 Si le contrôle donne lieu à des réclamations, le canton concerné ordonne les mesu-
 
 res requises.
-13
-
-814.911
-
 Art. 27
-
-Protection de l'équilibre écologique
 
 Surveillance des disséminations expérimentales
 
@@ -1032,71 +1064,54 @@ d’autres dispositions
 
 1 Le contrôle ultérieur (surveillance du marché) est effectué:
 
-a.33 pour les médicaments, selon la loi du 15 décembre 2000 sur les produits
-thérapeutiques34;
-b.
+a.36 pour les médicaments, selon la loi du 15 décembre 2000 sur les produits
+thérapeutiques37;
 
-pour les denrées alimentaires et les objets usuels, selon la loi du 9 octobre
-1992 sur les denrées alimentaires35;
-
-c.36 pour le matériel végétal de multiplication destiné exclusivement à un usage
-sylvicole, selon l’ordonnance du 30 novembre 1992 sur les forêts37;
-
-33
-34
-35
 36
 37
-38
-39
-40
-41
 
 14
-
-d.
-
-pour le matériel végétal de multiplication destiné à tous les autres usages,
-selon l’ordonnance du 7 décembre 1998 sur les semences38;
-
-e.
-
-pour les produits phytosanitaires qui contiennent des organismes génétiquement modifiés, selon l’ordonnance du 23 juin 1999 sur les produits phytosanitaires39;
-
-f.
-
-pour les engrais, selon l’ordonnance du 26 janvier 1994 sur les engrais40;
-
-g.
-
-pour les aliments pour animaux, selon l’ordonnance du 26 mai 1999 sur les
-aliments pour animaux41;
 
 Nouvelle teneur selon le ch. II 9 de l’O du 17 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3294).
 RS 812.21
-RS 817.0
-Nouvelle teneur selon l’art. 51 ch. 2 de l’O du 28 fév. 2001 sur la protection des
-végétaux, en vigueur depuis le 1er juillet 2001 (RS 916.20).
-RS 921.01
-RS 916.151
-RS 916.161
-[RO 1994 700, 1999 303 ch. I 14. RO 2001 522 art. 33]. Voir actuellement l’O
-du 10 janv. 2001 (RS 916.171).
-RS 916.307
 
 Dissémination dans l'environnement
 
+b.
+
 814.911
 
-h.42 pour les médicaments immunologiques à usage vétérinaire, selon la loi sur
-les produits thérapeutiques;
-i.43 lors de l’importation d’organismes nuisibles non génétiquement modifiés qui
-ne sont pas particulièrement dangereux pour les cultures agricoles et de
-l’horticulture productrice, selon l’ordonnance du 28 février 2001 sur la protection des végétaux44.
-2 L’autorité compétente informe l’OFEFP et l’OFSP des décisions qu’elle a arrêtées
-dans le cas où des dispositions de la présente ordonnance sont touchées.
+pour les denrées alimentaires et les objets usuels, selon la loi du 9 octobre
+1992 sur les denrées alimentaires38;
 
+c.39 pour le matériel végétal de multiplication destiné exclusivement à un usage
+sylvicole, selon l’ordonnance du 30 novembre 1992 sur les forêts40;
+d.
+
+pour le matériel végétal de multiplication destiné à tous les autres usages, selon l’ordonnance du 7 décembre 1998 sur les semences41;
+
+e.
+
+pour les produits phytosanitaires qui contiennent des organismes génétiquement modifiés, selon l’ordonnance du 23 juin 1999 sur les produits phytosanitaires42;
+
+f.
+
+pour les engrais, selon l’ordonnance du 26 janvier 1994 sur les engrais43;
+
+g.
+
+pour les aliments pour animaux, selon l’ordonnance du 26 mai 1999 sur les
+aliments pour animaux44;
+
+h.45 pour les médicaments immunologiques à usage vétérinaire, selon la loi sur
+les produits thérapeutiques;
+i.46 lors de l’importation d’organismes nuisibles non génétiquement modifiés qui
+ne sont pas particulièrement dangereux pour les cultures agricoles et de
+l’horticulture productrice, selon l’ordonnance du 28 février 2001 sur la protection des végétaux47.
+2 L’autorité compétente informe l’OFEFP et l’OFSP des décisions qu’elle a arrêtées
+
+dans le cas où des dispositions de la présente ordonnance sont touchées.
 Art. 29
 
 Contrôle ultérieur (surveillance du marché) en vertu
@@ -1108,6 +1123,18 @@ merce qui ne sont pas contrôlés conformément à l’art. 28 incombe aux canto
 2 Les cantons contrôlent, par sondages ou sur demande de l’OFEFP, en particulier,
 
 si:
+
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+
 a.
 
 les prescriptions relatives à l’information du preneur (art. 6) sont respectées;
@@ -1115,6 +1142,27 @@ les prescriptions relatives à l’information du preneur (art. 6) sont respect�
 b.
 
 la mise dans le commerce d’organismes génétiquement modifiés ou pathogènes est autorisée;
+
+RS 817.0
+Nouvelle teneur selon l’art. 51 ch. 2 de l’O du 28 fév. 2001 sur la protection des
+végétaux, en vigueur depuis le 1er juillet 2001 (RS 916.20).
+RS 921.01
+RS 916.151
+RS 916.161
+[RO 1994 700, 1999 303 ch. I 14. RO 2001 522 art. 33]. Voir actuellement l’O
+du 10 janv. 2001 (RS 916.171).
+RS 916.307
+Nouvelle teneur selon le ch. II 9 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Introduite par l’art. 51 ch. 2 de l’O du 28 fév. 2001 sur la protection des végétaux,
+en vigueur depuis le 1er juillet 2001 (RS 916.20).
+RS 916.20
+
+15
+
+814.911
+
+Protection de l'équilibre écologique
 
 c.
 
@@ -1130,9 +1178,9 @@ les mesures ordonnées par l’OFEFP au sens de l’al. 4 sont observées.
 
 3 Si le contrôle indique que les dispositions de l’al. 2, let. b à e, sont violées, le can-
 
-ton dans lequel le fournisseur est domicilié ou a son siège social ordonne les mesures requises et informe l’OFEFP.
+ton dans lequel le fournisseur est domicilié ou a son siège social ordonne les mesures
+requises et informe l’OFEFP.
 4 Si le contrôle indique que les dispositions de l’al. 2, let. a, ou d’autres dispositions
-
 de la présente ordonnance concernant la mise dans le commerce sont violées, le
 canton informe l’OFEFP. Ce dernier effectue les enquêtes nécessaires et vérifie notamment si le contrôle autonome a été effectué conformément aux prescriptions; il
 ordonne les mesures requises.
@@ -1143,24 +1191,7 @@ doivent être mis gratuitement à la disposition des autorités compétentes.
 
 lées, la personne responsable doit supporter les frais relatifs au contrôle. L’autorité
 chargée du contrôle lui envoie directement la facture.
-
-42
-43
-44
-
-Nouvelle teneur selon le ch. II 9 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-Introduite par l’art. 51 ch. 2 de l’O du 28 fév. 2001 sur la protection des végétaux,
-en vigueur depuis le 1er juillet 2001 (RS 916.20).
-RS 916.20
-
-15
-
-814.911
-
 Art. 30
-
-Protection de l'équilibre écologique
 
 Surveillance de l’exportation au sens de la présente ordonnance
 
@@ -1198,7 +1229,14 @@ exiger que des indications et des informations inappropriées ou trompeuses
 soient supprimées.
 
 3 Si le fournisseur n’obtempère pas dans le délai imparti, l’OFEFP peut interdire la
+
 mise dans le commerce des organismes concernés.
+16
+
+Dissémination dans l'environnement
+
+814.911
+
 4 L’OFEFP informe les cantons des mesures ordonnées.
 
 Section 4
@@ -1207,18 +1245,16 @@ Lutte contre les organismes
 
 Art. 32
 1 Si des organismes nuisibles pour l’environnement, en particulier pour les animaux
+
 et les plantes, apparaissent, les cantons peuvent prendre les mesures requises pour
 les combattre et, dans la mesure où cela est nécessaire et se justifie, pour prévenir
 leur apparition.
 2 Les cantons informent l’OFEFP de l’apparition de tels organismes et des mesures
+
 prises pour les combattre.
 3 Les dispositions d’autres actes législatifs fédéraux réglant la lutte contre les orga-
 
 nismes nuisibles restent réservées.
-
-16
-
-Dissémination dans l'environnement
 
 Section 5
 
@@ -1228,14 +1264,12 @@ Art. 33
 
 Enquêtes
 
-814.911
-
 1 L’OFEFP effectue les enquêtes nécessaires pour évaluer la charge environnemen-
 
 tale liée à certains organismes, à certaines propriétés des organismes ou à un matériel génétique déterminé.
 2 Les résultats des enquêtes sont accessibles au public et peuvent être publiés dans
-
 leur intégralité ou sous forme d’extraits dans la mesure où ils ne sont pas confidentiels.
+
 Art. 34
 
 Confidentialité des informations
@@ -1248,6 +1282,7 @@ Elles désignent ces informations en cas de transmission à d’autres autorité
 
 réputé intérêt digne de protection, en particulier, le maintien du secret
 d’affaires et de fabrication.
+
 3 Quiconque présente une documentation aux autorités est tenu de:
 
 a.
@@ -1264,6 +1299,12 @@ lesquelles le maintien du secret est demandé, elle vérifie si l’intérêt au
 digne de protection. Si son évaluation diffère de celle du requérant, elle lui fait part
 de sa décision, après l’avoir entendu, en précisant les informations qu’elle ne reconnaît pas comme étant dignes de protection.
 5 Les informations suivantes ne sont en aucun cas confidentielles:
+
+17
+
+814.911
+
+Protection de l'équilibre écologique
 
 a.
 
@@ -1292,23 +1333,20 @@ f.
 le résumé de l’évaluation du risque, y compris l’évaluation des effets pathogènes et écologiques importants prévisibles et les bases scientifiques qui
 l’étayent.
 
-17
-
-814.911
-
 Art. 35
-
-Protection de l'équilibre écologique
 
 Registres
 
 1 L’OFEFP tient un registre de toutes les disséminations expérimentales autorisées.
 
-Ce registre indique si, quand, où, par qui et avec quoi la dissémination expérimentale a été effectuée.
+Ce registre indique si, quand, où, par qui et avec quoi la dissémination expérimentale
+a été effectuée.
 2 L’OFEFP tient en outre un registre des organismes génétiquement modifiés dont la
+
 mise dans le commerce a été autorisée. Les services fédéraux et cantonaux compétents pour l’exécution de la présente ordonnance lui communiquent les informations
 nécessaires.
 3 Le registre ne doit contenir aucune information confidentielle et il est accessible au
+
 public. Il peut être publié dans son intégralité ou sous forme d’extraits.
 
 Section 6
@@ -1319,9 +1357,9 @@ Art. 36
 
 Régime des émoluments
 
-1 Est tenu d’acquitter un émolument celui qui sollicite une prestation ou une déci-
+1 Est tenu d’acquitter un émolument celui qui sollicite une prestation ou une décision
 
-sion de l’OFEFP selon la présente ordonnance. Les débours sont calculés à part.
+de l’OFEFP selon la présente ordonnance. Les débours sont calculés à part.
 2 Si l’émolument requis pour une prestation est à la charge de plusieurs personnes,
 
 celles-ci en répondent solidairement.
@@ -1342,6 +1380,10 @@ l’autorisation et l’avis relatifs à la mise dans le commerce.
 
 2 Il fixe le montant des émoluments:
 
+18
+
+Dissémination dans l'environnement
+
 a.
 
 à l’heure pour les prestations pour lesquelles aucun taux n’a été fixé;
@@ -1350,28 +1392,24 @@ b.
 
 à la page pour des travaux d’écriture.
 
+814.911
+
 3 Pour l’examen de demandes de reconsidération, des émoluments allant jusqu’à
 
 50 % des taux fixés peuvent être perçus.
-4 Pour les prestations pour lesquelles aucun taux n’a été fixé, l’émolument est calculé en fonction du temps consacré.
+4 Pour les prestations pour lesquelles aucun taux n’a été fixé, l’émolument est cal-
 
+culé en fonction du temps consacré.
 Art. 38
 
 Débours
 
 Sont réputés débours les frais supplémentaires afférents à une prestation donnée,
 notamment:
-
-18
-
-Dissémination dans l'environnement
-
-814.911
-
 a.
 
 les honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des
-commissions extraparlementaires45;
+commissions extraparlementaires48;
 
 b.
 
@@ -1411,12 +1449,37 @@ Section 7
 Directives, formation et perfectionnement
 
 Art. 40
-1 L’OFEFP peut au besoin arrêter des directives concernant l’application de la présente ordonnance, notamment en ce qui concerne l’exécution et l’enregistrement du
+1 L’OFEFP peut au besoin arrêter des directives concernant l’application de la pré-
+
+sente ordonnance, notamment en ce qui concerne l’exécution et l’enregistrement du
 contrôle autonome, ainsi que le contenu et l’ampleur de l’information du preneur. Il
-entend préalablement l’OFSP, l’OVF, l’OFAG, l'Institut suisse des produits pharmaceutiques, la CFSB et les cantons.46
+entend préalablement l’OFSP, l’OVF, l’OFAG, l’Institut suisse des produits pharmaceutiques, la CFSB et les cantons.49
+
+48
+49
+
+RS 172.311
+Nouvelle teneur de la phrase selon le ch. II 9 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+
+19
+
+814.911
+
+Protection de l'équilibre écologique
+
 2 Il veille avec l’OFSP à ce que des réunions soient organisées périodiquement afin
+
 d’assurer la formation et le perfectionnement des personnes qui effectuent des tâches
 en vertu de la présente ordonnance.
+
+Chapitre 3a50
+
+Voies de droit
+
+Art. 40a
+Un recours peut être formé devant la commission de recours DETEC contre les décisions de l’OFEFP. Il en va de même pour les décisions prises en dernière instance
+cantonale ou par des tiers assumant des tâches d’exécution de l’OFEFP.
 
 Chapitre 4
 
@@ -1434,20 +1497,6 @@ jusqu’au 30 avril 2000.
 
 organismes génétiquement modifiés destinés à être utilisés dans
 l’environnement peuvent être exportés jusqu’au 31 octobre 2000 sans notification au
-
-45
-46
-
-RS 172.311
-Nouvelle teneur de la phrase selon le ch. II 9 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-
-19
-
-814.911
-
-Protection de l'équilibre écologique
-
 pays d’importation (art. 17). Une copie de la notification devra être remise à
 l’OFEFP après cette date.
 Art. 42
@@ -1456,11 +1505,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 1999.
 
+50
+
 20
 
-Dissémination dans l'environnement
+Introduit par le ch. I 2 de l’O du 19 nov. 2003 sur les modifications d’ordonnances dues à
+la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4793).
 
 814.911
+
+Dissémination dans l'environnement
 
 Annexe 1
 (art. 3, let. c)
@@ -1476,8 +1530,7 @@ leur incorporation dans un organisme hôte, dans lequel elles ne sont pas prése
 
 b.
 
-les techniques impliquant l’incorporation directe, dans un organisme, de
-matériel génétique produit à l’extérieur de l’organisme, notamment la microinjection, la macroinjection et le microencapsulage, l’électroporation ou
+les techniques impliquant l’incorporation directe, dans un organisme, de matériel génétique produit à l’extérieur de l’organisme, notamment la microinjection, la macroinjection et le microencapsulage, l’électroporation ou
 l’utilisation de microprojectiles;
 
 c.
@@ -1485,15 +1538,16 @@ c.
 les techniques de fusion cellulaire ou d’hybridation dans lesquelles des cellules présentant de nouvelles combinaisons de matériel génétique sont constituées par la fusion de deux ou plusieurs cellules au moyen de méthodes
 n’apparaissant pas naturellement.
 
-2 L’autoclonage d’organismes pathogènes est assimilé aux techniques de modification génétique. Il s’agit de la suppression de séquences de l’acide nucléique dans
-une cellule d’un organisme et de la réinsertion complète ou partielle de cet acide ou
-d’un équivalent synthétique – éventuellement après un traitement enzymatique ou
-mécanique – dans des cellules de la même espèce ou dans des cellules très voisines
-d’un point de vue phylogénétique et qui peuvent échanger entre elles du matériel
-génétique par des processus physiologiques naturels;
-3 Ne sont pas considérés comme des techniques de modification génétique l’autoclonage d’organismes non pathogènes ainsi que les techniques suivantes, lorsqu’elles ne sont pas liées à l’utilisation de molécules d’acide nucléique recombinant
-ou d’organismes génétiquement modifiés:
+2 L’autoclonage d’organismes pathogènes est assimilé aux techniques de modifica-
 
+tion génétique. Il s’agit de la suppression de séquences de l’acide nucléique dans une
+cellule d’un organisme et de la réinsertion complète ou partielle de cet acide ou d’un
+équivalent synthétique – éventuellement après un traitement enzymatique ou mécanique – dans des cellules de la même espèce ou dans des cellules très voisines d’un
+point de vue phylogénétique et qui peuvent échanger entre elles du matériel génétique par des processus physiologiques naturels;
+3 Ne sont pas considérés comme des techniques de modification génétique l’auto-
+
+clonage d’organismes non pathogènes ainsi que les techniques suivantes, lorsqu’elles ne sont pas liées à l’utilisation de molécules d’acide nucléique recombinant
+ou d’organismes génétiquement modifiés:
 a.
 
 la mutagenèse;
@@ -1504,8 +1558,7 @@ la fusion cellulaire et la fusion de protoplastes de microorganismes procaryotes
 
 c.
 
-la fusion cellulaire et la fusion de protoplastes de cellules eucaryotes, y
-compris la production d’hybridomes et la fusion de cellules végétales;
+la fusion cellulaire et la fusion de protoplastes de cellules eucaryotes, y compris la production d’hybridomes et la fusion de cellules végétales;
 
 d.
 
@@ -1533,7 +1586,7 @@ Critères
 Ne sont pas soumises à autorisation les disséminations expérimentales de microorganismes non génétiquement modifiés qui sont pathogènes pour les plantes, les
 champignons ou les lichens, lorsque ces microorganismes:
 
-47
+51
 
 22
 
@@ -1557,7 +1610,7 @@ espèces de plantes, de champignons ou de lichens figurant sur les listes rouges
 e.
 
 ne figurent pas dans la liste de l’annexe 1 de l’ordonnance du 5 mars 1962
-sur la protection des végétaux47;
+sur la protection des végétaux51;
 
 f.
 
@@ -1679,8 +1732,7 @@ Mesures de protection des travailleurs pendant la dissémination expérimentale
 
 35
 
-Techniques prévues pour l’inactivation des organismes à la fin de
-l’expérience
+Techniques prévues pour l’inactivation des organismes à la fin de l’expérience
 
 4
 
@@ -1993,8 +2045,9 @@ Détermination de la probabilité d’occurrence
 de dommages
 
 1 La probabilité d’occurrence de dommages pour l’homme ou l’environnement en
-cas d’utilisation des organismes dans l’environnement doit être déterminée. Il faut
-en particulier tenir compte:
+
+cas d’utilisation des organismes dans l’environnement doit être déterminée. Il faut en
+particulier tenir compte:
 
 28
 
@@ -2068,7 +2121,7 @@ Protection de l'équilibre écologique
 Annexe 5
 
 Modification du droit en vigueur
-1. L’ordonnance du 23 août 1989 concernant les produits immunobiologiques48 est
+1. L’ordonnance du 23 août 1989 concernant les produits immunobiologiques52 est
 modifiée comme suit:
 Art. 12, al. 2, let. m
 ...
@@ -2078,45 +2131,44 @@ Art. 14, al. 1
 ...
 Art. 15, al. 1bis
 ...
-2. L’ordonnance du 1er mars 1995 sur les denrées alimentaires49 est modifiée comme
+2. L’ordonnance du 1er mars 1995 sur les denrées alimentaires53 est modifiée comme
 suit:
 Art. 15, al. 2 à 4
 ...
-3. L’ordonnance du 7 décembre 1998 sur les semences50 est modifiée comme suit:
+3. L’ordonnance du 7 décembre 1998 sur les semences54 est modifiée comme suit:
 Art. 9a
 ...
 Art. 9b
 ...
 Art. 17, al. 4bis
 ...
-48
-49
-50
+52
+53
+54
 
 30
 
-[RO 1989 1797, 1993 963, 1996 2342 art. 17, 1999 2748 annexe ch. 1. RO 2001 3294
-ch. I 1]
+[RO 1989 1797, 1993 963, 1996 2342 art. 17, 1999 2748 annexe ch. 1. RO 2001 3294 ch.
+I 1]
 RS 817.02. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 916.151. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+RS 916.151. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 
 Dissémination dans l'environnement
 
 814.911
 
-4. L’ordonnance du 23 juin 1999 sur les produits phytosanitaires51 est modifiée
+4. L’ordonnance du 23 juin 1999 sur les produits phytosanitaires55 est modifiée
 comme suit:
 Art. 10, al. 2 à 4
 ...
-5. L’ordonnance du 26 janvier 1994 sur les engrais52 est modifiée comme suit:
+5. L’ordonnance du 26 janvier 1994 sur les engrais56 est modifiée comme suit:
 Art. 11, al. 1, let. c, et 3
 ...
 Art. 12a
 ...
 Art. 19, al. 1bis
 ...
-6. L’ordonnance du 26 mai 1999 sur les aliments pour animaux53 est modifiée
+6. L’ordonnance du 26 mai 1999 sur les aliments pour animaux57 est modifiée
 comme suit:
 Art. 6, al. 2, let. b, et 4
 ...
@@ -2125,24 +2177,22 @@ Art. 17, al. 3
 Art. 18, al. 2
 ...
 7. L’ordonnance du 27 juin 1995 concernant les produits immunobiologiques pour
-usage vétérinaire54 est modifiée comme suit:
+usage vétérinaire58 est modifiée comme suit:
 Art. 11, al. 2, let. l
 ...
-51
-52
-53
-54
+55
+56
+57
+58
 
 RS 916.161. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 [RO 1994 700, 1999 303 ch. I 14. RO 2001 522 art. 33]
-RS 916.307. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+RS 916.307. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 [RO 1995 3805, 1999 2748 annexe 5 ch. 7. RO 2001 3294 ch. I 3]
 
 31
 
 814.911
-
 Art. 12, al. 1bis
 ...
 Art. 13, al. 1, 2e phrase
