@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)"
 short: "UVG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20040101-de-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20040201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.20
 
 (UVG)
-vom 20. März 1981 (Stand am 4. November 2003)
+vom 20. März 1981 (Stand am 20. Januar 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34bis der Bundesverfassung1,2
@@ -1239,9 +1239,19 @@ beschäftigen;
 
 sechs Jahren. Er berücksichtigt dabei die Landesteile und die Berufsarten; vor der
 Wahl der Vertreter der Arbeitnehmer und der Arbeitgeber hört er deren Verbände
-an.
+an. Für das Honorar der Mitglieder des Verwaltungsrates und die weiteren mit
+diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des
+Bundespersonalgesetzes vom 24. März 200076 sinngemäss.77
 3 Der Verwaltungsrat konstituiert sich selbst und wählt seine Ausschüsse.
 4 Der Verwaltungsrat hat insbesondere folgende Aufgaben:
+
+76
+77
+
+78
+79
+
+20
 
 a.
 
@@ -1250,7 +1260,7 @@ er erlässt die Reglemente über die Organisation der SUVA und über die Stellun
 b.
 
 er unterbreitet dem Bundesrat Vorschläge über den Bestand und die Wahl
-der Direktion;76
+der Direktion;78
 
 c.
 
@@ -1274,7 +1284,20 @@ er stellt die Prämientarife auf;
 
 h.
 
-... 77
+... 79
+
+SR 172.220.1
+Letzter Satz eingefügt durch Ziff. I 5 des BG vom 20. Juni 2003 über die Entlöhnung und
+weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
+von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297
+300; BBl 2002 7496 7514).
+Eingefügt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+Aufgehoben durch Anhang Ziff. 38 des BG vom 4. Okt. 1991 (AS 1992 288;
+BBl 1991 II 465).
+
+832.20
+
+UVG
 
 i.
 
@@ -1283,20 +1306,6 @@ er beaufsichtigt den Betrieb der SUVA.
 5 Der Verwaltungsrat legt seine weiteren Befugnisse im Reglement über die Organi-
 
 sation der SUVA fest.
-
-76
-77
-
-20
-
-Eingefügt von der Redaktionskommission der BVers [Art. 58 Abs. 1 ParlG – SR 171.10].
-Aufgehoben durch Anhang Ziff. 38 des BG vom 4. Okt. 1991 (AS 1992 288;
-BBl 1991 II 465).
-
-832.20
-
-UVG
-
 Art. 64
 
 Direktion
@@ -1304,8 +1313,10 @@ Direktion
 1 Die Direktion wird vom Bundesrat auf den unverbindlichen Vorschlag des Ver-
 
 waltungsrates für sechs Jahre gewählt; die Amtsdauer beginnt drei Jahre nach jener
-des Verwaltungsrates.78
+des Verwaltungsrates.80
 2 Die Direktion leitet und verwaltet die SUVA und vertritt sie nach aussen.
+3 Für den Lohn und die weiteren Vertragsbedingungen gilt Artikel 6a Absätze 1–5
+des Bundespersonalgesetzes vom 24. März 200081 sinngemäss.82
 
 Art. 65
 
@@ -1319,10 +1330,17 @@ Tätigkeitsbereich
 1 Bei der SUVA sind die Arbeitnehmer folgender Betriebe und Verwaltungen obli-
 
 gatorisch versichert:
+
+80
+81
+82
+
+83
+
 a.
 
 industrielle Betriebe nach Artikel 5 des Arbeitsgesetzes vom 13. März
-196479;
+196483;
 
 b.
 
@@ -1359,6 +1377,19 @@ Menge lagern;
 i.
 
 Schlachthäuser mit maschinellen Einrichtungen;
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+SR 172.220.1
+Eingefügt durch Ziff. I 5 des BG vom 20. Juni 2003 über die Entlöhnung und weitere
+Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe von
+Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297 300;
+BBl 2002 7496 7514).
+SR 822.11
+
+21
+
+832.20
+
+Unfallversicherung
 
 k.
 
@@ -1370,10 +1401,6 @@ Betriebe der Elektrizitäts-, Gas- und Wasserversorgung sowie der Kehrichtbeseit
 
 m. Betriebe für technische Vorbereitung, Leitung oder Überwachung von
 Arbeiten nach den Buchstaben b–l;
-
-78
-79
-
 n.
 
 Lehr- und Invalidenwerkstätten;
@@ -1386,15 +1413,7 @@ p.
 
 Bundesverwaltung, Bundesbetriebe und Bundesanstalten;
 
-Berichtigt von der Redaktionskommission der BVers [Art. 58 Abs. 1 ParlG – SR 171.10].
-SR 822.11
-
-21
-
-832.20
 q.
-
-Unfallversicherung
 
 Zweige öffentlicher Verwaltungen von Kantonen, Gemeinden und öffentlich-rechtlicher Körperschaften, die Arbeiten nach den Buchstaben b–m ausführen.
 
@@ -1430,7 +1449,18 @@ sind.
 nehmer sowie für mitarbeitende Familienglieder solcher Arbeitgeber die freiwillige
 Versicherung (Art. 4 und 5) durch. Der Bundesrat kann die SUVA ermächtigen,
 auch Selbständigerwerbende aus gleichartigen Berufszweigen, die keine Arbeitnehmer beschäftigen, zu versichern.
-Art. 6780
+Art. 6784
+
+84
+
+22
+
+Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den
+Allgemeinen Teil des Sozialversicherungsrechts (SR 830.1).
+
+832.20
+
+UVG
 
 3. Abschnitt: Andere Versicherer
 Art. 68
@@ -1440,35 +1470,24 @@ Art und Registereintragung
 1 Personen, für deren Versicherung nicht die SUVA zuständig ist, werden nach die-
 
 sem Gesetz gegen Unfall versichert durch:
-
-80
-81
-
-22
-
 a.
 
 private Versicherungseinrichtungen, die dem Versicherungsaufsichtsgesetz
-vom 23. Juni 197881 unterstehen;
+vom 23. Juni 197885 unterstehen;
 
 b.
 
 öffentliche Unfallversicherungskassen;
 
-Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den
-Allgemeinen Teil des Sozialversicherungsrechts (SR 830.1).
-SR 961.01
+c.86
 
-832.20
-
-UVG
-
-c.82 Krankenkassen im Sinne des Bundesgesetzes vom 18. März 199483 über die
+Krankenkassen im Sinne des Bundesgesetzes vom 18. März 199487 über die
 Krankenversicherung.
+
 2 Die Versicherer, die sich an der Durchführung der obligatorischen Unfallversiche-
 
 rung beteiligen wollen, haben sich in ein vom Bundesamt für Sozialversicherung
-geführtes Register einzutragen. Das Register ist öffentlich.84
+geführtes Register einzutragen. Das Register ist öffentlich.88
 Art. 69
 
 Wahl des Versicherers
@@ -1487,32 +1506,23 @@ tens den in diesem Gesetz vorgeschriebenen Versicherungsschutz gewähren.
 
 der Sachschäden, der Reise-, Transport- und Rettungskosten sowie des Taggeldes
 durchführen. Sie haben mit dem Versicherer, der die übrigen Leistungen erbringt,
-die gegenseitige Zusammenarbeit zu vereinbaren.85
-Art. 7186
+die gegenseitige Zusammenarbeit zu vereinbaren.89
+Art. 7190
 
 Eingeschränkte Steuerfreiheit
 
-In Abweichung von Artikel 80 Absatz 1 ATSG87 können Versicherer nur Zuweisungen an die technischen Reserven, soweit sie ausschliesslich der Sicherstellung von
+In Abweichung von Artikel 80 Absatz 1 ATSG91 können Versicherer nur Zuweisungen an die technischen Reserven, soweit sie ausschliesslich der Sicherstellung von
 Ansprüchen nach diesem Gesetz dienen, bei den direkten Steuern des Bundes, der
 Kantone und der Gemeinden steuerfrei zurückstellen.
-
-4. Abschnitt: Ersatzkasse
-Art. 72
-
-Errichtung
-
-1 Die Versicherer nach Artikel 68 errichten in Form einer Stiftung eine Ersatzkasse.
-
-Der Stiftungsrat ist paritätisch aus Vertretern der Versicherer und der Arbeitgeberund Arbeitnehmerorganisationen zusammenzusetzen. Die Stiftungsurkunde und die
-Reglemente bedürfen der Genehmigung des Bundesrates.
-
-82
-83
-84
 85
 86
 87
+88
+89
+90
+91
 
+SR 961.01
 Fassung gemäss Anhang Ziff. 4 des BG über die Krankenversicherung, in Kraft seit
 1. Jan. 1996 (SR 832.10, 832.101 Art. 1 Abs. 1).
 SR 832.10
@@ -1530,13 +1540,22 @@ SR 830.1
 
 Unfallversicherung
 
+4. Abschnitt: Ersatzkasse
+Art. 72
+
+Errichtung
+
+1 Die Versicherer nach Artikel 68 errichten in Form einer Stiftung eine Ersatzkasse.
+
+Der Stiftungsrat ist paritätisch aus Vertretern der Versicherer und der Arbeitgeberund Arbeitnehmerorganisationen zusammenzusetzen. Die Stiftungsurkunde und die
+Reglemente bedürfen der Genehmigung des Bundesrates.
 2 Diese Versicherer haben der Ersatzkasse einen Anteil der Prämieneinnahmen aus
 
 der Unfallversicherung zu überweisen. Der Anteil wird so bemessen, dass die Ersatzkasse alle Aufwendungen, die nicht durch Direkteinnahmen gedeckt sind, finanzieren und für Dauerverpflichtungen angemessene Reserven bestellen kann.
 3 Kommt die Gründung der Ersatzkasse nicht zustande, so nimmt sie der Bundesrat
 
 vor. Wenn sich die Versicherer über den Betrieb der Kasse nicht einigen können, so
-erlässt der Bundesrat die notwendigen Vorschriften.88
+erlässt der Bundesrat die notwendigen Vorschriften.92
 Art. 73
 
 Tätigkeitsbereich
@@ -1554,32 +1573,20 @@ nicht versichert haben, einem Versicherer zuweisen.
 3 Der Bundesrat kann der Ersatzkasse auch Aufgaben übertragen, die nicht in den
 
 Tätigkeitsbereich der andern Versicherer fallen.
-Art. 7489
+Art. 7493
 
 5. Abschnitt: Gemeinsame Vorschriften
-Art. 7590
+Art. 7594
 
 Wahlrecht der öffentlichen Verwaltungen
 
 1 Kantone, Bezirke, Kreise, Gemeinden und andere öffentlich-rechtliche Körper-
 
 schaften können für die Versicherung ihres Personals, das nicht bereits bei der
-SUVA versichert ist, innert einer vom Bundesrat festzusetzenden Frist zwischen der
-SUVA und einem Versicherer nach Artikel 68 wählen.
-2 Verwaltungen und Betriebe, die eine Einheit bilden, werden beim gleichen Ver-
 
-sicherer versichert.
-Art. 76
-
-Wechsel des Versicherers
-
-1 Der Bundesrat prüft auf das Ende einer fünfjährigen Periode von sich aus oder auf
-
-gemeinsames Begehren der Arbeitgeber- und Arbeitnehmerorganisationen und nach
-Anhören der bisher zuständigen Versicherer, ob eine Änderung der Zuteilung
-88
-89
-90
+92
+93
+94
 
 24
 
@@ -1594,6 +1601,19 @@ BG über die Unfallversicherung (SR 832.201).
 
 UVG
 
+SUVA versichert ist, innert einer vom Bundesrat festzusetzenden Frist zwischen der
+SUVA und einem Versicherer nach Artikel 68 wählen.
+2 Verwaltungen und Betriebe, die eine Einheit bilden, werden beim gleichen Ver-
+
+sicherer versichert.
+Art. 76
+
+Wechsel des Versicherers
+
+1 Der Bundesrat prüft auf das Ende einer fünfjährigen Periode von sich aus oder auf
+
+gemeinsames Begehren der Arbeitgeber- und Arbeitnehmerorganisationen und nach
+Anhören der bisher zuständigen Versicherer, ob eine Änderung der Zuteilung
 bestimmter Betriebs- oder Berufskategorien zur SUVA oder zu den Versicherern
 nach Artikel 68 angezeigt ist.
 2 Eine Neuzuteilung wird frühestens zwei Jahre nach dem Inkrafttreten der entspre-
@@ -1631,32 +1651,21 @@ d.
 
 bei Berufskrankheiten, die in mehreren, bei verschiedenen Versicherern versicherten Betrieben verursacht wurden.
 
-Art. 7891
-Art. 78a92
+Art. 7895
+Art. 78a96
 
 Streitigkeiten
 
 Bei geldwerten Streitigkeiten zwischen Versicherern erlässt das Bundesamt für
 Sozialversicherung eine Verfügung.
-
-2. Kapitel: Aufsicht
-Art. 79
-
-Aufgaben des Bundes
-
-1 Die Aufsichtsbehörden (Art. 76 ATSG93) sorgen für eine einheitliche Rechtsan-
-
-wendung. Sie können dazu von den Versicherern Auskünfte einfordern. Sie ergreifen Massnahmen zur Behebung von Mängeln und sorgen namentlich für die Führung von einheitlichen Statistiken, die insbesondere der Beschaffung versicherungs91
-92
-
-93
+95
+96
 
 Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den
 Allgemeinen Teil des Sozialversicherungsrechts (SR 830.1).
 Eingefügt durch Anhang Ziff. 21 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit
 1. Jan. 1994 (SR 173.51).
-SR 830.1
 
 25
 
@@ -1664,12 +1673,19 @@ SR 830.1
 
 Unfallversicherung
 
-technischer Grundlagen, der Prämienbemessung und der Verhütung von Unfällen
-und Berufskrankheiten dienen.94
+2. Kapitel: Aufsicht
+Art. 79
+
+Aufgaben des Bundes
+
+1 Die Aufsichtsbehörden (Art. 76 ATSG97) sorgen für eine einheitliche Rechtsan-
+
+wendung. Sie können dazu von den Versicherern Auskünfte einfordern. Sie ergreifen Massnahmen zur Behebung von Mängeln und sorgen namentlich für die Führung von einheitlichen Statistiken, die insbesondere der Beschaffung versicherungstechnischer Grundlagen, der Prämienbemessung und der Verhütung von Unfällen
+und Berufskrankheiten dienen.98
 2 Versicherer nach Artikel 68 können im Falle von schwerer Missachtung der ge-
 
 setzlichen Vorschriften von der Durchführung der obligatorischen Unfallversicherung ausgeschlossen werden.
-3 Die Ersatzkasse untersteht auch der Stiftungsaufsicht des Bundes (Art. 84 ZGB95).
+3 Die Ersatzkasse untersteht auch der Stiftungsaufsicht des Bundes (Art. 84 ZGB99).
 4 Besondere Bestimmungen über die Beaufsichtigung der Versicherer bleiben vor-
 
 behalten.
@@ -1686,10 +1702,27 @@ Sechster Titel: Unfallverhütung
 Art. 81
 1 Die Vorschriften über die Verhütung von Berufsunfällen und Berufskrankheiten
 
-gelten für alle Betriebe, die in der Schweiz Arbeitnehmer beschäftigen.96
+gelten für alle Betriebe, die in der Schweiz Arbeitnehmer beschäftigen.100
 2 Der Bundesrat kann die Anwendung dieser Vorschriften für bestimmte Betriebs-
 
 oder Arbeitnehmerkategorien einschränken oder ausschliessen.
+
+97
+98
+
+SR 830.1
+Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+99
+SR 210
+100 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3136 3137; BBl 1993 I 805).
+
+26
+
+832.20
+
+UVG
 
 2. Abschnitt: Pflichten der Arbeitgeber und Arbeitnehmer
 Art. 82
@@ -1704,23 +1737,6 @@ sind.
 2 Der Arbeitgeber hat die Arbeitnehmer bei der Verhütung von Berufsunfällen und
 
 Berufskrankheiten zur Mitwirkung heranzuziehen.
-
-94
-95
-96
-
-26
-
-Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 210
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3136 3137; BBl 1993 I 805).
-
-832.20
-
-UVG
-
 3 Die Arbeitnehmer sind verpflichtet, den Arbeitgeber in der Durchführung der Vor-
 
 schriften über die Verhütung von Berufsunfällen und Berufskrankheiten zu unterstützen. Sie müssen insbesondere persönliche Schutzausrüstungen benützen, die
@@ -1752,6 +1768,12 @@ Berufskrankheiten durch bestimmte Arbeiten besonders gefährdet sind, von diesen
 Arbeiten ausschliessen. Der Bundesrat ordnet die Entschädigung für Versicherte, die
 durch den Ausschluss von ihrer bisherigen Arbeit im Fortkommen erheblich beeinträchtigt sind und keinen Anspruch auf andere Versicherungsleistungen haben.
 
+27
+
+832.20
+
+Unfallversicherung
+
 3. Abschnitt: Durchführung
 Art. 85
 
@@ -1759,28 +1781,16 @@ Zuständigkeit und Koordination
 
 1 Die
 
-Durchführungsorgane des Arbeitsgesetzes vom 13. März 196497 und die
+Durchführungsorgane des Arbeitsgesetzes vom 13. März 1964101 und die
 SUVA vollziehen die Bestimmungen über die Verhütung von Berufsunfällen und
 Berufskrankheiten. Der Bundesrat regelt die Zuständigkeit und die Zusammenarbeit
 der Durchführungsorgane. Er berücksichtigt ihre sachlichen, fachlichen und personellen Möglichkeiten.
+
 2 Der Bundesrat bestellt eine Koordinationskommission von neun bis elf Mitgliedern
 
 und wählt einen Vertreter der SUVA zum Vorsitzenden. Die Kommission setzt sich
 je zur Hälfte aus Vertretern der Versicherer und der Durchführungsorgane des
-Arbeitsgesetzes zusammen.98
-97
-98
-
-SR 822.11
-Siehe auch Art. 5 der V vom 20. Sept. 1982 über die Inkraftsetzung und Einführung des
-BG über die Unfallversicherung (SR 832.201).
-
-27
-
-832.20
-
-Unfallversicherung
-
+Arbeitsgesetzes zusammen.102
 3 Die Koordinationskommission stimmt die einzelnen Durchführungsbereiche auf-
 
 einander ab, soweit der Bundesrat hierüber keine Bestimmungen erlassen hat; sie
@@ -1791,9 +1801,9 @@ abzuschliessen.
 4 Die Beschlüsse der Koordinationskommission sind für die Versicherer und die
 
 Durchführungsorgane des Arbeitsgesetzes verbindlich.
-5 Der Bundesrat übt die Aufsicht (Art. 76 ATSG99) über die Tätigkeit der Koordina-
+5 Der Bundesrat übt die Aufsicht (Art. 76 ATSG103) über die Tätigkeit der Koordina-
 
-tionskommission aus.100
+tionskommission aus.104
 Art. 86
 
 Verwaltungszwang
@@ -1809,6 +1819,22 @@ Behörde die Benützung von Räumen oder Einrichtungen und schliesst in besonder
 schweren Fällen den Betrieb bis zur Behebung des sicherheitswidrigen Zustandes;
 sie kann die Beschlagnahme von Stoffen und Gegenständen verfügen.
 
+101
+102
+
+SR 822.11
+Siehe auch Art. 5 der V vom 20. Sept. 1982 über die Inkraftsetzung und Einführung des
+BG über die Unfallversicherung (SR 832.201).
+103 SR 830.1
+104 Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+
+28
+
+832.20
+
+UVG
+
 4. Abschnitt: Prämienzuschlag
 Art. 87
 1 Der Bundesrat setzt auf Antrag der Koordinationskommission einen Prämienzu-
@@ -1823,19 +1849,6 @@ des Bundesrates.
 
 organen aus der Tätigkeit zur Verhütung von Berufsunfällen und Berufskrankheiten
 entstehen. Der Bundesrat ordnet die Einzelheiten.
-
-99
-100
-
-28
-
-SR 830.1
-Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-
-832.20
-
-UVG
 
 2. Kapitel: Verhütung von Nichtberufsunfällen
 Art. 88
@@ -1877,6 +1890,13 @@ c.
 die freiwillige Versicherung (Art. 4 und 5).
 
 3 Die Finanzierung jedes dieser Zweige hat selbsttragend zu sein.
+
+29
+
+832.20
+
+Unfallversicherung
+
 4 Rechnungsjahr ist das Kalenderjahr.
 
 Art. 90
@@ -1899,12 +1919,6 @@ ausreichen, nach dem Ausgabenumlageverfahren finanziert.
 Ausgleich von Schwankungen der Betriebsergebnisse sind Reserven zu
 bestellen. Der Bundesrat erlässt Richtlinien.
 
-29
-
-832.20
-
-Unfallversicherung
-
 2. Kapitel: Prämien
 Art. 91
 
@@ -1921,7 +1935,7 @@ bleiben vorbehalten.
 
 Arbeitnehmers vom Lohn ab. Dieser Abzug darf für den auf eine Lohnperiode entfallenden Prämienbetrag nur am Lohnbetrag dieser oder der unmittelbar nachfolgenden Periode stattfinden. Jede abweichende Abrede zuungunsten der Versicherten
 ist ungültig.
-Art. 92101
+Art. 92105
 
 Festsetzung der Prämien
 
@@ -1934,6 +1948,17 @@ Absatz 2 bleiben vorbehalten.
 2 Für die Bemessung der Prämien in der Berufsunfallversicherung werden die Be-
 
 triebe nach ihrer Art und ihren Verhältnissen in Klassen des Prämientarifs und
+105
+
+30
+
+Siehe auch Art. 7 der V vom 20. Sept. 1982 über die Inkraftsetzung und Einführung des
+BG über die Unfallversicherung (SR 832.201).
+
+832.20
+
+UVG
+
 innerhalb dieser in Stufen eingereiht; dabei werden insbesondere Unfallgefahr und
 Stand der Unfallverhütung berücksichtigt. Die Arbeitnehmer eines Betriebes können
 nach einzelnen Gruppen verschiedenen Klassen und Stufen zugeteilt werden.
@@ -1950,23 +1975,11 @@ gegebenenfalls rückwirkend.
 
 trag von Betriebsinhabern die Zuteilung bestimmter Betriebe zu den Klassen und
 Stufen des Prämientarifs jeweils auf den Beginn des Rechnungsjahres ändern.
-
-101
-
-30
-
-Siehe auch Art. 7 der V vom 20. Sept. 1982 über die Inkraftsetzung und Einführung des
-BG über die Unfallversicherung (SR 832.201).
-
-832.20
-
-UVG
-
 6 Für
 
 die Bemessung der Prämien in der Nichtberufsunfallversicherung können
 Tarifklassen gebildet werden. Die Prämien dürfen nicht nach dem Geschlecht der
-versicherten Personen abgestuft werden.102
+versicherten Personen abgestuft werden.106
 
 7 Der Bundesrat kann Höchstansätze für die Prämienzuschläge nach Absatz 1 fest-
 
@@ -1994,6 +2007,17 @@ die Prämien in halbjährlichen oder vierteljährlichen Raten bezahlen.
 mienbeträge aufgrund der wirklichen Lohnsummen. Wenn die Lohnaufzeichnungen
 keine sichere Auskunft geben, so werden der Prämienberechnung andere Erhebungen zugrunde gelegt, und der Arbeitgeber verliert das Recht, die festgesetzten Prämien zu beanstanden. Ein Mehr- oder Minderbetrag gegenüber den geschätzten
 Prämienbeträgen wird nachträglich erhoben, zurückerstattet oder verrechnet. Nachforderungen sind binnen Monatsfrist nach Rechnungsstellung zu begleichen.
+106
+
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3136 3137; BBl 1993 I 805).
+
+31
+
+832.20
+
+Unfallversicherung
+
 5 Der Bundesrat erlässt Bestimmungen über die Zuschläge bei ratenweiser Zahlung
 
 und bei Nichteinhaltung der Zahlungsfrist, über die Lohnaufzeichnungen, deren
@@ -2006,18 +2030,7 @@ sowie weitere Aufgaben im Rahmen der obligatorischen Unfallversicherung gegen
 Entschädigung übertragen.
 7 Er kann für Kleinbetriebe und Haushalte abweichende Bestimmungen erlassen.
 
-102
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3136 3137; BBl 1993 I 805).
-
-31
-
-832.20
-
-Unfallversicherung
-
-Art. 94103
+Art. 94107
 Art. 95
 
 Ersatzprämien
@@ -2038,15 +2051,27 @@ Ersatzprämien.
 
 Achter Titel: Verschiedene Bestimmungen
 1. Kapitel:
-Datenbearbeitung und -bekanntgabe, Amts- und Verwaltungshilfe104
-Art. 96105
+Datenbearbeitung und -bekanntgabe, Amts- und Verwaltungshilfe108
+Art. 96109
 
 Bearbeiten von Personendaten
 
 Die mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz
 übertragenen Aufgaben zu erfüllen, namentlich um:
+107
 
-103
+Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den
+Allgemeinen Teil des Sozialversicherungsrechts (SR 830.1).
+108 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453 3471; BBl 2002 803).
+109 Ursprünglich Art. 97a. Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit
+1. Jan. 2001 (AS 2000 2760; BBl 2000 255).
+
+32
+
+832.20
+
+UVG
 
 a.
 
@@ -2072,38 +2097,24 @@ f.
 
 Statistiken zu führen.
 
-Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den
-Allgemeinen Teil des Sozialversicherungsrechts (SR 830.1).
-104 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453 3471; BBl 2002 803).
-105 Ursprünglich Art. 97a. Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit
-1. Jan. 2001 (AS 2000 2760; BBl 2000 255).
-
-32
-
-832.20
-
-UVG
-
-Art. 97106
+Art. 97110
 
 Datenbekanntgabe
 
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit
 
 der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung
-dieses Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG107 bekannt
+dieses Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG111 bekannt
 geben:
 
-106
-107
-108
-109
 110
 111
 112
 113
 114
+115
+116
+117
 
 a.
 
@@ -2118,28 +2129,44 @@ Artikel 32 Absatz 2 ATSG eine Pflicht zur Bekanntgabe aus einem Bundesgesetz erg
 
 c.
 
-den für die Erhebung der Quellensteuer zuständigen Behörden, nach den Artikeln 88 und 100 des Bundesgesetzes vom 14. Dezember 1990108 über die
+den für die Erhebung der Quellensteuer zuständigen Behörden, nach den Artikeln 88 und 100 des Bundesgesetzes vom 14. Dezember 1990112 über die
 direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
 
 d.
 
-den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959109 über
+den mit der Durchführung des Bundesgesetzes vom 12. Juni 1959113 über
 den Wehrpflichtersatz betrauten Behörden, nach Artikel 24 des genannten
 Gesetzes;
 
 e.
 
 den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom
-9. Oktober 1992110;
+9. Oktober 1992114;
 
 f.
 
-den Vollzugsorganen des Bundesgesetzes vom 19. März 1976111 über die
+den Vollzugsorganen des Bundesgesetzes vom 19. März 1976115 über die
 Sicherheit von technischen Einrichtungen und Geräten, des Giftgesetzes
-vom 21. März 1969112, des Umweltschutzgesetzes vom 7. Oktober 1983113
-sowie der Strahlenschutzverordnung vom 22. Juni 1994114, wenn die Daten
-für die Erfüllung der ihnen nach diesen Erlassen übertragenen Aufgaben erforderlich sind;
+vom 21. März 1969116, des Umweltschutzgesetzes vom 7. Oktober 1983117
 
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453 3471; BBl 2002 803).
+SR 830.1
+SR 642.11
+SR 661
+SR 431.01
+SR 819.1
+SR 813.0
+SR 814.01
+
+33
+
+832.20
+
+Unfallversicherung
+
+sowie der Strahlenschutzverordnung vom 22. Juni 1994118, wenn die Daten
+für die Erfüllung der ihnen nach diesen Erlassen übertragenen Aufgaben erforderlich sind;
 g.
 
 der nach Artikel 88 Absatz 1 mit der Förderung der Verhütung von Nichtberufsunfällen betrauten Institution, wenn die Daten für die Wahrnehmung
@@ -2153,41 +2180,18 @@ eines Verbrechens die Datenbekanntgabe erfordert;
 i.
 
 im Einzelfall und auf schriftlich begründetes Gesuch hin:
-
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453 3471; BBl 2002 803).
-SR 830.1
-SR 642.11
-SR 661
-SR 431.01
-SR 819.1
-SR 813.0
-SR 814.01
-SR 814.501
-
-33
-
-832.20
-
-Unfallversicherung
-
-1.
-2.
-3.
-4.
-
-Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung
+1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung
 oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
-Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder
+2. Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder
 erbrechtlichen Streitfalles erforderlich sind,
-Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die
+3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die
 Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
-Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889115 über Schuldbetreibung und Konkurs.
+4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des Bundesgesetzes vom 11. April 1889119 über Schuldbetreibung und Konkurs.
 
 2 Daten dürfen in Abweichung von Artikel 33 ATSG auch der zuständigen Steuer-
 
 behörde im Rahmen des Meldeverfahrens nach Artikel 19 des Bundesgesetzes vom
-13. Oktober 1965116 über die Verrechnungssteuer bekannt gegeben werden.
+13. Oktober 1965120 über die Verrechnungssteuer bekannt gegeben werden.
 3 Personendaten, die sich auf einen Unfall oder auf eine Berufskrankheit beziehen,
 
 dürfen in Abweichung von Artikel 33 ATSG ausnahmsweise Dritten bekannt gegeben werden, wenn es die Abwendung einer Gefahr für Leben oder Gesundheit
@@ -2209,6 +2213,21 @@ in jedem Fall zu informieren.
 6 In den übrigen Fällen dürfen Daten in Abweichung von Artikel 33 ATSG an Dritte
 
 wie folgt bekannt gegeben werden:
+
+118
+119
+120
+
+34
+
+SR 814.501
+SR 281.1
+SR 642.21
+
+UVG
+
+832.20
+
 a.
 
 nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
@@ -2225,18 +2244,6 @@ den Zweck erforderlich sind.
 8 Der Bundesrat regelt die Modalitäten der Bekanntgabe und die Information der
 
 betroffenen Person.
-115
-116
-
-34
-
-SR 281.1
-SR 642.21
-
-832.20
-
-UVG
-
 9 Die Daten werden in der Regel schriftlich und kostenlos bekannt gegeben. Der
 
 Bundesrat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige
@@ -2244,7 +2251,7 @@ Arbeiten erforderlich sind.
 10 Hat ein Arbeitnehmer oder eine Arbeitnehmerin den Organen nach Artikel 85
 Absatz 1 oder den Spezialisten oder Spezialistinnen der Arbeitssicherheit betriebliche oder persönliche Angelegenheiten vertraulich mitgeteilt, so ist das Stillschweigen hinsichtlich der Person des Arbeitnehmers oder der Arbeitnehmerin auch gegenüber dem Arbeitgeber zu wahren.
 
-Art. 98117
+Art. 98121
 
 Besondere Amts- und Verwaltungshilfe
 
@@ -2254,38 +2261,73 @@ geben den mit der Durchführung dieses Gesetzes betrauten Organen auf schriftlic
 und begründete Anfrage im Einzelfall kostenlos diejenigen Daten bekannt, die
 erforderlich sind für die Verhütung von Unfällen und Berufskrankheiten.
 
-2. Kapitel: Vollstreckung und Haftung118
-Art. 99119
+2. Kapitel: Vollstreckung und Haftung122
+Art. 99123
 
 Vollstreckung von Prämienrechnungen
 
 Die auf rechtskräftigen Verfügungen beruhenden Prämienrechnungen werden nach
-Artikel 54 ATSG120 vollstreckbar.
-Art. 100121
+Artikel 54 ATSG124 vollstreckbar.
+
+121
+
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453 3471; BBl 2002 803).
+122 Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453 3471; BBl 2002 803).
+123 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453 3471; BBl 2002 803).
+124 SR 830.1
+
+35
+
+832.20
+Art. 100125
+
+Unfallversicherung
 
 Haftung für Schäden
 
-Ersatzforderungen nach Artikel 78 ATSG122 sind beim Versicherer geltend zu
+Ersatzforderungen nach Artikel 78 ATSG126 sind beim Versicherer geltend zu
 machen; dieser entscheidet darüber durch Verfügung.
-Art. 101123
-Art. 102124
+Art. 101127
+Art. 102128
+Art. 102a129
 
-117
-118
-119
-120
-121
-122
-123
-124
+3. Kapitel: Verhältnis zu anderen Sozialversicherungszweigen130
+Art. 103131
 
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453 3471; BBl 2002 803).
-Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453 3471; BBl 2002 803).
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453 3471; BBl 2002 803).
-SR 830.1
+Militärversicherung
+
+1 Hat ein Versicherter Anspruch auf Leistungen der Militärversicherung und der
+
+Unfallversicherung, so werden Renten, Integritäts- und Hilflosenentschädigungen
+sowie – in Abweichung von Artikel 65 Buchstabe a ATSG132 – die Bestattungsentschädigung von jedem Versicherer nach seinem Anteil am Gesamtschaden erbracht.
+Für alle übrigen Leistungen kommt ausschliesslich jener Versicherer auf, der nach
+der anwendbaren Gesetzgebung unmittelbar leistungspflichtig ist.
+2 Der Bundesrat kann Ausnahmen vorsehen und besondere Bestimmungen über die
+
+Leistungspflicht bei Rückfällen, Schädigungen paariger Organe und Fällen von
+Staublungen erlassen. Er kann die Koordination des Taggeldes regeln.
+Art. 104133
+
+Übrige Sozialversicherungen
+
+Der Bundesrat kann die Koordination des Taggeldes zu den übrigen Sozialversicherungen regeln.
+
+125
+126
+127
+128
+129
+
+130
+131
+132
+133
+
+36
+
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3453 3471; BBl 2002 803).
 SR 830.1
@@ -2293,57 +2335,6 @@ Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3453;
 BBl 2002 803).
 Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den
 Allgemeinen Teil des Sozialversicherungsrechts (SR 830.1).
-
-35
-
-832.20
-
-Unfallversicherung
-
-Art. 102a125
-
-3. Kapitel: Verhältnis zu anderen Sozialversicherungszweigen126
-Art. 103127
-
-Militärversicherung
-
-1 Hat ein Versicherter Anspruch auf Leistungen der Militärversicherung und der
-
-Unfallversicherung, so werden Renten, Integritäts- und Hilflosenentschädigungen
-sowie – in Abweichung von Artikel 65 Buchstabe a ATSG128 – die Bestattungsentschädigung von jedem Versicherer nach seinem Anteil am Gesamtschaden erbracht.
-Für alle übrigen Leistungen kommt ausschliesslich jener Versicherer auf, der nach
-der anwendbaren Gesetzgebung unmittelbar leistungspflichtig ist.
-2 Der Bundesrat kann Ausnahmen vorsehen und besondere Bestimmungen über die
-
-Leistungspflicht bei Rückfällen, Schädigungen paariger Organe und Fällen von
-Staublungen erlassen. Er kann die Koordination des Taggeldes regeln.
-Art. 104129
-
-Übrige Sozialversicherungen
-
-Der Bundesrat kann die Koordination des Taggeldes zu den übrigen Sozialversicherungen regeln.
-
-Neunter Titel: Rechtspflege- und Strafbestimmungen
-1. Kapitel: Sonderbestimmungen zur Rechtspflege130
-Art. 105131
-
-Einsprache gegen eine Prämienrechnung
-
-Eine Einsprache (Art. 52 ATSG132) kann auch gegen eine auf einer Verfügung
-beruhenden Prämienrechnung erhoben werden.
-
-125
-
-126
-127
-128
-129
-130
-131
-132
-
-36
-
 Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2760; BBl 2000 255).
 Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3453;
 BBl 2002 803).
@@ -2354,29 +2345,32 @@ des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
 Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 830.1
 
 832.20
 
 UVG
 
-Art. 105a133
+Neunter Titel: Rechtspflege- und Strafbestimmungen
+1. Kapitel: Sonderbestimmungen zur Rechtspflege134
+Art. 105135
+
+Einsprache gegen eine Prämienrechnung
+
+Eine Einsprache (Art. 52 ATSG136) kann auch gegen eine auf einer Verfügung
+beruhenden Prämienrechnung erhoben werden.
+Art. 105a137
 
 Ausschluss der Einsprache
 
 Wenn Gefahr im Verzug ist, kann die verfügende Stelle Anordnungen zur Verhütung von Unfällen oder Berufskrankheiten ohne Einsprachemöglichkeit nach
-Artikel 52 ATSG134 erlassen. Die Beschwerde nach Artikel 109 bleibt vorbehalten.
-Art. 106135
+Artikel 52 ATSG138 erlassen. Die Beschwerde nach Artikel 109 bleibt vorbehalten.
+Art. 106139
 
 Besondere Beschwerdefrist
 
-In Abweichung von Artikel 60 ATSG136 beträgt die Beschwerdefrist bei Einspracheentscheiden über Versicherungsleistungen drei Monate.
-Art. 107–108137
-Art. 109138
+In Abweichung von Artikel 60 ATSG140 beträgt die Beschwerdefrist bei Einspracheentscheiden über Versicherungsleistungen drei Monate.
+Art. 107–108141
+Art. 109142
 
 Beschwerde an die eidgenössische Rekurskommission
 
@@ -2392,20 +2386,7 @@ b.
 die Zuteilung der Betriebe und der Versicherten zu den Klassen und Stufen
 der Prämientarife;
 
-c. 139Anordnungen zur Verhütung von Unfällen und Berufskrankheiten in Abweichung von Artikel 58 Absatz 1 ATSG140.
-2 Das
-
-Verfahren bestimmt sich nach dem Verwaltungsverfahrensgesetz vom
-20. Dezember 1968141.142
-
-Art. 110143
-
-Eidgenössisches Versicherungsgericht
-
-Verwaltungsgerichtsbeschwerde beim Eidgenössischen Versicherungsgericht kann
-auch gegen Entscheide nach den Artikeln 57 und 109 erhoben werden.
-
-133
+c. 143Anordnungen zur Verhütung von Unfällen und Berufskrankheiten in Abweichung von Artikel 58 Absatz 1 ATSG144.
 134
 135
 136
@@ -2416,7 +2397,13 @@ auch gegen Entscheide nach den Artikeln 57 und 109 erhoben werden.
 141
 142
 143
+144
 
+Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+SR 830.1
 Eingefügt durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
@@ -2430,18 +2417,25 @@ Fassung gemäss Anhang Ziff. 38 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1
 Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 SR 830.1
-SR 172.021
-Eingefügt durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 37
 
 832.20
-Art. 111
 
 Unfallversicherung
+
+2 Das
+
+Verfahren bestimmt sich nach dem Verwaltungsverfahrensgesetz vom
+20. Dezember 1968145.146
+
+Art. 110147
+
+Eidgenössisches Versicherungsgericht
+
+Verwaltungsgerichtsbeschwerde beim Eidgenössischen Versicherungsgericht kann
+auch gegen Entscheide nach den Artikeln 57 und 109 erhoben werden.
+Art. 111
 
 Aufschiebende Wirkung
 
@@ -2462,7 +2456,7 @@ dem vorgesehenen Zweck entfremdet,
 wer als Durchführungsorgan seine Pflichten, namentlich die Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen Vorteil oder zum unrechtmässigen Vorteil eines andern missbraucht,
 wer als Arbeitgeber den Vorschriften über die Verhütung von Unfällen und Berufskrankheiten vorsätzlich oder fahrlässig zuwiderhandelt oder als Arbeitnehmer diesen
 Vorschriften vorsätzlich oder fahrlässig zuwiderhandelt und dadurch andere ernstlich gefährdet, wird, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen
-oder Vergehen des Schweizerischen Strafgesetzbuches144 vorliegt, mit Gefängnis bis
+oder Vergehen des Schweizerischen Strafgesetzbuches148 vorliegt, mit Gefängnis bis
 zu sechs Monaten oder mit Busse bestraft.
 Art. 113
 
@@ -2472,36 +2466,33 @@ Art. 113
 
 kunft verweigert,
 wer die vorgeschriebenen Formulare nicht oder nicht wahrheitsgetreu ausfüllt,
-wer als Arbeitnehmer den Vorschriften über die Verhütung von Unfällen und Berufskrankheiten zuwiderhandelt ohne dadurch andere zu gefährden,
-wird, wenn er vorsätzlich handelt, mit Haft oder Busse bestraft.
-2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
-
-Art. 114–115145
-
-144
 145
+146
+
+SR 172.021
+Eingefügt durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+147 Fassung gemäss Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+148 SR 311.0
 
 38
-
-SR 311.0
-Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1).
 
 832.20
 
 UVG
 
-Zehnter Titel:146 Verhältnis zum europäischen Recht
-Art. 115a147
-Für die in Artikel 2 der Verordnung Nr. 1408/71148 bezeichneten Personen und in
+wer als Arbeitnehmer den Vorschriften über die Verhütung von Unfällen und Berufskrankheiten zuwiderhandelt ohne dadurch andere zu gefährden,
+wird, wenn er vorsätzlich handelt, mit Haft oder Busse bestraft.
+2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
+
+Art. 114–115149
+
+Zehnter Titel:150 Verhältnis zum europäischen Recht
+Art. 115a151
+Für die in Artikel 2 der Verordnung Nr. 1408/71152 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
-
-146
-
-147
-
-148
 
 149
 150
@@ -2509,21 +2500,27 @@ im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 151
 
 152
+
 153
+154
+
+155
+
+156
 
 a.
 
-das Abkommen vom 21. Juni 1999149 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
+das Abkommen vom 21. Juni 1999153 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
 Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
-Verordnungen Nr. 1408/71 und Nr. 574/72150 in ihrer angepassten Fassung151;
+Verordnungen Nr. 1408/71 und Nr. 574/72154 in ihrer angepassten Fassung155;
 
 b.
 
-das Abkommen vom 21. Juni 2001152 zur Änderung des Übereinkommens
+das Abkommen vom 21. Juni 2001156 zur Änderung des Übereinkommens
 zur Errichtung der Europäischen Freihandelsassoziation, sein Anhang O und
-Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72
-in ihrer angepassten Fassung153.
 
+Aufgehoben durch Anhang Ziff. 12 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts (SR 830.1).
 Eingefügt durch Ziff. I 10 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits
 über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
 BBl 1999 6128).
@@ -2549,7 +2546,6 @@ Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherung,
 3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG
 publizierte Fassung.
 SR 0.632.31
-SR 0.831.106.1/.11
 
 39
 
@@ -2557,7 +2553,10 @@ SR 0.831.106.1/.11
 
 Unfallversicherung
 
-Elfter Titel:154 Schlussbestimmungen
+Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72
+in ihrer angepassten Fassung157.
+
+Elfter Titel:158 Schlussbestimmungen
 1. Kapitel: Aufhebung und Änderung von Gesetzesbestimmungen
 Art. 116
 
@@ -2567,16 +2566,16 @@ Aufhebung
 
 a.
 
-der Zweite und Dritte Titel des Bundesgesetzes vom 13. Juni 1911155 über
+der Zweite und Dritte Titel des Bundesgesetzes vom 13. Juni 1911159 über
 die Kranken- und Unfallversicherung;
 
 b.
 
-das Bundesgesetz vom 18. Juni 1915156 betreffend die Ergänzung des Bundesgesetzes vom 13. Juni 1911 über die Kranken- und Unfallversicherung;
+das Bundesgesetz vom 18. Juni 1915160 betreffend die Ergänzung des Bundesgesetzes vom 13. Juni 1911 über die Kranken- und Unfallversicherung;
 
 c.
 
-das Bundesgesetz vom 20. Dezember 1962157 über Teuerungszulagen an
+das Bundesgesetz vom 20. Dezember 1962161 über Teuerungszulagen an
 Rentner der Schweizerischen Unfallversicherungsanstalt und des militärischen und zivilen Arbeitsdienstes.
 
 2 Es werden ebenfalls die kantonalen Erlasse über die obligatorische Unfallversiche-
@@ -2601,33 +2600,34 @@ sind, werden nach bisherigem Recht gewährt.
 2 Für Versicherte der SUVA gelten jedoch in den in Absatz 1 erwähnten Fällen vom
 
 Inkrafttreten dieses Gesetzes an dessen Bestimmungen über:
-
-154
-155
-
 a.
+
+157
+158
+159
 
 die Gewährung der Heilbehandlung nach Festsetzung der Rente (Art. 21),
 sofern der Anspruch erst nach dem Inkrafttreten dieses Gesetzes entsteht;
 
-b.
-
-den Ausschluss der Kürzung von Pflegeleistungen und Kostenvergütungen,
-wenn der Unfall oder die Berufskrankheit grobfahrlässig herbeigeführt wurde (Art. 37 Abs. 2);
-
+SR 0.831.106.1/.11
 Ursprünglich Zehnter Titel
 [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 Schl- und UeB zum X. Tit.
 Art. 6 Ziff. 2, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 2184 Art. 114,
 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511. AS 1995 1328
 Anhang Ziff. 1]
-156 [BS 8 319; AS 1969 767 SchlB Änd. vom 20. Dez. 1968 Abs. 1 Ziff. 2]
-157 [AS 1963 272]
+160 [BS 8 319; AS 1969 767 SchlB Änd. vom 20. Dez. 1968 Abs. 1 Ziff. 2]
+161 [AS 1963 272]
 
 40
 
 UVG
 
 832.20
+
+b.
+
+den Ausschluss der Kürzung von Pflegeleistungen und Kostenvergütungen,
+wenn der Unfall oder die Berufskrankheit grobfahrlässig herbeigeführt wurde (Art. 37 Abs. 2);
 
 c.
 
@@ -2651,16 +2651,16 @@ die nach bisherigem Recht zugesprochenen Renten und allfälligen Teuerungszulage
 
 3 War der verstorbene Versicherte durch gerichtliche Entscheidung oder durch Ver-
 
-trag zu Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Schweizerischen Zivilgesetzbuches in der Fassung vom 10. Dezember 1907158 verpflichtet, so
+trag zu Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Schweizerischen Zivilgesetzbuches in der Fassung vom 10. Dezember 1907162 verpflichtet, so
 gilt dieses für die Gewährung von Waisenrenten als Kind des Versicherten.
 4 Versicherungsleistungen für Nichtberufsunfälle, die sich vor dem Inkrafttreten der
 
-Änderung vom 9. Oktober 1998159 ereignet haben, werden nach dem bisherigen
+Änderung vom 9. Oktober 1998163 ereignet haben, werden nach dem bisherigen
 Recht gewährt. Die Geldleistungen werden jedoch nach dem neuen Recht ausgerichtet, sofern der Anspruch nach Inkrafttreten der Änderung vom 9. Oktober 1998
-entsteht.160
+entsteht.164
 5 Die Invalidenrenten, deren Anspruch vor Inkrafttreten der Änderung vom 15. De-
 
-zember 2000 entstanden ist, werden nach dem bisherigen Recht gewährt.161
+zember 2000 entstanden ist, werden nach dem bisherigen Recht gewährt.165
 Art. 119
 
 Versicherungsverträge
@@ -2670,15 +2670,15 @@ dessen Inkrafttreten dahin. Über diesen Zeitpunkt hinaus vorausbezahlte Prämie
 werden zurückerstattet. Die Ansprüche aus Unfällen, die sich vorher ereignet haben,
 bleiben vorbehalten.
 
-158
-159
-160
+162
+163
+164
 
 [BS 2 3]
 AS 1999 1321
 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998. in Kraft seit 1. Jan. 1999
 (AS 1999 1321 1322; BBl 1997 III 619 627).
-161 Eingefügt durch Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Juli 2001
+165 Eingefügt durch Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Juli 2001
 (AS 2001 1491 1492; BBl 2000 1320 1330).
 
 41
@@ -2693,7 +2693,7 @@ Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:162 1. Januar 1984
+Datum des Inkrafttretens:166 1. Januar 1984
 Art. 57 Abs. 3: 1. Oktober 1982
 Art. 60: 1. Oktober 1982
 Art. 63 Abs. 2: 1. Oktober 1982
@@ -2708,7 +2708,7 @@ Art. 107 Abs. 1: 1. Oktober 1982
 Art. 108 Abs. 2: 1. Oktober 1982
 Art. 109 Abs. 2: 1. Oktober 1982
 
-162
+166
 
 42
 
@@ -2720,7 +2720,7 @@ UVG
 Anhang
 
 Änderung von Bundeserlassen
-1. Bundesgesetz über die Kranken- und Unfallversicherung163
+1. Bundesgesetz über die Kranken- und Unfallversicherung vom 167
 Titel
 ...
 Gliederungstitel
@@ -2731,7 +2731,7 @@ Art. 26 Abs. 4
 Art. 41
 ...
 
-2. Bundesgesetz vom 20. Dezember 1946164 über die Alters- und
+2. Bundesgesetz vom 20. Dezember 1946168 über die Alters- und
 Hinterlassenenversicherung (AHVG)
 Änderung von Ausdrücken und Verweisungen
 ...
@@ -2740,13 +2740,13 @@ Art. 27–28
 Art. 33 Abs. 2
 ...
 
-163
+167
 
 [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 Schl- und UeB zum X. Tit.
 Art. 6 Ziff. 2, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 2184 Art. 114,
 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511. AS 1995 1328
 Anhang Ziff. 1]
-164 SR 831.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+168 SR 831.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 43
 
@@ -2754,21 +2754,21 @@ Anhang Ziff. 1]
 
 Unfallversicherung
 
-Art. 43bis Abs. 1 und 4bis165
+Art. 43bis Abs. 1 und 4bis169
 ...
 Art. 48
 Aufgehoben
 Übergangsbestimmungen
 ...
 
-3. Bundesgesetz vom 25. September 1952166 über die
+3. Bundesgesetz vom 25. September 1952170 über die
 Erwerbsersatzordnung für Wehr- und Zivilschutzpflichtige (EOG)
 Art. 6 Abs. 2
 ...
 Übergangsbestimmungen
 ...
 
-4. Bundesgesetz vom 19. Juni 1959167 über die Invalidenversicherung
+4. Bundesgesetz vom 19. Juni 1959171 über die Invalidenversicherung
 Art. 25bis
 ...
 Art. 42 Abs. 1 und 4
@@ -2778,13 +2778,13 @@ Art. 44
 Art. 45
 Aufgehoben
 
-165
-166
+169
+170
 
 Abs. 1 hat heute eine neue Fassung.
 SR 834.1. Heute: BG über die Erwerbsersatzordnung für Dienstleistende in Armee und
 Zivilschutz. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-167 SR 831.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+171 SR 831.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 44
 
@@ -2792,7 +2792,7 @@ UVG
 
 832.20
 
-5. Bundesgesetz vom 20. September 1949168 über die
+5. Bundesgesetz vom 20. September 1949172 über die
 Militärversicherung
 Art. 25bis
 ...
@@ -2804,27 +2804,27 @@ Art. 51–52
 Art. 53–54
 Aufgehoben
 
-6. Landwirtschaftsgesetz169
+6. Landwirtschaftsgesetz173
 Art. 98
 ...
 Art. 99–100
 Aufgehoben
 
-7. Strassenverkehrsgesetz vom 19. Dezember 1958170
+7. Strassenverkehrsgesetz vom 19. Dezember 1958174
 Art. 78
 Aufgehoben
-168
+172
 
 [AS 1949 1671, 1956 759, 1959 303, 1964 253, 1968 563, 1972 897 Art. 15 Ziff.,
 1982 2184 Art. 116, 1990 1882 Anhang Ziff. 9, 1991 362 Ziff. II 414. AS 1993 3043
 Anhang Ziff. 1]
-169 [AS 1953 1073, 1962 1144 Art. 14, 1967 722, 1968 92, 1971 1465 Schl- und Ueb X. Tit.
+173 [AS 1953 1073, 1962 1144 Art. 14, 1967 722, 1968 92, 1971 1465 Schl- und Ueb X. Tit.
 Art. 6 Ziff. 7, 1974 763, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1988 640,
 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860
 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1571 2080 Anhang Ziff. 11, 1994 28,
 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 1997 1187
 1190, 1998 1822 Art. 15. AS 1998 3033 Anhang Bst. c]
-170 SR 741.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+174 SR 741.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 45
 
@@ -2835,19 +2835,19 @@ Unfallversicherung
 Art. 80
 ...
 
-8. Bundesgesetz vom 23. Dezember 1959171 über die friedliche
+8. Bundesgesetz vom 23. Dezember 1959175 über die friedliche
 Verwendung der Atomenergie und den Strahlenschutz
 Art. 20 Abs. 1
 ...
 
-9. Arbeitsgesetz vom 13. März 1964172
+9. Arbeitsgesetz vom 13. März 1964176
 II. Gesundheitsvorsorge und Planungsgenehmigung
-Art. 6–8173
+Art. 6–8177
 ...
 Art. 59–61
 ...
 
-10. Giftgesetz vom 21. März 1969174
+10. Giftgesetz vom 21. März 1969178
 Art. 15 Abs. 4
 ...
 Art. 17 Abs. 2
@@ -2855,13 +2855,13 @@ Art. 17 Abs. 2
 Art. 27
 ...
 
-171
+175
 
 SR 732.0. Heute: BG über die friedliche Verwendung der Atomenergie (AtG). Art. 20 ist
 heute aufgehoben.
-172 SR 822.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-173 SR 813.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-174 Art. 6 Abs. 1 hat heute eine neue Fassung.
+176 SR 822.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+177 SR 813.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+178 Art. 6 Abs. 1 hat heute eine neue Fassung.
 
 46
 
@@ -2869,22 +2869,22 @@ UVG
 
 832.20
 
-11. Bundesgesetz vom 11. April 1889175 über Schuldbetreibung und
+11. Bundesgesetz vom 11. April 1889179 über Schuldbetreibung und
 Konkurs
 Art. 219 Abs. 4 Zweite Klasse Bst. c
 ...
 
-12. Obligationenrecht176
+12. Obligationenrecht180
 Art. 324b Abs. 3
 ...
 Art. 327b Abs. 3
 Aufgehoben
 
-13. Bundesrechtspflegegesetz vom 16. Dezember 1943177
+13. Bundesrechtspflegegesetz vom 16. Dezember 1943181
 Art. 129 Abs. 1 Bst. e
 ...
 
-14. Sprengstoffgesetz vom 25. März 1977178
+14. Sprengstoffgesetz vom 25. März 1977182
 Art. 23 Abs. 2
 ...
 Art. 30 Abs. 3
@@ -2894,10 +2894,10 @@ Art. 34
 Art. 40 Abs. 4
 ...
 
-175
-176
-177
-178
+179
+180
+181
+182
 
 SR 281.1
 SR 220. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
