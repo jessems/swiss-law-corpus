@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA)"
 short: "OLAA"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20010801-fr-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20011201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20011201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-accidents
 832.202
 
 (OLAA)
-du 20 décembre 1982 (Etat le 24 juillet 2001)
+du 20 décembre 1982 (Etat le 4 décembre 2001)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 mars 19811 sur l’assurance-accidents (loi, LAA);
@@ -212,7 +212,7 @@ a.
 Le salaire déterminant au sens de la législation fédérale sur l’AVS;
 
 b.18 Les indemnités journalières de l’assurance-accidents obligatoire, de l’assurance militaire, de l’assurance-invalidité (AI), du régime des allocations pour
-perte de gain aux militaires, ainsi que celles des caisses-maladie et des assurances-maladie et accidents privées, qui sont versées en lieu et place du salaire;
+perte de gain, celles des caisses-maladie et des assurances-maladie et accidents privées, qui sont versées en lieu et place du salaire, ainsi que les indemnités d'une assurance-maternité cantonale;
 c.
 
 Les allocations familiales qui, au titre d’allocation pour enfants ou d’allocation de formation ou de ménage, sont versées conformément aux usages locaux ou professionnels;
@@ -250,23 +250,21 @@ Accidents et lésions corporelles assimilées
 1 Par accident, on entend toute atteinte dommageable, soudaine et involontaire, por-
 
 tée au corps humain par une cause extérieure extraordinaire.
+2 Pour autant qu’elles ne soient pas manifestement imputables à une maladie ou à
 
-18
+des phénomènes dégénératifs, les lésions corporelles suivantes, dont la liste est ex18
 19
 
 4
 
-Nouvelle teneur selon l’art. 11 de l’O du 24 janv. 1996 sur l’assurance-accidents des
-personnes au chômage (RS 837.171).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2001 (RO 2001 2887).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 832.202
 
 Ordonnance
 
-2 Pour autant qu’elles ne soient pas manifestement imputables à une maladie ou à
-
-des phénomènes dégénératifs, les lésions corporelles suivantes, dont la liste est exhaustive, sont assimilées à un accident, même si elles ne sont pas causées par un
+haustive, sont assimilées à un accident, même si elles ne sont pas causées par un
 facteur extérieur de caractère extraordinaire:20
 a.21 Les fractures;
 b.
@@ -323,7 +321,6 @@ Accidents professionnels
 1 Sont notamment réputés professionnels au sens de l’art. 7, al. 1, de la loi les acci-
 
 dents subis:
-a.
 
 20
 21
@@ -331,9 +328,16 @@ a.
 23
 24
 
+a.
+
 Pendant un voyage d’affaire ou de service, soit dès l’instant où l’assuré
 quitte son domicile et jusqu’au moment où il le réintègre, à moins que
 l’accident ne se produise durant les loisirs;
+
+b.
+
+Pendant une sortie d’entreprise organisée ou financée par l’employeur;
+
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
@@ -344,13 +348,9 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 832.202
 
-Assurance-accidents
-
-b.
-
-Pendant une sortie d’entreprise organisée ou financée par l’employeur;
-
 c.
+
+Assurance-accidents
 
 Lors de la fréquentation d’une école ou d’un cours prévue par la loi ou un
 contrat ou autorisée par l’employeur, à moins que l’accident ne se produise
@@ -1360,8 +1360,9 @@ de mieux établir les faits déterminant le droit aux prestations. Est notamment
 mesure analogue le prélèvement musculaire destiné à déterminer le taux d’alcoolémie.
 2 L’autopsie ne peut être pratiquée si les proches parents s’y opposent ou si elle est
 contraire à une volonté qu’avait exprimée le défunt. Sont réputés proches parents,
-pour les personnes mariées, le conjoint et, pour les personnes non mariées ou
-veuves, les parents ou les enfants majeurs.65 Le moment de l’autopsie doit être choisi de telle sorte que les proches parents aient, dans des conditions normales, la possibilité de faire opposition, sans que le résultat de l’autopsie soit mis en cause.
+pour les personnes mariées, le conjoint et, pour les personnes non mariées ou veuves, les parents ou les enfants majeurs.65 Le moment de l’autopsie doit être choisi de
+telle sorte que les proches parents aient, dans des conditions normales, la possibilité
+de faire opposition, sans que le résultat de l’autopsie soit mis en cause.
 
 Section 2
 
@@ -2548,9 +2549,7 @@ Agriculture, petites entreprises et ménages
 1 Pour les travailleurs de l’agriculture, des petites entreprises et du service de mai-
 
 son, les employeurs peuvent convenir avec les assureurs inscrits au registre de régler
-leurs comptes aux mêmes intervalles, selon les mêmes règles et au moyen des
-mêmes pièces que pour l’AVS. Il n’est pas appliqué de majoration pour paiement
-échelonné des primes.
+leurs comptes aux mêmes intervalles, selon les mêmes règles et au moyen des mêmes pièces que pour l’AVS. Il n’est pas appliqué de majoration pour paiement échelonné des primes.
 2 Les caisses cantonales de compensation peuvent convenir avec les employeurs qui
 
 leur sont affiliés et les assureurs de prélever les primes, contre indemnisation équitable, en même temps que les cotisations de l’AVS. Les art. 131 et 132 du règlement
@@ -2994,7 +2993,7 @@ Art. 6, al. 2, let. f
 Art. 49, al. 1 à 3
 ...
 E. Le rapport avec l’allocation pour impotent de l’assurance-accidents
-Art. 66 quater
+Art. 66quater
 ...
 Art. 67, al. 1
 ...
@@ -3406,8 +3405,9 @@ Annexe 2143
 Calcul de l’indemnité journalière
 L’indemnité journalière est calculée conformément à la formule suivante:
 gain annuel assuré
-——————— × 80%
+× 80%
 365
+
 Exemples
 a.
 
@@ -3416,31 +3416,21 @@ Salaire de base par mois
 13e salaire mensuel
 Allocations familiales par mois
 
-Fr. 3650.––
-Fr. 3650.—
-Fr. 365.—
-
-Salaire annuel: Fr. 3650.– × 12
-13e salaire mensuel
-Allocations familiales: Fr. 365.– × 12
-
 43 800.—
 3 650.—
 4 380.—
 
 Gain annuel
-Indemnité journalière:
 
 51 830.—
-51 830. —
-————— × 80% =
+51 830.
+× 80% =
 365
+
+113.60
 
 Nombre de jours indemnisés: 13
 Total: 13 × 113.60 = Fr. 1476.80 arrondis à
-b.
-
-113.60
 
 1 477.—
 
@@ -3463,11 +3453,12 @@ Allocations familiales Fr. 365.– × 12
 4 380.—
 
 Gain annuel
-Indemnité journalière:
 
 50 642.30
+
 50 642.30
-————— × 80% =
+× 80% =
+Indemnité journalière:
 365
 
 Nombre de jours indemnisés: 22
@@ -3476,6 +3467,18 @@ Total: 22 × 111.– =
 143
 
 Fr.
+
+Salaire annuel: Fr. 3650.– × 12
+13e salaire mensuel
+Allocations familiales: Fr. 365.– × 12
+
+Indemnité journalière:
+
+b.
+
+Fr. 3650.––
+Fr. 3650.—
+Fr. 365.—
 
 111.—
 
