@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20040601-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft und deren Mitgliedstaaten sowie unter
 den Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 30. März 2004)
+vom 22. Mai 2002 (Stand am 28. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1, 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes
@@ -55,7 +55,7 @@ SR 142.20
 2
 SR 0.142.112.681
 3
-SR 0.632.31; BBl 2001 5028
+SR 0.632.31
 4
 Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens
 (21. Juni 1999).
@@ -84,9 +84,9 @@ Art. 3
 
 Ausnahmen vom Geltungsbereich
 
-1 Diese Verordnung gilt nicht für EG- und EFTA-Angehörige und ihre Familienan-
+1 Diese Verordnung gilt nicht für EG- und EFTA-Angehörige und ihre Familien-
 
-gehörigen, die unter die Regelung von Artikel 4 Absatz 1 Buchstaben a–d oder
+angehörigen, die unter die Regelung von Artikel 4 Absatz 1 Buchstaben a–d oder
 Absätze 2 und 3 der Verordnung vom 6. Oktober 19868 über die Begrenzung der
 Zahl der Ausländer (BVO) fallen.
 2 Die Bestimmungen über die Höchstzahlen des Freizügigkeitsabkommens und des
@@ -196,9 +196,10 @@ Zusicherung der Aufenthaltsbewilligung
 sowie Art. 1 Abs. 1 und 26 Abs. 2 Anhang K - Anlage 1 i.V.m. Art. 10 Abs. 2 Anhang K
 EFTA-Übereinkommen)
 
-Für die Einreise zur Aufnahme einer Erwerbstätigkeit, zu deren Ausübung eine Aufenthaltsbewilligung EG/EFTA erteilt wird, können EG- und EFTA-Angehörige eine
-Zusicherung nach den Bestimmungen der Verordnung vom 19. Januar 196515 über
-die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt beantragen.
+Für die Einreise zur Aufnahme einer Erwerbstätigkeit, zu deren Ausübung eine
+Aufenthaltsbewilligung EG/EFTA erteilt wird, können EG- und EFTA-Angehörige
+eine Zusicherung nach den Bestimmungen der Verordnung vom 19. Januar 196515
+über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt beantragen.
 Art. 9
 
 Melde- und Bewilligungsverfahren
@@ -268,11 +269,10 @@ Art. 11
 
 Höchstzahlen
 
-1 Das Bundesamt für Zuwanderung, Integration und Auswanderung (IMES)21 teilt
+1 Das Bundesamt für Migration (BFM)21 teilt die Höchstzahlen nach Artikel 10 des
 
-die Höchstzahlen nach Artikel 10 des Freizügigkeitsabkommens und nach Artikel 10
-des Anhanges K des EFTA-Übereinkommens als unverbindliche Richtgrössen
-zwischen den Kantonen und dem Bund auf.
+Freizügigkeitsabkommens und nach Artikel 10 des Anhanges K des EFTAÜbereinkommens als unverbindliche Richtgrössen zwischen den Kantonen und dem
+Bund auf.
 2 Die Höchstzahlen des Bundes dienen zum Ausgleich unter den Kantonen.
 3 Bei der Aufteilung der Höchstzahlen wird den wirtschaftlichen und arbeitsmarkt-
 
@@ -294,32 +294,22 @@ Höchstzahlen ausgenommen.
 3 EG- und EFTA-Angehörige, die als Doktorandinnen und Doktoranden oder Post-
 
 doktorandinnen und Postdoktoranden an einer schweizerischen Universität, Hochoder Fachhochschule erwerbstätig sind, bleiben auch beim Stellen- oder Berufswechsel von den Höchstzahlen ausgenommen.23
+4 Liechtensteinische Landesbürger sind von den Höchstzahlen gemäss Artikel 10 des
 
-5. Abschnitt: Erbringung von grenzüberschreitenden Dienstleistungen
-Art. 1324
+Anhangs K des EFTA-Übereinkommens ausgenommen.24
 
-Dienstleistungen im Rahmen eines Dienstleistungsabkommens
-(Art. 5 Freizügigkeitsabkommen und Art. 5 Anhang K EFTA-Übereinkommen)
-
-Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EG25 oder der EFTA erbringen,
-benötigen bis zu einem Aufenthalt von 90 Arbeitstagen im Kalenderjahr keine
-Kurzaufenthaltsbewilligung EG/EFTA. Übersteigt die Dauer der Dienstleistung
 21
 
 22
 23
 24
-25
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
 ganzen Erlass vorgenommen.
 SR 823.21
 Eingefügt durch Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
 (AS 2004 1569).
-Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
-(AS 2004 1569).
-Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens
-(21. Juni 1999).
+Eingefügt durch Ziff. II der V vom 10. Dez. 2004 (AS 2004 5397).
 
 5
 
@@ -327,8 +317,17 @@ Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+5. Abschnitt: Erbringung von grenzüberschreitenden Dienstleistungen
+Art. 1325
+
+Dienstleistungen im Rahmen eines Dienstleistungsabkommens
+(Art. 5 Freizügigkeitsabkommen und Art. 5 Anhang K EFTA-Übereinkommen)
+
+Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EG26 oder der EFTA erbringen,
+benötigen bis zu einem Aufenthalt von 90 Arbeitstagen im Kalenderjahr keine
+Kurzaufenthaltsbewilligung EG/EFTA. Übersteigt die Dauer der Dienstleistung
 90 Arbeitstage, erhalten sie für die Dauer der Dienstleistung eine Kurzaufenthaltsoder Aufenthaltsbewilligung EG/EFTA.
-Art. 1426
+Art. 1427
 
 Dienstleistungen bis 90 Arbeitstage
 (Art. 5 Freizügigkeitsabkommen und 17 und 21 Anhang I Freizügigkeitsabkommen sowie
@@ -348,28 +347,10 @@ EFTA-Übereinkommen)
 
 tung 90 Arbeitstage, kann EG- und EFTA-Angehörigen eine Kurzaufenthalts- oder
 eine Aufenthaltsbewilligung EG/EFTA nach Artikel 4 für die Dauer der Dienstleistung erteilt werden.
-2 Für die Zulassung kommen die Bestimmungen des ANAG, der ANAV27 sowie der
-BVO28 zur Anwendung.29
+2 Für die Zulassung kommen die Bestimmungen des ANAG, der ANAV28 sowie der
+BVO29 zur Anwendung.30
 
-6. Abschnitt: Aufenthalt ohne Erwerbstätigkeit
-Art. 16
-
-Finanzielle Mittel
-(Art. 24 Anhang I Freizügigkeitsabkommen und Art. 23 Anhang K EFTA-Übereinkommen)
-
-1 Die finanziellen Mittel von EG- und EFTA-Angehörigen sowie ihren Familienan-
-
-gehörigen sind ausreichend, wenn sie die Fürsorgeleistungen übersteigen, die einem
-schweizerischen Antragsteller oder einer schweizerischen Antragstellerin und allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation
-nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe
-(SKOS-Richtlinien)30 gewährt werden.
-2 Die
-
-finanziellen Mittel sind für rentenberechtigte EG- und EFTA-Angehörige
-sowie ihre Familienangehörigen ausreichend, wenn sie den Betrag übersteigen, der
-einen schweizerischen Antragsteller oder eine schweizerische Antragstellerin und
-allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistun-
-
+25
 26
 27
 28
@@ -380,18 +361,34 @@ allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistun
 
 Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
 (AS 2004 1569).
+Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens
+(21. Juni 1999).
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
+(AS 2004 1569).
 SR 142.201
 SR 823.21
 Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
 (AS 2004 1569).
-Zu beziehen bei der Schweizerischen Konferenz für Sozialhilfe (SKOS), Mühlenplatz 3,
-3000 Bern 13.
 
 Einführung des freien Personenverkehrs
 
 142.203
 
-gen nach dem Bundesgesetz vom 19. März 196531 über Ergänzungsleistungen zur
+6. Abschnitt: Aufenthalt ohne Erwerbstätigkeit
+Art. 16
+
+Finanzielle Mittel
+(Art. 24 Anhang I Freizügigkeitsabkommen und Art. 23 Anhang K EFTA-Übereinkommen)
+
+1 Die finanziellen Mittel von EG- und EFTA-Angehörigen sowie ihren Familienangehörigen sind ausreichend, wenn sie die Fürsorgeleistungen übersteigen, die
+einem schweizerischen Antragsteller oder einer schweizerischen Antragstellerin und
+allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)31 gewährt werden.
+2 Die
+
+finanziellen Mittel sind für rentenberechtigte EG- und EFTA-Angehörige
+sowie ihre Familienangehörigen ausreichend, wenn sie den Betrag übersteigen, der
+einen schweizerischen Antragsteller oder eine schweizerische Antragstellerin und
+allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 196532 über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung berechtigt.
 Art. 17
 
@@ -428,6 +425,19 @@ EFTA-Übereinkommen)
 und EFTA-Angehörige, die zum Empfang einer Dienstleistung einreisen,
 benötigen bis zu einem Aufenthalt von drei Monaten keine Bewilligung.
 
+31
+32
+
+Zu beziehen bei der Schweizerischen Konferenz für Sozialhilfe (SKOS), Mühlenplatz 3,
+3000 Bern 13.
+SR 831.30
+
+7
+
+142.203
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 2 Sie erhalten für den Empfang von länger dauernden Dienstleistungen eine Kurz-
 
 aufenthalts- oder eine Aufenthaltsbewilligung EG/EFTA.
@@ -438,18 +448,8 @@ Bewilligungserteilung aus wichtigen Gründen
 Sind die Voraussetzungen für eine Zulassung zu einem Aufenthalt ohne Erwerbstätigkeit nach dem Freizügigkeitsabkommen oder dem EFTA-Übereinkommen nicht
 erfüllt, so können Aufenthaltsbewilligungen EG/EFTA erteilt werden, wenn wichtige Gründe es gebieten.
 
-31
-
-SR 831.30
-
-7
-
-142.203
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 7. Abschnitt: ...
-Art. 2132
+Art. 2133
 
 8. Abschnitt: Ausgestaltung des Verbleiberechts
 (Art. 4 Anhang I Freizügigkeitsabkommen und Art. 4 Anhang K Anlage 1
@@ -473,7 +473,18 @@ Aufenthaltsbewilligungen EG/EFTA und Grenzgängerbewilligungen EG/EFTA können w
 
 2 Für die Niederlassungsbewilligung EG/EFTA gilt Artikel 9 Absatz 4 ANAG.
 
+33
+
+8
+
+Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
+(AS 2004 1569).
+
+Einführung des freien Personenverkehrs
+
 Art. 24
+
+142.203
 
 Anordnung der Entfernungs- und Fernhaltemassnahmen
 (Art. 5 Anhang I Freizügigkeitsabkommen und Art. 5 Anhang K - Anlage 1
@@ -491,17 +502,6 @@ EFTA-Übereinkommen)
 Für Fernhalte- und Entfernungsmassnahmen ist nach einem Kantonswechsel der
 neue Kanton zuständig.
 
-32
-
-8
-
-Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
-(AS 2004 1569).
-
-Einführung des freien Personenverkehrs
-
-142.203
-
 10. Abschnitt: Verfahren und Zuständigkeit
 Art. 26
 
@@ -509,18 +509,18 @@ Zuständigkeit
 
 Bewilligungen nach dieser Verordnung werden von den zuständigen kantonalen
 Behörden erteilt.
-Art. 2733
+Art. 2734
 Art. 28
 
 Kontrolle der Bewilligungen
 
-Die Kontrolle der Bewilligungen von EG- und EFTA-Angehörigen durch das IMES
-richtet sich nach den Artikeln 18 ANAG und 47 BVO34.
+Die Kontrolle der Bewilligungen von EG- und EFTA-Angehörigen durch das BFM
+richtet sich nach den Artikeln 18 ANAG und 47 BVO35.
 Art. 29
 
-Zuständigkeit des IMES
+Zuständigkeit des BFM
 
-Das IMES ist zuständig für:
+Das BFM ist zuständig für:
 a.
 
 Fälle nach Artikel 12 Absatz 1, die nicht an die Höchstzahlen angerechnet
@@ -534,28 +534,16 @@ c.
 
 die Kontrolle der Bewilligungen nach Artikel 28.
 
-Art. 3035
+Art. 3036
 
-11. Abschnitt: Rechtsschutz
-Art. 31
-1 Das Verfahren der Bundesbehörden richtet sich nach dem Verwaltungsverfah-
-
-rensgesetz vom 20. Dezember 196836 und dem Bundesrechtspflegegesetz vom
-16. Dezember 194337.
-2 Das Verfahren der kantonalen Behörden richtet sich nach kantonalem Recht.
-
-33
 34
 35
 36
-37
 
 Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
 (AS 2004 1569).
 SR 823.21
 Aufgehoben durch Ziff. II der V vom 20. Nov. 2002 (AS 2002 3985).
-SR 172.021
-SR 173.110
 
 9
 
@@ -563,56 +551,81 @@ SR 173.110
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+11. Abschnitt: Rechtsschutz
+Art. 31
+1 Das Verfahren der Bundesbehörden richtet sich nach dem Verwaltungsverfah-
+
+rensgesetz vom 20. Dezember 196837 und dem Bundesrechtspflegegesetz vom
+16. Dezember 194338.
+2 Das Verfahren der kantonalen Behörden richtet sich nach kantonalem Recht.
+
 12. Abschnitt: Administrative Sanktionen
 Art. 32
-Die administrativen Sanktionen richten sich nach Artikel 55 BVO38.
+Die administrativen Sanktionen richten sich nach Artikel 55 BVO39.
 
 13. Abschnitt: Vollzug
 Art. 33
-Das IMES beaufsichtigt den Vollzug dieser Verordnung.
+Das BFM beaufsichtigt den Vollzug dieser Verordnung.
 
 14. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
-Die Verordnung vom 23. Mai 200139 über die Einführung des freien Personenverkehrs wird aufgehoben.
+Die Verordnung vom 23. Mai 200140 über die Einführung des freien Personenverkehrs wird aufgehoben.
 
 15. Abschnitt: Änderung bisherigen Rechts
 Art. 35
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Verordnung vom 19. Januar 196540 über die Zusicherung
-der Aufenthaltsbewilligung zum Stellenantritt
-Art. 1 Abs. 2 und 3
-...
-2. Die Vollziehungsverordnung vom 1. März 194941 zum Bundesgesetz
-über Aufenthalt und Niederlassung der Ausländer
-Art. 2 Abs. 6 zweiter Satz
-...
 
+37
 38
 39
 40
-41
 
 10
 
+SR 172.021
+SR 173.110
 SR 823.21
 [AS 2002 1729]
-SR 142.261. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 142.201. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Einführung des freien Personenverkehrs
 
 142.203
 
-3. Verordnung vom 23. November 199442 über das Zentrale Ausländerregister
+1. Verordnung vom 19. Januar 196541 über die Zusicherung
+der Aufenthaltsbewilligung zum Stellenantritt
+Art. 1 Abs. 2 und 3
+...
+2. Die Vollziehungsverordnung vom 1. März 194942 zum Bundesgesetz
+über Aufenthalt und Niederlassung der Ausländer
+Art. 2 Abs. 6 zweiter Satz
+...
+
+3. Verordnung vom 23. November 199443 über das Zentrale Ausländerregister
 Art. 2 Abs. 1 Bst. a
 ...
 Art. 4 Abs. 1 Bst. e
 ...
-4. Arbeitslosenversicherungsverordnung vom 31. August 198343
+4. Arbeitslosenversicherungsverordnung vom 31. August 198344
 Art. 20a
 ...
 Art. 119 Abs. 1 Bst. f
 ...
+
+41
+42
+43
+44
+
+SR 142.261. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 142.201. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 142.215. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 837.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+11
+
+142.203
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 16. Abschnitt: Übergangsbestimmungen
 Art. 36
@@ -620,7 +633,9 @@ Art. 36
 Bewilligungen nach bisherigem Recht
 (Art. 10 Freizügigkeitsabkommen und Art. 10 Anhang K EFTA-Übereinkommen)
 
-1 Die nach bisherigem Recht ausgestellten Bewilligungen bleiben bis zum Ablaufdatum gültig.
+1 Die nach bisherigem Recht ausgestellten Bewilligungen bleiben bis zum Ablauf-
+
+datum gültig.
 2 Die Rechte und Pflichten der betroffenen Personen richten sich nach dem Frei-
 
 zügigkeitsabkommen oder dem EFTA-Übereinkommen.
@@ -637,33 +652,21 @@ Art. 38
 sowie Art. 10 Anhang K EFTA-Übereinkommen und Art. 25–32 Anhang K - Anlage 1
 EFTA-Übereinkommen)
 
-1 ...44
+1 ...45
 2 Die
 
 im Freizügigkeitsabkommen und im EFTA-Übereinkommen vorgesehenen
 Regelungen im Zusammenhang mit den Höchstzahlen, den Sondervorschriften für
-die selbständig Erwerbstätigen (Einrichtungszeit, berufliche Mobilität), mit Grenz-
-
-42
-43
-44
-
-SR 142.215. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 837.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
-(AS 2004 1569).
-
-11
-
-142.203
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-zonen, der Erneuerung und der Umwandlung sowie dem Rückkehrrecht gelten nur
+die selbständig Erwerbstätigen (Einrichtungszeit, berufliche Mobilität), mit Grenzzonen, der Erneuerung und der Umwandlung sowie dem Rückkehrrecht gelten nur
 während der ersten fünf Jahre ab Inkrafttreten dieser Verordnung.
 
 17. Abschnitt: Inkrafttreten
 Art. 39
 Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
+45
+
 12
+
+Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
+(AS 2004 1569).
