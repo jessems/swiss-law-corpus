@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convenzione del 14 novembre 1970 concernente le misure da adottare per interdire e impedire l'illecita importazione, esportazione e trasferimento di proprietà dei beni culturali"
 lang: "it"
-version: "2004-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20040103/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20040103-it-pdf-a.pdf"
+version: "2005-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20050308/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20050308-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 12 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 3 ottobre 2003
 Entrata in vigore per la Svizzera il 3 gennaio 2004
 
-(Stato 15 giugno 2004)
+(Stato 29 marzo 2005)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -237,8 +237,9 @@ Gli Stati parti della presente Convenzione s’impegnano:
 
 a)
 
-a istituire un certificato appropriato mediante il quale lo Stato esportatore specifica che l’esportazione del o dei beni culturali in questione è autorizzata. Tale
-certificato deve accompagnare il o i beni culturali regolarmente esportati;
+a istituire un certificato appropriato mediante il quale lo Stato esportatore
+specifica che l’esportazione del o dei beni culturali in questione è autorizzata.
+Tale certificato deve accompagnare il o i beni culturali regolarmente esportati;
 
 b)
 
@@ -517,7 +518,7 @@ l’illecita importazione, esportazione e trasferimento di proprietà dei beni c
 
 0.444.1
 
-Campo d’applicazione della convenzione il 21 gennaio 2004
+Campo d'applicazione l'8 marzo 2005
 Stati partecipanti
 
 Ratifica
@@ -535,11 +536,11 @@ Azerbaigian
 Bahamas
 Bangladesh
 Barbados
+Belarus
 Belize
 Bhutan
-Bielorussia
 Bolivia
-Bosnia Erzegovina
+Bosnia e Erzegovina
 Brasile
 Bulgaria
 Burkina Faso
@@ -552,11 +553,12 @@ Colombia
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
-Costa d’Avorio
 Costa Rica
 Croazia
 Cuba
-Danimarca*
+Côte d'Ivoire
+Danimarcaa
+Groenlandia
 Ecuador
 Egitto
 El Salvador
@@ -564,8 +566,6 @@ Estonia
 Finlandia
 Francia
 Gabon
-Georgia
-Giappone
 
 24 giugno
 7 novembre
@@ -577,9 +577,9 @@ Giappone
 9 ottobre
 9 dicembre
 10 aprile
+28 aprile
 26 gennaio
 26 settembre
-28 aprile
 4 ottobre
 12 luglio
 16 febbraio
@@ -594,11 +594,12 @@ Giappone
 23 settembre
 13 maggio
 14 febbraio
-30 ottobre
 6 marzo
 6 luglio
 30 gennaio
+30 ottobre
 26 marzo
+27 maggio
 24 marzo
 5 aprile
 20 febbraio
@@ -606,8 +607,6 @@ Giappone
 14 giugno
 7 gennaio
 29 agosto
-4 novembre
-9 settembre
 
 Entrata in vigore
 
@@ -621,9 +620,9 @@ Entrata in vigore
 1997
 1987
 2002
+1988
 1990
 2002 A
-1988
 1976
 1993 S
 1973
@@ -638,11 +637,12 @@ Entrata in vigore
 1974
 1983
 1983
-1990
 1996
 1992 S
 1980
+1990
 2003
+2004
 1971
 1973
 1978
@@ -650,8 +650,6 @@ Entrata in vigore
 1999
 1997
 2003
-1992 S
-2002
 
 24 settembre
 7 febbraio
@@ -663,9 +661,9 @@ Entrata in vigore
 9 gennaio
 9 marzo
 10 luglio
+28 luglio
 26 aprile
 26 dicembre
-28 luglio
 4 gennaio
 1° marzo
 16 maggio
@@ -680,11 +678,12 @@ Entrata in vigore
 23 dicembre
 13 agosto
 14 maggio
-30 gennaio
 6 giugno
 25 giugno
 30 aprile
+30 gennaio
 26 giugno
+27 maggio
 24 aprile
 5 luglio
 20 maggio
@@ -692,8 +691,6 @@ Entrata in vigore
 14 settembre
 7 aprile
 29 novembre
-9 aprile
-9 dicembre
 
 1974
 1992
@@ -705,9 +702,9 @@ Entrata in vigore
 1998
 1988
 2002
+1988
 1990
 2002
-1988
 1977
 1992
 1973
@@ -722,11 +719,12 @@ Entrata in vigore
 1974
 1983
 1983
-1991
 1996
 1991
 1980
+1991
 2003
+2004
 1972
 1973
 1978
@@ -734,8 +732,6 @@ Entrata in vigore
 1999
 1997
 2003
-1991
-2002
 11
 
 0.444.1
@@ -749,6 +745,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Georgia
+Giappone
 Giordania
 Grecia
 Grenada
@@ -758,6 +756,7 @@ Honduras
 India
 Iran
 Iraq
+Islanda
 Italia
 Kirghizistan
 Kuwait
@@ -769,7 +768,7 @@ Madagascar
 Mali
 Marocco
 Mauritania
-Mauritius
+Maurizio
 Messico
 Mongolia
 Nepal
@@ -779,21 +778,19 @@ Nigeria
 Oman
 Pakistan
 Panama
-Peru
+Paraguay
+Perù
 Polonia
 Portogallo
 Qatar
 Regno Unito*
+Rep. Centrafricana
 Repubblica Ceca
-Repubblica Centrafricana
 Repubblica Dominicana
 Romania
-Ruanda
-Russia
-Senegal
-Serbia e Montenegro
-Siria
 
+4 novembre
+9 settembre
 15 marzo
 5 giugno
 10 settembre
@@ -803,6 +800,7 @@ Siria
 24 gennaio
 27 gennaio
 12 febbraio
+9 novembre
 2 ottobre
 3 luglio
 22 giugno
@@ -824,25 +822,23 @@ Siria
 2 giugno
 30 aprile
 13 agosto
+9 novembre
 24 ottobre
 31 gennaio
 9 dicembre
 20 aprile
 1° agosto
-26 marzo
 1° febbraio
+26 marzo
 7 marzo
 6 dicembre
-25 settembre
-28 aprile
-9 dicembre
-11 settembre
-21 febbraio
 
 12
 
 Entrata in vigore
 
+1992 S
+2002
 1974
 1981
 1992
@@ -852,6 +848,7 @@ Entrata in vigore
 1977
 1975
 1973
+2004 A
 1978
 1995
 1972
@@ -873,21 +870,19 @@ Entrata in vigore
 1978
 1981
 1973
+2004 A
 1979
 1974
 1985
 1977
 2002
-1993 S
 1972
+1993 S
 1973
 1993
-2001
-1988
-1984
-2001 S
-1975
 
+9 aprile
+9 dicembre
 15 giugno
 5 settembre
 10 dicembre
@@ -897,6 +892,7 @@ Entrata in vigore
 24 aprile
 27 aprile
 12 maggio
+9 febbraio
 2 gennaio
 3 ottobre
 22 settembre
@@ -918,21 +914,19 @@ Entrata in vigore
 2 settembre
 30 luglio
 13 novembre
+9 febbraio
 24 gennaio
 30 aprile
 9 marzo
 20 luglio
 1° novembre
-1° gennaio
 1° maggio
+1° gennaio
 7 giugno
 6 marzo
-25 dicembre
-28 luglio
-9 marzo
-27 aprile
-21 maggio
 
+1991
+2002
 1974
 1981
 1992
@@ -942,6 +936,7 @@ Entrata in vigore
 1977
 1975
 1973
+2005
 1979
 1995
 1972
@@ -963,20 +958,16 @@ Entrata in vigore
 1978
 1981
 1973
+2005
 1980
 1974
 1986
 1977
 2002
-1993
 1972
+1993
 1973
 1994
-2001
-1988
-1985
-1992
-1975
 
 Misure da adottare per interdire e impedire
 l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
@@ -988,11 +979,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ruanda
+Russia
+Seicelle
+Senegal
+Serbia e Montenegro
+Siria
 Slovacchia
 Slovenia
 Spagna
 Sri Lanka
 Stati Uniti
+Sudafrica
 Svezia*
 Svizzera
 Tagikistan
@@ -1005,11 +1003,18 @@ Uruguay
 Uzbekistan
 Zambia
 
+25 settembre
+28 aprile
+28 maggio
+9 dicembre
+11 settembre
+21 febbraio
 31 marzo
 5 novembre
 10 gennaio
 7 aprile
 2 settembre
+18 dicembre
 13 gennaio
 3 ottobre
 28 agosto
@@ -1022,18 +1027,23 @@ Zambia
 15 marzo
 21 giugno
 
-*
-
 0.444.1
 
 Entrata in vigore
 
+2001
+1988
+2004 A
+1984
+2001 S
+1975
 1993 S
 1992 S
 1986
 1981
 1983
-0203
+2003
+2003
 2003
 1992 S
 1977
@@ -1045,11 +1055,18 @@ Entrata in vigore
 1996
 1985
 
+25 dicembre
+28 luglio
+28 agosto
+9 marzo
+27 aprile
+21 maggio
 1° gennaio
 25 giugno
 10 aprile
 7 luglio
 2 dicembre
+18 marzo
 13 aprile
 3 gennaio
 9 settembre
@@ -1062,11 +1079,18 @@ Entrata in vigore
 15 giugno
 21 settembre
 
+2001
+1988
+2004
+1985
+1992
+1975
 1993
 1991
 1986
 1981
 1983
+2004
 2003
 2004
 1991
@@ -1079,12 +1103,14 @@ Entrata in vigore
 1996
 1985
 
-Riserve e dichiarazioni vedi qui appresso.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese
-possono essere consultati nel sito Internet dell’Organizzazione delle Nazioni Unite per
-l’educazione, la scienza e la cultura (UNESCO) mondiale della proprietà intellettuale:
-http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite per l’educazione,
+la scienza e la cultura (UNESCO):
+http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml oppure ottenuti presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
 3003 Berna.
+a La Conv. non si applica alle Isole Faeröer.
+*
 
 13
 

@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Übereinkommen vom 14. November 1970 über die Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr, Ausfuhr und Übereignung von Kulturgut"
 lang: "de"
-version: "2004-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20040103/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20040103-de-pdf-a.pdf"
+version: "2005-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20050308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20050308-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. Oktober 2003
 In Kraft getreten für die Schweiz am 3. Januar 2004
 
-(Stand am 15. Juni 2004)
+(Stand am 29. März 2005)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -106,12 +106,13 @@ Gegenstände aus dem Gebiet der Ethnologie;
 g)
 
 Gut von künstlerischem Interesse wie
-i) Bilder, Gemälde und Zeichnungen, die ausschliesslich von Hand auf irgendeinem Träger und in irgendeinem Material angefertigt sind (ausgenommen industrielle Entwürfe und handverzierte Manufakturwaren);
+i) Bilder, Gemälde und Zeichnungen, die ausschliesslich von Hand auf
+irgendeinem Träger und in irgendeinem Material angefertigt sind (ausgenommen industrielle Entwürfe und handverzierte Manufakturwaren);
 ii) Originalarbeiten der Bildhauerkunst und der Skulptur in irgendeinem
 Material;
 iii) Originalgravuren, -drucke und -lithografien;
 iv) Originale von künstlerischen Zusammenstellungen und Montagen in
-irgendeinem Material
+irgendeinem Material;
 
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
 Ausfuhr und Übereignung von Kulturgut - Übereink.
@@ -487,44 +488,6 @@ Paris abgehaltenen und am 14. November 1970 für beendet erklärten 16. Tagung
 ordnungsgemäss angenommen wurde.
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Übereinkommens am 21. Januar 2004
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
-
-Ägypten
-Algerien
-Angola
-Argentinien
-Armenien
-Aserbaidschan
-
-5. April
-1973
-24. Juni
-1974
-7. November 1991
-11. Januar
-1973
-5. September 1993 N
-25. August
-1999
-
-5. Juli
-1973
-24. September 1974
-7. Februar
-1992
-11. April
-1973
-22. September 1991
-25. November 1999
-
 3
 
 10
@@ -536,15 +499,19 @@ Ausfuhr und Übereignung von Kulturgut - Übereink.
 
 0.444.1
 
+Geltungsbereich am 8. März 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
-
+Ägypten
+Algerien
+Angola
+Argentinien
+Armenien
+Aserbaidschan
 Australien
 Bahamas
 Bangladesch
@@ -560,7 +527,8 @@ Burkina Faso
 China
 Costa Rica
 Côte d’Ivoire
-Dänemark*
+Dänemarka
+Grönland
 Dominikanische Republik
 Ecuador
 El Salvador
@@ -577,174 +545,178 @@ Honduras
 Indien
 Irak
 Iran
+Island
 Italien
-Japan
-Jordanien
-Kambodscha
-Kamerun
-Kanada
-Katar
-Kirgisistan
-Kolumbien
-Kongo (Kinshasa)
-Korea (Nord-)
 
+5. April
+24. Juni
+7. November
+11. Januar
+5. September
+25. August
 30. Oktober
-1989
 9. Oktober
-1997
-9. Dezember 1987
+9. Dezember
 10. April
-2002
 28. April
-1988
 26. Januar
-1990
-26. September 2002 B
+26. September
 4. Oktober
-1976
 12. Juli
-1993 N
 16. Februar
-1973
-15. September 1971
+15. September
 7. April
-1987
-28. November 1989
+28. November
 6. März
-1996
 30. Oktober
-1990
 26. März
-2003
+27. Mai
 7. März
-1973
 24. März
-1971
 20. Februar
-1978
 27. Oktober
-1995
 14. Juni
-1999
 7. Januar
-1997
 29. August
-2003
-4. November 1992 N
-10. September 1992
+4. November
+10. September
 5. Juni
-1981
 14. Januar
-1985
 18. März
-1979
 19. März
-1979
 24. Januar
-1977
 12. Februar
-1973
 27. Januar
-1975
+9. November
 2. Oktober
-1978
-9. September 2002
-15. März
-1974
-26. September 1972
-24. Mai
-1972
-28. März
-1978
-20. April
-1977
-3. Juli
-1995
-24. Mai
-1988
-23. September 1974
-13. Mai
-1983
 
-30. Januar
-1990
-9. Januar
-1998
-9. März
-1988
-10. Juli
-2002
-28. Juli
-1988
-26. April
-1990
-26. Dezember 2002
-4. Januar
-1977
-1. März
-1992
-16. Mai
+In-Kraft-Treten
+
 1973
-24. April
-1972
-7. Juli
-1987
-28. Februar
-1990
-6. Juni
-1996
-30. Januar
-1991
-26. Juni
-2003
-7. Juni
-1973
-24. April
-1972
-20. Mai
-1978
-27. Januar
-1996
-14. September 1999
-7. April
-1997
-29. November 2003
-9. April
-1991
-10. Dezember 1992
-5. September 1981
-14. April
-1985
-18. Juni
-1979
-19. Juni
-1979
-24. April
-1977
-12. Mai
-1973
-27. April
-1975
-2. Januar
-1979
-9. Dezember 2002
-15. Juni
 1974
-26. Dezember 1972
-24. August
-1972
-28. Juni
-1978
-20. Juli
-1977
-3. Oktober
-1995
-24. August
+1991
+1973
+1993 N
+1999
+1989
+1997
+1987
+2002
 1988
-23. Dezember 1974
-13. August
-1983
+1990
+2002 B
+1976
+1993 N
+1973
+1971
+1987
+1989
+1996
+1990
+2003
+2004
+1973
+1971
+1978
+1995
+1999
+1997
+2003
+1992 N
+1992
+1981
+1985
+1979
+1979
+1977
+1973
+1975
+2004 B
+1978
+
+5. Juli
+24. September
+7. Februar
+11. April
+22. September
+25. November
+30. Januar
+9. Januar
+9. März
+10. Juli
+28. Juli
+26. April
+26. Dezember
+4. Januar
+1. März
+16. Mai
+24. April
+7. Juli
+28. Februar
+6. Juni
+30. Januar
+26. Juni
+27. Mai
+7. Juni
+24. April
+20. Mai
+27. Januar
+14. September
+7. April
+29. November
+9. April
+10. Dezember
+5. September
+14. April
+18. Juni
+19. Juni
+24. April
+12. Mai
+27. April
+9. Februar
+2. Januar
+
+1973
+1974
+1992
+1973
+1991
+1999
+1990
+1998
+1988
+2002
+1988
+1990
+2002
+1977
+1992
+1973
+1972
+1987
+1990
+1996
+1991
+2003
+2004
+1973
+1972
+1978
+1996
+1999
+1997
+2003
+1991
+1992
+1981
+1985
+1979
+1979
+1977
+1973
+1975
+2005
+1979
 11
 
 0.444.1
@@ -755,11 +727,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
-
+Japan
+Jordanien
+Kambodscha
+Kamerun
+Kanada
+Katar
+Kirgisistan
+Kolumbien
+Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -782,6 +761,7 @@ Nigeria
 Oman
 Pakistan
 Panama
+Paraguay
 Peru
 Polen
 Portugal
@@ -793,193 +773,213 @@ Saudi-Arabien
 Schweden*
 Schweiz
 Senegal
+
+9. September
+15. März
+26. September
+24. Mai
+28. März
+20. April
+3. Juli
+24. Mai
+23. September
+13. Mai
+14. Februar
+6. Juli
+30. Januar
+22. Juni
+25. August
+9. Januar
+27. Juli
+21. Juni
+6. April
+3. Februar
+27. April
+27. Februar
+30. April
+4. Oktober
+23. Mai
+23. Juni
+19. April
+16. Oktober
+24. Januar
+2. Juni
+30. April
+13. August
+9. November
+24. Oktober
+31. Januar
+9. Dezember
+25. September
+6. Dezember
+28. April
+21. Juni
+8. September
+13. Januar
+3. Oktober
+9. Dezember
+
+12
+
+In-Kraft-Treten
+
+2002
+1974
+1972
+1972
+1978
+1977
+1995
+1988
+1974
+1983
+1983
+1992 N
+1980
+1972
+1972
+1973
+1998
+1989
+1987
+2003
+1977
+1978
+1997 N
+1972
+1991
+1976
+1977
+1972
+1972
+1978
+1981
+1973
+2004 B
+1979
+1974
+1985
+2001
+1993
+1988
+1985
+1976
+2003
+2003
+1984
+
+9. Dezember
+15. Juni
+26. Dezember
+24. August
+28. Juni
+20. Juli
+3. Oktober
+24. August
+23. Dezember
+13. August
+14. Mai
+25. Juni
+30. April
+22. September
+25. November
+9. April
+27. Oktober
+21. September
+6. Juli
+3. Mai
+27. Juli
+27. Mai
+17. November
+4. Januar
+23. August
+23. September
+19. Juli
+16. Januar
+24. April
+2. September
+30. Juli
+13. November
+9. Februar
+24. Januar
+30. April
+9. März
+25. Dezember
+6. März
+28. Juli
+21. September
+8. Dezember
+13. April
+3. Januar
+9. März
+
+2002
+1974
+1972
+1972
+1978
+1977
+1995
+1988
+1974
+1983
+1983
+1991
+1980
+1972
+1972
+1973
+1998
+1989
+1987
+2003
+1977
+1978
+1991
+1973
+1991
+1976
+1977
+1973
+1972
+1978
+1981
+1973
+2005
+1980
+1974
+1986
+2001
+1994
+1988
+1985
+1976
+2003
+2004
+1985
+
+Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
+Ausfuhr und Übereignung von Kulturgut - Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
 Serbien und Montenegro
+Seychellen
 Slowakei
 Slowenien
 Spanien
 Sri Lanka
+Südafrika
 Syrien
 Tadschikistan
 Tansania
 Tschechische Republik
 Tunesien
 Türkei
-
-14. Februar
-1983
-6. Juli
-1992 N
-30. Januar
-1980
-22. Juni
-1972
-25. August
-1972
-9. Januar
-1973
-27. Juli
-1998
-21. Juni
-1989
-6. April
-1987
-3. Februar
-2003
-27. April
-1977
-27. Februar
-1978
-30. April
-1997 N
-4. Oktober
-1972
-23. Mai
-1991
-23. Juni
-1976
-19. April
-1977
-16. Oktober
-1972
-24. Januar
-1972
-2. Juni
-1978
-30. April
-1981
-13. August
-1973
-24. Oktober
-1979
-31. Januar
-1974
-9. Dezember 1985
-25. September 2001
-6. Dezember 1993
-28. April
-1988
-21. Juni
-1985
-8. September 1976
-13. Januar
-0203
-3. Oktober
-2003
-9. Dezember 1984
-11. September 2001 N
-31. März
-1993 N
-5. November 1992 N
-10. Januar
-1986
-7. April
-1981
-21. Februar
-1975
-28. August
-1992 N
-2. August
-1977
-26. März
-1993 N
-10. März
-1975
-21. April
-1981
-
-14. Mai
-1983
-25. Juni
-1991
-30. April
-1980
-22. September 1972
-25. November 1972
-9. April
-1973
-27. Oktober
-1998
-21. September 1989
-6. Juli
-1987
-3. Mai
-2003
-27. Juli
-1977
-27. Mai
-1978
-17. November 1991
-4. Januar
-1973
-23. August
-1991
-23. September 1976
-19. Juli
-1977
-16. Januar
-1973
-24. April
-1972
-2. September 1978
-30. Juli
-1981
-13. November 1973
-24. Januar
-1980
-30. April
-1974
-9. März
-1986
-25. Dezember 2001
-6. März
-1994
-28. Juli
-1988
-21. September 1985
-8. Dezember 1976
-13. April
-2003
-3. Januar
-2004
-9. März
-1985
-27. April
-1992
-1. Januar
-1993
-25. Juni
-1991
-10. April
-1986
-7. Juli
-1981
-21. Mai
-1975
-9. September 1991
-2. November 1977
-1. Januar
-1993
-10. Juni
-1975
-21. Juli
-1981
-
-12
-
-Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
-Ausfuhr und Übereignung von Kulturgut - Übereink.
-
-0.444.1
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
-
 Ukraine
 Ungarn
 Uruguay
@@ -989,44 +989,109 @@ Vereinigtes Königreich*
 Zentralafrikanische Republik
 Zypern
 
+11. September
+28. Mai
+31. März
+5. November
+10. Januar
+7. April
+18. Dezember
+21. Februar
+28. August
+2. August
+26. März
+10. März
+21. April
 28. April
-1988
 23. Oktober
-1978
 9. August
-1977
 15. März
-1996
-2. September 1983
+2. September
 1. August
-2002
 1. Februar
-1972
 19. Oktober
-1979
-
-28. Juli
-1988
-23. Januar
-1979
-9. November 1977
-15. Juni
-1996
-2. Dezember 1983
-1. November 2002
-1. Mai
-1972
-19. Januar
-1980
 
 *
 
-Vorbehalte und Erklärungen siehe hiernach.
+a
+
+0.444.1
+
+In-Kraft-Treten
+
+2001 N
+2004 B
+1993 N
+1992 N
+1986
+1981
+2003
+1975
+1992 N
+1977
+1993 N
+1975
+1981
+1988
+1978
+1977
+1996
+1983
+2002
+1972
+1979
+
+27. April
+28. August
+1. Januar
+25. Juni
+10. April
+7. Juli
+18. März
+21. Mai
+9. September
+2. November
+1. Januar
+10. Juni
+21. Juli
+28. Juli
+23. Januar
+9. November
+15. Juni
+2. Dezember
+1. November
+1. Mai
+19. Januar
+
+1992
+2004
+1993
+1991
+1986
+1981
+2004
+1975
+1991
+1977
+1993
+1975
+1981
+1988
+1979
+1977
+1996
+1983
+2002
+1972
+1980
+
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 und französischenTexte können auf der Internet-Seite der Organisation der Vereinten
 Nationen für Erziehung, Wissenschaft und Kultur ((UNESCO):
 http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen gilt nicht für die Färöer.
 
 13
 
