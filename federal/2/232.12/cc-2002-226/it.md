@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Legge federale del 5 ottobre 2001 sulla protezione del design (Legge sul design, LDes)"
 short: "LDes"
 lang: "it"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20020701-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione del design
 232.12
 
 (Legge sul design, LDes)
-del 5 ottobre 2001 (Stato 25 giugno 2002)
+del 5 ottobre 2001 (Stato 21 dicembre 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 122 e 123 della Costituzione federale1;
@@ -42,13 +42,15 @@ accessibile al pubblico un design identico che poteva essere noto negli ambienti
 economici svizzeri del settore.
 3 Il design non è originale se, nell’effetto generale da esso suscitato, si distingue sol-
 
-tanto in virtù di caratteristiche insignificanti da un design che poteva essere noto negli ambienti economici svizzeri del settore.
+tanto in virtù di caratteristiche insignificanti da un design che poteva essere noto
+negli ambienti economici svizzeri del settore.
 Art. 3
 
 Divulgazioni non opponibili
 
 La divulgazione di un design durante i dodici mesi che precedono la data di deposito
-o di priorità non è opponibile alla persona che è titolare del diritto di protezione (titolare del diritto), se:
+o di priorità non è opponibile alla persona che è titolare del diritto di protezione
+(titolare del diritto), se:
 a.
 
 terzi hanno abusivamente divulgato il design a danno dell’avente diritto;
@@ -66,7 +68,6 @@ FF 2000 2432
 1
 
 232.12
-
 Art. 4
 
 Proprietà industriale
@@ -117,9 +118,9 @@ Legittimazione al deposito
 1 È legittimato al deposito chi ha creato il design, il suo successore in diritto o terzi
 
 cui il diritto appartiene in virtù di un altro titolo giuridico.
-2 Qualora più persone abbiano creato insieme un design, esse sono legittimate al de-
+2 Qualora più persone abbiano creato insieme un design, esse sono legittimate al
 
-posito in comune, salvo convenzione contraria.
+deposito in comune, salvo convenzione contraria.
 
 Sezione 3: Estensione della protezione ed effetti
 Art. 8
@@ -127,13 +128,15 @@ Art. 8
 Estensione della protezione
 
 La protezione del diritto di design si estende ai design che presentano gli stessi
-caratteri essenziali e suscitano pertanto il medesimo effetto generale del design registrato.
+caratteri essenziali e suscitano pertanto il medesimo effetto generale del design
+registrato.
 
 3
 
 2
 
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
 
 232.12
 
@@ -165,9 +168,10 @@ Art. 12
 
 Diritto di proseguire l’uso
 
-1 Il titolare del diritto non può vietare a terzi di continuare a usare, nella stessa misu-
+1 Il titolare del diritto non può vietare a terzi di continuare a usare, nella stessa
 
-ra, un design che avevano usato in buona fede in Svizzera durante i seguenti periodi:
+misura, un design che avevano usato in buona fede in Svizzera durante i seguenti
+periodi:
 a.
 
 prima della data di deposito o di priorità;
@@ -189,15 +193,17 @@ di pagamento dell’emolumento relativo a un ulteriore periodo di protezione e i
 giorno in cui è stata presentata la domanda di proseguimento della procedura
 (art. 31) o che hanno effettuato a tale scopo speciali preparativi.
 2 Il diritto di coutenza è trasferibile soltanto insieme all’azienda.
-3 Chi rivendica il diritto di coutenza deve versare al titolare del diritto un equo in-
+3 Chi rivendica il diritto di coutenza deve versare al titolare del diritto un equo
+indennizzo a partire dal risorgere del diritto di design.
 
-dennizzo a partire dal risorgere del diritto di design.
 Art. 14
 
 Trasferimento
 
 1 Il titolare del diritto può trasferire interamente o in parte il diritto di design.
-2 Per essere valido il trasferimento esige la forma scritta, ma non l’iscrizione nel registro. Esso ha effetto nei confronti di terzi in buona fede soltanto una volta iscritto
+2 Per essere valido il trasferimento esige la forma scritta, ma non l’iscrizione nel
+
+registro. Esso ha effetto nei confronti di terzi in buona fede soltanto una volta iscritto
 nel registro.
 
 3
@@ -221,22 +227,25 @@ Art. 15
 
 Licenza
 
-1 Il titolare del diritto può concedere a terzi l’uso esclusivo o non esclusivo del di-
+1 Il titolare del diritto può concedere a terzi l’uso esclusivo o non esclusivo del
 
-ritto di design o di singole facoltà da esso derivanti.
+diritto di design o di singole facoltà da esso derivanti.
 2 La licenza è iscritta nel registro su domanda di una delle parti. In tal modo diventa
-opponibile a ogni diritto sul design acquisito posteriormente.
 
+opponibile a ogni diritto sul design acquisito posteriormente.
 Art. 16
 
 Usufrutto e pegno
 
 1 Il diritto di design può essere oggetto di usufrutto o costituito in pegno.
-2 L’usufrutto e la costituzione in pegno sono opponibili a un acquirente in buona fede del diritto di design soltanto quando sono iscritti nel registro. La registrazione
+2 L’usufrutto e la costituzione in pegno sono opponibili a un acquirente in buona
+
+fede del diritto di design soltanto quando sono iscritti nel registro. La registrazione
 avviene su domanda di una delle parti.
 3 Fino alla registrazione del diritto di usufrutto, i titolari di licenza in buona fede
-possono liberarsi degli obblighi fornendo le prestazioni al precedente titolare del diritto.
 
+possono liberarsi degli obblighi fornendo le prestazioni al precedente titolare del
+diritto.
 Art. 17
 
 Esecuzione
@@ -245,8 +254,10 @@ Il diritto di design può essere oggetto di procedure esecutive.
 
 Sezione 4: Rappresentanza
 Art. 18
-1 Chi è parte in una procedura amministrativa o giudiziaria secondo la presente legge e non ha né sede né domicilio in Svizzera deve designare come rappresentante
-una persona residente in Svizzera.
+1 Chi è parte in una procedura amministrativa o giudiziaria secondo la presente legge
+
+e non ha né sede né domicilio in Svizzera deve designare come rappresentante una
+persona residente in Svizzera.
 2 Sono fatte salve le disposizioni che disciplinano l’esercizio della rappresentanza
 
 processuale a titolo professionale.
@@ -286,8 +297,9 @@ il differimento della pubblicazione ai sensi dell’articolo 26, si può inviare
 protezione del design debba essere mantenuta dopo la scadenza del differimento5, va
 preventivamente fatta pervenire all’Istituto una raffigurazione del design idonea per
 la riproduzione.
-4 Contro versamento di un emolumento, il design può essere corredato di una descrizione di 100 parole al massimo al fine di spiegare la raffigurazione.
+4 Contro versamento di un emolumento, il design può essere corredato di una descri-
 
+zione di 100 parole al massimo al fine di spiegare la raffigurazione.
 Art. 20
 
 Deposito cumulativo
@@ -309,8 +321,10 @@ diritto al deposito.
 5
 6
 
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
 RS 0.232.121.3
 
 5
@@ -343,34 +357,42 @@ Requisiti formali
 
 razione di priorità. L’Istituto può esigere la presentazione di un attestato di priorità.
 2 La pretesa decade se i termini e i requisiti formali stabiliti dal Consiglio federale
+
 non sono rispettati.
-3 La registrazione di una priorità crea unicamente una presunzione a favore del tito-
+3 La registrazione di una priorità crea unicamente una presunzione a favore del
 
-lare del diritto.
+titolare del diritto.
 
-Sezione 3: Registrazione e pubblicazione
+Sezione 3:
+Registrazione e rinnovo della protezione; comunicazione elettronica
+con le autorità9
 Art. 24
 
 Registrazione
 
-1 Un design depositato conformemente alle prescrizioni giuridiche è iscritto nel regi-
+1 Un design depositato conformemente alle prescrizioni giuridiche è iscritto nel
 
-stro.
+registro.
 2 L’Istituto non entra nel merito della domanda di registrazione, se i requisiti formali
+
 secondo l’articolo 19 capoversi 1 e 2 non sono soddisfatti.
 3 L’Istituto respinge la domanda di registrazione quando è evidente che esiste un
+
 motivo d’esclusione secondo l’articolo 4 lettere a, d o e.
 4 Nel registro sono inoltre iscritte tutte le modificazioni relative al diritto di design o
 
 agli aventi diritto. Il Consiglio federale può prevedere l’iscrizione di ulteriori indicazioni, come restrizioni della libertà di disporre decise da giudici o da autorità preposte alle procedure esecutive.
-
 7
 8
+9
 
 6
 
 RS 0.232.01/.04
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
+Nuovo testo giusta il n. 5 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
+dal 1° gen. 2005 (RS 943.03).
 
 232.12
 
@@ -389,15 +411,36 @@ Art. 26
 
 Differimento della pubblicazione
 
-1 Il depositante9 può chiedere per scritto che la pubblicazione sia differita di 30 mesi
+1 Il
 
-al massimo a contare dalla data di deposito o di priorità.
-2 Durante il periodo di differimento, il titolare del diritto può chiedere in ogni mo-
+depositante10 può chiedere per scritto che la pubblicazione sia differita di
+30 mesi al massimo a contare dalla data di deposito o di priorità.
 
-mento la pubblicazione immediata.
+2 Durante il periodo di differimento, il titolare del diritto può chiedere in ogni
+
+momento la pubblicazione immediata.
 3 L’Istituto mantiene segreto il design depositato fino alla scadenza del periodo di
-differimento. Il segreto è mantenuto illimitatamente, se il deposito viene ritirato prima della scadenza del periodo di differimento.
 
+differimento. Il segreto è mantenuto illimitatamente, se il deposito viene ritirato
+prima della scadenza del periodo di differimento.
+Art. 26a11
+
+Comunicazione elettronica con le autorità
+
+1 Il Consiglio federale può autorizzare l’Istituto a disciplinare le comunicazioni per
+
+via elettronica nel quadro delle disposizioni generali sull’amministrazione della
+giustizia federale.
+2 I fascicoli e gli atti possono essere tenuti e conservati in forma elettronica.
+3 Il registro può essere tenuto in forma elettronica.
+4 L’Istituto può rendere i suoi dati accessibili a terzi in particolare attraverso la
+
+procedura elettronica di richiamo; esso può esigere una rimunerazione per questo
+servizio.
+5 Le pubblicazioni dell’Istituto possono essere fatte in forma elettronica; la versione
+
+elettronica è tuttavia determinante soltanto se i dati sono pubblicati esclusivamente
+in forma elettronica.
 Art. 27
 
 Pubblicità del registro e consultazione degli atti
@@ -407,11 +450,28 @@ Pubblicità del registro e consultazione degli atti
 chiedere estratti; è fatto salvo l’articolo 26.
 2 Chiunque ha inoltre il diritto di prendere visione del fascicolo relativo ai design
 
-registrati. Il Consiglio federale può restringere il diritto alla consultazione soltanto
-se vi si oppongono segreti di fabbricazione o di affari o altri interessi preponderanti.
-3 A titolo eccezionale il fascicolo può essere consultato prima dell’iscrizione a condizione che questo non abbia effetti sulle condizioni e sull’estensione della protezione (art. 2-17). Il Consiglio federale disciplina i dettagli.
+registrati. Il Consiglio federale può restringere il diritto alla consultazione soltanto se
+vi si oppongono segreti di fabbricazione o di affari o altri interessi preponderanti.
+3A
 
+titolo eccezionale il fascicolo può essere consultato prima dell’iscrizione a
+condizione che questo non abbia effetti sulle condizioni e sull’estensione della
+protezione (art. 2–17). Il Consiglio federale disciplina i dettagli.
+
+10
+11
+
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
+Introdotto dal n. 5 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
+1° gen. 2005 (RS 943.03).
+
+7
+
+232.12
 Art. 28
+
+Proprietà industriale
 
 Cancellazione della registrazione
 
@@ -443,45 +503,48 @@ Deposito internazionale
 Chi effettua il deposito internazionale di un disegno o modello industriale (design)
 con denominazione Svizzera consegue la protezione garantita dalla presente legge
 come nel caso di deposito in Svizzera. Qualora le disposizioni dell’Accordo dell’Aja
-
-9
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
-
-7
-
-232.12
-
-Proprietà industriale
-
-del 6 novembre 192510 concernente il deposito internazionale dei disegni o modelli
+del 6 novembre 192512 concernente il deposito internazionale dei disegni o modelli
 industriali siano più favorevoli al depositario internazionale di quelle della presente
 legge, esse prevalgono su queste ultime.
 
 Sezione 4: Emolumenti
 Art. 30
-L’ammontare degli emolumenti da pagare secondo la presente legge e la relativa ordinanza nonché le modalità di pagamento sono retti dal Regolamento del 28 aprile
-199711 sulle tasse dell’Istituto della proprietà intellettuale (OT-IPI).
+L’ammontare degli emolumenti da pagare secondo la presente legge e la relativa
+ordinanza nonché le modalità di pagamento sono retti dal Regolamento del 28 aprile
+199713 sulle tasse dell’Istituto della proprietà intellettuale (OT-IPI).
 
 Capitolo 3: Protezione giuridica
 Sezione 1:
 Proseguimento della procedura in caso di inosservanza dei termini
 Art. 31
-1 Se non osserva un termine che va rispettato nei confronti dell’Istituto, il depositante12 o il titolare del diritto può chiedere per scritto all’Istituto il proseguimento
-della procedura.
+1 Se non osserva un termine che va rispettato nei confronti dell’Istituto, il depositan-
+
+te14 o il titolare del diritto può chiedere per scritto all’Istituto il proseguimento della
+procedura.
 2 La domanda deve essere presentata entro due mesi dal momento in cui si è avuto
+conoscenza dell’inosservanza del termine, ma al massimo entro sei mesi dalla sca-
 
-conoscenza dell’inosservanza del termine, ma al massimo entro sei mesi dalla scadenza del termine non osservato. Entro detti termini, il depositante13 o il titolare del
-diritto deve inoltre aver compiuto integralmente l’atto omesso e pagato l’emolumento per il proseguimento della procedura.
-3 L’accettazione della domanda di proseguimento della procedura da parte dell’Istituto ripristina la situazione che si sarebbe avuta compiendo l’atto per tempo.
-4 Il proseguimento della procedura è escluso in caso di inosservanza dei termini:
-
-10
-11
 12
 13
+14
 
 8
+
+RS 0.232.121.1/.2
+RS 232.148
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
+
+232.12
+
+Legge sul design
+
+denza del termine non osservato. Entro detti termini, il depositante15 o il titolare del
+diritto deve inoltre aver compiuto integralmente l’atto omesso e pagato l’emolumento per il proseguimento della procedura.
+3 L’accettazione della domanda di proseguimento della procedura da parte dell’Isti-
+
+tuto ripristina la situazione che si sarebbe avuta compiendo l’atto per tempo.
+4 Il proseguimento della procedura è escluso in caso di inosservanza dei termini:
 
 a.
 
@@ -490,15 +553,6 @@ per la presentazione della domanda di proseguimento della procedura;
 b.
 
 per rivendicare una priorità.
-
-RS 0.232.121.1/.2
-RS 232.148
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
-
-232.12
-
-Legge sul design
 
 Sezione 2: Ricorso davanti alla Commissione di ricorso
 Art. 32
@@ -535,6 +589,18 @@ Azione d’esecuzione di una prestazione
 1 Il titolare del diritto, che è leso o rischia di essere leso nel suo diritto, può chiedere
 
 al giudice di:
+
+15
+
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
+
+9
+
+232.12
+
+Proprietà industriale
+
 a.
 
 proibire una lesione imminente;
@@ -546,25 +612,19 @@ far cessare una lesione attuale;
 c.
 
 obbligare la parte convenuta a indicare la provenienza e l’entità degli oggetti
-in suo possesso prodotti illecitamente nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
+in suo possesso prodotti illecitamente nonché i destinatari e l’entità delle
+loro ulteriori forniture ad acquirenti commerciali.
 
-2 Sono fatte salve le azioni secondo il Codice delle obbligazioni14 volte al risarcimento del danno, alla riparazione del torto morale, nonché alla consegna dell’utile
+2 Sono fatte salve le azioni secondo il Codice delle obbligazioni16 volte al risarcimento del danno, alla riparazione del torto morale, nonché alla consegna dell’utile
 secondo le disposizioni della gestione d’affari senza mandato.
-3 L’azione d’esecuzione di una prestazione può essere promossa soltanto dopo
-l’iscrizione del design nel registro. Un danno può essere fatto valere con effetto retroattivo al momento in cui la parte convenuta ha avuto conoscenza del contenuto
+3 L’azione
+
+d’esecuzione di una prestazione può essere promossa soltanto dopo
+l’iscrizione del design nel registro. Un danno può essere fatto valere con effetto
+retroattivo al momento in cui la parte convenuta ha avuto conoscenza del contenuto
 della domanda di registrazione.
 
-14
-
-RS 220
-
-9
-
-232.12
-
-Proprietà industriale
-
-4 Chi dispone di una licenza esclusiva15 è legittimato in proprio all’azione indipendentemente dal fatto che la licenza sia iscritta nel registro, sempre che il contratto di
+4 Chi dispone di una licenza esclusiva17 è legittimato in proprio all’azione indipendentemente dal fatto che la licenza sia iscritta nel registro, sempre che il contratto di
 licenza non lo escluda espressamente. Tutti i titolari di una licenza possono intervenire in un’azione per contraffazione per far valere il danno da essi subìto.
 
 Art. 36
@@ -572,7 +632,8 @@ Art. 36
 Confisca nella procedura civile
 
 Il giudice può ordinare la confisca e la realizzazione o la distruzione degli oggetti
-prodotti illecitamente o delle installazioni, apparecchi e altri mezzi che servono prevalentemente alla loro produzione.
+prodotti illecitamente o delle installazioni, apparecchi e altri mezzi che servono
+prevalentemente alla loro produzione.
 Art. 37
 
 Giurisdizione cantonale unica
@@ -587,11 +648,27 @@ Provvedimenti cautelari
 diritto di design, tale da potergli causare un pregiudizio difficilmente riparabile, può
 chiedere al giudice di ordinare provvedimenti cautelari.
 2 Può in particolare chiedere al giudice di ordinare provvedimenti per assicurare le
+
 prove, per indagare sull’origine degli oggetti prodotti illecitamente, per il mantenimento dello stato di fatto o per l’esecuzione a titolo cautelativo di pretese di cessazione o di divieto della turbativa.
 3 Sono inoltre applicabili per analogia gli articoli 28c-28f del Codice civile sviz-
 
-zero16.
+zero18.
 4 L’articolo 35 capoverso 4 è applicabile per analogia.
+
+16
+17
+18
+
+10
+
+RS 220
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
+RS 210
+
+232.12
+
+Legge sul design
 
 Art. 39
 
@@ -605,18 +682,6 @@ Comunicazione delle sentenze
 
 Il giudice comunica all’Istituto le sentenze cresciute in giudicato che implicano la
 modifica di un’iscrizione nel registro.
-
-15
-16
-
-10
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
-RS 210
-
-232.12
-
-Legge sul design
 
 Sezione 4: Diritto penale
 Art. 41
@@ -642,14 +707,14 @@ delle loro ulteriori forniture ad acquirenti commerciali,
 su querela del titolare del diritto è punito con la detenzione fino a un anno o con la
 multa fino a 100 000 franchi
 2 I reati commessi per mestiere sono perseguiti d’ufficio. La pena è della detenzione
-e della multa fino a 100 000 franchi.
 
+e della multa fino a 100 000 franchi.
 Art. 42
 
 Infrazioni commesse nell’azienda
 
 Ai dipendenti, mandatari o rappresentanti che commettono infrazioni nell’azienda
-sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 197417 sul diritto
+sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 197419 sul diritto
 penale amministrativo.
 Art. 43
 
@@ -658,32 +723,33 @@ Sospensione del procedimento
 1 Il giudice può sospendere il procedimento penale quando l’imputato fa valere in un
 
 procedimento civile la nullità o la non violazione del diritto di design.
-2 Qualora in un procedimento penale si sostenga la nullità o la non violazione del di-
+2 Qualora in un procedimento penale si sostenga la nullità o la non violazione del
 
-ritto di design, il giudice può fissare un termine adeguato per farle valere in un procedimento civile.
+diritto di design, il giudice può fissare un termine adeguato per farle valere in un
+procedimento civile.
 3 Durante la sospensione del procedimento è sospesa anche la prescrizione.
 
-Art. 44
-
-Confisca nella procedura penale
-
-Anche in caso di assoluzione, il giudice può ordinare la confisca o la distruzione degli oggetti prodotti illecitamente e delle installazioni, apparecchi e altri mezzi che
-servono prevalentemente alla loro produzione.
-Art. 45
-
-Perseguimento penale
-
-Il perseguimento penale compete ai Cantoni.
-
-17
+19
 
 RS 313.0
 
 11
 
 232.12
+Art. 44
 
 Proprietà industriale
+
+Confisca nella procedura penale
+
+Anche in caso di assoluzione, il giudice può ordinare la confisca o la distruzione
+degli oggetti prodotti illecitamente e delle installazioni, apparecchi e altri mezzi che
+servono prevalentemente alla loro produzione.
+Art. 45
+
+Perseguimento penale
+
+Il perseguimento penale compete ai Cantoni.
 
 Sezione 5: Intervento dell’Amministrazione delle dogane
 Art. 46
@@ -694,9 +760,9 @@ Denuncia di invii palesemente illeciti
 
 del diritto di un design depositato, se questi è noto, su determinati invii quando sia
 palese l’imminente importazione, esportazione o transito di oggetti prodotti illecitamente.
-2 In tali casi l’Amministrazione delle dogane è autorizzata a trattenere gli oggetti du-
+2 In tali casi l’Amministrazione delle dogane è autorizzata a trattenere gli oggetti
 
-rante tre giorni feriali affinché il titolare del diritto possa presentare una domanda
+durante tre giorni feriali affinché il titolare del diritto possa presentare una domanda
 giusta l’articolo 47.
 Art. 47
 
@@ -705,45 +771,54 @@ Domanda d’intervento
 1 Se ha indizi concreti per ritenere imminente l’importazione, l’esportazione o il
 
 transito di oggetti prodotti illecitamente, il titolare del diritto o di una licenza di un
-design depositato può chiedere per scritto all’Amministrazione delle dogane di rifiutare lo svincolo di tali oggetti.
+design depositato può chiedere per scritto all’Amministrazione delle dogane di
+rifiutare lo svincolo di tali oggetti.
 2 La persona che presenta la domanda (richiedente) deve fornire tutte le indicazioni
-di cui dispone e che sono necessarie per la decisione dell’Amministrazione delle dogane; fornisce tra l’altro una descrizione esatta degli oggetti.
-3 L’Amministrazione delle dogane decide definitivamente in merito alla domanda.
-Può riscuotere una tassa18 a copertura delle spese amministrative.
 
+di cui dispone e che sono necessarie per la decisione dell’Amministrazione delle
+dogane; fornisce tra l’altro una descrizione esatta degli oggetti.
+3 L’Amministrazione delle dogane decide definitivamente in merito alla domanda.
+
+Può riscuotere una tassa20 a copertura delle spese amministrative.
 Art. 48
 
 Trattenuta degli oggetti
 
-1 Se, in base a una domanda giusta l’articolo 47, ha il sospetto fondato che un de-
+1 Se, in base a una domanda giusta l’articolo 47, ha il sospetto fondato che un deter-
 
-terminato oggetto destinato all’importazione, all’esportazione o al transito sia prodotto illecitamente, l’Amministrazione delle dogane lo comunica al richiedente.
+minato oggetto destinato all’importazione, all’esportazione o al transito sia prodotto
+illecitamente, l’Amministrazione delle dogane lo comunica al richiedente.
 2 L’Amministrazione delle dogane trattiene gli oggetti in questione fino dieci giorni
+
 feriali a contare dal momento della comunicazione secondo il capoverso 1, affinché
 il richiedente possa ottenere provvedimenti cautelari.
-3 In casi motivati, l’Amministrazione delle dogane può trattenere gli oggetti in que-
 
-stione per altri dieci giorni feriali al massimo.
+20
+
+12
+
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
+
+232.12
+
+Legge sul design
+
+3 In
+
+casi motivati, l’Amministrazione delle dogane può trattenere gli oggetti in
+questione per altri dieci giorni feriali al massimo.
 Art. 49
 
 Prestazione di garanzie e risarcimento dei danni
 
 1 Se v’è da temere un danno a causa della trattenuta degli oggetti, l’Amministrazione
 
-delle dogane può vincolare tale trattenuta alla prestazione di un’adeguata garanzia
-da parte del richiedente.
+delle dogane può vincolare tale trattenuta alla prestazione di un’adeguata garanzia da
+parte del richiedente.
 2 Il richiedente deve risarcire il danno causato dalla trattenuta degli oggetti, se i
+
 provvedimenti cautelari non sono ordinati oppure si rivelano ingiustificati.
-
-18
-
-12
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
-
-232.12
-
-Legge sul design
 
 Capitolo 4: Disposizioni finali
 Art. 50
@@ -769,10 +844,11 @@ occorre presentare all’istituto una raffigurazione del design adatta per la ri
 legge, ma non ancora registrati, sottostanno al diritto previgente fino al momento
 della registrazione.
 3 I disegni e i modelli registrati in piego sigillato al momento dell’entrata in vigore
+
 della presente legge rimangono sigillati fino al termine del primo periodo di protezione.
 4 L’articolo 35 capoverso 4 è applicabile soltanto ai contratti di licenza conclusi o
-confermati dopo la data di entrata in vigore della presente legge.
 
+confermati dopo la data di entrata in vigore della presente legge.
 Art. 53
 
 Referendum ed entrata in vigore
@@ -780,9 +856,8 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 200219
-
-19
+Data dell’entrata in vigore: 1° luglio 200221
+21
 
 DCF dell’ 8 mar. 2002 (RU 2002 1468)
 
@@ -797,45 +872,46 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge federale del 30 marzo 190020 sui disegni e modelli industriali è abrogata.
+La legge federale del 30 marzo 190022 sui disegni e modelli industriali è abrogata.
 II
 Le leggi federali qui appresso sono modificate come segue:
-1. Codice delle obbligazioni 21
+
+1. Codice delle obbligazioni 23
 Art. 332
 ...
 Art. 332a
 Abrogato
-2. Legge federale del 24 marzo 199522 sullo statuto e sui compiti dell’Istituto
-federale della proprietà intellettuale
+
+2. Legge federale del 24 marzo 199524 sullo statuto e sui compiti
+dell’Istituto federale della proprietà intellettuale
 Ingresso
 ...
 Art. 2 cpv. 1 lett. a
 ...
-3. Legge federale del 28 agosto 199223 sulla protezione dei marchi e delle
-indicazioni di provenienza
-Ingresso
-...
 
-20
-21
 22
 23
+24
 
 14
 
-[CS 2 857; RU 1956 872, 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995
-1784 5050 all. n. 3]
+[CS 2 857; RU 1956 872, 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9,
+1995 1784 5050 all. n. 3]
 RS 220. Le modificazioni qui appresso sono inserite nella LF menzionata.
 RS 172.010.31. Le modificazioni qui appresso sono inserite nella LF menzionata.
-RS 232.11. Le modificazioni qui appresso sono inserite nella LF menzionata.
 
 Legge sul design
 
 232.12
 
+3. Legge federale del 28 agosto 199225 sulla protezione dei marchi e
+delle indicazioni di provenienza
+Ingresso
+...
 Art. 38 Abs. 3
 ...
-4. Legge federale del 25 giugno 195424 sui brevetti d’invenzione
+
+4. Legge federale del 25 giugno 195426 sui brevetti d’invenzione
 Ingresso
 ...
 Art. 29 cpv. 3
@@ -843,8 +919,10 @@ Art. 29 cpv. 3
 Art. 61 cpv. 3
 ...
 
-24
+25
+26
 
+RS 232.11. Le modificazioni qui appresso sono inserite nella LF menzionata.
 RS 232.14. Le modificazioni qui appresso sono inserite nella LF menzionata.
 
 15

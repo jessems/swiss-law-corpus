@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Loi fédérale du 5 octobre 2001 sur la protection des designs (Loi sur les designs, LDes)"
 short: "LDes"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20020701-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.12
 
 (Loi sur les designs, LDes)
-du 5 octobre 2001 (Etat le 25 juin 2002)
+du 5 octobre 2001 (Etat le 21 décembre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 122 et 123 de la Constitution1,
@@ -34,7 +34,8 @@ Art. 1
 Objet
 
 La présente loi protège en tant que designs la création de produits ou de parties de
-produits caractérisés notamment par la disposition de lignes, de surfaces, de contours ou de couleurs, ou par le matériau utilisé.
+produits caractérisés notamment par la disposition de lignes, de surfaces, de contours
+ou de couleurs, ou par le matériau utilisé.
 Art. 2
 
 Conditions
@@ -44,8 +45,9 @@ Conditions
 
 milieux spécialisés du secteur concerné en Suisse, a été divulgué au public avant la
 date de dépôt ou de priorité.
-3 Un design n’est pas original si, par l’impression générale qu’il dégage, il ne se distingue d’un design qui pouvait être connu des milieux spécialisés du secteur concerné en Suisse que par des caractéristiques mineures.
+3 Un design n’est pas original si, par l’impression générale qu’il dégage, il ne se dis-
 
+tingue d’un design qui pouvait être connu des milieux spécialisés du secteur concerné en Suisse que par des caractéristiques mineures.
 Art. 3
 
 Divulgations non dommageables
@@ -106,9 +108,9 @@ Art. 5
 
 Naissance du droit sur un design et durée de la protection
 
-1 Le droit sur un design prend naissance par l’enregistrement du design dans le Re-
+1 Le droit sur un design prend naissance par l’enregistrement du design dans le
 
-gistre des designs (registre).
+Registre des designs (registre).
 2 La protection est de cinq ans à compter de la date de dépôt.
 3 Elle peut être prolongée de quatre périodes de cinq ans.
 
@@ -121,9 +123,9 @@ Art. 7
 
 Personnes autorisées à effectuer un dépôt
 
-1 Est autorisé à effectuer un dépôt le créateur du design, son ayant cause ou un tiers
+1 Est autorisé à effectuer un dépôt le créateur du design, son ayant cause ou un tiers à
 
-à qui le droit appartient à un autre titre.
+qui le droit appartient à un autre titre.
 2 Si plusieurs personnes ont créé ensemble le design, elles sont autorisées à le dépo-
 
 ser en commun, sauf convention contraire.
@@ -139,20 +141,22 @@ Etendue de la protection
 La protection du droit sur un design s’étend aux designs qui présentent les mêmes
 caractéristiques essentielles et qui, de ce fait, dégagent la même impression générale
 qu’un design enregistré.
-Art. 9
-1 Le
 
-Effets du droit sur un design
-
-droit sur un design confère à son titulaire le droit d’interdire à des tiers
-d’utiliser le design à des fins industrielles. Par utilisation, on entend notamment la
-fabrication, l’entreposage, l’offre, la mise en circulation, l’importation, l’exportation, le transit ainsi que la possession à ces fins.
 2
 
 232.12
 
-Designs - Loi
+Designs – Loi
 
+Art. 9
+
+Effets du droit sur un design
+
+1 Le droit sur un design confère à son titulaire le droit d’interdire à des tiers d’utiliser
+
+le design à des fins industrielles. Par utilisation, on entend notamment la fabrication,
+l’entreposage, l’offre, la mise en circulation, l’importation, l’exportation, le transit
+ainsi que la possession à ces fins.
 2 Le titulaire peut également interdire à des tiers de participer à une utilisation illi-
 
 cite, de la favoriser ou de la faciliter.
@@ -172,10 +176,10 @@ Art. 12
 
 Droit de poursuivre l’utilisation
 
-1 Le titulaire ne peut pas interdire à des tiers de poursuivre l’utilisation dans la
+1 Le titulaire ne peut pas interdire à des tiers de poursuivre l’utilisation dans la même
 
-même mesure qu’auparavant, lorsque ceux-ci ont, de bonne foi, utilisé le design en
-Suisse au cours des périodes suivantes:
+mesure qu’auparavant, lorsque ceux-ci ont, de bonne foi, utilisé le design en Suisse
+au cours des périodes suivantes:
 a.
 
 avant la date de dépôt ou de priorité;
@@ -193,7 +197,9 @@ Droit d’utilisation parallèle
 1 Le titulaire ne peut pas opposer le design enregistré à des tiers qui l’ont utilisé de
 
 bonne foi, à titre professionnel, en Suisse, entre le dernier jour du délai imparti pour
-le paiement de la taxe pour une nouvelle période de protection et le jour où une requête de poursuite de la procédure a été déposée (art. 31), ou qui ont pris des mesures particulières à cet effet.
+le paiement de la taxe pour une nouvelle période de protection et le jour où une
+requête de poursuite de la procédure a été déposée (art. 31), ou qui ont pris des
+mesures particulières à cet effet.
 2 Le droit d’utilisation parallèle ne peut être transféré qu’avec l’entreprise.
 3 La personne qui revendique le droit d’utilisation parallèle verse au titulaire une
 
@@ -206,6 +212,13 @@ Transfert
 2 Le transfert requiert la forme écrite, mais pas l’inscription dans le registre. Le
 
 transfert n’a d’effet à l’égard de tiers de bonne foi qu’après son inscription.
+
+3
+
+232.12
+
+Propriété industrielle
+
 3 Jusqu’à l’inscription du transfert:
 
 a.
@@ -218,12 +231,6 @@ b.
 les actions prévues par la présente loi peuvent être intentées contre l’ancien
 titulaire.
 
-3
-
-232.12
-
-Propriété industrielle
-
 Art. 15
 
 Licence
@@ -231,21 +238,22 @@ Licence
 1 Le titulaire peut autoriser des tiers à utiliser, à titre exclusif ou non, le droit sur le
 
 design ou certains droits en découlant.
-2 A la demande de l’une des personnes concernées, la licence est inscrite dans le re-
+2 A la demande de l’une des personnes concernées, la licence est inscrite dans le
 
-gistre. Elle devient ainsi opposable à tout droit acquis postérieurement découlant du
-design.
+registre. Elle devient ainsi opposable à tout droit acquis postérieurement découlant
+du design.
 Art. 16
 
 Usufruit et droit de gage
 
 1 Le droit sur un design peut faire l’objet d’un usufruit ou d’un droit de gage.
 2 L’usufruit et le droit de gage n’ont d’effet à l’égard d’acquéreurs de bonne foi du
+
 droit sur le design qu’après leur inscription. L’inscription est effectuée à la demande
 de l’une des personnes concernées.
 3 Jusqu’à l’inscription d’un usufruit, les preneurs de licence de bonne foi peuvent se
-libérer de leurs obligations en fournissant leur prestation à l’ancien titulaire.
 
+libérer de leurs obligations en fournissant leur prestation à l’ancien titulaire.
 Art. 17
 
 Exécution forcée
@@ -262,6 +270,12 @@ Art. 18
 présente loi et n’a en Suisse ni domicile ni siège doit désigner un mandataire établi
 en Suisse.
 2 Les dispositions réglant l’exercice de la profession d’avocat sont réservées.
+
+4
+
+232.12
+
+Designs – Loi
 
 Chapitre 2
 Section 1
@@ -289,21 +303,15 @@ n’est pas remplie, l’Institut impartit au déposant un délai pour y remédi
 2 La taxe pour la première période de protection doit en outre être acquittée dans le
 
 délai imparti par l’Institut.
-
-4
-
-232.12
-
-Designs - Loi
-
 3 En cas de dépôt d’un design en deux dimensions (dessin) pour lequel le déposant a
 
-demandé l’ajournement de la publication conformément à l’art. 26, un exemplaire
-du design peut être déposé à la place de sa représentation. S’il est prévu de maintenir
-la protection du design après un ajournement, une représentation du design se prêtant à la reproduction doit au préalable être remise à l’Institut.
+demandé l’ajournement de la publication conformément à l’art. 26, un exemplaire du
+design peut être déposé à la place de sa représentation. S’il est prévu de maintenir la
+protection du design après un ajournement, une représentation du design se prêtant à
+la reproduction doit au préalable être remise à l’Institut.
 4 Contre versement d’une taxe, le design peut être décrit en 100 mots au plus afin
-
 d’expliquer la représentation.
+
 Art. 20
 
 Dépôt multiple
@@ -321,6 +329,16 @@ Effets du dépôt
 Le dépôt crée la présomption de la nouveauté et de l’originalité du design ainsi que
 la présomption du droit de le déposer.
 
+3
+
+RS 0.232.121.3
+
+5
+
+232.12
+
+Propriété industrielle
+
 Section 2
 
 Priorité
@@ -336,49 +354,53 @@ propriété industrielle4, ou que le dépôt a effet dans l’un de ces Etats, l
 son ayant cause peut revendiquer la date du premier dépôt pour déposer le même
 design en Suisse, à condition que le dépôt en Suisse ait lieu dans les six mois qui
 suivent le premier dépôt.
-2 Le premier dépôt dans un Etat accordant la réciprocité à la Suisse déploie les mê-
+2 Le premier dépôt dans un Etat accordant la réciprocité à la Suisse déploie les
 
-mes effets que le premier dépôt dans un Etat partie à la Convention d’Union de Paris.
+mêmes effets que le premier dépôt dans un Etat partie à la Convention d’Union de
+Paris.
 Art. 23
 
 Règles de forme
 
-1 Quiconque entend revendiquer un droit de priorité doit présenter une déclaration
+1 Quiconque entend revendiquer un droit de priorité doit présenter une déclaration de
 
-de priorité à l’Institut. Celui-ci peut exiger la remise d’un document de priorité.
+priorité à l’Institut. Celui-ci peut exiger la remise d’un document de priorité.
 2 Le droit à cette revendication s’éteint si les délais et les exigences de forme fixés
 
 par le Conseil fédéral ne sont pas respectés.
 3 L’inscription d’une priorité ne constitue qu’une présomption en faveur du titulaire.
 
-3
-4
-
-RS 0.232.121.3
-RS 0.232.01/.04
-
-5
-
-232.12
-
-Propriété industrielle
-
 Section 3
-
-Enregistrement et publication
-
+Inscription et prolongation de la protection; communication
+électronique avec les autorités5
 Art. 24
 
 Enregistrement
 
 1 Tout design déposé conformément aux dispositions légales est enregistré.
 2 L’Institut n’entre pas en matière sur la demande d’enregistrement si les exigences
+
 de forme prévues à l’art. 19, al. 1 et 2, ne sont pas remplies.
-3 Il rejette la demande d’enregistrement si un motif d’exclusion prévu à l’art. 4, let.
-a, d ou e, est manifeste.
+3 Il rejette la demande d’enregistrement si un motif d’exclusion prévu à l’art. 4,
+
+let. a, d ou e, est manifeste.
 4 Toutes les modifications concernant l’existence du droit sur le design ou la qualité
+
 de titulaire doivent en outre être inscrites dans le registre. Le Conseil fédéral peut
 prévoir l’inscription d’autres indications, telles que les restrictions au droit de disposer ordonnées par les tribunaux ou les autorités chargées de l’exécution forcée.
+
+4
+5
+
+6
+
+RS 0.232.01/.04
+Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 19 déc. 2003 sur la signature
+électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
+
+232.12
+
+Designs – Loi
 
 Art. 25
 
@@ -396,12 +418,26 @@ Ajournement de la publication
 1 Le déposant peut demander par écrit que la publication soit ajournée de 30 mois au
 
 plus à compter de la date de dépôt ou de priorité.
-2 Pendant la durée de l’ajournement, le titulaire peut demander à tout moment la pu-
+2 Pendant la durée de l’ajournement, le titulaire peut demander à tout moment la
 
-blication immédiate.
+publication immédiate.
 3 L’Institut garde secret le design déposé jusqu’à l’expiration de l’ajournement. Le
 
 secret est maintenu si le dépôt est retiré avant l’échéance de l’ajournement.
+Art. 26a6
+
+Communication électronique avec les autorités
+
+1 Le Conseil fédéral peut autoriser l’Institut à réglementer les communications par
+
+voie électronique dans le cadre des dispositions générales de la procédure fédérale.
+2 Les dossiers peuvent être tenus et conservés sous forme électronique.
+3 Le registre peut être tenu sous forme électronique.
+4 L’Institut peut rendre ses données accessibles aux tiers, notamment en ligne; il peut
+exiger une rémunération pour ce service.
+5 Les publications de l’Institut peuvent être présentées sous forme électronique; la
+
+version électronique ne fait cependant foi que si les données sont publiées exclusivement sous forme électronique.
 Art. 27
 
 Publicité du registre et consultation des pièces
@@ -411,7 +447,8 @@ Publicité du registre et consultation des pièces
 tenu et en demander des extraits; l’art. 26 est réservé.
 2 Le dossier des designs enregistrés peut également être consulté. Le Conseil fédéral
 
-ne peut restreindre le droit à la consultation du dossier qu’à la condition que le secret de fabrication ou d’affaires ou d’autres intérêts prépondérants s’y opposent.
+ne peut restreindre le droit à la consultation du dossier qu’à la condition que le secret
+de fabrication ou d’affaires ou d’autres intérêts prépondérants s’y opposent.
 3 A titre exceptionnel, le dossier peut être consulté avant l’inscription, pour autant
 
 que cela reste sans effets sur les conditions et la portée de la protection (art. 2 à 17).
@@ -419,9 +456,14 @@ Le Conseil fédéral règle les modalités.
 
 6
 
+Introduit par le ch. 5 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
+en vigueur depuis le 1er janv. 2005 (RS 943.03).
+
+7
+
 232.12
 
-Designs - Loi
+Propriété industrielle
 
 Art. 28
 
@@ -455,7 +497,7 @@ Dépôt international
 Quiconque procède au dépôt international d’un dessin ou modèle industriel (design)
 désignant la Suisse bénéficie de la protection que la présente loi confère au titulaire
 d’un dépôt effectué en Suisse. Les dispositions de l’Arrangement de La Haye du
-6 novembre 1925 concernant le dépôt international des dessins et modèles industriels5 priment celles de la présente loi si elles sont plus favorables au titulaire du
+6 novembre 1925 concernant le dépôt international des dessins et modèles industriels7 priment celles de la présente loi si elles sont plus favorables au titulaire du
 dépôt international.
 
 Section 4
@@ -465,7 +507,7 @@ Taxes
 Art. 30
 Le montant des taxes à payer en vertu de la présente loi et de son ordonnance ainsi
 que les modalités de paiement sont régis par le règlement du 28 avril 1997 sur les
-taxes de l’Institut Fédéral de la Propriété Intellectuelle (IPI-RT)6.
+taxes de l’Institut Fédéral de la Propriété Intellectuelle (IPI-RT)8.
 
 Chapitre 3 Voies de droit
 Section 1
@@ -481,19 +523,20 @@ compter de l’expiration du délai non observé. En outre, pendant ces délais,
 accomplir intégralement l’acte omis et s’acquitter de la taxe prévue pour la poursuite
 de la procédure.
 
-5
-6
+7
+8
+
+8
 
 RS 0.232.121.1/.2
 RS 232.148
 
-7
-
 232.12
 
-Propriété industrielle
+Designs – Loi
 
 3 L’acceptation de la requête a pour effet de rétablir la situation qui eût résulté de
+
 l’accomplissement de l’acte en temps utile.
 4 La poursuite de la procédure est exclue en cas d’inobservation des délais:
 
@@ -521,19 +564,21 @@ Art. 33
 Action en constatation
 
 A qualité pour intenter une action en constatation de l’existence ou de l’inexistence
-d’un droit ou d’un rapport juridique prévu par la présente loi, toute personne qui
-établit qu’elle y a un intérêt juridique.
+d’un droit ou d’un rapport juridique prévu par la présente loi, toute personne qui établit qu’elle y a un intérêt juridique.
 Art. 34
 
 Action en cession
 
-1 A qualité pour intenter une action en cession du droit sur un design contre son ti-
+1 A qualité pour intenter une action en cession du droit sur un design contre son
 
-tulaire, toute personne qui fait valoir un droit préférable.
+titulaire, toute personne qui fait valoir un droit préférable.
 2 Si le titulaire est de bonne foi, l’action doit être intentée contre lui dans les deux
+
 ans qui suivent la publication du design.
 3 Si la cession est prononcée, les licences ou autres droits octroyés à des tiers dans
-l’intervalle s’éteignent; ces tiers ont toutefois droit à l’octroi d’une licence non exclusive s’ils ont utilisé le design de bonne foi, à titre professionnel, en Suisse, ou
+
+l’intervalle s’éteignent; ces tiers ont toutefois droit à l’octroi d’une licence non
+exclusive s’ils ont utilisé le design de bonne foi, à titre professionnel, en Suisse, ou
 s’ils ont pris des mesures particulières à cet effet.
 4 Les prétentions en dommages-intérêts sont réservées.
 
@@ -544,9 +589,6 @@ Action en exécution d’une prestation
 1 Le titulaire qui subit ou risque de subir une violation de ses droits peut demander
 
 au tribunal:
-
-8
-
 a.
 
 de l’interdire, si elle est imminente;
@@ -560,25 +602,29 @@ c.
 d’obliger le défendeur à indiquer la provenance et le nombre des objets en sa
 possession fabriqués illicitement, et à désigner les destinataires et le nombre
 des objets qui ont été remis à des acquéreurs industriels.
+9
 
 232.12
 
-Designs - Loi
+Propriété industrielle
 
-2 Sont réservées les actions intentées en vertu du code des obligations7 qui tendent
+2 Sont réservées les actions intentées en vertu du code des obligations9 qui tendent
 
 au paiement de dommages-intérêts, à la réparation du tort moral ainsi qu’à la remise
 du gain en vertu des dispositions sur la gestion d’affaires.
-3 L’action en exécution d’une prestation ne peut être intentée qu’après l'enregistrement du design. Le demandeur peut faire valoir le dommage rétroactivement depuis
+3 L’action en exécution d’une prestation ne peut être intentée qu’après l’enregistre-
+
+ment du design. Le demandeur peut faire valoir le dommage rétroactivement depuis
 le moment où le défendeur a eu connaissance du contenu de la demande d’enregistrement.
 4 Les preneurs de licence exclusive peuvent intenter une action indépendamment de
 
-l’inscription de la licence, pour autant que le contrat de licence ne l’exclue pas explicitement. Tout preneur de licence peut intervenir dans une procédure en contrefaçon pour faire valoir le dommage qu’il a subi.
+l’inscription de la licence, pour autant que le contrat de licence ne l’exclue pas
+explicitement. Tout preneur de licence peut intervenir dans une procédure en contrefaçon pour faire valoir le dommage qu’il a subi.
 Art. 36
 
 Confiscation dans la procédure civile
 
-Le tribunal peut ordonner la confiscation assortie de la réalisation ou de8 la destruction des objets fabriqués illicitement, ou des instruments, de l’outillage et des autres
+Le tribunal peut ordonner la confiscation assortie de la réalisation ou de10 la destruction des objets fabriqués illicitement, ou des instruments, de l’outillage et des autres
 moyens destinés principalement à leur fabrication.
 Art. 37
 
@@ -598,7 +644,7 @@ violation risque de lui causer un préjudice difficilement réparable.
 
 la conservation des preuves, à déterminer la provenance des objets fabriqués illicitement, à préserver l’état de fait ou à assurer l’exécution provisoire des actions en
 prévention ou en cessation du trouble.
-3 Pour le surplus, les art. 28c à 28f du code civil9 sont applicables par analogie.
+3 Pour le surplus, les art. 28c à 28f du code civil11 sont applicables par analogie.
 4 L’art. 35, al. 4, est applicable par analogie.
 
 Art. 39
@@ -608,19 +654,19 @@ Publication du jugement
 Sur requête de la partie qui obtient gain de cause, le tribunal peut ordonner la publication du jugement aux frais de l’autre partie. Il détermine le mode et l’étendue de la
 publication.
 
-7
-8
 9
+10
+11
+
+10
 
 RS 220
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 171.11).
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 RS 210
-
-9
 
 232.12
 
-Propriété industrielle
+Designs – Loi
 
 Art. 40
 
@@ -661,7 +707,7 @@ Art. 42
 
 Infractions commises dans le cadre de la gestion d’une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif10
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif12
 s’appliquent aux infractions commises dans la gestion d’une entreprise par un subordonné, un mandataire ou un représentant.
 Art. 43
 
@@ -671,29 +717,32 @@ Suspension de la procédure
 
 dans une procédure civile, le tribunal peut suspendre la procédure pénale.
 2 Si le prévenu invoque la nullité ou l’absence de violation du droit sur le design
-dans la procédure pénale, le tribunal peut lui impartir un délai convenable pour intenter une action dans une procédure civile.
+
+dans la procédure pénale, le tribunal peut lui impartir un délai convenable pour
+intenter une action dans une procédure civile.
 3 La prescription est suspendue pendant la suspension de la procédure.
 
 Art. 44
 
 Confiscation dans la procédure pénale
 
-Même en cas d’acquittement, le tribunal peut ordonner la confiscation ou la destruction des objets fabriqués illicitement ainsi que des instruments, de l’outillage et
-des autres moyens destinés principalement à leur fabrication.
+Même en cas d’acquittement, le tribunal peut ordonner la confiscation ou la destruction des objets fabriqués illicitement ainsi que des instruments, de l’outillage et des
+autres moyens destinés principalement à leur fabrication.
+
+12
+
+RS 313.0
+
+11
+
+232.12
 Art. 45
+
+Propriété industrielle
 
 Poursuite pénale
 
 La poursuite pénale incombe aux cantons.
-10
-
-10
-
-RS 313.0
-
-232.12
-
-Designs - Loi
 
 Section 5
 
@@ -705,8 +754,7 @@ Dénonciation d’envois manifestement illicites
 
 1 L’Administration des douanes est habilitée à signaler certains envois au titulaire
 
-d’un design déposé si cette personne est connue et s’il est manifeste que
-l’importation, l’exportation ou le transit d’objets fabriqués illicitement est imminent.
+d’un design déposé si cette personne est connue et s’il est manifeste que l’importation, l’exportation ou le transit d’objets fabriqués illicitement est imminent.
 2 Dans ce cas, l’Administration des douanes est habilitée à retenir les objets pendant
 
 trois jours ouvrables afin de permettre au titulaire de déposer une demande en vertu
@@ -733,10 +781,13 @@ Rétention des objets
 1 Si, à la suite d’une demande déposée en vertu de l’art. 47, l’Administration des
 
 douanes a des raisons fondées de soupçonner l’importation, l’exportation ou le transit d’objets fabriqués illicitement, elle en informe le requérant.
-2 Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’Administration des douanes retient les objets en cause durant dix jours ouvrables au plus à
-compter de la communication prévue à l’al. 1.
-3 Si les circonstances le justifient, l’Administration des douanes peut retenir les objets en cause durant un délai supplémentaire de dix jours ouvrables au plus.
+2 Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’Adminis-
 
+tration des douanes retient les objets en cause durant dix jours ouvrables au plus à
+compter de la communication prévue à l’al. 1.
+3 Si les circonstances le justifient, l’Administration des douanes peut retenir les
+
+objets en cause durant un délai supplémentaire de dix jours ouvrables au plus.
 Art. 49
 
 Sûretés et dommages-intérêts
@@ -748,12 +799,11 @@ douanes peut exiger du requérant qu’il fournisse des sûretés adéquates.
 
 provisionnelles n’ont pas été ordonnées ou si celles qui l’ont été se sont révélées
 infondées.
-
-11
+12
 
 232.12
 
-Propriété industrielle
+Designs – Loi
 
 Chapitre 4
 
@@ -779,12 +829,14 @@ vigueur de la présente loi. La demande de prolongation pour une quatrième pér
 de protection doit être présentée à l’Institut, accompagnée d’une représentation du
 design se prêtant à la reproduction.
 2 Lors de l’entrée en vigueur de la présente loi, les dessins et modèles déjà déposés,
+
 mais pas encore enregistrés, sont soumis à l’ancien droit jusqu’à leur enregistrement.
 3 Lors de l’entrée en vigueur de la présente loi, les dessins et modèles enregistrés
+
 sous pli cacheté restent cachetés jusqu’à la fin de la première période de protection.
 4 L’art. 35, al. 4, ne s’applique qu’aux contrats de licence conclus ou confirmés
-après l’entrée en vigueur de la présente loi.
 
+après l’entrée en vigueur de la présente loi.
 Art. 53
 
 Référendum et entrée en vigueur
@@ -792,55 +844,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er juillet 200211
+Date de l’entrée en vigueur: 1er juillet 200213
 
-11
-
-12
+13
 
 ACF du 8 mars 2002 (RO 2002 1468).
-
-Designs - Loi
-
-232.12
-
-Annexe
-(art. 51)
-
-Abrogation et modification du droit en vigueur
-I
-La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels12 est abrogée.
-II
-Le droit en vigueur est modifié comme suit:
-
-1. Code des obligations13
-Art. 332
-...
-Art. 332a
-Abrogé
-
-2. Loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut
-fédéral de la Propriété intellectuelle14
-Préambule
-...
-Art. 2, al. 1, let. a
-...
-
-3. Loi fédérale du 28 août 1992 sur la protection des marques15
-Préambule
-...
-Art. 38, al. 3
-...
-12
-13
-14
-15
-
-[RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe
-ch. 9, 1995 1784 5050 annexe ch. 3]
-RS 220. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 172.010.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 13
 
@@ -848,7 +856,52 @@ RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Propriété industrielle
 
-4. Loi fédérale du 25 juin 1954 sur les brevets d’invention16
+Annexe
+(art. 51)
+
+Abrogation et modification du droit en vigueur
+I
+La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels14 est abrogée.
+II
+Le droit en vigueur est modifié comme suit:
+
+1. Code des obligations15
+Art. 332
+...
+Art. 332a
+Abrogé
+
+2. Loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut
+fédéral de la Propriété intellectuelle16
+Préambule
+...
+Art. 2, al. 1, let. a
+...
+
+3. Loi fédérale du 28 août 1992 sur la protection des marques17
+Préambule
+...
+14
+15
+16
+17
+
+14
+
+[RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe
+ch. 9, 1995 1784 5050 annexe ch. 3]
+RS 220. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 172.010.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+Designs – Loi
+
+232.12
+
+Art. 38, al. 3
+...
+
+4. Loi fédérale du 25 juin 1954 sur les brevets d’invention18
 Préambule
 ...
 Art. 29, al. 3
@@ -856,8 +909,14 @@ Art. 29, al. 3
 Art. 61, al. 3
 ...
 
-16
-
-14
+18
 
 RS 232.14. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+15
+
+232.12
+
+16
+
+Propriété industrielle
