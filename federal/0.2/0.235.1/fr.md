@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convention du 28 janvier 1981 pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel"
 lang: "fr"
-version: "1998-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/19980201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-19980201-fr-pdf-a.pdf"
+version: "2004-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20040713/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20040713-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 5 juin 19971
 Instrument de ratification déposé par la Suisse le 2 octobre 1997
 Entrée en vigueur pour la Suisse le 1er février 1998
 
-(Etat le 17 septembre 2002)
+(Etat le 14 septembre 2004)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -57,7 +57,6 @@ RO 2002 2845
 1
 
 0.235.1
-
 Art. 2
 
 Protection des données
@@ -86,24 +85,20 @@ d.
 «maître du fichier» signifie: la personne physique ou morale, l’autorité
 publique, le service ou tout autre organisme qui est compétent selon la loi
 nationale, pour décider quelle sera la finalité du fichier automatisé, quelles
-catégories de données à caractère personnel doivent être enregistrées et
-quelles opérations leur seront appliquées.
+catégories de données à caractère personnel doivent être enregistrées et quelles opérations leur seront appliquées.
 
 Art. 3
 
 Champ d’application
 
-1. Les Parties s’engagent à appliquer la présente Convention aux fichiers et aux
-traitements automatisés de données à caractère personnel dans les secteurs public et
-privé.
+1. Les Parties s’engagent à appliquer la présente Convention aux fichiers et aux traitements automatisés de données à caractère personnel dans les secteurs public et privé.
 2. Tout Etat peut, lors de la signature ou du dépôt de son instrument de ratification,
 d’acceptation, d’approbation ou d’adhésion, ou à tout moment ultérieur, faire connaître par déclaration adressée au Secrétaire général du Conseil de l’Europe:
 a.
 
 qu’il n’appliquera pas la présente Convention à certaines catégories de
 fichiers automatisés de données à caractère personnel dont une liste sera
-déposée. Il ne devra toutefois pas inclure dans cette liste des catégories de
-fichiers automatisés assujetties selon son droit interne à des dispositions de
+déposée. Il ne devra toutefois pas inclure dans cette liste des catégories de fichiers automatisés assujetties selon son droit interne à des dispositions de
 protection des données. En conséquence, il devra amender cette liste par une
 nouvelle déclaration lorsque des catégories supplémentaires de fichiers
 automatisés de données à caractère personnel seront assujetties à son régime
@@ -119,10 +114,8 @@ c.
 qu’il appliquera la présente Convention également aux fichiers de données à
 caractère personnel ne faisant pas l’objet de traitements automatisés.
 
-3. Tout Etat qui a étendu le champ d’application de la présente Convention par
-l’une des déclarations visées aux al. 2.b ou c ci-dessus peut, dans ladite déclaration,
-indiquer que les extensions ne s’appliqueront qu’à certaines catégories de fichiers à
-caractère personnel dont la liste sera déposée.
+3. Tout Etat qui a étendu le champ d’application de la présente Convention par l’une
+des déclarations visées aux al. 2.b ou c ci-dessus peut, dans ladite déclaration, indiquer que les extensions ne s’appliqueront qu’à certaines catégories de fichiers à caractère personnel dont la liste sera déposée.
 
 2
 
@@ -185,7 +178,6 @@ lesquelles elles sont enregistrées.
 3
 
 0.235.1
-
 Art. 6
 
 Protection des données
@@ -225,7 +217,8 @@ c.
 
 obtenir, le cas échéant, la rectification de ces données ou leur effacement
 lorsqu’elles ont été traitées en violation des dispositions du droit interne
-donnant effet aux principes de base énoncés dans les art. 5 et 6 de la présente Convention;
+donnant effet aux principes de base énoncés dans les art. 5 et 6 de la présente
+Convention;
 
 d.
 
@@ -290,8 +283,7 @@ a.
 
 dans la mesure où sa législation prévoit une réglementation spécifique pour
 certaines catégories de données à caractère personnel ou de fichiers automatisés de données à caractère personnel, en raison de la nature de ces données
-ou de ces fichiers, sauf si la réglementation de l’autre Partie apporte une
-protection équivalente;
+ou de ces fichiers, sauf si la réglementation de l’autre Partie apporte une protection équivalente;
 
 b.
 
@@ -334,8 +326,8 @@ b.
 prendra, conformément à son droit interne et aux seules fins de la protection
 de la vie privée, toutes mesures appropriées pour fournir des informations de
 fait concernant un traitement automatisé déterminé effectué sur son territoire
-à l’exception toutefois des données à caractère personnel faisant l’objet de
-ce traitement.
+à l’exception toutefois des données à caractère personnel faisant l’objet de ce
+traitement.
 
 Art. 14
 
@@ -349,6 +341,9 @@ pour l’exercice des droits prévus par son droit interne donnant effet aux pri
 faculté de présenter sa demande par l’intermédiaire de l’autorité désignée par cette
 Partie.
 3. La demande d’assistance doit contenir toutes les indications nécessaires concernant notamment:
+
+6
+
 a.
 
 le nom, l’adresse et tous autres éléments pertinents d’identification concernant le requérant;
@@ -362,20 +357,17 @@ c.
 
 le but de la demande.
 
+Protection des personnes à l'égard du traitement automatisé des données
+à caractère personnel
+
 Art. 15
+
+0.235.1
 
 Garanties concernant l’assistance fournie par les autorités désignées
 
 1. Une autorité désignée par une Partie qui a reçu des informations d’une autorité
 désignée par une autre Partie, soit à l’appui d’une demande d’assistance, soit en réponse à une demande d’assistance qu’elle a formulée elle-même, ne pourra faire
-
-6
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
-0.235.1
-
 usage de ces informations à des fins autres que celles spécifiées dans la demande
 d’assistance.
 2. Chaque Partie veillera à ce que les personnes appartenant ou agissant au nom de
@@ -412,8 +404,7 @@ l’assistance qu’elles prêtent aux personnes concernées résidant à l’é
 afférents aux experts et aux interprètes. Ces frais et droits seront à la charge de la
 Partie qui a désigné l’autorité qui a fait la demande d’assistance.
 2. La personne concernée ne peut être tenue de payer, en liaison avec les démarches
-entreprises pour son compte sur le territoire d’une autre Partie, des frais et droits
-autres que ceux exigibles des personnes résidant sur le territoire de cette Partie.
+entreprises pour son compte sur le territoire d’une autre Partie, des frais et droits autres que ceux exigibles des personnes résidant sur le territoire de cette Partie.
 3. Les autres modalités relatives à l’assistance concernant notamment les formes et
 procédures ainsi que les langues à utiliser seront établies directement entre les Parties concernées.
 
@@ -467,8 +458,7 @@ l’Europe. Il tient sa première réunion dans les douze mois qui suivent l’e
 vigueur de la présente Convention. Il se réunit par la suite au moins une fois tous les
 deux ans et, en tout cas, chaque fois qu’un tiers des représentants des Parties
 demande sa convocation.
-2. La majorité des représentants des Parties constitue le quorum nécessaire pour
-tenir une réunion du Comité consultatif.
+2. La majorité des représentants des Parties constitue le quorum nécessaire pour tenir une réunion du Comité consultatif.
 3. A l’issue de chacune de ses réunions, le Comité consultatif soumet au Comité des
 Ministres du Conseil de l’Europe un rapport sur ses travaux et sur le fonctionnement
 de la Convention.
@@ -517,20 +507,19 @@ du Conseil de l’Europe auront exprimé leur consentement à être liés par la
 par la convention, celle-ci entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de trois mois après la date du dépôt de l’instrument de
 ratification, d’acceptation ou d’approbation.
+
+9
+
+0.235.1
 Art. 23
+
+Protection des données
 
 Adhésion d’Etats non membres
 
 1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe pourra inviter tout Etat non membre du Conseil de l’Europe à
 adhérer à la présente Convention par une décision prise à la majorité prévue à
-
-9
-
-0.235.1
-
-Protection des données
-
 l’art. 20.d du Statut du Conseil de l’Europe et à l’unanimité des représentants des
 Etats contractants ayant le droit de siéger au Comité.
 2. Pour tout Etat adhérant, la convention entrera en vigueur le premier jour du mois
@@ -561,14 +550,20 @@ Dénonciation
 une notification au Secrétaire général du Conseil de l’Europe.
 2. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une
 période de six mois après la date de réception de la notification par le Secrétaire général.
-Art. 27
-
-Notifications
-
-Le Secrétaire général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la présente Convention:
 
 10
 
+Protection des personnes à l'égard du traitement automatisé des données
+à caractère personnel
+
+Art. 27
+
+0.235.1
+
+Notifications
+
+Le Secrétaire général du Conseil de l’Europe notifiera aux Etats membres du Conseil
+et à tout Etat ayant adhéré à la présente Convention:
 a.
 
 toute signature;
@@ -580,15 +575,10 @@ d’adhésion;
 
 c.
 
-toute date d’entrée en vigueur de la présente Convention conformément à
-ses art. 22, 23 et 24;
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
+toute date d’entrée en vigueur de la présente Convention conformément à ses
+art. 22, 23 et 24;
 
 d.
-
-0.235.1
 
 tout autre acte, notification ou communication ayant trait à la présente Convention.
 
@@ -607,7 +597,7 @@ tout Etat invité à adhérer à la présente Convention.
 
 Protection des données
 
-Champ d’application de la convention le 1er mars 2002
+Champ d’application de la convention le 13 juillet 2004
 Etats parties
 
 Ratification
@@ -615,6 +605,8 @@ Ratification
 Allemagne*
 Autriche*
 Belgique*
+Bulgarie
+Chypre*
 Danemark*
 Espagne*
 Estonie*
@@ -623,27 +615,33 @@ France*
 Grèce
 Hongrie*
 Irlande*
-Islande
+Islande*
 Italie*
 Lettonie*
-Lituanie*
+Liechtenstein*
+Lituanie
 Luxembourg*
+Malte*
 Norvège*
 Pays-Bas*
+Pologne
 Portugal
 République tchèque*
+Roumanie*
 Royaume-Uni*
 Guernesey
 Ile de Man
 Jersey
 Slovaquie*
 Slovénie*
-Suède*
+Suède
 Suisse*
 
 19 juin
 30 mars
 28 mai
+18 septembre
+21 février
 23 octobre
 31 janvier
 14 novembre
@@ -655,12 +653,16 @@ Suisse*
 25 mars
 29 mars
 30 mai
+11 mai
 1er juin
 10 février
+28 février
 20 février
 24 août
+23 mai
 2 septembre
 9 juillet
+27 février
 26 août
 26 août
 21 janvier
@@ -672,11 +674,15 @@ Suisse*
 
 *
 
+12
+
 Entrée en vigueur
 
 1985
 1988
 1993
+2002
+2002
 1989
 1984
 2001
@@ -688,12 +694,16 @@ Entrée en vigueur
 1991
 1997
 2001
+2004
 2001
 1988
+2003
 1984
 1993
+2002
 1993
 2001
+2002
 1987
 1987
 1993
@@ -706,6 +716,8 @@ Entrée en vigueur
 1er octobre
 1er juillet
 1er septembre
+1er janvier
+1er juin
 1er février
 1er octobre
 1er mars
@@ -717,12 +729,16 @@ Entrée en vigueur
 1er juillet
 1er juillet
 1er septembre
+1er septembre
 1er octobre
+1er juin
 1er juin
 1er octobre
 1er décembre
+1er septembre
 1er janvier
 1er novembre
+1er juin
 1er décembre
 1er décembre
 1er mai
@@ -735,6 +751,8 @@ Entrée en vigueur
 1985
 1988
 1993
+2003
+2002
 1990
 1985
 2002
@@ -746,12 +764,16 @@ Entrée en vigueur
 1991
 1997
 2001
+2004
 2001
 1988
+2003
 1985
 1993
+2002
 1994
 2001
+2002
 1987
 1987
 1993
@@ -761,548 +783,21 @@ Entrée en vigueur
 1985
 1998
 
-Déclarations, voir ci-après.
+Réserves et déclarations, voir ci-après.
+Les réserves et déclarations, à l’exception des déclarations de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse
+du site Internet du Conseil de l’Europe:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+Protection des personnes à l'égard du traitement automatisé des données
+à caractère personnel
+
+0.235.1
 
 Déclarations
-Allemagne
-La République fédérale d’Allemagne part du principe qu’aucune suite ne peut être
-donnée à une demande de renseignements conformément au par. b de l’art. 8 si la
-personne concernée n’est pas en mesure de spécifier suffisamment sa demande de
-renseignements.
-Se référant à l’al. 5 du par. 67 du Rapport explicatif relatif à la convention, le Gouvernement de la République fédérale d’Allemagne part du principe que le par. 2 de
-l’art. 12 laisse aux Parties contractantes la liberté de prévoir, dans le cadre de leur
-droit interne en matière de protection des données, des règles interdisant dans cer12
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
-0.235.1
-
-tains cas particuliers le transfert de données à caractère personnel afin de tenir
-compte d’intérêts de la personne concernée dignes d’être protégés.
-Art. 13
-L’autorité compétente, au niveau de la Fédération, est:
-Bundesministerium des Innern
-Graurheindorfer Strasse 198
-53117 Bonn
-Les autorités compétentes, au niveau des Länder, sont:
-Baden-Württemberg
-Innenministerium Baden-Württemberg
-Dorotheenstrasse 6
-70173 Stuttgart
-Freistaat Bayern
-Bayerisches Staatsministerium des Innern
-Odeonsplatz 3
-80539 München
-Berlin
-Senatsverwaltung für Inneres von Berlin
-Fehrbelliner Platz 2
-10707 Berlin
-Brandenburg
-Ministerium des Innern des Landes Brandenburg
-Postfach 60 11 65
-14411 Potsdam
-Freie Hansestadt Bremen
-Senator für Inneres und Sport der Freien Hansestadt Bremen
-Postfach 10 15 05
-28203 Bremen
-Freie und Hansestadt Hamburg
-Finanzbehörde
-– Amt für Informations- und Kommunikationstechnik –
-Steckelhörn 12 (Gotenhof)
-20457 Hamburg
-Hessen
-Hessisches Ministerium des Innern und für Europaangelegenheiten
-Friedrich-Ebert-Allee 12
-65185 Wiesbaden
-
-13
-
-0.235.1
-
-Protection des données
-
-Mecklenburg-Vorpommern
-Innenminister des Landes
-Mecklenburg-Vorpommern
-Karl-Marx-Strasse 1
-19055 Schwerin
-Niedersachsen
-Niedersächsisches Innenministerium
-Postfach 2 21
-30002 Hannover
-Nordrhein-Westfalen
-Innenministerium des Landes
-Nordrhein-Westfalen
-40190 Düsseldorf
-Rheinland-Pfalz
-Ministerium des Innern und für Sport
-Postfach 32 80
-55022 Mainz
-Saarland
-Ministerium des Innern des Saarlandes
-Postfach 10 24 41
-66024 Saarbrücken
-Freistaat Sachsen
-Sächsisches Staatsministerium des Innern
-01095 Dresden
-Sachsen-Anhalt
-Ministerium des Innern des Landes Sachsen-Anhalt
-Postfach 35 60
-39010 Magdeburg
-Schleswig-Holstein
-Innenminister des Landes
-Schleswig Holstein
-Düsternbrooker Weg 92
-24105 Kiel
-Freistaat Thüringen
-Innenministerium Thüringen
-Postfach 2 61
-99006 Erfurt
-Autriche
-La République d’Autriche interprète le terme «diffusion» dans le sens des termes
-«transmission» et «remise» utilisés à l’art. 3, ch. 9 et 10, de la loi autrichienne
-concernant la protection des données, dans la version de l’amendement publié au
-Bulletin des lois fédérales no 370/1986.
-
-14
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
-0.235.1
-
-La République d’Autriche estime que cette obligation (art. 5, al. e) est entièrement
-remplie par la loi autrichienne concernant la protection des données qui prévoit
-l’effacement des données à la demande de la personne concernée.
-La République d’Autriche estime que l’expression «prévue par la loi de la Partie» à
-la première phrase de l’art. 9, par. 2, de la convention a exactement le même sens
-que l’expression «prévue par la loi» à l’art. 8 par. 2, de la Convention européenne
-des droits de l’homme2 et qu’il est par conséquent compatible avec la convention
-que, selon le droit fondamental autrichien à la protection des données, ce droit fondamental ne peut être limité que lorsque la loi le prévoit.
-La République d’Autriche estime en outre que la restriction en faveur des «intérêts
-monétaires de l’Etat» selon l’art. 9, par. 2, al. a, de la convention, en liaison avec la
-restriction selon le par. 2, al. b, correspond, quant à sa portée, à la restriction selon
-l’art. 8, par. 2, de la Convention européenne des droits de l’homme, en faveur du
-«bien-être économique du pays».
-L’autorité autrichienne compétente pour l’assistance pour la mise en œuvre de la
-présente convention est, conformément à l’art. 13, par. 2, le
-Bundeskanzleramt
-Ballhausplatz 2,
-A–1014 Vienne
-Conformément à l’art. 3, par. 2, al. b, la République d’Autriche fait savoir qu’elle
-appliquera la présente Convention également à des informations afférentes à des
-groupements, associations, fondations, sociétés, corporations ou à tout autre organisme regroupant directement ou indirectement des personnes physiques et jouissant
-ou non de la personnalité juridique (personnes morales ou communautés de personnes au sens de l’art. 3, al. 2, de la loi sur la protection des données).
-Belgique
-Conformément à l’art. 3, par. 2, let. a, de la convention, la Belgique n’appliquera
-pas la convention
-–
-
-aux traitements de données à caractère personnel gérés par des personnes
-physiques qui, de par leur nature, sont destinés à un usage privé, familial ou
-domestique et conservent cette destination;
-
-–
-
-aux traitements portant exclusivement sur des données à caractère personnel
-qui font l’objet d’une publicité en vertu d’une disposition légale ou réglementaire;
-
-–
-
-aux traitements portant exclusivement sur des données à caractère personnel
-dont la personne à laquelle elles se rapportent assure ou fait assurer la publicité, pour autant que le traitement respecte la finalité de cette publicité.
-
-Conformément à l’art. 3, par. 2, let. c, de la convention, la Belgique appliquera également la convention aux fichiers de données à caractère personnel tenus sur des
-supports non-automatisés.
-2
-
-RS 0.101
-
-15
-
-0.235.1
-
-Protection des données
-
-Art. 13
-L’autorité désignée pour fournir les informations visées à l’art. 13, par. 3, let. a, est
-le
-Ministère de la Justice
-Administration des Affaires civiles et criminelles
-Place Poelaert, 3
-1000 Bruxelles
-L’autorité compétente pour fournir les informations visées à l’art. 13, par. 3, let. b,
-est la
-Commission de la protection de la vie privée
-Place Poelaert, 3
-1000 Bruxelles
-L’autorité désignée aux fins de l’art. 14 est la
-Commission de la protection de la vie privée
-Place Poelaert, 3
-1000 Bruxelles
-Danemark
-La convention ne s’applique ni aux îles Féroé ni au Groenland.
-L’autorité danoise désignée est:
-Data Surveillance Authority (D.S.A.)
-(Registertilsynet)
-Christians Brygge 28, 4
-DK–1559 Copenhagen V
-Espagne
-Autorité centrale:
-Ministerio de Justicia,
-Secretaría General Técnica
-San Bernardo, 45
-28071 Madrid
-España
-Estonie
-Conformément à l’art. 3, par. 2, al. a, de la convention, la République d’Estonie déclare qu’elle n’appliquera pas la présente convention au traitement des données à
-caractère personnel rassemblées par des personnes physiques à des fins privées.
-Conformément à l’art. 13, par. 2, al. a, de la convention, la République d’Estonie
-désigne le Bureau de la Protection des données comme l’autorité compétente.
-
-16
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
-0.235.1
-
-Finlande
-La Finlande désigne l’autorité compétente suivante:
-Ombudsman à la protection des données
-Kauppakartanonkatu 7 A 41
-P.O. Box 31
-00931 Helsinki
-Finlande
-France
-La France déclare conformément aux dispositions de l’art. 3, par. 2, al. c, qu’elle
-appliquera la présente Convention également aux fichiers de données à caractère
-personnel ne faisant pas l’objet de traitements automatisés.
-La France désigne l’autorité compétente suivante:
-Commission Nationale de l’Informatique et des Libertés
-21, rue Saint-Guillaume
-75007 Paris
-Hongrie
-Le Gouvernement de la République de Hongrie déclare par la présente que conformément à l’art. 3, par. 2, al. c, de la convention, il appliquera également la convention aux données classifiées sans l’aide de moyens électroniques ou automatisés.
-Conformément à l’art. 13, par. 2, al. a, de la convention, le Ministère de la Justice de
-la République de Hongrie a été désigné par le Gouvernement de la République de
-Hongrie comme autorité compétente pour accorder l’assistance aux Parties pour la
-mise en œuvre de la convention.
-L’adresse du Ministère de la Justice de la République de Hongrie est la suivante:
-Igazságügyi Minisztérium
-H–1363 Budapest
-Szalay u. 16.
-Irlande
-1.
-
-Le Gouvernement d’Irlande souhaite faire, conformément à l’art. 3, par. 2,
-al. a, de la convention, une déclaration afin d’exclure l’application de la
-convention aux catégories suivantes de fichiers automatisés de données à
-caractère personnel qui sont énumérées à l’art. 1, par. 4, de la loi de 1988 sur
-la protection des données, c’est-à-dire:
-a. données à caractères personnel qui, de l’avis du Ministre de la Justice
-ou du Ministre de la Défense sont, ou étaient à un quelconque moment,
-conservées, aux fins de sauvegarder la sécurité de l’Etat;
-b. données à caractère personnel consistant en informations que le détenteur des données a l’obligation, de par la loi, de rendre publiques;
-
-17
-
-0.235.1
-
-Protection des données
-
-c.
-
-2.
-
-données à caractère personnel soit détenues par une personne et ne concernant que la gestion de sa vie personnelle, familiale ou domestique,
-soit détenues par une personne à de seules fins récréatives.
-
-Conformément à l’art. 13, par. 2, al. a, de la convention le Gouvernement de
-l’Irlande désigne l’autorité suivante:
-M. Dónal Linehan
-Commissaire à la protection des données
-Earl Court
-Adelaide Road
-Dublin 2
-Irlande
-
-Italie
-L’Italie déclare, au sens de l’art. 3, par. 2, al. a, de la convention, qu’elle n’appliquera pas la convention, pourvu que ces données ne soient pas destinées à une
-communication systématique ou à la diffusion.
-–
-
-Liste prévue par l’art. 3, par. 2, al. a:
-Traitement de données personnelles effectué par des personnes physiques à
-des fins exclusivement personnelles, pourvu que les données ne soient pas
-destinées à une communication systématique ou à la diffusion.
-
-L’Italie déclare, au sens de l’art. 3, par. 2, al. b, de la convention, qu’elle appliquera
-la convention aussi aux traitements de données personnelles concernant des personnes juridiques, des groupements, fondations, associations.
-L’Italie déclare, au sens de l’art. 3, par. 2, al. c, de la convention, qu’elle appliquera
-la convention aussi aux données classifiées sans l’aide de moyens électroniques ou
-automatisés.
-L’Italie déclare que l’autorité désignée aux fins de la coopération et de l’entraide
-entre les Parties prévues par le Chapitre IV de la convention est le «Garante per la
-tutela delle persone e di altri soggetti rispetto al trattamento dei dati personali», dont
-le siège provisoire est à la Chambre des Députés, Palais Montecitorio, I–00100
-Rome.
-Lettonie
-Conformément à l’art. 3, par. 2, al. a, de la convention, la République de Lettonie
-déclare qu’elle n’appliquera pas ladite Convention aux catégories suivantes de
-fichiers automatisés de données à caractère personnel:
-
-18
-
-1.
-
-ceux faisant l’objet d’un secret d’Etat;
-
-2.
-
-ceux étant traités par des institutions publiques à des fins de sécurité nationale et de législation pénale.
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
-0.235.1
-
-Conformément à l’art. 13, par. 2, al. a, de la convention, la République de Lettonie
-déclare que l’autorité compétente désignée par la République de Lettonie est:
-Data State Inspection
-Kr. Barona Street 5–4
-Riga, LV–1050
-Latvia
-Lituanie
-Conformément à l’art. 13, par. 2, al. a, de la convention, la République de Lituanie
-déclare que l’autorité compétente désignée par la République de Lituanie est:
-Bureau d’Etat pour la Protection des données
-Gedimino pr.27/2
-LT-2600 Vilnius
-Lituanie
-Luxembourg
-Le Luxembourg déclare qu’il se réserve le droit, dans les limites de l’art. 3, par. 2,
-al. a, de la convention, de ne pas appliquer la convention:
-a.
-
-aux banques de données qui en vertu d’une loi ou d’un règlement sont
-accessibles au public;
-
-b.
-
-à celles qui contiennent exclusivement des données en rapport avec le propriétaire de la banque;
-
-c.
-
-à celles qui sont établies pour le compte des institutions de droit international public.
-
-Le Luxembourg désigne comme autorité compétente pour accorder l’assistance pour
-la mise en œuvre de cette convention:
-La Commission consultative instituée par la loi du 31 mars 1979 réglementant
-l’utilisation des données nominatives dans les traitements informatiques c/o Ministère de la Justice, L–2910 Luxembourg.
-Norvège
-La convention ne s’appliquera pas à des fichiers privés de caractère personnel qui ne
-sont utilisés ni dans le secteur privé ni par des sociétés ou fondations.
-Les dispositions de la convention s’appliqueront également à des informations afférentes à des associations ou fondations.
-La convention ne s’applique pas à Spitzbergen (Svalbard).
-L’autorité désignée en Norvège conformément à l’art. 13, par. 2, al. a, de la convention est:
-Datatilsynet (Inspection des données)
-Postboks 8177 Dep.
-N–Oslo 1
-
-19
-
-0.235.1
-
-Protection des données
-
-Pays-Bas
-Conformément à l’art. 24, par. 1, la convention s’applique au Royaume en Europe.
-Conformément à l’art. 3, par. 2, al. a, de la convention, le Royaume des Pays-Bas
-(pour le Royaume en Europe) déclare que:
-I. La convention ne s’appliquera pas aux fichiers de données à caractère personnel
-suivants:
-–
-
-fichiers de données à caractère personnel destinés par nature à une utilisation
-personnelle ou interne;
-
-–
-
-fichiers de données à caractère personnel exclusivement détenus à des fins
-d’information du public par la presse, la radio ou la télévision;
-
-–
-
-livres et autres publications écrites et tout index s’y rattachant;
-
-–
-
-fichiers de données à caractère personnel conservés dans des archives désignées à cet effet par la loi;
-
-–
-
-fichiers de données à caractère personnel dont la création et la consultation
-par le public sont requises par la loi;
-
-–
-
-fichiers de données à caractère personnel destinés à l’application de la loi
-électorale («Kieswet»);
-
-II. La convention ne s’appliquera pas pour l’instant aux fichiers de données à
-caractère personnel suivants:
-–
-
-fichiers de données à caractère personnel établis dans le cadre ou conformément à la loi sur le casier judiciaire et les certificats de bonne conduite
-(«Wet op de justitiële documentatie en op de verklaringen omtrent het
-gedrag»);
-
-–
-
-fichiers de données à caractère personnel établis conformément à la loi sur
-les registres d’état civil et du lieu de résidence («Wet bevolkings- en
-verblijfsregisters»);
-
-–
-
-fichier central des étudiants de l’enseignement supérieur, établi dans le cadre
-de la loi sur l’enseignement universitaire, de la loi sur l’enseignement
-professionnel supérieur et de la loi sur l’université populaire («Wet op het
-wetenschappelijk onderwijs, Wet op het hoger beroepsonderwijs, Wet op de
-open universiteit»); et
-
-–
-
-les fichiers des numéros d’immatriculation des véhicules et des permis de
-conduire délivrés, établis conformément à la loi sur la circulation routière
-(«Wegenverkeerswet»).
-
-L’autorité désignée par le Royaume des Pays-Bas (pour le Royaume en Europe) au
-sens de l’art. 13, par. 2, al. a, de la convention est:
-Registratiekamer
-Postbus 3011
-NL–2280 GA Rijswijk
-Les Pays-Bas
-
-20
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
-0.235.1
-
-République tchèque
-Conformément à l’art. 13 de la convention, la République tchèque déclare que
-l’autorité compétente désignée est:
-Bureau de la protection des données à caractère personnel
-Havelkova 22
-130 00 Praha 3
-République tchèque
-Royaume-Uni
-Art. 3.2
-Le Royaume-Uni fait la déclaration suivante à l’égard du Royaume-Uni seulement:
-Le Royaume-Uni appliquera la convention aux données à caractère personnel ne
-faisant pas l’objet de traitements automatisés mais qui sont conservées dans un système de classement pertinent. «Un système de classement pertinent» signifie toutes
-les informations concernant des personnes dans la mesure où, bien que les informations ne fassent pas l’objet d’un traitement automatisé conformément aux instructions données dans ce but, l’ensemble est structuré, soit par référence aux personnes,
-soit par référence à des critères concernant les personnes, de telle sorte qu’une
-information spécifique à une personne précise soit facilement accessible.
-Déclaration à l’égard de Jersey, Guernesey et de l’Ile de Man seulement:
-La convention ne s’appliquera pas aux catégories suivantes de fichiers automatisés
-de données à caractère personnel:
-a.
-
-registres de paye et pensions: données à caractère personnel détenues exclusivement pour calculer les rémunérations et les pensions du personnel ou les
-déductions à celles-ci;
-
-b.
-
-fichiers de comptabilité et de transactions: données à caractère personnel
-détenues exclusivement pour tenir des comptes ou des fichiers de transactions;
-
-c.
-
-informations disponibles au public en vertu de la loi: données à caractère
-personnel qui doivent être disponibles au public en vertu de la loi.
-
-Déclaration à l’égard de l’Ile de Man uniquement:
-Conformément à l’art. 3, par. 2, al. a, de la convention, le Royaume-Uni déclare que
-la convention n’est pas applicable aux fichiers servant uniquement à la distribution,
-la fourniture ou l’enregistrement de la distribution ou la fourniture d’articles,
-d’informations ou de services aux personnes concernées.
-Autorités désignées conformément à l’art. 13, par. 2, al. a, de la convention:
-Pour le Royaume-Uni:
-The Information Commissioner
-Wycliffe House
-Water Lane
-Wilmslow – Cheshire SK9 5AF
-
-21
-
-0.235.1
-
-Protection des données
-
-Pour le bailliage de Guernesey:
-The Data Protection Commissioner
-Sir Charles Frossard House
-PO Box 43
-La Charroterie
-St Peter Port – Guernsey GY1 1 FH
-Pour le bailliage de Jersey:
-The Data Protection Registrar
-The Data Protection Registry
-Morier House
-Halkett Place
-St Helier – Jersey JE1 1DD
-Pour l’Ile de Man:
-The Isle of Man Data Protection Registrar
-Willow House,
-Main Road, Onchan,
-Isle of Man, IM3 4PR.
-Art. 24
-Outre le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, la convention
-s’appliquera également au bailliage de Jersey et au bailliage de Guernesey.
-Le 21 janvier 1993, le Gouvernement du Royaume Uni a déclaré que la convention
-s’applique à l’Ile de Man, territoire dont les relations internationales relèvent de sa
-compétence.
-Slovaquie
-Conformément à l’art. 13, par. 2, de la convention, la Slovaquie désigne l’autorité
-compétente suivante:
-Le Commissaire du Gouvernement pour la protection des données à caractère personnel des systèmes d’information et l’Unité de Contrôle des données à caractère
-personnel
-Siège du Gouvernement de la République slovaque
-Namestie slobody 1
-SK–813 70 Bratislava 1
-République slovaque
-
-22
-
-Protection des personnes à l'égard du traitement automatisé des données
-à caractère personnel
-
-0.235.1
-
-Slovénie
-La Slovénie désigne conformément à l’art. 13, par. 2, al. a, l’autorité compétente
-suivante:
-Ministry of Justice of the Republic of Slovenia
-M. Joze Santovec
-Counsellor to the Government
-(Chief of the Data Protection Sector)
-Zupanciceva 3
-61000 Ljubljana
-Slovénie
-Suède
-L’Inspection de l’Informatique
-(Data Inspection Board)
-Box 12050
-S–102 22 Stockholm
-Suède
-a été désignée comme autorité compétente conformément à l’art. 13, par. 2, al. a, de
-la convention.
-Suisse3
+Suisse2
 A. La Suisse, conformément à l’art. 3 de la convention, formule la déclaration
 suivante:
 1.
@@ -1323,14 +818,14 @@ des tiers.
 B. Le «préposé fédéral à la protection des données» est l’autorité compétente pour
 accorder l’assistance pour la mise en œuvre de la convention.
 
-3
+2
 
-Art. 2 de l’AF du 5 juin 1997 (RO 2002 2845).
+Art. 2 de l'AF du 5 juin 1997 (RO 2002 2845).
 
-23
+13
 
 0.235.1
 
-24
+14
 
 Protection des données
