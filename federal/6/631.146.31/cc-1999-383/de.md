@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20031001-de-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20031101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,13 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 7. Oktober 2003)
+vom 20. September 1999 (Stand am 11. November 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
 des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
 Ansätze für gewisse Waren,
 verordnet:
-
 Art. 1
 
 Reduzierte Zollansätze
@@ -49,13 +48,14 @@ b.
 15 Prozent der mittleren Zollbelastung rückerstattet, sofern die Masttiere
 zwischen dem 1. Januar und dem 31. Dezember 2000 geschlachtet wurden.3
 
-2 Die Rückerstattung berechnet sich nach der mittleren Zollbelastung der Bestandteile einer Standardmischung von Geflügelmastfutter während der Mastperiode.
+2 Die Rückerstattung berechnet sich nach der mittleren Zollbelastung der Bestand-
+
+teile einer Standardmischung von Geflügelmastfutter während der Mastperiode.
 3 Der Futterverbrauch bestimmt sich:
 
 a.
 
-für Masttiere nach dem Lebendgewicht, wobei für die Erzeugung eines Kilogramms Lebendgewicht bei Poulets ein Futterverbrauch von 2,0 kg, bei
-Truten und den übrigen Geflügelarten von 2,7 kg angenommen wird;
+für Masttiere nach dem Lebendgewicht, wobei für die Erzeugung eines Kilogramms Lebendgewicht bei Poulets ein Futterverbrauch von 2,0 kg, bei Truten und den übrigen Geflügelarten von 2,7 kg angenommen wird;
 
 b.
 
@@ -159,14 +159,19 @@ Nutztierea
 
 —.10
 
+0206.
+
 10 90
 91 90
-0206.
 22 90
 29 90
 41 91
 41 99
 49 91
+49 99
+90 90
+
+0206.
 
 Zollansatz
 Fr. je 100 kg
@@ -174,18 +179,13 @@ brutto
 
 von Tieren der Rindvieh-, Schweineoder Schafgattung, gefroren
 
-49 99
-90 90
-0206.
-
 Schweineschwarten, frisch, gekühlt oder
 30 91 gefroren
 49 91
-Fleisch und geniessbare Schlachtneben0207.
-14 99 produkte von Geflügel der Nr. 0105,
+0207.
+Fleisch und geniessbare Schlachtneben14 99 produkte von Geflügel der Nr. 0105,
 27 99 gefroren
 36 99
-
 a
 
 als landwirtschaftliche Nutztiere gelten: Tiere der Pferde-, Rindvieh-, Schweine-, Schafund Ziegengattung sowie Kaninchen und das Hausgeflügel
@@ -211,7 +211,8 @@ vom 31. Mai 2002 (AS 2002 1473 1475), vom 27. Juni 2002 (AS 2002 1768), vom
 9. Mai 2003 (AS 2003 1194), vom 30. Mai 2003 (AS 2003 1559), vom 5. Juni 2003
 (AS 2003 1636), vom 30. Juni 2003 (AS 2003 2178), vom 29. Juli 2003 (AS 2003 2573)
 vom 31. Juli 2003 (AS 2003 2674), vom 27. Aug. 2003 (AS 2003 3241), vom 29. Aug.
-2003 (AS 2003 3367) und vom 26. Sept. 2003 (AS 2003 3519).
+2003 (AS 2003 3367), vom 26. Sept. 2003 (AS 2003 3519) und vom 31. Okt. 2003
+(AS 2003 3979).
 
 3
 
@@ -221,48 +222,47 @@ Tarifnummer
 
 0208.
 
-Zollordnung im allgemeinen
+0404.
+
+0405
+
+0407.
+
+0408.
+0511.
+
+0804.
 
 Warenbezeichnung
 
 Fleisch und geniessbare Schlachtneben10 00 produkte von Kaninchen oder Hasen
 90 10 oder von Wild
-
-0404.
-
-Molke in Pulverform, demineralisiert
 10 00
 
-0405
-
-Ziegenbutter
 10 19
 
 0407.
 
-Vogeleier in der Schale, frisch
+Zollordnung im allgemeinen
+
+00 10
 00 10
 
-0407.
-
-Vogeleier in der Schale, frisch
-00 10
-
-0408.
-
-Flüssigeigelb
 19 10
-
-0511.
-
-Waren dieser Nummer
 91 10
 99 19
+20 20
 
-0804.
+Molke in Pulverform, demineralisiert
+
+Ziegenbutter
+Vogeleier in der Schale, frisch
+Vogeleier in der Schale, frisch
+
+Flüssigeigelb
+Waren dieser Nummer
 
 Feigen, getrocknet
-20 20
 
 0805.
 
@@ -272,7 +272,6 @@ Bitterorangen, nicht gewickelt, in loser
 Früchte, nicht gekocht oder in Wasser
 *10 00 oder Dampf gekocht, gefroren, ohne
 *20 90 Zusatz von Zucker oder anderen Süss*90 10 stoffen, en gros
-
 a
 
 zur Herstellung von
@@ -377,45 +376,58 @@ zu technischen
 Zwecken
 zu Grünschnittzwecken
 
-10 39
 1001.
 
-Hartweizen, nicht denaturiert
-*1039
-
+1001.
+1001.
 1001.
 
-Hartweizen, nicht denaturiert
-1039
-
 1001.
-
-Hartweizen, nicht denaturiert
-*1039
-
 1001.
-
-Hartweizen, nicht denaturiert
-*1039
-
 1001.
-
-Weichweizen
-90 39
-
-1001.
-
-Weichweizen, nicht denaturiert
-*90 39
-
-1001.
-
-Weizen und Mengkorn, nicht denaturiert
-90 39
-
+1002.
 1002.
 
+1003.
+
+a
+
+10 39
+*1039
+
+1039
+*1039
+*1039
+
+90 39
+*90 39
+90 39
+00 11
+00 39
+
+00 69
+
+Hartweizen, nicht denaturiert
+
+Hartweizen, nicht denaturiert
+Hartweizen, nicht denaturiert
+Hartweizen, nicht denaturiert
+
+Weichweizen
+Weichweizen, nicht denaturiert
+Weizen und Mengkorn, nicht denaturiert
 Saatroggen
+Roggen
+
+Gerste
+
+zur Herstellung von
+Kaffeesurrogaten
+zu technischen
+Zwecken
+zur Herstellung von
+Malzextrakten für
+Nahrungsmittel
 
 Zollansatz
 Fr. je 100 kg
@@ -432,28 +444,6 @@ brutto
 1.60
 28.—
 frei
-
-00 11
-1002.
-
-Roggen
-00 39
-
-1003.
-
-Gerste
-00 69
-
-a
-
-zur Herstellung von
-Kaffeesurrogaten
-zu technischen
-Zwecken
-zur Herstellung von
-Malzextrakten für
-Nahrungsmittel
-
 2.—
 28.—
 1.85
@@ -462,12 +452,12 @@ als landwirtschaftliche Nutztiere gelten: Tiere der Pferde-, Rindvieh-, Schweine
 
 *
 
-Bemerkungen
-
 1001.
 
-Die Zollbegünstigung wird gewährt, wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung verwendet werden
+Bemerkungen
+
+Die Zollbegünstigung wird gewährt, wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen und
+gemäss Verwendungsverpflichtung verwendet werden
 1001.
 1. Die Zollbegünstigung wird gewährt, wenn aus dem Weizen mindestens 55 %
 90 39
@@ -488,101 +478,81 @@ Tarifnummer
 
 Warenbezeichnung
 
-Verwendung
-
 1005.
 
 Maiskörner
 
+Verwendung
+
 zur Herstellung von
 Pop-Corn
+1007.
+Körnersorghum
 zur Herstellung von
+00 29
 Nahrungsmitteln mit
 Futtermittelanfall
+1008.
+Buchweizen
 zur Herstellung von
+10 29
 Nahrungsmitteln ohne
 Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur Herstellung von
-Stärke
-zu technischen
-Zwecken
-
-—.50
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-zu technischen
-Zwecken
-
-10.—
-
-90 29
-1007.
-
-Körnersorghum
-00 29
-
-1008.
-
-Buchweizen
 10 29
-10 29
-
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
 1008.
-
 Hirse
+zur Herstellung von
 20 29
-
+Nahrungsmitteln mit
+Futtermittelanfall
 1008.
-
 Kanariensaat
+zur Herstellung von
 30 20
-
+Nahrungsmitteln mit
+Futtermittelanfall
 1008.
-
 Triticale
+zur Herstellung von
 90 29
-
+Nahrungsmitteln mit
+Futtermittelanfall
 1008.
-
 Anderes Getreide
+zur Herstellung von
 90 59
-
+Nahrungsmitteln mit
+Futtermittelanfall
 1101.
-
-Fabrikmehl aus Weizen, nicht denatu*00 29 riert
+Fabrikmehl aus Weizen, nicht denaturiert zur Herstellung von
+*00 29
+Stärke
 1101.
 Mehl von Weizen
+zu technischen
 00 29
+Zwecken
 1102.
 Mehl von Getreide, anderes als von
 Weizen oder Mengkorn
 10 19 – von Roggen, nicht denaturiert
+zu technischen
+Zwecken
 10 29 – von Roggen, nicht denaturiert
+zu technischen
+Zwecken
 20 11 – von Mais, nicht denaturiert
+zur menschlichen
+Ernährung ohne Futtermittelanfall
 30 11 – von Reis, nicht denaturiert
+zur menschlichen
+Ernährung ohne Futtermittelanfall
 90 10 – von Triticale, nicht denaturiert
+zu technischen
+Zwecken
 
 *
 
@@ -590,20 +560,24 @@ Weizen oder Mengkorn
 
 6
 
+90 29
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
+—.50
 8.—
 —.60
 6.—
 1.50
 8.—
-12.00
+10.00
 12.50
 —.60
 40.—
 
+10.—
 40.—
 20.—
 20.—
@@ -686,8 +660,7 @@ Zwecken
 zu technischen
 Zwecken
 – – von anderem Getreide
-20 29 – – – von Roggen, Mengkorn oder
-zu technischen
+20 29 – – – von Roggen, Mengkorn oder zu technischen
 Triticale
 Zwecken
 20 99 – – – von anderem Getreide
@@ -730,13 +703,9 @@ Tarifnummer
 
 1104.
 
-8
-
 Zollordnung im allgemeinen
 
 Warenbezeichnung
-
-Verwendung
 
 Getreidekörner, anders bearbeitet (z. B.
 geschält, gequetscht, in Flocken, gerollt,
@@ -744,70 +713,95 @@ geschnitten oder geschrotet), ausgenommen Reis der Nr. 1006; Getreidekeime, ganz
 gemahlen
 – Körner, gequetscht oder in Flocken
 19 29 – – von Gerste
-zur menschlichen
-Ernährung ohne Futtermittelanfall
 12 90 – – von Hafer
-zur menschlichen
-Ernährung ohne Futtermittelanfall
 – – von anderem Getreide
 19 99 – – – von anderem Getreide
-zur menschlichen
-Ernährung ohne Futtermittelanfall
 19 99 – – – Flocken von anderem Getreide
-zu technischen
-Zwecken
 – anders bearbeitete Körner (z.B.
 geschält, gerollt, geschnitten oder
 geschrotet)
 22 20 – – von Hafer
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-22 20 – – von Hafer
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-22 20 – – Mahlhafer, geschält, noch ca. 10 % zur Herstellung von
-ungeschälte Körner enthaltend
-fertigen Haferprodukten
-für die menschliche
-Ernährung
-23 90 – – von Mais
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-23 90 – – Maisgrütze, d.h. grob gebrochene
-zur Herstellung von
-(geschrotete) Maiskörner, entkeimt Corn-Flakes
-und geschliffen
-23 90 – – Maiskörner geschrotet
-zu technischen
-Zwecken
-– – von anderem Getreide
-29 19 – – – Dinkel entspelzt (gerollt)
-zur menschlichen
-Ernährung
-29 19 – – – Weizen, Roggen, Mengkorn oder zu technischen
-Triticale, geschält oder gerollt
-Zwecken
-29 22 – – – von Hirse
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-29 22 – – – von Hirse
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-29 32 – – von Gerste
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
+22 20
+22 20
+
+23 90
+23 90
+
+23 90
+29 19
+29 19
+
+29 22
+29 22
+29 32
+
+8
+
+Verwendung
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-10.—
-10.—
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+zur menschlichen
+Ernährung ohne Futtermittelanfall
 
 10.—
+
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+zu technischen
+Zwecken
+
+10.—
+
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+– – von Hafer
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+– – Mahlhafer, geschält, noch ca.
+zur Herstellung von
+10 %
+fertigen Haferprodukten
+ungeschälte Körner enthaltend für die menschliche
+Ernährung
+– – von Mais
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+– – Maisgrütze, d.h. grob gebrochene zur Herstellung von
+(geschrotete) Maiskörner,
+Corn-Flakes
+entkeimt
+und geschliffen
+– – Maiskörner geschrotet
+zu technischen
+Zwecken
+– – von anderem Getreide
+– – – Dinkel entspelzt (gerollt)
+zur menschlichen
+Ernährung
+– – – Weizen, Roggen, Mengkorn
+zu technischen
+oder
+Zwecken
+Triticale, geschält oder
+gerollt
+– – – von Hirse
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+– – – von Hirse
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+– – von Gerste
+zur Herstellung von
+
+10.—
+
 10.—
 
 16.20
@@ -816,12 +810,14 @@ brutto
 
 10.—
 4.50
+
 1.—
 110.—
 40.—
+
 4.—
 10.—
-15.60
+16.20
 
 631.146.31
 
@@ -831,13 +827,29 @@ Tarifnummer
 
 Warenbezeichnung
 
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+Nahrungsmitteln mit
+Futtermittelanfall
 29 32 – – von Gerste
 29 99 – – – von anderem Getreide
 29 99 – – – von anderem Getreide
-30 89 – Weizenkeime, ganz, gequetscht,
+30 89 –
+
+Weizenkeime, ganz, gequetscht,
 in Flocken oder gemahlen
-30 89 – Weizenkeime
-30 89 – Getreidekeime, ganz, gequetscht,
+
+30 89 –
+
+Weizenkeime
+
+30 89 –
+
+Getreidekeime, ganz, gequetscht,
 in Flocken oder gemahlen
 1107.
 Malz, auch geröstet
@@ -860,14 +872,25 @@ Malz, auch geröstet
 1108.
 Stärke
 11 90 – Weizenstärke
-11 90 – Weizenstärke
-12 90 – Maisstärke
-12 90 – Maisstärke
-13 90 – Kartoffelstärke
-14 90 – Maniokstärke
-19 99 – andere Stärken
+11 90 –
 
-Verwendung
+Weizenstärke
+
+12 90 –
+
+Maisstärke
+
+12 90 –
+
+Maisstärke
+
+13 90 –
+
+Kartoffelstärke
+
+14 90 –
+
+Maniokstärke
 
 zur menschlichen
 Ernährung ohne Futtermittelanfall
@@ -908,12 +931,6 @@ zu technischen
 Zwecken
 zu technischen
 Zwecken
-zu technischen
-Zwecken
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 10.—
 10.—
@@ -938,42 +955,33 @@ brutto
 1.50
 1.—
 1.—
-1.—
 
 9
 
 631.146.31
 
-Zollordnung im allgemeinen
-
 Tarifnummer
+
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
-Verwendung
+19 99 – andere Stärken
 
 1201.
 
-Sojabohnen
-
-zur Ölgewinnung und
-Herstellung von
-Produkten der
-Tarifnummer 2103.9000
-zur Ölgewinnung und
-Herstellung von
-Produkten der
-Tarifnummer 2103.9000
+1206.
 
 00 23
 00 24
-1206.
-
-Sonnenblumensamen
 00 23
 00 24
 00 53
 00 54
+
+Sojabohnen
+
+Sonnenblumensamen
 
 1213.
 
@@ -1016,13 +1024,30 @@ Fette und Öle und ihre Fraktionen, von
 1504.
 Lebertran
 10 91
-1506.
 
 10
 
-Andere tierische Fette und Öle und ihre
-00 91 Fraktionen, auch raffiniert, aber nicht
-00 99 chemisch modifiziert
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zu technischen
+Zwecken
+
+1.—
+
+zur Ölgewinnung und
+Herstellung von
+Produkten der
+Tarifnummer 2103.9000
+zur Ölgewinnung und
+Herstellung von
+Produkten der
+Tarifnummer 2103.9000
+
+—.10
 
 als Einstreue für Ställe
 oder zur Herstellung
@@ -1034,12 +1059,6 @@ Cellulose-Azetat und
 Viskose
 zur Herstellung von
 Speisefetten
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-—.10
 
 —.10
 
@@ -1067,10 +1086,6 @@ Zwecken
 
 1.—
 
-1.—
-
-1.—
-
 zu technischen
 Zwecken
 
@@ -1080,8 +1095,7 @@ zu Futterzwecken
 
 1.—
 
-zu technischen
-Zwecken
+1.—
 
 1.—
 
@@ -1093,8 +1107,12 @@ Tarifnummer
 
 Warenbezeichnung
 
-1507.
+1506.
 
+Andere tierische Fette und Öle und ihre
+00 91 Fraktionen, auch raffiniert, aber nicht
+00 99 chemisch modifiziert
+1507.
 Sojaöl und seine Fraktionen, halbraffi90 98 niert, aber nicht chemisch modifiziert
 10 90 – auch raffiniert
 90 18
@@ -1133,17 +1151,13 @@ Olivenöl und seine Fraktionen, auch
 10 99 modifiziert
 90 91
 90 99
-1510.
-Andere ausschliesslich aus Oliven
-00 91 gewonnene Öle und ihre Fraktionen,
-00 99 auch raffiniert, aber nicht chemisch
-modifiziert, und Mischungen dieser Öle
-oder Fraktionen mit Ölen oder
-Fraktionen der Nr. 1509
+
 *
 
 Verwendung
 
+zu technischen
+Zwecken
 zur Herstellung von
 Speiseölen und -fetten
 zu technischen
@@ -1153,6 +1167,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+1.—
 139.70
 
 zur Herstellung von
@@ -1172,9 +1187,6 @@ Speiseölen und -fetten
 zu technischen
 Zwecken
 
-zu technischen
-Zwecken
-
 142.70
 148.—
 1.—
@@ -1184,8 +1196,6 @@ Zwecken
 
 142.70
 148.—
-1.—
-
 1.—
 
 Bemerkungen
@@ -1212,8 +1222,15 @@ Zollordnung im allgemeinen
 
 Warenbezeichnung
 
-1511.
+1510.
 
+Andere ausschliesslich aus Oliven
+00 91 gewonnene Öle und ihre Fraktionen,
+00 99 auch raffiniert, aber nicht chemisch
+modifiziert, und Mischungen dieser Öle
+oder Fraktionen mit Ölen oder
+Fraktionen der Nr. 1509
+1511.
 Palmöl und seine Fraktionen,
 90 98 halbraffiniert, aber nicht chemisch
 modifiziert
@@ -1251,6 +1268,9 @@ der über demjenigen des Sonnenblumenoder Safloröls liegt
 
 Verwendung
 
+zu technischen
+Zwecken
+
 zur Herstellung von
 Speiseölen und -fetten
 zu technischen
@@ -1259,6 +1279,8 @@ Zwecken
 Zollansatz
 Fr. je 100 kg
 brutto
+
+1.—
 
 139.70
 1.—
@@ -1337,8 +1359,8 @@ Rapsöl, Rüböl oder Senföl und ihre
 19 91 – halbraffiniert
 99 91
 1515.
-Andere pflanzliche Fette und andere
-11 90 fette pflanzliche Öle (einschliesslich
+Andere pflanzliche Fette und andere fette
+11 90 pflanzliche Öle (einschliesslich
 19 91 Jojoba-Öl) und ihre Fraktionen, auch
 19 99 raffiniert, aber nicht chemisch
 21 90 modifiziert
@@ -1424,6 +1446,7 @@ brutto
 90 98
 90 99
 1515.
+
 19 91
 29 91
 30 91
@@ -1432,6 +1455,7 @@ brutto
 90 28
 90 18
 90 98
+
 1516.
 
 Tierische oder pflanzliche Fette und Öle
@@ -1549,8 +1573,9 @@ Trockensubstanz von 25 GewichtsBehältnisse von nicht
 prozent oder mehr, aus Tomaten und
 mehr als 5 kg sowie zur
 Wasser bestehend, auch mit Salz oder
-industriellen Herstelanderen Würzzusätzen
-lung von Tomatenpulver
+industriellen Herstellung
+anderen Würzzusätzen
+von Tomatenpulver
 Tomatenpulpe, mit einem Trockengehalt zur Herstellung von
 von 7 bis 10 %
 Fertigsaucen
@@ -1561,7 +1586,38 @@ koch- oder tafelfertigen
 in Behältnissen von mehr als 5 kg
 Suppen und Saucen
 
-6.—
+2001.
+2001.
+2001.
+2002.
+
+2002.
+2005.
+
+2005.
+2008.
+
+2008.
+2009.
+
+Getreidekörner, gebrochen und
+*90 90 zubereitet
+10 10
+90 91
+9099
+90 10
+
+90 10
+40 10
+51 10
+90 11
+9011
+20 00
+30 10
+70 10
+70 90
+80 00
+99 99
 
 Peperoncini (capsicum annuum L.),
 in Behältnissen von mehr als 50 kg
@@ -1572,8 +1628,6 @@ Weiterverarbeitung
 zur Herstellung von
 Konfitüren, Marmeladen oder Fruchtgrundstoffen zur Weiterverarbeitung
 
-3.—
-
 Aloe Vera
 
 zur Herstellung von
@@ -1581,36 +1635,6 @@ Grundstoffen zur
 Weiterverarbeitung
 zur Herstellung von
 alkoholfreiem Traubensaft
-
-Getreidekörner, gebrochen und
-*90 90 zubereitet
-
-2001.
-10 10
-2001.
-90 91
-2001.
-9099
-2002.
-90 10
-
-2002.
-90 10
-2005.
-40 10
-51 10
-90 11
-2005.
-9011
-2008.
-20 00
-30 10
-70 10
-70 90
-80 00
-2008.
-99 99
-2009.
 
 Traubensaft, nicht eingedickt, nicht
 61 11 gegoren, ohne Zusatz von Alkohol, in
@@ -1622,6 +1646,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+6.—
 3.—
 3.—
 3.—
@@ -1630,6 +1655,7 @@ frei
 frei
 4.50
 
+3.—
 10.—
 
 10.––
@@ -1638,11 +1664,12 @@ frei
 Bemerkungen
 
 1904.
-9090
 
 7
 
 Verwendung
+
+9090
 
 Waren aus der Europäischen Gemeinschaft, aus der Europäischen Freihandelsassoziation und aus begünstigten Ländern gemäss Verordnung vom
 27. Juni 19957 über die Zollansätze für Waren im Verkehr mit Staaten,
@@ -1669,29 +1696,19 @@ Hefesuspensionen «Metiozim»
 zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 zur Weiterverarbeitung
 
-10 99
 2103.
-
-Sojasauce
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-1.—
-
-10.—
-
-10 00
 2103.
-
-Gewürzsaucen
-90 00
-
 2106.
 
-Eiweisshydrolysate und Hefeautolysate
+10 99
+
+10 00
+90 00
 *90 30
+
+Sojasauce
+Gewürzsaucen
+Eiweisshydrolysate und Hefeautolysate
 
 2204. 29 41 Verarbeitungsweine, weisse oder rote
 29 42
@@ -1715,18 +1732,20 @@ Ethylalkohol, nicht denaturiert, mit
 
 2302.
 
-Weizenkleie
 30 10
-30 10 Weizenmalzkleie, aromatisiert
 
+Weizenkleie
+
+30 10 Weizenmalzkleie, aromatisiert
 2309.
 
-Tierfutterzubereitungen ohne Futterwert
+*
+
 *90 81
 *90 82
 *90 89
 
-*
+Tierfutterzubereitungen ohne Futterwert
 
 zur Herstellung von
 Produkten der
@@ -1762,6 +1781,13 @@ Ziegen-, Schweineund Pferdegattung
 sowie für Kaninchen
 und Hausgeflügel
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+1.—
+
+10.—
 10.—
 20.—
 4.—
@@ -1774,8 +1800,6 @@ und Hausgeflügel
 
 70.—
 
-frei
-
 Bemerkungen
 
 2106. 90 30 Waren aus der Europäischen Gemeinschaft Fr. 5.–.
@@ -1787,6 +1811,8 @@ In der Einfuhrdeklaration ist der Produktename gemäss Bewilligung der Eidg.
 
 16
 
+frei
+
 631.146.31
 
 Zollbegünstigungsverordnung
@@ -1795,15 +1821,16 @@ Tarifnummer
 
 2903.
 
+3823.
+
 Warenbezeichnung
 
 Chloroform (Trichlormethan),
 13 00 technisches
 
-3823.
+11 90
 
 Stearinsäure
-11 90
 
 3824.
 
@@ -1824,12 +1851,12 @@ Andere Platten, Blätter und Folien aus
 99 00 anderen Stoffen vereinigt, ohne Unterlage
 
 4104.
+4105.
+4106.
 
 Nasse an- oder vorgegerbte Leder, mit
 11 00/ mehr als 50 Gewichtsprozent Wasser
 19 00
-
-Verwendung
 
 zur Verwendung als
 Lösungsmittel, zur
@@ -1840,6 +1867,18 @@ Textilhilfsmitteln und
 zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
+zur Herstellung von
+Verpackungsfolien
+zur Herstellung von
+Faserzement
+zur Herstellung von
+fotografischen Filmen,
+auch lediglich Auftragen einer Haftschicht
+für die lichtempfindliche Emulsion; Herstellung von antistatisierten
+oder beschichteten
+Folien zum Bedrucken
+oder Beschriften
+zum Gerben
 
 Zollansatz
 Fr. je 100 kg
@@ -1850,48 +1889,28 @@ brutto
 1.—
 
 —.03
-
-zur Herstellung von
-Verpackungsfolien
-zur Herstellung von
-Faserzement
-
 –.10
-
-zur Herstellung von
-fotografischen Filmen,
-auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten
-oder beschichteten
-Folien zum Bedrucken
-oder Beschriften
-zum Gerben
-
-10.—
-
 3.80
+10.—
 
 —.30
 
-4105.
 10 00
-4106.
 21 00/
 31 00/
 40 00/
 91 00
+
 4703.
 
 Sulfat-Holzzellstoff, anderer als solcher
 zum Auflösen
-
-zur Herstellung von
-Papier und Pappe oder
-Windeln und dgl.
-
 21 00
 29 00
+
 4705.
+
+Verwendung
 
 Halbzellstoff aus Holz, chemisch,
 00 00 thermisch und mechanisch aufgeschlossen (CTMP = Chemical
@@ -1901,6 +1920,9 @@ Karton aus Zellulose, in Rollen,
 13 10 mit einem Quadratmetergewicht
 von mehr als 150 g
 
+zur Herstellung von
+Papier und Pappe oder
+Windeln und dgl.
 zur Herstellung von
 Papier und Pappe oder
 Windeln und dgl.
@@ -1922,6 +1944,9 @@ Tarifnummer
 
 4810.
 
+4810.
+5007.
+
 Zollordnung im allgemeinen
 
 Warenbezeichnung
@@ -1931,12 +1956,9 @@ Papier, glatt, unbedruckt, gebleicht,
 14 10 einseitig mit Kaolin bestrichen, in
 19 00 Rollen oder Bogen, mit einem Quadratmetergewicht von mehr als 150 g
 
-4810.
-
-Kraftpappe, einseitig gestrichen
 39 10
 
-5007.
+Kraftpappe, einseitig gestrichen
 
 Gewebe aus Seide oder aus Abfällen
 10 00 von Seide, roh, abgekocht, gebleicht
@@ -1945,8 +1967,8 @@ Gewebe aus Seide oder aus Abfällen
 90 10
 90 20
 5007.
-Honan- und andere ähnliche ostasiati20 10 sche Gewebe, ganz aus Wildseide, roh,
-abgekocht oder gebleicht
+Honan- und andere ähnliche ostasiatische
+20 10 Gewebe, ganz aus Wildseide, roh, abgekocht oder gebleicht
 5111.
 Streichgarngewebe aus Wolle oder aus
 11 00 feinen Tierhaaren
@@ -1981,7 +2003,7 @@ nicht mehr als 120 g
 11 00
 5208.
 Gewebe aus Baumwolle, roh oder
-12 00/ rohcremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
+12 00/ rohcremiert, mit einem Quadratmeterge19 00 wicht von mehr als 120 g
 
 18
 
@@ -2042,28 +2064,26 @@ Zollbegünstigungsverordnung
 
 Tarifnummer
 
-Warenbezeichnung
+5209.
+5210.
+5211.
+5212.
+5402.
 
-Verwendung
+Warenbezeichnung
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-5209.
 11 00/
 19 00
-5210.
 11 00/
 19 00
-5211.
 11 00
 19 00
-5212.
 11 00
 21 00
-5402.
-
 Multifilament-Garne, rohweiss, im
 10 00 Titerbereich von 940 bis 1880 dtex
 
@@ -2101,6 +2121,8 @@ höchstens 1,5 m, auch in Bündeln mit
 anderen Fasern gemischt
 5407.
 
+Verwendung
+
 Gewebe aus synthetischen
 41 00 Filamentgarnen, roh, gebleicht, weiss
 42 00 mattiert oder gefärbt
@@ -2126,12 +2148,18 @@ Weben
 
 8.—
 
+10.—
+
+55.—
+
 zum Zwirnen oder
 Weben
 zur Herstellung von
 Teppichen
 zum Umspinnen oder
 Umzwirnen
+
+40.—
 
 zum Umspinnen oder
 Umzwirnen
@@ -2144,12 +2172,9 @@ Stickerei
 
 10.—
 
-55.—
-40.—
 70.—
 10.—
 
-10.—
 30.—
 
 100.—
@@ -2295,14 +2320,29 @@ Spitälern und Kliniken
 
 40.––
 
+zum Reissen oder zur
+Herstellung von Putzlappen
+
+—.03
+
+zur Herstellung von
+Schlittschuhen oder
+Rollschuhen
+zur Herstellung von
+Filtern
+
+48.—
+
 99 10
 99 20
 5516.
+
 11 00
 21 00
 31 00
 41 00
 91 00
+
 5906.
 
 Gewirke aus Jute, im Eintauchverfahren
@@ -2339,23 +2379,13 @@ Gebrauchte Automobile aus Eisen
 Elektrobleche aus Siliciumstahl, in
 11 11/ Tafeln oder Bändern, ohne Rücksicht
 19 90 auf die Breite
-
-40.––
-
-zum Reissen oder zur
-Herstellung von Putzlappen
-
-—.03
-
-zur Herstellung von
-Schlittschuhen oder
-Rollschuhen
-zur Herstellung von
-Filtern
-
-48.—
+7226.
+7601.
+7605.
 
 zum Shreddern
+
+40.––
 
 27.—
 frei
@@ -2374,18 +2404,13 @@ industriellen Weiterverarbeitung
 
 10.—
 
-7226.
 11 11/
 19 90
-7601.
+20 00
+21 00
 
 Aluminium in Rohform
-20 00
-
-7605.
-
 Draht aus Aluminium
-21 00
 
 —.60
 
