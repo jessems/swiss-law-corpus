@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2004-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040428/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040428-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 21 dicembre 2004)
+(Stato 25 aprile 2006)
 
 La Confederazione Svizzera,
 di seguito denominata « la Svizzera», da un lato, e
@@ -42,10 +42,9 @@ Obiettivo
 1. Il presente Accordo ha come scopo di consolidare le relazioni di libero scambio
 tra le Parti attraverso un migliore accesso al mercato dei prodotti agricoli di ciascuna
 di esse.
-2. Per «prodotti agricoli» si intendono i prodotti elencati ai capitoli 1–24 della Convenzione internazionale sul sistema armonizzato di designazione e di codificazione
-delle merci3. Ai fini dell’applicazione degli allegati 1-3 del presente Accordo, sono
-esclusi i prodotti del capitolo 3 e delle voci 16.04 e 16.05 del sistema armonizzato,
-nonché i prodotti dei codici NC 05119110, 05119190, 19022010 e 23012000.
+2. Per «prodotti agricoli» si intendono i prodotti elencati ai capitoli 1–24 della
+Convenzione internazionale sul sistema armonizzato di designazione e di codificazione delle merci3. Ai fini dell’applicazione degli allegati 1–3 del presente Accordo,
+sono esclusi i prodotti del capitolo 3 e delle voci 16.04 e 16.05 del sistema armonizzato, nonché i prodotti dei codici NC 05119110, 05119190, 19022010 e 23012000.
 3. Il presente Accordo non si applica alle materie contemplate dal Protocollo n. 24
 dell’Accordo di libero scambio, eccetto le relative concessioni di cui agli allegati 1 e 2.
 
@@ -88,76 +87,49 @@ Art. 5
 
 Riduzione degli ostacoli tecnici al commercio
 
-1. Gli allegati da 4 a 11 del presente Accordo disciplinano la riduzione degli ostacoli
-tecnici al commercio di prodotti agricoli nei seguenti settori:
-–
-
+1. Gli allegati da 4 a 11 del presente Accordo disciplinano la riduzione degli ostacoli tecnici al commercio di prodotti agricoli nei seguenti settori:
 Allegato 4
-
 relativo al settore fitosanitario
-
-–
-
 Allegato 5
-
 concernente l’alimentazione degli animali
-
-–
-
 Allegato 6
-
 relativo al settore delle sementi
-
-–
-
 Allegato 7
-
 relativo al commercio dei prodotti vitivinicoli
-
-–
-
 Allegato 8
-
 concernente il riconoscimento reciproco e la protezione delle
 denominazioni nel settore delle bevande spiritose e delle
 bevande aromatizzate a base di vino
-
-–
-
 Allegato 9
-
-relativo ai prodotti agricoli e alimentari ottenuti con il metodo
-di produzione biologico
-
-–
-
-Allegato 10 relativo al riconoscimento dei controlli di conformità alle norme di commercializzazione per i prodotti ortofrutticoli freschi
-
-–
-
-Allegato 11 relativo alle misure sanitarie e zootecniche applicabili agli
-scambi di animali vivi e di prodotti animali.
-
-2. L’articolo 1, paragrafi 2 e 3 e gli articoli da 6 a 8 e da 10 a 13 del presente Accordo non si applicano all’Allegato 11.
+relativo ai prodotti agricoli e alimentari ottenuti con il metodo di
+produzione biologico
+Allegato 10
+relativo al riconoscimento dei controlli di conformità alle norme di
+commercializzazione per i prodotti ortofrutticoli freschi
+Allegato 11
+relativo alle misure sanitarie e zootecniche applicabili agli scambi di
+animali vivi e di prodotti animali.
+2. L’articolo 1, paragrafi 2 e 3 e gli articoli da 6 a 8 e da 10 a 13 del presente
+Accordo non si applicano all’Allegato 11.
 Art. 6
 
 Comitato misto per l’agricoltura
 
 1. È istituito un Comitato misto per l’agricoltura (di seguito denominato «il Comitato»), composto di rappresentanti delle Parti.
 2. Il Comitato è incaricato di gestire l’Accordo e di curarne la corretta esecuzione.
+
 5
 
 2
 
 RS 0.632.401.3
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
-3. Il Comitato dispone di un potere decisionale nei casi previsti dal presente Accordo
-e dai relativi allegati. Le sue decisioni sono applicate dalle Parti secondo le rispettive
-norme.
+3. Il Comitato dispone di un potere decisionale nei casi previsti dal presente Accordo e dai relativi allegati. Le sue decisioni sono applicate dalle Parti secondo le
+rispettive norme.
 4. Il Comitato adotta il proprio regolamento interno.
 5. Il Comitato delibera all’unanimità.
 6. Ai fini della corretta esecuzione dell’Accordo, le Parti, a richiesta di una di esse,
@@ -191,44 +163,42 @@ Art. 10
 
 Misure di salvaguardia
 
-1. Qualora, nell’applicazione degli allegati 1-3 del presente Accordo e in considerazione della particolare sensibilità dei mercati agricoli delle Parti, le importazioni di
+1. Qualora, nell’applicazione degli allegati 1–3 del presente Accordo e in considerazione della particolare sensibilità dei mercati agricoli delle Parti, le importazioni di
 prodotti originari di una delle Parti provochino una grave perturbazione del mercato
 dell’altra Parte, le Parti si consultano immediatamente per trovare una soluzione
 adeguata. Nell’attesa di tale soluzione, la Parte interessata può prendere le misure
 che giudica necessarie.
 2. In caso di applicazione di misure di salvaguardia ai sensi del paragrafo 1 o degli
 altri allegati:
-a)
 
-in mancanza di disposizioni specifiche, si applicano le seguenti procedure:
 3
 
 0.916.026.81
-–
-–
-–
-–
-
-b)
-
-Art. 11
 
 Agricoltura
 
-se una delle Parti ha l’intenzione di applicare misure di salvaguardia nei
+a)
+
+in mancanza di disposizioni specifiche, si applicano le seguenti procedure:
+– se una delle Parti ha l’intenzione di applicare misure di salvaguardia nei
 confronti della totalità o di una parte del territorio dell’altra Parte, essa
 ne informa preventivamente quest’ultima indicandone i motivi;
-se una delle Parti adotta misure di salvaguardia nei confronti della totalità o di una parte del territorio dell’altra Parte, essa ne informa
+– se una delle Parti adotta misure di salvaguardia nei confronti della totalità o di una parte del territorio dell’altra Parte, essa ne informa
 quest’ultima nel più breve tempo possibile;
-fatta salva la possibilità di entrata in vigore immediata delle misure di
+– fatta salva la possibilità di entrata in vigore immediata delle misure di
 salvaguardia, le Parti si consultano quanto prima per trovare soluzioni
 adeguate;
-in caso di misure di salvaguardia adottate da uno Stato membro della
+– in caso di misure di salvaguardia adottate da uno Stato membro della
 Comunità nei confronti della Svizzera, di un altro Stato membro o di un
 paese terzo, la Comunità ne informa la Svizzera al più presto possibile;
 
+b)
+
 devono essere scelte di preferenza le misure che recano minori perturbazioni
 al funzionamento dell’Accordo.
+
+Art. 11
+
 Modifiche
 
 Il Comitato può decidere di modificare gli allegati 1 e 2 e le appendici agli altri
@@ -260,7 +230,7 @@ o all’approvazione delle Parti secondo le rispettive procedure.
 
 4
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 Art. 14
 
@@ -310,8 +280,7 @@ Accordo sul trasporto di merci e di passeggeri su strada e per ferrovia8,
 
 –
 
-Accordo sul reciproco riconoscimento in materia di valutazione della
-conformità9,
+Accordo sul reciproco riconoscimento in materia di valutazione della conformità9,
 
 –
 
@@ -339,7 +308,7 @@ RS 0.748.127.192.68
 RS 0.740.72
 RS 0.946.526.81
 RS 0.172.052.68
-RS 0.420.513.1
+[RU 2002 1998]
 
 5
 
@@ -347,8 +316,7 @@ RS 0.420.513.1
 
 Agricoltura
 
-4. I sette accordi di cui al paragrafo 1 cessano di applicarsi dopo sei mesi dal ricevimento della notifica relativa al mancato rinnovo di cui al paragrafo 2 o alla denuncia
-di cui al paragrafo 3.
+4. I sette accordi di cui al paragrafo 1 cessano di applicarsi dopo sei mesi dal ricevimento della notifica relativa al mancato rinnovo di cui al paragrafo 2 o alla denuncia di cui al paragrafo 3.
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove, in duplice
 esemplare, in lingua danese, finnica, francese, greca, inglese, italiana, olandese,
 portoghese, spagnola, svedese e tedesca. Ciascuna delle versioni linguistiche fa
@@ -366,7 +334,7 @@ Hans van den Broek
 
 6
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
@@ -393,78 +361,56 @@ Allegato 11
 Concessioni della Svizzera
 Concessioni della Comunità
 Concessioni relative ai formaggi
-Appendice 1
-Concessioni della Comunità
-Appendice 2
-Concessioni della Svizzera
-Appendice 3
-Elenco delle denominazioni dei formaggi di tipo «Italico»
+Appendice 1 Concessioni della Comunità
+Appendice 2 Concessioni della Svizzera
+Appendice 3 Elenco delle denominazioni dei formaggi di tipo «Italico»
 ammessi all’importazione in Svizzera
-Appendice 4
-Descrizione dei formaggi
+Appendice 4 Descrizione dei formaggi
 relativo al settore fitosanitario
-Appendice 1
-Vegetali, prodotti vegetali ed altri oggetti
-Appendice 2
-Riferimenti legislativi
-Appendice 3
-Organismi ufficiali incaricati di rilasciare il passaporto
-fitosanitario
-Appendice 4
-Zone di cui all’articolo 4 e relative esigenze particolari
-Appendice 5
-Scambio di dati
+Appendice 1 Vegetali, prodotti vegetali ed altri oggetti
+Appendice 2 Riferimenti legislativi
+Appendice 3 Organismi ufficiali incaricati di rilasciare il passaporto fitosanitario
+Appendice 4 Zone di cui all’articolo 4 e relative esigenze particolari
+Appendice 5 Scambio di dati
 concernente l’alimentazione degli animali
 (Appendice 1 da stabilire)
-Appendice 2
-Disposizioni legislative di cui all’articolo 9
+Appendice 2 Disposizioni legislative di cui all’articolo 9
 relativo al settore delle sementi
-Appendice 1
-Legislazioni
-Appendice 2
-Organismi di controllo e di certificazione delle sementi
-Appendice 3
-Deroghe comunitarie ammesse dalla Svizzera
-Appendice 4
-Elenco dei paesi terzi
+Appendice 1 Riconoscimento della conformità delle legislazioni
+Riconoscimento reciproco dei certificati
+Appendice 2 Organismi di controllo e di certificazione delle sementi
+Appendice 3 Deroghe comunitarie ammesse dalla Svizzera
+Appendice 4 Elenco dei paesi terzi
 relativo al commercio dei prodotti vitivinicoli
-Appendice 1
-Elenco degli atti di cui all’articolo 4 relativi ai prodotti
+Appendice 1 Elenco degli atti di cui all’articolo 4 relativi ai prodotti
 vitivinicoli
-Appendice 2
-Denominazioni protette di cui all’articolo 6
-Appendice 3
-Relativa agli articoli 6 e 25
+Appendice 2 Denominazioni protette di cui all’articolo 6
+Appendice 3 Relativa agli articoli 6 e 25
 concernente il riconoscimento reciproco e la protezione delle denominazioni
 nel settore delle bevande spiritose e delle bevande aromatizzate a base di vino
-Appendice 1
-Denominazioni protette per le bevande spiritose originarie
+Appendice 1 Denominazioni protette per le bevande spiritose originarie della
+Comunità
+Appendice 2 Denominazioni protette per le bevande spiritose originarie della
+Svizzera
+Appendice 3 Denominazioni protette per le bevande aromatizzate originarie
 della Comunità
-Appendice 2
-Denominazioni protette per le bevande spiritose originarie
+Appendice 4 Denominazioni protette per le bevande aromatizzate originarie
 della Svizzera
-Appendice 3
-Denominazioni protette per le bevande aromatizzate
-originarie della Comunità
-Appendice 4
-Denominazioni protette per le bevande aromatizzate
-originarie della Svizzera
 relativo ai prodotti agricoli e alimentari ottenuti con il metodo di produzione
 biologico
-Appendice 1
-Disposizioni regolamentari applicabili nella Comunità
-europea
-Appendice 2
-Modalità di applicazione
+Appendice 1 Disposizioni regolamentari applicabili nella Comunità europea
+Appendice 2 Modalità di applicazione
 relativo al riconoscimento dei controlli di conformità alle norme di commercializzazione per i prodotti ortofrutticoli freschi
 Appendice
-Organismi di controllo svizzeri autorizzati a rilasciare
-il certificato di controllo di cui all’articolo 3
-dell’Allegato 10
+Organismi di controllo svizzeri autorizzati a rilasciare il
+certificato di controllo di cui all’articolo 3 dell’Allegato 10
 relativo alle misure sanitarie e zootecniche applicabili agli scambi di animali
 vivi e di prodotti di origine animale
-Appendice 1
-Misura di lotta/notifica delle malattie
+Appendice 1 Misura di lotta/notifica delle malattie
+Appendice 2 Polizia sanitaria: scambi e immissione sul mercato
+Appendice 3 Importazione di animali vivi e di taluni prodotti animali dai
+paesi terzi
+Appendice 4 Zootecnia, compresa l’importazione da paesi terzi
 
 7
 
@@ -472,34 +418,19 @@ Misura di lotta/notifica delle malattie
 
 Agricoltura
 
-Appendice 2
-Appendice 3
-Appendice 4
-Appendice 5
-Appendice 6
-Appendice 7
-Appendice 8
-Appendice 9
-Appendice 10
-Appendice 11
+Appendice 5 Controlli e canoni
+Appendice 6 Prodotti animali
+Appendice 7 Autorità competenti
+Appendice 8 Adeguamento alle condizioni regionali
+Appendice 9 Elementi procedurali per l’esecuzione delle verifiche
+Appendice 10 Controlli alle frontiere e canoni
+Appendice 11 Punti di contatto
 
 8
 
-Polizia sanitaria: scambi e immissione sul mercato
-Importazione di animali vivi e di taluni prodotti animali
-dai paesi terzi
-Zootecnia, compresa l’importazione da paesi terzi
-Controlli e canoni
-Prodotti animali
-Autorità competenti
-Adeguamento alle condizioni regionali
-Elementi procedurali per l’esecuzione delle verifiche
-Controlli alle frontiere e canoni
-Punti di contatto
-
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 Allegato 1
 
@@ -526,12 +457,15 @@ suina (non di cinghiale), salati o in salamoia,
 secchi o affumicati
 Carni secche della specie bovina
 Talee senza radici e marze
-Piantimi in forma di portinnesto di frutta a granella (ottenuti da semi o da moltiplicazione vegetativa):
+Piantimi in forma di portinnesto di frutta a
+granella (ottenuti da semi o da moltiplicazione
+vegetativa):
 – innestati, con radici nude
 – innestati, con zolla
 – non innestati, con radici nude
 – non innestati, con zolla
-Piantimi in forma di portinnesto di frutta a nocciolo (ottenuti da semi o da moltiplicazione
+Piantimi in forma di portinnesto di frutta a
+nocciolo (ottenuti da semi o da moltiplicazione
 vegetativa):
 – innestati, con radici nude
 – innestati, con zolla
@@ -539,7 +473,8 @@ vegetativa):
 – non innestati, con zolla
 Piantimi diversi da quelli in forma di portinnesto
 di frutta a granella o a nocciolo (ottenuti da semi
-o da moltiplicazione vegetativa), da frutta commestibile:
+o da moltiplicazione vegetativa), da frutta
+commestibile:
 – con radici nude
 – altri
 Alberi, arbusti, arboscelli e cespugli, da frutta
@@ -584,13 +519,13 @@ in peso netto
 
 esente
 
-1000 1
+10001
 
 esente
 esente
 esente
 
-200 2
+2002
 illimitato
 
 esente
@@ -623,10 +558,40 @@ illimitato
 
 0.916.026.81
 
-Agricoltura
-
 Voce della tariffa
 svizzera
+
+0602 30 00
+0602 40 10
+0602 40 91
+0602 40 99
+
+0602 90 11
+0602 90 12
+0602 90 19
+0602 90 91
+0602 90 99
+0603 10 31
+0603 10 41
+
+0603 10 51
+0603 10 59
+0603 10 71
+
+0603 10 91
+0603 10 99
+0702 00 10
+0702 00 20
+0702 00 30
+0702 00 90
+0705 11 11
+0705 21 10
+0709 30 10
+0709 51 00
+
+10
+
+Agricoltura
 
 Designazione della merce
 
@@ -639,8 +604,6 @@ peso lordo
 Quantitativo annuo
 in peso netto
 (t)
-
-0602 30 00
 
 Rododendri e azalee, anche innestati
 Rosai, anche innestati :
@@ -737,41 +700,38 @@ esente
 
 illimitato
 
-0602 40 10
-0602 40 91
-0602 40 99
-
-0602 90 11
-0602 90 12
-0602 90 19
-0602 90 91
-0602 90 99
-0603 10 31
-0603 10 41
-
-0603 10 51
-0603 10 59
-0603 10 71
-
-0603 10 91
-0603 10 99
-0702 00 10
-0702 00 20
-0702 00 30
-0702 00 90
-0705 11 11
-0705 21 10
-0709 30 10
-0709 51 00
-
-10
-
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 Voce della tariffa
 svizzera
+
+0709 60 11
+
+0709 90 50
+ex 0710 80 90
+0802 21 90
+0802 22 90
+ex 0802 90 90
+0805 10 00
+0805 20 00
+0807 11 00
+0807 19 00
+0809 10 11
+0809 10 91
+0810 10 10
+0810 50 00
+0910 20 00
+1509 10 91
+1509 10 99
+
+1509 90 91
+1509 90 99
+
+2002 10 10
+2002 10 20
+2002 90 10
 
 Designazione della merce
 
@@ -785,8 +745,6 @@ Quantitativo annuo
 in peso netto
 (t)
 
-0709 60 11
-
 Peperoni, freschi o refrigerati,
 – dal 1° novembre al 31 marzo
 Zucchine (incluse le zucchine con fiore), fresche
@@ -799,8 +757,9 @@ Nocciole (Corylus spp.), fresche o secche:
 di animali o per la fabbricazione di oli
 Pinoli, freschi o secchi
 Arance, fresche o secche
-Mandarini (compresi i tangerini satsuma); clementine, wilkings e simili ibridi di agrumi, freschi
-o secchi
+Mandarini (compresi i tangerini satsuma);
+clementine, wilkings e simili ibridi di agrumi,
+freschi o secchi
 Cocomeri freschi
 Meloni, freschi, diversi dai cocomeri
 Albicocche, fresche, in imballaggio aperto:
@@ -817,8 +776,9 @@ animali:
 2l
 – in recipienti di vetro di capacità eccedente 2 l,
 o in altri recipienti
-Olio di oliva e sue frazioni, anche raffinati, ma
-non modificati chimicamente, non per l’alimentazione di animali:
+Olio di oliva e sue frazioni, anche raffinati,
+ma non modificati chimicamente, non per
+l’alimentazione di animali:
 – in recipienti di vetro di capacità non eccedente
 2l
 – in recipienti di vetro di capacità eccedente 2 l,
@@ -872,19 +832,19 @@ esente
 illimitato
 illimitato
 
-60,60 4
+60,604
 
 illimitato
 
-86,70 4
+86,704
 
 illimitato
 
-60,60 4
+60,604
 
 illimitato
 
-86,70 4
+86,704
 
 illimitato
 
@@ -896,38 +856,37 @@ illimitato
 illimitato
 illimitato
 
-0709 90 50
-ex 0710 80 90
-0802 21 90
-0802 22 90
-ex 0802 90 90
-0805 10 00
-0805 20 00
-0807 11 00
-0807 19 00
-0809 10 11
-0809 10 91
-0810 10 10
-0810 50 00
-0910 20 00
-1509 10 91
-1509 10 99
-
-1509 90 91
-1509 90 99
-
-2002 10 10
-2002 10 20
-2002 90 10
-
 11
 
 0.916.026.81
 
-Agricoltura
-
 Voce della tariffa
 svizzera
+
+2002 90 21
+
+2002 90 29
+
+ex 2004 90 18
+ex 2004 90 49
+
+2005 60 10
+2005 60 90
+
+2005 70 10
+2005 70 90
+
+ex 2005 90 11
+ex 2005 90 40
+2008 30 90
+2008 50 10
+2008 50 90
+2008 70 10
+2008 70 90
+
+12
+
+Agricoltura
 
 Designazione della merce
 
@@ -941,16 +900,16 @@ Quantitativo annuo
 in peso netto
 (t)
 
-2002 90 21
-
-Polpe, puree e concentrati di pomodori, in recipienti ermeticamente chiusi, aventi tenore, in
+Polpe, puree e concentrati di pomodori, in
+recipienti ermeticamente chiusi, aventi tenore, in
 peso, di estratto secco di 25% o più, composti di
 pomodori e acqua, con o senza aggiunta di sale o
 altre sostanze di condimento, in recipienti non
 eccedenti 5 kg
 Pomodori preparati o conservati, ma non
 nell’aceto o nell’acido acetico, diversi da quelli
-interi o in pezzi e diversi da polpe, puree e concentrati di pomodori,
+interi o in pezzi e diversi da polpe, puree e
+concentrati di pomodori,
 – in recipienti non eccedenti 5 kg
 Carciofi preparati o conservati, ma non nell’aceto
 o nell’acido acetico, congelati, diversi dai prodotti
@@ -975,7 +934,8 @@ diversi dai prodotti della voce 2006
 Agrumi, altrimenti preparati o conservati, con o
 senza aggiunta di zuccheri o di altri dolcificanti o
 di alcole, non nominati né compresi altrove
-Polpe di albicocche, altrimenti preparate o conservate, senza aggiunta di zuccheri o di altri
+Polpe di albicocche, altrimenti preparate o
+conservate, senza aggiunta di zuccheri o di altri
 dolcificanti, non nominate né comprese altrove
 Albicocche, altrimenti preparate o conservate, con
 o senza aggiunta di zuccheri o di altri dolcificanti
@@ -986,7 +946,9 @@ non nominate né comprese altrove
 Pesche, altrimenti preparate o conservate, con o
 senza aggiunta di zuccheri o di altri dolcificanti o
 di alcole, non nominate né comprese altrove
-Succhi di agrumi diversi dall’arancia e dal pompelmo o dal pomelo, non fermentati, senza aggiunta di alcole
+Succhi di agrumi diversi dall’arancia e dal
+pompelmo o dal pomelo, non fermentati, senza
+aggiunta di alcole
 
 esente
 
@@ -1032,30 +994,9 @@ esente
 
 illimitato
 
-2002 90 29
-
-ex 2004 90 18
-ex 2004 90 49
-
-2005 60 10
-2005 60 90
-
-2005 70 10
-2005 70 90
-
-ex 2005 90 11
-ex 2005 90 40
-2008 30 90
-2008 50 10
-2008 50 90
-2008 70 10
-2008 70 90
-
-12
-
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 Voce della tariffa
 svizzera
@@ -1074,16 +1015,24 @@ in peso netto
 
 ex 2009 30 19
 
-– senza aggiunta di zuccheri o di altri dolcificanti, concentrati
+– senza aggiunta di zuccheri o di altri
+dolcificanti, concentrati
 – con aggiunta di zuccheri o di altri dolcificanti,
 concentrati
 Vini dolci, specialità e mistelle, in recipienti di
 capacità:
-– non eccedente 2 l 5
-– eccedente 2 l 5
-Vino di Porto, in recipienti di capacità non eccedente 2 l, secondo la descrizione 6
+– non eccedente 2 l5
+– eccedente 2 l5
+Vino di Porto, in recipienti di capacità non
+eccedente 2 l, secondo la descrizione6
 Retsina (vino bianco greco) in recipienti di
-capacità non eccedente 2 l, secondo la descrizione
+capacità non eccedente 2 l, secondo la
+descrizione7
+Retsina (vino bianco greco) in recipienti di
+capacità eccedente 2 l, secondo la descrizione 7,
+con titolo alcolometrico volumico
+– eccedente 13 % vol.
+– non eccedente 13 % vol.
 
 6
 
@@ -1112,8 +1061,6 @@ ex 2009 30 20
 ex 2204 21 50
 ex 2204 21 21
 
-7
-
 ex 2204 29 21
 ex 2204 29 22
 1
@@ -1124,21 +1071,17 @@ ex 2204 29 22
 6
 7
 
-Retsina (vino bianco greco) in recipienti di
-capacità eccedente 2 l, secondo la descrizione 7,
-con titolo alcolometrico volumico
-– eccedente 13% vol.
-– non eccedente 13% vol.
-
-Ivi comprese 480 t per i prosciutti di Parma e di San Daniele, in base allo scambio di lettere
-tra la Svizzera e la CEE del 25 gennaio 1972.
+Ivi comprese 480 t per i prosciutti di Parma e di San Daniele, in base allo scambio di
+lettere tra la Svizzera e la CEE del 25 gennaio 1972.
 Ivi comprese 170 t di Bresaola, in base allo scambio di lettere tra la Svizzera e la CEE del
 25 gennaio 1972.
 Entro i limiti di un contingente annuo globale di 60 000 piante.
 Ivi compreso il contributo al Fondo di garanzia per il magazzinaggio obbligatorio.
 Riguarda solo i prodotti ai sensi dell’Allegato 7 dell’accordo.
-Descrizione: per «vino di Porto», si intende un vino di qualità prodotto nella regione determinata portoghese che reca tale nome ai sensi del regolamento (CEE) n. 823/87.
-Descrizione : per «retsina», si intende un vino da tavola ai sensi delle disposizioni comunitarie di cui all’articolo 17 e all’Allegato I del regolamento (CEE) n. 822/87.
+Descrizione: per «vino di Porto», si intende un vino di qualità prodotto nella regione
+determinata portoghese che reca tale nome ai sensi del regolamento (CEE) n. 823/87.
+Descrizione : per «retsina», si intende un vino da tavola ai sensi delle disposizioni
+comunitarie di cui all’articolo 17 e all’Allegato I del regolamento (CEE) n. 822/87.
 
 13
 
@@ -1169,13 +1112,13 @@ ex 0401 30
 
 Carni della specie bovina, disossate, secche
 Crema, avente tenore, in peso, di materie grasse
-superiore a 6%
+superiore a 6 %
 Iogurt
 Latte speciale, detto «per l’alimentazione dei
 bambini lattanti» in recipienti ermeticamente
 chiusi di contenuto netto inferiore o uguale a
 500 g, avente tenore, in peso, di materie grasse
-superiore a 10 % 1
+superiore a 10 %1
 Altre piante vive (comprese le loro radici), talee e
 marze; bianco di funghi (micelio)
 Fiori e boccioli di fiori, recisi, per mazzi o per
@@ -1193,12 +1136,15 @@ foliosum,) fresche o refrigerate
 Carote e navoni, freschi o refrigerati
 Barbabietole da insalata, salsefrica, sedani-rapa,
 ravanelli e simili radici commestibili, escluso il
-rafano (Cochlearia amoracia), freschi o refrigerati
+rafano (Cochlearia amoracia), freschi o
+refrigerati
 Cetrioli, freschi o refrigerati
 Fagioli (Vigna, spp., Phaseolus spp.) freschi o
 refrigerati
 Melanzane, fresche o refrigerate
 Sedani, esclusi i sedani-rapa, freschi o refrigerati
+Funghi, freschi o refrigerati
+Tartufi, freschi o refrigerati
 
 esente
 esente
@@ -1248,9 +1194,13 @@ esente
 
 esente
 esente
+esente
+esente
 
 500
 500
+illimitato
+illimitato
 
 0403 10
 0402 29 11
@@ -1276,110 +1226,18 @@ ex 0404 90 83
 0708 20
 0709 30 00
 0709 40 00
+0709 51
+0709 52 00
 
 14
 
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 Codice NC
 
-Designazione della merce
-
-Dazio
-doganale
-applicabile
-euro/100 kg
-peso lordo
-
-Quantitativo annuo
-in peso netto
-(t)
-
-0709 51
-0709 52 00
 0709 70 00
-
-Funghi, freschi o refrigerati
-Tartufi, freschi o refrigerati
-Spinaci, tetragonie (spinaci della Nuova Zelanda)
-e atreplici (bietoloni rossi o dei giardini), freschi o
-refrigerati
-Insalate, diverse dalle lattughe e dalle cicorie,
-fresche o refrigerate
-Finocchi, freschi o refrigerati
-Zucchine,fresche o refrigerate
-Altri ortaggi o legumi, freschi o refrigerati
-Funghi, anche cotti in acqua o al vapore,
-congelati
-Ortaggi o legumi, secchi, anche tagliati in pezzi o
-a fette, oppure tritati o polverizzati, anche ottenuti
-da ortaggi o legumi precedentemente cotti, ma
-non altrimenti preparati, esclusi cipolle, funghi e
-tartufi
-Mele, diverse dalle mele da sidro, fresche
-
-esente
-esente
-esente
-
-illimitato
-illimitato
-1000
-
-esente
-
-1000
-
-esente
-esente 2
-esente
-esente
-
-1000
-1000
-1000
-illimitato
-
-esente
-
-illimitato
-
-esente 2
-
-3000
-
-esente 2
-esente 2
-esente 2
-esente 2
-esente
-esente
-esente
-esente
-
-3000
-500
-1500 3 4
-1000
-100
-100
-5
-illimitato
-
-esente
-
-illimitato
-
-esente
-
-illimitato
-
-esente
-
-3000
-
 0709 90 10
 0709 90 50
 0709 90 70
@@ -1404,6 +1262,92 @@ ex 2002 90 90
 0710 10 00
 2004 10 10
 2004 10 99
+2005 20 80
+
+Designazione della merce
+
+Dazio
+doganale
+applicabile
+euro/100 kg
+peso lordo
+
+Quantitativo annuo
+in peso netto
+(t)
+
+Spinaci, tetragonie (spinaci della Nuova Zelanda)
+e atreplici (bietoloni rossi o dei giardini), freschi o
+refrigerati
+Insalate, diverse dalle lattughe e dalle cicorie,
+fresche o refrigerate
+Finocchi, freschi o refrigerati
+Zucchine,fresche o refrigerate
+Altri ortaggi o legumi, freschi o refrigerati
+Funghi, anche cotti in acqua o al vapore,
+congelati
+Ortaggi o legumi, secchi, anche tagliati in pezzi o
+a fette, oppure tritati o polverizzati, anche ottenuti
+da ortaggi o legumi precedentemente cotti, ma
+non altrimenti preparati, esclusi cipolle, funghi e
+tartufi
+Mele, diverse dalle mele da sidro, fresche
+
+esente
+
+1000
+
+esente
+
+1000
+
+esente
+esente2
+esente
+esente
+
+1000
+1000
+1000
+illimitato
+
+esente
+
+illimitato
+
+esente2
+
+3000
+
+esente2
+esente2
+esente2
+esente2
+esente
+esente
+esente
+esente
+
+3000
+500
+15003 4
+1000
+100
+100
+5
+illimitato
+
+esente
+
+illimitato
+
+esente
+
+illimitato
+
+esente
+
+3000
 
 Pere cotogne, fresche
 Albicocche, fresche
@@ -1415,7 +1359,7 @@ Farine, semolini e polveri di banane
 Farine, semolini e polveri di altre frutta del
 capitolo 8
 Polveri di pomodori, con o senza aggiunta di
-zuccheri, di altri dolcificanti o di amido 5
+zuccheri, di altri dolcificanti o di amido5
 Funghi, esclusi quelli del genere Agaricus,
 preparati o conservati, ma non nell’aceto o
 nell’acido acetico
@@ -1423,6 +1367,14 @@ Patate, anche cotte in acqua o al vapore, congelate
 Patate, preparate o conservate, ma non nell’aceto
 o nell’acido acetico, congelate, diverse dai prodotti della voce 2006, escluse le farine, i semolini
 e i fiocchi
+Patate, preparate o conservate, ma non nell’aceto
+o nell’acido acetico, non congelate, diverse dai
+prodotti della voce 2006, escluse le preparazioni
+sotto forma di farina, semolino o fiocchi e le
+preparazioni sotto forma di fette sottili, fritte,
+anche salate o aromatizzate, in imballaggi
+ermeticamente chiusi, atte per l’alimentazione
+nello stato in cui sono presentate
 
 15
 
@@ -1434,25 +1386,28 @@ Codice NC
 
 Designazione della merce
 
-2005 20 80
+Dazio
+doganale
+applicabile
+euro/100 kg
+peso lordo
 
-Patate, preparate o conservate, ma non nell’aceto
-o nell’acido acetico, non congelate, diverse dai
-prodotti della voce 2006, escluse le preparazioni
-sotto forma di farina, semolino o fiocchi e le
-preparazioni sotto forma di fette sottili, fritte,
-anche salate o aromatizzate, in imballaggi ermeticamente chiusi, atte per l’alimentazione nello
-stato in cui sono presentate
+Quantitativo annuo
+in peso netto
+(t)
+
+ex 2005 90
+
 Polveri preparate di ortaggi e legumi e delle
 relative miscele, con o senza aggiunta di zuccheri,
-di altri dolcificanti o di amido 5
+di altri dolcificanti o di amido5
 Fiocchi e polveri di agrumi, con o senza aggiunta
-di zuccheri, di altri dolcificanti o di amido 5
+di zuccheri, di altri dolcificanti o di amido5
 Fiocchi e polveri di pere, con o senza aggiunta di
-zuccheri, di altri dolcificanti o di amido 5
+zuccheri, di altri dolcificanti o di amido5
 Fiocchi e polveri di albicocche, con o senza
 aggiunta di zuccheri, di altri dolcificanti
-o di amido 5
+o di amido5
 Ciliege, altrimenti preparate o conservate, con o
 senza aggiunta di zuccheri, di altri dolcificanti o
 di alcole, non nominate né comprese altrove
@@ -1461,12 +1416,12 @@ Ciliege dolci, anche cotte in acqua o al vapore,
 congelate, senza aggiunta di zuccheri o di altri
 dolcificanti
 Fiocchi e polveri di pesche, con o senza aggiunta
-di zuccheri, di altri dolcificanti o di amido 5
+di zuccheri, di altri dolcificanti o di amido5
 Fiocchi e polveri di fragole, con o senza aggiunta
-di zuccheri, di altri dolcificanti o di amido 5
+di zuccheri, di altri dolcificanti o di amido5
 Fiocchi e polveri di altre frutta, con o senza
 aggiunta di zuccheri, di altri dolcificanti
-o di amido 5
+o di amido5
 Polveri di succhi d’arancia, con o senza aggiunta
 di zuccheri o di altri dolcificanti
 Polveri di succhi di pompelmo, con o senza
@@ -1478,36 +1433,6 @@ Polveri di succhi di mela, con o senza aggiunta di
 zuccheri o di altri dolcificanti
 Polveri di succhi di pera, con o senza aggiunta di
 zuccheri o di altri dolcificanti
-
-ex 2005 90
-ex 2008 30
-ex 2008 40
-ex 2008 50
-2008 60
-ex 0811 90 19
-ex 0811 90 39
-0811 90 80
-ex 2008 70
-ex 2008 80
-ex 2008 99
-ex 2009 19
-ex 2009 20
-ex 2009 30
-ex 2009 40
-ex 2009 70
-ex 2009 80
-
-16
-
-Dazio
-doganale
-applicabile
-euro/100 kg
-peso lordo
-
-Quantitativo annuo
-in peso netto
-(t)
 
 esente
 
@@ -1565,9 +1490,28 @@ esente
 
 illimitato
 
+ex 2008 30
+ex 2008 40
+ex 2008 50
+2008 60
+ex 0811 90 19
+ex 0811 90 39
+0811 90 80
+ex 2008 70
+ex 2008 80
+ex 2008 99
+ex 2009 19
+ex 2009 20
+ex 2009 30
+ex 2009 40
+ex 2009 70
+ex 2009 80
+
+16
+
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 Codice NC
 
@@ -1600,8 +1544,9 @@ illimitato
 4
 5
 
-Ai fini dell’applicazione di questa sottovoce, per latte speciale detto «per l’alimentazione dei
-bambini lattanti» si intendono i prodotti esenti da germi patogeni e tossinogeni e che contengono meno di 10 000 batteri aerobi aventi la possibilità di riprendere la loro attività
+Ai fini dell’applicazione di questa sottovoce, per latte speciale detto «per l’alimentazione
+dei bambini lattanti» si intendono i prodotti esenti da germi patogeni e tossinogeni e che
+contengono meno di 10 000 batteri aerobi aventi la possibilità di riprendere la loro attività
 biologica e meno di 2 batteri coliformi per grammo.
 Se del caso, si applica il dazio specifico diverso dal dazio minimo.
 Comprese le 1000 t previste dallo scambio di lettere del 14 luglio 1986.
@@ -1626,7 +1571,8 @@ a)
 
 All’importazione nella Comunità
 Sin dal primo anno di entrata in vigore dell’Accordo, la Comunità sopprime
-o elimina gradualmente i dazi doganali all’importazione per i formaggi originari della Svizzera, se del caso entro i limiti di un quantitativo annuo. I dazi doganali di base e i quantitativi annui di base per le diverse categorie di
+o elimina gradualmente i dazi doganali all’importazione per i formaggi originari della Svizzera, se del caso entro i limiti di un quantitativo annuo. I
+dazi doganali di base e i quantitativi annui di base per le diverse categorie di
 formaggi figurano all’appendice 1 del presente Allegato:
 (i) La Comunità riduce ogni anno del 20 per cento i dazi doganali di base
 menzionati nella tabella di cui all’appendice 1. La prima riduzione si
@@ -1647,14 +1593,12 @@ c)
 All’importazione in Svizzera
 Sin dal primo anno di entrata in vigore dell’Accordo, la Svizzera sopprime o
 elimina gradualmente i dazi doganali all’importazione per i formaggi originari della Comunità, se del caso entro i limiti di un quantitativo annuo. I dazi
-doganali di base e i quantitativi annui di base per le diverse categorie di
-formaggi figurano all’appendice 2, lettera a) del presente Allegato:
+doganali di base e i quantitativi annui di base per le diverse categorie di formaggi figurano all’appendice 2, lettera a) del presente Allegato:
 (i) La Svizzera riduce ogni anno del 20 per cento i dazi doganali di base
 menzionati nella tabella di cui all’appendice 2, lettera a). La prima
-riduzione si effettua a distanza di un anno dall’entrata in vigore
-dell’Accordo.
+riduzione si effettua a distanza di un anno dall’entrata in vigore dell’Accordo.
 (ii) La Svizzera aumenta di 2500 t all’anno l’insieme dei contingenti tariffari menzionati nella tabella di cui all’appendice 2, lettera a); il primo
-aumento si effettua a distanza di un anno dall’entrata in vigore dell’Ac-
+aumento si effettua a distanza di un anno dall’entrata in vigore dell’Accordo. Almeno quattro mesi prima dell’inizio di ogni anno, la Comunità
 
 12
 
@@ -1662,13 +1606,13 @@ aumento si effettua a distanza di un anno dall’entrata in vigore dell’Ac-
 
 RS 0.632.11
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
-cordo. Almeno quattro mesi prima dell’inizio di ogni anno, la Comunità
 designa la o le categorie di formaggi per le quali detto aumento sarà
-effettuato. La completa liberalizzazione entra in vigore all’inizio del sesto anno.
+effettuato. La completa liberalizzazione entra in vigore all’inizio del
+sesto anno.
 d)
 
 All’esportazione dalla Svizzera
@@ -1687,22 +1631,23 @@ figurano all’appendice 2, lettera b) del presente Allegato;
 3. La Comunità e la Svizzera adottano le misure necessarie affinché la gestione del
 sistema di distribuzione dei titoli d’importazione sia tale da assicurare il regolare
 svolgimento delle importazioni, tenuto conto delle esigenze di mercato.
-4. La Comunità e la Svizzera provvedono affinché i vantaggi reciprocamente
-concessi non siano compromessi da altre misure relative alle importazioni e alle
-esportazioni.
+4. La Comunità e la Svizzera provvedono affinché i vantaggi reciprocamente concessi non siano compromessi da altre misure relative alle importazioni e alle esportazioni.
 5. Se in una della Parti dovessero manifestarsi perturbazioni sotto forma di un’evoluzione dei prezzi e/o del flusso di importazioni, su richiesta di una delle Parti si
 procede quanto prima all’avvio di consultazioni, nell’ambito del Comitato di cui
 all’articolo 6 dell’Accordo, al fine di trovare adeguate soluzioni.
 A questo proposito, le Parti convengono di scambiarsi periodicamente notizie sulle
-quotazioni e ogni altra informazione utile sul mercato dei formaggi indigeni e importati.
+quotazioni e ogni altra informazione utile sul mercato dei formaggi indigeni e
+importati.
 
 13
 
 Gli importi di base vengono calcolati di comune accordo dalle Parti sulla base della
 differenza dei prezzi istituzionali del latte presumibilmente applicabili al momento
-dell’entrata in vigore dell’accordo (incluso un supplemento per il latte trasformato in formaggio), ottenuti in funzione del quantitativo di latte necessario per la produzione dei formaggi in causa e, salvo per i formaggi contingentati, previa detrazione dell’importo della
-riduzione dei dazi doganali da parte della Comunità. Il beneficio di una sovvenzione è
-riservato esclusivamente ai formaggi prodotti a partire da latte interamente ottenuto sul
+dell’entrata in vigore dell’accordo (incluso un supplemento per il latte trasformato in
+formaggio), ottenuti in funzione del quantitativo di latte necessario per la produzione dei
+formaggi in causa e, salvo per i formaggi contingentati, previa detrazione dell’importo
+della riduzione dei dazi doganali da parte della Comunità. Il beneficio di una sovvenzione
+è riservato esclusivamente ai formaggi prodotti a partire da latte interamente ottenuto sul
 territorio svizzero.
 
 19
@@ -1776,7 +1721,7 @@ illimitato
 0406 90 17
 0406 90 18
 0406 90 19
-ex0406 90 87
+ex 0406 90 87
 0406 90 25
 ex 0406
 
@@ -1786,7 +1731,7 @@ ex 0406
 
 Sinonimo: Vacherin fribourgeois.
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 Appendice 2
@@ -1795,6 +1740,26 @@ Concessioni della Svizzera
 a) All’importazione in Svizzera
 Voce della tariffa
 doganale svizzera
+
+0406.10 10
+ex 0406 20
+0406.40
+
+0406.90 11
+
+ex 0406.90 19
+ex 0406.90 19
+0406.90 21
+0406.90 31
+0406.90 39
+
+0406.90 51
+0406.90 59
+
+ex 0406.90 91
+0406.90 60
+
+15
 
 Designazione delle merci
 
@@ -1806,8 +1771,6 @@ Quantitativo annuo
 di base
 (t)
 
-0406.10 10
-
 Mascarpone e Ricotta Romana, conformi alle
 disposizioni dell’elenco LIX SvizzeraLiechtenstein annesso al Protocollo di Marrakech
 Formaggi grattugiati o in polvere con un tenore
@@ -1816,12 +1779,15 @@ massimo di acqua pari a 400g/kg di formaggio
 alle disposizioni dell’elenco LIX SvizzeraLiechtenstein annesso al Protocollo di
 Marrakech
 – Roquefort, non conforme alle disposizioni
-dell’elenco LIX Svizzera-Liechtenstein annesso al Protocollo di Marrakech, con prova
+dell’elenco LIX Svizzera-Liechtenstein
+annesso al Protocollo di Marrakech, con prova
 dell’origine
-– Formaggi a pasta erborinata, diversi da Danablu, Gorgonzola e Roquefort
+– Formaggi a pasta erborinata, diversi da
+Danablu, Gorgonzola e Roquefort
 Brie, Camembert, Crescenza, Italico15, Pont
 l’Evêque, Reblochon, Robiola e Stracchino,
-conformi alle disposizioni dell’elenco LIX Svizzera-Liechtenstein annesso al Protocollo di
+conformi alle disposizioni dell’elenco LIX
+Svizzera-Liechtenstein annesso al Protocollo di
 Marrakech
 Feta, come descritta nell’appendice 4
 Formaggio bianco in salamoia a base di latte di
@@ -1838,6 +1804,9 @@ alle disposizioni dell’elenco LIX SvizzeraLiechtenstein annesso al Protocollo 
 Marrakech
 – Formaggi da raclette, come descritti
 nell’appendice 4
+Cantal, conforme alle disposizioni dell’elenco
+LIX Svizzera-Liechtenstein annesso al Protocollo
+di Marrakech
 
 esenzione
 
@@ -1873,23 +1842,9 @@ esenzione
 
 5000
 
-ex 0406 20
-0406.40
+esenzione
 
-0406.90 11
-
-ex 0406.90 19
-ex 0406.90 19
-0406.90 21
-0406.90 31
-0406.90 39
-
-0406.90 51
-0406.90 59
-
-ex 0406.90 91
-
-15
+illimitato
 
 Per i formaggi a pasta molle del tipo «Italico», l’elenco delle denominazioni ammesse
 all’importazione in Svizzera figura nell’appendice 3.
@@ -1913,11 +1868,10 @@ Quantitativo annuo
 di base
 (t)
 
-0406.90 60
+ex 0406.90 91
+ex 0406.90 99
+ex 0406.90 99
 
-Cantal, conforme alle disposizioni dell’elenco
-LIX Svizzera-Liechtenstein annesso al Protocollo
-di Marrakech
 Manchego, Idiazabal e Roncal, come descritti
 nell’appendice 4
 Parmigiano Reggiano e Grana Padano, in pezzi,
@@ -1925,21 +1879,23 @@ con o senza crosta, recanti sull’imballaggio
 almeno la denominazione del formaggio, il tenore
 di materie grasse, l’imballatore responsabile e il
 paese di produzione, con un contenuto di grassi
-nella sostanza secca pari almeno al 32%. Parmigiano Reggiano: tenore di acqua pari al massimo
-al 32%; Grana Padano: tenore di acqua pari al
-massimo al 33,2%
+nella sostanza secca pari almeno al 32 %. Parmigiano Reggiano: tenore di acqua pari al massimo
+al 32 %; Grana Padano: tenore di acqua pari al
+massimo al 33,2 %
 Formaggio di tipo Mozzarella, non conforme alle
 disposizioni dell’elenco LIX SvizzeraLiechtenstein annesso al Protocollo di Marrakech
 Formaggio di tipo Provolone, non conforme alle
 disposizioni dell’elenco LIX Svizzera-Liechtenstein annesso al Protocollo di Marrakech, con un
 tenore massimo di acqua nella pasta sgrassata pari
-al 65%
+al 65 %
 Formaggi diversi da quelli sopra menzionati, a
 pasta dura o semidura, con un tenore massimo di
 acqua nella pasta sgrassata pari al 65%
 Formaggi diversi da quelli sopra menzionati
-Mozzarella, conforme alle disposizioni dell’elenco LIX Svizzera-Liechtenstein annesso al Protocollo di Marrakech, nel suo liquido di governo,
-come descritto nell’appendice 416
+Mozzarella, conforme alle disposizioni
+dell’elenco LIX Svizzera-Liechtenstein annesso al
+Protocollo di Marrakech, nel suo liquido di
+governo, come descritto nell’appendice 416
 Formaggi fusi, diversi da quelli grattugiati o in
 polvere
 Asiago, Bitto, Fontal, Saint-Paulin (Port Salut) e
@@ -1947,12 +1903,8 @@ Saint-Nectaire, conformi alle disposizioni dell’elenco LIX Svizzera-Liechtenst
 Protocollo di Marrakech, non compresi nel
 quantitativo annuo di 5000 t
 Altri formaggi a pasta semidura con un tenore di
-acqua nella pasta sgrassata compreso tra il 54% e
-il 65%
-
-esenzione
-
-illimitato
+acqua nella pasta sgrassata compreso tra il 54 % e
+il 65 %
 
 esenzione
 
@@ -1992,10 +1944,6 @@ illimitato
 
 illimitato
 
-ex 0406.90 91
-ex 0406.90 99
-ex 0406.90 99
-
 ex 0406.10 90
 ex 0406.90.91
 ex 0406.90 99
@@ -2009,20 +1957,22 @@ ex 0406
 
 0406.90 91
 
+b) All’esportazione dalla Svizzera
+Gli importi di base di cui al punto 2, lettera d) del presente Allegato sono fissati ai
+livelli seguenti:
+
 16
 
 22
 
 Per quanto riguarda la Mozzarella senza liquido di governo, conforme alla descrizione
-dell’elenco LIX Svizzera-Liechtenstein annesso al Protocollo di Marrakech, il dazio doganale applicabile è quello normale indicato nel suddetto elenco.
+dell’elenco LIX Svizzera-Liechtenstein annesso al Protocollo di Marrakech, il dazio
+doganale applicabile è quello normale indicato nel suddetto elenco.
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
-b) All’esportazione dalla Svizzera
-Gli importi di base di cui al punto 2, lettera d) del presente Allegato sono fissati ai
-livelli seguenti:
 Voce della tariffa
 doganale svizzera
 
@@ -2106,106 +2056,180 @@ Appendice 3
 
 Elenco delle denominazioni dei formaggi di tipo «Italico»
 ammessi all’importazione in Svizzera
-– Bel Piano Lombardo
-– Stella Alpina
-– Cerriolo
-– Italcolombo
-– Tre Stelle
-– Cacio Giocondo
-– Il Lombardo
-– Stella d’Oro
-– Bel Mondo
-– Bick
-– Pastorella Cacio Reale
-– Valsesia
-– Casoni Lombardi
-– Formaggio Margherita
-– Formaggio Bel Paese
-– Monte Bianco
-– Metropoli
-– L’Insuperabile
-– Universal
-– Fior d’Alpe
-– Alpestre
 
 24
 
-– Primavera
-– Italico Milcosa
-– Caciotto Milcosa
-– Italia
-– Reale
-– La Lombarda
-– Codogno
-– Il Novarese
-– Mondo Piccolo
-– Bel Paesino
-– Primula Gioconda
-– Alfiere
-– Costino
-– Montagnino
-– Lombardo
-– Lagoblu
-– Imperiale
-– Antica Torta Cascina S. Anna
-– Torta Campagnola
-– Martesana
-– Caciotta Casalpiano
+–
 
-Commercio di prodotti agricoli - Acc. con la CE
+Bel Piano Lombardo
+
+–
+
+Stella Alpina
+
+–
+
+Cerriolo
+
+–
+
+Italcolombo
+
+–
+
+Tre Stelle
+
+–
+
+Cacio Giocondo
+
+–
+
+Il Lombardo
+
+–
+
+Stella d’Oro
+
+–
+
+Bel Mondo
+
+–
+
+Bick
+
+–
+
+Pastorella Cacio Reale
+
+–
+
+Valsesia
+
+–
+
+Casoni Lombardi
+
+–
+
+Formaggio Margherita
+
+–
+
+Formaggio Bel Paese
+
+–
+
+Monte Bianco
+
+–
+
+Metropoli
+
+–
+
+L’Insuperabile
+
+–
+
+Universal
+
+–
+
+Fior d’Alpe
+
+–
+
+Alpestre
+
+–
+
+Primavera
+
+–
+
+Italico Milcosa
+
+–
+
+Caciotto Milcosa
+
+–
+
+Italia
+
+–
+
+Reale
+
+–
+
+La Lombarda
+
+–
+
+Codogno
+
+–
+
+Il Novarese
+
+–
+
+Mondo Piccolo
+
+–
+
+Bel Paesino
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+–
+
+Primula Gioconda
+
+–
+
+Alfiere
+
+–
+
+Costino
+
+–
+
+Montagnino
+
+–
+
+Lombardo
+
+–
+
+Lagoblu
+
+–
+
+Imperiale
+
+–
+
+Antica Torta Cascina S. Anna
+
+–
+
+Torta Campagnola
+
+–
+
+Martesana
+
+–
+
+Caciotta Casalpiano
 
 0.916.026.81
-Appendice 4
-
-Descrizione dei formaggi
-I formaggi di seguito elencati possono fruire del dazio doganale contrattuale unicamente se rispondono alla descrizione fornita, presentano le caratteristiche tipiche
-specificate e sono importati con la designazione o la denominazione corrispondente.
-1. Feta
-Denominazione:
-Zone di produzione:
-Forma, dimensioni:
-Caratteristiche:
-
-Tenore di materie grasse
-nella sostanza secca:
-Tenore di sostanza secca:
-
-Feta
-Tracia, Macedonia, Tessaglia, Epiro, Grecia continentale, Peloponneso e dipartimento di Lesbo (Grecia)
-Cubi o parallelepipedi ortogonali di varia grandezza
-Formaggio a pasta molle senza crosta. Pasta bianca
-molle ma soda e leggermente friabile, dal gusto leggermente agro-piccante e salato-piccante. Formaggio
-prodotto unicamente con latte di pecora o con aggiunta
-di latte di capra fino a un massimo del 30%, con una
-stagionatura di almeno due mesi
-Almeno il 43%
-Almeno il 44%
-
-2. Formaggio bianco in salamoia a base di latte di pecora
-Designazione:
-Formaggio bianco in salamoia a base di latte di pecora,
-paese d’origine, prodotto esclusivamente con latte di
-pecora, oppure: Formaggio bianco in salamoia a base
-di latte di pecora, paese d’origine, prodotto con latte di
-pecora e di capra
-Regione di produzione:
-Paesi membri dell’Unione europea
-Forma, dimensioni:
-Cubi o parallelepipedi ortogonali di varia grandezza
-Caratteristiche:
-Formaggio a pasta molle senza crosta. Pasta bianca
-molle ma soda e leggermente friabile, dal gusto leggermente agro-piccante e salato-piccante. Formaggio
-prodotto unicamente con latte di pecora o con aggiunta
-di latte di capra fino a un massimo del 10%, con una
-stagionatura di almeno due mesi
-Tenore di materie grasse
-Almeno il 43%
-nella sostanza secca:
-Tenore di sostanza secca:
-Almeno il 44%
-Il formaggio può fruire del tasso convenuto solo se l’imballaggio di ciascun pezzo
-reca l’indirizzo completo del produttore e segnala che il formaggio è stato prodotto
-esclusivamente con latte di pecora o, se del caso, con aggiunta di latte di capra.
 
 25
 
@@ -2213,51 +2237,144 @@ esclusivamente con latte di pecora o, se del caso, con aggiunta di latte di capr
 
 Agricoltura
 
-3. Manchego
+Appendice 4
+
+Descrizione dei formaggi
+I formaggi di seguito elencati possono fruire del dazio doganale contrattuale unicamente se rispondono alla descrizione fornita, presentano le caratteristiche tipiche
+specificate e sono importati con la designazione o la denominazione corrispondente.
+1. Feta
+
 Denominazione:
+
+Feta
+
 Zone di produzione:
 
+Tracia, Macedonia, Tessaglia, Epiro, Grecia continentale, Peloponneso e dipartimento di Lesbo (Grecia)
+
+Forma, dimensioni:
+
+Cubi o parallelepipedi ortogonali di varia grandezza
+
+Caratteristiche:
+
+Formaggio a pasta molle senza crosta. Pasta bianca
+molle ma soda e leggermente friabile, dal gusto
+leggermente agro-piccante e salato-piccante.
+Formaggio prodotto unicamente con latte di pecora o
+con aggiunta di latte di capra fino a un massimo del
+30 %, con una stagionatura di almeno due mesi
+
+Tenore di materie grasse
+nella sostanza secca:
+
+Almeno il 43 %
+
+Tenore di sostanza secca:
+
+Almeno il 44 %
+
+2. Formaggio bianco in salamoia a base di latte di pecora
+
+Designazione:
+
+Formaggio bianco in salamoia a base di latte di pecora,
+paese d’origine, prodotto esclusivamente con latte di
+pecora, oppure: Formaggio bianco in salamoia a base
+di latte di pecora, paese d’origine, prodotto con latte di
+pecora e di capra
+
+Regione di produzione:
+
+Paesi membri dell’Unione europea
+
+Forma, dimensioni:
+
+Cubi o parallelepipedi ortogonali di varia grandezza
+
+Caratteristiche:
+
+Formaggio a pasta molle senza crosta. Pasta bianca
+molle ma soda e leggermente friabile, dal gusto
+leggermente agro-piccante e salato-piccante.
+Formaggio prodotto unicamente con latte di pecora o
+con aggiunta di latte di capra fino a un massimo del
+10 %, con una stagionatura di almeno due mesi
+
+Tenore di materie grasse
+nella sostanza secca:
+
+Almeno il 43 %
+
+Tenore di sostanza secca:
+
+Almeno il 44 %
+
+26
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
+Il formaggio può fruire del tasso convenuto solo se l’imballaggio di ciascun pezzo
+reca l’indirizzo completo del produttore e segnala che il formaggio è stato prodotto
+esclusivamente con latte di pecora o, se del caso, con aggiunta di latte di capra.
+3. Manchego
+
+Denominazione:
+
 Manchego
+
+Zone di produzione:
+
 Comunità autonome di Castilla-La Mancha (province
 di Albacete, Ciudad Real, Cuenca e Toledo)
-Forma, dimensioni, peso per Forme cilindriche a facce pressoché piane. Altezza: da
-forma:
+
+Forma, dimensioni,
+peso per forma:
+
+Forme cilindriche a facce pressoché piane. Altezza: da
 7 a 12 cm. Diametro: da 9 a 22 cm. Peso delle forme:
 da 1 a 3,5 kg.
+
 Caratteristiche:
+
 Crosta dura, giallina o nero-verdastra; pasta soda e
 compatta, di colore da bianco a giallo avorio, talvolta
 caratterizzata da piccole aperture distribuite irregolarmente. Aroma e sapore caratteristici. Formaggio a
 pasta dura o semidura, ottenuto esclusivamente con
 latte di pecore della razza «Manchega», crudo o pastorizzato, coagulato con caglio naturale o con altri
-enzimi coagulanti autorizzati e scaldato a una temperatura compresa tra 28 e 32 °C per un periodo di 45-60
-minuti. Stagionatura minima di 60 giorni.
+enzimi coagulanti autorizzati e scaldato a una temperatura compresa tra 28 e 32 °C per un periodo di
+45–60 minuti. Stagionatura minima di 60 giorni.
+
 Tenore di materie grasse
-Almeno il 50%
 nella sostanza secca:
+
+Almeno il 50 %
+
 Tenore di sostanza secca:
-Almeno il 55%
+
+Almeno il 55 %
+
 4. Idiazabal
-Denominazione:
-Zone di produzione:
-Forma, dimensioni, peso
-per forma:
-Caratteristiche:
 
-Tenore di materie grasse
-nella sostanza secca:
-Tenore di sostanza secca:
-5. Roncal
 Denominazione:
-Zone di produzione:
-
-26
 
 Idiazabal
+
+Zone di produzione:
+
 Province di Guipuzcoa, Navarra, Alava e Vizcaya
+
+Forma, dimensioni, peso
+per forma:
+
 Forme cilindriche a facce pressoché piane. Altezza: da
 8 a 12 cm. Diametro: da 10 a 30 cm. Peso delle forme:
 da 1 a 3 kg.
+
+Caratteristiche:
+
 Crosta dura, di colore giallino o marrone scuro, nel
 caso in cui il formaggio è affumicato. Pasta soda, di
 colore da bianco a giallo avorio, talvolta caratterizzata
@@ -2265,27 +2382,42 @@ da piccole aperture distribuite irregolarmente. Aroma e
 sapore caratteristici. Formaggio ottenuto esclusivamente con latte crudo di pecore delle razze «Lacha» e
 «Carranzana», coagulato con caglio naturale o con
 altri enzimi coagulanti autorizzati a una temperatura
-compresa tra 28 e 32 °C per un periodo di 20-45
+compresa tra 28 e 32 °C per un periodo di 20–45
 minuti. Stagionatura minima di 60 giorni.
-Almeno il 45%
-Almeno il 55%
-Roncal
-Valle di Roncal (Navarra)
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-Forma, dimensioni, peso
-per forma:
-Caratteristiche:
-
-Tenore di materie grasse
-nella sostanza secca:
-Tenore di sostanza secca:
+27
 
 0.916.026.81
 
+Agricoltura
+
+Tenore di materie grasse
+nella sostanza secca:
+
+Almeno il 45 %
+
+Tenore di sostanza secca:
+
+Almeno il 55 %
+
+5. Roncal
+
+Denominazione:
+
+Roncal
+
+Zone di produzione:
+
+Valle di Roncal (Navarra)
+
+Forma, dimensioni, peso
+per forma:
+
 Forme cilindriche a facce pressoché piane. Altezza: da
 8 a 12 cm. Diametro e peso variabili.
+
+Caratteristiche:
+
 Crosta dura, granulosa e grassa, color paglia. Pasta
 soda e compatta, di aspetto poroso ma senza occhi, di
 colore da bianco a giallo avorio. Aroma e sapore
@@ -2293,40 +2425,67 @@ caratteristici. Formaggio a pasta dura o semidura,
 ottenuto esclusivamente con latte di pecora, coagulato
 con caglio naturale o con altri enzimi coagulanti
 autorizzati a una temperatura compresa fra 32 e 37 °C.
-Almeno il 50%
-Almeno il 60%
+
+Tenore di materie grasse
+nella sostanza secca:
+
+Almeno il 50 %
+
+Tenore di sostanza secca:
+
+Almeno il 60 %
 
 6. Formaggio da raclette
+
 Designazione:
 
 Paese d’origine, p.e. formaggio da raclette tedesco o
 formaggio da raclette francese
+
 Regione di produzione:
+
 Paesi membri dell’Unione europea
+
 Forma, dimensioni, peso per Forme o blocchi. Altezza: da 5,5 a 8 cm; diametro da
 forma:
 28 a 42 cm o larghezza da 28 a 36 cm. Peso delle
 forme: da 4,5 a 7,5 kg
 Caratteristiche:
+
+28
+
 Formaggio a pasta semidura e crosta compatta, giallo
-dorato o marrone chiaro, talvolta con macchie grigiastre. Pasta dolce, particolarmente adatta ad essere fusa,
-di colore avorio o giallastro, compatta ma talvolta
-caratterizzata da qualche apertura. Sapore e aroma
-caratteristici, da dolci a decisi. Prodotto con latte
-vaccino pastorizzato, trattato teoricamente o crudo,
-coagulato con fermenti lattici e altri prodotti coagulanti. La cagliata viene pressata e, in generale, si procede
-al lavaggio dei grani. Durata della stagionatura: almeno 8 settimane.
+dorato o marrone chiaro, talvolta con macchie
+grigiastre. Pasta dolce, particolarmente adatta ad
+essere fusa, di colore avorio o giallastro, compatta ma
+talvolta caratterizzata da qualche apertura. Sapore e
+aroma caratteristici, da dolci a decisi. Prodotto con
+latte vaccino pastorizzato, trattato teoricamente o
+crudo, coagulato con fermenti lattici e altri prodotti
+coagulanti. La cagliata viene pressata e, in generale, si
+procede al lavaggio dei grani. Durata della
+stagionatura: almeno 8 settimane.
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Tenore di materie grasse
-Almeno il 45%
 nella sostanza secca:
+
+Almeno il 45 %
+
 Tenore di sostanza secca:
-Almeno il 55%
+
+Almeno il 55 %
+
+0.916.026.81
+
 7. Mozzarella nel suo liquido di governo
+
 Il formaggio può fruire del tasso convenuto solo se le forme o i pezzi sono conservati in una soluzione acquosa e chiusi ermeticamente. La parte di soluzione acquosa
 deve corrispondere almeno al 25% del peso totale, comprendente le forme o i pezzi
 di formaggio, la soluzione e l’imballaggio diretto.
 
-27
+29
 
 0.916.026.81
 
@@ -2347,12 +2506,12 @@ Art. 2
 
 Principi
 
-(1) Le Parti riconoscono di avere legislazioni simili in materia di misure di protezione contro l’introduzione e la propagazione di organismi nocivi ai vegetali, ai prodotti
-vegetali o ad altri oggetti, le quali esplicano effetti equivalenti in termini di protezione contro l’introduzione e la propagazione di organismi nocivi ai vegetali o ai
-prodotti vegetali menzionati nell’appendice 1 di cui all’articolo 1. Questo riconoscimento si estende anche alle misure fitosanitarie applicate ai vegetali, ai prodotti
+(1) Le Parti riconoscono di avere legislazioni simili in materia di misure di protezione contro l’introduzione e la propagazione di organismi nocivi ai vegetali, ai
+prodotti vegetali o ad altri oggetti, le quali esplicano effetti equivalenti in termini di
+protezione contro l’introduzione e la propagazione di organismi nocivi ai vegetali o
+ai prodotti vegetali menzionati nell’appendice 1 di cui all’articolo 1. Questo riconoscimento si estende anche alle misure fitosanitarie applicate ai vegetali, ai prodotti
 vegetali e ad altri oggetti provenienti da paesi terzi.
-(2) Le legislazioni di cui al paragrafo 1 sono citate in un’appendice 2 che il Comitato
-deve redigere conformemente all’articolo 11 dell’Accordo.
+(2) Le legislazioni di cui al paragrafo 1 sono citate in un’appendice 2 che il Comitato deve redigere conformemente all’articolo 11 dell’Accordo.
 (3) Le Parti riconoscono reciprocamente i passaporti fitosanitari rilasciati dagli
 organismi indicati in un’appendice 3 che il Comitato deve redigere conformemente
 all’articolo 11 dell’Accordo. Detti passaporti attestano la conformità alle rispettive
@@ -2362,9 +2521,8 @@ territorio delle Parti, di vegetali, prodotti vegetali e altri oggetti che figur
 (4) I vegetali, prodotti vegetali e altri oggetti menzionati nell’appendice 1 di cui
 all’articolo 1, che non sono sottoposti al regime del passaporto fitosanitario per gli
 scambi nel territorio delle Parti, vengono scambiati tra le Parti senza passaporto
-fitosanitario, fatti salvi gli altri eventuali documenti richiesti dalle rispettive
-legislazioni, in particolare quelli introdotti dai sistemi che permettono di risalire
-all’origine dei vegetali, prodotti vegetali o altri oggetti.
+fitosanitario, fatti salvi gli altri eventuali documenti richiesti dalle rispettive legislazioni, in particolare quelli introdotti dai sistemi che permettono di risalire all’origine
+dei vegetali, prodotti vegetali o altri oggetti.
 Art. 3
 (1) I vegetali, prodotti vegetali e altri oggetti che non figurano espressamente
 nell’appendice 1 di cui all’articolo 1 e non sono soggetti a misure fitosanitarie in
@@ -2374,9 +2532,9 @@ misure fitosanitarie (controlli documentali, controlli d’identità, controlli 
 applicabile ai vegetali, prodotti vegetali o altri oggetti di cui al paragrafo 1, essa ne
 informa l’altra Parte.
 
-28
+30
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
@@ -2387,11 +2545,10 @@ Art. 4
 
 Esigenze regionali
 
-(1) Ciascuna delle Parti può stabilire, secondo criteri simili, specifiche esigenze per i
-movimenti di vegetali, prodotti vegetali e altri oggetti, indipendentemente dall’origine, da e verso una determinata zona del suo territorio, qualora lo giustifichi la
+(1) Ciascuna delle Parti può stabilire, secondo criteri simili, specifiche esigenze per
+i movimenti di vegetali, prodotti vegetali e altri oggetti, indipendentemente dall’origine, da e verso una determinata zona del suo territorio, qualora lo giustifichi la
 situazione fitosanitaria ivi esistente.
-(2) L’appendice 4, che il Comitato deve redigere conformemente all’articolo 11
-dell’Accordo, definisce le zone di cui al paragrafo 1 e le esigenze specifiche ad esse
+(2) L’appendice 4, che il Comitato deve redigere conformemente all’articolo 11 dell’Accordo, definisce le zone di cui al paragrafo 1 e le esigenze specifiche ad esse
 applicabili.
 Art. 5
 
@@ -2408,8 +2565,7 @@ decidere, su proposta del gruppo di lavoro «fitosanitario», di ridurre la prop
 dei controlli di cui al paragrafo 1.
 (3) Le disposizioni dei paragrafi 1 e 2 si applicano soltanto ai controlli fitosanitari
 effettuati sugli scambi di vegetali, di prodotti vegetali o di altri oggetti tra le Parti.
-(4) Le disposizioni dei paragrafi 1 e 2 si applicano compatibilmente con l’articolo 11
-dell’Accordo e con gli articoli 6 e 7 del presente Allegato.
+(4) Le disposizioni dei paragrafi 1 e 2 si applicano compatibilmente con l’articolo 11 dell’Accordo e con gli articoli 6 e 7 del presente Allegato.
 Art. 6
 
 Misure di salvaguardia
@@ -2422,15 +2578,14 @@ Deroghe
 (1) Se una delle Parti intende applicare deroghe nei riguardi dell’insieme o di una
 porzione del territorio dell’altra Parte, essa ne informa preventivamente quest’ultima
 motivando la propria decisione. Ferma restando la possibilità di esecuzione immediata delle deroghe progettate, le Parti si consultano nel più breve termine per trovare soluzioni adeguate.
-(2) Se una delle Parti applica deroghe nei confronti di una parte del proprio territorio
-o di un paese terzo, essa ne informa quanto prima l’altra Parte. Ferma restando la
 
-29
+31
 
 0.916.026.81
 
 Agricoltura
 
+(2) Se una delle Parti applica deroghe nei confronti di una parte del proprio territorio o di un paese terzo, essa ne informa quanto prima l’altra Parte. Ferma restando la
 possibilità di esecuzione immediata delle deroghe progettate, le Parti si consultano
 nel più breve termine per trovare soluzioni adeguate.
 Art. 8
@@ -2442,8 +2597,7 @@ richiesta dell’altra Parte, allo scopo di valutare la situazione fitosanitaria
 aventi effetti equivalenti ai sensi dell’articolo 2.
 (2) Per controllo congiunto si intende la verifica, condotta alla frontiera, della
 conformità di una spedizione proveniente da una delle Parti con i requisiti fitosanitari vigenti.
-(3) Il suddetto controllo viene effettuato secondo la procedura stabilita dal Comitato,
-su proposta del gruppo di lavoro «fitosanitario».
+(3) Il suddetto controllo viene effettuato secondo la procedura stabilita dal Comitato, su proposta del gruppo di lavoro «fitosanitario».
 Art. 9
 
 Scambi di informazioni
@@ -2459,7 +2613,7 @@ Art. 10
 
 Gruppo di lavoro «fitosanitario»
 
-(1) Il gruppo di lavoro «fitosanitario», denominato in appresso ”gruppo di lavoro”,
+(1) Il gruppo di lavoro «fitosanitario», denominato in appresso «gruppo di lavoro»,
 istituito a norma dell’articolo 6, paragrafo 7 dell’Accordo, esamina le questioni
 relative al presente Allegato e alla sua applicazione.
 (2) Il gruppo di lavoro esamina periodicamente l’evoluzione delle disposizioni
@@ -2467,12 +2621,11 @@ legislative e regolamentari interne delle Parti nelle materie disciplinate dal p
 Allegato. In particolare, esso formula proposte che sottopone al Comitato al fine di
 adeguare e aggiornare le appendici del presente Allegato.
 
-30
+32
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
 Appendice 119
 
 Vegetali, prodotti vegetali ed altri oggetti
@@ -2488,13 +2641,17 @@ Vegetali e prodotti vegetali
 
 Vegetali destinati all’impianto, escluse le sementi
 Beta vulgaris L.
+Camellia sp
 Humulus lupulus L.
 Prunus L., eccetto Prunus laurocerasus L. e Prunus lusitanica L.
+Rhododendron spp., ad eccezione del Rhododendron simsii Planch.
+Viburnum spp.
 
 1.2
 
 Vegetali diversi dai frutti e dalle sementi, compreso il polline vivo
 destinato all’impollinazione
+Amelanchier Med.
 Chaenomeles Lindl.
 Crataegus L.
 Cydonia Mill.
@@ -2510,44 +2667,44 @@ Sorbus L., eccetto Sorbus intermedia (Ehrh.) Pers.
 Vegetali di specie stolonifere o tuberose destinati all’impianto
 Solanum L. e relativi ibridi
 
+19
+
+Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
+dell’8 mar. 2004 (RU 2004 2227). Aggiornata dall’art. 1 della Dec. N. 2/2005 del
+Comitato misto per l’agricoltura del 1° mar. 2005 (RU 2005 4451).
+
+33
+
+0.916.026.81
+
 1.4
+
+Agricoltura
 
 Vegetali, esclusi i frutti
 Vitis L.
 
 1.5
 
-Vegetali, esclusi frutti e sementi
-Rhododendron spp. eccetto Rhododendron simsii Planch.
-Viburnum spp.
-
-19
-
-Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227).
-
-31
-
-0.916.026.81
+...
 
 1.6
-
-Agricoltura
 
 Legno che ha conservato in tutto o in parte la superficie rotonda
 naturale, con o senza corteccia, o ridotto in lamelle, trucioli, segatura,
 avanzi o cascami di legno
 a)
 
-ottenuto in tutto o in parte dai seguenti vegetali:
-– Castanea Mill., escluso il legname scortecciato,
-– Platanus L., compreso il legname che non ha conservato la superficie
-rotonda naturale,
+ottenuto interamente o parzialmente da Platanus L., compreso il
+legname che non ha conservato la superficie rotonda naturale,
 
-e
+nonché
 b)
 
-corrispondente a una delle seguenti descrizioni:
+corrispondente a una delle seguenti descrizioni riportate nell’allegato I,
+seconda parte, del regolamento (CEE) n. 2658/87 del Consiglio del
+23 luglio 198720 relativo alla nomenclatura tariffaria e statistica ed alla
+tariffa doganale comune:
 
 Codice NC
 
@@ -2560,46 +2717,52 @@ simili
 
 4401 22 00
 
-Legno in piccole placche o in particelle
+Legno in piccole placche o in particelle, diverso da quello di
+conifere
 
-ex 4401 30
+ex 4401 30 90
 
-Avanzi e cascami di legno, non agglomerati in forma di ceppi,
-mattonelle, palline o in forme simili
+Avanzi e cascami di legno (diversi dalla segatura), non agglomerati in forma di ceppi, mattonelle, palline o in forme simili
 
-4403 99
+4403 10 00
 
-Legno grezzo, anche scortecciato, privato dell’alburno o squadrato:
-– non trattato con tinte, creosoto o altri agenti di conservazione,
-– diverso da quello di conifere, Quercus spp. o Fagus spp.
+Legno grezzo, trattato con tinte, creosoto o altri agenti di conservazione, anche scortecciato, privato dell’alburno o squadrato
+
+ex 4403 99
+
+Legno grezzo, diverso da quello di conifere [diverso dal legno
+tropicale definito nella nota di sottovoci 1 del capitolo 44 o da
+altro legno tropicale, quercia (Quercus spp.) o faggio (Fagus
+spp.)], anche scortecciato, privato dell’alburno o squadrato, non
+trattato con tinte, creosoto o altri agenti di conservazione
 
 ex 4404 20 00
 
-Pali spaccati: pioli e picchetti di legno, appuntiti, non segati per il
-lungo:
-– diversi da quelli di conifere,
+Pali spaccati in legno diverso da quello di conifere; pioli e
+picchetti di legno, appuntiti, non segati per il lungo
 
-4406 10 00
 ex 4407 99
+
+Legno diverso da quello di conifere [diverso dal legno tropicale
+definito nella nota di sottovoci 1 del capitolo 44 o da altro legno
+tropicale, quercia (Quercus spp.) o faggio (Fagus spp.)], segato o
+tagliato per il lungo, tranciato o sfogliato, anche piallato, levigato
+o incollato con giunture di testa, di spessore superiore a 6 mm
+
+20
+
+34
+
+GU L 256 del 7.9.1987, pag. 1, regolamento modificato dal regolamento (CE)
+n. 1810/2004 della Commissione (GU L 327 del 30.10.2004, pag. 1).
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
 
 1.7
 
-Traversine di legno per strade ferrate o simili:
-– non impregnate
-Legno segato o tagliato per il lungo, tranciato o sfogliato, non
-piallato, levigato o incollato con giunture di testa, di spessore
-superiore a 6 mm, in particolare travi, assi, elementi di travi composte, assicelle:
-– diverso da quello di conifere, di legni tropicali, di Quercus spp.
-o di Fagus spp.
-
-Cortecce isolate
-Castanea Mill.
-
-32
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
+...
 
 2
 
@@ -2638,15 +2801,14 @@ Populus L.
 Prunus laurocerasus L. e Prunus lusitanica L.
 Pseudotsuga Carr.
 Quercus L.
-Rubus L.
-Spinacia L.
-
-33
+35
 
 0.916.026.81
 
 Agricoltura
 
+Rubus L.
+Spinacia L.
 Tanacetum L.
 Tsuga Carr.
 Verbena L.
@@ -2692,15 +2854,15 @@ G. callianthus Marais, G. colvillei Sweet, G. nanus hort.,
 G. ramosus hort. e G. tubergenii hort.
 Hyacinthus L.
 Iris L.
-Ismene Herbert (= Hymenocallis Salisb.)
-Muscari Mill.
 
-34
+36
 
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
+Ismene Herbert (= Hymenocallis Salisb.)
+Muscari Mill.
 Narcissus L.
 Ornithogalum L.
 Puschkinia Adams
@@ -2745,16 +2907,19 @@ Lycopersicon lycopersicum (L.) Karst. ex Farw.
 Medicago sativa L.
 Phaseolus L.
 Prunus L.
-Rubus L.
-Zea mays L.
-35
+37
 
 0.916.026.81
 
+Agricoltura
+
+Rubus L.
+Zea mays L.
 2.3
 
-Sementi originarie dell’Afganistan, dell’India, dell’Iraq, del Messico,
-del Nepal, del Pakistan, del Sudafrica e degli Stati Uniti d’America
+Sementi originarie dell’Afganistan, dell’India, dell’ Iran, dell’Iraq,
+del Messico, del Nepal, del Pakistan, del Sudafrica e degli Stati Uniti
+d’America
 Triticum
 Secale
 X Triticosecale
@@ -2762,10 +2927,10 @@ X Triticosecale
 3
 
 Parti di vegetali, esclusi frutti e sementi
-Acer saccharum Marsh., originario dell’America settentrionale
+Acer saccharum Marsh., originario degli Stati Uniti e del Canada
 Apium graveolens L. (ortaggi a foglia)
 Aster spp., originario di paesi extraeuropei (fiori recisi)
-Castanea Mill.
+Camellia sp.
 Conifere (Coniferales)
 Dendranthema (DC) Des Moul.
 Dianthus L.
@@ -2789,18 +2954,16 @@ Viburnum spp.
 
 Frutta
 Annona L., originaire de pays non européens
-Cydonia L., originaria di paesi extraeuropei
-Diospyros L., originario di paesi extraeuropei
-Malus Mill., originario di paesi extraeuropei
 
-36
+38
 
-Agricoltura
-
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
+Cydonia L., originaria di paesi extraeuropei
+Diospyros L., originario di paesi extraeuropei
+Malus Mill., originario di paesi extraeuropei
 Mangifera L., originaria di paesi extraeuropei
 Momordica L.
 Passiflora L., originaria di paesi extraeuropei
@@ -2823,143 +2986,177 @@ naturale, con o senza corteccia, o ridotto in lamelle, trucioli, segatura,
 avanzi o cascami di legno
 a)
 
-ottenuto in tutto o in parte dai seguenti vegetali:
-– Castanea Mill.
-– Castanea Mill., Quercus L., compreso il legno che non ha conservato
-la superficie rotonda naturale, originario dell’America settentrionale
-– Conifere (Coniferales) diverse da Pinus L., compreso il legno che
-non ha conservato la superficie rotonda naturale, originarie di paesi
-extraeuropei
-– Platanus L., Pinus L., compreso il legno che non ha conservato la
-superficie rotonda naturale
-– Populus L., originario del continente americano
-– Acer saccharum Marsh., compreso il legno che non ha conservato la
-superficie rotonda naturale, originario dell’America settentrionale
+ottenuto interamente o parzialmente da uno dei seguenti ordini, generi o
+specie, ad eccezione del materiale da imballaggio in legno, in forma di
+casse, cassette, gabbie, cilindri ed imballaggi simili, palette, palette a
+cassa o altre palette di carico, spalliere di palette, correntemente utilizzati per il trasporto di oggetti di qualsiasi tipo, ad eccezione del legno
+grezzo di spessore uguale o inferiore a 6 mm e del legno trasformato
+mediante colla, calore e pressione, o una combinazione di questi fattori,
+originario di territori diversi da quelli dell’una o dell’altra Parte:
+–
 
-e
-b)
+Quercus L., compreso il legname che non ha conservato la
+superficie rotonda naturale, originario degli Stati Uniti, escluso
+il legname conforme alla descrizione di cui alla parte b) del
+codice NC 4416 00 00 o laddove vi sia debita documentazione
+secondo la quale il legname è stato trattato o trasformato
+mediante trattamento termico che ha consentito di raggiungere
+una temperatura minima di 176° C per 20 minuti;
 
-corrispondente a una delle seguenti descrizioni:
+–
 
-Codice NC
+Platanus L., compreso il legname che non ha conservato la
+superficie rotonda naturale, originario degli Stati Uniti o
+dell’Armenia;
 
-4401 10 00
-ex 4401 21 00
-4401 22
+–
 
-Descrizione
-
-Legna da ardere in tondelli, ceppi, ramaglie, fascine o in forme
-simili
-Legno in piccole placche o in particelle:
-– di conifere, originario di paesi non europei
-Legno in piccole placche o in particelle:
-– diverso da quello di conifere
-
-37
+Populus L., compreso il legname che non ha conservato la
+superficie rotonda naturale, originario di paesi del continente
+americano;
+39
 
 0.916.026.81
 
 Agricoltura
 
+–
+
+Acer saccharum Marsh., compreso il legname che non ha conservato la superficie rotonda naturale, originario degli Stati Uniti e del Canada;
+
+–
+
+Conifere (Coniferales), compreso il legname che non ha conservato la superficie rotonda naturale, originario di paesi non
+europei, Russia, Kazakistan e Turchia;
+
+nonché
+b)
+
+corrispondente a una delle seguenti descrizioni riportate nell’allegato I,
+seconda parte, del regolamento (CEE) n. 2658/87:
+
 Codice NC
 
 Descrizione
 
-ex 4401 30
+4401 10 00
 
-Avanzi e cascami di legno, non agglomerati in forma di ceppi,
-mattonelle, palline o in forme simili
+Legna da ardere in tondelli, ceppi, ramaglie, fascine o in forme
+simili
 
-ex 4403 20
+4401 21 00
 
-Legno grezzo, anche scortecciato, privato dell’alburno
-o squadrato:
-– non trattato con tinte, creosoto o altri agenti di conservazione
-– di conifere, originario di paesi non europei
+Legno di conifere in piccole placche o in particelle
 
-4403 91 00
+4401 22 00
 
-Legno grezzo, anche scortecciato, privato dell’alburno
-o squadrato:
-– non trattato con tinte, creosoto o altri agenti di conservazione
-– di Quercus spp.
+Legno in piccole placche o in particelle, diverso da quello di
+conifere
 
-4403 99
+4401 30 10
 
-Legno grezzo, anche scortecciato, privato dell’alburno
-o squadrato:
-– non trattato con tinte, creosoto o altri agenti di conservazione
-– diverso da quello di conifere, Quercus spp. o Fagus spp.
+Segatura
 
-ex 4404 10 00
+ex 4401 30 90
 
-Pali spaccati: pioli e picchetti di legno, appuntiti, non segati
-per il lungo:
-– di conifere, originari di paesi non europei
+Altri avanzi e cascami di legno, non agglomerati in forma di
+ceppi, mattonelle, palline o in forme simili
 
-ex 4404 20 00
+4403 10 00
 
-Pali spaccati: pioli e picchetti di legno, appuntiti, non segati
-per il lungo:
-– diversi da quelli di conifere,
+Legno grezzo, trattato con tinte, creosoto o altri agenti di conservazione, anche scortecciato, privato dell’alburno o squadrato
 
-4406 10 00
+4403 20
 
-Traversine di legno per strade ferrate o simili:
-– non impregnate
+Legno di conifere grezzo, anche scortecciato, privato dell’alburno
+o squadrato, non trattato con tinte, creosoto o altri agenti di
+conservazione
 
-ex 4407 10
+4403 91
 
-Legno segato o tagliato per il lungo, tranciato o sfogliato, non
-piallato, levigato o incollato con giunture di testa, di spessore
-superiore a 6 mm, in particolare travi, assi, elementi di travi composte, assicelle:
-– di conifere, originario di paesi non europei
+Legno di quercia (Quercus spp.) grezzo, anche scortecciato,
+privato dell’alburno o squadrato, non trattato con tinte, creosoto o
+altri agenti di conservazione
 
-ex 4407 91
+ex 4403 99
 
-Legno segato o tagliato per il lungo, tranciato o sfogliato, non
-piallato, levigato o incollato con giunture di testa, di spessore
-superiore a 6 mm, in particolare travi, assi, elementi di travi composte, assicelle:
-– di Quercus spp.
+Legno grezzo, diverso da quello di conifere [diverso dal legno
+tropicale definito nella nota di sottovoci 1 del capitolo 44 o da
+altro legno tropicale, quercia (Quercus spp.) o faggio (Fagus
+spp.)], anche scortecciato, privato dell’alburno o squadrato, non
+trattato con tinte, creosoto o altri agenti di conservazione
 
-ex 4407 99
+ex 4404
 
-Legno segato o tagliato per il lungo, tranciato o sfogliato, non
-piallato, levigato o incollato con giunture di testa, di spessore
-superiore a 6 mm, in particolare travi, assi, elementi di travi composte, assicelle:
-– diverso da quello di conifere, di legni tropicali, di Quercus spp.
-o di Fagus spp.
+Pali spaccati: pioli e picchetti di legno, appuntiti, non segati per il
+lungo
 
-ex 4415 10
+40
 
-Casse, cassette, gabbie e cilindri in legni originari di paesi extraeuropei
+4406
 
-38
+Traversine di legno per strade ferrate o simili
 
-Commercio di prodotti agricoli - Acc. con la CE
+4407 10
+
+Legno di conifere segato o tagliato per il lungo, tranciato o
+sfogliato, anche piallato, levigato o incollato con giunture di testa,
+di spessore superiore a 6 mm
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Codice NC
 
 0.916.026.81
 
-Codice NC
-
 Descrizione
 
-ex 4415 20
+4407 91
 
-Palette di carico, semplici, palette-casse ed altre piattaforme di
-carico, in legni originari di paesi extraeuropei
+Legno di quercia (Quercus spp.) segato o tagliato per il lungo,
+tranciato o sfogliato, anche piallato, levigato o incollato con
+giunture di testa, di spessore superiore a 6 mm
 
-ex 4416 00
+ex 4407 99
 
-Botti, compreso il legname da bottaio, di Quercus spp.
+Legno diverso da quello di conifere [diverso dal legno tropicale
+definito nella nota di sottovoci 1 del capitolo 44 o da altro legno
+tropicale, quercia (Quercus spp.) o faggio (Fagus spp.)], segato o
+tagliato per il lungo, tranciato o sfogliato, anche piallato, levigato
+o incollato con giunture di testa, di spessore superiore a 6 mm
 
-Le palette di carico e le palette-casse (codice NC ex 4415 20) beneficiano anch’esse
-dell’esenzione se sono conformi alle norme applicabili alle palette «UIC» e recano
-un marchio attestante detta conformità.
+4415
+
+Casse, cassette, gabbie, cilindri ed imballaggi simili, di legno;
+tamburi (rocchetti) per cavi, di legno; palette di carico, semplici,
+palette-casse e altre piattaforme di carico, di legno; spalliere di
+palette di legno
+
+4416 00 00
+
+Fusti, botti, tini ed altri lavori da bottaio e loro parti, di legno,
+compreso il legname da bottaio
+
+9406 00 20
+
+Costruzioni prefabbricate di legno
+
+c)
+
 7
 
-8
+– Materiale da imballaggio in legno in forma di casse, cassette, gabbie,
+cilindri ed imballaggi simili, palette di carico semplici, palette-casse
+e altre piattaforme di carico, spalliere di palette, correntemente
+utilizzati per il trasporto di oggetti di qualsiasi tipo, ad eccezione del
+legno grezzo di spessore uguale o inferiore a 6 mm e del legno
+trasformato mediante colla, calore e pressione, o una combinazione
+di questi fattori.
+– Legname utilizzato per fissare o sostenere un carico diverso dal
+legname, compreso quello che non ha conservato la superficie
+rotonda naturale, ad eccezione del legno grezzo di spessore uguale o
+inferiore a 6 mm e del legno trasformato mediante colla, calore e
+pressione, o una combinazione di questi fattori.
 
 Terra e mezzo di coltura
 a)
@@ -2975,32 +3172,33 @@ interamente o parzialmente di materiali indicati alla lettera a) oppure
 costituito parzialmente di sostanze solide inorganiche, destinato a
 rafforzare la vitalità dei vegetali, originari dei seguenti paesi:
 – Turchia
-– Bielorussia, Estonia, Georgia, Lettonia, Lituania, Moldova, Russia e
-Ucraina
+– Bielorussia, Georgia, Moldova, Russia e Ucraina
 – paesi extraeuropei ad eccezione di Algeria, Egitto, Israele, Libia,
 Marocco e Tunisia.
 
+41
+
+0.916.026.81
+
+8
+
+Agricoltura
+
 Corteccia, separata dal tronco, di:
-– conifere (Coniferales)
+– conifere (Coniferales) originario di Paesi non europei
 
 9
 
-Cereali originari dell’Afganistan, dell’India, dell’Iraq, del Messico, del
-Nepal, del Pakistan, del Sudafrica e degli Stati Uniti d’America dei
-seguenti generi
+Cereali originari dell’Afganistan, dell’India, dell’Iran , dell’Iraq,
+del Messico, del Nepal, del Pakistan, del Sudafrica e degli Stati Uniti
+d’America dei seguenti generi
 Triticum
 Secale
 X Triticosecale
 
-39
-
-0.916.026.81
-
-Agricoltura
-
-C. Vegetali, prodotti vegetali e altre voci, provenienti da una delle
-parti, per i quali queste non dispongono di legislazioni simili o in
-relazione ai quali queste non riconoscono il passaporto fitosanitario
+C. Vegetali, prodotti vegetali e altre voci, provenienti da una delle parti,
+per i quali queste non dispongono di legislazioni simili o in relazione ai
+quali queste non riconoscono il passaporto fitosanitario
 1
 
 Vegetali e prodotti vegetali provenienti dalla Svizzera che devono
@@ -3031,6 +3229,12 @@ Citrus L. e relativi ibridi
 Fortunella Swingle e relativi ibridi
 Poncirus Raf. e relativi ibridi
 
+42
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
 2
 
 Vegetali e prodotti vegetali provenienti da uno Stato membro della
@@ -3059,19 +3263,22 @@ Comunità di cui è vietata l’importazione in Svizzera
 
 Vegetali
 Cotoneaster Ehrh.
-Stranvaesia Lindl.
+Photinia davidiana (Dcne.) Cardot
 
-40
-
-Commercio di prodotti agricoli - Acc. con la CE
+43
 
 0.916.026.81
-Appendice 220
+
+Agricoltura
+
+Appendice 221
 
 Riferimenti legislativi
 Disposizioni della Comunità europea
 
-20
+21
+
+44
 
 –
 
@@ -3111,10 +3318,8 @@ registrazione
 –
 
 Direttiva 92/105/CEE della Commissione, del 3 dicembre 1992, relativa ad
-una limitata uniformazione dei passaporti delle piante da utilizzare per il
-trasporto di determinati vegetali, prodotti vegetali od altre voci all’interno
-della Comunità e che stabilisce le procedure per il rilascio di tali passaporti
-nonché le condizioni e le procedure per la loro sostituzione
+una limitata uniformazione dei passaporti delle piante da utilizzare per il trasporto di determinati vegetali, prodotti vegetali od altre voci all’interno della
+Comunità e che stabilisce le procedure per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione
 
 –
 
@@ -3132,22 +3337,17 @@ Canada
 
 Decisione 93/365/CEE della Commissione, del 2 giugno 1993, che autorizza
 gli Stati membri a derogare a talune norme della direttiva 77/93/CEE del
-Consiglio per quanto riguarda il legname di conifere sottoposto a trattamento
-
 Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227).
+dell’8 mar. 2004 (RU 2004 2227). Aggiornata dall’art. 1 della Dec. N. 2/2005 del
+Comitato misto per l’agricoltura del 1° mar. 2005 (RU 2005 4451).
 
-41
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
-Agricoltura
-
+Consiglio per quanto riguarda il legname di conifere sottoposto a trattamento
 termico, originario del Canada, e che stabilisce le caratteristiche del sistema
 di accertamento da utilizzare per il legname sottoposto a trattamento termico
-
-42
-
 –
 
 Decisione 93/422/CEE della Commissione, del 22 giugno 1993, che autorizza gli Stati membri a derogare a determinate disposizioni della direttiva
@@ -3161,8 +3361,7 @@ essiccato in forno (kiln dried)
 
 –
 
-Direttiva 93/50/CEE della Commissione, del 24 giugno 1993, che specifica
-taluni vegetali non elencati nell’allegato V, parte A della direttiva
+Direttiva 93/50/CEE della Commissione, del 24 giugno 1993, che specifica taluni vegetali non elencati nell’allegato V, parte A della direttiva
 77/93/CEE del Consiglio i cui produttori o centri di raccolta e di spedizione
 situati nelle rispettive zone di produzione devono essere iscritti in un registro
 ufficiale
@@ -3184,20 +3383,16 @@ contro il marciume anulare della patata
 
 Direttiva 94/3/CE della Commissione, del 21 gennaio 1994, che stabilisce
 una procedura per la notificazione dell’intercettazione di una spedizione, o
-di un organismo nocivo, proveniente da paesi terzi che presenta un imminente pericolo fitosanitario
+di un organismo nocivo, proveniente da Paesi terzi che presenta un imminente pericolo fitosanitario
 
 –
 
 Direttiva 95/44/CE della Commissione, del 26 luglio 1995, che stabilisce le
 condizioni alle quali taluni organismi nocivi, vegetali, prodotti vegetali e altri prodotti elencati negli allegati I, II, III, IV e V della direttiva 77/93/CEE
 del Consiglio possono essere introdotti o trasferiti da un luogo all’altro nella
-Comunità o in talune sue zone protette per prove o scopi scientifici e per lavori di selezione varietale, modificata da ultimo dalla direttiva 97/46/CE della Commissione del 25 luglio 1997
-
-–
-
-Decisione 97/5/CE della Commissione, del 12 dicembre 1996, che riconosce
-l’Ungheria indenne da Clavibacter michiganensis (Smith) Davis et al. ssp.
-sepedonicus (Spieckerman et Kotthoff) Davis et al.
+Comunità o in talune sue zone protette per prove o scopi scientifici e per
+lavori di selezione varietale, modificata da ultimo dalla direttiva 97/46/CE
+della Commissione del 25 luglio 1997
 
 –
 
@@ -3205,19 +3400,22 @@ Direttiva 98/22/CE della Commissione del 15 aprile 1998 che fissa le condizioni 
 posti d’ispezione diversi da quelli del luogo di destinazione, per vegetali,
 prodotti vegetali ed altre voci in provenienza da paesi terzi
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
 –
 
 Direttiva 98/57/CE del Consiglio, del 20 luglio 1998, concernente la lotta
 contro Ralstonia solanacearum (Smith) Yabuuchi et al.
+45
+
+0.916.026.81
+
+46
+
+Agricoltura
 
 –
 
 Decisione 98/83/CE della Commissione, dell’8 gennaio 1998, che riconosce
-taluni paesi terzi e talune regioni di paesi terzi come indenni da Xanthomonas campestris (tutti i ceppi patogeni nei confronti di Citrus), Cercospora
+taluni paesi terzi e talune regioni di Paesi terzi come indenni da Xanthomonas campestris (tutti i ceppi patogeni nei confronti di Citrus), Cercospora
 angolensis Carv. & Mendes o Guignardia citricarpa Kiely (tutti i ceppi
 patogeni nei confronti di Citrus), modificata da ultimo dalla decisione
 2003/129/CE del 25 febbraio 2003
@@ -3237,16 +3435,11 @@ da ultimo dalla decisione 1999/516/CE del 28 luglio 1999
 
 –
 
-Direttiva 2000/29/CE del Consiglio, dell’8 maggio 2000, concernente le misure di protezione contro l’introduzione nella Comunità di organismi nocivi
-ai vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità,
-modificata da ultimo dalla direttiva 2003/116/CE del 4 dicembre 2003
-
-–
-
-Decisione 2001/219/CE della Commissione, del 12 marzo 2001, relativa a
-misure provvisorie di emergenza per quanto concerne il materiale da imballaggio in legno costituito completamente o in parte da legname grezzo di
-conifere originario del Canada, della Cina, del Giappone e degli Stati Uniti
-d’America
+Direttiva 2000/29/CE del Consiglio dell’8 maggio 2000 concernente le
+misure di protezione contro l’introduzione nella Comunità di organismi
+nocivi ai vegetali o ai prodotti vegetali e contro la loro diffusione nella
+Comunità, modificata da ultimo dalla direttiva 2004/102/CE del 5 ottobre
+2004
 
 –
 
@@ -3257,15 +3450,10 @@ modificata da ultimo dalla decisione 2003/127/CE del 24 febbraio 2003
 
 –
 
-Decisione 2003/64/CE della Commissione, del 28 gennaio 2003, relativa a
-misure provvisorie di lotta contro l’introduzione e la propagazione nella
-Comunità del virus del mosaico del pepino per quanto concerne le piante di
-pomodori destinate alla piantagione
-
-–
-
-Decisione 2001/575/CE della Commissione, del 13 luglio 2001, che riconosce la Slovacchia e la Slovenia indenni da Clavibacter michiganensis
-(Smith) Davis et al. ssp. sepedonicus (Spieckerman et Kotthoff) Davis et al.
+Decisione 2001/219/CE della Commissione, del 12 marzo 2001, relativa a
+misure provvisorie di emergenza per quanto concerne il materiale da imballaggio in legno costituito completamente o in parte da legname grezzo di
+conifere originario del Canada, della Cina, del Giappone e degli Stati Uniti
+d’America
 
 –
 
@@ -3273,33 +3461,41 @@ Decisione 2002/757/CE della Commissione, del 19 settembre 2002, relativa
 a misure fitosanitarie provvisorie di emergenza volte ad impedire l’introduzione e la propagazione nella Comunità di Phytophthora ramorum Werres,
 De Cock & Man in ’t Veld sp. nov.
 
-43
-
-0.916.026.81
-
-Agricoltura
-
-–
-
-Decisione 2002/360/CE della Commissione, del 13 maggio 2002, che stabilisce le modifiche da apportare alle misure adottate dall’Austria per proteggersi dall’introduzione di Anoplophora glabripennis (Motschulsky)
-
 –
 
 Decisione 2002/674/CE della Commissione, del 22 agosto 2002, che riconosce la Slovacchia indenne da Erwinia amylovora (Burr.) Winsl. et al.
 
 –
 
-Decisione 2003/450/CE della Commissione, del 18 giugno 2003, che riconosce le disposizioni della Repubblica ceca per la lotta contro il Clavibacter
-michiganensis (Smith) Davis et al. ssp. sepedonicus (Spieckerman e Kotthoff) Davis et al. come equivalenti alle disposizioni comunitarie
-
-Disposizioni della Svizzera:
-
-44
+Direttiva 2003/116/CE della Commissione, del 4 dicembre 2003, recante
+modifica degli allegati II, III, IV e V della direttiva 2000/29/CE del Consiglio con riguardo all’organismo nocivo Erwinia amylovora (Burr.) Winsl.
+et al.
 
 –
 
+Decisione 2004/95/CE della Commissione del 20 gennaio 2004 che autorizza gli Stati membri a derogare al requisito di un certificato fitosanitario previsto dalla direttiva 2000/29/CE del Consiglio riguardo al legname di conifere originario del Canada sottoposto a trattamento termico
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
+–
+
+Decisione 2004/200/CE della Commissione del 27 febbraio 2004 relativa a
+misure di lotta contro l’introduzione e la propagazione nella Comunità del
+virus del mosaico del pepino
+
+–
+
+Direttiva 2004/102/CE della Commissione del 5 ottobre 2004 che modifica
+gli allegati II, III, IV e V della direttiva 2000/29/CE del Consiglio concernente le misure di protezione contro l’introduzione nella Comunità di organismi nocivi ai vegetali o ai prodotti vegetali e contro la loro diffusione nella
+Comunità
+
+Disposizioni della Svizzera:
+–
+
 Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (RU 2001
-1191), modificata da ultimo il 26 novembre 2003 (RU 2003 4925)
+1191), modificata da ultimo il 20 aprile 2004 (RU 2004 2201)
 
 –
 
@@ -3307,22 +3503,25 @@ Ordinanza del DFE del 15 aprile 2002 sui vegetali vietati (RU 2002 1098)
 
 –
 
-Ordinanza dell’UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (RU 2003 1599)
+Ordinanza dell’UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (RU 2004 1599)
+
+47
 
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Agricoltura
 
-Appendice 321
+Appendice 322
 
 Organismi ufficiali incaricati di rilasciare il passaporto
 fitosanitario
-Comunità europea
-B
+Comunità europea:
+BE
 Agence fédérale pour la sécurité
 de la chaîne alimentaire
-Administration du contrôle
-de la production végétale primaire
+Administration du Contrôle
+Direction production primaire
+Secteur végétal
 W.T.C. III, 24e étage
 Boulevard Simon Bolivar, 30
 B-1000 Bruxelles
@@ -3331,29 +3530,49 @@ Fax: +32 2 208 51 70
 
 Federaal Agentschap voor de Veiligheid
 van de Voedselketen
-Bestuur Controle Primaire Productie
+Bestuur van de Controle
+Directie Primaire Productie
 Plantaardige sector
 W.T.C. III, 24 ste verdieping
 Simon Bolivarlaan, 30
 B-1000 Brussel
-Tel.: +32 2 208 50 48
+Tél.: +32 2 208 50 48
 Fax: +32 2 208 51 70
 
+CZ
+State Phytosanitary Administration
+Tesnov 17
+CZ-11705, Praha 1
+Tel.: +420 233 022 240
+Fax: +420 233 022 226
 DK
 Ministeriet for Fødevarer, Landbrug og Fiskeri
 Plantedirektoratet
 Skovbrynet 20
 DK-2800 Lyngby
-Tel.: +45-45 26 36 00
-Fax: +45-45 26 36 13
-D
+Tel.: +45 45 26 36 00
+Fax: +45 45 26 36 13
+DE
 Baden-Württemberg
 
-21
+22
+
+48
 
 Landesanstalt für Pflanzenschutz
 Reinsburgstrasse 107
-70197 Stuttgart
+D-70197 Stuttgart
+
+Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
+dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 2 della Dec. N. 2/2005 del
+Comitato misto per l’agricoltura del 1° mar. 2005 (RU 2005 4451).
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Bayern
+
+0.916.026.81
+
 Regierungspräsidium Stuttgart
 Pflanzenschutzdienst
 Stuttgart
@@ -3363,18 +3582,9 @@ Karlsruhe
 Regierungspräsidium Freiburg
 Pflanzenschutzdienst
 Freiburg
-
-Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227).
-
-45
-
-0.916.026.81
-
-Agricoltura
-
-Bayern
-
+Regierungspräsidium Tübingen
+Pflanzenschutzdienst
+Tübingen
 Bayerische Landesanstalt
 für Landwirtschaft
 Institut für Pflanzenschutz
@@ -3401,8 +3611,8 @@ Bremen und Bremerhaven
 
 Hamburg
 
-Institut für Angewandte Botanik der
-Universität Hamburg
+Institut für Angewandte Botanik
+der Universität Hamburg
 Abteilung Amtliche Pflanzenbeschau
 Hamburg
 
@@ -3412,7 +3622,7 @@ Regierungspräsidium Giessen
 Pflanzenschutzdienst Hessen
 Wetzlar
 
-Mecklenburg-Vorpommern
+Mecklenburg- Vorpommern
 
 Landespflanzenschutzamt
 Mecklenburg-Vorpommern
@@ -3427,6 +3637,12 @@ Landwirtschaftskammer Weser-Ems
 Pflanzenschutzamt
 Oldenburg
 
+49
+
+0.916.026.81
+
+Agricoltura
+
 Nordrhein-Westfalen
 
 Pflanzenschutzdienst der
@@ -3438,18 +3654,12 @@ Münster
 
 Rheinland-Pfalz
 
-Aufsichts- und Dienstleistungsdirektion
-Trier
+Aufsichts- und
+Dienstleistungsdirektion Trier
 Aufsichts- und Dienstleistungsdirektion
 Koblenz
 Aufsichts- und Dienstleistungsdirektion
 Neustadt a.d. Weinstrasse
-
-46
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
 
 Saarland
 
@@ -3495,236 +3705,358 @@ Amt für ländliche Räume Husum
 Abteilung Pflanzenschutz
 Husum
 
+50
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Thüringen
+
+0.916.026.81
 
 Thüringer Landesanstalt für
 Landwirtschaft Jena
 Referat Pflanzenschutz
 Erfurt-Kühnhausen
 
-47
+EE
+Bureau of Phytosanitary
+Ministry of Agriculture
+Lai street 39/41
+EE-Tallinn 15056
+Tel.: +372 625 6286
+Fax: +372 625 6200
+EL
+Ministry of Agriculture
+General Directorate of Plant Produce
+Directorate of Plant Produce Protection
+Division of Phytosanitary Control
+150 Sygrou Avenue
+GR-176 71 Athens
+Te1.: +30 210 921 21 41/+30 210 921 05 51
+Fax: +30 210 921 20 90
+ES
+Ministerio de Agricultura, Pesca y Alimentación
+Dirección General de Agricultura
+Subdirección General de Agricultura Integrada y Sanidad Vegetal
+C Alfonso XII n° 62
+E-28014 Madrid
+Tel.: +34 91 347 82 54
+Fax: +34 91 347 82 63
+1. Andalucía
+
+Dirección General
+de la Producción Agraria
+c/ Tabladilla, s/n
+E-41013 Sevilla
+Tel.: +34 95 503 22 79
+Fax: +34 95 503 25 00
+
+2. Aragón
+
+Centro de Protección Vegetal
+Av. Montañana, 930
+E-50059 Zaragoza
+Tel.: +34 976 71 63 85
+Fax: +34 976 71 63 88
+
+51
 
 0.916.026.81
 
 Agricoltura
 
-EL
-Ministry of Agriculture
-Directorate of Plant Produce Protection
-Division of Phytosanitary Control
-3–5, Ippokratous Str.
-EL-10 164 Athens
-Te1.: +30-210-361 5394
-Fax: +30-210-361 7103
-E
-Ministerio de Agricultura, Pesca y Alimentación
-Dirección General de Agricultura
-Subdirección General de Sanidad Vegetal
-C/ Alfonso XII no. 62
-28014 Madrid
-Tel.: 34 91 347 82 54
-Fax: 34 91 347 82 63
-1. Andalucia
-
-Dirección General
-de la Producción Agraria
-c/ Tabladilla, s/n
-41013 Sevilla
-Tel.: 34 95 503 22 79
-Fax: 34 95 503 31 62
-
-2. Aragon
-
-Centro de Protección Vegetal
-Av. Montañana, 930
-50059 Zaragoza
-Tel.: 34 976 71 63 85
-Fax: 34 976 71 63 88
-
 3. Asturias
 
 Dirección General de Agroalimentación
 c/ Coronel Aranda, 2
-33005 Oviedo – Astúrias
-Tel.: 34 985 10 56 37
-Fax: 34 985 10 55 17
+E-33005 Oviedo – Asturias
+Tel.: +34 985 10 56 37
+Fax: +34 985 10 55 17
 
 4. Baleares
 
 Dirección General de Agricultura
 c/ Foners, 10
-07006 Palma de Mallorca – Baleares
-Tel.: 34 971 17 61 05
-Fax: 34 971 17 61 56
+E-07006 Palma de Mallorca – Baleares
+Tel.: +34 971 17 61 05
+Fax: +34 971 17 61 56
 
 5. Cantabria
 
 Dirección General de Agricultura
-c/ Gutierrez Solana, s/n
-39011 Santander
-Tel.: 34 942 20 78 39
-Fax: 34 942 20 78 03
+c/ Gutiérrez Solana, s/n
+E-39011 Santander
+Tel.: +34 942 20 78 39
+Fax: +34 942 20 78 03
 
-48
+6. Castilla y León
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-6. Castilla y Leon
-
-Dirección General de
-Producción Agropecuaria
+Dirección General
+de Producción Agropecuaria
 c/ Rigoberto Cortejoso, 14
-47014 Valladolid
-Tel.: 34 983 41 90 02
-Fax: 34 983 41 92 38
+E-47014 Valladolid
+Tel.: +34 983 41 90 02
+Fax: +34 983 41 92 38
 
 7. Castilla la Mancha
 
-Dirección General de la
-Producción Agropecuaria
+Dirección General
+de la Producción Agropecuaria
 c/ Pintor Matías Moreno, 4
-45002 Toledo
-Tel.: 34 925 26 67 11
-Fax: 34 925 26 68 97
+E-45002 Toledo
+Tel.: +34 925 26 67 11
+Fax: +34 925 26 68 97
 
 8. Cataluña
 
 Dirección General de Producción Agraria
 e Innovación Rural
 Gran Vía de les Corts Catalanes, 612
-08007 Barcelona
-Tel.: 34 93 304 67 00
-Fax: 34 93 304 67 60
+E-08007 Barcelona
+Tel.: +34 93 304 67 00
+Fax: +34 93 304 67 60
 
 9. Extremadura
 
 Servicio de Sanidad Vegetal
-Av. De Portugal, s/n
-06800 Mérida – Badajoz
-Tel: 34 924 00 23 40
-Fax: 34 924 00 21 36
+Av. de Portugal, s/n
+E-06800 Mérida – Badajoz
+Tel.: +34 924 00 23 40
+Fax: +34 924 00 22 80
 
 10. Galicia
 
 Dirección General de Producción y
 Sanidad Agropecuaria
 Edificio Administrativo San Cayetano, s/n
-15781 Santiago de Compostela –
+E-15781 Santiago de Compostela –
 A Coruña
-Tel.: 34 981 54 47 77
-Fax: 34 981 54 57 35
+Tel.: +34 981 54 47 77
+Fax: +34 981 54 57 35
+
+52
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
 
 11. La Rioja
 
 Dirección General del Instituto de Calidad
 de la Rioja
 Av. de la Paz, 8
-26071 Logroño – La Rioja
-Tel.: 34 941 29 16 00
-Fax: 34 941 29 16 02
+E-26071 Logroño – La Rioja
+Tel.: +34 941 29 16 00
+Fax: +34 941 29 16 02
 
 12. Madrid
 
 Dirección General de Agricultura
 Ronda de Atocha, 17
-28012 Madrid
-Tel.: 34 91 580 19 28
-Fax: 34 91 580 19 53
-
-49
-
-0.916.026.81
-
-Agricoltura
+E-28012 Madrid
+Tel.: +34 91 580 19 28
+Fax: +34 91 580 19 53
 
 13. Murcia
 
-Dirección General de Industrias y
-Asociacionismo Agrario
+Dirección General de Modernización
+de Explotaciónes y Capacitacion Agraria
 Plaza Juan XXIII, s/n
-30071 Murcia
-Tel.: 34 968 36 27 31
-Fax: 34 968 36 22 26
+E-30071 Murcia
+Tel.: +34 968 36 27 18–19
+Fax: +34 968 36 27 25
 
 14. Navarra
 
 Dirección General de Agricultura y
 Ganadería
 c/ Tudela, 20
-31003 Pamplona – Navarra
-Tel.: 34 848 42 66 32
-Fax: 34 848 42 67 10
+E-31003 Pamplona – Navarra
+Tel.: +34 848 42 66 32
+Fax: +34 848 42 67 10
 
-15. Pais Vasco
+15. País Vasco
 
 Dirección de Agricultura y Ganadería
-c/ Donostia – San Sebastian, 1
-01010 Vitoria – Gasteiz – Alava
-Tel.: 34 945 01 96 36
-Fax: 34 945 01 97 01
+c/ Donostia – San Sebastián, 1
+E-01010 Vitoria – Gasteiz – Álava
+Tel.: +34 945 01 96 36
+Fax: +34 945 01 97 01
 
 16. Valencia
 
 Dirección General de Investigación e
 Innovación Agraria y Ganadería
 c/ Amadeo de Saboya, 2
-46010 Valencia
-Tel.: 34 96 342 48 36
-Fax: 34 96 342 48 43
+E-46010 Valencia
+Tel.: +34 96 342 48 36
+Fax: +34 96 342 48 43
 
-F
-Ministère de l’Agriculture, de l’Alimentation, de la Pêche et des Affaires Rurales
-Direction Générale de l’Alimentation
-Sous-direction de la Qualité et de la Protection des végétaux
-251, Rue de Vaugirard
+FR
+Ministère de l’agriculture, de l’alimentation, de la pêche et des affaires rurales
+Direction générale de l’alimentation
+Sous-direction de la qualité et de la protection des végétaux
+251, rue de Vaugirard
 F-75732 Paris Cedex 15
-Tél.: +33.1-49558153
-Fax: +33.1-49555949
-IRL
-Department of Agriculture and Food
-Horticulture and Plant Health Division
-Maynooth Business Campus
-IRL-Maynooth Co. Kildare
-Tel.: +353-1-5053354
-Fax: +353-1-5053564
+Tél.: +33 1 495 581 53
+Fax: +33 1 495 559 49
 
-I
-50
-
-Commercio di prodotti agricoli - Acc. con la CE
+53
 
 0.916.026.81
 
+IE
+Department of Agriculture and Food
+Horticulture and Plant Health Division
+Maynooth Business Campus
+Maynooth Co. Kildare
+Ireland
+Tel.: +353 1 505 33 54
+Fax: +353 1 505 35 64
+IT
 Ministero delle Politiche Agricole e Forestali (MiPAF)
 Servizio Fitosanitario
 Via XX Settembre 20
-I-00187 ROMA
-Tel.: + 39 06 46656098
-Fax: + 39 06 4814628
-L
+I-00187 Roma
+Tel.: +39 06 46656098
+Fax: +39 06 4814628
+CY
+Ministry of Agriculture
+Natural Resources and Environment
+Department of Agriculture
+Loukis Akritas Ave.
+CY-1412 Lefkosia
+Tel.: +357 22 4085 34/+357 22 4085 21
+Fax: +357 22 7814 25
+LV
+Plant Quarantine Department
+State Plant Protection Service
+Republikas laukums 2
+LV-1981 Riga
+Tel.: +371 732 3676
+Fax: +371 732 2039
+LT
+State Plant Protection Service
+Plant Quarantine Department
+Kalvariju str. 62
+LT-09304 Vilnius
+Tel.: +370 5 275 27 50 / +370 5 275 40 50
+Fax: +370 5 275 21 28
+
+54
+
+Agricoltura
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
+LU
 Ministère de l’Agriculture
-A.S.T.A.
-16, route d’Esch – BP 1904
-L-10 19 Luxembourg
-Tél.: +352-457172-218
-Fax: +352-457172-340
+ASTA / Service de la Protection des Végétaux
+16, route d’Esch - BP 1904
+L-1019 Luxembourg
+Tél.: +352 45 71 72 218
+Fax: +352 45 71 72 340
+HU
+Plant Protection and Soil Conservation Service of County Baranya
+H-7615 Pécs, Kadódűlő 1.
+Tel: +36 72/512-140
+Plant Protection and Soil Conservation Service of County Bács-Kiskun
+H-6000 Kecskemét, Halasi út 36.
+Tel: +36 76/487-487
+Plant Protection and Soil Conservation Service of County Békés
+H-5602 Békéscsaba, Szarvasi út 79.
+Tel: +36 66/442-711
+Plant Protection and Soil Conservation Service of County Borsod-Abaúj-Zemplén
+H-3501 Miskolc, Blaskovics L. út 24. Pf. 197.
+Tel: +36 46/321-233
+Plant Protection and Soil Conservation Service of County Csongrád
+H-6801 Hódmezővásárhely, Rárósi út 102.
+Tel: +36 62/246-611
+Plant Protection and Soil Conservation Service of County Fejér
+H-2481 Velence, Ország u. 232.
+Tel: +36 22/472-246
+Plant Protection and Soil Conservation Service of the Capital and County Pest
+H-2100 Gödöllő, Kotlán S. u.3.
+Tel: +36 28/420-124
+Plant Protection and Soil Conservation Service of County Győr-Moson-Sopron
+H-9018 Győr, Arató u. 5.
+Tel: +36 96/418-122
+Plant Protection and Soil Conservation Service of County Hajdú-Bihar
+H-4001 Deberecen, Böszörményi út 146.
+Tel: +36 52/411-766
+Plant Protection and Soil Conservation Service of County Heves
+H-3301 Eger, Szövetkezet u. 6.
+Tel: +36 36/324-011
+Plant Protection and Soil Conservation Service of County Jász-Nagykun-Szolnok
+H-5001 Szolnok, Vízpart krt. 32.
+Tel: +36 56/425-955
+55
+
+0.916.026.81
+
+Agricoltura
+
+Plant Protection and Soil Conservation Service of County Komárom-Esztergom
+H-2890 Tata, Új út 17.
+Tel: +36 34/487-522
+Plant Protection and Soil Conservation Service of County Nódrád
+H-2662 Balassagyarmat, Mártírok u. 78.
+Tel: +36 35/301-821
+Plant Protection and Soil Conservation Service of County Somogy
+H-7401 Kaposvár, Guba Sándor u 20.
+Tel: +36 82/312-111
+Plant Protection and Soil Conservation Service of County Szabolcs-Szatmár-Bereg
+H-4401 Nyíregyháza, Kótaji u. 3.
+Tel: +36 42/432-068
+Plant Protection and Soil Conservation Service of County Tolna
+H-7101 Szekszárd, Keselyűsi út 7.
+Tel: +36 74/411-933
+Plant Protection and Soil Conservation Service of County Vas
+H-9762 Tanakajd, Ambrózy sétány 2.
+Tel: +36 94/313-565
+Plant Protection and Soil Conservation Service of County Veszprém
+H-8229 Csopak, Kishegyi u. 13.
+Tel: +36 87/446-169
+Plant Protection and Soil Conservation Service of County Zala
+H-8901 Zalaegerszeg, Kinizsi u. 81.
+Tel: +36 92/550-160
+Országos Mezőgazdasági Minősítő Intézet (OMMI)
+National Institute for Agricultural Quality Control
+H-1024 Budapest, Keleti Károly u. 24.
+Tel: +36 212-3127
+MT
+Ministry for Rural Affairs and the Environment
+Plant Health Department
+Plant Quarantine Station
+Ta’ Qali
+Malta
+Tel.: +356 21 41 67 13 / 43 02 48
+Fax: +356 21 41 16 93
+
+56
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
 NL
 Ministerie van Landbouw, Natuur en Voedselkwaliteit
 Plantenziektenkundige Dienst
 Geertjesweg 15 – Postbus 9102
-NL-6700 HC Wageningen
-Tel.: +31-317-496911
-Fax: +31-317-421701
-A
+6700 HC Wageningen
+Nederland
+Tel.: +31 317 49 69 11
+Fax: +31 317 42 17 01
+AT
 Burgenland
 
 Burgenländische Landwirtschaftskammer
 Esterhazystrasse 15
-7001 Eisenstadt
-Tel. 02682/702/656
-Fax. 02682/702/
+A-7001 Eisenstadt
+Tel. +43 2682 702/656
+Fax: +43 2682 702/691
 
 Kärnten
 
@@ -3732,9 +4064,9 @@ Amt der Kärntner Landesregierung
 Abteilung 11, Agrarrecht
 Amtlicher Pflanzenschutzdienst
 Kohldorfer Strasse 98
-9020 Klagenfurt
-Tel. 0463/536/31108
-Fax. 0463/536/31100
+A-9020 Klagenfurt
+Tel. +43 463 536/31108
+Fax: +43 463 536/31100
 
 Niederösterreich
 
@@ -3742,34 +4074,35 @@ Niederösterreichische
 Landes-Landwirtschaftskammer
 Amtlicher Pflanzenschutzdienst
 Wiener Strasse 64
-3100 St. Pölten
-Tel. 02742/259/2600
-Fax. 02742/259/2209
+A-3100 St. Pölten
+Tel. +43 2742 259/2600
+Fax: +43 2742 259/2209
 
 Oberösterreich
 
 Landwirtschaftskammer
-51
-
-0.916.026.81
-
-Agricoltura
-
 für Oberösterreich
 Amtlicher Pflanzenschutzdienst
 Auf der Gugl 3
-4021 Linz
-Tel. 0732/6902/1412
-Fax. 0732/6902/1427
+A-4021 Linz
+Tel. +43 732 6902/1412
+Fax: +43 732 6902/1427
+
 Salzburg
 
 Kammer für Land- und Forstwirtschaft
 in Salzburg
 Amtlicher Pflanzenschutzdienst
 Schwarzstrasse 19
-5024 Salzburg
-Tel. 0662/870571/241
-Fax. 0662/870571/295
+A-5024 Salzburg
+Tel. +43 662 870571/241
+Fax: +43 662 870571/295
+
+57
+
+0.916.026.81
+
+Agricoltura
 
 Steiermark
 
@@ -3778,28 +4111,28 @@ Steiermark
 Fachabteilung 10 B
 Amtlicher Pflanzenschutzdienst
 Burggasse 2
-8010 Graz
-Tel. 0316/877/2817
-Fax. 0316/877/6643
+A-8010 Graz
+Tel. +43 316 877/2817
+Fax: +43 316 877/6643
 
 Tirol
 
 Amt der Tiroler Landesregierung
-Abteilung III c –
+Abteilung III c
 Amtlicher Pflanzenschutzdienst
-Meinhardstrasse 8
-6020 Innsbruck
-Tel. 0512/508/2549
-Fax. 0512/508/2545
+Meinhardstraße 8
+A-6020 Innsbruck
+Tel. +43 512 508/2549
+Fax: +43 512 508/2545
 
 Vorarlberg
 
 Landwirtschaftskammer für Vorarlberg
 Amtlicher Pflanzenschutzdienst
-Montfortstrasse 9–11
-6901 Bregenz
-Tel. 05574/400/230
-Fax. 05574/400/602
+Montfortstrasse 9-11
+A-6901 Bregenz
+Tel. +43 5574 400 230
+Fax: +43 5574 400 602
 
 Wien
 
@@ -3807,129 +4140,189 @@ Magistrat der Stadt Wien
 Magistratsabteilung 42
 Amtlicher Pflanzenschutzdienst
 Am Heumarkt 2b
-1030 Wien
-Tel. 01/9112555
-Fax. 01/9112555/42
+A-1030 Wien
+Tel. +43 1 9112555
+Fax: +43 1 9112555 42
 
-P
-52
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
+PL
+State Plant Health and Seed Inspection Service
+Main Inspectorate
+30, Wspólna Street
+PL-00-930 Warsaw
+Tel.: +48 22 623 11 68
+Fax: +48 22 623 27 14
+PT
 Direcção-Geral de Protecção das Culturas
 Quinta do Marquês
 P-2780-155 Oeiras
-Tel.: +351-21-446 40 50
-Fax: +351-21-4420616
-FIN
+Tel.: +351 21 446 40 50
+Fax: +351 21 442 06 16
+
+58
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
+SI
+Central authority:
+MAFF – Phytosanitary Administration of the Republic of Slovenia
+Plant Health Division
+Einspielerjeva 6
+SLO-1000 Ljubljana
+Tel.: +386 1 3094 379
+Fax +386 1 3094 335
+Certified planting material:
+Agricultural institute of Slovenia
+Hacquetova 17
+SLO-1000 Ljubljana
+Tel.: +386 1 280 5262
+Fax: +386 1 280 5255
+Hop plants:
+Institute of hop research of Slovenia
+Zalskega tabora 2
+SLO-1000 Ljubljana
+Tel.: +386 3 712 1600
+Fax: +386 3 712 1620
+Imported plants and plant products:
+MAFF – Inspectorate of Agriculture, Forestry and Food
+Phytosanitary Inspection
+Parmova 33
+SLO-1000 Ljubljana
+Tel.: +386 1 434 5700
+Fax: +386 1 434 5717
+SK
+Department of Plant Protection
+Central Control and Testing Institute of Agriculture
+Hanulova 9/A
+SK-84429 Bratislava 42
+Tel.: +421 2 6446 2087
+Fax: +421 2 6446 2084
+FI
 Plant Production Inspection Centre (KTTK)
 Plant Protection Department
 P.O. Box 42
 FIN-00501 HELSINKI, Finland
-Te1.: +358-9-5765 111
-Fax: +358-9-5765 2734
-S
+Te1.: +358 9 576 51 11
+Fax: +358 9 576 52 734
+
+59
+
+0.916.026.81
+
+SE
 Swedish Board of Agriculture
 Plant Protection Service
 S-551 82 Jönköping
-Tel.: +46-36-155000
-Fax: +46-36-122522
+Tel.: +46 36 15 50 00
+Fax: +46 36 12 25 22
 UK
 Department for Environment, Food and Rural Affairs
 Plant Health Division
 Foss House, King’s Pool
-1–2 Peasholme Green
-UK-York YO I 7PX
-Te1.: +44-1904-455161
-Fax: +44-1904-455163
+1-2 Peasholme Green
+York YO I 7PX
+United Kingdom
+Te1.: +44 1904 45 51 61
+Fax: +44 1904 45 51 63
 Scottish Executive Environment and Rural Affairs Dept. (SEERAD)
 Pentland House
 47 Robb’s Loan
-UK-Edinburgh EH14 1TW
+Edinburgh EH14 1TW
+United Kingdom
 National Assembly for Wales
 Animal and Plant Health Division
 Welsh Assembly Government
 Crown Buildings
 Cathays Park
-UK-Cardiff CF10 3NQ
-Department of Agriculture and Rural Developments (DARD)
+Cardiff CF10 3NQ
+United Kingdom
+Department of Agriculture and Rural Development (DARD)
 Dundonald House
 Upper Newtonards Road
-UK-Belfast BT4 3SB
+Belfast BT4 3SB
+United Kingdom
 Department of Agriculture and Fisheries
-53
-
-0.916.026.81
-P.O. Box 327
+PO Box 327
 Howard Davis Farm
 Trinity
-UK-Jersey JE4 8UF
+Jersey JE4 8UF
+United Kingdom
+
+60
+
+Agricoltura
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
 Chief Executive Officer
 Committee for Horticulture
 Raymond Falla House, PO Box 459
 Longue Rue (Burnt Lane)
 St. Martin’s
-UK-Guernsey GY1 6AF
+Guernsey GY1 6AF
+United Kingdom
 Ministry of Agriculture
 Knockaloe Peel
-UK-Isle of Man IM5 3AJ
+Isle of Man IM5 3AJ
+United Kingdom
 Forestry Commission
 231 Corstorphine Road
-UK-Edinburgh EH12 7AT
+Edinburgh EH12 7AT
+United Kingdom
 Svizzera
-Ufficio federale dell’agricoltura
-Servizio fitosanitario federale
+Uffico federale dell’agricoltura
+Sezione prodotti fitosanitari
 CH-3003 Berna
-Tel.: +41-31-3222550
-Fax: +41-31-3222634
+Tel.: +41 31 3222550
+Fax: +44 31 3222634
 
-54
+61
+
+0.916.026.81
 
 Agricoltura
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-Appendice 422
+Appendice 423
 
 Zone di cui all’articolo 4 e relative esigenze particolari
-Le zone di cui all’articolo 4 e le esigenze particolari ad esse connesse cui sono
-soggette entrambe le parti sono definite dalle disposizioni legislative e amministrative delle parti qui di seguito.
+Le zone di cui all’articolo 4 e le relative esigenze particolari che le due Parti devono
+rispettare sono definite nelle disposizioni legislative e amministrative delle due Parti
+di seguito citate.
 
-Disposizioni della Comunità europea
+Disposizioni della Comunità europea:
 Direttiva 2001/32/CE della Commissione, dell’8 maggio 2001, relativa al riconoscimento di zone protette esposte a particolari rischi in campo fitosanitario nella
-Comunità e che abroga la direttiva 92/76/CEE, modificata da ultimo dalla direttiva
-2003/46/CE del 4 giugno 2003
+Comunità e che abroga la direttiva 92/76/CEE, modificata da ultimo dalla decisione
+2004/522/CE del 28 aprile 2004.
 Direttiva 2000/29/CE del Consiglio, dell’8 maggio 2000, concernente le misure di
 protezione contro l’introduzione nella Comunità di organismi nocivi ai vegetali o ai
 prodotti vegetali e contro la loro diffusione nella Comunità, modificata da ultimo
-dalla direttiva 2003/116/CE del 4 dicembre 2003
+dalla direttiva 2004/102/CE della Commissione del 5 ottobre 2004.
 
-Disposizioni della Svizzera
+Disposizioni della Svizzera:
 Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali, allegato 4, parte B
-(RU 2001 1191), modificata da ultimo il 26 novembre 2003 (RU 2003 4925)
+(RU 2001 1191), modificata da ultimo il 20 aprile 2004 (RU 2004 2201).
 
-22
+23
+
+62
 
 Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227).
+dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 2 della Dec. N. 2/2005 del
+Comitato misto per l’agricoltura del 1° mar. 2005 (RU 2005 4451).
 
-55
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
-Agricoltura
-
-Appendice 523
+Appendice 524
 
 Scambio di dati
 Le informazioni di cui all’articolo 9, paragrafo 1, sono le seguenti:
 
-23
-
-56
+24
 
 –
 
@@ -3945,9 +4338,12 @@ notifiche di cui all’articolo 16 della direttiva 2000/29/CE.
 Nuovo testo giusta l’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
 dell’8 mar. 2004 (RU 2004 2227).
 
-Commercio di prodotti agricoli - Acc. con la CE
+63
 
 0.916.026.81
+
+Agricoltura
+
 Allegato 5
 
 Concernente l’alimentazione degli animali
@@ -3972,10 +4368,9 @@ a)
 
 b)
 
-«stabilimento», qualsiasi unità di produzione o di fabbricazione di un
-prodotto o che lo detiene in una fase intermedia prima della sua immissione
-in commercio, ivi inclusa quella della trasformazione e dell’imballaggio, o
-che mette in commercio tale prodotto;
+«stabilimento», qualsiasi unità di produzione o di fabbricazione di un prodotto o che lo detiene in una fase intermedia prima della sua immissione in
+commercio, ivi inclusa quella della trasformazione e dell’imballaggio, o che
+mette in commercio tale prodotto;
 
 c)
 
@@ -4008,12 +4403,13 @@ I programmi di cui al quarto trattino devono tenere conto della situazione pecul
 di ciascuna delle Parti e specificare segnatamente il tipo e la frequenza dei controlli
 da effettuarsi periodicamente.
 
-57
+64
 
-0.916.026.81
+Commercio di prodotti agricoli – Acc. con la CE
+
 Art. 4
 
-Agricoltura
+0.916.026.81
 
 Disposizioni generali in materia di controlli
 
@@ -4070,8 +4466,6 @@ ed intima allo speditore, al destinatario o a qualsiasi altro soggetto responsab
 effettuare una delle seguenti operazioni:
 –
 
-58
-
 messa in conformità dei prodotti entro un termine da stabilire;
 
 –
@@ -4085,15 +4479,15 @@ qualsiasi altro trattamento appropriato;
 –
 
 utilizzazione per altri fini;
-
-Commercio di prodotti agricoli - Acc. con la CE
+65
 
 0.916.026.81
 
+Agricoltura
+
 –
 
-rinvio alla Parte d’origine, dopo aver informato l’autorità competente di
-detta Parte;
+rinvio alla Parte d’origine, dopo aver informato l’autorità competente di detta Parte;
 
 –
 
@@ -4137,24 +4531,24 @@ Art. 9
 Prodotti soggetti ad autorizzazione preventiva
 
 1. Le Parti si adoperano per rendere identici i rispettivi elenchi di prodotti disciplinati dalle disposizioni legislative di cui all’appendice 2.
-2. Le Parti si informano mutuamente sulle domande di autorizzazione dei prodotti di
-cui al paragrafo 1.
+2. Le Parti si informano mutuamente sulle domande di autorizzazione dei prodotti
+di cui al paragrafo 1.
 Art. 10
 
 Consultazioni e clausola di salvaguardia
 
-1. Le Parti si consultano ogniqualvolta una di esse ritenga che l’altra Parte sia venuta
-meno ad un obbligo derivante dal presente Allegato.
+1. Le Parti si consultano ogniqualvolta una di esse ritenga che l’altra Parte sia
+venuta meno ad un obbligo derivante dal presente Allegato.
 2. La Parte che chiede le consultazioni comunica all’altra Parte tutte le informazioni
 necessarie per un esame approfondito del caso in questione.
-3. Le misure di salvaguardia previste da una delle disposizioni legislative riguardanti
-i prodotti e i gruppi di prodotti elencati nell’appendice 1 di cui all’articolo 1 sono
-59
+
+66
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
-Agricoltura
-
+3. Le misure di salvaguardia previste da una delle disposizioni legislative riguardanti i prodotti e i gruppi di prodotti elencati nell’appendice 1 di cui all’articolo 1 sono
 adottate conformemente alle procedure di cui all’articolo 10, paragrafo 2 dell’Accordo.
 4. Se, al termine delle consultazioni di cui al paragrafo 1 e all’articolo 10, paragrafo 2, lettera a), terzo trattino dell’Accordo, le Parti non sono addivenute ad un
 Accordo, la Parte che ha chiesto le consultazioni o che ha adottato le misure di cui al
@@ -4174,31 +4568,30 @@ Art. 12
 
 Obbligo di riservatezza
 
-1. Qualsiasi informazione comunicata, in qualunque forma, in esecuzione del
-presente Allegato, riveste carattere riservato, è coperta dal segreto professionale e
-gode della stessa protezione conferita ad informazioni simili dalla legge applicabile
-in materia nell’ordinamento interno della Parte che ha ricevuto l’informazione.
+1. Qualsiasi informazione comunicata, in qualunque forma, in esecuzione del presente Allegato, riveste carattere riservato, è coperta dal segreto professionale e gode
+della stessa protezione conferita ad informazioni simili dalla legge applicabile in
+materia nell’ordinamento interno della Parte che ha ricevuto l’informazione.
 2. Il principio di riservatezza di cui al paragrafo 1 non si applica alle informazioni di
 cui all’articolo 3.
 3. Il presente Allegato non obbliga una delle Parti, la cui legislazione o i cui usi
 amministrativi impongono, per la tutela del segreto industriale e commerciale, limiti
 più rigorosi di quelli stabiliti dal presente Allegato, a comunicare informazioni
 all’altra Parte se questa non si conforma ai suddetti limiti più rigorosi.
-4. Le informazioni ricevute devono essere utilizzate esclusivamente ai fini del presente Allegato; esse possono essere utilizzate dalle Parti ad altri fini soltanto previa
-autorizzazione scritta dell’autorità amministrativa da cui emana l’informazione, con
-le restrizioni imposte da detta autorità.
+4. Le informazioni ricevute devono essere utilizzate esclusivamente ai fini del
+presente Allegato; esse possono essere utilizzate dalle Parti ad altri fini soltanto
+previa autorizzazione scritta dell’autorità amministrativa da cui emana l’informazione, con le restrizioni imposte da detta autorità.
 Il disposto del paragrafo 1 non osta all’utilizzazione delle informazioni nell’ambito
 di azioni giudiziarie o amministrative intentate per infrazioni al diritto penale, a
 condizione che tali informazioni siano state ottenute nel quadro di un’assistenza
 giuridica internazionale.
 5. Le Parti possono, nei processi verbali, nei rapporti e nelle testimonianze, nonché
 nel corso di procedimenti e azioni a carattere giudiziario, addurre come prova informazioni ricevute e documenti consultati conformemente alle disposizioni del presente articolo.
-
-60
-
-Commercio di prodotti agricoli - Acc. con la CE
+67
 
 0.916.026.81
+
+Agricoltura
+
 Appendice 2
 
 Disposizioni legislative di cui all’articolo 9
@@ -4216,13 +4609,12 @@ concernente la produzione e la messa in commercio di alimenti per animali, addit
 per l’alimentazione animale e coadiuvanti per l’insilamento, modificata da ultimo il
 10 gennaio 1996 (RU 1996 208).
 
-61
+68
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
-
-Allegato 6
+Allegato 625
 
 Relativo al settore delle sementi
 Art. 1
@@ -4236,13 +4628,14 @@ Art. 2
 
 Riconoscimento della conformità delle legislazioni
 
-(1) Le Parti riconoscono che i requisiti previsti dalle legislazioni di cui all’appendice
-1, prima sezione, sono equivalenti in termini di risultati.
+(1) Le Parti riconoscono che i requisiti previsti dalle legislazioni di cui
+all’appendice 1, prima sezione, sono equivalenti in termini di risultati.
 (2) Fatte salve le disposizioni degli articoli 5 e 6, le sementi delle specie definite
 nelle legislazioni di cui al paragrafo 1 possono essere scambiate tra le Parti e commercializzate liberamente sui rispettivi territori, fornendo come unica prova della
 conformità alle legislazioni delle Parti l’etichetta o qualunque altro documento
 richiesto per la commercializzazione ai sensi di dette legislazioni.
-(3) Gli organismi responsabili del controllo di conformità figurano nell’appendice 2.
+(3) Gli organismi responsabili del controllo di conformità figurano nell’appendice
+2.
 Art. 3
 
 Riconoscimento reciproco dei certificati
@@ -4262,16 +4655,20 @@ all’appendice 1, prima e seconda sezione.
 (2) Qualora una nuova disposizione legislativa venga adottata da una delle Parti,
 esse s’impegnano a considerare la possibilità di assoggettare il nuovo settore al
 presente Allegato secondo la procedura prevista agli articoli 11 e 12 dell’Accordo.
-(3) In caso di modifica di una disposizione legislativa relativa a un settore soggetto
-alle disposizioni del presente Allegato, le Parti s’impegnano a valutarne le conseguenze secondo la procedura prevista agli articoli 11 e 12 dell’Accordo.
 
-62
+25
 
-Commercio di prodotti agricoli - Acc. con la CE
+Aggiornato dall’art. 1 della Dec. N. 4/2004 del Comitato del 20 lug. 2004 (RU 2005 239).
 
-Art. 5
+69
 
 0.916.026.81
+
+Agricoltura
+
+(3) In caso di modifica di una disposizione legislativa relativa a un settore soggetto
+alle disposizioni del presente Allegato, le Parti s’impegnano a valutarne le conseguenze secondo la procedura prevista agli articoli 11 e 12 dell’Accordo.
+Art. 5
 
 Varietà
 
@@ -4300,26 +4697,26 @@ Art. 6
 
 Deroghe
 
-(1) Le deroghe della Comunità e della Svizzera di cui all’appendice 3 sono ammesse
-rispettivamente dalla Svizzera e dalla Comunità nel quadro degli scambi di sementi
-delle specie contemplate dalle legislazioni di cui all’appendice 1, prima sezione.
+(1) Le deroghe della Comunità e della Svizzera di cui all’appendice 3 sono ammesse rispettivamente dalla Svizzera e dalla Comunità nel quadro degli scambi di
+sementi delle specie contemplate dalle legislazioni di cui all’appendice 1, prima
+sezione.
 (2) Le Parti s’informano reciprocamente di tutte le deroghe relative alla commercializzazione delle sementi che esse intendono applicare sul proprio territorio o su parte
 di esso. Nel caso di deroghe di breve durata, o che richiedono un’entrata in vigore
 immediata, è sufficiente una notifica a posteriori.
 (3) In deroga alle disposizioni dell’articolo 5, paragrafo 1, la Svizzera può decidere
 di vietare la commercializzazione sul proprio territorio di sementi di una varietà
 ammessa nel catalogo comune della Comunità.
+
+70
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
 (4) In deroga alle disposizioni dell’articolo 5, paragrafo 2, la Comunità può decidere
 di vietare la commercializzazione sul proprio territorio di sementi di una varietà
 ammessa nel catalogo nazionale svizzero.
 (5) Le disposizioni di cui ai paragrafi 3 e 4 si applicano nei casi previsti dalla legislazione delle Parti che figura all’appendice 1, prima sezione.
-
-63
-
-0.916.026.81
-
-Agricoltura
-
 (6) Le Parti possono ricorrere alle disposizioni di cui ai paragrafi 3 e 4:
 –
 
@@ -4345,20 +4742,24 @@ Art. 7
 
 Paesi terzi
 
-(1) Fatto salvo l’articolo 10, le disposizioni del presente Allegato si applicano altresì
-alle sementi commercializzate sul territorio delle Parti e provenienti da un paese
-diverso dagli Stati membri della Comunità e dalla Svizzera e da essi riconosciuto.
+(1) Fatto salvo l’articolo 10, le disposizioni del presente Allegato si applicano
+altresì alle sementi commercializzate sul territorio delle Parti e provenienti da un
+paese diverso dagli Stati membri della Comunità e dalla Svizzera e da essi riconosciuto.
 (2) L’elenco dei paesi di cui al paragrafo 1, nonché le specie e la portata del riconoscimento, figurano nell’appendice 4.
 Art. 8
 
 Prove comparative
 
-(1) Prove comparative vengono effettuate al fine di controllare a posteriori campioni
-di sementi prelevati dalla partite commercializzate sul territorio delle Parti. La
+(1) Prove comparative vengono effettuate al fine di controllare a posteriori campioni di sementi prelevati dalla partite commercializzate sul territorio delle Parti. La
 Svizzera partecipa alle prove comparative comunitarie.
-(2) L’organizzazione delle prove comparative nelle Parti è soggetta all’approvazione
-del gruppo di lavoro «Sementi».
+(2) L’organizzazione delle prove comparative nelle Parti è soggetta all’approvazione del gruppo di lavoro «Sementi».
+
+71
+
+0.916.026.81
 Art. 9
+
+Agricoltura
 
 Gruppo di lavoro «Sementi»
 
@@ -4369,181 +4770,230 @@ relative al presente Allegato e alla sua applicazione.
 legislative e regolamentari interne delle Parti nei settori disciplinati dal presente
 Allegato. In particolare, esso formula proposte che sottopone al Comitato al fine di
 adeguare e aggiornare le appendici del presente Allegato.
-64
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Art. 10
-
-0.916.026.81
 
 Accordo con altri paesi
 
 Salvo Accordo formale tra le Parti, queste ultime convengono che gli accordi di
-riconoscimento reciproco conclusi da ciascuna di esse con un paese terzo non
-possono in alcun caso vincolare l’altra Parte all’accettazione di relazioni, certificati,
+riconoscimento reciproco conclusi da ciascuna di esse con un paese terzo non possono in alcun caso vincolare l’altra Parte all’accettazione di relazioni, certificati,
 autorizzazioni e marchi rilasciati da organismi di valutazione della conformità di
 detto paese terzo.
 
-65
+72
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
-
 Appendice 1
 
-Legislazioni
-Prima sezione (riconoscimento della conformità delle legislazioni)
-A. Disposizioni della Comunità Europea
+Prima sezione
+(riconoscimento della conformità delle legislazioni)
+A. Disposizioni della Comunità europea
 1. Testi di base
 –
 
-Direttiva 66/402/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di cereali (GU n. 125 dell’11.7.1966,
-pag. 309/66), modificata da ultimo dalla direttiva 96/72/CE del Consiglio
-(GU n. L 304 del 27.11.1996, pag. 10).
+Direttiva 66/401/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di piante foraggere (GU 125 dell’11.7.1966,
+pag. 2298/66), modificata da ultimo dalla direttiva 2003/61/CE (GU L 165
+del 3.7.2003, pag. 23).
 
 –
 
-Direttiva 66/403/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione dei tuberi-seme di patate (GU n. 125 dell’11.7.1966,
-pag. 2320/66), modificata da ultimo dalla decisione 98/111/CE della Commissione (GU n. L 28 del 4.2.1998, pag. 42).
+Direttiva 66/402/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di cereali (GU 125 dell’11.7.1966,
+pag. 2309/66), modificata da ultimo dalla direttiva 2003/61/CE (GU L 165
+del 3.7.2003, pag. 23).
 
 –
 
-Direttiva 70/457/CEE del Consiglio, del 29 settembre 1970, relativa al catalogo comune delle varietà delle specie di piante agricole (GU n. L 225 del
-12.10.1970, pag. 1), modificata da ultimo dall’Atto di adesione del 199424.
-
-2. Testi di applicazione 25
-
-24
-25
-
-66
+Direttiva 2002/53/CE del Consiglio, del 13 giugno 2002, relativa al catalogo
+comune delle varietà delle specie di piante agricole (GU L 193 del
+20.7.2002, pag. 1), modificata da ultimo dal regolamento (CE) n. 1829/2003
+del Parlamento europeo e del Consiglio (Gazzetta ufficiale L 268 del
+18.10.2003, pag. 1–23).
 
 –
 
-Direttiva 72/180/CEE della Commissione, del 14 aprile 1972, concernente la
-fissazione dei caratteri e delle condizioni minime per l’esame delle varietà
-delle specie delle piante agricole (GU n. L 108 dell’8.5.1972, pag. 8).
+Direttiva 2002/54/CE del Consiglio, del 13 giugno 2002, relativa alla commercializzazione delle sementi di barbabietole (GU L 193 del 20.7.2002,
+pag. 12), modificata da ultimo dalla direttiva 2003/61/CE (GU L 165 del
+3.7.2003, pag. 23).
 
+–
+
+Direttiva 2002/56/CE del Consiglio, del 13 giugno 2002, relativa alla commercializzazione dei tuberi-seme di patate (GU L 193 del 20.7.2002,
+pag. 60), modificata da ultimo dalla direttiva 2003/61/CE (GU L 165 del
+3.7.2003, pag. 23).
+
+–
+
+Direttiva 2002/57/CE del Consiglio, del 13 giugno 2002, relativa alla commercializzazione delle sementi di piante oleaginose e da fibra (GU L 193 del
+20.7.2002, pag. 74), modificata da ultimo dalla direttiva 2003/61/CE
+(GU L 165 del 3.7.2003, pag. 23).
+
+2. Testi di applicazione
 –
 
 Direttiva 74/268/CEE della Commissione, del 2 maggio 1974, che fissa le
 condizioni particolari sulla presenza di Avena fatua nelle sementi di piante
-foraggere e di cereali (GU n. L 141 del 24.5.1974, pag. 19), modificata da
-ultimo dalla direttiva 78/511/CEE della Commissione (GU n. L 157 del
-15.6.1978, pag. 34).
+foraggere e di cereali (GU L 141 del 24.5.1974, pag. 19), modificata da
+ultimo dalla direttiva 78/511/CEE (GU L 157 del 15.6.1978, pag. 34).
+
+73
+
+0.916.026.81
+
+74
+
+Agricoltura
+
+–
+
+Direttiva 75/502/CEE della Commissione, del 25 luglio 1975, che limita la
+commercializzazione delle sementi di fienarola dei prati (Poa Pratensis L.)
+alle sementi che sono state ufficialmente certificate «sementi di base» o
+«sementi certificate» (GU L 228 del 29.8.1975, pag. 26).
 
 –
 
 Decisione 80/755/CEE della Commissione, del 17 luglio 1980, che autorizza
 l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di
-cereali (GU n. L 207 del 9.8.1980, pag. 37), modificata da ultimo dalla decisione 81/109/CEE della Commissione (GU n. L 64 dell’11.3.1981, pag. 13).
+cereali (GU L 207 del 9.8.1980, pag. 37), modificata da ultimo dalla decisione 81/109/CEE (GU L 64 del 11.3.1981, pag. 13).
 
 –
 
 Decisione 81/675/CEE della Commissione, del 28 luglio 1981, che constata
 che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai
 sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE, 69/208/CEE e
-70/458/CEE del Consiglio (GU n. L 246 del 29.8.1981, pag. 26), modificata
-da ultimo dalla decisione 86/563/CEE della Commissione (GU n. L 327 del
+70/458/CEE del Consiglio (GU L 246 del 29.8.1981, pag. 26), modificata da
+ultimo dalla decisione 86/563/CEE della Commissione (GU L 327 del
 22.11.1986, pag. 50).
 
-Ove del caso, solo per quanto riguarda le sementi di creali o i tuberi-seme di patate.
-Ove del caso, solo per quanto riguarda le sementi di creali o i tuberi-seme di patate.
+–
 
-Commercio di prodotti agricoli - Acc. con la CE
+Direttiva 86/109/CEE della Commissione, del 27 febbraio 1986, che limita
+la commercializzazione delle sementi di talune specie di piante foraggere,
+oleaginose e da fibra alle sementi ufficialmente certificate «sementi di base»
+o «sementi certificate» (GU L 93 del 8.4.1986, pag. 21), modificata da ultimo dalla direttiva 91/376/CEE (GU L 203 del 26.07.1991, pag. 108).
+
+–
+
+Direttiva 93/17/CEE della Commissione, del 30 marzo 1993, che determina
+classi comunitarie di tuberi-seme di base delle patate, nonché i relativi requisiti e le relative denominazioni (GU L 106 del 30.4.1993, pag. 7).
+
+–
+
+Decisione 97/125/CE della Commissione, del 24 gennaio 1997, che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di
+piante oleaginose e da fibra e recante modifica della decisione 87/309/CEE
+che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle
+sementi di alcune specie di piante foraggere (GU L 48 del 19.2.1997,
+pag. 35).
+
+–
+
+Decisione 97/788/CE del Consiglio, del 17 novembre 1997, relativa
+all’equivalenza dei controlli delle selezioni conservatrici effettuati in paesi
+terzi (GU L 322 del 25.11.1997, pag. 39), modificata da ultimo dalla decisione 2004/120/CE della Commissione del 29 gennaio 2004 (GU L 36 del
+7.2.2004, pag. 57).
+
+–
+
+Decisione 98/320/CE della Commissione, del 27 aprile 1998, relativa
+all’organizzazione di un esperimento temporaneo di campionamento e controllo delle sementi in base alle direttive 66/400/CEE, 66/401/CEE,
+66/402/CEE e 69/208/CEE del Consiglio (GU L 140 del 12.05.1998,
+pag. 14), modificata da ultimo dalla decisione 2002/280/CE (GU L 99 del
+16.4.2002, pag. 22).
+
+–
+
+Regolamento (CE) n. 930/2000 della Commissione, del 4 maggio 2000, che
+stabilisce le modalità di applicazione per quanto riguarda l’ammissibilità
+delle denominazioni varietali delle specie di piante agricole e delle specie di
+ortaggi (GU L 108 del 5.5.2000, pag. 3).
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
 –
 
-Decisione 86/110/CEE della Commissione, del 27 febbraio 1986, relativa
-alle condizioni in cui possono essere previste deroghe al divieto dell’uso di
-etichette CEE per le operazioni di richiusura e rietichettatura degli imballaggi di sementi prodotti in paesi terzi (GU n. L 93 dell’8.4.1986, pag. 23).
+Decisione 2003/17/CE del Consiglio, del 16 dicembre 2002, relativa
+all’equivalenza delle ispezioni in campo delle colture di sementi effettuate in
+paesi terzi e all’equivalenza delle sementi prodotte in paesi terzi (GU L 8
+del 14.1.2003, pag. 10), modificata da ultimo dal regolamento (CE)
+n. 885/2004 del Consiglio (GU L 168 del 1.5.2004, pag. 1).
 
 –
 
-Direttiva 93/17/CEE della Commissione, del 30 marzo 1993, che determina
-classi comunitarie di tuberi-seme di base delle patate, nonché i relativi requisiti e le relative denominazioni (GU n. L 106 del 30.4.1993, pag. 7).
+Direttiva 2003/90/CE della Commissione, del 6 ottobre 2003, che stabilisce
+modalità di applicazione dell’articolo 7 della direttiva 2002/53/CE del Consiglio per quanto riguarda i caratteri minimi sui quali deve vertere l’esame e
+le condizioni minime per l’esame di alcune varietà delle specie di piante
+agricole (GU L 254 del 8.10.2003, pag. 7).
 
 –
 
-Decisione 94/650/CE della Commissione, del 9 settembre 1994, che organizza un esperimento temporaneo per la vendita al consumatore finale di
-sementi alla rinfusa (GU n. L 252 del 28.9.1994, pag. 15), modificata da
-ultimo dalla decisione 98/174/CE della Commissione (GU n. L 63 del
-4.3.1998, pag. 31).
-
-–
-
-Decisione 98/320/CE della Commissione, del 27 aprile 1998, relativa all’organizzazione di un esperimento temporaneo di campionamento e controllo
-delle sementi in base alle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE e
-69/208/CEE del Consiglio (GU n. L 140 del 12.5.1998, pag. 14).
+Decisione 2004/266/CE della Commissione, del 17 marzo 2004, che autorizza l’apposizione indelebile delle indicazioni prescritte sugli imballaggi delle
+sementi di piante foraggere (GU L 83 del 20.3.2004, pag. 23).
 
 B. Disposizioni della Svizzera26
 –
 
-Legge federale del 29 aprile 1998 sull’agricoltura (RU 1998 3033).
+Legge federale del 29 aprile 1998 sull’agricoltura, modificata da ultimo il
+20 giugno 2003 (RU 1998 3033).
 
 –
 
-Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (RU 1999 420).
+Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione, modificata da ultimo
+il 26 novembre 2003 (RU 2003 4921).
 
 –
 
-Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole nonché di piante foraggere (RU 1999 781).
+Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole nonché di piante foraggere, modificata da ultimo l’8 marzo 2002 (RU 2002 1489).
 
 –
 
 Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle
-varietà di cereali, patate, piante foraggere e canapa (RU 1999 429)27.
+varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole, modificata da ultimo il 15 maggio 2003 (RU 2003
+1404).
 
 Seconda sezione (riconoscimento reciproco dei certificati)
-A. Disposizioni della Comunità Europea
+A. Disposizioni della Comunità europea
 1. Testi di base
+–
 
 26
-27
-
-–
 
 Direttiva 66/400/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di barbabietole (GU n. 125 dell’11.7.1966,
 pag. 2290/66), modificata da ultimo dalla direttiva 96/72/CE del Consiglio
 (GU n. L 304 del 27.11.1996, pag. 10).
 
-–
-
-Direttiva 66/401/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di piante foraggere (GU n. 125
-dell’11.7.1966, pag. 2298/66), modificata da ultimo dalla direttiva 96/72/CE
-del Consiglio (GU n. L 304 del 27.11.1996, pag. 10).
-
 Restano escluse le sementi delle varietà locali la cui commercializzazione è autorizzata in
 Svizzera.
-Ove del caso, solo per quanto riguarda le sementi di cereali o i tuberi-seme di patate.
 
-67
+75
 
 0.916.026.81
-–
 
 Agricoltura
 
-Direttiva 69/208/CEE del Consiglio, del 30 giugno 1969, relativa alla
-commercializzazione delle sementi di piante oleaginose e da fibra (GU n. L
-169 del 10.7.1969, pag. 3), modificata da ultimo dalla direttiva 96/72/CE del
+–
+
+Direttiva 66/401/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di piante foraggere (GU n. 125 dell’11.7.1966, pag. 2298/66), modificata da ultimo dalla direttiva 96/72/CE del
 Consiglio (GU n. L 304 del 27.11.1996, pag. 10).
 
-2. Testi di applicazione28
+–
 
-28
+Direttiva 69/208/CEE del Consiglio, del 30 giugno 1969, relativa alla commercializzazione delle sementi di piante oleaginose e da fibra (GU n. L 169
+del 10.7.1969, pag. 3), modificata da ultimo dalla direttiva 96/72/CE del
+Consiglio (GU n. L 304 del 27.11.1996, pag. 10).
 
-68
+2. Testi di applicazione
+
+76
 
 –
 
 Direttiva 75/502/CEE della Commissione, del 25 luglio 1975, che limita la
 commercializzazione delle sementi di fienarola dei prati (Poa Pratensis L.)
-alle sementi che sono state ufficialmente certificate «sementi di base» o «sementi certificate» (GU n. L 228 del 29.8.1975, pag. 26).
+alle sementi che sono state ufficialmente certificate «sementi di base» o
+«sementi certificate» (GU n. L 228 del 29.8.1975, pag. 26).
 
 –
 
@@ -4589,15 +5039,13 @@ pag. 59), modificata da ultimo dalla decisione 96/203/CE della Commissione
 
 Decisione 94/650/CE della Commissione, del 9 settembre 1994, che organizza un esperimento temporaneo per la vendita al consumatore finale di
 sementi alla rinfusa (GU n. L 252 del 28.9.1994, pag. 15), modificata da
-ultimo dalla decisione 98/174/CE della Commissione (GU n. L 63 del
-4.3.1998, pag. 3).
 
-Ove del caso, con esclusione delle sementi di cereali e dei tuberi-seme di patate.
-
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
+ultimo dalla decisione 98/174/CE della Commissione (GU n. L 63 del
+4.3.1998, pag. 3).
 –
 
 Decisione 95/232/CE della Commissione, del 27 giugno 1995, concernente
@@ -4648,443 +5096,6 @@ a) Dalla Comunità europea:
 I documenti previsti dalla decisione 95/514/CE del Consiglio (GU n. L 296 del
 9.12.1995, pag. 34), modificata da ultimo dalla decisione del Consiglio 98/162/CE (GU
 n. L 53 del 24.2.1998, pag. 21).
-b) Dalla Svizzera:
-Le etichette ufficiali d’imballaggio CE o OCSE rilasciate dagli organismi elencati
-all’appendice 2 del presente Allegato nonché, per ciascuna partita di sementi, i bollettini
-arancioni o verdi dell’ISTA o un certificato di analisi equivalente.
-
-69
-
-0.916.026.81
-
-Agricoltura
-
-Appendice 2
-
-Organismi di controllo e di certificazione delle sementi
-A. Comunità europea
-Belgio
-
-Ministère des Classes Moyennes et de l’Agriculture
-Service Matériel de Reproduction
-Bruxelles
-
-Danimarca
-
-Ministeriet for Fødevarer, Landbrug og Fiskeri
-(Ministry of Food, Agriculture and Fisheries)
-Plantedirektoratet (Danish Plant Directorate)
-Lyngby
-
-Germania
-
-Senatsverwaltung für Wirtschaft und Betriebe
-Referat Ernährung und Landwirtschaft
-- Abteilung IV E 3 Berlin
-
-B
-
-Der Direktor der Landwirtschaftskammer Rheinland
-als Landesbeauftragter Saatenanerkennungsstelle
-Bonn
-
-BN
-
-Regierungspräsidium Freiburg
-- Abt. III, Referat 34 Freiburg i. Br.
-
-FR
-
-Bayerische Landesanstalt für Bodenkultur
-und Pflanzenbau - Amtliche Saatenanerkennung
-für landwirtsch. Saatgut Freising
-
-FS
-
-Landwirtschaftskammer Hannover
-Referat 32
-Hannover
-
-H
-
-Regierungspräsidium Halle Abteilung 5, Dezernat 51
-Samenprüf- und Anerkennungsstelle
-Halle
-
-HAL
-
-Der Senator für Frauen, Gesundheit, Jugend,
-Soziales und Umweltschutz
-Referat 33
-Bremen
-
-HB
-
-Wirtschaftsbehörde, Amt Wirtschaft u. Landwirtschaft
-Abt. Land- und Ernährungswirtschaft
-Hamburg
-
-HH
-
-Landesforschungsanstalt für Landwirtschaft
-und Fischerei Mecklenburg-Vorpommern
-Landesanerkennungsstelle für Saat- und Pflanzgut
-Rostock
-
-HRO
-
-70
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-Thüringer Landesanstalt für Landwirtschaft
-Sachgebiet 270
-Jena
-
-J
-
-Regierungspräsidium Karlsruhe
-- Referat 34 Karlsruhe
-
-KA
-
-Landwirtschaftskammer Rheinland-Pfalz
-- Amtliche Saatanerkennung Bad Kreuznach
-
-KH
-
-Landwirtschaftskammer Schleswig-Holstein
-LUFA-ITL
-Kiel
-
-KI
-
-Hessisches Landesamt für Regionalentwicklung
-und Landwirtschaft
-Dez. 23
-Kassel
-
-KS
-
-Sächsisches Landesamt für Landwirtschaft
-Fachbereich 5, Sortenprüfung und Feldversuchswesen
-Saatenanerkennung
-Nossen
-
-MEI
-
-Der Direktor der Landwirtschaftskammer
-Westfalen-Lippe als Landesbeauftragter
-Gruppe 31 Landbau
-Münster
-
-MS
-
-Landwirtschaftskammer Weser-Ems
-Institut für Pflanzenbau und Pflanzenschutz
-Referet P4
-Oldenburg
-
-OL
-
-Landesamt für Ernährung, Landwirtschaft und
-Flurneuordnung
-Saatenanerkennungsstelle Potsdam
-Potsdam
-
-P
-
-Regierungspräsidium Stuttgart
-Referat 34 a
-Stuttgart
-
-S
-
-Landwirtschaftskammer für das Saarland
-Saarbrücken
-
-SB
-
-Regierungspräsidium Tübingen
-Referat 34
-Tübingen
-
-TÜ
-
-Regierung von Unterfranken - Anerkennungsund Nachkontrollstelle für Gemüsesaatgut in Bayern Würzburg
-
-WÜ
-
-71
-
-0.916.026.81
-
-Agricoltura
-
-Regierung von Unterfranken Abteilung Landwirtschaft
-- Sachgebiet Weinbau Würzburg
-Grecia
-
-Ministry of Agriculture
-Directorate of Inputs of Crop Production
-Athens
-
-Spagna
-
-Ministerio de Agricultura, Pesca y Alimentación
-Dirección General de Producciones y Mercados Agrícolas
-Subdirección General de Semillas y Plantas de Vivero
-Madrid
-Generalidad de Cataluña
-Departamento de Agricultura, Ganadería y Pesca
-Barcelona
-Comunidad Autónoma del País Vasco
-Departamento de Industria Agricultura y Pesca
-Vitoria
-Junta de Galicia
-Consejería de Agricultura, Ganadería y Montes
-Santiago de Compostela
-Diputación Regional de Cantabria
-Consejería de Ganadería, Agricultura y Pesca
-Santander
-Principado de Asturias
-Consejería de Agricultura
-Oviedo
-Junta de Andalucía
-Consejería de Agricultura y Pesca
-Sevilla
-Comunidad Autónoma de la Región de Murcia
-Consejería de Medio Ambiente, Agricultura y Pesca
-Murcia
-Diputación General de Aragón
-Consejería de Agricultura y Medio Ambiente
-Zaragoza
-Junta de Comunidades de Castilla-La Mancha
-Consejería de Agricultura y Medio Ambiente
-Toledo
-Generalidad Valenciana
-Consejería de Agricultura y Medio Ambiente
-Valencia
-
-72
-
-WÜ
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-Comunidad Autónoma de La Rioja
-Consejería de Agricultura, Ganadería y Desarrollo Rural
-Logroño
-Junta de Extremadura
-Consejería de Agricultura y Comercio
-Mérida
-Comunidad Autónoma de las Canarias
-Consejería de Agricultura, Pesca y Alimentación
-Santa Cruz de Tenerife
-Junta de Castilla y León
-Consejería de Agricultura y Ganadería,
-Valladolid
-Comunidad Autónoma de las Islas Baleares
-Consejería de Agricultura, Comercio e Industria
-Palma de Mallorca
-Comunidad de Madrid
-Consejería de Economía y Empleo
-Madrid
-Diputación Foral de Navarra
-Departamento de Agricultura, Ganadería y Alimentación
-Pamplona
-Francia
-
-Ministère de l’Agriculture, de la Pêche et de
-l’Alimentation
-Service Officiel de Contrôle et de Certification (SOC)
-Paris
-
-Irlanda
-
-The Department of Agriculture, Food and Forestry
-Agriculture House
-Dublin
-
-Italia
-
-Ente Nazionale Sementi Elette (ENSE)
-Milano
-
-Lussemburgo
-
-L’Administration des Services Techniques de
-l’Agriculture (ASTA)
-Service de la Production Végétale
-Luxembourg
-
-Austria
-
-Bundesamt und Forschungszentrum für Landwirtschaft
-Wien
-Bundesamt für Agrarbiologie
-Linz
-
-Paesi Bassi
-
-Nederlandse Algemene Keuringsdienst voor zaaizaad
-en pootgoed van landbouwgewassen (NAK)
-Ede
-
-73
-
-0.916.026.81
-
-Portogallo
-
-Finlandia
-
-Svezia
-
-Agricoltura
-
-Ministério da Agricultura, do Desenvolvimento Rural
-e das Pescas
-Direcção Geral de Protecção das Culturas
-Lisboa
-Kasvintuotannon tarkastuskeskus (KTTK)/Kontrollcentralen för växtproduktion
-Siementarkastusosasto/Frökontrollavdelingen
-Loimaa
-a)
-
-Sementi, ad eccezione dei tuberi-seme di patate
-– Statens utsädeskontroll (SUK)
-(Swedish Seed Testing and Certification Institute)
-Svalöv
-– Frökontrollen Mellansverige AB
-Linköping
-– Frökontrollen Mellansverige AB
-Örebro
-
-b)
-
-Tuberi-seme di patate
-Statens utsädeskontroll (SUK)
-(Swedish Seed Testing and Certification Institute)
-Svalöv
-
-Regno Unito
-
-England and Wales
-a)
-
-Sementi, ad eccezione dei tuberi-seme di patate
-Ministry of Agriculture, Fisheries and Food
-Seeds Branch
-Cambridge
-
-b)
-
-Tuberi-seme di patate
-Ministry of Agriculture, Fisheries and Food
-Plant Health Division
-York
-
-Scotland
-Scottish Office Agriculture Fisheries and Environment
-Department
-Edinburgh
-Northern Ireland
-Department of Agriculture for Northern Ireland
-Seeds Branch
-Belfast
-
-74
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-B. Svizzera
-Service des Semences et Plants
-RAC Changins
-Nyon
-Dienst für Saat- unf Pflanzgut
-FAL Reckenholz
-Zürich
-
-75
-
-0.916.026.81
-
-Agricoltura
-
-Appendice 3
-
-Deroghe comunitarie ammesse dalla Svizzera29
-(a) che dispensano taluni Stati membri dall’obbligo di applicare, ad alcune specie, le disposizioni della direttiva 66/402/CEE del Consiglio relativa alla
-commercializzazione delle sementi di cereali:
-– decisione 69/270/CEE della Commissione (GU n. L 220 dell’1.9.1969,
-pag. 8)
-– decisione 69/271/CEE della Commissione (GU n. L 220 dell’1.9.1969,
-pag. 9)
-– decisione 69/272/CEE della Commissione (GU n. L 220 dell’1.9.1969,
-pag. 10)
-– decisione 70/47/CEE della Commissione (GU n. L 13 del 19.1.1970,
-pag. 26), modificata dalla decisione 80/301/CEE della Commissione
-(GU n. L 68 del 14.3.1980, pag. 30)
-– decisione 74/5/CEE della Commissione (GU n. L 12 del 15.1.1974,
-pag. 13)
-– decisione 74/361/CEE della Commissione (GU n. L 196 del 19.7.1974,
-pag. 19)
-– decisione 74/532/CEE della Commissione (GU n. L 299 del 7.11.1974,
-pag. 14)
-– decisione 80/301/CEE della Commissione (GU n. L 68 del 14.3.1980,
-pag. 30)
-– decisione 86/153/CEE della Commissione (GU n. L 115 del 3.5.1986,
-pag. 26)
-– decisione 89/101/CEE della Commissione (GU n. L 38 del 10.2.1989,
-pag. 37);
-(b) che autorizzano taluni Stati membri a limitare la commercializzazione delle
-sementi di alcune varietà di cereali o dei materiali di moltiplicazione di
-alcune varietà di patate (cfr. il "Catalogo comune delle varietà delle specie di
-piante agricole", ventesima edizione integrale, colonna 4, GU n. L 264A del
-30.8.1997, pag. 1);
-(c) che autorizzano alcuni Stati membri ad adottare disposizioni più restrittive
-per quanto riguarda la presenza di Avena fatua nelle sementi di cereali:
-– decisione 74/269/CEE della Commissione (GU n. L 141 del 24.5.1974,
-pag. 20), modificata dalla decisione 78/512/CEE della Commissione
-(GU n. L 157 del 15.6.1978, pag. 35)30
-– decisione 74/531/CEE della Commissione (GU n. L 299 del 7.11.1974,
-pag. 13)
-29
-30
-
-76
-
-Ove del caso, solo per quanto riguarda le varietà di cereali o di patate.
-Ove del caso, solo per quanto riguarda le sementi di cereali o i tuberi-seme di patate.
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-–
-–
-
-0.916.026.81
-
-decisione 95/75/CE della Commissione (GU n. L 60 del 18.3.1995,
-pag. 30)
-decisione 96/334/CE della Commissione (GU n. L 127 del 25.5.1996,
-pag. 39);
-
-(d) che autorizzano, per la commercializzazione di tuberi-seme di patate nella
-totalità o in parte del territorio di taluni Stati membri, l’adozione di misure
-più rigorose di quelle previste negli allegati I e II della direttiva 66/403/CEE
-del Consiglio contro alcune malattie:
-– decisione 93/231/CEE della Commissione (GU n. L 106 del 30.4.1993,
-pag. 11), modificata dalle decisioni della Commissione
-– 95/21/CE (GU n. L 28 del 7.2.1995, pag. 13),
-– 95/76/CE (GU n. L 60 del 18.3.1995, pag. 31) e
-– 96/332/CE (GU n. L 127 del 25.5.1996, pag. 31).
 
 77
 
@@ -5092,9 +5103,523 @@ pag. 11), modificata dalle decisioni della Commissione
 
 Agricoltura
 
+b) Dalla Svizzera:
+Le etichette ufficiali d’imballaggio CE o OCSE rilasciate dagli organismi elencati
+all’appendice 2 del presente Allegato nonché, per ciascuna partita di sementi, i bollettini
+arancioni o verdi dell’ISTA o un certificato di analisi equivalente.
+
+78
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+Appendice 2
+
+Organismi di controllo e di certificazione delle sementi27
+A. Comunità europea
+Belgio
+Ministerie van de Vlaamse
+Gemeenschap
+Administratie Kwaliteit
+Landbouwproductie (AKL)
+Dienst Normering en Controle
+Plantaardige Productie (NCPP)
+WTC III – 12de verd.
+Simon Bolivarlaan 30
+B-1000 Bruxelles
+
+Ministère de la Région Wallonne
+Direction générale de l’agriculture
+Division de la recherche, du développement
+et de la qualité
+Direction de la qualité des produits
+Bloc B
+Rue des Moulins de Meuse 4
+B-5000 Beez
+
+Repubblica Ceca
+Ústřední kontrolní a zkušební ústav zemědělský
+(Central Institute for Supervising and Testing in Agriculture)
+Odbor osiv a sadby (Division of Seed Materials and Planting Stock)
+Za Opravnou 4
+150 06 Prag 5 – Motol
+Danimarca
+Ministeriet for Fødevarer, Landbrug og Fiskeri
+Plantedirektoratet
+Skovbrynet 20
+DK 2800 Kgs. Lyngby
+Germania
+B
+
+27
+
+Senatsverwaltung für Wirtschaft, Arbeit und
+Frauen Fachbereich Landwirtschaft
+Referat IV B 61
+10820 Berlin
+
+Sementi delle specie definite nelle legislazioni di cui all’appendice 1, prima sezione.
+
+79
+
+0.916.026.81
+BN
+
+HB
+
+Agricoltura
+
+Landwirtschaftskammer
+Nordrhein-Westfalen
+Referat 51 – Landbau
+Anerkennungsstelle NRW
+Edenicher Allee 60
+53115 Bonn
+Der Senator für Frauen, Gesundheit, Jugend,
+Soziales und Umweltschutz
+Referat 33
+Grosse Weidestrasse 4–16
+28195 Bremen
+
+FS
+
+Bayerische Landesanstalt für Landwirtschaft
+Institut für Pflanzenbau u. Pflanzenzüchtung
+Amtliche Saatenanerkennung
+Postfach 16 41
+85316 Freising
+
+H
+
+Landwirtschaftskammer Hannover
+Referat 32.1
+Postfach 2 69
+30002 Hannover
+
+HAL
+
+Landesanstalt für Landwirtschaft und
+Gartenbau Sachsen-Anhalt (LLG)
+Abt. 6, Dez. 62
+Prüf- u. Anerkennungsstelle für Saat- u.
+Pflanzgut
+Heinrich-u.-Thomas-Mann-Str.19
+06108 Halle
+
+HH
+
+Freie und Hansestadt Hamburg
+Behörde für Wirtschaft und Arbeit
+Amt Wirtschaft u. Landwirtschaft
+Postfach 11 21 09
+20421 Hamburg
+
+HRO
+
+Landesforschungsanstalt für Landwirtschaft
+und Fischerei
+Mecklenburg-Vorpommern
+Landesanerkennungsstelle f. Saat- u.
+Pflanzgut
+Graf-Lippe-Strasse 1
+18059 Rostock
+
+J
+
+Thüringer Landesanstalt für Landwirtschaft
+Referat Saatgut
+Naumburger Strasse 98
+07743 Jena
+
+80
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
+KA
+
+Landwirtschaftliche Untersuchungs- und
+Forschungsanstalt Augustenberg
+Saatgutanerkennungsstelle
+Postfach 43 02 30
+76217 Karlsruhe
+
+KI
+
+Landwirtschaftskammer
+Schleswig-Holstein
+Abteilung Pflanzenbau
+Fachbereich Saatgutwesen
+Am Kamp 9
+24783 Osterrönfeld
+
+KH
+
+Landwirtschaftskammer
+Rheinland-Pfalz
+Amtliche Saatenanerkennung
+Postfach 18 51
+55508 Bad Kreuznach
+
+KS
+
+Hessisches Dienstleistungszentrum
+für Landwirtschaft, Gartenbau und
+Naturschutz
+Kölnische Strasse 48–50
+34117 Kassel
+
+MEI
+
+Sächsische Landesanstalt für Landwirtschaft
+Fachbereich 4, Ref. 43
+Saatgut- und Sortenwesen
+Waldheimer Str. 219
+01683 Nossen
+
+OL
+
+Landwirtschaftskammer Weser-Ems
+Fachbereich 3.10
+Anerkennungsstelle
+Postfach 25 49
+26015 Oldenburg
+
+SB
+
+Landwirtschaftskammer
+für das Saarland
+Lessingstrasse 12
+66121 Saarbrücken
+
+TF
+
+Landesamt für Verbraucherschutz
+und Landwirtschaft
+Referat 45 – Saatenanerkennung
+Verwaltungszentrum – Teilbereich C
+Steinplatz 1
+15838 Wünsdorf
+
+81
+
+0.916.026.81
+
+Agricoltura
+
+Estonia
+Taimetoodangu Inspektsioon
+(Estonian Plant Production Inspectorate (PPI))
+Vabaduse plats 4
+71020 Viljandi
+1. Seed Certification Department (sementi, ad eccezione dei tuberi-semi di patate)
+2. Plant Health Department (solo tuberi-semi di patate)
+Grecia
+Ministry of Rural Development and Food
+Directorate General of Plant Production
+Directorate of Inputs of Crop Production
+2 Acharnon Street
+101 76 Athen
+Spagna
+Ministerio de Agricultura, Pesca y Alimentación
+Oficina española de variedades vegetales Madrid
+Generalidad de Cataluña
+Dirección General de la Producción Agraria Barcelona
+Comunidad Autónoma de País Vasco
+Dirección de Agricultura Vitoria-Alava
+Junta de Galicia
+Dirección General de Producción Agropecuaria Santiago de Compostela
+Gobierno de Cantabria
+Dirección General de Agricultura Santander
+Principado de Asturias
+Dirección General de Agroalimentación Oviedo
+Junta de Andalucía
+Dirección General de la Producción Agraria Sevilla
+Comunidad Autonoma de Murcia
+Dirección General de Agricultura e Industrias Agrarias Murcia
+Diputacion General de Aragón
+Dirección General de Tecnología Agraria Zaragoza
+Junta de Comunidades de Castilla-La Mancha
+Dirección General de la Producción Agraria Toledo
+Generalidad Valenciana
+Dirección General de Inovación Agraria y Ganadería Valencia
+Gobierno de La Rioja
+Dirección General de Desarrollo Rural Logroño
+Junta de Extremadura
+Dirección General de Producción, Investigación y Formación Agraria Mérida
+82
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
+Gobierno de Canarias
+Dirección General de Desarrollo Agrícola Santa Cruz de Tenerife
+Junta de Castilla y León
+Dirección General de Producción Agropecuaria Valladolid
+Gobierno Balear
+Dirección General de Agricultura Palma de Mallorca
+Comunidad de Madrid
+Dirección General de Agricultura Madrid
+Comunidad Foral de Navarra
+Dirección General de Agricultura y Ganadería Pamplona
+Francia
+Ministère de l’Agriculture, de l’Alimentation, de la Pêche et des Affaires Rurales
+Service Officiel de Contrôle et de Certification (SOC)
+Paris
+Irlanda
+The Department of Agriculture and Food
+Agriculture House
+Kildare Street
+Dublin 2
+Italia
+Ente Nazionale Sementi Elette (ENSE)
+Milano
+Cipro
+Ministerium für Landwirtschaft, natürliche Ressourcen und Umwelt
+Abteilung Landwirtschaft
+1412, Nicosia
+Lettonia
+Valsts Augu Aizsardzības dienests (State Plant Protection Service)
+Republikas lauk. 2
+1981 Riga
+Lituania
+Valstybinė sėklų ir grūdų tarnyba prie Žemės ūkio ministerijos
+(State Seed and Grain Service under the Ministry of Agriculture)
+V.Kudirkos 18
+2600 Vilnius
+
+83
+
+0.916.026.81
+
+Lussemburgo
+L’Administration des Services Techniques de l’Agriculture (ASTA)
+Service de la Production Végétale
+Luxemburg
+Ungheria
+Országos Mezőgazdasági Minősítő Intézet
+(National Institute for Agricultural Quality Control)
+Keleti Károly u. 24.
+Pf. 30, 93
+H-1525 Budapest 114.
+Malta
+Agricultural Services Laboratories,
+Agricultural Services & Rural Development Division,
+Ministry for Rural Affairs and the Environment
+Ghammieri
+Marsa
+Paesi Bassi
+Nederlandse Algemene Keuringsdienst voor zaaizaad en pootgoed van
+landbouwgewassen (NAK)
+Emmeloord
+Austria
+Bundesamt für Ernährungssicherheit
+Spargelfeldstrasse 191, PO Box 400
+1226 Wien
+Polonia
+Państwowa Inspekcja Ochrony Roślin i Nasiennictwa
+(State Plant Health and Seed Inspection Service)
+Ul. Wspólna 30
+00-930 Warszawa
+Portogallo
+Ministério da Agricultura, Desenvolvimento Rural e Pescas
+Direcção Geral de Protecção das Culturas
+Edificio I
+Tapada da Ajuda
+1349-018 Lisboa
+
+84
+
+Agricoltura
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+
+Slovenia
+Kmetijski inštitut Slovenije (Agricultural institute of Slovenia)
+Hacquetova 17
+1000 Ljubljana
+Repubblica Slovacca
+Ústredný kontrolný a skúšobný ústav poľnohospodársky
+(Central Controlling and Testing Institute in Agriculture)
+Odbor osív a sadív (Department of Seeds and Planting Material)
+Matúškova 21
+833 16 Bratislava
+Finlandia
+Kasvintuotannon tarkastuskeskus (KTTK)/Kontrollcentralen för växtproduktion
+Siementarkastusosasto/Frökontrollavdelingen
+BO Box 111
+32201 Loimaa
+Svezia
+a)
+
+Sementi, ad eccezione dei tuberi-semi di patate
+Statens utsädeskontroll (SUK)
+(Swedish Seed Testing and Certification Institute)
+Svalöv
+Frökontrollen Mellansverige AB
+Örebro
+
+b)
+
+Tuberi-semi di patate
+Statens utsädeskontroll (SUK)
+(Swedish Seed Testing and Certification Institute)
+Svalöv
+
+Regno Unito
+Inghilterra e Galles
+a)
+
+Sementi, ad eccezione dei tuberi-semi di patate
+Department for Environment, Food and Rural Affairs
+Plant Varieties and Seeds Division
+Cambridge
+
+b)
+
+Tuberi-semi di patate
+Department for Environment, Food and Rural Affairs
+Plant Health Division
+York
+
+85
+
+0.916.026.81
+
+Scozia
+Scottish Executive
+Environment and Rural Affairs Department
+Edinburgh
+Irlanda del Nord
+Department of Agriculture and Rural Development
+Environmental Policy
+Belfast
+
+B. Svizzera
+Schweiz
+Ufficio federale dell’agricoltura
+Servizio per sementi e piante
+CH-3003 Berna
+Tel. +41-31-3222550
+Fax: +41 -31-3222634
+
+86
+
+Agricoltura
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
+Appendice 3
+
+Deroghe
+Deroghe comunitarie ammesse dalla Svizzera
+a)
+
+che dispensano taluni Stati membri dall’obbligo di applicare, ad alcune specie, le disposizioni delle direttive 66/401/CEE, 66/402/CEE e 2002/57/CE
+del Consiglio relative alla commercializzazione delle sementi rispettivamente di piante foraggere, di cereali, di piante oleaginose e da fibra:
+– decisione 69/270/CEE della Commissione (GU L 220 del 1.9.1969,
+pag. 8)
+– decisione 69/271/CEE della Commissione (GU L 220 del 1.9.1969,
+pag. 9)
+– decisione 69/272/CEE della Commissione (GU L 220 del 1.9.1969,
+pag. 10)
+– decisione 70/47/CEE della Commissione (GU L 13 del 19.1.1970,
+pag. 26), modificata da ultimo dalla decisione 80/301/CEE (GU L 68
+del 14.3.1980, pag. 30)
+– decisione 70/48/EEC della Commissione (GU L 13 del 19.1.1970,
+pag. 27)
+– decisione 70/49/CEE della Commissione, GU L 13 del 19.1.1970,
+pag. 28)
+– decisione 70/93/CEE della Commissione, GU L 25 del 2.2.1970,
+pag. 16)
+– decisione 70/94/CEE della Commissione, GU L 25 del 2.2.1970,
+pag. 17)
+– decisione 70/481/CEE della Commissione, GU L 237 del 28.10.1970,
+pag. 29)
+– decisione 73/123/CEE della Commissione, GU L 145 del 2.6.1973,
+pag. 43)
+– decisione 74/5/CEE della Commissione (GU L 12 del 15.1.1974,
+pag. 13)
+– decisione 74/360/CEE della Commissione (GU L 196 del 19.7.1974,
+pag. 18), modificata da ultimo dalla decisione 2003/234/CE
+– decisione 74/361/CEE della Commissione (GU L 196 del 19.7.1974,
+pag. 19)
+– decisione 74/362/CEE della Commissione (GU L 196 del 19.7.1974,
+pag. 20)
+– decisione 74/491/CEE della Commissione (GU L 267 del 3.10.1974,
+pag. 18)
+– decisione 74/532/CEE della Commissione (GU L 299 del 7.11.1974,
+pag. 14)
+87
+
+0.916.026.81
+–
+–
+–
+–
+
+88
+
+Agricoltura
+
+decisione 80/301/CEE della Commissione (GU L 68 del 14.3.1980,
+pag. 30)
+decisione 80/512/CEE della Commissione (GU L 126 del 21.5.1980,
+pag. 15)
+decisione 86/153/CEE della Commissione (GU L 115 del 3.5.1986,
+pag. 26)
+decisione 89/101/CE della Commissione (GU L 38 del 10.2.1989,
+pag. 37);
+
+b)
+
+che autorizzano taluni Stati membri a limitare la commercializzazione delle
+sementi di alcune varietà (cfr. Catalogo comune delle varietà delle specie di
+piante agricole, ventiduesima edizione integrale, colonna 4 (GU C 91 A del
+16.4.2003, pag. 1);
+
+c)
+
+che autorizzano alcuni Stati membri ad adottare disposizioni più restrittive
+per quanto riguarda la presenza di Avena fatua nelle sementi di cereali:
+– decisione 74/269/CEE della Commissione (GU L 141 del 24.5.1974,
+pag. 20), modificata dalla decisione 78/512/CEE (GU L 157 del
+15.6.1978, pag. 35)
+– decisione 74/531/CEE della Commissione (GU L 299 del 7.11.1974,
+pag. 13)
+– decisione 95/75/CEE della Commissione (GU L 60 del 18.3.1995,
+pag. 30)
+– decisione 96/334/CE della Commissione (GU L 127 del 25.5.1996,
+pag. 39);
+
+d)
+
+che autorizzano, per la commercializzazione di tuberi-seme di patate nella
+totalità o in parte del territorio di taluni Stati membri, l’adozione di misure
+più rigorose di quelle previste negli allegati I e II della direttiva 2002/56/CE
+del Consiglio contro alcune malattie:
+– decisione 2004/3/CE della Commissione (GU L 2 del 6.1.2004,
+pag. 47);
+
+e)
+
+che autorizzano ad accertare sulla base dei risultati delle analisi di sementi e
+plantule, l’osservanza delle norme di purezza varietale per le sementi di
+varietà apomittiche monoclonali di Poa pratensis:
+– decisione 85/370/CEE della Commissione (GU L 209 del 6.8.1985,
+pag. 41).
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
 Appendice 4
 
-Elenco dei paesi terzi 31
+Elenco dei paesi terzi28
 Argentina
 Australia
 Bulgaria
@@ -5103,35 +5628,32 @@ Cile
 Croazia
 Israele
 Marocco
-Norvegia
 Nuova Zelanda
-Polonia
-Repubblica Ceca
 Romania
-Slovacchia
-Slovenia
+Serbia e Montenegro
 Stati Uniti d’America
 Sudafrica
 Turchia
-Ungheria
 Uruguay
 
-31
-
-78
+28
 
 Il riconoscimento si basa, per quanto riguarda l’ispezione in campo delle colture di
-sementi e le sementi prodotte, sulla decisione 95/514/CE del Consiglio (GU n. L 296 del
-9.12.1995, pag. 34), modificata da ultimo dalla decisione 98/162/CE del Consiglio
-(GU n. L 53 del 24.2.1998, pag. 21) e, per quanto riguarda il controllo della selezione
-conservatrice delle varietà, sulla decisione 97/788/CE del Consiglio (GU n. L 322 del
-25.11.1998, pag. 39); nel caso della Norvegia si applica l’accordo sullo Spazio economico
-europeo.
+sementi e le sementi prodotte, sulla decisione 2003/17/CE del Consiglio (GU L 8 del
+14.1.2003, pag. 10), modificata da ultimo dalla decisione 885/2004/CE del Consiglio
+(GU L 168 del 1.5.2004, pag. 1) e, per quanto riguarda il controllo della selezione
+conservatrice delle varietà, sulla decisione 97/788/CE del Consiglio (GU L 322 del
+25.11.1998, pag. 39), modificata da ultimo dalla decisione 2004/120/CE della
+Commissione, del 29 gennaio 2004 (GU L 36 del 7.2.2004, pag. 57). Nel caso della
+Norvegia si applica l’accordo sullo Spazio economico europeo.
 
-Commercio di prodotti agricoli - Acc. con la CE
+89
 
 0.916.026.81
-Allegato 7
+
+Agricoltura
+
+Allegato 729
 
 Relativo al commercio dei prodotti vitivinicoli
 Art. 1
@@ -5142,21 +5664,24 @@ Art. 2
 Il presente Allegato si applica ai prodotti vitivinicoli quali definiti:
 –
 
-per la Comunità: dal regolamento (CEE) n. 822/87 del Consiglio32, modificato da ultimo dal regolamento (CEE) n. 1627/9833, e classificati sotto i
+per la Comunità: dal regolamento (CEE) n. 822/87 del Consiglio30, modificato da ultimo dal regolamento (CEE) n. 1627/9831, e classificati sotto i
 codici NC 2009 60 e 2204;
 
 –
 
-per la Svizzera: dal capitolo 36 dell’ordinanza del 1° marzo 199534 sulle derrate alimentari e classificati sotto i numeri della tariffa doganale svizzera
+per la Svizzera: dal capitolo 36 dell’ordinanza del 1° marzo 199532 sulle derrate alimentari e classificati sotto i numeri della tariffa doganale svizzera
 2009.60 e 2204.
 
 Art. 3
 Ai fini del presente Allegato e fatte salve disposizioni contrarie previste dall’Allegato, si intende per:
 
+29
+30
+31
 32
 33
-34
-35
+
+90
 
 a)
 
@@ -5166,9 +5691,8 @@ della suddetta Parte ed ottenuto da uve raccolte esclusivamente su tale territor
 
 b)
 
-«indicazione geografica»: un’indicazione, inclusa la denominazione d’origine, ai sensi dell’articolo 22 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale che interessano il commercio Allegato all’Accordo che istituisce l’Organizzazione mondiale del commercio35 (denominato in appresso
-Accordo ADPIC), che è riconosciuta dalle disposizioni legislative o regolamentari di una delle Parti per la designazione e la presentazione di un
-prodotto vitivinicolo di cui all’articolo 2, originario del suo territorio;
+«indicazione geografica»: un’indicazione, inclusa la denominazione d’origine, ai sensi dell’articolo 22 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale che interessano il commercio Allegato all’Accordo che istituisce l’Organizzazione mondiale del commercio33 (denominato in appresso
+Accordo ADPIC), che è riconosciuta dalle disposizioni legislative o regolamentari di una delle Parti per la designazione e la presentazione di un prodotto vitivinicolo di cui all’articolo 2, originario del suo territorio;
 
 c)
 
@@ -5177,21 +5701,20 @@ di un prodotto vitivinicolo di cui all’articolo 2 e che è riconosciuta dalle
 disposizioni legislative e regolamentari di una Parte per la designazione e la
 presentazione di tale prodotto originario del territorio di detta Parte;
 
+Aggiornato dall’art. 1 della Dec. n. 1/2005 del Comitato misto per l'agricoltura del 25 feb.
+2005, in vigore per la Svizzera il 1° ott. 2004 (RU 2006 1201).
 GU L 84 del 27.3.1987, pag. 1.
 GU L 210 del 28.7.1998, pag. 8.
 RU 1995 1491
 RS 0.632.20, allegato 1.C
 
-79
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
-Agricoltura
-
 d)
 
-«denominazione protetta»: un’indicazione geografica o una dicitura tradizionale di cui, rispettivamente, alle lettere b) e c) e protetta in virtù del
-presente Allegato;
+«denominazione protetta»: un’indicazione geografica o una dicitura tradizionale di cui, rispettivamente, alle lettere b) e c) e protetta in virtù del presente Allegato;
 
 e)
 
@@ -5226,8 +5749,8 @@ cui all’appendice 1, relative alla definizione dei prodotti vitivinicoli, alle
 enologiche, alla composizione di tali prodotti nonché alle modalità di trasporto e di
 commercializzazione degli stessi.
 2. Il Comitato può decidere di ampliare i settori contemplati al paragrafo 1.
-3. Le disposizioni degli atti di cui all’appendice 1, relative all’entrata in vigore di tali
-atti o alla loro applicazione, non si applicano ai fini del presente Allegato.
+3. Le disposizioni degli atti di cui all’appendice 1, relative all’entrata in vigore di
+tali atti o alla loro applicazione, non si applicano ai fini del presente Allegato.
 4. Il presente Allegato non pregiudica l’applicazione delle norme nazionali o comunitarie concernenti la fiscalità, né le relative misure di controllo.
 
 Titolo II
@@ -5236,11 +5759,11 @@ di cui all’articolo 2
 Art. 5
 1. Le Parti adottano tutte le misure necessarie, a norma del presente Allegato, per
 garantire la protezione reciproca delle denominazioni di cui all’articolo 6 utilizzate
-80
-
-Commercio di prodotti agricoli - Acc. con la CE
+91
 
 0.916.026.81
+
+Agricoltura
 
 per la designazione e la presentazione dei prodotti vitivinicoli di cui all’articolo 2,
 originari del territorio delle Parti. A tal fine, ciascuna Parte attua i mezzi legali per
@@ -5270,8 +5793,7 @@ tale denominazione è accompagnata da espressioni quali «genere», «tipo»,
 a)
 
 se due indicazioni protette in virtù del presente Allegato sono omonime, la
-protezione è accordata ad entrambe le indicazioni, a condizione che il
-consumatore non sia indotto in errore circa la vera origine del prodotto vitivinicolo;
+protezione è accordata ad entrambe le indicazioni, a condizione che il consumatore non sia indotto in errore circa la vera origine del prodotto vitivinicolo;
 
 b)
 
@@ -5300,11 +5822,11 @@ che il vino sia originario del territorio della Parte in questione.
 6. Il Comitato può fissare, in caso di necessità, le condizioni pratiche di utilizzo per
 differenziare l’una dall’altra le indicazioni o le diciture omonime di cui ai paragrafi 4 e 5, tenuto conto della necessità di garantire un trattamento equo dei produttori
 interessati e di fare in modo che i consumatori non siano indotti in errore.
-81
+92
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 7. Ciascuna delle Parti rinuncia ad avvalersi delle disposizioni dell’articolo 24,
 paragrafi da 4 a 7 dell’Accordo ADPIC per rifiutare la protezione di una denominazione dell’altra Parte.
@@ -5323,8 +5845,7 @@ a)
 per quanto concerne i prodotti vitivinicoli originari della Comunità:
 – i riferimenti allo Stato membro di cui il prodotto vitivinicolo è originario,
 – i termini specifici comunitari che figurano nell’appendice 2,
-– le indicazioni geografiche e le diciture tradizionali che figurano
-nell’appendice 2;
+– le indicazioni geografiche e le diciture tradizionali che figurano nell’appendice 2;
 
 b)
 
@@ -5351,11 +5872,11 @@ del luogo in cui è utilizzata la dicitura tradizionale.
 2. Tuttavia, un marchio registrato entro il 15 aprile 1995 può essere utilizzato fino al
 15 aprile 2005, a condizione che sia stato effettivamente utilizzato senza interruzione a partire dalla sua registrazione.
 
-82
-
-Commercio di prodotti agricoli - Acc. con la CE
+93
 
 0.916.026.81
+
+Agricoltura
 
 Art. 8
 Le Parti adottano tutte le misure necessarie per garantire che, in caso di esportazione
@@ -5398,11 +5919,11 @@ L’applicazione del presente Allegato non pregiudica una protezione più estesa
 in futuro, per le denominazioni protette dal presente Allegato ad opera delle Parti, in
 virtù della legislazione interna o di altri accordi internazionali.
 
-83
+94
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 Titolo III
 Reciproca assistenza tra gli organismi di controllo
@@ -5425,9 +5946,8 @@ dell’altra Parte;
 
 d)
 
-«autorità richiedente»: l’autorità competente, all’uopo designata da una
-Parte, che presenta una domanda di assistenza in uno dei settori contemplati
-dal presente titolo;
+«autorità richiedente»: l’autorità competente, all’uopo designata da una Parte, che presenta una domanda di assistenza in uno dei settori contemplati dal
+presente titolo;
 
 e)
 
@@ -5453,11 +5973,11 @@ Arti. 14
 per sondaggio, le Parti accertano che tali controlli siano rappresentativi per numero,
 natura e frequenza.
 
-84
-
-Commercio di prodotti agricoli - Acc. con la CE
+95
 
 0.916.026.81
+
+Agricoltura
 
 3. Le Parti adottano le misure adeguate per agevolare il lavoro dei funzionari delle
 loro autorità competenti, soprattutto affinché questi ultimi:
@@ -5519,11 +6039,11 @@ Sottotitolo III: Reciproca assistenza tra le autorità di sorveglianza
 Art. 16
 1. Su domanda dell’autorità richiedente, l’autorità interpellata fornisce tutte le
 informazioni pertinenti che consentono all’autorità richiedente di accertare che la
-85
+96
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 normativa sugli scambi di prodotti vitivinicoli sia correttamente applicata, in particolare le informazioni riguardanti le operazioni constatate o programmate che violino o
 possano violare detta normativa.
@@ -5570,11 +6090,9 @@ dai funzionari dell’autorità interpellata a norma dell’articolo 14, paragra
 adottano, nel corso dei controlli, un comportamento compatibile con le regole e gli usi imposti ai funzionari della Parte sul cui territorio è effettuata
 l’operazione di controllo.
 
-6. Le domande motivate di cui al presente articolo sono trasmesse all’autorità interpellata della Parte interessata tramite l’autorità di contatto di tale Parte. Lo stesso
-vale per:
-
-86
-
+6. Le domande motivate di cui al presente articolo sono trasmesse all’autorità
+interpellata della Parte interessata tramite l’autorità di contatto di tale Parte. Lo
+stesso vale per:
 –
 
 le risposte a tali domande,
@@ -5583,9 +6101,11 @@ le risposte a tali domande,
 
 le comunicazioni relative all’applicazione dei paragrafi 2, 4 e 5.
 
-Commercio di prodotti agricoli - Acc. con la CE
+97
 
 0.916.026.81
+
+Agricoltura
 
 In deroga al primo comma, per rendere più efficace e più rapida la collaborazione tra
 le Parti, queste possono, in casi opportuni, permettere che un’autorità competente
@@ -5599,8 +6119,7 @@ un’autorità competente dell’altra Parte,
 risponda direttamente alle domande motivate o alle comunicazioni ad essa
 rivolte da un’autorità competente dell’altra Parte.
 
-In questi casi, le autorità in questione informano immediatamente l’autorità di
-contatto della Parte interessata.
+In questi casi, le autorità in questione informano immediatamente l’autorità di contatto della Parte interessata.
 Art. 17
 Se un’autorità competente di una delle Parti ha motivo di sospettare o venga a conoscenza del fatto
 –
@@ -5652,11 +6171,11 @@ una sintesi dei fatti pertinenti.
 4. Se una domanda non è conforme alle condizioni formali, è possibile richiedere
 che sia corretta o completata; si possono tuttavia decidere provvedimenti cautelari.
 
-87
+98
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 Art. 19
 1. L’autorità interpellata comunica i risultati delle indagini all’autorità richiedente
@@ -5673,9 +6192,7 @@ domanda. Spetta quindi all’autorità interpellata decidere come rispondere a t
 domanda.
 3. Se l’assistenza è rifiutata, la decisione e le sue motivazioni devono essere notificate senza indugio all’autorità richiedente.
 Art. 21
-1. Le informazioni fornite a norma degli articoli 16 e 17 sono corredate di documenti
-o di altre prove utili, nonché dell’indicazione delle eventuali misure amministrative
-o azioni legali, e riguardano in particolare:
+1. Le informazioni fornite a norma degli articoli 16 e 17 sono corredate di documenti o di altre prove utili, nonché dell’indicazione delle eventuali misure amministrative o azioni legali, e riguardano in particolare:
 –
 
 la composizione e le caratteristiche organolettiche del prodotto vitivinicolo
@@ -5707,11 +6224,11 @@ all’articolo 16, paragrafi 2 e 4.
 4. Il presente articolo non pregiudica le disposizioni nazionali relative al segreto
 dell’istruttoria giudiziaria.
 
-88
-
-Commercio di prodotti agricoli - Acc. con la CE
+99
 
 0.916.026.81
+
+Agricoltura
 
 Sottotitolo IV: Disposizioni generali
 Art. 22
@@ -5744,14 +6261,13 @@ titolo di prova le informazioni raccolte e i documenti consultati conformemente 
 disposizioni del presente titolo.
 Art. 24
 Le persone fisiche o giuridiche, nonché le associazioni di tali persone, le cui attività
-professionali possono essere oggetto dei controlli di cui al presente titolo, non
-possono ostacolare tali controlli e sono tenute ad agevolarli in qualsiasi momento.
+professionali possono essere oggetto dei controlli di cui al presente titolo, non possono ostacolare tali controlli e sono tenute ad agevolarli in qualsiasi momento.
 
-89
+100
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 Titolo IV Disposizioni generali
 Art. 25
@@ -5787,18 +6303,20 @@ amministrative e giudiziarie di particolare importanza ai fini di una corretta
 applicazione del presente Allegato.
 
 Art. 27
-1. Il gruppo di lavoro «prodotti vitivinicoli», denominato in appresso ”gruppo di lavoro”, istituito secondo l’articolo 6, paragrafo 7 dell’Accordo, esamina qualsiasi questione
+1. Il gruppo di lavoro «prodotti vitivinicoli», denominato in appresso «gruppo di lavoro», istituito secondo l’articolo 6, paragrafo 7 dell’Accordo, esamina qualsiasi questione
 relativa al presente Allegato e alla sua applicazione.
-2. Il gruppo di lavoro esamina periodicamente l’evoluzione delle disposizioni legislative e regolamentari interne delle Parti nei settori contemplati dal presente Allegato. Esso formula in particolare proposte, che presenta al Comitato al fine di adattare
-e di aggiornare le appendici del presente Allegato.
+2. Il gruppo di lavoro esamina periodicamente l’evoluzione delle disposizioni
+legislative e regolamentari interne delle Parti nei settori contemplati dal presente
+Allegato. Esso formula in particolare proposte, che presenta al Comitato al fine di
+adattare e di aggiornare le appendici del presente Allegato.
 Art. 28
 1. Fatto salvo l’articolo 5, paragrafo 8, i prodotti vitivinicoli che, al momento
 dell’entrata in vigore del presente Allegato, sono stati prodotti, elaborati, designati e
-90
-
-Commercio di prodotti agricoli - Acc. con la CE
+101
 
 0.916.026.81
+
+Agricoltura
 
 presentati in un modo conforme alla legge o alla regolamentazione interna delle
 Parti, ma vietato dal presente Allegato, possono essere commercializzati fino ad
@@ -5810,41 +6328,38 @@ proseguita fino ad esaurimento delle scorte.
 Art. 29
 1. Le Parti si consultano se una di esse ritiene che l’altra Parte non abbia rispettato
 un impegno contemplato nel presente Allegato.
-2. La Parte che chiede la consultazione comunica all’altra Parte tutte le informazioni
-necessarie per un esame approfondito del caso di cui trattasi.
-3. Qualora un ritardo dovesse comportare un rischio per la salute dell’uomo o compromettere l’efficacia delle misure di repressione delle frodi, possono essere adottate
-misure di salvaguardia provvisorie senza consultazione preventiva, a condizione che
-si proceda immediatamente ad una consultazione dopo l’adozione delle misure in
-parola.
+2. La Parte che chiede la consultazione comunica all’altra Parte tutte le informazioni necessarie per un esame approfondito del caso di cui trattasi.
+3. Qualora un ritardo dovesse comportare un rischio per la salute dell’uomo o
+compromettere l’efficacia delle misure di repressione delle frodi, possono essere
+adottate misure di salvaguardia provvisorie senza consultazione preventiva, a condizione che si proceda immediatamente ad una consultazione dopo l’adozione delle
+misure in parola.
 4. Se, in seguito alla consultazione di cui ai paragrafi 1 e 3, le Parti non hanno
 raggiunto un accordo, la Parte che ha chiesto la consultazione o che ha adottato le
 misure di cui al paragrafo 3 può adottare gli opportuni provvedimenti cautelari per
 consentire l’applicazione del presente Allegato.
 Art. 30
 L’applicazione dello scambio di lettere tra la Comunità e la Svizzera, relativo alla
-cooperazione in materia di controllo ufficiale dei vini, firmato il 15 ottobre 198436 a
+cooperazione in materia di controllo ufficiale dei vini, firmato il 15 ottobre 198434 a
 Bruxelles, è sospesa finché sarà in vigore il presente Allegato.
 
-36
+34
+
+102
 
 RS 0.817.423
 
-91
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
-
 Appendice 1
+
 Elenco degli atti di cui all’articolo 4, relativi ai prodotti vitivinicoli
 
 A. Atti applicabili all’importazione e alla commercializzazione in
 Svizzera dei prodotti vitivinicoli originari della Comunità
-Atti ai quali si fa riferimento37
+Atti ai quali si fa riferimento35
 
-37
-
-92
+35
 
 1.
 
@@ -5857,10 +6372,9 @@ tenore di anidride solforosa dei vini prodotti anteriormente al 1° ottobre
 
 2.
 
-374 R 2319: regolamento (CEE) n. 2319/74 della Commissione, del 10
-settembre 1974, che determina talune superfici viticole nelle quali sono
-prodotti vini da pasto che possono avere gradazione alcolometrica naturale
-totale massima di 17° (GU L 248 dell’11.9.1974, pag. 7).
+374 R 2319: regolamento (CEE) n. 2319/74 della Commissione, del 10 settembre 1974, che determina talune superfici viticole nelle quali sono prodotti
+vini da pasto che possono avere gradazione alcolometrica naturale totale
+massima di 17° (GU L 248 dell’11.9.1974, pag. 7).
 
 3.
 
@@ -5892,22 +6406,23 @@ che fissa i metodi comunitari di prelevamento dei campioni per il controllo
 ufficiale dei residui di antiparassitari negli e sugli ortofrutticoli (GU L 207
 del 15.8.1979, pag. 26).
 
-7.
-
-384 R 2394: regolamento (CEE) n. 2394/84 della Commissione, del 20
-agosto 1984, che stabilisce le condizioni di impiego delle resine scambiatrici
-
 Per la legislazione comunitaria, situazione al 1° ago. 1998.
 Per la legislazione svizzera, situazione al 1° gen. 1999.
 
-Commercio di prodotti agricoli - Acc. con la CE
+103
 
 0.916.026.81
 
-di ioni e fissa le modalità di applicazione per l’elaborazione del mosto di uve
+Agricoltura
+
+7.
+
+384 R 2394: regolamento (CEE) n. 2394/84 della Commissione, del 20 agosto 1984, che stabilisce le condizioni di impiego delle resine scambiatrici di
+ioni e fissa le modalità di applicazione per l’elaborazione del mosto di uve
 concentrato rettificato (GU L 224 del 21.8.1984, pag. 8), modificato da ultimo da:
 – 386 R 2751: regolamento (CEE) n. 2751/86 della Commissione, del
 4 settembre 1986 (GU L 253 del 5.9.1986, pag. 11).
+
 8.
 
 385 R 3804: regolamento (CEE) n. 3804/85 del Consiglio, del 20 dicembre
@@ -5919,12 +6434,13 @@ pag. 37).
 9.
 
 386 R 0305: regolamento (CEE) n. 305/86 della Commissione, del 12 febbraio 1986, relativo al tenore massimo di anidride solforosa totale dei vini
-originari della Comunità prodotti anteriormente al 1º settembre 1986 e, durante un periodo transitorio, dei vini importati (GU L 38 del 13.2.1986,
+originari della Comunità prodotti anteriormente al 1º settembre 1986 e,
+durante un periodo transitorio, dei vini importati (GU L 38 del 13.2.1986,
 pag. 13).
 
-10. 386 R 1888: regolamento (CEE) n. 1888/86 della Commissione, del 18 giugno 1986, relativo al tenore massimo di anidride solforosa totale di taluni vini spumanti originari della Comunità elaborati anteriormente al 1º settembre
-1986 e, per un periodo transitorio, dei vini spumanti importati (GU L 163 del
-19.6.1986, pag. 19).
+10. 386 R 1888: regolamento (CEE) n. 1888/86 della Commissione, del 18 giugno 1986, relativo al tenore massimo di anidride solforosa totale di taluni
+vini spumanti originari della Comunità elaborati anteriormente al 1º settembre 1986 e, per un periodo transitorio, dei vini spumanti importati (GU
+L 163 del 19.6.1986, pag. 19).
 11. 386 R 2094: regolamento (CEE) n. 2094/86 della Commissione, del 3 luglio
 1986, che reca modalità di applicazione per l’utilizzazione di acido tartarico
 per la disacidificazione di determinati prodotti viticoli in talune regioni della
@@ -5941,16 +6457,17 @@ che stabilisce disposizioni particolari per i vini di qualità prodotti in regio
 determinate (GU L 84 del 27.3.1987, pag. 59), modificato da ultimo da:
 – 396 R 1426: regolamento (CE) n. 1426/86 del Consiglio, del 26 giugno
 1996 (GU L 184 del 24.7.1996, pag. 1).
-14. 388 R 3377: regolamento (CEE) n. 3377/88 della Commissione, del 28 ottobre 1988, che autorizza il Regno Unito a permettere in determinate condizioni un aumento supplementare della gradazione alcolometrica di alcuni vini da tavola (GU L 296 del 29.10.1988, pag. 69).
-15. 388 R 4252: regolamento (CEE) n. 4252/88 del Consiglio, del 21 dicembre
-1988, relativo all’elaborazione e alla commercializzazione dei vini liquorosi
+14. 388 R 3377: regolamento (CEE) n. 3377/88 della Commissione, del 28 ottobre 1988, che autorizza il Regno Unito a permettere in determinate condizioni un aumento supplementare della gradazione alcolometrica di alcuni
+vini da tavola (GU L 296 del 29.10.1988, pag. 69).
 
-93
+104
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
-Agricoltura
-
+15. 388 R 4252: regolamento (CEE) n. 4252/88 del Consiglio, del 21 dicembre
+1988, relativo all’elaborazione e alla commercializzazione dei vini liquorosi
 prodotti nella Comunità (GU L 373 del 31.12.1988, pag. 59), modificato da
 ultimo da:
 – 398 R 1629: regolamento (CE) n. 1629/86 della Commissione, del
@@ -5969,8 +6486,7 @@ materiali e gli oggetti destinati a venire a contatto con i prodotti alimentari
 appartiene una derrata alimentare (GU L 186 del 30.6.1989, pag. 21), modificata da ultimo da:
 – 392 L 0011: direttiva 92/11/CEE del Consiglio, del 3 marzo 1992 (GU
 L 65 dell’11.3.1992, pag. 32).
-19. 389 R 2202: regolamento (CEE) n. 2202/89 della Commissione, del 20
-luglio 1989, che definisce il taglio, la vinificazione, l’imbottigliatore e l’imbottigliamento (GU L 209 del 21.7.1989, pag. 31).
+19. 389 R 2202: regolamento (CEE) n. 2202/89 della Commissione, del 20 luglio 1989, che definisce il taglio, la vinificazione, l’imbottigliatore e l’imbottigliamento (GU L 209 del 21.7.1989, pag. 31).
 20. 389 R 2392: regolamento (CEE) n. 2392/89 del Consiglio, del 24 luglio
 1989, che stabilisce le norme generali per la designazione e la presentazione
 dei vini e dei mosti di uve (GU L 232 del 9.8.1989, pag. 13), modificato da
@@ -5978,8 +6494,7 @@ ultimo da:
 – 396 R 1427: regolamento (CE) n. 1427/86 del Consiglio, del 26 giugno
 1996 (GU L 184 del 24.7.1996, pag. 3).
 21. 390 L 0642: direttiva 90/642/CEE del Consiglio, del 27 novembre 1990, che
-fissa le percentuali massime di residui di antiparassitari su e in alcuni
-prodotti di origine vegetale, compresi gli ortofrutticoli (GU L 350 del
+fissa le percentuali massime di residui di antiparassitari su e in alcuni prodotti di origine vegetale, compresi gli ortofrutticoli (GU L 350 del
 14.12.1990, pag. 71), modificata da ultimo da:
 – 397 L 0071: direttiva 97/71/CE della Commissione, del 15 dicembre
 1997 (GU L 347 del 18.12.1997, pag. 42).
@@ -5987,19 +6502,19 @@ prodotti di origine vegetale, compresi gli ortofrutticoli (GU L 350 del
 settore del vino (GU L 272 del 3.10.1990, pag. 1), modificato da ultimo da:
 – 397 R 0822: regolamento (CE) n. 822/97 della Commissione, del
 6 maggio 1997 (GU L 117 del 7.5.1997, pag. 10).
-23. 390 R 3201: regolamento (CEE) n. 3201/90 della Commissione, del 16 ottobre 1990, recante modalità di applicazione per la designazione e la presenta94
-
-Commercio di prodotti agricoli - Acc. con la CE
+105
 
 0.916.026.81
 
-zione dei vini e dei mosti di uve (GU L 309 dell’8.11.1990, pag. 1), modificato da ultimo da:
+Agricoltura
+
+23. 390 R 3201: regolamento (CEE) n. 3201/90 della Commissione, del 16 ottobre 1990, recante modalità di applicazione per la designazione e la presentazione dei vini e dei mosti di uve (GU L 309 dell’8.11.1990, pag. 1), modificato da ultimo da:
 – 398 R 0847: regolamento (CE) n. 847/98 della Commissione, del
 22 aprile 1998 (GU L 120 del 23.4.1998, pag. 14).
 Ai fini dell’Allegato, il regolamento è adattato come segue:
 l’articolo 9, paragrafo 2, secondo comma, e paragrafo 3, non si applica.
-24. 390 R 3220: regolamento (CEE) n. 3220/90 della Commissione, del 7
-novembre 1990, che determina le condizioni di applicazione di talune pratiche enologiche previste dal regolamento (CEE) n. 822/87 del Consiglio (GU
+24. 390 R 3220: regolamento (CEE) n. 3220/90 della Commissione, del 7 novembre 1990, che determina le condizioni di applicazione di talune pratiche
+enologiche previste dal regolamento (CEE) n. 822/87 del Consiglio (GU
 L 308 dell’8.11.1990, pag. 22), modificato da ultimo da:
 – 397 R 2053: regolamento (CE) n. 2053/97 della Commissione, del
 20 ottobre 1997 (GU L 287 del 21.10.1997, pag. 15).
@@ -6022,23 +6537,20 @@ dei vini spumanti e dei vini spumanti gassificati (GU L 231 del 13.8.1992,
 pag. 9), modificato da ultimo da:
 – 396 R 1429: regolamento (CE) n. 1429/86 del Consiglio, del 26 giugno
 1996 (GU L 184 del 24.7.1996, pag. 9).
-31. 392 R 3459: regolamento (CEE) n. 3459/92 della Commissione, del 30
-novembre 1992, che autorizza il Regno Unito a permettere un aumento supplementare della gradazione alcolometrica dei vini da tavola e dei vini di
+31. 392 R 3459: regolamento (CEE) n. 3459/92 della Commissione, del 30 novembre 1992, che autorizza il Regno Unito a permettere un aumento supplementare della gradazione alcolometrica dei vini da tavola e dei vini di
 qualità prodotti in una regione determinata (GU L 350 dell’1.12.1992,
 pag. 60).
+106
 
-95
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
 
-Agricoltura
-
 32. 393 R 0315: regolamento (CEE) n. 315/93 del Consiglio, dell’8 febbraio
-1993, che stabilisce procedure comunitarie relative ai contaminanti nei
-prodotti alimentari (GU L 37 del 13.2.1993, pag. 1).
+1993, che stabilisce procedure comunitarie relative ai contaminanti nei prodotti alimentari (GU L 37 del 13.2.1993, pag. 1).
 33. 393 R 586: regolamento (CEE) n. 586/93 della Commissione, del 12 marzo
-1993, recante deroga a talune disposizioni in materia di tenore di acidità volatile di taluni vini (GU L 61 del 13.3.1993, pag. 39), modificato da ultimo
-da:
+1993, recante deroga a talune disposizioni in materia di tenore di acidità
+volatile di taluni vini (GU L 61 del 13.3.1993, pag. 39), modificato da ultimo da:
 – 396 R 0693: regolamento (CE) n. 693/96 della Commissione, del
 17 aprile 1996 (GU L 97 del 18.4.1996, pag. 17).
 34. 393 R 2238: regolamento (CEE) n. 2238/93 della Commissione, del 26 luglio 1993, relativo ai documenti che scortano il trasporto dei prodotti e alla
@@ -6062,20 +6574,18 @@ dal destinatario;
 – l’esemplare n. 2 scorta il prodotto dal luogo di carico al luogo
 di scarico in Svizzera e viene consegnato al destinatario o al
 suo rappresentante,
-– una copia certificata conforme dell’esemplare n. 2 viene
-consegnata alle autorità competenti svizzere dal destinatario;
+– una copia certificata conforme dell’esemplare n. 2 viene consegnata alle autorità competenti svizzere dal destinatario;
 c) oltre alle indicazioni di cui all’articolo 3, il documento contiene un’indicazione che consente di identificare la partita a cui appartiene il prodotto vitivinicolo, conformemente alla direttiva 89/396/CEE del Consiglio, del 14 giugno 1989 (GU L 186 del 30.6.1989, pag. 21).
 35. 393 R 3111: regolamento (CE) n. 3111/93 della Commissione, del 10 novembre 1993, che stabilisce gli elenchi dei vini liquorosi di qualità prodotti
 in regioni determinate di cui agli articoli 3 e 12 del regolamento (CEE)
 n. 4252/88 (GU L 278 dell’11.11.1993, pag. 48), modificato da:
 
-96
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-–
+107
 
 0.916.026.81
+–
+
+Agricoltura
 
 398 R 0693: regolamento (CE) n. 693/96 della Commissione, del
 27 marzo 1998 (GU L 96 del 28.3.1998, pag. 17).
@@ -6084,22 +6594,21 @@ Commercio di prodotti agricoli - Acc. con la CE
 30 giugno 1994, sulle sostanze coloranti destinate ad essere utilizzate nei
 prodotti alimentari (GU L 237 del 10.9.1994, pag. 13).
 37. 394 R 2733: regolamento (CE) n. 2733/94 della Commissione, del 9 novembre 1994, che autorizza il Regno Unito a permettere un aumento supplementare della gradazione alcolometrica dei vini da tavola e dei vini di qualità
-prodotti in una regione determinata (GU L 289 del 10.11.1994,
-pag. 5).
+prodotti in una regione determinata (GU L 289 del 10.11.1994, pag. 5).
 38. 394 R 3299: regolamento (CE) n. 3299/94 della Commissione, del 21 dicembre 1994, relativo alle misure transitorie applicabili in Austria nel settore
 vitivinicolo (GU L 341 del 30.12.1994, pag. 37), modificato da:
 – 395 R 0670: regolamento (CE) n. 670/95 della Commissione, del
 29 marzo 1995 (GU L 70 del 30.3.1995)
 39. 395 L 0002: direttiva 95/2/CE del Parlamento europeo e del Consiglio, del
-20 febbraio 1995, relativa agli additivi alimentari diversi dai coloranti e dagli edulcoranti (GU L 61 del 18.3.1995, pag. 1), modificata da:
+20 febbraio 1995, relativa agli additivi alimentari diversi dai coloranti e
+dagli edulcoranti (GU L 61 del 18.3.1995, pag. 1), modificata da:
 – 396 L 0085: direttiva 96/85/CE del Parlamento europeo e del Consiglio,
 del 19 dicembre 1996 (GU L 86 del 28.3.1997, pag. 4).
 40. 395 R 0554: regolamento (CE) n. 554/95 della Commissione, del 13 marzo
 1995, recante modalità di applicazione per la designazione e la presentazione
 dei vini spumanti e dei vini spumanti gassificati (GU L 056 del 14.3.1995,
 pag. 3), modificato da:
-– 396 R 1915: regolamento (CE) n. 1915/96 della Commissione, del
-3 ottobre 1996 (GU L 252 del 4.10.1996, pag. 10).
+– 396 R 1915: regolamento (CE) n. 1915/96 della Commissione, del 3 ottobre 1996 (GU L 252 del 4.10.1996, pag. 10).
 41. 395 R 0593: regolamento (CE) n. 593/95 della Commissione, del 17 marzo
 1995, recante misure transitorie relative al taglio dei vini da tavola in Spagna
 per il 1995 (GU L 60 del 18.3.1995, pag. 3).
@@ -6114,11 +6623,12 @@ Verona e Piacenza (Italia) (GU L 91 del 22.4.1995, pag. 1).
 44. 395 R 2729: regolamento (CE) n. 2729/95 della Commissione, del 27 novembre 1995, relativo al titolo alcolometrico volumico naturale del «Prosecco di Conegliano Valdobbiadene» e del «Prosecco del Montello e dei
 Colli Asolani» prodotto nella campagna 1995/1996 nonché al titolo alcolometrico volumico totale minimo delle partite destinate alla loro elaborazione
 (GU L 284 del 28.11.1995, pag. 5).
-97
+
+108
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 45. 396 R 1128: regolamento (CE) n. 1128/96 della Commissione, del 24 giugno
 1996, che stabilisce le modalità d’applicazione per il taglio dei vini da tavola
@@ -6132,10 +6642,10 @@ Le Parti prendono atto del contenuto dei seguenti atti:
 
 B. Atti applicabili all’importazione e alla commercializzazione nella
 Comunità dei prodotti vitivinicoli originari della Svizzera
-Atti ai quali si fa riferimento38
+Atti ai quali si fa riferimento36
 1. Legge federale del 29 aprile 1998 sull’agricoltura (RU 1998 3033).
-2. Ordinanza del 7 dicembre 1998 concernente la viticoltura e l’importazione di vino
-(Ordinanza sul vino) (RU 1999 86).
+2. Ordinanza del 7 dicembre 1998 concernente la viticoltura e l’importazione di
+vino (Ordinanza sul vino) (RU 1999 86).
 3. Ordinanza dell’UFAG del 7 dicembre 1998 concernente l’elenco dei vitigni e
 l’esame delle varietà (RU 1999 535).
 4. Legge federale del 9 ottobre 1992 sulle derrate alimentari e gli oggetti d’uso
@@ -6146,9 +6656,7 @@ ultimo il 7 dicembre 1998 (RU 1999 303).
 Ai fini del presente Allegato, l’ordinanza è adattata come segue:
 a)
 
-38
-
-98
+36
 
 in applicazione degli articoli da 11 a 16, le pratiche e i trattamenti enologici
 autorizzati sono i seguenti:
@@ -6156,7 +6664,8 @@ autorizzati sono i seguenti:
 2) trattamenti termici;
 3) utilizzazione nei vini secchi, e in quantità non superiori al 5%, di fecce
 fresche, sane e non diluite che contengano lieviti provenienti dalla vinificazione recente di vini secchi;
-4) centrifugazione e filtrazione, con o senza coadiuvante di filtrazione inerte, a condizione che il loro uso non lasci residui indesiderabili nel
+4) centrifugazione e filtrazione, con o senza coadiuvante di filtrazione
+inerte, a condizione che il loro uso non lasci residui indesiderabili nel
 prodotto così trattato;
 5) impiego di lieviti per vinificazione;
 6) impiego di preparati di scorze di lieviti, entro il limite di 40 grammi per
@@ -6165,21 +6674,22 @@ ettolitro;
 Per la legislazione comunitaria, situazione al 1° ago. 1998.
 Per la legislazione svizzera, situazione al 1° gen. 1999.
 
-Commercio di prodotti agricoli - Acc. con la CE
+109
 
 0.916.026.81
-
 7)
+
+Agricoltura
 
 impiego di polivinilpolipirrolidone, entro il limite di 80 grammi per
 ettolitro;
 8) impiego di batteri lattici in una sospensione vinosa;
 9) aggiunta di una o più delle seguenti sostanze, per favorire lo sviluppo
 dei lieviti:
-– fosfato di ammonio o solfato di ammonio, entro il limite di 0,3
-grammi per litro;
-– solfito di ammonio o bisolfito di ammonio, entro il limite di 0,2
-grammi per litro; tali prodotti possono essere utilizzati anche
+– fosfato di ammonio o solfato di ammonio, entro il limite di
+0,3 grammi per litro;
+– solfito di ammonio o bisolfito di ammonio, entro il limite di
+0,2 grammi per litro; tali prodotti possono essere utilizzati anche
 insieme, entro il limite globale di 0,3 grammi per litro, fatto salvo
 il suddetto limite di 0,2 grammi per litro;
 – dicloridrato di tiamina, entro il limite di 0,6 milligrammi per litro
@@ -6191,9 +6701,7 @@ riparo dall’aria;
 del vino così trattato non sia superiore a 2 grammi per litro;
 12) impiego, entro i limiti previsti dalla normativa svizzera, di anidride solforosa, di bisolfito di potassio o di metabisolfito di potassio, detto anche
 disolfito di potassio o pirosolfito di potassio;
-13) aggiunta di acido sorbico o di sorbato di potassio, purché il tenore
-finale in acido sorbico del prodotto trattato non sia superiore a 200 milligrammi per litro al momento dell’immissione al consumo umano
-diretto;
+13) aggiunta di acido sorbico o di sorbato di potassio, purché il tenore finale in acido sorbico del prodotto trattato non sia superiore a 200 milligrammi per litro al momento dell’immissione al consumo umano diretto;
 14) aggiunta di acido L-ascorbico, entro il limite di 150 grammi per litro;
 15) aggiunta di acido citrico per la stabilizzazione del vino, purché il tenore
 finale del vino trattato non sia superiore a 1 grammo per litro;
@@ -6213,17 +6721,18 @@ enologico:
 – colla di pesce,
 – caseina e caseinato di potassio,
 – albumina animale,
-99
+110
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-–
-–
-–
-–
-–
-–
 
-Agricoltura
+–
+–
+–
+–
+–
+–
 
 bentonite,
 diossido di silicio sotto forma di gel o di soluzione colloidale,
@@ -6242,8 +6751,10 @@ i vini trattati conservino ferro residuo;
 22) aggiunta di acido metatartarico, entro il limite di 100 milligrammi per
 litro;
 23) impiego di gomma arabica;
-24) impiego di acido DL tartarico, detto anche acido racemico, o del suo sale di potassio neutro, per la precipitazione del calcio in eccedenza;
-25) impiego, per l’elaborazione di vini spumanti ottenuti dalla fermentazione in bottiglia e per i quali la separazione delle fecce è effettuata mediante sboccamento:
+24) impiego di acido DL tartarico, detto anche acido racemico, o del suo
+sale di potassio neutro, per la precipitazione del calcio in eccedenza;
+25) impiego, per l’elaborazione di vini spumanti ottenuti dalla fermentazione in bottiglia e per i quali la separazione delle fecce è effettuata
+mediante sboccamento:
 – di alginato di calcio, oppure
 – di alginato di potassio;
 26) impiego di solfato di rame per eliminare i difetti di gusto o di odore del
@@ -6258,16 +6769,18 @@ tartarica, a condizioni conformi alle norme dell’Ufficio internazionale
 della vigna e del vino (OIV);
 31) impiego di ureasi per ridurre il tasso di urea nel vino, a condizioni conformi alle norme dell’Ufficio internazionale della vigna e del vino
 (OIV);
-32) aggiunta di distillato di vino o di uve secche o di un alcole neutro di origine vinica per l’elaborazione di vini liquorosi, secondo le condizioni
+32) aggiunta di distillato di vino o di uve secche o di un alcole neutro di
+origine vinica per l’elaborazione di vini liquorosi, secondo le condizioni
 specifiche previste dalla normativa svizzera;
-33) aggiunta, alle condizioni specifiche previste dalla normativa svizzera
-relativa al saccarosio, di mosto di uve concentrato o di mosto di uve
-100
 
-Commercio di prodotti agricoli - Acc. con la CE
+111
 
 0.916.026.81
 
+Agricoltura
+
+33) aggiunta, alle condizioni specifiche previste dalla normativa svizzera
+relativa al saccarosio, di mosto di uve concentrato o di mosto di uve
 concentrato rettificato, per aumentare il titolo alcolometrico naturale
 dell’uva, del mosto o del vino;
 34) aggiunta, alle condizioni specifiche previste dalla normativa svizzera, di
@@ -6309,11 +6822,11 @@ dd) in deroga all’articolo 31, paragrafo 1, lettera a) del regolamento,
 l’indicazione dell’anno di raccolto è ammessa per un vino di categoria 1 o 2 se ottenuto almeno per l’85 per cento da uve raccolte
 nell’anno in questione;
 
-101
+112
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 (2) 390 R 3201: regolamento (CEE) n. 3201/90 della Commissione, del
 16 ottobre 1990, recante modalità di applicazione per la designazione e
@@ -6325,7 +6838,9 @@ Ai fini dell’Allegato, il regolamento è adattato come segue:
 aa) in deroga all’articolo 9, paragrafo 1 del regolamento, la gradazione
 alcolometrica può essere indicata in decimi di unità percentuale in
 volume;
-bb) in deroga all’articolo 14, paragrafo 7, i termini «demi-sec» e «moelleux» possono essere sostituiti rispettivamente dai termini «légèrement doux» e «demi-doux».
+bb) in deroga all’articolo 14, paragrafo 7, i termini «demi-sec» e
+«moelleux» possono essere sostituiti rispettivamente dai termini
+«légèrement doux» e «demi-doux».
 (3) 392 R 2333: regolamento (CEE) n. 2333/92 del Consiglio, del 13 luglio
 1992, che stabilisce le norme generali per la designazione e la presentazione dei vini spumanti e dei vini spumanti gassificati (GU L 231 del
 13.8.1992, pag. 9), modificato da ultimo da:
@@ -6342,7 +6857,8 @@ L 56 del 14.3.1995, pag. 3), modificato da:
 3 ottobre 1996 (GU L 252 del 4.10.1996, pag. 10).
 Ai fini dell’Allegato, il regolamento è adattato come segue:
 in deroga all’articolo 2, primo comma del regolamento, la gradazione
-alcolometrica può essere indicata in decimi di unità percentuale in volume.
+alcolometrica può essere indicata in decimi di unità percentuale in
+volume.
 6. Ordinanza del 26 giugno 1995 sugli additivi ammessi nelle derrate alimentari
 (Ordinanza sugli additivi, OAdd), modificata da ultimo il 30 gennaio 1998
 (RU 1998 530).
@@ -6352,63 +6868,35 @@ negli alimenti (Ordinanza sulle sostanze estranee e sui componenti, OSoE), modif
 ravvicinamento delle legislazioni degli Stati membri relative al precondizionamento
 in volume di alcuni liquidi in imballaggi preconfezionati (GU L 42 del 15.2.1975,
 pag. 1), modificata da ultimo da:
-
-102
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 –
-
-0.916.026.81
 
 389 L 0676: direttiva 89/676/CEE del Consiglio, del 21 dicembre 1989
 (GU L 398 del 30.12.1989, pag. 18).
 
-9. 393 R 2238: regolamento (CEE) n. 2238/93 della Commissione, del 26 luglio
-1993, relativo ai documenti che scortano il trasporto dei prodotti e alla tenuta dei
-registri nel settore vitivinicolo (GU L 200 del 10.8.1993, pag. 10), rettificato dalla
-GU L 301 dell’8.12.1993, pag. 29.
-Ai fini dell’applicazione dell’Allegato, il regolamento è adattato come segue:
-a)
+113
 
-tutte le importazioni nella Comunità di prodotti vitivinicoli originari della
-Svizzera sono soggette alla presentazione di un documento di accompagnamento redatto conformemente alle disposizioni del regolamento; fatto salvo
-l’articolo 4, il documento di accompagnamento dev’essere conforme al modello che figura nell’Allegato III del regolamento; oltre alle indicazioni di
-cui all’articolo 3, il documento contiene un’indicazione che consente di identificare la partita a cui appartiene il prodotto vitivinicolo;
-
-b)
-
-il documento di accompagnamento di cui alla lettera a) sostituisce il documento d’importazione previsto dal regolamento (CEE) n. 3590/85 della
-Commissione, del 18 dicembre 1985, relativo all’attestato e al bollettino
-d’analisi previsti per l’importazione di vini, succhi e mosti d’uve (GU L 343
-del 20.12.1985, pag. 20), modificato da ultimo dal regolamento (CE)
-n. 960/98 della Commissione, del 7 maggio 1998 (GU L 135 dell’8.5.1998,
-pag. 4);
-
-c)
-
-laddove il regolamento si riferisce a uno Stato membro o a Stati membri, o a
-disposizioni comunitarie o nazionali, tali diciture si considerano riferite alla
-Svizzera o alla legislazione svizzera.
+0.916.026.81
 
 Atti dei quali le parti prendono atto
 Le Parti prendono atto del contenuto dei seguenti atti:
 
-103
-
-0.916.026.81
+114
 
 Agricoltura
 
+Commercio di prodotti agricoli – Acc. con la CE
+
+0.916.026.81
 Appendice 2
+
 Denominazioni protette di cui all’articolo 6
 
 A. Denominazioni protette per i prodotti vitivinicoli originari della
 Comunità
 I. Termini tradizionali specifici comunitari
 1.1 I termini in appresso, che figurano all’articolo 1 del regolamento (CEE)
-n. 823/87 del Consiglio39, modificato da ultimo dal regolamento (CE)
-n. 1426/9640, che stabilisce disposizioni particolari per i vini di qualità prodotti in regioni determinate:
+n. 823/87 del Consiglio37, modificato da ultimo dal regolamento (CE)
+n. 1426/9638, che stabilisce disposizioni particolari per i vini di qualità prodotti in regioni determinate:
 (i) la dicitura «vini di qualità prodotti in regioni determinate» e la relativa
 abbreviazione «v.q.p.r.d.», nonché le diciture e le abbreviazioni equivalenti nelle altre lingue comunitarie;
 (ii) la dicitura «vini spumanti di qualità prodotti in regioni determinate» e
@@ -6419,7 +6907,7 @@ relativa abbreviazione «v.f.q.p.r.d.», nonché le diciture e le abbreviazioni 
 (iv) la dicitura «vini liquorosi di qualità prodotti in regioni determinate» e
 la relativa abbreviazione «v.l.q.p.r.d.», nonché le diciture e le abbreviazioni equivalenti nelle altre lingue comunitarie.
 1.2 I termini in appresso, che figurano nel regolamento (CEE) n. 4252/88 del
-Consiglio41, modificato da ultimo dal regolamento (CE) n. 1629/98 del Consiglio42, relativo all’elaborazione e alla commercializzazione dei vini liquorosi prodotti nella Comunità:
+Consiglio39, modificato da ultimo dal regolamento (CE) n. 1629/98 del Consiglio40, relativo all’elaborazione e alla commercializzazione dei vini liquorosi prodotti nella Comunità:
 – «οινοϕ ϕυσικοϕ γλυκυϕ» («vino dolce naturale»);
 – «vino generoso»;
 – «vino generoso de licor»;
@@ -6429,22 +6917,21 @@ Consiglio41, modificato da ultimo dal regolamento (CE) n. 1629/98 del Consiglio4
 – «vinho doce natural»;
 – «vin doux naturel».
 1.3 Il termine «Crémant».
-
+37
+38
 39
 40
-41
-42
-
-104
 
 GU L 84 del 27.3.1987, pag. 59.
 GU L 184 del 24.7.1996, pag. 1.
 GU L 373 del 31.12.1988, pag. 59.
 GU L 210 del 28.7.1998, pag. 11.
 
-Commercio di prodotti agricoli - Acc. con la CE
+115
 
 0.916.026.81
+
+Agricoltura
 
 II. Indicazioni geografiche e diciture tradizionali per Stato membro
 I.
@@ -6483,22 +6970,16 @@ IX.
 
 Vini originari dell’Austria
 
-105
-
-0.916.026.81
-
-Agricoltura
-
 I. Vini originari della Repubblica federale di Germania
 A. Indicazioni geografiche
 1
 
-Vini di qualità prodotti in regioni determinate (’Qualitätswein
-bestimmter Anbaugebiete’)
+Nomi delle regioni determinate
 
 1.1
 
-Nomi delle regioni determinate
+Vini di qualità prodotti in regioni determinate
+(«Qualitätswein bestimmter Anbaugebiete»)
 
 Ahr
 Baden
@@ -6507,7 +6988,7 @@ Hessische Bergstrasse
 Mittelrhein
 Mosel-Saar-Ruwer
 Nahe
-Pfalz
+Rheinpfalz
 Rheingau
 Rheinhessen
 Saale-Unstrut
@@ -6515,16 +6996,23 @@ Sachsen
 Württemberg
 1.2
 
-Nomi delle sottoregioni, dei comuni e delle parti di comuni
+Namen der Bereiche, Gemeinden oder Ortsteile
 
 1.2.1
 
-Regione determinata Ahr
+Bestimmtes Anbaugebiet Ahr
 
 (a) Sottoregione:
 Bereich Walporzheim/Ahrtal
 (b) Grosslage:
 Klosterberg
+
+116
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 (c) Einzellagen:
 Blume
 Burggarten
@@ -6559,21 +7047,17 @@ Rech
 Reimerzhoven
 Walporzheim
 
-106
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 1.2.2
 
 Regione determinata Hessische Bergstrasse
 
 (a) Sottoregioni:
 Bereich Starkenburg
+Bereich Umstadt
 (b) Grosslagen:
 Rott
 Schlossberg
+Wolfsmagen
 (c) Einzellagen:
 Eckweg
 Fürstenlager
@@ -6590,10 +7074,6 @@ Bensheim-Schönberg
 Dietzenbach
 Erbach
 Gross-Umstadt
-1.2.3
-
-Bereich Umstadt
-Wolfsmagen
 
 Maiberg
 Paulus
@@ -6609,10 +7089,19 @@ Rossdorf
 Seeheim
 Zwingenberg
 
+117
+
+0.916.026.81
+
+1.2.3
+
+Agricoltura
+
 Regione determinata Mittelrhein
 
 (a) Sottoregioni:
 Bereich Loreley
+Bereich Siebengebirge
 (b) Grosslagen:
 Burg-Hammerstein
 Burg Rheinfels
@@ -6621,7 +7110,6 @@ Herrenberg
 Lahntal
 Loreleyfelsen
 
-Bereich Siebengebirge
 Marxburg
 Petersberg
 Schloss Reichenstein
@@ -6635,7 +7123,7 @@ Gartenlay
 Klosterberg
 Römerberg
 
-Schloß Stahlberg
+Schloss Stahlberg
 Sonne
 St. Martinsberg
 Wahrheit
@@ -6646,15 +7134,12 @@ Ariendorf
 Bacharach
 Bacharach-Steeg
 Bad Ems
-
+Bad Hönningen
 Boppard
 Bornich
 Braubach
 Breitscheid
-107
-
-0.916.026.81
-Bad Hönningen
+Brey
 Damscheid
 Dattenberg
 Dausenau
@@ -6672,6 +7157,7 @@ Hammerstein
 Henschhausen
 Hirzenach
 Kamp-Bornhofen
+
 Karthaus
 Kasbach-Ohlenberg
 Kaub
@@ -6687,9 +7173,6 @@ Manubach
 Medenscheid
 Nassau
 Neurath
-1.2.4
-
-Brey
 Niederburg
 Niederdollendorf
 Niederhammerstein
@@ -6701,7 +7184,15 @@ Oberhammerstein
 Obernhof
 Oberheimbach
 Oberwesel
-Osterspai Patersberg
+Osterspai
+
+118
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Patersberg
 Perscheid
 Rheinbreitbach
 Rheinbrohl
@@ -6711,6 +7202,8 @@ Rhöndorf
 Sankt-Goar
 Sankt-Goarshausen
 Schloss Fürstenberg
+1.2.4
+
 Spay
 Steeg
 Trechtingshausen
@@ -6727,37 +7220,24 @@ Regione determinata Mosel-Saar-Ruwer
 (a) Generali:
 Mosel
 Moseltaler
+Ruwer
+Saar
 (b) Sottoregioni:
 Bereich Bernkastel
 Bereich Moseltor
 Bereich Obermosel
+Bereich Saar-Ruwer
+Bereich Zell
 (c) Grosslagen:
 Badstube
 Gipfel
 Goldbäumchen
-108
-
-Agricoltura
-
-Ruwer
-Saar
-Bereich Saar-Ruwer
-Bereich Zell
-
+Grafschaft
+Köningsberg
 Kurfürstlay
 Münzlay
 Nacktarsch
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Grafschaft
-Köningsberg
-Rosenhang
-Sankt Michael
-Scharzlay
-Schwarzberg
+Probstberg
 (d) Einzellagen:
 Abteiberg
 Adler
@@ -6771,6 +7251,16 @@ Blümchen
 Bockstein
 Brauneberg
 Braunfels
+
+Römerlay
+Rosenhang
+Sankt Michael
+Scharzlay
+Schwarzberg
+Schwarze Katz
+Vom heissem Stein
+Weinhex
+
 Brüderberg
 Bruderschaft
 Burg Warsberg
@@ -6783,6 +7273,9 @@ Carlsfelsen
 Doctor
 Domgarten
 Domherrenberg
+119
+
+0.916.026.81
 Edelberg
 Elzhofberg
 Engelgrube
@@ -6799,14 +7292,9 @@ Geisberg
 Goldgrübchen
 Goldkupp
 Goldlay
-
-Probstberg
-Römerlay
-Schwarze Katz
-Vom heissem Stein
-Weinhex
-
-Großer Herrgott
+Goldtröpfchen
+Grafschafter Sonnenberg
+Grosser Herrgott
 Günterslay
 Hahnenschrittchen
 Hammerstein
@@ -6835,6 +7323,10 @@ Kehrnagel
 Kirchberg
 Kirchlay
 Klosterberg
+120
+
+Agricoltura
+
 Klostergarten
 Klosterkammer
 Klosterlay
@@ -6846,11 +7338,8 @@ Kupp
 Kurfürst
 Lambertuslay
 Laudamusberg
-109
-
-0.916.026.81
-Goldtröpfchen
-Grafschafter Sonnenberg
+Laurentiusberg
+Lay
 Leiterchen
 Letterlay
 Mandelgraben
@@ -6882,6 +7371,28 @@ Römerberg
 Römergarten
 Römerhang
 Römerquelle
+Rosenberg
+Rosenborn
+Rosengärtchen
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Rosenlay
+Roterd
+Sandberg
+Schatzgarten
+Scheidterberg
+Schelm
+Schiesslay
+Schlagengraben
+Schleidberg
+Schlemmertröpfchen
+Schloss Thorner Kupp
+Schlossberg
+Sonnenberg
+Sonnenlay
 (e) Comuni o parti di comuni:
 Alf
 Alken
@@ -6896,29 +7407,26 @@ Bernkastel-Kues
 Beuren
 Biebelhausen
 Biewer
-110
+Bitzingen
+Brauneberg
+Bremm
+Briedel
+Briedern
+Brodenbach
+Bruttig-Fankel
+Bullay
+Burg
+Burgen
+Cochem
+Cond
+Detzem
+Dhron
+Dieblich
+Dreis
+Ebernach
+Ediger-Eller
+Edingen
 
-Agricoltura
-
-Laurentiusberg
-Lay
-Rosenberg
-Rosenborn
-Rosengärtchen
-Rosenlay
-Roterd
-Sandberg
-Schatzgarten
-Scheidterberg
-Schelm
-Schießlay
-Schlagengraben
-Schleidberg
-Schlemmertröpfchen
-Schloß Thorner Kupp
-Schloßberg
-Sonnenberg
-Sonnenlay
 Sonnenuhr
 St. Georgshof
 St. Martin
@@ -6933,30 +7441,9 @@ Weisserberg
 Würzgarten
 Zellerberg
 
-Bremm
-Briedel
-Briedern
-Brodenbach
-Bruttig-Fankel
-Bullay
-Burg
-Burgen
-Cochem
-Cond
-Detzem
-Dhron
-Dieblich
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Bitzingen
-Brauneberg
-Ediger-Eller
-Edingen
 Eitelsbach
-Ellenz-Poltersdorf Eller
+Ellenz-Poltersdorf
+Eller
 Enkirch
 Ensch
 Erden
@@ -6986,6 +7473,9 @@ Hupperath
 Igel
 Irsch
 Kaimt
+121
+
+0.916.026.81
 Kanzem
 Karden
 Kasel
@@ -6998,9 +7488,9 @@ Kinheim
 Kirf
 Klotten
 Klüsserath
-
-Dreis
-Ebernach
+Kobern-Gondorf
+Koblenz
+Köllig
 Kommlingen
 Könen
 Konz
@@ -7033,6 +7523,10 @@ Merl
 Mertesdorf
 Merzkirchen
 Mesenich
+122
+
+Agricoltura
+
 Metternich
 Metzdorf
 Meurich
@@ -7046,12 +7540,9 @@ Müden
 Mühlheim
 Neef
 Nehren
-111
-
-0.916.026.81
-Kobern-Gondorf
-Koblenz
-Köllig
+Nennig
+Neumagen-Dhron
+Niederemmel
 Niederfell
 Niederleuken
 Niedermennig
@@ -7083,6 +7574,9 @@ Rehlingen
 Reil
 Riol
 Rivenich
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Riveris
 Ruwer
 Saarburg
@@ -7091,14 +7585,6 @@ Schleich
 Schoden
 Schweich
 Sehl
-
-112
-
-Agricoltura
-
-Nennig
-Neumagen-Dhron
-Niederemmel
 Sehlem
 Sehndorf
 Sehnhals
@@ -7114,6 +7600,9 @@ Tawern
 Temmels
 Thörnich
 Traben-Trarbach
+1.2.5
+
+0.916.026.81
 Trarbach
 Treis-Karden
 Trier
@@ -7138,39 +7627,30 @@ Zell
 Zeltingen-Rachtig
 Zewen-Oberkirch
 
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-1.2.5
-
 Regione determinata Nahe
 
 (a) Sottoregioni:
 Bereich Kreuznach
 Bereich Schloss Böckelheim
-
 Bereich Nahetal
-
 (b) Grosslagen:
 Burgweg
 Kronenberg
-Rosengarten
-Schlosskapelle
-
 Paradiesgarten
 Pfarrgarten
+Rosengarten
+Schlosskapelle
 Sonnenborn
-
 (c) Einzellagen:
 Abtei
-Alte Römerstraße
+Alte Römerstrasse
 Altenberg
 Altenburg
 Apostelberg
 Backöfchen
 Becherbrunnen
 Berg
+
 Bergborn
 Birkenberg
 Domberg
@@ -7179,6 +7659,9 @@ Edelberg
 Felsenberg
 Felseneck
 Forst
+123
+
+0.916.026.81
 Frühlingsplätzchen
 Galgenberg
 Graukatz
@@ -7199,7 +7682,9 @@ Katergrube
 Katzenhölle
 Klosterberg
 Klostergarten
-
+Königsgarten
+Königsschloss
+Krone
 Kronenfels
 Lauerweg
 Liebesbrunnen
@@ -7208,6 +7693,26 @@ Lump
 Marienpforter
 Mönchberg
 Mühlberg
+(d) Comuni o parti di comuni:
+Alsenz
+Altenbamberg
+Auen
+Bad Kreuznach
+Bad Münster-Ebernburg
+Bayerfeld-Steckweiler
+Bingerbrück
+Bockenau
+Boos
+Bosenheim
+Braunweiler
+Bretzenheim
+Burg Layen
+Burgsponheim
+Cölln
+124
+
+Agricoltura
+
 Narrenkappe
 Nonnengarten
 Osterhöll
@@ -7225,7 +7730,7 @@ Rosenberg
 Rosenteich
 Rothenberg
 Saukopf
-Schloßberg
+Schlossberg
 Sonnenberg
 Sonnenweg
 Sonnnenlauf
@@ -7233,27 +7738,12 @@ St. Antoniusweg
 St. Martin
 Steinchen
 Steyerberg
-Straußberg
+Straussberg
 Teufelsküche
 Tilgesbrunnen
-113
+Vogelsang
+Wildgrafenberg
 
-0.916.026.81
-Königsgarten
-Königsschloß
-Krone
-(d) Comuni o parti di comuni:
-Alsenz
-Altenbamberg
-Auen
-Bad Kreuznach
-Boos
-Bosenheim
-Braunweiler
-Bretzenheim
-Burg Layen
-Burgsponheim
-Cölln
 Dalberg
 Desloch
 Dorsheim
@@ -7269,6 +7759,11 @@ Hargesheim
 Heddesheim
 Hergenfeld
 Hochstätten
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Hüffelsheim
 Ippesheim
 Kalkofen
@@ -7286,17 +7781,7 @@ Merxheim
 Monzingen
 Münster
 Münster-Sarmsheim
-114
-
-Agricoltura
-
-Vogelsang
-Wildgrafenberg
-
-Bad Münster-Ebernburg
-Bayerfeld-Steckweiler
-Bingerbrück
-Bockenau
+Münsterappel
 Niederhausen
 Niedermoschel
 Norheim
@@ -7308,6 +7793,8 @@ Oberstreit
 Odernheim
 Planig
 Raumbach
+1.2.6
+
 Rehborn
 Roxheim
 Rüdesheim
@@ -7337,13 +7824,6 @@ Windesheim
 Winterborn
 Winzenheim
 
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Münsterappel
-1.2.6
-
 Regione determinata Rheingau
 
 (a) Sottoregione:
@@ -7351,12 +7831,12 @@ Bereich Johannisberg
 (b) Grosslagen:
 Burgweg
 Daubhaus
-Gottesthal
-Heiligenstock
-Honigberg
-
 Deutelsberg
 Erntebringer
+Gottesthal
+
+Heiligenstock
+Honigberg
 Mehrhölzchen
 Steil
 Steinmacher
@@ -7368,34 +7848,26 @@ Edelmann
 Fuschsberg
 Gutenberg
 Hasensprung
+
 Hendelberg
 Herrnberg
 Höllenberg
 Jungfer
 Kapellenberg
 Kilzberg
+125
+
+0.916.026.81
 Klaus
 Kläuserweg
 Klosterberg
 Königin
-
 Langenstück
 Lenchen
 Magdalenenkreuz
 Marcobrunn
 Michelmark
 Mönchspfad
-Nußbrunnen
-Rosengarten
-Sandgrub
-Schönhell
-Schützenhaus
-Selingmacher
-Sonnenberg
-St. Nikolaus
-Taubenberg
-Viktoriaberg
-
 (d) Comuni o parti di comuni:
 Assmannshausen
 Aulhausen
@@ -7414,7 +7886,20 @@ Lorch
 Lorchhausen
 Mainz-Kostheim
 Martinsthal
+1.2.7
 
+Agricoltura
+
+Nussbrunnen
+Rosengarten
+Sandgrub
+Schönhell
+Schützenhaus
+Selingmacher
+Sonnenberg
+St. Nikolaus
+Taubenberg
+Viktoriaberg
 Massenheim
 Mittelheim
 Niederwalluf
@@ -7432,52 +7917,47 @@ Wiesbaden-Frauenstein
 Wiesbaden-Schierstein
 Winkel
 
-115
-
-0.916.026.81
-1.2.7
-
-Agricoltura
-
 Regione determinata Rheinhessen
 
 (a) Sottoregioni:
 Bereich Bingen
 Bereich Nierstein
-
 Bereich Wonnegau
-
 (b) Grosslagen:
 Abtey
 Adelberg
+Auflangen
+Bergkloster
 Burg Rodenstein
 Domblick
 Domherr
 Gotteshilfe
 Güldenmorgen
 Gutes Domtal
+
+126
+
 Kaiserpfalz
 Krötenbrunnen
 Kurfürstenstück
 Liebfrauenmorgen
-
-Auflangen
-Bergkloster
 Petersberg
 Pilgerpfad
 Rehbach
 Rheinblick
 Rheingrafenstein
-Sankt Rochuskapelle
 Sankt Alban
-Spiegelberg
-Sybillinenstein
-Vögelsgärten
 
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Sankt Rochuskapelle
+Spiegelberg
 (c) Einzellagen:
 Adelpfad
 Äffchen
-Alte Römerstraße
+Alte Römerstrasse
 Altenberg
 Aulenberg
 Aulerde
@@ -7503,15 +7983,25 @@ Findling
 Frauenberg
 Fraugarten
 Frühmesse
-
+Fuchsloch
+Galgenberg
+Geiersberg
+Geisterberg
+Gewürzgärtchen
+Geyersberg
+Goldberg
+Goldenes Horn
 Goldgrube
 Goldpfad
 Goldstückchen
 Gottesgarten
 Götzenborn
 Hähnchen
-Hasenbiß
+Hasenbiss
 Hasensprung
+
+Sybillinenstein
+Vögelsgärten
 Haubenberg
 Heil
 Heiligenhaus
@@ -7532,19 +8022,14 @@ Höllenbrand
 Homberg
 Honigberg
 Horn
-
-116
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Fuchsloch
-Galgenberg
-Geiersberg
-Geisterberg
-Gewürzgärtchen
-Geyersberg
-Goldberg
-Goldenes Horn
+Hornberg
+Hundskopf
+Johannisberg
+Kachelberg
+Kaisergarten
+Kallenberg
+Kapellenberg
+Katzebuckel
 Kehr
 Kieselberg
 Kirchberg
@@ -7561,6 +8046,9 @@ Knopf
 Königsstuhl
 Kranzberg
 Kreuz
+127
+
+0.916.026.81
 Kreuzberg
 Kreuzblick
 Kreuzkapelle
@@ -7584,16 +8072,15 @@ Nonnengarten
 Nonnenwingert
 Ölberg
 Osterberg
-
-0.916.026.81
-Hornberg
-Hundskopf
-Johannisberg
-Kachelberg
-Kaisergarten
-Kallenberg
-Kapellenberg
-Katzebuckel
+Paterberg
+Paterhof
+Pfaffenberg
+Pfaffenhalde
+Pfaffenkappe
+Pilgerstein
+Rheinberg
+Rheingrafenberg
+Rheinhöhe
 Ritterberg
 Römerberg
 Römersteg
@@ -7605,20 +8092,28 @@ Rotenstein
 Rotes Kreuz
 Rothenberg
 Sand
+(d) Comuni o parti di comuni:
+Abenheim
+Albig
+Alsheim
+128
+
+Agricoltura
+
 Sankt Georgen
 Saukopf
 Sauloch
 Schelmen
 Schildberg
-Schloß
-Schloßberg
-Schloßberg-Schwätzerchen
-Schloßhölle
+Schloss
+Schloss Hammerstein
+Schlossberg
+Schlossberg-Schwätzerchen
+Schlosshölle
 Schneckenberg
 Schönberg
 Schützenhütte
 Schwarzenberg
-Schloß Hammerstein
 Seilgarten
 Silberberg
 Siliusbrunnen
@@ -7633,27 +8128,27 @@ St. Annaberg
 St. Julianenbrunnen
 St. Georgenberg
 St. Jakobsberg
-117
-
-0.916.026.81
-Paterberg
-Paterhof
-Pfaffenberg
-Pfaffenhalde
-Pfaffenkappe
-Pilgerstein
-Rheinberg
-Rheingrafenberg
-Rheinhöhe
+Steig
+Steig-Terassen
+Stein
+Steinberg
+Steingrube
+Tafelstein
+Teufelspfad
+Vogelsang
+Wartberg
 Wingertstor
-Wißberg
-(d) Comuni o parti di comuni:
-Abenheim
-Albig
-Alsheim
+Wissberg
+Zechberg
+Zellerweg am schwarzen
+Herrgott
+
 Alzey
 Appenheim
 Armsheim
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Aspisheim
 Badenheim
 Bechenheim
@@ -7683,21 +8178,15 @@ Dorn-Dürkheim
 Drais
 Dromersheim
 Ebersheim
-118
-
-Agricoltura
-
-Steig
-Steig-Terassen
-Stein
-Steinberg
-Steingrube
-Tafelstein
-Teufelspfad
-Vogelsang
-Wartberg
-Zechberg
-Zellerweg am schwarzen Herrgott
+Eckelsheim
+Eich
+Eimsheim
+Elsheim
+Engelstadt
+Ensheim
+Eppelsheim
+Erbes-Büdesheim
+Esselborn
 Essenheim
 Finthen
 Flomborn
@@ -7707,6 +8196,8 @@ Framersheim
 Freilaubersheim
 Freimersheim
 Frettenheim
+
+0.916.026.81
 Friesenheim
 Fürfeld
 Gabsheim
@@ -7733,18 +8224,15 @@ Harxheim
 Hechtsheim
 Heidesheim
 Heimersheim
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Eckelsheim
-Eich
-Eimsheim
-Elsheim
-Engelstadt
-Ensheim
-Eppelsheim
-Erbes-Büdesheim
-Esselborn
+Heppenheim
+Herrnsheim
+Hessloch
+Hillesheim
+Hohen-Sülzen
+Horchheim
+Horrweiler
+Ingelheim
+Jugenheim
 Kempten
 Kettenheim
 Klein-Winterheim
@@ -7757,6 +8245,9 @@ Lörzweiler
 Ludwigshöhe
 Mainz
 Mauchenheim
+129
+
+0.916.026.81
 Mettenheim
 Mölsheim
 Mommenheim
@@ -7780,23 +8271,16 @@ Offenheim
 Offstein
 Oppenheim
 Osthofen
-
-0.916.026.81
-Heppenheim
-Herrnsheim
-Hessloch
-Hillesheim
-Hohen-Sülzen
-Horchheim
-Horrweiler
-Ingelheim
-Jugenheim
 Partenheim
 Pfaffen-Schwabenheim
 Spiesheim
 Sponsheim
 Sprendlingen
 Stadecken-Elsheim
+1.2.8
+
+Agricoltura
+
 Stein-Bockenheim
 Sulzheim
 Tiefenthal
@@ -7827,21 +8311,11 @@ Wörrstadt
 Zornheim
 Zotzenheim
 
-119
-
-0.916.026.81
-1.2.8
-
-Agricoltura
-
 Regione determinata Pfalz
 
 (a) Sottoregioni:
-Bereich Mittelhaardt Deutsche
-Weinstrasse
-
-Bereich südliche Weinstrasse
-
+Bereich Mittelhaardt Deutsche Weinstrasse
+Bereich Südliche Weinstrasse
 (b) Grosslagen:
 Bischofskreuz
 Feuerberg
@@ -7849,6 +8323,15 @@ Grafenstück
 Guttenberg
 Herrlich
 Hochmess
+Hofstück
+Höllenpfad
+Honigsäckel
+Kloster
+
+130
+
+Liebfrauenberg
+Kobnert
 Königsgarten
 Mandelhöhe
 Mariengarten
@@ -7856,20 +8339,14 @@ Meerspinne
 Ordensgut
 Pfaffengrund
 Rebstöckel
-
-Hofstück
-Höllenpfad
-Honigsäckel
-Kloster
-Liebfrauenberg
-Kobnert
 Schloss Ludwigshöhe
-Schnepfenpflug vom Zellertal
-Schnepfenpflug an der
-Weinstrasse
-Schwarzerde
-Trappenberg
 
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Schnepfenpflug vom Zellertal
+Schnepfenpflug an der Weintrasse
 (c) Einzellagen:
 Abtsberg
 Altenberg
@@ -7892,17 +8369,31 @@ Forst
 Frauenländchen
 Frohnwingert
 Fronhof
-Frühmeß
+Frühmess
 Fuchsloch
 Gässel
-Geißkopf
+Geisskopf
 Gerümpel
 Goldberg
-120
-
+Gottesacker
+Gräfenberg
+Hahnen
+Halde
+Hasen
+Hasenzeile
+Heidegarten
+Heilig Kreuz
+Heiligenberg
+Held
+Herrenberg
+Herrenmorgen
 Herrenpfad
 Herrgottsacker
 Hochbenn
+
+Schwarzerde
+Trappenberg
+
 Hochgericht
 Höhe
 Hohenrain
@@ -7927,23 +8418,8 @@ Klosterstück
 Königswingert
 Kreuz
 Kreuzberg
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Gottesacker
-Gräfenberg
-Hahnen
-Halde
-Hasen
-Hasenzeile
-Heidegarten
-Heilig Kreuz
-Heiligenberg
-Held
-Herrenberg
-Herrenmorgen
+Martinshöhe
+Michelsberg
 Münzberg
 Musikantenbuckel
 Mütterle
@@ -7951,22 +8427,33 @@ Narrenberg
 Neuberg
 Nonnengarten
 Nonnenstück
-Nußbien
-Nußriegel
-Oberschloß
+Nussbien
+Nussriegel
+Oberschloss
 Ölgassel
 Oschelskopf
 Osterberg
 Paradies
 Pfaffenberg
 Reiterpfad
+131
+
+0.916.026.81
 Rittersberg
 Römerbrunnen
-Römerstraße
+Römerstrasse
 Römerweg
-Roßberg
+Rossberg
 Rosenberg
 Rosengarten
+Rosenkranz
+Rosenkränzel
+Roter Berg
+Sauschwänzel
+Schäfergarten
+Schlossberg
+Schlossgarten
+Schwarzes Kreuz
 (d) Comuni o parti di comuni:
 Albersweiler
 Albisheim
@@ -7979,56 +8466,6 @@ Arzheim
 Bad Dürkheim
 Bad Bergzabern
 Barbelroth
-
-Heidegarten
-Heilig Kreuz
-Heiligenberg
-Held
-Herrenberg
-Herrenmorgen
-Herrenpfad
-Herrgottsacker
-Hochbenn
-Hochgericht
-Martinshöhe
-Michelsberg
-Rosenkranz
-Rosenkränzel
-Roter Berg
-Sauschwänzel
-Schäfergarten
-Schloßberg
-Schloßgarten
-Schwarzes Kreuz
-Seligmacher
-Silberberg
-Sonnenberg
-St. Stephan
-Steinacker
-Steingebiß
-Steinkopf
-Stift
-Venusbuckel
-Vogelsang
-Vogelsprung
-Wolfsberg
-Wonneberg
-Zchpeter
-
-Bockenheim
-Bolanden
-Bornheim
-Bubenheim
-Burrweiler
-Colgenstein-Heidesheim
-Dackenheim
-Dammheim
-Deidesheim
-Diedesfeld
-Dierbach
-121
-
-0.916.026.81
 Battenberg
 Bellheim
 Berghausen
@@ -8041,6 +8478,48 @@ Bissersheim
 Bobenheim am Berg
 Böbingen
 Böchingen
+Bockenheim
+Bolanden
+Bornheim
+Bubenheim
+Burrweiler
+Colgenstein-Heidesheim
+Dackenheim
+Dammheim
+132
+
+Agricoltura
+
+Seligmacher
+Silberberg
+Sonnenberg
+St. Stephan
+Steinacker
+Steingebiss
+Steinkopf
+Stift
+Venusbuckel
+Vogelsang
+Vogelsprung
+Wolfsberg
+Wonneberg
+Zchpeter
+
+Deidesheim
+Diedesfeld
+Dierbach
+Dirmstein
+Dörrenbach
+Drusweiler
+Duttweiler
+Edenkoben
+Edesheim
+Einselthum
+Ellerstadt
+Erpolzheim
+Eschbach
+Essingen
+Flemlingen
 Forst
 Frankenthal
 Frankweiler
@@ -8057,6 +8536,9 @@ Gleisweiler
 Gleiszellen-Gleishorbach
 Göcklingen
 Godramstein
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Gommersheim
 Gönnheim
 Gräfenhausen
@@ -8076,27 +8558,25 @@ Hergersweiler
 Herxheim am Berg
 Herxheim bei Landau
 Herxheimweyher
-122
-
-Agricoltura
-
-Dirmstein
-Dörrenbach
-Drusweiler
-Duttweiler
-Edenkoben
-Edesheim
-Einselthum
-Ellerstadt
-Erpolzheim
-Eschbach
-Essingen
-Flemlingen
+Hessheim
+Heuchelheim
+Heuchelheim bei Frankental
+Heuchelheim-Klingen
+Hochdorf-Assenheim
+Hochstadt
+Ilbesheim
+Immesheim
+Impflingen
+Ingenheim
+Insheim
+Kallstadt
+Kandel
 Kapellen
 Kapellen-Drusweiler
 Kapsweyer
 Kindenheim
-Kirchheim an der Weinstrasse
+Kirchheim an der
+Weinstrasse
 Kirchheimbolanden
 Kirrweiler
 Kleinfischlingen
@@ -8106,6 +8586,8 @@ Klingen
 Klingenmünster
 Knittelsheim
 Knöringen
+
+0.916.026.81
 Königsbach an der Weinstrasse
 Lachen/Speyerdorf
 Lachen
@@ -8127,46 +8609,6 @@ Mörzheim
 Mühlheim
 Mühlhofen
 Mussbach an der Weinstrasse
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Hessheim
-Heuchelheim
-Heuchelheim bei Frankental
-Heuchelheim-Klingen
-Hochdorf-Assenheim
-Hochstadt
-Ilbesheim
-Immesheim
-Impflingen
-Ingenheim
-Insheim
-Kallstadt
-Kandel
-Ottersheim/Zellerthal
-Ottersheim
-Pleisweiler
-Pleisweiler-Oberhofen
-Queichheim
-Ranschbach
-Rechtenbach
-Rhodt
-Rittersheim
-Rödersheim-Gronau
-Rohrbach
-Römerberg
-Roschbach
-Ruppertsberg
-Rüssingen
-Sausenheim
-Schwegenheim
-Schweigen
-Schweigen-Rechtenbach
-Schweighofen
-1.2.9
-
 Neuleiningen
 Neustadt an der Weinstrasse
 Niederhorbach
@@ -8180,12 +8622,39 @@ Oberotterbach
 Obersülzen
 Obrigheim
 Offenbach
+Ottersheim/Zellerthal
+Ottersheim
+Pleisweiler
+Pleisweiler-Oberhofen
+Queichheim
+Ranschbach
+Rechtenbach
+Rhodt
+Rittersheim
+Rödersheim-Gronau
+Rohrbach
+Römerberg
+133
+
+0.916.026.81
+Roschbach
+Ruppertsberg
+Rüssingen
+Sausenheim
+Schwegenheim
+Schweigen
+Schweigen-Rechtenbach
+Schweighofen
 Siebeldingen
 Speyerdorf
 St. Johann
 St. Martin
 Steinfeld
 Steinweiler
+1.2.9
+
+Agricoltura
+
 Stetten
 Ungstein
 Venningen
@@ -8205,10 +8674,8 @@ Regione determinata Franken
 (a) Sottoregioni:
 Bereich Bayerischer Bodensee
 Bereich Maindreieck
-
 Bereich Mainviereck
 Bereich Steigerwald
-
 (b) Grosslagen:
 Burgweg
 Ewig Leben
@@ -8218,21 +8685,6 @@ Hofrat
 Honigberg
 Kapellenberg
 Kirchberg
-
-Ölspiel
-Ravensburg
-Renschberg
-Rosstal
-Schild
-Schlossberg
-Schlosstück
-Teufelstor
-123
-
-0.916.026.81
-
-Agricoltura
-
 Markgraf Babenberg
 (c) Einzellagen:
 Abtsberg
@@ -8246,12 +8698,39 @@ Burg Hoheneck
 Centgrafenberg
 Cyriakusberg
 Dabug
+Dachs
+Domherr
+Eselsberg
+134
+
+Ölspiel
+Ravensburg
+Renschberg
+Rosstal
+Schild
+Schlossserg
+Schlossstück
+Teufelstor
+
+Falkenberg
+Feuerstein
+First
+Fischer
+Fürstenberg
+Glatzen
+Harstell
+Heiligenberg
 Heroldsberg
 Herrgottsweg
 Herrrenberg
 Herrschaftsberg
 Himmelberg
 Hofstück
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Hohenbühl
 Höll
 Homburg
@@ -8277,27 +8756,16 @@ Landsknecht
 Langenberg
 Lump
 Mainleite
-
-Dachs
-Domherr
-Eselsberg
-Falkenberg
-Feuerstein
-First
-Fischer
-Fürstenberg
-Glatzen
-Harstell
-Heiligenberg
 Marsberg
 Maustal
 Paradies
+
 Pfaffenberg
 Ratsherr
 Reifenstein
 Rosenberg
 Scharlachberg
-Schloßberg
+Schlossberg
 Schwanleite
 Sommertal
 Sonnenberg
@@ -8324,16 +8792,6 @@ Zehntgaf
 (d) Comuni o parti di comuni:
 Abtswind
 Adelsberg
-
-Bergrheinfeld
-Bergtheim
-
-124
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Adelshofen
 Albertheim
 Albertshofen
@@ -8347,12 +8805,31 @@ Aub
 Aura an der Saale
 Bad Windsheim
 Bamberg
+Bergrheinfeld
+Bergtheim
+Bibergau
+
+Bieberehren
+Bischwind
+Böttigheim
+Breitbach
+Brück
+Buchbrunn
+Bullenheim
+Bürgstadt
+Castell
+Dampfach
+Dettelbach
+Dietersheim
 Dingolshausen
 Donnersdorf
 Dorfprozelten
 Dottenheim
 Düttingsfeld
 Ebelsbach
+135
+
+0.916.026.81
 Eherieder Mühle
 Eibelstadt
 Eichenbühl
@@ -8381,24 +8858,28 @@ Fuchstadt
 Gädheim
 Gaibach
 Gambach
-
-Bibergau
-Bieberehren
-Bischwind
-Böttigheim
-Breitbach
-Brück
-Buchbrunn
-Bullenheim
-Bürgstadt
-Castell
-Dampfach
-Dettelbach
-Dietersheim
+Gerbrunn
+Germünden
+Gerolzhofen
+Gnötzheim
+Gössenheim
+Grettstadt
+Greussenheim
+Greuth
+Grossheubach
+Grosslangheim
+Grossostheim
+Grosswallstadt
+Güntersleben
+Haidt
 Hallburg
 Hammelburg
 Handthal
 Hassfurt
+136
+
+Agricoltura
+
 Hassloch
 Heidingsfeld
 Helmstadt
@@ -8429,26 +8910,26 @@ Karlburg
 Karlstadt
 Karsbach
 Kaubenheim
-125
-
-0.916.026.81
-Gerbrunn
-Germünden
-Gerolzhofen
-Gnötzheim
-Gössenheim
-Grettstadt
-Greussenheim
-Greuth
-Grossheubach
-Grosslangheim
-Grossostheim
-Grosswallstadt
-Güntersleben
-Haidt
+Kemmern
+Kirchschönbach
+Kitzingen
+Kleinheubach
+Kleinlangheim
+Kleinochsenfurt
+Klingenberg
+Knetzgau
+Köhler
+Kolitzheim
+Königsberg in Bayern
+Krassolzheim
+Krautheim
+Kreuzwertheim
 Krum
 Külsheim
 Laudenbach
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Leinach
 Lengfeld
 Lengfurt
@@ -8479,26 +8960,25 @@ Mutzenroth
 Neubrunn
 Neundorf
 Neuses am Berg
-126
-
-Agricoltura
-
-Kemmern
-Kirchschönbach
-Kitzingen
-Kleinheubach
-Kleinlangheim
-Kleinochsenfurt
-Klingenberg
-Knetzgau
-Köhler
-Kolitzheim
-Königsberg in Bayern
-Krassolzheim
-Krautheim
-Kreuzwertheim
+Neusetz
+Nordheim am Main
+Obereisenheim
+Oberhaid
+Oberleinach
+Obernau
+Obernbreit
+Oberntief
+Oberschleichach
+Oberschwappach
+Oberschwarzach
+Obervolkach
+Ochsenfurt
+Ottendorf
+Pflaumheim
 Possenheim
 Prappach
+
+0.916.026.81
 Prichsenstadt
 Prosselsheim
 Ramsthal
@@ -8530,27 +9010,25 @@ Schnepfenbach
 Schonungen
 Schwanfeld
 Schwarzach
+Schwarzenau
+Schweinfurt
+Segnitz
+Seinsheim
+Sickershausen
+Sommerach
+Sommerau
+Sommerhausen
+Staffelbach
+Stammheim
+Steigerwald
+Steinbach
+Stetten
+Sugenheim
+Sulzfeld
+Sulzheim
+137
 
 0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Neusetz
-Nordheim am Main
-Obereisenheim
-Oberhaid
-Oberleinach
-Obernau
-Obernbreit
-Oberntief
-Oberschleichach
-Oberschwappach
-Oberschwarzach
-Obervolkach
-Ochsenfurt
-Ottendorf
-Pflaumheim
-Sulzheim
 Sulzthal
 Tauberrettersheim
 Tauberzell
@@ -8578,23 +9056,10 @@ Volkach
 Waigolshausen
 Waigolsheim
 Walddachsbach
-
-Schwarzenau
-Schweinfurt
-Segnitz
-Seinsheim
-Sickershausen
-Sommerach
-Sommerau
-Sommerhausen
-Staffelbach
-Stammheim
-Steigerwald
-Steinbach
-Stetten
-Sugenheim
-Sulzfeld
 Wasserlos
+
+Agricoltura
+
 Wässerndorf
 Weigenheim
 Weiher
@@ -8623,25 +9088,13 @@ Zell am Main
 Zellingen
 Ziegelanger
 
-127
-
-0.916.026.81
-1.2.10
-
-Agricoltura
-
-Regione determinata Württemberg
-
+1.2.10 Regione determinata Württemberg
 (a) Sottoregioni:
-Bereich Württembergischer
-Bodensee
+Bereich Württembergischer Bodensee
 Bereich Kocher-Jagst-Tauber
 Bereich Oberer Neckar
-
 Bereich Remstal-Stuttgart
-Bereich Württembergisch
-Unterland
-
+Bereich Württembergisch Unterland
 (b) Grosslagen:
 Heuchelberg
 Hohenneuffen
@@ -8653,6 +9106,8 @@ Lindelberg
 Salzberg
 Schalkstein
 
+138
+
 Schozachtal
 Sonnenbühl
 Stautenberg
@@ -8661,6 +9116,10 @@ Tauberberg
 Wartbühl
 Weinsteige
 Wunnenstein
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 (c) Einzellagen:
 Altenberg
@@ -8688,11 +9147,17 @@ Hoher Berg
 Hundsberg
 Jupiterberg
 Kaiserberg
-Katzenbeißer
+Katzenbeisser
 Katzenöhrle
 Kayberg
 Kirchberg
-128
+Klosterberg
+König
+Kriegsberg
+Kupferhalde
+Lämmler
+Lichtenberg
+Liebenberg
 
 Margarete
 Michaelsberg
@@ -8712,8 +9177,8 @@ Schanzreiter
 Schelmenklinge
 Schenkenberg
 Scheuerberg
-Schloßberg
-Schloßsteige
+Schlossberg
+Schlosssteige
 Schmecker
 Schneckenhof
 Sommerberg
@@ -8723,18 +9188,14 @@ Sonntagsberg
 Steinacker
 Steingrube
 Stiftsberg
+Wachtkopf
+Wanne
+Wardtberg
+Wildenberg
+Wohlfahrtsberg
+Wurmberg
+Zweifelsberg
 
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Klosterberg
-König
-Kriegsberg
-Kupferhalde
-Lämmler
-Lichtenberg
-Liebenberg
 (d) Comuni o parti di comuni:
 Abstatt
 Adolzfurt
@@ -8745,6 +9206,19 @@ Aichwald
 Allmersbach
 Aspach
 Asperg
+
+Auenstein
+Baach
+Bad Mergentheim
+Bad Friedrichshall
+Bad Cannstatt
+Beihingen
+Beilstein
+Beinstein
+Belsenberg
+139
+
+0.916.026.81
 Bensingen
 Besigheim
 Beuren
@@ -8775,23 +9249,28 @@ Duttenberg
 Eberstadt
 Eibensbach
 Eichelberg
+Ellhofen
+Elpersheim
+Endersbach
+Ensingen
+Enzweihingen
+Eppingen
+Erdmannhausen
+Erlenbach
+Erligheim
+Ernsbach
+Eschelbach
+Eschenau
+Esslingen
+Fellbach
+Feuerbach
+Flein
+Forchtenberg
+140
 
-Wachtkopf
-Wanne
-Wardtberg
-Wildenberg
-Wohlfahrtsberg
-Wurmberg
-Zweifelsberg
-Auenstein
-Baach
-Bad Mergentheim
-Bad Friedrichshall
-Bad Cannstatt
-Beihingen
-Beilstein
-Beinstein
-Belsenberg
+Agricoltura
+
+Frauenzimmern
 Freiberg am Neckar
 Freudenstein
 Freudenthal
@@ -8822,27 +9301,27 @@ Hebsack
 Hedelfingen
 Heilbronn
 Hertmannsweiler
-129
+Hessigheim
+Heuholz
+Hirschau
+Hof und Lembach
+Hofen
+Hoheneck
+Hohenhaslach
+Hohenstein
+Höpfigheim
+Horkheim
+Horrheim
+Hösslinsülz
+Illingen
+Ilsfeld
+Ingelfingen
+Ingersheim
 
-0.916.026.81
-Ellhofen
-Elpersheim
-Endersbach
-Ensingen
-Enzweihingen
-Eppingen
-Erdmannhausen
-Erlenbach
-Erligheim
-Ernsbach
-Eschelbach
-Eschenau
-Esslingen
-Fellbach
-Feuerbach
-Flein
-Forchtenberg
-Frauenzimmern
+Commercio di prodotti agricoli – Acc. con la CE
+
+Kappishäusern
+Kernen
 Kesselfeld
 Kirchberg
 Kirchheim
@@ -8872,28 +9351,27 @@ Löwenstein
 Ludwigsburg
 Maienfels
 Marbach/Neckar
-130
+Markelsheim
+Markgröningen
+Massenbachhausen
+Maulbronn
+Meimsheim
+Metzingen
+Michelbach am Wald
+Möckmühl
+Mühlacker
+Mühlhausen an der Enz
+Mülhausen
+Mundelsheim
+Münster
+Murr
+Neckarsulm
+Neckarweihingen
 
-Agricoltura
-
-Hessigheim
-Heuholz
-Hirschau
-Hof und Lembach
-Hofen
-Hoheneck
-Hohenhaslach
-Hohenstein
-Höpfigheim
-Horkheim
-Horrheim
-Hösslinsülz
-Illingen
-Ilsfeld
-Ingelfingen
-Ingersheim
-Kappishäusern
-Kernen
+0.916.026.81
+Neckarwestheim
+Neipperg
+Neudenau
 Neuenstadt am Kocher
 Neuenstein
 Neuffen
@@ -8923,28 +9401,28 @@ Pfedelbach
 Poppenweiler
 Ravensburg
 Reinsbronn
+Remshalden
+Reutlingen
+Rielingshausen
+Riet
+Rietenau
+Rohracker
+Rommelshausen
+Rosswag
+Rotenberg
+Rottenburg
+Sachsenheim
+Schluchtern
+Schnait
+Schöntal
+Schorndorf
+141
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-Markelsheim
-Markgröningen
-Massenbachhausen
-Maulbronn
-Meimsheim
-Metzingen
-Michelbach am Wald
-Möckmühl
-Mühlacker
-Mühlhausen an der Enz
-Mülhausen
-Mundelsheim
-Münster
-Murr
-Neckarsulm
-Neckarweihingen
-Neckarwestheim
-Neipperg
-Neudenau
+0.916.026.81
+Schozach
+Schützingen
+Schwabbach
+Schwaigern
 Siebeneich
 Siglingen
 Spielberg
@@ -8968,29 +9446,11 @@ Unterjesingen
 Untersteinbach
 Untertürkheim
 Vaihingen
+
+Agricoltura
+
 Verrenberg
 Vorbachzimmern
-
-0.916.026.81
-Remshalden
-Reutlingen
-Rielingshausen
-Riet
-Rietenau
-Rohracker
-Rommelshausen
-Rosswag
-Rotenberg
-Rottenburg
-Sachsenheim
-Schluchtern
-Schnait
-Schöntal
-Schorndorf
-Schozach
-Schützingen
-Schwabbach
-Schwaigern
 Waiblingen
 Waldbach
 Walheim
@@ -9017,27 +9477,16 @@ Wüstenrot
 Zaberfeld
 Zuffenhausen
 
-131
-
-0.916.026.81
-1.2.11
-
-Agricoltura
-
-Regione determinata Baden
-
+1.2.11 Regione determinata Baden
 (a) Sottoregioni:
-Bereich Badische Bergstrasse
-Kraichgau
+Bereich Badische Bergstrasse Kraichgau
 Bereich Badisches Frankenland
 Bereich Bodensee
 Bereich Breisgau
-
 Bereich Kaiserstuhl
 Bereich Tuniberg
 Bereich Markgräflerland
 Bereich Ortenau
-
 (b) Grosslagen:
 Attilafelsen
 Burg Lichteneck
@@ -9047,25 +9496,29 @@ Fürsteneck
 Hohenberg
 Lorettoberg
 Mannaberg
+142
+
 Rittersberg
 Schloss Rodeck
-
 Schutterlindenberg
 Stiftsberg
 Stiftsberg
 Tauberklinge
 Tauberklinge
 Vogtei Rötteln
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Vogtei Rötteln
 Vulkanfelsen
-Vulkanfelsen
-
 (c) Einzellagen:
 Abtsberg
 Alte Burg
 Altenberg
 Alter Gott
-Baßgeige
+Bassgeige
 Batzenberg
 Betschgräbler
 Bienenberg
@@ -9088,7 +9541,24 @@ Hasenberg
 Henkenberg
 Herrenberg
 Herrenbuck
-132
+Herrenstück
+Hex von Dasenstein
+Himmelreich
+Hochberg
+Hummelberg
+Kaiserberg
+Kapellenberg
+Käsleberg
+Katzenberg
+Kinzigtäler
+Kirchberg
+Klepberg
+Kochberg
+Kreuzhalde
+Kronenbühl
+Kuhberg
+
+Vulkanfelsen
 
 Lasenberg
 Lerchenberg
@@ -9110,35 +9580,13 @@ Roter Berg
 Rotgrund
 Schäf
 Scheibenbuck
-Schloßberg
-Schloßgarten
+Schlossberg
+Schlossgarten
 Silberberg
 Sommerberg
 Sonnenberg
 Sonnenstück
 Sonnhalde
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Herrenstück
-Hex von Dasenstein
-Himmelreich
-Hochberg
-Hummelberg
-Kaiserberg
-Kapellenberg
-Käsleberg
-Katzenberg
-Kinzigtäler
-Kirchberg
-Klepberg
-Kochberg
-Kreuzhalde
-Kronenbühl
-Kuhberg
-
 Sonnhohle
 Sonnhole
 Spiegelberg
@@ -9156,9 +9604,15 @@ Weinhecke
 Winklerberg
 Wolfhag
 
+143
+
+0.916.026.81
+
 (d) Comuni o parti di comuni:
 Achern
 Achkarren
+Altdorf
+Altschweier
 Amoltern
 Auggen
 Bad Bellingen
@@ -9187,9 +9641,30 @@ Binzen
 Bischoffingen
 Blankenhornsberg
 Blansingen
+Bleichheim
+Bodmann
+Bollschweil
+Bombach
+Bottenau
+Bötzingen
+Breisach
+Britzingen
+Broggingen
+Bruchsal
+Buchholz
+Buggingen
+Bühl
+Bühlertal
+144
 
-Altdorf
-Altschweier
+Agricoltura
+
+Burkheim
+Dainbach
+Dattingen
+Denzlingen
+Dertingen
+Diedesheim
 Dielheim
 Diersburg
 Diestelhausen
@@ -9218,29 +9693,29 @@ Erlach
 Ersingen
 Erzingen
 Eschbach
-133
+Eschelbach
+Ettenheim
+Feldberg
+Fessenbach
+Feuerbach
+Fischingen
+Flehingen
+Freiburg
+Friesenheim
+Gailingen
+Gemmingen
+Gengenbach
 
-0.916.026.81
-Bleichheim
-Bodmann
-Bollschweil
-Bombach
-Bottenau
-Bötzingen
-Breisach
-Britzingen
-Broggingen
-Bruchsal
-Buchholz
-Buggingen
-Bühl
-Bühlertal
-Burkheim
-Dainbach
-Dattingen
-Denzlingen
-Dertingen
-Diedesheim
+Commercio di prodotti agricoli – Acc. con la CE
+
+Gerlachsheim
+Gissigheim
+Glottertal
+Gochsheim
+Gottenheim
+Grenzach
+Grossrinderfeld
+Grosssachsen
 Grötzingen
 Grunern
 Hagnau
@@ -9268,30 +9743,29 @@ Höhefeld
 Hohensachsen
 Hohenwettersbach
 Holzen
-134
+Horrenberg
+Hügelheim
+Hugsweier
+Huttingen
+Ihringen
+Immenstaad
+Impfingen
+Istein
+Jechtingen
+Jöhlingen
+Kappelrodeck
+Karlsruhe-Durlach
 
-Agricoltura
-
-Eschelbach
-Ettenheim
-Feldberg
-Fessenbach
-Feuerbach
-Fischingen
-Flehingen
-Freiburg
-Friesenheim
-Gailingen
-Gemmingen
-Gengenbach
-Gerlachsheim
-Gissigheim
-Glottertal
-Gochsheim
-Gottenheim
-Grenzach
-Grossrinderfeld
-Grosssachsen
+0.916.026.81
+Kembach
+Kenzingen
+Kiechlinsbergen
+Kippenhausen
+Kippenheim
+Kirchardt
+Kirchberg
+Kirchhofen
+Kleinkems
 Klepsau
 Klettgau
 Köndringen
@@ -9319,30 +9793,30 @@ Liel
 Lindelbach
 Lipburg
 Lörrach
+Lottstetten
+Lützelsachsen
+Mahlberg
+Malsch
+Mauchen
+Meersburg
+Mengen
+Menzingen
+Merdingen
+Merzhausen
+Michelfeld
+145
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-Horrenberg
-Hügelheim
-Hugsweier
-Huttingen
-Ihringen
-Immenstaad
-Impfingen
-Istein
-Jechtingen
-Jöhlingen
-Kappelrodeck
-Karlsruhe-Durlach
-Kembach
-Kenzingen
-Kiechlinsbergen
-Kippenhausen
-Kippenheim
-Kirchardt
-Kirchberg
-Kirchhofen
-Kleinkems
+0.916.026.81
+Mietersheim
+Mösbach
+Mühlbach
+Mühlhausen
+Müllheim
+Münchweier
+Mundingen
+Münzesheim
+Munzingen
+Nack
 Neckarmühlbach
 Neckarzimmern
 Nesselried
@@ -9369,29 +9843,32 @@ Oberkirch
 Oberlauda
 Oberöwisheim
 Oberrimsingen
+Oberrotweil
+Obersasbach
+Oberschopfheim
+Oberschüpf
+Obertsrot
+Oberuhldingen
+Oberweier
+Odenheim
+Ödsbach
+Offenburg
+Ohlsbach
+146
 
-0.916.026.81
-Lottstetten
-Lützelsachsen
-Mahlberg
-Malsch
-Mauchen
-Meersburg
-Mengen
-Menzingen
-Merdingen
-Merzhausen
-Michelfeld
-Mietersheim
-Mösbach
-Mühlbach
-Mühlhausen
-Müllheim
-Münchweier
-Mundingen
-Münzesheim
-Munzingen
-Nack
+Agricoltura
+
+Opfingen
+Ortenberg
+Östringen
+Ötlingen
+Ottersweier
+Paffenweiler
+Rammersweier
+Rauenberg
+Rechberg
+Rechberg
+Reichenau
 Reichenbach
 Reichholzheim
 Renchen
@@ -9418,31 +9895,33 @@ Schmieheim
 Schriesheim
 Seefelden
 Sexau
-135
+Singen
+Sinsheim
+Sinzheim
+Söllingen
+Stadelhofen
+Staufen
+Steinbach
+Steinenstadt
+Steinsfurt
+Stetten
 
 0.916.026.81
-Oberrotweil
-Obersasbach
-Oberschopfheim
-Oberschüpf
-Obertsrot
-Oberuhldingen
-Oberweier
-Odenheim
-Ödsbach
-Offenburg
-Ohlsbach
-Opfingen
-Ortenberg
-Östringen
-Ötlingen
-Ottersweier
-Paffenweiler
-Rammersweier
-Rauenberg
-Rechberg
-Rechberg
-Reichenau
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Stettfeld
+Sulz
+Sulzbach
+Sulzburg
+Sulzfeld
+Tairnbach
+Tannenkirch
+Tauberbischofsheim
+Tiefenbach
+Tiengen
+Tiergarten
+Tunsel
 Tutschfelden
 Überlingen
 Ubstadt
@@ -9457,42 +9936,13 @@ Wagenstadt
 Waldangelloch
 Waldulm
 Wallburg
+
 Waltershofen
 Walzbachtal
 Wasenweiler
 Weiher
 Weil
 Weiler
-(e) Altre:
-Affental/Affentaler
-Badisch Rotgold
-
-136
-
-Agricoltura
-
-Singen
-Sinsheim
-Sinzheim
-Söllingen
-Stadelhofen
-Staufen
-Steinbach
-Steinenstadt
-Steinsfurt
-Stetten
-Stettfeld
-Sulz
-Sulzbach
-Sulzburg
-Sulzfeld
-Tairnbach
-Tannenkirch
-Tauberbischofsheim
-Tiefenbach
-Tiengen
-Tiergarten
-Tunsel
 Weingarten
 Weinheim
 Weisenbach
@@ -9513,31 +9963,27 @@ Zeutern
 Zungweier
 Zunzingen
 
+(e) Altre:
+Affental/Affentaler
+Badisch Rotgold
 Ehrentrudis
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-1.2.12
-
-Regione determinata Saale-Unstrut
-
+1.2.12 Regione determinata Saale-Unstrut
 (a) Sottoregioni:
-Bereich Schloß Neuenburg
-
+Bereich Schloss Neuenburg
 Bereich Thüringen
-
 (b) Grosslagen:
 Blütengrund
 Göttersitz
-
 Kelterberg
 Schweigenberg
-
 (c) Einzellagen:
 Hahnenberg
 Mühlberg
+Rappental
+
+147
+
+0.916.026.81
 (d) Comuni o parti di comuni:
 Bad Sulza
 Bad Kösen
@@ -9548,21 +9994,9 @@ Eulau
 Freyburg
 Gleina
 Goseck
-Großheringen
-Großjena
+Grossheringen
+Grossjena
 Gröst
-Nebra
-Neugönna
-Reinsdorf
-Rollsdorf
-Roßbach
-Schleberoda
-Schulpforte
-Seeburg
-1.2.13
-
-Rappental
-
 Höhnstedt
 Jena
 Kaatschen
@@ -9571,68 +10005,67 @@ Karsdorf
 Kirchscheidungen
 Klosterhäseler
 Langenbogen
+
+Agricoltura
+
 Laucha
 Löbaschütz
 Müncheroda
 Naumburg
+Nebra
+Neugönna
+Reinsdorf
+Rollsdorf
+Rossbach
+Schleberoda
+Schulpforte
+Seeburg
 Spielberg
 Steigra
 Vitzenburg
 Weischütz
-Weißenfels
+Weissenfels
 Werder/Havel
 Zeuchfeld
 Zscheiplitz
 
-Regione determinata Sachsen
-
+1.2.13 Regione determinata Sachsen
 (a) Sottoregioni:
 Bereich Dresden
 Bereich Elstertal
-
-Bereich Meißen
-
 (b) Grosslagen:
 Elbhänge
-Lößnitz
-
-Schloßweinberg
+Lössnitz
+Schlossweinberg
 Spaargebirge
-
 (c) Einzellagen:
 Kapitelberg
-
 Heinrichsburg
-
 (d) Comuni o parti di comuni:
 Belgern
 Jessen
 Kleindröben
+Meissen
+Merbitz
+Ostritz
+Pesterwitz
+1.2.14 Altre indicazioni
+Liebfraumilch
+Liebfrauenmilch
+148
 
 Pillnitz
 Proschwitz
 Radebeul
-137
-
-0.916.026.81
-Meißen
-Merbitz
-Ostritz
-Pesterwitz
-1.2.14
-
 Schlieben
-Seußlitz
+Seusslitz
 Weinböhla
 
-Altre indicazioni
-Liebfraumilch
+Commercio di prodotti agricoli – Acc. con la CE
 
 2
 
-Agricoltura
-
-Liebfrauenmilch
+0.916.026.81
 
 Vini da tavola recanti un’indicazione geografica
 
@@ -9671,16 +10104,10 @@ Qualitätswein mit Prädikat/Q.b.A.m.Pr./Prädikatswein
 Schillerwein
 Spätlese
 Trockenbeerenauslese
-138
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
 Weissherbst
 Winzersekt
 
-139
+149
 
 0.916.026.81
 
@@ -9700,10 +10127,7 @@ Nomi delle regioni determinate
 
 Regioni Alsace ed Est
 
-1.1.1.1
-
-Denominazioni d’origine controllate
-
+1.1.1.1 Denominazioni d’origine controllate
 Alsace
 Alsace, seguito dal nome di una
 località:
@@ -9717,7 +10141,7 @@ località:
 – Florimont
 – Frankstein
 – Froehn
-– Furstentum
+– Fuerstentum
 – Geisberg
 – Gloeckelberg
 – Goldert
@@ -9731,7 +10155,19 @@ località:
 – Kitterlé
 – Mambourg
 – Mandelberg
-1.1.1.2
+1.1.1.2 Vini delimitati di qualità superiore
+Côtes de Toul
+Moselle
+1.1.2
+
+Regione Champagne
+
+1.1.2.1 Denominazioni d’origine controllate
+Champagne
+Coteaux Champenois
+Riceys
+
+150
 
 – Marckrain
 – Moenchberg
@@ -9760,37 +10196,15 @@ località:
 – Zinnkoepflé
 – Zotzenberg
 
-Vini delimitati di qualità superiore
-
-Côtes de Toul
-
-Moselle
-
-1.1.2
-
-Regione Champagne
-
-1.1.2.1
-
-Denominazioni d’origine controllate
-
-Champagne
-Coteaux Champenois
-
-140
-
-Riceys
-
-Commercio di prodotti agricoli - Acc. con la CE
+Commercio di prodotti agricoli – Acc. con la CE
 
 1.1.3
 
+0.916.026.81
+
 Regione Bourgogne
 
-1.1.3.1
-
-Denominazioni d’origine controllate
-
+1.1.3.1 Denominazioni d’origine controllate
 Aloxe-Corton
 Auxey-Duresses
 Auxey-Duresses Côte de Beaune
@@ -9835,10 +10249,8 @@ comune d’origine:
 – Saint-Vérand
 – Salles
 – Vaux
+
 – Vauxrenard
-
-0.916.026.81
-
 – Villié Morgon
 Beaujolais-Villages
 Beaune
@@ -9848,24 +10260,26 @@ Blagny Côte de Beaune
 Bonnes Mares
 Bourgogne
 Bourgogne Aligoté
-Bourgogne o Bourgogne Clairet, seguito
-o no dal nome della sottoregione:
+Bourgogne o Bourgogne Clairet,
+seguito o no dal nome della
+sottoregione:
 – Côte Chalonnaise
 – Côtes d’Auxerre
 – Hautes-Côtes de Beaune
 – Hautes-Côtes de Nuits
 – Vézélay
-Bourgogne o Bourgogne Clairet, seguito
-o no dal nome del comune d’origine:
+Bourgogne o Bourgogne Clairet,
+seguito o no dal nome del comune
+d’origine:
 – Chitry
 – Coulanges-la-Vineuse
 – Epineuil
 – Irancy
-Bourgogne o Bourgogne Clairet, seguito
-o no dai nomi:
+Bourgogne o Bourgogne Clairet,
+seguito o no dai nomi:
 – Côte Saint-Jacques
 – En Montre-Cul
--– La Chapelle Notre-Dame
+– La Chapelle Notre-Dame
 – Le Chapitre
 – Montrecul
 – Montre-cul
@@ -9880,13 +10294,13 @@ Chablis, seguito o no dalla dicitura
 – Grenouilles
 – Preuses
 – Valmur
+151
+
+0.916.026.81
 – Vaudésir
 Chablis, seguito o no dalla dicitura
 «Climat d’origine» o da una delle
 seguenti indicazioni:
-141
-
-0.916.026.81
 – Mont de Milieu
 – Montée de Tonnerre
 – Chapelot
@@ -9930,14 +10344,15 @@ Chambertin
 Chambertin Clos de Bèze
 Chambolle-Musigny
 Chapelle-Chambertin
-Charlemagne
-Charmes-Chambertin
-Chassagne-Montrachet
-Chassagne-Montrachet Côte de
-142
+152
 
 Agricoltura
 
+Charlemagne
+Charmes-Chambertin
+Chassagne-Montrachet
+Chassagne-Montrachet
+Côte de Beaune
 Chenas
 Chevalier-Montrachet
 Chiroubles
@@ -9980,15 +10395,15 @@ d’origine:
 – Bussières
 – Chaintres
 – Chânes
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 – Chardonnay
 – Charnay-lès-Mâcon
 – Chasselas
 – Chevagny-lès-Chevrières
 – Clessé
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Beaune
+– Crèches-sur-Saône
 – Cruzilles
 – Davayé
 – Fuissé
@@ -10030,15 +10445,15 @@ seguenti indicazioni:
 Maranges Côte de Beaune
 Marsannay
 Mazis-Chambertin
+
+0.916.026.81
 Mazoyères-Chambertin
 Mercurey
 Meursault
 Meursault Côte de Beaune
 Montagny
-
-0.916.026.81
-
-– Crèches-sur-Saône
+Monthélie
+Monthélie Côte de Beaune
 Montrachet
 Morey-Saint-Denis
 Morgon
@@ -10048,8 +10463,8 @@ Nuits
 Nuits-Saint-Georges
 Pernand-Vergelesses
 Pernand-Vergelesses Côte de Beaune
-Petit Chablis, seguito o no dal nome del
-comune d’origine:
+Petit Chablis, seguito o no dal nome
+del comune d’origine:
 – Beine
 – Béru
 – Chablis
@@ -10079,29 +10494,26 @@ Richebourg
 Romanée (La)
 Romanée Conti
 Romanée Saint-Vivant
+153
+
+0.916.026.81
 Ruchottes-Chambertin
 Rully
 Saint-Amour
 Saint-Aubin
 Saint-Aubin Côte de Beaune
 Saint-Romain
-143
-
-0.916.026.81
-Monthélie
-Monthélie Côte de Beaune
+Saint-Romain Côte de Beaune
+Saint-Véran
 Santenay
 Santenay Côte de Beaune
+
+Agricoltura
+
 Savigny
 Savigny Côte de Beaune
 Savigny-lès-Beaune
 Savigny-lès-Beaune Côte de Beaune
-1.1.3.2
-
-Agricoltura
-
-Saint-Romain Côte de Beaune
-Saint-Véran
 Tâche (La)
 Vin Fin de la Côte de Nuits
 Volnay
@@ -10109,20 +10521,14 @@ Volnay Santenots
 Vosne-Romanée
 Vougeot
 
-Vini delimitati di qualità superiore
-
+1.1.3.2 Vini delimitati di qualità superiore
 Côtes du Forez
-
 Saint Bris
-
 1.1.4
 
 Regioni Jura e Savoia
 
-1.1.4.1
-
-Denominazioni d’origine controllate
-
+1.1.4.1 Denominazioni d’origine controllate
 Arbois
 Arbois Pupillin
 Château Châlon
@@ -10132,14 +10538,12 @@ Crépy
 Jura
 L’Etoile
 Macvin du Jura
-Savoie, seguito dalle indicazioni :
+Savoie, seguito dalle indicazioni:
 – Abymes
 – Apremont
 – Arbin
 – Ayze
-– Bergeron
 – Chautagne
-1.1.4.2
 
 – Chignin
 – Chignin Bergeron
@@ -10157,46 +10561,43 @@ Savoie, seguito dalle indicazioni :
 – Saint-Jeoire Prieuré
 Seyssel
 
-Vini delimitati di qualità superiore
-
+1.1.4.2 Vini delimitati di qualità superiore
 Bugey
 Bugey, seguito dal nome di un «cru»:
 – Anglefort
 – Arbignieu
 – Cerdon
 – Chanay
-– Lagnieu
 
+154
+
+– Lagnieu
 – Machuraz
 – Manicle
 – Montagnieu
-– Montagnieu
 – Virieu-le-Grand
-– Virieu-le-Grand
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 1.1.5
 
 Regione Côtes du Rhône
 
-1.1.5.1
-
-Denominazioni d’origine controllate
-
+1.1.5.1 Denominazioni d’origine controllate
 Beaumes-de-Venise
 Château Grillet
 Châteauneuf-du-Pape
 Châtillon-en-Diois
-144
-
+Condrieu
+Cornas
 Côte Rôtie
 Coteaux de Die
 Coteaux de Pierrevert
 Coteaux du Tricastin
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Condrieu
-Cornas
+Côtes du Lubéron
+Côtes du Rhône
 Côtes du Rhône Villages
 Côtes du Rhône Villages, seguito dal
 nome del comune d’origine:
@@ -10207,18 +10608,13 @@ nome del comune d’origine:
 – Rasteau
 – Roaix
 – Rochegude
+
 – Rousset-les-Vignes
 – Sablet
 – Saint-Gervais
 – Saint-Maurice sur Eygues
 – Saint-Pantaléon-les-Vignes
 – Séguret
-1.1.5.2
-
-0.916.026.81
-
-Côtes du Lubéron
-Côtes du Rhône
 – Valréas
 – Vinsobres
 – Visan
@@ -10236,24 +10632,17 @@ Saint-Péray
 Tavel
 Vacqueyras
 
-Vini delimitati di qualità superiore
-
+1.1.5.2 Vini delimitati di qualità superiore
 Côtes du Vivarais
-Côtes du Vivarais, seguito dal nome
-di un «cru»:
-
+Côtes du Vivarais, seguito dal nome di un «cru»:
 – Orgnac-l’Aven
 – Saint-Montant
 – Saint-Remèze
-
 1.1.6
 
 Regioni Provence e Corse
 
-1.1.6.1
-
-Denominazioni d’origine controllate
-
+1.1.6.1 Denominazioni d’origine controllate
 Ajaccio
 Bandol
 Bellet
@@ -10274,14 +10663,17 @@ Palette
 Patrimonio
 Provence
 
+155
+
+0.916.026.81
+
 1.1.7
+
+Agricoltura
 
 Regione Languedoc-Roussillon
 
-1.1.7.1
-
-Denominazioni d’origine controllate
-
+1.1.7.1 Denominazioni d’origine controllate
 Banyuls
 Bellegarde
 Collioure
@@ -10290,7 +10682,9 @@ Costières de Nîmes
 Coteaux du Languedoc
 Coteaux du Languedoc Picpoul de
 Pinet
-
+Coteaux du Languedoc, seguito o no
+da una delle seguenti
+denominazioni:
 – Cabrières
 – Coteaux de La Méjanelle
 – Coteaux de Saint-Christol
@@ -10299,11 +10693,8 @@ Pinet
 – La Méjanelle
 – Montpeyroux
 – Pic-Saint-Loup
-145
-
-0.916.026.81
-Coteaux du Languedoc, seguito o no
-da una delle seguenti denominazioni:
+– Quatourze
+– Saint-Christol
 – Saint-Drézéry
 – Saint-Georges-d’Orques
 – Saint-Saturnin
@@ -10312,24 +10703,18 @@ Côtes du Roussillon
 Côtes du Roussillon Villages
 Côtes du Roussillon Villages
 Caramany
-Côtes du Roussillon Villages Latour
-de France
+Côtes du Roussillon Villages
+Latour de France
+
 Côtes du Roussillon Villages
 Lesquerde
-Côtes du Roussillon Villages
-Tautavel
+Côtes du Roussillon Villages Tautavel
 Faugères
 Fitou
 Frontignan
 Languedoc, seguito o no dal nome
 del comune d’origine:
 – Adissan
-1.1.7.2
-
-Agricoltura
-
-– Quatourze
-– Saint-Christol
 – Aspiran
 – Le Bosc
 – Cabrières
@@ -10350,28 +10735,29 @@ Rivesaltes
 Roussillon
 Saint-Chinian
 
-Vini delimitati di qualità superiore
-
+1.1.7.2 Vini delimitati di qualità superiore
 Cabardès
 Côtes du Cabardès et de l’Orbiel
-
 Côtes de la Malepère
 Côtes de Millau
-
 1.1.8
 
 Regione Sud-ovest
 
-1.1.8.1
-
-Denominazioni d’origine controllate
-
+1.1.8.1 Denominazioni d’origine controllate
 Béarn
 Béarn-Bellocq
 Bergerac
+156
+
 Buzet
 Cahors
 Côtes de Bergerac
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Côtes de Duras
 Côtes du Frontonnais
 Côtes du Frontonnais Fronton
@@ -10379,17 +10765,10 @@ Côtes du FrontonnaisVillaudric
 Côtes du Marmandais
 Côtes de Montravel
 Floc de Gascogne
-1.1.8.2
-
-Vini delimitati di qualità superiore
-
-Côtes de Brulhois
-Côtes de Saint-Mont
-146
-
 Gaillac
 Gaillac Premières Côtes
 Haut-Montravel
+
 Irouléguy
 Jurançon
 Madiran
@@ -10400,24 +10779,21 @@ Pacherenc du Vic-Bilh
 Pécharmant
 Rosette
 Saussignac
-Estaing
-Fel
 
-Commercio di prodotti agricoli - Acc. con la CE
-
+1.1.8.2 Vini delimitati di qualità superiore
+Côtes de Brulhois
+Côtes de Saint-Mont
 Tursan
 Entraygues
-
-Lavilledieu
-
 1.1.9
+
+Estaing
+Fel
+Lavilledieu
 
 Regione Bordeaux
 
-1.1.9.1
-
-Denominazioni d’origine controllate
-
+1.1.9.1 Denominazioni d’origine controllate
 Barsac
 Blaye
 Bordeaux
@@ -10446,6 +10822,7 @@ Loupiac
 Lussac Saint-Emilion
 Margaux
 Médoc
+
 Montagne Saint-Emilion
 Moulis
 Moulis-en-Médoc
@@ -10460,9 +10837,7 @@ seguito dal nome del comune
 d’origine:
 – Bassens
 – Baurech
-
-0.916.026.81
-
+– Béguey
 – Bouliac
 – Cadillac
 – Cambes
@@ -10476,6 +10851,9 @@ d’origine:
 – Donzac
 – Floirac
 – Gabarnac
+157
+
+0.916.026.81
 – Haux
 – Latresne
 – Langoiran
@@ -10491,6 +10869,10 @@ d’origine:
 – Saint-Caprais-de-Bordeaux
 – Saint-Eulalie
 – Saint-Germain-de-Graves
+1.1.10
+
+Agricoltura
+
 – Saint-Maixant
 – Semens
 – Tabanac
@@ -10505,14 +10887,6 @@ Sainte-Foy Bordeaux
 Saint-Georges Saint-Emilion
 Saint-Julien
 Sauternes
-147
-
-0.916.026.81
-
-Agricoltura
-
-– Béguey
-1.1.10
 
 Regione Val de Loire
 
@@ -10546,9 +10920,10 @@ Loire
 Menetou Salon, seguito o no dal
 nome del comune d’origine:
 – Aubinges
+158
+
 – Menetou-Salon
 – Morogues
-
 – Parassy
 – Pigny
 – Quantilly
@@ -10576,8 +10951,14 @@ Savennières-Roche-aux-Moines
 Touraine
 Touraine Azay-le-Rideau
 Touraine Amboise
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Touraine Mesland
 Val de Loire
+
 Vouvray
 
 1.1.10.2 Vini delimitati di qualità superiore
@@ -10591,9 +10972,11 @@ nome del comune d’origine:
 – Châteaugay
 – Corent
 – Madargues
-148
+Fiefs-Vendéens, seguito
+obbligato- riamente da uno dei
+seguenti nomi:
+1.1.11
 
-riamente da uno dei seguenti nomi:
 – Brem
 – Mareuil
 – Pissotte
@@ -10603,13 +10986,6 @@ Haut Poitou
 Orléanais
 Saint-Pourçain
 Thouarsais
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Fiefs-Vendéens, seguito obbligato1.1.11
-
-0.916.026.81
-
 Valençay
 
 Regione Cognac
@@ -10633,7 +11009,8 @@ Vin de pays d’Argens
 Vin de pays de l’Ariège
 Vin de pays de l’Aude
 Vin de pays de l’Aveyron
-Vin de pays des Balmes dauphinoses
+Vin de pays des Balmes
+dauphinoises
 Vin de pays de la Bénovie
 Vin de pays du Bérange
 Vin de pays de Bessan
@@ -10641,55 +11018,70 @@ Vin de pays de Bigorre
 Vin de pays des Bouches du Rhône
 Vin de pays du Bourbonnais
 Vin de pays de Cassan
+
 Vin de pays Catalans
 Vin de pays de Caux
 Vin de pays de Cessenon
 Vin de pays des Cévennes
-Vin de pays des Cévennes «Mont
-Bouquet»
+Vin de pays des Cévennes
+«Mont Bouquet»
 Vin de pays Charentais
 Vin de pays Charentais «Ile de Ré»
 Vin de pays Charentais «SaintSornin»
 Vin de pays de la Charente
 Vin de pays des CharentesMaritimes
 Vin de pays du Cher
-Vin de pays de la cité de Carcassone
+Vin de pays de la cité de
+Carcassonne
 Vin de pays des collines de la Moure
-Vin de pays des collines rhodanienes
+Vin de pays des collines
+rhodaniennes
 Vin de pays du comté de Grignan
-
+Vin de pays du comté tolosan
 Vin de pays des comtés rhodaniens
 Vin de pays de Corrèze
+159
+
+0.916.026.81
 Vin de pays de la Côte Vermeille
 Vin de pays des coteaux charitois
 Vin de pays des coteaux d’Enserune
 Vin de pays des coteaux de Besilles
 Vin de pays des coteaux de Cèze
 Vin de pays des coteaux de Coiffy
-Vin de pays des coteaux de Foncaude
+Vin de pays des coteaux de
+Foncaude
 Vin de pays des coteaux de Glanes
-Vin de pays des coteaux de l’Ardèche
+Vin de pays des coteaux de
+l’Ardèche
 Vin de pays des coteaux de l’Auxois
-Vin de pays des coteaux de la Cabrerisse
+Vin de pays des coteaux de la
+Cabrerisse
 Vin de pays des coteaux de Laurens
-Vin de pays des coteaux de Miramont
+Vin de pays des coteaux de
+Miramont
 Vin de pays des coteaux de Murviel
-Vin de pays des coteaux de Narbonne
+Vin de pays des coteaux de
+Narbonne
 Vin de pays des coteaux de Peyriac
-Vin de pays des coteaux des Baronnies
-Vin de pays des coteaux des Fenouillèdes
-Vin de pays des coteaux du Cher et de
-l’Arnon
-Vin de pays des coteaux du Grésivaudan
+Vin de pays des coteaux des
+Baronnies
+Vin de pays des coteaux des
+Fenouillèdes
+Vin de pays des coteaux du Cher et
+de l’Arnon
+Vin de pays des coteaux du
+Grésivaudan
 Vin de pays des coteaux du Libron
 Vin de pays des coteaux du Littoral
 audois
-Vin de pays des coteaux du Pont du Gard
+Vin de pays des coteaux du Pont du
+Gard
 Vin de pays des coteaux du Quercy
 Vin de pays des coteaux du Salagou
 Vin de pays des coteaux du Verdon
-Vin de pays des coteaux et terrasses de
-Montauban
+Vin de pays des coteaux et terrasses
+de Montauban
 Vin de pays des côtes catalanes
 Vin de pays des côtes de Gascogne
 Vin de pays des côtes de Lastours
@@ -10698,10 +11090,10 @@ Vin de pays des côtes de Pérignan
 Vin de pays des côtes de Prouilhe
 Vin de pays des côtes de Thau
 Vin de pays des côtes de Thongue
-149
+160
 
-0.916.026.81
-Vin de pays du comté tolosan
+Agricoltura
+
 Vin de pays des côtes du Brian
 Vin de pays des côtes de Ceressou
 Vin de pays des côtes du Condomois
@@ -10725,8 +11117,8 @@ Vin de pays de la Haute-Garonne
 Vin de pays de la Haute-Marne
 Vin de pays des Hautes-Pyrénées
 Vin de pays d’Hauterive
-Vin de pays d’Hauterive «Val
-d’Orbieu»
+Vin de pays d’Hauterive
+«Val d’Orbieu»
 Vin de pays d’Hauterive «Coteaux
 du Termenès»
 Vin de pays d’Hauterive «Côtes de
@@ -10748,10 +11140,11 @@ Vin de pays du jardin de la France
 «Marches de Bretagne»
 Vin de pays du jardin de la France
 «Pays de Retz»
-150
+Vin de pays des Landes
 
-Agricoltura
+Commercio di prodotti agricoli – Acc. con la CE
 
+Vin de pays de Loire-Atlantique
 Vin de pays du Loir et Cher
 Vin de pays du Loiret
 Vin de pays du Lot
@@ -10767,27 +11160,32 @@ Vin de pays d’Oc
 Vin de pays du Périgord
 Vin de pays de la Petite Crau
 Vin de pays de Pézenas
-Vin de pays de la principauté d’Orange
+Vin de pays de la principauté
+d’Orange
 Vin de pays du Puy de Dôme
-Vin de pays des Pyrénées-Atlantiques
+Vin de pays des PyrénéesAtlantiques
 Vin de pays des Pyrénées-Orientales
-Vin de pays des Sables du golfe du Lion
+Vin de pays des Sables du golfe du
+Lion
 Vin de pays de Saint-Sardos
-Vin de pays de Sainte Marie la Blanche
+Vin de pays de Sainte Marie la
+Blanche
 Vin de pays de Saône et Loire
 Vin de pays de la Sarthe
+
+0.916.026.81
 Vin de pays de Seine et Marne
 Vin de pays du Tarn
 Vin de pays du Tarn et Garonne
 Vin de pays des Terroirs landais
 Vin de pays des Terroirs landais
 «Coteaux de Chalosse»
-Vin de pays des Terroirs landais «Côtes
-de l’Adour»
-Vin de pays des Terroirs landais «sables
-fauves»
-Vin de pays des Terroirs landais «sables
-de l’océan»
+Vin de pays des Terroirs landais
+«Côtes de l’Adour»
+Vin de pays des Terroirs landais
+«sables fauves»
+Vin de pays des Terroirs landais
+«sables de l’océan»
 Vin de pays de Thézac-Perricard
 Vin de pays du Torgan
 Vin de pays d’Urfé
@@ -10798,18 +11196,11 @@ Vin de pays de la vallée du Paradis
 Vin de pays des vals d’Agly
 Vin de pays du Var
 Vin de pays du Vaucluse
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Vin de pays des Landes
-Vin de pays de Loire-Atlantique
-Vin de pays de la Vicomté d’Aumelas
-Vin de pays de la Vienne
-
-0.916.026.81
-
 Vin de pays de la Vaunage
 Vin de pays de la Vendée
+Vin de pays de la Vicomté
+d’Aumelas
+Vin de pays de la Vienne
 Vin de pays de la Vistrenque
 Vin de pays de l’Yonne
 
@@ -10820,16 +11211,20 @@ Premier cru
 Premier cru classé
 1er grand cru classé
 Premier grand cru classé
-2 è cru classé
+2è cru classé
 Deuxième cru classé
 Appellation contrôlée/A.C.
 Appellation d’origine/A.O.
-Appellation d’origine contrôlée/
-A.O.C.
+Appellation d’origine contrôlée/A.O.C.
 Clos
 Cru
-
 Cru artisan
+161
+
+0.916.026.81
+
+Agricoltura
+
 Cru bourgeois
 Cru classé
 Edelzwicker
@@ -10840,21 +11235,14 @@ Sélection de grains nobles
 Vendange tardive
 Vin de paille
 Vin de pays
-Vin délimité de qualité supérieure/
-V.D.Q.S.
-
-151
-
-0.916.026.81
-
-Agricoltura
+Vin délimité de qualité supérieure/V.D.Q.S.
 
 III. Vini originari del Regno di Spagna
 A. Indicazioni geografiche
 1
 
-Vini di qualità prodotti in regioni determinate (’Vino de calidad
-producido en region determinada’)
+Vini di qualità prodotti in regioni determinate
+(«Vino de calidad producido en region determinada»)
 
 1.1
 
@@ -10873,20 +11261,21 @@ Campo de Borja
 Cariñena
 Cava
 Chacolí de Bizkaia-Bizkaiko
-Txakolina
+Txakolína
 Chacoli de Getaria-Getariako
-Txakolina
+Txakolína
 Cigales
 Conca de Barbera
 Condado de Huelva
 Costers del Segre
 Hierro
-Jerez / Xérès / Sherry
+Jerez/Xérès/Sherry
 Jumilla
 Lanzarote
 Madrid
 Malaga
 Mancha
+162
 
 Manzanilla-Sanlúcar de Barrameda
 Méntrida
@@ -10915,6 +11304,10 @@ Valle de la Orotava
 Ycoden-Daute-Isora
 Yecla
 
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 1.2
 
 Nomi delle sottoregioni e dei comuni
@@ -10934,34 +11327,27 @@ Regione determinata Alella
 Alella
 Argentona
 Cabrils
-152
+Martorelles
+Masnou
+Mongat
+Montornés del Vallès
+Orrius
+Premià de Dalt
+1.2.3
 
 Granadilla de Abona
 Villa de Arico
 Fasnia
 
-Martorelles
-Masnou
-Mongat
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Montornés del Vallès
-Orrius
-Premìa de Dalt
-Premìa de Mar
+Premià de Mar
 Roca del vallès
 San Fost de Campcentelles
-1.2.3
-
 Santa Maria de Martorelles
 Teia
 Tiana
 Vallromanes
 Vilassar de Dalt
-Villanova del Vallés
+Villanova del Vallès
 
 Regione determinata Alicante
 
@@ -11002,10 +11388,10 @@ Calpe
 Castell de Castells
 Denia
 Gata de Gorgos
+
 Jalón
 Lliber
 Miraflor
-
 Murla
 Ondara
 Orba
@@ -11014,100 +11400,18 @@ Pedreguer
 Sagra
 Sanet y Negrals
 Senija
+
+163
+
+0.916.026.81
 Setla y Mirarrosa
 Teulada
 Tormos
-Vall de Laguart
-Vergel
-Xabia
-
 1.2.4
 
-Regione determinata Almansa
-
-Alpera
-Almansa
-Bonete
-Chinchilla de Monte-Aragón
-Corral-Rubio
-1.2.5
-
-Higueruela
-Hoya Gonzalo
-Pétrola
-Villar de Chinchilla
-
-Regione determinata Ampurdán-Costa Brava
-
-Agullana
-Aviñonet de Puigventós
-
-Cabanes
-Cadaqués
-153
-
-0.916.026.81
-Boadella
-Capmany
-Colera
-Darnius
-Espolla
-Figueres
-Garriguella
-Jonquera
-Llançà
-Llers
-Masarach
-Mollet de Perelada
-Palau-Sabardera
 Pau
 Pedret i Marsà
 Perelada
-1.2.6
-
-Calasparra
-Caravaca
-Moratalla
-Lorca
-Regione determinata Calatayud
-
-Abanto
-Acered
-Alarba
-Alhama de Aragón
-154
-
-Sancellas
-Santa Eugenia
-
-Regione determinata Bullas
-
-Bullas
-Cehegín
-Mula
-Ricote
-1.2.9
-
-Fresnedo
-Molinaseca
-Noceda
-Ponferrada
-Priaranza
-Puente de Domingo Flórez
-Sancedo
-Toral de los Vados
-Vega de Espinareda
-Villadecanes
-Villafranca del Bierzo
-
-Regione determinata Binissalem-Mallorca
-
-Binissalem
-Consell
-Santa María del Camí
-1.2.8
-
-Cantallops
 Pont de Molins
 Port-Bou
 Port de la Selva
@@ -11137,18 +11441,103 @@ Castropodame
 Congosto
 Corullón
 Cubillos del Sil
-1.2.7
+
+164
+
+Higueruela
+Hoya Gonzalo
+Pétrola
+Villar de Chinchilla
+
+Regione determinata Ampurdán-Costa Brava
+
+Agullana
+Aviñonet de Puigventós
+Boadella
+Cabanes
+Cadaqués
+Cantallops
+Capmany
+Colera
+Darnius
+Espolla
+Figueres
+Garriguella
+Jonquera
+Llançà
+Llers
+Masarach
+Mollet de Perelada
+Palau-Sabardera
+1.2.6
+
+Vall de Laguart
+Vergel
+Xabia
+
+Regione determinata Almansa
+
+Alpera
+Almansa
+Bonete
+Chinchilla de Monte-Aragón
+Corral-Rubio
+1.2.5
 
 Agricoltura
 
+Fresnedo
+Molinaseca
+Noceda
+Ponferrada
+Priaranza
+Puente de Domingo Flórez
+Sancedo
+Toral de los Vados
+Vega de Espinareda
+Villadecanes
+Villafranca del Bierzo
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+1.2.7
+
+Regione determinata Binissalem-Mallorca
+
+Binissalem
+Consell
+Santa María del Camí
+Sancellas
+Santa Eugenia
+1.2.8
+
+Regione determinata Bullas
+
+Bullas
+Cehegín
+Mula
+Ricote
+1.2.9
+
+Calasparra
+Caravaca
+Moratalla
+Lorca
+
+Regione determinata Calatayud
+
+Abanto
+Acered
+Alarba
+Alhama de Aragón
+Aniñón
 Ateca
 Belmonte de Gracián
 Bubierca
 Calatayud
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Aniñón
+Cárenas
 Castejón de Alarba
 Castejón de las Armas
 Cervera de la Cañada
@@ -11159,52 +11548,12 @@ Godojos
 Ibdes
 Maluenda
 Mara
+
 Miedes
 Monterde
 Montón
 Morata de Jiloca
 Moros
-1.2.10
-
-Encinacorba
-Longares
-Muel
-Mezalocha
-Paniza
-Tosos
-Villanueva de Huerva
-
-Regione determinata Cigales
-
-Cabezón de Pisuerga
-Cigales
-Corcos del Valle
-Cubillas de Santa Marta
-Dueñas
-Fuensaldaña
-1.2.13
-
-Bureta
-Buste
-Fuendejalón
-Magallón
-Maleján
-Pozuelo de Aragón
-Tabuenca
-Vera de Moncayo
-
-Regione determinata Cariñena
-
-Aguarón
-Aladrén
-Alfamén
-Almonacid de la Sierra
-Alpartir
-Cariñena
-Cosuenda
-1.2.12
-
-Cárenas
 Munébrega
 Nuévalos
 Olvés
@@ -11221,8 +11570,7 @@ Villalengua
 Villaroya de la Sierra
 Viñuela
 
-Regione determinata Campo de Borja
-
+1.2.10 Regione determinata Campo de Borja
 Agón
 Ainzón
 Alberite de San Juan
@@ -11231,9 +11579,46 @@ Ambel
 Bisimbre
 Borja
 Bulbuente
-1.2.11
+
+Bureta
+Buste
+Fuendejalón
+Magallón
+Maleján
+Pozuelo de Aragón
+Tabuenca
+Vera de Moncayo
+
+165
 
 0.916.026.81
+
+Agricoltura
+
+1.2.11 Regione determinata Cariñena
+Aguarón
+Aladrén
+Alfamén
+Almonacid de la Sierra
+Alpartir
+Cariñena
+Cosuenda
+
+Encinacorba
+Longares
+Muel
+Mezalocha
+Paniza
+Tosos
+Villanueva de Huerva
+
+1.2.12 Regione determinata Cigales
+Cabezón de Pisuerga
+Cigales
+Corcos del Valle
+Cubillas de Santa Marta
+Dueñas
+Fuensaldaña
 
 Mucientes
 Quintanilla de Trigueros
@@ -11242,31 +11627,24 @@ Santovenia de Pisuerga
 Trigueros del Valle
 Valoria la Buena
 
-Regione determinata Conca de Barbera
-
+1.2.13 Regione determinata Conca de Barbera
 Barberà de la Conca
 Blancafort
-
+Conesa
 Forés
 Espluga de Francolí
-155
-
-0.916.026.81
-Conesa
+Montblanc
 Pira
+
 Rocafort de Queralt
 Sarral
 Senan
-1.2.14
-
-Montblanc
 Solivella
 Vallclara
 Vilaverd
 Vimbodí
 
-Regione determinata Condado de Huelva
-
+1.2.14 Regione determinata Condado de Huelva
 Almonte
 Beas
 Bollullos del Condado
@@ -11276,9 +11654,6 @@ Hinojos
 Lucena del Puerto
 Manzanilla
 Moguer
-1.2.15
-
-Agricoltura
 
 Niebla
 Palma del Condado
@@ -11289,19 +11664,32 @@ Trigueros
 Villalba del Alcor
 Villarrasa
 
-Regione determinata Costers del Segre
+1.2.15 Regione determinata Costers del Segre
+a)
 
-(a) Sottoregione Raimat
+Sottoregione Raimat
 Lleida
-(b) Sottoregione Artesa
+
+b)
+
+Sottoregione Artesa
 Alòs de Balaguer
 Artesa de Segre
-Foradada
 
+166
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Foradada
 Penelles
 Preixens
+c)
 
-(c) Sottoregione Valle del Rio Corb
+d)
+
+Sottoregione Valle del Rio Corb
 Belianes
 Ciutadilla
 Els Omells de na Gaia
@@ -11320,7 +11708,7 @@ Vallbona de les Monges
 Vallfogona de Riucorb
 Verdú
 
-(d) Sottoregione Les Garrigues
+Sottoregione Les Garrigues
 Arbeca
 Bellaguarda
 Cerviá de les Garrigues
@@ -11335,80 +11723,29 @@ La Pobla de Cérvoles
 Tarrés
 Vinaixa
 
-1.2.16
-
-Regione determinata Chacolí de Bizkaia / Bizkaiko Txakolina
-
+1.2.16 Regione determinata Chacolí de Bizkaia / Bizkaiko Txakolina
 Bakio
 Balmaseda
 Barakaldo
 Derio
-156
-
+Durango
 Elorrio
 Erandio
 Forua
 Galdames
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Durango
+Gamiz-Fika
 Gatika
 Gernika
 Gordexola
 Gueñes
 Larrabetzu
 Lezama
+
 Lekeitio
 Markina
 Mendata
 Mendexa
 Morga
-1.2.17
-
-Zarautz
-Regione determinata El Hierro
-
-Frontera
-1.2.19
-
-Valverde
-Regioni determinate Jerez-Xeres-Sherry e Manzanilla-Sanlúcar de
-Barrameda
-
-Chiclana de la Frontera
-Chipiona
-Jerez de la Frontera
-Lebrija
-Puerto de Santa Maria
-1.2.20
-
-Montealegre del Castillo
-Ontur
-Tobarra
-
-Regione determinata Lanzarote
-
-Arrecife
-Hariá
-San Bartolomé
-Teguise
-1.2.22
-
-Puerto Real
-Rota
-Sanlucar de Barrameda
-Trebujena
-
-Regione determinata Jumilla
-
-Albatana
-Fuente-Alamo
-Hellin
-Jumilla
-1.2.21
-
-Gamiz-Fika
 Mungia
 Muskiz
 Muxika
@@ -11420,35 +11757,66 @@ Zalla
 Zamudio
 Zaratamo
 
-Regione determinata Chacolí De Getaria / Getariako Txakolína
-
+1.2.17 Regione determinata Chacolí De Getaria / Getariako Txakolína
 Aia
 Getaria
-1.2.18
+Zarautz
+
+167
 
 0.916.026.81
+
+Agricoltura
+
+1.2.18 Regione determinata El Hierro
+Frontera
+Valverde
+1.2.19 Regioni determinate Jerez-Xeres-Sherry e Manzanilla-Sanlúcar
+de Barrameda
+Chiclana de la Frontera
+Chipiona
+Jerez de la Frontera
+Lebrija
+Puerto de Santa Maria
+
+Puerto Real
+Rota
+Sanlucar de Barrameda
+Trebujena
+
+1.2.20 Regione determinata Jumilla
+Albatana
+Fuente-Alamo
+Hellin
+Jumilla
+
+Montealegre del Castillo
+Ontur
+Tobarra
+
+1.2.21 Regione determinata Lanzarote
+Arrecife
+Hariá
+San Bartolomé
+Teguise
 
 Tías
 Tinajo
 Yaiza
 
-Regione determinata Málaga
-
+1.2.22 Regione determinata Málaga
 Alameda
 Alcaucin
 Alfarnate
 Alfarnatejo
 Algarrobo
-
+Alhaurín de la Torre
 Almachar
 Almogia
 Antequera
 Archez
 Archidona
-157
-
-0.916.026.81
-Alhaurín de la Torre
+Arenas
 Benamargosa
 Benamocarra
 Borge,
@@ -11457,6 +11825,8 @@ Canillas de Albaida
 Canillas del Aceituno
 Casabermeja
 Casares
+168
+
 Colmenar
 Cómares
 Competa
@@ -11469,9 +11839,6 @@ Fuente Piedra
 Humilladero
 Iznate
 Macharaviaya
-1.2.23
-
-Arenas
 Manilva
 Moclinejo
 Mollina
@@ -11480,20 +11847,25 @@ Periana
 Rincón de la Victoria
 Riogordo
 Salares
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Sayalonga
 Sedella
 Sierra de Yeguas
 Torrox
 Totalán
 Velez-Málaga
+
 Villanueva del Trabuco
 Villanueva de Tapia
 Villanueva del Rosario
 Villanueva de Algaidas
 Viñuela
 
-Regione determinata La Mancha
-
+1.2.23 Regione determinata La Mancha
 Acabrón
 Ajofrin
 Albaladejo
@@ -11518,10 +11890,7 @@ Ballesteros de Calatrava
 Barajas de Melo
 Belinchón
 Belmonte
-158
-
-Agricoltura
-
+Bolaños de Calatrava
 Cabanas de Yepes
 Cabezamesada
 Calzada de Calatrava
@@ -11536,6 +11905,7 @@ Carrizosa
 Casas de Fernando Alonso
 Casas de Haro
 Casas de los Pinos
+
 Casas de Benitez
 Casas de Guijarro
 Castellar de Santiago
@@ -11546,10 +11916,7 @@ Ciruelos
 Ciudad Real
 Consuegra
 Corral de Almaguer
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Bolaños de Calatrava
+Cortijos
 Cózar
 Daimiel
 Dosbarrios
@@ -11578,6 +11945,9 @@ Malagon
 Manzanares
 Manzaneque
 Marjaliza
+169
+
+0.916.026.81
 Mascaraque
 Membrilla
 Mesas
@@ -11596,10 +11966,8 @@ Noblejas
 Ocaña
 Olivares de Júcar
 Ontigola con Oreja
-
-0.916.026.81
-
-Cortijos
+Orgaz con Arisgotas
+Osa de la Vega
 Ossa de Montiel
 Pedernoso
 Pedro Muñoz
@@ -11627,6 +11995,10 @@ Rozalén del Monte
 Saelices
 San Clemente
 Santa Cruz de la Zarza
+170
+
+Agricoltura
+
 Santa Maria de los Llanos
 Santa Cruz de los Cañamos
 Santa Maria del Campo
@@ -11646,11 +12018,8 @@ Torrubia del Campo
 Torrubia del Castillo
 Tresjuncos
 Tribaldos
-159
-
-0.916.026.81
-Orgaz con Arisgotas
-Osa de la Vega
+Turleque
+Uclés
 Urda
 Valenzuela de Calatrava
 Valverde de Jucar
@@ -11670,10 +12039,6 @@ Villanueva de Bogas
 Villanueva de los Infantes
 Villanueva de la Fuente
 Villar del Pozo
-1.2.24
-
-Turleque
-Uclés
 Villar de la Encina
 Villanueva de los Infantes
 Villar del Pozo
@@ -11681,20 +12046,25 @@ Villar de la Encina
 Villar de Cañas
 Villarejo de Fuentes
 Villares del Saz
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Villarrobledo
 Villarrubia de Santiago
 Villarrubia de los Ojos
 Villarrubio
 Villarta de San Juan
 Villasequilla de Yepes
+
 Villatobas
 Villaverde y Pasaconsol
 Yebénes
 Yepes
 Zarza del Tajo
 
-Regione determinata Mentrida
-
+1.2.24 Regione determinata Mentrida
 Albarreal de Tajo
 Alcabón
 Aldea en Cabo
@@ -11719,9 +12089,7 @@ Fuensalida
 Gerindote
 Hinojosa de San Vincente
 Hormigos
-160
-
-Agricoltura
+Huecas
 
 Lominchar
 Lucillos
@@ -11747,17 +12115,9 @@ Valmojado
 Ventas de Retamosa
 Villamiel
 Viso
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Huecas
-1.2.25
-
 Yunclillos
-Regione determinata Montilla-Moriles
 
+1.2.25 Regione determinata Montilla-Moriles
 Aguilar de la Frontera
 Baena
 Cabra
@@ -11767,6 +12127,22 @@ Espejo
 Fernán-Nuñez
 Lucena
 Montalbán
+
+Montemayor
+Montilla
+Monturque
+Moriles
+Nueva Carteya
+Puente Genil
+Rambla
+Santaella
+
+171
+
+0.916.026.81
+
+Agricoltura
+
 1.2.26 Regione determinata Navarra
 (a) Sottoregione Ribera Baja
 Ablitas
@@ -11776,6 +12152,14 @@ Cascante
 Castejón
 Cintruénigo
 Corella
+
+Fitero
+Monteagudo
+Murchante
+Tudela
+Tulebras
+Valtierra
+
 (b) Sottoregione Ribera Alta
 Artajona
 Beire
@@ -11790,33 +12174,6 @@ Larraga
 Lerin
 Lodosa
 Marcilla
-(c) Sottoregione Tierra Estella
-Aberin
-Allo
-Arcos
-Arellano
-Arróniz
-Ayeguí
-Barbarín
-Busto
-Desojo
-Discastillo
-
-Montemayor
-Montilla
-Monturque
-Moriles
-Nueva Carteya
-Puente Genil
-Rambla
-Santaella
-
-Fitero
-Monteagudo
-Murchante
-Tudela
-Tulebras
-Valtierra
 
 Mélida
 Milagro
@@ -11831,6 +12188,21 @@ Santacara
 Sesma
 Tafalla
 Villafranca
+
+(c) Sottoregione Tierra Estella
+Aberin
+Allo
+Arcos
+Arellano
+Arróniz
+Ayeguí
+Barbarín
+Busto
+Desojo
+Discastillo
+Espronceda
+Estella
+
 Igúzquiza
 Lazagurria
 Luquín
@@ -11841,14 +12213,6 @@ Sansol
 Torralba del Rio
 Torres del Rio
 Valle de Yerri
-161
-
-0.916.026.81
-Espronceda
-Estella
-
-Agricoltura
-
 Villatuerta
 Villa mayor de Monjardín
 
@@ -11861,25 +12225,27 @@ Biurrun
 Cirauqui
 Etxauri
 Enériz
+
 Garinoain
 Guirguillano
 Legarda
 Leoz
 Mañeru
-
 Mendigorria
 Muruzábal
 Obanos
+
+172
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Orisoain
 Oloriz
 Puente la Reina
 Pueyo
 Tiebas-Muruarte de Reta
-Tirapu
-Ucar
-Unzué
-Uterga
-
 (e) Sottoregione Baja Montaña
 Aibar
 Aoiz
@@ -11890,6 +12256,11 @@ Gallipienzo
 Javier
 Leache
 
+Tirapu
+Ucar
+Unzué
+Uterga
+
 Lerga
 Llédena
 Lumbier
@@ -11898,10 +12269,7 @@ San Martin de Unx
 Sanguesa
 Ujué
 
-1.2.27
-
-Regione determinata Penedès
-
+1.2.27 Regione determinata Penedès
 Abrera
 Aiguamurcia
 Albinyana
@@ -11921,8 +12289,9 @@ Castellvi de la Marca
 Cervelló
 Corbera de Llobregat
 Creixell
-162
-
+Cubelles
+Cunit
+Font-rubí
 Gelida
 Granada
 Hostalets de Pierola
@@ -11930,6 +12299,7 @@ Llacuna
 Llorenç del Penedès
 Martorell
 Mascefa
+
 Mediona
 Montmell
 Olèrdola
@@ -11942,116 +12312,113 @@ Pontons
 Puigdálber
 Roda de Barà
 Sant Llorenç d’Hortons
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Cubelles
-Cunit
-Font-rubí
+Sant Quinti de Mediona
+Sant Sadurni d’Anoia
+Sant Cugat Sesgarrigues
 Sant Esteve Sesrovires
 Sant Jaume dels Domenys
 Santa Margarida i els Monjos
 Santa Fe del Penedès
 Santa Maria de Miralles
 Santa Oliva
-Sant Jaume dels Domenys
+Sant Jaume dels domenys
 Sant Marti de Sarroca
 Sant Pere de Ribes
-Sant Pere de Rindebitlles
-1.2.28
+Sant Pere de Riudebitlles
+Sitges
+Subirats
+Torrelavid
+Torrelles de Foix
 
-Regione determinata Priorato
+173
 
+0.916.026.81
+Vallirana
+Vendrell, El
+Vilafranca del Penedès
+
+Agricoltura
+
+Vilanova i la Geltrú
+Viloví
+
+1.2.28 Regione determinata Priorato
 Bellmunt del Priorat
 Gratallops
 Lloà
 Morera de Montsant
 Poboleda
-1.2.29
 
-Sant Quinti de Mediona
-Sant Sadurni d’Anoia
-Sant Cugat Sesgarrigues
-Sitges
-Subirats
-Torrelavid
-Torrelles de Foix
-Vallirana
-Vendrell, El
-Vilafranca del Penedès
-Vilanova i la Geltrú
-Viloví
-
-Porrerà
+Porrerá
 Torroja del Priorat
 Vilella Alta
 Vilella Baixa
 
-Regione determinata Rias Baixas
+1.2.29 Regione determinata Rias Baixas
+a)
 
-(a) Sottoregione Val do Salnés
+Sottoregione Val do Salnés
 Caldas de Reis
 Cambados
 Meaño
 Meis
 Portas
 
+b)
+
+Sottoregione Condado do Tea
+A Cañiza
+Arbo
+As Neves
+Crecente
+Salvaterra de Miño
+
+c)
+
+Sottoregione O Rosal
+O Rosal
+Tomiño
+Tui
+
 Ribadumia
 Sanxenxo
 Vilanova de Arousa
 Villagracia de Arousa
 
-(b) Sottoregione Condado do Tea
-A Cañiza
-Arbo
-As Neves
-
-Crecente
-Salvaterra de Miño
-
-(c) Sottoregione O Rosal
-O Rosal
-Tomiño
-
-Tui
-
-1.2.30
-
-Regione determinata Ribeiro
-
+1.2.30 Regione determinata Ribeiro
 Arnoia
 Beade
 Carballeda de Avia
 Castrelo de Miño
 Cenlle
-1.2.31
 
 Cortegada
 Leiro
 Punxin
 Ribadavia
 
-Regione determinata Ribeira del Duero
-
+1.2.31 Regione determinata Ribeira del Duero
 Adrada de Haza
 Aguilera
-
-Aranda de Duero
-Baños de Valdearados
-163
-
-0.916.026.81
 Alcubilla de Avellaneda
 Aldehorno
 Anguix
+Aranda de Duero
+Baños de Valdearados
+Berlangas de Roa
+174
+
+Boada de Roa
+Bocos de Duero
 Burgo de Osma
 Caleruega
 Campillo de Aranda
 Canalejas de Peñafiel
 Castillejo de Robledo
 Castrillo de la Vega
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Castrillo de Duero
 Cueva de Roa
 Curiel de Duero
@@ -12085,14 +12452,11 @@ Olmedillo de Roa
 Olmos de Peñafiel
 Pardilla
 Pedrosa de Duero
-1.2.32
-
-Berlangas de Roa
-Boada de Roa
-Bocos de Duero
 Peñafiel
 Peñaranda de Duero
 Pesquera de Duero
+
+0.916.026.81
 Piñel de Abajo
 Piñel de Arriba
 Quemada
@@ -12129,28 +12493,45 @@ Villaverde de Montejo
 Villovela de Esgueva
 Zazuar
 
-Regione determinata Rioja
+1.2.32 Regione determinata Rioja
+a)
 
-(a) Sottoregione Rioja Alavena:
+Sottoregione Rioja Alavena
 Baños de Ebro
 Barriobusto
-164
-
-Agricoltura
-
-Labastida
-Labraza
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Cripán
 Elciego
 Elvillar de Alava
+Labastida
+
+Labraza
+Laguardia
+Lanciego
+Lapuebla de Labarca
 Leza
 Moreda de Alava
+
+175
+
+0.916.026.81
+
+b)
+
+c)
+
+176
+
+Agricoltura
+
 Navaridas
 Oyón
-(b) Sottoregione Rioja Alta
+Salinillas de Buradon
+
+Samaniego
+Villanueva de Alava
+Yécora
+
+Sottoregione Rioja Alta
 Abalos
 Alesón
 Alesanco
@@ -12190,14 +12571,6 @@ Galbárruli
 Gimileo
 Haro
 
-0.916.026.81
-Laguardia
-Lanciego
-Lapuebla de Labarca
-Salinillas de Buradon
-Samaniego
-Villanueva de Alava
-Yécora
 Herramélluri
 Hervias
 Hormilleja
@@ -12237,15 +12610,19 @@ Villalba de Rioja
 Villar de Torre
 Zarratón
 
-165
-
-0.916.026.81
-(c) Sottoregione Rioja Baja
+Sottoregione Rioja Baja
 Agoncillo
 Aguilar del río Alhama
 Albelda de Iregua
+Alberite
+
+Alcanadre
+Aldeanueva de Ebro
 Alfaro
 Andosilla
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Aras
 Arnedo
 Arrúbal
@@ -12264,16 +12641,13 @@ Galilea
 Grávalos
 Herce
 Igea
-1.2.33
-
-Alberite
-Alcanadre
-Aldeanueva de Ebro
 Lagunilla del Jubera
-Leza del Río Leza
+
+0.916.026.81
+Leza del Rio Leza
 Mendavia
 Molinos de Ocón
-Murillo del Río Leza
+Murillo del Rio Leza
 Nalda
 Ocón
 Pradejón
@@ -12290,8 +12664,7 @@ Villa de Ocón
 Villamediana de Iregua
 Villar de Arnedo
 
-Regione determinata Rueda
-
+1.2.33 Regione determinata Rueda
 Aguasal
 Alaejos
 Alcazarén
@@ -12313,11 +12686,12 @@ Donhierro
 Fresno el Viejo
 Fuente Olmedo
 Fuente de Santa Cruz
-166
-
-Agricoltura
-
+Fuente el sol
+Gomeznarro
+Hornillos
+Juarros de Voltoya
 Llano de Olmedo
+
 Llomoviejo
 Madrigal de las Altas Torres
 Matapozuelos
@@ -12338,15 +12712,15 @@ Pozal de Gallinas
 Pozáldez
 Puras
 Ramiro
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Fuente el sol
-Gomeznarro
-Hornillos
-Juarros de Voltoya
+Rapariegos
+Rodilana
+Rubi de bracamonte
+Rueda
 San Cristobal de la Vega
 Santuiste de San Juan Bautista
+177
+
+0.916.026.81
 Salvador de Zapardiel
 San Pablo de la Moraleja
 Seca
@@ -12356,13 +12730,10 @@ Tordesillas
 San Vicente del Palacio
 Torrecilla de la Orden
 Torrecilla de la Abadesa
-1.2.34
-
-Rapariegos
-Rodilana
-Rubi de bracamonte
-Rueda
 Torecilla del Valle
+
+Agricoltura
+
 Tolocirio
 Valdestillas
 Velascalvaro
@@ -12373,8 +12744,7 @@ Villanueva de Duero
 Villaverde de Medina
 Zarza
 
-Regione determinata Somontano
-
+1.2.34 Regione determinata Somontano
 Abiego
 Adahuesca
 Angues
@@ -12397,9 +12767,6 @@ Estada
 Estadilla
 Fonz
 Grado
-1.2.35
-
-0.916.026.81
 
 Graus
 Hoz y Costean
@@ -12423,8 +12790,7 @@ Secastilla
 Siétamo
 Torres de Alcanadre
 
-Regione determinata Tacoronte-Acentejo
-
+1.2.35 Regione determinata Tacoronte-Acentejo
 El Sauzal
 Matanza de Acentejo
 Victoria de Acentejo
@@ -12434,21 +12800,26 @@ Santa Úrsula
 Tacoronte
 Tegueste
 
-167
+1.2.36 Regione determinata Tarragona
+a)
 
-0.916.026.81
-1.2.36
+178
 
-Agricoltura
-
-Regione determinata Tarragona
-
-(a) Sottoregione Campo de Tarragona
+Sottoregione Campo de Tarragona
 Alcover
 Aleixar
 Alforja
+Alió
+
+Almoster
+Altafulla
 Argentera
 Ascó
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Benisanet
 Borges del Camp
 Botarell
@@ -12478,12 +12849,16 @@ Mora la Nova
 Morell
 Nou de Gaià
 Nulles
-Pallareros
-
-Alió
-Almoster
-Altafulla
+Pallaresos
 Perafort
+b)
+
+Sottoregione Falset
+Cabassers
+Capçanes
+Figuera
+Guiamets, Els, Marçà
+
 Pla da Santa María
 Pobla de Montornès
 Pobla de Mafumet
@@ -12515,36 +12890,30 @@ Vilaseca i Salou
 Vinebre
 Vinyols i els Arcs
 
-(b) Sottoregione Falset
-Cabassers
-Capçanes
-Figuera
-Guiamets, Els, i Marçà
-
 Masroig
 Pradell
 Torre de Fontaubella
 
-1.2.37
+1.2.37 Regione determinata Terra Alta
 Arnés
 Batea
-168
-
-Regione determinata Terra Alta
-Fatarella, Gandesa
-Horta de Sant Joan
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Bot Pinell de Brai
 Caseres
 Corbera de Terra Alta
-1.2.38
 
-Regione determinata Toro
+Fatarella, Gandesa
+Horta de Sant Joan
+Pobla de Massalauca
+Prat de Comte
+Vilalba dels Arcs
 
+179
+
+0.916.026.81
+
+Agricoltura
+
+1.2.38 Regione determinata Toro
 Argujillo
 Bóveda de Toro
 Morales de Toro
@@ -12552,32 +12921,6 @@ Pego
 Peleagonzalo
 Piñero
 San Román de Hornija
-1.2.39
-
-Petín
-Rúa
-Rubiana
-Villamartin
-
-Regione determinata Valdepeñas
-
-Alcubillas
-Moral de Calatrava
-San Carlos del Valle
-1.2.42
-
-Sinarcas
-Utiel
-Venta del Moro
-Villagordo
-
-Regione determinata Valdeorras
-
-Barco
-Bollo
-Carballeda de Valdeorras
-Laroco
-1.2.41
 
 San Miguel de la Ribera
 Sanzoles
@@ -12587,36 +12930,55 @@ Venialbo
 Villabuena del Puente
 Villafranca de Duero
 
-Regione determinata Utiel-Requena
-
+1.2.39 Regione determinata Utiel-Requena
 Camporrobles
 Caudete
 Fuenterrobles
 Siete Aguas
-1.2.40
 
-Pobla de Massalauca
-Prat de Comte
-Vilalba dels Arcs
+Sinarcas
+Utiel
+Venta del Moro
+Villagordo
+
+1.2.40 Regione determinata Valdeorras
+Barco
+Bollo
+Carballeda de Valdeorras
+Laroco
+
+Petín
+Rúa
+Rubiana
+Villamartin
+
+1.2.41 Regione determinata Valdepeñas
+Alcubillas
+Moral de Calatrava
+San Carlos del Valle
 
 Santa Cruz de Mudela
 Torrenueva
 Valdepeñas
 
-Regione determinata Valencia
-
+1.2.42 Regione determinata Valencia
 Camporrobles
 Caudete de las Fuentes
 Fuenterrobles
 Requena
 Sieteaguas
+a)
+
+b)
+
+180
 
 Sinarcas
 Utiel
 Venta del Moro
 Villargordo del Cabriel
 
-(a) Sottoregione Alto Turia
+Sottoregione Alto Turia
 Alpuente
 Aras de Alpuente
 Chelva
@@ -12625,42 +12987,43 @@ La Yesa
 Titaguas
 Tuéjar
 
-(b) Sottoregione Valentino
+Sottoregione Valentino
 Alborache
 Alcublas
 Andilla
 Bugarra
 Buñol
+Casinos
+Cheste
+Chiva
 
+Chulilla
 Domeño
 Estivella
 Gestalgar
 Godelleta
 Higueruelas
-169
+Lliria
+Losa del Obispo
 
-0.916.026.81
+Commercio di prodotti agricoli – Acc. con la CE
 
-Agricoltura
-
-Casinos
-Cheste
-Chiva
-Chulilla
+Macastre
+Monserrat
 Montroy
 Montserrat
 Pedralba
-Real de Montroy
+c)
 
-Lliria
-Losa del Obispo
-Macastre
-Monserrat
+d)
+
+0.916.026.81
+Real de Montroy
 Turís
 Villamarxant
 Villar del Arzobispo
 
-(c) Sottoregione Moscatel de Valencia
+Sottoregione Moscatel de Valencia
 Catadau
 Cheste
 Chiva
@@ -12672,7 +13035,7 @@ Montroy
 Real de Montroy
 Turis
 
-(d) Sottoregione Clariano
+Sottoregione Clariano
 Adzaneta de Albaida
 Agullent
 Albaida
@@ -12708,55 +13071,50 @@ Sempere
 Terrateig
 Vallada
 
-1.2.43
-
-Regione determinata Valle de Güimar
-
+1.2.43 Regione determinata Valle de Güimar
 Arafo
 Candelaria
-1.2.44
-
-Regione determinata Valle de la Orotava
-
+Güimar
+1.2.44 Regione determinata Valle de la Orotava
 La Orotava
 Puerto de la Cruz
-1.2.45
-
 Los Realejos
+1.2.45 Regione determinata Vinos de Madrid
+a)
 
-Regione determinata Vinos de Madrid
-
-(a) Sottoregione Arganda
+Sottoregione Arganda
 Ambite
 Aranjuez
 Arganda del Rey
-170
-
-Güimar
-
-Colmenar de Oreja
-Fuentidueña de Tajo
-Getafe
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Belmonte de Tajo
+
 Campo Real
 Carabaña
 Chinchón
-Perales de Tajuña
-Pezuela de las Torres
-Pozuelo del Rey
-Tielmes
-Titulcia
-Valdaracete
+Colmenar de Oreja
+181
 
+0.916.026.81
+
+b)
+
+c)
+
+Agricoltura
+
+Fuentidueña de Tajo
+Getafe
 Loeches
 Mejorada del Campo
 Morata de Tajuña
 Orusco
+Perales de Tajuña
+Pezuela de las Torres
+Pozuelo del Rey
+
+Tielmes
+Titulcia
+Valdaracete
 Valdelaguna
 Valdilecha
 Villaconejos
@@ -12764,7 +13122,7 @@ Villamanrique de Tajo
 Villar del Olmo
 Villarejo de Salvanés
 
-(b) Sottoregione Navalcarnero
+Sottoregione Navalcarnero
 Álamo
 Aldea del Fresno
 Arroyomolinos
@@ -12786,34 +13144,31 @@ Villamantilla
 Villanueva de la Cañada
 Villaviciosa de Odón
 
-(c) Sottoregione San Martín del Valdeiglesias
-Pelayos de la Presa
+Sottoregione San Martín del Valdeiglesias
 Cadalso de los Vidrios
-Rozas de Puerto Real
 Cenicientos
-San Martín de Valdeiglesias
 Chapinería
-Villa del Prado
 Colmenar de Arroyo
 Navas del Rey
-1.2.46
 
-Regione determinata Ycoden-Daute-Isora
+Pelayos de la Presa
+Rozas de Puerto Real
+San Martín de Valdeiglesias
+Villa del Prado
 
+1.2.46 Regione determinata Ycoden-Daute-Isora
 San Juan de la Rambla
 La Guancha
 Icod de los vinos
 Garachico
 Los Silos
-1.2.47
 
 Buenavista del Norte
 El Tanque
 Santiago del Teide
 Guía de Isora
 
-Regione determinata Yecla
-
+1.2.47 Regione determinata Yecla
 Yecla
 2
 
@@ -12826,31 +13181,32 @@ Cádiz
 Campo de Cartagena
 Cañamero
 Cebreros
+Contraviesa-Alpujarra
+182
 
+Fermoselle-Arribes del Duero
+Gálvez
 La Gomera
 Gran Canaria-El Monte
 Manchuela
 Matanegra
 Medina del Campo
 Montánchez
-Plà i Llevant de Mallorca
-171
 
 0.916.026.81
-Contraviesa-Alpujarra
-Fermoselle-Arribes del Duero
-Gálvez
-Ribera Baja del Guadiana
-Sacedón-Mondéjar
-Sierra de Alcaraz
-Tierra de Barros
-Tierra del Vino de Zamora
 
-Agricoltura
+Commercio di prodotti agricoli – Acc. con la CE
 
+Plà i Llevant de Mallorca
 Pozohondo
 Ribeira Sacra
 Ribera Alta del Guadiana
+Ribera Baja del Guadiana
+Sacedón-Mondéjar
+Sierra de Alcaraz
+
+Tierra de Barros
+Tierra del Vino de Zamora
 Tierra Baja de Aragón
 Valdejalón
 Valdevimbre-Los Oteros
@@ -12863,13 +13219,9 @@ Chacoli-Txakolina
 Criadera
 Criaderas y Soleras
 Crianza
-Denominacíon de Origen / DO
-Denominacíon de Origen calificada /
-DOCa
+Denominacíon de Origen/DO
+Denominacíon de Origen calificada/DOCa
 Fino
-
-172
-
 Fondillón
 Lagrima
 Oloroso
@@ -12879,10 +13231,6 @@ Raya
 Vendimia temprana
 Vendimia seleccionada
 Vino de la Tierra
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
 
 IV. Vini originari della Repubblica ellenica
 A. Indicazioni geografiche
@@ -12896,52 +13244,54 @@ Nomi delle regioni determinate
 
 1.1.1
 
-Ονοµασια προελευσεωϕ ελεγχοµενη
+Ονομασια προελευσεωϕ ελεγχομενη
 («denominazione d’origine controllata »)
 
-Σαµος (Samos)
+Σαμος (Samos)
 Πατρων•(Patras)
 Ριου Πατρων (Patras)
+Κεϕαλληνιας (Kephallonia)
+Ροδου (Rhodos)
+Λημνου (Lemnos)
+
+183
+
+0.916.026.81
+
 1.1.2
 
-Κεϕαλληνιας (Kephalonia)
-Ροδου (Rhodos)
-Ληµνου (Lemnos)
-
-Ονοµασια προελευσεως ανωτερας ποιοτητας
+Ονομασια προελευσεως ανωτερας ποιοτητας
 («denominazione d’origine di qualità superiore»)
 
 Σητεια (Sitia)
-Νεµεα (Nemea)
-Σαντορινη (Santorini)
-∆αϕνες (Dafnes)
+Νεμεα (Nemea)
+Σαντορινη (Santorin)
+Δαϕνες (Dafnes)
 Ροδος (Rhodos)
 Ναουσα (Naoussa)
-Κεϕαλληνιας (Kephalonia)
+Κεϕαλληνιας (Kephallonia)
 Ραψανη (Rapsani)
-Μαντινεια (Mantinea)
+Μαντινεια (Mantineia)
 Πεζα (Peza)
-
 Αρχανες (Archanes)
 Πατραι (Patras)
 Ζιτσα (Zitsa)
-Αµυνταιον (Amynteon)
-Γουµενισσα (Gumenissa)
+Αμυνταιον (Amynteon)
+Γουμενισσα (Gumenissa)
 Παρος (Paros)
-Ληµνος (Lemnos)
+Λημνος (Lemnos)
 Αγχιαλος (Anchialos)
-Πλαγιες Μελιτωνα (Colline di Meliton)
+Πλαγιες Μελιτωνα (Melitona)
 Μεσενικολα (Mesenicola)
-
 2
 
 Vini da tavola
 
 2.1
 
-Ονοµασια κατα παραδοση (designazione tradizionale)
+Ονομασια κατα παραδοση (designazione tradizionale)
 
-Αττικης (Attiki)
+Αττικης (Attikis)
 Βοιωτιας (Viotias)
 Ευβοιας (Evias)
 Μεσογειων (Messoghion)
@@ -12950,11 +13300,9 @@ Vini da tavola
 Μαρκοπουλου (Markopoulou)
 Μεγαρων (Megaron)
 Παιανιας (Peanias)
-2.2
-
 Λιοπεσιου (Liopessiou)
 Παλληνης (Pallinis)
-Πικερµιου (Pikermiou)
+Πικερμιου (Pikermiou)
 Σπατων (Spaton)
 Θηβων (Thivon)
 Γιαλτρων (Guialtron)
@@ -12962,125 +13310,129 @@ Vini da tavola
 Χαλκιδας (Halkidas)
 Ζακυνθου (Zante)
 
+184
+
+Agricoltura
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+2.2
+
+0.916.026.81
+
 Τοπικος οινος (vino tipico)
 
-Τοπικος οινος Τριϕυλιας (vino tipico di Trifilia)
-Μεσηµβριωτικος τοπικος οινος (vino tipico di Messimvria)
-Επανωµιτικος τοπικος οινος (vino tipico di Epanomia)
+Τοπικος οινος Τριϕυλιας (Trifilia)
+Μεσημβριωτικος τοπικος οινος (Messimvria)
+Επανωμιτικος τοπικος οινος (Epanomi)
 Τοπικος οινος Πλαγιων ορεινης Κορινθιας
-(vino tipico delle Colline di Korinthia)
-Τοπικος οινος Πυλιας (vino tipico di Pylia)
-Τοπικος οινος Πλαγιες Βερτισκου (vino tipico delle Colline di Vertiskos)
-Ηρακλειωτικος τοπικος οινος (vino tipico di Heraklion)
-173
+(Korinther Berge)
+Τοπικος οινος Πυλιας (Pylia)
+Τοπικος οινος Πλαγιες Βερτισκου (Vertiskos)
+Ηρακλειωτικος τοπικος οινος (Heraklion)
+Λασιθιωτικος τοπικος οινος (Lasithi)
+Πελοποννησιακος τοπικος οινος (Peloponnes)
+Μεσσηνιακος τοπικος οινος (Messenien)
+Μακεδονικος τοπικος οινος (Makedonien)
+Κρητικος τοπικος οινος (Kreta)
+Θεσσαλικος τοπικος οινος (Thessalien)
+Τοπικος οινος Κισαμου (Kissamos)
+Τοπικος οινος Τυρναβου (Tyrnavos)
+Τοπικος οινος πλαγιες Αμπελου (Ampelos)
+Τοπικος οινος Βιλλιζας (Villiza)
+Τοπικος οινος Γρεβενων (Grevena)
+Τοπικος οινος Αττικης (Attika)
+Αγιορειτικος τοπικος οινος (Agion Oros)
+Δωδεκανησιακος τοπικος οινος (Dodekanes)
+Αναβυσιωτικος τοπικος οινος (Anavyssos)
+Παιανιτικος τοπικος οινος (Peanitikos)
+Τοπικος οινος Δραμας (Drama)
+Κρανιωτικος τοπικος οινος (Krania)
+Τοπικος οινος πλαγιων Παρνηθας (Parnitha)
+Συριανος τοπικος οινος (Syros)
+Θηβαικος τοπικος οινο (Thiva)
+Τοπικος οινος πλαγιων Κιθαιρωνα (Kitheron)
+Τοπικος οινος πλαγιων Πετρωτου (Petrotos)
+Τοπικος οινος Γερανιων (Gerania)
+Παλληνιωτικος τοπικος οινος (Pallini)
+Αττικος τοπικος οινος (Attika)
+Αγοριανος τοπικος οινος (Agorianos)
+Τοπικος οινος Κοιλαδας ΑταλαντηςAtalanti)
+Τοπικος οινος Αρκαδιας (Arcadien)
+Παγγαιορειτικος τοπικος οινος (Paggeon Oros)
+Τοπικος οινος Μεταξατων (Metaxata)
+Τοπικος οινος Κλημεντι (Klimenti)
+Τοπικος οινος Ημαθιας (Hemathia)
+Τοπικος οινος Κερκυρας (Korfu)
+Τοπικος οινος Σιθωνιας (Sithonia)
+Τοπικος οινος Μαντζαβινατων (Mantzavinata)
+Ισμαρικος τοπικος οινος (Ismarion)
+185
 
 0.916.026.81
 
 Agricoltura
 
-Λασιθιωτικος τοπικος οινος (vino tipico di Lassithi)
-Πελοποννησιακος τοπικος οινος (vino tipico del Peloponneso)
-Μεσσηνιακος τοπικος οινος (vino tipico di Messina)
-Μακεδονικος τοπικος οινος (vino tipico di Macedonia)
-Κρητικος τοπικος οινος (vino tipico di Creta)
-Θεσσαλικος τοπικος οινος (vino tipico di Thessalia)
-Τοπικος οινος Κισαµου (vino tipico di Kissamos)
-Τοπικος οινος Τυρναβου (vino tipico di Tyrnavos)
-Τοπικος οινος πλαγιες Αµπελου (vino tipico delle Colline di Ampelos)
-Τοπικος οινος Βιλλιζας (vino tipico di Villiza)
-Τοπικος οινος Γρεβενων (vino tipico di Grevena)
-Τοπικος οινος Αττικης (vino tipico di Attiki)
-Αγιορειτικος τοπικος οινος (vino tipico di Agiortikos)
-∆ωδεκανησιακος τοπικος οινος (vino tipico di Dodebaniso)
-Αναβυσιωτικος τοπικος οινος (vino tipico di Anavyssos)
-Παιανιτικος τοπικος οινος (vino tipico di Peanitikos)
-Τοπικος οινος ∆ραµας (vino tipico di Drama)
-Κρανιωτικος τοπικος οινος (vino tipico di Krania)
-Τοπικος οινος πλαγιων Παρνηθας (vino tipico delle Colline di Parnitha)
-Συριανος τοπικος οινος (vino tipico di Syros)
-Θηβαικος τοπικος οινο (vino tipico di Thiva)
-Τοπικος οινος πλαγιων Κιθαιρωνα (vino tipico delle Colline di Kitheron)
-Τοπικος οινος πλαγιων Πετρωτου (vino tipico delle Colline di Petrotou)
-Τοπικος οινος Γερανιων (vino tipico di Gerania)
-Παλληνιωτικος τοπικος οινος (vino tipico di Pallini)
-Αττικος τοπικος οινος (vino tipico di Attiki)
-Αγοριανος τοπικος οινος (vino tipico di Agorianos)
-Τοπικος οινος Κοιλαδας Αταλαντης (vino tipico della valle di Atalanti)
-Τοπικος οινος Αρκαδιας (vino tipico di Arcadien)
-Παγγαιορειτικος τοπικος οινος (vino tipico di Paggeoritikos)
-Τοπικος οινος Μεταξατων (vino tipico di Metaxata)
-Τοπικος οινος Κληµεντι (vino tipico di Klimenti)
-Τοπικος οινος Ηµαθιας (vino tipico di Hemathia)
-Τοπικος οινος Κερκυρας (vino tipico di Kerkyra-Corfù)
-Τοπικος οινος Σιθωνιας (vino tipico di Sithonia)
-Τοπικος οινος Μαντζαβινατων (vino tipico di Mantzavinata)
-Ισµαρικος τοπικος οινος (vino tipico di Ismarikos)
-Τοπικος οινος Αβδηρων (vino tipico di Avdira)
-Τοπικος οινος Ιωαννινων (vino tipico di Ioannina)
-Τοπικος οινος Πλαγιες Αιγιαλειας (vino tipico delle Colline di Aigialeias)
-Τοπικος οινος Πλαγιες του Αινου (vino tipico delle Colline di Ainou)
-Θρακικος τοπικος οινος (vino tipico di Thrakie)
-Τοπικος οινος Ιλιου (vino tipico di Ilion)
-Μετσοβιτικος τοπικος οινος (vino tipico di Metsovon)
-Κορωπιοτικος τοπικος οινος (vino tipico di Koropie)
-Τοπικος οινος Θαψανων (vino tipico di Thapsanon)
-Σιατιστινος τοπικος οινος (vino tipico di Siatistinon)
-174
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-Τοπικος οινος Ριτσωνας Αυλιδος (vino tipico di Ritsona Avlidos)
-Τοπικος οινος Λετρινων (vino tipico di Letrina)
-Τοπικος οινος Τεγεας (vino tipico di Tegeas)
-Αιγαιοπελαγιτικος τοπικος οινος η (vino tipico del mare Egeo)
-Τοπικος οινος Αιγαιου Πελαγους (vino tipico di Aigaion pelagos)
-Τοπικος οινος Βορειων Πλαγιων Πεντελικου (vino tipico delle Colline settentrionali di Penteli)
-Σπατανεικος τοπικος οινος (vino tipico di Spata)
-Μαρκοπουλιωτικος τοπικος οινος (vino tipico di Markopoulo)
-Τοπικος οινος Ληλαντιου Πεδιου (vino tipico di Lilantio Pedion)
-Τοπικος οινος Χαλκιδικης (vino tipico di Chalkidiki)
-Καρυστινος τοπικος οινος (vino tipico di Karystos)
-Τοπικος οινος Χαλικουνας (vino tipico di Chalikouna)
-Τοπικος οινος Οπουντιας Λοκριδος (vino tipico di Opountia Lokrida)
-Τοπικος οινος Πελλας (vino tipico di Pella)
-Ανδριανιωτικος τοπικος οινος (vino tipico di Andriani)
-Τοπικος οινος Σερρων (vino tipico di Serres)
-Τοπικος οινος Στερεας Ελλαδος (vino tipico di Sterea Ellada)
+Τοπικος οινος Αβδηρων (Avdira)
+Τοπικος οινος Ιωαννινων (Ioannina)
+Τοπικος οινος Πλαγιες Αιγιαλειας (Aigialeias)
+Τοπικος οινος Πλαγιες του Αινου (Ainou)
+Θρακικος τοπικος οινος (Thrakien)
+Τοπικος οινος Ιλιου (Ilion)
+Μετσοβιτικος τοπικος οινος (Metsovon)
+Κορωπιοτικος τοπικος οινος (Koropia)
+Τοπικος οινος Θαψανων (Thapsanon)
+Σιατιστινος τοπικος οινος (Siatistia)
+Τοπικος οινος Ριτσωνας Αυλιδος (Ritsona Avlidos)
+Τοπικος οινος Λετρινων (Letrina)
+Τοπικος οινος Τεγεας (Tegea)
+Αιγαιοπελαγιτικος τοπικος οινος η (Ägäische Inseln)
+Τοπικος οινος Αιγαιου Πελαγους (Ägäische Inseln)
+Τοπικος οινος Βορειων Πλαγιων Πεντελικου (Nord-Penteli)
+Σπατανεικος τοπικος οινος (Spata)
+Μαρκοπουλιωτικος τοπικος οινος (Markopoulo)
+Τοπικος οινος Ληλαντιου Πεδιου (Lilantio Pedion)
+Τοπικος οινος Χαλκιδικης (Chalkidike)
+Καρυστινος τοπικος οινος (Karystos)
+Τοπικος οινος Χαλικουνας (Chalikouna)
+Τοπικος οινος Οπουντιας Λοκριδος (Opountia Lokrida)
+Τοπικος οινος Πελλας (Pella)
+Ανδριανιωτικος τοπικος οινος (Andriani)
+Τοπικος οινος Σερρων (Serres)
+Τοπικος οινος Στερεας Ελλαδος (Sterea Ellada)
 
 B. Diciture tradizionali
-Ονοµασια προελευσεως ελεγχοµενη (denominazione d’origine controllata)
-Ονοµασια προελευσεως ανωτερας ποιοτητας (denominazione d’origine di qualità superiore)
-Ονοµασια κατα παραδοση Ρετσινα (denominazione tradizionale Retsina)
-Ονοµασια κατα παραδοση Βερντεα Ζακυνθου (denominazione tradizionale
+Ονομασια προελευσεως ελεγχομενη (denominazione d’origine controllata)
+Ονομασια προελευσεως ανωτερας ποιοτητας (denominazione d’origine di qualità superiore)
+Ονομασια κατα παραδοση Ρετσινα (denominazione tradizionale Retsina)
+Ονομασια κατα παραδοση Βερντεα Ζακυνθου (denominazione tradizionale
 Verdea Zante)
 Τοπικος οινος (vino tipico)
-απο διαλεκτους αµπελωνες («grand cru»)
+απο διαλεκτους αμπελωνες («grand cru»)
 Καβα (Cava)
 Ρετσινα (Retsina)
-Κτηµα (Ktima)
+Κτημα (Ktima)
 Αρχοντικο (Archontiko)
-Αµπελωνες (Ampelones)
+Αμπελωνες (Ampelones)
 Οινος φυσικως γλυκυς («vino dolce naturale»)
 
-175
+186
 
 0.916.026.81
 
-Agricoltura
+Commercio di prodotti agricoli – Acc. con la CE
 
 V. Vini originari della Repubblica Italiana
 A. Indicazioni geografiche
 1
 
-Vini di qualità prodotti in regioni determinate («vino di qualità
-prodotto in una regione determinata»)
+Vini di qualità prodotti in regioni determinate
+(«vino di qualità prodotto in una regione determinata»)
 
 1.1
 
-V.q.p.r.d. designati con la dicitura «Denominazione di origine
-controllata e garantita»
+V.q.p.r.d. designati con la dicitura
+«Denominazione di origine controllata e garantita»
 
 Albana di Romagna
 Asti
@@ -13089,8 +13441,9 @@ Barolo
 Brachetto d’Acqui
 Brunello di Montalcino
 Carmignano
-Chianti/Chianti Classico, accompgnato o no da una delle seguenti
-indicazioni geografiche:
+Chianti/Chianti Classico,
+accompgnato o no da una delle
+seguenti indicazioni geografiche:
 – Montalbano
 – Rufina
 – Colli fiorentini
@@ -13119,10 +13472,10 @@ Vermentino di Gallura
 
 1.2
 
-V.q.p.r.d. designati con la dicitura «Denominazione di origine
-controllata»
+V.q.p.r.d. designati con la dicitura
+«Denominazione di origine controllata»
 
-1.2.1.
+1.2.1
 
 Regione Piemonte
 
@@ -13142,12 +13495,11 @@ Casorzo d’Asti
 Castagnole Monferrato
 Castelnuovo Don Bosco
 Chieri
-
-176
-
 Colli tortonesi
+
 Colline novaresi
-Colline saluzzesi Coste della Sesia
+Colline saluzzesi
+Coste della Sesia
 Diano d’Alba
 Dogliani
 Fara
@@ -13161,23 +13513,43 @@ Monferrato Casalese
 Ovada
 Piemonte
 Pinorelese
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Roero
+
+187
+
+0.916.026.81
 Sizzano
+Valsusa
 1.2.2
 
-Valsusa
-Verduno
-Regione Val d’Aosta
+Meranese di collina
+Santa Maddalena
+Sorni
+St. Magdalener
+Südtirol
+Südtiroler
+Terlaner
+Terlano
+Teroldego Rotaliano
+Trentino
+Trento
+Val Venosta
+Valdadige
+Valle Isarco
+Vinschgau
 
-Arnad-Montjovet
-Chambave
-Nus
-Donnas
-La Salle
-1.2.3
+Regione Veneto
+
+Bagnoli di Sopra
+Bagnoli
+Bardolino
+Breganze
+Breganze Torcolato
+Colli Asolani
+Colli Berici
+Colli Berici Barbarano
+Colli di Conegliano
+188
 
 Oltrepò Pavese
 Riviera del Garda Bresciano
@@ -13223,48 +13595,34 @@ Lugana
 Mantovano
 1.2.4
 
-0.916.026.81
+Verduno
 
-Meranese di collina
-Santa Maddalena
-Sorni
-St. Magdalener
-Südtirol
-Südtiroler
-Terlaner
-Terlano
-Teroldego Rotaliano
-Trentino
-Trento
-Val Venosta
-Valdadige
-Valle Isarco
-Vinschgau
+Regione Val d’Aosta
 
-Regione Veneto
+Arnad-Montjovet
+Chambave
+Nus
+Donnas
+La Salle
+1.2.3
 
-Bagnoli di Sopra
-Bagnoli
-Bardolino
-Breganze
-Breganze Torcolato
-Colli Asolani
-Colli Berici
-Colli Berici Barbarano
-Colli di Conegliano
+Agricoltura
 
 Colli di Conegliano Fregona
 Colli di Conegliano Refrontolo
-Colli Euganei Conegliano
+Colli Euganei
+Conegliano
 Conegliano Valdobbiadene
 Conegliano Valdobbiadene Cartizze
 Custoza
 Etschtaler
 Gambellara
-Garda
-177
 
 0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Garda
 Lessini Durello
 Lison Pramaggiore
 Lugana
@@ -13272,30 +13630,16 @@ Montello
 Piave
 1.2.6
 
-Colli di Parma
-Colli di Rimini
-Colli di Scandiano e Canossa
-Colli Piacentini
-Colli Piacentini Monterosso
-Colli Piacentini Val d’Arda
-Colli Piacentini Val Nure
-Colli Piacentini Val Trebbia
-Reggiano
-Reno
-Romagna
-Santa Croce
-Sorbara
+Regione Friuli-Venezia Giulia
 
-Regione Toscana
-
-Barco Reale di Carmignano
-Bolgheri
-Bolgheri Sassicaia
-Candia dei Colli Apuani
-Carmignano
-Chianti
-Chianti classico
-178
+Carso
+Colli Orientali del Friuli
+Colli Orientali del Friuli Cialla
+Colli Orientali del Friuli Ramandolo
+Colli Orientali del Friuli Rosazzo
+Collio
+Collio Goriziano
+1.2.7
 
 Finale
 Finalese
@@ -13314,7 +13658,7 @@ Colli Bolognesi Colline Marconiane
 Colli Bolognesi Colline Oliveto
 Colli Bolognesi Monte San Pietro
 Colli Bolognesi Serravalle
-Colli Bolognesi Terre di Montebdello
+Colli Bolognesi Terre di Montebudello
 Colli Bolognesi Zola Predosa
 Colli d’Imola
 Colli di Faenza
@@ -13340,33 +13684,45 @@ Dolceacqua
 
 San Martino della Battaglia
 Soave
-Valdadige Valdobbiadene
+Valdadige
+Valdobbiadene
 Valpantena
 Valpolicella
 
-Regione Friuli-Venezia Giulia
+Colli di Parma
+Colli di Rimini
+Colli di Scandiano e Canossa
+Colli Piacentini
+Colli Piacentini Monterosso
+Colli Piacentini Val d’Arda
+Colli Piacentini Val Nure
+Colli Piacentini Val Trebbia
+Reggiano
+Reno
+Romagna
+Santa Croce
+Sorbara
 
-Carso
-Colli Orientali del Friuli
-Colli Orientali del Friuli Cialla
-Colli Orientali del Friuli Ramandolo
-Colli Orientali del Friuli Rosazzo
-Collio
-Collio Goriziano
-1.2.7
+Regione Toscana
 
-Agricoltura
+Barco Reale di Carmignano
+Bolgheri
+Bolgheri Sassicaia
+Candia dei Colli Apuani
+Carmignano
+Chianti
 
+Chianti classico
 Colli Apuani
 Colli dell’Etruria Centrale
 Colli di Luni
 Colline Lucchesi
-Costa dell’"Argentario"
+Costa dell’«Argentario»
+189
+
+0.916.026.81
 Elba
 Empolese
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Montalcino
 Montecarlo
 Montecucco
@@ -13377,50 +13733,10 @@ Parrina
 Pisano di San Torpè
 Pitigliano
 Pomino
+
+Agricoltura
+
 San Gimignano
-1.2.10
-
-Matelica
-Metauro
-Morro d’Alba
-Piceno
-Roncaglia
-Serrapetrona
-
-Regione Lazio
-
-Affile
-Aprilia
-Capena
-Castelli Romani
-Cerveteri
-Circeo
-Colli albani
-Colli della Sabina
-Colli lanuvini
-Colli etruschi viterbesi
-Cori
-Frascati
-1.2.13
-
-Lago di Corbara
-Montefalco
-Orvieto
-Orvietano
-Todi
-Torgiano
-
-Regione Marche
-
-Castelli di Jesi
-Colli pesaresi
-Colli Ascolani
-Colli maceratesi
-Conero
-Esino
-Focara
-1.2.12
-
 San Torpè
 Sant’Antimo
 Scansano
@@ -13433,17 +13749,52 @@ Val di Cornia Suvereto
 Valdichiana
 Valdinievole
 
-Regione Umbria
-
+1.2.10 Regione Umbria
 Assisi
 Colli Martani
 Colli Perugini
 Colli Amerini
 Colli Altotiberini
 Colli del Trasimeno
-1.2.11
 
-0.916.026.81
+Lago di Corbara
+Montefalco
+Orvieto
+Orvietano
+Todi
+Torgiano
+
+1.2.11 Regione Marche
+Castelli di Jesi
+Colli pesaresi
+Colli Ascolani
+Colli maceratesi
+Conero
+Esino
+Focara
+
+Matelica
+Metauro
+Morro d’Alba
+Piceno
+Roncaglia
+Serrapetrona
+
+1.2.12 Regione Lazio
+Affile
+Aprilia
+Capena
+Castelli Romani
+Cerveteri
+Circeo
+Colli albani
+Colli della Sabina
+Colli lanuvini
+Colli etruschi viterbesi
+Cori
+Frascati
+
+190
 
 Genazzano
 Gradoli
@@ -13458,27 +13809,19 @@ Velletri
 Vignanello
 Zagarolo
 
-Regione Abruzzo
+0.916.026.81
 
+Commercio di prodotti agricoli – Acc. con la CE
+
+1.2.13 Regione Abruzzo
 Abruzzo
 Abruzzo Colline teramane
-
 Controguerra
 Molise
-
-179
-
-0.916.026.81
-1.2.14
-
-Regione Molise
-
+1.2.14 Regione Molise
 Biferno
-1.2.15
-
 Pentro d’Isernia
-Regione Campania
-
+1.2.15 Regione Campania
 Avellino
 Aversa
 Campi Flegrei
@@ -13492,7 +13835,6 @@ Costa d’Amalfi
 Falerno del Massico
 Galluccio
 Guardiolo
-1.2.16
 
 Guardia Sanframondi
 Ischia
@@ -13508,8 +13850,7 @@ Taburno
 Tufo
 Vesuvio
 
-Regione Puglia
-
+1.2.16 Regione Puglia
 Alezio
 Barletta
 Brindisi
@@ -13523,9 +13864,6 @@ Gravina
 Leverano
 Lizzano
 Locorotondo
-1.2.17
-
-Agricoltura
 
 Lucera
 Manduria
@@ -13540,20 +13878,23 @@ San Severo
 Squinzano
 Trani
 
-Regione Basilicata
-
+1.2.17 Regione Basilicata
 Vulture
-1.2.18
+
+191
+
+0.916.026.81
+
+Agricoltura
+
+1.2.18 Regione Calabria
 Bianco
-Bivongi
+Bidegi
 Cirò
 Donnici
 Lamezia
 Melissa
 
-180
-
-Regione Calabria
 Pollino
 San Vito di Luzzi
 Sant’Anna di Isola Capo Rizzuto
@@ -13561,11 +13902,7 @@ Savuto
 Scavigna
 Verbicaro
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-1.2.19. Regione Sicilia
+1.2.19 Regione Sicilia
 Alcamo
 Contea di Sclafani
 Contessa Entellina
@@ -13575,7 +13912,6 @@ Etna
 Faro
 Lipari
 Marsala
-1.2.20
 
 Menfi
 Noto
@@ -13586,8 +13922,7 @@ Sciacca
 Siracusa
 Vittoria
 
-Regione Sardegna
-
+1.2.20 Regione Sardegna
 Alghero
 Arborea
 Bosa
@@ -13623,15 +13958,22 @@ Colli del sangro
 Colline Pescaresi
 2.2
 
+Basilicata
+
+Basilicata
+
+192
+
 Colline Frentane
 Histonium
 Terre di Chieti
 Valle Peligna
 Vastese
 
-Basilicata
+0.916.026.81
 
-Basilicata
+Commercio di prodotti agricoli – Acc. con la CE
+
 2.3
 
 Provincia autonoma di Bolzano
@@ -13639,10 +13981,9 @@ Provincia autonoma di Bolzano
 Dolomiti
 Dolomiten
 Mitterberg
-2.4
-
 Mitterberg tra Cauria e Tel
 Mitterberg zwischen Gfrill und Toll
+2.4
 
 Calabria
 
@@ -13651,19 +13992,8 @@ Calabria
 Condoleo
 Costa Viola
 Esaro
-Val di Neto
-Valdamato
-
 Lipuda
 Locride
-Palizzi
-Pellaro
-Scilla
-Valle dei Crati
-
-181
-
-0.916.026.81
 2.5
 
 Campania
@@ -13673,48 +14003,6 @@ Dugenta
 Epomeo
 Irpinia
 2.6
-
-Val Polcevera
-
-Lombardia
-
-Alto Mincio
-Benaco bresciano
-Bergamasca
-Collina del Milanese
-Montenetto di Brescia
-Mantova
-2.11
-
-Dei Frusinate
-Lazio
-Nettuno
-
-Liguria
-
-Colline Savonesi
-2.10
-
-Venezie
-
-Lazio
-
-Civitella d’Agliano
-Colli Cimini
-Frusinate
-2.9
-
-Ravenna
-Rubicone
-Sillaro
-Terre die Veleja
-Val Tidone
-
-Friuli-Venezia Giulia
-
-Alto Livenza
-Venezia Giulia
-2.8
 
 Paestum
 Pompeiano
@@ -13730,6 +14018,58 @@ Fortana del Taro
 Forli
 Modena
 2.7
+
+Palizzi
+Pellaro
+Scilla
+Val di Neto
+Valdamato
+Valle dei Crati
+
+Ravenna
+Rubicone
+Sillaro
+Terre die Veleja
+Val Tidone
+
+Friuli-Venezia Giulia
+
+Alto Livenza
+Venezia Giulia
+Venezie
+2.8
+
+Lazio
+
+Civitella d’Agliano
+Colli Cimini
+Frusinate
+2.9
+
+Dei Frusinate
+Lazio
+Nettuno
+
+Liguria
+
+Colline Sadeesi
+Val Polcevera
+
+193
+
+0.916.026.81
+
+2.10
+
+Lombardia
+
+Alto Mincio
+Benaco bresciano
+Bergamasca
+Collina del Milanese
+Montenetto di Brescia
+Mantova
+2.11
 
 Agricoltura
 
@@ -13749,22 +14089,19 @@ Molise
 
 Osco
 Rotae
+Terre degli Osci
 2.13
+
+Puglia
+
 Daunia
 Murgia
 Puglia
-182
+2.14
 
-Terre degli Osci
-Puglia
 Salento
 Tarantino
 Valle d’Itria
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-2.14
-
 Sardegna
 
 Barbagia
@@ -13777,26 +14114,13 @@ Ogliastro
 Parteolla
 2.15
 
-Venezie
-Vallagarina
+Sicilia
 
-Umbria
-
-Allerona
-Bettona
-Cannara
-2.19
-
-Toscana
-Toscano
-Val di Magra
-
-Provincia autonoma di Trento
-
-Dolomiten
-Dolomiti
-Atesino
-2.18
+Camarro
+Colli Ericini
+Fontanarossa di Cerda
+Salemi
+2.16
 
 Salina
 Sicilia
@@ -13805,10 +14129,11 @@ Valle Belice
 Toscana
 
 Alta Valle della Greve
-Colli della Toscana centrale
+Colli della Toscano centrale
 Maremma toscana
 Orcia
-2.17
+
+194
 
 Planargia
 Romangia
@@ -13818,19 +14143,36 @@ Trexenta
 Valle dei Tirso
 Valli di Porto Pino
 
-Sicilia
-
-Camarro
-Colli Ericini
-Fontanarossa di Cerda
-Salemi
-2.16
+Toscana
+Toscano
+Val di Magra
 
 0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+2.17
+
+Provincia autonoma di Trento
+
+Dolomiten
+Dolomiti
+Atesino
+Venezie
+Vallagarina
+2.18
+
+Umbria
+
+Allerona
+Bettona
+Cannara
+2.19
 
 Narni
 Spello
 Umbria
+
 Veneto
 
 Alto Livenza
@@ -13851,19 +14193,16 @@ B. Diciture tradizionali
 Amarone
 Auslese
 Buttafuoco
-183
-
-0.916.026.81
 Cacc’e mmitte
 Cannellino
 Cerasuolo
-Denominazione di origine controllata / DOC / D.O.C
-Denominazione di origine controllata e garantita / DOCG / D.O.C.G.
+Denominazione di origine controllata/DOC/D.O.C
+Denominazione di origine controllata e garantita/DOCG/D.O.C.G.
 Est ! Est !! Est!!!
 Fior d’arancio
 Governo all’uso Toscano
 Gutturnio
-Indicazione geografica tipica / IGT / I.G.T
+Indicazione geografica tipica/IGT/I.G.T
 Lacrima
 Lacrima Christi
 Lambiccato
@@ -13874,19 +14213,17 @@ Sangue di Guida
 Scelto
 Sciacchetrà
 Sforzato, Sfurzat
+195
+
+0.916.026.81
+
+Agricoltura
+
 Torcolato
 Vendemmia Tardiva
 Vin Santo Occhio di Pernice
 Vin Santo
 Vino nobile
-
-184
-
-Agricoltura
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
 
 VI. Vini originari del Granducato di Lussemburgo
 A. Indicazioni geografiche
@@ -13912,10 +14249,22 @@ Erpeldange
 Gostingen
 Greiveldange
 Grevenmacher
-Lenningen
+Lenningen,
 Machtum
 Mertert
 2
+
+Vini da tavola recanti un’indicazione geografica
+
+–
+
+B. Diciture tradizionali
+Grand premier cru
+Marque nationale Appellation contrôlée/AC
+Premier cru
+Landwein
+
+196
 
 Moersdorf
 Mondorf
@@ -13935,29 +14284,16 @@ Wellenstein
 Wintringen
 Wormeldange
 
-Vini da tavola recanti un’indicazione geografica
-
-–
-
-B. Diciture tradizionali
-Grand premier cru
-Marque Nationale Appellation contrôlée / AC
-
-Premier cru
-Vin de pays
-
-185
-
 0.916.026.81
 
-Agricoltura
+Commercio di prodotti agricoli – Acc. con la CE
 
 VII. Vini originari della Repubblica Portoghese
 A. Indicazioni geografiche
 1
 
-Vini di qualità prodotti in regioni determinate («vinho de qualidade
-produzido em região determinada»)
+Vini di qualità prodotti in regioni determinate
+(«vinho de qualidade produzido em região determinada»)
 
 1.1
 
@@ -14001,11 +14337,6 @@ Besteiros
 Castendo
 Serra da Estrela
 1.2.3
-Alijó
-Lamego
-Meda
-
-186
 
 Lagos
 Madeira/Madère/Madera
@@ -14018,7 +14349,7 @@ Pinhel
 Planalto Mirandês
 Portalegre
 Portimão
-Poto/Port/Oporto/Portwein/Portvin/
+Porto/Port/Oporto/Portwein/Portvin/
 Portwijn
 Redondo
 Reguengos
@@ -14037,10 +14368,16 @@ Terras de Senhorim
 Terras de Azurara
 
 Regione determinata Douro
+
+Alijó
+Lamego
+Meda
 Sabrosa
 Vila Real
 
-Commercio di prodotti agricoli - Acc. con la CE
+197
+
+0.916.026.81
 
 1.2.4
 
@@ -14050,7 +14387,7 @@ Sottoregione Favaios
 
 Regione determinata Varosa
 
-0.916.026.81
+Agricoltura
 
 Tarouca
 1.2.6
@@ -14063,16 +14400,15 @@ Braga
 Lima
 1.2.7
 
-Altre
-
-Dão Nobre
-2
-
 Monção
 Penafiel
 Vinho Verde
 
+Altre
+
+Dão Nobre
 Setubal roxo
+2
 
 Vini da tavola recanti un’indicazione geografica
 
@@ -14084,19 +14420,12 @@ Beira Alta
 Beiras
 Estremadura
 
-Ribatejo
-Minho
-Terras Durienses
-Terras de Sico
-Terras do Sado
-Trás-os-Montes
-
 B. Diciture tradizionali
 Colheita Seleccionada
-Denominação de Origem / DO
-Denominação de Origem Controlada/ DOC
+Denominação de Origem/DO
+Denominação de Origem Controlada/DOC
 Garrafeira
-Indicação de Proveniência Regulamentada / IPR
+Indicação de Proveniência Regulamentada/IPR
 Região demarcada
 Roxo
 Vinho leve
@@ -14104,16 +14433,24 @@ Vinho regional
 Region «Madeira»
 Frasqueira
 Region «Porto»
-Crusted / Crusting
+Crusted/Crusting
 Lágrima
-Late Bottled Vintage / L.B.V
+Late Bottled Vintage/L.B.V
 Ruby
 Tawny
 Vintage
+198
 
-187
+Ribatejo
+Minho
+Terras Durienses
+Terras de Sico
+Terras do Sado
+Trás-os-Montes
 
 0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 VIII. Vini originari del Regno Unito
 A. Indicazioni geografiche
@@ -14133,34 +14470,23 @@ Welsh Counties
 B. Diciture tradizionali
 Regional wine
 
-188
-
-Agricoltura
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 IX. Vini originari della Repubblica federale d’Austria
-
 A. Indicazioni geografiche
 1
 
-Vini di qualità prodotti in regioni determinate («Qualitätswein
-bestimmter Anbaugebiete»)
+Vini di qualità prodotti in regioni determinate
+(«Qualitätswein bestimmter Anbaugebiete»)
 
 1.1
 
-Nomi delle regioni viticole
+Nomi delle regioni determinate
 
 Burgenland
 Niederösterreich
 Steiermark
-
 Tirol
 Vorarlberg
 Wien
-
 1.2
 
 Nomi delle regioni determinate
@@ -14171,6 +14497,8 @@ Regione determinata Burgenland
 
 Neusiedlersee
 Neusiedlersee-Hügelland
+Mittelburgenland
+Südburgenland
 1.2.2
 
 Regione determinata Niederösterreich
@@ -14179,36 +14507,39 @@ Carnuntum
 Donauland
 Kamptal
 Kremstal
-1.2.3
 
 Thermenregion
 Traisental
 Wachau
 Weinviertel
 
+199
+
+0.916.026.81
+
+1.2.3
+
+Agricoltura
+
 Regione determinata Steiermark
 
 Süd-Oststeiermark
 Südsteiermark
-1.2.4
-
-Mittelburgenland
-Südburgenland
-
 Weststeiermark
+1.2.4
 
 Regione determinata Wien
 
 Wien
 1.3
 
-Comuni, parti di comuni, Großlagen, Riede, Flure, Einzellagen
+Comuni, parti di comuni, Grosslagen, Riede, Flure, Einzellagen
 
 1.3.1
 
 Regione determinata Neusiedlersee
 
-(a) Großlage:
+(a) Grosslage:
 Kaisergarten
 (b) Rieden, Fluren, Einzellagen:
 Altenberg
@@ -14222,7 +14553,6 @@ Heideboden
 Henneberg
 Herrnjoch
 Herrnsee
-
 Hintenaussere Weingärten
 Jungerberg
 Kaiserberg
@@ -14232,14 +14562,9 @@ Kirchberg
 Kleinackerl
 Königswiese
 Kreuzjoch
+
 Kurzbürg
 Ladisberg
-189
-
-0.916.026.81
-
-Agricoltura
-
 Lange Salzberg
 Langer Acker
 Lehendorf
@@ -14249,7 +14574,6 @@ Prädium
 Rappbühl-Weingärten
 Römerstein
 Rustenäcker
-
 Sandflur
 Sandriegel
 Satz
@@ -14272,10 +14596,10 @@ Gattendorf-Neudorf
 Gols
 Halbturn
 Illmitz
+
 Jois
 Kittsee
 Mönchhof
-
 Neudorf bei Parndorf
 Neusiedl am See
 Nickelsdorf
@@ -14284,28 +14608,36 @@ Parndorf
 Podersdorf
 Potzneusiedl
 St. Andrä am Zicksee
+
+200
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Tadten
 Wallern im Burgenland
 Weiden am See
+1.3.2
+
 Winden am See
 Zurndorf
 
-1.3.2
-
 Regione determinata Neusiedlersee-Hügelland
 
-(a) Großlagen:
+(a) Grosslagen:
 Rosaliakapelle
 Sonnenberg
+Vogelsang
 (b) Rieden, Fluren, Einzellagen:
-Adler / Hrvatski vrh
+Adler/Hrvatski vrh
 Altenberg
 Bergweinärten
 Edelgraben
 Fölligberg
 Gaisrücken
 Goldberg
-Großgebirge / Veliki vrh
+Grossgebirge/Veliki vrh
 Hasenriegel
 Haussatz
 Hochkramer
@@ -14314,51 +14646,50 @@ Isl
 Johanneshöh
 Katerstein
 Kirchberg
-190
-
-Vogelsang
-
+Kleingebirge/Mali vrh
 Kleinhöfleiner Hügel
 Klosterkeller Siegendorf
 Kogel
-Kogl / Gritsch
+Kogl/Gritsch
+
 Krci
 Kreuzweingärten
-Langäcker / Dolnj sirick
+Langäcker/Dolnj sirick
 Leithaberg
 Lichtenbergweingärten
 Marienthal
 Mitterberg
-Mönchsberg / Lesicak
+Mönchsberg/Lesicak
 Purbacher Bugstall
 Reisbühel
 Ripisce
 Römerfeld
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Kleingebirge / Mali vrh
+Römersteig
 Rosenberg
-Rübäcker / Ripisce
+Rübäcker/Ripisce
 Schmaläcker
 St. Vitusberg
+Steinhut
+Wetterkreuz
+Wolfsbach
+Zbornje
+
 (c) Comuni o parti di comuni:
 Antau
 Baumgarten
 Breitenbrunn
 Donnerskirchen
-Draßburg
-Draßburg-Baumgarten
+Drassburg
+Drassburg-Baumgarten
 Eisenstadt
 Forchtenstein
 Forchtenau
-Großhöflein
+Grosshöflein
 Hirm
 Hirm-Antau
 Hornstein
 Kleinhöflein
+
 Klingenbach
 Krensdorf
 Leithaprodersdorf
@@ -14370,16 +14701,12 @@ Mörbisch/See
 Müllendorf
 Neudörfl
 Neustift an der Rosalia
-1.3.3
-
-Römersteig
-Steinhut
-Wetterkreuz
-Wolfsbach
-Zbornje
 Oggau
 Oslip
 Pöttelsdorf
+201
+
+0.916.026.81
 Pöttsching
 Purbach/See
 Rohrbach
@@ -14391,6 +14718,10 @@ Schützengebirge
 Siegendorf
 Sigless
 Steinbrunn
+1.3.3
+
+Agricoltura
+
 Steinbrunn-Zillingtal
 Stöttera
 Stotzing
@@ -14404,7 +14735,7 @@ Zemendorf
 
 Regione determinata Mittelburgenland
 
-(a) Großlage:
+(a) Grosslage:
 Goldbachtal
 (b) Rieden, Fluren, Einzellagen:
 Altes Weingebirge
@@ -14417,6 +14748,7 @@ Hochäcker
 Hochberg
 Hochplateau
 Hölzl
+Im Weingebirge
 
 Kart
 Kirchholz
@@ -14428,20 +14760,14 @@ Sonnensteig
 Spiegelberg
 Weingfanger
 Weislkreuz
-191
 
-0.916.026.81
-
-Agricoltura
-
-Im Weingebirge
 (c) Comuni o parti di comuni:
 Deutschkreutz
 Frankenau
-Frankenau-Unterderpullendorf
+FrankenauUnterderpullendorf
 Girm
-Großmutschen
-Großwarasdorf
+Grossmutschen
+Grosswarasdorf
 Haschendorf
 Horitschon
 Kleinmutschen
@@ -14451,16 +14777,42 @@ Kobersdorf
 Kroatisch Gerersdorf
 Kroatisch Minihof
 Lackenbach
+
+Lackendorf
+Lutzmannsburg
+Mannersdorf
+Markt St. Martin
+Nebersdorf
+Neckenmarkt
+Nikitsch
+Raiding
+Raiding-Unterfrauenhaid
+Ritzing
+Stoob
+Strebersdorf
+Unterfrauenheid
+Unterpetersdorf
+Unterpullendorf
+
+202
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 1.3.4
+
+0.916.026.81
 
 Regione determinata Südburgenland
 
-(a) Großlagen:
+(a) Grosslagen:
 Pinkatal
+Rechnitzer Geschriebenstein
 (b) Rieden, Fluren, Einzellagen:
 Gotscher
 Rosengarten
 Schiller
+Tiefer Weg
+Wohlauf
 (c) Comuni o parti di comuni:
 Bonisdorf
 Burg
@@ -14480,30 +14832,10 @@ Gaas
 Gamischdorf
 Gerersdorf-Sulz
 Glasing
-Großmürbisch
+Grossmürbisch
 Güssing
-192
-
-Lackendorf
-Lutzmannsburg
-Mannersdorf
-Markt St. Martin
-Nebersdorf
-Neckenmarkt
-Nikitsch
-Raiding
-Raiding-Unterfrauenhaid
-Ritzing
-Stoob
-Strebersdorf
-Unterfrauenheid
-Unterpetersdorf
-Unterpullendorf
-
-Rechnitzer Geschriebenstein
-Tiefer Weg
-Wohlauf
-
+Güttenbach
+Hackerberg
 Hagensdorf
 Hannersdorf
 Harmisch
@@ -14516,6 +14848,7 @@ Kirchfidisch
 Kleinmürbisch
 Kohfidisch
 Königsdorf
+
 Kotezicken
 Kroatisch Tschantschendorf
 Kroatisch Ehrensdorf
@@ -14524,13 +14857,8 @@ Krottendorf bei Güssing
 Krottendorf bei Neuhaus am
 Klausenbach
 Kukmirn
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Güttenbach
-Hackerberg
+Kulmhohe Gfang
+Limbach
 Luising
 Markt-Neuhodis
 Minihof-Liebau
@@ -14552,13 +14880,12 @@ Reinersdorf
 Rohr
 Rohrbrunn
 Schallendorf
-1.3.5
-
-Kulmhohe Gfang
-Limbach
 St. Michael
 St. Nikolaus
 St. Kathrein
+203
+
+0.916.026.81
 Stadtschlaining
 Steinfurt
 Strem
@@ -14568,6 +14895,8 @@ Tobau
 Tschanigraben
 Tudersdorf
 Unterbildein
+1.3.5
+
 Urbersdorf
 Weichselbaum
 Weiden bei Rechnitz
@@ -14579,10 +14908,10 @@ Zuberbach
 
 Regione determinata Thermenregion
 
-(a) Großlagen:
+(a) Grosslagen:
 Badener Berg
 Vöslauer Hauerberg
-Weißer Stein
+Weisser Stein
 (b) Rieden, Fluren, Einzellagen:
 Am Hochgericht
 Badener Berg
@@ -14590,7 +14919,7 @@ Brunner Berg
 Dornfeld
 Goldeck
 Gradenthal
-Großriede Les’hanl
+Grossriede Les’hanl
 Hochleiten
 Holzspur
 In Brunnerberg
@@ -14600,8 +14929,25 @@ Kirchenfeld
 (c) Comuni o parti di comuni:
 Bad Fischau-Brunn
 Bad Vöslau
+Bad Fischau
+Baden
+Berndorf
+Blumau
+Blumau-Neurisshof
+Braiten
+Brunn am Gebirge
+Brunn/Schneebergbahn
+Brunnenthal
+Deutsch-Brodersdorf
+Dornau
+Dreitstetten
+Ebreichsdorf
+204
 
-Tattendorfer Steinhölle (Stahölln)
+Agricoltura
+
+Tattendorfer Steinhölle
+(Stahölln)
 Schatzberg
 Kappellenweg
 Kramer
@@ -14615,29 +14961,16 @@ Rasslerin
 Römerberg
 Satzing
 Steinfeld
-Weißer Stein
+Weisser Stein
 
-Blumau
-Blumau-Neurißhof
-193
-
-0.916.026.81
-Bad Fischau
-Baden
-Berndorf
-Brunnenthal
-Deutsch-Brodersdorf
-Dornau
-Dreitstetten
-Ebreichsdorf
 Eggendorf
 Einöde
 Enzesfeld
 Frohsdorf
 Gainfarn
 Gamingerhof
-Gießhübl
-Großau
+Giesshübl
+Grossau
 Gumpoldskirchen
 Günselsdsorf
 Guntramsdorf
@@ -14645,6 +14978,9 @@ Hirtenberg
 Josefsthal
 Katzelsdorf
 Kottingbrunn
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Landegg
 Lanzenkirchen
 Leesodrf
@@ -14660,13 +14996,6 @@ Mödling
 Möllersdorf
 Münchendorf
 Obereggendorf
-1.3.6
-
-Agricoltura
-
-Braiten
-Brunn am Gebirge
-Brunn/Schneebergbahn
 Oberwaltersdorf
 Oyenhausen
 Perchtoldsdorf
@@ -14677,9 +15006,12 @@ Reisenberg
 Schönau/Triesting
 Seibersdorf
 Siebenhaus
+1.3.6
+
+0.916.026.81
 Siegersdorf
 Sollenau
-Sooß
+Sooss
 St. Veit
 Steinabrückl
 Steinfelden
@@ -14705,31 +15037,25 @@ Zillingdorf
 
 Regione determinata Kremstal
 
-(a) Großlagen:
+(a) Grosslagen:
 Göttweiger Berg
-
 Kaiser Stiege
-
 (b) Rieden, Fluren, Einzellagen:
 Ebritzstein
 Ehrenfelser
 Emmerlingtal
 Frauengrund
-
-Goldberg
-Großer Berg
-Hausberg
-Herrentrost
-
-194
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Gartl
 Gärtling
 Gedersdorfer Kaiserstiege
+Goldberg
+Grosser Berg
+Hausberg
+Herrentrost
+Hochäcker
+Im Berg
+Kirchbühel
+
 Kogl
 Kremsleithen
 Pellingen
@@ -14740,11 +15066,22 @@ Rammeln
 Reisenthal
 Rohrendorfer Gebling
 Sandgrube
+Scheibelberg
+Schrattenpoint
+Sommerleiten
+Sonnageln
+
+205
+
+0.916.026.81
+Spiegel
+Steingraben
+Tümelstein
 (c) Comuni o parti di comuni:
 Aigen
 Angern
 Brunn im Felde
-Droß
+Dross
 Egelsee
 Eggendorf
 Furth
@@ -14763,16 +15100,8 @@ Meidling
 Neustift bei Schönberg
 1.3.7
 
-Hochäcker
-Im Berg
-Kirchbühel
-Scheibelberg
-Schrattenpoint
-Sommerleiten
-Sonnageln
-Spiegel
-Steingraben
-Tümelstein
+Agricoltura
+
 Weinzierlberg
 Zehetnerin
 
@@ -14789,7 +15118,7 @@ Stein an der Donau
 Steinaweg-Kleinwien
 Stift Göttweig
 Stratzing
-Stratzing-Droß
+Stratzing-Dross
 Thallern
 Tiefenfucha
 Unterrohrendorf
@@ -14798,7 +15127,7 @@ Weinzierl bei Krems
 
 Regione determinata Kamptal
 
-(a) Großlage:
+(a) Grosslage:
 –
 (b) Rieden, Fluren, Einzellagen:
 Anger
@@ -14808,17 +15137,6 @@ Gaisberg
 Gallenberg
 Gobelsberg
 Heiligenstein
-
-Loiser Berg
-Obritzberg
-Pfeiffenberg
-Sachsenberg
-Sandgrube
-Spiegel
-Stein
-195
-
-0.916.026.81
 Hiesberg
 Hofstadt
 Kalvarienberg
@@ -14827,13 +15145,31 @@ Kremstal
 Altenhof
 Diendorf am Walde
 Diendorf/Kamp
-Elsarn im Straßertale
+Elsarn im Strassertale
 Engabrunn
+206
+
+Loiser Berg
+Obritzberg
+Pfeiffenberg
+Sachsenberg
+Sandgrube
+Spiegel
+Stein
+Steinhaus
+Weinträgerin
+Wohra
+
 Etsdorf am Kamp
 Etsdorf-Haitzendorf
 Fernitz
 Gobelsburg
 Grunddorf
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Hadersdorf am Kamp
 Hadersdorf-Kammern
 Haindorf
@@ -14842,26 +15178,20 @@ Kamp
 Langenlois
 Lengenfeld
 Mittelberg
-1.3.8
-
-Agricoltura
-
-Steinhaus
-Weinträgerin
-Wohra
-
 Mollands
 Obernholz
 Oberreith
 Plank/Kamp
 Peith
+1.3.8
+
 Rothgraben
 Schiltern
 Schönberg am Kamp
 Schönbergneustift
 Sittendorf
 Stiefern
-Straß im Straßertale
+Strass im Strassertale
 Thürneustift
 Unterreith
 Walkersdorf
@@ -14870,21 +15200,19 @@ Zöbing
 
 Regione determinata Donauland
 
-(a) Großlagen:
+(a) Grosslagen:
 Klosterneuburger Weinberge
 Tulbinger Kogel
-
 Wagram-Donauland
-
 (b) Rieden, Fluren, Einzellagen:
 Altenberg
 Bromberg
-Erdpreß
+Erdpress
 Franzhauser
 Fuchsberg
 Gänsacker
 Georgenberg
-Glockengießer
+Glockengiesser
 Gmirk
 Goldberg
 Halterberg
@@ -14894,6 +15222,15 @@ Himmelreich
 Hirschberg
 Hochrain
 Kreitschental
+(c) Comuni o parti di comuni:
+Ahrenberg
+Abstetten
+Altenberg
+Ameisthal
+Anzenberg
+Atzelsdorf
+Atzenbrugg
+Baumgarten/Reidling
 
 Kühgraben
 Leben
@@ -14901,7 +15238,7 @@ Ortsried
 Purgstall
 Satzen
 Schillingsberg
-Schloßberg
+Schlossberg
 Sonnenried
 Steinagrund
 Traxelgraben
@@ -14912,15 +15249,6 @@ Weinlacke
 Wendelstatt
 Wora
 
-196
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-(c) Comuni o parti di comuni:
-Ahrenberg
-Abstetten
-Altenberg
-Ameisthal
 Baumgarten/Wagram
 Baumgarten/Tullnerfeld
 Chorherrn
@@ -14929,6 +15257,9 @@ Ebersdorf
 Egelsee
 Einsiedl
 Elsbach
+207
+
+0.916.026.81
 Engelmannsbrunn
 Fels
 Fels/Wagram
@@ -14938,10 +15269,10 @@ Gerasdorf b.Wien
 Gollarn
 Gösing
 Grafenwörth
-Groß-Rust
-Großriedenthal
-Großweikersdorf
-Großwiesendorf
+Gross-Rust
+Grossriedenthal
+Grossweikersdorf
+Grosswiesendorf
 Gugging
 Hasendorf
 Henzing
@@ -14960,17 +15291,14 @@ Klosterneuburg
 Königsbrunn
 Königsbrunn/Wagram
 Königstetten
-
-0.916.026.81
-
-Anzenberg
-Atzelsdorf
-Atzenbrugg
-Baumgarten/Reidling
 Kritzendorf
 Landersdorf
 Michelhausen
 Michelndorf
+1.3.9
+
+Agricoltura
+
 Mitterstockstall
 Mossbierbaum
 Neudegg
@@ -15003,25 +15331,23 @@ Wipfing
 Wolfpassing
 Wördern
 Würmla
-Zaußenberg
-Zeißelmauer
-
-197
-
-0.916.026.81
-1.3.9
-
-Agricoltura
+Zaussenberg
+Zeisselmauer
 
 Regione determinata Traisental
 
-(a) Großlage:
+(a) Grosslage:
 Traismaurer Weinberge
 (b) Rieden, Fluren, Einzellagen:
 Am Nasenberg
 Antingen
 Brunberg
+Eichberg
+Fuchsenrand
+Gerichtsberg
 Grillenbühel
+208
+
 Halterberg
 Händlgraben
 Hausberg
@@ -15029,23 +15355,17 @@ In der Wiegn’n
 In der Leithen
 Kellerberg
 Kölbing
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Kreit
 Kufferner Steinried
-
-Eichberg
-Fuchsenrand
-Gerichtsberg
 Leithen
 Schullerberg
 Sonnleiten
 Spiegelberg
-Tiegeln
-Valterl
-Weinberg
-Wiegen
-Zachling
-Zwirch
-
 (c) Comuni o parti di comuni:
 Absdorf
 Adletzberg
@@ -15062,7 +15382,7 @@ Frauendorf
 Fugging
 Gemeinlebarn
 Getzersdorf
-Großrust
+Grossrust
 Grünz
 Gutenbrunn
 Haselbach
@@ -15075,8 +15395,18 @@ Katzenberg
 Killing
 Kleinrust
 Kuffern
+Langmannersdorf
+Mitterndorf
+Neusiedl
+Neustift
 
-Nußdorf ob derTraisen
+Tiegeln
+Valterl
+Weinberg
+Wiegen
+Zachling
+Zwirch
+Nussdorf ob derTraisen
 Oberndorf am Gebirge
 Oberndorf in der Ebene
 Oberwinden
@@ -15103,33 +15433,23 @@ Wagram an der Traisen
 Waldletzberg
 Walpersdorf
 Weidling
-Weißenkrichen/Perschling
-
-198
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Langmannersdorf
-Mitterndorf
-Neusiedl
-Neustift
-1.3.10
-
+Weissenkrichen/Perschling
 Wetzmannsthal
 Wielandsthal
 Wölbing
 
-Regione determinata Carnuntum
-
-(a) Großlage:
+1.3.10 Regione determinata Carnuntum
+(a) Grosslage:
 –
 (b) Rieden, Fluren, Einzellagen:
 Aubühel
 Braunsberg
+
 Dorfbrunnenäcker
 Füllenbeutel
+209
+
+0.916.026.81
 Gabler
 Golden
 Haidäcker
@@ -15137,19 +15457,8 @@ Hausweinäcker
 Hausweingärten
 Hexenberg
 Kirchbergen
-
 Lange Letten
 Lange Weingärten
-Mitterberg
-Mühlbachacker
-Mühlweg
-Rosenberg
-Spitzerberg
-Steinriegl
-Tilhofen
-Ungerberg
-Unterschilling
-
 (c) Comuni o parti di comuni:
 Arbesthal
 Au am Leithagebirge
@@ -15175,6 +15484,17 @@ Hollern
 Hundsheim
 Mannersdorf/Leithagebirge
 
+Agricoltura
+
+Mitterberg
+Mühlbachacker
+Mühlweg
+Rosenberg
+Spitzerberg
+Steinriegl
+Tilhofen
+Ungerberg
+Unterschilling
 Margarethen am Moos
 Maria Ellend
 Moosbrunn
@@ -15186,7 +15506,7 @@ Regelsbrunn
 Rohrau
 Sarasdorf
 Scharndorf
-Schloß Prugg
+Schloss Prugg
 Schönabrunn
 Schwadorf
 Sommerein
@@ -15199,16 +15519,8 @@ Wilfleinsdorf
 Wolfsthal-Berg
 Zwölfaxing
 
-199
-
-0.916.026.81
-1.3.11
-
-Agricoltura
-
-Regione determinata Wachau
-
-(a) Großlage:
+1.3.11 Regione determinata Wachau
+(a) Grosslage:
 Frauenweingärten
 (b) Rieden, Fluren, Einzellagen:
 Burgberg
@@ -15217,23 +15529,26 @@ Goldbügeln
 Gottschelle
 Höhlgraben
 Im Weingebirge
-Niederpoigen
-Schlucht
-Setzberg
-Silberbühel
-Singerriedel
-
 Katzengraben
 Kellerweingärten
+210
+
 Kiernberg
 Klein Gebirg
 Mitterweg
 Neubergen
+Niederpoigen
+Schlucht
+Setzberg
+Silberbühel
+
+0.916.026.81
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Singerriedel
 Spickenberg
 Steiger
-Stellenleiten
-Tranthal
-
 (c) Comuni o parti di comuni:
 Aggsbach
 Aggsbach-Markt
@@ -15255,6 +15570,9 @@ Mauternbach
 Mitterarnsdorf
 Mühldorf
 
+Stellenleiten
+Tranthal
+
 Oberarnsdorf
 Oberbergern
 Oberloiben
@@ -15267,36 +15585,24 @@ St. Michael
 Tiefenfucha
 Unterbergern
 Unterloiben
-Vießling
-Weißenkirchen/Wachau
-Weißenkirchen
+Viessling
+Weissenkirchen/Wachau
+Weissenkirchen
 Willendorf
 Willendorf in der Wachau
 Wösendorf/Wachau
 
-1.3.12
-
-Regione determinata Weinviertel
-
-(a) Großlagen:
+1.3.12 Regione determinata Weinviertel
+(a) Grosslagen:
 Bisamberg-Kreuzenstein
 Falkensteiner Hügelland
 Matzner Hügel
+Retzer Weinberge
+Wolkersdorfer Hochleithen
 (b) Rieden, Fluren, Einzellagen:
 Adamsbergen
 Altenberg
 Altenbergen
-200
-
-Retzer Weinberge
-Wolkersdorfer Hochleithen
-
-Bergfeld
-Birthaler
-Bogenrain
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Alter Kirchenried
 Altes Gebirge
 Altes Weingebirge
@@ -15308,14 +15614,33 @@ Antonibergen
 Aschinger
 Auberg
 Auflangen
+
 Bergen
+Bergfeld
+Birthaler
+Bogenrain
+Bruch
+Bürsting
+Detzenberg
+Die alte Haider
+Ekartsberg
+Feigelbergen
+Fochleiten
+Freiberg
+Freybergen
+Fuchsenberg
+211
+
+0.916.026.81
+Fürstenbergen
+Gaisberg
 Galgenberg
 Gerichtsberg
 Geringen
 Goldberg
 Goldbergen
 Gollitschen
-Großbergen
+Grossbergen
 Grundern
 Haad
 Haidberg
@@ -15331,7 +15656,7 @@ Hinter der Kirchen
 Hirschberg
 Hochfeld
 Hochfeld
-Hochstraß
+Hochstrass
 Holzpoint
 Hundsbergen
 Im Inneren Rain
@@ -15344,20 +15669,23 @@ In Sechsern
 In Trenken
 Johannesbergen
 Jungbirgen
+Junge Frauenberge
+Jungherrn
+Kalvarienberg
+Kapellenfeld
+Kirchbergen
+Kirchenberg
+Kirchluss
+Kirchweinbergen
+Kogelberg
+Köhlberg
+212
 
-0.916.026.81
-Bruch
-Bürsting
-Detzenberg
-Die alte Haider
-Ekartsberg
-Feigelbergen
-Fochleiten
-Freiberg
-Freybergen
-Fuchsenberg
-Fürstenbergen
-Gaisberg
+Agricoltura
+
+Königsbergen
+Kreuten
+Lamstetten
 Lange Ried
 Lange Vierteln
 Lange Weingärten
@@ -15366,7 +15694,7 @@ Lehmfeld
 Leitenberge
 Leithen
 Lichtenberg
-Ließen
+Liessen
 Lindau
 Lissen
 Martal
@@ -15376,7 +15704,7 @@ Mitterberge
 Mühlweingärten
 Neubergergen
 Neusatzen
-Nußberg
+Nussberg
 Ölberg
 Ölbergen
 Platten
@@ -15393,22 +15721,24 @@ Rosenberg
 Roseneck
 Saazen
 Sandbergen
-201
+Sandriegl
+Satzen
+Sätzweingärten
+Sauenberg
+Sauhaut
+Saurüsseln
+Schachern
+Schanz
+Schatz
 
 0.916.026.81
-Junge Frauenberge
-Jungherrn
-Kalvarienberg
-Kapellenfeld
-Kirchbergen
-Kirchenberg
-Kirchluß
-Kirchweinbergen
-Kogelberg
-Köhlberg
-Königsbergen
-Kreuten
-Lamstetten
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Schatzberg
+Schilling
+Schmallissen
+Schmidatal
 Schwarzerder
 Sechterbergen
 Silberberg
@@ -15423,8 +15753,6 @@ Steinperz
 Stöckeln
 Stolleiten
 Strassfeld
-Stuffeln
-Tallusfeld
 (c) Comuni o parti di comuni:
 Alberndorf im Pulkautal
 Alt Höflein
@@ -15443,23 +15771,20 @@ Atzelsdorf
 Au
 Auersthal
 Auggenthal
-202
+Bad Pirawarth
+Baierdorf
+Bergau
+Bernhardsthal
+Bisamberg
+Blumenthal
+Bockfliess
+Bogenneusiedl
+Bösendürnbach
+Braunsdorf
+Breiteneich
 
-Agricoltura
-
-Sandriegl
-Satzen
-Sätzweingärten
-Sauenberg
-Sauhaut
-Saurüßeln
-Schachern
-Schanz
-Schatz
-Schatzberg
-Schilling
-Schmallissen
-Schmidatal
+Stuffeln
+Tallusfeld
 Veigelberg
 Vogelsinger
 Vordere Bergen
@@ -15476,6 +15801,8 @@ Zutrinken
 Zwickeln
 Zwiebelhab
 Zwiefänger
+Breitenwaida
+Bruderndorf
 Bullendorf
 Burgschleinitz
 Burgschleinitz-Kühnring
@@ -15493,26 +15820,24 @@ Ebendorf
 Ebenthal
 Ebersbrunn
 Ebersdorf an der Zaya
+Eggenburg
+Eggendorf am Walde
+Eggendorf
+Eibesbrunn
+Eibesthal
+Eichenbrunn
+Eichhorn
+Eitzersthal
+Engelhartstetten
+213
 
 0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Bad Pirawarth
-Baierdorf
-Bergau
-Bernhardsthal
-Bisamberg
-Blumenthal
-Bockfließ
-Bogenneusiedl
-Bösendürnbach
-Braunsdorf
-Breiteneich
-Breitenwaida
-Bruderndorf
+Engelsdorf
+Enzersdorf bei Staatz
+Enzersdorf im Thale
+Enzersfeld
 Erdberg
-Erdpreß
+Erdpress
 Ernstbrunn
 Etzmannsdorf
 Fahndorf
@@ -15545,24 +15870,28 @@ Goldgeben
 Göllersdorf
 Gösting
 Götzendorf
+Grabern
+Grafenberg
+Grafensulz
+Groissenbrunn
+Gross Ebersdorf
+Gross-Engersdorf
+Gross-Inzersdorf
+Gross-Schweinbarth
+Grossharras
+214
 
-Eggenburg
-Eggendorf am Walde
-Eggendorf
-Eibesbrunn
-Eibesthal
-Eichenbrunn
-Eichhorn
-Eitzersthal
-Engelhartstetten
-Engelsdorf
-Enzersdorf bei Staatz
-Enzersdorf im Thale
-Enzersfeld
-Großreipersdorf
-Großrußbach
-Großstelzendorf
-Großwetzdorf
+Agricoltura
+
+Grosskadolz
+Grosskrut
+Grossmeiseldorf
+Grossmugl
+Grossnondorf
+Grossreipersdorf
+Grossrussbach
+Grossstelzendorf
+Grosswetzdorf
 Grub an der March
 Grübern
 Grund
@@ -15593,23 +15922,23 @@ Hetzmannsdorf
 Hipples
 Höbersbrunn
 Hobersdorf
-203
+Höbertsgrub
+Hochleithen
+Hofern
+Hohenau an der March
+Hohenruppersdorf
+Hohenwarth
+Hohenwarth-Mühlbach
+Hollabrunn
 
-0.916.026.81
-Grabern
-Grafenberg
-Grafensulz
-Groißenbrunn
-Groß Ebersdorf
-Groß-Engersdorf
-Groß-Inzersdorf
-Groß-Schweinbarth
-Großharras
-Großkadolz
-Großkrut
-Großmeiseldorf
-Großmugl
-Großnondorf
+Commercio di prodotti agricoli – Acc. con la CE
+
+Hollenstein
+Hörersdorf
+Horn
+Hornsburg
+Hüttendorf
+Immendorf
 Inkersdorf
 Jedenspeigen
 Jetzelsdorf
@@ -15643,24 +15972,23 @@ Kleinstetteldorf
 Kleinweikersdorf
 Kleinwetzdorf
 Kleinwilfersdorf
-204
+Klement
+Kollnbrunn
+Königsbrunn
+Kottingneusiedl
+Kotzendorf
+Kreuttal
+Kreuzstetten
+Kronberg
 
-Agricoltura
-
-Höbertsgrub
-Hochleithen
-Hofern
-Hohenau an der March
-Hohenruppersdorf
-Hohenwarth
-Hohenwarth-Mühlbach
-Hollabrunn
-Hollenstein
-Hörersdorf
-Horn
-Hornsburg
-Hüttendorf
-Immendorf
+0.916.026.81
+Kühnring
+Laa an der Thaya
+Ladendorf
+Langenzersdorf
+Lanzendorf
+Leitzersdorf
+Leobendorf
 Leodagger
 Limberg
 Loidesthal
@@ -15694,24 +16022,24 @@ Mollmannsdorf
 Mörtersdorf
 Mühlbach a. M.
 Münichsthal
+Naglern
+Nappersdorf-Kammersdorf
+Neubau
+Neudorf bei Staatz
+Neuruppersdorf
+Neusiedl/Zaya
+Nexingin
+215
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-Klement
-Kollnbrunn
-Königsbrunn
-Kottingneusiedl
-Kotzendorf
-Kreuttal
-Kreuzstetten
-Kronberg
-Kühnring
-Laa an der Thaya
-Ladendorf
-Langenzersdorf
-Lanzendorf
-Leitzersdorf
-Leobendorf
+0.916.026.81
+Niederabsdorf
+Niederfellabrunn
+Niederhollabrunn
+Niederkreuzstetten
+Niederleis
+Niederrussbach
+Niederschleinz
+Niedersulz
 Nursch
 Oberdürnbach
 Oberfellabrunn
@@ -15728,7 +16056,7 @@ Oberparschenbrunn
 Oberravelsbach
 Oberretzbach
 Oberrohrbach
-Oberrußbach
+Oberrussbach
 Oberschoderlee
 Obersdorf
 Obersteinabrunn
@@ -15744,26 +16072,29 @@ Ottendorf
 Ottenthal
 Paasdorf
 Palterndorf
+Palterndorf/Dobermannsdorf
+Paltersdorf
+Passauerhof
+Passendorf
+Patzenthal
+Patzmannsdorf
+Peigarten
+216
 
-0.916.026.81
-Naglern
-Nappersdorf-Kammersdorf
-Neubau
-Neudorf bei Staatz
-Neuruppersdorf
-Neusiedl/Zaya
-Nexingin
-Niederabsdorf
-Niederfellabrunn
-Niederhollabrunn
-Niederkreuzstetten
-Niederleis
-Niederrußbach
-Niederschleinz
-Niedersulz
+Agricoltura
+
+Pellendorf
+Pernersdorf
+Pernhofen
+Pettendorf
+Pfaffendorf
+Pfaffstetten
+Pfösing
+Pillersdorf
+Pillichsdorf
 Pirawarth
 Platt
-Pleißling
+Pleissling
 Porrau
 Pottenhofen
 Poysbrunn
@@ -15793,25 +16124,25 @@ Retz-Stadt
 Retzbach
 Reyersdorf
 Riedenthal
-205
+Ringelsdorf
+Ringelsdorf-Niederabsdorf
+Ringendorf
+Rodingersdorf
+Roggendorf
+Rohrbach
 
-0.916.026.81
-Palterndorf/Dobermannsdorf
-Paltersdorf
-Passauerhof
-Passendorf
-Patzenthal
-Patzmannsdorf
-Peigarten
-Pellendorf
-Pernersdorf
-Pernhofen
-Pettendorf
-Pfaffendorf
-Pfaffstetten
-Pfösing
-Pillersdorf
-Pillichsdorf
+Commercio di prodotti agricoli – Acc. con la CE
+
+Rohrendorf/Pulkau
+Ronthal
+Röschitz
+Röschitzklein
+Roseldorf
+Rückersdorf
+Russbach
+Schalladorf
+Schleinbach
+Schletz
 Schönborn
 Schöngrabern
 Schönkirchen
@@ -15834,8 +16165,8 @@ Sitzenhart
 Sonnberg
 Sonndorf
 Spannberg
-St. Bernhard-Frauenhofen
-St. Ulrich
+St.Bernhard-Frauenhofen
+St.Ulrich
 Staatz
 Staatz-Kautzendorf
 Starnwörth
@@ -15843,26 +16174,25 @@ Steinabrunn
 Steinbrunn
 Steinebrunn
 Stetteldorf/Wagram
-206
+Stetten
+Stillfried
+Stockerau
+Stockern
+Stoitzendorf
+Straning
 
-Agricoltura
-
-Ringelsdorf
-Ringelsdorf-Niederabsdorf
-Ringendorf
-Rodingersdorf
-Roggendorf
-Rohrbach
-Rohrendorf/Pulkau
-Ronthal
-Röschitz
-Röschitzklein
-Roseldorf
-Rückersdorf
-Rußbach
-Schalladorf
-Schleinbach
-Schletz
+0.916.026.81
+Stranzendorf
+Streifing
+Streitdorf
+Stronsdorf
+Stützenhofen
+Sulz im Weinviertel
+Suttenbrunn
+Tallesbrunn
+Traunfeld
+Tresdorf
+Ulrichskirchen
 Ulrichskirchen-Schleinbach
 Ungerndorf
 Unterdürnbach
@@ -15894,39 +16224,14 @@ Wetzleinsdorf
 Weyerburg
 Wieselsfeld
 Wiesern
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Stetten
-Stillfried
-Stockerau
-Stockern
-Stoitzendorf
-Straning
-Stranzendorf
-Streifing
-Streitdorf
-Stronsdorf
-Stützenhofen
-Sulz im Weinviertel
-Suttenbrunn
-Tallesbrunn
-Traunfeld
-Tresdorf
-Ulrichskirchen
-Ziersdorf
-Zissersdorf
-Zistersdorf
-Zlabern
-1.3.13
-
 Wildendürnbach
 Wilfersdorf
 Wilhelmsdorf
 Windisch-Baumgarten
 Windpassing
+217
+
+0.916.026.81
 Wischathal
 Wolfpassing an der Hochleithen
 Wolfpassing
@@ -15936,17 +16241,24 @@ Wollmannsberg
 Wullersdorf
 Wultendorf
 Wulzeshofen
+
+Agricoltura
+
 Würnitz
 Zellerndorf
 Zemling
+Ziersdorf
+Zissersdorf
+Zistersdorf
+Zlabern
 Zogelsdorf
 Zwentendorf
 Zwingendorf
 
-Regione determinata Südsteiermark
-
-(a) Großlagen:
+1.3.13 Regione determinata Südsteiermark
+(a) Grosslagen:
 Sausal
+Südsteirisches Rebenland
 (b) Rieden, Fluren, Einzellagen:
 Altenberg
 Brudersegg
@@ -15956,9 +16268,9 @@ Eckberg
 Eichberg
 Einöd
 Gauitsch
-Graßnitzberg
+Grassnitzberg
 Harrachegg
-Hochgraßnitzberg
+Hochgrassnitzberg
 Karnerberg
 Kittenberg
 Königsberg
@@ -15968,13 +16280,23 @@ Mitteregg
 (c) Comuni o parti di comuni:
 Aflenz an der Sulm
 Altenbach
+Altenberg
+Arnfels
+Berghausen
+Brudersegg
+Burgstall
+Eckberg
+Ehrenhausen
+Eichberg-Arnfels
+Eichberg-Trautenburg
+Einöd
+218
 
-Südsteirisches Rebenland
-Nußberg
+Nussberg
 Obegg
-Päßnitzerberger Römerstein
+Pässnitzerberger Römerstein
 Pfarrweingarten
-Schloßberg
+Schlossberg
 Sernauberg
 Speisenberg
 Steinriegl
@@ -15987,21 +16309,6 @@ Witscheiner Herrenberg
 Zieregg
 Zoppelberg
 
-Goldes
-Göttling
-207
-
-0.916.026.81
-Altenberg
-Arnfels
-Berghausen
-Brudersegg
-Burgstall
-Eckberg
-Ehrenhausen
-Eichberg-Arnfels
-Eichberg-Trautenburg
-Einöd
 Empersdorf
 Ewitsch
 Flamberg
@@ -16010,43 +16317,15 @@ Gamlitz
 Gauitsch
 Glanz
 Gleinstätten
-Langaberg
-Langegg
-Lebring - St. Margarethen
-Leibnitz
-Leutschach
-Lieschen
-Maltschach
-Mattelsberg
-Mitteregg
-Muggenau
-Nestelbach
-Nestelberg/Heimschuh
-Nestelberg/Großklein
-Neurath
-Obegg
-Oberfahrenbach
-Obergreith
-Oberhaag
-Oberlupitscheni
-Obervogau
-Ottenberg
-Paratheregg
-Petzles
-Pistorf
-Pößnitz
-Prarath
-Ratsch an der Weinstraße
-Remschnigg
-Rettenbach
-208
-
-Agricoltura
-
-Graßnitzberg
+Goldes
+Göttling
+Grassnitzberg
 Greith
-Großklein
-Großwalz
+
+Commercio di prodotti agricoli – Acc. con la CE
+
+Grossklein
+Grosswalz
 Grottenhof
 Grubtal
 Hainsdorf/Schwarzautal
@@ -16061,9 +16340,43 @@ Kranach
 Kranachberg
 Labitschberg
 Lang
+Langaberg
+Langegg
+Lebring-St. Margarethen
+Leibnitz
+Leutschach
+Lieschen
+Maltschach
+Mattelsberg
+Mitteregg
+Muggenau
+Nestelbach
+Nestelberg/Heimschuh
+Nestelberg/Grossklein
+Neurath
+Obegg
+Oberfahrenbach
+Obergreith
+Oberhaag
+Oberlupitscheni
+Obervogau
+Ottenberg
+Paratheregg
+Petzles
+Pistorf
+
+0.916.026.81
+Pössnitz
+Prarath
+Ratsch an der Weinstrasse
+Remschnigg
+Rettenbach
+Rettenberg
+Retznei
+Sausal
 Sausal-Kerschegg
 Schirka
-Schloßberg
+Schlossberg
 Schönberg
 Schönegg
 Seggauberg
@@ -16073,13 +16386,13 @@ St. Andrä i.S.
 St. Andrä-Höch
 St. Johann im Saggautal
 St. Nikolai im Sausal
-St. Nikolai/Draßling
+St. Nikolai/Drassling
 St. Ulrich/Waasen
 Steinbach
 Steingrub
 Steinriegel
 Sulz
-Sulztal an der Weinstraße
+Sulztal an der Weinstrasse
 Tillmitsch
 Unterfahrenbach
 Untergreith
@@ -16090,63 +16403,56 @@ Wagna
 Waldschach
 Weitendorf
 Wielitsch
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Rettenberg
-Retznei
-Sausal
-1.3.14
-
 Wildon
 Wolfsberg/Schw.
 Zieregg
 
-Regione determinata Weststeiermark
-
-(a) Großlagen:
+1.3.14 Regione determinata Weststeiermark
+(a) Grosslagen:
 –
 (b) Rieden, Fluren, Einzellagen:
 Burgegg
 Dittenberg
-Guntschenberg
+219
 
+0.916.026.81
+
+Agricoltura
+
+Guntschenberg
 Hochgrail
 St. Ulrich i. Gr.
-
 (c) Comuni o parti di comuni:
 Aibl
 Bad Gams
 Deutschlandsberg
-Frauental an der Laßnitz
+Frauental an der Lassnitz
 Graz
 Greisdorf
+Gross St. Florian
+Grossradl
+Gundersdorf
+Hitzendorf
+Hollenegg
+Krottendorf
 Lannach
 Ligist
 Limberg
 Marhof
 Mooskirchen
 Pitschgau
+
 Preding
 Schwanberg
 Seiersberg
 St. Bartholomä
 St. Martin i.S.
 St. Stefan ob Stainz
-
-Groß St. Florian
-Großradl
-Gundersdorf
-Hitzendorf
-Hollenegg
-Krottendorf
 St. Johann ob Hohenburg
 St. Peter i.S.
 Stainz
 Stallhofen
-Straßgang
+Strassgang
 Sulmeck-Greith
 Unterbergla
 Unterfresen
@@ -16154,15 +16460,10 @@ Weibling
 Wernersdorf
 Wies
 
-1.3.15
-
-Regione determinata Südoststeiermark
-
-(a) Großlagen:
+1.3.15 Regione determinata Südoststeiermark
+(a) Grosslagen:
 Oststeirisches Hügelland
-
 Vulkanland
-
 (b) Rieden, Fluren, Einzellagen:
 Annaberg
 Buchberg
@@ -16175,6 +16476,7 @@ Kirchleiten
 Klöchberg
 Königsberg
 Prebensdorfberg
+Rathenberg
 
 Reiting
 Ringkogel
@@ -16182,26 +16484,30 @@ Rosenberg
 Saziani
 Schattauberg
 Schemming
-Schloßkogel
+Schlosskogel
 Seindl
 Steintal
 Stradenberg
 Sulzberg
-209
+Weinberg
 
-0.916.026.81
-Rathenberg
 (c) Comuni o parti di comuni:
 Aigen
 Albersdorf-Prebuch
 Allerheiligen bei Wildon
 Altenmarkt bei Fürstenfeld
 Altenmarkt bei Riegersburg
+
 Aschau
 Aschbach bei Fürstenfeld
 Auersbach
 Aug-Radisch
 Axbach
+
+220
+
+Commercio di prodotti agricoli – Acc. con la CE
+
 Bad Waltersdorf
 Bad Radkersburg
 Bad Gleichenberg
@@ -16209,39 +16515,6 @@ Bairisch Kölldorf
 Baumgarten bei Gnas
 Bierbaum am Auersbach
 Bierbaum
-Entschendorf
-Etzersdorf-Rollsdorf
-Fehring
-Feldbach
-Fischa
-Fladnitz im Raabtal
-Flattendorf
-Floing
-Frannach
-Frösaugraben
-Frössauberg
-Frutten
-Frutten-Geißelsdorf
-Fünfing bei Gleisdorf
-Fürstenfeld
-Gabersdorf
-Gamling
-Gersdorf an der Freistritz
-Gießelsdorf
-Gleichenberg-Dorf
-Gleisdorf
-Glojach
-Gnaning
-Gnas
-Gniebing
-Goritz
-Gosdorf
-Gossendorf
-210
-
-Agricoltura
-
-Weinberg
 Breitenfeld/Rittschein
 Buch-Geiseldorf
 Burgfeld
@@ -16259,6 +16532,56 @@ Edla
 Eichberg bei Hartmannsdorf
 Eichfeld
 Entschendorf am Ottersbach
+Entschendorf
+Etzersdorf-Rollsdorf
+Fehring
+Feldbach
+Fischa
+Fladnitz im Raabtal
+Flattendorf
+Floing
+Frannach
+Frösaugraben
+Frössauberg
+Frutten
+Frutten-Geisselsdorf
+Fünfing bei Gleisdorf
+Fürstenfeld
+Gabersdorf
+Gamling
+Gersdorf an der Freistritz
+Giesselsdorf
+Gleichenberg-Dorf
+Gleisdorf
+Glojach
+Gnaning
+
+0.916.026.81
+Gnas
+Gniebing
+Goritz
+Gosdorf
+Gossendorf
+Grabersdorf
+Grasdorf
+Greinbach
+Grosshartmannsdorf
+Grössing
+Grosssteinbach
+Grosswilfersdorf
+Grub
+Gruisla
+Gschmaier
+Gutenberg an der Raabklamm
+Gutendorf
+Habegg
+Hainersdorf
+Haket
+Halbenrain
+Hart bei Graz
+Hartberg
+Hartberg-Umgebung
+Hartl
 Hartmannsdorf
 Haselbach
 Hatzendorf
@@ -16280,6 +16603,9 @@ Ilztal
 Jagerberg
 Jahrbach
 Jamm
+221
+
+0.916.026.81
 Johnsdorf-Brunn
 Jörgen
 Kaag
@@ -16287,58 +16613,6 @@ Kaibing
 Kainbach
 Lalch
 Kapfenstein
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Grabersdorf
-Grasdorf
-Greinbach
-Großhartmannsdorf
-Grössing
-Großsteinbach
-Großwilfersdorf
-Grub
-Gruisla
-Gschmaier
-Gutenberg an der Raabklamm
-Gutendorf
-Habegg
-Hainersdorf
-Haket
-Halbenrain
-Hart bei Graz
-Hartberg
-Hartberg-Umgebung
-Hartl
-Leitersdorf im Raabtal
-Lembach bei Riegersburg
-Lödersdorf
-Löffelbach
-Loipersdorf bei Fürstenfeld
-Lugitsch
-Maggau
-Magland
-Mahrensdorf
-Maierdorf
-Maierhofen
-Markt Hartmannsdorf
-Marktl
-Merkendorf
-Mettersdorf am Saßbach
-Mitterdorf an der Raab
-Mitterlabill
-Mortantsch
-Muggendorf
-Mühldorf bei Feldbach
-Mureck
-Murfeld
-Nägelsdorf
-Nestelbach im Ilztal
-Neudau
-Neudorf
-Neusetz
-
-0.916.026.81
 Karbach
 Kirchberg an der Raab
 Klapping
@@ -16358,37 +16632,38 @@ Kulm bei Weiz
 Laasen
 Labuch
 Landscha bei Weiz
-Laßnitzhöhe
-Pischelsdorf in der Steiermark
-Plesch
-Pöllau
-Pöllauberg
-Pölten
-Poppendorf
-Prebensdorf
-Pressguts
-Pridahof
-Puch bei Weiz
-Raabau
-Rabenwald
-Radersdorf
-Radkersburg Umgebung
-Radochen
-Ragnitz
-Raning
-Ratschendorf
-Reichendorf
-Reigersberg
-Reith bei Hartmannsdorf
-Rettenbach
-Riegersburg
-Ring
-Risola
-Rittschein
-Rohr an der Raab
-211
+Lassnitzhöhe
+Leitersdorf im Raabtal
+Lembach bei Riegersburg
+Lödersdorf
+Löffelbach
+Loipersdorf bei Fürstenfeld
+Lugitsch
+Maggau
+Magland
+Mahrensdorf
+Maierdorf
+Maierhofen
+Markt Hartmannsdorf
+Marktl
+Merkendorf
+Mettersdorf am Sassbach
+Mitterdorf an der Raab
+Mitterlabill
+Mortantsch
+Muggendorf
+Mühldorf bei Feldbach
+222
 
-0.916.026.81
+Agricoltura
+
+Mureck
+Murfeld
+Nägelsdorf
+Nestelbach im Ilztal
+Neudau
+Neudorf
+Neusetz
 Neustift
 Nitscha
 Oberdorf am Hochegg
@@ -16410,36 +16685,36 @@ Petzelsdorf
 Pichla bei Radkersburg
 Pichla
 Pirsching am Traubenberg
-St. Johann bei Herberstein
-St. Veit am Vogau
-St. Kind
-St. Anna am Aigen
-St. Georgen an der Stiefing
-St. Johann in der Haide
-St. Margarethen an der Raab
-St. Nikolai ob Draßling
-St. Marein bei Graz
-St. Magdalena am Lemberg
-St. Stefan im Rosental
-St. Lorenzen am Wechsel
-Stadtbergen
-Stainz bei Straden
-Stang bei Hatzendorf
-Staudach
-Stein
-Stocking
-Straden
-Straß
-Stubenberg
-Sulz bei Gleisdorf
-Sulzbach
-Takern
-Tatzen
-Tautendorf
-212
+Pischelsdorf in der Steiermark
+Plesch
+Pöllau
+Pöllauberg
+Pölten
+Poppendorf
+Prebensdorf
+Pressguts
+Pridahof
+Puch bei Weiz
+Raabau
+Rabenwald
+Radersdorf
+Radkersburg Umgebung
+Radochen
+Ragnitz
+Raning
+Ratschendorf
 
-Agricoltura
+Commercio di prodotti agricoli – Acc. con la CE
 
+Reichendorf
+Reigersberg
+Reith bei Hartmannsdorf
+Rettenbach
+Riegersburg
+Ring
+Risola
+Rittschein
+Rohr an der Raab
 Rohr bei Hartberg
 Rohrbach am Rosenberg
 Rohrbach bei Waltersdorf
@@ -16461,13 +16736,46 @@ Sinabelkirchen
 Söchau
 Speltenbach
 St. Peter am Ottersbach
+St. Johann bei Herberstein
+St. Veit am Vogau
+St. Kind
+St. Anna am Aigen
+St. Georgen an der Stiefing
+St. Johann in der Haide
+St. Margarethen an der Raab
+St. Nikolai ob Drassling
+St. Marein bei Graz
+St. Magdalena am Lemberg
+St. Stefan im Rosental
+St. Lorenzen am Wechsel
+Stadtbergen
+Stainz bei Straden
+Stang bei Hatzendorf
+Staudach
+Stein
+
+0.916.026.81
+Stocking
+Straden
+Strass
+Stubenberg
+Sulz bei Gleisdorf
+Sulzbach
+Takern
+Tatzen
+Tautendorf
+Tiefenbach bei Kaindorf
+Tieschen
+Trautmannsdorf/Oststeiermark
+Trössing
+Übersbach
 Ungerdorf
 Unterauersbach
 Unterbuch
 Unterfladnitz
 Unterkarla
 Unterlamm
-Unterlaßnitz
+Unterlassnitz
 Unterzirknitz
 Vockenberg
 Wagerberg
@@ -16479,7 +16787,7 @@ Wassen am Berg
 Weinberg an der Raab
 Weinberg
 Weinburg am Sassbach
-Weißenbach
+Weissenbach
 Weiz
 Wetzelsdorf bei Jagerberg
 Wieden
@@ -16487,32 +16795,23 @@ Wiersdorf
 Wilhelmsdorf
 Wittmannsdorf
 Wolfgruben bei Gleisdorf
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Tiefenbach bei Kaindorf
-Tieschen
-Trautmannsdorf/Oststeiermark
-Trössing
-Übersbach
-1.3.16
-
 Zehensdorf
 Zelting
 Zerlach
 Ziegenberg
 
-Regione determinata Wien
+223
 
-(a) Großlagen:
+0.916.026.81
+
+Agricoltura
+
+1.3.16 Regione determinata Wien
+(a) Grosslagen:
 Bisamberg-Wien
 Georgenberg
-
 Kahlenberg
-Nußberg
-
+Nussberg
 (b) Rieden, Fluren, Einzellagen:
 Altweingarten
 Auckenthal
@@ -16524,13 +16823,10 @@ Gabrissen
 Gallein
 Gebhardin
 Gernen
-Preußen
-Reisenberg
-Rosengartl
-
 Herrenholz
 Hochfeld
 Jungenberg
+
 Jungherrn
 Kuchelviertel
 Langteufel
@@ -16538,6 +16834,9 @@ Magdalenenhof
 Mauer
 Mitterberg
 Oberlaa
+Preussen
+Reisenberg
+Rosengartl
 Schenkenberg
 Steinberg
 Wiesthalen
@@ -16545,7 +16844,7 @@ Wiesthalen
 (c) Comuni o parti di comuni:
 Dornbach
 Grinzing
-Groß Jedlersdorf
+Gross Jedlersdorf
 Heiligenstadt
 Innere Stadt
 Josefsdorf
@@ -16555,7 +16854,7 @@ Liesing
 Mauer
 
 Neustift
-Nußdorf
+Nussdorf
 Ober Sievering
 Oberlaa-Stadt
 Ottakring
@@ -16565,29 +16864,23 @@ Stammersdorf
 Strebersdorf
 Unter Sievering
 
-1.3.17
-
-Regione determinata Vorarlberg
-
-(a) Großlagen:
+1.3.17 Regione determinata Vorarlberg
+(a) Grosslagen:
 –
 (b) Rieden, Fluren, Einzellagen:
 –
 (c) Comuni:
 Bregenz
-
 Röthis
 
-213
+224
+
+Commercio di prodotti agricoli – Acc. con la CE
 
 0.916.026.81
-1.3.18
 
-Agricoltura
-
-Regione determinata Tirol
-
-(a) Großlagen:
+1.3.18 Regione determinata Tirol
+(a) Grosslagen:
 –
 (b) Rieden, Fluren, Einzellagen:
 –
@@ -16596,9 +16889,13 @@ Zirl
 2
 
 Vini da tavola recanti un’indicazione geografica
+
 Burgenland
 Niederösterreich
 Steiermark
+Tirol
+Vorarlberg
+Wien
 
 B. Diciture tradizionali
 Ausbruchwein
@@ -16620,15 +16917,7 @@ Strohwein
 Sturm
 Trockenbeerenauslese
 
-214
-
-Tirol
-Vorarlberg
-Wien
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
+225
 
 B. Denominazioni protette per i prodotti vitivinicoli originari
 della Svizzera
@@ -16645,10 +16934,22 @@ Schwyz
 Nidwalden
 Glarus
 Fribourg/Freiburg
-Basel-Land
+Basel-Landschaft
 Basel-Stadt
 Solothurn
 Schaffhausen
+Appenzell Innerrhoden
+Appenzell Ausserrhoden
+St. Gallen
+Graubünden
+Aargau
+Thurgau
+Ticino
+Vaud
+Valais/Wallis
+Neuchâtel
+Genève
+Jura
 1.1
 
 Zürich
@@ -16669,7 +16970,8 @@ Hombrechtikon
 Küsnacht
 Kilchberg
 Männedorf
-1.1.2
+
+226
 
 Meilen
 – Appenhalde
@@ -16684,27 +16986,19 @@ Uetikon am See
 Wädenswil
 Zollikon
 
+Commercio di prodotti agricoli - Acc. con la CE
+
+1.1.2
+
+0.916.026.81
+
 Limmattal
 
 Höngg
 Oberengstringen
-1.1.3
-
-Appenzell Innerrhoden
-Appenzell Ausserrhoden
-St. Gallen
-Graubünden
-Aargau
-Thurgau
-Ticino
-Vaud
-Valais/Wallis
-Neuchâtel
-Genève
-Jura
-
 Oetwil an der Limmat
 Weiningen
+1.1.3
 
 Züricher Unterland
 
@@ -16715,79 +17009,22 @@ Bülach
 Dielsdorf
 Eglisau
 Freienstein
-
+– Teufen
 – Schloss Teufen
 Glattfelden
 Hüntwangen
 Kloten
 Lufingen
+1.1.4
+
 Niederhasli
 Niederwenigen
-215
-
-0.916.026.81
-– Teufen
+Nürensdorf
 Oberembrach
 Otelfingen
 Rafz
 Regensberg
 Regensdorf
-1.1.4
-
-Sigriswil
-Spiez
-Tschugg
-Tüscherz/Daucher
-– Alfermée
-Twann/Douane
-– St. Petersinsel/Ile St-Pierre
-Vignelz/Vigneule
-
-Luzern
-
-Aesch
-Altwis
-Dagmersellen
-216
-
-Kleinandelfingen
-– Schiterberg
-Marthalen
-Neftenbach
-– Wartberg
-Ossingen
-Pfungen
-Rheinau
-Rickenbach
-Seuzach
-Stammheim
-Trüllikon
-– Rudolfingen
-– Wildensbuch
-Truttikon
-Uhwiesen (Laufen-Uhwiesen)
-Volken
-Waltalingen
-– Schloss Schwandegg
-– Schloss Giersberg
-Wiesendangen
-Wildensbuch
-Winterthur-Wülflingen
-
-Bern/Berne
-
-Biel/Bienne
-Erlach/Cerlier
-Gampelen/Champion
-Ins/Anet
-Neuenstadt/La Neuveville
-– Schafis/Chavannes
-Ligerz/Gléresse
-– Schernelz
-Oberhofen
-1.3
-
-Nürensdorf
 Steinmaur
 Wasterkingen
 Wil
@@ -16819,41 +17056,91 @@ Henggart
 Hettlingen
 Humlikon
 – Klosterberg
+
+Kleinandelfingen
+– Schiterberg
+Marthalen
+Neftenbach
+– Wartberg
+Ossingen
+Pfungen
+Rheinau
+Rickenbach
+Seuzach
+Stammheim
+Trüllikon
+– Rudolfingen
+– Wildensbuch
+Truttikon
+Uhwiesen (Laufen-Uhwiesen)
+Volken
+Waltalingen
+– Schloss Schwandegg
+– Schloss Giersberg
+Wiesendangen
+Wildensbuch
+Winterthur-Wülflingen
+
+227
+
+0.916.026.81
+
 1.2
+
+Bern/Berne
+
+Biel/Bienne
+Erlach/Cerlier
+Gampelen/Champion
+Ins/Anet
+Neuenstadt/La Neuveville
+– Schafis/Chavannes
+Ligerz/Gléresse
+– Schernelz
+Oberhofen
+1.3
+
+Sigriswil
+Spiez
+Tschugg
+Tüscherz/Daucher
+– Alfermée
+Twann/Douane
+– St. Petersinsel/Ile St-Pierre
+Vignelz/Vigneule
+
+Luzern
+
+Aesch
+Altwis
+Dagmersellen
+Ermensee
+Gelfingen
+Heidegg
+1.4
 
 Agricoltura
 
-Gelfingen
-Heidegg
 Hitzkirch
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Ermensee
+Hohenrain
 Horw
 Meggen
-1.4
-
-Flüelen
-Schwyz
-
-Altendorf
-Küssnacht am Rigi
-Leutschen
-1.6
-
-Hohenrain
 Weggis
 
 Uri
 
 Bürglen
+Flüelen
 1.5
 
-0.916.026.81
+Schwyz
 
+Altendorf
+Küssnacht am Rigi
+Leutschen
 Wangen
 Wollerau
+1.6
 
 Nidwalden
 
@@ -16863,6 +17150,7 @@ Stans
 Glarus
 
 Niederurnen
+Glarus
 1.8
 
 Fribourg/Freiburg
@@ -16871,13 +17159,19 @@ Vully
 – Nant
 – Praz
 – Sugiez
-1.9
+
+228
 
 – Môtier
 – Mur
 Cheyres
 Font
-Basel-Land
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+1.9
+
+Basel-Landschaft
 
 Aesch
 – Tschäpperli
@@ -16894,7 +17188,7 @@ Itingen
 Liestal
 1.10
 
-Glarus
+0.916.026.81
 
 Maisprach
 Muttenz
@@ -16919,16 +17213,6 @@ Solothurn
 Buchegg
 Dornach
 Erlinsbach
-
-Hofstetten
-Rodersdorf
-Witterswil
-217
-
-0.916.026.81
-
-Agricoltura
-
 Flüh
 1.12
 
@@ -16948,6 +17232,10 @@ Osterfingen
 Rüdlingen
 Schaffhausen
 1.13
+
+Hofstetten
+Rodersdorf
+Witterswil
 
 – Heerenberg
 – Munot
@@ -16970,6 +17258,10 @@ Oberegg
 Appenzell Ausserrhoden
 
 Lutzenberg
+
+229
+
+0.916.026.81
 1.15
 
 St. Gallen
@@ -16994,8 +17286,33 @@ Grabs
 Heerbrugg
 Jona
 Marbach
+1.16
 
-218
+Maienfeld
+– St. Luzisteig
+Malans
+Mesolcina
+Monticello
+Roveredo
+San Vittore
+Verdabbio
+Zizers
+
+Aargau
+
+Auenstein
+Baden
+Bergdietikon
+– Herrenberg
+Biberstein
+Birmenstorf
+Böttstein
+Bözen
+Bremgarten
+– Stadtreben
+Döttingen
+Effingen
+230
 
 Mels
 Oberriet
@@ -17018,53 +17335,22 @@ Weesen
 Werdenberg
 Wil
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-1.16
-
 Graubünden
 
 Bonaduz
 Cama
-
 Chur
 Domat/Ems
-
 Felsberg
 Fläsch
 Grono
 Igis
 Jenins
 Leggia
-Maienfeld
-– St. Luzisteig
-
-Malans
-Mesolcina
-Monticello
-Roveredo
-San Vittore
-Verdabbio
-Zizers
-
 1.17
 
-0.916.026.81
+Agricoltura
 
-Aargau
-
-Auenstein
-Baden
-Bergdietikon
-– Herrenberg
-Biberstein
-Birmenstorf
-Böttstein
-Bözen
-Bremgarten
-– Stadtreben
-Döttingen
-Effingen
 Egliswil
 Elfingen
 Endingen
@@ -17077,6 +17363,9 @@ Gebensdorf
 Gipf-Oberfrick
 Habsburg
 Herznach
+
+Commercio di prodotti agricoli - Acc. con la CE
+
 Hornussen
 – Stiftshalde
 Hottwil
@@ -17086,7 +17375,10 @@ Klingnau
 Küttigen
 Lengnau
 Lenzburg
-
+– Goffersberg
+– Burghalden
+Magden
+Manndach
 Meisterschwanden
 Mettau
 Möriken
@@ -17102,6 +17394,10 @@ Remigen
 Rüfnach
 – Bödeler
 – Rütiberg
+1.18
+
+0.916.026.81
+
 Schaffisheim
 Schinznach
 Schneisingen
@@ -17120,24 +17416,19 @@ Villigen
 – Schlossberg
 – Steinbrüchler
 Villnachern
-219
-
-0.916.026.81
-– Goffersberg
-– Burghalden
-Magden
-Manndach
+Wallenbach
+Wettingen
+Wil
+Wildegg
 Wittnau
 Würenlingen
 Würenlos
-1.18
+Zeiningen
+Zufikon
 
 Thurgau
 
-1.18.1
-
-Produktionszone I
-
+1.18.1 Produktionszone I
 Diessenhofen
 – St. Katharinental
 Frauenfeld
@@ -17153,7 +17444,6 @@ Niederneuenforn
 – Trottenhalde
 – Landvogt
 – Chrachenfels
-1.18.2
 
 Nussbaumen
 – St.Anna-Oelenberg
@@ -17170,36 +17460,14 @@ Uesslingen
 – Steigässli
 Warth
 – Karthause Ittingen
-Sulgen
-– Schützenhalde
-Weinfelden
-– Bachtobel
-– Scherbengut
-– Schloss Bachtobel
-Schmälzler
-Straussberg
-Sunnehalde
-Thurgut
 
-Produktionszone III
+231
 
-Berlingen
-Ermatingen
-Eschenz
-– Freudenfels
-Fruthwilen
+0.916.026.81
 
-220
+Agricoltura
 
-Wallenbach
-Wettingen
-Wil
-Wildegg
-Zeiningen
-Zufikon
-
-Produktionszone II
-
+1.18.2 Produktionszone II
 Amlikon
 Amriswil
 Buchackern
@@ -17210,9 +17478,25 @@ Griesenberg
 Hessenreuti
 Märstetten
 – Ottenberg
-1.18.3
 
-Agricoltura
+Sulgen
+– Schützenhalde
+Weinfelden
+– Bachtobel
+– Scherbengut
+– Schloss Bachtobel
+– Schmälzler
+– Straussberg
+– Sunnehalde
+– Thurgut
+
+1.18.3 Produktionszone III
+Berlingen
+Ermatingen
+Eschenz
+– Freudenfels
+Fruthwilen
+1.19
 
 Mammern
 Mannenbach
@@ -17220,37 +17504,47 @@ Salenstein
 – Arenenberg
 Steckborn
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-1.19
-
 Ticino
 
-1.19.1
-
-Bellinzona
-
+1.19.1 Bellinzona
 Arbedo-Castione
 Bellinzona
 Cadenazzo
+Camorino
+Giubiasco
+Gnosca
 Gorduno
 Gudo
 Lumino
-Medeglia
-Moleno
-Monte Carasso
-1.19.2
-
-Agno
-Agra
-Aranno
-Arogno
-
+1.19.2 Blenio
+Corzoneso
+Dongio
+Malvaglia
+Ponte-Valentino
+Semione
+1.19.3 Leventina
+Anzonico
+Bodio
+Giornico
 Personico
 Pollegio
 
-Locarno
+232
 
+Medeglia
+Moleno
+Monte Carasso
+Pianezzo
+Preonzo
+Robasacco
+Sanantonino
+Sementina
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+1.19.4 Locarno
 Ascona
 Auressio
 Berzona
@@ -17268,35 +17562,6 @@ Gordola
 Intragna
 Lavertezzo
 Locarno
-1.19.5
-
-Ponto Valentino
-Semione
-
-Leventina
-
-Anzonico
-Bodio
-Giornico
-1.19.4
-
-Camorino
-Giubiasco
-Gnosca
-Pianezzo
-Preonzo
-Robasacco
-Sant’Antonino
-Sementina
-
-Blenio
-
-Corzoneso
-Dongio
-Malvaglia
-1.19.3
-
-0.916.026.81
 
 Loco
 Losone
@@ -17316,20 +17581,27 @@ Verscio
 Vira Gambarogno
 Vogorno
 
-Lugano
-Bissone
-Bosco Luganese
-Breganzona
-Brusino Arsizio
-221
-
-0.916.026.81
+1.19.5 Lugano
+Agno
+Agra
+Aranno
+Arogno
 Astano
 Barbengo
 Bedano
 Bedigliora
 Bioggio
 Bironico
+Bissone
+Busco Luganese
+Breganzona
+Brusion Arsizio
+Cademario
+Cadempino
+Cadro
+Cagiallo
+Camignolo
+Canobbio
 Carabbia
 Carabietta
 Carona
@@ -17337,6 +17609,7 @@ Caslano
 Cimo
 Comano
 Croglio
+
 Cureggia
 Cureglia
 Curio
@@ -17359,19 +17632,14 @@ Mezzovico-Vira
 Miglieglia
 Montagnola
 Monteggio
-1.19.6
-
-Cademario
-Cadempino
-Cadro
-Cagiallo
-Camignolo
-Canobbio
 Morcote
 Muzzano
 Neggio
 Novaggio
 Origlio
+233
+
+0.916.026.81
 Pambio-Noranco
 Paradiso
 Pazallo
@@ -17384,10 +17652,13 @@ Roveredo
 Rovio
 Sala Capriasca
 Savosa
+
+Agricoltura
+
 Sessa
+Sorengo
 Sigirino
 Sonvico
-Sorengo
 Tesserete
 Torricella-Taverne
 Vaglio
@@ -17397,8 +17668,7 @@ Vico Morcote
 Viganello
 Villa Luganese
 
-Mendrisio
-
+1.19.6 Mendrisio
 Arzo
 Balerna
 Besazio
@@ -17409,9 +17679,9 @@ Casima
 Castel San Pietro
 Chiasso
 Chiasso-Pedrinate
-222
-
-Agricoltura
+Coldrerio
+Genestrerio
+Ligornetto
 
 Mendrisio
 Meride
@@ -17423,26 +17693,19 @@ Rancate
 Riva San Vitale
 Salorino
 Stabio
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Coldrerio
-Genestrerio
-Ligornetto
-
-0.916.026.81
-
 Tremona
 Vacallo
 
-1.19.7. Riviera
+1.19.7 Riviera
 Biasca
 Claro
 Cresciano
-1.19.8
 
-Valle Maggia
+Iragna
+Lodrino
+Osogna
 
+1.19.8 Valle Maggia
 Aurigeno
 Avegno
 Cavergno
@@ -17450,20 +17713,28 @@ Cevio
 Giumaglio
 1.20
 
+Gordevio
+Lodano
+Maggia
+Moghegno
+Someo
+
 Vaud
 
-1.20.1
-
-Région est de Lausanne
-
+1.20.1 Région est de Lausanne
 Aigle
-Belmont- sur-Lausanne
+Belmont– sur-Lausanne
 Bex
 Blonay
+234
+
 Calamin
 Chardonne
 – Cure d’Attalens
 Chexbres
+
+Commercio di prodotti agricoli - Acc. con la CE
+
 Corbeyrier
 Corseaux
 Corsier-sur-Vevey
@@ -17476,21 +17747,13 @@ Jongny
 La Tour-de-Peilz
 Lavey-Morcles
 Lutry
-1.20.2
-
-Iragna
-Lodrino
-Osogna
-Gordevio
-Lodano
-Maggia
-Moghegno
-Someo
-
 – Savuit
 Montreux
 Ollon
 Paudex
+
+0.916.026.81
+
 Puidoux
 Pully
 Riex
@@ -17508,28 +17771,27 @@ Villette
 – Châtelard
 Yvorne
 
-Région ouest de Lausanne
-
+1.20.2 Région ouest de Lausanne
 Aclens
 Allaman
 Arnex-sur-Nyon
 Arzier
 Aubonne
 Begnins
-
+Bogis-Bossey
+Borex
+Bougy-Villars
+Bremblens
 Buchillon
 Bursinel
 Bursins
 Bussigny-près-Lausanne
 Bussy-Chardonney
 Chigny
-223
-
-0.916.026.81
-Bogis-Bossey
-Borex
-Bougy-Villars
-Bremblens
+Clarmont
+Coinsins
+Colombier
+Commugny
 Coppet
 Crans-près-Céligny
 Crassier
@@ -17539,6 +17801,7 @@ Denges
 Duillier
 Dully
 Echandens
+
 Echichens
 Ecublens
 Essertines-sur-Rolle
@@ -17560,12 +17823,6 @@ Lully
 Lussy-sur-Morges
 Mex
 Mies
-1.20.3
-
-Clarmont
-Coinsins
-Colombier
-Commugny
 Monnaz
 Mont-sur-Rolle
 Morges
@@ -17574,17 +17831,23 @@ Perroy
 Prangins
 Préverenges
 Prilly
+235
+
+0.916.026.81
 Reverolle
 Rolle
 Romanel-sur-Morges
 Saint-Livres
 Saint-Prex
+Saint-Sulpice
 Signy-Avenex
 St-Saphorin-sur-Morges
 Tannay
 Tartegnin
-Saint-Sulpice
 Tolochenaz
+
+Agricoltura
+
 Trélex
 Vaux-sur-Morges
 Vich
@@ -17596,8 +17859,7 @@ Vufflens-le-Château
 Vullierens
 Yens
 
-Côtes-de-l’Orbe
-
+1.20.3 Côtes-de-l’Orbe
 Agiez
 Arnex-sur-Orbe
 Baulmes
@@ -17609,9 +17871,7 @@ Chavornay
 Corcelles-sur-Chavornay
 Eclépens
 Essert-sous-Champvent
-224
-
-Agricoltura
+La Sarraz
 
 Mathod
 Montcherand
@@ -17625,42 +17885,31 @@ Valeyres-sous-Rances
 Villars-sous-Champvent
 Yvonand
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-La Sarraz
-1.20.4
-
-Nord vaudois
-
+1.20.4 Nord vaudois
 Bonvillars
 Concise
 Corcelles-près-Concise
 Fiez
 Fontaines-sur-Grandson
-1.20.5
-
-Vully
-
-Bellerive
-Chabrey
-Champmartin
-Constantine
-1.21
 
 Grandson
 Montagny-près-Yverdon
 Novalles
 Onnens
 Valeyres-sous-Montagny
+
+1.20.5 Vully
+Bellerive
+Chabrey
+Champmartin
+Constantine
+
 Montmagny
 Mur
 Vallamand
 Villars-le-Grand
 
-Valais/Wallis
-
+1.21 Valais/Wallis
 Agarn
 Ardon
 Ausserberg
@@ -17668,6 +17917,8 @@ Ayent
 – Signèse
 Baltschieder
 Bovernier
+– Trémazières
+
 Bratsch
 Brig/Brigue
 Chablais
@@ -17675,8 +17926,12 @@ Chalais
 Chamoson
 – Ravanay
 – Saint-Pierre-de-Clage
-– Trémazières
 Charrat
+
+236
+
+Commercio di prodotti agricoli - Acc. con la CE
+
 Chermignon
 – Ollon
 Chippis
@@ -17692,7 +17947,8 @@ Fully
 – Beudon
 – Branson
 – Châtaignier
-
+Gampel
+Grimisuat
 – Champlan
 – Molignon
 – Le Mont
@@ -17719,17 +17975,19 @@ Miège
 Montana
 – Corin
 Monthey
+Muzot
 Nax
 Nendaz
 Niedergesteln
-Port-Valais
-– Les Evouettes
-225
 
 0.916.026.81
-Gampel
-Grimisuat
+
+Port-Valais
+– Les Evouettes
+Randogne
+– Loc
 Raron/Rarogne
+Ravyre
 Riddes
 Saillon
 Saint-Léonard
@@ -17759,10 +18017,6 @@ Sion
 – Lentine
 – Maragnenaz
 – Molignon
-1.22
-
-Randogne
-– Loc
 – Le Mont
 – Mont d’Or
 – Montorge
@@ -17775,17 +18029,58 @@ Troistorrents
 Turtmann/Tourtemagne
 Varen/Varone
 Venthône
+237
+
+0.916.026.81
 – Anchette
 – Darnonaz
+Vernayaz
 Vernamiège
 Vétroz
 – Balavaud
 – Magnot
 Veyras
+1.22
+
+Gorgier
+Hauterive
+Le Landeron
+Neuchâtel
+– Champréveyres
+– La Coudre
+Peseux
+Saint-Aubin
+Saint-Blaise
+Vaumarcus
+
+Genève
+
+Aire-la-Ville
+Anières
+Avully
+Avusy
+Bardonnex
+– Charrot
+– Landecy
+Bellevue
+Bernex
+– Lully
+Cartigny
+Céligny ou Côte Céligny
+Chancy
+Choulex
+Collex-Bossy
+Collonge-Bellerive
+Cologny
+Confignon
+Corsier
+Dardagny
+– Essertines
+Genthod
+
+238
+
 – Bernune
-Muzot
-Ravyre
-Vernayaz
 Vex
 Vionnaz
 Visp/Viège
@@ -17807,56 +18102,12 @@ Cornaux
 Cortaillod
 Cressier
 Fresens
-
-226
+1.23
 
 Agricoltura
 
-Gorgier
-Hauterive
-Le Landeron
-Neuchâtel
-– Champréveyres
-– La Coudre
-Peseux
-Saint-Aubin
-Saint-Blaise
-Vaumarcus
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-1.23
-
-Genève
-
-Aire-la-Ville
-Anières
-Bardonnex
-– Charrot
-– Landecy
-Bellevue
-Bernex
-– Lully
-Cartigny
-Céligny ou Côte Céligny
-Chancy
-Choulex
-Collex-Bossy
-Collonge-Bellerive
-Cologny
-Confignon
-Corsier
-Dardagny
-– Essertines
-Genthod
 Gy
 Hermance
-1.24
-
-0.916.026.81
-
-Avully
-Avusy
 Jussy
 Laconnex
 Meinier
@@ -17877,10 +18128,15 @@ Vandoeuvres
 Vernier
 Veyrier
 
+Commercio di prodotti agricoli - Acc. con la CE
+
+1.24
+
+0.916.026.81
+
 Jura
 
 Buix
-
 Soyhières
 
 II. Diciture tradizionali svizzere
@@ -17898,7 +18154,6 @@ Fendant
 Goron
 Grand Cru
 Kontrollierte Ursprungsbezeichnung
-
 La Gerle
 Landwein
 Nostrano
@@ -17914,7 +18169,7 @@ Vinatura
 VITI
 Winzerwy
 
-227
+239
 
 0.916.026.81
 
@@ -17934,11 +18189,14 @@ Ermitage/Hermitage
 
 Johannisberg
 
-II. Fatte salve le disposizioni dell’articolo 6 del presente Allegato relative alla protezione delle denominazioni tradizionali, e in attesa che la Svizzera adotti, entro tre
-anni a decorrere dall’entrata in vigore del presente Allegato, le disposizioni regolamentari necessarie per definire i nomi sotto elencati affinché essi possano beneficiare di una protezione in quanto diciture tradizionali ai sensi del titolo II del presente
-Allegato, tali nomi possono essere utilizzati per designare e presentare vini originari
-della Svizzera, a condizione che siano commercializzati al di fuori del territorio della
-Comunità:
+II. Fatte salve le disposizioni dell’articolo 6 del presente Allegato relative alla
+protezione delle denominazioni tradizionali, e in attesa che la Svizzera adotti, entro
+tre anni a decorrere dall’entrata in vigore del presente Allegato, le disposizioni
+regolamentari necessarie per definire i nomi sotto elencati affinché essi possano
+beneficiare di una protezione in quanto diciture tradizionali ai sensi del titolo II del
+presente Allegato, tali nomi possono essere utilizzati per designare e presentare vini
+originari della Svizzera, a condizione che siano commercializzati al di fuori del
+territorio della Comunità:
 –
 
 Auslese
@@ -18011,15 +18269,15 @@ Vin de paille
 
 Vin doux naturel
 
-228
+–
+
+Weissherbst
+
+240
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-–
-
 0.916.026.81
-
-Weissherbst
 
 Tuttavia, conformemente all’Allegato I del regolamento (CEE) n. 3201/90, i nomi
 «Auslese», «Beerliwein» e «Spätlese» possono essere utilizzati per la commercializzazione nella Comunità.
@@ -18044,13 +18302,14 @@ importati per sperimentazioni scientifiche o tecniche, nel limite di un ettolitr
 
 e)
 
-destinati alle rappresentanze diplomatiche, a consolati e corpi assimilati, importati nel quadro delle franchigie autorizzate per i predetti destinatari;
+destinati alle rappresentanze diplomatiche, a consolati e corpi assimilati,
+importati nel quadro delle franchigie autorizzate per i predetti destinatari;
 
 f)
 
 che costituiscono l’approvvigionamento dei mezzi di trasporto internazionali.
 
-229
+241
 
 0.916.026.81
 
@@ -18075,14 +18334,16 @@ ultimo dall’Atto relativo alle condizioni di adesione della Repubblica
 austriaca, della Repubblica finlandese e del Regno di Svezia,
 – per la Svizzera, dal capitolo 39 dell’ordinanza sulle derrate alimentari,
 modificata da ultimo il 7 dicembre 1998 (RU 1999 303)
-e classificati sotto il codice 2208 della Convenzione internazionale sul sistema armonizzato di designazione e codificazione delle merci43;
+e classificati sotto il codice 2208 della Convenzione internazionale sul
+sistema armonizzato di designazione e codificazione delle merci41;
 
 b)
 
 vini aromatizzati, bevande aromatizzate a base di vino, cocktail aromatizzati
 di prodotti vitivinicoli, in seguito denominati «bevande aromatizzate», quali
 definiti,
-– per la Comunità, dal regolamento (CEE) n. 1601/91, modificato da ultimo dal regolamento (CE) n. 2061/96,
+– per la Comunità, dal regolamento (CEE) n. 1601/91, modificato da
+ultimo dal regolamento (CE) n. 2061/96,
 – per la Svizzera, dal capitolo 39 dell’ordinanza sulle derrate alimentari,
 modificata da ultimo il 7 dicembre 1998 (RU 1999 303)
 e classificate sotto i codici 2205 e 2206 della Convenzione internazionale sul
@@ -18102,9 +18363,9 @@ b)
 una delle Parti: una bevanda aromatizzata che figura nelle appendici 3 e 4,
 elaborata sul territorio della suddetta Parte;
 
-43
+41
 
-230
+242
 
 RS 0.632.11
 
@@ -18180,7 +18441,7 @@ possono essere utilizzate esclusivamente alle condizioni stabilite dalle disposi
 –
 
 sono riservate esclusivamente alle bevande spiritose e alle bevande aromatizzate originarie della Svizzera a cui si applicano.
-231
+243
 
 0.916.026.81
 
@@ -18188,7 +18449,7 @@ Agricoltura
 
 3. Fatti salvi gli articoli 22 e 23 dell’Accordo sugli aspetti dei diritti di proprietà
 intellettuale che riguardano gli scambi, di cui all’Allegato 1C dell’Accordo che
-istituisce l’Organizzazione mondiale del commercio44 (denominato in appresso
+istituisce l’Organizzazione mondiale del commercio42 (denominato in appresso
 Accordo ADPIC), le Parti adottano tutte le misure necessarie, a norma del presente
 Allegato, per garantire la protezione reciproca delle denominazioni di cui all’articolo
 4 utilizzate per designare le bevande spiritose o le bevande aromatizzate originarie
@@ -18218,9 +18479,9 @@ Nessuna disposizione del presente Allegato obbliga una Parte a proteggere una
 denominazione dell’altra Parte che non è protetta o che non è più protetta nel paese
 d’origine o che è caduta in disuso in tale paese.
 
-44
+42
 
-232
+244
 
 RS 0.632.20
 
@@ -18255,8 +18516,7 @@ b)
 
 originarie del territorio di una delle Parti e oggetto di spedizioni in piccoli
 quantitativi, secondo le seguenti modalità:
-aa) contenute nei bagagli personali dei viaggiatori a fini di consumo
-privato;
+aa) contenute nei bagagli personali dei viaggiatori a fini di consumo privato;
 bb) oggetto di spedizioni fra privati a fini di consumo privato;
 cc) comprese tra gli effetti personali in occasione di un trasloco di privati o
 in caso di successione;
@@ -18267,14 +18527,14 @@ ff) che costituiscono l’approvvigionamento dei mezzi di trasporto internaziona
 
 Art. 14
 1. Ciascuna delle Parti designa gli organismi responsabili per il controllo dell’applicazione del presente Allegato.
-233
+245
 
 0.916.026.81
 
 Agricoltura
 
-2. Le Parti si notificano reciprocamente le indicazioni e gli indirizzi di tali organismi
-entro e non oltre due mesi dall’entrata in vigore del presente Allegato. Detti organismi collaborano strettamente e direttamente.
+2. Le Parti si notificano reciprocamente le indicazioni e gli indirizzi di tali organismi entro e non oltre due mesi dall’entrata in vigore del presente Allegato. Detti
+organismi collaborano strettamente e direttamente.
 Art. 15
 1. Se uno degli organismi di cui all’articolo 14 ha motivo di sospettare che:
 a)
@@ -18290,9 +18550,11 @@ tale inosservanza riveste interesse particolare per una Parte e potrebbe comport
 
 l’organismo in questione ne informa immediatamente la Commissione e l’organismo
 o gli organismi competenti dell’altra Parte.
-2. Le informazioni fornite a norma del paragrafo 1 devono essere corredate di documenti ufficiali, commerciali o di altri documenti appropriati, nonché dell’indicazione delle misure amministrative o delle eventuali azioni legali. Tali informazioni
-includono in particolare, per quanto concerne la bevanda spiritosa o la bevanda
-aromatizzata di cui trattasi:
+2. Le informazioni fornite a norma del paragrafo 1 devono essere corredate di
+documenti ufficiali, commerciali o di altri documenti appropriati, nonché
+dell’indicazione delle misure amministrative o delle eventuali azioni legali. Tali
+informazioni includono in particolare, per quanto concerne la bevanda spiritosa o la
+bevanda aromatizzata di cui trattasi:
 a)
 
 il produttore e la persona che detiene la bevanda spiritosa o la bevanda aromatizzata;
@@ -18310,28 +18572,29 @@ d)
 la natura dell’infrazione alle norme di produzione e di commercializzazione.
 
 Art. 16
-1. Le Parti si consultano se una di esse ritiene che l’altra non abbia onorato un impegno contemplato nel presente Allegato.
-2. La Parte che chiede la consultazione comunica all’altra Parte tutte le informazioni
-necessarie per un esame approfondito del caso di cui trattasi.
+1. Le Parti si consultano se una di esse ritiene che l’altra non abbia onorato un
+impegno contemplato nel presente Allegato.
+2. La Parte che chiede la consultazione comunica all’altra Parte tutte le informazioni necessarie per un esame approfondito del caso di cui trattasi.
 3. Qualora un ritardo dovesse comportare un rischio per la salute dell’uomo o compromettere l’efficacia delle misure di repressione delle frodi, possono essere adottate misure di salvaguardia provvisorie senza consultazione preventiva, a condizione che si
 proceda a una consultazione immediatamente dopo l’adozione delle misure in parola.
-4. Se, in seguito alla consultazione di cui al paragrafo 1, le Parti non hanno raggiunto un
-accordo, la Parte che ha chiesto la consultazione o che ha adottato le misure di cui al
+4. Se, in seguito alla consultazione di cui al paragrafo 1, le Parti non hanno raggiunto
+un accordo, la Parte che ha chiesto la consultazione o che ha adottato le misure di cui al
 paragrafo 1 può adottare misure conservative per consentire l’applicazione del presente
 Allegato.
 
-234
+246
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
 Art. 17
-1. Il gruppo di lavoro «bevande spiritose», denominato in appresso ”gruppo di lavoro”,
+1. Il gruppo di lavoro «bevande spiritose», denominato in appresso «gruppo di lavoro»,
 istituito secondo l’articolo 6, paragrafo 7 dell’Accordo, si riunisce a richiesta di una
 delle Parti e secondo le necessità inerenti all’applicazione dell’Accordo, a turno nella
 Comunità e in Svizzera.
-2. Il gruppo di lavoro esamina qualsiasi questione derivante dall’applicazione del presente Allegato. In particolare, il gruppo di lavoro può formulare raccomandazioni al
+2. Il gruppo di lavoro esamina qualsiasi questione derivante dall’applicazione del
+presente Allegato. In particolare, il gruppo di lavoro può formulare raccomandazioni al
 Comitato per favorire il conseguimento degli obiettivi del presente Allegato.
 Art. 18
 Qualora la legislazione di una delle Parti sia modificata per proteggere denominazioni
@@ -18345,11 +18608,13 @@ periodo di un anno a decorrere dall’entrata in vigore dell’Accordo e dai det
 a esaurimento delle scorte. Le bevande spiritose e le bevande aromatizzate contemplate
 nel presente Allegato non potranno più essere prodotte oltre i limiti delle rispettive
 regioni d’origine sin dall’entrata in vigore del presente Allegato.
-2. Salvo decisione contraria del Comitato, la commercializzazione delle bevande spiritose e delle bevande aromatizzate prodotte, designate e presentate a norma del presente
-Accordo, ma la cui designazione e presentazione non sono più conformi in seguito a una
-modifica del medesimo Accordo, può continuare fino a esaurimento delle scorte.
+2. Salvo decisione contraria del Comitato, la commercializzazione delle bevande
+spiritose e delle bevande aromatizzate prodotte, designate e presentate a norma del
+presente Accordo, ma la cui designazione e presentazione non sono più conformi in
+seguito a una modifica del medesimo Accordo, può continuare fino a esaurimento delle
+scorte.
 
-235
+247
 
 0.916.026.81
 
@@ -18395,13 +18660,13 @@ Queste denominazioni possono essere completate dalle seguenti indicazioni:
 – Borderies
 – Fins Bois
 – Bons Bois
-236
+Fine Bordeaux
+248
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-Fine Bordeaux
 Armagnac
 Bas-Armagnac
 Haut-Armagnac
@@ -18446,10 +18711,10 @@ Eau-de-vie de marc originaire de Savoie
 Marc de Bourgogne
 Marc de Savoie
 Marc d’Auvergne
-237
+Eau-de-vie de marc originaire des Coteaux de la Loire
+249
 
 0.916.026.81
-Eau-de-vie de marc originaire des Coteaux de la Loire
 Eau-de-vie de marc des Côtes du Rhône
 Eau-de-vie de marc originaire de Provence
 Eau-de-vie de marc originaire du Languedoc
@@ -18495,7 +18760,8 @@ Kirsch de Fougerolles
 Südtiroler Williams/Williams dell’Alto Adige
 Südtiroler Aprikot o Südtiroler
 Marille/Aprikot dell’Alto Adige o Marille dell’Alto Adige
-238
+Südtiroler Kirsch/Kirsch dell’Alto Adige
+250
 
 Agricoltura
 
@@ -18503,7 +18769,6 @@ Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-Südtiroler Kirsch/Kirsch dell’Alto Adige
 Südtiroler Zwetschgeler/Zwetschgeler dell’Alto Adige
 Südtiroler Obstler/Obstler dell’Alto Adige
 Südtiroler Gravensteiner/Gravensteiner dell’Alto Adige
@@ -18547,7 +18812,7 @@ Genziana trentina o del Trentino
 Pacharán
 Pacharán navarro
 
-239
+251
 
 0.916.026.81
 11. Bevande spiritose al ginepro
@@ -18593,7 +18858,7 @@ Marizzeller Magenlikör
 Mariazeller Jagasaftl
 Puchheimer Bitter
 Puchheimer Schlossgeist
-240
+252
 
 Agricoltura
 
@@ -18613,7 +18878,7 @@ Svensk Punsch/Swedish Punsch
 Svensk Vodka/Swedish Vodka
 Suomalainen Vodka/Finsk Vodka/Vodka of Finland
 
-241
+253
 
 0.916.026.81
 
@@ -18662,13 +18927,13 @@ Kirsch du Valais
 Kirsch suisse
 Luzerner Kirsch
 Luzerner Zwetschgenwasser
-242
+Mirabelle d’Ajoie
+254
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-Mirabelle d’Ajoie
 Mirabelle du Valais
 Poire d’Ajoie
 Poire d’Orange de la Baroche
@@ -18708,7 +18973,7 @@ Gotthard Kräuterbrand
 Luzerner Chrüter (Kräuterbrand)
 Walliser Chrüter (Kräuterbrand)
 
-243
+255
 
 0.916.026.81
 Altre
@@ -18716,7 +18981,7 @@ Lie du Mandement
 Lie de Dôle du Valais
 Lie du Valais
 
-244
+256
 
 Agricoltura
 
@@ -18734,7 +18999,7 @@ Thüringer Glühwein
 Vermouth de Chambéry
 Vermouth di Torino
 
-245
+257
 
 0.916.026.81
 
@@ -18746,12 +19011,12 @@ Denominazioni protette per le bevande aromatizzate
 originarie della Svizzera
 Nessuna
 
-246
+258
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Allegato 9
+Allegato 943
 
 Relativo ai prodotti agricoli e alimentari ottenuti
 con il metodo di produzione biologico
@@ -18796,7 +19061,12 @@ necessari a consentire l’importazione e l’immissione in commercio dei prodot
 cui all’articolo 2 che soddisfano le disposizioni legislative e regolamentari dell’altra
 Parte menzionate nell’appendice 1.
 
-247
+43
+
+Nuovo testo giusta la Dec. n. 3/2004 del Comitato misto per l'agricoltura del 20 apr. 2004,
+in vigore per la Svizzera dal 1° lug. 2004 (RU 2006 1417).
+
+259
 
 0.916.026.81
 Art. 5
@@ -18805,17 +19075,16 @@ Agricoltura
 
 Etichettatura
 
-1. Allo scopo di istituire regimi che consentano di evitare la rietichettatura dei prodotti biologici previsti dal presente Allegato, le Parti s’impegnano a prendere ogni
-iniziativa necessaria a garantire, nell’ambito delle rispettive disposizioni legislative e
-regolamentari,
+1. Allo scopo di istituire regimi che consentano di evitare la rietichettatura dei
+prodotti biologici previsti dal presente Allegato, le Parti s’impegnano a prendere
+ogni iniziativa necessaria a garantire, nell’ambito delle rispettive disposizioni legislative e regolamentari,
 –
 
 la salvaguardia degli stessi termini nelle loro varie lingue ufficiali per designare i prodotti biologici;
 
 –
 
-l’uso degli stessi termini obbligatori per le dichiarazioni che figurano
-sull’etichetta dei prodotti conformi a condizioni equivalenti.
+l’uso degli stessi termini obbligatori per le dichiarazioni che figurano sull’etichetta dei prodotti conformi a condizioni equivalenti.
 
 2. Ogni Parte può prescrivere che i prodotti importati in provenienza dall’altra Parte
 rispettino i requisiti in materia di etichettatura previsti nelle rispettive disposizioni
@@ -18859,13 +19128,14 @@ Gruppo di lavoro per i prodotti biologici
 1. Il gruppo di lavoro per i prodotti biologici, di seguito denominato «il gruppo di
 lavoro», istituito a norma dell’articolo 6, paragrafo 7 dell’Accordo, procede all’esame di ogni questione relativa al presente Allegato e alla sua applicazione.
 
-248
+260
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-2. Il gruppo di lavoro esamina periodicamente l’evoluzione delle disposizioni legislative e regolamentari di ciascuna delle Parti nei settori contemplati dal presente
+2. Il gruppo di lavoro esamina periodicamente l’evoluzione delle disposizioni
+legislative e regolamentari di ciascuna delle Parti nei settori contemplati dal presente
 Allegato. In particolare, ad esso compete:
 –
 
@@ -18894,7 +19164,7 @@ avviate consultazioni.
 raggiungere un accordo, la Parte che ha chiesto le consultazioni o adottato le misure
 di cui al paragrafo 1 può prendere le misure cautelari appropriate in modo da consentire l’applicazione del presente Allegato.
 
-249
+261
 
 0.916.026.81
 
@@ -18902,62 +19172,68 @@ Agricoltura
 
 Appendice 1
 
+Elenco degli atti di cui all’articolo 3 relativi ai prodotti agricoli e
+derrate alimentari ottenuti con il metodo di produzione biologico
 Disposizioni regolamentari applicabili nella Comunità europea
-–
+Regolamento (CEE) n. 2092/91 del Consiglio, del 24 giugno 1991, relativo al metodo di produzione biologico di prodotti agricoli e alla indicazione di tale metodo sui
+prodotti agricoli e sulle derrate alimentari (GU L 198 del 22.7.1991, pag. 1), modificato da ultimo dal regolamento (CE) n. 599/2003 della Commissione del 1º aprile
+2003 (GU L 85 del 2.4.2003, pag. 15)
+Regolamento (CEE) n. 94/92 della Commissione, del 14 gennaio 1992, che stabilisce le modalità di applicazione del regime d’importazione dai paesi terzi di cui al
+regolamento (CEE) n. 2092/91 del Consiglio, relativo al metodo di produzione
+biologico di prodotti agricoli e alla indicazione di tale metodo sui prodotti agricoli e
+sulle derrate alimentari (GU L 11 del 17.1.1992, pag. 14), modificato da ultimo dal
+regolamento (CE) n. 545/2003 della Commissione del 27 marzo 2003 (GU L 81 del
+28.3.2003, pag. 10)
+Regolamento (CEE) n. 207/93 della Commissione, del 29 gennaio 1993, che definisce il contenuto dell’allegato VI del regolamento (CEE) n. 2092/91 del Consiglio del
+24 giugno 1991 relativo al metodo di produzione biologico di prodotti agricoli e
+all’indicazione di tale metodo sui prodotti agricoli e sulle derrate alimentari e recante le norme di attuazione delle disposizioni dell’articolo 5, paragrafo 4 di detto
+regolamento (GU L 25 del 2.2.1993, pag. 5), modificato da ultimo dal regolamento
+(CE) n. 2020/2000 della Commissione del 25 settembre 2000 (GU L 241 del
+26.9.2000, pag. 39)
+Regolamento (CE) n. 1788/2001 della Commissione, del 7 settembre 2001, che fissa
+le modalità d’applicazione delle disposizioni concernenti il certificato di controllo
+per l’importazione di prodotti provenienti da paesi terzi ai sensi dell’articolo 11 del
+regolamento (CEE) n. 2092/91 del Consiglio, del 24 giugno 1991, relativo al metodo
+di produzione biologico di prodotti agricoli e all’indicazione di tale metodo sui
+prodotti agricoli e sulle derrate alimentati (GU L 243 del 13.9.2001, pag. 3), modificato da ultimo dal regolamento (CE) n. 1918/2002 del 25 ottobre 2002 (GU L 289
+del 26.10.2002, pag. 15)
+Regolamento (CE) n. 223/2003 della Commissione, del 5 febbraio 2003, concernente i requisiti in materia di etichettatura riferiti al metodo di produzione biologico per
+i mangimi, i mangimi composti per animali e le materie prime per mangimi e recante
+modifica del regolamento (CEE) n. 2092/91 del Consiglio (GU L 31 del 6.2.2003,
+pag. 3)
 
-Regolamento (CEE) n. 2092/91 del Consiglio, del 24 giugno 1991, relativo
-al metodo di produzione biologico di prodotti agricoli e alla indicazione di
-tale metodo sui prodotti agricoli e sulle derrate alimentari (GU L 198 del
-22.7.1991), modificato da ultimo dal regolamento (CE) n. 1900/98 della
-Commissione, del 4 settembre 1998 (GU L 247 del 5.9.1998, pag. 6).
-
-–
-
-Regolamento (CEE) n. 94/92 della Commissione, del 14 gennaio 1992, che
-stabilisce le modalità di applicazione del regime d’importazione dai paesi
-terzi di cui al regolamento (CEE) n. 2092/91 del Consiglio, relativo al metodo di produzione biologico di prodotti agricoli e alla indicazione di tale
-metodo sui prodotti agricoli e sulle derrate alimentari (GU L 11 del
-17.1.1992, pag. 14), modificato da ultimo dal regolamento (CE) n. 1367/98
-della Commissione (GU L 185 del 30.6.1998, pag. 11).
-
-–
-
-Regolamento (CEE) n. 3457/92 della Commissione, del 30 novembre 1992,
-recante modalità di esecuzione concernenti il certificato di controllo previsto
-per le importazioni nella Comunità in provenienza dai paesi terzi dal regolamento (CEE) n. 2092/91 del Consiglio relativo al metodo di produzione
-biologico di prodotti agricoli e alla indicazione di tale metodo sui prodotti
-agricoli e sulle derrate alimentari (GU L 350 dell’1.12.1992, pag. 56).
-
-–
-
-Regolamento (CEE) n. 207/93 della Commissione, del 29 gennaio 1993, che
-definisce il contenuto dell’Allegato VI del regolamento (CEE) n. 2092/91
-relativo al metodo di produzione biologico di prodotti agricoli e all’indicazione di tale metodo sui prodotti agricoli e sulle derrate alimentari e recante
-le norme di attuazione delle disposizioni dell’articolo 5, paragrafo 4 di detto
-regolamento (GU L 25 del 2.2.1993, pag. 5), modificato da ultimo dal regolamento (CE) n. 345/97 della Commissione (GU L 58 del 27.2.1997,
-pag. 38).
-
-Disposizioni regolamentari applicabili in Svizzera
-Ordinanza del 22 settembre 1997 sull’agricoltura biologica e la designazione dei
-prodotti vegetali e delle derrate alimentari biologici (Ordinanza sull’agricoltura
-biologica), modificata da ultimo il 7 dicembre 1998 (RU 1999 399).
-Ordinanza del Dipartimento federale dell’economia del 22 settembre 1997 sull’agricoltura biologica, modificata da ultimo il 7 dicembre 1998 (RU 1999 292).
-
-Esclusione dal regime di equivalenza
-Prodotti svizzeri a base di componenti prodotte nel quadro della riconversione
-all’agricoltura biologica.
-
-250
+262
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
+
+Disposizioni applicabili in Svizzera
+Ordinanza del 22 settembre 199744 sull’agricoltura biologica e la designazione dei
+prodotti vegetali e delle derrate alimentari biologici (Ordinanza sull’agricoltura
+biologica), modificata da ultimo il 26 novembre 2003 (RO 2003 5347)
+Ordinanza del Dipartimento federale dell’economia del 22 settembre 199745
+sull’agricoltura biologica, modificata da ultimo il 26 novembre 2003 (RO 2003
+5357).
+Esclusione dal regime di equivalenza
+Prodotti svizzeri a base di ingredienti prodotti nel quadro della riconversione verso
+l’agricoltura biologica.
+Prodotti ottenuti dall’allevamento svizzero di caprini qualora gli animali beneficino
+della deroga prevista dall’articolo 39d dell’ordinanza (RS 910.18) sull’agricoltura
+biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente.
 Appendice 2
 
-Modalità di applicazione
-nessuna
+Modalità d’applicazione
+Le norme di etichettatura della parte importatrice si applicano per quanto concerne
+l’etichettatura relativa al metodo di produzione biologico degli alimenti per animali.
 
-251
+44
+45
+
+RS 910.18
+RS 910.181
+
+263
 
 0.916.026.81
 
@@ -18972,8 +19248,7 @@ Art. 1
 
 Campo d’applicazione
 
-Il presente Allegato si applica agli ortofrutticoli destinati ad essere consumati
-freschi, per i quali la Comunità ha fissato norme di commercializzazione in base al
+Il presente Allegato si applica agli ortofrutticoli destinati ad essere consumati freschi, per i quali la Comunità ha fissato norme di commercializzazione in base al
 regolamento (CE) n. 2200/96, esclusi gli agrumi.
 Art. 2
 
@@ -18999,7 +19274,9 @@ gli organismi di controllo rilasciano il certificato di cui all’articolo 3;
 –
 
 gli organismi designati devono disporre di controllori con una formazione
-riconosciuta dall’Ufficio federale dell’agricoltura, del materiale e degli impianti necessari per le verifiche e le analisi richieste dal controllo e di apparecchiature adeguate per la trasmissione delle informazioni.
+riconosciuta dall’Ufficio federale dell’agricoltura, del materiale e degli
+impianti necessari per le verifiche e le analisi richieste dal controllo e di
+apparecchiature adeguate per la trasmissione delle informazioni.
 
 3. Se la Svizzera sottopone i prodotti di cui all’articolo 1, prima di introdurli nel
 territorio doganale svizzero, ad un controllo di conformità a determinate norme di
@@ -19019,7 +19296,7 @@ il formulario di cui all’Allegato I del regolamento (CEE) n. 2251/92;
 
 il formulario CEE/ONU Allegato al Protocollo di Ginevra sulla normalizzazione degli ortofrutticoli freschi e della frutta secca;
 
-252
+264
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -19027,7 +19304,8 @@ Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-il formulario OCSE Allegato alla decisione del Consiglio dell’OCSE sul regime OCSE per l’applicazione delle norme internazionali agli ortofrutticoli.
+il formulario OCSE Allegato alla decisione del Consiglio dell’OCSE sul
+regime OCSE per l’applicazione delle norme internazionali agli ortofrutticoli.
 
 2. Il certificato di controllo accompagna il lotto di prodotti originari della Svizzera o
 della Comunità riesportati dalla Svizzera nella Comunità fino all’immissione in
@@ -19070,8 +19348,7 @@ misure.
 raggiungono un accordo entro tre mesi, la Parte che ha chiesto le consultazioni o che
 ha preso le misure di cui al paragrafo 3 può prendere gli opportuni provvedimenti
 cautelari, che possono andare fino alla sospensione parziale o totale delle disposizioni del presente Allegato.
-
-253
+265
 
 0.916.026.81
 Art. 6
@@ -19086,27 +19363,27 @@ normative interne delle Parti nei settori contemplati dal presente Allegato.
 2. Il gruppo di lavoro presenta proposte al Comitato onde adeguare e aggiornare
 l’appendice del presente Allegato.
 
-254
+266
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Appendice dell’allegato 1045
+Appendice dell’allegato 1046
 
 Organismi di controllo svizzeri autorizzati a rilasciare il certificato di
 controllo di cui all’articolo 3 dell’allegato 10:
 1.
 
-45
+46
 
 Qualiservice
 Kapellenstrasse 5
 CH-3011 Berna
 
-Nuovo testo giusta l'art. 1 della Dec. n. 2/2004 del Comitato misto per l'agricoltura del
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto per l’agricoltura del
 18 mar. 2004 (RU 2004 5235).
 
-255
+267
 
 0.916.026.81
 
@@ -19134,9 +19411,7 @@ Scambi di animali vivi nonché dei relativi sperma, ovuli ed embrioni
 Art. 2
 1. Le Parti constatano di avere legislazioni simili e che conducono a risultati identici
 in materia di lotta contro le malattie degli animali e di notifica di queste malattie.
-2. Le legislazioni di cui al paragrafo 1 del presente articolo formano oggetto
-dell’appendice 1. L’applicazione di queste legislazioni è soggetta alle modalità
-particolari previste nella stessa appendice.
+2. Le legislazioni di cui al paragrafo 1 del presente articolo formano oggetto dell’appendice 1. L’applicazione di queste legislazioni è soggetta alle modalità particolari previste nella stessa appendice.
 Art. 3
 Le Parti convengono che gli scambi di animali vivi nonché dei relativi sperma, ovuli
 ed embrioni si effettueranno conformemente alle legislazioni di cui all’appendice 2.
@@ -19149,16 +19424,15 @@ ovuli ed embrioni.
 2. Le legislazioni di cui al paragrafo 1 del presente articolo formano oggetto
 dell’appendice 3. L’applicazione di queste legislazioni è soggetta alle modalità
 particolari previste nella stessa appendice.
-
-256
+Art. 5
+Le Parti convengono, in materia zootecnica, sull’applicazione delle disposizioni che
+figurano nell’appendice 4.
+268
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-Art. 5
-Le Parti convengono, in materia zootecnica, sull’applicazione delle disposizioni che
-figurano nell’appendice 4.
 Art. 6
 Le Parti convengono che i controlli relativi agli scambi e alle importazioni in provenienza dai paesi terzi di animali vivi nonché dei relativi sperma, ovuli ed embrioni
 sono effettuati conformemente alle disposizioni dell’appendice 5.
@@ -19179,7 +19453,7 @@ Obblighi multilaterali
 Il presente titolo non inficia in alcun modo i diritti e gli obblighi spettanti alle Parti
 in virtù dell’Accordo istitutivo dell’Organizzazione mondiale del commercio e dei
 relativi allegati, in particolare dell’Accordo sull’applicazione di misure sanitarie e
-fitosanitarie46 (SPS).
+fitosanitarie47 (SPS).
 Art. 9
 
 Campo d’applicazione
@@ -19197,15 +19471,8 @@ Art. 10
 Definizioni
 
 Ai fini del presente titolo, si applicano le seguenti definizioni:
-46
 
-RS 0.632.20, allegato 1A.4
-
-257
-
-0.916.026.81
-
-Agricoltura
+47
 
 a)
 
@@ -19216,11 +19483,17 @@ b)
 
 misure sanitarie: le misure definite nell’Allegato A, paragrafo 1 dell’Accordo SPS relativamente ai prodotti animali;
 
+RS 0.632.20, allegato 1A.4
+
+269
+
+0.916.026.81
+
+Agricoltura
+
 c)
 
-adeguato livello di protezione sanitaria: il livello di protezione definito
-nell’Allegato A, paragrafo 5 dell’Accordo SPS relativamente ai prodotti
-animali;
+adeguato livello di protezione sanitaria: il livello di protezione definito nell’Allegato A, paragrafo 5 dell’Accordo SPS relativamente ai prodotti animali;
 
 d)
 
@@ -19234,8 +19507,10 @@ Adeguamento alle condizioni regionali
 
 1. Ai fini degli scambi tra le Parti, le misure di cui all’articolo 2 si applicano fatto
 salvo il disposto del paragrafo 2 del presente articolo.
-2. Se una delle Parti rivendica una qualifica sanitaria speciale riguardo ad una particolare malattia, può chiedere il riconoscimento di tale qualifica. Essa può chiedere
-anche garanzie supplementari, confacenti alla qualifica riconosciuta, per l’importazione di prodotti animali. Le garanzie inerenti a determinate malattie sono specificate nell’appendice 8.
+2. Se una delle Parti rivendica una qualifica sanitaria speciale riguardo ad una
+particolare malattia, può chiedere il riconoscimento di tale qualifica. Essa può chiedere anche garanzie supplementari, confacenti alla qualifica riconosciuta, per
+l’importazione di prodotti animali. Le garanzie inerenti a determinate malattie sono
+specificate nell’appendice 8.
 Art. 12
 
 Equivalenza
@@ -19255,8 +19530,7 @@ disponibili;
 
 –
 
-l’operato delle autorità competenti nell’esecuzione dei programmi di
-controllo e rispetto alle garanzie fornite.
+l’operato delle autorità competenti nell’esecuzione dei programmi di controllo e rispetto alle garanzie fornite.
 
 Ai fini di tale valutazione, le Parti tengono conto dell’esperienza già acquisita.
 2. L’equivalenza si applica alle misure sanitarie vigenti nei settori o parti di settori
@@ -19269,22 +19543,22 @@ Determinazione dell’equivalenza
 1. Per determinare se una misura sanitaria applicata dalla Parte esportatrice raggiunga l’adeguato livello di protezione sanitaria, le Parti procedono come segue:
 i)
 
-258
-
 identificano la misura sanitaria per la quale viene chiesto il riconoscimento
 dell’equivalenza;
 
-Commercio di prodotti agricoli - Acc. con la CE
-
 ii)
-
-0.916.026.81
 
 la Parte importatrice espone l’obiettivo della propria misura sanitaria, indicando, secondo i casi, il rischio o i rischi che la misura in questione intende
 prevenire, e specifica l’adeguato livello di protezione sanitaria;
 
 iii) la Parte esportatrice dimostra che la misura sanitaria raggiunge l’adeguato
 livello di protezione sanitaria della Parte importatrice;
+270
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
 iv) la Parte importatrice determina se la misura sanitaria applicata dalla Parte
 esportatrice raggiunge l’adeguato livello di protezione sanitaria;
 v)
@@ -19339,18 +19613,21 @@ titolo, ciascuna delle Parti ha il diritto di effettuare verifiche sulla Parte e
 comprendenti tra l’altro:
 a)
 
-una valutazione, totale o parziale, del programma di controllo realizzato
-dalle autorità competenti, eventualmente con una supervisione dei programmi d’ispezione e di verifica;
-259
+una valutazione, totale o parziale, del programma di controllo realizzato dalle autorità competenti, eventualmente con una supervisione dei programmi
+d’ispezione e di verifica;
 
-0.916.026.81
 b)
-
-Agricoltura
 
 sopralluoghi e ispezioni in loco.
 
 Tali provvedimenti devono essere attuati in conformità con le disposizioni dell’appendice 9.
+
+271
+
+0.916.026.81
+
+Agricoltura
+
 2. Per la Comunità:
 –
 
@@ -19390,7 +19667,8 @@ nel più breve tempo possibile, ogni dato di rilevanza epidemiologica in relazio
 
 –
 
-qualsiasi misura supplementare adottata in più dei requisiti elementari in materia di lotta o di eradicazione delle malattie degli animali o di tutela della
+qualsiasi misura supplementare adottata in più dei requisiti elementari in
+materia di lotta o di eradicazione delle malattie degli animali o di tutela della
 pubblica sanità, nonché ogni modifica della politica di prevenzione, comprese le campagne di vaccinazione.
 
 3. Le notificazioni di cui al paragrafo 2 vengono indirizzate per iscritto ai punti di
@@ -19403,14 +19681,7 @@ vengono tenute, su richiesta, consultazioni quanto prima possibile e comunque en
 14 giorni. Ciascuna delle Parti si impegna a fornire, in simili circostanze, tutte le
 informazioni necessarie per evitare perturbazioni degli scambi e per addivenire ad
 una soluzione reciprocamente accettabile.
-
-260
-
-Commercio di prodotti agricoli - Acc. con la CE
-
 Art. 18
-
-0.916.026.81
 
 Scambi di informazioni e comunicazione di dati
 e risultanze scientifiche
@@ -19419,6 +19690,13 @@ e risultanze scientifiche
 l’attuazione del presente titolo, onde suscitare fiducia reciproca, offrire garanzie e
 dimostrare l’efficacia dei programmi controllati. Se necessario per la realizzazione
 di tali obiettivi, esse procedono anche a scambi di funzionari.
+
+272
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
 2. Gli scambi di informazioni sulle modifiche delle rispettive misure sanitarie o su
 altri temi pertinenti comprendono tra l’altro:
 –
@@ -19435,8 +19713,8 @@ ragguagli sull’andamento degli scambi di prodotti di origine animale;
 
 informazioni sui risultati delle verifiche di cui all’articolo 16.
 
-3. A convalida delle loro posizioni o richieste, le Parti provvedono a comunicare dati
-o documenti scientifici alle istanze scientifiche competenti, le quali li esaminano
+3. A convalida delle loro posizioni o richieste, le Parti provvedono a comunicare
+dati o documenti scientifici alle istanze scientifiche competenti, le quali li esaminano
 tempestivamente e informano entrambe le Parti dell’esito di detto esame.
 4. I suddetti scambi di informazioni si svolgono tramite i punti di contatto indicati
 nell’appendice 11.
@@ -19456,21 +19734,20 @@ dalle Parti secondo le loro norme rispettive.
 3. Il Comitato misto veterinario esamina periodicamente l’evoluzione delle disposizioni legislative e regolamentari delle Parti nelle materie che formano oggetto del
 presente Allegato. Esso può decidere di modificare le appendici del presente Allegato, in particolare per adeguarle ed aggiornarle.
 4. Il Comitato misto veterinario si pronuncia di comune accordo.
-5. Il Comitato misto veterinario stabilisce il proprio regolamento interno. In funzione
-delle esigenze, il Comitato misto veterinario può essere convocato su richiesta di una
-delle Parti.
+5. Il Comitato misto veterinario stabilisce il proprio regolamento interno. In funzione delle esigenze, il Comitato misto veterinario può essere convocato su richiesta di
+una delle Parti.
 6. Il Comitato misto veterinario può costituire gruppi di lavoro tecnici, composti di
 esperti delle Parti, incaricati di individuare e trattare particolari questioni d’ordine
-scientifico e tecnico attinenti al presente Allegato. Qualora sia necessaria una peri261
-
-0.916.026.81
-
-Agricoltura
-
-zia, il Comitato misto veterinario può inoltre costituire gruppi di lavoro tecnici ad
+scientifico e tecnico attinenti al presente Allegato. Qualora sia necessaria una perizia, il Comitato misto veterinario può inoltre costituire gruppi di lavoro tecnici ad
 hoc, in particolare scientifici, la cui composizione non è necessariamente limitata ai
 rappresentanti delle Parti.
+
+273
+
+0.916.026.81
 Art. 20
+
+Agricoltura
 
 Clausola di salvaguardia
 
@@ -19494,15 +19771,14 @@ si terranno al più presto consultazioni tra i servizi competenti della Commissi
 della Svizzera per cercare soluzioni adeguate. Se necessario, il Comitato misto potrà
 essere adito da una delle due Parti.
 
-262
+274
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Appendice 147
+Appendice 148
 
-Appendice 1
 Misure di lotta/notifica delle malattie
 I. Afta epizootica
 A. Legislazioni
@@ -19510,73 +19786,59 @@ Comunità europea
 
 Svizzera
 
-1. Direttiva 85/511/CEE del Consiglio,
-del 18 novembre 1985, che stabilisce
-misure comunitarie di lotta contro l’afta
-epizootica (GU L 315 del 26.11.1985,
-pag. 11), modificata da ultimo dall’atto
-di adesione dell’Austria, della Finlandia
-e della Svezia
+1. Direttiva 2003/85/CE del Consiglio,
+del 29 settembre 2003, relativa a
+misure comunitarie di lotta contro
+l’afta epizootica, che abroga la direttiva 85/511/CEE e le decisioni
+84/531/CEE e 91/665/CEE e recante
+modifica della direttiva 92/46/CEE
+(GU L 306 del 22.11.2003, pag. 1)
 
 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-15 dicembre 2000 (RS 916.40), in
-particolare gli articoli 1, 1a e 9a (misure
-contro le epizoozie fortemente contagiose, scopi della lotta) e 57 (disposizioni
-di esecuzione di carattere tecnico, collaborazione internazionale)
-
-2. Direttiva 90/423/CEE del Consiglio,
-del 26 giugno 1990, che modifica la
-direttiva 85/511/CEE che stabilisce
-misure comunitarie di lotta contro l’afta
-epizootica, la direttiva 64/432/CEE
-relativa a problemi di polizia sanitaria in
-materia di scambi intracomunitari di
-animali delle specie bovina e suina e la
-direttiva 72/462/CEE relativa ai problemi sanitari e di polizia sanitaria
-all’importazione di animali delle specie
-bovina e suina, di carni fresche o di
-prodotti a base di carne provenienti dai
-paesi terzi (GU L 224 del 18.8.1990,
-pag.13)
-
+20 giugno 2003 (RS 916.40), in particolare gli articoli 1, 1a e 9a (misura
+contro le epizoozie molto contagiose,
+scopi della lotta) e 57 (disposizioni
+d’esecuzione di carattere tecnico,
+collaborazione internazionale)
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
-contagiose), 49 (manipolazione di
-microorganismi patogeni per gli animali), 73 e 74 (pulizia e disinfezione),
-77–98 (disposizioni comuni riguardanti
-le epizoozie altamente contagiose),
-99–103 (misure specifiche riguardanti la
-lotta contro l’afta epizootica)
-3. Ordinanza del 14 giugno 1999 concernente l’organizzazione del Dipartimento federale dell’economia
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 2 (epizoozie
+molto contagiose), 49 (manipolazione di microrganismi patogeni per
+l’animale), 73 e 74 (pulizia e disinfezione), 77-98 (disposizioni comuni
+riguardanti le epizoozie molto contagiose), 99-103 (misure specifiche
+riguardanti la lotta contro l’afta
+epizootica)
+3. Ordinanza del 14 giugno 1999
+sull’organizzazione del Dipartimento
+federale dell’economia, modificata
+da ultimo il 5 dicembre 2003
 (RS 172.216.1), in particolare
-l’articolo 8 (laboratorio di riferimento,
-registrazione, controllo e messa a disposizione di vaccini contro l’afta epizootica)
+l’articolo 8 (laboratorio di riferimento, registrazione, controllo e messa a
+disposizione di vaccino contro l’afta
+epizootica)
 
-B. Modalità di applicazione particolari
-1. Di norma, la Commissione e l’Ufficio federale di veterinaria si notificano
-l’intenzione di procedere ad una vaccinazione di emergenza. Nei casi di estrema
-47
+48
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
-(RU 2004 2255).
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
+del 9 dic. 2004 (RU 2006 675).
 
-263
+275
 
 0.916.026.81
 
 Agricoltura
 
-urgenza, la notifica riguarda la decisione presa e le relative modalità di attuazione. In
-ogni caso, si tengono quanto prima consultazioni nell’ambito del Comitato misto
-veterinario.
-2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di allarme. Questo piano di allarme è oggetto della disposizione di
-esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+B. Modalità di applicazione particolari
+1. Di norma, la Commissione e l’Ufficio federale di veterinaria si notificano l’intenzione di procedere ad una vaccinazione d’emergenza. Nei casi di estrema urgenza, la
+notifica riguarda la decisione adottata e le relative modalità di attuazione. In ogni
+caso, si tengono quanto prima consultazioni nell’ambito del Comitato misto veterinario.
+2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di allarme. Tale piano è oggetto della disposizione d’esecuzione
+tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 3. Il laboratorio comune di riferimento per l’identificazione del virus dell’afta
-epizootica è: The Institute for Animal Health Pirbright Laboratory, England. La
+epizootica è: The Institute for Animal Health Pirbright Laboratory, Regno Unito. La
 Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da
-questa designazione. La funzione e l’incarico di questo laboratorio sono quelli
-previsti dalla decisione 89/531/CEE (GU L 279 del 28.9.1989, pag. 32).
+questa designazione. Le funzioni e i compiti di suddetto laboratorio sono quelli
+previsti dall’allegato XVI della direttiva 2003/85/CE.
 
 II. Peste suina classica
 A. Legislazioni
@@ -19584,34 +19846,47 @@ Comunità europea
 
 Svizzera
 
-Direttiva 2001/89/CE del Consiglio, del
-23 ottobre 2001, che stabilisce misure
-comunitarie di lotta contro la peste suina
-classica (GU L 316 del 1.12.2001,
-pag. 5)
+Direttiva 2001/89/CE del Consiglio,
+del 23 ottobre 2001, relativa a misure
+comunitarie di lotta contro la peste
+suina classica (GU L 316
+dell’1.12.2001, pag. 5), modificata da
+ultimo dall’atto relativo alle condizioni
+di adesione all’Unione europea della
+Repubblica ceca, della Repubblica di
+Estonia, della Repubblica di Cipro,
+della Repubblica di Lettonia, della
+Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
+Malta, della Repubblica di Polonia,
+della Repubblica di Slovenia e della
+Repubblica slovacca e agli adattamenti
+dei trattati sui quali si fonda l’Unione
+europea – Allegato II: Elenco di cui
+all’articolo 20 dell’Atto di adesione –
+6. Agricoltura – B. Normativa veterinaria e fitosanitaria – I. Normativa veterinaria (GU L 236 del 23.9.2003,
+pag. 381)
 
 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-15 dicembre 2000 (RS 916.40), in
-particolare gli articoli 1, 1a e 9a (misura
-contro le epizoozie fortemente contagiose, scopi della lotta) e 57 (disposizioni
+20 giugno 2003 (RS 916.40), in particolare gli articoli 1, 1a e 9a (misura
+contro le epizoozie molto contagiose,
+scopi della lotta) e 57 (disposizioni
 esecutive di carattere tecnico, collaborazione internazionale)
-2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
-contagiose), 40–47 (eliminazione e
-valorizzazione dei rifiuti), 49 (manipolazione di microorganismi patogeni per
-gli animali), 73 e 74 (pulizia e disinfezione), 77–98 (disposizioni comuni
-riguardanti le epizoozie molto contagiose), 116–121 (constatazione della
-peste suina alla macellazione, misure
-specifiche riguardanti la lotta contro la
-peste suina)
-3. Ordinanza del 14 giugno 1999
-concernente l’organizzazione del
-Dipartimento federale dell’economia
-(RS 172.216.1), in particolare
-l’articolo 8 (laboratorio di riferimento)
 
-264
+276
+
+2. Ordinanza del 27 giugno 1995 sulle
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 2 (epizoozie
+molto contagiose), 40–47 (eliminazione e valorizzazione dei rifiuti),
+49 (manipolazione di microrganismi
+patogeni per l’animale), 73 e 74
+(pulizia e disinfezione), 77–98
+(disposizioni comuni riguardanti le
+epizoozie molto contagiose),
+116–121 (constatazione della peste
+suina alla macellazione, misure
+specifiche riguardanti la lotta contro
+la peste suina)
 
 0.916.026.81
 
@@ -19621,37 +19896,40 @@ Comunità europea
 
 Svizzera
 
-4. Ordinanza del 3 febbraio 1993 concernente l’eliminazione dei rifiuti di
-origine animale (OERA), modificata da
-ultimo il 20 novembre 2002
+3. Ordinanza del 14 giugno 1999
+sull’organizzazione del Dipartimento
+federale dell’economia, modificata
+da ultimo il 5 dicembre 2003
+(RS 172.216.1), in particolare
+l’articolo 8 (laboratorio di
+riferimento)
+4. Ordinanza del 23 giugno 2004 concernente l’eliminazione dei sottoprodotti di origine animale (OESPA),
 (RS 916.441.22)
+
 B. Modalità di applicazione particolari
 1. La Commissione e l’Ufficio federale di veterinaria si notificano l’intenzione di
-procedere ad una vaccinazione di emergenza. Si tengono quanto prima consultazioni
+procedere ad una vaccinazione d’emergenza. Si tengono quanto prima consultazioni
 nell’ambito del Comitato misto veterinario.
-2. Se necessario e in applicazione dell’articolo 117 capoverso 5 dell’ordinanza sulle
-epizoozie, l’Ufficio federale di veterinaria decreta disposizioni di esecuzione a
-carattere tecnico per quanto riguarda la marcatura e il trattamento delle carni che
+2. Se necessario e in applicazione dell’articolo 117, paragrafo 5, dell’ordinanza
+sulle epizoozie, l’Ufficio federale di veterinaria decreterà disposizioni di esecuzione
+a carattere tecnico per quanto riguarda la marcatura e il trattamento delle carni che
 provengono dalle zone di protezione e di sorveglianza.
-3. In applicazione dell’articolo 121 dell’ordinanza sulle epizoozie, la Svizzera si
-impegna ad attuare un piano di eradicazione della peste suina classica dei maiali
+3. In applicazione dell’articolo 121 dell’ordinanza sulle epizoozie, la Svizzera
+s’impegna ad attuare un piano di eradicazione della peste suina classica dei suini
 selvatici in conformità degli articoli 15 e 16 della direttiva 2001/89/CE. Si tengono
 quanto prima consultazioni nell’ambito del Comitato misto veterinario.
-4. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di allarme. Questo piano di allarme è oggetto della disposizione di
-esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+4. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’allarme. Tale piano è oggetto della disposizione d’esecuzione
+tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 5. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 21 della direttiva 2001/89/CE e all’articolo 57
 della legge sulle epizoozie.
-6. Se necessario, in applicazione dell’articolo 89 capoverso 2 dell’ordinanza sulle
-epizoozie, l’Ufficio federale di veterinaria decreta disposizioni di esecuzione a
-carattere tecnico per quanto riguarda il controllo sierologico dei maiali nelle zone di
+6. Se necessario, in applicazione dell’articolo 89, paragrafo 2, dell’ordinanza sulle
+epizoozie, l’Ufficio federale di veterinaria decreterà disposizioni d’esecuzione a
+carattere tecnico per quanto riguarda il controllo sierologico dei suini nelle zone di
 protezione e di sorveglianza in conformità con il capitolo IV dell’allegato della
 decisione 2002/106/CE (GU L 39 del 9.2.2002, pag. 71).
 7. Il laboratorio comune di riferimento per la peste suina classica è: Institut für
-Virologie der Tierärztlichen Hochschule Hannover, Bünteweg 17, D-30559 Hannover, Deutschland. La Svizzera si fa carico delle spese ad essa imputabili per le
-operazioni derivanti da questa designazione. La funzione e l’incarico di questo
-laboratorio sono quelli previsti dall’allegato IV della direttiva 2001/89/CE.
-
-265
+Virologie der Tierärztlichen Hochschule Hannover, Bünteweg 17, D-30559 Hannover, Germania. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da questa designazione. La funzione e i compiti di suddetto laboratorio sono quelli previsti dall’allegato IV della direttiva 2001/89/CE.
+277
 
 0.916.026.81
 
@@ -19663,55 +19941,67 @@ Comunità europea
 
 Svizzera
 
-Direttiva 92/35/CEE del Consiglio, del
+Direttiva 92/35/CEE del Consiglio, del 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
 29 aprile 1992, che fissa le norme di
-controllo e le misure di lotta contro la
+20 giugno 2003 (RS 916.40), in parcontrollo e le misure di lotta contro la
+ticolare gli articoli 1, 1a e 9a (misura
 peste equina (GU L 157 del 10.6.1992,
+contro le epizoozie molto contagiose,
 pag. 19), modificata da ultimo dall’atto
-di adesione dell’Austria, della Finlandia
-e della Svezia
-
-1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-15 dicembre 2000 (RS 916.40), in
-particolare gli articoli 1, 1a e 9a (misura
-contro le epizoozie fortemente contagiose, scopi della lotta) e 57 (disposizioni
-di esecuzione di carattere tecnico, collaborazione internazionale)
+scopi della lotta) e 57 (disposizioni
+relativo alle condizioni di adesione
+d’esecuzione di carattere tecnico,
+all’Unione europea della Repubblica
+collaborazione internazionale)
+ceca, della Repubblica di Estonia, della
+Repubblica di Cipro, della Repubblica
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
-contagiose), 49 (manipolazione di
-microorganismi patogeni per gli animali), 73 e 74 (pulizia e disinfezione),
-77–98 (disposizioni comuni riguardanti
-le epizoozie altamente contagiose),
-112–115 (misure specifiche riguardanti
-la lotta contro la peste equina)
-3. Ordinanza del 14 giugno 1999
-concernente l’organizzazione del
-Dipartimento federale dell’economia
-(RS 172.216.1), in particolare
-l’articolo 8 (laboratorio di riferimento)
+di Lettonia, della Repubblica di Lituaepizoozie (OFE), modificata da ultinia, della Repubblica di Ungheria, della
+mo il 23 giugno 2004 (RS 916.401),
+Repubblica di Malta, della Repubblica
+in particolare gli articoli 2 (epizoozie
+di Polonia, della Repubblica di Slovemolto contagiose), 49 (manipolazionia e della Repubblica slovacca e agli
+ne di microrganismi patogeni per
+adattamenti dei trattati sui quali si
+l’animale), 73 e 74 (pulizia e disinfonda l’Unione europea – Allegato II:
+fezione), 77–98 (disposizioni comuni
+Elenco di cui all’articolo 20 dell’Atto di
+riguardanti le epizoozie molto contaadesione –
+giose), 112–115 (misure specifiche
+6. Agricoltura – B. Normativa veteririguardanti la lotta contro la peste
+naria e fitosanitaria – I. Normativa
+equina)
+veterinaria (GU L 236 del 23.9.2003,
+3.
+Ordinanza
+del 14 giugno 1999
+pag. 381)
+sull’organizzazione del Dipartimento
+federale dell’economia, modificata
+da ultimo il 5 dicembre 2003
+(RS 172.216.1), in particolare l’articolo 8 (laboratorio di riferimento)
 
 B. Modalità di applicazione particolari
 1. Qualora si sviluppi in Svizzera un’epizoozia di gravità eccezionale, il Comitato
 misto veterinario si riunisce al fine di procedere ad un esame della situazione. Le
-competenti autorità svizzere si impegnano ad adottare le misure necessarie alla luce
+competenti autorità svizzere s’impegnano ad adottare le misure necessarie alla luce
 dei risultati di quest’esame.
 2. Il laboratorio comune di riferimento per la peste equina è: Laboratorio de Sanidad
-y Producción Animal, Ministerio de Agricultura, Pesca y Alimentación, 28110
-Algete, Madrid, España. La Svizzera si fa carico delle spese ad essa imputabili per le
-operazioni derivanti da questa designazione. La funzione e l’incarico di questo
+y Producción Animal, Ministerio de Agricultura, Pesca y Alimentación, M-28110
+Algete, Madrid, Spagna. La Svizzera si fa carico delle spese ad essa imputabili per le
+operazioni derivanti da questa designazione. La funzione e i compiti di suddetto
 laboratorio sono quelli previsti dall’allegato III della direttiva 92/35/CEE.
-3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 92/35/CEE e all’articolo 57
-della legge sulle epizoozie.
 
-266
+278
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-4. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di intervento. Questo piano di intervento è oggetto della disposizione
-di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 92/35/CEE e all’articolo 57
+della legge sulle epizoozie.
+4. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’intervento. Tale piano è oggetto della disposizione d’esecuzione
+tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 
 IV. Influenza aviaria
 A. Legislazioni
@@ -19719,46 +20009,58 @@ Comunità europea
 
 Svizzera
 
-Direttiva 92/40/CEE del Consiglio, del
-19 maggio 1992, che istituisce misure
-comunitarie di lotta contro l’influenza
-aviaria (GU L 167 del 22.6.1992,
-pag. 1), modificata da ultimo dall’atto di
-adesione dell’Austria, della Finlandia e
-della Svezia
+Direttiva 92/40/CEE del Consiglio,
+del 19 maggio 1992, che istituisce delle
+misure comunitarie di lotta contro
+l’influenza aviaria (GU L 167 del
+22.6.1992, pag. 1), modificata da ultimo dall’atto relativo alle condizioni di
+adesione all’Unione europea della
+Repubblica ceca, della Repubblica di
+Estonia, della Repubblica di Cipro,
+della Repubblica di Lettonia, della
+Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
+Malta, della Repubblica di Polonia,
+della Repubblica di Slovenia e della
+Repubblica slovacca e agli adattamenti
+dei trattati sui quali si fonda l’Unione
+europea – Allegato II: Elenco di cui
+all’articolo 20 dell’Atto di adesione –
+6. Agricoltura – B. Normativa veterinaria e fitosanitaria – I. Normativa veterinaria (GU L 236 del 23.9.2003,
+pag. 381)
 
 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-15 dicembre 2000 (RS 916.40), in
-particolare gli articoli 1, 1a e 9a (misura
-contro le epizoozie fortemente contagiose, scopi della lotta) e 57 (disposizioni
-di esecuzione di carattere tecnico, collaborazione internazionale)
+20 giugno 2003 (RS 916.40), in particolare gli articoli 1, 1a e 9a (misura
+contro le epizoozie molto contagiose,
+scopi della lotta) e 57 (disposizioni
+d’esecuzione di carattere tecnico,
+collaborazione internazionale)
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
-contagiose), 49 (manipolazione di
-microrganismi patogeni per gli animali),
-73 e 74 (pulizia e disinfezione), 77–98
-(disposizioni comuni riguardanti le
-epizoozie molto contagiose), 122–125
-(misure specifiche riguardanti la lotta
-contro la peste aviare)
-3. Ordinanza del 14 giugno 1999 concernente l’organizzazione del Dipartimento federale dell’economia
-(RS 172.216.1), in particolare
-l’articolo 8 (laboratorio di riferimento)
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 2 (epizoozie
+molto contagiose), 49 (manipolazione di microrganismi patogeni per
+l’animale), 73 e 74 (pulizia e disinfezione), 77–98 (disposizioni comuni
+riguardanti le epizoozie molto contagiose), 122–125 (misure specifiche
+riguardanti la lotta contro l’influenza
+aviaria)
+3. Ordinanza del 14 giugno 1999
+sull’organizzazione del Dipartimento
+federale dell’economia, modificata
+da ultimo il 5 dicembre 2003
+(RS 172.216.1), in particolare l’articolo 8 (laboratorio di riferimento)
 
-B. Modalità di applicazione particolari
-1. Il laboratorio comune di riferimento per l’influenza aviaria è: Central Veterinary
-Laboratory, New Haw, Weybridge, Surrey KT15 3NB, United Kingdom. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da questa
-designazione. La funzione e l’incarico di questo laboratorio sono quelli previsti
-dall’allegato V della direttiva 92/40/CEE.
-2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di emergenza. Questo piano di emergenza è oggetto della disposizione di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
-
-267
+279
 
 0.916.026.81
 
 Agricoltura
 
+B. Modalità di applicazione particolari
+1. Il laboratorio comune di riferimento per l’influenza aviaria è: Central Veterinary
+Laboratory, New Haw, Weybridge, Surrey KT15 3NB, Regno Unito. La Svizzera si
+fa carico delle spese ad essa imputabili per le operazioni derivanti da questa designazione. La funzione e i compiti di suddetto laboratorio sono quelli previsti
+dall’allegato V della direttiva 92/40/CEE.
+2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’emergenza. Tale piano è oggetto della disposizione d’esecuzione
+tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 18 della direttiva 92/40/CEE e all’articolo 57
 della legge sulle epizoozie.
 
@@ -19768,40 +20070,42 @@ Comunità europea
 
 Svizzera
 
-Direttiva 92/66/CEE del Consiglio, del
-14 luglio 1992, che istituisce le misure
-comunitarie di lotta contro la malattia di
-Newcastle (GU L 260 del 5.9.1992,
-pag. 1), modificata da ultimo dall’atto di
-adesione dell’Austria, della Finlandia e
-della Svezia
-
-1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-15 dicembre 2000 (RS 916.40), in
-particolare gli articoli 1, 1a e 9a (misura
-contro le epizoozie fortemente contagiose, scopi della lotta) e 57 (disposizioni
-di esecuzione di carattere tecnico, collaborazione internazionale)
+Direttiva 92/66/CEE del Consiglio, del 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
+14 luglio 1992, che istituisce misure
+20 giugno 2003 (RS 916.40), in parcomunitarie di lotta contro la malattia
+ticolare gli articoli 1, 1a e 9a (misura
+di Newcastle (GU L 260 del 5.9.1992,
+contro le epizoozie molto contagiose,
+pag. 1), modificata da ultimo dall’atto
+scopi della lotta) e 57 (disposizioni
+relativo alle condizioni di adesione
+d’esecuzione di carattere tecnico,
+all’Unione europea della Repubblica
+collaborazione internazionale)
+ceca, della Repubblica di Estonia, della
+Repubblica di Cipro, della Repubblica
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
-contagiose), 40–47 (eliminazione e
-valorizzazione dei rifiuti), 49 (manipolazione di microorganismi patogeni per
-gli animali), 73 e 74 (pulizia e disinfezione), 77–98 (disposizioni comuni
-riguardanti le epizoozie altamente
-contagiose), 122–125 (misure specifiche
-riguardanti la lotta contro la malattia di
+di Lettonia, della Repubblica di Lituaepizoozie (OFE), modificata da ultinia, della Repubblica di Ungheria, della
+mo il 23 giugno 2004 (RS 916.401),
+Repubblica di Malta, della Repubblica
+in particolare gli articoli 2 (epizoozie
+di Polonia, della Repubblica di Slovemolto contagiose), 40–47 (eliminania e della Repubblica slovacca e agli
+zione e valorizzazione dei rifiuti),
+adattamenti dei trattati sui quali si
+49 (manipolazione di microrganismi
+fonda l’Unione europea – Allegato II:
+patogeni per l’animale), 73 e 74
+Elenco di cui all’articolo 20 dell’Atto di
+(pulizia e disinfezione), 77–98
+adesione –
+(disposizioni comuni riguardanti le
+6. Agricoltura – B. Normativa veterinaepizoozie molto contagiose),
+ria e fitosanitaria – I. Normativa vete122–125 (misure specifiche riguarrinaria (GU L 236 del 23.9.2003,
+danti la lotta contro la malattia di
+pag. 381)
 Newcastle)
-3. Ordinanza del 14 giugno 1999 concernente l’organizzazione del Dipartimento federale dell’economia
-(RS 172.216.1), in particolare
-l’articolo 8 (laboratorio di riferimento)
-4. Istruzione (direttiva tecnica)
-dell’Ufficio federale di veterinaria del
-20 giugno 1989 concernente la lotta
-contro la paramyxovirosi dei piccioni
-(Bollettino dell’Ufficio federale di
-veterinaria 90 [13] pag. 113 [vaccinazione ecc.])
 
-268
+280
 
 0.916.026.81
 
@@ -19811,22 +20115,35 @@ Comunità europea
 
 Svizzera
 
-5. Ordinanza del 3 febbraio 1993 concernente l’eliminazione dei rifiuti di
-origine animale (OERA), modificata da
-ultimo il 20 novembre 2002
+3. Ordinanza del 14 giugno 1999
+sull’organizzazione del Dipartimento
+federale dell’economia, modificata
+da ultimo il 5 dicembre 2003
+(RS 172.216.1), in particolare l’articolo 8 (laboratorio di riferimento)
+4. Istruzione (direttiva tecnica)
+dell’Ufficio federale di veterinaria
+del 20 giugno 1989 concernente la
+lotta contro la paramyxovirosi dei
+piccioni (Bollettino dell’Ufficio
+federale di veterinaria n. 90 (13)
+pag. 113 (vaccinazione ecc.))
+5. Ordinanza del 23 giugno 2004 concernente l’eliminazione dei sottoprodotti di origine animale (OESPA),
 (RS 916.441.22)
+
 B. Modalità di applicazione particolari
 1. Il laboratorio comune di riferimento per la malattia di Newcastle è: Central
-Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB, United Kingdom.
-La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da
-questa designazione. La funzione e l’incarico di questo laboratorio sono quelli previsti dall’allegato V della direttiva 92/66/CEE.
-2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di emergenza. Questo piano di emergenza è oggetto della disposizione di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB, Regno Unito. La
+Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da
+questa designazione. La funzione e i compiti di suddetto laboratorio sono quelli
+previsti dall’allegato V della direttiva 92/66/CEE.
+2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’emergenza. Tale piano è oggetto della disposizione d’esecuzione
+tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 3. Le informazioni di cui agli articoli 17 e 19 della direttiva 92/66/CEE sono di
 competenza del Comitato misto veterinario.
 4. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 22 della direttiva 92/66/CEE e all’articolo 57
 della legge sulle epizoozie.
 
-269
+281
 
 0.916.026.81
 
@@ -19842,54 +20159,56 @@ Direttiva 93/53/CEE del Consiglio, del
 24 giugno 1993, recante misure comunitarie minime di lotta contro talune
 malattie dei pesci (GU L 175 del
 19.7.1993, pag. 23), modificata da
-ultimo dalla decisione 2001/288/CE
-della Commissione, del 3 aprile 2001,
-che modifica la direttiva 93/53/CEE del
-Consiglio recante misure comunitarie
-minime di lotta contro talune malattie
-dei pesci, in relazione all’elenco dei
-laboratori nazionali di riferimento per le
-malattie dei pesci (GU L 99 del
-10.4.2001, pag. 11).
+ultimo dall’atto relativo alle condizioni
+di adesione all’Unione europea della
+Repubblica ceca, della Repubblica di
+Estonia, della Repubblica di Cipro,
+della Repubblica di Lettonia, della
+Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
+Malta, della Repubblica di Polonia,
+della Repubblica di Slovenia e della
+Repubblica slovacca e agli adattamenti
+dei trattati sui quali si fonda l’Unione
+europea – Allegato II: Elenco di cui
+all’articolo 20 dell’Atto di adesione –
+6. Agricoltura – B. Normativa veterinaria e fitosanitaria – I. Normativa veterinaria (GU L 236 del 23.9.2003,
+pag. 381)
 
 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-15 dicembre 2000 (RS 916.40), in
-particolare gli articoli 1, 1a e 10 (misura
-contro le epizoozie) e 57 (disposizioni di
-esecuzione di carattere tecnico, collaborazione internazionale)
+20 giugno 2003 (RS 916.40), in particolare gli articoli 1, 1a e 10 (misura
+contro le epizoozie) e 57 (disposizioni di esecuzione di carattere tecnico, collaborazione internazionale)
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 3 e 4 (epizoozie
-considerate), 61 (obblighi degli affittuari
-di diritti di pesca e degli organi di
-vigilanza sulla pesca), 62–76 (misure di
-lotta in generale), 275–290 (misure
-specifiche riguardanti le malattie dei
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 3 e 4 (epizoozie considerate), 61 (obblighi degli appaltatori di un diritto di pesca e
+degli organi incaricati di sorvegliare
+la pesca), 62–76 (misure di lotta in
+generale), 275–290 (misure specifiche riguardanti le malattie dei
 pesci, laboratorio di diagnosi)
 
 B. Modalità di applicazione particolari
-1. Attualmente l’allevamento del salmone non è autorizzato e la specie non è presente in Svizzera. In Svizzera l’anemia infettiva dei salmonidi è classificata come
-un’epizoozia da eradicare, in virtù della modifica I dell’ordinanza sulle epizoozie
-(OFE) del 28 marzo 2001 (RU 2001 1337). La situazione sarà riesaminata nell’ambito del Comitato misto veterinario un anno dopo l’entrata in vigore del presente
-allegato.
+1. Attualmente l’allevamento del salmone non è autorizzato e la specie non è presente in Svizzera. In Svizzera l’anemia contagiosa del salmone è classificata come
+una malattia da eradicare, in virtù della modifica I dell’ordinanza sulle epizoozie
+(OFE) del 28 marzo 2001 (RO 2001 1337). La situazione sarà riesaminata
+nell’ambito del Comitato misto veterinario un anno dopo l’entrata in vigore del
+presente allegato.
 2. Attualmente l’allevamento delle ostriche piatte non è praticato in Svizzera. In
-caso di comparsa di bonamiosi o marteiliosi, l’Ufficio federale di veterinaria si
-impegna ad adottare le misure di emergenza necessarie, conformi alla normativa
+caso di comparsa di bonamiosi o marteiliosi, l’Ufficio federale di veterinaria
+s’impegna ad adottare le misure d’emergenza necessarie, conformi alla normativa
 comunitaria, sulla base dell’articolo 57 della legge sulle epizoozie.
-3. Nei casi di cui all’articolo 7 della direttiva 93/53/CEE, l’informazione ha luogo
+3. Nei casi di cui all’articolo 7 della direttiva 93/53/CEE, l’informazione avrà luogo
 nell’ambito del Comitato misto veterinario.
-4. Il laboratorio comune di riferimento per le malattie dei pesci è: Statens Veterinære Serumlaboratorium, Landbrugsministeriet, Hangövej 2, 8200 Århus, Danmark. La
-Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da
-questa designazione. La funzione e l’incarico di questo laboratorio sono quelli
-previsti dall’allegato C della direttiva 93/53/CEE.
-5. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di intervento. Questo piano di intervento è oggetto della disposizione
-di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
-270
+4. Il laboratorio comune di riferimento per le malattie dei pesci è: Statens Veterinære Serumlaboratorium, Landbrugsministeriet, Hangövej 2, DK-8200 Århus,
+282
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
 
+Danimarca. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni
+derivanti da questa designazione. La funzione e i compiti di suddetto laboratorio
+sono quelli previsti dall’allegato C della direttiva 93/53/CEE.
+5. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’intervento. Tale piano è oggetto della disposizione d’esecuzione
+tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 6. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 93/53/CEE e all’articolo 57
 della legge sulle epizoozie.
 
@@ -19899,49 +20218,44 @@ Comunità europea
 
 Svizzera
 
-Regolamento (CE) n. 999/2001 del
-Parlamento europeo e del Consiglio, del
-22 maggio 2001, recante disposizioni
-per la prevenzione, il controllo e
-l’eradicazione di alcune encefalopatie
-spongiformi trasmissibili (GU L 147 del
-31.5.2001, pag. 1), modificato da ultimo
-dal regolamento (CE) n. 1234/2003
-della Commissione, del 10 luglio 2003,
-che modifica gli allegati I, IV e XI del
-regolamento (CE) n. 999/2001 del
-Parlamento europeo e del Consiglio e
-regolamento (CE) n. 1326/2001 relativo
-alle encefalopatie spongiformi trasmissibili e all’alimentazione degli animali
-(GU L 173 dell’11.7.2003, pag. 6)
-
 1. Ordinanza del 27 maggio 1981 sulla
-protezione degli animali (OPAn), modificata da ultimo il 27 giugno 2001
-(RS 455.1), in particolare l’articolo 64f
-(procedimenti di stordimento)
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
+Regolamento (CE) n. 999/2001 del
+protezione degli animali (OPAn),
+Parlamento europeo e del Consiglio, del
+modificata da ultimo il 27 giugno
+22 maggio 2001, recante disposizioni
+2001 (RS 455.1), in particolare
+per la prevenzione, il controllo e
+l’articolo 64f (procedimenti di
+l’eradicazione di alcune encefalopatie
+stordimento)
+spongiformi trasmissibili (GU L 147
+del 31.5.2001, pag. 1), modificato da
+2. Ordinanza del 20 aprile 1988 conultimo dal regolamento (CE)
+cernente l’importazione, il transito e
+n. 876/2004 della Commissione, del
 l’esportazione di animali e prodotti
+29 aprile 2004, che modifica l’allegato
 animali (OITE), modificata da ultimo
-l’8 marzo 2002 (RS 916.443.11), in
-particolare gli articoli 3 (Ufficio federale
-di veterinaria), 25–58 (importazione) e
-64–77 (esportazione)
+VIII del regolamento (CE) n. 999/2001
+il 23 giugno 2004 (RS 916.443.11),
+del Parlamento europeo e del Consiglio
+in particolare gli articoli 3 (Ufficio
+concernente gli scambi di ovini e caprifederale di veterinaria), 25–58 (imni da riproduzione (GU L 162 del
+portazione) e 64–77 (esportazione)
+30.4.2004, pag. 52)
 3. Ordinanza (1/90) del 13 giugno 1990
-concernente un divieto d’importazione
-temporaneo per ruminanti nonché per
-prodotti derivanti da tali animali provenienti dalla Gran Bretagna
+concernente un divieto temporaneo
+all’importazione di ruminanti e di
+prodotti derivanti da tali animali
+provenienti dalla Gran Bretagna
 (RS 916.443.39)
-4. Legge federale del 9 ottobre 1992
-sulle derrate alimentari (LDerr), modificata da ultimo il 15 dicembre 2000
-(RS 817.0), in particolare gli articoli 24
-(ispezione e campionatura) e 40 (controllo delle derrate alimentari)
-5. Ordinanza del 1° marzo 1995
-sull’igiene delle carni (OIgC), modificata da ultimo il 28 marzo 2001
-(RS 817.190), in particolare gli articoli 31–33 (controllo degli animali da
-macello), 48 (Compiti degli ispettori
-delle carni), e 49–54 (compiti dei controllori delle carni)
+4. Legge del 9 ottobre 1992 sulle derrate alimentari (LDerr), modificata da
+ultimo il 21 marzo 2003 (RS 817.0),
+in particolare gli articoli 24 (ispezione e campionatura) e 40 (controllo
+delle derrate alimentari)
 
-271
+283
 
 0.916.026.81
 
@@ -19951,107 +20265,127 @@ Agricoltura
 
 Svizzera
 
+5. Ordinanza del 1° marzo 1995
+sull’igiene delle carni (OIgC) (RU
+1995 1666), modificata da ultimo il
+23 giugno 2004 (RU 2004 3079), in
+particolare gli articoli 31–33 (controllo degli animali da macello), 48
+(compiti degli ispettori delle carni) e
+49–54 (compiti dei controllori delle
+carni)
 6. Ordinanza del 1° marzo 1995 sulle
-derrate alimentari (ODerr), modificata
-da ultimo il 27 marzo 2002 (RS 817.02),
-e in particolare l’articolo 122 (parti del
-corpo di animali improprie al consumo)
+derrate alimentari (ODerr) (RU 1995
+1491), modificata da ultimo il
+23 giugno 2004 (RU 2004 3065), e
+in particolare l’articolo 122 (parti
+della carcassa improprie al consumo)
 7. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 6 (definizioni e abbreviature), 36 (patente), 61 (obbligo di
-notifica), 130 (sorveglianza del bestiame
-svizzero), da 175 a 185 (encefalopatie
-spongiformi trasmissibili), 297 (esecuzione all’interno del Paese), 301 (compiti del veterinario cantonale), 303 (formazione e perfezionamento dei
-veterinari ufficiali) e 312 (laboratori di
-diagnostica)
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 6 (definizioni e abbreviature), 36 (patente),
+61 (obbligo di notifica), 130 (sorveglianza del bestiame svizzero),
+175–185 (encefalopatie spongiformi
+trasmissibili), 297 (esecuzione
+all’interno del Paese), 301 (compiti
+del veterinario cantonale), 303
+(formazione e perfezionamento dei
+veterinari ufficiali) e 312 (laboratori
+di diagnostica)
 8. Ordinanza del 10 giugno 1999 sul
-libro dei prodotti destinati all’alimentazione degli animali, (OLAIA), modificata da ultimo il 17 ottobre 2002
-(RS 916.307.1), in particolare l’articolo 28 (trasporto di alimenti per animali
-da reddito), l’allegato 1 parte 9 (prodotti
-di animali terrestri), parte 10 (pesci, altri
-animali marini, relativi prodotti e sottoprodotti), e l’allegato 4 (lista delle
-sostanze vietate)
-B. Modalità di applicazione particolari
-1. Il laboratorio comune di riferimento per l’encefalopatia spongiforme bovina
-(BSE) è: Veterinary Laboratories Agency, Woodham Lane New Haw, Addlestone,
-Surrey KT15 3NB, United Kingdom. La Svizzera si fa carico delle spese ad essa
-imputabili per le operazioni derivanti da questa designazione. La funzione e
-l’incarico di questo laboratorio sono quelli previsti dall’allegato X capitolo B del
-regolamento (CE) n. 999/2001.
-2. In applicazione dell’articolo 57 della legge sulle epizoozie, la Svizzera dispone di
-un piano di emergenza per l’esecuzione delle misure di lotta contro la BSE.
-3. In applicazione dell’articolo 12 del regolamento (CE) n. 999/2001, negli Stati
-membri della Comunità, gli animali nei quali si sospetta la presenza di infezione da
-encefalopatia spongiforme trasmissibile sono sottoposti ad una limitazione ufficiale
-di movimento in attesa dei risultati di un’indagine clinica ed epidemiologica effet272
+libro dei prodotti destinati all’alimentazione degli animali, (OLA1A),
+modificata da ultimo il 15 dicembre
+2003 (RS 916.307.1), in particolare
+l’articolo 28 (trasporto di alimenti
+per animali da reddito), l’allegato 1,
+parte 9 (prodotti di animali terrestri),
+parte 10 (pesci, altri animali marini,
+relativi prodotti e sottoprodotti) e
+l’allegato 4 (elenco delle sostanze
+vietate)
+
+284
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-tuata dall’autorità competente, oppure sono uccisi per essere esaminati in laboratorio
-sotto sorveglianza ufficiale.
+B. Modalità di applicazione particolari
+1. Il laboratorio comune di riferimento per l’encefalopatia spongiforme bovina
+(BSE) è: Veterinary Laboratories Agency, Woodham Lane New Haw, Addlestone,
+Surrey KT15 3NB, Regno Unito. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da questa designazione. La funzione e i compiti di
+suddetto laboratorio sono quelli previsti dall’allegato X, capitolo B, del regolamento
+(CE) n. 999/2001.
+2. In applicazione dell’articolo 57 della legge sulle epizoozie, la Svizzera dispone di
+un piano d’emergenza per l’esecuzione delle misure di lotta contro la BSE.
+3. In applicazione dell’articolo 12 del regolamento (CE) n. 999/2001, negli Stati
+membri della Comunità, gli animali nei quali si sospetta la presenza d’infezione da
+encefalopatia spongiforme trasmissibile sono sottoposti ad una limitazione ufficiale
+di movimento in attesa dei risultati di un’indagine clinica ed epidemiologica effettuata dall’autorità competente, oppure sono abbattuti per essere esaminati in laboratorio sotto sorveglianza ufficiale.
 In applicazione dell’articolo 177 dell’ordinanza sulle epizoozie, la Svizzera vieta la
 macellazione dell’animale in caso di sospetto di BSE. L’animale sospetto deve
-essere ucciso in modo incruento e la sua carcassa deve essere incenerita; il cervello
-dell’animale deve essere inviato al laboratorio svizzero di riferimento per la BSE.
+essere abbattuto in modo incruento, la carcassa incenerita e il cervello inviato al
+laboratorio svizzero di riferimento per la BSE.
 In applicazione dell’articolo 10 dell’ordinanza sulle epizoozie, l’identificazione dei
 bovini in Svizzera si effettua tramite un sistema di identificazione permanente che
-consente di risalire alla fattrice e alla mandria di origine e di constatare che non sono
+consente di risalire alla fattrice e alla mandria d’origine e di constatare che non sono
 nati da femmine per le quali si sospetta o è confermata la presenza di encefalopatia
 spongiforme bovina.
 In applicazione degli articoli 178 e 179 dell’ordinanza sulle epizoozie, in caso di
-diagnosi di BSE, in Svizzera vengono uccisi tanto gli animali infetti quanto i loro
-discendenti diretti. Dal 1° luglio 1999, si procede ugualmente all’uccisione dell’intera coorte (l’uccisione della mandria è stata in uso dal 14 dicembre 1996 al
-30 giugno 1999).
+diagnosi di BSE, in Svizzera vengono abbattuti sia gli animali infetti sia i loro
+discendenti diretti. Dal 1° luglio 1999, si procede ugualmente all’abbattimento
+dell’intera coorte (l’abbattimento della mandria è stato in uso dal 14 dicembre 1996
+al 30 giugno 1999).
 4. In applicazione dell’articolo 7 del regolamento (CE) n. 999/2001, gli Stati membri della Comunità vietano la somministrazione di proteine animali trasformate ad
 animali d’allevamento che sono tenuti, ingrassati o allevati per la produzione di
-alimenti. Gli Stati membri della Comunità applicano un divieto totale di somministrare proteine derivate da animali ai ruminanti.
-Ai sensi dell’articolo 183 dell’ordinanza sulle epizoozie, la Svizzera ha adottato, con
-entrata in vigore il 1° gennaio 2001, il divieto totale di somministrazione di proteine
-animali agli animali di allevamento.
-5. In applicazione dell’articolo 6 del regolamento (CE) n. 999/2001 e conformemente all’allegato III capitolo A del medesimo regolamento, gli Stati membri
-della Comunità attuano un programma annuale per la sorveglianza della BSE. Il
-programma prevede test diagnostici rapidi da effettuare su tutti i bovini di età superiore ai 24 mesi macellati d’urgenza, sui bovini morti nell’azienda o risultati contagiati a seguito di un’ispezione ante mortem e su tutti i bovini di età superiore ai 30
-mesi macellati ai fini del consumo umano.
-I test diagnostici rapidi per la BSE utilizzati dalla Svizzera sono elencati all’allegato
-X capitolo C del regolamento (CE) n. 999/2001.
-In applicazione dell’articolo 175a dell’ordinanza sulle epizoozie, la Svizzera sottopone obbligatoriamente a test diagnostici rapidi per la BSE tutti i bovini di età
-superiore ai 30 mesi macellati d’urgenza, i bovini morti nell’azienda o risultati
-contagiati a seguito di un’ispezione ante mortem, nonché un campione di bovini di
-età superiore ai 30 mesi macellati ai fini del consumo umano. È inoltre previsto un
-programma di controllo dei bovini di età superiore ai 20 mesi macellati ai fini del
-consumo umano, a discrezione degli operatori.
-6. Il Comitato misto veterinario è destinatario delle informazioni di cui all’articolo 6, al capitolo B dell’allegato III e all’allegato IV (3.II) del regolamento (CE)
-n. 999/2001.
+alimenti. Negli Stati membri della Comunità vige il divieto totale di somministrare
+proteine derivate da animali ai ruminanti.
+In applicazione dell’articolo 183 dell’ordinanza sulle epizoozie, la Svizzera ha
+adottato, con entrata in vigore il 1° gennaio 2001, il divieto totale di somministrare
+proteine animali agli animali di allevamento.
+5. In applicazione dell’articolo 6 del regolamento (CE) n. 999/2001 e conformemente all’allegato III, capitolo A, del medesimo regolamento, gli Stati membri della
+Comunità istituiscono un programma annuale di sorveglianza della BSE. Il programma prevede test diagnostici rapidi da effettuare su tutti i bovini di età superiore
+ai 24 mesi abbattuti d’urgenza, sui bovini morti nell’azienda o risultati contagiati a
 
-273
+285
 
 0.916.026.81
 
 Agricoltura
 
-7. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente ai sensi dell’articolo 21 del regolamento (CE) n. 999/2001 e
+seguito di un’ispezione ante mortem e su tutti i bovini di età superiore ai 30 mesi
+macellati ai fini del consumo umano.
+I test diagnostici rapidi per la BSE utilizzati dalla Svizzera sono elencati all’allegato X, capitolo C, del regolamento (CE) n. 999/2001.
+In applicazione dell’articolo 175a dell’ordinanza sulle epizoozie, la Svizzera sottopone obbligatoriamente a test diagnostici rapidi tutti i bovini di età superiore ai
+30 mesi abbattuti d’urgenza, i bovini morti nell’azienda o risultati contagiati a seguito di un’ispezione ante mortem, nonché un campione di bovini di età superiore ai
+30 mesi macellati ai fini del consumo umano. È inoltre previsto un programma di
+controllo dei bovini di età superiore ai 20 mesi macellati ai fini del consumo umano,
+a discrezione degli operatori.
+6. Spetta al Comitato misto veterinario fornire le informazioni di cui all’articolo 6 e
+al capitolo B dell’allegato III e all’allegato IV (3.II) del regolamento (CE)
+n. 999/2001.
+7. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente a titolo dell’articolo 21 del regolamento (CE) n. 999/2001 e
 dell’articolo 57 della legge sulle epizoozie.
-C. Informazioni complementari
-1. Dal 1° gennaio 2003, in applicazione dell’ordinanza del 20 novembre 2002
-concernente l’assegnazione di contributi ai costi per l’eliminazione dei rifiuti di
-origine animale nel 2003 (RS 916.406), la Svizzera ha introdotto incentivi finanziari
-a favore degli allevamenti in cui sono nati i bovini e dei macelli in cui questi ultimi
-sono macellati, sempreché essi rispettino le procedure di dichiarazione dei movimenti di bestiame previste dalla legislazione in vigore.
-2. In applicazione dell’articolo 8 del regolamento (CE) n. 999/2001 e conformemente all’allegato XI punto 1 del medesimo regolamento, gli Stati membri della
-Comunità rimuovono e distruggono i materiali specifici a rischio (MSR). La colonna
-vertebrale dei bovini di età superiore ai 12 mesi è annoverata tra detti materiali.
-In applicazione degli articoli 181 e 182 dell’ordinanza sulle epizoozie e dell’articolo 122 dell’ordinanza sulle derrate alimentari, la Svizzera ha adottato una politica di
-rimozione dei MSR dalla catena alimentare animale e umana. La colonna vertebrale
-dei bovini di età superiore ai 30 mesi è annoverata tra gli MSR.
-3. Il regolamento (CE) n. 1774/2002 del Parlamento europeo e del Consiglio definisce le norme sanitarie relative ai sottoprodotti di origine animale non destinati al
-consumo umano applicabili agli Stati membri della Comunità.
-In applicazione dell’articolo 4a dell’ordinanza concernente l’eliminazione dei rifiuti
-di origine animale, in Svizzera devono essere inceneriti i sottoprodotti di origine
-animale, compresi i materiali specifici a rischio e gli animali morti nell’azienda.
 
-274
+C. Informazioni supplementari
+1. Dal 1° gennaio 2003, in applicazione dell’ordinanza del 20 novembre 2002
+concernente l’assegnazione di contributi ai costi per l’eliminazione dei rifiuti
+d’origine animale nel 2003 (RU 2002 4325), la Svizzera ha introdotto incentivi
+finanziari a favore degli allevamenti in cui sono nati i bovini e dei macelli in cui
+questi ultimi sono macellati, sempreché essi rispettino le procedure di dichiarazione
+dei movimenti di bestiame previste dalla legislazione in vigore.
+2. In applicazione dell’articolo 8 del regolamento (CE) n. 999/2001 e conformemente all’allegato XI, punto 1, del medesimo regolamento, gli Stati membri della
+Comunità rimuovono e distruggono i materiali specifici a rischio (MSR). La colonna
+vertebrale dei bovini di età superiore ai 12 mesi è annoverata tra gli MSR.
+In applicazione degli articoli 181 e 182 dell’ordinanza sulle epizoozie e dell’articolo 122 dell’ordinanza sulle derrate alimentari, la Svizzera ha adottato una politica
+di rimozione dei MSR dalla catena alimentare animale e umana. La colonna vertebrale dei bovini di età superiore ai 30 mesi è annoverata tra gli MSR.
+3. Il regolamento (CE) n. 1774/2002 del Parlamento europeo e del Consiglio (GU L
+273 del 10.10.2002, pag. 1) definisce le norme sanitarie relative ai sottoprodotti
+d’origine animale non destinati al consumo umano applicabili agli Stati membri
+della Comunità.
+In applicazione dell’articolo 13 dell’ordinanza concernente l’eliminazione dei sottoprodotti d’origine animale, in Svizzera sono inceneriti i sottoprodotti d’origine
+animale di categoria 1, compresi i materiali specifici a rischio e gli animali morti
+nell’azienda.
+
+286
 
 0.916.026.81
 
@@ -20063,56 +20397,66 @@ Comunità europea
 
 Svizzera
 
-Direttiva 92/119/CEE del Consiglio, del
-17 dicembre 1992, che introduce misure
-generali di lotta contro alcune malattie
-degli animali nonché misure specifiche
-per la malattia vescicolare dei suini
-(GU L 62 del 15.3.1993, pag. 69),
-modificata da ultimo dalla direttiva
-2002/60/CE del Consiglio, del 27 giugno 2002, recante disposizioni specifiche per la lotta contro la peste suina
-africana e recante modifica della direttiva 92/119/CEE per quanto riguarda la
-malattia di Teschen e la peste suina
-africana (GU L 192 del 20.7.2002,
-pag. 27)
-
-1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-15 dicembre 2000 (RS 916.40), in
-particolare gli articoli 1, 1a e 9a (misure
-contro le epizoozie fortemente contagiose) e 57 (disposizioni di esecuzione di
-carattere tecnico, collaborazione internazionale)
+1. Legge del 1° luglio 1966 sulle epizoDirettiva 92/119/CEE del Consiglio,
+ozie (LFE), modificata da ultimo il
+del 17 dicembre 1992, che introduce
+20 giugno 2003 (RS 916.40), in parmisure generali di lotta contro alcune
+ticolare gli articoli 1, 1a e 9a (misure
+malattie degli animali nonché misure
+contro le epizoozie molto contagiose,
+specifiche per la malattia vescicolare
+scopi della lotta) e 57 (disposizioni
+dei suini (GU L 62 del 15.3.1993,
+di esecuzione di carattere tecnico,
+pag. 69), modificata da ultimo dall’atto
+collaborazione internazionale)
+relativo alle condizioni di adesione
+all’Unione europea della Repubblica
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
-contagiose), 49 (manipolazione di
-microrganismi patogeni per gli animali),
-73 e 74 (pulizia, disinfezione e disinfestazione), 77–98 (disposizioni comuni
-riguardanti le epizoozie altamente
-contagiose), 103–105 (disposizioni
-specifiche riguardanti la lotta contro la
-malattia vescicolare dei suini)
-3. Ordinanza del 14 giugno 1999
+ceca, della Repubblica di Estonia, della
+epizoozie (OFE), modificata da ultiRepubblica di Cipro, della Repubblica
+mo il 23 giugno 2004 (RS 916.401),
+di Lettonia, della Repubblica di Lituain particolare gli articoli 2 (epizoozie
+nia, della Repubblica di Ungheria, della
+molto contagiose), 49 (manipolazioRepubblica di Malta, della Repubblica
+ne di microrganismi patogeni per
+di Polonia, della Repubblica di Slovel’animale), 73 e 74 (pulizia e disinfenia e della Repubblica slovacca e agli
+zione), 77–98 (disposizioni comuni
+adattamenti dei trattati sui quali si
+riguardanti le epizoozie molto contafonda l’Unione europea – Allegato II:
+giose), 103–105 (misure specifiche
+Elenco di cui all’articolo 20 dell’Atto di
+riguardanti la lotta contro la malattia
+adesione –
+vescicolare dei suini)
+6. Agricoltura – B. Normativa veteri3.
+Ordinanza
+del 14 giugno 1999
+naria e fitosanitaria – I. Normativa
 sull’organizzazione del Dipartimento
-federale dell’economia (Org-DFE)
-(RS 172.216.1), in particolare l’articolo
-8 (laboratorio di riferimento)
+veterinaria (GU L 236 del 23.9.2003,
+federale dell’economia, modificata
+pag. 381)
+da ultimo il 5 dicembre 2003
+(RS 172.216.1), in particolare l’articolo 8 (laboratorio di riferimento)
 
 B. Modalità di applicazione particolari
-1. Nei casi di cui all’articolo 6 della direttiva 92/119/CEE, lo scambio di informazioni avviene nell’ambito del Comitato misto veterinario.
+1. Nei casi di cui all’articolo 6 della direttiva 92/119/CEE, l’informazione avrà
+luogo nell’ambito del Comitato misto veterinario.
 2. Il laboratorio comune di riferimento per la malattia vescicolare dei suini è: AFR
 Institute for Animal Health, Pirbright Laboratory, Ash Road, Pirbright, Woking
-Surrey, GU240NF, United Kingdom. La Svizzera si fa carico delle spese ad essa
-imputabili per le operazioni derivanti da questa designazione. La funzione e l’incarico di questo laboratorio sono quelli previsti dall’allegato III della direttiva
-92/119/CEE.
-3. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di emergenza. Questo piano di emergenza è oggetto della disposizione di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
-
-275
+Surrey, GU240NF, Regno Unito. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da questa designazione. La funzione e i compiti di
+suddetto laboratorio sono quelli previsti dall’allegato III della direttiva 92/119/CEE.
+3. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’emergenza. Tale piano è oggetto della disposizione d’esecuzione
+tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+287
 
 0.916.026.81
 
 Agricoltura
 
-4. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente ai sensi dell’articolo 22 della direttiva 92/119/CEE e dell’articolo 57 della legge sulle epizoozie.
+4. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 22 della direttiva 92/119/CEE e all’articolo 57
+della legge sulle epizoozie.
 
 IX. Notifica delle malattie
 A. Legislazioni
@@ -20120,39 +20464,46 @@ Comunità europea
 
 Svizzera
 
-Direttiva 82/894/CEE del Consiglio, del
-21 dicembre 1982, concernente la notifica delle malattie degli animali nella
-Comunità (GU L 378 del 31.12.1982,
-pag. 58), modificata da ultimo dalla
-decisione 2002/788/CE della Commissione, del 10 ottobre 2002, che modifica
-la direttiva 82/894/CEE del Consiglio,
+Direttiva 82/894/CEE del Consiglio,
 del 21 dicembre 1982, concernente la
 notifica delle malattie degli animali
-nella Comunità (GU L 274
-dell’11.10.2002, pag. 33)
+nella Comunità (GU L 378 del
+31.12.1982, pag. 58), modificata da
+ultimo dalla decisione 2004/216/CE
+della Commissione, del 1° marzo 2004,
+che modifica la direttiva 82/894/CEE
+del Consiglio concernente la notifica
+delle malattie degli animali nella
+Comunità al fine di includere talune
+malattie degli equidi e talune malattie
+delle api nell’elenco delle malattie
+soggette a denuncia (GU L 67 del
+5.3.2004, pag. 27)
 
 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-15 dicembre 2000 (RS 916.40), in
-particolare gli articoli 11 (annuncio e
-notificazione delle malattie) e 57 (disposizioni di esecuzione di carattere tecnico, collaborazione internazionale)
+20 giugno 2003 (RS 916.40), in particolare gli articoli 11 (denuncia e
+dichiarazione delle malattie) e 57
+(disposizioni di esecuzione di
+carattere tecnico, collaborazione
+internazionale)
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 2–5 (epizoozie considerate), 59–65 e 291 (obblighi di denuncia, notifica), 292–299 (vigilanza,
-esecuzione, assistenza
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 2–5 (malattie considerate), 59–65 e 291 (obbligo di denuncia, notifica), 292–299
+(sorveglianza, esecuzione, assistenza
 amministrativa)
 
 B. Modalità di applicazione particolari
-La Commissione, in collaborazione con l’Ufficio federale di veterinaria, incorpora la
-Svizzera al sistema di notifica delle malattie degli animali previsto dalla direttiva
+La Commissione, in collaborazione con l’Ufficio federale di veterinaria, include la
+Svizzera nel sistema di notifica delle malattie degli animali previsto dalla direttiva
 82/894/CEE.
 
-276
+288
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Appendice 248
+Appendice 249
 
 Polizia sanitaria: scambi e immissione sul mercato
 I. Bovini e suini
@@ -20161,61 +20512,66 @@ Comunità europea
 
 Svizzera
 
-Direttiva 64/432/CEE del Consiglio, del
-26 giugno 1964, relativa a problemi di
-polizia sanitaria in materia di scambi
+Direttiva 64/432/CEE del Consiglio,
+del 26 giugno 1964, relativa a problemi
+di polizia sanitaria in materia di scambi
 intracomunitari di animali delle specie
-bovina e suina (GU L 121 del
-29.7.1964, pag. 1977/64), modificata
-da ultimo dal regolamento (CE)
-n. 1226/2002 della Commissione,
-dell’8 luglio 2002, che modifica
-l’allegato B della direttiva 64/432/CEE
-del Consiglio (GU L 179 del 9.7.2002,
-pag. 13)
+bovina e suina (GU 121 del 29.7.1964,
+pag. 1977/64), modificata da ultimo
+dal regolamento (CE) n. 21/2004 del
+Consiglio, del 17 dicembre 2003, che
+istituisce un sistema di identificazione
+e di registrazione degli animali delle
+specie ovina e caprina e che modifica il
+regolamento (CE) n. 1782/2003 e le
+direttive 92/102/CEE e 64/432/CEE
+(GU L 5 del 9.1.2004, pag. 8)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 27–31 (mercati, esposizioni), 34–37 (commercio), 73 e 74
-(pulizia e disinfezione), 116–121 (peste
-suina africana), 135–141 (malattia di
-Aujeszky), 150–157 brucellosi bovina),
-158–165 (tubercolosi), 166–169 (leucosi
-bovina enzootica), 170–174 (IBR / IPV),
-175–195 (encefalopatie spongiformi),
-186–189 (infezioni genitali bovine),
-207–211 (brucellosi suina), 297 (riconoscimento dei mercati, centri di raccolta,
-impianti di disinfezione)
+epizoozie (OFE), modificata da
+ultimo il 23 giugno 2004
+(RS 916.401), in particolare gli articoli 27–31 (mercati, esposizioni),
+34–37 (commercio), 73 e 74 (pulizia
+e disinfezione), 116–121 (peste suina africana), 135–141 (malattia di
+Aujeszky), 150–157 (brucellosi
+bovina), 158–165 (tubercolosi),
+166–169 (leucosi bovina enzootica),
+170–174 (IBR/IPV), 175–195 (encefalopatie spongiformi), 186–189
+(infezioni genitali bovine), 207–211
+(brucellosi suina), 297 (riconoscimento dei mercati, centri di raccolta,
+stazioni di disinfezione)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e prodotti
-animali, modificata da ultimo l’8 marzo
-2002 (RS 916.443.11)
+l’esportazione di animali e di prodotti animali (OITE), modificata da
+ultimo il 23 giugno 2004
+(RS 916.443.11)
 
 B. Modalità di applicazione particolari
-1. In applicazione dell’articolo 297 capoverso 1 dell’ordinanza sulle epizoozie,
-l’Ufficio federale di veterinaria procede al riconoscimento dei centri di raccolta
-definiti all’articolo 2 della direttiva 64/432/CEE.
-2. L’informazione di cui all’articolo 11 paragrafo 3 della direttiva 64/432/CEE ha
-luogo nell’ambito del Comitato misto veterinario.
-3. Ai fini del presente allegato si riconosce che la Svizzera soddisfa le condizioni di
-cui all’allegato A parte II paragrafo 7 della direttiva 64/432/CEE per quanto riguarda
-la brucellosi bovina. Ai fini del mantenimento della qualifica, per il bestiame bovino, di ufficialmente indenne da brucellosi, la Svizzera si impegna a soddisfare le
-condizioni seguenti:
-48
+1. In applicazione dell’articolo 297, primo comma, dell’ordinanza sulle epizoozie,
+l’Ufficio federale di veterinaria procederà al riconoscimento dei centri di raccolta
+definiti all’articolo 2 della direttiva 64/432/CEE. Ai fini dell’applicazione del presente allegato, in conformità con le disposizioni degli articoli 11, 12 e 13 della
+direttiva 64/432/CEE, la Svizzera istituisce l’elenco dei centri di raccolta riconosciuti, dei trasportatori e dei commercianti.
+49
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
-(RU 2004 2255).
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
+del 9 dic. 2004 (RU 2006 675).
 
-277
+289
 
 0.916.026.81
 
 Agricoltura
 
+2. L’informazione di cui all’articolo 11, paragrafo 3, della direttiva 64/432/CEE ha
+luogo nell’ambito del Comitato misto veterinario.
+3. Ai fini del presente allegato si riconosce che la Svizzera soddisfa le condizioni di
+cui all’allegato A, parte II, paragrafo 7, della direttiva 64/432/CEE per quanto
+riguarda la brucellosi bovina. Ai fini del mantenimento della qualifica, per il bestiame bovino, di ufficialmente indenne da brucellosi, la Svizzera s’impegna a soddisfare le condizioni seguenti:
 a)
 
-qualunque animale della specie bovina sospetto di essere infetto da brucellosi deve essere notificato alle autorità competenti e sottoposto alle prove ufficiali di ricerca della brucellosi, che comprendono almeno due prove sierologiche con fissazione del complemento nonché un esame microbiologico di
-campioni adeguati prelevati in caso di aborto;
+ogni animale della specie bovina sospetto di essere infetto da brucellosi deve
+essere notificato alle autorità competenti e sottoposto alle prove ufficiali di
+ricerca della brucellosi, che comprendono almeno due prove sierologiche
+con fissazione del complemento, nonché un esame microbiologico di campioni adeguati prelevati in caso di aborto;
 
 b)
 
@@ -20225,19 +20581,17 @@ indenne da brucellosi è sospesa per la mandria di cui fa (fanno) parte
 l’animale (o gli animali) sospetto(i) della specie bovina.
 
 Informazioni dettagliate sul bestiame sieropositivo sono comunicate al Comitato
-misto veterinario unitamente ad una relazione epidemiologica. Se una delle condizioni di cui all’allegato A parte II paragrafo 7 primo comma della direttiva
-64/432/CEE non è più soddisfatta dalla Svizzera, l’Ufficio veterinario federale ne
+misto veterinario unitamente ad una relazione epidemiologica. Se una delle condizioni di cui all’allegato A, parte II, paragrafo 7, primo comma, della direttiva
+64/432/CEE non è più soddisfatta dalla Svizzera, l’Ufficio federale di veterinaria ne
 informa immediatamente la Commissione. La situazione viene esaminata nell’ambito del Comitato misto veterinario al fine di rivedere le disposizioni del presente
 paragrafo.
 4. Ai fini del presente allegato si riconosce che la Svizzera soddisfa le condizioni di
-cui all’allegato A parte I paragrafo 4 della direttiva 64/432/CEE per quanto riguarda
-la tubercolosi bovina. Ai fini del mantenimento della qualifica, per il bestiame
-bovino, di ufficialmente indenne da tubercolosi, la Svizzera si impegna a soddisfare
+cui all’allegato A, parte I, paragrafo 4, della direttiva 64/432/CEE per quanto riguarda la tubercolosi bovina. Ai fini del mantenimento della qualifica, per il bestiame
+bovino, di ufficialmente indenne da tubercolosi, la Svizzera s’impegna a soddisfare
 le condizioni seguenti:
 a)
 
-è istituito un sistema di identificazione che permetta, per ogni bovino, di
-risalire alla mandria di origine;
+è istituito un sistema d’identificazione che permetta, per ogni bovino, di risalire alla mandria d’origine;
 
 b)
 
@@ -20252,50 +20606,53 @@ essere notificato alle autorità competenti;
 d)
 
 in ogni caso, le autorità competenti procedono alle indagini necessarie per
-smentire o confermare il sospetto, comprese le ricerche a valle per le mandrie di origine e di transito. Se vengono scoperte lesioni sospette di tubercolosi al momento dell’autopsia o della macellazione, le autorità competenti
-sottopongono queste lesioni ad un esame di laboratorio;
+smentire o confermare il sospetto, comprese le ricerche a valle per le mandrie d’origine e di transito; se vengono scoperte lesioni sospette di tubercolosi al momento dell’autopsia o della macellazione, le autorità competenti
+sottopongono tali lesioni ad un esame di laboratorio;
 
 e)
 
-la qualifica di ufficialmente indenne da tubercolosi per le mandrie di origine
+la qualifica di ufficialmente indenne da tubercolosi per le mandrie d’origine
 e di transito dei bovini sospetti è sospesa fino a che gli esami clinici o di
 laboratorio o le prove alla tubercolina abbiano escluso l’esistenza della
 tubercolosi bovina;
 
-f)
-
-quando il sospetto di tubercolosi è confermato dalle prove alla tubercolina,
-dagli esami clinici o di laboratorio, la qualifica di bestiame ufficialmente
-indenne da tubercolosi per le mandrie di origine e di transito viene ritirata;
-
-g)
-
-la qualifica di ufficialmente indenne da tubercolosi non è riconosciuta finché
-tutti gli animali considerati infetti sono stati eliminati dalla mandria, i locali
-e l’attrezzatura sono stati disinfettati e tutti gli animali rimanenti, di età superiore a sei settimane, hanno reagito negativamente ad almeno due iniezioni
-
-278
+290
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-ufficiali di tubercolina per via intradermica, effettuate conformemente
-all’allegato B della direttiva 64/432/CEE, di cui la prima effettuata almeno
-sei mesi dopo che l’animale infetto ha lasciato la mandria e la seconda almeno sei mesi dopo la prima.
+f)
+
+quando il sospetto di tubercolosi è confermato dalle prove alla tubercolina,
+dagli esami clinici o di laboratorio, la qualifica di bestiame ufficialmente
+indenne da tubercolosi per le mandrie d’origine e di transito viene ritirata;
+
+g)
+
+la qualifica di ufficialmente indenne da tubercolosi non è riconosciuta finché
+tutti gli animali considerati infetti siano stati eliminati dalla mandria, i locali
+e l’attrezzatura disinfettati e tutti gli animali rimanenti, di età superiore a sei
+settimane, abbiano reagito negativamente ad almeno due iniezioni ufficiali
+di tubercolina per via intradermica, effettuate conformemente all’allegato B
+della direttiva 64/432/CEE, di cui la prima effettuata almeno sei mesi dopo
+che l’animale infetto ha lasciato la mandria e la seconda almeno sei mesi
+dopo la prima.
+
 Informazioni dettagliate sul bestiame contaminato sono comunicate al Comitato
-misto veterinario unitamente ad una relazione epidemiologica. Se una delle condizioni di cui all’allegato A parte I paragrafo 4 primo comma della direttiva
+misto veterinario unitamente ad una relazione epidemiologica. Se una delle condizioni di cui all’allegato A, parte I, paragrafo 4, primo comma, della direttiva
 64/432/CEE non è più soddisfatta dalla Svizzera, l’Ufficio federale di veterinaria ne
 informa immediatamente la Commissione. La situazione viene esaminata nell’ambito del Comitato misto veterinario al fine di rivedere le disposizioni del presente
 paragrafo.
 5. Ai fini del presente allegato si riconosce che la Svizzera soddisfa le condizioni
-previste all’allegato D capitolo I (F) della direttiva 64/432/CEE per quanto riguarda
+previste all’allegato D, capitolo I (F) della direttiva 64/432/CEE per quanto riguarda
 la leucosi bovina enzootica. Ai fini del mantenimento della qualifica, per il bestiame
-bovino, di ufficialmente indenne da leucosi bovina enzootica, la Svizzera si impegna
+bovino, di ufficialmente indenne da leucosi bovina enzootica, la Svizzera s’impegna
 a soddisfare le condizioni seguenti:
 a)
 
-il bestiame svizzero è sorvegliato tramite un controllo per sondaggio; il volume del campionamento è determinato in modo da affermare, con
+il bestiame svizzero è sorvegliato tramite un controllo per sondaggio; il
+volume del campionamento è determinato in modo da affermare, con
 un’affidabilità del 99 %, che meno dello 0,2 % delle mandrie è contaminato
 dalla leucosi bovina enzootica;
 
@@ -20312,37 +20669,38 @@ del controllo delle carni deve essere notificato alle autorità competenti;
 d)
 
 in caso di sospetto o di accertamento di leucosi bovina enzootica, la qualifica
-di ufficialmente indenne è sospesa per il bestiame interessato fino all’abolizione del sequestro;
+di ufficialmente indenne è sospesa per il bestiame interessato fino alla revoca del sequestro;
 
 e)
 
-il sequestro è abolito se, dopo l’eliminazione degli animali contaminati e, se
-necessario, della loro prole, due esami sierologici effettuati ad almeno 90
-giorni di intervallo hanno dato risultato negativo.
+il sequestro è revocato se, dopo l’eliminazione degli animali contaminati e,
+se necessario, della loro prole, due esami sierologici effettuati ad almeno
+90 giorni di intervallo hanno dato risultato negativo.
 
 Se la leucosi bovina enzootica è stata accertata nello 0,2 % delle mandrie, l’Ufficio
 federale di veterinaria ne informa immediatamente la Commissione. La situazione
 viene esaminata nell’ambito del Comitato misto veterinario al fine di rivedere le
 disposizioni del presente paragrafo.
-6. Ai fini dell’applicazione del presente allegato si riconosce che la Svizzera è
-ufficialmente indenne da rinotracheite contagiosa bovina. Ai fini del mantenimento
-di questa qualifica, la Svizzera si impegna a soddisfare le condizioni seguenti:
-a)
 
-il bestiame svizzero è sorvegliato tramite un controllo per sondaggio; il
-volume del campionamento è determinato in modo da affermare, con
-un’affidabilità del 99 %, che meno dello 0,1 % delle mandrie è contaminato
-dalla rinotracheite contagiosa bovina;
-
-279
+291
 
 0.916.026.81
 
 Agricoltura
 
+6. Ai fini dell’applicazione del presente allegato si riconosce che la Svizzera è
+ufficialmente indenne da rinotracheite contagiosa bovina. Ai fini del mantenimento
+di questa qualifica, la Svizzera s’impegna a soddisfare le condizioni seguenti:
+a)
+
+il bestiame svizzero è sorvegliato tramite un controllo per sondaggio; il
+volume del campionamento è determinato in modo da affermare, con
+un’affidabilità del 99 %, che meno dello 0,2 % delle mandrie è contaminato
+dalla rinotracheite contagiosa bovina;
+
 b)
 
-i tori di allevamento di età superiore a 24 mesi devono essere sottoposti
+i tori d’allevamento d’età superiore a 24 mesi devono essere sottoposti
 annualmente ad un esame sierologico;
 
 c)
@@ -20355,26 +20713,25 @@ d)
 
 in caso di sospetto o di accertamento di rinotracheite contagiosa bovina, la
 qualifica di ufficialmente indenne è sospesa per il bestiame interessato fino
-all’abolizione del sequestro;
+alla revoca del sequestro;
 
 e)
 
-il sequestro è abolito se un esame sierologico effettuato almeno 30 giorni
+il sequestro è revocato se un esame sierologico effettuato almeno 30 giorni
 dopo l’eliminazione degli animali contaminati ha dato risultato negativo.
 
 Dato il riconoscimento della qualifica della Svizzera, le disposizioni della decisione
-93/24/CEE, modificata da ultimo dalla decisione 2000/502/CE (GU L 200
-dell’8.8.2000, pag. 62) si applicano mutatis mutandis.
-L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata nell’ambito del Comitato misto veterinario, al fine
-di rivedere le disposizioni del presente paragrafo.
+2004/558/CE (GU L 249 del 23.7.2004, pag. 20) si applicano mutatis mutandis.
+L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata nell’ambito del Comitato misto veterinario, al
+fine di rivedere le disposizioni del presente paragrafo.
 7. Ai fini dell’applicazione del presente allegato si riconosce che la Svizzera è
 ufficialmente indenne dalla malattia di Aujeszky. Ai fini del mantenimento di questa
-qualifica, la Svizzera si impegna a soddisfare le condizioni seguenti:
+qualifica, la Svizzera s’impegna a soddisfare le condizioni seguenti:
 a)
 
 il bestiame svizzero è sorvegliato tramite un controllo per sondaggio; il
 volume del campionamento è determinato in modo da affermare, con
-un’affidabilità del 99 %, che meno dello 0,1 % delle mandrie è contaminato
+un’affidabilità del 99 %, che meno dello 0,2 % delle mandrie è contaminato
 dalla malattia di Aujeszky;
 
 b)
@@ -20385,156 +20742,80 @@ alle prove ufficiali di ricerca della malattia di Aujeszky tra cui prove virolog
 c)
 
 in caso di sospetto o di accertamento della malattia di Aujeszky, la qualifica
-di ufficialmente indenne è sospesa per il bestiame interessato fino all’abolizione del sequestro;
+di ufficialmente indenne è sospesa per il bestiame interessato fino alla revoca del sequestro;
 
 d)
 
-il sequestro è abolito se, dopo l’eliminazione degli animali contaminati, due
-esami sierologici effettuati su tutti gli animali riproduttori e su un numero
-rappresentativo di animali da ingrasso ad almeno 21 giorni di intervallo hanno dato un risultato negativo.
+il sequestro è revocato se, dopo l’eliminazione degli animali contaminati,
+due esami sierologici effettuati ad almeno 21 giorni di intervallo su tutti gli
+animali riproduttori e su un numero rappresentativo di animali da ingrasso
+hanno dato un risultato negativo.
 
-Dato il riconoscimento della qualifica della Svizzera, le disposizioni della decisione
-2001/618/CE (GU L 215 del 9.8.2001, pag. 48), modificata da ultimo dalla decisione
-2002/270/CE (GU L 93 del 10.4.2002, pag. 7), si applicano mutatis mutandis.
-L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata nell’ambito del Comitato misto veterinario, al fine
-di rivedere le disposizioni del presente paragrafo.
-
-280
+292
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-8. Per quanto riguarda la gastroenterite trasmissible del maiale (GET) e la sindrome
-respiratoria e riproduttiva dei suini (SRRS), la questione di eventuali garanzie supplementari è esaminata non appena possibile dal Comitato misto veterinario. La
-Commissione informa l’Ufficio federale di veterinaria dello sviluppo della questione.
-9. In Svizzera, l’Istituto di batteriologia veterinaria dell’Università di Berna è incaricato del controllo ufficiale delle tubercoline ai sensi dell’allegato B punto 4 della
+Dato il riconoscimento della qualifica della Svizzera, le disposizioni della decisione
+2001/618/CE (GU L 215 del 9.8.2001, pag. 48), modificata da ultimo dalla decisione
+2004/320/CE (GU L 102 del 7.4.2004, pag. 75), si applicano mutatis mutandis.
+L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata nell’ambito del Comitato misto veterinario, al fine
+di rivedere le disposizioni del presente paragrafo.
+8. Per quanto riguarda la gastroenterite trasmissibile del maiale (GET) e la sindrome
+disgenesica e respiratoria del maiale (SDRP), la questione di eventuali garanzie
+supplementari sarà esaminata non appena possibile dal Comitato misto veterinario.
+La Commissione informa l’Ufficio federale di veterinaria dello sviluppo della questione.
+9. In Svizzera, l’Istituto di batteriologia veterinaria dell’Università di Berna è incaricato del controllo ufficiale delle tubercoline a norma dell’allegato B, punto 4, della
 direttiva 64/432/CEE.
 10. In Svizzera, l’Istituto di batteriologia veterinaria dell’Università di Berna è
-incaricato del controllo ufficiale degli antigeni (brucellosi) ai sensi dell’Allegato C
-parte A punto 4 della direttiva 64/432/CEE.
-11. I bovini e i suini che sono oggetto di scambi tra gli Stati Membri della Comunità
+incaricato del controllo ufficiale degli antigeni (brucellosi) a norma dell’allegato C,
+parte A, punto 4, della direttiva 64/432/CEE.
+11. I bovini e i suini che sono oggetto di scambi tra gli Stati membri della Comunità
 e la Svizzera devono essere accompagnati da certificati sanitari conformi ai modelli
-che figurano nell’allegato F della direttiva 64/432/CEE. Si applicano gli adattamenti
-seguenti:
+che figurano nell’allegato F della direttiva 64/432/CEE. Si applicano gli adeguamenti seguenti:
 per il modello 1:
 –
 
-al primo capoverso, le parole «Stato di origine: Svizzera (13) o» sono inserite prima delle parole «Stato membro»;
-
-–
-
-nella sezione A, le certificazioni sono adattate come segue:
-– al quarto capoverso, le parole «in Svizzera o» sono inserite dopo la
-parola «raccolta»;
-– al punto 2, le parole «in Svizzera o» sono inserite dopo la parola
-«situato»;
-– quando il documento è compilato dalle autorità svizzere, ai punti 2(a) e
-2(b) le parole «Decisione …/…/CE della Commissione» sono sostituite
-dalle parole «per la Svizzera, dall’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
-
-–
-
-nella sezione C, le certificazioni sono adattate come segue:
-– al secondo capoverso, le parole «in Svizzera o» sono inserite prima
-delle parole «nello Stato membro» e, nell’indirizzo, le parole «o Svizzera» sono inserite dopo le parole «Stato membro»;
+nella sezione C, le certificazioni sono modificate come segue:
 – al punto 4, relativo alle garanzie addizionali, i trattini sono completati
 come segue:
-«– malattia: rinotracheite bovina infettiva,
-– conformemente alla decisione 93/42/CEE della Commissione, le
-cui disposizioni si applicano mutatis mutandis;
-– conformemente all’Accordo tra la Comunità europea e la Svizzera
-del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
-
-–
-
-nella nota 4 del modello 1, dopo la parola «Commissione» sono inserite le
-parole «o, per la Svizzera, dall’Accordo tra la Comunità europea e la Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
-
-281
-
-0.916.026.81
-
-Agricoltura
+‹– malattia: rinotracheite bovina infettiva,
+– conformemente alla decisione 2004/558/CE della Commissione, le
+cui disposizioni si applicano mutatis mutandis;›;
 
 per il modello 2:
 –
 
-al primo capoverso, le parole «Stato di origine: Svizzera (9) o» sono inserite
-prima delle parole «Stato membro»;
-
-–
-
-nella sezione A, al quarto capoverso, le parole «in Svizzera o» sono inserite
-dopo la parola «raccolta»;
-
-–
-
-nella sezione C, le certificazioni sono adattate come segue:
-– al secondo capoverso, le parole «in Svizzera o» sono inserite prima delle parole «nello Stato membro» e, nell’indirizzo, le parole «o Svizzera»
-sono inserite dopo le parole «Stato membro»;
+nella sezione C, le certificazioni sono modificate come segue:
 – al punto 4, relativo alle garanzie addizionali, i trattini sono completati
 come segue:
-«– malattia: di Aujeszky;
+‹– malattia: di Aujeszky
 – conformemente alla decisione 2001/618/CE della Commissione, le
-cui disposizioni si applicano mutatis mutandis;
-– conformemente all’Accordo tra la Comunità europea e la Svizzera
-del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
-
-per i modelli 1 e 2:
-–
-
-quando i documenti sono compilati dalle autorità svizzere, le parole «veterinario ufficiale o riconosciuto» e «veterinario ufficiale» sono sostituite dalle
-parole «veterinario di controllo delle esportazioni»;
-
-–
-
-quando i documenti sono compilati dalle autorità svizzere, nella nota (*)
-relativa alla firma alla fine della sezione B dei modelli 1 e 2,
-– le parole «o la Svizzera» sono inserite dopo la parola «speditore»;
-– le parole «in base alla decisione …/…/CE della Commissione» sono
-sostituite dalle parole «per la Svizzera, dall’Accordo tra la Comunità
-europea e la Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
-
-–
-
-quando i documenti sono compilati dalle autorità svizzere, nella nota (*)
-relativa alla firma alla fine della sezione C dei modelli 1 e 2, si tratterà della
-Svizzera («in Svizzera», «verso la Svizzera»);
-
-–
-
-al punto 2 delle Informazioni supplementari, le parole «in Svizzera o» sono
-inserite prima delle parole «nello Stato di origine»;
-
-–
-
-nelle note 4 e 5 del modello 2 e nelle note 7 e 8 del modello 1 sono aggiunte
-le parole «e, per la Svizzera, dal veterinario di controllo delle esportazioni»;
-
-–
-
-sono aggiunte una nota 9 nel modello 2 e una nota 13 nel modello 1, formulate come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra
-la Comunità europea e la Svizzera del 21 giugno 1999.».
+cui disposizioni si applicano mutatis mutandis;›;
 
 12. Ai fini dell’applicazione del presente allegato, i bovini oggetto di scambi tra gli
 Stati membri della Comunità e la Svizzera devono essere muniti di certificati sanitari
 complementari recanti le seguenti attestazioni sanitarie:
+‹–
 
-282
+I bovini:
+– sono identificati tramite un sistema d’identificazione permanente che
+consente di risalire alla fattrice e alla mandria d’origine e di constatare
+293
 
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+–
+–
 
-«– I bovini:
-– sono identificati tramite un sistema di identificazione permanente che
-consente di risalire alla fattrice e alla mandria di origine e di constatare
+Agricoltura
+
 che non sono nati da femmine per le quali si sospetta o è confermata la
 presenza di encefalopatia spongiforme bovina, nate nei due anni precedenti la diagnosi;
-– non provengono da allevamenti in cui sono in corso accertamenti relativi a casi sospetti di encefalopatia spongiforme bovina;
-– sono nati dopo il 1° giugno 2001.»
+non provengono da mandrie in cui sono in corso accertamenti relativi a
+casi sospetti di encefalopatia spongiforme bovina;
+sono nati dopo il 1° giugno 2001.›.
 
 II. Ovini e caprini
 A. Legislazioni
@@ -20543,119 +20824,54 @@ Comunità europea
 Svizzera
 
 Direttiva 91/68/CEE del Consiglio, del
-28 gennaio 1991, relativa alle condizioni
-di polizia sanitaria da applicare negli
-scambi intracomunitari di ovini e caprini
-(GU L 46 del 19.2.1991, pag. 19),
-modificata da ultimo dalla decisione
-2002/261/CE della Commissione, del
-25 marzo 2002, che modifica la decisione 93/198/CEE relativa alle condizioni
-di polizia sanitaria e alla certificazione
-veterinaria cui è subordinata
-l’importazione da paesi terzi di animali
-domestici delle specie ovina e caprina e
-che modifica l’allegato E della direttiva
-91/68/CEE del Consiglio relativa alle
-condizioni di polizia sanitaria da applicare negli scambi intracomunitari di
-ovini e caprini (GU L 91 del 6.4.2002,
-pag. 31)
+28 gennaio 1991, relativa alle condizioni di polizia sanitaria da applicare
+negli scambi intracomunitari di ovini e
+caprini (GU L 46 del 19.2.1991,
+pag. 19), modificata da ultimo dalla
+decisione 2004/554/CE della Commissione, del 9 luglio 2004, che modifica
+l’allegato E della direttiva 91/68/CEE
+del Consiglio e l’allegato I della decisione 79/542/CEE del Consiglio per
+quanto riguarda l’aggiornamento dei
+modelli di certificati sanitari relativi
+agli ovini e ai caprini (GU L 248 del
+22.7.2004, pag. 1)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 27–31 (mercati, esposizioni), 34–37 (commercio), 73–74
-(pulizia e disinfezione), 142–149 (rabbia), 158–165 (tubercolosi), 166–169
-(scrapie), 190–195 (brucellosi ovina e
-caprina), 196–199 (agalassia contagiosa), 200–203 (artrite/encefalite caprina),
-233–235 (epididimite contagiosa degli
-arieti), 297 (riconoscimento dei mercati,
-centri di raccolta, impianti di disinfezione)
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 27–31 (mercati, esposizioni), 34-37 (commercio), 73–74 (pulizia e disinfezione),
+142–149 (rabbia), 158–165 (tubercolosi), 166–169 (scrapie), 190–195
+(brucellosi ovina e caprina), 196–199
+(agalassia contagiosa), 200–203
+(artrite/encefalite caprina), 233–235
+(brucellosi del montone), 297
+(approvazione dei mercati, centri di
+raccolta, stazioni di disinfezione)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e prodotti
-animali (OITE), modificata da ultimo
-l’8 marzo 2002 (RS 916.443.11)
+l’esportazione di animali e di prodotti animali (OITE), modificata da
+ultimo il 23 giugno 2004
+(RS 916.443.11)
 
 B. Modalità di applicazione particolari
-1. Ai fini dell’applicazione dell’articolo 3 paragrafo 2 secondo comma della direttiva 91/68/CEE, l’informazione ha luogo nell’ambito del Comitato misto veterinario.
+1. Ai fini dell’applicazione dell’articolo 3, paragrafo 2, secondo comma, della
+direttiva 91/68/CEE, l’informazione ha luogo nell’ambito del Comitato misto veterinario.
 2. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 11 della direttiva 91/68/CEE e all’articolo 57
 della legge sulle epizoozie.
-3. Ai fini dell’applicazione del presente allegato, si riconosce che la Svizzera è
-ufficialmente indenne da brucellosi ovina e caprina. Ai fini del mantenimento di
-283
 
-0.916.026.81
-
-Agricoltura
-
-questa qualifica, la Svizzera si impegna ad attuare le misure previste all’allegato A
-capitolo I punto II.2. della direttiva 91/68/CEE.
-In caso di insorgenza o di recrudescenza della brucellosi ovina e caprina, la Svizzera
-ne informa il Comitato misto veterinario, affinché siano adottati i provvedimenti
-necessari in funzione dell’evolversi della situazione.
-4. Per un periodo di un anno a decorrere dall’entrata in vigore del presente allegato,
-i caprini da ingrasso e da allevamento destinati alla Svizzera devono rispondere alle
-seguenti condizioni:
-–
-
-i caprini dell’allevamento d’origine, di oltre sei mesi d’età, devono aver
-subito un esame sierologico per l’artrite-encefalite virale caprina con esito
-negativo tre volte nel corso degli ultimi tre anni, con un intervallo di dodici
-mesi;
-
-–
-
-i caprini devono aver subito un esame sierologico per l’artrite-encefalite
-virale caprina con esito negativo nei trenta giorni precedenti la spedizione.
-
-Le disposizioni del presente paragrafo saranno riesaminate nell’ambito del Comitato
-misto veterinario entro un anno dall’entrata in vigore del presente allegato.
-5. Gli ovini e i caprini che sono oggetto di scambi tra gli Stati Membri della Comunità e la Svizzera devono essere accompagnati da certificati sanitari conformi ai
-modelli che figurano nell’allegato E della direttiva 91/68/CEE. Si applicano gli
-adattamenti seguenti:
-–
-
-nei titoli, le parole «e la Svizzera (6)» sono inserite dopo la parola
-«europea»;
-
-–
-
-al primo capoverso, le parole «Stato di origine: Svizzera o» sono inserite
-prima delle parole «Stato membro»;
-
-–
-
-al punto III(a), sono aggiunte le parole «o della Svizzera»;
-
-–
-
-al punto III(b), secondo trattino, le parole «in Svizzera o» sono inserite dopo
-le parole «trenta giorni»;
-
-–
-
-al punto IV, le parole «o Svizzera» sono inserite dopo le parole «Stato
-membro»;
-
-–
-
-al punto V, E(iii) del modello III, le parole «alla Svizzera» sono inserite
-dopo la parola «destinati»;
-
-–
-
-al punto VI, le parole «o del veterinario di controllo delle esportazioni» sono
-inserite dopo le parole «veterinario ufficiale»;
-
-–
-
-è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo la
-RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-284
+294
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
+
+3. Ai fini dell’applicazione del presente allegato, si riconosce che la Svizzera è
+ufficialmente indenne da brucellosi ovina e caprina. Ai fini del mantenimento di
+questa qualifica, la Svizzera s’impegna ad attuare le misure previste all’allegato A,
+capitolo I, punto II.2. della direttiva 91/68/CEE.
+In caso d’insorgenza o di recrudescenza della brucellosi ovina e caprina, la Svizzera
+ne informa il Comitato misto veterinario, affinché siano adottati i provvedimenti
+necessari in funzione dell’evolversi della situazione.
+4. Gli ovini e i caprini che sono oggetto di scambi tra gli Stati membri della Comunità e la Svizzera devono essere accompagnati da certificati sanitari conformi ai
+modelli che figurano nell’allegato E della direttiva 91/68/CEE.
 
 III. Equidi
 A. Legislazioni
@@ -20663,71 +20879,43 @@ Comunità europea
 
 Svizzera
 
-Direttiva 90/426/CEE del Consiglio, del
-26 giugno 1990, relativa alle condizioni
-di polizia sanitaria che disciplinano i
-movimenti di equidi e le importazioni di
-equidi in provenienza dai paesi terzi
-(GU L 224 del 18.8.1990, pag. 42),
-modificata da ultimo dalla decisione
-2002/160/CE della Commissione, del
-21 febbraio 2002, recante modifica
-dell’allegato D della direttiva
-90/426/CEE del Consiglio in ordine alle
-prove per la diagnosi della peste equina
-(GU L 53 del 23.2.2002, pag. 37)
+Direttiva 90/426/CEE del Consiglio,
+del 26 giugno 1990, relativa alle condizioni di polizia sanitaria che disciplinano i movimenti di equidi e le importazioni di equidi in provenienza dai Paesi
+terzi (GU L 224 del 18.8.1990,
+pag. 42), modificata da ultimo dalla
+direttiva 2004/68/CE, del 26 aprile
+2004, che stabilisce norme di polizia
+sanitaria per le importazioni e il transito
+nella Comunità di determinati ungulati
+vivi, che modifica le direttive
+90/426/CEE e 92/65/CEE e che abroga
+la direttiva 72/462/CEE (GU L 139
+del 30.4.2004, pag. 320)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 112–115 (peste equina), 204–206 (durina, encefalomielite,
-anemia infettiva, morva), 240–244
-(metrite contagiosa equina)
+epizoozie (OFE), modificata da
+ultimo il 23 giugno 2004 (RS
+916.401), in particolare gli articoli
+112–115 (peste equina), 204–206
+(morbo coitale maligno, encefalomielite, anemia contagiosa, morva),
+240–244 (metrite contagiosa equina)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e prodotti
-animali (OITE), modificata da ultimo
-l’8 marzo 2002 (RS 916.443.11)
+l’esportazione di animali e di prodotti animali (OITE), modificata da
+ultimo il 23 giugno 2004
+(RS 916.443.11)
 
 B. Modalità di applicazione particolari
 1. Ai fini dell’applicazione dell’articolo 3 della direttiva 90/426/CEE, l’informazione ha luogo nell’ambito del Comitato misto veterinario.
 2. Ai fini dell’applicazione dell’articolo 6 della direttiva 90/426/CEE, l’informazione ha luogo nell’ambito del Comitato misto veterinario.
 3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 10 della direttiva 90/426/CEE e all’articolo 57
 della legge sulle epizoozie.
-4. a)
-
-Le disposizioni dell’allegato B della direttiva 90/426/CEE si applicano
-mutatis mutandis alla Svizzera, con i seguenti adattamenti:
-– alla lettera b), le parole «o in Svizzera (f)» sono inserite dopo le parole
-«Stato membro»;
-– alla lettera c), le parole «della Svizzera o» sono inserite dopo la parola
-«territorio»;
-– nella tabella in calce, si tratta, per la Svizzera, del timbro e della firma
-del veterinario di controllo delle esportazioni;
-– è aggiunta una nota f), formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-b)
-
-Le disposizioni dell’allegato C della direttiva 90/426/CEE si applicano
-mutatis mutandis alla Svizzera, con i seguenti adattamenti:
-– nel titolo, sono aggiunte le parole «e la Svizzera (e)»;
-– al secondo capoverso, le parole «Stato speditore: Svizzera o» sono inserite prima delle parole «Stato membro»;
-285
+4. Le disposizioni degli allegati B e C della direttiva 90/426/CEE si applicano
+mutatis mutandis alla Svizzera.
+295
 
 0.916.026.81
-–
-–
-–
-–
 
 Agricoltura
-
-al punto III, le parole «o Svizzera» sono inserite dopo le parole «Stato
-membro»;
-al punto IV(2), le parole «in Svizzera o» sono inserite prima delle parole «nello Stato membro»;
-nella nota c) in calce, si tratta, per la Svizzera, del veterinario di controllo delle esportazioni;
-è aggiunta una nota e), formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
-del 21 giugno 1999.».
 
 IV. Pollame e uova da cova
 A. Legislazioni
@@ -20735,31 +20923,39 @@ Comunità europea
 
 Svizzera
 
-Direttiva 90/539/CEE del Consiglio, del
-15 ottobre 1990, relativa alle norme di
-polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai paesi terzi di pollame e uova da
-cova (GU L 303 del 31.10.1990, pag. 6),
-modificata da ultimo dalla direttiva
-2001/867/CE della Commissione, del 3
-dicembre 2001, recante modifica della
-direttiva 90/539/CEE del Consiglio in
-ordine ai certificati sanitari per gli
-scambi intracomunitari di pollame e
-uova da cova (GU L 323 del 7.12.2001,
-pag. 29)
+Direttiva 90/539/CEE del Consiglio,
+del 15 ottobre 1990, relativa alle norme
+di polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai Paesi terzi di pollame e
+uova da cova (GU L 303 del
+31.10.1990, pag. 6), modificata da
+ultimo dall’atto relativo alle condizioni
+di adesione all’Unione europea della
+Repubblica ceca, della Repubblica di
+Estonia, della Repubblica di Cipro,
+della Repubblica di Lettonia, della
+Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
+Malta, della Repubblica di Polonia,
+della Repubblica di Slovenia e della
+Repubblica slovacca e agli adattamenti
+dei trattati sui quali si fonda l’Unione
+europea – Allegato II: Elenco di cui
+all’articolo 20 dell’Atto di adesione –
+6. Agricoltura – B. Normativa veterinaria e fitosanitaria – I. Normativa
+veterinaria (GU L 236 del 23.9.2003,
+pag. 381)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 25 (trasporto),
-122–125 (peste aviare e malattia di
-Newcastle), 255–261 (Salmonella
-enteritidis), 262–265 (laringotracheite
-infettiva aviaria)
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004
+(RS 916.401), in particolare gli articoli 25 (trasporto), 122–125 (peste
+aviaria e malattia di Newcastle),
+255–261 (salmonella enteritidis),
+262–265 (laringotracheite contagiosa aviaria)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
-animali (OITE), modificata da ultimo
-l’8 marzo 2002 (RS 916.443.11), in
-particolare l’articolo 64a (riconoscimento delle imprese d’esportazione)
+animali (OITE), modificata da ultimo il 23 giugno 2004
+(RS 916.443.11), in particolare
+l’articolo 64a (riconoscimento degli
+stabilimenti di esportazione)
 
 B. Modalità di applicazione particolari
 1. Ai fini dell’applicazione dell’articolo 3 della direttiva 90/539/CEE, la Svizzera
@@ -20768,233 +20964,129 @@ mettere in atto per il riconoscimento dei suoi stabilimenti.
 2. Ai sensi dell’articolo 4 della direttiva 90/539/CEE, il laboratorio nazionale di
 riferimento per la Svizzera è l’Istituto di batteriologia veterinaria dell’Università di
 Berna.
-3. All’articolo 7 paragrafo 1 primo trattino della direttiva 90/539/CEE, la condizione relativa al soggiorno si applica mutatis mutandis alla Svizzera.
-4. In caso di spedizioni di uova da cova verso la Comunità, le autorità svizzere si
-impegnano a rispettare le norme di marcatura previste dal regolamento (CEE)
-n. 1868/77 della Commissione. La sigla adottata per la Svizzera è «CH».
-286
+3. All’articolo 7, paragrafo 1, primo trattino, della direttiva 90/539/CEE, la condizione relativa al soggiorno si applica mutatis mutandis alla Svizzera.
+4. In caso di spedizioni di uova da cova verso la Comunità, le autorità svizzere
+s’impegnano a rispettare le norme di marcatura previste dal regolamento (CEE)
+n. 1868/77 della Commissione. La sigla adottata per la Svizzera è ‹CH›.
 
-Commercio di prodotti agricoli - Acc. con la CE
+296
 
 0.916.026.81
 
-5. All’articolo 9 lettera a) della direttiva 90/539/CEE, la condizione relativa al
+Commercio di prodotti agricoli - Acc. con la CE
+
+5. All’articolo 9, lettera a), della direttiva 90/539/CEE, la condizione relativa al
 soggiorno si applica mutatis mutandis alla Svizzera.
-6. All’articolo 10 lettera a) della direttiva 90/539/CEE, la condizione relativa al
+6. All’articolo 10, lettera a), della direttiva 90/539/CEE, la condizione relativa al
 soggiorno si applica mutatis mutandis alla Svizzera.
-7. All’articolo 11 paragrafo 2 primo trattino della direttiva 90/539/CEE, la condizione relativa al soggiorno si applica mutatis mutandis alla Svizzera.
+7. All’articolo 11, paragrafo 2, primo trattino, della direttiva 90/539/CEE, la condizione relativa al soggiorno si applica mutatis mutandis alla Svizzera.
 8. Ai fini del presente allegato, si riconosce che la Svizzera soddisfa le condizioni
-dell’articolo 12 paragrafo 2 della direttiva 90/539/CEE per quanto riguarda la malattia di Newcastle e di conseguenza possiede la qualifica di paese «che non pratica la
-vaccinazione contro la malattia di Newcastle». L’Ufficio federale di veterinaria
-informa immediatamente la Commissione di qualsiasi modifica delle condizioni che
-hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata
-nell’ambito del Comitato misto veterinario, al fine di rivedere le disposizioni del
-presente paragrafo.
-9. Per un periodo di un anno a decorrere dall’entrata in vigore del presente allegato,
-il pollame da allevamento e da reddito destinato alla Svizzera deve rispondere alle
-seguenti condizioni:
-–
-
-non dev’essere stato diagnosticato alcun caso di laringotracheite infettiva
-aviaria nell’allevamento d’origine o nel centro d’incubazione almeno nei sei
-mesi precedenti la spedizione;
-
-–
-
-il pollame in questione non dev’essere stato vaccinato contro la laringotracheite infettiva aviaria.
-
-Le disposizioni del presente paragrafo saranno riesaminate nell’ambito del Comitato
-misto veterinario entro un anno dall’entrata in vigore del presente allegato.
-10. All’articolo 15, i riferimenti al nome dello Stato membro si applicano mutatis
+dell’articolo 12, paragrafo 2, della direttiva 90/539/CEE per quanto riguarda la
+malattia di Newcastle e di conseguenza possiede la qualifica di Paese ‹che non
+pratica la vaccinazione contro la malattia di Newcastle›. L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene
+esaminata nell’ambito del Comitato misto veterinario, al fine di rivedere le disposizioni del presente paragrafo.
+9. All’articolo 15, i riferimenti al nome dello Stato membro si applicano mutatis
 mutandis alla Svizzera.
-11. a) Per le spedizioni dalla Comunità europea verso la Svizzera, i certificati
-sanitari sono quelli previsti all’allegato IV della direttiva 90/539/CEE, adattati nel modo seguente:
-– alla rubrica 7 dei modelli 1, 3, 4 e 5, le parole «Stato membro di destinazione» sono sostituite con «Stato di destinazione: Svizzera (5)»;
-– alla rubrica 9 del modello 2, le parole «Stato membro di destinazione:»
-sono sostituite con: «Stato di destinazione: Svizzera (6)»;
-– alla rubrica 12 del modello 3 e alla rubrica 13 del modello 2, le parole
-«della(e) decisione(i) …/…/CE della Commissione relativa(e) a garanzie complementari in merito a … [precisare la(e) malattia(e)]» sono
-sostituite dalle parole «dell’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999 (Allegato 11, appendice 2, punto IV)»;
-– nella nota 3 dei modelli 1, 3, 4 e 5 e nella nota 4 del modello 2, le parole «o per le spedizioni verso la Svizzera» sono inserite dopo la parola
-«Svezia»;
-
-287
-
-0.916.026.81
-–
-
-b)
-
-Agricoltura
-
-sono aggiunte una nota 5 nei modelli 1, 3, 4 e 5 e una nota 6 nel modello 2, formulate come segue: «Per la Svizzera, secondo la RU 2002 2147
-e l’Accordo tra la Comunità europea e la Svizzera del 21 giugno
-1999.».
-
-Per le spedizioni dalla Svizzera verso la Comunità europea, i certificati sanitari sono quelli previsti all’allegato IV della direttiva 90/539/CEE, adattati
-nel modo seguente:
-– nell’intestazione, le parole «Comunità europea» sono sostituite con
-«Svizzera»;
-– alla rubrica 2, le parole «Stato membro di origine» sono sostituite con
-«Stato di origine: Svizzera»;
-– alla rubrica 12 del modello 3 e alla rubrica 13 dei modelli 1, 2, 4, 5 e 6,
-le parole «veterinario ufficiale» sono sostituite dalle parole «veterinario
-di controllo delle esportazioni» e le certificazioni di cui alla lettera a)
-sono sostituite da:
-Modello 1:
-«Le uova di cui sopra sono conformi alle disposizioni dell’Accordo tra
-la Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11,
-appendice 2, punto IV)»;
-Modello 2:
-«I pulcini di cui sopra sono conformi alle disposizioni dell’Accordo tra
-la Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11,
-appendice 2, punto IV)»;
-Modello 3:
-«Il pollame di cui sopra è conforme alle disposizioni dell’Accordo tra la
-Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11,
-appendice 2, punto IV)»;
-Modello 4:
-«Il pollame o le uova di cui sopra sono conformi alle disposizioni
-dell’Accordo tra la Comunità europea e la Svizzera del 21 giugno 1999
-(Allegato 11, appendice 2, punto IV)»;
-Modello 5:
-«Il pollame di cui sopra è conforme alle disposizioni dell’Accordo tra la
-Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11, appendice 2, punto IV)»;
-Modello 6:
-«Il pollame di cui sopra è conforme alle disposizioni dell’Accordo tra la
-Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11, appendice 2, punto IV)»;
-–
-
-288
-
-In calce si tratta, per la Svizzera, del timbro e della firma del veterinario
-di controllo delle esportazioni.
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-12. In caso di spedizioni dalla Svizzera verso la Finlandia o la Svezia, le autorità
-svizzere si impegnano a fornire, in materia di salmonelle, le garanzie previste dalla
+10. Il pollame e le uova da cova che sono oggetto di scambi tra gli Stati membri
+della Comunità e la Svizzera devono essere accompagnati da certificati sanitari
+conformi ai modelli che figurano nell’allegato IV della direttiva 90/539/CEE.
+11. In caso di spedizioni dalla Svizzera verso la Finlandia o la Svezia, le autorità
+svizzere s’impegnano a fornire, in materia di salmonelle, le garanzie previste dalla
 normativa comunitaria.
 
-V. Animali e prodotti di acquacoltura
+V. Animali e prodotti d’acquacoltura
 A. Legislazioni
 Comunità europea
 
 Svizzera
 
-Direttiva 91/67/CEE del Consiglio, del
-28 gennaio 1991, che stabilisce le norme
-di polizia sanitaria per la commercializzazione di animali e prodotti
-d’acquacoltura (GU L 46 del 19.2.1991,
-pag. 1), modificata da ultimo dalla
-direttiva 98/45/CE del Consiglio, del
-24 giugno 1998, che modifica la direttiva 91/67/CEE che stabilisce le norme di
-polizia sanitaria per la commercializzazione di animali e prodotti d’acquacoltura (GU L 91, del 3.7.1998, pag. 12)
+Direttiva 91/67/CEE del Consiglio,
+del 28 gennaio 1991, che stabilisce le
+norme di polizia sanitaria per la commercializzazione di animali e prodotti
+d’acquacoltura (GU L 46 del
+19.2.1991, pag. 1), modificata da
+ultimo dal regolamento (CE)
+n. 806/2003 del Consiglio, del
+14 aprile 2003, recante adeguamento
+alla decisione 1999/468/CE delle
+disposizioni relative ai comitati che
+assistono la Commissione
+nell’esercizio delle sue competenze di
+esecuzione previste negli atti del
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 275–290 (malattie dei
-pesci e dei crostacei) e 297 (riconoscimento degli stabilimenti, delle zone e
-dei laboratori)
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004
+(RS 916.401), in particolare gli articoli 275–290 (malattie dei pesci e
+dei crostacei) e 297 (riconoscimento
+degli stabilimenti, delle zone e dei
+laboratori)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
-animali (OITE), modificata da ultimo
-l’8 marzo 2002 (RS 916.443.11), in
-particolare l’articolo 64a (riconoscimento delle imprese d’esportazione)
+animali (OITE), modificata da ultimo il 23 giugno 2004
+
+297
+
+0.916.026.81
+Consiglio adottati secondo la procedura di consultazione (GU L 122 del
+16.5.2003, pag. 1)
+
+Agricoltura
+
+(RS 916.443.11), in particolare
+l’articolo 64a (riconoscimento degli
+stabilimenti di esportazione)
 
 B. Modalità di applicazione particolari
-1. L’informazione di cui all’articolo 4 della direttiva 91/67/CEE ha luogo
-nell’ambito del Comitato misto veterinario.
+1. L’informazione di cui all’articolo 4 della direttiva 91/67/CEE ha luogo nell’ambito del Comitato misto veterinario.
 2. L’eventuale applicazione degli articoli 5, 6 e 10 della direttiva 91/67/CEE alla
 Svizzera è di competenza del Comitato misto veterinario.
 3. L’eventuale applicazione degli articoli 12 e 13 della direttiva 91/67/CEE alla
 Svizzera è di competenza del Comitato misto veterinario.
 4. Ai fini dell’applicazione dell’articolo 15 della direttiva 91/67/CEE, le autorità
-svizzere si impegnano ad attuare i piani di campionamento e i metodi di diagnosi
+svizzere s’impegnano ad attuare i piani di campionamento e i metodi di diagnosi
 conformi alla normativa comunitaria.
 5. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 17 della direttiva 91/67/CEE e all’articolo 57
 della legge sulle epizoozie.
 6. a)
 
-In occasione dell’immissione sul mercato di pesci vivi, uova e gameti provenienti da una zona riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo I della direttiva 91/67/CEE.
+Per l’immissione sul mercato di pesci vivi, uova e gameti provenienti da una
+zona riconosciuta, il modello di documento di trasporto figura all’allegato E,
+capitolo 1, della direttiva 91/67/CEE.
 
-289
-
-0.916.026.81
-
-Agricoltura
-
-Quando questo documento è emesso dalle autorità svizzere, al punto VI le
-parole «della direttiva 91/67/CEE» sono sostituite con «dell’Accordo tra la
-Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11, appendice 2, punto V)».
 b)
 
-In occasione dell’immissione sul mercato di pesci vivi, uova e gameti provenienti da una zona riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo I della direttiva 91/67/CEE.
-Quando questo documento è emesso dalle autorità svizzere, al punto VI le
-parole «della direttiva 91/67/CEE» sono sostituite con «dell’Accordo tra la
-Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11, appendice 2, punto V)».
+Per l’immissione sul mercato di pesci vivi, uova e gameti provenienti da
+un’azienda riconosciuta, il modello di documento di trasporto figura all’allegato E, capitolo 2, della direttiva 91/67/CEE.
 
 c)
 
-In occasione dell’immissione sul mercato di molluschi provenienti da una
-zona litorale riconosciuta, il modello di documento di trasporto figura
-all’allegato E capitolo 3 della direttiva 91/67/CEE.
+Per l’immissione sul mercato di molluschi provenienti da una zona litorale
+riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo 3 della direttiva 91/67/CEE.
 
 d)
 
-In occasione dell’immissione sul mercato di molluschi provenienti da
-un’azienda riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo 4 della direttiva 91/67/CEE.
+Per l’immissione sul mercato di molluschi provenienti da un’azienda riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo 4
+della direttiva 91/67/CEE.
 
 e)
 
-In occasione dell’immissione sul mercato di pesci, molluschi o crostacei di
-allevamento, nonché le relative uova e gameti, non appartenenti alle specie
-sensibili, secondo i casi, alla IHN, alla VHS, alla bonamiosi o alla marteiliosi, il modello di documento di trasporto figura all’allegato I della decisione
-93/22/CEE della Commissione. Questo documento si applica con le seguenti
-modifiche:
-– quando questo documento è emesso dalle autorità svizzere, al punto I le
-parole «Stato membro di origine:» sono sostituite con «Stato di origine:
-Svizzera (6)»;
-– al punto III, le parole «Stato membro di destinazione» sono sostituite
-con «Stato di destinazione: Svizzera»;
-– nella nota 1, le parole «dello Stato di destinazione o» sono inserite dopo
-la parola «lingue»;
-– è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-Quando questo documento è emesso dalle autorità svizzere, al punto V.c) le
-parole «di cui all’allegato A colonna 2 degli elenchi I e II della direttiva
-91/67/CEE» sono sostituite con le parole: «secondo i casi, la IHN, la VHS,
-la bonamiosi o la marteiliosi».
+Per l’immissione sul mercato di pesci, molluschi o crostacei di allevamento,
+nonché delle relative uova e gameti, non appartenenti alle specie sensibili,
+secondo i casi, alla IHN, alla SHV, alla bonamiosi o alla marteiliosi, il
+modello di documento di trasporto figura all’allegato I della decisione
+2003/390/CE della Commissione.
 
 f)
 
-290
+Per l’immissione sul mercato di pesci, molluschi o crostacei selvatici vivi,
+nonché delle relative uova e gameti, il modello di documento di trasporto
+figura all’allegato I della decisione 2003/390/CE della Commissione.
 
-In occasione dell’immissione sul mercato di pesci, molluschi o crostacei selvatici vivi, nonché le relative uova e gameti, il modello di documento di trasporto figura all’allegato II della decisione 93/22/CEE della Commissione.
-Questo documento si applica con le seguenti modifiche:
-– quando questo documento è emesso dalle autorità svizzere, al punto I le
-parole «Stato membro di origine:» sono sostituite con «Stato di origine:
-Svizzera (5)»;
+298
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
-
-–
-–
-–
-
-al punto III, le parole «Stato membro di destinazione:» sono sostituite
-con «Stato di destinazione: Svizzera»;
-nella nota 1, le parole «dello Stato di destinazione o» sono inserite dopo
-la parola «lingue»;
-è aggiunta una nota 5, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
 
 VI. Embrioni bovini
 A. Legislazioni
@@ -21002,66 +21094,52 @@ Comunità europea
 
 Svizzera
 
-Direttiva 89/556/CEE del Consiglio, del
-25 settembre 1989, che stabilisce le
+Direttiva 89/556/CEE del Consiglio,
+del 25 settembre 1989, che stabilisce le
 condizioni di polizia sanitaria per gli
-scambi intracomunitari e le importazioni
-da paesi terzi di embrioni di animali
-domestici della specie bovina (GU L
-302 del 19.10.1989, pag. 1), modificata
-da ultimo con decisione 94/113/CE della
-Commissione (GU L 53 del 24.2.1994,
-pag. 23)
+scambi intracomunitari e le importazioni da Paesi terzi di embrioni di
+animali domestici della specie bovina
+(GU L 302 del 19.10.1989, pag. 1),
+modificata da ultimo dal regolamento
+(CE) n. 806/2003 del Consiglio, del
+14 aprile 2003, recante adeguamento
+alla decisione 1999/468/CE delle disposizioni relative ai comitati che assistono
+la Commissione nell’esercizio delle sue
+competenze di esecuzione previste
+negli atti del Consiglio adottati secondo
+la procedura di consultazione (maggioranza qualificata) (GU L 122 del
+16.5.2003, pag. 1)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 56–58 (trasferimento
-di embrioni)
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 56–58 (trasferimento di embrioni)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e prodotti
-animali (OITE), modificata da ultimo
-l’8 marzo 2002 (RS 916.443.11), in
-particolare gli articoli 64a e 76 (riconoscimento delle imprese d’esportazione)
+l’esportazione di animali e
+prodotti animali (OITE), modificata
+da ultimo il 23 giugno 2004
+(RS 916.443.11), in particolare gli
+articoli 64a e 76 (riconoscimento
+degli stabilimenti di esportazione)
 
 B. Modalità di applicazione particolari
 1. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 15 della direttiva 89/556/CEE e all’articolo 57
 della legge sulle epizoozie.
 2. a)
 
-Per le spedizioni dalla Comunità europea verso la Svizzera, il certificato
-sanitario è quello previsto all’allegato C della direttiva 89/556/CEE, adattato
-nel modo seguente:
-– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
-con: «Stato di destinazione: Svizzera (3).»;
-– è aggiunta una nota 3, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
+Gli embrioni bovini che sono oggetto di scambi tra gli Stati membri della
+Comunità e la Svizzera devono essere accompagnati da certificati sanitari
+conformi al modello che figura all’allegato C della direttiva 89/556/CEE.
 
 b)
 
-Per le spedizioni dalla Svizzera verso la Comunità europea, il certificato
-sanitario è quello previsto all’allegato C della direttiva 89/556/CEE, adattato
-nel modo seguente:
-– alla rubrica 2, le parole «Stato Membro di raccolta:» sono sostituite
-con: «Stato di raccolta: Svizzera»;
-291
-
-0.916.026.81
-–
-–
-
-c)
-
-Agricoltura
-
-alla rubrica 13, le parole «veterinario ufficiale» sono sostituite con:
-«veterinario di controllo delle esportazioni»;
-alla rubrica 13, lettere a) e b), le parole «la direttiva 89/556/CEE» sono
-sostituite con «l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999 (Allegato 11, appendice 2, punto VI)».
-
 Per gli embrioni bovini oggetto di scambi tra gli Stati membri della Comunità e la Svizzera non è richiesta alcuna modalità di applicazione particolare
 relativa all’encefalopatia spongiforme bovina.
+
+299
+
+0.916.026.81
+
+Agricoltura
 
 VII. Sperma bovino
 A. Legislazioni
@@ -21069,60 +21147,55 @@ Comunità europea
 
 Svizzera
 
-Direttiva 88/407/CEE del Consiglio, del
-14 giugno 1988, che stabilisce le esigenze di polizia sanitaria applicabili agli
-scambi intracomunitari ed alle importazioni di sperma surgelato di animali
-della specie bovina (GU L 194 del
-22.7.1988, pag. 10), modificata da
-ultimo dall’atto di adesione dell’Austria,
-della Finlandia e della Svezia
+Direttiva 88/407/CEE del Consiglio,
+del 14 giugno 1988, che stabilisce le
+esigenze di polizia sanitaria applicabili
+agli scambi intracomunitari ed alle
+importazioni di sperma surgelato di
+animali della specie bovina (GU L 194
+del 22.7.1988, pag. 10), modificata da
+ultimo dalla decisione 2004/101/CE
+della Commissione, del 6 gennaio
+2004, che modifica l’allegato D della
+direttiva 88/407/CEE del Consiglio con
+riguardo ai certificati sanitari applicabili agli scambi intracomunitari di
+sperma di animali della specie bovina
+(GU L 30 del 4.2.2004, pag. 15)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 51–55 (inseminazione
-artificiale)
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 51–55
+(inseminazione artificiale)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
 animali (OITE), modificata da ultimo
-l’8 marzo 2002 (RS 916.443.11), in
-particolare gli articoli 64a e 76 (riconoscimento dei centri di inseminazione
-come impresa di esportazione)
+il 23 giugno 2004 (RS 916.443.11),
+in particolare gli articoli 64a e 76
+(riconoscimento dei centri di inseminazione come impresa di esportazione)
 
 B. Modalità di applicazione particolari
-1. Ai fini dell’applicazione dell’articolo 4 paragrafo 2 della direttiva 88/407/CEE, si
-rileva che in Svizzera tutti i centri comprendono soltanto animali che reagiscono
+1. Ai fini dell’applicazione dell’articolo 4, paragrafo 2, della direttiva 88/407/CEE,
+si rileva che in Svizzera tutti i centri comprendono soltanto animali che reagiscono
 negativamente alla prova della sieroneutralizzazione o alla prova Elisa.
-2. L’informazione di cui all’articolo 5 paragrafo 2 della direttiva 88/407/CEE ha
+2. L’informazione di cui all’articolo 5, paragrafo 2, della direttiva 88/407/CEE ha
 luogo nell’ambito del Comitato misto veterinario.
 3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 88/407/CEE e all’articolo 57
 della legge sulle epizoozie.
 4. a)
 
-Per le spedizioni dalla Comunità europea verso la Svizzera, il certificato
-sanitario è quello previsto all’allegato D della direttiva 88/407/CEE.
+Lo sperma bovino che è oggetto di scambi tra gli Stati membri della Comunità e la Svizzera deve essere accompagnato da certificati sanitari conformi
+al modello che figura all’allegato D della direttiva 88/407/CEE.
 
 b)
 
-Per le spedizioni dalla Svizzera verso la Comunità europea, il certificato
-sanitario previsto all’allegato D della direttiva 88/407/CEE è adattato nel
-modo seguente:
+Per lo sperma bovino oggetto di scambi tra gli Stati membri della Comunità
+e la Svizzera non è richiesta alcuna modalità di applicazione particolare relativa all’encefalopatia spongiforme bovina.
 
-292
+300
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
-
-–
-
-c)
-
-alla rubrica IV e nella nota 2, i riferimenti alla direttiva 88/407/CEE
-sono sostituiti con «l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999 (Allegato 11 appendice 2 punto VII)».
-
-Per lo sperma bovino oggetto di scambi tra gli Stati membri della Comunità
-e la Svizzera non è richiesta alcuna modalità di applicazione particolare relativa all’encefalopatia spongiforme bovina.
 
 VIII. Sperma suino
 A. Legislazioni
@@ -21130,65 +21203,48 @@ Comunità europea
 
 Svizzera
 
-Direttiva 90/429/CEE del Consiglio, del
-26 giugno 1990, che stabilisce le esigenze di polizia sanitaria applicabili agli
-scambi intracomunitari ed alle importazioni di sperma di animali della specie
-suina (GU L 224 del 18.8.1990,
-pag. 62), modificata da ultimo dalla
-decisione 2000/39/CE della Commissione, del 16 dicembre 1999, che modifica
-l’allegato B della direttiva 90/429/CEE
-del Consiglio che stabilisce le esigenze
-di polizia sanitaria applicabili agli
-scambi intracomunitari ed alle importazioni di sperma di animali della specie
-suina (GU L 13 del 19.1.2000, pag. 21)
+Direttiva 90/429/CEE del Consiglio,
+del 26 giugno 1990, che stabilisce le
+esigenze di polizia sanitaria applicabili
+agli scambi intracomunitari ed alle
+importazioni di sperma di animali della
+specie suina (GU L 224 del 18.8.1990,
+pag. 62), modificata da ultimo dal
+regolamento (CE) n. 806/2003 del
+Consiglio, del 14 aprile 2003, recante
+adeguamento alla decisione
+1999/468/CE delle disposizioni relative
+ai comitati che assistono la Commissione nell’esercizio delle sue competenze di esecuzione previste negli atti
+del Consiglio adottati secondo la procedura di consultazione (maggioranza
+qualificata) (GU L 122 del 16.5.2003,
+pag. 1)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 51–55 (inseminazione
-artificiale)
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 51–55
+(inseminazione artificiale)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e prodotti
-animali (OITE), modificata da ultimo
-l’8 marzo 2002 (RS 916.443.11), in
-particolare gli articoli 64a e 76 (riconoscimento dei centri di inseminazione
-come impresa di esportazione)
+l’esportazione di animali e di prodotti animali (OITE), modificata da
+ultimo il 23 giugno 2004
+(RS 916.443.11), in particolare gli
+articoli 64a e 76 (riconoscimento dei
+centri d’inseminazione come impresa
+d’esportazione)
 
 B. Modalità di applicazione particolari
-1. L’informazione di cui all’articolo 5 paragrafo 2 della direttiva 90/429/CEE ha
+1. L’informazione di cui all’articolo 5, paragrafo 2, della direttiva 90/429/CEE ha
 luogo nell’ambito del Comitato misto veterinario.
 2. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 90/429/CEE e all’articolo 57
 della legge sulle epizoozie.
-3. a)
+3. Lo sperma suino che è oggetto di scambi tra gli Stati membri della Comunità e la
+Svizzera deve essere accompagnato da certificati sanitari conformi al modello che
+figura all’allegato D della direttiva 90/429/CEE.
 
-Per le spedizioni dalla Comunità europea verso la Svizzera, il certificato
-sanitario è quello previsto all’allegato D della direttiva 90/429/CEE, con gli
-adattamenti seguenti:
-– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
-con: «Stato di destinazione: Svizzera (3)».
-– è aggiunta una nota 3, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-293
+301
 
 0.916.026.81
-b)
 
 Agricoltura
-
-Per le spedizioni dalla Svizzera verso la Comunità europea, il certificato
-sanitario previsto all’allegato D della direttiva 90/429/CEE è adattato nel
-modo seguente:
-– alla rubrica 2, le parole «Stato Membro di raccolta» sono sostituite con:
-«Stato di raccolta: Svizzera»;
-– alla rubrica 13, le parole «veterinario ufficiale» sono sostituite con:
-«veterinario di controllo delle esportazioni»;
-– alla rubrica 13, i riferimenti alla direttiva 90/429/CEE sono sostituiti
-con «l’Accordo tra la Comunità europea e la Svizzera del 21 giugno
-1999 (Allegato 11, appendice 2, punto VIII)»;
-– nella nota 2, le parole «; per la Svizzera, secondo la RU 2002 2147 e
-l’Accordo tra la Comunità europea e la Svizzera del 21 giugno 1999.»
-sono inserite dopo il riferimento alla direttiva 90/429/CEE.
 
 IX. Altre specie
 A. Legislazioni
@@ -21198,486 +21254,110 @@ Svizzera
 
 Direttiva 92/65/CEE del Consiglio, del
 13 luglio 1992, che stabilisce norme
-sanitarie per gli scambi e le importazioni
-nella Comunità di animali, sperma, ovuli
-e embrioni non soggetti, per quanto
-riguarda le condizioni di polizia sanitaria, alle normative comunitarie specifiche di cui all’allegato A sezione I della
-direttiva 90/425/CEE (GU L 268 del
-14.9.1992, pag. 54), modificata da ultimo dal regolamento (CE) n. 1802/2002
-della Commissione, del 10 ottobre 2002,
-che rettifica il regolamento (CE) n.
-1282/2002 recante modifica degli allegati della direttiva 92/65/CEE che stabilisce norme sanitarie per gli scambi e
-le importazioni nella Comunità di animali, sperma, ovuli ed embrioni non
-soggetti, per quanto riguarda le condizioni di polizia sanitaria, alle normative
-comunitarie specifiche di cui all’allegato
-A sezione I della direttiva 0/425/CEE
-(GU L 274 dell’11.10.2002, pag. 21)
+sanitarie per gli scambi e le importazioni nella Comunità di animali, sperma, ovuli e embrioni non soggetti, per
+quanto riguarda le condizioni di polizia
+sanitaria, alle normative comunitarie
+specifiche di cui all’allegato A, sezione
+I, della direttiva 90/425/CEE (GU L
+268 del 14.9.1992, pag. 54), modificata
+da ultimo dalla direttiva 2004/68/CE
+del Consiglio, del 26 aprile 2004, che
+stabilisce norme di polizia sanitaria per
+le importazioni e il transito nella
+Comunità di determinati ungulati vivi,
+che modifica le direttive 90/426/CEE e
+92/65/CEE e che abroga la direttiva
+72/462/CEE) (GU L 139 del 30.4.2004,
+pag. 320)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 51–55 (inseminazione
-artificiale) e 56–58 (trasferimento di
-embrioni)
-
-294
-
+epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
+in particolare gli articoli 51–55
+(inseminazione artificiale) e 56–58
+(trasferimento di embrioni)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e di prodotti
-animali (OITE), modificata da ultimo
-l’8 marzo 2002 (RS 916.443.11), in
-particolare gli articoli 25–30 (importazione di cani e gatti e di altri animali),
-64 (condizioni di esportazione), 64a e
-76 (riconoscimento dei centri di inseminazione e dei gruppi di raccolta come
-impresa di esportazione)
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
+l’esportazione di animali e di prodotti animali (OITE), modificata da
+ultimo il 23 giugno 2004
+(RS 916.443.11), in particolare gli
+articoli 25–30 (importazione di cani
+e gatti e di altri animali), 64 (condizioni d’esportazione), 64a e 76 (riconoscimento dei centri d’inseminazione e dei gruppi di raccolta come
+impresa d’esportazione)
 
 B. Modalità di applicazione particolari
 1. Ai fini del presente allegato, il presente capitolo verte sugli scambi di animali
-vivi non soggetti alle disposizioni dei punti I–V, nonché di sperma, di ovuli e di
+vivi non soggetti alle disposizioni dei capitoli I–V, nonché di sperma, di ovuli e di
 embrioni non soggetti alle disposizioni dei punti VI–VIII.
-2. La Comunità europea e la Svizzera si impegnano affinché gli scambi di animali
+2. La Comunità europea e la Svizzera s’impegnano affinché gli scambi di animali
 vivi, di sperma, di ovuli e di embrioni menzionati al punto 1 non siano vietati o
 limitati per motivi di polizia sanitaria diversi da quelli risultanti dall’applicazione del
 presente allegato e in particolare delle misure di salvaguardia eventualmente adottate
 ai sensi dell’articolo 20.
-3. a)
-
-Per le spedizioni dalla Comunità europea verso la Svizzera di ungulati di
-specie diverse da quelle considerate ai punti I, II e III, si applica il certificato
-sanitario previsto nella prima parte dell’allegato E della direttiva 92/65/CEE,
-con gli adattamenti seguenti:
-– alla rubrica 7, le parole «Stato membro di destinazione:» sono sostituite
-con: «Stato di destinazione: Svizzera (11)»;
-– nella rubrica 14.5, le parole «dall’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX) o»
-sono inserite dopo la parola «richieste»;
-– la nota 8 è modificata come segue: «Su domanda di uno Stato membro
-o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
-– è aggiunta una nota 11, formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
-del 21 giugno 1999.».
-
-b)
-
-Per le spedizioni dalla Svizzera verso la Comunità europea, si applica il certificato sanitario previsto nella prima parte dell’allegato E della direttiva
-92/65/CEE, con gli adattamenti seguenti:
-– alla rubrica 1, le parole «Stato membro di origine:» sono sostituite con
-«Stato di origine: Svizzera (11)»;
-– alle rubriche 14, 17 e 18, le parole «veterinario ufficiale» e «veterinario
-ufficiale/riconosciuto» sono sostituite con: «veterinario di controllo delle esportazioni»;
-– la nota 8 è modificata come segue: «Su domanda di uno Stato membro
-o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
-– è aggiunta una nota 11, formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
-del 21 giugno 1999.».
-
-295
-
-0.916.026.81
-
-Agricoltura
-
-4. a)
-
-Per le spedizioni dalla Comunità europea verso la Svizzera di lagomorfi, si
-applica il certificato sanitario previsto nella prima parte dell’allegato E della
-direttiva 92/65/CEE, eventualmente completato dall’attestato di cui all’articolo 9 paragrafo 2, secondo comma, della direttiva 92/65/CEE, con gli adattamenti seguenti:
-– alla rubrica 7, le parole «Stato membro di destinazione:» sono sostituite
-con: «Stato di destinazione: Svizzera (11)»;
-– nella rubrica 14.5, le parole «dall’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX) o»
-sono inserite dopo la parola «richieste»;
-– la nota 8 è modificata come segue: «Su domanda di uno Stato membro
-o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
-– è aggiunta una nota 11, formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
-del 21 giugno 1999.».
-
-b)
-
-Per le spedizioni dalla Svizzera verso la Comunità europea di lagomorfi, si
-applica il certificato sanitario previsto nella prima parte dell’allegato E della
-direttiva 92/65/CEE, eventualmente completato dall’attestato di cui all’articolo 9 paragrafo 2, secondo comma, della direttiva 92/65/CEE, con gli adattamenti seguenti:
-– alla rubrica 7, le parole «Stato membro di destinazione:» sono sostituite
-con: «Stato di destinazione: Svizzera (11)»;
-– nella rubrica 14.5, le parole «dall’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX) o»
-sono inserite dopo la parola «richieste»;
-– la nota 8 è modificata come segue: «Su domanda di uno Stato membro
-o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
-– è aggiunta una nota 11, formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
-del 21 giugno 1999.».
-
-Questo attestato può essere adattato dalle autorità svizzere al fine di riprendere per
-esteso le disposizioni dell’articolo 9 della direttiva 92/65/CEE.
-5. L’informazione di cui all’articolo 9 paragrafo 2, quarto comma, della direttiva
-92/65/CEE ha luogo nell’ambito del Comitato misto veterinario.
-6. a)
-
-Le spedizioni dalla Comunità europea verso la Svizzera di cani e gatti sono
-soggette alle disposizioni dell’articolo 10 paragrafo 2 della direttiva
-92/65/CEE.
-
-b)
-
-Le spedizioni di cani e gatti dalla Svizzera verso gli Stati membri della
-Comunità europea, eccetto il Regno Unito, l’Irlanda e la Svezia, sono soggette alle disposizioni dell’articolo 10 paragrafo 2 della direttiva 92/65/CEE.
-
-296
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-Le autorità svizzere possono adattare l’attestato previsto all’articolo 10 paragrafo 2 lettera a) quinto trattino, al fine di riprendere per esteso le disposizioni dell’articolo 10 paragrafo 2 lettere a) e b) e paragrafo 3 lettera b) della
+3. Gli ungulati di specie diverse da quelle contemplate ai punti I, II e III e oggetto di
+scambi tra gli Stati membri della Comunità europea e la Svizzera devono essere
+accompagnati da certificati sanitari conformi al modello che figura nella prima parte
+dell’allegato E della direttiva 92/65/CEE.
+4. I lagomorfi oggetto di scambi tra gli Stati membri della Comunità europea e la
+Svizzera devono essere accompagnati da certificati sanitari conformi al modello che
+figura nella prima parte dell’allegato E della direttiva 92/65/CEE, eventualmente
+completati dall’attestato di cui all’articolo 9, paragrafo 2, secondo comma, della
 direttiva 92/65/CEE.
-c)
-
-Le spedizioni di cani e gatti dalla Svizzera verso il Regno Unito, l’Irlanda e
-la Svezia sono soggette alle disposizioni dell’articolo 10 paragrafo 3 della
-direttiva 92/65/CEE. Il sistema di identificazione è quello previsto dalla
-decisione 94/274/CE della Commissione. Il certificato da utilizzare è quello
-previsto dalla decisione 94/273/CE della Commissione, con gli adattamenti
-seguenti:
-– le parole «Stato membro di spedizione:» sono sostituite con «Stato di
-spedizione: Svizzera (6)»;
-– dopo la firma, le parole «veterinario ufficiale» sono sostituite con
-«veterinario di controllo delle esportazioni»;
-– è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-7. a)
-
-Per le spedizioni di sperma, di ovuli e di embrioni delle specie ovina e
-caprina dalla Comunità europea verso la Svizzera, i certificati previsti dalla
-decisione 95/388/CE si applicano con gli adattamenti seguenti:
-– nei titoli, le parole «o con la Svizzera (2)» sono inserite dopo la parola
-«intracomunitario»;
-– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
-con «Stato di destinazione: Svizzera»;
-– è aggiunta una nota 2, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-b)
-
-Per le spedizioni di sperma, di ovuli e di embrioni delle specie ovina e caprina dalla Svizzera verso la Comunità europea, i certificati previsti dalla decisione 95/388/CE della Commissione si applicano con gli adattamenti
-seguenti:
-– nei titoli, le parole «o con la Svizzera (2)» sono inserite dopo la parola
-«intracomunitario»;
-– alla rubrica 2, le parole «Stato membro di raccolta:» sono sostituite con
-«Stato di raccolta: Svizzera»;
-– alla rubrica 13, le parole «di controllo delle esportazioni» sono inserite
-dopo «veterinario»;
-– alla rubrica 13, le autorità svizzere possono riprendere per esteso le
-disposizioni che vi sono citate;
-– è aggiunta una nota 2, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.»;
-– le parole «veterinario ufficiale» sono sostituite con «veterinario di
-controllo delle esportazioni».
-297
-
-0.916.026.81
-
-Agricoltura
-
-8. a)
-
-Per le spedizioni di sperma della specie equina dalla Comunità europea
-verso la Svizzera, il certificato previsto dalla decisione 95/307/CE della
-Commissione si applica con gli adattamenti seguenti:
-– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
-con: «Stato di destinazione: Svizzera (6)»;
-– è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-b)
-
-Per le spedizioni di sperma della specie equina dalla Svizzera verso la
-Comunità europea, il certificato previsto dalla decisione 95/307/CE della
-Commissione si applica con gli adattamenti seguenti:
-– alla rubrica 2, le parole «Stato membro di raccolta:» sono sostituite con
-«Stato di raccolta: Svizzera (6)»;
-– alla rubrica 13 e dopo la firma, le parole «veterinario ufficiale» sono
-sostituite con: «veterinario di controllo delle esportazioni»;
-– alla rubrica 13.1.2., le parole «di uno Stato membro» sono sostituite con
-«della Svizzera»;
-– è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-9. a)
-
-Per le spedizioni di ovuli e di embrioni della specie equina dalla Comunità
-europea verso la Svizzera, il certificato previsto dalla decisione 95/294/CE
-della Commissione si applica con gli adattamenti seguenti:
-– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
-con: «Stato di destinazione: Svizzera (5)»;
-– è aggiunta una nota 5, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-b)
-
-Per le spedizioni di ovuli e di embrioni della specie equina dalla Svizzera
-verso la Comunità europea, il certificato previsto dalla decisione 95/294/CE
-della Commissione si applica con gli adattamenti seguenti:
-– alla rubrica 2, le parole «Stato membro di raccolta:» sono sostituite con
-«Stato di raccolta: Svizzera (5)»;
-– alla rubrica 13, le parole «veterinario ufficiale» sono sostituite con:
-«veterinario di controllo delle esportazioni»;
-– alla rubrica 13.1.2., le parole «di uno Stato membro» sono sostituite con
-«della Svizzera»;
-– è aggiunta una nota 5, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-10. a) Per le spedizioni di ovuli e di embrioni della specie suina dalla Comunità
-europea verso la Svizzera, il certificato previsto dalla decisione 95/483/CE
-della Commissione si applica con gli adattamenti seguenti:
-298
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-–
-–
-–
-
-b)
-
-0.916.026.81
-
-nel titolo, le parole «o con la Svizzera (3)» sono inserite dopo la parola
-«intracomunitario»;
-alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
-con «Stato di destinazione: Svizzera»;
-è aggiunta una nota 3, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-Per le spedizioni di ovuli e di embrioni della specie suina dalla Svizzera verso la Comunità europea, il certificato previsto dalla decisione 95/483/CE
-della Commissione si applica con gli adattamenti seguenti:
-– nel titolo, le parole «o con la Svizzera (3)» sono inserite dopo la parola
-«intracomunitario»;
-– alla rubrica 2, le parole «Stato membro di raccolta:» sono sostituite con
-«Stato di raccolta: Svizzera»;
-– alla rubrica 13, le parole «di controllo delle esportazioni» sono inserite
-dopo «veterinario»;
-– è aggiunta una nota 3, formulata come segue: «Per la Svizzera, secondo
-la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.»;
-– le parole «veterinario ufficiale» sono sostituite con «veterinario di controllo delle esportazioni».
-
-11. Ai fini dell’applicazione dell’articolo 24 della direttiva 92/65/CEE, l’informazione prevista al paragrafo 2 ha luogo nell’ambito del Comitato misto veterinario.
-12. Per gli scambi tra la Comunità europea e la Svizzera degli animali vivi considerati al punto 1, i certificati previsti nella seconda e nella terza parte dell’allegato E
-della direttiva 92/65/CEE si applicano mutatis mutandis con gli adattamenti
-seguenti:
-per il certificato della seconda parte:
-–
-
-alla rubrica 1, le parole «Stato di origine: Svizzera (8) o» sono inserite prima
-delle parole «Stato membro»;
-
-–
-
-alla rubrica 7, le parole «Stato di destinazione: Svizzera o» sono inserite
-prima delle parole «Stato membro»;
-
-–
-
-quando questo documento è emesso dalle autorità svizzere, alle rubriche 16
-e 17 le parole «veterinario ufficiale» e «veterinario ufficiale/riconosciuto»
-sono sostituite con «veterinario di controllo delle esportazioni»;
-
-–
-
-la nota 5 è modificata come segue: «Su domanda di uno Stato membro o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
-
-–
-
-è aggiunta una nota 8, formulata come segue: «Per la Svizzera, secondo la
-RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.»;
-299
-
-0.916.026.81
-
-Agricoltura
-
-per il certificato della terza parte:
-–
-
-alla rubrica 1, le parole «Stato di origine: Svizzera (10) o» sono inserite prima delle parole «Stato membro»;
-
-–
-
-alla rubrica 7, le parole «Stato di destinazione: Svizzera o» sono inserite
-prima delle parole «Stato membro»;
-
-–
-
-alla rubrica 14, le parole «o, per la Svizzera, veterinario di controllo delle
-esportazioni» sono inserite dopo «autorità competente,»;
-
-–
-
-quando questo documento è emesso dalle autorità svizzere, alle rubriche 17
-e 18 le parole «veterinario ufficiale» e «veterinario ufficiale/riconosciuto»
-sono sostituite con «veterinario di controllo delle esportazioni»;
-
-–
-
-la nota 7 è modificata come segue: «Su domanda di uno Stato membro o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
-
-–
-è aggiunta una nota 10, formulata come segue: «Per la Svizzera, secondo la
-RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999.».
-
-300
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-Appendice 349
-
-Importazione di animali vivi e di taluni prodotti animali
-dai paesi terzi
-I. Comunità europea – Legislazione
-A. Bovini, suini, ovini e caprini
-Direttiva 72/462/CEE del Consiglio, del 12 dicembre 1972, relativa a problemi
-sanitari e di polizia sanitaria all’importazione di animali delle specie bovina, suina,
-ovina e caprina, di carni fresche o di prodotti a base di carne in provenienza dai
-paesi terzi (GU L 302 del 31.12.1972, pag. 28), modificata da ultimo dal regolamento (CE) n. 1452/2001 del Consiglio (GU L 198 del 21.7.2001, pag. 11)
-B. Equidi
-Direttiva 90/426/CEE del Consiglio, del 26 giugno 1990, relativa alle condizioni di
-polizia sanitaria che disciplinano i movimenti di equidi e le importazioni di equidi in
-provenienza dai paesi terzi (GU L 224 del 18.8.1990, pag. 42), modificata da ultimo
-dalla decisione 2002/160/CE della Commissione (GU L 53 del 23.2.2002, pag. 37)
-C. Pollame e uova da cova
-Direttiva 90/539/CEE del Consiglio, del 15 ottobre 1990, relativa alle norme di
-polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai
-paesi terzi di pollame e uova da cova (GU L 303 del 31.10.1990, pag. 6), modificata
-da ultimo dalla decisione 2001/867/CE del Consiglio (GU L 323 del 7.12.2001,
-pag. 29)
-D. Animali di acquacoltura
-Direttiva 91/67/CEE del Consiglio, del 28 gennaio 1991, che stabilisce le norme di
-polizia sanitaria per la commercializzazione di animali e prodotti d’acquacoltura
-(GU L 46 del 19.2.1991, pag. 1), modificata da ultimo dalla direttiva 98/45/CE del
-Consiglio (GU L 189, del 3.7.1998, pag. 12)
-E. Molluschi
-Direttiva 91/492/CEE del Consiglio, del 15 luglio 1991, che fissa le norme che
-disciplinano la produzione e l’immissione sul mercato di molluschi bivalvi vivi (GU
-n. L 268 del 24.9.1991, pag. 1), modificata da ultimo dalla decisione 2002/226/CE
-della Commissione (GU L 75 del 16.3.2002, pag. 65)
-F. Embrioni bovini
-Direttiva 89/556/CEE del Consiglio, del 25 settembre 1989, che stabilisce le condizioni di polizia sanitaria per gli scambi intracomunitari e le importazioni dai paesi
-49
-
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
-(RU 2004 2255).
-
-301
-
-0.916.026.81
-
-Agricoltura
-
-terzi di embrioni di animali domestici della specie bovina (GU L 302 del
-19.10.1989, pag. 1), modificata da ultimo dalla decisione 94/113/CE della Commissione (GU L 53 del 24.2.1994, pag. 23)
-G. Sperma bovino
-Direttiva 88/407/CEE del Consiglio, del 14 giugno 1988, che stabilisce le esigenze
-di polizia sanitaria applicabili agli scambi intracomunitari ed alle importazioni di
-sperma surgelato di animali della specie bovina (GU L 194 del 22.7.1988, pag. 10),
-modificata da ultimo dall’atto di adesione dell’Austria, della Finlandia e della Svezia
-H. Sperma suino
-Direttiva 90/429/CEE del Consiglio, del 26 giugno 1990, che stabilisce le esigenze
-di polizia sanitaria applicabili agli scambi intracomunitari ed alle importazioni di
-sperma surgelato di animali della specie suina (GU L 224 del 18.8.1990, pag. 62),
-modificata da ultimo dalla decisione 2000/39/CE della Commissione (GU L 13 del
-19.1.2000, pag. 21)
-I. Altri animali vivi
-Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che stabilisce norme sanitarie
-per gli scambi e le importazioni nella Comunità di animali, sperma, ovuli ed
-embrioni non soggetti, per quanto riguarda le condizioni di polizia sanitaria, ai
-regolamenti comunitari di cui all’allegato A sezione I della direttiva 90/425/CEE
-(GU L 268 del 14.9.1992, pag. 54), modificata da ultimo dal regolamento (CE)
-n. 1802/2002 della Commissione (GU L 274 dell’11.10.2002, pag. 21)
-
-II. Svizzera – Legislazione
-Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e l’esportazione
-di animali e di prodotti animali (OITE), modificata da ultimo il 16 ottobre 2002
-(RS 916.443.11)
-
-III. Norme di applicazione
-Di norma, l’Ufficio federale di veterinaria applica le stesse disposizioni di cui al
-punto I della presente appendice. Tuttavia, l’Ufficio federale di veterinaria può
-adottare misure più restrittive e chiedere garanzie supplementari. In questo caso, a
-prescindere dalla possibilità di applicazione immediata di tali misure, si terranno
-consultazioni nell’ambito del Comitato misto veterinario per cercare soluzioni
-adeguate. Qualora l’Ufficio federale di veterinaria desideri attuare misure meno
-restrittive, ne informa anzitutto i servizi competenti della Commissione. In questo
-caso si terranno consultazioni nell’ambito del Comitato misto veterinario per cercare
-soluzioni adeguate. Nell’attesa di tali soluzioni, le autorità svizzere non mettono in
-atto le misure progettate.
 
 302
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Appendice 450
 
-Zootecnia, compresa l’importazione da paesi terzi
-I. Comunità europea – Legislazione
-A. Bovini
-Direttiva 77/504/CEE del Consiglio, del 25 luglio 1977, relativa agli animali della
-specie bovina riproduttori di razza pura (GU L 206 del 12.8.1977, pag. 8), modificata da ultimo dalla direttiva 94/28/CE del Consiglio (GU L 178 del 12.7.1994,
-pag. 66)
-B. Suini
-Direttiva 88/661/CEE del Consiglio, del 19 dicembre 1988, relativa alle norme
-zootecniche applicabili agli animali riproduttori della specie suina (GU L 382 del
-31.12.1988, pag. 36), modificata da ultimo dall’atto di adesione dell’Austria, della
-Finlandia e della Svezia
-C. Ovini, caprini
-Direttiva 89/361/CEE del Consiglio, del 30 maggio 1989, relativa agli animali delle
-specie ovina e caprina riproduttori di razza pura (GU L 153 del 6.6.1989, pag. 30)
-D. Equidi
-a)
+Tale attestato può essere adattato dalle autorità svizzere al fine di riprendere per
+esteso le disposizioni dell’articolo 9 della direttiva 92/65/CEE.
+5. L’informazione di cui all’articolo 9, paragrafo 2, quarto comma, della direttiva
+92/65/CEE ha luogo nell’ambito del Comitato misto veterinario.
+6. a)
 
-Direttiva 90/427/CEE del Consiglio, del 26 giugno 1990, relativa alle norme
-zootecniche e genealogiche che disciplinano gli scambi intracomunitari di
-equidi (GU L 224 del 18.8.1990, pag. 55)
+Le spedizioni dalla Comunità europea verso la Svizzera di cani e gatti sono
+soggette alle disposizioni dell’articolo 10, paragrafo 2, della direttiva
+92/65/CEE.
 
 b)
 
-Direttiva 90/428/CEE del Consiglio del 26 giugno 1990, relativa agli scambi
-di equini destinati a concorsi e alla fissazione delle condizioni di partecipazione a tali concorsi (GU L 224 del 18.8.1990, pag. 60)
+Le spedizioni di cani e gatti dalla Svizzera verso gli Stati membri della
+Comunità europea, eccetto il Regno Unito, l’Irlanda, Malta e la Svezia, sono
+soggette alle disposizioni dell’articolo 10, paragrafo 2, della direttiva
+92/65/CEE.
 
-E. Animali di razza pura
-Direttiva 91/174/CEE del Consiglio, del 25 marzo 1991, relativa alle condizioni
-zootecniche e genealogiche che disciplinano la commercializzazione degli animali di
-razza e che modifica le direttive 77/504/CEE e 90/425/CEE (GU L 85 del 5.4.1991,
-pag. 37)
-F. Importazione dai paesi terzi
-Direttiva 94/28/CE del Consiglio, del 23 giugno 1994, che fissa i principi relativi
-alle condizioni zootecniche e genealogiche applicabili all’importazione di animali,
-sperma, ovuli ed embrioni provenienti da paesi terzi e che modifica la direttiva
-77/504/CEE relativa agli animali della specie bovina riproduttori di razza pura
-(GU L 178 del 12 7.1994, pag. 66)
-50
+c)
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
-(RU 2004 2255).
+Le spedizioni di cani e gatti dalla Svizzera verso il Regno Unito, l’Irlanda,
+Malta e la Svezia sono soggette alle disposizioni dell’articolo 10, paragrafo 3, della direttiva 92/65/CEE.
+
+d)
+
+Il sistema d’identificazione è quello previsto dal regolamento (CE)
+n. 998/2003 del Parlamento europeo e del Consiglio, del 26 maggio 2003
+(GU L 146 del 13.6.2003, pag. 1), modificato da ultimo dalla decisione
+2004/557/CE della Commissione, del 2 luglio 2004 (GU L 249 del
+23.7.2004, pag. 18). Il passaporto da utilizzare è quello previsto dalla decisione 2003/803/CE della Commissione (GU L 312 del 27.11.2003, pag. 1).
+
+7. Lo sperma, gli ovuli e gli embrioni delle specie ovina e caprina oggetto di scambi
+tra gli Stati membri della Comunità europea e la Svizzera devono essere accompagnati dai certificati previsti dalla decisione 95/388/CE (GU L 234 del 3.10.1995,
+pag. 30).
+8. Lo sperma della specie equina oggetto di scambi tra gli Stati membri della
+Comunità europea e la Svizzera deve essere accompagnato dal certificato previsto
+dalla decisione 95/307/CE (GU L 185 del 4.8.1995, pag. 58).
+9. Gli ovuli e gli embrioni della specie equina oggetto di scambi tra gli Stati membri
+della Comunità europea e la Svizzera devono essere accompagnati dai certificati
+previsti dalla decisione 95/294/CE (GU L 182 del 2.8.1995, pag. 27).
+10. Gli ovuli e gli embrioni della specie suina oggetto di scambi tra gli Stati membri
+della Comunità europea e la Svizzera devono essere accompagnati dai certificati
+previsti dalla decisione 95/483/CE (GU L 275 del 18.11.1995, pag. 30).
+11. Ai fini dell’applicazione dell’articolo 24 della direttiva 92/65/CEE, l’informazione prevista al paragrafo 2 ha luogo nell’ambito del Comitato misto veterinario.
+12. Per gli scambi tra la Comunità europea e la Svizzera degli animali vivi di cui al
+punto 1, i certificati previsti nella seconda e nella terza parte dell’allegato E della
+direttiva 92/65/CEE si applicano mutatis mutandis.
+13. Gli animali di cui all’articolo 2, lettera b), della direttiva 92/65/CEE, che hanno
+subito una quarantena in un centro riconosciuto e che sono oggetto di scambi tra gli
+Stati membri della Comunità e la Svizzera devono essere accompagnati da certificati
+sanitari conformi ai modelli previsti dalla direttiva 92/65/CEE.
 
 303
 
@@ -21685,39 +21365,223 @@ Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
 
 Agricoltura
 
-II. Svizzera – Legislazione
-Ordinanza del 7 dicembre 1998 concernente l’allevamento di animali, modificata da
-ultimo il 18 ottobre 2000 (RS 916.310). Le disposizioni della presente appendice
-saranno rivedute non appena possibile, alla luce delle nuove disposizioni adottate
-dalle autorità svizzere.
+Appendice 350
 
-III. Disposizioni transitorie
-Fatte salve le disposizioni relative ai controlli zootecnici di cui alle appendici 5 e 6,
-le autorità svizzere si impegnano a garantire che le spedizioni di animali, di sperma,
-di ovuli e di embrioni siano effettuate conformemente alle disposizioni della direttiva 94/28/CE del Consiglio.
-In caso di difficoltà negli scambi, il Comitato misto veterinario è adito su richiesta di
-una delle parti.
+Importazione di animali vivi e di taluni prodotti animali
+dai Paesi terzi
+I. Comunita europea – Legislazione
+A. Bovini, suini, ovini e caprini
+Direttiva 72/462/CEE del Consiglio, del 12 dicembre 1972, relativa a problemi sanitari e di polizia sanitaria all’importazione di animali delle specie bovina, suina,
+ovina e caprina, di carni fresche o di prodotti a base di carne in provenienza dai
+Paesi terzi (GU L 302 del 31.12.1972, pag. 28), modificata da ultimo dalla direttiva
+2004/68/CE del Consiglio (GU L 139 del 30.4.2004, pag. 320).
+B. Equidi
+Direttiva 90/426/CEE del Consiglio, del 26 giugno 1990, relativa alle condizioni di
+polizia sanitaria che disciplinano i movimenti di equidi e le importazioni di equidi in
+provenienza dai Paesi terzi (GU L 224 del 18.8.1990, pag. 42), modificata da ultimo
+dalla direttiva 2004/68/CE del Consiglio (GU L 139 del 30.4.2004, pag. 320).
+C. Pollame e uova da cova
+Direttiva 90/539/CEE del Consiglio, del 15 ottobre 1990, relativa alle norme di
+polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai
+Paesi terzi di pollame e uova da cova (GU L 303 del 31.10.1990, pag. 6), modificata
+da ultimo dall’atto relativo alle condizioni di adesione all’Unione europea della
+Repubblica ceca, della Repubblica d’Estonia, della Repubblica di Cipro, della
+Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria,
+della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia
+e della Repubblica slovacca e agli adattamenti dei trattati sui quali si fonda l’Unione
+europea (GU L 236 del 23.9.2003, pag. 381).
+D. Animali di acquacoltura
+Direttiva 91/67/CEE del Consiglio, del 28 gennaio 1991, che stabilisce le norme di
+polizia sanitaria per la commercializzazione di animali e prodotti d’acquacoltura
+(GU L 46 del 19.2.1991, pag. 1), modificata da ultimo dal regolamento (CE)
+n. 806/2003 del Consiglio (GU L 122 del 16.5.2003, pag. 1).
+E. Molluschi
+Direttiva 91/492/CEE del Consiglio, del 15 luglio 1991, che fissa le norme che
+disciplinano la produzione e l’immissione sul mercato di molluschi bivalvi vivi
+(GU L 268 del 24.9.1991, pag. 1), modificata da ultimo dal regolamento (CE)
+n. 806/2003 del Consiglio (GU L 122 del 16.5.2003, pag. 1).
+50
 
 304
+
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
+del 9 dic. 2004 (RU 2006 675).
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Appendice 551
+
+F. Embrioni bovini
+Direttiva 89/556/CEE del Consiglio, del 25 settembre 1989, che stabilisce le condizioni di polizia sanitaria per gli scambi intracomunitari e le importazioni da Paesi
+terzi di embrioni di animali domestici della specie bovina (GU L 302 del
+19.10.1989, pag. 1), modificata da ultimo dal regolamento (CE) n. 806/2003 del
+Consiglio (GU L 122 del 16.5.2003, pag. 1).
+G. Sperma bovino
+Direttiva 88/407/CEE del Consiglio, del 14.6.1988, che stabilisce le esigenze di
+polizia sanitaria applicabili agli scambi intracomunitari ed alle importazioni di
+sperma surgelato di animali della specie bovina (GU L 194 del 22.07.1988, pag. 10),
+modificata da ultimo dalla decisione 2004/101/CE della Commissione, del 6 gennaio
+2004 (GU L 30 del 4.2.2004, pag. 15).
+H. Sperma suino
+Direttiva 90/429/CEE del Consiglio, del 26 giugno 1990, che stabilisce le esigenze
+di polizia sanitaria applicabili agli scambi intracomunitari ed alle importazioni di
+sperma surgelato di animali della specie suina (GU L 224 del 18.8.1990, pag. 62),
+modificata da ultimo dal regolamento (CE) n. 806/2003 del Consiglio (GU L 122 del
+16.5.2003, pag. 1).
+I. Altri animali vivi
+Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che stabilisce norme sanitarie
+per gli scambi e le importazioni nella Comunità di animali, sperma, ovuli e embrioni
+non soggetti, per quanto riguarda le condizioni di polizia sanitaria, alle normative
+comunitarie specifiche di cui all’Allegato A, sezione I, della direttiva 90/425/CEE
+(GU L 268 del 14.9.1992, pag. 54), modificata da ultimo dalla direttiva 2004/68/CE
+del Consiglio (GU L 139 del 30.4.2004, pag. 320).
+
+II. Svizzera – Legislazione
+Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e l’esportazione
+di animali e di prodotti animali (OITE), modificata da ultimo il 23 giugno 2004
+(RS 916.443.11).
+Agli effetti dell’applicazione del presente allegato, per quanto riguarda la Svizzera,
+lo zoo di Zurigo è approvato come centro autorizzato, in applicazione delle disposizioni dell’allegato C della direttiva 92/65/CEE.
+
+305
+
+0.916.026.81
+
+Agricoltura
+
+III. Norme di applicazione
+Di norma, l’Ufficio federale di veterinaria applicherà le stesse disposizioni di cui al
+punto I della presente appendice. Tuttavia, l’Ufficio federale di veterinaria può
+adottare misure più restrittive e chiedere garanzie supplementari. In questo caso, a
+prescindere dalla possibilità di applicazione immediata di tali misure, si terranno
+consultazioni nell’ambito del Comitato misto veterinario per cercare soluzioni adeguate. Qualora l’Ufficio federale di veterinaria desideri attuare misure meno restrittive, ne informa in via preliminare i servizi competenti della Commissione. In questo
+caso si terranno consultazioni nell’ambito del Comitato misto veterinario per cercare
+soluzioni adeguate. Nell’attesa di tali soluzioni, le autorità svizzere non mettono in
+atto le misure progettate.
+
+306
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+Appendice 451
+
+Zootecnia, ivi compresa l’importazione da Paesi terzi
+I. Comunita europea – Legislazione
+A. Bovini
+Direttiva 77/504/CEE del Consiglio, del 25 luglio 1977, relativa agli animali della
+specie bovina riproduttori di razza pura (GU L 206 del 12.8.1977, pag. 8), modificata da ultimo dal regolamento (CE) n. 807/2003 del Consiglio (GU L 122 del
+16.5.2003, pag. 36).
+B. Suini
+Direttiva 88/661/CEE del Consiglio, del 19 dicembre 1988, relativa alle norme
+zootecniche applicabili agli animali riproduttori della specie suina (GU L 382 del
+31.12.1988, pag. 36), modificata da ultimo dal regolamento (CE) n. 806/2003 del
+Consiglio (GU L 122 del 16.5.2003, pag. 1).
+C. Ovini, caprini
+Direttiva 89/361/CEE del Consiglio, del 30 maggio 1989, relativa agli animali delle
+specie ovina e caprina riproduttori di razza pura (GU L 153 del 6.6.1989, pag. 30).
+D. Equidi
+a)
+
+Direttiva 90/427/CEE del Consiglio, del 26 giugno 1990, relativa alle norme
+zootecniche e genealogiche che disciplinano gli scambi intracomunitari di
+equidi (GU L 224 del 18.8.1990, pag. 55).
+
+b)
+
+Direttiva 90/428/CEE del Consiglio, del 26 giugno 1990, relativa agli scambi di equini destinati a concorsi e alla fissazione delle condizioni di partecipazione a tali concorsi (GU L 224 del 18.8.1990, pag. 60).
+
+E. Animali di razza pura
+Direttiva 91/174/CEE del Consiglio, del 25 marzo 1991, relativa alle condizioni
+zootecniche e genealogiche che disciplinano la commercializzazione degli animali di
+razza e che modifica le direttive 77/504/CEE e 90/425/CEE (GU L 85 del 5.4.1991,
+pag. 37).
+F. Importazione dai Paesi terzi
+Direttiva 94/28/CE del Consiglio, del 23 giugno 1994, che fissa i principi relativi
+alle condizioni zootecniche e genealogiche applicabili all’importazione di animali,
+sperma, ovuli ed embrioni provenienti da Paesi terzi e che modifica la direttiva
+
+51
+
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
+del 9 dic. 2004 (RU 2006 675).
+
+307
+
+0.916.026.81
+
+Agricoltura
+
+77/504/CEE relativa agli animali della specie bovina riproduttori di razza pura (GU
+L 178 del 12 7.1994, pag. 66).
+
+II. Svizzera – Legislazione
+Ordinanza del 7 dicembre 1998 concernente l’allevamento di animali, modificata da
+ultimo il 26 novembre 2003 (RS 916.310).
+
+III. Norme di applicazione
+Lasciando impregiudicate disposizioni relative ai controlli zootecnici che figurano
+alle appendici 5 e 6, le autorità svizzere si impegnano a far sì che, per quanto riguarda le sue importazioni, la Svizzera applichi le disposizioni contemplate dalla direttiva 94/28/CE del Consiglio.
+In caso di difficoltà negli scambi, il Comitato misto veterinario è adito su richiesta di
+una delle parti.
+
+308
+
+0.916.026.81
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+Appendice 552
 
 Controlli e canoni
 Capitolo 1
 Scambi tra la Comunità europea e la Svizzera
-I. Sistema ANIMO
+I. Sistema TRACES
+A. Legislazioni
+Comunità europea
+
+Svizzera
+
+Decisione 2004/292/CE della Commissione, del 30 marzo 2004, relativa
+all’applicazione del sistema TRACES e
+recante modifica della decisione
+92/486/CEE (GU L 94 del 31.3.2004,
+pag. 63)
+
+Ordinanza del 27 giugno 1995 sulle
+epizoozie (OFE), modificata da ultimo
+il 23 giugno 2004 (RS 916.401)
+
+B. Modalità di applicazione particolari
 La Commissione, in collaborazione con l’Ufficio federale di veterinaria, inserisce la
-Svizzera nel sistema informatico ANIMO. Se necessario, vengono definite misure
-transitorie nell’ambito del Comitato misto veterinario.
+Svizzera nel sistema TRACES, come previsto dalla decisione 2004/292/CE della
+Commissione.
+Per gli scambi di animali vivi, del loro sperma, dei loro ovuli e embrioni, tra la
+Comunità europea e la Svizzera, i certificati sanitari sono quelli previsti dal presente
+allegato e disponibili nel sistema TRACES, in applicazione delle disposizioni del
+regolamento (CE) n. 599/2004 della Commissione, del 30 marzo 2004, concernente
+l’adozione di un modello armonizzato di certificato e di verbale d’ispezione relativi
+agli scambi intracomunitari di animali e di prodotti d’origine animale (GU L 94 del
+31.3.2004, pag. 44).
+Se necessario, vengono definite misure transitorie nell’ambito del Comitato misto
+veterinario.
 
 II. Norme per gli equini
 I controlli relativi agli scambi tra la Comunità europea e la Svizzera sono effettuati
 conformemente alle disposizioni della direttiva 90/425/CEE del Consiglio, del
 26 giugno 1990, relativa ai controlli veterinari e zootecnici applicabili negli scambi
 intracomunitari di taluni animali vivi e prodotti di origine animale, nella prospettiva
+52
+
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del 9 dic. 2004 del Comitato
+(RU 2006 675).
+
+309
+
+0.916.026.81
+
+Agricoltura
+
 della realizzazione del mercato interno (GU L 224 del 18.8.1990, pag. 29), modificata da ultimo dalla direttiva 2002/33/CE del Parlamento europeo e del Consiglio
 (GU L 315 del 19.11.2002, pag. 14).
 L’attuazione delle disposizioni degli articoli 9 e 22 è di competenza del Comitato
@@ -21740,24 +21604,14 @@ membro o in Svizzera.
 
 2. Per il pascolo tra gli Stati membri e la Svizzera, si applicano mutatis mutandis le
 disposizioni della decisione 2001/672/CE della Commissione, del 20 agosto 2001,
-51
-
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
-(RU 2004 2255). Aggiornato dall'all. 1 alla Dec. n. 1/2004 del 28 apr. 2004 del Comitato
-(RU 2004 5239).
-
-305
-
-0.916.026.81
-
-Agricoltura
-
-che stabilisce regole specifiche applicabili ai movimenti di bovini destinati al pascolo estivo in zone di montagna (GU L 235 del 4.9.2001, pag. 23).
+che stabilisce regole specifiche applicabili ai movimenti di bovini destinati al pascolo estivo in zone di montagna (GU L 235 del 4.9.2001, pag. 23), modificata da
+ultimo dalla decisione 2004/318/CE (GU L 102 del 7.4.2004, pag. 71).
 Tuttavia, ai fini del presente allegato, l’articolo 1 della decisione 2001/672/CE si
 applica con gli adattamenti seguenti:
 –
 
-l’espressione «il periodo compreso tra il 1° maggio e il 15 ottobre» è sostituita dai termini «l’anno civile»;
+il riferimento al periodo compreso tra il 1° maggio e il 15 ottobre è sostituito
+dai termini ‹l’anno civile›;
 
 –
 
@@ -21776,6 +21630,13 @@ Cantone di Zugo
 Cantone di Friburgo
 Cantone di Soletta
 Cantone di Basilea Città
+
+310
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
 Cantone di Basilea Campagna
 Cantone di Sciaffusa
 Cantone di Appenzello Esterno
@@ -21790,23 +21651,14 @@ Cantone del Vallese
 Cantone di Neuchâtel
 Cantone di Ginevra
 Cantone del Giura
-Principato del Liechtenstein
-
-In applicazione dell’ordinanza sulle epizoozie (OFE) del 27 giugno 1995, modificata
-da ultimo il 9 aprile 2003 (RS 916.401), in particolare l’articolo 7 (registrazione), e
-dell’ordinanza del 18 agosto 1999 concernente la banca dati sul traffico di animali,
-modificata da ultimo il 20 novembre 2002 (RS 916.404), in particolare l’articolo 2
-(contenuto della banca dati), la Svizzera attribuisce ad ogni pascolo un codice di
-registrazione specifico che deve essere registrato nella banca dati nazionale relativa
-ai bovini.
-
-306
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-3. Per il pascolo tra gli Stati membri e la Svizzera, il veterinario ufficiale del paese
+In applicazione dell’ordinanza del 27 giugno 1995 sulle epizoozie (OFE), modificata
+da ultimo il 23 giugno 2004 (RS 916.401), in particolare l’articolo 7 (registrazione),
+e dell’ordinanza del 18 agosto 1999 concernente la banca dati sul traffico di animali
+(RU 1999 2622), modificata da ultimo il 20 novembre 2002 (RU 2002 4321), in
+particolare l’articolo 2 (contenuto della banca dati), la Svizzera attribuisce ad ogni
+pascolo un codice di registrazione specifico che deve essere registrato nella banca
+dati nazionale relativa ai bovini.
+3. Per il pascolo tra gli Stati membri e la Svizzera, il veterinario ufficiale del Paese
 di spedizione:
 a)
 
@@ -21818,15 +21670,14 @@ previsto all’articolo 20 della direttiva 90/425/CEE;
 
 b)
 
-procede all’esame degli animali entro le 48 ore che precedono la partenza al
-pascolo; gli animali devono essere debitamente identificati;
+procede all’esame degli animali entro le 48 ore che precedono la partenza
+per il pascolo; gli animali devono essere debitamente identificati;
 
 c)
 
 rilascia un certificato conforme al modello che figura al punto 11.
 
-4. Il veterinario ufficiale del paese di destinazione procede al controllo degli animali
-al momento della loro introduzione nel territorio di detto paese, allo scopo di verificarne la conformità alle norme del presente allegato.
+4. Il veterinario ufficiale del Paese di destinazione procede al controllo degli animali al momento della loro introduzione nel territorio di detto Paese, allo scopo di verificarne la conformità alle norme del presente Allegato.
 5. Per tutta la durata del pascolo, gli animali devono rimanere sotto controllo doganale.
 6. Il detentore degli animali:
 a)
@@ -21834,6 +21685,11 @@ a)
 deve dichiarare per iscritto che accetta di conformarsi a tutte le misure adottate in virtù del presente allegato, come pure a qualsiasi altra misura adottata
 a livello locale, alla stessa stregua di un detentore originario di uno Stato
 membro o della Svizzera;
+311
+
+0.916.026.81
+
+Agricoltura
 
 b)
 
@@ -21842,39 +21698,33 @@ presente allegato;
 
 c)
 
-offre la propria piena collaborazione per l’espletamento dei controlli doganali o veterinari richiesti dalle autorità ufficiali del paese di spedizione o del
-paese di destinazione.
+offre la propria piena collaborazione per l’espletamento dei controlli doganali o veterinari richiesti dalle autorità ufficiali del Paese di spedizione o del
+Paese di destinazione.
 
 7. Al ritorno degli animali alla fine della stagione di pascolo o in caso di ritorno
-anticipato, il veterinario ufficiale del paese del luogo di pascolo:
+anticipato, il veterinario ufficiale del Paese del luogo di pascolo:
 a)
 
 notifica la spedizione degli animali all’autorità competente del luogo di
 destinazione (unità veterinaria locale), alla data di rilascio del certificato ed
 entro le 24 ore che precedono la data prevista di arrivo degli animali,
 mediante il sistema informatizzato di collegamento tra autorità veterinarie
-previsto all’articolo 20 della direttiva 90/425/CEE ;
+previsto all’articolo 20 della direttiva 90/425/CEE;
 
 b)
 
-procede all’esame degli animali entro le 48 ore che precedono la partenza al
-pascolo; gli animali devono essere debitamente identificati;
+procede all’esame degli animali entro le 48 ore che precedono la partenza
+per il pascolo; gli animali devono essere debitamente identificati;
 
 c)
 
-rilascia un certificato conforme al modello che figura al punto 12.
+rilascia un certificato conforme al modello che figura al punto 11.
 
 8. In caso d’insorgenza di malattie, le competenti autorità veterinarie prendono di
 comune accordo le misure che si rendono necessarie.
 Le suddette autorità esaminano altresì la questione delle eventuali spese da sostenere. Se del caso, consultano il Comitato misto veterinario.
 9. In deroga alle disposizioni previste per il pascolo ai punti da 1 a 8, nel caso del
 pascolo giornaliero tra gli Stati membri e la Svizzera:
-307
-
-0.916.026.81
-
-Agricoltura
-
 a)
 
 gli animali non devono entrare in contatto con animali provenienti da altre
@@ -21882,8 +21732,7 @@ aziende;
 
 b)
 
-il detentore degli animali s’impegna a segnalare all’autorità veterinaria
-competente ogni eventuale contatto degli animali con animali provenienti da
+il detentore degli animali s’impegna a segnalare all’autorità veterinaria competente ogni eventuale contatto degli animali con animali provenienti da
 altre aziende;
 
 c)
@@ -21909,300 +21758,9 @@ f)
 il detentore degli animali s’impegna a comunicare all’autorità veterinaria
 competente la fine del periodo di pascolo.
 
-10. In deroga alle disposizioni previste per i canoni all’appendice 5 capitolo 3
-punto VI lettera D, per il pascolo giornaliero tra gli Stati membri e la Svizzera i
+10. In deroga alle disposizioni previste per i canoni all’appendice 5, capitolo 3,
+punto VI, lettera D, per il pascolo giornaliero tra gli Stati membri e la Svizzera i
 canoni previsti sono riscossi una sola volta per anno civile.
-11. Modello di certificato sanitario per gli animali della specie bovina destinati al
-pascolo frontaliero.
-
-Certificato sanitario per il pascolo frontalieroa o per il pascolo
-giornalieroa degli animali delle specie bovine
-Stato di origine: Svizzeraa, d o Stato membro di originea
-.......................................................................................................................................
-Numero del certificatob
-Regione di origine:.........................................................................................................
-Nome e indirizzo dello speditore:..................................................................................
-.......................................................................................................................................
-Nome e indirizzo dell’azienda di origine:......................................................................
-.......................................................................................................................................
-.......................................................................................................................................
-
-308
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-Informazioni sanitarie
-Certifico che ciascun animale della partita descritta in appresso:
-1. proviene da un’azienda d’origine e da un’area che, conformemente alla normativa comunitaria o alla legislazione nazionale, non sono soggette ad alcun divieto o
-restrizioni connessi con malattie degli animali che colpiscono i bovini;
-2. proviene da un allevamento d’origine, situato in Svizzera o in uno Stato membro
-o in una parte del suo territorio:
-a)
-
-che ha attuato una rete di sorveglianza approvata con la decisione .../.../CE
-della Commissione, per la Svizzera, dall’Accordo tra la Comunità europea e
-la Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto I)a;
-
-b)
-
-riconosciuto come ufficialmente indenne da leucosi, tubercolosi e brucellosi;
-
-3. è un animale da allevamentoa o da produzionea che:
-–
-
-ha trascorso, per quanto è possibile verificare, gli ultimi 30 giorni o, se di età
-inferiore a 30 giorni, è vissuto sin dalla nascita nell’azienda d’origine e che
-nessun animale importato da un paese terzo è stato introdotto in detta azienda nel periodo in questione, a meno di non essere stato isolato da tutti gli
-altri animali dell’azienda;
-
-–
-
-non è stato in contatto negli ultimi trenta giorni con animali i cui allevamenti
-non soddisfano i requisiti di cui al punto 2.
-
-Descrizione della partita
-Data di partenza :...........................................................................................................
-Numero totale di animali: ..............................................................................................
-Identificazione dell’animale/degli animali:
-Numero
-
-Identificazione ufficiale (marchio auricolare)
-
-1.
-
-........................................................................................................
-
-2.
-
-........................................................................................................
-
-3.
-
-........................................................................................................
-
-4.
-
-........................................................................................................
-
-5.
-
-........................................................................................................
-
-6.
-
-........................................................................................................
-
-7.
-
-........................................................................................................
-
-8.
-
-........................................................................................................
-
-309
-
-0.916.026.81
-
-Agricoltura
-
-9.
-
-........................................................................................................
-
-10.
-
-........................................................................................................
-
-11.
-
-........................................................................................................
-
-12.
-
-........................................................................................................
-
-13.
-
-........................................................................................................
-
-14.
-
-........................................................................................................
-
-15.
-
-........................................................................................................
-
-16.
-
-........................................................................................................
-
-17.
-
-........................................................................................................
-
-18.
-
-........................................................................................................
-
-19.
-
-........................................................................................................
-
-20.
-
-........................................................................................................
-
-21.
-
-........................................................................................................
-
-Numero
-
-Identificazione ufficiale (marchio auricolare)
-
-22.
-
-........................................................................................................
-
-23.
-
-........................................................................................................
-
-24.
-
-........................................................................................................
-
-25.
-
-........................................................................................................
-
-Se del caso allegare un elenco supplementare, recante la firma e il timbro del veterinario
-ufficiale o riconosciutob.
-
-Numero di registrazione del trasportatore (se la distanza da percorrere è superiore a
-50 km):...........................................................................................................................
-Mezzo di trasporto: .............................. Numero d’immatricolazione:.........................
-Nome e indirizzo del destinatario (responsabile del luogo di pascolo): ........................
-.......................................................................................................................................
-Indirizzo dell’azienda di destinazione in Svizzera o nello Stato membro di destinazionea (compilare in stampatello):
-Luogo/Luoghi di pascolo:..............................................................................................
-Codice di registrazione del pascolo: ..............................................................................
-310
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Contea/Provincia: ..........................................................................................................
-Codice postale: .......................... Stato membro: ........................................o Svizzeraa
-Data di arrivo al pascolo:...............................................................................................
-Data prevista di partenza dal pascolo: ...........................................................................
-Previa indagine regolamentare certifico che:
-1. in data ……. (inserire la data) i suddetti animali sono, nelle 48 ore precedenti la
-partenza prevista, stati oggetto di un’ispezione e non hanno manifestato alcun segno
-di malattia infettiva o contagiosa;
-2. l’azienda di origine e, se del caso, il centro di raccolta riconosciuto e l’area in cui
-essi sono situati non sono soggetti, conformemente alla normativa comunitaria o alla
-legislazione nazionale, ad alcun divieto o restrizione connessi con malattie degli
-animali che colpiscono i bovini;
-3. sono soddisfatte tutte le pertinenti disposizioni della direttiva 64/432/CEE del
-Consiglio;
-4. gli animali di cui sopra soddisfano le garanzie addizionali per l’IBR/IPV,
-conformemente alla decisione 93/42/CEE della Commissione, le cui disposizioni si
-applicano, mutatis mutandis, conformemente all’accordo tra la Comunità europea e
-la Svizzera del 21 giugno 1999;
-5. al momento dell’ispezione, gli animali di cui sopra erano idonei ad essere
-trasportati secondo il percorso previsto, conformemente alle disposizioni della
-direttiva 91/628/CEE.c
-Certificazioneb
-Timbro ufficiale
-
-Luogo
-
-Data
-
-Firmab
-
-Nome e qualifica in lettere maiuscole: ..........................................................................
-.......................................................................................................................................
-Indirizzo del veterinario che firma il certificato:...........................................................
-.......................................................................................................................................
-Informazioni complementari
-1. Il presente certificato deve recare il timbro e la firma in colore diverso dalla
-stampa.
-2. Il presente certificato è valido 10 giorni a decorrere dalla data dell’esame sanitario effettuato in Svizzera o nello Stato membro di origine. Per il pascolo giornaliero
-il presente certificato è valido per l’intero periodo di pascolo.
-311
-
-0.916.026.81
-
-Agricoltura
-
-3. I dati richiesti con il presente certificato devono essere inseriti nel sistema informatizzato di collegamento tra autorità veterinarie previsto all’articolo 20 della
-direttiva 90/425/CEE, il giorno del rilascio del certificato o almeno entro le 24 ore
-che precedono la data prevista di arrivo degli animali.
-a
-b
-
-Cancellare le diciture non pertinenti.
-Deve essere compilato dal veterinario ufficiale dello Stato membro di origine, per la
-Svizzera, dal veterinario preposto al controllo all’esportazione.
-La presente dichiarazione non esenta i trasportatori dagli obblighi che incombono loro in
-virtù delle disposizioni comunitarie vigenti, in particolare per quanto riguarda l’idoneità
-degli animali da trasportare.
-Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la
-Svizzera del 21 giugno 1999.
-
-c
-
-d
-
-12. Modello di certificato sanitario per gli animali della specie bovina che ritornano
-dal pascolo frontaliero.
-
-Certificato sanitario per il ritorno dal pascolo frontaliero
-degli animali delle specie bovine (ritorno normale o anticipato)
-Numero del certificatoa
-Numero del
-certificato di riferimentob
-A) Descrizione della Partita
-Data di partenza: ...........................................................................................................
-Elenco degli animali al momento del ritorno anticipatoc
-o
-Elenco degli animali che figurano sul certificato sanitario di riferimentoc, d
-Numero totale di animali: ..............................................................................................
-Identificazione dell’animale/degli animali:
-Numero
-
-Identificazione ufficiale (marchio auricolare)
-
-1.
-
-........................................................................................................
-
-2.
-
-........................................................................................................
-
-3.
-
-........................................................................................................
-
-4.
-
-........................................................................................................
-
-5.
-
-........................................................................................................
-
-6.
-
-........................................................................................................
 
 312
 
@@ -22210,84 +21768,8 @@ Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-7.
-
-........................................................................................................
-
-8.
-
-........................................................................................................
-
-9.
-
-........................................................................................................
-
-10.
-
-........................................................................................................
-
-11.
-
-........................................................................................................
-
-12.
-
-........................................................................................................
-
-13.
-
-........................................................................................................
-
-14.
-
-........................................................................................................
-
-15.
-
-........................................................................................................
-
-16.
-
-........................................................................................................
-
-17.
-
-........................................................................................................
-
-18.
-
-........................................................................................................
-
-19.
-
-........................................................................................................
-
-20.
-
-........................................................................................................
-
-21.
-
-........................................................................................................
-
-22.
-
-........................................................................................................
-
-23.
-
-........................................................................................................
-
-24.
-
-........................................................................................................
-
-25.
-
-........................................................................................................
-
-Se del caso allegare un elenco supplementare, recante la firma e il timbro del veterinario
-ufficiale o riconosciutoe.
+11. Modello di certificato sanitario per il pascolo frontaliero, o il pascolo giornaliero, di animali delle specie bovine, e per il rientro dal pascolo frontaliero di animali
+delle specie bovine (rientro normale o anticipato).
 
 313
 
@@ -22295,66 +21777,137 @@ ufficiale o riconosciutoe.
 
 Agricoltura
 
-B) Destinazione degli animali
-Indirizzo dell’azienda di destinazione in Svizzera o nello Stato membro di destinazionec (compilare in stampatello):
-Nome:.............................................................................................................................
-Via:.................................................................................................................................
-Contea/Provincia:...........................................................................................................
-Codice postale: ...........................Stato membro:.........................................o Svizzerac
-C) Mezzo di trasporto
-Numero di registrazione del trasportatore (se la distanza da percorrere è superiore a
-50 km):...........................................................................................................................
-Mezzo di trasporto: .............................. Numero d’immatricolazione:.........................
-D) Informazioni sanitarie
-Il sottoscritto, veterinario ufficiale, certifica che:
-1. in data ……. (inserire la data) i suddetti animali sono, al momento del carico o
-nelle 48 ore precedenti la partenza prevista, stati oggetto di un’ispezione e non
-hanno manifestato nessun segno di malattia infettiva o contagiosa;
-2. l’area di pascolo nella quale gli animali hanno soggiornato non è soggetta ad
-alcun divieto o restrizione connessi con malattie degli animali che colpiscono i
-bovini, conformemente alla normativa comunitaria o nazionale e in particolare non è
-stato constatato alcun caso di tubercolosi, brucellosi o leucosi nel corso del periodo
-di pascolo.
-Certificazionee
-Timbro ufficiale
+Comunita europea
+II.
 
-Luogo
+Parte II: Certificato
 
-Data
+A.*
 
-Firma
-
-Nome e qualifica in lettere maiuscole: ..........................................................................
-.......................................................................................................................................
-Informazioni complementari
-1. Il presente certificato deve recare il timbro e la firma in colore diverso dalla
-stampa.
-2. Il presente certificato è valido 10 giorni a decorrere dalla data dell’esame sanitario effettuato in Svizzera o nello Stato membro di origine.
-3. I dati richiesti con il presente certificato devono essere inseriti nel sistema informatizzato di collegamento tra autorità veterinarie previsto all’articolo 20 della
 314
+
+Informazioni sanitarie (1);(2)
+
+Certificato intracomunitario
+II.a. Numero di
+riferimento del
+certificato
+
+II.b. Numero di
+riferimento locale
+
+Certificato sanitario per il pascolo frontaliero (3) o per il pascolo giornaliero (3) (4) degli animali delle specie bovine
+Il sottoscritto, veterinario ufficiale, certifica che:
+ogni animale della partita di cui sopra
+A.1. proviene da un’azienda d’origine e da un’area che, conformemente alla
+normativa comunitaria o alla legislazione nazionale, non sono soggette ad
+alcun divieto o restrizione connessi con malattie degli animali che colpiscono
+i bovini;
+A.2. proviene da un allevamento d’origine sito in uno Stato membro o parte del
+suo territorio:
+a) in cui è stata istituita una rete di sorveglianza, approvata tramite la
+decisione .../.../CE della Commissione; e – nel caso della Svizzera –
+tramite l’accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999 (allegato 11, appendice 2, punto I),
+b) riconosciuto come ufficialmente indenne da leucosi, tubercolosi,
+brucellosi;
+A.3. è un animale d’allevamento (3) o da produzione (3) che:
+a) ha trascorso, per quanto è possibile verificare, gli ultimi 30 giorni o, se di
+età inferiore a 30 giorni, è vissuto sin dalla nascita nell’azienda d’origine
+e che nessun animale importato da un Paese terzo è stato introdotto in
+detta azienda nel periodo in questione, a meno di non essere stato isolato
+da tutti gli altri animali dell’azienda;
+b) non è stato in contatto negli ultimi 30 giorni con animali i cui
+allevamenti non soddisfano i requisiti di cui al punto 2.
+E che:
+A.4. in data ........ (inserire la data) i suddetti animali, nelle 48 ore precedenti la
+partenza prevista, sono stati oggetto di un’ispezione e non hanno manifestato
+alcun segno di malattia infettiva o contagiosa;
+A.5. l’azienda d’origine e, se del caso, il centro di raccolta riconosciuto e l’area in
+cui essi sono situati non sono soggetti, conformemente alla normativa
+comunitaria o alla legislazione nazionale, ad alcun divieto o restrizione
+connessi con malattie degli animali che colpiscono i bovini;
+A.6. sono soddisfatte tutte le pertinenti disposizioni della direttiva 64/432/CEE
+del Consiglio;
+A.7. gli animali di cui sopra soddisfano le garanzie addizionali per l’IBR/IPV,
+conformemente alla decisione 2004/558/CE della Commissione, le cui
+disposizioni si applicano, mutatis mutandis, conformemente all’accordo tra la
+Comunità europea e la Svizzera del 21 giugno 1999;
+A.8. al momento dell’ispezione, gli animali di cui sopra erano idonei ad essere
+trasportati lungo il tragitto previsto, conformemente alle disposizioni della
+direttiva 91/628/CEE (5).
+A.9. Data d’arrivo al pascolo (6): ..........
+A.10. Data di partenza dal pascolo prevista: ..........
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+B.*
+
+B.1.
+
+B.2.
+
+0.916.026.81
+
+Certificato sanitario per il rientro dal pascolo frontaliero degli animali
+delle specie bovine (ritorno normale o anticipato)
+Il sottoscritto, veterinario ufficiale, certifica che:
+in data ........ (data delle operazioni di carico degli animali o 48 ore prima della
+partenza) gli animali di cui sopra (elenco degli animali in caso di ritorno
+anticipato (3) o elenco degli animali che figurano sul certificato originale
+corrispondente (3);(7);(8)) sono stati oggetto di un’ispezione e non hanno
+manifestato alcun segno di malattia infettiva o contagiosa;
+l’area di pascolo nella quale gli animali hanno soggiornato non è soggetta ad
+alcun divieto o restrizione connessi con malattie degli animali che colpiscono
+i bovini, conformemente alla normativa comunitaria o alla legislazione
+nazionale e in particolare non è stato constatato alcun caso di tubercolosi,
+brucellosi o leucosi nel corso del periodo di pascolo.
+
+*
+
+Parte A da compilare per l’andata al pascolo frontaliero o per il pascolo
+giornaliero, parte B da compilare per il ritorno dal pascolo frontaliero
+(1) I dati richiesti con il presente certificato devono essere inseriti nel sistema
+informatizzato di collegamento tra autorità veterinarie previsto all’articolo 20
+della direttiva 90/425/CEE, il giorno dell’emissione del certificato o almeno entro
+le 24 ore che precedono la data prevista dell’arrivo degli animali.
+(2) Il presente certificato è valido 10 giorni a decorrere dalla data dell’esame sanitario
+effettuato in Svizzera o nello Stato membro d’origine. Per il pascolo giornaliero il
+presente certificato è valido per l’intero periodo di pascolo.
+(3) Depennare la menzione non pertinente.
+(4) Per il pascolo giornaliero il presente certificato è valido per l’intero periodo di
+pascolo.
+(5) La presente dichiarazione non esenta i trasportatori dagli obblighi che incombono
+loro in virtù delle disposizioni comunitarie vigenti, in particolare per quanto
+riguarda l’idoneità degli animali al trasporto.
+(6) Il codice di registrazione del pascolo è indicato nella parte I.13 (numero di
+autorizzazione) del presente certificato.
+(7) Qualora uno o più animali siano ritornati nell’azienda di origine per motivi
+sanitari durante il periodo di pascolo, accompagnati da un certificato sanitario,
+occorre depennare i relativi dati identificativi dall’elenco iniziale, che deve
+quindi essere convalidato dal veterinario ufficiale.
+(8) Il numero del certificato sanitario utilizzato per l’ingresso degli animali nell’area
+di pascolo è indicato nella parte I.6 del presente certificato.
+Veterinario ufficiale o ispettore ufficiale
+Nome (in lettere maiuscole):...................... Qualifica e titolo:.......................................
+...................................................................
+Unità veterinaria locale (U.V.L.): .............. N. dell’U.V.L.: ..........................................
+...................................................................
+Data:...........................................................
+Firma: ........................................................
+Timbro
+
+315
+
+0.916.026.81
+
+316
+
+Agricoltura
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-
-direttiva 90/425/CEE, il giorno del rilascio del certificato o almeno entro le 24 ore
-che precedono la data prevista di arrivo degli animali.
-a
-b
-c
-d
-
-e
-
-Numero attribuito dall’autorità competente.
-Numero del certificato sanitario utilizzato per il movimento di entrata nella zona di
-pascolo.
-Cancellare le diciture non pertinenti.
-Qualora uno o più animali siano ritornati nell’azienda di origine per motivi sanitari durante
-il periodo di pascolo, accompagnati da un certificato sanitario, occorre depennare i relativi
-dati identificativi dall’elenco iniziale, che deve quindi essere convalidato dal veterinario
-ufficiale.
-Deve essere compilato dal veterinario ufficiale.»
 
 IV. Norme specifiche
 A. Gli animali da macello destinati al mattatoio di Basilea saranno soggetti unicamente ad un controllo documentale ad uno dei punti di entrata in territorio svizzero.
@@ -22363,9 +21916,9 @@ dei Landkreise Lörrach, Waldshut, Breisgau-Hochschwarzwald e della città di
 Friburgo i.B. Tale disposizione potrà essere estesa ad altri macelli situati lungo la
 frontiera tra la CE e la Svizzera.
 B. Gli animali destinati all’enclave doganale di Livigno saranno soggetti unicamente ad un controllo documentale a Ponte Gallo. Questa norma si applica soltanto agli
-animali originari del cantone dei Grigioni. Tale disposizione potrà essere estesa ad
+animali originari del Cantone dei Grigioni. Tale disposizione potrà essere estesa ad
 altre zone sotto controllo doganale situate lungo la frontiera tra la CE e la Svizzera.
-C. Gli animali destinati al cantone dei Grigioni saranno soggetti unicamente ad un
+C. Gli animali destinati al Cantone dei Grigioni saranno soggetti unicamente ad un
 controllo documentale a La Drossa. Questa norma si applica soltanto agli animali
 originari dell’enclave doganale di Livigno. Tale disposizione potrà essere estesa ad
 altre zone situate lungo la frontiera tra la CE e la Svizzera.
@@ -22374,23 +21927,23 @@ del territorio della CE per essere scaricati in un altro punto del territorio de
 transitanti sul territorio della Svizzera, è richiesto unicamente un preavviso notificato alle autorità veterinarie svizzere. Questa norma si applica soltanto ai treni la cui
 composizione non è modificata durante il tragitto.
 
-V. Norme per gli animali in transito sul territorio della Comunità o
-della Svizzera
+V. Norme per gli animali in transito sul territorio della Comunità
+o della Svizzera
 A. Gli animali vivi originari della Comunità che devono attraversare il territorio
 svizzero sono soggetti unicamente ad un controllo documentale da parte delle autorità svizzere. In caso di sospetto, queste ultime possono procedere a tutti i controlli
 necessari.
 B. Gli animali vivi originari della Svizzera che devono attraversare il territorio della
 Comunità sono soggetti unicamente ad un controllo documentale da parte delle
 autorità comunitarie. In caso di sospetto, queste ultime possono procedere a tutti i
-315
+controlli necessari. Le autorità svizzere garantiscono che gli animali di cui trattasi
+sono scortati da un certificato di accettazione rilasciato dalle autorità del primo
+Paese terzo destinatario.
+
+317
 
 0.916.026.81
 
 Agricoltura
-
-controlli necessari. Le autorità svizzere garantiscono che gli animali di cui trattasi
-sono scortati da un certificato di accettazione rilasciato dalle autorità del primo
-paese terzo destinatario.
 
 VI. Disposizioni generali
 Le seguenti disposizioni si applicano in tutti i casi non contemplati ai precedenti
@@ -22400,9 +21953,12 @@ A. Gli animali vivi originari della Comunità o della Svizzera destinati all’i
 
 controlli documentali.
 
-B. Gli animali vivi originari di paesi terzi diversi da quelli di cui al presente allegato, già sottoposti ai controlli previsti dalla direttiva 91/496/CEE, modificata da
-ultimo dalla direttiva 96/43/CE del Consiglio (GU L 162 del 1.7.1996, pag. 1), sono
-soggetti ai seguenti controlli:
+B. Gli animali vivi originari di paesi diversi da quelli di cui al presente allegato, già
+sottoposti ai controlli previsti dalla direttiva 91/496/CEE, modificata da ultimo
+dall’atto relativo alle condizioni di adesione all’Unione europea della Repubblica
+ceca, della Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di
+Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia e della
+Repubblica slovacca e agli adattamenti dei trattati sui quali si fonda l’Unione europea (GU L 236 del 23.9.2003, pag. 381), sono soggetti ai seguenti controlli:
 –
 
 controlli documentali.
@@ -22411,225 +21967,123 @@ VII. Punti di entrata – Scambi tra la Comunità europea e la Svizzera
 A. Per la Comunità:
 Per la Germania:
 – Konstanz Strasse
+
+strada
+
 – Weil am Rhein/Mannheim
 
-strada
-ferrovia, strada
+ferrovia, strada;
 
-per la Francia:
+Per la Francia:
 – Saint Julien/Bardonnex
+
+strada
+
 – Ferney-Voltaire/Ginevra
+
+aereo
+
 – Saint-Louis/Basilea
 
-strada
-aereo
-aereo, strada
+aereo, strada;
 
 Per l’Italia:
 – Campocologno
-– Chiasso
-– Grand San Bernardo-Pollein
 
 ferrovia
+
+– Chiasso
+
 strada, ferrovia
-strada
+
+– Grand San Bernardo-Pollein
+
+strada;
 
 Per l’Austria:
 – Feldkirch-Tisis
+
+strada
+
 – Höchst
+
+strada
+
 – Feldkirch-Buchs
 
-strada
-strada
-ferrovia
-
-B. Per la Svizzera:
-con la Germania:
-
-316
-
-Thayngen
-Kreuzlingen
-Basilea
-
-strada
-strada
-strada/ferrovia/aereo
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-con la Francia:
-
-Bardonnex
-Basilea
-Ginevra
-
-strada
-strada/aereo
-aereo
-
-con l’Italia:
-
-Campocologno
-Chiasso
-Martigny
-
-ferrovia
-strada/ferrovia
-strada
-
-con l’Austria:
-
-Schaanwald
-St. Margrethen
-Feldkirch-Buchs
-
-strada
-strada
-ferrovia
-
-Capitolo 2
-Importazioni dai paesi terzi
-I. Legislazione
-I controlli relativi alle importazioni dai paesi terzi sono effettuati conformemente
-alle disposizioni della direttiva 91/496/CEE del Consiglio, del 15 luglio 1991, che
-fissa i principi relativi all’organizzazione dei controlli veterinari per gli animali che
-provengono dai paesi terzi e che sono introdotti nella Comunità e che modifica le
-direttive 89/662/CEE, 90/425/CEE e 90/675/CEE (GU L 268 del 24.4.1991,
-pag. 56), modificata da ultimo dalla direttiva 96/43/CE del Consiglio (GU L 162 del
-1.7.1996, pag. 1).
-
-II. Modalità di applicazione
-A. Ai fini dell’applicazione dell’articolo 6 della direttiva 91/496/CEE, i posti
-d’ispezione frontalieri sono situati presso gli aeroporti di Basilea-Mulhouse, di
-Ferney-Voltaire/Ginevra e di Zurigo. Le ulteriori modifiche sono di competenza del
-Comitato misto veterinario.
-B. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 19 della direttiva 91/496/CEE e all’articolo 57
-della legge sulle epizoozie.
-
-Capitolo 3
-Disposizioni specifiche
-–
-
-Per la Francia, i casi di Ferney-Voltaire/aeroporto di Ginevra e St. Louis/
-aeroporto di Basilea saranno oggetto di consultazioni nell’ambito del Comitato misto veterinario.
-
-–
-
-Per la Svizzera, i casi degli aeroporti di Ginevra-Cointrin e di BasileaMulhouse saranno oggetto di consultazioni nell’ambito del Comitato misto
-veterinario.
-
-317
-
-0.916.026.81
-
-Agricoltura
-
-I. Mutua assistenza
-A. Legislazione
-Comunità europea
-
-Svizzera
-
-Direttiva 89/608/CEE del Consiglio, del
-21 novembre 1989, relativa alla mutua
-assistenza tra le autorità amministrative
-degli Stati membri e alla collaborazione
-tra queste e la Commissione per assicurare la corretta applicazione delle legislazioni veterinaria e zootecnica
-(GU L 351 del 2.12.1989, pag. 34)
-
-Legge del 1° luglio 1966 sulle epizoozie
-(LFE), modificata da ultimo il 15 dicembre 2000 (RS 916.40), in particolare
-l’articolo 57
-
-B. Modalità di applicazione particolari
-L’applicazione degli articoli 10, 11 e 16 della direttiva 89/608/CEE è di competenza
-del Comitato misto veterinario.
-
-II. Identificazione degli animali
-A. Legislazione
-Comunità europea
-
-Svizzera
-
-1. Direttiva 92/102/CEE del Consiglio,
-del 27 novembre 1992, relativa
-all’identificazione e alla registrazione
-degli animali (GU L 355 del 5.12.1992,
-pag. 32), modificata dall’atto di adesione dell’Austria, della Finlandia e della
-Svezia
-
-1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401), in particolare gli articoli 7–22 (registrazione e
-identificazione)
-
-2. Regolamento (CE) n. 1760/2000 del
-Parlamento europeo e del Consiglio, del
-17 luglio 2000, che istituisce un sistema
-di identificazione e di registrazione dei
-bovini e relativo all’etichettatura delle
-carni bovine e dei prodotti a base di
-carni bovine, e che abroga il regolamento (CE) n. 820/97 del Consiglio (GU L
-204 dell’11.8.2000, pag. 1), modificato
-dal regolamento (CE) n. 1825/2000
-della Commissione, del 25 agosto 2000,
-recante modalità di applicazione del
-regolamento (CE) n. 1760/2000 del
-
-2. Ordinanza del 18 agosto 1999 concernente la banca dati sul traffico di
-animali, modificata da ultimo il
-20 novembre 2002 (RS 916.404)
+ferrovia.
 
 318
 
-0.916.026.81
-
 Commercio di prodotti agricoli - Acc. con la CE
 
-Comunità europea
+0.916.026.81
 
-Svizzera
+B. Per la Svizzera:
+Con la Germania:
+– Thayngen
 
-Parlamento europeo e del Consiglio per
-quanto riguarda l’etichettatura delle
-carni bovine e dei prodotti a base di
-carni bovine (GU L 216 del 26.8.2000,
-pag. 8)
-B. Modalità di applicazione particolari
-1. L’applicazione dell’articolo 3 paragrafo 2, dell’articolo 4 paragrafo 1 lettera a)
-quinto comma e dell’articolo 4 paragrafo 2 della direttiva 92/102/CEE è di competenza del Comitato misto veterinario.
-2. Per i movimenti interni in Svizzera di suini, di ovini e di caprini, la data da
-prendere in considerazione ai sensi dell’articolo 5 paragrafo 3, è il 1° luglio 1999.
-3. Nel quadro dell’articolo 10 della direttiva 92/102/CEE, il coordinamento per
-l’eventuale impiego di dispositivi elettronici di identificazione è di competenza del
-Comitato misto veterinario.
+strada
 
-III. Sistema shift
-A. Legislazione
-Comunità europea
+– Kreuzlingen
 
-Svizzera
+strada
 
-Decisione 92/438/CEE del Consiglio,
-del 13 luglio 1992, relativa all’ informatizzazione delle procedure veterinarie
-per l’importazione (progetto SHIFT) e
-recante modifica delle direttive
-90/675/CEE, 91/496/CEE e 91/628/CEE
-e della decisione 90/424/CEE, nonché
-abrogazione della decisione 88/192/CEE
-(GU L 243 del 25.8.1992 pag. 27),
-modificata da ultimo dall’atto di adesione dell’Austria, la Finlandia e la Svezia
+– Basilea
 
-Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il
-17 ottobre 2001 (RS 916.401)
+strada/ferrovia/aereo;
 
-B. Modalità di applicazione particolari
-La Commissione, in collaborazione con l’Ufficio federale di veterinaria, inserisce la
-Svizzera nel sistema SHIFT, come previsto dalla decisione 92/438/CEE del Consiglio.
+Con la Francia:
+– Bardonnex
+
+strada
+
+– Basilea
+
+strada/aereo
+
+– Ginevra
+
+aereo;
+
+Con l’Italia:
+– Campocologno
+
+ferrovia
+
+– Chiasso
+
+strada/ferrovia
+
+– Martigny
+
+strada;
+
+Con l’Austria:
+– Schaanwald
+
+strada
+
+– St. Margrethen
+
+strada
+
+– Feldkirch-Buchs
+
+ferrovia.
+
+Capitolo 2
+Importazioni dai Paesi terzi
+I. Legislazione
+I controlli relativi alle importazioni dai Paesi terzi sono effettuati conformemente
+alle disposizioni previste dalla direttiva 91/496/CEE del Consiglio, del 15 luglio
+1991, che fissa i principi relativi all’organizzazione dei controlli veterinari per gli
+animali che provengono dai Paesi terzi e che sono introdotti nella Comunità e che
+modifica le direttive 89/662/CEE, 90/425/CEE e 90/675/CEE (GU L 268 del
+24.4.1991, pag. 56), modificata da ultimo dall’atto relativo alle condizioni di adesione all’Unione europea della Repubblica ceca, della Repubblica di Estonia, della
+Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania,
+della Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia e della Repubblica slovacca, e agli adattamenti dei
+trattati sui quali si fonda l’Unione europea (GU L 236 del 23.9.2003, pag. 381).
 
 319
 
@@ -22637,64 +22091,191 @@ Svizzera nel sistema SHIFT, come previsto dalla decisione 92/438/CEE del Consigl
 
 Agricoltura
 
-IV. Protezione degli animali
-A. Legislazione
+II. Modalità di applicazione
+A. Ai fini dell’applicazione dell’articolo 6 della direttiva 91/496/CEE, i posti
+d’ispezione frontalieri sono situati a Basilea-Mulhouse aeroporto, FerneyVoltaire/Ginevra aeroporto e Zurigo aeroporto. Le ulteriori modifiche sono di competenza del Comitato misto veterinario.
+B. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 19 della direttiva 91/496/CEE e all’articolo 57
+della legge sulle epizoozie.
+
+Capitolo 3
+Disposizioni specifiche
+Per la Francia, i casi di Ferney-Voltaire/Ginevra aeroporto e St. Louis/Basilea aeroporto saranno oggetto di consultazioni nell’ambito del Comitato misto veterinario.
+Per la Svizzera, i casi di Ginevra-Cointrin aeroporto e Basilea-Mulhouse aeroporto
+saranno oggetto di consultazioni nell’ambito del Comitato misto veterinario.
+
+I. Mutua assistenza
+A. Legislazioni
+Comunità europea
+
+Svizzera
+
+Direttiva 89/608/CEE del Consiglio,
+del 21 novembre 1989, relativa alla
+mutua assistenza tra le autorità amministrative degli Stati membri e alla collaborazione tra queste e la Commissione
+per assicurare la corretta applicazione
+delle legislazioni veterinaria e zootecnica (GU L 351 del 2.12.1989, pag. 34)
+
+Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
+20 giugno 2003 (RS 916.40), in particolare l’articolo 57
+
+B. Modalità di applicazione particolari
+L’applicazione degli articoli 10, 11 e 16 della direttiva 89/608/CEE è di competenza
+del Comitato misto veterinario.
+
+320
+
+0.916.026.81
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+II. Identificazione degli animali
+A. Legislazioni
+Comunità europea
+
+Svizzera
+
+1. Direttiva 92/102/CEE del Consiglio, 1. Ordinanza del 27 giugno 1995 sulle
+epizoozie (OFE), modificata da ultidel 27 novembre 1992, relativa
+mo il 23 giugno 2004 (RS 916.401),
+all’identificazione e alla registrazioin particolare gli articoli 7–22
+ne degli animali (GU L 355 del
+(registrazione e identificazione)
+5.12.1992, pag. 32), modificata dal
+regolamento (CE) n. 21/2004 del
+Consiglio, del 17 dicembre 2003, che
+istituisce un sistema di identificazione e di registrazione degli animali
+della specie ovina e caprina e che
+modifica il regolamento (CE)
+n. 1782/2003 e le direttive
+92/102/CEE e 64/432/CEE (GU L 5
+del 9.1.2004, pag. 8)
+2. Regolamento (CE) n. 1760/2000 del
+Parlamento europeo e del Consiglio,
+del 17 luglio 2000, che istituisce un
+sistema di identificazione e di registrazione dei bovini e relativo
+all’etichettatura delle carni bovine e
+dei prodotti a base di carni bovine, e
+che abroga il regolamento (CE)
+n. 820/97 del Consiglio (GU L 204
+del 11.8.2000, pag. 1), modificato
+dall’atto relativo alle condizioni di
+adesione all’Unione europea della
+Repubblica ceca, della Repubblica di
+Estonia, della Repubblica di Cipro,
+della Repubblica di Lettonia, della
+Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica
+di Malta, della Repubblica di Polonia, della Repubblica di Slovenia e
+della Repubblica slovacca, e agli
+adattamenti dei trattati sui quali si
+fonda l’Unione europea – Allegato
+II: Elenco di cui all’articolo 20
+dell’Atto di adesione. 6. Agricoltura
+– B. Normativa veterinaria e fitosanitaria – I. Normativa veterinaria
+(GU L 236 del 23.9.2003, pag. 381)
+
+2. Ordinanza del 18 agosto 1999 (RU
+1999 2622) concernente la banca dati
+sul traffico di animali, modificata da
+ultimo il 20 novembre 2002 (RU
+2002 4321)
+
+321
+
+0.916.026.81
+
+Agricoltura
+
+B. Modalità di applicazione particolari
+1. L’applicazione dell’articolo 3, paragrafo 2, dell’articolo 4, paragrafo 1, lettera a),
+quinto comma e dell’articolo 4, paragrafo 2, della direttiva 92/102/CEE è di competenza del Comitato misto veterinario.
+2. Per i movimenti interni in Svizzera di suini, di ovini e di caprini, la data da prendere in considerazione ai sensi dell’articolo 5, paragrafo 3, è il 1° luglio 1999.
+3. Nel quadro dell’articolo 10 della direttiva 92/102/CEE, il coordinamento per
+l’eventuale impiego di dispositivi elettronici di identificazione è di competenza del
+Comitato misto veterinario.
+
+III. Protezione degli animali
+A. Legislazioni
 Comunità europea
 
 Svizzera
 
 1. Direttiva 91/628/CEE del Consiglio,
-del 19 novembre 1991, relativa alla protezione degli animali durante il trasporto
-e recante modifica delle direttive
-90/425/CEE e 91/496/CEE (GU L 340
-dell’11.12.1991, pag.17), modificata da
-ultimo dalla direttiva 95/29/CE del Consiglio (GU L 148 del 30.6.1995, pag. 52)
+del 19 novembre 1991, relativa alla
+protezione degli animali durante il
+trasporto e recante modifica delle
+direttive 90/425/CEE e 91/496/CEE
+(GU L 340 del 11.12.1991, pag. 17),
+modificata da ultimo dal regolamento (CE) n. 806/2003 del Consiglio,
+del 14 aprile 2003, recante adeguamento alla decisione 1999/468/CE
+delle disposizioni relative ai comitati
+che assistono la Commissione
+nell’esercizio delle sue competenze
+di esecuzione previste negli atti del
+Consiglio adottati secondo la procedura di consultazione (maggioranza
+qualificata) (GU L 122 del
+16.5.2003, pag. 1)
 
 1. Ordinanza del 27 maggio 1981 sulla
-protezione degli animali, modificata da
-ultimo il 27 giugno 2001 (RS 455.1)
+protezione degli animali, modificata
+da ultimo il 27 giugno 2001
+(RS 455.1)
 
 2. Regolamento (CE) n. 1255/97 del
-Consiglio, del 25 giugno 1997, riguardante i criteri comunitari per i punti di
-sosta e che adatta il ruolino di marcia
-previsto dall’allegato della direttiva
-91/628/CEE (GU L 174 del 2.7.1997,
-pag. 1)
+Consiglio, del 25 giugno 1997,
+riguardante i criteri comunitari per i
+punti di sosta e che adatta il ruolino
+di marcia previsto dall’allegato della
+direttiva 91/628/CEE (GU L 174 del
+2.7.1997, pag. 1), modificato da
+ultimo dal regolamento (CE)
+n. 1040/2003 del Consiglio,
+dell’11 giugno 2003, che modifica il
 
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e prodotti
-animali, modificata da ultimo il
-16 ottobre 2002 (RS 916.443.11)
+l’esportazione di animali e di prodotti animali (OITE), modificata da
+ultimo il 23 giugno 2004
+(RS 916.443.11)
 
-B. Modalità di applicazione particolari
-1. Le autorità svizzere si impegnano a rispettare le disposizioni della direttiva
-91/628/CE per gli scambi tra la Svizzera e la Comunità europea e per le importazioni dai paesi terzi.
-2. L’informazione di cui all’articolo 8 quarto comma della direttiva 91/628/CEE ha
-luogo nell’ambito del Comitato misto veterinario.
-3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 10 della direttiva 91/628/CEE e all’articolo 65
-dell’ordinanza del 20 aprile 1988 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali, modificata da ultimo il 16 ottobre 2002
-(RS 916.443.11).
-4. L’informazione di cui all’articolo 18 paragrafo 3 secondo comma della direttiva
-91/628/CEE ha luogo nell’ambito del Comitato misto veterinario.
-
-V. Sperma, ovuli ed embrioni
-Le disposizioni del capitolo 1 punto VI e del capitolo 2 della presente appendice si
-applicano mutatis mutandis.
-
-320
-
-Commercio di prodotti agricoli - Acc. con la CE
+322
 
 0.916.026.81
 
-VI. Canoni
-A. Per i controlli degli animali vivi provenienti da paesi terzi diversi da quelli di cui
-al presente allegato, le autorità svizzere si impegnano a riscuotere canoni almeno
-equivalenti a quelli previsti nell’allegato C capitolo 2 della direttiva 96/43/CE.
+Commercio di prodotti agricoli - Acc. con la CE
+
+Comunità europea
+
+Svizzera
+
+regolamento (CE) n. 1255/97 per
+quanto concerne l’utilizzo dei punti
+di sosta (GU L 151 del 19.6.2003,
+pag. 21)
+
+B. Modalità di applicazione particolari
+1. Le autorità svizzere si impegnano a rispettare le disposizioni della direttiva
+91/628/CE per gli scambi tra la Svizzera e la Comunità europea e per le importazioni dai Paesi terzi.
+2. L’informazione di cui all’articolo 8, quarto comma, della direttiva 91/628/CEE
+ha luogo nell’ambito del Comitato misto veterinario.
+3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 10 della direttiva 91/628/CEE e all’articolo 65 dell’ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
+l’esportazione di animali e prodotti animali, modificata da ultimo il 23 giugno 2004
+(RS 916.443.11).
+4. L’informazione di cui all’articolo 18, paragrafo 3, secondo comma, della direttiva
+91/628/CEE ha luogo nell’ambito del Comitato misto veterinario.
+
+IV. Sperma, ovuli ed embrioni
+Le disposizioni del capitolo 1, punto VI e del capitolo 2 della presente appendice si
+applicano mutatis mutandis.
+
+V. Canoni
+A. Per i controlli degli animali vivi provenienti da Paesi terzi diversi da quelli di cui
+al presente allegato, le autorità svizzere s’impegnano a riscuotere canoni almeno
+equivalenti a quelli previsti nell’allegato C, capitolo 2, della direttiva 96/43/CE
+(GU L 162 dell’1.7.1996, pag. 1).
 B. Per gli animali vivi originari della Comunità o della Svizzera, destinati all’importazione nella Comunità o nella Svizzera, vengono riscossi i seguenti canoni:
 –
 
-2,5 EUR/t, entro un minimo di 15 EUR ed un massimo di 175 EUR per partita.
+2,5 EUR/t, entro un minimo di 15 EUR ed un massimo di 175 EUR per
+partita.
 
 C. Non viene riscosso alcun canone:
 –
@@ -22707,7 +22288,12 @@ per gli animali destinati all’enclave doganale di Livigno;
 
 –
 
-per gli animali destinati al cantone dei Grigioni;
+per gli animali destinati al Cantone dei Grigioni;
+323
+
+0.916.026.81
+
+Agricoltura
 
 –
 
@@ -22731,407 +22317,193 @@ D. Per gli animali destinati al pascolo frontaliero, vengono riscossi i seguenti
 canoni:
 –
 
-1 EUR/capo per il paese di spedizione e 1 EUR/capo per il paese di
-destinazione, entro un minimo di 10 EUR ed un massimo di 100 EUR per
-E. Aipartita.
-fini del presente capitolo, s’intende per «partita» un quantitativo omogeneo
-di animali dello stesso tipo, scortati dal medesimo certificato o documento
-sanitario, convogliati con lo stesso mezzo di trasporto, spediti da un unico
-speditore, provenienti dallo stesso paese o dalla stessa regione
-d’esportazione ed aventi la medesima destinazione.
+1 EUR/capo per il Paese di spedizione e 1 EUR/capo per il Paese di destinazione, entro un minimo di 10 EUR ed un massimo di 100 EUR per partita.
 
-321
-
-322
-
-Ordinanza del 7 dicembre 1998
-sì
-concernente l’assicurazione della
-qualità e il controllo di qualità
-nell’economia lattiera (Ordinanza
-sulla qualità del latte, OQL),
-modificata da ultimo l’8 marzo
-2002 (RS 916.351.0)
-
-Ordinanza del 27 giugno 1995
-sì
-sulle epizoozie (OFE), modificata
-da ultimo il 17 ottobre 2001
-(RS 916.401), in particolare gli
-articoli 47, 61, 65, 101, 155, 163,
-169, 173, 177, 224 e 295
-
-Norme svizzere
-
-Equivalenza
-
-Norme CE
-
-Ordinanza del 7 dicembre 1998
-92/46/CEE
-concernente l’assicurazione della 92/118/CEE
-qualità e il controllo di qualità
-nell’economia lattiera (Ordinanza
-sulla qualità del latte, OQL),
-modificata da ultimo l’8 marzo
-2002 (RS 916.351.0)
-
-Ordinanza del 27 giugno 1995
-64/432/CEE
-sulle epizoozie (OFE), modificata 92/46/CEE
-da ultimo il 17 ottobre 2001
-92/118/CEE
-(RS 916.401), in particolare gli
-articoli 47, 61, 65, 101, 155, 163,
-169, 173, 177, 224 e 295
-
-Norme svizzere
-
-Condizioni commerciali
-
-Esportazioni dalla Svizzera verso la Comunità europea
-
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato (RU 2004 2255).
-
-92/46/CEE
-92/118/CEE
-
-Sanità pubblica
-
-52
-
-64/432/CEE
-92/46/CEE
-92/118/CEE
-
-Sanità animale
-– Bovini
-
-Norme CE
-
-Condizioni commerciali
-
-Esportazioni dalla Comunità europea verso la Svizzera
-
-Latte e prodotti lattiero-caseari della specie bovina non destinati al consumo umano
-
-Prodotti: Latte e prodotti lattiero-caseari della specie bovina destinati al consumo umano
-
-Capitolo I
-Settori in cui l’equivalenza è reciprocamente riconosciuta
-
-Prodotti animali
-
-0.916.026.81
-
-sì
-
-sì
-
-Equivalenza
-
-Appendice 652
-
-Agricoltura
-
-Norme CE
-
-Ordinanza del 13 aprile 1999
-concernente l’assicurazione della
-qualità nella trasformazione
-industriale del latte, modificata da
-ultimo il 20 dicembre 2002
-(RS 916.351.021.2)
-Ordinanza del 13 aprile 1999
-concernente l’assicurazione della
-qualità nella produzione lattiera,
-modificata da ultimo il 20 dicembre 2002 (RS 916.351.021.1)
-Ordinanza del 13 aprile 1999
-concernente l’assicurazione della
-qualità nella trasformazione
-artigianale del latte, modificata da
-ultimo il 20 dicembre 2002
-(RS 916.351.021.3)
-Ordinanza del 13 aprile 1999
-concernente l’assicurazione della
-qualità nella stagionatura e nel
-preimballaggio del formaggio,
-modificata da ultimo il 20 dicembre 2002 (RS 916.351.021.4)
-
-Ordinanza del 13 aprile 1999
-concernente l’assicurazione della
-qualità nella trasformazione
-industriale del latte, modificata da
-ultimo il 20 dicembre 2002
-(RS 916.351.021.2)
-Ordinanza del 13 aprile 1999
-concernente l’assicurazione della
-qualità nella produzione lattiera,
-modificata da ultimo il 20 dicembre 2002 (RS 916.351.021.1)
-Ordinanza del 13 aprile 1999
-concernente l’assicurazione della
-qualità nella trasformazione
-artigianale del latte, modificata da
-ultimo il 20 dicembre 2002
-(RS 916.351.021.3)
-Ordinanza del 13 aprile 1999
-concernente l’assicurazione della
-qualità nella stagionatura e nel
-preimballaggio del formaggio,
-modificata da ultimo il 20 dicembre 2002 (RS 916.351.021.4)
-
-Condizioni commerciali
-Norme CE
-
-Esportazioni dalla Svizzera verso la Comunità europea
-
-Norme svizzere
-
-Equivalenza
-
-Norme svizzere
-
-Condizioni commerciali
-
-Esportazioni dalla Comunità europea verso la Svizzera
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Equivalenza
-
-323
-
-0.916.026.81
-
-Ordinanza del
-3 febbraio 1993
-concernente
-l’eliminazione dei
-rifiuti di origine
-animale (OERA),
-modificata da ultimo
-il 20 novembre 2002
-(RS 916.441.22)
-Ordinanza del 20
-aprile 1988 concernente l’importazione,
-il transito e
-l’esportazione di
-animali e prodotti
-animali (OITE),
-modificata da ultimo
-il 16 ottobre 2002
-(RS 916.443.11), in
-particolare gli articoli 64a, 76 e 77 (riconoscimento delle
-imprese di esportazione, condizioni di
-esportazione dei
-rifiuti di origine
-animale)
-Nell’ambito della
-presente appendice e
-
-Regolamento (CE)
-n. 1774/2002 del
-Parlamento europeo e del Consiglio, del 3 ottobre
-2002, recante
-norme sanitarie
-relative ai sottoprodotti di origine
-animale non
-destinati al consumo umano
-(GU L 273 del
-10.10.2002,
-pag. 1), modificato
-da ultimo dal
-regolamento (CE)
-n. 808/2003 della
-Commissione, del
-12 maggio 2003,
-che modifica il
-regolamento (CE)
-n. 1774/2002 del
-Parlamento europeo e del Consiglio
-recante norme
-sanitarie relative ai
-sottoprodotti di
-origine animale
-non destinati al
+E. Ai fini del presente capitolo, s’intende per ‹partita› un quantitativo omogeneo di
+animali dello stesso tipo, scortati dal medesimo certificato o documento sanitario,
+convogliati con lo stesso mezzo di trasporto, spediti da un unico speditore, provenienti dallo stesso Paese o dalla stessa regione d’esportazione ed aventi la medesima
+destinazione.
 
 324
 
+325
+
+Ordinanza del 7 dicembre 1998 sull’assicurazione della
+qualità e il controllo di qualità nell’economia lattiera
+(Ordinanza sulla qualità del latte, OQL), modificata da ultimo
+l’8 marzo 2002 (RS 916.351.0)
+Ordinanza del DFE del 13 aprile 1999 concernente
+l’assicurazione della qualità nella produzione lattiera (RU
+1999 1930), modificata da ultimo il 20 dicembre 2002 (RU
+2003 343)
+Ordinanza del DFE del 13 aprile 1999 concernente
+l’assicurazione della qualità nella trasformazione industriale
+del latte, modificata da ultimo il 20 dicembre 2002
+(RS 916.351.021.2)
+
+Ordinanza del 27 giugno 1995 sulle epizoozie (OFE),
+modificata da ultimo il 23 giuno 2004 (RS 916.401),
+in particolare gli articoli 47, 61, 65, 101, 155, 163, 169, 173,
+177, 224 e 295
+
 Norme svizzere
 
-Norme CE
+Sì
 
-Condizioni commerciali
+Sì
 
-Esportazioni dalla Comunità europea verso la Svizzera
+Equivalenza
 
-Prodotti: Rifiuti di origine animale
+Appendice 653
 
 0.916.026.81
 
-sì
+Il latte e i prodotti lattiero-caseari della specie
+bovina destinati al consumo umano, oggetto di
+scambi tra gli Stati membri della Comunità e la
+Svizzera, devono essere accompagnati dai soli
+documenti d’accompagnamento commerciali
+previsti dal capitolo II della direttiva 92/46/CEE.
+In conformità con l’articolo 10 della direttiva
+92/46/CEE, la Svizzera compila l’elenco degli
+stabilimenti di trasformazione e degli stabilimenti
+di trattamento da essa riconosciuti e l’elenco dei
+centri di raccolta e di normalizzazione
+riconosciuti.
 
-Equivalenza
+Condizioni particolari
 
-Sono vietati gli
-scambi di materiali
-ad alto rischio. La
-questione sarà
-riesaminata
-nell’ambito del
-Comitato misto
-veterinario
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario del 9 dic. 2004 (RU 2006 675).
 
-Condizioni speciali
+92/46/CEE
 
-Ordinanza del
-3 febbraio 1993
-concernente
-l’eliminazione dei
-rifiuti di origine
-animale (OERA),
-modificata da ultimo
-il 20 novembre 2002
-(RS 916.441.22)
-Ordinanza del 20
-aprile 1988 concernente l’importazione,
-il transito e
-l’esportazione di
-animali e prodotti
-animali (OITE),
-modificata da ultimo
-il 16 ottobre 2002
-(RS 916.443.11), in
-particolare gli articoli 64a, 76 e 77 (riconoscimento delle
-imprese di esportazione, condizioni di
-esportazione dei
-rifiuti di origine
-animale)
-Nell’ambito della
-presente appendice e
+Sanità
+pubblica
 
-Norme svizzere
+53
 
-Condizioni commerciali
+64/432/CEE
+92/46/CEE
 
-Equivalenza
-
-Regolamento (CE) sì
-n. 1774/2002 del
-Parlamento europeo e del Consiglio, del
-3 ottobre 2002,
-recante norme
-sanitarie relative ai
-sottoprodotti di
-origine animale
-non destinati al
-consumo umano
-(GU L 273
-del 10.10.2002,
-pag. 1), modificato
-da ultimo dal
-regolamento (CE)
-n. 808/2003 della
-Commissione, del
-12 maggio 2003,
-che modifica il
-regolamento (CE)
-n. 1774/2002 del
-Parlamento europeo e del Consiglio
-recante norme
-sanitarie relative ai
-sottoprodotti di
-origine animale
-non destinati al
+Sanità
+animale
+– bovini
 
 Norme CE
 
-Esportazioni dalla Svizzera verso la Comunità europea
-
-Sono vietati gli
-scambi di materiali ad alto rischio.
-La questione sarà
-riesaminata
-nell’ambito del
-Comitato misto
-veterinario.
-
-Condizioni speciali
-
-Agricoltura
-
-Norme svizzere
-
-tenuto conto
-dell’evoluzione della
-legislazione comunitaria in materia, le
-autorità svizzere si
-impegnano a modificare la legislazione
-nazionale affinché
-vengano adottate
-norme equivalenti ai
-fini commerciali. Le
-autorità svizzere
-hanno messo a punto
-e sottoposto a consultazione un progetto di
-ordinanza che prevede una revisione
-radicale
-dell’ordinanza del
-3 febbraio 1993
-concernente
-l’eliminazione dei
-rifiuti di origine
-animale.
-
-Norme CE
-
-consumo umano
-(GU L 117 del
-13.5.2003, pag. 1)
-
 Condizioni commerciali
 
-Esportazioni dalla Comunità europea verso la Svizzera
+Esportazioni dalla Comunità europea verso la Svizzera e Esportazioni dalla Svizzera verso la Comunità europea
 
-Equivalenza
+Latte e prodotti lattiero-caseari della specie bovina destinati al consumo umano
+
+Capitolo 1
+Settori in cui l’equivalenza è reciprocamente riconosciuta
+
+Prodotti di origine animale
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Condizioni speciali
+326
+
+0.916.026.81
+
 Norme CE
 
-tenuto conto dell’evo- consumo umano
-luzione della legisla- (GU L 117 del
-zione comunitaria in 13.5.2003, pag. 1)
-materia, le autorità
-svizzere si impegnano a modificare la
-legislazione nazionale
-affinché vengano
-adottate norme
-equivalenti ai fini
-commerciali. Le
-autorità svizzere
-hanno messo a punto
-e sottoposto a consultazione un progetto di
-ordinanza che prevede una revisione
-radicale
-dell’ordinanza del
-3 febbraio 1993
-concernente
-l’eliminazione dei
-rifiuti di origine
-animale.
+Ordinanza del DFE del 13 aprile 1999 concernente
+l’assicurazione della qualità nella trasformazione artigianale
+del latte, modificata da ultimo il 20 dicembre 2002
+(RS 916.351.021.3)
+Ordinanza del DFE del 13 aprile 1999 concernente
+l’assicurazione della qualità nella stagionatura e nel
+preimballaggio del formaggio, modificata da ultimo il
+20 dicembre 2002 (RS 916.351.021.4)
 
 Norme svizzere
 
 Condizioni commerciali
 
-Esportazioni dalla Svizzera verso la Comunità europea
 Equivalenza
 
-325
+Esportazioni dalla Comunità europea verso la Svizzera e Esportazioni dalla Svizzera verso la Comunità europea
+Condizioni particolari
 
-Condizioni speciali
+Agricoltura
+
+Ordinanza del 1° marzo 1995 (RU 1995 1666)
+sull’igiene delle carni (OIgC), modificata da
+ultimo il 23 giugno 2004 (RU 2004 3079)
+Ordinanza del 27 giugno 1995 sulle epizoozie
+(OFE), modificata da ultimo il 23 giugno 2004
+(RS 916.401)
+Ordinanza del 20 aprile 1988 concernente
+l’importazione, il transito e l’esportazione di
+animali e prodotti animali (OITE), modificata
+da ultimo il 23 giugno 2004 (RS 916.443.11),
+in particolare gli articoli 51, 64a, 76 e 77
+(riconoscimento come stabilimento di
+esportazione, condizioni di importazione e di
+esportazione dei sottoprodotti animali)
+Ordinanza del 23 giugno 2004 concernente
+l’eliminazione dei sottoprodotti di origine
+animale (OESPA) (RS 916.441.22)
+
+Regolamento (CE) n. 1774/2002 del
+Parlamento europeo e del Consiglio, del
+3 ottobre 2002, recante norme sanitarie relative
+ai sottoprodotti di origine animale non destinati
+al consumo umano (GU L 273 del 10.10.2002,
+pag. 1), modificato da ultimo dal regolamento
+(CE) n. 780/2004 della Commissione, del
+26 aprile 2004, recante misure transitorie a
+norma del regolamento (CE) n. 1774/2002 del
+Parlamento europeo e del Consiglio, relative
+all’importazione e al transito di alcuni prodotti
+provenienti da alcuni Paesi terzi (GU L 123 del
+27.4.2004, pag. 64)
+
+327
+
+Norme svizzere
+
+Norme CE
+
+Condizioni commerciali
+
+Esportazioni dalla Comunità europea verso la Svizzera e Esportazioni dalla Svizzera verso la Comunità europea
+
+Sì
+
+Equivalenza
+
+Sottoprodotti di origine animale non destinati al consumo umano,
+ivi compresi latte e prodotti lattiero-caseari della specie bovina non destinati al consumo umano
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+Per le sue importazioni, la Svizzera applica le
+stesse disposizioni di cui agli allegati VII,
+VIII, X (certificati) e XI (paesi), conformemente all’articolo 29 del regolamento (CE)
+n. 1774/2002.
+È proibito lo scambio di materiali delle
+categorie 1 e 2, salvo talune applicazioni
+tecniche previste dal regolamento (CE)
+n. 1774/2002 (misure transitorie fissate dal
+regolamento (CE) n. 878/2004 della
+Commissione).
+I materiali della categoria 3, oggetto di scambi
+commerciali tra gli Stati membri della
+Comunità e la Svizzera devono essere
+accompagnati dai documenti commerciali e
+certificati sanitari previsti dal capitolo III
+dell’allegato II, conformemente agli articoli 7 e
+8 del regolamento (CE) n. 1774/2002.
+In conformità con il capitolo III del
+regolamento (CE) n. 1774/2002, la Svizzera
+compila l’elenco degli stabilimenti
+corrispondenti.
+
+Condizioni particolari
 
 0.916.026.81
 
@@ -23145,7 +22517,7 @@ I. Esportazioni dalla Comunità verso la Svizzera
 Queste esportazioni saranno effettuate alle condizioni previste per gli scambi intracomunitari. Tuttavia, in tutti i casi, le autorità competenti rilasceranno un certificato
 attestante il rispetto di tali condizioni, il quale accompagnerà ciascuna partita di
 merci.
-I modelli di certificato verranno discussi, se del caso, nell’ambito del Comitato
+Ove necessario, i modelli di certificato verranno discussi nell’ambito del Comitato
 misto veterinario.
 
 II. Esportazioni dalla Svizzera verso la Comunità
@@ -23157,12 +22529,12 @@ uso.
 
 Capitolo III
 Passaggio di un settore del capitolo II al capitolo I
-Non appena la Svizzera avrà adottato una normativa che essa riterrà equivalente a
+Non appena la Svizzera avrà adottato una normativa a suo avviso equivalente a
 quella comunitaria, la questione sarà sottoposta al Comitato misto veterinario. Il
 capitolo I della presente appendice verrà completato quanto prima possibile alla luce
 dei risultati dell’esame effettuato.
 
-326
+328
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23206,7 +22578,7 @@ certificati sanitari attestanti il rispetto delle norme e delle condizioni veter
 la Commissione europea è competente per il coordinamento generale, le
 ispezioni e la supervisione dei sistemi d’ispezione, nonché l’azione legislativa finalizzata all’applicazione uniforme delle norme e delle condizioni veterinarie nell’ambito del mercato unico europeo.
 
-327
+329
 
 0.916.026.81
 
@@ -23217,7 +22589,7 @@ Appendice 8
 Adeguamento alle condizioni regionali
 Nessuno
 
-328
+330
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23229,18 +22601,29 @@ Ai fini della presente appendice, per «verifica» si intende il controllo dell�
 1
 
 Principi generali
-1.1 Le verifiche vengono effettuate in collaborazione tra la Parte incaricata di
+
+1.1
+
+Le verifiche vengono effettuate in collaborazione tra la Parte incaricata di
 effettuare la verifica (in appresso denominata «verificatore») e la Parte verificata (in appresso denominata «verificato»), secondo le disposizioni della
 presente appendice. Possono essere condotte ispezioni presso stabilimenti o
 impianti, se giudicate necessarie.
-1.2 Le verifiche sono intese ad appurare l’efficienza dell’autorità incaricata del
-controllo, più che a respingere partite di prodotti o stabilimenti. Se una verifica rivela l’esistenza di gravi rischi per la salute degli uomini o degli animali, il verificato è tenuto a prendere provvedimenti immediati per ovviare a tale emergenza. La procedura può comprendere l’esame della normativa
-pertinente, delle modalità di applicazione, dei risultati finali, del grado di
-conformità e delle misure correttive applicate.
-1.3 La frequenza delle verifiche dipende dall’operato stesso. Se quest’ultimo è
+
+1.2
+
+Le verifiche sono intese ad appurare l’efficienza dell’autorità incaricata del
+controllo, più che a respingere partite di prodotti o stabilimenti. Se una verifica rivela l’esistenza di gravi rischi per la salute degli uomini o degli animali, il verificato è tenuto a prendere provvedimenti immediati per ovviare a
+tale emergenza. La procedura può comprendere l’esame della normativa pertinente, delle modalità di applicazione, dei risultati finali, del grado di conformità e delle misure correttive applicate.
+
+1.3
+
+La frequenza delle verifiche dipende dall’operato stesso. Se quest’ultimo è
 mediocre, le ispezioni saranno più frequenti. Il verificato deve correggere le
 prestazioni insoddisfacenti finché il verificatore non si ritenga soddisfatto.
-1.4 Le verifiche e le conseguenti decisioni devono essere improntate a chiarezza
+
+1.4
+
+Le verifiche e le conseguenti decisioni devono essere improntate a chiarezza
 e coerenza.
 
 2
@@ -23249,30 +22632,55 @@ Principi applicabili al verificatore
 Il responsabile della verifica elabora un piano, di preferenza in conformità
 con le norme internazionalmente riconosciute, comprendente i seguenti
 elementi:
-2.1 l’oggetto, il campo di applicazione e la portata della verifica;
-2.2 la data e il luogo della verifica, corredati di un calendario sino alla fine dei
+
+2.1
+
+l’oggetto, il campo di applicazione e la portata della verifica;
+
+2.2
+
+la data e il luogo della verifica, corredati di un calendario sino alla fine dei
 lavori, compresa la relazione conclusiva;
-2.3 la o le lingue in cui verrà eseguita la verifica e redatta la relazione;
-2.4 l’identità dei verificatori e, se si tratta di un gruppo, del capogruppo; in caso
+
+2.3
+
+la o le lingue in cui verrà eseguita la verifica e redatta la relazione;
+
+2.4
+
+l’identità dei verificatori e, se si tratta di un gruppo, del capogruppo; in caso
 di verifica di sistemi o programmi specializzati, occorrono periti qualificati;
-2.5 un piano delle riunioni da tenersi con funzionari e degli eventuali sopralluoghi presso stabilimenti o impianti; non è necessario indicare in anticipo i
+
+2.5
+
+un piano delle riunioni da tenersi con funzionari e degli eventuali sopralluoghi presso stabilimenti o impianti; non è necessario indicare in anticipo i
 nomi degli stabilimenti o delle sedi da visitare;
-2.6 fatte salve le disposizioni in materia di libertà d’informazione, il verificatore
+
+2.6
+
+fatte salve le disposizioni in materia di libertà d’informazione, il verificatore
 è tenuto a rispettare la riservatezza delle informazioni commerciali e ad evitare conflitti d’interessi;
-329
+
+2.7
+
+il rispetto delle norme in materia di igiene e sicurezza professionali e dei
+diritti dell’operatore.
+331
 
 0.916.026.81
 
 Agricoltura
 
-2.7 il rispetto delle norme in materia di igiene e sicurezza professionali e dei diritti dell’operatore.
 Questo piano viene riesaminato in via preliminare con rappresentanti del
 soggetto verificato.
 3
 
 Principi applicabili al verificato
 I seguenti principi si applicano alle iniziative prese dal verificato per agevolare la verifica.
-3.1 Il verificato deve collaborare pienamente con il verificatore e designare a
+
+3.1
+
+Il verificato deve collaborare pienamente con il verificatore e designare a
 questo scopo il personale competente. Questa collaborazione comprende, tra
 l’altro:
 – accesso all’insieme della normativa pertinente;
@@ -23280,7 +22688,10 @@ l’altro:
 – accesso alle relazioni attinenti a verifiche e ispezioni;
 – documentazione su azioni correttive e sanzioni;
 – accesso agli stabilimenti.
-3.2 Il verificato deve mettere in atto un programma documentato per dimostrare
+
+3.2
+
+Il verificato deve mettere in atto un programma documentato per dimostrare
 a terzi l’osservanza regolare e uniforme delle norme.
 
 4
@@ -23313,15 +22724,15 @@ del rischio, tenendo particolarmente conto di fattori quali il tipo di animali o
 di prodotti, i precedenti in materia di conformità con i requisiti prescritti
 dall’industria alimentare o dal paese esportatore, il volume della produzione,
 delle importazioni e delle esportazioni della merce in questione, i mutamenti
+di carattere infrastrutturale e la fisionomia dei sistemi nazionali d’ispezione
+e di certificazione.
 
-330
+332
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-di carattere infrastrutturale e la fisionomia dei sistemi nazionali d’ispezione
-e di certificazione.
 4.3.2
 
 Nell’ambito dei sopralluoghi, possono essere visitati impianti di produzione
@@ -23344,7 +22755,8 @@ uniformi, trasparenti ed efficaci le procedure di verifica. I documenti di
 lavoro possono includere liste di controllo degli elementi da verificare, tra
 cui:
 – testi normativi;
-– struttura e operato dei servizi incaricati dell’ispezione e della certificazione;
+– struttura e operato dei servizi incaricati dell’ispezione e della
+certificazione;
 – caratteristiche dello stabilimento e modalità operative;
 – statistiche sanitarie, piani di campionamento e risultati;
 – provvedimenti e procedure di applicazione;
@@ -23360,24 +22772,18 @@ conciso, affinché le conclusioni della verifica siano comprensibili a tutti.
 Il verificato elabora un piano operativo per la correzione delle eventuali
 carenze riscontrate, possibilmente con un calendario di esecuzione indicativo.
 
-331
-
-0.916.026.81
-
 7
-
-Agricoltura
 
 Relazione
 Il verificatore trasmette quanto prima possibile al verificato la bozza di
 relazione sulla verifica. Il verificato formula le proprie osservazioni entro un
 termine di un mese. Queste vengono inserite nella relazione definitiva.
 
-332
+333
 
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Agricoltura
 
 Appendice 10
 
@@ -23393,7 +22799,7 @@ Tasso
 – latte e prodotti lattiero-caseari
 – rifiuti animali
 
-100%
+100 %
 1%
 1%
 
@@ -23406,7 +22812,7 @@ Tasso
 2. Controlli materiali
 
 100%
-massimo 10%
+massimo 10 %
 
 C. Misure specifiche
 1.
@@ -23414,7 +22820,8 @@ C. Misure specifiche
 Le Parti prendono atto dell’Allegato 3 della raccomandazione n. 1/94 della
 Commissione mista CE-Svizzera, relativa all’agevolazione di taluni controlli
 e formalità veterinarie per gli animali vivi e i prodotti di origine animale. La
-questione sarà riesaminata nel più breve tempo nell’ambito del Comitato misto veterinario.
+questione sarà riesaminata nel più breve tempo nell’ambito del Comitato
+misto veterinario.
 
 2.
 
@@ -23433,29 +22840,26 @@ i seguenti canoni:
 
 Per i settori diversi da quelli contemplati al punto 1, sono riscossi i seguenti
 canoni:
-3,5 EUR/t, entro un minimo di 30 EUR ed un massimo di 350 EUR per
-partita.
+3,5 EUR/t, entro un minimo di 30 EUR ed un massimo di 350 EUR per partita.
 
 Le disposizioni della presente rubrica saranno riesaminate nell’ambito del Comitato
 misto veterinario un anno dopo l’entrata in vigore del presente Allegato.
 
-333
+334
+
+Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
-
-Appendice 1153
+Appendice 1154
 
 Punti di contatto
-– Per la Comunità europea
+Per la Comunità europea
 Direttore
-Sicurezza alimentare; sanità dei vegetali, sanità e benessere degli animali, questioni internazionali
-Direzione generale «Salute e tutela dei consumatori» (DG SANCO)
+Sicurezza alimentare; fitosanitaria, sanità e benessere degli animali, questioni internazionali
+Direzione generale ‹Salute e tutela dei consumatori› (DG SANCO)
 Commissione europea
-Rue Froissart, 101
+Rue Froissart 101
 B-1049 Bruxelles
-Belgio
 Altri contatti importanti:
 Direttore
 Ufficio alimentare e veterinario
@@ -23463,41 +22867,30 @@ Grange
 Irlanda
 Capo Unità
 Questioni internazionali in materia alimentare, veterinaria e fitosanitaria
-Direzione generale «Salute e tutela dei consumatori» (DG SANCO)
+Direzione generale ‹Salute e tutela dei consumatori› (DG SANCO)
 Commissione europea
-Rue Froissart, 101
+Rue Froissart 101
 B-1049 Bruxelles
-Belgio
-– Per la Svizzera
+Per la Svizzera:
 Ufficio federale di veterinaria
 CH-3003 Berna
-Svizzera
-Telefono: 41 (0)31 323 85 01/02
-Telefax: 41 (0)31 324 82 56
+Telefono: (41-31) 323 85 01/02
+Fax: (41-31) 324 82 56
 Altri contatti importanti:
 Ufficio federale della sanità pubblica
 Unità principale sicurezza delle derrate alimentari
 CH-3003 Berna
-Svizzera
-Telefono: 41 (0)31 322 95 55
-Telefax: 41 (0)31 322 95 74
-53
-
-334
-
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
-(RU 2004 2255).
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-Centrale del Servizio d’ispezione e di consulenza per l’economia lattiera
+Telefono: (41-31) 322 95 55
+Fax: (41-31) 322 95 74
+Centrale del Servizio d’ispezione e di consultazione del settore lattiero-caseario
 Schwarzenburgstrasse 161
 CH-3097 Liebefeld-Berna
-Svizzera
-Telefono: 41 (0)31 323 81 03
-Telefax: 41 (0)31 323 82 27
+Telefono: (41-31) 323 81 03
+Fax: (41-31) 323 82 27
+54
+
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
+del 9 dic. 2004 (RU 2006 675).
 
 335
 
@@ -23550,9 +22943,12 @@ Dichiarazione della Svizzera relativa alla denominazione del pollame in riferime
 ai metodi di allevamento
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove.
-Per la Confederazione Svizzera:
 
-Per la Comunità europea:
+Per la
+Confederazione Svizzera:
+
+Per la
+Comunità europea:
 
 Pascal Couchepin
 Joseph Deiss
@@ -23665,7 +23061,7 @@ Vegetali destinati all’impianto, escluse le sementi
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.54
+Prunus L.55
 1.2
 
 Parti di vegetali diverse dai frutti e dalle sementi, contenenti polline
@@ -23693,7 +23089,7 @@ Vegetali, esclusi frutti e sementi
 
 Vitis L.
 
-54
+55
 
 340
 
@@ -23701,18 +23097,19 @@ Fatte salve le disposizioni speciali progettate per la lotta contro il virus del
 
 Commercio di prodotti agricoli - Acc. con la CE
 
+0.916.026.81
+
 2
-si
+
+Vegetali, prodotti vegetali e altri oggetti ottenuti da produttori
+autorizzati a vendere ai professionisti della produzione vegetale,
+diversi dai vegetali, prodotti vegetali e altri oggetti preparati e pronti
+per la vendita al consumatore finale, per i quali le Parti,
+o gli organismi ufficiali competenti delle Parti, garantiscono che la loro
+produzione è nettamente separata da quella di altri prodotti
 
 2.1
 
-0.916.026.81
-
-Vegetali, prodotti vegetali e altri oggetti ottenuti da produttori
-autorizzati a vendere ai professionisti della produzione vegetale, diverdai vegetali, prodotti vegetali e altri oggetti preparati e pronti per la
-vendita al consumatore finale, per i quali le Parti, o gli organismi
-ufficiali competenti delle Parti, garantiscono che la loro produzione è
-nettamente separata da quella di altri prodotti
 Vegetali, escluse le sementi
 
 Abies spp.
@@ -23886,13 +23283,13 @@ Annona L.
 Cydonia Mill.
 Diospyros L.
 Malus Mill.
-Mangifera L.
 343
 
 0.916.026.81
 
 Agricoltura
 
+Mangifera L.
 Passiflora L.
 Prunus L.
 Psidium L.
@@ -24013,8 +23410,7 @@ Terra e mezzo di coltura
 a)
 
 terra e mezzo di coltura in quanto tale, costituito in tutto o in parte di terra o
-di materie organiche quali parti di vegetali, humus contenente torba o
-cortecce, diverso da quello costituito interamente di torba;
+di materie organiche quali parti di vegetali, humus contenente torba o cortecce, diverso da quello costituito interamente di torba;
 
 b)
 
@@ -24102,7 +23498,8 @@ Commercio di prodotti agricoli - Acc. con la CE
 –
 
 Decisione 93/360/CEE della Commissione, del 28 maggio 1993, che autorizza gli Stati membri a derogare a talune norme della direttiva 77/93/CEE
-del Consiglio per quanto riguarda il legname di Thuja L. originario del Canada
+del Consiglio per quanto riguarda il legname di Thuja L. originario del
+Canada
 
 –
 
@@ -24114,13 +23511,16 @@ di accertamento da utilizzare per il legname sottoposto a trattamento termico
 
 –
 
-Decisione 93/422/CEE della Commissione, del 22 giugno 1993, che autorizza gli Stati membri a derogare a determinate disposizioni della direttiva 77/93/CEE del Consiglio per quanto riguarda il legname di conifere essiccato in forno (kiln dried) originario del Canada, e che stabilisce le
-caratteristiche del sistema di accertamento da utilizzare per il legname essiccato in forno (kiln dried)
+Decisione 93/422/CEE della Commissione, del 22 giugno 1993, che autorizza gli Stati membri a derogare a determinate disposizioni della direttiva 77/93/CEE del Consiglio per quanto riguarda il legname di conifere
+essiccato in forno (kiln dried) originario del Canada, e che stabilisce le caratteristiche del sistema di accertamento da utilizzare per il legname essiccato
+in forno (kiln dried)
 
 –
 
-Decisione 93/423/CEE della Commissione, del 22 giugno 1993, che autorizza gli Stati membri a derogare a determinate disposizioni della direttiva 77/93/CEE del Consiglio per quanto riguarda il legname di conifere essiccato in forno (kiln dried) originario degli Stati Uniti d’America, e che
-stabilisce le caratteristiche del sistema di accertamento da utilizzare per il legname essiccato in forno (kiln dried)-
+Decisione 93/423/CEE della Commissione, del 22 giugno 1993, che autorizza gli Stati membri a derogare a determinate disposizioni della direttiva 77/93/CEE del Consiglio per quanto riguarda il legname di conifere
+essiccato in forno (kiln dried) originario degli Stati Uniti d’America, e che
+stabilisce le caratteristiche del sistema di accertamento da utilizzare per il
+legname essiccato in forno (kiln dried)-
 
 –
 
@@ -24141,7 +23541,8 @@ essa
 –
 
 Decisione 93/452/CEE della Commissione, del 15 luglio 1993, che autorizza
-gli Stati membri a prevedere deroghe a determinate disposizioni della direttiva 77/93/CEE del Consiglio per quanto riguarda i vegetali di Chamaecyparis Spach, Juniperus L. e Pinus L. originari del Giappone, modificata da ultimo dalla decisione 96/711/CE della Commissione del 27 novembre 1996
+gli Stati membri a prevedere deroghe a determinate disposizioni della direttiva 77/93/CEE del Consiglio per quanto riguarda i vegetali di Chamaecyparis Spach, Juniperus L. e Pinus L. originari del Giappone, modificata da
+ultimo dalla decisione 96/711/CE della Commissione del 27 novembre 1996
 
 –
 
@@ -24163,7 +23564,8 @@ Agricoltura
 –
 
 Direttiva 95/44/CE della Commissione, del 26 luglio 1995, che stabilisce le
-condizioni alle quali taluni organismi nocivi, vegetali, prodotti vegetali e altri prodotti elencati negli allegati I, II, III, IV e V della direttiva 77/93/CEE
+condizioni alle quali taluni organismi nocivi, vegetali, prodotti vegetali e
+altri prodotti elencati negli allegati I, II, III, IV e V della direttiva 77/93/CEE
 del Consiglio possono essere introdotti o trasferiti da un luogo all’altro nella
 Comunità o in talune sue zone protette per prove o scopi scientifici e per
 lavori di selezione varietale, modificata da ultimo dalla direttiva 97/46/CE
@@ -24172,7 +23574,8 @@ della Commissione del 25 luglio 1997
 –
 
 Decisione 95/506/CE della Commissione, del 24 novembre 1995, che autorizza gli Stati membri ad adottare, a titolo provvisorio, misure supplementari
-contro la propagazione dello Pseudomonas solanacearum (Smith) Smith relativamente al Regno dei Paesi Bassi, modificata da ultimo dalla decisione 97/649/CE della Commissione del 26 settembre 1997
+contro la propagazione dello Pseudomonas solanacearum (Smith) Smith
+relativamente al Regno dei Paesi Bassi, modificata da ultimo dalla decisione 97/649/CE della Commissione del 26 settembre 1997
 
 –
 
@@ -24213,7 +23616,7 @@ Organismi ufficiali incaricati di rilasciare il passaporto fitosanitario
 Comunità europea
 Ministère des Classes moyennes et de l’Agriculture
 Service de la Qualité et de la Protection des végétaux
-WTC 3 - 6ème étage
+WTC 3–6ème étage
 Boulevard Simon Bolivar 30
 B - 1210 Bruxelles
 Tél.: +32-2-2083704
@@ -24350,7 +23753,9 @@ nella Comunità
 –
 
 Direttiva 93/110/CE della Commissione, del 9 dicembre 1993, recante modifica di alcuni allegati della direttiva 77/93/CEE del Consiglio concernente le
-misure di protezione contro l’introduzione nella Comunità di organismi nocivi ai vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità
+misure di protezione contro l’introduzione nella Comunità di organismi
+nocivi ai vegetali o ai prodotti vegetali e contro la loro diffusione nella
+Comunità
 
 –
 
@@ -24384,19 +23789,19 @@ alcuni allegati della direttiva 77/93/CEE del Consiglio concernenti le misure
 di protezione contro l’introduzione nella Comunità di organismi nocivi ai
 vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità
 
-–
-
-Direttiva 96/14/CE della Commissione, del 12 marzo 1996, che modifica
-alcuni allegati della direttiva 77/93/CEE del Consiglio concernenti le misure
-
 352
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
+–
+
+Direttiva 96/14/CE della Commissione, del 12 marzo 1996, che modifica
+alcuni allegati della direttiva 77/93/CEE del Consiglio concernenti le misure
 di protezione contro l’introduzione nella Comunità di organismi nocivi ai
 vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità
+
 –
 
 Direttiva 96/15/CE della Commissione, del 14 marzo 1996, recante modifica
@@ -24443,14 +23848,13 @@ relative alla definizione, designazione e presentazione delle bevande spiritose 
 bevande aromatizzate a base di vino.
 Non appena la Svizzera avrà adottato disposizioni legislative giudicate da entrambe
 le Parti equivalenti alla normativa comunitaria, la Comunità europea e la Svizzera
-avvieranno le procedure relative all’inserimento nell’accordo agricolo di un allegato
-
 353
 
 0.916.026.81
 
 Agricoltura
 
+avvieranno le procedure relative all’inserimento nell’accordo agricolo di un allegato
 concernente il reciproco riconoscimento delle rispettive legislazioni in materia di
 bevande spiritose e di bevande aromatizzate a base di vino.
 
@@ -24485,13 +23889,15 @@ Dichiarazione comune in merito a futuri negoziati supplementari
 La Comunità europea e la Confederazione Svizzera dichiarano che intendono avviare negoziati per la conclusione di accordi nei settori di comune interesse quali
 l’aggiornamento del protocollo n. 2 dell’accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
-gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
-rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
+
 354
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
+
+gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
+rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
 
 Dichiarazione della Comunità europea concernente le preparazioni
 denominate «fondute»
@@ -24523,6 +23929,12 @@ svizzero.
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
 esperti:
+355
+
+0.916.026.81
+
+Agricoltura
+
 –
 
 Comitati dei programmi per la ricerca, compreso il Comitato per la ricerca
@@ -24531,11 +23943,6 @@ scientifica e tecnica (CREST);
 –
 
 Commissione amministrativa per la sicurezza sociale dei lavoratori migranti;
-355
-
-0.916.026.81
-
-Agricoltura
 
 –
 
@@ -24550,9 +23957,9 @@ I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei
 presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo
 applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in
-conformità dell’articolo 100 dell’Accordo SEE55.
+conformità dell’articolo 100 dell’Accordo SEE56.
 
-55
+56
 
 356
 
