@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/28_28_28"
 title: "Loi du 7 octobre 1983 sur l'encouragement de la recherche et de l'innovation (LERI)"
 short: "LERI"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20040101-fr-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20040301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la recherche
 420.1
 
 (Loi sur la recherche, LR)
-du 7 octobre 1983 (Etat le 9 décembre 2003)
+du 7 octobre 1983 (Etat le 5 octobre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 27 et 27sexies de la constitution fédérale1;2
+vu les art. 27 et 27sexies de la constitution1,2
 vu le message du Conseil fédéral du 18 novembre 19813,
 arrête:
 
@@ -71,8 +71,7 @@ d.
 
 RO 1984 28
 1
-[RS 1 3; RO 1973 1051, 1985 1648]. Aux dispositions mentionnées correspondent
-actuellement les art. 63 et 64 de la cst. du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1973 1051, 1985 1648]. Aux dispositions mentionnées correspondent actuellement les art. 63 et 64 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
 (RO 2000 1858 1860; FF 1999 271).
@@ -157,10 +156,12 @@ Art. 5a
 1 Le Conseil suisse de la science et de la technologie est l’organe consultatif du Con-
 
 seil fédéral pour toutes les questions relevant de la politique de la science, de la recherche et de la technologie.
+
 2 Il réunit et vérifie les éléments servant à orienter la politique suisse de la science, de
 
 la recherche et de la technologie, élabore des conceptions générales à l’attention du
 Conseil fédéral et lui propose des mesures pour leur mise en œuvre.
+
 3 De sa propre initiative ou sur mandat du Conseil fédéral, du Département fédéral de
 
 l’intérieur ou du Département fédéral de l’économie, il se prononce sur des projets
@@ -169,6 +170,7 @@ de la technologie.
 4 Il mène en outre des études prospectives visant à évaluer les conséquences des
 
 choix technologiques.
+
 5 Le Conseil fédéral nomme les membres du Conseil suisse de la science et de la
 
 technologie et en désigne le président. Le Conseil suisse de la science et de la technologie se donne un règlement d’organisation et de gestion, soumis à l’approbation
@@ -223,9 +225,14 @@ Science et recherche
 2 Le Conseil fédéral peut charger le Fonds national suisse d’exécuter des program-
 
 mes de recherche d’intérêt national (programmes nationaux de recherche) et de soutenir des pôles de recherche nationaux.7
+
 3 Le Conseil fédéral peut encourager le débat public sur le rôle et les finalités de la
 
 science et de la technologie dans la société en soutenant financièrement des institutions visant ces buts. Le Conseil fédéral fixe les contributions et règle la procédure.8
+4 Le Conseil fédéral peut encourager la valorisation du savoir ainsi que le transfert de
+savoir et de technologie en concluant des conventions de prestations avec des tiers. Il
+fixe les critères de calcul des contributions et règle la procédure.9
+
 Art. 7
 
 Tâches des institutions chargées d’encourager la recherche
@@ -234,9 +241,8 @@ Tâches des institutions chargées d’encourager la recherche
 
 est judicieux de confier à des scientifiques et qui ne visent pas directement à des buts
 commerciaux.
-2 Elles encouragent la recherche conformément à leurs statuts et règlements, qui doi-
 
-vent être approuvés par le Conseil fédéral lorsqu’ils règlent des tâches pour lesquelles des moyens de la Confédération sont utilisés.
+2 Elles encouragent la recherche conformément à leurs statuts et règlements, qui doivent être approuvés par le Conseil fédéral lorsqu’ils règlent des tâches pour lesquelles des moyens de la Confédération sont utilisés.
 
 Section 2
 Subventionnement des institutions chargées d’encourager la recherche
@@ -285,22 +291,19 @@ g.
 
 élaborer les bases pour sa politique de la recherche;
 
-h.9
-
-soutenir des pôles de recherche nationaux.
-
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
 (RO 2000 1858 1860; FF 1999 271).
 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
 (RO 2000 1858 1860; FF 1999 271).
-Introduite par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858 1860; FF 1999 271).
+Introduit par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004
+(RO 2004 4261; FF 2003 2067).
 
 Loi sur la recherche
 
-Art. 9
-
 420.1
+
+h.10 soutenir des pôles de recherche nationaux.
+Art. 9
 
 Institutions scientifiques
 
@@ -341,9 +344,10 @@ Financement et allocation des subventions
 1 L’Assemblée fédérale fixe le montant maximum des subventions pour plusieurs an-
 
 nées par arrêté fédéral simple.
-2 Les crédits inscrits au budget de la Confédération sont libérés compte tenu des
 
+2 Les crédits inscrits au budget de la Confédération sont libérés compte tenu des
 plans de répartition présentés par les institutions.
+
 Art. 11
 
 Restitution
@@ -352,13 +356,28 @@ Restitution
 
 des s’ils ont été versés à tort ou si leur bénéficiaire, malgré un avertissement, n’a pas
 rempli les obligations qui lui ont été imposées.
+
 2 La créance en restitution se prescrit par un an à compter du jour où le bailleur de
 
 fonds en a eu connaissance et, dans tous les cas, par cinq ans à compter du jour où
 cette créance a pris naissance.
-3 ...10
+3 ...11
 
+10
+11
+
+Introduite par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858 1860; FF 1999 271).
+Abrogé par le ch. 4 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
+peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances
+(RS 173.51).
+
+5
+
+420.1
 Art. 12
+
+Science et recherche
 
 Remboursement
 
@@ -367,24 +386,11 @@ Remboursement
 sont exploités commercialement, les institutions chargées d’encourager la recherche
 peuvent exiger le remboursement des subsides versés, au prorata des gains réalisés,
 ainsi qu’une équitable participation au bénéfice.
-
-10
-
-Abrogé par le ch. 4 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances
-(RS 173.51).
-
-5
-
-420.1
-
-Science et recherche
-
 2 Les institutions doivent affecter les sommes ainsi obtenues aux tâches que la Con-
 
 fédération leur a confiées. Elles doivent fournir des informations à ce sujet dans leur
 rapport annuel.
-3 ...11
+3 ...12
 
 Art. 13
 
@@ -392,8 +398,8 @@ Procédure et voies de recours
 
 1 Les institutions chargées d’encourager la recherche fixent la procédure régissant les
 
-décisions relatives aux subsides.12 Cette procédure doit répondre aux exigences des
-articles 10 et 26 à 38 de la loi fédérale sur la procédure administrative13.
+décisions relatives aux subsides.13 Cette procédure doit répondre aux exigences des
+art. 10 et 26 à 38 de la loi fédérale sur la procédure administrative14.
 2 Les décisions prises par les institutions en vertu de la présente loi peuvent être dé-
 
 férées à la Commission de recours en matière d’encouragement de la recherche.
@@ -413,7 +419,7 @@ pour constatation inexacte ou incomplète des faits pertinents.
 au recourant qu’avec leur accord.
 5 Pour le reste, la loi fédérale du 20 décembre 1968 sur la procédure administrative et
 
-la loi fédérale d’organisation judiciaire du 16 décembre 194314 s’appliquent à la
+la loi fédérale d’organisation judiciaire du 16 décembre 194315 s’appliquent à la
 procédure de recours.
 Art. 14
 
@@ -423,16 +429,11 @@ Commission de recours en matière d’encouragement de la recherche
 
 de la recherche. Elle est composée d’un président et d’un vice-président ayant exercé
 la fonction de juge, ainsi que de treize experts.
-2 Le Conseil fédéral règle l’organisation de la commission et, après avoir consulté les
-
-institutions chargées d’encourager la recherche, nomme le président, le vice-président, ainsi que les autres membres, pour une période de quatre ans.
-3 ...15
-
-11
 
 12
 
 13
+
 14
 15
 
@@ -446,12 +447,15 @@ décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédé
 en vigueur depuis le 1er janv. 1994 (RS 173.51).
 RS 172.021
 RS 173.110
-Abrogé par le ch. 9 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
 
 Loi sur la recherche
 
 420.1
+
+2 Le Conseil fédéral règle l’organisation de la commission et, après avoir consulté les
+
+institutions chargées d’encourager la recherche, nomme le président, le vice-président, ainsi que les autres membres, pour une période de quatre ans.
+3 ...16
 
 Section 3
 Subventions directes et autres formes d’appui
@@ -463,7 +467,7 @@ Principe
 1 Dans la mesure où elle exécute ou encourage des recherches, l’administration fédé-
 
 rale se conforme à la présente loi et aux lois spéciales dont l’exécution lui incombe
-(art. 6, 1er al., let. d).
+(art. 6, al. 1, let. d).
 2 Ce faisant, elle prend en considération les hautes écoles et leurs installations de re-
 
 cherche.
@@ -474,8 +478,9 @@ Compétences
 1 L’Assemblée fédérale peut, par voie d’ordonnance, prendre en charge entièrement
 
 ou partiellement des établissements de recherche ou en créer. Elles suppriment ces
-établissements lorsqu’ils ne répondent plus à un besoin.16
+établissements lorsqu’ils ne répondent plus à un besoin.17
 2 Le Conseil fédéral veille à ce que ces établissements de recherche soient groupés
+
 administrativement et organisés de manière rationnelle, et à ce que leur domaine
 d’activité soit adapté aux circonstances.
 3 Il peut, dans les limites des crédits ouverts:
@@ -496,28 +501,32 @@ allouer des subventions à des établissements de recherche et à d’autres org
 
 4 Les organes de recherche et la Conférence universitaire suisse seront préalablement
 
-consultés lorsque les mesures prises en vertu des 1er, 2e et 3e alinéas touchent des tâches qui leur incombent.
-5 Pour l’accomplissement de tâches d’intérêt public, les départements peuvent attribuer des mandats de recherche ou participer aux dépenses qu’entraîne l’exécution de
-projets de recherche.
-6 Les règles de compétence fixées par les lois spéciales sont réservées.
-7 Le Conseil fédéral peut déléguer à un département les compétences citées aux al. 2,
-
-3b et 3c.17
+consultés lorsque les mesures prises en vertu des al. 1, 2 et 3 touchent des tâches qui
+leur incombent.
 16
-
 17
 
-Nouvelle teneur selon l'art. 40 al. 2 ch. 2 de la loi du 4 oct. 1991 sur les EPF
+Abrogé par le ch. 9 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
+procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
+Nouvelle teneur selon l’art. 40 al. 2 ch. 2 de la loi du 4 oct. 1991 sur les EPF
 (RS 414.110) dans la teneur de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265 4277; FF 2002 3251).
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858 1860; FF 1999 271).
 
 7
 
 420.1
 
 Science et recherche
+
+5 Pour l’accomplissement de tâches d’intérêt public, les départements peuvent attri-
+
+buer des mandats de recherche ou participer aux dépenses qu’entraîne l’exécution de
+projets de recherche.
+6 Les règles de compétence fixées par les lois spéciales sont réservées.
+
+7 Le Conseil fédéral peut déléguer à un département les compétences citées aux al. 2
+
+et 3, let. b et c.18
 
 Chapitre 3
 Section 1
@@ -541,7 +550,7 @@ des informations et en coopérant.
 2 Ce faisant, ils tiennent compte des exigences de l’enseignement, de la recherche
 
 exécutée sans l’aide de la Confédération, des recherches exécutées à l’étranger, ainsi
-que de la coordination au sens de la loi fédérale du 28 juin 196818 sur l’aide aux universités.
+que de la coordination au sens de la loi fédérale du 28 juin 196819 sur l’aide aux universités.
 
 Section 2
 
@@ -549,16 +558,31 @@ Coordination par le Conseil fédéral
 
 Art. 19
 1 Le Conseil fédéral veille à l’utilisation efficace et concertée des fonds qu’il alloue à
-
 la recherche.
 2 Il prend les mesures nécessaires lorsque la coordination autonome ne suffit pas à
 
 assurer la coopération entre les organes de recherche. A cet effet, il peut notamment
 confier certaines tâches de coordination à des commissions existantes ou à des commissions ad hoc qu’il institue.
+
 3 La Confédération assure l’information sur les projets de recherche et de dévelop-
 
 pement de l’administration fédérale et du domaine des EPF au sens de l’art. 1 de la
-loi du 4 octobre 1991 sur les EPF19. Elle gère une banque de données.20
+loi du 4 octobre 1991 sur les EPF20. Elle gère une banque de données.21
+18
+19
+20
+21
+
+8
+
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858 1860; FF 1999 271).
+Actuellement «selon la loi du 8 octobre 1999» (RS 414.20).
+RS 414.110
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858 1860; FF 1999 271).
+
+Loi sur la recherche
 
 Section 3
 
@@ -568,14 +592,9 @@ Art. 20
 
 Eléments de planification
 
+420.1
+
 Les éléments de planification sont:
-
-18
-19
-20
-
-8
-
 a.
 
 les objectifs de la politique suisse en matière de recherche;
@@ -583,15 +602,6 @@ les objectifs de la politique suisse en matière de recherche;
 b.
 
 les programmes pluriannuels;
-
-Actuellement «selon la loi du 8 octobre 1999» (RS 414.20).
-RS 414.110
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858 1860; FF 1999 271).
-
-Loi sur la recherche
-
-420.1
 
 c.
 
@@ -609,7 +619,6 @@ Objectifs
 
 de la recherche.
 2 Ils tiennent compte des besoins principaux du pays en matière de recherche, des
-
 tâches des organes de recherche, et des mesures à prendre dans le domaine de la recherche en application de lois fédérales spéciales.
 3 Ils servent de base aux programmes pluriannuels, aux Grandes lignes de la politi-
 
@@ -618,7 +627,7 @@ Art. 22
 
 Formulation des objectifs
 
-1 Le Conseil suisse de la science et de la technologie21 élabore, avec le concours des
+1 Le Conseil suisse de la science et de la technologie22 élabore, avec le concours des
 
 milieux intéressés, des propositions relatives aux objectifs à l’intention du Conseil
 fédéral.
@@ -635,17 +644,28 @@ Programmes pluriannuels
 
 de recherche, ainsi que sur les priorités et les tâches à moyen terme qu’ils se sont
 fixées.
+
 2 Ils servent à la coordination et à la collaboration entre les organes de recherche et
 
-contiennent les informations nécessaires à la présentation d’un message selon l’article 10, 1er alinéa, à l’élaboration des Grandes lignes de la politique gouvernementale
-et à la planification financière de la Confédération.
+contiennent les informations nécessaires à la présentation d’un message selon l’art.
+10, al. 1, à l’élaboration des Grandes lignes de la politique gouvernementale et à la
+planification financière de la Confédération.
+
+22
+
+Nouvelle dénomination selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le
+1er août 2000 (RO 2000 1858 1860; FF 1999 271). Il a été tenu compte de cette modification dans tout le présent texte.
+
+9
+
+420.1
 Art. 24
+
+Science et recherche
 
 Obligation d’établir des programmes pluriannuels
 
 1 Sont tenus d’établir des programmes pluriannuels:
-
-21
 
 a.
 
@@ -659,19 +679,9 @@ c.
 
 les organes de l’administration fédérale désignés par le Conseil fédéral.
 
-Nouvelle dénomination selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le
-1er août 2000 (RO 2000 1858 1860; FF 1999 271). Il a été tenu compte de cette
-modification dans tout le présent texte.
-
-9
-
-420.1
-
-Science et recherche
-
 2 Les bénéficiaires de subventions versées en vertu de la loi fédérale du 28 juin
 
-196822 sur l’aide aux universités fournissent les informations nécessaires sur leurs
+196823 sur l’aide aux universités fournissent les informations nécessaires sur leurs
 recherches dans le cadre de la planification prévue par cette loi.
 Art. 25
 
@@ -680,15 +690,15 @@ Procédure
 1 Les programmes pluriannuels sont soumis au Conseil fédéral et, lorsqu’ils concer-
 
 nent la recherche universitaire, à la Conférence universitaire suisse.
+
 2 Le Conseil fédéral peut exiger un réexamen des programmes pluriannuels s’ils ne
 
 répondent pas aux objectifs, s’ils ne sont pas harmonisés, ou si les demandes de crédits dépassent les ressources vraisemblablement disponibles.
-3 En même temps que l’arrêté prévu à l’article 10, le Conseil fédéral soumet à l’As-
-
-semblée fédérale un rapport sur les programmes pluriannuels selon l’article 24.
+3 En même temps que l’arrêté prévu à l’art. 10, le Conseil fédéral soumet à l’Assemblée fédérale un rapport sur les programmes pluriannuels selon l’art. 24.
 4 Il détermine les exigences auxquelles doivent répondre les programmes plurian-
 
 nuels quant à la forme.
+
 5 Ceux-ci doivent être adaptés aux circonstances.
 
 Art. 26
@@ -710,6 +720,10 @@ organes de recherche.
 
 2 Il tient compte à cet effet:
 
+23
+
+10
+
 a.
 
 des objectifs;
@@ -728,7 +742,13 @@ d.
 des mesures à prendre dans le domaine de la recherche en application de lois
 spéciales.
 
+Actuellement «selon la loi du 8 octobre 1999» (RS 414.20).
+
+Loi sur la recherche
+
 Art. 27
+
+420.1
 
 Planification annuelle
 
@@ -737,20 +757,10 @@ Planification annuelle
 annexes indiquent, dans leurs demandes de crédits, comment ils envisagent d’utiliser
 l’année suivante les crédits prévus dans les programmes pluriannuels.
 
-22
-
-10
-
-Actuellement «selon la loi du 8 octobre 1999» (RS 414.20).
-
-Loi sur la recherche
-
-420.1
-
 2 Les institutions chargées d’encourager la recherche établissent un plan de réparti-
 
 tion annuel qu’elles soumettent à l’approbation du Département fédéral de
-l’intérieur; celui-ci peut déléguer cette compétence à un office fédéral.23
+l’intérieur; celui-ci peut déléguer cette compétence à un office fédéral.24
 
 Section 4
 Dispositions générales concernant les organes de recherche
@@ -763,7 +773,7 @@ Publication et mise en valeur des résultats de la recherche
 cessibles au public, à moins que le maintien du secret ou des obligations contractuelles ne s’opposent à leur diffusion.
 2 Ils encouragent en outre la mise en valeur des résultats de la recherche.
 
-Art. 28a24
+Art. 28a25
 
 Transfert des résultats de recherches
 
@@ -789,16 +799,9 @@ Contrôle
 Les organes de recherche contrôlent l’exécution et les résultats des recherches qu’ils
 financent ou subventionnent, et évaluent leur portée scientifique et générale. Ils font
 appel à des experts indépendants pour les projets de recherche importants.
-Art. 30
 
-Statistique
-
-1 Le Conseil fédéral ordonne les relevés statistiques que requiert l’exécution de la
-
-présente loi.
-
-23
 24
+25
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
 1er janv. 1996 (RO 1996 99 100; FF 1995 I 821).
@@ -808,14 +811,22 @@ Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2
 11
 
 420.1
+Art. 30
 
 Science et recherche
+
+Statistique
+
+1 Le Conseil fédéral ordonne les relevés statistiques que requiert l’exécution de la
+
+présente loi.
 
 2 Il consulte auparavant les organes de recherche concernés, ainsi que la Conférence
 
 universitaire suisse, lorsque ces relevés concernent des bénéficiaires de subventions
 au titre de l’aide aux universités.
-3 ...25
+
+3 ...26
 
 Art. 31
 
@@ -825,12 +836,12 @@ Rapports
 
 activité et l’exécution des programmes pluriannuels; les bénéficiaires de subventions
 au titre de l’aide aux universités font rapport sur les recherches qu’ils effectuent au
-moyen de ces subventions, selon l’article 20 de la loi fédérale du 28 juin 196826 sur
+moyen de ces subventions, selon l’art. 20 de la loi fédérale du 28 juin 196827 sur
 l’aide aux universités.
 2 Le Conseil fédéral règle la forme et le contenu des rapports, fixe le moment de leur
-présentation et en informe l’Assemblée fédérale.
 
-Art. 31a27
+présentation et en informe l’Assemblée fédérale.
+Art. 31a28
 
 Contrats de prestations
 
@@ -848,9 +859,10 @@ Exécution
 1 Le Conseil fédéral édicte les dispositions d’exécution après avoir entendu les orga-
 
 nes de recherche concernés.
+
 2 Le Conseil suisse de la science et de la technologie est l’organe consultatif du Con-
 
-seil fédéral pour l’exécution de la présente loi.28
+seil fédéral pour l’exécution de la présente loi.29
 Art. 33
 
 Référendum et entrée en vigueur
@@ -858,10 +870,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur le 1er janvier 1984.
 
-25
 26
 27
 28
+29
 
 12
 
