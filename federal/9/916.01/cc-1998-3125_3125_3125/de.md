@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050101-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 11. Januar 2005)
+vom 7. Dezember 1998 (Stand am 1. Februar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -698,10 +698,13 @@ Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemä
 Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom
 1. Nov. 2000 (AS 2000 2838), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091),
 Ziff. I der V vom 8. März 2002 (AS 2002 1482), vom 26. Juni 2002 (AS 2002 2506),
-Ziff. I der V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom
-16. Okt. 2002 (AS 2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529),
-Ziff. II 1 der V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom 23. Juni
-2004 (AS 2004 3055) und Ziff. I der V des BLW vom 20. Dez. 2004 (AS 2005 25).
+Ziff. I der V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom 16. Okt.
+2002 (AS 2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529), Ziff. II 1
+der V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom 23. Juni 2004
+(AS 2004 3055), Ziff. I der V des BLW vom 20. Dez. 2004 (AS 2005 25) und Anhang
+Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004
+zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in
+Kraft seit 1. Febr. 2005 (AS 2005 503).
 
 916.01
 
@@ -1518,20 +1521,20 @@ ex 0709.
 ex
 ex
 ex
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+ex
 
 Zollansatz
 je 100 kg
 brutto
 [1]
 (Fr.)
-
-Ergänzender Text
-
-ex
-ex
-ex
-ex
-ex
 
 2959
 2969
@@ -1561,6 +1564,9 @@ ex
 9029
 9039
 9049
+9059
+9069
+9079
 
 350.00
 350.00
@@ -1590,6 +1596,11 @@ ex
 100.00
 150.00
 300.00
+130.00
+150.00
+700.00
+
+Ergänzender Text
 
 bei Vollversorgung
 bei Vollversorgung
@@ -1618,19 +1629,6 @@ bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
-
-ex
-ex
-ex
-
-9059
-9069
-9079
-
-130.00
-150.00
-700.00
-
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
@@ -1646,12 +1644,6 @@ Agrareinfuhrverordnung
 
 11. Marktordnung Frischobst (2-Phasensystem)
 Tarifnummer
-
-Zollansatz
-je 100 kg
-brutto
-[1]
-(Fr.)
 
 0808. 1021
 1022
@@ -1695,6 +1687,16 @@ ex
 4095
 ex 0810. 1019
 ex 0810. 2019
+ex 0810. 2029
+0810. 3010
+3011
+0810. 3020
+
+Zollansatz
+je 100 kg
+brutto
+[1]
+(Fr.)
 
 2.00
 2.00
@@ -1729,12 +1731,6 @@ ex 0810. 2019
 10.00
 450.00
 400.00
-
-ex 0810. 2029
-0810. 3010
-3011
-0810. 3020
-
 300.00
 5.00
 5.00
@@ -1755,7 +1751,6 @@ bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
-
 bei Vollversorgung
 
 [1] Vom Generaltarif abweichende Zollansätze sind
@@ -1770,27 +1765,19 @@ Landwirtschaft
 12. Marktordnung Mostobst und Obstprodukte
 Tarifnummer
 
-0808. 1011
-2011
-ex 1302. 2019
-ex
-2029
-
 Zollansatz
 je 100 kg
 brutto
 [1]
 (Fr.)
 
-2.00
-2.00
-128.00
-46.80
+0808. 1011
+2011
 
 Ergänzender Text
 
-innerhalb des autonomen Zollkontingentes
-innerhalb des autonomen Zollkontingentes
+2.00
+2.00
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett
 gedruckt
@@ -1833,6 +1820,9 @@ Tarif-Nr. Zollansatz
 1008.3010
 1008.9014
 1008.9061
+1102.1011
+1102.3012
+1102.9031
 
 22
 
@@ -1869,6 +1859,9 @@ Tarif-Nr. Zollansatz
 0.95
 28.35
 25.00
+32.00
+15.00
+30.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1906,6 +1899,9 @@ Tarif-Nr. Zollansatz
 1008.3030
 1008.9031
 1008.9071
+1102.1031
+1102.3021
+1103.1111
 
 14.00
 23.00
@@ -1940,6 +1936,9 @@ Tarif-Nr. Zollansatz
 16.00
 28.00
 0.75
+29.00
+15.00
+4.85
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1977,6 +1976,9 @@ Tarif-Nr. Zollansatz
 1008.3040
 1008.9032
 1101.0012
+1102.2012
+1102.9012
+1103.1112
 
 0.00
 26.00
@@ -2010,6 +2012,9 @@ Tarif-Nr. Zollansatz
 3.00
 0.50
 2.80
+30.00
+28.00
+31.00
 30.00
 
 Tarif-Nr. Zollansatz
@@ -2048,6 +2053,9 @@ Tarif-Nr. Zollansatz
 1008.9013
 1008.9041
 1101.0031
+1102.2021
+1102.9021
+1103.1191
 
 15.00
 26.00
@@ -2082,6 +2090,9 @@ Tarif-Nr. Zollansatz
 62.00
 0.95
 27.00
+28.00
+30.00
+38.00
 
 916.01
 
@@ -2090,9 +2101,6 @@ Agrareinfuhrverordnung
 Tarif-Nr. Zollansatz
 [1]
 
-1102.1011
-1102.3012
-1102.9031
 1103.1192
 1103.1912
 1103.1932
@@ -2146,10 +2154,10 @@ Tarif-Nr. Zollansatz
 1209.9991
 1212.9911
 1214.1010
+1501.0012
+1502.0011
+1504.1091
 
-32.00
-15.00
-30.00
 30.00
 33.00
 16.00
@@ -2203,13 +2211,13 @@ Tarif-Nr. Zollansatz
 24.00
 17.00
 12.00
+0.00
+0.00
+0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
-1102.1031
-1102.3021
-1103.1111
 1103.1310
 1103.1921
 1103.1991
@@ -2263,10 +2271,10 @@ Tarif-Nr. Zollansatz
 1212.1091
 1212.9991
 1214.9011
+1501.0013
+1502.0012
+1504.2010
 
-29.00
-15.00
-4.85
 4.85
 10.35
 10.35
@@ -2320,13 +2328,13 @@ Tarif-Nr. Zollansatz
 4.00
 19.00
 9.00
+21.00
+0.00
+0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
-1102.2012
-1102.9012
-1103.1112
 1103.1320
 1103.1922
 1103.1993
@@ -2380,10 +2388,10 @@ Tarif-Nr. Zollansatz
 1212.2010
 1213.0091
 1214.9019
+1501.0022
+1502.0019
+1504.3010
 
-28.00
-31.00
-30.00
 31.00
 28.00
 33.00
@@ -2437,13 +2445,13 @@ Tarif-Nr. Zollansatz
 8.00
 0.00
 9.00
+0.00
+21.00
+0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
-1102.2021
-1102.9021
-1103.1191
 1103.1911
 1103.1931
 1103.2011
@@ -2497,10 +2505,10 @@ Tarif-Nr. Zollansatz
 1212.9110
 1213.0099
 1404.9010
+1501.0023
+1503.0010
+1505.0011
 
-28.00
-30.00
-38.00
 38.00
 4.85
 37.00
@@ -2554,6 +2562,9 @@ Tarif-Nr. Zollansatz
 13.00
 6.00
 8.00
+21.00
+20.00
+0.00
 
 23
 
@@ -2564,9 +2575,6 @@ Landwirtschaft
 Tarif-Nr. Zollansatz
 [1]
 
-1501.0012
-1502.0011
-1504.1091
 1505.0091
 1507.1010
 1508.9011
@@ -2579,7 +2587,7 @@ Tarif-Nr. Zollansatz
 1515.4010
 1515.9021
 1517.1010
-1518.0098
+1518.0093
 1702.6022
 1905.9021
 2103.3011
@@ -2592,12 +2600,8 @@ Tarif-Nr. Zollansatz
 2308.0020
 2308.0060
 2309.9082
-3506.9910
-3823.1910
+3809.1010
 
-0.00
-0.00
-0.00
 19.00
 0.00
 40.00
@@ -2623,15 +2627,11 @@ Tarif-Nr. Zollansatz
 17.00
 13.00
 20.00
-25.00
-14.00
+31.00
 
 Tarif-Nr. Zollansatz
 [1]
 
-1501.0013
-1502.0012
-1504.2010
 1506.0011
 1507.9011
 1508.9091
@@ -2657,12 +2657,8 @@ Tarif-Nr. Zollansatz
 2308.0030
 2309.9011
 2309.9089
-3809.1010
-3824.1010
+3823.1110
 
-21.00
-0.00
-0.00
 0.00
 45.00
 16.00
@@ -2688,15 +2684,11 @@ Tarif-Nr. Zollansatz
 5.00
 20.00
 20.00
-31.00
-28.00
+17.00
 
 Tarif-Nr. Zollansatz
 [1]
 
-1501.0022
-1502.0019
-1504.3010
 1506.0012
 1507.9091
 1509.1010
@@ -2722,12 +2714,8 @@ Tarif-Nr. Zollansatz
 2308.0040
 2309.9041
 3505.1010
-3823.1110
-3824.9091
+3823.1210
 
-0.00
-21.00
-0.00
 13.00
 21.00
 0.00
@@ -2754,14 +2742,10 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 17.00
-28.00
 
 Tarif-Nr. Zollansatz
 [1]
 
-1501.0023
-1503.0010
-1505.0011
 1506.0019
 1508.1010
 1509.9010
@@ -2787,12 +2771,8 @@ Tarif-Nr. Zollansatz
 2308.0050
 2309.9081
 3505.2010
-3823.1210
-3825.9010
+3823.1910
 
-21.00
-20.00
-0.00
 34.00
 0.00
 16.00
@@ -2818,8 +2798,7 @@ Tarif-Nr. Zollansatz
 14.00
 172.00
 25.00
-17.00
-26.00
+14.00
 
 [1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
 
@@ -2843,6 +2822,9 @@ Tarif-Nr. Zollansatz
 1103.1931
 1103.2091
 1104.1991
+1104.2921
+1107.1011
+1108.1110
 
 24
 
@@ -2865,6 +2847,9 @@ Tarif-Nr. Zollansatz
 1103.1991
 1104.1210
 1104.2210
+1104.2931
+1107.1091
+1108.1210
 
 0713.1092
 0713.3112
@@ -2885,6 +2870,9 @@ Tarif-Nr. Zollansatz
 1103.2011
 1104.1911
 1104.2310
+1104.2991
+1107.2011
+1108.1310
 
 0713.2012
 0713.3113
@@ -2905,32 +2893,23 @@ Tarif-Nr. Zollansatz
 1103.2021
 1104.1921
 1104.2911
+1104.3091
+1107.2091
+1108.1410
 
 916.01
 
 Agrareinfuhrverordnung
 
-1104.2921
-1107.1011
-1108.1110
 1108.1911
 1209.2912
 
-1104.2931
-1107.1091
-1108.1210
 1108.1991
 1209.9912
 
-1104.2991
-1107.2011
-1108.1310
 1108.2010
 1213.0091
 
-1104.3091
-1107.2091
-1108.1410
 1201.0091
 1214.9011
 
@@ -2981,6 +2960,9 @@ Tarifnummer
 1207. 9118
 1207. 9119
 1207. 9927
+1207. 9929
+1207. 9998
+1207. 9999
 
 Zollansatz
 je 100 kg
@@ -3051,7 +3033,13 @@ GEB nur für Saatgut erforderlich
 –.10
 –.10
 –.10
+–.10
+–.10
+–.10
 
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
@@ -3076,15 +3064,12 @@ Keine GEB erforderlich
 
 916.01
 
-Landwirtschaft
-
 Tarifnummer
 
-1207.
-1207.
-1207.
-1212.
-1212.
+1212. 9190
+1212. 9919
+
+Landwirtschaft
 
 Zollansatz
 je 100 kg
@@ -3092,23 +3077,11 @@ brutto
 [1]
 (Fr.)
 
-9929
-9998
-9999
-9190
-9919
-
-–.10
-–.10
-–.10
 frei
 frei
 
 Ergänzender Text
 
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 
@@ -3152,6 +3125,8 @@ Tarifnummer
 1099
 9091
 9099
+1510 0091
+0099
 
 26
 
@@ -3195,6 +3170,8 @@ brutto
 144.00
 101.20
 144.00
+134.70
+144.00
 
 Ergänzender Text
 
@@ -3204,7 +3181,6 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
-1510
 1511
 
 1512
@@ -3223,8 +3199,6 @@ brutto
 [1]
 (Fr.)
 
-0091
-0099
 1090
 9018
 9019
@@ -3276,11 +3250,11 @@ brutto
 9099
 1091
 1099
+2092
+2093
 
 Ergänzender Text
 
-134.70
-144.00
 123.20
 168.00
 178.20
@@ -3329,6 +3303,7 @@ Ergänzender Text
 155.20
 168.00
 178.20
+168.00
 
 27
 
@@ -3346,23 +3321,28 @@ brutto
 [1]
 (Fr.)
 
-2091
-2099
-1061
-1069
-1071
-1079
-1081
-1089
-1091
-1099
-9061
-9069
+2097
+2098
+1063
+1063
+1073
+1078
+1083
+1088
+1093
+1098
+9020
+9063
+9068
 9071
 9079
 9081
+9089
+9091
+9099
 
-168.00
+Ergänzender Text
+
 178.20
 156.40
 164.60
@@ -3372,21 +3352,15 @@ brutto
 108.70
 83.25
 85.80
+1.00
 245.05
 244.40
 225.50
 239.00
 204.20
-
-9089
-9091
-9099
-
 216.10
 183.00
 193.20
-
-Ergänzender Text
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
 
@@ -3749,7 +3723,7 @@ und 2103.3011
 1209.1010-1404.9010
 sowie 1802.0010 und
 2308.0020-0060
-1501.0012–1518.0098,
+1501.0012–1518.0093,
 3823.1110–1910
 1702.3021–1702.9011
 und 1703.9091
@@ -3760,11 +3734,15 @@ und 1703.9091
 2309.9011–9089
 2304.0010–2306.9010
 1101.0012-1108.2020,
-1905.9021, 2302.10105010, 3505.10103809.1010, 3824.1010,
-9091 und 3825.9010
+1905.9021, 2302.10105010, 3505.1010,
+3809.1010
 
 Fassung gemäss Ziff. I Abs. 1 der V vom 10. Jan. 2001 (AS 2001 299). Bereinigt gemäss
-Anhang Ziff. 14 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
+Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091) und Anhang Ziff. 5 der V vom
+22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und
+weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der
+Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit
+1. Febr. 2005 (AS 2005 503).
 
 31
 
@@ -3788,8 +3766,6 @@ Zolltarifnummer
 0713.
 
 0714.
-
-0802.
 
 32
 
@@ -3912,30 +3888,29 @@ Topinambur
 46.00
 43.00
 
-2110
-2210
-
-Haselnüsse in der Schale
-Haselnüsse ohne Schale
-
-65.00
-68.00
-
-Festgesetzt duch das Eidgenössische Volkswirtschaftsdepartement
-(vgl. Art. 20 Abs. 3 und 4 LwG). Fassung gemäss Ziff. I der V des EVD vom
-27. April 2001 (AS 2001 1326). Bereinigt gemäss Anhang Ziff. 14 der V vom
-3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
+Festgesetzt duch das Eidgenössische Volkswirtschaftsdepartement (vgl. Art. 20 Abs. 3
+und 4 LwG). Fassung gemäss Ziff. I der V des EVD vom 27. April 2001 (AS 2001 1326).
+Bereinigt gemäss Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091) und Anhang
+Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004
+zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in
+Kraft seit 1. Febr. 2005 (AS 2005 503).
 Zugleich Schwellenpreis
 
 Agrareinfuhrverordnung
 
 Zolltarifnummer
 
+0802.
+
 0813.
 
+Haselnüsse in der Schale
+Haselnüsse ohne Schale
 Walnüsse in der Schale
 Walnüsse ohne Schale
 
+65.00
+68.00
 65.00
 68.00
 
@@ -4059,15 +4034,6 @@ Anderes Getreide
 48.00
 48.00
 
-0012
-0031
-
-Weizenquellmehl
-Weizenfuttermehl
-
-53.00
-50.00
-
 5081
 
 1001.
@@ -4081,13 +4047,13 @@ Weizenfuttermehl
 1007.
 1008.
 
-1101.
-
 34
 35
 
 Fr. je 100 kg
 
+2110
+2210
 3110
 3210
 
@@ -4111,6 +4077,7 @@ Zugleich Schwellenpreis
 
 Zolltarifnummer
 
+1101.
 1102.
 
 1103.
@@ -4128,6 +4095,15 @@ Zolltarifnummer
 Warenbezeichnung
 
 Fr. je 100 kg
+
+0012
+0031
+
+Weizenquellmehl
+Weizenfuttermehl
+
+53.00
+50.00
 
 1011
 1031
@@ -4277,21 +4253,9 @@ Malzmehl geröstet
 50.00
 
 1120
-1220
-1320
-1420
-1912
 
 Weizenstärke
-Maisstärke
-Kartoffelstärke
-Maniokstärke
-Reisstärke
 
-50.00
-50.00
-48.00
-48.00
 50.00
 
 Agrareinfuhrverordnung
@@ -4304,12 +4268,24 @@ Warenbezeichnung
 
 Fr. je 100 kg
 
+1220
+1320
+1420
+1912
 1992
 2020
 
+Maisstärke
+Kartoffelstärke
+Maniokstärke
+Reisstärke
 Andere Stärken
 Inulin
 
+50.00
+48.00
+48.00
+50.00
 50.00
 51.00
 
@@ -4412,7 +4388,6 @@ Sonnenblumenkerne geschält zur Ölgewinnung
 9921
 9922
 9991
-9993
 
 Palmnüsse und Palmkerne
 Palmnüsse und Palmkerne zur Ölgewinnung
@@ -4431,7 +4406,6 @@ Mohnsamen zur Ölgewinnung
 Sheanüsse
 Sheanüsse zur Ölgewinnung
 Andere, ausgenommen Bucheckern
-Andere zur Ölgewinnung
 
 54.00
 54.00
@@ -4449,13 +4423,6 @@ Andere zur Ölgewinnung
 57.00
 57.00
 57.00
-63.00
-63.00
-
-1010
-
-Sojabohnenmehl
-
 63.00
 
 1201.
@@ -4469,8 +4436,6 @@ Sojabohnenmehl
 
 1207.
 
-1208.
-
 36
 
 Zugleich Schwellenpreis
@@ -4480,6 +4445,8 @@ Zugleich Schwellenpreis
 916.01
 
 Zolltarifnummer
+
+1208.
 
 1209.
 
@@ -4500,24 +4467,26 @@ Zolltarifnummer
 
 1506.
 
-1507.
-
-37
-38
-
 36
-
-Landwirtschaft
 
 Warenbezeichnung
 
 Fr. je 100 kg
 
+9993
+
+Andere zur Ölgewinnung
+
+63.00
+
+1010
 9010
 
+Sojabohnenmehl
 Anderes Mehl von Ölsaaten/ölhaltigen Früchten, ausgenommen
 Senfmehl
 
+63.00
 63.00
 
 1010
@@ -4637,21 +4606,17 @@ Lanolin
 
 0011
 
-45.00
-
-0012
-0019
-
 Andere tierische Fette und Öle weder ausgeschmolzen noch
 anders ausgezogen
 Andere tierische Fette und Öle, roh
-Andere
 
-1010
+45.00
 
-Sojaöl, roh
+0012
+37
+38
 
-72.00
+Landwirtschaft
 
 Zugleich Schwellenpreis
 Zugleich Schwellenpreis
@@ -4660,11 +4625,12 @@ Zugleich Schwellenpreis
 93.00
 
 72.00
-93.00
 
 Agrareinfuhrverordnung
 
 Zolltarifnummer
+
+1507.
 
 1508.
 
@@ -4679,16 +4645,24 @@ Zolltarifnummer
 1515.
 
 1516.
-1517.
 
 Fr. je 100 kg
 
+0019
+
+Andere
+
+93.00
+
+1010
 9011
 9091
 
+Sojaöl, roh
 Sojaölfraktionen mit höherem Schmelzpunkt
 Andere
 
+72.00
 117.00
 93.00
 
@@ -4827,15 +4801,6 @@ Pflanzliche Fette/Öle hydriert
 115.00
 115.00
 
-1010
-9010
-
-Margarine
-Andere geniessbare tierische/pflanzliche Fette und Öle
-
-93.00
-93.00
-
 2991
 1514.
 
@@ -4851,6 +4816,7 @@ Warenbezeichnung
 
 Zolltarifnummer
 
+1517.
 1518.
 
 1702.
@@ -4867,24 +4833,24 @@ Zolltarifnummer
 
 2303.
 
-2304.
-
-39
-40
-41
-42
-
 38
-
-Landwirtschaft
 
 Warenbezeichnung
 
 Fr. je 100 kg
 
+1010
+9010
+
+Margarine
+Andere geniessbare tierische/pflanzliche Fette und Öle
+
+93.00
+93.00
+
 0011
 0081
-0098
+0093
 
 Ungeniessbare Mischungen pflanzlicher Öle
 Sojaöl epoxidiert
@@ -4991,13 +4957,6 @@ Mahlrückstände von Hülsenfrüchten
 1011
 1012
 
-76.0041
-47.00
-
-1018
-2010
-3010
-
 Kartoffelprotein
 Rückstände aus der Stärkegewinnung und ähnliche Rückstände,
 mit einem auf die Trockensubstanz berechneten Proteingehalt
@@ -5006,13 +4965,19 @@ Andere
 Rübenschnitzel
 Treber getrocknet
 
-0010
+76.0041
+47.00
 
-Sojaschrot/-kuchen (44 %)
+1018
+2010
+3010
 
-53.0042
+39
+40
+41
 
-Zugleich Schwellenpreis
+Landwirtschaft
+
 Zugleich Schwellenpreis
 Zugleich Schwellenpreis
 Zugleich Schwellenpreis
@@ -5025,6 +4990,7 @@ Agrareinfuhrverordnung
 
 Zolltarifnummer
 
+2304.
 2305.
 2306.
 
@@ -5033,11 +4999,16 @@ Zolltarifnummer
 2308.
 
 3505.
-3506.
 3809.
 3823.
 
 Fr. je 100 kg
+
+0010
+
+Sojaschrot/-kuchen (44 %)
+
+53.0042
 
 0010
 
@@ -5113,12 +5084,6 @@ Leime
 50.0043
 63.00
 
-9910
-
-Andere Klebstoffe
-
-63.00
-
 1010
 
 Appreturmittel auf der Grundlage von Stärke
@@ -5137,14 +5102,6 @@ Andere technische Fettsäuren
 93.00
 72.00
 
-Zubereitete Bindemittel für Giessereiformen
-Andere Bindemittel
-Rückstände der chemischen Industrie
-
-63.00
-63.00
-69.00
-
 0050
 0060
 2309.
@@ -5158,12 +5115,6 @@ Warenbezeichnung
 9081
 9082
 
-3824.
-
-1010
-9091
-3825. 9010
-
 40.00
 33.00
 
@@ -5172,8 +5123,11 @@ Warenbezeichnung
 Bandbreite
 Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise und
 Importrichtwerte plus/minus 3 Franken je 100 Kilogramm.
+
+42
 43
 
+Zugleich Schwellenpreis
 Zugleich Schwellenpreis
 
 39
@@ -5272,25 +5226,6 @@ Tiere der Schweinegattung
 
 100
 
-04
-
-Zollkontingent Nr. 04 wird wie folgt
-unterteilt:
-Tiere der Schafgattung
-Tiere der Ziegengattung
-
-0104.
-0104.
-
-1010
-2010
-
-500
-100
-
-04.1
-04.2
-
 44
 
 40
@@ -5303,7 +5238,10 @@ Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 4 der V vom 3. Juli 
 (AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), der V vom
 8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789), Ziff. II
 der V vom 16. Okt. 2002 (AS 2002 3486), Ziff. II 1 der V vom 26. Nov. 2003
-(AS 2003 5397) und Ziff. I der V des EVD vom 2. Nov. 2004 (AS 2004 4573).
+(AS 2003 5397), Ziff. I der V des EVD vom 2. Nov. 2004 (AS 2004 4573) und Anhang
+Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004
+zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in
+Kraft seit 1. Febr. 2005 (AS 2005 503).
 
 916.01
 
@@ -5327,6 +5265,24 @@ Umfang des Zollkontingentes (Stück)
 [1]
 
 [1]
+
+04
+04.1
+04.2
+
+Zollkontingent Nr. 04 wird wie folgt
+unterteilt:
+Tiere der Schafgattung
+Tiere der Ziegengattung
+
+0104.
+0104.
+
+1010
+2010
+
+500
+100
 
 12
 
@@ -5397,15 +5353,6 @@ gattung
 2110
 2210
 2910
-Koscherfleisch von Tieren
-0204. 1010
-der Schafgattung
-2110
-2210
-2310
-3010
-4110
-4210
 
 295
 
@@ -5414,13 +5361,9 @@ der Schafgattung
 05.2
 05.3
 
-05.4
-
 187
 
 770
-
-20
 
 41
 
@@ -5447,6 +5390,13 @@ Zollkontingentes
 
 [1]
 
+05.4
+
+Koscherfleisch von Tieren
+der Schafgattung
+
+20
+
 05.5
 
 Halalfleisch von Tieren der
@@ -5461,8 +5411,13 @@ Schafgattung
 
 Übriges
 
-42
-
+0204. 1010
+2110
+2210
+2310
+3010
+4110
+4210
 4310
 0206. 8010
 9010
@@ -5509,13 +5464,8 @@ Schafgattung
 2011
 2091
 3011
-3091
-0204. 1010
-2110
-2210
-2310
-3010
-4110
+
+42
 
 300
 
@@ -5546,6 +5496,13 @@ Zollkontingentes
 
 [1]
 
+3091
+0204. 1010
+2110
+2210
+2310
+3010
+4110
 4210
 4310
 5010
@@ -5570,8 +5527,6 @@ Zollkontingentes
 05.711
 
 05.712
-
-05.713
 
 davon Rindfleisch der unter 05.711,
 05.712 und 05.713 folgenden Tarifnummern:
@@ -5602,13 +5557,6 @@ der folgenden Tarifnummern:
 3011
 3091
 [c] im Sinne einer Mindestmenge
-davon Rest:
-0201. 2091
-3091
-0202. 2091
-3091
-0206. 1011
-2110
 
 2000
 [a]
@@ -5618,8 +5566,6 @@ davon Rest:
 
 500
 [c]
-
-–
 
 43
 
@@ -5646,10 +5592,22 @@ Zollkontingentes
 
 [1]
 
+05.713
+
+davon Rest:
+
+–
+
 05.72
 
 davon Schaffleisch der folgenden Tarifnummern:
 
+0201. 2091
+3091
+0202. 2091
+3091
+0206. 1011
+2110
 0204. 1010
 2110
 2210
@@ -5658,9 +5616,6 @@ davon Schaffleisch der folgenden Tarifnummern:
 4110
 4210
 4310
-
-4500
-[d]
 
 05.73
 
@@ -5682,6 +5637,9 @@ nummern:
 Tiere zum Schlachten, Fleisch vorwiegend auf der Basis von Kraftfutter
 produziert:
 Luftgetrockneter Rohschinken
+
+4500
+[d]
 
 4000
 [e]
@@ -5720,12 +5678,6 @@ Geflügel
 3211
 3291
 3311
-3391
-3511
-3591
-3691
-0210. 9931
-9941
 
 583
 
@@ -5762,6 +5714,12 @@ Zollkontingentes
 vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
 Schlachschweine (Freizonen)
 
+3391
+3511
+3591
+3691
+0210. 9931
+9941
 9951
 9961
 9971
@@ -5823,18 +5781,8 @@ Milch aus den Freizonen
 
 Milchpulver
 
-07.3
-
-Verschiedene Milchprodukte
-
 0402. 2111
 2911
-0403. 1091
-9041
-9051
-9091
-0404. 9081
-0405. 2010
 
 Umfang des
 Zollkontingentes
@@ -5851,9 +5799,6 @@ Zollkontingentes
 
 [4]
 
-200
-[5]
-
 45
 
 916.01
@@ -5869,8 +5814,49 @@ Erzeugnis
 
 [1]
 
+[1]
+
+07.3
+
+Verschiedene Milchprodukte
+
+0403. 1091
+9041
+9051
+9091
+0404. 9081
+0405. 2010
+
+200
+[5]
+
 07.4
 07.41
+
+0405. 1011
+1091
+
+1100
+
+07.6
+
+Inbegriffen im präfenziellen Zollkontingent Nr. 121 von 5000 t gemäss
+Verordnung über die Ein- und Ausfuhr
+von Käse im Verkehr mit der
+Europäischen Gemeinschaft vom
+8. März 2002, SR 632.110.411
+Übrige Milchprodukte
+
+0405. 1011
+1091
+0405. 1011
+1091
+0405. 9010
+ex 0406. 9051
+ex
+9059
+
+1000
 
 07.42
 07.5
@@ -5886,15 +5872,6 @@ Zollkontingentes für das Jahr 2000
 andere Fettstoffe aus der Milch
 «Fontalkontingent»
 
-07.6
-
-Inbegriffen im präfenziellen Zollkontingent Nr. 121 von 5000 t gemäss
-Verordnung über die Ein- und Ausfuhr
-von Käse im Verkehr mit der
-Europäischen Gemeinschaft vom
-8. März 2002, SR 632.110.411
-Übrige Milchprodukte
-
 07.41.1
 07.41.2
 07.41.3
@@ -5902,29 +5879,6 @@ Europäischen Gemeinschaft vom
 46
 
 Tarifnummer(n)
-
-[1]
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-[1]
-
-0405. 1011
-1091
-
-1100
-
-0405. 1011
-1091
-0405. 1011
-1091
-0405. 9010
-ex 0406. 9051
-ex
-9059
-
-1000
 
 0401. 3010
 3020
@@ -5940,7 +5894,8 @@ ex
 9039
 9061
 9069
-9071
+9072/
+9079
 0404. 1000
 9011
 9019
@@ -5953,13 +5908,11 @@ ex
 3010
 3090
 4010
-4021
-4029
-4081
-4089
-9011
-9019
-9021
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+[1]
 
 2500
 10
@@ -5994,6 +5947,13 @@ ex
 
 [1]
 
+4021
+4029
+4081
+4089
+9011
+9019
+9021
 9031
 9039
 9051
@@ -6004,7 +5964,7 @@ ex
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] ohne 0401.1090, 2090; 0402.2119, 2919; 0403.1010 (Schoggigesetz); 0403.1099, 9049,
-9059, 9099; 0404.9081; 0405.1019, 1099, 2090, 9090.
+9059, 9099; 0404.9081; 0405.1019, 1099, 2091/2099, 9090.
 [3] in Milchäquivalenten: 22 560 Tonnen
 [4] Import aufgrund eines Übernahmeschlüssels
 [5] in Milchäquivalenten: 1000 Tonnen
@@ -6635,6 +6595,22 @@ Erzeugnisse aus Kernobst
 
 244
 
+31
+
+Erzeugnisse aus Kernobst
+(in Kernobstäquivalenten)
+autonomes Zollkontingent
+
+2009. 7111
+7121
+7910
+8028
+8031
+8041
+9011
+
+3100
+
 53
 
 916.01
@@ -6660,32 +6636,6 @@ Zollkontingentes
 
 [1]
 
-29
-
-Pektin, Nicht zum Amidieren,
-Hydrolisieren, Verseifen,
-Standardisieren bestimmt;
-autonomes Zollkontingent
-
-ex 1302. 2019
-ex
-2029
-
-240
-
-31
-
-Erzeugnisse aus Kernobst
-(in Kernobstäquivalenten)
-autonomes Zollkontingent
-
-2009. 7111
-7121
-7910
-8028
-8031
-8041
-9011
 9031
 9041
 9051
@@ -6695,9 +6645,6 @@ autonomes Zollkontingent
 9051
 9071
 2206. 0011
-
-3100
-
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 12. Marktordnungen Hartweizen, Brot- und Grobgetreide
@@ -6711,7 +6658,6 @@ Tarifnummer(n)
 Umfang des
 Zollkontingentes
 (Tonnen)
-[1]
 
 26
 
@@ -6748,6 +6694,8 @@ Ernährung
 
 70 000.00
 [2]
+
+[1]
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
