@@ -4,20 +4,20 @@ sr: "935.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/389"
 title: "Konkordat vom 18. Oktober 1996 über die Sicherheitsunternehmen"
 lang: "de"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/389/19990101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-389-19990101-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/389/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-389-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Konkordat
-über die Sicherheitsunternehmen
+über die Sicherheitsunternehmen1
 
 935.81
 
 vom 18. Oktober 1996
 vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 17. Dezember 1996
 
-(Stand am 6. November 2001)
+(Stand am 5. Oktober 2004)
 
 I. Allgemeines
 Art. 1
@@ -65,18 +65,22 @@ c.
 den Sicherheitstransport von Gütern oder Wertsachen.
 
 AS 2001 2587
+1
+Einige Bestimmungen des Konkordates wurden mit der Vereinbarung vom 3. Juli 2003
+auf den 1. Juli 2004 geändert. Diese Änd. sind in der AS nicht veröffentlicht (siehe
+AS 2004 4303).
 
 1
 
 935.81
-
 Art. 5
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 Ausnahme
 
-Die Schutz- und Überwachungsaufgaben, die vom Personal von Handels- oder Industrieunternehmen nur für diese ausgeführt werden, gehören nicht zum Geltungsbereich des vorliegenden Konkordats.
+Die Schutz- und Überwachungsaufgaben, die vom Personal von Handels- oder
+Industrieunternehmen nur für diese ausgeführt werden, gehören nicht zum Geltungsbereich des vorliegenden Konkordats.
 Art. 6
 
 Begriffe
@@ -113,9 +117,11 @@ auf dem Gebiet der Konkordatskantone.
 2 Sie wird erteilt durch die zuständige Behörde des Kantons, in dem das Sicherheits-
 
 unternehmen seinen Sitz hat, oder, im Falle von Artikel 10, durch die zuständige Behörde des Kantons, in dem die Tätigkeit ausgeübt wird.
-3 Das als juristische Person errichtete Sicherheitsunternehmen muss eine verantwortliche Person bestimmen, der die Befugnis übertragen wird, es zu vertreten und bei
-Dritten zu verpflichten.
 
+3 Das als juristische Person errichtete Sicherheitsunternehmen muss eine verantwort-
+
+liche Person bestimmen, der die Befugnis übertragen wird, es zu vertreten und bei
+Dritten zu verpflichten.
 Art. 8
 
 Bedingungen
@@ -123,9 +129,9 @@ a. Betriebsbewilligungen
 
 1 Die Betriebsbewilligung wird der verantwortlichen Person nur erteilt, wenn:
 
-2
-
 a.
+
+2
 
 sie das Schweizer Bürgerrecht oder eine Niederlassungsbewilligung besitzt;
 
@@ -179,10 +185,9 @@ c.
 in den zehn dem Gesuch vorangegangenen Jahren nicht wegen Handlungen
 verurteilt worden ist, die mit der beabsichtigten beruflichen Tätigkeit unvereinbar sind.
 
-2 Ausserdem dürfen gegen den Leiter der Zweigstelle keine definitiven Verlust-
-
-scheine ausgestellt worden sein, und er muss die Prüfung nach Artikel 8 Absatz 1
+2 Ausserdem dürfen gegen den Leiter der Zweigstelle keine definitiven Verlustscheine ausgestellt worden sein, und er muss die Prüfung nach Artikel 8 Absatz 1
 Buchstabe f mit Erfolg abgelegt haben.
+
 Art. 10
 
 c. Ausübungsbewilligung
@@ -192,9 +197,9 @@ c. Ausübungsbewilligung
 Zweigstelle in einem der Konkordatskantone haben, darf dort eine Tätigkeit nur ausüben, nachdem eine Bewilligung gemäss den Bedingungen von Artikel 9 dieses
 Konkordats erteilt worden ist.
 2 Das Bewilligungsgesuch ist vom Sicherheitsunternehmen einzureichen.
-3 Die zuständige Behörde anerkennt die von den Nicht-Konkordatskantonen erteil-
+3 Die zuständige Behörde anerkennt die von den Nicht-Konkordatskantonen erteilten
 
-ten Bewilligungen gemäss der Bundesgesetzgebung über den Binnenmarkt.
+Bewilligungen gemäss der Bundesgesetzgebung über den Binnenmarkt.
 Art. 11
 
 Meldung an die Behörde
@@ -203,36 +208,42 @@ Meldung an die Behörde
 
 züglich jegliche Änderung ihres Personalbestandes sowie jede Handlung, die einen
 Bewilligungsentzug rechtfertigen könnte.
-2 Der Betrieb einer Zweigstelle in einem Konkordatskanton ist der zuständigen Be-
+2 Der
 
-hörde des Standortkantons zu melden.
+Betrieb einer Zweigstelle in einem Konkordatskanton ist der zuständigen
+Behörde des Standortkantons zu melden.
 
 3
 
 935.81
-
 Art. 12
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 Gültigkeit der Bewilligung
 
 1 Die von einer zuständigen Behörde erteilte Bewilligung ist in allen Konkordats-
 
 kantonen gültig.
+
 2 Sie ist für vier Jahre gültig und kann auf Verlangen des Inhabers erneuert werden.
 
 Art. 13
 
 Verwaltungsmassnahmen
 
-1 Die Behörde, die die Bewilligung erteilt hat, muss diese entziehen, wenn der Inha-
+1 Die Behörde, die die Bewilligung erteilt hat, muss diese entziehen, wenn der
 
-ber die in den Artikeln 8 und 9 vorgesehenen Voraussetzungen nicht mehr erfüllt
-oder wenn er schwer oder mehrmals gegen die Bestimmungen dieses Konkordats
-oder die kantonale Ausführungsgesetzgebung verstösst.
-2 Die Bewilligung wird ausserdem entzogen, wenn sie nicht mehr benutzt oder innert sechs Monaten nach ihrer Erteilung nicht benutzt wird.
-3 Die Behörde kann ebenfalls eine Verwarnung oder eine Einstellung der Bewilligung von einem bis sechs Monaten aussprechen.
+Inhaber die in den Artikeln 8 und 9 vorgesehenen Voraussetzungen nicht mehr
+erfüllt oder wenn er schwer oder mehrmals gegen die Bestimmungen dieses Konkordats oder die kantonale Ausführungsgesetzgebung verstösst.
+2 Die
+
+Bewilligung wird ausserdem entzogen, wenn sie nicht mehr benutzt oder
+innert sechs Monaten nach ihrer Erteilung nicht benutzt wird.
+3 Die Behörde kann ebenfalls eine Verwarnung oder eine Einstellung der Bewilli-
+
+gung von einem bis sechs Monaten aussprechen.
+
 4 Vorbehalten bleiben die dringenden Massnahmen, die die Behörde des Kantons, in
 
 dem die Tätigkeit ausgeübt wird, ergreifen kann, wenn das Sicherheitsunternehmen
@@ -244,6 +255,7 @@ Interkantonale Zusammenarbeit
 1 Die Konkordatskantone, in denen Sicherheitspersonal oder ein Sicherheitsunter-
 
 nehmen tätig ist, melden sich gegenseitig jede Handlung, welche den Bewilligungsentzug zur Folge haben könnte, sowie jede weitere gegen diese getroffene Verfügung.
+
 2 Im Übrigen sind die kantonalen Bestimmungen betreffend den Datenschutz und
 
 den Informationsaustausch anwendbar.
@@ -256,15 +268,17 @@ Beachtung der Gesetzgebung
 1 Die Sicherheitsunternehmen und ihr Personal haben ihre Tätigkeit in Beachtung
 
 der Gesetzgebung auszuüben.
-2 Insbesondere ist die Gewaltanwendung auf die Notwehr und auf den Notstand im
-Sinne des Strafgesetzbuches zu beschränken.
 
+2 Insbesondere ist die Gewaltanwendung auf die Notwehr und auf den Notstand im
+
+Sinne des Strafgesetzbuches zu beschränken.
 Art. 16
 
 Beziehungen zur Behörde
 a. Zusammenarbeit
 
 1 Die Personen, die diesem Konkordat unterstellt sind, vermeiden es, die Aktion der
+
 Behörden und der Polizeiorgane zu behindern.
 
 4
@@ -276,6 +290,7 @@ Konkordat über die Sicherheitsunternehmen
 2 Sie haben der Polizei spontan oder auf Verlangen gemäss den einschlägigen ge-
 
 setzlichen Vorschriften Hilfe zu leisten.
+
 3 Die Übertragung von Aufgaben von öffentlichem Interesse auf die Sicherheitsun-
 
 ternehmen bleibt vorbehalten.
@@ -289,17 +304,17 @@ Art. 18
 
 Legitimation und Werbung
 
-1 Personen, die ihre Tätigkeit ausserhalb der Räume des Unternehmens ausüben, ha-
+1 Personen, die ihre Tätigkeit ausserhalb der Räume des Unternehmens ausüben,
 
-ben einen Legitimationsausweis mit Foto, ihrem Namen, Vornamen, Geburtsdatum,
-ihrer Funktion und dem Namen oder der Firmenbezeichnung ihres Unternehmens
-bei sich zu tragen.
+haben einen Legitimationsausweis mit Foto, ihrem Namen, Vornamen, Geburtsdatum, ihrer Funktion und dem Namen oder der Firmenbezeichnung ihres Unternehmens bei sich zu tragen.
 2 Sie haben dieses Dokument auf Verlangen der Polizei oder jedes anderen daran
 
 Interessierten vorzuweisen.
-3 Die Legitimationsausweise, das Briefmaterial und die geschäftliche Werbung dür-
+3 Die
 
-fen nicht den Eindruck entstehen lassen, dass eine amtliche Funktion ausgeübt wird.
+Legitimationsausweise, das Briefmaterial und die geschäftliche Werbung
+dürfen nicht den Eindruck entstehen lassen, dass eine amtliche Funktion ausgeübt
+wird.
 Art. 19
 
 Uniformen und Fahrzeuge
@@ -307,6 +322,7 @@ Uniformen und Fahrzeuge
 1 Die benutzten Uniformen müssen sich von jenen der Kantonspolizei und der Orts-
 
 polizei deutlich unterscheiden.
+
 2 Dieselbe Regel gilt auch für die Kennzeichnung und Ausrüstung der Fahrzeuge.
 
 Art. 20
@@ -325,6 +341,7 @@ Bewaffnung
 1 Die Beschaffung und das Tragen von Waffen werden durch die Sondergesetzge-
 
 bung geregelt, unter Vorbehalt der folgenden Bestimmungen.
+
 2 Mit Ausnahme von langen Handfeuerwaffen, die zur Sicherung von Sicherheits-
 
 transporten benutzt werden und im Fahrzeug bleiben müssen, sind die Waffen auf
@@ -335,7 +352,7 @@ zu tragen.
 
 935.81
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 V. Straf- und Verwaltungsbestimmungen
 Art. 22
@@ -352,9 +369,10 @@ b.
 
 gegen die Bestimmungen der Artikel 11, 16–20 und 21 Absatz 2 verstösst.
 
-2 Die Bestimmungen des Schweizerischen Strafgesetzbuches betreffend die Übertretungen sind auf dieses Konkordat anwendbar. Die Fahrlässigkeit, der Versuch und
-die Gehilfenschaft sind jedoch strafbar.
+2 Die Bestimmungen des Schweizerischen Strafgesetzbuches betreffend die Übertre-
 
+tungen sind auf dieses Konkordat anwendbar. Die Fahrlässigkeit, der Versuch und
+die Gehilfenschaft sind jedoch strafbar.
 Art. 23
 
 Verfahren
@@ -375,7 +393,8 @@ Art. 25
 
 Aufgaben der Kantone
 
-Die Konkordatskantone sorgen für die Anwendung dieses Konkordats. Sie sind insbesondere zuständig für:
+Die Konkordatskantone sorgen für die Anwendung dieses Konkordats. Sie sind
+insbesondere zuständig für:
 a.
 
 die Regelung des anwendbaren Verfahrens;
@@ -422,9 +441,11 @@ b. Aufgaben
 1 Die Konkordatskommission regelt die Anwendung des Konkordats durch Richt-
 
 linien. Sie erfüllt zudem die Aufgaben, die ihr dieses Konkordat zuteilt.
+
 2 Sie kann der Konferenz neue Bestimmungen vorschlagen oder Empfehlungen für
 
 Verbesserungen des Konkordats unterbreiten.
+
 3 Die Konferenz kann die Konkordatskommission mit Sonderaufgaben in Zusam-
 
 menhang mit dem Konkordat beauftragen.
@@ -448,7 +469,9 @@ Art. 31
 Kündigung
 
 Ein Mitgliedkanton kann das Konkordat mittels einjähriger Vorankündigung auf
-Ende eines Jahres kündigen. Die anderen Kantone entscheiden darüber, ob das Konkordat in Kraft zu lassen ist.
+Ende eines Jahres kündigen. Die anderen Kantone entscheiden darüber, ob das
+Konkordat in Kraft zu lassen ist.
+
 Das Konkordat ist verbindlich für die folgenden Kantone:
 Kanton
 
@@ -474,4 +497,4 @@ Genf
 
 8
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
