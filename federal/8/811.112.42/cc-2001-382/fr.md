@@ -4,17 +4,19 @@ sr: "811.112.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/382"
 title: "Ordonnance du 4 octobre 2001 concernant l'expérimentation d'un modèle spécial d'enseignement et d'examens pour la Faculté de médecine de l'Université de Bâle"
 lang: "fr"
-version: "2001-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/382/20011004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-382-20011004-fr-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/382/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-382-20041101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-811.112.42
 Ordonnance
+
+811.112.42
+
 concernant l’expérimentation d’un modèle spécial
 d’enseignement et d’examens pour la Faculté de médecine
 de l’Université de Bâle
-du 4 octobre 2001 (Etat le 6 novembre 2001)
+du 4 octobre 2001 (Etat le 2 novembre 2004)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant
@@ -51,10 +53,10 @@ Programmes d’enseignement
 1 Le cursus, tel qu’établi dans le modèle, est divisé en unités d’enseignement. La
 
 Faculté fixe les objectifs du cursus pour chaque unité d’enseignement.
-2 La première année d’études porte sur les connaissances de base en sciences naturelles et en sciences humaines requises par la profession de médecin et nécessaires à
-la compréhension ultérieure de la structure et de la fonction du corps humain, du
-niveau moléculaire jusqu’à l’organisme entier dans son environnement.
+2 La première année d’études porte sur les connaissances de base en sciences natu-
 
+relles et en sciences humaines requises par la profession de médecin et nécessaires à
+la compréhension ultérieure de la structure et de la fonction du corps humain, du niveau moléculaire jusqu’à l’organisme entier dans son environnement.
 RO 2001 2558
 1
 RS 811.112.1
@@ -71,9 +73,9 @@ Professions sanitaires
 
 turelles et en sciences humaines, en les mettant en relation avec les programmes
 d’anatomie, de physiologie, de biochimie, de biologie du corps humain et de microbiologie.
-4 Les troisième la quatrième années forment une unité. Elles s’appuient sur les connaissances de base acquises pendant les deux premières années d’études et comprennent l’acquisition des fondements cliniques de la profession de médecin, y
-compris la médecine psychosociale et la santé publique.
+4 Les troisième et quatrième années forment une unité. Elles s’appuient sur les con-
 
+naissances de base acquises pendant les deux premières années d’études et comprennent l’acquisition des fondements cliniques de la profession de médecin, y compris la médecine psychosociale et la santé publique.
 Art. 4
 
 Stage de soins aux malades
@@ -90,7 +92,7 @@ Art. 5
 
 Appréciation des performances des étudiants
 
-Les prestations des étudiants sont appréciées comme suit:
+Les prestations des étudiants sont contrôlées comme suit:4
 a.
 
 pour les unités d’enseignement de la première année d’études: au cours de
@@ -107,24 +109,40 @@ pour les unités d’enseignement de la troisième année d’études: au cours 
 quatre examens et de deux évaluations complémentaires pendant l’année
 académique et à la fin de celle-ci;
 
-d.
-
-pour les unités d’enseignement de la quatrième année d’études: au cours de
-trois examens et d’une évaluation complémentaire pendant l’année académique et à la fin de celle-ci.
-
+d.5 pour les unités d’enseignement de la quatrième année d’études: au cours de
+quatre examens et d’une évaluation complémentaire pendant l’année académique et à la fin de celle-ci.
 Art. 6
 
 Système de crédits d’études et de promotion
 
 1 Des crédits d’études sont octroyés pour chaque évaluation réussie.
 2 Au cours de chaque année d’études, il faut acquérir les 60 crédits possibles pour
+
 réussir l’année.
-3 Les conditions suivantes sont applicables pour le passage à l’année d’études supérieure:
 
 3
+4
+
+5
 
 2
 
+RS 811.112.2
+Nouvelle teneur selon l'art. 16 de l'O du DFI du 21 oct 2004 sur l’expérimentation d’un
+modèle spécial d’enseignement et d’examens pour les deux premières années d’études à
+la Faculté de médecine de l’Université de Zurich (RS 811.112.243).
+Nouvelle teneur selon l'art. 16 de l'O du DFI du 21 oct 2004 sur l’expérimentation d’un
+modèle spécial d’enseignement et d’examens pour les deux premières années d’études à
+la Faculté de médecine de l’Université de Zurich (RS 811.112.243).
+
+Expérimentation d'un modèle spécial d'enseignement et d'examens
+pour la Faculté de médecine de l'Université de Bâle
+
+811.112.42
+
+3 Les conditions suivantes sont applicables pour le passage à l’année d’études supé-
+
+rieure:
 a.
 
 pour être admis en deuxième année d’études: 60 crédits;
@@ -132,13 +150,6 @@ pour être admis en deuxième année d’études: 60 crédits;
 b.
 
 pour être admis en troisième année d’études: 60 crédits;
-
-RS 811.112.2
-
-Expérimentation d'un modèle spécial d'enseignement et d'examens
-pour la Faculté de médecine de l'Université de Bâle
-
-811.112.42
 
 c.
 
@@ -208,6 +219,12 @@ f.
 
 la répartition des crédits d’études par domaine d’évaluation;
 
+3
+
+811.112.42
+
+Professions sanitaires
+
 g.
 
 les cours et tests d’accompagnement de la formation de base déclarés obligatoires par la Faculté;
@@ -220,13 +237,7 @@ i.
 
 les possibilités de répétition des première et deuxième années.
 
-3
-
-811.112.42
-
 Art. 9
-
-Professions sanitaires
 
 Conditions d’admission
 
@@ -235,9 +246,9 @@ Conditions d’admission
 res de formation de base par la Faculté, a subi les tests accompagnant la formation
 de base et s’est inscrit aux examens selon la procédure prévue par l’OPMéd.
 2 La Faculté notifie au Comité directeur des examens fédéraux pour les professions
-
 médicales (Comité directeur) les étudiants qui ne satisfont pas aux exigences posées
 à l’al. 1.
+
 Art. 10
 
 Examinateurs, notation
@@ -246,21 +257,24 @@ Examinateurs, notation
 
 ment dans le cadre du modèle. Ils sont désignés par le Comité directeur, sur proposition de la Faculté.
 2 La Faculté désigne un examinateur responsable par année d’études et informe le
+
 Comité directeur de son choix.
 3 Les
 
 épreuves écrites sont évaluées par un seul examinateur. Les autres types
 d’évaluation sont dirigés et évalués par deux examinateurs.
-4 Le président de la commission d’examens (président local ou suppléant du président local) assiste aux examens oraux. Les épreuves pratiques sont, si possible, supervisées par le président de la commission d’examens.
 
+4 Le président de la commission d’examens (président local ou suppléant du prési-
+
+dent local) assiste aux examens oraux. Les épreuves pratiques sont, si possible, supervisées par le président de la commission d’examens.
 Art. 11
 
 Promulgation des résultats des examens
 
 1 La Faculté communique les résultats des examens au président local.
 2 Le président local communique aux candidats le résultat de chaque examen par
-voie de décision.
 
+voie de décision.
 Art. 12
 
 Exclusion définitive
@@ -273,24 +287,24 @@ Art. 13
 Voies de recours
 
 Les voies de recours sont régies par l’art. 46 OPMéd et par les dispositions de la loi
-fédérale du 20 décembre 1968 sur la procédure administrative4.
-Art. 14
-
-Procédures spéciales d’évaluation
-
-Outre les procédures d’examen au sens de l’OPMéd et de l’ordonnance du 30 juin
-1983 réglant les modalités du procédé des examens fédéraux des professions médicales5, la Faculté applique les procédures spéciales ci-après:
-4
-5
+fédérale du 20 décembre 1968 sur la procédure administrative6.
+6
 
 4
 
 RS 172.021
-RS 811.112.18
 
 Expérimentation d'un modèle spécial d'enseignement et d'examens
 pour la Faculté de médecine de l'Université de Bâle
 
+Art. 14
+
+811.112.42
+
+Procédures spéciales d’évaluation
+
+Outre les procédures d’examen au sens de l’OPMéd et de l’ordonnance du 30 juin
+1983 réglant les modalités du procédé des examens fédéraux des professions médicales7, la Faculté applique les procédures spéciales ci-après:
 a.
 
 examen clinique objectivement structuré (ECOS);
@@ -300,8 +314,6 @@ b.
 évaluation complémentaire (rapport sur le cursus).
 
 Art. 15
-
-811.112.42
 
 ECOS
 
@@ -313,6 +325,7 @@ quatre heures.
 
 chaque ECOS, un seul examinateur est responsable de l’ensemble de
 l’examen.
+
 4 Les prestations des étudiants à une station sont appréciées par un examinateur sur
 
 la base de critères d’évaluation définis au préalable.
@@ -340,6 +353,8 @@ Emoluments
 Les émoluments suivants sont perçus pour l’évaluation des étudiants:
 Francs
 
+7
+
 a.
 
 en première année d’études:
@@ -364,23 +379,20 @@ en quatrième année d’études:
 
 230
 
+RS 811.112.18
+
+5
+
+811.112.42
 Art. 18
+
+Professions sanitaires
 
 Indemnisation des praticiens libéraux
 
 Les praticiens libéraux reçoivent un supplément de 200 % sur les indemnités fixées
 aux art. 7 et 11 de l’ordonnance du 12 novembre 1984 fixant les taxes et indemnités
-relatives aux examens fédéraux des professions médicales6.
-
-6
-
-RS 811.112.11
-
-5
-
-811.112.42
-
-Professions sanitaires
+relatives aux examens fédéraux des professions médicales8.
 
 Section 6
 
@@ -402,9 +414,8 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er novembre 1999 concernant l’expérimentation d’un modèle
-spécial d’enseignement et d’examens à la Faculté de médecine de l’Université de
-Bâle7 est abrogée.
+L’ordonnance du 1er novembre 1999 concernant l’expérimentation d’un modèle spécial d’enseignement et d’examens à la Faculté de médecine de l’Université de Bâle9
+est abrogée.
 Art. 22
 
 Dispositions transitoires
@@ -438,11 +449,23 @@ pour les examens des troisième et quatrième années:
 
 en 2002
 
-4 Le Comité directeur, sur proposition de la Faculté, décide de la prise en compte
+4 Le Comité directeur, sur proposition de la Faculté, décide de la prise en compte des
 
-des examens passés selon l’ancien système lors des évaluations relevant du présent
-modèle.
+examens passés selon l’ancien système lors des évaluations relevant du présent modèle.
+8
+9
+
+6
+
+RS 811.112.11
+[RO 1999 2875]
+
+Expérimentation d'un modèle spécial d'enseignement et d'examens
+pour la Faculté de médecine de l'Université de Bâle
+
 Art. 23
+
+811.112.42
 
 Entrée en vigueur
 
@@ -450,6 +473,8 @@ La présente ordonnance entre en vigueur le 4 octobre 2001.
 
 7
 
-6
+811.112.42
 
-[RO 1999 2875]
+8
+
+Professions sanitaires
