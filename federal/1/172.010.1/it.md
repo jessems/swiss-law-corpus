@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020101-it-pdf-a.pdf"
+version: "2002-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’Amministrazione
 172.010.1
 
 (OLOGA)
-del 25 novembre 1998 (Stato 11 dicembre 2001)
+del 25 novembre 1998 (Stato 25 giugno 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge del 21 marzo 19971 sull’organizzazione del
@@ -559,15 +559,15 @@ Controllo dei compiti della Confederazione
 piti, le loro prestazioni, le loro procedure e la loro organizzazione in funzione delle
 necessità e della conformità ai principi degli articoli 11 e 12; provvedono affinché
 vengano prese le corrispondenti misure di adeguamento e di rinuncia.
-2 Per il controllo dei compiti essenziali della Confederazione, la Cancelleria federale
 
-sottopone un programma per approvazione al Consiglio federale in base alle propo9
+9
 
 172.010.1
 
 Organizzazione dell’Amministrazione federale
 
-ste dei dipartimenti. Sui risultati del controllo fa un rapporto riassuntivo al Consiglio
+2 Per il controllo dei compiti essenziali della Confederazione, la Cancelleria federale
+sottopone un programma per approvazione al Consiglio federale in base alle proposte dei dipartimenti. Sui risultati del controllo fa un rapporto riassuntivo al Consiglio
 federale.
 3 Il CCF sviluppa la procedura per il controllo dei compiti della Confederazione e
 gestisce l’inventario dei controlli in base alle indicazioni dei dipartimenti, della
@@ -829,9 +829,10 @@ l’art. 13 dell’O del 25 ott. 2000 concernente la promozione dell’immagine 
 all’estero (RS 194.11), l’art. 12 cpv. 2 dell’O del 4 dic. 2000 sul servizio informazioni
 (RS 510.291), il n. II dell’O del 4 dic. 2000 (RU 2001 265), l’art. 33 n. 1 dell’O
 dell’11 dic. 2000 sull’organizzazione del Dipartimento federale delle finanze, in vigore
-dal 1° feb. 2001 (RS 172.215.1) e l’art. 13 n. 1 dell’O del 28 set. 2001 concernente
-l’organizzazione dell’Istituto svizzero per gli agenti terapeutici, in vigore dal 1° gen. 2002
-(RS 812.216).
+dal 1° feb. 2001 (RS 172.215.1), l’art. 13 n. 1 dell’O del 28 set. 2001 concernente
+l’organizzazione dell’Istituto svizzero per gli agenti terapeutici (RS 812.216), il n. II
+dell’O del 10 apr. 2002 (RU 2002 1155) e il n. II dell’O del 1° mag. 2002 (RU 2002
+1453).
 
 Organizzazione del Governo e dell’Amministrazione - O
 
@@ -866,6 +867,10 @@ Direzione dello sviluppo e della cooperazione
 Direktion für Entwicklung und Zusammenarbeit
 Direction du développement et de la coopération
 Direcziun per svilup e cooperaziun
+Direzione delle risorse e della rete esterna
+Direktion für Ressourcen und Aussennetz
+Direction des ressources et du réseau extérieur
+Direcziun per resursas e rait exteriura
 2. Unità dell’Amministrazione federale decentralizzata:
 Presenza Svizzera
 Präsenz Schweiz
@@ -1032,7 +1037,7 @@ Institut federal da proprietad intellectuala
 
 Dipartimento federale della difesa, della protezione della popolazione
 e dello sport
-Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
 Département fédéral de la défense, de la protection de la population
 et des sports
 Departament federal da defensiun, protecziun da la populaziun e sport
@@ -1041,10 +1046,14 @@ Segreteria generale
 Generalsekretariat
 Secrétariat général
 Secretariat general
-Ufficio federale di topografia
-Bundesamt für Landestopographie
-Office fédéral de la topographie
-Uffizi federal da topografia
+Direzione della politica di sicurezza
+Direktion für Sicherheitspolitik
+Direction de la politique de sécurité
+Direcziun da la politica da securezza
+Aggruppamento dell’armamento
+Gruppe Rüstung
+Groupement de l’armement
+Gruppa d’armament
 Ufficio dell’uditore in capo
 Oberauditorat
 Office de l’auditeur en chef
@@ -1061,10 +1070,6 @@ Stato maggiore generale
 Generalstab
 Etat-major général
 Stab general
-Gruppo del personale dell’esercito di stato maggiore generale
-Untergruppe Personelles der Armee des Generalstabes
-Groupe du personnel de l’armée de l’état-major général
-Gruppa dal persunal da l’armada dal stab general
 
 19
 
@@ -1072,6 +1077,10 @@ Gruppa dal persunal da l’armada dal stab general
 
 Organizzazione dell’Amministrazione federale
 
+Gruppo del personale dell’esercito di stato maggiore generale
+Untergruppe Personelles der Armee des Generalstabes
+Groupe du personnel de l’armée de l’état-major général
+Gruppa dal persunal da l’armada dal stab general
 Servizio informazioni militare di Stato maggiore generale
 Militärischer Nachrichtendienst des Generalstabes
 Renseignement militaire de l’état-major général
@@ -1107,6 +1116,13 @@ Groupe de la promotion de la paix et de la coopération en matière de
 sécurité
 Gruppa da promoziun da la pasch e cooperaziun da segirezza dal stab
 general
+
+20
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
+
 Forze terrestri
 Heer
 Forces terrestres
@@ -1115,13 +1131,6 @@ Gruppo della condotta dell’istruzione delle Forze terrestri
 Untergruppe Ausbildungsführung des Heeres
 Groupe de la direction de l’instruction des Forces terrestres
 Gruppa da direcziun da l’instrucziun da truppas terrestras
-
-20
-
-Organizzazione del Governo e dell’Amministrazione - O
-
-172.010.1
-
 Ufficio federale delle intendenze delle Forze terrestri
 Bundesamt für Betriebe des Heeres
 Office fédéral des exploitations des Forces terrestres
@@ -1157,6 +1166,12 @@ Aviatica militara
 Gruppo operazioni delle Forze aeree
 Untergruppe Operationen der Luftwaffe
 Groupe des opérations des Forces aériennes
+21
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 Gruppa d’operaziuns d’aviatica militara
 Ufficio federale dell’istruzione delle Forze aeree
 Bundesamt für Ausbildung der Luftwaffe
@@ -1166,12 +1181,6 @@ Ufficio federale degli esercizi delle Forze aeree
 Bundesamt für Betriebe der Luftwaffe
 Office fédéral des exploitations des Forces aériennes
 Uffizi federal per manaschis d’aviatica militara
-21
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 Aggruppamento dell’armamento
 Gruppe Rüstung
 Groupement de l’armement
@@ -1193,8 +1202,18 @@ Ufficio federale del materiale dell’esercito e delle costruzioni
 Bundesamt für Armeematerial und Bauten
 Office fédéral du matériel d’armée et des constructions
 Uffizi federal per material d’armada ed edifizis
+Ufficio federale di topografia
+Bundesamt für Landestopographie
+Office fédéral de topographie
+Uffizi federal da topografia
 2. Unità dell’Amministrazione federale decentralizzata:
 Nessuna
+
+22
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
 
 Eidgenössisches Finanzdepartement
 Département fédéral des finances
@@ -1213,13 +1232,6 @@ Ufficio federale del personale
 Eidgenössisches Personalamt
 Office fédéral du personnel
 Uffizi federal dal persunal
-
-22
-
-Organizzazione del Governo e dell’Amministrazione - O
-
-172.010.1
-
 Cassa federale d’assicurazione
 Eidgenössische Versicherungskasse
 Caisse fédérale d’assurance
@@ -1245,6 +1257,13 @@ Regìa federale degli alcool
 Régie fédérale des alcools
 Eidgenössische Alkoholverwaltung
 Administraziun federala d’alcohol
+
+23
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 Controllo federale delle finanze
 Contrôle fédéral des finances
 Eidgenössische Finanzkontrolle
@@ -1253,12 +1272,6 @@ Commissione federale delle banche
 Commission fédérale des banques
 Eidgenössische Bankenkommission
 Cumissiun federala da bancas
-
-23
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Dipartimento federale dell’economia
 Eidgenössisches Volkswirtschaftsdepartement
@@ -1293,6 +1306,12 @@ Ufficio federale per l’approvvigionamento economico del Paese
 Bundesamt für wirtschaftliche Landesversorgung
 Office fédéral pour l’approvisionnement économique du pays
 Uffizi federal per il provediment economic dal pajais
+24
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
+
 Ufficio federale delle abitazioni
 Bundesamt für Wohnungswesen
 Office fédéral du logement
@@ -1302,12 +1321,6 @@ Commissione della concorrenza
 Wettbewerbskommission
 Commission de la concurrence
 Cummissiun da concurrenza
-
-24
-
-Organizzazione del Governo e dell’Amministrazione - O
-
-172.010.1
 
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni
@@ -1341,6 +1354,12 @@ Ufficio federale delle strade
 Bundesamt für Strassen
 Office fédéral des routes
 Uffizi federal da vias
+25
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 Ufficio federale delle comunicazioni
 Bundesamt für Kommunikation
 Office fédéral de la communication
@@ -1353,12 +1372,6 @@ Ufficio federale dello sviluppo territoriale
 Bundesamt für Raumentwicklung
 Office fédéral du développement territorial
 Uffizi federal da svilup dal territori
-25
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 2. Unità dell’Amministrazione federale decentralizzata:
 Ufficio d’inchiesta sugli infortuni aeronautici e Ufficio d’inchiesta sugli
 infortuni ferroviari

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020101-fr-pdf-a.pdf"
+version: "2002-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 11 décembre 2001)
+du 25 novembre 1998 (Etat le 25 juin 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation du
@@ -423,7 +423,9 @@ Art. 18
 Grandes lignes de la politique gouvernementale
 (Art. 45bis LREC6)
 
-1 Les Grandes lignes de la politique gouvernementale indiquent l’orientation politique générale de l’activité gouvernementale pendant une législature.
+1 Les Grandes lignes de la politique gouvernementale indiquent l’orientation politi-
+
+que générale de l’activité gouvernementale pendant une législature.
 2 Elles dressent un bilan de la législature précédente.
 3 Elles fixent les objectifs et les résultats à atteindre, indiquent les mesures prioritaires, ainsi que les domaines dans lesquels l’offre de prestations de l’Etat doit faire
 l’objet d’un réexamen ou être réduite.
@@ -860,23 +862,23 @@ Annexe15
 
 Liste des unités de l’administration fédérale
 L’administration fédéral se compose des unités suivantes:
-A. Die Bundeskanzlei:
-Chancellerie fédérale:
+A. Chancellerie fédérale:
+Die Bundeskanzlei:
 Cancelleria federale:
 Chanzlia federala:
 1. Unités de l’administration fédérale centrale:
 Pas d’offices
-Verwaltungskontrolle des Bundesrates
 Service de contrôle administratif du Conseil fédéral
+Verwaltungskontrolle des Bundesrates
 Servizio di controllo amministrativo del Consiglio federale
 Controlla administrativa dal cussegl federal
 2. Unités de l’administration fédérale décentralisée:
-Eidgenössischer Datenschutzbeauftragter
 Préposé fédéral à la protection des données
+Eidgenössischer Datenschutzbeauftragter
 Incaricato federale della protezione dei dati
 Incumbensà federal per la protecziun da datas
-Parlamentsdienste
 Services du Parlement
+Parlamentsdienste
 Servizi del Parlamento
 Servetschs da parlament
 
@@ -897,45 +899,50 @@ fédéral de l’intérieur (RS 172.212.1), l’art. 13 de l’O du 25 oct. 2000
 l’image de la Suisse à l’étranger (RS 194.11), l’art. 12 al. 2 de l’O du 4 déc. 2000 sur le
 renseignement (RS 510.291), le ch. II de l’O du 4 déc. 2000 (RO 2001 265), l’art. 33 ch.
 1 de l’O du 11 déc. 2000 sur l’organisation du Département fédéral des finances (RS
-172.215.1) et l'art. 13 ch. 1 de l'O du 28 sept. 2001 sur l'organisation de l'Institut suisse
-des produits pharmaceutiques, en vigueur depuis le 1er janv. 2002 (RS 812.216).
+172.215.1), l’art. 13 ch. 1 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
+des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 2002
+(RO 2002 1155) et du 1er mai 2002 (RO 2002 1453).
 
 Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
-B. Die Departemente:
-Départements:
+B. Départements:
+Die Departemente:
 Dipartimenti:
 Departaments:
-Eidgenössisches Departement für auswärtige Angelegenheiten
 Département fédéral des affaires étrangères
+Eidgenössisches Departement für auswärtige Angelegenheiten
 Dipartimento federale degli affari esteri
 Departament federal dals affars exteriurs
 1. Unités de l’administration fédérale centrale:
-Generalsekretariat
 Secrétariat général
+Generalsekretariat
 Segreteria generale
 Secretariat general
-Staatssekretariat
 Secrétariat d’Etat
+Staatssekretariat
 Segreteria di Stato
 Secretariat da stadi
-Politische Direktion
 Direction politique
+Politische Direktion
 Direzione politica
 Direcziun politica
-Direktion für Völkerrecht
 Direction du droit international public
+Direktion für Völkerrecht
 Direzione del diritto internazionale pubblico
 Direcziun per dretg internaziunal public
-Direktion für Entwicklung und Zusammenarbeit
 Direction du développement et de la coopération
+Direktion für Entwicklung und Zusammenarbeit
 Direzione dello sviluppo e della cooperazione
 Direcziun per svilup e cooperaziun
+Direction des ressources et du réseau extérieur
+Direktion für Ressourcen und Aussennetz
+Direzione delle risorse e della rete esterna
+Direcziun per resursas e rait exteriura
 2. Unités de l’administration fédérale décentralisée:
-Präsenz Schweiz
 Présence Suisse
+Präsenz Schweiz
 Presenza Svizzera
 Preschientscha Svizra
 
@@ -945,45 +952,45 @@ Preschientscha Svizra
 
 Organisation de l'administration fédérale
 
-Eidgenössisches Departement des Innern
 Département fédéral de l’intérieur
+Eidgenössisches Departement des Innern
 Dipartimento federale dell’interno
 Departament federal da l’intern
 1. Unités de l’administration fédérale centrale:
-Generalsekretariat
 Secrétariat général
+Generalsekretariat
 Segreteria generale
 Secretariat general
-Eidgenössisches Büro für die Gleichstellung von Frau und Mann
 Bureau fédéral de l’égalité entre femmes et hommes
+Eidgenössisches Büro für die Gleichstellung von Frau und Mann
 Ufficio federale per l’uguaglianza fra donna e uomo
 Uffizi federal per l’egualitad tranter dunna ed um
-Bundesamt für Kultur
 Office fédéral de la culture
+Bundesamt für Kultur
 Ufficio federale della cultura
 Uffizi federal da cultura
-Schweizerisches Bundesarchiv
 Archives fédérales
+Schweizerisches Bundesarchiv
 Archivio federale
 Archiv federal
-Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 Office fédéral de météorologie et de climatologie (MétéoSuisse)
+Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
 Uffizi federal per meteorologia e climatologia (MeteoSvizra)
-Bundesamt für Gesundheit
 Office fédéral de la santé publique
+Bundesamt für Gesundheit
 Ufficio federale della sanità pubblica
 Uffizi federal da sanitad
-Bundesamt für Statistik
 Office fédéral de la statistique
+Bundesamt für Statistik
 Ufficio federale di statistica
 Uffizi federal da statistica
-Bundesamt für Sozialversicherung
 Office fédéral des assurances sociales
+Bundesamt für Sozialversicherung
 Ufficio federale delle assicurazioni sociali
 Uffizi federal d’assicuranzas socialas
-Bundesamt für Militärversicherung
 Office fédéral de l’assurance militaire
+Bundesamt für Militärversicherung
 Ufficio federale dell’assicurazione militare
 Uffizi federal d’assicuranza militara
 
@@ -993,47 +1000,47 @@ Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
-Gruppe für Wissenschaft und Forschung
 Groupement de la science et de la recherche
+Gruppe für Wissenschaft und Forschung
 Aggruppamento per la scienza e la ricerca
 Gruppa per scienza e perscrutaziun
-Staatssekretariat
 Secrétariat d’Etat
+Staatssekretariat
 Segreteria di Stato
 Secretariat da stadi
-Bundesamt für Bildung und Wissenschaft
 Office fédéral de l’éducation et de la science
+Bundesamt für Bildung und Wissenschaft
 Ufficio federale dell’educazione e della scienza
 Uffizi federal per furmaziun e scienza
 2. Unités de l’administration fédérale décentralisée:
-Eidgenössische Technische Hochschulen
 Ecoles polytechniques fédérales
+Eidgenössische Technische Hochschulen
 Politecnici federali
 Scolas politecnicas federalas
-Rat der Eidgenössischen Technischen Hochschulen
 Conseil des écoles polytechniques fédérales
+Rat der Eidgenössischen Technischen Hochschulen
 Consiglio dei politecnici federali
 Cussegl da las scolas politecnicas federalas
-Paul Scherrer Institut
 Institut Paul Scherrer
+Paul Scherrer Institut
 Istituto Paul Scherrer
 Institut Paul Scherrer
-Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft
 Institut fédéral de recherches sur la forêt, la neige et le paysage
+Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft
 Istituto federale di ricerca per la foresta, la neve e il paesaggio
 Institut federal per la perscrutaziun da guaud, naiv e cuntrada
-Eidgenössische Materialprüfungs- und Forschungsanstalt
 Laboratoire fédéral d’essai des matériaux et de recherches
+Eidgenössische Materialprüfungs- und Forschungsanstalt
 Laboratorio federale di prova dei materiali e di ricerca
 Institut federal da controlla da material e da perscrutaziun
+Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
 Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
 Gewässerschutz
-Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
 Istituto federale per l’approvvigionamento, la depurazione e la protezione delle
 acque
 Institut federal per provediment, serenaziun e protecziun da las auas
-Swissmedic, Schweizerisches Heilmittelinstitut
 Swissmedic, Institut suisse des produits thérapeutiques
+Swissmedic, Schweizerisches Heilmittelinstitut
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 Swissmedic, Institut svizzer per products terapeutics
 Swissmedic, Swiss Agency for Therapeutic Products
@@ -1044,46 +1051,46 @@ Swissmedic, Swiss Agency for Therapeutic Products
 
 Organisation de l'administration fédérale
 
-Eidgenössisches Justiz-und Polizeidepartement
 Département fédéral de justice et police
+Eidgenössisches Justiz-und Polizeidepartement
 Dipartimento federale di giustizia e polizia
 Departament federal da giustia e polizia
 1. Unités de l’administration fédérale centrale:
-Generalsekretariat
 Secrétariat général
+Generalsekretariat
 Segreteria generale
 Secretariat general
-Bundesamt für Justiz
 Office fédéral de la justice
+Bundesamt für Justiz
 Ufficio federale di giustizia
 Uffizi federal da guistia
-Bundesamt für Polizei
 Office fédéral de la police
+Bundesamt für Polizei
 Ufficio federale di polizia
 Uffizi federal da polizia
-Bundesamt für Ausländerfragen
 Office fédéral des étrangers
+Bundesamt für Ausländerfragen
 Ufficio federale degli stranieri
 Uffizi federal per esters
-Bundesamt für Privatversicherungen
 Office fédéral des assurances privées
+Bundesamt für Privatversicherungen
 Ufficio federale delle assicurazioni private
 Uffizi federal d’assicuranzas privatas
-Bundesamt für Metrologie und Akkreditierung
 Office fédéral de métrologie et d’accréditation
+Bundesamt für Metrologie und Akkreditierung
 Ufficio federale di metrologia e accreditamento
 Uffizi federal da metrologia e d’accreditaziun
-Bundesamt für Flüchtlinge
 Office fédéral des réfugiés
+Bundesamt für Flüchtlinge
 Ufficio federale dei rifugiati
 Uffizi federal per fugitivs
 2. Unités de l’administration fédérale décentralisée:
-Schweizerisches Institut für Rechtsvergleichung
 Institut suisse de droit comparé
+Schweizerisches Institut für Rechtsvergleichung
 Istituto svizzero di diritto comparato
 Institut svizzer da dretg cumparativ
-Eidgenössisches Institut für Geistiges Eigentum
 Institut fédéral de la Propriété Intellectuelle
+Eidgenössisches Institut für Geistiges Eigentum
 Istituto federale della proprietà intellettuale
 Institut federal da proprietad intellectuala
 
@@ -1093,44 +1100,44 @@ Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
-Bundesanwaltschaft
 Ministère public de la Confédération
+Bundesanwaltschaft
 Ministero pubblico della Confederazione
 Procura publica federala
 
-Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 Département fédéral de la défense, de la protection de la population
 et des sports
+Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 Dipartimento federale della difesa, della protezione della popolazione
 e dello sport
 Departament federal da defensiun, protecziun da la populaziun e sport
 1. Unités de l’administration fédérale centrale:
-Generalsekretariat
 Secrétariat général
+Generalsekretariat
 Segreteria generale
 Secretariat general
-Bundesamt für Landestopographie
-Office fédéral de la topographie
-Ufficio federale di topografia
-Uffizi federal da topografia
-Oberauditorat
+Direction de la politique de sécurité
+Direktion für Sicherheitspolitik
+Direzione della politica di sicurezza
+Direcziun da la politica da securezza
 Office de l’auditeur en chef
+Oberauditorat
 Ufficio dell’uditore in capo
 Auditorat superiur
-Bundesamt für Sport
 Office fédéral du sport
+Bundesamt für Sport
 Ufficio federale dello sport
 Uffizi federal da sport
-Bundesamt für Zivilschutz
 Office fédéral de la protection civile
+Bundesamt für Zivilschutz
 Ufficio federale della protezione civile
 Uffizi federal da protecziun civila
-Generalstab
 Etat-major général
+Generalstab
 Stato maggiore generale
 Stab general
-Untergruppe Personelles der Armee des Generalstabes
 Groupe du personnel de l’armée de l’état-major général
+Untergruppe Personelles der Armee des Generalstabes
 Gruppo del personale dell’esercito di stato maggiore generale
 Gruppa dal persunal da l’armada dal stab general
 
@@ -1140,44 +1147,47 @@ Gruppa dal persunal da l’armada dal stab general
 
 Organisation de l'administration fédérale
 
-Militärischer Nachrichtendienst des Generalstabes
 Renseignement militaire de l’état-major général
+Militärischer Nachrichtendienst des Generalstabes
 Servizio informazioni di Stato maggiore generale
 Servetsch d’infurmaziun militar dal stab general
-Untergruppe Operationen des Generalstabes
 Groupe des opérations de l’état-major général
+Untergruppe Operationen des Generalstabes
 Gruppo operazioni di Stato maggiore generale
 Gruppa d’operaziuns dal stab general
-Untergruppe Logistik des Generalstabes
 Groupe de la logistique de l’état-major général
+Untergruppe Logistik des Generalstabes
 Gruppo della logistica di Stato maggiore generale
 Gruppa da logistica dal stab general
-Untergruppe Planung des Generalstabes
 Groupe de la planification de l’état-major général
+Untergruppe Planung des Generalstabes
 Gruppo della pianificazione di Stato maggiore generale
 Gruppa da planisaziun dal stab general
-Untergruppe Führungsunterstützung des Generalstabes
 Groupe de l’aide au commandement de l’état-major général
+Untergruppe Führungsunterstützung des Generalstabes
 Gruppo dell’aiuto alla condotta di Stato maggiore generale
 Gruppa d’agid al commando dal stab general
-Untergruppe Sanität des Generalstabes
 Groupe des affaires sanitaires de l’état-major général
+Untergruppe Sanität des Generalstabes
 Gruppo della sanità di Stato maggiore generale
 Gruppa da sanitad dal stab general
-Untergruppe Doktrin und Operative Schulung
 Groupe de la doctrine et de l’instruction opérative
+Untergruppe Doktrin und Operative Schulung
 Gruppo della dottrina e dell’istruzione operativa
 Gruppa da doctrina e d’instrucziun operativa
-Untergruppe Friedensförderung und Sicherheitskooperation des Generalstabes
-Groupe de la promotion de la paix et de la coopération en matière de sécurité
+Groupe de la promotion de la paix et de la coopération en matière
+de sécurité
+Untergruppe Friedensförderung und Sicherheitskooperation
+des Generalstabes
 Gruppo promovimento della pace e cooperazione per la sicurezza
-Gruppa da promoziun da la pasch e cooperaziun da segirezza dal stab general
-Heer
+Gruppa da promoziun da la pasch e cooperaziun da segirezza dal stab
+general
 Forces terrestres
+Heer
 Forze terrestri
 Truppas terrestras
-Untergruppe Ausbildungsführung des Heeres
 Groupe de la direction de l’instruction des Forces terrestres
+Untergruppe Ausbildungsführung des Heeres
 Gruppo della condotta dell’istruzione delle Forze terrestri
 Gruppa da direcziun da l’instrucziun da truppas terrestras
 
@@ -1187,48 +1197,48 @@ Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
-Bundesamt für Betriebe des Heeres
 Office fédéral des exploitations des Forces terrestres
+Bundesamt für Betriebe des Heeres
 Ufficio federale delle intendenze delle Forze terrestri
 Uffizi federal per manaschis da truppas terrestras
-Kommando Festungswachtkorps
 Commandement du Corps des gardes-fortifications
+Kommando Festungswachtkorps
 Comando del Corpo della guardia delle fortificazioni
 Commando dal corp da guardiafortezzas
-Untergruppe Lehrpersonal des Heeres
 Groupe du personnel enseignant des Forces terrestres
+Untergruppe Lehrpersonal des Heeres
 Gruppo del personale insegnante delle Forze terrestri
 Gruppa dal persunal d’instrucziun da truppas terrestras
-Kommando Armee-Ausbildungszentrum Luzern
 Commandement du Centre d’instruction de l’armée à Lucerne
+Kommando Armee-Ausbildungszentrum Luzern
 Comando del Centro d’istruzione dell’esercito di Lucerna
 Commando dal center d’instrucziun da l’armada a Lucerna
-Bundesamt für Kampftruppen
 Office fédéral des armes de combat
+Bundesamt für Kampftruppen
 Ufficio federale delle truppe da combattimento
 Uffizi federal da las truppas da cumbat
-Bundesamt für Unterstützungstruppen
 Office fédéral des armes et des services d’appui
+Bundesamt für Unterstützungstruppen
 Ufficio federale delle truppe di supporto
 Uffizi federal da truppas da sustegn
-Bundesamt für Logistiktruppen
 Office fédéral des armes et des services de la logistique
+Bundesamt für Logistiktruppen
 Ufficio federale delle truppe della logistica
 Uffizi federal da truppas da logistica
-Luftwaffe
 Forces aériennes
+Luftwaffe
 Forze aeree
 Aviatica militara
-Untergruppe Operationen der Luftwaffe
 Groupe des opérations des Forces aériennes
+Untergruppe Operationen der Luftwaffe
 Gruppo operazioni delle Forze aeree
 Gruppa d’operaziuns d’aviatica militara
-Bundesamt für Ausbildung der Luftwaffe
 Office fédéral de l’instruction des Forces aériennes
+Bundesamt für Ausbildung der Luftwaffe
 Ufficio federale dell’istruzione delle Forze aeree
 Uffizi federal per l’instrucziun d’aviatica militara
-Bundesamt für Betriebe der Luftwaffe
 Office fédéral des exploitations des Forces aériennes
+Bundesamt für Betriebe der Luftwaffe
 Ufficio federale degli esercizi delle Forze aeree
 Uffizi federal per manaschis d’aviatica militara
 
@@ -1238,47 +1248,47 @@ Uffizi federal per manaschis d’aviatica militara
 
 Organisation de l'administration fédérale
 
-Gruppe Rüstung
 Groupement de l’armement
+Gruppe Rüstung
 Aggruppamento dell’armamento
 Gruppa d’armament
-Zentralverwaltung der Gruppe Rüstung
 Administration centrale du groupement de l’armement
+Zentralverwaltung der Gruppe Rüstung
 Amministrazione centrale dell’aggruppamento dell’armamento
 Administraziun centrala da la gruppa d’armament
+Office fédéral des systèmes d’armes des Forces aériennes et des systèmes
+de commandement
 Bundesamt für Luftwaffen- und Führungssysteme
-Office fédéral des systèmes d’armes des Forces aériennes et des systèmes de
-commandement
 Ufficio federale dell’aeronautica militare e dei sistemi di condotta
 Uffizi federal per sistems d’aviatica militara e da commando
-Bundesamt für Waffensysteme und Munition
 Office fédéral des systèmes d’armes et des munitions
+Bundesamt für Waffensysteme und Munition
 Ufficio federale dei sistemi d’arma e delle munizioni
 Uffizi federal per sistems d’armas e muniziun
-Bundesamt für Armeematerial und Bauten
 Office fédéral du matériel d’armée et des constructions
+Bundesamt für Armeematerial und Bauten
 Ufficio federale del materiale dell’esercito e delle costruzioni
 Uffizi federal per material d’armada ed edifizis
+Office fédéral de la topographie
+Bundesamt für Landestopographie
+Ufficio federale di topografia
+Uffizi federal da topografia
 2. Unités de l’administration fédérale décentralisée:
 Aucune
 
-Eidgenössisches Finanzdepartement
 Département fédéral des finances
+Eidgenössisches Finanzdepartement
 Dipartimento federale delle finanze
 Departament federal da finanzas
 1. Unités de l’administration fédérale centrale:
-Generalsekretariat
 Secrétariat général
+Generalsekretariat
 Segreteria generale
 Secretariat general
-Eidgenössische Finanzverwaltung
 Administration fédérale des finances
+Eidgenössische Finanzverwaltung
 Amministrazione federale delle finanze
 Administraziun federala da finanzas
-Eidgenössisches Personalamt
-Office fédéral du personnel
-Ufficio federale del personale
-Uffizi federal dal persunal
 
 22
 
@@ -1286,37 +1296,41 @@ Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
-Eidgenössische Versicherungskasse
+Office fédéral du personnel
+Eidgenössisches Personalamt
+Ufficio federale del personale
+Uffizi federal dal persunal
 Caisse fédérale d’assurance
+Eidgenössische Versicherungskasse
 Cassa federale d’assicurazione
 Cassa federala d’assicuranza
-Eidgenössische Steuerverwaltung
 Administration fédérale des contributions
+Eidgenössische Steuerverwaltung
 Amministrazione federale delle contribuzioni
 Administraziun federala da taglia
-Eidgenössische Zollverwaltung
 Administration fédérale des douanes
+Eidgenössische Zollverwaltung
 Amministrazione federale delle dogane
 Administraziun federala da duana
-Bundesamt für Informatik und Telekommunikation
 Office fédéral de l’informatique et de la télécommunication
+Bundesamt für Informatik und Telekommunikation
 Ufficio federale dell’informatica e della telecomunicazione
 Uffizi federal da l’informatica e dalla telecommunicaziun
-Bundesamt für Bauten und Logistik
 Office fédéral des constructions et de la logistique
+Bundesamt für Bauten und Logistik
 Ufficio federale delle costruzioni e della logistica
 Uffizi federal per edifizis e logistica
 2. Unités de l’administration fédérale décentralisée:
-Eidgenössische Alkoholverwaltung
 Régie fédérale des alcools
+Eidgenössische Alkoholverwaltung
 Regia federale degli alcool
 Administraziun federala d’alcohol
-Eidgenössische Finanzkontrolle
 Contrôle fédéral des finances
+Eidgenössische Finanzkontrolle
 Controllo federale delle finanze
 Controlla federala da finanzas
-Eidgenössische Bankenkommission
 Commission fédérale des banques
+Eidgenössische Bankenkommission
 Commissione federale delle banche
 Cumissiun federala da bancas
 
@@ -1326,46 +1340,46 @@ Cumissiun federala da bancas
 
 Organisation de l'administration fédérale
 
-Eidgenössisches Volkswirtschaftsdepartement
 Département fédéral de l’économie
+Eidgenössisches Volkswirtschaftsdepartement
 Dipartimento federale dell’economia
 Departament federal d’economia
 1. Unités de l’administration fédérale centrale:
-Generalsekretariat
 Secrétariat général
+Generalsekretariat
 Segreteria generale
 Secretariat general
-Preisüberwachung
 Surveillance des prix
+Preisüberwachung
 Sorveglianza dei prezzi
 Surveglianza da pretschs
-Staatssekretariat für Wirtschaft
 Secrétariat d’Etat à l’économie
+Staatssekretariat für Wirtschaft
 Segretariato di Stato dell’economia
 Secretariat da stadi per l’economia
-Bundesamt für Berufsbildung und Technologie
 Office fédéral de la formation professionnelle et de la technologie
+Bundesamt für Berufsbildung und Technologie
 Ufficio federale della formazione professionale e della tecnologia
 Uffizi federal per la furmaziun professiunala e per la tecnologia
-Bundesamt für Landwirtschaft
 Office fédéral de l’agriculture
+Bundesamt für Landwirtschaft
 Ufficio federale dell’agricoltura
 Uffizi federal d’agricultura
-Bundesamt für Veterinärwesen
 Office vétérinaire fédéral
+Bundesamt für Veterinärwesen
 Ufficio federale di veterinaria
 Uffizi federal per veterinaria
-Bundesamt für wirtschaftliche Landesversorgung
 Office fédéral pour l’approvisionnement économique du pays
+Bundesamt für wirtschaftliche Landesversorgung
 Ufficio federale per l’approvvigionamento economico del Paese
 Uffizi federal per il provediment economic dal pajais
-Bundesamt für Wohnungswesen
 Office fédéral du logement
+Bundesamt für Wohnungswesen
 Ufficio federale delle abitazioni
 Uffizi federal d’abitaziuns
 2. Unités de l’administration fédérale décentralisée:
-Wettbewerbskommission
 Commission de la concurrence
+Wettbewerbskommission
 Commissione della concorrenza
 Cummissiun da concurrenza
 
@@ -1375,48 +1389,48 @@ Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
-Eidgenössisches Departement für Umwelt, Verkehr, Energie
-und Kommunikation
 Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication
+Eidgenössisches Departement für Umwelt, Verkehr, Energie
+und Kommunikation
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni
 Departament federal per ambient, traffic, energia e communicaziun
 1. Unités de l’administration fédérale centrale:
-Generalsekretariat
 Secrétariat général
+Generalsekretariat
 Segreteria generale
 Secretariat general
-Bundesamt für Verkehr
 Office fédéral des transports
+Bundesamt für Verkehr
 Ufficio federale dei trasporti
 Uffizi federal da traffic
-Bundesamt für Zivilluftfahrt
 Office fédéral de l’aviation civile
+Bundesamt für Zivilluftfahrt
 Ufficio federale dell’aviazione civile
 Uffizi federal d’aviatica civila
-Bundesamt für Wasser und Geologie
 Office fédéral des eaux et de la géologie
+Bundesamt für Wasser und Geologie
 Ufficio federale delle acque e della geologia
 Uffizi federal per aua e geologia
-Bundesamt für Energie
 Office fédéral de l’énergie
+Bundesamt für Energie
 Ufficio federale dell’energia
 Uffizi federal d’energia
-Bundesamt für Strassen
 Office fédéral des routes
+Bundesamt für Strassen
 Ufficio federale delle strade
 Uffizi federal da vias
-Bundesamt für Kommunikation
 Office fédéral de la communication
+Bundesamt für Kommunikation
 Ufficio federale delle comunicazioni
 Uffizi federal da communicaziun
-Bundesamt für Umwelt, Wald und Landschaft
 Office fédéral de l’environnement, des forêts et du paysage
+Bundesamt für Umwelt, Wald und Landschaft
 Ufficio federale dell’ambiente, delle foreste e del paesaggio
 Uffizi federal d’ambient, guaud e cuntrada
-Bundesamt für Raumentwicklung
 Office fédéral du développement territorial
+Bundesamt für Raumentwicklung
 Ufficio federale dello sviluppo territoriale
 Uffizi federal da svilup dal territori
 
@@ -1427,24 +1441,27 @@ Uffizi federal da svilup dal territori
 Organisation de l'administration fédérale
 
 2. Unités de l’administration fédérale décentralisée:
-Büro für Flugunfalluntersuchungen und Büro für Eisenbahnunfalluntersuchungen
-Bureau d’enquête sur les accidents d’aviation et Bureau d’enquête sur les accidents ferroviaires
-Ufficio d’inchiesta sugli infortuni aeronautici e Ufficio d’inchiesta sugli infortuni ferroviari
+Bureau d’enquête sur les accidents d’aviation et Bureau d’enquête sur les
+accidents ferroviaires
+Büro für Flugunfalluntersuchungen und Büro für
+Eisenbahnunfalluntersuchungen
+Ufficio d’inchiesta sugli infortuni aeronautici e Ufficio d’inchiesta
+sugli infortuni ferroviari
 Biro per examinar accidents d’aviun e biro per examinar accidents da viafier
-Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 Autorité indépendante d’examen des plaintes en matière de radio-télévision
+Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 Autorità indipendente di ricorso in materia radiotelevisiva
 Autoritad independenta da recurs en dumondas da radio e televisiun
-Eidgenössische Flugunfallkommission
 Commission fédérale sur les accidents d’aviation
+Eidgenössische Flugunfallkommission
 Commissione federale sugli infortuni aeronautici
 Cumissiun federala davart accidents d’aviun
-Eidgenössische Kommunikationskommission
 Commission fédérale de la communication
+Eidgenössische Kommunikationskommission
 Commissione federale delle comunicazioni
 Cumissiun federala da communicaziun
-Schiedskommission im Eisenbahnverkehr
 Commission d’arbitrage dans le domaine des chemins de fer
+Schiedskommission im Eisenbahnverkehr
 Commissione d’arbitrato in materia ferroviaria
 Cumissiun da cumpromiss per il traffic da viafier
 
