@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordonnance du 4 novembre 1987 sur la tare"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-19990101-fr-pdf-a.pdf"
+version: "1999-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/19990701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-19990701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la tare
 
 632.13
 
-du 4 novembre 1987 (Etat le 26 janvier 1999)
+du 4 novembre 1987 (Etat le 29 juin 1999)
 
 Le Conseil fédéral suisse,
 vu l'article 2, 2e alinéa, de la loi du 9 octobre 19861 sur le tarif des douanes,
@@ -62,8 +62,9 @@ Les marchandises transportées habituellement sans emballage; pour l'appréciati
 des colis de détail;
 
 RO 1987 2652
-1
 RS 632.10
+
+1
 
 1
 
@@ -142,7 +143,7 @@ du poids net.
 2
 
 Nouvelle teneur selon l'art. 17 de l'O du 17 mai 1995 relative à la procédure douanière
-applicable aux entrepôts douaniers ouverts, en vigueur depuis le 1 er juillet 1995 (RS
+applicable aux entrepôts douaniers ouverts, en vigueur depuis le 1er juillet 1995 (RS
 631.243.06).
 
 Ordonnance sur la tare
@@ -185,7 +186,7 @@ Annexe4
 
 4
 
-Cette annexe n'est pas publiée au RS. Pour sa teneur, voir RO 1995 2687 4932 art. 3 ch. 12
-5428, 1996 3368, 1998 1592 art. 6, 1999 314 art. 4. Les taux qui y sont mentionnés figurent
-également dans le tarif des douanes suisses qui peut être obtenu auprès de la Direction
-générale des douanes, 3003 Berne.
+Cette annexe n'est pas publiée au RS. Pour sa teneur, voir RO 1995 2687 4932 art. 3 ch.
+12 5428, 1996 3368, 1998 1592 art. 6, 1999 314 art. 4 1514 art. 6 1718. Les taux qui y
+sont mentionnés figurent également dans le tarif des douanes suisses qui peut être obtenu
+auprès de la Direction générale des douanes, 3003 Berne.
