@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/519"
 title: "Verordnung vom 17. Oktober 2001 über die Arzneimittelwerbung (Arzneimittel-Werbeverordnung, AWV)"
 short: "AWV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20020101-de-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20040901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.5
 
 (Arzneimittel-Werbeverordnung, AWV)
-vom 17. Oktober 2001 (Stand am 28. Dezember 2001)
+vom 17. Oktober 2001 (Stand am 7. September 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 31 – 33 des Heilmittelgesetzes vom 15. Dezember 20001
@@ -118,9 +118,7 @@ Werbung auf Gegenständen;
 
 c.
 
-Werbung mittels Einsatz von audiovisuellen Mitteln und anderen Bild-,
-Ton- und Datenträgern und Datenübermittlungssystemen, wie zum Beispiel
-im Internet;
+Werbung mittels Einsatz von audiovisuellen Mitteln und anderen Bild-, Tonund Datenträgern und Datenübermittlungssystemen, wie zum Beispiel im Internet;
 
 d.
 
@@ -154,11 +152,16 @@ Anforderungen an die Fachwerbung
 1 Alle Angaben in der Fachwerbung müssen im Einklang mit der vom Schweizeri-
 
 schen Heilmittelinstitut (Institut) zuletzt genehmigten Arzneimittelinformation stehen; insbesondere dürfen nur vom Institut genehmigte Indikationen und Anwendungsmöglichkeiten beworben werden.
-2 Ist die Arzneimittelinformation weder im Arzneimittel-Kompendium noch im Tierarzneimittel-Kompendium noch in einer vom Institut als gleichwertig anerkannten
-Publikation veröffentlicht worden, so muss der Fachwerbung der vollständige Inhalt
-der vom Institut zuletzt genehmigten Arzneimittelinformation beigefügt werden.
+2 Ist die Arzneimittelinformation noch nicht veröffentlicht, so muss die Zulassung-
+
+sinhaberin der Fachwerbung den vollständigen Inhalt der vom Institut zuletzt
+genehmigten Arzneimittelinformation beifügen.2
 
 2
+
+2
+
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
 
 Arzneimittelwerbung
 
@@ -168,18 +171,23 @@ Arzneimittelwerbung
 
 und belegbar sein. Die Aussagen dürfen nicht irreführend sein. Die Belege müssen
 den Fachpersonen auf Anfrage zur Verfügung gestellt werden.
-4 Die Werbung muss als solche erkennbar sein. Redaktionelle Beiträge und Anzei-
+4 Die Werbung muss als solche erkennbar sein. Werbung und redaktionelle Beiträge
 
-gen sind deutlich zu trennen.
-5 Die Werbeaussagen müssen auf dem aktuellen Stand der wissenschaftlichen Erkenntnis beruhen und diesen auch widerspiegeln. Die Werbung darf nur auf Studien
-Bezug nehmen, die nach den Anforderungen der Guten Praxis der Klinischen Versuche (GPKV) durchgeführt und publiziert oder zur Publikation beantragt worden
-sind. Diese Studien müssen wortgetreu, vollständig und mit genauer Angabe der
-Quelle zitiert werden. Interessentinnen und Interessenten ist der Zugang zu gewährleisten.
+sind deutlich zu trennen.3
+5 Die
+
+Werbeaussagen müssen auf dem aktuellen Stand der wissenschaftlichen
+Erkenntnis beruhen und diesen widerspiegeln. Sie dürfen nur auf klinische Versuche
+Bezug nehmen, die nach den Anforderungen der Guten Praxis der Klinischen Versuche (GPKV) durchgeführt und publiziert oder zur Publikation angenommen sind.
+Diese Publikationen müssen wortgetreu, vollständig und mit genauer Quelle zitiert
+werden. In der Fachwerbung ist darauf hinzuweisen, dass die Fachpersonen beim
+Unternehmen eine vollständige Kopie des Prüfungsberichts anfordern können.4
+
 6 Ein Arzneimittel, eine Indikation, eine Dosierung, eine galenische Form oder eine
 
-Packung darf nur im ersten Jahr nach der Erstzulassung in der Schweiz als «neu»
+Packung darf während eines Jahres nach der Erstzulassung in der Schweiz als «neu»
 angepriesen werden. Aus der Information muss deutlich hervorgehen, worauf sich
-dieses Attribut bezieht.
+dieses Attribut bezieht.5
 Art. 6
 
 Informative Werbung
@@ -210,33 +218,38 @@ f.
 
 die Abgabekategorie;
 
-g.
-
-der Hinweis, dass ausführliche Informationen der Packungsbeilage, dem
-Arzneimittel-Kompendium oder dem Tierarzneimittel-Kompendium oder einer vom Institut als gleichwertig anerkannten Publikation zu entnehmen
-sind;
-
+g.6 der Hinweis, dass ausführliche Informationen der Packungsbeilage oder der
+Publikation der Arzneimittelinformation zu entnehmen sind, unter genauer
+Angabe der Fundstelle;
 h.
+
+3
+4
+5
+6
 
 die Absetzfristen bei Tierarzneimitteln für Tiere, die der Lebensmittelgewinnung dienen.
 
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+3
+
+812.212.5
 Art. 7
+
+Heilmittel
 
 Vergleichende Werbung
 
 1 Aussagen zu Vergleichen mit anderen Arzneimitteln sind nur zulässig, wenn sie
 
 wissenschaftlich korrekt sind und sich auf Studien abstützen, welche die Anforderungen von Artikel 5 Absatz 5 erfüllen.
-
-3
-
-812.212.5
-
-Heilmittel
-
 2 Werden zum Vergleich Studien herangezogen, die bei Humanarzneimitteln auf
-Experimenten in vitro oder am Tier resp. bei Tierarzneimitteln nicht auf Experimenten am Zieltier beruhen, so muss dies offen dargelegt werden.
 
+Experimenten in vitro oder am Tier resp. bei Tierarzneimitteln nicht auf Experimenten am Zieltier beruhen, so muss dies offen dargelegt werden.
 Art. 8
 
 Erinnerungswerbung
@@ -257,12 +270,11 @@ Musterpackungen
 abgegeben werden.
 2 Sie müssen folgenden Anforderungen genügen:
 
-a.
-
-Die Musterpackung muss deutlich sichtbar und dauerhaft als solche gekennzeichnet sein. Sie muss die erforderlichen Angaben für die äussere Packung
-sowie eine genehmigte Packungsbeilage enthalten. Bei Arzneimitteln ohne
-Packungsbeilage gilt der zuletzt genehmigte Text auf der äusseren Packung.
-
+a.7 Die Musterpackung muss deutlich sichtbar und dauerhaft als «Gratismuster»
+gekennzeichnet sein. Sie muss die erforderlichen Angaben und Texte auf
+Behälter und Packungsmaterial sowie eine genehmigte Packungsbeilage enthalten. Bei Arzneimitteln, die ohne Packungsbeilage in Verkehr gebracht
+werden dürfen, muss die Musterpackung die erforderlichen Angaben auf
+dem Behälter und dem Packungsmaterial enthalten.
 b.
 
 Mit der Musterpackung muss die vom Institut zuletzt genehmigte Arzneimittelinformation abgegeben werden. Ist letztere im Arzneimittel-Kompendium, im Tierarzneimittel-Kompendium oder in einer vom Institut als
@@ -274,8 +286,21 @@ c.
 Musterpackungen dürfen nicht grösser sein als die kleinste im Handel befindliche Originalpackung.
 
 3 Musterpackungen dürfen nicht verkauft werden.
-4 Für die Abgabe von Musterpackungen, die psychotrope Substanzen oder Betäubungsmittel enthalten, bleiben die Bestimmungen der Betäubungsmittelverordnung
-vom 29. Mai 19962 vorbehalten.
+
+7
+
+4
+
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+Arzneimittelwerbung
+
+812.212.5
+
+4 Für die Abgabe von Musterpackungen, die psychotrope Substanzen oder Betäu-
+
+bungsmittel enthalten, bleiben die Bestimmungen der Betäubungsmittelverordnung
+vom 29. Mai 19968 vorbehalten.
 5 Die Zulassungsinhaberin stellt sicher, dass über die Abgabe von Musterpackungen
 
 Buch geführt wird.
@@ -286,16 +311,6 @@ Wissenschaftliche Kongresse und Promotionsveranstaltungen
 1 Der Repräsentationsaufwand im Zusammenhang mit wissenschaftlichen Kongres-
 
 sen oder Promotionsveranstaltungen muss in einem vertretbaren Rahmen bleiben
-2
-
-4
-
-SR 812.121.1
-
-Arzneimittelwerbung
-
-812.212.5
-
 und in Bezug auf den Hauptzweck der Veranstaltung von untergeordneter Bedeutung sein.
 2 Er darf sich nicht auf Personen beziehen, welche nicht zur Verschreibung, Abgabe
 
@@ -304,10 +319,11 @@ Art. 12
 
 Arzneimittelvertreterinnen und -vertreter
 
-1 Die Zulassungsinhaberin gewährleistet, dass Arzneimittelvertreterinnen und -vertreter
+1 Die Zulassungsinhaberin gewährleistet, dass Arzneimittelvertreterinnen und -vertre-
 
-angemessen ausgebildet sind und über ausreichende Kenntnisse verfügen, um über die
-Arzneimittel umfassend informieren zu können. Die Arzneimittelvertreterinnen und
+ter angemessen ausgebildet sind und über ausreichende Kenntnisse verfügen, um über
+die Arzneimittel umfassend informieren zu können. Die Arzneimittelvertreterinnen
+und
 -vertreter stützen ihre Auskünfte auf die wissenschaftliche Literatur und die vom Institut zuletzt genehmigte Arzneimittelinformation und legen letztere vor.
 2 Sie sind verpflichtet, der zuständigen Stelle der Zulassungsinhaberin laufend alle
 
@@ -317,6 +333,9 @@ Art. 13
 Unzulässige Fachwerbung
 
 Die Werbung darf nicht:
+
+8
+
 a.
 
 den Ausdruck «sicher» verwenden, ausgenommen in Verbindung mit einer
@@ -335,22 +354,27 @@ d.
 
 angeben, das betreffende Humanarzneimittel erzeuge keine Gewöhnung.
 
+SR 812.121.1
+
+5
+
+812.212.5
+
+Heilmittel
+
 3. Abschnitt: Publikumswerbung
 Art. 14
 
 Gegenstand der Publikumswerbung
 
 Publikumswerbung ist nur erlaubt für Arzneimittel der Verkaufskategorien C, D und
-E nach der Arzneimittelverordnung vom 17. Oktober 20013, es sei denn, sie werde
+E nach der Arzneimittelverordnung vom 17. Oktober 20019, es sei denn, sie werde
 durch gesetzliche Bestimmungen eingeschränkt oder verboten.
 Art. 15
 
 Arten von Publikumswerbung
 
 Als Publikumswerbung gelten:
-
-3
-
 a.
 
 Anzeigen in Zeitungen, Zeitschriften und Büchern, Prospekte, Plakate,
@@ -359,14 +383,6 @@ Rundbriefe usw.;
 b.
 
 Werbung auf Gegenständen;
-
-SR 812.212.21
-
-5
-
-812.212.5
-
-Heilmittel
 
 c.
 
@@ -397,17 +413,24 @@ zuletzt genehmigten Arzneimittelinformation stehen; insbesondere dürfen nur vom
 Institut genehmigte Indikationen oder Anwendungsmöglichkeiten beworben werden.
 Bei Arzneimitteln ohne Packungsbeilage gilt der zuletzt genehmigte Text auf der
 äusseren Packung.
-2 Die Werbung muss das Arzneimittel in Wort, Bild und Ton sachlich zutreffend
-und ohne Übertreibung darstellen.
+2 Die Werbung muss das Arzneimittel in Wort, Bild und Ton sachlich zutreffend und
+
+ohne Übertreibung darstellen.
 3 Die Werbung muss als solche erkennbar sein. Werbung und redaktionelle Beiträge
 
 sind deutlich zu trennen.
 4 Ein Arzneimittel, eine Indikation, eine Dosierung, eine galenische Form oder eine
+
 Packung darf während eines Jahres nach der Erstzulassung in der Schweiz als «neu»
 angepriesen werden. Aus der Information muss deutlich hervorgehen, worauf sich
 dieses Attribut bezieht.
 5 Arzneimittel der Abgabekategorien C und D müssen in der Werbung eindeutig als
+
 Arzneimittel dargestellt werden. Die Werbung für diese Arzneimittel muss mindestens folgende Angaben enthalten:
+
+9
+
+6
 
 a.
 
@@ -416,6 +439,12 @@ den Präparatenamen (Marke) und den Namen der Zulassungsinhaberin;
 b.
 
 mindestens eine Indikation oder Anwendungsmöglichkeit;
+
+SR 812.212.21
+
+Arzneimittelwerbung
+
+812.212.5
 
 c.
 
@@ -427,30 +456,32 @@ d.
 
 die Absetzfristen bei Tierarzneimitteln für Tiere, die der Lebensmittelgewinnung dienen.
 
-Art. 17
+Art. 1710
 
-Pflichthinweis für Werbung in den elektronischen Medien
+Pflichthinweis bei Werbung für Arzneimittel der Abgabekategorien
+C und D in elektronischen Medien
 
-1 Bei Fernsehspots sowie Kinowerbung muss am Schluss ein Hinweis mit folgendem
+1 Bei Fernsehspots sowie Kinowerbung muss am Schluss ein Hinweis mit folgen-
 
-Standtext eingeblendet werden: «Dies ist ein Arzneimittel. Lassen Sie sich von einer
+dem Standtext eingeblendet werden: «Dies ist ein Arzneimittel. Lassen Sie sich von
+einer Fachperson beraten und lesen Sie die Packungsbeilage» (bzw. «die Angaben
+auf der Packung» für Arzneimittel ohne Packungsbeilage). Dieser Hinweis muss gut
+lesbar auf neutralem Hintergrund in einer Schriftblockgrösse von mindestens einem
+Drittel des Gesamtbildes, bei der Kinowerbung mindestens in der für Untertitel
+üblichen Schriftgrösse eingeblendet und gleichzeitig gut verständlich gesprochen
+werden. Bei der stummen Werbung genügt die Einblendung des Hinweises.
+2 Bei Radiospots muss am Schluss ein Hinweis mit folgendem Wortlaut eingeschal-
+
+tet werden: «… (Präparatename) ist ein Arzneimittel. Lassen Sie sich von einer
+Fachperson beraten und lesen Sie die Packungsbeilage» (bzw. «die Angaben auf der
+Packung» für Arzneimittel ohne Packungsbeilage). Dieser Hinweis muss gut verständlich gesprochen werden.
+3 Bei Werbung auf elektronischen Anzeigetafeln muss am Schluss folgender Stand-
+
+text eingeblendet werden: «Dies ist ein Arzneimittel. Lassen Sie sich von einer
 Fachperson beraten und lesen Sie die Packungsbeilage» (bzw. «die Angaben auf der
 Packung» für Arzneimittel ohne Packungsbeilage). Dieser Hinweis muss gut lesbar
 auf neutralem Hintergrund in einer Schriftblockgrösse von mindestens einem Drittel
-des Gesamtbildes (bei der Kinowerbung mindestens in der für Untertitel üblichen
-
-6
-
-Arzneimittelwerbung
-
-812.212.5
-
-Schriftgrösse) eingeblendet und gleichzeitig gut verständlich gesprochen werden.
-Bei der stummen Werbung kann der verbale Hinweis entfallen.
-2 Bei Radiospots muss am Schluss ein Hinweis mit folgendem Wortlaut eingeschal-
-
-tet werden: «... (Präparatename) ist ein Arzneimittel. Lassen Sie sich von einer Fachperson beraten und lesen Sie die Packungsbeilage» (bzw. «die Angaben auf der Packung» für Arzneimittel ohne Packungsbeilage). Dieser Hinweis muss gut
-verständlich gesprochen werden. Die Sprechzeit darf fünf Sekunden nicht unterschreiten.
+der Anzeige während mindestens fünf Sekunden eingeblendet werden.
 Art. 18
 
 Markenwerbung
@@ -467,8 +498,20 @@ Muster
 
 1 Muster, die dem Publikum abgegeben werden, müssen deutlich sichtbar und dau-
 
-erhaft als solche gekennzeichnet sein. Sie müssen den Anforderungen des Instituts
-an die Angaben und Texte auf Behältern und Packungsmaterial entsprechen.
+erhaft als «Gratismuster» gekennzeichnet sein. Sie müssen den Anforderungen des
+Instituts an die Angaben und Texte auf Behältern und Packungsmaterial entsprechen.11
+10
+11
+
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+7
+
+812.212.5
+
+Heilmittel
+
 2 Muster für Humanarzneimittel dürfen höchstens eine empfohlene Tagesdosis ent-
 
 halten.
@@ -480,8 +523,8 @@ Selbstbedienung angeboten werden.
 
 Art. 20
 
-Beschränkung oder Verbot der Publikumswerbung
-für bestimmte Humanarzneimittel
+Beschränkung der Publikumswerbung
+für bestimmte Humanarzneimittel12
 
 Werbung in Radio und Fernsehen für alkoholhaltige Humanarzneimittel zur oralen
 Einnahme ist nur zugelassen, wenn diese in der maximalen Einzelgabe nach der
@@ -506,12 +549,6 @@ c.
 Werbung, die den Anschein erweckt, es handle sich um einen redaktionellen
 Beitrag;
 
-7
-
-812.212.5
-
-Heilmittel
-
 d.
 
 das Entgegennehmen von Arzneimittelbestellungen anlässlich von Hausbesuchen, Ausstellungen, Vorträgen, Werbefahrten und dergleichen sowie auf
@@ -529,25 +566,33 @@ g.
 
 jede Aufforderung zur Kontaktnahme mit der Zulassungsinhaberin;
 
-h.
+h.13 die Durchführung von Wettbewerben.
+2 Die Bestimmungen nach Absatz 1 Buchstaben b sowie d–h gelten nicht für Arz-
 
-die Durchführung von Wettbewerben, bei denen Arzneimittel als Werbeobjekt oder Preis dienen oder ihr Erwerb Teilnahmebedingung ist.
-
-2 Die Bestimmungen nach Absatz 1 Buchstaben b–f gelten nicht für Arzneimittel der
-
-Abgabekategorie E.
+neimittel der Abgabekategorie E.14
 Art. 22
 
 Unzulässige Werbeelemente
 
 Werbung darf nicht:
+a.
+
+12
+13
+14
 
 8
 
-a.
-
 eine ärztliche oder eine tierärztliche Untersuchung oder einen chirurgischen
 Eingriff als überflüssig erscheinen lassen, insbesondere indem sie eine Diagnose anbietet oder eine Behandlung auf dem Korrespondenzweg empfiehlt;
+
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+Arzneimittelwerbung
+
+812.212.5
 
 b.
 
@@ -590,10 +635,6 @@ j.
 
 das Arzneimittel einem Lebensmittel oder einem Futtermittel, einem Pflegeprodukt oder anderen Gebrauchsgegenständen gleichsetzen;
 
-Arzneimittelwerbung
-
-812.212.5
-
 k.
 
 angeben oder andeuten, die Sicherheit oder Wirksamkeit des Arzneimittels
@@ -618,15 +659,22 @@ p.
 
 erwähnen, dass das Arzneimittel zugelassen ist.
 
-4. Abschnitt: Kontrolle der Werbung
+9
+
+812.212.5
+
+Heilmittel
+
+4. Abschnitt: Kontrolle15
 Art. 23
 
 Vorkontrolle
 
-1 Werbung für Arzneimittel im Radio und am Fernsehen sowie Publikumswerbung
+1 Werbung für Arzneimittel der Abgabekategorien C und D im Radio, am Fernsehen
 
-nach Artikel 15 Buchstaben a und c für Analgetika, Schlafmittel und Sedativa,
-Laxantia sowie für Anorexika müssen dem Institut vor dem Erscheinen zur Begutachtung und Genehmigung vorgelegt werden.
+und im Kino sowie Publikumswerbung nach Artikel 15 Buchstaben a und c für
+Analgetika, Schlafmittel und Sedativa, Laxantia sowie für Anorexika müssen dem
+Institut vor dem Erscheinen zur Bewilligung vorgelegt werden.16
 2 Das Institut kann eine Zulassungsinhaberin, welche schwer oder wiederholt gegen
 
 die Bestimmungen über die Arzneimittelwerbung verstösst, verpflichten, ihm während einer angemessenen Dauer sämtliche Entwürfe für die geplante Werbung in der
@@ -652,9 +700,10 @@ von ihr in Verkehr gebrachten Arzneimittel verantwortlich ist.
 andere angemessene fachliche Ausbildung oder Erfahrung verfügen.
 3 Sie hat folgende Aufgaben:
 
-9
+15
+16
 
-812.212.5
+10
 
 a.
 
@@ -678,10 +727,45 @@ e.
 Sie bewahrt eine Ausfertigung jeder verbreiteten Arzneimittelwerbung während sechs Monaten nach deren letzter zweckbestimmter Verwendung auf
 und führt ein Verzeichnis aller Empfängerinnen und Empfänger, der Verbreitungsart und des Datums der ersten Verbreitung.
 
-5. Abschnitt: Inkrafttreten
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+Arzneimittelwerbung
+
+812.212.5
+
+5. Abschnitt: Schlussbestimmungen17
+Art. 25a18
+
+Übergangsbestimmungen
+
+1 Werbung auf elektronischen Anzeigetafeln, die Artikel 17 Absatz 3 nicht ent-
+
+spricht, darf noch bis 31. Oktober 2004 ausgestrahlt werden.
+2 Muster,
+
+die vor dem In-Kraft-Treten der neuen Bestimmung von Artikel 10
+Absatz 2 Buchstabe a und Artikel 19 Absatz 1 hergestellt wurden, dürfen längstens
+bis 30. Juni 2005 vertrieben werden.
 Art. 26
+
+Inkrafttreten19
+
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-10
+17
+18
+19
+
+Ursprünglich vor Art. 26. Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004
+(AS 2004 4037).
+Eingefügt durch Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+Eingefügt durch Ziff. I 4 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+11
+
+812.212.5
+
+12
 
 Heilmittel

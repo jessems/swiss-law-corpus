@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/519"
 title: "Ordinanza del 17 ottobre 2001 sulla pubblicità dei medicamenti (OPuM)"
 short: "OPuM"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20020101-it-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20040901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pubblicità dei medicamenti
 812.212.5
 
 (OPuM)
-del 17 ottobre 2001 (Stato 28 dicembre 2001)
+del 17 ottobre 2001 (Stato 7 settembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 31-33 della legge del 15 dicembre 20001 sugli agenti terapeutici
@@ -61,7 +61,8 @@ medicamenti;
 
 b.
 
-pubblicità destinata al pubblico: la pubblicità dei medicamenti che si rivolge al pubblico;
+pubblicità destinata al pubblico: la pubblicità dei medicamenti che si rivolge
+al pubblico;
 
 c.
 
@@ -150,31 +151,40 @@ Requisiti in materia di pubblicità professionale
 
 informazione sui medicamenti approvata dall’Istituto svizzero per gli agenti terapeutici (Istituto); in particolare possono essere pubblicizzate soltanto indicazioni e
 possibilità di impiego approvate dall’Istituto.
-2 Se l’informazione relativa al medicamento non è stata pubblicata nel Compendio
-svizzero dei medicamenti o nel Compendio dei medicamenti svizzeri a uso veterinario o in una pubblicazione riconosciuta come equivalente dall’Istituto, alla pubblicità professionale è allegato l’intero contenuto dell’ultima informazione relativa al
-medicamento, approvata dall’Istituto.
+2 Se l’informazione relativa al medicamento non è ancora pubblicata, il titolare
+
+dell’omologazione deve allegare alla pubblicità professionale l’intero contenuto
+dell’ultima informazione relativa al medicamento, approvata dall’Istituto.2
 3 Le affermazioni della pubblicità professionale devono essere formulate in termini
 
 precisi ed essere equilibrate, oggettivamente pertinenti e documentabili. Su richiesta,
 i documenti giustificativi devono essere messi a disposizione degli specialisti.
 2
 
+2
+
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+
 Pubblicità dei medicamenti
 
 812.212.5
 
-4 La pubblicità deve essere riconoscibile come tale. Le inserzioni pubblicitarie de-
+4 La pubblicità deve essere riconoscibile come tale. I contributi redazionali devono
 
-vono essere chiaramente separate dai contributi redazionali.
+essere chiaramente separati dalla pubblicità.3
 5 Le affermazioni devono basarsi sullo stato attuale delle conoscenze scientifiche e
 
-farvi riferimento. La pubblicità può far riferimento soltanto a studi eseguiti e pubblicati o proposti per la pubblicazione secondo i criteri della Buona prassi degli studi
-clinici (BPSC). Gli studi devono essere citati integralmente, con l’indicazione esatta
-della fonte. Ne deve essere garantito l’accesso agli interessati.
-6 Un medicamento, un’indicazione, un dosaggio, una formula galenica o un imballaggio possono essere reclamizzati come «nuovi» soltanto entro un anno dalla prima
-omologazione in Svizzera. Dall’informazione deve risultare chiaramente in che cosa
-consiste la novità.
+farvi riferimento. La pubblicità può far riferimento soltanto a studi clinici eseguiti e
+pubblicati o proposti per la pubblicazione secondo i criteri della Buona prassi degli
+studi clinici (BPSC). Le pubblicazioni devono essere citate integralmente, con
+l’indicazione esatta della fonte. Nella pubblicità professionale occorre indicare che
+gli specialisti possono chiedere all’impresa una copia completa del rapporto
+d’esame.4
+6 Un medicamento, un’indicazione, un dosaggio, una formula galenica o un imbal-
 
+laggio possono essere reclamizzati come «nuovi» per la durata di un anno dalla
+prima omologazione in Svizzera. Dall’informazione deve risultare chiaramente in
+che cosa consiste la novità.5
 Art. 6
 
 Contenuto minimo della pubblicità professionale
@@ -206,16 +216,13 @@ f.
 
 la categoria di dispensazione del medicamento;
 
-g.
+g.6
 
-l’indicazione che le informazioni dettagliate del foglietto illustrativo sono
-desumibili dal Compendio svizzero dei medicamenti o dal Compendio svizzero dei medicamenti a uso veterinario o da una pubblicazione riconosciuta
-come equivalente dall’Istituto;
+l’indicazione che informazioni dettagliate sono desumibili dal foglietto illustrativo o dalla pubblicazione dell’informazione relativa al medicamento, riportando esattamente la fonte;
 
 h.
 
-i termini di attesa in caso di medicamenti veterinari da somministrare ad
-animali destinati alla produzione di derrate alimentari.
+i termini di attesa in caso di medicamenti veterinari da somministrare ad animali destinati alla produzione di derrate alimentari.
 
 Art. 7
 
@@ -224,23 +231,34 @@ Confronto pubblicitario
 1 Le affermazioni relative a confronti con altri medicamenti sono lecite soltanto se
 
 sono scientificamente corrette e si basano su studi che adempiono i requisiti dell’articolo 5 capoverso 5.
-2 Se, per il confronto, ci si riferisce a studi che, nel caso di medicamenti per uso
 
-umano, si basano su esperimenti in vitro o su animali, o nel caso di medicamenti
-veterinari non si basano su esperimenti sulla specie a cui il medicamento è destinato,
-lo si deve indicare chiaramente.
+3
+4
+5
+6
+
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
 
 3
 
 812.212.5
 
-Art. 8
-
 Sostanze terapeutiche
+
+2 Se, per il confronto, ci si riferisce a studi che, nel caso di medicamenti per uso
+
+umano, si basano su esperimenti in vitro o su animali, o nel caso di medicamenti
+veterinari non si basano su esperimenti sulla specie a cui il medicamento è destinato,
+lo si deve indicare chiaramente.
+Art. 8
 
 Pubblicità promemoria
 
-Se la pubblicità di un medicamento comporta soltanto indicazioni terapeutiche intese a ricordare la categoria terapeutica del medicamento, si può rinunciare alle indicazioni di cui nell’articolo 6 lettere d, e ed h.
+Se la pubblicità di un medicamento comporta soltanto indicazioni terapeutiche intese
+a ricordare la categoria terapeutica del medicamento, si può rinunciare alle indicazioni di cui nell’articolo 6 lettere d, e ed h.
 Art. 9
 
 Pubblicità della marca
@@ -256,11 +274,10 @@ Campioni
 scritta.
 2 I campioni devono soddisfare i seguenti requisiti:
 
-a.
-
-essere chiaramente e durevolmente designati come tali. Devono essere provvisti delle indicazioni necessarie per l’esterno dell’imballaggio e di un foglietto illustrativo approvato. Nel caso di medicamenti senza foglietto illustrativo, è preso in considerazione l’ultimo testo approvato riportato
-all’esterno dell’imballaggio;
-
+a.7 essere chiaramente e durevolmente designati come «campione gratuito».
+Devono essere provvisti delle indicazioni e dei testi necessari su contenitori
+e imballaggi nonché di un foglietto illustrativo approvato. Nel caso di medicamenti che possono essere messi in circolazione senza foglietto illustrativo,
+il campione deve essere provvisto delle indicazioni necessarie sul contenitore e sull’imballaggio.
 b.
 
 assieme al campione, deve essere consegnata l’ultima informazione relativa
@@ -274,10 +291,23 @@ i campioni non devono essere più grandi del più piccolo imballaggio originale 
 
 3 La vendita di campioni è vietata.
 4 Per la consegna di campioni contenenti sostanze psicotrope o stupefacenti sono
-fatte salve le disposizioni dell’ordinanza del 29 maggio 19962 sugli stupefacenti.
+
+fatte salve le disposizioni dell’ordinanza del 29 maggio 19968 sugli stupefacenti.
 5 Il titolare dell’omologazione tiene un registro dei campioni consegnati.
 
+7
+8
+
+4
+
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+RS 812.121.1
+
+Pubblicità dei medicamenti
+
 Art. 11
+
+812.212.5
 
 Congressi scientifici e azioni di promozione di vendita
 
@@ -285,19 +315,9 @@ Congressi scientifici e azioni di promozione di vendita
 
 mozionali devono rimanere entro limiti ragionevoli e avere un’importanza secondaria rispetto allo scopo principale della manifestazione.
 2 Dette spese non devono riferirsi a persone non autorizzate alla prescrizione, alla
+
 dispensazione o all’impiego professionale sotto la propria responsabilità di medicamenti.
-
-2
-
-4
-
-RS 812.121.1
-
-Pubblicità dei medicamenti
-
 Art. 12
-
-812.212.5
 
 Rappresentanti di medicamenti
 
@@ -339,7 +359,7 @@ Art. 14
 Oggetto della pubblicità destinata al pubblico
 
 Per i medicamenti delle categorie di vendita C, D e E secondo all’ordinanza del
-17 ottobre 20013 sui medicamenti, la pubblicità destinata al pubblico è di massima
+17 ottobre 20019 sui medicamenti, la pubblicità destinata al pubblico è di massima
 permessa a meno che non venga limitata o vietata da disposizioni legali.
 Art. 15
 
@@ -347,7 +367,15 @@ Tipi di pubblicità destinata al pubblico
 
 Per pubblicità destinata al pubblico s’intende la pubblicità di medicamenti come:
 
-3
+9
+
+RS 812.212.21
+
+5
+
+812.212.5
+
+Sostanze terapeutiche
 
 a.
 
@@ -368,14 +396,6 @@ d.
 la pubblicità in occasione di visite a domicilio e conferenze tenute davanti a
 non specialisti;
 
-RS 812.212.21
-
-5
-
-812.212.5
-
-Sostanze terapeutiche
-
 e.
 
 la pubblicità negli studi medici, negli studi veterinari, nonché nei punti di
@@ -391,7 +411,8 @@ Requisiti della pubblicità destinata al pubblico
 
 1 Tutte le indicazioni nella pubblicità destinata al pubblico devono concordare con
 
-l’ultima informazione sui medicamenti approvata dall’Istituto; in particolare possono essere pubblicizzate soltanto indicazioni e possibilità di impiego approvate dall’Istituto. Nel caso di medicamenti senza foglietto illustrativo si prende in considerazione l’ultimo testo approvato, riportato all’esterno dell’imballaggio.
+l’ultima informazione sui medicamenti approvata dall’Istituto; in particolare possono essere pubblicizzate soltanto indicazioni e possibilità di impiego approvate
+dall’Istituto. Nel caso di medicamenti senza foglietto illustrativo si prende in considerazione l’ultimo testo approvato, riportato all’esterno dell’imballaggio.
 2
 
 La pubblicità deve presentare il medicamento in modo oggettivamente corretto e
@@ -399,11 +420,16 @@ senza esagerazioni con il testo, l’immagine o il suono.
 3 La pubblicità deve essere riconoscibile come tale. Le inserzioni pubblicitarie de-
 
 vono essere chiaramente separate dai contributi redazionali.
-4 Un medicamento, un’indicazione, un dosaggio, una formula galenica o una confezione possono essere reclamizzati come «nuovi» durante un anno dalla prima omologazione in Svizzera. Dall’informazione deve risultare evidente in che cosa consiste
+4 Un medicamento, un’indicazione, un dosaggio, una formula galenica o una confe-
+
+zione possono essere reclamizzati come «nuovi» durante un anno dalla prima omologazione in Svizzera. Dall’informazione deve risultare evidente in che cosa consiste
 la novità.
 5 I medicamenti delle categorie di dispensazione C e D devono essere presentati
+
 nella pubblicità inequivocabilmente come medicamenti. La pubblicità per questi
 medicamenti deve contenere almeno le seguenti indicazioni:
+
+6
 
 a.
 
@@ -425,34 +451,39 @@ d.
 i periodi di attesa per i medicamenti destinati ad animali che servono alla
 produzione di derrate alimentari.
 
-Art. 17
-
-Avvertenza obbligatoria per la pubblicità nei media elettronici
-
-1 Al termine di spot pubblicitari televisivi nonché nella pubblicità cinematografica,
-
-deve essere evidenziata una dicitura con l’avvertenza seguente: « È un medicamento.
-Rivolgersi allo specialista e leggere il foglietto illustrativo» (oppure «i dati riportati
-sull’imballaggio», nel caso di medicamenti senza foglietto illustrativo). Tale avvertenza deve essere ben leggibile su uno sfondo neutro e la scritta in stampatello deve
-essere grande almeno un terzo dell’intera immagine (nel caso della pubblicità cinematografica deve avere caratteri almeno della normale grandezza utilizzata solitamente nei sottotitoli) e contemporaneamente pronunciato in modo ben comprensibile. In caso di pubblicità muta si può rinunciare all’avvertenza verbale.
-2 Gli spot radiofonici devono essere seguiti dall’avvertenza «… (nome del prepa-
-
-rato) è un medicamento. Rivolgersi allo specialista e leggere il foglietto illustrativo»
-6
-
 Pubblicità dei medicamenti
+
+Art. 1710
 
 812.212.5
 
-(oppure «i dati riportati sull’imballaggio» in caso di medicamenti senza foglietto illustrativo). Tale avvertenza deve essere pronunciata in modo ben comprensibile. La
-durata della sua enunciazione non deve essere inferiore a cinque secondi.
+Avvertenza obbligatoria per la pubblicità di medicamenti
+delle categorie di dispensazione C e D diffusa dai media elettronici
+
+1 Al termine di spot pubblicitari televisivi nonché nella pubblicità cinematografica
+
+deve essere visualizzata una dicitura con l’avvertenza seguente: «È un medicamento.
+Rivolgersi allo specialista e leggere il foglietto illustrativo» (oppure «i dati riportati
+sull’imballaggio», nel caso di medicamenti senza foglietto illustrativo). Tale avvertenza deve essere ben leggibile su uno sfondo neutro e la scritta in stampatello deve
+essere grande almeno un terzo dell’intera immagine (nel caso della pubblicità cinematografica deve avere caratteri almeno della normale grandezza utilizzata solitamente nei sottotitoli) e contemporaneamente pronunciata in modo ben comprensibile. Nella pubblicità muta è sufficiente la visualizzazione della dicitura.
+2 Gli spot radiofonici devono essere seguiti dall’avvertenza: «… (nome del prepara-
+
+to) è un medicamento. Rivolgersi allo specialista e leggere il foglietto illustrativo»
+(oppure «i dati riportati sull’imballaggio» in caso di medicamenti senza foglietto
+illustrativo). Tale avvertenza deve essere pronunciata in modo ben comprensibile.
+3 Al termine di spot pubblicitari su pannelli elettronici luminosi deve essere visualizzata una dicitura con l’avvertenza seguente: «È un medicamento. Rivolgersi allo
+specialista e leggere il foglietto illustrativo» (oppure «i dati riportati sull’imballaggio», nel caso di medicamenti senza foglietto illustrativo). Tale avvertenza deve
+essere ben leggibile su uno sfondo neutro e la scritta in stampatello deve essere
+grande almeno un terzo della superficie luminosa ed essere visualizzata per almeno
+cinque secondi.
+
 Art. 18
 
 Pubblicità della marca
 
-1 Se la pubblicità è intesa unicamente a ricordare una marca, possono essere men-
+1 Se la pubblicità è intesa unicamente a ricordare una marca, possono essere menzionati
 
-zionati solo il nome del preparato con o senza il nome del titolare dell’omologazione.
+solo il nome del preparato con o senza il nome del titolare dell’omologazione.
 2 La pubblicità della marca non è ammessa nella pubblicità cinematografica, nonché
 
 negli spot radiofonici e televisivi.
@@ -460,23 +491,37 @@ Art. 19
 
 Campioni
 
-1 I campioni consegnati al pubblico devono essere chiaramente e durevolmente desi-
+1I
 
-gnati come tali. Devono soddisfare le esigenze dell’Istituto riguardo alle indicazioni
-e ai testi su contenitori e imballaggi.
+campioni consegnati al pubblico devono essere chiaramente e durevolmente
+designati come «campione gratuito». Devono soddisfare le esigenze dell’Istituto
+riguardo alle indicazioni e ai testi su contenitori e imballaggi.11
+
 2 I campioni di medicamenti della medicina umana possono contenere al massimo
 
 una dose giornaliera raccomandata.
-3 I campioni di medicamenti delle categorie di vendita C e D possono essere conse-
+3 I campioni di medicamenti delle categorie di dispensazione C e D possono essere
 
-gnati al pubblico soltanto dai punti di distribuzione autorizzati. Non è consentito
-offrirli a libera disposizione.
+consegnati al pubblico soltanto dai punti di distribuzione autorizzati.12 Non è consentito offrirli a libera disposizione.
 4 La vendita di campioni è vietata.
 
+10
+11
+12
+
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+
+7
+
+812.212.5
 Art. 20
 
-Limitazione o divieto della pubblicità destinata al pubblico
-per determinati medicamenti per uso umano
+Sostanze terapeutiche
+
+Limitazione della pubblicità destinata al pubblico
+per determinati medicamenti per uso umano13
 
 La pubblicità radiofonica o televisiva di medicamenti per uso umano contenenti alcol, da prendere per via orale, è consentita solamente se il contenuto di alcol puro
 della dose massima, secondo il dosaggio raccomandato, è inferiore a 0,5 g.
@@ -515,25 +560,26 @@ consegnare buoni per medicamenti;
 g.
 
 procedere a inviti a prendere contatto con il titolare dell’omologazione;
-7
 
-812.212.5
+h.14
 
-h.
+organizzare concorsi.
 
-Sostanze terapeutiche
+2 Le disposizioni di cui al capoverso 1 lettere b e d–h non si applicano ai medica-
 
-organizzare concorsi che reclamizzano o mettono in palio medicamenti o la
-cui condizione di partecipazione è l’acquisto di medicamenti.
-
-2 Le disposizioni di cui nel capoverso 1 lettere b-f non si applicano ai medicamenti
-della categoria di dispensazione E.
-
+menti della categoria di dispensazione E.15
 Art. 22
 
 Elementi illeciti della pubblicità
 
 La pubblicità non può:
+
+13
+14
+15
+
+8
+
 a.
 
 far apparire superflua una visita medica o veterinaria o un’operazione chirurgica, segnatamente offrendo una diagnosi o consigliando un trattamento
@@ -562,10 +608,18 @@ senza l’impiego del medicamento;
 f.
 
 indirizzarsi esclusivamente o prevalentemente a bambini e adolescenti;
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+
+Pubblicità dei medicamenti
+
+812.212.5
 
 g.
 
-menzionare o far riferimento a pubblicazioni scientifiche, studi clinici, perizie, certificati o raccomandazioni di ricercatori, di persone attive nella sanità, di personalità note o di persone non specializzate nel campo medicofarmaceutico;
+menzionare o far riferimento a pubblicazioni scientifiche, studi clinici, perizie, certificati o raccomandazioni di ricercatori, di persone attive nella sanità,
+di personalità note o di persone non specializzate nel campo medicofarmaceutico;
 
 h.
 
@@ -579,8 +633,7 @@ utilizzare titoli o distinzioni ingannevoli, non riconosciuti o fittizi;
 
 j.
 
-paragonare il medicamento a una derrata alimentare o a un alimento per
-animali, a un prodotto cosmetico o per l’igiene, o ad altri oggetti d’uso;
+paragonare il medicamento a una derrata alimentare o a un alimento per animali, a un prodotto cosmetico o per l’igiene, o ad altri oggetti d’uso;
 
 k.
 
@@ -595,8 +648,6 @@ m. utilizzare in modo abusivo, preoccupante o ingannevole immagini di mutamenti 
 seguito a malattie o danni, o all’effetto di un medicamento;
 n.
 
-8
-
 indicare il numero di persone o di animali trattati;
 
 o.
@@ -607,23 +658,21 @@ p.
 
 menzionare che il medicamento è omologato.
 
-Pubblicità dei medicamenti
-
-812.212.5
-
-Sezione 4: Controllo della pubblicità
+Sezione 4: Controllo16
 Art. 23
 
 Controllo preliminare
 
-1 La pubblicità di medicamenti alla radio e alla televisione, nonché la pubblicità de-
+1 La pubblicità di medicamenti delle categorie di dispensazione C e D alla radio, alla
 
-stinata al pubblico in base all’articolo 14 lettere a e c per analgesici, sonniferi e sedativi, lassativi nonché anoressigeni deve essere presentata all’Istituto per esame e
-approvazione prima della presentazione.
+televisione e al cinema nonché la pubblicità destinata al pubblico in base all’articolo 15
+lettere a e c per analgesici, sonniferi e sedativi, lassativi nonché anoressigeni devono
+essere presentate all’Istituto per esame e approvazione prima della presentazione.17
 2 L’Istituto può obbligare un titolare di omologazione che viola gravemente o ripe-
 
 tutamente le disposizioni sulla pubblicità dei medicamenti a trasmettergli prima
-della presentazione, per esame e approvazione, per un periodo adeguato e nella forma da esso designata, tutti i progetti della pubblicità programmata.
+della presentazione, per esame e approvazione, per un periodo adeguato e nella
+forma da esso designata, tutti i progetti della pubblicità programmata.
 Art. 24
 
 Violazione
@@ -633,7 +682,18 @@ Violazione
 violano presumibilmente le disposizioni sulla pubblicità dei medicamenti.
 2 L’Istituto indaga d’ufficio sulle presunte violazioni.
 
+16
+17
+
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+
+9
+
+812.212.5
 Art. 25
+
+Sostanze terapeutiche
 
 Misure di controllo interne del titolare dell’omologazione
 
@@ -669,14 +729,31 @@ e.
 conserva, per sei mesi a partire dall’ultimo impiego promozionale, una copia
 di ogni pubblicità di medicamenti diffusa e tiene un elenco di tutti i destinatari, del tipo di diffusione e della data della prima diffusione.
 
-Sezione 5: Disposizione finale
+Sezione 5: Disposizioni finali18
+Art. 25a19
+
+Disposizioni transitorie
+
+1 La pubblicità su pannelli elettronici luminosi non conforme all’articolo 17 capo-
+
+verso 3 può essere trasmessa ancora fino al 31 ottobre 2004.
+2 I campioni fabbricati prima dell’entrata in vigore della nuova disposizione di cui
+
+agli articoli 10 capoverso 2 lettera a e 19 capoverso 1 possono essere distribuiti al
+più tardi fino al 30 giugno 2005.
 Art. 26
+
+Entrata in vigore20
+
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-9
-
-812.212.5
+18
+19
+20
 
 10
 
-Sostanze terapeutiche
+Tit. originario avanti l'art. 26. Nuovo testo giusta il n. I 4 dell'O del 18 ago. 2004
+(RU 2004 4037).
+Introdotto dal n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
+Introdotta dal n. I 4 dell'O del 18 ago. 2004 (RU 2004 4037).
