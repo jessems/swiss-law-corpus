@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20040101-de-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20041101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-916.121.10
 Verordnung
 über die Ein- und Ausfuhr von Gemüse,
 Obst und Gartenbauerzeugnissen
+
+916.121.10
+
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 22. Dezember 2003)
+vom 7. Dezember 1998 (Stand am 19. Oktober 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -37,14 +39,14 @@ Art. 2
 Generaleinfuhrbewilligung
 
 Eine Generaleinfuhrbewilligung (GEB) ist nur für die Einfuhr der im Anhang 1 aufgeführten Waren erforderlich.
-Art. 3
+Art. 34
 
 Besondere Voraussetzung für die Zuteilung eines
 Zollkontingentsanteils
 
 Zollkontingentsanteile werden nur Personen zugeteilt, die in der betreffenden Branche gewerbsmässig Waren einführen. Ausgenommen sind Einfuhren im Rahmen des
-Zollkontingent Nummer 104 nach Anhang 3 der Freihandelsverordnung vom
-8. März 20024.5
+Zollkontingents Nummer 104 nach Anhang 2 der Freihandelsverordnung vom
+8. März 20025.
 
 AS 1998 3244
 1
@@ -55,10 +57,10 @@ SR 946.201
 Zweites Lemma eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit
 1. Juni 2002 (AS 2002 936).
 4
-SR 632.421.0
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
+(AS 2004 3443).
 5
-Zweiter Satz eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
+SR 632.421.0
 
 1
 
@@ -82,14 +84,16 @@ während der Periode, für die nach Anhang 1 des Zolltarifes6 kein Ausserkonting
 b.
 
 in den Perioden, für die nach Anhang 1 des Zolltarifes ein AKZA festgelegt
-wird (Bewirtschaftungsperiode), ab und bis zu den vom Bundesamt bestimmten Daten. Diese werden auf Grund des voraussichtlichen Angebots an
-gleichartiger Schweizer Ware handelsüblicher Qualität festgelegt. Als
+wird (Bewirtschaftungsperiode), ab und bis zu den vom Bundesamt
+bestimmten Daten. Diese werden auf Grund des voraussichtlichen Angebots
+an gleichartiger Schweizer Ware handelsüblicher Qualität festgelegt. Als
 gleichartig gelten ungeachtet der Art ihrer Verpackung Waren, die in der
 gleichen Tarifnummer und allenfalls statistischen Sonderausscheidung aufgeführt sind.
 
-2 Ausserhalb der Perioden nach Absatz 1 Buchstaben a und b können frisches Ge-
+2 Ausserhalb
 
-müse und frisches Obst zum KZA eingeführt werden, sofern das Bundesamt Zollkontingentsteilmengen freigibt.
+der Perioden nach Absatz 1 Buchstaben a und b können frisches
+Gemüse und frisches Obst zum KZA eingeführt werden, sofern das Bundesamt Zollkontingentsteilmengen freigibt.
 Art. 5
 
 Freigabe von Zollkontingentsteilmengen
@@ -140,19 +144,17 @@ Verteilung der Zollkontingentsteilmengen
 1 Das Bundesamt verteilt die nach Artikel 5 Absatz 1 für die Einfuhr freigegebenen
 
 Zollkontingentsteilmengen wie folgt:
-a.9 bei Tomaten, Salatgurken und Äpfeln: nach Massgabe der Marktanteile der
-Berechtigten. Als Marktanteil eines Berechtigten gilt sein Anteil an der gesamten Einfuhrmenge zum KZA und zum AKZA und den gesamten Inlandleistungen aller Berechtigten im Vorjahr. Der Berechtigte kann seine Inlandleistung innerhalb der vom Bundesamt festgelegten Frist anmelden.
+a.
+
+bei Tomaten, Salatgurken, Setzzwiebeln, Witloof-Zichorien und Äpfeln:
+nach Massgabe der Marktanteile der Berechtigten; als Marktanteil eines
+Berechtigten gilt sein Anteil an der gesamten Einfuhrmenge zum KZA und
+zum AKZA und den gesamten Inlandleistungen aller Berechtigten im Vorjahr; der Berechtigte kann seine Inlandleistung innerhalb der vom Bundesamt festgelegten Frist anmelden;
+
 b.
 
-bei Waren, die nicht unter den Buchstaben a und c aufgeführt sind: nach
-Massgabe der Einfuhren der Berechtigten zum KZA und zum AKZA im
-Vorjahr;
-
-c.
-
-bei Setzzwiebeln, Rosenkohl, Witloof-Zichorie, Grünspargeln und Auberginen: nach Massgabe des Kriteriums nach Buchstabe b, kombiniert mit der
-Inlandleistung. Das Bundesamt legt für die Periode, in der die Zollkontingentsteilmenge für die Einfuhr freigegeben ist, einen Verteilschlüssel für die
-Zollkontingentsanteile gemäss der Inlandleistung fest.
+bei den übrigen Waren: nach Massgabe der Einfuhren der Berechtigten zum
+KZA und zum AKZA im Vorjahr.9
 
 2 Die nach Artikel 5 Absatz 3 Buchstabe a für die Einfuhr freigegebenen Zollkontin-
 
@@ -176,19 +178,24 @@ b.
 am Tag nach dem in Artikel 4 Absatz 1 Buchstabe b festgelegten Datum
 oder
 
-c.12 am Tag nach Ablauf der zeitlich befristeten Freigabe ohne Zuteilung (Anhang 2 der VEAGOG-Freigabeverordnung vom 12. Jan. 200013).
+c.12 am Tag nach Ablauf der zeitlich befristeten Freigabe ohne Zuteilung
+(Anhang 2 der VEAGOG-Freigabeverordnung vom 12. Jan. 200013).
 2 Als verfügbar gelten Warenmengen, die im entsprechenden Zeitpunkt auf Handels-
 
 stufe vorhanden sind; nicht eingerechnet werden dabei Warenmengen, die sich im
 Verkaufsraum für den Endverbrauch von Detailgeschäften befinden, sowie Vorräte,
+die den Bedarf von höchstens zwei Tagen decken. Diese Vorräte müssen jedoch
+innerhalb von zwei Tagen aufgebraucht werden. Der Bedarf wird an den Einfuhren
+gemessen, die innerhalb eines Zeitraumes von höchstens einem Monat vor dem entsprechenden Zeitpunkt getätigt worden sind.
+
 9
 10
 11
 12
 13
 
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
-(AS 2000 392).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
+(AS 2004 3443).
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
@@ -200,13 +207,9 @@ SR 916.121.100
 3
 
 916.121.10
+Art. 8
 
 Landwirtschaft
-
-die den Bedarf von höchstens zwei Tagen decken. Diese Vorräte müssen jedoch
-innerhalb von zwei Tagen aufgebraucht werden. Der Bedarf wird an den Einfuhren
-gemessen, die innerhalb eines Zeitraumes von höchstens einem Monat vor dem entsprechenden Zeitpunkt getätigt worden sind.
-Art. 8
 
 Besondere Einfuhrtoleranzen bei Sendungen
 
@@ -251,27 +254,28 @@ Art. 11
 Zuteilung der Zollkontingentsanteile
 
 Das Bundsamt teilt die Zollkontingentsanteile nach folgenden Kriterien zu:
-a.
 
 14
 
 4
 
+a.
+
 35 Prozent entsprechend den Einfuhren zum KZA und AKZA in den drei
 vorhergegangenen Jahren;
+
+b.
+
+65 Prozent nach Massgabe der mittels Beleg nachgewiesenen oder auf
+Grund eines Verarbeitungsauftrags in den drei vorhergehenden Jahren getätigten Inlandübernahmen von frischem, zur Verarbeitung bestimmtem
+Schweizer Gemüse.
 
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
-b.
-
 916.121.10
-
-65 Prozent nach Massgabe der mittels Beleg nachgewiesenen oder auf
-Grund eines Verarbeitungsauftrags in den drei vorhergehenden Jahren getätigten Inlandübernahmen von frischem, zur Verarbeitung bestimmtem
-Schweizer Gemüse.
 
 3. Abschnitt: Schnittblumen
 Art. 12
@@ -280,7 +284,7 @@ Zollkontingent
 
 1 Die Kontingentsperiode dauert jeweils vom 1. Mai bis zum 25. Oktober.
 1bis Für die zeitliche Aufteilung (Art. 13) und die Zuteilung (Art. 14) werden das
-Zollkontingent Nummer 13 und das Zollkontingent Nummer 105 nach Anhang 3 der
+Zollkontingent Nummer 13 und das Zollkontingent Nummer 105 nach Anhang 2 der
 Freihandelsverordnung vom 8. März 200215 zusammengezählt (aggregierte Zollkontingentsmenge).16
 2 Frische Schnittblumen können zum KZA eingeführt werden, sofern das Bundesamt
 
@@ -310,36 +314,48 @@ während der nach Artikel 13 festgelegten Perioden des Vorjahres zu.19
 
 Berechtigten insgesamt weniger als 3000 Kilogramm brutto, so kann er sie während
 der Periode vom 1. Mai bis zum 25. Oktober frei ausnützen.
+3 ...20
+4 Die Verteilung der zusätzlichen Mengen nach Artikel 12 Absatz 3 erfolgt:
+
+a.
+
 15
 16
 17
 18
 19
+20
+
+durch Versteigerung für 200 Tonnen brutto;
 
 SR 632.421.0
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
+Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I
+der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
+Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Nov. 2004
+(AS 2004 3443).
 
 5
 
 916.121.10
+b.
 
 Landwirtschaft
 
-3 Das Bundesamt teilt Berechtigten, die während der Periode vom 1. Mai bis zum
+nach Massgabe der Inlandleistung; das Bundesamt legt einen Schlüssel zur
+Verteilung der Zollkontingentsanteile auf Grund der Kaufverträge für
+Schweizer Ware fest, die sich auf die entsprechende Kontingentsperiode
+beziehen; die Kaufverträge müssen innerhalb der vom Bundesamt festgelegten Frist bei diesem eintreffen.21
 
-25. Oktober zum ersten Mal Waren einführen wollen, einen Zollkontingentsanteil
-von jeweils 450 Kilogramm brutto zu.
-4 Die zusätzlichen Mengen nach Artikel 12 Absatz 3 werden nach Massgabe der
+5 Ist die Summe der nach Absatz 1 und Absatz 4 Buchstabe b zugeteilten Kontin-
 
-Inlandleistung verteilt. Das Bundesamt legt Verteilschlüssel für die Zollkontingentsanteile für die Periode, während der die Erhöhung des Zollkontingents zur
-Einfuhr freigegeben ist, sowie für Kaufverträge für Schweizer Ware fest. Die Kaufverträge müssen innerhalb einer vom Bundesamt festgelegten Frist bei diesem eintreffen.
+gentsanteile zuzüglich 200 Tonnen brutto kleiner als die durchschnittliche Importmenge zum KZA und AKZA der drei vorangehenden Kontingentsperioden, wird die
+Differenz durch Erhöhung der in Absatz 4 Buchstabe a festgesetzten Menge ausgeglichen. Diese zusätzliche Menge wird durch Versteigerung zugeteilt.22
 
 4. Abschnitt: Mostobst und Obsterzeugnisse
 Art. 15
@@ -375,6 +391,21 @@ in der Reihenfolge der eingehenden Gesuche in Tranchen von bis zu 5 Tonnen pro
 Berechtigten und Gesuch zugeteilt. Der Inhaber einer Tranche kann ein weiteres
 Gesuch stellen, sobald die vorangehende Tranche importiert worden ist. Nicht verwendete Tranchen oder Restanteile verfallen mit Ablauf der gewährten Frist und
 können ein weiteres Mal zugeteilt werden.
+
+21
+22
+
+6
+
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
+(AS 2004 3443).
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
+(AS 2004 3443).
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+916.121.10
+
 2 Die Zollkontingentsanteile am Zollkontingent Nummer 31 werden vom Bundesamt
 
 nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
@@ -382,23 +413,17 @@ nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
 
 stellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
 
-6
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-916.121.10
-
 5. Abschnitt: Obstgehölze
-Art. 1820
-Art. 18a21
+Art. 1823
+Art. 18a24
 
 Einfuhren von Obstgehölzen im Rahmen des Zollkontingents
 Nummer 104
 
-1 Die Zollkontingentsanteile am Zollkontingent Nummer 104 nach Anhang 3 der
+1 Die Zollkontingentsanteile am Zollkontingent Nummer 104 nach Anhang 2 der
 
-Freihandelsverordnung vom 8. März 200222 werden vom Bundesamt in der Reihenfolge des Eingangs der Bewilligungsgesuche zugeteilt. Das Bundesamt bestimmt
-eine Frist, innerhalb derer die Zollkontingentsanteile ausgenützt werden müssen.
+Freihandelsverordnung vom 8. März 200225 werden vom Bundesamt in der Reihenfolge des Eingangs der Bewilligungsgesuche zugeteilt. Das Bundesamt bestimmt
+eine Frist, innerhalb derer die Zollkontingentsanteile ausgenützt werden müssen.26
 2 Es werden Zollkontingentsanteile von höchstens 3000 Pflanzen zugeteilt.
 3 Zollkontingentsanteilsberechtigte können ein weiteres Gesuch stellen, sobald sie
 
@@ -406,7 +431,7 @@ die zugeteilte Menge eingeführt haben.
 4 Nicht ausgenützte Zollkontingentsanteile verfallen mit Ablauf der gewährten Frist.
 
 Die nicht ausgenützte Menge wird neu zugeteilt.
-5 ...23
+5 ...27
 
 3. Kapitel: Vollzugsbestimmungen
 1. Abschnitt: Aufgaben und Kompetenzen
@@ -414,23 +439,21 @@ Art. 19
 
 Bundesamt für Landwirtschaft
 
-Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6 Absatz 1 Buchstabe a und Artikel 14 Absatz 4 und die Zollkontingentsteilmengen nach
-Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung
-fest.24 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen in den
-Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der
-Text der jeweiligen Verordnungsänderungen wird in der Amtlichen Sammlung des
-Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird in der Amtlichen Sammlung monatlich hingewiesen. Der vollständige Text der Verordnungsänderungen kann beim Bundesamt eingesehen oder bezogen werden.
-
-20
-21
-22
-23
+Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6
+Absatz 1 Buchstabe a und Artikel 14 Absatz 4 und die Zollkontingentsteilmengen
+nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.28 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderun23
 24
+25
+26
+27
+28
 
 Aufgehoben durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2509).
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
 SR 632.421.0
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
+(AS 2004 3443).
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4907).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
@@ -439,15 +462,20 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
 7
 
 916.121.10
-Art. 20
 
 Landwirtschaft
+
+gen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen wird in der Amtlichen
+Sammlung des Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird
+in der Amtlichen Sammlung monatlich hingewiesen. Der vollständige Text der
+Verordnungs-änderungen kann beim Bundesamt eingesehen oder bezogen werden.
+Art. 20
 
 Konformitätskontrollstelle
 
 1 Das Bundesamt beauftragt eine private Organisation mit der Kontrolle der Kon-
 
-formität mit den Normen der Europäischen Gemeinschaft.25
+formität mit den Normen der Europäischen Gemeinschaft.29
 2 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf ein Mandat für die Durchführung
@@ -467,7 +495,7 @@ Art. 21
 
 Datenerhebung
 
-Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199826 verantwortlich.
+Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199830 verantwortlich.
 Art. 22
 
 Koordinationsstellen
@@ -477,21 +505,16 @@ Koordinationsstellen
 tone nach Artikel 21 beauftragen und ihnen weitere Aufgaben zuteilen.
 2 Es kann die Koordinationsstellen mit der Erhebung der Daten nach Artikel 28 der
 
-Agrareinfuhrverordnung vom 7. Dezember 199827 beauftragen.
+Agrareinfuhrverordnung vom 7. Dezember 199831 beauftragen.
 3 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrages.
 4 Das Bundesamt kann dafür Entschädigungen leisten.
 5 Es beaufsichtigt die Stellen nach Absatz 1.
 
-3. Abschnitt: Verwaltungsmassnahmen
-Art. 23
-1 Ein GEB-Inhaber, der die Auflagen nach Artikel 6 Absatz 2 und Artikel 7 nicht
-
-einhält, kann vorbehaltlich anderer Massnahmen dazu verpflichtet werden:
-25
-26
-27
+29
+30
+31
 
 8
 
@@ -504,6 +527,11 @@ Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
 
+3. Abschnitt: Verwaltungsmassnahmen
+Art. 23
+1 Ein GEB-Inhaber, der die Auflagen nach Artikel 6 Absatz 2 und Artikel 7 nicht
+
+einhält, kann vorbehaltlich anderer Massnahmen dazu verpflichtet werden:
 a.
 
 die zuviel eingeführte Ware zurückzunehmen und sie durch angemessene
@@ -517,7 +545,7 @@ auf die zuviel eingeführte Ware den AKZA zu entrichten.
 
 Namen des GEB-Inhabers, der die Waren eingeführt hat, nicht angeben will oder
 kann, muss er sie nach Absatz 1 Buchstabe a selbst vom Markt fernhalten oder nach
-Buchstaben b den entsprechenden AKZA entrichten.28
+Buchstaben b den entsprechenden AKZA entrichten.32
 
 4. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -525,20 +553,24 @@ Art. 24
 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 2529
+Art. 2533
+
+Übergangsbestimmung zur Änderung vom 23. Juni 2004
+
+Für das Jahr 2004 verteilt das Bundesamt die Zollkontingentsteilmengen für Setzzwiebeln nach bisherigem Recht.
 Art. 26
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-28
-29
+32
+33
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4907).
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4907).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4907). Eingefügt durch
+Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
 
 9
 
@@ -546,7 +578,7 @@ Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 
 Landwirtschaft
 
-Anhang 130
+Anhang 134
 (Art. 1 und 2)
 Marktordnung
 Tarifnummer
@@ -576,7 +608,7 @@ Schnittblumen
 0603.1061
 0603.1069
 
-30
+34
 
 10
 
@@ -920,11 +952,11 @@ Tiefkühlgemüse
 
 Gemüse, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren:
 – Hülsenfrüchte, auch ausgelöst:
-– – Erbsen (Pisum sativum)
-– – Bohnen (Vigna spp., Phaseolus spp.)
+– Erbsen (Pisum sativum)
+– Bohnen (Vigna spp., Phaseolus spp.)
 – Spinat, Neuseelandspinat (Tetragonia)
 – andere Gemüse:
-– – Karotten, Blumenkohl, Rosenkohl, Broccoli, Kohlrabi,
+– Karotten, Blumenkohl, Rosenkohl, Broccoli, Kohlrabi,
 Schwarzwurzeln, Mangold, Lattich, Lauch, Rhabarber, Sellerie,
 Speisezwiebeln und Zucchetti
 – Gemüsemischungen:
@@ -1036,7 +1068,7 @@ Warenbezeichnung
 – – – – – Kernobstsaft und kernobstsafthaltige Mischungen
 – – – Gemüsesäfte:
 – – – – kernobstsafthaltige Mischungen
-Andere gegorene Getränke (z.B. Apfelwein, Birnenwein, Met);
+Andere gegorene Getränke (z. B. Apfelwein, Birnenwein, Met);
 Mischungen von gegorenen Getränken sowie Mischungen von
 gegorenen Getränken und nichtalkoholischen Getränken, anderweitig
 weder genannt noch inbegriffen:
@@ -1053,7 +1085,7 @@ weder genannt noch inbegriffen:
 
 Landwirtschaft
 
-Anhang 231
+Anhang 235
 (Art. 1 und 9)
 Marktordnung
 Tarifnummer
@@ -1066,8 +1098,8 @@ Frisches Gemüse und frisches Obst
 Verordnung (EG) Nr. 790/2000 der Kommission vom
 14. April 2000 zur Festlegung der Vermarktungsnorm für
 Tomaten/Paradeiser (ABl. L 95 15.04.00 S. 24).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0703.1020/1079
 
@@ -1075,46 +1107,45 @@ Verordnung (EG) Nr. 1508/2001 der Kommission vom
 24. Juli 2001 zur Festlegung der Vermarktungsnorm für
 Zwiebeln und zur Änderung der Verordnung (EWG)
 Nr. 2213/83 (ABl. L 200 25.07.01 S. 14).
-Zuletzt geändert durch die Verordnung Nr. 1465/2003
-(ABl. L 210 20.08.03 S. 4)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0703.2000
 
 Verordnung (EG) Nr. 2288/97 der Kommission vom
 18. November 1997 zur Festsetzung der Vermarktungsnorm
 für Knoblauch (ABl. L 315 19.11.97 S. 3).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0703.9010/9029
 
 Verordnung (EG) Nr. 2396/2001 der Kommission vom
 7. Dezember 2001 zur Festlegung der Vermarktungsnorm für
 Porree/Lauch (ABl. L 325 08.12.01 S. 11).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0704.1010/1099
 
 Verordnung (EG) Nr. 963/98 der Kommission vom
 7. Mai 1998 zur Festlegung der Vermarktungsnormen für
 Blumenkohl/Karfiol (ABl. L 135 08.05.98 S. 18).
-Zuletzt geändert durch die Verordnung Nr. 1466/2003
-(ABl. L 210 20.08.03 S. 6)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0704.9011/9049 und Verordnung (EWG) Nr. 1591/87 der Kommission vom
 0704.2010/2019 und 5. Juni 1987 zur Festsetzung von Qualitätsnormen für Kopf0709.4010/4099 und kohl, Rosenkohl, Bleichsellerie und Spinat
 0709.7010/7019
 (ABl. L 146 06.06.87 S. 36).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
-31
+35
 
 16
 
-Fassung gemäss Ziff. I der V des BLW vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4393).
+Fassung gemäss Ziff. I der V des BLW vom 6. Okt. 2004 (AS 2004 4379).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
@@ -1130,63 +1161,64 @@ EG-Normen im Bereich frisches Gemüse und frisches Obst
 27. Juli 2001 zur Festlegung der Vermarktungsnorm für
 Salate, krause Endivie und Eskariol
 (ABl. L 203 28.07.01 S. 9).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 0705.2110/2119
 
 Verordnung (EWG) Nr. 2213/83 der Kommission vom
 28. Juli 1983 zur Festsetzung von Qualitätsnormen für
 Chicorée (ABl. L 213 04.08.83 S. 13).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0706.1010/1029
 
 Verordnung (EG) Nr. 730/1999 der Kommission vom
 7. April 1999 zur Festsetzung der Vermarktungsnorm für
 Möhren/Karotten (ABl. L 93 08.04.99 S. 14).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0707.0010/0049
 
 Verordnung (EWG) Nr. 1677/88 der Kommission vom
 15. Juni 1988 zur Festsetzung von Qualitätsnormen für
 Gurken (ABl. L 150 16.06.88 S. 21).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0708.1010/1029
 
 Verordnung (EG) Nr. 2561/1999 der Kommission vom
 3. Dezember 1999 zur Festlegung der Vermarktungsnorm für
 Erbsen (ABl. L 310 04.12.99 S. 7).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0708.2021/2099
 
 Verordnung (EG) Nr. 912/2001 der Kommission vom
 10. Mai 2001 zur Festlegung der Vermarktungsnorm für
 Bohnen/Fisolen (ABl. L 129 11.05.01 S. 4).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0709.1010/1019
 
 Verordnung (EG) Nr. 1466/2003 der Kommission vom
 19. August 2003 zur Festlegung der Vermarktungsnorm für
 Artischocken und zur Änderung der Verordnung (EG)
-Nr. 963/98 (ABl. L 210 20.08.03 S. 6)
+Nr. 963/98 (ABl. L 210 20.08.03 S. 6).
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0709.2010/2090
 
 Verordnung (EG) Nr. 2377/1999 der Kommission vom
 9. November 1999 zur Festsetzung der Vermarktungsnorm für
 Spargel (ABl. L 287 10.11.99 S. 6).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
-
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 17
 
 916.121.10
@@ -1203,63 +1235,65 @@ EG-Normen im Bereich frisches Gemüse und frisches Obst
 Verordnung (EWG) Nr. 1292/81 der Kommission vom
 12. Mai 1981 zur Festsetzung von Vermarktungsnorm für
 Auberginen (ABl. L 129 15.05.81 S. 38).
-Zuletzt geändert durch die Verordnung Nr. 1757/2003
-(ABl. L 252 04.10.03 S. 11)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0709.5100
 
 Verordnung (EG) Nr. 982/2002 der Kommission vom
 7. Juni 2002 zur Festlegung der Vermarktungsnorm für
 Kulturchampignons (ABl. L 150 08.06.02 S. 45).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0709.6011/6012
 
 Verordnung (EG) Nr. 1455/1999 der Kommission vom
 1. Juli 1999 zur Festsetzung der Vermarktungsnorm für
 Gemüsepaprika (ABl. L 167 02.07.99 S. 22).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0709.9050/9059
 
 Verordnung (EG) Nr. 1757/2003 der Kommission vom
 3. Oktober 2003 zur Festlegung der Vermarktungsnorm für
 Zucchini und zur Änderung der Verordnung (EWG)
-Nr. 1292/81 (ABl. L 252 04.10.03 S. 11)
+Nr. 1292/81 (ABl. L 252 04.10.03 S. 11).
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0802.2190
 
 Verordnung (EG) Nr. 1284/2002 der Kommission vom
 15. Juli 2002 zur Festlegung der Vermarktungsnorm für
 Haselnüsse in der Schale (ABl. L 187 16.07.02 S. 14).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0802.3190
 
 Verordnung (EG) Nr. 175/2001 der Kommission vom
 26. Januar 2001 zur Festlegung der Vermarktungsnorm für
 Walnüsse in der Schale (ABl. L 26 27.01.01 S. 24).
-Zuletzt geändert durch die Verordnung Nr. 80/2003
-(ABl. L 13 18.01.03 S. 5)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0804.4000
 
 Verordnung (EG) Nr. 831/97 der Kommission vom
 7. Mai 1997 zur Festsetzung der Vermarktungsnormen für
 Avocados (ABl. L 119 08.05.97 S. 13).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0806.1011/1012
 
 Verordnung (EG) Nr. 2789/1999 der Kommission vom
 22. Dezember 1999 zur Festsetzung der Vermarktungsnorm
 für Tafeltrauben (ABl. L 336 29.12.99 S. 13).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 18
 
@@ -1277,8 +1311,8 @@ EG-Normen im Bereich frisches Gemüse und frisches Obst
 Verordnung (EG) Nr. 1093/97 der Kommission vom
 16. Juni 1997 zur Festsetzung der Vermarktungsnormen für
 Wassermelonen (ABl. L 158 17.06.97 S. 21).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0807.1900
 
@@ -1286,47 +1320,56 @@ Verordnung (EG) Nr. 1615/2001 der Kommission vom
 7. August 2001 zur Festlegung der Vermarktungsnorm für
 Melonen und zur Änderung der Verordnung (EG)
 Nr. 1093/97 (ABl. L 214 08.08.01 S. 21).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
-0808.1021/1039 und Verordnung (EG) Nr. 1619/2001 der Kommission vom
+0808.1021/1039
+
+Verordnung (EG) Nr. 85/2004 der Kommission vom
+15. Januar 2004 zur Festlegung der Vermarktungsnorm für
+Äpfel (ABl. L 13 20.01.04 S. 3).
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
+
 0808.2021/2039
-6. August 2001 zur Festlegung der Vermarktungsnorm für
-Äpfel und Birnen und zur Änderung der Verordnung (EWG)
-Nr. 920/89 (ABl. L 215 09.08.01 S. 3).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+
+Verordnung (EG) Nr. 86/2004 der Kommission vom
+15. Januar 2004 zur Festlegung der Vermarktungsnorm für
+Birnen (ABl. L 13 20.01.04 S. 19).
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
+
 0809.1011/1099
 
 Verordnung (EG) Nr. 851/2000 der Kommission vom
 27. April 2000 zur Festlegung der Vermarktungsnorm für
 Aprikosen/Marillen (ABl. L 103 28.04.00 S. 22).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0809.2010/2019
 
-Verordnung (EWG) Nr. 899/87 der Kommission vom
-30. März 1987 zur Festlegung der Qualitätsnorm für
-Kirschen (ABl. L 88 31.03.87 S. 17).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Verordnung (EG) Nr. 214/2004 der Kommission vom
+6. Februar 2004 zur Festlegung der Vermarktungsnorm für
+Kirschen (ABl. L 36 07.02.04 S. 6).
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0809.3010/3020
 
 Verordnung (EG) Nr. 2335/1999 der Kommission vom
 3. November 1999 zur Festsetzung der Vermarktungsnorm für
 Pfirsiche und Nektarinen (ABl. L 281 04.11.99 S. 11).
-Zuletzt geändert durch die Verordnung Nr. 582/2003
-(ABl. L 83 01.04.03 S. 37)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0809.4012/4094
 
 Verordnung (EG) Nr. 1168/1999 der Kommission vom
 3. Juni 1999 zur Festsetzung der Vermarktungsnorm für
 Pflaumen (ABl. L 141 04.06.99 S. 5).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 19
 
@@ -1345,16 +1388,14 @@ Verordnung (EG) Nr. 843/2002 der Kommission vom
 21. Mai 2002 zur Festlegung der Vermarktungsnorm für
 Erdbeeren und zur Änderung der Verordnung (EWG)
 Nr. 899/87 (ABl. L 134 22.05.02 S. 24).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
 
 0810.5000
 
-Verordnung (EWG) Nr. 410/90 der Kommission vom
-16. Februar 1990 zur Festsetzung der Qualitätsnormen für
-Kiwis (ABl. L 43 17.02.90 S. 22).
-Zuletzt geändert durch die Verordnung Nr. 46/2003
-(ABl. L 7 11.01.03 S. 61)
+Verordnung (EG) Nr. 1673/2004 der Kommission vom
+24. September 2004 zur Festlegung der Vermarktungsnorm
+für Kiwis (ABl. L 300 25.09.04 S. 5)
 
 Alle oben erwähnten Verordnung (EG) Nr. 48/2003 der Kommission vom
 Nummern
