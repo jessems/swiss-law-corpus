@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Legge del 24 marzo 2000 sul personale federale (LPers)"
 short: "LPers"
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20030801-it-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20040201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sul personale federale
 172.220.1
 
 (LPers)
-del 24 marzo 2000 (Stato 22 luglio 2003)
+del 24 marzo 2000 (Stato 20 gennaio 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1,
@@ -51,13 +51,8 @@ delle poste;
 
 d.
 
-delle Ferrovie federali svizzere secondo la legge federale del 20 marzo 19986
-sulle Ferrovie federali svizzere;
-
-e.
-
-delle unità organizzative decentralizzate di cui all’articolo 2 capoverso 3
-LOGA, sempre che le disposizioni delle leggi speciali non prevedano altrimenti;
+delle Ferrovie federali svizzere secondo la legge federale del 20 marzo
+19986 sulle Ferrovie federali svizzere;
 
 RU 2001 894
 1
@@ -67,7 +62,13 @@ FF 1999 1343
 3
 RS 172.010
 4
-RS 171.11
+[RU 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 n. II 1, 1978 688
+art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344, 1994 360
+2147, 1995 4840, 1996 1725 all. n. I 2868, 1997 753 n. II 760 art. 1 2022 all. n. 4, 1998
+646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all. n. 1,
+2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la legge del 13 dic. 2002 sul Parlamento
+(RS 171.10).
 5
 RS 783.1
 6
@@ -78,6 +79,11 @@ RS 742.31
 172.220.1
 
 Personale federale
+
+e.
+
+delle unità organizzative decentralizzate di cui all’articolo 2 capoverso 3
+LOGA, sempre che le disposizioni delle leggi speciali non prevedano altrimenti;
 
 f.7
 
@@ -134,24 +140,15 @@ il Tribunale federale.
 rale, i gruppi e uffici, nonché le unità amministrative decentralizzate sono considerati datori di lavoro per quanto il Consiglio federale deleghi loro le corrispondenti
 competenze.
 3 Il Tribunale penale federale è considerato datore di lavoro, per quanto la legge o il
+
 Consiglio federale gli deleghino le corrispondenti competenze.12
 
-Art. 4
-
-Politica del personale
-
-1 Le disposizioni d’esecuzione (art. 37 e 38), i contratti di lavoro (art. 8) nonché le
-
-misure e le decisioni sono concepiti in modo da contribuire alla competitività della
-Confederazione sul mercato del lavoro e al raggiungimento degli obiettivi di cui ai
-capoversi 2 e 3.
-2 I datori di lavoro impiegano il loro personale in modo adeguato, economico e
-socialmente responsabile; prendono le misure adeguate per garantire:
 7
 8
 9
 10
 11
+
 12
 
 2
@@ -161,14 +158,29 @@ in vigore dal 1° ago. 2003 (RS 173.71).
 RS 173.71
 RS 172.021
 RS 173.110
-RS 412.10
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
+n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 et all. n. 1, 1998 1822 art. 2, 1999 2374
+n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1]. Vedi ora la LF del 13 dic. 2002
+(RS 412.10).
 Introdotto dal n. 5 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore
 dal 1° ago. 2003 (RS 173.71).
 
 Legge sul personale federale
 
+Art. 4
+
 172.220.1
 
+Politica del personale
+
+1 Le disposizioni d’esecuzione (art. 37 e 38), i contratti di lavoro (art. 8) nonché le
+
+misure e le decisioni sono concepiti in modo da contribuire alla competitività della
+Confederazione sul mercato del lavoro e al raggiungimento degli obiettivi di cui ai
+capoversi 2 e 3.
+2 I datori di lavoro impiegano il loro personale in modo adeguato, economico e so-
+
+cialmente responsabile; prendono le misure adeguate per garantire:
 a.
 
 l’assunzione e la permanenza del personale adeguato;
@@ -218,21 +230,27 @@ un’informazione esaustiva del personale.
 3 Provvedono ad evitare l’arbitrarietà nei rapporti di lavoro e introducono un sistema
 
 di valutazione fondato su colloqui con il collaboratore; tale sistema costituisce la
-base di una retribuzione corrispondente alla prestazione e di uno sviluppo degli
-impiegati orientato verso obiettivi.
+base di una retribuzione corrispondente alla prestazione e di uno sviluppo degli impiegati orientato verso obiettivi.
 Art. 5
 
 Coordinamento e controllo della gestione
 
-1 Il Consiglio federale coordina e dirige l’attuazione della politica del personale.
+1 Il Consiglio federale coordina e dirige l’attuazione della politica del personale. Ve-
 
-Verifica periodicamente il conseguimento degli obiettivi della presente legge; rende
+rifica periodicamente il conseguimento degli obiettivi della presente legge; rende
 conto alle Camere federali di tali verifiche e propone loro tempestivamente le misure
 necessarie. Stabilisce d’intesa con le commissioni parlamentari di vigilanza la forma
 e il contenuto di tali rapporti.
 2 Provvede affinché i datori di lavoro adoperino un adeguato sistema di controllo
 
 della gestione.
+
+3
+
+172.220.1
+
+Personale federale
+
 3 Il Consiglio federale può affidare ad un servizio specializzato il coordinamento
 
 degli affari del personale che svolge compiti amministrativi affidati a organizzazioni
@@ -243,36 +261,84 @@ Art. 6
 
 Diritto applicabile
 
-1 Il personale ha i diritti e gli obblighi sanciti dalla Costituzione federale e dalla
+1 Il personale ha i diritti e gli obblighi sanciti dalla Costituzione federale e dalla legi-
 
-legislazione.
-
-13
-
-RS 172.010
-
-3
-
-172.220.1
-
-Personale federale
-
+slazione.
 2 Sempre che la presente legge non preveda disposizioni derogatorie, al rapporto di
-lavoro sono applicabili per analogia le pertinenti disposizioni del Codice delle
-obbligazioni14 (CO).
-3 Entro i limiti delle disposizioni di cui al capoverso 2, il rapporto di lavoro è rego-
 
-lato in dettaglio dalle disposizioni d’esecuzione (art. 37), in particolare dal contratto
+lavoro sono applicabili per analogia le pertinenti disposizioni del Codice delle obbligazioni14 (CO).
+3 Entro i limiti delle disposizioni di cui al capoverso 2, il rapporto di lavoro è regolato in dettaglio dalle disposizioni d’esecuzione (art. 37), in particolare dal contratto
 collettivo di lavoro (art. 38) e dal contratto di lavoro (art. 8).
-4 Qualora le disposizioni d’esecuzione rispettivamente il contratto collettivo di
-lavoro e il contratto di lavoro divergano, sono applicabili le disposizioni più favorevoli all’impiegato.
+4 Qualora le disposizioni d’esecuzione rispettivamente il contratto collettivo di la-
+
+voro e il contratto di lavoro divergano, sono applicabili le disposizioni più favorevoli
+all’impiegato.
 5 Il Consiglio federale può subordinare talune categorie di personale al CO, segna-
 
 tamente il personale ausiliario, i praticanti e il personale reclutato e assunto all’estero. Può emanare prescrizioni minime per tali rapporti di lavoro.
-6 In singoli casi motivati i datori di lavoro possono subordinare loro impiegati al
-CO.
-7 In caso di controversie connesse con il rapporto di lavoro del personale subordinato al CO, la competenza spetta ai tribunali civili.
+6 In singoli casi motivati i datori di lavoro possono subordinare loro impiegati al CO.
+7 In caso di controversie connesse con il rapporto di lavoro del personale subordi-
 
+nato al CO, la competenza spetta ai tribunali civili.
+Art. 6a15
+
+Rimunerazione e altre condizioni contrattuali convenute con i quadri
+di grado più elevato e con i membri degli organi dirigenti di aziende
+e di stabilimenti della Confederazione
+
+1 Il Consiglio federale emana principi relativi:
+
+13
+14
+15
+
+4
+
+a.
+
+allo stipendio (prestazioni accessorie comprese) dei quadri di grado più elevato e del personale retribuito con importi analoghi:
+1. della Posta svizzera e delle Ferrovie federali svizzere,
+2. di altre aziende e di altri stabilimenti della Confederazione soggetti alla
+presente legge in qualità di unità amministrative decentralizzate;
+
+b.
+
+all’onorario (prestazioni accessorie comprese) dei membri del consiglio
+d’amministrazione o di un analogo organo di direzione superiore delle
+aziende e degli stabilimenti di cui alla lettera a.
+
+RS 172.010
+RS 220
+Introdotto dal n. I 2 della LF del 20 giu. 2003 sulla rimunerazione e su altre
+condizioni contrattuali convenute con i quadri di grado più elevato e i membri
+degli organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore
+dal 1° feb. 2004 (RU 2004 297 300; FF 2002 6688 6705).
+
+Legge sul personale federale
+
+172.220.1
+
+2 Il Consiglio federale emana principi relativi ad altre condizioni contrattuali conve-
+
+nute con le persone di cui al capoverso 1, in particolare per quanto concerne la previdenza professionale e le indennità di partenza.
+3 Il Consiglio federale emana altresì principi relativi alle occupazioni accessorie
+
+esercitate dalle persone di cui al capoverso 1 lettera a. Le occupazioni accessorie
+retribuite che compromettono le prestazioni nell’ambito del rapporto di lavoro con
+l’azienda o lo stabilimento oppure che rischiano di generare un conflitto con gli interessi dell’azienda o dello stabilimento richiedono il consenso del Consiglio federale.
+Esso disciplina l’obbligo di versare gli introiti provenienti da queste attività.
+4 La somma globale degli stipendi e degli onorari (prestazioni accessorie comprese)
+
+delle persone di cui al capoverso 1 e le altre condizioni contrattuali convenute con
+queste persone sono accessibili al pubblico. Lo stipendio o l’onorario (prestazioni
+accessorie comprese) del presidente della direzione e del consiglio d’amministrazione o di un analogo organo di direzione superiore è reso noto singolarmente.
+5 I principi di cui ai capoversi 1–4 si applicano anche alle aziende con sede in Svizzera e in cui la maggioranza del capitale e dei voti è detenuta da un’azienda o da uno
+stabilimento soggetto alla presente legge.
+6 Il Consiglio federale provvede affinché i principi di cui ai capoversi 1–5 siano ap-
+
+plicati per analogia alle aziende con sede in Svizzera disciplinate dal diritto privato e
+in cui la maggioranza del capitale e dei voti è detenuta dalla Confederazione. Alle
+aziende quotate in borsa si applica unicamente il principio di cui al capoverso 4.
 Art. 7
 
 Messa a concorso
@@ -288,10 +354,11 @@ Formazione e condizioni di assunzione
 
 scritto di un contratto di lavoro. È fatto salvo l’articolo 9 capoversi 3–5.
 2 Le disposizioni d’esecuzione disciplinano il periodo di prova, che può essere di sei
+
 mesi al massimo.
 3 Se necessario per l’adempimento di compiti di sovranità nazionale, il Consiglio
-federale disciplina mediante ordinanza:
 
+federale disciplina mediante ordinanza:
 a.
 
 quali rapporti di lavoro sono accessibili solo a persone con la cittadinanza
@@ -302,23 +369,18 @@ b.
 quali rapporti di lavoro sono accessibili solo a persone che posseggono
 esclusivamente la cittadinanza svizzera.
 
+5
+
+172.220.1
 Art. 9
+
+Personale federale
 
 Durata
 
 1 Se il contratto di lavoro non è limitato nel tempo, il rapporto di lavoro è di durata
 
 indeterminata.
-14
-
-4
-
-RS 220
-
-Legge sul personale federale
-
-172.220.1
-
 2 Il rapporto di lavoro di durata determinata è concluso per cinque anni al massimo;
 
 oltre i cinque anni è considerato di durata indeterminata. I contratti di durata determinata che si succedono senza interruzione sono pure considerati di durata indeterminata dopo cinque anni. Il Consiglio federale può prevedere eccezioni per talune
@@ -326,12 +388,14 @@ categorie professionali.
 3 I membri delle Commissioni federali di ricorso e arbitrali sono assunti per la durata
 
 della loro funzione secondo l’articolo 71c capoverso 4 della legge federale del
-20 dicembre 196815 sulla procedura amministrativa.
-4 L’Assemblea federale e il Tribunale federale possono, ciascuno per il proprio settore, disciplinare quale personale è nominato per la durata della funzione.
-5 Il Consiglio federale può prevedere mediante ordinanza che altre persone che
+20 dicembre 196816 sulla procedura amministrativa.
+4 L’Assemblea federale e il Tribunale federale possono, ciascuno per il proprio set-
 
-devono restare indipendenti dall’organo di nomina siano nominate per la durata
-della loro funzione.
+tore, disciplinare quale personale è nominato per la durata della funzione.
+5 Il Consiglio federale può prevedere mediante ordinanza che altre persone che de-
+
+vono restare indipendenti dall’organo di nomina siano nominate per la durata della
+loro funzione.
 6 Per motivi gravi l’autorità di nomina può modificare o risolvere il rapporto di ser-
 
 vizio delle persone nominate secondo i capoversi 3–5 prima della fine della durata
@@ -348,7 +412,7 @@ momento.
 a.
 
 al raggiungimento del limite d’età secondo l’articolo 21 della legge federale
-del 20 dicembre 194616 sull’assicurazione per la vecchiaia e i superstiti
+del 20 dicembre 194617 sull’assicurazione per la vecchiaia e i superstiti
 (LAVS);
 
 b.
@@ -368,26 +432,26 @@ Art. 11
 Risoluzione dei rapporti di lavoro di durata determinata
 
 Le due parti possono disdire immediatamente il rapporto di lavoro di durata determinata nei casi di cui all’articolo 12 capoverso 7.
+
+16
+17
+
+6
+
+RS 172.021
+RS 831.10
+
+Legge sul personale federale
+
 Art. 12
+
+172.220.1
 
 Risoluzione dei rapporti di lavoro di durata indeterminata
 
 1 Il rapporto di lavoro di durata indeterminata può essere disdetto da ciascuna delle
 
 parti.
-
-15
-16
-
-RS 172.021
-RS 831.10
-
-5
-
-172.220.1
-
-Personale federale
-
 2 Nel periodo di prova il rapporto di lavoro può essere disdetto ordinariamente:
 
 a.
@@ -399,8 +463,8 @@ b.
 a partire dal terzo mese per la fine del mese che segue la disdetta.
 
 3 Dopo il periodo di prova il rapporto di lavoro può essere disdetto per la fine del
-
 mese; occorre rispettare i seguenti termini minimi di preavviso:
+
 a.
 
 tre mesi nei primi cinque anni di servizio;
@@ -413,16 +477,17 @@ c.
 
 sei mesi a partire dall’undicesimo anno di servizio.
 
-4 Le disposizioni
+4 Le
 
-d’esecuzione possono prevedere termini minimi più lunghi di
+disposizioni d’esecuzione possono prevedere termini minimi più lunghi di
 quelli previsti ai capoversi 2 e 3.
+
 5 A seconda dei singoli casi, il datore di lavoro può accordare all’impiegato un ter-
 
 mine di disdetta più breve se nessun interesse essenziale vi si oppone.
-6 Dopo il periodo di prova, il datore di lavoro può invocare i seguenti motivi di
+6 Dopo il periodo di prova, il datore di lavoro può invocare i seguenti motivi di di-
 
-disdetta ordinaria:
+sdetta ordinaria:
 a.
 
 la violazione di importanti obblighi legali o contrattuali;
@@ -463,25 +528,26 @@ Prescrizioni formali
 
 risoluzione secondo gli articoli 11 e 12 necessitano la forma scritta.
 2 Su richiesta del datore di lavoro, gli impiegati devono motivare per scritto la loro
+
 disdetta immediata.
 3 Se le parti non si accordano sulla fine, la disdetta da parte del datore di lavoro rive-
 
 ste la forma di decisione.
-
-6
-
-Legge sul personale federale
-
-Art. 14
+7
 
 172.220.1
+Art. 14
+
+Personale federale
 
 Conseguenze in caso di violazione delle disposizioni
 sulla risoluzione
 
 1 Il datore di lavoro offre alla persona in questione il precedente lavoro oppure, se ciò
+non è possibile, un altro lavoro ragionevolmente esigibile, se l’impiegato entro 30
+giorni dopo aver preso conoscenza di un presunto motivo di nullità, fa valere presso il
+datore di lavoro per scritto e in modo plausibile che la disdetta è nulla in quanto:
 
-non è possibile, un altro lavoro ragionevolmente esigibile, se l’impiegato entro 30 giorni dopo aver preso conoscenza di un presunto motivo di nullità, fa valere presso il datore di lavoro per scritto e in modo plausibile che la disdetta è nulla in quanto:
 a.
 
 presenta un grave vizio di forma;
@@ -492,7 +558,7 @@ non è giustificata secondo l’articolo 12 capoversi 6 e 7 oppure
 
 c.
 
-avviene in tempo inopportuno ai sensi dell’articolo 336c CO17.
+avviene in tempo inopportuno ai sensi dell’articolo 336c CO18.
 
 2 Se entro 30 giorni dalla ricezione della lettera con cui l’impiegato fa valere la nul-
 
@@ -500,9 +566,8 @@ lità della disdetta, il datore di lavoro non chiede all’autorità di ricorso 
 la validità della disdetta, quest’ultima è nulla e l’impiegato ritrova il suo precedente
 lavoro oppure, se ciò non è possibile, un altro lavoro ragionevolmente esigibile.
 3 Il datore di lavoro offre al dipendente il precedente lavoro oppure, se ciò non è
-possibile, un altro lavoro ragionevolmente esigibile, qualora egli o l’autorità di
-ricorso abbia abrogato la disdetta in particolare poiché:
 
+possibile, un altro lavoro ragionevolmente esigibile, qualora egli o l’autorità di ricorso abbia abrogato la disdetta in particolare poiché:
 a.
 
 abusiva ai sensi dell’articolo 336 CO oppure
@@ -510,12 +575,14 @@ abusiva ai sensi dell’articolo 336 CO oppure
 b.
 
 discriminatoria ai sensi degli articoli 3 o 4 della legge sulla parità dei sessi
-del 24 marzo 199518.
+del 24 marzo 199519.
 
 4 In caso di disdetta in tempo inopportuno da parte dell’impiegato è applicabile
+
 l’articolo 336d CO.
 5 È salva l’indennità secondo l’articolo 19 della presente legge.
 6 È applicabile l’articolo 10 della legge sulla parità dei sessi del 24 marzo 1995; le
+
 vie legali sono rette dalla presente legge.
 
 Sezione 3: Diritti e obblighi risultanti dal rapporto di lavoro
@@ -527,26 +594,32 @@ Stipendio
 
 funzione, dall’esperienza e dalla prestazione.
 2 Il Consiglio federale definisce gli stipendi minimi.
-3 Le disposizioni d’esecuzione stabiliscono i principi che presiedono alla determinazione degli stipendi.
+3 Le disposizioni d’esecuzione stabiliscono i principi che presiedono alla determina-
+
+zione degli stipendi.
 4 Possono prevedere supplementi sullo stipendio allo scopo di adattarlo alla situa-
 
 zione regionale del mercato del lavoro, all’infrastruttura locale e ai bisogni specifici
 del settore.
 
-17
 18
+19
+
+8
 
 RS 220
 RS 151.1
 
-7
+Legge sul personale federale
 
 172.220.1
 
-Personale federale
+5 Possono adattare al potere d’acquisto singole componenti dello stipendio del per-
 
-5 Possono adattare al potere d’acquisto singole componenti dello stipendio del personale impiegato all’estero.
+sonale impiegato all’estero.
+6 Gli importi degli stipendi massimi (prestazioni accessorie comprese) delle funzioni
 
+quadro superiori dell’amministrazione federale e le altre condizioni contrattuali convenute con i loro titolari sono accessibili al pubblico. 20
 Art. 16
 
 Compensazione del rincaro
@@ -556,22 +629,21 @@ Compensazione del rincaro
 altre prestazioni un’indennità per compensare adeguatamente il rincaro. A tal fine
 tiene conto della sua situazione economica e finanziaria e della situazione sul mercato del lavoro.
 2 Le disposizioni d’esecuzione disciplinano i principi.
-3 Laddove il rapporto di lavoro è disciplinato da un contratto collettivo di lavoro
-(art. 38), quest’ultimo contiene disposizioni sulla compensazione del rincaro. Se le
-parti non possono accordarsi sull’entità del rincaro, esso è fissato da un tribunale
-arbitrale (art. 38 cpv. 3).
+3 Laddove il rapporto di lavoro è disciplinato da un contratto collettivo di lavoro (art.
 
+38), quest’ultimo contiene disposizioni sulla compensazione del rincaro. Se le parti
+non possono accordarsi sull’entità del rincaro, esso è fissato da un tribunale arbitrale
+(art. 38 cpv. 3).
 Art. 17
 
 Tempo di lavoro, vacanze e congedi
 
 1 Le disposizioni d’esecuzione disciplinano la durata del tempo di lavoro nonché le
 
-vacanze e i congedi; stabiliscono inoltre l’entità e la compensazione del lavoro
-aggiuntivo e delle ore supplementari.
+vacanze e i congedi; stabiliscono inoltre l’entità e la compensazione del lavoro aggiuntivo e delle ore supplementari.
 2 Il Consiglio federale stabilisce la durata massima del tempo di lavoro normale, il
-numero minimo dei giorni di vacanza e il congedo di maternità.
 
+numero minimo dei giorni di vacanza e il congedo di maternità.
 Art. 18
 
 Altre prestazioni del datore di lavoro
@@ -579,9 +651,9 @@ Altre prestazioni del datore di lavoro
 1 Le disposizioni d’esecuzione definiscono gli apparecchi, gli indumenti da lavoro e
 
 il materiale di cui deve essere dotato il personale e che sono necessari per l’adempimento dei compiti.
-2 Disciplinano inoltre i rimborsi all’impiegato delle spese e le indennità per gli
-inconvenienti connessi al lavoro.
+2 Disciplinano inoltre i rimborsi all’impiegato delle spese e le indennità per gli in-
 
+convenienti connessi al lavoro.
 Art. 19
 
 Misure in caso di risoluzione del rapporto di lavoro
@@ -591,7 +663,20 @@ Misure in caso di risoluzione del rapporto di lavoro
 datore di lavoro esamina tutte le opportunità e possibilità ragionevolmente esigibili
 per continuare ad impiegare quest’ultimo.
 2 Qualora il datore di lavoro receda dal rapporto di lavoro senza colpa della persona
+
 interessata, quest’ultima ha diritto ad un’indennità se:
+20
+
+Introdotto dal n. I 2 della LF del 20 giu. 2003 sulla rimunerazione e su altre
+condizioni contrattuali convenute con i quadri di grado più elevato e i membri
+degli organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore
+dal 1° feb. 2004 (RU 2004 297 300; FF 2002 6688 6705).
+
+9
+
+172.220.1
+
+Personale federale
 
 a.
 
@@ -603,22 +688,17 @@ ha raggiunto una certa età oppure se il rapporto di lavoro dura da molto
 tempo.
 
 3 Se la disdetta è abrogata secondo l’articolo 14 capoversi 1 e 3 lettera a, la persona
+
 interessata riceve un’indennità se, per motivi che non le possono essere imputati,
 non può essere impiegata presso un datore di lavoro di cui all’articolo 3.
+4 Se la disdetta è abrogata secondo l’articolo 14 capoverso 3 lettera b, la persona in-
 
-8
-
-Legge sul personale federale
-
-172.220.1
-
-4 Se la disdetta è abrogata secondo l’articolo 14 capoverso 3 lettera b, la persona
-interessata riceve un’indennità se il datore di lavoro non può offrirle lo stesso
-impiego.
+teressata riceve un’indennità se il datore di lavoro non può offrirle lo stesso impiego.
 5 Il Consiglio federale può stabilire, mediante ordinanza, che altre persone ricevano
 
-un’indennità. Definisce le condizioni quadro per il versamento di eventuali indennità di partenza in caso di risoluzione del rapporto di lavoro di comune intesa
-secondo l’articolo 10 capoverso 1.
+un’indennità. Definisce le condizioni quadro per il versamento di eventuali indennità
+di partenza in caso di risoluzione del rapporto di lavoro di comune intesa secondo
+l’articolo 10 capoverso 1.
 6 Le disposizioni d’esecuzione disciplinano:
 
 a.
@@ -635,8 +715,8 @@ il rimborso dell’indennità qualora la persona licenziata secondo i capoversi
 disciplinare il computo delle prestazioni di assicurazioni obbligatorie previste dalla
 legge.
 8 Le disposizioni d’esecuzione possono prevedere che l’indennità sia versata sotto
-forma di pensione.
 
+forma di pensione.
 Art. 20
 
 Tutela degli interessi del datore di lavoro
@@ -644,9 +724,9 @@ Tutela degli interessi del datore di lavoro
 1 Gli impiegati svolgono con diligenza il lavoro loro impartito e tutelano gli interessi
 
 della Confederazione, rispettivamente del loro datore di lavoro.
-2 Durante la durata del rapporto di lavoro l’impiegato non presta alcun lavoro a
-titolo oneroso a favore di terzi, sempre che in tal modo violi il suo dovere di fedeltà.
+2 Durante la durata del rapporto di lavoro l’impiegato non presta alcun lavoro a titolo
 
+oneroso a favore di terzi, sempre che in tal modo violi il suo dovere di fedeltà.
 Art. 21
 
 Obblighi del personale
@@ -660,9 +740,7 @@ risiedere in un determinato luogo;
 
 b.
 
-abitare in un alloggio di servizio; le disposizioni d’esecuzione possono
-disciplinare il rapporto giuridico derogando alla legislazione sul diritto di
-locazione;
+abitare in un alloggio di servizio; le disposizioni d’esecuzione possono disciplinare il rapporto giuridico derogando alla legislazione sul diritto di locazione;
 
 c.
 
@@ -672,19 +750,20 @@ utilizzare determinati apparecchi, indumenti da lavoro e dispositivi di sicurezz
 
 lavoro tutto o parte del reddito ricavato da attività a favore di terzi, se queste ultime
 sono esercitate grazie al rapporto di lavoro.
-3 Al personale è proibito sollecitare, accettare o farsi promettere omaggi o altri vantaggi per sé o per terzi, se ciò avviene nell’ambito del rapporto di lavoro.
+10
+
+Legge sul personale federale
+
+172.220.1
+
+3 Al personale è proibito sollecitare, accettare o farsi promettere omaggi o altri van-
+
+taggi per sé o per terzi, se ciò avviene nell’ambito del rapporto di lavoro.
 4 Al personale è proibito l’esercizio di una funzione ufficiale per uno Stato estero
 
 nonché l’accettazione di titoli onorifici o ordini cavallereschi conferiti da autorità
 estere.
-
-9
-
-172.220.1
-
 Art. 22
-
-Personale federale
 
 Segreto professionale, di affari e d’ufficio
 
@@ -692,8 +771,8 @@ Segreto professionale, di affari e d’ufficio
 
 cio.
 2 Le disposizioni d’esecuzione definiscono il segreto d’ufficio a complemento della
-legislazione speciale.
 
+legislazione speciale.
 Art. 23
 
 Occupazioni accessorie
@@ -727,9 +806,12 @@ Violazione degli obblighi professionali
 1 Le disposizioni d’esecuzione determinano le misure atte a garantire nuovamente la
 
 corretta esecuzione dei compiti in caso di violazione di obblighi professionali.
-2 In caso di negligenza, esse possono prevedere quali misure l’avvertimento, l’ammonizione o la modificazione dell’ambito d’attività.
-3 In caso d’intenzionalità o di grave negligenza, esse possono inoltre prevedere riduzioni salariali, multe nonché modifiche della durata e del luogo di lavoro.
+2 In caso di negligenza, esse possono prevedere quali misure l’avvertimento, l’am-
 
+monizione o la modificazione dell’ambito d’attività.
+3 In caso d’intenzionalità o di grave negligenza, esse possono inoltre prevedere ridu-
+
+zioni salariali, multe nonché modifiche della durata e del luogo di lavoro.
 Art. 26
 
 Misure cautelari
@@ -737,29 +819,31 @@ Misure cautelari
 1 Qualora la corretta esecuzione dei compiti sia compromessa, il datore di lavoro
 
 prende le necessarie misure cautelari.
-2 Se l’esecuzione di compiti è compromessa per motivi inerenti all’impiegato, il
+2 Se l’esecuzione di compiti è compromessa per motivi inerenti all’impiegato, il da-
 
-datore di lavoro può in particolare sospendere il rapporto di lavoro con questa persona nonché sopprimere o ridurre il salario e altre prestazioni. Le misure cautelari
-non incidono sui rapporti assicurativi.
-3 Se le misure cautelari risultano ingiustificate, la persona interessata riacquisisce i
-suoi diritti. Gli importi trattenuti sul salario e su altre prestazioni sono rimborsati.
-
-10
-
-Legge sul personale federale
-
-Art. 27
+tore di lavoro può in particolare sospendere il rapporto di lavoro con questa persona
+11
 
 172.220.1
+
+Personale federale
+
+nonché sopprimere o ridurre il salario e altre prestazioni. Le misure cautelari non
+incidono sui rapporti assicurativi.
+3 Se le misure cautelari risultano ingiustificate, la persona interessata riacquisisce i
+
+suoi diritti. Gli importi trattenuti sul salario e su altre prestazioni sono rimborsati.
+Art. 27
 
 Trattamento dei dati
 
 1 Il datore di lavoro tratta i dati personali necessari alla gestione del personale e dei
 
 salari.
-2 Le disposizioni d’esecuzione disciplinano nel quadro della legge federale del
-19 giugno 199219 sulla protezione dei dati:
+2 Le
 
+disposizioni d’esecuzione disciplinano nel quadro della legge federale del
+19 giugno 199221 sulla protezione dei dati:
 a.
 
 le condizioni e le competenze per il trattamento di dati personali degni di
@@ -774,12 +858,11 @@ della persona interessata;
 
 c.
 
-i termini di conservazione dei dati, l’organizzazione dei sistemi automatizzati nonché la sicurezza dei dati; possono prevedere l’accesso ai dati
-mediante procedure di richiamo.
+i termini di conservazione dei dati, l’organizzazione dei sistemi automatizzati nonché la sicurezza dei dati; possono prevedere l’accesso ai dati mediante procedure di richiamo.
 
 3 I servizi competenti possono trasmettere dati personali a terzi soltanto se vi è una
-corrispondente base legale oppure se la persona interessata vi acconsente per scritto.
 
+corrispondente base legale oppure se la persona interessata vi acconsente per scritto.
 Art. 28
 
 Dati relativi alla salute
@@ -788,6 +871,7 @@ Dati relativi alla salute
 
 confidenziale; custodisce i documenti corrispondenti.
 2 Può comunicare ai servizi interessati informazioni circa le conclusioni tratte da
+
 constatazioni mediche soltanto nella misura in cui ciò sia necessario per valutare se
 il candidato è idoneo a essere assunto, assicurato e a svolgere il suo lavoro oppure
 per pronunciarsi in merito a pretese desunte dal rapporto di lavoro.
@@ -797,11 +881,19 @@ col consenso scritto della persona interessata; se il consenso è negato, i dati
 essere trasmessi soltanto con l’autorizzazione del servizio designato nelle disposizioni d’esecuzione.
 4 L’autorizzazione di cui al capoverso 3 è negata se:
 
-19
-
 a.
 
+21
+
+12
+
 la persona su cui sono domandate le informazioni ha un interesse preponderante a serbarle segrete, oppure
+
+RS 235.1
+
+Legge sul personale federale
+
+172.220.1
 
 b.
 
@@ -812,22 +904,14 @@ c.
 
 lo esigano interessi pubblici.
 
-RS 235.1
-
-11
-
-172.220.1
-
-Personale federale
-
 Sezione 4: Misure a favore del personale
 Art. 29
 
 Impedimento al lavoro e decesso
 
-1 Le disposizioni d’esecuzione disciplinano le prestazioni che il datore di lavoro ver-
+1 Le disposizioni d’esecuzione disciplinano le prestazioni che il datore di lavoro
 
-sa all’impiegato in caso d’impedimento al lavoro dovuto a malattia, infortunio,
+versa all’impiegato in caso d’impedimento al lavoro dovuto a malattia, infortunio,
 invalidità, servizio militare, servizio di protezione civile e servizio civile nonché a
 maternità.
 2 Determinano le prestazioni ai superstiti in caso di decesso dell’impiegato.
@@ -855,26 +939,28 @@ Misure e prestazioni sociali
 
 per il mantenimento dei figli a suo carico. Il Consiglio federale disciplina le prestazioni minime.
 2 Le disposizioni d’esecuzione possono prevedere misure per agevolare la custodia
+
 dei figli. Possono prevedere il versamento di prestazioni a favore degli impiegati che
 assistono o provvedono al mantenimento di persone inabili all’esercizio di un’attività lucrativa, nonché misure per agevolare tale assistenza.
 3 Le disposizioni d’esecuzione possono prevedere misure e prestazioni per alleviare
+
 le conseguenze di situazioni sociali difficili.
-4 Se in seguito a misure economiche o aziendali occorre licenziare un numero
-ingente di impiegati, il datore di lavoro elabora un piano sociale. Nei casi in cui il
-rapporto di lavoro è retto da un contratto collettivo di lavoro (art. 38), le parti definiscono il piano sociale nel quadro del contratto collettivo. Se le parti non giungono
-ad un’intesa, è il tribunale arbitrale (art. 38 cpv. 3) a definire il piano sociale.
+4 Se in seguito a misure economiche o aziendali occorre licenziare un numero in-
+
+gente di impiegati, il datore di lavoro elabora un piano sociale. Nei casi in cui il rapporto di lavoro è retto da un contratto collettivo di lavoro (art. 38), le parti definiscono il piano sociale nel quadro del contratto collettivo. Se le parti non giungono ad
+un’intesa, è il tribunale arbitrale (art. 38 cpv. 3) a definire il piano sociale.
+
+13
+
+172.220.1
+
+Personale federale
+
 5 Le disposizioni d’esecuzione possono prevedere ulteriori misure e prestazioni per
 
 la protezione sociale del personale, in particolare il sostegno degli interessati in caso
 di riorientamento professionale o prestazioni per il pensionamento anticipato.
-
-12
-
-Legge sul personale federale
-
 Art. 32
-
-172.220.1
 
 Altre misure e prestazioni
 
@@ -938,32 +1024,31 @@ e.
 
 per questioni legate alla sicurezza sul lavoro o ai provvedimenti sull’igiene
 del lavoro in virtù dell’articolo 6 capoverso 3 della legge sul lavoro del
-13 marzo 196420.
+13 marzo 196422.
 
 3 I datori di lavoro conducono trattative con le organizzazioni del personale.
 4 Le disposizioni d’esecuzione disciplinano la partecipazione del personale e delle
 
 sue organizzazioni. Possono prevedere organi di consultazione, di conciliazione e di
 decisione, la cui composizione può essere paritetica.
+22
 
-20
+14
 
 RS 822.11
 
-13
+Legge sul personale federale
 
 172.220.1
-
-Personale federale
 
 Sezione 6: Procedura
 Art. 34
 
 Controversie concernenti il rapporto di lavoro
 
-1 Se in una controversia concernente il rapporto di lavoro non si giunge ad un’in-
+1 Se in una controversia concernente il rapporto di lavoro non si giunge ad un’intesa,
 
-tesa, il datore di lavoro pronuncia una decisione.
+il datore di lavoro pronuncia una decisione.
 2 La procedura in prima istanza nonché la procedura di ricorso in virtù degli arti-
 
 coli 35 e 36 sono gratuite, tranne nei casi di temerarietà.
@@ -974,10 +1059,11 @@ Ricorso interno
 1 Le decisioni del datore di lavoro sono impugnabili dinanzi alle autorità interne di
 
 ricorso designate nelle disposizioni d’esecuzione.
-2 Fanno eccezione a questa regola le decisioni in prima istanza del Consiglio federale e dei dipartimenti come pure le decisioni della Delegazione amministrativa e del
+2 Fanno eccezione a questa regola le decisioni in prima istanza del Consiglio fede-
+
+rale e dei dipartimenti come pure le decisioni della Delegazione amministrativa e del
 Segretario generale dell’Assemblea federale. Il Consiglio federale può escludere
 mediante ordinanza altre decisioni in prima istanza.
-
 Art. 36
 
 Commissione di ricorso in materia di personale e autorità giudiziarie
@@ -988,6 +1074,7 @@ di ricorso speciali
 colo 35 capoverso 1 nonché le decisioni degli organi di cui all’articolo 35 capoverso 2 possono essere impugnate dinanzi alla Commissione federale di ricorso in
 materia di personale.
 2 I ricorsi contro decisioni concernenti un rapporto di lavoro presso la Commissione
+
 federale di ricorso in materia di personale o presso il Tribunale federale delle assicurazioni sono giudicati dal Tribunale federale. I ricorsi contro decisioni concernenti
 un rapporto di lavoro presso il Tribunale federale sono giudicati dal Tribunale federale delle assicurazioni.
 3 Nelle controversie relative alla componente del salario legata alle prestazioni non è
@@ -1003,24 +1090,21 @@ Disposizioni d’esecuzione
 
 non limitino l’autonomia di cui i datori di lavoro necessitano per adempiere i loro
 compiti.
-2 Le disposizioni d’esecuzione di cui al capoverso 1 sono applicabili anche al perso-
-
-nale dei Servizi del Parlamento e del Tribunale federale, per quanto l’Assemblea
+2 Le disposizioni d’esecuzione di cui al capoverso 1 sono applicabili anche al personale dei Servizi del Parlamento e del Tribunale federale, per quanto l’Assemblea
 federale o il Tribunale federale non emanino per il loro personale disposizioni completive o divergenti.
 
-14
-
-Legge sul personale federale
+15
 
 172.220.1
+
+Personale federale
 
 3 Il Consiglio federale può delegare ai datori di lavoro la competenza di emanare
 
 disposizioni d’esecuzione oppure, se oggettivamente giustificato, a servizi specializzati idonei.
-4 Se motivi oggettivi lo esigono, le disposizioni d’esecuzione possono prevedere
+4 Se motivi oggettivi lo esigono, le disposizioni d’esecuzione possono prevedere re-
 
-regolamentazioni derogatorie per il personale di alcuni datori di lavoro oppure per
-determinate categorie di personale.
+golamentazioni derogatorie per il personale di alcuni datori di lavoro oppure per determinate categorie di personale.
 Art. 38
 
 Contratto collettivo di lavoro
@@ -1030,6 +1114,7 @@ Contratto collettivo di lavoro
 dal Consiglio federale concludono contratti collettivi di lavoro (CCL) con le associazioni del personale per il loro settore specifico.
 2 Il CCL si applica di regola a tutto il personale del rispettivo datore di lavoro.
 3 Il CCL prevede un tribunale arbitrale. Quest’ultimo decide se vi è disaccordo fra le
+
 parti in merito all’entità della compensazione del rincaro e alla regolamentazione del
 piano sociale nel quadro del contratto collettivo. Le parti possono conferire al tribunale arbitrale la competenza decisionale in altri casi di disaccordo.
 4 Le parti possono in particolare prevedere nel CCL:
@@ -1046,44 +1131,46 @@ la riscossione di contributi per l’esecuzione del CCL.
 
 5 Se gli interlocutori sociali non giungono ad un’intesa sul CCL, per le questioni
 
-controverse adiscono una commissione di conciliazione. Quest’ultima sottopone
-loro proposte di soluzione.
+controverse adiscono una commissione di conciliazione. Quest’ultima sottopone loro
+proposte di soluzione.
 
 Sezione 8: Disposizioni finali
 Art. 39
 
 Diritto previgente: abrogazione
 
-1 L’ordinamento dei funzionari del 30 giugno 192721 è abrogato.
+1 L’ordinamento dei funzionari del 30 giugno 192723 è abrogato.
 2 L’articolo 48 capoversi 1-5ter dell’ordinamento dei funzionari del 30 giugno 1927
 
 resta in vigore.
 3 Il Consiglio federale può prevedere che altre disposizioni dell’ordinamento dei
 
 funzionari del 30 giugno 1927 restino in vigore per una durata limitata.
+
+23
+
+16
+
+RS 172.221.10. L’ordinamento dei funzionari è abrogato. Solo gli art. 6, cpv. 3, 14a e 36,
+cpv. 2 dell’ordinamento permangono in vigore (art. 2 e 3 dell'O del 3 lug. 2001
+concernente l’entrata in vigore della LPers per l’Amministrazione federale - RS
+172.220.111.2).
+
+Legge sul personale federale
+
 Art. 40
-
-Modifica del diritto vigente
-
-1. La legge federale del 20 dicembre 196822 sulla procedura amministrativa è
-modificata come segue:
-21
-22
-
-RS 172.221.10
-RS 172.021. Le modificazioni qui appresso sono inserite nella L menzionata.
-
-15
 
 172.220.1
 
-Personale federale
+Modifica del diritto vigente
 
+1. La legge federale del 20 dicembre 196824 sulla procedura amministrativa è
+modificata come segue:
 Ingresso
 ...
 Art. 71c cpv. 4
 ...
-2. La legge federale del 6 ottobre 198923 concernente la retribuzione e la previdenza
+2. La legge federale del 6 ottobre 198925 concernente la retribuzione e la previdenza
 professionale dei magistrati è modificata come segue:
 Ingresso
 ...
@@ -1091,32 +1178,32 @@ Art. 1 cpv. 1 e 4
 1 ...
 4 Abrogato
 
-3. La legge federale del 16 dicembre 194324 sull’organizzazione giudiziaria è modificata come segue:
+3. La legge federale del 16 dicembre 194326 sull’organizzazione giudiziaria è modificata come segue:
 Ingresso
 ...
 Art. 100 cpv. 1 lett. e
 ...
 Art. 104 lett. c n. 2
 Abrogato
-4. La legge federale del 4 ottobre 197425 a sostegno di provvedimenti per migliorare
-le finanze federali è modificata come segue:
-Ingresso
-...
 
-23
 24
 25
+26
 
-16
-
+RS 172.021. Le modificazioni qui appresso sono inserite nella L menzionata.
 RS 172.121. Le modificazioni qui appresso sono inserite nella L menzionata.
 RS 173.110. Le modificazioni qui appresso sono inserite nella L menzionata.
-RS 611.010. Le modificazioni qui appresso sono inserite nella L menzionata.
 
-Legge sul personale federale
+17
 
 172.220.1
 
+Personale federale
+
+4. La legge federale del 4 ottobre 197427 a sostegno di provvedimenti per migliorare
+le finanze federali è modificata come segue:
+Ingresso
+...
 Art. 2 e 2a
 Abrogati
 Art. 41
@@ -1129,21 +1216,20 @@ dell’articolo 38 necessari all’applicazione della presente legge non sono in
 rapporti di lavoro sono retti:
 a.
 
-nei dipartimenti, nella Cancelleria federale, nelle Commissioni federali di
-ricorso e arbitrali, nel Tribunale federale nonché nei Servizi del Parlamento,
-dal regolamento degli impiegati del 10 novembre 195926;
+nei dipartimenti, nella Cancelleria federale, nelle Commissioni federali di ricorso e arbitrali, nel Tribunale federale nonché nei Servizi del Parlamento,
+dal regolamento degli impiegati del 10 novembre 195928;
 
 b.
 
-presso le FFS, dal regolamento degli impiegati delle FFS del 2 luglio 199327;
+presso le FFS, dal regolamento degli impiegati delle FFS del 2 luglio 199329;
 
 c.
 
-presso la Posta svizzera, dal regolamento degli impiegati PTT28;
+presso la Posta svizzera, dal regolamento degli impiegati PTT30;
 
 2 Il Consiglio federale può dichiarare applicabili, per una durata limitata, altri atti
 
-legislativi basati sull’ordinamento dei funzionari del 30 giugno 192729.
+legislativi basati sull’ordinamento dei funzionari del 30 giugno 192731.
 3 Se una controversia su pretese inerenti al rapporto di lavoro è stata oggetto di una
 
 decisione prima dell’entrata in vigore della presente legge, la procedura di ricorso è
@@ -1153,45 +1239,59 @@ retta dalla precedente legislazione.
 dall’ordinamento dei funzionari del 30 giugno 1927, sono automaticamente valevoli
 secondo il nuovo diritto, a meno che siano stati sciolti mediante disdetta ordinaria o
 non rielezione secondo il diritto previgente.
-Art. 42
-
-Entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne stabilisce l’entrata in vigore; può mettere in vigore la legge
-in diverse fasi temporali e gradualmente in funzione delle categorie di personale.
-
-Data dell’entrata in vigore per le FFS: 1° gennaio 200130
-per l’Amministrazione federale, le unità amministrative decentralizzate, le commissioni
-federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento31 e la Posta32:
-1° gennaio 2002
-
-26
 
 27
 28
+
 29
 30
 31
-32
 
+18
+
+RS 611.010. Le modificazioni qui appresso sono inserite nella L menzionata.
 [RU 1959 1217, 1962 300 1288, 1968 136 1639, 1971 105, 1972 196, 1973 157,
 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
 1992 6, 1993 820 all. n. 2 1565 art. 13 cpv. 3 2819 2936, 1994 6 279 366,
 1995 9 3867 all. n. 10 5099, 1997 237 305 804, 1998 732, 1999 584, 2000 457 all. 2958.
 RU 2001 2197 all. n. I 4]
-RS 742.389.21
+[RU 1993 2915. RU 2003 4209]
 RS 781.611/.637
-RS 172.221.10
+RS 172.221.10. L’ordinamento dei funzionari è abrogato. Solo gli art. 6, cpv. 3, 14a e 36,
+cpv. 2 dell’ordinamento permangono in vigore (art. 2 e 3 dell'O del 3 lug. 2001
+concernente l’entrata in vigore della LPers per l’Amministrazione federale - RS
+172.220.111.2).
+
+Legge sul personale federale
+
+Art. 42
+
+172.220.1
+
+Entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne stabilisce l’entrata in vigore; può mettere in vigore la legge
+
+in diverse fasi temporali e gradualmente in funzione delle categorie di personale.
+Data dell’entrata in vigore per le FFS: 1° gennaio 200132
+per l’Amministrazione federale, le unità amministrative decentralizzate, le commissioni
+federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento33 e la Posta34:
+1° gennaio 2002
+
+32
+33
+34
+
 Art. 1 cpv. 1 dell’O del 20 dic. 2000 (RS 172.220.112).
 Art. 1 cpv. 1 dell’O del 3 lug. 2001 (RS 172.220.111.2)
 Art. 1 cpv. 1 dell’O del 21 nov. 2001 (RS 172.220.116)
 
-17
+19
 
 172.220.1
 
-18
+20
 
 Personale federale
