@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/601_601_601"
 title: "Loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV)"
 short: "LRTV"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/601_601_601/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-601_601_601-20020101-fr-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/601_601_601/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-601_601_601-20020801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,17 @@ sur la radio et la télévision
 784.40
 
 (LRTV)
-du 21 juin 1991 (Etat le 27 novembre 2001)
+du 21 juin 1991 (Etat le 23 juillet 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 36 et 55bis de la Constitution1;2
 vu le message du Conseil fédéral du 28 septembre 19873,
 arrête:
 
-Titre 1: Champ d’application et définitions
+Titre 1
+
+Champ d’application et définitions
+
 Art. 14
 
 Champ d’application
@@ -31,9 +34,8 @@ Champ d’application
 1 La présente loi régit la diffusion, la rediffusion et la réception de programmes de
 
 radio et de télévision (programmes), y compris celles de productions et d’informations présentées de manière similaire.
-2 Sauf disposition contraire de la présente loi, la transmission au moyen de techni-
+2 Sauf disposition contraire de la présente loi, la transmission au moyen de techniques de télécommunication est régie par la loi du 30 avril 19975 sur les télécommunications.
 
-ques de télécommunication est régie par la loi du 30 avril 19975 sur les télécommunications.
 Art. 26
 
 Définitions
@@ -80,12 +82,16 @@ Télécommunications
 
 3 Le terme «rediffusion» désigne le fait de capter et de diffuser simultanément, dans
 
-leur intégralité et sans aucune modification, des programmes émis par voie
-hertzienne, par des diffuseurs suisses ou étrangers, et adressés au public en général.
+leur intégralité et sans aucune modification, des programmes émis par voie hertzienne, par des diffuseurs suisses ou étrangers, et adressés au public en général.
 
-Titre 2: Diffusion des programmes
-Chapitre 1: Dispositions générales
-Section 1: Principes applicables à la radio et à la télévision
+Titre 2
+Chapitre 1
+Section 1
+
+Diffusion des programmes
+Dispositions générales
+Principes applicables à la radio et à la télévision
+
 Art. 3
 
 Mandat
@@ -254,7 +260,10 @@ Cadastres des lignes
 tement fédéral de l’environnement, des transports, de l’énergie et de la communication17 (département), des cadastres des lignes soumises à concession pour la rediffusion de programmes de radio et de télévision au sens de l’art. 39.
 2 Chacun a le droit de consulter les cadastres.
 
-Section 2: Concession
+Section 2
+
+Concession
+
 Art. 10
 
 Régime de la concession
@@ -334,10 +343,10 @@ art. 35 et 36 sont remplies;
 k.22 le requérant dispose des capacités techniques de diffusion nécessaires.
 2 Lorsque le nombre des requêtes déposées en même temps excède celui des fré-
 
-quences disponibles dans une zone de diffusion, la préférence sera donnée aux requérants dont les programmes comprennent la plus grande part de productions propres, contribuent le plus à la diversité de l’information et de la culture et sont le plus
+quences disponibles dans une zone de diffusion, la préférence sera donnée aux
+requérants dont les programmes comprennent la plus grande part de productions propres, contribuent le plus à la diversité de l’information et de la culture et sont le plus
 étroitement liés à la zone à desservir.
 3 Le Conseil fédéral peut aussi prévoir la possibilité d’octroyer une concession à des
-
 personnes physiques étrangères domiciliées en Suisse ou à des personnes morales
 sous contrôle étranger qui ont leur siège en Suisse. Il peut, pour autant qu’aucune
 18
@@ -438,7 +447,8 @@ le diffuseur l’a obtenue en donnant des indications incomplètes ou inexactes;
 
 b.
 
-le diffuseur n’a pas commencé l’exploitation dans le délai qui lui a été imparti;
+le diffuseur n’a pas commencé l’exploitation dans le délai qui lui a été
+imparti;
 
 c.
 
@@ -476,12 +486,14 @@ b.
 si les conditions essentielles de son octroi sont devenues caduques du fait de
 la Confédération.
 
-Section 3: Organisation
+Section 3
+
+Organisation
+
 Art. 16
 1 Le diffuseur édicte un règlement d’exploitation qui établit clairement les tâches et
 les responsabilités.
 2 L’autorité concédante peut exiger du diffuseur qu’il dissocie de ses autres activités
-
 celles qui se rapportent aux programmes.
 3 Lorsque l’autorité concédante n’admet qu’un seul diffuseur dans une zone de diffusion, elle peut lui imposer la création d’une organisation institutionnelle à vocation
 participative et d’une commission consultative pour les programmes.
@@ -492,7 +504,10 @@ participative et d’une commission consultative pour les programmes.
 
 Télécommunications
 
-Section 4: Financement
+Section 4
+
+Financement
+
 Art. 17
 
 Redevance de réception
@@ -512,6 +527,7 @@ c.
 les quotes-parts revenant aux diffuseurs locaux et régionaux.25
 
 2 Un diffuseur local ou régional peut bénéficier exceptionnellement d’une quote-part
+
 du produit de la redevance de réception, lorsque sa zone de diffusion n’offre pas les
 ressources nécessaires au financement de ses programmes, et que la diffusion de
 ceux-ci répond à un intérêt public particulier.
@@ -575,13 +591,11 @@ Parrainage
 nom du parrain et, le cas échéant, les conditions qu’il a posées quant à la teneur de
 l’émission doivent être indiqués au début et à la fin de celle-ci.
 3 Les émissions parrainées ne doivent pas inciter à passer des contrats portant sur les
-
 produits ou les services du parrain ou d’un tiers, en particulier en faisant des références promotionnelles spécifiques à ces produits ou services.
 4 Ne peuvent être parrainées les émissions d’information, telles que les journaux
 télévisés et les magazines ainsi que les émissions et séries d’émissions se rapportant
 à l’exercice de droits politiques au niveau fédéral, cantonal et communal.
 5 Les émissions ne peuvent être parrainées par des personnes physiques ou morales
-
 qui ont pour activité principale la fabrication ou la vente de produits ou la fourniture
 de services pour lesquels la publicité est interdite.
 6 Le Conseil fédéral peut édicter des prescriptions supplémentaires sur le parrainage,
@@ -621,7 +635,10 @@ thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
 
 Télécommunications
 
-Section 5:30 Diffusion
+Section 530
+
+Diffusion
+
 Art. 20a
 
 Principe
@@ -651,7 +668,10 @@ l’on ne peut raisonnablement exiger du diffuseur qu’il mette en place luimê
 3 Si l’exploitation de l’émetteur cesse, le droit du diffuseur s’éteint. Si cet arrêt compromet la diffusion du programme prévue par la concession, l’autorité compétente
 peut fixer les modalités du transfert sur un autre émetteur.
 
-Chapitre 2: Radiodiffusion locale et régionale
+Chapitre 2
+
+Radiodiffusion locale et régionale
+
 Art. 21
 
 Mandat
@@ -728,9 +748,10 @@ pour la diffusion de programmes de télévision en collaboration avec la SSR et 
 d’autres diffuseurs. Cette collaboration fait l’objet de contrats qui doivent être
 approuvés par le Conseil fédéral.34
 
-Chapitre 3:
+Chapitre 3
 Radiodiffusion à l’échelon national et à celui de la région linguistique
-Section 1: Société suisse de radiodiffusion et télévision
+Section 1
+Société suisse de radiodiffusion et télévision
 Art. 26
 
 Concession et mandat
@@ -765,15 +786,17 @@ du pays et des besoins des cantons. Elle contribue en particulier, par une conce
 
 a.
 
-à l’épanouissement culturel du public, notamment en prenant en compte autant que possible la production suisse;
+à l’épanouissement culturel du public, notamment en prenant en compte
+autant que possible la production suisse;
 
 b.
 
 à la libre formation de l’opinion publique, notamment en adoptant une politique d’information fidèle qui accorde la priorité aux événements d’intérêt
 national ou aux événements relatifs à la région linguistique concernée.
 
-3 Dans ses programmes de télévision, la SSR tient compte de la production audiovisuelle suisse.
+3 Dans ses programmes de télévision, la SSR tient compte de la production audiovi-
 
+suelle suisse.
 Art. 27
 
 Offre de programme
@@ -863,7 +886,10 @@ Renonciation à la concession
 Si la SSR renonce à la concession ou que celle-ci n’est pas reconduite, la Confédération reprend, contre une indemnisation appropriée, les immeubles, installations,
 biens meubles et autres actifs ainsi que les créances et les dettes.
 
-Section 2: Autres diffuseurs
+Section 2
+
+Autres diffuseurs
+
 Art. 31
 1 D’autres diffuseurs peuvent obtenir une concession pour la diffusion de programmes à l’échelon national ou à celui de la région linguistique, si:
 
@@ -891,7 +917,7 @@ des restrictions quant au contenu des programmes;
 c.
 
 des charges relatives à la part qui doit être réservée dans l’ensemble des programmes aux propres productions du diffuseur et aux productions suisses,
-notamment à celles du cinéma suisse.
+notamment à celles du cinéma suisse;
 
 Introduit par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications,
 en vigueur depuis le 1er janv. 1998 (RS 784.10).
@@ -904,48 +930,50 @@ télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 
 Télécommunications
 
+d.41 des charges relatives à la part qui doit être réservée aux productions d’entreprises ne dépendant pas d’un diffuseur;
+e.42 l’obligation d’acquitter une taxe visant à promouvoir le cinéma n’excédant
+pas 4 % des recettes brutes au lieu de fournir des prestations relatives aux
+programmes visées aux let. c et d.
 3 Le Conseil fédéral peut autoriser d’autres diffuseurs à concevoir et à offrir des pro-
 
 grammes de télévision en collaboration avec la SSR ainsi qu’avec des diffuseurs
-locaux et régionaux. La collaboration est régie par l’art. 25, al. 3.41
-4 La diffusion d’événements de grande portée relève également des contrats de collaboration.42
+locaux et régionaux. La collaboration est régie par l’art. 25, al. 3.43
+4 La diffusion d’événements de grande portée relève également des contrats de collaboration.44
 
-Section 3:43 ...
+Section 3:45 ...
 Art. 32
 ...
 
-Chapitre 4: Radiodiffusion internationale
-Section 1: Programme radiophonique SSR destiné à l’étranger
+Chapitre 4
+Section 1
+
+Radiodiffusion internationale
+Programme radiophonique SSR destiné à l’étranger
+
 Art. 33
 
-...44
+...46
 
 1 La SSR reçoit une concession spécifique régissant la diffusion d’un programme
-
 radiophonique destiné à l’étranger dans les langues nationales ainsi que dans
 d’autres langues.
 2 Le programme vise à resserrer les liens qui unissent les Suisses de l’étranger à leur
 
 patrie, à contribuer à la compréhension des peuples entre eux, à accroître le rayonnement de la Suisse à l’étranger ainsi qu’à faire connaître ses aspirations.
-Art. 3445
-
-Section 2: Autres programmes internationaux de radio et de télévision
-Art. 35
-
-Concession et mandat
-
-1 La concession régissant la diffusion de programmes internationaux de radio et de
-
-télévision autres que le programme de la SSR destiné à l’étranger peut être octroyée:
 
 41
 42
 43
 44
 45
+46
 
 14
 
+Introduite par l’art. 36 ch. 2 de la loi du 14 déc. 2001 sur le cinéma, en vigueur depuis le
+1er août 2002 (RS 443.1).
+Introduite par l’art. 36 ch. 2 de la loi du 14 déc. 2001 sur le cinéma, en vigueur depuis le
+1er août 2002 (RS 443.1).
 Nouvelle teneur de la phrase selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
@@ -954,14 +982,23 @@ Abrogée par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécom
 (RS 784.10).
 Titre abrogé par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications
 (RS 784.10).
-Abrogé par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications
-(RS 784.10).
 
 Radio et télévision – LF
 
 784.40
 
-a.46 à des sociétés anonymes au sens des art. 620 et suivants du code des obligations47 dont les actions sont de type nominatif lié pour autant qu’elles remplissent les conditions de l’art. 11;
+Art. 3447
+
+Section 2
+Autres programmes internationaux de radio et de télévision
+Art. 35
+
+Concession et mandat
+
+1 La concession régissant la diffusion de programmes internationaux de radio et de
+
+télévision autres que le programme de la SSR destiné à l’étranger peut être octroyée:
+a.48 à des sociétés anonymes au sens des art. 620 et suivants du code des obligations49 dont les actions sont de type nominatif lié pour autant qu’elles remplissent les conditions de l’art. 11;
 b.
 
 à la SSR.
@@ -970,9 +1007,9 @@ b.
 
 dont il confirme la nomination.
 3 Les autres programmes internationaux de radio et de télévision doivent contribuer à
-
 assurer le rayonnement de la Suisse à l’étranger, renforcer la compréhension des
 peuples entre eux et favoriser les échanges culturels sur le plan international.
+
 Art. 36
 
 Contenu de la concession
@@ -983,7 +1020,7 @@ a.
 
 aux obligations du diffuseur qui découlent des engagements de droit international public contractés par la Suisse,
 
-b.48 aux parts que le diffuseur doit réserver dans ses programmes à ses propres
+b.50 aux parts que le diffuseur doit réserver dans ses programmes à ses propres
 productions, aux productions suisses et aux productions européennes.
 2 L’autorité concédante peut astreindre le diffuseur:
 
@@ -995,26 +1032,16 @@ b.
 
 à soumettre toute modification de ses statuts à l’approbation du département.
 
-Art. 37 et 3849
+Art. 37 et 3851
 
-Titre 3: Rediffusion50
-Chapitre 1: Rediffusion sur des lignes51
-Art. 3952
-
-Régime de la concession et droits du concessionnaire
-
-1 La rediffusion de programmes de radio et de télévision sur des lignes est soumise à
-
-l’octroi d’une concession. Celle-ci est accordée par le Conseil fédéral ou l’autorité
-désignée par lui.
-46
 47
 48
 49
 50
 51
-52
 
+Abrogé par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications
+(RS 784.10).
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
 1994 (RO 1993 3354 3356; FF 1993 I 757).
 RS 220
@@ -1022,12 +1049,6 @@ Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Abrogés par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications
 (RS 784.10).
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
-télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
-télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
-télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 
 15
 
@@ -1035,6 +1056,20 @@ télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 
 Télécommunications
 
+Titre 3
+Chapitre 1
+
+Rediffusion52
+Rediffusion sur des lignes53
+
+Art. 3954
+
+Régime de la concession et droits du concessionnaire
+
+1 La rediffusion de programmes de radio et de télévision sur des lignes est soumise à
+
+l’octroi d’une concession. Celle-ci est accordée par le Conseil fédéral ou l’autorité
+désignée par lui.
 2 Aucune concession n’est requise pour la rediffusion sur des lignes ne comptant pas
 
 plus de 100 raccordements.
@@ -1052,7 +1087,7 @@ Conseil fédéral règle les modalités d’application.
 4 S’il s’agit d’informations au sens de l’al. 3, let. b, la publicité et le parrainage sont
 interdits.
 
-Art. 4053
+Art. 4055
 
 Conditions d’octroi de la concession
 
@@ -1069,16 +1104,39 @@ garantit qu’il respectera le droit applicable en la matière, notamment la pr�
 2 Les titulaires d’une concession de rediffusion sont habilités à utiliser gratuitement
 
 le domaine public, par exemple les routes, les chemins pédestres, les places publiques, les cours d’eau, les lacs et les rives, pour poser et exploiter les lignes. L’art. 35,
-al. 2 à 4, de la loi du 30 avril 199754 sur les télécommunications est applicable par
+al. 2 à 4, de la loi du 30 avril 199756 sur les télécommunications est applicable par
 analogie.
 Art. 41
 
 Raccordement et abonnement
 
-1 Le concessionnaire ne peut ni imposer, ni refuser le raccordement d’immeubles si-
+1 Le concessionnaire ne peut ni imposer, ni refuser le raccordement d’immeubles
 
-tués dans la zone desservie. Un propriétaire ne peut s’opposer au raccordement si
+situés dans la zone desservie. Un propriétaire ne peut s’opposer au raccordement si
 celui-ci est exigé par un locataire ou un fermier disposé à en supporter les coûts.
+
+52
+53
+54
+55
+56
+
+16
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
+télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
+Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
+télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
+Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
+télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
+Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
+télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
+RS 784.10
+
+Radio et télévision – LF
+
+784.40
+
 2 Le raccordement d’immeubles en application des dispositions cantonales en la
 matière demeure réservé.
 3 Aucun droit d’abonnement ne peut être perçu:
@@ -1097,21 +1155,7 @@ lisé et procéder à leur contrôle.
 5 Le Conseil fédéral peut prescrire que le concessionnaire ne facturera spécialement à
 
 chaque abonné que les programmes retransmis en sus de l’offre de base.
-
-53
-54
-
-16
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
-télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
-RS 784.10
-
-Radio et télévision – LF
-
-Art. 4255
-
-784.40
+Art. 4257
 
 Offre de base
 
@@ -1119,9 +1163,9 @@ Offre de base
 
 réserve de l’al. 2 et des art. 47 et 48.
 2 Le concessionnaire rediffuse au moins les programmes suivants pour autant que
-
 ceux-ci puissent être captés avec un niveau de qualité moyen et grâce à des moyens
 techniques raisonnables et qu’il les reçoive avec un niveau de qualité suffisant:
+
 a.
 
 les programmes de radio qui sont destinés à la zone de service du concessionnaire conformément à la présente loi et qui y sont distribués par voie
@@ -1145,20 +1189,14 @@ les autres programmes de télévision de la SSR.
 l’obligation d’étendre les programmes qu’il rediffuse, si l’extension de ces programmes ne constitue pas, conformément à l’al. 2, une difficulté en raison des capacités
 qui sont à sa disposition.
 4 Le concessionnaire ne peut exiger aucune rétribution de la part des diffuseurs pour
-
 la rediffusion des programmes au sens de l’al. 2.
 5 Le Conseil fédéral peut interdire au concessionnaire de recevoir une rétribution
 
 pour la rediffusion de programmes non cryptés de diffuseurs étrangers. Il peut faire
-dépendre cette disposition de la réciprocité accordée par un Etat étranger, pour autant qu’aucune obligation internationale ne s’y oppose.
-6 Il peut prévoir que les concessionnaires qui commandent l’emplacement réservé
-aux canaux sur les appareils de réception attribuent des positions privilégiées aux
-programmes au sens de l’al. 2 ainsi qu’à ceux diffusés pour le compte d’un diffuseur.
-7 Afin d’éviter une quelconque discrimination des programmes au sens de l’al. 2, le
+dépendre cette disposition de la réciprocité accordée par un Etat étranger, pour
+autant qu’aucune obligation internationale ne s’y oppose.
 
-Conseil fédéral peut édicter des prescriptions sur les mesures prises par les concessionnaires pour faciliter au public le choix des programmes.
-
-55
+57
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
@@ -1169,7 +1207,14 @@ télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 
 Télécommunications
 
-Chapitre 2:56 Rediffusion terrestre par voie hertzienne
+6 Il peut prévoir que les concessionnaires qui commandent l’emplacement réservé
+aux canaux sur les appareils de réception attribuent des positions privilégiées aux
+programmes au sens de l’al. 2 ainsi qu’à ceux diffusés pour le compte d’un diffuseur.
+7 Afin d’éviter une quelconque discrimination des programmes au sens de l’al. 2, le
+
+Conseil fédéral peut édicter des prescriptions sur les mesures prises par les concessionnaires pour faciliter au public le choix des programmes.
+
+Chapitre 258 Rediffusion terrestre par voie hertzienne
 Art. 43
 
 Régime de la concession et droits du concessionnaire
@@ -1208,7 +1253,10 @@ c.
 si l’usage prévu est possible au regard des conditions techniques imposées
 par les fréquences.
 
-Chapitre 3: Dispositions communes
+Chapitre 3
+
+Dispositions communes
+
 Art. 45
 
 Concessions
@@ -1216,13 +1264,10 @@ Concessions
 1 Toute concession est limitée dans le temps. Elle s’éteint par renonciation du diffu-
 
 seur, par révocation, par retrait, ou par expiration.
-2 Les art. 13 à 15 régissent également les concessions de rediffusion.57
+2 Les art. 13 à 15 régissent également les concessions de rediffusion.59
 
-Art. 4658
-
-56
-57
 58
+59
 
 18
 
@@ -1230,14 +1275,13 @@ Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
-Abrogé par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications
-(RS 784.10).
 
 Radio et télévision – LF
 
 784.40
 
-Obligation de diffuser59
+Art. 4660
+Obligation de diffuser61
 
 Art. 47
 
@@ -1248,34 +1292,30 @@ a.
 
 le diffuseur en fait la demande;
 
-b.60 l’installation
+b.62 l’installation
 
 du rediffuseur offre des capacités suffisantes, ou si le programme du diffuseur contribue tout spécialement à la réalisation des objectifs fixés à l’art. 3;
 
-c.61 l’on ne peut raisonnablement exiger du diffuseur qu’il mette en place luimême une infrastructure technique à ses propres frais, et si
+c.63 l’on ne peut raisonnablement exiger du diffuseur qu’il mette en place luimême une infrastructure technique à ses propres frais, et si
 d.
 
 le diffuseur rembourse au distributeur par câble ou à l’exploitant du réémetteur les frais qui lui sont occasionnés.
 
-2 L’autorité compétente peut, à titre exceptionnel, autoriser un rediffuseur à suspen-
-
-dre la rediffusion d’un programme étranger dans le but de diffuser la totalité ou les
+2 L’autorité compétente peut, à titre exceptionnel, autoriser un rediffuseur à suspendre la rediffusion d’un programme étranger dans le but de diffuser la totalité ou les
 parties essentielles du programme d’un diffuseur suisse. Le diffuseur auquel une
-concession au sens de la présente loi a été octroyée doit prendre les mesures nécessaires pour prévenir toute confusion entre les différents programmes.62
-Art. 4863
+concession au sens de la présente loi a été octroyée doit prendre les mesures nécessaires pour prévenir toute confusion entre les différents programmes.64
 
-Restrictions de la rediffusion64
+Art. 4865
+
+Restrictions de la rediffusion66
 
 1 Seuls sont rediffusés les programmes conformes au droit international des télé-
 
 communications ainsi qu’aux dispositions de droit public international relatives aux
-programmes ou à la publicité qui lient la Suisse.65 Sont exclus les programmes conçus pour éluder la présente loi ou ses dispositions d’exécution.
+programmes ou à la publicité qui lient la Suisse.67 Sont exclus les programmes conçus pour éluder la présente loi ou ses dispositions d’exécution.
 2 L’autorité compétente prend les mesures qui s’imposent pour faire respecter ces
 dispositions.
 
-Art. 4966
-
-59
 60
 61
 62
@@ -1283,7 +1323,10 @@ Art. 4966
 64
 65
 66
+67
 
+Abrogé par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications
+(RS 784.10).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
@@ -1292,14 +1335,12 @@ Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Introduit par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications,
 en vigueur depuis le 1er janv. 1998 (RS 784.10).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3354 3356; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er janv. 1994 (RO 1993 3354 3356; FF 1993 I 757).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
-Abrogé par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications
-(RS 784.10).
 
 19
 
@@ -1307,8 +1348,10 @@ Abrogé par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécomm
 
 Télécommunications
 
-Titre 4:
-Dispositions communes aux diffuseurs et aux rediffuseurs67
+Art. 4968
+
+Titre 4
+Dispositions communes aux diffuseurs et aux rediffuseurs69
 Art. 50
 
 Redevance de concession et émolument
@@ -1316,50 +1359,46 @@ Redevance de concession et émolument
 1 La Confédération perçoit une redevance de concession. Le produit de celle-ci est
 
 affecté en priorité à la formation et au perfectionnement des professionnels du programme, ainsi qu’à la promotion de la recherche dans le domaine des médias.
-2 Le montant de la redevance de concession perçue auprès du diffuseur ne peut dé-
+2 Le montant de la redevance de concession perçue auprès du diffuseur ne peut
 
-passer 1 % de ses recettes publicitaires brutes (prix de la minute de publicité multiplié par le nombre de minutes diffusées, déduction faite des rabais consentis). Le
+dépasser 1 % de ses recettes publicitaires brutes (prix de la minute de publicité multiplié par le nombre de minutes diffusées, déduction faite des rabais consentis). Le
 Conseil fédéral fixe une franchise.
 3 Le montant de la redevance perçue auprès du rediffuseur ne peut dépasser 1 % des
 
-recettes encaissées au titre de la rediffusion (taxes de raccordement et d’abonnement).68 Le Conseil fédéral peut exonérer de la redevance la desserte d’une petite
+recettes encaissées au titre de la rediffusion (taxes de raccordement et d’abonnement).70 Le Conseil fédéral peut exonérer de la redevance la desserte d’une petite
 région peu peuplée.
 4 La Confédération perçoit auprès des requérants et des concessionnaires des émo-
 
 luments destinés à couvrir les frais administratifs. Le Conseil fédéral fixe le montant
 de ces émoluments et les modalités de perception.
-Art. 5169
+Art. 5171
 
 Infrastructure technique
 
-L’infrastructure technique doit correspondre aux prescriptions techniques et aux exigences essentielles fixées conformément aux art. 31 et 32 de la loi du 30 avril 199770
+L’infrastructure technique doit correspondre aux prescriptions techniques et aux exigences essentielles fixées conformément aux art. 31 et 32 de la loi du 30 avril 199772
 sur les télécommunications.
 
-Titre 5: Réception
+Titre 5
+
+Réception
+
 Art. 52
 
 Liberté de réception
 
 Chacun est libre de recevoir tout programme suisse ou étranger qui s’adresse au
 public en général.
-Art. 53
 
-Interdictions cantonales visant les antennes
-
-1 Les cantons peuvent interdire l’installation d’antennes extérieures dans certaines
-
-régions, si:
-a.
-
-67
 68
 69
 70
+71
+72
 
 20
 
-la protection du paysage, des monuments et des sites historiques ou naturels
-l’exige, et si
+Abrogé par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications
+(RS 784.10).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
@@ -1370,9 +1409,21 @@ RS 784.10
 
 Radio et télévision – LF
 
-b.
+Art. 53
 
 784.40
+
+Interdictions cantonales visant les antennes
+
+1 Les cantons peuvent interdire l’installation d’antennes extérieures dans certaines
+
+régions, si:
+a.
+
+la protection du paysage, des monuments et des sites historiques ou naturels
+l’exige, et si
+
+b.
 
 des possibilités de réception des programmes équivalentes à celles qui
 seraient assurées par une antenne individuelle d’un prix et d’une dimension
@@ -1384,9 +1435,9 @@ Art. 54
 
 Protection des données
 
-Le diffuseur et le rediffuseur – de même que leurs mandataires – qui, par les sondages qu’ils effectuent et les abonnements qu’ils gèrent, obtiennent des données relatives aux goûts des auditeurs ou des téléspectateurs doivent les mettre hors de la portée de tiers.71 Elles ne peuvent être communiquées à des tiers que sous une forme
+Le diffuseur et le rediffuseur – de même que leurs mandataires – qui, par les sondages qu’ils effectuent et les abonnements qu’ils gèrent, obtiennent des données relatives aux goûts des auditeurs ou des téléspectateurs doivent les mettre hors de la portée de tiers.73 Elles ne peuvent être communiquées à des tiers que sous une forme
 garantissant l’anonymat.
-Art. 5572
+Art. 5574
 
 Redevance de réception
 
@@ -1420,20 +1471,13 @@ personnelles afin de clarifier les circonstances relatives à l’obligation de 
 réception ou de payer les redevances. Il peut aussi traiter des données sur la santé des
 personnes, sur les sanctions administratives ou pénales qu’elles encourent, ainsi que
 sur les mesures d’aide sociale dont elles bénéficient, dans la mesure où cela est
-nécessaire pour examiner une demande d’exemption de l’obligation de déclarer ou
-d’exonération des redevances.73
-
-71
-72
 73
+74
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
-Introduit par le ch. VIII 2 de la LF du 24 mars 2000 sur la création et l’adaptation de
-bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 
 21
 
@@ -1441,12 +1485,19 @@ bases légales concernant le traitement de données personnelles, en vigueur dep
 
 Télécommunications
 
-Titre 6: Surveillance et obligation d’informer
-Chapitre 1: Surveillance en général
+nécessaire pour examiner une demande d’exemption de l’obligation de déclarer ou
+d’exonération des redevances.75
+
+Titre 6
+Chapitre 1
+
+Surveillance et obligation d’informer
+Surveillance en général
+
 Art. 56
 1 L’autorité compétente veille à ce que le concessionnaire respecte les accords inter-
 
-nationaux en la matière, la présente loi ainsi que la concession.74 Aucune surveillance n’est exercée sur la production et la préparation des programmes; les contrôles de pure opportunité ne sont pas autorisés.
+nationaux en la matière, la présente loi ainsi que la concession.76 Aucune surveillance n’est exercée sur la production et la préparation des programmes; les contrôles de pure opportunité ne sont pas autorisés.
 2 Le diffuseur qui bénéficie d’une quote-part du produit de la redevance de réception
 ou d’un soutien financier doit soumettre son budget et ses comptes annuels à l’approbation de l’autorité de surveillance, et lui communiquer son plan financier à titre
 d’information. Le plan financier de la SSR est soumis à l’approbation de l’autorité
@@ -1455,24 +1506,31 @@ de surveillance.
 dans la branche.
 4 L’autorité de surveillance peut donner au Contrôle fédéral des finances le mandat
 
-de vérifier la comptabilité. La loi fédérale du 28 juin 196775 sur le Contrôle fédéral
+de vérifier la comptabilité. La loi fédérale du 28 juin 196777 sur le Contrôle fédéral
 des finances n’est pas applicable.
 5 L’autorité compétente veille à ce que les prescriptions techniques applicables à la
-radiodiffusion soient respectées. Les dispositions de la législation sur les télécommunications concernant le contrôle et la perturbation des installations sont applicables.76
+radiodiffusion soient respectées. Les dispositions de la législation sur les télécommunications concernant le contrôle et la perturbation des installations sont applicables.78
 
-Chapitre 2: Surveillance exercée sur les programmes
-Section 1: Organe de médiation du diffuseur
+Chapitre 2
+Section 1
+
+Surveillance exercée sur les programmes
+Organe de médiation du diffuseur
+
 Art. 57
 Le diffuseur institue un organe de médiation chargé de traiter les réclamations relatives aux programmes. Les diffuseurs nationaux instituent au moins un organe de
-médiation par région linguistique. L’organe de médiation se compose d’une ou de
-plusieurs personnes qui n’ont pas de rapport de travail avec le diffuseur et ne collaborent pas de manière régulière à ses émissions.
 
-74
 75
+
 76
+77
+78
 
 22
 
+Introduit par le ch. VIII 2 de la LF du 24 mars 2000 sur la création et l’adaptation de
+bases légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 RS 614.0
@@ -1483,7 +1541,13 @@ Radio et télévision – LF
 
 784.40
 
-Section 2: Autorité indépendante d’examen des plaintes
+médiation par région linguistique. L’organe de médiation se compose d’une ou de
+plusieurs personnes qui n’ont pas de rapport de travail avec le diffuseur et ne collaborent pas de manière régulière à ses émissions.
+
+Section 2
+
+Autorité indépendante d’examen des plaintes
+
 Art. 58
 
 Composition, statut
@@ -1492,12 +1556,10 @@ Composition, statut
 
 «l’autorité de plainte»), composée de neuf membres exerçant leur activité à titre
 accessoire. Il choisit le président.
-2 L’autorité de plainte statue sur les plaintes77 relatives à des émissions de radio et de
+2 L’autorité de plainte statue sur les plaintes79 relatives à des émissions de radio et de
 
-télévision qui ont été diffusées par des diffuseurs suisses.78
-3 Dans l’exercice de son mandat, l’autorité de plainte n’est liée par aucune instruc-
-
-tion émanant de l’Assemblée fédérale, du Conseil fédéral ou de l’administration
+télévision qui ont été diffusées par des diffuseurs suisses.80
+3 Dans l’exercice de son mandat, l’autorité de plainte n’est liée par aucune instruction émanant de l’Assemblée fédérale, du Conseil fédéral ou de l’administration
 fédérale.
 4 Les membres des autorités fédérales susnommées ne peuvent y être élus; il en va de
 
@@ -1520,7 +1582,10 @@ plainte après consultation des autres membres. Le statut ainsi que les droits e
 devoirs du personnel du secrétariat sont régis par la législation sur le personnel de la
 Confédération.
 
-Section 3: Procédure
+Section 3
+
+Procédure
+
 Art. 60
 
 Réclamation
@@ -1528,14 +1593,8 @@ Réclamation
 1 Dans un délai de 20 jours à compter de la diffusion de l’émission, une réclamation
 
 peut être déposée auprès de l’organe de médiation du diffuseur. Si la réclamation se
-rapporte à plusieurs émissions, le délai court à compter de la dernière émission contestée. La première des émissions mises en cause ne doit pas remonter à plus de trois
-mois avant la dernière.
-2 La réclamation doit être adressée par écrit. Son auteur doit indiquer brièvement ses
-
-griefs à l’égard de l’émission.
-
-77
-78
+rapporte à plusieurs émissions, le délai court à compter de la dernière émission con79
+80
 
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
@@ -1547,8 +1606,14 @@ télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 
 Télécommunications
 
-3 La réclamation est enregistrée par l’organe de médiation qui en informe immédiatement le diffuseur.
+testée. La première des émissions mises en cause ne doit pas remonter à plus de trois
+mois avant la dernière.
+2 La réclamation doit être adressée par écrit. Son auteur doit indiquer brièvement ses
 
+griefs à l’égard de l’émission.
+3 La réclamation est enregistrée par l’organe de médiation qui en informe immédia-
+
+tement le diffuseur.
 Art. 61
 
 Traitement
@@ -1574,9 +1639,9 @@ informer l’auteur de la réclamation sur les organes compétents, les disposit
 
 2 L’organe de médiation n’a le pouvoir ni de prendre des décisions ni de donner des
 instructions.
-3 Au plus tard 40 jours après le dépôt de la réclamation, l’organe de médiation in-
+3 Au plus tard 40 jours après le dépôt de la réclamation, l’organe de médiation
 
-forme par écrit l’auteur de la réclamation sur les résultats de ses investigations et le
+informe par écrit l’auteur de la réclamation sur les résultats de ses investigations et le
 mode de traitement de la réclamation.
 4 Le traitement verbal est possible s’il y a eu accord sur ce point.
 
@@ -1584,7 +1649,7 @@ Art. 62
 
 Plainte
 
-1 Dans un délai de 30 jours suivant le dépôt de l’avis écrit (art. 61, 3e al.), une plainte
+1 Dans un délai de 30 jours suivant le dépôt de l’avis écrit (art. 61, al. 3), une plainte
 
 contre l’émission contestée peut être déposée par écrit auprès de l’autorité de plainte.
 L’avis de l’organe de médiation doit y être joint.
@@ -1599,11 +1664,23 @@ Qualité pour agir
 1 Toute personne suisse ou étrangère âgée de 18 ans révolus, titulaire d’un permis
 
 d’établissement ou de séjour, qui a déposé une réclamation auprès de l’organe de
-médiation, a qualité pour agir, pour autant:79
+médiation, a qualité pour agir, pour autant:81
+
+81
+
+24
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
+télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
+
+Radio et télévision – LF
+
+784.40
+
 a.
 
 que sa plainte soit appuyée par au moins 20 personnes remplissant les mêmes
-conditions, ou80
+conditions, ou82
 
 b.
 
@@ -1612,36 +1689,22 @@ qu’elle prouve que l’objet de l’émission incriminée la touche de près.
 2 Ont également qualité pour agir toute autorité touchée dans son domaine d’activité
 
 ainsi que le département.
-
-79
-80
-
-24
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
-télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-
-Radio et télévision – LF
-
-784.40
-
 3 S’il appert qu’une décision d’intérêt public doive être prise, l’autorité de plainte
-pourra trancher le cas signalé (1er al., let. a) même sans l’appui de 20 cosignataires.
-L’auteur de la plainte n’a aucun des droits reconnus81 à la partie.
+pourra trancher le cas signalé (al. 1, let. a) même sans l’appui de 20 cosignataires.
+L’auteur de la plainte n’a aucun des droits reconnus83 à la partie.
 
 Art. 64
 
 Echange d’écritures; établissement des faits
 
-1 Si la plainte n’est manifestement pas irrecevable ou82 dénuée de tout fondement, le
+1 Si la plainte n’est manifestement pas irrecevable ou84 dénuée de tout fondement, le
 
 président invite le diffuseur à se prononcer.
-2 L’autorité de plainte peut, en vertu de l’art. 7183 , citer et entendre l’auteur de la
-
+2 L’autorité de plainte peut, en vertu de l’art. 7185 , citer et entendre l’auteur de la
 plainte, le diffuseur, ses collaborateurs ainsi que des tiers et exiger de leur part la
 présentation de pièces.
-3 L’autorité de plainte peut refuser ou suspendre le traitement d’une plainte, pour autant que les voies du droit civil ou du droit pénal soient ouvertes ou n’aient pas été
+3 L’autorité de plainte peut refuser ou suspendre le traitement d’une plainte, pour
+autant que les voies du droit civil ou du droit pénal soient ouvertes ou n’aient pas été
 utilisées.
 
 Art. 65
@@ -1651,7 +1714,7 @@ Décision, recours
 1 L’autorité de plainte établit dans sa décision si la ou les émissions incriminées ont
 
 violé les dispositions relatives aux programmes contenues dans des accords internationaux, dans la présente loi ou dans ses dispositions d’exécution ou encore dans la
-concession.84
+concession.86
 2 Les décisions de l’autorité de plainte peuvent être déférées au Tribunal fédéral par
 
 un recours de droit administratif.
@@ -1665,23 +1728,13 @@ Frais de procédure
 mettre les frais de procédure à la charge de l’auteur débouté. Ces frais se déterminent
 conformément aux dispositions applicables en procédure administrative.
 
-Chapitre 3: Mesures administratives et obligation d’informer
-Art. 67
-
-Mesures administratives
-
-1 Si l’autorité de surveillance constate une violation du droit, elle peut:
-
-a.
-
-81
 82
 83
 84
+85
+86
 
-sommer le concessionnaire de remédier à ce manquement ou de prendre les
-mesures propres à prévenir toute récidive; le concessionnaire informe l’autorité des dispositions prises;
-
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
@@ -1693,6 +1746,21 @@ télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 784.40
 
 Télécommunications
+
+Chapitre 3
+
+Mesures administratives et obligation d’informer
+
+Art. 67
+
+Mesures administratives
+
+1 Si l’autorité de surveillance constate une violation du droit, elle peut:
+
+a.
+
+sommer le concessionnaire de remédier à ce manquement ou de prendre les
+mesures propres à prévenir toute récidive; le concessionnaire informe l’autorité des dispositions prises;
 
 b.
 
@@ -1747,22 +1815,23 @@ au moins quatre mois, les enregistrements et les documents y relatifs. Si, dans 
 délai, une réclamation ou une plainte portant sur une ou plusieurs émissions est
 déposée, l’obligation de conserver les enregistrements, pièces et documents s’éteint à
 la clôture de la procédure.
-3 Le Conseil fédéral peut prescrire qu’un enregistrement des émissions de valeur doit
-
-être remis gratuitement à une institution nationale d’archivage.
-4 L’art. 16 de la loi fédérale sur la procédure administrative85 est applicable.
-
-85
 
 26
-
-RS 172.021
 
 Radio et télévision – LF
 
 784.40
 
-Titre 7: Dispositions pénales
+3 Le Conseil fédéral peut prescrire qu’un enregistrement des émissions de valeur doit
+être remis gratuitement à une institution nationale d’archivage.
+4 L’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative87
+
+est applicable.
+
+Titre 7
+
+Dispositions pénales
+
 Art. 70
 
 Contraventions
@@ -1785,12 +1854,12 @@ c.
 
 aura violé de manière grave ou répétée des dispositions relatives aux programmes contenues dans des accords internationaux, dans la présente loi ou
 dans ses dispositions d’exécution, ou encore dans la concession, pour autant
-que l’autorité de plainte le demande.86
+que l’autorité de plainte le demande.88
 
 2 Sera puni d’une amende de 50 000 francs au plus celui qui:
 
-86
 87
+88
 
 a.
 
@@ -1820,22 +1889,7 @@ f.
 
 aura rediffusé des programmes sans concession ou en violation de la concession;
 
-g.
-
-aura enfreint l’obligation de diffuser (art. 47, al. 1), de rediffuser (art. 42,
-2e al.), de placer les programmes (art. 42, al. 6), ou de ne rediffuser des programmes étrangers qu’en partie ou pas du tout (art. 48);
-
-h.
-
-aura, sans autorisation, suspendu la rediffusion d’un programme pour en
-diffuser un autre en entier ou en grande partie (art. 47, al. 2);
-
-i.
-
-aura contrevenu aux dispositions sur la protection des données (art. 54).87
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
-télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
+RS 172.021
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 
@@ -1845,7 +1899,23 @@ télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 
 Télécommunications
 
-3 Celui qui, en fournissant de fausses indications, aura influé à son avantage sur l’issue d’une procédure relative à l’octroi ou à la modification d’une concession sera
+g.
+
+aura enfreint l’obligation de diffuser (art. 47, al. 1), de rediffuser (art. 42,
+al. 2), de placer les programmes (art. 42, al. 6), ou de ne rediffuser des programmes étrangers qu’en partie ou pas du tout (art. 48);
+
+h.
+
+aura, sans autorisation, suspendu la rediffusion d’un programme pour en
+diffuser un autre en entier ou en grande partie (art. 47, al. 2);
+
+i.
+
+aura contrevenu aux dispositions sur la protection des données (art. 54).89
+
+3 Celui qui, en fournissant de fausses indications, aura influé à son avantage sur l’is-
+
+sue d’une procédure relative à l’octroi ou à la modification d’une concession sera
 puni de l’amende jusqu’à 100 000 francs.
 4 Dans les cas de peu de gravité, l’auteur pourra être exempté de la peine mentionnée
 à l’al. 1.
@@ -1855,19 +1925,20 @@ Art. 71
 Insoumission
 
 Celui qui, de toute autre manière, en dépit d’un avertissement et bien qu’il ait été
-menacé de la peine prévue au présent article, ne se sera pas conformé à une disposition de la présente loi, de ses prescriptions d’exécution ou de la concession, ou encore à une décision fondée sur l’une de ces dispositions, sera puni d’une amende
+menacé de la peine prévue au présent article, ne se sera pas conformé à une disposition de la présente loi, de ses prescriptions d’exécution ou de la concession, ou
+encore à une décision fondée sur l’une de ces dispositions, sera puni d’une amende
 d’ordre jusqu’à 2000 francs.
 Art. 72
 
-Installation de diffusion échappant à toute souveraineté nationale88
+Installation de diffusion échappant à toute souveraineté nationale90
 
 1 Celui qui, sans concession suisse ou étrangère, aura diffusé ou rediffusé des programmes depuis un lieu échappant à toute souveraineté nationale, sera puni de
-l’amende jusqu’à 50 000 francs si ses émissions:89
+l’amende jusqu’à 50 000 francs si ses émissions:91
 
 a.
 
 sont destinées à être reçues ou peuvent l’être dans les Etats parties à l’accord
-européen du 22 janvier 196590 pour la répression des émissions de radiodiffusion effectuées par des stations hors des territoires nationaux ou
+européen du 22 janvier 196592 pour la répression des émissions de radiodiffusion effectuées par des stations hors des territoires nationaux ou
 
 b.
 
@@ -1877,28 +1948,10 @@ des personnes.
 2 Celui qui aura sciemment participé à de tels actes sera puni de l’amende jusqu’à
 5000 francs.
 
-Art. 73
-
-Autorité de poursuite et de jugement
-
-1 L’autorité de poursuite et de jugement au sens de la loi fédérale du 22 mars 1974
-
-sur le droit pénal administratif91 est le département.
-2 Celui-ci peut déléguer à des unités administratives subordonnées la compétence de
-
-poursuivre et de juger certaines infractions.
-
-Titre 8: Dispositions finales
-Art. 74
-
-Exécution
-
-1 Le Conseil fédéral est chargé de l’exécution; il édicte les prescriptions nécessaires.
-
-88
 89
 90
 91
+92
 
 28
 
@@ -1906,13 +1959,33 @@ Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
+Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
+télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 RS 0.784.404
-RS 313.0
 
 Radio et télévision – LF
 
+Art. 73
+
 784.40
 
+Autorité de poursuite et de jugement
+
+1 L’autorité de poursuite et de jugement au sens de la loi fédérale du 22 mars 1974
+
+sur le droit pénal administratif93 est le département.
+2 Celui-ci peut déléguer à des unités administratives subordonnées la compétence de
+poursuivre et de juger certaines infractions.
+
+Titre 8
+
+Dispositions finales
+
+Art. 74
+
+Exécution
+
+1 Le Conseil fédéral est chargé de l’exécution; il édicte les prescriptions nécessaires.
 2 Dans le cadre de la législation fédérale, il peut conclure des traités internationaux
 
 afin de promouvoir la coopération dans le domaine de la radio et de la télévision; ces
@@ -1928,51 +2001,37 @@ la création de diffuseurs internationaux;
 
 c.
 
-les principes de la coopération en matière de programmes.92
+les principes de la coopération en matière de programmes.94
 
 2bis Il peut déléguer cette compétence au département pour des accords internatio-
 
 naux portant sur des questions techniques ou administratives. Le département est
-autorisé à déléguer cette compétence à une autorité désignée par lui.93
+autorisé à déléguer cette compétence à une autorité désignée par lui.95
 3 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication94 est le département compétent.
+communication96 est le département compétent.
 Art. 75
 
 Abrogation et modification du droit en vigueur
 
 1. Sont abrogés:
-a.
 
-les art. 41a et 41b de la loi fédérale du 14 octobre 192295 réglant la correspondance télégraphique et téléphonique;
-
-b.
-
-l’arrêté fédéral du 21 juin 198596 concernant la radio suisse sur ondes courtes;
-
-c.
-
-l’arrêté fédéral du 7 octobre 198397 sur l’autorité indépendante d’examen des
-plaintes en matière de radio-télévision.
-
-d.
-
-l’arrêté fédéral du 18 décembre 198798 sur la radiodiffusion par satellite.
-
-2. La loi fédérale du 14 octobre 192299 réglant la correspondance télégraphique et
-téléphonique est modifiée comme il suit:
-Art. 44, al. 1
-...
-
-92
 93
 94
 95
 96
 97
 98
-99
 
+a.
+
+les art. 41a et 41b de la loi fédérale du 14 octobre 192297 réglant la correspondance télégraphique et téléphonique;
+
+b.
+
+l’arrêté fédéral du 21 juin 198598 concernant la radio suisse sur ondes courtes;
+
+RS 313.0
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les
 télécommunications, en vigueur depuis le 1er janv. 1998 (RS 784.10).
 Introduit par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications,
@@ -1981,10 +2040,6 @@ Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 [RS 7 872; RO 1970 706 ch. II 2, 1974 1857 annexe ch. 18, 1976 1937, 1979 1170 ch. V.
 RO 1992 581 art. 62 ch. 1]
 [RO 1985 1687]
-[RO 1984 153, 1988 898 art. 37, 1990 242]
-[RO 1988 898]
-[RS 7 872; RO 1970 706 ch. II 2, 1974 1857 annexe ch. 18, 1976 1937, 1979 1170 ch. V.
-RO 1992 581 art. 62 ch. 1]
 
 29
 
@@ -1992,14 +2047,27 @@ RO 1992 581 art. 62 ch. 1]
 
 Télécommunications
 
+c.
+
+l’arrêté fédéral du 7 octobre 198399 sur l’autorité indépendante d’examen des
+plaintes en matière de radio-télévision.
+
+d.
+
+l’arrêté fédéral du 18 décembre 1987100 sur la radiodiffusion par satellite.
+
+2. La loi fédérale du 14 octobre 1922101 réglant la correspondance télégraphique et
+téléphonique est modifiée comme il suit:
+Art. 44, al. 1
+...
 Art. 45, al. 1
 ...
-3. La loi fédérale sur la procédure administrative100 est modifiée comme il suit:
+3. La loi fédérale sur la procédure administrative102 est modifiée comme il suit:
 Art. 3, let. ebis
 ...
-4. La loi fédérale d’organisation judiciaire101 est modifiée comme il suit:
-Art. 99 let. k102
-Art. 105, al. 2103
+4. La loi fédérale d’organisation judiciaire103 est modifiée comme il suit:
+Art. 99 let. k104
+Art. 105, al. 2105
 ...
 Art. 76
 
@@ -2012,48 +2080,53 @@ proche.
 2 L’autorité concédante peut proroger la validité des concessions et des autorisations
 accordées sous l’empire de l’ancien droit, de cinq ans au plus à compter de l’entrée
 en vigueur de la présente loi.
-3 Les prescriptions directement applicables de la présente loi qui étendent les droits
 
-des concessionnaires ou des bénéficiaires d’autorisations prennent effet dès son
-entrée en vigueur.
-4 L’art. 41, al. 3, let. b, ne prend effet que cinq ans après l’entrée en vigueur de la
-présente loi.
-5 Pendant cinq ans à partir de l’entrée en vigueur de la modification du 30 avril
-1997104, le département peut édicter des directives sur la diffusion des programmes
-de la SSR à l’intention de:
-
-a.
-
+99
 100
 101
 102
 103
+104
+105
 
-la SSR, pour protéger les intérêts légitimes de Télécom PTT105, pour autant
-qu’ils ne freinent pas sa propre évolution;
+30
 
+[RO 1984 153, 1988 898 art. 37, 1990 242]
+[RO 1988 898]
+[RS 7 872; RO 1970 706 ch. II 2, 1974 1857 annexe ch. 18, 1976 1937, 1979 1170 ch. V.
+RO 1992 581 art. 62 ch. 1]
 RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 173.110
 Biffé par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
 Cette modification est sans objet. Est applicable l’art. 105 al. 2, dans la teneur
 du 4 oct. 1991 (RO 1992 288).
-104 RO 1997 2208
-105 Actuellement Swisscom.
-
-30
 
 Radio et télévision – LF
 
-b.
-
 784.40
 
-Télécom PTT106, pour garantir la desserte des programmes de la SSR conformément à l’art. 27.107
+3 Les prescriptions directement applicables de la présente loi qui étendent les droits
+des concessionnaires ou des bénéficiaires d’autorisations prennent effet dès son
+entrée en vigueur.
+4 L’art. 41, al. 3, let. b, ne prend effet que cinq ans après l’entrée en vigueur de la
+présente loi.
+5 Pendant cinq ans à partir de l’entrée en vigueur de la modification du 30 avril
+1997106, le département peut édicter des directives sur la diffusion des programmes
+de la SSR à l’intention de:
 
-6 Le Conseil fédéral peut obliger Télécom PTT108 à percevoir les redevances de
+a.
+
+la SSR, pour protéger les intérêts légitimes de Télécom PTT107, pour autant
+qu’ils ne freinent pas sa propre évolution;
+
+b.
+
+Télécom PTT108, pour garantir la desserte des programmes de la SSR conformément à l’art. 27.109
+
+6 Le Conseil fédéral peut obliger Télécom PTT110 à percevoir les redevances de
 
 réception conformément à l’art. 55 pendant cinq ans à partir de l’entrée en vigueur
-de la modification du 30 avril 1997.109
+de la modification du 30 avril 1997.111
 Art. 77
 
 Référendum et entrée en vigueur
@@ -2061,18 +2134,22 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 1992110
+Date de l’entrée en vigueur: 1er avril 1992112
 
 106
 107
+108
+109
 
+RO 1997 2208
+Actuellement Swisscom.
 Actuellement Swisscom.
 Introduit par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications,
 en vigueur depuis le 1er janv. 1998 (RS 784.10).
-108 Actuellement Swisscom.
-109 Introduit par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications,
+110 Actuellement Swisscom.
+111 Introduit par le ch. 4 de l’annexe à la loi du 30 avril 1997 sur les télécommunications,
 en vigueur depuis le 1er janv. 1998 (RS 784.10).
-110 ACF du 26 fév. 1992 (RO 1992 626)
+112 ACF du 26 fév. 1992 (RO 1992 626)
 
 31
 
