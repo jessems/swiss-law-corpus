@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)"
 short: "LIFD"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20050101-fr-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20050301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur l’impôt fédéral direct
 642.11
 
 (LIFD)
-du 14 décembre 1990 (Etat le 23 novembre 2004)
+du 14 décembre 1990 (Etat le 22 février 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 41ter et 42quinquies de la constitution1;2
+vu les art. 41ter et 42quinquies de la constitution1,2
 vu le message du Conseil fédéral du 25 mai 19833,
 arrête:
 
@@ -1043,7 +1043,7 @@ service public ou de pure utilité publique (art. 56, let. g), jusqu’à concur
 art. 26 à 33, à condition que les prestations versées pendant l’année fiscale
 s’élèvent au moins à 100 francs.
 
-Nouvelle teneur selon le ch. 3 de l'annexe à la LF du 18 juin 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4635 4638; FF 2003 5835).
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 13 déc. 2002 sur l’égalité pour les
 handicapés, en vigueur depuis le 1er janv. 2005 (RS 151.3).
@@ -2973,7 +2973,8 @@ l’organisation et la gestion du système d’information, les catégories de d
 saisir, l’accès aux données ainsi que les autorisations de traitement, la durée de conservation, l’archivage et la destruction des données.
 7 Le Conseil fédéral statue définitivement sur les contestations entre les offices fédé-
 
-raux portant sur la communication de données. Dans les autres cas, le Tribunal fédéral tranche conformément aux art. 116 ss de la loi fédérale d’organisation judiciaire57.
+raux portant sur la communication de données. Dans les autres cas, le Tribunal fédéral tranche conformément aux art. 116 ss de la loi fédérale d’organisation judiciaire
+du 16 décembre 194357.
 
 Chapitre 2
 
@@ -3733,10 +3734,7 @@ a rendu cette décision ou ce prononcé.
 2 S’il existe un motif de révision, l’autorité annule la décision ou le prononcé anté-
 
 rieur et statue à nouveau.
-3 Le rejet de la demande de révision et la nouvelle décision ou le nouveau prononcé
 
-peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé
-antérieur.
 66
 
 RS 173.110
@@ -3747,6 +3745,10 @@ RS 173.110
 
 Impôts
 
+3 Le rejet de la demande de révision et la nouvelle décision ou le nouveau prononcé
+
+peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé
+antérieur.
 4 Au surplus, les dispositions relatives à la procédure suivie lors de la décision ou du
 
 prononcé antérieur sont applicables.
@@ -3797,7 +3799,6 @@ ou de délit fiscal entraîne également l’ouverture de la procédure de rappe
 3 Le droit de procéder au rappel de l’impôt s’éteint 15 ans après la fin de la période
 
 fiscale à laquelle il se rapporte.
-
 67
 
 56
@@ -3870,6 +3871,13 @@ compétente.
 2 Afin d’assurer l’exactitude de l’inventaire, l’autorité compétente peut ordonner
 
 l’apposition immédiate de scellés.
+
+57
+
+642.11
+
+Impôts
+
 Art. 157
 
 Obligation de collaborer
@@ -3877,12 +3885,6 @@ Obligation de collaborer
 1 Les héritiers, les représentants légaux d’héritiers, l’administrateur de la succession
 
 et l’exécuteur testamentaire doivent:
-57
-
-642.11
-
-Impôts
-
 a.
 
 donner, conformément à la vérité, tous renseignements utiles à la détermination des éléments imposables ayant appartenu au défunt;
@@ -3931,19 +3933,20 @@ en séjour au moment de son décès ou du lieu où il possédait des éléments 
 2 Lorsque l’inventaire est ordonné par l’autorité tutélaire ou par le juge, une copie
 
 doit en être communiquée à l’autorité compétente. Celle-ci peut reprendre cet inventaire tel quel ou, s’il y a lieu, ordonner qu’il soit complété.
-3 Les offices d’état civil signalent sans retard tout décès à l’autorité fiscale compé-
-
-tente du lieu où, au regard du droit fiscal, le défunt avait son dernier domicile ou se
-trouvait en séjour au moment de son décès (art. 3).
 
 58
 
 Impôt fédéral direct
 
+642.11
+
+3 Les offices d’état civil signalent sans retard tout décès à l’autorité fiscale compé-
+
+tente du lieu où, au regard du droit fiscal, le défunt avait son dernier domicile ou se
+trouvait en séjour au moment de son décès (art. 3).
+
 Titre 8
 Chapitre 1
-
-642.11
 
 Perception de l’impôt et garanties
 Canton de perception
@@ -4339,20 +4342,7 @@ cas graves ou en cas de récidive.
 
 punissable. Une peine plus légère que celle encourue en cas d’infraction consommée
 peut être prononcée.
-Art. 179
-
-Responsabilité des héritiers
-
-1 Les héritiers d’un contribuable qui a commis une soustraction d’impôt répondent,
-
-solidairement et indépendamment de toute faute de leur part, des amendes fixées par
-une décision entrée en force jusqu’à concurrence de leur part héréditaire, y compris
-les avancements d’hoirie.
-2 Lorsque, au décès du contribuable, la procédure en soustraction n’est pas encore
-
-close par une décision entrée en force ou qu’elle n’est introduite qu’après le décès,
-aucune amende n’est perçue, pour autant que les héritiers ne soient en rien responsables de l’imposition inexacte et qu’ils assistent les autorités fiscales dans toute la
-mesure du possible pour établir les éléments soustraits.
+Art. 17972
 Art. 180
 
 Responsabilité des époux en cas de soustraction
@@ -4385,12 +4375,6 @@ vertu de l’art. 177 est réservée.
 
 étranger et aux communautés de personnes étrangères sans personnalité juridique.
 
-65
-
-642.11
-
-Impôts
-
 Chapitre 4
 
 Procédure
@@ -4402,6 +4386,20 @@ En général
 1 L’instruction terminée, l’autorité rend une décision de condamnation ou de non-
 
 lieu, qui est notifiée par écrit à l’intéressé.
+
+72
+
+Abrogé par le ch. I 1 de la LF du 8 oct. 2004 sur la suppression de la responsabilité des
+héritiers pour les amendes fiscales, avec effet au 1er mars 2005 (RO 2005 1051 1052;
+FF 2004 1315 1329). Voir aussi les disp. fin. de cette modification, à la fin de la présente
+loi.
+
+65
+
+642.11
+
+Impôts
+
 2 Seul le recours de droit administratif au Tribunal fédéral est ouvert contre les déci-
 
 sions pénales de la commission cantonale de recours.
@@ -4422,7 +4420,7 @@ encontre.
 2 L’Administration fédérale des contributions peut requérir la poursuite pour sous-
 
 traction d’impôt. L’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure
-pénale72 est applicable par analogie.
+pénale73 est applicable par analogie.
 3 Lorsque l’Administration fédérale des contributions a demandé la poursuite pour
 une soustraction ou qu’elle a participé à la procédure, la décision de condamnation
 ou de non-lieu rendue par l’autorité cantonale lui est également notifiée.
@@ -4438,23 +4436,17 @@ Prescription de la poursuite pénale
 Art. 184
 1 La poursuite pénale se prescrit:
 
-a.
-
-72
+73
 
 66
+
+a.
 
 en cas de violation des obligations de procédure par deux ans et en cas de
 tentative de soustraction d’impôt par quatre ans à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations de
 procédure ou la tentative de soustraction a été commise;
 
-RS 312.0
-
-Impôt fédéral direct
-
 b.
-
-642.11
 
 en cas de soustraction d’impôt consommée, par dix ans à compter de la fin
 de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été
@@ -4464,9 +4456,15 @@ cours de laquelle une restitution d’impôt illégale ou une remise d’impôt
 injustifiée a été obtenue, ou des biens ont été dissimulés ou distraits dans la
 procédure d’inventaire.
 
+RS 312.0
+
+Impôt fédéral direct
+
+642.11
+
 2 La prescription est interrompue par tout acte de procédure tendant à la poursuite du
 
-contribuable ou de l’une des personnes visées à l’art. 17773. L’interruption est opposable tant au contribuable qu’à ces autres personnes. Un nouveau délai commence à
+contribuable ou de l’une des personnes visées à l’art. 17774. L’interruption est opposable tant au contribuable qu’à ces autres personnes. Un nouveau délai commence à
 courir à chaque interruption; la prescription ne peut toutefois être prolongée de plus
 de la moitié de sa durée initiale.
 
@@ -4493,7 +4491,7 @@ Usage de faux
 177, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des
 livres comptables, des bilans, des comptes de résultat ou des certificats de salaire et
 autres attestations de tiers dans le dessein de tromper l’autorité fiscale,
-sera puni de l’emprisonnement ou de l’amende jusqu’à 30 000 francs.74
+sera puni de l’emprisonnement ou de l’amende jusqu’à 30 000 francs.75
 2 La répression de la soustraction d’impôt demeure réservée.
 
 Art. 187
@@ -4503,19 +4501,7 @@ Détournement de l’impôt à la source
 Celui qui, tenu de percevoir l’impôt à la source, détourne les montants perçus à son
 profit ou à celui d’un tiers est puni de l’emprisonnement ou de l’amende jusqu’à
 30 000 francs.
-
-73
-74
-
-Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
-Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
-
-67
-
-642.11
 Art. 188
-
-Impôts
 
 Procédure
 
@@ -4525,12 +4511,25 @@ sens des art. 186 et 187 a été commis, elle dénonce l’infraction à l’aut
 2 La procédure est réglée conformément aux dispositions légales cantonales de pro-
 
 cédure pénale.
+
+74
+75
+
+Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
+Rectifié par l’annexe à la LF du 7 oct. 1994 (RO 1995 1445; FF 1994 III 1848).
+
+67
+
+642.11
+
+Impôts
+
 3 Si l’auteur est condamné à une peine privative de liberté pour le délit fiscal de droit
 
 cantonal, le délit commis en matière d’impôt fédéral direct est sanctionné par une
 peine privative de liberté complémentaire; le jugement cantonal de dernière instance
 peut faire l’objet d’un pourvoi en nullité conformément à l’art. 268 de la loi fédérale
-du 15 juin 1934 sur la procédure pénale75.
+du 15 juin 1934 sur la procédure pénale76.
 4 L’Administration fédérale des contributions peut requérir l’introduction de la pour-
 
 suite pénale. L’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure pénale est
@@ -4562,34 +4561,35 @@ avec les administrations fiscales cantonales.
 2 Par grave infraction fiscale, on entend en particulier la soustraction continue de
 
 montants importants d’impôt (art. 175 et 176) et les délits fiscaux (art. 186 et 187).
-
-75
-
-68
-
-RS 312.0
-
-Impôt fédéral direct
-
 Art. 191
-
-642.11
 
 Procédure contre les auteurs, complices et instigateurs
 
 1 La procédure dirigée contre les auteurs, complices et instigateurs est réglée d’après
 
 les dispositions des art. 19 à 50 de la loi fédérale du 22 mars 1974 sur le droit pénal
-administratif76. Est exclue l’arrestation provisoire selon l’art. 19, al. 3, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
+administratif77. Est exclue l’arrestation provisoire selon l’art. 19, al. 3, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
 2 L’art. 126, al. 2, s’applique par analogie à l’obligation de renseigner.
 
+76
+77
+
+68
+
+RS 312.0
+RS 313.0
+
+Impôt fédéral direct
+
 Art. 192
+
+642.11
 
 Mesures d’enquête contre les tiers non impliqués dans la procédure
 
 1 Les mesures d’enquête dirigées contre les tiers sont réglées d’après les dispositions
 
-des art. 19 à 50 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif77.
+des art. 19 à 50 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif78.
 Est exclue l’arrestation provisoire selon l’art. 19, al. 3, de la loi fédérale du 22 mars
 1974 sur le droit pénal administratif.
 2 Sont réservées les dispositions des art. 127 à 129 sur l’obligation faite au tiers de
@@ -4603,8 +4603,8 @@ rale du 22 mars 1974 sur le droit pénal administratif peuvent être invitées �
 des documents et autres objets en leur possession qui sont de nature à élucider les
 faits. Si un témoin s’y refuse, sans qu’existe l’un des motifs de refuser de témoigner
 mentionnés aux art. 75, 77 et 79 de la loi fédérale du 15 juin 1934 sur la procédure
-pénale78, l’autorité fiscale lui signalera qu’il encourt la peine prévue à l’art. 292 du
-code pénal79; il peut dès lors être déféré, le cas échéant, au juge pénal pour insoumission à une décision de l’autorité.
+pénale79, l’autorité fiscale lui signalera qu’il encourt la peine prévue à l’art. 292 du
+code pénal80; il peut dès lors être déféré, le cas échéant, au juge pénal pour insoumission à une décision de l’autorité.
 Art. 193
 
 Clôture de l’enquête
@@ -4623,12 +4623,14 @@ le même délai, il a le droit de consulter le dossier selon l’art. 114.
 4 Aucune voie de droit n’est ouverte contre la notification du rapport et de son con-
 
 tenu. Le rejet d’une requête en complément d’enquête peut être attaqué ultérieurement dans les procédures pour soustraction, usage de faux ou détournement de l’impôt à la source.
-76
-77
+5 Lorsqu’un inculpé n’a pas de représentant ou de domicile élu en Suisse et que son
+
+lieu de séjour est inconnu ou que son domicile ou lieu de séjour se trouve à l’étranger, il n’est pas nécessaire de lui notifier le rapport.
+
 78
 79
+80
 
-RS 313.0
 RS 313.0
 RS 312.0
 RS 311.0
@@ -4636,13 +4638,9 @@ RS 311.0
 69
 
 642.11
+Art. 194
 
 Impôts
-
-5 Lorsqu’un inculpé n’a pas de représentant ou de domicile élu en Suisse et que son
-
-lieu de séjour est inconnu ou que son domicile ou lieu de séjour se trouve à l’étranger, il n’est pas nécessaire de lui notifier le rapport.
-Art. 194
 
 Requête concernant la suite de la procédure
 
@@ -4653,7 +4651,7 @@ compétente de l’impôt fédéral direct d’engager la procédure en soustrac
 2 Lorsque l’Administration fédérale des contributions estime qu’un délit a été com-
 
 mis, elle le dénonce à l’autorité pénale cantonale compétente.
-3 L’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure pénale80 s’applique
+3 L’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure pénale81 s’applique
 
 dans les deux cas.
 Art. 195
@@ -4671,7 +4669,7 @@ cution des mesures spéciales d’enquête sont soumis aux règles sur la récus
 ment à l’art. 183, al. 4.
 4 L’allocation éventuelle d’indemnités aux inculpés ou à des tiers est réglée par les
 
-art. 99 et 100 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif81.
+art. 99 et 100 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif82.
 5 Un émolument allant de 10 à 500 francs est prélevé pour les décisions rendues sur
 
 plainte d’après l’art. 27 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
@@ -4689,8 +4687,9 @@ que des intérêts qu’ils ont perçus.
 2 Sur les montants recouvrés dans le courant d’un mois, les cantons versent à la Confédération, jusqu’à la fin du mois suivant, la part lui revenant.
 3 Ils établissent un compte de répartition annuel de l’impôt fédéral direct perçu à la
 source.
-80
+
 81
+82
 
 70
 
@@ -4741,9 +4740,9 @@ Art. 201
 
 Abrogation de l’AIFD
 
-L’arrêté du Conseil fédéral du 9 décembre 194082 sur la perception d’un impôt fédéral direct est abrogé.
+L’arrêté du Conseil fédéral du 9 décembre 194083 sur la perception d’un impôt fédéral direct est abrogé.
 
-82
+83
 
 [RS 6 352; RO 1948 1103 art. 1er, 1950 1511 art. 1er, 1954 1349 art. 1er, 1958 412,
 1971 946, 1975 1213, 1977 2103, 1978 2066, 1982 144, 1984 584, 1985 1222,
@@ -4759,15 +4758,15 @@ Art. 202
 
 Modification de la LAM
 
-L’art. 47, al. 2, de la loi fédérale du 20 septembre 194983 sur l’assurance militaire
+L’art. 47, al. 2, de la loi fédérale du 20 septembre 194984 sur l’assurance militaire
 n’est pas applicable aux rentes et aux prestations en capital qui ont commencé à courir ou sont devenues exigibles après l’entrée en vigueur de la présente loi.
 Art. 203
 
 Modification de la LAVS
 
-La loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants84 est
-modifiée comme il suit:
-Art. 50, al. 1bis85
+La loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants
+(LAVS)85 est modifiée comme il suit:
+Art. 50, al. 1bis86
 
 Titre 4
 Chapitre 1
@@ -4804,10 +4803,10 @@ entièrement, dans les autres cas.
 
 prestations de ses proches; il en est de même des prestations de tiers, si le contribuable a acquis le droit à l’assurance par dévolution, legs ou donation.
 
-83
-
 84
+
 85
+86
 
 72
 
@@ -4829,7 +4828,7 @@ Rachat d’années d’assurance
 
 Les contributions de l’assuré pour le rachat d’années d’assurance sont déductibles,
 pour autant que les prestations de vieillesse commencent à courir ou deviennent exigibles après le 31 décembre 2001.
-Art. 205a86
+Art. 205a87
 
 Assurances de capitaux acquittées au moyen d’une prime unique
 conclues avant la fin de 1993
@@ -4843,7 +4842,7 @@ ans ou que l’assuré a accompli sa 60e année.
 
 entre le 1er janvier 1994 et le 31 décembre 1998, demeurent exonérés si, lorsque
 l’assuré touche la prestation, le contrat a duré au moins cinq ans et que l’assuré a
-60 ans révolus.87
+60 ans révolus.88
 
 Chapitre 2
 
@@ -4875,8 +4874,8 @@ correspondant à l’exercice écoulé en n-1 est calculé d’après l’ancien
 sur l’impôt calculé d’après la présente loi, correspondant à la même période; une
 différence n’est pas restituée.
 
-86
 87
+88
 
 Introduit par le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1995 1445; FF 1993 I 1120).
@@ -4900,16 +4899,16 @@ tionnaire, par une société immobilière fondée avant l’entrée en vigueur d
 même proportion.
 3 La liquidation et la radiation de la société immobilière doivent intervenir au plus
 
-tard au 31 décembre 2003.88
+tard au 31 décembre 2003.89
 4 Lorsque l’actionnaire acquiert d’une société immobilière d’actionnaires-locataires,
 en propriété par étages et contre cession de ses droits de participation, la part de
 l’immeuble dont l’usage est lié aux droits cédés, l’impôt sur le bénéfice en capital
 réalisé par la société est réduit de 75 % si la société a été fondée avant le 1er janvier
 1995. En outre, le transfert de l’immeuble à l’actionnaire doit être inscrit au registre
 foncier au plus tard au 31 décembre 2003. A ces conditions, l’impôt sur l’excédent
-de liquidation obtenu par l’actionnaire est réduit dans la même proportion.89
+de liquidation obtenu par l’actionnaire est réduit dans la même proportion.90
 
-Art. 207a90
+Art. 207a91
 
 Disposition transitoire relative à la modification du 10 octobre 1997
 
@@ -4934,9 +4933,9 @@ ou la société coopérative peut constituer une réserve non imposée égale à
 étranger au groupe ou si la société dont les droits de participation ont été transférés
 aliène une part importante de ses actifs et passifs ou encore si elle est liquidée. La
 société de capitaux ou la société coopérative joindra à sa déclaration d’impôt une
-88
 89
 90
+91
 
 74
 
@@ -5007,15 +5006,15 @@ du revenu imposable de ces années.
 
 Impôts
 
-Art. 21291
+Art. 21292
 
 Déductions générales
 
 1 Sont déduits du revenu les versements, primes et cotisations d’assurances-vie, d’as-
 
 surances maladie, d’assurances accidents ne tombant pas sous le coup de l’art. 33,
-al. 1, let. f, ainsi que les intérêts des capitaux d’épargne du contribuable et des
-personnes à l’entretien desquelles il pourvoit, jusqu’à concurrence d’un montant global de:
+al. 1, let. f, ainsi que les intérêts des capitaux d’épargne du contribuable et des personnes à l’entretien desquelles il pourvoit, jusqu’à concurrence d’un montant global
+de:
 –
 
 2500 francs pour les personnes mariées vivant en ménage commun;
@@ -5052,7 +5051,7 @@ b.
 pour chaque personne totalement ou partiellement incapable d’exercer une
 activité lucrative, à l’entretien de laquelle le contribuable pourvoit, à condition que son aide atteigne au moins le montant de la déduction, 4700 francs;
 cette déduction n’est pas accordée pour l’épouse, ni pour les enfants pour
-lesquels la déduction selon la let. a est accordée.92
+lesquels la déduction selon la let. a est accordée.93
 
 2 Les déductions sociales sont fixées d’après la situation existant à la fin de la
 
@@ -5061,9 +5060,9 @@ période fiscale (art. 209) ou de l’assujettissement.
 
 tionnellement.
 
-91
-
 92
+
+93
 
 76
 
@@ -5077,7 +5076,7 @@ Voir aussi l’art. 7 de l’O du 4 mars 1996 sur la compensation des effets de 
 
 Impôt fédéral direct
 
-Art. 21493
+Art. 21494
 
 Barèmes
 
@@ -5175,7 +5174,7 @@ annuel s’élève:
 –
 –
 
-93
+94
 
 jusqu’à
 et, par
@@ -5301,7 +5300,7 @@ aux 100 francs supérieurs ou inférieurs.
 
 mation a augmenté de 7 % depuis l’entrée en vigueur de la présente loi ou depuis la
 dernière adaptation. Est déterminant l’indice en vigueur une année avant le début de
-la période fiscale.94
+la période fiscale.95
 3 Le Conseil fédéral informe l’Assemblée fédérale de l’adaptation qu’il a décidée.
 
 Art. 216
@@ -5320,7 +5319,7 @@ la période fiscale ou de l’assujettissement, d’après les règles du droit 
 qui ont leur siège ou leur administration effective dans le canton à la fin de la
 période fiscale ou de l’assujettissement.
 
-94
+95
 
 78
 
@@ -5342,7 +5341,7 @@ l’art. 4 à la fin de la période fiscale (art. 209) ou de l’assujettissemen
 2 Lorsque les conditions d’assujettissement mentionnées à l’art. 4 sont réalisées dans
 
 plusieurs cantons, l’impôt est perçu par le canton où se trouvent les éléments imposables les plus importants.
-Art. 21895
+Art. 21896
 
 Modification de l’imposition dans le temps
 
@@ -5376,7 +5375,7 @@ ou du revenu imposable afférent aux périodes fiscales n et n+1.
 
 5 Sont considérés comme des charges extraordinaires:
 
-95
+96
 
 a.
 
@@ -5404,7 +5403,7 @@ Impôts
 
 6 Les autorités fiscales cantonales déterminent le revenu provenant d’une activité
 
-lucrative indépendante conformément à l’art. 9, al. 2, LAVS96 pour les années n-1 et
+lucrative indépendante conformément à l’art. 9, al. 2, LAVS97 pour les années n-1 et
 n-2 et communiquent ce revenu aux caisses de compensation.
 7 En cas de modification de l’imposition dans le temps en vertu de l’art. 41, les al. 1
 
@@ -5439,12 +5438,12 @@ Art. 221
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 3 La suppression de sa base constitutionnelle emporte son abrogation.
 
-Art. 22297
-Date de l’entrée en vigueur: 1er janvier 199598
+Art. 22298
+Date de l’entrée en vigueur: 1er janvier 199599
 
-96
 97
 98
+99
 
 80
 
@@ -5452,3 +5451,27 @@ RS 831.10
 Abrogé par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
 sociétés (RO 1998 669; FF 1997 II 1058).
 ACF du 3 juin 1991 (RO 1991 1254).
+
+Impôt fédéral direct
+
+642.11
+
+Dispositions finales de la modification du 8 octobre 2004100
+1 Les amendes au sens de l’art. 179101 ne sont plus exécutoires et les autorités fisca-
+
+les ne sont plus habilitées à réclamer de telles amendes à titre de compensation.
+2 Les personnes concernées peuvent exiger que les inscriptions relatives à ces amendes soient radiées du registre des poursuites.
+
+100
+101
+
+RO 2005 1051; FF 2004 1315 1329
+RO 1991 1184
+
+81
+
+642.11
+
+82
+
+Impôts
