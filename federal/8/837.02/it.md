@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20040101-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione [OADI1])
-del 31 agosto 1983 (Stato 22 dicembre 2003)
+del 31 agosto 1983 (Stato 6 aprile 2004)
 
 II Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -162,7 +162,7 @@ l’assicurato che ha esaurito il suo diritto all’indennità adempie i presupp
 l’apertura del medesimo.
 6I
 
-capoversi 1-5 si applicano per analogia se il fanciullo è collocato in vista
+capoversi 1–5 si applicano per analogia se il fanciullo è collocato in vista
 dell’adozione secondo l’articolo 264 del Codice civile11 o se il periodo educativo è
 dedicato al figlio del coniuge.
 Art. 4
@@ -176,7 +176,8 @@ lavoro, che l’assicurato ha normalmente compiuto durante il suo ultimo rapport
 lavoro.
 2 Se l’assicurato ha esercitato da ultimo un’occupazione a tempo pieno, è considera-
 
-to giorno lavorativo intero perso ogni giorno lavorativo dal lunedì al venerdì, durante il quale l’assicurato è totalmente disoccupato e per il quale ha adempiuto le prescrizioni di controllo.12
+to giorno lavorativo intero perso ogni giorno lavorativo dal lunedì al venerdì, durante il quale l’assicurato è totalmente disoccupato e per il quale ha adempiuto le
+prescrizioni di controllo.12
 
 10
 11
@@ -184,8 +185,8 @@ to giorno lavorativo intero perso ogni giorno lavorativo dal lunedì al venerdì
 
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 RS 210
-Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4861).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4861).
 
 3
 
@@ -1400,7 +1401,7 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 RS 0.831.109.268.11
 Introdotto dal n. I dell’O del 22 nov. 2000 (RU 2000 2921). Nuovo testo giusta n. I dell’O
 del 15 nov. 2000, in vigore dal 1° giu. 2002 (RU 2002 1094).
-Introdotto dal n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
+Introdotto dal n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
 Nuovo testo giusta il n. I dell’O dell’11 nov. 1992, in vigore dal 1° gen. 1993 (RU 1992 2409).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
@@ -1426,8 +1427,10 @@ l’articolo 68 capoverso 2 del Regolamento (CEE) n. 1408/71114.115
 
 DFE procede all’adeguamento dell’importo minimo secondo l’articolo 22
 capoverso 3 LADI basandosi sugli adeguamenti all’evoluzione dei prezzi e dei salari
-nel quadro dell’AVS e dell’AI (art. 33ter LF del 20 dicembre 1946116 sull’assicurazione per la vecchiaia e per i superstiti). Il risultato del calcolo effettuato è
+nel quadro dell’AVS e dell’AI (art. 33ter LF del 20 dic. 1946116 sull’assicurazione
+per la vecchiaia e per i superstiti). Il risultato del calcolo effettuato è
 arrotondato all’unità più vicina. 117
+
 3 Sono considerate invalidi ai sensi dell’articolo 22 capoverso 2 lettera c LADI le
 
 persone che: 118
@@ -2488,7 +2491,7 @@ scade il termine impartito per l’annuncio.
 
 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 Introdotto dal n. I dell’O del 25 giu. 1997 (RU 1997 1547). Nuovo testo giusta il n. I dell’O del
-28 mag. 2003, in vigore dal 1° lug. 2003 fino al 31 mar. 2004 (RU 2003 1756).
+24 mar. 2004, in vigore fino al 30 giu. 2004 (RU 2004 1715).
 
 35
 
@@ -3043,8 +3046,8 @@ essere vincolata a oneri.
 204
 205
 
-Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4861).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4861).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
@@ -3176,8 +3179,8 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 (RU 2003 1828).
 210 Abrogato dal n. I dell’O del 18 dic. 1996 (RU 1997 60). Nuovo testo giusta il n. I dell’O del
 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-211 Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4861).
+211 Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4861).
 212 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
@@ -3248,8 +3251,8 @@ corpo insegnante;
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
-215 Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4861).
+215 Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4861).
 216 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
@@ -3802,7 +3805,7 @@ Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo gius
 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 256 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del
 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-257 Abrogato dal n. I dell'O del 19 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4861).
+257 Abrogato dal n. I dell’O del 19 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4861).
 258 Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I dell’O
 del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
@@ -3858,9 +3861,9 @@ di compensazione, a destinazione della Commissione di sorveglianza.264
 263
 264
 
-Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dall'art. 13 dell'O del 19 nov.
-2003 sul finanziamento dell'assicurazione contro la disoccupazione, con effetto dal 1° lug. 2003
-(RS 837.141).
+Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dall’art. 13 dell’O del 19
+nov. 2003 sul finanziamento dell’assicurazione contro la disoccupazione, con effetto dal 1° lug.
+2003 (RS 837.141).
 Abrogato dal n. I dell’O del 27 nov. 2000 (RU 2000 3097).
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dal n. I dell’O del
 27 nov. 2000 (RU 2000 3097).
@@ -3875,8 +3878,8 @@ Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2
 
 Assicurazione contro la disoccupazione
 
-Art. 101 e 102265
-Art. 102a e 102b266
+Art. 101 a 102265
+Art. 102a a 102b266
 
 Titolo 3: Organizzazione e finanziamento
 Capitolo 1: Casse di disoccupazione
@@ -4405,7 +4408,7 @@ camento possiedano le qualifiche richieste. Inoltre, provvedono affinché esse
 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
-Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
+Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
 4861).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
@@ -4472,7 +4475,7 @@ datori di lavoro interessati.
 
 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del
 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-309 Introdotto dal n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
+309 Introdotto dal n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
 
 64
 
@@ -5000,13 +5003,23 @@ Le decisioni su ricorso prese in ultima istanza cantonale, quelle del DFE e le d
 al Consiglio federale, nella misura in cui non sia ammissibile il ricorso di diritto
 amministrativo, giusta l’articolo 129 della legge federale del 16 dicembre 1943336
 sulla organizzazione giudiziaria.
+Art. 129a337
+
+Relazione con il diritto europeo
+(art. 121 LADI)
+
+Gli Stati membri della Comunità europea ai sensi dell’articolo 14 capoverso 3 LADI
+nonché degli articoli 11 capoverso 5, 20a, 25a, 33 capoverso 3 lettera a e 37 capoverso 5 OADI sono gli Stati membri della Comunità europea ai quali si applica
+l’Accordo del 21 giugno 1999338 tra la Confederazione Svizzera, da una parte, e la
+Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle
+persone di cui all’articolo 121 lettera a LADI.
 
 Titolo 5: Disposizioni finali
-Art. 130337
+Art. 130339
 
 Diritto previgente: abrogazione
 
-L’ordinanza 25 febbraio 1986338 sui ricorsi delle casse di disoccupazione concernenti le spese amministrative è abrogata.
+L’ordinanza 25 febbraio 1986340 sui ricorsi delle casse di disoccupazione concernenti le spese amministrative è abrogata.
 Art. 131
 
 Disposizioni transitorie
@@ -5016,11 +5029,31 @@ Disposizioni transitorie
 della LADI.
 2 Le prestazioni che un assicurato ha ottenuto in virtù dell’ordinamento transitorio
 
-(DF dell’8 ott. 1976339 sull’istituzione dell’assicurazione obbligatoria contro la
+(DF dell’8 ott. 1976341 sull’istituzione dell’assicurazione obbligatoria contro la
 disoccupazione) non sono computate nelle pretese massime secondo il nuovo diritto.
 3 I giorni di sospensione (art. 30 LADI), disposti in virtù dell’ordinamento transito-
 
 rio e non ancora compiuti all’entrata in vigore della LADI, scadono il 30 giugno
+336
+337
+338
+339
+340
+341
+
+72
+
+RS 173.110
+Introdotto dal n. I dell’O del 24 mar. 2004, in vigore dal 1° mag. 2004 (RU 2004 1715).
+RS 0.142.112.681
+Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+RU 1986 507
+[RU 1977 208, 1982 166 1894. RU 1982 2184 art. 118 lett. a]
+
+837.02
+
+OADI
+
 1984. I giorni di sospensione, che l’assicurato compie solo dopo l’entrata in vigore
 della LADI, vengono computati nel numero massimo di indennità giornaliere
 secondo l’articolo 27 LADI.
@@ -5033,40 +5066,24 @@ Entrata in vigore
 76 capoversi 1 lettera c e 2.
 2 L’articolo 76 capoversi 1 lettera c e 2 entra in vigore il 1° gennaio 1985.
 
-336
-337
-338
-339
-
-72
-
-RS 173.110
-Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-RU 1986 507
-[RU 1977 208, 1982 166 1894. RU 1982 2184 art. 118 lett. a]
-
-OADI
-
-837.02
-
-Disposizione finale della modificazione del 25 aprile 1985340
+Disposizione finale della modificazione del 25 aprile 1985342
 La presente modificazione è applicabile a tutti i casi che, al momento dell’entrata in
 vigore delle nuove disposizioni, non sono ancora passati in giudicato.
 
-Disposizione finale della modificazione del 6 novembre 1996341
-1 Gli articoli 18-23, 25, 26 e 42 nella vigente versione342 sono applicabili sino alla
+Disposizione finale della modificazione del 6 novembre 1996343
+1 Gli articoli 18-23, 25, 26 e 42 nella vigente versione344 sono applicabili sino alla
 
 data in cui il Cantone delega tali compiti ai servizi competenti in virtù del nuovo
 diritto, ma al più tardi sino al 31 dicembre 1997.
 2 L’articolo 30 capoverso 2 primo periodo concernente il rinvio al capoverso 1
 
-lettera c della LADI nella versione della modifica del 23 giugno 1995343 entra in
+lettera c della LADI nella versione della modifica del 23 giugno 1995345 entra in
 vigore conformemente al capoverso 1 della presente disposizione transitoria.
 
-340
-341
 342
 343
+344
+345
 
 RU 1985 648
 RU 1996 3071
@@ -5079,9 +5096,9 @@ RU 1996 273
 
 Assicurazione contro la disoccupazione
 
-Allegato344
+Allegato346
 
-344
+346
 
 74
 

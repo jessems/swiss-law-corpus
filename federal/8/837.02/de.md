@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20040101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung [AVIV])
-vom 31. August 1983 (Stand am 22. Dezember 2003)
+vom 31. August 1983 (Stand am 6. April 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über
@@ -2472,7 +2472,7 @@ die nicht voraussehbar waren, eingeführt werden muss.
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295).
 Eingefügt durch Ziff. I der V vom 25. Juni 1997 (AS 1997 1547). Fassung gemäss Ziff. I
-der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 bis 31. März 2004 (AS 2003 1756).
+der V vom 24. März 2004, in Kraft bis 30. Juni 2004 (AS 2004 1715).
 
 837.02
 
@@ -4960,13 +4960,22 @@ Beschwerde an den Bundesrat
 
 Soweit die Verwaltungsgerichtsbeschwerde nach Artikel 129 des Bundesrechtspflegegesetzes335 unzulässig ist, können Beschwerdeentscheide letzter kantonaler Instanzen und des EVD sowie Verfügungen der Aufsichtskommission mit Beschwerde
 an den Bundesrat angefochten werden.
+Art. 129a336
+
+Verhältnis zum europäischen Recht
+(Art. 121 AVIG)
+
+Mitgliedstaaten der Europäischen Gemeinschaft im Sinne von Artikel 14 Absatz 3
+AVIG sowie Artikel 11 Absatz 5, 20a, 25a, 33 Absatz 3 Buchstabe a und 37 Absatz 5 dieser Verordnung sind diejenigen Mitgliedstaaten der Europäischen Gemeinschaft, für die das in Artikel 121 Buchstabe a AVIG erwähnte Abkommen vom
+21. Juni 1999337 zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit gilt.
 
 Fünfter Titel: Schlussbestimmungen
-Art. 130336
+Art. 130338
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. Februar 1986337 über die Verwaltungskostenbeschwerden
+Die Verordnung vom 25. Februar 1986339 über die Verwaltungskostenbeschwerden
 der Arbeitslosenkassen wird aufgehoben
 Art. 131
 
@@ -4977,7 +4986,7 @@ Art. 131
 rige Recht.
 2 Leistungen, die ein Versicherter aufgrund der Übergangsordnung (BB vom 8. Okt.
 
-1976338 über die Einführung der obligatorischen Arbeitslosenversicherung) bezogen
+1976340 über die Einführung der obligatorischen Arbeitslosenversicherung) bezogen
 hat, werden auf Höchstansprüche nach neuem Recht nicht angerechnet.
 3 Einstellungstage
 
@@ -4986,6 +4995,29 @@ wurden und beim Inkrafttreten des AVIG noch nicht bestanden sind, verfallen am
 30. Juni 1984. Einstellungstage, die der Versicherte erst nach dem Inkrafttreten des
 AVIG besteht, werden auf die Höchstzahl der Taggelder nach Artikel 27 AVIG
 angerechnet.
+
+335
+336
+337
+338
+339
+340
+
+74
+
+SR 173.110
+Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. Mai 2004
+(AS 2004 1715).
+SR 0.142.112.681
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+3097).
+[AS 1986 507]
+[AS 1977 208, 1982 166 1894. AS 1982 2184 Art. 118 Bst. a]
+
+837.02
+
+Verordnung
+
 Art. 132
 
 Inkrafttreten
@@ -4995,38 +5027,23 @@ Inkrafttreten
 am 1. Januar 1984 in Kraft.
 2 Artikel 76 Absätze 1 Buchstabe c und 2 tritt am 1. Januar 1985 in Kraft.
 
-335
-336
-
-SR 173.110
-Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-3097).
-337 [AS 1986 507]
-338 [AS 1977 208, 1982 166 1894. AS 1982 2184 Art. 118 Bst. a]
-
-74
-
-Verordnung
-
-837.02
-
-Schlussbestimmung der Änderung vom 25. April 1985339
+Schlussbestimmung der Änderung vom 25. April 1985341
 Diese Änderung gilt für alle bei Inkrafttreten nicht rechtskräftig entschiedenen Fälle.
 
-Schlussbestimmungen der Änderung vom 6. November 1996340
+Schlussbestimmungen der Änderung vom 6. November 1996342
 1 In den Fällen, in denen ein Kanton die Aufgaben nach dieser Verordnung noch
 
-nicht der nach neuem Recht zuständigen Amtsstelle übertragen hat, bleiben die Artikel 18–23, 25, 26, und 42 in der bisher geltenden Fassung341 anwendbar, längstens
+nicht der nach neuem Recht zuständigen Amtsstelle übertragen hat, bleiben die Artikel 18–23, 25, 26, und 42 in der bisher geltenden Fassung343 anwendbar, längstens
 jedoch bis zum 31. Dezember 1997.
 2 Artikel 30 Absatz 2 erster Satz betreffend Hinweis auf Absatz 1 Buchstabe c des
 
-AVIG in der Fassung der Änderung vom 23. Juni 1995342 tritt nach Massgabe von
+AVIG in der Fassung der Änderung vom 23. Juni 1995344 tritt nach Massgabe von
 Absatz 1 der vorliegenden Übergangsbestimmung in Kraft.
 
-339
-340
 341
 342
+343
+344
 
 AS 1985 648
 AS 1996 3071
@@ -5039,10 +5056,10 @@ AS 1996 273
 
 Arbeitslosenversicherung
 
-Anhang343
+Anhang345
 (Art. 99)
 
-343
+345
 
 76
 
