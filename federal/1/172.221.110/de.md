@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/52"
 title: "Verordnung vom 30. November 2001 über die Überführung des beamtenrechtlichen Besoldungssystems in das Lohnsystem nach der Bundespersonalverordnung und über die Versicherung des Lohnes (Lohnüberführungsverordnung, LÜV)"
 short: "LÜV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/52/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-52-20020101-de-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/52/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-52-20030601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Verordnung
 in das Lohnsystem nach der Bundespersonalverordnung und
 über die Versicherung des Lohnes
 (Lohnüberführungsverordnung, LÜV)
-vom 30. November 2001 (Stand am 19. Februar 2002)
+vom 30. November 2001 (Stand am 4. Februar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 Absatz 3 des Beamtengesetzes vom 30. Juni 19271 (BtG)
@@ -48,7 +48,8 @@ a.
 
 der Bundesverwaltung nach Artikel 2 Absätze 1 und 2 des Regierungs- und
 Verwaltungsorganisationsgesetzes vom 21. März 19974 (RVOG) und der
-dezentralisierten Verwaltungseinheiten nach Artikel 2 Absatz 3 RVOG, soweit sie dem Geltungsbereich der BPV unterliegen;
+dezentralisierten Verwaltungseinheiten nach Artikel 2 Absatz 3 RVOG,
+soweit sie dem Geltungsbereich der BPV unterliegen;
 
 b.
 
@@ -106,30 +107,7 @@ im Anhang 1 aufgeführten Elemente des beamtenrechtlichen Besoldungssystems werd
 
 im Anhang 1 nicht aufgeführten Elemente des beamtenrechtlichen Besoldungssystems bestehen nach dem 1. Januar 2002 nicht mehr, sofern das neue Recht
 nicht ausdrücklich etwas anderes vorsieht.
-Art. 3
-
-Versicherte Löhne und Zulagen zum Lohn
-
-Versichert sind:
-a.
-
-Löhne und Zulagen zum Lohn nach Anhang 2;
-
-b.
-
-Besoldungen und wiederkehrende Vergütungen, die vor dem 1. Januar 2002
-versichert waren;
-
-c.
-
-Lohnteile und Zulagen zum Lohn, die von den Departementen, gestützt auf
-die Artikel 114–116 BPV11 oder andere Rechtsgrundlagen, als versichert erklärt werden;
-
-d.
-
-nach dem 1. Januar 2002 ausgerichtete Sonderzulagen nach Artikel 48 BPV,
-die von den Departementen im Einvernehmen mit dem EFD als versichert
-erklärt werden.
+Art. 311
 
 Art. 4
 
@@ -145,7 +123,9 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 SR 173.110
 SR 172.220.111.3
-SR 172.220.111.3
+Aufgehoben durch Art. 8 der V vom 18. Dez. 2002 über die Versicherung der
+Angestellten der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA
+(SR 172.222.020).
 
 172.221.110
 
@@ -211,14 +191,14 @@ Betreuungszulage
 
 g.
 
-Vergütung für Sonntags-,
 Vergütung für Sonntags- und Nachtdienst
-Nachtarbeit und Pikettdienst
 (Art. 44 Abs. 1 Bst. d) und Pikettdienst
-(Art. 45)
 (Art. 5 der Verordnung vom 4. November
-199113 über den Pikettdienst in der allgemeinen
-Bundesverwaltung)
+199113 über den Pikettdienst in der allgemeinen Bundesverwaltung)
+
+Vergütung für Sonntags-,
+Nachtarbeit und Pikettdienst
+(Art. 45)
 
 h.
 
@@ -264,16 +244,17 @@ Rechtsgrundlage angegeben wird.
 
 172.221.110
 
-Bundespersonal
-
 Beamtenrechtliches Besoldungssystem
+
+Bundespersonal
 
 Neues Lohnsystem nach BPV
 
 k.
 
 Spontanprämie
-(Art. 44 Abs. 1bis BtG, Art. 54f Abs. 2 Beamtenordnung 114)
+(Art. 44 Abs. 1bis BtG, Art. 54f Abs. 2
+Beamtenordnung 114)
 
 Einsatzprämie
 (Art. 47 Abs. 2)
@@ -312,7 +293,9 @@ p.
 
 Besoldungsgarantie nach den Artikeln 9
 und 10 der Verordnung vom 18. Oktober
-199515 über Personalmassnahmen bei Umstrukturierungen in der allgemeinen Bundesverwaltung
+199515 über Personalmassnahmen bei
+Umstrukturierungen in der allgemeinen
+Bundesverwaltung
 
 Funktionsbewertung
 (Art. 52 Abs. 7)
@@ -336,10 +319,11 @@ Mehrarbeit und Überzeit
 14
 
 [AS 1959 1103, 1962 279 1229, 1964 595, 1968 111 1655, 1971 70, 1973 133, 1974 1,
-1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091, 1987
-941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642, 1992 3,
-1993 820 Anhang 1 1565 art. 13 Abs. 1 2812, 1994 2 269 364, 1995 3 3867 Anhang 8
-5067, 1997 230 2999, 1998 726, 1999 577, 2000 419 Anhang 1 2953, 2001 Anhang I 2]
+1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091,
+1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642,
+1992 3, 1993 820 Anhang 1 1565 art. 13 Abs. 1 2812, 1994 2 269 364, 1995 3 3867
+Anhang 8 5067, 1997 230 2999, 1998 726, 1999 577, 2000 419 Anhang 1 2953,
+2001 Anhang I 2]
 [AS 1995 5111, 1997 2779, 1998 1866, 1999 704. AS 2001 2197 Anhang I 5]
 
 15
@@ -349,101 +333,17 @@ Mehrarbeit und Überzeit
 Sozialplan
 (Art. 104 Abs. 5)
 
-172.221.110
-
 Lohnüberführungsverordnung
 
-Anhang 2
-(Art. 3)
+172.221.110
 
-Versicherte Löhne und Zulagen zum Lohn
-Beamtenrechtliches Besoldungssystem
-
-Neues Lohnsystem nach BPV
-
-a.
-
-Besoldung16
-(Art. 36)
-
-Lohn
-(Art. 36)
-
-b.
-
-Vor dem 1. Januar 2002 verfügte wiederkehrende Gewinnungs- und Erhaltungszulagen
-(Art. 36 Abs. 3)
-
-Sonderzulage
-(Art. 48)
-
-c.
-
-Ortszuschlag
-(Art. 37)
-
-Ortszuschlag
-(Art. 43)
-
-d.
-
-Ordentliche Besoldungserhöhung
-(Art. 40)
-
-Lohnentwicklung
-(Art. 39)
-
-e.
-
-Ausserordentliche Besoldungserhöhung
-(Art. 41)
-
-Lohnentwicklung
-(Art. 39)
-
-f.
-
-Vor dem 1. Januar 2002 verfügte versicherte
-wiederkehrende Vergütung für ausserordentliche Dienstleistungen
-(Art. 44 Abs. 1 Bst. f)
-
-Sonderzulage
-(Art. 48)
-
-g.
-
-Teuerungsausgleich
-(Art. 44 Abs. 3)
-
-Teuerungsausgleich
-(Art. 44)
-
-h.
-
-Besoldungsgarantie
-(Art. 45 Abs. 4)
-
-Lohn
-(Art. 36)
-
-i.
-
-Besoldungsgarantie
-(Art. 10 der Verordnung vom 18. Oktober
-199517 über Personalmassnahmen bei Umstrukturierungen in der allgemeinen Bundesverwaltung
-
-Funktionsbewertung
-(Art. 52 Abs. 7)
+Anhang 216
 
 16
-17
 
-Sozialplan
-(Art. 104 Abs. 5)
-
-Artikelbezeichnung nach dem BtG (SR 172.221.10), sofern nicht eine andere
-Rechtsgrundlage angegeben wird.
-[AS 1995 5111, 1997 2779, 1998 1866, 1999 704, 2001 2197 Anhang I 5]
+Aufgehoben durch Art. 8 der V vom 18. Dez. 2002 über die Versicherung der
+Angestellten der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA
+(SR 172.222.020).
 
 5
 
