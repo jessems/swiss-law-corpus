@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS)"
 short: "VVA-VBS"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS1
 510.301.1
 
 (VVA-VBS)
-vom 12. Dezember 1995 (Stand am 27. Juli 2004)
+vom 12. Dezember 1995 (Stand am 28. Dezember 2004)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 171 der Verordnung vom 29. November 19952
@@ -59,8 +59,8 @@ ganzen Erlass berücksichtigt.
 2
 SR 510.301
 3
-Aufgehoben durch Ziff. I der V des VBS vom 28. Okt. 2003, mit Wirkung seit 1. Jan.
-2004 (AS 2003 4059).
+Aufgehoben durch Ziff. I der V des VBS vom 28. Okt. 2003, mit Wirkung seit
+1. Jan. 2004 (AS 2003 4059).
 4
 Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999 (AS 2000 67).
 
@@ -75,7 +75,8 @@ Kirchliche Mitarbeiter
 (Art. 59 und 103 VVA)
 
 Kirchliche Mitarbeiter, die nicht Feldprediger sind, sowie Organisten und Sigristen
-(Mesmer, Sakristane, Kirchendiener, Küster) werden bei besonderen Militärgottesdiensten zu den ortsüblichen Ansätzen zu Lasten der Dienstkasse entschädigt. Zusätzlich erhalten sie die Transportauslagen (Billett 1. Klasse) zurückerstattet.
+(Mesmer, Sakristane, Kirchendiener, Küster) werden bei besonderen Militärgottesdiensten zu den ortsüblichen Ansätzen zu Lasten der Dienstkasse entschädigt.
+Zusätzlich erhalten sie die Transportauslagen (Billett 1. Klasse) zurückerstattet.
 
 2a. Kapitel:5 Soldzulage
 (Art. 40 VVA)
@@ -149,15 +150,12 @@ Bei Truppenverpflegung beträgt die Serviceentschädigung (Bedienung, Gedeck,
 Tischwäsche und kleine Zutaten) an die Kantiniers je Offizier oder höheren Unteroffizier, inklusive Mehrwertsteuer zum Normalsatz, maximal 8 Franken pro Tag.
 Art. 68
 
-Verpflegung an Angestellte der Bundesverwaltung
+Verpflegung der Angestellten der Bundesverwaltung
 (Art. 71 Abs. 1 Bst. b VVA)
 
-1 Für die vom Truppenhaushalt bezogene Verpflegung haben Angestellte der Bun-
-
-desverwaltung und Berufsmilitär, ausgenommen Zeitmilitär, 50 Franken je Tagesportion zu bezahlen (Frühstück 10 Fr., Mittag- und Nachtessen je 20 Fr.). Pro bezogene Zwischenverpflegung bezahlen sie 10 Franken.
-2 Für das Zeitmilitär beträgt der Beitrag höchstens 60 % des Ansatzes nach Absatz 1.
-
-Die Logistikbasis der Armee legt ihn im Einzelfall fest.
+Für die bei Nachweis eines dienstlichen Interesses vom Truppenhaushalt bezogene
+Verpflegung haben Angestellte der Bundesverwaltung, mit Einschluss der Berufsund Zeitmilitärs nach Artikel 47 des Militärgesetzes vom 3. Februar 19959, pro
+Frühstück 7 Franken und pro Mittag- und Nachtessen 10 Franken zu bezahlen.
 Art. 7
 
 Verpflegungszubereitung
@@ -179,19 +177,20 @@ pro Person und Verpflegungstag (bis 20 Personen):
 Ab 21 Personen jedoch höchstens pro Tag:
 (Frühstück Fr. 24.–, Mittag- und Nachtessen je Fr. 48.–)
 
-120.–.9
+120.–10
 
-2 In besonderen Fällen kann das Bundesamt für Betriebe des Heeres die Ansätze an-
+2 In besonderen Fällen kann das Bundesamt für Betriebe des Heeres die Ansätze
 
-gemessen erhöhen.
+angemessen erhöhen.
 
 7
 8
 9
+10
 
 Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999 (AS 2000 67).
-Fassung gemäss Ziff. I der V des VBS vom 28. Okt. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4059).
+Fassung gemäss Ziff. I der V des VBS vom 20. Dez. 2004 (AS 2004 5295).
+SR 510.10
 Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2978).
 
@@ -206,8 +205,7 @@ Organisation und Verwaltung
 Art. 8
 
 Strohberechtigung
-
-(Art. 42 Abs. 2 des BB vom 30. März 1949 über die Verwaltung der Armee - BVA10)
+(Art. 42 Abs. 2 des BB vom 30. März 1949 über die Verwaltung der Armee - BVA11)
 
 1 Die Truppe hat Anrecht auf folgende Mengen Stroh:
 
@@ -252,11 +250,11 @@ Strohberechtigung bei Biwaks
 1 Für das Biwak wird der Truppe normalerweise die gleiche Strohmenge abgegeben
 
 wie für das Kantonnement.
-2 Das Stroh geht zu 100 Prozent zu Lasten des Bundes; die Truppe hat es nach Ge-
+2 Das Stroh geht zu 100 Prozent zu Lasten des Bundes; die Truppe hat es nach
 
-brauch bestmöglich zu verwerten. Der Erlös ist in der Dienstkasse zu verbuchen.
+Gebrauch bestmöglich zu verwerten. Der Erlös ist in der Dienstkasse zu verbuchen.
 
-10
+11
 
 4
 
@@ -293,7 +291,7 @@ für Bereitstellung, Übernahme und Übergabe der Anlage,
 sofern keine Stundenentschädigung nach Buchstabe b
 gefordert wird
 
-b.11
+b.12
 
 Stundenentschädigung
 für die Aufsicht während des Schiessens auf elektrischen
@@ -321,11 +319,11 @@ pro Schuss
 
 2 Der Zeiger- und Sicherungsdienst hat durch die Truppe selbst zu erfolgen.
 
-4. Abschnitt:12 ...
+4. Abschnitt:13 ...
 Art. 13
 
-11
 12
+13
 
 Fassung gemäss Ziff. I der V des VBS vom 21. Okt. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2623).
@@ -337,7 +335,7 @@ Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
 
 Organisation und Verwaltung
 
-5. Kapitel:13 ...
+5. Kapitel:14 ...
 Art. 14
 
 6. Kapitel: Sanitätsdienst
@@ -349,7 +347,7 @@ Inkonvenienzentschädigung
 1 Für die Inkonvenienzen beim Einsatz von Angehörigen der Sanitätstruppen in
 
 Zivilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
-a.14 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch den Führungsstab der Armee angeordnet bzw. bewilligt
+a.15 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch den Führungsstab der Armee angeordnet bzw. bewilligt
 wird;
 b.
 
@@ -360,7 +358,7 @@ Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
 
 gung der verschiedenen Arbeitsräume, Abgabe, Reinigung und Instandstellung der
 Spitalwäsche und sonstige Nebenauslagen sowie in der Regel die Haftpflichtversicherung inbegriffen.
-Art. 1615
+Art. 1616
 
 Gästebeitrag
 (Art. 128 VVA)
@@ -380,9 +378,9 @@ Stallstroh
 Schlachtvieh.
 2 Für den Entlassungs- bzw. Schlachttag besteht kein Anspruch auf eine Strohration.
 
-13
 14
 15
+16
 
 6
 
@@ -434,14 +432,14 @@ Für die ausserdienstliche Tätigkeit mit den Militärhunden wird den Militärhu
 von 200 Franken ausgerichtet.
 
 8. Kapitel: Fahrzeuge
-Art. 2316
+Art. 2317
 
 Kilometerentschädigung
 (Art. 145 VVA)
 
 Die Entschädigung für die dienstliche Verwendung ziviler Fahrzeuge beträgt unabhängig vom Hubraum je dienstlich gefahrenen Kilometer:
 
-16
+17
 
 a.
 
@@ -511,14 +509,14 @@ Fr.
 2 Die Benützung von Hochdruckschmieranlagen sowie von Abdampfgeräten darf
 
 von der Truppe nicht entschädigt werden.
-Art. 2517
+Art. 2518
 
 9. Kapitel: Schlussbestimmungen
 Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 15. August 198618 über die Verwaltung der Armee
+Die Verordnung des EMD vom 15. August 198619 über die Verwaltung der Armee
 wird aufgehoben.
 Art. 27
 
@@ -526,8 +524,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-17
 18
+19
 
 8
 
