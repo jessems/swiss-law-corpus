@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000101-de-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 21. Dezember 1999)
+vom 26. Oktober 1995 (Stand am 28. März 2000)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf Artikel 3 der Verordnung vom 18. Oktober 1995 1 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten,
+gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten,
 verordnet:
 
 Art. 12
@@ -32,16 +32,16 @@ Ansatz je 100 kg
 Eigengewicht
 Fr.
 
-ex 0401. 1010/1090
+ex 0401.1010/1090
 ex
 2010/2090
 3020
 
-019.—
-027.40 a
-239.80 a
+016.70
+027.40a
+240.—a
 
-ex 0402. 1000
+ex 0402.1000
 ex
 2111/2119
 ex
@@ -53,14 +53,14 @@ ex
 ex
 9110/9910
 
-324.20
-395.70
-387.40 b
-707.80
-137.—
-134.10 b
+307.—
+387.90
+375.90b
+596.60
+134.30
+130.10b
 
-ex 0405. 1011/1019
+ex 0405.1011/1019
 ex
 1091/1099
 ex
@@ -70,7 +70,7 @@ ex
 31.50
 31.50
 
-0408. 1110/1190
+0408.1110/1190
 1910/1990
 9110/9190
 ex
@@ -89,21 +89,21 @@ Ansatz je 100 kg
 Eigengewicht
 Fr.
 
-1101. 0029
+1101.0029
 
-118.—
+116.50
 
-1102. 1029
+1102.1029
 
-118.—
+116.50
 
-1103. 1199
+1103.1199
 1919
 
-118.—
-118.—
+116.50
+116.50
 
-ex 1104. 1919
+ex 1104.1919
 ex
 2919
 ex
@@ -111,12 +111,12 @@ ex
 ex
 3089
 
-118.—
-118.—
-101.60 c
-066.80 d
+116.50
+116.50
+93.50c
+058.50d
 
-1701. 1100
+1701.1100
 1200
 9999
 
@@ -124,12 +124,12 @@ ex
 040.40
 040.20
 
-1702. 1100/1900
+1702.1100/1900
 1100/1900
 2010
 
 014.65
-15.95 e
+15.95e
 18.89
 
 ex
@@ -138,8 +138,8 @@ AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 28. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS
-1999 3133).
+Fassung gemäss Ziff. I der V des EFD vom 1. März 2000, in Kraft seit 1. April 2000 (AS
+2000 760).
 
 1
 
@@ -147,7 +147,7 @@ Fassung gemäss Ziff. I der V des EFD vom 28. Okt. 1999, in Kraft seit 1. Jan. 2
 
 Zolltarifnummer
 
-1702. 2020
+1702.2020
 3029
 3032
 3038
@@ -159,7 +159,6 @@ Zolltarifnummer
 6010
 6021
 a
-
 b
 c
 d
@@ -200,7 +199,7 @@ Ansatz je 100 kg
 Eigengewicht
 Fr.
 
-1702. 6028
+1702.6028
 9019
 9029
 9031
@@ -214,7 +213,7 @@ Fr.
 27.01
 11.—
 
-1703. 1010
+1703.1010
 1090
 9010
 9099
