@@ -4,15 +4,15 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20030101-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 910.181
 Verordnung des EVD
 über die biologische Landwirtschaft
-vom 22. September 1997 (Stand am 24. Dezember 2002)
+vom 22. September 1997 (Stand am 1. Juli 2003)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 11 Absatz 2, 18 Buchstaben b, c und d, 23 und 24a
@@ -776,6 +776,7 @@ Calciumcarbonat natürlichen Ursprungs (z. B. Kreide, Mergel, Kalksteinmehl, Alg
 usw.)
 Calcium- und Magnesiumcarbonat
 (z. B. Magnesiumkalk, Magnesiumkalksteinmehl, Dolomit usw.)
+Industriekalk aus der Zuckerproduktion (Ricokalk)*
 
 19
 
@@ -792,11 +793,21 @@ Febr. 2001 (SR 916.171.1) bleiben vorbehalten.
 
 910.181
 
+Landwirtschaft
+
 Bezeichnung
 
-Industriekalk aus der Zuckerproduktion (Ricokalk)*
+Beschreibung; Anforderungen an die Zusammensetzung;
+Verwendungsvorschriften
+
 Magnesiumsulfat (z. B. Kieserit)*
 Calciumchloridlösung*
+
+Ausschliesslich natürlichen Ursprungs.
+Blattbehandlung bei nachgewiesenem
+Calciummangel.
+Ausschliesslich natürlichen Ursprungs.
+
 Calciumsulfat (Gips)
 Elementarer Schwefel*
 Natriumchlorid*
@@ -805,15 +816,6 @@ Aufbereitete Tonmineralien
 Gesteinsmehle (z. B. Quarzmehl,
 Basaltmehl, Tonerdemehl usw.)
 
-Landwirtschaft
-
-Beschreibung; Anforderungen an die Zusammensetzung;
-Verwendungsvorschriften
-
-Ausschliesslich natürlichen Ursprungs.
-Blattbehandlung bei nachgewiesenem
-Calciummangel.
-Ausschliesslich natürlichen Ursprungs.
 Ausschliesslich Steinsalz.
 
 2.2. Erzeugnisse organischen oder organisch-mineralischen Ursprungs
@@ -845,6 +847,7 @@ Substrat von Champignonkulturen
 Das Ausgangssubstrat darf nur aus den
 nach dieser Liste zulässigen Stoffen bestehen und muss kompostiert werden.
 Exkremente von Würmern (Wurmkompost) und Insekten
+Guano*
 
 14
 
@@ -854,8 +857,13 @@ Biologische Landwirtschaft – V des EVD
 
 Bezeichnung
 
-Guano*
+Beschreibung; Anforderungen an die Zusammensetzung;
+Verwendungsvorschriften
+
 Kompostierte oder fermentierte Mischungen aus pflanzlichem Material*
+
+Mischungen aus pflanzlichem Material,
+kompostiert oder aus anaerober Fermentation bei der Biogasproduktion entstanden.
 
 Folgende Produkte oder Nebenprodukte tierischen Ursprungs*:
 – Blutmehl***
@@ -881,11 +889,7 @@ Produkte und Nebenprodukte pflanzlichen Ursprungs wie z. B.:
 Schlempe und Schlempeextrakt
 Algen und Algenerzeugnisse*
 
-Beschreibung; Anforderungen an die Zusammensetzung;
-Verwendungsvorschriften
-
-Mischungen aus pflanzlichem Material,
-kompostiert oder aus anaerober Fermentation bei der Biogasproduktion entstanden.
+Rindenkompost
 
 Maximale Konzentration in mg/kg Trockensubstanz von Chrom (VI): 0**
 
@@ -904,28 +908,24 @@ Extraktion mit Wasser oder
 sauren und/oder alkalischen
 wässrigen Lösungen; oder
 
-c.
-
-Fermentation.
-
+c. Fermentation.
+Von Holz, das nicht chemisch behandelt
+wurde.
+Von Holz, das nicht chemisch behandelt
+wurde.
 15
 
 910.181
 
-Bezeichnung
-
-Rindenkompost
-Holzasche
-
 Landwirtschaft
+
+Bezeichnung
 
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
-Von Holz, das nicht chemisch behandelt
-wurde.
-Von Holz, das nicht chemisch behandelt
-wurde.
+Holzasche
+
 Von Holz, das nicht chemisch behandelt
 wurde.
 
@@ -959,11 +959,17 @@ dieselben Substrate aus Biobetrieben
 nicht verfügbar sind und sofern der
 Bedarf von der Zertifizierungsstelle
 anerkannt ist:
+Stallmist
+Gemisch aus tierischen Exkrementen und
+pflanzlichem Material (Einstreu). Tierarten müssen angegeben werden.
+Tierarten müssen angegeben werden.
+Getrockneter Stallmist und
+getrockneter Geflügelmist
 16
 
 Biologische Landwirtschaft – V des EVD
 
-Stallmist
+Bezeichnung
 
 4.3
 4.4
@@ -972,20 +978,17 @@ Stallmist
 
 910.181
 
-Gemisch aus tierischen Exkrementen und
-pflanzlichem Material (Einstreu). Tierarten müssen angegeben werden.
-Tierarten müssen angegeben werden.
+Beschreibung; Anforderungen an die Zusammensetzung;
+Verwendungsvorschriften
 
-Getrockneter Stallmist und
-getrockneter Geflügelmist
 Kompost aus tierischen Exkrementen, Tierarten müssen angegeben werden.
 einschliesslich Geflügelmist und
 kompostierter Stallmist
 Flüssige tierische Exkremente
 Verwendung nach kontrollierter Fer(Gülle, Jauche)
 mentation und/oder geeigneter Verdünnung.
-Aus Biobetrieben.
-Weitere Erzeugnisse landwirtschaftlichen Ursprungs (z.B. Stroh)
+Weitere Erzeugnisse landwirtAus Biobetrieben.
+schaftlichen Ursprungs (z.B. Stroh)
 Torf, Holz
 Nicht chemisch behandelt.
 Erzeugnisse mineralischen Ursprungs Gemäss Ziffer 2.1 dieses Anhangs.
@@ -1498,7 +1501,7 @@ Agropecuarios Orgánicos SRL» (Argencert);
 
 4.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2003.
+Befristung der Aufnahme: Bis zum 31. Dezember 2003.
 
 Australien
 
@@ -1523,15 +1526,14 @@ Agriculture, Fisheries and Forestry)
 
 Fassung gemäss Ziff. I Abs. 3 der V des EVD vom 14. Dez. 2000 (AS 2001 252).
 Bereinigt gemäss Ziff. I der V des EVD vom 13. März 2001 (AS 2001 1322), Ziff. II
-der V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov. 2001 (AS 2002 228) und
-Ziff. II Abs. 2 der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4292).
+der V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov. 2001 (AS 2002 228),
+Ziff. II Abs. 2 der V des EVD vom 25. Nov. 2002 (AS 2002 4292) und Ziff. I der V des
+EVD vom 18. Juni 2003 (AS 2003 1854).
 
 25
 
 910.181
 
-–
 –
 –
 –
@@ -1543,38 +1545,37 @@ Landwirtschaft
 
 Bio-dynamic Research Institute (BDRI)
 Biological Farmers of Australia (BFA)
-Organic Vignerons Association of Australia Inc. (OVAA)
 Organic Herb Growers of Australia Inc. (OHGA)
 Organic Food Chain Pty Ltd (OFC)
 National Association of Sustainable Agriculture, Australia (NASAA)
 
-Befristung der Aufnahme: Bis zum 30. Juni 2003.
+Befristung der Aufnahme: Bis zum 30. Juni 2008.
 
-Israel
+Costa Rica
 1.
 
-Produkte:
-a. Pflanzliche Erzeugnisse im Sinne von Artikel 1 Absatz 1 Buchstabe a
-der Bio-Verordnung vom 22. September 1997;
-b. Verarbeitete, für den menschlichen Verzehr bestimmte, pflanzliche
-Agrarerzeugnisse und Erzeugnisse, die im wesentlichen solche Bestandteile enthalten, im Sinne von Artikel 1 Absatz 1 Buchstabe b der
-Bio-Verordnung vom 22. September 1997.
+Produkte: Pflanzliche Erzeugnisse sowie Lebensmittel, die im wesentlichen
+solche Erzeugnisse enthalten nach Artikel 1 der Bio-Verordnung vom
+22. September 1997.
 
 2.
 
-Herkunft: Die Erzeugnisse nach Ziffer 1 Buchstabe a und die aus biologischer Landwirtschaft stammenden Bestandteile der Lebensmittel nach Ziffer 1 Buchstabe b, die im wesentlichen solche Erzeugnisse enthalten, müssen
-in Israel erzeugt worden sein.
+Herkunft: Die pflanzlichen Erzeugnisse und die aus der biologischen Landwirtschaft stammenden Bestandteile der Lebensmittel, die im wesentlichen
+solche Erzeugnisse enthalten, müssen in Costa Rica angebaut worden sein.
 
 3.
 
-Zertifizierungsstelle: «Ministry of Agriculture and Rural Development»,
-Plant Protection and Inspection Services (PPIS).
+Zertifizierungsstellen:
+– Eco-LOGICA
+– BCS Öko-Garantie
 
 4.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2003.
+Befristung der Aufnahme: Bis zum 30. Juni 2006.
 
 EU-Mitgliedstaaten
+
+24
 
 26
 
@@ -1593,17 +1594,18 @@ Herkunft: Die Erzeugnisse unter Punkt 1 Buchstabe a und die aus ökologischem La
 Buchstabe b müssen in der EU erzeugt oder in die EU eingeführt worden
 sein:
 a. aus der Schweiz; oder
+b. aus einem nach Artikel 11 Absatz 1 der Verordnung (EWG) Nr.
+2092/9124 anerkannten Drittland, sofern diese Anerkennung für das betreffende Erzeugnis gilt; oder
+
+Zu beziehen bei der Schweiz. Zentrale für Handelsförderung OSEC,
+Stampfenbachstr. 85, 8006 Zürich.
 
 Biologische Landwirtschaft – V des EVD
-
-b.
 
 c.
 
 910.181
 
-aus einem nach Artikel 11 Absatz 1 der Verordnung (EWG) Nr.
-2092/9124 anerkannten Drittland, sofern diese Anerkennung für das betreffende Erzeugnis gilt; oder
 aus einem Drittland, sofern ein EU-Mitgliedstaat nach Artikel 11 Absatz 6 der Verordnung (EWG) Nr. 2092/91 anerkannt hat, dass das betreffende Erzeugnis in diesem Land unter den Bedingungen produziert
 und kontrolliert wurde, die der Verordnung Nr. 2092/91 gleichwertig
 sind.
@@ -1618,9 +1620,6 @@ Nach Artikel 15 der Verordnung (EWG) Nr. 2092/91 vorgesehene Kontrollstellen ode
 Befristung der Aufnahme: Bis zum 31. Dezember 2003.
 
 Neuseeland
-
-24
-
 1.
 
 Produkte:
@@ -1653,15 +1652,6 @@ Kontrollbescheinigungserteilende Stelle: New Zealand Ministry of Agriculture and
 
 Befristung der Aufnahme: 31. Dezember 2003.
 
-Zu beziehen bei der Schweiz. Zentrale für Handelsförderung OSEC,
-Stampfenbachstr. 85, 8006 Zürich.
-
-27
-
-910.181
-
-Landwirtschaft
-
 Tschechische Republik
 1.
 
@@ -1672,8 +1662,14 @@ solche Erzeugnisse enthalten nach Artikel 1 der Bio-Verordnung vom
 2.
 
 Herkunft: Die pflanzlichen Erzeugnisse und die aus der biologischen Landwirtschaft stammenden Bestandteile der Lebensmittel, die im wesentlichen
-solche Erzeugnisse enthalten, müssen in der Tschechischen Republik angebaut worden sein.
 
+27
+
+910.181
+
+Landwirtschaft
+
+solche Erzeugnisse enthalten, müssen in der Tschechischen Republik angebaut worden sein.
 3.
 
 Zertifizierungsstellen:
@@ -1682,7 +1678,7 @@ Zertifizierungsstellen:
 
 4.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2003.
+Befristung der Aufnahme: Bis zum 30. Juni 2008.
 
 Ungarn
 
@@ -1706,14 +1702,12 @@ b. aus einem nach diesem Anhang anerkannten Drittland.
 
 3.
 
-Zertifizierungsstellen:
-– Biokontroll Hungária Koezhaesnú Társaság, Biokontroll Hungaria
-KHT
-– Skal (Büro in Ungarn).
+Zertifizierungsstelle:
+Biokontroll Hungaria Koezhaesnu Tarsasag (Biokontroll Hungaria KHT).
 
 4.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2003.
+Befristung der Aufnahme: Bis zum 30. Juni 2008.
 
 Biologische Landwirtschaft – V des EVD
 

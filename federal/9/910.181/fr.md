@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20030101-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 24 décembre 2002)
+du 22 septembre 1997 (Etat le 1er juillet 2003)
 
 Le Département fédéral de l’économie1,
 vu les art. 11, al. 2, 18, let. b, c et d, 23 et 24a de l’ordonnance du 22 septembre
@@ -59,17 +59,17 @@ Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 2
 RS 910.18
 3
-Nouvelle teneur selon le ch. I de l'O du DFE du 25 nov. 2002, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFE du 25 nov. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4292).
 4
 Introduit par le ch. I de l’O du DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur
 depuis le 1er janv. 2002 (RO 2002 228).
 5
-Nouvelle teneur selon le ch. I de l'O du DFE du 25 nov. 2002, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFE du 25 nov. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4292).
 6
-Nouvelle expression selon le ch. I de l’O du DFE du 13 mars 2001 (RO 2001 1322). Il a
-été tenu compte de cette modification dans tout le présent texte.
+Nouvelle expression selon le ch. I de l’O du DFE du 13 mars 2001 (RO 2001 1322).
+Il a été tenu compte de cette modification dans tout le présent texte.
 
 1
 
@@ -419,9 +419,8 @@ l’autorité ou l’organisme de certification de l’exportateur dans le pays
 d’origine pour les importations effectuées selon l’art. 24 de l’ordonnance sur
 l’agriculture biologique.
 
-2 L’autorité ou l’organisme de certification visé à lal. 1 doit, avant de délivrer le cer-
+2 L’autorité ou l’organisme de certification visé à l'al. 1 doit, avant de délivrer le certificat de contrôle:
 
-tificat de contrôle:
 a.
 
 avoir vérifié tous les documents de contrôle pertinents ainsi que les documents de transport et papiers commerciaux relatifs au produit considéré;
@@ -1536,7 +1535,7 @@ Agropecuarios Orgánicos SRL» (Argencert);
 
 4.
 
-Admission valable jusqu’au 30 juin 2003.
+Admission valable jusqu’au 31 décembre 2003.
 
 Australie
 
@@ -1554,20 +1553,20 @@ des produits végétaux doivent avoir été produits en Australie.
 
 3.
 
-Organes de certification:
+Organismes de certification:
 – Australian Quarantine and Inspection Service (AQIS) (Department of
 Agriculture, Fisheries and Forestry)
 
-Nouvelle teneur selon le ch. I, al. 3 de l’O du DFE du 14 déc. 2000 (RO 2001 252). Mise
-à jour selon le ch. I de l’O du DFE du 13 mars 2001 (RO 2001 1322), le ch. II de l’O du
-DFE, en accord avec le DFI, du 7 nov. 2001 (RO 2002 228) et le ch. II al. 2 de l'O du
-DFE du 25 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4292).
+Nouvelle teneur selon le ch. I al. 3 de l’O du DFE du 14 déc. 2000 (RO 2001 252).
+Mise à jour selon le ch. I de l’O du DFE du 13 mars 2001 (RO 2001 1322), le ch. II
+de l’O du DFE, en accord avec le DFI, du 7 nov. 2001 (RO 2002 228), le ch. II al. 2 de
+l’O du DFE du 25 nov. 2002 (RO 2002 4292) et le ch. I de l'O du DFE du 18 juin 2003
+(RO 2003 1854).
 
 25
 
 910.181
 
-–
 –
 –
 –
@@ -1579,14 +1578,41 @@ Agriculture
 
 Bio-dynamic Research Institute (BDRI)
 Biological Farmers of Australia (BFA)
-Organic Vignerons Association of Australia Inc. (OVAA)
 Organic Herb Growers of Australia Inc. (OHGA)
 Organic Food Chain Pty Ltd (OFC)
 National Association of Sustainable Agriculture, Australia (NASAA)
 
-Admission valable jusqu’au 30 juin 2003.
+Admission valable jusqu’au 30 juin 2008.
+
+Costa Rica
+1.
+
+Produits: les produits végétaux ainsi que les denrées alimentaires qui
+contiennent pour l’essentiel lesdits produits selon l’art. 1 de l’ordonnance du
+22 septembre 1997 sur l’agriculture biologique.
+
+2.
+
+Provenance: les produits végétaux ainsi que les composants, issus de
+l’agriculture biologique, des denrées alimentaires qui contiennent pour
+l’essentiel des produits végétaux doivent avoir été produits au Costa Rica.
+
+3.
+
+Organismes de certification:
+– Eco-LOGICA
+– BCS Öko-Garantie.
+
+4.
+
+Admission valable jusqu’au 30 juin 2006.
 
 Etats membres de l’UE
+
+25
+
+26
+
 1.
 
 Produits:
@@ -1609,9 +1635,15 @@ no 2092/9125, dans la mesure où cette reconnaissance est applicable au
 produit concerné; ou
 c. d’un pays tiers, dans la mesure où un pays membre de l’UE a reconnu,
 en vertu de l’art. 11, al. 6, du règlement (CEE) no 2092/91, que dans le
+
+Peut être obtenu à l’OSEC, Stampfenbachstrasse 85, 8006 Zurich
+
+Agriculture biologique - O du DFE
+
+910.181
+
 pays tiers en question, le produit concerné a été obtenu et contrôlé dans
 des conditions équivalant à celles du règlement no 2092/91.
-
 3.
 
 Organes de certification: services ou autorités de contrôle prévus à l’art. 15
@@ -1624,23 +1656,13 @@ Admission valable jusqu’au 31 décembre 2003.
 Hongrie
 1.
 
-25
-
-26
-
 Produits:
 a. produits végétaux au sens de l’art. 1, al. 1, let. a, de l’ordonnance sur
 l’agriculture biologique;
 b. produits agricoles végétaux, transformés et destinés à l’alimentation
 humaine ainsi que produits contenant pour l’essentiel ces composants,
-
-Peut être obtenu à l’OSEC, Stampfenbachstrasse 85, 8006 Zurich
-
-Agriculture biologique - O du DFE
-
-910.181
-
 au sens de l’art. 1, al. 1, let. b, de l’ordonnance sur l’agriculture biologique.
+
 2.
 
 Provenance: les produits visés au ch. 1, let. a, et les composants, issus d’un
@@ -1652,38 +1674,12 @@ b. d’un pays reconnu selon cette annexe.
 
 3.
 
-Organismes de certification:
-– Biokontroll Hungária Koezhaesnú Társaság, Biokontroll Hungaria
-KHT
-– Skal (bureau en Hongrie).
+Organisme de certification:
+Biokontroll Hungaria Koezhaesnu Tarsasag (Biokontroll Hungaria KHT).
 
 4.
 
-Admission valable jusqu’au 30 juin 2003.
-
-Israël
-1.
-
-Produits:
-a. produits végétaux au sens de l’art. 1, al. 1, let. a, de l’ordonnance sur
-l’agriculture biologique;
-b. produits agricoles végétaux, transformés et destinés à l’alimentation
-humaine ainsi que produits contenant pour l’essentiel ces composants,
-au sens de l’art. 1, al. 1, let. b, de l’ordonnance sur l’agriculture biologique.
-
-2.
-
-Provenance: les produits visés au ch. 1, let. a, et les composants, issus d’un
-mode de production écologique, des denrées alimentaires visées au ch. 1,
-let. b, contenant pour l’essentiel ces produits, doivent provenir d’Israël.
-
-3.
-
-Organisme de certification: «Ministry of Agriculture and Rural Development», Plant Protection and Inspection Services (PPIS).
-
-4.
-
-Admission valable jusqu’au 30 juin 2003.
+Admission valable jusqu’au 30 juin 2008.
 
 Nouvelle-Zélande
 1.
@@ -1696,20 +1692,24 @@ porter une indication concernant la conversion à l’agriculture biologique;
 b. produits agricoles d’origine végétale ou animale, transformés et destinés à l’alimentation humaine, au sens de l’art. 1, al. 1, let. b, de
 l’ordonnance sur l’agriculture biologique du 22 septembre 1997, à
 l’exception des produits d’origine animale qui portent ou sont destinés
+à porter une indication concernant la conversion à l’agriculture biologique et produits issus de leur transformation.
+
+2.
+
+Provenance: les produits visés au ch. 1, let. a, et les ingrédients biologiques
+des produits visés au ch. 1, let. b, doivent avoir été produits en NouvelleZélande ou importés en Nouvelle-Zélande.
 
 27
 
 910.181
 
+a.
+b.
+
 Agriculture
 
-à porter une indication concernant la conversion à l’agriculture biologique et produits issus de leur transformation.
-2.
-
-Provenance: les produits visés au ch. 1, let. a, et les ingrédients biologiques
-des produits visés au ch. 1, let. b, doivent avoir été produits en NouvelleZélande ou importés en Nouvelle-Zélande.
-a. de Suisse, ou
-b. d’un pays tiers reconnu en vertu de la présente annexe.
+de Suisse, ou
+d’un pays tiers reconnu en vertu de la présente annexe.
 
 3.
 
@@ -1747,11 +1747,11 @@ Organismes de certification:
 
 4.
 
-Admission valable jusqu’au 30 juin 2003.
-
-Agriculture biologique - O du DFE
+Admission valable jusqu’au 30 juin 2008.
 
 910.181
+
+Agriculture biologique - O du DFE
 
 Annexe 526
 (art. 4a, al. 1)
@@ -1812,8 +1812,8 @@ a. un tiers au moins de la surface (accessible) doit être en dur et ne peut
 donc être constituée de caillebotis ou de grilles. Elle doit être couverte
 de suffisamment de litière;
 
-Introduite par le ch. II de l’O du DFE du 23 août 2000, en vigueur depuis le 1er janv.
-2001 (RO 2000 2508).
+Introduite par le ch. II de l’O du DFE du 23 août 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2508).
 RS 910.132.5
 
 29
@@ -2021,7 +2021,7 @@ ni grilles. La surface de sol à trous ou à fentes ou de sol présentant d’au
 32
 
 Introduite par le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Nouvelle teneur
-selon le ch. II al. 1 de l'O du DFE du 25 nov. 2002, en vigueur depuis le 1er janv. 2003
+selon le ch. II al. 1 de l’O du DFE du 25 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4292).
 RS 910.132.5
 
@@ -2062,7 +2062,7 @@ naturel
 
 Pas de produits à base d’OGM
 
-Définition selon l'ordonnance du
+Définition selon l’ordonnance du
 1er mars 1995 sur les denrées alimentaires (ODAl)32
 
 112
@@ -2096,9 +2096,9 @@ pour volailles.
 
 Cf. restrictions sous ch. 34
 
-Introduite par le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Mise à jour selon
-le ch. II de l’O du DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur depuis le 1er
-janv. 2002 (RO 2002 228).
+Introduite par le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Mise à jour
+selon le ch. II de l’O du DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur depuis
+le 1er janv. 2002 (RO 2002 228).
 RS 916.307.1
 RS 817.02
 
@@ -2445,8 +2445,8 @@ les produits à base de iode pour la désinfection des trayons
 les produits détergents et désinfectants destinés aux installations de traite
 énumérés dans la liste pertinente de la Station fédérale de recherches laitières34.
 
-Introduite par le ch. II de l’O du DFE du 23 août 2000, en vigueur depuis le 1er janv.
-2001 (RO 2000 2508).
+Introduite par le ch. II de l’O du DFE du 23 août 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2508).
 A commander à la Station fédérale de recherches laitières, Schwarzenburgstrasse 161,
 3003 Liebefeld-Bern
 
@@ -2511,7 +2511,7 @@ Timbre de l’autorité ou de l’organisme chargés de délivrer le certificat
 
 35
 
-Introduite par le ch. II al. 3 de l'O du DFE du 25 nov. 2002, en vigueur depuis le
+Introduite par le ch. II al. 3 de l’O du DFE du 25 nov. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4292).
 
 39
