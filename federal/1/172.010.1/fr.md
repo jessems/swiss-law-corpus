@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000701-fr-pdf-a.pdf"
+version: "2000-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -152,8 +152,7 @@ les offices et leurs subdivisions;
 e.
 
 les commissions à pouvoir décisionnel (à l’exclusion des commissions de recours visées aux art. 71a à 71d de la LF sur la procédure administrative2 et
-par l’O du 3 fév. 1993 concernant l’organisation et la procédure des
-commissions fédérales de recours et d’arbitrage3), ainsi que d’autres unités
+par l’O du 3 fév. 1993 concernant l’organisation et la procédure des commissions fédérales de recours et d’arbitrage3), ainsi que d’autres unités
 rattachées administrativement;
 
 f.
@@ -840,8 +839,10 @@ Entrée en vigueur
 
 Art. 35
 1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er janvier
+
 1999.
 2 Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai
+
 1999 sur l’organisation de la chancellerie fédérale14.
 
 13
@@ -892,8 +893,9 @@ de la communication (RS 172.217.1), le ch. II 5 de l'annexe à l'O du 17 nov. 19
 l'organisation du Département fédéral de justice et police (RS 172.213.1), l'art. 18 al. 3 de
 l'O du 13 déc. 1999 sur l'organisation du Département fédéral de la défense, de la
 protection de la population et des sports (RS 172.214.1), l'art. 19 de l'O du 23 fév. 2000
-sur la météorologie et la climatologie (RS 429.11) et le ch. II de l'O du 28 juin 2000
-(RO 2000 1849).
+sur la météorologie et la climatologie (RS 429.11), le ch. II de l'O du 28 juin 2000
+(RO 2000 1849) et l'art. 19 ch. 3 de l'O du 28 juin 2000 sur l’organisation du
+Département fédéral de l’intérieur, en vigueur depuis le 1er août 2000 (RS 172.212.1).
 
 Organisation du gouvernement et de l’administration. Ordonnance
 
@@ -989,6 +991,10 @@ Gruppe für Wissenschaft und Forschung
 Groupement de la science et de la recherche
 Aggruppamento per la scienza e la ricerca
 Gruppa per scienza e perscrutaziun
+Staatssekretariat
+Secrétariat d’Etat
+Segreteria di Stato
+Secretariat da stadi
 Bundesamt für Bildung und Wissenschaft
 Office fédéral de l’éducation et de la science
 Ufficio federale dell’educazione e della scienza
@@ -1069,7 +1075,6 @@ Eidgenössisches Institut für Geistiges Eigentum
 Institut fédéral de la Propriété Intellectuelle
 Istituto federale della proprietà intellettuale
 Institut federal da proprietad intellectuala
-Bundesanwaltschaft
 
 18
 
@@ -1077,6 +1082,7 @@ Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
+Bundesanwaltschaft
 Ministère public de la Confédération
 Ministero pubblico della Confederazione
 Procura publica federala
@@ -1116,16 +1122,17 @@ Untergruppe Personelles der Armee des Generalstabes
 Groupe du personnel de l’armée de l’état-major général
 Gruppo del personale dell’esercito di stato maggiore generale
 Gruppa dal persunal da l'armada dal stab general
-Untergruppe Nachrichtendienst des Generalstabes
-Groupe des renseignements de l’état-major général
-Gruppo servizio informazioni di Stato maggiore generale
-Gruppa d'infurmaziun dal stab general
+
 19
 
 172.010.1
 
 Organisation de l'administration fédérale
 
+Untergruppe Nachrichtendienst des Generalstabes
+Groupe des renseignements de l’état-major général
+Gruppo servizio informazioni di Stato maggiore generale
+Gruppa d'infurmaziun dal stab general
 Untergruppe Operationen des Generalstabes
 Groupe des opérations de l’état-major général
 Gruppo operazioni di Stato maggiore generale
@@ -1162,10 +1169,6 @@ Untergruppe Ausbildungsführung des Heeres
 Groupe de la direction de l’instruction des Forces terrestres
 Gruppo della condotta dell’istruzione delle Forze terrestri
 Gruppa da direcziun da l'instrucziun da truppas terrestras
-Bundesamt für Betriebe des Heeres
-Office fédéral des exploitations des Forces terrestres
-Ufficio federale delle intendenze delle Forze terrestri
-Uffizi federal per manaschis da truppas terrestras
 
 20
 
@@ -1173,6 +1176,10 @@ Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
+Bundesamt für Betriebe des Heeres
+Office fédéral des exploitations des Forces terrestres
+Ufficio federale delle intendenze delle Forze terrestri
+Uffizi federal per manaschis da truppas terrestras
 Kommando Festungswachtkorps
 Commandement du Corps des gardes-fortifications
 Comando del Corpo della guardia delle fortificazioni
@@ -1180,7 +1187,7 @@ Commando dal corp da guardiafortezzas
 Untergruppe Lehrpersonal des Heeres
 Groupe du personnel enseignant des Forces terrestres
 Gruppo del personale insegnante delle Forze terrestri
-Gruppa dal persunal d’instrucziun da truppas terrestras
+Gruppa dal persunal d'instrucziun da truppas terrestras
 Kommando Armee-Ausbildungszentrum Luzern
 Commandement du Centre d’instruction de l’armée à Lucerne
 Comando del Centro d’istruzione dell’esercito di Lucerna
