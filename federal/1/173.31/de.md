@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Verordnung vom 3. Februar 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20030101-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Rekurs- und Schiedskommissionen
 
 173.31
 
-vom 3. Februar 1993 (Stand am 24. Dezember 2002)
+vom 3. Februar 1993 (Stand am 22. Juli 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 71a–71c des Verwaltungsverfahrensgesetzes (VwVG)1,
@@ -37,17 +37,12 @@ Zusammensetzung
 
 destens fünf weiteren Richtern zusammen. Der Bundesrat wählt eine höhere Anzahl
 von Richtern, wenn es die Geschäftslast einer Kommission dauernd erfordert.
-2 Vorbehalten bleiben Bestimmungen, die eine höhere Anzahl von Richtern vor-
-
-schreiben.
+2 Vorbehalten bleiben Bestimmungen, die eine höhere Anzahl von Richtern vorschreiben.
 3 Die Richter üben ihr Amt voll- oder nebenamtlich aus.
 4 Steigt die Geschäftslast einer Kommission vorübergehend an, ohne dass sie sich
-
 ordnungsgemäss bewältigen lässt, so kann der Bundesrat für die Dauer der Überlastung eine Anzahl ausserordentlicher Richter auf eine entsprechende beschränkte
 Amtsdauer wählen.
-5 Der Vizepräsident vertritt den Präsidenten in richterlichen und administrativen Prä-
-
-sidialgeschäften.
+5 Der Vizepräsident vertritt den Präsidenten in richterlichen und administrativen Präsidialgeschäften.
 
 AS 1993 879
 1
@@ -89,6 +84,7 @@ des Bundesrechts.
 Richter des Bundesgerichts und des Eidgenössischen Versicherungsgerichts sowie Personen im Dienste ihrer Gerichtsverwaltung dürfen keiner
 Kommission angehören, die als Vorinstanz entscheidet. Für die Zugehörigkeit zu
 einer anderen Kommission brauchen sie die Ermächtigung des vorgesetzten Gerichtes.
+
 3 Personen im Dienste einer kantonalen Behörde dürfen keiner Kommission ange-
 
 hören, die im Geschäftsbereich dieser Behörde zuständig ist.
@@ -155,9 +151,7 @@ Rechtsstellung
 Richter kann gewählt werden, wer in einer oder mehreren
 Kommissionen dauernd beschäftigt wird und durchschnittlich mindestens die Hälfte
 der wöchentlichen Arbeitszeit erbringt.
-2 Das Arbeitsverhältnis der vollamtlichen Richter richtet sich nach dem Bundesper-
-
-sonalgesetz vom 24. März 2000 (BPG)4 und den Ausführungsbestimmungen. Artikel 4 Absatz 3 BPG über das auf Mitarbeitergesprächen aufbauende Beurteilungssystem und die leistungsgerechte Entlöhnung ist nicht anwendbar.5
+2 Das Arbeitsverhältnis der vollamtlichen Richter richtet sich nach dem Bundespersonalgesetz vom 24. März 2000 (BPG)4 und den Ausführungsbestimmungen. Artikel 4 Absatz 3 BPG über das auf Mitarbeitergesprächen aufbauende Beurteilungssystem und die leistungsgerechte Entlöhnung ist nicht anwendbar.5
 3 Die Amtsdauer der nebenamtlichen Richter richtet sich, unter Vorbehalt von Arti-
 
 kel 2 Absatz 4, nach der Verordnung vom 2. März 19776 über ausserparlamentarische Kommissionen, Behörden und Vertretungen des Bundes, ihre Entschädigung
@@ -197,8 +191,9 @@ die sie in der Besetzung mit drei oder fünf Richtern erledigen, in Kammern mit 
 personeller Zusammensetzung und, je nach Art oder Umfang der Geschäftslast, mit
 spezialisiertem Geschäftsbereich.
 2 Der Bundesrat entscheidet über die Gliederung der Kommissionen.
-3 Der Präsident der Kommission kann einen Richter im Einzelfall verpflichten, Aushilfe in einer Kammer zu leisten, der er nicht angehört.
+3 Der Präsident der Kommission kann einen Richter im Einzelfall verpflichten, Aus-
 
+hilfe in einer Kammer zu leisten, der er nicht angehört.
 Art. 10
 
 Einzelrichter
@@ -296,10 +291,9 @@ Information
 insbesondere Entscheide von grundsätzlicher Bedeutung in der «Verwaltungspraxis
 der Bundesbehörden» oder, im Einvernehmen mit der Bundeskanzlei, in anderen
 amtlichen oder ausseramtlichen Organen, die der Information über die Verwaltungsrechtspflege dienen.
-2 Die Namen von Personen, die als Parteien aufgetreten sind und ausschliesslich pri-
-
-vate Interessen wahrgenommen haben, sowie Daten, die einen Rückschluss auf die
+2 Die Namen von Personen, die als Parteien aufgetreten sind und ausschliesslich private Interessen wahrgenommen haben, sowie Daten, die einen Rückschluss auf die
 Identität dieser Personen erlauben, dürfen nur mit deren Zustimmung bekanntgegeben werden.
+
 Art. 14
 
 Koordination
@@ -358,7 +352,9 @@ Administrative Leitung und Aufsicht
 1 Die administrative Leitung der Kommissionen obliegt deren Präsidenten. Diese
 
 steht unter der Aufsicht des Bundesrates und der Oberaufsicht der Bundesversammlung (Art. 71c Abs. 6 VwVG, Art. 85 Ziff. 11 der Bundesverfassung12).
-2 Die Aufhebung oder Änderung richterlicher Entscheide im Rahmen der administrativen Aufsicht über die Kommissionen ist unzulässig.
+2 Die Aufhebung oder Änderung richterlicher Entscheide im Rahmen der adminis-
+
+trativen Aufsicht über die Kommissionen ist unzulässig.
 3 Soweit für Wahlen und administrative Geschäfte der Bundesrat zuständig ist, stellt
 
 ihm das Departement Antrag.
@@ -536,7 +532,6 @@ beteiligt waren.
 4. Abschnitt: Inkrafttreten
 Art. 29
 1 Die organisatorischen Bestimmungen dieser Verordnung treten am 1. März 1993 in
-
 Kraft, soweit deren Vollzug dem Bundesrat und den Departementen obliegt. Der
 Bundesrat und die Departemente vollziehen die Bestimmungen mit Wirkung auf den
 1. Januar 1994, für die ETH-Rekurskommission und für die Eidgenössische Datenschutzkommission auf den 1. Juli 1993.18
@@ -579,7 +574,6 @@ Rekurskommission für die Unfallversicherung
 Rekurskommission für Heilmittel
 Eidgenössisches Justiz- und Polizeidepartement
 Rekurskommission für geistiges Eigentum
-Rekurskommission für die Aufsicht über die Privatversicherung
 Rekurskommission für Spielbanken
 Rekurskommission für Adoptionsvermittlung
 Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
@@ -596,8 +590,9 @@ vom 6. Okt. 1997 (AS 1997 2823), vom 19. Dez. 1997 (AS 1998 665), Art. 28 Ziff. 
 Eisenbahn-Netzzugangsverordnung vom 25. Nov. 1998 (SR 742.122), Ziff. I der V vom
 31. Mai 1999 (AS 1999 3497), Ziff. II der V vom 22. Nov. 2000 (AS 2000 2847),
 Ziff. I der V vom 24. Okt. 2001 (AS 2001 2747), Ziff. II 1 der V vom 17. Okt. 2001
-(AS 2001 3294), Ziff. I der V vom 11. Sept. 2002 (AS 2002 3635) und Art. 25 der V vom
-29. Nov. 2002 über die Adoptionsvermittlung, in Kraft seit 1. Jan. 2003 (SR 211.221.36).
+(AS 2001 3294), Ziff. I der V vom 11. Sept. 2002 (AS 2002 3635), Art. 25 der V vom
+29. Nov. 2002 über die Adoptionsvermittlung (SR 211.221.36) und Ziff. II 3 der V vom
+25. Juni 2003 (AS 2003 2122).
 
 Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen
 
@@ -610,6 +605,7 @@ Zollrekurskommission
 Alkoholrekurskommission
 Rekurskommission für das öffentliche Beschaffungswesen
 Rekurskommission für die Staatshaftung
+Rekurskommission für die Aufsicht über die Privatversicherung
 Eidgenössisches Volkswirtschaftsdepartement
 Rekurskommission EVD
 Rekurskommission für Wettbewerbsfragen

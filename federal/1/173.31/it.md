@@ -4,16 +4,18 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordinanza del 3 febbraio 1993 concernente l'organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20030101-it-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20030701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-173.31
 Ordinanza
 concernente l’organizzazione e la procedura
 delle commissioni federali di ricorso e di arbitrato
-del 3 febbraio 1993 (Stato 24 dicembre 2002)
+
+173.31
+
+del 3 febbraio 1993 (Stato 22 luglio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 71a–71c della legge federale sulla procedura amministrativa1 (PA);
@@ -39,12 +41,10 @@ l’onere lavorativo di una commissione lo richieda durevolmente.
 2 Sono salve le disposizioni che prescrivono un numero di giudici più elevato.
 3 I giudici esercitano la loro funzione a tempo pieno o a tempo parziale.
 4 In caso di aumento, non rimediabile con i mezzi ordinari, dell’onere lavorativo di
-
 una commissione, il Consiglio federale può nominare, per un periodo amministrativo
 limitato corrispondente alla durata del sovraccarico, un certo numero di giudici
 straordinari a tempo parziale.
 5 Il vicepresidente supplisce il presidente negli affari giudiziari e amministrativi di
-
 competenza della presidenza.
 
 RU 1993 878
@@ -69,20 +69,22 @@ diritto di voto in materia federale, che goda di una reputazione irreprensibile 
 sia stato dichiarato interdetto o incapace ad esercitare una carica pubblica. I professori di università svizzere che non sono cittadini svizzeri sono eleggibili a giudice a
 tempo parziale, ma non a presidente di una commissione o di una camera.
 2 I presidenti delle commissioni o delle camere e i giudici a tempo pieno devono
-essere giuristi. Gli altri giudici devono essere giuristi o competenti nel campo di attività della commissione alla quale appartengono.
 
+essere giuristi. Gli altri giudici devono essere giuristi o competenti nel campo di attività della commissione alla quale appartengono.
 Art. 4
 
 Incompatibilità
 
-1 La funzione di giudice di una commissione è incompatibile con un rapporto di ser-
+1 La funzione di giudice di una commissione è incompatibile con un rapporto di
 
-vizio retto dal diritto federale.
-2 I giudici supplenti e il personale amministrativo del Tribunale federale e del Tribunale federale delle assicurazioni non possono far parte di una commissione che delibera in prima istanza. Possono far parte di un’altra commissione solo con il consenso
+servizio retto dal diritto federale.
+2 I giudici supplenti e il personale amministrativo del Tribunale federale e del Tribu-
+
+nale federale delle assicurazioni non possono far parte di una commissione che delibera in prima istanza. Possono far parte di un’altra commissione solo con il consenso
 del tribunale al quale appartengono.
-3 Le persone al servizio di una autorità cantonale non possono far parte di una com-
+3 Le persone al servizio di una autorità cantonale non possono far parte di una
 
-missione competente nel campo d’attività di dette autorità.
+commissione competente nel campo d’attività di dette autorità.
 4 I giudici non possono svolgere attività suscettibili di pregiudicare l’adempimento
 
 della loro funzione, l’indipendenza o la reputazione della commissione. Per svolgere
@@ -102,9 +104,9 @@ Appartenenza a più commissioni
 1 Un giudice può far parte di più commissioni nello stesso tempo, a condizione che
 
 egli soddisfi i requisiti di eleggibilità per ognuna di esse.
-2 A questa condizione, un giudice può far parte di più commissioni in qualità di pre-
+2 A questa condizione, un giudice può far parte di più commissioni in qualità di
 
-sidente o vicepresidente.
+presidente o vicepresidente.
 3 Ove possibile, è nominato un presidente comune per le commissioni aventi un
 
 campo d’attività affine, in particolare in materia di assicurazioni sociali e di contribuzioni.
@@ -124,15 +126,11 @@ Nomina
 delle commissioni e delle loro camere, su proposta del dipartimento competente
 secondo l’allegato 1.
 2 Il Consiglio federale provvede a una composizione equilibrata delle commissioni,
-
 in modo che siano equamente rappresentate le cerchie competenti nel campo di attività della commissione, le diversità linguistiche e regionali del Paese, come pure i
 due sessi.
 3 Il dipartimento consulta la commissione prima di proporre la nomina di giudici
-
 supplenti o straordinari.
-4 Il dipartimento pubblica nel Foglio federale cognome, nome, professione e domici-
-
-lio dei giudici eletti per la prima volta e, nell’Annuario federale, l’elenco completo
+4 Il dipartimento pubblica nel Foglio federale cognome, nome, professione e domicilio dei giudici eletti per la prima volta e, nell’Annuario federale, l’elenco completo
 dei membri delle commissioni e delle camere.
 5 Dalla pubblicazione deve risultare la qualità di presidente o vice presidente di una
 
@@ -145,7 +143,6 @@ Statuto
 
 più commissioni, dedicandovi in media almeno la metà del tempo di lavoro settimanale.
 2 Il rapporto di lavoro dei giudici a tempo pieno è retto dalla legge del 24 marzo
-
 20003 sul personale federale (LPers) e dalle disposizioni d’esecuzione. L’articolo 4
 capoverso 3 LPers concernente il sistema di valutazione fondato su colloqui con il
 collaboratore e la retribuzione corrispondente alla prestazione non è applicabile.4
@@ -180,9 +177,11 @@ extraparlamentari (RS 172.311).
 Autorità giudiziarie federali
 
 4 Se un giudice a tempo pieno si dimette e viene nominato giudice a tempo parziale,
-la durata della carica a tempo pieno non è computata sul nuovo periodo amministrativo.
-5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni concernenti il rapporto di servizio dei giudici.
 
+la durata della carica a tempo pieno non è computata sul nuovo periodo amministrativo.
+5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni
+
+concernenti il rapporto di servizio dei giudici.
 Art. 9
 
 Camere
@@ -192,9 +191,9 @@ Camere
 esse sbrigano nella composizione di tre o cinque giudici, in camere con membri fissi,
 specializzate, secondo la natura e il carico di lavoro, in un campo di attività.
 2 Il Consiglio federale decide la composizione delle commissioni.
-3 Il presidente della commissione può, di volta in volta, obbligare un giudice a fun-
+3 Il presidente della commissione può, di volta in volta, obbligare un giudice a
 
-gere in seno a una camera della quale non fa parte.
+fungere in seno a una camera della quale non fa parte.
 Art. 10
 
 Giudice unico
@@ -233,7 +232,9 @@ federale quale autorità di nomina.
 2 Per le commissioni con presidenti comuni sono istituite segreterie comuni.
 3 Le segreterie comprendono segretari giuristi e altre categorie di personale.
 4 Il rapporto di lavoro del personale delle segreterie è retto dalla LPers7 e dalle
-disposizioni di esecuzione.8 Se il numero dei ricorsi trattati in un anno da una commissione in una lingua ufficiale non giustifica l’assunzione di personale per una frazione determinata del tempo di lavoro settimanale, il Dipartimento può, per la lingua
+disposizioni di esecuzione.8 Se il numero dei ricorsi trattati in un anno da una
+commissione in una lingua ufficiale non giustifica l’assunzione di personale per una
+frazione determinata del tempo di lavoro settimanale, il Dipartimento può, per la
 7
 8
 
@@ -248,8 +249,8 @@ Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
-interessata, indennizzare secondo le necessità un segretario giurista nonché altre persone della segreteria, nella misura in cui non sia possibile riunire la segreteria con
-quella di un’altra commissione.9
+lingua interessata, indennizzare secondo le necessità un segretario giurista nonché
+altre persone della segreteria, nella misura in cui non sia possibile riunire la segreteria con quella di un’altra commissione.9
 Art. 12
 
 Segretari giuristi
@@ -269,10 +270,10 @@ c.
 gestione della documentazione, informazione dei giudici e trascrizione redazionale delle decisioni destinate alla pubblicazione.
 
 2 Nella fase istruttoria i giudici istruttori possono far capo ai segretari giuristi.
-3 I segretari giuristi hanno voto consultivo nelle deliberazioni di cui tengono il pro-
-
-cesso verbale.
-4 I segretari giuristi non possono far parte contemporaneamente di un’unità amministrativa della Confederazione la cui attività riguardi il campo di azione della commissione. È applicabile per analogia l’articolo 4 capoverso 4.
+3 I segretari giuristi hanno voto consultivo nelle deliberazioni di cui tengono il
+processo verbale.
+4 I segretari giuristi non possono far parte contemporaneamente di un’unità amministrativa della Confederazione la cui attività riguardi il campo di azione della
+commissione. È applicabile per analogia l’articolo 4 capoverso 4.
 
 Art. 13
 
@@ -282,11 +283,11 @@ Informazione
 
 particolare le decisioni di importanza fondamentale nella «Giurisprudenza delle
 autorità amministrative della Confederazione» oppure, d’intesa con la Cancelleria
-federale, su altri organi ufficiali e non ufficiali, che divulgano informazioni sulla giurisdizione amministrativa.
-2 I nomi delle persone che sono comparse come parti e hanno patrocinato esclusiva-
-
-mente interessi privati, nonché le indicazioni che consentono di identificare queste
+federale, su altri organi ufficiali e non ufficiali, che divulgano informazioni sulla
+giurisdizione amministrativa.
+2 I nomi delle persone che sono comparse come parti e hanno patrocinato esclusivamente interessi privati, nonché le indicazioni che consentono di identificare queste
 persone, possono essere divulgati soltanto con il loro consenso.
+
 Art. 14
 
 Coordinazione
@@ -297,7 +298,6 @@ giurisprudenza seguita da un’altra camera della stessa commissione, il preside
 detta commissione procede conformemente alle disposizioni applicabili al Tribunale
 federale (art. 16 OG).
 2 I presidenti delle commissioni procedono periodicamente, sotto la direzione del
-
 presidente più anziano, a scambi di opinioni sulle questioni d’interesse comune.
 
 9
@@ -320,7 +320,9 @@ Sede
 1 La sede di una commissione è designata dal Consiglio federale, su proposta del
 
 dipartimento.
-2 La sede è considerata come luogo di servizio per i giudici a tempo pieno e il personale delle segreterie. Di regola, essa è anche luogo di seduta.
+2 La sede è considerata come luogo di servizio per i giudici a tempo pieno e il perso-
+
+nale delle segreterie. Di regola, essa è anche luogo di seduta.
 3 La sede è indicata nell’Annuario federale.
 
 Art. 16
@@ -345,11 +347,15 @@ Art. 18
 
 Direzione e sorveglianza amministrativa
 
-1 La direzione amministrativa delle commissioni incombe ai loro presidenti. Il presi-
+1 La
 
-dente sottostà alla sorveglianza del Consiglio federale e all’alta sorveglianza dell’Assemblea federale (art. 71c cpv. 6 PA, art. 85 n. 11 della Costituzione federale11).
-2 L’abrogazione o la modificazione di decisioni giudiziarie è inammissibile nel quadro della sorveglianza amministrativa sulle commissioni.
+direzione amministrativa delle commissioni incombe ai loro presidenti. Il
+presidente sottostà alla sorveglianza del Consiglio federale e all’alta sorveglianza
+dell’Assemblea federale (art. 71c cpv. 6 PA, art. 85 n. 11 della Costituzione federale11).
+2 L’abrogazione o la modificazione di decisioni giudiziarie è inammissibile nel
+quadro della sorveglianza amministrativa sulle commissioni.
 3 Il dipartimento sottopone al Consiglio federale proposte per le nomine e gli affari
+
 amministrativi di competenza di quest’ultimo.
 
 Sezione 3: Procedura
@@ -359,9 +365,9 @@ Prescrizioni particolari per le commissioni di arbitrato
 
 1 Se le commissioni deliberano in prima istanza come commissioni di arbitrato, il
 
-ricorso è sostituito dall’azione, il ricorrente dall’attore e l’istanza inferiore dal convenuto.
-2 Nella procedura davanti alle commissioni di arbitrato sono ammessi l’intervento
-accessorio, il cumulo di azioni, il litisconsorzio e la domanda riconvenzionale; in
+ricorso è sostituito dall’azione, il ricorrente dall’attore e l’istanza inferiore dal
+convenuto.
+
 10
 11
 
@@ -374,17 +380,18 @@ Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
+2 Nella procedura davanti alle commissioni di arbitrato sono ammessi l’intervento
+accessorio, il cumulo di azioni, il litisconsorzio e la domanda riconvenzionale; in
 questo caso le commissioni procedono conformemente agli articoli 15, 24, 26 e 31
 della legge di procedura civile federale12.
-3 Gli atti scritti devono essere presentati in numero di copie sufficienti per la com-
-
-missione e ogni controparte.
+3 Gli atti scritti devono essere presentati in numero di copie sufficienti per la
+commissione e ogni controparte.
 4 Per il resto, le disposizioni legislative sulla procedura amministrativa sono valide
-
 per le commissioni di arbitrato (art. 7–43 PA); le disposizioni relative alla procedura
 di ricorso, che possono essere applicate per analogia in un procedimento giudiziario
 in prima istanza, valgono anche per le commissioni di arbitrato, in particolare gli
 articoli 51 capoversi 2 e 3, 52, 56, 57, 60 e 63–71 PA.
+
 Art. 20
 
 Apertura della procedura
@@ -394,7 +401,6 @@ Apertura della procedura
 vimento del ricorso e, qualora la commissione sia suddivisa in camere, designando la
 camera competente.
 2 Se il presidente della commissione o della camera reputa che il ricorso non sia di
-
 primo acchito inammissibile, invita l’istanza inferiore e le controparti a presentare le
 loro osservazioni (art. 57 cpv. 1 PA). Se l’istanza inferiore ha eseguito una procedura di appianamento delle divergenze in base all’articolo 62b della legge del
 21 marzo 199713 sull’organizzazione del Governo e dell’Amministrazione, il presidente invita le autorità specializzate che hanno partecipato alla procedura a presentare le loro osservazioni.14
@@ -402,14 +408,13 @@ loro osservazioni (art. 57 cpv. 1 PA). Se l’istanza inferiore ha eseguito una 
 
 competente (art. 8 cpv. 1 PA).
 4 Se la competenza della commissione è contestata, la decisione in merito spetta alla
-
 commissione (art. 9 PA).
-5 Se un ricorso, normalmente ammissibile, non soddisfa i requisiti della rappresen-
-
-tanza delle parti, del contenuto o della forma, il presidente, prima o dopo aver raccolto le osservazioni, prende le decisioni incidentali necessarie al miglioramento
+5 Se un ricorso, normalmente ammissibile, non soddisfa i requisiti della rappresentanza delle parti, del contenuto o della forma, il presidente, prima o dopo aver
+raccolto le osservazioni, prende le decisioni incidentali necessarie al miglioramento
 (art. 11, 11a e 51–53 PA); egli decide in merito ai provvedimenti d’urgenza,
 all’anticipo sulle spese e al patrocinio gratuito (art. 45 cpv. 2 lett. g e h, 55, 56, 63
 cpv. 4, 65 cpv. 1 e 2 PA).
+
 Art. 21
 
 Composizione richiesta per la decisione
@@ -419,7 +424,6 @@ Composizione richiesta per la decisione
 decide se il ricorso sarà giudicato, in qualità di giudice unico, da egli stesso o da un
 altro giudice autorizzato a questo scopo, oppure se la commissione giudicherà nella
 composizione di tre o cinque giudici.
-
 12
 13
 14
@@ -436,11 +440,14 @@ Per. introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000
 Autorità giudiziarie federali
 
 2 Se la commissione giudica nella composizione di tre o cinque giudici, il presidente
-designa i giudici che partecipano alla decisione e tra questi il giudice incaricato dell’istruzione.
-3 Il presidente comunica la composizione alle parti. Impartisce loro un breve termine,
-entro il quale presentare un’eventuale domanda di ricusazione. La decisione in
-merito spetta alla commissione nella composizione di tre giudici, senza il giudice ricusato (art. 10 cpv. 2 PA).
 
+designa i giudici che partecipano alla decisione e tra questi il giudice incaricato
+dell’istruzione.
+3 Il presidente comunica la composizione alle parti. Impartisce loro un breve termine,
+
+entro il quale presentare un’eventuale domanda di ricusazione. La decisione in
+merito spetta alla commissione nella composizione di tre giudici, senza il giudice
+ricusato (art. 10 cpv. 2 PA).
 Art. 22
 
 Istruzione
@@ -453,6 +460,7 @@ sotto la sua direzione.
 determinate questioni pregiudiziali o incidentali agli altri giudici che partecipano alla
 decisione.
 3 Egli sottopone agli altri giudici, che partecipano alla decisione, un proposta scritta
+
 di liquidazione del ricorso.
 4 Il giudice unico istruisce gli affari a lui affidati conformemente al capoverso 1.
 
@@ -461,7 +469,9 @@ Art. 23
 Oralità e pubblicità dei dibattiti
 
 1 Le decisioni collegiali sono di regola prese per circolazione degli atti.
-2 Il presidente della commissione o della camera o il giudice unico ordina dibattimenti orali e pubblici, nella misura in cui devono essere giudicate pretese di diritto
+2 Il presidente della commissione o della camera o il giudice unico ordina dibatti-
+
+menti orali e pubblici, nella misura in cui devono essere giudicate pretese di diritto
 civile o accuse di diritto penale giusta l’articolo 6 numero 1 della Convenzione del
 4 novembre 195015 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali e in questo caso rende pubblicamente la decisione. Il presidente può ordinare che
 il dibattimento si svolga, in tutto o parzialmente, a porte chiuse, se ricorrono ragioni
@@ -473,8 +483,9 @@ Art. 24
 
 Avviso di dibattimento
 
-Le parti, le persone chiamate a fornire informazioni, i testimoni e i periti sono convocati per tempo e per scritto, sotto comminatoria delle conseguenze di un’assenza
-ingiustificata.
+Le parti, le persone chiamate a fornire informazioni, i testimoni e i periti sono
+convocati per tempo e per scritto, sotto comminatoria delle conseguenze di
+un’assenza ingiustificata.
 Art. 25
 
 Stesura e notificazione delle decisioni
@@ -495,7 +506,6 @@ Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 altri giudici, per via di circolazione degli atti, determinate questioni sollevate dalla
 stesura.
 2 La decisione menziona i nomi dei giudici che vi hanno partecipato e del segretario
-
 giurista competente; il segretario giurista firma la decisione con il presidente della
 commissione o della camera oppure con il giudice unico.
 3 Il termine di ricorso decorre dalla notificazione scritta.
@@ -528,10 +538,10 @@ diritto di impugnare le decisioni delle commissioni mediante ricorso di diritto 
 Sezione 4: Entrata in vigore
 Art. 29
 1 Le disposizioni concernenti l’organizzazione contenute nella presente ordinanza
-
 entrano in vigore il 1° marzo 1993, in quanto la loro esecuzione incomba al Consiglio federale e ai dipartimenti. Il Consiglio federale e i dipartimenti eseguono queste
 disposizioni con effetto dal 1° gennaio 1994; per la Commissione federale di ricorso
-dei PF e per la Commissione federale della protezione dei dati, con effetto dal 1° luglio 1993.17
+dei PF e per la Commissione federale della protezione dei dati, con effetto dal
+1° luglio 1993.17
 
 16
 17
@@ -578,19 +588,22 @@ Commissione di ricorso in materia di assicurazione per la vecchiaia, i superstit
 l’invalidità per le persone residenti all’estero
 Commissione di ricorso in materia di prestazioni collettive dell’assicurazione per la
 vecchiaia e l’invalidità
-Commissione di ricorso in materia di previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-Commissione di ricorso in materia di elenco delle specialità dell’assicurazione malattia
+Commissione di ricorso in materia di previdenza professionale per la vecchiaia, i
+superstiti e l’invalidità
+Commissione di ricorso in materia di elenco delle specialità dell’assicurazione
+malattia
 Commissione di ricorso in materia di assicurazione contro gli infortuni
 Commissione di ricorso in materia di agenti terapeutici
 Dipartimento federale di giustizia e polizia
 Commissione di ricorso in materia di proprietà intellettuale
-Commissione di ricorso in materia di sorveglianza delle assicurazioni private
 Commissione di ricorso delle case da gioco
 Commissione di ricorso in materia di collocamento in vista d’adozione
 Dipartimento federale della difesa, della protezione della popolazione e dello sport
 Commissione di ricorso DDPS
 Commissione di ricorso in materia di protezione civile
-
+Dipartimento federale delle finanze
+Commissione di ricorso in materia di personale federale
+Commissione di ricorso in materia di contribuzioni
 19
 
 Aggiornato giusta l’art. 72 n. 1 dell’O dell’11 dic. 1995 sugli acquisti pubblici
@@ -599,9 +612,9 @@ Aggiornato giusta l’art. 72 n. 1 dell’O dell’11 dic. 1995 sugli acquisti p
 del 25 nov. 1998 concernente l’accesso alla rete ferroviaria (RS 742.122), il n. I dell’O del
 31 mag. 1999 (RU 1999 3497), il n. II dell’O del 22 nov. 2000 concernente la legge sulla
 responsabilità (RU 2000 2847), il n. I dell’O del 24 ott. 2001(RU 2001 2747), il n. II 1
-dell’O del 17 ott. 2001 (RU 2001 3294), il n. I dell’O dell’11 set. 2002 (RU 2002 3635) e
-l’art. 25 dell’O del 29 nov. 2002 sul collocamento in vista d'adozione, in vigore dal 1°
-gen. 2003 (RS 211.221.36).
+dell’O del 17 ott. 2001 (RU 2001 3294), il n. I dell’O dell’11 set. 2002 (RU 2002 3635),
+l’art. 25 dell’O del 29 nov. 2002 sul collocamento in vista d’adozione (RS 211.221.36) e
+il n. II 3 dell'O del 25 giu. 2003 (RU 2003 2122).
 
 11
 
@@ -609,13 +622,11 @@ gen. 2003 (RS 211.221.36).
 
 Autorità giudiziarie federali
 
-Dipartimento federale delle finanze
-Commissione di ricorso in materia di personale federale
-Commissione di ricorso in materia di contribuzioni
 Commissione di ricorso in materia doganale
 Commissione di ricorso dell’alcool
 Commissione di ricorso in materia di acquisti pubblici
 Commissione di ricorso in materia di responsabilità dello Stato
+Commissione di ricorso in materia di sorveglianza delle assicurazioni private
 Dipartimento federale dell’economia
 Commissione di ricorso DFE
 Commissione di ricorso per le questioni di concorrenza
