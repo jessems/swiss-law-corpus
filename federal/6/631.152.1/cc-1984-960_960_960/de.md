@@ -4,8 +4,8 @@ sr: "631.152.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/960_960_960"
 title: "Verordnung vom 22. August 1984 über die Gebühren der Zollverwaltung"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/960_960_960/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-960_960_960-20010101-de-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/960_960_960/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-960_960_960-20030601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ Verordnung
 
 631.152.1
 
-vom 22. August 1984 (Stand am 28. Dezember 2000)
+vom 22. August 1984 (Stand am 20. Mai 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 25, 71 und 142 des Zollgesetzes vom 1. Oktober 19251
-sowie Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen zur
-Verbesserung des Bundeshaushaltes,
+sowie Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen
+zur Verbesserung des Bundeshaushaltes,
 verordnet:
 
 Art. 1
@@ -40,18 +40,17 @@ Kostenvorschuss
 1 Die Zollverwaltung kann in begründeten Einzelfällen einen angemessenen Vor-
 
 schuss oder eine Sicherheitsleistung verlangen.
-2 Wird der Vorschuss oder die Sicherheit nicht geleistet, so unterbleibt die Dienstlei-
+2 Wird der Vorschuss oder die Sicherheit nicht geleistet, so unterbleibt die Dienst-
 
-stung.
+leistung.
 Art. 4
 
 Pauschalierung
 
-1 Die
+1 Die Zollkreisdirektionen
 
-Zollkreisdirektionen können Gebühren für sich wiederholende gleichartige
+können Gebühren für sich wiederholende gleichartige
 Amtshandlungen im Einvernehmen mit dem Pflichtigen pauschal festsetzen.
-
 2 Die Pauschale darf den Gebührenertrag nicht schmälern.
 
 Art. 5
@@ -107,43 +106,47 @@ Gebühr
 1.141
 
 4
-
 5
 
 Für Sonderleistungen, die in den unter den Ziffern 2–10
-genannten Tätigkeiten nicht enthalten sind, insbesondere:
+genannten Tätigkeiten nicht enthalten sind,
+insbesondere:
 – für Amtshandlungen ausserhalb des Amtsplatzes;
 – für Begleitungen, Überwachungen und Kontrollen;
-– für das Erstellen oder Nachführen von Kontrollen,
-die dem Zollpflichtigen obliegen, von diesem aber
-nicht oder nicht ordnungsgemäss geführt worden
-sind;
-– für Korrekturen oder Abklärungen wegen unrichtiger Angaben;
+– für das Erstellen oder Nachführen von Kontrollen, die
+dem Zollpflichtigen obliegen, von diesem aber nicht
+oder nicht ordnungsgemäss geführt worden sind;
+– für Korrekturen oder Abklärungen wegen unrichtiger
+Angaben;
 – für chemisch-technische Untersuchungen;
 – für die Behandlung von Anträgen auf Hilfeleistung
 der Zollverwaltung im Bereich geistiges Eigentum
 (Urheberrecht und gewerblicher Rechtsschutz;
-SR 231/232)
-je Viertelstunde für jeden Beamten.
-a.
-während der Öffnungszeiten
+SR 231, 232)
+je Viertelstunde für jeden Angestellten
+a. während der Öffnungszeiten
 b. ausserhalb der Öffnungszeiten
 Der Bruchteil einer Viertelstunde zählt als Viertelstunde.
 Eine ermässigte Gebühr wird erhoben:
-für die gleichzeitige Überwachung bzw. den gleichzeitigen
-Begleit mehrerer Sendungen;
+für die gleichzeitige Überwachung bzw. die gleichzeitige
+Begleitung mehrerer Sendungen;
 für die Kontrolle von Sömmerungs- und Winterungsvieh
 ausserhalb des Amtsplatzes;
-für das Anbringen von Zollzeichen, wenn die gesamte Anzahl 20 Stücke je Sendung übersteigt;
+für das Anbringen von Zollzeichen, wenn die gesamte
+Anzahl 20 Stücke je Sendung übersteigt;
 Im Postverkehr:
 für die materielle Revision von Postpaketen mit Handelswaren, die nach Artikel 15 Absatz 1 Buchstabe b der Postzollordnung vom 2. Februar 19725 abgefertigt werden:
-a. für einfache Revisionen, d.h. für Pakete mit Waren
+a. für einfache Revisionen, d. h. für Pakete mit Waren
 aus höchstens drei Tarifnummern und sofern sie
 ohne besondere Untersuchungsmethoden tarifiert
 werden können: je Paket;
+b. für komplizierte Revisionen, d.h. für Pakete mit
+Waren aus mehr als drei Tarifnummern oder mit
+Waren, die nur aufgrund besonderer Untersuchungsmethoden tarifiert werden können:
+je Paket;
 
-Fr. 20.–
-Fr. 24.–
+Fr. 22.–
+Fr. 27.–
 
 einfache Gebühr
 halbe Gebühr
@@ -151,9 +154,10 @@ halbe Gebühr
 
 Fr. 7.–
 
-Fassung gemäss Ziff. I der V vom 11. Febr. 1998 (AS 1998 735). Bereinigt gemäss Ziff. I
-der V. vom 27. Sept. 1999 (AS 1999 2618), Art. 59 Ziff. 2 der Schwerverkehrsabgabeverordnung vom 6. März 2000 (SR 641.811) und Ziff. I der V vom 20. Dez. 2000 (AS
-2000 2981).
+Fr. 10.–
+
+Fassung gemäss Ziff. I der V vom 30. April 2003, in Kraft seit 1. Juni 2003
+(AS 2003 1126).
 SR 631.255.1
 
 3
@@ -163,10 +167,6 @@ SR 631.255.1
 Grundlagen der Zollerhebung
 
 Ziffer
-
-Gebühr
-
-b.
 
 1.142
 
@@ -186,19 +186,27 @@ b.
 1.28
 
 1.29
+2
+2.1
+2.11
+2.2
+2.21
+2.22
 
 4
 
-für komplizierte Revisionen, d.h. für Pakete mit
-Waren aus mehr als drei Tarifnummern oder mit
-Waren, die nur aufgrund besonderer Untersuchungsmethoden tarifiert werden können: je Paket;
+Gebühr
+
 für die materielle Revision von Briefpostsendungen mit
 Handelswaren, die nach Artikel 15 Absatz 1 Buchstabe b
-der Postzollordnung vom 2. Februar 1972 abgefertigt werden: je Briefpostsendung;
+der Postzollordnung vom 2. Februar 1972 abgefertigt
+werden: je Briefpostsendung;
 für Vormerkabfertigungen: je Vormerkschein.
 Keine Gebühr wird erhoben:
 für materielle Revisionen ausserhalb des Amtsplatzes und
-für Betriebskontrollen und Kontrollen bei zugelassenen Versendern/Empfängern oder in offenen Zollagern auf Anordnung des Zollamtes;
+für Betriebskontrollen und Kontrollen bei zugelassenen
+Versendern/Empfängern oder in offenen Zolllagern und in
+privaten Lagern auf Anordnung des Zollamtes;
 für Abfertigungen während der Öffnungszeiten bei MesseZollämtern;
 für Amtshandlungen, die wegen eines Fehlers der Zollverwaltung notwendig sind;
 für das Anbringen von einzelnen Zollverschlüssen oder
@@ -208,7 +216,8 @@ gestellt werden muss:
 – für die Zugsabnahme;
 – für die Zugskontrolle;
 – für die Verladekontrolle;
-im Luftverkehr: für Amtshandlungen in unmittelbarem Zusammenhang
+im Luftverkehr: für Amtshandlungen in unmittelbarem
+Zusammenhang:
 – mit der Reparatur von im Einsatz stehenden Luftfahrzeugen;
 – mit der Zollbefreiung von Treibstoff;
 im Postverkehr für materielle Revisionen:
@@ -217,16 +226,28 @@ im Postverkehr für materielle Revisionen:
 – von Sendungen an Bundes-, Kantons- oder Gemeindebehörden;
 – von Sendungen an gemeinnützige oder wohltätige
 Institutionen;
-im Lagerverkehr bei Kühlfreilagern
+im Lagerverkehr bei Kühlfreilagern:
 – für die Überwachung der Ein- und Auslagerung;
 – für die Überwachung der technischen Wartung;
-für chemisch-technische Untersuchungen, die von der Zollverwaltung angeordnet werden.
-
-Fr. 10.–
+für chemisch-technische Untersuchungen, die von der
+Zollverwaltung angeordnet werden.
+Für Abfertigungen ausserhalb der Öffnungszeiten:
+je Abfertigung
+Eine ermässigte Gebühr wird erhoben:
+für Express-Mail-Service-Sendungen im Postverkehr und
+Kuriersendungen im Luftverkehr: je Sendung;
+Keine Gebühr wird erhoben:
+für die Abfertigung von Privatwaren und diplomatischem
+oder konsularischem Kuriergepäck;
+für Abfertigungen im Durchgangs- und Zwischenauslandsverkehr;
 
 Fr. 6.–
 
 Fr. 10.–
+
+Fr. 30.–
+
+Fr. 2.–
 
 631.152.1
 
@@ -236,13 +257,6 @@ Ziffer
 
 Gebühr
 
-2
-2.1
-2.11
-2.12
-2.2
-2.21
-2.22
 2.23
 2.24
 2.25
@@ -258,19 +272,14 @@ Gebühr
 2.283
 2.284
 2.285
+2.29
+
+3
+3.1
+3.2
 
 6
 
-Für Abfertigungen ausserhalb der Öffnungszeiten:
-je Abfertigung
-Eine ermässigte Gebühr wird erhoben:
-für Massengut im Strassenverkehr: je Fuhre;
-für Express-Mail-Service-Sendungen im Postverkehr und
-Kuriersendungen im Luftverkehr: je Sendung;
-Keine Gebühr wird erhoben:
-für die Abfertigung von Privatwaren und diplomatischem
-oder konsularischem Kuriergepäck;
-für Abfertigungen im Durchgangs- und Zwischenauslandsverkehr;
 für Abfertigungen zum direkten Transit im Bahn- und
 Schiffsverkehr;
 für Abfertigungen mit internationalem Transitpapier und
@@ -279,30 +288,43 @@ für die Ein- und Ausfuhrabfertigung von Zeitungen und
 Zeitschriften;
 für die Bestätigung von Grenzübertritten in Freipässen für
 wiederholte Grenzübertritte;
-im Bahn- und Schiffsverkehr, sofern nicht Personal besonders in Dienst gestellt werden muss:
+im Bahn- und Schiffsverkehr, sofern nicht Personal
+besonders in Dienst gestellt werden muss:
 für die Abfertigung von Personen-Sonderzügen und von
 Personen-Sonderschiffen;
-für die Abfertigung rasch verderblicher Waren nach Anhang
-III der Eisenbahnzollordnung vom 6. Dezember 19266 und
-von Tieren;
+für die Abfertigung rasch verderblicher Waren nach
+Anhang III der Eisenbahnzollordnung vom
+6. Dezember 19266 und von Tieren;
 im Luftverkehr:
-für die Abfertigung rasch verderblicher Waren nach Anhang
-III der Eisenbahnzollordnung vom 6. Dezember 1926 und
-von Tieren, sofern nicht Personal besonders in Dienst gestellt werden muss;
+für die Abfertigung rasch verderblicher Waren insbesondere
+nach Anhang III der Eisenbahnzollordnung vom
+6. Dezember 1926 und von Tieren, sofern nicht Personal
+besonders in Dienst gestellt werden muss;
 für die Abfertigung von:
 – Militärluftfahrzeugen;
-– Luftfahrzeugen im Dienste des Bundesamtes für Zivilluftfahrt;
-– Luftfahrzeugen ausländischer Regierungen, der
-UNO und ihrer Organisationen in offizieller Mission;
+– Luftfahrzeugen im Dienste des Bundesamtes für
+Zivilluftfahrt;
+– Luftfahrzeugen ausländischer Regierungen, der UNO
+und ihrer Organisationen in offizieller Mission;
 im Linienverkehr: für die Abfertigung der Luftfahrzeuge,
 der Fluggäste und ihres Gepäcks;
-im Nichtlinienverkehr: für die Abfertigung der Luftfahrzeuge, der Fluggäste und ihres Gepäcks, sofern nicht Personal besonders in Dienst gestellt werden muss;
+im Nichtlinienverkehr: für die Abfertigung der Luftfahrzeuge, der Fluggäste und ihres Gepäcks, sofern nicht
+Personal besonders in Dienst gestellt werden muss;
 für Transitabfertigungen, die wegen Flugsperre nötig sind;
+im landwirtschaftlichen Bewirtschaftungsverkehr, im
+Markt-, Milch- und Hausierverkehr sowie im Freizonenverkehr mit Hochsavoyen und der Landschaft Gex für
+Abfertigungen im Marktverkehr.
+Für die Benützung von Waagen, von Kranen und
+anderen Einrichtungen der Zollverwaltung:
+für Abwiegungen auf Brückenwaagen und Radlastwaagen: je Abwiegung
+für Abwiegungen auf anderen Waagen: je 100 kg oder
+Bruchteile davon
 
-Fr. 25.–
-
-Fr. 5.–
+Fr. 30.—
 Fr. 2.–
+höchstens
+Fr. 25.–
+je Sendung
 
 SR 631.252.1
 
@@ -316,28 +338,17 @@ Ziffer
 
 Gebühr
 
-2.29
-
-im landwirtschaftlichen Bewirtschaftungsverkehr, im
-Markt-, Milch- und Hausierverkehr sowie im Freizonenverkehr mit Hochsavoyen und der Landschaft Gex für Abfertigungen im Marktverkehr.
-
-3
-
-Für die Benützung von Waagen, von Kranen und
-anderen Einrichtungen der Zollverwaltung:
-für Abwiegungen auf Brückenwaagen und Radlastwaagen: je Abwiegung
-für Abwiegungen auf anderen Waagen: je 100 kg oder
-Bruchteile davon
-
-3.1
-3.2
-
 3.3
 
 für die Benützung von Kranen und anderen Einrichtungen: je 100 kg oder Bruchteile davon
 
 3.4
-3.41
+
+Für die Benützung eines Elektro-Hubstaplers durch
+einen Zollbeteiligten
+
+3.5
+3.51
 
 Keine Gebühr wird erhoben:
 für Leerabwiegungen auf Brückenwaagen und Radlastwaagen;
@@ -353,17 +364,21 @@ für die Benützung von Kranen u. dgl.:
 – bei der Stellung unter Zollkontrolle;
 – auf Anordnung des Zollamtes.
 
-3.42
+3.52
 
-3.43
+3.53
 
-3.44
+3.54
 
 4
 4.1
 4.2
 
 4.3
+4.4
+4.41
+4.42
+4.43
 
 6
 
@@ -375,23 +390,36 @@ Bruchteile davon
 für das Abstellen von Fahrzeugen oder Fahrzeugkombinationen, beladen oder leer, je Tag,
 a. bis 3,5 t Gesamtgewicht
 b. über 3,5 t Gesamtgewicht
+für den Umlad von Waren von Fahrzeug zu Fahrzeug:
+je 100 kg oder Bruchteile davon
 Keine Gebühr wird erhoben:
+für Fahrzeuge und Fahrzeugkombinationen im Stauraum
+des Zollamtes vor der Zollanmeldung;
+für Fahrzeuge und Fahrzeugkombinationen im Zollhof, die
+am Tag nach der Stellung unter Zollkontrolle abgeführt
+werden;
+für Waren sowie für Fahrzeuge und Fahrzeugkombinationen, solange sie wegen der Revision oder aus
+anderen Gründen, die das Zollamt zu vertreten hat, nicht
+abgeführt werden können;
 
-Fr. 25.–
-Fr. 2.–
-höchstens
-Fr. 25.–
-je Sendung
 Fr. 5.–
 höchstens
 Fr. 50.–
 je Sendung
+Fr. 10.–
+je 1/4 Stunde
+mindestens
+Fr. 10.–
 
 Fr. 2.–
 mindestens
 Fr. 7.–
+
 Fr. 25.–
 Fr. 50.–
+Fr. 2.–
+mindestens
+Fr. 7.–
 
 631.152.1
 
@@ -399,17 +427,30 @@ Gebühren der Zollverwaltung
 
 Ziffer
 
-4.31
-4.32
-4.33
+Gebühr
 
-4.34
+4.44
 
-4.35
-4.36
-4.37
-4.38
+für Waren, die zur Nettoverzollung, Besichtigung,
+Bemusterung, Untersuchung oder Abwiegung auf die Zollrampe oder in die Zollhalle genommen und wieder auf das
+Ankunftsfahrzeug verladen werden;
+für Waren, auf die der Verfügungsberechtigte verzichtet;
+für zurückgelassene Privatwaren;
+für beschlagnahmte Waren, sofern sie nicht aufgrund der
+Gesetzgebung im Bereich geistiges Eigentum (Urheberrecht
+und gewerblicher Rechtsschutz) zurückbehalten werden;
+für Waren im Bahn- und Postverkehr.
+
+4.45
+4.46
+4.47
+4.48
 5
+
+Für die Erteilung von Bewilligungen;
+für Fristverlängerungen
+für Bewilligungen: je nach Sachlage und Bedeutung
+
 5.1
 5.2
 5.3
@@ -423,29 +464,17 @@ Ziffer
 5.43
 5.431
 5.432
+5.433
+5.44
 
-Gebühr
+7
+8
 
-für Fahrzeuge und Fahrzeugkombinationen im Stauraum
-des Zollamtes vor der Zollanmeldung;
-für Fahrzeuge und Fahrzeugkombinationen im Zollhof, die
-am Tag nach der Stellung unter Zollkontrolle abgeführt
-werden;
-für Waren sowie für Fahrzeuge und Fahrzeugkombinationen, solange sie wegen der Revision oder aus anderen Gründen, die das Zollamt zu vertreten hat, nicht abgeführt werden können;
-für Waren, die zur Nettoverzollung, Besichtigung, Bemusterung, Untersuchung oder Abwiegung auf die Zollrampe
-oder in die Zollhalle genommen und wieder auf das Ankunftsfahrzeug verladen werden;
-für Waren, auf die der Verfügungsberechtigte verzichtet;
-für zurückgelassene Privatwaren;
-für beschlagnahmte Waren, sofern sie nicht aufgrund der
-Gesetzgebung im Bereich geistiges Eigentum (Urheberrecht
-und gewerblicher Rechtsschutz) zurückbehalten werden;
-für Waren im Bahn- und Postverkehr.
-Für die Erteilung von Bewilligungen; für Fristverlängerungen
-für Bewilligungen: je nach Sachlage und Bedeutung
 für Fristverlängerungen: je Verlängerung
 Eine ermässigte Gebühr wird erhoben:
 für Bewilligungen zur Verwendung eines unverzollten Fahrzeuges oder Schiffes im Zollinland;
-für Bewilligungen zum Grenzübertritt mit Pferden im Zwischengelände;
+für Bewilligungen zum Grenzübertritt mit Pferden im
+Zwischengelände;
 für die Verlängerung der Deklarationsfristen;
 Keine Gebühr wird erhoben:
 im Freipassverkehr: für Bewilligungen der Zollämter und
@@ -457,14 +486,23 @@ für Bewilligungen bei Grenzübertritten im Zwischengelände:
 für Fristverlängerungen:
 – bei Privatwaren;
 – bei Sendungen für Diplomaten;
+– wenn die Deklarationsfrist wegen eines Fehlers einer öffentlichen Transportanstalt nicht eingehalten werden
+konnte;
+für die Gewährung von Nachfristen nach den Artikeln 52
+und 53 des Bundesgesetzes vom 20. Dezember 19687 über
+das Verwaltungsverfahren sowie den Artikeln 61 und 68 des
+Bundesgesetzes vom 22. März 19748 über das Verwaltungsstrafrecht.
 
 Fr. 20.–
 bis
 Fr. 1000.–
+Fr. 30.–
 Fr. 25.–
-Fr. 20.–
 Fr. 10.–
 Fr. 10.–
+
+SR 172.021
+SR 313.0
 
 7
 
@@ -474,11 +512,6 @@ Grundlagen der Zollerhebung
 
 Ziffer
 
-Gebühr
-
-5.433
-5.44
-
 6
 6.1
 6.11
@@ -487,15 +520,12 @@ Gebühr
 6.22
 6.23
 
-–
+Gebühr
 
-wenn die Deklarationsfrist wegen eines Fehlers einer öffentlichen Transportanstalt nicht eingehalten
-werden konnte;
-für die Gewährung von Nachfristen nach den Artikeln 52
-und 53 des Verwaltungsverfahrensgesetzes7 sowie den Artikeln 61 und 68 des Verwaltungsstrafrechtsgesetzes8.
 Für die Annahme von Zollbürgschaften: je Bürgschaft
 Eine ermässigte Gebühr wird erhoben:
-für das Ausstellen, Ersetzen oder Erneuern von Bürgschaftsbescheinigungen im gemeinsamen Versandverfahren: je Bescheinigung;
+für das Ausstellen, Ersetzen oder Erneuern von Bürgschaftsbescheinigungen im gemeinsamen Versandverfahren:
+je Bescheinigung;
 Keine Gebühr wird erhoben:
 für die Annahme von Einzelbürgschaften;
 für die Annahme von Bürgschaftsurkunden im gemeinsamen Versandverfahren;
@@ -507,8 +537,7 @@ für die Annahme von Bürgschaften für die Mineralölsteuer.
 
 Für zollbegünstigte Waren und die Mineralölsteuer
 Zollbegünstigte Waren
-Kontrollgebühr bei Verzollung gestützt auf eine
-Verwendungsverpflichtung
+Kontrollgebühr bei Verzollung gestützt auf eine Verwendungsverpflichtung
 
 7.12
 
@@ -516,42 +545,53 @@ Gebühr für die Denaturierung von Getreide
 
 7.2
 
-Mineralölsteuer: für die Entgegennahme einer Verwendungsverpflichtung oder einer besonderen Verpflichtung
+Mineralölsteuer: für die Entgegennahme einer
+Verwendungsverpflichtung oder einer besonderen
+Verpflichtung
 Keine Gebühr wird erhoben:
-für zollbegünstigte Waren, die gegen Verwendungsbezeichnung in der Einfuhrdeklaration verzollt werden.
+für zollbegünstigte Waren, die gegen Verwendungsbezeichnung in der Einfuhrdeklaration verzollt werden;
 Die Zollverwaltung kann für bestimmte Waren auf die
 Erhebung der Gebühr verzichten, wenn diese im Verhältnis
 zum zollbegünstigten Ansatz eine zollähnliche Wirkung hat.
-Die Oberzolldirektion veröffentlicht die Liste dieser Waren.
+Die Oberzolldirektion veröffentlicht die Liste dieser Waren;
 für die Bescheinigung der Hinterlage einer Verwendungsverpflichtung für Heizöl extraleicht zum Antrieb von
 stationären Stromerzeugungsanlagen oder von Motoren für
-Wärme-Kraft-Kopplungsanlagen.
+Wärme-Kraft-Kopplungsanlagen;
+für die Bescheinigung der Hinterlage einer Verwendungsverpflichtung oder einer besonderen Verpflichtung für Erdgas zum Antrieb von Gasturbinen oder zum Antrieb von
+Gasmotoren stationärer Stromerzeugungsanlagen oder zum
+Antrieb von Gasmotoren für Wärme-Kraft-Kopplungsanlagen.
 
 7.3
 7.31
 
 7.32
 
-7
-8
+7.33
 
 8
+8.1
 
-SR 172.021
-SR 313.0
+8
 
-Fr. 25.–
-Fr. 5.–
+Rückerstattungen
+für Rückerstattungen aufgrund der Mineralölsteuergesetzgebung: vom Rückerstattungsbetrag
+
+Fr. 30.–
+Fr. 10.–
 
 Fr. –.15 je 100 kg
 brutto, mindestens
-Fr. 7.– je
-Abfertigung
+Fr. 7.– je Sendung
 Fr. –.30 je 100 kg
 brutto, mindestens
-Fr. 7.– je
-Abfertigung
+Fr. 7.– je Sendung
 Fr. 100.–
+
+5%
+mindestens
+Fr. 30.–
+höchstens
+Fr. 500.–
 
 631.152.1
 
@@ -561,16 +601,11 @@ Ziffer
 
 Gebühr
 
-8
-8.1
-
-Rückerstattungen
-für Rückerstattungen aufgrund der Mineralölgesetzgebung: vom Rückerstattungsbetrag
-
 8.2
 
 für Rückerstattungen im Rahmen des «Besonderen Verfahrens für die Verarbeitung von landwirtschaftlichen
-Rohstoffen im aktiven Veredlungsverkehr»: vom Rückerstattungsbetrag
+Rohstoffen im aktiven Veredlungsverkehr»:
+vom Rückerstattungsbetrag
 
 8.3
 
@@ -585,7 +620,8 @@ für Treibstoff-Rückerstattungen an Landwirtschaft, Forstwirtschaft und Berufsf
 
 8.42
 
-bei Privatwaren, sofern die normale Gebühr zu einer unbilligen Belastung führt;
+bei Privatwaren, sofern die normale Gebühr zu einer
+unbilligen Belastung führt;
 für die nachträgliche Zulassung zu einem Präferenzansatz
 oder zum zollbegünstigten Ansatz:
 im Postverkehr: je Postzollquittung;
@@ -595,37 +631,52 @@ im Postverkehr: je Postzollquittung;
 
 8.432
 
-in den übrigen Verkehrsarten: vom rückzuerstattenden Betrag oder vom Betrag, um den die Zollbürgschaft entlastet
-wird;
+in den übrigen Verkehrsarten: vom rückzuerstattenden
+Betrag oder vom Betrag, um den die Zollbürgschaft
+entlastet wird;
 
 8.44
 
-für Weinspezialitäten und Spirituosen mit besonderer Monopolgebühr, die wegen Fehlens des Ursprungszeugnisses
-bzw. der Echtheitsbescheinigung provisorisch abgefertigt
-worden sind;
+für Weinspezialitäten und Spirituosen mit besonderer
+Monopolgebühr, die wegen Fehlens des Ursprungszeugnisses bzw. der Echtheitsbescheinigung provisorisch
+abgefertigt worden sind;
 
 8.45
 
 für die nachträgliche zollfreie Zulassung von Übersiedlungs-, Ausstattungs- und Erbschaftsgut;
 
+8.46
+
+für Falschverzollungen bei Abfertigung ohne formelle
+Prüfung oder mit EDV ohne Belegrevision, wenn die
+Unstimmigkeit in der Zollquittung oder den Begleitpapieren
+augenfällig ist.
+
+8.5
+8.51
+
+Keine Gebühr wird erhoben:
+bei Rückerstattungen oder Entlastungen der Zollbürgschaft:
+– wegen ordnungsgemässer Löschung von Geleitscheinen
+und Freipässen;
+– wegen Ablösung von Freipässen mit Formularen 15.30,
+15.40 oder 15.52;
+– wegen zollfreier Zulassung von Motorfahrzeugen für
+Invalide;
+
 5%
 mindestens
-Fr. 25.–
-höchstens
-Fr. 500.–
-5%
-mindestens
-Fr. 25.–
+Fr. 30.–
 höchstens
 Fr. 1000.–
 5%
 mindestens
-Fr. 25.–
+Fr. 30.–
 höchstens
 Fr. 500.–
 3%
 mindestens
-Fr. 20.–
+Fr. 25.–
 höchstens
 Fr. 500.–
 
@@ -637,17 +688,22 @@ Rückerstattung
 mindestens
 Fr. 25.–
 höchstens
-Fr. 100.–
+Fr. 150.–
 5%
 mindestens
 Fr. 25.–
 höchstens
-Fr. 100.–
+Fr. 150.–
 5%
 mindestens
 Fr. 25.–
 höchstens
-Fr. 100.–
+Fr. 150.–
+5%
+mindestens
+Fr. 25.–
+höchstens
+Fr. 150.–
 
 9
 
@@ -658,40 +714,6 @@ Grundlagen der Zollerhebung
 Ziffer
 
 Gebühr
-
-8.46
-
-für Käse, der wegen Fehlens der Ausfuhrbescheinigung
-(inkl. Ausfuhrlizenz Form. AGREX) provisorisch abgefertigt worden ist;
-
-8.47
-
-für Falschverzollungen bei Abfertigung ohne formelle Prüfung oder mit EDV ohne Belegrevision, wenn die Unstimmigkeit in der Zollquittung oder den Begleitpapieren augenfällig ist;
-
-8.5
-8.51
-
-Keine Gebühr wird erhoben:
-bei Rückerstattungen oder Entlastungen der Zollbürgschaft:
-– wegen ordnungsgemässer Löschung von Geleitscheinen und Freipässen;
-– wegen Ablösung von Freipässen mit Formularen
-15.30, 15.40, oder 15.52;
-– wegen zollfreier Zulassung von Motorfahrzeugen
-für Invalide;
-bei Verbuchungen/Verrechnungen:
-von mit Geleitschein oder Freipass sichergestellten Abgaben;
-wo im Geleitscheinverkehr nicht die sichergestellten Abgaben verbucht/verrechnet werden, sondern die Verzollung
-nach der Tarifnummer/Tarifgruppe erfolgt, die nachweislich
-dafür in Betracht kommt;
-von sichergestellten Abgaben für provisorisch verzollte Waren in Fällen, wo die provisorische Abfertigung ausdrücklich vorgeschrieben ist oder sie wegen der Mehrwertsteuer
-erfolgte;
-bei Rückerstattungen, die auf Fehler der Zollverwaltung zurückzuführen sind;
-beim Zollerlass nach Artikel 127 des Zollgesetzes9;
-bei Rückerstattungen der Automobilsteuer nach Artikel 19
-Absatz 2 des Automobilsteuergesetzes vom 21. Juni 199610
-(einschliesslich Rückerstattungen bei nachträglicher Herabsetzung des Entgelts) und Rückerstattungen der bei der
-Wiedereinfuhr erhobenen Automobilsteuer (ausländischen
-Retourwaren);
 
 8.52
 8.521
@@ -703,24 +725,53 @@ Retourwaren);
 8.54
 8.55
 
+8.56
+
 9
 10
+11
+12
 
 10
+
+bei Verbuchungen/Verrechnungen:
+von mit Geleitschein oder Freipass sichergestellten
+Abgaben;
+wo im Geleitscheinverkehr nicht die sichergestellten
+Abgaben verbucht/verrechnet werden, sondern die Verzollung nach der Tarifnummer/Tarifgruppe erfolgt, die
+nachweislich dafür in Betracht kommt;
+von sichergestellten Abgaben für provisorisch verzollte
+Waren in Fällen, wo die provisorische Abfertigung ausdrücklich vorgeschrieben ist oder sie wegen der Mehrwertsteuer erfolgte;
+bei Rückerstattungen, die auf Fehler der Zollverwaltung
+zurückzuführen sind;
+beim Zollerlass nach Artikel 127 des Zollgesetzes vom
+1. Oktober 19259;
+bei Rückerstattungen der Automobilsteuer nach Artikel 19
+Absatz 2 des Automobilsteuergesetzes vom 21. Juni 199610
+(einschliesslich Rückerstattungen bei nachträglicher Herabsetzung des Entgelts) und Rückerstattungen der bei der
+Wiedereinfuhr erhobenen Automobilsteuer (ausländische
+Retourwaren);
+bei Rückerstattungen der Mehrwertsteuer
+– nach Artikel 69 Absatz 4 der Verordnung vom
+22. Juni 199411 über die Mehrwertsteuer (MWSTV)
+oder nach Artikel 76 Absatz 2 des Bundesgesetzes vom
+2. September 199912 über die Mehrwertsteuer
+(MWSTG) wegen Änderung des Entgelts;
+– wegen Berichtigung der auf Ersatzlieferungen erhobenen
+Steuer;
+– weil die Zollverwaltung die Steuerbemessungsgrundlage
+zu hoch geschätzt hat;
+– nach Artikel 67 Buchstabe i MWSTV oder nach
+Artikel 74 Ziffer 9 MWSTG bei Retourgegenständen
+schweizerischer Herkunft;
+– nach Artikel 76 MWSTV oder nach Artikel 84 MWSTG
+(Steuererlass);
 
 SR 631.0
 SR 641.51
-
-5%
-mindestens
-Fr. 25.–
-höchstens
-Fr. 100.–
-5%
-mindestens
-Fr. 25.–
-höchstens
-Fr. 100.–
+[AS 1994 1464, 1995 4669, 1996 2378, 1997 2779 II Ziff. 37, 1998 1801.
+AS 2000 1300]
+SR 641.20
 
 631.152.1
 
@@ -728,77 +779,37 @@ Gebühren der Zollverwaltung
 
 Ziffer
 
-8.56
+Gebühr
 
 8.57
 
-8.58
-
-9
-
-9.1
-9.2
-
-11
-12
-
-13
-
-Gebühr
-
-bei Rückerstattungen der Mehrwertsteuer
-– nach Artikel 69 Absatz 4 der Verordnung vom 22. Juni
-199411 über die Mehrwertsteuer (MWSTV) wegen
-nachträglicher Änderung des Entgelts;
-– wegen Berichtigung der auf Ersatzlieferungen erhobenen Steuer;
-– weil die Zollverwaltung die Steuerbemessungsgrundlage zu hoch geschätzt hat;
-– nach Artikel 67 Buchstabe i MWSTV bei Retourgegenständen schweizerischer Herkunft;
-– nach Artikel 76 MWSTV (Steuererlass);
-bei Rückerstattungen der Warenumsatzsteuer oder Entlastung der Zollbürgschaft nach Artikel 48 Buchstaben f und
-g sowie Artikel 49 Absatz 4 des Bundesratsbeschlusses vom
-29. Juli 194112 über die Warenumsatzsteuer;
-für Mineralölsteuer-Rückerstattungen in Zusammenhang
+für Mineralölsteuer-Rückerstattungen im Zusammenhang
 mit
-– der Rückgewinnung gasförmiger Kohlenwasserstoffe in zugelassenen Lagern oder bei der Rücküberführung von Waren in zugelassene Lager, nach
-Artikel 18 Absatz 1 Buchstaben a und b des Mineralölsteuergesetzes vom 21. Juni 199613 (MinöStG);
-sofern der Antrag in der periodischen Steueranmeldung gestellt wird;
-– einem Erlass der Steuer, nach Artikel 26 MinöStG;
+– der Rückgewinnung gasförmiger Kohlenwasserstoffe in
+zugelassenen Lagern oder bei der Rücküberführung von
+Waren in zugelassene Lager nach Artikel 18 Absatz 1
+Buchstaben a und b des Mineralölsteuergesetzes vom
+21. Juni 199613 (MinöStG), sofern der Antrag in der
+periodischen Steueranmeldung gestellt wird;
+– einem Erlass der Steuer nach Artikel 26 MinöStG;
 – einer nachträglichen Korrektur der periodischen
 Steueranmeldung;
 – einer Umwandlung eines Pflichtlagers ausserhalb
-zugelassener Lager in ein zugelassenes Lager.
+zugelassener Lager in ein zugelassenes Lager;
+– einem Spülvorgang mit versteuertem Treibstoff.
+
+9
+
 Für das Ausstellen (je Dokument)
 – von Bescheinigungen, Beglaubigungen
-– von Duplikaten/Doppel
+– von Duplikaten/Doppeln
 – von Fotokopien und Fotografien:
-für das Ausstellen von Zulassungsbescheinigungen (Verschlussanerkenntnis) für Fahrzeuge und Behälter
+für das Ausstellen von Zulassungsbescheinigungen
+(Verschlussanerkenntnis) für Fahrzeuge und Behälter
 für das Ausstellen und die Beglaubigung von Formularen 13.20 A, 15.10 und 15.15 bei der Zollabfertigung
-
-Fr. 30.–
-Fr. 15.–
-
-[AS 1994 1464, 1995 4669, 1996 2378, 1997 2779 Ziff. II 37, 1998 1801. Siehe heute
-die V vom 29. März 2000 zum BG über die Mehrwertsteuer (SR 641.201).
-[BS 6 173; AS 1950 1467 Art. 4, 5, 1954 1316 Art. 2, 1958 471, 1959 1343 Art. 11 Ziff.
-IV 1625 Ziff. I Bst. B 1699, 1971 941, 1973 644 Ziff. II 2 1061, 1974 1857 Anhang
-Ziff. 28, 1982 142, 1987 2474, 1992 288 Anhang Ziff. 28. AS 1994 1464 Art. 82]
-SR 641.61
-
-11
-
-631.152.1
-
-Grundlagen der Zollerhebung
-
-Ziffer
-
-Gebühr
-
-9.3
-
 für das sofortige Ausstellen von Zahlungsnachweisen
 für die leistungsabhängige Schwerverkehrsabgabe bei
-der Ausfahrt aus dem schweizerischen Staatsgebiet
+der Ausfahrt aus dem schweizerischen Staatsgebiet:
 je Nachweis
 für das Ausstellen von anderen Bescheinigungen sowie
 für Beglaubigungen
@@ -812,17 +823,16 @@ für die Beglaubigung von Formularen 13.20 A bei der Zollabfertigung, wenn der Z
 selbst eindruckt oder wenn er ermächtigt ist, die Formulare
 selbst zu beglaubigen;
 für Doppel von Verzollungsnachweisen Formular 13.20 A
-gemäss Ziffer 972;
+gemäss Ziffer 9.82;
 für die Aufteilung von Zollscheinen: je neuen Schein;
-für Löschungsbescheinigungen auf nicht öffentlichem Formular.
+für Löschungsbescheinigungen auf nicht öffentlichem
+Formular.
 Keine Gebühr wird erhoben:
 für bei der Abfertigung ausgestellte Doppel von Zollabfertigungsanträgen;
-für Doppel von Verzollungsausweisen, die durch Verschulden einer öffentlichen Transportanstalt verloren gegangen
-sind;
-für Bescheinigungen, Beglaubigungen sowie für Duplikate
-oder die Wiedergabe von Schriftstücken, die zuhanden einer
-Bundes-, Kantons-, Gemeinde- oder ausländischen Behörde
-ausgestellt werden.
+
+9.1
+9.2
+9.3
 
 9.4
 9.5
@@ -837,7 +847,45 @@ ausgestellt werden.
 9.85
 9.9
 9.91
+
+13
+
+Fr. 40.–
+Fr. 20.–
+Fr. 10.–
+
+Fr. 25.–
+Fr. 30.–
+Fr. 5.–
+Fr. –.50
+Fr. 7.–
+Fr. 5.–
+
+Fr. 10.–
+Fr. 10.–
+Fr. 10.–
+
+SR 641.61
+
+11
+
+631.152.1
+
+Grundlagen der Zollerhebung
+
+Ziffer
+
+Gebühr
+
 9.92
+
+für Doppel von Verzollungsausweisen, die durch Verschulden einer öffentlichen Transportanstalt verloren
+gegangen sind;
+für Bescheinigungen, Beglaubigungen sowie für Duplikate
+oder die Wiedergabe von Schriftstücken, die zuhanden einer
+Bundes-, Kantons-, Gemeinde- oder ausländischen Behörde
+ausgestellt werden.
+
 9.93
 
 10
@@ -845,12 +893,17 @@ ausgestellt werden.
 10.11
 10.12
 
-14
+10.13
+10.14
+10.2
+10.21
 
-12
+10.3
 
-Für die Anwendung folgender internationalen Abkommen:
-Übereinkommen vom 20. Mai 198714 über ein gemeinsames Versandverfahren
+Für die Anwendung folgender internationaler
+Abkommen:
+Übereinkommen vom 20. Mai 198714 über ein
+gemeinsames Versandverfahren
 für die nachträgliche Beglaubigung von T-2L-Dokumenten;
 für die Beglaubigung von Doppeln von
 – T-Dokumenten
@@ -858,90 +911,50 @@ für die Beglaubigung von Doppeln von
 – Ladelisten
 – Eingangsbescheinigungen
 je Schein;
-
-SR 0.631.242.04
-
-Fr. 10.–
-
-Fr. 20.–
-Fr. 30.–
-Fr. 5.–
-Fr. –.50
-Fr. 7.–
-Fr. 5.–
-
-Fr. 7.–
-Fr. 10.–
-Fr. 10.–
-
-Fr. 30.–
-
-Fr. 20.–
-
-631.152.1
-
-Gebühren der Zollverwaltung
-
-Ziffer
-
-Gebühr
-
-10.13
-10.14
-10.2
-10.21
-
-10.3
-10.31
-10.32
-10.33
-10.34
-10.35
-10.4
-10.41
-10.42
-104.3
-11
-11.1
-11.11
-
-15
-16
-17
-18
-
 für die Aufteilung von T- und T-2L-Dokumenten: je neuen
 Schein;
-für die nachträgliche Löschung von T-Dokumenten bei Verfahrens- oder Fristversäumnissen;
-ATA-Abkommen vom 6. Dezember 196115; Übereinkommen vom 26. Juni 199016 über die vorübergehende
-Verwendung (Istanbul)
-für die Bereinigung von Carnets ATA: vom Betrag der Eingangsabgaben;
+für die nachträgliche Löschung von T-Dokumenten bei
+Verfahrens- oder Fristversäumnissen;
+ATA-Abkommen vom 6. Dezember 196115;
+Übereinkommen vom 26. Juni 199016 über die
+vorübergehende Verwendung (Istanbul)
+für die Bereinigung von Carnets ATA: vom Betrag der
+Eingangsabgaben;
 
-Freihandelsabkommen: Verordnung vom 28. Mai
-199717 über die Ausstellung von Ursprungsnachweisen
+10.32
+
+Freihandelsabkommen: Verordnung vom
+28. Mai 199717 über die Ausstellung von
+Ursprungsnachweisen
 für die Vorprüfung der Warenverkehrsbescheinigung
 (WVB);
 für die Nachprüfung bei Unrichtigkeit;
+
+10.33
+10.34
+10.35
+
 für die nachträgliche Ausstellung von WVB: je WVB;
 für die Aufteilung von WVB: je neue WVB;
 für die Ausstellung von Doppeln von WVB;
-Allgemeines Präferenzsystem (APS): Ursprungsregelnverordnung vom 17. April 199618
-für die nachträgliche Ausstellung von UZ: je ZU;
-für die Aufteilung von UZ: je neues Formular;
-für die Ausstellung von Doppeln.
-Für die Schwerverkehrsabgabe (SVA)
-Leistungsabhängige Schwerverkehrsabgabe (LSVA)
-Für das Ausstellen:
-– (sofortig) von Zahlungsnachweisen (LSVA-Quittung,
-LSVA-Ausweis) bei der Ausfahrt aus dem
-schweizerischen Staatsgebiet je Nachweis;
-– von Duplikaten von Dokumenten im Zusammenhang mit
-der Erhebung der LSVA und für den Ersatz oder das
-Ausstellen von zusätzlichen Chipkarten je Dokument
-bzw. je Chipkarte;
-– von Mahnungen bei Überschreitung der Deklarationsfrist
-bzw. bei Nichteinhaltung der Zahlungsfrist je Mahnung.
 
+10.31
+
+14
+15
+16
+17
+
+12
+
+SR 0.631.242.04
+SR 0.631.244.57
+SR 0.631.24
+SR 632.411.3
+
+Fr. 30.–
+
+Fr. 25.–
 Fr. 10.–
 nach Ziffer 1
 
@@ -956,30 +969,24 @@ nach Ziffer 1
 mindestens
 Fr. 40.–
 Fr. 40.–
-Fr. 20.–
-Fr. 20.–
-
-Fr. 40.–
-Fr. 20.–
-Fr. 20.–
-
-Fr. 10.–
-Fr. 20.–
-
-Fr. 20.–
-
-SR 0.631.244.57
-SR 0.631.24
-SR 632.411.3
-SR 946.39
-
-13
+Fr. 25.–
+Fr. 25.–
 
 631.152.1
 
-Grundlagen der Zollerhebung
+Gebühren der Zollverwaltung
 
 Ziffer
+
+Gebühr
+
+10.4
+10.41
+10.42
+10.43
+11
+11.1
+11.11
 
 11.12
 
@@ -988,14 +995,23 @@ Ziffer
 11.2
 11.21
 
-11.22
+18
 
-11.23
-
-14
-
-Gebühr
-
+Allgemeines Präferenzsystem (APS): Ursprungsregelnverordnung vom 17. April 199618
+für die nachträgliche Ausstellung von UZ: je UZ;
+für die Aufteilung von UZ: je neues Formular;
+für die Ausstellung von Doppeln.
+Für die Schwerverkehrsabgabe (SVA)
+Leistungsabhängige Schwerverkehrsabgabe (LSVA)
+Für das Ausstellen:
+– (sofortig) von Zahlungsnachweisen (LSVA-Quittung,
+LSVA-Ausweis) bei der Ausfahrt aus dem schweizerischen Staatsgebiet: je Nachweis;
+– von Duplikaten von Dokumenten im Zusammenhang mit
+der Erhebung der LSVA und für den Ersatz oder das
+Ausstellen von zusätzlichen Chipkarten: je Dokument
+bzw. je Chipkarte;
+– von Mahnungen bei Überschreitung der Deklarationsfrist
+bzw. bei Nichteinhaltung der Zahlungsfrist: je Mahnung.
 Für andere Tätigkeiten im Zusammenhang mit der
 Erhebung der LSVA gemäss diesem Gebührentarif:
 – Sonderleistungen (Ziff. 1);
@@ -1006,8 +1022,7 @@ Keine Gebühr wird erhoben:
 – für die Annullierung des Abfertigungsterminalbeleges bei
 der Einfahrt;
 – für die Gewährung von Ausnahmebewilligungen zur
-Benutzung unbesetzter oder teilweise besetzter
-Zollstellen;
+Benutzung unbesetzter oder teilweise besetzter Zollstellen;
 – für die Bestätigung von Grenzübertritten für Fahrzeuge
 mit Fahrtenbuch und TAG;
 – für die Bestätigung der Änderung des Gewichtes LSVA
@@ -1021,9 +1036,40 @@ Rohholztransporte.
 Pauschale Schwerverkehrsabgabe (PSVA)
 Für das Ausstellen:
 – von Duplikaten von Dokumenten im Zusammenhang mit
-der Erhebung der PSVA je Dokument;
-– von Mahnungen bei Nichteinhaltung der Zahlungsfrist je
-Mahnung.
+der Erhebung der PSVA: je Dokument;
+– von Mahnungen bei Nichteinhaltung der Zahlungsfrist:
+je Mahnung.
+
+Fr. 40.–
+Fr. 25.–
+Fr. 25.–
+
+Fr. 10.–
+Fr. 20.–
+
+Fr. 20.–
+
+Fr. 20.–
+Fr. 20.–
+
+SR 946.39
+
+13
+
+631.152.1
+
+Grundlagen der Zollerhebung
+
+Ziffer
+
+11.22
+
+11.23
+
+14
+
+Gebühr
+
 Für andere Tätigkeiten im Zusammenhang mit der
 Erhebung der PSVA gemäss diesem Gebührentarif:
 – Sonderleistungen (Ziff. 1);
@@ -1034,6 +1080,3 @@ Keine Gebühr wird erhoben:
 – für Rückerstattungen für Fahrten im unbegleiteten
 kombinierten Verkehr (UKV) bzw. für Rohholztransporte;
 – für Rückerstattungen der PSVA für Auslandfahrten.
-
-Fr. 20.–
-Fr. 20.–
