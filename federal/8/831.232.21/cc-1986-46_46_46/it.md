@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC)"
 short: "OIC"
 lang: "it"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20041201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20041201-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle infermità congenite (OIC)
 
 831.232.21
 
-del 9 dicembre 1985 (Stato 30 novembre 2004)
+del 9 dicembre 1985 (Stato 14 dicembre 2004)
 
 Il Consiglio federale svizzero
 visto l’articolo 13 della legge federale del 19 giugno 1959 sull’assicurazione per
@@ -29,9 +29,9 @@ Definizione
 
 nascita avvenuta. La sola predisposizione a una malattia non è considerata infermità
 congenita. Il momento in cui l’infermità è accertata non ha importanza.
-2 Le infermità congenite sono enumerate nell’elenco in allegato. Il Dipartimento fe-
+2 Le infermità congenite sono enumerate nell’elenco in allegato. Il Dipartimento
 
-derale dell’interno può adeguare l’elenco ogni anno, sempreché le uscite supplementari per l’adeguamento a carico dell’assicurazione non eccedano complessivamente tre milioni di franchi all’anno.2
+federale dell’interno può adeguare l’elenco ogni anno, sempreché le uscite supplementari per l’adeguamento a carico dell’assicurazione non eccedano complessivamente tre milioni di franchi all’anno.2
 Art. 2
 
 Inizio ed estensione del diritto
@@ -59,7 +59,7 @@ RU 1986 46
 1
 RS 831.20
 2
-Nuovo testo del per. giusta il n. I dell'O del 17 nov. 2004 (RU 2004 4811).
+Nuovo testo del per. giusta il n. I dell’O del 17 nov. 2004 (RU 2004 4811).
 
 1
 
@@ -89,8 +89,8 @@ Elenco delle infermità congenite
 I. Pelle
 101.
 
-Cicatrici cutanee congenite, per quanto sia necessaria un’operazione (v.
-N.112)
+Cicatrici cutanee congenite, per quanto sia necessaria un’operazione
+(v. N.112)
 
 102.
 
@@ -98,7 +98,8 @@ Pterigio e sindattilie cutanee
 
 103.
 
-Cisti dermoidi congenite dell’orbita, della radice del naso, del collo, del mediastino e della regione sacrale
+Cisti dermoidi congenite dell’orbita, della radice del naso, del collo,
+del mediastino e della regione sacrale
 
 104.
 
@@ -106,7 +107,8 @@ Displasia ectodermale
 
 105.
 
-Malattie bullose congenite della pelle (epidermolisi bullosa ereditaria, acrodermatite enteropatica e pemfigo cronico benigno familiare)
+Malattie bullose congenite della pelle (epidermolisi bullosa ereditaria,
+acrodermatite enteropatica e pemfigo cronico benigno familiare)
 
 107.
 
@@ -115,7 +117,8 @@ Malattie ittiosiformi congenite e cheratosi palmo-plantari ereditarie
 109.
 
 Naevi congeniti, quando presentano una degenerazione maligna o quando
-non è possibile una semplice escissione a causa della grandezza o della localizzazione
+non è possibile una semplice escissione a causa della grandezza o della
+localizzazione
 
 110.
 
@@ -156,11 +159,11 @@ Esostosi cartilagine, per quanto sia necessaria un’operazione
 
 4
 
-Aggiornato giusta il n. I delle O del DFI del 30 ott. 1989 (RU 1989 2367), del 28 set.
-1993 (RU 1993 2835), del 21 set. 1994 (RU 1994 2253) del 25 set. 1995 (RU 1995 5244),
-del 9 set. 1997 (RU 1997 2226), del 4 set. 1998 (RU 1998 2731) del 25 giu. 1999
-(RU 1999 2402), del 10 lug. 2000 (RU 2000 2754) e dell’11 set. 2002, in vigore dal
-1° gen. 2003 (RU 2002 4232).
+Aggiornato giusta il n. I delle O del DFI del 30 ott. 1989 (RU 1989 2367),
+del 28 set. 1993 (RU 1993 2835), del 21 set. 1994 (RU 1994 2253) del 25 set. 1995
+(RU 1995 5244), del 9 set. 1997 (RU 1997 2226), del 4 set. 1998 (RU 1998 2731)
+del 25 giu. 1999 (RU 1999 2402), del 10 lug. 2000 (RU 2000 2754), dell’11 set. 2002
+(RU 2002 4232) e del 1° dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 4977).
 
 3
 
@@ -237,7 +240,8 @@ Torsione congenita dello sterno, per quanto sia necessaria un’operazione
 
 167.
 
-Deformazioni congenite laterali della parete toracica, per quanto sia necessaria un’operazione
+Deformazioni congenite laterali della parete toracica, per quanto sia
+necessaria un’operazione
 
 d. Estremità
 170.
@@ -246,7 +250,8 @@ Coxa vara congenita, per quanto sia necessaria un’operazione
 
 171.
 
-Coxa antetorta o retrotorta congenita, per quanto sia necessaria un’operazione
+Coxa antetorta o retrotorta congenita, per quanto sia necessaria
+un’operazione
 
 172.
 
@@ -365,9 +370,9 @@ Assicurazione per l'invalidità
 205.
 
 Displasie dentarie congenite, nella misura in cui ne sono colpiti in modo
-grave almeno 12 denti della seconda dentizione dopo che sono spuntati. In
-caso di odontodisplasia (ghost teeth) è sufficiente che siano colpiti due denti
-in un quadrante
+grave almeno 12 denti della seconda dentizione dopo che sono spuntati.
+In caso di odontodisplasia (ghost teeth) è sufficiente che siano colpiti due
+denti in un quadrante
 
 206.
 
@@ -388,15 +393,20 @@ provoca delle turbe di deglutizione e di respirazione che rendono necessaria
 una cura o se l’esame craniometrico rivela dopo la crescita degli incisivi
 permanenti una discrepanza dei rapporti sagittali della mascella misurata con
 un angolo ANB di 9° o più (rispettivamente con un angolo di almeno
-7° combinato con un angolo mascello-basale di almeno 37°) o se i denti permanenti, ad esclusione dei denti del giudizio, presentano una nonocclusione
-di almeno tre paia di denti antagonisti nei segmenti laterali per metà di mascella
+7° combinato con un angolo mascello-basale di almeno 37°) o se i denti
+permanenti, ad esclusione dei denti del giudizio, presentano una
+nonocclusione di almeno tre paia di denti antagonisti nei segmenti laterali
+per metà di mascella
 
 209.
 
 Mordex apertus congenito, se provoca una beanza verticale dopo la crescita
-degli incisivi permanenti e se l’esame craniometrico rivela un angolo mascello-basale di 40° e più (rispettivamente di almeno 37° combinato con un
-angolo ANB di 7° e più). Mordex clausus congenito, se provoca una sopraocclusione dopo la cescita degli incisivi permanenti e se l’esame craniometrico rivela un angolo mascello-basale di 12° o meno (rispettivamente di 15°
-o meno combinato con un angolo ANB di 7° e più)
+degli incisivi permanenti e se l’esame craniometrico rivela un angolo
+mascello-basale di 40° e più (rispettivamente di almeno 37° combinato con
+un angolo ANB di 7° e più). Mordex clausus congenito, se provoca una
+sopraocclusione dopo la cescita degli incisivi permanenti e se l’esame
+craniometrico rivela un angolo mascello-basale di 12° o meno
+(rispettivamente di 15° o meno combinato con un angolo ANB di 7° e più)
 
 210.
 
@@ -422,7 +432,8 @@ Glossoschsi
 
 214.
 
-Macroglossia e microglossia congenite, per quanto sia necessaria un’operazione della lingua
+Macroglossia e microglossia congenite, per quanto sia necessaria
+un’operazione della lingua
 
 215.
 
@@ -442,10 +453,11 @@ Infermità congenite
 
 831.232.21
 
-Ritenzione congenita o anchilosi dei denti, nella misura in cui sono interessati diversi molari o almeno due premolari o molari della seconda dentizione
-posti uno accanto all’altro (esclusi i denti del giudizio); l’assenza di abbozzi
-(esclusi i denti del giudizio) è equiparata alla ritenzione e all’anchilosi dei
-denti
+Ritenzione congenita o anchilosi dei denti, nella misura in cui sono
+interessati diversi molari o almeno due premolari o molari della seconda
+dentizione posti uno accanto all’altro (esclusi i denti del giudizio); l’assenza
+di abbozzi (esclusi i denti del giudizio) è equiparata alla ritenzione e
+all’anchilosi dei denti
 
 V. Collo
 231.
@@ -454,7 +466,8 @@ Gozzo congenito
 
 232.
 
-Cisti congenite del collo, fistole e fessure cervicali congenite e tumori congeniti (cartilagine di Reichert)
+Cisti congenite del collo, fistole e fessure cervicali congenite e tumori
+congeniti (cartilagine di Reichert)
 
 VI. Polmoni
 241.
@@ -487,7 +500,8 @@ Sindrome di Mikity-Wilson
 
 249.
 
-Discinesia primaria delle ciglia (se l’esame al microscopio elettronico è eseguito al di fuori di un periodo d’infezione)
+Discinesia primaria delle ciglia (se l’esame al microscopio elettronico è
+eseguito al di fuori di un periodo d’infezione)
 
 VII. Vie respiratorie
 251.
@@ -634,7 +648,8 @@ coagulazione)
 
 325.
 
-Iperbilirubinemia del neonato di diversa causa, per quanto sia stata necessaria un’exanguino-trasfusione
+Iperbilirubinemia del neonato di diversa causa, per quanto sia stata
+necessaria un’exanguino-trasfusione
 
 326.
 
@@ -650,11 +665,13 @@ Leucemia del neonato
 
 330.
 
-Istiocitosi (granuloma eosinofilo, morbo di Hand-Schüller-Christian è Letterer-Siwe)
+Istiocitosi (granuloma eosinofilo, morbo di Hand-Schüller-Christian è
+Letterer-Siwe)
 
 331.
 
-Poliglobulia congenita, per quanto sia stato necessario un prelievo terapeutico di sangue (salasso) sostituito con plasma
+Poliglobulia congenita, per quanto sia stato necessario un prelievo
+terapeutico di sangue (salasso) sostituito con plasma
 
 333.
 
@@ -689,7 +706,8 @@ Riflusso vescico-ureterale congenito
 
 348.
 
-Malformazioni congenite della vescica (p. es.: diverticolo della vescica, megavescica congenita)
+Malformazioni congenite della vescica (p. es.: diverticolo della vescica,
+megavescica congenita)
 
 349.
 
@@ -711,23 +729,25 @@ Ipospadia ed epispadia
 
 Fistola vescico-ombelicale congenita e ciste congenita dell’uraco
 
+354.
+
+Fistole retto-uro-genitali congenite
+
 9
 
 831.232.21
 
 Assicurazione per l'invalidità
 
-354.
-
-Fistole retto-uro-genitali congenite
-
 355.
 
-Criptorchismo (unilaterale o bilaterale), per quanto sia necessaria un’operazione
+Criptorchismo (unilaterale o bilaterale), per quanto sia necessaria
+un’operazione
 
 356.
 
-Idrocele del testicolo e del funicolo spermatico congenito e cisti del legamento rotondo, per quanto sia necessaria un’operazione
+Idrocele del testicolo e del funicolo spermatico congenito e cisti del
+legamento rotondo, per quanto sia necessaria un’operazione
 
 357.
 
@@ -744,12 +764,15 @@ Ermafroditismo vero e pseudoermafroditismo
 
 361.
 
-Duplicatura degli organi genitali femminili (utero bicorne a unicollo o bicollo, utero unicollo e utero doppio con o senza doppia vagina)
+Duplicatura degli organi genitali femminili (utero bicorne a unicollo o
+bicollo, utero unicollo e utero doppio con o senza doppia vagina)
 
 XV. Sistema nervoso centrale, periferico e autonomo
 381.
 
-Malformazioni del sistema nervoso centrale e del suo rivestimento (encefalocele, ciste aracnoide, mielomeningocele, idromielia, meningocele, diastematomielia e tethered cord)
+Malformazioni del sistema nervoso centrale e del suo rivestimento
+(encefalocele, ciste aracnoide, mielomeningocele, idromielia, meningocele,
+diastematomielia e tethered cord)
 
 382.
 
@@ -757,9 +780,10 @@ Turbe centrali di ipoventilazione dei neonati
 
 383.
 
-Affezioni eredodegenerative del sistema nervoso (p. es.: atassia di Friedreich, leucodistrofie ed affezioni progressive della materia grigia, atrofie
-muscolari di origine spinale o neurale, disautonomia familiare, analgesia
-congenita, sindrome di Rett)
+Affezioni eredodegenerative del sistema nervoso (p. es.: atassia di
+Friedreich, leucodistrofie ed affezioni progressive della materia grigia,
+atrofie muscolari di origine spinale o neurale, disautonomia familiare,
+analgesia congenita, sindrome di Rett)
 
 384.
 
@@ -768,8 +792,8 @@ cordma
 
 385.
 
-Tumori e malformazioni congenite dell’ipofisi (come il cranio-faringioma, la
-ciste di Rathke e la tasca di Rathke persistente)
+Tumori e malformazioni congenite dell’ipofisi (come il cranio-faringioma,
+la ciste di Rathke e la tasca di Rathke persistente)
 
 386.
 
@@ -777,11 +801,12 @@ Idrocefalo congenito
 
 387.
 
-Epilessia congenita
+Epilessia congenita (ad eccezione delle forme per le quali una terapia anticonvulsiva non è necessaria, oppure è necessaria solo durante una crisi)
 
 390.
 
-Paralisi cerebrali congenite (spastiche, atetosiche ed atassiche)
+Paralisi cerebrali congenite (spastiche, discinetiche [distoniche,
+coreoatetosiche], atassiche)
 
 395.
 
@@ -814,20 +839,25 @@ siano manifestati prima del compimento del quinto anno di età
 
 403.
 
-Oligofrenia congenita (solo per la cura del comportamento eretistico o apatico)
+Oligofrenia congenita (solo per la cura del comportamento eretistico o
+apatico)
 
 404.
 
-Turbe cerebrali congenite con conseguenza preponderante di sintomi psichici e conoscitivi nei soggetti d’intelligenza normale, per quanto esse siano
-state diagnosticate e curate come tali prima del compi mento del nono anno
-di età (sindrome psico-organica, sindrome psichica dovuta a una lesione diffusa o localizzata del cervello e sindrome psico-organica congenita infantile); l’oligofrenia congenita è classificata esclusivamente al N. 403
+Turbe cerebrali congenite con conseguenza preponderante di sintomi
+psichici e conoscitivi nei soggetti d’intelligenza normale, per quanto esse
+siano state diagnosticate e curate come tali prima del compi mento del nono
+anno di età (sindrome psico-organica, sindrome psichica dovuta a una
+lesione diffusa o localizzata del cervello e sindrome psico-organica congenita infantile); l’oligofrenia congenita è classificata esclusivamente al
+N. 403
 
 XVII. Organi dei sensi
 a. Occhio
-Quando il riconoscimento di un’infermità congenita dipende da una determinata diminuzione dell’acuità visiva, questa deve essere misurata dopo correzione del vizio
-di rifrazione. Se non è possibile misurare l’acuità visiva e se l’occhio in causa non
-può fissare centralmente, si ammette che l’acuità visiva sia di 0,2 o meno (n. 416,
-417, 418, 419, 423, 425, 427).
+Quando il riconoscimento di un’infermità congenita dipende da una determinata
+diminuzione dell’acuità visiva, questa deve essere misurata dopo correzione del
+vizio di rifrazione. Se non è possibile misurare l’acuità visiva e se l’occhio in causa
+non può fissare centralmente, si ammette che l’acuità visiva sia di 0,2 o meno
+(n. 416, 417, 418, 419, 423, 425, 427).
 411.
 
 Malformazioni delle palpebre (coloboma e anchiloblefaroma)
@@ -895,7 +925,8 @@ Tumori congeniti della cavità orbitale
 
 425.
 
-Anomalie congenite di rifrazione con acuità visiva di 0,2 o meno ad un occhio o 0,4 o meno ai due occhi (dopo correzione del vizio di rifrazione)
+Anomalie congenite di rifrazione con acuità visiva di 0,2 o meno ad un
+occhio o 0,4 o meno ai due occhi (dopo correzione del vizio di rifrazione)
 
 426.
 
@@ -908,7 +939,8 @@ di 0,2 o meno (dopo correzione)
 
 428.
 
-Paresi congenite dei muscoli dell’occhio
+Paresi congenite dei muscoli dell’occhio (se sono necessari prismi,
+operazioni o trattamento ortottico)
 
 b. Orecchio
 441.
@@ -921,12 +953,14 @@ Atresia congenita dell’orecchio, compresa l’anotia e la microtia
 
 443.
 
-Rime congenite nella regione auricolare, fistole congenite dell’orecchio medio, anomalie congenite del timpano
+Rime congenite nella regione auricolare, fistole congenite dell’orecchio
+medio, anomalie congenite del timpano
 
 444.
 
-Malformazioni congenite dell’orecchio medio con sordità parziale uni o bilaterale con una perdita dell’udito di almeno 30 dB all’audiogramma tonale
-in due delle seguenti frequenze: 500, 1000, 2000 e 4000 Hz
+Malformazioni congenite dell’orecchio medio con sordità parziale uni o
+bilaterale con una perdita dell’udito di almeno 30 dB all’audiogramma
+tonale in due delle seguenti frequenze: 500, 1000, 2000 e 4000 Hz
 
 445.
 
@@ -945,32 +979,37 @@ Colesteatoma conmgenita
 XVIII. Metabolismo e ghiandole endocrine
 451.
 
-Turbe congenite del metabolismo degli idrati di carbonio (glicogenosi, galactosemia, intolleranza al fruttosio, ipoglicemia di Mc Quarrie, ipoglicemia
-di Zetterstroem, ipoglicemia sensibile alla leucina, iperosaluria primaria,
-anomalie congenite del metabolismo del piruvico, assorbimento difettoso del
-lattosio, assorbimento difettoso del saccarosio e diabete mellito se questi è
-constatato nelle prime quattro settimane di vita o se si è manifestato senza
-alcun dubbio durante questo periodo)
+Turbe congenite del metabolismo degli idrati di carbonio (glicogenosi,
+galactosemia, intolleranza al fruttosio, ipoglicemia di Mc Quarrie,
+ipoglicemia di Zetterstroem, ipoglicemia sensibile alla leucina, iperosaluria
+primaria, anomalie congenite del metabolismo del piruvico, assorbimento
+difettoso del lattosio, assorbimento difettoso del saccarosio e diabete mellito
+se questi è constatato nelle prime quattro settimane di vita o se si è
+manifestato senza alcun dubbio durante questo periodo)
 
 452.
 
 Turbe congenite del metabolismo degli aminoacidi e delle proteine (p. es.:
 fenilchetonuria, cistinosi, cistinuria, oxalosi, sindrome oculocerebrorenale di
-Lowe, anomalie congenite del ciclo dell’urea e altre iperammoniemie congenite)
-
-453.
-
-Turbe congenite del metabolismo dei lipidi e delle lipoproteine (p. es.: idiozia amaurotica, morbo di Niemann-Pick, morbo di Gaucher, ipercolesterinemia ereditaria, iperlipemia ereditaria, leucodistrofie)
+Lowe, anomalie congenite del ciclo dell’urea e altre iperammoniemie
+congenite)
 
 12
 
 Infermità congenite
 
-454.
-
 831.232.21
 
-Turbe congenite del metabolismo dei mucopolisaccaridi e delle glicoproteine (p. es.: morbo di Pfaundler-Hurler, morbo di Morquio)
+453.
+
+Turbe congenite del metabolismo dei lipidi e delle lipoproteine
+(p. es.: idiozia amaurotica, morbo di Niemann-Pick, morbo di Gaucher,
+ipercolesterinemia ereditaria, iperlipemia ereditaria, leucodistrofie)
+
+454.
+
+Turbe congenite del metabolismo dei mucopolisaccaridi e delle
+glicoproteine (p. es.: morbo di Pfaundler-Hurler, morbo di Morquio)
 
 455.
 
@@ -978,7 +1017,8 @@ Turbe congenite del metabolismo delle purine e delle pirimidine (xantinuria)
 
 456.
 
-Turbe congenite del metabolismo dei metalli (morbo di Wilson, emocromatosi e sindrome di Menkes)
+Turbe congenite del metabolismo dei metalli (morbo di Wilson,
+emocromatosi e sindrome di Menkes)
 
 457.
 
@@ -997,7 +1037,8 @@ primaria del pancreas)
 461.
 
 Turbe congenite del metabolismo delle ossa (p. es.: ipofosfatasia, displasia
-diafisaria progressiva di Camurati-Engelmann, osteodistrofia di Jaffé-Lichtenstein, rachitismo resistente alla vitamina D)
+diafisaria progressiva di Camurati-Engelmann, osteodistrofia di
+Jaffé-Lichtenstein, rachitismo resistente alla vitamina D)
 
 462.
 
@@ -1006,20 +1047,23 @@ diabete insipido, sindrome di Prader-Willi e sindrome di Kallmann)
 
 463.
 
-Turbe congenite della funzione tiroidea (atireosi, ipotireosi, cretinismo)
+Turbe congenite della funzione tiroidea (atireosi e ipotireosi)
 
 464.
 
-Turbe congenite della funzione paratiroidea (ipoparatiroidismo, pseudoipoparatiroidismo)
+Turbe congenite della funzione paratiroidea (ipoparatiroidismo,
+pseudoipoparatiroidismo)
 
 465.
 
-Turbe congenite della funzione surrenale (sindrome adrenogenitale e insufficienza surrenale)
+Turbe congenite della funzione surrenale (sindrome adrenogenitale e
+insufficienza surrenale)
 
 466.
 
-Turbe congenite della funzione delle gonadi (malformazioni delle ovaie,
-anorchismo, sindrome di Klinefelter e femminilizzazione testicolare congenita; cfr. anche cifra 488)
+Turbe congenite della funzione delle gonadi (malformazioni delle gonadi,
+anorchidia, sindrome di Klinefelter e resistenza agli androgeni; cfr. anche
+N. 488)
 
 467.
 
@@ -1049,7 +1093,8 @@ Atassia teleangiectatica (Louis Bar)
 
 485.
 
-Distrofie congenite del tessuto connettivo (p. es.: sindrome di Marfan, sindrome di EhlersDanlos, cutis laxa congenita, pseudoxanthoma elastico)
+Distrofie congenite del tessuto connettivo (p. es.: sindrome di Marfan,
+sindrome di EhlersDanlos, cutis laxa congenita, pseudoxanthoma elastico)
 
 13
 
@@ -1059,8 +1104,9 @@ Assicurazione per l'invalidità
 
 486.
 
-Teratomi e altri tumori delle cellule germinali (p. es.: disgerminoma, carcinoma embrionale, tumore misto delle cellule germinali, tumore vitellino,
-coriocarcinoma, gonadoblastoma)
+Teratomi e altri tumori delle cellule germinali (p. es.: disgerminoma,
+carcinoma embrionale, tumore misto delle cellule germinali, tumore
+vitellino, coriocarcinoma, gonadoblastoma)
 
 487.
 
@@ -1091,7 +1137,8 @@ tubercolosi, listeriosi, citomegalia)
 
 494.
 
-Prematuri aventi un peso alla nascita inferiore a 2000 g, sino al raggiungimento di 3000g
+Prematuri aventi un peso alla nascita inferiore a 2000 g, sino al
+raggiungimento di 3000g
 
 495.
 
@@ -1110,7 +1157,9 @@ di vita e sia necessaria una cura intensiva
 
 498.
 
-Turbe metaboliche neonatali gravi (ipoglicemia, ipocalcemia, ipomagnesiemia), per quanto si manifestino nel corso delle prime 72 ore di vita e sia necessaria una cura intensiva
+Turbe metaboliche neonatali gravi (ipoglicemia, ipocalcemia,
+ipomagnesiemia), per quanto si manifestino nel corso delle prime 72 ore di
+vita e sia necessaria una cura intensiva
 
 499.
 

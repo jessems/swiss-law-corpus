@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV)"
 short: "GgV"
 lang: "de"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20041201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20041201-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ Verordnung
 831.232.21
 
 (GgV)
-vom 9. Dezember 1985 (Stand am 30. November 2004)
+vom 9. Dezember 1985 (Stand am 14. Dezember 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 13 des Bundesgesetzes vom 19. Juni 19591 über die Invalidenversicherung (IVG),
+gestützt auf Artikel 13 des Bundesgesetzes vom 19. Juni 19591
+über die Invalidenversicherung (IVG),
 verordnet:
 Art. 1
 
@@ -31,31 +32,31 @@ vollendeter Geburt bestehen. Die blosse Veranlagung zu einem Leiden gilt nicht a
 Geburtsgebrechen. Der Zeitpunkt, in dem ein Geburtsgebrechen als solches erkannt
 wird, ist unerheblich.
 2 Die Geburtsgebrechen sind in der Liste im Anhang aufgeführt. Das Eidgenössische
-
 Departement des Innern kann die Liste jährlich anpassen, sofern die Mehrausgaben
 einer solchen Anpassung für die Versicherung insgesamt drei Millionen Franken pro
 Jahr nicht übersteigen.2
+
 Art. 2
 
 Beginn und Umfang des Anspruchs
 
-1 Der Anspruch beginnt mit der Einleitung von medizinischen Massnahmen, frühe-
+1 Der Anspruch beginnt mit der Einleitung von medizinischen Massnahmen, frühes-
 
-stens jedoch nach vollendeter Geburt.
-2 Wird die Behandlung eines Geburtsgebrechens nur übernommen, weil eine im An-
+tens jedoch nach vollendeter Geburt.
+2 Wird die Behandlung eines Geburtsgebrechens nur übernommen, weil eine im
 
-hang festgelegte Therapie notwendig ist, so beginnt der Anspruch mit der Einleitung
-dieser Massnahme; er umfasst alle medizinischen Massnahmen, die in der Folge zur
-Behandlung des Geburtsgebrechens notwendig sind.
+Anhang festgelegte Therapie notwendig ist, so beginnt der Anspruch mit der Einleitung dieser Massnahme; er umfasst alle medizinischen Massnahmen, die in der
+Folge zur Behandlung des Geburtsgebrechens notwendig sind.
 3 Als medizinische Massnahmen, die für die Behandlung eines Geburtsgebrechens
 
-notwendig sind, gelten sämtliche Vorkehren, die nach bewährter Erkenntnis der medizinischen Wissenschaft angezeigt sind und den therapeutischen Erfolg in einfacher
-und zweckmässiger Weise anstreben.
+notwendig sind, gelten sämtliche Vorkehren, die nach bewährter Erkenntnis der
+medizinischen Wissenschaft angezeigt sind und den therapeutischen Erfolg in einfacher und zweckmässiger Weise anstreben.
 Art. 3
 
 Ende des Anspruchs
 
-Der Anspruch auf Behandlung eines Geburtsgebrechens erlischt am Ende des Monats, in dem der Versicherte das 20. Altersjahr zurückgelegt hat, selbst wenn eine
+Der Anspruch auf Behandlung eines Geburtsgebrechens erlischt am Ende des
+Monats, in dem der Versicherte das 20. Altersjahr zurückgelegt hat, selbst wenn eine
 vor diesem Zeitpunkt begonnene Massnahme fortgeführt wird.
 
 AS 1986 46
@@ -110,12 +111,14 @@ Dysplasia ectodermalis
 
 105.
 
-Angeborene blasenbildende Hautkrankheiten (Epidermolysis bullosa hereditaria, Acrodermatitis enteropathica und Pemphigus benignus familiaris
-chronicus)
+Angeborene blasenbildende Hautkrankheiten (Epidermolysis bullosa
+hereditaria, Acrodermatitis enteropathica und Pemphigus benignus
+familiaris chronicus)
 
 107.
 
-Angeborene ichthyosiforme Krankheiten und angeborene palmoplantare Keratosen
+Angeborene ichthyosiforme Krankheiten und angeborene palmoplantare
+Keratosen
 
 109.
 
@@ -155,11 +158,11 @@ Angeborene Dysostosen
 
 4
 
-Bereinigt gemäss Ziff. I der V des EDI vom 30. Okt. 1989 (AS 1989 2367), 28. Sept.
-1993 (AS 1993 2835), 21. Sept. 1994 (AS 1994 2253), 25. Sept. 1995 (AS 1995 5244),
-9. Sept. 1997 (AS 1997 2226), 4. Sept. 1998 (AS 1998 2731), 25. Juni 1999 (AS 1999
-2402), 10. Juli 2000 (AS 2000 2754) und 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4232).
+Bereinigt gemäss Ziff. I der V des EDI vom 30. Okt. 1989 (AS 1989 2367),
+28. Sept. 1993 (AS 1993 2835), 21. Sept. 1994 (AS 1994 2253), 25. Sept. 1995
+(AS 1995 5244), 9. Sept. 1997 (AS 1997 2226), 4. Sept. 1998 (AS 1998 2731),
+25. Juni 1999 (AS 1999 2402), 10. Juli 2000 (AS 2000 2754), 11. Sept. 2002
+(AS 2002 4232) und 1. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4977).
 
 3
 
@@ -368,7 +371,8 @@ oder vier bleibenden Zähnen pro Kiefer, exklusive Weisheitszähne
 
 207.
 
-Hyperodontia congenita, sofern der oder die überzähligen Zähne eine intramaxilläre oder intramandibuläre Deviation verursachen, welche eine apparative Behandlung verlangt
+Hyperodontia congenita, sofern der oder die überzähligen Zähne eine intramaxilläre oder intramandibuläre Deviation verursachen, welche eine
+apparative Behandlung verlangt
 
 5
 
@@ -379,19 +383,24 @@ Invalidenversicherung
 208.
 
 Micrognathia inferior congenita mit im ersten Lebensjahr auftretenden
-behandlungsbedürftigen Schluck- und Atemstörungen, oder wenn die kephalometrische Beurteilung nach Durchbruch der bleibenden Incisiven eine
-Diskrepanz der sagittalen Kieferbasenrelation mit einem Winkel ANB von
-mindestens 9 Grad (beziehungsweise von mindestens 7 Grad bei Kombination mit einem Kieferbasenwinkel von mindestens 37 Grad) ergibt oder
-wenn bei den bleibenden Zähnen, exclusive Weisheitszähne, eine buccale
-Nonokklusion von mindestens drei Antagonistenpaaren im Seitenzahnbereich pro Kieferhälfte vorliegt
+behandlungsbedürftigen Schluck- und Atemstörungen, oder wenn die
+kephalometrische Beurteilung nach Durchbruch der bleibenden Incisiven
+eine Diskrepanz der sagittalen Kieferbasenrelation mit einem Winkel ANB
+von mindestens 9 Grad (beziehungsweise von mindestens 7 Grad bei
+Kombination mit einem Kieferbasenwinkel von mindestens 37 Grad) ergibt
+oder wenn bei den bleibenden Zähnen, exclusive Weisheitszähne, eine
+buccale Nonokklusion von mindestens drei Antagonistenpaaren im Seitenzahnbereich pro Kieferhälfte vorliegt
 
 209.
 
-Mordex apertus congenitus, sofern ein vertikal offener Biss nach Durchbruch der bleibenden Incisiven besteht und die kephalometrische Beurteilung einen Kieferbasenwinkel von 40 Grad und mehr (bzw. von mindestens
-37 Grad bei Kombination mit einem Winkel ANB von mindestens 7 Grad)
-ergibt. Mordex clausus congenitus, sofern ein Tiefbiss nach Durchbruch der
-bleibenden Incisiven besteht und die kephalometrische Beurteilung einen
-Kieferbasenwinkel von 12 Grad und weniger (bzw. von 15 Grad und weniger bei Kombination mit einem Winkel ANB von mindestens 7 Grad) ergibt
+Mordex apertus congenitus, sofern ein vertikal offener Biss nach Durchbruch der bleibenden Incisiven besteht und die kephalometrische
+Beurteilung einen Kieferbasenwinkel von 40 Grad und mehr (bzw. von
+mindestens 37 Grad bei Kombination mit einem Winkel ANB von
+mindestens 7 Grad) ergibt. Mordex clausus congenitus, sofern ein Tiefbiss
+nach Durchbruch der bleibenden Incisiven besteht und die kephalometrische
+Beurteilung einen Kieferbasenwinkel von 12 Grad und weniger (bzw. von
+15 Grad und weniger bei Kombination mit einem Winkel ANB von
+mindestens 7 Grad) ergibt
 
 210.
 
@@ -432,8 +441,10 @@ sämtlicher grosser Speicheldrüsen).
 218
 
 Kongenitale Retention oder Ankylose von Zähnen, sofern mehrere Molaren
-oder mindestens zwei nebeneinanderliegende Zähne im Bereich der Prämolaren und Molaren (exkl. Weisheitszähne) der zweiten Dentition betroffen
-sind, fehlende Anlagen (exkl. Weisheitszähne) sind retinierten und ankylosierten Zähnen gleichgestellt.
+oder mindestens zwei nebeneinanderliegende Zähne im Bereich der
+Prämolaren und Molaren (exkl. Weisheitszähne) der zweiten Dentition
+betroffen sind, fehlende Anlagen (exkl. Weisheitszähne) sind retinierten und
+ankylosierten Zähnen gleichgestellt.
 
 6
 
@@ -608,11 +619,13 @@ Anämien, Leukopenien und Thrombozytopenien des Neugeborenen
 
 322.
 
-Angeborene hypo- und aregeneratorische Anämien, Leuko- und Thrombozytopenien
+Angeborene hypo- und aregeneratorische Anämien, Leuko- und
+Thrombozytopenien
 
 323.
 
-Angeborene hämolytische Anämien (Erythrozyto-, Enzymo- und Hämoglobinopathien)
+Angeborene hämolytische Anämien (Erythrozyto-, Enzymo- und
+Hämoglobinopathien)
 
 324.
 
@@ -661,7 +674,8 @@ Kongenitale Glomerulo- und Tubulopathien
 
 342.
 
-Missbildungen, Doppelbildungen und Defekte der Nieren, inklusive Hypoplasien, Agenesien und Dystopien
+Missbildungen, Doppelbildungen und Defekte der Nieren, inklusive
+Hypoplasien, Agenesien und Dystopien
 
 343.
 
@@ -682,7 +696,8 @@ Kongenitaler vesico-ureteraler Reflux
 
 348.
 
-Angeborene Missbildungen der Blase (wie Diverticulum vesicae, Megacystis congenita)
+Angeborene Missbildungen der Blase (wie Diverticulum vesicae,
+Megacystis congenita)
 
 349.
 
@@ -714,7 +729,8 @@ Kryptorchismus (unilateral oder bilateral), sofern Operation notwendig ist
 
 356.
 
-Hydrocele testis et funiculi congenita und Zysten des Ligamentum teres, sofern Operation notwendig ist
+Hydrocele testis et funiculi congenita und Zysten des Ligamentum teres,
+sofern Operation notwendig ist
 
 357.
 
@@ -722,7 +738,8 @@ Palmure und angeborene Verkrümmung des Penis
 
 358.
 
-Angeborene Atresie von Hymen, Vagina, Zervix oder Uterus und angeborene Stenose der Vagina
+Angeborene Atresie von Hymen, Vagina, Zervix oder Uterus und
+angeborene Stenose der Vagina
 
 359.
 
@@ -743,7 +760,8 @@ XV. Zentrales, peripheres und autonomes Nervensystem
 381.
 
 Missbildungen des Zentralnervensystems und seiner Häute (Encephalocele,
-Arachnoidalzyste, Myelomeningocele, Hydromyelie, Meningocele, Diastematomyelie und Tethered Cord)
+Arachnoidalzyste, Myelomeningocele, Hydromyelie, Meningocele,
+Diastematomyelie und Tethered Cord)
 
 382.
 
@@ -752,7 +770,9 @@ Zentrale Hypoventilationsstörung des Neugeborenen
 383.
 
 Heredo-degenerative Erkrankungen des Nervensystems (wie Friedreichsche
-Ataxie, Leukodystrophien und progrediente Erkrankungen der grauen Substanz, spinale und neurale Muskelatrophien, familiäre Dysautonomie, Analgesia congenita, Rett-Krankheit)
+Ataxie, Leukodystrophien und progrediente Erkrankungen der grauen
+Substanz, spinale und neurale Muskelatrophien, familiäre Dysautonomie,
+Analgesia congenita, Rett-Krankheit)
 
 384.
 
@@ -760,7 +780,9 @@ Medulloblastome, Ependymome, Gliome, Plexuspapillome und Chordome
 
 385.
 
-Angeborene Tumoren und Missbildungen der Hypophyse (wie Kraniopharyngeom, Rathkesche Zyste und persistierende Rathkesche Tasche)
+Angeborene Tumoren und Missbildungen der Hypophyse
+(wie Kraniopharyngeom, Rathkesche Zyste und persistierende Rathkesche
+Tasche)
 
 386.
 
@@ -768,11 +790,12 @@ Hydrocephalus congenitus
 
 387.
 
-Angeborene Epilepsie
+Angeborene Epilepsie (ausgenommen Formen, bei denen eine antikonvulsive Therapie nicht oder nur während eines Anfalls notwendig ist)
 
 390.
 
-Angeborene cerebrale Lähmungen (spastisch, athetotisch, ataktisch)
+Angeborene cerebrale Lähmungen (spastisch, dyskinetisch [dyston,
+choreo-athetoid], ataktisch)
 
 395.
 
@@ -803,18 +826,19 @@ zum vollendeten 5. Lebensjahr erkennbar werden
 Kongenitale Oligophrenie (nur Behandlung erethischen und apathischen
 Verhaltens)
 
-404.
-
-Kongenitale Hirnstörungen mit vorwiegend psychischen und kognitiven
-Symptomen bei normaler Intelligenz (kongenitales infantiles Psychosyndrom, kongenitales hirndiffuses psychoorganisches Syndrom, kongenitales
-hirnlokales Psychosyndrom), sofern sie mit bereits gestellter Diagnose als
-solche vor Vollendung des 9. Altersjahres behandelt worden sind (kongenitale Oligophrenie ist ausschliesslich als Ziff. 403 zu behandeln)
-
 10
 
 Geburtsgebrechen
 
+404.
+
 831.232.21
+
+Kongenitale Hirnstörungen mit vorwiegend psychischen und kognitiven
+Symptomen bei normaler Intelligenz (kongenitales infantiles Psychosyndrom, kongenitales hirndiffuses psychoorganisches Syndrom, kongenitales
+hirnlokales Psychosyndrom), sofern sie mit bereits gestellter Diagnose als
+solche vor Vollendung des 9. Altersjahres behandelt worden sind
+(kongenitale Oligophrenie ist ausschliesslich als Ziff. 403 zu behandeln)
 
 XVII. Sinnesorgane
 a. Auge
@@ -840,7 +864,9 @@ Anophthalmus, Buphthalmus und Glaucoma congenitum
 
 416.
 
-Cornea: angeborene Trübungen mit Visusverminderung auf 0,2 oder weniger an einem Auge (mit Korrektur) oder Visusverminderung an beiden Augen auf 0,4 oder weniger (mit Korrektur)
+Cornea: angeborene Trübungen mit Visusverminderung auf 0,2 oder
+weniger an einem Auge (mit Korrektur) oder Visusverminderung an beiden
+Augen auf 0,4 oder weniger (mit Korrektur)
 
 417.
 
@@ -856,7 +882,8 @@ beiden Augen auf 0,4 oder weniger (mit Korrektur)
 
 Angeborene Linsen- oder Glaskörpertrübung und Lageanomalien der Linse
 mit Visusverminderung auf 0,2 oder weniger an einem Auge (mit Korrektur)
-oder Visusverminderung an beiden Augen auf 0,4 oder weniger (mit Korrektur)
+oder Visusverminderung an beiden Augen auf 0,4 oder weniger
+(mit Korrektur)
 
 420.
 
@@ -880,6 +907,12 @@ Visusverminderung an beiden Augen auf 0,4 oder weniger (mit Korrektur)
 
 Angeborene Tumoren der Augenhöhle
 
+11
+
+831.232.21
+
+Invalidenversicherung
+
 425.
 
 Angeborene Refraktionsanomalien, mit Visusverminderung auf 0,2 oder
@@ -897,13 +930,8 @@ Amblyopie von 0,2 oder weniger (mit Korrektur) vorliegt
 
 428.
 
-Kongenitale Paresen der Augenmuskeln
-
-11
-
-831.232.21
-
-Invalidenversicherung
+Kongenitale Paresen der Augenmuskeln (sofern Prismen, Operation oder
+orthoptische Behandlung notwendig sind)
 
 b. Ohr
 441.
@@ -940,19 +968,30 @@ XVIII. Stoffwechsel und endokrine Organe
 451.
 
 Angeborene Störungen des Kohlehydrat-Stoffwechsels (Glykogenose,
-Galaktosämie, Fruktose-Intoleranz, Hypoglykämie Mac Quarrie, Hypoglykämie Zetterstroem, Leucin-sensible Hypoglykämie, primäre Hyperoxalurie,
-angeborene Störungen des Pyruvat-Stoffwechsels, Laktose-Malabsorption,
-Saccharose-Malabsorption und Diabetes mellitus, sofern dieser innert den
-ersten vier Lebenswochen festgestellt wird oder unzweifelhaft manifest war)
+Galaktosämie, Fruktose-Intoleranz, Hypoglykämie Mac Quarrie,
+Hypoglykämie Zetterstroem, Leucin-sensible Hypoglykämie, primäre
+Hyperoxalurie, angeborene Störungen des Pyruvat-Stoffwechsels, LaktoseMalabsorption, Saccharose-Malabsorption und Diabetes mellitus, sofern
+dieser innert den ersten vier Lebenswochen festgestellt wird oder
+unzweifelhaft manifest war)
 
 452.
 
-Angeborene Störungen des Aminosäuren- und Eiweissstoffwechsels (wie
-Phenylketonurie, Zystinose, Zystinurie, Oxalose, oculo-cerebrorenales Syndrom Lowe, angeborene Störungen des Harnstoff-Zyklus und andere angeborene Hyperammoniämien)
+Angeborene Störungen des Aminosäuren- und Eiweissstoffwechsels
+(wie Phenylketonurie, Zystinose, Zystinurie, Oxalose, oculo-cerebrorenales
+Syndrom Lowe, angeborene Störungen des Harnstoff-Zyklus und andere
+angeborene Hyperammoniämien)
 
 453.
 
-Angeborene Störungen des Fett- und Lipoprotein-Stoffwechsels (wie Amaurotische Idiotie, Morbus Niemann-Pick, Morbus Gaucher, hereditäre Hypercholesterinämie, hereditäre Hyperlipämie, Leukodystrophien)
+Angeborene Störungen des Fett- und Lipoprotein-Stoffwechsels
+(wie Amaurotische Idiotie, Morbus Niemann-Pick, Morbus Gaucher,
+hereditäre Hypercholesterinämie, hereditäre Hyperlipämie, Leukodystrophien)
+
+12
+
+Geburtsgebrechen
+
+831.232.21
 
 454.
 
@@ -960,7 +999,8 @@ Angeborene Störungen des Mucopolysaccharid- und Glykoprotein-Stoffwechsels (wie
 
 455.
 
-Angeborene Störungen des Purin- und Pyrimidin-Stoffwechsels (Xanthinurie)
+Angeborene Störungen des Purin- und Pyrimidin-Stoffwechsels
+(Xanthinurie)
 
 456.
 
@@ -976,12 +1016,6 @@ Angeborene Störungen des Myoglobin-, Hämoglobin- und Bilirubin-Stoffwechsels (
 Angeborene Störungen der Leberfunktion (hereditäre, nichthämolytische
 Ikterus-Formen)
 
-12
-
-Geburtsgebrechen
-
-831.232.21
-
 459.
 
 Angeborene Störungen der Pankreasfunktion (Mucoviscidosis und primäre
@@ -995,16 +1029,19 @@ Jaffé-Lichtenstein, Vitamin D-resistente Rachitisformen)
 
 462.
 
-Angeborene Störungen der hypothalamohypophysären Funktion (hypophysärer Kleinwuchs, Diabetes insipidus, Prader-Willi-Syndrom und KallmannSyndrom)
+Angeborene Störungen der hypothalamohypophysären Funktion
+(hypophysärer Kleinwuchs, Diabetes insipidus, Prader-Willi-Syndrom und
+Kallmann-Syndrom)
 
 463.
 
-Angeborene Störungen der Thyreoidea-Funktion (Athyreose, Hypothyreose
-und Kretinismus)
+Angeborene Störungen der Thyreoidea-Funktion (Athyreose und
+Hypothyreose)
 
 464.
 
-Angeborene Störungen der Parathyreoidea-Funktion (Hypoparathyreoidismus und Pseudohypoparathyreoidismus)
+Angeborene Störungen der Parathyreoidea-Funktion
+(Hypoparathyreoidismus und Pseudohypoparathyreoidismus)
 
 465.
 
@@ -1013,13 +1050,14 @@ und Nebenniereninsuffizienz)
 
 466.
 
-Angeborene Störung der Gonaden-Funktion (bei Missbildung des Ovars,
-Anorchie, Klinefelter-Syndrom und angeborener testikulärer Feminisierung,
-siehe auch Ziff. 488)
+Angeborene Störungen der Gonaden-Funktion (bei Missbildungen der
+Gonaden, Anorchie, Klinefelter-Syndrom und Androgenresistenz, siehe auch
+Ziff. 488)
 
 467.
 
-Angeborene Enzymdefekte des intermediären Stoffwechsels, die in den ersten fünf Lebensjahren manifest werden
+Angeborene Enzymdefekte des intermediären Stoffwechsels, die in den
+ersten fünf Lebensjahren manifest werden
 
 468.
 
@@ -1045,6 +1083,11 @@ Ataxia teleangiectatica (Louis Bar)
 485.
 
 Kongenitale Dystrophien des Bindegewebes (wie Marfan-Syndrom, EhlersDanlos-Syndrom, Cutis laxa congenita, Pseudoxanthoma elasticum)
+13
+
+831.232.21
+
+Invalidenversicherung
 
 486.
 
@@ -1068,11 +1111,6 @@ Angeborene HIV-Infektion
 491.
 
 Tumoren des Neugeborenen
-13
-
-831.232.21
-
-Invalidenversicherung
 
 492.
 
@@ -1091,16 +1129,18 @@ eines Gewichtes von 3000 g
 
 495.
 
-Schwere neonatale Infekte, sofern sie in den ersten 72 Lebensstunden manifest werden und eine Intensivbehandlung begonnen werden muss
+Schwere neonatale Infekte, sofern sie in den ersten 72 Lebensstunden
+manifest werden und eine Intensivbehandlung begonnen werden muss
 
 496
 
-Neonatale Suchtmittelabhängigkeit, sofern eine Intensivbehandlung begonnen werden muss
+Neonatale Suchtmittelabhängigkeit, sofern eine Intensivbehandlung
+begonnen werden muss
 
 497.
 
-Schwere respiratorische Adaptationsstörungen (wie Asphyxie, Atemnotsyndrom, Apnoen), sofern sie in den ersten 72 Lebensstunden manifest werden
-und eine Intensivbehandlung begonnen werden muss
+Schwere respiratorische Adaptationsstörungen (wie Asphyxie, Atemnotsyndrom, Apnoen), sofern sie in den ersten 72 Lebensstunden manifest
+werden und eine Intensivbehandlung begonnen werden muss
 
 498.
 
