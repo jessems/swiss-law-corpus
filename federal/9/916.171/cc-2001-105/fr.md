@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Ordonnance du 10 janvier 2001 sur la mise en circulation des engrais (Ordonnance sur les engrais, OEng)"
 short: "OEng"
 lang: "fr"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20010301-fr-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20030501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20030501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la mise en circulation des engrais
 916.171
 
 (Ordonnance sur les engrais, OEng)
-du 10 janvier 2001 (Etat le 6 mars 2001)
+du 10 janvier 2001 (Etat le 6 mai 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 158, al. 2, 160, al. 1 à 5, 161, 164 et 177 de la loi du 29 avril 1998 sur
@@ -38,7 +38,7 @@ Art. 1
 
 Objet et champ d’application
 
-1 La présente ordonnance régit l’homologation, la mise en circulation et l'importa-
+1 La présente ordonnance régit l’homologation, la mise en circulation et l’importa-
 
 tion des engrais destinés à être utilisés dans l’agriculture, dans l’horticulture productrice et dans les jardins privés, sous réserve d’autres dispositions.
 2 L’ordonnance ne s’applique pas:
@@ -122,55 +122,70 @@ Art. 5
 
 Définitions
 
-1 Les engrais servent à la nutrition des plantes.
+1 Les engrais sont des substances servant à la nutrition des plantes.6
 2 Par engrais au sens de la présente ordonnance, on entend:
+
+6
+7
+8
 
 2
 
 a.
 
 les engrais de ferme: lisier, fumier, produits issus de la séparation du purin,
-coulage du tas de fumier et des silos et autres résidus provenant d'exploitations pratiquant la garde d’animaux, sous une forme traitée ou non traitée;
+coulage du tas de fumier et des silos et autres résidus provenant d’exploitations pratiquant la garde d’animaux, sous une forme traitée ou non traitée;
 
 b.
 
-les engrais à base de déchets d’origine végétale, animale, microbienne ou
-minérale ou provenant de l’épuration des eaux, tels que:
+les engrais de recyclage d’origine végétale, animale, microbienne ou minérale ou provenant de l’épuration des eaux, tels que:7
 1. le compost: matières d’origine végétale ou animale décomposées de
 manière appropriée au contact de l’air et utilisées comme engrais,
 amendement, substrat, protection contre l’érosion, pour la remise en
 culture des sols ou pour la constitution artificielle de terres végétales,
+1bis.8les digestats: matières végétales ou animales, fermentées de manière
+appropriée à l’abri de l’air puis aérées et utilisées comme engrais,
+amendements, substrat, protection contre l’érosion, pour la remise en
+culture des sols ou pour la constitution artificielle de terres végétales,
+
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 26 mars 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 940).
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 26 mars 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 940).
+Introduit par le ch. 3 de l'annexe à l'O du 26 mars 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 940).
+
+Engrais
+
+916.171
+
+1ter.9 le jus de pressage: eau issue de la fermentation de matières végétales et
+animales, et utilisée comme engrais,
 2. les matières végétales non décomposées telles que déchets de légumes,
 résidus de distilleries et de cidreries ou tourteaux d’extraction,
 3. les produits tirés de matières minérales ou animales tels que farine de
 viande, poudre d’os, de sang, de corne, d’onglons ou de cuir,
-4. les boues d’épuration: boues traitées ou non issues de l’épuration des
-eaux, utilisées telles quelles comme engrais ou ajoutées au compost;
+4.10 les boues d’épuration: boues traitées ou non, provenant de l’épuration
+des eaux communales et utilisées comme engrais;
+
+9
+10
 
 c.
 
 les engrais minéraux: produits fabriqués à partir de substances naturelles ou
 par procédé chimique et substances telles que la cyanamide et l’urée:
 1. les engrais minéraux simples: engrais qui
-
-916.171
-
-Engrais
-
 –
-
-2.
-
 ne contiennent qu’un macro-élément, à raison d’au moins 3 %
 (azote, phosphore, potassium, calcium, magnésium ou soufre); ou
 –
 ne contiennent qu’un macro-élément, à raison d’au moins 3 %,
 combiné avec du potassium, du magnésium ou du soufre comme
 ion d’accompagnement;
-les engrais minéraux composés (engrais NPK, NP, NK, PK): engrais
+2. les engrais minéraux composés (engrais NPK, NP, NK, PK): engrais
 qui
-–
-contiennent au moins deux des macro-éléments azote, phosphore
+– contiennent au moins deux des macro-éléments azote, phosphore
 et potassium, à raison d’au moins 3 % au total; ou
 –
 contiennent un des macro-éléments azote, phosphore ou potassium, ainsi que du calcium, du magnésium ou du soufre ne servant
@@ -203,6 +218,17 @@ g.
 
 les agents de compostage: produits qui accélèrent la décomposition des déchets organiques;
 
+Introduit par le ch. 3 de l’annexe à l'O du 26 mars 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 940).
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 26 mars 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 940).
+
+3
+
+916.171
+
+Agriculture
+
 h.
 
 les amendements: produits qui améliorent les caractéristiques du sol;
@@ -213,13 +239,10 @@ les cultures de micro-organismes pour le traitement des sols, des semences
 ou des plantes: produits qui favorisent la croissance des plantes agricoles
 utiles en fournissant des substances nutritives supplémentaires ou en agissant par symbiose;
 
-j.
-
-les autres produits obtenus à partir de matériel végétal, animal, microbien
-ou minéral et servant à la nutrition des plantes, pour autant qu’ils ne soient
-pas mentionnés ailleurs dans la présente ordonnance (résidus de fermentation, produits à base d’algues, bouillie d’orties, poudre de roche et produits
-similaires);
-
+j.11 les autres produits d’origine végétale, animale, microbienne ou minérale et
+servant à la nutrition des plantes, pour autant qu’ils ne soient pas mentionnés
+ailleurs dans la présente ordonnance (produits à base d’algues, bouillie
+d’orties, poudre de roche et produits similaires);
 k.
 
 les mélanges des produits a à j;
@@ -227,12 +250,6 @@ les mélanges des produits a à j;
 l.
 
 les produits influant sur la biologie du sol: produits qui modifient la synthèse des substances nutritives ou leur libération par l’intermédiaire de micro-organismes présents dans le sol.
-
-3
-
-916.171
-
-Agriculture
 
 3 Au sens de la présente ordonnance, on entend par mise en circulation, le transfert
 
@@ -260,6 +277,10 @@ Liste des engrais
 s’ils correspondent à un type d’engrais contenu dans la liste:
 a.
 
+11
+
+4
+
 engrais minéraux simples;
 
 b.
@@ -278,10 +299,14 @@ e.
 
 amendements minéraux ou organiques;
 
-f.
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 26 mars 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 940).
 
-engrais de ferme et engrais à base de déchets;
+916.171
 
+Engrais
+
+f.12 engrais de ferme et engrais de recyclage;
 g.
 
 additifs aux engrais de ferme.
@@ -302,12 +327,6 @@ pour l’être humain, ou encore qu’il n’est pas garanti que les denrées al
 les objets usuels fabriqués à partir de produits de base traités avec ces matières satisfont aux exigences de la législation sur les denrées alimentaires, l’office peut fixer
 temporairement des exigences supplémentaires pour cet engrais ou annuler
 l’homologation pour la mise en circulation.
-4
-
-916.171
-
-Engrais
-
 Art. 8
 
 Conditions liées à l’inscription
@@ -320,14 +339,14 @@ s’il satisfait aux exigences fixées à l’art. 3;
 
 b.
 
-s’il contient des substances actives, dont l’efficacité et la sécurité d'utilisation sont connues;
+s’il contient des substances actives, dont l’efficacité et la sécurité d’utilisation sont connues;
 
 c.
 
 s’il n’est pas fabriqué à partir de produits animaux comme les farines de
 viande, d’os et de sang.
 
-2 Sont également admis dans la liste des engrais les types d’engrais qui sont autorisés en Suisse et homologués dans un pays qui applique des conditions d'homologation comparables pour les engrais présentant des valeurs caractéristiques similaires.
+2 Sont également admis dans la liste des engrais les types d’engrais qui sont autorisés en Suisse et homologués dans un pays qui applique des conditions d’homologation comparables pour les engrais présentant des valeurs caractéristiques similaires.
 Pour contrôler si ces conditions sont remplies, le département s’en remet aux données contenues dans la liste des engrais du pays d’origine; il prend en considération
 des données plus approfondies pour autant qu’elles sont portées à sa connaissance.
 3 Des types d’engrais sont admis dans la liste des engrais seulement si la protection
@@ -336,7 +355,19 @@ analogie.
 4 Ces dispositions sont sans préjudice des règles du droit de la concurrence et du
 
 droit de la propriété intellectuelle.
+
+12
+
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 26 mars 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 940).
+
+5
+
+916.171
+
 Art. 9
+
+Agriculture
 
 Modification de la liste des engrais
 
@@ -367,23 +398,11 @@ b.
 
 les engrais des catégories suivantes:
 1. les additifs aux engrais, à l’exception de ceux qui sont destinés aux engrais de ferme,
-5
-
-916.171
-
-Agriculture
-
-2.
-3.
-
-les agents de compostage,
-les cultures de micro-organismes pour le traitement des sols, des semences ou des plantes,
-les produits influant sur la biologie du sol,
-les mélanges d’engrais des catégories aux ch. 1 à 4 entre eux ou avec
+2. les agents de compostage,
+3. les cultures de micro-organismes pour le traitement des sols, des semences ou des plantes,
+4. les produits influant sur la biologie du sol,
+5. les mélanges d’engrais des catégories aux ch. 1 à 4 entre eux ou avec
 les catégories figurant à l’art. 7.
-
-4.
-5.
 
 2 Une autorisation de mise en circulation est dans tous les cas requise pour les engrais auxquels des micro-organismes ont été ajoutés, qui consistent en des organismes génétiquement modifiés ou pathogènes, ou qui contiennent de tels organismes.
 Cette règle s’applique aussi aux engrais qui correspondent à un type d’engrais inscrit
@@ -397,7 +416,15 @@ Autorisation
 2 L’office peut limiter la durée de validité d’une autorisation, l’assortir de charges et
 de conditions, et exiger des indications particulières pour la déclaration. Il détermine
 la désignation de l’engrais.
-3 Les engrais qui consistent en des organismes génétiquement modifiés ou pathogènes ou qui contiennent de tels organismes ne peuvent être autorisés que s’ils remplissent les conditions fixées à l’art. 24 de l’ordonnance du 25 août 1999 sur la dissémination dans l’environnement6.
+3 Les engrais qui consistent en des organismes génétiquement modifiés ou pathogènes ou qui contiennent de tels organismes ne peuvent être autorisés que s’ils rem-
+
+6
+
+916.171
+
+Engrais
+
+plissent les conditions fixées à l’art. 24 de l’ordonnance du 25 août 1999 sur la dissémination dans l’environnement13.
 4 Les engrais autorisés au moment de leur première mise en circulation ne doivent
 
 pas être autorisés à nouveau lors des étapes de commercialisation ultérieures.
@@ -413,10 +440,6 @@ régulièrement et spontanément à l’office les nouvelles données concernant
 8 L’office peut en tout temps subordonner une autorisation à des conditions et des
 charges restrictives ou la révoquer, lorsque:
 
-6
-
-6
-
 a.
 
 l’autorisation a été accordée sur la base d’indications fausses ou fallacieuses;
@@ -430,15 +453,9 @@ c.
 
 un engrais autorisé ne correspond plus aux propriétés constatées lors de
 l’octroi de l’autorisation ou que les indications supplémentaires demandées
-
-RS 814.911
-
-916.171
-
-Engrais
-
 par l’office en raison de nouvelles connaissances n’ont pas été fournies dans
 les délais;
+
 d.
 
 de nouvelles connaissances démontrent que l’engrais ne se prête pas à
@@ -462,9 +479,19 @@ b.
 des premières expériences pratiques sont nécessaires pour accorder une autorisation définitive.
 
 2 Les engrais qui consistent en des organismes génétiquement modifiés ou pathogènes ou qui contiennent de tels organismes ne peuvent être autorisés provisoirement
-que s’ils remplissent les conditions fixées à l’art. 24 de l’ordonnance du 25 août
-1999 sur la dissémination dans l’environnement7.
 
+13
+
+RS 814.911
+
+7
+
+916.171
+
+Agriculture
+
+que s’ils remplissent les conditions fixées à l’art. 24 de l’ordonnance du 25 août
+1999 sur la dissémination dans l’environnement14.
 Art. 13
 
 Nouvelle autorisation
@@ -490,16 +517,6 @@ sans aucun doute du même produit que celui du premier requérant.
 ultérieurement, mais au moins jusqu’à l’expiration du délai fixé à l’al. 2, let. b,
 l’office ne peut pas non plus, sans l’approbation du titulaire de la première autorisation, faire usage des indications qu’il lui avait demandées, en raison de connaissances ultérieures, pour prononcer une nouvelle décision.
 
-7
-
-RS 814.911
-
-7
-
-916.171
-
-Agriculture
-
 Section 3
 
 Procédure d’homologation
@@ -510,15 +527,19 @@ Procédure
 
 1 La demande accompagnée d’un dossier complet doit être adressée à l’office.
 2 L’office soumet la demande d’homologation, pour avis, à d’autres services fédéraux si leur domaine de compétence est touché.
-3 Le département peut régler d’autres détails concernant la procédure d'homologa-
+3 Le département peut régler d’autres détails concernant la procédure d’homologation, en particulier les exigences relatives au dossier accompagnant la demande.
 
-tion, en particulier les exigences relatives au dossier accompagnant la demande.
 Art. 15
 
 Dossier de la demande d’inscription sur la liste des engrais
 
 Sauf exigences spéciales, le dossier accompagnant la demande doit contenir au
 moins les indications ci-après:
+
+14
+
+8
+
 a.
 
 le domicile ou le siège social du requérant en Suisse;
@@ -537,6 +558,12 @@ d.
 la preuve que le type d’engrais, s’il est utilisé conformément à l’usage prévu,
 ne produit pas d’effets secondaires intolérables ni ne présente de risque pour
 l’environnement et, partant, pour l’être humain.
+
+RS 814.911
+
+916.171
+
+Engrais
 
 Art. 16
 
@@ -577,21 +604,15 @@ la preuve que l’engrais, s’il est utilisé conformément à l’usage prévu
 produit pas d’effets secondaires intolérables ni ne présente de risque pour
 l’environnement et, partant, pour l’être humain.
 
-2 Pour les additifs aux engrais, les agents de compostage, les amendements, les autres produits obtenus à partir de matériel végétal, animal, microbien ou minéral, et
-les produits influant sur la biologie du sol, il n’est pas nécessaire de fournir de documents prouvant la conformité à l’usage prévu. L’autorité chargée de l'homologa-
+2 Pour les additifs aux engrais, les agents de compostage, les amendements, les au-
 
-8
-
-916.171
-
-Engrais
-
-tion est habilitée à faire savoir au public que la conformité à l’usage prévu n’a pas
+tres produits obtenus à partir de matériel végétal, animal, microbien ou minéral, et
+les produits influant sur la biologie du sol, il n’est pas nécessaire de fournir de documents prouvant la conformité à l’usage prévu. L’autorité chargée de l’homologation est habilitée à faire savoir au public que la conformité à l’usage prévu n’a pas
 été examinée dans le cadre de la procédure d’homologation.
 3 Pour les engrais qui consistent en des organismes génétiquement modifiés ou pa-
 
 thogènes ou qui contiennent de tels organismes, le dossier accompagnant la demande doit en outre remplir les conditions fixées à l’art. 14 de l’ordonnance du
-25 août 1999 sur la dissémination dans l’environnement8.
+25 août 1999 sur la dissémination dans l’environnement15.
 4 Le requérant est tenu de joindre à sa demande ou d’y mentionner les moyens de
 
 preuve tels que rapports relatifs à des recherches scientifiques sur les propriétés et la
@@ -608,7 +629,17 @@ données requises à l’al. 1, let. b, e et f.
 pour la compléter. Si les indications requises ne sont pas fournies dans ce délai, la
 demande n’est pas examinée.
 
+15
+
+RS 814.911
+
+9
+
+916.171
+
 Art. 17
+
+Agriculture
 
 Prise en compte de dossiers de demande étrangers
 
@@ -627,9 +658,6 @@ fin, effectuer ou faire effectuer des essais ou d’autres relevés.
 2 Il renonce à ces essais ou à ces relevés et statue sur la base des pièces justificatives
 
 disponibles lorsque le requérant:
-
-8
-
 a.
 
 ne coopère pas aux essais ou aux relevés, en refusant par exemple de fournir
@@ -640,14 +668,6 @@ b.
 refuse d’assumer la responsabilité des dommages que pourraient occasionner
 ces essais ou ces relevés, sans qu’il y ait eu faute de la part de l’office ou
 d’un tiers.
-
-RS 814.911
-
-9
-
-916.171
-
-Agriculture
 
 3 Lorsque l’engrais consiste en des organismes génétiquement modifiés ou pathogè-
 
@@ -673,6 +693,12 @@ d’engrais figurant sur la liste doit l’annoncer à l’office. L’annonce d
 3 Les engrais annoncés lors de leur première mise en circulation ne doivent plus être
 annoncés lors des étapes de commercialisation ultérieures.
 4 L’annonce obligatoire prévue dans la législation sur le commerce des toxiques demeure réservée.
+
+10
+
+916.171
+
+Engrais
 
 Art. 20
 
@@ -713,12 +739,6 @@ tions fournies lors de l’annonce.
 2 L’annonce d’engrais qui n’est pas confirmée conformément à l’art. 19, al. 1, perd
 sa validité.
 
-10
-
-916.171
-
-Engrais
-
 Chapitre 4
 
 Importation
@@ -732,19 +752,28 @@ Importation d’engrais en vertu de l’art. 160 LAgr
 1 L’office publie en collaboration avec l’OFSP une liste des types d’engrais pouvant
 
 être importés (liste d’engrais commune OFAG-OFSP) en vertu de l’art. 160, al. 7, de
-la LAgr, et de l’art. 3a, al. 1, de la loi du 21 mars 1969 sur les toxiques (LTox)9.
+la LAgr, et de l’art. 3a, al. 1, de la loi du 21 mars 1969 sur les toxiques (LTox)16.
 2 Les engrais figurant sur la liste d’engrais commune OFAG-OFSP ne peuvent être
 importés et mis en circulation en Suisse que dans leur emballage original, tels qu’ils
 sont mis sur le marché par celui qui les fabrique ou les met en circulation dans le
 pays d’origine. Les prescriptions de l’art. 24 doivent être respectées.
-3 Les
+3 Les art. 19, 20, 21, 26 et 28 sont applicables à l’importation de ces engrais lors-
 
-art. 19, 20, 21, 26 et 28 sont applicables à l’importation de ces engrais
-lorsqu’ils sont mis en circulation.
+qu’ils sont mis en circulation.
 4 Les engrais consistant en des organismes génétiquement modifiés ou pathogènes
 
 ou contenant de tels organismes, ne peuvent pas être inscrits sur la liste d’engrais
 commune OFAG-OFSP .
+
+16
+
+RS 813.0
+
+11
+
+916.171
+
+Agriculture
 
 Chapitre 5
 
@@ -760,8 +789,6 @@ l’emballage des engrais ou de passer sous silence des faits qui pourraient tro
 acheteurs ou les utilisateurs quant aux propriétés, à la composition ou aux possibilités d’utilisation d’un engrais.
 2 Sur tous les emballages ou sur les étiquettes fixées à ceux-ci ou, lors de livraisons
 en vrac, sur les documents d’accompagnement, doivent figurer au moins les indications ci-après:
-
-9
 
 a.
 
@@ -781,19 +808,7 @@ d.
 le nom et l’adresse de l’entreprise responsable de la mise dans le commerce
 ou de l’importation;
 
-e.
-
-les matières premières des engrais à base de déchets ou des engrais qui en
-contiennent.
-
-RS 813.0
-
-11
-
-916.171
-
-Agriculture
-
+e.17 les matières premières des engrais de recyclage ou des engrais qui en contiennent.
 3 Les modalités d’emploi, les prescriptions sur les possibilités d’utilisation de
 l’engrais et les conditions liées à son utilisation peuvent être apposées directement
 sur l’emballage ou spécifiées sur une feuille annexée.
@@ -819,11 +834,23 @@ accord avec les autres offices participant à la procédure d’homologation,
 l’office peut accorder exceptionnellement des dérogations à l’obligation de déclaration pour des engrais qui consistent en des organismes génétiquement modifiés pour
 moins de 1 % masse ou qui contiennent de tels organismes pour moins de 1 %
 masse.
+
+17
+
+12
+
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 26 mars 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 940).
+
+916.171
+
+Engrais
+
 3 Pour les engrais génétiquement modifiés, on utilisera les désignations suivantes:
 
 a.
 
-©produit à partir de X modifié par génie génétiqueª10;
+©produit à partir de X modifié par génie génétiqueª18;
 
 b.
 
@@ -843,10 +870,6 @@ citaires que s’ils sont homologués. La publicité ne doit pas contenir d’in
 fallacieuses.
 2 Toute publicité (prospectus, annonces, etc.) doit indiquer clairement:
 
-10
-
-12
-
 a.
 
 la désignation du type d’engrais conformément à la liste des engrais ou, pour
@@ -859,12 +882,6 @@ la dénomination commerciale, pour autant qu’elle soit connue;
 c.
 
 la composition et les teneurs déterminant la valeur des engrais.
-
-X = nom de l’organisme
-
-916.171
-
-Engrais
 
 Chapitre 6
 
@@ -884,7 +901,7 @@ Les entreprises et les personnes qui fabriquent ou mettent en circulation des en
 sont tenues de fournir sur demande à l’office des renseignements sur les produits et
 les quantités commercialisés. La statistique de commercialisation est régie par les
 dispositions de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés
-statistiques fédéraux11.
+statistiques fédéraux19.
 
 Chapitre 7
 
@@ -898,6 +915,19 @@ Exécution
 
 des prescriptions qui en découlent relèvent de l’office; il lui incombe en particulier
 d’autoriser les engrais et de contrôler l’annonce obligatoire.
+
+18
+19
+
+X = nom de l’organisme
+RS 431.012.1
+
+13
+
+916.171
+
+Agriculture
+
 2 Les cantons contrôlent si les engrais mis en circulation respectent les prescriptions
 
 de la présente ordonnance (surveillance du marché). L’office exécute cette tâche à
@@ -923,19 +953,8 @@ domaines de compétence sont touchés.
 2 S’agissant des engrais qui consistent en des organismes génétiquement modifiés ou
 
 pathogènes ou qui contiennent de tels organismes, l’office dirige et coordonne la
-
-11
-
-RS 431.012.1
-
-13
-
-916.171
-
-Agriculture
-
 procédure, en tenant compte de l’ordonnance du 25 août 1999 sur la dissémination
-dans l’environnement12.
+dans l’environnement20.
 Art. 31
 
 Tâches des organes douaniers
@@ -952,13 +971,25 @@ Art. 32
 
 Prélèvement d’échantillons, analyses, tolérances et restrictions
 
-1 Le département peut édicter des prescriptions relatives au prélèvement d'échan-
+1 Le département peut édicter des prescriptions relatives au prélèvement d’échan-
 
 tillons et aux analyses.
 2 Il fixe les écarts admissibles entre la valeur mesurée et la teneur déclarée en subs-
 
 tances déterminant ou diminuant la valeur des engrais (tolérances). Font exception
-les valeurs limites fixées dans l’ordonnance du 9 juin 1986 sur les substances13.
+les valeurs limites fixées dans l’ordonnance du 9 juin 1986 sur les substances21.
+
+20
+21
+
+14
+
+RS 814.911
+RS 814.013
+
+916.171
+
+Engrais
 
 Chapitre 8
 
@@ -969,7 +1000,7 @@ Art. 33
 Abrogation du droit en vigueur
 
 L’ordonnance du 26 janvier 1994 sur la mise dans le commerce des engrais et des
-produits assimilés aux engrais14 est abrogée.
+produits assimilés aux engrais22 est abrogée.
 Art. 34
 
 Modification du droit en vigueur
@@ -986,20 +1017,6 @@ tement selon l’ancien droit jusqu’au 31 décembre 2002.
 soumis au régime de l’autorisation avec l’entrée en vigueur de la présente ordonnance, peuvent être cédés sans autorisation jusqu’au 30 septembre 2003. Quiconque
 souhaite continuer à mettre ces engrais en circulation après le 30 septembre 2003
 devra déposer une demande d’autorisation d’ici le 31 mars 2002.
-12
-13
-14
-
-14
-
-RS 814.911
-RS 814.013
-[RO 1994 700, 1999 303 ch. I 14 2748 annexe 5 ch. 5]
-
-916.171
-
-Engrais
-
 3 Les engrais qui jusqu’ici étaient mis en circulation sans annonce, et qui seront
 soumis au régime de l’annonce avec l’entrée en vigueur de la présente ordonnance,
 peuvent être cédés sans annonce jusqu’au 31 décembre 2001.
@@ -1009,6 +1026,10 @@ Art. 36
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2001.
+
+22
+
+[RO 1994 700, 1999 303 ch. I 14 2748 annexe 5 ch. 5]
 
 15
 
@@ -1021,7 +1042,7 @@ Annexe
 
 Modification du droit en vigueur
 Les actes législatifs ci-dessous sont modifiés comme suit:
-1. Ordonnance du 19 septembre 1983 sur les toxiques15
+1. Ordonnance du 19 septembre 1983 sur les toxiques23
 Remplacement d’une expression
 A l’art. 17a, al. 1, let. a, b, c, et al. 2, ainsi qu’aux art. 17c et 17d, l’expression
 «matière auxiliaire de l’agriculture» est remplacée par «produit phytosanitaire».
@@ -1041,7 +1062,7 @@ Art. 38a, al. 3, let. b et c
 ...
 Art. 38b, al. 1
 ...
-15
+23
 
 16
 
@@ -1058,7 +1079,7 @@ Art. 48c, al. 1
 ...
 Art. 74, al. 2, 2e phrase
 ...
-2. Ordonnance du 9 juin 1986 sur les substances16
+2. Ordonnance du 9 juin 1986 sur les substances24
 Remplacement d’expressions
 Aux art. 21, al. 1, let. c, 59, let. a, et 60, al. 1 et 3, let. a, l’expression «engrais et
 produits assimilés aux engrais» est remplacée par «engrais».
@@ -1081,7 +1102,7 @@ Ch. 25, al. 1, let. a et g
 Ch. 3a
 ...
 
-16
+24
 
 RS 814.013. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -1092,26 +1113,26 @@ ordonnance.
 
 Agriculture
 
-3. Ordonnance du 28 octobre 1998 sur la protection des eaux 17
+3. Ordonnance du 28 octobre 1998 sur la protection des eaux25
 Annexe 4
 Remplacement d’une expression
 Aux ch. 212, phrase introductive et let. a, 221, al. 2, et 222, al. 2, l’expression «engrais et produits assimilés aux engrais» est remplacée par «engrais».
-4. Ordonnance du 25 août 1999 sur la dissémination dans l’environnement18
+4. Ordonnance du 25 août 1999 sur la dissémination dans l’environnement26
 Remplacement d’une expression
 A l’art. 13, al. 2, let. f, l’expression «ordonnance du 26 janvier 1994 sur les engrais»
 est remplacée par «ordonnance du 10 janvier 2001 sur les engrais».
 5. Ordonnance du 22 septembre 1997 sur l’agriculture biologique et
-la désignation des produits végétaux et des denrées alimentaires biologiques19
+la désignation des produits végétaux et des denrées alimentaires biologiques27
 Remplacement d’une expression
 A l’art. 12, al. 2, l’expression «engrais et produits assimilés aux engrais» est remplacée par «engrais».
-6. Ordonnance du 30 novembre 1992 sur les forêts 20
+6. Ordonnance du 30 novembre 1992 sur les forêts28
 Remplacement d’une expression
 A l’art. 27, al. 1, l’expression «engrais et produits assimilés aux engrais» est remplacée par «engrais».
 
-17
-18
-19
-20
+25
+26
+27
+28
 
 18
 
