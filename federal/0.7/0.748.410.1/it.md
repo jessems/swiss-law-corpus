@@ -4,8 +4,8 @@ sr: "0.748.410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/665_664_685"
 title: "Protocollo d'emendamento del 28 settembre 1955 della convenzione per l'unificazione di alcune norme sul trasporto aereo internazionale, firmata a Varsavia il 12 ottobre 1929"
 lang: "it"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/19960215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-19960215-it-pdf-a.pdf"
+version: "1998-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/19980614/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-19980614-it-pdf-a.pdf"
 format: "pdf"
 ---
 

@@ -4,8 +4,8 @@ sr: "0.748.410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/665_664_685"
 title: "Protocole du 28 septembre 1955 portant modification de la convention pour l'unification de certaines règles relatives au transport aérien international, signée à Varsovie le 12 octobre 1929"
 lang: "fr"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/19960215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-19960215-fr-pdf-a.pdf"
+version: "1998-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/19980614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-19980614-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
