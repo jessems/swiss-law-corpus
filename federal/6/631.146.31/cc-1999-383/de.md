@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010801-de-pdf-a.pdf"
+version: "2001-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 28. August 2001)
+vom 20. September 1999 (Stand am 18. September 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -138,6 +138,10 @@ medizinischen Zwecken
 
 10.—
 
+Geniessbare Schlachtnebenprodukte
+von Tieren der Rindvieh-, Schweineoder Schafgattung, gefroren
+Geniessbare Schlachtnebenprodukte
+
 zur Herstellung von
 Tierfutter für andere
 als landwirtschaftliche
@@ -170,13 +174,22 @@ für die Nahrungsmittelindustrie
 10 90
 91 90
 0206.
-
-Geniessbare Schlachtnebenprodukte
-22 90 von Tieren der Rindvieh-, Schweine29 90 oder Schafgattung, gefroren
+22 90
+29 90
+41 91
 41 99
+49 91
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+von Tieren der Rindvieh-, Schweineoder Schafgattung, gefroren
+
 49 99
 90 90
 0206.
+
 Schweineschwarten, frisch, gekühlt oder
 30 91 gefroren
 49 91
@@ -197,10 +210,6 @@ Molke in Pulverform, demineralisiert
 Vogeleier in der Schale, frisch
 00 10
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 —.10
 
 50.—
@@ -220,8 +229,8 @@ Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom
 1432), vom 29. Juni 2000 (AS 2000 1752), vom 12. Sept. 2000 (AS 2000 2483), vom
 29. Sept. 2000 (AS 2000 2533), II der V des EFD vom 5. Dez. 2000 (AS 2001 129), I der
 V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 2001 984 1070),
-vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651) und vom 31. Juli
-2001 (AS 2001 1974).
+vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651), vom 31. Juli
+2001 (AS 2001 1974) und vom 28. Aug. 2001 (AS 2001 2268).
 
 3
 
@@ -1535,9 +1544,9 @@ Behältnissen mit einem Fassungsvermögen von mehr als 3 l
 2102.
 Hefesuspensionen «Metiozim»
 10 99
-Sojasauce
-
 2103.
+
+Sojasauce
 
 Verwendung
 

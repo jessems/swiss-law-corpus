@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010801-fr-pdf-a.pdf"
+version: "2001-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 28 août 2001)
+du 20 septembre 1999 (Etat le 18 septembre 2001)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -147,8 +147,11 @@ buts médicaux
 pour la fabrication de
 gélatine
 
-–.10
+—.10
 
+pour la fabrication de
+fourrages pour animaux
+autres que de rentea
 pour la fabrication de
 fourrages pour animaux
 autres que de rentea
@@ -185,7 +188,10 @@ Couennes de porc, fraîches, réfrigérées
 0206.
 Abats comestibles des animaux des es30 91 pèces bovine, porcine et ovine, congelés
 49 91
+0206. 41 91 Abats comestibles des animaux
+49 91 de l’espèce porcine, congelés
 0207.
+
 Viandes et abats comestibles des
 14 99 volailles du no 0105, congelés
 27 99
@@ -209,6 +215,8 @@ kg brut
 
 —.10
 
+—.10
+
 50.—
 
 35.—
@@ -227,8 +235,8 @@ du 30 nov. 1999 (RO 1999 3550), le ch. II de l’O du DFF du 10 déc. 1999
 du 29 juin 2000 (RO 2000 1752), du 12 sept. 2000 (RO 2000 2483), du 29 sept. 2000
 (RO 2000 2533), le ch. II de l’O du DFF du 5 déc. 2000 (RO 2001 129), le ch. I des O
 du DFF du 8 janv. 2001 (RO 2001 321), du 29 mars 2001 (RO 2001 984 1070), du
-25 mai 2001 (RO 2001 1487), du 29 juin 2001 (RO 2001 1651) et du 31 juillet 2001
-(RO 2001 1974).
+25 mai 2001 (RO 2001 1487), du 29 juin 2001 (RO 2001 1651), du 31 juillet 2001 (RO
+2001 1974) et du 28 août 2001 (RO 2001 2268).
 
 3
 
@@ -985,9 +993,7 @@ Graisses des animaux des espèces
 Stéarine solaire, huile de saindoux,
 00 91 oléostéarine, oléomargarine et huile de
 00 99 suif, non émulsionnées
-
 1504.
-
 Graisses et huiles et leurs fractions, de
 10 98 poissons ou de mammifères marins,
 10 99 même raffinées, mais non chimiquement
@@ -1271,7 +1277,7 @@ alimentaires
 pour usages techniques
 
 142.70
-148.
+148.—
 1.—
 
 *
@@ -1865,6 +1871,14 @@ kaolin, en rouleaux ou en feuilles
 Carton Kraft, couché sur une face
 39 00
 
+5007.
+
+Tissus de soie ou de déchets de soie,
+10 00 écrus, décreusés, blanchis ou teints
+20 10
+20 20
+90 10
+
 pour la fabrication de
 papiers et cartons,
 couches et similaires
@@ -1881,6 +1895,7 @@ matériel de construction
 de stands pour foires
 pour la fabrication
 d’emballages
+broderie industrielle
 
 —.10
 —.35
@@ -1891,6 +1906,7 @@ d’emballages
 6.—
 
 exempt
+150.—
 
 17
 
@@ -1902,15 +1918,15 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
-5007.
+Emploi
 
-Tissus de soie ou de déchets de soie,
-10 00 écrus, décreusés, blanchis ou teints
-20 10
-20 20
-90 10
+Taux du droit
+Fr. par 100
+kg brut
+
 90 20
 5007.
+
 Tissus de Honan et autres tissus simi20 10 laires de l’Asie orientale, entièrement en
 soie sauvage, écrus, décreusés ou
 blanchis
@@ -1920,7 +1936,6 @@ Tissus de laine cardée ou de poils fins
 19 00
 90 00
 5112.
-
 Tissus de laine peignée ou de poils fins
 11 10 peignés
 11 90
@@ -1955,18 +1970,20 @@ Tissus de coton, écrus ou crémés sur
 5402.
 Fils de multifilaments, écrus, blanchis,
 10 00 titrant de 940 à 1880 dtex
+5402.
+
+Fils de filaments synthétiques (autres
+10 00 que les fils à coudre), en polyamide,
+41 00 écrus, blanchis ou matés en blanc, non
+51 00 texturés, simples, de 16,7 décitex ou
+moins, non conditionnés pour la vente
+au détail
+5402.
+Fils de multifilaments, écrus, blanchis
+20 00 ou teints à la buse, d’un titre compris
+de 1100 à 5500 dtex
 
 18
-
-Emploi
-
-Taux du droit
-Fr. par 100
-kg brut
-
-broderie industrielle
-
-150.—
 
 pour la teinture ou pour
 l’impression
@@ -1997,8 +2014,17 @@ broderie industrielle
 
 pour la fabrication de
 cordes, cordelettes, rubans et sangles
+pour le guipage
 
 40.—
+
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+
+10.—
+
+8.—
 
 631.146.31
 
@@ -2010,23 +2036,6 @@ Désignation de la marchandise
 
 5402.
 
-Emploi
-
-Taux du droit
-Fr. par 100
-kg brut
-
-Fils de filaments synthétiques (autres
-10 00 que les fils à coudre), en polyamide,
-41 00 écrus, blanchis ou matés en blanc, non
-51 00 texturés, simples, de 16,7 décitex ou
-moins, non conditionnés pour la vente
-au détail
-5402.
-Fils de multifilaments, écrus, blanchis
-20 00 ou teints à la buse, d’un titre compris
-de 1100 à 5500 dtex
-5402.
 Cordura, fils texturés de polyamide,
 31 00 titrant de 180 à 370 dtex
 5402.
@@ -2035,41 +2044,7 @@ Cordura, fils texturés de polyamide,
 5402.
 Fils de filaments de polyamide, texturés
 32 00 et retors ou câblés
-
-pour le guipage
-
-10.—
-
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-pour le retordage ou le
-tissage
-pour le retordage ou le
-tissage
-pour la fabrication de
-tapis
-
-8.—
-
 5402.
-
-pour le guipage
-
-10.—
-
-pour le guipage
-
-10.—
-
-pour la fabrication
-d’ouvrages de brosserie,
-pinceaux, balais et
-plumeaux
-broderie industrielle
-
-30.—
-
 Fils de filaments synthétiques
 49 00 (élastomères) en polyuréthane, écrus,
 59 00 blanchis ou matés en blanc, simples, non
@@ -2103,34 +2078,11 @@ Tissus de fils de filaments synthétiques,
 Tissus de fils de filaments en alcool de
 71 00 polyvinyle, écrus ou teints, d’un poids
 72 00 n’excédant pas 50 g par m2 (fonds pour
-81 00 broderies chimiques))
+81 00 broderies chimiques)
 82 00
 91 00
 92 00
-
-tissus de fond pour la
-broderie chimique
-
-55.—
-40.—
-70.—
-
-100.—
-
-30.—
-
-19
-
-631.146.31
-
-No du tarif
-
-Bases de la perception des droits
-
-Désignation de la marchandise
-
 5408.
-
 Tissus de fils de filaments artificiels, y
 21 00 compris les tissus obtenus à partir des
 31 00 produits du no 5405, écrus, blanchis ou
@@ -2142,19 +2094,47 @@ Tissus de fibres synthétiques disconti11 00 nues, écrus, blanchis ou teints
 29 10
 91 00
 99 10
-Tissus de fibres synthétiques discontinues, écrus, blanchis ou teints, d’un
-poids par m2
-5513.
-– n’excédant pas 170 g
-11 00/
-29 00
-5514.
+Tissus de fibres synthétiques disconti-
 
 Emploi
 
 Taux du droit
 Fr. par 100
 kg brut
+
+pour le retordage ou le
+tissage
+pour le retordage ou le
+tissage
+pour la fabrication de
+tapis
+pour le guipage
+
+55.—
+
+10.—
+
+pour le guipage
+
+10.—
+
+pour la fabrication
+d’ouvrages de brosserie,
+pinceaux, balais et
+plumeaux
+broderie industrielle
+
+30.—
+
+40.—
+70.—
+
+100.—
+
+tissus de fond pour la
+broderie chimique
+
+30.—
 
 broderie industrielle
 
@@ -2165,12 +2145,38 @@ broderie industrielle
 50.—
 
 broderie industrielle
+
+19
+
+631.146.31
+
+Bases de la perception des droits
+
+No du tarif
+
+Désignation de la marchandise
+
+Emploi
+
+Taux du droit
+Fr. par 100
+kg brut
+
+5513.
+
+nues, écrus, blanchis ou teints, d’un
+poids par m2
+– n’excédant pas 170 g
+
 50.—
 
 – supérieur à 170 g
 
 50.—
 
+11 00/
+29 00
+5514.
 11 00/
 29 00
 5515.
@@ -2204,32 +2210,7 @@ Tissus de fibres artificielles dis11 00 continues, écrus
 91 00
 5906.
 Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pièces
-
-20
-
-broderie industrielle
-
-50.—
-
-broderie industrielle
-
-30.—
-
-pour la fabrication
-d’antidérapants pour
-tapis
-
-38.—
-
-631.146.31
-
-Allégement douanier selon l'emploi
-
-No du tarif
-
 5911.
-
-Désignation de la marchandise
 
 Etoffes pour cardes, avec intercalation
 10 00 ou recouvrement de caoutchouc ou de
@@ -2243,16 +2224,21 @@ conditionnements similaires
 Souliers
 19 00
 
-Emploi
+broderie industrielle
 
-Taux du droit
-Fr. par 100
-kg brut
+50.—
 
+broderie industrielle
+
+30.—
+
+pour la fabrication
+d’antidérapants pour
+tapis
 pour la fabrication de
 garnitures de cardes
 
-5. —
+38.—
 
 pour l’effilochage ou la
 fabrication de chiffons
@@ -2270,31 +2256,61 @@ Véhicules automobiles, usagés, en fer
 pour découpage au
 49 00 ou en acier
 shredder
-7225.
-Tôles magnétiques en acier au silicium, construction de parties
-11 11/ en feuilles ou en bandes, sans égard à la électriques de machines
-19 90 largeur
-et d’appareils
-7226.
-11 11/
-19 90
-7601.
-Aluminium sous forme brute
-pour matriçage, lami20 00
-nage ou étirage
-7605.
-Fils en aluminium
-pour l’étirage et pour
-21 00
-la mise en oeuvre
-industrielle
+
+20
+
+5. —
 
 48.—
 27.—
 exempt
+
+631.146.31
+
+Allégement douanier selon l'emploi
+
+No du tarif
+
+7225.
+
+Désignation de la marchandise
+
+Tôles magnétiques en acier au silicium,
+11 11/ en feuilles ou en bandes, sans égard à la
+19 90 largeur
+
+Emploi
+
+Taux du droit
+Fr. par 100
+kg brut
+
+construction de parties
+électriques de machines
+et d’appareils
+
 —.20
 
+pour matriçage, laminage ou étirage
+pour l’étirage et pour
+la mise en oeuvre
+industrielle
+
 10.—
+
+7226.
+11 11/
+19 90
+7601.
+
+Aluminium sous forme brute
+20 00
+
+7605.
+
+Fils en aluminium
+21 00
+
 —.60
 
 21
