@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20031001-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 9 septembre 2003)
+du 9 décembre 1997 (Etat le 22 décembre 2003)
 
 L’Office fédéral de la communication,
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1;
@@ -26,12 +26,10 @@ vu les art. 2, al, 1, 18, al. 1, 24a, al. 1, 24b, 31a, al. 4, 32, et 52, al. 1,
 de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans le domaine
 des télécommunications3,4
 arrête:
-
 Art. 1
 La liste des prescriptions techniques et administratives relatives aux services de télécommunication figure à l’annexe 1.
 Art. 2
-La liste des plans nationaux de numérotation et des prescriptions techniques et
-administratives relatives aux ressources d’adressage figure à l’annexe 2.
+La liste des plans nationaux de numérotation et des prescriptions techniques et administratives relatives aux ressources d’adressage figure à l’annexe 2.
 Art. 3
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
@@ -97,14 +95,18 @@ d’interface du service universel (2e édition)
 Prescriptions techniques et administratives concernant l’identification de la
 ligne appelante (1re édition)
 
+8.
+
+Prescriptions techniques et administratives concernant les critères de qualité
+du service téléphonique public (1re édition)
+
 Le texte des prescriptions techniques et administratives n’est publié ni au RO ni au RS.
-Il peut être obtenu auprès de l’OFCOM, rue de l’Avenir 44, case postale, 2501 Bienne
-(voir RO 2001 3130, 2002 2673 4226, 2003 3246).
+Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44,
+case postale, 2501 Bienne (voir RO 2001 3130, 2002 2673 4226, 2003 3246 4769).
 
 Services de télécommunication et ressources d’adressage
 
 784.101.113
-
 Annexe 2
 (art. 2)
 
@@ -153,9 +155,8 @@ numéros (3e édition)
 numéros 01 vers 044 (4e édition)
 12. Prescriptions techniques et administratives concernant les numéros courts
 des services de renseignements sur les annuaires (2e édition)
-13. Prescriptions techniques et administratives concernant l’attribution et la
-gestion des noms de domaine de deuxième niveau qui dépendent du
-domaine «.ch»
+13. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine
+«.ch»
 
 6
 
@@ -164,9 +165,10 @@ domaine «.ch»
 9
 
 Le texte des plans nationaux de numérotation et des prescriptions techniques et
-administratives n’est publié ni au RO ni au RS. Il peut être obtenu auprès de l’OFCOM,
-rue de l’Avenir 44, case postale, 2501 Bienne (voir RO 1999 600 2470 3589,
-2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368 3246).
+administratives n’est publié ni au RO ni au RS. Il peut être obtenu auprès de l’Office
+fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne (voir RO
+1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673,
+2003 276 368 3246).
 Approuvé par la Commission fédérale de la communication le 20 août 2003.
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
