@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i veicoli stradali (OETV)"
 short: "OETV"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20030101-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -93,15 +93,12 @@ Abbreviazioni e riferimenti
 
 a.
 
-DATEC12
+DATEC12 per il Dipartimento federale dell’ambiente, dei trasporti,
+dell’energia e delle comunicazioni;13
 
 b.
 
-USTRA14
-
-per il Dipartimento federale dell’ambiente, dei trasporti,
-dell’energia e delle comunicazioni;13
-per l’Ufficio federale delle strade;15
+USTRA14 per l’Ufficio federale delle strade;15
 
 c.
 
@@ -118,6 +115,8 @@ per l’Ufficio federale di metrologia e accreditamento16;
 e.
 
 ...17
+
+...
 
 2 Per
 
@@ -167,12 +166,6 @@ IBC
 
 per la Commissione internazionale dell’illuminazione;
 
-f.
-
-IEC
-
-per la Commission électrotechnique internationale;
-
 RS 0.741.10
 RS 741.511
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -190,6 +183,12 @@ tenuto conto in tutto il presente testo.
 Abrogata dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Esigenze tecniche per i veicoli stradali
+
+f.
+
+IEC
+
+per la Commission électrotechnique internationale;
 
 g.
 
@@ -228,7 +227,7 @@ a.
 
 DPA
 
-per la legge federale sul diritto penale amministrativo19;
+per la legge federale sul diritto penale amministrativo 19;
 
 b.
 
@@ -247,8 +246,8 @@ d.
 
 OCSM
 
-per l’ordinanza del 17 agosto 199422 sulla circolazione
-stradale militare;
+per l’ordinanza del 17 agosto 199422 sulla circolazione stradale
+militare;
 
 e.
 
@@ -256,9 +255,7 @@ OPCi
 
 per l’ordinanza del 19 ottobre 199423 sulla protezione civile;
 
-f.24
-
-OPEBT
+f.24 OPEBT
 
 per l’ordinanza del 9 aprile 199725 sui prodotti elettrici a bassa
 tensione;
@@ -274,8 +271,7 @@ h.
 
 OSStr
 
-per l’ordinanza del 5 settembre 197927 sulla segnaletica
-stradale;
+per l’ordinanza del 5 settembre 197927 sulla segnaletica stradale;
 
 i.
 
@@ -356,8 +352,8 @@ circolazione di persone e veicoli;
 
 r.36 SDR
 
-per l’ordinanza del 29 novembre 200237 concernente il
-trasporto di merci pericolose su strada,
+per l’ordinanza del 29 novembre 200237 concernente il trasporto
+di merci pericolose su strada
 
 s.
 
@@ -375,13 +371,14 @@ del riposo dei conducenti professionali di veicoli a motore;
 
 u.40 OLR 2
 
-per l’ordinanza del 6 maggio 198141 sulla durata del lavoro e
-del riposo dei conducenti professionali di autoveicoli leggeri
-per il trasporto di persone e si automobili pesanti.
+per l’ordinanza del 6 maggio 198141 sulla durata del lavoro e del
+riposo dei conducenti professionali di autoveicoli leggeri per il
+trasporto di persone e si automobili pesanti.
 
 v.42 OETV 3
 
-per l’ordinanza del 2 settembre 199843 concernente le esigenze tecniche per motoveicoli, quadricicli leggeri a motore,
+per l’ordinanza del 2 settembre 199843 concernente le esigenze
+tecniche per motoveicoli, quadricicli leggeri a motore,
 quadricicli a motore e tricicli a motore.
 
 4 I testi delle direttive CE, dei regolamenti CE, di regolamenti ECE, dei trattati ECE
@@ -480,15 +477,18 @@ misurata nel punto in cui gli pneumatici toccano il suolo; in caso di ruote geme
 larghezza è determinante la distanza tra la metà dei due centri dei battistrada.
 4 Tutte le misurazioni sono eseguite con il veicolo scarico (art. 7 cpv. 1), eccettuata
 
-la misurazione del passo dei veicoli delle classi M, N e O.48 Detto passo viene misurato con il veicolo caricato fino al peso totale.
+la misurazione del passo dei veicoli delle classi M, N e O.48 Detto passo viene misurato con il veicolo caricato fino al peso garantito49.
 
 46
 47
 48
+49
 
 Introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
 Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Nuovo termine giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3216). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 5
 
@@ -508,18 +508,14 @@ valutato in 75 kg.
 2 Il «peso effettivo» è il peso reale del veicolo e comprende segnatamente anche il
 
 peso dei passeggeri, del carico e per i veicoli trattori il carico del dispositivo
-d’appoggio e il carico della sella d’appoggio di un rimorchio agganciato.49
+d’appoggio e il carico della sella d’appoggio di un rimorchio agganciato.50
 3 Il
 
 «peso garantito» (peso massimo ammesso tecnicamente) è il peso massimo
 ammesso dal costruttore. Il peso garantito corrisponde alla «massa totale» della terminologia CE.
 
-4 Il «peso totale» è il peso massimo determinante per l’immatricolazione. Il peso
-
-totale deve corrispondere al peso garantito, tranne per i trattori agricoli e i veicoli di
-lavoro. Se il peso massimo ammesso legalmente è inferiore al peso garantito, il peso
-massimo ammesso legalmente vale come peso totale. Il peso totale corrisponde alla
-«massa totale ammessa» della terminologia CE.50
+4 Il «peso totale» è il peso determinante per l’ammissione (art. 9 cpv. 3bis LCStr).
+È il peso effettivo massimo con cui il veicolo può circolare.51
 5 Fatto salvo il capoverso 7, il «carico utile» è la differenza tra il peso totale e il peso
 a vuoto.
 6 Il «peso del convoglio» (peso della combinazione di veicoli) è il peso di una com-
@@ -528,7 +524,7 @@ binazione costituita dal veicolo trattore e rimorchi.
 7 Per motoveicoli a propulsione elettrica, quadricicli leggeri a motore, quadricicli a
 
 motore e tricicli a motore a propulsione elettrica, nel calcolo del peso a vuoto e del
-carico utile non viene tenuto conto del peso delle batterie.51 Il peso totale di questi
+carico utile non viene tenuto conto del peso delle batterie.52 Il peso totale di questi
 veicoli è la somma del peso a vuoto, del carico utile e del peso delle batterie.
 Art. 8
 
@@ -536,25 +532,28 @@ Carichi
 
 1 Il «carico del dispositivo d’appoggio» (carico del timone) è il carico che grava sul
 
-dispositivo di traino (timone del rimorchio) tramite il dispositivo di attacco (dispositivo di agganciamento per rimorchi). ...52
+dispositivo di traino (timone del rimorchio) tramite il dispositivo di attacco (dispositivo di agganciamento per rimorchi). ...53
 2 Il «carico della sella d’appoggio» è la parte di peso del semirimorchio che grava
-sul dispositivo d’attacco del veicolo trattore. ...53
+sul dispositivo d’attacco del veicolo trattore. ...54
 3 Il «carico rimorchiato» è il peso effettivo dei rimorchi trainati da un veicolo tratto-
 
 re. Il carico rimorchiato ammesso rispettivamente il peso del convoglio deve essere
 annotato nella licenza di circolazione del veicolo trattore.
-49
+4 Il «carico dell’asse» è il peso che grava sulla carreggiata tramite le ruote di un asse
+singolo, di un asse doppio o di un asse triplo (art. 67 cpv. 3 ONC).
+
 50
 51
 52
 53
+54
 
 6
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352). Vedi tuttavia l’art. 222c
-qui appresso.
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3216). Vedi tuttavia l’art. 222c qui appresso.
 Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
 Per. abrogato dal n. I dell’O del 6 set. 2000 (RU 2000 2433).
@@ -564,8 +563,6 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
-4 Il «carico dell’asse» è il peso che grava sulla carreggiata tramite le ruote di un asse
-singolo, di un asse doppio o di un asse triplo (art. 67 cpv. 3 ONC).
 5 Il «peso d’aderenza» è il peso che grava sull’asse o sugli assi motori di un veicolo
 
 o di una combinazione di veicoli.
@@ -579,8 +576,8 @@ senza motore definiti di seguito.
 2 I «veicoli climatizzati» sono veicoli le cui carrozzerie fisse o amovibili sono equi-
 
 paggiate appositamente per il trasporto di merci a uno stato di temperatura determinato e le cui pareti laterali, compreso l’isolamento termico, hanno uno spessore di
-almeno 45 mm.54
-3 I «veicoli cingolati» sono veicoli che si muovono mediante cingoli.55
+almeno 45 mm.55
+3 I «veicoli cingolati» sono veicoli che si muovono mediante cingoli.56
 
 Capitolo 2: Autoveicoli
 Art. 10
@@ -592,7 +589,7 @@ Classificazione
 eccettuati i quadricicli leggeri a motore e i quadricicli a motore (art. 15 cpv. 2 e 3) e
 i carri a mano provvisti di motore (art. 17 cpv. 2) – i veicoli a motore a tre ruote se il
 peso a vuoto supera 1000 kg, gli autoveicoli di lavoro come anche i veicoli cingolati
-che non sono considerati motoveicoli.56
+che non sono considerati motoveicoli.57
 2 Gli autoveicoli con un peso totale fino a 3500 kg sono «autoveicoli leggeri»; gli
 
 altri sono «autoveicoli pesanti».
@@ -607,16 +604,20 @@ adibito a locale (officina, magazzino di vendita, esposizione, ufficio, laborato
 ecc.) sono equiparati a quelli adibiti al trasporto di cose. Gli autoveicoli, nei quali
 almeno i tre quarti del volume disponibile (compresi gli spazi per il conducente e
 per il bagaglio) sono allestiti sotto forma di spazio abitabile e per il trasporto di persone vengono equiparati ad autoveicoli adibiti al trasporto di persone e, fino a nove
-posti a sedere (conducente compreso), valgono come autoveicoli adibiti ad abitazione.57
+posti a sedere (conducente compreso), valgono come autoveicoli adibiti ad abitazione.58
 2 Gli autoveicoli di trasporto si suddividono come segue (per quelli adibiti al tra-
 
 sporto di persone e di cose sono determinanti le caratteristiche prevalenti):
+a.
 
-54
 55
 56
 57
+58
 
+le «automobili» sono autoveicoli leggeri per il trasporto di persone con nove
+posti a sedere al massimo, compreso quello del conducente (classe M1 fino a
+3,50 t);
 Nuovo testo giusta il n. II dell’O del 6 mag. 1998 (RU 1998 1465).
 Introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -627,12 +628,6 @@ Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 741.41
 
 Circolazione stradale
-
-a.
-
-le «automobili» sono autoveicoli leggeri per il trasporto di persone con nove
-posti a sedere al massimo, compreso quello del conducente (classe M1 fino a
-3,50 t);
 
 b.
 
@@ -659,11 +654,8 @@ f.
 
 gli «autocarri» sono autoveicoli pesanti per il trasporto di cose (classi N2 e N3);
 
-g.58
-
-i «carri con motore» sono autoveicoli aventi una velocità massima di
+g.59 i «carri con motore» sono autoveicoli aventi una velocità massima di
 30 km/h (tolleranza di misurazione 10 %), che non sono costruiti per il trasporto di persone. Non è applicabile l’articolo 61 capoverso 2 ONC;
-
 h.
 
 i «trattori» sono autoveicoli con passo corto e con un ponte di carico molto
@@ -691,14 +683,15 @@ a un binario.
 3 Gli autoveicoli adibiti ad abitazione e i veicoli il cui interno è adibito a locale
 
 (art. 11 cpv. 1) sono designati nella licenza di circolazione soltanto come autoveicoli
-leggeri o pesanti con un’indicazione sullo scopo al quale sono destinati.59 Se un veicolo serve al trasporto di persone o di cose, devono essere iscritti nella licenza di
+leggeri o pesanti con un’indicazione sullo scopo al quale sono destinati.60 Se un veicolo serve al trasporto di persone o di cose, devono essere iscritti nella licenza di
 circolazione il numero dei posti a sedere e il carico utile. Per i veicoli il cui genere
 può essere modificato con uno scambio di parti importanti può essere rilasciata una
-licenza di circolazione per ognuno di questi generi di veicoli.60
+licenza di circolazione per ognuno di questi generi di veicoli.61
 4 Alla classificazione dei veicoli a motore agricoli si applica l’articolo 161.
-58
+
 59
 60
+61
 
 8
 
@@ -818,7 +811,7 @@ a.
 i veicoli a motore a due ruote collocate una dietro l’altra, che non sono
 ciclomotori giusta l’articolo 18 capoverso 1, con o senza carrozzino laterale;
 
-b.61 le «motoleggere», vale a dire i veicoli a motore a due o tre ruote, aventi una
+b.62 le «motoleggere», vale a dire i veicoli a motore a due o tre ruote, aventi una
 velocità massima per la loro costruzione di 45 km/h e una cilindrata di
 50 cm3 massima con motore a combustione interna. Le motoleggere a tre
 ruote hanno un peso totale a vuoto di 0,27 t al massimo;
@@ -840,14 +833,14 @@ peso a vuoto di 1,00 t al massimo, che non sono considerati motoleggere.
 
 vuoto di 0,35 t al massimo, una velocità per la loro costruzione di 45 km/h al massimo e una cilindrata di 50 cm3 al massimo con motore ad accensione comandata.
 Per gli altri motori, la potenza nominale massima è di 4 kW. Ai quadricicli leggeri a
-motore si applicano le prescrizioni concernenti le motoleggere.62
+motore si applicano le prescrizioni concernenti le motoleggere. 63
 3 I «quadricicli a motore» sono veicoli a motore con quattro ruote, un peso a vuoto
 
 di 0,40 t al massimo rispettivamente 0,55 t per veicoli adibiti al trasporto di cose e
 una prestazione nominale massima del motore di 15 kW. A siffatti veicoli si applicano le prescrizioni concernenti i tricicli a motore.
 
-61
 62
+63
 
 10
 
@@ -880,15 +873,22 @@ presenza di ruote di sostegno non impedisce di classificare il veicolo come mono
 2 I «carri a mano provvisti di motore» sono veicoli a motore a più assi con tre o più
 
 ruote, costruiti unicamente per essere guidati da una persona a piedi.
-Art. 18
+Art. 1864
 
 Ciclomotori
 
 Sono «ciclomotori»:
-a.63 i veicoli ad un posto aventi una velocità massima per la loro costruzione di
+a.
+
+i «ciclomotori leggeri», vale a dire i veicoli ad un posto, con due ruote collocate una dietro l’altra, aventi un ausilio elettrico del pedale fino a una velocità massima di 25 km/h e una potenza nominale massima di 0,25 kW;
+
+b.
+
+altri veicoli ad un posto con una velocità massima per la loro costruzione di
 30 km/h a rodaggio avvenuto su strada piana e una cilindrata massima di
 50 cm3 per motori a combustione interna;
-b.
+
+c.
 
 le «carrozzelle per invalidi», vale a dire sedie a rotelle a un posto, con tre o
 più ruote e un dispositivo di propulsione proprio per il trasporto di conducenti invalidi, aventi una velocità massima per la loro costruzione di 30 km/h
@@ -906,11 +906,10 @@ essere trainati. I carrelli di sostegno non sono considerati rimorchi.
 2 Ai veicoli a motore che sono trainati con l’ausilio di un timone, come se fossero
 
 rimorchi, si applicano per analogia le prescrizioni concernenti i rimorchi.
+64
 
-63
-
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3216).
 
 11
 
@@ -938,7 +937,7 @@ b.
 
 i «rimorchi per il trasporto di persone» sono rimorchi equipaggiati specialmente per il trasporto di persone;
 
-c.64 i «rimorchi abitabili» sono rimorchi in cui almeno i tre quarti del volume a
+c.65 i «rimorchi abitabili» sono rimorchi in cui almeno i tre quarti del volume a
 disposizione (incl. portabagagli) sono equipaggiati come vano d’abitazione;
 d.
 
@@ -953,7 +952,7 @@ a.
 i «rimorchi normali» sono rimorchi il cui dispositivo di trazione (timone)
 può ruotare in direzione verticale rispetto al rimorchio;
 
-b.65 i «rimorchi destinati al trasporto di carichi lunghi» sono rimorchi il cui
+b.66 i «rimorchi destinati al trasporto di carichi lunghi» sono rimorchi il cui
 carico, con o senza ponte ausiliario, poggia mediante un anello girevole o un
 altro dispositivo d’agganciamento idoneo anche sul veicolo trattore o su un
 altro rimorchio in modo rotante;
@@ -980,8 +979,8 @@ Classificazione dei rimorchi di trasporto secondo il diritto CE.
 
 1 I rimorchi di trasporto sono classificati come segue:
 
-64
 65
+66
 
 12
 
@@ -1022,7 +1021,7 @@ Generi di rimorchi di lavoro
 
 1 I «rimorchi di lavoro» sono rimorchi con al massimo una superficie di carico limi-
 
-tata per gli utensili e il carburante con i quali non sono trasportate cose, ma che servono come macchine di lavoro.66
+tata per gli utensili e il carburante con i quali non sono trasportate cose, ma che servono come macchine di lavoro.67
 2 Sono equiparati a questi rimorchi:
 
 a.
@@ -1071,7 +1070,7 @@ propria trainati o spinti da una persona a piedi.
 
 slitte, destinati ad essere trainati da animali.
 
-66
+67
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
@@ -1081,10 +1080,10 @@ Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Circolazione stradale
 
-3 I «carrelli di sostegno» sono veicoli senza propulsione propria equipaggiati per ri-
+3 I «carrelli di sostegno» sono veicoli senza propulsione propria equipaggiati per
 
-morchiare veicoli.
-Art. 2467
+rimorchiare veicoli.
+Art. 2468
 
 Velocipedi e velocipedi per bambini
 
@@ -1096,7 +1095,7 @@ nici, funzionano azionati esclusivamente dalla forza delle persone che vi sono s
 velocipede, ma sono previsti specialmente per l’impiego da parte di bambini in età
 prescolastica e non dispongono dell’equipaggiamento completo previsto per i velocipedi, compreso il contrassegno.
 
-Capitolo 5:68 Veicoli speciali
+Capitolo 5:69 Veicoli speciali
 Art. 25
 
 Definizione
@@ -1106,9 +1105,9 @@ Definizione
 altri motivi imperativi, non possono soddisfare le prescrizioni concernenti le dimensioni, il peso o le condizioni del percorso circolare.
 2 I veicoli speciali vengono ammessi soltanto nella misura in cui una deroga dalle
 prescrizioni è necessaria e la sicurezza stradale non viene pregiudicata.
-3 Il rilascio di permessi per l’impiego di veicoli speciali si fonda sugli articoli 78-85
-ONC.
+3 Il rilascio di permessi per l’impiego di veicoli speciali si fonda sugli articoli 78–85
 
+ONC.
 Art. 26
 
 Veicoli cingolati
@@ -1129,8 +1128,8 @@ figurano nell’allegato 3.
 messo e non sono considerati veicoli speciali:
 a.
 
-67
 68
+69
 
 14
 
@@ -1160,7 +1159,7 @@ Altri veicoli con larghezza eccessiva
 
 I seguenti veicoli con larghezza eccessiva possono circolare senza permesso e non
 sono considerati veicoli speciali:
-a.69 i veicoli a motore con i necessari accessori, montati temporaneamente, di
+a.70 i veicoli a motore con i necessari accessori, montati temporaneamente, di
 una larghezza fino a 3,50 m o con i necessari dispositivi sgombraneve montati temporaneamente;
 b.
 
@@ -1188,13 +1187,13 @@ Principio
 devono essere sottoposti singolarmente a un controllo ufficiale e i dati necessari per
 l’immatricolazione devono essere rilevati. I rimorchi sono controllati insieme a veicoli trattori idonei. La procedura d’immatricolazione si fonda sugli articoli 71 segg.
 OAC, per i ciclomotori sugli articoli 90 a 96 OAC.
-2 L’esame d’immatricolazione è effettuato da esperti cantonali. È competente l’autorità d’immatricolazione del Cantone nel quale il veicolo è immatricolato.70
+2 L’esame d’immatricolazione è effettuato da esperti cantonali. È competente l’autorità d’immatricolazione del Cantone nel quale il veicolo è immatricolato.71
 3 Sono salvi gli esami d’immatricolazione eseguiti da servizi federali per veicoli con
 targhe della Confederazione oppure in seguito al loro uso al servizio della Confederazione o ad una sorveglianza federale derivante dal diritto dei trasporti. L’esame
 cantonale non è eseguito.
 
-69
 70
+71
 
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
@@ -1210,13 +1209,13 @@ Circolazione stradale
 
 re oggetto di una taratura regolare (art. 1 cpv. 2 OATV). Se la taratura non è possibile, i mezzi di controllo devono essere fabbricati e indicare i risultati secondo una
 norma nazionale. In questo caso, devono essere oggetto di una manutenzione almeno una volta all’anno da parte dell’organo di controllo o di terzi, conformemente alle
-indicazioni del costruttore.71
-5 Per le modifiche ai veicoli apportate tra l’esame d’immatricolazione e l’immatricolazione vige l’articolo 34 capoverso 2.72
+indicazioni del costruttore.72
+5 Per le modifiche ai veicoli apportate tra l’esame d’immatricolazione e l’immatricolazione vige l’articolo 34 capoverso 2.73
 
 Art. 30
 
-Esame singolo prima dell’immatricolazione mediante controllo di
-funzione
+Esame singolo prima dell’immatricolazione mediante controllo
+di funzione
 
 1 L’esame singolo è limitato a un controllo di funzione dei dispositivi più importanti
 (segnatamente dispositivo di sterzo, freni, illuminazione) e dei dispositivi d’agganciamento di veicoli trattori e rimorchi in caso di:
@@ -1252,16 +1251,16 @@ e.
 veicoli, sistemi di veicoli e parti di veicoli che dispongono di dichiarazioni
 di conformità giusta gli articoli 2 lettera f e 14 OATV;
 
-f.73 veicoli, sistemi di veicoli e parti di veicoli nella misura in cui dispongono di
+f.74 veicoli, sistemi di veicoli e parti di veicoli nella misura in cui dispongono di
 rapporti di perizia conformi alle prescrizioni di cui nell’allegato 2, che sono
-stati allestiti dai servizi d’esame elencati nell’allegato 2 OATV o riconosciuti dall’USTRA conformemente all’articolo 17 capoverso 2 OATV.74
-2 I documenti devono essere redatti nelle lingue tedesca, francese, italiana o inglese.75 Possono essere riconosciuti documenti in altre lingue se è prodotta una traduzione autenticata in una delle lingue summenzionate.
+stati allestiti dai servizi d’esame elencati nell’allegato 2 OATV o riconosciuti dall’USTRA conformemente all’articolo 17 capoverso 2 OATV.75
+2 I documenti devono essere redatti nelle lingue tedesca, francese, italiana o inglese.76 Possono essere riconosciuti documenti in altre lingue se è prodotta una traduzione autenticata in una delle lingue summenzionate.
 
-71
 72
 73
 74
 75
+76
 
 16
 
@@ -1299,7 +1298,7 @@ a fare uso di approvazioni del tipo e garantiscono una fornitura in perfetto sta
 2 Questa delega può estendersi ad autoveicoli leggeri, rimorchi con un peso totale
 
 fino a 3,50 t, motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli
-a motore.76
+a motore. 77
 3 Tale autorizzazione non vale per i veicoli che si scostano dall’esecuzione approvata del tipo.
 4 La persona autorizzata deve verificare ciascun veicolo in tutti gli elementi essen-
 
@@ -1316,7 +1315,7 @@ successivo ufficiale. L’autorità di immatricolazione può affidare questi esa
 alle prescrizioni.
 1bis L’esame successivo comprende:
 
-76
+77
 
 a.
 
@@ -1356,14 +1355,14 @@ gli altri impianti e dispositivi;
 
 h.
 
-il comportamento in materia di emissioni.77
+il comportamento in materia di emissioni.78
 
 2 Vigono i seguenti intervalli d’esame:
 
-77
 78
 79
 80
+81
 
 18
 
@@ -1371,7 +1370,7 @@ a.
 
 la prima volta un anno dopo la prima messa in circolazione, in seguito ogni
 anno, per:
-1.78 veicoli adibiti al trasporto professionale di persone, eccettuati i veicoli
+1.79 veicoli adibiti al trasporto professionale di persone, eccettuati i veicoli
 usati conformemente all’articolo 4 capoverso 1 lettera d OLR 2,
 2. autobus,
 3. rimorchi adibiti al trasporto di persone,
@@ -1382,7 +1381,7 @@ b.
 
 la prima volta quattro anni dopo la prima messa in circolazione, poi tre anni
 dopo questo primo controllo, in seguito ogni due anni, per:
-1.79 motoveicoli,
+1.80 motoveicoli,
 2. quadricicli leggeri a motore, quadricicli a motore e tricicli a motore,
 3. automobili leggere e pesanti,
 4. furgoncini,
@@ -1399,7 +1398,7 @@ ogni tre anni, per i seguenti veicoli muniti di targhe:
 1. carri con motore,
 2. trattori,
 3. autoveicoli di lavoro,
-4.80 veicoli agricoli,
+4.81 veicoli agricoli,
 5. monoassi,
 6. rimorchi di tutti questi generi di veicoli,
 7. rimorchi di lavoro, esclusi i rimorchi del servizio antincendio e della
@@ -1431,8 +1430,8 @@ sivo anche fuori dell’intervallo d’esame di cui nel capoverso 2.
 Cantoni, in seguito al loro uso al servizio della Confederazione o ad una sorveglianza federale derivante dal diritto di trasporto, informano le autorità di immatricolazione del risultato dell’esame. L’esame cantonale non è eseguito.
 6 I veicoli di detentori che beneficiano di privilegi e immunità diplomatici o conso-
 
-lari sono esonerati dall’obbligo dell’esame periodico.81
-7 Per quanto concerne i mezzi di controllo, è applicabile l’articolo 29 capoverso 4.82
+lari sono esonerati dall’obbligo dell’esame periodico.82
+7 Per quanto concerne i mezzi di controllo, è applicabile l’articolo 29 capoverso 4.83
 
 Art. 34
 
@@ -1445,7 +1444,7 @@ Questi veicoli devono essere sottoposti a esame successivo.
 2 Il detentore deve notificare all’autorità di immatricolazione le modifiche apportate
 
 ai veicoli. I veicoli modificati devono essere sottoposti a esame successivo prima di
-un ulteriore impiego. L’esame concerne segnatamente:83
+un ulteriore impiego. L’esame concerne segnatamente:84
 a.
 
 modifica della classificazione del veicolo;
@@ -1479,13 +1478,13 @@ h.
 
 montaggio di un dispositivo d’aggancio;
 
-i.84 la messa fuori servizio di sistemi di sicurezza o loro parti (ad es. airbag, tenditori di cinture di sicurezza) nella misura in cui non sia prevista dal
+i.85 la messa fuori servizio di sistemi di sicurezza o loro parti (ad es. airbag, tenditori di cinture di sicurezza) nella misura in cui non sia prevista dal
 costruttore, non possa essere effettuata dal conducente stesso e non sia di
 volta in volta notificata;
-81
 82
 83
 84
+85
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Introdotto dal n. I dell’O del 15 giu. 2001, in vigore dal 1° giu. 2002 (RU 2002 1181).
@@ -1500,16 +1499,16 @@ Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 
 Circolazione stradale
 
-j.85 il non riassetto di sistemi di sicurezza difettosi o non funzionanti o loro parti
+j.86 il non riassetto di sistemi di sicurezza difettosi o non funzionanti o loro parti
 (ad es. airbag, tenditori di cinture di sicurezza);
-k.86 tutte le altre modifiche importanti.
+k.87 tutte le altre modifiche importanti.
 2bis Sono esonerati dall’obbligo di notifica e dall’obbligo d’esame i veicoli giusta gli
 articoli 27 capoverso 2 e 28 come anche i veicoli che temporaneamente presentano
-la medesima attrezzatura senza superare la larghezza ammessa.87
+la medesima attrezzatura senza superare la larghezza ammessa.88
 3 Il detentore deve notificare all’autorità di immatricolazione altri fatti nuovi da
 iscrivere nella licenza di circolazione.
 4 I veicoli adattati all’infermità di un conducente fisicamente invalido devono sottostare all’esame successivo.
-5 Per quanto concerne i mezzi di controllo, è applicabile l’articolo 29 capoverso 4.88
+5 Per quanto concerne i mezzi di controllo, è applicabile l’articolo 29 capoverso 4.89
 
 Capitolo 3:
 Manutenzione del sistema antinquinamento e controlli successivi
@@ -1532,7 +1531,7 @@ b.
 in caso di necessità, la regolazione, la rimessa in stato oppure la sostituzione
 delle parti determinanti;
 
-c.89 per i veicoli sprovvisti di un sistema OBD riconosciuto, una misurazione del
+c.90 per i veicoli sprovvisti di un sistema OBD riconosciuto, una misurazione del
 tenore di monossido di carbonio (CO), idrocarburi (HC) e anidride carbonica (CO2) dei gas di scarico al regime del minimo, inoltre per veicoli con
 catalizzatore regolato a tre vie una misurazione del tenore di monossido di
 carbonio (CO) e di idrocarburi (HC) dei gas di scarico a regime elevato,
@@ -1543,11 +1542,11 @@ motore ad accensione per compressione (art. 59a cpv. 1 ONC) comprende:
 
 a.
 
-85
 86
 87
 88
 89
+90
 
 20
 
@@ -1570,20 +1569,20 @@ b.
 in caso di necessità, la regolazione, la rimessa in stato oppure la sostituzione
 delle parti determinanti;
 
-c.90 per i veicoli sprovvisti di un sistema OBD riconosciuto, una misurazione
+c.91 per i veicoli sprovvisti di un sistema OBD riconosciuto, una misurazione
 delle emissioni di fumo in accelerazione libera con uno strumento di misurazione ammesso per controlli ufficiali.
 3 Sono autorizzate a effettuare i lavori di manutenzione del sistema antinquinamento
 
 le persone e le aziende site sul territorio della Confederazione o sul territorio doganale svizzero che dispongono delle conoscenze tecniche, della documentazione
 professionale, degli attrezzi e delle installazioni necessari per effettuare correttamente i lavori in questione, nonché degli apparecchi per la misurazione dei gas di
-scarico e di fumo ammessi dal Dipartimento federale di giustizia e polizia91.
+scarico e di fumo ammessi dal Dipartimento federale di giustizia e polizia92.
 4 Prima della prima messa in circolazione, il costruttore, il titolare dell’approvazione
 svizzera del tipo o il rappresentante della marca rilascia al detentore un documento
 di manutenzione del sistema antinquinamento. Per i veicoli sprovvisti di sistemi
 OBD riconosciuti vi devono figurare le indicazioni di regolazione, le condizioni di
 misurazione e i valori di riferimento che garantiscono, secondo le indicazioni del
 costruttore, il funzionamento perfetto delle parti importanti in materia di gas di scarico. Per i veicoli equipaggiati di un motore ad accensione per compressione devono
-inoltre essere annotati i piombi e i sigilli apposti sulle parti o gli elementi di regolazione rilevanti in materia di gas di scarico.92
+inoltre essere annotati i piombi e i sigilli apposti sulle parti o gli elementi di regolazione rilevanti in materia di gas di scarico.93
 5 Dopo ogni servizio di manutenzione del sistema antinquinamento, la persona che
 ha proceduto ai lavori, oppure un responsabile dell’azienda in questione, ne attesta
 l’esecuzione con un’iscrizione nel documento di manutenzione del sistema antinquinamento. Il detentore riceve un autoadesivo che dovrebbe essere apposto in modo
@@ -1604,9 +1603,9 @@ documento di manutenzione del sistema antinquinamento.
 
 a.
 
-90
 91
 92
+93
 
 il servizio di manutenzione non è stato effettuato affatto oppure non è stato
 effettuato secondo le prescrizioni;
@@ -1626,7 +1625,8 @@ Circolazione stradale
 
 b.
 
-l’equipaggiamento rilevante in materia di gas di scarico presenta difetti, carenze o regolazioni scorrette;
+l’equipaggiamento rilevante in materia di gas di scarico presenta difetti,
+carenze o regolazioni scorrette;
 
 c.
 
@@ -1689,25 +1689,26 @@ l.
 
 gomme dei paraurti e gomme di protezione;
 
-m.93 piattaforme elevatrici, rampe di carico e dispositivi analoghi che non superano 0,20 m in stato di marcia, nella misura in cui la capacità di carico non
+m.94 piattaforme elevatrici, rampe di carico e dispositivi analoghi che non superano 0,20 m in stato di marcia, nella misura in cui la capacità di carico non
 sia aumentata;
+n.
 
-93
+94
+95
 
 22
 
+dispositivi d’agganciamento ai veicoli a motore;95
+
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Esigenze tecniche per i veicoli stradali
 
-n.
-
 741.41
 
-dispositivi d’agganciamento ai veicoli a motore;94
-
-o.95 dispositivi d’appoggio dei veicoli equipaggiati per il trasporto di veicoli a
+o.96 dispositivi d’appoggio dei veicoli equipaggiati per il trasporto di veicoli a
 motore con ruote disposte simmetricamente (art. 65 cpv. 3 ONC), se questi
 dispositivi sono scorrevoli.
 1bis La larghezza del veicolo è misurata sulle parti fisse più esterne del veicolo,
@@ -1734,10 +1735,7 @@ e.
 
 dispositivi d’illuminazione;
 
-f.96
-
-piatteforme elevatrici, rampe di carico e dispositivi analoghi che non superano 1 cm da ciascun lato in stato di funzionamento per i veicoli delle categorie N2 e N3;
-
+f.97 piatteforme elevatrici, rampe di carico e dispositivi analoghi che non superano 1 cm da ciascun lato in stato di funzionamento per i veicoli delle categorie N2 e N3;
 g.
 
 specchi retrovisori e loro supporti, indicatori d’ingombro;
@@ -1757,11 +1755,11 @@ catene per la neve;
 l.
 
 stabilizzatori aerodinamici di materiale molle con sezione trasversale di 5×5
-cm circa, fissati lateralmente al telone del veicolo.97
+cm circa, fissati lateralmente al telone del veicolo.98
 
 2 La lunghezza dei rimorchi normali comprende il dispositivo di traino (timone)
 estratto in posizione orizzontale fino al centro (asse di rotazione) del dispositivo di
-attacco.98
+attacco.99
 3 Le parti di veicoli o gli apparecchi di lavoro possono sporgere anteriormente al
 
 massimo di 3,00 m dal centro del dispositivo di guida.
@@ -1773,14 +1771,16 @@ Pesi
 
 metro tecnico, anche se divergono dalle prescrizioni svizzere, le dimensioni e i pesi
 fissati nelle seguenti direttive:
+a.
 
-94
-95
 96
 97
 98
+99
 
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Direttiva n. 96/53 del Consiglio, del 25 luglio 1996, che stabilisce, per taluni
+veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel traffico nazionale e internazionale e i pesi massimi autorizzati nel
+traffico internazionale;
 Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
@@ -1792,19 +1792,13 @@ Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 200
 
 741.41
 
-Circolazione stradale
-
-a.
-
-Direttiva n. 96/53 del Consiglio, del 25 luglio 1996, che stabilisce, per taluni
-veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel traffico nazionale e internazionale e i pesi massimi autorizzati nel
-traffico internazionale;
-
 b.
+
+Circolazione stradale
 
 Direttiva n. 97/27 del Parlamento europeo e del Consiglio, del 22 luglio
 1997, concernente le masse e le dimensioni di alcune categorie di veicoli a
-motore e dei loro rimorchi e che modifica la direttiva n. 70/156/CEE.99
+motore e dei loro rimorchi e che modifica la direttiva n. 70/156/CEE.100
 
 2 L’asse sterzabile deve sopportare almeno il 20 per cento del peso effettivo su strada piana in caso di veicolo vuoto occupato soltanto dal conducente.
 3 Il peso d’aderenza non può essere inferiore al 25 per cento del peso effettivo del
@@ -1829,7 +1823,7 @@ ghezza superiore a 18,00 m entrano con un movimento in linea retta nella superfi
 a corona circolare di cui al capoverso 1, nessuna loro parte deve discostarsi oltre
 0,60 m dal piano verticale tangente al lato del veicolo orientato verso l’esterno nel
 suo movimento in linea retta. Nel caso degli autobus snodati, nella posizione iniziale
-le due unità del veicolo devono essere allineate a questo piano.100
+le due unità del veicolo devono essere allineate a questo piano.101
 Art. 41
 
 Costruttori, garanzie di peso
@@ -1843,11 +1837,18 @@ direttamente a tutte le fasi della costruzione del veicolo, del sistema o della 
 veicolo, oggetto dell’approvazione del tipo rispettivamente della procedura d’immatricolazione.
 2 Il costruttore deve fornire una garanzia per il peso massimo ammesso tecnicamente, per il carico rimorchiato ammesso tecnicamente e, per i veicoli a più assi,
 forniti senza carrozzeria, per la capacità di carico di ogni asse.
+2bis Una dichiarazione di garanzia giusta il capoverso 2 è riconosciuta se:
 
-99
+a.
+
 100
+101
 
 24
+
+il costruttore dispone dell’infrastruttura necessaria per l’esecuzione della
+perizia o affida questo compito a un organo peritale che soddisfi le esigenze
+delle norme armonizzate riguardanti l’esercizio di laboratori d’esame (EN
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Introdotto dal n. I dell’O del 16 ott. 2002, in vigore dal 1° dic. 2002 (RU 2002 3567).
@@ -1856,16 +1857,8 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
-2bis Una dichiarazione di garanzia giusta il capoverso 2 è riconosciuta se:
-
-a.
-
-il costruttore dispone dell’infrastruttura necessaria per l’esecuzione della
-perizia o affida questo compito a un organo peritale che soddisfi le esigenze
-delle norme armonizzate riguardanti l’esercizio di laboratori d’esame (EN
-45001)101, oppure abilitato a effettuare le perizie dall’autorità competente
+45001)102, oppure abilitato a effettuare le perizie dall’autorità competente
 del proprio Stato;
-
 b.
 
 il costruttore effettua un controllo sistematico di qualità interno all’azienda
@@ -1874,7 +1867,7 @@ il costruttore effettua un controllo sistematico di qualità interno all’azien
 c.
 
 l’USTRA e l’autorità d’immatricolazione hanno accesso ai dati, ai metodi di
-calcolo e ai risultati delle perizie.102
+calcolo e ai risultati delle perizie.103
 
 3 Il peso garantito deve essere uguale per tutti i veicoli della medesima versione di
 
@@ -1883,11 +1876,11 @@ dell’allegato II lettera B della direttiva n. 70/156 del Consiglio, del 6 febb
 concernente il ravvicinamento delle legislazioni degli Stati membri relative all’immatricolazione dei veicoli a motore e dei loro rimorchi. A motoveicoli, quadricicli
 leggeri a motore, quadricicli a motore e tricicli a motore si applicano le definizioni
 giusta l’articolo 2 della direttiva n. 92/61 del Consiglio, del 30 giugno 1992, relativa
-all’omologazione dei veicoli a motore a due o tre ruote.103 Sono fatte salve le modifiche del peso garantito dal costruttore del veicolo in connessione con un cambiamento di modello.104
+all’omologazione dei veicoli a motore a due o tre ruote.104 Sono fatte salve le modifiche del peso garantito dal costruttore del veicolo in connessione con un cambiamento di modello.105
 4 Se una garanzia dà luogo a dubbi, l’USTRA – l’autorità di immatricolazione per i
 
 veicoli esonerati dall’obbligo dell’approvazione del tipo – può chiedere un esame di
-un laboratorio di controllo riconosciuto dall’USTRA105. L’autorità richiedente può
+un laboratorio di controllo riconosciuto dall’USTRA106. L’autorità richiedente può
 stabilire, d’intesa con il laboratorio di controllo, la necessaria portata del controllo.
 Le garanzie con limiti manifestamente troppo bassi non sono accettate. La garanzia è
 rifiutata se il costruttore l’ha stabilita per la Svizzera considerevolmente più bassa
@@ -1895,15 +1888,22 @@ che per l’estero.
 5 Se per un veicolo trasformato non esiste una garanzia conformemente al capoverso
 
 2, essa può essere fornita da chi ha effettuato la trasformazione se un rapporto di un
-laboratorio di controllo riconosciuto dall’USTRA106 attesta la sicurezza di funzionamento e della circolazione stradale. L’autorità di immatricolazione stabilisce con il
+laboratorio di controllo riconosciuto dall’USTRA107 attesta la sicurezza di funzionamento e della circolazione stradale. L’autorità di immatricolazione stabilisce con il
 laboratorio la necessaria portata del controllo.
+Art. 42
 
-101
+Modifica del peso garantito, pesi all’estero108
+
+1 L’innalzamento del peso garantito o della forza portante degli assi presuppone in
+singoli casi che le parti portanti del veicolo o dell’asse siano adeguatamente rinforzate oppure siano apportate altre modifiche determinanti quanto al peso, previa
+
 102
 103
 104
 105
 106
+107
+108
 
 Norma svizzera SN o norma europea EN 45001, ottenibile presso l’Associazione «SNV»,
 Zurigo.
@@ -1914,28 +1914,24 @@ Nuova espressione giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott.
 (RU 2000 2433).
 Nuova espressione giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3216).
 
 25
 
 741.41
 
-Art. 42
-
 Circolazione stradale
 
-Modifica del peso garantito e del peso totale, pesi all’estero
-
-1 L’innalzamento del peso garantito o della forza portante degli assi presuppone in
-
-singoli casi che le parti portanti del veicolo o dell’asse siano adeguatamente rinforzate oppure siano apportate altre modifiche determinanti quanto al peso, previa
-approvazione dell’autorità di immatricolazione.107 Per l’aumento del peso garantito
+approvazione dell’autorità di immatricolazione.109 Per l’aumento del peso garantito
 è necessaria una nuova garanzia del costruttore giusta l’articolo 41 capoverso 2.
 2 Non sono autorizzate modifiche al veicolo se comportano un abbassamento del
-peso totale. È eccettuato l’adeguamento del veicolo a un’approvazione del tipo esistente.108
+peso garantito.110 È eccettuato l’adeguamento del veicolo a un’approvazione del tipo
+esistente.111
 3 Per corse all’estero possono essere autorizzati pesi superiori a quelli ammessi in
-
 Svizzera a condizione che siano rispettate tutte le prescrizioni svizzere concernenti
-la costruzione e l’equipaggiamento stabilite dal USTRA109 e che sembrino giustificate anche per la circolazione internazionale.
+la costruzione e l’equipaggiamento stabilite dal USTRA112 e che sembrino giustificate anche per la circolazione internazionale.
+
 Art. 43
 
 Carico sul tetto
@@ -1950,8 +1946,8 @@ Identificazione del veicolo, contrassegno del motore
 1 Fatto salvo il capoverso 3, in un punto facilmente accessibile deve essere fissata
 
 una targhetta di materiale resistente con iscritti in maniera indelebile il nome del
-costruttore, il numero di identificazione del veicolo (numero del telaio ad es. codiceVIN con 17 cifre), il peso totale, il peso totale del convoglio (in caso di veicoli trattori), il carico sull’asse dei singoli assi, per i semirimorchi anche il carico sulla sella
-d’appoggio nonché un eventuale numero di approvazione CE.
+costruttore, il numero d’identificazione del veicolo (numero del telaio ad es. codiceVIN con 17 cifre), il peso garantito, il peso totale garantito (in caso di veicoli trattori), il carico garantito sull’asse dei singoli assi, per i semirimorchi anche il carico
+garantito sulla sella d’appoggio nonché un eventuale numero di approvazione CE.113
 2 Per i veicoli omologati mediante procedura di approvazione a più fasi del tipo CE
 devono inoltre essere apposte targhette corrispondenti al numero delle fasi di costruzione. Vi devono essere iscritti il nome di chi ha effettuato trasformazioni, il nuovo
 numero dell’approvazione del tipo CE, la fase d’approvazione come anche i dati
@@ -1959,21 +1955,30 @@ modificati rispetto alla targhetta originaria.
 3 Per i veicoli che non dispongono di un’approvazione del tipo CE è sufficiente una
 
 targhetta recante il nome del costruttore o il marchio di fabbrica, il numero del telaio
-e, per gli autoveicoli e i loro rimorchi, il peso garantito e la portata dei singoli assi.110
+e, per gli autoveicoli e i loro rimorchi, il peso garantito e la portata dei singoli
+assi.114
 4 Il numero d’identificazione del veicolo deve essere inciso o impresso in modo ben
-
 leggibile anche sull’autotelaio o sulla scocca o in un’altra parte parimenti importante
-107
 
-Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3218).
-108 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-109 Nuova espressione giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
-110 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
+109 Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+110
+111
+112
+113
+114
 
 26
+
+(RU 2002 3218).
+Nuovo testo del per. giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3216).
+Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Nuova espressione giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3216).
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
 
 Esigenze tecniche per i veicoli stradali
 
@@ -1997,7 +2002,7 @@ sigla distintiva di nazionalità giusta l’allegato 4.
 più verticalmente possibile (30° al massimo d’inclinazione verso l’alto, 15° al massimo verso il basso). Esse devono trovarsi ad un’altezza tra 0,20 m (bordo inferiore)
 e 1,50 m (bordo superiore), a meno che non sia possibile per ragioni tecniche o
 d’uso. La targa posteriore deve essere leggibile nell’asse longitudinale del veicolo e
-da ciascun lato di quest’ultimo entro un angolo di 30°.111
+da ciascun lato di quest’ultimo entro un angolo di 30°.115
 3 Le targhe e le sigle distintive di nazionalità non devono essere modificate, piegate,
 tagliate o rese illeggibili. Deve essere apposta soltanto la sigla di nazionalità dello
 Stato di immatricolazione.
@@ -2024,10 +2029,10 @@ secondo il numero di giri indicati dal costruttore.
 3 I metodi di misurazione per determinare la potenza utile e la potenza nominale si
 
 fondano sullo stato attuale della tecnica, come stabilito in particolare nelle disposizioni della direttiva n. 80/1269 del Consiglio, del 16 dicembre 1980, per il ravvicinamento delle legislazioni degli Stati membri relative alla potenza dei motori degli
-autoveicoli o della direttiva n. 95/1 del Parlamento europeo e del Consiglio, del
-2 febbraio 1995, relativa alla velocità massima per costruzione, come anche alla
+autoveicoli o della direttiva n. 95/1 del Parlamento europeo e del Consiglio, del 2
+febbraio 1995, relativa alla velocità massima per costruzione, come anche alla cop-
 
-111
+115
 
 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
@@ -2037,8 +2042,8 @@ Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Circolazione stradale
 
-coppia massima e alla potenza massima netta del motore dei veicoli a motore a due o
-tre ruote.112
+pia massima e alla potenza massima netta del motore dei veicoli a motore a due o tre
+ruote.116
 4 «Potenza continua» di motori elettrici è la potenza meccanica d’avvio in chilowatt
 (kW) che il motore può trasmettere per un periodo non limitato nel campo di prova.
 5 I metodi di misurazione per determinare la potenza continua si fondano sullo stato
@@ -2081,11 +2086,11 @@ tinuare a circolare se è stato notificato per la sostituzione di un piombo.
 4 Dopo la prima immatricolazione in Svizzera, la velocità massima per costruzione
 
 non può essere ridotta con modifiche per cambiare la classe oppure per beneficiare
-di agevolazioni tecniche.113
+di agevolazioni tecniche.117
 5 Il capoverso 4 non si applica:
 
-112
-113
+116
+117
 
 28
 
@@ -2095,7 +2100,8 @@ alla trasformazione in veicoli agricoli;
 
 b.
 
-all’installazione di un dispositivo di limitazione della velocità giusta l’articolo 99;
+all’installazione di un dispositivo di limitazione della velocità giusta l’articolo
+99;
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -2104,8 +2110,8 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
-c.114 all’adeguamento del veicolo a un’approvazione del tipo esistente;
-d.115 ai veicoli con due ruote collocate una dietro l’altra con una cilindrata fino a
+c.118 all’adeguamento del veicolo a un’approvazione del tipo esistente;
+d.119 ai veicoli con due ruote collocate una dietro l’altra con una cilindrata fino a
 125 cm3.
 Art. 49
 
@@ -2128,7 +2134,7 @@ presentare riferimenti tali da permettere di vedere chiaramente se sono aperti o
 5 I serbatoi e le condutture nei quali gas o liquidi sono sotto pressione o possono
 
 essere messi sotto pressione devono avere una resistenza sufficiente e essere muniti
-delle valvole di sicurezza necessarie. Nella misura in cui non corrispondano alle prescrizioni di cui nell’allegato 2, i serbatoi di gas infiammabili o di gas carburante fissati stabilmente al veicolo come anche i recipienti per gas liquefatti a bassa temperatura sottostanno alle norme per i corrispondenti contenitori di trasporto.116
+delle valvole di sicurezza necessarie. Nella misura in cui non corrispondano alle prescrizioni di cui nell’allegato 2, i serbatoi di gas infiammabili o di gas carburante fissati stabilmente al veicolo come anche i recipienti per gas liquefatti a bassa temperatura sottostanno alle norme per i corrispondenti contenitori di trasporto.120
 Art. 50
 
 Dispositivo d’alimentazione, bocchettone di riempimento
@@ -2139,31 +2145,31 @@ anche nelle curve né carburante, né olii possano fuoriuscire.
 2 Sui veicoli con motore ad accensione comandata il dispositivo d’alimentazione
 
 deve corrispondere, per quanto concerne le emissioni d’evaporazione, alle prescrizioni dell’allegato 5.
-3 ...117
+3 ...121
+
+118
+119
+120
+
+Introdotta dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Introdotta dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3218).
+121 Abrogato dal n. I dell’O del 6 set. 2000 (RU 2000 2433).
+
+29
+
+741.41
 
 Art. 51
+
+Circolazione stradale
 
 Dispositivo di propulsione elettrica
 
 1 Sui motori a propulsione elettrica devono essere annotati in modo chiaramente e
 
 durevolmente leggibile, anche dopo il montaggio, i seguenti dati:
-114
-115
-116
-
-Introdotta dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-Introdotta dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3218).
-117 Abrogato dal n. I dell’O del 6 set. 2000 (RU 2000 2433).
-
-29
-
-741.41
-
-Circolazione stradale
-
 a.
 
 la tensione d’esercizio in Volt;
@@ -2188,7 +2194,7 @@ ammesso un ricupero della corrente. Uno dei freni deve agire per attrito.
 
 Art. 52
 
-Gas di scarico, dispositivo di scappamento, catalizzatore118
+Gas di scarico, dispositivo di scappamento, catalizzatore122
 
 1 I gas di scarico devono uscire da tubi stagni che, in caso di normali condizioni di
 
@@ -2199,6 +2205,11 @@ infiammabili; i tubi di scarico corti devono essere muniti di un dispositivo par
 3 Il dispositivo di scappamento deve essere costruito in modo che nessun gas di scarico possa penetrare all’interno del veicolo. I tubi di scarico non devono sporgere
 lateralmente.
 4 Sono eccettuati dal capoverso 3 i tubi di scarico di:
+
+122
+123
+
+30
 
 a.
 
@@ -2216,15 +2227,7 @@ divisoria posteriore della cabina dei veicoli a motore della categoria N;
 c.
 
 quadricicli leggeri a motore e tricicli a motore carrozzati, che adempiono le
-esigenze, secondo il capitolo 3, della direttiva n. 97/24 del Parlamento europeo e del Consiglio, del 17 giugno 1997, relativa a certi elementi o caratteristiche dei veicoli a motore a due o tre ruote.119
-
-5 I motori a propulsione e i loro dispositivi di scappamento devono adempiere le
-prescrizioni concernenti il fumo, i gas di scarico e la riconduzione dei gas provenienti dal carter giusta l’allegato 5. Il numero 211a di detto allegato si applica anche
-
-118
-119
-
-30
+esigenze, secondo il capitolo 3, della direttiva n. 97/24 del Parlamento europeo e del Consiglio, del 17 giugno 1997, relativa a certi elementi o caratteristiche dei veicoli a motore a due o tre ruote.123
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -2233,10 +2236,13 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
+5 I motori a propulsione e i loro dispositivi di scappamento devono adempiere le
+
+prescrizioni concernenti il fumo, i gas di scarico e la riconduzione dei gas provenienti dal carter giusta l’allegato 5. Il numero 211a di detto allegato si applica anche
 ai motori ad accensione per compressione di autoveicoli di lavoro e rimorchi di
-lavoro che non servono alla propulsione del veicolo.120
+lavoro che non servono alla propulsione del veicolo.124
 6 I catalizzatori difettosi devono essere sostituiti con catalizzatori approvati per il
-tipo di veicolo.121
+tipo di veicolo.125
 
 Art. 53
 
@@ -2282,16 +2288,16 @@ veicoli a motore a due o tre ruote; o
 
 f.
 
-giusta il regolamento ECE n. 92 sulle condizioni uniformi per l’omologazione dei silenziatori di sostituzione per motoveicoli.122
+giusta il regolamento ECE n. 92 sulle condizioni uniformi per l’omologazione dei silenziatori di sostituzione per motoveicoli.126
 
 4 Sono per contro vietate le modificazioni che aumentano inutilmente il rumore provocato dal veicolo, anche se sono rispettati i limiti ammessi.
 
-120
+124
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-121 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-122 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+125 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+126 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 31
 
@@ -2328,11 +2334,8 @@ ora.
 velocità effettiva del veicolo. Nell’arco fra 40 km/h e 120 km/h, il rapporto tra la
 velocità V1 indicata dall’indicatore e la velocità effettiva del veicolo V2 deve essere
 il seguente:
-V
-0 ≤ V1 − V2 ≤ 2 + 4 = (km / h)
-
+0 ≤ V1 – V2 ≤ V2 + 4 = (km/h)
 10
-
 3 Le esigenze del capoverso 2 non si applicano agli indicatori di velocità incorporati
 
 negli odocronografi o nei registratori di fine percorso.
@@ -2346,16 +2349,16 @@ Art. 56
 
 Passo, allargamento della carreggiata
 
-1 Una modifica123 del passo come anche una modifica della carreggiata possono
+1 Una modifica127 del passo come anche una modifica della carreggiata possono
 
 essere apportati soltanto dal costruttore del veicolo oppure se questi dichiara che il
 veicolo si presta alla modifica.
 2 Qualsiasi modificazione del passo non eseguita dal costruttore necessita del per-
 
 messo dell’autorità d’immatricolazione che lo rilascia soltanto se è garantito un
-lavoro a regola d’arte, in particolare per quanto concerne regolazione di sterzo, tras-
+lavoro a regola d’arte, in particolare per quanto concerne regolazione di sterzo, tra-
 
-123
+127
 
 32
 
@@ -2365,13 +2368,13 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
-missione e freni. Il veicolo sottostà al controllo successivo prima e dopo il montaggio della carrozzeria.
+smissione e freni. Il veicolo sottostà al controllo successivo prima e dopo il montaggio della carrozzeria.
 3 L’allargamento della carreggiata esclusivamente per il tramite delle ruote di stozzatura diversa non verificate insieme al veicolo è permesso senza la dichiarazione
 d’idoneità da parte del costruttore del veicolo se la stozzatura di ogni ruota non
 diverge di oltre l’1 per cento della carreggiata. Fanno stato la carreggiata massima e
 la stozzatura minima registrate nel certificato del tipo.
 
-Art. 57124
+Art. 57128
 
 Molleggiatura, sistemi di avviamento
 
@@ -2411,7 +2414,7 @@ motore a due o a tre ruote, come anche nelle norme dell’ETRTO. Il costruttore,
 capacità di carico e l’indice di velocità devono essere marcati in modo indelebile
 sugli pneumatici. Per gli pneumatici fuori norma, per pneumatici o combinazioni
 
-124
+128
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
@@ -2422,7 +2425,7 @@ Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Circolazione stradale
 
 cerchioni-pneumatici deroganti alle norme e per gli pneumatici il cui impiego non
-corrisponde all’identificazione, è necessaria la garanzia del costruttore dello pneumatico. In siffatto caso, gli pneumatici (marca, tipo, dimensione, eventuale identificazione derogante e le necessarie esigenze) devono essere iscritti nella licenza di circolazione.125
+corrisponde all’identificazione, è necessaria la garanzia del costruttore dello pneumatico. In siffatto caso, gli pneumatici (marca, tipo, dimensione, eventuale identificazione derogante e le necessarie esigenze) devono essere iscritti nella licenza di circolazione.129
 Art. 59
 
 Ruote di scorta, ruote d’emergenza, pneumatici invernali
@@ -2437,7 +2440,7 @@ soddisfare le esigenze dell’articolo 58 capoverso 2 o essere adatti agli autov
 per una velocità minima di 160 km/h e ai motoveicoli, quadricicli a motore e tricicli
 a motore per una velocità minima di 130 km/h. Se non sono adempiute le condizioni
 dell’articolo 58 capoverso 2, il venditore degli pneumatici deve fornire un’iscrizione
-che indichi la velocità massima ammessa per gli pneumatici.126
+che indichi la velocità massima ammessa per gli pneumatici.130
 
 Art. 60
 
@@ -2455,16 +2458,16 @@ del battistrada.
 M3, N, O3 e O4, che sono rifacibili, devono essere muniti del simbolo Ω del termine
 «REGROOVABLE».
 4 Non è permesso rifare le sculture di pneumatici per veicoli delle classi M1 con un
-peso totale fino a 3,50 t, O1 e O2 come anche di pneumatici per motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore.127
+peso totale fino a 3,50 t, O1 e O2 come anche di pneumatici per motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore.131
 5 Sugli pneumatici rigommati devono essere iscritti il nome o il marchio dell’azienda
 
 rigommatrice come anche le indicazioni concernenti le dimensioni degli pneumatici,
-125
+129
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-126 Nuovo testo giusta il n. I dell’O del 27 set. 1999 (RU 1999 2494).
-127 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+130 Nuovo testo giusta il n. I dell’O del 27 set. 1999 (RU 1999 2494).
+131 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
 
 34
@@ -2496,7 +2499,7 @@ Limitazione d’uso, contrassegno
 
 veicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore nonché
 sui rimorchi da essi trainati e soltanto nel periodo che va dal 1° novembre al
-30 aprile.128
+30 aprile.132
 2 I veicoli muniti di pneumatici spikes devono recare sul retro un contrassegno di
 
 velocità massima indicante il numero 80 conformemente all’allegato 4. In deroga al
@@ -2521,10 +2524,10 @@ danneggiare in modo eccessivo la strada.
 ore del veicolo, deve essere possibile montare catene per la neve sulle ruote motrici
 di un asse.
 
-128
+132
 
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000
-2433).
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
 
 35
 
@@ -2539,7 +2542,7 @@ Art. 64
 
 richiede una forza superiore a 300 N, è necessario un dispositivo di servosterzo; se
 questo cessa di funzionare, la forza di manovra per i primi sei secondi non deve
-superare 500 N.129
+superare 500 N.133
 3 Il meccanismo e la geometria del dispositivo di guida devono essere concepiti e
 
 regolati in modo che non si produca nessuna oscillazione e che il veicolo circoli
@@ -2572,7 +2575,7 @@ posteriormente fino a 10 cm sopra il centro dell’asse.
 3 Gli impianti sanitari su veicoli devono essere costruiti in modo tale che liquidi o
 altri rifiuti non possano cadere sulla carreggiata.
 
-129
+133
 
 36
 
@@ -2626,13 +2629,13 @@ appariscenti mediante calotta o coperchio segnalato con il medesimo riconoscimen
 
 per la loro costruzione di oltre 30 km/h e i loro rimorchi con un peso garantito di
 oltre 0,75 t possono essere contrassegnati posteriormente con cartelli di demarcazione catarifrangenti, conformemente alle disposizioni del regolamento ECE n. 70 e
-dell’allegato 4.130
+dell’allegato 4.134
 4 I veicoli aventi una velocità massima per la loro costruzione di 30 km/h come
 
 anche i trattori aventi una velocità massima di 40 km/h e i loro rimorchi possono
-essere contrassegnati posteriormente con un cartello di demarcazione conformemente alle disposizioni del regolamento ECE n. 69 e dell’allegato 4.131
-130
-131
+essere contrassegnati posteriormente con un cartello di demarcazione conformemente alle disposizioni del regolamento ECE n. 69 e dell’allegato 4.135
+134
+135
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -2654,15 +2657,15 @@ Iscrizioni e dipinti
 
 ne degli altri utenti della strada. Non devono avere luce propria né essere illuminati
 o luminescenti e possono essere retroriflettenti soltanto se adempiono le esigenze del
-regolamento ECE n. 104.132
+regolamento ECE n. 104.136
 2 Gli autoveicoli e i loro rimorchi, eccettuati i veicoli delle classi M1 fino a 3,50 t e
 
 O1 possono recare strisce catarifrangenti gialle, rosse o bianche visibili di dietro e
 strisce catarifrangenti gialle o bianche visibili sui fianchi per evidenziare i propri
-profili conformemente al regolamento ECE n. 104.133
+profili conformemente al regolamento ECE n. 104.137
 3 I veicoli della polizia, del servizio antincendio e del servizio sanitario provvisti di
 luci blu e una tromba a due suoni alternati (art. 78 cpv. 3 e 82 cpv. 2) possono essere
-contrassegnati con strisce luminescenti, fluorescenti o retroriflettenti.134
+contrassegnati con strisce luminescenti, fluorescenti o retroriflettenti.138
 
 Art. 70
 
@@ -2670,7 +2673,7 @@ Pubblicità e pannelli pubblicitari
 
 1 Fatti salvi i capoversi seguenti, alla pubblicità sui veicoli si applicano le esigenze
 
-di cui nell’articolo 69 capoverso 1.135
+di cui nell’articolo 69 capoverso 1.139
 2 I pannelli pubblicitari sulle automobili non devono essere alti più di 0,20 m e non
 
 devono superare il veicolo di oltre 0,30 m verso l’alto.
@@ -2686,8 +2689,8 @@ Porte, finestre, visuale
 
 a.
 
-132
-133
+136
+137
 
 le cerniere delle porte laterali e, sulle porte doppie quelle del battente che si
 apre per primo, devono essere collocate anteriormente; sono eccettuate le
@@ -2698,9 +2701,9 @@ porte munite di sicurezza supplementare per impedirne l’apertura involontaria 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-134 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+138 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
-135 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+139 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 38
 
@@ -2712,7 +2715,7 @@ b.
 
 le porte automatiche o comandate a distanza devono essere munite di un
 dispositivo di sicurezza per il bloccaggio e di un dispositivo che consenta di
-aprirle dall’interno in caso d’emergenza.136
+aprirle dall’interno in caso d’emergenza.140
 
 3 Le porte sulla parete posteriore devono essere assicurate in modo che non sporga-
 
@@ -2733,7 +2736,7 @@ aiuto conducente, veicolo accompagnatore).
 Art. 72
 
 Abitacolo, punti di ancoraggio, cinture di sicurezza, airbag,
-dispositivi di comando137
+dispositivi di comando141
 
 1 Gli autoveicoli devono essere costruiti in modo che il conducente e i passeggeri
 
@@ -2753,16 +2756,15 @@ il capitolo 11 della direttiva n. 97/24 del Parlamento europeo e del Consiglio, 
 
 c.
 
-il regolamento ECE n. 14.138
+il regolamento ECE n. 14.142
 
 3 Le cinture di sicurezza devono adempiere le esigenze della direttiva n. 77/541 del
 Consiglio, del 28 giugno 1977, per il ravvicinamento delle legislazioni degli Stati
 membri relative alle cinture di sicurezza e ai sistemi di ritenuta dei veicoli a motore
 o del regolamento ECE n. 16.
-
-136
-137
-138
+3bis Se i sedili dei passeggeri sono provvisti di airbag, deve essere apposta l’iscrizione «Airbag» o un’indicazione durevole e sempre visibile che avverta di non collo140
+141
+142
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -2774,11 +2776,11 @@ Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Circolazione stradale
 
-3bis Se i sedili dei passeggeri sono provvisti di airbag, deve essere apposta l’iscrizione «Airbag» o un’indicazione durevole e sempre visibile che avverta di non collocare su questi sedili un dispositivo di sicurezza per fanciulli rivolto verso la parte
+care su questi sedili un dispositivo di sicurezza per fanciulli rivolto verso la parte
 posteriore. Sono eccettuati i sistemi per cui è escluso qualsiasi pericolo di questo
-tipo.139
+tipo.143
 4 I dispositivi di comando devono essere funzionali e gli strumenti di controllo
-facilmente leggibili
+facilmente leggibili.
 
 Capitolo 9: Illuminazione
 Art. 73
@@ -2789,8 +2791,7 @@ Requisiti generali per le luci e i catarifrangenti
 
 dispositivi d’illuminazione devono essere fissati solidamente. Devono essere
 protetti dall’acqua e dalla polvere con vetro o materia artificiale indeformabile, difficilmente combustibile e sempre trasparente. Se la luce è colorata, il colore deve
-essere durevole. Le lampade a incandescenza devono soddisfare le prescrizioni
-internazionali.140
+essere durevole. Le lampade a incandescenza devono soddisfare le prescrizioni internazionali.144
 2 Le luci e i catarifrangenti dello stesso genere appaiati devono avere uguale forma,
 intensità e colore ed essere collocati simmetricamente rispetto all’asse longitudinale
 del veicolo e alla medesima altezza dal suolo. Ad eccezione delle luci di posteggio
@@ -2817,9 +2818,12 @@ Fari di profondità e fari a luce anabbagliante, lampeggiatore
 
 fari di profondità devono illuminare sufficientemente la carreggiata su una
 distanza di almeno 100 m. Una lampadina-spia ben visibile deve segnalare al conducente che questi fari sono accesi. Il passaggio dalla luce abbagliante alla luce anabbagliante e viceversa deve avvenire senza intervalli di oscurità.
+2 I fari
 
-139
-140
+a luce anabbagliante devono produrre una macchia di luce chiaramente
+delimitata verso l’alto oppure una ben percepibile separazione tra le zone di luce e di
+ombra, la quale deve essere orizzontale a sinistra dell’asse del faro e, a destra, rialza143
+144
 
 40
 
@@ -2831,11 +2835,7 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
-2 I fari
-
-a luce anabbagliante devono produrre una macchia di luce chiaramente
-delimitata verso l’alto oppure una ben percepibile separazione tra le zone di luce e di
-ombra, la quale deve essere orizzontale a sinistra dell’asse del faro e, a destra, rialzata di 15° al massimo. I fari a luce anabbagliante possono illuminarsi contemporaneamente con i fari di profondità.
+ta di 15° al massimo. I fari a luce anabbagliante possono illuminarsi contemporaneamente con i fari di profondità.
 3 Quale dispositivo di segnalazione ottica (lampeggiatore) sono adoperati i fari di
 
 profondità o i fari a luce anabbagliante. I segnali luminosi devono spegnersi quando
@@ -2844,7 +2844,7 @@ il conducente cessa di azionare il dispositivo. Quando il dispositivo è in azio
 4 I fari a luce anabbagliante con sorgenti di luce a scarica di gas devono essere
 
 muniti di un impianto autonomo di posizionamento delle luci e di un impianto di
-pulizia dei fari secondo le esigenze del regolamento ECE n. 48.141
+pulizia dei fari secondo le esigenze del regolamento ECE n. 48.145
 Art. 75
 
 Luci di posizione, luci di coda, luci di ingombro, luci di posteggio,
@@ -2872,42 +2872,43 @@ per motivi tecnici non è possibile fissare la luce supplementare nel mezzo, ad 
 
 tutta la targa in modo che possa essere facilmente leggibile, di notte e con tempo
 chiaro, da almeno 20 m di distanza. Nessuna luce diretta deve essere visibile posteriormente. Non si applica la disposizione dell’articolo 73 capoverso 2 concernente la
-disposizione simmetrica rispetto all’asse longitudinale del veicolo.142
+disposizione simmetrica rispetto all’asse longitudinale del veicolo.146
+Art. 76
 
-141
-142
+Fari fendinebbia e fari fendinebbia di coda,
+luci di circolazione diurna147
+
+1 I fari fendinebbia devono produrre un fascio di luce largo e ben delimitato verso
+
+l’alto; essi devono potersi accendere soltanto insieme con le luci di posizione, i fari
+145
+146
+147
 
 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 41
 
 741.41
 
-Art. 76
-
 Circolazione stradale
 
-Fari fendinebbia e fari fendinebbia di coda,
-luci di circolazione diurna143
-
-1 I fari fendinebbia devono produrre un fascio di luce largo e ben delimitato verso
-
-l’alto; essi devono potersi accendere soltanto insieme con le luci di posizione, i fari
 a luce anabbagliante, i fari di profondità o una combinazione di queste luci. Il bordo
 superiore della loro superficie illuminante non deve trovarsi più in alto di quello dei
 fari a luci anabbagliante.
 2 I fari fendinebbia di coda devono essere fissati a una distanza di 100 mm al minimo dalle luci di fermata. Se vi sono due fari fendinebbia di coda, questi devono
 essere fissati posteriormente sul veicolo, simmetricamente da una parte e dall’altra
 dell’asse longitudinale e alla stessa altezza. Se il faro fendinebbia di coda è unico,
-deve essere fissato sulla metà sinistra o al centro della parte posteriore del veicolo.144
+deve essere fissato sulla metà sinistra o al centro della parte posteriore del veicolo.148
 3 I fari fendinebbia di coda devono soddisfare la direttiva n. 77/538 del Consiglio,
 del 28 giugno 1977, per il ravvicinamento delle legislazioni degli Stati membri relative ai proiettori fendinebbia posteriori dei veicoli a motore e dei loro rimorchi o il
 regolamento ECE n. 38.
 4 Il comando elettrico dei fari fendinebbia di coda deve adempiere le esigenze del
-regolamento ECE n. 48.145
-5 Le esigenze per le luci di circolazione diurna si fondano sul regolamento ECE
-n. 87; le esigenze per il montaggio sul regolamento ECE n. 48.146
+regolamento ECE n. 48.149
+5 Le esigenze per le luci di circolazione diurna si fondano sul regolamento ECE n.
+87; le esigenze per il montaggio sul regolamento ECE n. 48.150
 
 Art. 77
 
@@ -2925,22 +2926,7 @@ catadiottri dei veicoli a motore e dei loro rimorchi o il regolamento ECE n. 3.
 perpendicolarmente a questo asse; essi devono essere visibili da una distanza di
 almeno 150 m se sono illuminati dai fari di profondità di un veicolo a motore.
 
-143
-144
-
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-Nuovo testo del per. giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
-145 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-146 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-
-42
-
-Esigenze tecniche per i veicoli stradali
-
 Art. 78
-
-741.41
 
 Luci blu e luci gialle come anche altri dispositivi d’illuminazione
 
@@ -2948,6 +2934,20 @@ Luci blu e luci gialle come anche altri dispositivi d’illuminazione
 
 veicolo possono essere adoperati gli indicatori di direzione lampeggianti oppure le
 luci di fermata, in modo che si accendano e spengano simultaneamente. Per azionarlo è necessario un dispositivo separato. La frequenza dei lampeggiamenti deve
+
+148
+
+Nuovo testo del per. giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
+149 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+150 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+
+42
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
 essere di 90 ± 30 al minuto. Una lampadina-spia deve segnalare al conducente che il
 dispositivo è in funzione.
 2 Quale dispositivo di avvertimento a luce lampeggiante per
@@ -2958,9 +2958,10 @@ aperte valgono le luci lampeggianti fissate stabilmente alle medesime. Esse devo
 potere essere attivate mediante dispositivo di avvertimento a luce lampeggiante giusta il capoverso 1 oppure indipendentemente dal medesimo. Una lampadina-spia
 deve segnalare al conducente che il dispositivo è in funzione. Il dispositivo deve
 emanare luce gialla lampeggiante, con una frequenza del lampeggio di 90 ± 30 al
-minuto. Non sono applicabili i numeri 21, 312 e 322 dell’allegato 10.147
+minuto. Non sono applicabili i numeri 21, 312 e 322 dell’allegato 10.151
 3 Le esigenze per le luci blu e le luci gialle di pericolo si fondano sul regolamento
-ECE n. 65. Fatti salvi l’articolo 110 capoverso 3 lettera a e l’articolo 141 capoverso 2 lettera a, le luci blu devono essere lampeggianti e visibili da tutte le direzioni, le
+ECE n. 65. Fatti salvi l’articolo 110 capoverso 3 lettera a e l’articolo 141 capoverso
+2 lettera a, le luci blu devono essere lampeggianti e visibili da tutte le direzioni, le
 luci gialle di pericolo da tutte le direzioni oppure dal davanti e dal dietro. Una lampadina-spia deve segnalare al conducente che esse sono accese.
 4 Il contrassegno d’urgenza per i veicoli dei medici deve essere fissato sul tetto del
 veicolo. Il dispositivo può emanare luce lampeggiante gialla e con la medesima frequenza del lampeggio delle luci di avvertimento lampeggianti. Sono possibili le
@@ -2992,8 +2993,13 @@ di notte con tempo chiaro, da almeno 300 m e di giorno da almeno 100 m.
 2 Gli indicatori di direzione lampeggianti devono accendersi al più tardi un secondo
 
 dopo essere stati azionati e avere una frequenza del lampeggio di 90 ± 30 al minuto.
+Posti da una medesima parte del veicolo, devono accendersi e spegnersi contemporaneamente davanti, lateralmente e dietro.
+3 Un dispositivo di controllo deve segnalare la funzione. Esso può essere acustico
 
-147
+oppure ottico o entrambi.
+4 Si applicano per analogia i requisiti generali per le luci giusta l’articolo 73.
+
+151
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
@@ -3003,12 +3009,6 @@ Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 741.41
 
 Circolazione stradale
-
-Posti da una medesima parte del veicolo, devono accendersi e spegnersi contemporaneamente davanti, lateralmente e dietro.
-3 Un dispositivo di controllo deve segnalare la funzione. Esso può essere acustico
-
-oppure ottico o entrambi.
-4 Si applicano per analogia i requisiti generali per le luci giusta l’articolo 73.
 
 Capitolo 10: Ulteriori esigenze e equipaggiamenti suppletivi
 Art. 80
@@ -3049,16 +3049,12 @@ Comuni e da essi designati come anche i veicoli militari possono essere muniti d
 segnali d’allarme giusta gli articoli 8 e 11 OPCi. Detti segnali non sottostanno
 all’approvazione del tipo.
 4 Sono vietati i dispositivi acustici non previsti, in particolare sirene e altri dispositivi a suono stridente o di fantasia quali campane, campanelli o dispositivi riproducenti versi di animali come pure quelli che funzionano sullo scappamento.
-
-44
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
-
 5 Gli altoparlanti esterni sono ammessi con il permesso dell’autorità competente sol-
 
 tanto nei casi seguenti:
+
+44
+
 a.
 
 per i veicoli giusta il capoverso 3;
@@ -3074,6 +3070,10 @@ per i veicoli della polizia e del servizio antincendio;
 d.
 
 per i veicoli militari:
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
 
 e.
 
@@ -3095,7 +3095,7 @@ offre protezione contro azioni al o nel veicolo e deve proteggere contro l’uso
 autorizzato il veicolo che ne è equipaggiato. Se non è approvato giusta la direttiva
 n. 74/61 del Consiglio, del 17 dicembre 1973, concernente il ravvicinamento delle
 legislazioni degli Stati membri relative ai dispositivi di protezione contro un impiego non autorizzato dei veicoli a motore o il regolamento ECE n. 97, devono essere
-adempiute le esigenze giusta gli articoli 83–88.148
+adempiute le esigenze giusta gli articoli 83-88.152
 2 Il SAV deve rilevare e segnalare almeno l’apertura di una porta del veicolo, del
 cofano del motore o del portabagagli e poter far scattare un allarme acustico.
 3 Sono ammessi elementi completivi per il controllo dell’abitacolo quali «captatori
@@ -3129,16 +3129,6 @@ Sensibilità ai falsi allarmi
 
 Il SAV deve essere fabbricato e installato nel veicolo in modo da ridurre al minimo
 la probabilità di far scattare un falso allarme. Inoltre, il sistema non deve reagire, in
-148
-
-Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-
-45
-
-741.41
-
-Circolazione stradale
-
 particolare, per effetto di urto al veicolo, in caso di compatibilità elettromagnetica,
 di abbassamento di tensione della batteria che si scarica o in caso di accensione dell’illuminazione dell’abitacolo senza apertura delle porte del veicolo.
 Art. 85
@@ -3148,6 +3138,16 @@ Inserimento, disinserimento, alimentazione elettrica
 1 Il disinserimento rispettivamente lo spegnimento del SAV non devono mai far
 
 scattare un falso allarme. L’inserimento o la preparazione del sistema deve avvenire
+152
+
+Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+
+45
+
+741.41
+
+Circolazione stradale
+
 mediante chiusura di una porta o del sistema di chiusura centralizzata, mediante un
 dispositivo elettrico o elettronico, per esempio telecomando, o mediante un interruttore con o senza chiave, oppure mediante un dispositivo elettrico o elettronico
 installato nell’abitacolo del veicolo.
@@ -3158,7 +3158,7 @@ possono essere regolabili entro i limiti precitati.
 3 Se il SAV è provvisto di un telecomando, questo sistema deve essere conforme allo
 
 stato attuale della tecnica, come stabilito segnatamente nelle norme dell’ETSI. La frequenza deve essere di 433,92 MHz e la potenza massima di 25 mW. Le verifiche e le
-omologazioni dei dispositivi di telecomando sono di competenza dell’UFCOM.149
+omologazioni dei dispositivi di telecomando sono di competenza dell’UFCOM.153
 4 L’alimentazione elettrica del SAV può avvenire tramite la batteria del veicolo. In
 
 caso di altro mezzo di alimentazione elettrica, questa deve essere ricaricabile e poter
@@ -3179,9 +3179,14 @@ deve esserci una pausa di almeno 10 secondi.
 
 riconoscibile e differire dagli altri segnali acustici usati nella circolazione stradale. Il
 segnale acustico deve durare almeno 25 secondi, ma non può superare i 30 secondi.
-Il segnale può avere una tonalità costante, modulata o intermittente. Il livello sono-
+Il segnale può avere una tonalità costante, modulata o intermittente. Il livello sonoro, le frequenze come anche le condizioni di misurazione si fondano sull’allegato 11.
+4 Il segnale d’allarme ottico può consistere in un lampeggiamento degli indicatori di
+direzione lampeggianti e/o dell’illuminazione dell’abitacolo (comprese tutte le luci
+del medesimo circuito elettrico). La durata deve essere al minimo di 25 secondi, ma
+non superare i 5 minuti. Un disinserimento del sistema d’allarme deve interrompere
+immediatamente il segnale ottico. Se il SAV comprende un dispositivo d’allarme
 
-149
+153
 
 46
 
@@ -3191,12 +3196,6 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
-ro, le frequenze come anche le condizioni di misurazione si fondano sull’allegato 11.
-4 Il segnale d’allarme ottico può consistere in un lampeggiamento degli indicatori di
-direzione lampeggianti e/o dell’illuminazione dell’abitacolo (comprese tutte le luci
-del medesimo circuito elettrico). La durata deve essere al minimo di 25 secondi, ma
-non superare i 5 minuti. Un disinserimento del sistema d’allarme deve interrompere
-immediatamente il segnale ottico. Se il SAV comprende un dispositivo d’allarme
 acustico e un segnale d’allarme ottico, i segnali ottici possono essere alternati a
 quelli acustici.
 5 Il SAV può essere provvisto di un segnale d’allarme radiotrasmesso. È fatta salva
@@ -3237,13 +3236,6 @@ poter essere attivato o dall’interno dell’abitacolo (ad es. mediante interru
 dall’esterno del veicolo, mediante telecomando. L’allarme per casi di pericolo può
 essere ottico o acustico. Deve poter essere fatto scattare indipendentemente dagli
 altri elementi del SAV e non deve influire su di essi.
-
-47
-
-741.41
-
-Circolazione stradale
-
 Art. 89
 
 Disposizione delle attrezzature di lavoro e dei portacarichi posteriori
@@ -3256,8 +3248,15 @@ montaggio vigenti per le rispettive luci.
 2 Le attrezzature di lavoro, i portacarichi posteriori e simili non devono nascondere
 
 le targhe. Tuttavia è permesso fissare targhe in un altro posto se sono rispettate le
+
+47
+
+741.41
+
+Circolazione stradale
+
 condizioni dell’articolo 45 capoverso 2. In ogni caso deve esserci una luce per illuminare la targa posteriore.
-Paletta di segnalazione, segnale di veicolo fermo, cuneo150
+Paletta di segnalazione, segnale di veicolo fermo, cuneo154
 
 Art. 90
 
@@ -3268,7 +3267,7 @@ dell’allegato 4.
 carrozzino laterale, carri a mano muniti di motore e veicoli cingolati – come anche
 sui rimorchi di monoassi deve trovarsi un segnale di veicolo fermo omologato e
 contrassegnato secondo il regolamento ECE n. 27.
-3 I cunei devono essere di materiale resistente; la loro base deve essere antisdrucciolevole e non deve causare danni alle strade. I cunei, per quanto concerne l’immobilizzazione del veicolo in salita e in discesa, devono soddisfare le medesime esigenze dei freni di stazionamento del rispettivo veicolo.151
+3 I cunei devono essere di materiale resistente; la loro base deve essere antisdrucciolevole e non deve causare danni alle strade. I cunei, per quanto concerne l’immobilizzazione del veicolo in salita e in discesa, devono soddisfare le medesime esigenze dei freni di stazionamento del rispettivo veicolo.155
 
 Art. 91
 
@@ -3283,14 +3282,8 @@ come stabilito in particolare nella direttiva n. 94/20 del Parlamento europeo e 
 Consiglio, del 30 maggio 1994, relativa ai dispositivi di agganciamento meccanici
 dei veicoli a motore e dei loro rimorchi nonché il loro fissaggio a questi veicoli, nel
 regolamento ECE n. 55 o nel capitolo 10 della direttiva n. 97/24 del Parlamento
-europeo e del Consiglio, del 17 giugno 1997, relativa a taluni elementi o caratteristiche dei veicoli a motore a due o tre ruote.152
+europeo e del Consiglio, del 17 giugno 1997, relativa a taluni elementi o caratteristiche dei veicoli a motore a due o tre ruote.156
 3 Devono soddisfare almeno i seguenti requisiti:
-
-150
-151
-152
-
-48
 
 a.
 
@@ -3303,18 +3296,17 @@ b.
 l’anello di traino agganciato al veicolo trattore deve poter oscillare facilmente in senso orizzontale e verticale e rotare sufficientemente intorno al
 suo asse longitudinale.
 
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
-
 4 Sui
 
 dispositivi d’agganciamento, anche se sono montati, devono figurare in
 maniera indelebile e chiaramente leggibile le seguenti indicazioni:
+
+154
+155
+156
+
+48
+
 a.
 
 una marca d’approvazione internazionale (come «e» o «E» seguito da un
@@ -3324,7 +3316,15 @@ b.
 
 il carico d’appoggio massimo ammesso;
 
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+
+Esigenze tecniche per i veicoli stradali
+
 c.
+
+741.41
 
 la forza di riferimento teorica per la forza orizzontale sul timone tra il veicolo trattore e il rimorchio (valore D) o il carico rimorchiabile massimo
 ammesso.
@@ -3406,11 +3406,11 @@ d.
 
 autobus snodati
 
-18,75 .153
+18,75 .157
 
 1bis Agli accessori amovibili quali i box porta-sci, fissati sugli autobus snodati e sugli
 
-altri autobus, si applica l’articolo 65 capoverso 2 ONC.154
+altri autobus, si applica l’articolo 65 capoverso 2 ONC.158
 2 La larghezza di un autoveicolo non deve superare:
 
 a.
@@ -3421,7 +3421,7 @@ per i veicoli climatizzati
 
 b.
 
-per gli altri autoveicoli155
+per gli altri autoveicoli159
 
 2,55
 
@@ -3433,9 +3433,10 @@ Art. 95
 
 Pesi, carichi sull’asse
 
-1 Fatti salvi i pesi nel traffico internazionale, il peso totale massimo ammesso am-
+1 Fatti
 
-monta a:156
+salvi i pesi nel traffico internazionale, il peso totale massimo ammesso
+ammonta a:160
 Tonnellate
 
 a.
@@ -3468,17 +3469,17 @@ per gli autoveicoli a tre assi
 
 25,00
 
-f.157 per gli autoveicoli a tre assi delle classi M3 e N3 (eccettuati gli
+f.161 per gli autoveicoli a tre assi delle classi M3 e N3 (eccettuati gli
 autosnodati a tre assi) il cui asse motore è equipaggiato di ruote
 gemellate e una molleggiatura giusta l’articolo 57 capoverso 1
 oppure se entrambi gli assi motori posteriori sono equipaggiati
 con ruote gemellate e il carico sull’asse non supera per ciascun
 asse 9.50 t
-153
-154
-155
-156
 157
+158
+159
+160
+161
 
 50
 
@@ -3496,7 +3497,7 @@ Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Esigenze tecniche per i veicoli stradali
 
-g.158 autoveicoli con più di tre assi
+g.162 autoveicoli con più di tre assi
 
 32,00
 
@@ -3506,16 +3507,16 @@ h.
 
 autobus snodati a tre assi
 
-i.159 trattori agricoli
+i.163 trattori agricoli
 
 14,00
 
-2 I carichi sull’asse (senza tenere conto di un dispositivo d’avviamento
+2 I carichi sull’asse (senza tenere conto di un dispositivo d’avviamento giusta l’art.
 
-giusta l’art. 57 cpv. 2) non devono superare per gli:160
+57 cpv. 2) non devono superare per gli:164
 Tonnellate
 
-a.161 assi singoli nonché assi singoli motori di trattori agricoli
+a.165 assi singoli nonché assi singoli motori di trattori agricoli
 
 10,00
 
@@ -3543,7 +3544,7 @@ assi doppi con un passo da 1,30 m a meno di 1,80 m
 
 18,00
 
-f.162 assi doppi con un passo da 1,30 m a meno di 1,80 m, il cui asse
+f.166 assi doppi con un passo da 1,30 m a meno di 1,80 m, il cui asse
 motore è equipaggiato di ruote gemellate e di una molleggiatura
 giusta l’articolo 57 capoverso 1 oppure se entrambi gli assi motori
 posteriori sono equipaggiati di ruote gemellate e il carico sull’asse
@@ -3552,7 +3553,7 @@ g.
 
 assi tripli con un passo di 1,30 m al massimo
 
-h.163 assi tripli passi superiori a 1,30 m e di 1,40 m al massimo
+h.167 assi tripli passi superiori a 1,30 m e di 1,40 m al massimo
 Art. 96
 
 19,00
@@ -3577,12 +3578,12 @@ cente.
 
 minimo per ogni tonnellata di peso totale a:
 
-158
-159
-160
-161
 162
 163
+164
+165
+166
+167
 
 Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2888).
@@ -3598,21 +3599,21 @@ Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Circolazione stradale
 
-a.164 5,0 kW per gli autoveicoli e le combinazioni di veicoli;
-b.165 4,4 kW per le macchine semoventi.
+a.168 5,0 kW per gli autoveicoli e le combinazioni di veicoli;
+b.169 4,4 kW per le macchine semoventi.
 c.
 
 2,95 kW per gli autotreni trainati da trattori.
 
-3 Un aumento della potenza del motore di oltre il 20 % può essere eseguito soltanto
+3 Un aumento della potenza del motore di oltre il 20% può essere eseguito soltanto
 
 dal costruttore del veicolo o se egli dichiara che il veicolo si presta alla modifica.
 4 Per i veicoli della classe M1 in occasione della procedura di approvazione del tipo
-devono essere stabiliti il consumo di carburante e le emissioni di CO2.166
+devono essere stabiliti il consumo di carburante e le emissioni di CO2.170
 5 La determinazione del consumo di carburante e delle emissioni di CO2 si fonda
 sulle disposizioni della direttiva n. 80/1268/CEE del Consiglio, del 16 dicembre
-1980167, relativa alle emissioni di biossido di carbonio e al consumo di carburante
-dei veicoli a motore.168
+1980171, relativa alle emissioni di biossido di carbonio e al consumo di carburante
+dei veicoli a motore.172
 
 Art. 98
 
@@ -3639,15 +3640,15 @@ b.
 
 ai veicoli militari;
 
-c.169 agli autoveicoli che forniscono una prestazione di servizio pubblica e circolano esclusivamente all’interno delle località.
+c.173 agli autoveicoli che forniscono una prestazione di servizio pubblica e circolano esclusivamente all’interno delle località.
 3 Le velocità regolate si fondano sulla direttiva n. 92/6 del Consiglio, del 10 febbraio
 
 1992, concernente il montaggio e l’impiego di dispositivi di limitazione della velocità per talune categorie di veicoli nella Comunità.
 
-164
-165
-166
-167
+168
+169
+170
+171
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -3656,8 +3657,8 @@ GU L 375 del 31.12.1980, pag. 36, modificata dalle direttive:
 89/491/CEE (GU L 238 del 15.8.1989, pag. 43)
 93/116/CE (GU L 329 del 30.12.1993, pag. 39, rettificata in GU L 42 del 15.2.1994, pag. 27)
 1999/100/CE (GU L 334 del 28.12.1999, pag. 36)
-168 Nuovo testo giusta il n. III dell’O del 4 set. 2002 (RU 2002 3005).
-169 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+172 Nuovo testo giusta il n. III dell’O del 4 set. 2002 (RU 2002 3005).
+173 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 52
 
@@ -3682,16 +3683,16 @@ b.
 
 gli altri autoveicoli pesanti non menzionati alla lettera a. Sono eccettuati gli
 autoveicoli di lavoro, i veicoli il cui interno è adibito ad abitazione e le
-automobili pesanti che non sono usate per il trasporto professionale di persone (art. 3 OLR 2).170
+automobili pesanti che non sono usate per il trasporto professionale di persone (art. 3 OLR 2).174
 
 2 La costruzione, l’installazione e l’esame successivo periodico di odocronografi si
 
 fondano sul regolamento n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo
-all’apparecchio di controllo nel settore dei trasporti su strada.171
+all’apparecchio di controllo nel settore dei trasporti su strada.175
 3 Collaudo, esame successivo e riparazione di odocronografi si fondano sull’articolo
 102.
 4 Per l’indicazione della velocità in caso di odocronografi è sufficiente un arco fino a
-120 km/h. È fatto salvo l’articolo 55 capoverso 4.172
+120 km/h. È fatto salvo l’articolo 55 capoverso 4.176
 
 Art. 101
 
@@ -3700,22 +3701,22 @@ Registratore di fine percorso
 1 I veicoli usati per corse professionali di cui all’articolo 4 capoverso 1 lettera a e c
 
 nonché capoverso 4 OLR 2 necessitano di un registratore di fine percorso che indichi la velocità almeno sugli ultimi 250 m. Invece del registratore di fine percorso
-può anche essere usato un odocronografo secondo l’articolo 100.173
+può anche essere usato un odocronografo secondo l’articolo 100.177
 1bis Nei veicoli che necessitano di un odocronografo giusta l’articolo 100 capoverso
-1 lettera b è sufficiente un registratore di fine percorso.174
+1 lettera b è sufficiente un registratore di fine percorso.178
 2 Alla costruzione e all’installazione del registratore di fine percorso si applica per
 
 analogia il regolamento n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo
-all’apparecchio di controllo nel settore dei trasporti su strada. Collaudo, esame successivo e riparazione di registratori di fine percorso si fondano sull’articolo 102.175
+all’apparecchio di controllo nel settore dei trasporti su strada. Collaudo, esame successivo e riparazione di registratori di fine percorso si fondano sull’articolo 102.179
 3 Per l’indicazione della velocità in caso di registratori di fine percorso è sufficiente
 un arco fino a 120 km/h.
 
-170
-171
-172
-173
 174
 175
+176
+177
+178
+179
 
 Nuovo testo giusta il n. 3 dell’all. dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
 (RU 1998 1188).
@@ -3742,7 +3743,7 @@ Art. 102
 
 Collaudo, esame successivo e riparazione di dispositivi di
 limitazione della velocità, odocronografi e registratori di fine
-percorso176
+percorso180
 
 1 I dispositivi di limitazione della velocità, gli odocronografi e i registratori di fine
 
@@ -3750,7 +3751,7 @@ percorso devono essere installati, collaudati e riparati da un’officina di mon
 che dispone di un permesso pertinente. Il permesso è rilasciato dall’autorità d’immatricolazione alle officine che offrono la garanzia ai cui sensi tali lavori vengono eseguiti accuratamente e che dispongono di personale qualificato nonché delle installazioni necessarie.
 1bis I dispositivi di limitazione della velocità, gli odocronografi e i registratori di fine
 
-percorso devono sottostare a un esame successivo almeno ogni 24 mesi.177
+percorso devono sottostare a un esame successivo almeno ogni 24 mesi.181
 2 I dispositivi di limitazione della velocità, gli odocronografi, i registratori di fine
 percorso e i loro raccordi devono sempre essere muniti dei sigilli di piombo di
 un’officina di montaggio riconosciuta.
@@ -3758,9 +3759,9 @@ un’officina di montaggio riconosciuta.
 piombo siano intatti. Se i lavori hanno compromesso la precisione delle iscrizioni,
 l’odocronografo o il registratore di fine percorso devono sottostare a un nuovo controllo. I dispositivi di limitazione della velocità devono essere sottoposti a un nuovo
 controllo se i lavori hanno compromesso la precisione della velocità regolata.
-4 ...178
+4 ...182
 
-Art. 102a179
+Art. 102a183
 
 Apparecchio per la registrazione dei dati
 
@@ -3774,7 +3775,7 @@ registrazione dei dati.
 ultimi 30 secondi prima di un evento (collisione, ecc.), o per lo meno sugli ultimi
 250 m percorsi, i seguenti dati:
 
-176
+180
 
 a.
 
@@ -3786,9 +3787,9 @@ stato della luce di fermata e degli indicatori di direzione lampeggianti;
 
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
-177 Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
-178 Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-179 Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
+181 Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
+182 Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+183 Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
 
 54
 
@@ -3814,13 +3815,13 @@ Art. 103
 
 genze della direttiva n. 71/320 del Consiglio, del 26 luglio 1971, per il ravvicinamento delle legislazioni degli Stati membri relative alla frenatura di talune categorie
 di veicoli a motore e dei loro rimorchi e dei suoi allegati o del regolamento ECE
-n. 13.180
+n. 13.184
 2 Per i veicoli i cui documenti si riferiscono al veicolo con carrozzeria non ancora
 finita, la persona che completa il veicolo deve attestare che, in occasione della rifinitura del veicolo, sono state osservate le direttive di montaggio del costruttore del
 veicolo.
-3 L’efficacia degli impianti di frenatura può essere controllata giusta l’allegato 7.181
+3 L’efficacia degli impianti di frenatura può essere controllata giusta l’allegato 7.185
 4 Agli impianti di frenatura di autoveicoli che non appartengono alle classi M o N o
-la cui velocità massima non supera 60 km/h si applicano le disposizioni degli articoli 126 a 130.182
+la cui velocità massima non supera 60 km/h si applicano le disposizioni degli articoli 126 a 130.186
 
 Capitolo 4: Carrozzeria, abitacolo
 Art. 104
@@ -3828,9 +3829,7 @@ Art. 104
 Copertura della ruota, dispositivi di protezione laterale, dispositivi
 di protezione posteriore
 
-1 Nei veicoli della classe M1 che avanzano in linea retta la carrozzeria rispettiva-
-
-mente i parafanghi devono coprire la parte superiore della ruota, su tutta la larghezza
+1 Nei veicoli della classe M1 che avanzano in linea retta la carrozzeria rispettivamente i parafanghi devono coprire la parte superiore della ruota, su tutta la larghezza
 del battistrada, e posteriormente fino a 15,00 cm sopra il centro dell’asse.
 2 Gli autocarri delle classi N2 e N3 devono essere muniti di una protezione laterale
 
@@ -3838,9 +3837,9 @@ conformemente alle esigenze dell’allegato della direttiva n. 89/297 del Consig
 del 13 aprile 1989, per il ravvicinamento delle legislazioni degli Stati membri relative alla protezione laterale di taluni veicoli a motore e dei loro rimorchi o dei numeri
 6 a 8 del regolamento ECE n. 73.
 
-180
-181
-182
+184
+185
+186
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -3873,7 +3872,7 @@ ai veicoli militari.
 4 I veicoli delle classi M e N devono essere provvisti di una protezione posteriore
 
 conformemente alle esigenze dell’allegato II della direttiva n. 70/221 del Consiglio,
-del 20 marzo 1970, per il ravvicinamento delle legislazioni degli Stati membri relative ai serbatoi di carburante liquido e ai dispositivi di protezione posteriore dei veicoli a motore e dei loro rimorchi o del numero 7 del regolamento ECE n. 58.183
+del 20 marzo 1970, per il ravvicinamento delle legislazioni degli Stati membri relative ai serbatoi di carburante liquido e ai dispositivi di protezione posteriore dei veicoli a motore e dei loro rimorchi o del numero 7 del regolamento ECE n. 58.187
 5 Il capoverso 4 non si applica a:
 
 a.
@@ -3909,11 +3908,11 @@ legislazioni degli Stati membri relative al campo di visibilità del conducente 
 spazio di carico.
 5 La cabina del conducente degli autocarri e lo spazio riservato ai passeggeri sugli
 autoveicoli adibiti al trasporto professionale di persone devono essere protetti contro
-le intemperie e poter essere aerati e riscaldati.184 Le cabine con una sola porta
+le intemperie e poter essere aerati e riscaldati.188 Le cabine con una sola porta
 devono avere un’uscita di soccorso giusta l’articolo 123 capoverso 3.
 
-183
-184
+187
+188
 
 56
 
@@ -3923,7 +3922,7 @@ Nuovo testo giusta il n. 3 dell’all. dell’O del 25 mar. 1998, in vigore dal 
 
 Esigenze tecniche per i veicoli stradali
 
-Art. 106185
+Art. 106189
 
 741.41
 
@@ -3935,10 +3934,10 @@ autoveicoli delle classi M e N si fondano sulla direttiva n. 77/541 del Consigli
 28 giugno 1977, per il ravvicinamento delle legislazioni degli Stati membri relative
 alle cinture di sicurezza e ai sistemi di ritenuta dei veicoli a motore. Per i veicoli
 della classe M1 con destinazione specifica, i disciplinamenti speciali sono contenuti
-nell’allegato XI della direttiva n. 70/156 del Consiglio, del 6 febbraio 1970, concernente il ravvicinamento delle legislazioni degli Stati membri relative all’omologazione dei veicoli a motore e dei loro rimorchi.186
+nell’allegato XI della direttiva n. 70/156 del Consiglio, del 6 febbraio 1970, concernente il ravvicinamento delle legislazioni degli Stati membri relative all’omologazione dei veicoli a motore e dei loro rimorchi.190
 2 Gli autoveicoli della classe M1 devono essere provvisti di poggiatesta sui sedili
 
-anteriori più esterni.187
+anteriori più esterni.191
 Art. 107
 
 Posti a sedere e posti in piedi
@@ -3946,17 +3945,18 @@ Posti a sedere e posti in piedi
 1 Tutti i sedili devono essere fissati solidamente e avere uno schienale e un appoggio
 
 per i piedi. I sedili posti trasversalmente rispetto all’asse longitudinale del veicolo
-devono essere muniti di appoggi laterali o di separazioni; i sedili longitudinali devono essere muniti a ogni estremità di una separazione e di un bracciolo almeno
+devono essere muniti di appoggi laterali o di separazioni; i sedili longitudinali
+devono essere muniti a ogni estremità di una separazione e di un bracciolo almeno
 ogni quattro posti. Il sedile del conducente deve potersi regolare almeno in senso
 longitudinale e permettere di guidare con il minore affaticamento possibile.
 2 I posti in piedi sono ammessi soltanto sugli autobus e sui furgoncini impiegati per
 
 corse regionali, soggette a orario, di imprese di trasporto in concessione come pure
 sugli autoveicoli in cui il personale che esegue o sorveglia il carico deve restare in
-piedi.188 Nel traffico locale, l’autorità di immatricolazione può all’occorrenza permettere che vi siano posti in piedi anche in altri casi. Per i posti in piedi devono
+piedi.192 Nel traffico locale, l’autorità di immatricolazione può all’occorrenza permettere che vi siano posti in piedi anche in altri casi. Per i posti in piedi devono
 esservi dispositivi di appoggio sufficienti. Le piattaforme esterne devono essere
 munite di materiale antisdrucciolevole.
-3 L’allegato 9 si applica alla determinazione del numero dei posti di autoveicoli.189
+3 L’allegato 9 si applica alla determinazione del numero dei posti di autoveicoli.193
 
 Art. 108
 
@@ -3967,11 +3967,11 @@ a sinistra dell’acceleratore, salvo sui trattori, autoveicoli di lavoro e veic
 I pedali devono essere separati da uno spazio sufficiente e, salvo l’acceleratore,
 essere muniti di rivestimento antisdrucciolevole.
 
-185
-186
-187
-188
 189
+190
+191
+192
+193
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Per. introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
@@ -4008,18 +4008,18 @@ visibile lateralmente, fissato stabilmente su ogni lato del veicolo in modo adeg
 3 Gli autoveicoli sprovvisti di batterie devono essere muniti davanti di due catarifrangenti.
 4 Gli autoveicoli larghi più di 2,10 m devono essere muniti di almeno due luci di
 
-ingombro anteriori e posteriori.190
+ingombro anteriori e posteriori.194
 Art. 110
 
 Dispositivi d’illuminazione facoltativi
 
-1 Sono ammessi i seguenti dispositivi d’illuminazione supplementari:191
+1 Sono ammessi i seguenti dispositivi d’illuminazione supplementari:195
 
-a.192 davanti: due fari di profondità (fissati stabilmente oppure orientabili
+a. 196 davanti: due fari di profondità (fissati stabilmente oppure orientabili
 mediante il dispositivo di guida), due fari fendinebbia, due luci di circolazione diurna, due fari d’ingombro e due catarifrangenti non triangolari; se vi
 sono quattro fari di profondità ribaltabili: due fari di profondità o a luce
 anabbagliante supplementari esclusivamente per i segnali del lampeggiatore;
-b.193 dietro:
+b.197 dietro:
 1. due luci d’ingombro,
 2. una o due luci di retromarcia,
 3. uno o due fari fendinebbia di coda
@@ -4030,14 +4030,14 @@ b.193 dietro:
 luci di ingombro corrispondenti (non si applica l’allegato 10 n. 21 e
 322);
 
-190
+194
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-191 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+195 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-192 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-193 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+196 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+197 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
 
 58
@@ -4046,7 +4046,7 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
-c.194 catarifrangenti visibili lateralmente come anche luci di ingombro laterali;
+c.198 catarifrangenti visibili lateralmente come anche luci di ingombro laterali;
 queste possono lampeggiare insieme con gli indicatori di direzione lampeggianti per i veicoli lunghi fino a 6 m, se corrispondono allo schema V del
 numero 51 dell’allegato 10;
 d.
@@ -4067,9 +4067,9 @@ g.
 
 luci di avvertimento lampeggianti per l’identificazione del veicolo;
 
-h.195 luci di avvertimento lampeggianti per l’identificazione di piattaforme elevatrici, sponde posteriori ribaltate verso il basso e porte posteriori aperte
+h.199 luci di avvertimento lampeggianti per l’identificazione di piattaforme elevatrici, sponde posteriori ribaltate verso il basso e porte posteriori aperte
 (art. 78 cpv. 2);
-i.196 luci di lavoro, nella misura in cui con il veicolo sono effettuati lavori che
+i.200 luci di lavoro, nella misura in cui con il veicolo sono effettuati lavori che
 esigono tali luci, come anche sui veicoli d’intervento del servizio antincendio, della polizia e del servizio sanitario.
 2 Per alcune categorie di autoveicoli sono inoltre ammessi:
 
@@ -4078,7 +4078,7 @@ a.
 sugli autoveicoli la cui lunghezza non supera 6,00 m e la larghezza 2,00 m:
 luci di posteggio su entrambi i lati;
 
-b.197 sui tassì: un contrassegno luminoso non abbagliante come anche piccole luci
+b.201 sui tassì: un contrassegno luminoso non abbagliante come anche piccole luci
 per controllare il tassametro dall’esterno;
 c.
 
@@ -4090,19 +4090,19 @@ d.
 sui veicoli dei medici nei casi urgenti (art. 26 cpv. 4 OAC) un contrassegno
 «medico/urgenza», «medico/servizio d’urgenza» (art. 78 cpv. 4);
 
-e.198 i veicoli soggetti alla tassa sul traffico pesante commisurata alle prestazioni:
+e.202 i veicoli soggetti alla tassa sul traffico pesante commisurata alle prestazioni:
 piccole luci arancioni non abbaglianti né lampeggianti per il controllo dell’apparecchio di rilevazione dall’esterno;
-f.199 sui veicoli delle classi M2, M3, N2 e N3 , oltre alle luci di retromarcia uno o
+f.203 sui veicoli delle classi M2, M3, N2 e N3 , oltre alle luci di retromarcia uno o
 due fari fendinebbia rivolti verso dietro se questi sono inseriti come le luci di
 retromarcia e possono essere azionati con un interruttore separato.
 3 Con il permesso dell’autorità d’immatricolazione, iscritto nella licenza di circolazione, sono inoltre ammessi:
 
-194
-195
-196
-197
 198
 199
+200
+201
+202
+203
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
@@ -4120,11 +4120,11 @@ Introdotta dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 200
 
 Circolazione stradale
 
-a.200 sui veicoli del servizio antincendio, della polizia e del servizio sanitario: luci
+a.204 sui veicoli del servizio antincendio, della polizia e del servizio sanitario: luci
 blu, al massimo due fari a luci blu orientati verso il davanti, luci orientabili
 nonché, montate sul tetto, luci di avvertimento gialle visibili dal davanti e da
 dietro che si accendano e spengano simultaneamente mediante un interruttore separato (art. 78 cpv. 1).
-b.201 sui veicoli che costituiscono un pericolo particolare, difficilmente riconoscibili per gli altri utenti della strada, e sui veicoli che li accompagnano come
+b.205 sui veicoli che costituiscono un pericolo particolare, difficilmente riconoscibili per gli altri utenti della strada, e sui veicoli che li accompagnano come
 anche sui veicoli previsti ed equipaggiati per il trasporto temporaneo di
 accessori di larghezza superiore a 3,00 m: luci gialle di pericolo;
 c.
@@ -4155,7 +4155,6 @@ Specchi retrovisori
 specchio retrovisore che permetta al conducente di vedere facilmente la carreggiata
 lateralmente lungo la carrozzeria e a tergo su una distanza di 100 m al minimo.
 2 Sugli autoveicoli delle classi M1 e N1 muniti di un lunotto posteriore di grandezza
-
 sufficiente che non possono trainare rimorchi, uno specchio retrovisore interno può
 sostituire quello esterno destro.
 3 Gli specchi retrovisori devono essere fissati in modo da vibrare il meno possibile e
@@ -4168,8 +4167,8 @@ muniti, oltre che degli specchi retrovisori prescritti secondo il capoverso 1, a
 di uno specchio esterno grandangolare e, sul lato opposto al volante, di uno specchio
 d’accostamento. Le esigenze concernenti questi specchi e i loro ancoraggi si fonda-
 
-200
-201
+204
+205
 
 60
 
@@ -4183,7 +4182,7 @@ Esigenze tecniche per i veicoli stradali
 
 no sulla direttiva n. 71/127 del Consiglio, del 1° marzo 1971, per il ravvicinamento
 delle legislazioni degli Stati membri relativi ai retrovisori dei veicoli a motore o sul
-regolamento ECE n. 46.202
+regolamento ECE n. 46.206
 Art. 113
 
 Dispositivo lavacristalli, sbrinatore e ventilazione
@@ -4194,7 +4193,7 @@ di un dispositivo lavacristallo.
 2 Gli autoveicoli chiusi devono essere muniti di un dispositivo (sbrinatore, ventila-
 
 zione) che impedisca al parabrezza di appannarsi o coprirsi di gelo durante la marcia, per lo meno sulla superficie spazzolata dai tergicristalli.
-Art. 114203
+Art. 114207
 
 Cuneo, estintore
 
@@ -4221,15 +4220,15 @@ Impianti d’allarme in caso di aggressioni
 
 Gli autoveicoli adibiti al trasporto professionale di persone e i veicoli adibiti al trasporto di denaro e oggetti di valore possono essere muniti, con il permesso
 dell’autorità d’immatricolazione iscritto nella licenza di circolazione, di un dispositivo d’allarme a due suoni, uno di tono basso continuo e l’altro di tono più alto e
-interrotto.204 L’intensità sonora, le frequenze come anche le condizioni di misurazione si fondano sull’allegato 11.
+interrotto.208 L’intensità sonora, le frequenze come anche le condizioni di misurazione si fondano sull’allegato 11.
 
-202
-203
+206
+207
 
 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
-204 Nuovo testo giusta il n. 3 dell’all. dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
+208 Nuovo testo giusta il n. 3 dell’all. dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
 (RU 1998 1188).
 
 61
@@ -4252,7 +4251,7 @@ insufficienti o mancanza di molleggiatura.
 2 Gli autoveicoli con velocità massima per la loro costruzione o velocità massima
 
 limitata dall’autorità di oltre 30 km/h e meno di 60 km/h devono portare posteriormente, in modo ben visibile, un contrassegno che indichi la velocità massima con il
-numero corrispondente, conformemente all’allegato 4.205 La velocità massima deve
+numero corrispondente, conformemente all’allegato 4.209 La velocità massima deve
 essere iscritta nella licenza di circolazione.
 Art. 118
 
@@ -4269,7 +4268,7 @@ b.
 sono ammessi pneumatici di genere diverso per il medesimo veicolo (pneumatici con carcassa radiale, pneumatici con carcassa diagonale) (art. 58
 cpv. 3);
 
-c.206 non è necessario che il freno di servizio sia a doppio circuito. Il freno di servizio deve agire su tutte le ruote, tuttavia può essere disposto su un asse
+c.210 non è necessario che il freno di servizio sia a doppio circuito. Il freno di servizio deve agire su tutte le ruote, tuttavia può essere disposto su un asse
 posto prima del differenziale. Non occorre il rallentatore (art. 103).
 d.
 
@@ -4293,11 +4292,11 @@ h.
 non è necessario che il dispositivo di agganciamento sia contrassegnato
 (art. 91);
 
-i.207 non sono necessari gli estintori (art. 114, cpv. 2).
+i.211 non sono necessari gli estintori (art. 114, cpv. 2).
 
-205
-206
-207
+209
+210
+211
 
 62
 
@@ -4307,7 +4306,7 @@ Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2
 
 Esigenze tecniche per i veicoli stradali
 
-Art. 118a208
+Art. 118a212
 
 741.41
 
@@ -4316,7 +4315,7 @@ Trattori agricoli con velocità massima di 40 km/h
 
 1 Ai trattori agricoli la cui velocità massima non supera 40 km/h si applicano, oltre alle
 
-agevolazioni dell’articolo 118, anche quelle dell’articolo 119 lettere a, d–g, i, k e p.209
+agevolazioni dell’articolo 118, anche quelle dell’articolo 119 lettere a, d-g, i, k e p.213
 2 Non si applicano le disposizioni sulla distanza dal bordo laterale dei fari a luce
 
 anabbagliante e dei fari fendinebbia come anche sullo spazio tra i fari a luce anabbagliante (allegato 10, n. 21 e 23).
@@ -4326,8 +4325,8 @@ Art. 119
 
 Autoveicoli con velocità massima di 30 km/h
 
-Oltre alle agevolazioni di cui all’articolo 118, agli autoveicoli la cui velocità massima non può superare 30 km/h si applicano anche le seguenti eccezioni:210
-a.211 il peso d’aderenza può essere inferiore al 25 per cento del peso effettivo
+Oltre alle agevolazioni di cui all’articolo 118, agli autoveicoli la cui velocità massima non può superare 30 km/h si applicano anche le seguenti eccezioni:214
+a.215 il peso d’aderenza può essere inferiore al 25 per cento del peso effettivo
 (art. 39 cpv. 3);
 b.
 
@@ -4348,7 +4347,7 @@ e.
 non è necessario che gli pneumatici chiodati siano montati su tutte le ruote
 del veicolo (art. 61 cpv. 2);
 
-f.212 il freno di servizio deve agire sulle ruote di un solo asse. Può essere disposto
+f.216 il freno di servizio deve agire sulle ruote di un solo asse. Può essere disposto
 su un asse posto prima dei differenziali se due assi sono frenati. Per il freno
 ausiliario possono essere adoperati tutti gli elementi meccanici di trasmissione del freno di servizio;
 g.
@@ -4372,16 +4371,16 @@ per 30 m. Qualora la delimitazione del fascio luminoso permetta una corretta
 regolazione, non è necessario che producano una separazione tra le zone di
 luce e di ombra (art. 74 cpv. 2);
 
-208
-209
+212
+213
 
 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-210 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+214 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-211 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-212 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+215 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+216 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
 
 63
@@ -4407,8 +4406,8 @@ o.
 
 i tergicristalli possono essere azionati a mano (art. 81);
 
-p.213 non sono necessari i poggiatesta (art. 106 cpv. 2);
-q.214 non sono necessarie le pareti trasversali (art. 125 cpv. 1).
+p.217 non sono necessari i poggiatesta (art. 106 cpv. 2);
+q.218 non sono necessarie le pareti trasversali (art. 125 cpv. 1).
 Art. 120
 
 Autoveicoli con velocità massima di 15 km/h
@@ -4437,18 +4436,12 @@ Art. 121
 
 Contrassegno per scuolabus, abitacolo
 
-1 I furgoncini e gli autobus adibiti al trasporto di scolari possono essere muniti, da-
+1 I furgoncini e gli autobus adibiti al trasporto di scolari possono essere muniti,
 
-vanti e dietro, del pertinente contrassegno giusta l’allegato 4. Il contrassegno deve
-essere coperto o tolto se il veicolo non è adibito al trasporto di scolari.215
+davanti e dietro, del pertinente contrassegno giusta l’allegato 4. Il contrassegno deve
+essere coperto o tolto se il veicolo non è adibito al trasporto di scolari.219
 2 I corridoi e le piattaforme per i passeggeri in piedi devono avere un suolo antisdrucciolevole. Non sono ammessi sedili supplementari nel corridoio centrale. L’altezza
 minima dei corridoi deve essere di:
-
-213
-214
-215
-
-64
 
 a.
 
@@ -4462,10 +4455,16 @@ nel piano superiore di un autobus a due piani
 
 1,50 m
 
+217
+218
+219
+
 Introdotta dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
+
+64
 
 741.41
 
@@ -4481,9 +4480,10 @@ sopra o dietro l’asse posteriore
 
 nei furgoncini, esclusi gli scuolabus
 
-1,50 m.216
+1,50 m.220
 
 3 Lo spazio per i passeggeri deve essere munito d’illuminazione elettrica. Se questo
+
 spazio è separato dalla cabina del conducente, i passeggeri devono, in caso di
 necessità, poter chiedere la fermata del veicolo.
 4 I portabagagli devono essere tali che i bagagli non cadano in caso di frenate bru-
@@ -4497,11 +4497,11 @@ del bagaglio
 1 Sugli autobus il sedile del conducente deve essere separato dagli altri sedili. Nei
 
 veicoli con posti in piedi, al conducente deve sempre essere garantita, durante il
-viaggio, la visuale libera in un angolo di 90° verso destra e verso sinistra.217 Se
-necessario per motivi d’esercizio vanno montate separazioni o dispositivi analoghi.218
+viaggio, la visuale libera in un angolo di 90° verso destra e verso sinistra.221 Se
+necessario per motivi d’esercizio vanno montate separazioni o dispositivi analoghi.222
 2 Il numero dei posti a sedere e in piedi autorizzati deve essere indicato in modo ben
 visibile all’interno del veicolo.
-3 ...219
+3 ... 223
 
 Art. 123
 
@@ -4512,23 +4512,23 @@ Porte, uscite di sicurezza, equipaggiamento complementare
 almeno 0,60 m. I veicoli con più di 26 posti per i passeggeri devono avere due porte
 di questa larghezza; sui veicoli con più di 34 posti, una deve trovarsi davanti a destra
 e l’altra dietro a destra oppure sulla parete posteriore.
-2 Alle porte automatiche o con comando a distanza si applica l’articolo 71 capo-
-
-verso 2.220
+2 Alle porte automatiche o con comando a distanza si applica l’articolo 71 capoverso
+2.224
 3 Gli autobus e i furgoncini devono essere muniti inoltre di un’uscita di sicurezza
+
 dalle dimensioni utili di almeno 0,60 × 0,43 m per ogni dieci posti di passeggeri.
 Queste uscite devono essere indicate in modo chiaro ed essere ripartite il più regolarmente possibile sui due lati del veicolo. Esse devono potersi aprire o liberare
 facilmente e rapidamente; gli strumenti necessari a tale scopo devono essere ben
 visibili e a portata di mano.
 4 Gli autobus devono essere provvisti di una farmacia di bordo sufficientemente for-
 
-nita.221
-216
-217
-218
-219
+nita.225
 220
 221
+222
+223
+224
+225
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo del per. giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
@@ -4604,13 +4604,12 @@ medesimo asse.
 3 Il freno di servizio dell’autoveicolo di lavoro deve mantenere la sua efficacia anche
 
 se il rimorchio si stacca improvvisamente.
-4 I veicoli trattori per rimorchi frenati con aria compressa e di peso totale superiore a
+4 I veicoli trattori con un carico rimorchiato autorizzato superiore a 5 t per rimorchi
 
-5,00 t devono essere provvisti di un sistema di frenatura a circuito doppio. Un’errata
-congiunzione dei tubi di raccordo deve essere impossibile; nessun rubinetto deve
-trovarsi sulla condotta d’alimentazione. Per l’azionamento a caduta di pressione il
-raccordo della condotta di comando del freno deve essere di colore giallo, quello
-della condotta di alimentazione di colore rosso222. Il raccordo della condotta d’alimentazione deve trovarsi a sinistra, visto nella direzione di marcia.
+frenati con aria compressa devono essere provvisti di un sistema di frenatura a circuito doppio.226 Un’errata congiunzione dei tubi di raccordo deve essere impossibile; nessun rubinetto deve trovarsi sulla condotta d’alimentazione. Per l’azionamento
+a caduta di pressione il raccordo della condotta di comando del freno deve essere di
+colore giallo, quello della condotta di alimentazione di colore rosso227. Il raccordo
+della condotta d’alimentazione deve trovarsi a sinistra, visto nella direzione di marcia.
 5 Se l’efficacia di frenatura prescritta è ottenuta soltanto mediante aria compressa,
 
 devono essere adempiute le seguenti esigenze:
@@ -4646,9 +4645,11 @@ freno a doppio circuito adempie i requisiti fissati per il freno ausiliario, non
 
 dispositivo se i requisiti fissati per ognuno di essi sono rispettati.
 
-222
+226
 
-Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Nuovo testo del per. giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3216).
+227 Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 67
 
@@ -4674,7 +4675,7 @@ Freni a molla
 zionamento se sono adempiuti i requisiti fissati per ognuno di essi. Se servono soltanto come freni di stazionamento, non è necessario che la loro efficacia sia progressiva.
 2 Se la sorgente usuale di energia cessa di agire, i freni a molla devono potere essere
 liberati con dispositivi di soccorso (ad es. meccanici, idraulici oppure con aria compressa proveniente da un serbatoio d’alimentazione indipendente dal sistema dei
-freni a molla).223
+freni a molla).228
 3 Per i freni a molla che servono da freni ausiliari non è necessario un serbatoio spe-
 
 ciale di aria compressa.
@@ -4682,10 +4683,11 @@ Art. 131
 
 Superficie di carico, parafanghi
 
-1 La lunghezza della superficie di carico non deve superare – davanti o dietro –
+1 La lunghezza della superficie di carico non deve superare – davanti o dietro – 1,4
 
-1,4 volte la carreggiata massima e, lateralmente, la larghezza del veicolo – senza attrezzi suppletivi –; inoltre il baricentro della superficie di carico deve trovarsi tra gli
-assi. Se questa condizione non può essere rispettata, la superficie di carico non deve
+volte la carreggiata massima e, lateralmente, la larghezza del veicolo – senza attrezzi
+suppletivi –; inoltre il baricentro della superficie di carico deve trovarsi tra gli assi.
+Se questa condizione non può essere rispettata, la superficie di carico non deve
 superare 1,50 m2 per i veicoli il cui peso a vuoto non supera 1,50 t, 0,10 m2 per ogni
 0,10 t del peso del veicolo a vuoto, senza però superare in ogni caso 3,00 m2. La
 piattaforma necessaria per il personale di servizio e per l’esecuzione dei lavori non è
@@ -4707,7 +4709,7 @@ ben visibili da tutti i lati, gli indicatori di direzione lampeggianti. Di notte
 le condizioni atmosferiche lo esigono, devono essere applicati i dispositivi di illuminazione e gli indicatori di direzione lampeggianti.
 2 I carri di lavoro non necessitano di luce per illuminare la targa.
 
-223
+228
 
 68
 
@@ -4725,11 +4727,11 @@ Velocità massima, superficie di carico
 
 1 L’immatricolazione di trattori che adempiono i requisiti fissati per trattori agricoli
 
-si fonda sull’articolo 161 capoverso 4.224
+si fonda sull’articolo 161 capoverso 4.229
 2 La velocità massima non deve superare 6 km/h con la marcia avanti più piccola.
 3 Ai requisiti per le superfici di carico dei trattori si applica l’articolo 131 capoverso
 1. La limitazione della lunghezza e della larghezza della superficie di carico non si
-applica agli apparecchi installati sul veicolo e da questo azionati come veicoli caricatori, spandiletame e simili.225
+applica agli apparecchi installati sul veicolo e da questo azionati come veicoli caricatori, spandiletame e simili.230
 
 Art. 134
 
@@ -4737,11 +4739,11 @@ Carico utile, freni
 
 1 Ad eccezione di quello dei trattori agricoli, il carico utile non deve superare il
 
-50 per cento del peso a vuoto del veicolo e, in ogni caso, 3,00 t.226
+50 per cento del peso a vuoto del veicolo e, in ogni caso, 3,00 t.231
 2 I trattori con un peso totale superiore a 3,50 t devono essere provvisti di freni continui. Gli altri requisiti concernenti l’impianto di frenatura si fondano sugli articoli
 126 a 130.
 
-Sezione 7:227 Veicoli cingolati
+Sezione 7:232 Veicoli cingolati
 Art. 134a
 
 Agevolazioni per veicoli cingolati
@@ -4767,10 +4769,10 @@ delle porte (art. 123 cpv. 1).
 le seguenti agevolazioni:
 a.
 
-224
-225
-226
-227
+229
+230
+231
+232
 
 non sono necessari i dispositivi d’appoggio (art. 67 cpv. 2) sui cingoli, se è
 escluso in altro modo (ad es. mediante attrezzature montate) il rischio di
@@ -4799,7 +4801,7 @@ alla distanza laterale prescritta per le corse su strade pubbliche.
 
 Titolo terzo:
 Motoveicoli, quadricicli leggeri a motore, quadricicli a motore e
-tricicli a motore228
+tricicli a motore233
 Capitolo 1: Dimensioni, pesi, contrassegni
 Art. 135
 
@@ -4856,7 +4858,7 @@ giusta l’articolo 7 capoversi 1 e 7, tuttavia senza conducente, senza carburan
 senza eventuale equipaggiamento suppletivo. Può ammontare al massimo a:
 tonnellate
 
-228
+233
 
 70
 
@@ -4935,10 +4937,10 @@ per i quadricicli a motore adibiti al trasporto di cose
 
 1,00
 
-3 Ad eccezione di quello delle slitte a motore, il carico rimorchiato non deve superare il 50 per cento del peso a vuoto del veicolo determinante per la sua classificazione.229
+3 Ad eccezione di quello delle slitte a motore, il carico rimorchiato non deve superare il 50 per cento del peso a vuoto del veicolo determinante per la sua classificazione.234
 4 Motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore
 
-devono essere muniti posteriormente di una targa. 230
+devono essere muniti posteriormente di una targa.235
 
 Capitolo 2: Dispositivo di propulsione, ruote e pneumatici
 Art. 137
@@ -4948,7 +4950,7 @@ Avviamento, capacità d’avvio
 1 Il motore di propulsione deve potere essere avviato con il veicolo fermo e rendere
 
 possibile un avvio senza sobbalzi.
-2 Non si applicano le esigenze di cui all’articolo 54 capoverso 3 sulla capacità d’avvio.231
+2 Non si applicano le esigenze di cui all’articolo 54 capoverso 3 sulla capacità d’avvio.236
 
 Art. 138
 
@@ -4958,21 +4960,21 @@ Pneumatici
 
 re aventi una velocità massima superiore a 45 km/h sono autorizzati pneumatici di
 genere diverso (pneumatici con carcassa radiale/carcassa diagonale), se il costruttore
-del veicolo attesta che il veicolo è adatto per rivestimenti differenti di pneumatici.232
+del veicolo attesta che il veicolo è adatto per rivestimenti differenti di pneumatici.237
 2 Su motoleggere a tre ruote, quadricicli leggeri a motore come anche quadricicli a
 motore e tricicli a motore aventi una velocità massima di 45 km/h il profilo degli
-pneumatici può essere meno profondo di 1,60 mm.233
+pneumatici può essere meno profondo di 1,60 mm.238
 
-229
-230
+234
+235
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
-231 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-232 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+236 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+237 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
-233 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+238 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 71
 
@@ -4984,9 +4986,9 @@ Capitolo 3: Carrozzeria, abitacolo
 Art. 139
 1 La carenatura non deve ostacolare la guida del veicolo.
 2 Non si applicano le esigenze poste nell’articolo 66 capoverso 2 secondo periodo
-alla carrozzeria e ai parafanghi.234
+alla carrozzeria e ai parafanghi.239
 3 I sedili per conducente e passeggero devono essere applicati solidamente al telaio
-del veicolo.235
+del veicolo.240
 4 Le pitture possono essere luminescenti.
 
 Capitolo 4: Illuminazione
@@ -4997,7 +4999,7 @@ Dispositivi di illuminazione obbligatori
 1 Devono essere applicati stabilmente i dispositivi di illuminazione e catarifrangenti
 
 seguenti:
-a.236 davanti: un faro di profondità, un faro a luce anabbagliante e una luce di
+a.241 davanti: un faro di profondità, un faro a luce anabbagliante e una luce di
 posizione.
 b.
 
@@ -5009,20 +5011,20 @@ e un catarifrangente non triangolare.
 medesimo asse e una larghezza superiore a
 1,30 m, eccettuati i motoveicoli con carrozzino laterale, sono necessari due luci e i
 catarifrangenti prescritti nel capoverso 1, esclusa la luce per illuminare la targa. Per
-questi veicoli non sono ammesse le luci supplementari secondo l’articolo 141 capoverso 1 lettere a, c, d ed e.237
-3 ...238
+questi veicoli non sono ammesse le luci supplementari secondo l’articolo 141 capoverso 1 lettere a, c, d ed e.242
+3 ...243
 4 Alle luci singole e ai catarifrangenti si applicano le prescrizioni degli articoli 73 a
 
 78 nonché dell’allegato 10, con le seguenti eccezioni:
-a.239 le luci singole, eccettuata la luce per illuminare la targa, devono essere
+a.244 le luci singole, eccettuata la luce per illuminare la targa, devono essere
 disposte sull’asse longitudinale del veicolo.
 
-234
-235
-236
-237
-238
 239
+240
+241
+242
+243
+244
 
 72
 
@@ -5046,22 +5048,22 @@ disposti gli uni accanto agli altri, se presentano la stessa distanza dall’ass
 longitudinale del veicolo e la stessa altezza. La luce di posizione può essere
 incorporata in uno dei due fari;
 
-c.240 ...
+c.245 ...
 Art. 141
 
 Dispositivi di illuminazione facoltativi
 
 1 Fatti salvi l’articolo 140 capoverso 2 e il numero massimo indicato tra parentesi,
 
-sono permessi i dispositivi supplementari seguenti:241
-a.242 uno o due fari di profondità o a luce anabbagliante (al massimo due ciascuno);
+sono permessi i dispositivi supplementari seguenti:246
+a.247 uno o due fari di profondità o a luce anabbagliante (al massimo due ciascuno);
 b.
 
 un lampeggiatore (commutabile in faro di profondità o a luce anabbagliante);
 
-c.243 una o due luci di posizione (al massimo due ciascuno);
-d.244 una luce di coda (al massimo due ciascuno);
-e.245 una o due luci di fermata (al massimo due ciascuno);
+c.248 una o due luci di posizione (al massimo due ciascuno);
+d.249 una luce di coda (al massimo due ciascuno);
+e.250 una o due luci di fermata (al massimo due ciascuno);
 f.
 
 indicatori di direzione lampeggianti;
@@ -5083,23 +5085,23 @@ k.
 a sinistra e a destra, uno o due catarifrangenti non triangolari che illuminano
 i due lati, ma che non devono essere fissati alle ruote.
 
-l.246 davanti, uno o due catarifrangenti non triangolari;
-m.247 dietro: un catarifrangente non triangolare (al massimo due ciascuno);
-n.248 per pedale, un catarifrangente rivolto verso il davanti e uno rivolto verso il
+l.251 davanti, uno o due catarifrangenti non triangolari;
+m.252dietro: un catarifrangente non triangolare (al massimo due ciascuno);
+n.253 per pedale, un catarifrangente rivolto verso il davanti e uno rivolto verso il
 dietro;
-o.249 un indicatore di direzione laterale lampeggiante su ciascun lato per i quadricicli a motore e i tricicli a motore;
-p.250 una o due luci di retromarcia per i veicoli con ruote disposte simmetricamente dotati di retromarcia.
-240
-241
-242
-243
-244
+o.254 un indicatore di direzione laterale lampeggiante su ciascun lato per i quadricicli a motore e i tricicli a motore;
+p.255 una o due luci di retromarcia per i veicoli con ruote disposte simmetricamente dotati di retromarcia.
 245
 246
 247
 248
 249
 250
+251
+252
+253
+254
+255
 
 Abrogata dal n. I dell’O del 21 ago. 2002 (RU 2002 3218).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -5131,13 +5133,14 @@ capoverso 4 lettera a sulla simmetria delle luci;
 
 b.
 
-sui veicoli della polizia: una luce orientabile e luci gialle di pericolo; in deroga all’articolo 78 capoverso 3 le luci gialle di pericolo possono essere anche rivolte verso il davanti; non si applica la disposizione dell’articolo 140
-capoverso 4 lettera a sulla simmetria delle luci.251
+sui veicoli della polizia: una luce orientabile e luci gialle di pericolo; in
+deroga all’articolo 78 capoverso 3 le luci gialle di pericolo possono essere
+anche rivolte verso il davanti; non si applica la disposizione dell’articolo
+140 capoverso 4 lettera a sulla simmetria delle luci.256
 
-3 ...252
-4 Sono vietati tutti gli altri dispositivi di illuminazione fissati ai veicoli e rivolti ver-
+3 ...257
+4 Sono vietati tutti gli altri dispositivi di illuminazione fissati ai veicoli e rivolti verso l’esterno, in particolare luci orientabili e fari a lunga portata.
 
-so l’esterno, in particolare luci orientabili e fari a lunga portata.
 Art. 142
 
 Indicatori di direzione lampeggianti
@@ -5147,9 +5150,8 @@ Indicatori di direzione lampeggianti
 teria e, su quelli con un’installazione a corrente alternata, anche senza batteria, se
 non pregiudicano l’efficacia delle luci e dell’avvisatore acustico e se non sono
 coperti da parti del veicolo o accessori.
-2 Sui veicoli con un’installazione a corrente alternata, gli indicatori lampeggianti da-
-
-vanti/dietro possono illuminarsi alternativamente da ogni parte.
+2 Sui veicoli con un’installazione a corrente alternata, gli indicatori lampeggianti
+davanti/dietro possono illuminarsi alternativamente da ogni parte.
 
 Capitolo 5: Altre esigenze ed equipaggiamento suppletivo
 Art. 143
@@ -5168,8 +5170,14 @@ sostituire quello esterno destro.
 3 Sono parimenti ammessi altri dispositivi che permettono al conducente di avere il
 medesimo campo visivo verso il dietro.
 
-251
-252
+Art. 144
+
+Altre esigenze
+
+1 I veicoli devono essere muniti di un interruttore d’accensione e di un dispositivo
+
+antifurto efficace non rappresentante pericolo alcuno durante la marcia (ad es. serra256
+257
 
 74
 
@@ -5178,15 +5186,9 @@ Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Esigenze tecniche per i veicoli stradali
 
-Art. 144
-
 741.41
 
-Altre esigenze
-
-1 I veicoli devono essere muniti di un interruttore d’accensione e di un dispositivo
-
-antifurto efficace non rappresentante pericolo alcuno durante la marcia (ad es. serratura del volante o della scatola del cambio o della leva del cambio). Sui veicoli usati
+tura del volante o della scatola del cambio o della leva del cambio). Sui veicoli usati
 è sufficiente un cavo o una catena con lucchetto.
 2 Per i veicoli chiusi, l’articolo 113 capoverso 2 si applica per quanto concerne il
 
@@ -5203,9 +5205,9 @@ una garanzia della persona che ha effettuato modifiche, conformemente all’arti
 esigono.
 6 Per i veicoli con una velocità massima limitata possono essere fatte valere le age-
 
-volazioni di cui negli articoli 118, 119 e 120.253 Sui veicoli con una velocità massima limitata a 15 km/h può mancare il faro a luce anabbagliante se vi è una luce di
+volazioni di cui negli articoli 118, 119 e 120.258 Sui veicoli con una velocità massima limitata a 15 km/h può mancare il faro a luce anabbagliante se vi è una luce di
 posizione. Ad eccezione delle motoleggere e dei quadricicli leggeri a motore, per il
-contrassegno e l’iscrizione della velocità massima è applicabile l’articolo 117 capoverso 2.254
+contrassegno e l’iscrizione della velocità massima è applicabile l’articolo 117 capoverso 2.259
 
 Capitolo 6: Disposizioni speciali
 Sezione 1: Motoveicoli
@@ -5228,21 +5230,21 @@ Carrozzeria e altre esigenze
 sato solidamente. Il sistema può consistere in una cintura di ritenuta o in uno o più
 dispositivi cui attaccarsi.
 2 Per il conducente e per il passeggero sono necessari i poggiapiedi o i predellini.
-253
+3 I motoveicoli devono avere almeno un dispositivo di sostegno laterale o centrale
+
+che non danneggi la carreggiata. Il dispositivo di sostegno deve rimanere ben fermo
+durante la marcia e adempiere le seguenti esigenze:
+258
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-254 Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+259 Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 75
 
 741.41
 
 Circolazione stradale
-
-3 I motoveicoli devono avere almeno un dispositivo di sostegno laterale o centrale
-che non danneggi la carreggiata. Il dispositivo di sostegno deve rimanere ben fermo
-durante la marcia e adempiere le seguenti esigenze:
 
 a.
 
@@ -5255,7 +5257,7 @@ quando il dispositivo laterale è abbassato;
 b.
 
 il dispositivo di sostegno centrale deve sollevarsi automaticamente verso la
-parte posteriore quando il motoveicolo è spinto in avanti.255
+parte posteriore quando il motoveicolo è spinto in avanti.260
 
 4 Il centro di rotazione del dispositivo d’agganciamento per rimorchi deve trovarsi
 
@@ -5290,8 +5292,10 @@ di visibilità si fondano sull’allegato 10.
 3 Le disposizioni dell’articolo 73 capoverso 2 concernenti la forma, la simmetria e
 
 l’altezza di montaggio non si applicano all’illuminazione e agli indicatori di direzione lampeggianti per motoveicoli con carrozzino laterale.
+4 L’articolo 146 capoversi 1 e 2 si applica al sistema di ritenuta per passeggero come
+anche ai poggiapiedi e ai predellini.
 
-255
+260
 
 76
 
@@ -5300,9 +5304,6 @@ Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Esigenze tecniche per i veicoli stradali
 
 741.41
-
-4 L’articolo 146 capoversi 1 e 2 si applica al sistema di ritenuta per passeggero come
-anche ai poggiapiedi e ai predellini.
 
 Sezione 3: Motoleggere a due ruote
 Art. 149
@@ -5314,15 +5315,15 @@ Freni
 
 Art. 150
 
-Sistema di ritenuta, poggiapiedi, dispositivo antifurto256
+Sistema di ritenuta, poggiapiedi, dispositivo antifurto261
 
 1 L’articolo 146 capoversi 1 e 2 si applica al sistema di ritenuta per passeggero come
 
 anche ai poggiapiedi e al predellino di motoleggere a due ruote.
 2 In deroga all’articolo 146 capoverso 2, le motoleggere a due ruote possono avere
 
-dei pedali invece del poggiapiedi per il conducente. ...257
-3 Non è necessario un dispositivo antifurto (art. 144 cpv. 1).258
+dei pedali invece del poggiapiedi per il conducente. ...262
+3 Non è necessario un dispositivo antifurto (art. 144 cpv. 1).263
 
 Art. 151
 
@@ -5331,7 +5332,7 @@ Illuminazione, dispositivi di sostegno, dispositivi di agganciamento
 1 I fari di profondità, le luci di posizione, la luce per illuminare la targa, una lampa-
 
 dina-spia per i fari di profondità e un dispositivo di controllo per gli indicatori di
-direzione lampeggianti non sono necessari.259 Per la luce di coda è sufficiente una
+direzione lampeggianti non sono necessari.264 Per la luce di coda è sufficiente una
 potenza di 3 Watt.
 2 L’articolo 146 capoverso 3 si applica ai dispositivi di sostegno delle motoleggere a
 due ruote.
@@ -5347,26 +5348,31 @@ di fine percorso
 
 retromarcia. I veicoli con motore elettrico possono essere equipaggiati con un altro
 impianto per la retromarcia. Non è necessaria la retromarcia per i veicoli con un
+peso totale fino a 0,40 t se il veicolo può essere facilmente spinto all’indietro dal
+sedile del conducente.265
+2 Gli articoli 100 a 102 si applicano all’equipaggiamento dei veicoli con odocronografo o registratore di fine percorso.
 
-256
+261
+262
+263
+264
+265
 
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
-257 Per. abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-258 Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
-259 Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Per. abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
+Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Per. introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3218).
 
 77
 
 741.41
 
-Circolazione stradale
-
-peso totale fino a 0,40 t se il veicolo può essere facilmente spinto all’indietro dal
-sedile del conducente.260
-2 Gli articoli 100 a 102 si applicano all’equipaggiamento dei veicoli con odocronografo o registratore di fine percorso.
-
 Art. 153
+
+Circolazione stradale
 
 Freni
 
@@ -5384,43 +5390,21 @@ Illuminazione
 
 1 Se la larghezza del veicolo è superiore a 1,30 m, ogni luce, ad eccezione di quella
 
-per illuminare la targa, deve essere fissata simmetricamente a destra e a sinistra. ...261
+per illuminare la targa, deve essere fissata simmetricamente a destra e a sinistra. ...266
 2 Non sono necessari i fari di profondità, la luce per illuminare la targa, una lampadina-spia per i fari di profondità e un dispositivo di controllo per gli indicatori di
-direzione lampeggianti.262 Per la luce di coda è sufficiente una potenza di 3 Watt. In
+direzione lampeggianti.267 Per la luce di coda è sufficiente una potenza di 3 Watt. In
 caso di carrozzeria chiusa sono necessari gli indicatori di direzione lampeggianti.
 
-Art. 155263
+Art. 155268
 
 Cinture di sicurezza, ancoraggi delle cinture, dispositivo sbrinatore e
-ventilazione, dispositivo antifurto264
+ventilazione, dispositivo antifurto269
 
 1 Le cinture di sicurezza e i rispettivi ancoraggi non sono necessari.
 2 Sui veicoli con carrozzeria chiusa e una potenza di motore di non più di 4 kW non
 
 sono necessari un dispositivo sbrinatore o una ventilazione (art. 144 cpv. 2).
-3 Non è necessario il dispositivo antifurto (art. 144 cpv. 1).265
-
-260
-261
-262
-263
-264
-265
-
-78
-
-Per. introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3218).
-Per. abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3218).
-Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
+3 Non è necessario il dispositivo antifurto (art. 144 cpv. 1).270
 
 Sezione 5: Quadricicli a motore e tricicli a motore
 Art. 156
@@ -5429,10 +5413,30 @@ Dispositivo di retromarcia, odocronografo e registratore
 di fine percorso
 
 1 I veicoli con un peso totale superiore a 0,20 t devono essere muniti di retromarcia.
-
 I veicoli con motore elettrico possono essere equipaggiati con un altro impianto per
 la retromarcia. Non è necessaria la retromarcia per i veicoli con un peso totale fino a
-0,40 t se il veicolo può essere facilmente spinto all’indietro dal sedile del conducente. 266
+0,40 t se il veicolo può essere facilmente spinto all’indietro dal sedile del conducente.271
+
+266
+267
+268
+269
+
+Per. abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3218).
+270 Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
+271 Per. introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3218).
+
+78
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
 2 Gli articoli 100 a 102 si applicano all’equipaggiamento dei veicoli con odocronografo o registratore di fine percorso.
 
 Art. 157
@@ -5454,11 +5458,11 @@ Cinture di sicurezza e ancoraggi delle cinture
 1 I quadricicli a motore e i tricicli a motore con carrozzeria e un peso a vuoto del
 
 veicolo determinante per la classificazione di oltre 0,25 t devono essere muniti di
-cinture di sicurezza conformi alle esigenze di cui all’articolo 72 capoverso 3.267 I
+cinture di sicurezza conformi alle esigenze di cui all’articolo 72 capoverso 3.272 I
 posti a sedere esterni devono essere provvisti di cinture di sicurezza a tre punti d’ancoraggio. Per i posti a sedere centrali possono essere impiegate anche cinture addominali.
 2 Per i posti a sedere esterni sono necessari due punti di ancoraggio inferiori e uno
 superiore, per i posti centrali almeno due punti di ancoraggio inferiori. Le esigenze
-si fondano sull’articolo 72 capoverso 2.268
+si fondano sull’articolo 72 capoverso 2.273
 
 Art. 159
 
@@ -5467,16 +5471,21 @@ Illuminazione
 Se la larghezza del veicolo è superiore a 1,30 m, ogni luce, ad eccezione di quella
 per illuminare la targa, deve essere fissata simmetricamente a destra e a sinistra. In
 caso di carrozzeria chiusa sono necessari gli indicatori di direzione lampeggianti.
-Possono essere montate una o due luci di retromarcia.269 270
+Possono essere montate una o due luci di retromarcia.274 275
 
-266
-267
-268
-269
-270
+Sezione 6: Slitte a motore
+Art. 160
+1 Le slitte a motore devono essere munite di un freno di servizio e di un freno di sta-
 
-Per. introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3218).
+zionamento. Possono avere installazioni di trasmissione comuni. I dispositivi d’azionamento devono essere indipendenti. Quello del freno di stazionamento deve essere
+meccanico.
+2 L’efficacia dei freni come anche la procedura di controllo si fondano sull’allegato 7.
+
+272
+273
+274
+275
+
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Per. introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
@@ -5488,16 +5497,11 @@ Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Circolazione stradale
 
-Sezione 6: Slitte a motore
-Art. 160
-1 Le slitte a motore devono essere munite di un freno di servizio e di un freno di stazionamento. Possono avere installazioni di trasmissione comuni. I dispositivi d’azionamento devono essere indipendenti. Quello del freno di stazionamento deve essere
-meccanico.
-2 L’efficacia dei freni come anche la procedura di controllo si fondano sull’allegato 7.
 3 L’articolo 146 capoversi 1 e 2 si applica al sistema di ritenuta per passeggero come
 anche ai poggiapiedi e ai predellini delle slitte a motore.
-4 Non sono necessari i fari di profondità e la luce per illuminare la targa. Quale
+4 Non sono necessari i fari di profondità e la luce per illuminare la targa. Quale si-
 
-sistema antifurto è sufficiente una catena con lucchetto o un altro sistema a lucchetto
+stema antifurto è sufficiente una catena con lucchetto o un altro sistema a lucchetto
 parimenti sicuro.
 5 L’articolo 146 capoverso 4 si applica al dispositivo d’agganciamento.
 
@@ -5517,29 +5521,18 @@ tolleranza di misurazione è del 10 per cento.
 del Consiglio, del 4 marzo 1974, concernente il ravvicinamento delle legislazioni
 degli Stati membri relative all’omologazione dei trattori agricoli o forestali a ruote e
 nelle direttive singole ivi menzionate possono raggiungere una velocità massima di
-40 km/h. È ammessa una tolleranza di 3 km/h.271 272
+40 km/h. È ammessa una tolleranza di 3 km/h.276 277
 2 Ai monoassi agricoli si applicano gli articoli 167 a 172.
 3 I veicoli combinati sono veicoli a motore agricoli che possono essere trasformati
+
 nell’una o nell’altra delle categorie ammesse; le diverse categorie devono essere
 iscritte in una sola licenza di circolazione. Ai veicoli combinati si applicano le prescrizioni della categoria di veicoli alla quale di volta in volta corrispondono.
 4 I veicoli che adempiono tutte le esigenze per i trattori agricoli possono essere
 immatricolati anche come carri con motore (art. 11 cpv. 2 lett. g), rispettivamente
 come trattori industriali. È fatto salvo l’obbligo di equipaggiare con odocronografo i
-
-271
-
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
-272 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-
-80
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
-
 veicoli il cui conducente sottostà all’OLR 1 (art. 100 cpv. 1 lett. a), come anche la
-disposizione concernente il carico utile ammesso (art. 134 cpv. 1).273
+disposizione concernente il carico utile ammesso (art. 134 cpv. 1).278
+
 Art. 162
 
 Targhe, dispositivo di guida
@@ -5548,13 +5541,24 @@ Targhe, dispositivo di guida
 
 davanti o dietro in un posto idoneo. I veicoli agricoli speciali devono essere muniti
 di una targa davanti e dietro.
-2 Nei trattori agricoli, la forza di manovra necessaria in caso di passaggio dalla mar-
-
-cia rettilinea alla posizione di sterzatura, per percorrere una corona circolare con
+2 Nei trattori agricoli, la forza di manovra necessaria in caso di passaggio dalla marcia rettilinea alla posizione di sterzatura, per percorrere una corona circolare con
 raggio esterno di 12,00 m, non deve superare 250 N.
+276
+
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
+277 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+278 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+
+80
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
 3 Per i dispositivi di servosterzo, in occasione dell’esame giusta il capoverso 2, la
 
-forza di manovra, se cessa di funzionare il servosterzo, non deve superare 600 N.274
+forza di manovra, se cessa di funzionare il servosterzo, non deve superare 600 N.279
 Art. 163
 
 Freni
@@ -5564,13 +5568,13 @@ Freni
 ausiliario e un freno di stazionamento. L’impianto di frenatura deve adempiere le
 esigenze della direttiva n. 76/432 del Consiglio, del 6 aprile 1976, concernente il
 ravvicinamento delle legislazioni degli Stati membri relative alla frenatura dei trattori agricoli o forestali a ruote; per i veicoli la cui velocità massima non supera
-30 km/h sono sufficienti le esigenze minime seguenti.275
-2 L’efficacia dei freni può essere controllata conformemente all’allegato 7.276
+30 km/h sono sufficienti le esigenze minime seguenti.280
+2 L’efficacia dei freni può essere controllata conformemente all’allegato 7.281
 3 I freni che agiscono separatamente sulle ruote di un asse devono potere essere
 combinati o essere comandati simultaneamente da un dispositivo complementare.
 4 I veicoli trattori con un carico rimorchiabile autorizzato di oltre 6,00 t devono
 
-essere muniti di un raccordo per il sistema del freno continuo del rimorchio dipendente dal freno di servizio del veicolo trattore (art. 208).277
+essere muniti di un raccordo per il sistema del freno continuo del rimorchio dipendente dal freno di servizio del veicolo trattore (art. 208).282
 5 Per i freni di rimorchio idraulici vigono le seguenti esigenze:
 
 a.
@@ -5578,19 +5582,30 @@ a.
 il raccordo per i freni di servizio dei rimorchi deve corrispondere alla norma
 ISO 5676; la presa (parte fissa, maschio) deve trovarsi sul veicolo trattore;
 
-b.278 per una frenata del 30 per cento, al raccordo la pressione deve raggiungere
+b.283 per una frenata del 30 per cento, al raccordo la pressione deve raggiungere
 100 bar ± 15 bar (10 000 kPa ± 1500 kPa). La pressione massima deve
 essere compresa tra 130 bar (13 000 kPa) e 150 bar (15 000 kPa).
 6 L’articolo 127 capoversi 4 e 5 si applica ai freni di rimorchio pneumatici.
 
-273
-274
-275
-276
-277
-278
+Art. 164
 
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+Attrezzi suppletivi, dispositivo di protezione
+
+1 Gli attrezzi suppletivi dei veicoli a motore agricoli possono avere, verso la parte
+
+anteriore, una lunghezza massima di 4,00 m dal centro del dispositivo di guida.284
+2 I trattori e i carri con motore agricoli devono essere muniti di un dispositivo di
+protezione omologato, come ad esempio di una cabina, di un telaio di protezione o
+di un archetto di protezione che impedisca, per quanto possibile, il rovesciamento
+del veicolo in caso di incidenti e che protegga il conducente. I dispositivi di sicurezza devono adempiere le pertinenti norme di cui nell’allegato 2.
+
+279
+280
+281
+282
+283
+284
+
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -5599,27 +5614,17 @@ Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
+Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 81
 
 741.41
 
-Art. 164
-
 Circolazione stradale
 
-Attrezzi suppletivi, dispositivo di protezione
-
-1 Gli attrezzi suppletivi dei veicoli a motore agricoli possono avere, verso la parte
-
-anteriore, una lunghezza massima di 4,00 m dal centro del dispositivo di guida.279
-2 I trattori e i carri con motore agricoli devono essere muniti di un dispositivo di
-protezione omologato, come ad esempio di una cabina, di un telaio di protezione o
-di un archetto di protezione che impedisca, per quanto possibile, il rovesciamento
-del veicolo in caso di incidenti e che protegga il conducente. I dispositivi di sicurezza devono adempiere le pertinenti norme di cui nell’allegato 2.
 3 Il capoverso 2 non si applica ai veicoli trasformati (ad es. automobili e autocarri
 ecc.) con cabina d’origine nonché ai veicoli piccoli con un peso a vuoto massimo di
-0,60 t senza attrezzi suppletivi e conducente.280
+0,60 t senza attrezzi suppletivi e conducente.285
 
 Art. 165
 
@@ -5630,7 +5635,7 @@ Illuminazione
 necessaria la luce per illuminare la targa.
 2 Sui veicoli a motore agricoli, predisposti davanti per il trasporto di attrezzi supple-
 
-tivi, sono ammessi due fari a luce anabbagliante supplementari ad un’altezza massima di 3,00 m, nella misura in cui contemporaneamente è possibile accendere soltanto un paio di fari a luce anabbagliante.281
+tivi, sono ammessi due fari a luce anabbagliante supplementari ad un’altezza massima di 3,00 m, nella misura in cui contemporaneamente è possibile accendere soltanto un paio di fari a luce anabbagliante.286
 3 In deroga all’articolo 109 capoverso 4, sui veicoli a motore agricoli aventi una larghezza superiore a 2,10 m non devono essere fissate luci d’ingombro, anche se le
 luci di posizione e le luci di coda distano dalla sagoma del veicolo più di 0,10 m.
 4 In vece dei catarifrangenti possono essere usati rivestimenti riflettenti con una
@@ -5648,16 +5653,23 @@ Altre esigenze
 di uno specchio retrovisore che permetta al conducente di vedere facilmente la carreggiata lateralmente e a tergo su una distanza di 100 m al minimo. Le esigenze per
 gli specchi retrovisori si fondano sull’articolo 112.
 2 Sono esclusi dalle disposizioni del capoverso 1 i veicoli a motore agricoli che trainano rimorchi con carico avente una larghezza superiore a 2,55 m (art. 58 cpv. 5
-ONC).282
-279
-280
+ONC).287
+3 La disposizione degli specchi retrovisori in caso di carichi o rimorchi trainati che
+impediscono la visuale si fonda sull’articolo 58 capoverso 5 ONC.
+4 I dispositivi d’agganciamento a perno (ganci a campana) su veicoli trattori agricoli
+con un carico rimorchiato autorizzato di oltre 6,00 t devono potere girare per almeno
+90° da ciascun lato dell’asse longitudinale.288 Sono eccettuati le barre e i ganci di
+trazione.
 
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+285
+
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-281 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+286 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-282 Nuovo testo giusta il n. II dell’O del 6 mag. 1998 (RU 1998 1465).
+287 Nuovo testo giusta il n. II dell’O del 6 mag. 1998 (RU 1998 1465).
+288 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
 
 82
 
@@ -5665,23 +5677,16 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
-3 La disposizione degli specchi retrovisori in caso di carichi o rimorchi trainati che
-
-impediscono la visuale si fonda sull’articolo 58 capoverso 5 ONC.
-4 I dispositivi d’agganciamento a perno (ganci a campana) su veicoli trattori agricoli
-con un carico rimorchiato autorizzato di oltre 6,00 t devono potere girare per almeno
-90° da ciascun lato dell’asse longitudinale.283 Sono eccettuati le barre e i ganci di
-trazione.
 5 All’occorrenza la velocità può essere limitata se lo esigono le peculiarità tecniche
 
 del veicolo.
-6 Si applicano parimenti le agevolazioni di cui agli articoli 118a, 119 e 120.284
+6 Si applicano parimenti le agevolazioni di cui agli articoli 118a, 119 e 120.289
 7 I trattori agricoli con un peso a vuoto superiore a 3,50 t devono essere muniti di
-almeno un cuneo facilmente raggiungibile (art. 90 cpv. 3).285
+almeno un cuneo facilmente raggiungibile (art. 90 cpv. 3).290
 
 Titolo quinto: Altri veicoli a motore
 Capitolo 1: Monoassi
-Art. 167286
+Art. 167291
 Targa, contrassegno
 La targa o il contrassegno per velocipedi devono essere apposti in modo ben visibile.
 Art. 168
@@ -5699,20 +5704,28 @@ condotte (art. 49 e 50).
 supera 0,20 t senza apparecchi di lavoro o se la carreggiata supera 0,70 m, è necessario un differenziale.
 3 La velocità massima per la loro costruzione non deve superare 25 km/h (tolleranza
 
-10 %). Se supera i 15 km/h, è necessario almeno un cambio a due velocità o un cambio progressivo.
-Art. 169287
+10%). Se supera i 15 km/h, è necessario almeno un cambio a due velocità o un cambio progressivo.
+Art. 169292
 
 Freni
 
 I monoassi devono essere muniti di almeno un freno che agisca su tutte le ruote e di
-un dispositivo di bloccaggio che raggiunga l’efficacia prescritta nell’allegato 7, sal283
-284
-285
-286
-287
+un dispositivo di bloccaggio che raggiunga l’efficacia prescritta nell’allegato 7, salvo se questa decelerazione è ottenuta semplicemente togliendo il gas e se il veicolo
+non può mettersi in moto da sé su un pendio del 12 per cento quando il motore è
+fermo.
+Art. 170
 
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
+Assi, dispositivo di comando
+
+1 Un asse rimorchiato che porta soltanto il sedile del conducente non vale come
+
+rimorchio. Quando è usato un asse simile, non possono essere trainati rimorchi.
+
+289
+290
+291
+292
+
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -5724,16 +5737,6 @@ Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Circolazione stradale
 
-vo se questa decelerazione è ottenuta semplicemente togliendo il gas e se il veicolo
-non può mettersi in moto da sé su un pendio del 12 per cento quando il motore è
-fermo.
-Art. 170
-
-Assi, dispositivo di comando
-
-1 Un asse rimorchiato che porta soltanto il sedile del conducente non vale come
-
-rimorchio. Quando è usato un asse simile, non possono essere trainati rimorchi.
 2 I dispositivi di comando adoperati nella marcia del veicolo devono potere essere
 azionati facilmente anche durante i cambiamenti di direzione.
 
@@ -5777,20 +5780,25 @@ velocipedi ben visibile (art. 37 OAV).
 3 Per i carri a mano provvisti di motore possono essere fatte valere le agevolazioni
 dell’articolo 120.
 
-84
-
-Esigenze tecniche per i veicoli stradali
-
 Art. 174
-
-741.41
 
 Dispositivo di propulsione, freni, illuminazione
 
 1 I carri a mano provvisti di motore devono avere un dispositivo di sicurezza che
 
 impedisca al veicolo di mettersi in moto indesideratamente o abusivamente. Quando
-è lasciato il dispositivo di guida, il dispositivo di propulsione deve fermarsi automaticamente e i freni devono agire.288
+è lasciato il dispositivo di guida, il dispositivo di propulsione deve fermarsi automaticamente e i freni devono agire.293
+293
+
+84
+
+Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3218).
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
 2 I carri a mano provvisti di motore devono avere un freno e un dispositivo d’arresto
 
 che permettano di ottenere la decelerazione prescritta nell’allegato 7, salvo che questa decelerazione sia ottenuta togliendo il gas o la corrente e il veicolo a pieno carico
@@ -5844,13 +5852,21 @@ non si applicano le disposizioni sul diametro minimo della ruota motrice
 
 e.
 
-è sufficiente un dispositivo d’illuminazione per velocipedi fissato stabilmente giusta l’articolo 216 capoversi 1 e 2. Non è necessario un catarifrangente davanti.289
+è sufficiente un dispositivo d’illuminazione per velocipedi fissato stabilmente giusta l’articolo 216 capoversi 1 e 2. Non è necessario un catarifrangente davanti.294
 
-288
+2 Le carrozzelle per invalidi possono avere più di due ruote (art. 177 cpv. 4); si
 
-Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3218).
-289 Introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
+applicano per analogia le rimanenti prescrizioni concernenti gli altri ciclomotori.295
+3 Il peso a vuoto del veicolo in prontezza di marcia, completamente equipaggiato
+con il serbatoio pieno di carburante, inclusi la pompa, il portabagagli, il sostegno, gli
+attrezzi e altri accessori non deve superare 55 kg, esclusi le carrozzelle per invalidi e
+
+294
+295
+
+Introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
 
 85
 
@@ -5858,13 +5874,8 @@ Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1°
 
 Circolazione stradale
 
-2 Le carrozzelle per invalidi possono avere più di due ruote (art. 177 cpv. 4); si
-applicano per analogia le rimanenti prescrizioni concernenti gli altri ciclomotori.290
-3 Il peso a vuoto del veicolo in prontezza di marcia, completamente equipaggiato
-con il serbatoio pieno di carburante, inclusi la pompa, il portabagagli, il sostegno, gli
-attrezzi e altri accessori non deve superare 55 kg, esclusi le carrozzelle per invalidi e
-i ciclomotori a propulsione elettrica. Il peso totale garantito dal costruttore deve
-superare di almeno 100 kg il peso a vuoto.
+i ciclomotori a propulsione elettrica. Il peso garantito deve superare di almeno
+100 kg il peso a vuoto.296
 4 Le lettere «CM» e il marchio attribuito dal Servizio di approvazione del tipo sono
 
 impressi sul telaio oltre alle altre indicazioni prescritte. Un pezzo del motore che
@@ -5884,11 +5895,11 @@ peculiarità dei pezzi
 velocità massima e deve in seguito diminuire. La potenza massima deve essere al di
 sotto del 70 per cento di questo regime e non deve superare 0,90 kW. Per i veicoli
 con motore elettrico la potenza continua può raggiungere al massimo 0,90 kW; si
-applicano inoltre le esigenze dell’articolo 51.291
+applicano inoltre le esigenze dell’articolo 51.297
 2 I motori a combustione interna con lubrificazione a miscela devono essere costruiti
 
 in modo da potere funzionare con una miscela del 2 per cento di olio al massimo per
-rapporto alla benzina. Le esigenze concernenti le emissioni di gas di scarico si fondano sull’allegato 5, quelle concernenti le emissioni sonore sull’allegato 6.292
+rapporto alla benzina. Le esigenze concernenti le emissioni di gas di scarico si fondano sull’allegato 5, quelle concernenti le emissioni sonore sull’allegato 6.298
 3 Il motore, il cambio e la trasmissione devono essere costruiti in modo che non sia
 
 possibile aumentare la potenza del motore e la velocità massima apportando successivamente modificazioni oppure cambiando pezzi.
@@ -5898,22 +5909,7 @@ regolazione automatica dell’accensione come pure un sistema di regolazione dei
 contatti dell’interruttore. Gli ugelli del carburatore non devono essere regolabili. Il
 dispositivo di scappamento (compreso il silenziatore) deve costituire un tutto, non
 smontabile, e deve recare un marchio indelebile.
-
-290
-
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
-291 Nuovo testo del per. giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
-292 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-
-86
-
-Esigenze tecniche per i veicoli stradali
-
 Art. 177
-
-741.41
 
 Trasmissione, azionamento mediante pedali, ruote e pneumatici
 
@@ -5922,15 +5918,31 @@ Trasmissione, azionamento mediante pedali, ruote e pneumatici
 sola marcia, con un sistema di azionamento progressivo o un cambio automatico
 multiplo. Devono essere costruite in modo tale che sia impossibile far girare il
 motore a un regime alto quando il veicolo è fermo.
-2 ...293
+2 ...299
+296
+
+Nuovo testo del per. giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3216).
+297 Nuovo testo del per. giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
+298 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+299 Abrogato dal n. I dell’O del 6 set. 2000 (RU 2000 2433).
+
+86
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
 3 I ciclomotori devono potere essere azionati mediante i pedali, all’incirca con la
+
 stessa forza necessaria per un velocipede, quando il motore è in marcia o fermo. La
 lunghezza delle pedivelle dei pedali deve corrispondere almeno alla quarta parte del
 diametro della ruota motrice. I pedali non possono essere bloccabili e devono essere
 collocati approssimativamente nello stesso punto come su un velocipede ordinario.
 4 I ciclomotori devono essere muniti di due ruote. Queste possono essere munite di
 
-molle di sospensione.294
+molle di sospensione.300
 5 Il diametro della ruota azionata dal motore deve essere almeno di 0,50 m, rivestimento compreso, ad eccezione delle carrozzelle per invalidi.
 
 Art. 178
@@ -5956,31 +5968,15 @@ Serbatoio del carburante, cavalletto
 1 Il serbatoio del carburante non deve contenere più di 5,00 l. Sono ammessi i serba-
 
 toi risultanti dall’allargamento del telaio.
-2 I ciclomotori devono essere muniti di un cavalletto centrale.295 Questo non deve
+2 I ciclomotori devono essere muniti di un cavalletto centrale.301 Questo non deve
 
 danneggiare la carreggiata, deve ribaltare all’indietro automaticamente quando il
 veicolo è rimesso sulle due ruote e rimanere ben fermo in tale posizione.
-
-293
-294
-
-Abrogato dal n. I dell’O del 6 set. 2000 (RU 2000 2433).
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
-295 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
-(RU 2000 2433).
-
-87
-
-741.41
-
-Circolazione stradale
-
 Art. 180
 
 Illuminazione
 
-1 Devono essere montate stabilmente le seguenti luci e catarifrangenti:296
+1 Devono essere montate stabilmente le seguenti luci e catarifrangenti:302
 
 a.
 
@@ -5990,7 +5986,23 @@ b.
 
 dietro: una luce di coda e un catarifrangente non triangolare;
 
-c.297 davanti e dietro catarifrangenti efficaci per pedali con una superficie illuminante di 5 cm2 ciascuno.
+c.303 davanti e dietro catarifrangenti efficaci per pedali con una superficie illuminante di 5 cm2 ciascuno.
+
+300
+
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
+301 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+(RU 2000 2433).
+302 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+303 Introdotta dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+
+87
+
+741.41
+
+Circolazione stradale
+
 2 Sono inoltre autorizzati i seguenti dispositivi d’illuminazione:
 
 a.
@@ -6024,7 +6036,7 @@ n. 82 (dispositivi con lampade alogene della categoria HS2). Le luci di coda dev
 adempiere le esigenze del regolamento ECE n. 50.
 4 Per i velocipedi sui quali è applicato successivamente un motore ausiliario senza
 una dinamo è sufficiente un dispositivo d’illuminazione fissato stabilmente giusta
-l’articolo 216 capoversi 1 e 2.298 Non è necessario un catarifrangente anteriore.
+l’articolo 216 capoversi 1 e 2.304 Non è necessario un catarifrangente anteriore.
 
 Art. 181
 
@@ -6032,11 +6044,11 @@ Altre esigenze e equipaggiamento suppletivo
 
 1 I ciclomotori devono essere muniti esternamente a sinistra di uno specchio retrovi-
 
-sore con una superficie minima di 50 cm2.299
+sore con una superficie minima di 50 cm2.305
 2 Si applicano per analogia le prescrizioni generali concernenti il deparassitaggio
 
 (art. 80 cpv. 3).
-3 ...300
+3 ...306
 4 Le modificazioni dei ciclomotori sono vietate. La sostituzione di pezzi di veicoli è
 
 ammessa se sono conformi, in quanto alla loro costruzione, al tipo approvato. Sono
@@ -6045,26 +6057,22 @@ catarifrangenti.
 5 È permesso modificare in un secondo tempo a un ciclomotore già in circolazione la
 
 propulsione a benzina con quella elettrica, se nel corso di un esame singolo si è
-296
-297
-298
+potuto provare presso l’autorità cantonale d’immatricolazione che le disposizioni in
+vigore per ciclomotori sono sempre rispettate.
 
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-Introdotta dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+304
+
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-299 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+305 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-300 Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+306 Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 88
 
 Esigenze tecniche per i veicoli stradali
 
 741.41
-
-potuto provare presso l’autorità cantonale d’immatricolazione che le disposizioni in
-vigore per ciclomotori sono sempre rispettate.
 
 Titolo sesto: Rimorchi
 Capitolo 1: Dimensioni, pesi, contrassegno
@@ -6095,11 +6103,11 @@ avanti del semirimorchio
 
 2,04
 
-d.301 larghezza dei veicoli climatizzati
+d.307 larghezza dei veicoli climatizzati
 
 2,60
 
-e.302 larghezza degli altri rimorchi
+e.308 larghezza degli altri rimorchi
 
 2,55
 
@@ -6116,25 +6124,26 @@ Peso e carichi sull’asse
 1 Fatti
 
 salvi i pesi nel traffico internazionale, il peso totale massimo ammesso
-ammonta a:303
+ammonta a:309
 tonnellate
 
 a.
 
-...304
+...310
 
 b.
 
-rimorchi a due assi (esclusi semirimorchi e rimorchi ad asse centrale)
+rimorchi a due assi (esclusi semirimorchi e rimorchi ad asse
+centrale)
 
 18,00
-
-c.
 
 rimorchi a tre o più assi (esclusi semirimorchi e rimorchi
 ad asse centrale)
 
 24,00
+
+c.
 
 2 Il carico sull’asse non deve superare per gli:
 
@@ -6168,15 +6177,20 @@ assi doppi con un passo di 1,80 m e oltre
 
 20,00
 
-301
-302
-303
+f.311assi tripli con passi da un asse all’altro inferiori o uguali a 1,30 m
+
+21,00
+
+307
+308
+309
 
 Nuovo testo giusta il n. II dell’O del 6 mag. 1998 (RU 1998 1465).
 Nuovo testo giusta il n. II dell’O del 6 mag. 1998 (RU 1998 1465).
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
-304 Abrogata dal n. I dell’O del 6 set. 2000 (RU 2000 2433).
+310 Abrogata dal n. I dell’O del 6 set. 2000 (RU 2000 2433).
+311 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 89
 
@@ -6184,12 +6198,8 @@ Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 200
 
 Circolazione stradale
 
-f.305assi tripli con passi da un asse all’altro inferiori o uguali a 1,30 m
-
-21,00
-
-g.306assi tripli con passi da un asse all’altro superiori a 1,30 m e di 1,40
-m al massimo
+g.312assi tripli con passi da un asse all’altro superiori a 1,30 m e di
+1,40 m al massimo
 
 24,00
 
@@ -6206,11 +6216,12 @@ Carico d’appoggio e ripartizione del peso
 1 Gli assi dei rimorchi con asse centrale devono essere disposti il più vicino possibile
 
 al centro di gravità del veicolo in modo che, con equa distribuzione del carico, venga trasmesso al veicolo trattore un carico d’appoggio massimo pari al 10 per cento
-del peso totale del rimorchio, ma non oltre 1,00 t.
+del peso garantito del rimorchio, ma non oltre 1,00 t.
 2 Il capoverso 1 non si applica ai rimorchi agricoli né ai rimorchi di lavoro trainati
 
-da autocarri, carri con motore pesanti o trattori.307 In tal caso il carico d’appoggio
-massimo autorizzato può raggiungere fino al 40 per cento del peso totale del rimorchio, per i rimorchi agricoli però al massimo fino a 3,00 t.308
+da autocarri, carri con motore pesanti o trattori.313 In tal caso il carico d’appoggio
+massimo autorizzato può raggiungere fino al 40 per cento del peso garantito del
+rimorchio, per i rimorchi agricoli però al massimo fino a 3,00 t.314
 Art. 185
 
 Targa
@@ -6241,18 +6252,17 @@ Art. 187
 
 Pneumatici
 
-1 Per i rimorchi gli pneumatici devono essere adatti a una velocità di 100 km/h.309
-305
-306
-307
-308
+1 Per i rimorchi gli pneumatici devono essere adatti a una velocità di 100 km/h.315
 
-Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+312
+313
+314
+
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo del per. giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-309 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+315 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 90
 
@@ -6275,29 +6285,29 @@ Art. 189
 1 Gli impianti di frenatura dei rimorchi della classe O devono soddisfare le esigenze
 
 della direttiva n. 71/320 del Consiglio, del 26 luglio 1971, per il ravvicinamento
-delle legislazioni degli Stati membri relative alla frenatura di talune categorie di veicoli a motore e dei loro rimorchi o del regolamento ECE n. 13.310
+delle legislazioni degli Stati membri relative alla frenatura di talune categorie di veicoli a motore e dei loro rimorchi o del regolamento ECE n. 13.316
 2 Per i veicoli i cui documenti si riferiscono al veicolo con carrozzeria non ancora
 finita, la persona che completa il veicolo deve attestare che, in occasione della rifinitura del veicolo, sono state osservate le direttive di montaggio del costruttore del
 veicolo.
 3 L’efficacia dell’impianto di frenatura può essere controllata conformemente
-all’allegato 7.311
+all’allegato 7.317
 4 Il freno deve funzionare automaticamente se il rimorchio si stacca d’improvviso
 dal veicolo trattore. Sono esclusi i rimorchi il cui peso totale non supera 1,50 t e che
-sono muniti di un dispositivo d’agganciamento di sicurezza supplementare, conformemente al capoverso 5.312
+sono muniti di un dispositivo d’agganciamento di sicurezza supplementare, conformemente al capoverso 5.318
 5 Per i rimorchi senza impianto di freni di servizio è necessario un agganciamento di
 
-sicurezza supplementare (corda, catena) con il veicolo trattore.313
+sicurezza supplementare (corda, catena) con il veicolo trattore.319
 6 Possono essere autorizzati altri sistemi di frenatura sui rimorchi delle classi O1 e O2.
 
 Le disposizioni degli articoli 201, 202 capoversi 1, 2 e 4 e 203 si applicano agli
 impianti di frenatura dei rimorchi che non appartengono alla classe O oppure la cui
-velocità massima è limitata a 60 km/h.314
+velocità massima è limitata a 60 km/h.320
 
-310
-311
-312
-313
-314
+316
+317
+318
+319
+320
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -6359,7 +6369,7 @@ f.
 
 veicoli militari.
 
-g.315 rimorchi trainati da autoveicoli la cui velocità massima, per la loro costruzione, non supera i 30 km/h, come anche rimorchi agricoli.
+g.321 rimorchi trainati da autoveicoli la cui velocità massima, per la loro costruzione, non supera i 30 km/h, come anche rimorchi agricoli.
 3 I rimorchi delle classi O3 e O4 devono essere provvisti di un dispositivo di prote-
 
 zione posteriore conformemente alle esigenze del numero II dell’allegato della
@@ -6369,10 +6379,10 @@ dispositivi di protezione posteriori dei veicoli a motore e dei loro rimorchi o 
 numero 7 del regolamento ECE n. 58.
 4 Il capoverso 3 non si applica ai:
 
-a.316 rimorchi trainati da autoveicoli la cui velocità massima, per la loro costruzione, non supera i 30 km/h, né ai rimorchi agricoli.
+a.322 rimorchi trainati da autoveicoli la cui velocità massima, per la loro costruzione, non supera i 30 km/h, né ai rimorchi agricoli.
 b.
-315
-316
+321
+322
 
 92
 
@@ -6402,16 +6412,16 @@ Dispositivi d’illuminazione obbligatori
 
 1 Sui rimorchi devono essere applicati stabilmente le luci e i catarifrangenti seguenti:
 
-a.317 visibili davanti: due catarifrangenti sulla parte anteriore del veicolo e, se la
+a.323 visibili davanti: due catarifrangenti sulla parte anteriore del veicolo e, se la
 larghezza del veicolo supera 1,60 m, due luci di posizione;
 b.
 
 dietro: due luci di coda, due luci di fermata, una luce per illuminare la targa,
-nella misura in cui la targa sia necessaria, e due catarifrangenti triangolari.318
+nella misura in cui la targa sia necessaria, e due catarifrangenti triangolari.324
 
 2 I rimorchi la cui larghezza supera 2,10 m devono essere muniti di due luci di
 
-ingombro visibili anteriormente e posteriormente.319
+ingombro visibili anteriormente e posteriormente.325
 3 I rimorchi la cui lunghezza supera 5,00 m devono essere muniti su ogni lato di un
 
 catarifrangente non triangolare visibile lateralmente e collocato in modo adeguato.
@@ -6436,7 +6446,7 @@ Dispositivi di illuminazione facoltativi
 
 1 Sono autorizzati i seguenti dispositivi complementari:
 
-a.320 due luci di fermata e due luci di posizione, se non sono prescritte, come
+a.326 due luci di fermata e due luci di posizione, se non sono prescritte, come
 anche due luci di ingombro visibili davanti e due visibili dietro nonché luci
 di ingombro laterali;
 b.
@@ -6447,14 +6457,14 @@ c.
 
 catarifrangenti visibili lateralmente come anche luci di ingombro laterali;
 
-317
+323
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-318 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-319 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+324 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+325 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-320 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+326 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
 
 93
@@ -6487,7 +6497,7 @@ i.
 
 uno o due fari fendinebbia;
 
-k.321 luci di avvertimento lampeggianti per contrassegnare piattaforme elevatrici,
+k.327 luci di avvertimento lampeggianti per contrassegnare piattaforme elevatrici,
 sponde posteriori ribaltabili verso il basso e porte posteriori aperte (art. 78
 cpv. 2);
 l.
@@ -6496,17 +6506,17 @@ catarifrangenti non triangolari, se sono incorporati con un dispositivo di
 illuminazione posteriore;
 
 m. luci per illuminare i lavori, se con il veicolo sono eseguiti lavori che le rendono necessarie;
-n.322una luce di fermata supplementare (art. 75 cpv. 4) o due luci di fermata supplementari collocate in alto (l’allegato 10 n. 322 non è applicabile);
-o.323 due indicatori supplementari di direzione lampeggianti collocati in alto
+n.328una luce di fermata supplementare (art. 75 cpv. 4) o due luci di fermata supplementari collocate in alto (l’allegato 10 n. 322 non è applicabile);
+o.329 due indicatori supplementari di direzione lampeggianti collocati in alto
 (l’allegato 10 n. 21 e 322 non è applicabile);
-p.324 due luci di coda supplementari collocate in alto, se non sono montate le luci
+p.330 due luci di coda supplementari collocate in alto, se non sono montate le luci
 di ingombro corrispondenti (i n. 21 e 322 dell’allegato 10 non sono applicabili);
-q.325 per i veicoli delle classi O2, O3 e O4, oltre alle luci di retromarcia, una o
+q.331 per i veicoli delle classi O2, O3 e O4, oltre alle luci di retromarcia, una o
 due luci fendinebbia visibili posteriormente, se sono accese e possono essere
 accese separatamente come le luci di retromarcia.
 2 I catarifrangenti posteriori dei rimorchi possono essere costituiti da un rivestimento
 retroriflettente e devono avere la forma di un triangolo equilatero con un vertice verso l’alto. La lunghezza del lato è di 0,15 m al minimo e di 0,20 m al massimo; al
-centro, un triangolo di 0,05 m al massimo di lato può essere non retroriflettente.326
+centro, un triangolo di 0,05 m al massimo di lato può essere non retroriflettente.332
 3 È vietato qualsiasi altro dispositivo d’illuminazione applicato fuori del veicolo o
 diretto verso l’esterno.
 
@@ -6515,12 +6525,12 @@ Art. 194
 Indicatori di direzione lampeggianti
 
 I rimorchi devono essere muniti sul retro di due indicatori di direzione lampeggianti.
-321
-322
-323
-324
-325
-326
+327
+328
+329
+330
+331
+332
 
 94
 
@@ -6543,49 +6553,48 @@ Art. 195
 2 I rimorchi ad asse centrale, ad eccezione degli assi rimorchiati per il trasporto di
 
 carichi lunghi, con un carico del timone superiore a 50 kg, a condizione che il carico
-sia equamente ripartito sul peso totale come anche i semirimorchi devono avere un
-sostegno regolabile in altezza se non sono attaccati stabilmente al veicolo trattore.327
-I sostegni devono alzarsi automaticamente se l’agganciamento e il raccordo delle
-condutture di detti rimorchi sono automatici.
-3 Se il peso totale supera 0,75 t è indispensabile almeno un cuneo (art. 90 cpv. 3).328
+sia equamente ripartito sul peso garantito come anche i semirimorchi devono avere
+un sostegno regolabile in altezza se non sono attaccati stabilmente al veicolo trattore.333 I sostegni devono alzarsi automaticamente se l’agganciamento e il raccordo
+delle condutture di detti rimorchi sono automatici.
+3 Se il peso totale supera 0,75 t è indispensabile almeno un cuneo (art. 90 cpv. 3).334
 4 La velocità può all’occorrenza essere limitata, se lo esigono i particolari tecnici del
 
 rimorchio.
 5 Per i rimorchi con velocità massima limitata e per i rimorchi che possono essere
 
 trainati soltanto da veicoli trattori con velocità massima limitata possono essere fatte
-valere le agevolazioni di cui negli articoli 118, 119 e 120.329 Per il contrassegno e
+valere le agevolazioni di cui negli articoli 118, 119 e 120.335 Per il contrassegno e
 l’iscrizione della velocità massima di rimorchi per cui questa è limitata è applicabile
-per analogia l’articolo 117 capoverso 2.330
+per analogia l’articolo 117 capoverso 2.336
 
 Capitolo 8: Disposizioni speciali per i singoli generi di rimorchio
 Sezione 1: Rimorchi adibiti al trasporto di persone
 Art. 196
 1 Per il trasporto di persone (art. 68 cpv. 4 e 76 ONC) sono ammessi soltanto i semi-
 
-rimorchi o i rimorchi normali.331 Essi non devono essere più larghi del veicolo trattore.
+rimorchi o i rimorchi normali.337 Essi non devono essere più larghi del veicolo trattore.
 2 Sono applicabili le seguenti disposizioni:
 
 a.
 
-per gli autoveicoli: quelle relative ai posti a sedere e ai posti in piedi
-(art. 107 cpv. 1 e 2);
+per gli autoveicoli: quelle relative ai posti a sedere e ai posti in piedi (art.
+107 cpv. 1 e 2);
 
 b.
 
 per gli autobus e i furgoncini: quelle relative all’abitacolo (art. 121 e 122)
 come anche alle porte, alle uscite di sicurezza e all’equipaggiamento complementare (art. 123).
 
-327
-328
-329
+333
+334
+335
 
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-330 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
-331 Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+336 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+337 Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
 
 95
@@ -6600,41 +6609,41 @@ Art. 197
 lunghezza di 1,50 m al massimo e non possono essere più larghi del veicolo trattore
 e avere un peso totale superiore a 0,30 t.
 2 Essi devono essere fissati e assicurati a parti solide del veicolo trattore almeno in
-due punti situati alla stessa distanza. Non è necessario un collegamento di sicurezza332 supplementare giusta l’articolo 189 capoverso 5.
+due punti situati alla stessa distanza. Non è necessario un collegamento di sicurezza338 supplementare giusta l’articolo 189 capoverso 5.
 3 Non è indispensabile che l’asse sia molleggiato, ma sui rimorchi con lunghezza
 superiore a 1,00 m la ruota deve potere sterzare lateralmente.
-4 Il freno di stazionamento, il sostegno, le luci di posizione e i catarifrangenti anteriori non sono necessari.333 Le luci di fermata e gli indicatori di direzione lampeggianti possono mancare quando il rimorchio e il suo carico non coprono quelli del
+4 Il freno di stazionamento, il sostegno, le luci di posizione e i catarifrangenti anteriori non sono necessari.339 Le luci di fermata e gli indicatori di direzione lampeggianti possono mancare quando il rimorchio e il suo carico non coprono quelli del
 veicolo trattore.
 
 Sezione 3:
 Rimorchi trainati da motoveicoli, quadricicli leggeri a motore,
-quadricicli a motore e tricicli a motore334
+quadricicli a motore e tricicli a motore340
 Art. 198
 1 Se la larghezza non supera 0,80 m, è sufficiente una sola luce di coda a sinistra. I
 
 catarifrangenti posteriori non devono essere triangolari.
 2 I rimorchi trainati da motoleggere e quadricicli leggeri a motore non necessitano di
 
-luce per illuminare la targa.335
+luce per illuminare la targa.341
 3 Gli indicatori di direzione lampeggianti non sono necessari se il veicolo trattore
 non ne è munito e i cenni di mano fatti dal conducente sono ben visibili anche da
 dietro.
 4 L’agganciamento tra veicolo trattore e rimorchio deve essere sufficientemente
 solido e non deve potersi aprire improvvisamente. Non è necessario un collegamento
-di sicurezza336 supplementare giusta l’articolo 189 capoverso 5. I rimorchi ad una
+di sicurezza342 supplementare giusta l’articolo 189 capoverso 5. I rimorchi ad una
 ruota devono sempre avere la stessa inclinazione del veicolo trattore.
 
-332
-333
+338
+339
 
 Nuova espressione giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-334 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
+340 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
-335 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
+341 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-336 Nuova espressione giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+342 Nuova espressione giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 96
 
@@ -6651,14 +6660,14 @@ avviarsi su una pendenza del 12 per cento.
 2 I rimorchi devono essere muniti di un freno, azionabile e bloccabile dal sedile del
 
 conducente, che permetta di ottenere la decelerazione prescritta nell’allegato 7 e
-possa impedire che il convoglio a pieno carico si metta in moto da sé su una pendenza del 12 per cento. Per i rimorchi con un peso totale fino a 0,15 t non è necessario un freno se sono sempre trainati dallo stesso monoasse che può frenare il convoglio con la stessa efficacia.337
-3 Per i rimorchi non è necessaria la luce di fermata.338 I rimorchi la cui larghezza
+possa impedire che il convoglio a pieno carico si metta in moto da sé su una pendenza del 12 per cento. Per i rimorchi con un peso totale fino a 0,15 t non è necessario un freno se sono sempre trainati dallo stesso monoasse che può frenare il convoglio con la stessa efficacia.343
+3 Per i rimorchi non è necessaria la luce di fermata.344 I rimorchi la cui larghezza
 
 supera 1,00 m devono essere muniti di due luci di ingombro.
 4 Ai rimorchi trainati da monoassi non si applicano le disposizioni dell’articolo 189
 
 capoversi 4 e 5 concernenti il funzionamento automatico dei freni e il collegamento
-di sicurezza339.
+di sicurezza345.
 
 Sezione 5: Rimorchi di lavoro
 Art. 200
@@ -6678,14 +6687,14 @@ oppure le seguenti esigenze minime.
 3 Non è necessario che i rimorchi di lavoro con un peso totale garantito fino a 0,75 t
 
 siano provvisti di un impianto di frenatura; per i semirimorchi e i rimorchi con asse
-centrale, il peso determinante è stabilito dall’articolo 21 capoverso 2.340 Nel caso in
+centrale, il peso determinante è stabilito dall’articolo 21 capoverso 2. 346 Nel caso in
 cui siano equipaggiati con un impianto di frenatura, si applicano le disposizioni del
 capoverso 1.
 
-337
-338
-339
-340
+343
+344
+345
+346
 
 Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -6707,8 +6716,9 @@ Freno di servizio
 
 azionamento del freno di servizio del veicolo trattore. Deve agire in modo uguale su
 ogni ruota dello stesso asse.
-2 Per i rimorchi con un peso totale garantito fino a 3,50 t sono sufficienti i freni ad
-inerzia; per i semirimorchi e i rimorchi con asse centrale, il peso determinante è stabilito dall’articolo 21 capoverso 2.341
+2 Per i rimorchi con un peso garantito garantito fino a 3,50 t sono sufficienti i freni
+ad inerzia; per i semirimorchi e i rimorchi con asse centrale, il peso determinante è
+stabilito dall’articolo 21 capoverso 2.347
 3 Sui rimorchi di lavoro a più assi può essere autorizzato un freno di servizio che
 
 agisca sulle ruote di un asse; sui rimorchi di lavoro con un peso totale fino a 3,00 t
@@ -6726,8 +6736,8 @@ b.
 per i rimorchi di lavoro con un peso totale superiore a 5,00 t il freno deve
 essere costruito secondo il sistema a doppia condotta. Per l’azionamento a
 caduta di pressione il raccordo della condotta di comando del freno deve
-essere di colore giallo, quello della condotta di alimentazione di colore rosso.342 Il raccordo della condotta d’alimentazione deve trovarsi a sinistra,
-visto nel senso di marcia del veicolo;343
+essere di colore giallo, quello della condotta di alimentazione di colore rosso.348 Il raccordo della condotta d’alimentazione deve trovarsi a sinistra,
+visto nel senso di marcia del veicolo;349
 
 c.
 
@@ -6755,12 +6765,12 @@ deve potere essere bloccato meccanicamente in modo che non possa allentarsi.
 supera 30 km/h non è necessario un collegamento di sicurezza conformemente
 all’articolo 189 capoverso 5.
 
-341
+347
 
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
-342 Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-343 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+348 Nuovo testo del per. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+349 Per. introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 98
 
@@ -6796,25 +6806,24 @@ Art. 205
 1 Sulla targhetta del costruttore (art. 44 cpv. 3), oltre alle altre indicazioni devono
 
 essere iscritti anche l’anno di costruzione e il peso garantito.
-2 ...344
+2 ...350
 3 Soltanto sui rimorchi con un peso garantito superiore a 3,00 t è necessario un freno
 di servizio. La sua efficacia deve agire in modo uguale almeno sulle ruote di un asse
 e funzionare quando è azionato il freno di servizio del veicolo trattore.
 4 Sui rimorchi di cui nel capoverso 3 aventi un peso garantito di 6,00 t è sufficiente
 
 un freno ad inerzia.
-5 Non è necessario un collegamento di sicurezza345 giusta l’articolo 189 capoverso
-5.
-6 ...346
+5 Non è necessario un collegamento di sicurezza351 giusta l’articolo 189 capoverso 5.
+6 ...352
 
 Sezione 7: Rimorchi trainati da trattori
 Art. 206
 1 Ai rimorchi trainati da trattori aventi, per la loro costruzione, una velocità massima
 
 di 30 km/h si applica l’articolo 205.
-344
-345
-346
+350
+351
+352
 
 Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuova espressione giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
@@ -6829,7 +6838,7 @@ Circolazione stradale
 2 Ai rimorchi trainati da trattori aventi una velocità massima per la loro costruzione
 
 superiore a 30 km/h si applicano le disposizioni generali sui rimorchi. È fatto salvo
-l’articolo 207 capoverso 5.347
+l’articolo 207 capoverso 5.353
 
 Sezione 8: Rimorchi agricoli
 Art. 207
@@ -6839,18 +6848,16 @@ In generale, contrassegno
 1 I «rimorchi agricoli» sono rimorchi adoperati unicamente in relazione con l’eser-
 
 cizio di un’azienda agricola o simile (art. 86 ONC). Circolano a una velocità massima di 30 km/h, eccettuati quelli che adempiono le esigenze per una velocità massima
-di 40 km/h e sono ammessi a circolare a questa velocità.348
-2 Sulla targhetta del costruttore (art. 44
+di 40 km/h e sono ammessi a circolare a questa velocità.354
+2 Sulla targhetta del costruttore (art. 44 cpv. 3), oltre alle altre indicazioni deve es-
 
-cpv. 3), oltre alle altre indicazioni deve
-essere iscritto anche l’anno di costruzione.349
-
+sere iscritto anche l’anno di costruzione.355
 3 L’obbligo di immatricolazione dei rimorchi agricoli si fonda sull’articolo 72 capoverso 1 lettera c OAC.
 4 Ai rimorchi trainati da monoassi agricoli si applica l’articolo 199. Non sono però
 necessarie le luci di ingombro anteriori.
 5 I rimorchi che adempiono tutte le prescrizioni per i rimorchi agricoli possono
 essere ammessi, con la pertinente velocità massima limitata e la pertinente identificazione, anche come rimorchi industriali a condizione che vengano trainati soltanto da
-veicoli trattori con una velocità massima di 45 km/h.350
+veicoli trattori con una velocità massima di 45 km/h.356
 
 Art. 208
 
@@ -6858,27 +6865,27 @@ Freni, molleggiatura e collegamento di sicurezza
 
 1 Ai freni e ai collegamenti di sicurezza dei rimorchi agricoli con una velocità mas-
 
-sima di 30 km/h si applica l’articolo 205 capoversi 3, 4 e 5.351
+sima di 30 km/h si applica l’articolo 205 capoversi 3, 4 e 5.357
 1bis Ai freni e ai collegamenti di sicurezza di rimorchi agricoli la cui velocità mas-
 
-sima raggiunge 40 km/h si applicano gli articoli 201 e 202 capoversi 1, 2 e 4, l’articolo 203 capoversi 1 e 2 e l’articolo 189 capoversi 4 e 5.352
+sima raggiunge 40 km/h si applicano gli articoli 201 e 202 capoversi 1, 2 e 4, l’articolo 203 capoversi 1 e 2 e l’articolo 189 capoversi 4 e 5.358
 2 Il freno di stazionamento può mancare sui rimorchi agricoli di lavoro a un asse se,
 
 dato il genere di costruzione, non possono mettersi improvvisamente in moto da sé
 su una pendenza fino al 12 per cento.
 3 Non è necessario che gli assi dei rimorchi agricoli siano molleggiati.
 
-347
-348
-349
+353
+354
+355
 
 Per. introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
-350 Introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
-351 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
-352 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
+356 Introdotto dal n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
+357 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2352).
+358 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 100
 
@@ -6889,20 +6896,20 @@ Art. 209
 741.41
 
 Illuminazione, timone del rimorchio, dispositivo di agganciamento e
-altre esigenze353
+altre esigenze359
 
 1 All’illuminazione e agli indicatori di direzione lampeggianti di rimorchi agricoli di
-trasporto si applicano gli articoli 192, 193 e 194.354
-2 Non sono necessarie le luci di posizione e la luce per illuminare la targa.355 Invece
+trasporto si applicano gli articoli 192, 193 e 194.360
+2 Non sono necessarie le luci di posizione e la luce per illuminare la targa.361 Invece
 dei catarifrangenti anteriori possono essere impiegati rivestimenti di materia riflettente con una superficie di almeno 100 cm2.
 3 Ai dispositivi d’illuminazione e agli indicatori di direzione dei rimorchi agricoli di
 lavoro si applica l’articolo 204 capoversi 3 e 4.
-4 L’anello del timone del rimorchio non deve potere girare intorno all’asse longitudinale. Sono eccettuati i dispositivi d’agganciamento al gancio inferiore.356
+4 L’anello del timone del rimorchio non deve potere girare intorno all’asse longitudinale. Sono eccettuati i dispositivi d’agganciamento al gancio inferiore.362
 5 Non è necessario che il dispositivo di agganciamento dei rimorchi sia contrasse-
 
 gnato.
 6 Ai rimorchi agricoli con una velocità massima di 40 km/h si applicano inoltre le
-agevolazioni dell’articolo 119 lettere d, g e q.357
+agevolazioni dell’articolo 119 lettere d, g e q.363
 
 Sezione 9: Rimorchi trainati da velocipedi e ciclomotori
 Art. 210
@@ -6919,11 +6926,11 @@ notte il rimorchio deve essere munito dietro di una luce rossa o gialla.
 
 ciamento che offra ogni garanzia di sicurezza e che permetta di sterzare lateralmente.
 
-353
-354
-355
-356
-357
+359
+360
+361
+362
+363
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
@@ -6950,7 +6957,8 @@ Veicoli a trazione animale, carri a mano, carriole, slitte a mano
 
 adempiere soltanto le condizioni seguenti.
 2 I veicoli a trazione animale e i carri a mano il cui peso totale supera 0,15 t devono
-essere provvisti di un freno di stazionamento efficace e ad azione progressiva, capace di impedire al veicolo che si metta in moto da sé improvvisamente su una pendenza del 12 per cento. Le slitte devono essere provviste di ganci, catene o altri dispositivi analoghi della stessa efficacia.
+essere provvisti di un freno di stazionamento efficace e ad azione progressiva, capace di impedire al veicolo che si metta in moto da sé improvvisamente su una pendenza del 12 per cento. Le slitte devono essere provviste di ganci, catene o altri
+dispositivi analoghi della stessa efficacia.
 3 I veicoli a trazione animale e i carri a mano, ad eccezione delle piccole carriole,
 devono essere provvisti da ogni lato, il più vicino possibile al loro bordo, di catarifrangenti rossi posteriormente e bianchi anteriormente. All’illuminazione si applica
 l’articolo 30 capoverso 4 ONC. I catarifrangenti dei veicoli a trazione animale sono
@@ -6971,16 +6979,16 @@ verso il dietro, con una superficie minima di 40 cm2.
 Capitolo 2: Velocipedi
 Art. 213
 
-In generale, dimensioni e contrassegno358
+In generale, dimensioni e contrassegno364
 
-1 I velocipedi devono essere conformi alle disposizioni degli articoli 213–218. La
+1 I velocipedi devono essere conformi alle disposizioni degli articoli 213-218. La
 
 larghezza massima non deve superare 1,00 m. Il manubrio deve avere una larghezza
 compresa tra 0,40 e 0,70 m; esso non deve ostacolare il ciclista quando guida o
-pedala.359
+pedala.365
 
-358
-359
+364
+365
 
 102
 
@@ -7031,7 +7039,7 @@ Luci
 1 Se è necessario un dispositivo d’illuminazione giusta l’articolo 30 capoverso 1
 
 ONC, i velocipedi devono essere muniti di una luce illuminante non abbagliante,
-davanti bianca e dietro rossa.360 Queste luci possono essere fissate stabilmente
+davanti bianca e dietro rossa.366 Queste luci possono essere fissate stabilmente
 oppure amovibili.
 2 Di notte e con buone condizioni atmosferiche, le luci devono essere visibili a
 
@@ -7049,7 +7057,7 @@ Catarifrangenti
 l’avanti e uno rivolto verso dietro, con una superficie di almeno 10 cm2. Di notte e
 con buone condizioni atmosferiche i catarifrangenti devono essere visibili a 100 m
 nel fascio delle luci di profondità di un veicolo a motore.
-360
+366
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 15 ott. 2000
 (RU 2000 2433).
@@ -7064,7 +7072,8 @@ Circolazione stradale
 nel punto più esterno, di un simile catarifrangente rivolto in avanti e verso dietro.
 3 Sono ammessi ulteriori catarifrangenti visibili lateralmente, fissati ad esempio alle
 ruote.
-4 I pedali devono essere muniti, davanti e dietro, di catarifrangenti con una superficie illuminante di almeno 5 cm2. Sono esclusi i pedali da corsa, i pedali di sicurezza e simili.
+4 I pedali devono essere muniti, davanti e dietro, di catarifrangenti con una superficie illuminante di almeno 5 cm2. Sono esclusi i pedali da corsa, i pedali di sicurezza
+e simili.
 5 Invece di catarifrangenti possono essere impiegati altri dispositivi di materia riflettente se, per quanto concerne l’efficacia, adempiono le esigenze per i catarifrangenti
 di cui nel capoverso 1.
 
@@ -7187,14 +7196,14 @@ a.
 
 il riconoscimento di approvazioni internazionali e estere;
 
-b.361 la manutenzione del sistema antinquinamento (esecuzione dei lavori di
+b. 367 la manutenzione del sistema antinquinamento (esecuzione dei lavori di
 manutenzione del sistema antinquinamento, parti del veicolo da sottoporre a
 manutenzione, metodi da impiegare per la verifica e la misurazione, sistemi
 OBD riconosciuti, strumenti di misurazione necessari), il documento di
 manutenzione del sistema antinquinamento (contenuto, forma, rilascio e
 compilazione), l’autoadesivo (aspetto, rilascio e apposizione), i valori nominali e le condizioni di misurazione per veicoli cui mancano i dati del
 costruttore, e i particolari dei controlli successivi del gas di scarico;
-361
+367
 
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3218).
@@ -7248,7 +7257,7 @@ Autorità d’immatricolazione
 
 1 Per gli autobus impiegati esclusivamente per corse, soggette a orario, di imprese di
 
-trasporto in concessione, l’autorità d’immatricolazione può ammettere eccezioni circa le dimensioni, i pesi e le condizioni del percorso circolare (art. 76 ONC).362
+trasporto in concessione, l’autorità d’immatricolazione può ammettere eccezioni circa le dimensioni, i pesi e le condizioni del percorso circolare (art. 76 ONC).368
 2 L’autorità d’immatricolazione può decidere che le esigenze della presente ordi-
 
 nanza non si applichino ai veicoli che circolano sulle strade pubbliche unicamente in
@@ -7269,7 +7278,7 @@ damento della presente ordinanza a contare dal 1° luglio 1995.
 Essi beneficiano delle agevolazioni accordate dalla presente ordinanza se soddisfano
 le condizioni e gli obblighi che potrebbero accompagnare tali agevolazioni.
 
-362
+368
 
 106
 
@@ -7360,7 +7369,7 @@ Circolazione stradale
 
 ai veicoli di cui all’articolo 100 capoverso 1 lettera b, messi in circolazione
 per la prima volta a contare dal 1° ottobre 1998. Per i veicoli messi in circolazione fino al 30 settembre 1998 è sufficiente un odocronografo secondo il
-diritto anteriore.363
+diritto anteriore.369
 
 10 Le disposizioni dell’articolo 217 capoverso 5 sui dispositivi retroriflettenti si
 applicano a tutti i velocipedi a contare dal 1° luglio 1995.
@@ -7409,7 +7418,7 @@ il numero 213 si applica alla prima immatricolazione di tutti i motoveicoli,
 motoleggere, quadricicli leggeri a motore, quadricili a motore e tricicli a
 motore importati o costruiti in Svizzera a contare dal 1° ottobre 1995.
 
-363
+369
 
 108
 
@@ -7450,7 +7459,7 @@ e.
 
 il numero 4, a tutti i veicoli a motore importati o costruiti in Svizzera a contare dal 1° ottobre 1995.
 
-Art. 222a364
+Art. 222a370
 
 Disposizioni transitorie relative alla modificazione
 del 2 settembre 1998
@@ -7473,12 +7482,7 @@ contare dal 1° ottobre 2001.
 4 Le disposizioni dell’articolo 106 capoverso 1 concernenti le cinture di sicurezza si
 applicano:
 
-a.
-
-364
-
-ai veicoli della classe M2 con un peso totale massimo di 3,50 t sottoposti al
-nuovo esame del tipo a contare dal 1° ottobre 1999, come anche alla prima
+370
 
 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
@@ -7488,8 +7492,13 @@ Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2352).
 
 Circolazione stradale
 
+a.
+
+ai veicoli della classe M2 con un peso totale massimo di 3,50 t sottoposti al
+nuovo esame del tipo a contare dal 1° ottobre 1999, come anche alla prima
 immatricolazione di detti veicoli importati o costruiti in Svizzera a contare
 dal 1° ottobre 2001;
+
 b.
 
 agli altri veicoli sottoposti al nuovo esame del tipo a contare dal 1° ottobre
@@ -7513,12 +7522,12 @@ anche i numeri 111.3 e 431 lettere b-d dell’allegato 6 (livello sonoro) si app
 veicoli sottoposti all’esame del tipo a contare dal 1° ottobre 1999 come anche per la
 prima immatricolazione di veicoli importati o costruiti in Svizzera a contare dal
 1° ottobre 2003.
-9 Il capitolo 5 della direttiva n. 97/24/CE di cui al numero 111 lettera b dell’allegato 5 (fumo e gas di scarico) si applica, per quanto concerne i valori limite, alla
-seconda tappa (allegato I n. 2.2.1.1.3) per le motoleggere sottoposte al nuovo esame
-del tipo a contare dal 1° ottobre 2002 come anche per la prima immatricolazione di
-motoleggere importate o costruite in Svizzera a contare dal 1° ottobre 2006.
+9 Il capitolo 5 della direttiva n. 97/24/CE di cui al numero 111 lettera b dell’allegato
 
-Art. 222b365
+5 (fumo e gas di scarico) si applica, per quanto concerne i valori limite, alla seconda
+tappa (allegato I n. 2.2.1.1.3) per le motoleggere sottoposte al nuovo esame del tipo
+a contare dal 1° ottobre 2002 come anche per la prima immatricolazione di motoleggere importate o costruite in Svizzera a contare dal 1° ottobre 2006.
+Art. 222b371
 
 Disposizioni transitorie relative alla modifica del 6 settembre 2000
 
@@ -7532,10 +7541,8 @@ contare dal 1° ottobre 2001.
 
 tore, dell’articolo 109 capoverso 4 e dell’articolo 192 capoverso 2 sul collocamento
 delle luci di ingombro, si applicano ai veicoli sottoposti per la prima volta all’esame
-del tipo a contare dal 1° gennaio 2001, come anche per la prima immatricolazione di
-veicoli importati o costruiti in Svizzera a contare dal 1° gennaio 2002.
 
-365
+371
 
 110
 
@@ -7545,6 +7552,8 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
+del tipo a contare dal 1° gennaio 2001, come anche per la prima immatricolazione di
+veicoli importati o costruiti in Svizzera a contare dal 1° gennaio 2002.
 3 Le disposizioni dell’articolo 118a capoverso 1 concernente le luci di fermata sui
 trattori agricoli e del numero 51 dello schema I dell’allegato 10 (fari, indicatori di
 direzione lampeggianti e catarifrangenti) sull’angolo di visibilità degli indicatori di
@@ -7566,15 +7575,16 @@ soltanto a causa degli pneumatici larghi montati, devono essere ammessi come vei
 o sui veicoli sottoposti per la prima volta all’esame del tipo a contare dal 1° gennaio
 2001 come anche per la prima immatricolazione di veicoli importati o costruiti in
 Svizzera a contare dal 1° ottobre 2001.
-Art. 222c366
+Art. 222c372
 
 Disposizione transitoria relativa all’articolo 7 capoverso 4
 
-1 In deroga all’articolo 7 capoverso 4, il peso totale dei veicoli soggetti all’ordinanza
+1 In
 
-del 6 marzo 2000367 concernente la tassa sul traffico pesante e immatricolati prima
-del 1° gennaio 1999 a nome del richiedente può essere abbassato una sola volta. Il
-peso totale ridotto dev’essere maggiore di 3500 kg.
+deroga all’articolo 7 capoverso 4373, il peso totale dei veicoli soggetti
+all’ordinanza del 6 marzo 2000374 concernente la tassa sul traffico pesante e immatricolati prima del 1° gennaio 1999 a nome del richiedente può essere abbassato una
+sola volta. Il peso totale ridotto dev’essere maggiore di 3500 kg.
+
 2 La domanda di riduzione del peso totale dev’essere presentata all’autorità canto-
 
 nale competente entro il 31 dicembre 2000.
@@ -7583,22 +7593,20 @@ nale competente entro il 31 dicembre 2000.
 «Decisione dell’autorità».
 4 Per modifiche successive del peso si applica di nuovo l’articolo 7 capoverso 4.
 
-Art. 222d368
+Art. 222d375
 
 Disposizioni transitorie relative alle modifiche del 21 agosto 2002
 
 1 Le disposizioni dell’articolo 102a sull’equipaggiamento con apparecchi di regi-
 
 strazione dei dati di veicoli provvisti di luci blu e una tromba a due suoni alternati si
-applicano ai veicoli messi in circolazione per la prima volta a contare dal 1° aprile
-2003. Per i veicoli messi in circolazione a contare dal 1° gennaio 1993 fino al
-31 marzo 2003, le presenti disposizioni si applicano a decorrere dal 1° gennaio
-2006.
-366
-367
-368
+372
+373
+374
+375
 
 Introdotto dal n. I dell’O del 18 set. 2000 (RU 2000 2290).
+Questa disposizione ha ora un nuovo testo.
 RS 641.811
 Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3218).
 
@@ -7608,6 +7616,10 @@ Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2
 
 Circolazione stradale
 
+applicano ai veicoli messi in circolazione per la prima volta a contare dal 1° aprile
+2003. Per i veicoli messi in circolazione a contare dal 1° gennaio 1993 fino al
+31 marzo 2003, le presenti disposizioni si applicano a decorrere dal 1° gennaio
+2006.
 2 Le disposizioni dell’articolo 114 capoverso 2 e dell’articolo 123 capoverso 4 concernenti gli estintori si applicano ai veicoli messi in circolazione per la prima volta a
 contare dal 1° aprile 2003. Per i veicoli messi in circolazione prima del 1° aprile
 2003 queste disposizioni si applicano a decorrere dal 1° gennaio 2005.
@@ -7616,8 +7628,8 @@ applicano – nella misura in cui le presenti disposizioni transitorie non preve
 altri termini – le disposizioni transitorie dei rispettivi regolamenti; l’immatricolazione si fonda sul momento dell’importazione o della costruzione in Svizzera.
 4 Il numero 211b dell’allegato 5 (fumo e gas di scarico) si applica per la prima
 immatricolazione di veicoli importati o costruiti in Svizzera a contare dal 1° aprile
-2003. Ai motori la cui potenza si situa tra 75 kW e meno di 130 kW si applica la fase II di cui nella direttiva n. 2000/25/CE per l’immatricolazione di veicoli importati
-o costruiti in Svizzera a contare dal 1° luglio 2003.
+2003. Ai motori la cui potenza si situa tra 75 kW e meno di 130 kW si applica la
+fase II di cui nella direttiva n. 2000/25/CE per l’immatricolazione di veicoli importati o costruiti in Svizzera a contare dal 1° luglio 2003.
 
 Art. 223
 
@@ -7645,42 +7657,42 @@ I. Abrogazioni di ordinanze
 Sono abrogate:
 a.
 
-l’ordinanza del 22 marzo 1972369 concernente la costruzione e l’equipaggiamento dei veicoli stradali (OCE);
+l’ordinanza del 22 marzo 1972376 concernente la costruzione e l’equipaggiamento dei veicoli stradali (OCE);
 
 b.
 
-l’ordinanza del 29 settembre 1975370 concernente gli pneumatici chiodati;
+l’ordinanza del 29 settembre 1975377 concernente gli pneumatici chiodati;
 
 c.
 
-l’ordinanza del 1° marzo 1982371 concernente i gas di scarico degli autoveicoli con motore a benzina (ordinanza sui gas di scarico; OGS);
+l’ordinanza del 1° marzo 1982378 concernente i gas di scarico degli autoveicoli con motore a benzina (ordinanza sui gas di scarico; OGS);
 
 d.
 
-l’ordinanza del 22 ottobre 1986372 sui gas di scarico degli autoveicoli
+l’ordinanza del 22 ottobre 1986379 sui gas di scarico degli autoveicoli
 pesanti (OEA 2).
 
 II. Modificazioni di ordinanze
-1. Ordinanza del 15 agosto 1972373 che regola la restituzione dei tributi doganali
+1. Ordinanza del 15 agosto 1972380 che regola la restituzione dei tributi doganali
 riscossi sui carburanti impiegati per scopi agricoli e forestali
 Art. 1 cpv. 1 ultimo periodo
 ...
-2. Ordinanza del 17 agosto 1994374 sulla circolazione stradale militare (OCSM)
+2. Ordinanza del 17 agosto 1994381 sulla circolazione stradale militare (OCSM)
 Art. 15 cpv. 6 primo periodo
 ...
 
-369
+376
 
-370
-371
-372
-373
-374
+377
+378
+379
+380
+381
 
 [RU 1969 839, 1972 1781, 1975 541 n. II 2, 1976 2611, 1979 1922, 1981 572 art. 72
 n. 3, 1982 495 531, 1983 627 art. 88 n. 1, 1984 1338, 1985 608, 1986 1833, 1988 876,
-1989 410 n. II 2 1195, 1991 78 n. III, 1992 536, 1993 2062, 1994 167 n. II 214 n. I,
-II 816 n. II 3 1326]
+1989 410 n. II 2 1195, 1991 78 n. III, 1992 536, 1993 2062, 1994 167 n. II 214 n. I, II
+816 n. II 3 1326]
 [RU 1975 1763, 1991 2233]
 [RU 1982 474, 1985 460 n. II 703]
 [RU 1986 1866, 1987 223, 1989 496, 1993 240, 1994 167 n. V]
@@ -7693,11 +7705,11 @@ RS 510.710. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Circolazione stradale
 
-3. Ordinanza del 22 marzo 1972375 concernente le multe disciplinari inflitte agli
+3. Ordinanza del 22 marzo 1972382 concernente le multe disciplinari inflitte agli
 utenti della strada (OMD)
 Allegato 1
 ...
-4. Ordinanza del 13 novembre 1962376 della circolazione stradale (ONC)
+4. Ordinanza del 13 novembre 1962383 della circolazione stradale (ONC)
 Art. 2 cpv. 4
 ...
 Art. 3a Rinvio fra parentesi (nuovo)
@@ -7717,11 +7729,11 @@ Art. 28 cpv. 4 primo periodo
 ...
 Art. 29 cpv. 1 secondo periodo
 ...
-375
+382
 
 [RU 1972 670, 1979 1746, 1981 507 n. II, 1985 782 1841 n. IV, 1989 410 n. II 1,
 1991 2534, 1994 167 n. VI 214 n. III 2 816 n. II 1 1103 n. III. RU 1078 art. 5].
-376 RS 741.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
+383 RS 741.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 114
 
@@ -7749,18 +7761,17 @@ Art. 61 cpv. 1, primo periodo
 ...
 Art. 63 cpv. 1 primo periodo, cpv. 3 e 4 secondo periodo
 ...
-Art. 64 Rinvio tra parentesi (nuovo) e cpv. 1 primo periodo
+Art. 64Rinvio tra parentesi (nuovo) e cpv. 1 primo periodo
 ...
 Art. 65
 ...
-Art. 67
-...
+
 115
 
 741.41
 
-Circolazione stradale
-
+Art. 67
+...
 Art. 68 cpv. 4, 5 e 6
 ...
 Art. 69
@@ -7781,20 +7792,18 @@ Art. 91 cpv. 3 lett. a
 ...
 Art. 92 cpv. 2 ultimo periodo
 ...
-5. Ordinanza del 5 settembre 1979377 sulla segnaletica stradale (OSStr)
-Art. 1 cpv. 2 lett. g e 9
-...
-
-377
 
 116
 
-RS 741.21. Le modificazioni qui appresso sono inserite nell’O menzionata.
+Circolazione stradale
 
 Esigenze tecniche per i veicoli stradali
 
 741.41
 
+5. Ordinanza del 5 settembre 1979384 sulla segnaletica stradale (OSStr)
+Art. 1 cpv. 2 lett. g e 9
+...
 Art. 17 cpv. 1
 ...
 Art. 19 cpv. 1 lett. a, b e f primo periodo, fbis, g e h
@@ -7815,44 +7824,42 @@ Art. 65 cpv. 1 primo periodo
 ...
 Art. 75 cpv. 1 primo periodo
 ...
-Art. 107 cpv. 3 lett. a
-...
-Art. 109 cpv. 3
-...
-Art. 117a Disposizione transitoria della modificazione del 19 giugno 1995
-...
+
+384
+
+RS 741.21. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
 117
 
 741.41
 
 Circolazione stradale
 
+Art. 107 cpv. 3 lett. a
+...
+Art. 109 cpv. 3
+...
+Art. 117a Disposizione transitoria della modificazione del 19 giugno 1995
+...
 Allegato 2 n. 2 lett. a, segnali 2.09.1, 2.10 e 2.10.1 nonché n. 3, segnale 3.011
-2.09.1 ...
+2.09.1...
 2.10 Abrogato
-2.10.1 ...
+2.10.1...
 3.011 Abrogato
-6. Ordinanza del 20 novembre 1959378 sull’assicurazione dei veicoli (OAV)
+6. Ordinanza del 20 novembre 1959385 sull’assicurazione dei veicoli (OAV)
 Art. 9 cpv. 3, secondo periodo e 4
 ...
 Art. 11 cpv. 1 lett. a e c
 ...
 Art. 12 cpv. 1 primo periodo
 ...
-Art. 22 cpv. 2 frase introduttiva nonché lett. a–c e 2bis
+Art. 22 cpv. 2 frase introduttiva nonché lett. a-c e 2bis
 ...
 Art. 24 cpv. 6 primo periodo
 ...
 Art. 34 cpv. 4
 ...
-Art. 37 cpv. 3
-...
-Art. 38 cpv. 2 primo periodo
-...
-Art. 51 cpv. 1
-...
-
-378
+385
 
 118
 
@@ -7862,22 +7869,43 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
+Art. 37 cpv. 3
+...
+Art. 38 cpv. 2 primo periodo
+...
+Art. 51 cpv. 1
+...
 Allegato 3, lettera A n. 6
 ...
 Allegato 4 n. 3.2, titolo 4 e titolo 6
 ...
-7. Ordinanza del 22 ottobre 1986379 sull’emissione di gas di scarico degli
+7. Ordinanza del 22 ottobre 1986386 sull’emissione di gas di scarico degli
 autoveicoli leggeri (OEA 1)
 N. 1.1 Periodo introduttivo
 ...
-8. Ordinanza del 22 ottobre 1986380 sull’emissione di gas di scarico di motocicli
+8. Ordinanza del 22 ottobre 1986387 sull’emissione di gas di scarico di motocicli
 (OEA 3)
 1 ...
-9. Ordinanza del 22 ottobre 1986381 sull’emissione dei gas di scarico dei
+9. Ordinanza del 22 ottobre 1986388 sull’emissione dei gas di scarico dei
 ciclomotori (OEA 4)
 N. 1.1
 ...
-10. Ordinanza del 27 ottobre 1976382 sull’ammissione alla circolazione di
+
+386
+387
+388
+
+RS 741.435.1. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 741.435.3. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 741.435.4. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
+119
+
+741.41
+
+Circolazione stradale
+
+10. Ordinanza del 27 ottobre 1976389 sull’ammissione alla circolazione di
 persone e veicoli (OAC)
 Art. 2 cpv. 2 quinto trattino
 ...
@@ -7885,21 +7913,6 @@ Art. 3 cpv. 1, 2, 4 lett. b, 5 primo periodo e 6
 ...
 Art. 26 cpv. 2 lett. d
 ...
-
-379
-380
-381
-382
-
-RS 741.435.1. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 741.435.3. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 741.435.4. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 741.51. Le modificazioni qui appresso sono inserite nell’O menzionata.
-
-119
-
-741.41
-
 Art. 46 cpv. 2 e 3
 2 Abrogato
 3 ...
@@ -7919,6 +7932,16 @@ Art. 83 cpv. 3 lett. a e c nonché 5
 3 ...
 5 ...
 
+389
+
+120
+
+RS 741.51. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
+Esigenze tecniche per i veicoli stradali
+
+741.41
+
 Art. 84 cpv. 2 e 3 nonché 4, primo e secondo periodo
 ...
 Art. 85 cpv. 1, 2 primo periodo, 3 primo periodo e 4
@@ -7929,14 +7952,6 @@ Art. 105 cpv. 2–4
 2 Abrogato
 3 Abrogato
 4 ...
-
-120
-
-Circolazione stradale
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
 
 Art. 106 cpv. 3 ultimo periodo
 ...
@@ -7954,6 +7969,13 @@ Art. 122 cpv. 2
 ...
 Art. 127 cpv. 2 lett. a e 3
 ...
+
+121
+
+741.41
+
+Circolazione stradale
+
 Art. 132 primo periodo
 ...
 Art. 133a cpv. 1 primo periodo e 2
@@ -7964,13 +7986,7 @@ Allegato 4
 ...
 Allegato 7, n. 11 e 31
 ...
-121
-
-741.41
-
-Circolazione stradale
-
-11. Ordinanza del 17 aprile 1985383 concernente il trasporto di merci pericolose
+11. Ordinanza del 17 aprile 1985390 concernente il trasporto di merci pericolose
 su strada (SDR)
 Art. 3 lett. e
 ...
@@ -7978,34 +7994,32 @@ Art. 23 cpv. 3
 ...
 Art. 34 cpv. 4
 ...
-12. Ordinanza del 26 ottobre 1994384 concernente la tassa sul traffico pesante
+12. Ordinanza del 26 ottobre 1994391 concernente la tassa sul traffico pesante
 (OTTP)
 Art. 2
 ...
 Art. 4 cpv. 1 lett. l e n
 ...
-Art. 5 cpv. 3 lett. a
-...
-13. Ordinanza del 26 ottobre 1994385 concernente una tassa per l’utilizzazione
-delle strade nazionali (Ordinanza sul contrassegno stradale; OUSN)
-Art. 3 cpv. 1 lett. g e h
-...
 
-383
-384
-385
+390
+391
 
 122
 
 RS 741.621. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 741.71. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 741.72. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Esigenze tecniche per i veicoli stradali
 
 741.41
 
-14. Ordinanza del 9 giugno 1986386 sulle sostanze pericolose per l’ambiente
+Art. 5 cpv. 3 lett. a
+...
+13. Ordinanza del 26 ottobre 1994392 concernente una tassa per l’utilizzazione
+delle strade nazionali (Ordinanza sul contrassegno stradale; OUSN)
+Art. 3 cpv. 1 lett. g e h
+...
+14. Ordinanza del 9 giugno 1986393 sulle sostanze pericolose per l’ambiente
 (Ordinanza sulle sostanze, Osost)
 Allegato 3.3
 Cifra 32
@@ -8014,8 +8028,10 @@ Allegato 3.4
 Cifra 22
 ...
 
-386
+392
+393
 
+RS 741.72. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 814.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 123
@@ -8024,7 +8040,7 @@ RS 814.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Circolazione stradale
 
-Allegato 2387
+Allegato 2394
 
 Elenco delle prescrizioni estere e internazionali
 1
@@ -8097,7 +8113,7 @@ dalle direttive:
 
 70/157/CEE
 
-387
+394
 
 124
 
@@ -13684,7 +13700,7 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
-Allegato 3388
+Allegato 3395
 
 Elenco dei veicoli agricoli che superano la larghezza di 2,55 m
 (art. 27 cpv. 1)
@@ -13774,7 +13790,7 @@ Macchine per il raccolto di foraggio
 Sminuzzatrici per piante da foraggio e altri prodotti grezzi in
 ricrescita
 
-388
+395
 
 Aggiornato giusta il n. II delle O del 6 mag. 1998 (RU 1998 1465), del 2 set. 1998
 (RU 1998 2352) e del 6 set. 2000, in vigore dal 15 ott. 2000 (RU 2000 2433).
@@ -13839,7 +13855,7 @@ del veicolo trattore (art. 38 cpv. 1bis) non deve essere superata.
 
 Esigenze tecniche per i veicoli stradali
 
-Allegato 4389
+Allegato 4396
 
 Tavole e segnali
 1
@@ -13899,7 +13915,7 @@ Altezza del simbolo
 Larghezza del simbolo
 Larghezza del tratto
 
-389
+396
 
 8,0 cm
 6,5 cm
@@ -14054,14 +14070,12 @@ Esigenze tecniche per i veicoli stradali
 
 11
 
-Segnale per il traffico S (art. 1 OTS390)
+Segnale per il traffico S (art. 1 OTS397)
 
 Il segnale deve essere applicato sul davanti e sul dietro del veicolo o della combinazione di veicoli, il più verticalmente possibile e in maniera ben visibile. Il fondo del
 segnale quadrato è rosso, la lettera «S» è gialla. Le dimensioni minime sono:
 
-S
-
-390
+397
 
 Lato del quadrato:
 
@@ -14087,7 +14101,7 @@ RS 741.631
 
 Circolazione stradale
 
-Allegato 5391
+Allegato 5398
 
 Misurazione del fumo, dei gas di scarico e dell’evaporazione
 dei veicoli a motore
@@ -14141,7 +14155,7 @@ dell’allegato IV della direttiva n. 72/306 del Consiglio, del 2 agosto 1972,
 concernente il ravvicinamento delle legislazioni degli Stati membri relative
 alle misure da adottare contro l’inquinamento prodotto dai motori diesel de-
 
-391
+398
 
 188
 
@@ -14333,7 +14347,7 @@ vapori riconvogliati dal carter.
 
 Circolazione stradale
 
-Allegato 6392
+Allegato 6399
 
 Misurazione del rumore
 1
@@ -14359,7 +14373,10 @@ I veicoli delle classi M e N devono adempiere le esigenze della direttiva n.
 70/157 del Consiglio, del 6 febbraio 1970, concernente il ravvicinamento
 delle legislazioni degli Stati membri relative al livello sonoro ammissibile e
 al dispositivo di scappamento dei veicoli a motore o le esigenze del regolamento ECE n. 51. I veicoli delle classi M1 e N1 possono, per quanto concerne le esigenze sui silenziatori di ricambio, adempiere anche le esigenze
-del regolamento ECE n. 59.111.11I seguenti veicoli sono esclusi dal numero 111.1 e devono adempiere le esigenze del numero 111.4:
+del regolamento ECE n. 59.
+
+111.11 I seguenti veicoli sono esclusi dal numero 111.1 e devono adempiere le
+esigenze del numero 111.4:
 a.
 autoveicoli di lavoro;
 b.
@@ -14367,7 +14384,6 @@ carri con motore;
 c.
 veicoli con una velocità massima, per la loro costruzione, non
 superiore a 25 km/h.
-
 111.12 Per i veicoli della classe M1 adibiti a uno scopo speciale (autoveicoli adibiti ad abitazione, automobili blindate, ambulanze, carri funebri) che sono
 costruiti in base a veicoli di un’altra classe, in materia di emissioni sonore
 è sufficiente che adempiano le condizioni applicabili al veicolo di base.
@@ -14381,7 +14397,7 @@ I motoveicoli, i quadricicli leggeri a motore, i quadricicli a motore e i tricic
 97/24 del Parlamento europeo e del Consiglio, del 17 giugno 1997, relativa a taluni elementi o caratteristiche dei veicoli a motore a due o tre ruote. I valori limite di cui al numero 37 s’applicano ai veicoli con dispositivo
 a propulsione elettrica.
 
-392
+399
 
 192
 
@@ -14437,9 +14453,11 @@ Esame di conformità
 La verifica dei veicoli per quanto concerne la loro conformità con le prescrizioni del presente allegato avviene secondo l’OATV.
 
 2
-21
 
 Apparecchi e unità di misurazione
+
+21
+
 Misurazioni acustiche
 Possono essere utilizzati soltanto fonometri o sistemi di misurazione equivalenti, conformi alla raccomandazione n. 651-1 della IEC. La misurazione
 è eseguita secondo la curva A (LA) e al tempo di risposta «rapida»; il risultato è espresso in unità decibel A, abbreviato dB (A).
@@ -14448,16 +14466,16 @@ Possono essere utilizzati soltanto fonometri o sistemi di misurazione equivalent
 
 Gli apparecchi devono essere utilizzati secondo le istruzioni del costruttore
 (soprattutto per quanto concerne la gamma di temperatura e la sensibilità
-all’umidità atmosferica). Devono essere tarati prima e dopo ogni serie di
-misurazioni.
 
 193
 
 741.41
 
-23
-
 Circolazione stradale
+
+all’umidità atmosferica). Devono essere tarati prima e dopo ogni serie di
+misurazioni.
+23
 
 Misurazioni del regime di rotazione
 Per la determinazione del regime di rotazione è utilizzato un contagiri della
@@ -14470,7 +14488,7 @@ Apparecchi di misurazione
 I fonometri e gli istrumenti di taratura devono essere verificati prima della
 messa in servizio e successivamente ogni due anni da un ufficio accreditato
 o incaricato di svolgere determinati compiti giusta l’articolo 16 capoverso
-2 della legge federale del 9 giugno 1977393 sulla metrologia. I contagiri devono essere verificati ogni due anni in quanto al corretto funzionamento
+2 della legge federale del 9 giugno 1977400 sulla metrologia. I contagiri devono essere verificati ogni due anni in quanto al corretto funzionamento
 dal metas.
 
 3
@@ -14526,10 +14544,8 @@ il semirimorchio.
 
 Prima di eseguire la misurazione, il motore deve essere spinto alle condizioni
 normali di funzionamento, in particolare per quanto concerne le temperature, le
-regolazioni, le candele, il o i carburatori e altri elementi. Se i ventilatori sono a
-comando automatico, non è permesso intervenire sul funzionamento di tale dispositivo in occasione della misurazione del rumore.
 
-393
+400
 
 194
 
@@ -14539,6 +14555,8 @@ Esigenze tecniche per i veicoli stradali
 
 741.41
 
+regolazioni, le candele, il o i carburatori e altri elementi. Se i ventilatori sono a
+comando automatico, non è permesso intervenire sul funzionamento di tale dispositivo in occasione della misurazione del rumore.
 333
 
 Nei veicoli con più di due ruote motrici, è utilizzata soltanto la trasmissione prevista per la guida normale su strada.
@@ -14731,7 +14749,7 @@ motore e tricicli a motore, cfr. n. 111.3
 Motoveicoli, quadricicli leggeri a motore, quadricicli a
 motore e tricicli a motore con dispositivo di propulsione
 elettrica e una potenza continua di:
-< 4 kW
+≤ 4 kW
 71
 > 4 kW
 75
@@ -14769,7 +14787,7 @@ Autoveicoli pesanti, eccettuati i veicoli di cui ai numeri
 di 25 km/h e con una potenza utile del motore:
 ≤75 kW
 80
->75-≤150 kW
+>75 - ≤150 kW
 82
 >150 kW
 84
@@ -15068,7 +15086,7 @@ Rumori dell’aria compressa
 
 Circolazione stradale
 
-Allegato 7394
+Allegato 7401
 
 Freni
 Procedura di controllo e prescrizioni concernenti l’efficacia
@@ -15107,7 +15125,7 @@ assi deve essere conforme alle indicazioni del costruttore. Ogni controllo è
 ripetuto con il veicolo scarico. Il controllo è eseguito alla velocità indicata
 per la rispettiva categoria del veicolo. Deve essere raggiunta l’efficacia minima di frenatura prescritta per ciascuna categoria.
 
-394
+401
 
 208
 
@@ -15992,7 +16010,7 @@ vetro protettivo né avere angoli vivi. È vietato applicare successivamente vis
 
 Circolazione stradale
 
-Allegato 9395
+Allegato 9402
 
 Dimensioni interne dei veicoli determinanti per stabilire
 il numero dei posti e calcolare il peso dei bagagli
@@ -16059,7 +16077,7 @@ Larghezza dei sedili
 
 Sedile del conducente
 
-395
+402
 
 222
 
@@ -16518,7 +16536,7 @@ seduti.
 
 Circolazione stradale
 
-Allegato 10396
+Allegato 10403
 
 Luci, indicatori di direzione lampeggianti e catarifrangenti
 1
@@ -16611,7 +16629,7 @@ di rimorchi per velocipedi nella misura in cui non
 corrispondono ai numeri 111 e 112
 arancione
 
-396
+403
 
 228
 
@@ -17052,9 +17070,9 @@ sinistra dell’asse del proiettore,
 all’altezza del filamento
 e che sale di 15° a destra
 
-min. 1,2*
+max. 1,2*
 
-min. 1,2* min. 1,2*
+max. 1,2* max. 1,2*
 
 * Valore per una luce
 
@@ -17653,7 +17671,7 @@ per cento dell’altezza del filamento dal suolo, quando lo schermo dista m
 
 Circolazione stradale
 
-Allegato 11397
+Allegato 11404
 
 Avvisatori acustici e dispositivi d’allarme
 1
@@ -17712,7 +17730,7 @@ Avvisatori acustici obbligatori
 La pressione acustica massima (intensità sonora) dell’avvisatore acustico
 installato deve raggiungere i valori seguenti:
 
-397
+404
 
 246
 
@@ -17832,7 +17850,7 @@ parte I del regolamento ECE) è di 100 dB(A).
 
 Esigenze tecniche per i veicoli stradali
 
-Allegato 12398
+Allegato 12405
 
 Deparassitaggio dei veicoli
 1
@@ -17858,7 +17876,7 @@ Dispositivi antidisturbi
 Tabella A
 Lato candela
 
-398
+405
 
 Lato distributore
 
@@ -17961,6 +17979,7 @@ C+3, D
 B+2+3, B+D, C+2+3,
 C+D
 
-* Le lettere significano «lato candele», i numeri significano «lato distributore» secondo la tabella A.
+* Le lettere significano «lato candele», i numeri significano «lato distributore» secondo la
+tabella A.
 
 250
