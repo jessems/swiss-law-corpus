@@ -1,0 +1,34 @@
+---
+jurisdiction: "CH"
+sr: "0.632.231.61"
+eli: "https://fedlex.data.admin.ch/eli/cc/1979/2572_2577_2577"
+title: "Schutzmassnahmen zu Entwicklungszwecken"
+lang: "de"
+version: "1980-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/2572_2577_2577/19800101/de/xml/fedlex-data-admin-ch-eli-cc-1979-2572_2577_2577-19800101-de-xml-2.xml"
+format: "akn"
+---
+
+0.632.231.61Nicht löschen bitte "[^1] " !! (Stand am 5. November 1999)
+
+0.632.231.61
+
+Übersetzung*[^2]*
+
+Schutzmassnahmen<br>zu Entwicklungszwecken
+
+Von der Bundesversammlung genehmigt am 12. Dezember 1979[^3]
+
+1. Die *Vertragsparteien* erkennen an, dass die Durchführung von Wirtschaftsentwicklungsprogrammen und -politiken seitens der weniger entwickelten Vertragsparteien mit dem Ziel einer Hebung des allgemeinen Lebensstandards der Bevölkerung neben der Errichtung bestimmter Wirtschaftszweige[^4] die Entwicklung neuer oder die Änderung oder Ausweitung bestehender Produktionsstrukturen im Hinblick auf eine vollständigere und wirksamere Nutzung der Ressourcen in Übereinstimmung mit den Prioritäten ihrer Wirtschaftsentwicklung notwendig machen kann. Sie kommen infolgedessen überein, dass eine weniger entwickelte Vertragspartei zur Erreichung dieser Ziele Zugeständnisse, die in den entsprechenden Listen zum Allgemeinen Abkommen[^5] enthalten sind, gemäss Artikel XVIII Abschnitt A ändern oder zurücknehmen oder, falls diese Ziele nicht durch Massnahmen erreicht werden können, die mit den anderen Bestimmungen des Allgemeinen Abkommens vereinbar sind, Artikel XVIII Abschnitt C mit den nachstehend vorgesehenen zusätzlichen Erleichterungen in Anspruch nehmen kann. Dabei hat die betreffende weniger entwickelte Vertragspartei die Ziele des Allgemeinen Abkommens und die Notwendigkeit, unnötigen Schaden für den Handel anderer Vertragsparteien zu vermeiden, gebührend zu berücksichtigen.
+
+2. Die *Vertragsparteien* erkennen ferner an, dass aussergewöhnliche Umstände eintreten können, in denen ein Verzug in der Durchführung von Massnahmen, die eine weniger entwickelte Vertragspartei im Rahmen von Artikel XVIII Abschnitt A oder C einzuführen wünscht, zu Schwierigkeiten bei der Durchführung ihrer Wirtschaftsentwicklungsprogramme und -politiken für die oben genannten Zwecke führen kann. Sie kommen infolgedessen überein, dass die betreffende weniger entwickelte Vertragspartei unter solchen Umständen von den Bestimmungen des Abschnittes A und den Absätzen 14, 15, 17 und 18 des Abschnittes C in dem Masse abweichen kann, wie dies notwendig ist, um die in Aussicht genommenen Massnahmen sofort nach ihrer Notifizierung vorläufig einzuführen.
+
+3. Es besteht Einvernehmen darüber, dass alle übrigen Vorschriften des einleitenden Teils von Artikel XVIII und der Abschnitte A und C des gleichen Artikels wie auch die in Anlage enthaltenen Anmerkungen und ergänzenden Bestimmungen zu diesen Abschnitten auf die Massnahmen, auf die sich dieser Beschluss bezieht, weiterhin Anwendung finden.
+
+4. Die *Vertragsparteien* überprüfen diesen Beschluss anhand der bei seiner Durchführung gewonnenen Erfahrungen, um zu bestimmen, ob er zu verlängern, zu ändern oder aufzuheben ist.
+
+[^1]: AS 1979 2572; BBl 1979 III 1
+[^2]: Der französische Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
+[^3]: Abs. 1 Bst. l des BB vom 12. Dez. 1979 (AS 1979 2149)
+[^4]: Entsprechend den Absätzen 2, 3, 7, 13 und 22 von Artikel XVIII und der Anmerkung zu diesen Absätzen.
+[^5]: SR 0.632.21
