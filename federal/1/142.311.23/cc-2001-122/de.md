@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/122"
 title: "Verordnung des EJPD vom 14. März 2001 zum Betrieb von Empfangsstellen"
 lang: "de"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20010401-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,11 @@ zum Betrieb von Empfangsstellen
 
 142.311.23
 
-vom 14. März 2001 (Stand am 27. März 2001)
+vom 14. März 2001 (Stand am 6. April 2004)
 
 Das Eidgenössische Justiz- und Polizeidepartement,
 gestützt auf Artikel 26 Absatz 3 des Asylgesetzes vom 26. Juni 19981 (AsylG),
 verordnet:
-
 Art. 1
 
 Geltungsbereich
@@ -60,10 +59,6 @@ und diese sicherstellen.
 durchsucht werden.
 3 Das Bundesamt nimmt die Reisepapiere und Identitätsausweise zu den Akten.
 4 Der Konsum von Alkohol ist in den Unterkünften des Bundes verboten.
-5 Beim
-
-Austritt aus den Unterkünften des Bundes werden die sichergestellten
-Gegenstände zurückgegeben. Sichergestellte Lebensmittel können in den Ausgang
 
 AS 2001 891
 1
@@ -75,11 +70,15 @@ SR 142.31
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+5 Beim Austritt aus den Unterkünften des Bundes werden die sichergestellten Ge-
+
+genstände zurückgegeben. Sichergestellte Lebensmittel können in den Ausgang
 mitgenommen werden. Verbotene Waffen und Betäubungsmittel werden der Polizei
 übergeben.
-6 Vermögenswerte im Sinne von Artikel 86 Absatz 4 AsylG, die den Wert von
-1000 Franken übersteigen, werden gegen Quittung eingezogen.
+6 Vermögenswerte
 
+im Sinne von Artikel 86 Absatz 4 AsylG, die den Wert von
+1000 Franken übersteigen, werden gegen Quittung eingezogen.
 Art. 5
 
 Unterbringung
@@ -119,12 +118,66 @@ an Wochenenden von Freitag um 09.00 Uhr bis Sonntag um 19.00 Uhr.
 3 Dieselben Bestimmungen wie an Wochenenden gelten an den anerkannten Feierta-
 
 gen ab 09.00 Uhr des letzten vorangehenden Arbeitstages.
-4 Die Ausgangsbewilligung kann insbesondere verweigert werden, wenn sich die
-Asylsuchenden und Schutzbedürftigen weiterhin zur Durchführung des Asyl- und
-Wegweisungsverfahrens oder für Hausarbeiten nach Artikel 7 zur Verfügung halten
-müssen.
-5 Das Bundesamt kann in einer Hausordnung weitere organisatorische Bestimmungen zur Ausgangsregelung festhalten.
+4 ...2
+5 Das Bundesamt kann in einer Hausordnung weitere organisatorische Bestimmun-
 
+gen zur Ausgangsregelung festhalten.
+Art. 8a3
+
+Verweigerung der Ausgangsbewilligung
+
+1 Die Ausgangsbewilligung kann Asylsuchenden und Schutzbedürftigen verweigert
+
+werden, wenn sie:
+
+2
+3
+
+2
+
+Aufgehoben durch Ziff. I der V des EJPD vom 24. März 2004 (AS 2004 1655).
+Eingefügt durch Ziff. I der V des EJPD vom 24. März 2004 (AS 2004 1655).
+
+Betrieb von Empfangsstellen
+
+142.311.23
+
+a.
+
+sich an diesem Tag zur Durchführung des Asyl- und Wegweisungsverfahrens zur Verfügung halten müssen;
+
+b.
+
+Hausarbeiten nach Artikel 7 zu erledigen haben; oder
+
+c.
+
+Auflagen missachten, die ihnen zur Aufrechterhaltung der Ruhe und Ordnung erteilt wurden.
+
+2 Mit der Verweigerung des Ausgangs kann der betroffenen Person das Verbot auf-
+
+erlegt werden, bestimmte Räume der Empfangsstelle zu betreten, die für Asylsuchende und Schutzbedürftige sonst allgemein zugänglich sind.
+3 Die Verweigerung des Ausgangs erfolgt formlos.
+4 Ist die Ausgangsbewilligung für mehr als einen Tag verweigert worden oder wird
+
+sie mehrmals hintereinander verweigert, so ist der betroffenen Person auf ihr Verlangen hin eine beschwerdefähige Verfügung auszustellen.
+Art. 8b4
+
+Ausschluss aus der Empfangsstelle
+
+1 Asylsuchende und Schutzbedürftige, die durch ihr Verhalten andere Personen in
+
+der Empfangsstelle gefährden, die Ruhe stören oder sich weigern, die Anordnungen
+des Personals zu befolgen, können für maximal 24 Stunden aus der Empfangsstelle
+ausgeschlossen werden.
+2 Der Ausschluss aus der Empfangsstelle erfolgt mit Verfügung.
+
+Art. 8c5
+
+Beschwerde gegen Massnahmen
+
+Über Beschwerden gegen Massnahmen nach den Artikeln 8a und 8b entscheidet das
+Eidgenössische Justiz- und Polizeidepartement.
 Art. 9
 
 Kommunikationsmöglichkeiten
@@ -132,19 +185,12 @@ Kommunikationsmöglichkeiten
 1 Den Asylsuchenden und Schutzbedürftigen stehen Telefonautomaten zur Verfü-
 
 gung.
-
-2
-
-Betrieb von Empfangsstellen
-
-142.311.23
-
 2 Der freie Verkehr mit einer Rechtsvertretung ist gewährleistet. In den Unterkünften
 
 des Bundes sind Listen von Rechtsvertreterinnen und Rechtsvertretern frei zugänglich.
 3 Mitteilungen von Rechtsvertreterinnen und Rechtsvertretern und Postsendungen
-
 für Asylsuchende und Schutzbedürftige werden weitergeleitet.
+
 Art. 10
 
 Zutritt
@@ -154,8 +200,19 @@ Zutritt
 Unterkünfte des Bundes sind ausschliesslich für die Asylsuchenden und
 Schutzbedürftigen bestimmt. Sie sind der Öffentlichkeit grundsätzlich nicht zugänglich.
 
-2 Asylsuchende und Schutzbedürftige können mit der Zustimmung des Personals
+4
+5
 
+Eingefügt durch Ziff. I der V des EJPD vom 24. März 2004 (AS 2004 1655).
+Eingefügt durch Ziff. I der V des EJPD vom 24. März 2004 (AS 2004 1655).
+
+3
+
+142.311.23
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+2 Asylsuchende und Schutzbedürftige können mit der Zustimmung des Personals
 Besucherinnen und Besucher empfangen. Voraussetzung für die Zustimmung ist,
 dass die Besucherinnen und Besucher das Bestehen einer Beziehung zu bestimmten
 Asylsuchenden oder Schutzbedürftigen glaubhaft machen können.
@@ -177,10 +234,4 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2001 in Kraft.
 
-3
-
-142.311.23
-
 4
-
-Bürgerrecht. Niederlassung. Aufenthalt

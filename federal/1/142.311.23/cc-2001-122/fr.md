@@ -4,20 +4,19 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/122"
 title: "Ordonnance du DFJP du 14 mars 2001 relative à l'exploitation des centres d'enregistrement"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20010401-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/122/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-122-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 142.311.23
 Ordonnance du DFJP
 relative à l’exploitation des centres d’enregistrement
-du 14 mars 2001 (Etat le 27 mars 2001)
+du 14 mars 2001 (Etat le 6 avril 2004)
 
 Le Département fédéral de justice et police,
 vu l’art. 26, al. 3, de la loi du 26 juin 1998 sur l’asile (LAsi)1,
 arrête:
-
 Art. 1
 
 Champ d’application
@@ -26,9 +25,8 @@ Champ d’application
 
 transit et aux logements de secours gérés par la Confédération (logements de la
 Confédération).
-2 L’Office fédéral des réfugiés (office) précise, dans un règlement interne, les mesu-
+2 L’Office fédéral des réfugiés (office) précise, dans un règlement interne, les mesures d’organisation liées à l’exploitation des logements de la Confédération.
 
-res d’organisation liées à l’exploitation des logements de la Confédération.
 Art. 2
 
 Heures d’ouverture
@@ -37,9 +35,9 @@ Heures d’ouverture
 
 personnes à protéger du lundi au vendredi de 8 à 17 heures sans interruption.
 2 En dehors des heures d’ouverture, les requérants d’asile et les personnes à protéger
+
 sont admis en présence de circonstances particulières, notamment s’ils ont déposé
 leur demande à la frontière et disposent d’une autorisation d’entrée.
-
 Art. 3
 
 Repos nocturne
@@ -58,9 +56,9 @@ alimentaires, boissons alcoolisées et stupéfiants.
 2 Les requérants d’asile et les personnes à protéger ne sont fouillés que par des per-
 
 sonnes du même sexe.
-3 L’office fédéral verse au dossier de l’intéressé les documents de voyage et les piè-
+3 L’office verse au dossier de l’intéressé les documents de voyage et les pièces
 
-ces d’identité saisis.
+d’identité saisis.
 4 La consommation d’alcool est interdite dans les logements de la Confédération.
 
 RO 2001 891
@@ -75,10 +73,11 @@ RS 142.31
 Droit de cité. Etablissement. Séjour
 
 5 Les objets saisis sont restitués à leur propriétaire à son départ, à l’exception des
+
 armes interdites, lesquelles sont remises à la police. S’agissant des denrées alimentaires, elles peuvent être remises pour être consommées à l’extérieur.
 6 Les valeurs patrimoniales, au sens de l’art. 86, al. 4, LAsi, qui dépassent mille
-
 francs sont mises en dépôt contre reçu.
+
 Art. 5
 
 Hébergement
@@ -118,30 +117,96 @@ b.
 le week-end, du vendredi à 9 heures au dimanche à 19 heures.
 
 3 Ces dispositions s’appliquent également aux jours fériés, à partir de 9 heures la
+
 veille.
-4 L’autorisation de sortie peut notamment être refusée si la présence du requérant
-d’asile ou de la personne à protéger est requise dans le cadre de l’examen de sa demande ou de l’exécution de son renvoi. Elle est également refusée si l’intéressé est
-tenu, en vertu de l’art. 7 de la présente ordonnance, de participer à l’entretien des
-locaux.
-5 L’office est habilité à édicter, par un règlement interne, d’autres prescriptions applicables aux sorties.
+4 ...2
+5 L’office est habilité à édicter, par un règlement interne, d’autres prescriptions ap-
+
+plicables aux sorties.
 
 2
 
-Exploitation des centres d’enregistrement
+2
 
-Art. 9
+Abrogé par le ch. I de l'O du DFJP du 24 mars 2004 (RO 2004 1655).
+
+Exploitation des centres d'enregistrement
+
+Art. 8a3
 
 142.311.23
+
+Refus de l’autorisation de sortie
+
+1 L’autorisation de sortie peut être refusée au requérant d’asile ou à la personne à
+
+protéger:
+a.
+
+dont la présence est requise ce jour-là dans le cadre de l’examen de sa
+demande ou de l’exécution du renvoi;
+
+b.
+
+qui est tenu(e), en vertu de l’art. 7 de la présente ordonnance, de participer à
+l’entretien des locaux ou qui s’y oppose; ou
+
+c.
+
+qui contrevient aux ordres qu’il ou qu’elle a reçus de respecter la tranquillité
+et l’ordre.
+
+2 Le refus de l’autorisation de sortie peut être assorti de l’interdiction de pénétrer
+
+dans certains locaux du centre d’enregistrement ouverts par ailleurs à l’ensemble des
+requérants d’asile et des personnes à protéger.
+3 Le refus de l’autorisation de sortie ne fait pas l’objet d’une décision formelle.
+4 Si le refus de l’autorisation de sortie porte sur plus d’un jour ou s’il intervient plu-
+
+sieurs fois de suite, l’autorité rend, à la demande expresse de l’intéressé, une décision susceptible de faire l’objet d’un recours.
+Art. 8b4
+
+Exclusion du centre d’enregistrement
+
+1 Les requérants d’asile et les personnes à protéger qui, par leur comportement, met-
+
+tent en danger d’autres personnes dans le centre d’enregistrement, perturbent la
+tranquillité ou refusent d’obéir aux ordres du personnel, peuvent être exclus du centre d’enregistrement pour une durée maximale de 24 heures.
+2 L’exclusion du centre d’enregistrement fait l’objet d’une décision.
+
+Art. 8c5
+
+Recours contre des mesures
+
+Le Département fédéral de justice et police statue sur les recours formés contre les
+mesures visées aux art. 8a et 8b.
+Art. 9
 
 Contacts
 
 1 Les logements de la Confédération sont équipés de téléphones publics.
-2 Les requérants d’asile et les personnes à protéger sont libres d’entretenir des contacts avec un représentant légal. Ils peuvent à ce titre consulter librement la liste des
+2 Les requérants d’asile et les personnes à protéger sont libres d’entretenir des con-
+
+tacts avec un représentant légal. Ils peuvent à ce titre consulter librement la liste des
 représentants légaux disponible dans les logements de la Confédération.
 3 Les communications des représentants légaux, de même que le courrier postal sont
 
 transmis à leurs destinataires.
+
+3
+4
+5
+
+Introduit par le ch. I de l'O du DFJP du 24 mars 2004 (RO 2004 1655).
+Introduit par le ch. I de l'O du DFJP du 24 mars 2004 (RO 2004 1655).
+Introduit par le ch. I de l'O du DFJP du 24 mars 2004 (RO 2004 1655).
+
+3
+
+142.311.23
 Art. 10
+
+Droit de cité. Etablissement. Séjour
 
 Accès
 
@@ -171,10 +236,4 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2001.
 
-3
-
-142.311.23
-
 4
-
-Droit de cité. Etablissement. Séjour
