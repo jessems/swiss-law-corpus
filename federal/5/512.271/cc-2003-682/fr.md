@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/682"
 title: "Ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV)"
 short: "OSV"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service de vol militaire
 512.271
 
 (OSV)
-du 19 novembre 2003 (Etat le 22 décembre 2003)
+du 19 novembre 2003 (Etat le 21 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 41, al. 3, 42, al. 2, let. b, 54, 55, al. 3, 56, al. 3, 57, 58 et 150, al. 1, de la
@@ -77,15 +77,20 @@ RS 510.30
 1
 
 512.271
-e.
 
 Instruction
+
+e.
 
 les éclaireurs parachutistes:
 1. officiers de carrière avec formation spéciale d’éclaireur parachutiste
 (officiers de carrière éclaireurs parachutistes),
 2. sous-officiers de carrière avec formation spéciale d’éclaireur parachutiste (sous-officiers de carrière éclaireurs parachutistes),
-3. éclaireurs parachutistes de milice.
+3. éclaireurs parachutistes de milice;
+
+f.4
+
+les pilotes de transport civils du Service de transport aérien de la Confédération (STAC);
 
 3 Sont considérés comme opérateurs de drone:
 
@@ -128,24 +133,34 @@ Classification
 1 Les membres de milice du service de vol et de saut en parachute sont classés dans
 
 les catégories suivantes:
-a.
+
+4
 
 2
 
-catégorie A:
-
-1. pilotes militaires de milice qui pilotent des avions de combat et dont il est exigé de hautes performances de vol,
-2. pilotes d’hélicoptère de milice;
+Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5043).
 
 512.271
 
 Service de vol militaire
 
+a.
+
+catégorie A:
+
+1. pilotes militaires de milice qui pilotent des avions de
+combat et dont il est exigé de hautes performances de vol;
+2. pilotes d’hélicoptère de milice;
+3.5pilotes militaires de milice qui exécutent des vols de
+transport;
+
 b.
 
 catégorie B:
 
-1. pilotes militaires de milice qui exécutent des vols de transport ou de pointage ou des tâches spéciales,
+1.6pilotes militaires de milice qui exécutent des vols de
+pointage ou des tâches spéciales;
 2. opérateurs de bord de milice;
 
 c.
@@ -194,9 +209,24 @@ Art. 7
 
 psychique par l’Institut de médecine aéronautique (IMA) sont autorisées à effectuer
 le service de vol, de saut en parachute ou de vol de drone.
-2 Les aptitudes physiques, intellectuelles et psychique sont déterminées la première
+2 Les aptitudes physiques, intellectuelles et psychiques sont déterminées la première
+
 fois lors de l’admission. Les aptitudes physiques sont contrôlées régulièrement par la
 suite et sont attestées par l’IMA dans un certificat médical d’aptitude.
+
+5
+6
+
+Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5043).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5043).
+
+3
+
+512.271
+
+Instruction
 
 Section 5
 Suspension du service de vol militaire et réadmission; libération
@@ -219,17 +249,13 @@ la personnalité;
 c.
 
 lorsque leur fonction n’est plus nécessaire sur le plan militaire;
-3
-
-512.271
-
-Instruction
 
 d.
 
 lorsqu’ils ont reçu un congé pour l’étranger conformément à l’art. 48 de
-l’ordonnance sur les contrôles militaires4 ou lorsque, en cas de séjour à
-l’étranger de moins de six mois, ils ne peuvent pas exécuter les entraînements exigés;
+l’ordonnance du 7 décembre 1998 sur les contrôles militaires7 ou lorsque, en
+cas de séjour à l’étranger de moins de six mois, ils ne peuvent pas exécuter
+les entraînements exigés;
 
 e.
 
@@ -265,16 +291,29 @@ Compétence et réadmission
 
 Le DDPS réglemente les compétences de suspension du service de vol militaire et la
 réadmission.
+
+7
+
+4
+
+RS 511.22
+
+Service de vol militaire
+
 Art. 10
 
+512.271
+
 Libération du service de vol pour les pilotes militaires de carrière
+et les pilotes de transport civils8
 
-1 Les pilotes militaires de carrière sont maintenus dans le service de vol jusqu’à la
+1 Les pilotes militaires de carrière et les pilotes de transport civils sont maintenus
 
-résiliation de leurs rapports de travail.
+dans le service de vol jusqu’à la résiliation de leurs rapports de travail.9
 2 Les pilotes d’avions de combat monoplaces et les premiers pilotes d’avions de
 
-combat biplaces et d’avions-école à réaction quittent le service de vol (avions à réaction) à 55 ans.
+combat biplaces et d’avions-école à réaction quittent le service de vol (avions à
+réaction) à 55 ans.
 3 Dans des cas exceptionnels, le DDPS peut, pour des raisons militaires, relever la
 limite d’âge, en particulier lorsque la fonction de commandement d’un pilote et la
 disponibilité pour l’engagement des Forces aériennes le requièrent.
@@ -291,17 +330,7 @@ du service de vol ou pour réorienter leur carrière.
 2 Les pilotes d’essai d’armasuisse sont maintenus dans le service de vol militaire
 
 jusqu’à la résiliation de leurs rapports de travail.
-4
-
-4
-
-RS 511.22
-
-Service de vol militaire
-
 Art. 12
-
-512.271
 
 Libération du service de vol pour les opérateurs de bord,
 les opérateurs FLIR de carrière et les photographes de bord
@@ -326,7 +355,21 @@ la résiliation de leurs rapports de travail.
 2 Les éclaireurs parachutistes de milice quittent le service de saut en parachute au
 
 plus tard à la fin de l’année civile durant laquelle ils atteignent l’âge de 42 ans.
+
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5043).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5043).
+
+5
+
+512.271
 Art. 14
+
+Instruction
 
 Libération du service de vol pour les opérateurs de drone
 
@@ -344,29 +387,19 @@ de vol militaire
 1 Après leur suspension (art. 8) ou leur libération du service de vol (art. 10 à 14), les
 membres du service de vol militaire peuvent se voir attribuer des fonctions pour
 l’exercice desquelles leurs connaissances et leur expérience sont nécessaires. Les
-officiers subalternes qui sont engagés dans les états-majors après leur libération réglementaire du service d’escadrille peuvent, jusqu’à l’âge de 50 ans, accomplir
+officiers subalternes qui sont engagés dans les états-majors après leur libération
+réglementaire du service d’escadrille peuvent, jusqu’à l’âge de 50 ans, accomplir
 200 jours au plus pour les services d’instruction des formations. Les obligations de
 service des capitaines et des officiers supérieurs sont fixées par l’ordonnance du
-19 novembre 2003 concernant les obligations militaires (OOMi)5.
+19 novembre 2003 concernant les obligations militaires (OOMi)10.
 2 Si les officiers subalternes n’exercent plus l’une des fonctions visée à l’al. 1, leurs
 obligations de service sont réglées par l’OOMi.
 
-5
-
-RS 512.21
-
-5
-
-512.271
-
-Instruction
-
 Section 6
 Utilisation d’aéronefs civils suisses et d’aéronefs étrangers
-Art. 16
+Art. 1611
 Le DDPS réglemente l’utilisation d’aéronefs civils suisses et d’aéronefs étrangers
-lors du service de vol militaire ou d’engagements en faveur d’autres services de la
-Confédération.
+lors du service de vol militaire.
 
 Section 7
 
@@ -383,7 +416,20 @@ service. Ils y ont droit à partir du mois où ils commencent leur service d’i
 2 Les pilotes d’essai d’armasuisse n’ont pas droit à l’indemnité.
 3 Les indemnités sont fixées dans l’appendice.
 
+10
+11
+
+6
+
+RS 512.21
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5043).
+
+Service de vol militaire
+
 Art. 18
+
+512.271
 
 Indemnité en cas de suspension et sa réduction
 
@@ -410,18 +456,9 @@ prévues par la LPers.
 4 L’assurance est facultative pour les membres de carrière du service de vol et de
 
 saut en parachute et les pilotes d’essai d’armasuisse.
+5 Quiconque a droit à l’indemnité prévue à l’art. 17 ou à une allocation spéciale
 
-6
-
-Service de vol militaire
-
-512.271
-
-5 Quiconque a droit à l’indemnité prévue à l’art. 17 ou à une allocation spéciale se-
-
-lon l’art. 48 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération6
-doit payer lui-même les primes d’assurance. Dans les autres cas, la Confédération
-prend les primes d’assurance à sa charge.
+selon l’art. 48 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération12 doit payer lui-même les primes d’assurance. Dans les autres cas, la Confédération prend les primes d’assurance à sa charge.
 
 Section 9
 
@@ -436,15 +473,15 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 9 mai 2003 sur le service de vol militaire (OSV)7 est abrogée.
+L’ordonnance du 9 mai 2003 sur le service de vol militaire (OSV)13 est abrogée.
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-6
-7
+12
+13
 
 RS 172.220.111.3
 [RO 2003 1302]
