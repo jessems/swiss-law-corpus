@@ -4,8 +4,8 @@ sr: "172.222.034.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/456"
 title: "Statuti del 29 agosto 2001 della Cassa pensioni della Confederazione PUBLICA (Statuti di PUBLICA)"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/456/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-456-20011001-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/456/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-456-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Statuti
 della Cassa pensioni della Confederazione PUBLICA
 (Statuti di PUBLICA)
-del 29 agosto 2001 (Stato 18 dicembre 2001)
+del 29 agosto 2001 (Stato 21 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 e 27 della legge federale del 23 giugno 20001
@@ -35,21 +35,21 @@ la procedura in caso di uscita di un datore di lavoro da PUBLICA;
 
 c.
 
-gli altri diritti e doveri dei datori di lavoro ai sensi dell’articolo 3 lettere a, c
-e d della legge sulla CPC.
+gli altri diritti e doveri dei datori di lavoro ai sensi dell’articolo 3 lettere a, c e
+d della legge sulla CPC.
 
-2 Le presenti disposizioni si applicano per analogia agli assicurati facoltativamente
-
-ai sensi dell’articolo 10 dell’ordinanza del 25 aprile 20012 concernente l’assicurazione nel piano di base della Cassa pensioni della Confederazione (OCPC 1).
+2 Le presenti disposizioni si applicano per analogia agli assicurati facoltativamente ai
+sensi dell’articolo 74a dell’ordinanza del 25 aprile 20012 concernente l’assicurazione
+nel piano di base della Cassa pensioni della Confederazione (OCPC 1).3
 
 Sezione 2: Emolumenti amministrativi
 Art. 2
 
 Principio
 
-1 Le prestazioni fornite da PUBLICA sono fatturate ai datori di lavoro e agli assicu-
+1 Le prestazioni fornite da PUBLICA sono fatturate ai datori di lavoro e agli assicurati
 
-rati facoltativamente sotto forma di emolumenti amministrativi.
+facoltativamente sotto forma di emolumenti amministrativi.
 2 Gli emolumenti amministrativi si compongono degli emolumenti riscossi per:
 
 a.
@@ -69,6 +69,9 @@ RU 2001 3058
 RS 172.222.0
 2
 RS 172.222.034.1
+3
+Nuovo testo giusta il n. I dell’O del 24 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5017).
 
 1
 
@@ -77,16 +80,19 @@ RS 172.222.034.1
 Personale federale
 
 3 Gli emolumenti amministrativi di cui al capoverso 2 lettere a e b sono indennizzati
-con una tariffa forfettaria, le prestazioni speciali in base alle spese.
-4 PUBLICA adegua annualmente le tariffe forfettarie applicate alle prestazioni di base e le tariffe orarie applicate alle prestazioni speciali in funzione dell’indice dei salari nominali dell’Ufficio federale di statistica.
 
+con una tariffa forfettaria, le prestazioni speciali in base alle spese.
+4 PUBLICA adegua annualmente le tariffe forfettarie applicate alle prestazioni di base
+
+e le tariffe orarie applicate alle prestazioni speciali in funzione dell’indice dei salari
+nominali dell’Ufficio federale di statistica.
 Art. 3
 
 Prestazioni di base
 
 1 Le prestazioni seguenti sono considerate prestazioni di base:
 
-3
+4
 
 2
 
@@ -100,7 +106,8 @@ il calcolo delle prestazioni secondo il piano di previdenza;
 
 c.
 
-la gestione dei conti individuali degli assicurati attivi e dei pensionati, secondo il piano di previdenza;
+la gestione dei conti individuali degli assicurati attivi e dei pensionati,
+secondo il piano di previdenza;
 
 d.
 
@@ -110,8 +117,9 @@ istruzioni della Commissione della Cassa;
 
 e.
 
-la gestione del conto testimone secondo la legge federale del 25 giugno
-19823 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) e l’allestimento di conteggi con il fondo di garanzia LPP;
+la gestione del conto testimone secondo la legge federale del 25 giugno 19824
+sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP)
+e l’allestimento di conteggi con il fondo di garanzia LPP;
 
 f.
 
@@ -125,10 +133,12 @@ conferme individuali di pensione;
 
 h.
 
-l’elaborazione corrente delle mutazioni annunciate come: ammissioni, uscite, riscatti, casi di previdenza, compresa la dichiarazione dei contributi
+l’elaborazione corrente delle mutazioni annunciate come: ammissioni, uscite,
+riscatti, casi di previdenza, compresa la dichiarazione dei contributi
 all’Amministrazione federale delle contribuzioni e, se del caso, la deduzione
 dell’imposta alla fonte, di interessi ipotecari e dell’assicurazione militare, il
-calcolo e il versamento della prestazione d’uscita da dividere in caso di divorzio e il calcolo e il pagamento del versamento anticipato nell’ambito
+calcolo e il versamento della prestazione d’uscita da dividere in caso di
+divorzio e il calcolo e il pagamento del versamento anticipato nell’ambito
 della promozione della proprietà d’abitazione;
 
 i.
@@ -138,7 +148,8 @@ l’elaborazione delle modifiche del salario e del tasso di occupazione annuncia
 j.
 
 la trattazione delle domande sottoposte nell’ambito della promozione della
-proprietà d’abitazione, compresa la corrispondenza con gli assicurati, l’ufficio del registro fondiario e l’Amministrazione federale delle contribuzioni;
+proprietà d’abitazione, compresa la corrispondenza con gli assicurati, l’ufficio
+del registro fondiario e l’Amministrazione federale delle contribuzioni;
 
 k.
 
@@ -164,8 +175,8 @@ la fatturazione periodica dei contributi per datore di lavoro e per ufficio;
 
 o.
 
-l’allestimento di estratti mensili dei conti dei contributi per datore di lavoro
-o servizio;
+l’allestimento di estratti mensili dei conti dei contributi per datore di lavoro o
+servizio;
 
 p.
 
@@ -187,8 +198,9 @@ c.
 150 franchi per pensionato se solo l’effettivo dei pensionati è assicurato da
 PUBLICA.
 
-3 La tariffa forfettaria è riscossa una sola volta, anche se la persona interessata è assicurata nell’ambito di diversi piani di previdenza.
+3 La tariffa forfettaria è riscossa una sola volta, anche se la persona interessata è
 
+assicurata nell’ambito di diversi piani di previdenza.
 Art. 4
 
 Prestazioni speciali
@@ -197,7 +209,8 @@ Prestazioni speciali
 
 a.
 
-le correzioni di contributi dovute alla comunicazione errata o tardiva dei salari da parte del datore di lavoro;
+le correzioni di contributi dovute alla comunicazione errata o tardiva dei salari
+da parte del datore di lavoro;
 
 b.
 
@@ -250,7 +263,6 @@ altri collaboratori: 100 franchi.
 3
 
 172.222.034.3
-
 Art. 5
 
 Personale federale
@@ -261,16 +273,24 @@ Fatturazione
 
 fine di ogni trimestre.
 2 Le prime tre fatture che si riferiscono agli assicurati attivi sono emesse, sulla base
+
 dell’effettivo degli assicurati attivi al 1° gennaio dell’anno in corso, sotto forma di
 acconti provvisori pagabili a fine marzo, fine giugno e fine settembre. Il conteggio
-finale, allestito al 31 dicembre, è calcolato sulla base dell’effettivo al 1° gennaio a
-cui si sommano tutte le ammissioni dell’anno corrente.
-3 Gli emolumenti amministrativi relativi ai pensionati sono fatturati, sulla base dell’effettivo dei pensionati al 1° gennaio dell’anno in corso, in quattro parti, ovvero a
+finale, allestito al 31 dicembre, è calcolato sulla base dell’effettivo al 1° gennaio a cui
+si sommano tutte le ammissioni dell’anno corrente.
+3 Gli emolumenti amministrativi relativi ai pensionati sono fatturati, sulla base del-
+
+l’effettivo dei pensionati al 1° gennaio dell’anno in corso, in quattro parti, ovvero a
 fine marzo, fine giugno, fine settembre e fine dicembre.
 4 Gli emolumenti amministrativi degli assicurati facoltativamente sono fatturati una
+
 sola volta, al 1° gennaio.
-5 Le spese conformemente all’articolo 4 capoverso 1 lettera g provocate dagli assicurati attivi sono fatturate loro direttamente.
-6 Le fatture sono pagabili entro dieci giorni dalla data di valuta. Se i termini di pagamento non sono rispettati, il debitore è costituito in mora.
+5 Le spese conformemente all’articolo 4 capoverso 1 lettera g provocate dagli assicu-
+
+rati attivi sono fatturate loro direttamente.
+6 Le fatture sono pagabili entro dieci giorni dalla data di valuta. Se i termini di
+
+pagamento non sono rispettati, il debitore è costituito in mora.
 
 Sezione 3: Contributi
 Art. 6
@@ -281,24 +301,27 @@ Pagamento dei contributi
 
 delle prestazioni di assicurazione entro dieci giorni dalla data di valuta.
 2 Le eventuali divergenze devono essere annunciate senza indugio a PUBLICA. Se
+
 del caso le correzioni sono riportate sulla fattura del mese seguente.
-3 Se i termini di pagamento non sono rispettati, il datore di lavoro è costituito in mo-
+3 Se i termini di pagamento non sono rispettati, il datore di lavoro è costituito in mora.
+4 I contributi degli assicurati facoltativamente sono fatturati alla fine di ogni trimestre.
 
-ra.
-4 I contributi degli assicurati facoltativamente sono fatturati alla fine di ogni trimestre. Le fatture sono pagabili entro dieci giorni a contare dalla data di valuta.
-
+Le fatture sono pagabili entro dieci giorni a contare dalla data di valuta.
 Art. 7
 
 Rimborso dei contributi provenienti dai conti dei datori di lavoro
 
-I contributi accumulati sul conto di un datore di lavoro sono destinati alla previdenza professionale. È escluso il rimborso al datore di lavoro di un importo derivante da questo conto. Sono eccettuati i contributi riscossi indebitamente o il rimborso di contributi pagati in anticipo per conto di un assicurato uscito.
+I contributi accumulati sul conto di un datore di lavoro sono destinati alla previdenza
+professionale. È escluso il rimborso al datore di lavoro di un importo derivante da
+questo conto. Sono eccettuati i contributi riscossi indebitamente o il rimborso di
+contributi pagati in anticipo per conto di un assicurato uscito.
 Art. 8
 
 Estratti conto
 
-1 Gli estratti conto ai sensi dell’articolo 3 capoverso 1 lettera o sono considerati ap-
+1 Gli estratti conto ai sensi dell’articolo 3 capoverso 1 lettera o sono considerati
 
-provati se non sono contestati entro 30 giorni dal loro ricevimento.
+approvati se non sono contestati entro 30 giorni dal loro ricevimento.
 2 L’approvazione tacita si applica a tutte le posizioni menzionate sull’estratto conto.
 
 4
@@ -309,10 +332,12 @@ Statuti di PUBLICA
 
 Sezione 4: Uscita di un datore di lavoro
 Art. 9
-1 Il datore di lavoro che lascia PUBLICA deve garantire il trasferimento in una nuo-
+1 Il datore di lavoro che lascia PUBLICA deve garantire il trasferimento in una nuova
 
-va istituzione di previdenza dei pensionati che gli competono.
-2 Eccezionalmente, nell’interesse dei pensionati e d’intesa con PUBLICA, può essere convenuta un’altra soluzione. La Commissione della Cassa è competente.
+istituzione di previdenza dei pensionati che gli competono.
+2 Eccezionalmente, nell’interesse dei pensionati e d’intesa con PUBLICA, può essere
+
+convenuta un’altra soluzione. La Commissione della Cassa è competente.
 
 Sezione 5: Liquidazione parziale
 Art. 10
@@ -322,7 +347,11 @@ Principio
 1 Se un datore di lavoro o una parte importante dell’effettivo del personale di un
 
 datore di lavoro lascia PUBLICA, l’autorità di vigilanza, su domanda della Commissione della Cassa, decide se le condizioni di liquidazione parziale sono adempiute.
-2 La Commissione della Cassa è competente dell’esecuzione della procedura di liquidazione parziale. L’autorità di vigilanza approva il piano di ripartizione.
+2 La
+
+Commissione della Cassa è competente dell’esecuzione della procedura di
+liquidazione parziale. L’autorità di vigilanza approva il piano di ripartizione.
+
 3 In caso di liquidazione parziale nell’ambito di un datore di lavoro che non lascia
 
 PUBLICA, la procedura descritta è applicabile per analogia.
@@ -353,9 +382,10 @@ Calcolo dei fondi liberi
 1 I fondi liberi di PUBLICA corrispondono all’importo ottenuto dopo le deduzioni
 
 enumerate qui di seguito su tutto il patrimonio di PUBLICA, calcolato secondo i
-principi dell’articolo 9 dell’ordinanza del 3 ottobre 19944 sul libero passaggio; queste deduzioni sono:
+principi dell’articolo 9 dell’ordinanza del 3 ottobre 19945 sul libero passaggio; queste
+deduzioni sono:
 
-4
+5
 
 a.
 
@@ -381,8 +411,8 @@ Personale federale
 
 d.
 
-un terzo delle riserve di fluttuazione ai sensi dell’articolo 25 della legge
-sulla CPC;
+un terzo delle riserve di fluttuazione ai sensi dell’articolo 25 della legge sulla
+CPC;
 
 e.
 
@@ -395,37 +425,45 @@ Art. 12
 
 Diritti sui fondi liberi
 
-1 Un’affiliazione a PUBLICA di almeno dieci anni pieni dà diritto al datore di la-
+1 Un’affiliazione a PUBLICA di almeno dieci anni pieni dà diritto al datore di lavoro
 
-voro uscente per motivi di liquidazione parziale a una parte dei fondi liberi corrispondente alla chiave di ripartizione di cui all’articolo 11 capoverso 2.
-2 Per una durata di affiliazione di meno di dieci anni, i diritti secondo il capoverso 1
-si riducono di un decimo per anno mancante, pieno o incompleto.
+uscente per motivi di liquidazione parziale a una parte dei fondi liberi corrispondente
+alla chiave di ripartizione di cui all’articolo 11 capoverso 2.
+2 Per una durata di affiliazione di meno di dieci anni, i diritti secondo il capoverso 1 si
+riducono di un decimo per anno mancante, pieno o incompleto.
 3 Su domanda della Commissione della Cassa e dopo aver preso conoscenza del
+
 rapporto dell’esperto in materia di previdenza professionale, l’autorità di vigilanza
 decide se è opportuno rinunciare, per esiguità, al versamento di una parte dei fondi
 liberi.
 4 L’eventuale scoperto tecnico di un datore di lavoro uscente può essere dedotto dal
-diritto calcolato, tuttavia nel limite ammesso dall’articolo 23 capoverso 3 della legge
-del 17 dicembre 19935 sul libero passaggio.
-5 In assenza di decisione contraria della Commissione della Cassa, i calcoli sono effettuati sulla base del conto annuale dell’esercizio precedente.
 
+diritto calcolato, tuttavia nel limite ammesso dall’articolo 23 capoverso 3 della legge
+del 17 dicembre 19936 sul libero passaggio.
+5 In assenza di decisione contraria della Commissione della Cassa, i calcoli sono
+
+effettuati sulla base del conto annuale dell’esercizio precedente.
 Art. 13
 
 Procedura in caso di modifica dello statuto di un datore di lavoro
 
-1 Se un datore di lavoro ai sensi dell’articolo 3 lettera a della legge sulla CPC modi-
+1 Se un datore di lavoro ai sensi dell’articolo 3 lettera a della legge sulla CPC modifica
 
-fica il suo statuto e diventa datore di lavoro ai sensi dell’articolo 3 lettere c o d di
-tale legge, la riserva matematica vincolata e una parte proporzionale delle riserve e
-degli accantonamenti specifici eventuali sono trasferite, alla data del cambiamento di
+il suo statuto e diventa datore di lavoro ai sensi dell’articolo 3 lettere c o d di tale
+legge, la riserva matematica vincolata e una parte proporzionale delle riserve e degli
+accantonamenti specifici eventuali sono trasferite, alla data del cambiamento di
 statuto, dalla cassa di previdenza attuale alla nuova istituzione.
-2 Questo cambiamento di statuto non dà diritto a una parte di tutte le riserve o di
-tutti i fondi liberi di PUBLICA.
-3 Se un datore di lavoro ai sensi dell’articolo 3 lettere c o d della legge sulla CPC
-modifica il suo statuto e diventa datore di lavoro ai sensi dell’articolo 3 lettera a di
-tale legge, le conseguenze di questo cambiamento di statuto sono regolate di reciproca intesa tra la Commissione della Cassa e il datore di lavoro interessato. I capoversi 1 e 2 sono applicabili per analogia.
+2 Questo cambiamento di statuto non dà diritto a una parte di tutte le riserve o di tutti i
 
-5
+fondi liberi di PUBLICA.
+3 Se un datore di lavoro ai sensi dell’articolo 3 lettere c o d della legge sulla CPC
+
+modifica il suo statuto e diventa datore di lavoro ai sensi dell’articolo 3 lettera a di tale
+legge, le conseguenze di questo cambiamento di statuto sono regolate di reciproca
+intesa tra la Commissione della Cassa e il datore di lavoro interessato. I capoversi 1 e
+2 sono applicabili per analogia.
+
+6
 
 6
 
@@ -442,16 +480,16 @@ Obbligo d’informare
 
 1 Un numero sufficiente di copie delle disposizioni legali concernenti PUBLICA
 
-(legge sulla CPC e disposizioni di esecuzione) è consegnato in forma stampata a
-ogni datore di lavoro e al suo servizio del personale. Copie supplementari saranno
-distribuite a pagamento.
-2 I datori di lavoro provvedono a trasmettere al loro personale assicurato attivo tutte
-
-le informazioni importanti relative al diritto in materia di previdenza. I datori di lavoro si impegnano nei confronti di PUBLICA a mettere a disposizione personale
-adeguatamente formato.
+(legge sulla CPC e disposizioni di esecuzione) è consegnato in forma stampata a ogni
+datore di lavoro e al suo servizio del personale. Copie supplementari saranno distribuite a pagamento.
+2 I datori di lavoro provvedono a trasmettere al loro personale assicurato attivo tutte le
+informazioni importanti relative al diritto in materia di previdenza. I datori di lavoro si
+impegnano nei confronti di PUBLICA a mettere a disposizione personale adeguatamente formato.
 3 I datori di lavoro hanno l’obbligo di trasmettere immediatamente e integralmente
+
 tutte le informazioni ricevute da PUBLICA all’attenzione degli assicurati attivi.
 4 La responsabilità di PUBLICA riguarda solo i documenti e le informazioni da essa
+
 allestiti e consegnati.
 5 La trasmissione di informazioni ai pensionati e agli assicurati facoltativamente è
 
@@ -466,22 +504,24 @@ della previdenza professionale e concernente gli assicurati e i pensionati, ha l
 mediante trasmissione elettronica. Tutti i dati trasmessi dai datori di lavoro devono
 essere consegnati conformemente alla descrizione tecnica di PUBLICA.
 2 In collaborazione con i datori di lavoro, PUBLICA definisce nel corso dell’anno il
+
 piano di produzione dell’anno seguente. Per garantire un corretto svolgimento
 dell’elaborazione mensile delle interfacce, PUBLICA e i datori di lavoro si impegnano a designare le persone di contatto responsabili.
-3 PUBLICA e i datori di lavoro hanno l’obbligo di annunciare, con un preavviso di
+3 PUBLICA e i datori di lavoro hanno l’obbligo di annunciare, con un preavviso di tre
 
-tre mesi, tutte le modifiche organizzative concernenti le interfacce; un preavviso di
-sei mesi è richiesto per nuove interfacce. In ogni caso è fatto salvo il parere di
-PUBLICA per quanto concerne la definizione tecnica delle interfacce.
+mesi, tutte le modifiche organizzative concernenti le interfacce; un preavviso di sei
+mesi è richiesto per nuove interfacce. In ogni caso è fatto salvo il parere di PUBLICA
+per quanto concerne la definizione tecnica delle interfacce.
 Art. 16
 
 Obbligo di annuncio
 
-1 I datori di lavoro il cui personale è assicurato da PUBLICA hanno l’obbligo di an-
+1 I datori di lavoro il cui personale è assicurato da PUBLICA hanno l’obbligo di
 
-nunciare a quest’ultima ogni modifica concernente il loro effettivo (ammissioni e
+annunciare a quest’ultima ogni modifica concernente il loro effettivo (ammissioni e
 uscite, decessi, cambiamenti di nome, di stato civile) e ogni altra modifica che incide
-o potrebbe incidere sulle condizioni di assicurazione (per es. casi d’invalidità). Queste informazioni devono essere trasmesse immediatamente dopo averne preso conoscenza, completamente e gratuitamente, nel formato definito e sul supporto elettronico stabilito da PUBLICA.
+o potrebbe incidere sulle condizioni di assicurazione (per es. casi d’invalidità). Queste
+informazioni devono essere trasmesse immediatamente dopo averne preso conoscenza, completamente e gratuitamente, nel formato definito e sul supporto elettronico stabilito da PUBLICA.
 
 7
 
@@ -490,13 +530,14 @@ o potrebbe incidere sulle condizioni di assicurazione (per es. casi d’invalidi
 Personale federale
 
 2 I datori di lavoro rispondono dei danni causati a PUBLICA in caso d’informazione
-errata o tardiva, rimborsando le spese supplementari che ne derivano. Questa clausola è applicabile in particolare per le mutazioni con data di valuta retroattiva.
+errata o tardiva, rimborsando le spese supplementari che ne derivano. Questa clausola
+è applicabile in particolare per le mutazioni con data di valuta retroattiva.
 
 Sezione 7: Altre disposizioni
 Art. 17
 
 Prestazioni in caso di licenziamento senza colpa
-(art. 31 OCPC 16; art. 25 OCPC 27)
+(art. 31 OCPC 17; art. 25 OCPC 28)
 
 Il datore di lavoro che chiede prestazioni di vecchiaia anticipate per un assicurato il
 cui rapporto di lavoro è disdetto senza colpa di quest’ultimo (art. 31 OCPC 1, art. 25
@@ -505,15 +546,15 @@ diritto alla prestazione.
 Art. 18
 
 Rinuncia alla restituzione
-(art. 64 cpv. 2 OCPC 18; art. 58 cpv. 2 OCPC 29)
+(art. 64 cpv. 2 OCPC 19; art. 58 cpv. 2 OCPC 210)
 
 1 PUBLICA rinuncia alla restituzione di prestazioni (art. 64 cpv. 2 OCPC 1 e art. 58
-cpv. 2 OCPC 2) se le spese riconosciute dalla legge federale del 19 marzo 196510
-sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e
-l’invalidità sono superiori al reddito determinante per il versamento di prestazioni
-complementari. In caso d’invalidità parziale è preso in considerazione solo il reddito
-effettivamente conseguito.
+
+cpv. 2 OCPC 2) se le spese riconosciute dalla legge federale del 19 marzo 196511 sulle
+prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità
+sono superiori al reddito determinante per il versamento di prestazioni complementari. In caso d’invalidità parziale è preso in considerazione solo il reddito effettivamente conseguito.
 2 PUBLICA rinuncia inoltre alla restituzione se le spese risultanti non sono in un
+
 rapporto ragionevole con l’importo interessato.
 3 La Commissione della Cassa decide se sia opportuno rinunciare a una restituzione.
 
@@ -526,19 +567,21 @@ Riserva dei contributi dei datori di lavoro
 per finanziare prestazioni straordinarie destinate a scopi specifici. Il datore di lavoro,
 d’intesa con PUBLICA, stabilisce il regolamento necessario per l’utilizzazione di
 questi fondi ai fini della previdenza.
-2 La Commissione della Cassa decide in merito all’eventuale pagamento di un interesse su questa riserva.
+2 La Commissione della Cassa decide in merito all’eventuale pagamento di un inte-
 
-6
+resse su questa riserva.
+
 7
 8
 9
 10
+11
 
 8
 
 RS 172.222.034.1
 O del 25 apr. 2001 concernente l’assicurazione nel piano complementare della Cassa
-pensioni della Confederazione (OCPC 2), RS 172.222.034.2
+pensioni della Confederazione, OCPC 2 (RS 172.222.034.2).
 RS 172.222.034.1
 RS 172.222.034.2
 RS 831.30
@@ -551,7 +594,10 @@ Art. 20
 
 Basi attuariali
 
-PUBLICA stabilisce le sue basi attuariali fondandosi sulle sue osservazioni statistiche e presenta una proposta alla Commissione della Cassa, all’attenzione del Consiglio federale, per la determinazione del tasso d’interesse tecnico. Queste basi attuariali sono applicabili a tutte le obbligazioni nei confronti di assicurati attivi e di pensionati.
+PUBLICA stabilisce le sue basi attuariali fondandosi sulle sue osservazioni statistiche
+e presenta una proposta alla Commissione della Cassa, all’attenzione del Consiglio
+federale, per la determinazione del tasso d’interesse tecnico. Queste basi attuariali
+sono applicabili a tutte le obbligazioni nei confronti di assicurati attivi e di pensionati.
 
 Sezione 8: Disposizioni finali
 Art. 21
