@@ -4,22 +4,22 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen)"
 lang: "de"
-version: "2003-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20031129/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20031129-de-xml.xml"
+version: "2004-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20041028/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20041028-de-xml.xml"
 format: "akn"
 ---
+
+Übersetzung
 
 0.747.363.321
 
 AS**1977** 1084; BBl**1975** I 929
 
-Übersetzung
-
 Übereinkommen <br>über die internationalen Regeln zur Verhütung <br>von Zusammenstössen auf See von 1972
 
 Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
 
-(Stand am 29. November 2003)
+(Stand am 28. Oktober 2004)
 
 Die vertragsschliessenden Parteien dieses Übereinkommens
 
@@ -1001,45 +1001,59 @@ Anhang IV
 - a) ein Stück orangefarbenes Segeltuch mit einem schwarzen Quadrat oder einem Kreis oder einem anderen entsprechenden Zeichen (zur Erkennung aus der Luft);
 - b) ein Seewasserfärber.
 
-Geltungsbereich des Übereinkommens am 1. Oktober 1991
+Geltungsbereich des Übereinkommens am 28. Oktober 2004
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerkl. (N)<br>Unterzeichnung ohne Ratifikationsvorb.(U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 19. Februar | 1987 B | 19. Februar | 1987 |
+| Albanien | 15. April | 2004 B | 15. April | 2004 |
 | Algerien | 4. Oktober | 1976 B | 15. Juli | 1977 |
+| Angola | 3. Oktober | 1991 B | 3. Oktober | 1991 |
 | Antigua und Barbuda | 29. Januar | 1988 B | 29. Januar | 1988 |
-| Argentinien | 11. Mai | 1977 B | 15. Juli | 1977 |
+| Äquatorialguinea | 24. April | 1996 B | 24. April | 1996 |
+| Argentinien<sup>**</sup> | 11. Mai | 1977 B | 15. Juli | 1977 |
+| Aserbaidschan | 1. Juli | 1997 B | 1. Juli | 1997 |
 | Äthiopien | 18. Juli | 1985 B | 18. Juli | 1985 |
 | Australien | 29. Februar | 1980 B | 29. Februar | 1980 |
 | Bahamas | 22. Juli | 1976 B | 15. Juli | 1977 |
 | Bahrain | 21. Oktober | 1985 B | 21. Oktober | 1985 |
 | Bangladesch | 10. Mai | 1978 B | 10. Mai | 1978 |
-| Barbados | 12. Januar | 1983B | 12. Januar | 1983 |
+| Barbados | 12. Januar | 1983 B | 12. Januar | 1983 |
+| Belarus | 7. Januar | 1994 B | 7. Januar | 1994 |
 | Belgien | 22. Dezember | 1975 | 15. Juli | 1977 |
 | Belize | 9. April | 1991 B | 9. April | 1991 |
 | Benin | 1. November | 1985 B | 1. November | 1985 |
+| Bolivien | 4. Juni | 1999 B | 4. Juni | 1999 |
 | Brasilien | 26. November | 1974 | 15. Juli | 1977 |
 | Brunei | 5. Februar | 1987 B | 5. Februar | 1987 |
 | Bulgarien | 29. April | 1975 | 15. Juli | 1977 |
 | Chile | 2. August | 1977 B | 2. August | 1977 |
-| China | 7. Januar | 1980 B | 7. Januar | 1980 |
-| Côte d’Ivoire | 5. Oktober | 1987 B | 5. Oktober | 1987 |
+| China<sup>*</sup> | 7. Januar | 1980 B | 7. Januar | 1980 |
+| [tab]Hongkong <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
+| [tab]Macau <sup>b</sup> | 11. Dezember | 1999 | 20. Dezember | 1999 |
+| Cook-Inseln | 21. Dezember | 2001 B | 21. Dezember | 2001 |
+| Côte d'Ivoire | 5. Oktober | 1987 B | 5. Oktober | 1987 |
 | Dänemark | 24. Januar | 1974 | 15. Juli | 1977 |
 | Deutschland | 14. Juli | 1976 | 15. Juli | 1977 |
-| Dschibuti | 1. März | 1984 B | 1. März | 1984 |
+| Dominica | 21. Juni | 2000 B | 21. Juni | 2000 |
 | Dominikanische Republik | 15. März | 1978 B | 15. März | 1978 |
-| Ekuador | 8. Dezember | 1977 B | 8. Dezember | 1977 |
+| Dschibuti | 1. März | 1984 B | 1. März | 1984 |
+| Ecuador | 8. Dezember | 1977 B | 8. Dezember | 1977 |
+| El Salvador | 17. Juni | 1997 B | 17. Juni | 1997 |
+| Eritrea | 22. April | 1996 B | 22. April | 1996 |
+| Estland | 16. Dezember | 1991 B | 16. Dezember | 1991 |
 | Fidschi | 4. März | 1983 B | 4. März | 1983 |
 | Finnland | 16. Februar | 1977 | 15. Juli | 1977 |
 | Frankreich | 10. Mai | 1974 | 15. Juli | 1977 |
 | Gabun | 21. Januar | 1982 B | 21. Januar | 1982 |
+| Gambia | 1. November | 1991 B | 1. November | 1991 |
+| Georgien | 19. April | 1994 B | 19. April | 1994 |
 | Ghana | 7. Dezember | 1973 | 15. Juli | 1977 |
+| Grenada | 28. Juni | 2004 B | 28. Juni | 2004 |
 | Griechenland | 17. Dezember | 1974 | 15. Juli | 1977 |
-| Grossbritannien | 28. Juni | 1974 | 15. Juli | 1977 |
-| Hongkong | 30. Oktober | 1974 B | 15. Julio | 1977 |
-| Jersey, Guernsey, Insel Man | 15. Juli | 1977 B | 15. Juli | 1977 |
-| Bermuda, britische<br> Jungfern-Inseln, Kaiman-<br> Inseln, Falkland-Inseln und<br> zugehörige Gebiete,<br> Gibraltar, Gilbert-Inseln,<br> Montserrat, Pitcairn-Inseln,<br> St. Helena und zugehörige<br> Gebiete, Turks- und<br> Caicos-Inseln | 8. August | 1977 B | 15. Juli | 1977 |
+| Guatemala | 15. Dezember | 1993 B | 15. Dezember | 1993 |
 | Guinea | 19. Januar | 1981 B | 19. Januar | 1981 |
+| Guyana | 10. Dezember | 1997 B | 10. Dezember | 1997 |
 | Honduras | 24. September | 1985 B | 24. September | 1985 |
 | Indien | 30. Mai | 1973 U | 15. Juli | 1977 |
 | Indonesien | 13. November | 1979 | 13. November | 1979 |
@@ -1050,87 +1064,126 @@ Geltungsbereich des Übereinkommens am 1. Oktober 1991
 | Italien | 11. Januar | 1979 | 11. Januar | 1979 |
 | Jamaika | 30. März | 1979 B | 30. März | 1979 |
 | Japan | 21. Juni | 1977 B | 15. Juli | 1977 |
-| Jemen (Sanaa) | 6. März | 1979 B | 6. März | 1979 |
-| Jugoslawien | 23. März | 1976 B | 15. Juli | 1977 |
+| Jemen | 6. März | 1979 B | 6. März | 1979 |
+| Jordanien | 5. Oktober | 2000 B | 5. Oktober | 2000 |
+| Kambodscha | 28. November | 1994 | 28. November | 1994 |
 | Kamerun | 14. Mai | 1984 B | 14. Mai | 1984 |
-| Kanada* | 7. März | 1975 B | 15. Juli | 1977 |
-| Kapverden | 28. April | 1977 B | 15. Juli | 1977 |
+| Kanada<sup>*</sup> | 7. März | 1975 B | 15. Juli | 1977 |
+| Kap Verde | 28. April | 1977 B | 15. Juli | 1977 |
+| Kasachstan | 7. März | 1994 B | 7. März | 1994 |
 | Katar | 31. Januar | 1980 B | 31. Januar | 1980 |
+| Kenia | 15. Dezember | 1992 B | 15. Dezember | 1992 |
 | Kolumbien | 27. Juli | 1981 B | 27. Juli | 1981 |
+| Komoren | 22. November | 2000 B | 22. November | 2000 |
+| Kongo (Brazzaville) | 7. Januar | 1993 B | 7. Januar | 1993 |
+| Kongo (Kinshasa) | 10. Februar | 1977 B | 15. Juli | 1977 |
 | Korea (Nord-) | 1. Mai | 1985 B | 1. Mai | 1985 |
 | Korea (Süd-) | 29. Juli | 1977 | 29. Juli | 1977 |
+| Kroatien | 27. Juli | 1992 N | 8. Oktober | 1991 |
 | Kuba | 7. November | 1983 B | 7. November | 1983 |
 | Kuwait | 4. Juni | 1979 | 4. Juni | 1979 |
+| Lettland | 20. Mai | 1992 B | 20. Mai | 1992 |
 | Liberia | 28. Dezember | 1973 B | 15. Juli | 1977 |
+| Litauen | 4. Dezember | 1991 B | 4. Dezember | 1991 |
 | Luxemburg | 14. Februar | 1991 B | 14. Februar | 1991 |
 | Malaysia | 23. Dezember | 1980 B | 23. Dezember | 1980 |
 | Malediven | 14. Januar | 1981 B | 14. Januar | 1981 |
 | Malta | 20. März | 1989 B | 20. März | 1989 |
 | Marokko | 27. April | 1977 B | 15. Juli | 1977 |
-| Marshall-Inseln | 26. April | 1988 B | 26. April | 1988 |
+| Marshallinseln | 26. April | 1988 B | 26. April | 1988 |
+| Mauretanien | 17. November | 1995 B | 17. November | 1995 |
 | Mauritius | 26. Mai | 1989 B | 26. Mai | 1989 |
 | Mexiko | 8. April | 1976 B | 15. Juli | 1977 |
 | Monaco | 18. Januar | 1977 B | 15. Juli | 1977 |
+| Mongolei | 26. Juni | 2002 B | 26. Juni | 2002 |
+| Mosambik | 30. Oktober | 1991 B | 30. Oktober | 1991 |
 | Myanmar | 11. November | 1987 B | 11. November | 1987 |
+| Namibia | 27. November | 2000 B | 27. November | 2000 |
 | Neuseeland | 26. November | 1976 | 15. Juli | 1977 |
+| Nicaragua | 2. Dezember | 1999 B | 2. Dezember | 1999 |
 | Niederlande | 4. Februar | 1976 B | 15. Juli | 1977 |
+| [tab]Aruba | 24. Dezember | 1995 | 1. Januar | 1986 |
 | [tab]Niederländische Antillen | 24. Mai | 1984 B | 1. Juli | 1984 |
 | Nigeria | 17. Januar | 1974 B | 15. Juli | 1977 |
 | Norwegen | 13. August | 1974 | 15. Juli | 1977 |
 | Oman | 25. April | 1985 B | 25. April | 1985 |
 | Österreich | 8. Juni | 1977 B | 15. Juli | 1977 |
 | Pakistan | 14. Dezember | 1977 B | 14. Dezember | 1977 |
-| Panama | 14. März | 1979 B | 14. März | 1979 |
+| Panama <sup>c</sup> | 14. März | 1979 B | 14. März | 1979 |
 | Papua-Neuguinea | 18. Mai | 1976 B | 15. Juli | 1977 |
 | Peru | 9. Januar | 1980 B | 9. Januar | 1980 |
 | Polen | 14. Dezember | 1976 | 15. Juli | 1977 |
-| Portugal | 17. Oktober | 1978 | 17. Oktober | 1978 |
+| Portugal<sup>*</sup> | 17. Oktober | 1978 | 17. Oktober | 1978 |
 | Rumänien | 27. März | 1975 B | 15. Juli | 1977 |
 | Russland | 9. November | 1973 B | 15. Juli | 1977 |
-| Salomon-Inseln | 12. März | 1982 N | 7. Juli | 1978 |
+| St. Vincent und die Grenadinen | 28. Oktober | 1983 B | 28. Oktober | 1983 |
+| St. Kitts und Nevis | 11. Juni | 2004 B | 11. Juni | 2004 |
+| St. Lucia | 20. Mai | 2004 B | 20. Mai | 2004 |
+| Salomoninseln | 12. März | 1982 N | 7. Juli | 1978 |
 | Samoa | 23. Oktober | 1979 B | 23. Oktober | 1979 |
-| St.Vincent und Grenadinen | 28. Oktober | 1983 B | 28. Oktober | 1983 |
+| São Tomé und Príncipe | 29. Oktober | 1998 B | 29. Oktober | 1998 |
 | Saudi-Arabien | 3. Juli | 1978 B | 3. Juli | 1978 |
 | Schweden | 28. April | 1975 | 15. Juli | 1977 |
 | Schweiz | 30. Dezember | 1975 | 15. Juli | 1977 |
 | Senegal | 27. Oktober | 1978 B | 27. Oktober | 1978 |
-| Seschellen | 22. August | 1988 B | 22. August | 1988 |
+| Serbien und Montenegro | 23. März | 1976 B | 15. Juli | 1977 |
+| Seychellen | 22. August | 1988 B | 22. August | 1988 |
+| Sierra Leone | 26. Juli | 2001 B | 26. Juli | 2001 |
 | Singapur | 29. April | 1977 B | 15. Juli | 1977 |
+| Slowakei | 30. Januar | 1995 N | 1. Januar | 1993 |
+| Slowenien | 12. November | 1992 N | 25. Juni | 1991 |
 | Spanien | 31. Mai | 1974 B | 15. Juli | 1977 |
 | Sri Lanka | 4. Januar | 1978 B | 4. Januar | 1978 |
 | Südafrika | 20. Dezember | 1976 B | 15. Juli | 1977 |
+| Sudan | 11. März | 2003 | 11. März | 2003 |
 | Syrien | 16. Februar | 1976 B | 15. Juli | 1977 |
 | Thailand | 6. August | 1979 B | 6. August | 1979 |
 | Togo | 19. Juli | 1989 B | 19. Juli | 1989 |
 | Tonga | 12. April | 1977 B | 15. Juli | 1977 |
 | Trinidad und Tobago | 15. Februar | 1979 B | 15. Februar | 1979 |
-| Tschechoslowakei | 7. April | 1977 B | 15. Juli | 1977 |
+| Tschechische Republik | 19. Oktober | 1993 N | 1. Januar | 1993 |
 | Tunesien | 1. Februar | 1978 B | 1. Februar | 1978 |
 | Türkei | 16. Mai | 1980 B | 16. Mai | 1980 |
 | Tuvalu | 22. August | 1985 N | 1. Oktober | 1978 |
+| Ukraine | 5. März | 1993 B | 5. März | 1993 |
 | Ungarn | 15. Dezember | 1976 B | 15. Juli | 1977 |
 | Uruguay | 15. August | 1979 B | 15. August | 1979 |
 | Vanuatu | 28. Juli | 1982 B | 28. Juli | 1982 |
 | Venezuela | 3. August | 1983 B | 3. August | 1983 |
 | Vereinigte Arabische Emirate | 15. Dezember | 1983 B | 15. Dezember | 1983 |
-| Vereinigte Staaten von Amerika | 23. November | 1976 | 15. Juli | 1977 |
-| Puerto Rico, Guam, Kanal-<br> zone, amerikanische Jung-<br> fern-Inseln, amerikanisch<br> Samoa, Pazifik-Inseln unter<br> amerikanischer Verwaltung,<br> Inseln Midway, Wake,<br> Johnston und Palmyra,<br> Kingman-Riff, Inseln<br> Howland, Baker, Jarvis<br> und Navassa | 1. April | 1977 B | 15. Juli | 1977 |
+| Vereinigte Staaten <sup>d</sup> | 23. November | 1976 | 15. Juli | 1977 |
+| [tab]Amerikanisch-Samoa | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Amerikanische <br>Jungferninseln | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Guam | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Howlandinsel, Baker, <br>Jarvis und Navassa | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Kanalzone von Panama | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Kingmanriff | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Palmyra | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Pazifik-Inseln unter <br>amerikanischer <br>Verwaltung | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Puerto Rico | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Wake, Midway, Johnston-Inseln | 1. April | 1977 B | 15. Juli | 1977 |
+| Vereinigtes Königreich<sup>*</sup> <sup>**</sup> <sup>d</sup> | 28. Juni | 1974 | 15. Juli | 1977 |
+| [tab]Bermudas | 8. August | 1977 B | 15. Juli | 1977 |
+| [tab]Britische Jungferninseln | 8. August | 1977 B | 15. Juli | 1977 |
+| [tab]Falkland-Inseln und <br>abhängige Gebiete (Südgeorgien und Südliche Sandwich-Inseln) | 8. August | 1977 B | 15. Juli | 1977 |
+| [tab]Gibraltar | 8. August | 1977 B | 15. Juli | 1977 |
+| [tab]Guernsey | 15. Juli | 1977 B | 15. Juli | 1977 |
+| [tab]Insel Man | 15. Juli | 1977 B | 15. Juli | 1977 |
+| [tab]Jersey | 15. Juli | 1977 B | 15. Juli | 1977 |
+| [tab]Kaimaninseln | 8. August | 1977 B | 15. Juli | 1977 |
+| [tab]Montserrat | 8. August | 1977 B | 15. Juli | 1977 |
+| [tab]Pitcairn-Inseln (Ducie, Oeno, Henderson und Pitcairn) | 8. August | 1977 B | 15. Juli | 1977 |
+| [tab]St. Helena und Nebengebiete (Ascension und Tristan da Cunha) | 8. August | 1977 B | 15. Juli | 1977 |
+| [tab]Turks- und Caicosinseln | 8. August | 1977 B | 15. Juli | 1977 |
 | Vietnam | 18. Dezember | 1990 B | 18. Dezember | 1990 |
-| Zaire | 10. Februar | 1977 B | 15. Juli | 1977 |
 | Zypern | 4. November | 1980 B | 4. November | 1980 |
-
-| * Vorbehalte und Erklärungen siehe hiernach. |
-|---|
-
-Vorbehalte und Erklärungen
-
-Kanada
-
-Die kanadische Regierung ist der Ansicht, dass die Bestimmungen der Regel 10 mit dem Titel «Verkehrstrennungsgebiete» die obligatorische Benützung der festgelegten Dispositive nicht vorsieht. Sie ist der Auffassung, dass die obligatorische Regelung des Seeverkehrs unerlässlich ist, um Zusammenstösse zwischen Schiffen und daraus entstehende Schäden zu vermeiden.
-
-Die kanadische Regierung bemerkt, dass es keine Ausnahmen zu den Buchstaben b), c) und h) der Regel 10 gibt, weder für die Schiffe, die mit Netzen, Leinen, Schleppnetzen, Schleppangeln oder anderen Geräten dem Fischfang obliegen, noch für die Schiffe, die mit besonderen Arbeiten wie Aufnehmen oder Auslegen von Unterwasserkabeln, Seezeichen, Rohrleitungen oder mit Bergungsarbeiten beschäftigt sind, und dass die in Buchstabe e) von Regel 10 vorgesehenen Ausnahmen nicht allgemein genug gehalten sind, um den Fall von Schiffen zu decken, die mit besonderen Arbeiten beschäftigt sind. Die kanadische Regierung ist der Ansicht, dass die praktische Anwendung der Regel 10 auf Schwierigkeiten stossen wird, wenn nicht realistische Ausnahmen vorgesehen werden für Fischerboote und Schiffe, die mit besonderen Arbeiten beschäftigt sind.
-
-Die kanadische Regierung ist daher nicht der Auffassung, dass es ihr untersagt ist, die obligatorische Benützung von Verkehrstrennungsgebieten anzuordnen oder Ausnahmen zu den Buchstaben b), c), e), h) der Regel 10 vorzusehen.
+| <sup>*</sup> | Vorbehalte und Erklärungen. |  |  |  |
+| <sup>**</sup> | Einwendungen. |  |  |  |
+|  | Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrts-organisation (OMI): http://www.imo.org/Conventions/mainframe.asp?topic_id=248 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
+| <sup>a</sup> | Vom 15. Juli 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
+| <sup>b</sup> | Vom 22. März 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 11. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |
+| <sup>c</sup> | Der im Jahre 1977 zwischen den Vereinigten Staaten von Amerika und Panama<br>vereinbarte schrittweise Rückgabeprozess der Kanalzone an Panama wurde am<br>31. Dez. 1999 abgeschlossen. Ab diesem Datum übt Panama die vollständige <br>Hoheitsgewalt über die Kanalzone und den Kanal aus. |  |  |  |
+| <sup>d</sup> | Ausdehnung des Geltungsbereiches gemäss Art. III des Übereink. |  |  |  |
 
 [^1]: Art. 1 Bst. A des BB vom 24. Sept. 1975 (AS 1977 1074)
 [^2]: [AS 1965 695]
@@ -1138,12 +1191,12 @@ Die kanadische Regierung ist daher nicht der Auffassung, dass es ihr untersagt i
 [^4]: SR 0.120
 [^5]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^6]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
-[^7]: Fassung gemäss Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^7]: Fassung gemäss Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^8]: Fassung von Satz 2 geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^9]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^10]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
-[^11]: Eingefügt durch Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
-[^12]: Fassung gemäss Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^11]: Eingefügt durch Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^12]: Fassung gemäss Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^13]: Eingefügt am 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
 [^14]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
 [^15]: Geänderte Fassung vom 19. Nov. 1987; in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
@@ -1152,9 +1205,9 @@ Die kanadische Regierung ist daher nicht der Auffassung, dass es ihr untersagt i
 [^18]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^19]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^20]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^21]: Eingefügt durch Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^21]: Eingefügt durch Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^22]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^23]: Eingefügt durch Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^23]: Eingefügt durch Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^24]: Ursprünglich Bst. c. Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^25]: Ausdruck eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^26]: Wort gestrichen am 19. Nov. 1981, mit Wirkung für die Schweiz seit 1. Juni 1983 (AS 1983 876).
@@ -1179,15 +1232,15 @@ Die kanadische Regierung ist daher nicht der Auffassung, dass es ihr untersagt i
 [^45]: Wörter gestrichen am 19. Nov. 1981, mit Wirkung für die Schweiz seit 1. Juni 1983 (AS 1983 876)
 [^46]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^47]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^48]: Fassung gemäss Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
-[^49]: Fassung gemäss Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^48]: Fassung gemäss Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^49]: Fassung gemäss Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^50]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^51]: Ursprünglich Bst. d.
 [^52]: Ursprünglich Bst. e.
 [^53]: Ursprünglich Bst. f.
 [^54]: Ursprünglich Bst. g.
 [^55]: Verweis geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^56]: Eingefügt durch Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^56]: Eingefügt durch Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^57]: Ursprünglich Bst. h dann i.
 [^58]: Ursprünglich Bst. i dann j.
 [^59]: Verweis geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
