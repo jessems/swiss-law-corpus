@@ -4,8 +4,8 @@ sr: "531.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/950_950_950"
 title: "Ordinanza del 6 luglio 1983 sull'organizzazione dell'approvvigionamento economico del Paese"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/950_950_950/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-950_950_950-20010701-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/950_950_950/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-950_950_950-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dell’approvvigionamento economico del Paese
 
 531.11
 
-del 6 luglio 1983 (Stato 5 giugno 2001)
+del 6 luglio 1983 (Stato 2 luglio 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 52 a 55 della legge dell’8 ottobre 19821
@@ -23,16 +23,18 @@ sull’approvvigionamento del Paese (LAP),
 ordina:
 
 Sezione 1: Organizzazione
-Art. 1
+Art. 12
 
 Principio
 
-L’organizzazione e i compiti dell’approvvigionamento economico del Paese s’improntano alle diverse situazioni di minaccia e alle esigenze del sistema di milizia.
+L’organizzazione e i compiti dell’approvvigionamento economico del Paese si basano sulle diverse situazioni che minacciano l’approvvigionamento economico del
+Paese con beni e servizi d’importanza vitale nonché sul principio di sussidiarietà. La
+struttura dell’organizzazione si fonda sul sistema di milizia.
 Art. 2
 
 Ente preposto
 
-L’organizzazione dell’approvvigionamento economico del Paese è subordinata al capo del Dipartimento federale dell’economia2 (Dipartimento).
+L’organizzazione dell’approvvigionamento economico del Paese è subordinata al capo del Dipartimento federale dell’economia3 (Dipartimento).
 Art. 3
 
 Direzione dell’organizzazione
@@ -48,20 +50,19 @@ a.
 l’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio
 federale), in quanto organo di stato maggiore a pieno tempo (art. 9);
 
-b.3 i settori alimentazione, industria, trasporti, infrastruttura ICT, lavoro nonché
-eventualmente altri settori (art. 5, 10-15);
-c.
-
-uffici federali esistenti, in quanto adempiano compiti dell’approvvigionamento del Paese (art. 16);
-
+b.4 i settori dell’approvvigionamento di base: alimentazione, energia e prodotti
+terapeutici (art. 11-12a);
 RU 1983 950
 1
 RS 531
 2
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
 3
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+4
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
 
 1
 
@@ -69,8 +70,10 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 200
 
 Difesa economica
 
-d.4 agenti che, a titolo accessorio, si occupano dell’approvvigionamento economico del Paese, segnatamente i rappresentanti dell’approvvigionamento economico del Paese negli stati maggiori dell’esercito (art. 18).
-Art. 55
+c.5 i settori dell’infrastruttura: trasporti, industria, infrastruttura ICT e lavoro
+(art. 13-15);
+d.6 Uffici federali esistenti, in quanto adempiono compiti dell’approvvigionamento del Paese (art. 16).
+Art. 57
 
 Settori dell’approvvigionamento economico del Paese
 
@@ -78,8 +81,8 @@ Settori dell’approvvigionamento economico del Paese
 
 milizia. Essi constano di una direzione cui sono direttamente subordinati servizi di
 stato maggiore e altri servizi, nonché di divisioni e di sezioni.
-2 Per l’adempimento dei compiti loro affidati (art. 10–15), essi hanno a disposizione
-segreterie a tempo pieno. Queste sono integrate nell’Ufficio federale, ma per le questioni specifiche sono subordinate ai rispettivi capisettore.
+2 Per l’adempimento dei compiti loro affidati (art. 10-15), possono essere messi a loro disposizione segreterie a tempo pieno. Queste sono integrate nell’Ufficio federale,
+ma per le questioni specifiche sono subordinate ai rispettivi capisettore.8
 
 Art. 6
 
@@ -109,34 +112,39 @@ Delegato all’approvvigionamento economico del Paese
 1 Il Delegato stabilisce gli scopi e le priorità generali dell’approvvigionamento eco-
 
 nomico del Paese; coordina l’attività degli organi e può impartir loro istruzioni.
-2 È responsabile per i collegamenti tra gli organi dell’approvvigionamento del Paese
 
-e l’economia privata.
-3 Dirige l’intera organizzazione dell’approvvigionamento economico del Paese secondo le istruzioni del capo del Dipartimento.6
-4
 5
 6
+7
+8
 
 2
 
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1443).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
 
 Approvvigionamento economico del Paese – O su l'organizzazione
 
-Art. 9
-
 531.11
+
+2 È responsabile per i collegamenti tra gli organi dell’approvvigionamento del Paese
+e l’economia privata.
+3 Dirige l’intera organizzazione dell’approvvigionamento economico del Paese
+secondo le istruzioni del capo del Dipartimento.9
+
+Art. 9
 
 Ufficio federale per l’approvvigionamento economico del Paese
 
 1 L’Ufficio federale è competente per:
 
-a.7 dirigere e coordinare i lavori legislativi per l’intero approvvigionamento economico del Paese ed eseguire prescrizioni e provvedimenti;
+a.10 dirigere e coordinare i lavori legislativi per l’intero approvvigionamento economico del Paese ed eseguire prescrizioni e provvedimenti;
 b.
 
 emanare decisioni, in quanto previsto dalla legge e dalle disposizioni esecutive;
@@ -154,38 +162,27 @@ e.
 
 trattare le questioni finanziarie e amministrative concernenti l’approvvigionamento del Paese;
 
-f.8
-
-dirigere e coordinare gli affari che non rientrano nella competenza di un settore o che concernono più settori, in particolare la comunicazione e le relazioni pubbliche, l’istruzione, i servizi di trasmissione e di informazione,
+f.11 dirigere e coordinare gli affari che non rientrano nella competenza di un settore o che concernono più settori, in particolare la comunicazione e le relazioni pubbliche, l’istruzione, i servizi di trasmissione e di informazione,
 nonché la pianificazione e la ricerca;
-
-g.9 curare il coordinamento e la collaborazione con i servizi dell’esercito, della
+g.12 curare il coordinamento e la collaborazione con i servizi dell’esercito, della
 protezione civile e di altri organi della politica di sicurezza;
-h.10 dirigere e coordinare gli affari internazionali connessi con l’approvvigionamento del Paese;
-i.11 sorvegliare, in collaborazione con i settori, i preparativi e l’esecuzione dei
+h.13 dirigere e coordinare gli affari internazionali connessi con l’approvvigionamento del Paese;
+i.14 sorvegliare, in collaborazione con i settori, i preparativi e l’esecuzione dei
 provvedimenti da parte dei Cantoni.
 2 L’Ufficio federale sostiene l’attività dei settori, segnatamente assistendoli sul piano
 amministrativo e fornendo loro informazioni relative alla politica di sicurezza e
-all’amministrazione.12
+all’amministrazione.15
 
-Art. 1013
-
-Settori
-
-1 Nell’ambito della loro competenza materiale (art. 11-15), i settori sono responsabili
-
-per:
-a.
-
-7
-8
 9
 10
 11
 12
 13
+14
+15
 
-assumere e sfruttare nozioni, esperienze e relazioni dell’economia per l’approvvigionamento del Paese;
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1443).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1443).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
@@ -194,8 +191,6 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 200
 (RU 2001 1443).
 Introdotta dal n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001 (RU 2001 1443).
 Introdotta dal n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001 (RU 2001 1443).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1443).
 
@@ -205,6 +200,17 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 200
 
 Difesa economica
 
+Art. 1016
+
+Settori
+
+1 Nell’ambito della loro competenza materiale (art. 11-15), i settori sono responsabili
+
+per:
+a.
+
+assumere e sfruttare nozioni, esperienze e relazioni dell’economia per l’approvvigionamento del Paese;
+
 b.
 
 fornire conoscenze specifiche;
@@ -213,11 +219,8 @@ c.
 
 procedere ad una valutazione periodica della situazione;
 
-d.
-
-preparare ed eseguire prescrizioni e provvedimenti giusta gli articoli 23–26,
-28 e 29 LAP.
-
+d.17 preparare ed eseguire prescrizioni e provvedimenti giusta gli articoli 23-26,
+28, 29 e 52a LAP.
 2 Essi collaborano:
 
 a.
@@ -231,75 +234,89 @@ agli esercizi e alle manifestazioni in materia d’istruzione connessi con l’a
 3 I capisettore determinano le competenze dei propri servizi di stato maggiore, dei
 servizi amministrativi, delle loro divisioni e sezioni nonché delle segreterie. Emanano un regolamento interno che deve essere approvato dal Delegato.
 
-Settore alimentazione14
+Sezione 2a: Settori dell’approvvigionamento di base18
+Art. 1119
 
-Art. 11
+Settore alimentazione
 
-Il Settore alimentazione è competente per:15
-a.
+Il settore alimentazione è competente per assicurare e pianificare l’approvvigionamento del Paese con derrate alimentari e mezzi di produzione agricoli.
+Art. 1220
 
-assicurare l’approvvigionamento del Paese con derrate alimentari e foraggi;
+Settore energia
 
-b.
+1 Il settore energia è competente per assicurare l’approvvigionamento del Paese con
 
-pianificare e assicurare la produzione agricola.
+energia.
+2 È tenuto inoltre ad assicurare, in collaborazione con l’Ufficio federale dell’ambien-
 
-Art. 1216
+te, delle foreste e del paesaggio, l’approvvigionamento con acqua potabile ai sensi
+dell’ordinanza del 20 novembre 199121 sulla garanzia dell’approvvigionamento con
+acqua potabile in situazioni di emergenza.
 
-Settore industria
+16
+17
+18
+19
+20
+21
 
-Il Settore industria è competente per assicurare l’approvvigionamento del Paese con:
-a.
+4
 
-materie prime industriali, come anche prodotti semifiniti e finiti;
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1443).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
+Introdotto dal n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002 (RU 2002 1514).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
+RS 531.32
 
-b.
+Approvvigionamento economico del Paese – O su l'organizzazione
 
-energia;
+Art. 12a22
 
-c.
+531.11
 
-acqua potabile.
+Settore prodotti terapeutici
 
-Art. 1317
+Il settore prodotti terapeutici è competente per assicurare l’approvvigionamento del
+Paese con prodotti terapeutici vitali per la medicina umana e veterinaria.
+
+Sezione 2b: Settori dell’infrastruttura 23
+Art. 1324
 
 Settore trasporti
 
 Il Settore trasporti è competente:
-
-14
-15
-16
-17
-
-4
-
-a.
-
-per assicurare i trasporti via terra, via acqua e via aria in Svizzera e all’estero;
-
+a.25 assicurare i trasporti via terra, via acqua e via aria in Svizzera e all’estero,
+nonché la logistica necessaria a tali trasporti.
 b.
 
 in materia di assicurazione dei trasporti contro i rischi di guerra.
 
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
+Art. 13a26
 
-Approvvigionamento economico del Paese – O su l'organizzazione
+Settore industria
 
-Art. 1418
+Il settore industria è competente per assicurare l’approvvigionamento del Paese con
+materie prime e materiali industriali, nonché prodotti semifiniti e finiti.
+Art. 1427
 
-531.11
+Settore infrastruttura ICT28
 
-Settore infrastruttura ICT19
+Il Settore infrastruttura ICT è responsabile per:29
 
-Il Settore infrastruttura ICT è responsabile per:20
+22
+23
+24
+25
+26
+27
+28
+29
+
 a.
 
 assicurare l’infrastruttura dell’informazione necessaria per l’approvvigionamento del Paese (produzione, trasmissione, sicurezza e disponibilità di dati);
@@ -308,49 +325,15 @@ b.
 
 assicurare le telecomunicazioni in particolare con l’estero.
 
-Art. 1521
-
-Settore lavoro
-
-Il Settore lavoro è competente per approntare la manodopera necessaria per l’approvvigionamento del Paese.
-Art. 1622
-
-Uffici federali esistenti
-
-1 Possono essere incaricati di svolgere compiti inerenti all’approvvigionamento eco-
-
-nomico del Paese segnatamente: il Segretariato di Stato dell’economia, l’Ufficio federale dell’agricoltura, l’Ufficio federale delle assicurazioni sociali, l’Amministrazione federale delle dogane, l’Ufficio federale dell’ambiente, delle foreste e del paesaggio, l’Ufficio federale dei trasporti, l’Ufficio federale dell’aviazione civile, l’Ufficio federale delle comunicazioni, l’Ufficio svizzero della navigazione marittima,
-l’Ufficio federale dell’energia, l’Ufficio federale delle assicurazioni private, l’Organo strategia informatica della Confederazione, la Sorveglianza dei prezzi.
-2 In quanto assumano compiti inerenti all’approvvigionamento economico del Paese,
-
-detti uffici federali sono equiparati ai settori.
-Art. 17
-
-Cantoni
-
-1 I Cantoni effettuano già nell’ambito dello stato di preparazione permanente i prepa-
-
-rativi necessari per l’esecuzione dei compiti giusta gli articoli 23, 24 e 28 LAP affidati loro dalla Confederazione. Il Dipartimento emana le relative istruzioni per i servizi governativi competenti nei Cantoni.23
-2 Essi emanano le prescrizioni per l’esecuzione dei compiti loro affidati e istituiscono gli organi necessari.
-3 Strutturano la loro organizzazione in modo ch’essa possa, se necessario, entrare
-
-immediatamente in funzione.
-
-18
-19
-20
-21
-22
-23
-
+Introdotto dal n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002 (RU 2002 1514).
+Introdotto dal n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002 (RU 2002 1514).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1443).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
+Introdotto dal n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002 (RU 2002 1514).
 Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 2041).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1443).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
@@ -360,48 +343,53 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 200
 
 531.11
 
+Art. 1530
+
 Difesa economica
 
+Settore lavoro
+
+Il Settore lavoro è competente per approntare la manodopera necessaria per l’approvvigionamento del Paese.
+Art. 1631
+
+Uffici federali esistenti
+
+1 Possono essere incaricati di svolgere compiti inerenti all’approvvigionamento eco-
+
+nomico del Paese segnatamente: il Segretariato di Stato dell’economia, l’Ufficio federale dell’agricoltura, l’Ufficio federale della sanità pubblica, l’Istituto svizzero per
+gli agenti terapeutici, l’Ufficio veterinario federale, la Farmacia dell’esercito, l’Ufficio federale delle assicurazioni sociali, l’Amministrazione federale delle dogane,
+l’Ufficio federale dell’ambiente, delle foreste e del paesaggio, l’Ufficio federale dei
+trasporti, l’Ufficio federale delle strade, l’Ufficio federale dell’aviazione civile, l’Ufficio federale delle comunicazioni, l’Ufficio svizzero della navigazione marittima,
+l’Ufficio federale dell’energia, l’Ufficio federale delle assicurazioni private, l’Organo strategia informatica della Confederazione, la Sorveglianza dei prezzi. 32
+2 In quanto assumano compiti inerenti all’approvvigionamento economico del Paese,
+detti uffici federali sono equiparati ai settori.
+
+Art. 17
+
+Cantoni
+
+1 I Cantoni effettuano già nell’ambito dello stato di preparazione permanente i prepa-
+
+rativi necessari per l’esecuzione dei compiti affidati loro dalla Confederazione giusta
+gli articoli 23, 24 e 28 LAP. Il Dipartimento impartisce le pertinenti istruzioni
+all’autorità governativa competente in ogni Cantone. 33
+2 Essi emanano le prescrizioni per l’esecuzione dei compiti loro affidati e istitui-
+
+scono gli organi necessari.
+3 Strutturano la loro organizzazione in modo ch’essa possa, se necessario, entrare
+
+immediatamente in funzione.
 4 A tal fine, istruiscono i loro agenti addetti all’approvvigionamento economico del
 Paese in collaborazione con l’Ufficio federale.
 5 L’Ufficio federale sostiene i Cantoni nell’adempimento dei loro compiti; non vengono versati sussidi federali.
 
-Art. 18
+Art. 1834
 
-Rappresentanti dell’approvvigionamento economico del Paese negli
-stati maggiori dell’esercito24
-
-1 I rappresentanti dell’approvvigionamento economico del Paese negli stati maggiori
-dell’esercito assicurano lo scambio di informazioni tra il loro luogo d’impiego e i
-competenti organi dell’approvvigionamento economico.25
-2 Il Delegato emana le necessarie istruzioni.
-
-Sezione 3: Agenti della Confederazione
-Art. 19
-
-Statuto
-
-1 La legge del 24 marzo 200026 sul personale federale (LPers) e i relativi atti legisla-
-
-tivi d’esecuzione si applicano agli agenti impiegati dalla Confederazione occupati a
-titolo principale o accessorio nell’approvvigionamento economico del Paese. 27
-2 Agli agenti che non sono impiegati dalla Confederazione si applicano per analogia
-
-le prescrizioni degli articoli 19 capoversi 2 e 3, 20, 21 capoverso 1 e 22-24 LPers
-nonché i relativi atti legislativi d’esecuzione. Questi agenti sottostanno anche alle
-disposizioni della legge federale del 14 marzo 195828 sulla responsabilità e sono
-considerati funzionari ai sensi dell’articolo 110 del Codice penale29.30
-3 Udito il Dipartimento federale delle finanze, il Dipartimento disciplina i particolari
-
-del rapporto speciale di servizio degli agenti che non sono al servizio della Confederazione.
-
-24
-25
-26
-27
-28
-29
 30
+31
+32
+33
+34
 
 6
 
@@ -409,19 +397,33 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 200
 (RU 2001 1443).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1443).
-RS 172.220.1
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
-RS 170.32
-RS 311.0
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° lug. 2002
+(RU 2002 1514).
+Abrogato dal n. I dell’O del 29 mag. 2002 (RU 2002 1514).
 
 Approvvigionamento economico del Paese – O su l'organizzazione
 
-Art. 2031
-
 531.11
+
+Sezione 3: Agenti della Confederazione
+Art. 19
+
+Statuto
+
+1 La legge del 24 marzo 200035 sul personale federale (LPers) e i relativi atti legisla-
+
+tivi d’esecuzione si applicano agli agenti impiegati dalla Confederazione occupati a
+titolo principale o accessorio nell’approvvigionamento economico del Paese. 36
+2 Agli agenti che non sono impiegati dalla Confederazione si applicano per analogia
+
+le prescrizioni degli articoli 19 capoversi 2 e 3, 20, 21 capoverso 1 e 22-24 LPers
+nonché i relativi atti legislativi d’esecuzione. Questi agenti sottostanno anche alle disposizioni della legge federale del 14 marzo 195837 sulla responsabilità e sono considerati funzionari ai sensi dell’articolo 110 del Codice penale38.39
+3 Udito il Dipartimento federale delle finanze, il Dipartimento disciplina i particolari
+
+del rapporto speciale di servizio degli agenti che non sono al servizio della Confederazione.
+Art. 2040
 
 Nomina degli agenti occupati a titolo accessorio
 
@@ -438,8 +440,7 @@ i capi delle divisioni e delle sezioni nonché i loro supplenti;
 
 c.
 
-i rappresentanti dell’approvvigionamento economico del Paese negli stati
-maggiori dell’esercito.
+... 41
 
 3 I capisettore nominano:
 
@@ -459,40 +460,56 @@ Impiego e indennità
 
 sedute di preparazione e di istruzione, come anche per l’esecuzione di provvedimenti
 inerenti all’approvvigionamento del Paese.
+
+35
+36
+37
+38
+39
+40
+41
+
+RS 172.220.1
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1443).
+RS 170.32
+RS 311.0
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1443).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1443).
+Abrogata dal n. I dell’O del 29 mag. 2002 (RU 2002 1514).
+
+7
+
+531.11
+
+Difesa economica
+
 2 Gli agenti che non sono impiegati dalla Confederazione sono indennizzati secondo
 
-le disposizioni dell’ordinanza del 3 giugno 199632 sulle commissioni.33
-3 Se gli agenti che non sono impiegati dalla Confederazione sono occupati per un
+le disposizioni dell’ordinanza del 3 giugno 199642 sulle commissioni.43
+3 Se gli agenti che non sono impiegati dalla Confederazione sono occupati per un pe-
 
-periodo di lunga durata, il Dipartimento può indennizzare adeguatamente i datori di
-lavoro per la perdita subita al posto di lavoro abituale o assumere temporaneamente
-tali agenti al servizio della Confederazione sempre che vi acconsentano.34
+riodo di lunga durata, il Dipartimento può indennizzare adeguatamente i datori di lavoro per la perdita subita al posto di lavoro abituale o assumere temporaneamente
+tali agenti al servizio della Confederazione sempre che vi acconsentano.44
 
 Sezione 4: Disposizioni finali
 Art. 22
 1 Il Dipartimento federale dell’economia pubblica è incaricato dell’esecuzione.
-2 L’ordinanza del 14 aprile 195035 concernente l’organizzazione ed i compiti dell’economia di guerra è abrogata.
+2 L’ordinanza del 14 aprile 195045 concernente l’organizzazione ed i compiti dell’economia di guerra è abrogata.
 3 La presente ordinanza entra in vigore il 1° settembre 1983.
 
-31
-32
-33
-34
-35
+42
+43
+44
+45
 
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1443).
+8
+
 RS 172.31
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1443).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1443).
 Non pubblicata nella RU.
-
-7
-
-531.11
-
-8
-
-Difesa economica
