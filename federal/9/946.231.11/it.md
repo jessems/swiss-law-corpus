@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2003-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030521/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030521-it-pdf-a.pdf"
+version: "2003-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030829/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030829-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 27 maggio 2003)
+del 29 novembre 2002 (Stato 9 settembre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
 in esecuzione della decisione del 5 novembre 2002 della conferenza sul processo
-Kimberley,
+Kimberley2,
 ordina:
 
 Art. 1
@@ -52,7 +52,7 @@ conforme al sistema di certificazione PK;
 
 d.
 
-diamanti grezzi: diamanti delle voci di tariffa2 7102.10, 7102.21 e 7102.31.
+diamanti grezzi: diamanti delle voci di tariffa3 7102.10, 7102.21 e 7102.31.
 
 Art. 3
 
@@ -73,23 +73,25 @@ c.
 
 risulta evidente che il certificato si riferisce alla spedizione cui è allegato.
 
-2 Le autorità doganali notificano le irregolarità al Segretariato di Stato dell’eco-
-
-nomia (Seco).
 RU 2002 4357
 1
 RS 946.231
 2
+FF 2003 3214
+3
 RS 632.10 Allegato
 
 1
 
 946.231.11
 
+Commercio con l’estero
+
+2 Le autorità doganali notificano le irregolarità al Segretariato di Stato dell’eco-
+
+nomia (Seco).
 Art. 4
 1
-
-Commercio con l’estero
 
 Esportazione
 
@@ -152,6 +154,12 @@ aeroporti di Basilea, Ginevra e Zurigo.
 2 D’intesa con il Seco la Direzione generale delle dogane può dichiarare competenti
 per lo sdoganamento altri uffici doganali.
 
+2
+
+946.231.11
+
+Diamanti grezzi
+
 Art. 9
 
 Obbligo di conservare i documenti
@@ -159,13 +167,6 @@ Obbligo di conservare i documenti
 Tutti i documenti importanti concernenti il commercio con diamanti grezzi sono
 conservati per cinque anni a decorrere dalla data dello sdoganamento e su richiesta
 sono consegnati alle autorità competenti.
-
-2
-
-946.231.11
-
-Diamanti grezzi
-
 Art. 10
 
 Controlli
@@ -191,11 +192,11 @@ Art. 12
 Diritto vigente: modifica
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 25 novembre 19983 che istituisce misure nei confronti
+1. Ordinanza del 25 novembre 19984 che istituisce misure nei confronti
 dell’UNITA
 Art. 5
 ...
-2. Ordinanza dell’8 dicembre 19974 che istituisce misure nei confronti
+2. Ordinanza dell’8 dicembre 19975 che istituisce misure nei confronti
 della Sierra Leone
 Art. 2a
 ...
@@ -210,9 +211,8 @@ Art. 14
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
-
-3
 4
+5
 
 [RU 1999 151, 2000 187 art. 21 n. 14, 2001 3583, 2002 1947 3957. RU 2003 133]
 RS 946.209. La modificazione qui appresso é stata inserita nel testo menzionato.
@@ -223,29 +223,22 @@ RS 946.209. La modificazione qui appresso é stata inserita nel testo menzionato
 
 Commercio con l’estero
 
-Allegato5
+Allegato6
 (art. 2 lett. b)
 
 Elenco dei partecipanti
-Algeria*
 Angola
 Armenia
 Australia
 Belarus*
 Botswana
-Brasile
-Burkina Faso
-Camerun*
 Canada
 Cina
-Cipro*
 Comunità europea
 Congo*
 Costa d’Avorio
+Croazia**
 Emirati arabi uniti
-Filippine
-Gabon
-Ghana
 Giappone
 Guinea
 Guyana*
@@ -254,21 +247,15 @@ Israele
 Laos
 Lesotho
 Libano*
-Malaysia*
-Mali*
 *
+**
 
-Malta*
 Mauritius
-Messico
 Namibia
-Norvegia
 Polonia*
-Repubblica ceca*
 Repubblica del Centrafrica
 Repubblica democratica del Congo
 Repubblica di Corea
-Repubblica popolare democratica di Corea*
 Russia
 Sierra Leone
 Slovenia*
@@ -276,24 +263,21 @@ Sri Lanka
 Stati Uniti d’America
 Sudafrica
 Svizzera
-Swaziland
 Tailandia
 Tanzania
-Togo*
-Tunisia*
-Turchia*
 Ucraina
 Ungheria*
 Venezuela*
-Vietnam
 Zimbabwe
 
 Nuovi partecipanti dal 21 maggio 2003
+Nuovo partecipante dal 28 agosto 2003
 
 Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
-5
+6
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFE del 20 mag. 2003 (RU 2003 1200).
+Nuovo testo giusta il n. 1 dell’O del DFE del 20 mag. 2003 (RU 2003 1200). Aggiornato
+dal n. I dell’O del DFE del 28 ago. 2003 (RU 2003 3260).
