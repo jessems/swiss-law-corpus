@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/370"
 title: "Ordinanza dell' 11 agosto 1999 concernente la Commissione svizzera di ricorso in materia d'asilo (OCRA)"
 short: "OCRA"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/370/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-370-20000101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/370/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-370-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ in materia d’asilo
 142.317
 
 (OCRA)
-dell’11 agosto 1999 (Stato 15 febbraio 2000)
+dell’11 agosto 1999 (Stato 18 settembre 2001)
 
 Il Consiglio federale svizzero,
-visto l’articolo 104 capoverso 1 della legge del 26 giugno 1998 1 sull’asilo (legge
-sull’asilo),
+visto l’articolo 104 capoverso 1 della legge del 26 giugno 19981
+sull’asilo (legge sull’asilo),
 ordina:
 
 Sezione 1: Competenza
@@ -83,12 +83,11 @@ degli altri giudici.
 
 carico di lavoro della Commissione.
 3 I giudici esercitano la loro carica in media per almeno la metà del tempo di lavoro
-
 settimanale.
 4 Se il carico di lavoro della Commissione aumenta temporaneamente senza che si
-
 possa farvi fronte con i mezzi ordinari, il Consiglio federale può autorizzare, per la
 durata dell’aggravio suppletivo, un numero di giudici straordinari.
+
 Art. 4
 
 Nomina dei giudici
@@ -96,10 +95,8 @@ Nomina dei giudici
 1 Il Consiglio federale nomina i giudici e, fra loro, il presidente e il vicepresidente
 
 della Commissione, nonché i presidenti e vicepresidenti delle camere. Il vicepresidente della Commissione è contemporaneamente presidente di una camera.
-2 Il Consiglio federale si adopera per assicurare una composizione linguistica ade-
+2 Il Consiglio federale si adopera per assicurare una composizione linguistica adeguata alle necessità della Commissione e una rappresentanza adeguata d’ambo i sessi.
 
-guata alle necessità della Commissione e una rappresentanza adeguata d’ambo i
-sessi.
 Art. 5
 
 Eleggibilità
@@ -114,9 +111,8 @@ Incompatibilità
 1 La funzione di giudice della Commissione è incompatibile con una funzione al
 
 servizio dell’Amministrazione federale o dell’Assemblea federale, indipendentemente dall’elenco delle funzioni e dalla forma giuridica del rapporto di servizio.
-2 I giudici non possono esercitare attività accessoria tale da pregiudicare l’adempi-
+2 I giudici non possono esercitare attività accessoria tale da pregiudicare l’adempimento dei doveri d’ufficio, l’indipendenza o la reputazione della Commissione.
 
-mento dei doveri d’ufficio, l’indipendenza o la reputazione della Commissione.
 Art. 7
 
 Parentela
@@ -180,7 +176,6 @@ e.
 la decisione in merito ad altre pratiche che presenta la Conferenza dei presidenti.
 
 3 La Commissione plenaria può statuire allorquando sia presente almeno la metà dei
-
 suoi membri. Nei casi di cui al capoverso 2 lettera a è esclusa l’astensione dal voto.
 4 In caso di parità di voti, quello del presidente della Commissione è preponderante.
 5 In casi particolari le decisioni possono essere prese per circolazione degli atti.
@@ -236,7 +231,7 @@ attribuire i giudici alle camere;
 b.
 
 autorizzare i giudici e il personale di segretariato a deporre davanti a un altro
-organo della giustizia o a produrre gli atti (art. 28 dell’ordinamento dei funzionari del 30 giugno 1927 3);
+organo della giustizia o a produrre gli atti (art. 28 dell’ordinamento dei funzionari del 30 giugno 19273);
 
 c.
 
@@ -266,17 +261,13 @@ decidere in merito ad altre pratiche che le sottopone il presidente della
 Commissione, a meno che non sia competente la Commissione plenaria.
 
 4 In merito a questioni di principio e a cambiamenti della prassi, la Conferenza dei
-
 presidenti decide in base a una proposta motivata della camera che si occupa della
 controversia.
 5 La Conferenza dei presidenti può deliberare allorquando sia presente più della
 
 metà dei suoi membri. Essa decide alla maggioranza semplice dei voti; nei casi di
-cui al capoverso 2 lettera a–d è esclusa l’astensione dal voto. In caso di parità di
-voti, quello del presidente della commissione è preponderante.
-6 La Conferenza dei presidenti presenta alla Commissione plenaria decisioni preli-
-
-minari in merito a pratiche giusta il capoverso 2 lettere b e d per approvazione. Se le
+cui al capoverso 2 lettera a–d è esclusa l’astensione dal voto. In caso di parità di voti, quello del presidente della commissione è preponderante.
+6 La Conferenza dei presidenti presenta alla Commissione plenaria decisioni preliminari in merito a pratiche giusta il capoverso 2 lettere b e d per approvazione. Se le
 decisioni di cui al capoverso 2 lettera a e c sono negative, essa vi è obbligata soltanto ove lo richieda un terzo dei membri della Commissione.
 
 3
@@ -306,11 +297,8 @@ b.
 
 le decisioni in merito al relativo rapporto di servizio;
 
-c.
-
-autorizzare il personale di segretariato a esercitare attività accessorie o cariche pubbliche (art. 14 e 15 dell’ordinamento dei funzionari del 30 giugno
-19274);
-
+c.4 autorizzare il personale di segretariato in virtù dell’articolo 23 della legge
+del 24 marzo 20005 sul personale federale (LPers) a esercitare attività accessorie o cariche pubbliche;
 d.
 
 la definizione di misure organizzative necessarie al coordinamento della giurisprudenza.
@@ -335,28 +323,8 @@ cidentali e finali nonché della stesura dei verbali. I giudici istruttori posso
 4 Il personale di segretariato non può contemporaneamente far parte di un’unità
 
 amministrativa della Confederazione, attiva nel settore della Commissione. È applicabile per analogia l’articolo 6 capoverso 2.
-Art. 14
-
-Comitato di ricorso
-
-1 Il Comitato di ricorso si compone di tre giudici ordinari eletti per un periodo am-
-
-ministrativo dalla Commissione plenaria nonché di tre supplenti; possono essere rieletti una sola volta.
-2 Esso decide sui ricorsi contro le decisioni sul rapporto di servizio del personale di
-
-segretariato, in quanto non sia ammissibile il ricorso di diritto amministrativo al Tribunale federale.
-
-4
-
-RS 172.221.10
-
-5
-
-142.317
-
+Art. 146
 Art. 15
-
-Cittadinanza. Domicilio. Dimora
 
 Sede
 
@@ -364,7 +332,26 @@ Sede
 2 Il Consiglio federale può decentralizzare certe camere, temporaneamente o dure-
 
 volmente.
+
+4
+
+5
+6
+
+Nuovo testo giusta il n. II 1 dell’all. all’O del 3 lug. 2001 concernente l’entrata in vigore
+della LPers per l’Amministrazione federale, in vigore dal 1° gen. 2002
+(RS 172.220.111.2).
+RS 172.220.1
+Abrogato dal n. II 1 dell’all. all’O del 3 lug. 2001 concernente l’entrata in vigore della
+LPers per l’Amministrazione federale (RS 172.220.111.2).
+
+5
+
+142.317
+
 Art. 16
+
+Cittadinanza. Domicilio. Dimora
 
 Sorveglianza amministrativa
 
@@ -372,22 +359,19 @@ Sorveglianza amministrativa
 
 glio federale e all’alta vigilanza dell’Assemblea federale.
 2 Essa riferisce ogni anno sulla sua gestione al Consiglio federale, a destinazione
-
 dell’Assemblea federale.
 3 L’annullamento o la modifica di decisioni giudiziarie è esclusa nell’ambito della
-
 sorveglianza amministrativa.
-4 Il Dipartimento federale di giustizia e polizia (Dipartimento) sottopone al Consi-
-
-glio federale le proposte relative a nomine e pratiche amministrative per le quali
+4 Il Dipartimento federale di giustizia e polizia (Dipartimento) sottopone al Consiglio federale le proposte relative a nomine e pratiche amministrative per le quali
 quest’ultimo è competente.
+
 Art. 17
 
-Contabilità e risorse5
+Contabilità e risorse7
 
 1 Per quanto concerne la contabilità e la gestione delle risorse (locali, attrezzatura e
 
-informatica), la Commissione è considerata un’unità amministrativa del Dipartimento.6
+informatica), la Commissione è considerata un’unità amministrativa del Dipartimento.8
 2 La contabilità è retta dalla legislazione sulle finanze federali.
 
 Art. 18
@@ -401,29 +385,14 @@ Art. 19
 
 Informazione del pubblico
 
-1 La Commissione informa il pubblico sulla sua prassi. Pubblica segnatamente le
+1 La Commissione informa il pubblico sulla sua prassi. Pubblica segnatamente le de-
 
-decisioni di principio nel suo organo di pubblicazione «Giurisprudenza ed informazioni della Commissione svizzera di ricorso in materia d’asilo» (GICRA) o in altri
+cisioni di principio nel suo organo di pubblicazione «Giurisprudenza ed informazioni della Commissione svizzera di ricorso in materia d’asilo» (GICRA) o in altri
 media che servono all’informazione sulla giurisdizione amministrativa.
 2 Non sono permesse la divulgazione dei nomi delle persone intervenute in qualità di
 
 parte e che hanno rappresentato esclusivamente interessi privati, nonché la diffusione di dati che permettano di inferire l’identità di tali persone.
-
-5
-6
-
-6
-
-Nuovo testo giusta il n. II 1 dell’all. dell’O del 17 nov. 1999 sull’organizzazione del
-Dipartimento federale di giustizia e polizia, in vigore dal 1° gen. 2000 (RS 172.213.1).
-Nuovo testo giusta il n. II 1 dell'all. dell'O del 17 nov. 1999 sull'organizzazione del
-Dipartimento federale di giustizia e polizia, in vigore dal 1° gen. 2000 (RS 172.213.1).
-
-Commissione svizzera di ricorso in materia d’asilo
-
 Art. 20
-
-142.317
 
 Documentazione
 
@@ -431,7 +400,22 @@ Documentazione
 2 Essa può consultare la documentazione dell’Amministrazione federale, segnata-
 
 mente quella dell’Ufficio federale.
+
+7
+8
+
+6
+
+Nuovo testo giusta il n. II 1 dell’all. dell’O del 17 nov. 1999 sull’organizzazione del
+Dipartimento federale di giustizia e polizia, in vigore dal 1° gen. 2000 (RS 172.213.1).
+Nuovo testo giusta il n. II 1 dell’all. dell’O del 17 nov. 1999 sull’organizzazione del
+Dipartimento federale di giustizia e polizia, in vigore dal 1° gen. 2000 (RS 172.213.1).
+
+Commissione svizzera di ricorso in materia d’asilo
+
 Art. 21
+
+142.317
 
 Conservazione dei fascicoli
 
@@ -442,7 +426,7 @@ Art. 22
 
 Principio
 
-La procedura davanti alla Commissione è retta dalla PA7 in quanto la legge sull’asilo e la presente ordinanza non dispongano altrimenti.
+La procedura davanti alla Commissione è retta dalla PA9 in quanto la legge sull’asilo e la presente ordinanza non dispongano altrimenti.
 Art. 23
 
 Deposito di atti scritti
@@ -450,12 +434,11 @@ Deposito di atti scritti
 1 Gli atti scritti trasmessi per telefax sono considerati consegnati validamente se per-
 
 vengono alla Commissione entro i termini legali e se sono regolarizzati mediante
-l’invio ulteriore dell’originale firmato secondo l’articolo 52 capoversi 2 e 3 PA8 (cfr.
-art. 110 cpv. 1 della legge sull’asilo).
-2 Non
+l’invio ulteriore dell’originale firmato secondo l’articolo 52 capoversi 2 e 3 PA10
+(cfr. art. 110 cpv. 1 della legge sull’asilo).
+2 Non sono considerati pervenuti gli atti scritti trasmessi per posta elettronica (e-
 
-sono considerati pervenuti gli atti scritti trasmessi per posta elettronica
-(e-mail).
+mail).
 Art. 24
 
 Composizione richiesta per le decisioni
@@ -463,9 +446,9 @@ Composizione richiesta per le decisioni
 1 Le camere decidono nella composizione di tre giudici (art. 104 cpv. 2 della legge
 
 sull’asilo).
-2 Sono fatti salvi i casi di competenza del giudice unico ai sensi dell’articolo 111
+2 Sono fatti salvi i casi di competenza del giudice unico ai sensi dell’articolo 111 ca-
 
-capoverso 2 della legge sull’asilo.
+poverso 2 della legge sull’asilo.
 Art. 25
 
 Designazione dei giudici competenti
@@ -477,22 +460,7 @@ struzione.
 
 unico su un ricorso della stessa persona contro il rifiuto provvisorio dell’entrata e
 l’attribuzione della zona di transito di un aeroporto quale luogo di residenza.
-3 Nelle procedure d’urgenza, condotte all’infuori dei giorni feriali, si può a titolo
-
-eccezionale derogare ai capoversi 1 e 2.
-
-7
-8
-
-RS 172.021
-RS 172.021
-
-7
-
-142.317
-
-Cittadinanza. Domicilio. Dimora
-
+3 Nelle procedure d’urgenza, condotte all’infuori dei giorni feriali, si può a titolo eccezionale derogare ai capoversi 1 e 2.
 4 Il presidente della camera designa i due altri membri del collegio giudicante, se-
 
 condo una chiave di ripartizione determinata.
@@ -503,6 +471,18 @@ Ricusazione
 1 In merito alla ricusazione, la camera competente decide nella composizione di tre
 
 giudici in assenza del giudice interessato.
+9
+10
+
+RS 172.021
+RS 172.021
+
+7
+
+142.317
+
+Cittadinanza. Domicilio. Dimora
+
 2 Se la domanda di ricusazione concerne più giudici della camera competente, deci-
 
 de un’altra camera designata dal presidente della Commissione.
@@ -513,17 +493,15 @@ Giudice istruttore
 1 Il giudice istruttore dirige l’istruzione in maniera autonoma.
 2 Egli decide segnatamente in merito all’effetto sospensivo del ricorso e ad altri
 
-provvedimenti d’urgenza (art. 55 e 56 PA 9, art. 112 della legge sull’asilo).
+provvedimenti d’urgenza (art. 55 e 56 PA11, art. 112 della legge sull’asilo).
 3 Egli è pure competente a pronunciare altre decisioni incidentali, segnatamente in
-
 materia di gratuito patrocinio, o a ordinare un’udienza istruttoria.
 4 Prima dell’avvio della procedura su questioni di principio o su cambiamenti di
-
 prassi egli decide in merito a un ulteriore scambio di scritti (art. 57 cpv. 2 PA). In tal
 caso può menzionare i punti di questione.
 5 In assenza di dibattimento (art. 30), egli sottopone agli altri membri del collegio
-
 giudicante una proposta scritta per l’evasione del caso.
+
 Art. 28
 
 Udienza istruttoria
@@ -533,13 +511,9 @@ Udienza istruttoria
 l’audizione della parte ricorrente, delle persone chiamate a fornire informazioni, dei
 testimoni e dei periti.
 2 I partecipanti all’udienza istruttoria sono convocati tempestivamente e per scritto e
-
 avvertiti delle conseguenze in caso di mancata comparizione.
-3 Fatto salvo il capoverso 4, possono partecipare alle udienze soltanto la parte ricor-
-
-rente, il suo rappresentante, l’interprete nonché le altre persone convocate.
+3 Fatto salvo il capoverso 4, possono partecipare alle udienze soltanto la parte ricorrente, il suo rappresentante, l’interprete nonché le altre persone convocate.
 4 Il ricorrente può farsi accompagnare a sue spese da un interprete di sua scelta, che
-
 non sia richiedente l’asilo.
 5 Se risultano indizi concreti in merito a persecuzioni in ragione del sesso, l’udienza
 
@@ -547,12 +521,19 @@ istruttoria è condotta, su richiesta del ricorrente e nella misura del possibil
 persona dello stesso sesso. Anche per quanto riguarda l’interprete e la persona che
 redige il verbale si tiene possibilmente conto del sesso.
 6 L’Ufficio federale è informato in merito allo svolgimento delle udienze. Esso può
-
 essere autorizzato a delegarvi un rappresentante.
 7 L’udienza istruttoria è diretta dal giudice istruttore, solo o con la partecipazione
-
 degli altri membri del collegio giudicante.
-9
+
+Art. 29
+
+Decisioni nella composizione di tre giudici
+
+1 Le camere decidono di norma per circolazione degli atti, senza dibattimento né de-
+
+liberazione orale.
+
+11
 
 8
 
@@ -560,15 +541,8 @@ RS 172.021
 
 Commissione svizzera di ricorso in materia d’asilo
 
-Art. 29
-
 142.317
 
-Decisioni nella composizione di tre giudici
-
-1 Le camere decidono di norma per circolazione degli atti, senza dibattimento né
-
-deliberazione orale.
 2 Il giudice istruttore può ordinare una deliberazione e un dibattimento. Egli è tenuto
 
 a ordinare:
@@ -590,12 +564,13 @@ Dibattimenti
 
 dell’Ufficio federale; i dibattimenti sono di norma seguiti dalle deliberazioni e dalla
 pronuncia della decisione.
-2 I dibattimenti possono essere preceduti da un’udienza istruttoria se il giudice
+2I
+
+dibattimenti possono essere preceduti da un’udienza istruttoria se il giudice
 istruttore lo ordina.
 3 L’Ufficio federale ha qualità di parte nei dibattimenti.
 4 Nel corso dei dibattimenti, un complemento d’istruzione o un ulteriore scambio di
-
-scritti (art. 57 cpv. 2 PA10) può essere ordinato soltanto dalla maggioranza dei membri del collegio giudicante.
+scritti (art. 57 cpv. 2 PA12) può essere ordinato soltanto dalla maggioranza dei membri del collegio giudicante.
 5 Per il rimanente sono applicabili le disposizioni relative all’udienza istruttoria
 
 (art. 28) e alle deliberazioni (art. 29 cpv. 3).
@@ -603,15 +578,14 @@ Art. 31
 
 Notifica della decisione
 
-1 La decisione è di norma notificata per scritto (art. 34–36 e 61 PA 11).
+1 La decisione è di norma notificata per scritto (art. 34–36 e 61 PA13).
 2 Nella decisione sono menzionati nominalmente i giudici partecipanti nonché il se-
 
 gretario giurista competente; nelle decisioni pronunciate nell’ambito di procedure
 d’urgenza al di fuori dei giorni feriali, la menzione del giudice istruttore o del giudice unico è sufficiente.
 3 Chiuso il dibattimento, la decisione può essere notificata oralmente nel suo dispo-
 
-sitivo e completata da una motivazione sommaria. In questo caso le parti presenti
-ricevono immediatamente il dispositivo scritto della decisione; esso è tempestivamente inviato per posta alle parti assenti.
+sitivo e completata da una motivazione sommaria. In questo caso le parti presenti ricevono immediatamente il dispositivo scritto della decisione; esso è tempestivamente inviato per posta alle parti assenti.
 4 Su richiesta esplicita presentata in occasione della notifica, è rimessa loro una mo-
 
 tivazione sommaria.
@@ -619,8 +593,8 @@ tivazione sommaria.
 
 battimento può, nelle 24 ore che seguono la notifica del dispositivo scritto, presentare una domanda ai sensi del capoverso 4.
 
-10
-11
+12
+13
 
 RS 172.021
 RS 172.021
@@ -649,7 +623,7 @@ Art. 34
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 18 dicembre 199112 concernente la Commissione svizzera di ricorso
+L’ordinanza del 18 dicembre 199114 concernente la Commissione svizzera di ricorso
 in materia d’asilo è abrogata.
 Art. 35
 
@@ -668,7 +642,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-12
+14
 
 10
 
