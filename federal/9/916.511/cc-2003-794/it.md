@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordinanza dell'UFAG del 2 dicembre 2003 concernente i Paesi esentati dall'obbligo di dichiarazione in virtù dell'ordinanza sulle dichiarazioni agricole (Elenco dei Paesi ODAgr)"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040701-it-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente i Paesi esentati dall’obbligo di dichiarazione
 in virtù dell’ordinanza sulle dichiarazioni agricole
 (Elenco dei Paesi ODAgr)
-del 2 dicembre 2003 (Stato 27 luglio 2004)
+del 2 dicembre 2003 (Stato 10 agosto 2004)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 7 capoverso 1 dell’ordinanza del 26 novembre 20031 sulle
@@ -74,27 +74,55 @@ Paese
 
 Base legale
 
+Austria
+Direttiva 70/524/CEE del
+Belgio
+Consiglio, del 23 novembre
+Cipro
+1970
+Danimarca
+Estonia
+Direttiva 96/22/CE del ConsiFinlandia
+glio, del 29 aprile 1996 concerFrancia
+nente il divieto d’utilizzazione
+Germania
+di talune sostanze ad azione
+Gran Bretagna
+ormonale, tireostatica e delle
+Grecia
+sostanze β-agoniste nelle
+Irlanda
+produzioni animali e che
+Italia
+abroga le direttive 81/602/CEE,
+Lettonia
+88/146/CEE e 88/299/CEE
+Lituania
+Lussemburgo
+Direttiva 96/22/CE del ConsiMalta
+glio del 29 aprile 1996 concerPaesi Bassi
+nente il divieto d’utilizzazione
+Polonia
+di talune sostanze ad azione
+Portogallo
+ormonale, tireostatica e delle
+Repubblica Ceca sostanze β-agoniste nelle
+Slovacchia
+produzioni animali e che
+Slovenia
+abroga le direttive 81/602/CEE,
+Spagna
+88/146/CEE e 88/299/CEE
+Svezia
+Ungheria
+Regolamento (CEE) 2092/91
+del Consiglio, del 24 giugno
+1991
+
 Categoria di animali
 
-Austria
-Belgio
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Irlanda
-Italia
-Lussemburgo
-Paesi Bassi
-Portogallo
-Spagna
-Svezia
-
-Direttiva 70/524/CEE
-del Consiglio,
-del 23 novembre 1970
+Divieto
+equiparabile per
 
 Bovini, equini, ovini, Ormoni e ASAM
 caprini, selvaggina da
@@ -103,48 +131,13 @@ faraone, oche, anatre,
 piccioni e quaglie da
 allevamento
 
-Direttiva 96/22/CE del
-Consiglio, del 29 aprile 1996
-concernente il divieto
-d’utilizzazione di talune
-sostanze ad azione ormonale,
-tireostatica e delle sostanze
-β-agoniste nelle produzioni
-animali e che abroga le
-direttive 81/602/CEE,
-88/146/CEE e 88/299/CEE
+Suini, polli da ingrasso, Ormoni
+tacchini da ingrasso,
+conigli domestici
 
-Divieto
-equiparabile per
-
-Direttiva 96/22/CE del
-Consiglio, del 29 aprile 1996
-concernente il divieto
-d’utilizzazione di talune
-sostanze ad azione ormonale,
-tireostatica e delle sostanze
-β-agoniste nelle produzioni
-animali e che abroga le
-direttive 81/602/CEE,
-88/146/CEE e 88/299/CEE
-
-Suini, polli da
-ingrasso, tacchini
-da ingrasso, conigli
-domestici
-
-Ormoni
-
-Regolamento (CEE) 2092/91
-del Consiglio,
-del 24 giugno 1991
-
-Suini, polli da
-ingrasso, tacchini
-da ingrasso di
+Suini, polli da ingrasso, Ormoni e ASAM
+tacchini da ingrasso di
 produzione biologica
-
-Ormoni e ASAM
 
 Argentina
 
@@ -165,16 +158,30 @@ Equini, ovini, caprini, Ormoni e ASAM
 conigli domestici,
 selvaggina da
 allevamento biungulata
+
+Botswana
+
+2
+
+2
+
+Statutory Instrument
+No. 103 of 1987
+
 Pollame domestico
-
-2
-
-2
 
 Ormoni
 
-Aggiornato giusta il n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977) e del
-1° lug. 2004 (RU 2004 3533).
+Bovini, equini,
+ovini, caprini, suini,
+pollame domestico,
+conigli domestici,
+selvaggina da allevamento biungulata
+
+Ormoni
+
+Aggiornato giusta il n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977), del 1° lug.
+2004 (RU 2004 3533) e del 29 lug. 2004 (RU 2004 3647).
 
 916.511
 
@@ -188,19 +195,6 @@ Categoria di animali
 
 Divieto
 equiparabile per
-
-Botswana
-
-Statutory Instrument
-No. 103 of 1987
-
-Bovini, equini,
-ovini, caprini, suini,
-pollame domestico,
-conigli domestici,
-selvaggina da allevamento biungulata
-
-Ormoni
 
 Brasile
 
@@ -289,6 +283,17 @@ domestico, conigli
 domestici, selvaggina da
 allevamento biungulata
 
+Israele
+
+Control of goods and services
+order (Poultry treated with
+hormones or fed chemical
+substances), 5920–1959
+
+Pollame domestico
+
+Ormoni
+
 3
 
 916.511
@@ -303,17 +308,6 @@ Categoria di animali
 
 Divieto
 equiparabile per
-
-Israele
-
-Control of goods and services
-order (Poultry treated with
-hormones or fed chemical
-substances), 5920–1959
-
-Pollame domestico
-
-Ormoni
 
 Namibia
 
@@ -345,81 +339,12 @@ Paraguay
 
 Decree No 19.268/06/66
 
-Polonia
-
-Allegato alla pubblicazione del Equini, caprini, faraone, Ormoni e ASAM
-30 dicembre 2000 concernente
-oche, anatre, piccioni,
-i prodotti farmaceutici ed i
-quaglie da allevamento,
-materiali medici autorizzati per selvaggina da
-il foraggiamento degli animali in allevamento biungulata
-Polonia
-
-Repubblica
-Ceca
-
-Art. 4 della legge sugli
-alimenti per gli animali
-del 23 agosto 2001
-
-Bovini, ovini, suini,
-polli da ingrasso,
-tacchini da ingrasso,
-conigli domestici
-
-Annex No. 14 to Decree
-No. 451/2000 Coll.
-(Part B1 + Part C1)
-Veterinary Act No. 287/1999
-Coll. (Section 3, Paragraph 2)
-
-Equini, ovini, caprini, Ormoni e ASAM
-faraone, oche, anatre,
-piccioni, quaglie da
-allevamento, selvaggina
-da allevamento
-biungulata
-
-Act No. 242 from 29. July 2000
-
-4
-
 Bovini, equini, ovini, Ormoni
 caprini, suini, pollame
 domestico, conigli
 domestici, selvaggina
 da allevamento
 biungulata
-
-Ormoni
-
-Bovini, suini, polli
-da ingrasso, tacchini
-da ingrasso, conigli
-domestici
-
-Ormoni
-
-Bovini, suini, polli
-da ingrasso, tacchini
-da ingrasso di
-produzione biologica
-
-Ormoni e ASAM
-
-916.511
-
-Paesi esentati dall’obbligo di dichiarazione
-
-Paese
-
-Base legale
-
-Categoria di animali
-
-Divieto
-equiparabile per
 
 Romania
 
@@ -468,47 +393,12 @@ conigli domestici,
 selvaggina da
 allevamento biungulata
 
-Ungheria
-
-Allegato 1 dell’ordinanza
-del Ministero dell’agricoltura
-n. 41/1997 (28.V.);
-legge n. 1995/XC II
-concernente la produzione
-e la distribuzione di foraggi e
-ordinanza sull’esecuzione
-
-Equini, caprini,
-Ormoni e ASAM
-selvaggina da
-allevamento biungulata
-
 Uruguay
-
-Bovini, ovini, suini,
-pollame domestico,
-conigli domestici
-
-Ormoni
-
-Common decree of the Minister Bovini, ovini, suini e
-of Agriculture and Rural
-pollame domestico di
-Development and the Minister
-produzione biologica
-of Environmental Protection
-and Water No: 82/2002. (IX. 4.)
-FVM-KvVM
-
-Ormoni e ASAM
 
 Decree 915/988
 Decree 328/93
 
 Equini
-
-Ormoni e
-ASAM
 
 Decree 915/988
 
@@ -519,11 +409,14 @@ domestici, selvaggina da
 allevamento
 biungulata
 
-5
+4
+
+Ormoni e
+ASAM
 
 916.511
 
-Agricoltura
+Paesi esentati dall’obbligo di dichiarazione
 
 Paese
 
@@ -549,8 +442,6 @@ pollame domestico
 
 Zimbabwe
 
-6
-
 Control of Goods (Livestock
 Bovini, ovini, caprini,
 Hormones) Regulations 1988
@@ -563,20 +454,17 @@ equiparabile per
 Ormoni
 Ormoni
 
+5
+
 916.511
 
-Paesi esentati dall’obbligo di dichiarazione
+Agricoltura
 
 Allegato 2
 (art. 3)
 Paese
 
 Base legale
-
-Categoria di animali
-
-Divieto equiparabile
-per
 
 Austria
 Belgio
@@ -607,10 +495,9 @@ di tale metodo sui prodotti
 agricoli e sulle derrate
 alimentari
 
-7
+6
 
-916.511
+Categoria di animali
 
-8
-
-Agricoltura
+Divieto equiparabile
+per
