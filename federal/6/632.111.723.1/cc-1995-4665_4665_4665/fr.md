@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040101-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 2 décembre 2003)
+du 26 octobre 1995 (Etat le 30 mars 2004)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
@@ -43,8 +43,8 @@ ex
 3020
 
 23.60
-25.10b
-219.—b
+24.80b
+216.70b
 
 ex
 
@@ -60,12 +60,12 @@ ex
 ex
 9110/9910
 
-348.20
-398.40
-393.50c
-651.80
-137.90
-136.20c
+342.30
+396.60
+389.40c
+618.90
+137.30
+134.80c
 
 ex 0405. 1011/1019
 ex
@@ -73,9 +73,9 @@ ex
 ex
 9010/9090
 
-1081.30
-734.30
-767.40
+1077.80
+729.80
+765.—
 
 0408. 1110/1190
 ex
@@ -84,29 +84,29 @@ ex
 215.15
 82.95d
 
-0408. 9110/9190
-9910/9990
-
 Taux par 100 kg
 poids effectif
 Fr.
+
+0408. 9110/9190
+9910/9990
 
 156.73
 43.23
 
 1101. 0029
 
-95.60
+90.20
 
 1102. 1029
 
-95.60
+90.20
 
 1103. 1199
 1919
 
-95.60
-95.60
+90.20
+90.20
 
 ex 1104. 1919
 ex
@@ -116,10 +116,10 @@ ex
 ex
 3089
 
-95.60
-95.60
-88.30e
-58.40f
+90.20
+90.20
+88.90e
+58.70f
 
 1701. 1100
 1200
@@ -135,8 +135,7 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 14 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4207).
+Nouvelle teneur selon le ch. I de l’O du DFF du 17 mars 2004 (RO 2004 1589).
 
 1
 
@@ -235,17 +234,17 @@ RS 632.10 annexe
 Pour fabriquer des glaces comestibles:
 Taux
 ex 0401.2010/2090
-1.20
+8.40
 ex 0401.3020
--.—
+65.70
 L’intéressé renonce à son droit d’importer
 Pour la fabrication de produits du numéro de tarif 2103.9000
 1.05
 Pour les marchandises du no 1904.10 du tarif.
 Pour les autres marchandises relevant des chap. 15 à 22
-Pour les marchandises importées à un taux de droit réduit, c'est le taux réduit qui est
+Pour les marchandises importées à un taux de droit réduit, c’est le taux réduit qui est
 applicable
-A l'état de sirop
+A l’état de sirop
 
 Art. 2
 
