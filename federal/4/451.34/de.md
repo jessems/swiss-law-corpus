@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Verordnung vom 15. Juni 2001 über den Schutz der Amphibienlaichgebiete von nationaler Bedeutung (Amphibienlaichgebiete-Verordnung; AlgV)"
 short: "AlgV"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20010801-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von nationaler Bedeutung
 451.34
 
 (Amphibienlaichgebiete-Verordnung; AlgV)
-vom 15. Juni 2001 (Stand am 25. September 2001)
+vom 15. Juni 2001 (Stand am 4. Februar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661 über
@@ -84,10 +84,10 @@ Umschreibung der Objekte
 1 Die Objekte werden in einer besonderen Publikation umschrieben. Diese bildet als
 
 Anhang 3 Bestandteil dieser Verordnung.
-2 Die Publikation kann jederzeit bei der Bundeskanzlei, beim Bundesamt für Um-
+2 Die Publikation kann jederzeit beim Bundesamt für Umwelt, Wald und Landschaft
 
-welt, Wald und Landschaft (Bundesamt) und bei den Kantonen eingesehen werden.
-Die Kantone bezeichnen die entsprechenden Stellen.
+(Bundesamt) und bei den Kantonen eingesehen werden.2 Die Kantone bezeichnen
+die entsprechenden Stellen.
 Art. 5
 
 Abgrenzung der Objekte
@@ -140,8 +140,11 @@ Abweichungen vom Schutzziel
 bundene Vorhaben, die einem überwiegenden öffentlichen Interesse von ebenfalls
 nationaler Bedeutung dienen. Verursacherinnen und Verursacher sind zu bestmöglichen Schutz-, Wiederherstellungs- oder ansonst angemessenen Ersatzmassnahmen
 zu verpflichten.
+2
 
 2
+
+Fassung gemäss Ziff. I 4 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG (AS 2003 249).
 
 Amphibienlaichgebiete
 
@@ -160,11 +163,11 @@ der Nutzung bestehender Fischzuchtanlagen;
 
 c.
 
-Massnahmen nach dem Gewässerschutzgesetz vom 24. Januar 19912;
+Massnahmen nach dem Gewässerschutzgesetz vom 24. Januar 19913;
 
 d.
 
-Massnahmen nach der Altlasten-Verordnung vom 26. August 19983;
+Massnahmen nach der Altlasten-Verordnung vom 26. August 19984;
 
 e.
 
@@ -185,7 +188,7 @@ Unterhaltsmassnahmen Gegenstand der Vereinbarung nach Artikel 5 Absatz 2.
 2 Die Kantone sorgen insbesondere dafür, dass Pläne und Vorschriften, welche die
 
 zulässige Nutzung des Bodens im Sinne des Raumplanungsgesetzes vom 22. Juni
-19794 regeln, mit dieser Verordnung übereinstimmen.
+19795 regeln, mit dieser Verordnung übereinstimmen.
 Art. 9
 
 Fristen
@@ -211,9 +214,9 @@ Pflichten des Bundes
 1 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
 
 sind bei ihrer Tätigkeit zur schutzzielgerechten Erhaltung der Objekte verpflichtet.
-2
 3
 4
+5
 
 SR 814.20
 SR 814.680
@@ -245,7 +248,7 @@ nach dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 5, 8, 11 und
 
 16 dieser Verordnung richten sich nach den Artikeln 17 und 19 der Verordnung
-vom 16. Januar 19915 über den Natur- und Heimatschutz (NHV).
+vom 16. Januar 19916 über den Natur- und Heimatschutz (NHV).
 Art. 15
 
 Empfehlungen des Bundesamtes
@@ -259,8 +262,8 @@ Art. 16
 1 Der Schutz der im Anhang 4 aufgezählten Objekte richtet sich bis zum Entscheid
 
 über ihre Aufnahme in den Anhang 1 oder 2 nach Artikel 29 Absatz 1 Buchstabe a
-NHV6 und nach Artikel 10 dieser Verordnung.
-2 Diese Objekte sind in den Vernehmlassungsunterlagen vom 21. Juni 19947 um-
+NHV7 und nach Artikel 10 dieser Verordnung.
+2 Diese Objekte sind in den Vernehmlassungsunterlagen vom 21. Juni 19948 um-
 
 schrieben. Sie können bei den in Artikel 4 Absatz 2 bezeichneten Stellen eingesehen
 werden.
@@ -270,9 +273,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2001 in Kraft.
 
-5
 6
 7
+8
 
 4
 
@@ -293,7 +296,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)8
+Gemeinde(n)9
 
 Kanton Zürich
 ZH
@@ -397,7 +400,7 @@ ZH
 444
 450
 
-8
+9
 
 Amtliches Gemeindeverzeichnis der Schweiz, Mutation Nr. 50, Juni 2001
 
@@ -680,18 +683,18 @@ Rüti
 Winterthur
 Zürich
 Adliswil, Zürich
-Dietikon9
-Altikon10
-Kappel a.A., Knonau11
+Dietikon10
+Altikon11
+Kappel a.A., Knonau12
 
 Kanton Bern
 
 BE 240
 BE 254
 BE 262
-9
 10
 11
+12
 
 Büeltigen-Weiher
 Kallnach
@@ -928,7 +931,7 @@ Oberbipp
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière12
+La Ferrière13
 
 BE
 BE
@@ -1004,7 +1007,7 @@ LU
 434
 454
 
-12
+13
 
 Das Objekt liegt in den Gemeinden La Ferrière BE/La Chaux-de-Fonds NE/Les Bois JU
 
@@ -1304,7 +1307,7 @@ Steinhauser Weiher
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen13
+Baar, Steinhausen14
 
 FR
 FR
@@ -1348,7 +1351,7 @@ Les Dailles
 Sur Plian, Les Cases
 Auried
 
-13
+14
 
 Das Objekt befindet sich in den Gemeinden Baar, Steinhausen ZG/Kappel a.A.,
 Knonau ZH
@@ -1607,7 +1610,7 @@ AR 118
 
 Wissenbachschlucht
 
-Herisau14
+Herisau15
 
 Kanton Appenzell Innerrhoden
 Keine Objekte
@@ -1664,7 +1667,7 @@ St. Margrethen
 Thal
 Thal
 
-14
+15
 
 Das Objekt liegt in den Gemeinden Herisau AR/Flawil SG
 
@@ -1747,8 +1750,8 @@ Gossau
 Gossau
 Gossau, St. Gallen
 Waldkirch
-Flawil15
-Muolen16
+Flawil16
+Muolen17
 
 SG
 SG
@@ -1820,8 +1823,8 @@ TG
 118
 40
 
-15
 16
+17
 
 Das Objetk befindet sich in den Gemeinden Flawil SG/Herisau AR
 Das Objekt befindet sich in den Gemeinden Muolen SG/Amriswil, ZihlschlachtSitterdorf TG
@@ -1998,7 +2001,7 @@ Neugüeter
 Isola Sgraver
 
 Maienfeld
-San Vittore17
+San Vittore18
 
 Kanton Aargau
 AG
@@ -2087,7 +2090,7 @@ Kohlschwärzi
 Schümel
 Graströchni Hard
 
-17
+18
 
 16
 
@@ -2315,7 +2318,7 @@ Jonen, Rottenschwil
 Rottenschwil
 Sarmenstorf
 Sins
-Spreitenbach18
+Spreitenbach19
 Staffelbach
 Stetten
 Strengelbach
@@ -2451,7 +2454,7 @@ Lindimatt
 Eggimoos
 Friedgraben
 
-18
+19
 
 Das Objekt liegt in den Gemeinden Spreitenbach AG/Dietikon ZH
 
@@ -2580,16 +2583,16 @@ Kiesgrube Schürliwiesen
 Güttingersrüti
 Aue N Aachmündung
 
-19
+20
 
 Das Objekt befindet sich in den Gemeinden Amriswil, Zihlschlacht-Sitterdorf TG/
 Muolen SG
 Das Objekt befindet sich in den Gemeinden Uesslingen-Buch TG/Altikon ZH
 
-20
+21
 
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf19
+Amriswil, ZihlschlachtSitterdorf20
 Hohentannen
 Frauenfeld
 Gachnang
@@ -2597,7 +2600,7 @@ Felben-Wellhausen,
 Frauenfeld
 Neunforn
 Hüttlingen, Thundorf
-Uesslingen-Buch20
+Uesslingen-Buch21
 Kreuzlingen, Lengwil
 Kreuzlingen
 Eschenz, Wagenhausen
@@ -2732,7 +2735,7 @@ Pozza Moreggi Pedrinate
 Stagno Pra Vicc
 Prato Grande
 
-21
+22
 
 Das Objekt befindet sich in den Gemeinden Lumino TI/San Vittore GR
 
@@ -2744,7 +2747,7 @@ Locarno
 Gudo
 Gudo
 Gudo
-Lumino21
+Lumino22
 Medeglia
 Gudo, Sant’Antonino
 Biasca, Malvaglia
@@ -3110,7 +3113,7 @@ Pointe du Grain
 Biaufond
 
 Bevaix, Cortaillod
-La Chaux-de-Fonds22
+La Chaux-de-Fonds23
 
 GE
 GE
@@ -3194,7 +3197,7 @@ JU
 4900
 5001
 
-22
+23
 
 Das Objekt liegt in den Gemeinden La Chaux-de-Fonds NE/La Ferrière BE/Les Bois JU
 
@@ -3294,7 +3297,7 @@ Bonfol, Vendlincourt
 Bonfol
 Bonfol
 Courgenay
-Les Bois23
+Les Bois24
 
 JU
 JU
@@ -3330,7 +3333,7 @@ BE
 8400
 1139
 
-23
+24
 
 Das Objekt liegt in den Gemeinden Les Bois JU/La Ferrière BE/La Chaux-de-Fonds NE
 
@@ -3349,7 +3352,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)24
+Gemeinde(n)25
 
 Kanton Zürich
 ZH 61
@@ -3450,7 +3453,7 @@ Inwil
 Inwil
 Kulmerau
 
-24
+25
 
 Amtliches Gemeindeverzeichnis der Schweiz, Mutation Nr. 50, Juni 2001
 
@@ -3752,9 +3755,9 @@ Anhang 3
 (Art. 4 Abs. 1)
 
 Umschreibung der Amphibienlaichgebiete
-von nationaler Bedeutung25
+von nationaler Bedeutung26
 
-25
+26
 
 28
 
@@ -3775,7 +3778,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)26
+Gemeinde(n)27
 
 Kanton Bern
 BE
@@ -3894,7 +3897,7 @@ Walperswil
 Oberwil i. S.
 Reutigen
 
-26
+27
 
 Amtliches Gemeindeverzeichnis der Schweiz, Mutation Nr. 50, Juni 2001
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Ordinanza del 15 giugno 2001 sulla protezione dei siti di riproduzione di anfibi di importanza nazionale (Ordinanza sui siti di riproduzione degli anfibi; OSRA)"
 short: "OSRA"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20010801-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ importanza nazionale
 451.34
 
 (Ordinanza sui siti di riproduzione degli anfibi; OSRA)
-del 15 giugno 2001 (Stato 25 settembre 2001)
+del 15 giugno 2001 (Stato 4 febbraio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661 sulla
@@ -87,10 +87,10 @@ Descrizione degli oggetti
 1 Gli oggetti sono descritti in una pubblicazione speciale. Quale allegato 3, essa è
 
 parte integrante della presente ordinanza.
-2 La pubblicazione può essere consultata in qualsiasi momento presso la Cancelleria
+2 La pubblicazione può essere consultata in ogni momento presso l’Ufficio federale
 
-federale, l’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP) e
-presso i Cantoni. I Cantoni designano i servizi competenti.
+dell’ambiente, delle foreste e del paesaggio (Ufficio federale, UFAFP) e presso i
+Cantoni.2 I Cantoni designano i servizi competenti.
 Art. 5
 
 Delimitazione degli oggetti
@@ -142,19 +142,26 @@ Deroghe allo scopo della protezione
 getti a ubicazione vincolata e utili a un interesse pubblico preponderante, parimenti
 d’importanza nazionale. Il responsabile è tenuto ad adottare le migliori misure di
 protezione e di ripristino possibili, o provvedimenti sostitutivi adeguati.
+
+2
+
+2
+
+Nuovo testo giusta il n. I 4 dell’O del 15 gen. 2003 che modifica le disposizioni sulla
+consultazione delle pubblicazioni relative alle ordinanze sui biotopi conformemente
+all’art. 18a LPN (RU 2003 249).
+
+Siti di riproduzione degli anfibi
+
+451.34
+
 2 È inoltre possibile derogare allo scopo della protezione degli oggetti fissi in caso
 di:
 
 a.
 
-2
-
 lavori di manutenzione necessari alla protezione dalle piene, in particolare
 nel perimetro di zone di deposito di ghiaia e di bacini di ritenuta delle piene;
-
-Siti di riproduzione degli anfibi
-
-451.34
 
 b.
 
@@ -162,11 +169,11 @@ utilizzazione di impianti di piscicoltura esistenti;
 
 c.
 
-misure giusta la legge del 24 gennaio 19912 sulla protezione delle acque;
+misure giusta la legge del 24 gennaio 19913 sulla protezione delle acque;
 
 d.
 
-misure giusta l’ordinanza del 26 agosto 19983 sui siti contaminati;
+misure giusta l’ordinanza del 26 agosto 19984 sui siti contaminati;
 
 e.
 
@@ -185,7 +192,7 @@ adottano le misure di protezione e di manutenzione atte al raggiungimento dello
 scopo della protezione. Nel caso di oggetti mobili, tali misure di protezione e di manutenzione sono oggetto degli accordi giusta l’articolo 5 capoverso 2.
 2 I Cantoni provvedono segnatamente affinché i piani e le prescrizioni che regolano
 
-l’utilizzazione del suolo consentita ai sensi della legge del 22 giugno 19794 sulla
+l’utilizzazione del suolo consentita ai sensi della legge del 22 giugno 19795 sulla
 pianificazione del territorio corrispondano a tale ordinanza.
 Art. 9
 
@@ -206,7 +213,22 @@ Riparazione dei danni
 
 I Cantoni vigilano affinché i danni precedentemente arrecati all’oggetto siano riparati, per quanto possibile, non appena se ne presenti l’occasione. Nel caso di oggetti
 mobili saranno considerati gli accordi giusta l’articolo 5 capoverso 2.
+
+3
+4
+5
+
+RS 814.20
+RS 814.680
+RS 700
+
+3
+
+451.34
+
 Art. 12
+
+Protezione della natura e del paesaggio
 
 Obblighi della Confederazione
 
@@ -216,22 +238,7 @@ suoi istituti e le sue aziende, sono tenuti a conservare intatti gli oggetti fis
 2 Essi adottano le misure previste agli articoli 8, 10 e 11, nei settori in cui sono
 
 competenti in virtù della legislazione speciale.
-
-2
-3
-4
-
-RS 814.20
-RS 814. 680
-RS 700
-
-3
-
-451.34
-
 Art. 13
-
-Protezione della natura e del paesaggio
 
 Resoconto
 
@@ -247,7 +254,7 @@ Prestazioni della Confederazione
 previsti dalla presente ordinanza.
 2 Le indennità della Confederazione per le misure previste agli articoli 5, 8, 11 e 16
 
-della presente ordinanza sono rette dagli articoli 17 e 19 dell’ordinanza del 16 gennaio 19915 sulla protezione della natura e del paesaggio (OPN).
+della presente ordinanza sono rette dagli articoli 17 e 19 dell’ordinanza del 16 gennaio 19916 sulla protezione della natura e del paesaggio (OPN).
 Art. 15
 
 Raccomandazioni dell’UFAFP
@@ -259,11 +266,11 @@ Disposizione transitoria
 
 1 Sino alla decisione su un loro inserimento nell’allegato 1 o 2, la protezione degli
 
-oggetti elencati nell’allegato 4 si basa sull’articolo 29 capoverso 1 lettera a OPN6,
+oggetti elencati nell’allegato 4 si basa sull’articolo 29 capoverso 1 lettera a OPN7,
 nonché sull’articolo 10 della presente ordinanza.
 2 Tali oggetti sono descritti nella documentazione relativa alla procedura di consul-
 
-tazione del 21 giugno 19947. Detta documentazione può essere consultata presso i
+tazione del 21 giugno 19948. Detta documentazione può essere consultata presso i
 servizi indicati all’articolo 4 capoverso 2.
 Art. 17
 
@@ -271,9 +278,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2001.
 
-5
 6
 7
+8
 
 4
 
@@ -294,7 +301,7 @@ N.
 
 Località
 
-Comune(i)8
+Comune(i)9
 
 Cantone di Zurigo
 ZH
@@ -398,7 +405,7 @@ ZH
 444
 450
 
-8
+9
 
 Elenco ufficiale dei comuni della Svizzera, mutazione n. 50, giugno 2001
 
@@ -681,9 +688,9 @@ Rüti
 Winterthur
 Zürich
 Adliswil, Zürich
-Dietikon9
-Altikon10
-Kappel a.A., Knonau11
+Dietikon10
+Altikon11
+Kappel a.A., Knonau12
 
 Cantone di Berna
 
@@ -691,9 +698,9 @@ BE 240
 BE 254
 BE 262
 
-9
 10
 11
+12
 
 Büeltigen-Weiher
 Kallnach
@@ -928,7 +935,7 @@ Oberbipp
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière12
+La Ferrière13
 
 BE
 BE
@@ -1002,7 +1009,7 @@ LU
 425
 434
 
-12
+13
 
 L’oggetto è situato nei Comuni di La Ferrière BE/La Chaux-de-Fonds NE/Les Bois JU
 
@@ -1305,7 +1312,7 @@ Steinhauser Weiher
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen13
+Baar, Steinhausen14
 
 FR
 FR
@@ -1346,7 +1353,7 @@ Les Nex
 Les Dailles
 Sur Plian, Les Cases
 
-13
+14
 
 L’oggetto è situato nei Comuni di Baar, Steinhausen ZG/Kappel a.A., Knonau ZH
 
@@ -1606,7 +1613,7 @@ AR 118
 
 Wissenbachschlucht
 
-Herisau14
+Herisau15
 
 Cantone di Appenzello Interno
 Nessun oggetto
@@ -1659,7 +1666,7 @@ Rheineck, Thal
 St. Margrethen
 Thal
 
-14
+15
 
 L’oggetto è situato nei Comuni di Herisau AR/Flawil SG
 
@@ -1744,8 +1751,8 @@ Gossau
 Gossau
 Gossau, St. Gallen
 Waldkirch
-Flawil15
-Muolen16
+Flawil16
+Muolen17
 
 SG
 SG
@@ -1819,8 +1826,8 @@ TG
 118
 40
 
-15
 16
+17
 
 L’oggetto è situato nei Comuni di Flawil SG/Herisau AR
 L’oggetto è situato nei Comuni di Muolen SG/Amriswil, Zihlschlacht-Sitterdorf TG
@@ -1997,7 +2004,7 @@ Neugüeter
 Isola Sgraver
 
 Maienfeld
-San Vittore17
+San Vittore18
 
 Cantone di Argovia
 AG
@@ -2086,7 +2093,7 @@ Kohlschwärzi
 Schümel
 Graströchni Hard
 
-17
+18
 
 16
 
@@ -2314,7 +2321,7 @@ Jonen, Rottenschwil
 Rottenschwil
 Sarmenstorf
 Sins
-Spreitenbach18
+Spreitenbach19
 Staffelbach
 Stetten
 Strengelbach
@@ -2450,7 +2457,7 @@ Lindimatt
 Eggimoos
 Friedgraben
 
-18
+19
 
 L’oggetto è situato nei Comuni di Spreitenbach AG/Dietikon ZH
 
@@ -2514,14 +2521,14 @@ Biessenhofer Weiher
 Hudelmoos
 
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf19
+Amriswil, ZihlschlachtSitterdorf20
 Hohentannen
 Frauenfeld
 Gachnang
 Felben-Wellhausen, Frauenfeld
 Neunforn
 Hüttlingen, Thundorf
-Uesslingen-Buch20
+Uesslingen-Buch21
 Kreuzlingen, Lengwil
 Kreuzlingen
 Eschenz, Wagenhausen
@@ -2595,8 +2602,8 @@ Kiesgrube Schürliwiesen
 Güttingersrüti
 Aue N Aachmündung
 
-19
 20
+21
 
 L’oggetto è situato nei Comuni di Amriswil, Zihlschlacht-Sitterdorf TG/Muolen SG
 L’oggetto è situato nei Comuni di Uesslingen-Buch TG/Altikon ZH
@@ -2722,7 +2729,7 @@ Pozza Moreggi Pedrinate
 Stagno Pra Vicc
 Prato Grande
 
-21
+22
 
 L’oggetto è situato nei Comuni di Lumino TI/San Vittore GR
 
@@ -2734,7 +2741,7 @@ Locarno
 Gudo
 Gudo
 Gudo
-Lumino21
+Lumino22
 Medeglia
 Gudo, Sant’Antonino
 Biasca, Malvaglia
@@ -3097,7 +3104,7 @@ Pointe du Grain
 Biaufond
 
 Cortaillod, Bevaix
-La Chaux-de-Fonds22
+La Chaux-de-Fonds23
 
 GE
 GE
@@ -3181,7 +3188,7 @@ JU
 4900
 5001
 
-22
+23
 
 L’oggetto è situato nei Comuni di La Chaux-de-Fonds NE/La Ferrière BE/Les Bois JU
 
@@ -3281,7 +3288,7 @@ Bonfol, Vendlincourt
 Bonfol
 Bonfol
 Courgenay
-Les Bois23
+Les Bois24
 
 JU
 JU
@@ -3317,7 +3324,7 @@ BE
 8400
 1139
 
-23
+24
 
 L’oggetto è situato nei Comuni di Les Bois JU/La Ferrière BE/La Chaux-de-Fonds NE
 
@@ -3336,7 +3343,7 @@ N.
 
 Localià
 
-Comune(i)24
+Comune(i)25
 
 Cantone di Zurigo
 ZH 61
@@ -3436,7 +3443,7 @@ Inwil
 Inwil
 Kulmerau
 
-24
+25
 
 Elenco ufficiale dei comuni della Svizzera, mutazione n. 50, giugno 2001
 
@@ -3738,9 +3745,9 @@ Allegato 3
 (art. 4 cpv. 1)
 
 Descrizione dei siti di riproduzione di anfibi di importanza
-nazionale25
+nazionale26
 
-25
+26
 
 28
 
@@ -3761,7 +3768,7 @@ N.
 
 Località
 
-Comune(i)26
+Comune(i)27
 
 Cantone di Berna
 BE
@@ -3880,7 +3887,7 @@ Walperswil
 Oberwil i. S.
 Reutigen
 
-26
+27
 
 Elenco ufficiale dei comuni della Svizzera, mutazione n. 50, giugno 2001
 
