@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20040101-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Ausdehnung der Selbsthilfemassnahmen
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und Produzentenorganisationen)
-vom 30. Oktober 2002 (Stand am 22. Dezember 2003)
+vom 30. Oktober 2002 (Stand am 29. Juni 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -199,9 +199,8 @@ Entscheidverfahren
 genehmigt eine Selbsthilfemassnahme und stellt dem Bundesrat das Begehren um
 deren Ausdehnung.
 2 Produzentenorganisationen müssen ihre Beschlüsse mit Zweidrittelmehrheit fällen.
-3 Branchenorganisationen fällen ihre Beschlüsse mit Zweidrittelmehrheit der Stim-
 
-men auf den Stufen Produktion, Verarbeitung und gegebenenfalls Handel.
+3 Branchenorganisationen fällen ihre Beschlüsse mit Zweidrittelmehrheit der Stimmen auf den Stufen Produktion, Verarbeitung und gegebenenfalls Handel.
 4 Vereinigt ein Betrieb zwei Drittel oder mehr der Stimmberechtigten seiner Stufe
 
 auf sich, werden die Stimmen der übrigen Stimmenden derselben Stufe ebenfalls
@@ -323,13 +322,13 @@ Durchführung der Massnahmen
 1 Die Branchen- und Produzentenorganisationen kontrollieren die Durchführung der
 
 Massnahmen.
+
 2 Sie stellen den Nichtmitgliedern die Beiträge in Rechnung.
 3 Betriebe oder Organisationen können beim Vollzug mitwirken.
 4 Die
 
 Branchen- und Produzentenorganisationen verfügen die Durchführung der
 Massnahmen, wenn die Betroffenen diese nicht ausführen. Sie verfügen die Beiträge, wenn die Betroffenen dies verlangen.
-
 5 In den Anhängen ist festgelegt, ob die Branchen- und Produzentenorganisationen
 
 Verwaltungsmassnahmen treffen können.
@@ -349,12 +348,12 @@ Art. 14
 
 Datenübermittlung
 
-1 Die in den Anhängen erwähnten Dienststellen übermitteln den Branchen- und
+1 Die in
 
+den Anhängen erwähnten Dienststellen übermitteln den Branchen- und
 Produzentenorganisationen auf Anfrage die für den Vollzug der Massnahmen erforderlichen Daten. Sie können ihre Kosten in Rechnung stellen.
-2 Die Daten dürfen nur für die in den Anhängen vorgesehenen Massnahmen ver-
 
-wendet werden.
+2 Die Daten dürfen nur für die in den Anhängen vorgesehenen Massnahmen verwendet werden.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 15
@@ -487,12 +486,11 @@ nach Artikel 2 Absatz 2 wird ermächtigt, folgende Beiträge von Nichtmitglieder
 einzuziehen:
 a.
 
-höchstens 1,5 Rappen je Kilogramm vermarktete Milch zugunsten der
-Massnahmen nach Ziffer 2.1;
+höchstens 1,3 Rappen je Kilogramm vermarktete Milch zugunsten der Massnahmen nach Ziffer 2.1;
 
 b.
 
-höchstens 0,525 Rappen je Kilogramm vermarktete Milch zugunsten der
+höchstens 0,725 Rappen je Kilogramm vermarktete Milch zugunsten der
 Massnahmen nach Ziffer 2.5.
 
 2. Verwendung der Beiträge
@@ -517,8 +515,8 @@ Milchindustrie (VMI) zu konsultieren.
 2.3. Wenn es technisch möglich ist, muss für Massnahmen nach Ziffer 2.1 eine Ausschreibung stattfinden.
 2.4. Mit dem Jahresbericht nach Artikel 13 sind die eingesetzten Mittel pro Firma
 zuhanden der Verwaltung mitzuteilen.
-2.5. Der nach Ziffer 1 Buchstabe b eingezogene Beitrag muss für folgende nationale
-oder regionale Selbsthilfemassnahmen zur markenneutralen Absatzförderung eingesetzt werden:
+2.5. Der nach Ziffer 1 Buchstabe b eingezogene Beitrag muss für folgende internationale, nationale oder regionale Selbsthilfemassnahmen zur markenneutralen
+Absatzförderung im In- und Ausland eingesetzt werden:
 
 4
 
@@ -539,17 +537,23 @@ d.
 Öffentlichkeitsarbeit über ernährungsphysiologischen Wert, Frische und
 Qualität von Milch und Milchprodukten;
 
-Bereinigt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4983).
+Bereinigt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4983) und vom 23. Juni 2004
+(AS 2004 3123).
 
 9
 
 919.117.72
-e.
 
 Landwirtschaft
 
-Branchenübergreifende Massnahmen in Zusammenarbeit mit der Agro-Marketing Suisse AMS.
+e.
+
+Branchenübergreifende Massnahmen in Zusammenarbeit mit der Agro-Marketing Suisse AMS;
+
+f.
+
+Marketingmassnahmen der Switzerland Cheese Marketing SCM zugunsten
+des Schweizer Käses.
 
 3. Weitergabe von Daten
 Die Administrationsstellen Milchkontingentierung und die TSM übermitteln dem
@@ -592,7 +596,6 @@ Das Bundesamt übermittelt dem SBV auf Anfrage die Adressen der Tierhalter sowie
 deren Tierbestände.
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
-
 5
 
 10
@@ -634,6 +637,14 @@ die von ihnen eingeführten Mengen.
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
 
+D. Branchenorganisation Emmentaler Switzerland
+1. Höhe der Beiträge
+1.1. Die «Emmentaler Switzerland» (ES) als Branchenorganisation nach Artikel 2
+Absatz 1 wird ermächtigt, von den Herstellern, die Nichtmitglieder sind, einen
+Beitrag von höchstens 17 Rappen je Kilogramm produzierten Emmentalers einzuziehen.
+1.2. Wird der Beitrag auf Grund der zu Emmentaler verarbeiteten Milchmenge
+berechnet, so ist ein Ausbeutefaktor von 8,15 anzuwenden.
+
 6
 
 SR 916.010
@@ -644,13 +655,6 @@ SR 916.010
 
 Landwirtschaft
 
-D. Branchenorganisation Emmentaler Switzerland
-1. Höhe der Beiträge
-1.1. Die «Emmentaler Switzerland» (ES) als Branchenorganisation nach Artikel 2
-Absatz 1 wird ermächtigt, von den Herstellern, die Nichtmitglieder sind, einen
-Beitrag von höchstens 17 Rappen je Kilogramm produzierten Emmentalers einzuziehen.
-1.2. Wird der Beitrag auf Grund der zu Emmentaler verarbeiteten Milchmenge
-berechnet, so ist ein Ausbeutefaktor von 8,15 anzuwenden.
 2. Verwendung der Beiträge
 Der nach Ziffer 1 erhobene Beitrag muss für folgende Massnahmen eingesetzt
 werden:
@@ -694,12 +698,6 @@ die zu «übrige Hartkäse vollfett» mit einem Laibgewicht von mehr als
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
 
-12
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
 E. Branchenorganisation Interprofession du Vacherin Fribourgeois
 1. Höhe der Beiträge
 1.1. Die Interprofession du Vacherin Fribourgeois als Branchenorganisation nach
@@ -711,6 +709,8 @@ Der nach Ziffer 1 erhobene Beitrag muss für folgende Massnahmen eingesetzt
 werden:
 a.
 
+12
+
 Werbung;
 
 b.
@@ -720,6 +720,10 @@ Public Relations;
 c.
 
 Messen und Ausstellungen.
+
+Branchen- und Produzentenorganisationen
+
+919.117.72
 
 3. Weitergabe von Daten
 Die Treuhandstelle Milch (TSM) übermittelt der Interprofession du Vacherin Fribourgeois auf Anfrage folgende Daten von jedem Betrieb, der Vacherin Fribourgeois oder «übrige Halbhartkäse vollfett» gemäss Produkteliste ASMB nach Buchstabe d herstellt:
@@ -747,12 +751,6 @@ die zu «übrige Halbhartkäse vollfett» mit einem Laibgewicht von 5 bis
 
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2005.
-
-13
-
-919.117.72
-
-Landwirtschaft
 
 F. Branchenorganisation Sbrinz Käse GmbH
 1. Höhe der Beiträge
@@ -785,6 +783,11 @@ die Adressen der Hersteller und, falls vorhanden, der Affineure;
 b.
 
 die hergestellte Menge Sbrinz (Grüngewicht) und Anzahl Laibe;
+13
+
+919.117.72
+
+Landwirtschaft
 
 c.
 
