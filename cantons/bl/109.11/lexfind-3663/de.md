@@ -1,0 +1,144 @@
+---
+jurisdiction: "BL"
+number: "109.11"
+title: "Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Zusammenarbeit der Behörden"
+lang: "de"
+version: "1977-10-18"
+source: "https://www.lexfind.ch/tolv/15622/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/3663"
+format: "pdf"
+---
+
+1
+
+109.11
+
+2
+
+Vereinbarung
+zwischen den Kantonen Basel-Stadt und
+Basel-Landschaft über die Zusammenarbeit der Behörden
+
+II.
+
+Vom 22. Februar 1977
+GS 26.577
+
+Die Regierungen der Kantone Basel-Stadt und Basel-Landschaft, in Ausführung
+des § 17a der Verfassung des Kantons Basel-Stadt vom 2. Dezember 1889 und
+des § 47bis der Staatsverfassung des Kantons Basel-Landschaft vom 4. April 1892,
+treffen folgende Vereinbarung:
+
+I.
+
+Zusammenarbeit der Regierungen
+
+§1
+1
+Die Regierungsräte der beiden Kantone treffen sich regelmässig, mindestens
+jedoch dreimal jährlich, zu gemeinsamen Sitzungen.
+2
+Den Vorsitz führt der Regierungspräsident des jeweiligen Tagungskantons.
+§2
+Sie entwickeln die Ziele der Zusammenarbeit der beiden Kantone, informieren
+sich laufend über Gesetzesrevisionen und Planungsprojekte und beraten alle
+Fragen von gemeinsamem Interesse.
+§3
+Sie bilden keine gemeinsame Behörde und fassen keine gemeinsamen Beschlüsse. Anträge zuhanden der beiden Parlamente, die partnerschaftliche Geschäfte
+betreffen, gehen von den einzelnen Regierungen aus.
+§4
+Zur gemeinsamen Bearbeitung von Sachfragen können die beiden Regierungen
+aus ihrer Mitte, aus Vertretern der kantonalen und kommunalen Verwaltungen
+oder aussenstehenden Fachleuten zusammengesetzte Arbeitsausschüsse einsetzen. Diese Ausschüsse erstatten den beiden Regierungen Bericht.
+
+41 - 1.5.1989
+
+109.11
+Zusammenarbeit der Parlamente
+
+§5
+Die Büros des Grossen Rates und des Landrates orientieren sich gegenseitig über
+die Tagesordnungen der beiden Parlamente sowie über Anzüge, Motionen,
+Postulate und Interpellationen, die sich auf Gegenstände von gemeinsamem
+Interesse beziehen.
+§6
+Die Ratsbüros und die Kommissionen der beiden Parlamente sind befugt,
+regelmässig oder nach Bedarf gemeinsame Sitzungen abzuhalten.
+§7
+Erfordert ein Geschäft seiner Natur nach das Zusammenwirken der beiden Parlamente, wie die Genehmigung von Verträgen oder Beschlüssen betreffend gemeinsame Institutionen, oder beschliessen die beiden Parlamente – auf Antrag
+der Regierungen oder von sich aus – ein Geschäft als partnerschaftliches zu
+behandeln, so finden bei dessen Beratung folgende Bestimmungen Anwendung:
+a. Die Ratsbüros haben die Behandlung des Geschäfts in den beiden Parlamenten zu koordinieren und zeitlich aufeinander abzustimmen.
+b. Setzen die Parlamente zur Beratung des Geschäfts Kommissionen ein, so
+tagen diese in der Regel gemeinsam. Die Kommissionen können Mitglieder
+der beiden Regierungen zur Erteilung von Aufschlüssen zu ihren Sitzungen
+einladen; ferner können sie von den beiden Regierungen ergänzende Berichte verlangen. Sie erstatten ihren Parlamenten gleichzeitig, aber getrennt
+Bericht und stellen Antrag.
+c. Hat eines der Parlamente zur Beratung des Geschäfts keine Kommission bestellt, so ist dessen Ratsbüro verpflichtet, für die nötige Koordination mit der
+Kommission des andern Parlaments zu sorgen.
+d. Die beiden Parlamente beraten partnerschaftliche Vorlagen getrennt und treffen unter Vorbehalt des Referendums selbständig den definitiven Entscheid.
+§8
+1
+Weichen die Beschlüsse der beiden Parlamente über eine partnerschaftliche
+Vorlage voneinander ab, so treten die vorberatenden Kommissionen zusammen
+mit dem Ziel, einen Einigungsvorschlag auszuarbeiten.
+2
+Hatte eines der Parlamente zunächst auf die Bestellung einer Kommission verzichtet, so hat das betreffende Ratsbüro die Wahl einer Kommission vorzunehmen
+oder eine ständige Kommission mit dem strittigen Geschäft zu betrauen.
+3
+Die beiden Kommissionen erstatten ihren Parlamenten über das Ergebnis der
+Einigungsverhandlungen Bericht.
+
+3
+
+109.11
+
+§9
+1
+Beschlüsse über partnerschaftliche Geschäfte gelten erst als zustandegekommen, nachdem sie von beiden Parlamenten gutgeheissen worden sind.
+2
+Kommt es auf die Berichte der Kommissionen hin nicht zu einem übereinstimmenden Beschluss der beiden Parlamente in einem als partnerschaftlich
+erklärten Geschäft, so fällt eine weitere Behandlung gemäss dieser Vereinbarung
+dahin.
+
+III.
+
+Volksabstimmung über partnerschaftliche Vorlagen
+
+§ 10
+Die Abstimmungen über partnerschaftliche Vorlagen sind in den beiden Kantonen
+gleichzeitig durchzuführen.
+
+IV.
+
+Schlussbestimmungen
+
+§ 11
+1
+Diese Vereinbarung kann jederzeit in gemeinsamem Einvernehmen an veränderte Verhältnisse angepasst werden.
+2
+Es ist beiden Kantonen unbenommen, mit andern Kantonen weitere Abkommen
+über gemeinsame Fragen abzuschliessen, sofern sie nichts enthalten, was dieser
+Vereinbarung zuwiderläuft.
+§ 12
+1
+Die Vereinbarung tritt nach ihrer Annahme durch die zuständigen Organe der
+beiden Kantone und der Genehmigung durch den Bundesrat1 auf den 18. Oktober
+19772 in Kraft.
+2
+Sie gilt vorerst für die Dauer von 10 Jahren. Sie kann ein Jahr vor ihrem Ablauf,
+erstmals auf den 18. Oktober 19873 gekündigt werden. Wird vom Kündigungsrecht
+nicht Gebrauch gemacht, so verlängert sich ihre Laufdauer jeweils stillschweigend
+um ein weiteres Jahr.
+
+1
+2
+3
+
+Vom Bundesrat am 19. September 1977 genehmigt.
+Beschluss der Regierungen der Kantone Basel-Stadt und Basel-Landschaft in der gemeinsamen Sitzung vom 18. Oktober
+1977.
+Beschluss der Regierungen der Kantone Basel-Stadt und Basel-Landschaft in der gemeinsamen Sitzung vom 18. Oktober
+1977.
+
+41 - 1.5.1989
