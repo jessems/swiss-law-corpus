@@ -4,8 +4,8 @@ sr: "412.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/194"
 title: "Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung)"
 lang: "de"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/194/19990101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-194-19990101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/194/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-194-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Verordnung
 412.103.1
 
 (Berufsmaturitätsverordnung)
-vom 30. November 1998 (Stand am 27. April 1999)
+vom 30. November 1998 (Stand am 21. Dezember 2004)
 
 Das Bundesamt für Berufsbildung und Technologie (Bundesamt),
-gestützt auf Artikel 29 Absatz 2 des Bundesgesetzes vom 19. April 19781 über die
-Berufsbildung (BBG),
+gestützt auf Artikel 29 Absatz 2 des Bundesgesetzes vom 19. April 19781
+über die Berufsbildung (BBG),
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -45,7 +45,20 @@ höheren Fachschulen sowie die Weiterbildung im Beruf selber.
 eine komplexere und anspruchsvollere berufliche Tätigkeit und ist in der Lage, in
 einer solchen Tätigkeit Verantwortung gegenüber sich selbst, Mitmenschen, Gesellschaft und Umwelt zu übernehmen und zur Förderung der Wettbewerbsfähigkeit der
 schweizerischen Wirtschaft beizutragen.
+
+AS 1999 1367
+1
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang
+Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557
+Anhang Ziff. I 1]. Siehe heute: das BG vom 13. Dez. 2002 (SR 412.10).
+
+1
+
+412.103.1
 Art. 3
+
+Spezialausbildung
 
 Berufsmaturitätsrichtungen
 
@@ -58,32 +71,24 @@ b.
 
 kaufmännische Richtung;
 
-AS 1999 1367
-SR 412.10
-
-1
-
-1
-
-412.103.1
-
-Spezialausbildung
-
 c.
 
 gestalterische Richtung;
 
 d.
 
-gewerbliche Richtung.
+gewerbliche Richtung;
 
+e.2 gesundheitliche und soziale Richtung;
+f.3
 Art. 4
 
+naturwissenschaftliche Richtung.
 Ausbildungsformen und -institutionen
 
-Die Berufsmaturität kann über folgende Ausbildungsformen in den ihnen entsprechenden Ausbildungsinstitutionen erworben werden:
-1
+1 Die Berufsmaturität kann über folgende Ausbildungsformen in den ihnen entspre-
 
+chenden Ausbildungsinstitutionen erworben werden:
 a.
 
 im Rahmen der beruflichen Grundausbildung in lehrbegleitenden Berufsmittelschulen (BMS);
@@ -100,9 +105,9 @@ nach einer beruflichen Grundausbildung in Ausbildungslehrgängen an Vollzeit- od
 
 einer gewerblich-industriellen, kaufmännischen oder gestalterischen Berufsschule
 geführt werden.
-3 Das Bundesamt kann auf Antrag der kantonalen Behörde andere Ausbildungsformen
+3 Das Bundesamt kann auf Antrag der kantonalen Behörde andere Ausbildungsfor-
 
-und Ausbildungsinstitutionen bewilligen.
+men und Ausbildungsinstitutionen bewilligen.
 
 2. Kapitel: Ausbildungsformen und -institutionen
 1. Abschnitt:
@@ -112,9 +117,24 @@ Art. 5
 Dauer
 
 1 Die BMS-Ausbildung dauert mindestens sechs Semester.
-2 Sie beginnt in der Regel im Verlauf des ersten Lehrjahres. Bei Lehren mit vierjäh-
+2 Sie beginnt in der Regel im Verlauf des ersten Lehrjahres. Bei Lehren mit vier-
 
-riger Dauer muss sie spätestens zu Beginn des zweiten Lehrjahres anfangen.
+jähriger Dauer muss sie spätestens zu Beginn des zweiten Lehrjahres anfangen.
+
+2
+3
+
+2
+
+Eingefügt durch Ziff. I der V des BBT vom 25. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5041).
+Eingefügt durch Ziff. I der V des BBT vom 25. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5041).
+
+Berufsmaturitätsverordnung
+
+412.103.1
+
 3 Der Pflichtunterricht nach dem Lehrplan für den beruflichen Unterricht und die
 
 BMS-Ausbildung dürfen zusammen zwei Tage pro Woche im Durchschnitt nicht
@@ -137,13 +157,6 @@ ergänzend zum Pflichtunterricht (additives Modell).
 2 Wenn es die Gegebenheiten der Schule erlauben, wird die Ausbildung nach dem
 
 integrativen Modell organisiert.
-
-2
-
-Berufsmaturitätsverordnung
-
-412.103.1
-
 3 Die Klassen werden in der Regel nach Berufsmaturitätsrichtungen gebildet. Soweit
 
 es inhaltlich, pädagogisch und schulorganisatorisch sinnvoll ist, können Klassen
@@ -159,9 +172,9 @@ Art. 7
 
 Integratives Modell
 
-1 Wird die BMS-Ausbildung nach dem integrativen Modell organisiert, so werden für
+1 Wird die BMS-Ausbildung nach dem integrativen Modell organisiert, so werden
 
-die BMS-Ausbildung Klassen geführt, die ausschliesslich durch Berufsmaturandinnen und Berufsmaturanden eines Berufes oder einer Berufsgruppe gebildet werden. Die Pflichtfächer und die Berufsmaturitätsfächer werden integrierend unterrichtet. Die Ausbildung umfasst mindestens 2160 Lektionen.
+für die BMS-Ausbildung Klassen geführt, die ausschliesslich durch Berufsmaturandinnen und Berufsmaturanden eines Berufes oder einer Berufsgruppe gebildet werden. Die Pflichtfächer und die Berufsmaturitätsfächer werden integrierend unterrichtet. Die Ausbildung umfasst mindestens 2160 Lektionen.
 2 In Fächern, die sowohl BMS-Fächer sind als auch zum Pflichtunterricht gehören,
 
 wird auf Berufsmaturitätsniveau unterrichtet.
@@ -171,6 +184,12 @@ Additives Modell
 
 Wird die BMS-Ausbildung nach dem additiven Modell organisiert, so werden die
 Berufsmaturitätsfächer ergänzend zum Pflichtunterricht erteilt. Der Berufsmaturitätsunterricht dauert mindestens 1440 Lektionen.
+
+3
+
+412.103.1
+
+Spezialausbildung
 
 2. Abschnitt:
 Ausbildung in Vollzeitschulen und Lehrwerkstätten
@@ -191,12 +210,6 @@ und Diplomandinnen und Diplomanden in gemeinsamen Klassen unterrichtet werden.
 2 Zur Berufsmaturitätsausbildung gehört ein betrieblicher Praxisaufenthalt von min-
 
 destens 39 Wochen.
-
-3
-
-412.103.1
-
-Spezialausbildung
 
 3. Abschnitt: Lehrgänge für gelernte Berufsleute
 Art. 11
@@ -232,7 +245,13 @@ Leistung für jedes Fach eingetragen ist.
 als Mittelwert auf eine Dezimalstelle gerundet.
 3 Auf Grund des Zeugnisses entscheidet die Schule über die Promotion.
 
+4
+
+Berufsmaturitätsverordnung
+
 Art. 14
+
+412.103.1
 
 Promotion
 
@@ -248,21 +267,15 @@ höchstens zwei Fachnoten ungenügend sind;
 
 c.
 
-die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert
-2,0 nicht übersteigt.
+die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
+Wert 2,0 nicht übersteigt.
 
-2 Wer die Voraussetzungen nach Absatz 1 nicht erfüllt, wird provisorisch promoviert,
+2 Wer die Voraussetzungen nach Absatz 1 nicht erfüllt, wird provisorisch promo-
 
-jedoch nur ein Mal während der ganzen Ausbildung.
+viert, jedoch nur ein Mal während der ganzen Ausbildung.
 3 Für Berufsmaturitätsabteilungen von Vollzeit- und Teilzeitschulen sowie Lehr-
 
 werkstätten erlässt die kantonale Behörde ein Promotionsreglement.
-
-4
-
-Berufsmaturitätsverordnung
-
-412.103.1
 
 4. Kapitel: Unterricht
 Art. 15
@@ -284,21 +297,20 @@ c.
 Ergänzungsfächer.
 
 2 Die Grundlagenfächer sind für alle Richtungen der Berufsmaturität die gleichen.
+3 Die Schwerpunktfächer charakterisieren die verschiedenen Richtungen der Berufs-
 
-Die Schwerpunktfächer charakterisieren die verschiedenen Richtungen der
-Berufsmaturität.
-3
-
+maturität.
 4 Die Ergänzungsfächer garantieren den Berufsmaturandinnen und -maturanden eine
 
-angemessene Wahlfreiheit. Sie dienen auch der Durchführung von interdisziplinärem
-Unterricht.
-5 Die Grundlagen- und die Schwerpunktfächer sind obligatorisch. Zusätzlich ist
+angemessene Wahlfreiheit. Sie dienen auch der Durchführung von interdisziplinärem Unterricht.
+5 Die
 
+Grundlagen- und die Schwerpunktfächer sind obligatorisch. Zusätzlich ist
 mindestens ein Ergänzungsfach zu belegen.
-Das Bundesamt erlässt für die Berufsmaturitätsrichtungen entsprechende Rahmenlehrpläne.
-6
 
+6 Das
+
+Bundesamt erlässt für die Berufsmaturitätsrichtungen entsprechende Rahmenlehrpläne.
 Art. 16
 
 Grundlagenfächer
@@ -328,6 +340,11 @@ Volkswirtschaft/Betriebswirtschaft/Recht;
 f.
 
 Mathematik.
+5
+
+412.103.1
+
+Spezialausbildung
 
 2 Das Bundesamt legt in den Rahmenlehrplänen Lernziele, Inhalte und Lektionen-
 
@@ -345,12 +362,7 @@ Ergänzungsfächer
 Das Bundesamt schlägt in den Rahmenlehrplänen Ergänzungsfächer vor und legt die
 minimale Lektionenzahl fest. Die Schulen können auch andere Ergänzungsfächer
 anbieten. Sie müssen mindestens zwei Ergänzungsfächer anbieten.
-5
-
-412.103.1
 Art. 19
-
-Spezialausbildung
 
 Dispensation vom Unterricht
 
@@ -361,9 +373,9 @@ Art. 20
 Unterrichtssprache
 
 1 Unterrichtssprache ist die Landessprache des Ausbildungsortes.
-2 Einzelne Fächer können ganz oder teilweise in einer anderen Landessprache oder in
+2 Einzelne Fächer können ganz oder teilweise in einer anderen Landessprache oder
 
-einer Nichtlandessprache unterrichtet werden.
+in einer Nichtlandessprache unterrichtet werden.
 3 Zweisprachiger Unterricht nach Absatz 2 ist in den Semesterzeugnissen zu ver-
 
 merken.
@@ -390,13 +402,21 @@ Eidgenössisches Berufsmaturitätszeugnis
 1 Ein eidgenössisches Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsab-
 
 schluss bestanden hat und ein eidgenössisches Fähigkeitszeugnis besitzt.
+
+6
+
+Berufsmaturitätsverordnung
+
+412.103.1
+
 2 Absolventinnen und Absolventen von Handelsmittelschulen erhalten das eidgenös-
 
 sische Berufsmaturitätszeugnis, wenn sie die im Prüfungsreglement festgelegten
 Voraussetzungen erfüllen.
-3 Das eidgenössische Berufsmaturitätszeugnis gibt Auskunft über den erlernten Beruf
+3 Das
 
-und bescheinigt die in Unterricht und Prüfung erbrachten Leistungen.
+eidgenössische Berufsmaturitätszeugnis gibt Auskunft über den erlernten
+Beruf und bescheinigt die in Unterricht und Prüfung erbrachten Leistungen.
 Art. 23
 
 Nichtbestehen des Berufsmaturitätsabschlusses
@@ -409,12 +429,6 @@ deren Erwerb erfüllt sind.
 
 prüfungen und legt die Bestimmungen für besondere Verhältnisse fest.
 
-6
-
-Berufsmaturitätsverordnung
-
-412.103.1
-
 2. Abschnitt:
 Abschluss in lehrbegleitenden Berufsmittelschulen
 Art. 24
@@ -424,9 +438,9 @@ Prüfungsfächer
 1 Prüfungsfächer sind mindestens fünf Grundlagenfächer und zusätzlich mindestens
 
 ein Schwerpunktfach. Das Bundesamt kann die Prüfungsfächer in den Rahmenlehrplänen festlegen.
-2 Die kantonale Behörde bestimmt, sofern in den Rahmenlehrplänen nichts festgelegt
+2 Die kantonale Behörde bestimmt, sofern in den Rahmenlehrplänen nichts fest-
 
-ist, welche Schwerpunktfächer geprüft werden.
+gelegt ist, welche Schwerpunktfächer geprüft werden.
 3 Kandidatinnen und Kandidaten rätoromanischer Muttersprache können in Schulen
 
 mit romanischsprachigem Einzugsgebiet auf Wunsch die Prüfung im Fach «Erste
@@ -441,18 +455,24 @@ Zeitpunkt und Form der Abschlussprüfungen
 Prüfungsfächer können jedoch vorher abgeschlossen werden. Die kantonale Behörde
 legt den Zeitpunkt fest.
 2 Die Form der Prüfungen wird in den Rahmenlehrplänen festgelegt.
-3 In Fächern, die nach Artikel 20 Absatz 2 zweisprachig unterrichtet wurden, kann die
+3 In Fächern, die nach Artikel 20 Absatz 2 zweisprachig unterrichtet wurden, kann
 
-Prüfung auf Wunsch der Kandidatin oder des Kandidaten ganz oder teilweise in der
-zweiten Sprache stattfinden. Die so geprüften Fächer sind im Berufsmaturitätszeugnis
-zu nennen.
+die Prüfung auf Wunsch der Kandidatin oder des Kandidaten ganz oder teilweise in
+der zweiten Sprache stattfinden. Die so geprüften Fächer sind im Berufsmaturitätszeugnis zu nennen.
 Art. 26
 
 Vorbereitung und Durchführung der Prüfungen
 
-1 Die Abschlussprüfungen werden grundsätzlich von den unterrichtenden Lehrkräften
+1 Die
 
-vorbereitet und abgenommen.
+Abschlussprüfungen werden grundsätzlich von den unterrichtenden Lehrkräften vorbereitet und abgenommen.
+
+7
+
+412.103.1
+
+Spezialausbildung
+
 2 Die Fachhochschulen sind an der Vorbereitung und Durchführung der Prüfungen
 
 angemessen zu beteiligen.
@@ -475,15 +495,10 @@ b.
 
 höchstens zwei Fachnoten ungenügend sind;
 
-7
-
-412.103.1
 c.
 
-Spezialausbildung
-
-die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert
-2,0 nicht übersteigt.
+die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
+Wert 2,0 nicht übersteigt.
 
 2 Die Gesamtnote des Berufsmaturitätsabschlusses ist der Durchschnitt aus allen
 
@@ -496,7 +511,7 @@ und der Erfahrungsnote. Sie wird auf eine Dezimalstelle gerundet.
 5 Die Erfahrungsnote ist der Durchschnitt aus den letzten zwei Semesterzeugnis-
 
 noten; sie wird auf eine Dezimalstelle gerundet.
-6 Die Notengebung erfolgt nach Artikel 32 der Verordnung vom 7. November 1979 2
+6 Die Notengebung erfolgt nach Artikel 32 der Verordnung vom 7. November 19794
 
 über die Berufsbildung.
 Art. 29
@@ -506,9 +521,9 @@ Wiederholung des Berufsmaturitätsabschlusses
 1 Wer nicht bestanden hat, kann den Berufsmaturitätsabschluss ein Mal wiederholen.
 
 Dabei werden nur jene Fächer geprüft, in denen beim ersten Versuch eine ungenügende Fachnote erreicht wurde.
-2 In Prüfungsfächern gilt bei der Wiederholung der Mittelwert aus dem Prüfungser-
+2 In Prüfungsfächern gilt bei der Wiederholung der Mittelwert aus dem Prüfungs-
 
-gebnis als Fachnote, ohne Berücksichtigung von Erfahrungsnoten.
+ergebnis als Fachnote, ohne Berücksichtigung von Erfahrungsnoten.
 3 An die Stelle ungenügender Erfahrungsnoten in Fächern, die nicht geprüft wurden,
 
 tritt bei der Wiederholung eine Prüfung.
@@ -516,6 +531,18 @@ tritt bei der Wiederholung eine Prüfung.
 
 tätsunterricht besucht, so werden die neuen Zeugnisnoten als Erfahrungsnote für die
 Berechnung der Fachnote berücksichtigt.
+
+4
+
+8
+
+[AS 1979 1712, 1985 670, 1993 7, 1998 1822 Art. 26, 2001 979 Ziff. II. AS 2003 5047
+Anhang Ziff. II]. Siehe heute: die V vom 19. Nov. 2003 (SR 412.101).
+
+Berufsmaturitätsverordnung
+
+412.103.1
+
 5 In Fächern, in denen der Berufsmaturitätsabschluss nicht wiederholt werden muss,
 
 wird die Fachnote des ersten Abschlusses übernommen.
@@ -528,24 +555,15 @@ Art. 30
 
 Vollzeitschulen und Lehrwerkstätten
 
-1 Die Artikel 24, 26 und 27 gelten auch für Vollzeitschulen und Lehrwerkstätten. Die
+1 Die Artikel 24, 26 und 27 gelten auch für Vollzeitschulen und Lehrwerkstätten.
 
-Bestimmungen der Artikel 25, 28 und 29 gelten sinngemäss.
+Die Bestimmungen der Artikel 25, 28 und 29 gelten sinngemäss.
 2 In Handelsmittelschulen ist am Schluss des betrieblichen Praxisaufenthaltes eine
 
 Prüfung im Fach «Praktische Arbeiten» abzulegen. Diese Fachnote zählt doppelt.
 3 Die kantonale Behörde erlässt ein Prüfungsreglement.
-2
-
-8
-
-SR 412.101
-
-Berufsmaturitätsverordnung
 
 Art. 31
-
-412.103.1
 
 Vollzeit- und Teilzeitschulen für gelernte Berufsleute
 
@@ -557,20 +575,28 @@ Art. 32
 
 Eidgenössische Berufsmaturitätsprüfungen
 
-Wer die für die Berufsmaturität erforderlichen Kenntnisse auf andere Weise als durch
-den Besuch eines anerkannten Berufsmaturitätslehrganges nach Artikel 4
+Wer die für die Berufsmaturität erforderlichen Kenntnisse auf andere Weise als
+durch den Besuch eines anerkannten Berufsmaturitätslehrganges nach Artikel 4
 erworben hat, kann eine eidgenössische Berufsmaturitätsprüfung absolvieren. Das
 Bundesamt erlässt ein Reglement über die Zulassung zur Prüfung und über deren
 Durchführung.
 
 6. Kapitel: Eidgenössische Anerkennung von Lehrgängen
 Art. 33
-Gesuche um eidgenössische Anerkennung der Berufsmaturitätslehrgänge einer
-Schule sind dem Bundesamt durch die kantonale Behörde einzureichen.
-1
+1 Gesuche
 
-Das Bundesamt entscheidet auf Antrag der Eidgenössischen Berufsmaturitätskommission.
-2
+um eidgenössische Anerkennung der Berufsmaturitätslehrgänge einer
+Schule sind dem Bundesamt durch die kantonale Behörde einzureichen.
+
+2 Das
+
+Bundesamt entscheidet auf Antrag der Eidgenössischen Berufsmaturitätskommission.
+
+9
+
+412.103.1
+
+Spezialausbildung
 
 7. Kapitel: Vollzug
 Art. 34
@@ -604,22 +630,15 @@ externer Organisationen;
 
 f.
 
-entscheidet über Anträge auf Verkürzung der Ausbildung an Lehrwerkstätten
-und Schulen für Gestaltung;
+entscheidet über Anträge auf Verkürzung der Ausbildung an Lehrwerkstätten und Schulen für Gestaltung;
 
 g.
 
 entscheidet über Anträge auf Anerkennung besonderer Formen der Berufsmaturitätsausbildung;
-9
-
-412.103.1
-
-Spezialausbildung
 
 h.
 
-entscheidet über Pilotversuche, die Abweichungen von Bestimmungen dieser
-Verordnung oder von den Rahmenlehrplänen beinhalten;
+entscheidet über Pilotversuche, die Abweichungen von Bestimmungen dieser Verordnung oder von den Rahmenlehrplänen beinhalten;
 
 i.
 
@@ -647,8 +666,7 @@ führt die eidgenössischen Berufsmaturitätsprüfungen durch;
 
 e.
 
-begutachtet grundsätzliche Fragen im Zusammenhang mit der Berufsmaturität
-und stellt dem Bundesamt Anträge für die Weiterentwicklung der
+begutachtet grundsätzliche Fragen im Zusammenhang mit der Berufsmaturität und stellt dem Bundesamt Anträge für die Weiterentwicklung der
 Berufsmaturität.
 
 Art. 35
@@ -658,49 +676,49 @@ Aufgaben der Kantone
 1 Soweit diese Verordnung nichts anderes bestimmt, obliegt der Vollzug den Kanto-
 
 nen.
+
+10
+
+Berufsmaturitätsverordnung
+
+412.103.1
+
 2 Insbesondere üben die Kantone die Aufsicht über die Berufsmaturitätsausbildung
 
 aus. Die kantonale Behörde bestimmt die Schulträger, bezeichnet die für die
-Berufsmaturität zuständigen Organe und regelt die Zuständigkeiten für die
-Abschlussprüfung.
+Berufsmaturität zuständigen Organe und regelt die Zuständigkeiten für die Abschlussprüfung.
 
 8. Kapitel: Schlussbestimmungen
 Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 8. Februar 19833 über die Organisation, die Zulassungsbedingungen, die Promotion und die Abschlussprüfung der Berufsmittelschule wird aufgehoben.
+Die Verordnung vom 8. Februar 19835 über die Organisation, die Zulassungsbedingungen, die Promotion und die Abschlussprüfung der Berufsmittelschule wird aufgehoben.
 Art. 37
 
 Übergangsbestimmungen
 
-1 Für Berufsmaturandinnen und -maturanden, welche die Berufsmaturitätsausbildung
+1 Für
 
-vor dem 1. Januar 1999 begonnen haben, gilt das bisherige Recht, mit Ausnahme der
-Bestimmung in Absatz 2.
-2 Die kantonale Behörde erlässt Übergangsbestimmungen und wendet die Artikel 22-
+Berufsmaturandinnen und -maturanden, welche die Berufsmaturitätsausbildung vor dem 1. Januar 1999 begonnen haben, gilt das bisherige Recht, mit Ausnahme der Bestimmung in Absatz 2.
 
-31 über den Berufsmaturitätsabschluss ab den Prüfungen im Jahre 2000 an.
+2 Die
 
-3
+kantonale Behörde erlässt Übergangsbestimmungen und wendet die Artikel 22–31 über den Berufsmaturitätsabschluss ab den Prüfungen im Jahre 2000 an.
 
-10
+3 Die
 
-[AS 1983 753, 1993 313]
-
-Berufsmaturitätsverordnung
-
-412.103.1
-
-Die Rahmenlehrpläne des Bundesamtes und kantonale Vorschriften für die
+Rahmenlehrpläne des Bundesamtes und kantonale Vorschriften für die
 Berufsmaturität sind bis spätestens 1. Januar 2001 dieser Verordnung anzupassen.
-3
-
 Art. 38
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+
+5
+
+[AS 1983 753, 1993 313]
 
 11
 
