@@ -3,60 +3,28 @@ jurisdiction: "LU"
 number: "215"
 title: "Gesetz über das Handänderungs- und Hypothekarwesen"
 lang: "de"
-version: "1910-07-05"
-source: "https://www.lexfind.ch/tolv/55979/de"
+version: "1910-08-24"
+source: "https://www.lexfind.ch/tolv/55981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10542"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-215
-
-Titel
-
-Gesetz über das Handänderungs- und Hypothekarwesen
-
-Abkürzung
-Datum
-
-6. Juni 1861
-
-Inkrafttreten
-
-1. September 1861
-
-Fundstelle
-
-G III 539 und Z IV 187
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (192KB)
-
-Anhang (51KB)
-
-SRL Nr. 215
+Nr. 215
 Gesetz
 über das Handänderungs- und Hypothekarwesen
-vom 6. Juni 1861*
+vom 6. Juni 1861* (Stand 24. August 1910)
 
 Wir Präsident und Grosser Rat des Kantons Luzern,
-in Revision der Gesetze über Kauf- und Tauschfertigungen und die Hypothekarinstrumente vom Jahr 18311,
-auf den Vorschlag des Regierungsrates2 und das Gutachten einer von uns niedergesetzten Kommission,
+in Revision der Gesetze über Kauf- und Tauschfertigungen und die Hypothekarinstrumente vom Jahr 1831 1,
+auf den Vorschlag des Regierungsrates 2 und das Gutachten einer von uns niedergesetzten Kommission,
 beschliessen:
 
 I. Handänderungswesen
 §1
-
 1. Kauf- und Tauschvertrag
-
 Soll eine Liegenschaft in Folge eines Kaufs- oder andern Vertrages aus einer Hand in
 die andere übergehen, so hat eine Verschreibung und Zufertigung, beziehungsweise Zuschreibung, nach Vorschrift des gegenwärtigen Gesetzes zu erfolgen. (§§ 286, 292, 293,
-294 und 295 des bürgerl. Gesetzb.3)
+294 und 295 des bürgerl. Gesetzb. 3)
 
 * G III 539 und Z IV 187. Dieses Gesetz gilt bis zur Einführung des Grundbuches für die alten kantonalen Pfandrechte und für die Formen des Grundstückverkehrs, soweit seine Bestimmungen durch das Zivilgesetzbuch und kantonale Erlasse (wie das EGzGB, Grundbuchverordnung) vorbehalten sind. Das vorliegende Gesetz wurde am 8. März 1871, 1. Juni 1886, 29. Mai 1901 und am 5. Juli 1910 geändert.
 Da die jeweiligen Änderungen in vielen Fällen mehrere Paragraphen betreffen, jedoch nicht angegeben
@@ -78,7 +46,7 @@ Abfassung der Verträge
 1
 
 Alle Verträge über Kauf oder Tausch von Liegenschaften müssen schriftlich abgefasst
-sein. (§ 623 des bürgerl. Gesetzb.4)
+sein. (§ 623 des bürgerl. Gesetzb. 4)
 2
 
 Bei amtlichen Versteigerungen von solchen ist die Unterschrift der Kontrahenten nicht
@@ -86,15 +54,17 @@ erforderlich.
 
 §3
 1
+
 Beim Abschluss des Vertrages müssen, wenn der Käufer darauf nicht ausdrücklich
 Verzicht leistet, entweder alle auf einer Liegenschaft haftenden Rechtsamen und Beschwerden dem Käufer namentlich angezeigt werden, oder es müssen bei demselben die
 bezüglichen Erwerbs- oder Belastungstitel vorliegen, was im Kaufsvertrage bemerkt
 sein soll.
+
 2
 
 Wenn diese Vorschrift nicht beobachtet wird, so ist der Käufer, wenn der Verkäufer
 nicht freiwillig Entschädigung leisten will, berechtigt, vor der Zufertigung vom Vertrage
-zurückzutreten; werden aber die Beschwerden auch im Kaufbriefe nicht speziell angezeigt, so treten nach der Zufertigung die im § 625 des bürgerl. Gesetzb.5 angegebenen
+zurückzutreten; werden aber die Beschwerden auch im Kaufbriefe nicht speziell angezeigt, so treten nach der Zufertigung die im § 625 des bürgerl. Gesetzb. 5 angegebenen
 Folgen ein.
 
 §4
@@ -162,6 +132,7 @@ b. Vergleichung (Confrontation)
 
 Der so ausgefertigte Kaufs- oder Tauschbrief wird der Gerichtskanzlei zu Handen des
 Gerichtsoffiziums eingereicht.
+
 2
 
 Der Gerichtspräsident und Gerichtsschreiber vergleichen denselben mit den gerichtlichen Protokollen und berichtigen geringere Irrungen und Auslassungen, oder senden ihn
@@ -205,7 +176,7 @@ Verwahrung auf andere Weise gehoben ist. Eine während obiger Frist im Falle des
 
 § 11
 Durch die Fertigung werden die allfälligen Mängel des Vertrages nicht gehoben und
-auch den Ansprüchen wegen Servituten, Beschwerden, Schuldverhaftungen, wenn dergleichen nicht überbunden worden wären, kein Eintrag getan. (§ 625 des bürgerl. Gesetzb.7)
+auch den Ansprüchen wegen Servituten, Beschwerden, Schuldverhaftungen, wenn dergleichen nicht überbunden worden wären, kein Eintrag getan. (§ 625 des bürgerl. Gesetzb. 7)
 
 § 12
 
@@ -226,6 +197,7 @@ Handelt es sich um Teilungen oder Auskäufe von Liegenschaften in einer Erbsmass
 so hindern die Betreibungen, welche auf einzelnen Erbberechtigten haften mögen, eine
 Veräusserung der Liegenschaften nicht, wenn sie innert sechs Monaten nach Anfall der
 Erbschaft erfolgt.
+
 6
 7
 8
@@ -248,6 +220,7 @@ Der Verkäufer haftet dem Käufer für allen Nachteil, der aus Unterlassung der 
 
 Ist der Verkäufer nicht im Stande, diese Entschädigung zu leisten, und sind jene Beschwerden oder Schulden in den Erwerbsakten oder den Protokollen, welche diese enthalten, zu ersehen, so haben die Mitglieder des Gemeinderates, durch welchen die Zufertigung geschehen ist, sowie der Gemeindeschreiber dem Übernehmer an den deshalb
 erlittenen Schaden zwei Dritteile solidarisch und der Gerichtspräsident und Gerichtsschreiber einen Dritteil, ebenfalls solidarisch, zu leisten.
+
 2
 
 Wenn ein Beamter oder eine Behörde, die früher im Amte waren, den Fehler verschuldet haben, so sind diese zunächst und subsidiär die Gemeinde beziehungsweise der Gerichtsbezirk für den Schadenersatz verantwortlich.
@@ -257,7 +230,7 @@ Wenn ein Beamter oder eine Behörde, die früher im Amte waren, den Fehler versc
 3. Handänderung von Gesetzes wegen
 
 Erfolgt die Handänderung einer Liegenschaft nicht in Folge eines Vertrages, so tritt an
-die Stelle der Fertigung eine blosse Zuschreibung. (§ 293 des bürgerl. Gesetzb.9)
+die Stelle der Fertigung eine blosse Zuschreibung. (§ 293 des bürgerl. Gesetzb. 9)
 
 II. Hypothekarwesen
 1. Über die bisherigen Verschreibungen
@@ -268,7 +241,7 @@ Rechte
 Alle Verschreibungen, seien sie vor 1798 oder seither errichtet worden, haben die gleiche Kraft und geniessen die gleichen Rechte, sie mögen im In- oder Auslande liegen und
 einem Kantonsbürger oder einem andern angehören.
 
-§ 1710
+§ 17 10
 Die bisher bestehenden Verschreibungen auf Liegendem, als: Gülten, Aufschläge,
 Kaufszahlungsbriefe, Erbsauskäufe, Jahrzeitenkapital usw. sind bis zu ihrer Ablösung
 und Löschung nach den bisherigen Gesetzen zu behandeln.
@@ -285,12 +258,12 @@ Die Änderung vom 1. Juni 1886 (G VII 59) ist im Anhang wiedergegeben.
 § 18
 
 Nr. 215
-Ablösung und Umwandlung11
+Ablösung und Umwandlung 11
 
 1
 
 Die Abkündung und Abbezahlung der bisherigen Hypothekarinstrumente erfolgt nach
-den Bestimmungen des Gesetzes über Einzinserei vom 5. Oktober 185912.
+den Bestimmungen des Gesetzes über Einzinserei vom 5. Oktober 1859 12.
 2
 
 Bei dem § 3 desselben wird jedoch festgesetzt, dass es bei einer Aufkündung, wo entweder ein Alleinschuldner oder alle Mitschuldner das ganze Instrument aufkünden, der
@@ -312,13 +285,14 @@ ihre auf die ältern Verschreibungen geleisteten Zahlungen samt Zins das Forderu
 wenn die neue Verschreibung noch nicht ausgefertigt ist.
 2
 Die spezifizierte Aufzählung der ältern Verschreibungen oder der Schuldraten in eine
-solche, wie sie in § 30 des Einzinsergesetzes13 vorgeschrieben ist, muss in den Protokollen erscheinen; hingegen genügt in dem neuen Instrumente die Angabe, dass es an die
+solche, wie sie in § 30 des Einzinsergesetzes 13 vorgeschrieben ist, muss in den Protokollen erscheinen; hingegen genügt in dem neuen Instrumente die Angabe, dass es an die
 Stelle von alten Verschreibungen errichtet worden sei. Wenn diese getilgt sein werden,
 so ist die diesfällige Erklärung durch die Verwaltung der Einzinserkasse in dem Instrumente nachzutragen.
 3
 
 Wenn durch die neuen Gülten alles ältere Verschriebene abgelöst wird, so ist auch eine
 besondere Vormerkung desselben in den Protokollen nicht mehr nötig.
+
 4
 
 Gehen die Unterpfande eines Einzinsers, der die Umwandlung angelobt hat, in andere
@@ -330,12 +304,13 @@ Hand über, bevor die neuen Gülten errichtet sind, so hat der neue Eigentümer 
 Die alten Prioritätsgülten sind in Beziehung auf Aufkündung und Umwandlung oder
 Verteilung den gleichen Vorschriften unterworfen wie die gewöhnlichen Gülten.
 11
+
 Die aus einem Randtitel hervorgegangene Sachüberschrift „Umwandlung“ vor Absatz 3 wurde 2009
 aus publikationstechnischen Gründen mit der Sachüberschrift des Paragrafen zusammengeführt.
-12
 G III 265 und Z IV 170 (SRL Nr. 695)
 13
 G III 265 und Z IV 170 (SRL Nr. 695)
+12
 
 Nr. 215
 
@@ -363,7 +338,7 @@ von Eisenbahnen und anderweitigen Grundeigentums anonymer Gesellschaften.
 
 § 22
 1
-Neben demjenigen, was nach § 207 u. ff. des bürgerl. Gesetzbuches14 zum Liegenden
+Neben demjenigen, was nach § 207 u. ff. des bürgerl. Gesetzbuches 14 zum Liegenden
 gehört, werden auch die mit einer Liegenschaft verbundenen mechanischen Einrichtungen als Teile der Liegenschaft betrachtet und dürfen nur vereinigt mit derselben verpfändet werden.
 2
 
@@ -373,6 +348,7 @@ b. sodann alle jene Werke, welche der Liegenschaft den Charakter einer bestimmte
 mechanischen Einrichtung verleihen und durch jene Triebwerke in Bewegung gesetzt werden. (So z. B. gehören zur Liegenschaft einer Mühle die Mahlwerke; zur
 Liegenschaft einer Spinnerei die Spinnstühle und die Spindeln; zur Liegenschaft einer Säge die Sägeeinrichtung; zur Liegenschaft einer Stampfe die Stampfwerke; zur
 Liegenschaft einer Parkettfabrik die Hobel-, Nut- und Sägemaschinen, die Drehbänke u. dgl.; zur Liegenschaft einer Hammerschmiede die Hammerwerke; zur Liegenschaft einer Bleicherei mit Appreturen der Dampfkessel, die Walke usw.)
+
 3
 
 Wenn liegendes Gut von vorbezeichneter Art verpfändet wird, so sind die einzelnen
@@ -399,8 +375,11 @@ einen Bestandteil der zum Liegenden gehörenden mechanischen Einrichtungen ausma
 1
 
 Rechtsamen, die zu den Liegenschaften gehören, werden durch Verschreibung der Liegenschaft mitverpfändet, auch wenn sie speziell nicht angezeigt sind.
+
 2
+
 Rechtsamen, die zu einem Unterpfand erworben werden, sind als Zuwachs zu betrachten, und es haben auch früher errichtete Pfandbriefe ein Recht darauf.
+
 3
 
 Wenn jedoch eine Rechtsame gegen Übernahme einer Beschwerde erworben wird, so
@@ -432,7 +411,7 @@ a. durch Errichtung von Gülten (§§ 28 bis 62);
 b. durch Errichtung von Zahlungsbriefen (§§ 63 bis 71).
 2
 Wer dergleichen Verschreibungen errichten lässt, haftet für die Richtigkeit und Vollständigkeit der darin enthaltenen Angaben. Derselbe hat auch für die verschriebene
-Summe persönliche Nachwähr zu leisten. (§ 742 des bürgerl. Gesetzb.15)
+Summe persönliche Nachwähr zu leisten. (§ 742 des bürgerl. Gesetzb. 15)
 3
 
 Dem Errichter eines Zahlungsbriefes bleiben jedoch die in den §§ 13 und 14 zugesicherten Rechte bewahrt.
@@ -473,7 +452,7 @@ a. den oder die Pfandgeber; falls sie bevormundet sind, müssen die Vormünder (
 oder Beistände) mitbenannt werden;
 b. den Kapitalwert der Verschreibung in Schweizerfranken, in Zahlen und Worten ausgeschrieben;
 die Verschreibungen sind in runden Summen auszustellen;
-c. den Zinsfuss, der jedoch fünf vom Hundert nicht übersteigen darf;16
+c. den Zinsfuss, der jedoch fünf vom Hundert nicht übersteigen darf; 16
 d. das Datum der Anstellung der Gült und die jährliche Verfallzeit der Zinsen. Dieses
 Datum darf nicht auf bewegliche Feste, sondern muss auf einen bestimmten Monatstag gestellt werden;
 e. die Art der Aufkündung und Abzahlung;
@@ -534,7 +513,8 @@ genau als möglich.
 2
 
 Dieser Geldwürdigung soll auch die revidierte Katasterschatzung und bei landwirtschaftlichen Grundstücken die Würdigung der jährlichen Ertragenheit für Vieh und an
-Früchten beigesetzt werden.17
+Früchten beigesetzt werden. 17
+
 3
 
 Die Würdigung der auswärts liegenden Unterpfande muss aber von dem Gemeinderate
@@ -594,6 +574,7 @@ ihn ebenfalls unterschreiben.
 
 Gültausfertigung
 Diesen Gültaufsatz übergibt der Gemeinderat der Gerichtskanzlei zu Handen des Gerichtsoffiziums zur Prüfung und gerichtlichen Ausfertigung.
+
 1
 
 2
@@ -609,8 +590,9 @@ an den Gemeinderat zurückgesendet werden. Die Vergleichung und Ausfertigung sol
 innert vierzehn Tagen geschehen.
 3
 Die Ausfertigung erfolgt erst auf den richtigen Gültaufsatz nach einheitlicher Form
-(Formular A18). Dieselbe darf weder unleserliche Durchstreichungen noch Raduren enthalten.
+(Formular A 18). Dieselbe darf weder unleserliche Durchstreichungen noch Raduren enthalten.
 4
+
 Die Ausfertigung ist nach Aufnahme ins gerichtliche Hypothekarprotokoll vom Gerichtspräsidenten mit dem Gültensiegel zu versehen und von ihm und dem Gerichtsschreiber zu unterzeichnen.
 
 § 37
@@ -618,7 +600,7 @@ Das Gerichtsoffizium übersendet sodann den Gültaufsatz und die ausgefertigte G
 den Gemeinderat. Der Gültaufsatz ist im Gültenprotokoll der Gemeinde einzutragen und
 innert vierzehn Tagen dem Gerichtsoffizium zurückzusenden.
 
-§ 3819
+§ 38 19
 § 39
 Wenn jemand, der betrieben ist, ein Unterpfand erwirbt, so ist die Betreibung kein Hindernis, um das neu erworbene Unterpfand zu Gunsten des Verkäufers zu verpfänden.
 
@@ -677,7 +659,7 @@ bis auf Fr. 500 auf ein Mal;
 bis auf Fr. 2000 in jährlichen Zahlungen von 500 Fr.;
 grössere Summen in vier gleichen jährlichen Zahlungen.
 
-§ 4420
+§ 44 20
 1
 
 Wenn der Gültschuldner eine Gült aufkündet, und mit der Aufkündung dem Ansprecher anzeigt, dass er den ganzen Betrag der Gült auf einmal erlegen wolle, so ist er hiezu
@@ -692,6 +674,7 @@ muss aber drei Monate vor der Verfallzeit einer Zahlung dem Ansprecher anzeigen,
 er die Gült auf einmal zahlen wolle.
 
 20
+
 Die Änderungen vom 1. Juni 1886 (G VII 59) sowie vom 5. Juli 1910 (G IX 101) sind im Anhang wiedergegeben.
 
 14
@@ -705,9 +688,9 @@ Gült für den noch nicht bezahlten Inhalt wieder angestellt.
 
 § 46
 Wenn eine terminweise Abbezahlung wirklich erfolgt, so gelten die Vorschriften des § 7
-des Gesetzes über die Einzinserei21.
+des Gesetzes über die Einzinserei 21.
 
-§§ 47–5422
+§§ 47–54 22
 § 55
 
 Gültauszug
@@ -724,7 +707,7 @@ Hypothekarprotokollen vorgemerkt werden.
 
 Ein Gültauszug muss, wie die Gült selbst, eine Beschreibung der darin verpfändeten
 Unterpfande, ein spezielles Verzeichnis der darauf haftenden Beschwerden und Schulden, den Betrag der Forderung, den Anstellungstag und die Würdigungssumme der Unterpfande, die Assekuranzsumme der auf letztern befindlichen Gebäude enthalten, und
-mit dem Gültensiegel versehen sein. (Formular B.23)
+mit dem Gültensiegel versehen sein. (Formular B. 23)
 2
 
 Er hat die gleichen Pfandrechte auf die darin verschriebenen Unterpfande, wie die ursprüngliche Gült und kann nach Belieben in Umlauf gesetzt werden.
@@ -773,9 +756,9 @@ wie die gewöhnlichen Gülten.
 § 61
 Die Prioritätsgülten sind bei allen Verhandlungen um liegende Güter (Käufe, Verschreibungen usw.) an die Stelle des losgekündeten Zehntens unter die Beschwerden, nicht
 aber unter die gewöhnlichen Verschreibungen zu stellen. (Gesetz vom 20. Dezember
-183924.)
+1839 24.)
 
-§ 6225
+§ 62 25
 Eine Prioritätsgült, die aufgekündet und abbezahlt wird, muss zernichtet, und es darf an
 deren Stelle eine neue nicht errichtet werden.
 
@@ -857,6 +840,7 @@ Nr. 215
 Der Teil der Kaufsrestanz, welcher als Kaufsbarschaft ausbedungen wird, ist, wenn die
 Kontrahenten nicht etwas anderes festsetzen, auf Nutzens- und Schadensanfang fällig
 und von da an verzinslich.
+
 2
 
 Kann die Kaufsbarschaft wegen einem allfälligen Prozesse nicht eingefordert werden,
@@ -946,7 +930,7 @@ bei Zehntgülten und Zahlungsbriefen eines zweiten Zinses die Betreibung für ei
 § 74
 
 Verlust des Pfandrechts
-Würde die Zahlung einer aufgekündeten Gült nicht geleistet und nicht bezogen, so finden die §§ 45 und 5426 ihre Anwendung.
+Würde die Zahlung einer aufgekündeten Gült nicht geleistet und nicht bezogen, so finden die §§ 45 und 54 26 ihre Anwendung.
 1
 
 2
@@ -964,12 +948,10 @@ Nr. 215
 der Liegenschaft verloren, und sie ist nur noch als eine fahrende Schuld auf dem Eigentümer der Liegenschaft zu betrachten.
 
 § 75
-
 Brandentschädigung
 Wenn ein in einer Hypothekarverschreibung enthaltenes Gebäude durch Brand zerstört
 oder beschädigt wird, so ist, sofern nicht wieder ein Gebäude, annähernd im Werte wie
 das abgebrannte, gebaut wird, die Assekuranzentschädigung vorerst den Hypothekargläubigern verfallen und kann nur nach deren Befriedigung an den Eigentümer verabfolgt werden.
-
 § 76
 
 Expropriation
@@ -1003,10 +985,10 @@ Nr. 215
 Von einer teilweisen Entkräftigung (Transfix) ist erst dann in den Protokollen Vormerkung zu machen, wenn solches zugleich auch in den betreffenden Verschreibungen
 selbst ist eingetragen worden.
 
-§ 8027
+§ 80 27
 Für die in Folge Abzahlung zernichteten Verschreibungen dürfen an die gleiche Stelle,
 wenn seit deren Errichtung neuere Verschreibungen auf das Unterpfand errichtet worden
-sind, keine andere Verschreibungen errichtet werden, ausgenommen die neuerliche Errichtung trete an die Stelle einer Verschreibung, welche tot gerufen wurde, oder aus anderen Gründen sonst umschrieben oder in Anwendung des § 9 des Einzinsergesetzes28
+sind, keine andere Verschreibungen errichtet werden, ausgenommen die neuerliche Errichtung trete an die Stelle einer Verschreibung, welche tot gerufen wurde, oder aus anderen Gründen sonst umschrieben oder in Anwendung des § 9 des Einzinsergesetzes 28
 abgelöst werden musste.
 
 Schlussbestimmungen
@@ -1014,7 +996,7 @@ Schlussbestimmungen
 1
 
 Verschreibungen oder Verpfändungen von beweglichem Gut, sei es einzeln oder verbunden mit unbeweglichem Gute, sind unzulässig und ungültig. Dabei sind jedoch die
-Bestimmungen des bürgerl. Gesetzb. über das Faustpfand (§§ 364 und 712)29 vorbehalten.
+Bestimmungen des bürgerl. Gesetzb. über das Faustpfand (§§ 364 und 712) 29 vorbehalten.
 2
 
 Schon bestehende Verschreibungen von beweglichem Gute (Fahrhabseinsatzungen)
@@ -1049,21 +1031,22 @@ Das Obergericht, dem die Aufsicht über das Handänderungs- und Hypothekarwesen 
 
 § 86
 Durch gegenwärtiges Gesetz sind alle mit demselben im Widerspruch stehenden Vorschriften aufgehoben, und es treten namentlich ausser Kraft:
-1. das Gesetz über Kauf- und Tauschfertigungen vom 3. September 183130;
-2. das Gesetz über Erbs- und Güterteilungen vom 5. September 183131;
+1. das Gesetz über Kauf- und Tauschfertigungen vom 3. September 1831 30;
+2. das Gesetz über Erbs- und Güterteilungen vom 5. September 1831 31;
 3. das Gesetz über Hypothekar-Instrumente vom 6. September 1831, vorbehältlich der
-Bestimmung im § 17 des gegenwärtigen Gesetzes32;
-4. der Nachtrag zum Gesetz über Hypothekar-Instrumente vom 6. Februar 185933;
-5. die §§ 364 lit. b und 713 des bürgerlichen Gesetzbuches über Einsatzungen34;
+Bestimmung im § 17 des gegenwärtigen Gesetzes 32;
+4. der Nachtrag zum Gesetz über Hypothekar-Instrumente vom 6. Februar 1859 33;
+5. die §§ 364 lit. b und 713 des bürgerlichen Gesetzbuches über Einsatzungen 34;
 6. die Gesetze über Errichtung von Zehntgülten, so weit sie den §§ 57 bis 61 widersprechen.
 
 § 87
-Gegenwärtiges Gesetz, welches am 1. Herbstmonat 1861 in Kraft tritt, ist dem Regierungsrate zur Bekanntmachung35 und Vollziehung zuzustellen und in Urschrift in's
+Gegenwärtiges Gesetz, welches am 1. Herbstmonat 1861 in Kraft tritt, ist dem Regierungsrate zur Bekanntmachung 35 und Vollziehung zuzustellen und in Urschrift in's
 Staatsarchiv niederzulegen.
 
 So beschlossen, Luzern, 6. Brachmonat 1861
 Der Präsident: Kasimir Pfyffer, D. J. U.
 Namens des Grossen Rates
+Die Sekretäre, Mitglieder desselben: A. Vonwyl, A. Willimann
 30
 
 Nullband S. 169
@@ -1081,15 +1064,13 @@ in Kraft (K 1861 509).
 31
 
 22
-Die Sekretäre, Mitglieder desselben: A. Vonwyl, A. Willimann
 
 Nr. 215
-
 Anhang
 
 Änderungen des Gesetzes über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861
 I.
-Gesetz betreffend Abänderung des über das Handänderungsund Hypothekarwesen vom 8. März 1871 (G V 327)
+Gesetz betreffend Abänderung des Gesetzes über das Handänderungs- und Hypothekarwesen vom 8. März 1871 (G V 327)
 §1
 Wenn ein Unterpfand, oder mehrere, welche zusammen nach Vorschrift des Hypothekargesetzes von 1861 verschrieben sind, verteilt oder von einander verkauft werden, so
 sollen die auf jedem Stück besonders haftenden Beschwerden und Verschreibungen auf
@@ -1105,9 +1086,15 @@ zu entlassen, ist nichts mehr auf dasselbe zu verlegen.
 2 Ebenso hört bei stattgefundener Verlegung die Solidarität der Unterpfande auf, wenn
 
 der Ansprecher dem Gerichtsoffizium die Erklärung abgibt, dass er sie anerkenne. In
-diesem Falle treten für den Ansprecher und die Schuldner die §§ 55, 56 und 57 des Hypothekargesetzes in Anwendung.
+diesem Falle treten für den Ansprecher und die Schuldner die §§ 55, 56 und 57 des
+Hypothekargesetzes in Anwendung.
+
 3 In beiden Fällen muss das eingetretene Verhältnis sowohl in dem Hauptinstrument als
 in den Protokollen betreffend alle Mitschuldner vorgemerkt und den letztern amtlich angezeigt werden.
+
+Nr. 215
+
+23
 
 §3
 So lange solidarische Haftbarkeit von Einzinsern besteht, hat der Ansprecher bei Einforderung von Kapital und Zins, wie bei den alten Gülten, sich nur an den Hauptzinser zu
@@ -1115,18 +1102,16 @@ halten. Wenn kein anderer als Hauptzinser bestellt wird, so ist derjenige dafür
 der die grösste Summe in die Verschreibung schuldet.
 
 §4
-Die Ansprecher und die Schuldner von Instrumenten, nach dem Gesetze von 1861 errichtet, sind von nun an berechtigt, bei der Aufkündung und Abbezahlung der Instrumente die Mitwirkung der Einzinserkasse nach Massgabe des Einzinsergesetzes in Anspruch zu nehmen.
+Die Ansprecher und die Schuldner von Instrumenten, nach dem Gesetze von 1861
+errichtet, sind von nun an berechtigt, bei der Aufkündung und Abbezahlung der Instrumente die Mitwirkung der Einzinserkasse nach Massgabe des Einzinsergesetzes in
+Anspruch zu nehmen.
 
 §5
-1
-
-Beträgt die an die Einzinserkasse zu bezahlende Schuldrate eines einzigen Einzinsers
+1 Beträgt die an die Einzinserkasse zu bezahlende Schuldrate eines einzigen Einzinsers
 oder diejenigen mehrerer zusammen nicht mehr als die in dem Instrumente auf den Fall
 der Ablösung bestimmte Terminzahlung, so ist sie auf die erste Verfallzeit ganz abzutragen.
-
-2
-
-Wenn sie dagegen den Betrag einer Terminzahlung übersteigt, so ist jeweilen der Betrag einer solchen und zuletzt der Rest abzubezahlen.
+2 Wenn sie dagegen den Betrag einer Terminzahlung übersteigt, so ist jeweilen der
+Betrag einer solchen und zuletzt der Rest abzubezahlen.
 
 §6
 Die zweite Abteilung des Gültenformulars A, welches dem Gesetze über das Handänderungs- und Hypothekarwesen vom Jahre 1861 beigefügt ist, soll inskünftig lauten:
@@ -1141,23 +1126,26 @@ wird (§ 2 des Gesetzes betreffend Abänderung des Gesetzes über das Handänder
 Die §§ 47 bis und mit 54 des Gesetzes über das Handänderungs- und Hypothekarwesen
 vom Jahre 1861 sind aufgehoben und finden bei künftigen Handänderungen keine Anwendung mehr.
 
-2
+24
+
+Nr. 215
 
 II.
-Gesetz betreffend Abänderung des Hypothekargesetzes vom 6.
-Juni 1861, vom 1. Juni 1886 (G VII 59)
+Gesetz betreffend Abänderung des Hypothekargesetzes vom
+6. Juni 1861, vom 1. Juni 1886 (G VII 59)
 §1
-1
+1 Der Zinsfuss der neu zu errichtenden Gülten und Zahlungsbriefe darf vier und ein hal-
 
-Der Zinsfuss der neu zu errichtenden Gülten und Zahlungsbriefe darf vier und ein halbes vom Hundert (4½%) nicht übersteigen.
-2
+bes vom Hundert (4½%) nicht übersteigen.
 
-Dieses Zinsmaximum gilt auch für alle vor diesem Gesetze errichteten Verschreibungen von der nächsten Ausdienung an, wenn dieselben nicht vorher zur Abbezahlung gekündet werden.
+2 Dieses Zinsmaximum gilt auch für alle vor diesem Gesetze errichteten Verschreibun-
+
+gen von der nächsten Ausdienung an, wenn dieselben nicht vorher zur Abbezahlung gekündet werden.
 
 §2
-1
+1 Die vor dem 1. Herbstmonat 1861 errichteten, nicht gültenmässig ausgefertigten Ver-
 
-Die vor dem 1. Herbstmonat 1861 errichteten, nicht gültenmässig ausgefertigten Verschreibungen können in neue Gülten mit gleicher Rangordnung und gleicher Zinsfälligkeit umgewandelt werden.
+schreibungen können in neue Gülten mit gleicher Rangordnung und gleicher Zinsfälligkeit umgewandelt werden.
 2 Daherige Erbs-, Kaufs- und Auskaufszahlungen können jedoch nur für neun Zehnteile
 
 ihres Kapitalbetrages in solche Gülten umgewandelt werden; ein weiterer Zehnteil ist
@@ -1165,26 +1153,25 @@ abzubezahlen.
 
 §3
 § 30 Absatz 2 des Hyp.-G. soll lauten:
-Dieser Geldwürdigung soll auch die revidierte Katasterschatzung und bei land wirt
-schaftlichen Grundstücken die Würdigung der jährlichen Ertragenheit für Vieh und an
+Dieser Geldwürdigung soll auch die revidierte Katasterschatzung und bei landwirtschaftlichen Grundstücken die Würdigung der jährlichen Ertragenheit für Vieh und an
 Früchten beigesetzt werden.
 
 §4
 1 Der § 44 des Gesetzes über das Handänderungs- und Hypothekarwesen vom 6. Brach-
 
 monat 1861 betreffend die Aufkündung einer Gült zur einmaligen gänzlichen Abbezahlung und daherige unentkräftete Herausgabe derselben an den Schuldner findet auch auf
-die vor dem 1. Herbstmonat 1861 errichteten und nach dem 28. Hornung 1887 zur Abbezahlung fälligen Verschreibungen im Liegenden Anwendung.
+die vor dem 1. Herbstmonat 1861 errichteten und nach dem 28. Hornung 1887 zur
+Abbezahlung fälligen Verschreibungen im Liegenden Anwendung.
 2 Diese Bestimmung gilt auch für alle Prioritätsgülten. Der bisherige Eigentümer einer
-
 solchen ist bei der Abbezahlung verpflichtet, die Sieben vom Hundert des Kapitals nach
 den gesetzlichen Bestimmungen zu entrichten, insofern diese Verpflichtung nicht bereits
 abgelöst wurde.
 
-3
+Nr. 215
 
-3 Ebenso können Verschreibungen, welche vor Erlass des gegenwärtigen Gesetzes auf-
+25
 
-gekündet wurden und in Abbezahlung begriffen sind, vom Schuldner sechs Monate vor
+3 Ebenso können Verschreibungen, welche vor Erlass des gegenwärtigen Gesetzes aufgekündet wurden und in Abbezahlung begriffen sind, vom Schuldner sechs Monate vor
 der Verfallzeit eines Zinses für den ausstehenden Kapitalbetrag zur samthaften Abbezahlung gekündet und für diesen Betrag unzernichtet herausverlangt werden.
 
 §5
@@ -1196,33 +1183,38 @@ Gesetz betreffend teilweise Abänderung des Gesetzes über das
 Handänderungs- und Hypothekarwesen vom 6. Juni 1861, vom
 29. Mai 1901 (G VIII 259)
 §1
-Die Zufertigung bzw. die amtliche Zuschreibung ist die rechtliche Übertragung des Eigentums der erworbenen Liegenschaft mit ihren Rechten und Beschwerden.
+Die Zufertigung bzw. die amtliche Zuschreibung ist die rechtliche Übertragung des
+Eigentums der erworbenen Liegenschaft mit ihren Rechten und Beschwerden.
 
 §2
 1 Ein Kauf oder ein Tausch um eine Liegenschaft darf nicht gefertigt, ein Auskauf- oder
 
 Teilbrief nicht ausgefertigt werden, wenn gegen den bisherigen Eigentümer oder einen
 Miteigentümer der Liegenschaft schon vor der Visierung des Aufsatzes ein Zahlungsbefehl erlassen worden ist.
-2 Ebenso darf eine neuerrichtete Gült nicht ausgehändigt werden, wenn gegen den Eigen-
 
-tümer oder Miteigentümer des Unterpfandes vor Anschreibung der Gült ein Zahlungsbefehl erlassen worden ist.
+2 Ebenso darf eine neuerrichtete Gült nicht ausgehändigt werden, wenn gegen den
+
+Eigentümer oder Miteigentümer des Unterpfandes vor Anschreibung der Gült ein Zahlungsbefehl erlassen worden ist.
 
 §3
 Das in § 2 aufgestellte Verbot fällt dahin, wenn der Betreibungsführer sichergestellt
-worden ist oder seine Einwilligung erteilt hat, oder wenn seit Erlass des Zahlungs befehls ein Jahr abgelaufen ist. Der Betreibungsführer ist jedoch berechtigt, eine Rechtserneuerung an die Kontrolle des Betreibungsamtes zu stellen, in welchem Falle das Verbot
-für ein weiteres Jahr fortdauert.
+worden ist oder seine Einwilligung erteilt hat, oder wenn seit Erlass des Zahlungsbefehls
+ein Jahr abgelaufen ist. Der Betreibungsführer ist jedoch berechtigt, eine Rechtserneuerung an die Kontrolle des Betreibungsamtes zu stellen, in welchem Falle das Verbot für
+ein weiteres Jahr fortdauert.
 
-4
+26
+
+Nr. 215
 
 §4
 1 Der Eigentümer, der die Abfertigung einer Liegenschaft, die Ausfertigung eines Aus-
 
-kauf- oder Teilbriefes oder die Aushändigung einer Gült verlangt, hat sich bei der zuständigen Behörde durch eine Bescheinigung des Betreibungsamtes seiner Wohngemeinde und des Betreibungsamtes, in dessen Kreis das Grundstück liegt, auszuweisen,
+kauf- oder Teilbriefes oder die Aushändigung einer Gült verlangt, hat sich bei der
+zuständigen Behörde durch eine Bescheinigung des Betreibungsamtes seiner Wohngemeinde und des Betreibungsamtes, in dessen Kreis das Grundstück liegt, auszuweisen,
 dass kein Hindernis im Sinne des § 2 dieses Gesetzes besteht.
 2 Liegenschaftsverkäufer bezw. Gülterrichter, welche ihren Wohnsitz nicht im Kanton
-Luzern haben, sind nur gehalten, die Bescheinigung des Betreibungsamtes der gelegenen
-Sache zu erbringen, dass keine Zahlungsbefehle auf Grundpfandverwertung auf ihnen
-lasten.
+Luzern haben, sind nur gehalten, die Bescheinigung des Betreibungsamtes der gelegenen Sache zu erbringen, dass keine Zahlungsbefehle auf Grundpfandverwertung auf
+ihnen lasten.
 
 §5
 Eine im Widerspruche mit den Bestimmungen dieses Gesetzes vorgenommene Fertigung oder Zuschreibung einer Liegenschaft ist gültig, ebenso die Aushändigung einer
@@ -1234,9 +1226,8 @@ Wer durch eine offenbar grundlose, widerrechtliche Betreibung die Fertigung eine
 nach § 36 des Polizeistrafgesetzes zu bestrafen.
 
 §7
-Gegen Entscheide des Betreibungsamtes sowie der Fertigungs- oder Gültaus händigungs
-behörde, welche auf Grundlage dieses Gesetzes erfolgen, kann innert zehn Tagen an die
-Justizkommission des Obergerichts rekurriert werden. Diese entscheidet endgültig.
+Gegen Entscheide des Betreibungsamtes sowie der Fertigungs- oder Gültaushändigungsbehörde, welche auf Grundlage dieses Gesetzes erfolgen, kann innert zehn Tagen
+an die Justizkommission des Obergerichts rekurriert werden. Diese entscheidet endgültig.
 
 §8
 Die Bestimmungen der §§ 2, 3 und 4 dieses Gesetzes finden keine Anwendung auf:
@@ -1245,7 +1236,9 @@ b. Aushändigung von Gülten, welche nach Massgabe der §§ 29 ff. des Gesetzes 
 die Einzinserei im Hypothekarwesen zu Handen der Einzinserkasse, sowie von Gülten, welche gemäss Bestimmung im Handänderungsakte zur Verrechnung von
 Kaufs- und Auskaufsgut errichtet werden.
 
-5
+Nr. 215
+
+27
 
 §9
 §§ 9, 12 Abs. 2 und 38 des Gesetzes über das Handänderungswesen vom 6. Juni 1861,
@@ -1268,8 +1261,5 @@ und Zehnten.
 2. Die §§ 1, 2 und 5–7 des Beschlusses vom 17. Juni 1816 über Verteilung der 7% vom
 Grosszehnten zum Behufe des Primarschulwesens.
 3. Der § 4 des Gesetzes vom 1. Juni 1886 betreffend Abänderung des Hypothekargesetzes vom 6. Juni 1861, soweit derselbe die 7%-Abgabe beschlägt.
-4. Der § 7, der § 26 Ziffer 4 und der § 27 lit. b und f des Armengesetzes vom 21. No
-vember 1889, je soweit sie die Hälfte der 7% vom Ertrage des Zehntens oder des
+4. Der § 7, der § 26 Ziffer 4 und der § 27 lit. b und f des Armengesetzes vom 21. November 1889, je soweit sie die Hälfte der 7% vom Ertrage des Zehntens oder des
 Zehntkapitals beschlagen.
-
-6
