@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/42/287_307_409"
 title: "Loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes (LD)"
 short: "LD"
 lang: "fr"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/287_307_409/20000901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-287_307_409-20000901-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/287_307_409/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-287_307_409-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 

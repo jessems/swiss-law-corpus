@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/42/287_307_409"
 title: "Legge federale del 1<sup>o</sup> ottobre 1925 sulle dogane (LD)"
 short: "LD"
 lang: "it"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/287_307_409/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-287_307_409-20000901-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/287_307_409/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-287_307_409-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 

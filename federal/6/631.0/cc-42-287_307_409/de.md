@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/42/287_307_409"
 title: "Zollgesetz vom 1. Oktober 1925 (ZG)"
 short: "ZG"
 lang: "de"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/287_307_409/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-42-287_307_409-20000901-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/287_307_409/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-42-287_307_409-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -50,8 +50,8 @@ Fassung des Tit. gemäss Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 
 1973 644 650; BBl 1972 II 228). Gemäss demselben Erlass wurden die Randtit. in
 Sachüberschriften umgewandelt.
 2
-[BS 1 3; AS 1958 770, 1962 1804]. Den genannten Bestimmungen entsprechen heute
-Art. 101 und 133 der BV vom 18. April 1999 (SR 101).
+[BS 1 3; AS 1958 770]. Den genannten Bestimmungen entsprechen heute Art. 101 und
+133 der BV vom 18. April 1999 (SR 101).
 3
 Fassung gemäss Ziff. VI 6 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
@@ -2138,6 +2138,8 @@ Fassung gemäss Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 1973 (AS 
 Zollordnung im allgemeinen
 
 4.104 die Schwerverkehrs- und die Nationalstrassenabgabe;
+5.105 den Zollnachlass (Art. 127) und den Erlass der Einfuhrsteuer (Art. 84
+MWSTG);
 d.
 
 das Eidgenössische Finanzdepartement für erstinstanzliche Verfügungen der
@@ -2156,11 +2158,11 @@ der Verwaltungsgerichtsbeschwerde an das Bundesgericht unterliegen.
 läuft von der Zollabfertigung an.
 3 Im übrigen richtet sich das Beschwerdeverfahren nach den Artikeln 44ff. des Ver-
 
-waltungsverfahrensgesetzes105 und den Artikeln 97ff. des Bundesrechtspflegegesetzes106.
+waltungsverfahrensgesetzes106 und den Artikeln 97ff. des Bundesrechtspflegegesetzes107.
 4 Die Anfechtung von Verfügungen im Strafverfahren richtet sich nach den entspre-
 
-chenden Vorschriften des Verwaltungsstrafrechtsgesetzes107.108
-Art. 110–116109
+chenden Vorschriften des Verwaltungsstrafrechtsgesetzes108.109
+Art. 110–116110
 
 Fünfter Abschnitt: Zollvollstreckung und Zollsicherung
 I. Zollvollstreckung
@@ -2169,7 +2171,7 @@ Art. 117
 1 Die Zollansprüche werden mit der zollamtlichen Annahme der Deklaration, die üb-
 
 rigen nach dem vorliegenden Gesetz durch die Zollverwaltung zu beziehenden Abgaben, Kosten und Zinsen mit dem Zeitpunkt ihrer Festsetzung vollstreckbar. Vorbehalten bleiben die Bestimmungen über die aufschiebende Wirkung der Beschwerde.
-2–3 ...110
+2–3 ...111
 
 104
 105
@@ -2178,11 +2180,14 @@ rigen nach dem vorliegenden Gesetz durch die Zollverwaltung zu beziehenden Abgab
 108
 109
 110
+111
 
 42
 
 Eingefügt durch Anhang Ziff 25 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS
 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+Eingefügt durch Art. 92 des Mehrwertsteuergesetzes vom 2. Sept. 1999, in Kraft seit
+1. Jan. 2001 (SR 641.20).
 SR 172.021
 SR 173.110
 SR 313.0
@@ -2195,10 +2200,10 @@ Zollgesetz
 631.0
 
 2. Art der Vollstreckung
-Art. 118111
+Art. 118112
 Haftet für den Anspruch ein in Händen der Zollverwaltung befindliches oder von ihr
 beschlagnahmtes Zollpfand, so geschieht die Vollstreckung nach Artikel 122 und
-dem durch die Verordnung zum Zollgesetz112 zu regelnden Verfahren. Das nämliche
+dem durch die Verordnung zum Zollgesetz113 zu regelnden Verfahren. Das nämliche
 gilt für die Verwertung hinterlegter Wertpapiere. In allen andern Fällen und für Beträge, die durch Verwertung des Zollpfandes nicht gedeckt werden, ist Schuldbetreibung einzuleiten.
 
 3. Besondere Bestimmungen betreffend Schuldbetreibung
@@ -2211,7 +2216,7 @@ unbeschadet ihrer Ansprüche aus dem Zollpfandrecht teil.
 2 Die nach
 
 dem vorliegenden Gesetz rechtskräftig gewordenen Verfügungen und
-Entscheidungen der Verwaltungsbehörden betreffend zollrechtliche Ansprüche stehen vollstreckbaren Gerichtsurteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes113 gleich.
+Entscheidungen der Verwaltungsbehörden betreffend zollrechtliche Ansprüche stehen vollstreckbaren Gerichtsurteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes114 gleich.
 
 3 Die rechtskräftige Feststellung zollrechtlicher Ansprüche auf Grund des vorliegen-
 
@@ -2223,14 +2228,14 @@ II. Zollpfandrecht
 Art. 120
 1 An Waren, für die Zollpflicht besteht, und an Gegenständen, die der Verletzung
 
-zollrechtlicher oder anderer Erlasse gedient haben, bei deren Handhabung die Zollverwaltung mitwirkt114, besteht ein gesetzliches Pfandrecht des Bundes (Zollpfandrecht).
+zollrechtlicher oder anderer Erlasse gedient haben, bei deren Handhabung die Zollverwaltung mitwirkt115, besteht ein gesetzliches Pfandrecht des Bundes (Zollpfandrecht).
 2 Das Zollpfand haftet in nachstehender Reihenfolge:
 
 1.
-111
 112
 113
 114
+115
 
 für Zölle und Zinsen;
 
@@ -2245,7 +2250,7 @@ Im französischen Text: «... que les agents de la douane sont chargés de pours
 
 Zollordnung im allgemeinen
 
-2.115 für Bussen, Ersatzforderungen und Kosten;
+2.116 für Bussen, Ersatzforderungen und Kosten;
 3.
 
 für Gebühren betreffend die Handhabung von Zollerlassen sowie für die
@@ -2255,7 +2260,7 @@ handelsstatistische Gebühr;
 
 für die im Zoll- und Beschwerdeverfahren entstandenen Kosten und Gebühren;
 
-5.116für Bussen wegen Ordnungswidrigkeiten;
+5.117für Bussen wegen Ordnungswidrigkeiten;
 6.
 
 für Abgaben, Gebühren, Bussen und Kosten, die auf Grund anderer als zollrechtlicher Erlasse geschuldet werden, bei deren Handhabung die Zollverwaltung mitwirkt.
@@ -2287,11 +2292,11 @@ verwertet werden.
 Forderung, so kann er sich der Verwertung widersetzen, wenn er beweist, dass die
 Gegenstände ohne seine Schuld zur Widerhandlung benutzt worden sind oder dass
 er das Eigentum oder den Anspruch auf Verschaffung von Eigentum erworben hat,
-ohne von der Nichterfüllung der Zollzahlungspflicht Kenntnis zu haben.117
+ohne von der Nichterfüllung der Zollzahlungspflicht Kenntnis zu haben.118
 
-115
 116
 117
+118
 
 44
 
@@ -2315,17 +2320,17 @@ zuständige Zollkreisdirektion von jeder zahlungspflichtigen Person jederzeit Si
 das Zollpfand nicht verwertet werden kann oder voraussichtlich zur Deckung des
 Anspruchs nicht ausreicht. Die Sicherstellungsverfügung ist sofort vollstreckbar und
 steht einem gerichtlichen Urteil im Sinne von Artikel 80 des Schuldbetreibungs- und
-Konkursgesetzes118 gleich.
+Konkursgesetzes119 gleich.
 2 Die Sicherheit ist durch Barhinterlage, Zollbürgschaft oder Hinterlage von Wertpa-
 
 pieren zu leisten.
-3 Die Sicherstellungsverfügung kann durch Beschwerde angefochten werden.119
+3 Die Sicherstellungsverfügung kann durch Beschwerde angefochten werden.120
 
 2. Arrestgrund
 Art. 124
 1 Die Sicherstellungsverfügung stellt einen Arrestgrund im Sinne von Artikel 271
 
-des Schuldbetreibungs- und Konkursgesetzes120 dar.
+des Schuldbetreibungs- und Konkursgesetzes121 dar.
 2 Die Arrestaufhebungsklage gemäss Artikel 279 des gleichen Gesetzes ist nicht zu-
 
 lässig.
@@ -2340,9 +2345,9 @@ Bestimmungen werden durch Verordnung aufgestellt.
 2 Die Rückforderung einer Abgabe durch den Zollpflichtigen kann, soweit es sich
 
 nicht um die in den Artikeln 16 und 18 vorgesehene Rückvergütung handelt, nur im
-118
 119
 120
+121
 
 SR 281.1
 Fassung gemäss Ziff. 7 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0)
@@ -2406,12 +2411,12 @@ Zollgesetz
 
 631.0
 
-4.121 in andern Fällen, wenn aussergewöhnliche, nicht die Bemessung der Abgaben betreffende Verhältnisse den Bezug als besondere Härte erscheinen liessen.
+4.122 in andern Fällen, wenn aussergewöhnliche, nicht die Bemessung der Abgaben betreffende Verhältnisse den Bezug als besondere Härte erscheinen liessen.
 2 Die Oberzolldirektion entscheidet über den Zollnachlass auf schriftliches, von den
 
-nötigen Nachweisen begleitetes Gesuch. Die Frist für die Einreichung von Zollnachlassgesuchen beträgt ein Jahr seit der Abgabenfestsetzung, bei Zwischenabfertigungen seit Ablauf der Gültigkeitsdauer dieser Abfertigung.122
+nötigen Nachweisen begleitetes Gesuch. Die Frist für die Einreichung von Zollnachlassgesuchen beträgt ein Jahr seit der Abgabenfestsetzung, bei Zwischenabfertigungen seit Ablauf der Gültigkeitsdauer dieser Abfertigung.123
 
-Sechster Abschnitt: Organisation123
+Sechster Abschnitt: Organisation124
 I. Zollbehörden
 1. Bundesrat
 Art. 128
@@ -2435,13 +2440,13 @@ a. Einteilung
 Art. 130
 1 Die Zollverwaltung besteht aus:
 
-121
+122
 
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 1973 (AS 1973
 644 650; BBl 1972 II 228).
-122 Fassung gemäss Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 1973 (AS 1973 644
+123 Fassung gemäss Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 1973 (AS 1973 644
 650; BBl 1972 IV 228).
-123 Siehe auch BRB vom 8. Nov. 1946 über die Organisation der Zollverwaltung (SR
+124 Siehe auch BRB vom 8. Nov. 1946 über die Organisation der Zollverwaltung (SR
 172.215.14).
 
 47
@@ -2487,7 +2492,7 @@ lungen und diese in Sektionen. Die Abteilungen stehen unter der Leitung eines Ab
 durch die Vollziehungsverordnung geregelt.
 
 c. Zollkreise
-Art. 132124
+Art. 132125
 
 aa. Einteilung
 
@@ -2503,7 +2508,7 @@ der Zollkreisdirektor steht. Seine Stellvertreter werden durch die Oberzolldirek
 bezeichnet.
 2 Die nähere Organisation der Zollkreisdirektionen, der Geschäftsgang und die Obliegenheiten werden durch die Vollziehungsverordnung geregelt.
 
-124
+125
 
 48
 
@@ -2544,7 +2549,7 @@ cc. Befugnis der Oberzolldirektion
 
 Die Errichtung und Aufhebung von Zollabfertigungsstellen, die Bestimmung ihrer
 dienstlichen Obliegenheiten und ihrer Klasseneinteilung ist im Rahmen des Gesetzes
-und der Vollziehungsverordnung125 Sache der Oberzolldirektion.126
+und der Vollziehungsverordnung126 Sache der Oberzolldirektion.127
 
 e. Grenzwachtkorps
 Art. 137
@@ -2553,20 +2558,20 @@ aa. Organisation
 
 1 Das Grenzwachtkorps überwacht die Zollgrenze und sichert den Zolldienst. Es ist
 
-militärisch organisiert und untersteht dem Militärstrafrecht127 und der Militärgerichtsbarkeit.
+militärisch organisiert und untersteht dem Militärstrafrecht128 und der Militärgerichtsbarkeit.
 2 Der Oberbefehl über das Grenzwachtkorps steht der Oberzolldirektion zu.
 3 Jeder Zollkreisdirektion werden ein Grenzwachtkommandant und die nötige Zahl
 
-von Offizieren, Unteroffizieren, Gefreiten und Grenzwächtern zugeteilt.128
-125
+von Offizieren, Unteroffizieren, Gefreiten und Grenzwächtern zugeteilt.129
 126
+127
 
 SR 631.01. Heute: V zum Zollgesetz (ZV).
 Die Klasseneinteilung der Zollabfertigungsstellen erfolgt heute auf Grund von Art. 20 des
 Beamtengesetzes (SR 172.221.10) und von Art. 19 der Beamtenordnung (1) vom 10.
 Nov. 1959 (SR 172.221.101).
-127 SR 321.0
-128 Fassung gemäss Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 1973 (AS 1973 644
+128 SR 321.0
+129 Fassung gemäss Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 1973 (AS 1973 644
 650; BBl 1972 II 228).
 
 49
@@ -2596,7 +2601,7 @@ Entschädigung an den Eigentümer für nachgewiesenen Schaden. Es darf zu Kontro
 2 Bei
 
 der Verfolgung von Zollwiderhandlungen stehen dem Personal des Grenzwachtkorps die in Artikel 89 dieses Gesetzes sowie in den Artikeln 48 und 51 des
-Bundesgesetzes über das Verwaltungsstrafrecht129 vorgesehenen Befugnisse zu.130
+Bundesgesetzes über das Verwaltungsstrafrecht130 vorgesehenen Befugnisse zu.131
 
 II. Mitwirkung
 1. Eidgenössische Beamte
@@ -2606,16 +2611,16 @@ Zollbehörden durch die übrigen Angehörigen der Bundesverwaltung zu unterstüt
 amtlichen Tätigkeit wahrnehmen, unter Angabe allfälliger Beweismittel unverzüglich in Kenntnis zu setzen.
 2 Besondere Verpflichtungen können in dieser Hinsicht durch die Verordnung vom
 
-10. Juli 1926131 zum Zollgesetz dem Personal der Schweizerischen Post und der
-Schweizerischen Bundesbahnen auferlegt werden.132
+10. Juli 1926132 zum Zollgesetz dem Personal der Schweizerischen Post und der
+Schweizerischen Bundesbahnen auferlegt werden.133
 3 Die schuldhafte Nichterfüllung der in diesem Artikel vorgesehenen Obliegenheiten
 
 der eidgenössischen Beamten und Angestellten ist Amtspflichtverletzung.
 
-129
 130
 131
 132
+133
 
 50
 
@@ -2636,7 +2641,7 @@ der Ausübung ihrer amtlichen Tätigkeit zur Kenntnis gelangenden Verletzungen v
 Zollvorschriften der Zollbehörde anzuzeigen und ihr bei der Feststellung des Tatbestandes und der Verfolgung des Täters an die Hand zu gehen.
 
 III. Rekurskommission
-Art. 141133
+Art. 141134
 1 Der Bundesrat bestellt die Zollrekurskommission. Diese ist von der Verwaltung
 
 unabhängig.
@@ -2646,7 +2651,7 @@ und ernennt die Mitglieder. Diese dürfen nicht der
 
 Bundesverwaltung angehören.
 
-IV.134 Datenschutz
+IV.135 Datenschutz
 Art. 141a
 
 Datenbearbeitung
@@ -2695,11 +2700,11 @@ e.
 
 die Aufbewahrungsdauer;
 
-133
+134
 
 Fassung gemäss Ziff. II 5 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
 1. Mai 1978 (AS 1978 391 419; BBl 1976 III 1).
-134 Eingefügt durch Ziff. VI 6 des BG vom 24. März 2000 über die Schaffung und die
+135 Eingefügt durch Ziff. VI 6 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 
@@ -2794,7 +2799,7 @@ regelt die Einzelheiten, insbesondere Zweck und Inhalt der Datenbekanntgabe.
 hörden richtet sich nach den Bestimmungen internationaler Vereinbarungen.
 3 Die nach den Absätzen 1 und 2 bekannt gegebenen Personendaten dürfen nicht
 
-ohne die Zustimmung der Zollverwaltung an Dritte weitergeleitet werden. Vorbehalten bleibt Artikel 6 Absatz 1 des Bundesgesetzes vom 19. Juni 1992135 über den
+ohne die Zustimmung der Zollverwaltung an Dritte weitergeleitet werden. Vorbehalten bleibt Artikel 6 Absatz 1 des Bundesgesetzes vom 19. Juni 1992136 über den
 Datenschutz.
 Art. 141f
 
@@ -2809,25 +2814,27 @@ Grenze zu erkennen.
 Siebenter Abschnitt: Schluss- und Übergangsbestimmungen
 I. Inkrafttreten und Vollziehung
 Art. 142
-1 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden Geset-
+1 Der
 
-zes.
+Bundesrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden
+Gesetzes.
+
 2 Er erlässt die zur Vollziehung nötigen Vorschriften. Dabei kann er, wo eine rasche
 
 und reibungslose Abwicklung des Verkehrs es erheischt, aber auch mit Rücksicht
 auf zwingende Erfordernisse für eine zweckmässige organisatorische Gestaltung des
-Geschäftsbetriebes bei Warenführern, –importeuren und -empfängern Vereinfachungen im Zollverfahren vorsehen, sofern dadurch der Abgabenertrag nicht geschmälert wird.136
+Geschäftsbetriebes bei Warenführern, –importeuren und -empfängern Vereinfachungen im Zollverfahren vorsehen, sofern dadurch der Abgabenertrag nicht geschmälert wird.137
 3 Er erlässt die erforderlichen Vorschriften zur Durchführung internationaler Verträ-
 
-ge, Entscheidungen und Empfehlungen, die Gegenstände dieses Gesetzes betreffen.137
+ge, Entscheidungen und Empfehlungen, die Gegenstände dieses Gesetzes betreffen.138
 
-135
 136
+137
 
 SR 235.1
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 1973 (AS 1973 644
 650; BBl 1972 II 228).
-137 Eingefügt durch Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 1973 (AS 1973
+138 Eingefügt durch Ziff. I des BG vom 6. Okt. 1972, in Kraft seit 1. Juni 1973 (AS 1973
 644 650: BBl 1972 II 228).
 
 53
@@ -2845,27 +2852,26 @@ nen Bestimmungen in Widerspruch stehenden frühern Erlasse aufgehoben.
 
 1.
 
-das Bundesgesetz vom 28. Juni 1893138 über das Zollwesen, mit Ausnahme
-der Artikel 46–53, die bis zu einer gesetzlichen Neuordnung in Kraft bleiben139;
+das Bundesgesetz vom 28. Juni 1893139 über das Zollwesen, mit Ausnahme
+der Artikel 46–53, die bis zu einer gesetzlichen Neuordnung in Kraft bleiben140;
 
 2.
 
 Artikel 2 Absatz 2, Artikel 7, 9–12 und 15–17 des Bundesgesetzes vom
-10. Oktober 1902140 betreffend den schweizerischen Zolltarif;
+10. Oktober 1902141 betreffend den schweizerischen Zolltarif;
 
 3.
 
-das Bundesgesetz vom 4. November 1910141 über die Organisation der Zollverwaltung, mit Ausnahme der Artikel 7–11, die bis zu einer gesetzlichen
-Neuordnung in Kraft bleiben142 ;
+das Bundesgesetz vom 4. November 1910142 über die Organisation der Zollverwaltung, mit Ausnahme der Artikel 7–11, die bis zu einer gesetzlichen
+Neuordnung in Kraft bleiben143 ;
 
 4.
 
-Artikel 4 des Bundesbeschlusses vom 18. Februar 1921143 betreffend die Beschränkung der Einfuhr.
+Artikel 4 des Bundesbeschlusses vom 18. Februar 1921144 betreffend die Beschränkung der Einfuhr.
 
-Art. 144144
-Datum des Inkrafttretens: 1. Oktober 1926145
+Art. 144145
+Datum des Inkrafttretens: 1. Oktober 1926146
 
-138
 139
 140
 141
@@ -2873,6 +2879,7 @@ Datum des Inkrafttretens: 1. Oktober 1926145
 143
 144
 145
+146
 
 54
 
