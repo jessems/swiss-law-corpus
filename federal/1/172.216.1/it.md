@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Ordinanza del 14 giugno 1999 sull'organizzazione del Dipartimento federale dell'economia, della formazione e della ricerca (Org-DEFR)"
 short: "Org-DEFR"
 lang: "it"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/19990701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-19990701-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’economia
 172.216.1
 
 (Org - DFE)
-del 14 giugno 1999 (Stato 7 settembre 1999)
+del 14 giugno 1999 (Stato 22 dicembre 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 55 della legge 21 marzo 1997 sull’organizzazione
@@ -37,9 +37,9 @@ Dipartimento federale dell’economia (dipartimento) promuove le condizioni
 quadro necessarie allo sviluppo a lungo termine di un’economia innovatrice, competitiva e creatrice di posti di lavoro. Nel perseguire questi obiettivi, esso tiene conto
 della situazione nazionale, europea e mondiale nonché delle esigenze dello sviluppo
 sostenibile.
-2 Nei tre ambiti politici centrali di sua competenza, il dipartimento persegue in parti-
 
-colare i seguenti obiettivi:
+2 Nei tre ambiti politici centrali di sua competenza, il dipartimento persegue in particolare i seguenti obiettivi:
+
 a.
 
 Politica economica generale: promuovere un’economia interna ed esterna
@@ -49,8 +49,7 @@ un’economia mondiale incentrata sull’economia di mercato;
 
 b.
 
-Formazione, ricerca e tecnologia: rafforzare, in collaborazione con il Dipartimento federale dell’interno (DFI), la piazza economica svizzera quale luogo
-di formazione e di ricerca innovatore e concorrenziale;
+Formazione, ricerca e tecnologia: rafforzare, in collaborazione con il Dipartimento federale dell’interno (DFI), la piazza economica svizzera quale luogo di formazione e di ricerca innovatore e concorrenziale;
 
 c.
 
@@ -104,9 +103,10 @@ Uffici e altre unità amministrative dell’Amministrazione
 federale centrale
 Sezione 1: La Segreteria generale
 Art. 4
-1 La Segreteria generale esercita le sue funzioni conformemente all’articolo 42 LOGA
+1 La
 
-e assume le seguenti funzioni centrali:
+Segreteria generale esercita le sue funzioni conformemente all’articolo 42
+LOGA e assume le seguenti funzioni centrali:
 a.
 
 sostegno del capo del dipartimento nel suo ruolo di membro del Consiglio
@@ -129,11 +129,10 @@ e.
 legislazione, applicazione del diritto e consulenza giuridica a livello dipartimentale.
 
 2 L’Ufficio del consumo (art. 12) e l’organo d’esecuzione del servizio civile (art. 14)
-
 sono subordinati alla Segreteria generale.
-3 La Sorveglianza dei prezzi (art. 11) è amministrativamente aggregata alla Segreteria
+3 La Sorveglianza dei prezzi (art. 11) è amministrativamente aggregata alla Segrete-
 
-generale.
+ria generale.
 
 2
 
@@ -149,8 +148,7 @@ Segretariato di Stato dell’economia
 1 Il Segretariato di Stato dell’economia (Seco) è il centro di competenza della Con-
 
 federazione per tutte le principali questioni inerenti alla politica economica, in particolare la politica del mercato del lavoro, la politica economica esterna e, in comune
-con la Direzione dello sviluppo e della cooperazione (DSC) del Dipartimento federale
-degli affari esteri (DFAE), la politica di sviluppo e la cooperazione con i Paesi
+con la Direzione dello sviluppo e della cooperazione (DSC) del Dipartimento federale degli affari esteri (DFAE), la politica di sviluppo e la cooperazione con i Paesi
 orientali.
 2 Il Seco persegue in particolare i seguenti obiettivi:
 
@@ -161,8 +159,7 @@ assicurare una crescita economica sostenibile sulla base di una politica congiun
 b.
 
 vigilare su un sistema di concorrenza nell’ambito di una politica mirata in
-campo istituzionale e strutturale nonché in materia di concorrenza e di mercato
-del lavoro;
+campo istituzionale e strutturale nonché in materia di concorrenza e di mercato del lavoro;
 
 c.
 
@@ -190,8 +187,7 @@ lavoro;
 
 h.
 
-partecipare all’elaborazione di condizioni quadro nel campo della legislazione
-sul lavoro e alla protezione sociale dei lavoratori;
+partecipare all’elaborazione di condizioni quadro nel campo della legislazione sul lavoro e alla protezione sociale dei lavoratori;
 
 i.
 
@@ -207,16 +203,16 @@ favorire le relazioni fra le parti sociali.
 con i Paesi dell’Est sono disciplinati da atti legislativi particolari3.
 4 Il Seco è competente per la legislazione in materia di politica economica; sono fatti
 
-salvi i compiti di politica del mercato del lavoro del Dipartimento federale di giustizia
+salvi i compiti di politica del mercato del lavoro del Dipartimento federale di giusti-
 
 3
 
-O del 12 dic. 1977 su la cooperazione allo sviluppo e l’aiuto umanitario internazionali (RS
-974.01).
+O del 12 dic. 1977 su la cooperazione allo sviluppo e l’aiuto umanitario internazionali
+(RS 974.01).
 O del 6 mag. 1992 concernente i provvedimenti di rafforzamento della cooperazione con
 gli Stati dell’Europa centrale e orientale (RS 974.11).
-O del 14 ago. 1991 sull’attuazione di programmi e progetti ecologici d’importanza globale
-nei Paesi in sviluppo (RS 172.018).
+O del 14 ago. 1991 sull’attuazione di programmi e progetti ecologici d’importanza
+globale nei Paesi in sviluppo (RS 172.018).
 
 3
 
@@ -224,32 +220,27 @@ nei Paesi in sviluppo (RS 172.018).
 
 Cancelleria federale e Dipartimenti federali
 
-e polizia (DFGP) in materia di stranieri e di rifugiati nonché la legislazione relativa al
-diritto privato.
+zia e polizia (DFGP) in materia di stranieri e di rifugiati nonché la legislazione relativa al diritto privato.
 Art. 6
 
 Ufficio federale della formazione professionale e della tecnologia
 
 1 L’Ufficio federale della formazione professionale e della tecnologia (UFFT) è il
 
-centro di competenza della Confederazione per le questioni connesse alla formazione
-professionale, alle scuole universitarie professionali e alla politica in campo
+centro di competenza della Confederazione per le questioni connesse alla formazione professionale, alle scuole universitarie professionali e alla politica in campo
 tecnologico.
-2 In collaborazione con i Cantoni, con l’economia e con le organizzazioni competenti,
+2 In collaborazione con i Cantoni, con l’economia e con le organizzazioni competenti, l’UFFT persegue in particolare i seguenti obiettivi:
 
-l’UFFT persegue in particolare i seguenti obiettivi:
 a.
 
 nel campo della formazione professionale: garantire e migliorare la qualità e
-l’attrattiva della formazione professionale in funzione dell’evoluzione dei
-bisogni del mercato del lavoro in materia di specialisti;
+l’attrattiva della formazione professionale in funzione dell’evoluzione dei bisogni del mercato del lavoro in materia di specialisti;
 
 b.
 
 nel campo delle scuole universitarie professionali: garantire e migliorare
-l’attrattiva della formazione e della ricerca in funzione dei bisogni nelle scuole
-universitarie professionali e integrare le scuole universitarie professionali
-nella rete svizzera delle scuole universitarie;
+l’attrattiva della formazione e della ricerca in funzione dei bisogni nelle
+scuole universitarie professionali e integrare le scuole universitarie professionali nella rete svizzera delle scuole universitarie;
 
 c.
 
@@ -263,12 +254,13 @@ centro di competenza per il promovimento dell’innovazione, nonché per il tras
 sono disciplinati da atti legislativi particolari4.
 4 L’UFFT dirige l’Istituto pedagogico svizzero di formazione professionale (ISPFP).
 
-Esso è il centro di competenza della Confederazione nel campo della formazione e del
-perfezionamento degli insegnanti nell’ambito della formazione professionale.
+Esso è il centro di competenza della Confederazione nel campo della formazione e
+del perfezionamento degli insegnanti nell’ambito della formazione professionale.
 L’organizzazione e i compiti dell’ISPFP sono disciplinati da atti legislativi particolari5.
 5 Nell’ambito politico della formazione, della ricerca e della tecnologia, l’UFFT e
 
-l’Aggruppamento per la scienza e la ricerca del DFI assumono in comune la responsabilità della pianificazione strategica delle prestazioni e delle risorse. L’UFFT assume la responsabilità primaria della politica federale nei campi della formazione
+l’Aggruppamento per la scienza e la ricerca del DFI assumono in comune la responsabilità della pianificazione strategica delle prestazioni e delle risorse. L’UFFT
+assume la responsabilità primaria della politica federale nei campi della formazione
 professionale, delle scuole universitarie professionali e della tecnologia, inclusi i
 compiti di politica tecnologica a livello internazionale.
 
@@ -277,10 +269,11 @@ compiti di politica tecnologica a livello internazionale.
 
 4
 
-O del 17 dic. 1982 concernente i sussidi per il promovimento della tecnologia e dell’innovazione (RS 823.312).
-Art. 36 della L del 19 apr. 1978 sulla formazione professionale (RS 412.10); O del
-7 set. 1983 concernente l’Istituto pedagogico svizzero di formazione professionale (RS
-412.104.7).
+O del 17 dic. 1982 concernente i sussidi per il promovimento della tecnologia e
+dell’innovazione (RS 823.312).
+Art. 48 della L del 13 dic. 2002 sulla formazione professionale (RS 412.10);
+O del 7 set. 1983 concernente l’Istituto pedagogico svizzero di formazione professionale
+(RS 412.104.7).
 
 Organizzazione del Dipartimento federale dell’economia
 
@@ -304,22 +297,16 @@ territorio;
 
 b.
 
-creare e garantire condizioni quadro favorevoli per la produzione e lo smercio
-di prodotti agricoli in Svizzera e all’estero, per prestazioni ecologiche
+creare e garantire condizioni quadro favorevoli per la produzione e lo smercio di prodotti agricoli in Svizzera e all’estero, per prestazioni ecologiche
 dell’agricoltura mediante una gestione compatibile con l’ambiente e per uno
 sviluppo dell’agricoltura socialmente sostenibile.
 
-3 Le stazioni federali di ricerche e di sperimentazione (stazioni di ricerche) in agri-
+3 Le stazioni federali di ricerche e di sperimentazione (stazioni di ricerche) in agricoltura sono subordinate all’UFAG. Esse sono i centri di competenza della Confederazione per le questioni di ricerca agronomica. Sostengono gli sforzi dell’agricoltura
+intesi a produrre derrate alimentari di alta qualità, competitive e conformi al principio dello sviluppo sostenibile. L’organizzazione e i compiti delle stazioni di ricerche
+sono disciplinati da atti legislativi particolari6.
+4 L’Istituto federale di allevamento equino di Avenches (Istituto di allevamento
 
-coltura sono subordinate all’UFAG. Esse sono i centri di competenza della Confederazione per le questioni di ricerca agronomica. Sostengono gli sforzi dell’agricoltura
-intesi a produrre derrate alimentari di alta qualità, competitive e conformi al principio
-dello sviluppo sostenibile. L’organizzazione e i compiti delle stazioni di ricerche sono
-disciplinati da atti legislativi particolari6.
-4 L’Istituto federale di allevamento equino di Avenches
-
-(Istituto di allevamento
-equino) è subordinato all’UFAG. Esso è il centro di competenza della Confederazione
-per il sostegno di un allevamento equino di carattere contadino, competitivo e
+equino) è subordinato all’UFAG. Esso è il centro di competenza della Confederazione per il sostegno di un allevamento equino di carattere contadino, competitivo e
 conforme al principio dello sviluppo sostenibile. L’organizzazione e i compiti dell’Istituto di allevamento equino sono disciplinati da atti legislativi particolari7.
 5 L’UFAG gestisce la segreteria del Comitato nazionale dell’Organizzazione delle
 
@@ -335,21 +322,17 @@ Ufficio federale di veterinaria
 
 zione nei campi della salute degli animali, della protezione degli animali e della
 protezione delle specie nel commercio internazionale.
-2 Sulla base dei risultati della ricerca scientifica, l’UFV persegue in particolare i se-
-
-guenti obiettivi:
-a.
+2 Sulla base dei risultati della ricerca scientifica, l’UFV persegue in particolare i
+seguenti obiettivi:
 
 6
 7
 8
 
-garantire che gli animali siano esenti da epizoozie trasmissibili ad altri animali
-e all’uomo;
-Art. 114 e 115 della L del 29 apr. 1998 sull’agricoltura (RS 910.1); O dell’8 nov. 1995
-concernente la ricerca agronomica (RS 426.10).
-Art. 147 della L del 29 apr. 1998 sull’agricoltura (RS 910.1); art. 14 dell’O del 7 dic. 1998
-concernente l’allevamento di animali (RS 916.310).
+Art. 114 e 115 della L del 29 apr. 1998 sull’agricoltura (RS 910.1); O del 26 nov. 2003
+concernente la ricerca agronomica (RS 915.7)
+Art. 147 della L del 29 apr. 1998 sull’agricoltura (RS 910.1); art. 14 dell’O del
+7 dic. 1998 concernente l’allevamento di animali (RS 916.310).
 RS 232.16
 
 5
@@ -358,25 +341,27 @@ RS 232.16
 
 Cancelleria federale e Dipartimenti federali
 
+a.
+
+garantire che gli animali siano esenti da epizoozie trasmissibili ad altri animali e all’uomo;
+
 b.
 
-vigilare sulla protezione degli animali contro i dolori, le sofferenze o le lesioni
-e sull’utilizzazione sostenibile degli animali che vivono allo stato selvatico;
+vigilare sulla protezione degli animali contro i dolori, le sofferenze o le lesioni e sull’utilizzazione sostenibile degli animali che vivono allo stato selvatico;
 
 c.
 
-vigilare sulla protezione dei consumatori e sulla garanzia della qualità all’atto
-della produzione, dell’importazione e dell’esportazione di derrate alimentari
-di origine animale;
+vigilare sulla protezione dei consumatori e sulla garanzia della qualità
+all’atto della produzione, dell’importazione e dell’esportazione di derrate alimentari di origine animale;
 
 d.
 
 promuovere l’apertura dei mercati per gli animali e i prodotti animali.
 
-3 L’Istituto di virologia e di immunoprofilassi (IVI) è subordinato all’UFV, in quanto
+3 L’Istituto di virologia e di immunoprofilassi (IVI) è subordinato all’UFV, in quan-
 
-istituto di ricerca. L’IVI è il centro di competenza della Confederazione in materia di
-lotta contro le epizoozie. Esso si occupa segnatamente della diagnostica, della
+to istituto di ricerca. L’IVI è il centro di competenza della Confederazione in materia
+di lotta contro le epizoozie. Esso si occupa segnatamente della diagnostica, della
 sorveglianza e del controllo delle epizoozie altamente contagiose nell’intento di
 impedire danni sanitari ed economici; esso procede parimenti alla registrazione dei
 vaccini a uso veterinario.
@@ -394,9 +379,12 @@ Ufficio federale per l’approvvigionamento economico del Paese
 1 L’Ufficio federale per l’approvvigionamento economico del Paese (UFAE) è il
 
 centro di competenza della Confederazione per le misure intese a superare le perturbazioni dell’approvvigionamento del Paese in beni e servizi di importanza vitale.
-2 In collaborazione con l’economia privata, l’UFAE persegue in particolare i seguenti
+2 In collaborazione con l’economia privata, l’UFAE persegue in particolare i seguen-
 
-obiettivi:
+ti obiettivi:
+
+6
+
 a.
 
 ridurre i rischi di perturbazione dell’approvvigionamento in beni e servizi di
@@ -406,31 +394,22 @@ funzionare in qualsiasi momento;
 b.
 
 in caso di perturbazioni dell’approvvigionamento in beni e servizi di importanza vitale, provvedere, congiuntamente all’economia privata, affinché le
-importazioni, le scorte, il consumo, i servizi e la logistica siano coordinati nel
-migliore dei modi grazie a misure di disciplinamento appropriate;
+importazioni, le scorte, il consumo, i servizi e la logistica siano coordinati
+nel migliore dei modi grazie a misure di disciplinamento appropriate;
 
 c.
 
 promuovere la cooperazione e la solidarietà internazionale per garantire
 l’approvvigionamento.
 
+Organizzazione del Dipartimento federale dell’economia
+
+172.216.1
+
 3 L’organizzazione dell’approvvigionamento economico del Paese è disciplinata da
 
 atti legislativi particolari9.
-
-9
-
-6
-
-Art. 53 della LF dell’8 ott. 1982 sull’approvvigionamento economico del Paese (RS 531);
-O del 6 lug. 1983 su l’organizzazione e i compiti dell’approvvigionamento economico del
-Paese (RS 531.11).
-
-Organizzazione del Dipartimento federale dell’economia
-
 Art. 10
-
-172.216.1
 
 Ufficio federale delle abitazioni
 
@@ -443,8 +422,7 @@ e adempie i compiti connessi con la legislazione sulle pigioni.
 
 a.
 
-aiutare i gruppi sfavoriti della popolazione a procurarsi un alloggio, promuovere la costruzione di abitazioni di pubblica utilità, il mantenimento della
-sostanza abitativa esistente e la proprietà di abitazioni;
+aiutare i gruppi sfavoriti della popolazione a procurarsi un alloggio, promuovere la costruzione di abitazioni di pubblica utilità, il mantenimento della sostanza abitativa esistente e la proprietà di abitazioni;
 
 b.
 
@@ -472,46 +450,49 @@ La Sorveglianza dei prezzi
 1 La Sorveglianza dei prezzi è il centro di competenza della Confederazione per la
 
 sorveglianza dei prezzi che non risultano da una concorrenza efficace.
-2 L’obiettivo della Sorveglianza dei prezzi è di impedire e di eliminare i prezzi abusivi
+2 L’obiettivo della Sorveglianza dei prezzi è di impedire e di eliminare i prezzi abu-
 
-e di creare la trasparenza in materia di prezzi.
+sivi e di creare la trasparenza in materia di prezzi.
 3 L’organizzazione e i compiti della Sorveglianza dei prezzi sono disciplinati da atti
 
 legislativi particolari11.
+
+9
+
+10
+11
+
+Art. 53 della LF dell’8 ott. 1982 sull’approvvigionamento economico del Paese (RS 531);
+O del 6 lug. 1983 sull’organizzazione dell’approvvigionamento economico del Paese (RS
+531.11).
+[CS 1 3; RU 1987 282]. A questa disposizione corrisponde ora l’art. 109 della Cost.
+federale del 18 apr. 1999 (RS 101).
+LF del 20 dic. 1985 sulla sorveglianza dei prezzi (RS 942.20).
+
+7
+
+172.216.1
 Art. 12
+
+Cancelleria federale e Dipartimenti federali
 
 L’Ufficio del consumo
 
 1 L’Ufficio del consumo è il centro di competenza della Confederazione per le que-
 
 stioni che riguardano i consumatori nell’ambito della politica economica generale.
-2 L’organizzazione e i compiti dell’Ufficio del consumo sono disciplinati da atti le-
+2 L’organizzazione e i compiti dell’Ufficio del consumo sono disciplinati da atti
 
-gislativi particolari12.
-
-10
-11
-12
-
-RS 101; cfr. l’art. 109 della Costituzione federale accettato dal popolo e dai Cantoni il 18
-aprile 1999, FF 1999 151.
-LF del 20 dic. 1985 sulla sorveglianza dei prezzi (RS 942.20).
-LF del 5 ott. 1990 sull’informazione dei consumatori (RS 944.0).
-
-7
-
-172.216.1
+legislativi particolari12.
 Art. 13
-
-Cancelleria federale e Dipartimenti federali
 
 L’Ufficio dell’integrazione
 
 1 L’Ufficio dell’integrazione è il centro di competenza della Confederazione per le
 
 questioni inerenti all’integrazione europea e, in questo ambito, è l’organo comune e
-permanente di coordinamento, ai sensi dell’articolo 55 LOGA, del dipartimento e del
-DFAE.
+permanente di coordinamento, ai sensi dell’articolo 55 LOGA, del dipartimento e
+del DFAE.
 2 Esso è direttamente subordinato al Segretario di Stato del DFAE e al Segretario di
 
 Stato del dipartimento e costituisce il servizio per l’Unione europea (Servizio UE)
@@ -542,41 +523,66 @@ e.
 
 informare in merito alla politica svizzera d’integrazione, all’integrazione europea in generale e al diritto europeo.
 
-Art. 14
+Art. 1413
 
-L’organo d’esecuzione del servizio civile
+L’organo preposto all’esecuzione del servizio civile e
+la commissione d’ammissione
 
-1 L’organo d’esecuzione del servizio civile (organo d’esecuzione) è il centro di
+1 L’organo preposto all’esecuzione del servizio civile (organo d’esecuzione) è il
 
-competenza della Confederazione per il disbrigo delle domande d’ammissione al
-servizio civile e per l’impiego delle persone tenute a prestare servizio civile.
-2 L’organo d’esecuzione ha lo scopo di assicurare il disbrigo rapido e corretto delle
+centro di competenza della Confederazione per il servizio civile. Ha lo scopo di
+organizzare efficacemente l’impiego delle persone tenute a prestare servizio civile e
+di garantire l’utilità economica del servizio civile.
+2 L’organo d’esecuzione svolge segnatamente i compiti seguenti:
 
-domande, di organizzare efficacemente l’impiego delle persone tenute a prestare
-servizio civile e di garantire l’utilità economica del servizio civile.
-3 L’organizzazione e i compiti dell’organo d’esecuzione del servizio civile sono di-
-
-sciplinati da atti legislativi particolari13.
-
+12
 13
 
 8
 
-LF del 6 ott. 1995 sul servizio civile sostitutivo (RS 824.0).
+a.
+
+riceve le domande di ammissione al servizio civile, svolge la procedura di
+istruzione e organizza le audizioni personali dei richiedenti;
+
+b.
+
+sostiene la commissione d’ammissione nello svolgimento dei suoi compiti;
+
+c.
+
+riconosce gli istituti d’impiego;
+LF del 5 ott. 1990 sull’informazione dei consumatori (RS 944.0).
+Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4537).
 
 Organizzazione del Dipartimento federale dell’economia
 
+d.
+
 172.216.1
+
+si occupa dell’impiego delle persone tenute a prestare servizio civile.
+
+3 La commissione di ammissione al servizio civile (commissione d’ammissione)
+
+procede alle audizioni personali dei richiedenti e decide sulle domande di ammissione. Garantisce un trattamento rapido e corretto delle domande.
+4 Il Dipartimento nomina la commissione d’ammissione. Può darle istruzioni. Sono
+
+tuttavia escluse istruzioni concernenti le decisioni su singoli casi.
+5 L’organizzazione e i compiti dell’organo d’esecuzione sono disciplinati da atti
+
+legislativi particolari.
 
 Capitolo 3: Unità dell’Amministrazione federale decentrata
 Art. 15
 
 La Commissione della concorrenza
 
-1 La Commissione della concorrenza (ComCo) e la sua segreteria sono il centro di
+1 La Commissione della concorrenza (Comco) e la sua segreteria sono il centro di
 
-competenza della Confederazione per le questioni in materia di concorrenza e di legislazione sul mercato interno14.
-2 La ComCo persegue in particolare i seguenti obiettivi:
+competenza della Confederazione per le questioni in materia di concorrenza e di
+legislazione sul mercato interno14.
+2 La Comco persegue in particolare i seguenti obiettivi:
 
 a.
 
@@ -587,7 +593,7 @@ b.
 
 favorire l’accesso senza discriminazioni al mercato interno svizzero.
 
-3 L’organizzazione e i compiti della ComCO sono disciplinati da atti legislativi par-
+3 L’organizzazione e i compiti della Comco sono disciplinati da atti legislativi par-
 
 ticolari15.
 
@@ -603,6 +609,11 @@ Art. 17
 Modifica e abrogazione del diritto vigente
 
 1. Sono abrogati:
+
+14
+15
+16
+
 a.
 
 il decreto del Consiglio federale del 15 gennaio 194616 sull’organizzazione
@@ -612,24 +623,11 @@ b.
 
 l’ordinanza del 1° luglio 199217 concernente l’Istituto di virologia e d’immunoprofilassi (OIVI).
 
-2. L’ordinanza del 9 maggio 197918 sui compiti dei dipartimenti, dei gruppi e degli
-uffici è modificata come segue:
-Sezione 7 (Art. 12 e 13)
-Abrogati
-
-14
-15
-16
-17
-18
-
 LF del 6 ott. 1995 sul mercato interno (RS 943.02).
 LF del 6 ott. 1995 sui cartelli (RS 251).
 LF del 6 ott. 1995 sul mercato interno (RS 943.02).
 LF del 6 ott. 1995 sui cartelli (RS 251).
 [CS 1 396; RU 1948 119]
-[RU 1992 1506]
-RS 172.010.15
 
 9
 
@@ -637,6 +635,10 @@ RS 172.010.15
 
 Cancelleria federale e Dipartimenti federali
 
+2. L’ordinanza del 9 maggio 197918 sui compiti dei dipartimenti, dei gruppi e degli
+uffici è modificata come segue:
+Sezione 7 (Art. 12 e 13)
+Abrogati
 3. L’ordinanza del 28 marzo 199019 sulle competenze delegate ai dipartimenti e agli
 uffici loro subordinati è modificata come segue:
 Sezione 6 (Art. 20 e 21)
@@ -649,11 +651,19 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
+17
+18
+
 19
 
 10
 
-RS 172.011
+[RU 1992 1506]
+[RU 1979 684, 1983 1051, 1987 1026, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2
+lett. b 366 art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909, 2000 243 all. n. 3 291 all. n. II
+2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1. RU 2001 267 art. 32 lett. a].
+[RU 1990 606 1591 n. I 3, 1996 2239, 1998 660, 1999 913, 2000 243 all. n. 4 291 all. n.
+II 3 1239 art. 12 n. 2 1837 art. 19 n. 2. RU 2001 267 art. 32 lett. c].
 
 Organizzazione del Dipartimento federale dell’economia
 
@@ -664,7 +674,7 @@ Allegato
 
 20
 
-Testo inserito nell'OLOGA (RS 172.010.1).
+Testo inserito nell’OLOGA (RS 172.010.1).
 
 11
 
