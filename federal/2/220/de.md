@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 lang: "de"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20010501-de-pdf-a.pdf"
+version: "2001-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20010601/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20010601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -8235,10 +8235,9 @@ K. Zivilrechtspflege
 
 1 ...128
 2 Die Kantone haben für Streitigkeiten aus dem Arbeitsverhältnis bis
-zu einem Streitwert von 20 000 Franken ein einfaches und rasches
-Verfahren vorzusehen; der Streitwert bemisst sich nach der eingeklagten Forderung, ohne Rücksicht auf Widerklagebegehren. 129
+zu einem Streitwert von 30 000 Franken ein einfaches und rasches
+Verfahren vorzusehen; der Streitwert bemisst sich nach der eingeklagten Forderung, ohne Rücksicht auf Widerklagebegehren.129
 3 Bei Streitigkeiten im Sinne des vorstehenden Absatzes dürfen den
-
 Parteien weder Gebühren noch Auslagen des Gerichts auferlegt werden; jedoch kann bei mutwilliger Prozessführung der Richter gegen
 die fehlbare Partei Bussen aussprechen und ihr Gebühren und Auslagen des Gerichts ganz oder teilweise auferlegen.
 4 Bei diesen Streitigkeiten stellt der Richter den Sachverhalt von Am-
@@ -8277,8 +8276,8 @@ Leistungen der Vertragsparteien.
 
 Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR
 272).
-129 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988
-1472 1479; BBl 1984 II 551).
+129 Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Juni 2001 (AS 2001
+1048 1049; BBl 2000 3475 4859).
 130 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988
 1472 1479; BBl 1984 II 551).
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 lang: "fr"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20010501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20010501-fr-pdf-a.pdf"
+version: "2001-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20010601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20010601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
