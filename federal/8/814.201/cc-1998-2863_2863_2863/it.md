@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc)"
 short: "OPAc"
 lang: "it"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20010301-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione delle acque
 814.201
 
 (OPAc)
-del 28 ottobre 1998 (Stato 6 marzo 2001)
+del 28 ottobre 1998 (Stato 18 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 14 capoverso 7, 16, 19 capoverso 1, 27 capoverso 2, 46
@@ -382,7 +382,7 @@ nell’Osuolo7 non vengono superati nemmeno a lungo termine o, in mancanza di va
 d.
 
 si rispettano le esigenze vigenti per l’esercizio di impianti di depurazione
-che immettono acque di scarico in un ricettore naturale (artt. 13-17).
+che immettono acque di scarico in un ricettore naturale (artt. 13–17).
 
 RS 814.013
 Nuova espressione giusta l’all. 2 n. 4 dell’ O del 23 giu. 1999, in vigore dal 1° ago. 1999
@@ -392,6 +392,7 @@ RS 814.12
 5
 
 814.201
+
 Art. 9
 
 Protezione dell’equilibrio ecologico
@@ -446,20 +447,20 @@ Separazione delle acque di scarico negli edifici
 I proprietari di edifici, in occasione della costruzione o di importanti modifiche degli
 stessi, devono provvedere affinché le acque piovane e le acque di scarico non inquinate, con afflusso permanente, vengano convogliate separatamente dalle acque di
 scarico inquinate sino all’esterno dell’edificio.
+
+6
+
+Protezione delle acque - O
+
 Art. 12
+
+814.201
 
 Allacciamento alla canalizzazione pubblica
 
 1 L’allacciamento di acque di scarico inquinate alla canalizzazione pubblica fuori
 
 della zona edificabile (art. 11 cpv. 2 lett. c LPAc) è considerato:
-
-6
-
-Protezione delle acque - O
-
-814.201
-
 a.
 
 opportuno, se è realizzabile in modo ineccepibile e l’onere per la costruzione
@@ -532,17 +533,16 @@ conservino per un periodo adeguato determinati campioni delle acque di scarico;
 c.
 
 determinino gli effetti dell’immissione delle acque di scarico e della loro infiltrazione sulla qualità delle acque, se esiste il pericolo che non vengano rispettate le esigenze relative alla qualità delle acque di cui all’allegato 2.
+7
+
+814.201
+
+Protezione dell’equilibrio ecologico
 
 4 Le quantità e le concentrazioni delle sostanze immesse possono anche essere deter-
 
 minate mediante calcoli basati sui flussi di sostanze.
-
-7
-
-814.201
 Art. 14
-
-Protezione dell’equilibrio ecologico
 
 Annuncio concernente l’esercizio
 
@@ -597,14 +597,11 @@ Art. 16
 
 Misure in vista di eventi straordinari
 
-1 I detentori di impianti di depurazione delle acque di scarico che immettono tali
+1 I detentori di impianti di depurazione delle acque di scarico che immettono tali ac-
 
-acque in un ricettore naturale e i detentori di aziende che immettono acque di scarico
+que in un ricettore naturale e i detentori di aziende che immettono acque di scarico
 industriali in un impianto di depurazione devono adottare le misure adeguate ed
 economicamente sopportabili per ridurre il rischio d’inquinamento delle acque dovuto a eventi straordinari.
-2 Se, nonostante tali misure, il rischio non è sopportabile, l’autorità ordina le neces-
-
-sarie misure supplementari.
 
 8
 
@@ -612,6 +609,9 @@ Protezione delle acque - O
 
 814.201
 
+2 Se, nonostante tali misure, il rischio non è sopportabile, l’autorità ordina le neces-
+
+sarie misure supplementari.
 3 Restano salve le disposizioni ulteriori dell’ordinanza del 27 febbraio 19918 sulla
 protezione contro gli incidenti rilevanti e dell’ordinanza del 20 novembre 19919
 sulla garanzia dell’approvvigionamento di acqua potabile in situazioni di emergenza.
@@ -620,9 +620,9 @@ Art. 17
 
 Annuncio di eventi straordinari
 
-1 I detentori di impianti di depurazione delle acque di scarico che immettono tali
+1 I detentori di impianti di depurazione delle acque di scarico che immettono tali ac-
 
-acque in un ricettore naturale devono provvedere affinché venga annunciato immediatamente all’autorità ogni evento straordinario che possa rendere impossibile l’immissione conforme alle prescrizioni, oppure l’utilizzazione o l’eliminazione dei fanghi di depurazione nel modo previsto.
+que in un ricettore naturale devono provvedere affinché venga annunciato immediatamente all’autorità ogni evento straordinario che possa rendere impossibile l’immissione conforme alle prescrizioni, oppure l’utilizzazione o l’eliminazione dei fanghi di depurazione nel modo previsto.
 2 I detentori di aziende che evacuano acque industriali devono provvedere affinché
 
 venga annunciato immediatamente al detentore dell’impianto di depurazione delle
@@ -651,17 +651,12 @@ Piano di smaltimento dei fanghi di depurazione
 dattano periodicamente alle nuove esigenze.
 2 Il piano di smaltimento definisce almeno:
 
+a.
+
 8
 9
 
-a.
-
 le modalità di smaltimento dei fanghi prodotti nelle stazioni centrali di depurazione delle acque di scarico;
-
-b.
-
-le misure necessarie, comprese la costruzione e la modificazione degli impianti destinati allo smaltimento dei fanghi di depurazione, e le scadenze
-della loro realizzazione.
 
 RS 814.012
 RS 531.32
@@ -670,7 +665,12 @@ RS 531.32
 
 814.201
 
+b.
+
 Protezione dell’equilibrio ecologico
+
+le misure necessarie, comprese la costruzione e la modificazione degli impianti destinati allo smaltimento dei fanghi di depurazione, e le scadenze
+della loro realizzazione.
 
 3 Il piano di smaltimento è accessibile al pubblico.
 
@@ -692,9 +692,9 @@ b.
 per almeno un mese, se è previsto un altro tipo di smaltimento.
 
 3 L’autorità esige una maggiore capacità di deposito se l’ubicazione dell’impianto o
+
 le condizioni climatiche e della produzione vegetale nella regione in cui si prevede
 di impiegare i fanghi di depurazione direttamente come fertilizzante lo richiedono.
-
 Art. 20
 
 Analisi e obblighi di annuncio
@@ -721,24 +721,23 @@ almeno 10 anni e metterli a disposizione dell’autorità se questa lo richiede.
 
 zioni dell’allegato 4.5 Osost11. Se i fanghi di depurazione devono essere igienizzati,
 i detentori devono provvedere affinché lo siano durante tutto l’anno.
-3 Se i fanghi di depurazione forniti sono rifiuti speciali ai sensi dell’ordinanza del 12
 
-novembre 198612 sul traffico dei rifiuti speciali (OTRS), si applicano le prescrizioni
-dell’OTRS.
 10
 11
-12
 
 10
 
 RS 814.013
 RS 814.013
-RS 814.610
 
 Protezione delle acque - O
 
 814.201
 
+3 Se i fanghi di depurazione forniti sono rifiuti speciali ai sensi dell’ordinanza del 12
+
+novembre 198612 sul traffico dei rifiuti speciali (OTRS), si applicano le prescrizioni
+dell’OTRS.
 4 I fanghi di depurazione possono essere smaltiti in modo diverso da quanto previsto
 
 dal relativo piano cantonale soltanto con l’accordo dell’autorità cantonale. Se si prevede che i fanghi di depurazione siano eliminati in un altro Cantone, l’autorità cantonale consulta preventivamente l’autorità del Cantone destinatario.
@@ -791,17 +790,22 @@ in affitto sulla quale si possa utilizzare almeno la metà del concime prodotto 
 
 ritiro del concime aziendale, possono fornire il loro concime a un’organizzazione o a
 un’azienda che ne garantisca il riciclaggio.
+12
+
+RS 814.610
+
+11
+
+814.201
+
+Protezione dell’equilibrio ecologico
+
 3 Sono aziende che svolgono compiti d’interesse pubblico (art. 14 cpv. 7 lett. b
 
 LPAc):
 a.
 
 le aziende che servono a scopi di sperimentazione, ricerca o sviluppo (stazioni di ricerca, aziende di istituti universitari, stazioni per test di rendimento, centri d’inseminazione, ecc.);
-11
-
-814.201
-
-Protezione dell’equilibrio ecologico
 
 b.
 
@@ -1244,6 +1248,7 @@ gli interessati, siano accessibili al pubblico. Il segreto d’affari resta gara
 17
 
 814.201
+
 Art. 41
 
 Protezione dell’equilibrio ecologico
@@ -1368,8 +1373,7 @@ buiti alla Confederazione.
 2 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
-dei Cantoni è retta dall’articolo 48 capoverso 1 LPAc; sono salve le disposizioni
-legali sull’obbligo di tutela del segreto.
+dei Cantoni è retta dall’articolo 48 capoverso 1 LPAc; sono salve le disposizioni legali sull’obbligo di tutela del segreto.
 3 Le autorità federali prendono in considerazione, su richiesta dei Cantoni, le pre-
 
 scrizioni e misure da essi emanate, sempreché queste non impediscano loro di
@@ -1386,6 +1390,7 @@ la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 19
 
 814.201
+
 Art. 46
 
 Protezione dell’equilibrio ecologico
@@ -1521,6 +1526,7 @@ errate.
 21
 
 814.201
+
 Art. 51
 
 Protezione dell’equilibrio ecologico
@@ -1655,6 +1661,12 @@ b.
 
 le tasse e le imposte.
 
+23
+
+814.201
+
+Protezione dell’equilibrio ecologico
+
 Sezione 2:
 
 Ammontare dei sussidi e procedura
@@ -1668,12 +1680,8 @@ Ammontare delle indennità
 a.
 
 al 50 per cento dei costi computabili per misure tecniche di produzione;
-23
 
-814.201
 b.
-
-Protezione dell’equilibrio ecologico
 
 all’80 per cento dei costi computabili per cambiamenti nella gestione agricola ed adattamenti delle strutture aziendali.
 
@@ -1710,9 +1718,9 @@ b.
 fino al 20 per cento dei costi per l’esecuzione di campagne d’informazione.
 
 3 Di regola l’autorità competente in materia di sussidi fissa su base forfettaria gli
+
 aiuti finanziari per la formazione del personale specializzato e per l’informazione
 della popolazione.
-
 Art. 60
 
 Garanzia contro i rischi
@@ -1726,7 +1734,13 @@ cinque anni dalla loro messa in esercizio, a condizione che detti costi non sian
 3 La garanzia contro i rischi corrisponde almeno al 20 per cento, ma al massimo al
 60 per cento dei costi di cui al capoverso 2.
 
+24
+
+Protezione delle acque - O
+
 Art. 61
+
+814.201
 
 Procedura
 
@@ -1735,8 +1749,6 @@ Procedura
 rale.
 2 I sussidi federali vengono assegnati:
 
-24
-
 a.
 
 fino a 3 milioni di franchi, dall’Ufficio federale;
@@ -1744,10 +1756,6 @@ fino a 3 milioni di franchi, dall’Ufficio federale;
 b.
 
 oltre i 3 milioni di franchi, dall’Ufficio federale d’intesa con l’Ammini1strazione federale delle finanze.
-
-Protezione delle acque - O
-
-814.201
 
 3 L’Ufficio federale emana direttive sulla presentazione delle domande, sull’accertamento dei costi sussidiabili, sul conferimento di garanzie d’assegnazione, sull’allestimento dei conteggi e sulle modalità di versamento.
 4 Per indennità concernenti misure attuate nell’agricoltura (art. 62a LPAc), è com-
@@ -1981,11 +1989,10 @@ Per le acque naturalmente poco inquinate,
 vale il valore inferiore.
 Ammonio
 Per una temperatura :
-– superiore a 10 °C : 0.2 mg/l N
 (Somma di NH4+ – N e NH3 – N)
+– superiore a 10 °C : 0.2 mg/l N
 – inferiore a 10 °C : 0.4 mg/l N
-–
-Nitrato (NO3 – N)
+Nitrato (NO3– – N)
 Per i corsi d’acqua che servono per la
 preparazione dell’acqua potabile :
 5.6 mg/l N (corrisponde a 25 mg/l di
@@ -2067,9 +2074,6 @@ consolidamento delle rive o arginature).
 2 Il tenore di nutrienti deve permettere al massimo una produzione di biomassa media; restano riservate condizioni naturali particolari.
 3 Per quanto concerne i laghi vale inoltre quanto segue:
 
-2
-21
-
 a.
 
 la regolazione del livello delle acque, le immissioni e i prelievi d’acqua nonché l’utilizzazione dell’acqua a scopi di raffreddamento e di riscaldamento
@@ -2082,6 +2086,9 @@ b.
 il tenore di ossigeno dell’acqua non deve essere in nessun momento e a nessuna profondità del lago inferiore a 4 mg/l; deve inoltre essere tale che almeno animali poco sensibili come i vermi popolino il fondo del lago durante
 tutto l’anno e in quantità il più possibile vicine alla densità naturale; restano
 riservate condizioni naturali particolari.
+
+2
+21
 
 Acque sotterranee
 Esigenze generali
@@ -2223,14 +2230,15 @@ RS 814.013
 Restano salvi altri valori in base alla valutazione di singole sostanze nell’ambito
 della procedura d’autorizzazione.
 
+814.201
+
 Protezione delle acque - O
 
-814.201
 Allegato 3
 
 Esigenze relative all’evacuazione delle acque di scarico inquinate
 
-Allegato 3.1
+Allegato 3.129
 (art. 6 cpv. 1)
 
 Immissione delle acque di scarico comunali in un ricettore
@@ -2251,7 +2259,7 @@ l’acqua piovana che scorre da superfici edificate o rinforzate che viene evacu
 
 2 Le seguenti esigenze valgono per le acque di scarico comunali provenienti da im-
 
-pianti di depurazione a partire da 200 abitanti-equivalenti (AE29). Queste esigenze
+pianti di depurazione a partire da 200 abitanti-equivalenti (AE30). Queste esigenze
 valgono nel punto di immissione e in condizioni d’esercizio normali; restanon riservate situazioni eccezionali come precipitazioni estremamente intense.
 3 Per le acque di scarico comunali provenienti da impianti di depurazione di 200 AE
 
@@ -2265,13 +2273,17 @@ quanto non sarebbe il caso se i diversi tipi di acque venissero trattati separat
 nel rispetto delle esigenze definite nei rispettivi allegati.
 
 29
+30
 
+Aggiornato giusta il n. I dell’O del 31 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3168).
 Un AE corrisponde a un carico organico inquinante biologicamente degradabile, la cui
 richiesta biochimica di ossigeno misurata durante 5 giorni è di 60 g O2 al giorno.
 
 33
 
 814.201
+
 2
 
 Protezione dell’equilibrio ecologico
@@ -2335,6 +2347,9 @@ ed
 
 –
 
+4
+5
+
 efficienza depurativa: 85%, espressa
 come segue:
 
@@ -2342,10 +2357,6 @@ mg DOC nelle acque di scarico depurate
 100 • (1 – ––––––––––––––––––––––––––––––––)
 mg carbonio organico totale nelle acque
 di scarico non trattate
-
-4
-5
-
 Se il valore non è rispettato, l’autorità valuta la sostanza, ne determina l’origine e stabilisce se del caso le
 misure necessarie secondo gli allegati 3.2 e 3.3.
 30 cm
@@ -2355,8 +2366,8 @@ Trasparenza
 Se le concentrazioni di ammonio nelle acque di scarico
 Ammonio
 (Somma di NH4+ – N e NH3 possono avere effetti pregiudizievoli sulla qualità di un
-corso d’acqua, per una temperatura dell’acqua superio– N)
-re ai 10 °C valgono i seguenti valori:
+corso d’acqua, per una temperatura dell’acqua supe– N)
+riore ai 10 °C valgono i seguenti valori:
 –
 
 concentrazione in uscita: 2 mg/l N
@@ -2387,11 +2398,11 @@ non trattate
 6
 7
 
-3
-
 Nitrito (NO2– - N)
 Composti organici alogenati
 adsorbibili (AOX)
+
+3
 
 In questi casi si deve eseguire una nitrificazione durante tutto l’anno.
 Nota: il valore dell’azoto ottenuto con il metodo di
@@ -2461,20 +2472,17 @@ Esigenze
 Azoto totale
 
 Gli impianti per i quali non sono stati fissati
-né una concentrazione in uscita né
-un’efficienza depurativa relative all’azoto
-totale, devono essere fatti funzionare in modo
-tale che, nell’ambito dei processi di depurazione delle acque e di trattamento dei fanghi,
-vengano sfruttate tutte le possibilità di eliminazione dell’azoto. Si devono intraprendere
-tutti gli adattamenti di costruzione possibili se
-non
+né una concentrazione in uscita né un’efficienza depurativa relative all’azoto totale, devono essere fatti funzionare in modo tale che,
+nell’ambito dei processi di depurazione delle
+acque e di trattamento dei fanghi, vengano
+sfruttate tutte le possibilità di eliminazione
+dell’azoto. Si devono intraprendere tutti gli
+adattamenti di costruzione possibili se non
 implicano investimenti troppo onerosi; ciò
-vale in particolare per gli impianti che già
-effettuano a una nitrificazione.
+vale in particolare per gli impianti che già effettuano a una nitrificazione.
 I Cantoni situati nel comprensorio del Reno
-stabiliscono entro il 31 dicembre 2000 un
-piano che prevede in che modo, a partire dal
-2005, verranno ridotte di 2000 t rispetto al
+stabiliscono entro il 28 febbraio 2002 un piano che preveda in che modo, a partire dal
+2005, verranno ridotte di 2600 t rispetto al
 1995 le immissioni di azoto negli impianti di
 depurazione. Gli impianti che, secondo questo
 piano, sono previsti per l’eliminazione
@@ -2509,27 +2517,27 @@ negli anni seguenti, se nel primo anno le
 acque di scarico erano conformi alle esigenze; se uno dei valori è superato, nell’anno seguente si dovranno analizzare
 di nuovo almeno 12 campioni.
 
-c.
-
-Impianti con 10’000 AE e più
-
-Almeno 12 campioni all’anno.
-
 36
 
 814.201
 
 Protezione delle acque - O
 
+c.
+
+Impianti con 10’000 AE e più
+
+Almeno 12 campioni all’anno.
+
 d.
 
 Impianti con 50’000 AE e più
 
+Almeno 24 campioni all’anno.
+
 42
 
 Superamenti ammessi
-
-Almeno 24 campioni all’anno.
 
 1 Il numero massimo dei superamenti ammessi dipende dal numero dei campioni
 
@@ -2566,12 +2574,9 @@ Tabella dei superamenti ammessi
 Numero di campioni
 prelevati in un anno
 
-Numero di superamenti
-ammessi
-
-Numero di campioni prele- Numero di superamenti
+Numero di superamenti am- Numero di campioni prele- Numero di superamenti ammessi
 vati in un anno
-ammessi
+messi
 
 4- 7
 8 - 16
@@ -2755,8 +2760,7 @@ Al massimo 30°C. In estate Al massimo 60°C.
 l’autorità può autorizzare su- Dopo la miscelazione, la
 peramenti minimi e di breve temperatura dell’acqua nella
 durata.
-canalizzazione non deve
-superare i 40°C.
+canalizzazione non deve superare i 40°C.
 Trasparenza (secondo Snel- 30 cm
 –
 len)
@@ -2813,6 +2817,7 @@ mente volatili (VOX)
 39
 
 814.201
+
 3
 
 Protezione dell’equilibrio ecologico
@@ -2822,7 +2827,7 @@ provenienti da determinati settori industriali
 
 Oltre alle seguenti esigenze, in Svizzera vigono le risoluzioni e le raccomandazioni
 stabilite sulla base di accordi internazionali ed approvate dal Consiglio federale o
-dal Dipartimento in virtù dell’articolo 5130.
+dal Dipartimento in virtù dell’articolo 5131.
 
 31
 N.
@@ -2844,7 +2849,7 @@ Settore / Procedimento
 –
 –
 
-30
+31
 
 40
 
@@ -2899,8 +2904,7 @@ N.
 
 Settore / Procedimento
 
-Parametri / Esigenze relative all’immissione in un ricettore naturale e nella
-canalizzazione pubblica
+Parametri / Esigenze relative all’immissione in un ricettore naturale e nella canalizzazione pubblica
 
 1
 
@@ -2908,80 +2912,63 @@ Colata continua
 
 Acque di processo:
 –
-
 riciclate nella misura di almeno il 95%
-
 Sostanze totali non disciolte:
 –
-
 10 g/t di acciaio trattato in media giornalmente
-
 Idrocarburi:
-–
+
 2
 
-Laminazione a freddo
-
-5 g/t di acciaio trattato in media giornalmente
-
-Sostanze totali non disciolte:
-–
-
-10 g/t di acciaio trattato in media giornalmente
-
-Idrocarburi:
 3
 
-Laminazione a caldo
+Laminazione
+a freddo
 
+Laminazione
+a caldo
+
+–
+5 g/t di acciaio trattato in media giornalmente
+Sostanze totali non disciolte:
+–
+10 g/t di acciaio trattato in media giornalmente
+Idrocarburi:
 –
 5 g/t di acciaio trattato in media giornalmente
 Acque di processo:
 –
-
 riciclate nella misura di almeno il 95%
-
 Sostanze totali non disciolte:
 –
-
 50 g/t di acciaio trattato in media giornalmente
-
 Idrocarburi:
-–
+
 4
 
 Decapaggio
 
+–
 10 g/t di acciaio trattato in media giornalmente
-
 Cadmio (Cd) :
 –
-
 0.2
-
-mg/l Cd in media giornalmente
-
 Cromo (Cr) :
 –
 
 0.1
 
-–
-
-1 mg/l Cr (totale) in media giornalmente
-
+mg/l Cd in media giornalmente
 mg/l Cr-VI in media giornalmente
 
+–
+1 mg/l Cr (totale) in media giornalmente
 Nichel (Ni):
 –
-
 1 mg/l Ni in media giornalmente
-
 Zinco (Zn):
 –
-
 2 mg/l Zn in media giornalmente
-
 Rigenerazione dell’acido:
 –
 
@@ -3005,12 +2992,11 @@ N.
 
 Settore / Procedimento
 
-Parametri / Esigenze relative all’immissione in un ricettore naturale e nella
-canalizzazione pubblica
+Parametri / Esigenze relative all’immissione in un ricettore naturale e nella canalizzazione pubblica
 
 1
 
-Impiego di 1,2dicloroetano per
+Impiego di 1,2-dicloroetano per
 sgrassare metalli
 
 1,2-dicloroetano:
@@ -3021,27 +3007,9 @@ sgrassare metalli
 
 4
 
-–
-
-0.1
-
-mg/l in media mensilmente
-
-–
-
-0.2
-
-mg/l in media giornalmente
-
 Impiego di tricloroetilene per sgrassare metalli
-
-Tricloroetilene:
-
 Impiego di tetracloroetilene per
 sgrassare metalli
-
-Tetracloroetilene:
-
 Trattamento di superficie
 
 –
@@ -3051,8 +3019,19 @@ Trattamento di superficie
 mg/l in media mensilmente
 
 –
-
 0.2
+Tricloroetilene:
+–
+
+mg/l in media giornalmente
+
+0.1
+
+mg/l in media mensilmente
+
+–
+0.2
+Tetracloroetilene:
 
 mg/l in media giornalmente
 
@@ -3097,25 +3076,19 @@ Cadmio (Cd):
 0.2 mg/l Cd in media giornalmente oppure
 
 –
-
 0.3 kg
-
-Cd/t di cadmio usato in media giornalmente
-
 Cromo (Cr):
 –
+
+Cd/t di cadmio usato in media giornalmente
 
 0.1 mg/l Cr-VI in media giornalmente
 
 –
-
 0.5 mg/l Cr (totale) in media giornalmente1
-
 Piombo(Pb):
 –
-
 0.5 mg/l Pb in media giornalmente1
-
 Rame (Cu).
 –
 
@@ -3131,25 +3104,19 @@ N.
 
 Settore / Procedimento
 
-Parametri / Esigenze relative all’immissione in un ricettore naturale e nella
-canalizzazione pubblica
+Parametri / Esigenze relative all’immissione in un ricettore naturale e nella canalizzazione pubblica
 
 Nichel (Ni):
 –
-
 0.5 mg/l Ni in media giornalmente1
-
 Zinco (Zn):
 –
 
 0.5 mg/l Zn in media giornalmente; in casi motivati
 l’autorità può ammettere fino a 2 mg/l Zn in media giornalmente
-
 Argento (Ag):
 –
-
 0.1 mg/l Ag in media giornalmente
-
 Stagno (Sn) :
 –
 2 mg/l Sn in media giornalmente
@@ -3165,8 +3132,7 @@ N.
 
 Settore / Procedimento
 
-Parametri / Esigenze relative all’immissione in un ricettore naturale e nella
-canalizzazione pubblica
+Parametri / Esigenze relative all’immissione in un ricettore naturale e nella canalizzazione pubblica
 
 1
 
@@ -3177,11 +3143,6 @@ di cloruri alcalini
 Mercurio (Hg):
 Impiego di procedimenti senza uso di mercurio.
 Per gli impianti esistenti:
-
-2
-
-Produzione di pigmenti al cadmio
-
 –
 
 0.5 g Hg/t di capacità di produzione di cloro in media
@@ -3189,9 +3150,12 @@ mensilmente
 
 –
 
+2
+
+Produzione di pigmenti al cadmio
+
 2.0 g Hg/t di capacità di produzione di cloro in media
 giornalmente
-
 Cadmio (Cd):
 –
 
@@ -3204,6 +3168,7 @@ Cadmio (Cd):
 43
 
 814.201
+
 35
 
 Protezione dell’equilibrio ecologico
@@ -3237,7 +3202,6 @@ caso in caso.
 giornalmente oppure
 50 mg/l in media
 giornalmente
-
 Richiesta chimica di ossigeno
 (COD) / Carbonio organico
 disciolto (DOC):
@@ -3249,7 +3213,6 @@ carta:
 carta o cartone prodotti in media giornalmente oppure
 1.5-2.5 kg DOC/t di
 carta o cartone prodotti in media giornalmente
-
 Richiesta biochimica di ossigeno (BOD5):
 –
 
@@ -3258,10 +3221,10 @@ Richiesta biochimica di ossigeno (BOD5):
 a seconda del tipo di
 carta:
 0.5-1 kg BOD5/t di
-carta o cartone prodotti in media giornalmente; in casi motivati l’autorità, invece dell’esigenza di cui
-sopra, può ammettere
-un valore di 25 mg/l
-BOD5 in media giornalmente.
+carta o cartone prodotti in media giornalmente; in casi motivati l’autorità, invece dell’esigenza di
+cui sopra, può ammettere un valore di 25
+mg/l BOD5 in media
+giornalmente.
 
 814.201
 
@@ -3274,6 +3237,10 @@ Settore / Procedimento
 Parametri / Esigenze relative
 all’immissione in un ricettore naturale
 
+Parametri / Esigenze relative
+all’immissione nella canalizzazione
+pubblica
+
 2
 
 Produzione di cellulosa al solfito
@@ -3281,21 +3248,16 @@ Produzione di cellulosa al solfito
 Richiesta biochimica di ossigeno (BOD5):
 –
 
-Parametri / Esigenze relative
-all’immissione nella canalizzazione
-pubblica
-
 5 kg BOD5/t di cellulosa seccata all’aria prodotta in media mensilmente
-
 Richiesta chimica di ossigeno(COD):
 –
 
 35 kg COD/t di cellulosa seccata all’aria prodotta in
 media mensilmente
+
 70 kg COD/t di cellulosa seccata all’aria prodotta in
 media mensilmente per gli impianti entrati in funzione
 prima dell’1.1.1997.
-
 Invece che in base al valore COD, la sorveglianza può avvenire in
 base al valore TOC (carbonio organico totale) se la correlazione
 fra COD e TOC è nota e dimostrata.
@@ -3304,9 +3266,8 @@ Sostanze totali non disciolte:
 
 4.5 kg/t di cellulosa seccata all’aria prodotta in media
 mensilmente
-
-Per gli impianti entrati in funzione prima dell’1.1.1997 e che
-dopo tale data non hanno aumentato la loro capacità di produzione di più del 50 %, a partire dall’1.1.2000 vale:
+Per gli impianti entrati in funzione prima dell’1.1.1997 e che dopo tale data non hanno aumentato la loro capacità di produzione
+di più del 50 %, a partire dall’1.1.2000 vale:
 8.0 kg/t di cellulosa seccata all’aria prodotta in media mensilmente
 Composti alogenati organici adsorbibili (AOX) per gli impianti
 che non fabbricano esclusivamente cellulosa sbiancata esente
@@ -3315,7 +3276,6 @@ da cloro:
 
 0.5 kg/t di cellulosa sbiancata seccata all’aria prodotta in
 media mensilmente
-
 Rapporto molecolare di cloro:
 –
 
@@ -3324,6 +3284,7 @@ meno di 0.05 fino a 0.1, a seconda del tipo di cellulosa
 45
 
 814.201
+
 36
 
 Protezione dell’equilibrio ecologico
@@ -3353,124 +3314,103 @@ disciolte:
 nessuna esigenza
 particolare
 
+2
+
 Impianti
 d’incenerimento dei
 rifiuti
-
-Antimonio (Sb):
-
-2
-
-–
 
 –
 
 30 mg/l in media
 giornalmente (valore
 indicativo)
+Antimonio (Sb):
+
+Antimonio (Sb):
+
+–
 0.1 mg/l Sb
-
 Arsenico (As):
-–
 
+–
+0.1 mg/l Sb
+Arsenico (As):
+
+–
 0.1 mg/l As
-
 Piombo (Pb):
-–
 
+–
+0.1 mg/l As
+Piombo (Pb):
+
+–
 0.1 mg/l Pb
-
 Cadmio (Cd):
-–
 
+–
+0.1 mg/l Pb
+Cadmio (Cd):
+
+–
 0.05 mg/l Cd
-
 Cromo (Cr totale):
-–
 
+–
+0.05 mg/l Cd
+Cromo (Cr totale):
+
+–
 0.1 mg/l Cr
-
 Rame (Cu):
-–
 
+–
+0.1 mg/l Cr
+Rame (Cu):
+
+–
 0.1 mg/l Cu
-
 Nichel (Ni):
-–
 
+–
+0.1 mg/l Cu
+Nichel (Ni):
+
+–
 0.1 mg/l Ni
-
 Zinco (Zn):
+
 –
+0.1 mg/l Ni
+Zinco (Zn):
 
+–
 0.1 mg/l Zn
-
 Mercurio (Hg):
 –
-
 0.001 mg/l Hg
-
 Carbonio organico disciolto
 (DOC):
 –
 
 3
 
-46
-
-Trattamento dei
-rifiuti contenenti
+Trattamento dei rifiuti contenenti
 mercurio
-
-10 mg/l DOC
 
 Mercurio (Hg):
 
-Antimonio (Sb):
-–
+46
 
-0.1 mg/l Sb
-
-Arsenico (As):
-–
-
-0.1 mg/l As
-
-Piombo (Pb):
-–
-
-0.1 mg/l Pb
-
-Cadmio (Cd):
-–
-
-0.05 mg/l Cd
-
-Cromo (Cr totale):
-–
-
-0.1 mg/l Cr
-
-Rame (Cu):
-–
-
-0.1 mg/l Cu
-
-Nichel (Ni):
-–
-
-0.1 mg/l Ni
-
-Zinco (Zn):
-–
+Recupero
+dell’argento dai bagni di fissaggio
 
 0.1 mg/l Zn
 
 Mercurio (Hg):
 –
-
 0.001 mg/l Hg
-
 Solfato:
 Se esiste rischio di corrosione
 nella canalizzazione pubblica,
@@ -3479,14 +3419,6 @@ un valore per la concentrazione
 di solfato ammessa.
 Mercurio (Hg) :
 
-–
-
-0.05
-mg/l Hg
-in media mensilmente
-
-–
-
 0.05
 mg/l Hg
 in media mensilmente
@@ -3496,12 +3428,32 @@ in media mensilmente
 0.1
 mg/l Hg
 in media giornalmente
+Argento (Ag):
+L’autorità fissa le esigenze di
+caso in caso.
 
 –
+
+–
+–
+
+4
+
+10 mg/l DOC
+
+–
+
+0.05
+mg/l Hg
+in media mensilmente
 
 0.1
 mg/l Hg
 in media giornalmente
+Argento(Ag) :
+–
+
+5 mg/l Ag
 
 814.201
 
@@ -3518,19 +3470,10 @@ Colonna 2 : esigenze relative
 all’immissione nella canalizzazione
 pubblica
 
-4
+5
 
 Recupero
-dell’argento dai
-bagni di fissaggio
-
-Argento (Ag):
-
-Argento(Ag) :
-
-Recupero
-dell’argento dai
-bagni di fissaggio
+dell’argento dai bagni di fissaggio
 sbiancanti
 
 Argento (Ag) e componenti
@@ -3538,28 +3481,21 @@ sbiancanti:
 L’autorità fissa le esigenze di
 caso in caso.
 
-5
-
-L’autorità fissa le esigenze di
-caso in caso.
-
-–
-
-5 mg/l Ag
-
 Argento (Ag) e componenti
 sbiancanti:
 –
 
 5 mg/l Ag
 
-Componenti di agenti sbiancanti difficilmente biodegradabili (in particolare il complesso Fe-EDTA ed eccessi di
-EDTA):
+Componenti di agenti
+sbiancanti difficilmente
+biodegradabili (in particolare il complesso Fe-EDTA ed
+eccessi di EDTA):
 –
 
-L’autorità fissa le esigenze di caso in caso.
-
 37
+
+L’autorità fissa le esigenze di caso in caso.
 
 Altri settori
 
@@ -3601,16 +3537,20 @@ Mercurio (Hg) :
 
 3
 
+4
+
 Produzione di altre
 pile
 primarie e di
 pile secondarie
+Procedimenti
+che necessitano
+dell’utilizzazione di
+microrganismi patogeni
 
 –
 
 0.05
-
-mg/l Hg in media mensilmente
 
 –
 
@@ -3625,12 +3565,15 @@ mg/l Hg in media giornalmente
 g/kg Hg utilizzato in media mensilmente
 
 –
-
 0.06
+Cadmio (Cd) :
 
 g/kg Hg utilizzato in media giornalmente
 
-Cadmio (Cd) :
+–
+
+mg/l Hg in media mensilmente
+
 –
 
 0.2
@@ -3642,6 +3585,8 @@ mg/l Cd in media mensilmente
 0.4
 
 mg/l Cd in media giornalmente
+Microrganismi patogeni:
+Inattivazione
 
 47
 
@@ -3660,21 +3605,12 @@ Colonna 2 : esigenze relative
 all’immissione nella canalizzazione
 pubblica
 
-4
+5
 
-Procedimenti
-che necessitano
-dell’utilizzazione di
-microrganismi patogeni
 Gabinetti
 dentistici e
 cliniche
 odontoiatriche
-
-–
-
-Microrganismi patogeni:
-Inattivazione
 
 Amalgama:
 L’autorità fissa le esigenze di
@@ -3686,13 +3622,12 @@ utilizzano amalgami devono
 essere equipaggiate di separatori d’amalgama con un grado
 d’efficacia di almeno il 95%.
 
-5
-
 48
 
 Protezione delle acque - O
 
 814.201
+
 Allegato 3.3
 (art. 6 cpv. 1 e art. 7 cpv. 1)
 
@@ -3884,8 +3819,7 @@ di fosforo.
 L’eliminazione dei fanghi degli impianti deve avvenire conformemente alle direttive dell’autorità cantonale.
 3
 
-L’acqua che defluisce da tali impianti non deve contenere più di 20 mg/l (valore
-indicativo) di sostanze totali non disciolte.
+L’acqua che defluisce da tali impianti non deve contenere più di 20 mg/l (valore indicativo) di sostanze totali non disciolte.
 
 4
 Se è necessario l’impiego di prodotti terapeutici o di altre sostanze profilattiche,
@@ -3894,6 +3828,7 @@ l’autorità fissa le esigenze di caso in caso.
 51
 
 814.201
+
 28
 
 Protezione dell’equilibrio ecologico
@@ -3908,7 +3843,8 @@ attivo).
 Protezione delle acque - O
 
 814.201
-Allegato 431
+
+Allegato 432
 (art. 29 e 31)
 
 Pianificazione della protezione delle acque
@@ -3917,7 +3853,8 @@ Pianificazione della protezione delle acque
 Designazione dei settori di protezione delle acque
 particolarmente minacciati e delimitazione delle zone
 e delle aree di protezione delle acque sotterranee
-Settori di protezione delle acque particolarmente minacciati
+Settori di protezione delle acque particolarmente
+minacciati
 Settore di protezione delle acque Au
 
 11
@@ -3961,14 +3898,14 @@ Settore d’alimentazione Zo
 Il settore d’alimentazione Zo comprende il bacino imbrifero dal quale proviene la
 maggior parte dell’inquinamento delle acque superficiali.
 
-31
+32
 
-Aggiornato giusta il n. 4 dell'all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari, in
-vigore dal 1° ago. 1999 (RS 916.161).
+Aggiornato giusta il n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari, in vigore dal 1° ago. 1999 (RS 916.161).
 
 53
 
 814.201
+
 12
 121
 
@@ -3982,8 +3919,7 @@ In generale
 delimitare la zona S3 se la designazione di un settore d’alimentazione Zu permette di
 assicurare una protezione equivalente.
 2 Nel caso di acque sotterranee in materiale sciolto, per il dimensionamento delle
-zone S2 e S3 è determinante la quantità massima d’acqua che si può prelevare in
-periodo di magra.
+zone S2 e S3 è determinante la quantità massima d’acqua che si può prelevare in periodo di magra.
 3 Nel caso di acque sotterranee in rocce carsiche e fessurate, per la delimitazione
 della zona di protezione è determinante la vulnerabilità del bacino imbrifero della
 captazione o dell’impianto di ravvenamento. La vulnerabilità è definita secondo i seguenti criteri:
@@ -4102,7 +4038,8 @@ acque sotterranee.
 211
 
 Misure di protezione delle acque
-Settori di protezione delle acque particolarmente minacciati
+Settori di protezione delle acque particolarmente
+minacciati
 Settori di protezione delle acque Au e Ao
 
 1 Nei settori di protezione delle acque Au e Ao non è permessa la costruzione di im-
@@ -4116,7 +4053,7 @@ costruzione di grandi serbatoi per il deposito di liquidi nocivi alle acque, val
 
 Protezione dell’equilibrio ecologico
 
-ticolo 9 capoverso 1 dell’ordinanza del 1° luglio 199832 contro l’inquinamento delle
+ticolo 9 capoverso 1 dell’ordinanza del 1° luglio 199833 contro l’inquinamento delle
 acque con liquidi nocivi (Oliq).
 2 Nel settore di protezione delle acque Au non è permessa la costruzione di impianti
 
@@ -4145,12 +4082,12 @@ da ristabilire la sua funzione originaria.
 
 Settori di alimentazione Zu e Zo
 
-Se la coltivazione del suolo nei settori di alimentazione Zu e Zo può inquinare le acque a causa del ruscellamento e del dilavamento di sostanze come i prodotti fitosanitari secondo l’allegato 4.3 Osost33 o i concimi34, i Cantoni stabiliscono le misure
+Se la coltivazione del suolo nei settori di alimentazione Zu e Zo può inquinare le acque a causa del ruscellamento e del dilavamento di sostanze come i prodotti fitosanitari secondo l’allegato 4.3 Osost34 o i concimi35, i Cantoni stabiliscono le misure
 necessarie alla protezione delle acque. Sono per esempio considerate tali:
 
-32
 33
 34
+35
 
 56
 
@@ -4188,8 +4125,7 @@ l’obbligo di impiegare mezzi tecnici ausiliari, procedure, installazioni o met
 RS 814.202
 RS 814.013
 Nuova espressione giusta il n. 3 dell’all. all’O del 10 gen. 2001 sui concimi, in vigore dal
-1° mar. 2001 (RS 916.171). Di detta modificazione è stato tenuto conto in tutto il
-presente testo.
+1° mar. 2001 (RS 916.171). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 Protezione delle acque - O
 
@@ -4225,10 +4161,10 @@ una riduzione significativa della funzione protettiva dello strato di copertura;
 
 e.
 
-le condotte che sottostanno alla legge del 4 ottobre 196335 sugli impianti di
+le condotte che sottostanno alla legge del 4 ottobre 196336 sugli impianti di
 trasporto in condotta; fanno eccezione le condotte per il gas.
 
-2 Per l’impiego di prodotti fitosanitari secondo l’allegato 4.3 Osost36, di prodotti per
+2 Per l’impiego di prodotti fitosanitari secondo l’allegato 4.3 Osost37, di prodotti per
 
 la protezione del legno nonché di concimi valgono gli allegati 4.3, 4.4 e 4.5 Osost.
 3 Per gli impianti che utilizzano liquidi nocivi alle acque vale l’articolo 9 capoverso
@@ -4239,9 +4175,9 @@ la protezione del legno nonché di concimi valgono gli allegati 4.3, 4.4 e 4.5 O
 
 Zona di protezione adiacente (zona S2)
 
-1 Nella zona S2 valgono le esigenze di cui alla cifra 221; inoltre, fermi restando i
+1 Nella zona S2 valgono le esigenze di cui alla cifra 221; inoltre, fermi restando i ca-
 
-capoversi 2 e 3, non sono ammessi:
+poversi 2 e 3, non sono ammessi:
 a.
 
 la costruzione di edifici e impianti; per motivi importanti l’autorità può concedere deroghe se può essere esclusa una minaccia allo sfruttamento
@@ -4259,16 +4195,16 @@ d.
 
 altre attività suscettibili di danneggiare sotto il profilo quantitativo e qualitativo l’acqua potabile.
 
-2 Per l’impiego di prodotti fitosanitari secondo l’allegato 4.3 Osost37, di prodotti per
+2 Per l’impiego di prodotti fitosanitari secondo l’allegato 4.3 Osost38, di prodotti per
 
 la protezione del legno nonché di concimi valgono gli allegati 4.3, 4.4 e 4.5 Osost.
 3 Per gli impianti che utilizzano liquidi nocivi alle acque vale l’articolo 9 capoverso
 
 2 Oliq.
 
-35
 36
 37
+38
 
 RS 746.1
 RS 814.013
@@ -4277,6 +4213,7 @@ RS 814.013
 57
 
 814.201
+
 223
 
 Protezione dell’equilibrio ecologico
@@ -4303,6 +4240,7 @@ capoversi 1 e 3.
 Protezione delle acque - O
 
 814.201
+
 Allegato 5
 (art. 62)
 
@@ -4310,26 +4248,26 @@ Abrogazione e modifica del diritto vigente
 1. Sono abrogati:
 a.
 
-l’ordinanza generale del 19 giugno 197238 sulla protezione delle acque;
+l’ordinanza generale del 19 giugno 197239 sulla protezione delle acque;
 
 b.
 
-l’ordinanza dell’8 dicembre 197539 sull’immissione delle acque di rifiuto;
+l’ordinanza dell’8 dicembre 197540 sull’immissione delle acque di rifiuto;
 
 c.
 
-l’ordinanza del 22 ottobre 198140 concernente le carte d’azzonamento per la
+l’ordinanza del 22 ottobre 198141 concernente le carte d’azzonamento per la
 protezione delle acque;
 
 d.
 
-il regolamento del 9 agosto 197241 per la Commissione federale della protezione delle acque.
+il regolamento del 9 agosto 197242 per la Commissione federale della protezione delle acque.
 
-2. L’ordinanza del 2 novembre 199442 sulla regolazione dei corsi d’acqua è
+2. L’ordinanza del 2 novembre 199443 sulla regolazione dei corsi d’acqua è
 modificata come segue:
 Art. 21
 ...
-3. L’ordinanza del 9 giugno 198643 sulle sostanze pericolose per l’ambiente è
+3. L’ordinanza del 9 giugno 198644 sulle sostanze pericolose per l’ambiente è
 modificata come segue:
 Ingresso, seconda parte
 ...
@@ -4340,12 +4278,12 @@ Art. 21 cpv. 1 lett. c
 Art. 36 cpv. 4
 Abrogato
 
-38
 39
 40
 41
 42
 43
+44
 
 [RU 1972 967, 1980 48, 1986 1254 n. II 2, 1991 370 all. n. 6, 1993 3022 n. I, II]
 [RU 1975 2403, 1989 2048, 1993 3022 n. IV 5]
@@ -4381,12 +4319,12 @@ Allegato 4.5 cifra 31 cpv. 1 lett. a
 ...
 Allegato 4.5 cifra 33 cpv. 1 lett. c e d, 2-4
 ...
-4. L’ordinanza del 1° luglio 199844 contro l’inquinamento delle acque con liquidi
+4. L’ordinanza del 1° luglio 199845 contro l’inquinamento delle acque con liquidi
 nocivi è modificata come segue:
 Art. 9 cpv. 1 primo periodo cpv. 2
 ...
 
-44
+45
 
 60
 
@@ -4396,14 +4334,14 @@ Protezione delle acque - O
 
 814.201
 
-5. L’ordinanza del 26 agosto 199845 sui siti contaminati è modificata come
+5. L’ordinanza del 26 agosto 199846 sui siti contaminati è modificata come
 segue:
 Art. 9 cpv. 2 lett. b e c
 ...
 Art. 15 cpv. 2 lett. c
 ...
 
-45
+46
 
 RS 814.680. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
