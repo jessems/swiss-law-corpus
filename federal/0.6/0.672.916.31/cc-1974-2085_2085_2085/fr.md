@@ -1,0 +1,894 @@
+---
+jurisdiction: "CH"
+sr: "0.672.916.31"
+eli: "https://fedlex.data.admin.ch/eli/cc/1974/2085_2085_2085"
+title: "Convention du 30 janvier 1974 entre la Confédération suisse et la République d'Autriche en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec protocoles et échange de lettres)"
+lang: "fr"
+version: "2001-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2085_2085_2085/20010913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2085_2085_2085-20010913-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Traduction1
+
+Convention
+
+0.672.916.31
+
+entre la Confédération suisse et la République d’Autriche
+en vue d’éviter les doubles impositions en matière
+d’impôts sur le revenu et sur la fortune
+Conclue le 30 janvier 1974
+Approuvée par l’Assemblée fédérale le 16 septembre 19742
+Instruments de ratification échangés le 4 décembre 1974
+Entrée en vigueur le 4 décembre 1974
+
+(Etat le 8 juillet 2003)
+
+La Confédération suisse
+et
+la République d’Autriche,
+Désireuses de conclure une convention en vue d’éviter les doubles impositions en
+matière d’impôts sur le revenu et sur la fortune,
+Sont convenues des dispositions suivantes:
+
+Art. 1
+La présente Convention s’applique aux personnes qui sont des résidents d’un Etat
+contractant ou de chacun des deux Etats.
+Art. 2
+(1) La présente Convention s’applique aux impôts sur le revenu et sur la fortune
+perçus (également sous forme de centimes additionnels) pour le compte de chacun
+des Etats contractants, des «Länder», des cantons, districts, cercles, communes ou
+groupements de communes, quel que soit le système de perception.
+(2) Sont considérés comme impôts sur le revenu et sur la fortune les impôts (ordinaires et extraordinaires) perçus sur le revenu total, sur la fortune totale, ou sur des
+éléments du revenu ou de la fortune, y compris les impôts sur les gains provenant de
+l’aliénation de biens mobiliers ou immobiliers, ainsi que les impôts sur les
+plus-values. La Convention ne s’applique pas aux impôts perçus à la source sur les
+gains faits dans les loteries.
+(3) Les impôts actuels auxquels s’applique la Convention sont notamment:
+1.
+
+En Autriche:
+a) L’impôt sur le revenu;
+b) L’impôt sur les sociétés;
+c) L’impôt sur les rétributions accordées aux membres des conseils
+d’administration;
+
+RO 1974 2085; FF 1974 I 809
+1
+Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
+recueil.
+2
+RO 1974 2083
+
+1
+
+0.672.916.31
+
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+2.
+
+Impôts
+
+L’impôt sur la fortune;
+La contribution sur les fortunes soustraites à l’impôt sur les successions;
+L’impôt sur les entreprises, y compris l’impôt sur le montant total des
+salaires;
+L’impôt foncier;
+La contribution des exploitations agricoles et forestières;
+Les cotisations des exploitations agricoles et forestières au fonds de
+compensation pour les aides familiales;
+L’impôt sur la valeur des propriétés foncières non bâties (ci-après désignés par «impôt autrichien»);
+
+En Suisse:
+Les impôts perçus par la Confédération, les cantons, districts, cercles, communes et groupements de communes:
+a) Sur le revenu (revenu total, produit du travail, rendement de la fortune,
+bénéfices industriels et commerciaux, gains en capital, etc.) et
+b) Sur la fortune (fortune totale, fortune mobilière et immobilière, fortune
+industrielle et commerciale, capital et réserves, etc.);
+(ci-après désignés par «impôt suisse»).
+
+(4) La Convention s’appliquera aussi aux impôts futurs de nature identique ou,
+analogue qui, après la signature, s’ajouteraient aux impôts actuels ou qui les remplaceraient.
+(5) Les dispositions de la Convention relatives à l’imposition des bénéfices des entreprises s’appliquent par analogie à l’impôt sur les entreprises perçu sur d’autres
+bases que le bénéfice ou la fortune.
+Art. 3
+(1) Au sens de la présente Convention, à moins que le contexte n’exige une interprétation différente:
+
+2
+
+a)
+
+Le terme «personne» comprend les personnes physiques, les sociétés et tous
+autres groupements de personnes;
+
+b)
+
+Le terme «société» désigne toute personne morale ou toute entité qui est
+considérée comme une personne morale aux fins d’imposition;
+
+c)
+
+Les expressions «entreprise d’un Etat contractant» et «entreprise de l’autre
+Etat contractant» désignent respectivement une entreprise exploitée par un
+résident d’un Etat contractant et une entreprise exploitée par un résident de
+l’autre Etat contractant;
+
+Impôts sur le revenue et sur la fortune – Conv. avec l’Autriche
+
+0.672.916.31
+
+d)
+
+L’expression «autorité compétente» désigne:
+aa) En Autriche:
+le ministre fédéral des finances;
+bb) En Suisse:
+le directeur de l’administration fédérale des contributions ou son représentant autorisé;
+
+e)
+
+Le terme «nationaux» désigne:
+aa) toutes les personnes physiques qui possèdent la nationalité d’un Etat
+contractant;
+bb) toutes les personnes morales, sociétés de personnes et associations
+constituées conformément à la législation en vigueur dans un Etat contractant.
+
+(2) Pour l’application de la Convention par un Etat contractant, toute expression qui
+n’est pas autrement définie a le sens qui lui est attribué par la législation dudit Etat
+régissant les impôts faisant l’objet de la Convention, à moins que le contexte n’exige
+une interprétation différente.
+Art. 4
+(1) Au sens de la présente Convention, l’expression «résident d’un Etat contractant»
+désigne toute personne qui, en vertu de la législation dudit Etat, est assujettie de manière illimitée à l’impôt dans cet Etat.
+(2) Lorsque, selon la disposition du paragraphe 1, une personne physique est considérée comme résident de chacun des Etats contractants, le cas est résolu d’après les
+règles suivantes:
+a)
+
+Cette personne est considérée comme résident de l’Etat contractant où elle
+dispose d’un foyer d’habitation permanent. Lorsqu’elle dispose d’un foyer
+d’habitation permanent dans chacun des Etats contractants, elle est considérée comme résident de l’Etat contractant avec lequel ses liens personnels et
+économiques sont les plus étroits (centre des intérêts vitaux);
+
+b)
+
+Si l’Etat contractant où cette personne a le centre de ses intérêts vitaux ne
+peut pas être déterminé, ou qu’elle ne dispose d’un foyer d’habitation permanent dans aucun des Etats contractants, elle est considérée comme résident de l’Etat contractant où elle séjourne de façon habituelle;
+
+c)
+
+Si cette personne séjourne de façon habituelle dans chacun des Etats contractants ou qu’elle ne séjourne de façon habituelle dans aucun d’eux, elle
+est considérée comme résident de l’Etat contractant dont elle possède la nationalité;
+
+d)
+
+Si cette personne possède la nationalité de chacun des Etats contractants ou
+qu’elle ne possède la nationalité d’aucun d’eux, les autorités compétentes
+des Etats contractants recherchent un accord conformément aux dispositions
+de l’article 25.
+
+3
+
+0.672.916.31
+
+Impôts
+
+(3) Lorsqu’une personne physique n’est considérée comme résident d’un Etat contractant, au sens du présent article, que pour une partie de l’année et est considérée
+comme résident de l’autre Etat contractant pour le reste de l’année (changement de
+domicile), l’assujettissement aux impôts pour lesquels la résidence fait règle cesse,
+dans le premier Etat, à la fin du mois civil au cours duquel le changement de domicile a eu lieu. L’assujettissement aux impôts pour lesquels la résidence fait règle
+commence dans l’autre Etat au début du mois civil suivant le changement de domicile.
+(4) N’est pas considérée comme «résident d’un Etat contractant» une personne physique qui n’est pas assujettie aux impôts généralement perçus dans l’Etat contractant, dont elle serait un résident selon les dispositions qui précèdent, pour tous les
+revenus généralement imposables selon la législation fiscale de cet Etat et provenant
+de l’autre Etat contractant.
+(5) Lorsque, selon la disposition du paragraphe 1, une société est considérée comme
+résident de chacun des Etats contractants, elle est réputée résident de l’Etat contractant où se trouve le centre de sa direction effective. Le seul fait qu’une personne a
+une participation dans une société ou qu’elle prend des décisions concernant
+l’ensemble du groupe, dans le cas d’une société qui appartient à un groupe, ne constitue pas pour cette société le centre de sa direction effective au lieu où les décisions
+sont prises ou dont cette personne est un résident.
+Art. 5
+(1) Au sens de la présente Convention, l’expression «établissement stable» désigne
+une installation fixe d’affaires où l’entreprise exerce tout ou partie de son activité.
+(2) L’expression «établissement stable» comprend notamment:
+a)
+
+Un siège de direction;
+
+b)
+
+Une succursale;
+
+c)
+
+Un bureau;
+
+d)
+
+Une usine;
+
+e)
+
+Un atelier;
+
+f)
+
+Une mine, une carrière ou tout autre lieu d’extraction de ressources naturelles;
+
+g)
+
+Un chantier de construction ou de montage dont la durée dépasse douze
+mois.
+
+(3) On ne considère pas qu’il y a établissement stable si:
+
+4
+
+a)
+
+Il est fait usage d’installations aux seules fins de stockage, d’exposition ou
+de livraison de marchandises appartenant à l’entreprise;
+
+b)
+
+Des marchandises appartenant à l’entreprise sont entreposées aux seules fins
+de stockage, d’exposition ou de livraison;
+
+c)
+
+Des marchandises appartenant à l’entreprise sont entreposées aux seules fins
+de transformation par une autre entreprise;
+
+Impôts sur le revenue et sur la fortune – Conv. avec l’Autriche
+
+0.672.916.31
+
+d)
+
+Une installation fixe d’affaires est utilisée aux seules fins d’acheter des marchandises ou de réunir des informations pour l’entreprise;
+
+e)
+
+Une installation fixe d’affaires est utilisée, pour l’entreprise, aux seules fins
+de publicité, de fourniture d’informations, de recherches scientifiques ou
+d’activités analogues qui ont un caractère préparatoire ou auxiliaire.
+
+(4) Une personne agissant dans un Etat contractant pour le compte d’une entreprise
+de l’autre Etat contractant – autre qu’un agent jouissant d’un statut indépendant,
+visé au paragraphe 5 – est considérée comme «établissement stable» dans le premier
+Etat si elle dispose dans cet Etat de pouvoirs qu’elle y exerce habituellement lui
+permettant de conclure des contrats au nom de l’entreprise, à moins que l’activité de
+cette personne soit limitée à l’achat de marchandises pour l’entreprise.
+(5) On ne considère pas qu’une entreprise d’un Etat contractant a un établissement
+stable dans l’autre Etat contractant du seul fait qu’elle y exerce son activité par
+l’entremise d’un courtier, d’un commissionnaire général ou de tout autre intermédiaire jouissant d’un statut indépendant, à condition que ces personnes agissent dans
+le cadre ordinaire de leur activité.
+(6) Le fait qu’une société qui est un résident d’un Etat contractant contrôle ou est
+contrôlée par une société qui est un résident de l’autre Etat contractant ou qui y
+exerce son activité (que ce soit par l’intermédiaire d’un établissement stable ou non)
+ne suffit pas, en lui-même, à faire de l’une quelconque de ces sociétés un établissement stable de l’autre.
+Art. 6
+(1) Les revenus provenant de biens immobiliers sont imposables dans l’Etat contractant où ces biens sont situés.
+(2) L’expression «biens immobiliers» est définie conformément au droit de l’Etat
+contractant où les biens considérés sont situés. L’expression englobe en tous cas les
+accessoires, le cheptel mort ou vif des exploitations agricoles et forestières, les droits
+auxquels s’appliquent les dispositions du droit privé concernant la propriété foncière, l’usufruit des biens immobiliers et les droits à des redevances variables ou
+fixes pour l’exploitation ou la concession de l’exploitation de gisements minéraux,
+sources et autres richesses du sol; les navires, bateaux et aéronefs ne sont pas considérés comme biens immobiliers.
+(3) Les dispositions du paragraphe 1 s’appliquent aux revenus provenant de
+l’exploitation directe, de la location ou de l’affermage, ainsi que de toute autre
+forme d’exploitation de biens immobiliers.
+(4) Les dispositions des paragraphes 1 et 3 s’appliquent également aux revenus provenant des biens immobiliers d’une entreprise ainsi qu’aux revenus de biens immobiliers servant à l’exercice d’une profession libérale.
+
+5
+
+0.672.916.31
+
+Impôts
+
+Art. 7
+(1) Les bénéfices d’une entreprise d’un Etat contractant ne sont imposables que
+dans cet Etat, à moins que l’entreprise n’exerce son activité dans l’autre Etat contractant par l’intermédiaire d’un établissement stable qui y est situé. Si l’entreprise
+exerce son activité d’une telle façon, les bénéfices de l’entreprise sont imposables
+dans l’autre Etat mais uniquement dans la mesure où ils sont imputables audit établissement stable.
+(2) Lorsqu’une entreprise d’un Etat contractant exerce son activité dans l’autre Etat
+contractant par l’intermédiaire d’un établissement stable qui y est situé, il est imputé,
+dans chaque Etat contractant, à cet établissement stable les bénéfices qu’il aurait pu
+réaliser s’il avait constitué une entreprise distincte et séparée exerçant des activités
+identiques ou analogues dans des conditions identiques ou analogues et traitant en
+toute indépendance avec l’entreprise dont il constitue un établissement stable.
+(3) Dans le calcul des bénéfices d’un établissement stable, sont admises en déduction les dépenses exposées aux fins poursuivies par cet établissement stable, y compris les dépenses de direction et les frais généraux d’administration ainsi exposés,
+soit dans l’Etat où est situé cet établissement stable, soit ailleurs.
+(4) S’il est d’usage, dans un Etat contractant, de déterminer les bénéfices imputables à un établissement stable sur la base d’une répartition des bénéfices totaux de
+l’entreprise entre ses diverses parties, aucune disposition du paragraphe 2
+n’empêche cet Etat contractant de déterminer les bénéfices imposables selon la répartition en usage; la méthode de répartition adoptée doit cependant être telle que le
+résultat obtenu soit conforme aux principes énoncés dans le présent article.
+(5) Lorsqu’une entreprise d’assurances d’un Etat contractant exerce son activité
+dans l’autre Etat contractant par l’intermédiaire d’un établissement stable qui y est
+situé, on détermine les bénéfices imputables à cet établissement stable en répartissant les bénéfices totaux de l’entreprise dans la proportion existant entre les primes
+brutes encaissées par l’établissement stable et le total des primes brutes encaissées
+par l’entreprise.
+(6) Aucun bénéfice n’est imputé à un établissement stable du fait que cet établissement stable a simplement acheté des marchandises pour l’entreprise.
+(7) Aux fins des paragraphes précédents, les bénéfices à imputer à l’établissement
+stable sont calculés chaque année selon la même méthode, à moins qu’il n’existe des
+motifs valables et suffisants de procéder autrement.
+(8) Le présent article est également applicable à des revenus provenant d’une participation à une société de personnes ou d’une participation au titre d’associé tacite au
+sens de la législation autrichienne. Il s’étend aussi aux rémunérations que l’associé à
+une société de personnes reçoit de la société pour son activité au service de la société, pour lui avoir accordé des prêts ou pour la cession de biens négociables, lorsque ces rémunérations sont imputées, selon la législation fiscale de l’Etat contractant
+dans lequel l’établissement stable est situé, aux revenus que l’associé tire de cet établissement stable.
+
+6
+
+Impôts sur le revenue et sur la fortune – Conv. avec l’Autriche
+
+0.672.916.31
+
+(9) Lorsque les bénéfices comprennent des éléments de revenu traités séparément
+dans d’autres articles de la présente Convention, les dispositions de ces articles ne
+sont pas affectées par les dispositions du présent article.
+Art. 8
+(1) Les bénéfices provenant de l’exploitation, en trafic international, de navires ou
+d’aéronefs ne sont imposables que dans l’Etat contractant où le siège de la direction
+effective de l’entreprise est situé.
+(2) Les bénéfices provenant de l’exploitation de bateaux servant à la navigation intérieure ne sont imposables que dans l’Etat contractant où le siège de la direction
+effective de l’entreprise est situé.
+(3) Si le siège de la direction effective d’une entreprise de navigation maritime ou
+intérieure est à bord d’un navire ou d’un bateau, ce siège est réputé situé dans l’Etat
+contractant où se trouve le port d’attache de ce navire ou de ce bateau, ou à défaut
+de port d’attache, dans l’Etat contractant dont l’exploitant du navire ou du bateau est
+un résident.
+(4) Les dispositions qui précèdent sont également applicables:
+a)
+
+Lorsque l’exploitation de la navigation maritime, intérieure ou aérienne est
+assurée à l’aide de véhicules affrétés ou loués;
+
+b)
+
+Aux agences, pour autant que leurs activités soient en relations directes avec
+l’exploitation de la navigation maritime, intérieure ou aérienne ou avec des
+services d’apport; et
+
+c)
+
+Aux participations d’entreprises de la navigation maritime, intérieure ou aérienne à un «pool» , une exploitation en commun ou un organisme international d’exploitation.
+
+Art. 9
+Lorsque
+a)
+
+Une entreprise d’un Etat contractant participe directement ou indirectement
+à la direction, au contrôle ou au capital d’une entreprise de l’autre Etat contractant, ou que
+
+b)
+
+Les mêmes personnes participent directement ou indirectement à la direction, au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une
+entreprise de l’autre Etat contractant,
+
+et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions acceptées ou imposées, qui différent de celles qui seraient conclues entre des entreprises indépendantes, les bénéfices
+qui, sans ces conditions, auraient été obtenus par l’une des entreprises mais n’ont pu
+l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de
+cette entreprise et imposés en conséquence.
+
+7
+
+0.672.916.31
+
+Impôts
+
+Art. 10
+(1) Les dividendes payés par une société qui a son siège ou sa direction dans un
+Etat contractant à un résident de l’autre Etat contractant sont imposables dans cet
+autre Etat.
+(2) Toutefois, ces dividendes peuvent être imposés dans le premier Etat contractant
+dans lequel la société qui distribue les dividendes a son siège ou sa direction, et selon la législation de cet Etat, mais l’impôt ainsi établi ne peut excéder 15 % du
+montant brut des dividendes. Ces dividendes sont cependant exonérés de l’impôt
+dans le premier Etat contractant lorsque le bénéficiaire est une société (à l’exception
+des sociétés de personnes) qui détient directement au moins 20 % du capital de la
+société qui paie les dividendes.3
+(3) Le terme «dividendes» employé dans le présent article désigne les revenus provenant d’actions, actions ou bons de jouissance, parts de mine, parts de fondateur ou
+autres parts bénéficiaires à l’exception des créances, ainsi que les revenus d’autres
+parts sociales assimilés aux revenus d’actions par la législation fiscale de l’Etat dont
+la société distributrice est un résident.
+(4) Les dispositions des paragraphes 1 et 2 ne s’appliquent pas lorsque le bénéficiaire des dividendes, résident d’un Etat contractant, a, dans l’autre Etat contractant
+dont la société qui paie les dividendes est un résident, un établissement stable auquel
+se rattache effectivement la participation génératrice des dividendes. Dans ce cas, les
+dispositions de l’article 7 sont applicables.
+(5) Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices
+ou des revenus de l’autre Etat contractant, cet autre Etat, pour autant que la société
+n’y ait pas son siège, ne peut percevoir aucun impôt sur les dividendes payés par la
+société aux personnes qui ne sont pas des résidents de cet autre Etat, ni prélever aucun impôt, au titre de l’imposition des bénéfices non distribués, sur les bénéfices
+non distribués de la société, même si les dividendes payés ou les bénéfices non distribués consistent en tout ou en partie en bénéfices ou revenus provenant de cet autre
+Etat.
+Art. 114
+(1) Les intérêts provenant d’un Etat contractant et payés à un résident de l’autre Etat
+contractant ne sont imposables que dans cet autre Etat.
+(2) Le terme «intérêts» employé dans le présent article désigne les revenus des
+fonds publics, des obligations d’emprunts, assorties ou non de garanties hypothécaires ou d’une clause de participation aux bénéfices, et des créances de toute nature,
+ainsi que tous autres produits assimilés aux revenus de sommes prêtées par la législation fiscale de l’Etat d’où proviennent les revenus.
+3
+
+4
+
+8
+
+Nouvelle teneur selon l'art. I du Prot. du 20 juillet 2000, approuvé par l'Ass. féd.
+le 18 juin 2001 et en vigueur depuis le 13 sept. 2001 (RO 2003 1909 1908;
+FF 2000 5217).
+Nouvelle teneur selon l'art. II du Prot. du 20 juillet 2000, approuvé par l'Ass. féd.
+le 18 juin 2001 et en vigueur depuis le 13 sept. 2001 (RO 2003 1909 1908;
+FF 2000 5217).
+
+Impôts sur le revenue et sur la fortune – Conv. avec l’Autriche
+
+0.672.916.31
+
+(3) Le par. 1 ne s’applique pas lorsque le bénéficiaire des intérêts résident d’un Etat
+contractant a dans l’autre Etat contractant d’où proviennent les intérêts un établissement stable auquel se rattache effectivement la créance génératrice des intérêts.
+Dans ce cas, les dispositions de l’art. 7 sont applicables.
+(4) Les intérêts sont considérés comme provenant d’un Etat contractant lorsque le
+débiteur est cet Etat lui-même, une subdivision politique, une collectivité locale ou
+un résident de cet Etat. Toutefois, lorsque le débiteur des intérêts, qu’il soit ou non
+résident d’un Etat contractant, a dans un Etat contractant un établissement stable
+pour lequel l’emprunt générateur des intérêts a été contracté et qui supporte la
+charge de ces intérêts, lesdits intérêts sont réputés provenir de l’Etat contractant où
+l’établissement stable est situé.
+(5) Si, par suite de relations spéciales existant entre le débiteur et le créancier ou
+que l’un et l’autre entretiennent avec de tierces personnes, le montant des intérêts
+payés, compte tenu de la créance pour laquelle ils sont versés, excède celui dont seraient convenus le débiteur et le créancier en l’absence de pareilles relations, les dispositions du présent article ne s’appliquent qu’à ce dernier montant. En ce cas, la
+partie excédentaire des paiements reste imposable conformément à la législation de
+chaque Etat contractant et compte tenu des autres dispositions de la présente Convention.
+Art. 12
+(1) Les redevances provenant d’un Etat contractant et payées à un résident de
+l’autre Etat contractant sont imposables dans cet autre Etat.
+(2) Toutefois, les redevances peuvent être imposées dans l’Etat contractant d’où
+elles proviennent et selon la législation de cet Etat, mais l’impôt ainsi établi ne peut
+excéder 5 pour cent du montant brut des redevances.
+(3) Le terme «redevances» employé dans le présent article désigne les rémunérations de toute nature payées pour l’usage ou la concession de l’usage d’un droit
+d’auteur sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques et les enregistrements d’images ou de sons, d’un brevet, d’une
+marque de fabrique ou de commerce, d’un dessin ou d’un modèle, d’un plan, d’une
+formule ou d’un procédé secrets, ainsi que pour l’usage ou la concession de l’usage
+d’un équipement industriel, commercial ou scientifique et pour des informations
+ayant trait à une expérience acquise dans le domaine industriel, commercial ou
+scientifique.
+(4) Les redevances sont considérées comme provenant d’un Etat contractant lorsque
+le débiteur est cet Etat lui-même, une subdivision politique, une collectivité locale
+ou un résident de cet Etat. Toutefois, lorsque le débiteur des redevances, qu’il soit
+ou non résident d’un Etat contractant, a, dans un Etat contractant, un établissement
+stable pour lequel le contrat donnant lieu au paiement des redevances a été conclu et
+qui supporte comme tel la charge de ces redevances, lesdites redevances sont réputées provenir de l’Etat où l’établissement est situé.
+
+9
+
+0.672.916.31
+
+Impôts
+
+(5) Les dispositions des paragraphes 1 et 2 ne s’appliquent pas lorsque le bénéficiaire des redevances, résident d’un Etat contractant a, dans l’autre Etat contractant
+d’où proviennent les redevances, un établissement stable auquel se rattache effectivement le droit ou le bien générateur des redevances. Dans ce cas, les dispositions
+de l’article 7 sont applicables.
+(6) Si, par suite de relations spéciales existant entre le débiteur et le créancier ou
+que l’un et l’autre entretiennent avec de tierces personnes, le montant des redevances payées, compte tenu de la prestation pour laquelle elles sont versées, excède celui dont seraient convenus le débiteur et le créancier en l’absence de pareilles relations, les dispositions du présent article ne s’appliquent qu’à ce dernier montant. En
+ce cas, la partie excédentaire des paiements reste imposable conformément à la législation de chaque Etat contractant et compte tenu des autres dispositions de la présente Convention.
+Art. 13
+(1) Les gains provenant de l’aliénation des biens immobiliers, tels qu’ils sont définis au paragraphe 2 de l’article 6, sont imposables dans l’Etat contractant où ces
+biens sont situés.
+(2) Les gains provenant de l’aliénation de biens mobiliers faisant partie de l’actif
+d’un établissement stable qu’une entreprise d’un Etat contractant a dans l’autre Etat
+contractant, ou de biens mobiliers constitutifs d’une base fixe dont dispose un résident d’un Etat contractant dans l’autre Etat contractant pour l’exercice d’une profession libérale, y compris de tels gains provenant de l’aliénation globale de cet établissement stable (seul ou avec l’ensemble de l’entreprise) ou de cette base fixe, sont
+imposables dans cet autre Etat. Toutefois, les gains provenant de l’aliénation des
+biens mobiliers visés au paragraphe 3 de l’article 22 ne sont imposables que dans
+l’Etat contractant où les biens en question sont eux-mêmes imposables en vertu
+dudit article.
+(3) Les gains provenant de l’aliénation de tous biens autres que ceux qui sont mentionnés aux paragraphes 1 et 2 ne sont imposables que dans l’Etat contractant dont
+le cédant est un résident.
+(4) Nonobstant les dispositions du paragraphe 3, les gains provenant de l’aliénation
+totale ou partielle d’une participation substantielle à une société sont imposables
+dans l’Etat contractant dont la société est un résident, si le cédant est une personne
+physique, résident de l’autre Etat contractant.
+a)
+
+Qui, au cours de cinq années précédant l’aliénation, a été un résident du
+premier Etat contractant au sens de l’article 4 et
+
+b)
+
+Qui n’est assujettie dans l’autre Etat à aucun impôt sur les gains en capital.
+
+Il y a participation substantielle lorsque le cédant disposait, directement ou indirectement, de plus d’un quart du capital de la société.
+
+10
+
+Impôts sur le revenue et sur la fortune – Conv. avec l’Autriche
+
+0.672.916.31
+
+Art. 14
+(1) Les revenus qu’un résident d’un Etat contractant tire d’une profession libérale
+ou d’autres activités indépendantes de caractère analogue ne sont imposables que
+dans cet Etat, à moins que ce résident ne dispose de façon habituelle dans l’autre
+Etat contractant d’une base fixe pour l’exercice de ses activités. S’il dispose d’une
+telle base, les revenus sont imposables dans l’autre Etat mais uniquement dans la
+mesure où ils sont imputables à ladite base fixe.
+(2) L’expression «professions libérales» comprend en particulier les activités indépendantes d’ordre scientifique, littéraire, artistique, éducatif ou pédagogique, ainsi
+que les activités indépendantes des médecins, avocats, ingénieurs, architectes, dentistes, conseillers économiques, comptables et conseillers fiscaux.
+Art. 15
+(1) Sous réserve des dispositions des articles 16, 18 et 19, les salaires, traitements et
+autres rémunérations similaires qu’un résident d’un Etat contractant reçoit au titre
+d’un emploi salarié ne sont imposables que dans cet Etat, à moins que l’emploi ne
+soit exercé dans l’autre Etat contractant. Si l’emploi y est exercé, les rémunérations
+reçues à ce titre sont imposables dans cet autre Etat.
+(2) Nonobstant les dispositions du paragraphe 1, les rémunérations qu’un résident
+d’un Etat contractant reçoit au titre d’un emploi salarié exercé dans l’autre Etat contractant ne sont imposables que dans le premier Etat si:
+a)
+
+Le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année fiscale considérée;
+
+b)
+
+Les rémunérations sont payées par un employeur ou au nom d’un employeur
+qui n’est pas résident de l’autre Etat; et
+
+c)
+
+La charge des rémunérations n’est pas supportée par un établissement stable
+ou une base fixe que l’employeur a dans l’autre Etat.
+
+(3) Nonobstant les dispositions précédentes du présent article les rémunérations au
+titre d’un emploi salarié exercé à bord d’un navire ou d’un aéronef en trafic international, ou à bord d’un bateau servant à la navigation intérieure, sont imposables dans
+l’Etat contractant où le siège de la direction effective de l’entreprise est situé.
+(4) Celui qui, en tant que frontalier, est un résident d’un Etat contractant à proximité de la frontière et exerce un emploi dans l’autre Etat contractant à proximité de
+la frontière et se rend normalement à son lieu de travail chaque jour ouvrable peut
+être imposé pour les rémunérations qu’il reçoit au titre d’un emploi salarié dans
+l’Etat dont il est un résident. L’Etat où se trouve le lieu de travail peut cependant
+prélever sur lesdits revenus un impôt de trois pour cent5 au plus par voie de retenue
+à la source. S’il est perçu un tel impôt, l’Etat dont le frontalier est un résident
+l’imputera sur son propre impôt frappant lesdits revenus.
+
+5
+
+Nouveaux termes selon l’art. I ch. 1 du Prot. du 18 janv. 1994,
+approuvé par l’Ass. féd. le 21 sept. 1994 et en vigueur depuis le 1er mai 1995
+(RO 1995 1323 1322; FF 1994 II 421).
+
+11
+
+0.672.916.31
+
+Impôts
+
+Art. 16
+Les tantièmes, jetons de présence et autres rétributions similaires qu’un résident
+d’un Etat contractant reçoit en sa qualité de membre du conseil d’administration ou
+de surveillance d’une société qui a son siège ou sa direction dans l’autre Etat contractant sont imposables dans cet autre Etat.
+Art. 17
+(1) Nonobstant les dispositions des articles 7, 14 et 15, les revenus que les professionnels du spectacle, tels les artistes de théâtre, de cinéma, de la radio ou de la télévision et les musiciens, ainsi que les sportifs retirent de leurs activités personnelles
+en cette qualité sont imposables dans l’Etat contractant où ces activités sont exercées. La même règle est applicable aux revenus qui échoient à une autre personne
+pour l’activité ou la mise à disposition de l’artiste ou du sportif.
+(2) Les dispositions du paragraphe 1 ne sont pas applicables aux revenus provenant
+des activités d’artistes professionnels qui sont soutenues, directement ou indirectement, pour une part importante par des allocations provenant de fonds publics.
+Art. 18
+Sous réserve des dispositions du paragraphe 1 de l’article 19, les pensions et autres
+rémunérations similaires, versées à un résident d’un Etat contractant au titre d’un
+emploi antérieur, ne sont imposables que dans cet Etat.
+Art. 19
+(1) Les rémunérations, y compris les pensions, versées par un Etat contractant au
+titre de prestations de services ou de travail actuelles ou antérieures sont imposables
+dans cet Etat.6 Cette règle s’applique aussi lorsque de telles rémunérations sont versées par un «Land», un canton, une commune, un groupement de communes ou une
+autre personne morale de droit public de l’un des deux Etats.
+(2) La qualité de personne morale de droit public se détermine d’après la législation
+de l’Etat où la personne morale est constituée.
+Art. 20
+Les sommes qu’un étudiant, apprenti, volontaire ou stagiaire qui est, ou qui était
+auparavant, un résident d’un Etat contractant et qui séjourne dans l’autre Etat contractant à seule fin d’y poursuivre ses études ou sa formation, reçoit pour couvrir ses
+frais d’entretien, d’études ou de formation ne sont pas imposables dans cet autre
+Etat, à condition qu’elles proviennent de sources situées en dehors de cet autre Etat.
+
+6
+
+12
+
+Nouvelle teneur de la phrase selon l’art. 1 ch. 2 du Prot. du 18 janv. 1994,
+approuvé par l’Ass. féd. le 21 sept. 1994 et en vigueur depuis le 1er mai 1995
+(RO 1995 1323 1322; FF 1994 II 421).
+
+Impôts sur le revenue et sur la fortune – Conv. avec l’Autriche
+
+0.672.916.31
+
+Art. 21
+Les éléments du revenu d’un résident d’un Etat contractant qui ne sont pas expressément mentionnés dans les articles précédents de la présente Convention ne sont
+imposables que dans cet Etat.
+Art. 22
+(1) La fortune constituée par des biens immobiliers, tels qu’il sont définis au paragraphe 2 de l’article 6, est imposable dans l’Etat contractant où ces biens sont situés.
+(2) La fortune constituée par des biens mobiliers faisant partie de l’actif d’un établissement stable d’une entreprise ou par des biens mobiliers constitutifs d’une base
+fixe servant à l’exercice d’une profession libérale est imposable dans l’Etat contractant où est situé l’établissement stable ou la base fixe. Cette règle s’applique également aux participations mentionnées au paragraphe 8 de l’article 7.
+(3) Les navires et les aéronefs exploités en trafic international et les bateaux servant
+à la navigation intérieure ainsi que les biens mobiliers affectés à leur exploitation ne
+sont imposables que dans l’Etat contractant où le siège de la direction effective de
+l’entreprise est situé.
+(4) Tous les autres éléments de la fortune d’un résident d’un Etat contractant ne
+sont imposables que dans cet Etat.
+(5) Lorsqu’une entreprise d’assurances d’un Etat contractant exerce son activité
+dans l’autre Etat contractant par l’intermédiaire d’un établissement stable qui y est
+situé, la fortune imputable à cet établissement stable est déterminée en répartissant la
+fortune totale de l’entreprise dans la proportion existant entre les primes brutes encaissées par l’établissement stable et le total des primes brutes encaissées par
+l’entreprise.
+(6) Chacun des deux Etats contractants se réserve le droit d’imposer selon sa propre
+législation la fortune constituée par des biens mobiliers grevés d’usufruit. S’il devait
+en résulter une double imposition, les autorités compétentes des deux Etats procéderont conformément aux dispositions de l’article 25.
+Art. 23
+(1) Lorsqu’un résident d’un Etat contractant reçoit des revenus ou possède de la
+fortune qui, conformément aux dispositions de la présente Convention, sont imposables dans l’autre Etat contractant, le premier Etat exempte de l’impôt ces revenus ou
+cette fortune, sous réserve des dispositions des paragraphes suivants, mais peut, pour
+calculer le montant de l’impôt sur le reste du revenu ou de la fortune de ce résident,
+appliquer le même taux que si les revenus ou la fortune en question n’avaient pas été
+exemptés.
+(2) Nonobstant les dispositions du premier paragraphe, l’Autriche peut imposer les
+revenus mentionnés à l’article 19 (à l’exception des pensions) qu’un résident
+d’Autriche reçoit des caisses publiques suisses pour le travail qu’il exerce en Suisse.
+Lorsqu’un résident d’Autriche reçoit des revenus qui, conformément aux dispositions des articles 10, 11, 12 et 19 de la présente Convention, sont imposables en
+
+13
+
+0.672.916.31
+
+Impôts
+
+Suisse et en Autriche, cette dernière impute sur l’impôt dont elle frappe le revenu de
+ce résident un montant correspondant à l’impôt payé en Suisse; la somme ainsi imputée ne peut toutefois excéder la fraction de l’impôt, calculé avant l’imputation,
+correspondant aux revenus reçus de Suisse.7
+(3) Lorsqu’un résident de Suisse reçoit des dividendes qui, conformément aux dispositions des articles 10, 11 et 12, sont imposables en Autriche, la Suisse accorde un
+dégrèvement à ce résident à sa demande. Ce dégrèvement consiste:
+a)
+
+En l’imputation de l’impôt payé en Autriche conformément aux dispositions
+des articles 10, 11 et 12 sur l’impôt suisse qui frappe les revenus de ce résident, la somme ainsi imputée ne pouvant toutefois excéder la fraction de
+l’impôt suisse, calculé avant l’imputation, correspondant aux revenus qui
+sont imposés en Autriche, ou
+
+b)
+
+En une réduction forfaitaire de l’impôt suisse, ou
+
+c)
+
+En une exemption partielle des revenus en question de l’impôt suisse, mais
+au moins en une déduction de l’impôt payé en Autriche du montant brut des
+revenus reçus d’Autriche.
+
+La Suisse déterminera le genre de dégrèvement et réglera la procédure selon les
+prescriptions concernant l’exécution des conventions internationales conclues par la
+Confédération en vue d’éviter les doubles impositions.
+Art. 24
+(1) Les nationaux d’un Etat contractant ne sont soumis dans l’autre Etat contractant
+à aucune imposition ou obligation y relative, qui est autre ou plus lourde que celle à
+laquelle sont ou pourront être assujettis les nationaux de cet autre Etat se trouvant
+dans la même situation.
+(2) L’imposition d’un établissement stable qu’une entreprise d’un Etat contractant a
+dans l’autre Etat contractant n’est pas établie dans cet autre Etat d’une façon moins
+favorable que l’imposition des entreprises de cet autre Etat qui exercent la même
+activité.
+Cette disposition ne peut être interprétée comme obligeant un Etat contractant à accorder aux résidents de l’autre Etat contractant les déductions personnelles, abattements et réductions d’impôt en fonction de la situation ou des charges de famille
+qu’il accorde à ses propres résidents.
+(3) Les entreprises d’un Etat contractant, dont le capital est en totalité ou en partie,
+directement ou indirectement, détenu ou contrôlé par un ou plusieurs résidents de
+l’autre Etat contractant, ne sont soumises dans le premier Etat contractant à aucune
+imposition ou obligation y relative, qui est autre ou plus lourde que celle à laquelle
+sont ou pourront être assujetties les autres entreprises de même nature de ce premier
+Etat.
+
+7
+
+14
+
+Nouvelle teneur selon l’art. 1 ch. 3 du Prot. du 18 janv. 1994,
+approuvé par l’Ass. féd. le 21 sept. 1994 et en vigueur depuis le 1er mai 1995
+(RO 1995 1323 1322; FF 1994 II 421).
+
+Impôts sur le revenue et sur la fortune – Conv. avec l’Autriche
+
+0.672.916.31
+
+(4) Le terme «imposition» désigne dans le présent article les impôts de toute nature
+ou dénomination.
+Art. 25
+(1) Lorsqu’un résident d’un Etat contractant estime que les mesures prises par un
+Etat contractant ou par chacun des deux Etats entraînent ou entraîneront pour lui une
+imposition non conforme à la présente Convention, il peut, indépendamment des
+recours prévus par la législation nationale de ces Etats, soumettre son cas à l’autorité
+compétente de l’Etat contractant dont il est résident.
+(2) Cette autorité compétente s’efforcera, si la réclamation lui paraît fondée et si elle
+n’est pas elle-même en mesure d’apporter une solution satisfaisante, de régler la
+question par voie d’accord amiable avec l’autorité compétente de l’autre Etat contractant, en vue d’éviter une imposition non conforme à la Convention.
+(3) Les autorités compétentes des Etats contractants s’efforcent, par voie d’accord
+amiable, de résoudre les difficultés ou de dissiper les doutes auxquels peuvent donner lieu l’interprétation ou l’application de la Convention. Elles peuvent aussi se
+concerter en vue d’éviter la double imposition dans les cas non prévus par la Convention.
+(4) Les autorités compétentes des Etats contractants peuvent communiquer directement entre elles en vue de parvenir à un accord comme il est indiqué aux paragraphes précédents. Si des échanges de vues oraux semblent devoir faciliter cet accord,
+ces échanges de vues peuvent avoir lieu au sein d’une Commission composée de
+représentants des autorités compétentes des Etats contractants.
+Art. 26
+(1) Les autorités compétentes des Etats contractants pourront, sur demande, échanger les renseignements (que les législations fiscales des deux Etats permettent
+d’obtenir dans le cadre de la pratique administrative normale) nécessaires pour une
+application régulière de la présente Convention. Tout renseignement échangé de
+cette manière doit être tenu secret et ne peut être révélé qu’aux personnes qui
+s’occupent de la fixation, de la perception, de la juridiction ou des poursuites pénales des impôts auxquels se rapporte la présente Convention. Il ne pourra pas être
+échangé de renseignements qui dévoileraient un secret commercial, bancaire, industriel ou professionnel ou un procédé commercial.
+(2) Les dispositions du présent article ne peuvent en aucun cas être interprétées
+comme imposant à l’un des Etats contractants l’obligation de prendre des mesures
+administratives dérogeant à sa propre réglementation ou à sa pratique administrative,
+ou contraires à sa souveraineté, à sa sécurité, à ses intérêts généraux ou à l'ordre public, ou de transmettre des indications qui ne peuvent être obtenues sur la base de sa
+propre législation et de celle de l’Etat qui les demande.
+
+15
+
+0.672.916.31
+
+Impôts
+
+Art. 27
+(1) Les dispositions de la présente Convention ne portent pas atteinte aux privilèges
+fiscaux dont bénéficient les membres d’une mission diplomatique ou consulaire ou
+leurs proches en vertu soit des règles générales du droit des gens, soit des dispositions d’accords particuliers.
+(2) Dans la mesure où, en raison des privilèges diplomatiques ou consulaires dont
+une personne bénéficie, en vertu des règles générales du droit des gens ou aux termes des dispositions d’accords internationaux particuliers, le revenu ou la fortune ne
+sont pas imposables dans l’Etat accréditaire, le droit d’imposition est réservé à l’Etat
+accréditant.
+(3) Aux fins de la Convention, les membres d’une mission diplomatique ou consulaire d’un Etat contractant accréditée dans l’autre Etat contractant ou dans un Etat
+tiers, et leurs proches, qui ont la nationalité de l’Etat accréditant, sont réputés être
+résidents de l’Etat accréditant s’ils y sont soumis aux mêmes obligations, en matière
+d’impôts sur le revenu et sur la fortune, que les résidents dudit Etat.
+(4) La Convention ne s’applique pas aux organisations internationales, à leurs organes ou à leurs fonctionnaires, ni aux personnes qui sont membres d’une mission diplomatique ou consulaire d’un Etat tiers, et leurs proches, lorsqu’ils se trouvent sur
+le territoire d’un Etat contractant et ne sont pas traités comme des résidents dans
+l’un ou l’autre Etat contractant en matière d’impôts sur le revenu et sur la fortune.
+Art. 28
+(1) Lorsque les impôts frappant les dividendes, les intérêts et les redevances de licences sont perçus dans l’un des deux Etats contractants par voie de retenue (à la
+source), le droit de procéder à la retenue fiscale n’est pas affecté par la présente
+Convention.
+(2) Toutefois, l’impôt perçu par voie de retenue (à la source) doit être remboursé
+sur demande dans la mesure où son prélèvement est limité par la Convention. A la
+place d’un remboursement, on pourra, sur demande, renoncer à la déduction de
+l’impôt frappant les redevances de licences.
+(3) Le délai pour la présentation d’une demande de remboursement est de trois ans
+après la fin de l’année civile en laquelle les dividendes, intérêts ou redevances de
+licences sont échus.
+(4) Les demandes doivent toujours être munies d’une attestation officielle de l’Etat
+dont le contribuable est un résident qui certifie que les conditions relatives à
+l’assujettissement fiscal illimité sont remplies dans cet Etat.
+(5) Les autorités compétentes régleront d’un commun accord, conformément aux
+dispositions de l’article 25, les autres détails de la procédure.
+(6) Les sociétés de personnes constituées selon la législation d’un Etat contractant
+(«Offene Handelsgesellschaften», sociétés en nom collectif, sociétés en commandite)
+qui ont leur direction dans cet Etat peuvent prétendre aux dégrèvements des impôts
+de l’autre Etat contractant prévus aux articles 10, 11 et 12 de la Convention, pour
+
+16
+
+Impôts sur le revenue et sur la fortune – Conv. avec l’Autriche
+
+0.672.916.31
+
+autant que les trois quarts au moins des bénéfices de la société appartiennent à des
+personnes qui sont des résidents du premier Etat.
+(7) Les résidents d’un Etat contractant pour qui la prétention aux avantages d’une
+convention de double imposition est exclue en vertu des prescriptions en vigueur
+dans cet Etat ne peuvent pas prétendre aux dégrèvements de l’impôt de l’autre Etat
+contractant tels qu’ils sont prévus dans la présente Convention ni au dégrèvement de
+l’impôt de l’Etat dont ils sont des résidents ainsi qu’il est prévu à l’article 23.
+Art. 29
+La Convention entre la Confédération suisse et la République d’Autriche en vue
+d’éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la
+fortune ainsi que dans celui des impôts sur les successions du 12 novembre 19538
+cesse ses effets à la date d’entrée en vigueur de la présente Convention, dans la mesure où il s’agit d’impôts directs selon le chapitre Il. Ses dispositions y relatives ne
+sont plus applicables aux impôts auxquels la présente Convention est applicable
+conformément à son article 30.
+Art. 30
+(1) La présente Convention doit être ratifiée. Les instruments de ratification seront
+échangés à Berne aussitôt que possible.
+(2) La présente Convention entrera en vigueur dès l’échange des instruments de ratification et sera applicable:
+a)
+
+Aux impôts perçus par voie de retenue (à la source) sur des revenus échéant
+après le 31 décembre 1974;
+
+b)
+
+Aux autres impôts perçus pour 1975 et les années suivantes.
+
+(3) Les dispositions du paragraphe 2, lettre g, de l’article 5 ne sont applicables
+qu’aux chantiers de construction et de montage qui ont été ouverts après le
+31 décembre 1974.
+Art. 31
+La présente Convention demeurera en vigueur tant qu’elle n’aura pas été dénoncée
+par l’un des Etats contractants. Chacun des Etats contractants peut dénoncer la Convention par voie diplomatique sur préavis écrit donné six mois avant la fin de chaque année civile. Dans ce cas, la Convention s’appliquera pour la dernière fois:
+
+8
+
+a)
+
+Aux impôts perçus par voie de retenue (à la source) sur des revenus qui sont
+échus avant l’expiration de l’année pour la fin de laquelle la dénonciation
+aura été notifiée;
+
+b)
+
+Aux autres impôts perçus pour l’année pour la fin de laquelle la dénonciation aura été notifiée.
+
+[RO 1954 1109, 1974 2105 art. 12]
+
+17
+
+0.672.916.31
+
+Impôts
+
+En foi de quoi, les plénipotentiaires mandatés à cet effet ont signé la présente Convention et y ont apposé leurs sceaux.
+Fait à Vienne le 30 janvier 1974 en deux originaux.
+
+Pour la
+Confédération suisse:
+
+Pour la
+République d’Autriche:
+
+O. Rossetti
+
+A. Twaroch
+
+18
+
+Impôts sur le revenue et sur la fortune – Conv. avec l’Autriche
+
+0.672.916.31
+
+Protocole des négociations
+du 1er février 1973
+
+En vue de garantir l’application et l’interprétation de la Convention entre la Confédération suisse et la République d’Autriche en vue d’éviter les doubles impositions
+en matière d’impôts sur le revenu et sur la fortune, les autorités compétentes déclarent d’un commun accord, au jour de l’apposition des paraphes sur le texte de la
+Convention, ce qui suit:
+ad article 12
+S’agissant de l’impôt autrichien sur les entreprises, la délégation autrichienne déclare que l’imputation des redevances de licences au revenu de l’entreprise n’a plus
+lieu en vertu de l’arrêt de la Cour constitutionnelle autrichienne du 12 décembre
+1968 et que l’imputation de la valeur en capital des licences au capital de
+l’entreprise est, depuis le premier janvier 1972, limitée au triple des redevances annuelles de licences, conformément à la loi d’estimation dans sa teneur du 12 mai
+1971.
+ad article 15
+S’agissant des cotisations à la sécurité sociale suisse (assurance vieillesse et survivants, assurance invalidité) et à des caisses suisses de retraites, la délégation autrichienne déclare que des cotisations à des assurances obligatoires sont reconnues par
+la législation autrichienne comme frais de publicité et que, dans d’autres cas, on
+examinera à bien plaire dans quelle mesure une aide peut être apportée à la solution
+de cas de rigueur.
+ad article 23
+La délégation autrichienne déclare que des associés non résidents de sociétés de personnes autrichiennes ne peuvent obtenir aucune imputation fiscale mais que les cas
+de rigueur peuvent être atténués par le biais du § 48 de l’ordonnance fédérale sur les
+contributions (Bundesabgabenordnung).
+ad article 25
+Les autorités compétentes se mettront en rapport, sur la base des dispositions de
+l’article 25, pour examiner, dans les cas de restructuration d’entreprises (transformation, incorporation d’un établissement stable, fusion, scission d’entreprises),
+comment des rigueurs inéquitables provenant de la législation interne peuvent être
+évitées.
+
+Le Directeur
+de l’administration fédérale
+des contributions:
+
+Pour le
+Ministre fédéral
+des Finances:
+
+K. Locher
+
+A. Twaroch
+
+19
+
+0.672.916.31
+
+20
+
+Impôts
