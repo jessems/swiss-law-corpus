@@ -4,8 +4,8 @@ sr: "721.803"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/309"
 title: "Ordonnance du 3 juillet 2001 sur les émoluments de l'Office fédéral des eaux et de la géologie"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/309/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-309-20020101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/309/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-309-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des eaux et de la géologie
 
 721.803
 
-du 3 juillet 2001 (Etat le 4 septembre 2001)
+du 3 juillet 2001 (Etat le 14 octobre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 52a de la loi fédérale du 22 décembre 1916 sur l’utilisation
@@ -32,13 +32,13 @@ Art. 1
 
 Régime des émoluments
 
-1 Quiconque sollicite une prestation ou fait l’objet d’une intervention de l’Office fé-
+1 Quiconque sollicite une prestation ou fait l’objet d’une intervention de l’Office
 
-déral des eaux et de la géologie (office) est tenu de verser des émoluments.
+fédéral des eaux et de la géologie (office) est tenu de verser des émoluments.
 2 Les débours sont calculés à part.
 3 Si les émoluments requis sont à la charge de plusieurs personnes, ces dernières en
-répondent solidairement.
 
+répondent solidairement.
 Art. 2
 
 Exonération des émoluments
@@ -55,6 +55,7 @@ Calcul des émoluments
 
 1 Les émoluments sont calculés sur la base du tarif figurant dans l’annexe.
 2 Lorsqu’aucun montant n’a été fixé pour une prestation donnée, l’émolument est
+
 calculé en fonction du temps investi. Son montant varie entre 75 et 200 francs
 l’heure selon la fonction occupée par les personnes en charge de l’affaire.
 
@@ -67,7 +68,6 @@ RS 611.010
 1
 
 721.803
-
 Art. 4
 
 Travaux publics
@@ -195,8 +195,8 @@ Ouvrages d’accumulation
 d’accumulation et l’examen des projets de construction qui lui sont obligatoirement
 soumis.
 2 Par tâches de surveillance, on entend notamment les inspections sur les sites et les
-
 séances avec l’exploitant ainsi que l’examen:
+
 a.
 
 des rapports annuels de mesures et de contrôles;
@@ -221,17 +221,18 @@ des consignes d’exploitation et de surveillance des ouvrages d’accumulation.
 3 Pour les aménagements internationaux, les émoluments de surveillance des ouvra-
 
 ges d’accumulation sont calculés proportionnellement aux parts de forces hydrauliques revenant à la Suisse, sous réserve des dispositions contraires des traités internationaux.
+
+3
+
+721.803
 Art. 11
+
+Travaux publics
 
 Expertises et données statistiques ou techniques
 
 L’office perçoit des émoluments pour les expertises qu’il réalise et la fourniture de
 données statistiques ou techniques.
-3
-
-721.803
-
-Travaux publics
 
 Section 3
 
@@ -265,11 +266,15 @@ l’utilisation du canal d’étalonnage.
 
 2 L’office peut accorder des rabais sur la quantité pour les prestations citées à l’al. 1.
 
-Art. 13
+Art. 133
 
-Documents géologiques
+Prestations géologiques
 
-L’office perçoit des émoluments pour la consultation et la copie:
+1 L’office perçoit des émoluments pour les prestations géologiques qu’il fournit sur
+
+mandat de tiers.
+2 L’office perçoit également des émoluments pour la consultation et la copie:
+
 a.
 
 de cartes géologiques et de matériel cartographique;
@@ -295,6 +300,10 @@ Décision et voies de recours
 nie. Pour les émoluments de surveillance, il décide de leur montant une fois par année civile et notifie sa décision au plus tard le 31 mars de l’année suivante.
 2 Sa décision peut faire l’objet d’un recours dans les 30 jours:
 
+3
+
+4
+
 a.
 
 auprès de la Commission de recours du DETEC si la décision est fondée sur
@@ -304,7 +313,14 @@ b.
 
 auprès du département dans les autres cas.
 
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3677).
+
+Emoluments de l'Office fédéral des eaux et de la géologie
+
 Art. 15
+
+721.803
 
 Echéance
 
@@ -319,14 +335,7 @@ Prescription
 2 Le délai de prescription est interrompu par tout acte administratif visant à recou-
 
 vrer les émoluments dus.
-
-4
-
-Emoluments de l'Office fédéral des eaux et de la géologie
-
 Art. 17
-
-721.803
 
 Abrogation du droit en vigueur
 
@@ -334,12 +343,12 @@ Sont abrogées:
 1.
 
 l’ordonnance du 4 novembre 1998 sur les émoluments perçus par l’Office
-fédéral de l’économie des eaux3;
+fédéral de l’économie des eaux4;
 
 2.
 
 l’ordonnance du 17 mars 1986 sur les émoluments du Service hydrologique
-et géologique national4.
+et géologique national5.
 
 Art. 18
 
@@ -353,11 +362,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-3
 4
+5
 
 [RO 1999 12]
-[RO 1986 546, 1992 469, 1996 967].
+[RO 1986 546, 1992 469, 1996 967]
 
 5
 
@@ -479,7 +488,8 @@ par jaugeage
 3.–
 par feuille
 10.–
-par graphique 3.–
+par graphique
+3.–
 
 Expédition sur support de données ou sous forme graphique
 
@@ -497,19 +507,15 @@ Supplément par station, par paramètre et par mois de mesure
 
 Supplément pour statistiques de valeurs extrêmes selon la procédure
 standard, pour chaque série temporelle
-
-15.–
-
 Supplément pour traitement de données, présentations ou
 établissement de graphiques spéciaux
-
-tarif horaire
-(art. 3, al. 2)
-
 3
 
 1.–
 1.–
+15.–
+tarif horaire
+(art. 3, al. 2)
 
 Raccordement au système d’alarme-crue et transmission de mesures
 
@@ -542,7 +548,6 @@ et délivrance du signal de mesure
 7
 
 721.803
-
 4
 
 Travaux publics
