@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040701-it-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20041001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 25 aprile 2006)
+(Stato 11 aprile 2006)
 
 La Confederazione Svizzera,
 di seguito denominata « la Svizzera», da un lato, e
@@ -308,7 +308,7 @@ RS 0.748.127.192.68
 RS 0.740.72
 RS 0.946.526.81
 RS 0.172.052.68
-[RU 2002 1998]
+RS 0.420.513.1
 
 5
 
@@ -5701,8 +5701,8 @@ di un prodotto vitivinicolo di cui all’articolo 2 e che è riconosciuta dalle
 disposizioni legislative e regolamentari di una Parte per la designazione e la
 presentazione di tale prodotto originario del territorio di detta Parte;
 
-Aggiornato dall’art. 1 della Dec. n. 1/2005 del Comitato misto per l'agricoltura del 25 feb.
-2005, in vigore per la Svizzera il 1° ott. 2004 (RU 2006 1201).
+Aggiornato dall'art. 1 della Dec. n. 1/2005 del 25 feb. 2005, in vigore per la Svizzera il
+1° ott. 2004 (RU 2006 1201).
 GU L 84 del 27.3.1987, pag. 1.
 GU L 210 del 28.7.1998, pag. 8.
 RU 1995 1491
@@ -6877,12 +6877,41 @@ pag. 1), modificata da ultimo da:
 
 0.916.026.81
 
+Agricoltura
+
+9. 393 R 2238: regolamento (CEE) n. 2238/93 della Commissione, del 26 luglio
+1993, relativo ai documenti che scortano il trasporto dei prodotti e alla tenuta dei
+registri nel settore vitivinicolo (GU L 200 del 10.8.1993, pag. 10), rettificato dalla
+GU L 301 dell’8.12.1993, pag. 29.
+Ai fini dell’applicazione dell’Allegato, il regolamento è adattato come segue:
+a)
+
+tutte le importazioni nella Comunità di prodotti vitivinicoli originari della
+Svizzera sono soggette alla presentazione di un documento di accompagnamento redatto conformemente alle disposizioni del regolamento; fatto salvo
+l’articolo 4, il documento di accompagnamento dev’essere conforme al
+modello che figura nell’Allegato III del regolamento; oltre alle indicazioni di
+cui all’articolo 3, il documento contiene un’indicazione che consente di
+identificare la partita a cui appartiene il prodotto vitivinicolo;
+
+b)
+
+il documento di accompagnamento di cui alla lettera a) sostituisce il documento d’importazione previsto dal regolamento (CEE) n. 3590/85 della
+Commissione, del 18 dicembre 1985, relativo all’attestato e al bollettino
+d’analisi previsti per l’importazione di vini, succhi e mosti d’uve (GU L 343
+del 20.12.1985, pag. 20), modificato da ultimo dal regolamento (CE)
+n. 960/98 della Commissione, del 7 maggio 1998 (GU L 135 dell’8.5.1998,
+pag. 4);
+
+c)
+
+laddove il regolamento si riferisce a uno Stato membro o a Stati membri, o a
+disposizioni comunitarie o nazionali, tali diciture si considerano riferite alla
+Svizzera o alla legislazione svizzera.
+
 Atti dei quali le parti prendono atto
 Le Parti prendono atto del contenuto dei seguenti atti:
 
 114
-
-Agricoltura
 
 Commercio di prodotti agricoli – Acc. con la CE
 
@@ -19016,7 +19045,7 @@ Nessuna
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Allegato 943
+Allegato 9
 
 Relativo ai prodotti agricoli e alimentari ottenuti
 con il metodo di produzione biologico
@@ -19060,11 +19089,6 @@ Ogni Parte adotta, secondo le apposite procedure interne in materia, i provvedim
 necessari a consentire l’importazione e l’immissione in commercio dei prodotti di
 cui all’articolo 2 che soddisfano le disposizioni legislative e regolamentari dell’altra
 Parte menzionate nell’appendice 1.
-
-43
-
-Nuovo testo giusta la Dec. n. 3/2004 del Comitato misto per l'agricoltura del 20 apr. 2004,
-in vigore per la Svizzera dal 1° lug. 2004 (RU 2006 1417).
 
 259
 
@@ -19172,66 +19196,60 @@ Agricoltura
 
 Appendice 1
 
-Elenco degli atti di cui all’articolo 3 relativi ai prodotti agricoli e
-derrate alimentari ottenuti con il metodo di produzione biologico
 Disposizioni regolamentari applicabili nella Comunità europea
-Regolamento (CEE) n. 2092/91 del Consiglio, del 24 giugno 1991, relativo al metodo di produzione biologico di prodotti agricoli e alla indicazione di tale metodo sui
-prodotti agricoli e sulle derrate alimentari (GU L 198 del 22.7.1991, pag. 1), modificato da ultimo dal regolamento (CE) n. 599/2003 della Commissione del 1º aprile
-2003 (GU L 85 del 2.4.2003, pag. 15)
-Regolamento (CEE) n. 94/92 della Commissione, del 14 gennaio 1992, che stabilisce le modalità di applicazione del regime d’importazione dai paesi terzi di cui al
-regolamento (CEE) n. 2092/91 del Consiglio, relativo al metodo di produzione
-biologico di prodotti agricoli e alla indicazione di tale metodo sui prodotti agricoli e
-sulle derrate alimentari (GU L 11 del 17.1.1992, pag. 14), modificato da ultimo dal
-regolamento (CE) n. 545/2003 della Commissione del 27 marzo 2003 (GU L 81 del
-28.3.2003, pag. 10)
-Regolamento (CEE) n. 207/93 della Commissione, del 29 gennaio 1993, che definisce il contenuto dell’allegato VI del regolamento (CEE) n. 2092/91 del Consiglio del
-24 giugno 1991 relativo al metodo di produzione biologico di prodotti agricoli e
-all’indicazione di tale metodo sui prodotti agricoli e sulle derrate alimentari e recante le norme di attuazione delle disposizioni dell’articolo 5, paragrafo 4 di detto
-regolamento (GU L 25 del 2.2.1993, pag. 5), modificato da ultimo dal regolamento
-(CE) n. 2020/2000 della Commissione del 25 settembre 2000 (GU L 241 del
-26.9.2000, pag. 39)
-Regolamento (CE) n. 1788/2001 della Commissione, del 7 settembre 2001, che fissa
-le modalità d’applicazione delle disposizioni concernenti il certificato di controllo
-per l’importazione di prodotti provenienti da paesi terzi ai sensi dell’articolo 11 del
-regolamento (CEE) n. 2092/91 del Consiglio, del 24 giugno 1991, relativo al metodo
-di produzione biologico di prodotti agricoli e all’indicazione di tale metodo sui
-prodotti agricoli e sulle derrate alimentati (GU L 243 del 13.9.2001, pag. 3), modificato da ultimo dal regolamento (CE) n. 1918/2002 del 25 ottobre 2002 (GU L 289
-del 26.10.2002, pag. 15)
-Regolamento (CE) n. 223/2003 della Commissione, del 5 febbraio 2003, concernente i requisiti in materia di etichettatura riferiti al metodo di produzione biologico per
-i mangimi, i mangimi composti per animali e le materie prime per mangimi e recante
-modifica del regolamento (CEE) n. 2092/91 del Consiglio (GU L 31 del 6.2.2003,
-pag. 3)
+–
+
+Regolamento (CEE) n. 2092/91 del Consiglio, del 24 giugno 1991, relativo
+al metodo di produzione biologico di prodotti agricoli e alla indicazione di
+tale metodo sui prodotti agricoli e sulle derrate alimentari (GU L 198 del
+22.7.1991), modificato da ultimo dal regolamento (CE) n. 1900/98 della
+Commissione, del 4 settembre 1998 (GU L 247 del 5.9.1998, pag. 6).
+
+–
+
+Regolamento (CEE) n. 94/92 della Commissione, del 14 gennaio 1992, che
+stabilisce le modalità di applicazione del regime d’importazione dai paesi
+terzi di cui al regolamento (CEE) n. 2092/91 del Consiglio, relativo al metodo di produzione biologico di prodotti agricoli e alla indicazione di tale
+metodo sui prodotti agricoli e sulle derrate alimentari (GU L 11 del
+17.1.1992, pag. 14), modificato da ultimo dal regolamento (CE) n. 1367/98
+della Commissione (GU L 185 del 30.6.1998, pag. 11).
+
+–
+
+Regolamento (CEE) n. 3457/92 della Commissione, del 30 novembre 1992,
+recante modalità di esecuzione concernenti il certificato di controllo previsto
+per le importazioni nella Comunità in provenienza dai paesi terzi dal regolamento (CEE) n. 2092/91 del Consiglio relativo al metodo di produzione
+biologico di prodotti agricoli e alla indicazione di tale metodo sui prodotti
+agricoli e sulle derrate alimentari (GU L 350 dell’1.12.1992, pag. 56).
+
+–
+
+Regolamento (CEE) n. 207/93 della Commissione, del 29 gennaio 1993, che
+definisce il contenuto dell’Allegato VI del regolamento (CEE) n. 2092/91
+relativo al metodo di produzione biologico di prodotti agricoli e all’indicazione di tale metodo sui prodotti agricoli e sulle derrate alimentari e recante
+le norme di attuazione delle disposizioni dell’articolo 5, paragrafo 4 di detto
+regolamento (GU L 25 del 2.2.1993, pag. 5), modificato da ultimo dal regolamento (CE) n. 345/97 della Commissione (GU L 58 del 27.2.1997,
+pag. 38).
+
+Disposizioni regolamentari applicabili in Svizzera
+Ordinanza del 22 settembre 1997 sull’agricoltura biologica e la designazione dei
+prodotti vegetali e delle derrate alimentari biologici (Ordinanza sull’agricoltura
+biologica), modificata da ultimo il 7 dicembre 1998 (RU 1999 399).
+Ordinanza del Dipartimento federale dell’economia del 22 settembre 1997 sull’agricoltura biologica, modificata da ultimo il 7 dicembre 1998 (RU 1999 292).
+
+Esclusione dal regime di equivalenza
+Prodotti svizzeri a base di componenti prodotte nel quadro della riconversione
+all’agricoltura biologica.
 
 262
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-
-Disposizioni applicabili in Svizzera
-Ordinanza del 22 settembre 199744 sull’agricoltura biologica e la designazione dei
-prodotti vegetali e delle derrate alimentari biologici (Ordinanza sull’agricoltura
-biologica), modificata da ultimo il 26 novembre 2003 (RO 2003 5347)
-Ordinanza del Dipartimento federale dell’economia del 22 settembre 199745
-sull’agricoltura biologica, modificata da ultimo il 26 novembre 2003 (RO 2003
-5357).
-Esclusione dal regime di equivalenza
-Prodotti svizzeri a base di ingredienti prodotti nel quadro della riconversione verso
-l’agricoltura biologica.
-Prodotti ottenuti dall’allevamento svizzero di caprini qualora gli animali beneficino
-della deroga prevista dall’articolo 39d dell’ordinanza (RS 910.18) sull’agricoltura
-biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente.
 Appendice 2
 
-Modalità d’applicazione
-Le norme di etichettatura della parte importatrice si applicano per quanto concerne
-l’etichettatura relativa al metodo di produzione biologico degli alimenti per animali.
-
-44
-45
-
-RS 910.18
-RS 910.181
+Modalità di applicazione
+nessuna
 
 263
 
@@ -19368,13 +19386,13 @@ l’appendice del presente Allegato.
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Appendice dell’allegato 1046
+Appendice dell’allegato 1043
 
 Organismi di controllo svizzeri autorizzati a rilasciare il certificato di
 controllo di cui all’articolo 3 dell’allegato 10:
 1.
 
-46
+43
 
 Qualiservice
 Kapellenstrasse 5
@@ -19453,7 +19471,7 @@ Obblighi multilaterali
 Il presente titolo non inficia in alcun modo i diritti e gli obblighi spettanti alle Parti
 in virtù dell’Accordo istitutivo dell’Organizzazione mondiale del commercio e dei
 relativi allegati, in particolare dell’Accordo sull’applicazione di misure sanitarie e
-fitosanitarie47 (SPS).
+fitosanitarie44 (SPS).
 Art. 9
 
 Campo d’applicazione
@@ -19472,7 +19490,7 @@ Definizioni
 
 Ai fini del presente titolo, si applicano le seguenti definizioni:
 
-47
+44
 
 a)
 
@@ -19777,7 +19795,7 @@ essere adito da una delle due Parti.
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Appendice 148
+Appendice 145
 
 Misure di lotta/notifica delle malattie
 I. Afta epizootica
@@ -19817,7 +19835,7 @@ l’articolo 8 (laboratorio di riferimento, registrazione, controllo e messa a
 disposizione di vaccino contro l’afta
 epizootica)
 
-48
+45
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
 del 9 dic. 2004 (RU 2006 675).
@@ -20503,7 +20521,7 @@ Svizzera nel sistema di notifica delle malattie degli animali previsto dalla dir
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Appendice 249
+Appendice 246
 
 Polizia sanitaria: scambi e immissione sul mercato
 I. Bovini e suini
@@ -20550,7 +20568,7 @@ B. Modalità di applicazione particolari
 l’Ufficio federale di veterinaria procederà al riconoscimento dei centri di raccolta
 definiti all’articolo 2 della direttiva 64/432/CEE. Ai fini dell’applicazione del presente allegato, in conformità con le disposizioni degli articoli 11, 12 e 13 della
 direttiva 64/432/CEE, la Svizzera istituisce l’elenco dei centri di raccolta riconosciuti, dei trasportatori e dei commercianti.
-49
+46
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
 del 9 dic. 2004 (RU 2006 675).
@@ -21365,7 +21383,7 @@ sanitari conformi ai modelli previsti dalla direttiva 92/65/CEE.
 
 Agricoltura
 
-Appendice 350
+Appendice 347
 
 Importazione di animali vivi e di taluni prodotti animali
 dai Paesi terzi
@@ -21400,7 +21418,7 @@ Direttiva 91/492/CEE del Consiglio, del 15 luglio 1991, che fissa le norme che
 disciplinano la produzione e l’immissione sul mercato di molluschi bivalvi vivi
 (GU L 268 del 24.9.1991, pag. 1), modificata da ultimo dal regolamento (CE)
 n. 806/2003 del Consiglio (GU L 122 del 16.5.2003, pag. 1).
-50
+47
 
 304
 
@@ -21464,7 +21482,7 @@ atto le misure progettate.
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Appendice 451
+Appendice 448
 
 Zootecnia, ivi compresa l’importazione da Paesi terzi
 I. Comunita europea – Legislazione
@@ -21501,7 +21519,7 @@ Direttiva 94/28/CE del Consiglio, del 23 giugno 1994, che fissa i principi relat
 alle condizioni zootecniche e genealogiche applicabili all’importazione di animali,
 sperma, ovuli ed embrioni provenienti da Paesi terzi e che modifica la direttiva
 
-51
+48
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
 del 9 dic. 2004 (RU 2006 675).
@@ -21531,7 +21549,7 @@ una delle parti.
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Appendice 552
+Appendice 549
 
 Controlli e canoni
 Capitolo 1
@@ -21571,7 +21589,7 @@ I controlli relativi agli scambi tra la Comunità europea e la Svizzera sono eff
 conformemente alle disposizioni della direttiva 90/425/CEE del Consiglio, del
 26 giugno 1990, relativa ai controlli veterinari e zootecnici applicabili negli scambi
 intracomunitari di taluni animali vivi e prodotti di origine animale, nella prospettiva
-52
+49
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del 9 dic. 2004 del Comitato
 (RU 2006 675).
@@ -22354,7 +22372,7 @@ Sì
 
 Equivalenza
 
-Appendice 653
+Appendice 650
 
 0.916.026.81
 
@@ -22380,7 +22398,7 @@ Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinari
 Sanità
 pubblica
 
-53
+50
 
 64/432/CEE
 92/46/CEE
@@ -22850,7 +22868,7 @@ misto veterinario un anno dopo l’entrata in vigore del presente Allegato.
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Appendice 1154
+Appendice 1151
 
 Punti di contatto
 Per la Comunità europea
@@ -22887,7 +22905,7 @@ Schwarzenburgstrasse 161
 CH-3097 Liebefeld-Berna
 Telefono: (41-31) 323 81 03
 Fax: (41-31) 323 82 27
-54
+51
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
 del 9 dic. 2004 (RU 2006 675).
@@ -23061,7 +23079,7 @@ Vegetali destinati all’impianto, escluse le sementi
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.55
+Prunus L.52
 1.2
 
 Parti di vegetali diverse dai frutti e dalle sementi, contenenti polline
@@ -23089,7 +23107,7 @@ Vegetali, esclusi frutti e sementi
 
 Vitis L.
 
-55
+52
 
 340
 
@@ -23957,9 +23975,9 @@ I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei
 presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo
 applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in
-conformità dell’articolo 100 dell’Accordo SEE56.
+conformità dell’articolo 100 dell’Accordo SEE53.
 
-56
+53
 
 356
 
