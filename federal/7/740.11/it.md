@@ -4,8 +4,8 @@ sr: "740.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/496"
 title: "Ordinanza del 1° novembre 2000 concernente i contingenti per i viaggi di veicoli da 40 tonnellate e di veicoli vuoti o con carichi leggeri (Ordinanza sui contingenti per i viaggi di veicoli)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20010101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente i contingenti per i viaggi di veicoli
 da 40 tonnellate e di veicoli vuoti o con carichi leggeri
 (Ordinanza sui contingenti per i viaggi di veicoli)
-del 1° novembre 2000 (Stato 17 luglio 2001)
+del 1° novembre 2000 (Stato 14 gennaio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 e 5 della legge dell’8 ottobre 19991 sul trasferimento del traffico
@@ -52,7 +52,9 @@ frontiera, senza carico o scarico di merci;
 
 b.
 
-trasporto d’esportazione e trasporto d’importazione: in entrambi i casi un viaggio di andata e ritorno con carico o scarico di merci sul territorio svizzero.
+trasporto d’esportazione e trasporto d’importazione: in entrambi i casi un viaggi
+
+o di andata e ritorno con carico o scarico di merci sul territorio svizzero.
 
 RU 2000 2870
 1
@@ -72,12 +74,17 @@ Numero e ripartizione dei contingenti per i veicoli immatricolati
 in Svizzera
 
 1 Il contingente di viaggi con veicoli da 40 t immatricolati in Svizzera ammonta a
+
 300 000 autorizzazioni per il 2001 e per il 2002; per il 2003 e il 2004, il contingente
 ammonta a 400 000 all’anno.
-2 Dal 2001 al 2004, il contingente per viaggi con veicoli vuoti o leggeri immatricolati in Svizzera ammonta a 22 000 autorizzazioni all’anno.
-3 La Confederazione e i Cantoni si ripartiscono a metà le autorizzazioni di cui al ca-
+2 Dal 2001 al 2004, il contingente per viaggi con veicoli vuoti o leggeri immatrico-
 
-poverso 1. La parte federale è rilasciata per operazioni di transito o trasporti d’esportazione e trasporti d’importazione, quella spettante ai Cantoni per trasporti interni.
+lati in Svizzera ammonta a 22 000 autorizzazioni all’anno.
+3 La Confederazione e i Cantoni si ripartiscono a metà le autorizzazioni previste nel
+
+capoverso 1 per gli anni 2001 e 2002; per ciascuno degli anni 2003 e 2004 alla
+Confederazione sono assegnate 150 000 autorizzazioni per il trasporto internazionale e ai Cantoni 250 000 autorizzazioni per il trasporto interno. La parte federale è
+utilizzata per le autorizzazioni concernenti i viaggi internazionali (transito, importazione, esportazione), quella spettante ai Cantoni per i trasporti interni.3
 4 Il rilascio delle autorizzazioni di cui al capoverso 2 è di esclusiva competenza della
 
 Confederazione.
@@ -91,9 +98,9 @@ Rilascio dell’autorizzazione
 1 L’Ufficio federale delle strade (Ufficio) rilascia alle imprese di trasporto di merci
 
 su strada l’autorizzazione per i viaggi di veicoli da 40 t.
-2 Le domande di autorizzazione devono essere indirizzate all’autorità preposta al
-rilascio e pervenirle almeno due giorni lavorativi prima dell’inizio del trasporto,
-mediante l’apposito modulo dell’Ufficio, debitamente compilato.
+2 Le domande di autorizzazione devono essere indirizzate all’autorità preposta al ri-
+
+lascio e pervenirle almeno due giorni lavorativi prima dell’inizio del trasporto, mediante l’apposito modulo dell’Ufficio, debitamente compilato.
 3 L’Ufficio può limitare il numero di autorizzazioni per mese al fine di assicurarne
 una ripartizione annua adeguata. Può altresì decidere la data a partire dalla quale
 possono essere richieste le autorizzazioni assegnate per ogni mese.
@@ -109,6 +116,16 @@ zione e un trasporto d’importazione.
 3 Al passaggio da un anno all’altro, le autorizzazioni assegnate l’anno precedente
 scadono al più tardi il 10 gennaio del nuovo anno.
 
+3
+
+2
+
+Nuovo testo giusta il n. I dell’O del 18 dic. 2002 (RU 2003 2).
+
+Contingenti per i viaggi di veicoli
+
+740.11
+
 Sezione 2: Autorizzazioni per i viaggi di veicoli vuoti o leggeri
 Art. 6
 
@@ -117,13 +134,7 @@ Rilascio dell’autorizzazione
 L’Ufficio rilascia alle imprese di trasporto di merci su strada le autorizzazioni per i
 viaggi di veicoli vuoti e con carichi leggeri il cui peso totale effettivo a carico non
 supera le 28 tonnellate.
-2
-
-Contingenti per i viaggi di veicoli
-
 Art. 7
-
-740.11
 
 Validità dell’autorizzazione
 
@@ -166,6 +177,12 @@ Validità della carta giornaliera
 Una carta giornaliera corrisponde a tre autorizzazioni e dà diritto a uno o più viaggi
 all’interno del territorio svizzero in un determinato giorno con un determinato veicolo.
 
+3
+
+740.11
+
+Trasporto combinato
+
 Capitolo 4: Tasse
 Sezione 1: Tasse sulle autorizzazioni per i viaggi di veicoli da 40 t
 Art. 11
@@ -175,12 +192,6 @@ Calcolo e importo della tassa
 1 La tassa è costituita dalla tassa sul traffico pesante commisurata alle prestazioni
 
 (TTPCP) calcolata in base al peso massimo di 34 t, e da una tassa media supplementare (TMS) fissa.
-3
-
-740.11
-
-Trasporto combinato
-
 2 La parte TTPCP della tassa è dovuta per l’insieme del tragitto sul territorio svizzero contemplato dall’autorizzazione o dalla carta giornaliera, in funzione dei chilometri percorsi.
 3 Per un’autorizzazione o una carta giornaliera, la TMS ammonta a:
 franchi
@@ -203,13 +214,13 @@ Art. 12
 Riscossione della tassa per i veicoli immatricolati all’estero
 
 1 La TMA deve essere riscossa in denaro contante al primo passaggio di frontiera.
-2 Alla parte TTPCP della tassa si applicano per analogia gli articoli 26-29 dell’ordinanza del 6 marzo 20003 sul traffico pesante (OTTP).
+2 Alla parte TTPCP della tassa si applicano per analogia gli articoli 26-29 dell’ordinanza del 6 marzo 20004 sul traffico pesante (OTTP).
 
 Art. 13
 
 Riscossione della tassa per i veicoli immatricolati in Svizzera
 
-1 Gli articoli 15-25 OTTP4 si applicano per analogia.
+1 Gli articoli 15-25 OTTP5 si applicano per analogia.
 2 L’autorità preposta al rilascio e i Cantoni emettono una fattura per la TMS secondo
 
 le prescrizioni dell’Ufficio e la inviano all’avente diritto assieme all’autorizzazione
@@ -217,6 +228,18 @@ o alla carta giornaliera. Per questa fattura, l’avente diritto può esigere da
 entro un termine di 30 giorni, una decisione soggetta a ricorso.
 3 L’importo della fattura dev’essere pagato entro un termine di 60 giorni a partire
 dalla data del rilascio dell’autorizzazione o della carta giornaliera.
+
+4
+5
+
+4
+
+RS 641.811
+RS 641.811
+
+Contingenti per i viaggi di veicoli
+
+740.11
 
 Sezione 2:
 Tasse sulle autorizzazioni per i viaggi di veicoli vuoti o con carichi leggeri
@@ -231,29 +254,15 @@ nel 2001
 nel 2002
 nel 2003
 nel 2004
-
-3
-4
-
-4
+Art. 15
 
 50.–
 60.–
 70.–
 80.–
-
-RS 641.811
-RS 641.811
-
-Contingenti per i viaggi di veicoli
-
-Art. 15
-
-740.11
-
 Riscossione della tassa per i veicoli immatricolati all’estero
 
-L’articolo 29 OTTP5 si applica per analogia, ove per il pagamento della tassa è accettato solamente il denaro contante.
+L’articolo 29 OTTP6 si applica per analogia, ove per il pagamento della tassa è accettato solamente il denaro contante.
 Art. 16
 
 Riscossione della tassa per i veicoli immatricolati in Svizzera
@@ -279,7 +288,17 @@ Esecuzione da parte dei Cantoni
 alla Confederazione o che leggi federali speciali non limitino la sovranità dei Cantoni.
 2 I Cantoni emanano le disposizioni di esecuzione necessarie in materia.
 
-Art. 186
+6
+
+RS 641.811
+
+5
+
+740.11
+
+Art. 187
+
+Trasporto combinato
 
 Esecuzione da parte della Confederazione
 
@@ -291,48 +310,28 @@ delle comunicazioni, il Dipartimento federale delle finanze disciplina in partic
 l’indennizzo dei Cantoni per la concessione delle autorizzazioni relative ai viaggi di
 veicoli.
 
-5
-6
-
-RS 641.811
-Nuovo testo giusta il n. I dell'O del 5 giu. 2001, in vigore dal 1° gen. 2001 (RU 2001
-1676).
-
-5
-
-740.11
-
-Trasporto combinato
-
 Sezione 2: Entrata in vigore
 Art. 19
 La presente ordinanza entra in vigore il 1° gennaio 2001 con effetto fino al 31 dicembre 2004.
 
+7
+
 6
+
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001, in vigore dal 1° gen. 2001 (RU 2001
+1676).
 
 740.11
 
 Contingenti per i viaggi di veicoli
 
-Allegato 1
+Allegato 18
 (art. 8 cpv. 1)
 
-Ripartizione tra i Cantoni delle corse di contingenti di 40 tonnellate
-per il traffico interno in funzione del parco veicoli pesanti a motore
-Parti in %
-2
-
-Anno 2001
-3
-
-Anno 2002
-4
-
-Anno 2003
-5
-
-Anno 2004
-6
+Ripartizione tra i Cantoni delle corse di contingenti di 40 t per il
+traffico interno in funzione del parco veicoli pesanti a motore
+(modificata soltanto per quanto concerne gli anni 2003/2004)
+Cantoni
 
 ZH
 BE
@@ -361,6 +360,32 @@ NE
 GE
 JU
 Confederazione
+(Totale effettivo)
+Totale teorico
+CH traffico interno
+CH traffico internazionale
+Totale contingenti CH
+8
+
+Parti in %
+
+2001
+
+2002
+
+2003
+
+2004
+
+arrotondate
+
+arrotondate
+
+arrotondate
+
+arrotondate
+
+arrotondate
 
 13,50
 11,72
@@ -425,8 +450,8 @@ Confederazione
 3 175
 813
 673
-10 10
-20 15
+1 010
+2 015
 4 829
 5 219
 3 132
@@ -446,86 +471,86 @@ Confederazione
 2 012
 2 805
 
-26 992
-23 443
-11 256
-1 034
-4 233
-1 084
-897
-1 347
-2 687
-6 439
-6 958
-4 176
-6 832
-2 615
-1 370
-500
-14 805
-7 660
-18 397
-7 439
-9 641
-14 153
-9 489
-3 534
-6 595
-2 683
-3 740
+33 740
+29 303
+14 070
+1 293
+5 291
+1 355
+1 121
+1 683
+3 358
+8 048
+8 698
+5 220
+8 540
+3 268
+1 713
+625
+18 507
+9 575
+22 997
+9 298
+12 052
+17 692
+11 860
+4 418
+8 245
+3 353
+4 675
 
-26 992
-23 443
-11 256
-1 034
-4 233
-1 084
-897
-1 347
-2 687
-6 439
-6 958
-4 176
-6 832
-2 615
-1 370
-500
-14 805
-7 660
-18 397
-7 439
-9 641
-14 153
-9 489
-3 534
-6 595
-2 683
-3 740
-
-Totale
-Confederazione
-Contingenti CH
+33 740
+29 303
+14 070
+1 293
+5 291
+1 355
+1 121
+1 683
+3 358
+8 048
+8 698
+5 220
+8 540
+3 268
+1 713
+625
+18 507
+9 575
+22 997
+9 298
+12 052
+17 692
+11 860
+4 418
+8 245
+3 353
+4 675
 
 100,00
 
+150 001
+150 001
+249 998
+249 998
+150 000
+150 000
+250 000
+250 000
+150 000
+150 000
+250 000
+250 000
+150 000
+150 000
 150 000
 150 000
 300 000
-
-150 000
-150 000
 300 000
-
-200 000
-200 000
+400 000
 400 000
 
-200 000
-200 000
-400 000
-
-Cantoni
-1
+Nuovo testo giusta l’O del 18 dic. 2002 (RU 2003 2).
 
 7
 

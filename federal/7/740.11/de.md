@@ -4,8 +4,8 @@ sr: "740.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/496"
 title: "Verordnung vom 1. November 2000 über die Kontingente für 40-Tonnen- sowie Leer- und Leichtfahrten (Fahrten-Kontingentsverordnung)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20010101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Kontingente für 40-Tonnen- sowie Leer- und
 Leichtfahrten
 (Fahrten-Kontingentsverordnung)
-vom 1. November 2000 (Stand am 17. Juli 2001)
+vom 1. November 2000 (Stand am 14. Januar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 und 5 des Verkehrsverlagerungsgesetzes vom
@@ -70,14 +70,17 @@ Kombinierter Verkehr
 Anzahl und Verteilung der Kontingente für in der Schweiz
 zugelassene Fahrzeuge
 
-1 Das Kontingent an 40-Tonnen-Fahrten mit in der Schweiz zugelassenen Fahrzeugen beträgt für die Jahre 2001 und 2002 je 300 000 Bewilligungen und für die
+1 Das Kontingent an 40-Tonnen-Fahrten mit in der Schweiz zugelassenen Fahr-
+
+zeugen beträgt für die Jahre 2001 und 2002 je 300 000 Bewilligungen und für die
 Jahre 2003 und 2004 je 400 000 Bewilligungen.
 2 Das Kontingent für Leer- oder Leichtfahrten mit in der Schweiz zugelassenen
 
 Fahrzeugen beträgt für die Jahre 2001 bis 2004 22 000 Bewilligungen pro Jahr.
-3 Der Bund und die Kantone teilen sich hälftig die in Absatz 1 festgelegten Bewilli-
+3 Der Bund und die Kantone teilen sich die in Absatz 1 festgelegten Bewilligungen
 
-gungen. Der Anteil des Bundes wird für Transit- sowie Ausfuhr- und Einfuhrtransporte, jener der Kantone für Binnentransporte verwendet.
+für die Jahre 2001 und 2002 hälftig, für die Jahre 2003 und 2004 wird eine Aufteilung von je 150 000 grenzüberschreitenden und 250 000 BinnentransportBewilligungen vorgenommen. Der Anteil des Bundes wird für Bewilligungen für
+grenzüberschreitende Fahrten (Transit, Import, Export), jener der Kantone für Binnentransporte verwendet.3
 4 Die Erteilung der Bewilligungen nach Absatz 2 ist allein Sache des Bundes.
 
 2. Kapitel: Bewilligungen des Bundes
@@ -110,19 +113,23 @@ Einfuhrtransport.
 
 testens am 10. Januar des Folgejahres ihre Gültigkeit.
 
+3
+
+2
+
+Fassung gemäss Ziff. I der V vom 18. Dez. 2002 (AS 2003 23).
+
+Fahrten-Kontingentsverordnung
+
+740.11
+
 2. Abschnitt: Bewilligung für Leer- und Leichtfahrten
 Art. 6
 
 Erteilung der Bewilligung
 
 Das Bundesamt erteilt die Bewilligungen für Leer- und Leichtfahrten mit Fahrzeugen, deren Betriebsgewicht 28 Tonnen nicht übersteigt, an Strassentransportunternehmungen im Güterverkehr.
-2
-
-Fahrten-Kontingentsverordnung
-
 Art. 7
-
-740.11
 
 Gültigkeit der Bewilligung
 
@@ -171,7 +178,6 @@ Gültigkeit der Tageskarte
 Eine Tageskarte entspricht drei Bewilligungen und berechtigt zu einer oder
 mehreren innerhalb des Schweizer Territoriums an einem bestimmten Tag mit einem
 bestimmten Fahrzeug durchgeführten Fahrten.
-
 3
 
 740.11
@@ -216,12 +222,12 @@ Erhebung der Abgabe für im Ausland zugelassene Fahrzeuge
 1 Die DZA ist bei der ersten Zolldurchfahrt in bar zu entrichten.
 2 Für den LSVA-Teil der Abgabe gelten die Artikel 26–29 der Schwerverkehrsab-
 
-gabeverordnung vom 6. März 20003 (SVAV) sinngemäss.
+gabeverordnung vom 6. März 20004 (SVAV) sinngemäss.
 Art. 13
 
 Erhebung der Abgabe für in der Schweiz zugelassene Fahrzeuge
 
-1 Die Artikel 15–25 SVAV4 finden sinngemäss Anwendung.
+1 Die Artikel 15–25 SVAV5 finden sinngemäss Anwendung.
 2 Die Ausgabestelle des Bundes und die Kantone erstellen für die DZA gemäss den
 
 Vorgaben des Bundesamtes eine Rechnung, welche gleichzeitig mit der Bewilligung
@@ -229,10 +235,11 @@ oder Tageskarte dem Anspruchsberechtigten zugestellt wird. Für diese Rechnung
 kann der Anspruchsberechtigte vom Bundesamt innerhalb einer Frist von 30 Tagen
 eine anfechtbare Verfügung verlangen.
 3 Der Rechnungsbetrag ist innerhalb von 60 Tagen seit Ausstellen der Bewilligung
+
 oder Tageskarte zahlbar.
 
 3
-4
+5
 
 4
 
@@ -263,7 +270,7 @@ Art. 15
 80.–
 Erhebung der Abgabe für im Ausland zugelassene Fahrzeuge
 
-Artikel 29 SVAV5 findet sinngemäss Anwendung, wobei für die Bezahlung der Abgabe nur Bargeld angenommen wird.
+Artikel 29 SVAV6 findet sinngemäss Anwendung, wobei für die Bezahlung der Abgabe nur Bargeld angenommen wird.
 Art. 16
 
 Erhebung der Abgabe für in der Schweiz zugelassene Fahrzeuge
@@ -274,6 +281,7 @@ Bewilligung dem Anspruchsberechtigten zugestellt wird. Für diese Rechnung kann
 der Anspruchsberechtigte vom Bundesamt innerhalb einer Frist von 30 Tagen eine
 anfechtbare Verfügung verlangen.
 2 Der Rechnungsbetrag ist innerhalb von 60 Tagen seit Ausstellen der Bewilligung
+
 zahlbar.
 3 Für nicht verwendete Bewilligungen erfolgt keine Rückerstattung der Abgabe.
 4 Der Anspruchsberechtigte kann eine pauschale Rückerstattung der LSVA für den
@@ -294,7 +302,7 @@ zugewiesen oder die kantonale Vollzugshoheit durch spezielle Bundesgesetze besch
 
 Die Kantone erlassen die in ihrem Bereich notwendigen Ausführungsbestimmungen.
 
-5
+6
 
 SR 641.811
 
@@ -302,7 +310,7 @@ SR 641.811
 
 740.11
 
-Art. 186
+Art. 187
 
 Kombinierter Verkehr
 
@@ -315,43 +323,22 @@ Art. 19
 Diese Verordnung tritt am 1. Januar 2001 in Kraft und gilt bis zum 31. Dezember
 2004.
 
-6
+7
 
 6
 
-Fassung gemäss Ziff. I der V vom 5. Juni 2001, in Kraft seit 1. Jan. 2001 (AS 2001
-1676).
+Fassung gemäss Ziff. I der V vom 5. Juni 2001, in Kraft seit 1. Jan. 2001
+(AS 2001 1676).
 
 740.11
 
 Fahrten-Kontingentsverordnung
 
-Anhang 1
+Anhang8
 (Art. 8 Abs. 1)
-Verteilung der Kontingentsfahrten mit 40 t für den Binnenverkehr
-auf die Kantone nach dem Bestand schwerer Motorfahrzeuge
+
+Verteilung der Kontingentsfahrten mit 40 t für den Binnenverkehr auf die Kantone nach dem Bestand schwerer Fahrzeuge
 Kantone
-1
-
-Anteil
-In %
-2
-
-Jahr
-2001
-3
-
-Jahr
-2002
-4
-
-Jahr
-2003
-5
-
-Jahr
-2004
-6
 
 ZH
 BE
@@ -380,6 +367,33 @@ NE
 GE
 JU
 Bund
+(Total effektiv)
+Total Soll
+CH Binnen
+CH grenzüberschreitend
+Total CH-Kontingente
+
+8
+
+Anteil %
+
+2001
+
+2002
+
+2003
+
+2004
+
+gerundet
+
+gerundet
+
+gerundet
+
+gerundet
+
+gerundet
 
 13,50
 11,72
@@ -444,8 +458,8 @@ Bund
 3 175
 813
 673
-10 10
-20 15
+1 010
+2 015
 4 829
 5 219
 3 132
@@ -465,83 +479,89 @@ Bund
 2 012
 2 805
 
-26 992
-23 443
-11 256
-1 034
-4 233
-1 084
-897
-1 347
-2 687
-6 439
-6 958
-4 176
-6 832
-2 615
-1 370
-500
-14 805
-7 660
-18 397
-7 439
-9 641
-14 153
-9 489
-3 534
-6 595
-2 683
-3 740
+33 740
+29 303
+14 070
+1 293
+5 291
+1 355
+1 121
+1 683
+3 358
+8 048
+8 698
+5 220
+8 540
+3 268
+1 713
+625
+18 507
+9 575
+22 997
+9 298
+12 052
+17 692
+11 860
+4 418
+8 245
+3 353
+4 675
 
-26 992
-23 443
-11 256
-1 034
-4 233
-1 084
-897
-1 347
-2 687
-6 439
-6 958
-4 176
-6 832
-2 615
-1 370
-500
-14 805
-7 660
-18 397
-7 439
-9 641
-14 153
-9 489
-3 534
-6 595
-2 683
-3 740
+33 740
+29 303
+14 070
+1 293
+5 291
+1 355
+1 121
+1 683
+3 358
+8 048
+8 698
+5 220
+8 540
+3 268
+1 713
+625
+18 507
+9 575
+22 997
+9 298
+12 052
+17 692
+11 860
+4 418
+8 245
+3 353
+4 675
 
-Total
-Bund
-CH-Kontingente
+150 001
+150 000
+150 000
+150 000
+300 000
+
+150 001
+150 000
+150 000
+150 000
+300 000
+
+249 998
+250 000
+250 000
+150 000
+400 000
+
+249 998
+250 000
+250 000
+150 000
+400 000
 
 100,00
 
-150 000
-150 000
-300 000
-
-150 000
-150 000
-300 000
-
-200 000
-200 000
-400 000
-
-200 000
-200 000
-400 000
+Fassung gemäss V vom 18. Dez. 2002 (AS 2003 23).
 
 7
 
