@@ -4,8 +4,8 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/164"
 title: "Règlement interne du Conseil des écoles polytechniques fédérales du 25 janvier 2001 (Règlement interne du Conseil des EPF)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du Conseil des écoles polytechniques fédérales
 414.110.2
 
 (Règlement interne du Conseil des EPF)
-du 25 janvier 2001 (Etat le 5 février 2002)
+du 25 janvier 2001 (Etat le 17 décembre 2002)
 
 Le Conseil des EPF,
 vu l’art. 25, al. 1, let. i, de la loi du 4 octobre 1991 sur les EPF1,
@@ -118,6 +118,12 @@ Les présidents des EPF, les directeurs des établissements de recherche et les 
 
 Les autres participants aux séances ont voix consultative.
 
+Art. 4a2
+
+Quorum
+
+Le Conseil des EPF délibère valablement lorsque au moins cinq de ses membres
+sont présents.
 Art. 5
 
 Ordre du jour
@@ -138,27 +144,33 @@ Chaque séance fait l’objet d’un procès-verbal comprenant le résumé des i
 Les membres du Conseil des EPF, les présidents des EPF et les directeurs des établissements de recherche reçoivent l’intégralité du procès-verbal. Les représentants
 des Assemblées d’école reçoivent la partie du procès-verbal relative aux affaires
 traitées en leur présence (séance avec personnes invitées).
+
+2
+
+2
+
+Introduit par le ch. I de l’O du Conseil des EPF du 14 nov. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 4000).
+
+Règlement interne du Conseil des EPF
+
+414.110.2
+
 5
 
 Pour chaque affaire, les décisions sont prises sur la base d’une proposition motivée
 par écrit et d’un projet écrit de dispositif de décision qui contient également des informations sur les mesures d’exécution.
 6
+
 Le Conseil des EPF prend ses décisions à la majorité simple des voix exprimées.
 En cas de parité, la voix du président est déterminante.
 
-2
-
-Règlement interne du Conseil des EPF
-
 Chapitre 2
-
-414.110.2
 
 Décisions par voie de circulation
 
 Art. 6
 1
-
 En cas d’urgence, le président peut, exceptionnellement, demander une décision
 par voie de circulation. Font exception les affaires relatives à la législation, à la justice et à la planification.
 2
@@ -206,22 +218,16 @@ décide des modifications du budget pour autant que les directions des établiss
 d.
 
 transfère aux EPF et établissements de recherche des crédits inscrits au budget courant du Conseil des EPF;
-
-e.2 est responsable de la naissance, de la modification et de la résiliation des
-rapports de travail des employés du Conseil des EPF ainsi que de toutes les
-décisions qui en découlent; il peut déléguer cette compétence à son vice-président;
-2
-
-Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 15 nov. 2001, en vigueur
-depuis le 1er janv. 2002 (RO 2002 205).
-
 3
 
 414.110.2
 
-f.
-
 Haute école
+
+e.3 est responsable de la naissance, de la modification et de la résiliation des
+rapports de travail des employés du Conseil des EPF ainsi que de toutes les
+décisions qui en découlent; il peut déléguer cette compétence à son vice-président;
+f.
 
 décide de toutes les affaires qui, selon la loi et l’ordonnance, ne relèvent pas
 d’un autre organe.
@@ -241,7 +247,7 @@ gère les affaires opérationnelles qui incombent au Conseil des EPF;
 
 b.
 
-engage les états-majors du Conseil des EPF;
+...4
 
 c.
 
@@ -257,6 +263,23 @@ e.
 
 assiste le président dans l’exécution de ses tâches.
 
+Art. 9a5
+
+Secrétaire général
+
+Le secrétaire général:
+a.
+
+dirige le secrétariat général;
+
+b.
+
+engage les états-majors du Conseil des EPF;
+
+c.
+
+remplace le délégué.
+
 Chapitre 5
 
 Conférence présidentielle
@@ -270,7 +293,23 @@ Constitution et organisation
 Participent à la Conférence présidentielle les présidents des EPF, les directeurs des
 établissements de recherche, le président, le délégué et le secrétaire général du Conseil des EPF, ainsi que la personne qui tient le procès-verbal. Les participants peuvent, lors des conférences, se faire accompagner par des collaborateurs et des experts. Les présidents des EPF et les directeurs des établissements de recherche peuvent également, en cas d’empêchement, se faire représenter par un membre de leur
 direction.
+3
+4
+5
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 15 nov. 2001, en vigueur
+depuis le 1er janv. 2002 (RO 2002 205).
+Abrogée par le ch. I de l'O du Conseil des EPF du 14 nov. 2002 (RO 2002 4000).
+Introduit par le ch. I de l'O du Conseil des EPF du 14 nov. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 4000).
+
+Règlement interne du Conseil des EPF
+
 2
+
+414.110.2
 
 La Conférence présidentielle est dirigée par le délégué du Conseil des EPF.
 
@@ -300,14 +339,7 @@ moins avant chaque séance du Conseil des EPF.
 Des séances extraordinaires peuvent être convoquées soit par le président ou le
 délégué du Conseil des EPF, soit sur proposition d’un président d’une EPF ou d’un
 directeur d’un établissement de recherche.
-
-4
-
-Règlement interne du Conseil des EPF
-
 Art. 13
-
-414.110.2
 
 Autres réunions
 
@@ -353,7 +385,13 @@ Les consultations prévues par la loi auprès des membres des établissements de
 Les documents mis en consultation contiennent, s’il s’agit de décisions à prendre,
 au moins les projets de proposition motivée et un dispositif de décision.
 
+5
+
+414.110.2
+
 Chapitre 7
+
+Haute école
 
 Information
 
@@ -370,12 +408,6 @@ séances peuvent être divulguées.
 
 A la fin de chaque séance, le Conseil des EPF décide d’informer ou non les médias. Dans l’affirmative, il définit la teneur de l’information.
 
-5
-
-414.110.2
-
-Haute école
-
 Chapitre 8
 
 Dispositions finales
@@ -384,14 +416,14 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-Le règlement interne du Conseil des EPF du 26 janvier 19943 est abrogé.
+Le règlement interne du Conseil des EPF du 26 janvier 19946 est abrogé.
 Art. 18
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er février 2001.
 
-3
+6
 
 6
 
