@@ -1,0 +1,49 @@
+---
+jurisdiction: "NE"
+number: "414.182"
+title: "Arrêté concernant la formation professionnelle dans l'industrie laitière"
+lang: "fr"
+version: "1958-07-01"
+source: "https://www.lexfind.ch/tolv/62949/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11967"
+format: "pdf"
+---
+
+414.182
+1er
+juillet
+1958
+
+Arrêté
+concernant la formation professionnelle
+dans l'industrie laitière
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi fédérale sur l'agriculture, du 3 octobre 19511);
+vu l'ordonnance fédérale sur la formation professionnelle et la recherche
+agricoles, du 29 mars 19552);
+vu la requête de la Société suisse d'industrie laitière demandant d'être chargée
+comme jusqu'ici de l'application, dans le canton, des mesures relatives à la
+formation professionnelle dans l'industrie laitière, du 19 mai 1958;
+vu l'arrêté concernant la formation professionnelle et la recherche agricoles, du
+24 janvier 19583);
+sur la proposition du conseiller d'Etat, chef du département de l'Agriculture,
+arrête:
+
+Article unique 1La Société suisse d'industrie laitière est chargée d'exécuter,
+dans le canton, d'entente avec le département de l'Agriculture et la Société
+neuchâteloise des acheteurs de lait, les mesures prévues par les dispositions
+légales concernant la formation professionnelle dans l'industrie laitière.
+2
+
+Le présent arrêté sera inséré au Recueil de la législation neuchâteloise.
+
+RLN II 732
+1)
+RS 910.1
+2)
+Actuellement OCF du 25 juin 1975 (RS 915.1)
+3)
+RLN II 695; abrogé par R du 17 décembre 1997 (RSN 910.10)
+
+1
