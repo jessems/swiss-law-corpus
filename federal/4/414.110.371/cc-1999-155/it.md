@@ -4,19 +4,19 @@ sr: "414.110.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/155"
 title: "Ordinanza del Consiglio dei PF del 14 maggio 1998 sull'organizzazione del Politecnico federale di Zurigo (Ordinanza sull'organizzazione del PFZ)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.110.371
-Ordinanza
+Ordinanza del Consiglio dei PF
 sull’organizzazione del Politecnico federale di Zurigo
-(Ordinanza sull’organizzazione del PFZ)
-del 14 maggio 1998 (Stato 7 agosto 2001)
+(Ordinanza sull’organizzazione del PFZ)1
+del 14 maggio 1998 (Stato 11 febbraio 2003)
 
 Il Consiglio dei Politecnici federali,
-visto l’articolo 6 capoverso 2 lettera a dell’ordinanza del 13 gennaio 19931
+visto l’articolo 6 capoverso 2 lettera a dell’ordinanza del 13 gennaio 19932
 sul settore dei PF,
 ordina:
 
@@ -62,9 +62,11 @@ il vicepresidente della pianificazione e della logistica.
 2 Il rettore è proposto al Consiglio dei PF dai professori nominati ed è scelto tra i
 
 professori ordinari.
-
 RU 1999 1178
 1
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 14 nov. 2002, in vigore dal
+1° gen. 2003 (RU 2002 4001).
+2
 [RU 1993 821, 1997 2495, 1999 704 n. I 10 1167 all. n. 3]. Vedi ora l’O del 6 dic. 1999
 (RS 414.110.3)
 
@@ -108,7 +110,7 @@ e.
 
 nomina i vicerettori e i delegati su proposta del membro della direzione previsto come loro superiore;
 
-f.2
+f.3
 
 prende le decisioni che competono al datore di lavoro per il personale del
 PFZ.
@@ -131,7 +133,7 @@ Qualora istituisca una commissione di valutazione, questa comprende, di regola, 
 straordinari a professori ordinari.
 5 Gli altri membri della direzione della scuola gli sono subordinati.
 
-2
+3
 
 2
 
@@ -212,7 +214,7 @@ Scuola universitaria
 
 2 Il dipartimento costituisce l’unità organizzativa che riunisce i membri della scuola
 che operano in un determinato settore scientifico ai sensi degli articoli 2–6 nonché 8
-dell’ordinanza del 13 gennaio 19933 sul settore dei PF e assicura l’insegnamento, la
+dell’ordinanza del 13 gennaio 19934 sul settore dei PF e assicura l’insegnamento, la
 ricerca e i servizi nel settore interessato.
 3 Esso è responsabile in particolare degli studi di diploma e dei cicli di studi post
 lauream e gestisce l’insegnamento nel suo settore di specializzazione nell’ambito
@@ -236,7 +238,7 @@ c.
 
 Dipartimento di ingegneria meccanica e dei processi;
 
-d.4 Dipartimento di tecnologia dell'informazione e di elettrotecnica;
+d.5 Dipartimento di tecnologia dell’informazione e di elettrotecnica;
 e.
 
 Dipartimento di informatica;
@@ -257,9 +259,9 @@ i.
 
 Dipartimento di fisica;
 
-j.
+j.6
 
-Dipartimento di chimica;
+Dipartimento di chimica e di scienze biologiche applicate;
 
 k.
 
@@ -267,10 +269,17 @@ Dipartimento di biologia;
 
 l.
 
-Dipartimento di scienze biologiche applicate;
+... 7
 
 m. Dipartimento di scienze terrestri;
 n.
+
+4
+5
+6
+7
+
+4
 
 Dipartimento di scienze naturali dell’ambiente;
 
@@ -286,27 +295,25 @@ q.
 
 Dipartimento di scienze umane, sociali e politiche.
 
+RS 414.131
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 12 lug. 2001, in vigore dal 1°
+ott. 2001 (RU 2001 2447).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 23 gen. 2003 (RU 2003 275).
+Abrogata dal n. I dell’O del Consiglio dei PF del 23 gen. 2003 (RU 2003 275).
+
+Organizzazione del PFZ
+
 Art. 13
+
+414.110.371
 
 Membri
 
 1 Un dipartimento comprende:
 
 a.
-3
-4
-
-4
 
 i professori che gli sono attribuiti;
-
-RS 414.131
-Nuovo testo giusta il n. I dell'O del 12 lug. 2001, in vigore dal 1° ott. 2001 (RU 2001
-2447).
-
-Organizzazione del PFZ
-
-414.110.371
 
 b.
 
@@ -331,7 +338,7 @@ Organizzazione
 
 Il dipartimento è diretto da un organo composto di rappresentanti dei quattro gruppi
 che fanno parte dei PF conformemente all’articolo 13 capoverso 1 della legge del
-4 ottobre 19915 sui PF:
+4 ottobre 19918 sui PF:
 a.
 
 in linea di massima, tutti i professori appartenenti al dipartimento come pure
@@ -363,14 +370,8 @@ capoverso 3. Essi autorizzano il loro titolare a portare il titolo che gli è st
 2 I titolari di un diploma che comprende il termine di «ingegnere» sono autorizzati a
 
 portare il titolo abbreviato «ing. dipl. PF».
-3 Se il diplomato ha seguito un indirizzo particolare, questo può essere aggiunto nel
 
-diploma. La direzione disciplina i particolari.
-4 I diplomi sono rilasciati a nome del PFZ. Il rettore e il capo del dipartimento fir-
-
-mano i relativi documenti.
-
-5
+8
 
 RS 414.110
 
@@ -378,9 +379,15 @@ RS 414.110
 
 414.110.371
 
-Art. 17
-
 Scuola universitaria
+
+3 Se il diplomato ha seguito un indirizzo particolare, questo può essere aggiunto nel
+
+diploma. La direzione disciplina i particolari.
+4 I diplomi sono rilasciati a nome del PFZ. Il rettore e il capo del dipartimento fir-
+
+mano i relativi documenti.
+Art. 17
 
 Elenco dei diplomi
 
@@ -439,17 +446,14 @@ Disciplina speciale per gli studenti di farmacia
 
 1 Gli studenti svizzeri devono superare gli esami conformemente all’ordinanza gene-
 
-rale del 19 novembre 19806 sugli esami federali per le professioni mediche e
-all’ordinanza del 16 aprile 19807 concernente gli esami dei farmacisti. Essi ottengono il diploma federale di farmacista.
+rale del 19 novembre 19809 sugli esami federali per le professioni mediche e
+all’ordinanza del 16 aprile 198010 concernente gli esami dei farmacisti. Essi ottengono il diploma federale di farmacista.
 2 Il capoverso 1 si applica anche agli studenti stranieri che adempiono le condizioni
 di cui all’articolo 16 dell’ordinanza generale sugli esami federali per le professioni
 mediche.
 3 Gli altri studenti stranieri devono superare gli esami secondo il regolamento speciale della direzione della scuola per gli studi di farmacia. Essi ottengono il diploma
-PF di farmacia, che non conferisce al titolare il diritto di dirigere una farmacia sul
-territorio svizzero.
-
-6
-7
+9
+10
 
 6
 
@@ -460,6 +464,8 @@ RS 811.112.5
 
 Organizzazione del PFZ
 
+PF di farmacia, che non conferisce al titolare il diritto di dirigere una farmacia sul
+territorio svizzero.
 Art. 19
 
 Disciplina speciale per i candidati al diploma di ufficiale istruttore o
@@ -471,21 +477,9 @@ Art. 20
 
 Dottorati
 
-1 Il PFZ conferisce i seguenti diplomi di dottore che autorizzano il loro titolare a
+1 Il PF di Zurigo conferisce il diploma di «dottore in scienze» (dr. sc. ETH Zurigo),
 
-portare il titolo conferito:
-a.
-
-dottore in scienze tecniche (dr. sc. tecn);
-
-b.
-
-dottore in scienze naturali (dr. sc. nat);
-
-c.
-
-dottore in matematica (dr. sc. mat).
-
+che autorizza il titolare a portare il titolo conferito.11
 2 I dottorati sono rilasciati a nome del PFZ. Il rettore e il capo del dipartimento fir-
 
 mano i relativi documenti.
@@ -534,6 +528,11 @@ dipl. DPL PFZ Tecnica dell’informazione
 dipl. DPL PFZ Fisica medica
 dipl. DPL PFZ Pianificazione del territorio
 
+11
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 14 nov. 2002, in vigore dal
+1° gen. 2003 (RU 2002 4001).
+
 7
 
 414.110.371
@@ -554,7 +553,7 @@ delle agglomerazioni e protezione delle acque
 
 Art. 23
 
-dipl. DPL PFZ Architettura8
+dipl. DPL PFZ Architettura12
 
 Certificati didattici
 
@@ -568,9 +567,9 @@ Art. 24
 
 Diritto previgente: abrogazione
 
-1 L’ordinanza del 14 settembre 19949 sull’organizzazione del PFZ è abrogata con ri-
+1 L’ordinanza del 14 settembre 199413 sull’organizzazione del PFZ è abrogata con
 
-serva del capoverso 2 per il 1° ottobre 1998.
+riserva del capoverso 2 per il 1° ottobre 1998.
 2 Per il 1° ottobre 1999 sono abrogati: gli articoli 2 capoverso 1, 4 capoverso 2 let-
 
 tera c, 5 capoversi 2 lettera d e 3, 6 capoverso 5, 7 capoversi 2 lettera b e 4, 10 capoverso 1, la sezione 3 (art. 11–14), gli articoli 15 capoverso 4, 19 capoverso 2, 20 capoversi 2 secondo periodo e 4, 21 capoverso 2 come pure 22-25.
@@ -582,9 +581,15 @@ Entrata in vigore
 2 Gli articoli 2 capoverso 1, 4 capoversi 2 lettera d e 4, 5 capoverso 2, 6 capoverso 2,
 7 capoverso 2, 9–14, 16 capoverso 4, 20 capoverso 2, 21 capoversi 3 secondo periodo e 4 come pure 23 capoverso 1 entrano in vigore il 1° ottobre 1999.
 
-8
+Disposizione finale della modifica del 14 novembre 200214
+Le persone ammesse al dottorato presso il PF di Zurigo prima del 1° gennaio 2003
+devono dichiarare, al momento di iscriversi all’esame di dottorato, se desiderano che
+venga loro conferito un titolo designato in base al vecchio o al nuovo diritto.
 
-9
+12
+
+13
+14
 
 8
 
@@ -592,3 +597,4 @@ Introdotta dal n° I dell’O del Consiglio dei PF dell’8 lug. 1999, in vigore
 (RU 1999 2473). Vale per gli studenti che iniziano gli studi post lauream dopo il
 1° ott. 1999 (n° II di detta modifica).
 [RU 1994 2069 2623]
+RU 2002 4001

@@ -4,23 +4,21 @@ sr: "414.110.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/155"
 title: "Verordnung des ETH-Rates vom 14. Mai 1998 über die Organisation der Eidgenössischen Technischen Hochschule Zürich (Organisationsverordnung ETHZ)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Organisation der Eidgenössischen
-Technischen Hochschule Zürich
-
 414.110.371
-
-(Organisationsverordnung ETHZ)
-vom 14. Mai 1998 (Stand am 16. Oktober 2001)
+Verordnung des ETH-Rates
+über die Organisation der Eidgenössischen Technischen
+Hochschule Zürich
+(Organisationsverordnung ETHZ)1
+vom 14. Mai 1998 (Stand am 11. Februar 2003)
 
 Der Rat der Eidgenössischen Technischen Hochschulen,
 gestützt auf Artikel 6 Absatz 2 Buchstabe a der Verordnung ETH-Bereich vom
-13. Januar 19931,
+13. Januar 19932,
 verordnet:
 
 1. Abschnitt: Allgemeines
@@ -58,12 +56,11 @@ c.
 
 dem Vizepräsidenten oder der Vizepräsidentin für Forschung und Wirtschaftsbeziehungen;
 
-d.
-
-dem Vizepräsidenten oder der Vizepräsidentin für Planung und Logistik.
-
 AS 1999 1178
 1
+Fassung gemäss Ziff. I der V des ETH-Rates vom 14. Nov. 2002, in Kraft seit
+1. Jan. 2003 (AS 2002 4001).
+2
 [AS 1993 820, 1997 2495, 1999 704 Ziff. II 10 1167 Anhang Ziff. 3]. Siehe heute die V
 vom 6. Dez. 1999 (SR 414.110.3).
 
@@ -71,9 +68,15 @@ vom 6. Dez. 1999 (SR 414.110.3).
 
 414.110.371
 
+d.
+
 Hochschule
 
-2 Der Rektor oder die Rektorin wird dem ETH-Rat von den Professoren und Professorinnen aus dem Kreis der ordentlichen Professoren und Professorinnen zur Wahl
+dem Vizepräsidenten oder der Vizepräsidentin für Planung und Logistik.
+
+2 Der Rektor oder die Rektorin wird dem ETH-Rat von den Professoren und Profes-
+
+sorinnen aus dem Kreis der ordentlichen Professoren und Professorinnen zur Wahl
 beantragt.
 3 Die Stellvertretung des Präsidenten oder der Präsidentin übernimmt der Rektor
 
@@ -109,7 +112,7 @@ e.
 wählt die Prorektoren und Prorektorinnen und die Delegierten auf Antrag
 des vorgesetzten Schulleitungsmitgliedes;
 
-f.2
+f.3
 
 trifft die Arbeitgeberentscheide für das Personal der ETHZ.
 
@@ -130,7 +133,7 @@ verantwortlich. Er oder sie führt den Vorsitz in der Schulleitung und koordinie
 3 Er oder sie bereitet die erstmalige Wahl von Professoren und Professorinnen vor
 und stattet diese mit entsprechenden Mitteln aus. Wird eine Wahlvorbereitungskommission eingesetzt, so gehören ihr in der Regel auch Assistierende und Studierende des betroffenen Departementes an.
 
-2
+3
 
 2
 
@@ -216,11 +219,12 @@ Begriff und Aufgaben
 
 stitute oder Laboratorien, Professuren und departementseigene Einrichtungen.
 2 Das Departement bildet die organisatorische Zusammenfassung der in einem bestimmten Wissenschaftsbereich tätigen Hochschulangehörigen nach den Art. 2–6
-sowie 8 der ETH-Verordnung vom 13. Januar 19933 und stellt den Unterricht, die
+sowie 8 der ETH-Verordnung vom 13. Januar 19934 und stellt den Unterricht, die
 Forschung und die Dienstleistung im entsprechenden Bereich sicher.
 3 Es
 
-trägt insbesondere die Verantwortung für seine Diplom- und Nachdiplomstudiengänge und betreut den Unterricht in seinem Fachgebiet für die übrigen Diplom- und Nachdiplomstudiengänge der ETHZ in Absprache mit den verantwortlichen Departementen.
+trägt insbesondere die Verantwortung für seine Diplom- und Nachdiplomstudiengänge und betreut den Unterricht in seinem Fachgebiet für die übrigen
+Diplom- und Nachdiplomstudiengänge der ETHZ in Absprache mit den verantwortlichen Departementen.
 
 4 Es arbeitet im Rahmen der multidisziplinären Lehr- und Forschungstätigkeit mit
 
@@ -242,10 +246,12 @@ c.
 
 Departement Maschinenbau und Verfahrenstechnik;
 
-d.4 Departement Informationstechnologie und Elektrotechnik;
+d.5 Departement Informationstechnologie und Elektrotechnik;
 
-3
 4
+5
+6
+7
 
 4
 
@@ -253,9 +259,9 @@ e.
 
 Departement Informatik;
 
-f.
+f.6
 
-Departement Werkstoffe;
+Departement Materialwissenschaft;
 
 g.
 
@@ -269,24 +275,27 @@ i.
 
 Departement Physik;
 
-j.
+j.7
 
-Departement Chemie;
+Departement Chemie und Angewandte Biowissenschaften;
 
 k.
 
 Departement Biologie;
 
-l.
-
-Departement Angewandte Biowissenschaften;
 SR 414.131
 Fassung gemäss Ziff. I der V des ETH-Rates vom 12. Juli 2001, in Kraft seit 1. Okt. 2001
 (AS 2001 2447).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. Jan. 2003 (AS 2003 275).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 23. Jan. 2003 (AS 2003 275).
 
 Organisationsverordnung ETHZ
 
 414.110.371
+
+...8
+
+l.
 
 m. Departement Erdwissenschaften;
 n.
@@ -337,8 +346,12 @@ Art. 14
 Organisation
 
 Das Departement wird von einem Organ geleitet, das sich wie folgt aus Angehörigen
-der vier Hochschulgruppen (Art. 13 Abs. 1 des ETH-Gesetzes vom 4. Okt. 19915)
+der vier Hochschulgruppen (Art. 13 Abs. 1 des ETH-Gesetzes vom 4. Okt. 19919)
 zusammensetzt:
+
+8
+9
+
 a.
 
 in der Regel allen dem Departement angehörenden Professoren undProfessorinnen sowie einer Vertretung der weiteren Dozenten und Dozentinnen des
@@ -352,23 +365,22 @@ Vertretungen:
 3. der administrativen und technischen Mitarbeiter und Mitarbeiterinnen
 des Departementes.
 
-Art. 15
-
-Unterrichts- und Forschungseinrichtungen ausserhalb
-der Departemente
-
-Zur ETHZ gehören das Collegium Helveticum und das Centro Svizzero di Calcolo
-Scientifico in Manno.
-
-5
-
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 23. Jan. 2003 (AS 2003 275).
 SR 414.110
 
 5
 
 414.110.371
 
+Art. 15
+
 Hochschule
+
+Unterrichts- und Forschungseinrichtungen ausserhalb
+der Departemente
+
+Zur ETHZ gehören das Collegium Helveticum und das Centro Svizzero di Calcolo
+Scientifico in Manno.
 
 4. Abschnitt: Diplome und weitere Beurkundungen
 Art. 16
@@ -413,13 +425,6 @@ Mathematiker oder Mathematikerin
 Naturwissenschafter oder Naturwissenschafterin
 Pharmazeut oder Pharmazeutin
 Physiker oder Physikerin
-Rechnergestützte Wissenschaften, Diplomierter
-oder Diplomierte in
-Umweltingenieur oder Umweltingenieurin
-Umweltnaturwissenschafter oder
-Umweltnaturwissenschafterin
-Verfahrensingenieur oder Verfahrensingenieurin
-Werkstoffingenieur oder Werkstoffingenieurin
 
 Dipl. Arch. ETH
 Dipl. Bau-Ing. ETH
@@ -440,24 +445,38 @@ Dipl. Math. ETH
 Dipl. Natw. ETH
 Dipl. Pharm. ETH
 Dipl. Phys. ETH
+
+414.110.371
+
+Organisationsverordnung ETHZ
+
+Diplom und Titel
+
+Abgekürzter Titel
+
+Rechnergestützte Wissenschaften, Diplomierter
+oder Diplomierte in
+Umweltingenieur oder Umweltingenieurin
+Umweltnaturwissenschafter oder
+Umweltnaturwissenschafterin
+Verfahrensingenieur oder Verfahrensingenieurin
+Werkstoffingenieur oder Werkstoffingenieurin
+
 Dipl. Rech. Wiss. ETH
+
+Art. 18
+
 Dipl. Umwelt-Ing. ETH
 Dipl. Umwelt-Natw. ETH
 Dipl. Verfahrens-Ing. ETH
 Dipl. Werkstoff-Ing. ETH
-
-Organisationsverordnung ETHZ
-
-Art. 18
-
-414.110.371
 
 Sonderregelung für Absolventen und Absolventinnen
 des Diplomstudiengangs Pharmazie
 
 1 Die schweizerischen Studierenden des Diplomstudiengangs Pharmazie absolvieren
 
-die Prüfungen nach der Allgemeinen Medizinalprüfungsverordnung vom 19. November 19806 und der Verordnung vom 16. April 19807 über die Apothekerprüfungen. Sie erwerben das Eidgenössische Apothekerdiplom.
+die Prüfungen nach der Allgemeinen Medizinalprüfungsverordnung vom 19. November 198010 und der Verordnung vom 16. April 198011 über die Apothekerprüfungen. Sie erwerben das Eidgenössische Apothekerdiplom.
 2 Absatz 1 gilt auch für ausländische Studierende, welche die Voraussetzungen von
 
 Artikel 16 der Allgemeinen Medizinalprüfungsverordnung erfüllen.
@@ -472,33 +491,35 @@ des Diplomstudiengangs Instruktionsoffizier
 und des Diplomstudiengangs Turn- und Sportlehrer
 
 Die Absolventen und Absolventinnen des Diplomstudiengangs Instruktionsoffizier
-und des Diplomstudiengangs Turn- und Sportlehrer erwerben Eidgenössische Diplome.
+und des Diplomstudiengangs Turn- und Sportlehrer erwerben Eidgenössische
+Diplome.
 Art. 20
 
 Doktordiplome
 
-1 An der ETHZ können die folgenden Doktordiplome erworben werden, die den In-
+1 An der ETH Zürich kann das Doktordiplom «Doktor der Wissenschaften» oder
 
-haber oder die Inhaberin zur Führung des damit verliehenen Titels ermächtigen:
-a.
-
-Doktor der technischen Wissenschaften oder Doktorin der technischen Wissenschaften (Dr. sc. techn.);
-
-b.
-
-Doktor der Naturwissenschaften oder Doktorin der Naturwissenschaften (Dr.
-sc. nat.);
-
-c.
-
-Doktor der Mathematik oder Doktorin der Mathematik (Dr. sc. math.).
-
+«Doktorin der Wissenschaften» (Dr. sc. ETH Zürich) erworben werden. Es berechtigt den Inhaber oder die Inhaberin zur Führung des damit verliehenen Titels.12
 2 Die Doktordiplome werden im Namen der ETHZ erteilt. Der Rektor oder die
-
 Rektorin und der Departementsvorsteher oder die Departementsvorsteherin unterzeichnen die Urkunden.
 3 Die Schulleitung regelt die Einzelheiten in einer Verordnung.
 
+10
+11
+12
+
+SR 811.112.1
+SR 811.112.5
+Fassung gemäss Ziff. I der V des ETH-Rates vom 14. Nov. 2002, in Kraft seit
+1. Jan. 2003 (AS 2002 4001).
+
+7
+
+414.110.371
+
 Art. 21
+
+Hochschule
 
 Diplome, Zertifikate und Bescheinigungen im Nachdiplomstudium
 
@@ -506,19 +527,6 @@ Diplome, Zertifikate und Bescheinigungen im Nachdiplomstudium
 
 mächtigen den Inhaber oder die Inhaberin zur Führung des damit verliehenen Titels.
 2 An der ETHZ werden Zertifikate der Nachdiplomstudiengänge ausgestellt.
-
-6
-7
-
-SR 811.112.1
-SR 811.112.5
-
-7
-
-414.110.371
-
-Hochschule
-
 3 Die Nachdiplome und Nachdiplomzertifikate werden im Namen der ETHZ erteilt.
 Der Rektor/die Rektorin und der Departementsvorsteher oder die Departementsvorsteherin unterzeichnen die Urkunden.
 4 Die ETHZ erteilt Kursbescheinigungen der Nachdiplomkurse. Der Departementsvorsteher/die Departementsvorsteherin und die Kursleiterund Kursleiterinnen unterzeichnen die Urkunden.
@@ -537,7 +545,7 @@ Arbeit und Gesundheit
 
 Dipl. NDS ETHZ/Universität Lausanne in Arbeit
 und Gesundheit
-Dipl. NDS ETHZ in Architektur8
+Dipl. NDS ETHZ in Architektur13
 Dipl. NDS ETHZ in Betriebswissenschaften
 Dipl. NDS ETHZ in Entwicklungszusammenarbeit
 Dipl. NDS ETHZ für Geistiges Eigentum
@@ -562,35 +570,31 @@ Art. 23
 
 Didaktische Ausweise
 
-1 Die ETHZ erteilt Didaktische Ausweise. Der Rektor oder die Rektorin und die
+1 Die ETHZ erteilt Didaktische Ausweise. Der Rektor oder die Rektorin und die De-
 
-+Departementsvorsteher und Departementsvorsteherinnen unterzeichnen die Urkunden.
+partementsvorsteher und Departementsvorsteherinnen unterzeichnen die Urkunden.
 2 Die Schulleitung regelt die Einzelheiten.
 
-5. Abschnitt: Schlussbestimmungen
-Art. 24
-
-Aufhebung bisherigen Rechts
-
-1 Die Organisationsverordnung ETHZ vom 14. September 19949 wird unter Vorbe-
-
-halt von Absatz 2 auf den 1. Oktober 1998 aufgehoben.
-
-8
-
-9
+13
 
 8
 
 Eingefügt durch Ziff. I der V des ETH-Rates vom 8. Juli 1999, in Kraft seit 1. Okt. 1999
 (AS 1999 2473). Sie gilt für Studierende, die ihr Nachdiplomstudium nach dem
 1. Okt. 1999 aufnehmen (Ziff. II der genannten V).
-[AS 1994 2069 2623]
 
 Organisationsverordnung ETHZ
 
 414.110.371
 
+5. Abschnitt: Schlussbestimmungen
+Art. 24
+
+Aufhebung bisherigen Rechts
+
+1 Die Organisationsverordnung ETHZ vom 14. September 199414 wird unter Vorbe-
+
+halt von Absatz 2 auf den 1. Oktober 1998 aufgehoben.
 2 Auf den 1. Oktober 1999 werden aufgehoben: die Artikel 2 Absatz 1, 4 Absatz 2
 
 Buchstabe c, 5 Absätze 2 Buchstabe d und 3, 6 Absatz 5, 7 Absätze 2 Buchstabe b
@@ -605,6 +609,16 @@ Inkrafttreten
 
 stabe d und 4, 5 Absatz 2, 6 Absatz 2, 7 Absatz 2, 9–14, 16 Absatz 4, 20 Absatz 2,
 21 Absätze 3 zweiter Satz und 4 sowie 23 Absatz 1.
+
+Schlussbestimmung der Änderung vom 14. November 200215
+Personen, welche vor dem 1. Januar 2003 als Doktorierende an der ETH Zürich aufgenommen worden sind, haben mit der Anmeldung zur Doktorprüfung zu erklären,
+ob sie ein Doktordiplom mit der Bezeichnung nach bisherigem Recht oder ein solches nach neuem Recht erhalten wollen.
+
+14
+15
+
+[AS 1994 2069 2623]
+AS 2002 4001
 
 9
 
