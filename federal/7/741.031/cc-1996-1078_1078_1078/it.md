@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordinanza del 4 marzo 1996 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20030101-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -116,48 +116,22 @@ Fr.
 Conducenti di veicoli, disposizioni amministrative
 
 100.
-
-Omissione di recare seco
-la licenza di condurre (art. 10 cpv. 4 LCStr8) e art. 27 cpv. 5
-OAC9)
-la licenza per allievo conducente (art. 10 cpv. 4 LCStr)
-la licenza di circolazione (art. 10 cpv. 4 LCStr e art. 91 cpv. 4
-OAC)
-il permesso per trasporti speciali (art. 10 cpv. 4 LCStr)
-il documento di manutenzione del sistema antinquinamento
-(art. 59a cpv. 4 ONC10)
-il permesso speciale per beneficiare dell’eccezione a una prescrizione indicata con segnali (art. 10 LCStr e art. 17 cpv. 1 OSStr11)
-
 1.
 2.
 3.
 4.
 5.
 6.
+
 101.
-1a.
-1b.
-2.
-3.
-4.
-5.
-6.
+
 7.
 
-7
-
-8
-9
-10
-11
-12
-13
-
 Omissione di recare seco
-il disco del giorno precedente (art. 14 cpv. 6 OLR 112)
+il disco del giorno precedente (art. 14 cpv. 6 OLR 111)
 gli altri dischi da recare seco (art. 14 cpv. 6 OLR 1); forfait
 i dischi di riserva risp. i blocchetti settimanali per
-l’odocronografo (art. 14 cpv. 7 OLR 1 e art. 16 cpv. 1 OLR 213)
+l’odocronografo (art. 14 cpv. 7 OLR 1 e art. 16 cpv. 1 OLR 212)
 il disco contenente le iscrizioni del giorno precedente
 (art. 16 cpv. 1 OLR 2)
 il libretto di lavoro (art. 17 cpv. 1 OLR 2)
@@ -168,15 +142,49 @@ la decisione di dispensa dall’obbligo di compilare il libretto di
 lavoro (art. 19 cpv. 2 e 4 OLR 2)
 le carte di lavoro per conducenti di tassì (art. 25 cpv. 4 OLR 2)
 
-20
-20
-20
-20
-20
-20
+1.
 
+Omissione di iscrivere i dati necessari
+nel foglio settimanale (art. 17 cpv. 2 OLR 2)
+
+1a.
+1b.
+2.
+3.
+4.
+5.
+6.
+
+102.
+
+7
+
+8
+9
+10
+11
+12
+
+Omissione di recare seco
+la licenza di condurre (art. 10 cpv. 4 LCStr8)
+la licenza per allievo conducente (art. 10 cpv. 4 LCStr)
+la licenza di circolazione (art. 10 cpv. 4 LCStr)
+il permesso per trasporti speciali (art. 10 cpv. 4 LCStr)
+il documento di manutenzione del sistema antinquinamento
+(art. 59a cpv. 4 ONC9)
+il permesso speciale per beneficiare dell’eccezione a una
+prescrizione indicata con segnali (art. 10 LCStr e art. 17 cpv. 1
+OSStr10)
+
+20
+20
+20
+20
+20
+20
 140
 80
+40
 40
 40
 40
@@ -187,12 +195,13 @@ le carte di lavoro per conducenti di tassì (art. 25 cpv. 4 OLR 2)
 Aggiornato giusta il n. II 1 dell’O del 22 ott. 1997 (RU 1997 2404), il n. III dell’O del
 1° apr. 1998 (RU 1998 1440), l’art. 1 n. 2 dell’O del 22 giu. 1998 (RU 1998 1796), il n. I
 dell’O del 15 nov. 2000, i numeri 312.2 e 312.3 entrano in vigore il 1° gen. 2002
-(RU 2000 2880), il n. II dell’O dell’11 apr. 2001 (RU 2001 1372), giusta il n. I dell’O del
-15 mag. 2002 (RU 2002 1928) e giusta l’art 29 cpv. 2 n. 1. dell’O del 29 nov. 2002 concernente il trasporto di merci su strada, in vigore dal 1° gen 2003 (RS 741.621).
-LF sulla circolazione stradale (RS 741.01).
-O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli (RS 741.51).
+(RU 2000 2880), il n. II dell’O dell’11 apr. 2001 (RU 2001 1372), il n. I dell’O del
+15 mag. 2002 (RU 2002 1928), l’art 29 cpv. 2 n. 1. dell’O del 29 nov. 2002 concernente
+il trasporto di merci su strada (RU 2002 4212) e il n. I dell’O del 3 lug. 2002, in vigore
+dal 1° apr. 2003 (RS 741.621).
+Legge federale del 19 dicembre 1958 sulla circolazione stradale (RS 741.01)
 O del 13 nov. 1962 sulle norme della circolazione stradale (RS 741.11).
-O del 5 set. 1979 sulla segnaletica stradale (RS 741.21).
+O del 5 sett. 1979 sulla segnaletica stradale (RS 741.21).
 O del 19 giu. 1995 sulla durata del lavoro e del riposo dei conducenti professionali di
 veicoli a motore (RS 822.221).
 O del 6 mag. 1981 sulla durata del lavoro e del riposo dei conducenti di autoveicoli
@@ -206,8 +215,6 @@ Circolazione stradale
 
 Fr.
 
-102.
-1.
 2.
 3.
 103. 1.
@@ -216,12 +223,7 @@ Fr.
 4.
 5.
 104.
-1.
-2.
-3.
 
-Omissione di iscrivere i dati necessari
-nel foglio settimanale (art. 17 cpv. 2 OLR 2)
 nel foglio quotidiano (art. 17 cpv. 2 OLR 2)
 nella carta di lavoro per conducenti di tassì (art. 25 cpv. 4 OLR 2)
 Omissione di apportare le indicazioni sul disco
@@ -235,23 +237,22 @@ Impiego di un disco non omologato per l’odocronografo
 (art. 14 cpv. 7 OLR 1 e art. 16 cpv. 1 OLR 2)
 Impiego di un disco non adatto per l’odocronografo
 (art. 14 cpv. 7 OLR 1 e art. 16 cpv. 1 OLR 2)
+
+40
+40
+
+40
+40
+40
+40
+40
+
 Omissione di recare seco
-il certificato attestante la formazione SDR (art. 21 lett. c SDR14)
+il certificato attestante la formazione SDR (art. 21 lett. c SDR13)
 il titolo di trasporto SDR (art. 21 lett. c SDR)
 i fogli d’istruzione (promemoria in caso di infortuni e incidenti)
 per trasporti SDR (art. 21 lett. c SDR)
 
-40
-40
-40
-40
-40
-40
-40
-40
-
-20
-140
 140
 
 105.
@@ -261,13 +262,24 @@ in caso di trasporto di merci non pericolose (art. 21 lett. d SDR)
 
 60
 
-106.
+106. 1.
 
 Omissione di notificare o notificazione tardiva di una circostanza
 che esige la modificazione o la sostituzione di una licenza o di un
-permesso (art. 14 cpv. 6, 25 cpv. 3, 26b e 27 cpv. 4 OAC)
+permesso (art. 15 cpv. 4 e 26 cpv. 1 OAC)
 
 20
+
+Omissione di notificare o notificazione tardiva di un cambiamento di domicilio al nuovo domicilio svizzero (art. 26 cpv. 2
+OAC14)
+
+20
+
+1.
+2.
+3.
+
+2.
 
 2.
 
@@ -286,8 +298,8 @@ c. più di 4 ore, ma non più di 10 ore
 1.
 2.
 3.
-4.
 
+13
 14
 
 4
@@ -299,16 +311,18 @@ sullo stesso tratto di strada nella zona rossa, senza avere prima
 messo il veicolo in circolazione
 nello stesso parcheggio nella zona blu, senza aver prima messo il
 veicolo in circolazione
-nello stesso parcheggio nella zona rossa, senza aver prima messo
-il veicolo in circolazione
 
 RS 741.621
+O del 27 ott. 1976 sull’admissione alla circolazione di persone e veicoli (RS 741.51).
+
+20
+140
 
 40
 60
 60
 100
-40
+
 40
 40
 40
@@ -316,8 +330,10 @@ RS 741.621
 Multe disciplinari - OMD
 
 741.031
+
 Fr.
 
+4.
 5.
 6.
 7.
@@ -331,8 +347,9 @@ Fr.
 3.
 4.
 5.
-204.
 
+nello stesso parcheggio nella zona rossa, senza aver prima messo
+il veicolo in circolazione
 sullo stesso tratto di strada, in un’area di parcheggio contro
 pagamento, senza aver prima messo il veicolo in circolazione
 sullo stesso tratto di strada, in un’area di parcheggio con durata di
@@ -347,16 +364,6 @@ il disco di parcheggio al veicolo (art. 48 cpv. 4 e 10 OSStr)
 il tagliando di parcheggio al veicolo (art. 48 cpv. 7 e 10 OSStr)
 l’autorizzazione di parcheggio per invalidi al veicolo
 (art. 65 cpv. 5 OSStr)
-
-40
-40
-40
-40
-
-40
-40
-40
-
 Indicare un’ora d’arrivo errata sul disco di parcheggio
 (art. 48 cpv. 4 OSStr)
 Mutare l’ora d’arrivo indicata, senza lasciare libero il parcheggio
@@ -369,16 +376,25 @@ Pagare la tassa ove la durata del parcheggio sia scaduta
 (art. 48 cpv. 8 OSStr)
 
 40
+40
+40
+40
+40
+40
+40
+40
+40
+40
+40
+40
+40
+
+204.
 
 Fermata in luoghi senza visibilità, segnatamente in prossimità di
 curve o di dossi (art. 18 cpv. 2 lett. a ONC)
 
 80
-
-40
-40
-40
-40
 
 205.
 
@@ -400,31 +416,27 @@ Parcheggio in un tratto riservato alla preselezione
 Fermata su un tratto riservato alla preselezione
 (art. 18 cpv. 2 lett. c ONC)
 
-120
+2.
+208. 1.
+2.
+209. 1.
 
 Parcheggio accanto a una linea di sicurezza, se non resta libero un
 passaggio largo almeno 3 m (art. 18 cpv. 2 lett. c e
 art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata accanto a una linea di sicurezza, se non resta libero un
 passaggio largo almeno 3 m (art. 18 cpv. 2 lett. c ONC)
-
-120
-
-Parcheggio accanto a una linea longitudinale continua, se non resta libero un passaggio largo almeno 3 m (art. 18 cpv. 2 lett. c e
+Parcheggio accanto a una linea longitudinale continua, se non
+resta libero un passaggio largo almeno 3 m (art. 18 cpv. 2 lett. c e
 art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
 
 120
-
-2.
-208. 1.
-2.
-
-209. 1.
-
 80
 
+120
 80
 
+120
 5
 
 741.031
@@ -445,26 +457,24 @@ Fr.
 214. 1.
 2.
 215. 1.
-2.
 
 Fermata accanto a una linea longitudinale continua, se non resta
 libero un passaggio largo almeno 3 m (art. 18 cpv. 2 lett. c ONC)
-
-80
-
 Parcheggio accanto a una linea doppia, se non resta libero un
 passaggio largo almeno 3 m (art. 18 cpv. 2 lett. c e
 art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata accanto a una linea doppia, se non resta libero un
 passaggio largo almeno 3 m (art. 18 cpv. 2 lett. c ONC)
-
-120
-
 Parcheggio a un’intersezione (art. 18 cpv. 2 lett. d e
 art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata a un’intersezione (art. 18 cpv. 2 lett. d ONC)
 
+80
+
 120
+80
+120
+80
 
 Parcheggio prima di un’intersezione a meno di 5 m dalla carreggiata trasversale (art. 18 cpv. 2 lett. d e art. 19 cpv. 2 lett. a ONC)
 fino a 60 minuti
@@ -485,27 +495,19 @@ Parcheggio su un passaggio pedonale (art. 18 cpv. 2 lett. e
 ed art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata su un passaggio pedonale (art. 18 cpv. 2 lett. e ONC)
 
+80
+
+80
 120
+80
 
 Parcheggio sulla superficie laterale contigua a un passaggio
-pedonale (art. 18 cpv. 2 lett. e ed art. 19 cpv. 2 lett. a ONC) fino a
-60 minuti
+pedonale (art. 18 cpv. 2 lett. e ed art. 19 cpv. 2 lett. a ONC) fino
+a 60 minuti
 Fermata sulla superficie laterale contigua a un passaggio pedonale
 (art. 18 cpv. 2 lett. e ONC)
 
 120
-
-80
-
-80
-
-80
-
-80
-
-80
-
-80
 
 216.
 
@@ -525,13 +527,7 @@ Fermata per caricare o scaricare merci, a meno di 10 m prima di
 un cartello che indica una fermata dei trasporti pubblici
 (art. 18 cpv. 3 ONC)
 
-120
-
-Parcheggio a meno di 10 m dopo un cartello che indica una
-fermata dei trasporti pubblici (art. 18 cpv. 3 e 19 cpv. 2 lett. a
-ONC) fino a 60 minuti
-
-120
+2.
 
 2.
 3.
@@ -540,12 +536,22 @@ ONC) fino a 60 minuti
 
 6
 
+Parcheggio a meno di 10 m dopo un cartello che indica una
+fermata dei trasporti pubblici (art. 18 cpv. 3 e 19 cpv. 2 lett. a
+ONC) fino a 60 minuti
+
+80
+
+120
 80
 80
+
+120
 
 Multe disciplinari - OMD
 
 741.031
+
 Fr.
 
 2.
@@ -565,14 +571,15 @@ cartello che indica una fermata dei trasporti pubblici
 80
 
 219. 1.
+2.
+220. 1.
+2.
+3.
 
 Parcheggio sul marciapiede adiacente a una fermata dei trasporti
 pubblici (art. 18 cpv. 3 e 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata sul marciapiede adiacente a una fermata dei trasporti
 pubblici (art. 18 cpv. 3 ONC)
-
-120
-
 Parcheggio davanti a locali o magazzini dei servizi antincendio
 (art. 18 cpv. 3 e 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata davanti a locali o magazzini dei servizi antincendio per
@@ -581,15 +588,11 @@ Ostacolare i servizi antincendio fermandosi davanti a un locale o
 un magazzino dei servizi antincendio per lasciare salire o
 scendere passeggeri (art. 18 cpv. 3 ONC)
 
-120
-
 221.
 
 Ostacolare la circolazione fermandosi, per caricare o scaricare
 merci, a lato di veicoli parcheggiati lungo il margine della strada
 (art. 18 cpv. 4 ONC)
-
-80
 
 222. 1.
 
@@ -598,14 +601,11 @@ fino a 60 minuti
 Fermata su una corsia ciclabile ostacolando la circolazione dei
 ciclisti (art. 40 cpv. 3 ONC)
 
-120
-
+2.
 223.
 
 Parcheggio sulla carreggiata attigua a una corsia ciclabile
 (art. 19 cpv. 2 lett. d ONC) fino a 60 minuti
-
-120
 
 224. 1.
 
@@ -614,59 +614,43 @@ Parcheggio sulle rotaie di una tranvia o di una ferrovia su strada
 Fermata sulle rotaie di una tranvia o di una ferrovia su strada
 (art. 25 cpv. 5 ONC)
 
-120
-
-Parcheggio a meno di 1,5 m dalla rotaia più vicina di una tranvia
-o di una ferrovia su strada (art. 19 cpv. 2 lett. a e art. 25 cpv. 5
-ONC) fino a 60 minuti
-Fermata a meno di 1,5 m dalla rotaia più vicina di una tranvia
-o di una ferrovia su strada (art. 25 cpv. 5 ONC)
-
-120
-
-Parcheggio su una corsia d’emergenza di un’autostrada
-(art. 36 cpv. 3 ONC) fino a 60 minuti
-Fermata su una corsia d’emergenza di un’autostrada, salvo in casi
-di necessità (art. 36 cpv. 3 ONC)
-
-120
-
-Parcheggio su una corsia d’emergenza di una semiautostrada
-(art. 36 cpv. 3 ONC) fino a 60 minuti
-Fermata su una corsia d’emergenza di una semiautostrada, salvo
-in casi di necessità (art. 36 cpv. 3 ONC)
-
-120
-
-2.
-220. 1.
-2.
-3.
-
-2.
-
 2.
 225. 1.
 2.
 226. 1.
 2.
 227. 1.
-2.
+
+Parcheggio a meno di 1,5 m dalla rotaia più vicina di una tranvia
+o di una ferrovia su strada (art. 19 cpv. 2 lett. a e art. 25 cpv. 5
+ONC) fino a 60 minuti
+Fermata a meno di 1,5 m dalla rotaia più vicina di una tranvia
+o di una ferrovia su strada (art. 25 cpv. 5 ONC)
+Parcheggio su una corsia d’emergenza di un’autostrada
+(art. 36 cpv. 3 ONC) fino a 60 minuti
+Fermata su una corsia d’emergenza di un’autostrada, salvo in casi
+di necessità (art. 36 cpv. 3 ONC)
+Parcheggio su una corsia d’emergenza di una semiautostrada
+(art. 36 cpv. 3 ONC) fino a 60 minuti
+
+120
+80
+120
+80
+80
 
 80
-
+120
 80
-80
-
-80
-
+120
+120
 80
 
+120
 80
-
+120
 80
-
-80
+120
 
 7
 
@@ -676,6 +660,7 @@ Circolazione stradale
 
 Fr.
 
+2.
 228. 1.
 
 2.
@@ -696,68 +681,63 @@ Fr.
 
 236. 1.
 2.
-237. 1.
 
 8
 
+Fermata su una corsia d’emergenza di una semiautostrada, salvo
+in casi di necessità (art. 36 cpv. 3 ONC)
 Parcheggio sul marciapiede, se segnali o demarcazioni non lo
 autorizzano espressamente, senza lasciar libero un passaggio di
 almeno 1,50 m per i pedoni (art. 41 cpv. 1bis ONC)
 fino a 60 minuti
 Fermata sul marciapiede senza lasciar libero un passaggio di
 almeno 1,50 m per i pedoni (art. 41 cpv. 1bis ONC)
-
-120
-
 Parcheggio su una linea longitudinale per pedoni, ostacolando la
 circolazione pedonale (art. 41 cpv. 3 ONC) fino a 60 minuti
 Fermata su una linea longitudinale per pedoni, ostacolando la
 circolazione pedonale (art. 41 cpv. 3 ONC)
-
-120
-
 Parcheggio in aree su cui è segnalato il divieto di fermata (2.49;
 art. 30 OSStr e art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata in aree su cui è segnalato il divieto di fermata (2.49;
 art. 30 OSStr)
 
+80
+
 120
+80
+120
+80
+120
+80
 
 Parcheggio su una corsia riservata ai bus (art. 34 cpv. 1 OSStr)
 fino a 60 minuti
 Fermata su una corsia riservata ai bus (art. 34 cpv. 1 OSStr)
 
 120
+80
 
 Parcheggio su una «Piazzuola» (art. 47 cpv. 4 OSStr)
 fino a 60 minuti
 Fermata su una «Piazzuola» (art. 47 cpv. 4 OSStr)
 
 120
+80
 
 Parcheggio su un «Posto di fermata per veicolo in panna»
 (art. 47 cpv. 5 OSStr) fino a 60 minuti
 Fermata su un «Posto di fermata per veicolo in panna»
 (art. 47 cpv. 5 OSStr)
-
-120
-
 Parcheggio prima di un passaggio pedonale, sulla linea vietante
 l’arresto (art. 77 cpv. 2 OSStr e art. 19 cpv. 2 lett. a ONC) fino a
 60 minuti
 Fermata prima di un passaggio pedonale, sulla linea vietante
 l’arresto (art. 77 cpv. 2 OSStr)
-
-120
-
 Parcheggio sulla carreggiata a meno di 5 m da un passaggio
 pedonale, ove manchi la linea vietante l’arresto (art. 18 cpv. 2
 lett. e e 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata sulla carreggiata a meno di 5 m da un passaggio pedonale, ove manchi la linea vietante l’arresto (art. 18 cpv. 2 lett. e
 ONC)
-
-120
-
 Parcheggio sul marciapiede prima di un passaggio pedonale,
 accanto alla linea vietante l’arresto (art. 77 cpv. 2 OSStr e art. 19
 cpv. 2 lett. a ONC) fino a 60 minuti
@@ -765,50 +745,41 @@ Fermata sul marciapiede prima di un passaggio pedonale, accanto
 alla linea vietante l’arresto (art. 77 cpv. 2 OSStr)
 
 120
-
-Parcheggio sul marciapiede a meno di 5 m da un passaggio
-pedonale, ove non sia demarcata la linea vietante l’arresto (art. 18
-cpv. 2 lett. e e 19 cpv. 2 lett. a ONC) fino a 60 minuti
+80
 
 120
-
 80
 
+120
 80
 
-80
-
-80
-
-80
-
-80
-
-80
-
-80
-
+120
 80
 
 Multe disciplinari - OMD
 
 741.031
+
 Fr.
 
+237. 1.
 2.
 
+238. 1.
+2.
+239. 1.
+2.
+3.
+
+Parcheggio sul marciapiede a meno di 5 m da un passaggio
+pedonale, ove non sia demarcata la linea vietante l’arresto
+(art. 18 cpv. 2 lett. e e 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata sul marciapiede a meno di 5 m da un passaggio
-pedonale, ove non sia demarcata la linea vietante l’arresto (art. 18
-cpv. 2 lett. e ONC)
-
-80
-
+pedonale, ove non sia demarcata la linea vietante l’arresto
+(art. 18 cpv. 2 lett. e ONC)
 Parcheggio su una superficie vietata al traffico (art. 78 OSStr)
 fino a 60 minuti
 Fermata su una superficie vietata al traffico (art. 78 OSStr)
-
-120
-
 Parcheggio su una linea a zig-zag (art. 79 cpv. 3 OSStr) fino a
 60 minuti
 Ostacolare i trasporti pubblici fermandosi su una linea a zig-zag
@@ -817,6 +788,12 @@ Fermata su una linea a zig-zag per caricare o scaricare merci
 (art. 79 cpv. 3 OSStr)
 
 120
+80
+120
+80
+120
+80
+80
 
 240.
 
@@ -827,34 +804,11 @@ fino a 60 minuti
 
 241. 1.
 
-Parcheggio su una linea vietante la fermata (art. 79 cpv. 6 OSStr e
-art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
+Parcheggio su una linea vietante la fermata (art. 79 cpv. 6 OSStr
+e art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata su una linea vietante la fermata (art. 79 cpv. 6 OSStr)
 
 120
-
-238. 1.
-2.
-239. 1.
-2.
-3.
-
-2.
-242.
-
-243.
-
-244.
-
-245.
-
-246.
-
-80
-
-80
-80
-
 80
 
 Parcheggio su una strada principale fuori delle località
@@ -898,7 +852,15 @@ c. più di 4 ore, ma non più di 10 ore
 60
 100
 
-Parcheggio su un ponte (art. 19 cpv. 2 lett. f ONC)
+2.
+242.
+
+243.
+
+244.
+
+245.
+
 9
 
 741.031
@@ -907,9 +869,8 @@ Circolazione stradale
 
 Fr.
 
-a.
-b.
-c.
+246.
+
 247.
 
 248.
@@ -926,9 +887,10 @@ c.
 
 10
 
-fino a 2 ore
-più di 2 ore, ma non più di 4 ore
-più di 4 ore, ma non più di 10 ore
+Parcheggio su un ponte (art. 19 cpv. 2 lett. f ONC)
+a. fino a 2 ore
+b. più di 2 ore, ma non più di 4 ore
+c. più di 4 ore, ma non più di 10 ore
 
 40
 60
@@ -1008,6 +970,7 @@ c. più di 4 ore, ma non più di 10 ore
 Multe disciplinari - OMD
 
 741.031
+
 Fr.
 
 254.
@@ -1201,6 +1164,7 @@ art. 24 cpv. 1 lett. a OSStr)
 Multe disciplinari - OMD
 
 741.031
+
 Fr.
 
 9.
@@ -1253,29 +1217,10 @@ cpv. 2 LCStr)
 i rimorchi a un asse» (2.09.1; art. 27 cpv. 1 LCStr e art. 19 cpv. 1
 lett. fbis OSStr)
 
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-
 305.
 
 Circolare sul tracciato di una tranvia (art. 27 cpv. 1 e 43 cpv. 1
 LCStr)
-
-60
 
 306. 1.
 
@@ -1290,12 +1235,30 @@ Non seguire la corsia nella direzione indicata dalla freccia
 le corsie nella medesima direzione [6.01]; art. 27 cpv. 1 LCStr,
 art. 73 cpv. 6 lett. a e art. 74 cpv. 1 e 2 OSStr)
 
-100
-
 2.
 3.
 
 100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+60
+
+100
+100
+
 100
 
 13
@@ -1307,26 +1270,21 @@ Circolazione stradale
 Fr.
 
 307.
+308.
+309. 1.
 
 Circolare su una corsia riservata ai bus (art. 27 cpv. 1 LCStr,
 art. 34 cpv. 1 e 74 cpv. 4 OSStr)
 
 60
 
-308.
-
 Mancato arresto al segnale «Stop» («stop insufficiente»)
 (3.01; art. 27 cpv. 1 LCStr e art. 36 cpv. 1 OSStr)
 
 60
 
-309. 1.
-
 Inosservanza di segnali luminosi (art. 27 cpv. 1 LCStr, art. 68 e
 69 cpv. 3 OSStr)
-
-250
-
 Inosservanza di una «Luce lampeggiante alternativamente» (3.20)
 o una «Luce lampeggiante semplice» (3.21; art. 28 LCStr, art. 68
 cpv. 1 e 93 cpv. 2 e 3 OSStr)
@@ -1355,14 +1313,20 @@ Trasporto di fanciulli fino a 12 anni non assicurati
 (art. 3a cpv. 3 e 4 ONC)
 ...
 
+2.
+
+2.
+3.
+
+250
+
+60
 60
 
 313.
 
 Omissione di portare il casco di protezione quale conducente di
 motoveicoli o motoleggere (art. 3b ONC)
-
-60
 
 314. 1.
 
@@ -1372,20 +1336,7 @@ parallele o all’interno di località (art. 8 cpv. 1 ONC)
 Superare veicoli sulla destra, su una strada a più corsie,
 nelle località (art. 8 cpv. 3 ONC)
 
-60
-
-2.
-
-2.
-3.
-
-2.
-
-60
-
 140
-
-315.
 
 Cambiare corsia, per sorpassare, su un tratto di strada che serve
 alla preselezione (art. 13 cpv. 3 ONC)
@@ -1420,45 +1371,51 @@ veicolo fermo (art. 23 cpv. 3 lett. a ONC)
 Impiego abusivo delle luci di avvertimento lampeggianti sul
 veicolo in marcia (art. 23 cpv. 3 lett. b ONC)
 
-60
-40
+2.
+315.
 
 3.
 4.
 
 14
 
+60
+
+60
+
+60
+40
 40
 40
 
 Multe disciplinari - OMD
 
 741.031
+
 Fr.
 
 5.
+319.
+320. 1.
+2.
+321. 1.
+2.
+3.
 
 Non collocare il segnale di veicolo fermo sulla parte posteriore di
 un veicolo rimorchiato (art. 23 cpv. 6 ONC)
 
 40
 
-319.
-
 Fermata di autoveicoli pesanti a meno di 100 m da un passaggio a
 livello chiuso fuori delle località (art. 24 cpv. 1 ONC)
 
 60
 
-320. 1.
-
 Corse di scuola guida senza apporre una targa «L» (art. 27 cpv. 1
 ONC)
 Omissione di togliere la targa «L» se non sono effettuate corse di
 scuola guida (art. 27 cpv. 1 ONC)
-
-20
-
 Omissione di segnalare il cambiamento di direzione
 (art. 28 cpv. 1 ONC)
 Omissione di far cessare il segnale di cambiamento di direzione,
@@ -1466,12 +1423,19 @@ dopo un cambiamento di direzione (art. 28 cpv. 2 ONC)
 Omissione di recare la paletta indicatrice di direzione,
 se necessaria (art. 28 cpv. 4 ONC)
 
+20
+20
 100
+100
+40
+
+322.
 
 Abuso degli avvisatori (art. 29 cpv. 1 ONC)
 
 40
 
+323.
 1.
 2.
 
@@ -1509,13 +1473,6 @@ delle luci per illuminare i lavori
 40
 40
 
-2.
-321. 1.
-2.
-3.
-322.
-323.
-
 324.
 
 325.
@@ -1528,33 +1485,23 @@ delle luci per illuminare i lavori
 4.
 328. 1.
 
-20
-
-100
-40
-
 Far riscaldare inutilmente il motore di un veicolo fermo
 (art. 33 lett. a ONC)
 Far girare inutilmente il motore di un veicolo fermo
 (art. 33 lett. a ONC)
-
-60
-
-Circolare su autostrada o semiautostrada con una motoleggera
-(art. 35 cpv. 1 ONC)
+Circolare su autostrada o semiautostrada con un motoveicolo di
+cilindrata fino a 50 cm3 (art. 35 cpv. 2 ONC)
 Circolare su autostrada o semiautostrada con un altro veicolo a
 motore non ammesso (art. 35 cpv. 1, 2 e 4 ONC)
 Circolare su autostrada o semiautostrada con pneumatici chiodati
 (art. 35 cpv. 2 ONC)
 Rimorchiare un veicolo oltre la prossima uscita di un’autostrada o
 semiautostrada (art. 35 cpv. 3 ONC)
-
-60
-
 Circolare sulla corsia d’emergenza di un’autostrada o semiautostrada (art. 36 cpv. 3 ONC)
 
 60
-
+60
+60
 140
 60
 140
@@ -1596,8 +1543,6 @@ Trasporto di passeggeri in numero superiore ai posti consentiti
 
 60
 
-332.
-
 Inosservanza del divieto di circolare la notte (art. 91 cpv. 2 e 3
 ONC)
 a. fino a un’ora
@@ -1633,24 +1578,25 @@ attrezzature di lavoro e oggetti analoghi
 60
 60
 
-333.
-
-334.
-
-335.
-
 Fermata su un passaggio pedonale in caso di arresto della
 circolazione (art. 12 cpv. 3 ONC)
 
 60
-
-336.
 
 Fermata, in caso di arresto della circolazione, all’intersezione
 sulla carreggiata usata dai veicoli che circolano in senso
 trasversale (art. 12 cpv. 3 ONC)
 
 60
+
+332.
+
+333.
+
+334.
+
+335.
+336.
 
 4.
 
@@ -1688,14 +1634,20 @@ O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 7
 40
 40
 40
+
 60
 
 Multe disciplinari - OMD
 
 741.031
+
 Fr.
 
 402. 1.
+2.
+3.
+4.
+5.
 
 Guida di un veicolo a motore con uno pneumatico difettoso
 (art. 58 cpv. 4 OETV)
@@ -1710,6 +1662,10 @@ Circolare con il disco indicante la velocità massima se il veicolo
 non è equipaggiato con pneumatici spikes (art. 62 cpv. 3 OETV)
 
 100
+100
+20
+60
+20
 
 403.
 
@@ -1726,18 +1682,12 @@ professionali (art. 10 cpv. 1 LCStr, art. 96, 124 cpv. 1, 136 cpv. 4,
 
 140
 
-405.
-
 Circolare senza contrassegno che indichi la velocità massima
 (art. 117 cpv. 2 e 144 cpv. 6 OETV)
 
 20
 
-2.
-3.
-4.
-5.
-
+405.
 5.
 
 Detentori di veicoli
@@ -1746,7 +1696,9 @@ Detentori di veicoli
 
 Omissione di notificare o notificazione tardiva di una circostanza
 che esige la modificazione o la sostituzione di una licenza o di un
-permesso (art. 26b, 74 cpv. 5 e 95 cpv. 3 e 4 OAC)
+permesso (art. 26, 74 cpv. 5 e 95 cpv. 3 e 4 OAC)
+
+20
 
 501.
 
@@ -1755,6 +1707,10 @@ manutenzione del sistema antinquinamento (art. 59a cpv. 2 ONC)
 a. fino a 1 mese
 b. durante più di 1 mese, ma non più di 3 mesi
 c. durante più di 3 mesi, ma non più di 6 mesi
+
+40
+100
+200
 
 502. 1.
 2.
@@ -1777,17 +1733,8 @@ utilizzando un veicolo non equipaggiato con pneumatici spikes
 (art. 62 cpv. 3 OETV)
 
 100
-20
-60
-20
+100
 
-20
-
-40
-100
-200
-100
-100
 20
 20
 20
@@ -1801,6 +1748,7 @@ Circolazione stradale
 Fr.
 
 504. 1.
+2.
 
 Omissione di apporre targa(targhe) prescritta(e) a meno che si
 tratti di targhe professionali (art. 10 cpv. 1 LCStr, art. 96, 124
@@ -1809,6 +1757,7 @@ Apporre le targhe non conformemente alle prescrizioni (art. 45
 cpv. 2, 96, 124 cpv. 1, 136 cpv. 4, 162 cpv. 1, 167 e 185 OETV)
 
 140
+60
 
 505.
 
@@ -1857,7 +1806,14 @@ Fare funzionare inutilmente il motore di un ciclomotore fermo
 
 20
 
-2.
+Circolare a luci spente (art. 30 cpv. 1 e 39 cpv. 2 ONC)
+su una strada illuminata, di notte
+su una strada non illuminata, di notte
+in una galleria illuminata
+
+40
+60
+20
 
 604.
 1.
@@ -1869,25 +1825,19 @@ Fare funzionare inutilmente il motore di un ciclomotore fermo
 2.
 3.
 607.
+1.
+2.
+3.
+608. 1.
+2.
+3.
 
-Circolare a luci spente (art. 30 cpv. 1 e 39 cpv. 2 ONC)
-su una strada illuminata, di notte
-su una strada non illuminata, di notte
-in una galleria illuminata
-
-60
-
-40
-60
-20
+18
 
 Circolazione non autorizzata sul marciapiede
 (art. 43 cpv. 2 LCStr e 41 cpv. 2 ONC)
 Circolare sulle corsie pedonali longitudinali ostacolando il
 traffico pedonale (art. 41 cpv. 3 ONC)
-
-40
-
 Trasporto di oggetti che impediscono di fare segnalazioni
 (art. 42 cpv. 2 ONC)
 Porsi davanti a una colonna di autoveicoli fermi (art. 42 cpv. 3
@@ -1895,10 +1845,9 @@ ONC)
 Superare una colonna di autoveicoli fermi introducendosi tra gli
 autoveicoli (art. 42 cpv. 3 ONC)
 
-20
-
 40
-
+40
+20
 20
 20
 
@@ -1911,10 +1860,6 @@ Fra ciclisti e ciclomotoristi
 20
 20
 
-608. 1.
-2.
-3.
-
 Farsi tirare (art. 46 cpv. 4 LCStr)
 Farsi trainare (art. 46 cpv. 4 LCStr)
 Farsi spingere (art. 46 cpv. 4 LCStr)
@@ -1923,26 +1868,14 @@ Farsi spingere (art. 46 cpv. 4 LCStr)
 20
 20
 
-609.
-
-Trasporto di
-un fanciullo di più di 7 anni (art. 63 cpv. 3 ONC)
-
-20
-
-1.
-2.
-3.
-
-1.
-
-18
-
 Multe disciplinari - OMD
 
 741.031
+
 Fr.
 
+609.
+1.
 2.
 610. 1.
 2.
@@ -1965,22 +1898,17 @@ Fr.
 15.
 16.
 17.
-18.
 
+Trasporto di
+un fanciullo di più di 7 anni (art. 63 cpv. 3 ONC)
 un fanciullo di 7 anni al massimo su un sedile che non garantisca
 ogni sicurezza (art. 63 cpv. 3 ONC)
-
-40
-
 Spingere un veicolo o un oggetto, da parte del conducente
 (art. 71 cpv. 1 ONC)
 Tirare un veicolo o un oggetto, da parte del conducente
 (art. 71 cpv. 1 ONC)
 Trainare un veicolo o un oggetto, da parte del conducente
 (art. 71 cpv. 1 ONC)
-
-20
-
 Inosservanza del segnale di prescrizione
 «Divieto generale di circolazione nelle due direzioni»
 (2.01; art. 27 cpv. 1 LCStr e art. 18 cpv. 1 OSStr)
@@ -2015,13 +1943,13 @@ OSStr)
 «Ciclopista» (2.60; art. 27 cpv. 1 LCStr e art. 33 cpv. 1 OSStr)
 «Strada residenziale» (3.11; art. 27 cpv. 1 LCStr e art. 43 cpv. 1
 OSStr)
-«Zona pedonale» (2.59.3; art. 27 cpv. 1 LCStr e art. 2a
-cpv. 1bis OSStr)
 
 20
+40
+20
+20
 20
 
-30
 30
 30
 30
@@ -2048,19 +1976,21 @@ Circolazione stradale
 
 Fr.
 
+18.
 612. 1.
+2.
+613.
 
+«Zona pedonale» (2.59.3; art. 27 cpv. 1 LCStr e art. 2a
+cpv. 1bis OSStr)
 Utilizzare una strada pedonale senza scendere dal veicolo
 (art. 33 cpv. 2 OSStr)
-
-30
-
 Utilizzare la ciclopista in senso contrario (art. 33 e 74 cpv. 7
 OSStr)
 
 30
-
-613.
+30
+30
 
 Utilizzare la pista ciclabile in senso contrario (art. 33 e 74 cpv. 7
 OSStr)
@@ -2079,18 +2009,18 @@ OSStr)
 
 Inosservanza di segnali luminosi (art. 27 cpv. 1 LCStr, art. 68 e
 art. 69 cpv. 3 OSStr)
-
-60
-
-2.
-
 Inosservanza di una «Luce lampeggiante alternativamente» (3.20)
 o «Luce lampeggiate semplice» (3.21; art. 28 LCStr, art. 68 cpv. 1
 e 93 cpv. 2 e 3 OSStr)
 
-60
+2.
 
 616. 1.
+
+2.
+617. 1.
+2.
+3.
 
 Inosservanza dell’ordine di preselezione non osservando né la
 freccia di direzione demarcata sulla carreggiata né la freccia con i
@@ -2098,9 +2028,6 @@ contorni neri di segnalazione luminosa (art. 27 cpv. 1, 36 cpv. 1
 LCStr, art. 68 cpv. 1 e 74 cpv. 2 OSStr)
 Non proseguire la corsa nella direzione indicata dalla freccia
 (art. 27 cpv. 1 LCStr e art. 74 cpv. 2 OSStr)
-
-30
-
 Omissione di segnalare il cambiamento di direzione svoltando a
 destra (art. 39 cpv. 1 LCStr e art. 28 cpv. 1 ONC)
 Omissione di segnalare il cambiamento di direzione svoltando a
@@ -2108,6 +2035,13 @@ sinistra (art. 39 cpv. 1 LCStr e art. 28 cpv. 1 ONC)
 Omissione di segnalare il cambiamento di direzione prima di
 sorpassare (art. 28 cpv. 1 ONC)
 
+60
+60
+
+30
+30
+20
+30
 20
 
 618.
@@ -2131,49 +2065,38 @@ Circolare su strade che non sono adatte o non sono manifestamente destinate alla
 
 30
 
-2.
+Omissione di circolare (art. 46 cpv. 1 LCStr)
+sulla ciclopista
+sulla pista ciclabile
 
-2.
-617. 1.
-2.
-3.
+30
+30
+
+Parcheggiare un velocipede o un ciclomotore dove è vietata la
+fermata o dove è vietato il parcheggio per motivi concernenti
+le norme generali della circolazione (art. 37 cpv. 2 LCStr; art. 18
+cpv. 2 lett. a–f e cpv. 3, 19 cpv. 2, 25 cpv. 5 e 41 cpv. 1 ONC)
+
+20
 
 621.
 1.
 2.
 622.
 1.
-2.
 
-20
-
-Omissione di circolare (art. 46 cpv. 1 LCStr)
-sulla ciclopista
-sulla pista ciclabile
-Parcheggiare un velocipede o un ciclomotore dove è vietata la
-fermata o dove è vietato il parcheggio per motivi concernenti
-le norme generali della circolazione (art. 37 cpv. 2 LCStr; art. 18
-cpv. 2 lett. a–f e cpv. 3, 19 cpv. 2, 25 cpv. 5 e 41 cpv. 1 ONC)
-la segnaletica (art. 19 cpv. 2 lett. a ONC e art. 30 OSStr)
-
-30
-
-30
-20
-
-30
-30
-
-20
 20
 
 Multe disciplinari - OMD
 
 741.031
+
 Fr.
 
+2.
 3.
 
+la segnaletica (art. 19 cpv. 2 lett. a ONC e art. 30 OSStr)
 la demarcazione (art. 18 cpv. 3, 19 cpv. 2 lett. a e d e 41 cpv. 3
 ONC; art. 34 cpv. 1, 78, 79 cpv. 1, 3, 4 e 6 OSStr)
 
@@ -2225,6 +2148,7 @@ art. 175 cpv. 5 OETV)
 2.
 3.
 4.
+704.
 
 Circolare senza
 campanello (art. 175 cpv. 1 e 218 cpv. 2 OETV)
@@ -2233,48 +2157,41 @@ catarifrangente fissato stabilmente (art. 180 cpv. 1 lett. b e
 217 cpv. 1 OETV)
 specchio retrovisore necessario per ciclomotori (art. 181 cpv. 1
 OETV)
-
-704.
-
 Pneumatico difettoso (art. 175 cpv. 1 e 214 cpv. 1 OETV) multa
 per ruota
 
 8.
 
+20
+20
+
+40
+60
+80
+120
+
+40
+
+60
+80
+120
+
+20
+20
+20
+40
+20
+20
+
 Passeggeri
 
 800.
 1.
-2.
 
 Omissione di
 allacciarsi con la cintura di sicurezza quale passeggero (art. 3a
 cpv. 1 ONC)
-portare il casco di protezione quale passeggero di motoveicolo o
-motoleggera (art. 3b ONC)
 
-20
-
-40
-60
-80
-120
-
-40
-60
-
-80
-120
-
-20
-
-20
-20
-40
-20
-20
-
-60
 60
 
 21
@@ -2285,16 +2202,20 @@ Circolazione stradale
 
 Fr.
 
+2.
 801. 1.
 2.
 3.
 
+portare il casco di protezione quale passeggero di motoveicolo o
+motoleggera (art. 3b ONC)
 Passeggero che spinge un veicolo o un oggetto (art. 71 cpv. 1
 ONC)
 Passeggero che tira un veicolo o un oggetto (art. 71 cpv. 1 ONC)
 Passeggero che traina un veicolo o un oggetto (art. 71 cpv. 1
 ONC)
 
+60
 20
 20
 20
@@ -2309,6 +2230,7 @@ Omissione di servirsi del marciapiede (art. 49 cpv. 1 LCStr)
 
 10
 
+901.
 1.
 2.
 3.
@@ -2332,8 +2254,6 @@ Inosservanza del segnale
 20
 10
 
-901.
-
 902.
 
 903.
@@ -2344,25 +2264,15 @@ Inosservanza del segnale
 1.
 2.
 905.
-
-Accesso a
-un’autostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a
-cpv. 1 ONC)
-una semiautostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a
-cpv. 1 ONC)
-Passare intorno, sotto o scavalcare barriere o semibarriere
-(art. 24 cpv. 3 e 50a cpv. 1 ONC)
-
 906.
 1.
 2.
-907.1.
+907. 1.
 2.
 3.
 4.
 5.
 6.
-
 22
 
 Inosservanza di
@@ -2371,30 +2281,41 @@ cpv. 1 ONC e art. 68 OSStr)
 una «luce lampeggiante alternativamente» (3.20) o di una «luce
 lampeggiante semplice» (3.21; art. 28 LCStr, art. 68 cpv. 1 e 93
 cpv. 2 e 3 OSStr e art. 50a cpv. 1 ONC)
+Accesso a
+un’autostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a
+cpv. 1 ONC)
+una semiautostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a
+cpv. 1 ONC)
+
+20
+20
+
+20
+20
+
+Passare intorno, sotto o scavalcare barriere o semibarriere
+(art. 24 cpv. 3 e 50a cpv. 1 ONC)
+
+20
 
 Pedone che usa una ciclopista
 se è a disposizione il marciapiedi (art. 40 cpv. 2 ONC)
 se è a disposizione una strada pedonale (art. 40 cpv. 2 ONC)
+
+10
+10
+
 Circolare a luci spente (art. 50a cpv. 4 ONC)
 Circolare ostacolando le aree destinate ai pedoni
 (art. 50 cpv. 2 ONC)
 Circolare ostacolando la carreggiata di strade secondarie con
 poco traffico (art. 50 cpv. 2 ONC)
-Inosservanza del segnale «Divieto di circolazione per mezzi
-simili a veicoli» (2.15.3; art. 19 cpv. 5 OSStr)
+Inosservanza del segnale «Divieto di circolazione per mezzi simili
+a veicoli» (2.15.3; art. 19 cpv. 5 OSStr)
 Impiego di mezzi simili a veicoli su aree di traffico non
 autorizzate (art. 50 cpv. 1 e 2 ONC)
 Inosservanza della precedenza ai pedoni (art. 50a cpv. 2 ONC)
 
-20
-20
-
-20
-20
-20
-
-10
-10
 20
 20
 20
