@@ -4,8 +4,8 @@ sr: "672.913.610"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/229"
 title: "Verordnung vom 30. April 2003 zum schweizerisch-deutschen Doppelbesteuerungsabkommen"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-229-20030701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-229-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Doppelbesteuerungsabkommen
 
 672.913.610
 
-vom 30. April 2003 (Stand am 3. Juni 2003)
+vom 30. April 2003 (Stand am 11. Januar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Bundesbeschluss vom 22. Juni 19511 über die Durchführung
@@ -36,30 +36,32 @@ Entlastung durch Erstattung
 1 Die in den Artikeln 10 und 11 des Abkommens vorgesehene Entlastung von Steu-
 
 ern von Dividenden und Zinsen wird von schweizerischer Seite durch volle oder
-teilweise Erstattung der Verrechnungssteuer gewährt. Artikel 3 bleibt vorbehalten.
+teilweise Erstattung der Verrechnungssteuer gewährt. Die Artikel 3 und 3a bleiben
+vorbehalten.3
 2 Diese Verordnung findet keine Anwendung auf die Erstattung der Verrechnungs-
 
 steuer, die die in der Bundesrepublik Deutschland ansässigen Personen schon nach
 der schweizerischen Bundesgesetzgebung beanspruchen können.
 Art. 2
 
-Antragstellung
+Rückerstattungsverfahren4
 
-1 Der in der Bundesrepublik Deutschland ansässige Anspruchsberechtigte3 hat die
+1 Der in der Bundesrepublik Deutschland ansässige Anspruchsberechtigte5 hat die
 
 Erstattung der Verrechnungssteuer mit Formular 85 zu beantragen.
 2 Der Antragsteller hat den Antrag im Doppel auszufüllen und beide Ausfertigungen
 
 dem für ihn zuständigen deutschen Finanzamt zu unterbreiten. Dieses behält eine
-Ausfertigung und gibt das für die Eidgenössische Steuerverwaltung bestimmte
-Exemplar mit der auf dem Formular vorgesehenen Bestätigung dem Antragsteller
-zurück.
 AS 2003 1337
 1
 SR 672.2
 2
 SR 0.672.913.62
 3
+Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
+4
+Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
+5
 In dieser Verordnung werden Personen geschlechtergerecht bezeichnet, sofern
 dadurch die Lesbarkeit nicht beeinträchtigt wird. Wo Personenbezeichnungen nur in der
 maskulinen Form stehen, sind, sofern darunter natürliche Personen verstanden werden,
@@ -71,55 +73,93 @@ stets solche beiderlei Geschlechts gemeint.
 
 Doppelbesteuerung
 
+Ausfertigung und gibt das für die Eidgenössische Steuerverwaltung bestimmte
+Exemplar mit der auf dem Formular vorgesehenen Bestätigung dem Antragsteller
+zurück.
 3 Der Antragsteller hat die bestätigte Ausfertigung des Antrages innert drei Jahren
+
 nach Ablauf des Kalenderjahres, in dem die Dividenden oder Zinsen fällig geworden
 sind, der Eidgenössischen Steuerverwaltung in Bern einzureichen.
-
-Art. 3
-
-Dividenden aus wesentlichen Beteiligungen
-
-1 Einer schweizerischen Gesellschaft kann auf Gesuch hin bewilligt werden, vom
-
-Abzug der Verrechnungssteuer auf Dividenden abzusehen, wenn der in Deutschland
-ansässige Anspruchsberechtigte eine Gesellschaft ist, die unmittelbar über mindestens 20 Prozent des Kapitals der die Dividenden zahlenden Gesellschaft verfügt.
-2 Die die Dividenden zahlende Gesellschaft muss das Gesuch mit Formular 107 bei
-der Eidgenössischen Steuerverwaltung innert 30 Tagen nach Fälligkeit der Dividende zusammen mit dem amtlichen Erhebungsformular unaufgefordert einreichen.
-Gleichzeitig muss sie nachweisen, dass die deutsche Gesellschaft unmittelbar über
-mindestens 20 Prozent des Gesellschaftskapitals verfügt.
-
-Art. 4
-
-Prüfung und Entscheid
-
-1 Die Eidgenössische Steuerverwaltung prüft den Antrag auf seine Berechtigung und
+4 Die Eidgenössische Steuerverwaltung prüft den Antrag auf seine Berechtigung und
 
 seine Richtigkeit. Notwendige ergänzende Auskünfte und Beweismittel holt sie
-direkt beim Antragsteller ein.
-2 Die Eidgenössische Steuerverwaltung teilt das Prüfungsergebnis dem Antragsteller
+direkt beim Antragsteller ein.6
+5 Die Eidgenössische Steuerverwaltung teilt das Prüfungsergebnis dem Antragsteller
 
 schriftlich mit und überweist den Erstattungsbetrag an die im Antrag angegebene
-Adresse.
-3 Wird ein Antrag ganz oder teilweise abgewiesen, so kann der Antragsteller einen
-Entscheid verlangen. Dieser wird mit einer Begründung und einer Rechtsmittelbelehrung durch eingeschriebenen Brief eröffnet.
-4 Im Fall von wesentlichen Beteiligungen nach Artikel 3 nimmt die Eidgenössische
+Adresse.7
+6 Wird ein Antrag ganz oder teilweise abgewiesen, so kann der Antragsteller von der
 
-Steuerverwaltung eine Nachprüfung vor. Ergibt diese, dass vom Meldeverfahren zu
-Unrecht Gebrauch gemacht wurde, so ist die Verrechnungssteuer nachzuerheben;
-wird die Steuerforderung bestritten, so trifft die Eidgenössische Steuerverwaltung
-einen entsprechenden Entscheid. Vorbehalten bleibt die Einleitung eines Strafverfahrens.
-5 Gegen den Entscheid der Eidgenössischen Steuerverwaltung kann innert 30 Tagen
+Eidgenössischen Steuerverwaltung einen Entscheid verlangen. Dieser wird mit einer
+Begründung und einer Rechtsmittelbelehrung eröffnet.8
+Art. 39
+
+Meldeverfahren für Dividenden aus wesentlichen Beteiligungen
+
+1 Die Eidgenössische Steuerverwaltung kann einer schweizerischen Gesellschaft auf
+
+Gesuch hin die Bewilligung erteilen, die einer deutschen Kapitalgesellschaft ausgerichteten Dividenden ohne Abzug der Verrechnungssteuer auszurichten, wenn die
+Voraussetzungen nach Artikel 10 Absatz 3 des Abkommens erfüllt sind.
+2 Das Gesuch ist vor Fälligkeit der Dividenden mit amtlichem Formular einzurei-
+
+chen.
+3 Die Eidgenössische Steuerverwaltung prüft das Gesuch. Eine Bewilligung wird nur
+
+erteilt, wenn feststeht, dass die deutsche Kapitalgesellschaft, auf die die Steuer zu
+überwälzen wäre, nach Artikel 10 Absatz 3 des Abkommens Anspruch auf die für
+wesentliche Beteiligungen vorgesehene Entlastung von dieser Steuer hat. Die Bewilligung wird schriftlich mitgeteilt und gilt drei Jahre.
+4 Wird
+
+das Gesuch ganz oder teilweise abgelehnt, so kann die schweizerische
+Gesellschaft von der Eidgenössischen Steuerverwaltung einen Entscheid verlangen.
+Dieser wird ihr mit einer Begründung und einer Rechtsmittelbelehrung eröffnet.
+
+5 Die die Dividenden zahlende schweizerische Gesellschaft muss der Eidgenössi-
+
+schen Steuerverwaltung unverzüglich Meldung erstatten, sobald die Voraussetzungen für die Beanspruchung des Meldeverfahrens nicht mehr erfüllt sind.
+
+6
+7
+8
+9
+
+2
+
+Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
+Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
+Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
+Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
+
+V zum schweizerisch-deutschen Doppelbesteuerungsabkommen
+
+Art. 3a10
+
+672.913.610
+
+Meldung an die Eidgenössische Steuerverwaltung
+
+1 Verfügt die die Dividenden zahlende schweizerische Gesellschaft über eine Bewil-
+
+ligung, so meldet sie die Ausrichtung der Dividende unaufgefordert und innert
+30 Tagen mit Formular 108. Dieses ist zusammen mit dem amtlichen Erhebungsformular bei der Eidgenössischen Steuerverwaltung einzureichen.
+2 Absatz 1 gilt auch, wenn ein Bewilligungsgesuch nicht eingereicht oder noch nicht
+
+darüber entschieden wurde. Liegt ein Bewilligungsgesuch nicht vor, so ist dieses
+zusammen mit dem Formular 108 nachzureichen. Ergibt die Prüfung der Eidgenössischen Steuerverwaltung, dass vom Meldeverfahren zu Unrecht Gebrauch gemacht
+wurde, so werden die Verrechnungssteuer und ein allfälliger Verzugszins nacherhoben. Wird die Nacherhebung bestritten, so trifft die Eidgenössische Steuerverwaltung einen Entscheid.
+3 Die Eidgenössische Steuerverwaltung kann den zuständigen deutschen Behörden
+
+Doppel der Formulare 108 übermitteln.
+Art. 411
+
+Rechtsmittel
+
+Gegen die Entscheide der Eidgenössischen Steuerverwaltung kann innert 30 Tagen
 nach der Eröffnung Einsprache erhoben werden. Der Einspracheentscheid der Eidgenössischen Steuerverwaltung kann innert 30 Tagen nach der Eröffnung mit
 Beschwerde bei der Eidgenössischen Steuerrekurskommission angefochten werden.
 Gegen den Beschwerdeentscheid der Eidgenössischen Steuerrekurskommission
 kann innert 30 Tagen nach der Eröffnung Verwaltungsgerichtsbeschwerde beim
 Schweizerischen Bundesgericht erhoben werden.
-
-2
-
-V zum schweizerisch-deutschen Doppelbesteuerungsabkommen
-
-672.913.610
 
 2. Abschnitt: Deutsche Quellensteuern von Dividenden, Zinsen und
 Lizenzgebühren
@@ -130,6 +170,10 @@ Antragsformulare
 In der Schweiz ansässige Personen, welche die in den Artikeln 10–12 des Abkommens vorgesehenen Entlastungen von den deutschen Quellensteuern beanspruchen
 wollen, haben dies auf den folgenden von den deutschen Behörden herausgegebenen
 Formularen zu beantragen:
+
+10
+11
+
 a.
 
 R-D 1: Dividenden und Zinsen, natürliche Personen;
@@ -150,14 +194,21 @@ e.
 
 R-D 5: Dividenden, Kapitalgesellschaften mit unmittelbarer Beteiligung
 von mindestens 10 Prozent.
+Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
+Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
 
+3
+
+672.913.610
 Art. 6
+
+Doppelbesteuerung
 
 Einreichung der Formulare
 
-1 Der Antrag ist in der vorgeschriebenen Anzahl Ausfertigungen, vollständig aus-
+1 Der Antrag ist in der vorgeschriebenen Anzahl Ausfertigungen, vollständig ausge-
 
-gefüllt und mit den erforderlichen Beilagen der für den Antragsteller zuständigen
+füllt und mit den erforderlichen Beilagen der für den Antragsteller zuständigen
 kantonalen Steuerbehörde zu unterbreiten.
 2 Wird im Antrag die Erstattung bereits erhobener Steuern verlangt, so soll er der
 
@@ -191,26 +242,30 @@ Beilagen, der Eidgenössischen Steuerverwaltung in Bern zu; diese behält
 eine Ausfertigung bei ihren Akten und leitet die andere mit den Beilagen an
 das Bundesamt für Finanzen in Bonn weiter.
 
-3
+4 Die
 
-672.913.610
-
-Doppelbesteuerung
-
-4 Die kantonalen Steuerbehörden und die Eidgenössische Steuerverwaltung sind
+kantonalen Steuerbehörden und die Eidgenössische Steuerverwaltung sind
 berechtigt, ergänzende Erhebungen anzustellen.
 
 3. Abschnitt: Allgemeiner Informationsaustausch
 Art. 8
-1 Für die Erteilung der in Artikel 27 Absatz 1 Buchstabe a des Abkommens vorgesehenen Auskünfte an die deutschen Behörden ist auf schweizerischer Seite die
+1 Für die Erteilung der in Artikel 27 Absatz 1 Buchstabe a des Abkommens vor-
+
+gesehenen Auskünfte an die deutschen Behörden ist auf schweizerischer Seite die
 Eidgenössische Steuerverwaltung zuständig. Deutsche Auskunftsbegehren, die bei
 anderen Behörden eingehen, sind an die Eidgenössische Steuerverwaltung weiterzuleiten.
 2 Über Anstände, die sich wegen der Erteilung solcher Auskünfte ergeben, entschei-
 
 det die Eidgenössische Steuerverwaltung.
 3 Gegen den Entscheid der Eidgenössischen Steuerverwaltung kann innert 30 Tagen
-nach der Eröffnung Einsprache erhoben werden. Der Einspracheentscheid der Eidgenössischen Steuerverwaltung kann innert 30 Tagen nach der Eröffnung mit
-Beschwerde bei der Eidgenössischen Steuerrekurskommission angefochten werden.
+
+nach der Eröffnung Einsprache erhoben werden. Der Einspracheentscheid der Eidgenössischen Steuerverwaltung kann innert 30 Tagen nach der Eröffnung mit Beschwerde bei der Eidgenössischen Steuerrekurskommission angefochten werden.
+4
+
+V zum schweizerisch-deutschen Doppelbesteuerungsabkommen
+
+672.913.610
+
 Gegen den Beschwerdeentscheid der Eidgenössischen Steuerrekurskommission
 kann innert 30 Tagen nach der Eröffnung Verwaltungsgerichtsbeschwerde beim
 Schweizerischen Bundesgericht erhoben werden.
@@ -225,9 +280,11 @@ Vorprüfung deutscher Ersuchen
 der zuständigen deutschen Behörden um Informationsaustausch bei
 Betrugsdelikten nach Artikel 27 Absatz 1 Buchstabe b des Abkommens werden von
 der Eidgenössischen Steuerverwaltung vorgeprüft.
-2 Kann einem Ersuchen um Informationsaustausch nicht entsprochen werden, so
-teilt die Eidgenössische Steuerverwaltung dies der zuständigen deutschen Behörde
-mit. Diese kann ihr Ersuchen ergänzen.
+
+2 Kann einem Ersuchen um Informationsaustausch nicht entsprochen werden, so teilt
+
+die Eidgenössische Steuerverwaltung dies der zuständigen deutschen Behörde mit.
+Diese kann ihr Ersuchen ergänzen.
 3 Zeigt die Vorprüfung, dass die Erfüllung der Voraussetzungen nach Artikel 27
 
 Absatz 1 Buchstabe b des Abkommens in Verbindung mit Ziffer 3 Buchstabe a des
@@ -238,16 +295,8 @@ nicht mitgeteilt werden.
 4 Die Eidgenössische Steuerverwaltung ersucht den Informationsinhaber gleichzei-
 
 tig, ihr die Informationen zuzustellen und eine betroffene Person mit ausländischem
-Wohnsitz aufzufordern, in der Schweiz einen Zustellungsbevollmächtigten zu
-bezeichnen.
-
-4
-
-V zum schweizerisch-deutschen Doppelbesteuerungsabkommen
-
+Wohnsitz aufzufordern, in der Schweiz einen Zustellungsbevollmächtigten zu bezeichnen.
 Art. 10
-
-672.913.610
 
 Beschaffung der Information
 
@@ -271,12 +320,19 @@ gerichtete Verfügung sowie eine Kopie des Ersuchens der zuständigen deutschen
 Behörde auch der betroffenen Person oder deren Zustellungsbevollmächtigtem,
 sofern im Ersuchen nicht ausdrücklich die Geheimhaltung verlangt wird.
 
+5
+
+672.913.610
+
+Doppelbesteuerung
+
 2 Hat
 
 eine betroffene Person mit ausländischem Wohnsitz keinen Zustellungsbevollmächtigten bezeichnet, so ist die Eröffnung von der zuständigen deutschen
 Behörde nach deutschem Recht vorzunehmen. Gleichzeitig setzt die Eidgenössische
 Steuerverwaltung der Person eine Frist zur Zustimmung zum Informationsaustausch
 oder zur Bestellung eines Zustellungsbevollmächtigten.
+
 3 Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akten
 
 nehmen. Die Akteneinsicht und die Teilnahme am Verfahren dürfen nur verweigert
@@ -284,8 +340,7 @@ werden:
 a.
 
 für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe
-nach Artikel 80b Absatz 2 des Rechtshilfegesetzes vom 20. März 19814
-bestehen; oder
+nach Artikel 80b Absatz 2 des Rechtshilfegesetzes vom 20. März 198112 bestehen; oder
 
 b.
 
@@ -310,20 +365,14 @@ sind vom Direktor der Eidgenössischen Steuerverwaltung
 oder von dessen Stellvertreter anzuordnen. Sie sind von besonders ausgebildeten
 Personen durchzuführen.
 
-4
+3 Ist
 
-SR 351.1
+Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet
+werden, so darf die besonders ausgebildete Person von sich aus eine Zwangsmassnahme durchführen. Die Massnahme ist innert drei Tagen vom Direktor der Eidgenössischen Steuerverwaltung oder von seinem Stellvertreter zu genehmigen.
 
-5
+4 Die Polizei der Kantone und Gemeinden unterstützt die Eidgenössische Steuerver-
 
-672.913.610
-
-Doppelbesteuerung
-
-3 Ist Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet werden, so darf die besonders ausgebildete Person von sich aus eine Zwangsmassnahme
-durchführen. Die Massnahme ist innert drei Tagen vom Direktor der Eidgenössischen Steuerverwaltung oder von seinem Stellvertreter zu genehmigen.
-4 Die Polizei der Kantone und Gemeinden unterstützt die Eidgenössische Steuerverwaltung bei der Durchführung der Zwangsmassnahmen.
-
+waltung bei der Durchführung der Zwangsmassnahmen.
 Art. 13
 
 Durchsuchung von Räumen
@@ -333,9 +382,22 @@ Durchsuchung von Räumen
 die im Zusammenhang mit dem Ersuchen um Informationsaustausch stehenden
 Gegenstände, Dokumente oder Unterlagen befinden.
 2 Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März
-19745 über das Verwaltungsstrafrecht.
+
+197413 über das Verwaltungsstrafrecht.
+
+12
+13
+
+6
+
+SR 351.1
+SR 313.0
+
+V zum schweizerisch-deutschen Doppelbesteuerungsabkommen
 
 Art. 14
+
+672.913.610
 
 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -346,10 +408,13 @@ geheimnisse zu durchsuchen.
 
 die im Zusammenhang mit dem Ersuchen um Informationsaustausch von Bedeutung
 sein könnten.
-3 Dem Inhaber der Gegenstände, Dokumente und Unterlagen oder dem Informationsinhaber ist Gelegenheit zu geben, sich vor der Durchführung über ihren Inhalt
-auszusprechen. Der Informationsinhaber muss bei der Lokalisierung und Identifizierung der Gegenstände, Dokumente und Unterlagen mitwirken.
-4 Kosten, die dem Inhaber oder dem Informationsinhaber aus den Zwangsmassnahmen entstehen, sind von diesen selber zu tragen.
+3 Dem Inhaber der Gegenstände, Dokumente und Unterlagen oder dem Informa-
 
+tionsinhaber ist Gelegenheit zu geben, sich vor der Durchführung über ihren Inhalt
+auszusprechen. Der Informationsinhaber muss bei der Lokalisierung und Identifizierung der Gegenstände, Dokumente und Unterlagen mitwirken.
+4 Kosten, die dem Inhaber oder dem Informationsinhaber aus den Zwangsmass-
+
+nahmen entstehen, sind von diesen selber zu tragen.
 Art. 15
 
 Vereinfachte Ausführung
@@ -366,17 +431,7 @@ Behörde.
 Gegenstände, Dokumente oder Unterlagen nach den Artikeln 10 ff. beschafft und
 mittels Schlussverfügung übermittelt.
 
-5
-
-6
-
-SR 313.0
-
-V zum schweizerisch-deutschen Doppelbesteuerungsabkommen
-
 Art. 16
-
-672.913.610
 
 Abschluss des Verfahrens
 
@@ -385,16 +440,25 @@ Abschluss des Verfahrens
 Darin äussert sie sich zur Frage, ob ein Abgabebetrug vorliegt, und entscheidet über
 die Übermittlung von Gegenständen, Dokumenten und Unterlagen an die zuständige
 deutsche Behörde.
-2 Die Verfügung wird der betroffenen Person oder ihrem Zustellungsbevollmächtigten eröffnet.
+2 Die Verfügung wird der betroffenen Person oder ihrem Zustellungsbevollmächtig-
+
+ten eröffnet.
 3 Hat
 
 eine betroffene Person mit ausländischem Wohnsitz keinen Zustellungsbevollmächtigten bezeichnet, so erfolgt die Eröffnung durch Publikation im Bundesblatt.
+
 4 Nach Eintritt der Rechtskraft der Schlussverfügung sowie im Rahmen der verein-
 
 fachten Ausführung nach Artikel 15 können die der zuständigen deutschen Behörde
 übermittelten Informationen von der Eidgenössischen Steuerverwaltung verwendet
 werden.
+
+7
+
+672.913.610
 Art. 17
+
+Doppelbesteuerung
 
 Rechtsmittel
 
@@ -415,7 +479,7 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Februar 19736 zum schweizerisch-deutschen Doppelbesteuerungsabkommen wird aufgehoben.
+Die Verordnung vom 7. Februar 197314 zum schweizerisch-deutschen Doppelbesteuerungsabkommen wird aufgehoben.
 Art. 19
 
 Übergangsbestimmungen
@@ -423,26 +487,19 @@ Art. 19
 1 Das in Artikel 3 festgelegte Verfahren ist anwendbar auf Dividenden, die nach dem
 
 30. Juni 2003 fällig werden.
-
-6
-
-[AS 1973 296]
-
-7
-
-672.913.610
-
-Doppelbesteuerung
-
 2 Im Falle von Dividenden nach Artikel 3, die zwischen dem 1. Januar 2002 und
+
 dem 30. Juni 2003 fällig geworden sind, wird auf Antrag hin eine Rückerstattung
 von 35 Prozent gewährt. Sofern bereits eine Erstattung von 30 Prozent erfolgt ist,
 werden die restlichen 5 Prozent auf zusätzlichen Antrag hin erstattet.
-
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2003 in Kraft.
 
+14
+
 8
+
+[AS 1973 296]
