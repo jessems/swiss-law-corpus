@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Loi fédérale du 13 décembre 1996 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Loi sur le contrôle des biens, LCB)"
 short: "LCB"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20030101-fr-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20040801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20040801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ et militaires et des biens militaires spécifiques
 946.202
 
 (Loi sur le contrôle des biens, LCB)
-du 13 décembre 1996 (Etat le 26 novembre 2002)
+du 13 décembre 1996 (Etat le 27 juillet 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu la compétence de la Confédération en matière de relations extérieures1;
+vu la compétence de la Confédération en matière de relations extérieures1,
 vu l’art. 64bis de la constitution fédérale2;3
 vu le message du Conseil fédéral du 22 février 19954,
 arrête:
@@ -38,9 +38,9 @@ Art. 2
 
 Champ d’application
 
-1 Relèvent de la présente loi les biens à double usage et les biens militaires spécifi-
+1 Relèvent de la présente loi les biens à double usage et les biens militaires spéci-
 
-ques qui font l’objet d’accords internationaux.
+fiques qui font l’objet d’accords internationaux.
 2 Le Conseil fédéral détermine les biens à double usage et les biens militaires spéci-
 
 fiques qui, faisant l’objet de mesures de contrôle internationales non obligatoires du
@@ -58,7 +58,7 @@ Cette compétence correspond à l’art. 54, al. 1 de la cst. du 18 avril 1999 (
 3
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
-biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
 4
 FF 1995 II 1251
 5
@@ -69,7 +69,6 @@ RS 732.0
 1
 
 946.202
-
 Art. 3
 
 Commerce extérieur
@@ -114,7 +113,8 @@ Application d’accords internationaux
 En application d’accords internationaux, le Conseil fédéral peut:
 a.
 
-instaurer le régime du permis et l’obligation de déclarer, et ordonner des mesures de surveillance concernant:
+instaurer le régime du permis et l’obligation de déclarer, et ordonner des
+mesures de surveillance concernant:
 1.7 la recherche, le développement, la fabrication, l’entreposage, le transfert et l’utilisation de biens;
 2. l’importation, l’exportation, le transit et le courtage de biens;
 
@@ -186,8 +186,8 @@ Retrait du permis
 
 les conditions du refus, mentionnées à l’art. 6, sont remplies.
 2 Le permis peut être retiré si les conditions et les charges dont il est assorti ne sont
-pas observées.
 
+pas observées.
 Art. 8
 
 Mesures visant certains pays de destination
@@ -219,7 +219,7 @@ depuis le 1er janv. 2003 (RS 946.231).
 Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
 sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
 vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 171.11).
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 
 3
 
@@ -239,9 +239,9 @@ Obligation de renseigner
 
 fournir aux organes de contrôle tous les renseignements et documents nécessaires à
 l’appréciation globale d’un cas ou à un contrôle.
-2 Est tenu à la même obligation quiconque est assujetti d’une autre manière aux me-
+2 Est tenu à la même obligation quiconque est assujetti d’une autre manière aux
 
-sures de contrôle prévues par la présente loi.
+mesures de contrôle prévues par la présente loi.
 Art. 10
 
 Attributions des organes de contrôle
@@ -249,10 +249,10 @@ Attributions des organes de contrôle
 1 Les organes de contrôle sont autorisés à pénétrer dans les locaux commerciaux des
 
 personnes tenues de fournir des renseignements et à les visiter, pendant les heures
-habituelles de travail et sans préavis; ils ont aussi le droit de prendre connaissance
-de tous les documents utiles. Ils séquestrent les pièces à conviction. Sont réservées
-des prescriptions plus rigoureuses du droit de procédure en cas de présomption
-d’actes punissables.
+habituelles de travail et sans préavis; ils ont aussi le droit de prendre connaissance de
+tous les documents utiles. Ils séquestrent les pièces à conviction. Sont réservées des
+prescriptions plus rigoureuses du droit de procédure en cas de présomption d’actes
+punissables.
 2 Ils peuvent faire appel aux organes de police des cantons et des communes ainsi
 
 qu’aux organes d’enquête de l’administration des douanes. En présence d’indices
@@ -260,7 +260,9 @@ d’infraction à la présente loi, ils peuvent faire appel aux organes de polic
 3 Les organes de contrôle sont habilités, dans la limite des objectifs de la présente
 
 loi, à traiter des données personnelles. En ce qui concerne les données personnelles
-sensibles, seules peuvent être traitées les données sur des poursuites ou des sanctions pénales et administratives. Le traitement d’autres données personnelles sensibles est autorisé lorsqu’il est indispensable au règlement d’un cas.
+sensibles, seules peuvent être traitées les données sur des poursuites ou des sanctions
+pénales et administratives. Le traitement d’autres données personnelles sensibles est
+autorisé lorsqu’il est indispensable au règlement d’un cas.
 4 Les organes de contrôle sont tenus au secret de fonction et doivent prendre, dans la
 
 limite de leurs compétences, toutes les précautions propres à éviter l’espionnage
@@ -327,7 +329,8 @@ conditions et les charges prévues dans un permis;
 c.
 
 dans une demande, donne des indications fausses ou incomplètes alors
-qu’elles sont essentielles pour l’octroi d’un permis, ou utilise une telle demande faite par un tiers;
+qu’elles sont essentielles pour l’octroi d’un permis, ou utilise une telle
+demande faite par un tiers;
 
 d.
 
@@ -350,8 +353,8 @@ doivent pas être livrés.
 privative de liberté pourra être assortie d’une amende de 5 millions de francs au
 plus.
 3 Si l’auteur a agi par négligence, la peine sera l’emprisonnement pour six mois au
-plus ou une amende pouvant s’élever jusqu’à 100 000 francs.
 
+plus ou une amende pouvant s’élever jusqu’à 100 000 francs.
 Art. 15
 
 Contraventions
@@ -379,8 +382,8 @@ sion se référant aux dispositions pénales du présent art., sans que son comp
 2 La tentative et la complicité sont punissables.
 3 Si l’auteur agit par négligence, la peine sera une amende de 40 000 francs au plus.
 4 L’action pénale se prescrit par cinq ans. En cas d’interruption de la prescription, ce
-délai ne peut être dépassé de plus de la moitié.
 
+délai ne peut être dépassé de plus de la moitié.
 Art. 15a13
 
 Inobservation de prescriptions d’ordre
@@ -405,30 +408,27 @@ Infractions dans les entreprises
 
 En cas d’infraction commise dans une entreprise, l’art. 6 de la loi fédérale du
 22 mars 1974 sur le droit pénal administratif14 est applicable.
-Art. 17
+Art. 1715
 
 Confiscation de matériel
 
 Le juge prononce, alors même qu’aucune personne déterminée n’est punissable, la
 confiscation du matériel en cause si aucune garantie ne peut être donnée pour une
 utilisation ultérieure conforme au droit. Le matériel confisqué ainsi que le produit
-éventuel de sa liquidation sont dévolus à la Confédération.
+éventuel de sa liquidation sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales
+confisquées16.
 Art. 18
 
 Juridiction, obligation de dénoncer
 
 1 La poursuite et le jugement des infractions visées aux art. 14 et 15 relèvent de la
 
-juridiction pénale fédérale.15
-1bis La loi fédérale du 22 mars 1974 sur le droit pénal administratif16 est applicable à
-
-la poursuite et au jugement des infractions visées à l’art. 15a.17
+juridiction pénale fédérale.17
 
 13
 
 14
 15
-
 16
 17
 
@@ -436,21 +436,23 @@ la poursuite et au jugement des infractions visées à l’art. 15a.17
 
 Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
 sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
-vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
 RS 313.0
+Nouvelle teneur selon le ch. 6 de l'annexe à la LF du 19 mars 2004 sur le partage des
+valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+RS 312.4
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
-biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
-RS 313.0
-Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
-sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
-vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
 
 Loi sur le contrôle des biens
 
 946.202
 
+1bis La loi fédérale du 22 mars 1974 sur le droit pénal administratif18 est applicable à
+la poursuite et au jugement des infractions visées à l’art. 15a.19
 2 Les autorités habilitées à délivrer les permis et chargées du contrôle, les organes de
+
 police des cantons et des communes, ainsi que les organes des douanes sont tenus de
 dénoncer au Ministère public de la Confédération les infractions à la présente loi
 qu’ils ont découvertes ou dont ils ont eu connaissance dans l’exercice de leurs fonctions.
@@ -489,6 +491,9 @@ question sont liées par le secret de fonction ou par un devoir de discrétion
 2 Elles peuvent notamment requérir des autorités étrangères ainsi que des organisations ou enceintes internationales la communication des données nécessaires. Pour
 les obtenir, elles peuvent leur fournir des données sur:
 
+18
+19
+
 a.
 
 la nature, la quantité, le lieu de destination et d’utilisation, l’usage, ainsi que
@@ -502,6 +507,17 @@ des biens;
 c.
 
 les modalités financières de l’opération.
+
+RS 313.0
+Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
+sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
+vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
+
+7
+
+946.202
+
+Commerce extérieur
 
 3 Si l’Etat étranger accorde la réciprocité, elles peuvent communiquer les données
 
@@ -518,18 +534,12 @@ judiciaire internationale.
 4 Les autorités fédérales mentionnées au premier alinéa peuvent également commu-
 
 niquer les données en question à des organisations internationales ou à des enceintes
-7
-
-946.202
-
-Commerce extérieur
-
 internationales si les conditions prévues à l’al. 3 sont réunies, nonobstant l’exigence
 de réciprocité.
 5 Les dispositions relatives à l’entraide judiciaire internationale en matière pénale
-sont réservées.
 
-Art. 2118
+sont réservées.
+Art. 2120
 
 Service d’information
 
@@ -545,7 +555,8 @@ Art. 22
 Exécution
 
 1 Le Conseil fédéral arrête les dispositions d’exécution.
-2 Le Département fédéral de l’économie19 peut adapter les listes que le Conseil fédéral établit en application de l’art. 2, al. 1 et 2, et de l’art. 8, al. 2, let. b.
+2 Le Département fédéral de l’économie21 peut adapter les listes que le Conseil
+fédéral établit en application de l’art. 2, al. 1 et 2, et de l’art. 8, al. 2, let. b.
 
 Art. 23
 
@@ -554,17 +565,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 199720
+Date de l’entrée en vigueur: 1er octobre 199722
 
-18
-
-19
 20
+
+21
+22
 
 8
 
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
-biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 ACF du 25 juin 1997 (RO 1997 1703)
