@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Verordnung des UVEK vom 18. September 1995 über die Lufttüchtigkeit von Luftfahrzeugen (VLL)"
 short: "VLL"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20001001-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.215.1
 
 (VLL)
-vom 18. September 1995 (Stand am 10. Oktober 2000)
+vom 18. September 1995 (Stand am 6. April 2004)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation1,
@@ -58,8 +58,8 @@ AS 1995 4897
 1
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
-2
 SR 748.0
+2
 3
 SR 748.01
 
@@ -111,11 +111,6 @@ Grundsatz
 Das Bundesamt stellt das für die Zulassung eines Luftfahrzeuges zum Verkehr oder
 eines Baumusters erforderliche Lufttüchtigkeits- oder Baumusterzeugnis aufgrund
 einer amtlichen Prüfung aus.
-Art. 8
-
-Lufttüchtigkeitskategorien
-
-1 Im Lufttüchtigkeitszeugnis wird ein Luftfahrzeug zugeteilt:
 
 4
 5
@@ -135,7 +130,13 @@ Bezugsadresse in der Schweiz: Technischer Fachbuch-Vertrieb AG, Spitalstrasse 12
 
 Lufttüchtigkeit von Luftfahrzeugen
 
+Art. 8
+
 748.215.1
+
+Lufttüchtigkeitskategorien
+
+1 Im Lufttüchtigkeitszeugnis wird ein Luftfahrzeug zugeteilt:
 
 a.
 
@@ -167,9 +168,9 @@ nötigten Unterlagen über die Lufttüchtigkeitsanforderungen selbst zu beschaff
 sung erforderlichen Unterlagen und deren Nachträge kostenlos zuzustellen. Diese
 sind in englischer Sprache oder in einer Amtssprache abzufassen.
 5 Das Bundesamt kann ausländische Baumusterzeugnisse anerkennen, die nach vom
+
 Bundesamt festgelegten oder anerkannten Lufttüchtigkeitsanforderungen (Art. 10)
 ausgestellt worden sind.
-
 Art. 10
 
 Lufttüchtigkeitsanforderungen
@@ -198,7 +199,6 @@ Das Bundesamt legt in einem Anhang zum Lufttüchtigkeitszeugnis den Zulassungsbe
 3
 
 748.215.1
-
 Art. 12
 
 Luftfahrt
@@ -351,9 +351,11 @@ f.
 
 die Kontrollen über laufzeitenbegrenzte Luftfahrzeugteile.
 
-2 Das Bundesamt kann verlangen, dass für andere Luftfahrzeugteile Technische Ak-
+2 Das
 
-ten zu führen sind.
+Bundesamt kann verlangen, dass für andere Luftfahrzeugteile Technische
+Akten zu führen sind.
+
 3 Die Aufzeichnungen in den Technischen Akten sowie die Meldungen betreffend
 
 die Behebung von technischen Störungen und Mängeln (Art. 29) an das Bundesamt
@@ -366,7 +368,9 @@ Flugreisebuch und ähnliche Unterlagen
 
 nes Flugreisebuch oder ein gleichwertiges, vom Bundesamt anerkanntes Dokument
 zu führen.
-2 Die Besatzung nimmt die Eintragungen spätestens nach dem letzten Flug des betreffenden Tages vor und bestätigt sie mit der Unterschrift. Muss das Flugreisebuch
+2 Die Besatzung nimmt die Eintragungen spätestens nach dem letzten Flug des be-
+
+treffenden Tages vor und bestätigt sie mit der Unterschrift. Muss das Flugreisebuch
 nicht an Bord mitgeführt werden (Art. 22 Abs. 2), so hat der Halter oder die Halterin
 dafür zu sorgen, dass es spätestens am Tag nach dem Flug nachgeführt wird.
 3 Für Segelflugzeuge ist eine Flugstundenkontrolle, für Freiballone ein Fahrtenbuch
@@ -581,8 +585,9 @@ b.
 
 Unterhaltsarbeiten und Bereitstellungsarbeiten.
 
-2 Das Bundesamt legt den Umfang des jährlichen Mindestunterhaltes (Annual Inspection) im Einzelfall fest (Technische Mitteilung, Art. 50).
+2 Das Bundesamt legt den Umfang des jährlichen Mindestunterhaltes (Annual In-
 
+spection) im Einzelfall fest (Technische Mitteilung, Art. 50).
 Art. 28
 
 Einbau von Luftfahrzeugteilen
@@ -595,10 +600,9 @@ Meldepflicht bei technischen Störungen und Mängeln
 Art. 29
 1 Werden während des Betriebes eines Luftfahrzeuges technische Störungen, Mängel
 
-oder anormale Beanspruchungen festgestellt, so muss die Besatzung diese im
-Flugreisebuch oder in einem gleichwertigen Dokument eintragen und dem Halter
-oder der Halterin oder der dafür bezeichneten Stelle unverzüglich melden. Ist nichts
-zu beanstanden, muss die Besatzung dies ebenfalls eintragen.
+oder anormale Beanspruchungen festgestellt, so muss die Besatzung diese im Flugreisebuch oder in einem gleichwertigen Dokument eintragen und dem Halter oder
+der Halterin oder der dafür bezeichneten Stelle unverzüglich melden. Ist nichts zu
+beanstanden, muss die Besatzung dies ebenfalls eintragen.
 2 Ist kein Flugreisebuch vorgeschrieben (Art. 20 Abs. 3) oder wird dieses nicht an
 
 Bord mitgeführt (Art. 22 Abs. 2), so hat der Halter oder die Halterin dafür zu sorgen,
@@ -616,109 +620,186 @@ Luftfahrt
 
 7. Kapitel: Durchführung von Unterhaltsarbeiten
 1. Abschnitt: Grundsatz
-Art. 30
-1 Vorbehältlich der nachfolgenden Bestimmungen richtet sich die Berechtigung zur
+Art. 308
+Vorbehältlich strengerer Vorschriften des Inhabers des Baumusterzeugnisses richtet
+sich die Berechtigung zur Durchführung und Bescheinigung von Unterhaltsarbeiten
+nach den Artikeln 31–35.
 
-Durchführung und Bescheinigung von Unterhaltsarbeiten für:
-a.
-
-Unterhaltsbetriebe nach der Verordnung vom 20. Oktober 19958 über die
-Luftfahrzeug-Unterhaltsbetriebe (VJAR-145);
-
-b.
-
-Inhaber einer Lizenz gemäss JAR-66 nach der Verordnung vom 25. August
-20009 über das Lizenzwesen für Luftfahrzeug-Unterhaltspersonal (VJAR-66);
-
-c.
-
-Luftfahrzeugkontrolleure, Luftfahrzeugmechaniker, Fachspezialisten und
-Inhaber einer persönlichen Ermächtigung nach der Verordnung vom
-25. August 200010 über das Luftfahrzeug-Unterhaltspersonal (VUP).11
-
-2 Die
-
-entsprechenden Berechtigungen von Herstellerbetrieben richten sich nach
-JAR 21.
-
-3 Vorbehalten bleiben strengere Vorschriften des Inhabers des Baumusterzeugnisses.
-
-2. Abschnitt: Luftfahrzeuge für gewerbsmässige Flüge
+2. Abschnitt:9 Luftfahrzeuge im gewerbsmässigen Einsatz
 Art. 31
-Unter Vorbehalt von Artikel 34 dürfen Unterhaltsarbeiten an Luftfahrzeugen, die für
-gewerbsmässige Flüge zugelassen sind, nur durch einen dazu berechtigen Unterhaltsbetrieb ausgeführt und bescheinigt werden.
+1 Unterhaltsarbeiten an Luftfahrzeugen, die nach der Verordnung vom 8. September
+199710 über den Betrieb von Flugzeugen im gewerbsmässigen Lufttransport (VJAROPS 1) eingesetzt werden, dürfen nur durch einen nach der Verordnung 1 vom
+20. Oktober 199511 über die Luftfahrzeug-Unterhaltsbetriebe (VJAR-145) berechtigen Unterhaltsbetrieb ausgeführt oder bescheinigt werden.
+2 Unterhaltsarbeiten an Helikoptern, die nach der Verordnung vom 23. November
 
-3. Abschnitt: Luftfahrzeuge für nichtgewerbsmässige Flüge
-Art. 32
+197312 über die Betriebsregeln im gewerbsmässigen Luftverkehr (VBR 1) für den
+Transport von Personen oder Sachen eingesetzt werden, dürfen nur durch einen nach
+VJAR-145 berechtigten Unterhaltsbetrieb ausgeführt oder bescheinigt werden.
+3 Unterhaltsarbeiten an Luftfahrzeugen, die für andere gewerbsmässige Flüge als
 
-Flugzeuge und Helikopter
-
-Unterhaltsarbeiten an Flugzeugen und Helikoptern, die nur für nichtgewerbsmässige
-Flüge zugelassen sind, dürfen durch einen dazu berechtigten Unterhaltsbetrieb, Herstellerbetrieb, Luftfahrzeugkontrolleur, Luftfahrzeugmechaniker oder Fachspezialisten ausgeführt und bescheinigt werden.
+solche nach Abs. 1 und 2 eingesetzt werden, dürfen nur durch einen nach VJAR-145
+oder nach der Verordnung 2 vom 19. März 200413 über Luftfahrzeug-Unterhaltsbetriebe (V 2 LUb) berechtigen Unterhaltsbetrieb ausgeführt oder bescheinigt
+werden.
 
 8
 9
 10
 11
+12
+13
 
 10
 
+Fassung gemäss Anhang 2 Ziff. 3 der V 2 vom 19. März 2004 über LuftfahrzeugUnterhaltsbetriebe (SR 748.127.4).
+Fassung gemäss Anhang 2 Ziff. 3 der V 2 vom 19. März 2004 über LuftfahrzeugUnterhaltsbetriebe (SR 748.127.4).
+SR 748.127.8
 SR 748.127.3
-SR 748.122.22
-SR 748.127.2
-Fassung gemäss Art. 7 Ziff. 2 der V vom 25. Aug. 2000 über das Lizenzwesen für
-Luftfahrzeug-Unterhaltspersonal, in Kraft seit 1. Okt. 2000 (SR 748.127.22).
+SR 748.127.1
+SR 748.127.4
 
 Lufttüchtigkeit von Luftfahrzeugen
 
-Art. 33
-
 748.215.1
 
-Sonderfälle
+3. Abschnitt:14 Andere Luftfahrzeuge
+Art. 32
 
-1 Das Bundesamt kann dem Halter oder der Halterin eines einmotorigen Flugzeuges
+Flugzeuge und Helikopter
 
-mit Kolbentriebwerk oder eines Luftfahrzeuges der Sonderkategorie bewilligen, bestimmte kleine Unterhaltsarbeiten am Luftfahrzeug sowie an den eingebauten Luftfahrzeugteilen selbst auszuführen und zu bescheinigen. Das Bundesamt erlässt dazu
-Richtlinien (Technische Mitteilung, Art. 50).
-2 Es kann ausnahmsweise einem Halter oder einer Halterin nach Absatz 1 bewilli-
+1 Unterhaltsarbeiten
 
-gen, auch einzelne grosse Unterhaltsarbeiten durchzuführen. Diese müssen von einem dazu berechtigten Unterhaltsbetrieb, Luftfahrzeugkontrolleur oder Fachspezialisten überwacht und bescheinigt werden.
-3 Hat der Halter oder die Halterin ein Luftfahrzeug der Sonderkategorie selber her-
+an Flugzeugen mit einer höchstzulässigen Abflugmasse von
+mehr als 5700 kg oder an Helikoptern mit einer höchstzulässigen Abflugmasse von
+mehr als 3175 kg, die der Standardkategorie zugeteilt sind, dürfen nur durch einen
+nach VJAR-14515 berechtigten Unterhaltsbetrieb ausgeführt oder bescheinigt werden.
+2 Unterhaltsarbeiten an Flugzeugen und Helikoptern, die regelmässig zur Schulung
 
-gestellt, so ist er oder sie berechtigt, die Unterhaltsarbeiten nach den Unterhaltsunterlagen selbst durchzuführen und zu bescheinigen. Die Bescheinigungen sind nur
-gültig, solange das Luftfahrzeug und die darin eingebauten Luftfahrzeugteile in der
-Sonderkategorie zugelassen sind.
-4 Stellt das Bundesamt Mängel im Unterhalt im Sinne von Absatz 3 fest, so kann es
-die Durchführung von Unterhaltsarbeiten verbieten.
+verwendet werden, dürfen unter Vorbehalt von Absatz 1 nur durch einen nach
+VJAR-145 oder nach V 2 LUb16 berechtigten Unterhaltsbetrieb ausgeführt oder
+bescheinigt werden. Das Bundesamt erlässt Richtlinien.
+3 Unterhaltsarbeiten an allen übrigen Flugzeugen und Helikoptern dürfen ausgeführt
 
-4. Abschnitt: Segelflugzeuge, Motorsegler und Freiballone
-Art. 34
-1 Unterhaltsarbeiten an Segelflugzeugen, Motorseglern und Freiballonen sowie an
+oder bescheinigt werden durch:
+a.
 
-den darin eingebauten Luftfahrzeugteilen dürfen von Herstellerbetrieben, Haltern
-oder Halterinnen oder dazu berechtigten Luftfahrzeugkontrolleuren, Luftfahrzeugmechanikern oder Fachspezialisten ausgeführt und bescheinigt werden. Die Berechtigten müssen über die erforderlichen technischen Kenntnisse, Unterhaltsunterlagen,
-Werkzeuge und Einrichtungen verfügen.
-2 Artikel 33 Absätze 3 und 4 sind sinngemäss anwendbar.
+das Luftfahrzeug-Unterhaltspersonal, soweit es nach der Verordnung vom
+25. August 200017 über das Lizenzwesen für Luftfahrzeug-Unterhaltspersonal (VJAR-66) oder der Verordnung vom 25. August 200018 über das
+Luftfahrzeug-Unterhaltspersonal (VUP) dazu berechtigt ist und soweit es
+über die erforderlichen Unterhaltsunterlagen, Werkzeuge und Einrichtungen
+verfügt;
 
-5. Abschnitt: Luftfahrzeugteile
-Art. 35
-1 Unterhaltsarbeiten an Luftfahrzeugteilen zum Einbau in Luftfahrzeuge, die für ge-
+b.
 
-werbsmässige Flüge zugelassen sind, dürfen nur von einem dazu berechtigten Unterhaltsbetrieb ausgeführt und bescheinigt werden.
-2 Unterhaltsarbeiten an den übrigen Luftfahrzeugteilen dürfen nur von dazu berech-
+die Unterhaltsbetriebe, soweit sie nach VJAR-145 oder V 2 LUb dazu
+berechtigt sind;
 
-tigten Unterhaltsbetrieben, Herstellerbetrieben und Fachspezialisten ausgeführt und
-bescheinigt werden.
-3 Für die Berechtigung zur Durchführung von Unterhaltsarbeiten an Luftfahrzeugtei-
+c.
 
-len, die zum Einbau in Segelflugzeuge, Motorsegler und Freiballone bestimmt sind,
-ist Artikel 34 sinngemäss anwendbar.
+die Herstellerbetriebe, soweit sie nach JAR 21 dazu berechtigt sind.
+
+Art. 33
+
+Segelflugzeuge, Motorsegler, Ballone und Luftschiffe
+
+1 Unterhaltsarbeiten an Segelflugzeugen, Motorseglern, Luftschiffen und Ballonen
+
+dürfen ausgeführt oder bescheinigt werden durch:
+
+14
+15
+16
+17
+18
+19
+20
+21
+
+a.
+
+die Halter oder Halterinnen, soweit sie über die erforderlichen technischen
+Kenntnisse, Unterhaltsunterlagen, Werkzeuge und Einrichtungen verfügen;
+
+b.
+
+das Luftfahrzeug-Unterhaltspersonal, soweit es nach VJAR-6619 oder VUP20
+dazu berechtigt ist und soweit es über die erforderlichen Unterhaltsunterlagen, Werkzeuge und Einrichtungen verfügt;
+
+c.
+
+die Unterhaltsbetriebe, soweit sie nach V 2 LUb21 berechtigt sind;
+
+d.
+
+die Herstellerbetriebe, soweit sie nach JAR 21 dazu berechtigt sind.
+
+Fassung gemäss Anhang 2 Ziff. 3 der V 2 vom 19. März 2004 über LuftfahrzeugUnterhaltsbetriebe (SR 748.127.4).
+SR 748.127.3
+SR 748.127.4
+SR 748.127.22
+SR 748.127.2
+SR 748.127.22
+SR 748.127.2
+SR 748.127.4
+
 11
 
 748.215.1
 
 Luftfahrt
+
+2 Artikel 34 Absätze 2 und 4 sind sinngemäss anwendbar.
+
+4. Abschnitt: ...22
+Art. 3423
+
+Sonderfälle
+
+1 Das Bundesamt kann dem Halter oder der Halterin eines einmotorigen Flugzeuges
+
+mit Kolbentriebwerk oder eines Luftfahrzeuges der Sonderkategorie bewilligen,
+bestimmte kleine Unterhaltsarbeiten am Luftfahrzeug selbst durchzuführen und zu
+bescheinigen. Das Bundesamt erlässt dazu Richtlinien.
+2 Es kann ausnahmsweise einem Halter oder einer Halterin nach Absatz 1 bewilli-
+
+gen, auch einzelne grosse Unterhaltsarbeiten durchzuführen. Diese müssen von
+einem dazu berechtigten Unterhaltsbetrieb, Luftfahrzeugkontrolleur oder Fachspezialisten überwacht und bescheinigt werden.
+3 Hat
+
+der Halter oder die Halterin ein Luftfahrzeug der Sonderkategorie selber
+hergestellt, so ist er oder sie berechtigt, die Unterhaltsarbeiten nach den Unterhaltsunterlagen selbst durchzuführen und zu bescheinigen. Die Bescheinigungen sind nur
+gültig, solange das Luftfahrzeug in der Sonderkategorie zugelassen ist.
+
+4 Die verantwortliche Person für den Unterhalt an einem Luftfahrzeug der Unter-
+
+kategorie «Historisch» in der Sonderkategorie muss vom Halter ernannt und dem
+Bundesamt gemeldet werden. Sie ist ermächtigt, Unterhaltsarbeiten auszuführen, zu
+überwachen und zu bescheinigen.
+5 Stellt das Bundesamt Mängel im Unterhalt nach den Absätzen 1–3 fest, so kann es
+
+der betroffenen Person die Bewilligung entziehen.
+
+5. Abschnitt: ...24
+Art. 3525
+
+Luftfahrzeugteile
+
+Für die Berechtigung zur Durchführung von Unterhaltsarbeiten an Luftfahrzeugteilen sind die Artikel 30–34 sinngemäss anwendbar.
+
+22
+23
+24
+25
+
+12
+
+Aufgehoben durch Anhang 2 Ziff. 3 der V 2 vom 19. März 2004 über LuftfahrzeugUnterhaltsbetriebe (SR 748.127.4).
+Fassung gemäss Anhang 2 Ziff. 3 der V 2 vom 19. März 2004 über LuftfahrzeugUnterhaltsbetriebe (SR 748.127.4).
+Aufgehoben durch Anhang 2 Ziff. 3 der V 2 vom 19. März 2004 über LuftfahrzeugUnterhaltsbetriebe (SR 748.127.4).
+Fassung gemäss Anhang 2 Ziff. 3 der V 2 vom 19. März 2004 über LuftfahrzeugUnterhaltsbetriebe (SR 748.127.4).
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
 
 6. Abschnitt: Unterhaltsarbeiten im Ausland
 Art. 36
@@ -726,7 +807,7 @@ Art. 36
 
 zeugteilen, die zum Einbau in gewerbsmässig eingesetzten Luftfahrzeugen bestimmt
 sind, dürfen im Ausland nur von Betrieben ausgeführt und bescheinigt werden, die
-im Besitz eines Unterhaltsbetriebsausweises gemäss JAR 14512 sind.
+im Besitz eines Unterhaltsbetriebsausweises gemäss JAR 14526 sind.
 2 Unterhaltsbetriebe im Ausland, die nicht im Besitz eines Unterhaltsbetriebsauswei-
 
 ses gemäss JAR 145 sind, können ausnahmsweise vom Bundesamt im Rahmen von
@@ -736,9 +817,10 @@ Luftfahrzeugteilen, die zum Einbau in gewerbsmässig eingesetzte Luftfahrzeuge b
 Luftfahrzeugteilen, die zum Einbau in nicht gewerbsmässig eingesetzten Luftfahrzeugen bestimmt sind, dürfen im Ausland nur vom betreffenden Herstellerbetrieb
 oder von Unterhaltsbetrieben, die von der zuständigen Luftfahrtbehörde für solche
 Arbeiten anerkannt sind, ausgeführt und bescheinigt werden.
-4 Werden Unterhaltsarbeiten an ausländische Hersteller- oder Unterhaltsbetriebe
-übertragen, so muss der Halter oder die Halterin verlangen, dass:
+4 Werden
 
+Unterhaltsarbeiten an ausländische Hersteller- oder Unterhaltsbetriebe
+übertragen, so muss der Halter oder die Halterin verlangen, dass:
 a.
 
 die massgebenden Unterlagen verwendet werden (Art. 25); und
@@ -752,6 +834,9 @@ den schweizerischen Vorschriften ausgestellt werden (Art. 37 und 38).
 6 Stellt das Bundesamt fest, dass Unterhaltsarbeiten im Ausland mangelhaft ausge-
 
 führt worden sind, kann es verfügen, dass:
+
+26
+
 a.
 
 das betreffende Luftfahrzeug erst wieder in Verkehr gesetzt oder der betreffende Luftfahrzeugteil erst wieder verwendet werden darf, wenn die erforderlichen Unterhaltsarbeiten von einem schweizerischen Unterhaltsbetrieb
@@ -761,6 +846,14 @@ b.
 
 solche Arbeiten nicht mehr dem betreffenden ausländischen Unterhaltsbetrieb übertragen werden.
 
+Joint Aviation Requirements on Approved Maintenance Organisations
+
+13
+
+748.215.1
+
+Luftfahrt
+
 7. Abschnitt: Abschluss und Bestätigung der Unterhaltsarbeiten
 Art. 37
 
@@ -769,20 +862,9 @@ Unterhaltsbescheinigung
 1 Nach
 
 Unterhaltsarbeiten an Luftfahrzeugen und an darin eingebauten Luftfahrzeugteilen, insbesondere nach der Behebung von technischen Störungen, Mängeln
-und nach anormalen Beanspruchungen, hat eine dazu berechtigte Person den Unterhalt zu bescheinigen; bei Flugzeugen, Helikoptern und Motorseglern wird diese Be-
-
-12
-
-12
-
-Joint Aviation Requirements on Approved Maintenance Organisations
-
-Lufttüchtigkeit von Luftfahrzeugen
-
-748.215.1
-
-scheinigung zusätzlich im Flugreisebuch oder in einem gleichwertigen Dokument
+und nach anormalen Beanspruchungen, hat eine dazu berechtigte Person den Unterhalt zu bescheinigen; bei Flugzeugen, Helikoptern und Motorseglern wird diese Bescheinigung zusätzlich im Flugreisebuch oder in einem gleichwertigen Dokument
 eingetragen.
+
 2 Nach Unterhaltsarbeiten an Luftfahrzeugteilen, die nicht zum sofortigen Einbau in
 
 ein Luftfahrzeug bestimmt sind, hat eine dazu berechtigte Person eine Unterhaltsbescheinigung auszustellen.
@@ -809,6 +891,11 @@ d.
 wenn ein Luftfahrzeugteil, der nicht zum sofortigen Einbau in ein Luftfahrzeug bestimmt ist, nicht sachgemäss gelagert oder nicht im erforderlichen
 Umfang unterhalten wird.
 
+5 Die
+
+Unterhaltsbescheinigung darf nicht ausgestellt werden, wenn Tatbestände
+bekannt sind, die die Flugsicherheit ernsthaft beeinträchtigen.27
+
 Art. 38
 
 Arbeitsberichte
@@ -827,6 +914,16 @@ Wägung der Luftfahrzeuge
 1 Kann nach Unterhaltsarbeiten das Gewicht oder die Schwerpunktslage eines Luft-
 
 fahrzeuges nicht eindeutig errechnet werden, so ist das Luftfahrzeug zu wägen.
+27
+
+14
+
+Eingefügt durch Anhang 2 Ziff. 3 der V 2 vom 19. März 2004 über LuftfahrzeugUnterhaltsbetriebe (SR 748.127.4).
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+748.215.1
+
 2 Das Bundesamt kann Wägungen unabhängig von Unterhaltsarbeiten anordnen oder
 
 selber durchführen.
@@ -836,12 +933,6 @@ Kontrollflug
 
 Kann die Betriebstüchtigkeit von Systemen oder Luftfahrzeugteilen, an denen Unterhaltsarbeiten durchgeführt worden sind, nicht durch Bodenversuche überprüft
 werden, so ist ein Kontrollflug durchzuführen. Besondere Anweisungen des Bundesamtes oder des Inhabers des entsprechenden Baumusterzeugnisses bleiben vorbehalten.
-
-13
-
-748.215.1
-
-Luftfahrt
 
 8. Abschnitt: Überflug nach Beschädigung eines Luftfahrzeuges
 Art. 41
@@ -861,8 +952,11 @@ b.
 
 die vom Bundesamt ermächtigte Dienststelle eines Herstellerbetriebes, Unterhaltsbetriebes oder Flugbetriebsunternehmens.
 
-3 Vorbehalten bleiben allfällige strengere Bestimmungen des Flughandbuches
+3 Vorbehalten
+
+bleiben allfällige strengere Bestimmungen des Flughandbuches
 (AFM) oder des Flugbetriebshandbuches (FOM).
+
 4 Das Bundesamt kann über Form und Inhalt der Unbedenklichkeitserklärung Richt-
 
 linien erlassen (Technische Mitteilung, Art. 50).
@@ -875,9 +969,16 @@ Art. 42
 
 und Propellern sind nach JAR 21 zu genehmigen, sofern sie nach JAR 21 zugelassen
 wurden.
-2 Sofern JAR 21 für die Genehmigung von Änderungen an Luftfahrzeugen auf na-
+2 Sofern
 
-tionale Verfahren verweist, sind die Artikel 43–48 sinngemäss anwendbar.
+JAR 21 für die Genehmigung von Änderungen an Luftfahrzeugen auf
+nationale Verfahren verweist, sind die Artikel 43–48 sinngemäss anwendbar.
+
+15
+
+748.215.1
+
+Luftfahrt
 
 2. Abschnitt: Änderungen von Luftfahrzeugen und Luftfahrzeugteilen,
 die nicht nach JAR 21 zugelassen sind
@@ -892,13 +993,6 @@ vor Beginn der Ausführung unter Beilage der erforderlichen Unterlagen dem Bunde
 2 Kleine Änderungen an einem einzelnen Luftfahrzeug oder Luftfahrzeugteil sind
 
 nicht genehmigungspflichtig.
-
-14
-
-Lufttüchtigkeit von Luftfahrzeugen
-
-748.215.1
-
 3 Das Bundesamt legt im Einzelfall fest, welche Änderungen an Luftfahrzeugen der
 
 Sonderkategorie sowie an deren Triebwerken und Propellern zu genehmigen sind.
@@ -942,23 +1036,24 @@ Richtlinien
 
 Das Bundesamt erlässt Richtlinien über die Unterscheidung zwischen grossen und
 kleinen Änderungen (Technische Mitteilung, Art. 50).
+
+16
+
+Lufttüchtigkeit von Luftfahrzeugen
+
 Art. 48
+
+748.215.1
 
 Berechtigung zur Durchführung von Änderungen
 
-1 Für die Berechtigung zur Durchführung und
+1 Für
 
-für die Bescheinigung von Änderungsarbeiten sind die Artikel 30–40 sinngemäss anwendbar.
+die Berechtigung zur Durchführung und für die Bescheinigung von Änderungsarbeiten sind die Artikel 30–40 sinngemäss anwendbar.
 
 2 Nach dem Abschluss von grossen und kleinen Änderungsarbeiten ist dem Bundes-
 
 amt ein Arbeitsbericht zuzustellen.
-
-15
-
-748.215.1
-
-Luftfahrt
 
 9. Kapitel: Export-Lufttüchtigkeitszeugnis
 Art. 49
@@ -971,9 +1066,9 @@ Art. 50
 
 Technische Mitteilungen
 
-1 Das Bundesamt
+1 Das
 
-erlässt Weisungen, Richtlinien und Mitteilungen über die Entwicklung, Zulassung, Herstellung und den Unterhalt der Luftfahrzeuge und Luftfahrzeugteile als Technische Mitteilungen.
+Bundesamt erlässt Weisungen, Richtlinien und Mitteilungen über die Entwicklung, Zulassung, Herstellung und den Unterhalt der Luftfahrzeuge und Luftfahrzeugteile als Technische Mitteilungen.
 
 2 Die Technischen Mitteilungen können beim Bundesamt eingesehen oder bezogen
 
@@ -997,15 +1092,16 @@ einmal jährlich eine Sammelliste zugestellt.
 Halterin anhand der zugestellten Sammelliste beim Bundesamt angefordert werden.
 Der Halter oder die Halterin hat sich bis zum Erscheinen der neuen Sammelliste bei
 einem Unterhalts- oder Herstellerbetrieb über allfällig neu erlassene Lufttüchtigkeitsanweisungen für Zubehör zu erkundigen.
+
+17
+
+748.215.1
+
+Luftfahrt
+
 3 Der Halter oder die Halterin eines Luftfahrzeuges oder die mit dem Unterhalt be-
 
 auftragte Person hat die Unterlagen für die Ausführung der Lufttüchtigkeitsanweisungen selbst zu beschaffen.
-
-16
-
-Lufttüchtigkeit von Luftfahrzeugen
-
-748.215.1
 
 11. Kapitel: Entzug von Zeugnissen und Bewilligungen
 Art. 52
@@ -1017,12 +1113,12 @@ Art. 53
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 8. Juli 198513 über die Zulassung und den Unterhalt von Luftfahrzeugen wird aufgehoben.
+Die Verordnung vom 8. Juli 198528 über die Zulassung und den Unterhalt von Luftfahrzeugen wird aufgehoben.
 Art. 54
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 5. Februar 198814 über die Herstellerbetriebe von Luftfahrzeugen wird wie folgt geändert:
+Die Verordnung vom 5. Februar 198829 über die Herstellerbetriebe von Luftfahrzeugen wird wie folgt geändert:
 Art. 1 Abs. 2
 Aufgehoben
 Art. 2 Abs. 1
@@ -1035,19 +1131,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-13
-14
+28
+29
+
+18
 
 [AS 1985 1567, 1993 2322, 1994 3076 Art. 22 Ziff. 2, 1995 125]
 SR 748.127.5. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-17
+Lufttüchtigkeit von Luftfahrzeugen
 
 748.215.1
-
-Luftfahrt
-
-Anhang15
+Anhang30
 (Art. 50 Abs. 3)
 
 Verzeichnis der Technischen Mitteilungen (TM-W)
@@ -1077,7 +1172,7 @@ Betriebszeiten
 31. 03. 1993
 Unterhaltsarbeiten, zulässige Toleranzen
 31. 03. 1993
-Kontrollarbeiten, zulässige Toleranzen (mit Anhang 1)31. 03. 1993
+Kontrollarbeiten, zulässige Toleranzen (mit Anhang 1) 31. 03. 1993
 Historische Luftfahrzeuge
 01. 03. 1990
 Kunstflug-Luftfahrzeuge
@@ -1117,8 +1212,8 @@ Kolbenmotoren
 Kalenderbegrenzte Laufzeiten von Kolbenmotoren
 31. 03. 1997
 in Motorseglern mit Klapptriebwerk (mit Anhang 1)
-01. 08. 1996
 Zulassung von ILS (LOC)-, VOR- und VHF
+01. 08. 1996
 (COM)-Empfangsgeräten
 Statische Druckabnahmen (mit Anhang I und II)
 01. 08. 1990
@@ -1127,8 +1222,6 @@ IFR-Flüge mit Helikoptern (mit Anhang A)
 Periodische Prüfung der Höhenmesser, Höhencodier- 01. 05. 1994
 geräte und Anlagen zur Abnahme des statischen
 Drucks
-Periodische Prüfung von Magnetkompass31. 03. 1997
-Systemen
 
 10.010-10
 10.010-11
@@ -1145,10 +1238,8 @@ Systemen
 20.010-70
 20.015-15
 20.020-20
-20.040-00
-15
 
-18
+30
 
 Datum
 der Ausgabe
@@ -1156,9 +1247,11 @@ der Ausgabe
 Fassung gemäss Ziff. I der V des BAZL vom 17. Okt. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2443).
 
-Lufttüchtigkeit von Luftfahrzeugen
+19
 
 748.215.1
+
+Luftfahrt
 
 Nummer der
 Veröffentlichung
@@ -1168,12 +1261,9 @@ Inhalt
 Datum
 der Ausgabe
 
-20.080-10
-20.080-11
-20.100-20
-20.140-01
-20.540-20
+20.040-00
 
+Periodische Prüfung von MagnetkompassSystemen
 VHF Sende- und Empfangsgeräte (VHF-COM)
 VHF COM Kanalabstände
 Transponder
@@ -1187,12 +1277,13 @@ Verwendung von Treibstoffen
 Reparaturschweissarbeiten
 Oberflächenbehandlung von Stahlteilen
 
-15. 11. 1996
-01. 08. 1990
-28. 04. 1995
-01. 07. 1995
-28. 02. 1989
+31. 03. 1997
 
+20.080-10
+20.080-11
+20.100-20
+20.140-01
+20.540-20
 50.023-15
 50.060-90
 60.010-90
@@ -1200,17 +1291,16 @@ Oberflächenbehandlung von Stahlteilen
 73.200-10
 73.405-05
 
+20
+
+15. 11. 1996
+01. 08. 1990
+28. 04. 1995
+01. 07. 1995
+28. 02. 1989
 31. 10. 1974
 28. 04. 1995
 31. 03. 1993
 31. 05. 1983
 01. 05. 1986
 31. 10. 1974
-
-19
-
-748.215.1
-
-20
-
-Luftfahrt
