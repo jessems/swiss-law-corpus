@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.3231"
 title: "KONKORDAT der Kantone Uri, Schwyz und Zug betreffend die Psychiatrische Klinik Oberwil-Zug"
 lang: "de"
-version: "1983-01-01"
-source: "https://www.lexfind.ch/tolv/90019/de"
+version: "1983-02-23"
+source: "https://www.lexfind.ch/tolv/90022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18148"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ KONKORDAT
 der Kantone Uri, Schwyz und Zug
 betreffend die Psychiatrische Klinik Oberwil-Zug
 (Psychiatriekonkordat) 1
-(vom 29. April 1982; Stand am 1. Januar 2007)
+(vom 29. April 1982 2 ; Stand am 1. Januar 2007)
 I.
 
 Allgemeine Bestimmungen
@@ -24,13 +24,13 @@ Artikel 1
 Zweck
 
 Die Kantone Uri, Schwyz und Zug schliessen sich zusammen, um gemeinsam die stationäre und ambulante psychiatrische Versorgung ihrer Bevölkerung nach zeitgemässen medizinischen Grundsätzen in Zusammenarbeit
-mit der Psychiatrischen Klinik Oberwil-Zug (nachstehend Klinik genannt) sicherzustellen.
+mit der Psychiatrischen Klinik Oberwil-Zug (nachstehend Klinik genannt)
+sicherzustellen.
 Artikel 2
 
 Beteiligung
 
-Die Beteiligung der einzelnen Kantone richtet sich nach Massgabe
-folgender reservierter Bettenzahlen:
+Die Beteiligung der einzelnen Kantone richtet sich nach Massgabe folgender reservierter Bettenzahlen:
 Uri
 15
 Schwyz
@@ -58,12 +58,14 @@ kranken in der Klinik nach Massgabe der Bedürfnisse der Konkordatskantone.
 3 Das Konkordat subventioniert im Rahmen des Vertrages:
 a) Betrieb und Anschaffungen der bestehenden Klinik;
 b) Planung, Bau, Betrieb und Anschaffungen des neuen Klinikbetriebes
-(Neubau und Umbau des Klinikgebäudes 2 .
+(Neubau und Umbau des Klinikgebäudes 3 .
 ___________
 1
 2
+3
 
 Beitritt Uri mit LRB vom 23. Februar 1983
+AB vom 11. März 1983
 Beitritt Uri mit LRB vom 23. Februar 1983
 
 1
@@ -117,6 +119,7 @@ te, für die sie gemäss Vertrag und gemäss Konkordat zuständig sind.
 2 Ein
 
 Beschluss liegt vor, wenn alle Konkordatsregierungen ihre Zustimmung gegeben haben.
+
 Artikel 9
 
 Zusammensetzung des Konkordatsrates
@@ -125,10 +128,10 @@ Zusammensetzung des Konkordatsrates
 2 Die Kantone Uri und Schwyz bestellen je zwei, der Kanton Zug drei Vertre-
 
 ter (inkl. Präsident des Konkordatsrates).
-3 Präsident des Konkordatsrates ist von Amtes wegen der Vorsteher der Sa-
-
-nitätsdirektion des Kantons Zug, welche auch das Sekretariat besorgt.
+des Konkordatsrates ist von Amtes wegen der Vorsteher der
+Sanitätsdirektion des Kantons Zug, welche auch das Sekretariat besorgt.
 4 Die Entschädigung der Mitglieder ist Sache der abordnenden Kantone.
+3 Präsident
 
 Artikel 10
 
@@ -184,9 +187,9 @@ neu aufgenommene Kanton zwei Vertreter in den Konkordatsrat entsenden.
 
 Artikel 14
 
-Verhältnis Konkordat—Vertrag
+Verhältnis Konkordat-Vertrag
 
-1 Artikel 3—7, 16 und 17 des Vertrages sind integrierender Bestandteil des
+1 Artikel 3-7, 16 und 17 des Vertrages sind integrierender Bestandteil des
 
 Konkordates.
 2 Im übrigen kann der Vertrag mit Zustimmung der Kongregation und aller
@@ -207,6 +210,7 @@ Artikel 16
 Rechtskraft
 
 Das Konkordat wird nach der Genehmigung durch die zuständigen Organe
-der Konkordatskantone und durch den Bundesrat am 1. Januar 1983 rechtskräftig.
+der Konkordatskantone und durch den Bundesrat am 1. Januar 1983
+rechtskräftig.
 
 4
