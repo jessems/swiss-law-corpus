@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/299"
 title: "Ordonnance du 5 juillet 2000 sur les emballages pour boissons (OEB)"
 short: "OEB"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/299/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-299-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/299/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-299-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les emballages pour boissons
 814.621
 
 (OEB)
-du 5 juillet 2000 (Etat le 8 août 2000)
+du 5 juillet 2000 (Etat le 16 octobre 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 30a, let. b, 30b, al. 2, 30d, 32abis, 39, al. 1, et 46, al. 2, de la loi fédérale
@@ -54,21 +54,12 @@ Définitions
 
 remplis à nouveau après avoir été utilisés.
 2 On entend par emballages perdus les emballages qui ne sont pas destinés à être
+
 remplis à nouveau après avoir été utilisés.
 3 On entend par recyclage des emballages la fabrication de nouveaux emballages ou
 
 d’autres produits à partir d’emballages usagés.
 
-Section 2
-
-Exigences à respecter
-
-Art. 3
-
-Composition
-
-Les commerçants, les fabricants et les importateurs ne sont autorisés à remettre des
-boissons que dans des emballages qui n’entraînent pas des coûts supplémentaires
 RO 2000 1949
 1
 RS 814.01
@@ -81,6 +72,16 @@ RS 946.51
 
 Protection de l'équilibre écologique
 
+Section 2
+
+Exigences à respecter
+
+Art. 3
+
+Composition
+
+Les commerçants, les fabricants et les importateurs ne sont autorisés à remettre des
+boissons que dans des emballages qui n’entraînent pas des coûts supplémentaires
 importants ni des difficultés techniques considérables pour les organisations existantes de collecte, de traitement ou de recyclage.
 Art. 4
 
@@ -126,8 +127,8 @@ les commerçants, les fabricants et les importateurs, s’ils facturent aux cons
 valeur de la consigne pour les emballages réutilisables non restitués.
 
 3 Le montant de la consigne est de 30 centimes au moins pour tous les emballages
-réutilisables.
 
+réutilisables.
 Art. 6
 
 Consigne obligatoire sur les emballages perdus en PVC
@@ -138,29 +139,33 @@ teurs des boissons dans des emballages perdus en PVC sont tenus de prélever une
 consigne sur ces emballages. Ils sont tenus de reprendre, contre remboursement de la
 consigne, les emballages perdus en PVC qui figurent dans leur assortiment et de les
 faire recycler à leurs frais.
-2 Sont exemptés de cette obligation les détenteurs d’établissements de restauration,
-s’ils assurent la collecte des emballages perdus en PVC.
-3 Le montant de la consigne est de 30 centimes au moins pour tous les emballages
-perdus en PVC.
 
 2
 
 Emballage pour boissons
 
-Art. 7
-
 814.621
+
+2 Sont exemptés de cette obligation les détenteurs d’établissements de restauration,
+
+s’ils assurent la collecte des emballages perdus en PVC.
+3 Le montant de la consigne est de 30 centimes au moins pour tous les emballages
+
+perdus en PVC.
+Art. 7
 
 Obligation subsidiaire de reprendre les emballages perdus en PET et
 en métal
 
-1 Les commerçants, les fabricants et les importateurs qui remettent aux consommateurs des boissons dans des emballages perdus en PET ou en métal et qui ne versent
-pas de contribution financière à une organisation privée pour assurer l’élimination
-de tous les emballages qu’ils remettent, sont tenus:
+1 Les commerçants, les fabricants et les importateurs qui remettent aux consomma-
 
+teurs des boissons dans des emballages perdus en PET ou en métal et qui ne versent
+pas de contribution financière à une organisation privée pour assurer l’élimination de
+tous les emballages qu’ils remettent, sont tenus:
 a.
 
-de reprendre ces emballages perdus à tous les points de vente et à tout moment durant les heures d’ouverture;
+de reprendre ces emballages perdus à tous les points de vente et à tout
+moment durant les heures d’ouverture;
 
 b.
 
@@ -170,8 +175,9 @@ c.
 
 de signaler clairement dans les points de vente, à un emplacement bien visible, qu’ils les reprennent.
 
-2 Les mesures particulières du Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC), définies à l’art. 8, sont réservées.
+2 Les mesures particulières du Département fédéral de l’environnement, des trans-
 
+ports, de l’énergie et de la communication (DETEC), définies à l’art. 8, sont réservées.
 Art. 8
 
 Mesures en cas de taux de recyclage insuffisant
@@ -182,8 +188,8 @@ PET et en aluminium, considérés séparément. Le taux de recyclage, pour une m
 année civile par rapport au poids total des emballages perdus fabriqués dans cette
 matière et remis pour être utilisés en Suisse.
 2 Si le taux de recyclage n’est pas atteint, le DETEC peut obliger les commerçants,
-les fabricants et les importateurs:
 
+les fabricants et les importateurs:
 a.
 
 à prélever une consigne minimale sur les emballages perdus fabriqués dans
@@ -199,10 +205,19 @@ c.
 
 3 Le DETEC peut limiter cette consigne obligatoire aux emballages qui sont la cause
 
-essentielle du taux de recyclage insuffisant. Il peut fixer des dérogations à cette consigne obligatoire si le recyclage des emballages est assuré d’une autre manière.
-4 Si les fabricants et les importateurs remettent annuellement plus de 100 t d’emballages perdus recyclables fabriqués dans une autre matière que le verre, le PET,
+essentielle du taux de recyclage insuffisant. Il peut fixer des dérogations à cette
+consigne obligatoire si le recyclage des emballages est assuré d’une autre manière.
+4 Si les fabricants et les importateurs remettent annuellement plus de 100 t d’embal-
+
+lages perdus recyclables fabriqués dans une autre matière que le verre, le PET,
 l’aluminium ou le PVC, le DETEC peut, pour cette matière également, fixer un taux
 minimal de recyclage et prendre les mesures définies à l’al. 2.
+
+3
+
+814.621
+
+Protection de l'équilibre écologique
 
 Section 4
 
@@ -215,16 +230,10 @@ Assujettissement à la taxe
 1 Les fabricants qui remettent des emballages vides en verre destinés à l’utilisation
 
 en Suisse et les importateurs d’emballages de ce type sont tenus d’acquitter sur ces
-
-3
-
-814.621
-
-Protection de l'équilibre écologique
-
 emballages une taxe d’élimination anticipée (taxe) à une organisation que l’Office
-fédéral de l’environnement, des forêts et du paysage (OFEFP) aura mandatée (organisation).
+fédéral de l’environnement (OFEV)3 aura mandatée (organisation).
 2 L’assujettissement vaut également pour les importateurs d’emballages pleins en
+
 verre.
 3 Sont exemptés de la taxe:
 
@@ -246,10 +255,11 @@ Montant de la taxe
 
 de dix centimes au plus.
 2 Le DETEC fixe le montant de la taxe en fonction des coûts prévisibles des activités
+
 définies à l’art. 12. Il consulte au préalable les milieux intéressés.
 3 L’organisation doit informer les consommateurs par des moyens appropriés du
-montant de cette taxe.
 
+montant de cette taxe.
 Art. 11
 
 Communication obligatoire et exigibilité
@@ -260,20 +270,31 @@ après la fin d’un semestre de l’année civile, le nombre d’emballages sou
 qu’ils ont remis ou importés durant cette période. Ces indications seront présentées
 d’après les prescriptions de l’organisation et ventilées selon le montant de la taxe.
 2 La taxe perçue sur les emballages remis ou importés durant un semestre de l’année
+
 civile est exigible 60 jours après la fin de ce semestre. Des intérêts moratoires sont
 dus en cas de retard du paiement; l’organisation peut verser un intérêt sur des paiements anticipés.
 3 Si l’organisation délègue à l’Administration fédérale des douanes le soin de préle-
 
 ver la taxe, le prélèvement, l’exigibilité et les intérêts de la taxe sont soumis par
 analogie à la législation sur les douanes.
+
+3
+
+4
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+
+Emballage pour boissons
+
 Art. 12
+
+814.621
 
 Utilisation de la taxe
 
 L’organisation doit utiliser les recettes de la taxe pour financer les activités suivantes:
-
-4
-
 a.
 
 la collecte et le transport du verre usagé;
@@ -287,10 +308,6 @@ c.
 le nettoyage et le traitement des tessons de verre destinés à la fabrication
 d’emballages ou d’autres produits;
 
-Emballage pour boissons
-
-814.621
-
 d.
 
 des campagnes d’information, notamment pour favoriser la réutilisation et le
@@ -303,7 +320,7 @@ le remboursement de la taxe (art. 14);
 
 f.
 
-ses propres activités dans le cadre du mandat de l’OFEFP.
+ses propres activités dans le cadre du mandat de l’OFEV.
 
 Art. 13
 
@@ -314,12 +331,13 @@ Paiements à des tiers
 l’art. 12 est tenu de présenter à celle-ci une demande motivée au plus tard le 31 mars
 de l’année suivante. L’organisation peut déterminer les informations que la demande
 doit contenir.
-2 L’organisation ne consent des paiements à des tiers que dans la mesure où ils exécutent les activités concernées de manière adéquate et économiquement satisfaisante.
-Elle peut opérer des vérifications à cette fin.
+2 L’organisation ne consent des paiements à des tiers que dans la mesure où ils
+
+exécutent les activités concernées de manière adéquate et économiquement satisfaisante. Elle peut opérer des vérifications à cette fin.
 3 L’organisation effectue des paiements pour les activités définies à l’art. 12, let. a
+
 à d, en fonction des moyens disponibles. Elle prend notamment en compte le volume
 et la qualité du verre usagé et l’impact de ces activités sur l’environnement.
-
 Art. 14
 
 Remboursement
@@ -329,28 +347,18 @@ Remboursement
 remboursement de la taxe s’il présente à l’organisation une demande motivée.
 2 Si le montant exigible est inférieur à 25 francs, il n’est pas remboursé.
 3 Les demandes portant sur le remboursement de la taxe peuvent être présentées à
+
 l’organisation pour chaque semestre de l’année civile; elles doivent cependant être
 déposées au plus tard le 31 mars de l’année suivante.
-
 Art. 15
 
 Organisation
 
-1 L’OFEFP mandate une organisation privée adéquate pour percevoir la taxe, la gé-
+1 L’OFEV mandate une organisation privée adéquate pour percevoir la taxe, la gérer
 
-rer et en utiliser les recettes. Cette organisation ne doit pas avoir d’intérêts économiques liés à la fabrication, l’importation, l’exportation, la remise ou l’élimination
+et en utiliser les recettes. Cette organisation ne doit pas avoir d’intérêts économiques
+liés à la fabrication, l’importation, l’exportation, la remise ou l’élimination
 d’emballages.
-2 L’OFEFP conclut avec l’organisation un contrat d’une durée maximale de cinq
-ans. Ce contrat fixe notamment la part des recettes que l’organisation peut utiliser
-pour ses propres activités, et règle les conditions et conséquences d’une résiliation
-anticipée.
-3 L’organisation est tenue de confier la révision à des tiers indépendants. Elle doit
-leur fournir tous les renseignements nécessaires et leur permettre de consulter les
-dossiers.
-4 Elle peut convenir avec l’Administration fédérale des douanes du prélèvement de
-
-la taxe à l’importation. Dans ce cas, l’Administration fédérale des douanes peut
-s’engager à communiquer à l’organisation les indications fournies dans les déclara-
 
 5
 
@@ -358,7 +366,17 @@ s’engager à communiquer à l’organisation les indications fournies dans les
 
 Protection de l'équilibre écologique
 
-tions de douane ainsi que d’autres observations en rapport avec l’importation ou
+2 L’OFEV conclut avec l’organisation un contrat d’une durée maximale de cinq ans.
+
+Ce contrat fixe notamment la part des recettes que l’organisation peut utiliser pour
+ses propres activités, et règle les conditions et conséquences d’une résiliation anticipée.
+3 L’organisation est tenue de confier la révision à des tiers indépendants. Elle doit
+leur fournir tous les renseignements nécessaires et leur permettre de consulter les
+dossiers.
+4 Elle peut convenir avec l’Administration fédérale des douanes du prélèvement de
+
+la taxe à l’importation. Dans ce cas, l’Administration fédérale des douanes peut
+s’engager à communiquer à l’organisation les indications fournies dans les déclarations de douane ainsi que d’autres observations en rapport avec l’importation ou
 l’exportation d’emballages.
 5 L’organisation respecte vis-à-vis des tiers le secret professionnel des assujettis.
 
@@ -366,14 +384,15 @@ Art. 16
 
 Surveillance de l’organisation
 
-1 L’OFEFP surveille l’organisation. Il peut lui donner des instructions, notamment
+1 L’OFEV surveille l’organisation. Il peut lui donner des instructions, notamment en
 
-en ce qui concerne l’utilisation des recettes de la taxe.
-2 L’organisation doit fournir à l’OFEFP tous les renseignements nécessaires et lui
+ce qui concerne l’utilisation des recettes de la taxe.
+2 L’organisation doit fournir à l’OFEV tous les renseignements nécessaires et lui
+
 permettre de consulter les dossiers.
-3 Elle doit remettre à l’OFEFP, le 31 mai de chaque année au plus tard, un rapport
-sur ses activités de l’année précédente. Ce rapport doit notamment comprendre:
+3 Elle doit remettre à l’OFEV, le 31 mai de chaque année au plus tard, un rapport sur
 
+ses activités de l’année précédente. Ce rapport doit notamment comprendre:
 a.
 
 les comptes annuels;
@@ -390,9 +409,9 @@ d.
 
 une liste détaillant l’utilisation des recettes de la taxe et indiquant le montant, l’affectation et les bénéficiaires.
 
-4 L’OFEFP publie le rapport, à l’exception des informations tombant sous le secret
-professionnel ou le secret de fabrication ou qui permettraient de déduire des renseignements de ce genre.
+4 L’OFEV publie le rapport, à l’exception des informations tombant sous le secret
 
+professionnel ou le secret de fabrication ou qui permettraient de déduire des renseignements de ce genre.
 Art. 17
 
 Procédure et voies de droit
@@ -402,6 +421,10 @@ Procédure et voies de droit
 la taxe (art. 14) et de paiements à des tiers (art. 13).
 2 Ses décisions peuvent faire l’objet d’un recours auprès du DETEC.
 
+6
+
+Emballage pour boissons
+
 Section 5
 
 Communication obligatoire
@@ -410,11 +433,10 @@ Art. 18
 
 Fabrication et importation
 
+814.621
+
 Les fabricants et les importateurs de boissons sont tenus de communiquer chaque
-année à l’OFEFP, selon ses indications, et avant la fin du mois de février:
-
-6
-
+année à l’OFEV, selon ses indications, et avant la fin du mois de février:
 a.
 
 le volume de boissons produit ou importé l’année précédente à des fins de
@@ -426,34 +448,32 @@ le poids des emballages perdus recyclables utilisés pour le conditionnement
 des boissons produites ou importées l’année précédente à des fins de consommation en Suisse, en distinguant entre les différentes matières utilisées
 pour leur fabrication et entre les différentes sortes de boissons.
 
-Emballage pour boissons
-
 Art. 19
-
-814.621
 
 Reprise et recyclage
 
 1 Les commerçants, les fabricants et les importateurs qui sont tenus de reprendre des
 
-emballages perdus (art. 6, al. 1; art. 7, al. 1; art. 8, al. 2) doivent communiquer chaque année à l’OFEFP, avant la fin du mois de février, le poids des emballages repris
-ou recyclés l’année précédente. Ils doivent distinguer entre les différentes matières
-utilisées pour la fabrication de ces emballages.
+emballages perdus (art. 6, al. 1; art. 7, al. 1; art. 8, al. 2) doivent communiquer
+chaque année à l’OFEV, avant la fin du mois de février, le poids des emballages
+repris ou recyclés l’année précédente. Ils doivent distinguer entre les différentes
+matières utilisées pour la fabrication de ces emballages.
 2 Quiconque recycle à titre professionnel des emballages, les importe ou les exporte
-à des fins de recyclage est tenu de communiquer chaque année à l’OFEFP, avant la
+
+à des fins de recyclage est tenu de communiquer chaque année à l’OFEV, avant la
 fin du mois de février et en distinguant entre les différentes matières utilisées pour
 leur fabrication, le poids des emballages recyclés l’année précédente, ainsi que le
 nom de l’entreprise de recyclage et le mode de recyclage adopté.
-
 Art. 20
 
 Communication des informations à des services privés
 
 1 Quiconque est tenu de fournir des informations peut également les communiquer à
 
-un service privé avant la fin du mois de février. Dans ce cas, il veille à ce que ce service rassemble les informations et les transmette à l’OFEFP avant la fin du mois
+un service privé avant la fin du mois de février. Dans ce cas, il veille à ce que ce
+service rassemble les informations et les transmette à l’OFEV avant la fin du mois
 d’avril.
-2 L’OFEFP a droit de regard sur toutes les déclarations individuelles.
+2 L’OFEV a droit de regard sur toutes les déclarations individuelles.
 
 Section 6
 
@@ -464,38 +484,46 @@ Art. 21
 Exécution
 
 L’exécution de la présente ordonnance incombe aux cantons, sous réserve des dispositions dont l’exécution est confiée à une autorité fédérale.
-Art. 22
-
-Abrogation et modification du droit en vigueur
-
-1 L’ordonnance du 22 août 1990 sur les emballages pour boissons3 est abrogée.
-2 L’annexe 4.10 (Piles et accumulateurs) de l’ordonnance du 9 juin 1986 sur les
-substances4 est modifiée comme suit:
-
-Ch. 64, al. 4
-Abrogé
-Ch. 66a
-...
-
-3
-4
-
-[RO 1990 1480, 1991 40, 1995 5505, 1998 832]
-RS 814.013. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 7
 
 814.621
-
-Art. 23
+Art. 22
 
 Protection de l'équilibre écologique
+
+Abrogation et modification du droit en vigueur
+
+1 L’ordonnance du 22 août 1990 sur les emballages pour boissons4 est abrogée.
+2 L’annexe 4.10 (Piles et accumulateurs) de l’ordonnance du 9 juin 1986 sur les
+
+substances5 est modifiée comme suit:
+Ch. 64, al. 4
+Abrogé
+Ch. 66a
+...
+Art. 23
 
 Entrée en vigueur
 
 1 Sous réserve de l’al. 2, la présente ordonnance entre en vigueur le 1er janvier 2001.
-2 Le DETEC fixera l’entrée en vigueur des art. 9 à 14, 16 et 17 lorsqu’il édictera
+2 Le DETEC fixera l’entrée en vigueur des art. 9 à 14, 16 et 176 lorsqu’il édictera
 l’ordonnance sur le montant de la taxe d’élimination anticipée sur les emballages en
 verre (art. 10, al. 2).
 
+4
+5
+
+6
+
 8
+
+[RO 1990 1480, 1991 40, 1995 5505, 1998 832]
+[RO 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2106, 1992 1749, 1994 678,
+1995 1491 art. 440 ch. 2 4425 annexe 1 ch. II 14 5505, 1997 697 ch. II 1, 1998 2009 2863
+annexe ch. 3, 1999 39 1362 2045 annexe 2 ch. 3, 2000 703 ch. II 9 1949 art. 22 al. 2,
+2001 522 annexe ch. 2 1758 3294 ch. II 6, 2003 940 1345 5421 ch. II 2, 2004 3209 4037
+ch. I 7. RO 2005 2695 ch. I 1]
+Ces articles entrent en vigueur le 1er janv. 2002 (art. 2 de l’O du 7 sept. 2001 relative
+au montant de la taxe d’élimination anticipée sur les bouteilles en verre pour boissons –
+RS 814.621.4).
