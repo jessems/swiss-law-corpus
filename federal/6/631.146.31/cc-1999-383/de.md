@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050301-de-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 15. März 2005)
+vom 20. September 1999 (Stand am 26. April 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -80,7 +80,7 @@ Zollordnung im allgemeinen
 
 4 Anspruch auf Rückerstattung haben inländische bäuerliche Geflügelmäster, die im
 
-eigenen Betrieb mit eingeführten Futtermitteln jährlich mindestens 500 kg Gefügel
+eigenen Betrieb mit eingeführten Futtermitteln jährlich mindestens 500 kg Geflügel
 (Lebendgewicht) erzeugen.
 5 Die Rückerstattungsgesuche sind dem Bundesamt für Landwirtschaft einzureichen.
 
@@ -222,8 +222,8 @@ Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 20
 1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004 (AS 2004 2965), vom
 30. Juni 2004 (AS 2004 3381), vom 30. Aug. 2004 (AS 2004 4127), vom 30. Sept. 2004
 (AS 2004 4349), vom 28. Okt. 2004 (AS 2004 4563), vom 30. Nov. 2004 (AS 2004
-4969), vom 20. Jan. 2005 (AS 2005 501), vom 28. Jan. 2005 (AS 2005 727) und vom
-28. Febr. 2005 (AS 2005 1247).
+4969), vom 20. Jan. 2005 (AS 2005 501), vom 28. Jan. 2005 (AS 2005 727), vom
+28. Febr. 2005 (AS 2005 1247) und vom 6. April 2005 (AS 2005 1827).
 
 3
 
@@ -438,7 +438,7 @@ brutto
 
 3.—
 
-26.––
+24.––
 2.—
 –.10
 
@@ -473,7 +473,7 @@ zu Futterzwecken in
 Biobetrieben
 zu Grünschnittzwecken
 
-26.––
+24.––
 
 zur Herstellung von
 Kaffeesurrogaten
@@ -588,7 +588,7 @@ frei
 26.––
 1.85
 —.50
-8.50
+7.50
 —.60
 6.—
 1.50
@@ -617,7 +617,7 @@ Mehl von Weizen oder Mengkorn
 zu Futterzwecken in
 Biobetrieben
 
-28.––
+26.––
 
 zu technischen Zwecken
 zu technischen Zwecken
@@ -1075,8 +1075,8 @@ Speisefetten
 als Hilfsmittel bei der
 Schinkenherstellung
 
-7.95
-9. —
+6.90
+7. 95
 1.85
 
 1.70
@@ -2119,7 +2119,8 @@ brutto
 70.—
 frei
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 19
 

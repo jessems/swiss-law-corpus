@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050301-it-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 15 marzo 2005)
+del 20 settembre 1999 (Stato 26 aprile 2005)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -55,7 +55,8 @@ d’ingrasso.
 
 a.
 
-per i volatili da ingrasso, secondo il peso vivo; per la produzione di un chilogrammo di volatili ci si fonda sui seguenti consumi di alimenti: polli
+per i volatili da ingrasso, secondo il peso vivo; per la produzione di un
+chilogrammo di volatili ci si fonda sui seguenti consumi di alimenti: polli
 2,0 kg, tacchini e tutte le altre specie di volatili 2,7 kg;
 
 b.
@@ -224,7 +225,8 @@ n. I delle O del DFF del 14 gen. 2004 (RU 2004 453), del 31 mar. 2004 (RU 2004 1
 del 30 apr. 2004 (RU 2004 2351), del 28 mag. 2004 (RU 2004 2965), del 30 giu. 2004
 (RU 2004 3381), del 30 ago. 2004 (RU 2004 4127), del 30 set. 2004 (RU 2004 4349),
 del 30 nov. 2004 (RU 2004 4969), del 28 ott. 2004 (RU 2004 4563), del 20 gen. 2005
-(RU 2005 501), del 28 gen. 2005 (RU 2005 727) e del 28 feb. 2005 (RU 2005 1247).
+(RU 2005 501), del 28 gen. 2005 (RU 2005 727), del 28 feb. 2005 (RU 2005 1247) e del
+6 apr. 2005 (RU 2005 1827).
 
 3
 
@@ -477,7 +479,7 @@ peso lordo
 
 20.—
 
-26.––
+24.––
 2. ––
 –.10
 
@@ -490,7 +492,7 @@ animali nelle aziende
 biologiche
 per taglio verde
 
-26.––
+24.––
 esenti
 
 5
@@ -634,7 +636,7 @@ peso lordo
 28.––
 1.85
 —.50
-8.50
+7.50
 
 —.60
 
@@ -744,7 +746,7 @@ Fr. / 100 kg
 peso lordo
 
 40.—
-28.––
+26.––
 
 10.—
 40.—
@@ -1115,9 +1117,9 @@ peso lordo
 
 1.50
 10.—
-7.95
+6.90
 
-9.—
+7.95
 
 1.85
 
