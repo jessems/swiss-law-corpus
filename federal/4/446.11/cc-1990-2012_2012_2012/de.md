@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012"
 title: "Verordnung vom 10. Dezember 1990 über die Förderung der ausserschulischen Jugendarbeit (Jugendförderungsverordnung, JFV)"
 short: "JFV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2012_2012_2012-20020101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2012_2012_2012-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der ausserschulischen Jugendarbeit
 446.11
 
 (Jugendförderungsverordnung, JFV)
-vom 10. Dezember 1990 (Stand am 29. Januar 2002)
+vom 10. Dezember 1990 (Stand am 18. November 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 12 Absatz 1 des Bundesgesetzes vom 6. Oktober 19891 über die
@@ -39,9 +39,8 @@ Zusammensetzung der Jahresfinanzhilfen
 1 Die Jahresfinanzhilfen setzen sich aus der Jahrespauschale und den Beiträgen an
 
 die Jugendleiter- und Jugendleiterinnenausbildung (Jugendleiterausbildung) zusammen.
-2 Von den jährlich für Jahresfinanzhilfen zur
+2 Von den jährlich für Jahresfinanzhilfen zur Verfügung stehenden Finanzmitteln
 
-Verfügung stehenden Finanzmitteln
 sind in der Regel 70 Prozent für die Jahrespauschalen und 30 Prozent für die Entschädigung für Jugendleiterausbildung bestimmt.
 Art. 3
 
@@ -63,7 +62,6 @@ Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 179).
 1
 
 446.11
-
 Art. 4
 
 Ausserschulische Jugendarbeit
@@ -90,9 +88,9 @@ Art. 6
 
 Berechnung der Jahrespauschalen
 
-1 Die Bewertung von Tätigkeits- und Organisationsbereich einer Trägerschaft wird in
+1 Die Bewertung von Tätigkeits- und Organisationsbereich einer Trägerschaft wird
 
-einer Punktzahl ausgedrückt.
+in einer Punktzahl ausgedrückt.
 2 Die Jahrespauschale einer Trägerschaft ergibt sich aus der proportionalen Vertei-
 
 lung des für die Jahrespauschalen bereitgestellten Gesamtbetrages pro Punktzahl.4
@@ -104,8 +102,7 @@ a.
 
 die als Dachverband, Koordinationplattform, oder in ähnlicher Weise auf
 nationaler Ebene für eine namhafte Anzahl von Trägerschaften, die ihrerseits
-Aufgaben nach Artikel 5 Absatz 1 Buchstaben a-c JFG erfüllen, repräsentativ
-sind;
+Aufgaben nach Artikel 5 Absatz 1 Buchstaben a-c JFG erfüllen, repräsentativ sind;
 
 b.
 
@@ -121,7 +118,6 @@ geführte Veranstaltungen für Jugendliche verstanden (Kurse, Lehrgänge, Semina
 usw.). Sie müssen sich klar von den allgemeinen statutarischen Tätigkeiten abheben,
 die Teilnehmer im Hinblick auf ihre Leitungs- und Betreuungsfunktion aus- und
 weiterbilden sowie auf die Erweiterung ihrer Kenntnisse und Fähigkeiten ausgerichtet sein.
-
 3
 4
 5
@@ -151,6 +147,7 @@ ausbildung werden jährlich ausgerichtet.
 insbesondere die Zahl der Kurstage, die Zahl der Teilnehmenden sowie die regionale
 oder nationale Bedeutung der Kurse berücksichtigt.
 3 Die Entschädigungen an die einzelnen Trägerschaften bemessen sich nach der Zahl
+
 der erreichten Punkte. Artikel 6 Absatz 1 des Jugendförderungsgesetzes bleibt vorbehalten.
 4 Ein allenfalls verbleibender Betrag wird für projektbezogene Finanzhilfen verwen-
 
@@ -180,9 +177,10 @@ Art. 11
 
 Anrechenbare Ausgaben
 
-1 Als anrechenbare Ausgaben gemäss Artikel 6 Absatz 1 JFG gelten die Betriebsko-
+1 Als anrechenbare Ausgaben gemäss Artikel 6 Absatz 1 JFG gelten die Betriebs-
 
-sten, die bei der Vorbereitung und der Durchführung der regelmässigen statutarischen Geschäftstätigkeit der Trägerschaften (Jahrespauschalen) oder bei der Durchführung eines Projektes (projektbezogene Finanzhilfen) anfallen.
+kosten, die bei der Vorbereitung und der Durchführung der regelmässigen statutarischen Geschäftstätigkeit der Trägerschaften (Jahrespauschalen) oder bei der
+Durchführung eines Projektes (projektbezogene Finanzhilfen) anfallen.
 2 Nicht anrechenbar sind Ausgaben für ausserordentliche Investitionen sowie durch
 
 eigenes Verschulden einer Trägerschaft entstehende Kosten wie Abfindungen, Bussen, Schuldentilgung usw. Für diese Ausgaben werden keine Finanzhilfen gewährt.
@@ -196,7 +194,6 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1993 (AS 1994 18).
 3
 
 446.11
-
 Art. 12
 
 Ausserschulische Jugendarbeit
@@ -240,23 +237,24 @@ Gratisabgabe bundeseigener Druckerzeugnisse
 
 1 Die nach JFG beitragsberechtigten Trägerschaften können für ihre Tätigkeiten bei
 
-der Eidgenössischen Drucksachen- und Materialzentrale (EDMZ) kostenlos Druckerzeugnisse des Bundes beziehen.
+der Eidgenössischen Drucksachen- und Materialzentrale (EDMZ)11 kostenlos Druckerzeugnisse des Bundes beziehen.
 2 Das BAK bezeichnet jährlich, in begründeten Ausnahmefällen auch öfter, die für
 
 die Gratisabgabe vorgesehenen Drucksachen im Einvernehmen mit der Bundeskanzlei und den betroffenen Ämtern.
 3 Voraussetzung für die Gratisabgabe ist eine vom BAK ausgestellte Bestätigung der
 
 Bezugsberechtigung; sie ist der EDMZ bei Bestellungen vorzuweisen.
-
 8
 9
 10
+11
 
 4
 
 Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 179).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1993 (AS 1994 18).
 Aufgehoben durch Ziff. I der V vom 22. Dez. 1993 (AS 1994 18).
+Heute: beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen
 
 Jugendförderungsverordnung
 
@@ -266,9 +264,11 @@ Art. 16
 
 Armee- und Sportmaterial
 
-1 Armee- und Sportmaterial wird, soweit verfügbar, für Jugendleiterausbildung ko-
+1 Armee-
 
-stenlos ausgeliehen.
+und Sportmaterial wird, soweit verfügbar, für Jugendleiterausbildung
+kostenlos ausgeliehen.
+
 2 Zuständig für die Abgabe ist die Eidgenössische Sportschule Magglingen (ESSM).
 3 Voraussetzung für die kostenlose Ausleihe ist eine vom BAK ausgestellte Bestäti-
 
@@ -282,10 +282,10 @@ Koordination mit der Förderung von Turnen und Sport
 
 1 Ein und dieselbe Tätigkeit kann nicht gleichzeitig nach dem Bundesgesetz vom
 
-17. März 197211 über die Förderung von Turnen und Sport und nach dem JFG unterstützt werden.
+17. März 197212 über die Förderung von Turnen und Sport und nach dem JFG unterstützt werden.
 2 Wird für eine Jugendleiterausbildung eine Anerkennung nach Artikel 19 der Ver-
 
-ordnung des EDI vom 10. November 198012 über Jugend + Sport (J + SV) geltend
+ordnung des EDI vom 10. November 198013 über Jugend + Sport (J + SV) geltend
 gemacht, so richtet sich das Verfahren nach Kapitel 3 der J + SV. Die Anerkennung
 ist in jedem Fall direkt bei der ESSM zu beantragen.
 3 Teilnehmer
@@ -301,26 +301,33 @@ Zusammenarbeit mit den Jugenddachverbänden
 
 Das BAK führt mindestens einmal jährlich eine Koordinationssitzung mit den
 schweizerischen Jugenddachverbänden durch.
-Art. 19
+Art. 1914
 
-Jugendkommission
+Kinder- und Jugendkommission
 
-Die Eidgenössische Kommission für Jugendfragen gibt sich ein durch das EDI zu
-genehmigendes Geschäftsreglement.
+Die Eidgenössische Kommission für Kinder- und Jugendfragen gibt sich ein durch
+das EDI zu genehmigendes Geschäftsreglement.
 
-4. Abschnitt: Inkrafttreten
-Art. 20
-Diese Verordnung tritt am 1. Januar 1991 in Kraft.
-
-11
 12
+13
+
+14
 
 SR 415.0
-SR 415.31
+[AS 1980 1749, 1981 398, 1983 385 1055, 1984 1021, 1986 20, 1987 30, 1988 52, 1989
+302, 1990 1079, 1991 2574, 1993 12 814 3185, 1994 1462, 1995 1402 4842, 1996 3115,
+1997 1381, 2000 2974. AS 2002 4040 Art. 55]. Heute: die V des VBS vom 7. Nov. 2002
+(SR 415.31).
+Fassung gemäss Ziff. I der V vom 26. Sept. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 3993).
 
 5
 
 446.11
+
+4. Abschnitt: Inkrafttreten
+Art. 20
+Diese Verordnung tritt am 1. Januar 1991 in Kraft.
 
 6
 
