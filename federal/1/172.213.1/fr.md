@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordonnance du 17 novembre 1999 sur l'organisation du Département fédéral de justice et police (Org DFJP)"
 short: "Org DFJP"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20040201-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de justice et police
 172.213.1
 
 (Org DFJP)
-du 17 novembre 1999 (Etat le 27 janvier 2004)
+du 17 novembre 1999 (Etat le 7 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -88,7 +88,7 @@ d’asile et, après entente avec les départements intéressés, en assure la c
 
 d.
 
-... 4
+...4
 
 e.5 l’ordre économique: il élabore, si nécessaire après entente avec le Département fédéral de l’économie (DFE), les bases de droit privé en matière de
 droit des contrats et des entreprises, et de propriété intellectuelle;
@@ -117,7 +117,8 @@ organisations sans but lucratif;
 
 c.
 
-il cherche à instaurer une collaboration efficace, sur les plans national et international, dans ses domaines d’activité.
+il cherche à instaurer une collaboration efficace, sur les plans national et
+international, dans ses domaines d’activité.
 
 Art. 3
 
@@ -134,8 +135,9 @@ Le département statue sur:
 a.
 
 la poursuite des délits politiques; dans les cas où les relations avec l’étranger
-sont concernées, il prend sa décision après avoir consulté le Département fédéral des affaires étrangères (DFAE); il peut présenter au Conseil fédéral les
-cas d’importance particulière;
+sont concernées, il prend sa décision après avoir consulté le Département
+fédéral des affaires étrangères (DFAE); il peut présenter au Conseil fédéral
+les cas d’importance particulière;
 
 b.
 
@@ -164,12 +166,14 @@ Conseil fédéral et dans la conduite des affaires du département;
 
 b.
 
-il entreprend les affaires du département et en assure la planification, la coordination et le contrôle;
+il entreprend les affaires du département et en assure la planification, la
+coordination et le contrôle;
 
 c.
 
 il veille à ce que les planifications du département soient intégrées à celles
-du Conseil fédéral, représente le département dans les organes idoines et assure la coordination interdépartementale;
+du Conseil fédéral, représente le département dans les organes idoines et
+assure la coordination interdépartementale;
 
 d.
 
@@ -212,7 +216,7 @@ les actes législatifs nationaux et internationaux susmentionnés.
 8
 
 Introduit par l’art. 125 ch. 2 de l’O du 23 fév. 2000 sur les maisons de jeu, en vigueur
-depuis le 1er avril 2000 (RS 935.521).
+depuis le 1er avril 2000 [RO 2000 766].
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2000 (RO 2000 1849).
 
 3
@@ -223,9 +227,9 @@ Chancellerie fédérale et départements fédéraux
 
 4 Dans leur domaine et compte tenu des objectifs de politique extérieure de la Suisse,
 
-les offices représentent la Suisse auprès des organisations internationales, après entente avec le DFAE, le DFE (affaires économiques extérieures) et si nécessaire avec
-d’autres départements ou offices fédéraux, prennent part à des collèges nationaux et
-internationaux et participent à l’élaboration et à l’exécution de traités internationaux.
+les offices représentent la Suisse auprès des organisations internationales, après
+entente avec le DFAE, le DFE (affaires économiques extérieures) et si nécessaire
+avec d’autres départements ou offices fédéraux, prennent part à des collèges nationaux et internationaux et participent à l’élaboration et à l’exécution de traités internationaux.
 5 Le département établit, après entente avec le DFAE, les domaines dans lesquels les
 
 offices peuvent prendre contact avec les ambassades et les consulats suisses ainsi
@@ -244,7 +248,8 @@ Objectifs et fonctions
 de la Confédération9 pour les questions relevant du droit, compte tenu des compétences des autres départements. Il poursuit notamment les objectifs suivants:
 a.
 
-créer les conditions juridiques favorables à la cohabitation sociale et au développement économique du pays;
+créer les conditions juridiques favorables à la cohabitation sociale et au
+développement économique du pays;
 
 b.
 
@@ -266,35 +271,37 @@ maintenir et consolider les connaissances juridiques au sein de l’administrati
 
 2 Dans ce cadre, l’OFJ exerce les fonctions suivantes:
 
+9
+
+4
+
 a.
 
 il veille à la légalité des actes législatifs, des arrêtés et des décisions de
-l’Assemblée fédérale, du Conseil fédéral et de l’administration fédérale, notamment au respect des droits fondamentaux et à l’observation des principes
-de l’Etat de droit, de l’ordre de compétences fédéral et autres principes
+l’Assemblée fédérale, du Conseil fédéral et de l’administration fédérale,
+notamment au respect des droits fondamentaux et à l’observation des principes de l’Etat de droit, de l’ordre de compétences fédéral et autres principes
 constitutionnels;
 
 b.
 
-il suit l’évolution du droit en Suisse et à l’étranger, conseille dûment les autorités compétentes en matière de droit fédéral et de politique juridique et
+il suit l’évolution du droit en Suisse et à l’étranger, conseille dûment les
+autorités compétentes en matière de droit fédéral et de politique juridique et
 leur présente, en temps utile, des solutions adéquates.
-
-Art. 7
-
-Tâches
-
-1 En collaboration avec d’autres offices compétents, l’OFJ prépare les actes législa-
-
-tifs, participe à leur exécution et à l’élaboration des instruments internationaux requis dans les domaines suivants:
-9
-
-4
 
 Nouvelle expression selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265).
 
 Organisation du Département fédéral de justice et police
 
+Art. 7
+
 172.213.1
 
+Tâches
+
+1 En collaboration avec d’autres offices compétents, l’OFJ prépare les actes législa-
+
+tifs, participe à leur exécution et à l’élaboration des instruments internationaux
+requis dans les domaines suivants:
 a.
 
 droit constitutionnel, notamment les règles fondamentales du fédéralisme, de
@@ -305,21 +312,26 @@ l’homme, ces dernières tâches étant partagées avec le DFAE;
 b.
 
 droit civil, procédure civile et exécution forcée, notamment le droit international privé, le droit international en matière de procédure civile et
-d’exécution forcée, les normes relatives au registre du commerce, à l’état civil et au registre foncier, le droit foncier rural et le bail à ferme agricole ainsi
-que les prescriptions concernant l’acquisition d’immeubles par des personnes domiciliées à l’étranger; le droit régissant les biens immatériels en est
+d’exécution forcée, les normes relatives au registre du commerce, à l’état
+civil et au registre foncier, le droit foncier rural et le bail à ferme agricole
+ainsi que les prescriptions concernant l’acquisition d’immeubles par des personnes domiciliées à l’étranger; le droit régissant les biens immatériels en est
 exclu;
 
 c.10 droit pénal et procédure pénale (sauf le droit pénal militaire et le droit pénal
 accessoire), notamment le droit pénal international et le droit international en
 matière de procédure pénale et d’exécution forcée, l’exécution des peines et
 des mesures ainsi que l’aide aux victimes d’infractions;
-d.11 organisation et procédure des tribunaux fédéraux, coopération avec des tribunaux étrangers et internationaux, procédure administrative, protection générale des données, droit de la presse, loteries, aide sociale aux Suisses de
+d.11 organisation et procédure des tribunaux fédéraux, coopération avec des tribunaux étrangers et internationaux, procédure administrative, protection
+générale des données, droit de la presse, loteries, aide sociale aux Suisses de
 l’étranger et autres domaines du droit public qui ne sont pas de la compétence d’autres offices fédéraux.
-2 L’OFJ donne des renseignements juridiques et établit des expertises, dans les do-
+2 L’OFJ
 
-maines énumérés à l’al. 1, à l’intention de l’Assemblée fédérale, du Conseil fédéral
-et de l’administration fédérale.
-3 Il examine la constitutionnalité et la légalité de l’ensemble des projets d’actes législatifs, leur conformité et leur compatibilité avec le droit national et international
+donne des renseignements juridiques et établit des expertises, dans les
+domaines énumérés à l’al. 1, à l’intention de l’Assemblée fédérale, du Conseil fédéral et de l’administration fédérale.
+
+3 Il examine la constitutionnalité et la légalité de l’ensemble des projets d’actes
+
+législatifs, leur conformité et leur compatibilité avec le droit national et international
 en vigueur et leur exactitude quant au fond ainsi que, en collaboration avec la Chancellerie fédérale, leur pertinence dans la perspective de la technique législative et de
 la rédaction.
 4 Il développe les principes méthodologiques de l’élaboration des actes législatifs et
@@ -329,17 +341,12 @@ de leur rentabilité, et veille à ce qu’il existe des possibilités adéquate
 5 Il élabore les messages relatifs à la garantie des constitutions cantonales et prépare
 
 l’approbation des actes législatifs des cantons dans les domaines prévus à l’al. 1.
-6 Il établit les rapports du Conseil fédéral sur les grâces prévues aux art. 394 et 395
-
-du code pénal (CP)12.
 
 10
 11
-12
 
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2000 (RO 2000 1849).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265).
-RS 311.0
 
 5
 
@@ -347,7 +354,14 @@ RS 311.0
 
 Chancellerie fédérale et départements fédéraux
 
-6a Il fournit rapidement une entraide judiciaire internationale en matière pénale, administrative, civile et commerciale, examine les demandes d’entraide judiciaire, statue sur les extraditions et le transfèrement et assure la délégation de la poursuite pénale et de l’exécution forcée.13
+6 Il établit les rapports du Conseil fédéral sur les grâces prévues aux art. 394 et 395
+
+du code pénal (CP)12.
+6a Il fournit rapidement une entraide judiciaire internationale en matière pénale,
+
+administrative, civile et commerciale, examine les demandes d’entraide judiciaire,
+statue sur les extraditions et le transfèrement et assure la délégation de la poursuite
+pénale et de l’exécution forcée.13
 7 Il est l’autorité centrale de la Confédération en matière d’enlèvement international
 d’enfants, de protection internationale des mineurs, d’affaires internationales portant
 sur des contributions d’entretien, d’affaires successorales internationales et d’entraide judiciaire internationale en matière civile ou commerciale.14
@@ -384,10 +398,12 @@ l’Office du registre du commerce;
 
 d.18
 
-un casier judiciaire informatisé, en collaboration avec d’autres autorités fédérales et avec les cantons.
+un casier judiciaire informatisé, en collaboration avec d’autres autorités
+fédérales et avec les cantons.
 
 2 Leurs tâches et compétences sont régies par des actes législatifs particuliers19.
 
+12
 13
 14
 15
@@ -398,6 +414,7 @@ un casier judiciaire informatisé, en collaboration avec d’autres autorités f
 
 6
 
+RS 311.0
 Introduit par le ch. I de l’O du 28 juin 2000 (RO 2000 1849).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265).
 RS 741.01
@@ -438,8 +455,7 @@ droit international public;
 
 e.
 
-entretenir et développer des contacts avec les autorités étrangères et
-internationales de sécurité, de police et de poursuite pénale.
+entretenir et développer des contacts avec les autorités étrangères et internationales de sécurité, de police et de poursuite pénale.
 
 2 Dans ce cadre, fedpol exerce les fonctions suivantes:
 
@@ -472,13 +488,13 @@ des organismes internationaux;
 f.
 
 il fournit des prestations en faveur des autorités fédérales et cantonales de
-sécurité, de police et de poursuite pénale et veille au développement de
-prestations de ce genre;
+sécurité, de police et de poursuite pénale et veille au développement de prestations de ce genre;
 
 g.
 
 il garantit une unité de stratégie en matière de coopération, participe à des
-instruments internationaux de police et encourage leur développement, représente les intérêts policiers du pays dans des organes nationaux, internationaux et supranationaux et collabore sur le plan technique, en matière de
+instruments internationaux de police et encourage leur développement,
+représente les intérêts policiers du pays dans des organes nationaux, internationaux et supranationaux et collabore sur le plan technique, en matière de
 formation, d’organisation et de technologie, avec les autorités suisses ou
 étrangères responsables de la sécurité et de la police, et il les soutient;
 
@@ -531,8 +547,7 @@ le Bureau de communication en matière de blanchiment d’argent;
 g.
 
 le service de coordination tenu conjointement par la Confédération et les
-cantons pour lutter contre la criminalité sur Internet, détecter les abus punissables d’Internet, coordonner les procédures d’enquête et procéder à des
-analyses de la criminalité sur Internet.
+cantons pour lutter contre la criminalité sur Internet, détecter les abus punissables d’Internet, coordonner les procédures d’enquête et procéder à des analyses de la criminalité sur Internet.
 
 2 Il dirige le service de coordination en matière de lutte contre la traite d’êtres
 
@@ -546,7 +561,9 @@ des documents d’identité et de légitimation.
 intérieure.
 5 Il coordonne les mesures destinées à empêcher que des actes punissables soient
 
-commis à bord d’avions suisses effectuant des vols commerciaux dans le trafic aérien international. Il organise la formation des personnes chargées d’assurer la sécurité des vols et détermine leur engagement dans le trafic aérien.
+commis à bord d’avions suisses effectuant des vols commerciaux dans le trafic
+aérien international. Il organise la formation des personnes chargées d’assurer la
+sécurité des vols et détermine leur engagement dans le trafic aérien.
 6 Il veille à établir des états de situation et à garantir que ses états-majors de crise
 puissent intervenir en tout temps.
 7 Il veille à ce que l’état-major prévu spécialement pour les prises d’otage et le
@@ -588,45 +605,50 @@ matière de recherche de personnes disparues, en Suisse et à l’étranger.
 
 conformément à la loi du 22 juin 2001 sur les documents d’identité23.
 
-Section 5
-Office fédéral de l’immigration, de l’intégration et de l’émigration
+Section 524
+
+Office fédéral des migrations
+
 Art. 12
 
 Objectifs et fonctions
 
-1 L’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)24 est
+1 L’Office fédéral des migrations (ODM) est l’autorité compétente de la Confédéra-
 
-l’autorité compétente de la Confédération pour les questions relevant de l’immigration et de l’émigration, du droit des étrangers et de la nationalité suisse. Il poursuit
-notamment les objectifs suivants:
+tion pour les questions relevant de l’immigration et de l’émigration, du droit des
+étrangers et de la nationalité suisse, ainsi qu’en matière d’asile et de réfugiés. Il
+poursuit notamment les objectifs suivants:
 a.
 
 assurer une politique cohérente en matière d’étrangers, notamment en ce qui
 concerne:
 1. l’admission et le séjour d’étrangers conformément aux engagements de
 droit international public et compte tenu des principes humanitaires et
-de la mise en oeuvre du regroupement familial,
+de la mise en œuvre du regroupement familial,
 2. l’admission de main-d’œuvre étrangère compte tenu des intérêts macroéconomiques, des chances d’intégration professionnelle et sociale à
-long terme ainsi que des besoins scientifiques et culturels de la Suisse;
+long terme, ainsi que des besoins scientifiques et culturels de la Suisse;
 
 b.
 
-créer des conditions propices à l’intégration de la population étrangère vivant en Suisse et à une évolution démographique et sociale équilibrée.
+mettre en oeuvre la politique suisse en matière d’asile et de réfugiés selon les
+instructions des Chambres fédérales et du Conseil fédéral; il s’agit en particulier d’appliquer une politique cohérente d’admission et de retour;
 
-2 Dans ce cadre, l’IMES exerce les fonctions suivantes:
+c.
 
-a.
+créer des conditions propices à l’intégration de la population étrangère
+vivant en Suisse et à une évolution démographique et sociale équilibrée.
 
+2 Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines des étrangers et de
+
+la nationalité, l’ODM exerce les fonctions suivantes:
 22
 23
 24
 
-de concert avec le DFAE et l’Office fédéral des réfugiés, il analyse l’évolution des migrations aux niveaux national et international et élabore les bases
-de décision que nécessite la politique migratoire du Conseil fédéral;
 RS 101
 RS 143.1
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4813).
 
 9
 
@@ -634,89 +656,133 @@ modification dans tout le présent texte.
 
 Chancellerie fédérale et départements fédéraux
 
-b.
+a.
 
 en collaboration avec le DFAE et d’autres services fédéraux intéressés, il
 crée les bases de la politique suisse en matière de visas et met au point des
-stratégies, qu’il met en œuvre, visant à lutter contre les abus commis dans le
+stratégies, qu’il met en oeuvre, visant à lutter contre les abus commis dans le
 domaine du droit des étrangers, compte tenu de la situation internationale;
+
+b.
+
+en collaboration avec le DFE, il évalue quels sont les intérêts macroéconomiques en relation avec la politique des étrangers;
 
 c.
 
-en collaboration avec le DFE, il évalue quels sont les intérêts macro-économiques en relation avec la politique des étrangers;
+il exécute les mesures de droit des étrangers et met au point, dans ce
+domaine, le contrôle à la frontière;
 
 d.
 
-il exécute les mesures de droit des étrangers et met au point, dans ce domaine, le contrôle à la frontière;
+il assure la surveillance de l’application du droit des étrangers dans les cantons;
 
 e.
 
-il assure la surveillance de l’application du droit des étrangers dans les cantons;
+il traite toutes les questions relevant de la nationalité suisse.
+
+3 Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines de l’asile et des
+
+réfugiés, l’ODM exerce les fonctions suivantes:
+a.
+
+il décide de l’octroi ou du rejet de l’asile, de l’octroi de la protection provisoire, de l’admission provisoire et du renvoi de Suisse;
+
+b.
+
+il assure la coordination, pour ce qui est des questions relevant du domaine
+de l’asile ou des réfugiés, au sein de l’administration fédérale, avec les cantons et les organisations suisses et internationales;
+
+c.
+
+il prend part aux efforts d’harmonisation de la politique internationale suivie
+en matière d’asile et de réfugiés et à sa mise en œuvre, en accord avec le
+DFAE;
+
+d.
+
+il met en œuvre les dispositions relatives au financement des coûts d’assistance, d’encadrement et d’administration, verse les subventions afférentes et
+en contrôle l’emploi;
+
+e.
+
+il prépare, de concert avec le DFAE, la définition de la politique de retour,
+verse une aide au retour et à la réintégration et soutient les cantons dans le
+financement de projets d’aide au retour et de programmes d’occupation
+d’utilité publique;
 
 f.
 
-il traite toutes les questions relevant de la nationalité suisse.
+il apporte son concours aux cantons lors de l’exécution des renvois.
 
+4 En collaboration avec le DFAE, l’ODM analyse l’évolution des migrations aux
+
+niveaux national et international et élabore les bases de décision que nécessite la
+politique migratoire du Conseil fédéral.
 Art. 13
 
 Tâches particulières
 
-1 L’IMES instruit les recours adressés au Conseil fédéral pour violation de traités
+1 L’ODM instruit les recours adressés au Conseil fédéral pour violation de traités
 
 internationaux touchant la libre circulation et l’établissement.
-2 En outre, il entretient un service d’information et de conseil à l’intention des can-
+2 D’entente avec le DFAE, il prépare des accords internationaux relatifs à la réad-
+
+mission et au transit et les exécute.
+3 Il établit des pièces de légitimation pour les réfugiés, les personnes sans papiers et
+
+les apatrides.
+
+10
+
+Organisation du Département fédéral de justice et police
+
+172.213.1
+
+4 En outre, il entretient un service d’information et de conseil à l’intention des can-
 
 didats à l’émigration et en vue du placement de stagiaires.
 Art. 14
 
 Compétences particulières
 
-1 L’IMES est habilité à régler toutes les affaires relevant de la nationalité suisse.
-2
+1 L’ODM est habilité à régler toutes les affaires relevant de la nationalité suisse.
+2 Il est habilité à former des recours de droit administratif, dans les domaines du
 
-L’IMES est habilité à former des recours de droit administratif, dans les domaines
-du droit des étrangers et de la nationalité, contre des décisions cantonales de dernière
-instance. L’art. 24, al. 2, demeure réservé.25
+droit des étrangers et de la nationalité, contre des décisions cantonales de dernière
+instance.
+3 Il est compétent en matière de reconnaissance de la qualité d’apatride.
 
-Section 626
+Section 625
 
 ...
 
 Art. 15 et 16
 
-Section 727
+Section 726
 
 ...
 
 Art. 17 et 18
 
-25
-26
-27
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 433).
-Abrogée par le ch. II 2 de l’O du 25 juin 2003 (RO 2003 2122).
-Abrogée par le ch. I de l’O du 28 juin 2000 (RO 2000 1849).
-
-Organisation du Département fédéral de justice et police
-
 Section 8
 
-Office fédéral de métrologie et d’accréditation28
+Office fédéral de métrologie et d’accréditation27
 
 Art. 19
 
 Objectifs et fonctions
 
-172.213.1
-
-1 L’Office fédéral de métrologie et d’accréditation (metas29) est l’autorité compé-
+1 L’Office fédéral de métrologie et d’accréditation (metas28) est l’autorité compé-
 
 tente de la Confédération pour les questions de métrologie et d’évaluation de la
-conformité.30 Il poursuit notamment les objectifs suivants:
+conformité.29 Il poursuit notamment les objectifs suivants:
+
+25
+26
+27
+28
+29
+
 a.
 
 garantir que les mesurages nécessaires à la protection des personnes et de
@@ -727,6 +793,20 @@ b.
 
 mettre à la disposition du secteur économique suisse l’infrastructure et la
 compétence requises en matière de métrologie ou d’évaluation de la conformité, ou s’entremettre pour les lui faire obtenir.
+
+Abrogée par le ch. II 2 de l’O du 25 juin 2003 (RO 2003 2122).
+Abrogée par le ch. I de l’O du 28 juin 2000 (RO 2000 1849).
+Nouvelle expression selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265). Il a été tenu
+compte de cette modification dans tout le présent texte.
+Nouvelle abréviation selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265). Il a été tenu
+compte de cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265).
+
+11
+
+172.213.1
+
+Chancellerie fédérale et départements fédéraux
 
 2 Dans ce cadre, le metas exerce les fonctions suivantes:
 
@@ -744,7 +824,8 @@ c.
 
 il met des unités de mesure valables sur le plan international et suffisamment
 précises à la disposition des secteurs économique et de la recherche suisses
-et leur propose des moyens de mesurage spéciaux et autres prestations métrologiques;
+et leur propose des moyens de mesurage spéciaux et autres prestations
+métrologiques;
 
 d.
 
@@ -757,10 +838,6 @@ Art. 20
 Tâches particulières
 
 1 Outre ses fonctions centrales, le metas accomplit les tâches suivantes:
-
-28
-29
-30
 
 a.
 
@@ -775,25 +852,14 @@ c.
 
 il assure le secrétariat de la Commission fédérale de métrologie et de la
 Commission fédérale d’accréditation.
-Nouvelle expression selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265). Il a été tenu
-compte de cette modification dans tout le présent texte.
-Nouvelle abréviation selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265). Il a été tenu
-compte de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265).
 
-11
+2 Conformément à la Convention du 20 mai 1875 relative à l’établissement d’un
 
-172.213.1
-
-Chancellerie fédérale et départements fédéraux
-
-2 Conformément à la Convention du 20 mai 1875 relative à l’établissement d’un bu-
-
-reau international des poids et mesures31 (Convention du mètre), il représente la
+bureau international des poids et mesures30 (Convention du mètre), il représente la
 Suisse à la Conférence générale des poids et mesures.
-3 Conformément à la Convention du 12 octobre 1955 instituant une organisation in-
+3 Conformément à la Convention du 12 octobre 1955 instituant une organisation
 
-ternationale de métrologie légale32, il représente la Suisse au Comité de l’Organisation internationale de métrologie légale.
+internationale de métrologie légale31, il représente la Suisse au Comité de l’Organisation internationale de métrologie légale.
 Art. 21
 
 Compétences particulières
@@ -804,89 +870,23 @@ d’évaluation de la conformité des instruments et des procédures de mesurage
 le cadre des accords internationaux.
 2 Il a la compétence de nommer des experts dans le domaine de l’accréditation.
 
-Section 9
-
-Office fédéral des réfugiés
-
-Art. 22
-
-Objectif et fonctions
-
-L’Office fédéral des réfugiés (ODR) met en œuvre la politique suisse en matière
-d’asile et de réfugiés selon les instructions des Chambres fédérales et du Conseil fédéral; il garantit notamment une politique cohérente d’admission et de retour. Dans
-ce cadre, il exerce les fonctions suivantes:
-
+30
 31
-32
 
 12
-
-a.
-
-de concert avec le DFAE et l’IMES, il analyse l’évolution des migrations
-aux niveaux national et international et élabore les bases de décision que nécessite la politique migratoire du Conseil fédéral;
-
-b.
-
-il décide de l’octroi ou du rejet de l’asile, de l’octroi de la protection provisoire, de l’admission provisoire et du renvoi de Suisse;
-
-c.
-
-il assure la coordination, pour ce qui est des questions relevant du domaine
-de l’asile ou des réfugiés, au sein de l’administration fédérale, avec les cantons et avec les organisations suisses et internationales;
-
-d.
-
-il prend part aux efforts d’harmonisation de la politique internationale suivie
-en matière d’asile et de réfugiés et à sa mise en oeuvre, en accord avec le
-DFAE;
-
-e.
-
-il met en œuvre les dispositions relatives au financement des coûts d’assistance, d’encadrement et d’administration, verse les subventions afférentes et
-en contrôle l’emploi;
 
 RS 0.941.291
 RS 0.941.290
 
 Organisation du Département fédéral de justice et police
 
+Section 932
+
 172.213.1
 
-f.
+...
 
-il prépare, de concert avec le DFAE, la définition de la politique de retour,
-verse une aide au retour et à la réintégration et soutient les cantons dans le
-financement de projets d’aide au retour et de programmes d’occupation
-d’utilité publique;
-
-g.
-
-il apporte son concours aux cantons lors de l’exécution des renvois.
-
-Art. 23
-
-Tâches particulières
-
-Outre ses fonctions centrales, l’ODR accomplit les tâches suivantes:
-a.
-
-il prépare, après entente avec le DFAE, des accords internationaux relatifs à
-la réadmission et au transit et les exécute;
-
-b.
-
-il établit des pièces de légitimation pour les réfugiés, les personnes sans papiers et les apatrides.
-
-Art. 24
-
-Compétences particulières
-
-1 L’ODR est compétent en matière de reconnaissance de la qualité d’apatride.
-2 L’ODR est habilité à former, contre des décisions cantonales de dernière instance,
-
-des recours de droit administratif relatifs aux mesures de contrainte prévues par le
-droit des étrangers (art. 13a à 13e de la LF du 26 mars 1931 sur le séjour et l'établissement des étrangers33).34
+Art. 22 à 24
 
 Chapitre 3
 Section 1
@@ -905,20 +905,7 @@ compétence de poursuivre. Il contribue à la poursuite des délits au niveau in
 2 Il accomplit les tâches relatives à l’exécution des jugements de tribunaux pénaux
 
 suisses, sur mandat du Conseil fédéral, et fait au département les propositions concernant la poursuite de délits politiques.
-
-33
-34
-
-RS 142.20
-Introduit par le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 433).
-
-13
-
-172.213.1
 Art. 26
-
-Chancellerie fédérale et départements fédéraux
 
 Compétences particulières
 
@@ -927,23 +914,41 @@ a.
 
 exécuter des jugements de la Cour pénale fédérale;
 
-b. et c ...35
-d.36 décider s’il y a lieu d’autoriser la poursuite pénale d’employés de la
-Confédération dans la mesure où cette compétence lui est déléguée par
-l’art. 7, al. 1, de l’ordonnance du 30 décembre 1958 relative à la loi sur la
-responsabilité37;
+b. et c ...33
+d.34 décider s’il y a lieu d’autoriser la poursuite pénale d’employés de la Confédération dans la mesure où cette compétence lui est déléguée par l’art. 7,
+al. 1, de l’ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité35;
 e.
 
-statuer sur les conflits de compétence entre cantons dans des causes concernant des enfants et des adolescents (art. 372 CP38).
+statuer sur les conflits de compétence entre cantons dans des causes concernant des enfants et des adolescents (art. 372 CP36).
 
 Art. 27
 
 Dispositions particulières
 
-Le département met à la disposition du MPC l’infrastructure dont il a besoin et assure la gestion des ressources. Les dispositions régissant l’administration fédérale
+Le département met à la disposition du MPC l’infrastructure dont il a besoin et
+assure la gestion des ressources. Les dispositions régissant l’administration fédérale
 centrale s’appliquent au MPC.
 
+32
+33
+34
+35
+36
+
+Abrogée par le ch. I de l’O du 3 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4813).
+Abrogées par le ch. I de l’O du 19 déc. 2003, avec effet au 1er fév. 2004 (RO 2004 433).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004
+(RO 2004 433).
+RS 170.321
+RS 311.0
+
+13
+
+172.213.1
+
 Section 2
+
+Chancellerie fédérale et départements fédéraux
 
 Institut suisse de droit comparé
 
@@ -955,35 +960,16 @@ autorités et aux particuliers accès à des informations concernant le droit é
 donne des avis sur des questions de droit relevant de son domaine d’activité.
 2 Son statut, ses tâches et son organisation sont régis par la loi fédérale du 6 octobre
 
-1978 sur l’Institut suisse de droit comparé39.
-
-35
-36
-37
-38
-39
-
-14
-
-Abrogées par le ch. I de l’O du 19 déc. 2003, avec effet au 1er fév. 2004 (RO 2004 433).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 433).
-RS 170.321
-RS 311.0
-RS 425.1
-
-Organisation du Département fédéral de justice et police
+1978 sur l’Institut suisse de droit comparé37.
 
 Section 3
-
-172.213.1
 
 Institut fédéral de la Propriété intellectuelle
 
 Art. 29
 1 Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de
-l’Institut fédéral de la Propriété intellectuelle40, ce dernier est l’autorité compétente
-de la Confédération pour les questions relevant des biens immatériels41. Il accomplit
+l’Institut fédéral de la Propriété intellectuelle38, ce dernier est l’autorité compétente
+de la Confédération pour les questions relevant des biens immatériels39. Il accomplit
 ses tâches dans le cadre des lois et accords internationaux applicables en la matière.
 2 Il s’acquitte, sous la surveillance du département, de ses tâches d’intérêt général et
 
@@ -1004,18 +990,19 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-40
-41
+37
+38
+39
 
+14
+
+RS 425.1
 RS 172.010.31
 RS 172.010.31, 231 à 232.23, 0.231 à 0.232.162
 
-15
+Organisation du Département fédéral de justice et police
 
 172.213.1
-
-Chancellerie fédérale et départements fédéraux
-
 Annexe
 (art. 30)
 
@@ -1024,27 +1011,26 @@ I
 L’acte législatif suivant est abrogé:
 Ordonnance du 7 septembre 1977 sur la représentation du Conseil fédéral devant la
 Commission européenne des droits de l’homme et la Cour européenne des droits de
-l’homme42
+l’homme40
 II
 Les actes législatifs suivants sont modifiés comme suit:
-1. Ordonnance du 11 août 1999 concernant la Commission suisse de recours en matière d’asile43
+1. Ordonnance du 11 août 1999 concernant la Commission suisse de recours
+en matière d’asile41
 Art. 17, titre médian et al. 1
 ...
-2. Ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements
-et des offices44
+2. Ordonnance du 9 mai 1979 réglant les tâches des départements,
+des groupements et des offices42
 Art. 6 et 7
 Abrogés
-3. Ordonnance du 28 mars 1990 sur la délégation de compétences45
+3. Ordonnance du 28 mars 1990 sur la délégation de compétences43
 Art. 9 à 14
 Abrogés
 
+40
+41
 42
+
 43
-44
-
-45
-
-16
 
 [RO 1977 1549]
 RS 142.317. Les modifications mentionnées ci-dessous sont insérées dans ladite
@@ -1055,26 +1041,28 @@ art. 31, al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annex
 [RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 243 annexe ch. 4
 291 annexe ch. II 3 1239 art. 12 ch. 2 1837 art. 19 ch. 2]
 
-Organisation du Département fédéral de justice et police
+15
 
 172.213.1
 
-4. Ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité46
+Chancellerie fédérale et départements fédéraux
+
+4. Ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité44
 Art. 7, al. 1
 ...
 5. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration47
+l’administration45
 Annexe
 ...
-6. Ordonnance du 25 février 1998 sur le matériel de guerre48
+6. Ordonnance du 25 février 1998 sur le matériel de guerre46
 Remplacement d’un terme
 Aux art. 13, al. 2, 14, al. 1, et 20 ainsi que dans le titre médian de l’art. 20, le terme
 «Ministère public de la Confédération» est remplacé par celui de «Office fédéral de
 la police».
-7. Ordonnance du 14 novembre 1973 sur l’aviation49
+7. Ordonnance du 14 novembre 1973 sur l’aviation47
 Art. 122c, al. 3
 ...
-8. Ordonnance du 26 mars 1980 sur les explosifs50
+8. Ordonnance du 26 mars 1980 sur les explosifs48
 Art. 5, al. 2
 ...
 Art. 15, al. 2
@@ -1082,22 +1070,16 @@ Art. 15, al. 2
 Art. 89, al. 2 à 6
 Abrogés
 
+44
+45
 46
 47
 48
-49
-50
+
+16
 
 RS 170.321. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 514.511
 RS 748.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 [RO 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 ch. 9. RO 2001 334 art. 120].
-
-17
-
-172.213.1
-
-18
-
-Chancellerie fédérale et départements fédéraux
