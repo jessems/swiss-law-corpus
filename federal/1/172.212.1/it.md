@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale dell’interno
 (OOrg-DFI)
-del 28 giugno 2000 (Stato 20 gennaio 2004)
+del 28 giugno 2000 (Stato 28 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
 21 marzo 19971 sull’organizzazione del Governo e dell’Amministrazione (LOGA);
-in esecuzione dell’articolo 28 dell’ordinanza del 25 novembre 1998 2 sull’organizzazione del Governo e dell’Amministrazione (OLOGA),
+in esecuzione dell’articolo 28 dell’ordinanza del 25 novembre 19982
+sull’organizzazione del Governo e dell’Amministrazione (OLOGA),
 ordina:
 
 Capitolo 1: Il Dipartimento
@@ -133,8 +134,7 @@ ricerca informazioni, pianifica l’informazione e la comunicazione;
 
 d.
 
-coordina i fabbisogni e le risorse, mette a disposizione servizi logistici e
-fornisce prestazioni informatiche;
+coordina i fabbisogni e le risorse, mette a disposizione servizi logistici e fornisce prestazioni informatiche;
 
 e.
 
@@ -180,9 +180,9 @@ Art. 4
 
 strative del Dipartimento nell’adempimento dei loro compiti e nell’assunzione delle
 proprie competenze, come sono fissate nella legislazione federale.
-2 In linea di principio, la preparazione di atti legislativi federali e di accordi interna-
+2 In linea di principio, la preparazione di atti legislativi federali e di accordi inter-
 
-zionali spetta ai singoli Uffici in ragione del loro settore d’attività; nel caso di atti
+nazionali spetta ai singoli Uffici in ragione del loro settore d’attività; nel caso di atti
 internazionali, la preparazione avviene in accordo con il Dipartimento federale degli
 affari esteri (DFAE) e con il DFE (economia esterna).
 3 Nei loro ambiti di competenza, gli Uffici adempiono i compiti esecutivi assegnati
@@ -190,9 +190,8 @@ affari esteri (DFAE) e con il DFE (economia esterna).
 loro dagli atti legislativi federali e dagli accordi internazionali.
 4 Nell’ambito dei propri compiti e nel quadro degli obiettivi di politica estera della
 
-Svizzera nonché in accordo con il DFAE e con il DFE (economia esterna) ed eventualmente con altri Dipartimenti ed Uffici federali, gli Uffici rappresentano la
-Svizzera in organizzazioni internazionali e partecipano a comitati specifici nazionali
-ed internazionali e all’elaborazione ed esecuzione di accordi internazionali.
+Svizzera nonché in accordo con il DFAE e con il DFE (economia esterna) ed eventualmente con altri Dipartimenti ed Uffici federali, gli Uffici rappresentano la Svizzera in organizzazioni internazionali e partecipano a comitati specifici nazionali ed
+internazionali e all’elaborazione ed esecuzione di accordi internazionali.
 
 Sezione 3: I singoli uffici
 Art. 5
@@ -204,8 +203,6 @@ Ufficio federale per l’uguaglianza fra donna e uomo
 tente in materia di parità tra i sessi.
 2 L’UFU persegue soprattutto gli obiettivi seguenti:
 
-3
-
 a.
 
 lottare contro ogni forma di discriminazione sessuale diretta o indiretta;
@@ -214,7 +211,8 @@ b.
 
 promuovere e garantire la parità tra i sessi in tutti gli ambiti.
 
-Al fine di raggiungere questi obiettivi, l’UFU assume le funzioni seguenti:
+3 Al fine di raggiungere questi obiettivi, l’UFU assume le funzioni seguenti:
+
 a.
 
 4
@@ -264,9 +262,9 @@ Art. 6
 
 Ufficio federale della cultura
 
-1 L’Ufficio federale della cultura (UFC) è l’autorità competente per le questioni
+1 L’Ufficio federale della cultura (UFC) è l’autorità competente per le questioni fon-
 
-fondamentali di politica culturale, di promovimento della cultura e di cura e trasmissione di valori culturali.
+damentali di politica culturale, di promovimento della cultura e di cura e trasmissione di valori culturali.
 2 L’UFC persegue soprattutto gli obiettivi seguenti:
 
 a.
@@ -281,6 +279,10 @@ all’interno della Svizzera e con l’estero e promuovere la comprensione tra l
 comunità linguistiche e culturali.
 
 3 Al fine di raggiungere questi obiettivi, l’UFC assume le funzioni seguenti:
+
+7
+
+4
 
 a.
 
@@ -306,29 +308,27 @@ e.
 
 gestisce e sostiene istituzioni attive nella raccolta, cura, accesso e mediazione di beni culturali.
 
-4 Inoltre l’UFC adempie i seguenti compiti particolari:
-
-a.
-7
-
-4
-
-partecipa alla concezione ed alla concretizzazione della politica giovanile;
 RS 151.1
 
 Organizzazione del Dipartimento federale dell'interno
 
+172.212.1
+
+4 Inoltre l’UFC adempie i seguenti compiti particolari:
+
+a.
+
+...8
+
 b.
 
-promuove la formazione dei giovani svizzeri all’estero
+promuove la formazione dei giovani svizzeri all’estero;
 
 c.
 
 sostiene la minoranza culturale Jenisch.
 
 Art. 7
-
-172.212.1
 
 Archivio federale
 
@@ -386,17 +386,20 @@ Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
 1 MeteoSvizzera è l’autorità competente nel settore meteorologico e climatologico.
 2 MeteoSvizzera persegue soprattutto gli obiettivi seguenti:
 
+8
+
 a.
 
 rilevare in territorio svizzero in modo continuo e capillare dati meteorologici
-e climatologici nonché informazioni sulla composizione dell’atmosfera significative per il clima;
+e climatologici nonché informazioni sulla composizione dell’atmosfera
+significative per il clima;
 
 b.
 
 tener conto, nel fornire le prestazioni, dei fabbisogni delle regioni nazionali e
 delle zone linguistiche e collaborare con altri enti federali, nazionali ed
-internazionali, in particolare con i Cantoni, i Comuni, gli istituti universitari,
-l’esercito e la Centrale nazionale di allarme.
+
+Abrogata dal n. I dell’O del 10 dic. 2004 (RU 2004 5255).
 
 5
 
@@ -404,12 +407,13 @@ l’esercito e la Centrale nazionale di allarme.
 
 Cancelleria federale e Dipartimenti federali
 
+internazionali, in particolare con i Cantoni, i Comuni, gli istituti universitari,
+l’esercito e la Centrale nazionale di allarme.
 3 Al fine di raggiungere questi obiettivi, MeteoSvizzera assume le funzioni seguenti:
 
 a.
 
-fornisce prestazioni meteorologiche e climatologiche per il fabbisogno
-della comunità. In particolare segnala i fenomeni climatici pericolosi;
+fornisce prestazioni meteorologiche e climatologiche per il fabbisogno della comunità. In particolare segnala i fenomeni climatici pericolosi;
 
 b.
 
@@ -437,7 +441,7 @@ Ufficio federale della sanità pubblica
 
 di salute umana, di politica nazionale della sanità, di collaborazione della Svizzera
 con la politica internazionale della sanità, di sicurezza sociale nei settori malattia e
-infortunio e nei settori della protezione del consumatore che gli sono stati affidati.8
+infortunio e nei settori della protezione del consumatore che gli sono stati affidati.9
 2 L’UFSP persegue in particolare gli obiettivi seguenti:
 
 a.
@@ -458,25 +462,22 @@ d.
 
 proteggere, nel proprio ambito di attività, il consumatore da frode;
 
-e.9 garantire e sviluppare in modo duraturo la sicurezza sociale contro le conseguenze di malattie e infortuni;
-f.10 assicurare l’accesso di tutta la popolazione ad un’assistenza medica completa e a cure di buona qualità mantenendo costi della salute sostenibili.
+e.10 garantire e sviluppare in modo duraturo la sicurezza sociale contro le conseguenze di malattie e infortuni;
+f.11 assicurare l’accesso di tutta la popolazione ad un’assistenza medica completa e a cure di buona qualità mantenendo costi della salute sostenibili.
 3 Al fine di raggiungere questi obiettivi, l’UFSP assume le funzioni seguenti:
 
 a.
 
-8
 9
 10
 11
+12
 
 6
 
 prepara, controlla, coordina e partecipa all’elaborazione ed all’esecuzione di
-atti normativi sulla sanità pubblica e sulla sicurezza sociale contro le conseguenze di malattie e infortuni, in special modo nei settori seguenti:11
-1. controllo e lotta alle malattie contagiose, ampiamente diffuse o
-maligne, in particolare anche la prevenzione di malattie da tossicodipendenza,
-2. radioprotezione,
-3. trapianto di organi, tessuti e cellule,
+atti normativi sulla sanità pubblica e sulla sicurezza sociale contro le conseguenze di malattie e infortuni, in special modo nei settori seguenti:12
+1. controllo e lotta alle malattie contagiose, ampiamente diffuse o maligne, in particolare anche la prevenzione di malattie da tossicodipendenza,
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009).
@@ -486,18 +487,22 @@ Organizzazione del Dipartimento federale dell'interno
 
 172.212.1
 
+2.
+3.
 4.
 
+radioprotezione,
+trapianto di organi, tessuti e cellule,
 lavoro con generi alimentari, con riserva delle competenze dell’Ufficio
 federale di veterinaria (UFV), e con farmaci, sostanze stupefacenti,
 organismi, prodotti chimici ed oggetti che possono rappresentare una
 minaccia per la salute,
 5. formazione, perfezionamento ed aggiornamento nelle professioni mediche accademiche,
-6.12 assicurazione malattie e assicurazione infortuni;
-b.13 indirizza la ricerca in materia di sanità, di assicurazione malattie e assicurazione infortuni e di formazione, perfezionamento ed aggiornamento nelle
+6.13 assicurazione malattie e assicurazione infortuni;
+b.14 indirizza la ricerca in materia di sanità, di assicurazione malattie e assicurazione infortuni e di formazione, perfezionamento ed aggiornamento nelle
 professioni mediche accademiche;
-c.14 collabora alla direzione di importanti processi di politica sanitaria e di politica sociale e all’elaborazione delle basi necessarie allo scopo;
-d.15 informa sulla protezione della salute, dei consumatori e degli assicurati;
+c.15 collabora alla direzione di importanti processi di politica sanitaria e di politica sociale e all’elaborazione delle basi necessarie allo scopo;
+d.16 informa sulla protezione della salute, dei consumatori e degli assicurati;
 e.
 
 controlla le ripercussioni di misure legislative o di altro genere sulla salute;
@@ -510,14 +515,12 @@ Art. 10
 
 Ufficio federale di statistica
 
-1 L’Ufficio
+1 L’Ufficio federale di statistica (UST) è l’autorità competente per la statistica uffi-
 
-federale di statistica (UST) è l’autorità competente per la statistica
-ufficiale in Svizzera.
+ciale in Svizzera.
+2 L’UST persegue in maniera indipendente dal punto di vista tecnico e secondo prin-
 
-2 L’UST persegue in maniera indipendente dal punto di vista tecnico e secondo
-
-principi scientifici soprattutto gli obiettivi seguenti:
+cipi scientifici soprattutto gli obiettivi seguenti:
 a.
 
 produrre e diffondere risultati statistici rappresentativi sulla situazione e
@@ -536,10 +539,10 @@ dei Cantoni e dei Comuni.
 
 3 Al fine di raggiungere questi obiettivi, l’UST assume le funzioni seguenti:
 
-12
 13
 14
 15
+16
 
 a.
 
@@ -552,10 +555,6 @@ b.
 prepara e mette in atto le decisioni per una politica coerente nel settore della
 statistica pubblica ed elabora il programma statistico quadriennale,
 
-c.
-
-progetta, organizza e realizza rilevazioni statistiche, gestisce un pool di dati,
-
 Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
@@ -566,6 +565,10 @@ Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 172.212.1
 
 Cancelleria federale e Dipartimenti federali
+
+c.
+
+progetta, organizza e realizza rilevazioni statistiche, gestisce un pool di dati,
 
 d.
 
@@ -586,7 +589,7 @@ Ufficio federale delle assicurazioni sociali
 materia di sicurezza sociale.
 2 L’UFAS persegue soprattutto gli obiettivi seguenti:
 
-a.16 garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e
+a.17 garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e
 perdita della persona che si assume il sostentamento e di perdita di guadagno
 delle persone che prestano il servizio militare, il servizio civile, il servizio di
 protezione civile;
@@ -602,7 +605,7 @@ bambini e della maternità;
 
 d.
 
-...17
+...18
 
 e.
 
@@ -639,26 +642,27 @@ Ufficio federale delle assicurazioni militari
 1 L’Ufficio federale delle assicurazioni militari (UFAM) è l’autorità competente in
 
 materia di assicurazioni militari.
-2 L’UFAM persegue soprattutto gli obiettivi seguenti:
 
-a.
-16
 17
 18
 
 8
 
-assicurare la copertura assicurativa ai sensi della legge federale del
-19 giugno 199218 sull’assicurazione militare;
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 Abrogata dal n. I dell’O del 15 dic. 2003 (RU 2003 5009).
-RS 833.1
 
 Organizzazione del Dipartimento federale dell'interno
 
-b.
-
 172.212.1
+
+2 L’UFAM persegue soprattutto gli obiettivi seguenti:
+
+a.
+
+assicurare la copertura assicurativa ai sensi della legge federale del
+19 giugno 199219 sull’assicurazione militare;
+
+b.
 
 promuovere la reintegrazione degli assicurati.
 
@@ -673,178 +677,139 @@ b.
 prepara la legislazione nel settore delle assicurazioni militari e ne analizza le
 ripercussioni ad intervalli regolari;
 
-c.19 ...
-
-Sezione 4: Aggruppamento per la scienza e la ricerca
-Art. 13
-
-Obiettivi dell’Aggruppamento per la scienza e la ricerca
-
-1 L’Aggruppamento per la scienza e la ricerca (ASR) è costituito dalla Segreteria di
-
-Stato (art. 14) e dall’Ufficio federale dell’educazione e della scienza (UFES, art. 15);
-il settore dei PF (art. 16) è aggregato all’Aggruppamento.20
-2 L’Aggruppamento per la scienza e la ricerca, in collaborazione con gli altri enti
-
-federali interessati, segnatamente con l’Ufficio federale della formazione professionale e della tecnologia (UFFT), si occupa di tutte le questioni riguardanti la politica
-nazionale ed internazionale in materia di scienza, ricerca, formazione ed istituti
-universitari.
-3 L’ASR persegue soprattutto gli obiettivi seguenti:
-
-a.
-
-promuovere un elevato ed efficiente livello di ricerca, insegnamento e
-prestazione presso gli istituti universitari svizzeri ed i Politecnici federali;
-
-b.
-
-rafforzare la competitività della ricerca e della piazza universitaria svizzera;
-
 c.
 
-promuovere la collaborazione scientifica internazionale, segnatamente collegando gli istituti universitari svizzeri nello spazio europeo di ricerca e
-d’insegnamento superiore;
+... 20
 
-d.
+...21
+Art. 1322
 
-continuare, nel settore di attività e ricerca universitarie, lo sviluppo verso
-una chiara divisione dei compiti, uno stretto collegamento in rete ed una
-profonda collaborazione;
+Segreteria di Stato per l’educazione e la ricerca (SER)
 
-e.
+1 La Segreteria di Stato per l’educazione e la ricerca (SER) è l’autorità federale
 
-aumentare la mobilità degli universitari.
-
-Art. 14
-
-La Segreteria di Stato
-
-1 La Segreteria di Stato è diretta dal Segretario di Stato.
-2 Ai sensi dell’articolo 46 LOGA, il Segretario di Stato assume le funzioni seguenti:
-
-a.
+competente per le questioni di portata nazionale e internazionale concernenti
+l’educazione in generale, l’educazione universitaria, la ricerca e l’astronautica. Nei
+campi di sua competenza la SER collabora strettamente con gli altri servizi federali,
+segnatamente con l’Ufficio federale della formazione professionale e della tecnologia (UFFT).
+2 La SER è diretta dal segretario di Stato.
+3 Il settore dei PF (art. 16) è aggregato alla SER.
+4 La SER persegue soprattutto gli obiettivi seguenti:
 
 19
 20
+21
+22
 
-dirige il settore della politica della scienza, della ricerca e degli istituti
-universitari;
+a.
 
+promuovere la qualità e l’efficienza della ricerca, dell’insegnamento e dei
+servizi delle scuole universitarie svizzere (compresi i politecnici federali), la
+valorizzazione del sapere e il dialogo tra scienza e società;
+
+b.
+
+rafforzare la competitività della piazza universitaria e di ricerca svizzera;
+
+c.
+
+promuovere la cooperazione scientifica sul piano internazionale, in particolare favorendo l’integrazione delle scuole universitarie svizzere nello spazio
+europeo della ricerca e dell’insegnamento universitario;
+
+d.
+
+riformare il settore dell’educazione universitaria e della ricerca puntando ad
+una ripartizione chiara dei compiti, al rafforzamento dei legami e all’intensificazione della collaborazione tra gli istituti;
+
+e.
+
+accrescere la mobilità degli studenti e dei docenti universitari;
+
+RS 833.1
 Abrogata dal n. I dell’O del 25 giu. 2003 (RU 2003 1879).
-Nuovo testo giusta il n. II 3 dell'all. all'O del 19 nov. 2003 sul settore dei politecnici
-federali, in vigore dal 1° gen. 2004 (RS 414.110.3).
+Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RO 2004 4123).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RO 2004 4123).
 
 9
 
 172.212.1
+f.
 
 Cancelleria federale e Dipartimenti federali
 
-b.
+coordinare e promuovere l’esplorazione e l’utilizzazione dello spazio extraatmosferico, soprattutto nel quadro della cooperazione internazionale.
 
-consiglia il capo del Dipartimento in tutte le questioni inerenti la politica
-della scienza, della ricerca, della formazione e degli istituti universitari;
+5 Per perseguire questi obiettivi la SER svolge le funzioni seguenti:
 
-c.
-
-rappresenta il capo del Dipartimento negli affari interni ed esterni per le
-questioni di cui alla lett. b;
-
-d.21 cura i contatti tra il Dipartimento e il settore dei PF (art. 16);
-e.
-3
-
-coordina le attività di politica della scienza, della ricerca, della formazione e
-dell’università all’interno del Dipartimento e tra i dipartimenti.
-
-Inoltre la Segreteria di Stato assume le funzioni seguenti:
 a.
 
-prepara le decisioni per una politica coerente nel settore della scienza, della
-ricerca e degli istituti universitari;
+dirige il settore politico della scienza, della ricerca, delle scuole universitarie
+e della ricerca spaziale, coordina le relative attività in seno all’Amministrazione federale, assicura un’adeguata presa in considerazione delle
+posizioni della Confederazione negli organi di coordinamento e l’intrattenimento di rapporti di collaborazione stretti con i Cantoni;
 
 b.
 
-si impegna per una politica coordinata delle attività universitarie e di ricerca
-ed assicura un’adeguata considerazione della posizione della Confederazione
-nei gruppi di coordinamento;
+prepara e mette in atto la politica e le decisioni strategiche nei campi di sua
+competenza. In particolare prepara i mandati e gli accordi di prestazione per
+gli istituti gestiti dalla Confederazione o che beneficiano di cospicui sussidi
+federali e ne verifica l’adempimento;
 
 c.
 
-mantiene i contatti con i partner esteri ed approfondisce le relazioni segnatamente in ambito europeo;
+cura gli aspetti legati alla cooperazione internazionale e promuove i contatti
+con partner all’estero; in particolare rappresenta nei campi di sua competenza gli interessi della Svizzera in organizzazioni, programmi e cooperazioni
+internazionali e promuove le relazioni internazionali, in particolare con
+l’Unione europea;
 
 d.
 
-cura la collaborazione internazionale ed il coordinamento interdipartimentale
-nel settore della spaziale;
+funge da intermediario tra il dipartimento e il settore dei PF (art. 16) ed è
+l’interlocutore di quest’ultimo per tutti gli affari rilevanti per la politica
+nazionale in materia di ricerca come pure per gli aspetti concernenti la
+gestione del settore di PF da parte del dipartimento e del Consiglio federale;
 
-e.22 è l’interlocutore del settore dei PF (art. 16) per tutte le questioni rilevanti per
-la politica scientifica svizzera e per quelle che concernono la gestione del
-settore dei PF da parte del Dipartimento e del Consiglio federale. Prepara il
-mandato di prestazione e ne controlla l’applicazione;
+e.
+
+è l’interlocutore degli istituti scientifici nazionali per tutte le questioni che
+rientrano nei campi di sua competenza e cura, soprattutto in ambito spaziale,
+i contatti con l’industria e l’utenza;
+
 f.
 
-è l’interlocutore delle istituzioni scientifiche nazionali in tutte le questioni
-riguardanti la politica della scienza, della ricerca e degli istituti universitari.
+sostiene le università cantonali, gli istituti e i progetti universitari come pure
+gli istituti incaricati di promuovere la ricerca, gli istituti di ricerca e i servizi
+scientifici ausiliari;
 
-Art. 15
+g.
 
-Ufficio federale dell’educazione e della scienza
+si occupa del riconoscimento degli attestati di maturità cantonali ed esteri,
+organizza gli esami federali di maturità e accorda indennità di studio.
 
-1 L’Ufficio federale dell’educazione e della scienza (UFES) è l’autorità competente
-
-nelle questioni di formazione generale ed universitaria a livello nazionale ed internazionale ed inerenti la ricerca.
-2 Al
-
-fine di raggiungere gli obiettivi di cui all’articolo 13, l’UFES assume le
-funzioni seguenti:
-
-21
-22
-
-10
-
-a.
-
-prepara e mette in atto la politica nel settore della scienza, della ricerca, degli
-istituti universitari e della formazione; segnatamente, prepara gli accordi ed i
-mandati di prestazione e ne controlla l’applicazione;
-
-b.
-
-sostiene le università cantonali, gli istituti universitari cantonali ed i progetti
-o gli istituti per la promozione della ricerca, gli istituti di ricerca ed i servizi
-ausiliari scientifici;
-
-Nuovo testo giusta il n. II 3 dell'all. all'O del 19 nov. 2003 sul settore dei politecnici
-federali, in vigore dal 1° gen. 2004 (RS 414.110.3).
-Nuovo testo giusta il n. II 3 dell'all. all'O del 19 nov. 2003 sul settore dei politecnici
-federali, in vigore dal 1° gen. 2004 (RS 414.110.3).
-
-Organizzazione del Dipartimento federale dell'interno
-
-172.212.1
-
-c.
-
-si occupa del riconoscimento di attestati di maturità cantonali ed esteri,
-organizza gli esami federali di maturità e concede sussidi di formazione;
-
-d.
-
-promuove i contatti scientifici internazionali; in particolare rappresenta gli
-interessi della Svizzera in organizzazioni, programmi e cooperazioni
-scientifiche internazionali.
+Art. 14 e 1523
 
 Capitolo 3: Unità amministrative dell’amministrazione federale
 decentrata
-Art. 1623
+Art. 1624
 
 Settore dei PF
 
 Il settore dei politecnici federali (settore dei PF) partecipa alla preparazione della
 politica della Confederazione in materia di scuole universitarie, ricerca e tecnologia.
-Art. 16a24
+23
+24
+
+10
+
+Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RO 2004 4123).
+Nuovo testo giusta il n. II 3 dell’all. all’O del 19 nov. 2003 sul settore dei politecnici
+federali, in vigore dal 1° gen. 2004 (RS 414.110.3).
+
+Organizzazione del Dipartimento federale dell'interno
+
+Art. 16a25
+
+172.212.1
 
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 
@@ -854,9 +819,7 @@ competente per l’omologazione, la fabbricazione e il controllo della qualità 
 per la sorveglianza del mercato dei medicamenti. L’Istituto è subordinato al Dipartimento.
 2 I compiti, il mandato di prestazioni e l’accordo di prestazione, l’organizzazione e
 
-le competenze dell’Istituto sono disciplinati nella legge del 15 dicembre 200025
-concernente gli agenti terapeutici e nell’ordinanza del 28 settembre 200126
-sull’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
+le competenze dell’Istituto sono disciplinati nella legge del 15 dicembre 200026 concernente gli agenti terapeutici e nell’ordinanza del 28 settembre 200127 sull’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
 
 Capitolo 4: Disposizioni finali
 Art. 17
@@ -868,42 +831,45 @@ Art. 18
 
 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 198827 dell’Ufficio per l’uguaglianza fra
+L’ordinanza istitutiva del 24 febbraio 198828 dell’Ufficio per l’uguaglianza fra
 donna e uomo è abrogata.
+Art. 19
 
-23
-24
+Modifica del diritto vigente
+
+Gli atti legislativi qui di seguito sono modificati come segue:
+1. Ordinanza del 9 maggio 197929 sui compiti dei dipartimenti,
+dei gruppi e degli uffici
+Sezione 3 (art. 4 e 5)
+Abrogata
+
 25
 26
 27
+28
+29
 
-Nuovo testo giusta il n. II 3 dell'all. all'O del 19 nov. 2003 sul settore dei politecnici
-federali, in vigore dal 1° gen. 2004 (RS 414.110.3).
 Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione
 dell’Istituto svizzero per gli agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.216).
 RS 812.21
 RS 812.216
 [RU 1988 408]
+[RU 1979 684, 1983 1051, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2 lett. b 366
+art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2, 2000 243 all. n. 3 291
+all. n. II 2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1. RU 2001 267 art. 32
+lett. a]
 
 11
 
 172.212.1
-Art. 19
 
 Cancelleria federale e Dipartimenti federali
 
-Modifica del diritto vigente
-
-Gli atti legislativi qui di seguito sono modificati come segue:
-1. Ordinanza del 9 maggio 197928 sui compiti dei dipartimenti, dei gruppi e degli
-uffici
-Sezione 3 (art. 4 e 5)
+2. Ordinanza del 28 marzo 199030 sulla delega di competenze
+Sezione 2 (art. 5–8)
 Abrogata
-2. Ordinanza del 28 marzo 199029 sulla delega di competenze
-Sezione 2 (art. 5-8)
-Abrogata
-3. Ordinanza del 25 novembre 199830 sull’organizzazione del Governo e
-dell’Amministrazione
+3. Ordinanza del 25 novembre 199831 sull’organizzazione del Governo
+e dell’Amministrazione
 Allegato
 ...
 Art. 20
@@ -912,17 +878,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2000.
 
-28
-
-29
 30
+31
 
 12
 
-[RU 1979 684, 1983 1051, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2 lett. b 366
-art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2, 2000 243 all. n. 3 291
-all. n. II 2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1. RU 2001 267 art. 32
-lett. a]
 [RU 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3, 2000 243 all. n. 4 291
 all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2. RU 2001 267 art. 32 lett.c]
 RS 172.010.1. La modificazione qui appresso è stata inserita nell’O menzionata.
