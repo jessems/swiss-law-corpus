@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE)"
 short: "OLE"
 lang: "fr"
-version: "2001-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20010615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20010615-fr-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20011101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20011101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,19 @@ limitant le nombre des étrangers
 823.21
 
 (OLE)
-du 6 octobre 1986 (Etat le 5 juin 2001)
+du 6 octobre 1986 (Etat le 20 novembre 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 19311
 sur le séjour et l’établissement des étrangers (LSEE),
 arrête:
 
-Chapitre premier: Dispositions générales
-Section 1: But et champ d’application
+Chapitre 1
+Section 1
+
+Dispositions générales
+But et champ d’application
+
 Art. 1
 
 But
@@ -173,9 +177,9 @@ n’exercent pas d’activité lucrative.4
 moins de 21 ans des personnes désignées à l’al. 1, let. c, s’ils font ménage commun
 avec le titulaire de la pièce de légitimation et s’ils n’exercent pas d’activité lucrative.5
 
-Art. 5
-
 Population résidante permanente de nationalité étrangère6
+
+Art. 5
 
 1 La population résidante permanente de nationalité étrangère comprend les étrangers
 
@@ -210,7 +214,10 @@ g.
 
 Les frontaliers.
 
-Section 2: Conditions requises pour l’exercice d’une activité lucrative
+Section 2
+
+Conditions requises pour l’exercice d’une activité lucrative
+
 Art. 6
 
 Notion d’activité lucrative
@@ -300,9 +307,8 @@ En qualité de dirigeants ou de spécialistes hautement qualifiés, indispensabl
 5bis S’agissant de demandes pour l’exercice d’une première activité, l’al. 3 ne s’applique pas au conjoint d’un étranger et à leurs enfants s’ils ont reçu une autorisation de
 séjour en vertu du regroupement familial (art. 38 et 39).11
 6 S’agissant de demandes pour l’exercice d’une première activité, il est possible de
-faire des exceptions au principe de la priorité des travailleurs au sens de l’al. 3 en
-faveur de travailleurs étrangers désirant venir en Suisse pour un temps limité afin de
-se former ou de se perfectionner.12
+faire des exceptions au principe de la priorité des travailleurs au sens de l’al. 3 en faveur de travailleurs étrangers désirant venir en Suisse pour un temps limité afin de se
+former ou de se perfectionner.12
 
 9
 10
@@ -426,8 +432,12 @@ Logement
 L’autorisation n’est accordée que si l’étranger peut occuper un logement convenable,
 répondant aux exigences de la police des constructions, du feu et de l’hygiène.
 
-Chapitre 2: Etrangers exerçant une activité lucrative
-Section 1: Nombres maximums
+Chapitre 2
+Section 1
+
+Etrangers exerçant une activité lucrative
+Nombres maximums
+
 Art. 12
 
 Principe
@@ -598,12 +608,15 @@ Introduite par le ch. I de l’O du 19 oct. 1994 (RO 1994 2310).
 
 Limitation du nombre des étrangers
 
-823.21
+Section 2
 
-Section 2: Résidents à l’année
+Résidents à l’année
+
 Art. 14
 
 Nombres maximums dont disposent les cantons
+
+823.21
 
 1 Les nombres maximums dont peuvent disposer les cantons figurent dans L’appen-
 
@@ -716,8 +729,7 @@ d’origine les connaissances acquises.
 
 5 L’OFE peut également attribuer aux cantons, à leur demande, une part du nombre
 
-maximum d’autorisations à l’année initiales dont dispose la Confédération. Ce faisant, il tient compte des besoins des cantons et des intérêts économiques globaux
-durant toute la période de contingentement.37
+maximum d’autorisations à l’année initiales dont dispose la Confédération. Ce faisant, il tient compte des besoins des cantons et des intérêts économiques globaux durant toute la période de contingentement.37
 
 34
 35
@@ -734,12 +746,15 @@ Introduit par le ch. I de l’O du 23 mai 2001 (RO 2001 1472).
 
 Limitation du nombre des étrangers
 
-823.21
+Section 3
 
-Section 3: Saisonniers
+Saisonniers
+
 Art. 16
 
 Conditions pour l’octroi d’autorisations saisonnières
+
+823.21
 
 1 Les autorisations saisonnières peuvent être accordées pour neuf mois au maximum;
 
@@ -823,7 +838,10 @@ c.41 En faveur avant tout de cantons dotés d’un faible contingent, dans le bu
 d’atténuer des déséquilibres régionaux, et en premier lieu pour répondre à
 des fluctuations temporaires et d’origine structurelle de la demande.
 
-Section 4: Séjours de courte durée
+Section 4
+
+Séjours de courte durée
+
 Art. 2042
 
 Nombres maximums dont disposent les cantons
@@ -968,7 +986,10 @@ l’étranger.
 maximum d’autorisations de séjour de courte durée dont dispose la Confédération.
 Ce faisant, il tient compte des besoins des cantons et des intérêts économiques globaux durant toute la période de contingentement.49
 
-Section 5: Stagiaires
+Section 5
+
+Stagiaires
+
 Art. 22
 1 Les nombres maximums d’autorisations sont fixés dans les accords concernant les
 stagiaires et les arrangements bilatéraux entre administrations.
@@ -976,7 +997,10 @@ stagiaires et les arrangements bilatéraux entre administrations.
 
 jours pour un stage de douze mois au maximum, en les imputant sur ces nombres.
 
-Section 6: Frontaliers
+Section 6
+
+Frontaliers
+
 Art. 23
 
 Autorisations
@@ -1028,7 +1052,8 @@ cette condition.
 
 d’occupation de frontaliers.
 
-Section 7: Prolongation et renouvellement des autorisations,
+Section 7
+Prolongation et renouvellement des autorisations,
 autorisations successives
 Art. 25
 
@@ -1042,8 +1067,6 @@ de l’OFE.54
 
 l’art. 14, al. 4, peuvent être prolongées, sur nouvelle décision de l’office cantonal de
 l’emploi, sans imputation du contingent.55
-2 Les autorisations saisonnières peuvent être prolongées au maximum jusqu’à une
-durée totale de neuf mois et en principe elles ne pourront pas l’être au-delà de la durée de la saison fixée pour l’entreprise.
 
 51
 52
@@ -1063,6 +1086,9 @@ Introduit par le ch. I de l’O du 20 oct. 1993 (RO 1993 2944).
 
 Marché du travail et possibilités de travail
 
+2 Les autorisations saisonnières peuvent être prolongées au maximum jusqu’à une
+
+durée totale de neuf mois et en principe elles ne pourront pas l’être au-delà de la durée de la saison fixée pour l’entreprise.
 3 Les autorisations pour des séjours de courte durée selon l’art. 20, al. 1, let. a, ne
 peuvent pas être prolongées.56
 4 Les autorisations pour des séjours de courte durée selon l’art. 20, al. 1, let. b et c,
@@ -1134,7 +1160,7 @@ Limitation du nombre des étrangers
 
 823.21
 
-Section 8:
+Section 8
 Transformation de l’autorisation saisonnière en autorisation à l’année
 Art. 28
 1 Une autorisation saisonnière peut, sur demande, être transformée en autorisation à
@@ -1156,7 +1182,10 @@ nomie et du marché du travail.
 transformation avant l’échéance de la dernière autorisation saisonnière.
 4 Les accords internationaux sont réservés.
 
-Section 9: Changement de place, de profession et de canton
+Section 9
+
+Changement de place, de profession et de canton
+
 Art. 29
 1 L’étranger doit obtenir une autorisation pour changer de place, de profession ou de
 canton. Celle-ci ne peut être accordée que sur l’avis de l’office cantonal de l’emploi.
@@ -1212,7 +1241,10 @@ graves du marché du travail l’exigent.72
 
 l’étranger ne doit pas requérir une autorisation, à moins que le canton ne le prescrive.
 
-Section 10: Demandes de remplacement
+Section 10
+
+Demandes de remplacement
+
 Art. 30
 1 Les demandes de remplacement de travailleurs étrangers soumis aux mesures de
 
@@ -1248,12 +1280,15 @@ Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
 
 Limitation du nombre des étrangers
 
-823.21
+Chapitre 3
 
-Chapitre 3: Etrangers sans activité lucrative
-Elèves75
+Etrangers sans activité lucrative
 
 Art. 31
+
+Elèves75
+
+823.21
 
 Des autorisations de séjour peuvent être accordées à des élèves qui veulent fréquenter une école en Suisse, lorsque:76
 a.
@@ -1394,7 +1429,10 @@ Conditions d’admission plus sévères imposées par les cantons
 Les cantons peuvent, dans des cas particuliers, imposer des conditions plus sévères
 pour l’admission d’étrangers sans activité lucrative.
 
-Chapitre 4: Regroupement familial
+Chapitre 4
+
+Regroupement familial
+
 Art. 38
 
 Principe
@@ -1446,8 +1484,12 @@ Si la garde des enfants ayant encore besoin de la présence des parents est assu
 sortissants suisses dans la région où l’étranger veut habiter.
 Art. 4084
 
-Chapitre 5: Procédure et autorités
-Section 1: Procédure des offices de l’emploi
+Chapitre 5
+Section 1
+
+Procédure et autorités
+Procédure des offices de l’emploi
+
 Art. 41
 
 Décision concernant l’exercice d’une activité lucrative
@@ -1585,7 +1627,10 @@ nominative pendant sa période de validité, la décision est caduque.
 
 prolonger avant l’échéance la durée de validité d’une décision.
 
-Section 2: Contrôle des autorisations par l’OFE
+Section 2
+
+Contrôle des autorisations par l’OFE
+
 Art. 4787
 1 L’OFE effectue, conformément à l’ordonnance du 23 novembre 199488 sur le Re-
 
@@ -1615,7 +1660,10 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
 
 Marché du travail et possibilités de travail
 
-Section 3: Obligation de renseigner les autorités
+Section 3
+
+Obligation de renseigner les autorités
+
 Art. 48
 1 Le requérant qui demande des autorisations pour étrangers doit permettre aux au-
 
@@ -1624,7 +1672,10 @@ torités fédérales et cantonales, si elles l’exigent, de consulter ses livre
 
 experts de procéder aux enquêtes nécessaires.
 
-Section 4: Compétence des offices de l’emploi
+Section 4
+
+Compétence des offices de l’emploi
+
 Art. 49
 
 Offices cantonaux de l’emploi
@@ -1712,7 +1763,10 @@ Prolongations de la durée de validité de ses décisions (art. 46, al. 3);
 
 i.102 Décisions concernant les conditions de l’octroi d’autorisations saisonnières.
 
-Section 5: Compétence des offices des étrangers
+Section 5
+
+Compétence des offices des étrangers
+
 Art. 51
 
 Autorités cantonales de police des étrangers
@@ -1768,7 +1822,10 @@ c.
 
 Contrôle des autorisations (art. 47).
 
-Chapitre 6: Protection juridique
+Chapitre 6
+
+Protection juridique
+
 Art. 53
 1 Recours peut être interjeté contre des décisions rendues en vertu de la présente or-
 
@@ -1782,7 +1839,10 @@ des autorités fédérales est régie par la loi fédérale du 20 décembre 1968
 1943106.
 4 L’employeur a également qualité pour recourir.
 
-Chapitre 7: Dispositions pénales; sanctions
+Chapitre 7
+
+Dispositions pénales; sanctions
+
 Art. 54
 
 Dispositions pénales
@@ -1818,7 +1878,10 @@ Limitation du nombre des étrangers
 tion et si l’autorité compétente doit avancer la somme nécessaire pour couvrir les
 frais, elle pourra se retourner contre lui.
 
-Chapitre 8: Dispositions finales
+Chapitre 8
+
+Dispositions finales
+
 Art. 56107
 
 Surveillance
@@ -1921,7 +1984,7 @@ Limitation du nombre des étrangers
 Appendice 1118
 (art. 14 et 15)
 1 Les nombres maximums des autorisations à l’année initiales permettant d’exercer
-une activité lucrative sont fixés à 22 000 au total:
+une activité lucrative sont fixés à 19 000 au total:
 
 a. Nombres maximums pour les cantons: 12 000
 Zurich
@@ -1929,8 +1992,8 @@ Berne
 Lucerne
 Uri
 Schwyz
-Unterwald-le-Haut
-Unterwald-le-Bas
+Obwald
+Nidwald
 Glaris
 Zoug
 Fribourg
@@ -1980,20 +2043,23 @@ Jura
 748
 115
 
-b. Nombre maximum pour la Confédération: 10 000
-2 Les nombres maximums sont valables du 1er novembre 2000 au 31 octobre 2001.
+b. Nombre maximum pour la Confédération: 7 000
+2 Les nombres maximums sont valables du 1er novembre 2001 au 31 octobre 2002 au
+
+plus.
 3 S’ils ne sont pas encore épuisés, les nombres maximums libérés conformément à la
-modification du 20 octobre 1999119 de l’ordonnance du Conseil fédéral peuvent encore être utilisés.
+
+modification du 18 octobre 2000119 et du 23 mai 2001120 de l’ordonnance du Conseil fédéral peuvent encore être utilisés.
 
 118
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2625). Elle s’applique
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001 (RO 2001 2731). Elle s’applique
 jusqu’à l’entrée en vigueur de l’Accord du 21 juin 1999 entre la Communauté
 Européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur
-la libre circulation des personnes (FF 1999 6319), mais au plus tard jusqu’au 31 oct. 2001
-(ch. II de ladite modification). Mise à jour selon le ch. II 1 de l’O du 23 mai 2001
-(RO 2001 1472).
-119 RO 1999 3139
+la libre circulation des personnes (FF 1999 6319), mais au plus tard jusqu’au 31 oct. 2002
+(ch. II de ladite modification).
+119 RO 2000 2625
+120 RO 2001 1472
 
 29
 
@@ -2001,7 +2067,7 @@ la libre circulation des personnes (FF 1999 6319), mais au plus tard jusqu’au 
 
 Marché du travail et possibilités de travail
 
-Appendice 2120
+Appendice 2121
 (art. 18 et 19)
 1 L’effectif maximum des saisonniers est fixé à 110 000 pour toute la Suisse; cet effectif ne doit être dépassé à aucun moment.
 2 Les nombres maximums des autorisations saisonnières sont fixés à 140 000 au to-
@@ -2015,8 +2081,8 @@ Berne
 Lucerne
 Uri
 Schwyz
-Unterwald-le-Haut
-Unterwald-le-Bas
+Obwald
+Nidwald
 Glaris
 Zoug
 Fribourg
@@ -2068,26 +2134,30 @@ Jura
 
 b. Nombre maximum pour la Confédération: 10 000
 Le nombre maximum de 10 000 est libéré jusqu’à concurrence de 8000.
-3 Les nombres maximums sont valables du 1er novembre 2000 au 31 octobre 2001.
-4 Les autorisations accordées à des saisonniers qui arrivent en Suisse après le
-31 octobre 1999 sont imputées sur les nombres maximums 2000/2001, même si les
+3 Les nombres maximums sont valables du 1er novembre 2001 au 31 octobre 2002 au
+
+plus.
+4 Les
+
+autorisations accordées à des saisonniers qui arrivent en Suisse après le
+31 octobre 2001 sont imputées sur les nombres maximums 2001/2002, même si les
 demandes ont été présentées et traitées avant cette date.
 
-120
+121
 
 30
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2625). Elle s’applique
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001 (RO 2001 2731). Elle s’applique
 jusqu’à l’entrée en vigueur de l’Accord du 21 juin 1999 entre la Communauté
 Européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur
-la libre circulation des personnes (FF 1999 6319), mais au plus tard jusqu’au 31 oct. 2001
+la libre circulation des personnes (FF 1999 6319), mais au plus tard jusqu’au 31 oct. 2002
 (ch. II de ladite modification).
 
 823.21
 
 Limitation du nombre des étrangers
 
-Appendice 3121
+Appendice 3122
 (art. 20 et 21)
 1 Les nombres maximums des autorisations pour des séjours de courte durée sont
 
@@ -2098,8 +2168,8 @@ Berne
 Lucerne
 Uri
 Schwyz
-Unterwald-le-Haut
-Unterwald-le-Bas
+Obwald
+Nidwald
 Glaris
 Zoug
 Fribourg
@@ -2116,7 +2186,7 @@ Bâle-Campagne
 55
 98
 165
-51
+351
 330
 421
 336
@@ -2150,20 +2220,20 @@ Jura
 105
 
 b. Nombre maximum pour la Confédération: 13 000
-2 Les nombres maximums sont valables du 1er novembre 2000 au 31 octobre 2001.
+2 Les nombres maximums sont valables du 1er novembre 2001 au 31 octobre 2002.
 3 S’ils ne sont pas encore épuisés, les nombres maximums libérés conformément à la
-modification du 20 octobre 1999122 de l’ordonnance du Conseil fédéral ne pourront
-plus être utilisés après le 31 octobre 2000.
+modification du 18 octobre 2000123 et à celle du 23 mai 2001124 de l’ordonnance du
+Conseil fédéral ne pourront plus être utilisés après le 31 octobre 2001.
 
-121
+122
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2625). Elle s’applique
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001 (RO 2001 2731). Elle s’applique
 jusqu’à l’entrée en vigueur de l’Accord du 21 juin 1999 entre la Communauté
-Européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part,
-sur la libre circulation des personnes (FF 1999 6319), mais au plus tard jusqu’au
-31 oct. 2001 (ch. II de ladite modification). Mise à jour selon le ch. II 2 de l’O
-du 23 mai 2001 (RO 2001 1472).
-122 RO 1999 3139
+Européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur
+la libre circulation des personnes (FF 1999 6319), mais au plus tard jusqu’au 31 oct. 2002
+(ch. II de ladite modification).
+123 RO 2000 2625
+124 RO 2001 1472
 
 31
 
