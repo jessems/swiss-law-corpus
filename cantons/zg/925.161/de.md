@@ -1,0 +1,117 @@
+---
+jurisdiction: "ZG"
+number: "925.161"
+title: "Verordnung über den Entschädigungsfonds für Tierverluste"
+lang: "de"
+version: "1999-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/925.161/versions/438/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20970"
+format: "lexwork"
+---
+
+925.161
+
+Verordnung<br>über den Entschädigungsfonds für Tierverluste[^1]
+
+Vom 22. September 1998 (Stand 1. Januar 1999)
+
+Der Regierungsrat des Kantons Zug,
+
+zum Vollzug der Art. 31 ff. des eidgenössischen Tierseuchengesetzes (TSG) vom 1. Juli 1966[^2] und gestützt auf das Gesetz über den Entschädigungsfonds für Tierverluste vom 2. Juli 1998[^3],
+
+beschliesst:
+
+###### § 1 Entschädigung von Tierverlusten
+
+<sup>1</sup> Für Tierverluste, die auf eine in der eidgenössischen Tierseuchengesetzgebung bezeichnete Tierseuche Art. 31 bis 34 TSG oder auf die Anordnung einer Massnahme durch den Kanton zur Verhütung und Bekämpfung einer vom Bundesrecht nicht erfassten Tierkrankheit zurückzuführen sind, besteht ein Anspruch des Tiereigentümers auf Entschädigung.
+
+<sup>2</sup> Wenn sich Tierverluste durch organisatorische Massnahmen ganz oder teilweise vermeiden lassen, kann die Gesundheitsdirektion auf Antrag des Kantonstierarztes anstelle der Entschädigung gemäss § 3 dieser Verordnung auch Beiträge an die Tiereigentümer für die getroffenen Massnahmen ausrichten, maximal in Höhe der Beiträge für Tierverluste. \*
+
+###### § 2 Beiträge an die Kosten der Bekämpfungs- und Prophylaxemassnahmen
+
+<sup>1</sup> Im Rahmen der Tierseuchenbekämpfung und -prophylaxe werden aus dem Entschädigungsfonds für Tierverluste insbesondere die Kosten folgen der vom Kantonstierarzt oder von der Gesundheitsdirektion angeordneten Massnahmen vergütet: \*
+
+- a) Leistungen von Tierärzten und Labors;
+- b) Entsorgung von bestimmten gefährlichen tierischen Abfällen;
+- c) Überwachung des Viehverkehrs;
+- d) Impfmassnahmen bei massivem Seuchenausbruch;
+- e) Sicherstellung der Seuchenwehr.
+
+###### § 3 Beitragsleistungen an Tiergesundheitsdienste
+
+<sup>1</sup> Die Gesundheitsdirektion ist ermächtigt, Tiergesundheitsdiensten, die in der Bekämpfung der Tierseuchen tätig sind und die vom Bund Beiträge erhalten, unter den im Bundesrecht festgehaltenen Bedingungen Beiträge auszurichten; der Kantonsbeitrag wird grundsätzlich so festgelegt, dass der maximale Bundesbeitrag ausgerichtet wird. \*
+
+<sup>2</sup> Bei weiteren Tiergesundheitsdiensten, die vom Bund keine Beiträge erhalten, kann die Gesundheitsdirektion mit Zustimmung der Volkswirtschaftsdirektion Beiträge im vergleichbaren Umfang gemäss Abs. 1 leisten. \*
+
+###### § 4 Entschädigungsansätze bei Tierverlusten
+
+<sup>1</sup> Bei Tierverlusten werden grundsätzlich die bundesrechtlich vorgeschriebenen Minimalleistungen ausgerichtet (Art. 36 Abs. 2 TSG[^4]).
+
+<sup>2</sup> Bei Verlusten von Nutztieren der Rindergattung (ohne Masttiere), die auf eine auszurottende oder zu bekämpfende Seuche Art. 3 und 4 TSV[^5] zurückzuführen sind, werden Entschädigungen von 90 % des amtlichen Schätzungswertes geleistet. Falls eine amtlich angeordnete oder empfohlene Impfung bzw. Behandlung nicht durchgeführt wurde, werden für Tierverluste, die auf impfbare bzw. behandelbare Seuchen zurückzuführen sind, nur Entschädigungen von 60 % des amtlichen Schätzungswertes geleistet.
+
+<sup>3</sup> Bei Verlusten von Nutztieren der Rindergattung (ohne Masttiere), die auf die Anordnung einer Massnahme durch den Kanton zur Verhütung und Bekämpfung einer vom Bundesrecht nicht erfassten Tierkrankheit zurückzuführen sind, werden Entschädigungen von 90 % des amtlichen Schätzungswertes geleistet.
+
+<sup>4</sup> Die Anwendung von Art. 34 TSG[^6] bleibt vorbehalten.
+
+###### § 5 Verfahren der Entschädigung
+
+<sup>1</sup> Entschädigungsgesuche sind an den Kantonstierarzt zu richten.
+
+<sup>2</sup> Der Wert des Tieres wird aufgrund der eidgenössischen Richtlinien durch die Viehschätzungskommission bzw. bei Einzeltieren durch den Kommissionspräsidenten zusammen mit dem Kantonstierarzt festgelegt. Bei einer speziellen Tiergattung kann die Gesundheitsdirektion hier für bestimmte Fachexperten mit der Schätzung beauftragen. \*
+
+<sup>3</sup> Die Gesundheitsdirektion erlässt die Entschädigungsverfügung aufgrund des Berichts und Antrags der nach Abs. 2 zuständigen Stellen. \*
+
+<sup>4</sup> Nach durchgeführter Schätzung geht die Verfügungsgewalt über das Tier an den Kanton über. Der Kantonstierarzt entscheidet über die Verwertung des Tieres.
+
+###### § 6 Rückgriff
+
+<sup>1</sup> Bei Haftung eines Dritten tritt der Kanton bis zur Höhe der ausgerichteten Entschädigung in die Ansprüche des Tiereigentümers ein.
+
+###### § 7 Rechtsmittel und Einspracheverfahren
+
+<sup>1</sup> Gegen die Entschädigungsverfügung der Gesundheitsdirektion kann innert 20 Tagen seit der Mitteilung bei der Gesundheitsdirektion schriftlich Einsprache erhoben werden. \*
+
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen[^7].
+
+###### § 8 Schlussbestimmungen
+
+<sup>1</sup> Die Verordnung über den Tierseuchenfonds vom 30. Mai 1989[^8] ist aufgehoben.
+
+<sup>2</sup> Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
+
+GS 26, 115
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 22.09.1998 | 01.10.1998 | Erlass | Erstfassung | GS 26, 115 |
+| 22.12.1998 | 01.01.1999 | § 1 Abs. 2 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 2 Abs. 1 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 3 Abs. 1 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 3 Abs. 2 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 5 Abs. 2 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 5 Abs. 3 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 7 Abs. 1 | geändert | GS 26, 191 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.09.1998 | 01.10.1998 | Erstfassung | GS 26, 115 |
+| § 1 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 2 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 3 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 3 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 5 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 5 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 7 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+
+[^1]: Fassung in Angleichung an das G über den Entschädigungsfonds für Tierverluste.
+[^2]: SR 916.40
+[^3]: BGS 925.16
+[^4]: SR 916.40
+[^5]: SR 916.401
+[^6]: SR 916.40
+[^7]: BGS 162.1
+[^8]: GS 23, 331
