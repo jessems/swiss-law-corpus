@@ -1,0 +1,1102 @@
+---
+jurisdiction: "CH"
+sr: "142.315"
+eli: "https://fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425"
+title: "Ordonnance du 18 novembre 1992 sur le système d'enregistrement automatisé des personnes AUPER (Ordonnance AUPER)"
+lang: "fr"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2425_2425_2425-20000401-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance
+sur le système d’enregistrement automatisé
+des personnes AUPER
+(Ordonnance AUPER)
+du 18 novembre 1992 (Etat le 16 mai 2000)
+
+Le Conseil fédéral suisse,
+vu l’article 54, 1er al. 1, de la loi du 29 septembre 19521 sur la nationalité;
+vu l’article 25 de la loi fédérale du 21 mars 19732 sur l’assistance des Suisses de
+l’étranger;
+vu l’article 111, al. 1, de la loi du 20 mars 1981 sur l’entraide pénale internationale3,4
+arrête:
+
+Section 1: Dispositions générales
+Art. 1
+
+But
+
+La présente ordonnance règle la gestion et l’utilisation du système d’enregistrement
+automatisé des personnes AUPER.
+Art. 2
+
+Description du système AUPER
+
+1 L’AUPER sert à rationaliser les phases de travail ainsi qu’à échanger des informa-
+
+tions et des données; il permet de procéder à des relevés statistiques auprès des autorités participantes.
+2 L’AUPER comprend une banque de données sur les personnes et quatre systèmes
+de gestion des affaires.5
+
+Art. 36
+
+Autorités participant au système AUPER
+
+Participent au système AUPER:
+a.
+
+l’Office fédéral de la police;
+
+RO 1992 2425
+1
+RS 141.0
+2
+RS 852.1
+3
+RS 351.1
+4
+Nouvelle teneur selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en vigueur depuis le
+1er oct. 1999 (RS 142.314).
+5
+Nouvelle teneur selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en vigueur depuis le
+1er oct. 1999 (RS 142.314).
+6
+Nouvelle teneur selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en vigueur depuis le
+1er oct. 1999 (RS 142.314).
+
+1
+
+142.315
+
+Droit de cité. Etablissement. Séjour
+
+b.
+
+l’Office fédéral des étrangers;
+
+c.
+
+le Service des recours du Département fédéral de justice et police (DFJP).
+
+Art. 4
+
+Responsabilité
+
+1 Le Département fédéral de justice et police (département) assume la responsabilité
+
+du système AUPER. Il coordonne ses activités avec celles des autorités participant
+au système. Il octroie aux utilisateurs les autorisations nécessaires pour l’emploi du
+système et veille à ce que la présente ordonnance soit observée. Après avoir entendu
+les services intéressés, il édicte les instructions nécessaires.
+2 Les autorités participantes assument la responsabilité, dans leur domaine, du traite-
+
+ment des données par l’AUPER. Elles sont notamment responsables de l’exactitude
+des données qu’elles entrent dans le système.
+3
+
+...7
+
+Section 2: Données
+Art. 58
+
+Traitement des données
+
+1 L’utilisateur a accès aux données dont il a besoin pour l’accomplissement de ses
+
+obligations légales. Le droit d’accès aux données (qu’on obtient par procédure
+d’appel) est réglé dans le détail aux articles 6, al. 2, 7 et 8 et ainsi que dans l'annexe
+1.
+Contenu de la banque de données personnelles AUPER9
+
+Art. 6
+
+1 La banque de données personnelles AUPER contient les données suivantes:10
+
+7
+8
+9
+10
+
+2
+
+a.
+
+noms (prénom, noms précédents, nom [s] d’emprunt);
+
+b.
+
+firmes et noms d’organisations;
+
+c.
+
+désignation des dossiers, désignation de l’affaire, numéro personnel;
+
+d.
+
+sexe;
+
+e.
+
+date et lieu de naissance, date de décès;
+
+f.
+
+état civil;
+
+g.
+
+noms et prénoms des parents;
+
+h.
+
+nationalité suisse du conjoint, du père ou de la mère;
+
+Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 2880).
+Nouvelle teneur selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en vigueur depuis le
+1er oct. 1999 (RS 142.314).
+Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 2880)
+Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 2880)
+
+Système d'enregistrement automatisé des personnes AUPER
+
+i.
+
+142.315
+
+nationalité, lieu d’origine, apatridie et statut d’étranger sans papiers;
+
+k.11 requérant d’asile, réfugié reconnu, réfugié ou étranger admis provisoirement;
+l.
+
+date d’entrée et date de départ;
+
+m. adresse(s) en Suisse et à l’étranger;
+n.
+
+type d’autorisation de séjour et durée;
+
+o.
+
+activité exercée, branche, situation professionnelle (indépendant, salarié),
+genre d’autorisation de travail et durée;
+
+p.
+
+canton où l’activité professionnelle est exercée, employeur et numéro REE;
+
+q.
+
+appartenance ethnique;
+
+r.
+
+religion;
+
+s.
+
+langue maternelle;
+
+t.
+
+documents de voyage et pièces d’identité, pièces de légitimation de la police
+des étrangers;
+
+u.12 renvoi standard à d’autres personnes, firmes, organisations et dossiers saisis
+dans l’AUPER indiquant les relations pertinentes pour chaque domaine spécifique.
+2 Dans les limites de son droit d’accès (cf. art. 8), l’utilisateur dispose des champs de
+données nécessaires à l’accomplissement de sa tâche légale.13
+
+Art. 7
+
+Système AUPER de gestion des affaires
+
+Le système AUPER de gestion des affaires contient des données sur les domaines ciaprès:
+
+11
+12
+13
+14
+
+a.
+
+...14
+
+b.
+
+Assistance des Suisses de l’étranger:
+1. état actuel des différentes affaires,
+2. dispositions et mesures prises,
+3. personnes concernées et services auxquels s’adresser régulièrement, notamment les mandataires et la parenté,
+4. contrôle du règlement du cas,
+5. durée du séjour à l’étranger,
+6. requêtes des services ou autorités,
+7. organe de transmission,
+8. canton chargé du rapatriement,
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5047).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 2880)
+Nouvelle teneur selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en vigueur depuis le
+1er oct. 1999 (RS 142.314).
+Abrogée par l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile (RS 142.314).
+
+3
+
+142.315
+
+Droit de cité. Etablissement. Séjour
+
+9. durée de la garantie d’assistance,
+10. soutiens accordés et remboursements,
+11. suspension et suppression des prestations d’assistance;
+c.
+
+Nationalité:
+1. état actuel des différentes affaires,
+2. dispositions et mesures prises,
+3. personnes concernées et services auxquels s’adresser régulièrement, notamment les mandataires et les représentations suisses à l’étranger,
+4. contrôle du règlement du cas;
+
+d.
+
+Entraide internationale en matière pénale et entraide administrative:
+1. état actuel des différentes affaires,
+2. dispositions et mesures prises,
+3. personnes concernées et services auxquels s’adresser régulièrement, notamment les mandataires,
+4. données personnelles de témoins,
+5. contrôle du règlement du cas,
+6. contrôle des délais,
+7. dates d’exécution,
+8. régions d’investigation,
+9. autorités et personnes intéressées présentant une demande d’entraide en
+matière pénale;
+
+e.
+
+Service des recours du Département fédéral de justice et police:
+1. état actuel des différentes affaires,
+2. dispositions et mesures prises,
+3. personnes concernées et services auxquels s’adresser régulièrement, notamment les mandataires,
+4. contrôle du règlement du cas,
+5. ordre de priorité des affaires,
+6. montants et délais des avances et des frais de procédure ainsi que leur
+paiement ou remboursement dans les délais,
+7. délais réglementaires;
+
+f.
+
+...15
+
+Art. 8
+
+Accès aux données
+
+1 Il n’est pas permis de traiter les données mémorisées dans l’AUPER dans un but
+
+autre que celui justifiant le droit d’accès. Demeure réservée la disposition de l'article
+9 sur l’entraide administrative.16
+15
+16
+
+4
+
+Abrogée par l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile (RS 142.314).
+Nouvelle teneur de la phrase selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en
+vigueur depuis le 1er oct. 1999 (RS 142.314).
+
+Système d'enregistrement automatisé des personnes AUPER
+
+142.315
+
+2 Seuls l’Office fédéral de la police et le Service des recours du DFJP ont accès aux
+
+données relatives aux citoyens suisses relevant du domaine de compétences de
+l’assistance des Suisses à l’étranger et de l’entraide internationale.17 Les dispositions
+du 1er alinéa, deuxième phrase, s’appliquent par analogie aux différentes unités organisationnelles de l’Office fédéral de la police.
+3 L’Office fédéral des étrangers et le Service des recours du DFJP ont accès aux
+
+données relevant du domaine Droit de cité.18
+4 ...19
+5 L’annexe 1 précise en détail l’étendue de l’accès et du droit au traitement des données (consultation et traitement).
+
+Section 3: Communication des données
+Art. 9
+
+Communication des données dans des cas particuliers
+
+1 Les autorités fédérales participantes peuvent, dans des cas particuliers, communi-
+
+quer aux autorités de la Confédération, des cantons et des communes des données
+AUPER lorsqu’elles en ont impérativement besoin pour s’acquitter de leurs obligations légales.
+2 ...20
+
+Art. 1021
+
+Section 4: Protection et sécurité des données
+Art. 11
+
+Droits des personnes concernées
+
+1 Les droits des personnes concernées, notamment le droit de fournir, de rectifier et
+
+d’effacer des données, sont régis par les dispositions concernant la protection des
+données22 et de la loi fédérale du 20 décembre 1968 sur la procédure administrative23.
+2 Les données inexactes doivent être effacées d’office.
+
+17
+18
+19
+20
+21
+22
+
+23
+
+Nouvelle teneur selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en vigueur depuis le
+1er oct. 1999 (RS 142.314).
+Nouvelle teneur selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en vigueur depuis le
+1er oct. 1999 (RS 142.314).
+Abrogé par l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile (RS 142.314).
+Abrogé par l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile (RS 142.314).
+Abrogé par l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile (RS 142.314).
+Jusqu'au 1er juillet 1993, les directives du 16 mars 1981 applicables au traitement des
+données personnelles dans l'administration fédérale (FF 1981 I 413), ensuite la LF du 19
+juin 1992 sur la protection des données (RS 235.1).
+RS 172.021
+
+5
+
+142.315
+
+Droit de cité. Etablissement. Séjour
+
+3 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
+
+identité et présenter une demande écrite à l’autorité intéressée.
+4 Lorsque la demande s’adresse à plusieurs ou à toutes les autorités intéressées, le
+
+département est compétent. Il entend au préalable les autorités intéressées.
+Art. 12
+
+Sécurité des données
+
+1 Les autorités participantes prennent dans leur domaine les mesures organisation-
+
+nelles et techniques appropriées de par les dispositions sur la protection des données
+pour prévenir la perte, la falsification, la destruction et le traitement non autorisé de
+données. En collaboration avec l’Unité de stratégie informatique de la Confédération, le département publie des directives sur les exigences en matière de sécurité des
+données et veille à leur coordination.24
+2 L’accès au système AUPER est protégé au moyen des profils d'utilisateurs individuels et de mots de passe.25
+3 Lors du transport ou de la transmission de données personnelles, il y a lieu de
+
+s’assurer que des tiers non autorisés ne puissent les lire, les copier, les modifier ou
+les effacer.
+4 Les autorités directement raccordées au système AUPER règlent le droit d’accès
+aux stations de données et prennent des mesures efficaces pour interdire aux tiers
+non autorisés l’accès des locaux.
+5 Les données et programmes AUPER doivent pouvoir être reconstitués s’ils ont été
+détruits, dérobés ou perdus.
+
+Art. 13
+
+Archivage et effacement
+
+1 Les données qui ne sont plus utilisées sont effacées si elles ne doivent pas être
+
+transmises aux Archives fédérales.
+2 Le département règle le mode et la durée de leur conservation jusqu’au moment où
+
+ces données seront effacées ou livrées aux Archives fédérales.
+
+Section 5: Statistiques et planification
+Art. 14
+
+Principe
+
+1 L’utilisation des données personnelles saisies dans l’AUPER à des fins statistiques
+
+ou de planification est régie par les dispositions sur la protection des données26.
+24
+
+25
+26
+
+6
+
+Nouvelle teneur de la phrase selon le ch. II 2 de l'annexe à l'O du 23 fév. 2000 sur
+l'informatique dans l'administration fédérale , en vigueur depuis le 1er avril 2000 (RS
+172.010.58).
+Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 2880)
+Jusqu'au 1er juillet 1993, les directives du 16 mars 1981 applicables au traitement des
+données personnelles dans l'administration fédérale (FF 1981 I 413), ensuite la LF du 19
+juin 1992 sur la protection des données (RS 235.1).
+
+Système d'enregistrement automatisé des personnes AUPER
+
+142.315
+
+2 Pour le contrôle interne et la planification des affaires, il est permis de traiter des
+
+données personnelles non anonymes. Celles-ci doivent être détruites après usage.
+3 Les données utilisées à des fins statistiques et publiées doivent être traitées de ma-
+
+nière à exclure tout rapprochement avec les personnes concernées.
+Art. 15 à 1727
+Art. 1828
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1993 et est valable jusqu'au 31
+décembre 2000.
+
+27
+28
+
+Abrogés par l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile (RS 142.314).
+Nouvelle teneur selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en vigueur depuis le
+1er oct. 1999 (RS 142.314).
+
+7
+
+142.315
+
+Droit de cité. Etablissement. Séjour
+
+Annexe 129
+
+Légende
+Niveaux d’accès:
+A:
+B:
+Vide:
+
+Interroger, consultation
+Traiter
+Pas d’accès
+
+Unités organisationnelles:
+OFP
+–I
+– II
+– III
+– IV
+–V
+OFE (BR)
+SR
+
+29
+
+8
+
+Office fédéral de la police
+Gestionnaire du système
+Enregistrement
+Assistance des Suisses de l’étranger
+Identification, casier judiciaire, Interpol et offices centraux
+Entraide judiciaire internationale, extradition, documents d’identité,
+recherches de personnes disparues et recherches/RIPOL
+Office fédéral des étrangers (nationalité)
+Service des recours DFJP
+
+Nouvelle teneur selon l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile, en vigueur depuis le
+1er oct. 1999 (RS 142.314).
+
+142.315
+
+Système d'enregistrement automatisé des personnes AUPER
+
+Champs AUPER
+
+Office fédéral de la police
+
+*
+
+I
+
+Autorités
+participant au
+système AUPER
+
+II
+
+III
+
+IV
+
+V
+
+SR
+
+OFE/BR
+
+Art. 6
+Nom, prénom
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+Nom d’emprunt (Code)
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+Firmes et noms d’organisations
+
+B
+
+B
+
+Numéro du dossier, catégorie de dossier
+
+B
+
+B
+
+A
+
+B
+
+A
+B
+
+A
+
+A
+
+Désignation de l’affaire, numéro de l’affaire
+
+B
+
+B
+
+B
+
+A
+
+A
+
+B
+
+Numéro personnel
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+Sexe
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+Date et lieu de naissance, date de décès
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+Etat civil
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+Nom et prénom des parents
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+Nationalité suisse du conjoint et du père ou de la mère
+
+B
+
+B
+
+B
+
+A
+
+A
+
+B
+
+Type d’autorisation de résidence et durée
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+Nationalité
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+Lieu d’origine
+
+B
+
+B
+
+B
+
+A
+
+A
+
+B
+
+Date d’entrée et date de départ
+
+B
+
+B
+
+A
+
+A
+
+A
+
+Adresse(s) en Suisse et à l’étranger
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+B
+
+Renvois standard
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+Art. 7, let. b
+Etat actuel des différentes affaires
+
+B
+
+B
+
+B
+
+A
+
+Dispositions et mesures prises
+
+B
+
+A
+
+B
+
+A
+
+Nom et adresse des personnes concernées
+
+B
+
+A
+
+B
+
+A
+
+Contrôle du règlement du cas
+
+B
+
+A
+
+B
+
+A
+
+Durée du séjour à l’étranger
+
+B
+
+A
+
+B
+
+A
+
+Requêtes des services/autorités
+
+B
+
+A
+
+B
+
+A
+
+Organe de transmission
+
+B
+
+A
+
+B
+
+A
+
+Canton chargé du rapatriement
+
+B
+
+B
+
+B
+
+A
+
+Durée de la garantie d’assistance
+
+B
+
+A
+
+B
+
+A
+
+Soutiens accordés et
+
+B
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+remboursements
+Suspension et suppression des prestations d’assistance
+
+B
+
+9
+
+142.315
+
+Droit de cité. Etablissement. Séjour
+
+Champs AUPER
+
+Office fédéral de la police
+
+*
+
+I
+
+II
+
+III
+
+IV
+
+Autorités
+participant au
+système AUPER
+V
+
+SR
+
+OFE/BR
+
+A
+
+B
+
+Art. 7, let. c
+Etat actuel des différentes affaires
+Dispositions et mesures prises
+
+A
+
+B
+
+Nom et adresse des personnes concernées
+
+A
+
+B
+
+Contrôle du règlement du cas
+
+A
+
+B
+
+Art. 7, let. d
+Etat actuel des différentes affaires
+
+B
+
+B
+
+B
+
+A
+
+Dispositions et mesures prises
+
+B
+
+B
+
+B
+
+A
+
+Nom et adresse des personnes concernées
+
+B
+
+B
+
+B
+
+A
+
+Données personnelles de témoins
+
+B
+
+B
+
+B
+
+A
+
+Contrôle du règlement du cas
+
+B
+
+B
+
+B
+
+A
+
+Contrôle des délais
+
+B
+
+B
+
+B
+
+A
+
+Dates d’exécution
+
+B
+
+B
+
+B
+
+A
+
+Régions d’investigation
+
+B
+
+B
+
+B
+
+A
+
+Autorités et pers. Intéressées présentant une demande
+d’entraide en mat. pénale
+
+B
+
+B
+
+B
+
+A
+
+Art. 7, let. e
+Etat actuel des différentes affaires
+
+B
+
+Dispositions et mesures prises
+
+B
+
+Personnes et services concernés
+
+B
+
+Contrôle du règlement du cas
+
+B
+
+Ordre de priorité des affaires
+
+B
+
+Montants des avances et des frais de procédure
+
+B
+
+Délais réglementaires
+
+B
+
+10
+
+Système d'enregistrement automatisé des personnes AUPER
+
+142.315
+
+Annexe 230
+
+30
+
+Abrogée par l'annexe 3 de l'O 3 du 11 août 1999 sur l'asile (RS 142.314).
+
+11
+
+142.315
+
+12
+
+Droit de cité. Etablissement. Séjour
