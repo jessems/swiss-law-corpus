@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Verordnung vom 8. März 2002 über die Ein- und Ausfuhr von Käse zwischen der Schweiz und der Europäischen Gemeinschaft (Verordnung über den Käsehandel mit der EG)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040101-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Ein- und Ausfuhr von Käse
 zwischen der Schweiz und der Europäischen Gemeinschaft
 (Verordnung über den Käsehandel mit der EG)
-vom 8. März 2002 (Stand am 22. Dezember 2003)
+vom 8. März 2002 (Stand am 30. März 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -86,7 +86,8 @@ Ursprungsbestimmungen
 
 1 Die in den Anhängen 1–3 dieser Verordnung aufgeführten Zollansätze sind nur für
 
-Käse anwendbar, die den im Protokoll Nr. 3 vom 19. Dezember 19966 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Käse anwendbar, die den im Protokoll Nr. 3 vom 19. Dezember 19966 zum
+Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Wirtschaftsgemeinschaft festgelegten Ursprungsbestimmungen entsprechen.
 2 Als «anerkanntes Zeugnis» für Schmelzkäse der Tarifnummer 0406.3010 gelten
 
@@ -197,8 +198,8 @@ frei
 
 frei
 
-frei
 0406. 90 31 Caciocavallo, Canestrato (Pecorino Siciliano),
+frei
 0406. 90 39 Aostataler Fontina, Parmigiano Reggiano, Grana Padano,
 Pecorino (Pecorino Romano, Fiore Sardo,
 anderer Pecorino), Provolone
@@ -214,8 +215,8 @@ ex 0406. 90 99 Parmigiano Reggiano und Grana Padano, in Stücken,
 mit oder ohne Rinde, auf der Verpackung zumindest
 die Angaben der Bezeichnung, des Fettgehalts, des
 verantwortlichen Verpackers und des Herstellungslandes
-enthaltend, mit einem Fettgehalt in der Trockenmasse von
-mindestens 32 %.
+enthaltend, mit einem Fettgehalt in der Trockenmasse
+von mindestens 32 %.
 Wassergehalt: bei Parmigiano Reggiano: 32 %
 oder weniger; bei Grana Padano: 33.2 % oder weniger.
 
@@ -337,7 +338,7 @@ Zollansatz
 
 ex 0406. 10 90 Mozzarella
 
-700 t
+950 t
 
 frei
 
@@ -350,7 +351,7 @@ weder gerieben noch in Pulverform
 ex 0406. 90 19 Weichkäse
 (anderer als in Anhang 1 erwähnt)
 
-3300 t
+4850 t
 
 frei
 
@@ -374,8 +375,8 @@ frei
 
 123
 
-5000 t
 ex 0406. 90 91 Hart- und Halbhartkäse
+5700 t
 ex 0406. 90 99 (anderer als in Anhang 1 erwähnt, als Käse
 zum Schmelzen gemäss der Beschreibung
 in Anhang 5 und als Provolone)
@@ -383,11 +384,13 @@ in Anhang 5 und als Provolone)
 frei
 
 11
-12
 
-Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2003 (AS 2003 1020).
+Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2003 (AS 2003 1020) und vom
+12. März 2004, in Kraft seit 1. Juni 2004 (AS 2004 1587).
 inkl. Fontalkontingent gemäss Agrareinfuhrverordnung vom 7. Dez. 1998, Anhang 4,
 Marktordnung Milchprodukte, Zollkontingent Nr. 07.5 (SR 916.01)
+
+12
 
 6
 
@@ -402,6 +405,8 @@ brutto
 13
 14
 
+231.20
+
 289.00
 315.00
 
@@ -410,11 +415,14 @@ brutto
 
 0406. 90 91 Halbhartkäse
 
+Bereinigt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4745).
+SR 632.10 Anhang
+
 252.00
 
-231.20
-
 144.45
+
+180.55
 
 148.00
 
@@ -423,16 +431,11 @@ ab Inkrafttreten
 Fr./100 kg
 brutto
 
-Bereinigt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4745).
-SR 632.10 Anhang
-
-180.55
-
 0406. 30 10 Schmelzkäse,
 weder gerieben noch in Pulverform
 
 ex 0406. 10 20 Mozzarella, in Konservierungsflüssigkeit, 185.00
-gemäss der Beschreibung in Anhang 5.
+gemäss der Beschreibung in Anhang 5
 
 Zolltarif-Nummer14
 
@@ -861,16 +864,15 @@ an Trockenmasse
 
 44 % oder mehr
 
+Der für den Käse vereinbarte Zollansatz gilt nur dann, wenn auf der Verpackung der
+einzelnen Käsestücke die vollständige Anschrift des Herstellers angegeben ist und
 10
 
 Verordnung über den Käsehandel mit der EG
 
 632.110.411
 
-Der für den Käse vereinbarte Zollansatz gilt nur dann, wenn auf der Verpackung
-der einzelnen Käsestücke die vollständige Anschrift des Herstellers angegeben ist
-und darauf hingewiesen wird, dass der Käse ausschliesslich aus Schafmilch oder
-gegebenenfalls unter Beimischung von Ziegenmilch hergestellt wurde.
+darauf hingewiesen wird, dass der Käse ausschliesslich aus Schafmilch oder gegebenenfalls unter Beimischung von Ziegenmilch hergestellt wurde.
 3. Manchego
 Zolltarifnummer
 
@@ -910,7 +912,11 @@ Trockenmasse
 
 50 % oder mehr
 
-Gehalt an Trockenmasse 55 % oder mehr
+Gehalt
+an Trockenmasse
+
+55 % oder mehr
+
 4. Idiazabal
 Zolltarifnummer
 
@@ -941,6 +947,7 @@ Carranzana hergestellt. Gerinnung mittels natürlichem Lab
 oder anderen zulässigen Milchgerinnungsenzymen bei einer
 Temperatur von 28°–32 °C während 20–45 Minuten.
 Reifezeit: mindestens 60 Tage.
+
 11
 
 632.110.411
@@ -1051,8 +1058,11 @@ Zolltarifnummer
 
 ex 0406.10 20
 
-Für diesen Käse gilt der vereinbarte Zollansatz nur dann, wenn die Laibe oder Stücke in einer wässrigen Flüssigkeit haltbar gemacht und vakuumverpackt sind. Der
-Anteil der Konservierungsflüssigkeit am Gesamtgewicht, einschliesslich der Käselaibe oder -stücke, der Flüssigkeit und der unmittelbaren Verpackung, muss mindestens 25 % betragen.
+Für diesen Käse gilt der vereinbarte Zollansatz nur dann, wenn die Laibe oder
+Stücke in einer wässrigen Flüssigkeit haltbar gemacht und vakuumverpackt sind.
+Der Anteil der Konservierungsflüssigkeit am Gesamtgewicht, einschliesslich der
+Käselaibe oder -stücke, der Flüssigkeit und der unmittelbaren Verpackung, muss
+mindestens 25 % betragen.
 
 13
 
