@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377"
 title: "Verordnung vom 12. April 1995 über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK)"
 short: "VPVK"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20020101-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Beiträge des Bundes
 zur Prämienverbilligung in der Krankenversicherung
 (VPVK)1
-vom 12. April 1995 (Stand am 25. September 2001)
+vom 12. April 1995 (Stand am 14. Mai 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 66 und 96 des Bundesgesetzes über die Krankenversicherung
@@ -53,14 +53,8 @@ b.
 
 ...4
 
-c.
-
-mittlere Wohnbevölkerung des Kantons in Tausend [Bev];
-
-d.5 gesamter Bundesbeitrag in Millionen Franken (B);
-e.
-
-gesamter Kantonsbeitrag in Millionen Franken [K];
+c.5 mittlere Wohnbevölkerung des Kantons in Tausend (Bev) und Anzahl versicherter Grenzgänger und Grenzgängerinnen und deren Familienangehörige
+(Art. 65a Bst. a des Gesetzes) des Kantons (Gr);
 
 AS 1995 1377
 1
@@ -74,14 +68,19 @@ Fassung gemäss Ziff. I der V vom 17. Juni 1996, in Kraft seit 1. Jan. 1997
 4
 Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 2314).
 5
-Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2314).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+(AS 2002 927).
 
 1
 
 832.112.4
 
 Krankenversicherung
+
+d.6 gesamter Bundesbeitrag in Millionen Franken (B);
+e.
+
+gesamter Kantonsbeitrag in Millionen Franken [K];
 
 f.
 
@@ -93,35 +92,69 @@ g.
 
 durchschnittlicher schweizerischer Pro-Kopf-Beitrag von Bund und Kantonen nach Finanzkraft [D];
 
-h.6 Konstante, die für die Berechnung der Anteile jeweils so festgelegt wird,
+h.7 Konstante, die für die Berechnung der Anteile jeweils so festgelegt wird,
 dass die resultierende Summe der Anteile aller Kantone genau dem zu verteilenden Bundesbeitrag entspricht (k).
 2 Der gesamte Bundesbeitrag (B) wird nach dem folgenden Schlüssel unter die Kan-
 
 tone verteilt:
-Anteil je Kanton an B (FK) in Fr. = 2,71828 (a * IFK * – 0.00503) * B (FK)
-* Bev * k.7
+Anteil je Kanton an B (FK) in Fr. =
+2,71828 (a * IFK * – 0.00503) * B (FK) * (Bev + Gr) * k.8
 3 Die Kantone ergänzen die Bundesbeiträge aus eigenen Mitteln mindestens in dem
-
-Masse, bis die Pro-Kopf-Beiträge von Bund und Kantonen [D] in jedem Kanton die
+Masse, bis die Pro-Kopf-Beiträge von Bund und Kantonen (D) in jedem Kanton die
 gleiche Höhe erreichen, nach folgender Formel:
-Komplementärleistung des Kantons = (D * Bev * 1000) – Anteil des Kantons an B (FK).
-Art. 48
+
+Komplementärleistung des Kantons =
+(D * (Bev + Gr) * 1000) – Anteil des Kantons an B (FK).9
+Art. 410
 
 Berechnungsgrundlagen
 
 1 Für die Wohnbevölkerung der Kantone sind die Zahlen der letzten Erhebung über
 
 die mittlere Wohnbevölkerung massgebend.
+1bis Für die Anzahl versicherter Grenzgänger und Grenzgängerinnen und deren Fa-
+
+milienangehörige nach Artikel 3 Absatz 1 Buchstabe c sind die Zahlen der letzten
+Erhebung bei den Versicherern gemäss Statistikbogen des Bundesamtes für Sozialversicherung (BSV) massgebend. Das BSV gibt der Eidgenössischen Finanzverwaltung (EFV) diese Zahlen je Kanton im Hinblick auf die Veröffentlichung der
+Höchst- bzw. Mindestbeträge der Bundes- bzw. Kantonsbeiträge nach Absatz 4 bekannt.11
+
+6
+7
+8
+9
+10
+11
+
+2
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+(AS 2002 927).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+(AS 2002 927).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+(AS 2002 927).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+(AS 2002 927).
+Fassung gemäss Ziff. I der V vom 17. Juni 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 1978).
+Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+(AS 2002 927).
+
+Beiträge des Bundes zur Prämienverbilligung
+
+832.112.4
+
 2 Die Finanzkraft der Kantone ergibt sich aus den Indexzahlen für die entsprechen-
 
-den Jahre, wie sie nach den Artikeln 2–4 des Bundesgesetzes vom 19. Juni 19599
+den Jahre, wie sie nach den Artikeln 2–4 des Bundesgesetzes vom 19. Juni 195912
 über den Finanzausgleich unter den Kantonen ermittelt worden ist.
-3 ...10
-4 Das Bundesamt für Sozialversicherung (BSV) veröffentlicht in Zusammenarbeit
+3 ...13
+4 Das BSV veröffentlicht in Zusammenarbeit mit der EFV
 
-mit der Eidgenössischen Finanzverwaltung jeweils im April die Höchst- bzw. Mindestbeträge der Bundes- bzw. Kantonsbeiträge für das folgende Jahr. In den Jahren,
-in denen die Finanzkraft neu ermittelt wird, gelten die Beträge provisorisch bis zur
-Festsetzung des neuen Finanzkraftindexes.
+jeweils im April die
+Höchst- bzw. Mindestbeträge der Bundes- bzw. Kantonsbeiträge für das folgende
+Jahr.14 In den Jahren, in denen die Finanzkraft neu ermittelt wird, gelten die Beträge
+provisorisch bis zur Festsetzung des neuen Finanzkraftindexes.
 Art. 5
 
 Antrag auf Bundesbeiträge
@@ -129,28 +162,6 @@ Antrag auf Bundesbeiträge
 1 Die Kantone haben dem BSV jeweils bis zum 31. Januar eine Aufstellung der für
 
 das laufende Jahr vorgesehenen Verbilligungsbeiträge auf dem dafür bestimmten
-
-6
-7
-8
-9
-10
-
-2
-
-Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2314).
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1508).
-Fassung gemäss Ziff. I der V vom 17. Juni 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 1978).
-SR 613.1
-Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 2314).
-
-Beiträge des Bundes zur Prämienverbilligung
-
-832.112.4
-
 Formular einzureichen. Sie geben dem BSV die kantonalrechtlichen Bestimmungen
 bekannt, nach denen diese Beiträge ausgerichtet werden.
 2 Kantone, welche die von ihnen zu übernehmenden Beiträge nach Artikel 66 Ab-
@@ -188,7 +199,23 @@ Formular, welches insbesondere Angaben bezüglich Anzahl, Geschlecht, Alter, Ein
 
 Gemeinden überlassen, haben die Abrechnungen der Gemeinden zu überprüfen und
 zuhanden des BSV nach dessen Weisungen zusammenzufassen.
-Art. 7a11
+
+12
+13
+14
+
+SR 613.1
+Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 2314).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+(AS 2002 927).
+
+3
+
+832.112.4
+
+Art. 7a15
+
+Krankenversicherung
 
 Übertrag von Differenzbeträgen
 
@@ -207,19 +234,9 @@ Kontrolle
 1 Mit der Abrechnung ist ein Revisionsbericht einzureichen, der Auskunft gibt über
 
 den Zeitpunkt und den Umfang der vorgenommenen Revision, die gemachten Feststellungen und die daraus zu ziehenden Schlüsse. Das BSV kann von den Revisionsstellen ergänzende Berichte verlangen.
-11
-
-Eingefügt durch Ziff. I der V vom 11. Dez. 2000 (AS 2001 141).
-
-3
-
-832.112.4
-
-Krankenversicherung
-
 2 Das BSV prüft im Sinne des Artikels 25 des Subventionsgesetzes vom 5. Oktober
 
-199012, ob die Bundesbeiträge gesetzeskonform verwendet werden.
+199016, ob die Bundesbeiträge gesetzeskonform verwendet werden.
 3 Die Kantone haben dem BSV nach Artikel 11 des Subventionsgesetzes vom
 5. Oktober 1990 alle erforderlichen Auskünfte zu erteilen und ihm auch Einsicht in
 die Akten und den Zutritt an Ort und Stelle zu gewähren.
@@ -230,7 +247,7 @@ Rückerstattung, Kürzung und Aufschub von Beitragszahlungen
 
 1 Zu Unrecht ausbezahlte Beiträge sind nach den Artikeln 28 und 30 des Subventi-
 
-onsgesetzes vom 5. Oktober 199013 zurückzuerstatten.
+onsgesetzes vom 5. Oktober 199017 zurückzuerstatten.
 2 Ist eine Abrechnung unvollständig oder fehlerhaft oder wurden die Vorschriften
 
 des Gesetzes oder dieser Verordnung oder der darauf gestützten Weisungen nicht
@@ -240,24 +257,76 @@ Art. 10
 
 Zuständigkeit
 
-Wechseln Versicherte ihren Wohnsitz von einem Kanton in einen anderen, so besteht der Anspruch auf Prämienreduktionen für die ganze Dauer des Kalenderjahres
+1 Wechseln Versicherte ihren Wohnsitz von einem Kanton in einen anderen, so be-
+
+steht der Anspruch auf Prämienreduktionen für die ganze Dauer des Kalenderjahres
 nach dem Recht jenes Kantons, in welchem die Versicherten am 1. Januar ihren
 Wohnsitz hatten.
+2 Die Regelung gemäss Absatz 1 gilt analog für Versicherte nach Artikel 65a Buch-
+
+staben a und b des Gesetzes, deren konkreter Anknüpfungspunkt an einen bestimmten Kanton auf einen anderen Kanton übergeht.18
+
+15
+16
+17
+18
+
+4
+
+Eingefügt durch Ziff. I der V vom 11. Dez. 2000 (AS 2001 141).
+SR 616.1
+SR 616.1
+Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+(AS 2002 927).
+
+Beiträge des Bundes zur Prämienverbilligung
+
+Art. 10a19
+
+832.112.4
+
+Übergangsbestimmung zur Änderung vom 3. Juli 2001
+
+Während der ersten drei Kalenderjahre ab dem Inkrafttreten dieser Änderung gelten
+folgende Regelungen:
+a.
+
+Für versicherte Grenzgänger und Grenzgängerinnen nach Artikel 3 Absatz 1
+Buchstabe c sind die Zahlen der letzten Erhebung des Statistikdienstes
+(Zentrales Ausländerregister) des Bundesamtes für Ausländerfragen, auf geschlüsselt nach Arbeitsort und Wohnstaat, massgebend;
+
+b.
+
+Für die Berücksichtigung der Familienangehörigen nach Artikel 3 Absatz 1
+Buchstabe c wird die Anzahl Grenzgänger und Grenzgängerinnen nach
+Buchstabe a mit dem Faktor 1,6 multipliziert;
+
+c.
+
+Die Anzahl Grenzgänger und Grenzgängerinnen nach Buchstabe a und deren
+Familienangehörige nach Buchstabe b, die sich wahlweise im Wohnstaat
+oder in der Schweiz versichern können, wird mit dem Faktor 0,15 multipliziert.
+
 Art. 11
 
 Schlussbestimmungen
 
-1 Die Verordnung vom 31. August 199214 über Beiträge an die Kantone zur Verbil-
+1 Die Verordnung vom 31. August 199220 über Beiträge an die Kantone zur Verbil-
 
 ligung der Prämien in der Krankenversicherung wird aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-12
-13
-14
+19
+20
 
-4
-
-SR 616.1
-SR 616.1
+Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
+(AS 2002 927).
 [AS 1992 1744, 1994 2477, 1995 225]
+
+5
+
+832.112.4
+
+6
+
+Krankenversicherung
