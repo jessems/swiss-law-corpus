@@ -1,0 +1,315 @@
+---
+jurisdiction: "NW"
+number: "651.11_Anhang_1"
+title: "Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr (Anhang 1: Tarif der Verkehrssteuer)"
+lang: "de"
+version: "1997-01-01"
+source: "https://www.lexfind.ch/tolv/64847/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12511"
+format: "pdf"
+---
+
+651.11_Anhang_1
+Tarif der Verkehrssteuer 2
+Nr.
+1 3
+
+Jahressteuer in Fr.
+Besteuerung von Personenwagen, Leicht- und
+Kleinmotorfahrzeugen sowie dreirädrigen Motorfahrzeugen
+aufgrund des Hubraumes
+bis 800 ccm
+
+166.–
+
+801- 900 ccm
+
+180.–
+
+901-1000 ccm
+
+194.–
+
+1001-1100 ccm
+
+207.–
+
+1101-1200 ccm
+
+221.–
+
+1201-1300 ccm
+
+235.–
+
+1301-1400 ccm
+
+249.–
+
+1401-1500 ccm
+
+263.–
+
+1501-1600 ccm
+
+276.–
+
+1601-1700 ccm
+
+290.–
+
+1701-1800 ccm
+
+304.–
+
+1801-1900 ccm
+
+318.–
+
+1901-2000 ccm
+
+332.–
+
+2001-2100 ccm
+
+345.–
+
+2101-2200 ccm
+
+359.–
+
+2201-2300 ccm
+
+373.–
+
+2301-2400 ccm
+
+387.–
+
+2401-2500 ccm
+
+401.–
+
+2501-2600 ccm
+
+414.–
+
+2601-2700 ccm
+
+428.–
+
+2701-2800 ccm
+
+442.–
+
+2801-2900 ccm
+
+456.–
+
+2901-3000 ccm
+
+470.–
+
+3001-3100 ccm
+
+483.–
+
+3101-3200 ccm
+
+497.–
+
+3201-3300 ccm
+
+511.–
+
+3301-3400 ccm
+
+525.–
+
+3401-3500 ccm
+
+539.–
+
+3501-3600 ccm
+
+552.–
+
+3601-3700 ccm
+
+566.–
+
+2 3
+
+3
+
+3701-3800 ccm
+
+580.–
+
+3801-3900 ccm
+
+594.–
+
+3901-4000 ccm
+
+608.–
+
+je weitere 100 ccm (angebrochen oder voll)
+
+13.80
+
+Besteuerung von Motorrädern, Kleinmotorrädern und
+Motorschlitten gemäss § 34 Abs. 1 Ziff. 1
+bis 100 ccm
+
+40.–
+
+101 - 125 ccm
+
+60.–
+
+126 - 250 ccm
+
+100.–
+
+251 - 500 ccm
+
+120.–
+
+über 500 ccm
+
+140.–
+
+Besteuerung von Motorrädern, die weder mit Benzin noch
+mit Dieselmotoren angetrieben werden bis 400 kg
+Gesamtgewicht
+zusätzlich Fr. 10.- je 100 kg
+
+4 3
+
+Besteuerung von Personenwagen, Leicht- und KleinMotorfahrzeugen sowie dreirädrigen Motorfahrzeugen, die
+weder mit Benzin noch mit Dieselmotoren angetrieben
+werden, bis 500 kg Gesamtgewicht
+zusätzlich Fr. 10.- je 100 kg
+
+5 3
+
+40.–
+
+50.–
+
+Besteuerung von Kleinbussen, Lieferwagen, schweren
+Personenwagen, Lastwagen, Gesellschaftswagen,
+Sattelmotorfahrzeugen, Traktoren und Motorwagen
+gemäss Art. 11 Abs. 3 VTS 1 nach dem Gesamtgewicht
+5.1
+
+bis 1000 kg
+
+200.–
+
+1001-2500 kg, zusätzlich Fr. 12.– je 100 kg
+5.2
+
+2501-2600 kg
+
+390.–
+
+2601-16000 kg, zusätzlich Fr. 10.– je 100 kg
+5.3
+
+16001-16100 kg
+über 16100 kg, zusätzlich Fr. 8.- je 100 kg
+
+6
+
+Besteuerung von Motorkarren, Sachentransportanhängern,
+Personentransportanhängern, Wohnanhängern und
+Sportgeräteanhängern:
+50 Prozent des Tarifes gemäss Nr. 5
+
+7
+
+Besteuerung von Arbeitsmotorwagen (Arbeitsmaschinen
+und Arbeitskarren), Motoreinachsern, Sachentransport,
+Ausnahmeanhängern und Anhängern gemäss Art. 4 Abs. 7
+BAV:
+15 Prozent des Tarifes gemäss Nr. 5
+
+8 3
+
+Besteuerung von landwirtschaftlichen Motorfahrzeugen,
+landwirtschaftlichen Anhängern und Arbeitsanhängern:
+10 Prozent des Tarifes gemäss Nr. 5
+
+9 3
+
+Besteuerung von Fahrzeugen mit Kollektivschildern
+
+1738.–
+
+10
+
+9.1
+
+Kollektivschilder für Motorwagen
+
+650.–
+
+9.2
+
+Kollektivschilder für Motorräder und
+Kleinmotorräder
+
+140.–
+
+9.3
+
+Kollektivschilder für alle anderen Fahrzeugarten
+
+260.–
+
+Besteuerung von Fahrzeugen mit Tagesbewilligung
+
+11
+
+10.1
+
+leichte Motorwagen, je Tag
+
+10.–
+
+10.2
+
+schwere Motorwagen, je Tag
+
+20.–
+
+10.3
+
+Anhänger, je Tag
+
+10.–
+
+10.4
+
+Motorräder, je Tag
+
+10.–
+
+Besteuerung von Motorrädern
+
+25.–
+
+Endnoten
+1
+
+SR 741.41
+
+2
+
+Fassung gemäss Landsgemeindebeschluss vom 26. April 1992, A 1991, 1542; 1992, 693; in Kraft seit 1. Januar 1992
+
+3
+
+Fassung gemäss Landratsbeschluss vom 20. November 1996, A 1996, 2247; 1997, 387; in Kraft seit 1. Januar 1997
