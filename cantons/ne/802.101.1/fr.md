@@ -1,0 +1,67 @@
+---
+jurisdiction: "NE"
+number: "802.101.1"
+title: "Arrêté concernant les normes de subventionnement applicables en matière de rémunération du personnel du domaine de la santé"
+lang: "fr"
+version: "1996-11-27"
+source: "https://www.lexfind.ch/tolv/53243/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10014"
+format: "pdf"
+---
+
+802.101.1
+27
+novembre
+1996
+
+Arrêté
+concernant les normes de subventionnement
+applicables en matière de rémunération du personnel
+du domaine de la santé
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi de santé, du 10 février 19951);
+vu la loi sur l'aide aux institutions de santé, du 25 mars 19962);
+vu la loi sur les établissements spécialisés pour personnes âgées et
+3)
+adultes handicapés ou dépendants, du 21 mars 1972 ;
+considérant qu'au sens de ces dispositions légales, le Conseil d'Etat est
+habilité à subordonner l'octroi des subsides d'exploitation à certaines
+obligations et conditions particulières;
+sur la proposition du conseiller d'Etat, chef du Département de la justice,
+de la santé et de la sécurité,
+arrête:
+
+Article premier L'octroi des subsides d'exploitation aux institutions,
+organismes et établissements qui sont reconnus d'utilité publique et qui
+relèvent de la loi de santé, du 6 février 1995, de la loi sur l'aide aux
+institutions de santé (LAIS), du 25 mars 1996, ou de la loi sur les
+établissements spécialisés pour personnes âgées et adultes handicapés
+ou dépendants (LESPA), du 21 mars 1972, est subordonné à l'application
+de normes en matière de dispositions générales de rémunération du
+personnel.
+
+Art. 2 Le Département de la justice, de la santé et de la sécurité est
+chargé de:
+a) édicter les normes visées à l'article premier du présent arrêté;
+
+FO 1996 No 91
+1)
+RSN 800.1
+2)
+RSN 802.10
+3)
+RSN 832.30
+
+1
+
+802.101.1
+b) déterminer le champ des institutions, organismes et établissements
+auxquels elles s'appliquent;
+c) fixer la date d'entrée en vigueur desdites normes en fonction du genre
+d'institutions, d'organismes ou d'établissements.
+
+Art. 3 Le présent arrêté sera publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
+
+2
