@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak"
 lang: "fr"
-version: "2003-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20030625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20030625-fr-pdf-a.pdf"
+version: "2003-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20030703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20030703-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République d’Irak1
 
 946.206
 
-du 7 août 1990 (Etat le 8 juillet 2003)
+du 7 août 1990 (Etat le 29 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -96,10 +96,8 @@ appartenant à ou sous contrôle d’entreprises ou de corporations elles-mêmes
 contrôlées par des personnes visées par la let. b ou gérées par des personnes
 agissant au nom ou selon les instructions de personnes visées par la let. b.
 
-2 Les personnes physiques ou morales visées par l’al. 1 sont mentionnées à l’annexe.
-
-Le Département fédéral de l’économie établit l’annexe d’après les données de
-l’Organisation des Nations Unies.9
+2 Les personnes physiques ou morales visées par l’al. 1, let. b et c, sont mentionnées
+à l’annexe. Le Département fédéral de l’économie établit l’annexe d’après les données de l’Organisation des Nations Unies.9
 3 Le Secrétariat d’Etat à l’économie (seco) peut, après avoir consulté les offices
 compétents du Département fédéral des affaires étrangères et du Département fédéral
 des finances, autoriser des versements prélevés sur des comptes bloqués et des
@@ -142,11 +140,11 @@ ou autres revenus ou plus-values engendrés par des biens en capital; les crédi
 de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
 fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 
-Cet alinéa entre en vigueur à une date ultérieure.
+Nouvelle teneur selon le ch. I de l’O du 2 juillet 2003 (RO 2003 2207).
 Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
-Nouvelle teneur selon le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
-Nouvelle teneur selon le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
-Introduit par le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
 
 Mesures économiques envers la République d'Irak – O
@@ -206,14 +204,14 @@ la culture.20
 20
 
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
-Abrogé par le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+Abrogé par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le
-ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O
 du 30 oct. 2002 (RO 2002 3959).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3959).
-Nouvelle teneur selon le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 
 3
 
@@ -258,31 +256,1180 @@ trée en vigueur, n’étaient pas encore menées à terme par une exécution bi
 
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3959).
-Nouvelle teneur selon le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
 Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O
 du 30 oct. 2002 (RO 2002 3959).
-Abrogé par le ch. I de l'O du 28 mai 2003 (RO 2003 1887).
-
-946.206
+Abrogé par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 
 Mesures économiques envers la République d'Irak – O
+
+946.206
 
 Annexe26
 (art. 2, al. 2)
 
-Personnes physiques et morales, groupes et organisations
-visés par les mesures de l’art. 2
+Personnes physiques et morales, groupes et organisations visés
+par les mesures de l’art. 2
+Abkürzungen/Abréviations/Abbreviazioni:
+ALIAS:
+
+auch bekannt als/alias/alias
+
+DPOB:
+
+date of birth (Geburtsdatum/date de naissance/data di nascita)
+
+NATIONALITY:
+
+Nationalität/nationalité/nationalità
+
+1483 BASIS:
+
+Funktion/fonction/funzione
+
+(1)
+NAME:
+
+Saddam Hussein Al-Tikriti
+
+ALIAS:
+
+Abu Ali
+
+DPOB:
+
+28 April 1937, al-Awja, Near Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Named in 1483
+
+(2)
+NAME:
+
+Qusay Saddam Hussein Al-Tikriti
+
+DPOB:
+
+1965 or 1966, Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Saddam’s second son;
+Oversaw Special Republican Guard, Special
+Security Organization, and Republican Guard
+
+(3)
+NAME:
+
+Uday Saddam Hussein Al-Tikriti
+
+DPOB:
+
+1964 or 1967, Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Saddam’s Eldest Son;
+Leader Of Paramilitary Organization Fedayeen Saddam
 
 26
 
-Introduite par le ch. I de l’O du 28 mai 2003 (RO 2003 1887). Cette annexe entre en
-vigueur à une date ultérieure.
+Introduite par le ch. I de l’O du 28 mai 2003 (RO 2003 1887). Nouvelle teneur selon le
+ch. II de l'O du 2 juillet 2003 (RO 2003 2207).
 
 5
 
 946.206
 
+Commerce extérieur
+
+(4)
+NAME:
+
+Abid Hamid Mahmud Al-Tikriti
+
+ALIAS:
+
+Abid Hamid Bid Hamid Mahmud
+Col Abdel Hamid Mahmoud
+Abed Mahmoud Hammud
+
+DPOB:
+
+Circa 1957, al-Awja, near Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Saddam’s Presidential Secretary and Key Advisor
+
+(5)
+NAME:
+
+Ali Hassan Al-Majid Al-Tikriti
+
+ALIAS:
+
+Al-Kimawi
+
+DPOB:
+
+1943, al-Awja, Near Tikrit, Iraq
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Presidential Advisor and Senior Member of
+Revolutionary Command Council
+
+(6)
+NAME:
+
+Izzat Ibrahim al-Duri
+
+ALIAS:
+
+Abu Brays
+Abu Ahmad
+
+DPOB:
+
+1942, al-Dur
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Deputy Commander-in-Chief of Iraqi Military,
+Deputy Secretary, Ba’th Party Regional Command,
+Vice Chairman, Revolutionary Command Council
+
+(7)
+NAME:
+
+Hani Abd-Al-Latif Tilfah Al-Tikriti
+
+DPOB:
+
+c. 1962, al-Awja, near Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+#2 in Special Security Organization
+
 6
 
+Mesures économiques envers la République d'Irak – O
+
+946.206
+
+(8)
+NAME:
+
+Aziz Salih al-Numan
+
+DPOB:
+
+1941 or 1945, An Nasiriyah
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman;
+Former Governor of Karbala and An Najaf;
+Former Minister of Agriculture and Agrarian Reform
+(1986–1987)
+
+(9)
+NAME:
+
+Muhammad Hamza Zubaidi
+
+DPOB:
+
+1938, Babylon, Babil
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Former Prime Minister
+
+(10)
+NAME:
+
+Kamal Mustafa Abdallah
+
+ALIAS:
+
+Kamal Mustafa Abdallah Sultan al-Tikriti
+
+DPOB:
+
+1952 or 4 May 1955, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Republican Guard Secretary; Led Special Republican
+Guards and commanded both Republican Guard Corps
+
+(11)
+NAME:
+
+Barzan Abd al-Ghafur Sulaiman Majid Al-Tikriti
+
+ALIAS:
+
+Barzan Razuki Abd al-Ghafur
+
+DPOB:
+
+1960, Salah al-Din
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Commander, Special Republican Guard
+
+7
+
+946.206
+
 Commerce extérieur
+
+(12)
+NAME:
+
+Muzahim Sa’b Hassan Al-Tikriti
+
+DPOB:
+
+c. 1946 or 1949 or 1960, Salah al-Din or al-Awja near Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Led Iraq’s Air Defense Forces;
+Deputy Director of Organization Military in Industrialization
+
+(13)
+NAME:
+
+Ibrahim Ahmad Abd al-Sattar Muhammed Al-Tikriti
+
+DPOB:
+
+1950, Mosul
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Armed Forces Chief Of Staff
+
+(14)
+NAME:
+
+Saif-al-Din Fulayyih Hassan Taha Al-Rawi
+
+ALIAS:
+
+Ayad Futayyih Al-Rawi
+
+DPOB:
+
+1953, Ramadi
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Republican Guard Chief Of Staff
+
+(15)
+NAME:
+
+Rafi Abd-al-Latif Tilfah Al-Tikriti
+
+DPOB:
+
+c. 1954, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Director Of Directorate Of General Security
+
+(16)
+NAME:
+
+Tahir Jalil Habbush Al-Tikriti
+
+DPOB:
+
+1950, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Director Of Iraqi Intelligence Services;
+Head Of Directorate Of General Security 1997–99
+
+8
+
+Mesures économiques envers la République d'Irak – O
+
+946.206
+
+(17)
+NAME:
+
+Hamid Raja Shalah Al-Tikriti
+
+ALIAS:
+
+Hassan Al-Tikriti; Hamid Raja-Shalah Hassum Al-Tikriti;
+
+DPOB:
+
+1950, Bayji, Salah al-Din Governorate
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Air Force Commander
+
+(18)
+NAME:
+
+Latif Nusayyif Jasim Al-Dulaymi
+
+DPOB:
+
+c. 1941, ar-Rashidiyah, suburb of Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba,th Party Military Bureau Deputy Chairman;
+Labor and Social Affairs Minister (1993-96)
+
+(19)
+NAME:
+
+Abd-al-Tawwab Mullah Huwaysh
+
+DPOB:
+
+c. 1957 or 14 March 1942, either Mosul or Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Deputy Prime Minister;
+Director of Organization Of Military Industrialization
+
+(20)
+NAME:
+
+Taha Yassin Ramadan Al-Jizrawi
+
+DPOB:
+
+c. 1938, Mosul
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Vice President since 1991
+
+9
+
+946.206
+
+Commerce extérieur
+
+(21)
+NAME:
+
+Rukan Razuki Abd-al-Ghafur Sulaiman Al-Tikriti
+
+ALIAS:
+
+Rukan Abdal-Ghaffur Sulayman al-Majid;
+Rukan Razuqi Abd al-Ghafur Al-Majid;
+Rukan Abd al-Ghaffur al-Majid Al-Tikriti Abu Walid;
+
+DPOB:
+
+1956, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Head Of Tribal Affairs Office in Presidential Office
+
+(22)
+NAME:
+
+Jamal Mustafa Abdallah Sultan Al-Tikriti
+
+DPOB:
+
+4 May 1955, al-Samnah, near Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Deputy Head of Tribal Affairs in Presidential Office
+
+(23)
+NAME:
+
+Mizban Khadr Hadi
+
+DPOB:
+
+1938, Mandali District, Diyala
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Member, Ba’th Party Regional Command and
+Revolutionary Command Council since 1991
+
+(24)
+NAME:
+
+Taha Muhyi-al-Din Ma’ruf
+
+DPOB:
+
+1924, Sulaymaniyah
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Vice President, Revolutionary Command Council
+
+10
+
+Mesures économiques envers la République d'Irak – O
+
+946.206
+
+(25)
+NAME:
+
+Tariq Aziz
+
+ALIAS:
+
+Tariq Mikhail Aziz
+
+DPOB:
+
+1 July 1936, Mosul or Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Deputy Prime Minister;
+
+Passport:
+
+(July 1997): No34409/129
+
+(26)
+NAME:
+
+Walid Hamid Tawfiq Al-Tikriti
+
+ALIAS:
+
+Walid Hamid Tawfiq al-Nasiri
+
+DPOB:
+
+1954, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Governor of Basrah
+
+(27)
+NAME:
+
+Sultan Hashim Ahmad Al-Ta’i
+
+DPOB:
+
+1944, Mosul
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Minister of Defense
+
+(28)
+NAME:
+
+Hikmat Mizban Ibrahim al-Azzawi
+
+DPOB:
+
+1934, Diyala
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Deputy Prime Minister and Finance Minister
+
+11
+
+946.206
+
+Commerce extérieur
+
+(29)
+NAME:
+
+Mahmud Dhiyab Al-Ahmed
+
+DPOB:
+
+1953, Baghdad or Mosul
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Minister of Interior
+
+(30)
+NAME:
+
+Ayad Futayyih Khalifa Al-Rawi
+
+DPOB:
+
+c. 1942, Rawah
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Chief Of Staff, Quds Force, 2001-2003;
+Former Governor of Baghdad and Ta’mim
+
+(31)
+NAME:
+
+Zuhair Talib Abd-al-Sattar Al-Naqib
+
+DPOB:
+
+c. 1948
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Director, Military Intelligence
+
+(32)
+NAME:
+
+Amir Hamudi Hassan Al-Sa’di
+
+DPOB:
+
+5 April 1938, Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Presidential Scientific Advisor;
+Senior Deputy, Organization Of Military Industrialization,
+1988–1991;
+Former President, Technical Corps For Special Projects;
+
+PASSPORTS:
+Issued:
+Expires:
+
+?NO33301/862
+17 October 1997
+01 October 2005
+
+Issued:
+Expires:
+
+?M0003264580
+Unknown
+Unknown
+
+Issued:
+Expires:
+
+?H0100009
+May 2001
+Unknown
+
+12
+
+Mesures économiques envers la République d'Irak – O
+
+946.206
+
+(33)
+NAME:
+
+Amir Rashid Muhammad Al-Ubaidi
+
+DPOB:
+
+1939, Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Minister Of Oil, 1996-2003;
+Head, Organization Of Military Industrialization,
+early 1990s.
+
+(34)
+NAME:
+
+Husam Muhammad Amin Al-Yassin
+
+DPOB:
+
+1953 or 1958, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Head, National Monitoring Directorate
+
+(35)
+NAME:
+
+Muhammad Mahdi Al-Salih
+
+DPOB:
+
+1947 or 1949, al-Anbar Governate
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Minister Of Trade, 1987-2003;
+Chief, Presidential Office, mid-1980s
+
+(36)
+NAME:
+
+Sab’awi Ibrahim Hassan Al-Tikriti
+
+DPOB:
+
+1947, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Presidential Advisor;
+Director Of General Security, early 1990s;
+Chief, Iraqi Intelligence Services, 1990–1991;
+Half-Brother of Saddam Hussein
+
+13
+
+946.206
+
+Commerce extérieur
+
+(37)
+NAME:
+
+Watban Ibrahim Hassan Al-Tikriti
+
+ALIAS:
+
+Watab Ibrahim al-Hassan
+
+DPOB:
+
+1952, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Presidential Advisor;
+Minister Of Interior, Early 1990s;
+Half-Brother of Saddam Hussein
+
+(38)
+NAME:
+
+Barzan Ibrahim Hassan Al-Tikriti
+
+DPOB:
+
+1951, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Presidential Advisor;
+Permanent Representative to UN (Geneva), 1989–1998;
+Head, Iraqi Intelligence Services, early 1980s;
+Half-Brother of Saddam Hussein
+
+(39)
+NAME:
+
+Huda Salih Mahdi Ammash
+
+DPOB:
+
+1953, Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Member, Ba’th Party Regional Command;
+Head, Biological Laboratories, Military Industrial
+Organization, mid-1990s;
+Former Head, Student and Youth Bureau, Ba’th Party;
+Former Head, Professional Bureau Of Women’s Affairs;
+
+(40)
+NAME:
+
+Abd-al-Baqi Abd-al-Karim Abdallah Al-Sa’dun
+
+DPOB:
+
+1947
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Diyala
+Deputy Commander, Southern Region, 1998–2000;
+Former National Assembly Speaker
+
+14
+
+Mesures économiques envers la République d'Irak – O
+
+946.206
+
+(41)
+NAME:
+
+Muhammad Zimam Abd-al-Razzaq Al-Sa’dun
+
+DPOB:
+
+1942, Suq Ash-Shuyukh District, Dhi-Qar
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, At- Tamin;
+Minister Of Interior, 1995–2001
+
+(42)
+NAME:
+
+Samir Abd al-Aziz Al-Najim
+
+DPOB:
+
+1937 or 1938, Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, East Baghdad;
+
+(43)
+NAME:
+
+Humam Abd-al-Khaliq Abd-al-Ghafur
+
+ALIAS:
+
+Humam ’Abd al-Khaliq ’Abd al-Rahman;
+Humam ’Abd-al-Khaliq Rashid
+
+DPOB:
+
+1945, Ar-Ramadi
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Minister Of Higher Education and Research, 1992–1997,
+2001–2003;
+Minister Of Culture, 1997-2001;
+Director and Deputy Director, Iraqi Atomic Energy
+Organization, 1980s;
+
+PASSPORT:
+
+0018061/104, issued 12 September 1993
+
+(44)
+NAME:
+
+Yahia Abdallah Al-Ubaidi
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, al-Basrah
+
+15
+
+946.206
+
+Commerce extérieur
+
+(45)
+NAME:
+
+Nayif Shindakh Thamir Ghalib
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, An-Najaf;
+Member, Iraqi National Assembly;
+
+NOTE:
+
+Died in 2003
+
+(46)
+NAME:
+
+Saif-al-Din Al-Mashhadani
+
+DPOB:
+
+1956, Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Al-Muthanna
+
+(47)
+NAME:
+
+Fadil Mahmud Gharib
+
+ALIAS:
+
+Gharib Muhammad Fazel al-Mashaikhi
+
+DPOB:
+
+1944, Dujail
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Babil;
+Chairman, General Federation of Iraqi Trade Unions
+
+(48)
+NAME:
+
+Muhsin Khadr Al-Khafaji
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, al-Qadisyah
+
+(49)
+NAME:
+
+Rashid Taan Kathim
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, al- Anbar
+
+16
+
+Mesures économiques envers la République d'Irak – O
+
+946.206
+
+(50)
+NAME:
+
+Ugla Abid Sakr Al-Zubaisi
+
+ALIAS:
+
+Saqr al-Kabisi Abd Aqala
+
+DPOB:
+
+1944, Kubaisi, al-Anbar
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Maysan
+
+(51)
+NAME:
+
+Ghazi Hammud Al-Ubaidi
+
+DPOB:
+
+1944, Baghdad
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Wasit
+
+(52)
+NAME:
+
+Adil Abdallah Mahdi
+
+DPOB:
+
+1945, al-Dur
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Dhi-Qar;
+Former Ba’th Party Chairman for Diyala and al-Anbar
+
+(53)
+NAME:
+
+Qaid Hussein Al-Awadi
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Ninawa;
+Former Governor of An-Najaf, c. 1998–2002
+
+(54)
+NAME:
+
+Khamis Sirhan Al-Muhammad
+
+ALIAS:
+
+Dr. Fnu Mnu Khamis
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Karbala
+
+17
+
+946.206
+
+Commerce extérieur
+
+(55)
+NAME:
+
+Sa’d Abd-al-Majid Al-Faisal Al-Tikriti
+
+DPOB:
+
+1944, Tikrit
+
+NATIONALITY:
+
+Iraq
+
+1483 BASIS:
+
+Ba’th Party Regional Command Chairman, Salah Ad-Din;
+Former Undersecretary for Security Affairs, Foreign Ministry
+
+18
