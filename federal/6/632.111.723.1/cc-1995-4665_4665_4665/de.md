@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 2. Dezember 2003)
+vom 26. Oktober 1995 (Stand am 30. März 2004)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951
@@ -38,8 +38,8 @@ ex
 3020
 
 23.60
-25.10b
-219.—b
+24.80b
+216.70b
 
 ex 0402. 1000
 ex
@@ -53,12 +53,12 @@ ex
 ex
 9110/9910
 
-348.20
-398.40
-393.50c
-651.80
-137.90
-136.20c
+342.30
+396.60
+389.40c
+618.90
+137.30
+134.80c
 
 Zolltarifnummer
 
@@ -79,17 +79,17 @@ ex
 
 1101. 0029
 
-95.60
+90.20
 
 1102. 1029
 
-95.60
+90.20
 
 1103. 1199
 1919
 
-95.60
-95.60
+90.20
+90.20
 
 ex 1104. 1919
 ex
@@ -99,10 +99,10 @@ ex
 ex
 3089
 
-95.60
-95.60
-88.30e
-58.40f
+90.20
+90.20
+88.90e
+58.70f
 
 ex
 
@@ -121,9 +121,9 @@ d
 e
 f
 
-1081.30
-734.30
-767.40
+1077.80
+729.80
+765.—
 
 SR 632.10 Anhang
 Zur Herstellung von Speiseeis:
@@ -135,16 +135,15 @@ Für Waren der Tarif-Nr. 1904.10
 Für andere Waren der Kap. 15–22
 
 Ansatz
-1.20
-–.—
+8.40
+65.70
 1.05
 
 AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4207).
+Fassung gemäss Ziff. I der V des EFD vom 17. März 2004 (AS 2004 1589).
 
 1
 
@@ -152,7 +151,7 @@ Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2003, in Kraft seit 1. Jan. 2
 
 Schweizerischer Zolltarif
 
-Zolltarifnummera
+Zolltarifnummer
 
 g
 h
@@ -183,7 +182,7 @@ Fr.
 4029
 
 14.65g
-15.95g,h
+15.95g, h
 18.89g
 —.—
 15.40g
