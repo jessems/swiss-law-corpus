@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Verordnung des BLW vom 2. Dezember 2003 über die von der Deklarationspflicht befreiten Länder nach landwirtschaftlicher Deklarationsverordnung (LDV-Länderliste)"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040601-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die von der Deklarationspflicht befreiten Länder
 nach landwirtschaftlicher Deklarationsverordnung
 (LDV-Länderliste)
-vom 2. Dezember 2003 (Stand am 22. Juni 2004)
+vom 2. Dezember 2003 (Stand am 27. Juli 2004)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 7 Absatz 1 der landwirtschaftlichen Deklarationsverordnung
@@ -131,6 +131,20 @@ Truthühner aus biologischer Produktion
 Hormone
 und AML
 
+Argentinien
+
+Resolution N° 447/2004
+
+Rind, Pferd, Schaf,
+Ziege, Schwein,
+Hausgeflügel,
+Hauskaninchen,
+Zucht-Schalenwild
+
+Hormone
+
+Australien
+
 National Registration Authority
 (NRA)
 
@@ -145,7 +159,19 @@ Hausgeflügel
 
 Hormone
 
-Australien
+Rind, Pferd, Schaf,
+Ziege, Schwein,
+Hausgeflügel,
+Hauskaninchen,
+Zucht-Schalenwild
+
+Hormone
+
+Botswana
+
+2
+
+2
 
 Richtlinie 96/22/EG des Rates
 vom 29. April 1996 über das
@@ -155,18 +181,24 @@ Wirkung und von β-Agonisten in der tierischen Erzeugung und zur Aufhebung der
 Richtlinien 81/602/EWG,
 88/146/EWG und 88/299/EWG
 
-Botswana
-
 Statutory Instrument
 No. 103 of 1987
 
-Rind, Pferd, Schaf,
-Ziege, Schwein,
-Hausgeflügel,
-Hauskaninchen,
-Zucht-Schalenwild
+Bereinigt gemäss Ziff. I der V des BLW vom 1. Juni 2004 (AS 2004 2977) und vom
+1. Juli 2004 (AS 2004 3533).
 
-Hormone
+916.511
+
+Deklarationspflicht befreiter Länder
+
+Land
+
+Gesetzesgrundlage
+
+Tierkategorie
+
+Gleichwertiges
+Verbot für
 
 Brasilien
 
@@ -186,27 +218,6 @@ Schwein, Hausgeflügel,
 Hauskaninchen,
 Zucht-Schalenwild
 
-2
-
-2
-
-Bereinigt gemäss Ziff. I der V des BLW vom 1. Juni 2004 (AS 2004 2977).
-
-916.511
-
-Deklarationspflicht befreiter Länder
-
-Land
-
-Gesetzesgrundlage
-
-Tierkategorie
-
-Gleichwertiges
-Verbot für
-
-Bulgarien
-
 Ministry of agriculture and
 forests, Sofia;
 Order No 13; 9 May 2001 and
@@ -217,11 +228,13 @@ Hormone
 Perlhuhn, Gans, Ente, und AML
 Taube, Zucht-Wachtel,
 Zucht-Schalenwild
+
+Bulgarien
+
 Rind, Schwein,
 Hormone
 Mast- und Truthühner,
 Hauskaninchen
-
 Chile
 
 Resolucion No 1.856 de
@@ -307,20 +320,6 @@ Zucht-Schalenwild
 
 Hormone
 
-Neuseeland
-
-Animal Remedies Act 1967
-
-Pferd, Schaf,
-Zucht-Schalenwild
-
-Hormone und
-AML
-
-Schwein, Hausgeflügel, Hauskaninchen, Ziegen
-
-Hormone
-
 3
 
 916.511
@@ -336,6 +335,22 @@ Tierkategorie
 Gleichwertiges
 Verbot für
 
+Neuseeland
+
+Animal Remedies Act 1967
+
+Pferd, Schaf,
+Zucht-Schalenwild
+
+Hormone und
+AML
+
+Schwein, Hausgeflügel, Hauskaninchen, Ziegen
+
+Hormone
+
+Hormone
+
 Paraguay
 
 Decree No 19.268/06/66
@@ -345,8 +360,6 @@ Ziege, Schwein,
 Hausgeflügel,
 Hauskaninchen,
 Zucht-Schalenwild
-
-Hormone
 
 Polen
 
@@ -402,8 +415,6 @@ Hauskaninchen
 
 Hormone
 
-Thailand
-
 Notification of the
 Ministry of Agriculture 2539
 (A.D. 1996)
@@ -416,6 +427,20 @@ Hauskaninchen,
 Zucht-Schalenwild
 
 AML
+
+Thailand
+
+4
+
+916.511
+
+Deklarationspflicht befreiter Länder
+
+Land
+
+Gesetzesgrundlage
+
+Tierkategorie
 
 Tschechische
 Republik
@@ -437,29 +462,8 @@ Act No. 242 from 29 July 2000
 Rind, Schwein,
 Mast- und Truthühnern aus biologischer Produktion
 
-4
-
-Rind, Schwein,
-Hormone
-Mast- und Truthühner,
-Hauskaninchen
 Hormone
 und AML
-
-916.511
-
-Deklarationspflicht befreiter Länder
-
-Land
-
-Gesetzesgrundlage
-
-Tierkategorie
-
-Gleichwertiges
-Verbot für
-
-Ungarn
 
 Anlage 1 zur Verordnung des
 Ministeriums für Landwirtschaft
@@ -503,11 +507,21 @@ Hormone
 Schwein, Hausgeflügel,
 Hauskaninchen, ZuchtSchalenwild
 
+Ungarn
+
 Uruguay
 
 USA
 
 Zimbabwe
+
+Gleichwertiges
+Verbot für
+
+Rind, Schwein,
+Hormone
+Mast- und Truthühner,
+Hauskaninchen
 
 Rind, Schaf, Schwein, Hormone
 Hausgeflügel, Hauskaninchen
