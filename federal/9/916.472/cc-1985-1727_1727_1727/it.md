@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV)"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20020601-it-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20030701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ sulle tasse dell’Ufficio federale di veterinaria
 916.472
 
 (OTUFV)
-del 30 ottobre 1985 (Stato 18 giugno 2002)
+del 30 ottobre 1985 (Stato 17 giugno 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 della legge federale del 9 marzo 19781 sulla protezione degli animali;
 visto l’articolo 45 della legge federale del 9 ottobre 19922 sulle derrate alimentari;3
 visto l’articolo 56 della legge del 1° luglio 19664 sulle epizoozie;
-visto l’articolo 4 della legge federale del 4 ottobre 19745 a sostegno di provvedimenti per migliorare le finanze federali,
+visto l’articolo 4 della legge federale del 4 ottobre 19745 a sostegno di
+provvedimenti per migliorare le finanze federali,
 visto l’articolo 65 capoverso 1 della legge federale del 15 dicembre 20006
 sui medicamenti e i dispositivi medici;
 visto l’allegato 11 dell’Accordo del 21 giugno 19997 tra la Comunità europea
@@ -132,7 +133,8 @@ a.
 
 2
 
-la prestazione, a richiesta, è effettuata urgentemente o fuori dell’orario normale di lavoro;
+la prestazione, a richiesta, è effettuata urgentemente o fuori dell’orario
+normale di lavoro;
 
 RS 453
 RS 313.32
@@ -174,7 +176,8 @@ i costi di viaggio e trasporto;
 
 d.
 
-i costi per esami effettuati in laboratori dell’Ufficio federale o affidati ad altri laboratori.
+i costi per esami effettuati in laboratori dell’Ufficio federale o affidati ad
+altri laboratori.
 
 Art. 7
 
@@ -199,15 +202,13 @@ Art. 10
 
 Ricorso
 
-1 Contro la decisione riguardante la tassa è ammesso il ricorso al Dipartimento fe-
+1 Contro la decisione riguardante la tassa è ammesso il ricorso al Dipartimento
 
-derale dell’economia pubblica.17 Sono applicabili le disposizioni della procedura
+federale dell’economia pubblica.17 Sono applicabili le disposizioni della procedura
 amministrativa federale.
 15
 16
 17
-
-3
 
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
 1422).
@@ -215,6 +216,8 @@ RS 172.311
 Nuovo testo giusta il n. 41 dell’all. n. 3 all’O del 3 feb. 1993 concernente
 l’organizzazione e la procedura delle commissioni federali di ricorso di arbitrato,
 in vigore dal 1° gen. 1994 (RS 173.31).
+
+3
 
 916.472
 
@@ -236,11 +239,12 @@ non appena è notificata alla persona astretta al pagamento;
 
 b.
 
-in caso di impugnazione, con il passaggio in giudicato della decisione di ricorso.
+in caso di impugnazione, con il passaggio in giudicato della decisione di
+ricorso.
 
-2 Di norma il termine di pagamento è di 30 giorni dal momento che è diventato esi-
+2 Di norma il termine di pagamento è di 30 giorni dal momento che è diventato
 
-gibile.
+esigibile.
 3 Trascorso questo termine è riscosso un interesse moratorio del 5 per cento.
 
 Art. 12
@@ -268,9 +272,9 @@ Art. 14
 
 Condono della tassa, rimborso
 
-1 In caso d’importazioni a scopi scientifici o per altri importanti motivi, l’Ufficio fe-
+1 In caso d’importazioni a scopi scientifici o per altri importanti motivi, l’Ufficio
 
-derale può ridurre o condonare la tassa se la persona astretta al pagamento è nello
+federale può ridurre o condonare la tassa se la persona astretta al pagamento è nello
 stato di bisogno.
 2 Su domanda motivata della persona astretta al pagamento (per es. se per errore un
 invio è in seguito riesportato) la tassa per la visita veterinaria di confine è parzialmente o totalmente rimborsata.
@@ -345,35 +349,43 @@ per invio
 entrano in Svizzera per via aerea e sono successivamente trasportati per via terrestre
 dalla Svizzera verso l’Unione europea e la Norvegia si applicano le tasse di cui al
 capoverso 2.
-Art. 1721
+4 Per la visita veterinaria di confine di latte e latticini in virtù dell’articolo 61 capo-
+
+verso 1bis dell’ordinanza del 20 aprile 198821 concernente l’importazione, il transito
+e l’esportazione di animali e prodotti animali sono applicabili le tasse secondo le tariffe dell’allegato.22
+Art. 1723
 
 Esportazione
 
 1 La visita veterinaria al confine di animali e di merci esportati verso la Comunità
 
 europea e la Norvegia è esente da tasse.
-2 Le tasse per la visita veterinaria al confine di animali esportati verso altri Paesi so-
-
-no fissate come segue:
-Invii comprendenti:
 
 19
 20
 21
+22
+23
+
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
+1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
+1422).
+RS 916.443.11
+Introdotto dal n. II dell’O del 9 apr. 2003, in vigore dal 1° lug. 2003 (RU 2003 1598).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
+1422).
 
 5
-
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
 
 916.472
 
 Agricoltura
 
+2 Le tasse per la visita veterinaria al confine di animali esportati verso altri Paesi
+sono fissate come segue:
+
+Invii comprendenti:
 a.
 
 fino a 25 animali delle specie equina e bovina o fino
@@ -413,23 +425,23 @@ Fr.
 3 Per la visita veterinaria al confine in caso d’esportazione di animali e di merci che
 
 necessitano di un permesso ai sensi dell’articolo 5 lettere a-d dell’ordinanza del
-19 agosto 198122 sulla conservazione delle specie sono applicabili le tasse fissate
+19 agosto 198124 sulla conservazione delle specie sono applicabili le tasse fissate
 nell’articolo 15.
 4 Le tasse per l’esportazione di carne verso Paesi diversi dagli Stati membri della
 
 Comunità europea e dalla Norvegia ammontano per la carne fresca, refrigerata o
 congelata di animali delle specie equina, bovina, ovina, caprina e suina (voce della
-tariffa doganale23 0201/0206 ed ex 0209) a 4 franchi per ogni 100 kg, ma al massimo a 50 franchi per invio.
-Art. 1824
+tariffa doganale25 0201/0206 ed ex 0209) a 4 franchi per ogni 100 kg, ma al massimo a 50 franchi per invio.
+Art. 1826
 
 Estivazione e svernamento, pascolo giornaliero
 
 Le tasse per la visita veterinaria al confine ammontano a 1,60 franchi per ogni animale delle specie bovina, ovina, caprina e suina, ma almeno a 16 franchi per singoli
 animali e al massimo a 160 franchi per intere mandrie:
 
-22
-23
 24
+25
+26
 
 6
 
@@ -465,11 +477,11 @@ Fr.
 2 Le tasse per il riconoscimento di importatore professionale di
 
 carni e preparati di carne o per permessi durevoli, giusta
-l’articolo 7 capoverso 3 dell’ordinanza del 19 agosto 198125
+l’articolo 7 capoverso 3 dell’ordinanza del 19 agosto 198127
 sulla conservazione delle specie ammontano a:
 3 Le tasse per le autorizzazioni di transito ammontano a:
 
-30.—26
+30.—28
 10.— a 30.—
 
 4 Le tasse per il permesso d’esportazione e i certificati di
@@ -522,13 +534,12 @@ visita all’azienda
 
 a.
 
-25
-26
 27
+28
+29
 
-7
-
-spese per pernottamenti in caso di visite di più giorni all’azienda giusta il regolamento dei funzionari (1) del 10 novembre 195927;
+spese per pernottamenti in caso di visite di più giorni all’azienda giusta il
+regolamento dei funzionari (1) del 10 novembre 195929;
 RS 453
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 1988, en vigueur depuis le 1er janv. 1989
 (RO 1988 1881).
@@ -537,6 +548,8 @@ Nouvelle teneur selon le ch. I de l’O du 26 oct. 1988, en vigueur depuis le 1e
 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642,
 1992 3, 1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364, 1995 3 3867
 all. n. 8 5067, 1997 230 299, 1998 726, 1999 577, 2000 419 all. n. 1 2953]
+
+7
 
 916.472
 
@@ -549,9 +562,9 @@ le spese per il materiale;
 c.
 
 le spese per l’eventuale esame pratico (art. 28 cpv. 2 dell’O del 27 mag.
-198128 sulla protezione degli animali).
+198130 sulla protezione degli animali).
 
-Sezione 3a:29 Approvazione dei progetti di macelli
+Sezione 3a:31 Approvazione dei progetti di macelli
 Art. 20a
 1 Per l’approvazione dei progetti inerenti ai macelli, l’Ufficio federale riscuote le
 tasse e le spese seguenti:
@@ -581,35 +594,33 @@ per l’approvazione dei progetti
 
 funzione del tempo impiegato più le spese.
 
-Sezione 4: Controlli per l’esportazione di animali e di prodotti animali30
+Sezione 4: Controlli per l’esportazione di animali e di prodotti animali32
 Art. 21
 
-Riconoscimento di aziende d’esportazione31
+Riconoscimento di aziende d’esportazione33
 
 1 L’Ufficio federale riscuote le tasse e le spese seguenti per il riconoscimento di
-aziende d’esportazione nonché per il loro controllo:32
+aziende d’esportazione nonché per il loro controllo:34
 Fr.
 
 a.
 
 una tassa di base per il riconoscimento
 
-b.33 una tassa di base per il controllo e il rinnovo del riconoscimento
-c.
-28
-29
+b.35 una tassa di base per il controllo e il rinnovo del riconoscimento
+
 30
 31
-
 32
 33
+
+34
+35
 
 8
 
 100.— a 300.—
 50.— a 150.—
-
-una tassa per visita in una
 
 RS 455.1
 Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
@@ -631,17 +642,18 @@ Tasse dell’Ufficio federale di veterinaria
 
 Fr.
 
-1.
+c.
 
-azienda di mattazione, macellazione e di
+una tassa per visita in una
+1. azienda di mattazione, macellazione e di
 trasformazione
 2. azienda di mattazione e macellazione
 3. Etablissement de découpe et de transformation:
 4. azienda di mattazione
 5. azienda di macellazione, di trasformazione o
 deposito frigorifero
-6.34 azienda secondo l’articolo 297 capoverso 1 lettera a
-dell’ordinanza del 27 giugno 199535 sulle epizoozie
+6.36 azienda secondo l’articolo 297 capoverso 1 lettera a
+dell’ordinanza del 27 giugno 199537 sulle epizoozie
 (tenute di animali, stazioni d’inseminazione, aziende
 di eliminazione, mercati di bestiame e istituzioni
 simili):
@@ -654,7 +666,7 @@ simili):
 
 150.—
 
-d.36 le spese per il timbro ufficiale del veterinario di controllo delle esportazioni.
+d.38 le spese per il timbro ufficiale del veterinario di controllo delle esportazioni.
 2 Sono riscosse una tassa in base al tempo impiegato e spese per:
 
 a.
@@ -667,27 +679,25 @@ un consulto indipendente dalla procedura di riconoscimento o di controllo;
 
 c.
 
-il prelievo di campioni e gli esami di laboratorio connessi al riconoscimento.37
+il prelievo di campioni e gli esami di laboratorio connessi al riconoscimento.39
 
-Art. 21a38
+Art. 21a40
 
 Prestazioni di servizio dell’Ufficio federale e dei veterinari
-di controllo delle esportazioni39
+di controllo delle esportazioni41
 
 1 Per le sue prestazioni di servizio l’Ufficio federale riscuote le tasse seguenti:
 Fr.
 
-a.
-
-34
-35
 36
 37
 38
-
 39
+40
 
-9
+41
+
+a.
 
 verifica di condizioni di importazione e di testi di
 certificati
@@ -720,12 +730,14 @@ il transito e l’esportazione di animali e prodotti animali, in vigore dal 1° 
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
 1422).
 
+9
+
 916.472
 
 Agricoltura
 
 2 Per le prestazioni di servizio dei veterinari di controllo delle esportazioni l’Ufficio
-federale riscuote le tasse seguenti: 40
+federale riscuote le tasse seguenti: 42
 Fr.
 
 a.
@@ -745,12 +757,12 @@ c.
 tassa in base al tempo impiegato e spese per:
 1. i controlli di materiale grezzo, di produzione e di spedizione, con allestimento dei relativi processi verbali;
 2. la vigilanza dell’igiene nell’azienda;
-3. 41 prelievi di campioni ed esami di laboratorio;
-4. 42 esami clinici di animali e rilevamenti sulla situazione epizootica.
+3. 43 prelievi di campioni ed esami di laboratorio;
+4. 44 esami clinici di animali e rilevamenti sulla situazione epizootica.
 
-3 In caso di esportazione di animali, i veterinari di controllo delle esportazioni prelevano le tasse di cui al capoverso 2 direttamente presso i detentori di animali. 43
+3 In caso di esportazione di animali, i veterinari di controllo delle esportazioni prelevano le tasse di cui al capoverso 2 direttamente presso i detentori di animali. 45
 
-Sezione 5: 44 Controllo di prodotti immunologici
+Sezione 5: 46 Controllo di prodotti immunologici
 Art. 22
 1 Le tasse per gli esami e i controlli di prodotti immunologici ammontano secondo la
 legislazione sugli agenti terapeutici e la legislazione sulle epizoozie a:
@@ -760,13 +772,12 @@ a.
 
 domande per la nuova omologazione di un prodotto
 
-1 500.– a 10 000.–
-
 b.
 
 domande per il rinnovo periodico dell’omologazione
 o per la modifica di un’omologazione esistente
 
+1 500.– a 10 000.–
 200.– a 3 000.–
 
 c.
@@ -777,11 +788,11 @@ controllo di un lotto di fabbricazione
 
 2 Le spese per l’acquisto e la tenuta di animali da esperimento sono fatturate separatamente.
 
-40
-41
 42
 43
 44
+45
+46
 
 10
 
@@ -801,9 +812,10 @@ Tasse dell’Ufficio federale di veterinaria
 Sezione 6:
 Lavori eseguiti dal Laboratorio di ricerca sulle malattie dei pesci
 Art. 23
-1 Le tasse per le prestazioni del Laboratorio di ricerca sulle malattie dei pesci am-
+1 Le
 
-montano a:
+tasse per le prestazioni del Laboratorio di ricerca sulle malattie dei pesci
+ammontano a:
 Fr.
 
 a.
@@ -862,18 +874,16 @@ h.
 inoltre è fatturata una tassa di copiatura di 10 franchi alla pagina.
 
 ...
-Art. 2445
+Art. 2447
 
-Sezione 8:46 Esame degli organi di controllo dell’igiene delle carni
+Sezione 8:48 Esame degli organi di controllo dell’igiene delle carni
 Art. 24a
-1 L’Ufficio federale riscuote le tasse seguenti per l’esame degli organi di controllo
+L’Ufficio federale riscuote le tasse seguenti per l’esame degli organi di controllo
 dell’igiene delle carni:
 Fr.
 
-45
-46
-
-11
+47
+48
 
 a.
 
@@ -903,6 +913,8 @@ Abrogato dal n. I dell’O dell’8 mar. 2002 (RU 2002 1422).
 Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
 1° lug. 1995 (RS 817.190).
 
+11
+
 916.472
 
 Agricoltura
@@ -915,27 +927,27 @@ Diritto previgente: abrogazioni
 Sono abrogate:
 1.
 
-La tariffa del 13 giugno 197747 delle tasse dell’Ufficio federale di veterinaria;
+La tariffa del 13 giugno 197749 delle tasse dell’Ufficio federale di veterinaria;
 
 2.
 
-La tariffa delle tasse del 1° aprile 197248 per la visita veterinaria di confine
+La tariffa delle tasse del 1° aprile 197250 per la visita veterinaria di confine
 del bestiame esportato temporaneamente nella Repubblica federale di Germania o in Austria a scopo d’alpeggio o di svernamento.
 
 Art. 26
 
 Disposizione transitoria
 
-La tariffa del 13 giugno 197749 è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
+La tariffa del 13 giugno 197751 è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
 Art. 27
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1986.
 
-47
-48
 49
+50
+51
 
 12
 
@@ -945,8 +957,8 @@ La presente ordinanza entra in vigore il 1° gennaio 1986.
 
 13
 
-50
-51
+52
+53
 
 ex
 
@@ -1039,10 +1051,10 @@ per capo
 24.–
 24.–
 
-Allegato50
-(art. 15)
-
 916.472
+
+Allegato52
+(art. 15)
 
 5.–
 
@@ -1084,7 +1096,7 @@ Provenienza: altri Paesi
 
 Provenienza: Comunità europea e Norvegia
 
-Introdotto dal n. II dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1422).
+Introdotto dal n. II dell’O dell’8 mar. 2002 (RU 2002 1422). Aggiornato dal n. II dell’O del 9 apr. 2003, in vigore dal 1° lug. 2003 (RU 2003 1598).
 RS 632.10 Allegato
 
 0106.
@@ -1096,7 +1108,7 @@ ex 0102.1010/9099
 0104.1010/2090
 0105.1100/9900
 
-Voce di tariffa 51
+Voce di tariffa 53
 
 Tasse per le visite veterinarie al confine in caso d’importazione
 
@@ -1824,32 +1836,19 @@ Provenienza: Comunità europea e Norvegia
 
 916.472
 
-Paste alimentari, farcite (anche cotte o altrimenti
-preparate, aventi tenore, in peso, di carne eccedente 20%)
-Preparazioni per salse e salse preparate; condimenti composti; con tenore, in peso, di carne
-eccedente 20%
-Preparazioni per zuppe, minestre o brodi; preparazioni alimentari composte omogeneizzate: aventi
-tenore, in peso, di carne eccedente 20%, eccetto
-alimenti per bambini e per usi dietetici
-Plasma sanguigno di animali
-Lavori di budella, di pellicola intestinale
-(«baudruche»), di vesciche o di tendini, per la
-preparazione di insaccati
+18
 
-ex 1902.2000
+RS 632.10, Allegato
 
 Sperma di tori
 Altro sperma animale
 
-Ovuli non fertilizzati e fertilizzati (embrioni)
-di vertebrati
-
 0511.1010/1090
 ex 0511.9990
 
-ex 9990
+54
 
-18
+24.–
 
 c. Sperma animale, embrioni, uova
 Uova per l’incubazione, di volatili da reddito
@@ -1857,55 +1856,49 @@ e da ornamento
 
 ex 0407.0010/0090
 
+24.–
+24.–
+
+–
+
+bbis. Latte e latticini
+Latte e latticini secondo il
+capitolo 4 della tariffa doganale svizzera54
+
 ex 3002.1000
 ex 4206.9000
 
-ex 2104.1000
-
 ex 2103.1000/2000,
 9000
+ex 2104.1000
 
-Designazione della merce
-
-Voce di tariffa
-
-Agricoltura
-
-24.–
-
-24.–
-24.–
-
-24.–
-
+Paste alimentari, farcite (anche cotte o altrimenti
 48.–
+preparate, aventi tenore, in peso, di carne eccedente
+20%)
+Preparazioni per salse e salse preparate; condimenti
 48.–
-
+composti; con tenore, in peso, di carne eccedente 20%
+Preparazioni per zuppe, minestre o brodi;
 48.–
-
+preparazioni alimentari composte omogeneizzate:
+aventi tenore, in peso, di carne eccedente 20%, eccetto
+alimenti per bambini e per usi dietetici
+Plasma sanguigno di animali
 48.–
-
+Lavori di budella, di pellicola intestinale
 48.–
+(«baudruche»), di vesciche o di tendini, per la
+preparazione di insaccati
 
-280.–
+ex 1902.2000
 
 280.–
 280.–
 
 280.–
 
-560.–
-560.–
-
-560.–
-
-560.–
-
-560.–
-
-–.04
-
-per uovo
+–
 
 –.40
 –.40
@@ -1915,18 +1908,29 @@ di utilizzazione
 
 –.56
 
+–
+
 –.56
 –.56
 
 –.56
 
+560.–
+
+560.–
+560.–
+
 –.56
 
 –.56
+
+560.–
+
+560.–
 
 24.–
-
 24.–
+
 24.–
 
 24.–
@@ -1943,9 +1947,7 @@ di utilizzazione
 Tassa minima
 per invio
 
-1.–
-
-per uovo
+916.472
 
 10.–
 10.–
@@ -1954,6 +1956,9 @@ per 1000 unità
 di utilizzazione
 
 20.–
+
+4.–
+per 100 kg
 
 04.–
 04.–
@@ -1980,14 +1985,21 @@ per invio
 
 Provenienza: Comunità europea e Norvegia
 
-916.472
+Designazione della merce
+
+Voce di tariffa
+
+Agricoltura
+
+Uova di pesci, non atti all’alimentazione umana
+
+ex 0511.9190
 
 19
 
 ex 0508.0010
 0508.0091
 ex 0508.0099
-ex 0511.9110/9919
 
 0505.9011
 ex 0506.1000/9000
@@ -1996,9 +2008,10 @@ ex 0504.0010/0090
 
 ex 0209.0011/0020
 
-Uova di pesci, non atti all’alimentazione umana
+Ovuli non fertilizzati e fertilizzati (embrioni)
+di vertebrati
 
-ex 0511.9190
+ex 9990
 
 d. Mangimi, esclusi mangimi per animali
 da acquari
@@ -2016,10 +2029,6 @@ polvere e casciami da quelli sostanze
 Frammenti, polveri e cascami di conchiglie vuote
 Involucri di granchiolini di mare, anche macinati
 Conchiglie vuote
-Prodotti di origine animale, non nominati né compresi altrove; animali morti e parti di essi, delle voci
-0101 a 0105, altri animali ungulati, selvaggina
-da penna nonché gli animali del capitolo 03
-nonché topi, ratti e loro parti
 
 Designazione della merce
 
@@ -2027,7 +2036,6 @@ Voce di tariffa
 
 Tasse dell’Ufficio federale di veterinaria
 
-24.–
 24.–
 24.–
 24.–
@@ -2041,7 +2049,8 @@ Tasse dell’Ufficio federale di veterinaria
 
 24.–
 
-–
+24.–
+
 –
 –
 –
@@ -2055,7 +2064,8 @@ Tasse dell’Ufficio federale di veterinaria
 
 280.–
 
-–.25
+280.–
+
 –.25
 –.25
 –.25
@@ -2072,12 +2082,17 @@ Tasse dell’Ufficio federale di veterinaria
 per 100 kg
 peso lordo
 
-24.–
+–.04
+
+per uovo
+
 24.–
 24.–
 24.–
 
 24.–
+24.–
+
 24.–
 
 24.–
@@ -2089,7 +2104,6 @@ peso lordo
 Tassa minima
 per invio
 
-–.25
 –.25
 –.25
 –.25
@@ -2105,6 +2119,10 @@ per invio
 
 per 100 kg
 peso lordo
+
+1.–
+
+per uovo
 
 Tassa
 per unità
@@ -2126,57 +2144,11 @@ Provenienza: Comunità europea e Norvegia
 
 20
 
-ex 0504.0010/0090
-
-–
-–
-
-–
-
-Gelatina di bovino
-24.–
-Giocattoli da masticare per cani, di pelli non conciate 24.–
-di animali ungulati, senza additivi
-
-e. Sostanze diverse che possono essere vettori
-di agenti epizootici
-Prodotti greggi (senza trattamento termico),
-esclusa la polvere di abomasi per la fabbricazione
-del formaggio
-
-24.–
-
-–
-
-–
-
-–
-
-24.–
-
-24.–
-
-Farine, polveri e agglomerati in forma di pellets,
-di carni, di frattaglie, di pesci o di crostacei,
-di molluschi o di altri invertebrati acquatici,
-non atti all’alimentazione umana; ciccioli
-Alimenti per animali con costituenti di origine
-animale (diversi dai costituenti provenienti dal latte)
-
 ex 2309.1010/1099,
 9011/9020,
 9041/9090
 ex 3503.0000
 ex 4205.0090
-
-24.–
-
-Grassi e oli e le loro frazioni (compresi olio di
-strutto, oleostearina, oleomargarina e olio di sevo,
-grasso di lana e sostanze grasse derivate, compresa
-la lanolina); preparazioni di tali grassi, oli, frazioni
-e altri; residui della preparazione di tali grassi, oli,
-frazioni e altri
 
 1501.0012/0013,
 0022/0023
@@ -2191,7 +2163,15 @@ ex 1522.0000
 2301.1011/1019
 2010
 
-–.25
+–
+–
+
+Gelatina di bovino
+24.–
+Giocattoli da masticare per cani, di pelli non conciate 24.–
+di animali ungulati, senza additivi
+
+–
 
 –.25
 –.25
@@ -2201,10 +2181,44 @@ ex 1522.0000
 –.25
 
 –.25
+
+–
+
+–
 
 24.–
 
+–.25
+
+–
+
 24.–
+
+Farine, polveri e agglomerati in forma di pellets,
+di carni, di frattaglie, di pesci o di crostacei,
+di molluschi o di altri invertebrati acquatici,
+non atti all’alimentazione umana; ciccioli
+Alimenti per animali con costituenti di origine
+animale (diversi dai costituenti provenienti dal latte)
+
+Prodotti di origine animale, non nominati né compresi 24.–
+altrove; animali morti e parti di essi, delle voci 0101 a
+0105, altri animali ungulati, selvaggina da penna
+nonché gli animali del capitolo 03 nonché topi, ratti e
+loro parti
+Grassi e oli e le loro frazioni (compresi olio di
+24.–
+strutto, oleostearina, oleomargarina e olio di sevo,
+grasso di lana e sostanze grasse derivate, compresa
+la lanolina); preparazioni di tali grassi, oli, frazioni
+e altri; residui della preparazione di tali grassi, oli,
+frazioni e altri
+
+ex 0511.9110/9919
+
+24.–
+24.–
+
 24.–
 
 24.–
@@ -2216,11 +2230,9 @@ ex 1522.0000
 Tassa minima
 per invio
 
-916.472
-
+–.25
 –.25
 
-–.25
 –.25
 
 –.25
@@ -2251,46 +2263,42 @@ Voce di tariffa
 
 Agricoltura
 
+916.472
+
 21
 
-ex 3002.1000, 3000/
-9000
-ex 3002.9000
+ex 0502.1000/9000
+ex 0503.0010/0090
+ex 0505.1010, 9019/
+9090
+ex 0506.1000/9000
+ex 0507.1000/9000
+ex 4101.2000/9000
+ex 4102.1000/2900
+ex 4103.1000/9000
+ex 4301.3000,
+6000/9000
+ex 5101.1100/1990
+ex
+ex
 
-24.–
-24.–
+ex 0511.9990
 
-Germi patogeni animali
+ex 0504.0010/0090
 
-24.–
+Voce di tariffa
 
-24.–
-
-24.–
+–
 
 –
 
 –
-
-–
-
-–
-
-–
-
-1000.–
-
-20.–
 
 –.25
 
 –.25
 
 –.25
-
-24.–
-
-24.–
 
 24.–
 
@@ -2300,12 +2308,6 @@ Germi patogeni animali
 
 Tassa minima
 per invio
-
-916.472
-
-1000.–
-
-20.–
 
 –.25
 
@@ -2329,60 +2331,98 @@ per invio
 
 Provenienza: Comunità europea e Norvegia
 
-Sostanze di origine animale utilizzate per la preparazione di prodotti farmaceutici
-Prodotti immunologici per uso veterinario
-
-Prodotti di origine animale, non nominati né compresi altrove; animali morti e parti di essi, delle
+e. Sostanze diverse che possono essere vettori
+di agenti epizootici
+Prodotti greggi (senza trattamento termico),
+24.–
+esclusa la polvere di abomasi per la fabbricazione
+del formaggio
+Prodotti di origine animale, non nominati né compresi 24.–
+altrove; animali morti e parti di essi, delle
 voci 0101 a 0105 nonché altri animali ungulati
 e selvaggina da penna (morti e parti di essi, diversi
 da quelli per l’alimentazione di animali) esclusi topi,
 porcellini d’India, mesocriceti, canarini nonché loro
 parti
-Pelli gregge, pellicce, setole, peli, lana, ossa, zoccoli,
+Pelli gregge, pellicce, setole, peli, lana, ossa, zoccoli, 24.–
 unghie, corna, trofei di animali ungulati e della
 specie equina nonché pelli di uccelli, piume
 
-ex 0511.9990
-
-ex 0502.1000/9000
-ex 0503.0010/0090
-ex 0505.1010, 9019/
-9090
-ex 0506.1000/9000
-ex 0507.1000/9000
-ex 4101.2000/9000
-ex 4102.1000/2900
-ex 4103.1000/9000
-ex 4301.3000,
-6000/9000
-ex 5101.1100/1990
-ex 5102.1100/2000
-ex 5103.1000/3000
-ex 0510.0000
-
 Designazione della merce
-
-Voce di tariffa
 
 Tasse dell’Ufficio federale di veterinaria
 
+916.472
+
+22
+
+24.–
 24.–
 
 24.–
 
 Rifiuti di origine animale destinati all’eliminazione
 
-f. Controllo di merci effettuato in virtù della
-Convenzione sulla conservazione delle specie
-Grassi e oli e loro frazioni, di balena, anche raffinati, ma non modificati chimicamente
-(escluso l’olio medicinale di fegato di merluzzo)
-
-22
-
-ex 1504.3010/3099
+24.–
 
 24.–
 
+–
+
+–
+–
+
+–
+
+–
+
+–.25
+
+1000.–
+–.25
+
+20.–
+
+–.25
+
+24.–
+
+24.–
+24.–
+
+24.–
+
+24.–
+
+Tassa minima
+per invio
+
+–.25
+
+1000.–
+–.25
+
+20.–
+
+–.25
+
+Tassa
+per unità
+
+Provenienza: altri Paesi
+
+Tassa
+per unità
+
+Tassa minima
+per invio
+
+Tassa massima
+per invio
+
+Provenienza: Comunità europea e Norvegia
+
+Germi patogeni animali
 Grassi e oli e le loro frazioni (compresi olio di
 strutto, oleostearina, oleomargarina e olio di sevo,
 grasso di lana e sostanze grasse derivate, compresa
@@ -2390,6 +2430,15 @@ la lanolina); preparazioni di tali grassi, oli, frazioni
 e altri; residui della preparazione di tali grassi, oli,
 frazioni e altri
 
+Sostanze di origine animale utilizzate per la
+preparazione di prodotti farmaceutici
+Prodotti immunologici per uso veterinario
+
+ex 0510.0000
+
+ex 3002.1000, 3000/
+9000
+ex 3002.9000
 ex 1501.0018, 0019,
 0028/0029
 ex 1502.0091/0099
@@ -2409,56 +2458,13 @@ ex 0507.1000/9000
 ex 0508.0010,0099
 ex 0511.9190.9990
 
-–
-
-–
-
-–
-
-05.–
-
-–.25
-
-–.25
-
-24.–
-
-24.–
-
-24.–
-
-Tassa minima
-per invio
-
-916.472
-
-05.–
-
-–.25
-
-–.25
-
-Tassa
-per unità
-
-Provenienza: altri Paesi
-
-Tassa
-per unità
-
-Tassa minima
-per invio
-
-Tassa massima
-per invio
-
-Provenienza: Comunità europea e Norvegia
-
 Designazione della merce
 
 Voce di tariffa
 
 Agricoltura
+
+916.472
 
 23
 
@@ -2470,9 +2476,20 @@ ex 4301.6000/9000
 
 ex 4103.1000/9000
 
-bito della convenzione sulla conservazione delle spezie, sono
-sottoposte alla visita veterinaria di confine
+ex 4102.1000/2900
 
+ex 1521.9010/9020
+ex 4101.2000/9000
+
+ex 1504.3010/3099
+
+Voce di tariffa
+
+f. Controllo di merci effettuato in virtù della
+Convenzione sulla conservazione delle specie
+Grassi e oli e loro frazioni, di balena, anche raffinati,
+ma non modificati chimicamente
+(escluso l’olio medicinale di fegato di merluzzo)
 Spermaceti
 Pelli gregge di bovini o di equidi, escluse quelle
 di animali domestici
@@ -2484,16 +2501,12 @@ Pelli gregge da pellicceria, escluse quelle di agnello,
 capra, capretto, coniglio, visone, procione lavatore,
 nutria, topo muschiato, castoro, volpe rossa, volpe
 d’allevamento e di specie di cervo europeo
-Altre merce che in virtù dell’ordinanza del 16 giugno 19759 sui controlli nell’am
-
-ex 1521.9010/9020
-ex 4101.2000/9000
-
-ex 4102.1000/2900
+Altre merce che in virtù dell’ordinanza del
+16 giugno 19759 sui controlli nell’ambito della
+convenzione sulla conservazione delle spezie, sono
+sottoposte alla visita veterinaria di confine
 
 Designazione della merce
-
-Voce di tariffa
 
 Tasse dell’Ufficio federale di veterinaria
 
@@ -2510,13 +2523,17 @@ Tasse dell’Ufficio federale di veterinaria
 –
 –
 
-24.–
+–
 
 24.–
 
 24.–
 
 24.–
+
+24.–
+24.–
+
 24.–
 
 13.–
@@ -2530,6 +2547,8 @@ Tasse dell’Ufficio federale di veterinaria
 05.–
 05.–
 
+05.–
+
 24.–
 
 25.–
@@ -2539,6 +2558,8 @@ Tasse dell’Ufficio federale di veterinaria
 24.–
 
 24.–
+24.–
+
 24.–
 
 Tassa minima
@@ -2553,6 +2574,8 @@ per invio
 05.–
 
 05.–
+05.–
+
 05.–
 
 Tassa
@@ -2573,6 +2596,8 @@ Provenienza: Comunità europea e Norvegia
 
 916.472
 
-Agricoltura
+916.472
 
 24
+
+Agricoltura
