@@ -1,0 +1,153 @@
+---
+jurisdiction: "GR"
+number: "500.040"
+title: "Reglement für die Sanitätskommission"
+lang: "it"
+version: "1994-09-01"
+source: "https://www.lexfind.ch/tolv/45801/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8554"
+format: "pdf"
+---
+
+500.040 Regolamento per la Commissione d'igiene
+emanato dal Governo il 12 luglio 1994
+giusta l'art. 27 della Costituzione cantonale 1
+Art.
+
+1
+
+Parificazione dei sessi
+
+Le designazioni di persone, funzioni e professioni nel presente regolamento si riferiscono ad ambo i sessi per quanto
+non risulti altrimenti dal tenore del regolamento.
+Art.
+
+2
+
+Nomina, composizione
+
+1 La Commissione d'igiene si compone di cinque membri. Il capo del Dipartimento di giustizia, polizia e sanità è d'ufficio il
+
+presidente della Commissione. Gli altri quattro membri vengono nominati dal Governo per la durata di quattro anni e
+sono rieleggibili. Si deve tener conto per quanto possibile dei diversi settori dell'igiene pubblica.
+2 In assenza del capodipartimento la Commissione viene presieduta dal membro della Commissione presente con la
+
+maggiore anzianità di carica.
+Art.
+
+3
+
+Consultazione di specialisti
+
+1 Il medico cantonale, il farmacista cantonale ed il direttore dell'Ufficio dell'igiene pubblica partecipano alle sedute con
+
+voto consultivo.
+2 All'occorrenza ci si può avvalere della consulenza di altri specialisti, ai quali si possono affidare compiti speciali.
+
+Art.
+
+4
+
+Sedute, attuariato
+
+1 La Commissione d'igiene si riunisce su invito del presidente oppure se due membri chiedono una seduta indicando
+
+l'ordine del giorno.
+2 La convocazione ha luogo come minimo dieci giorni prima della seduta. Nella misura in cui ciò appaia indicato, per ogni
+
+singola trattanda deve essere inviata una breve presentazione dei fatti, una messa a punto della problematica nonché
+una proposta. Le richieste importanti, i rapporti, ecc. che costituiscono oggetto di una trattanda, devono essere annessi.
+Gli atti voluminosi possono essere esposti per la presa in visione da parte dei membri della Commissione.
+3 Gli affari di secondaria importanza come pure quelli urgenti possono essere trattati mediante circolare.
+4 La stesura del verbale e l'attuariato vengono affidati al segretario del Dipartimento.
+
+Art.
+
+5
+
+Compiti
+
+1 Alla Commissione d'igiene spettano in sostanza i seguenti compiti:
+
+a)
+
+consiglia il Dipartimento di giustizia, polizia e sanità in tutte le questioni importanti concernenti l'igiene pubblica;
+
+b)
+
+esamina tutti gli atti legislativi importanti;
+
+c)
+
+formula proposte per la nomina del medico cantonale, del farmacista cantonale, dei medici distrettuali e dei loro
+supplenti;
+
+d)
+
+esamina le domande degli ospedali concernenti il sovvenzionamento di edifici e attrezzature e prende posizione in
+merito;
+
+e)
+
+esamina le domande degli ospedali concernenti l'autorizzazione di nuovi posti per primari e direttori medici;
+
+f)
+
+collabora all'elaborazione e all'adeguamento degli incarichi degli ospedali pubblici per la cura di malattie acute;
+
+g)
+
+valuta l'attività degli ospedali per quanto concerne l'osservanza degli incarichi, le carenze e le eccedenze nella cura
+nonché le duplicità inutili e in base alle sue verifiche propone le misure necessarie;
+
+h)
+
+propone al Dipartimento di giustizia, polizia e sanità le misure necessarie nella valutazione degli effetti dello
+sviluppo della medicina generale.
+
+2 Il capo del Dipartimento di giustizia, polizia e sanità può affidare alla Commissione o a singoli membri compiti speciali.
+3 Ogni membro della Commissione d'igiene può chiedere che venga trattato un affare.
+
+Art.
+
+6
+
+Numero legale, ricusa
+
+1 La Commissione d'igiene ha la facoltà di deliberare se sono presenti almeno tre membri aventi diritto di voto. Ogni
+
+membro è tenuto a partecipare alle sedute e alle votazioni, a meno che non si debba ricusare oppure sia impedito causa
+malattia, assenza o altri motivi importanti.
+2 Un membro si deve ricusare se a causa della sua attività o posizione professionale ha un interesse immediato in un
+
+affare. La Commissione decide in merito alla questione della ricusa, eccepito l'interessato.
+Art.
+
+7
+
+Altre disposizioni
+
+Per il resto fanno stato le disposizioni dell'ordinanza per i dipendenti in servizio parziale del Cantone dei Grigioni.
+Art.
+
+8
+
+Abrogazione di atti legislativi
+
+Con l'entrata in vigore del presente regolamento viene abrogato il regolamento per la Commissione d'igiene del 7 marzo
+1988 2 .
+Art.
+
+9
+
+Entrata in vigore
+
+Il presente regolamento entra in vigore il 1o settembre 1994.
+Note finali
+1
+
+CSC 110.100
+
+2
+
+AGS 1988, 1983
