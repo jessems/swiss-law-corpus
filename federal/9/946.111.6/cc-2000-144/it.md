@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordinanza del DFE del 15 febbraio 2000 concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni"
 lang: "it"
-version: "2001-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010720-it-pdf-a.pdf"
+version: "2002-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20020128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20020128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFE
 concernente la classificazione dei Paesi importatori
 nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni
-del 15 febbraio 2000 (Stato 28 agosto 2001)
+del 15 febbraio 2000 (Stato 2 aprile 2002)
 
 Il Dipartimento federale dell’economia (DFE),
 visto l’articolo 16 capoverso 5 dell’ordinanza del 15 giugno 19981 sulla garanzia dei
@@ -137,12 +137,12 @@ CY
 7
 5
 3
-6
+7
 7
 4
 1
 1
-7
+6
 3
 3
 5
@@ -176,7 +176,8 @@ CY
 
 Aggiornato giusta il n. I delle O del DFE del 5 lug. 2000 (RU 2000 1887), del 30 ago.
 2000 (RU 2000 2313), del 30 nov. 2000 (RU 2001 22), del 6 mar. 2001 (RU 2001 963),
-del 15 mag. 2001 (RU 2001 1522) e del 3 ago. 2001 (RU 2001 1976).
+del 15 mag. 2001 (RU 2001 1522), del 3 ago. 2001 (RU 2001 1976) e del 8 mar. 2002, in
+vigore dal 28 gen. 2002 (RU 2002 464).
 
 Classificazione dei Paesi importatori nelle categorie di Paesi
 stabilite in relazione alla garanzia dei rischi delle esportazioni
@@ -454,7 +455,7 @@ NZ
 6
 7
 7
-5
+4
 1
 2
 7
