@@ -1,0 +1,171 @@
+---
+jurisdiction: "GR"
+number: "914.460"
+title: "Reglement über die Organisation des Sammeldienstes zur Entsorgung tierischer Abfälle und den Betrieb der regionalen Sammelstellen"
+lang: "de"
+version: "1999-01-01"
+source: "https://www.lexfind.ch/tolv/40361/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7809"
+format: "pdf"
+---
+
+914.460 Reglement über die Organisation des Sammeldienstes zur Entsorgung tierischer Abfälle und den
+Betrieb der regionalen Sammelstellen
+Gestützt auf Art. 8 des Veterinärgesetzes vom 25. September 1994 1
+von der Regierung erlassen am 15. Dezember 1998
+I.
+Art.
+
+Sammeldienst
+1
+
+Gliederung des Sammeldienstes
+
+Der Sammeldienst besteht gemäss Vertrag zwischen dem Kanton Graubünden und der Firma Centravo AG über das
+Einsammeln von tierischen Abfällen und Häuten aus einem regelmässigen Sammeldienst und einem
+Tierkörperabholdienst.
+Art.
+
+2
+
+Regelmässiger Sammeldienst
+
+Der regelmässige Sammeldienst entsorgt die regionalen Sammelstellen sowie auf Antrag und unter Kostenfolge
+Gemeindesammelstellen und gewerbsmässige Schlacht- und Metzgereibetriebe nach den vom kantonalen Veterinäramt
+genehmigten Tourenplänen.
+Art.
+
+3
+
+Ablieferungspflicht
+
+Grundsätzlich sind alle tierischen Abfälle im Sinne von Artikel 3 der Verordnung über die Entsorgung tierischer Abfälle
+(VETA) vom 3. Februar 1993 2 durch die vertraglich bestimmten Transportunternehmen einzusammeln und der
+Entsorgung zuzuführen.
+Art.
+
+4
+
+Tierfutter
+
+Eine Behandlung und Verwertung tierischer Abfälle als Tierfutter darf nur mit entsprechender Bewilligung des kantonalen
+Veterinäramtes und unter Beachtung der Artikel 5 und 6 VETA erfolgen.
+Art.
+
+5
+
+Sammelbehälter
+
+Die regionalen Sammelstellen und die weiteren Benützer des Sammeldienstes beschaffen die für die Lagerung der
+tierischen Abfälle benötigte Anzahl geeigneter Sammelbehälter. Diese müssen dicht sein und aus
+korrosionsbeständigem Material bestehen, welches leicht zu reinigen ist.
+Art.
+
+6
+
+Bereitstellung
+
+Die Behälter mit dem abzuführenden Material sind entsprechend dem Tourenplan jeweils rechtzeitig für die Leerung
+bereitzustellen.
+II.
+Art.
+
+Regionale Sammelstellen
+7
+
+Zweck
+
+Die regionalen Sammelstellen dienen der Deponierung von Tierkörpern (einschliesslich Wild) bis zu einem Gewicht von
+70 Kilo sowie von tierischen Abfällen aus Schlacht- und Metzgereibetrieben oder aus Privatschlachtungen.
+Art.
+
+8
+
+Transport zur Sammelstelle
+
+Der Transport der tierischen Abfälle in die regionale Sammelstelle obliegt grundsätzlich den Tierhaltern und den
+Betriebsinhabern. Bei Fallwild ist dies Sache der Jagdaufsichtsorgane.
+Art.
+
+9
+
+Wartung und Betrieb
+
+Die Standortgemeinde regelt in Übereinkunft mit den angeschlossenen Gemeinden die Öffnungszeiten der regionalen
+Sammelstelle. Sie bezeichnet die für die Annahme, Lagerung, Bereitstellung zum Verlad und Wartung der Sammelstelle
+zuständige Institution oder Person.
+Art.
+
+10
+
+Gemeindesammelstelle
+
+Das Gut der Gemeindesammelstelle ist periodisch in die regionale Sammelstelle abzuführen. Die Kosten trägt die
+Gemeinde.
+Art.
+
+11
+
+Tierkörperabholdienst
+
+1 Tierkörper mit einem Gewicht von über 70 Kilo werden vom Tierkörperabholdienst abtransportiert. Sie sind in der
+
+Gemeinde oder an einer Haupt- oder Verbindungsstrasse bereitzustellen. Die Tierhalter melden solche Tierkörper der
+von der Gemeinde bezeichneten Stelle, welche die Meldung an den Tierkörperabholdienst weiterleitet.
+
+2 Die Abfuhr hat innert 24 Stunden, in Ausnahmefällen und an Wochenenden innert höchstens 48 Stunden nach Eingang
+
+einer Meldung zu erfolgen. Bei Beanspruchung des Abholdienstes für Tierkörper unter 70 Kilo Gewicht werden die
+Transportkosten der Gemeinde belastet.
+Art.
+
+12
+
+Beseitigung auf Alpen und Berggütern
+
+Auf Alpen und abgelegenen Berggütern anfallende Tierkörper sind gemäss Artikel 44 der Veterinärverordnung vom 3.
+März 1994 3 an Ort zu vergraben oder an eine befahrbare Strasse zu transportieren, wo sie vom Tierkörperabholdienst
+geladen werden können.
+Art.
+
+13
+
+Überwachung
+
+Die Überwachung der Tierkörperbeseitigung obliegt dem kantonalen Veterinäramt. Es erlässt die fachtechnischen
+Weisungen.
+III.
+
+Schlussbestimmungen
+
+Art.
+
+14
+
+Aufhebung bisherigen Rechts
+
+Das Reglement über die Organisation des Sammeldienstes für Tierkörper und der regionalen Sammelstellen vom 8.
+April 1974 4 wird aufgehoben.
+Art.
+
+15
+
+Inkrafttreten
+
+Dieses Reglement tritt auf den 1. Januar 1999 in Kraft.
+Endnoten
+1
+
+BR 914.000
+
+2
+
+SR 916.441.22
+
+3
+
+BR 914.050
+
+4
+
+AGS 1974, 539
