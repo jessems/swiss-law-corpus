@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordonnance du 1<sup>er</sup> octobre 1984 sur l'acquisition d'immeubles par des personnes à l'étranger (OAIE)"
 short: "OAIE"
 lang: "fr"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20020901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20020901-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par des personnes à l’étranger
 211.412.411
 
 (OAIE)
-du 1er octobre 1984 (Etat le 6 août 2002)
+du 1er octobre 1984 (Etat le 24 juin 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 36, al. 1, de la loi fédérale du 16 décembre 19831 sur l’acquisition
@@ -161,9 +161,7 @@ soit un autre droit.
 3 Lorsque les conditions du domicile sont remplies, sont réputées au bénéfice d’un
 autre droit les personnes au service:
 
-a.13 De missions diplomatiques, de postes consulaires, d’organisations internationales ayant leur siège en Suisse et missions permanentes auprès de ces
-organisations (carte de légitimation du Département fédéral des affaires
-étrangères);
+a.13 De missions diplomatiques, de postes consulaires, d’organisations internationales ayant leur siège en Suisse et missions permanentes auprès de ces organisations (carte de légitimation du Département fédéral des affaires étrangères);
 b.
 
 Art. 6
@@ -282,8 +280,7 @@ Surface admissible
 1 ...22
 2 La surface nette de plancher habitable des résidences secondaires au sens de
 l’art. 9, al. 1, let. c, LFAIE, des logements de vacances et des appartements dans des
-apparthôtels ne doit pas, en règle générale, dépasser 100 m2; elle se détermine dans
-ces limites selon les besoins de l’acquéreur et de ses proches, à condition qu’ils utilisent régulièrement l’appartement ensemble.23
+apparthôtels ne doit pas, en règle générale, dépasser 200 m2.23
 3 En outre, lorsqu’il s’agit de résidences secondaires au sens de l’art. 9, al. 1, let. c,
 LFAIE ou de logements de vacances qui ne sont pas soumis au régime de la propriété par étages, la surface totale de l’immeuble ne doit pas dépasser, en règle générale, 1000 m2.24
 4 Une acquisition complémentaire ne peut être effectuée que dans les limites de la
@@ -316,11 +313,12 @@ a.
 25
 
 Obligation d’affecter de manière durable l’immeuble au but pour lequel l’acquisition a été autorisée et de requérir le consentement de l’autorité de première instance pour toute modification de l’affectation;
+
 Introduit par le ch. I de l’O du 10 juin 1996, en vigueur depuis le 1er août 1996
 (RO 1996 2117).
 Abrogé par le ch. I de l’O du 10 sept. 1997 (RO 1997 2122).
-Nouvelle teneur selon le ch. I de l’O du 23 janv. 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1115).
+Nouvelle teneur selon le ch. I de l'O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
+(RO 2003 1635).
 Nouvelle teneur selon le ch. I de l’O du 23 janv. 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1115).
 Nouvelle teneur selon le ch. I de l’O du 23 janv. 2002, en vigueur depuis le 1er juin 2002
@@ -712,7 +710,7 @@ L’ordonnance du 25 mars 196445 du Département militaire fédéral concernant 
 (arrêté fédéral du 23 mars 196146 sur l’acquisition d’immeubles par des personnes
 domiciliées à l’étranger, arrêté du Conseil fédéral du 26 juin 197247 interdisant le
 placement de fonds étrangers dans des immeubles en Suisse et ordonnance du
-10 novembre 197648 sur l’ acquisition d’immeubles dans des lieux à vocation touristique par des personnes domiciliées à l’étranger) demeurent en vigueur; sont
+10 novembre 197648 sur l’acquisition d’immeubles dans des lieux à vocation touristique par des personnes domiciliées à l’étranger) demeurent en vigueur; sont
 réservés l’al. 2 des dispositions finales de la modification du 30 avril 199749 ainsi
 que les dispositions finales des modifications du 8 octobre 199950 et du 14 décembre
 200151 de la LFAIE.52
