@@ -4,8 +4,8 @@ sr: "170.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498"
 title: "Ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20040201-fr-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20050301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ relative à la loi sur la responsabilité1
 
 170.321
 
-du 30 décembre 1958 (Etat le 27 janvier 2004)
+du 30 décembre 1958 (Etat le 8 mars 2005)
 
 Le Conseil fédéral suisse,
-vu l’art. 24 de la loi fédérale du 14 mars 19582 sur la responsabilité
-(dénommée ci-après «loi»);
-vu l’art. 4 de la loi fédérale du 4 octobre 19743
-instituant des mesures destinées à améliorer les finances fédérales,4
+vu l’art. 24 de la loi fédérale du 14 mars 1958 sur la responsabilité2
+(dénommée ci-après «loi»),
+vu l’art. 4 de la loi fédérale du 4 octobre 1974
+instituant des mesures destinées à améliorer les finances fédérales3,4
 arrête:
 
 I. La responsabilité découlant d’un dommage
@@ -96,7 +96,8 @@ de recours peut être exercé.
 Art. 512
 1 L’autorité compétente au sens de la loi du 24 mars 2000 sur le personnel de la
 
-Confédération (LPers)13 et de ses dispositions d’exécution statue sur l’action récur-
+Confédération (LPers)13 et de ses dispositions d’exécution statue sur l’action récursoire contre un employé (art. 7 de la loi) et sur la responsabilité d’un employé à
+raison d’un dommage (art. 8 de la loi). Le Secrétariat général du Département fédé-
 
 8
 9
@@ -131,8 +132,7 @@ O sur la responsabilité
 
 170.321
 
-soire contre un employé (art. 7 de la loi) et sur la responsabilité d’un employé à
-raison d’un dommage (art. 8 de la loi).14
+ral de la défense, de la protection de la population et des sports (Centre de dommages) statue en cas de dommages en rapport avec des véhicules de la Confédération.14
 2 La décision est sujette à recours auprès de la commission de recours en matière de
 
 personnel fédéral.
@@ -157,11 +157,10 @@ II. La responsabilité pénale
 Art. 719
 1 La compétence d’autoriser la poursuite pénale (art. 15 de la loi) d’employés de la
 
-Confédération est déléguées au Ministère public de la Confédération.20 Avant de
+Confédération est déléguée au Ministère public de la Confédération.20 Avant de
 rendre sa décision, celui-ci recueille l’avis de la direction de l’office ou de l’autorité
-
+dont dépend l’employé. Le Ministère public de la Confédération transmet une proposition au Département fédéral de justice et police, lorsque:
 14
-
 15
 
 16
@@ -173,9 +172,8 @@ rendre sa décision, celui-ci recueille l’avis de la direction de l’office o
 
 20
 
-Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
-la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
-(RS 172.220.111.2)
+Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 23 fév. 2005 concernant les
+véhicules automobiles de la Confédération et leurs conducteurs (RS 514.31).
 Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
 la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
 (RS 172.220.111.2)
@@ -189,7 +187,7 @@ Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2847).
 Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
 la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
 (RS 172.220.111.2)
-Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 19 déc. 2003, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
 1er fév. 2004 (RO 2004 433).
 
 3
@@ -198,7 +196,6 @@ Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 19 déc. 2003, en vigueur d
 
 O sur la responsabilité
 
-dont dépend l’employé. Le Ministère public de la Confédération transmet une proposition au Département fédéral de justice et police, lorsque:
 a. et b. ...21
 c.
 
@@ -220,8 +217,7 @@ requise par la loi sur la responsabilité est considérée comme accordée.
 Art. 7a24
 Celui qui, de façon téméraire, aura provoqué une procédure selon l’art. 7 pourra être
 astreint à rembourser tout ou partie des frais occasionnés à la Confédération.
-L’art. 13 de l’ordonnance du 10 septembre 196925 sur les frais et indemnités en
-procédure administrative s’applique par analogie au calcul des frais.
+L’art. 13 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative25 s’applique par analogie au calcul des frais.
 
 III. Dispositions finales
 Art. 8
@@ -241,23 +237,23 @@ Art. 8
 
 a.
 
-Les art. 21, 23, al. 3, et 36, al. 5, de l’ordonnance du 26 septembre 195226
-sur les rapports de service des fonctionnaires de l’administration générale de
-la Confédération (Règlement des fonctionnaires I);
+les art. 21, 23, al. 3, et 36, al. 5, de l’ordonnance du 26 septembre 1952 sur
+les rapports de service des fonctionnaires de l’administration générale de la
+Confédération (Règlement des fonctionnaires I)26;
 
 b.
 
-Les art. 17, 18, al. 3, et 29, al. 4, de l’ordonnance du 26 septembre 195227
-sur les rapports de service des fonctionnaires des Chemins de fer fédéraux
-(Règlement des fonctionnaires II);
+les art. 17, 18, al. 3, et 29, al. 4, de l’ordonnance du 26 septembre 1952 sur
+les rapports de service des fonctionnaires des Chemins de fer fédéraux (Règlement des fonctionnaires II)27;
 
 c.
 
-Les art. 28, 29, 32, al. 2, et 41 de l’ordonnance du 26 septembre 195228 sur
-les rapports de service des employés de l’administration générale de la Confédération (Règlement des employés);
-Abrogées par le ch. 1 de l'annexe à l'O du 19 déc. 2003, avec effet au 1er fév. 2004
+les art. 28, 29, 32, al. 2, et 41 de l’ordonnance du 26 septembre 1952 sur les
+rapports de service des employés de l’administration générale de la Confédération (Règlement des employés)28;
+
+Abrogées par le ch. 1 de l’annexe à l’O du 19 déc. 2003, avec effet au 1er fév. 2004
 (RO 2004 433).
-Abrogée par le ch. 1 de l'annexe à l'O du 19 déc. 2003, avec effet au 1er fév. 2004
+Abrogée par le ch. 1 de l’annexe à l’O du 19 déc. 2003, avec effet au 1er fév. 2004
 (RO 2004 433).
 RS 312.0
 Introduit par le ch. I de l’O du 12 fév. 1986, en vigueur depuis le 1er avril 1986
@@ -275,8 +271,8 @@ d.
 
 170.321
 
-Les art. 29, 30, 33, al. 2, et 42 de l’ordonnance du 28 décembre 195029 sur
-les rapports de service des ouvriers de l’administration générale de la Confédération (Règlement des ouvriers).
+les art. 29, 30, 33, al. 2, et 42 de l’ordonnance du 28 décembre 1950 sur les
+rapports de service des ouvriers de l’administration générale de la Confédération (Règlement des ouvriers)29.
 
 [RO 1950 II 1593, 1952 785, 842, 1954 442, 1956 840. RO 1959 1269 art. 89 al. 1]
 

@@ -4,8 +4,8 @@ sr: "170.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498"
 title: "Ordinanza del 30 dicembre 1958 concernente la legge sulla responsabilità"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20040201-it-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20050301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente la legge sulla responsabilità1
 
 170.321
 
-del 30 dicembre 1958 (Stato 27 gennaio 2004)
+del 30 dicembre 1958 (Stato 8 marzo 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge federale del 14 marzo 19582 su la responsabilità
@@ -34,10 +34,12 @@ federale delle finanze5.
 2 Detto Dipartimento trattiene le domande che ha facoltà di trattare e smista le altre
 
 agli organi competenti.
-3 Ogni organo è tenuto a trasmettere senza indugio all’organo competente le do-
+3 Ogni
 
-mande che non ha facoltà di trattare.
+organo è tenuto a trasmettere senza indugio all’organo competente le
+domande che non ha facoltà di trattare.
 Art. 26
+
 1 Il Dipartimento federale delle finanze è competente per pronunciare le decisioni ai
 
 sensi dell’articolo 10 capoverso 1 della legge. Consulta preventivamente l’organo
@@ -95,9 +97,9 @@ una domanda di risarcimento o di indennità a titolo di riparazione, deve avvert
 immediatamente il funzionario contro il quale può essere esercitato il diritto di regresso.
 Art. 512
 1 L’autorità competente secondo la legge del 24 marzo 200013 sul personale federale
-(LPers) e le disposizioni d’esecuzione statuisce sul regresso contro un impiegato (art.
-7 della legge) e sulla responsabilità di un impiegato per il danno cagionato (art. 8
-della legge).14
+(LPers) statuisce sul regresso contro un impiegato (art. 7 della legge) e sulla responsabilità di un impiegato per il danno cagionato (art. 8 della legge). Se il sinistro è
+connesso a veicoli della Confederazione, statuisce la Segreteria generale del Dipar-
+
 8
 9
 
@@ -108,7 +110,6 @@ della legge).14
 12
 
 13
-14
 
 2
 
@@ -126,18 +127,18 @@ Nuovo testo giusta il n. 2 dell’all. dell’O del 3 feb. 1993 sulle autorità 
 possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
 in vigore dal 1º gen. 1994 (RS 173.51).
 RS 172.220.1
-Nuovo testo giusta il n. II 2 dell’all. all’O del 3 lug. 2001 concernente l’entrata in vigore
-della LPers per l’Amministrazione federale, in vigore dal 1° gen. 2002
-(RS 172.220.111.2).
 
 O sulla responsabilità
 
 170.321
 
+timento federale della difesa, della protezione della popolazione e dello sport (Centro
+danni).14
 2 La decisione può essere impugnata presso la Commissione federale di ricorso in
 materia di personale federale.
-3 L’autorità di cui fanno o facevano parte le persone ai sensi dell’articolo 1 capoverso 1 lettere a–c della legge, statuisce sulla proposizione dell’azione di diritto amministrativo contro tali persone per le pretese di risarcimento della Confederazione ai
-sensi dell’articolo 8 della legge e per le pretese di regresso contestate della Confederazione ai sensi dell’articolo 7 della legge.
+3 L’autorità di cui fanno o facevano parte le persone ai sensi dell’articolo 1 capoverso 1 lettere a–c della legge, statuisce sulla proposizione dell’azione di diritto
+amministrativo contro tali persone per le pretese di risarcimento della Confederazione ai sensi dell’articolo 8 della legge e per le pretese di regresso contestate della
+Confederazione ai sensi dell’articolo 7 della legge.
 4 L’impiegato che dev’essere citato in giudizio è informato per iscritto con indica-
 
 zione dei motivi. Gli è accordato il diritto di visione degli atti. Gli è inoltre stabilito
@@ -159,8 +160,7 @@ guimento penale di funzionari federali (art. 15 della legge).20 Prima di decider
 quest’ultimo richiede il parere della direzione dell’ufficio o della relativa autorità
 superiore. Il Ministero pubblico della Confederazione presenta una proposta al
 Dipartimento federale di giustizia e polizia se:
-a. e b. ...21
-
+14
 15
 
 16
@@ -171,8 +171,9 @@ a. e b. ...21
 19
 
 20
-21
 
+Nuovo testo giusta il n. II 1 dell’all. all’O del 23 feb. 2005 concernente i veicoli della
+Confederazione e i loro conducenti (RS 514.31).
 Nuovo testo giusta il n. II 2 dell’all. all’O del 3 lug. 2001 concernente l’entrata in vigore
 della LPers per l’Amministrazione federale, in vigore dal 1° gen. 2002
 (RS 172.220.111.2).
@@ -186,10 +187,8 @@ Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2847).
 Nuovo testo giusta il n. II 2 dell’all. all’O del 3 lug. 2001 concernente l’entrata in vigore
 della LPers per l’Amministrazione federale, in vigore dal 1° gen. 2002
 (RS 172.220.111.2).
-Nuovo testo giusta il n. 1 dell'all. all'O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU
-2004 433).
-Abrogate dal n. 1 dell'all. all'O del 19 dic. 2003, con effetto dal 1° feb. 2004 (RU 2004
-433).
+Nuovo testo giusta il n. 1 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 433).
 
 3
 
@@ -197,10 +196,7 @@ Abrogate dal n. 1 dell'all. all'O del 19 dic. 2003, con effetto dal 1° feb. 200
 
 Autorità federali
 
-b.
-
-sono interessate persone di cui all’articolo 1 lettere d e f della legge;
-
+a. e b. ...21
 c.
 
 l’inchiesta dev’essere svolta dal Ministero pubblico della Confederazione;
@@ -228,6 +224,7 @@ Art. 8
 1 La presente ordinanza entra in vigore il 1° gennaio 1959.
 2 A questa data sono abrogate tutte le disposizioni contrarie, in particolare:
 
+21
 22
 23
 24
@@ -235,19 +232,20 @@ Art. 8
 26
 27
 28
-29
 
 4
 
 a.
 
-gli articoli 21, 23 capoverso 3, e 36 capoverso 5 dell’ordinanza del 26 settembre 195226 sui rapporti di servizio dei funzionari dell’amministrazione
-generale della Confederazione (regolamento dei funzionari I);
+gli articoli 21, 23 capoverso 3, e 36 capoverso 5 dell’ordinanza del
+26 settembre 195226 sui rapporti di servizio dei funzionari
+dell’amministrazione generale della Confederazione (regolamento dei funzionari I);
 
 b.
 
-gli articoli 17, 18 capoverso 3, e 29 capoverso 4 dell’ordinanza del 26 settembre 195227 sui rapporti di servizio dei funzionari delle ferrovie federali
-svizzere (regolamento dei funzionari II);
+gli articoli 17, 18 capoverso 3, e 29 capoverso 4 dell’ordinanza del
+26 settembre 195227 sui rapporti di servizio dei funzionari delle ferrovie
+federali svizzere (regolamento dei funzionari II);
 
 c.
 
@@ -255,18 +253,35 @@ gli articoli 28, 29, 32 capoverso 2, e 41 dell’ordinanza del 26 settembre
 195228 sui rapporti di servizio degli impiegati dell’amministrazione generale
 della Confederazione (regolamento degli impiegati);
 
-d.
-
-gli articoli 29, 30, 33 capoverso 2, e 42 dell’ordinanza del 28 dicembre
-195029 sui rapporti di servizio degli operai dell’amministrazione generale
-della Confederazione (regolamento degli operai).
-
-Abrogata dal n. 1 dell'all. all'O del 19 dic. 2003, con effetto dal 1° feb. 2004 (RU 2004
-433).
+Abrogate dal n. 1 dell’all. all’O del 19 dic. 2003, con effetto dal 1° feb. 2004
+(RU 2004 433).
+Abrogata dal n. 1 dell’all. all’O del 19 dic. 2003, con effetto dal 1° feb. 2004
+(RU 2004 433).
 RS 312.0
 Introdotto dal n. I dell’O del 12 feb. 1986, in vigore dal 1° apr. 1986 (RU 1986 354).
 RS 172.041.0
 [RU 1952 677 838, 1956 842, 1958 251. RU 1959 1137 art. 83 cpv. 1]
 [RU 1952 716 838, 1956 845, 1958 252, 1959 1183]
 [RU 1952 745 838, 1955 1029, 1956 848, 1958 253. RU 1959 1217 art. 84 cpv. 1]
+
+O sulla responsabilità
+
+d.
+
+29
+
+170.321
+
+gli articoli 29, 30, 33 capoverso 2, e 42 dell’ordinanza del 28 dicembre
+195029 sui rapporti di servizio degli operai dell’amministrazione generale
+della Confederazione (regolamento degli operai).
+
 [RU 1950 II 1567, 1952 785, 1954 326, 1956 851. RU 1959 1265 art. 89 cpv. 1]
+
+5
+
+170.321
+
+6
+
+Autorità federali

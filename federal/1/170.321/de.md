@@ -4,8 +4,8 @@ sr: "170.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498"
 title: "Verordnung vom 30. Dezember 1958 zum Verantwortlichkeitsgesetz"
 lang: "de"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20040201-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ zum Verantwortlichkeitsgesetz1
 
 170.321
 
-vom 30. Dezember 1958 (Stand am 27. Januar 2004)
+vom 30. Dezember 1958 (Stand am 8. März 2005)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 24 des Verantwortlichkeitsgesetzes
+gestützt auf Artikel 24 des Verantwortlichkeitsgesetzes vom 14. März 1958
 (im folgenden Gesetz genannt)2
 und Artikel 4 des Bundesgesetzes vom 4. Oktober 19743
 über Massnahmen zur Verbesserung des Bundeshaushaltes,4
@@ -56,8 +56,8 @@ Fassung gemäss Ziff. I der V vom 12. Febr. 1986, in Kraft seit 1. April 1986
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 6
-Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (SR
-173.51).
+Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+(SR 173.51).
 7
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2847).
@@ -93,7 +93,8 @@ Art. 512
 1 Über den Rückgriff auf einen Angestellten (Art. 7 des Gesetzes) und über die
 
 Haftung eines Angestellten für einen Schaden (Art. 8 des Gesetzes) erlässt die nach
-dem Bundespersonalgesetz vom 24. März 200013 (BPG) und den Ausführungsbestimmungen zuständige Stelle eine Verfügung.14
+dem Bundespersonalgesetz vom 24. März 200013 (BPG) und den Ausführungsbestimmungen zuständige Stelle eine Verfügung. Bei Schadenfällen im Zusammen-
+
 8
 9
 
@@ -104,28 +105,27 @@ dem Bundespersonalgesetz vom 24. März 200013 (BPG) und den Ausführungsbestimmu
 12
 
 13
-14
 
 2
 
 Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2847).
-Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (SR
-173.51).
-Eingefügt durch Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (SR
-173.51).
-Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (SR
-173.51).
-Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (SR
-173.51).
+Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+(SR 173.51).
+Eingefügt durch Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+(SR 173.51).
+Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+(SR 173.51).
+Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+(SR 173.51).
 SR 172.220.1
-Fassung gemäss Anhang Ziff. II 2 der Inkraftsetzungsverordnung BPG für
-die Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2).
 
 V zum Verantwortlichkeitsgesetz
 
 170.321
 
+hang mit Bundesfahrzeugen entscheidet das Generalsekretariat des Eidgenössischen
+Departement für Verteidigung, Bevölkerungsschutz und Sport (Schadenzentrum).14
 2 Die Verfügung unterliegt der Beschwerde an die Eidgenössische Personalrekurs-
 
 kommission.
@@ -154,8 +154,8 @@ des Gesetzes) von Angestellten des Bundes ist die Bundesanwaltschaft.20 Diese ho
 vor dem Entscheid die Stellungnahme der Amtsleitung oder der entsprechenden
 Oberbehörde ein. Die Bundesanwaltschaft stellt dem Eidgenössischen Justiz- und
 Polizeidepartement Antrag, wenn:
-a.
 
+14
 15
 16
 
@@ -164,29 +164,30 @@ a.
 18
 19
 20
-21
 
-... 21
-
+Fassung gemäss Anhang Ziff. II 1 der V vom 23. Febr. 2005 über die Fahrzeuge des
+Bundes und ihre Führer und Führerinnen (SR 514.31).
 Fassung gemäss Anhang Ziff. II 2 der Inkraftsetzungsverordnung BPG für
 die Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2).
-Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 üner Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (SR
-173.51)
-Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 üner Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (SR
-173.51)
+Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+(SR 173.51)
+Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+(SR 173.51)
 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2847).
 Fassung gemäss Anhang Ziff. II 2 der Inkraftsetzungsverordnung BPG für
 die Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2).
 Fassung gemäss Anhang Ziff. 1 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 433).
-Aufgehoben durch Anhang Ziff. 1 der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr.
-2004 (AS 2004 433).
 
 3
 
 170.321
 
 Amtseid und Verantwortlichkeit
+
+a.
+
+... 21
 
 b.
 
@@ -220,6 +221,7 @@ Art. 8
 
 insbesondere:
 
+21
 22
 23
 24
@@ -227,7 +229,6 @@ insbesondere:
 26
 27
 28
-29
 
 4
 
@@ -240,10 +241,8 @@ b.
 die Artikel 17, 18 Absatz 3 und 29 Absatz 4 der Verordnung vom 26. September 195228 über das Dienstverhältnis der Beamten der Schweizerischen
 Bundesbahnen (Beamtenordnung II);
 
-c.
-
-die Artikel 28, 29, 32 Absatz 2 und 41 der Verordnung vom 26. September
-195229 über das Dienstverhältnis der Angestellten der allgemeinen Bundesverwaltung (Angestelltenordnung);
+Aufgehoben durch Anhang Ziff. 1 der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr.
+2004 (AS 2004 433).
 Aufgehoben durch Anhang Ziff. 1 der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr.
 2004 (AS 2004 433).
 Aufgehoben durch Anhang Ziff. 1 der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr.
@@ -254,19 +253,25 @@ Eingefügt durch Ziff. I der V vom 12. Febr. 1986, in Kraft seit 1. April 1986
 SR 172.041.0
 [AS 1952 659 822, 1956 776, 1958 239. AS 1959 1103 Art. 83 Abs. 1]
 [AS 1952 700 822, 1956 779, 1958 240. AS 1959 1147 Art. 71 Abs. 1]
-[AS 1952 729 822, 1955 995, 1956 782, 1958 241. AS 1959 1181 Art. 84 Abs. 1]
 
 V zum Verantwortlichkeitsgesetz
 
-d.
-
+29
 30
 
 170.321
 
+c.
+
+die Artikel 28, 29, 32 Absatz 2 und 41 der Verordnung vom 26. September
+195229 über das Dienstverhältnis der Angestellten der allgemeinen Bundesverwaltung (Angestelltenordnung);
+
+d.
+
 die Artikel 29, 30, 33 Absatz 2 und 42 der Verordnung vom 28. Dezember
 195030 über das Dienstverhältnis der Arbeiter der allgemeinen Bundesverwaltung (Arbeiterordnung).
 
+[AS 1952 729 822, 1955 995, 1956 782, 1958 241. AS 1959 1181 Art. 84 Abs. 1]
 [AS 1950 II 1549, 1952 770 822, 1954 428, 1956 785. AS 1959 1225 Art. 89 Abs. 1]
 
 5
