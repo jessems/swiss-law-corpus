@@ -1,0 +1,3197 @@
+---
+jurisdiction: "CH"
+sr: "0.631.24"
+eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
+title: "Convention du 26 juin 1990 relative à l'admission temporaire (avec annexes)"
+lang: "fr"
+version: "2003-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20030618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20030618-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Texte original
+
+0.631.24
+
+Convention
+relative à l’admission temporaire
+Conclue à Istanbul le 26 juin 1990
+Approuvée par l’Assemblée fédérale le 21 septembre 19941
+Instrument de ratification déposé par la Suisse le 11 mai 1995
+Entrée en vigueur pour la Suisse le 1er août 1995
+
+(Etat le 11 novembre 2003)
+
+Préambule
+Les Parties contractantes à la présente Convention, élaborée sous les auspices du
+Conseil de coopération douanière,
+Constatant que la situation actuelle de multiplication et dispersion des Conventions
+douanières internationales d’admission temporaire n’est pas satisfaisante,
+Considérant que cette situation pourrait encore s’aggraver dans l’avenir lorsque des
+nouveaux cas d’admission temporaire devront faire l’objet d’une réglementation internationale,
+Compte tenu des vœux exprimés par les représentants du commerce et par d’autres
+milieux intéressés qui souhaitent voir faciliter l’accomplissement des formalités relatives à l’admission temporaire,
+Considérant que la simplification et l’harmonisation des régimes douaniers, et en
+particulier, l’adoption d’un instrument international unique qui engloberait toutes les
+Conventions existantes en matière d’admission temporaire peuvent faciliter aux utilisateurs l’accès aux dispositions internationales en vigueur en matière d’admission
+temporaire et contribuer de façon efficace au développement du commerce international et d’autres formes d’échanges internationaux,
+Convaincus qu’un instrument international proposant des dispositions uniformes en
+matière d’admission temporaire peut apporter des avantages substantiels aux échanges internationaux et assurer un plus haut degré de simplification et d’harmonisation
+des régimes douaniers, ce qui constitue Fun des objectifs essentiels du Conseil de
+coopération douanière,
+Décidées à faciliter l’admission temporaire par la simplification et l’harmonisation
+des procédures en poursuivant des objectifs d’ordre économique, humanitaire, culturel, social ou touristique,
+Considérant que l’adoption de modèles normalisés de titres d’admission temporaire,
+en tant que documents douaniers internationaux assortis d’une garantie internationale, contribue à la facilitation de la procédure d’admission temporaire lorsqu’un
+document douanier et une garantie sont exigés,
+Sont convenues de ce qui suit:
+
+RO 1995 4685; FF 1994 II 1
+1
+RO 1995 4683
+
+1
+
+0.631.24
+
+Régime général
+
+Chapitre premier
+Dispositions générales
+Définitions
+Art. 1
+Pour l’application de la présente Convention, on entend par:
+
+2
+
+2
+
+a)
+
+«admission temporaire»:
+le régime douanier qui permet de recevoir dans un territoire douanier en suspension des droits et taxes à l’importation, sans application des prohibitions
+ou restrictions à l’importation de caractère économique, certaines marchandises (y compris les moyens de transport), importées dans un but défini et
+destinées à être réexportées, dans un délai déterminé, sans avoir subi de modification, exception faite de leur dépréciation normale par suite de l’usage
+qui en est fait;
+
+b)
+
+«droits et taxes à l’importation»:
+les droits de douane et tous autres droits, taxes et redevances ou impositions
+diverses qui sont perçus à l’importation ou à l’occasion de l’importation des
+marchandises (y compris les moyens de transport), à l’exception des redevances et impositions dont le montant est limité au coût approximatif des
+services rendus;
+
+c)
+
+«garantie»:
+ce qui assure, à la satisfaction de la douane, l’exécution d’une obligation envers celle-ci. La garantie est dite globale lorsqu’elle assure l’exécution des
+obligations résultant de plusieurs opérations;
+
+d)
+
+«titre d’admission temporaire»:
+le document douanier international valant déclaration en douane, permettant
+d’identifier les marchandises (y compris les moyens de transport), et comportant une garantie valable à l’échelon international en vue de couvrir les
+droits et taxes à l’importation;
+
+e)
+
+«Union douanière ou économique»:
+une Union constituée et composée par des Membres visés à l’article 24, paragraphe 1, de la présente Convention et ayant compétence pour adopter sa
+propre législation qui est obligatoire pour ses membres dans les matières
+couvertes par la présente Convention et pour décider, selon ses procédures
+internes, de signer, ratifier ou adhérer à la présente Convention;
+
+f)
+
+«personne»:
+aussi bien une personne physique qu’une personne morale, à moins que le
+contexte n’en dispose autrement;
+
+g)
+
+«Conseil»:
+l’organisation établie par la Convention portant création d’un Conseil de
+coopération douanière, Bruxelles, 15 décembre 19502;
+
+RS 0.631.121.2
+
+Admission temporaire
+
+h)
+
+0.631.24
+
+«ratification»:
+la ratification proprement dite, l’acceptation ou l’approbation
+
+Chapitre II
+Champ d’application de la Convention
+Art. 2
+1. Chaque Partie contractante s’engage à accorder l’admission temporaire, dans les
+conditions prévues par la présente Convention, aux marchandises (y compris les
+moyens de transport) faisant l’objet des Annexes à la présente Convention.
+2. Sans préjudice des dispositions propres à l’Annexe E, l’admission temporaire est
+accordée en suspension totale des droits et taxes à l’importation et sans application
+des prohibitions ou restrictions à l’importation de caractère économique.
+
+Structure des Annexes
+Art. 3
+Chaque Annexe à la présente Convention se compose en principe:
+a)
+
+de définitions des principaux termes douaniers qui sont utilisés dans cette
+Annexe;
+
+b)
+
+de dispositions particulières applicables aux marchandises (y compris les
+moyens de transport), faisant l’objet de l’Annexe.
+
+Chapitre III
+Dispositions particulières
+Document et garantie
+Art. 4
+1. A moins qu’une Annexe n’en dispose autrement, chaque Partie contractante a le
+droit de subordonner l’admission temporaire des marchandises (y compris les
+moyens de transport), à la production d’un document douanier et à la constitution
+d’une garantie.
+2. Lorsqu’en application des dispositions du paragraphe 1 ci-dessus, une garantie est
+exigée, les personnes qui effectuent habituellement des opérations d’admission temporaire peuvent être autorisées à constituer une garantie globale.
+3. Sauf dispositions contraires prévues dans une Annexe, le montant de la garantie
+n’excède pas le montant des droits et taxes à l’importation dont la perception est
+suspendue.
+
+3
+
+0.631.24
+
+Régime général
+
+4. Dans le cas des marchandises (y compris les moyens de transport), soumises à
+des prohibitions ou restrictions à l’importation résultant de lois et règlements nationaux, une garantie complémentaire peut être exigée aux conditions définies par la
+législation nationale.
+
+Titres d’admission temporaire
+Art. 5
+Sans préjudice des opérations d’admission temporaire de l’Annexe E, chaque Partie
+contractante accepte, au lieu et place de ses documents douaniers nationaux et en
+garantie des sommes visées à l’article 8 de l’Annexe A, tout titre d’admission temporaire valable pour son territoire délivré et utilisé dans les conditions définies dans
+ladite Annexe pour les marchandises (y compris les moyens de transport), importées
+temporairement en application des autres Annexes à la présente Convention qu’elle
+aurait acceptées.
+
+Identification
+Art. 6
+Chaque Partie contractante peut subordonner l’admission temporaire des marchandises (y compris de transport), à la condition qu’elles soient susceptibles d’être identifiées lors de l’apurement de l’admission temporaire.
+
+Délai de réexportation
+Art. 7
+1. Les marchandises (y compris les moyens de transport), placées en admission
+temporaire devront être réexportées dans un délai déterminé jugé suffisant pour que
+l’objectif de l’admission temporaire soit atteint. Ce délai est stipulé séparément dans
+chaque Annexe.
+2. Les autorités douanières peuvent, soit accorder un délai plus long que celui prévu
+dans chaque Annexe, soit proroger le délai initial.
+3. Lorsque les marchandises (y compris les moyens de transport), placées en admission temporaire ne peuvent être réexportées par suite d’une saisie et que cette saisie
+n’a pas été pratiquée à la requête de particuliers, l’obligation de réexportation est
+suspendue pendant la durée de la saisie.
+
+4
+
+Admission temporaire
+
+0.631.24
+
+Transfert de l’admission temporaire
+Art. 8
+Chaque Partie contractante peut, sur demande, autoriser le transfert du bénéfice du
+régime de l’admission temporaire à toute autre personne, lorsque celle-ci:
+a)
+
+répond aux conditions prévues par la présente Convention, et
+
+b)
+
+prend en charge les obligations du bénéficiaire initial de l’admission temporaire.
+
+Apurement de l’admission temporaire
+Art. 9
+L’apurement normal de l’admission temporaire est obtenu par la réexportation des
+marchandises (y compris les moyens de transport), placées en admission temporaire.
+Art. 10
+Les marchandises (y compris les moyens de transport), en admission temporaire
+peuvent être réexportées en un ou en plusieurs envois.
+Art. 11
+Les marchandises (y compris les moyens de transport) en admission temporaire peuvent être réexportées par un bureau de douane différent de celui d’importation.
+
+Autres cas possibles d’apurement
+Art. 12
+L’apurement de l’admission temporaire peut être obtenu avec l’accord des autorités
+compétentes par la mise des marchandises (y compris les moyens de transport), dans
+des ports francs ou des zones franches, en entrepôt de douane ou sous le régime de
+transit douanier, en vue de leur exportation ultérieure ou de toute autre destination
+admise.
+Art. 13
+L’apurement de l’admission temporaire peut être obtenu par la mise à la consommation, lorsque les circonstances le justifient et que la législation nationale l’autorise,
+sous réserve qu’il soit satisfait aux conditions et aux formalités applicables dans ce
+cas.
+
+5
+
+0.631.24
+
+Régime général
+
+Art. 14
+1. L’apurement de l’admission temporaire peut être obtenu si les marchandises (y
+compris les moyens de transport), qui ont été gravement endommagées par suite
+d’accident ou de force majeure sont, selon la décision des autorités douanières:
+a)
+
+soumises aux droits et taxes à l’importation dus à la date à laquelle elles sont
+présentées endommagées à la douane aux fins de l’apurement de l’admission
+temporaire;
+
+b)
+
+abandonnées, libres de tous frais, aux autorités compétentes du territoire
+d’admission temporaire; auquel cas le bénéficiaire de l’admission temporaire
+sera exonéré du paiement des droits et taxes à l’importation; ou
+
+c)
+
+détruites, sous contrôle officiel, aux frais des intéressés, les déchets et les
+pièces récupérés étant soumis, en cas de mise à la consommation, aux droits
+et taxes à l’importation dus à la date et selon l’état dans lequel ils sont présentés à la douane après accident ou force majeure.
+
+2. L’apurement de l’admission temporaire peut être obtenu également si, sur demande de l’intéressé et selon la décision des autorités douanières, les marchandises
+(y compris les moyens de transport), reçoivent l’une des destinations prévues aux
+alinéas b) ou c) du paragraphe 1 ci-dessus.
+3. L’apurement de l’admission temporaire peut également être obtenu sur demande
+de l’intéressé si celui-ci justifie à la satisfaction des autorités douanières la destruction ou la perte totale des marchandises (y compris les moyens de transport), par
+suite d’accident ou de force majeure. Dans ce cas, le bénéficiaire de l’admission
+temporaire sera exonéré du paiement des droits et taxes à l’importation.
+
+Chapitre IV
+Dispositions diverses
+Réduction des formalités
+Art. 15
+Chaque Partie contractante réduit au minimum les formalités douanières afférentes
+aux facilités prévues par la présente Convention et publie, dans les plus brefs délais,
+les règlements qu’elle édicte au sujet de ces formalités.
+
+Autorisation préalable
+Art. 16
+1. Lorsque l’admission temporaire est subordonnée à une autorisation préalable,
+celle-ci est accordée par le bureau de douane compétent dans les meilleurs délais
+possibles.
+
+6
+
+Admission temporaire
+
+0.631.24
+
+2. Lorsque, dans des cas exceptionnels, une autorisation autre que douanière est
+exigée, elle est accordée dans les meilleurs délais possibles.
+
+Facilités minimales
+Art. 17
+Les dispositions de la présente Convention établissent des facilitées minimales et ne
+mettent pas obstacle à l’application de facilités plus grandes que des Parties
+contractantes accordent ou accorderaient, soit par des dispositions unilatérales, soit
+en vertu d’accords bilatéraux ou multilatéraux.
+
+Unions douanières ou économiques
+Art. 18
+1. Pour l’application de la présente Convention, les territoires des Parties contractantes qui forment une Union douanière ou économique peuvent être considérés
+comme un seul territoire.
+2. Aucune disposition de la présente Convention n’exclut le droit pour les Parties
+contractantes qui forment une Union douanière ou économique de prévoir des règles
+particulières applicables aux opérations d’admission temporaire sur le territoire de
+cette Union, pour autant que ces règles ne diminuent pas les facilités prévues par la
+présente Convention.
+
+Prohibitions et restrictions
+Art. 19
+Les dispositions de la présente Convention ne mettent pas obstacle à l’application
+des prohibitions et restrictions dérivant des lois et règlements nationaux et fondées
+sur des considérations de caractère non économique telles que des considérations de
+moralité ou d’ordre publics, de sécurité publique, d’hygiène ou de santé publiques
+ou sur des considérations d’ordre vétérinaire ou phytosanitaire ou relatives à la protection des espèces de faune et de flore sauvages menacées d’extinction ou se rapportant à la protection des droits d’auteur et de la propriété industrielle.
+
+7
+
+0.631.24
+
+Régime général
+
+Infractions
+Art. 20
+1. Toute infraction aux dispositions de la présente Convention expose le contrevenant, sur le territoire de la Partie contractante où l’infraction a été commise, aux
+sanctions prévues par la législation de cette Partie contractante.
+2. Lorsqu’il n’est pas possible de déterminer le territoire sur lequel une irrégularité a
+été commise, elle est réputée avoir été commise sur le territoire de la Partie contractante où elle a été constatée.
+
+Echange d’informations
+Art. 21
+Les Parties contractantes se communiquent mutuellement, sur demande et dans la
+mesure autorisée par la législation nationale, les informations nécessaires à l’application des dispositions de la présente Convention.
+
+Chapitre V
+Dispositions finales
+Comité de gestion
+Art. 22
+1. Un Comité de gestion est créé pour examiner la mise en application de la présente Convention, et étudier toute mesure destinée à en assurer une interprétation et
+une application uniformes ainsi que tout amendement proposé. Il décide de
+l’incorporation de nouvelles Annexes à la présente Convention.
+2. Les Parties contractantes sont membres du Comité de gestion. Le Comité peut
+décider que l’administration compétente de tout Membre, Etat ou territoire douanier
+visé à l’article 24 de la présente Convention qui n’est pas Partie contractante ou les
+représentants des organisations internationales pourront, pour les questions les intéressant, assister aux sessions du Comité en qualité d’observateurs.
+3. Le Conseil fournit au Comité les services de secrétariat nécessaires.
+4. Le Comité procède, à l’occasion de chacune des sessions, à l’élection de son Président et de son Vice-Président.
+5. Les administrations compétentes des Parties contractantes communiquent au
+Conseil des propositions motivées d’amendements à la présente Convention, ainsi
+que les demandes d’inscription de questions à l’ordre du jour des sessions du
+Comité. Le Conseil porte ces communications à la connaissance des autorités
+compétentes des Parties contractantes et des membres, Etats ou territoires douaniers
+visés à l’article 24 de la présente Convention qui ne sont pas Parties contractantes.
+8
+
+Admission temporaire
+
+0.631.24
+
+6. Le Conseil convoque le Comité à une date fixée par ce dernier et également sur
+demande des administrations compétentes d’au moins deux Parties contractantes. Il
+distribue le projet d’ordre du jour aux administrations compétentes des Parties
+contractantes et des Membres, Etats ou territoires douaniers visés à l’article 24 de la
+présente Convention qui ne sont pas Parties contractantes, six semaines au moins
+avant la session du Comité.
+7. Sur décision du Comité, prise en vertu des dispositions du paragraphe 2 du présent article, le Conseil invite les administrations compétentes des Membres, Etats ou
+territoires douaniers visés à l’article 24 de la présente Convention qui ne sont pas
+Parties contractantes, ainsi que les organisations internationales intéressées, à se
+faire représenter par des observateurs aux sessions du Comité.
+8. Les propositions sont mises aux voix. Chaque Partie contractante représentée à la
+réunion dispose d’une voix. Les propositions autres que les propositions d’amendement à la présente Convention sont adoptées par le Comité à la majorité des suffrages exprimés par les Membres présents et votants. Les propositions d’amendement à
+la présente Convention sont adoptées à la majorité des deux tiers des suffrages exprimés par les Membres présents et votants.
+9. En cas d’application de l’article 24 paragraphe 7 de la présente Convention, les
+Unions douanières ou économiques Parties à la Convention ne disposent en cas de
+vote que d’un nombre de voix égal au total des voix attribuables à leurs Membres
+qui sont Parties contractantes à la présente Convention.
+10. Le Comité adopte un rapport avant la clôture de sa session.
+11. En l’absence de dispositions pertinentes dans le présent article, le Règlement
+intérieur du Conseil sera applicable dans les cas appropriés, sauf si le Comité en décide autrement.
+
+Règlement des différends
+Art. 23
+1. Tout différend entre deux ou plusieurs Parties contractantes en ce qui concerne
+l’interprétation ou l’application de la présente Convention est réglé, autant que possible, par voie de négociations directes entre lesdites Parties.
+2. Tout différend qui n’est pas réglé par voie de négociations directes est porté par
+les Parties au différend devant le Comité de gestion qui l’examine et fait des recommandations en vue de son règlement.
+3. Les Parties au différend peuvent convenir d’avance d’accepter les recommandations du Comité de gestion.
+
+9
+
+0.631.24
+
+Régime général
+
+Signature, ratification et adhésion
+Art. 24
+1. Tout Membre du Conseil et tout Membre de l’Organisation des Nations Unies ou
+de ses institutions spécialisées peut devenir Partie contractante à la présente
+Convention:
+a)
+
+en la signant sans réserve de ratification;
+
+b)
+
+en déposant un instrument de ratification après l’avoir signée sous réserve de
+ratification; ou
+
+c)
+
+en y adhérant.
+
+2. La présente Convention est ouverte à la signature des Membres visés au paragraphe 1 du présent article, soit lors des sessions du Conseil pendant lesquelles elle aura
+été adoptée soit, par la suite, au siège du Conseil à Bruxelles, jusqu’au 30 juin 1991.
+Après cette date, la Convention sera ouverte à l’adhésion de ces Membres.
+3. Tout Etat ou gouvernement de tout territoire douanier distinct, qui est proposé par
+une Partie contractante officiellement chargée de la conduite de ses relations diplomatiques mais qui est autonome dans la conduite de ses relations commerciales, non
+Membre des organisations visées au paragraphe 1 du présent article, auquel une invitation est adressée à cet effet par le dépositaire sur la demande du Comité de gestion, peut devenir Partie contractante à la présente Convention en y adhérant après
+son entrée en vigueur.
+4. Tout Membre, Etat ou territoire douanier visé aux paragraphes 1 ou 3 du présent
+article spécifie, au moment de signer sans réserve de ratification, de ratifier la présente Convention ou d’y adhérer, les Annexes qu’il accepte, étant entendu qu’il doit
+accepter l’Annexe A et au moins une autre Annexe. Il peut ultérieurement notifier au
+dépositaire qu’il accepte une ou plusieurs autres Annexes.
+5. Les Parties contractantes qui acceptent toute nouvelle Annexe que le Comité de
+gestion décide d’incorporer à la présente Convention le notifient au dépositaire
+conformément au paragraphe 4 du présent article.
+6. Les Parties contractantes notifient au dépositaire les conditions d’application ou
+les informations requises en vertu de l’article 8 et de l’article 24, paragraphe 7 de la
+présente Convention, de l’article 2, paragraphes 2 et 3 de l’Annexe A, et de l’article
+4 de l’Annexe E. Elles notifient également tout changement intervenu dans
+l’application de ces dispositions.
+7. Toute Union douanière ou économique peut, conformément aux dispositions des
+paragraphes 1, 2 et 4 du présent article, devenir Partie contractante à la présente
+Convention. Une telle Union douanière ou économique informe le dépositaire sur sa
+compétence en relation avec les matières couvertes par la présente Convention. Cette
+Union douanière ou économique Partie contractante à la présente Convention
+exerce, pour les questions qui relèvent de sa compétence, en son nom propre, les
+droits et s’acquitte des responsabilités que la présente Convention confère à ses
+membres qui sont Parties contractantes à la présente Convention. En pareil cas, ces
+
+10
+
+Admission temporaire
+
+0.631.24
+
+Membres ne sont pas habilités à exercer individuellement ces droits, y compris le
+droit de vote.
+
+Dépositaire
+Art. 25
+1. La présente Convention, toutes les signatures avec ou sans réserve de ratification
+et tous les instruments de ratification ou d’adhésion sont déposés auprès du Secrétaire général du Conseil.
+2. Le dépositaire:
+a)
+
+reçoit les textes originaux de la présente Convention et en assure la garde;
+
+b)
+
+établit des copies certifiées conformes aux textes originaux de la présente
+Convention et les communique aux Membres et Unions douanières ou économiques visés à l’article 24, paragraphes 1 et 7, de la présente Convention;
+
+c)
+
+reçoit toute signature avec ou sans réserve de ratification, ratification ou
+adhésion à la présente Convention, reçoit et garde tous instruments, notifications et communications relatifs à la présente Convention;
+
+d)
+
+examine si une signature, un instrument, une notification ou une communication se rapportant à la présente Convention est établi en bonne et due
+forme et, le cas échéant, porte la question à l’attention de la Partie en cause;
+
+e)
+
+notifie aux Parties contractantes à la présente Convention, aux autres
+signataires, aux Membres du Conseil qui ne sont pas Parties contractantes à
+la présente Convention et au Secrétaire général de l’Organisation des
+Nations Unies:
+– les signatures, ratifications, adhésions et acceptations d’Annexes visées à
+l’article 24 de la présente Convention;
+– les nouvelles Annexes que le Comité de gestion décide d’incorporer à la
+Convention;
+– la date à laquelle la présente Convention et chacune de ses Annexes entrent en vigueur conformément à l’article 26 de la présente Convention;
+– les notifications reçues conformément aux articles 24, 29, 30 et 32 de la
+présente Convention;
+– les dénonciations reçues conformément à l’article 31 de la présente
+Convention;
+– les amendements réputés acceptés conformément à l’article 32 de la présente Convention ainsi que la date de leur entrée en vigueur.
+
+3. Lorsqu’une divergence apparaît entre une Partie contractante et le dépositaire au
+sujet de l’accomplissement des fonctions de ce dernier, le dépositaire ou cette Partie
+doit porter la question à l’attention des autres Parties contractantes et des signataires
+ou, le cas échéant, au Conseil.
+
+11
+
+0.631.24
+
+Régime général
+
+Entrée en vigueur
+Art. 26
+1. La présente Convention entre en vigueur trois mois après que cinq des Membres
+ou des Unions douanières ou économiques mentionnés à l’article 24, paragraphes 1
+et 7, de la présente Convention ont signé la présente Convention sans réserve de ratification ou ont déposé leur instrument de ratification ou d’adhésion.
+2. A l’égard de toute Partie contractante qui signe la présente Convention sans réserve de ratification, qui la ratifie ou y adhère, après que cinq Membres ou Unions
+douanières ou économiques ont, soit signé la Convention sans réserve de ratification,
+soit déposé leur instrument de ratification ou d’adhésion, la présente Convention
+entre en vigueur trois mois après que ladite Partie contractante a signé sans réserve
+de ratification ou déposé son instrument de ratification ou d’adhésion.
+3. Toute Annexe à la présente Convention entre en vigueur trois mois après que
+cinq Membres ou Unions douanières ou économiques ont accepté ladite Annexe.
+4. A l’égard de toute Partie contractante qui accepte une Annexe après que cinq
+Membres ou Unions douanières ou économiques l’ont acceptée, ladite Annexe entre
+en vigueur trois mois après que cette Partie contractante a notifié son acceptation.
+Toutefois, aucune Annexe n’entre en vigueur à l’égard d’une Partie contractante
+avant que la Convention n’entre elle-même en vigueur à l’égard de cette Partie
+contractante.
+
+Disposition abrogatoire
+Art. 27
+A l’entrée en vigueur d’une Annexe à la présente Convention comportant une disposition abrogatoire, cette Annexe abrogera et remplacera les Conventions ou les dispositions des Conventions faisant l’objet de la disposition abrogatoire, dans les relations entre les Parties contractantes ayant accepté ladite Annexe et qui sont Parties
+contractantes auxdites Conventions.
+
+Convention et Annexes
+Art. 28
+1. Pour l’application de la présente Convention, les Annexes en vigueur à l’égard
+d’une Partie contractante font partie intégrante de la Convention; en ce qui concerne
+cette Partie contractante, toute référence à la Convention s’applique donc également
+à ces Annexes.
+2. Aux fins du vote au sein du Comité de gestion, chaque Annexe est considérée
+comme constituant une Convention distincte.
+
+12
+
+Admission temporaire
+
+0.631.24
+
+Réserves
+Art. 29
+1. Chaque Partie contractante qui accepte une Annexe est réputée accepter toutes les
+dispositions figurant dans cette Annexe, à moins qu’elle ne notifie au dépositaire, au
+moment de l’acceptation de ladite Annexe ou ultérieurement la ou les dispositions
+pour lesquelles elle formule des réserves, dans la mesure où cette possibilité est prévue dans l’Annexe en question, en indiquant les différences existant entre les dispositions de sa législation nationale et les dispositions en cause.
+2. Chaque Partie contractante examine, au moins tous les cinq ans, les dispositions
+au sujet desquelles elle a formulé des réserves, les compare aux dispositions de sa
+législation nationale et notifie au dépositaire les résultats de cet examen.
+3. Toute Partie contractante ayant formulé des réserves peut, à tout moment, les lever, en tout ou en partie, par notification au dépositaire en indiquant la date à laquelle ces réserves sont levées.
+
+Extension territoriale
+Art. 30
+1. Toute Partie contractante peut, soit au moment de la signature sans réserve de
+ratification, de la ratification ou de l’adhésion, soit ultérieurement, notifier au dépositaire que la présente Convention s’étend à l’ensemble ou à certains des territoires
+dont les relations internationales sont placées sous sa responsabilité. Cette notification prend effet trois mois après la date à laquelle le dépositaire la reçoit. Toutefois,
+la Convention ne peut devenir applicable aux territoires désignés dans la notification
+avant qu’elle ne soit entrée en vigueur à l’égard de la Partie contractante intéressée.
+2. Toute Partie contractante ayant, en application du paragraphe 1 du présent article,
+notifié que la présente Convention s’étend à un territoire dont les relations internationales sont placées sous sa responsabilité, peut notifier au dépositaire, dans les
+conditions prévues à l’article 31 de la présente Convention, que ce territoire cessera
+d’appliquer la Convention.
+
+Dénonciation
+Art. 31
+1. La présente Convention est conclue pour une durée illimitée. Toutefois, toute
+Partie contractante peut la dénoncer à tout moment après la date de son entrée en
+vigueur, telle qu’elle est fixée à l’article 26 de la présente Convention.
+2. La dénonciation est notifiée par un instrument écrit déposé auprès du dépositaire.
+3. La dénonciation prend effet six mois après la réception de l’instrument de dénonciation par le dépositaire.
+13
+
+0.631.24
+
+Régime général
+
+4. Les dispositions des paragraphes 2 et 3 du présent article sont également applicables en ce qui concerne les Annexes à la Convention, toute Partie contractante pouvant, à tout moment après la date de leur entrée en vigueur, telle qu’elle est fixée à
+l’article 26 de la présente Convention, retirer son acceptation d’une ou de plusieurs
+Annexes. La Partie contractante qui retire son acceptation de toutes les Annexes est
+réputée avoir dénoncé la Convention. En outre, une Partie contractante qui retire son
+acceptation de l’Annexe A, même si elle continue d’accepter les autres Annexes, est
+réputée avoir dénoncé la Convention.
+
+Procédure d’amendement
+Art. 32
+1. Le Comité de gestion, réuni dans les conditions prévues à l’article 22 de la présente Convention, peut recommander des amendements à la présente Convention et
+à ses Annexes.
+2. Le texte de tout amendement ainsi recommandé est communiqué par le dépositaire aux Parties contractantes à la présente Convention, aux autres signataires et aux
+Membres du Conseil qui ne sont pas Parties contractantes à la présente Convention.
+3. Toute recommandation d’amendement communiquée conformément au paragraphe précédent entre en vigueur à l’égard de toutes les Parties contractantes dans un
+délai de six mois à compter de l’expiration de la période de douze mois qui suit la
+date de la communication de la recommandation d’amendement, si aucune objection
+à ladite recommandation d’amendement n’a été notifiée au dépositaire par une Partie
+contractante pendant cette période.
+4. Si une objection à la recommandation d’amendement a été notifiée au dépositaire
+par une Partie contractante avant l’expiration de la période de douze mois visée au
+paragraphe 3 du présent article, l’amendement est réputé ne pas avoir été accepté et
+demeure sans effet.
+5. Aux fins de la notification d’une objection, chaque Annexe est considérée comme
+constituant une Convention distincte.
+
+Acceptation des amendements
+Art. 33
+1. Toute Partie contractante qui ratifie la présente Convention ou y adhère est réputée avoir accepté les amendements entrés en vigueur à la date du dépôt de son instrument de ratification ou d’adhésion.
+2. Toute Partie contractante qui accepte une Annexe est réputée, sauf si elle formule
+des réserves conformément aux dispositions de l’article 29 de la présente Convention, avoir accepté les amendements à cette Annexe entrés en vigueur à la date à laquelle elle notifie son acceptation au dépositaire.
+
+14
+
+Admission temporaire
+
+0.631.24
+
+Enregistrement et textes authentiques
+Art. 34
+Conformément à l’article 102 de la Charte des Nations Unies3, la présente Convention sera enregistrée auprès du Secrétariat des Nations Unies, à la requête du dépositaire.
+En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention.
+Fait à Istanbul, le vingt-six juin mil neuf cent quatre-vingt-dix en un seul exemplaire
+original en anglais et en français, les deux textes faisant également foi. Le dépositaire est invité à établir et à diffuser des traductions faisant autorité de la présente
+Convention en arabe, en chinois, en espagnol et en russe.
+(Suivent les signatures)
+
+3
+
+RS 0.120
+
+15
+
+0.631.24
+
+Régime général
+
+Annexe A
+
+Annexe relative aux titres d’admission temporaire
+(Carnets ATA, Carnets CPD)
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend par:
+(a) «titre d’admission temporaire»:
+le document douanier international valant déclaration en douane, permettant
+d’identifier les marchandises (y compris les moyens de transport), et comportant une garantie valable à l’échelon international en vue de couvrir les
+droits et taxes à l’importation;
+(b) «carnet ATA»
+le titre d’admission temporaire utilisé pour l’admission temporaire des marchandises, à l’exclusion des moyens de transport;
+(c) «carnet CPD»:
+le titre d’admission temporaire utilisé pour l’admission temporaire des
+moyens de transport;
+(d) «chaîne de garantie»:
+un système de garantie administré par une organisation internationale à laquelle sont affiliées des associations garantes;
+(e) «organisation internationale»:
+une organisation à laquelle sont affiliées des associations nationales habilitées à garantir et à émettre des titres d’admission temporaire;
+(f) «association garante»:
+une association agréée par les autorités douanières d’une Partie contractante
+pour assurer la garantie des sommes visées à l’article 8 de la présente Annexe dans le territoire de cette Partie contractante et affiliée à une chaîne de
+garantie;
+(g) «association émettrice»:
+une association agréée par les autorités douanières, pour émettre des titres
+d’admission temporaire et affiliée directement ou indirectement à une chaîne
+de garantie;
+(h) «association émettrice correspondante»:
+une association émettrice établie dans une autre Partie contractante et affiliée
+à la même chaîne de garantie;
+
+16
+
+Admission temporaire
+
+(i)
+
+0.631.24
+
+«transit douanier»:
+le régime douanier sous lequel sont placées les marchandises transportées
+sous contrôle douanier d’un bureau de douane à un autre.
+
+Chapitre Il
+Champ d’application
+Art. 2
+1. Chaque Partie contractante accepte, en lieu et place de ses documents douaniers
+nationaux et en garantie des sommes visées à l’article 8 de la présente Annexe et aux
+conditions de l’article 5 de la présente Convention, tout titre d’admission temporaire
+valable pour son territoire délivré et utilisé dans les conditions définies dans la présente Annexe pour les marchandises (y compris les moyens de transport), importées
+temporairement en application des autres Annexes à la présente Convention qu’elle
+aurait acceptées.
+2. Chaque Partie contractante peut également accepter tout titre d’admission temporaire, délivré et utilisé dans les mêmes conditions, pour les opérations d’admission
+temporaire effectuées en application de ses lois et règlements nationaux.
+3. Chaque Partie contractante peut accepter pour le transit douanier tout titre
+d’admission temporaire délivré et utilisé dans les mêmes conditions.
+4. Les marchandises (y compris les moyens de transport), devant faire l’objet d’une
+ouvraison ou d’une réparation ne peuvent être importées sous le couvert d’un titre
+d’admission temporaire.
+Art. 3
+1. Les titres d’admission temporaire seront conformes aux modèles qui figurent aux
+appendices à la présente Annexe, le carnet ATA à l’appendice I, le carnet CPD à
+l’appendice II.
+2. Les appendices à la présente Annexe sont considérés comme faisant partie intégrante de celle-ci.
+
+Chapitre III
+Garantie et émission des titres d’admission temporaire
+Art. 4
+1. Sous les conditions et garanties qu’elle déterminera, chaque Partie contractante
+pourra habiliter des associations garantes à se porter caution et à délivrer les titres
+d’admission temporaire, soit directement, soit par l’intermédiaire d’associations
+émettrices.
+
+17
+
+0.631.24
+
+Régime général
+
+2. Une association garante ne pourra être agréée par une Partie contractante que si
+sa garantie s’étend aux responsabilités encourues dans cette Partie contractante à
+l’occasion d’opérations sous le couvert de titres d’admission temporaire délivrés par
+des associations émettrices correspondantes.
+Art. 5
+1. Les associations émettrices ne peuvent délivrer de titres d’admission temporaire
+dont la durée de validité excède une année à compter du jour de leur délivrance.
+2. Toute modification aux indications portées sur le titre d’admission temporaire par
+l’association émettrice doit être dûment approuvée par cette association ou par
+l’association garante. Aucune modification ne sera permise après l’acceptation des
+titres par les autorités douanières du territoire d’admission temporaire sans
+l’assentiment de ces autorités.
+3. Aucune marchandise ne peut, après la délivrance du carnet ATA, être ajoutée à la
+liste des marchandises énumérées au verso de la couverture du carnet et, le cas
+échéant, aux feuilles supplémentaires y annexées (liste générale).
+Art. 6
+Sur le titre d’admission temporaire doivent figurer:
+– le nom de l’association émettrice;
+– le nom de la chaîne de garantie internationale;
+– les pays ou territoires douaniers dans lesquels le titre est valable; et
+– le nom des associations garantes desdits pays ou territoires douaniers.
+Art. 7
+Le délai fixé pour la réexportation des marchandises (y compris des moyens de
+transport), importées sous le couvert d’un titre d’admission temporaire ne peut en
+aucun cas excéder la durée de validité de ce titre.
+
+Chapitre IV
+Garantie
+Art. 8
+1. Chaque association garante garantit aux autorités douanières de la Partie
+contractante sur le territoire de laquelle elle a son siège, le paiement du montant des
+droits et taxes à l’importation et des autres sommes exigibles à l’exclusion de celles
+visées à l’article 4, paragraphe 4, de la présente Convention en cas de nonobservation des conditions fixées pour l’admission temporaire ou le transit douanier
+de marchandises, y compris des moyens de transport, introduites dans ce territoire
+sous couvert d’un titre d’admission temporaire délivré par une association émettrice
+correspondante. Elle est tenue, conjointement et solidairement avec les personnes
+redevables des sommes visées ci-dessus, au paiement de ces sommes.
+18
+
+Admission temporaire
+
+0.631.24
+
+2. Carnet ATA
+L’association garante n’est pas tenue au paiement d’une somme supérieure de plus
+de dix pour cent au montant des droits et taxes à l’importation.
+Carnet CPD
+L’association garante n’est pas tenue au paiement d’une somme supérieure au montant des droits et taxes à l’importation augmentée éventuellement des intérêts de retard.
+3. Lorsque les autorités douanières du territoire d’admission temporaire ont déchargé sans réserve un titre d’admission temporaire pour certaines marchandises (y
+compris les moyens de transport), elles ne peuvent plus réclamer à l’association garante, en ce qui concerne ces marchandises (y compris les moyens de transport), le
+paiement des sommes visées au paragraphe 1 du présent article. Cependant, une réclamation en garantie peut encore être faite à l’association garante s’il est constaté
+ultérieurement que la décharge a été obtenue irrégulièrement ou frauduleusement ou
+qu’il y a eu violation des conditions auxquelles l’admission temporaire ou le transit
+douanier étaient subordonnés.
+4. Carnet ATA
+Les autorités douanières ne peuvent exiger en aucun cas de l’association garante le
+paiement des sommes visées au paragraphe 1 du présent article si la réclamation n’a
+pas été faite à cette association dans le délai d’un an à compter de la date de péremption du carnet ATA.
+Carnet CPD
+Les autorités douanières ne peuvent exiger en aucun cas de l’association garante le
+paiement des sommes visées au paragraphe 1 du présent article si notification de la
+non-décharge du carnet CPD n’a pas été donnée à l’association garante dans un délai
+d’un an à compter de la date d’expiration de la validité du carnet. Les autorités
+douanières fourniront à l’association garante des renseignements sur le calcul des
+droits et taxes à l’importation dans un délai d’un an à partir de la notification de la
+non-décharge. La responsabilité de l’association garante au titre de ces sommes
+prendra fin si ces renseignements ne sont pas fournis dans un délai d’un an.
+
+Chapitre V
+Régularisation des titres d’admission temporaire
+Art. 9
+1. Carnet ATA
+a)
+
+Les associations garantes ont un délai de six mois à compter de la date à laquelle les autorités douanières réclament le paiement des sommes visées à
+l’article 8, paragraphe 1, de la présente Annexe pour fournir la preuve de la
+réexportation dans les conditions prévues par la présente Annexe ou de toute
+autre décharge régulière du carnet ATA.
+19
+
+0.631.24
+
+Régime général
+
+b)
+
+Si cette preuve n’est pas fournie dans le délai prescrit, l’association garante
+consigne immédiatement ces sommes ou les verse à titre provisoire. Cette
+consignation ou ce versement devient définitif à l’expiration d’un délai de
+trois mois à compter de la date de la consignation ou du versement. Pendant
+ce dernier délai, l’association garante peut encore, en vue de la restitution
+des sommes consignées ou versées, fournir les preuves prévues à l’alinéa a)
+du présent paragraphe.
+
+c)
+
+Pour les Parties contractantes dont les lois et règlements ne prévoient pas la
+consignation ou le versement provisoire des droits et taxes à l’importation,
+les paiements qui seraient faits dans les conditions prévues à l’alinéa b) du
+présent paragraphe sont considérés comme définitifs, mais leur montant est
+remboursé lorsque les preuves prévues à l’alinéa a) du présent paragraphe
+sont fournies dans un délai de trois mois à partir de la date du paiement.
+
+2. Carnet CPD
+a)
+
+Les associations garantes ont un délai d’un an à compter de la date de
+notification de la non-décharge des carnets CPD pour fournir la preuve de la
+réexportation des moyens de transport dans les conditions prévues par la
+présente Annexe ou de toute autre décharge régulière du carnet CPD. Néanmoins, cette période ne peut prendre effet qu’à partir de la date d’expiration
+des carnets CPD. Si les autorités douanières contestent la validité de la
+preuve fournie, elles doivent en informer l’association garante dans un délai
+ne dépassant pas un an.
+
+b)
+
+Si cette preuve n’est pas fournie dans les délais autorisés, l’association garante devra consigner ou verser à titre provisoire dans un délai maximal de
+trois mois les droits et taxes à l’importation à recouvrer. Cette consignation
+ou ce versement devient définitif à l’expiration d’un délai d’un an à compter
+de la date de la consignation ou du versement. Pendant ce dernier délai,
+l’association garante peut encore, en vue de la restitution des sommes consignées ou versées, fournir les preuves prévues à l’alinéa a) du présent paragraphe.
+
+c)
+
+Pour les Parties contractantes dont les lois et règlements ne prévoient pas la
+consignation ou le versement provisoire des droits et taxes à l’importation,
+les paiements qui seraient faits dans les conditions prévues à l’alinéa b) du
+présent paragraphe sont considérés comme définitifs, mais leur montant est
+remboursé lorsque les preuves prévues à l’alinéa a) du présent paragraphe
+sont fournies dans un délai d’un an à partir de la date du paiement.
+
+Art. 10
+1. La preuve de la réexportation de marchandises (y compris les moyens de transport), importées sous le couvert d’un titre d’admission temporaire est fournie par la
+souche de réexportation de ce titre dûment remplie et sur laquelle le cachet des autorités douanières du territoire d’admission temporaire a été apposé.
+
+20
+
+Admission temporaire
+
+0.631.24
+
+2. S’il n’a pas été certifié que la réexportation a eu lieu conformément au paragraphe 1 du présent article, les autorités douanières du territoire d’admission temporaire
+peuvent accepter comme preuve de la réexportation, même après péremption du titre
+d’admission temporaire:
+a)
+
+les mentions portées par les autorités douanières d’une autre Partie contractante sur les titres d’admission temporaire lors de l’importation ou de la réimportation ou un certificat desdites autorités basé sur les mentions portées
+sur un volet détaché du titre lors de l’importation ou de la réimportation sur
+leur territoire, à la condition que ces mentions se rapportent à une importation ou à une réimportation dont on peut établir qu’elle a bien eu lieu après
+la réexportation qu’elle est appelée à prouver;
+
+b)
+
+toute autre preuve établissant que les marchandises (y compris les moyens
+de transport) se trouvent hors de ce territoire.
+
+3. Au cas où les autorités douanières d’une Partie contractante dispensent de la réexportation certaines marchandises (y compris les moyens de transport), admises sur
+leur territoire sous le couvert d’un titre d’admission temporaire, l’association garante
+n’est déchargée de ses obligations que lorsque ces autorités ont certifié sur le titre
+lui-même que la situation de ces marchandises (y compris des moyens de transport)
+a été régularisée.
+Art. 11
+Dans les cas visés à l’article 10, paragraphe 2, de la présente Annexe, les autorités
+douanières se réservent le droit de percevoir une taxe de régularisation.
+
+Chapitre VI
+Dispositions diverses
+Art. 12
+Les visas des titres d’admission temporaire utilisés dans les conditions prévues par la
+présente Annexe ne donnent pas lieu au paiement d’une rémunération pour les services des douanes lorsqu’il est procédé à cette opération dans les bureaux de douane et
+pendant les heures normales d’ouverture.
+Art. 13
+En cas de destruction, de perte ou de vol d’un titre d’admission temporaire se rapportant à des marchandises (y compris les moyens de transport), qui se trouvent dans
+le territoire d’une des Parties contractantes, les autorités douanières de cette Partie
+contractante acceptent, à la demande de l’association émettrice et sous réserve des
+conditions que ces autorités imposeraient, un titre de remplacement dont la validité
+expire à la même date que celle du titre remplacé.
+
+21
+
+0.631.24
+
+Régime général
+
+Art. 14
+1. Lorsqu’il est prévu que l’opération d’admission temporaire dépasse le délai de
+validité d’un titre d’admission temporaire, le titulaire dudit titre n’étant pas en mesure de réexporter les marchandises (y compris les moyens de transport), dans ce
+délai, l’association émettrice de ce titre peut délivrer un titre de remplacement. Ce
+dernier sera soumis au contrôle des autorités douanières des Parties contractantes
+concernées. Lors de l’acceptation du titre de remplacement, les autorités douanières
+concernées procèdent à la décharge du titre remplacé.
+2. La validité des carnets CPD ne peut être prolongée qu’une seule fois pour une
+période n’excédant pas un an. Après ce délai, un nouveau carnet doit être émis en
+remplacement du précédent et accepté par les autorités douanières.
+Art. 15
+Lorsque l’article 7, paragraphe 3, de la présente Convention est d’application, les
+autorités douanières notifient autant que possible à l’association garante les saisies
+pratiquées par elles ou à leur requête sur des marchandises (y compris les moyens de
+transport) placées sous le couvert d’un titre d’admission temporaire garanti par cette
+association et l’avisent des mesures qu’elles entendent adopter.
+Art. 16
+En cas de fraude, de contravention ou d’abus, les Parties contractantes ont le droit,
+nonobstant les dispositions de la présente Annexe, d’intenter des poursuites contre
+les personnes utilisant un titre d’admission temporaire pour recouvrer les droits et
+taxes à l’importation et les autres sommes exigibles, ainsi que pour requérir les pénalités dont ces personnes seraient passibles. Dans ce cas, les associations doivent
+prêter leur concours aux autorités douanières.
+Art. 17
+Sont admis au bénéfice de la franchise des droits et taxes à l’importation et ne sont
+soumis à aucune prohibition ou restriction d’importation, les titres d’admission temporaire ou parties de ces titres délivrés ou destinés à être délivrés dans le territoire
+d’importation desdits titres et qui sont expédiés aux associations émettrices par une
+association garante, par une organisation internationale ou par les autorités douanières d’une Partie contractante. Des facilités analogues sont accordées à l’exportation.
+Art. 18
+1. Les Parties contractantes peuvent formuler une réserve, dans les conditions prévues à l’article 29 de la présente Convention, en ce qui concerne l’acceptation des
+carnets ATA pour le trafic postal.
+2. Aucune autre réserve à la présente Annexe n’est admise.
+
+22
+
+Admission temporaire
+
+0.631.24
+
+Art. 19
+1. A son entrée en vigueur, la présente Annexe, conformément aux dispositions de
+l’article 27 de la présente Convention, abrogera et remplacera la Convention douanière sur le carnet ATA pour l’admission temporaire de marchandises, Bruxelles,
+6 décembre 19614, dans les relations entre les Parties contractantes ayant accepté
+ladite Annexe et qui sont Parties contractantes à ladite Convention.
+2. Nonobstant les dispositions du paragraphe 1 du présent article, les carnets ATA
+ayant été délivrés en application de la Convention douanière sur le carnet ATA pour
+l’admission temporaire de marchandises, 1961, avant l’entrée en vigueur de la présente Annexe, seront acceptés jusqu’à l’accomplissement des opérations pour lesquelles ils ont été délivrés.
+
+4
+
+RS 0.631.244.57
+
+23
+
+0.631.24
+
+Régime général
+
+Appendice I à l’Annexe A
+
+Modèle de carnet ATA5
+Le carnet ATA est imprimé en français ou en anglais et, au besoin, dans une
+deuxième langue.
+Les dimensions du carnet ATA sont 396 × 210 mm et celles des volets 297 × 210
+mm.
+
+5
+
+24
+
+Le modèle de carnet A.T.A n'est plus publié au RO. Il peut être consulté auprès de la
+Direction générale des douanes, section Franchises douanières et transits, 3003 Berne
+(voir RO 2003 3987).
+
+Admission temporaire
+
+0.631.24
+Appendice II à l’Annexe A
+
+Modèle de carnet CPD6
+Toutes les mentions imprimées du carnet CPD sont rédigées en français et en anglais.
+Les dimensions du carnet CPD sont de 21 × 29,7 cm.
+L’association émettrice doit faire figurer son nom sur chacun des volets et faire suivre ce nom des initiales de la chaîne de garantie à laquelle elle est affiliée.
+
+6
+
+Le modèle du carnet CPD, publié au RO 1995 4726 ss., n'est plus reproduit dans le
+présent recueil.
+
+25
+
+0.631.24
+
+Régime général
+
+Annexe B.1.
+
+Annexe relative aux marchandises destinées à être présentées
+ou utilisées à une exposition, une foire, un congrès
+ou une manifestation similaire
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend par «manifestation»:
+1.
+
+les expositions, foires, salons et manifestations similaires du commerce, de
+l’industrie, de l’agriculture et de l’artisanat;
+
+2.
+
+les expositions ou manifestations organisées principalement dans un but philanthropique;
+
+3.
+
+les expositions ou manifestations organisées principalement dans un but
+scientifique, technique, artisanal, artistique, éducatif ou culturel, sportif, religieux ou cultuel, pour promouvoir le tourisme ou encore en vue d’aider les
+peuples à mieux se comprendre;
+
+4.
+
+les réunions de représentants d’organisations ou de groupements internationaux; ou
+
+5.
+
+les cérémonies et les manifestations de caractère officiel ou commémoratif;
+
+à l’exception des expositions organisées à titre privé dans des magasins ou locaux
+commerciaux en vue de la vente de marchandises étrangères.
+
+Chapitre II
+Champ d’application
+Art. 2
+1. Bénéficient de l’admission temporaire conformément à l’article 2 de la présente
+Convention:
+
+7
+
+26
+
+a)
+
+les marchandises destinées à être exposées ou à faire l’objet d’une
+démonstration à une manifestation, y compris le matériel dont il est question
+dans les Annexes de l’Accord pour l’importation d’objets de caractère éducatif, scientifique ou culturel, UNESCO, New York, 22 novembre 19507, et
+de son Protocole, Nairobi, 26 novembre 1976;
+
+b)
+
+les marchandises destinées à être utilisées pour les besoins de la présentation
+des produits étrangers à une manifestation, telles que:
+
+RS 0.631.145.141
+
+Admission temporaire
+
+0.631.24
+
+1°) les marchandises nécessaires pour la démonstration des machines ou
+appareils étrangers exposés;
+2°) le matériel de construction et de décoration, y compris l’équipement
+électrique, pour les stands provisoires d’exposants étrangers;
+3°) le matériel publicitaire et de démonstration destiné manifestement à être
+utilisé à titre de publicité pour les marchandises étrangères exposées, tel
+que les enregistrements sonores et vidéo, films et diapositives ainsi que
+l’appareillage nécessaire à leur utilisation;
+c)
+
+le matériel, y compris les installations d’interprétation, les appareils d’enregistrement du son et d’enregistrement vidéo ainsi que les films à caractère
+éducatif, scientifique ou culturel, destiné à être utilisé aux réunions, conférences et congrès internationaux.
+
+2. Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
+a)
+
+le nombre ou la quantité de chaque article importé doit être raisonnable
+compte tenu de sa destination;
+
+b)
+
+les conditions posées par la présente Convention doivent être remplies à la
+satisfaction des autorités douanières du territoire d’admission temporaire.
+
+Chapitre III
+Dispositions diverses
+Art. 3
+Aussi longtemps qu’elles bénéficient des facilités prévues par la présente Convention et sauf si la législation nationale du territoire d’admission temporaire le permet,
+les marchandises placées en admission temporaire ne peuvent pas être:
+a)
+
+prêtées, louées ou utilisées moyennant rétribution; ou
+
+b)
+
+transportées hors du lieu de la manifestation.
+
+Art. 4
+1. Le délai de réexportation des marchandises importées pour être présentées ou
+utilisées à une exposition, une foire, un congrès ou une manifestation similaire est de
+six mois au moins à compter de la date d’admission temporaire.
+2. Nonobstant les dispositions du paragraphe 1 du présent article, les autorités
+douanières autorisent les intéressés à laisser dans le territoire d’admission temporaire
+les marchandises destinées à être présentées ou utilisées à une manifestation ultérieure, à condition qu’ils se conforment aux dispositions des lois et règlements de ce
+territoire et que les marchandises soient réexportées dans un délai d’un an à partir de
+la date de leur admission temporaire.
+
+27
+
+0.631.24
+
+Régime général
+
+Art. 5
+1. En application des dispositions de l’article 13 de la présente Convention, la mise
+à la consommation est accordée en franchise des droits et taxes à l’importation et
+sans application des prohibitions ou restrictions à l’importation, aux marchandises
+suivantes:
+
+28
+
+a)
+
+petits échantillons représentatifs des marchandises étrangères exposées à une
+manifestation, y compris les échantillons de produits alimentaires et de boissons, importés comme tels ou obtenus à la manifestation à partir de marchandises importées en vrac, pourvu:
+1°) qu’il s’agisse de produits étrangers fournis gratuitement et qui servent
+uniquement à des distributions gratuites au public à la manifestation
+pour être utilisés ou consommés par les personnes à qui ils auront été
+distribués,
+2°) que ces produits soient identifiables comme étant des échantillons à caractère publicitaire ne présentant qu’une faible valeur unitaire;
+3°) qu’ils ne se prêtent pas à la commercialisation et qu’ils soient, le cas
+échéant, conditionnés en quantités nettement plus petites que celles
+contenues dans le plus petit emballage vendu au détail,
+4°) que les échantillons de produits alimentaires et de boissons qui ne sont
+pas distribués dans des emballages conformément au 3°) ci-dessus,
+soient consommés à la manifestation, et
+5°) que, de l’avis des autorités douanières du territoire d’admission temporaire, la valeur globale et la quantité des marchandises soient raisonnables, eu égard à la nature de la manifestation, au nombre de visiteurs et
+à l’importance de la participation de l’exposant à la manifestation;
+
+b)
+
+marchandises importées uniquement en vue de leur démonstration ou pour la
+démonstration de machines et appareils étrangers présentés à la manifestation et qui sont consommées ou détruites au cours de ces démonstrations,
+pourvu que, de l’avis des autorités douanières du territoire d’admission temporaire, la valeur globale et la quantité des marchandises soient raisonnables,
+eu égard à la nature de la manifestation, au nombre de visiteurs et à
+l’importance de la participation de l’exposant à la manifestation;
+
+c)
+
+produits de faible valeur utilisés pour la construction, l’aménagement et la
+décoration des stands provisoires des étrangers exposant à la manifestation
+(peintures, vernis, papiers de tenture, etc.) détruits du fait de leur utilisation;
+
+d)
+
+imprimés, catalogues, prospectus, prix-courants, affiches publicitaires,
+calendriers (illustrés ou non) et photographies non encadrées, destinés manifestement à être utilisés à titre de publicité pour les marchandises, pourvu:
+1°) qu’il s’agisse de produits étrangers fournis gratuitement et qui servent
+uniquement à des distributions gratuites au public sur le lieu de la manifestation, et
+
+Admission temporaire
+
+0.631.24
+
+2°) que, de l’avis des autorités douanières du territoire d’admission temporaire, la valeur globale et la quantité des marchandises soient raisonnables, eu égard à la nature de la manifestation, au nombre de visiteurs et
+à l’importance de la participation de l’exposant à la manifestation;
+e)
+
+dossiers, archives, formules et autres documents destinés à être utilisés
+comme tels au cours ou à l’occasion de réunions, conférences ou congrès
+internationaux.
+
+2. Les dispositions du paragraphe 1 du présent article ne sont pas applicables aux
+boissons alcooliques, aux tabacs et aux combustibles.
+Art. 6
+1. A l’importation comme à la réexportation, la vérification et le dédouanement des
+marchandises qui vont être ou qui ont été présentées ou utilisées à une manifestation
+sont effectués, dans tous les cas où cela est possible et opportun, sur les lieux de
+cette manifestation.
+2. Chaque Partie contractante s’efforcera, dans tous les cas où elle l’estimera utile,
+compte tenu de l’importance de la manifestation, d’ouvrir, pour une durée raisonnable, un bureau de douane sur les lieux de la manifestation organisée sur son territoire.
+Art. 7
+Les produits accessoirement obtenus au cours de la manifestation à partir de marchandises importées temporairement, à l’occasion de la démonstration de machines
+ou d’appareils exposés, sont soumis aux dispositions de la présente Convention.
+Art. 8
+Chaque Partie contractante a le droit de formuler une réserve, dans les conditions
+prévues à l’article 29 de la présente Convention, à l’égard des dispositions de
+l’article 5, paragraphe 1, alinéa a), de la présente Annexe.
+Art. 9
+A son entrée en vigueur, la présente Annexe, abrogera et remplacera conformément
+à l’article 27 de la présente Convention, la Convention douanière relative aux facilités accordées pour l’importation des marchandises destinées à être présentées ou
+utilisées à une exposition, une foire, un congrès ou une manifestation similaire,
+Bruxelles, 8 juin 19618, dans les relations entre les Parties contractantes ayant accepté la présente Annexe et qui sont Parties contractantes à ladite Convention.
+
+8
+
+RS 0.631.244.56
+
+29
+
+0.631.24
+
+Régime général
+
+Annexe B.2.
+
+Annexe relative au matériel professionnel
+Chapitre I
+Définition
+Art. 1
+Pour l’application de la présente Annexe, on entend par «matériel professionnel»:
+1.
+
+le matériel de presse, de radiodiffusion et de télévision, nécessaire aux représentants de la presse, de la radiodiffusion ou de la télévision qui se rendent
+dans le territoire d’un autre pays en vue de réaliser des reportages, des enregistrements ou des émissions dans le cadre de programmes déterminés. Une
+liste illustrative de ce matériel figure en appendice I à la présente Annexe;
+
+2.
+
+le matériel cinématographique nécessaire à une personne qui se rend dans le
+territoire d’un autre pays en vue de réaliser un ou plusieurs films déterminés.
+Une liste illustrative de ce matériel figure en appendice II à la présente Annexe;
+
+3.
+
+tout autre matériel nécessaire à l’exercice du métier ou de la profession
+d’une personne qui se rend dans le territoire d’un autre pays pour y accomplir un travail déterminé. Est exclu le matériel devant être utilisé pour la fabrication industrielle, le conditionnement de marchandises ou, à moins qu’il
+ne s’agisse d’outillage à main, pour l’exploitation de ressources naturelles,
+pour la construction, la réparation ou l’entretien d’immeubles, pour
+l’exécution de travaux de terrassement ou de travaux similaires. Une liste
+illustrative de ce matériel figure en appendice III à la présente Annexe;
+
+4.
+
+les appareils auxiliaires du matériel visé aux points 1, 2 et 3 du présent article et les accessoires qui s’y rapportent.
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire conformément à l’article 2 de la présente
+Convention:
+
+30
+
+a)
+
+le matériel professionnel;
+
+b)
+
+les pièces détachées importées en vue de la réparation d’un matériel professionnel placé en admission temporaire en vertu du point a) du présent article.
+
+Admission temporaire
+
+0.631.24
+
+Chapitre III
+Dispositions diverses
+Art. 3
+1. Pour pouvoir bénéficier des facilités accordées par la présente Annexe, le matériel professionnel doit;
+a)
+
+appartenir à une personne établie ou résidant en dehors du territoire
+d’admission temporaire;
+
+b)
+
+être importé par une personne établie ou résidant en dehors du territoire
+d’admission temporaire;
+
+c)
+
+être utilisé exclusivement par la personne qui se rend dans le territoire
+d’admission temporaire ou sous sa propre direction.
+
+2. Le paragraphe 1 c) du présent article n’est pas applicable au matériel importé en
+vue de la réalisation d’un film, d’un programme de télévision ou d’une œuvre audiovisuelle, en exécution d’un contrat de co-production auquel une personne établie
+dans le territoire d’admission temporaire serait partie, et qui est approuvé par les
+autorités compétentes de ce territoire dans le cadre d’un accord intergouvernemental
+de co-production.
+3. Le matériel cinématographique, de presse, de radiodiffusion et de télévision ne
+doit pas faire l’objet d’un contrat de location ou d’un contrat similaire auquel une
+personne établie dans le territoire d’admission temporaire serait partie, étant entendu
+que cette condition n’est pas applicable en cas de réalisation de programmes communs de radiodiffusion ou de télévision.
+Art. 4
+1. L’admission temporaire des matériels de production et de reportages radiodiffusés ou télévisés et des véhicules spécialement adaptés pour être utilisés aux fins de
+reportages radiodiffusés ou télévisés et leurs équipements, importés par des organismes publics ou privés agréés à cette fin par les autorités douanières du territoire
+d’admission temporaire est accordée sans qu’il soit exigé de document douanier et
+sans constitution de garantie.
+2. Les autorités douanières peuvent exiger la présentation d’une liste ou d’un inventaire détaillé du matériel visé au paragraphe 1 du présent article, accompagné
+d’un engagement écrit de réexportation.
+Art. 5
+Le délai de réexportation du matériel professionnel est de douze mois au moins à
+compter de la date d’admission temporaire. Toutefois, pour les véhicules, le délai de
+réexportation peut être fixé compte tenu du motif et de la durée prévisible du séjour
+dans le territoire d’admission temporaire.
+
+31
+
+0.631.24
+
+Régime général
+
+Art. 6
+Chaque Partie contractante a le droit de refuser ou de retirer le bénéfice de
+l’admission temporaire aux véhicules mentionnés dans les appendices I à III de la
+présente Annexe, qui, même à titre occasionnel, embarquent des personnes moyennant paiement ou chargent des marchandises sur son territoire pour les débarquer ou
+les décharger dans un lieu situé sur le même territoire.
+Art. 7
+Les appendices à la présente Annexe font partie intégrante de celle-ci.
+Art. 8
+A son entrée en vigueur, la présente Annexe abrogera et remplacera conformément à
+l’article 27 de la présente Convention, la Convention douanière relative à l’importation temporaire de matériel professionnel, Bruxelles, 8 juin 19619, dans les relations entre les Parties contractantes ayant accepté la présente Annexe et qui sont
+Parties contractantes à ladite Convention.
+
+9
+
+32
+
+RS 0.631.244.54
+
+Admission temporaire
+
+0.631.24
+Appendice I
+
+Matériel de presse, de radiodiffusion et de télévision
+Liste illustrative
+A. Matériel de presse, tel que:
+– ordinateurs personnels;
+– télécopieurs;
+– machines à écrire;
+– caméras de tous types (film et électronique);
+– appareils de transmission, d’enregistrement ou de reproduction du son ou des images (magnétophones, magnétoscopes, lecteurs vidéo, microphones, tables de
+mixage, enceintes acoustiques);
+– supports de son ou d’images, vierges ou enregistrés;
+– instruments et appareils de mesure et de contrôle technique (oscillographes, systèmes de contrôle des magnétophones et magnétoscopes, multimètres, coffres à outils et sacoches, vecteurscopes, générateurs de signaux vidéo, etc.);
+– matériel d’éclairage (projecteurs, transformateurs, pieds);
+– accessoires (cassettes, photomètres, objectifs, pieds, accumulateurs, courroies de
+transmission, chargeurs de batterie, moniteurs).
+B. Matériel de radiodiffusion, tel que:
+– matériel de télécommunication tel qu’émetteurs-récepteurs ou émetteurs de diffusion, terminaux raccordables sur réseau ou sur câble, liaisons satellites;
+– équipements de production audiofréquence (appareil de prise de son, d’enregistrement et de reproduction);
+– instruments et appareils de mesure et de contrôle technique (oscillographes, systèmes de contrôle des magnétophones et magnétoscopes, multimètres, coffres à outils et sacoches, vecteurscopes, générateurs de signaux vidéo, etc.);
+– accessoires (horloges, chronomètres, boussoles, microphones, tables de mixage,
+bandes magnétiques pour le son, groupes électrogènes, transformateurs, piles et
+accumulateurs, chargeurs de batterie, appareils de chauffage, de climatisation et
+de ventilation, etc.);
+– supports de son, vierges ou enregistrés.
+C. Matériel de télévision, tel que:
+– appareils de prise de vues de télévision;
+– télécinéma;
+– instruments et appareils de mesure et de contrôle technique;
+– appareils de transmission et de retransmission;
+– appareils de communication;
+– appareils d’enregistrement ou de reproduction du son ou des images (magnétophones, magnétoscopes, lecteurs vidéo, microphones, tables de mixage, enceintes
+acoustiques);
+33
+
+0.631.24
+
+Régime général
+
+– matériel d’éclairage (projecteurs, transformateurs, pieds);
+– matériel de montage;
+– accessoires (horlogers, chronomètres, boussoles, objectifs, photomètres, pieds,
+chargeurs de batterie, cassettes, groupes électrogènes, transformateurs, batteries et
+accumulateurs, appareils de chauffage, de climatisation et ventilation, etc.);
+– supports de son ou d’images, vierges ou enregistrés (génériques, signaux d’appel
+de station, raccords musicaux, etc.);
+– «film rushes»;
+– instruments de musique, costumes, décors et autres accessoires de théâtre, estrades, produits de maquillage, sèche-cheveux.
+D. Véhicules conçus ou spécialement adaptés pour être utilisés aux fins ci-dessus,
+tels que véhicules pour:
+– la transmission TV;
+– les accessoires TV;
+– l’enregistrement de signaux vidéo;
+– l’enregistrement et la reproduction du son;
+– les effets de ralenti;
+– l’éclairage.
+
+34
+
+Admission temporaire
+
+0.631.24
+Appendice II
+
+Matériel cinématographique
+Liste illustrative
+A. Matériel, tel que:
+– caméras de tous types (film et électronique);
+– instruments et appareils de mesure et de contrôle technique (oscillographes, systèmes de contrôle des magnétophones, multimètres, coffres à outils et sacoches,
+vecteurscopes, générateurs de signaux vidéo, etc.);
+– travellings et grues;
+– matériel d’éclairage (projecteurs, transformateurs, pieds);
+– matériel de montage;
+– appareil d’enregistrement ou de reproduction du son ou des images (magnétophones, magnétoscopes, lecteurs vidéo, microphones, tables de mixage, enceintes
+acoustiques);
+– supports de son ou d’images vierges ou enregistrés (génériques, signaux d’appel
+de station, raccords musicaux, etc.);
+– «film rushes»;
+– accessoires (horloges, chronomètres, boussoles, microphones, tables de mixage,
+bandes magnétiques, groupes électrogènes, transformateurs, batteries et accumulateurs, chargeurs de batterie, appareils de chauffage, de climatisation et de ventilation, etc.);
+– instruments de musique, costumes, décors et autres accessoires de théâtre, estrades, produits de maquillage, sèche-cheveux.
+B. Véhicules conçus ou spécialement adaptés pour être utilisés aux fins ci-dessus.
+
+35
+
+0.631.24
+
+Régime général
+
+Appendice III
+
+Autre matériel
+Liste illustrative
+A. Matériel pour le montage, l’essai, la mise en marche, le contrôle, la vérification,
+l’entretien ou la réparation de machines, d’installations, de matériel de transport,
+etc., tel que:
+– outils;
+– matériel et appareils de mesure, de vérification ou de contrôle (de température, de
+pression, de distance, de hauteur, de surface, de vitesse, etc.), y compris les appareils électriques (voltmètres, ampèremètres, câbles de mesure, comparateurs,
+transformateurs, enregistreurs, etc.) et les gabarits;
+– appareils et matériel pour photographier les machines et les installations pendant
+et après leur montage;
+– appareils pour le contrôle technique des navires.
+B. Matériel nécessaire aux hommes d’affaires, aux experts en organisation scientifique ou technique du travail, en productivité, en comptabilité et aux personnes exerçant des professions similaires, tel que:
+– ordinateurs personnels;
+– machines à écrire;
+– appareils de transmission, d’enregistrement ou de reproduction du son ou de
+l’image;
+– instruments et appareils de calcul.
+C. Matériel nécessaire aux experts chargés de relevés topographiques ou de travaux
+de prospection géophysique, tel que:
+– instruments et appareils de mesure;
+– matériel de forage;
+– appareils de transmission et de communication.
+D. Matériel nécessaire aux experts chargés de combattre la pollution.
+E. Instruments et appareils nécessaires aux médecins, chirurgiens, vétérinaires, sages-femmes et aux personnes exerçant des professions similaires.
+F. Matériel nécessaire aux experts en archéologie, paléontologie, géographie, zoologie, etc.
+G. Matériel nécessaire aux artistes, aux troupes de théâtre et aux orchestres, tel que
+tous les objets utilisés pour la représentation, instruments de musique, décors et
+costumes, etc.
+36
+
+Admission temporaire
+
+0.631.24
+
+H. Matériel nécessaire aux conférenciers pour illustrer leur exposé.
+I. Matériel nécessaire lors des voyages effectués pour prendre des photos (appareils
+de photographie de tous les types, cassettes, posemètres, objectifs, pieds, accumulateurs, courroies de transmission, chargeurs de batteries, moniteurs, matériel d’éclairage, articles de mode et accessoires pour mannequins, etc.).
+J. Véhicules conçus ou spécialement adaptés pour être utilisés aux fins ci-dessus,
+tels que postes de contrôle ambulants, voitures-ateliers, véhicules-laboratoires, etc.
+
+37
+
+0.631.24
+
+Régime général
+
+Annexe B.3.
+
+Annexe relative aux conteneurs, palettes, emballages,
+échantillons et autres marchandises importées
+dans le cadre d’une opération commerciale
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend par:
+a)
+
+«marchandises importées dans le cadre d’une opération commerciale»:
+les conteneurs, les palettes, les emballages, les échantillons, les films publicitaires, ainsi que les marchandises de toute nature importées dans le cadre
+d’une opération commerciale, sans que leur importation constitue en soi une
+opération commerciale;
+
+b)
+
+«emballage»:
+tous les articles et matériaux servant, ou destinés à servir, dans l’état où ils
+sont importés, à emballer, protéger, arrimer ou séparer des marchandises, à
+l’exclusion des matériaux (paille, papier, fibres de verre, copeaux, etc.) importés en vrac. Sont exclus également les conteneurs et les palettes tels qu’ils
+sont définis respectivement aux points c) et d) du présent article;
+
+c)
+
+«conteneur»:
+un engin de transport (cadre, citerne amovible ou autre engin analogue):
+1°) constituant un compartiment, totalement ou partiellement clos, destiné à
+contenir des marchandises,
+2°) ayant un caractère permanent et étant de ce fait suffisamment résistant
+pour permettre son usage répété,
+3°) spécialement conçu pour faciliter le transport de marchandises, sans
+rupture de charge, par un ou plusieurs modes de transport,
+4°) conçu de manière à être aisément manipulé, notamment lors de son
+transbordement d’un mode de transport à un autre,
+5°) conçu de façon à être facile à remplir et à vider, et
+6°) d’un volume intérieur d’au moins un mètre cube.
+Le terme «conteneur» comprend les accessoires et équipements du conteneur
+selon sa catégorie, à condition qu’ils soient transportés avec le conteneur. Le
+terme «conteneur» ne comprend pas les véhicules, les accessoires ou pièces
+détachées des véhicules, les emballages ni les palettes. Les «carrosseries
+amovibles» sont assimilées aux conteneurs;
+
+38
+
+Admission temporaire
+
+0.631.24
+
+d)
+
+«palette»:
+un dispositif sur le plancher duquel peut être groupée une certaine quantité
+de marchandises afin de constituer une unité de charge en vue de son transport ou en vue de sa manutention ou de son gerbage à l’aide d’appareils mécaniques. Ce dispositif est constitué soit par deux planchers reliés entre eux
+par des entretoises, soit par un plancher reposant sur des pieds; sa hauteur
+totale est aussi réduite que possible tout en permettant la manutention par
+chariots élévateurs à fourche ou transpalettes; il peut être muni ou non d’une
+superstructure;
+
+e)
+
+«échantillon»:
+les articles qui sont représentatifs d’une catégorie déterminée de marchandises déjà produites ou qui sont des modèles de marchandises dont la fabrication est envisagée, à l’exclusion des articles identiques introduits par la
+même personne ou expédiés au même destinataire en quantités telles que,
+pris dans leur ensemble, ils ne constituent plus des échantillons selon les
+usages normaux du commerce;
+
+f)
+
+«film publicitaire»:
+les supports d’image enregistrés, avec ou sans sonorisation, reproduisant essentiellement des images montrant la nature ou le fonctionnement de produits ou matériels mis en vente ou en location par une personne établie ou
+résidant en dehors du territoire d’admission temporaire, pourvu qu’ils soient
+de nature à être présentés à des clients éventuels et non dans des salles publiques, et soient importés dans un colis ne contenant pas plus d’une copie
+de chaque film et ne faisant pas partie d’un envoi de films plus important;
+
+g)
+
+«trafic interne»:
+le transport des marchandises chargées à l’intérieur du territoire douanier
+d’une Partie contractante pour être déchargées à l’intérieur du territoire
+douanier de la même Partie contractante.
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire conformément à l’article 2 de la présente
+Convention, les marchandises suivantes importées dans le cadre d’une opération
+commerciale:
+a)
+
+les emballages qui sont soit importés pleins pour être réexportés vides ou
+pleins, soit vides pour être réexportés pleins;
+
+b)
+
+les conteneurs chargés ou non de marchandises ainsi que les accessoires et
+équipements de conteneurs admis temporairement qui sont soit importés
+avec un conteneur pour être réexportés isolément ou avec un autre conteneur, soit isolément pour être réexportés avec un conteneur;
+
+39
+
+0.631.24
+
+Régime général
+
+c)
+
+les pièces détachées importées en vue de la réparation des conteneurs placés
+en admission temporaire en vertu du point b) du présent article;
+
+d)
+
+les palettes;
+
+e)
+
+les échantillons;
+
+f)
+
+les films publicitaires;
+
+g)
+
+toute autre marchandise importée à l’une des fins énoncées à l’appendice I
+de la présente Annexe dans le cadre d’une opération commerciale mais dont
+l’importation ne constitue pas en soi une opération commerciale.
+
+Art. 3
+Les dispositions de la présente Annexe n’affectent en rien les législations douanières
+des Parties contractantes applicables lors de l’importation des marchandises transportées dans des conteneurs ou emballages, ou sur des palettes.
+Art. 4
+1. Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
+
+40
+
+a)
+
+les emballages doivent être réexportés uniquement par le bénéficiaire de
+l’admission temporaire. Ils ne peuvent, même occasionnellement, être utilisés en trafic interne;
+
+b)
+
+les conteneurs doivent être revêtus de marques dans les conditions définies à
+l’appendice II de la présente Annexe. Ils peuvent être utilisés en trafic interne mais, dans ce cas, chaque Partie contractante a la faculté d’imposer les
+conditions ci-après:
+– le trajet amènera le conteneur en empruntant un itinéraire raisonnablement direct au lieu ou plus près du lieu où des marchandises à exporter
+doivent être chargées ou à partir duquel le conteneur doit être réexporté à
+vide;
+– le conteneur ne sera utilisé qu’une seule fois en trafic interne avant sa
+réexportation;
+
+c)
+
+les palettes ou un nombre égal de palettes de même type et de valeur
+sensiblement égale doivent avoir été exportées préalablement ou être exportées ou réexportées ultérieurement;
+
+d)
+
+les échantillons et les films publicitaires doivent appartenir à une personne
+établie ou résidant en dehors du territoire d’admission temporaire et être importés dans le seul but d’être présentés ou de faire l’objet d’une démonstration dans le territoire d’admission temporaire en vue de rechercher des commandes de marchandises qui seront importées dans ce même territoire. Ils ne
+doivent être vendus, ni affectés à leur usage normal sauf pour les besoins de
+la démonstration, ni utilisés de quelque manière que ce soit en location ou
+contre rémunération pendant leur séjour dans le territoire d’admission temporaire;
+
+Admission temporaire
+
+e)
+
+0.631.24
+
+l’utilisation des marchandises visées aux points 1 et 2 de l’appendice I de la
+présente Annexe ne doit pas constituer une activité lucrative.
+
+2. Chaque Partie contractante a le droit de ne pas accorder l’admission temporaire
+aux conteneurs, aux palettes ou aux emballages qui ont fait l’objet d’un achat, d’une
+location-vente, d’un louage ou d’un contrat similaire, conclu par une personne établie ou résidant sur son territoire.
+Art. 5
+1. L’admission temporaire des conteneurs, palettes et emballages est accordée sans
+qu’il soit exigé de document douanier et sans constitution de garantie.
+2. En lieu et place d’un document douanier et d’une garantie pour les conteneurs, le
+bénéficiaire de l’admission temporaire peut être tenu de s’engager par écrit:
+1°) à fournir aux autorités douanières, sur leur demande, les renseignements détaillés relatifs aux mouvements de chaque conteneur placé en admission
+temporaire, y compris les dates et les lieux d’entrée dans le territoire
+d’admission temporaire et de sortie dudit territoire, ou une liste des conteneurs accompagnée d’un engagement de réexportation,
+2°) à acquitter les droits et taxes à l’importation qui pourraient être exigés au cas
+où les conditions régissant l’admission temporaire ne seraient pas remplies.
+3. En lieu et place d’un document douanier et d’une garantie pour les palettes et les
+emballages, le bénéficiaire de l’admission temporaire peut être tenu de présenter aux
+autorités douanières l’engagement écrit de les réexporter.
+4. Les personnes qui font régulièrement usage du régime de l’admission temporaire
+sont autorisées à souscrire un engagement global.
+Art. 6
+Le délai de réexportation des marchandises importées dans le cadre d’une opération
+commerciale est de six mois au moins à compter de la date d’admission temporaire.
+Art. 7
+Chaque Partie contractante a le droit de formuler une réserve, dans les conditions
+prévues à l’article 29 de la présente Convention, à l’égard de:
+a)
+
+trois groupes de marchandises au maximum, parmi ceux de l’article 2;
+
+b)
+
+l’article 5, paragraphe 1, de la présente Annexe.
+
+Art. 8
+Les appendices à la présente Annexe font partie intégrante de celle-ci.
+
+41
+
+0.631.24
+
+Régime général
+
+Art. 9
+A son entrée en vigueur, la présente Annexe, abrogera et remplacera, conformément
+à l’article 27 de la présente Convention, les Conventions et dispositions ci-après:
+– Convention européenne relative au régime douanier des palettes utilisées dans les
+transports internationaux, Genève, 9 décembre 196010
+– Convention douanière relative à l’importation temporaire des emballages, Bruxelles, 6 octobre 196011
+– articles 2 à 11 et Annexes 1 (paragraphes 1 et 2) à 3 de la Convention douanière
+relative aux conteneurs, Genève, 2 décembre 197212
+– articles 3, 5 et 6 (1.b et 2) de la Convention internationale pour faciliter
+l’importation des échantillons commerciaux et du matériel publicitaire, Genève,
+7 novembre 195213
+dans les relations entre les Parties contractantes ayant accepté la présente Annexe et
+qui sont Parties contractantes auxdites Conventions.
+
+10
+11
+12
+13
+
+42
+
+RS 0.631.250.12
+RS 0.631.244.53
+RS 0.631.250.112
+RS 0.631.244.52
+
+Admission temporaire
+
+0.631.24
+Appendice I
+
+Liste des marchandises aux termes de l’article 2g)
+1. Marchandises devant être soumises à des essais, des contrôles, des expériences ou
+des démonstrations.
+2. Marchandises devant servir à effectuer des essais, des contrôles, des expériences
+ou des démonstrations.
+3. Films cinématographiques impressionnés et développés, positifs et autres supports d’image enregistrés destinés à être visionnés avant leur utilisation commerciale.
+4. Films, bandes magnétiques, films magnétisés et autres supports de son ou
+d’image destinés à la sonorisation, au doublage ou à la reproduction.
+5. Supports d’information enregistrés, envoyés à titre gratuit et destinés à être utilisés dans le traitement automatique des données.
+6. Objets (y compris les véhicules) qui, par leur nature, ne peuvent servir qu’à faire
+de la réclame pour un article déterminé ou de la propagande pour un but déterminé.
+
+43
+
+0.631.24
+
+Régime général
+
+Appendice II
+
+Dispositions relatives au marquage des conteneurs
+1. Les indications suivantes, inscrites de façon durable devront être apposées en un
+endroit approprié et bien visible, sur les conteneurs:
+a)
+
+identification du propriétaire ou de l’exploitant principal;
+
+b)
+
+marques et numéros d’identification du conteneur adoptés par le propriétaire
+ou l’exploitant, et
+
+c)
+
+tare du conteneur, y compris tous les équipements fixés à demeure.
+
+2. Le pays auquel le conteneur est rattaché pourra être indiqué, soit en toutes lettres,
+soit au moyen du Code du pays ISO alpha-2 prévu dans la norme internationale ISO
+3166, soit encore au moyen du signe distinctif utilisé pour indiquer le pays
+d’immatriculation des véhicules automobiles en circulation routière internationale.
+Chaque pays pourra subordonner l’emploi sur les conteneurs de son nom ou de son
+signe au respect des dispositions de sa législation nationale. L’identification du propriétaire ou de l’exploitant pourra être assurée soit par l’indication de son nom, soit
+par un sigle consacré par l’usage, à l’exclusion des symboles tels qu’emblèmes ou
+drapeaux.
+3. Pour que les marques et les numéros d’identification figurant sur les conteneurs
+puissent être considérés comme inscrits de façon durable lorsqu’une feuille en matière plastique est utilisée, les conditions ci-après doivent être remplies:
+a)
+
+un adhésif de qualité sera utilisé. La bande, une fois appliquée, devra présenter une résistance à la traction plus faible que la force d’adhésion de sorte
+qu’il soit impossible de décoller la bande sans l’endommager. Une bande
+obtenue par coulage satisfait à ces exigences. Une bande fabriquée par calandrage ne pourra pas être utilisée;
+
+b)
+
+lorsque les marques et les numéros d’identification devront être modifiés, la
+bande à remplacer devra être entièrement retirée avant que ne soit fixée une
+nouvelle bande. L’apposition d’une nouvelle bande sur une bande déjà collée est proscrite.
+
+4. Les spécifications concernant l’utilisation d’une feuille en matière plastique pour
+le marquage des conteneurs énoncées au point 3 du présent appendice n’excluent pas
+la possibilité d’utiliser d’autres méthodes de marquage durable.
+
+44
+
+Admission temporaire
+
+0.631.24
+Annexe B.4.
+
+Annexe relative aux marchandises importées dans le cadre
+d’une opération de production
+Chapitre I
+Définition
+Art. 1
+Pour l’application de la présente Annexe, on entend par «marchandises importées
+dans le cadre d’une opération de production»:
+1. a)
+
+les matrices, clichés, moules, dessins, projets, modèles et autres objets
+similaires,
+
+b)
+
+les instruments de mesure, de contrôles, de vérification et autres objets
+similaires,
+
+c)
+
+les outils et instruments spéciaux;
+qui sont importés pour être utilisés pendant un procédé de fabrication de
+marchandises; et
+
+2.
+
+les «moyens de production de remplacement»:
+les instruments, appareils et machines qui, dans l’attente de la livraison ou de
+la réparation de marchandises similaires, sont mis à la disposition d’un client
+par le fournisseur ou le réparateur, selon les cas.
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire conformément à l’article 2 de la présente
+Convention les marchandises importées dans le cadre d’une opération de production.
+
+Chapitre III
+Dispositions diverses
+Art. 3
+Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
+a)
+
+les marchandises importées dans le cadre d’une opération de production doivent appartenir à une personne établie en dehors du territoire d’admission
+temporaire et être destinées à une personne établie dans ce territoire;
+
+45
+
+0.631.24
+
+Régime général
+
+b)
+
+tout ou partie (selon les dispositions de la législation nationale) de la production résultant de l’utilisation des marchandises importées dans le cadre d’une
+opération de production visée à l’article 1, paragraphe 1, de la présente Annexe, doit être exportée du territoire d’admission temporaire;
+
+c)
+
+les moyens de production de remplacement doivent être mis provisoirement
+et gratuitement à la disposition d’une personne établie dans le territoire
+d’admission temporaire par ou à l’initiative du fournisseur des moyens de
+production dont la livraison est retardée ou qui doivent être réparés.
+
+Art. 4
+1. Le délai de réexportation des marchandises visées à l’article 1, paragraphe 1, de
+la présente Annexe est de douze mois au moins à compter de la date d’admission
+temporaire.
+2. Le délai de réexportation des moyens de production de remplacement est de six
+mois au moins à compter de la date d’admission temporaire.
+
+46
+
+Admission temporaire
+
+0.631.24
+Annexe B.5.
+
+Annexe relative aux marchandises importées dans un but
+éducatif, scientifique ou culturel
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend:
+a)
+
+par «marchandises importées dans un but éducatif, scientifique ou culturel»:
+le matériel scientifique et pédagogique, le matériel de bien-être destiné aux
+gens de mer ainsi que toute autre marchandise importée dans le cadre d’une
+activité éducative, scientifique ou culturelle.
+
+b)
+
+Dans l’alinéa a) ci-dessus:
+1°) par «matériel scientifique et pédagogique»:
+tous modèles, instruments, appareils, machines et leurs accessoires utilisés aux fins de la recherche scientifique et de l’enseignement ou de la
+formation professionnelle;
+2°) par «matériel de bien-être destiné aux gens de mer»:
+le matériel destiné aux activités de caractère culturel, éducatif, récréatif,
+religieux ou sportif des personnes qui sont chargées de tâches se rapportant au fonctionnement ou au service en mer d’un navire étranger affecté au trafic maritime international.
+Des listes illustratives du «matériel pédagogique», du «matériel de bien-être
+destiné aux gens de mer» et de «toute autre marchandise importée dans le
+cadre d’une activité éducative, scientifique ou culturelle» figurent respectivement aux appendices I, II et III à la présente Annexe.
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire conformément à l’article 2 de la présente
+Convention:
+a)
+
+les marchandises importées exclusivement dans un but éducatif, scientifique
+ou culturel;
+
+47
+
+0.631.24
+b)
+
+Régime général
+
+les pièces de rechange se rapportant au matériel scientifique et pédagogique
+placé en admission temporaire en vertu du paragraphe a) ci-dessus, ainsi que
+les outils spécialement conçus pour l’entretien, le contrôle, le calibrage ou la
+réparation dudit matériel.
+
+Chapitre III
+Dispositions diverses
+Art. 3
+Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
+a)
+
+les marchandises importées dans un but éducatif, scientifique ou culturel
+doivent appartenir à une personne établie en dehors du territoire d’admission
+temporaire et être importées par des établissements agréés et en nombre raisonnable compte tenu de leur destination. Elles ne doivent pas être utilisées à
+des fins commerciales;
+
+b)
+
+le matériel de bien-être destiné aux gens de mer doit être utilisé à bord de
+navires étrangers affectés au trafic maritime international ou débarqué temporairement d’un navire pour être utilisé à terre par l’équipage, ou importé
+pour être utilisé dans les foyers, clubs et locaux de récréation pour gens de
+mer, gérés soit par des organismes officiels, soit par des organisations religieuses ou autres à but non lucratif, ainsi que dans des lieux du culte où sont
+célébrés régulièrement des offices à l’intention des gens de mer.
+
+Art. 4
+L’admission temporaire de matériel scientifique et pédagogique et de matériel de
+bien-être destiné aux gens de mer utilisé à bord des navires, est accordée sans qu’il
+soit exigé de document douanier et sans constitution de garantie. Le cas échéant, un
+inventaire ainsi qu’un engagement écrit de réexportation peut être exigé pour le matériel scientifique et pédagogique.
+Art. 5
+Le délai de réexportation des marchandises importées dans un but éducatif, scientifique ou culturel est de douze mois au moins à compter de la date d’admission temporaire.
+Art. 6
+Chaque Partie contractante a le droit de formuler une réserve, dans les conditions
+prévues à l’article 29 de la présente Convention, à l’égard des dispositions de
+l’article 4 de la présente Annexe, en ce qui concerne le matériel scientifique et pédagogique.
+
+48
+
+Admission temporaire
+
+0.631.24
+
+Art. 7
+Les appendices à la présente Annexe font partie intégrante de celle-ci.
+Art. 8
+A son entrée en vigueur, la présente Annexe, conformément à l’Article 27 de la présente Convention, abrogera et remplacera la Convention douanière relative au matériel de bien-être destiné aux gens de mer, Bruxelles, 1er décembre 196414, la
+Convention douanière relative à l’importation temporaire de matériel scientifique,
+Bruxelles, 11 juin 196815, et la Convention douanière relative à l’importation temporaire de matériel pédagogique, Bruxelles, 8 juin 197016, dans les relations entre les
+Parties contractantes ayant accepté la présente Annexe et qui sont Parties contractantes auxdites Conventions.
+
+14
+15
+16
+
+RS 0.631.145.273
+RS 0.631.242.011
+RS 0.631.242.012
+
+49
+
+0.631.24
+
+Régime général
+
+Appendice I
+
+Liste illustrative
+a)
+
+Appareils d’enregistrement ou de reproduction ou son ou des images, tels
+que:
+– Projecteurs de diapositives ou de films fixes;
+– Projecteurs de cinéma;
+– Rétroprojecteurs et épiscopes;
+– Magnétophones, magnétoscopes et kinescopes;
+– Circuits fermés de télévision.
+
+b)
+
+Supports de son et d’images, tels que:
+– Diapositives, films fixes et microfilms;
+– Films cinématographiques;
+– Enregistrements sonores (bandes magnétiques, disques);
+– Bandes vidéo.
+
+c)
+
+Matériel spécialisé, tel que:
+– Matériel bibliographique et audio-visuel pour bibliothèques;
+– Bibliothèques roulantes;
+– Laboratoire de langues;
+– Matériel d’interprétation simultanée;
+– Machines d’enseignement programmé mécaniques ou électroniques;
+– Objets spécialement conçus pour l’enseignement ou la formation
+professionnelle des personnes handicapées.
+
+d)
+
+50
+
+Autre matériel, tel que:
+– Tableaux muraux, maquettes, graphiques, cartes, plans, photographies et
+dessins;
+– Instruments, appareils et modèles conçus pour la démonstration;
+– Collections d’objets accompagnés d’information pédagogique visuelle ou
+sonore, préparées pour l’enseignement d’un sujet (trousse pédagogique);
+– Instruments, appareils, outillage et machines-outils pour l’apprentissage
+de techniques ou de métiers;
+– Matériels, y compris les véhicules conçus ou spécialement adaptés pour
+être utilisés aux fins des opérations de secours, destinés à la formation des
+personnes appelées à porter des secours.
+
+Admission temporaire
+
+0.631.24
+Appendice II
+
+Liste illustrative
+a)
+
+Livres et imprimés, tels que:
+– Livres de tous genres;
+– Cours par correspondance;
+– Journaux et publications périodiques;
+– Brochures donnant des informations sur les services de bien-être existant
+dans les ports.
+
+b)
+
+Matériel audio-visuel, tel que:
+– Appareils de reproduction du son et de l’image;
+– Enregistreurs à bandes magnétiques;
+– Postes récepteurs de radiodiffusion, postes récepteurs télévision;
+– Appareils de projection;
+– Enregistrement sur disques ou sur bandes magnétiques (cours de langues,
+émissions radiodiffusées, vœux, musique et divertissements);
+– Films impressionnés et développés;
+– Diapositives;
+– Bandes vidéo.
+
+c)
+
+Articles de sport, tels que:
+– Vêtements de sport;
+– Ballons et balles;
+– Raquettes et filets;
+– Jeux de pont;
+– Matériel d’athlétisme;
+– Matériel de gymnastique.
+
+d)
+
+Matériel pour la pratique des jeux ou passe-temps, tel que:
+– Jeux de société;
+– Instruments de musique;
+– Matériel et accessoires de théâtre d’amateurs;
+– Matériel pour la peinture artistique; la sculpture; le travail du bois; des
+métaux; la confection des tapis, etc.
+
+e)
+
+Objets de culte.
+
+f)
+
+Parties, pièces détachées et accessoires du matériel de bien-être.
+
+51
+
+0.631.24
+
+Régime général
+
+Appendice III
+
+Liste illustrative
+Marchandises telles que:
+
+52
+
+1.
+
+Costumes et accessoires scéniques envoyés à titre de prêt gratuit à des sociétés dramatiques ou à des théâtres.
+
+2.
+
+Partitions musicales envoyées à titre de prêt gratuit à des salles de concert ou
+à des orchestres.
+
+Admission temporaire
+
+0.631.24
+Annexe B.6.
+
+Annexe relative aux effets personnels des voyageurs
+et aux marchandises importées dans un but sportif
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend par:
+a)
+
+«voyageur»:
+toute personne qui pénètre temporairement dans le territoire d’une Partie
+contractante où elle n’a pas sa résidence normale, à des fins telles que tourisme, sport, affaires, réunions professionnelles, santé, études, etc.;
+
+b)
+
+«effets personnels»:
+tous les articles, neufs ou usagés, dont un voyageur peut raisonnablement
+avoir besoin pour son usage personnel au cours de son voyage, compte tenu
+de toutes les circonstances de ce voyage, à l’exclusion de toute marchandise
+importée à des fins commerciales. Une liste illustrative des effets personnels
+figure en appendice I à la présente Annexe;
+
+c)
+
+«marchandises importées dans un but sportif»:
+articles de sport et autres matériels destinés à être utilisés par des voyageurs
+lors de compétitions ou de démonstrations sportives ou à des fins d’entraînement sur le territoire d’admission temporaire. Une liste illustrative de ces
+marchandises figure en appendice II à la présente Annexe.
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire conformément à l’article 2 de la présente
+Convention les effets personnels et les marchandises importées dans un but sportif.
+
+53
+
+0.631.24
+
+Régime général
+
+Chapitre III
+Dispositions diverses
+Art. 3
+Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
+a)
+
+les effets personnels doivent être importés par le voyageur sur lui-même ou
+dans ses bagages (accompagnés ou non);
+
+b)
+
+les marchandises importées dans un but sportif doivent appartenir à une personne établie ou résidant en dehors du territoire d’admission temporaire et
+être importées en nombre raisonnable compte tenu de leur destination.
+
+Art. 4
+1. L’admission temporaire des effets personnels est accordée sans qu’il soit exigé de
+document douanier et sans constitution de garantie, sauf pour les articles qui mettent
+en jeu un montant élevé de droits et taxes à l’importation.
+2. Un inventaire des marchandises ainsi qu’un engagement écrit de réexportation
+peuvent, dans la mesure du possible, être acceptés pour les marchandises importées
+dans un but sportif en lieu et place d’un document douanier et de la constitution
+d’une garantie.
+Art. 5
+1. La réexportation des effets personnels a lieu au plus tard lorsque la personne les
+ayant importés quitte le territoire d’admission temporaire.
+2. Le délai de réexportation des marchandises importées dans un but sportif est de
+douze mois au moins à compter de la date d’admission temporaire.
+Art. 6
+Les appendices à la présente Annexe font partie intégrante de celle-ci.
+Art. 7
+A son entrée en vigueur, la présente Annexe abrogera et remplacera, conformément
+à l’article 27 de la présente Convention, les dispositions des articles 2 et 5 de la
+Convention sur les facilités douanières en faveur du tourisme, New York, 4 juin
+195417, dans les relations entre les Parties contractantes ayant accepté la présente
+Annexe et qui sont Parties contractantes à ladite Convention.
+
+17
+
+54
+
+RS 0.631.250.21
+
+Admission temporaire
+
+0.631.24
+Appendice I
+
+Liste illustrative
+1. Vêtements.
+2. Articles de toilette.
+3. Bijoux personnels.
+4. Appareils photographiques et appareils cinématographiques de prise de vue
+accompagnés d’une quantité raisonnable de pellicules et d’accessoires.
+5. Appareils de projection portatifs de diapositives ou de films et leurs accessoires, ainsi qu’une quantité raisonnable de diapositives ou de films.
+6. Caméras vidéo et appareils portatifs d’enregistrement vidéo accompagnés
+d’une quantité raisonnable de bandes.
+7. Instruments de musique portatifs.
+8. Phonographes portatifs, avec disques.
+9. Appareils portatifs d’enregistrement et de reproduction du son, y compris les
+dictaphones, avec bandes.
+10. Appareils récepteurs de radio portatifs.
+11. Appareils récepteurs de télévision portatifs.
+12. Machines à écrire portatives.
+13. Machines à calculer portatives.
+14. Ordinateurs personnels portatifs.
+15. Jumelles.
+16. Voitures d’enfant.
+17. Fauteuils roulants pour invalides.
+18. Engins et équipements sportifs tels que tentes et autre matériel de camping,
+articles de pêche, équipement pour alpinistes, matériel de plongée, armes de
+chasse avec cartouches, cycles sans moteur, canoës ou kayaks d’une longueur
+inférieure à 5,5 mètres, skis, raquettes de tennis, planches de surf, planches à
+voile, équipement de golf, ailes delta, parapentes.
+19. Appareils de dialyse portatifs et le matériel médical similaire ainsi que les articles à jeter importés pour être utilisés avec ce matériel.
+20. Autres articles ayant manifestement un caractère personnel.
+
+55
+
+0.631.24
+
+Régime général
+
+Appendice II
+
+Liste illustrative
+A.
+
+Matériel d’athlétisme, tel que
+
+– haies de saut;
+– javelots, disques, perches, poids, marteaux.
+B. Matériel pour jeux de balle, tel que:
+– balles de toute nature;
+– raquettes, maillets, clubs, crosses, battes et similaire;
+– filets de toute nature;
+– montants de but.
+C. Matériel de sports d’hiver, tel que:
+– skis et bâtons;
+– patins;
+– luges et luges de vitesse («bobsleighs»);
+– matériel pour le jeu de palets («curling»).
+D. Vêtements, chaussures et gants de sport, coiffures pour la pratique des sports,
+etc. de toute nature
+E. Matériel pour la pratique des sports nautiques, tel que
+– canoës et kayaks;
+– bateaux à voile et à rames, voiles, avirons et pagaies;
+– aquaplanes et voiles;
+F. Véhicules tels que voitures, motocyclettes, bateaux.
+G. Matériel destiné à diverses manifestations, tel que:
+– armes de tir sportif et munitions;
+– cycles sans moteur;
+– arcs et flèches;
+– matériel d’escrime;
+– matériel de gymnastique;
+– boussoles;
+– tapis pour les sports de lutte et tatamis;
+– matériel d’haltérophilie;
+– matériel d’équitation, sulkies;
+– parapente, aile delta, planches à voile;
+– matériel pour l’escalade;
+– cassettes musicales destinées à accompagner les démonstrations.
+
+56
+
+Admission temporaire
+
+0.631.24
+
+H. Matériel auxiliaire, tel que:
+– matériel de mesure et d’affichage des résultats;
+– appareils pour analyses de sang et d’urine.
+
+57
+
+0.631.24
+
+Régime général
+
+Annexe B.7.
+
+Annexe relative au matériel de propagande touristique
+Chapitre I
+Définition
+Art. 1
+Pour l’application de la présente Annexe on entend par «matériel de propagande
+touristique»:
+les marchandises ayant pour objet d’amener le public à visiter un pays étranger, notamment à y assister à des réunions ou à des manifestations de caractère culturel religieux, touristique, sportif ou professionnel. Une liste illustrative de ce matériel figure en appendice à la présente Annexe.
+
+Chapitre II
+Champ d’application
+Art. 2
+Le matériel de propagande touristique bénéficie de l’admission temporaire conformément à l’article 2 de la présente Convention, à l’exception du matériel visé à
+l’article 5 de la présente Annexe pour lequel la franchise des droits et taxes à
+l’importation est accordée.
+
+Chapitre III
+Dispositions diverses
+Art. 3
+Pour pouvoir bénéficier des facilités accordées par la présente Annexe, le matériel
+de propagande touristique doit appartenir à une personne établie en dehors du territoire d’admission temporaire et être importé en quantité raisonnable compte tenu de
+sa destination.
+Art. 4
+Le délai de réexportation du matériel de propagande touristique est de douze mois au
+moins à compter de la date d’admission temporaire.
+
+58
+
+Admission temporaire
+
+0.631.24
+
+Art. 5
+L’admission en franchise des droits et taxes à l’importation est accordée au matériel
+de propagande touristique ci-après:
+a)
+
+documents (dépliants, brochures, livres, revues, guides, affiches encadrées
+ou non, photographies et agrandissements photographiques non encadrés,
+cartes géographiques illustrées ou non, vitrophanies) destinés à être distribués gratuitement, pourvu que ces documents ne contiennent pas plus de 25
+pour cent de publicité, commerciale privée et que leur but de propagande de
+caractère général soit évident;
+
+b)
+
+listes et annuaires d’hôtels étrangers publiés par les organismes officiels de
+tourisme ou sous leur patronage et indicateurs d’horaires relatifs à des services de transports exploités à l’étranger, lorsque ces documents sont destinés
+à être distribués gratuitement et ne contiennent pas plus de 25 pour cent de
+publicité commerciale privée;
+
+c)
+
+matériel technique envoyé aux représentants accrédités ou aux correspondants désignés par des organismes officiels nationaux de tourisme, qui n’est
+pas destiné à être distribué, c’est-à-dire les annuaires, listes d’abonnés au téléphone, listes d’hôtels, catalogues de foires, échantillons de produits de
+l’artisanat d’une valeur négligeable, documentation sur les musées, universités, stations thermales, ou autres institutions analogues.
+
+Art. 6
+L’appendice à la présente Annexe fait partie intégrante de celle-ci.
+Art. 7
+A son entrée en vigueur, la présente Annexe abrogera et remplacera, conformément
+à l’article 27 de la présente Convention, le Protocole additionnel à la Convention sur
+les facilités douanières en faveur du tourisme, relatif à l’importation de documents et
+de matériel de propagande touristique, New York, 4 juin 195418, dans les relations
+entre les Parties contractantes ayant accepté la présente Annexe et qui sont Parties
+contractantes audit Protocole.
+
+18
+
+RS 0.631.250.211
+
+59
+
+0.631.24
+
+Régime général
+
+Appendice
+
+Liste illustrative
+1. Objets destinés à être exposés dans les bureaux des représentants accrédités ou
+des correspondants désignés par des organismes officiels nationaux de tourisme
+ou dans d’autres locaux agréés par les autorités douanières du territoire
+d’admission temporaire: tableaux et dessins, photographies et agrandissements
+photographiques encadrés, livres d’art, peintures, gravures ou lithographies,
+sculptures et tapisseries et autres objets d’art similaires.
+2. Matériel d’étalage (vitrines, supports et objets similaires), y compris les appareils
+électriques ou mécaniques nécessaires à son fonctionnement.
+3. Films documentaires, disques, rubans magnétiques impressionnés et autres enregistrements sonores, destinés à des séances gratuites, à l’exclusion de ceux dont
+le sujet tend à la propagande commerciale et de ceux qui sont couramment mis en
+vente dans le territoire d’admission temporaire.
+4. Drapeaux en nombre raisonnable.
+5. Dioramas, maquettes, diapositives, clichés d’impression, négatifs photographiques.
+6. Spécimens en nombre raisonnable de produits de l’artisanat national, de costumes
+régionaux et d’autres articles similaires de caractère folklorique.
+
+60
+
+0.631.24
+
+Admission temporaire
+
+Annexe B.8.
+
+Annexe relative aux marchandises importées en trafic frontalier
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend par:
+a)
+
+«marchandises importées en trafic frontalier»:
+– celles qu’emportent avec eux les frontaliers dans l’exercice de leur métier
+ou de leur profession (artisans, médecins, etc.);
+– les effets personnels ou les articles ménagers des frontaliers qu’ils importent à des fins de réparation, d’ouvraison ou de transformation;
+– le matériel destiné à l’exploitation des biens-fonds situés à l’intérieur de la
+zone frontière du territoire d’admission temporaire;
+– le matériel appartenant à un organisme officiel importé dans le cadre
+d’une action de secours (incendie, inondation, etc.);
+
+b)
+
+«zone frontière»:
+la bande de territoire douanier adjacente à la frontière terrestre dont la portée
+est délimitée par la législation nationale et dont la délimitation sert à distinguer le trafic frontalier des autres trafics;
+
+c)
+
+«frontaliers»:
+les personnes établies ou résidant dans une zone frontière;
+
+d)
+
+«trafic frontalier»:
+les importations effectuées par des frontaliers entre deux zones frontières
+adjacentes.
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire conformément à l’Article 2 de la présente
+Convention les marchandises importées en trafic frontalier.
+
+61
+
+0.631.24
+
+Régime général
+
+Chapitre III
+Dispositions diverses
+Art. 3
+Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
+a)
+
+les marchandises importées en trafic frontalier doivent appartenir à un
+frontalier de la zone frontière adjacente à celle d’admission temporaire;
+
+b)
+
+le matériel destiné à l’exploitation des biens-fonds doit être utilisé par des
+frontaliers de la zone frontière adjacente à celle d’admission temporaire qui
+exploitent des terres situées dans cette dernière zone frontière. Ce matériel
+doit être utilisé pour l’exécution de travaux agricoles ou de travaux forestiers
+tels que débardage ou transport de bois, ou la pisciculture;
+
+c)
+
+le trafic frontalier de réparation, d’ouvraison ou de transformation doit être
+dépourvu de tout caractère commercial.
+
+Art. 4
+1. L’admission temporaire des marchandises importées en trafic frontalier est accordée sans qu’il soit exigé de document douanier et sans constitution de garantie.
+2. Chaque Partie contractante peut subordonner le bénéfice de l’admission temporaire des marchandises importées en trafic frontalier au dépôt d’un inventaire relatif
+auxdites marchandises ainsi que d’un engagement écrit de réexportation.
+3. Le bénéfice de l’admission temporaire peut également être accordé sur base
+d’une simple inscription dans un registre déposé au bureau de douane.
+Art. 5
+1. Le délai de réexportation des marchandises importées en trafic frontalier est de
+douze mois au moins à compter de la date d’admission temporaire.
+2. Toutefois, le matériel destiné à l’exploitation des biens-fonds est réexporté une
+fois le travail effectué.
+
+62
+
+Admission temporaire
+
+0.631.24
+Annexe B.9.
+
+Annexe relative aux marchandises importées dans un but humanitaire
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend par:
+a)
+
+«marchandises importées dans un but humanitaire»:
+le matériel médico-chirurgical et de laboratoire et les envois de secours;
+
+b)
+
+«envois de secours»:
+toutes marchandises, telles que véhicules ou autres moyens de transport,
+couvertures, tentes, maisons préfabriquées ou autres marchandises de première nécessité, expédiées pour aider les victimes de catastrophes naturelles
+ou de sinistres analogues.
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire conformément à l’Article 2 de la présente
+Convention les marchandises importées dans un but humanitaire.
+
+Chapitre III
+Dispositions diverses
+Art. 3
+Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
+a)
+
+les marchandises importées dans un but humanitaire doivent appartenir à une
+personne établie en dehors du territoire d’admission temporaire et être envoyées à titre de prêt gratuit;
+
+b)
+
+le matériel médico-chirurgical et de laboratoire doit être destiné à des hôpitaux ou à d’autres établissements sanitaires qui, se trouvant dans des circonstances exceptionnelles, en ont un besoin urgent, pour autant que ce matériel ne soit pas disponible en quantité suffisante dans le territoire
+d’admission temporaire;
+
+c)
+
+les envois de secours doivent être destinés à des personnes agréées par les
+autorités compétentes du territoire d’admission temporaire.
+63
+
+0.631.24
+
+Régime général
+
+Art. 4
+1. Dans la mesure du possible, un inventaire des marchandises ainsi qu’un engagement écrit de réexportation doivent pouvoir être acceptés pour le matériel médico-chirurgical et de laboratoire en lieu et place d’un document douanier et d’une
+garantie.
+2. L’admission temporaire des envois de secours est accordée sans qu’il soit exigé
+de document douanier et sans constitution de garantie. Toutefois, les autorités douanières peuvent exiger le dépôt d’un inventaire relatif auxdites marchandises, ainsi
+qu’un engagement écrit de réexportation.
+Art. 5
+1. Le délai de réexportation du matériel médico-chirurgical et de laboratoire est fixé
+en tenant compte des besoins.
+2. Le délai de réexportation des envois de secours est de douze mois au moins à
+compter de la date d’admission temporaire.
+
+64
+
+Admission temporaire
+
+0.631.24
+Annexe C
+
+Annexe relative aux moyens de transport
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend par:
+a)
+
+«moyens de transport»:
+tout navire (y compris les allèges barges et péniches, même transportées à
+bord d’un navire et les hydroglisseurs), aéroglisseur, aéronef, véhicule
+routier à moteur (y compris les cycles à moteur, les remorques, les semiremorques et les combinaisons de véhicules), et matériel ferroviaire roulant,
+ainsi que leurs pièces de rechange, accessoires et équipements normaux se
+trouvant à bord du moyen de transport y inclus le matériel spécial servant au
+chargement, au déchargement, à la manutention et à la protection des marchandises;
+
+b)
+
+«usage commercial»:
+l’acheminement des personnes à titre onéreux ou le transport industriel ou
+commercial des marchandises, que ce soit ou non à titre onéreux;
+
+c)
+
+«usage privé»:
+utilisation par l’intéressé exclusivement pour son usage personnel, à l’exclusion de tout usage commercial;
+
+d)
+
+«trafic interne»:
+le transport de personnes embarquées ou de marchandises chargées dans le
+territoire d’admission temporaire pour être débarquées ou déchargées à
+l’intérieur de ce même territoire;
+
+e)
+
+«réservoirs normaux»:
+les réservoirs prévus par le constructeur sur tous les moyens de transport du
+même type que le moyen concerné et dont l’agencement permanent permet
+l’utilisation directe d’un type de carburant, tant pour la traction des moyens
+de transport que, le cas échéant, pour le fonctionnement, au cours du transport, des systèmes de réfrigération et autres systèmes.
+
+Sont également considérés comme réservoirs normaux, les réservoirs adaptés sur des
+moyens de transport qui permettent l’utilisation directe d’autres types de carburant,
+ainsi que les réservoirs adaptés aux autres systèmes dont peuvent être équipés les
+moyens de transport.
+
+65
+
+0.631.24
+
+Régime général
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire conformément à l’Article 2 de la présente
+Convention:
+a)
+
+les moyens de transport à usage commercial ou à usage privé;
+
+b)
+
+les pièces de rechange et équipements importés pour servir à la réparation
+d’un moyen de transport déjà importé temporairement. Les pièces et équipements remplacés non réexportés seront passibles des droits et taxes à
+l’importation à moins qu’ils ne reçoivent une des destinations prévues à
+l’Article 14 de la présente Convention.
+
+Art. 3
+Les opérations régulières d’entretien et les réparations des moyens de transport devenues nécessaires au cours du voyage à destination ou à l’intérieur du territoire
+d’admission temporaire, et qui sont effectuées pendant le séjour en admission temporaire, ne constituent pas une modification au sens de l’Article premier a) de la présente Convention.
+Art. 4
+1. Les combustibles et carburants contenus dans les réservoirs normaux des moyens
+de transport importés temporairement ainsi que les huiles lubrifiantes destinées aux
+besoins normaux desdits moyens de transport seront admis en franchise des droits et
+taxes à l’importation et sans application des prohibitions ou restrictions d’importation.
+2. En ce qui concerne les véhicules routiers à moteur à usage commercial, chaque
+Partie contractante a toutefois le droit de fixer des maximums pour les quantités de
+combustibles et de carburants qui peuvent être admises en franchise des droits et
+taxes à l’importation et sans application des prohibitions ou restrictions d’importation, sur son territoire dans les réservoirs normaux du véhicule routier à moteur
+importé temporairement.
+
+66
+
+Admission temporaire
+
+0.631.24
+
+Chapitre III
+Dispositions diverses
+Art. 5
+Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
+a)
+
+les moyens de transport à usage commercial doivent être immatriculés dans
+un territoire autre que celui d’admission temporaire, au nom d’une personne
+établie ou résidant hors du territoire d’admission temporaire, et être importés
+et utilisés par des personnes exerçant leur activité à partir d’un tel territoire;
+
+b)
+
+les moyens de transport à usage privé doivent être immatriculés dans un
+territoire autre que celui d’admission temporaire, au nom d’une personne
+établie ou résidant en dehors du territoire d’admission temporaire, et être
+importés et utilisés par des personnes résidant dans un tel territoire.
+
+Art. 6
+L’admission temporaire des moyens de transport est accordée sans qu’il soit exigé
+de document douanier et sans constitution de garantie.
+Art. 7
+Nonobstant les dispositions de l’Article 5 de la présente Annexe:
+a)
+
+les moyens de transport à usage commercial peuvent être utilisés par des
+tiers, qui sont dûment autorisés par le bénéficiaire de l’admission temporaire,
+et qui exercent leur activité pour le compte de celui-ci, même s’ils sont établis ou résident dans le territoire d’admission temporaire;
+
+b)
+
+les moyens de transport à usage privé peuvent être utilisés par des tiers dûment autorisés par le bénéficiaire de l’admission temporaire. Chaque Partie
+contractante peut accepter qu’une personne résidant dans son territoire utilise
+un moyen de transport à usage privé, notamment lorsqu’elle l’utilise pour le
+compte et sur les instructions du bénéficiaire de l’admission temporaire.
+
+Art. 8
+Chaque Partie contractante a le droit de refuser ou de retirer le bénéfice de l’admission temporaire:
+a)
+
+aux moyens de transport à usage commercial qui seraient utilisés en trafic interne;
+
+b)
+
+aux moyens de transport à usage privé qui seraient utilisés pour un usage
+commercial en trafic interne;
+
+c)
+
+aux moyens de transport qui seraient donnés en location après leur importation, ou, s’ils étaient en location au moment de leur importation, à ceux qui
+seraient reloués ou sous-loués dans un but autre que la réexportation immédiate.
+
+67
+
+0.631.24
+
+Régime général
+
+Art. 9
+1. La réexportation des moyens de transport à usage commercial a lieu une fois
+achevées les opérations de transport pour lesquelles ils avaient été importés.
+2. Les moyens de transport à usage privé peuvent séjourner dans le territoire d’admission temporaire pendant un délai d’une durée continue ou non, de six mois par
+période de douze mois.
+Art. 10
+Chaque Partie contractante a le droit de formuler une réserve, dans les conditions
+prévues à l’Article 29 de la présente Convention, à l’égard:
+a)
+
+de l’Article 2 a) en ce qui concerne l’admission temporaire, à usage commercial, des véhicules routiers à moteur et du matériel ferroviaire roulant;
+
+b)
+
+de l’Article 6 en ce qui concerne les véhicules routiers à moteur à usage
+commercial et les moyens de transport à usage privé;
+
+c)
+
+de l’Article 9, paragraphe 2,
+de la présente Annexe.
+
+Art. 11
+A son entrée en vigueur, cette Annexe abrogera et remplacera, conformément à
+l’Article 27 de la présente Convention, la Convention douanière relative à l’importation temporaire des véhicules routiers privés, New York, 4 juin 195419, la
+Convention douanière relative à l’importation temporaire des véhicules routiers
+commerciaux, Genève, 18 mai 195620, et la Convention douanière relative à l’importation temporaire pour usage privé des embarcations de plaisance et des aéronefs,
+Genève, 18 mai 195621, dans les relations entre les Parties contractantes ayant accepté cette Annexe et qui sont Parties contractantes auxdites Conventions.
+
+19
+20
+21
+
+68
+
+RS 0.631.251.4
+RS 0.631.252.52
+RS 0.631.251.7
+
+Admission temporaire
+
+0.631.24
+Annexe D
+
+Annexe relative aux animaux
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend par:
+a)
+
+«animaux»:
+les animaux vivants de toute espèce;
+
+b)
+
+«zone frontière»:
+la bande de territoire douanier adjacente à la frontière terrestre dont la portée
+est délimitée par la législation nationale et dont la délimitation sert à distinguer le trafic frontalier des autres trafics;
+
+c)
+
+«frontaliers»:
+les personnes établies ou résidant dans une zone frontière;
+
+d)
+
+«trafic frontalier»:
+les importations effectuées par des frontaliers entre deux zones frontières
+adjacentes.
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire conformément à l’Article 2 de la présente
+Convention les animaux importés aux fins énumérées dans l’Appendice à la présente
+Annexe.
+
+69
+
+0.631.24
+
+Régime général
+
+Chapitre III
+Dispositions diverses
+Art. 3
+Pour pouvoir bénéficier des facilités accordées par la présente Annexe:
+a)
+
+les animaux doivent appartenir à une personne établie ou résidant en dehors
+du territoire d’admission temporaire;
+
+b)
+
+les animaux de trait importés en vue de l’exploitation de terres situées dans
+la zone frontière d’admission temporaire doivent l’être par des frontaliers de
+la zone frontière adjacente à celle d’admission temporaire.
+
+Art. 4
+1. L’admission temporaire des animaux de trait visés à l’Article 3 b) de la présente
+Annexe ou des animaux importés pour la transhumance ou pâturage sur des terres
+situées dans la zone frontière est accordée sans qu’il soit exigé de document douanier et sans constitution de garantie.
+2. Chaque Partie contractante peut subordonner le bénéfice de l’admission temporaire des animaux visés au paragraphe 1 du présent Article, au dépôt d’un inventaire
+ainsi que d’un engagement écrit de réexportation.
+Art. 5
+1. Chaque Partie contractante a le droit de formuler une réserve, dans les conditions
+prévues à l’Article 29 de la présente Convention, à l’égard de l’Article 4, paragraphe
+1, de la présente Annexe.
+2. Chaque Partie contractante a également le droit de formuler une réserve, dans les
+conditions prévues à l’Article 29 de la présente Convention, à l’égard des points 12
+et 13 de l’Appendice à la présente Annexe.
+Art. 6
+Le délai de réexportation des animaux est de douze mois au moins à compter de la
+date d’admission temporaire.
+Art. 7
+L’Appendice à la présente Annexe fait partie intégrante de celle-ci.
+
+70
+
+Admission temporaire
+
+0.631.24
+Appendice
+
+Liste visée à l’Article 2
+1. Dressage
+2. Entraînement
+3. Reproduction
+4. Ferrage ou pesage
+5. Traitement vétérinaire
+6. Essais (en vue d’un achat par exemple)
+7. Participation à des manifestations publiques, des expositions, des concours, des
+compétitions ou des démonstrations
+8. Spectacles (animaux de cirque, etc.)
+9. Déplacements touristiques (y compris les animaux de compagnie des voyageurs)
+10. Exercice d’une activité, (chiens ou chevaux de police; chiens de détection,
+chiens pour aveugles, etc.)
+11. Opérations de sauvetage
+12. Transhumance ou pâturage
+13. Exécution d’un travail ou transport
+14. Usage médical (production de venin, etc.)
+
+71
+
+0.631.24
+
+Régime général
+
+Annexe E
+
+Annexe relative aux marchandises importées
+en suspension partielle des droits et taxes à l’importation
+Chapitre I
+Définitions
+Art. 1
+Pour l’application de la présente Annexe, on entend par:
+a)
+
+«marchandises importées en suspension partielle»:
+les marchandises qui sont mentionnées dans les autres Annexes de la présente Convention mais qui ne remplissent pas toutes les conditions qui sont
+prévues pour bénéficier du régime de l’admission temporaire en suspension
+totale des droits et taxes à l’importation, ainsi que les marchandises qui ne
+sont pas mentionnées dans les autres Annexes de la présente Convention et
+qui sont destinées à être utilisées temporairement à des fins telles que la production ou l’exécution de travaux;
+
+b)
+
+«suspension partielle»:
+la suspension d’une partie du montant des droits et taxes à l’importation qui
+auraient été perçus si les marchandises avaient été mises à la consommation
+à la date à laquelle elles ont été placées sous le régime de l’admission temporaire.
+
+Chapitre II
+Champ d’application
+Art. 2
+Bénéficient de l’admission temporaire en suspension partielle conformément à
+l’Article 2 de la présente Convention les marchandises visées au paragraphe a) de
+l’Article premier de la présente Annexe.
+
+Chapitre III
+Dispositions diverses
+Art. 3
+Pour pouvoir bénéficier des facilités accordées par la présente Annexe, les marchandises importées en suspension partielle doivent appartenir à une personne établie ou
+résidant en dehors du territoire d’admission temporaire.
+
+72
+
+Admission temporaire
+
+0.631.24
+
+Art. 4
+Chaque Partie contractante peut établir une liste des marchandises admises ou exclues du bénéfice de l’admission temporaire en suspension partielle. Le contenu de
+cette liste est notifié au dépositaire de la présente Convention.
+Art. 5
+Le montant des droits et taxes à l’importation exigibles au titre de la présente Annexe ne doit pas dépasser 5 pour cent, par mois ou fraction de mois pendant lequel
+les marchandises ont été placées sous le régime de l’admission temporaire en suspension partielle, du montant des droits et taxes qui aurait été perçu pour lesdites
+marchandises si celles-ci avaient été mises à la consommation à la date à laquelle
+elles ont été placées sous le régime de l’admission temporaire.
+Art. 6
+Le montant des droits et taxes à l’importation à percevoir ne doit, en aucun cas, être
+supérieur à celui qui aurait été perçu en cas de mise à la consommation des marchandises concernées à la date à laquelle elles ont été placées sous le régime de
+l’admission temporaire.
+Art. 7
+1. La perception du montant des droits et taxes à l’importation dû au titre de la présente Annexe est effectuée par les autorités compétentes lorsque le régime est apuré.
+2. Lorsque, conformément à l’Article 13 de la présente Convention, l’apurement de
+l’admission temporaire est obtenu par la mise à la consommation, le montant des
+droits et taxes à l’importation éventuellement déjà perçu au titre de la suspension
+partielle est à déduire du montant des droits et taxes à l’importation à payer au titre
+de la mise à la consommation.
+Art. 8
+Le délai de réexportation des marchandises importées en suspension partielle est fixé
+compte tenu des dispositions des Articles 5 et 6 de la présente Annexe.
+Art. 9
+Chaque Partie contractante a le droit de formuler une réserve, dans les conditions
+prévues à l’Article 29 de la présente Convention, à l’égard de l’Article 2 de la présente Annexe, en ce qui concerne la suspension partielle des taxes à l’importation.
+
+73
+
+0.631.24
+
+Régime général
+
+Champ d’application de la convention le 15 octobre 1995
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Australie*
+9 janvier
+Autriche*
+29 septembre
+Chine*
+27 août
+Jordanie*
+24 juin
+Maurice*
+7 juin
+Nigéria*
+10 juin
+Pologne
+12 septembre
+Suisse*
+11 mai
+Zimbabwe*
+17 novembre
+Hong Kong*
+15 février
+(Administration des douanes)
+
+Entrée en vigueur
+
+1992 A
+1994 A
+1993 A
+1992 A
+1995 A
+1993
+1995 A
+1995
+1992
+1995 A
+
+27 novembre
+29 décembre
+27 novembre
+27 novembre
+7 septembre
+27 novembre
+12 décembre
+11 août
+27 novembre
+15 mai
+
+1993
+1994
+1993
+1993
+1995
+1993
+1995
+1995
+1993
+1995
+
+* Réserves et déclarations, voir ci-après.
+
+Réserves et déclarations
+Australie
+L’Australie a accepté les annexes suivantes:
+Annexe A
+Annexe B.1.
+
+relative aux titres d’admission temporaire (carnets ATA, carnets
+CPD).
+relative aux marchandises destinées à être présentées ou utilisées à
+une exposition, une foire, un congrès ou une manifestation similaire.
+
+Autriche
+L’Autriche a accepté les annexes suivantes avec une réserve:
+Annexe A
+Annexe B.1.
+Annexe B.2.
+Annexe B.3.
+Annexe B.4.
+Annexe B.5.
+
+22
+
+74
+
+relative aux titres d’admission temporaire (carnets ATA, carnets
+CPD).
+relative aux marchandises destinées à être présentées ou utilisées à
+une exposition, une foire, un congrès ou une manifestation similaire.
+relative au matériel professionnel.
+relative aux conteneurs, palettes, emballages, échantillons ou autres
+marchandises importées dans le cadre d’une opération commerciale.
+relative aux marchandises importées dans le cadre d’une opération
+de production.
+relative aux marchandises importées dans un but éducatif, scientifique ou culturel22.
+
+Acceptation assortie de réserves. Le texte des réserves formulées à l’égard de certaines
+dispositions de cette annexe peut être consulté auprès de la Direction générale
+des douanes, Service d’état-major Affaires internationales, 3003 Berne.
+
+Admission temporaire
+
+Annexe B.6.
+Annexe B.7.
+Annexe B.8.
+Annexe B.9.
+Annexe C
+Annexe D
+
+0.631.24
+
+relative aux effets personnels des voyageurs et aux marchandises
+importées dans un but sportif.
+relative au matériel de propagande touristique.
+relative aux marchandises importées en trafic frontalier.
+relative aux marchandises importées dans un but humanitaire.
+relative aux moyens de transport.
+relative aux animaux.
+
+Chine
+La Chine a accepté les annexes suivantes avec une réserve:
+Annexe A
+Annexe B.1.
+
+relative aux titres d’admission temporaire (carnets ATA, carnets
+CPD)23.
+relative aux marchandises destinées à être présentées ou utilisées à
+une exposition, une foire, un congrès ou une manifestation similaire.
+
+Jordanie
+La Jordanie a accepté les annexes suivantes:
+Annexe A
+Annexe B.1.
+
+relative aux titres d’admission temporaire (carnets ATA, carnets
+CPD).
+relative aux marchandises destinées à être présentées ou utilisées à
+une exposition, une foire, un congrès ou une manifestation similaire.
+
+Maurice
+Maurice a accepté les annexes suivantes:
+Annexe A
+Annexe B.1.
+Annexe B.2.
+Annexe B.5.
+
+relative aux titres d’admission temporaire (carnets ATA, carnets
+CPD).
+relative aux marchandises destinées à être présentées ou utilisées à
+une exposition, une foire, un congrès ou une manifestation similaire.
+relative au matériel professionnel.
+relative aux marchandises importées dans un but éducatif, scientifique ou culturel.
+
+Nigéria
+Le Nigéria a accepté toutes les annexes de la convention.
+Pologne
+La Pologne a accepté les annexes suivantes:
+Annexe A
+Annexe B.1.
+
+23
+
+relative aux titres d’admission temporaire (carnets ATA, carnets
+CPD).
+relative aux marchandises destinées à être présentées ou utilisées à
+une exposition, une foire, un congrès ou une manifestation similaire.
+
+Acceptation assortie de réserves. Le texte des réserves formulées à l’égard de certaines
+dispositions de cette annexe peut être consulté auprès de la Direction générale
+des douanes, Service d’état-major Affaires internationales, 3003 Berne.
+
+75
+
+0.631.24
+
+Régime général
+
+Suisse24
+La Suisse a accepté les annexes suivantes avec réserves:
+Annexe A
+Annexe B.1.
+Annexe B.2.
+Annexe B.3.
+Annexe B.5.
+Annexe B.6.
+Annexe B.7.
+Annexe B.8.
+Annexe B.9.
+Annexe C
+Annexe D
+
+relative aux titres d’admission temporaire (carnets ATA, carnets
+CPD).
+relative aux marchandises destinées à être présentées ou utilisées à
+une exposition, une foire, un congrès ou une manifestation similaire.
+relative au matériel professionnel.
+relative aux conteneurs, palettes, emballages, échantillons et autres
+marchandises importées dans le cadre d’une opération
+commerciale25.
+relative aux marchandises importées dans un but éducatif, scientifique ou culturel26.
+relative aux effets personnels des voyageurs et aux marchandises
+importées dans un but sportif
+relative au matériel de propagande touristique.
+relative aux marchandises importées en trafic frontalier.
+relative aux marchandises importées dans un but humanitaire.
+relative aux moyens de transport.
+relative aux animaux.
+
+La convention étend ses effets à la Principauté de Liechtenstein aussi longtemps que
+celle-ci est liée à la Confédération suisse par un traité27 d’union douanière.
+Zimbabwe
+Le Zimbabwe a accepté les annexes suivantes avec réserves:
+Annexe A
+Annexe B.2.
+Annexe B.3.
+Annexe B.5.
+
+24
+25
+
+26
+
+27
+28
+
+29
+
+76
+
+relative aux titres d’admission temporaire (carnets ATA, carnets
+CPD).
+relative au matériel professionnel.
+relative aux conteneurs, palettes, emballages, échantillons et autres
+marchandises importées dans le cadre d’une opération
+commerciale28.
+relative aux marchandises importées dans un but éducatif, scientifique ou culture29.
+
+Art. 1 al. 1 let. b de l’AF du 21 sept. 1994 (RO 1995 4683).
+Acceptation assortie de réserves. Le texte des réserves formulées à l’égard de certaines
+dispositions de cette annexe peut être consulté auprès de la Direction générale des
+douanes, Service d’état-major Affaires internationales, 3003 Berne.
+Acceptation assortie de réserves. Le texte des réserves formulées à l’égard de certaines
+dispositions de cette annexe peut être consulté auprès de la Direction générale des
+douanes, Service d’état-major Affaires internationales, 3003 Berne.
+RS 0.631.112.514
+Acceptation assortie de réserves. Le texte des réserves formulées à l’égard de certaines
+dispositions de cette annexe peut être consulté auprès de la Direction générale
+des douanes, Service d’état-major Affaires internationales, 3003 Berne.
+Acceptation assortie de réserves. Le texte des réserves formulées à l’égard de certaines
+dispositions de cette annexe peut être consulté auprès de la Direction générale
+des douanes, Service d’état-major Affaires internationales, 3003 Berne.
+
+Admission temporaire
+
+Annexe B.6.
+Annexe B.9.
+
+0.631.24
+
+relative aux effets personnels des voyageurs et aux marchandises
+importées dans un but sportif
+relative aux marchandises importées dans un but humanitaire.
+
+Hong Kong (Administration des douanes)
+Hong Kong a accepté les annexes suivantes avec une réserve:
+Annexe A
+Annexe B.1.
+Annexe B.2.
+Annexe B.6.
+Annexe B.7.
+Annexe C
+
+30
+
+relative aux titres d’admission temporaire (carnets ATA, carnets
+CPD)30.
+relative aux marchandises destinées à être présentées ou utilisées à
+une exposition, une foire, un congrès ou une manifestation similaire.
+relative au matériel professionnel.
+relative aux effets personnels des voyageurs et aux marchandises
+importées dans un but sportif
+relative au matériel de propagande touristique.
+relative aux moyens de transport.
+
+Acceptation assortie de réserves. Le texte des réserves formulées à l’égard de certaines
+dispositions de cette annexe peut être consulté auprès de la Direction générale
+des douanes, Service d’état-major Affaires internationales, 3003 Berne.
+
+77
+
+0.631.24
+
+78
+
+Régime général
