@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Legge federale del 3 ottobre 2003 sulla Banca nazionale svizzera (Legge sulla Banca nazionale, LBN)"
 short: "LBN"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20040501-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -145,19 +145,18 @@ Legge sulla Banca nazionale
 
 951.11
 
-4 Essa
+4 Essa pubblica il suo rapporto annuale. Pubblica inoltre rapporti trimestrali sull’e-
 
-pubblica il suo rapporto annuale. Pubblica inoltre rapporti trimestrali
-sull’evoluzione economica e monetaria e rapporti settimanali su dati importanti della
+voluzione economica e monetaria e rapporti settimanali su dati importanti della
 politica monetaria.
 Art. 8
 
 Esenzione fiscale
 
 1 La Banca nazionale è esentata dalle imposte dirette della Confederazione.
-2 Essa non può essere assoggettata ad imposte nei Cantoni. Sono fatti salvi gli
+2 Essa non può essere assoggettata ad imposte nei Cantoni. Sono fatti salvi gli emo-
 
-emolumenti dei Cantoni e dei Comuni.
+lumenti dei Cantoni e dei Comuni.
 
 Capitolo 2: Operazioni della Banca nazionale
 Art. 9
@@ -185,8 +184,7 @@ estere, nonché metalli preziosi e crediti in metalli preziosi oppure concludend
 d.
 
 emettere o riscattare (a pronti contanti o a termine) obbligazioni fruttifere
-proprie, come pure prodotti derivati su crediti, valori mobiliari e metalli
-preziosi ai sensi della lettera c;
+proprie, come pure prodotti derivati su crediti, valori mobiliari e metalli preziosi ai sensi della lettera c;
 
 e.
 
@@ -316,16 +314,12 @@ Modalità
 1 La Banca nazionale stabilisce l’aliquota delle riserve minime che le banche devono
 
 mediamente mantenere in un periodo determinato. Si considerano riserve minime le
-monete, le banconote e gli averi in giroconto presso la Banca nazionale che le
-banche detengono in franchi svizzeri.
+monete, le banconote e gli averi in giroconto presso la Banca nazionale che le banche detengono in franchi svizzeri.
 2 L’aliquota delle riserve minime non deve superare il 4 per cento degli impegni a
 
 breve scadenza in franchi svizzeri delle banche. Si considerano a breve scadenza gli
-impegni a vista o di una durata residua di tre mesi al massimo, come pure gli
-impegni nei confronti della clientela sotto forma di risparmio o di investimento
-(senza gli averi della previdenza vincolata). Purché lo scopo della legge lo consenta,
-determinate categorie di impegni possono essere esentate parzialmente o totalmente
-dall’obbligo delle riserve minime.
+impegni a vista o di una durata residua di tre mesi al massimo, come pure gli impegni nei confronti della clientela sotto forma di risparmio o di investimento (senza gli
+averi della previdenza vincolata). Purché lo scopo della legge lo consenta, determinate categorie di impegni possono essere esentate parzialmente o totalmente dall’obbligo delle riserve minime.
 4
 
 RS 235.1
@@ -368,8 +362,7 @@ Modalità
 1 Chiunque esercita un sistema di pagamento di elevato volume o un sistema di
 
 gestione delle operazioni su titoli deve, su richiesta, fornire tutte le informazioni
-necessarie alla Banca nazionale, metterle a disposizione la documentazione e
-consentirle di ispezionare gli impianti in loco.
+necessarie alla Banca nazionale, metterle a disposizione la documentazione e consentirle di ispezionare gli impianti in loco.
 2 La Banca nazionale può imporre esigenze minime per l’esercizio di sistemi di
 
 pagamento o di gestione delle operazioni su titoli dai quali risultano rischi per la
@@ -445,9 +438,8 @@ monetario ai crediti interbancari del medesimo periodo di tempo.
 
 dal quale risultano rischi per la stabilità del sistema finanziario non adempie le
 esigenze minime prescritte, la Banca nazionale ne informa le competenti autorità
-svizzere ed estere di vigilanza o sorveglianza. Essa osserva nella fattispecie le
-condizioni di cui all’articolo 21 capoverso 2 lettera b. Inoltre la Banca nazionale
-può:
+svizzere ed estere di vigilanza o sorveglianza. Essa osserva nella fattispecie le condizioni di cui all’articolo 21 capoverso 2 lettera b. Inoltre la Banca nazionale può:
+
 7
 
 951.11
@@ -511,8 +503,7 @@ Registro delle azioni, restrizioni di trasmissibilità
 registro delle azioni. Il Consiglio di banca disciplina i dettagli dell’iscrizione.
 2 L’iscrizione di un azionista è limitata a un massimo di 100 azioni. Tale limite non
 
-si applica agli enti e stabilimenti svizzeri di diritto pubblico, nonché alle banche
-cantonali ai sensi dell’articolo 3a della legge federale dell’8 novembre 19346 sulle
+si applica agli enti e stabilimenti svizzeri di diritto pubblico, nonché alle banche cantonali ai sensi dell’articolo 3a della legge federale dell’8 novembre 19346 sulle
 banche.
 5
 6
@@ -836,16 +827,15 @@ Requisiti
 
 1 Possono essere elette nella Direzione generale personalità di reputazione irrepren-
 
-sibile e con conoscenze affermate nel campo delle questioni monetarie, bancarie e finanziarie. Esse devono inoltre possedere la cittadinanza svizzera ed essere
-domiciliate in Svizzera.
+sibile e con conoscenze affermate nel campo delle questioni monetarie, bancarie e
+finanziarie. Esse devono inoltre possedere la cittadinanza svizzera ed essere domiciliate in Svizzera.
 2 I membri della Direzione generale non possono svolgere un’altra attività economi-
 
 ca, né rivestire cariche ufficiali nella Confederazione o in un Cantone. Il Consiglio
-di banca può ammettere eccezioni se l’assunzione del mandato è nell’interesse
-dell’adempimento dei compiti della Banca nazionale.
-3 I requisiti di cui al presente articolo si applicano anche ai supplenti dei membri
+di banca può ammettere eccezioni se l’assunzione del mandato è nell’interesse dell’adempimento dei compiti della Banca nazionale.
+3 I requisiti di cui al presente articolo si applicano anche ai supplenti dei membri del-
 
-della Direzione generale.
+la Direzione generale.
 Art. 45
 
 Revoca e nomina sostitutiva
@@ -923,12 +913,10 @@ Compiti
 1 L’organo di revisione verifica se la contabilità, il consuntivo annuale e la proposta
 
 di utilizzazione dell’utile iscritto a bilancio corrispondono alle esigenze legali.
-2 L’organo
+2 L’organo di revisione ha il diritto di prendere conoscenza in ogni momento dell’at-
 
-di revisione ha il diritto di prendere conoscenza in ogni momento
-dell’attività della Banca nazionale. La Banca deve tenere a sua disposizione tutti i
-documenti usuali e fornirgli le informazioni necessarie all’esercizio del suo obbligo
-di verifica.
+tività della Banca nazionale. La Banca deve tenere a sua disposizione tutti i documenti usuali e fornirgli le informazioni necessarie all’esercizio del suo obbligo di
+verifica.
 
 8
 
@@ -952,10 +940,9 @@ le sono tenuti al segreto d’ufficio e al segreto commerciale.
 2 L’obbligo di tutelare il segreto sussiste anche dopo la cessazione del mandato di
 
 organo della banca o del rapporto di lavoro.
-3 Chiunque
+3 Chiunque contravviene all’obbligo di tutelare il segreto d’ufficio e il segreto com-
 
-contravviene all’obbligo di tutelare il segreto d’ufficio e il segreto
-commerciale è punito con la detenzione o con la multa.
+merciale è punito con la detenzione o con la multa.
 4 Non è punibile chi è stato liberato dall’obbligo di tutelare il segreto con il consenso
 
 scritto dell’autorità superiore.
@@ -1011,9 +998,8 @@ b.
 
 Credito
 
-contro le decisioni del Consiglio federale concernenti la revoca di un
-membro del Consiglio di banca, della Direzione generale oppure di un
-supplente ai sensi degli articoli 41 e 45.
+contro le decisioni del Consiglio federale concernenti la revoca di un membro del Consiglio di banca, della Direzione generale oppure di un supplente
+ai sensi degli articoli 41 e 45.
 
 2 L’azione di diritto amministrativo al Tribunale federale è ammessa in caso di
 
@@ -1066,9 +1052,9 @@ iscritto.
 
 RS 220
 
-951.11
-
 Legge sulla Banca nazionale
+
+951.11
 
 2 Il diritto anteriore rimane applicabile all’iscrizione a bilancio dei crediti iscritti nel
 libro del debito convertiti in obbligazioni all’entrata in vigore della presente legge.
@@ -1082,13 +1068,10 @@ Art. 59
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:12
-Allegato n. II/5 art. 4:
+Data dell’entrata in vigore:12 1° maggio 2004
+Allegato n. II/5 art. 4: 1° gennaio 2005
 
 12
-
-1° maggio 2004
-1° gennaio 2005
 
 DCF del 24 mar. 2004 (RU 2004 2002)
 
@@ -1124,11 +1107,13 @@ decreto federale del 28 novembre 199616 concernente il rinnovo del privilegio d�
 
 II
 Gli atti legislativi qui appresso sono modificati come segue:
+
 1. Legge federale del 16 dicembre 194317 sull’organizzazione giudiziaria
 Art. 98 lett. abis
 ...
 Art. 116 lett. d
 ...
+
 2. Codice delle obbligazioni18
 Art. 1028 cpv. 2
 ...
@@ -1160,46 +1145,26 @@ Art. 1118
 3. Legge federale del 6 ottobre 198919 sulle finanze della Confederazione
 Art. 36 cpv. 3
 ...
+
 4. Legge federale del 18 marzo 199420 sui fondi di investimento
 Art. 64 e 70 cpv. 1 lett. d
 Abrogati
+
 5. Legge dell’8 novembre 193421 sulle banche
 Art. 1bis
 ...
 Art. 4
-1 Le banche devono disporre, su base individuale o consolidata, di fondi propri e
-
-liquidità adeguati.
-2 Il Consiglio federale definisce gli elementi dei fondi propri e delle liquidità. Stabi-
-
-lisce le esigenze minime tenendo conto del genere di attività e dei rischi. La
-Commissione delle banche è autorizzata a emanare prescrizioni di esecuzione.
-3 In casi particolari la Commissione delle banche può alleviare o inasprire le esigenze minime.
-4 La partecipazione qualificata di una banca in un’impresa estranea al suo settore
-
-finanziario o assicurativo non deve superare il 15 per cento dei suoi fondi propri.
-L’importo totale di queste partecipazioni non deve superare il 60 per cento dei fondi
-propri. Il Consiglio federale disciplina le eccezioni.
+...
 Capo quinto (art. 7–9)
 Abrogato
+Art. 23bis cpv. 3 e 4
+...
+Art. 46 cpv. 1
 
 19
 20
 21
 
-RS 611.0. La modificazione qui appresso é stata inserita nella L menzionata.
-RS 951.31
-RS 952.0. Le modificazioni qui appresso sono state inserite nella L menzionata.
-
-19
-
-951.11
-
-Credito
-
-Art. 23bis cpv. 3 e 4
-...
-Art. 46 cpv. 1
 h.
 
 abrogata
@@ -1208,10 +1173,18 @@ i.
 
 ...
 
+RS 611.0. La modificazione qui appresso é stata inserita nella L menzionata.
+RS 951.31
+RS 952.0. Le modificazioni qui appresso sono state inserite nella L menzionata.
+
+19
+
+951.11
 Art. 48
 ...
 Art. 49 cpv. 1 lett. e
 ...
+
 6. Legge del 24 marzo 199522 sulle borse
 Art. 10bis
 ...
@@ -1223,3 +1196,5 @@ Art. 34bis
 20
 
 RS 954.1. Le modificazioni qui appresso sono state inserite nella L menzionata.
+
+Credito
