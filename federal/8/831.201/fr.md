@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI)"
 short: "RAI"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20020101-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Règlement
 sur l’assurance-invalidité
 (RAI)1
-du 17 janvier 1961 (Etat le 29 janvier 2002)
+du 17 janvier 1961 (Etat le 11 juin 2002)
 
 Le Conseil fédéral suisse,
 vu l’article 86, 2e alinéa, de la loi fédérale du 19 juin 19592 sur l’assurance-invalidité (LAI3),
@@ -3096,13 +3096,16 @@ l’agencement et la situation quant aux moyens de communication répondent
 d.250 de centres de jour, publics ou reconnus d’utilité publique, qui accueillent
 principalement des invalides et qui leur permettent de se rencontrer et de
 participer à des programmes d’occupation ou de loisirs organisés à leur intention.
+1bis Des subventions peuvent également être allouées aux institutions visées à l’al. 1,
+let. a, b et d, qui ne prennent pas principalement en charge des invalides, pour autant
+qu’elles soient octroyées conformément à l’art. 104ter.251
 2 Les subventions s’élèvent au maximum:
 
-a.251 au tiers des frais considérés pour les ateliers et les homes mentionnés au 1er
+a.252 au tiers des frais considérés pour les ateliers et les homes mentionnés au 1er
 alinéa, lettres a et b;
-b.252 au quart des frais considérés pour les homes et les centres de jour mentionnés au 1er alinéa, lettres c et d.
+b.253 au quart des frais considérés pour les homes et les centres de jour mentionnés au 1er alinéa, lettres c et d.
 3 Les subventions ne sont allouées que si une planification cantonale ou intercantonale prouve que les ateliers, homes et centres de jour mentionnés au premier alinéa
-répondent à un besoin spécifique. L’Office fédéral édicte des directives à ce sujet.253
+répondent à un besoin spécifique. L’Office fédéral édicte des directives à ce sujet.254
 
 Art. 101
 
@@ -3111,22 +3114,7 @@ Dépenses considérées
 1 Pour toutes les institutions visées aux articles 99 et 100, sont prises en considéra-
 
 tion les dépenses:
-a.
 
-d’acquisition d’immeubles, à l’exclusion des terrains;
-
-b.
-
-de construction, d’agrandissement ou de rénovation de bâtiments;
-
-c.
-
-d’acquisition des agencements indispensables en vue de la création, conformément à la planification des besoins, de places nouvelles, supplémentaires
-ou correspondant à une conception nouvelle.254
-
-1bis Pour les institutions existantes visées aux articles 99 et 100, 1er alinéa, lettre a,
-
-les dépenses devant permettre de renouveler ou de compléter les agencements sont
 249
 250
 251
@@ -3136,32 +3124,48 @@ les dépenses devant permettre de renouveler ou de compléter les agencements so
 
 48
 
+a.
+
+d’acquisition d’immeubles, à l’exclusion des terrains;
+
+b.
+
+de construction, d’agrandissement ou de rénovation de bâtiments;
+
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 2927).
 Introduite par le ch. I de l’O du 7 juillet 1982 (RO 1982 1284). Nouvelle teneur selon le
 ch. I de l’O du 30 oct. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2927).
+Introduit par le ch. I de l'O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1374).
 Nouvelle selon l’art. 1er ch. 1 de l’O 2 du 29 nov. 1995 sur les mesures d’assainissement
 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 5518).
 Nouvelle teneur selon le ch. I de l’O du 7 juillet 1982, en vigueur depuis le 1er janv. 1983
 (RO 1982 1284).
-Introduit par le ch. I de l’O du 28 fév. 1996, en vigueur depuis le 1er avril 1996 (RO 1996
-1005).
-Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1998
-(RO 1996 3133).
-
-831.201
+Introduit par le ch. I de l’O du 28 fév. 1996, en vigueur depuis le 1er avril 1996
+(RO 1996 1005).
 
 RAI
 
+831.201
+
+c.
+
+d’acquisition des agencements indispensables en vue de la création, conformément à la planification des besoins, de places nouvelles, supplémentaires
+ou correspondant à une conception nouvelle.255
+
+1bis Pour les institutions existantes visées aux articles 99 et 100, 1er alinéa, lettre a,
+
+les dépenses devant permettre de renouveler ou de compléter les agencements sont
 également prises en considération. Ces dépenses n’entrent toutefois en ligne de
-compte que dans la mesure où le coût à l’unité atteint la limite fixée par le département.255
+compte que dans la mesure où le coût à l’unité atteint la limite fixée par le département.256
 2 Les dépenses qui ne servent qu’en partie aux fins visées par les articles 99 et 100
 
 seront considérées à juste proportion.
 3 Les dépenses résultant de la création de lieux de travail décentralisés d’ateliers au
 
-sens de l’art. 100, al. 1, let. a, ne sont pas prises en considération.256
-Art. 102257
+sens de l’art. 100, al. 1, let. a, ne sont pas prises en considération.257
+Art. 102258
 
 Dépôt et examen des demandes
 
@@ -3171,13 +3175,13 @@ demandes de subventions pour les projets mentionnés à l’article 101,
 1er alinéa, doivent être adressées à l’autorité compétente du canton sur le territoire
 duquel se situent les institutions concernées. Cette autorité examine si les demandes
 répondent aux besoins et les transmet, accompagnées d’une requête motivée, à
-l’office fédéral. L’office fédéral édicte des directives concernant les documents nécessaires à l’examen des demandes.258
+l’office fédéral. L’office fédéral édicte des directives concernant les documents nécessaires à l’examen des demandes.259
 2 L’office fédéral examine la demande; il détermine en particulier si le projet répond
 à un besoin, s’il est adapté à sa destination et si son exécution est urgente; il considère aussi l’importance des dépenses envisagées. L’examen des problèmes techniques et d’organisation posés par la construction est confié à l’Office fédéral des
-constructions et de la logistique259. L’office fédéral peut en outre demander l’avis
+constructions et de la logistique260. L’office fédéral peut en outre demander l’avis
 d’autres spécialistes en la matière.
 
-Art. 103260
+Art. 103261
 
 Décision
 
@@ -3186,10 +3190,6 @@ Décision
 La subvention n’est en principe accordée que si son octroi a été décidé par l’office
 fédéral, par écrit, avant l’acquisition d’immeubles, avant la construction, l’agrandissement et la rénovation de bâtiments ou avant l’acquisition d’agencements. Aucune
 décision préalable n’est nécessaire lorsque l’attente de ladite décision risque
-d’entraîner des désavantages majeurs ou que les investissements prévus sont de
-moindre importance.261
-2 La subvention n’est allouée que si le projet satisfait aux exigences prescrites et si
-les dépenses sont prévues avec mesure. 262
 
 255
 256
@@ -3198,8 +3198,9 @@ les dépenses sont prévues avec mesure. 262
 259
 260
 261
-262
 
+Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1998
+(RO 1996 3133).
 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO
 1996 3133).
 Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2001 89).
@@ -3210,9 +3211,6 @@ Nouvelle teneur selon le ch. I de l’O du 28 fév. 1996, en vigueur depuis le 1
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié)
 Nouvelle teneur selon le ch. 2 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
 (RO 1974 1594).
-Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1 janv. 1998 (RO 1997
-3038).
-Anciennement al. 1.
 
 49
 
@@ -3220,13 +3218,17 @@ Anciennement al. 1.
 
 Assurance-invalidité
 
+d’entraîner des désavantages majeurs ou que les investissements prévus sont de
+moindre importance.262
+2 La subvention n’est allouée que si le projet satisfait aux exigences prescrites et si
+les dépenses sont prévues avec mesure. 263
 3 La décision d’accorder la subvention est prise par l’office fédéral, sous réserve du
 
 compte final. Dans des cas particuliers, le montant de la subvention peut, moyennant
 accord préalable des parties intéressées, être fixé dans la décision déjà. En pareil cas,
-l’évolution de l’indice du coût de la construction, ainsi que des modifications indispensables du projet au cours des travaux, peuvent être réservées.263
+l’évolution de l’indice du coût de la construction, ainsi que des modifications indispensables du projet au cours des travaux, peuvent être réservées.264
 4 L’octroi de la subvention peut être subordonné à des conditions et à des
-charges. 264
+charges. 265
 
 Art. 104
 
@@ -3234,36 +3236,25 @@ Compte et paiement
 
 1 Après exécution du projet, un compte détaillé doit être présenté à l’office fédéral,
 
-accompagné des factures et des justificatifs de paiement.265
+accompagné des factures et des justificatifs de paiement.266
 2 La subvention est fixée définitivement d’après les dépenses prouvées et admises,
 
 puis elle est payée.
-Art. 104bis266 Remboursement de la subvention
+Art. 104bis267 Remboursement de la subvention
 1 Si, avant l’expiration d’un délai de vingt-cinq ans à compter du paiement final,
 
 l’établissement est détourné de son but ou transféré à un organisme responsable dont
 le caractère d’utilité publique n’est pas reconnu, la subvention doit être remboursée.
 Le montant à rembourser est diminué de 4 pour cent pour chaque année d’utilisation
-conforme à l’affectation prévue.267
+conforme à l’affectation prévue.268
 2 Le
 
 remboursement sera exigé par l’office fédéral dans un délai de cinq ans à
 compter du moment où la subvention a été détournée de son but.
 
-3 ...268
+3 ...269
 
-III. Subventions pour frais d’exploitation
-Art. 105269
-
-Centres de réadaptation et établissements
-
-1 Des subventions pour leurs frais d’exploitation sont allouées aux établissements et
-
-ateliers qui satisfont aux exigences prescrites à l’article 99 dans la mesure où les
-frais d’exploitation afférents aux mesures de réadaptation accordées par l’assurance
-ne sont pas couverts par les prestations prévues aux articles 12 à 20 LAI et, s’il
-s’agit de mesures touchant la formation scolaire spéciale et les soins aux mineurs,
-par les participations attendues des cantons, des communes et des parents.
+262
 263
 264
 265
@@ -3274,6 +3265,9 @@ par les participations attendues des cantons, des communes et des parents.
 
 50
 
+Introduit par le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1 janv. 1998 (RO 1997
+3038).
+Anciennement al. 1.
 Anciennement al. 2. Nouvelle teneur selon le ch. I de l’O du 7 juillet 1982, en vigueur
 depuis le 1er janv. 1983 (RO 1982 1284).
 Anciennement al. 3.
@@ -3283,55 +3277,111 @@ Introduit par le ch. 2 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1 janv. 1998
 (RO 1997 3038).
 Abrogé par le ch. I de l’O du 26 nov. 1997 (RO 1997 3038).
-Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
 
 831.201
 
 RAI
 
+Art. 104ter270 Contrat de prestations
+1 L’office fédéral peut accorder aux institutions visées à l’art. 100, al. 1, let. a, b et d,
+et al. 1bis des subventions sur la base d’un contrat d’une durée limitée à trois ans au
+plus portant sur les prestations considérées.
+2 L’office fédéral peut verser les subventions au canton pour autant que:
+
+a.
+
+le canton concerné, l’institution qui y a droit et toutes les autres institutions
+de ce canton faisant partie de la même catégorie qui sont visées à l’art. 100,
+al. 1, let. a, b ou d et prennent en charge le même groupe d’invalides acceptent cette manière de procéder; et que
+
+b.
+
+le canton concerné s’engage envers l’office fédéral à verser la subvention
+prévue sous forme d’acompte à l’institution qui y a droit et à en réclamer à
+l’office fédéral le remboursement sans intérêts jusqu’à concurrence de la
+subvention effectivement accordée à l’institution.
+
+3 Pour les institutions qui ne prennent pas principalement en charge des invalides, la
+
+subvention est impérativement versée selon les modalités prévues à l’al. 2.
+4 Le département édicte des directives concernant les détails de la procédure visée à
+l’al. 2.
+
+III. Subventions pour frais d’exploitation
+Art. 105271
+
+Centres de réadaptation et établissements
+
+1 Des subventions pour leurs frais d’exploitation sont allouées aux établissements et
+
+ateliers qui satisfont aux exigences prescrites à l’article 99 dans la mesure où les
+frais d’exploitation afférents aux mesures de réadaptation accordées par l’assurance
+ne sont pas couverts par les prestations prévues aux articles 12 à 20 LAI et, s’il
+s’agit de mesures touchant la formation scolaire spéciale et les soins aux mineurs,
+par les participations attendues des cantons, des communes et des parents.
 2 Les frais non couverts donnent lieu à des subventions pour chaque journée de sé-
 
-jour, d’école ou de formation et par assuré, de 30 francs au plus pour les écoles spéciales et de 15 francs au plus pour les autres centres de réadaptation.270 S’il subsiste
+jour, d’école ou de formation et par assuré, de 30 francs au plus pour les écoles spéciales et de 15 francs au plus pour les autres centres de réadaptation.272 S’il subsiste
 un déficit, l’assurance accorde une subvention supplémentaire jusqu’à concurrence
-de la moitié de celui-ci, mais de 15 francs au plus par jour.271
+de la moitié de celui-ci, mais de 15 francs au plus par jour.273
 3 Dans le cas des écoles spéciales, le nombre effectif des journées de séjour ou
 d’école peut être augmenté, en particulier lorsque l’effectif des classes doit être réduit pour des raisons d’ordre pédagogique ou en vue du versement d’indemnités
 pour des mesures de nature pédago-thérapeutique selon l’article 8ter, 2e alinéa, ainsi
+
+270
+
+Introduit par le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1374).
+271 Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
+272 Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1 janv. 1998
+(RO 1997 3038).
+273 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3133).
+
+51
+
+831.201
+
+Assurance-invalidité
+
 que pour les mesures de conseil, de soutien pédagogique et d’encouragement en faveur des assurés selon l’article 8, 4e alinéa, lettres b, c et d, qui fréquentent l’école
-publique. L’office fédéral édicte des directives à ce sujet.272
+publique. L’office fédéral édicte des directives à ce sujet.274
+Art. 106275
 
-Art. 106273
-
-Ateliers d’occupation permanente, homes et centres de jour274
+Ateliers d’occupation permanente, homes et centres de jour276
 
 1 Des subventions sont accordées aux ateliers qui satisfont aux exigences prescrites à
 
 l’article 100, 1er alinéa, lettre a, pour les frais supplémentaires découlant de l’occupation d’invalides.
 2 Des subventions sont accordées aux homes satisfaisant aux exigences prescrites à
 
-l’article 100, 1er alinéa, lettre b, pour les frais supplémentaires d’exploitation qui découlent de l’hébergement d’invalides mais ne peuvent être couverts par des prestations individuelles de l’assurance ou par des prestations des pouvoirs publics destinées à ces fins.275
+l’article 100, 1er alinéa, lettre b, pour les frais supplémentaires d’exploitation qui découlent de l’hébergement d’invalides mais ne peuvent être couverts par des prestations individuelles de l’assurance ou par des prestations des pouvoirs publics destinées à ces fins.277
 3 Des subventions sont accordées aux centres de jour satisfaisant aux exigences de
 
-l’article 100, 1er alinéa, lettre d, pour les frais supplémentaires d’exploitation qui découlent de l’organisation des loisirs d’invalides.276
+l’article 100, 1er alinéa, lettre d, pour les frais supplémentaires d’exploitation qui découlent de l’organisation des loisirs d’invalides.278
+3bis Des subventions pour frais d’exploitation peuvent également être allouées aux
+institutions visées à l’art. 100, al. 1, let. a, b et d, qui ne prennent pas principalement en charge des invalides, pour autant qu’elles soient octroyées
+conformément à l’art. 107bis.279
 4 Les subventions sont égales aux coûts supplémentaires visés aux 1er à 3e alinéas.
 
 Les subventions ne peuvent cependant dépasser l’excédent des dépenses pris en considération. Les subventions pour les lieux de travail décentralisés d’ateliers au sens
 de l’art. 100, al. 1, let a ne doivent pas dépasser les subventions qui seraient versées
-pour des postes de travail internes à ces ateliers. Le département édicte les prescriptions d’exécution nécessaires.277 278
-270
-271
-272
-273
+pour des postes de travail internes à ces ateliers. Le département édicte les prescriptions d’exécution nécessaires.280 281
+5 Les subventions ne sont allouées que si une planification cantonale ou intercantonale prouve qu’il existe un besoin spécifique. L’office fédéral édicte des directives à
+ce sujet.282
+
 274
 275
 276
 277
 278
+279
+280
+281
+282
 
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 1997, en vigueur depuis le 1 janv. 1998
-(RO 1997 3038).
-Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3133).
+52
+
 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO
 1996 3133).
 Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
@@ -3341,38 +3391,83 @@ Introduit par le ch. II 1 de l’O du 11 oct. 1972 (RO 1972 2560). Nouvelle tene
 ch. 2 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1594).
 Introduit par le ch. I de l’O du 7 juillet 1982, en vigueur depuis le 1er janv. 1983 (RO
 1982 1284).
+Introduit par le ch. I de l'O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1374).
 2e et 3e phrases introduites par le ch. I de l’O du 4 déc. 2000 (RO 2001 89).
 Anciennement al. 2. Nouvelle teneur selon le ch. I de l’O du 28 fév. 1996, en vigueur
 depuis le 1er avril 1996 (RO 1996 1005).
+Introduit par le ch. I de l’O du 28 fév. 1996, en vigueur depuis le 1er avril 1996 (RO 1996
+1005). Voir aussi les disp. fin. de cette modification à la fin de la présente ordonnance.
 
-51
+831.201
+
+RAI
+
+Art. 107283
+
+Décision
+
+1 Les subventions pour frais d’exploitation sont allouées sur présentation des comp-
+
+tes annuels contrôlés.
+2 Les demandes de subventions doivent être présentées à l’office fédéral dans les six
+
+mois qui suivent la clôture de l’exercice annuel. Ce délai peut être prolongé sur
+demande écrite avant son échéance, pour des raisons suffisantes. L’inobservation
+sans raison plausible du délai ordinaire ou du délai prolongé entraîne une réduction
+de la subvention d’un cinquième en cas de retard allant jusqu’à un mois, et d’un
+autre cinquième pour chaque mois de retard supplémentaire.
+3 L’office fédéral examine les demandes, détermine les frais à prendre en considération et fixe le montant des subventions. L’octroi des subventions peut être
+subordonné à des conditions et à des charges.
+4 Les
+
+bénéficiaires sont tenus de renseigner en tout temps l’office fédéral sur
+l’emploi des subventions et d’autoriser les organes de contrôle à visiter l’exploitation et à prendre connaissance de la comptabilité.
+Art. 107bis284 Contrat de prestations
+
+1 L’office fédéral peut accorder aux institutions visées à l’art. 100, al. 1, let. a, b et d,
+
+et al. 1bis des subventions pour frais d’exploitation sur la base d’un contrat d’une
+durée limitée à trois ans au plus portant sur les prestations considérées.
+2 L’office fédéral peut verser les subventions pour frais d’exploitation au canton
+
+pour autant que:
+a.
+
+le canton concerné, l’institution qui y a droit et toutes les autres institutions
+de ce canton faisant partie de la même catégorie qui sont visées à l’art. 100,
+al. 1, let. a, b ou d et prennent en charge le même groupe d’invalides acceptent cette manière de procéder; et que
+
+b.
+
+le canton concerné s’engage envers l’office fédéral à verser à l’institution
+qui y a droit la subvention prévue à titre d’avance et à en réclamer à l’office
+fédéral le remboursement sans intérêts jusqu’à concurrence de la subvention
+effectivement accordée à l’institution.
+
+3 Pour les institutions qui ne prennent pas principalement en charge des invalides, la
+
+subvention est impérativement versée selon les modalités prévues à l’al. 2.
+4 Le département édicte des directives concernant les détails de la procédure visée à
+l’al. 2.
+
+283
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1374).
+284 Introduit par le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1374).
+
+53
 
 831.201
 
 Assurance-invalidité
 
-5 Les subventions ne sont allouées que si une planification cantonale ou intercantonale prouve qu’il existe un besoin spécifique. L’office fédéral édicte des directives à
-ce sujet.279
-
-Art. 107
-
-Procédure
-
-1 Les
-
-subventions pour frais d’exploitation sont accordées sur présentation des
-comptes annuels contrôlés. Les demandes de subventions doivent être présentées à
-l’office fédéral dans les six mois qui suivent la clôture de l’exercice annuel. Ce délai
-peut être prolongé sur présentation d’une demande écrite. L’inobservation du délai
-sans raison plausible entraîne la perte du droit à la subvention.280
-2 L’office fédéral examine les demandes, détermine les frais à prendre en considération et fixe le montant des subventions. L’octroi des subventions peut être subordonné à des conditions et à des charges.281
-3 Les bénéficiaires sont tenus de renseigner en tout temps l’office fédéral sur l’emploi des subventions et d’autoriser les organes de contrôle à visiter l’exploitation et à
-prendre connaissance de la comptabilité.
-
 B. Les subventions aux associations centrales
 et aux organismes formant des spécialistes
 I. Associations centrales
-Art. 108282
+Art. 108285
 
 Bénéficiaires de subventions
 
@@ -3385,22 +3480,7 @@ leurs offres respectives.
 2 L’office fédéral conclut avec les organisations au sens de l’al. 1 des contrats de
 prestations d’une durée maximale de trois ans, portant sur les prestations considérées. S’il s’avère impossible de conclure un contrat, l’office fédéral rend une décision susceptible de recours sur le droit aux subventions.
 
-279
-
-Introduit par le ch. I de l’O du 28 fév. 1996, en vigueur depuis le 1er avril 1996 (RO 1996
-1005). Voir aussi les disp. fin. de cette modification à la fin de la présente ordonnance.
-280 Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
-281 Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
-282 Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 1199).
-
-52
-
-831.201
-
-RAI
-
-Art. 108bis283 Prestations considérées
+Art. 108bis286 Prestations considérées
 1 Des subventions sont accordées pour financer les prestations suivantes, à condition
 qu’elles soient fournies en Suisse, de manière appropriée et économique:
 
@@ -3425,20 +3505,38 @@ prestations visant à soutenir et encourager l’intégration des invalides.
 
 celle des assemblées générales ou des délégués, ni les dépenses occasionnées par des
 collectes ne donnent droit à des subventions.
-Art. 108ter284 Conditions
+Art. 108ter287 Conditions
 1 Des subventions ne sont accordées que si le besoin en prestations au sens de
 
 l’art. 108bis est prouvé. L’office fédéral édicte des directives à cet effet.
+
+285
+
+Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 1199).
+286 Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 1199). Voir aussi les disp. fin. de cette modification à la fin de la présente
+ordonnance.
+287 Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 1199). Voir aussi les disp. fin. de cette modification à la fin de la présente
+ordonnance.
+
+54
+
+831.201
+
+RAI
+
 2 Les organisations effectuent le relevé statistique des prestations et de leurs bénéfi-
 
 ciaires, remplissent les conditions relatives à la comptabilité et assurent la qualité
 des prestations fournies. L’office fédéral édicte des directives à cet effet.
-Art. 108quater285
+Art. 108quater288
 
 Mode de calcul et montant des subventions
 
 Le département détermine le mode de calcul et le montant des subventions.
-Art. 109286
+Art. 109289
 
 Subventions pour les frais de transport et l’accompagnement à domicile
 
@@ -3451,24 +3549,6 @@ destinés à favoriser le contact de ces personnes avec leur entourage.
 régional, cantonal, dans une région linguistique ou à l’échelon suisse, pour les frais
 de personnel relatifs à l’aide aux personnes invalides dans le cadre de l’accompagnement à domicile. Le maximum pris en considération est de quatre heures
 d’aide par personne handicapée et par semaine.
-283
-
-Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000
-1199). Voir aussi les disp. fin. de cette modification à la fin de la présente ordonnance.
-284 Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000
-1199). Voir aussi les disp. fin. de cette modification à la fin de la présente ordonnance.
-285 Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000
-1199). Voir aussi les disp. fin. de cette modification à la fin de la présente ordonnance.
-286 Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 1199). Voir aussi les disp. fin. de cette modification à la fin de la présente
-ordonnance.
-
-53
-
-831.201
-
-Assurance-invalidité
-
 3 Le département détermine le mode de calcul et le montant des subventions. Cellesci s’élèvent au plus aux quatre cinquièmes des frais considérés.
 4 Les subventions ne sont accordées que pour des prestations fournies en Suisse de
 manière appropriée et économique. L’office fédéral définit les prestations dans le
@@ -3476,8 +3556,8 @@ détail. Ni l’activité des comités, ni celle des assemblées générales ou 
 ni les dépenses occasionnées par des collectes ne donnent droit à des subventions.
 5 Les art. 108ter et 110, al. 1, 2 et 5, RAI sont applicables par analogie.
 
-Art. 109bis287
-Art. 110288
+Art. 109bis290
+Art. 110291
 
 Procédure
 
@@ -3485,18 +3565,44 @@ Procédure
 
 vent soumettre à l’office fédéral une requête. L’office fédéral détermine, en relation
 avec la conclusion d’un contrat de prestations, quels sont les documents à remettre.
-2 L’office fédéral détermine, durant la durée du contrat de prestations, les documents
-qui doivent lui être remis au plus tard dans les six mois à compter de la fin de
-l’exercice annuel. Ce délai peut être prolongé sur demande écrite. L’inobservation
-du délai sans raison plausible entraîne la perte du droit à la subvention.
+
+288
+
+Introduit par le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 1199). Voir aussi les disp. fin. de cette modification à la fin de la présente
+ordonnance.
+289 Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 1199). Voir aussi les disp. fin. de cette modification à la fin de la présente
+ordonnance.
+290 Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Abrogé par le ch. I de l’O du
+4 déc. 2000 (RO 2001 89).
+291 Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 1199).
+
+55
+
+831.201
+
+Assurance-invalidité
+
+2 L’office fédéral détermine les documents qui doivent lui être remis pendant la
+
+durée du contrat de prestations au plus tard dans les six mois à compter de la fin
+de l’exercice annuel. Ce délai peut être prolongé sur demande écrite avant son
+échéance, pour des raisons suffisantes. L’inobservation sans raison plausible du
+délai ordinaire ou du délai prolongé entraîne une réduction de la subvention d’un
+cinquième en cas de retard allant jusqu’à un mois, et d’un autre cinquième pour
+chaque mois de retard supplémentaire.292
 3 Les versements de subventions se font en deux tranches par an.
-4 Le versement d’une subvention plus élevée, en échange de prestations élargies excédant celles prévues dans le contrat, ne peut intervenir qu’exceptionnellement durant la durée du contrat de prestations et moyennant une modification du contrat.
+4 Le versement d’une subvention plus élevée, en échange de prestations élargies ex-
+
+cédant celles prévues dans le contrat, ne peut intervenir qu’exceptionnellement durant la durée du contrat de prestations et moyennant une modification du contrat.
 5 L’organisation est tenue de renseigner en tout temps l’office fédéral sur l’emploi
 des subventions et d’autoriser les organes de contrôle à prendre connaissance de la
 comptabilité.
 
 II. Organismes formant des spécialistes
-Art. 111289
+Art. 111293
 
 Bénéficiaires
 
@@ -3506,22 +3612,7 @@ blics ou d’utilité publique, qui assurent la formation ou le perfectionnement
 à toutes les personnes remplissant les conditions d’âge et de formation préalable.
 2 Sont réputées spécialistes en matière de réadaptation professionnelle:
 
-287
-
-Introduit par le ch. I de l’O du 29 juin 1983 (RO 1983 912). Abrogé par le ch. I de l’O du
-4 déc. 2000 (RO 2001 89).
-288 Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 1199).
-289 Nouvelle teneur selon le ch. 2 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
-(RO 1974 1594).
-
-54
-
-831.201
-
-RAI
-
-a.290 les personnes assurant la formation scolaire spéciale et l’éducation des assurés invalides âgés de moins de 20 ans ou chargées de l’assistance aux mineurs impotents;
+a.294 les personnes assurant la formation scolaire spéciale et l’éducation des assurés invalides âgés de moins de 20 ans ou chargées de l’assistance aux mineurs impotents;
 b.
 
 les personnes chargées de l’orientation et de la formation professionnelle des
@@ -3536,85 +3627,55 @@ Art. 112
 
 Frais considérés
 
-1 Sont pris en compte les salaires déterminants au sens de la LAVS291 et les charges
+1 Sont pris en compte les salaires déterminants au sens de la LAVS295 et les charges
 
-sociales, dans la mesure où ces dépenses sont nécessaires à la formation et au perfectionnement judicieux de spécialistes en matière de réadaptation professionnelle.
-L’office fédéral fixe le montant des frais à prendre en considération.292
+sociales, dans la mesure où ces dépenses sont nécessaires à la formation et au perfec292
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1374).
+293 Nouvelle teneur selon le ch. 2 de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
+(RO 1974 1594).
+294 Nouvelle teneur selon le ch. I de l’O du 13 sept. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 4382).
+295 RS 831.10
+
+56
+
+831.201
+
+RAI
+
+tionnement judicieux de spécialistes en matière de réadaptation professionnelle.
+L’office fédéral fixe le montant des frais à prendre en considération.296
 2 Les frais peuvent être estimés empiriquement lorsqu’il s’agit de cours réguliers
 
 mais qui ne sont qu’en partie destinés à la formation et au perfectionnement de spécialistes en matière de réadaptation professionnelle.
 3 Les subventions ne seront accordées en raison de cours occasionnels que si le pro-
 
 gramme et le budget sont approuvés par l’office fédéral avant le début de ces cours.
-Art. 113293
+Art. 113297
 
 Montant des subventions
 
 1 Les subventions s’élèvent au plus aux quatre cinquièmes des dépenses prises en
 
 considération selon l’article 112.
-2 Les subventions aux cours occasionnels ne doivent pas dépasser l’excédent de dépenses pris en considération.294
+2 Les subventions aux cours occasionnels ne doivent pas dépasser l’excédent de dépenses pris en considération.298
 
-...295
-Art. 114296
+...299
+Art. 114300
 1 Les organismes formant des spécialistes de la réadaptation professionnelle, s’ils
+veulent obtenir des subventions, doivent présenter à l’office fédéral, avec la première demande de subventions, une requête en reconnaissance de leur droit aux subventions. Ils donneront notamment des indications sur leur organisation, leur programme d’activité et leur situation financière.301
+2 Si le droit aux subventions est en principe reconnu, les subventions prévues à l’art.
+113 sont versées sur la base du décompte du cours ou du compte annuel arrêté et
+contrôlé.302
+3 Le décompte du cours doit être présenté à l’office fédéral dans les trois mois suivant la clôture du cours et le compte annuel dans les six mois à compter de la fin de
+l’exercice annuel. Ces délais peuvent être prolongés sur demande écrite avant leur
+échéance, pour des raisons suffisantes. L’inobservation sans raison plausible des
+délais ordinaires ou prolongés entraîne une réduction de la subvention d’un cinquième en cas de retard allant jusqu’à un mois, et d’un autre cinquième pour chaque
+mois de retard supplémentaire.303
 
-veulent obtenir des subventions, doivent présenter à l’office fédéral, avec la première demande de subventions, une requête en reconnaissance de leur droit aux sub-
-
-290
-291
-292
-293
-294
-295
 296
-
-Nouvelle teneur selon le ch. I de l’O du 13 sept. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 4382).
-RS 831.10
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1980 (RO 1980 1972).
-Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
-Introduit par le ch. II de l’O du 5 juillet 1978, en vigueur depuis le 1er janv. 1979 (RO
-1978 1172).
-Titre abrogé par le ch. I de l’O du 2 fév. 2000 (RO 2000 1199).
-Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
-
-55
-
-831.201
-
-Assurance-invalidité
-
-ventions. Ils donneront notamment des indications sur leur organisation, leur programme d’activité et leur situation financière.297
-2 Si la vocation à être subventionné est en principe reconnue, les subventions pré-
-
-vues à l’art. 113 sont versées sur la base du décompte du cours ou du compte annuel
-arrêté et contrôlé. Le décompte du cours doit être présenté à l’office dans les trois
-mois suivant la clôture du cours et le compte annuel dans les six mois à compter de
-la fin de l’exercice annuel. Ces délais peuvent être prolongés sur demande écrite.
-L’inobservation des délais sans raison plausible entraîne la perte du droit à la subvention.298
-3 L’office fédéral examine les comptes et fixe le montant des subventions. Les dé-
-
-penses urgentes peuvent donner lieu à des avances et exceptionnellement à des prêts
-à titre gratuit. L’octroi de subventions et de prêts peut être subordonné à des conditions et à des charges.
-4 Les bénéficiaires sont tenus de renseigner en tout temps l’office fédéral sur l’emploi des subventions et d’autoriser les organes de contrôle à prendre connaissance de
-la comptabilité.
-5 ...299
-
-Chapitre IX.300 Dispositions finales et transitoires
-Art. 115301
-Art. 116302
-Art. 117
-
-Entrée en vigueur et exécution
-
-1 Le présent règlement prend effet au 1er janvier 1961. Il est également applicable
-
-aux demandes de prestations déposées en 1960 mais non encore liquidées à la date
-de son entrée en vigueur.
-2 ...303
-3 Le département est chargé de l’exécution.
-
 297
 298
 299
@@ -3623,28 +3684,79 @@ de son entrée en vigueur.
 302
 303
 
-56
-
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 1980 (RO 1980 1972).
+Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
+Introduit par le ch. II de l’O du 5 juillet 1978, en vigueur depuis le 1er janv. 1979 (RO
+1978 1172).
+Titre abrogé par le ch. I de l’O du 2 fév. 2000 (RO 2000 1199).
+Nouvelle teneur selon le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
 Nouvelle teneur selon le ch. I de l’O du 2 fév. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1199).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 89).
-Introduit par le ch. II 1 de l’O du 11 oct. 1972 (RO 1972 2560). Abrogé par le ch. I de l’O
-du 4 déc. 2000 (RO 2001 89).
+Nouvelle teneur selon le ch. I de l'O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1374).
+Introduit par le ch. I de l'O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1374).
+
+57
+
+831.201
+
+Assurance-invalidité
+
+4 L’office fédéral examine les comptes et fixe le montant des subventions. Les dé-
+
+penses urgentes peuvent donner lieu à des avances et exceptionnellement à des prêts
+à titre gratuit. L’octroi de subventions et de prêts peut être subordonné à des conditions et à des charges.304
+5 Les bénéficiaires sont tenus de renseigner en tout temps l’office fédéral sur l’emploi des subventions et d’autoriser les organes de contrôle à prendre connaissance de
+la comptabilité.305
+
+Chapitre IX.306 Dispositions finales et transitoires
+Art. 115307
+Art. 116308
+Art. 117
+
+Entrée en vigueur et exécution
+
+1 Le présent règlement prend effet au 1er janvier 1961. Il est également applicable
+
+aux demandes de prestations déposées en 1960 mais non encore liquidées à la date
+de son entrée en vigueur.
+2 ...309
+3 Le département est chargé de l’exécution.
+
+Disposition finale de la modification du 7 juillet 1982310
+Les modifications de l’article 48, 3e et 4e alinéas, RAVS311 s’appliquent par analogie
+aux cas d’assurance qui se sont réalisés avant le moment de l’entrée en vigueur. Cependant, des prestations dans de tels cas ne sont versées que sur demande et qu’à
+partir du moment de l’entrée en vigueur.
+
+304
+305
+
+306
+307
+308
+309
+310
+311
+
+58
+
+Anciennement al. 3.
+Introduit par le ch. II 1 de l’O du 11 oct. 1972 (RO 1972 2507). Abrogé par le ch. I de l'O
+du 4 déc. 2000 (RO 2001 89). Nouvelle teneur selon le ch. I de l'O du 24 avril 2002, en
+vigueur depuis le 1er juin 2002 (RO 2002 1374).
 Nouvelle numérotation selon le ch. II de l’ACF du 15 janv. 1968 (RO 1968 43).
 Abrogé par le ch. I de l’O du 15 juin 1992 (RO 1992 1251).
 Abrogé par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
 Abrogé par le ch. I de l’ACF du 15 janv. 1968 (RO 1968 43).
+RO 1982 1284
+RS 831.101
 
 831.201
 
 RAI
 
-Disposition finale de la modification du 7 juillet 1982304
-Les modifications de l’article 48, 3e et 4e alinéas, RAVS305 s’appliquent par analogie
-aux cas d’assurance qui se sont réalisés avant le moment de l’entrée en vigueur. Cependant, des prestations dans de tels cas ne sont versées que sur demande et qu’à
-partir du moment de l’entrée en vigueur.
-
-Dispositions finales de la modification du 21 janvier 1987306
+Dispositions finales de la modification du 21 janvier 1987312
 1 Si le droit à une indemnité journalière au sens de l’article 21bis prend naissance à
 
 l’entrée en vigueur de la présente modification, une rente en cours à ce moment-là
@@ -3654,83 +3766,83 @@ est supprimée à la même date. L’article 20ter, 2e alinéa, est applicable.
 
 qui appliquent des mesures médicales en milieu hospitalier sont versées pour la dernière fois pour l’exercice d’exploitation de l’année 1987.
 
-Dispositions finales de la modification du 1er juillet 1987307
+Dispositions finales de la modification du 1er juillet 1987313
 1 La nouvelle teneur de l’article 28 LAI vaut également, dès son entrée en vigueur,
 pour les rentes versées à des personnes résidant à l’étranger. La Caisse suisse de
 compensation examine d’office si elle peut octroyer une prestation de secours au
 sens de l’article 76 LAI aux ressortissants suisses dont le degré de l’invalidité est inférieur à 50 pour cent. Jusqu’au moment où cet examen est terminé, ces personnes
 touchent la rente qu’elles recevaient jusqu’ici.
-2 Les subventions allouées selon l’article 72 LAI308 sont versées pour la dernière fois
+2 Les subventions allouées selon l’article 72 LAI314 sont versées pour la dernière fois
 
 pour l’exercice 1987.
 
-304
-305
-306
-307
-308
+Dispositions finales de la modification du 15 juin 1992315
+La modification du règlement s’applique à chaque office AI et à chaque caisse de
+compensation concernés, dès l’entrée en vigueur de la loi cantonale d’introduction
+ou dès l’entrée en activité de l’office AI pour les assurés résidant à l’étranger.
 
-RO 1982 1284
-RS 831.101
+Dispositions finales de la modification du 27 septembre 1993316
+Les nouvelle dispositions de l’article 21bis, 1er et 4e alinéas, lettre a, s’appliquent à la
+fixation d’indemnités journalières lorsque le droit à celles-ci naît après l’entrée en
+vigueur de la présente modification.
+
+312
+313
+314
+315
+316
+
 RO 1987 456
 RO 1987 1088
 Pour la teneur de l’art. 72, abrogé, voir RO 1959 857 1968 29.
+RO 1992 1251
+RO 1993 2925
 
-57
+59
 
 831.201
 
 Assurance-invalidité
 
-Dispositions finales de la modification du 15 juin 1992309
-La modification du règlement s’applique à chaque office AI et à chaque caisse de
-compensation concernés, dès l’entrée en vigueur de la loi cantonale d’introduction
-ou dès l’entrée en activité de l’office AI pour les assurés résidant à l’étranger.
-
-Dispositions finales de la modification du 27 septembre 1993310
-Les nouvelle dispositions de l’article 21bis, 1er et 4e alinéas, lettre a, s’appliquent à la
-fixation d’indemnités journalières lorsque le droit à celles-ci naît après l’entrée en
-vigueur de la présente modification.
-
-Dispositions finales de la modification du 29 novembre 1995311
+Dispositions finales de la modification du 29 novembre 1995317
 Les annonces de projet complètes et correctement formulées qui ont été déposées
 auprès de l’Office fédéral des assurances sociales jusqu’au 31 décembre 1995 pourront, selon la pratique en vigueur jusqu’au 31 décembre 1995 pour les cas où il
 existe un intérêt majeur, bénéficier d’une subvention d’un montant correspondant à
 la moitié des frais pris en considération.
 
-Dispositions finales de la modification du 28 février 1996312
+Dispositions finales de la modification du 28 février 1996318
 Dès le 1er juillet 1996, la preuve du besoin au sens de l’article 106, 5e alinéa, devra
 être fournie pour les subventions aux frais d’exploitation des nouvelles institutions
 ou des institutions pour lesquelles des modifications d’ordre conceptuel ou quantitatif ont été prévues.
 Dès le 1er janvier 1998, la preuve du besoin sera requise pour chaque institution qui
 déposé une demande.
 
-309
-310
-311
-312
+Dispositions finales de la modification du 30 octobre 1996319
+1 Dès l’entrée en vigueur de la présente modification, la preuve du besoin au sens de
+l’article 108 doit être fournie pour toute nouvelle offre de prestations de services.
+2 A partir du 1er janvier 2000, la preuve du besoin au sens de l’article 108 sera requise pour toutes les offres de prestations de services.
 
-58
+Dispositions finales de la modification du 25 novembre 1996320
+Les coûts des prestations octroyées selon les articles 8 à 12 ne seront assumés par
+l’assurance que jusqu’à l’expiration de la garantie de paiement.
 
-RO 1992 1251
-RO 1993 2925
+317
+318
+319
+320
+
+60
+
 RO 1995 5518
 RO 1996 1005
+RO 1996 2927
+RO 1996 3133
 
 831.201
 
 RAI
 
-Dispositions finales de la modification du 30 octobre 1996313
-1 Dès l’entrée en vigueur de la présente modification, la preuve du besoin au sens de
-l’article 108 doit être fournie pour toute nouvelle offre de prestations de services.
-2 A partir du 1er janvier 2000, la preuve du besoin au sens de l’article 108 sera requise pour toutes les offres de prestations de services.
-
-Dispositions finales de la modification du 25 novembre 1996314
-Les coûts des prestations octroyées selon les articles 8 à 12 ne seront assumés par
-l’assurance que jusqu’à l’expiration de la garantie de paiement.
-
-Dispositions finales de la modification du 2 février 2000315
+Dispositions finales de la modification du 2 février 2000321
 1 La subvention versée en vertu de l’art. 108quater RAI au partenaire contractuel correspond pour les années 2001 à 2003 au maximum de la subvention versée pour
 l’année comptable 1998, adaptée annuellement à l’indice des prix selon estimation
 de l’administration fédérale. Demeure réservé le versement de subventions pour des
@@ -3750,24 +3862,10 @@ de 3 % au maximum et, pour les années 2002 et 2003, un supplément annuel de 1 
 au maximum, calculés sur le montant total des subventions versées pour l’année
 comptable 1998 et correspondant à ce type de prestations.
 
-313
-314
-315
-
-RO 1996 2927
-RO 1996 3133
-RO 2000 1199
-
-59
-
-831.201
-
-Assurance-invalidité
-
-Dispositions finales de la modification du 4 décembre 2000316
+Dispositions finales de la modification du 4 décembre 2000322
 1 Les mesures de réadaptation qui ont été entamées au moment de la présente modification sont régies par les dispositions du présent règlement et de l’ordonnance du
 26 mai 1961 concernant l’assurance-vieillesse, survivants et invalidité facultative
-des ressortissants suisses résidant à l’étranger317, dans leur teneur valable jusqu’au
+des ressortissants suisses résidant à l’étranger323, dans leur teneur valable jusqu’au
 31 décembre 2000, pour autant qu’elles soient plus favorables aux personnes concernées.
 2 Les nouvelles dispositions sur les mesures de réadaptation sont également appli-
 
@@ -3777,10 +3875,18 @@ prestations ne peut toutefois prendre effet avant l’entrée en vigueur de la p
 modification.
 3 La durée de validité de l’art. 69, al. 4, deuxième phrase, est limitée à trois ans.
 
-316
-317
+321
+322
+323
 
-60
-
+RO 2000 1199
 RO 2001 89
 RS 831.111
+
+61
+
+831.201
+
+62
+
+Assurance-invalidité
