@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Legge federale dell' 8 ottobre 1999 sull'aiuto alle università e la cooperazione nel settore universitario (Legge sull'aiuto alle università, LAU)"
 short: "LAU"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20000401-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore universitario
 414.20
 
 (Legge sull’aiuto alle università; LAU)
-dell’8 ottobre 1999 (Stato 18 aprile 2000)
+dell’8 ottobre 1999 (Stato 28 gennaio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 63 e 64 della Costituzione federale1;
@@ -65,7 +65,8 @@ universitaria intercantonale del 2 febbraio 19973;
 
 b.
 
-realizzare la parità di opportunità tra donne e uomini a tutti i livelli universitari;
+realizzare la parità di opportunità tra donne e uomini a tutti i livelli
+universitari;
 
 c.
 
@@ -160,9 +161,10 @@ Art. 6
 
 Competenze
 
-1 La convenzione di cooperazione può dichiarare la Conferenza universitaria sviz-
+1 La
 
-zera competente per:
+convenzione di cooperazione può dichiarare la Conferenza universitaria
+svizzera competente per:
 a.
 
 emanare ordinamenti quadro sulla durata normale degli studi e il riconoscimento di unità di corsi e di diplomi finali che vincolano tutte le parti interessate;
@@ -189,10 +191,11 @@ f.
 emanare direttive per la valorizzazione delle conoscenze acquisite nel settore
 della ricerca.
 
-2 La Conferenza universitaria svizzera formula raccomandazioni concernenti la col-
+2 La
 
-laborazione, la pianificazione pluriennale e una ripartizione equilibrata dei compiti
-nel settore universitario, all’attenzione della Confederazione e dei Cantoni universitari.
+Conferenza universitaria svizzera formula raccomandazioni concernenti la
+collaborazione, la pianificazione pluriennale e una ripartizione equilibrata dei compiti nel settore universitario, all’attenzione della Confederazione e dei Cantoni
+universitari.
 Art. 7
 
 Accreditamento e garanzia della qualità
@@ -209,20 +212,23 @@ definire le esigenze relative alla garanzia della qualità e verificare regolarm
 
 b.
 
-formulare proposte per attuare a livello nazionale una procedura che consenta di accreditare le istituzioni che intendono ottenere l’accreditamento per
-se stesse oppure per taluni dei loro cicli di studio;
+formulare proposte per attuare a livello nazionale una procedura che
+consenta di accreditare le istituzioni che intendono ottenere l’accreditamento
+per se stesse oppure per taluni dei loro cicli di studio;
 
 c.
 
-verificare in base alle direttive stabilite dalla Conferenza universitaria la legittimità dell’accreditamento.
+verificare in base alle direttive stabilite dalla Conferenza universitaria la
+legittimità dell’accreditamento.
 
 3 La convenzione di
 
 cooperazione stabilisce le modalità tecniche, in particolare
 quelle che concernono l’organizzazione e il finanziamento.
-4 La Confederazione assume al massimo il 50 per cento delle spese relative alla sor-
+4 La Confederazione assume al massimo il 50 per cento delle spese relative alla
 
-veglianza della garanzia della qualità e all’accreditamento che danno diritto al sussidio.
+sorveglianza della garanzia della qualità e all’accreditamento che danno diritto al
+sussidio.
 Art. 8
 
 Cooperazione con l’organo comune delle direzioni
@@ -230,7 +236,6 @@ delle università svizzere
 
 La Conferenza universitaria svizzera collabora con l’organo comune delle direzioni
 delle università svizzere.
-
 3
 
 414.20
@@ -387,7 +392,9 @@ Calcolo del sussidio
 funzione delle loro prestazioni in materia d’insegnamento e di ricerca.
 2 Per la quota relativa all’insegnamento sono versati segnatamente contributi per
 
-studente. Questi contributi sono calcolati in particolare sulla base della durata regolamentare degli studi e dell’appartenenza degli studenti a determinate discipline accademiche.
+studente. Questi contributi sono calcolati in particolare sulla base della durata
+regolamentare degli studi e dell’appartenenza degli studenti a determinate discipline
+accademiche.
 
 5
 
@@ -395,10 +402,9 @@ studente. Questi contributi sono calcolati in particolare sulla base della durat
 
 Scuola universitaria
 
-3 Per il calcolo della quota relativa alla ricerca si tiene conto segnatamente di presta-
-
-zioni nel campo della ricerca e dell’acquisizione di fondi di terzi (Fondo nazionale
-svizzero, fondi di progetti dell’Unione europea, fondi della Commissione della tecnologia e dell’innovazione, fondi privati e pubblici).
+3 Per il calcolo della quota relativa alla ricerca si tiene conto segnatamente di prestazioni nel campo della ricerca e dell’acquisizione di fondi di terzi (Fondo nazionale
+svizzero, fondi di progetti dell’Unione europea, fondi della Commissione della
+tecnologia e dell’innovazione, fondi privati e pubblici).
 4 Al massimo il 10 per cento dell’importo globale annuo va ripartito in funzione del
 
 rapporto tra il numero di studenti stranieri immatricolati nelle singole università
@@ -414,19 +420,19 @@ Art. 16
 
 Disposizioni d’esecuzione
 
-1 Il Consiglio federale emana le disposizioni d’esecuzione. Determina le basi di cal-
+1 Il Consiglio federale emana le disposizioni d’esecuzione. Determina le basi di
 
-colo e definisce la ponderazione dei criteri di calcolo.
+calcolo e definisce la ponderazione dei criteri di calcolo.
 2 Consulta la Conferenza universitaria svizzera.
 
-Art. 17
+Art. 174
 
 Contributi fissi agli istituti
 
-Il Consiglio federale può concludere contratti di prestazioni con gli istituti che
-hanno diritto a un sussidio e versare loro un contributo fisso alle spese di gestione
-invece di un sussidio calcolato conformemente all’articolo 15. Questo contributo
-non deve superare il 45 per cento delle spese di gestione effettive.
+Il Gruppo della scienza e della ricerca può concludere contratti di prestazioni con gli
+istituti che hanno diritto a un sussidio e versare loro un contributo fisso alle spese di
+gestione invece di un sussidio calcolato conformemente all’articolo 15. Questo
+contributo non deve superare il 45 per cento delle spese di gestione effettive.
 
 Sezione 4: Sussidi agli investimenti
 Art. 18
@@ -449,19 +455,23 @@ l’acquisto e l’installazione di apparecchi scientifici, macchine e attrezzat
 come pure di mezzi informatici, che comportano una spesa superiore a
 300 000 franchi per il singolo caso;
 
-3 I sussidi sono concessi per progetti economici e conformi alle esigenze della ripar-
+3 I sussidi sono concessi per progetti economici e conformi alle esigenze della ripartizione dei compiti e della collaborazione tra le scuole universitarie.
+4
 
-tizione dei compiti e della collaborazione tra le scuole universitarie.
-4 La quota finanziata dalla Confederazione ammonta al massimo al 30-55 per cento
-
-delle spese, a seconda della capacità finanziaria del Cantone universitario; ammonta
-al 45 per cento al massimo per gli istituti che hanno diritto a un sussidio.
 6
+
+Nuovo testo giusta il n. II 3 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
+(RU 2003 187 188; FF 2001 3431).
 
 Aiuto alle università - LF
 
 414.20
 
+4 La quota finanziata dalla Confederazione ammonta al massimo al 30-55 per cento
+
+delle spese, a seconda della capacità finanziaria del Cantone universitario; ammonta
+al 45 per cento al massimo per gli istituti che hanno diritto a un sussidio.
 5 Non sono sussidiabili, in particolare:
 
 a.
@@ -510,6 +520,12 @@ partecipano ai progetti devono fornire un proprio contributo adeguato.
 
 buto che il beneficiario è tenuto a fornire conformemente al capoverso 2.
 
+7
+
+414.20
+
+Scuola universitaria
+
 Capitolo 4: Competenza di concludere accordi internazionali
 Art. 22
 1 Nel settore delle scuole universitarie, il Consiglio federale è autorizzato a conclu-
@@ -528,15 +544,7 @@ c.
 partecipazione a programmi promozionali internazionali.
 
 2 Tiene conto delle competenze dei Cantoni e ne tutela gli interessi.
-
-7
-
-414.20
-
-Scuola universitaria
-
 3 Prima di concludere un accordo, consulta i Cantoni, la Conferenza universitaria
-
 svizzera e le direzioni delle università interessate.
 4 Su questioni importanti consulta anche gli studenti.
 5 Può delegare al Dipartimento la competenza di concludere accordi quando questi
@@ -555,35 +563,17 @@ Art. 24
 
 Diritto previgente: abrogazione
 
-La legge federale del 22 marzo 19914 sull’aiuto alle università è abrogata.
+La legge federale del 22 marzo 19915 sull’aiuto alle università è abrogata.
 Art. 25
 
 Modifica del diritto vigente
 
-La legge del 9 ottobre 19925 sulla statistica federale è modificata come segue:
+La legge del 9 ottobre 19926 sulla statistica federale è modificata come segue:
 Art. 10 cpv. 3ter
 ...
 
-Sezione 2: Disposizioni d’attuazione e transitorie
-Art. 26
-
-Costituzione e scioglimento della Conferenza universitaria svizzera
-
-1 La Conferenza universitaria svizzera svolge i suoi compiti dal momento in cui e
-
-fintanto che più della metà dei possibili contraenti da parte dei Cantoni hanno aderito alla convenzione.
-2 Se la Conferenza universitaria svizzera non può assumere o svolgere i suoi compiti, il Consiglio federale prende provvedimenti per versare gli aiuti finanziari.
-
-Art. 27
-
-Calcolo dei sussidi di base
-
-1 Il sistema di calcolo dei sussidi di base previsto dalla presente legge è introdotto
-
-progressivamente.
-
-4
 5
+6
 
 8
 
@@ -594,11 +584,31 @@ Aiuto alle università - LF
 
 414.20
 
+Sezione 2: Disposizioni d’attuazione e transitorie
+Art. 26
+
+Costituzione e scioglimento della Conferenza universitaria svizzera
+
+1 La Conferenza universitaria svizzera svolge i suoi compiti dal momento in cui e
+
+fintanto che più della metà dei possibili contraenti da parte dei Cantoni hanno
+aderito alla convenzione.
+2 Se
+
+la Conferenza universitaria svizzera non può assumere o svolgere i suoi
+compiti, il Consiglio federale prende provvedimenti per versare gli aiuti finanziari.
+Art. 27
+
+Calcolo dei sussidi di base
+
+1 Il sistema di calcolo dei sussidi di base previsto dalla presente legge è introdotto
+
+progressivamente.
 2 Nel primo anno, viene versato il 25 per cento, nel secondo anno il 50 per cento, nel
 
 terzo anno il 75 per cento e nel quarto anno il 100 per cento dei sussidi di base
 conformemente all’articolo 15. L’importo rimanente è ripartito tra gli aventi diritto
-conformemente agli articoli 5 e 6 della legge federale del 22 marzo 19916 sull’aiuto
+conformemente agli articoli 5 e 6 della legge federale del 22 marzo 19917 sull’aiuto
 alle università.
 Art. 28
 
@@ -606,7 +616,8 @@ Investimenti correnti
 
 Gli impegni contratti in buona fede da un Cantone universitario sulla base di un atto
 normativo emanato da un Parlamento cantonale, prima dell’entrata in vigore della
-presente legge, sono sussidiati per gli anni 2000-2002 conformemente alla legge federale del 22 marzo 19917 sull’aiuto alle università.
+presente legge, sono sussidiati per gli anni 2000-2002 conformemente alla legge
+federale del 22 marzo 19918 sull’aiuto alle università.
 
 Sezione 3: Referendum, entrata in vigore e durata di validità
 Art. 29
@@ -614,11 +625,11 @@ Art. 29
 2 La presente legge rimane in vigore fino al 31 dicembre 2007.
 3 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: dal 1° aprile 20008
+Data dell’entrata in vigore: dal 1° aprile 20009
 
-6
 7
 8
+9
 
 [RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565]
 [RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565]
