@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/250_250_250"
 title: "Ordinanza del 18 dicembre 1995 sulle strade nazionali (OSN)"
 short: "OSN"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/250_250_250/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-250_250_250-20030101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/250_250_250/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-250_250_250-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle strade nazionali
 725.111
 
 (OSN)
-del 18 dicembre 1995 (Stato 4 giugno 2002)
+del 18 dicembre 1995 (Stato 21 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 7 capoverso 2, 21 capoverso 2, 41 capoverso 2, 44 capoverso 2 e 60
@@ -39,10 +39,10 @@ Definizioni
 1 Per costruzione si intende l’edificazione di un nuovo impianto stradale e la tras-
 
 formazione di un impianto stradale esistente.
-2 Per manutenzione si intendono la manutenzione edile e il rinnovamento, vale a
+2 Per manutenzione si intendono la manutenzione edile e il rinnovamento, vale a dire
 
-dire tutte le misure che servono a preservare la strada e le sue installazioni tecniche
-in quanto opere.
+tutte le misure che servono a preservare la strada e le sue installazioni tecniche in
+quanto opere.
 3 Per esercizio si intendono la manutenzione d’esercizio e la protezione contro i
 
 danni (protezione contro il fuoco, gli oli, le sostanze chimiche e le radiazioni), vale a
@@ -60,8 +60,7 @@ il corpo stradale;
 
 b.
 
-i manufatti, compresi i sopra e i sottopassaggi, necessari alla costruzione
-delle strade nazionali eccetto tuttavia le condotte e simili impianti;
+i manufatti, compresi i sopra e i sottopassaggi, necessari alla costruzione delle strade nazionali eccetto tuttavia le condotte e simili impianti;
 
 RU 1996 250
 1
@@ -159,9 +158,11 @@ lubrificanti più diffusi. Gli impianti accessori devono essere provvisti di gab
 di telefoni pubblici e accessibili agli handicappati. Le stazioni di distribuzione di
 carburanti, i gabinetti ed i telefoni devono essere aperti 24 ore su 24.
 3 L’attrezzatura degli impianti di rifornimento, vitto e alloggio e i servizi offerti
+
 devono corrispondere alle esigenze degli utenti della strada. La mescita e la vendita
 di alcolici sono vietate.
 4 Sentiti i Cantoni, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
+
 e delle comunicazioni (Dipartimento)8 stabilisce l’ubicazione e il tipo di impianti
 accessori e fissa il momento in cui saranno realizzati.
 5 La Confederazione non dà contributi per i costi degli impianti accessori.
@@ -182,10 +183,12 @@ cinque anni.
 
 l’area di sosta ogni sera; in casi giustificati il Cantone può autorizzare eccezioni.
 4 L’attrezzatura degli impianti e i servizi offerti devono corrispondere alle esigenze
-degli utenti della strada. La mescita e la vendita di alcolici sono vietate.
-5 I Cantoni, d’intesa con l’Ufficio federale delle strade (Ufficio federale), stabiliscono quali aree di sosta si prestano per questo tipo di impianti. Lungo la carreggiata
-è vietato posare cartelli che segnalano queste possibilità di ristoro.
 
+degli utenti della strada. La mescita e la vendita di alcolici sono vietate.
+5 I Cantoni, d’intesa con l’Ufficio federale delle strade (Ufficio federale), stabili-
+
+scono quali aree di sosta si prestano per questo tipo di impianti. Lungo la carreggiata
+è vietato posare cartelli che segnalano queste possibilità di ristoro.
 Art. 5
 
 Segnalazione dei cantieri
@@ -205,7 +208,6 @@ RS 741.21
 3
 
 725.111
-
 Art. 6
 
 Lavori pubblici
@@ -226,22 +228,22 @@ di prima classe
 – di cui non è prevista una tale sistemazione, secondo la
 sezione stradale
 
-25 m
-25 m
 20 à 25 m
-
-c.
 
 per le strade nazionali di terza classe, secondo la sezione
 stradale
 
 15 à 25 m
 
-d.
-
 per le strade nazionali nelle regioni urbane
 
 20 à 25 m
+
+c.
+d.
+
+25 m
+25 m
 
 2 Per i raccordi e le diramazioni, le distanze tra l’allineamento e il corpo stradale
 
@@ -296,9 +298,9 @@ Strade nazionali - O
 
 725.111
 
-2 Laddove il tracciato generale di una strada non sia ancora determinato oppure sia-
+2 Laddove il tracciato generale di una strada non sia ancora determinato oppure siano
 
-no esaminate varianti di un tracciato, le zone riservate devono essere adeguatamente
+esaminate varianti di un tracciato, le zone riservate devono essere adeguatamente
 estese oppure stabilite per ogni variante.
 Art. 9
 
@@ -327,10 +329,10 @@ Competenza
 questo caso, essi devono operare in stretta collaborazione con l’Ufficio federale e gli
 altri servizi federali interessati fino al termine della progettazione.
 2 L’Ufficio federale provvede al coordinamento tra i diversi Uffici federali; questi
+
 devono essere coinvolti tempestivamente nella pianificazione. Se del caso, l’Ufficio
 federale fissa le condizioni per l’elaborazione del progetto generale, trasmettendole
 al Cantone quali istruzioni.
-
 Art. 12
 
 Stesura definitiva e approvazione
@@ -338,11 +340,10 @@ Stesura definitiva e approvazione
 1 Per la stesura definitiva e l’approvazione dei progetti generali devono essere pre-
 
 sentati all’Ufficio:
+a.
 
 11
 12
-
-a.
 
 il piano della situazione in scala 1:5000;
 
@@ -376,7 +377,6 @@ Nuovo testo giusta il n. I dell’O del 13 dic. 1999 (RU 2000 345).
 5
 
 725.111
-
 h.
 
 Lavori pubblici
@@ -388,11 +388,12 @@ archeologici.13
 2 Il Consiglio federale decide circa le controversie sorte nell’ambito dell’approva-
 
 zione.
-3 Se, durante l’elaborazione del progetto esecutivo, si constata che i costi dello stesso superano quelli del progetto generale di più del 10 per cento senza tenere conto
-del rincaro, l’aumento dei costi dev’essere sottoposto per decisione al Consiglio
-federale. Per i progetti i cui costi sono inferiori a 100 milioni di franchi, gli aumenti
-di costi superiori a 10 milioni di franchi (senza rincaro) necessitano dell’approvazione del Consiglio federale.14
+3 Se, durante l’elaborazione del progetto esecutivo, si constata che i costi dello stesso
 
+superano quelli del progetto generale di più del 10 per cento senza tenere conto del
+rincaro, l’aumento dei costi dev’essere sottoposto per decisione al Consiglio federale. Per i progetti i cui costi sono inferiori a 100 milioni di franchi, gli aumenti di
+costi superiori a 10 milioni di franchi (senza rincaro) necessitano dell’approvazione
+del Consiglio federale.14
 Art. 1315
 
 Progetto esecutivo
@@ -411,7 +412,6 @@ Domanda di approvazione dei piani
 1 Alla domanda di approvazione dei piani trasmessa al Dipartimento devono essere
 
 allegati i seguenti documenti:
-a.
 
 13
 14
@@ -420,6 +420,8 @@ a.
 16
 
 6
+
+a.
 
 il piano d’insieme;
 
@@ -507,8 +509,8 @@ Art. 13c18
 Procedura da seguire in caso di modifiche sostanziali del progetto
 
 Se il progetto iniziale subisce considerevoli modifiche nel corso della procedura di
-approvazione dei piani, il progetto modificato dev’essere sottoposto nuovamente
-agli interessati per un parere e, all’occorrenza, depositato pubblicamente.
+approvazione dei piani, il progetto modificato dev’essere sottoposto nuovamente agli
+interessati per un parere e, all’occorrenza, depositato pubblicamente.
 Art. 14
 
 Progetto dettagliato
@@ -520,34 +522,34 @@ un progetto dettagliato per approvazione.
 
 tore. Questo esame non costituisce un collaudo dell’opera e non esime l’ingegnere
 incaricato del progetto dalle sue responsabilità.19
-Art. 15
-
-Esame di impatto ambientale e collaudo ecologico20
-
-1 Durante l’elaborazione del piano di sistemazione e la progettazione delle strade
-nazionali si procede ad un esame plurifase dell’impatto ambientale in conformità del
 
 17
 18
 19
-20
 
 Introdotto dal n. II 3 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 Introdotto dal n. II 3 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 Introdotto dal n. I dell’O del 13 dic. 1999 (RU 2000 345).
-Nuovo testo giusta il n. I dell’O del 13 dic. 1999 (RU 2000 345).
 
 7
 
 725.111
+Art. 15
 
 Lavori pubblici
 
+Esame di impatto ambientale e collaudo ecologico20
+
+1 Durante l’elaborazione del piano di sistemazione e la progettazione delle strade
+
+nazionali si procede ad un esame plurifase dell’impatto ambientale in conformità del
 numero 11.1 dell’allegato all’ordinanza del 19 ottobre 198821 concernente l’esame
 dell’impatto sull’ambiente.
-2 In ogni fase del progetto occorre verificare le basi tecniche e l’impatto sull’ambiente nella misura in cui questi elementi sono indispensabili per decidere delle singole tappe del progetto.22
+2 In ogni fase del progetto occorre verificare le basi tecniche e l’impatto sull’am-
+
+biente nella misura in cui questi elementi sono indispensabili per decidere delle singole tappe del progetto.22
 3 Il Dipartimento può vincolare l’autorizzazione del progetto esecutivo alla condi-
 
 zione che, al più tardi tre anni dopo la messa in esercizio dell’opera, si verifichi se le
@@ -561,16 +563,18 @@ Costi
 
 calcolare i costi.
 2 Nel caso dei progetti generali ed esecutivi occorre stimare i costi e i benefici e i
+
 costi di costruzione, di manutenzione e d’esercizio devono essere dichiarati separatamente. Ciò vale anche per le misure adottate in virtù del diritto materiale a prescindere dalle norme per la costruzione stradale.
 3 In ogni fase della progettazione l’autorità competente rende conto delle richieste di
 
 modifica del progetto avanzate da terzi, valutandole da un punto di vista tecnico ed
 ambientale nonché nell’ottica dei costi e dei benefici.
 4 Il Cantone adatta le indicazioni inerenti ai costi del progetto esecutivo in seguito a
+
 eventuali modifiche dovute a decisioni su opposizioni o ricorsi.
 5 D’intesa con l’Amministrazione federale delle finanze, l’Ufficio federale emana
-istruzioni.
 
+istruzioni.
 Art. 16
 
 Termini
@@ -579,10 +583,11 @@ Termini
 
 entro nove mesi dalla stesura definitiva dei documenti ricevuti concordata con il
 Cantone.
-2 Il Dipartimento approva il progetto esecutivo entro i sei mesi successivi alla conclusione della procedura d’istruzione. Esso informa le parti della conclusione della
-procedura d’istruzione.25
-3 L’Ufficio federale decide circa il progetto dettagliato entro due mesi dalla trasmissione di tutti i documenti da parte del Cantone.
+2 Il Dipartimento approva il progetto esecutivo entro i sei mesi successivi alla con-
 
+clusione della procedura d’istruzione. Esso informa le parti della conclusione della
+procedura d’istruzione.25
+20
 21
 22
 23
@@ -591,6 +596,7 @@ procedura d’istruzione.25
 
 8
 
+Nuovo testo giusta il n. I dell’O del 13 dic. 1999 (RU 2000 345).
 RS 814.011
 Introdotto dal n. I dell’O del 13 dic. 1999 (RU 2000 345).
 Introdotto dal n. I dell’O del 13 dic. 1999 (RU 2000 345).
@@ -602,6 +608,10 @@ coordinamento e la semplificazione delle procedure d’approvazione dei piani
 Strade nazionali - O
 
 725.111
+
+3 L’Ufficio federale decide circa il progetto dettagliato entro due mesi dalla trasmis-
+
+sione di tutti i documenti da parte del Cantone.
 
 Capitolo 2: Acquisto del terreno
 Sezione 1: Acquisto a trattativa privata
@@ -634,16 +644,7 @@ Per la stima del valore venale del terreno che deve essere ceduto per la costruz
 stradale nella procedura di rilottizzazione o per la stima degli inconvenienti non
 rimunerabili in virtù della nuova ripartizione, i Cantoni possono prescrivere, nelle
 loro disposizioni d’esecuzione, l’applicazione della legge federale del 20 gennaio
-1930 sull’espropriazione (LEspr)26.
-Art. 21
-
-Esenzione dal divieto di cambiare la destinazione dei fondi
-e dall’obbligo di restituire i contributi
-
-Il terreno necessario alla costruzione delle strade nazionali è esente dal divieto di
-cambiare la destinazione dei fondi, previsto nella legislazione federale concernente il
-promovimento dell’agricoltura e la conservazione del ceto rurale. I contributi di
-miglioria provenienti da risorse federali non devono essere restituiti.
+193026 sull’espropriazione (LEspr).
 
 26
 
@@ -652,40 +653,49 @@ RS 711
 9
 
 725.111
-
-Art. 22
+Art. 21
 
 Lavori pubblici
+
+Esenzione dal divieto di cambiare la destinazione dei fondi
+e dall’obbligo di restituire i contributi
+
+Il terreno necessario alla costruzione delle strade nazionali è esente dal divieto di
+cambiare la destinazione dei fondi, previsto nella legislazione federale concernente il
+promovimento dell’agricoltura e la conservazione del ceto rurale. I contributi di
+miglioria provenienti da risorse federali non devono essere restituiti.
+Art. 22
 
 Eccezioni nella procedura di rilottizzazione
 
 Laddove la procedura di rilottizzazione non basti manifestamente a soddisfare le
-pretese legittime di risarcimento del proprietario d’un fondo, va esperita la procedura d’espropriazione a istanza dello stesso oppure d’ufficio.
+pretese legittime di risarcimento del proprietario d’un fondo, va esperita la procedura
+d’espropriazione a istanza dello stesso oppure d’ufficio.
 
 Sezione 3: Espropriazione
 Art. 23
 1 Se l’acquisto del terreno avviene per espropriazione, il Dipartimento trasmette al
-presidente della Commissione di stima competente i piani approvati.27 Questi valgono come piano dell’opera secondo l’articolo 27 capoverso 1 LEspr28. Al presidente della Commissione di stima devono anche essere inviati il piano d’espropriazione e le tabelle dei fondi conformemente all’articolo 27 capoverso 2 LEspr.
+
+presidente della Commissione di stima competente i piani approvati.27 Questi valgono come piano dell’opera secondo l’articolo 27 capoverso 1 LEspr28. Al presidente della Commissione di stima devono anche essere inviati il piano d’espropriazione
+e le tabelle dei fondi conformemente all’articolo 27 capoverso 2 LEspr.
 2 La procedura di deposito dei piani prevista dal diritto sull’espropriazione è intesa
+
 esclusivamente a permettere agli espropriati di notificare le pretese d’indennità.
 3 Se,
 
 dopo il deposito dei piani previsto dal diritto sull’espropriazione, occorre
 disporre in permanenza o temporaneamente di altri fondi o di parti di essi per la
-costruzione stradale, per installazioni, discariche o lavori d’adattamento, si procede
-a un deposito suppletivo solamente se l’ampliamento pregiudica i diritti di terzi e se
+costruzione stradale, per installazioni, discariche o lavori d’adattamento, si procede a
+un deposito suppletivo solamente se l’ampliamento pregiudica i diritti di terzi e se
 non è possibile trovare un accordo con gli aventi diritto.
 
 Sezione 4: Tasse
 Art. 24
 1 Per l’accertamento e l’epurazione dei diritti reali dovuti alla rilottizzazione nel
+
 perimetro di una strada nazionale, possono essere riscosse tasse secondo le aliquote
 corrispondenti delle tariffe cantonali del registro fondiario. Non è tuttavia riscossa
 alcuna tassa per le iscrizioni in questo registro (art. 954 CCS29), tranne quando la
-loro causa risiede esclusivamente nella costruzione stradale oppure quando riguardano aziende non agricole.
-
-2 Le tasse per le operazioni del registro fondiario nell’ambito di espropriazioni
-necessarie alla costruzione di strade nazionali sono riscosse in conformità delle
 
 27
 
@@ -704,6 +714,11 @@ Strade nazionali - O
 
 725.111
 
+loro causa risiede esclusivamente nella costruzione stradale oppure quando riguardano aziende non agricole.
+2 Le
+
+tasse per le operazioni del registro fondiario nell’ambito di espropriazioni
+necessarie alla costruzione di strade nazionali sono riscosse in conformità delle
 dsposizioni di diritto federale concernenti le tasse e le indennità nella procedura
 d’espropriazione.
 
@@ -742,43 +757,44 @@ Conto finale e piani conformi ai lavori eseguiti
 I Cantoni devono presentare all’Ufficio federale un conto finale per ogni opera
 costruita. Entro due anni dall’entrata in servizio provvedono alla stesura e all’archiviazione dei piani di tutte le opere e le installazioni tecniche realizzate. Dopo ogni
 modifica i piani devono essere aggiornati.
+
+30
+31
+32
+33
+
+Originariamente avanti l’art. 25.
+Introdotto dal n. I dell’O del 13 dic. 1999 (RU 2000 345).
+Nuovo testo giusta il n. I dell’O del 13 dic. 1999 (RU 2000 345).
+Nuovo testo giusta il n. I dell’O del 13 dic. 1999 (RU 2000 345).
+
+11
+
+725.111
 Art. 27a34
+
+Lavori pubblici
 
 Piani di manutenzione
 
 Al momento del collaudo devono essere presentati i piani di manutenzione per tutte
 le opere e le installazioni tecniche.
 
-30
-31
-32
-33
-34
-
-Originariamente avanti l’art. 25.
-Introdotto dal n. I dell’O del 13 dic. 1999 (RU 2000 345).
-Nuovo testo giusta il n. I dell’O del 13 dic. 1999 (RU 2000 345).
-Nuovo testo giusta il n. I dell’O del 13 dic. 1999 (RU 2000 345).
-Introdotto dal n. I dell’O del 13 dic. 1999 (RU 2000 345).
-
-11
-
-725.111
-
-Lavori pubblici
-
 Capitolo 4: Trasformazione
 Art. 28
 
 Trasformazioni edilizie e di tecnica del traffico di strade nazionali
 
-1 Per
+1 Per la trasformazione di strade nazionali sono applicabili le disposizioni sull’elabo-
 
-la trasformazione di strade nazionali sono applicabili le disposizioni
-sull’elaborazione e l’approvazione dei progetti generali ed esecutivi e sulla costruzione delle strade nazionali.
+razione e l’approvazione dei progetti generali ed esecutivi e sulla costruzione delle
+strade nazionali.
 2 Alle misure di tecnica del traffico, come la posa, la rimozione o la modificazione di
-segnali e segnaletica orizzontale, si applicano le disposizioni della OSStr35. Le misure di una certa importanza devono essere autorizzate dall’Ufficio federale, ad eccezione delle misure temporanee concernenti la manutenzione e il servizio di polizia.
 
+segnali e segnaletica orizzontale, si applicano le disposizioni della OSStr35. Le
+misure di una certa importanza devono essere autorizzate dall’Ufficio federale, ad
+eccezione delle misure temporanee concernenti la manutenzione e il servizio di
+polizia.
 Art. 29
 
 Progetti di costruzione di terzi all’interno degli allineamenti
@@ -804,8 +820,8 @@ le modifiche del terreno, per esempio le cave di sabbia.
 
 alle domande di permesso. Il permesso deve essere approvato dall’Ufficio federale.36
 3 L’autorità competente per concedere il permesso ordina le misure necessarie per
-tutelare la sicurezza del traffico sulla strada nazionale e per evitare pericoli alle persone e alle cose. Le spese sono a carico del titolare del permesso.
 
+tutelare la sicurezza del traffico sulla strada nazionale e per evitare pericoli alle persone e alle cose. Le spese sono a carico del titolare del permesso.
 Art. 30
 
 Molteplice utilizzazione
@@ -813,14 +829,16 @@ Molteplice utilizzazione
 1 I terzi che si servono delle aree delle strade nazionali devono versare un’indennità
 
 per l’uso che ne fanno.
-2 L’indennità d’utilizzazione corrisponde normalmente al valore di mercato del terreno. Può essere pagata in una sola volta o in forma di canone del diritto di superficie.
-3 Le spese supplementari di manutenzione e di esercizio, provocate dall’utilizzazione molteplice sono sostenute dai terzi.
+2 L’indennità d’utilizzazione corrisponde normalmente al valore di mercato del ter-
 
+reno. Può essere pagata in una sola volta o in forma di canone del diritto di superficie.
+34
 35
 36
 
 12
 
+Introdotto dal n. I dell’O del 13 dic. 1999 (RU 2000 345).
 RS 741.21
 Nuovo testo del per. giusta il n. I dell’O del 13 dic. 1999 (RU 2000 345).
 
@@ -828,8 +846,9 @@ Strade nazionali - O
 
 725.111
 
+3 Le spese supplementari di manutenzione e di esercizio, provocate dall’utilizzazione
+molteplice sono sostenute dai terzi.
 4 La molteplice utilizzazione, in particolare l’indennità e il pagamento delle spese
-
 supplementari di manutenzione e di esercizio, sono disciplinati, nel singolo caso, da
 una convenzione tra il Cantone ed il terzo. Tale convenzione è sottoposta all’approvazione dell’Ufficio federale.
 5 I proventi dell’utilizzazione molteplice sono accreditati alle strade nazionali.
@@ -854,7 +873,9 @@ Art. 33
 Costruzioni stradali che toccano gli interessi d’imprese
 di trasporto
 
-1 Nell’elaborazione dei piani di sistemazione e dei progetti generali di strade nazionali che toccano gli interessi delle Ferrovie federali svizzere, le autorità addette alla
+1 Nell’elaborazione dei piani di sistemazione e dei progetti generali di strade nazio-
+
+nali che toccano gli interessi delle Ferrovie federali svizzere, le autorità addette alla
 costruzione stradale devono collaborare con queste ultime. I piani di sistemazione e i
 progetti generali di strade nazionali che toccano gli interessi di altre imprese pubbliche di trasporto devono essere elaborati in collaborazione con l’Ufficio federale
 dei trasporti.
@@ -874,7 +895,6 @@ Qualora non si giunga ad un accordo, la decisione spetta al Consiglio federale.
 13
 
 725.111
-
 Art. 35
 
 Lavori pubblici
@@ -920,7 +940,9 @@ Procedura
 1 Le misure di manutenzione devono essere coordinate e approvate dall’Ufficio fede-
 
 rale.
-2 Occorre l’accordo dell’Ufficio federale prima dell’esecuzione di importanti modifiche della tecnica di costruzione o di modifiche che provocheranno prevedibilmente
+2 Occorre l’accordo dell’Ufficio federale prima dell’esecuzione di importanti modifi-
+
+che della tecnica di costruzione o di modifiche che provocheranno prevedibilmente
 spese supplementari superiori a 250 000 franchi.
 
 37
@@ -967,11 +989,11 @@ Competenza
 
 luogo.
 2 D’intesa con i Cantoni interessati, il Dipartimento può affidare ad un Cantone
+
 vicino l’esercizio di determinati tratti delle strade nazionali, per quanto ciò sembra
 indicato per rendere più celere ed economica l’esecuzione del compito. In questo
-caso, il Cantone del luogo deve rifondere al Cantone vicino le spese corrispondenti.
-I Cantoni interessati stipulano le convenzioni necessarie a tal fine.
-
+caso, il Cantone del luogo deve rifondere al Cantone vicino le spese corrispondenti. I
+Cantoni interessati stipulano le convenzioni necessarie a tal fine.
 Art. 42
 
 Oggetto
@@ -986,7 +1008,6 @@ le sostanze chimiche e le radiazioni, nella misura in cui questi provvedimenti s
 indispensabili alla sicurezza della circolazione sulle strade nazionali nonché alla
 protezione degli esseri umani e dell’ambiente; sono pure compresi i picchetti permanenti organizzati in collaborazione con la polizia stradale per i casi d’emergenza,
 come le esplosioni, gli incendi e gli incidenti. Essi devono procedere ai necessari
-
 38
 
 RS 741.21
@@ -1033,7 +1054,10 @@ a.
 
 le commesse edili a partire da 500 000 franchi;
 
-b.40 le commesse per le forniture e i servizi a partire da 248 950 franchi.
+b.40
+
+le commesse per le forniture e i servizi a partire da 248 950 franchi.
+
 3 Le altre commesse possono essere aggiudicate mediante trattative private.
 4 L’offerta più conveniente dal profilo economico ottiene l’appalto.
 
@@ -1051,20 +1075,26 @@ Approvazione dell’Ufficio federale
 cio federale le seguenti commesse:
 a.
 
+39
+40
+
+16
+
 le prestazioni edili, se si tratta di costruzioni a partire da 2 milioni di franchi
 e di lavori di manutenzione a partire da 1 milione di franchi;
 
-b.41 le forniture e i servizi, se si tratta di costruzioni e di lavori di manutenzione a
-partire da 248 950 franchi.
-
-16
+Nuovo testo giusta il n. I dell’O del 22 gen. 1997 (RU 1997 557).
+Nuovo testo giusta il n. I dell’O del 22 gen. 1997 (RU 1997 557).
 
 Strade nazionali - O
 
 725.111
 
+b.41 le forniture e i servizi, se si tratta di costruzioni e di lavori di manutenzione a
+partire da 248 950 franchi.
 2 L’Ufficio federale decide dell’approvazione entro un mese.
 3 Le altre commesse devono essere rese note all’Ufficio federale prima dell’inizio
+
 dei lavori di costruzione oppure prima della fornitura o dell’esecuzione della prestazione di servizi.
 
 Capitolo 2: Finanziamento
@@ -1078,6 +1108,7 @@ Aliquote di partecipazione
 partecipazione della Confederazione alle spese computabili di costruzione,
 manutenzione e esercizio è regolata secondo le aliquote di partecipazione fissate nell’allegato. Queste sono determinate in base agli oneri sostenuti dai Cantoni per le
 strade nazionali, l’interesse dei Cantoni alle medesime e la relativa capacità finanziaria.
+
 2 Alla costruzione si applicano le aliquote di partecipazione vigenti. Le aliquote di
 
 partecipazione per la manutenzione e l’esercizio si calcolano secondo i seguenti
@@ -1085,8 +1116,7 @@ indicatori:
 a.
 
 Onere:
-1. per la manutenzione: lunghezza della strada dopo il completamento
-della rete delle strade nazionali, ponderata secondo le classi, i ponti e le
+1. per la manutenzione: lunghezza della strada dopo il completamento della rete delle strade nazionali, ponderata secondo le classi, i ponti e le
 gallerie e per abitante;
 2. per l’esercizio: spese d’esercizio per abitante stimate nell’anno che precede il riesame periodico delle aliquote di partecipazione;
 
@@ -1107,27 +1137,23 @@ fattore 1, l’onere e la capacità finanziaria con il fattore 2.
 sta per le spese di manutenzione.
 5 Il Consiglio federale riesamina ogni sei anni le aliquote di partecipazione.
 
-Art. 49
-
-Importi forfettari e massimi delle spese
-
-Per ragioni di economia, il Dipartimento, dopo aver sentito i Cantoni, può stabilire
-importi forfettari o massimi delle spese per quanto concerne l’esercizio.
-39
-40
 41
 42
 
-Nuovo testo giusta il n. I dell’O del 22 gen. 1997 (RU 1997 557).
-Nuovo testo giusta il n. I dell’O del 22 gen. 1997 (RU 1997 557).
 Nuovo testo giusta il n. I dell’O del 22 gen. 1997 (RU 1997 557).
 RS 613.11
 
 17
 
 725.111
+Art. 49
 
 Lavori pubblici
+
+Importi forfettari e massimi delle spese
+
+Per ragioni di economia, il Dipartimento, dopo aver sentito i Cantoni, può stabilire
+importi forfettari o massimi delle spese per quanto concerne l’esercizio.
 
 Sezione 2: Spese computabili
 Art. 50
@@ -1148,15 +1174,16 @@ degli impianti accessori;
 
 b.
 
-gli impianti situati al di fuori del corpo stradale, come le opere di consolidamento del terreno, le scarpate, gli incroci con altre vie di traffico e condotte, le strade e gli accessi per lavori di manutenzione, i canali di raccolta, i
-sistemi di drenaggio nonché le correzioni di torrenti e fiumi, indipendentemente dalla proprietà di questi impianti.
+gli impianti situati al di fuori del corpo stradale, come le opere di consolidamento del terreno, le scarpate, gli incroci con altre vie di traffico e condotte,
+le strade e gli accessi per lavori di manutenzione, i canali di raccolta, i sistemi di drenaggio nonché le correzioni di torrenti e fiumi, indipendentemente
+dalla proprietà di questi impianti.
 
 2 Nel caso di impianti utilizzati congiuntamente a terzi, come condotte, canali, canali
 
 di raccolta, separatori di oli e dighe, le spese devono essere ripartite secondo l’interesse delle parti in causa. Le necessarie convenzioni devono essere approvate dall’Ufficio federale.
 3 Dopo aver sentito i Cantoni, l’Ufficio federale decide quali spese possono essere
-computate nel singolo caso.
 
+computate nel singolo caso.
 Art. 5243
 
 Esercizio
@@ -1170,9 +1197,7 @@ Sono computabili:
 a.
 
 le spese per le parti costitutive delle strade nazionali di cui all’articolo 3, ad
-eccezione dei sopra e sottopassaggi, degli impianti accessori e dei mezzi
-impiegati dalla polizia per l’esercizio dei centri per il controllo del traffico
-pesante;
+eccezione dei sopra e sottopassaggi, degli impianti accessori e dei mezzi impiegati dalla polizia per l’esercizio dei centri per il controllo del traffico pesante;
 
 b.
 
@@ -1193,15 +1218,14 @@ Conteggio
 
 tengono un conteggio in base a principi uniformi di economia aziendale, che deve
 essere chiuso almeno una volta all’anno.
-2 I Cantoni effettuano investimenti per l’acquisto e la sostituzione di veicoli, mac-
-
-chine e apparecchiature necessari all’esercizio. Si tratta in particolare degli autocarri,
+2 I Cantoni effettuano investimenti per l’acquisto e la sostituzione di veicoli, macchine e apparecchiature necessari all’esercizio. Si tratta in particolare degli autocarri,
 delle autobotti con il relativo equipaggiamento, dei veicoli speciali, delle autovetture, delle apparecchiature del servizio di soccorso invernale nonché delle macchine
 per la pulizia compreso l’eventuale equipaggiamento speciale necessario al loro
 impiego. Gli investimenti sono rimborsati mediante gli ammortamenti annui iscritti
 nella contabilità d’esercizio. In casi motivati, l’Ufficio federale, d’intesa con l’Amministrazione federale delle finanze, può prefinanziare l’acquisto di veicoli, macchine e apparecchiature, in particolare se ciò è necessario per garantire l’esercizio; in
 questi casi gli ammortamenti annui sono dedotti dalle spese che danno diritto ai
 contributi.
+
 Art. 54
 
 Versamento
@@ -1222,9 +1246,10 @@ dalle procedure di pagamento.
 mento finale si effettua l’anno seguente in base alla contabilità d’esercizio. Le competenti autorità cantonali compilano i mandati per il pagamento finale. I contributi
 per la protezione contro i danni sono pagati ogni volta a metà anno, sulla base della
 distinta cantonale delle spese.
-4 L’Ufficio federale, d’intesa con l’Amministrazione federale delle finanze, può
-ammettere nel singolo caso altre procedure di pagamento.
+4 L’Ufficio
 
+federale, d’intesa con l’Amministrazione federale delle finanze, può
+ammettere nel singolo caso altre procedure di pagamento.
 Art. 55
 
 Esigenze
@@ -1264,11 +1289,14 @@ Disposizioni esecutive
 1 Il Dipartimento emana le disposizioni necessarie all’applicazione della presente
 
 ordinanza.
-2 Può emanare istruzioni e, dopo aver sentito i Cantoni, direttive e normative in particolare per l’elaborazione, il deposito pubblico e la presentazione dei progetti generali ed esecutivi nonché per gli impianti accessori e le aree di sosta.45
-3 L’Ufficio federale può emanare istruzioni e, dopo aver sentito i Cantoni, direttive
-in particolare per l’elaborazione e l’approvazione dei progetti dettagliati e delle
-misure di manutenzione, per il bando, l’aggiudicazione e l’elaborazione dei contratti, per la realizzazione tecnica dei progetti, per l’esecuzione dei rilevamenti e la valutazione dei risultati nonché per l’esercizio delle strade nazionali.
+2 Può emanare istruzioni e, dopo aver sentito i Cantoni, direttive e normative in par-
 
+ticolare per l’elaborazione, il deposito pubblico e la presentazione dei progetti generali ed esecutivi nonché per gli impianti accessori e le aree di sosta.45
+3 L’Ufficio federale può emanare istruzioni e, dopo aver sentito i Cantoni, direttive
+
+in particolare per l’elaborazione e l’approvazione dei progetti dettagliati e delle
+misure di manutenzione, per il bando, l’aggiudicazione e l’elaborazione dei contratti,
+per la realizzazione tecnica dei progetti, per l’esecuzione dei rilevamenti e la valutazione dei risultati nonché per l’esercizio delle strade nazionali.
 Art. 59
 
 Disposizioni transitorie
@@ -1320,6 +1348,12 @@ Cantone
 Aliquote della partecipazione federale
 Costruzione
 
+Manutenzione Esercizio
+
+fuori dalle
+nelle regioni
+regioni urbane urbane
+
 ZH
 BE
 LU
@@ -1349,14 +1383,8 @@ JU
 
 22
 
-Manutenzione Esercizio
-
-fuori dalle regioni urbane
-
-nelle regioni urbane
-
 80
-84
+87
 84
 97
 92
@@ -1440,5 +1468,4 @@ nelle regioni urbane
 40
 95
 
-Nuovo testo giusta il n. II dell’O dell’8 mag. 2002, in vigore dal 1° gen. 2003
-(RU 2002 1177).
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5051).
