@@ -4,8 +4,8 @@ sr: "531.215.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/981_981_981"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di oli e grassi commestibili, delle materie prime e dei semilavorati destinati alla loro fabbricazione"
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20030801-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ Ordinanza
 concernente la costituzione di scorte obbligatorie
 di oli e grassi commestibili, delle materie prime
 e dei semilavorati destinati alla loro fabbricazione
-del 6 luglio 1983 (Stato 22 luglio 2003)
+del 6 luglio 1983 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge sull’approvvigionamento economico
 del Paese 1,2
 ordina:
-
 Art. 1
 
 Principio
@@ -124,7 +123,7 @@ ex 1515. 1190, 1991, 1999, 2190,
 9018, 9019, 9028, 9029, 9098,
 9099
 ex 1516.1091, 1099,
-2091, 2099
+2093, 2098
 
 2
 
@@ -167,8 +166,10 @@ acido erucico nonché olio di senape e sue frazioni
 ioioba) e le sue frazioni
 
 V
-Grassi e oli animali o vegetali e loro frazioni, parzialmente o totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non altrimenti
-preparati, per l’alimentazione umana
+Grassi e oli animali o vegetali e loro frazioni,
+parzialmente o totalmente idrogenati, interesterificati,
+riesterificati o elaidinizzati, anche raffinati, ma non
+altrimenti preparati, per l’alimentazione umana
 
 Scorte obbligatorie di oli e grassi commestibili, delle materie
 prime e dei semilavorati destinati alla loro fabbricazione
@@ -179,8 +180,8 @@ Voce di tariffa3
 
 Designazione della merce
 
-ex 1517.1061/1099,
-9061/9099
+ex 1517.1062/1098,
+9062/9099
 
 VI
 Margarina: miscele o preparazioni alimentari di grassi o
@@ -189,15 +190,18 @@ oli di questo capitolo diversi dai grassi e dagli oli
 alimentari della voce 1516, per l’alimentazione umana.4
 
 2 Réservesuisse è competente per il rilascio del permesso. Essa decide su mandato
+
 dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio
 federale).5
 3 D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento federale
+
 dell’economia6 (DFE) designa le merci che, giusta la presente ordinanza, sono
 considerate materie prime e semilavorati destinati alla fabbricazione di oli e grassi
 commestibili.
 4 Fino a 20 chili lordi o 20 litri di merci, l’importazione è esente dal permesso.7
-5 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso personale sono esenti dal permesso.8
+5 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso perso-
 
+nale sono esenti dal permesso.8
 Art. 29
 
 Procedura
@@ -216,8 +220,6 @@ della Confederazione.
 2 Trattandosi di piccole importazioni oppure di merci per le quali non è richiesta la
 
 costituzione di scorte obbligatorie (art. 5), possono essere rilasciati permessi generali
-qualora l’importatore s’impegni per scritto ad assumere gli stessi oneri finanziari di
-quelli che gli deriverebbero dal contratto per scorte obbligatorie.
 4
 
 5
@@ -228,8 +230,10 @@ quelli che gli deriverebbero dal contratto per scorte obbligatorie.
 10
 
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995 (RU 1995 1801). Aggiornato giusta
-l’art. 3 n. 1 dell’O del 25 ott. 1995 e dal n. 3 dell’all. all’O del 3 lug. 2001, in vigore dal
-1° gen. 2002 (RU 2001 2091).
+l’art. 3 n. 1 dell’O del 25 ott. 1995, il n. 3 dell’all. all’O del 3 lug. 2001 (RU 2001 2091) e
+il n. 1 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con l'Acc. del 26 ott. 2004
+fra la Svizzera e la CE concernenti i prodotti agricoli trasformati, in vigore dal
+1° feb. 2005 (RU 2005 503).
 Nuovo testo giusta il n. 5 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
 materia di approvvigionamento economico del Paese (RS 531.12).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
@@ -245,9 +249,11 @@ Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 199
 
 531.215.13
 
-Art. 411
-
 Difesa economica
+
+qualora l’importatore s’impegni per scritto ad assumere gli stessi oneri finanziari di
+quelli che gli deriverebbero dal contratto per scorte obbligatorie.
+Art. 411
 
 Revoca e rifiuto di permessi d’importazione generali
 
