@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Militärstrafprozess vom 23. März 1979 (MStP)"
 short: "MStP"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20031201-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Militärstrafprozess
 322.1
 
 (MStP)
-vom 23. März 1979 (Stand am 14. Oktober 2003)
+vom 23. März 1979 (Stand am 11. November 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 20 der Bundesverfassung1,2
@@ -65,12 +65,12 @@ BBl 1977 II 1
 
 Militärstrafprozess
 
-Art. 3
+Art. 34
 
 Einteilung von Unteroffizieren und Soldaten
 
-Unteroffiziere, Gefreite und Soldaten können, wenn sie im übrigen die Voraussetzungen von Artikel 2 Absatz 1 oder 2 erfüllen und mindestens vier Wiederholungskurse mit der Truppe geleistet haben, der Militärjustiz als Gerichtsschreiber zugeteilt
-werden.
+Unteroffiziere, Gefreite und Soldaten können, wenn sie im Übrigen die Voraussetzungen von Artikel 2 Absatz 1 oder 2 erfüllen, der Militärjustiz als Gerichtsschreiber
+zugeteilt werden.
 Art. 4
 
 Funktionen
@@ -92,7 +92,8 @@ des Präsidenten des Militärkassationsgerichts;
 
 d.
 
-der Präsidenten der Militärappellationsgerichte und der Divisionsgerichte;
+der Präsidenten der Militärappellationsgerichte und der Militärgerichte erster
+Instanz5;
 
 e.
 
@@ -116,46 +117,56 @@ Gerichtsschreiber zu und sorgt für die Stellvertretungen.
 Oberauditors.
 
 Drittes Kapitel: Gerichte
-Erster Abschnitt: Divisionsgerichte
+Erster Abschnitt: Militärgerichte erster Instanz
 Art. 5
 
 Sachliche Zuständigkeit
 
-Die Divisionsgerichte beurteilen erstinstanzlich die der Militärgerichtsbarkeit unterworfenen strafbaren Handlungen.
+Die Militärgerichte erster Instanz beurteilen erstinstanzlich die der Militärgerichtsbarkeit unterworfenen strafbaren Handlungen.
 Art. 6
 
 Zahl der Gerichte; Sprachen
 
-1 Der Bundesrat bestimmt die Zahl der Divisionsgerichte und ihrer Abteilungen.
+1 Der Bundesrat bestimmt die Zahl der Militärgerichte erster Instanz und ihrer Abtei-
+
+lungen.
 2 Er regelt ihre Zuständigkeit. Vorbehalten bleibt Artikel 31.
 3 Bei der Bestellung der Gerichte sind die Sprachen der Truppen, für die sie zustän-
 
 dig sind, zu berücksichtigen.
+4
+5
+
+2
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Ausdruck gemäss Anhang Ziff. 2 des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+Zweiter Abschnitt: Militärappellationsgerichte
+
 Art. 7
+
+322.1
 
 Wahl der Richter
 
 1 Die Präsidenten, Richter und Ersatzrichter werden vom Bundesrat für eine Amts-
 
 dauer von vier Jahren gewählt.
-
-2
-
-Zweiter Abschnitt: Militärappellationsgerichte
-
-322.1
-
 2 Als Richter und Ersatzrichter werden Wehrmänner aus der Truppe gewählt, für die
 
-das Divisionsgericht zuständig ist. Sie behalten ihre militärische Stellung bei.
+das Militärgericht erster Instanz zuständig ist. Sie behalten ihre militärische Stellung
+bei.
 Art. 8
 
 Zusammensetzung
 
-1 Die Divisionsgerichte und ihre Abteilungen werden gebildet aus einem Präsiden-
+1 Die Militärgerichte erster Instanz und ihre Abteilungen werden gebildet aus einem
 
-ten, der den Grad eines Obersten oder Oberstleutnants bekleidet, sowie aus vier
-Richtern und einem Gerichtsschreiber.
+Präsidenten, der den Grad eines Obersten oder Oberstleutnants bekleidet, sowie aus
+vier Richtern und einem Gerichtsschreiber.
 2 Als Richter amten zwei Offiziere und zwei Unteroffiziere, Gefreite oder Soldaten.
 3 Ein Auditor vertritt die Anklage.
 
@@ -164,7 +175,7 @@ Art. 9
 
 Sachliche Zuständigkeit
 
-Die Militärappellationsgerichte behandeln Appellationen gegen Urteile und Entscheide der Divisionsgerichte (Art. 172).
+Die Militärappellationsgerichte behandeln Appellationen gegen Urteile und Entscheide der Militärgerichte erster Instanz (Art. 172).
 Art. 10
 
 Zahl der Gerichte; Sprachen
@@ -195,9 +206,6 @@ Zusammensetzung
 Präsidenten, der den Grad eines Obersten oder Oberstleutnants bekleidet, sowie aus
 vier Richtern und einem Gerichtsschreiber.
 2 Als Richter amten zwei Offiziere und zwei Unteroffiziere, Gefreite oder Soldaten.
-3 Ein Auditor des Divisionsgerichts, welches in der Sache geurteilt hat, vertritt die
-
-Anklage.
 
 3
 
@@ -205,10 +213,13 @@ Anklage.
 
 Militärstrafprozess
 
+3 Ein Auditor des Militärgerichts erster Instanz, welches in der Sache geurteilt hat,
+
+vertritt die Anklage.
 4 Für Disziplinargerichtsbeschwerden in Arrestfällen bildet das Militärappellations-
 
 gericht einen Ausschuss, bestehend aus dem Präsidenten, einem Offizier und einem
-Unteroffizier oder Soldaten (Art. 212 Abs. 1 MStG4).
+Unteroffizier oder Soldaten (Art. 212 Abs. 1 MStG6).
 
 Dritter Abschnitt: Militärkassationsgericht
 Art. 13
@@ -243,15 +254,15 @@ Offiziere und zwei Unteroffiziere, Gefreite oder Soldaten sind.
 3 Der Präsident ernennt aus dem Kreise der ordentlichen Richter einen Offizier als
 
 seinen Stellvertreter.
-Art. 15a5
+Art. 15a7
 
 Eid und Gelübde
 
 Der Präsident, die Richter und Ersatzrichter leisten den Eid oder das Gelübde vor
 dem Militärkassationsgericht.
 
-4
-5
+6
+7
 
 4
 
@@ -269,7 +280,7 @@ Funktion
 
 1 Der Oberauditor ist für die Verwaltung der Militärjustiz unter Aufsicht des Eidge-
 
-nössischen Departements für Verteidigung, Bevölkerungsschutz und Sport6 zuständig.
+nössischen Departements für Verteidigung, Bevölkerungsschutz und Sport8 zuständig.
 2 Er überwacht die Tätigkeit der Auditoren und Untersuchungsrichter.
 
 Art. 17
@@ -311,7 +322,7 @@ Zulässigkeit der Rechtshilfe
 Die Rechtshilfe soll nur in Anspruch genommen werden, wenn die ersuchende Strafbehörde für die Amtshandlung nicht zuständig ist oder sie nur unter erheblichen
 Schwierigkeiten vornehmen könnte.
 
-6
+8
 
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
@@ -354,7 +365,7 @@ entgegenstehen.
 gen.
 3 Vorbehalten bleibt das zivile Verfahren gegen Dienstpflichtige im Dienst (Art. 222
 
-MStG7).
+MStG9).
 Art. 25
 
 Unentgeltlichkeit
@@ -371,12 +382,12 @@ Einteilung
 
 1 Militärpersonen, die einer Heereseinheit angehören oder zugeteilt sind, unterstehen
 
-der Gerichtsbarkeit des für ihren Truppenteil zuständigen Divisionsgerichtes.
+der Gerichtsbarkeit des für ihren Truppenteil zuständigen Militärgerichtes erster
+Instanz.
 2 Für Militärpersonen, die Armeetruppen angehören, bezeichnet der Bundesrat das
 
-zuständige Divisionsgericht.
-
-7
+zuständige Militärgericht erster Instanz.
+9
 
 6
 
@@ -393,7 +404,7 @@ Schulen und Kurse
 1 Militärpersonen, die in Rekrutenschulen oder in Kursen ausserhalb der nach Trup-
 
 penordnung organisierten Verbände Dienst leisten, unterstehen der Gerichtsbarkeit
-des für den Waffenplatz zuständigen Divisionsgerichts.
+des für den Waffenplatz zuständigen Militärgerichts erster Instanz.
 2 Der Bundesrat kann die Zuständigkeit aus sprachlichen Gründen abweichend ord-
 
 nen.
@@ -439,8 +450,8 @@ Art. 31
 Besonderer Gerichtsstand
 
 Der Oberauditor kann aus sprachlichen oder andern Gründen ausnahmsweise ein
-anderes als das zuständige Divisionsgericht mit der Beurteilung eines Straffalles
-beauftragen.
+anderes als das zuständige Militärgericht erster Instanz mit der Beurteilung eines
+Straffalles beauftragen.
 Art. 32
 
 Streitiger Gerichtsstand
@@ -540,7 +551,7 @@ Entscheid
 
 1 Über den Ausstand entscheidet bis zur erstinstanzlichen Hauptverhandlung der
 
-Präsident des Divisionsgerichts, nachher das zuständige Gericht.
+Präsident des Militärgerichts erster Instanz, nachher das zuständige Gericht.
 2 Über den Ausstand des Oberauditors und seines Stellvertreters entscheidet der
 
 Bundesrat.
@@ -620,7 +631,7 @@ Rechtsmittelinstanz und die Rechtsmittelfrist nennen.
 
 2 Entscheide und deren Vollzug sind in den Akten festzuhalten.
 
-Art. 438
+Art. 4310
 
 Verwaltung der Akten
 
@@ -639,7 +650,7 @@ Rückgabe von Belegen
 
 Zu den Akten genommene Belege werden dem Berechtigten in der Regel erst nach
 rechtskräftiger Erledigung der Strafsache gegen Empfangsschein zurückgegeben.
-8
+10
 
 10
 
@@ -702,11 +713,12 @@ schriftlich unter Angabe der Beweismittel einzureichen. Die versäumte Rechtshan
 Mitteilung an Beschwerde geführt werden:
 a.
 
-gegen Entscheide des Untersuchungsrichters beim Präsidenten des Divisionsgerichts;
+gegen Entscheide des Untersuchungsrichters beim Präsidenten des Militärgerichts erster Instanz;
 
 b.
 
-gegen Entscheide des Divisionsgerichts oder seines Präsidenten beim Militärappellationsgericht;
+gegen Entscheide des Militärgerichts erster Instanz oder seines Präsidenten
+beim Militärappellationsgericht;
 
 c.
 
@@ -779,7 +791,7 @@ Siebenter Abschnitt: Einvernahme des Beschuldigten; freies Geleit
 
 2 Die Vorladung wird durch die Schweizerische Post, durch eine Militärperson oder
 
-nötigenfalls durch Vermittlung einer zivilen Behörde zugestellt.9
+nötigenfalls durch Vermittlung einer zivilen Behörde zugestellt.11
 3 Leistet der Beschuldigte der Vorladung keine Folge, so kann er vorgeführt werden.
 
 Der Vorführungsbefehl ist in der Regel schriftlich zu erteilen.
@@ -827,7 +839,7 @@ oder die auferlegten Bedingungen nicht erfüllt hat.
 
 en Geleits aufmerksam zu machen.
 
-9
+11
 
 Fassung gemäss Anhang Ziff. 9 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (SR 783.1).
@@ -847,13 +859,13 @@ Vorläufige Festnahme
 1 Der militärische Vorgesetzte des Beschuldigten oder Verdächtigen kann die vor-
 
 läufige Festnahme für höchstens drei Tage verfügen, wenn die gesetzlichen Voraussetzungen der Verhaftung vorliegen oder wenn es zwingende dienstliche Gründe
-erfordern. Es werden unverzüglich die zur Abklärung des Sachverhalts erforderlichen Massnahmen getroffen (Art. 100 MStP und Art. 203 MStG10).
+erfordern. Es werden unverzüglich die zur Abklärung des Sachverhalts erforderlichen Massnahmen getroffen (Art. 100 MStP und Art. 203 MStG12).
 2 Unter den gleichen Voraussetzungen kann der Untersuchungsrichter in einer vor-
 
 läufigen Beweisaufnahme diese Festnahme für höchstens sieben Tage verfügen.
 3 Gegen die vom militärischen Vorgesetzten verfügte vorläufige Festnahme kann
 
-nach den Artikeln 209ff. des Militärstrafgesetzes11 Beschwerde erhoben werden; sie
+nach den Artikeln 209ff. des Militärstrafgesetzes13 Beschwerde erhoben werden; sie
 hat nur aufschiebende Wirkung, wenn die Beschwerdeinstanz dies anordnet. Die Beschwerde gegen die vom Untersuchungsrichter verfügte vorläufige Festnahme richtet
 sich nach den Artikeln 166ff. des Gesetzes.
 4 Für die Entschädigung bei unzulässiger vorläufiger Festnahme gilt Artikel 117
@@ -892,8 +904,8 @@ Haftbefehl
 1 Die Verhaftung des Beschuldigten erfolgt aufgrund eines schriftlichen Haftbefehls
 
 des Untersuchungsrichters oder nach Abschluss der Voruntersuchung des Präsidenten des zuständigen Gerichts.
-10
-11
+12
+13
 
 14
 
@@ -950,10 +962,9 @@ führt wurde, über den Gegenstand der Beschuldigung einzuvernehmen und auf sein
 Recht, jederzeit ein Haftentlassungsgesuch einzureichen, aufmerksam zu machen.
 2 Die Untersuchungshaft darf nicht länger als 14 Tage dauern. Der Präsident des
 
-Divisionsgerichts kann jedoch auf begründetes Gesuch des Untersuchungsrichters
-hin eine oder mehrere Haftverlängerungen von jeweils höchstens einem Monat
-bewilligen. Hafterstreckungsverfügungen sind dem Verhafteten durch Zustellung
-eines Doppels zu eröffnen.
+Militärgerichts erster Instanz kann jedoch auf begründetes Gesuch des Untersuchungsrichters hin eine oder mehrere Haftverlängerungen von jeweils höchstens
+einem Monat bewilligen. Hafterstreckungsverfügungen sind dem Verhafteten durch
+Zustellung eines Doppels zu eröffnen.
 3 Sobald kein Verhaftungsgrund mehr besteht, ist der Verhaftete freizulassen.
 
 Art. 60
@@ -981,9 +992,9 @@ Art. 62
 Anordnung
 
 Die Anordnung von Untersuchungsmassnahmen steht dem Untersuchungsrichter
-und, nach Abschluss der Voruntersuchung, dem Präsidenten des Divisionsgerichts
-oder des Militärappellationsgerichts zu. Mit der Durchführung kann die kantonale
-gerichtliche Polizei beauftragt werden.
+und, nach Abschluss der Voruntersuchung, dem Präsidenten des Militärgerichts
+erster Instanz oder des Militärappellationsgerichts zu. Mit der Durchführung kann
+die kantonale gerichtliche Polizei beauftragt werden.
 Art. 63
 
 Beschlagnahme
@@ -999,7 +1010,7 @@ und Vermögenswerten
 Wer einen mit Beschlag belegten Gegenstand oder Vermögenswert in seinem
 Gewahrsam hat, ist verpflichtet, diesen auf Verlangen herauszugeben. Verweigert er
 die Herausgabe, so wird er dazu gezwungen.
-Art. 6512
+Art. 6514
 
 Körperliche Untersuchung, Blutprobe, Abklärung
 des Geisteszustandes
@@ -1025,7 +1036,7 @@ hält oder dass sich Beweisgegenstände oder Spuren der strafbaren Handlung dari
 befinden.
 2 Der Beschuldigte oder Verdächtige darf ebenfalls durchsucht werden.
 
-12
+14
 
 16
 
@@ -1060,8 +1071,7 @@ solche darunter befinden, die für die Untersuchung von Bedeutung sind.
 3 Dem Inhaber von Schriftstücken, Bild- und Tonträgern ist wenn möglich Gelegen-
 
 heit zu geben, sich vor der Durchsuchung über ihren Inhalt auszusprechen. Erhebt er
-gegen die Durchsuchung Einspruch, so werden sie versiegelt und verwahrt. In diesem Falle entscheidet über die Zulässigkeit der Durchsuchung bis zur Hauptverhandlung der Präsident des zuständigen Divisionsgerichts, im Hauptverfahren das
-Gericht. Der Entscheid ist endgültig.
+gegen die Durchsuchung Einspruch, so werden sie versiegelt und verwahrt. In diesem Falle entscheidet über die Zulässigkeit der Durchsuchung bis zur Hauptverhandlung der Präsident des zuständigen Militärgerichts erster Instanz, im Hauptverfahren das Gericht. Der Entscheid ist endgültig.
 Art. 68
 
 Rückgabe oder Verwertung von beschlagnahmten Gegenständen
@@ -1071,10 +1081,10 @@ und Vermögenswerten
 
 verfahren nicht mehr benötigt werden und weder der Einziehung unterliegen noch
 dem Bund verfallen, dem Berechtigten zurückzugeben.
-2 Die nach den Artikeln 41 und 42 des Militärstrafgesetzes13 eingezogenen Gegenstände und Vermögenswerte, die aufzubewahren, zu verwerten oder unbrauchbar zu
+2 Die nach den Artikeln 41 und 42 des Militärstrafgesetzes15 eingezogenen Gegenstände und Vermögenswerte, die aufzubewahren, zu verwerten oder unbrauchbar zu
 machen sind, liefert der Richter nach rechtskräftiger Erledigung des Falles dem
 Oberkriegskommissariat ab.
-3 Das Bundesamt für Betriebe des Heeres14 sorgt für die Verwertung, sofern innert
+3 Das Bundesamt für Betriebe des Heeres16 sorgt für die Verwertung, sofern innert
 
 der Frist von Artikel 41a Absatz 3 des Militärstrafgesetzes keine Ansprüche Dritter
 geltend gemacht worden sind. Dem Verderben oder einer raschen Wertverminderung
@@ -1085,8 +1095,8 @@ Dritten gehalten.
 
 kriegskommissariat eine einmalige Ausschreibung im Bundesblatt veranlassen.
 
-13
-14
+15
+16
 
 SR 321.0
 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
@@ -1105,29 +1115,29 @@ Ausgrabung des Leichnams oder die Öffnung der Aschenurne angeordnet werden.
 
 Zehnter Abschnitt:
 Überwachung des Post- und Fernmeldeverkehrs,
-Überwachungsgeräte15
-Art. 7016
+Überwachungsgeräte17
+Art. 7018
 
 Voraussetzungen
 
 Für die Überwachung des Post- und Fernmeldeverkehrs gilt das Bundesgesetz vom
-6. Oktober 200017 betreffend die Überwachung des Post- und Fernmeldeverkehrs.
-Für den Einsatz technischer Überwachungsgeräte (Art. 179bis ff. StGB18) gilt es sinngemäss.
-Art. 71–7219
-Art. 72a20
-Art. 7321
-
-15
-
-16
+6. Oktober 200019 betreffend die Überwachung des Post- und Fernmeldeverkehrs.
+Für den Einsatz technischer Überwachungsgeräte (Art. 179bis ff. StGB20) gilt es sinngemäss.
+Art. 71–7221
+Art. 72a22
+Art. 7323
 
 17
+
 18
+
 19
-
 20
-
 21
+
+22
+
+23
 
 18
 
@@ -1154,9 +1164,9 @@ Zeugen, Auskunftspersonen und Opfer
 
 322.1
 
-Elfter Abschnitt22:
-Zeugen, Auskunftspersonen und Opfer23
-Art. 7424
+Elfter Abschnitt24:
+Zeugen, Auskunftspersonen und Opfer25
+Art. 7426
 
 Zeugnispflicht
 
@@ -1195,10 +1205,10 @@ machen. Dies ist im Protokoll zu vermerken.
 noch während der Einvernahme widerrufen. Die bereits gemachten Aussagen bleiben
 bestehen.
 
-22
-
-23
 24
+
+25
+26
 
 Gemäss Ziff. IV 4–5 des BG vom 23. März 1979 über den Schutz der persönlichen
 Geheimsphäre (AS 1979 1170; BBl 1976 I 529 II 1569) erhielten die ursprünglichen
@@ -1222,11 +1232,11 @@ Dienst- und Amtsgeheimnis
 
 1 Soll ein Zeuge über Tatsachen aussagen, die unter das Dienstgeheimnis (Art. 77
 
-MStG25) fallen, so hat der Richter vorerst bei der zuständigen Dienststelle die
+MStG27) fallen, so hat der Richter vorerst bei der zuständigen Dienststelle die
 Befreiung von dieser Pflicht zu erwirken.
 2 Ein Beamter darf nur mit Zustimmung seiner vorgesetzten Behörde über ein Amts-
 
-geheimnis (Art. 320 StGB26) als Zeuge einvernommen oder zur Herausgabe von
+geheimnis (Art. 320 StGB28) als Zeuge einvernommen oder zur Herausgabe von
 Amtsakten angehalten werden. Im übrigen gelten das eidgenössische und das kantonale Verwaltungsrecht.
 Art. 78
 
@@ -1270,8 +1280,8 @@ schriftlich zu erteilen.
 
 tenauflage aufgehoben.
 
-25
-26
+27
+28
 
 20
 
@@ -1290,7 +1300,7 @@ Widerrechtliche Zeugnisverweigerung
 1 Verweigert ein Zeuge ohne gesetzlichen Grund die Aussage oder entzieht er sich
 
 der Zeugnispflicht, so kann er bis zu 24 Stunden in Haft gesetzt oder mit Ordnungsbusse bis zu 300 Franken bestraft werden. Bei andauernder Weigerung ist ihm unter
-Hinweis auf Artikel 292 des Strafgesetzbuches27 die Bestrafung wegen Ungehorsams gegen eine amtliche Verfügung mit Haft oder Busse anzudrohen.
+Hinweis auf Artikel 292 des Strafgesetzbuches29 die Bestrafung wegen Ungehorsams gegen eine amtliche Verfügung mit Haft oder Busse anzudrohen.
 2 Bleibt der Zeuge trotz Androhung bei seiner Weigerung, so wird er bei der zivilen
 
 Strafbehörde verzeigt.
@@ -1328,17 +1338,17 @@ auch für die Auskunftsperson.
 5 Auskunftspersonen können für Zeitversäumnis und Reisekosten nach den Vor-
 
 schriften des Bundesrates entschädigt werden.
-Art. 84a28
+Art. 84a30
 
 Opfer
 
 Für den Schutz und die Rechte des Opfers gelten die Bestimmungen der Artikel 5–7,
-8 Absatz 2 und 10 des Bundesgesetzes vom 4. Oktober 199129 über die Hilfe an
+8 Absatz 2 und 10 des Bundesgesetzes vom 4. Oktober 199131 über die Hilfe an
 Opfer von Straftaten.
 
-27
-28
 29
+30
+31
 
 SR 311.0
 Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
@@ -1367,7 +1377,7 @@ Art. 86
 
 Schweigepflicht
 
-Die Sachverständigen unterstehen dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches30.
+Die Sachverständigen unterstehen dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches32.
 Art. 87
 
 Ernennung
@@ -1400,7 +1410,7 @@ zu 300 Franken bestraft werden.
 
 hoben.
 
-30
+32
 
 22
 
@@ -1458,8 +1468,8 @@ Art. 96
 Schweigepflicht
 
 Dolmetscher und Übersetzer unterstehen dem Amtsgeheimnis nach Artikel 320 des
-Strafgesetzbuches31.
-31
+Strafgesetzbuches33.
+33
 
 SR 311.0
 
@@ -1491,7 +1501,7 @@ Zulassung; Verpflichtung
 2 Jeder in einem Kanton zur Ausübung des Rechtsanwaltsberufs zugelassene Wehr-
 
 mann aus der Truppe, für die das Gericht zuständig ist, ist verpflichtet, auf Anordnung des Präsidenten des Gerichts die amtliche Verteidigung zu übernehmen.
-3 Die Divisionsgerichte erstellen jährlich eine Liste der amtlichen Verteidiger.
+3 Die Militärgerichte erster Instanz erstellen jährlich eine Liste der amtlichen Verteidiger.
 4 In Strafverfahren, in denen der Sachverhalt mit Rücksicht auf die Landesverteidi-
 
 gung oder die Staatssicherheit geheimgehalten werden muss, kann der Präsident des
@@ -1633,10 +1643,9 @@ Art. 106
 
 Zuständigkeit des Untersuchungsrichters
 
-1 Die Untersuchung wird von einem Untersuchungsrichter des zuständigen Divisi-
+1 Die Untersuchung wird von einem Untersuchungsrichter des zuständigen Militär-
 
-onsgerichts geleitet. Das Protokoll wird vom Gerichtsschreiber, ausnahmsweise von
-einer anderen Person geführt.
+gerichts erster Instanz geleitet. Das Protokoll wird vom Gerichtsschreiber, ausnahmsweise von einer anderen Person geführt.
 2 Wenn es die Verhältnisse erfordern, kann der Oberauditor einen andern Unter-
 
 suchungsrichter mit der Durchführung der Untersuchung beauftragen.
@@ -1672,9 +1681,9 @@ Erster Abschnitt: Einleitung des Verfahrens
 
 2 Bei schweren Anschuldigungen oder in verwickelten Fällen bestellt der Präsident
 
-des Divisionsgerichts auf Gesuch des Beschuldigten oder auf Antrag des Untersuchungsrichters in der Voruntersuchung einen amtlichen Verteidiger, sofern der
-Beschuldigte keinen eigenen Verteidiger beigezogen hat. Der Wunsch des Beschuldigten nach einem bestimmten amtlichem Verteidiger aus der Liste des Gerichts
-wird berücksichtigt, wenn keine wichtigen Gründe entgegenstehen.
+des Militärgerichts erster Instanz auf Gesuch des Beschuldigten oder auf Antrag des
+Untersuchungsrichters in der Voruntersuchung einen amtlichen Verteidiger, sofern
+der Beschuldigte keinen eigenen Verteidiger beigezogen hat. Der Wunsch des Beschuldigten nach einem bestimmten amtlichem Verteidiger aus der Liste des Gerichts wird berücksichtigt, wenn keine wichtigen Gründe entgegenstehen.
 Art. 110
 
 Rechte des Verteidigers
@@ -1697,7 +1706,7 @@ Ausdehnung der Voruntersuchung
 Der Untersuchungsrichter dehnt nötigenfalls die Voruntersuchung von Amtes wegen
 auf Personen und strafbare Handlungen aus, die im Untersuchungsbefehl nicht
 genannt sind. Der Ausdehnungsentscheid ist den Betroffenen zu eröffnen.
-Art. 11232
+Art. 11234
 
 Abschluss der Voruntersuchung
 
@@ -1705,7 +1714,7 @@ Nach Abschluss der Voruntersuchung übermittelt der Untersuchungsrichter die
 Akten dem Auditor zur Anklageerhebung, zur Einstellung des Verfahrens oder zum
 Erlass eines Strafmandates. Dem Beschuldigten und dem Geschädigten ist vom
 Abschluss der Voruntersuchung Kenntnis zu geben.
-Art. 11333
+Art. 11335
 
 Ergänzung der Voruntersuchung
 
@@ -1719,8 +1728,8 @@ Anklage; Strafmandat
 
 Vergehen, so erhebt der Auditor ohne Verzug Anklage. Er übermittelt die Akten mit
 
-32
-33
+34
+35
 
 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (SR 312.5).
@@ -1733,7 +1742,8 @@ Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft
 
 Militärstrafprozess
 
-der Anklageschrift dem Präsidenten des Divisionsgerichts und stellt dem Angeklagten und dem Geschädigten ein Doppel zu.34
+der Anklageschrift dem Präsidenten des Militärgerichts erster Instanz und stellt dem
+Angeklagten und dem Geschädigten ein Doppel zu.36
 2 Erachtet der Auditor die Voraussetzungen dafür als erfüllt, so erlässt er ein Straf-
 
 mandat nach Artikel 119.
@@ -1795,7 +1805,7 @@ er die Untersuchung durch verwerfliches Verhalten verursacht oder erschwert hat.
 ren nicht durch ein verwerfliches oder leichtfertiges Verhalten verursacht oder
 wesentlich erschwert hat, ist ihm auf sein Begehren vom Auditor zuzusprechen:
 
-34
+36
 
 28
 
@@ -1821,16 +1831,16 @@ eine angemessene Entschädigung für Anwaltskosten.
 4 Der Entscheid über Kosten und Entschädigung ist in die Einstellungsverfügung
 
 aufzunehmen.
-Art. 11835
+Art. 11837
 
 Rekurs
 
 1 Gegen Einstellungs- und Entschädigungsverfügungen können der Beschuldigte, der
 
-Geschädigte und der Oberauditor Rekurs an das Divisionsgericht erheben. Die Artikel 197 und 199 gelten sinngemäss.
+Geschädigte und der Oberauditor Rekurs an das Militärgericht erster Instanz erheben. Die Artikel 197 und 199 gelten sinngemäss.
 2 Ebenso kann das Opfer einer Straftat im Sinne von Artikel 2 des Bundesgesetzes
 
-vom 4. Oktober 199136 über die Hilfe an Opfer von Straftaten gegen die Einstellung
+vom 4. Oktober 199138 über die Hilfe an Opfer von Straftaten gegen die Einstellung
 des Verfahrens Rekurs erheben.
 
 Zweiter Abschnitt: Strafmandatverfahren
@@ -1853,11 +1863,11 @@ sich schuldig erklärt hat.
 
 2 Das Strafmandatverfahren findet nicht statt:
 
-35
-36
 37
 38
 39
+40
+41
 
 a.
 
@@ -1866,13 +1876,13 @@ bei Ehrverletzungen;
 b.
 
 wenn der Widerruf einer bedingt aufgeschobenen Strafe oder deren Ersatz
-durch die Massnahmen nach Artikel 32 Ziffer 3 Absätze 1 und 2 des Militärstrafgesetzes37 oder Artikel 41 Ziffer 3 Absätze 1 und 2 des Strafgesetzbuches38 in Frage steht;
+durch die Massnahmen nach Artikel 32 Ziffer 3 Absätze 1 und 2 des Militärstrafgesetzes39 oder Artikel 41 Ziffer 3 Absätze 1 und 2 des Strafgesetzbuches40 in Frage steht;
 
 c.
 
 bei unbekanntem Aufenthalt des Angeklagten;
 
-d.39
+d.41
 
 wenn bestrittene zivilrechtliche Ansprüche zu beurteilen sind.
 
@@ -1946,7 +1956,7 @@ Einsprache
 
 1 Innert zehn Tagen nach der Eröffnung können der Bestrafte und der Oberauditor
 
-gegen das Strafmandat beim Auditor schriftlich Einsprache erheben. Der Geschädigte kann Einsprache erheben, wenn das Strafmandat seine zivilrechtlichen Ansprüche betrifft oder sich auf deren Beurteilung auswirken kann.40
+gegen das Strafmandat beim Auditor schriftlich Einsprache erheben. Der Geschädigte kann Einsprache erheben, wenn das Strafmandat seine zivilrechtlichen Ansprüche betrifft oder sich auf deren Beurteilung auswirken kann.42
 2 Wird rechtzeitig Einsprache erhoben, so findet das ordentliche Verfahren statt. Das
 
 Strafmandat ersetzt die Anklageschrift.
@@ -1965,7 +1975,7 @@ erhoben oder diese zurückgezogen wird.
 2 Der Rückzug ist spätestens bis zu Beginn der Hauptverhandlung möglich. Richtet
 
 sich jedoch die Einsprache nur gegen den Entscheid über die Kosten oder die Entschädigung, so ist der Rückzug bis zum Entscheid des Gerichts möglich.
-40
+42
 
 30
 
@@ -1985,8 +1995,7 @@ Art. 124
 
 Ansetzung der Hauptverhandlung
 
-Nach Eingang von Anklageschrift und Akten bestimmt der Präsident des Divisionsgerichts ohne Verzug Ort und Zeit der Hauptverhandlung. In verwickelten Fällen
-kann er die Akten ganz oder teilweise bei den Richtern zirkulieren lassen.
+Nach Eingang von Anklageschrift und Akten bestimmt der Präsident des Militärgerichts erster Instanz ohne Verzug Ort und Zeit der Hauptverhandlung. In verwickelten Fällen kann er die Akten ganz oder teilweise bei den Richtern zirkulieren lassen.
 Art. 125
 
 Vorladung des Angeklagten
@@ -2002,7 +2011,7 @@ Art. 126
 Ersatzrichter
 
 Kann das Gericht aus den Richtern und Ersatzrichtern nicht gebildet werden, so
-bezeichnet der Präsident des Divisionsgerichts ausserordentliche Ersatzrichter.
+bezeichnet der Präsident des Militärgerichts erster Instanz ausserordentliche Ersatzrichter.
 Art. 127
 
 Verteidigung
@@ -2011,7 +2020,8 @@ Verteidigung
 2 Hat der Angeklagte keinen Verteidiger beigezogen und wurde ihm in der Vorunter-
 
 suchung auch keiner von Amtes wegen beigegeben, so fordert ihn der Präsident des
-Divisionsgerichts auf, innert einer bestimmten Frist einen solchen zu bezeichnen.
+Militärgerichts erster Instanz auf, innert einer bestimmten Frist einen solchen zu
+bezeichnen.
 3 Bezeichnet der Angeklagte innert dieser Frist keinen Verteidiger oder ist sein Ver-
 
 teidiger nicht in der Lage, sein Amt auszuüben, so ernennt der Präsident einen amtlichen Verteidiger. Der Wunsch des Angeklagten nach einem bestimmten amtlichen
@@ -2025,9 +2035,9 @@ Art. 128
 
 Anordnung von Beweisaufnahmen
 
-1 Der Präsident des Divisionsgerichts kann von sich aus die Vorladung von Zeugen
+1 Der Präsident des Militärgerichts erster Instanz kann von sich aus die Vorladung
 
-und Sachverständigen verfügen sowie andere Beweisaufnahmen anordnen.
+von Zeugen und Sachverständigen verfügen sowie andere Beweisaufnahmen anordnen.
 
 31
 
@@ -2049,8 +2059,7 @@ Vorgezogene Beweisaufnahmen
 1 Kann ein Beweis in der Hauptverhandlung, beispielsweise wegen Krankheit eines
 
 Zeugen oder Sachverständigen, voraussichtlich nicht erhoben werden oder ist es
-zweckmässig, vor der Hauptverhandlung einen richterlichen Augenschein vorzunehmen, so führt der Präsident des Divisionsgerichts diese Beweisaufnahme selbst
-durch oder lässt sie durch einen oder mehrere Richter vornehmen.
+zweckmässig, vor der Hauptverhandlung einen richterlichen Augenschein vorzunehmen, so führt der Präsident des Militärgerichts erster Instanz diese Beweisaufnahme selbst durch oder lässt sie durch einen oder mehrere Richter vornehmen.
 2 Den Parteien ist wenn möglich Gelegenheit zu geben, der Beweisaufnahme beizu-
 
 wohnen. Sind sie nicht erschienen, so ist ihnen das Protokoll vor der Hauptverhandlung vorzulegen.
@@ -2063,11 +2072,9 @@ Teilnahme
 1 Die Richter, der Gerichtsschreiber, der Auditor, der Angeklagte und der Verteidiger
 
 müssen der ganzen Hauptverhandlung beiwohnen.
-2 Der Präsident des Divisionsgerichts kann anordnen, dass sich der Angeklagte aus
+2 Der Präsident des Militärgerichts erster Instanz kann anordnen, dass sich der Ange-
 
-der Hauptverhandlung entfernt, insbesondere wenn dieser sich ungebührlich
-benimmt oder wenn zu befürchten ist, dass die Kenntnis eines ärztlichen Gutachtens
-diesem zum Nachteil gereichen würde.
+klagte aus der Hauptverhandlung entfernt, insbesondere wenn dieser sich ungebührlich benimmt oder wenn zu befürchten ist, dass die Kenntnis eines ärztlichen Gutachtens diesem zum Nachteil gereichen würde.
 3 Der Präsident kann ausnahmsweise den Angeklagten auf dessen Gesuch hin vom
 
 Erscheinen befreien oder ihm gestatten, sich aus der Hauptverhandlung zu entfernen.
@@ -2112,7 +2119,7 @@ Art. 134
 
 Eröffnung der Hauptverhandlung
 
-1 Der Präsident des Divisionsgerichts eröffnet die Hauptverhandlung.
+1 Der Präsident des Militärgerichts erster Instanz eröffnet die Hauptverhandlung.
 2 Er gibt die Zusammensetzung des Gerichts bekannt und stellt die Anwesenheit der
 
 Parteien fest.
@@ -2120,7 +2127,9 @@ Art. 135
 
 Feststellung der Personalien; Verlesen der Anklageschrift
 
-1 Der Präsident des Divisionsgerichts stellt die Personalien des Angeklagten fest.
+1 Der Präsident des Militärgerichts erster Instanz stellt die Personalien des Angeklag-
+
+ten fest.
 2 Die Anklageschrift wird verlesen, sofern die Parteien nicht darauf verzichten.
 
 Art. 136
@@ -2136,16 +2145,16 @@ Durchführung der Verhandlung betreffen.
 
 2 Das Gericht lehnt von Amtes wegen seine Zuständigkeit ab, wenn der Straffall
 
-nicht der Militärgerichtsbarkeit unterliegt. Die nach Artikel 223 des Militärstrafgesetzes41 vom Bundesgericht getroffenen Entscheidungen sind für das Gericht und
+nicht der Militärgerichtsbarkeit unterliegt. Die nach Artikel 223 des Militärstrafgesetzes43 vom Bundesgericht getroffenen Entscheidungen sind für das Gericht und
 die Parteien verbindlich.
 Art. 137
 
 Befragung des Angeklagten
 
-1 Der Präsident des Divisionsgerichts befragt den Angeklagten über seine persönli-
+1 Der Präsident des Militärgerichts erster Instanz befragt den Angeklagten über seine
 
-chen und militärischen Verhältnisse sowie über die ihm in der Anklageschrift zur
-Last gelegte Tat. Er stellt auf Verlangen eines Richters, des Auditors oder des Verteidigers weitere Fragen zur Abklärung des Sachverhalts.
+persönlichen und militärischen Verhältnisse sowie über die ihm in der Anklageschrift zur Last gelegte Tat. Er stellt auf Verlangen eines Richters, des Auditors oder
+des Verteidigers weitere Fragen zur Abklärung des Sachverhalts.
 2 Gesteht der Angeklagte die Tat und ist sein Geständnis glaubwürdig, so kann das
 
 Gericht mit Zustimmung der Parteien ein abgekürztes Beweisverfahren durchführen.
@@ -2153,14 +2162,12 @@ Art. 138
 
 Vorlage von Beweisstücken: Einvernahme von Zeugen
 
-1 Der Präsident des Divisionsgerichts legt dem Gericht die Beweisstücke vor und
+1 Der Präsident des Militärgerichts erster Instanz legt dem Gericht die Beweisstücke
 
-befragt die Zeugen in der von ihm bestimmten Reihenfolge. Vor der Einvernahme
-mahnt er sie zur Wahrheit und macht sie auf die Straffolgen eines falschen Zeugnisses aufmerksam.
-2 Nach der Einvernahme eines jeden Zeugen können Richter und Parteien weitere
+vor und befragt die Zeugen in der von ihm bestimmten Reihenfolge. Vor der Einvernahme mahnt er sie zur Wahrheit und macht sie auf die Straffolgen eines falschen
+Zeugnisses aufmerksam.
 
-Fragen zur Abklärung des Sachverhalts stellen lassen.
-41
+43
 
 SR 321.0
 
@@ -2170,6 +2177,9 @@ SR 321.0
 
 Militärstrafprozess
 
+2 Nach der Einvernahme eines jeden Zeugen können Richter und Parteien weitere
+
+Fragen zur Abklärung des Sachverhalts stellen lassen.
 3 Zeugen, deren Aussagen sich widersprechen, können einander gegenübergestellt
 
 werden.
@@ -2234,7 +2244,6 @@ für neue Beweisaufnahmen, für die Neuerstellung oder Ergänzung der Anklagesch
 2 Bei längerer Unterbrechung muss die Hauptverhandlung wiederholt werden, sofern
 
 die Parteien nicht ausdrücklich darauf verzichten.
-
 34
 
 Vierter Abschnitt: Hauptverhandlung und Urteil
@@ -2269,7 +2278,7 @@ in der Hauptverhandlung gewonnenen Überzeugung.
 2 Das Urteil wird mit einfacher Stimmenmehrheit gefällt. Dies gilt auch für Zwi-
 
 schenentscheide.
-3 ...42
+3 ...44
 
 Art. 147
 
@@ -2293,13 +2302,13 @@ Art. 149
 
 Leichter Fall eines Verbrechens oder Vergehens
 
-1 Nimmt das Gericht einen im Militärstrafgesetz43 vorgesehenen leichten Fall eines
+1 Nimmt das Gericht einen im Militärstrafgesetz45 vorgesehenen leichten Fall eines
 
 Verbrechens oder Vergehens an oder wertet es die Tat als blossen Disziplinarfehler,
 so verhängt es unter Freispruch des Angeklagten eine Disziplinarstrafe.
 2 Das Gericht kann alle Disziplinarstrafen aussprechen.
-42
-43
+44
+45
 
 Aufgehoben durch Ziff. II des BG vom 20. März 1992 (AS 1992 1679; BBl 1991 II 1462,
 IV 184).
@@ -2342,9 +2351,9 @@ Art. 152
 
 Mündliche Urteilseröffnung
 
-1 Der Präsident des Divisionsgerichts eröffnet den Parteien das Urteil in öffentlicher
+1 Der Präsident des Militärgerichts erster Instanz eröffnet den Parteien das Urteil in
 
-Sitzung durch Verlesen des Urteilsspruchs und Mitteilung der wesentlichen Entscheidungsgründe.
+öffentlicher Sitzung durch Verlesen des Urteilsspruchs und Mitteilung der wesentlichen Entscheidungsgründe.
 2 Von der Mitteilung der Entscheidungsgründe wird soweit abgesehen, als diese mit
 
 Rücksicht auf die Landesverteidigung oder Staatssicherheit geheimgehalten werden
@@ -2402,9 +2411,9 @@ erfüllen;
 
 gung, allenfalls über beschlagnahmte Gegenstände und den zivilrechtlichen
 Anspruch des Geschädigten sowie eine Rechtsmittelbelehrung.
-3 Der Präsident des Divisionsgerichts und der Gerichtsschreiber unterzeichnen das
+3 Der Präsident des Militärgerichts erster Instanz und der Gerichtsschreiber unter-
 
-Urteil.
+zeichnen das Urteil.
 4 Redaktions- oder Rechnungsfehler oder Kanzleiversehen, die keinen Einfluss auf
 
 den Urteilsspruch oder auf den erheblichen Inhalt der Begründung haben, werden
@@ -2425,9 +2434,9 @@ Staatssicherheit geheimzuhaltende Tatsachen enthalten, werden lediglich dem Eidg
 Oberauditor zugestellt. Dem Auditor und dem Verteidiger werden auf Gesuch hin
 eine Urteilsausfertigung zur Einsichtnahme überlassen. Der Verurteilte und der
 Geschädigte erhalten auf Gesuch hin Einsicht in die Urteilsausfertigung, der Geschädigte jedoch nur so weit, als das Urteil seine zivilrechtlichen Ansprüche betrifft oder
-sich auf deren Beurteilung auswirken kann.44
+sich auf deren Beurteilung auswirken kann.46
 
-44
+46
 
 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (SR 312.5).
@@ -2467,7 +2476,7 @@ die Ergänzung der Voruntersuchung durch den Untersuchungsrichter anordnen.
 Dieser überweist anschliessend die Akten dem Auditor.
 2 Das Gesuch um Aufhebung hemmt den Vollzug des Abwesenheitsurteils, wenn der
 
-Präsident des Divisionsgerichts nichts anderes verfügt.
+Präsident des Militärgerichts erster Instanz nichts anderes verfügt.
 3 Nach Aufhebung des Abwesenheitsurteils durch das Gericht findet die Neubeurtei-
 
 lung im ordentlichen Verfahren statt.
@@ -2509,9 +2518,9 @@ finanzieller Art nicht möglich ist, in die Schweiz zu kommen, kann die Aufhebun
 des Abwesenheitsurteils und die Neubeurteilung im ordentlichen Verfahren sowie
 die Dispensation von der Teilnahme an der Hauptverhandlung verlangen, solange die
 Strafe nicht verjährt ist. Beide Begehren sind zu begründen.
-2 Über das Dispensationsgesuch entscheidet der Präsident des Divisionsgerichts end-
+2 Über das Dispensationsgesuch entscheidet der Präsident des Militärgerichts erster
 
-gültig.
+Instanz endgültig.
 3 Bei Ablehnung des Dispensationsgesuchs findet keine Aufhebung des Abwesen-
 
 heitsurteils und keine Neubeurteilung im ordentlichen Verfahren statt.
@@ -2526,9 +2535,10 @@ Art. 159
 
 Hauptverhandlung
 
-1 Hat das Divisionsgericht oder das Militärappellationsgericht über den Widerruf des
+1 Hat das Militärgericht erster Instanz oder das Militärappellationsgericht über den
 
-bedingten Strafvollzugs zu entscheiden, so ist eine Hauptverhandlung durchzuführen.
+Widerruf des bedingten Strafvollzugs zu entscheiden, so ist eine Hauptverhandlung
+durchzuführen.
 2 Der Verurteilte ist anzuhören, der Auditor und der Verteidiger stellen und begrün-
 
 den ihre Anträge. Der Verurteilte hat das letzte Wort.
@@ -2543,12 +2553,12 @@ Art. 160
 
 Einleitung des Verfahrens
 
-1 In den Fällen des Artikels 16 der Militärorganisation45 wird das Verfahren durch
+1 In den Fällen des Artikels 16 der Militärorganisation47 wird das Verfahren durch
 
 das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 mit der Anordnung einer vorläufigen Beweisaufnahme eingeleitet.
 
-45
+47
 
 [BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2,
 1959 2035 Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43,
@@ -2567,7 +2577,7 @@ Militärstrafprozess
 2 Liegen Gründe für einen Ausschluss von der persönlichen Dienstleistung vor, so
 
 überweist das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz
-und Sport die Akten dem zuständigen Divisionsgericht.
+und Sport die Akten dem zuständigen Militärgericht erster Instanz.
 Art. 161
 
 Anklageschrift; Hauptverhandlung und Urteil
@@ -2586,11 +2596,11 @@ Für den Ausschluss von der persönlichen Dienstleistung ist eine Begnadigung ni
 zulässig.
 
 Achter Abschnitt: Zivilrechtliche Ansprüche
-Art. 16346
+Art. 16348
 
 Grundsatz
 
-Der Geschädigte kann zivilrechtliche Ansprüche aus einer unter das Militärstrafgesetz47 fallenden strafbaren Handlung gegen den Angeklagten vor den Militärgerichten geltend machen. Er übt in diesem Umfang Parteirechte aus.
+Der Geschädigte kann zivilrechtliche Ansprüche aus einer unter das Militärstrafgesetz49 fallenden strafbaren Handlung gegen den Angeklagten vor den Militärgerichten geltend machen. Er übt in diesem Umfang Parteirechte aus.
 Art. 164
 
 Verfahren
@@ -2600,7 +2610,7 @@ Verfahren
 zum Beginn der Hauptverhandlung geltend gemacht werden. Der Geschädigte ist
 berechtigt, Anträge zur Feststellung und Bemessung seiner Ansprüche zu stellen. Er
 kann Einsicht in die Akten nehmen, soweit diese für die Ausübung seiner Rechte von
-Bedeutung sind.48
+Bedeutung sind.50
 2 Hat der Geschädigte vor der Hauptverhandlung einen zivilrechtlichen Anspruch
 
 geltend gemacht, so ist er zu dieser vorzuladen. Das Erscheinen ist ihm freigestellt.
@@ -2609,11 +2619,11 @@ geltend gemacht, so ist er zu dieser vorzuladen. Das Erscheinen ist ihm freigest
 Stellung und Begründung seiner Anträge.
 4 Das Militärgericht kann vorerst nur im Strafpunkt urteilen und die zivilrechtlichen
 
-Ansprüche später behandeln.49
-46
-47
+Ansprüche später behandeln.51
 48
 49
+50
+51
 
 40
 
@@ -2632,7 +2642,7 @@ Erster Abschnitt: Beschwerde
 5 Würde die vollständige Beurteilung der zivilrechtlichen Ansprüche einen unver-
 
 hältnismässigen Aufwand erfordern, so kann das Militärgericht die Ansprüche nur
-dem Grundsatz nach entscheiden und den Geschädigten im übrigen an das Zivilgericht verweisen. Ansprüche von geringer Höhe beurteilt es jedoch nach Möglichkeit vollständig.50
+dem Grundsatz nach entscheiden und den Geschädigten im übrigen an das Zivilgericht verweisen. Ansprüche von geringer Höhe beurteilt es jedoch nach Möglichkeit vollständig.52
 Art. 165
 
 Zulässigkeit der Beurteilung
@@ -2669,7 +2679,7 @@ der Oberauditor über Beschwerden gegen die andern Verfügungen der Untersuchung
 c.
 
 der Präsident des zuständigen Militärappellationsgerichts über Beschwerden
-gegen Verfügungen der Präsidenten der Divisionsgerichte;
+gegen Verfügungen der Präsidenten der Militärgerichte erster Instanz;
 
 d.
 
@@ -2687,7 +2697,7 @@ kann jederzeit Beschwerde erhoben werden.
 2 Die Beschwerdebehörde holt unverzüglich die Stellungnahme des Beschwerdegeg-
 
 ners ein und veranlasst nötigenfalls weitere Erhebungen.
-50
+52
 
 Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (SR 312.5).
@@ -2721,15 +2731,16 @@ Art. 172
 
 Zulässigkeit
 
-1 Die Appellation ist zulässig gegen Urteile der Divisionsgerichte mit Ausnahme der
+1 Die Appellation ist zulässig gegen Urteile der Militärgerichte erster Instanz mit
 
-Abwesenheitsurteile.
+Ausnahme der Abwesenheitsurteile.
 2 Wird lediglich der Entscheid über einen zivilrechtlichen Anspruch oder über die
 
 Kosten und Entschädigung angefochten, so ist einzig der Rekurs zulässig.
-3 Die Appellation ist ferner zulässig gegen Entscheide der Divisionsgerichte über
+3 Die
 
-Anträge auf Widerruf des bedingten Strafvollzuges.
+Appellation ist ferner zulässig gegen Entscheide der Militärgerichte erster
+Instanz über Anträge auf Widerruf des bedingten Strafvollzuges.
 Art. 173
 
 Legitimation; aufschiebende Wirkung
@@ -2739,7 +2750,7 @@ Legitimation; aufschiebende Wirkung
 tor eingereicht werden. Der Auditor kann auch zugunsten des Angeklagten appellieren.
 1bis Der Geschädigte kann appellieren, wenn er sich bereits vorher am Verfahren
 beteiligt hat und soweit das Urteil sich auf die Beurteilung seiner zivilrechtlichen
-Ansprüche auswirken kann.51
+Ansprüche auswirken kann.53
 2 Die Appellation hemmt den Vollzug des Urteils.
 
 Art. 174
@@ -2748,10 +2759,10 @@ Einreichung, Frist
 
 1 Die Appellation ist innert fünf Tagen seit der mündlichen Eröffnung des Urteils
 
-beim Divisionsgericht schriftlich oder mündlich zu erklären. Sie kann auf einen Teil
-des Urteils beschränkt werden.
-2 Das Gericht gibt den Parteien von der Appellationserklärung Kenntnis.52
-51
+beim Militärgericht erster Instanz schriftlich oder mündlich zu erklären. Sie kann auf
+einen Teil des Urteils beschränkt werden.
+2 Das Gericht gibt den Parteien von der Appellationserklärung Kenntnis.54
+53
 
 42
 
@@ -2771,7 +2782,7 @@ Rückzug
 lich zu Protokoll zurückgezogen werden.
 2 Zieht der Angeklagte oder der Geschädigte die Appellation zurück, so trägt er in
 
-der Regel die aus seinem Rechtsmittel erwachsenen Kosten.53
+der Regel die aus seinem Rechtsmittel erwachsenen Kosten.55
 3 Die Abschreibung wird vom Präsidenten des Gerichts verfügt, bei dem sich die
 
 Akten befinden.
@@ -2780,7 +2791,7 @@ Art. 176
 Übermittlung der Akten
 
 Nach Zustellung des schriftlich begründeten Urteils an die Parteien übermittelt der
-Präsident des Divisionsgerichts die Akten dem Militärappellationsgericht.
+Präsident des Militärgerichts erster Instanz die Akten dem Militärappellationsgericht.
 Art. 177
 
 Einhaltung der Frist; Verspätung
@@ -2797,13 +2808,13 @@ setzt den Parteien eine angemessene Frist für Ablehnungsbegehren und Beweisantr
 übrigen gelten die Artikel 124 129 sinngemäss.
 Art. 179
 
-Ausbleiben des Angeklagten oder des Geschädigten54
+Ausbleiben des Angeklagten oder des Geschädigten56
 
 1 Kann dem Angeklagten oder dem Geschädigten die Vorladung zur Hauptverhand-
 
 lung nicht zugestellt werden oder bleibt er, ohne vom Erscheinen dispensiert zu sein,
 trotz ordnungsgemässer Vorladung aus, so ist seine Appellation eine Stunde nach
-dem Verhandlungstermin verwirkt.55
+dem Verhandlungstermin verwirkt.57
 2 Die Verwirkung wird widerrufen, wenn der Säumige glaubhaft macht, dass er un-
 
 verschuldet der Vorladung keine Folge leisten konnte.
@@ -2811,10 +2822,10 @@ verschuldet der Vorladung keine Folge leisten konnte.
 
 fang der Mitteilung über die Verwirkung der Appellation beim Militärappellationsgericht einzureichen.
 
-52
-53
 54
 55
+56
+57
 
 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (SR 312.5).
@@ -2852,7 +2863,7 @@ unterbrechen oder verschieben.
 2 Bei den Parteivorträgen hat der Appellant das erste Wort. Haben mehrere Parteien
 
 appelliert, so spricht zuerst der Auditor und zuletzt der Angeklagte. Jeder Partei steht
-das Recht eines zweiten Vortrages zu. Der Angeklagte hat das letzte Wort.56
+das Recht eines zweiten Vortrages zu. Der Angeklagte hat das letzte Wort.58
 3 Im übrigen gelten für die Hauptverhandlung vor dem Militärappellationsgericht
 
 sinngemäss die Artikel 130, 132–134, 135 Absatz 1, 136–142, 145–147, 148 Absatz
@@ -2878,12 +2889,12 @@ Bund die Kosten des Appellationsverfahrens. In den andern Fällen trifft das Mil
 
 nen Entschädigung für Anwaltskosten des Angeklagten, sofern dieser nicht amtlich
 verteidigt ist. Hat allein der Geschädigte appelliert, so kann er verpflichtet werden,
-der Gerichtskasse Ersatz zu leisten.57
+der Gerichtskasse Ersatz zu leisten.59
 2bis Heisst das Gericht die Appellation des Geschädigten ganz oder teilweise gut, so
 kann es ihm eine Entschädigung für die Anwaltskosten zusprechen, sofern er nicht
 
-56
-57
+58
+59
 
 44
 
@@ -2897,7 +2908,7 @@ Dritter Abschnitt: Kassation
 322.1
 
 unentgeltlich verbeiständet ist. Der Verurteilte kann verpflichtet werden, der
-Gerichtskasse Ersatz zu leisten.58
+Gerichtskasse Ersatz zu leisten.60
 3 Über weitere Entschädigungsbegehren entscheidet das Gericht nach den Regeln des
 
 Artikels 117 Absatz 3.
@@ -2920,7 +2931,7 @@ bedingten Strafvollzugs;
 
 c.
 
-gegen Abwesenheitsurteile der Divisionsgerichte.
+gegen Abwesenheitsurteile der Militärgerichte erster Instanz.
 
 2 Für die Fälle von Buchstabe b gelten die Artikel 185–194 sinngemäss.
 
@@ -2966,7 +2977,7 @@ Legitimation; Fristen
 
 langt werden. Hat der Auditor auf die Kassationsbeschwerde verzichtet, so steht dieses Recht dem Oberauditor zu.
 
-58
+60
 
 Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (SR 312.5).
@@ -2978,7 +2989,7 @@ Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraf
 Militärstrafprozess
 
 1bis Der Geschädigte kann Kassationsbeschwerde erheben, wenn er sich bereits vorher am Verfahren beteiligt hat und soweit das Urteil sich auf die Beurteilung seiner
-zivilrechtlichen Ansprüche auswirken kann.59
+zivilrechtlichen Ansprüche auswirken kann.61
 2 Die Kassationsbeschwerde ist innert fünf Tagen nach der mündlichen Eröffnung
 
 des Urteils schriftlich beim Gericht anzumelden, das geurteilt hat.
@@ -3024,7 +3035,7 @@ den lediglich die in der Kassationsbeschwerde aufgeführten Tatsachen berücksic
 
 f stützen, ist das Militärkassationsgericht nicht an die Begründung der Kassationsbeschwerde gebunden.
 
-59
+61
 
 46
 
@@ -3064,7 +3075,7 @@ tionsgerichts zugrunde zu legen.
 2 Das Gericht darf nicht zuungunsten des Angeklagten entscheiden, wenn dieser die
 
 Kassationsbeschwerde allein oder soweit sie der Auditor oder der Oberauditor ausdrücklich zu seinen Gunsten eingereicht hat.
-Art. 19360
+Art. 19362
 
 Kosten; Entschädigung
 
@@ -3086,7 +3097,7 @@ Zulässigkeit
 Gegen Entscheide der Divisions- und Militärappellationsgerichte kann, sofern die
 Appellation oder die Kassationsbeschwerde nicht zulässig ist, Rekurs an das Militärkassationsgericht erhoben werden, namentlich in folgenden Fällen:
 
-60
+62
 
 a.
 
@@ -3133,7 +3144,7 @@ i.
 
 Anordnung von Haft im Anschluss an die Urteilseröffnung.
 
-Art. 19661
+Art. 19663
 
 Legitimation
 
@@ -3160,14 +3171,14 @@ Entscheid
 
 Wird der Rekurs gutgeheissen, kann das Militärkassationsgericht den Fall zu neuer
 Entscheidung an die Vorinstanz zurückweisen oder in der Sache selber entscheiden.
-Art. 19962
+Art. 19964
 
 Kosten; Entschädigung
 
 Für Kosten und Entschädigung gilt sinngemäss Artikel 183.
 
-61
-62
+63
+64
 
 48
 
@@ -3187,7 +3198,7 @@ Revisionsgründe
 
 1 Die Revision eines rechtskräftigen Strafmandats oder Urteils kann verlangt werden,
 
-wenn:63
+wenn:65
 a.
 
 Tatsachen oder Beweismittel vorliegen, die dem Richter im früheren Verfahren nicht bekannt waren und die allein oder zusammen mit den früher
@@ -3214,8 +3225,8 @@ e.
 eine Verletzung der Ausstandsvorschriften vorliegt, die früher nicht geltend
 gemacht werden konnte;
 
-f.64 der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee
-des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 195065 zum Schutze der Menschenrechte und Grundfreiheiten und deren Protokolle gutheisst und eine Wiedergutmachung nur
+f.66 der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee
+des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 195067 zum Schutze der Menschenrechte und Grundfreiheiten und deren Protokolle gutheisst und eine Wiedergutmachung nur
 durch eine Revision möglich ist; in diesem Fall muss das Revisionsgesuch,
 nach Zustellung des Entscheides der europäischen Behörden durch das Bundesamt für Justiz, innert 90 Tagen eingereicht werden.
 2 Nach Ablauf der Verjährungsfrist ist die Revision zuungunsten des Beurteilten
@@ -3241,9 +3252,9 @@ zivilrechtlichen Anspruchs herbeizuführen.
 
 30 Tagen nach ihrer Entdeckung verlangt werden. Nach Ablauf von zehn Jahren seit
 Zustellung der Urteilsausfertigung kann die Revision nicht mehr verlangt werden.
-63
-64
 65
+66
+67
 
 Fassung gemäss Anhang Ziff. 16 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. i; BBl 1991 II 465).
@@ -3275,7 +3286,7 @@ c.
 
 der gesetzliche Vertreter des Verurteilten;
 
-d.66
+d.68
 
 der Geschädigte, wenn er sich bereits vorher am Verfahren beteiligt hat und
 soweit der Entscheid seine Zivilforderungen betrifft oder sich auf deren
@@ -3288,7 +3299,7 @@ Gesuch; aufschiebende Wirkung
 1 Das Revisionsgesuch ist dem Militärkassationsgericht schriftlich einzureichen.
 2 Im Gesuch sind die Gründe und die Beweismittel anzugeben.
 3 Das Gesuch hemmt den Vollzug des Urteils nur, wenn der Präsident es verfügt.
-4 ...67
+4 ...69
 
 Art. 204
 
@@ -3319,8 +3330,8 @@ Strafmandat oder das Urteil auf und weist die Sache zur Neubeurteilung an die
 Instanz zurück, welche rechtskräftig geurteilt hat, ausgenommen in Fällen, in denen
 es nach Artikel 198 selbst entschieden hat.
 
-66
-67
+68
+69
 
 50
 
@@ -3371,7 +3382,7 @@ Busse und Einziehung
 
 1 Die kantonale Behörde zieht die Bussen ein sowie die dem Staat verfallenen, aber
 
-noch nicht eingezogenen Gegenstände und Vermögenswerte, insbesondere Geschenke und andere Zuwendungen. Der Ertrag verfällt dem einziehenden Kanton.68
+noch nicht eingezogenen Gegenstände und Vermögenswerte, insbesondere Geschenke und andere Zuwendungen. Der Ertrag verfällt dem einziehenden Kanton.70
 2 Die Kantone ermöglichen das Abverdienen von Bussen durch Arbeit.
 
 Art. 212
@@ -3388,7 +3399,7 @@ Wohnsitzkanton des Verurteilten Freiheitsstrafen und sichernde Massnahmen.
 kann ausnahmsweise den Vollzug einem andern Kanton übertragen. Es bestimmt den
 Vollzugskanton, wenn der Verurteilte keinen Wohnsitz in der Schweiz hat.
 
-68
+70
 
 Fassung des zweiten Satzes gemäss Ziff. I 1 des BG vom 22. März 1991, in Kraft seit
 1. Jan. 1993 (AS 1992 2392 2393; BBl 1988 II 1333).
@@ -3399,7 +3410,7 @@ Fassung des zweiten Satzes gemäss Ziff. I 1 des BG vom 22. März 1991, in Kraft
 
 Militärstrafprozess
 
-Art. 21369
+Art. 21371
 Art. 214
 
 Einzug von Gerichtskosten
@@ -3407,21 +3418,21 @@ Einzug von Gerichtskosten
 Sind dem Verurteilten Kosten auferlegt worden, so werden sie nach den Vorschriften
 über die Vollstreckung der Zivilurteile eingezogen. Eine Umwandlung in Haft findet
 nicht statt.
-Art. 215 70
+Art. 215 72
 
 Vollzugskosten; Rückgriffsrecht
 
 1 Die Kantone tragen die Kosten des Vollzugs von Strafen und Massnahmen.
 2 Gegen den Betroffenen steht dem Kanton für die Kosten des Vollzugs von Mass-
 
-nahmen nach den Artikeln 43, 44 und 100bis des Strafgesetzbuches 71 ein Rückgriffsrecht zu.
+nahmen nach den Artikeln 43, 44 und 100bis des Strafgesetzbuches 73 ein Rückgriffsrecht zu.
 
 Fünftes Kapitel: Strafverfahren gegen Ausländer
 Art. 216
 
 Genfer Abkommen
 
-Für Strafverfahren, die in Kriegszeiten gegen Ausländer durchgeführt werden, bleiben die vom vorliegenden Gesetz abweichenden Bestimmungen der Genfer Abkommen über den Schutz der Kriegsopfer 72 vorbehalten.
+Für Strafverfahren, die in Kriegszeiten gegen Ausländer durchgeführt werden, bleiben die vom vorliegenden Gesetz abweichenden Bestimmungen der Genfer Abkommen über den Schutz der Kriegsopfer 74 vorbehalten.
 Art. 217
 
 Abweichung von Strafmindestmassen
@@ -3439,13 +3450,13 @@ Art. 219
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 28. Juni 1889 73 über die Militärstrafgerichtsordnung wird
+Das Bundesgesetz vom 28. Juni 1889 75 über die Militärstrafgerichtsordnung wird
 aufgehoben.
-69
-70
 71
 72
 73
+74
+75
 
 52
 
@@ -3482,9 +3493,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198074
+Datum des Inkrafttretens: 1. Januar 198076
 
-74
+76
 
 BRB vom 11. Juli 1979 (AS 1979 1106)
 
