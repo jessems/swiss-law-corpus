@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
 title: "Loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)"
 short: "LTEO"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20000101-fr-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20000901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2035_2097_2125-20000901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur la taxe d'exemption de l'obligation de servir
 661
 
 (LTEO)1
-du 12 juin 1959 (Etat le 15 février 2000)
+du 12 juin 1959 (Etat le 2 août 2000)
 
 L'Assemblée fédérale de la Confédération suisse,
-vu l’article 18, 4e alinéa, et 45bis, 2e alinéa, de la constitution fédérale 2; 3
-vu le message du Conseil fédéral du 11 juillet 1958 4,
+vu l’article 18, al. 4, et 45bis, al. 2, de la constitution fédérale2; 3
+vu le message du Conseil fédéral du 11 juillet 19584,
 arrête:
 
 Chapitre premier: L'assujettissement à la taxe
@@ -126,11 +126,11 @@ Actuellement "son service militaire ou son service civil".
 Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv.
 1980 (RO 1979 1733 1739; FF 1978 II 933).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
-Introduit(e) par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv. 1995 (RO
+Introduit(e) par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO
 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
-Introduit(e) par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv. 1995 (RO
+Introduit(e) par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO
 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
@@ -145,14 +145,14 @@ d.20 Atteint la limite d'âge à laquelle les sous-officiers, les appointés et 
 sont libérés des obligations militaires;
 e.
 
-A acquis ou perdu la nationalité suisse. 21
+A acquis ou perdu la nationalité suisse.21
 
 2 Est en outre exonéré de la taxe, sous réserve de l'article 21, 2e alinéa, celui qui, au
 cours de l'année d'assujettissement, est soumis au droit pénal militaire pendant au
 moins 30 jours, parce qu'il appartient à une entreprise placée sous le régime de l'exploitation de guerre.
 2bis Est également exonéré de la taxe celui qui s'est acquitté de toutes ses obligations
-de servir, conformément à la législation sur le service militaire ou sur le service civil. Cette exonération ne s'applique pas pendant les années de service actif. 22
-3 Si l'assujetti décède, la taxe n'est pas perçue pour l'année du décès. 23
+de servir, conformément à la législation sur le service militaire ou sur le service civil. Cette exonération ne s'applique pas pendant les années de service actif.22
+3 Si l'assujetti décède, la taxe n'est pas perçue pour l'année du décès.23
 
 Art. 4a24
 
@@ -185,16 +185,16 @@ l'étranger, les années qu'il y avait passées sont imputées sur les trois ans
 27
 28
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv.
 1980 (RO 1979 1733 1739; FF 1978 II 933).
 Introduit par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708). Nouvelle
 teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
 depuis le 1er janv. 1997 (RS 824.0).
-Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1 er janv. 1980 (RO
+Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO
 1979 1733 1739; FF 1978 II 933).
-Introduit(e) par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv. 1995 (RO
+Introduit(e) par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO
 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Actuellement " la taxe d'exemption de l'obligation de servir".
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
@@ -236,10 +236,9 @@ législation sur le service civil.35
 2 Lorsqu'il s'agit de réduire la taxe en fonction du service militaire ou du service civil
 
 accompli, sont également pris en compte les jours de traitement à l'hôpital ou dans
-un sanatorium qui doivent être inscrits dans le livret de service. 36
-3 Ne sont pas considérés comme service militaire ou service civil au sens de la pré-
+un sanatorium qui doivent être inscrits dans le livret de service.36
+3 Ne sont pas considérés comme service militaire ou service civil au sens de la présente loi:37
 
-sente loi:37
 a.38 La participation à des cours techniques prémilitaires, au recrutement, à l'inspection d'armes et d'équipement dans les communes, à l'inspection complémentaire, au tir obligatoire hors service, à un cours de tir de retardataires ou
 à un cours pour tireurs «restés»;
 
@@ -265,7 +264,7 @@ Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1e
 Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Introduit par le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur
 depuis le 1er janv. 1997 (RS 824.0).
@@ -273,7 +272,7 @@ Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le servic
 vigueur depuis le 1er janv. 1997 (RS 824.0).
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 
 661
@@ -310,7 +309,7 @@ b.
 
 En cas de fractionnement du service civil, n'a pas accompli, au minimum
 tous les deux ans, au moins 30 jours de service valables, et n'a pas encore
-atteint le nombre total de jours de service qu'elle doit accomplir. 42
+atteint le nombre total de jours de service qu'elle doit accomplir.42
 
 2 L'homme astreint au service ne doit pas s'acquitter de la taxe pour un service qu'il
 
@@ -335,9 +334,9 @@ d'assujettissement, ce dernier subsiste pour l'année entière.
 42
 43
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
@@ -408,14 +407,14 @@ moins 150 francs.
 
 6
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 
 661
@@ -447,7 +446,7 @@ complis jusqu'à la fin de l'année d'assujettissement.
 2 La réduction est d'un dixième pour 50 à 99 jours de service militaire (75 à 149
 
 jours de service civil) et d'un dixième par tranche de 50 jours de service militaire (75
-jours de service civil) en plus ou par fraction de celle-ci. 55)
+jours de service civil) en plus ou par fraction de celle-ci.55)
 
 49
 50
@@ -493,7 +492,7 @@ Art. 22
 Organisation
 
 1 La taxe est perçue par les cantons, sous la surveillance de la Confédération.
-2 L'administration cantonale de la taxe d'exemption dirige la perception. 59
+2 L'administration cantonale de la taxe d'exemption dirige la perception.59
 3 Chaque canton institue une commission de recours indépendante de l'administra-
 
 tion.
@@ -527,13 +526,13 @@ en dérogeant aux alinéas 1 à 3, si la perception de la taxe en est simplifié
 8
 
 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
@@ -552,17 +551,100 @@ Assistance mutuelle des autorités
 1 Les autorités chargées de l'exécution de la présente loi doivent se prêter une assis-
 
 tance mutuelle gratuite.
-2 Les autorités militaires, les autorités chargées de l'exécution du service civil, ainsi
+2 Les autorités et services suivants communiquent les informations utiles aux autori-
 
-que les autorités fiscales de la Confédération, des cantons, des districts, des cercles
-et des communes, les offices AI cantonaux, l'Office fédéral de l'assurance militaire,
-les offices de la protection civile des communes, de même que les autres offices à
-désigner par le Conseil fédéral communiquent aux autorités chargées de l'exécution
-de la présente loi toutes les informations utiles, les renseignent et leur permettent de
-consulter leurs dossiers. Ces prestations sont gratuites. 64
+tés chargées de l’exécution de la présente loi, les renseignent et leur donnent accès à
+leurs dossiers:
+a.
+
+les autorités militaires de la Confédération et des cantons;
+
+b.
+
+l’autorité fédérale et les organes régionaux chargés de l’exécution du service
+civil;
+
+c.
+
+les autorités fiscales de la Confédération, des cantons, des districts, des cercles et des communes;
+
+d.
+
+la Centrale de compensation AVS/AI;
+
+e.
+
+les offices AI cantonaux;
+
+f.
+
+l’Office fédéral de l’assurance militaire;
+
+g.
+
+les institutions d’assurances sociales au sens de la loi fédérale du 20 mars
+1981 sur l’assurance-accidents64;
+
+h.
+
+les services de la protection civile des communes;
+
+i.
+
+les services cantonaux, régionaux et communaux de sapeurs-pompiers;
+
+j.
+
+les offices cantonaux de poursuites et faillites.65
+
+3 Le Conseil fédéral peut imposer à d’autres services l’assistance administrative pré-
+
+vue à l’al. 2.66
+4 Les données dont la communication est obligatoire sont les indications nécessaires
+à la constatation de l’assujettissement et à l’exonération ainsi qu’à la perception, au
+recouvrement et au remboursement de la taxe, notamment l’identité des personnes
+concernées, les indications des contrôles militaires et du service civil, les données
+fiscales, les indications justifiant une réduction de la taxe et les indications sur la
+santé.67
+5 Les données peuvent être communiquées dans des cas d’espèce ou sous forme de
+
+listes ou encore sur des supports de données électroniques.68
+
+64
+65
+
+66
+
+67
+
+68
+
+RS 832.20
+Nouvelle teneur selon le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation
+de bases légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
+2000 (RO 2000 1891 1914; FF 1999 8381).
+Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
+2000 (RO 2000 1891 1914; FF 1999 8381).
+Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
+2000 (RO 2000 1891 1914; FF 1999 8381).
+
+9
+
+661
+
+Taxe d’exemption de l’obligation de servir
+
+6 Les données personnelles et les équipements utilisés, tels que les supports de don-
+
+nées, les programmes informatiques et la documentation concernant ces programmes, sont à protéger de toute manipulation, modification ou destruction non autorisées ainsi que du vol.69
 
 Chapitre cinquième: Taxation et voies de droit
-Art. 2565
+Art. 2570
 
 Année de taxation
 
@@ -572,7 +654,7 @@ a.
 
 Pour les assujettis domiciliés en Suisse;
 
-b.66 Pour les hommes astreints à l'obligation de servir qui sont domiciliés à
+b.71 Pour les hommes astreints à l'obligation de servir qui sont domiciliés à
 l'étranger, mais qui doivent s'annoncer au service militaire ou civil en Suisse
 et y accomplir leurs obligations afférentes.
 2 L'année de taxation est, en règle générale, l'année civile qui suit l'année d'assujet-
@@ -595,34 +677,37 @@ jettissement et les bases de calcul de la taxe.
 2 Si, pour toute l'année d'assujettissement, l'assujetti doit acquitter l'impôt fédéral
 
 direct sur le revenu total, la taxe est fixée d'après les bases déterminantes pour cet
-impôt.67
+impôt.72
+3 La taxe des autres assujettis est fixée d'après les bases déterminantes pour les impôts cantonaux.73
 
-64
-65
-66
-67
+69
 
-Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
-vigueur depuis le 1er janv. 1997 (RS 824.0).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+70
+71
+72
+73
+
+10
+
+Introduit par le ch. VI 5 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
+2000 (RO 2000 1891 1914; FF 1999 8381).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
-
-9
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
+1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 
 661
 
-Taxe d’exemption de l’obligation de servir
+Loi fédérale
 
-3 La taxe des autres assujettis est fixée d'après les bases déterminantes pour les im-
-
-pôts cantonaux.68
 4 Si la taxe ne peut être calculée d'après les 2e et 3e alinéas, elle est fixée au vu d'une
+déclaration particulière.74
 
-déclaration particulière.69
 Art. 27
 
 Obligations en matière de taxation
@@ -655,8 +740,8 @@ Décision de taxation
 de l'assujettissement, les bases de calcul et le montant de la taxe, le terme de paiement et les voies de droit.
 2 Lorsque des faits ayant une influence sur l'assujettissement ou sur les bases de cal-
 
-cul de la taxe sont incertains et que l'on doit s'attendre à ce que les doutes soient levés par la suite, une décision de taxation provisoire est notifiée, sous réserve de rectification définitive ultérieure. L'article 38 est applicable.70
-3 ...71
+cul de la taxe sont incertains et que l'on doit s'attendre à ce que les doutes soient levés par la suite, une décision de taxation provisoire est notifiée, sous réserve de rectification définitive ultérieure. L'article 38 est applicable.75
+3 ...76
 
 Art. 29
 
@@ -664,40 +749,37 @@ Décisions sur l'exonération ou la réduction de la taxe
 
 1 Lorsque l'autorité de taxation doit déterminer si un assujetti a droit à l'exonération
 
-ou à la réduction de la taxe pour une durée supérieure à celle de l'année d'assujettissement, elle prend sur ce point une décision spéciale. 72
+ou à la réduction de la taxe pour une durée supérieure à celle de l'année d'assujettissement, elle prend sur ce point une décision spéciale.77
+2 Lorsqu'une telle décision est passée en force, elle reste valable tant que ne survien-
 
-68
-69
-70
-71
-72
+nent pas de faits nouveaux essentiels.
 
-10
+74
+75
+76
+77
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
-1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv.
 1980 (RO 1979 1733 1739; FF 1978 II 933).
 
+11
+
 661
 
-Loi fédérale
+Taxe d’exemption de l’obligation de servir
 
-2 Lorsqu'une telle décision est passée en force, elle reste valable tant que ne survien-
-
-nent pas de faits nouveaux essentiels.
 Art. 30
 
-Réclamation73
+Réclamation78
 
 1 Les décisions de taxation, ainsi que les décisions sur l'exonération ou la réduction
-
 de la taxe, peuvent, dans les 30 jours suivant leur notification, faire l'objet d'une réclamation écrite à l'autorité de taxation.
+
 2 La réclamation doit contenir des conclusions précises et indiquer les faits servant à
 
 la motiver.
@@ -706,9 +788,9 @@ la motiver.
 sans être liée par les conclusions présentées.
 4 La décision sur réclamation doit être motivée; elle indique les voies de droit.
 5 La procédure de réclamation est gratuite; toutefois, les frais des mesures d'enquête
-
 que le réclamant a abusivement provoquées peuvent être mis à sa charge, quelle que
 soit l'issue de la procédure.
+
 Art. 31
 
 Recours
@@ -716,58 +798,58 @@ Recours
 1 Les décisions sur réclamation peuvent, dans les 30 jours suivant leur notification,
 
 être attaquées par voie de recours écrit à la commission cantonale de recours. Les
-dispositions de l'article 30, 2 e, 3e et 4e alinéas, sont applicables par analogie.
+dispositions de l'article 30, 2e, 3e et 4e alinéas, sont applicables par analogie.
 2 Si le recourant succombe, les frais de la procédure devant la commission de re-
 
 cours sont, en règle générale, mis à sa charge; s'il n'est débouté que partiellement, les
 frais de la procédure sont réduits ou exceptionnellement remis. Lorsque le recours
-est admis, les frais sont mis à la charge du recourant si, en satisfaisant à ses obligations, il avait déjà pu obtenir gain de cause dans l'instance antérieure. 74
+est admis, les frais sont mis à la charge du recourant si, en satisfaisant à ses obligations, il avait déjà pu obtenir gain de cause dans l'instance antérieure.79
 2bis Le montant des émoluments de justice et de chancellerie, ainsi que des dépens
-est fixé selon le droit cantonal. 75
+est fixé selon le droit cantonal.80
 3 Les décisions des commissions cantonales de recours peuvent être attaquées dans
 
 les 30 jours suivant leur notification, conformément à la loi fédérale d'organisation
-judiciaire du 16 décembre 194376, par la voie du recours de droit administratif au
+judiciaire du 16 décembre 194381, par la voie du recours de droit administratif au
 Tribunal fédéral.
 
-73
-74
-75
-76
+78
+79
+80
+81
+
+12
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv.
 1980 (RO 1979 1733 1739; FF 1978 II 933).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv.
 1980 (RO 1979 1733 1739; FF 1978 II 933).
-Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1 er janv. 1980 (RO
+Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv. 1980 (RO
 1979 1733 1739; FF 1978 II 933).
 RS 173.110
 
-11
-
 661
 
-Taxe d’exemption de l’obligation de servir
+Loi fédérale
 
 Chapitre sixième: Recouvrement de la taxe
 Art. 32
 
-Echéance77
+Echéance82
 
 La taxe échoit au terme du délai de paiement fixé dans la décision de taxation ou
 dans la décision sur réclamation ou sur recours; en règle générale, ce délai ne doit
 pas être inférieur à 45 jours.
 Art. 33
 
-Sommation, dernier avertissement78
+Sommation, dernier avertissement83
 
 1 Lorsqu'une taxe devenue exécutoire n'a pas encore été payée à l'échéance, l'assu-
 
 jetti reçoit une sommation qui lui impartit un délai supplémentaire de 15 jours. S'il
 n'observe pas le délai supplémentaire, il est averti par écrit des suites qu'entraîne le
 non-paiement de la taxe par sa faute.
-2 L'assujetti paie un émolument pour le dernier avertissement.79
-3 ...80
+2 L'assujetti paie un émolument pour le dernier avertissement.84
+3 ...85
 
 Art. 34
 
@@ -779,35 +861,33 @@ sommation, aucun paiement n'a été fait.
 2 Les décisions de taxation et les décisions sur réclamation et sur recours sont, une
 
 fois passées en force, assimilées aux jugements exécutoires au sens de l'article 80 de
-la loi fédérale sur la poursuite pour dettes et la faillite 81.
+la loi fédérale sur la poursuite pour dettes et la faillite86.
 Art. 35
 
-Garantie du paiement de la taxe82
+Garantie du paiement de la taxe87
 
 1 Pour les hommes souhaitant se rendre à l'étranger, l'octroi ou la prolongation d'un
 
 congé à l'étranger, accordé dans le cadre du service militaire ou du service civil, et
 l'établissement ou la prolongation d'un passeport suisse peuvent être soumis à la
 condition que les taxes dues soient payées ou que soient fournies des sûretés pour
-leur montant.83
+leur montant.88
 2 Le Conseil fédéral établit les principes selon lesquels les mesures de garantie doivent être prises. Il veille à ce que les intérêts personnels des assujettis ne subissent
 pas un trop grand préjudice.
 
-77
-78
-79
-80
-81
 82
 83
-
-12
+84
+85
+86
+87
+88
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv.
 1980 (RO 1979 1733 1739; FF 1978 II 933).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
 RS 281.1
@@ -816,9 +896,11 @@ Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
 
+13
+
 661
 
-Loi fédérale
+Taxe d’exemption de l’obligation de servir
 
 Art. 36
 
@@ -832,7 +914,7 @@ a.
 
 Lorsque le recouvrement paraît menacé;
 
-b.84 Lorsque l'assujetti n'a pas de domicile en Suisse et qu'il contrevient aux prescriptions légales en matière de service militaire, de service civil ou de taxe
+b.89 Lorsque l'assujetti n'a pas de domicile en Suisse et qu'il contrevient aux prescriptions légales en matière de service militaire, de service civil ou de taxe
 d'exemption, applicables aux Suisses absents du pays;
 c.
 
@@ -843,12 +925,12 @@ Suisse.
 
 garantir et l'office qui reçoit les sûretés. Elle est considérée comme une ordonnance
 de séquestre au sens de l'article 274 de la loi fédérale sur la poursuite pour dettes et
-la faillite85 et elle est assimilée à un jugement exécutoire au sens de l'article 80 de
+la faillite90 et elle est assimilée à un jugement exécutoire au sens de l'article 80 de
 cette loi. L'action tendant à la mainlevée du séquestre ne peut être intentée.
 3 La demande de sûretés peut, dans les 30 jours suivant sa notification, être déférée
-
 au Tribunal fédéral par la voie du recours de droit administratif. Le recours ne suspend pas l'exécution de la demande.
-Art. 3786
+
+Art. 3791
 
 Sursis et remise
 
@@ -861,7 +943,7 @@ tout ou en partie, au cas où leur recouvrement provoquerait des difficultés pa
 risque de l'y mettre.
 Art. 38
 
-Prescription 87
+Prescription92
 
 1 Les taxes se prescrivent par cinq ans dès la fin de l'année de taxation. Une taxe
 
@@ -872,26 +954,26 @@ ne soient prescrites.
 réclamation ou de recours et tant qu'aucune des personnes tenues au paiement n'est
 domiciliée en Suisse.
 3 La prescription est interrompue:
-84
-85
-86
-87
+89
+90
+91
+92
+
+14
 
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
 RS 281.1
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv.
 1980 (RO 1979 1733 1739; FF 1978 II 933).
 
-13
+Loi fédérale
 
 661
 
-Taxe d’exemption de l’obligation de servir
-
-a.88 Chaque fois qu’une recherche est entreprise pour trouver l’assujetti qui a
+a.93 Chaque fois qu’une recherche est entreprise pour trouver l’assujetti qui a
 violé les obligations de déclaration relatives au service militaire ou au service civil;
 b.
 
@@ -915,27 +997,25 @@ Art. 39
 
 d'assujettissement dans sa classe d'âge a droit au remboursement de la taxe payée
 pour l'année d'assujettissement. Celui qui rattrape le service civil qu'il aurait dû accomplir au cours de l'année d'assujettissement a également droit au remboursement
-de la taxe payée une fois qu'il a effectué toutes ses périodes d'affectation ordinaires.89
-2 La taxe militaire90 payée par suite de l'accomplissement tardif de l'école de recrues
+de la taxe payée une fois qu'il a effectué toutes ses périodes d'affectation ordinaires.94
+2 La taxe militaire95 payée par suite de l'accomplissement tardif de l'école de recrues
 
-est remboursée dès que l'obligation réglementaire de servir a été rattrapée.91
-3 La demande doit être présentée à l'administration de la taxe militaire92 du canton
+est remboursée dès que l'obligation réglementaire de servir a été rattrapée.96
+3 La demande doit être présentée à l'administration de la taxe militaire97 du canton
 
 pour le compte duquel la taxe a été perçue. Cette autorité statue sur la demande, sous
 réserve de réclamation et de recours.
 4 Le droit au remboursement se prescrit par cinq ans dès la fin des obligations mili-
 
-taires.93
+taires.98
 
-88
-89
-90
-91
-
-92
 93
+94
+95
+96
 
-14
+97
+98
 
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
@@ -943,20 +1023,22 @@ Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le servic
 vigueur depuis le 1er janv. 1997 (RS 824.0).
 Actuellement " la taxe d'exemption de l'obligation de servir".
 Abrogé par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933). Nouvelle
-teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv. 1995 (RO
+teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO
 1994 2777; 661.0 art. 1er; FF 1993 II 708).
 Actuellement " la taxe d'exemption de l'obligation de servir".
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
+
+15
 
 661
 
-Loi fédérale
+Taxe d’exemption de l’obligation de servir
 
 Chapitre huitième: Dispositions pénales
 Art. 40
 
-Fraude en matière de taxe94
+Fraude en matière de taxe99
 
 Celui qui, en vue de se soustraire au paiement d'une taxe ou de se procurer ou de
 procurer à un tiers quelque autre avantage pécuniaire illicite, aura créé un titre faux,
@@ -981,7 +1063,7 @@ concurrence du montant de la taxe soustraite.
 remboursée ou remise à tort, alors même qu'aucune personne déterminée ne peut être
 poursuivie ou condamnée. La créance de rappel est notifiée dans une décision de
 taxation, sous réserve de réclamation et de recours.
-Art. 4295
+Art. 42100
 Art. 43
 
 Inobservation de prescriptions d'ordre
@@ -995,34 +1077,27 @@ Action pénale et jugement
 1 L'action pénale et le jugement des infractions à la présente loi incombent aux auto-
 
 rités du canton chargé de la taxation; ils sont régis par les articles 247 à 253 et 258 à
-278bis de la loi fédérale sur la procédure pénale 96.97
+278bis de la loi fédérale sur la procédure pénale101.102
 
-94
-95
-96
-97
+99
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv.
 1980 (RO 1979 1733 1739; FF 1978 II 933).
-Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
-RS 312.0
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+100 Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1994 2777; FF 1993 II 708).
+101 RS 312.0
+102 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 
-15
+16
 
 661
 
-Taxe d’exemption de l’obligation de servir
+Loi fédérale
 
-2 L'administration cantonale chargée de percevoir la taxe d'exemption est compé-
-
-tente pour rendre le jugement lorsque les conditions requises pour prononcer une
-peine privative de liberté ne sont pas remplies.98 Si elle estime que ces conditions
+2 L'administration cantonale chargée de percevoir la taxe d'exemption est compétente pour rendre le jugement lorsque les conditions requises pour prononcer une
+peine privative de liberté ne sont pas remplies.103 Si elle estime que ces conditions
 sont remplies, elle transmet le dossier à l'autorité chargée de la poursuite pénale.
-3 L'administration doit notifier par écrit à l'inculpé le prononcé administratif et l'in-
-
-former qu'il peut s'adresser à elle dans les 30 jours suivant la notification pour demander à être jugé par un tribunal.
+3 L'administration doit notifier par écrit à l'inculpé le prononcé administratif et l'informer qu'il peut s'adresser à elle dans les 30 jours suivant la notification pour demander à être jugé par un tribunal.
 4 Si
 
 le jugement d'un tribunal est demandé dans le délai légal, l'administration
@@ -1035,11 +1110,11 @@ Art. 45
 1 Les cantons versent à la Confédération, dans les 30 jours suivant l'expiration de
 
 l'année civile pendant laquelle a eu lieu l'encaissement, le produit brut de la taxe
-d'exemption, après déduction de la commission de perception. 99
+d'exemption, après déduction de la commission de perception.104
 2 Est considérée comme produit brut la somme des taxes encaissées par les cantons
 en vertu de leur propre compétence en matière de taxation, après déduction des taxes
 remboursées.
-3 La commission de perception s'élève à 20 % du produit brut de la taxe. 100
+3 La commission de perception s'élève à 20 % du produit brut de la taxe.105
 
 Chapitre dixième: Dispositions finales et transitoires
 Art. 46
@@ -1050,39 +1125,38 @@ L'emploi de documents dans une procédure concernant l'application de la présen
 loi n'entraîne pas l'obligation d'acquitter des droits de timbre cantonaux.
 Art. 47
 
-Attribution du Conseil fédéral 101
+Attribution du Conseil fédéral106
 
 1 Le Conseil fédéral édicte les dispositions d'exécution. Il fixe en particulier les rè-
 
 gles relatives à la taxation et à la perception de la taxe des assujettis bénéficiant d'un
 
-98
+103
 
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
-99
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
+104 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 327; FF 1999 7145).
-100 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO
+105 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2000 (RO
 2000 327; FF 1999 7145).
-101 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1er janv.
+106 Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1 er janv.
 1980 (RO 1979 1733 1739; FF 1978 II 933).
 
-16
+17
 
 661
 
-Loi fédérale
+Taxe d’exemption de l’obligation de servir
 
-congé pour l'étranger, ainsi que celles qui concernent la révision des décisions passées en force.102
+congé pour l'étranger, ainsi que celles qui concernent la révision des décisions passées en force.107
 2 Le Conseil fédéral peut déclarer la présente loi applicable aux ressortissants d'Etats
 
 étrangers domiciliés en Suisse, si ces Etats astreignent les ressortissants suisses à
 effectuer en personne un service militaire ou un service civil, ou à verser une taxe
-d'exemption.103
+d'exemption.108
 3 Le Conseil fédéral adapte la déduction prévue à l'article 12, 1er alinéa, lettre a, pour
 les assujettis mariés, aux principes en vigueur en matière de renchérissement pour
-l'impôt fédéral direct.104
+l'impôt fédéral direct.109
 
 Art. 48
 
@@ -1095,21 +1169,21 @@ traires sur la taxe d'exemption.
 
 a.
 
-La loi fédérale du 28 juin 1878105 sur la taxe d'exemption du service militaire;
+La loi fédérale du 28 juin 1878110 sur la taxe d'exemption du service militaire;
 
 b.
 
-La loi fédérale du 29 mars 1901106 complétant celle du 28 juin 1878 sur la
+La loi fédérale du 29 mars 1901111 complétant celle du 28 juin 1878 sur la
 taxe d'exemption du service militaire;
 
 c.
 
-L'arrêté fédéral du 4 avril 1946107 concernant le calcul de la taxe militaire en
+L'arrêté fédéral du 4 avril 1946112 concernant le calcul de la taxe militaire en
 fonction du service accompli;
 
 d.
 
-L'article 166 de l'organisation militaire108.
+L'article 166 de l'organisation militaire113.
 
 Art. 49
 
@@ -1122,21 +1196,23 @@ Entrée en vigueur et dispositions transitoires
 en vigueur de la présente loi et leur remboursement, ainsi que les peines et amendes
 encourues en raison d'une infraction commise avant cette entrée en vigueur.
 
-102
-103
-104
-
-105
-106
 107
 108
+109
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv.
+110
+111
+112
+113
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv.
 1995 (RO 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 Nouvelle teneur selon le ch. 9 de l'annexe à la LF du 6 oct. 1995 sur le service civil, en
 vigueur depuis le 1er janv. 1997 (RS 824.0).
 Introduit par le ch. I de la LF du 22 juin 1979 (RO 1979 1733; FF 1978 II 933). Nouvelle
-teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1 er janv. 1995 (RO
+teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO
 1994 2777; RS 661.0 art. 1er; FF 1993 II 708).
 [RS 5 156]
 [RS 5 161]
@@ -1147,32 +1223,30 @@ art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch
 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043 annexe
 ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
 
-17
+Loi fédérale
 
 661
-
-Taxe d’exemption de l’obligation de servir
 
 3 La compétence, la procédure et les voies de droit se règlent d'après la présente loi
 
 dans tous les cas où une procédure est introduite plus d'une année après l'entrée en
 vigueur de cette loi.
-Date de l'entrée en vigueur: 1er janvier 1960 109
+Date de l'entrée en vigueur: 1er janvier 1960114
 
-Dispositions finales de la modification du 22 juin 1979 110
+Dispositions finales de la modification du 22 juin 1979115
 II
-1 L'arrêté fédéral du 9 octobre 1964111 concernant la taxe d'exemption des hommes
+1 L'arrêté fédéral du 9 octobre 1964116 concernant la taxe d'exemption des hommes
 
 astreints aux obligations militaires qui ont l'âge de servir dans le landsturm est abrogé.
-2 ...112
+2 ...117
 
 III
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe l'entrée en vigueur de la présente loi et l'année d'assujettis-
 
-sement à laquelle elle s'applique pour la première fois.113
+sement à laquelle elle s'applique pour la première fois.118
 
-Dispositions finales de la modification du 17 juin 1994 114
+Dispositions finales de la modification du 17 juin 1994119
 III
 1 Il n'existe aucun droit au remboursement de taxes pour lesquelles le droit au rem-
 
@@ -1184,22 +1258,28 @@ IV
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe l'entrée en vigueur de la présente loi et l'année d'assujettis-
 
-sement à laquelle elle s'applique pour la première fois.115
+sement à laquelle elle s'applique pour la première fois.120
 
-109
-110
-111
-112
+114
+115
+116
+117
 
 ACF du 14 déc. 1959 (RO 1959 2114)
 RO 1979 1733; FF 1978 II 933
 [RO 1964 894]
 Abrogée par le ch. 8 de l'appendice à la LF du 22 juin 1990 (RO 1990 1882; FF 1989 II
 1078).
-113 Elle est applicable pour la première fois à l'année 1979 (al. 2 de l'ACF du 7 nov. 1979 –
+118 Elle est applicable pour la première fois à l'année 1979 (al. 2 de l'ACF du 7 nov. 1979 –
 RO 1979 1739).
-114 RO 1994 2777; FF 1993 II 708
-115 Elle est applicable pour la première fois à l'année 1995 (art. 1er du l'O du 9 nov. 1994 –
+119 RO 1994 2777; FF 1993 II 708
+120 Elle est applicable pour la première fois à l'année 1995 (art. 1er du l'O du 9 nov. 1994 –
 RS 661.0).
 
-18
+19
+
+661
+
+20
+
+Taxe d’exemption de l’obligation de servir
