@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2004-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20040715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20040715-de-pdf-a.pdf"
+version: "2004-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20040719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20040719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über den internationalen Handel mit Rohdiamanten
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 20. Juli 2004)
+vom 29. November 2002 (Stand am 13. Juli 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -251,6 +251,7 @@ Malaysia
 Mauritius
 Namibia
 Norwegen
+Republik Kongo
 Republik Korea
 Rumänien
 Russland
@@ -279,4 +280,4 @@ Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200). Bereinigt
 gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
 (AS 2003 3493), 20. Okt. 2003 (AS 2003 3771), 13. Nov. 2003 (AS 2003 4075), 4. Mai
-2004 (AS 2004 2415), 30. Juni 2004 (AS 2004 3387) und 13. Juli 2004 (AS 2004 3449).
+2004 (AS 2004 2415) und 30. Juni 2004 (AS 2004 3387).
