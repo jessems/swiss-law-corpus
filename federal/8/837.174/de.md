@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ von arbeitslosen Personen
 
 837.174
 
-vom 3. März 1997 (Stand am 23. Januar 2001)
+vom 3. März 1997 (Stand am 29. Januar 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22a Absatz 3 des Arbeitslosenversicherungsgesetzes1 (AVIG)
-und auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 19822 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
+und auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 19822 über die
+berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
 verordnet:
 
 Art. 1
@@ -90,8 +91,9 @@ Koordinierter Tageslohn
 2 Der koordinierte Tageslohn ist die positive Differenz aus dem Arbeitslosentaggeld
 
 abzüglich des auf einen Tag nach Artikel 3 Absatz 1 umgerechneten Koordinationsabzuges.
-3 Beträgt der koordinierte Tageslohn weniger als der auf den Tag umgerechnete Betrag nach Artikel 8 Absatz 2 BVG, so muss er auf diesen Betrag aufgerundet werden.
+3 Beträgt der koordinierte Tageslohn weniger als der auf den Tag umgerechnete Be-
 
+trag nach Artikel 8 Absatz 2 BVG, so muss er auf diesen Betrag aufgerundet werden.
 Art. 5
 
 Koordinierter Tageslohn bei Zwischenverdienst und
@@ -122,9 +124,7 @@ Invalidenleistungen
 tät gilt der koordinierte Tageslohn jener Kontrollperiode, in welcher das versicherte
 Ereignis eingetreten ist. Konnte die versicherte Person aufgrund des Ereignisses ihre
 Kontrollpflicht nicht ordnungsgemäss erfüllen, so gelten die Tage jener Kontrollperiode bis und mit auslösendem Ereignis als kontrolliert.
-2 Die Höhe der Renten berechnet sich aus der Summe der Altersgutschriften für die
 
-vom Beginn der Versicherung bis zum Rentenalter fehlenden Jahre, ohne Zins.
 4
 5
 6
@@ -143,9 +143,13 @@ Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 
 Obligatorische berufliche Vorsorge von arbeitslosen Personen
 
-Art. 7
-
 837.174
+
+2 Die Höhe der Renten berechnet sich aus dem vor dem Beginn der Versicherung
+
+angesammelten Altersguthaben sowie der Summe der Altersgutschriften für die vom
+Beginn der Versicherung bis zum Rentenalter fehlenden Jahre, ohne Zins.8
+Art. 7
 
 Ausscheiden der arbeitslosen Personen aus der obligatorischen
 Versicherung
@@ -166,27 +170,20 @@ Art. 8
 
 Festsetzung des Beitragssatzes
 
-1 Der Beitragssatz für die Risiken Tod und Invalidität beträgt für Frauen und für
+1 Der
 
-Männer:
-a.
-
-2,20 Prozent des koordinierten Taglohnes bis zum Alter 54;
-
-b.
-
-1,10 Prozent des koordinierten Taglohnes ab Alter 55.8
+Beitragssatz für die Risiken Tod und Invalidität beträgt für Versicherte
+2,2 Prozent des koordinierten Taglohnes.9
 
 2 Die Auffangeinrichtung prüft regelmässig, ob der Beitragssatz kostendeckend ist
-
 und erstattet der Ausgleichsstelle der Arbeitslosenversicherung mindestens einmal
 jährlich Bericht. Ist auf Grund des Risikoverlaufs der Beitragssatz anzupassen, stellt
 die Auffangeinrichtung der Ausgleichsstelle der Arbeitslosenversicherung zuhanden
-des Bundesrates Antrag auf Anpassung.9
+des Bundesrates Antrag auf Anpassung.10
 3 Der Antrag auf Änderung des Beitragssatzes ist der Ausgleichsstelle der Arbeitslo-
 
 senversicherung spätestens drei Monate vor dem Zeitpunkt einzureichen, auf den die
-Anpassung wirksam werden soll.10
+Anpassung wirksam werden soll.11
 4 Die Auffangeinrichtung führt eine Statistik über die Risiken Tod und Invalidität
 
 der arbeitslosen Personen.
@@ -200,18 +197,14 @@ Hälfte.
 2 Während Tagen, an denen die arbeitslose Person keine Leistungen erhält, über-
 
 nimmt die Arbeitslosenversicherung den ganzen Beitrag.
-Art. 10
 
-Steuerrechtliche Behandlung der Vorsorge der arbeitslosen Personen
-
-Die von den Bezügern von Taggeldern der Arbeitslosenversicherung geleisteten
-Beiträge sind bei den direkten Steuern des Bundes, der Kantone und der Gemeinden
-von den steuerbaren Einkünften abziehbar.
 8
 9
 10
+11
 
-Fassung gemäss Ziff. I der V vom 20. Dez. 2000 (AS 2001 142).
+Fassung gemäss Ziff. I der V vom 19. Dez. 2001 (AS 2002 202).
+Fassung gemäss Ziff. I der V vom 19. Dez. 2001 (AS 2002 202).
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS
 1999 2551).
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS
@@ -221,9 +214,16 @@ Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 
 837.174
 
-Art. 11
-
 Arbeitslosenversicherung
+
+Art. 10
+
+Steuerrechtliche Behandlung der Vorsorge der arbeitslosen Personen
+
+Die von den Bezügern von Taggeldern der Arbeitslosenversicherung geleisteten
+Beiträge sind bei den direkten Steuern des Bundes, der Kantone und der Gemeinden
+von den steuerbaren Einkünften abziehbar.
+Art. 11
 
 Inkrafttreten
 
