@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20040301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20040301-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -65,8 +65,7 @@ servizio telefonico pubblico (2a edizione)
 
 2.
 
-Prescrizioni tecniche e amministrative relative alla qualità del servizio
-universale (3a edizione)
+Prescrizioni tecniche e amministrative relative alla qualità del servizio universale (3a edizione)
 
 3.
 
@@ -142,7 +141,7 @@ comunicazione (4a edizione)
 8.
 
 Prescrizioni tecniche e amministrative relative alla ripartizione dei numeri
-E.164 (8a edizione)
+E.164 (9a edizione)
 
 9.
 
