@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1254_1254_1254"
 title: "Verordnung vom 9. Juni 1986 über umweltgefährdende Stoffe (Stoffverordnung, StoV)"
 short: "StoV"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1254_1254_1254/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1254_1254_1254-20030701-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1254_1254_1254/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1254_1254_1254-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.013
 
 (Stoffverordnung, StoV)
-vom 9. Juni 1986 (Stand am 3. Juni 2003)
+vom 9. Juni 1986 (Stand am 30. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 26 Absatz 3, 29, 30a–30d, 32abis, 38 Absatz 3, 39 Absatz 1,
@@ -75,19 +75,24 @@ Fassung des zweiten Teils gemäss Anhang 5 Ziff. 3 der Gewässerschutzverordnung
 
 Schutz des ökologischen Gleichgewichts
 
-2 Für radioaktive Stoffe gilt die Verordnung, soweit diese Stoffe biologische
+2 Für
+
+radioaktive Stoffe gilt die Verordnung, soweit diese Stoffe biologische
 Wirkungen aufgrund ihrer chemischen Eigenschaften, nicht aber aufgrund ihrer
 Strahlung zeitigen.
+
 3 Für die Emissionsbegrenzung bei Anlagen, die Luftverunreinigungen verursachen,
+
 gilt die Luftreinhalteverordnung vom 16. Dezember 19855; für Abwasser gilt die
 Gewässerschutzverordnung vom 28. Oktober 19986 (GSchV).7
-4 Für den Transport von Stoffen, Erzeugnissen und Gegenständen gelten Bestimmungen über den Post-, Eisenbahn-, Strassen-, Luft- und Schiffsverkehr und die
-Rohrleitungsanlagen. Für den Verkehr mit Abfällen gelten zudem die Artikel 30f
-und 30g des Umweltschutzgesetzes.8
+4 Für den Transport von Stoffen, Erzeugnissen und Gegenständen gelten Bestim-
+
+mungen über den Post-, Eisenbahn-, Strassen-, Luft- und Schiffsverkehr und die
+Rohrleitungsanlagen. Für den Verkehr mit Abfällen gelten zudem die Artikel 30f und
+30g des Umweltschutzgesetzes.8
+Ausnahmen im Interesse der Gesamtverteidigung
 
 Art. 39
-
-Ausnahmen im Interesse der Gesamtverteidigung
 
 Für Material, das Aufgaben der Gesamtverteidigung dient, kann das Eidgenössische
 Departement für Verteidigung, Bevölkerungsschutz und Sport oder das Eidgenössische Volkswirtschaftsdepartement, mit der Zustimmung des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (Departement), Ausnahmen von dieser Verordnung festlegen.
@@ -134,7 +139,7 @@ SR 814.201
 Fassung des Satzteils gemäss Anhang 5 Ziff. 3 der Gewässerschutzverordnung
 vom 28. Okt. 1998, in Kraft seit 1. Jan. 1999 (SR 814.201).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-Fassung gemäss Ziff. I der V vom (AS 1999 39 1362).
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 814.013
 
@@ -152,7 +157,9 @@ b.
 Stoffe, die unter einem Phantasienamen, d. h. nicht unter ihrem chemischen
 Namen oder ihrer handelsüblichen Bezeichnung, abgegeben werden.
 
-4 Gegenstände sind industriell oder gewerblich hergestellte, geformte Verbrauchsund Gebrauchsgegenstände, die derart mit Stoffen oder Erzeugnissen behandelt sind
+4 Gegenstände sind industriell oder gewerblich hergestellte, geformte Verbrauchs-
+
+und Gebrauchsgegenstände, die derart mit Stoffen oder Erzeugnissen behandelt sind
 oder solche als Bestandteil enthalten, dass sie aufgrund ihrer chemischen Eigenschaften direkt oder indirekt eine biologische Wirkung hervorrufen können.
 5 Folgeprodukte sind Stoffe, die bei der Lagerung oder in der Umwelt durch chemi-
 
@@ -209,17 +216,16 @@ Gegenstände herstellt.
 2 Den Herstellern gleichgestellt sind Importeure, die beruflich oder gewerbsmässig
 
 Stoffe, Erzeugnisse oder Gegenstände einführen.12
-3 Als Händler gilt, wer beruflich oder gewerbsmässig Stoffe, Erzeugnisse oder
+3 Als
+
+Händler gilt, wer beruflich oder gewerbsmässig Stoffe, Erzeugnisse oder
 Gegenstände von einem Abgeber im Inland bezieht und unverändert abgibt. Ändert
-der Händler den Namen des Stoffes, Erzeugnisses oder Gegenstandes oder gibt er sie
-unter seinem eigenen Namen ab, so gilt er als Hersteller.13
+
 10
 11
 12
-13
 
 Bezugsquellennachweis: Bundesamt für Umwelt, Wald und Landschaft.
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
@@ -227,9 +233,11 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 814.013
 
-Art. 7
-
 Schutz des ökologischen Gleichgewichts
+
+der Händler den Namen des Stoffes, Erzeugnisses oder Gegenstandes oder gibt er sie
+unter seinem eigenen Namen ab, so gilt er als Hersteller.13
+Art. 7
 
 Handelsware
 
@@ -237,9 +245,9 @@ Handelsware
 
 chen oder gewerblichen Gebrauch im eigenen Betrieb oder für das Abgeben vorgesehen sind.14
 2 Die Verbote in den Anhängen 3 und 4 für die Einfuhr als Handelsware gelten nicht,
+
 wenn diese Ware in der Schweiz nur veredelt oder anders verpackt und in vollem
 Umfang wieder ausgeführt wird.
-
 Art. 8
 
 Abgeben, Anpreisen, Anbieten
@@ -248,6 +256,7 @@ Abgeben, Anpreisen, Anbieten
 
 fen, Tauschen, Schenken, Vermieten, Verleihen und Zusenden zur Ansicht.
 2 Dem Abgeben gleichgestellt sind das Anpreisen und Anbieten zur Weitergabe an
+
 Dritte im Inland.
 
 2. Kapitel: Pflicht zu umweltgerechtem Verhalten
@@ -259,7 +268,9 @@ Allgemeine Sorgfaltspflicht
 
 sie die Umwelt oder mittelbar über die Umwelt den Menschen nicht gefährden können. Diese Sorgfaltspflicht gilt auch für den Umgang mit den dabei entstehenden
 Abfällen.
-2 Er muss die auf der Verpackung und dem Sicherheitsdatenblatt angegebenen
+2 Er
+
+muss die auf der Verpackung und dem Sicherheitsdatenblatt angegebenen
 Schutzmassnahmen sowie die Gebrauchsanweisung befolgen und die Bestimmungen
 der Anhänge 3 und 4 einhalten.15
 
@@ -272,6 +283,12 @@ Massvolles Ausbringen in die Umwelt
 gebracht werden, als dies für den angestrebten Zweck erforderlich ist.
 2 Dabei sind:
 
+13
+14
+15
+
+4
+
 a.
 
 Geräte einzusetzen, die eine fachgerechte und gezielte Anwendung ermöglichen;
@@ -281,6 +298,14 @@ b.
 Vorkehren zu treffen, dass Stoffe nicht unnötig in benachbarte Gebiete oder
 Gewässer gelangen;
 
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+
+814.013
+
+Stoffverordnung
+
 c.
 
 Vorkehren zu treffen, damit Tiere, Pflanzen, ihre Lebensgemeinschaften und
@@ -289,19 +314,6 @@ Lebensräume nicht unnötig gefährdet werden.
 3 Erzeugnisse dürfen nur für die vom Hersteller genannten Verwendungen direkt in
 
 die Umwelt ausgebracht werden.16
-14
-15
-16
-
-4
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-
-814.013
-
-Stoffverordnung
 
 3. Kapitel: Besondere Aufgaben des Herstellers
 1. Abschnitt: Einschränkungen und Verbote
@@ -325,10 +337,10 @@ b.17 zur Annahme berechtigt ist, dass ein Umgang mit diesem Stoff, diesem Erzeug
 der Gebrauchsanweisung und gegebenenfalls auf dem Sicherheitsdatenblatt
 entspricht, die Umwelt und mittelbar über die Umwelt den Menschen nicht
 gefährden kann.
-2 Der Hersteller muss keine Selbstkontrolle durchführen, wenn er Rohstoffe, ohne
+2 Der Hersteller muss keine Selbstkontrolle durchführen, wenn er Rohstoffe, ohne sie
 
-sie wesentlich zu verändern, einem anderen Hersteller abgibt. Gibt er die Rohstoffe
-auf andere Weise ab, so muss er eine Beurteilung nach Artikel 14 vornehmen.
+wesentlich zu verändern, einem anderen Hersteller abgibt. Gibt er die Rohstoffe auf
+andere Weise ab, so muss er eine Beurteilung nach Artikel 14 vornehmen.
 Art. 13
 
 Beurteilung neuer Stoffe
@@ -351,15 +363,11 @@ die mittelbaren langfristigen Wirkungen über die Umwelt auf den Menschen.
 2 Er muss die Angaben und die weiteren Unterlagen beschaffen, die für die Beurtei-
 
 lung der Umweltverträglichkeit nötig sind.
-3 Er muss die Unterlagen, insbesondere die Ergebnisse der einzelnen Prüfungen, zu-
 
-sammenfassen und mit seiner Beurteilung des Stoffs in einem Bericht (Umweltverträglichkeitsbericht) darstellen.
-4 Bestehen zwischen dem geprüften und dem für die Abgabe bestimmten Stoff Un-
-
-terschiede im Reinheitsgrad oder in der Zusammensetzung, so muss sich der Hersteller versichern, dass sich das Ergebnis seiner Beurteilung auf den abzugebenden
-
+16
 17
 
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 5
@@ -368,6 +376,12 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 Schutz des ökologischen Gleichgewichts
 
+3 Er muss die Unterlagen, insbesondere die Ergebnisse der einzelnen Prüfungen, zu-
+
+sammenfassen und mit seiner Beurteilung des Stoffs in einem Bericht (Umweltverträglichkeitsbericht) darstellen.
+4 Bestehen zwischen dem geprüften und dem für die Abgabe bestimmten Stoff Un-
+
+terschiede im Reinheitsgrad oder in der Zusammensetzung, so muss sich der Hersteller versichern, dass sich das Ergebnis seiner Beurteilung auf den abzugebenden
 Stoff übertragen lässt. Er muss das Ergebnis seiner Abklärungen im Umweltverträglichkeitsbericht festhalten.
 Art. 14
 
@@ -385,11 +399,11 @@ Art. 15
 
 Zusätzliche Abklärungen für alte Stoffe
 
-1 Bestehen Anhaltspunkte dafür, dass alte Stoffe, ihre Folgeprodukte oder ihre Ab-
+1 Bestehen Anhaltspunkte dafür, dass alte Stoffe, ihre Folgeprodukte oder ihre Abfäl-
 
-fälle bei vorschriftsgemässem Umgang die Umwelt oder mittelbar über die Umwelt
-den Menschen gefährden können, so ordnet das Departement zusätzliche Abklärungen oder eine Beurteilung nach Artikel 13 an.20 Es räumt dabei dem Hersteller eine
-angemessene Frist ein.
+le bei vorschriftsgemässem Umgang die Umwelt oder mittelbar über die Umwelt den
+Menschen gefährden können, so ordnet das Departement zusätzliche Abklärungen
+oder eine Beurteilung nach Artikel 13 an.20 Es räumt dabei dem Hersteller eine angemessene Frist ein.
 2 Das Departement kann die zusätzlichen Abklärungen und die Beurteilung nach
 
 Artikel 13 insbesondere für Stoffe anordnen:
@@ -416,6 +430,21 @@ Beurteilung von Erzeugnissen und Gegenständen
 1 Der Hersteller eines Erzeugnisses oder Gegenstands muss bei der Beurteilung min-
 
 destens berücksichtigen:
+
+18
+19
+20
+
+6
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+Aufgehoben durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+
+814.013
+
+Stoffverordnung
+
 a.21 die Angaben auf der Verpackung, in der Gebrauchsanweisung und auf dem
 Sicherheitsdatenblatt der Ausgangsprodukte sowie weitere Informationen des
 Lieferanten;
@@ -425,25 +454,6 @@ die Ergebnisse allfälliger experimenteller Abklärungen mit dem Erzeugnis
 oder Gegenstand;
 
 c.22 die Ergebnisse eigener Nachforschungen und eigene Erfahrungen.
-
-18
-19
-20
-21
-22
-
-6
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-Aufgehoben durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-
-814.013
-
-Stoffverordnung
-
 2 Reichen die vorhandenen Unterlagen für die Beurteilung nicht aus, so muss der
 
 Hersteller weitere Auskünfte verlangen oder eigene Ermittlungen anstellen.
@@ -451,9 +461,8 @@ Hersteller weitere Auskünfte verlangen oder eigene Ermittlungen anstellen.
 3 Stellt der Hersteller des Erzeugnisses oder Gegenstands einen dafür verwendeten
 
 Stoff selber her, so muss er diesen Stoff nach den Artikeln 13, 14 oder 15 beurteilen.
-4 Bestehen Anhaltspunkte dafür, dass
+4 Bestehen Anhaltspunkte dafür, dass das Zusammenwirken verschiedener Stoffe
 
-das Zusammenwirken verschiedener Stoffe
 wesentliche nachteilige Wirkungen für die Umwelt oder mittelbar über die Umwelt
 für den Menschen hat, so muss der Hersteller die nötigen Abklärungen vornehmen.
 Art. 17
@@ -477,9 +486,12 @@ Neubeurteilung von Stoffen, Erzeugnissen und Gegenständen
 
 Der Hersteller muss Stoffe, Erzeugnisse und Gegenstände neu beurteilen oder die
 Beurteilung ergänzen, wenn:
-a.
 
+21
+22
 23
+
+a.
 
 sie für andere Zwecke abgegeben werden sollen;
 
@@ -497,9 +509,9 @@ Abweichungen in der Art und Menge von Verunreinigungen auftreten, welche die Umw
 
 e.
 
-die Umweltverträglichkeit aufgrund der bisherigen Erfahrungen bei der
-praktischen Anwendung, aufgrund neuer Angaben oder aufgrund neuer Erkenntnisse anders beurteilt werden muss.
-
+die Umweltverträglichkeit aufgrund der bisherigen Erfahrungen bei der praktischen Anwendung, aufgrund neuer Angaben oder aufgrund neuer Erkenntnisse anders beurteilt werden muss.
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Eingefügt durch Ziff. II 6 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3294).
 
@@ -572,9 +584,7 @@ Von der Anmeldepflicht ausgenommene Stoffe
 
 die:
 a.28 für sich oder als Bestandteil eines Erzeugnisses oder Gegenstands einer
-Bewilligungspflicht nach Artikel 22 dieser Verordnung, nach der Dünger-
-
-24
+Bewilligungspflicht nach Artikel 22 dieser Verordnung, nach der Dünger24
 
 25
 26
@@ -654,8 +664,8 @@ c.
 Mineraldünger;
 
 SR 916.171
-Ausdruck gemäss Anhang Ziff. 2 der DüV, in Kraft seit 1. März 2001 (SR 916.171).
-Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Anhang Ziff. 2 der DüV, in Kraft seit 1. März 2001 (SR 916.171). Diese
+Änd. ist im ganzen Erlass berücksichtigt.
 [AS 1994 708, 1999 303 Ziff. I 18. AS 1999 1780 Art. 29]. Siehe heute die V vom
 26. Mai 1999 (SR 916.307).
 Fassung des Ausdrucks gemäss Anhang 2 Ziff. 3 der Pflanzenschutzmittel-V vom
@@ -742,13 +752,15 @@ a.
 Holzschutzmittel
 
 b.38 Pflanzenschutzmittel39
+c.40
 
 Bewilligungsbehörde
 
 Bundesamt
 BLW
 
-c.40 Antifoulings (Unterwasseranstriche) Bundesamt
+Antifoulings (Unterwasseranstriche) Bundesamt
+
 2 Mit dem Bewilligungsantrag muss er einreichen:
 
 38
@@ -784,8 +796,8 @@ Verwendungen und Beseitigungsarten die Umwelt und mittelbar über die
 Umwelt den Menschen nicht gefährden können;
 d.
 
-alle weiteren Angaben, die erforderlich sind, um beurteilen zu können, ob
-die Bestimmungen der Anhänge 3 und 4 eingehalten sind;
+alle weiteren Angaben, die erforderlich sind, um beurteilen zu können, ob die
+Bestimmungen der Anhänge 3 und 4 eingehalten sind;
 
 e.
 
@@ -805,12 +817,15 @@ c.
 
 Muster des Erzeugnisses oder des Gegenstands;
 
-d.42 die Angaben auf der Verpackung, die Gebrauchsanweisungen sowie vorhandene Sicherheitsdatenblätter und Prospekte;
+d.42
+
+die Angaben auf der Verpackung, die Gebrauchsanweisungen sowie vorhandene Sicherheitsdatenblätter und Prospekte;
+
 e.43 Sicherheitsdatenblätter der Inhaltsstoffe, sofern solche vorgeschrieben sind
 (Art. 35 Abs. 2).
-4 Genügen die eingereichten
+4 Genügen
 
-Unterlagen nicht, so kann die Bewilligungsbehörde
+die eingereichten Unterlagen nicht, so kann die Bewilligungsbehörde
 verlangen, dass der Hersteller zusätzliche experimentelle Abklärungen, Prüfungen
 und Beurteilungen veranlasst und ihr die Ergebnisse mitteilt.
 
@@ -822,11 +837,12 @@ Futterlager vorgesehen sind, mit Zustimmung der Eidgenössischen Forschungsansta
 
 zeugnisse und Gegenstände von der Bewilligungspflicht ausnehmen, wenn sie nur in
 geringen Mengen oder nur für Verwendungen von untergeordneter Bedeutung abgegeben werden.
-7 Die Zulassung für Pflanzenschutzmittel (Abs. 1 Bst. b) ist in die Kontrolle nach
+7 Die Zulassung für Pflanzenschutzmittel (Abs. 1 Bst. b) ist in die Kontrolle nach den
 
-den Artikeln 158, 160, 161 und 164 des Landwirtschaftsgesetzes vom 29. April
-199844 integriert. Das Verfahren richtet sich nach der PflanzenschutzmittelVerordnung vom 23. Juni 199945.46 Für die Beurteilung der Umweltverträglichkeit
-muss der Hersteller die Angaben nach den Absätzen 2–4 dieses Artikels einreichen.
+Artikeln 158, 160, 161 und 164 des Landwirtschaftsgesetzes vom 29. April 199844
+integriert. Das Verfahren richtet sich nach der Pflanzenschutzmittel-Verordnung vom
+23. Juni 199945.46 Für die Beurteilung der Umweltverträglichkeit muss der Hersteller
+die Angaben nach den Absätzen 2–4 dieses Artikels einreichen.
 
 41
 42
@@ -846,9 +862,13 @@ Fassung des ersten und zweiten Satzes gemäss Anhang 2 Ziff. 3 der Pflanzenschut
 
 814.013
 
-Art. 23
-
 Schutz des ökologischen Gleichgewichts
+
+8 Für die Beurteilung der Umweltverträglichkeit der Lückenindikationen von Pflan-
+
+zenschutzmitteln gilt Artikel 9b der Pflanzenschutzmittel-Verordnung vom 23. Juni
+1999.47
+Art. 23
 
 Wohnsitz, Geschäftsniederlassung
 
@@ -860,8 +880,8 @@ Rechtsnachfolge
 
 1 Anmeldung und Zulassungsbewilligung sind persönlich.
 2 Der Rechtsnachfolger eines Anmelders muss die Übertragung bei der Meldestelle
-beantragen, der Rechtsnachfolger eines Bewilligungsinhabers bei der Bewilligungsbehörde.
 
+beantragen, der Rechtsnachfolger eines Bewilligungsinhabers bei der Bewilligungsbehörde.
 Art. 25
 
 Zweitanmeldung und -bewilligung
@@ -896,23 +916,30 @@ Art. 27
 Wahrung des Geschäftsgeheimnisses
 
 Sind einem Anmelder oder Antragsteller bestimmte Angaben aus Gründen der Vertraulichkeit nicht bekannt, so muss er dafür sorgen, dass sein Lieferant sie der Meldestelle oder der Bewilligungsbehörde direkt einreicht.
-Art. 28
-1 Die
 
-Inhalt der Zulassungsbewilligung
-
-Bewilligungsbehörde erteilt die Zulassungsbewilligung nur für bestimmte
-Verwendungen.
+47
 
 12
+
+Eingefügt durch Ziff. II 2 der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5421).
 
 814.013
 
 Stoffverordnung
 
+Art. 28
+
+Inhalt der Zulassungsbewilligung
+
+1 Die
+
+Bewilligungsbehörde erteilt die Zulassungsbewilligung nur für bestimmte
+Verwendungen.
+
 2 Sie legt in der Zulassungsbewilligung die Mindestangaben auf der Verpackung und
 
-in der Gebrauchsanweisung fest.47
+in der Gebrauchsanweisung fest.48
 3 Sie kann die Geltungsdauer der Zulassungsbewilligung beschränken.
 
 Art. 29
@@ -933,8 +960,8 @@ den Namen des Erzeugnisses oder Gegenstands ändert.
 
 2 Ändert er die Zusammensetzung eines angemeldeten Stoffes, Erzeugnisses oder
 
-Gegenstands derart, dass dessen Beurteilung beeinflusst werden kann, so muss er
-den Stoff, das Erzeugnis oder den Gegenstand neu anmelden.
+Gegenstands derart, dass dessen Beurteilung beeinflusst werden kann, so muss er den
+Stoff, das Erzeugnis oder den Gegenstand neu anmelden.
 3 Ändert er die Zusammensetzung eines bewilligten Erzeugnisses oder Gegenstands,
 
 so muss er dies der Bewilligungsbehörde mitteilen. Diese entscheidet, ob eine neue
@@ -945,6 +972,9 @@ Art. 30
 
 Die Bewilligungsbehörde versieht eine Zulassungsbewilligung mit zusätzlichen
 Auflagen, knüpft sie an neue Bedingungen, befristet oder entzieht sie, wenn:
+
+48
+
 a.
 
 sie die Zulassungsbewilligung aufgrund irreführender Angaben des Herstellers ausgestellt hat;
@@ -962,20 +992,6 @@ d.
 sich aufgrund wissenschaftlicher Prüfung oder praktischer Erfahrung im Inland ergibt, dass gesamthaft beurteilt andere Stoffe für den angestrebten
 Zweck ebenso geeignet, jedoch wesentlich weniger umweltbelastend sind.
 
-4. Abschnitt: Durchführung der Untersuchungen
-Art. 31
-
-Anforderungen an Prüfungen und Untersuchungen 48
-
-1 Der Hersteller muss sicherstellen, dass die Prüfprogramme, die Durchführung der
-
-einzelnen Prüfungen und die angewendeten Methoden sowie die Beurteilung der
-Prüfergebnisse dem Stand von Wissenschaft und Technik entsprechen.
-
-47
-48
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 13
@@ -984,9 +1000,19 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 Schutz des ökologischen Gleichgewichts
 
-2 Wer einer Behörde im Rahmen eines Anmelde- oder Zulassungsbewilligungsverfahrens Ergebnisse von Prüfungen vorlegt, die im Labor oder unter Aussenbedingungen durchgeführt wurden, um Daten über die Eigenschaften oder die Sicherheit
-von Stoffen oder Erzeugnissen zu gewinnen, muss:
+4. Abschnitt: Durchführung der Untersuchungen
+Art. 31
 
+Anforderungen an Prüfungen und Untersuchungen 49
+
+1 Der Hersteller muss sicherstellen, dass die Prüfprogramme, die Durchführung der
+
+einzelnen Prüfungen und die angewendeten Methoden sowie die Beurteilung der
+Prüfergebnisse dem Stand von Wissenschaft und Technik entsprechen.
+2 Wer einer Behörde im Rahmen eines Anmelde- oder Zulassungsbewilligungsver-
+
+fahrens Ergebnisse von Prüfungen vorlegt, die im Labor oder unter Aussenbedingungen durchgeführt wurden, um Daten über die Eigenschaften oder die Sicherheit
+von Stoffen oder Erzeugnissen zu gewinnen, muss:
 a.
 
 den Ergebnissen eine schriftliche Erklärung der für die Leitung der Prüfungen verantwortlichen Person beilegen, dass die Prüfungen nach den Grundsätzen der Guten Laborpraxis durchgeführt worden sind; und
@@ -994,7 +1020,7 @@ den Ergebnissen eine schriftliche Erklärung der für die Leitung der Prüfungen
 b.
 
 ein Verzeichnis oder eine Bescheinigung der zuständigen in- oder ausländischen Behörden vorlegen, worin festgehalten wird, dass die Prüfeinrichtungen, in welchen die Prüfungen durchgeführt worden sind, die Grundsätze der
-Guten Laborpraxis einhalten.49
+Guten Laborpraxis einhalten.50
 
 3 Absatz 2 gilt nicht für:
 
@@ -1004,9 +1030,9 @@ Prüfungen von Düngern, die nach Artikel 21 Absatz 1 Buchstabe c angemeldet wer
 
 b.
 
-Prüfungen der Wirksamkeit.50
+Prüfungen der Wirksamkeit.51
 
-Art. 3251
+Art. 3252
 
 Anforderungen an Prüfeinrichtungen
 
@@ -1035,8 +1061,18 @@ harmonisierter Vorschriften regelt das Eidgenössische Departement des Innern
 49
 50
 51
+52
 
 14
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+
+814.013
+
+Stoffverordnung
 
 a.
 
@@ -1051,22 +1087,14 @@ c.
 die Information über die Kontrollergebnisse, namentlich deren Zusammenfassung in einem nationalen, öffentlich zugänglichen Verzeichnis, welches
 keine vertraulichen Angaben enthalten darf, sowie das Ausstellen der Bescheinigung.
 
-Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-
-814.013
-
-Stoffverordnung
-
 4 Das Bundesamt stimmt seine Tätigkeit im Bereich der Guten Laborpraxis auf die
-entsprechenden Tätigkeiten des Bundesamtes für Gesundheit sowie des Schweizerischen Heilmittelinstitutes ab.52
 
+entsprechenden Tätigkeiten des Bundesamtes für Gesundheit sowie des Schweizerischen Heilmittelinstitutes ab.53
 Art. 33
 
 Anleitungen des Bundesamtes
 
-Das Bundesamt veröffentlicht bei Bedarf Anleitungen zur Selbstkontrolle, zur Beurteilung der Umweltverträglichkeit sowie zur Abfassung der Angaben auf der Verpackung, der Gebrauchsanweisung und des Sicherheitsdatenblattes.53 Es hört die
+Das Bundesamt veröffentlicht bei Bedarf Anleitungen zur Selbstkontrolle, zur Beurteilung der Umweltverträglichkeit sowie zur Abfassung der Angaben auf der Verpackung, der Gebrauchsanweisung und des Sicherheitsdatenblattes.54 Es hört die
 Fachkommission (Art. 66) und die betroffenen Kreise vorher an.
 Art. 34
 
@@ -1083,7 +1111,7 @@ Abgeben aufbewahren oder für ihre Verfügbarkeit sorgen. Muster und Proben muss
 er nur so lange aufbewahren, wie ihr Zustand eine Auswertung zulässt.
 
 5. Abschnitt: Information der Abnehmer
-Art. 3554
+Art. 3555
 
 Grundsätze
 
@@ -1094,6 +1122,10 @@ anzubringen ist, den Handelsnamen und seinen Namen aufführen. Bei Erzeugnissen
 sind zusätzlich der Verwendungszweck und eine Gebrauchsanweisung (Art. 37) anzugeben. Bei bewilligungspflichtigen Erzeugnissen sind zusätzlich die Registriernummer sowie die Gehalte und Bezeichnungen der Wirkstoffe anzugeben.
 2 Sind Stoffe nach Anhang 1.1 umweltgefährlich, so muss der Hersteller:
 
+53
+54
+55
+
 a.
 
 ihre Verpackung kennzeichnen (Art. 36); und
@@ -1101,15 +1133,6 @@ ihre Verpackung kennzeichnen (Art. 36); und
 b.
 
 falls erforderlich ein Sicherheitsdatenblatt abgeben (Art. 38).
-
-3 Sind bei Erzeugnissen umweltgefährdende Verwendungen oder Beseitigungsarten
-
-zu erwarten, so muss der Hersteller die Verpackung oder die Etikette, die an der Verpackung anzubringen ist, mit Angaben über die Gefahren für die Umwelt und über
-die entsprechenden Schutzmassnahmen versehen; die Angaben müssen in mindestens zwei Amtssprachen abgefasst, prägnant und gut lesbar sein.
-
-52
-53
-54
 
 Fassung gemäss Ziff. II 6 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3294).
@@ -1122,6 +1145,10 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 Schutz des ökologischen Gleichgewichts
 
+3 Sind bei Erzeugnissen umweltgefährdende Verwendungen oder Beseitigungsarten
+
+zu erwarten, so muss der Hersteller die Verpackung oder die Etikette, die an der Verpackung anzubringen ist, mit Angaben über die Gefahren für die Umwelt und über
+die entsprechenden Schutzmassnahmen versehen; die Angaben müssen in mindestens zwei Amtssprachen abgefasst, prägnant und gut lesbar sein.
 4 Auf den Verpackungen der Stoffe, Erzeugnisse oder Gegenstände darf der Herstel-
 
 ler für spezielle Gefahren oder Schutzmassnahmen zusätzlich die Piktogramme und
@@ -1131,11 +1158,10 @@ ihm verwendete Piktogramm international gebräuchlich ist.
 6 Für bestimmte Stoffe, Erzeugnisse und Gegenstände enthalten die Anhänge 3 und 4
 
 weitere Bestimmungen über die Information der Abnehmer.
-7 Beim Transport gelten die Vorschriften dieser Verordnung über die Kennzeich-
+7 Beim Transport gelten die Vorschriften dieser Verordnung über die Kennzeichnung
 
-nung von Stoffen, Erzeugnissen oder Gegenständen als erfüllt, wenn die inneren
-Verpackungen nach den Vorschriften dieser Verordnung und die äusseren (Transportverpackungen) nach den in Artikel 2 Absatz 4 erwähnten Bestimmungen gekennzeichnet sind.
-Art. 3655
+von Stoffen, Erzeugnissen oder Gegenständen als erfüllt, wenn die inneren Verpackungen nach den Vorschriften dieser Verordnung und die äusseren (Transportverpackungen) nach den in Artikel 2 Absatz 4 erwähnten Bestimmungen gekennzeichnet sind.
+Art. 3656
 
 Kennzeichnung umweltgefährlicher Stoffe
 
@@ -1159,11 +1185,25 @@ besonderen Gefahren (R-Sätze) sowie der Sicherheitsratschläge für den Umgang 
 (Anhang 1.1).
 
 2 Die Angaben sind direkt auf der Verpackung oder auf einer Etikette anzubringen.
+
 Befinden sich die Angaben auf einer Etikette, so ist diese mindestens an einer Stelle
 der Verpackung fest anzubringen und so, dass die Angaben waagrecht gelesen werden können, wenn die Verpackung in üblicher Weise aufgestellt wird.
 3 Absatz 1 gilt nicht für kosmetische Mittel nach der Verordnung vom 1. März
 
-199556 über Gebrauchsgegenstände und nicht für Heilmittel.
+199557 über Gebrauchsgegenstände und nicht für Heilmittel.
+
+56
+57
+
+16
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
+SR 817.04
+
+814.013
+
+Stoffverordnung
+
 Art. 37
 
 Gebrauchsanweisung
@@ -1181,25 +1221,12 @@ Angaben über die Lagerung, Unschädlichmachung und Beseitigung.
 2 Die Dosierungsvorschrift muss die Menge angeben, die für die gewünschte Wir-
 
 kung erforderlich und ausreichend ist. Hängt die richtige Dosierung von besonderen
-
-55
-56
-
-16
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
-SR 817.04
-
-814.013
-
-Stoffverordnung
-
 Umständen bei der Verwendung im Einzelfall ab, so muss in der Dosierungsvorschrift darauf hingewiesen und der zulässige Mengenbereich angegeben werden.
 3 Die Angaben können direkt auf der Verpackung angebracht werden oder auf einem
-separaten beigelegten Blatt aufgeführt sein. Sie müssen gut lesbar und in mindestens
-zwei Amtssprachen abgefasst sein.57
 
-Art. 3858
+separaten beigelegten Blatt aufgeführt sein. Sie müssen gut lesbar und in mindestens
+zwei Amtssprachen abgefasst sein.58
+Art. 3859
 
 Sicherheitsdatenblatt
 
@@ -1207,16 +1234,19 @@ Sicherheitsdatenblatt
 
 fährlichen Stoffen umgeht, spätestens bei der ersten und auf dessen Wunsch bei
 weiteren Abgaben (Art. 8 Abs. 1) eines umweltgefährlichen Stoffes ein Sicherheitsdatenblatt abgeben. Im Einvernehmen mit dem Departement kann das EDI Ausnahmen vorsehen für umweltgefährliche Stoffe, für welche nach international harmonisierten Vorschriften kein Sicherheitsdatenblatt abzugeben ist.
-2 Das Sicherheitsdatenblatt muss kostenlos in den vom Empfänger gewünschten
+2 Das
+
+Sicherheitsdatenblatt muss kostenlos in den vom Empfänger gewünschten
 Amtssprachen abgegeben werden. Im beiderseitigen Einvernehmen kann es auch in
 einer anderen Sprache abgegeben werden.
+
 3 Im Einvernehmen mit dem Departement regelt das EDI die Nachlieferung von
 
 Sicherheitsdatenblättern, die hinsichtlich wichtiger Angaben geändert worden sind.
 4 Das Sicherheitsdatenblatt muss die Angaben enthalten, die zum Schutz der Umwelt
 
 erforderlich sind. Es enthält gleichzeitig die nach Artikel 48b der Giftverordnung
-vom 19. September 198359 erforderlichen Angaben zum Schutz des Lebens und der
+vom 19. September 198360 erforderlichen Angaben zum Schutz des Lebens und der
 Gesundheit.
 5 Im Einvernehmen mit dem Departement legt das EDI die erforderlichen Angaben
 
@@ -1230,11 +1260,6 @@ Werbung
 
 Werbezwecken Angaben über einen Stoff, ein Erzeugnis oder einen Gegenstand
 verwenden, die Anlass zu Irrtum über die Umweltverträglichkeit oder zur Verharmlosung geben oder zu unsachgemässer Verwendung oder Beseitigung verleiten können. Verboten sind insbesondere nicht näher umschriebene Aussagen wie «abbaubar», «ökologisch ungefährlich», «umweltfreundlich» oder «gewässerfreundlich».
-2 Es ist verboten, für einen Stoff, der nach Anhang 1.1 als umweltgefährlich einge-
-
-stuft ist, ohne Angabe der Einstufung zu werben.60
-
-57
 58
 59
 60
@@ -1242,15 +1267,16 @@ stuft ist, ohne Angabe der Einstufung zu werben.60
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 SR 813.01
-Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 17
 
 814.013
 
-Art. 4061
-
 Schutz des ökologischen Gleichgewichts
+
+2 Es ist verboten, für einen Stoff, der nach Anhang 1.1 als umweltgefährlich eingestuft ist, ohne Angabe der Einstufung zu werben.61
+
+Art. 4062
 
 Information der Abnehmer im Ausland
 
@@ -1275,9 +1301,8 @@ Anordnungen des Bundesamtes
 1 Das Bundesamt kann bei Stoffen, Erzeugnissen und Gegenständen, die nicht be-
 
 willigungspflichtig sind, anordnen, dass ein Hersteller die Abnehmer mit Aufschriften oder anderen Hinweisen darauf aufmerksam machen muss, dass ein Stoff, Erzeugnis oder Gegenstand aufgrund seiner Eigenschaften, seiner Verwendungen oder
-Beseitigungsarten oder seiner Verbrauchsmengen die Umwelt oder mittelbar über
-die Umwelt den Menschen gefährden kann. Es kann die Form und den Inhalt der
-Hinweise bestimmen.
+Beseitigungsarten oder seiner Verbrauchsmengen die Umwelt oder mittelbar über die
+Umwelt den Menschen gefährden kann. Es kann die Form und den Inhalt der Hinweise bestimmen.
 2 Es kann verlangen, dass ungeeignete oder irreführende Aufschriften oder andere
 
 Hinweise entfernt werden.
@@ -1291,7 +1316,7 @@ Grundsatz
 
 Der Händler darf Stoffe, Erzeugnisse und Gegenstände nur für die vom Hersteller
 angegebenen Verwendungen und Beseitigungsarten anpreisen oder anbieten.
-Art. 42a62
+Art. 42a63
 
 Sicherheitsdatenblatt
 
@@ -1300,13 +1325,15 @@ Sicherheitsdatenblatt
 fährlichen Stoffen umgeht, spätestens bei der ersten und auf dessen Wunsch bei
 weiteren Abgaben (Art. 8 Abs. 1) eines umweltgefährlichen Stoffes ein Sicherheitsdatenblatt abgeben, sofern nach Artikel 38 eines abgegeben werden muss.
 2 Im Weiteren gelten für die Abgabe die Bestimmungen von Artikel 38 Absätze 2
-und 3.
 
+und 3.
 61
 62
+63
 
 18
 
+Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
@@ -1314,7 +1341,7 @@ Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 Stoffverordnung
 
-Art. 4363
+Art. 4364
 
 Information der Abnehmer
 
@@ -1326,7 +1353,7 @@ anweisung und dem Sicherheitsdatenblatt nicht verändern.
 satz 7.
 3 Im Übrigen sind die Artikel 35–41 sinngemäss anwendbar.
 
-Art. 4464
+Art. 4465
 
 5. Kapitel: Besondere Voraussetzungen für die Verwendung
 Art. 45
@@ -1335,7 +1362,7 @@ Fachbewilligung
 
 1 Die folgenden Tätigkeiten dürfen nur von Fachleuten oder unter deren Anleitung
 
-beruflich oder gewerbsmässig ausgeübt werden:65
+beruflich oder gewerbsmässig ausgeübt werden:66
 a.
 
 Verwenden von Holzschutzmitteln:
@@ -1343,24 +1370,26 @@ Verwenden von Holzschutzmitteln:
 2. für die Sanierung von Gebäuden, oder
 3. an im Freien gelagertem Holz;
 
-b.66 Verwenden von Pflanzenschutzmitteln;
-c.67 Umgang mit Kältemitteln beim Herstellen, Installieren, Warten oder Entsorgen von Geräten oder Anlagen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen.
-2 ...68
-3 Die Fachleute müssen eine Fachbewilligung besitzen. Diese kann nur von Einzelpersonen erworben werden. Sie wird vom Wohnsitzkanton ausgestellt und ist für die
+b.67 Verwenden von Pflanzenschutzmitteln;
+c.68 Umgang mit Kältemitteln beim Herstellen, Installieren, Warten oder Entsorgen von Geräten oder Anlagen, die der Kühlung, Klimatisierung oder Wärmegewinnung dienen.
+2 ...69
+3 Die Fachleute müssen eine Fachbewilligung besitzen. Diese kann nur von Einzel-
+
+personen erworben werden. Sie wird vom Wohnsitzkanton ausgestellt und ist für die
 ganze Schweiz gültig. Für Personen mit Wohnsitz im Ausland erteilt sie der Kanton,
 der für die Erteilung der Arbeitsbewilligung zuständig ist; für die Bediensteten des
-Bundes erteilt sie das Bundesamt.69
+Bundes erteilt sie das Bundesamt.70
 4 Wer eine Fachbewilligung erwerben will, muss in einer Prüfung Kenntnisse nach-
 
 weisen über:
 
-63
 64
 65
 66
 67
 68
 69
+70
 
 a.
 
@@ -1431,8 +1460,14 @@ Gegenständen aus der Luft
 Bundesamt für Zivilluftfahrt mit Zustimmung des Bundesamtes und des
 BLW
 
-2 Die Anwendungsbewilligung wird erteilt, wenn bei der geplanten Anwendung keine Gefährdung der Umwelt zu befürchten ist. Sie wird zeitlich befristet und geographisch abgegrenzt.
-3 Der Antrag kann von Einzelpersonen mit Wohnsitz in der Schweiz oder von Betrieben mit Geschäftssitz in der Schweiz gestellt werden.
+2 Die
+
+Anwendungsbewilligung wird erteilt, wenn bei der geplanten Anwendung
+keine Gefährdung der Umwelt zu befürchten ist. Sie wird zeitlich befristet und geographisch abgegrenzt.
+
+3 Der Antrag kann von Einzelpersonen mit Wohnsitz in der Schweiz oder von Be-
+
+trieben mit Geschäftssitz in der Schweiz gestellt werden.
 4 Soweit eine Bundesbehörde für die Bewilligung zuständig ist, hört sie vor dem
 
 Entscheid die Behörde des betreffenden Kantons an und teilt ihr den Entscheid mit.
@@ -1474,10 +1509,11 @@ die Bestimmungen über die Durchführung der Untersuchungen (Art. 31 und
 
 fende Bewilligungsbehörde.
 4 Kommt der Hersteller der Verfügung innerhalb der gesetzten Frist nicht nach, so
+
 kann die Behörde das Abgeben des betreffenden Stoffes, Erzeugnisses oder Gegenstandes verbieten.
 5 Überprüft das Bundesamt die Sicherheitsdatenblätter, so koordiniert es sein Vorge-
 
-hen soweit nötig mit dem Bundesamt für Gesundheit und den Kantonen.70
+hen soweit nötig mit dem Bundesamt für Gesundheit und den Kantonen.71
 Art. 48
 
 Überprüfung der Anmeldung von Stoffen
@@ -1492,19 +1528,19 @@ b.
 keine Widersprüche zu bereits bekannten Ergebnissen zum gleichen Stoff
 oder zu vergleichbaren Stoffen bestehen;
 
-c.71 der Umweltverträglichkeitsbericht mit dem allenfalls zu erstellenden Sicherheitsdatenblatt übereinstimmt;
-d.72 die Angaben auf der Verpackung und auf dem Sicherheitsdatenblatt mit den
+c.72 der Umweltverträglichkeitsbericht mit dem allenfalls zu erstellenden Sicherheitsdatenblatt übereinstimmt;
+d.73 die Angaben auf der Verpackung und auf dem Sicherheitsdatenblatt mit den
 Prüfergebnissen übereinstimmen; und
-e.73 die Einstufung und Kennzeichnung nach den Kriterien nach Anhang 1.1
-richtig erfolgt sind.
+e.74 die Einstufung und Kennzeichnung nach den Kriterien nach Anhang 1.1 richtig erfolgt sind.
 Art. 49
 
 Überprüfung der Anmeldung von Erzeugnissen
 und Gegenständen
 
-1 Die Meldestelle prüft bei anmeldepflichtigen Erzeugnissen und Gegenständen
-(Art. 21), ob:
+1 Die
 
+Meldestelle prüft bei anmeldepflichtigen Erzeugnissen und Gegenständen
+(Art. 21), ob:
 a.
 
 die Angaben nach Artikel 21 Absatz 2 vollständig sind, und
@@ -1517,10 +1553,10 @@ die Bestimmungen der Anhänge 3 und 4 eingehalten sind.
 
 dem Anmelder und dem Bundesamt mit.
 
-70
 71
 72
 73
+74
 
 Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
@@ -1530,16 +1566,14 @@ Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 21
 
 814.013
-
 Art. 50
 
 Schutz des ökologischen Gleichgewichts
 
 Überprüfung der Bewilligungsanträge für Erzeugnisse und Gegenstände
 
-1 Die Bewilligungsbehörde prüft bei bewilligungspflichtigen Erzeugnissen und Ge-
+1 Die Bewilligungsbehörde prüft bei bewilligungspflichtigen Erzeugnissen und Gegenständen (Art. 22), ob:
 
-genständen (Art. 22), ob:
 a.
 
 die Angaben für die vorgesehenen Verwendungen und Beseitigungsarten
@@ -1557,8 +1591,8 @@ den Menschen zu verhindern.
 
 2 Sie richtet sich dabei nach den Anleitungen des Bundesamtes (Art. 33). Für dessen
 
-Mitwirkung gilt Artikel 41 Absatz 2 des Umweltschutzgesetzes.74
-3 ...75
+Mitwirkung gilt Artikel 41 Absatz 2 des Umweltschutzgesetzes.75
+3 ...76
 
 Art. 51
 
@@ -1575,9 +1609,8 @@ b.
 
 das Vorgehen des Herstellers bei der Prüfung und Beurteilung der Umweltverträglichkeit in der Schweiz überprüfen oder bei der ausländischen Behörde eine solche Überprüfung beantragen.
 
-1bis In begründeten Fällen, namentlich wenn die Prüfdaten von besonderer Wichtig-
+1bis In begründeten Fällen, namentlich wenn die Prüfdaten von besonderer Wichtigkeit sind oder Zweifel an der Einhaltung der Grundsätze der Guten Laborpraxis bestehen:
 
-keit sind oder Zweifel an der Einhaltung der Grundsätze der Guten Laborpraxis bestehen:
 a.
 
 kann die Meldestelle oder Bewilligungsbehörde von der zuständigen in- oder
@@ -1587,18 +1620,18 @@ der Prüfung) bei der Prüfeinrichtung verlangen;
 b.
 
 führt das Bundesamt von sich aus oder auf Gesuch der zuständigen in- oder
-ausländischen Behörde ein Prüfungsaudit durch.76
+ausländischen Behörde ein Prüfungsaudit durch.77
 
 2 Der Hersteller und der Betrieb, in welchem die Prüfung zu auditieren ist, müssen
 
 den überprüfenden Stellen auf Verlangen alle zur Beurteilung der Umweltverträglichkeit oder der Einhaltung der Grundsätze der Guten Laborpraxis erforderlichen
 Angaben zur Verfügung stellen und Zutritt zu den Räumen gewähren, in denen die
-Prüfungen durchgeführt und ausgewertet werden.77
+Prüfungen durchgeführt und ausgewertet werden.78
 
-74
 75
 76
 77
+78
 
 22
 
@@ -1613,43 +1646,46 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 Stoffverordnung
 
-3 Werden bei der Überprüfung fehlerhafte Angaben festgestellt, so können die Kosten dem Hersteller und dem Betrieb, dessen Prüfung auditiert wurde, überbunden
-werden.78
+3 Werden bei der Überprüfung fehlerhafte Angaben festgestellt, so können die Kos-
 
-Art. 5279
+ten dem Hersteller und dem Betrieb, dessen Prüfung auditiert wurde, überbunden
+werden.79
+Art. 5280
 
 Besondere Zuständigkeiten
 
 Bei Stoffen, Erzeugnissen und Gegenständen, die ausschliesslich nach anderen Erlassen anmelde- oder bewilligungspflichtig sind, überprüfen die nach diesen anderen
 Erlassen zuständigen Meldestellen oder Bewilligungsbehörden, ob die Bestimmungen der Anhänge 3 und 4 eingehalten sind. Für die Mitwirkung des Bundesamtes gilt
 Artikel 41 Absatz 2 des Umweltschutzgesetzes.
-Art. 52a80
+Art. 52a81
 
 Zuständigkeit für Heilmittel
 
 1 Bei Stoffen, Erzeugnissen und Gegenständen, die nach dem Heilmittelgesetz vom
 
-15. Dezember 200081 anmelde- oder bewilligungspflichtig sind, überprüfen die nach
+15. Dezember 200082 anmelde- oder bewilligungspflichtig sind, überprüfen die nach
 diesem Erlass zuständigen Meldestellen oder Bewilligungsbehörden, ob die Vorschriften dieser Verordnung eingehalten sind.
 2 Bevor die Behörde nach Absatz 1 einen Wirkstoff zum ersten Mal als Bestandteil
 
 eines Tierarzneimittels zulässt, holt sie die Zustimmung des Bundesamtes ein. Beim
-übrigen Vollzug hört sie dieses in Zweifelsfällen oder auf dessen Antrag an; Differenzen sind im Verfahren nach Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199782 zu bereinigen.
+übrigen Vollzug hört sie dieses in Zweifelsfällen oder auf dessen Antrag an; Differenzen sind im Verfahren nach Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199783 zu bereinigen.
 
 2. Abschnitt: Überwachung der Ein- und Ausfuhr
 Art. 53
-1 Die Zollämter kontrollieren anhand von Stichproben oder auf Ersuchen des Bundesamtes, ob Stoffe, Erzeugnisse oder Gegenstände den Bestimmungen dieser Verordnung entsprechen. Stellen sie Verstösse fest, so können sie die Ware zurückbehalten oder an der Grenze zurückweisen.
+1 Die Zollämter kontrollieren anhand von Stichproben oder auf Ersuchen des Bun-
+
+desamtes, ob Stoffe, Erzeugnisse oder Gegenstände den Bestimmungen dieser Verordnung entsprechen. Stellen sie Verstösse fest, so können sie die Ware zurückbehalten oder an der Grenze zurückweisen.
 2 Die kantonalen Behörden nehmen auf Ersuchen der Zollämter Kontrollen vor.
 3 Das Bundesamt kann von der Eidgenössischen Zollverwaltung die zum Vollzug
 
 dieser Verordnung erforderlichen Angaben aus den Zolldeklarationen von ein- und
 ausgeführten Stoffen, Erzeugnissen und Gegenständen verlangen.
 
-78
 79
 80
 81
 82
+83
 
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Fassung gemäss Ziff. II 9 der V vom 2. Febr. 2000 zum Bundesgesezt über
@@ -1672,7 +1708,7 @@ Grundsatz
 
 1 Die kantonalen Behörden kontrollieren Stoffe, Erzeugnisse und Gegenstände, die
 
-sich auf dem Markt befinden, anhand von Stichproben oder auf Ersuchen des Bundesamtes bei Herstellern, Händlern und beruflichen oder gewerblichen Verwendern.83
+sich auf dem Markt befinden, anhand von Stichproben oder auf Ersuchen des Bundesamtes bei Herstellern, Händlern und beruflichen oder gewerblichen Verwendern.84
 2 Bei den Verwaltungseinheiten des Bundes sorgt das Bundesamt für die Kontrollen.
 
 Art. 55
@@ -1685,7 +1721,7 @@ a.
 
 die Zusammensetzung von Erzeugnissen und Gegenständen den Bestimmungen der Anhänge 3 und 4 entspricht;
 
-b.84 die Bestimmungen der Anhänge 3 und 4 über die Angaben auf der Verpackung, die Gebrauchsanweisung und das Sicherheitsdatenblatt eingehalten
+b.85 die Bestimmungen der Anhänge 3 und 4 über die Angaben auf der Verpackung, die Gebrauchsanweisung und das Sicherheitsdatenblatt eingehalten
 sind;
 c.
 
@@ -1697,16 +1733,17 @@ d.
 die weiteren Anforderungen der Anhänge 3 und 4 an einzelne Bestandteile
 von Erzeugnissen und Gegenständen erfüllt sind.
 
-e.85 die Vorschriften von Artikel 39 über die Werbung eingehalten sind.
+e.86 die Vorschriften von Artikel 39 über die Werbung eingehalten sind.
 2 Soweit diese Verordnung nichts Abweichendes vorschreibt, richtet sich das Erhe-
 
-ben von Proben nach der Probenerhebungsverordnung vom 4. Juni 198486.
+ben von Proben nach der Probenerhebungsverordnung vom 4. Juni 198487.
 3 Geben die Kontrollen Anlass zu Beanstandungen, so informiert die kontrollierende
+
 Behörde das Bundesamt und die nach Artikel 57 für die Verfügung zuständige Behörde.
 4 Stellt die kontrollierende Behörde in Fällen, für welche die Anhänge 3 und 4 keine
 
 Bestimmungen enthalten, fest, dass Angaben auf Verpackungen, in Gebrauchsanweisungen oder auf Sicherheitsdatenblättern unzweckmässig sind oder fehlen, oder gibt
-die Kontrolle sonst zu Bemerkungen Anlass, so informiert sie das Bundesamt.87
+die Kontrolle sonst zu Bemerkungen Anlass, so informiert sie das Bundesamt.88
 Art. 56
 
 Besondere Kontrollen der Bewilligungsbehörde
@@ -1715,11 +1752,11 @@ Besondere Kontrollen der Bewilligungsbehörde
 
 ob die in der Zulassungsbewilligung festgelegten Bedingungen erfüllt sind. Zu prüfen sind insbesondere:
 
-83
 84
 85
 86
 87
+88
 
 24
 
@@ -1738,7 +1775,7 @@ a.
 die Zusammensetzung von Erzeugnissen und Gegenständen und ihr Gehalt
 an umweltrelevanten Bestandteilen;
 
-b.88 die Angaben auf der Verpackung, die Gebrauchsanweisung und das Sicherheitsdatenblatt.
+b.89 die Angaben auf der Verpackung, die Gebrauchsanweisung und das Sicherheitsdatenblatt.
 2 Geben die Kontrollen Anlass zu Beanstandungen, so informiert die Bewilligungs-
 
 behörde das Bundesamt und die zuständige Behörde des Kantons, in dem der Hersteller oder Händler seinen Wohn- oder Geschäftssitz hat.
@@ -1767,22 +1804,22 @@ Behörde stellt ihm die Rechnung direkt zu.
 3 Die kontrollierende Behörde trägt die Kosten für die Kontrolle der Proben, die
 
 nicht beanstandet werden.
-Art. 5989
+Art. 5990
 
 Überwachung nach der Landwirtschaftsgesetzgebung
 
 Die Kontrollen werden durchgeführt:
 a.
 
-bei Düngern (Art. 21 Abs. 1 Bst. c) nach der DüV90;
+bei Düngern (Art. 21 Abs. 1 Bst. c) nach der DüV91;
 
-b.91 bei Pflanzenschutzmitteln (Art. 22 Abs. 1 Bst. b) nach der Pflanzenschutzmittel-Verordnung vom 23. Juni 199992.
+b.92 bei Pflanzenschutzmitteln (Art. 22 Abs. 1 Bst. b) nach der Pflanzenschutzmittel-Verordnung vom 23. Juni 199993.
 
-88
 89
 90
 91
 92
+93
 
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 678).
@@ -1798,7 +1835,7 @@ SR 916.161
 Schutz des ökologischen Gleichgewichts
 
 4. Abschnitt: Weitere Aufgaben der Kantone
-Art. 6093
+Art. 6094
 
 Förderung und Überwachung des umweltgerechten Verhaltens
 
@@ -1810,8 +1847,8 @@ Fachberatung angeboten wird; sie sichern deren Finanzierung.
 
 dass die Bestimmungen über Fachbewilligungen (Art. 45) und Anwendungsbewilligungen (Art. 46) eingehalten werden, soweit nicht eine Bundesstelle zuständig ist.
 3 Sie können bestimmen, dass Inhaber landwirtschaftlicher, forstwirtschaftlicher oder
-gartenbaulicher Betriebe in belasteten Gebieten:
 
+gartenbaulicher Betriebe in belasteten Gebieten:
 a.
 
 sich von der Fachberatung über das umweltgerechte Verwenden von Düngern sowie von Pflanzenschutzmitteln beraten lassen müssen;
@@ -1844,12 +1881,14 @@ Erhebungen
 
 belastung durch bestimmte Stoffe, Erzeugnisse und Gegenstände nötig sind (Art. 44
 Abs. 1 und Art. 46 Abs. 2 und 3 Umweltschutzgesetz).
-2 Hersteller und Händler, die nach Absatz 1 oder nach den Bestimmungen der Anhänge 3 und 4 Angaben machen müssen, können diese von einer zentralen Stelle zusammenfassen lassen. Das Bundesamt ist berechtigt, alle Einzelmeldungen einzusehen.
+2 Hersteller und Händler, die nach Absatz 1 oder nach den Bestimmungen der An-
+
+hänge 3 und 4 Angaben machen müssen, können diese von einer zentralen Stelle zusammenfassen lassen. Das Bundesamt ist berechtigt, alle Einzelmeldungen einzusehen.
 3 Das Departement kann die erhobenen Angaben veröffentlichen, wenn sie:
 
 a.
 
-93
+94
 
 26
 
@@ -1879,10 +1918,11 @@ seiner Geschäfts- und Fabrikationsgeheimnisse.
 
 heimhaltung er verlangt.
 4 Will eine Behörde Angaben, deren Geheimhaltung verlangt wird, nicht vertraulich
-behandeln, so prüft sie, ob das geltend gemachte Geheimhaltungsinteresse
-schutzwürdig ist. Weicht ihre Beurteilung vom Antrag des Auskunftgebers ab, so
-teilt sie ihm durch Verfügung mit, an welchen Angaben sie kein schutzwürdiges Interesse anerkennt. Sie darf die entsprechenden Angaben erst veröffentlichen, wenn
-diese Verfügung rechtskräftig ist.
+
+behandeln, so prüft sie, ob das geltend gemachte Geheimhaltungsinteresse schutzwürdig ist. Weicht ihre Beurteilung vom Antrag des Auskunftgebers ab, so teilt sie
+ihm durch Verfügung mit, an welchen Angaben sie kein schutzwürdiges Interesse
+anerkennt. Sie darf die entsprechenden Angaben erst veröffentlichen, wenn diese
+Verfügung rechtskräftig ist.
 5 Die Angaben des Sicherheitsdatenblattes sind in keinem Fall vertraulich.
 
 Art. 64
@@ -1894,8 +1934,9 @@ Datensammlungen des Bundes; Zugang und Koordination
 Behörden teilen dem Bundesamt auf Verlangen die Angaben mit, die sie nach dieser
 Verordnung erhoben haben.
 2 Das Bundesamt sorgt für die Verarbeitung der Angaben und koordiniert seine
+
 Datensammlung mit derjenigen der toxikologischen Dokumentationsstelle (Art. 18
-des Giftgesetzes vom 21. März 196994).
+des Giftgesetzes vom 21. März 196995).
 3 Das Bundesamt kann verlangen, dass ihm folgende Angaben über Stoffe, Erzeug-
 
 nisse und Gegenstände weitergegeben werden, wenn dies zum Vollzug dieser Verordnung nötig ist:
@@ -1903,15 +1944,14 @@ a.
 
 Angaben, die vom Bundesamt für Gesundheitswesen aufgrund der Giftgesetzgebung erhoben werden;
 
-b.95 Angaben, die vom BLW und von den eidgenössischen Forschungsanstalten
-aufgrund der DüV96, der Futtermittel-Verordnung vom 26. Januar 199497
-und der Pflanzenschutzmittel-Verordnung vom 23. Juni 199998 erhoben
-werden;
-94
+b.96 Angaben, die vom BLW und von den eidgenössischen Forschungsanstalten
+aufgrund der DüV97, der Futtermittel-Verordnung vom 26. Januar 199498
+und der Pflanzenschutzmittel-Verordnung vom 23. Juni 199999 erhoben werden;
 95
 96
 97
 98
+99
 
 SR 813.0
 Fassung gemäss Ziff. II 1 der V vom 29. Jan. 1997, in Kraft seit 1. März 1997
@@ -1924,24 +1964,25 @@ SR 916.161
 27
 
 814.013
-
 c.
 
 Schutz des ökologischen Gleichgewichts
 
 Angaben über Fremd- und Inhaltsstoffe von Lebensmitteln und über Stoffe
 in Gebrauchsgegenständen, die von den Bundesämtern für Gesundheitswesen und Veterinärwesen aufgrund der Lebensmittelverordnung vom 26. Mai
-193699 oder der Eidgenössischen Fleischschauverordnung vom 1. Oktober
-1957100 erhoben werden.
+1936100 oder der Eidgenössischen Fleischschauverordnung vom 1. Oktober
+1957101 erhoben werden.
 
 4 Das Bundesamt gibt den für den Vollzug dieser Verordnung zuständigen Bundes-
 
 stellen und kantonalen Behörden auf Anfrage die Angaben weiter, die für die Erfüllung ihrer Vollzugsaufgaben im Rahmen dieser Verordnung nötig sind.
 5 Das Bundesamt gibt den in Absatz 3 genannten Bundesstellen auf Verlangen die
+
 von ihm aufgrund dieser Verordnung erhobenen Angaben über Stoffe Erzeugnisse
 und Gegenstände weiter, wenn dies für die Erfüllung der Vollzugsaufgaben dieser
 Bundesstellen nötig ist.
 6 Das Bundesamt kann in Einzelfällen anderen Bundesstellen Angaben über Stoffe,
+
 Erzeugnisse und Gegenstände weitergeben, wenn es annimmt, dass diese Stellen sie
 noch nicht kennen, jedoch für die Erfüllung ihrer Vollzugsaufgaben benötigen.
 7 Das Bundesamt darf Angaben, die Rückschlüsse auf Personen erlauben, nach Ab-
@@ -1956,6 +1997,7 @@ und Gegenstände
 
 Verordnung bei ihr angemeldeten beziehungsweise von ihr bewilligten Stoffe, Erzeugnisse und Gegenstände.
 2 Das Verzeichnis darf keine vertraulichen Angaben enthalten. Es kann ganz oder in
+
 Auszügen veröffentlicht und von jedermann eingesehen werden.
 
 6. Abschnitt: Fachkommission für Umwelttoxikologie
@@ -1965,16 +2007,16 @@ Art. 66
 verständige aus eidgenössischen und kantonalen Stellen, der Wissenschaft und der
 interessierten Kreise angehören.
 
-99
+100
 
-[BS 4 469; AS 1948 555, 1951 135, 1952 889, 1954 1354, 1957 919 Art. 120 Abs. 2
-971, 1960 305, 1963 1149, 1964 925, 1965 411, 1966 509, 1967 1523, 1969 237,
+[BS 4 469; AS 1948 555, 1951 135, 1952 889, 1954 1354, 1957 919 Art. 120 Abs. 2 971,
+1960 305, 1963 1149, 1964 925, 1965 411, 1966 509, 1967 1523, 1969 237,
 1971 158, 1972 135 442 Art. 91 1772, 1973 962 Ziff. II, 1975 653 662, 1976 1718, 1978
 1585, 1979 1760, 1980 1155 1514, 1981 1364 2004, 1982 1966, 1984 427, 1985 633,
 1986 418 1924 Ziff. II 1, 1987 530 Art. 14 1727, 1988 800 Art. 89 Ziff. 2 1345,
-1989 2365, 1991 370 Anhang Ziff. 7 1981 Ziff. II 2, 1996 838 Art. 37. AS 1995 1491
-Art. 439 Bst. a]. Siehe heute die Lebensmittelverordnung vom 1. März 1995 (SR 817.02).
-100 [AS 1957 919, 1964 63, 1970 160, 1985 43, 1987 820 Ziff. II 2, 1988 800 Art. 89 Ziff. 3,
+1989 2365, 1991 370 Anhang Ziff. 7 1981 Ziff. II 2, 1996 838 Art. 37. AS 1995 1491 Art.
+439 Bst. a]. Siehe heute die Lebensmittelverordnung vom 1. März 1995 (SR 817.02).
+101 [AS 1957 919, 1964 63, 1970 160, 1985 43, 1987 820 Ziff. II 2, 1988 800 Art. 89 Ziff. 3,
 1989 1442, 1991 370 Anhang Ziff. 8, 1993 920 Art. 29 Ziff. 2 3373 Ziff. II 2, 1995 1666
 Anhang 3 Ziff. 1. AS 1997 1121 Ziff. III 1]
 
@@ -2004,14 +2046,16 @@ Art. 68
 
 Rechtspflege
 
-1 Das Beschwerdeverfahren gegen Verfügungen von Bundesstellen, die sich auf die-
+1 Das
 
-se Verordnung stützen, richtet sich nach dem Verwaltungsverfahrensgesetz101 und
-dem Bundesrechtspflegegesetz102.
+Beschwerdeverfahren gegen Verfügungen von Bundesstellen, die sich auf
+diese Verordnung stützen, richtet sich nach dem Verwaltungsverfahrensgesetz102 und
+dem Bundesrechtspflegegesetz vom 16. Dez. 1934103.
+
 2 Gegen Verfügungen der Eidgenössischen Zollverwaltung nach Artikel 53 Absatz 1
 
 kann Beschwerde an das Eidgenössische Departement für Umwelt, Verkehr, Energie
-und Kommunikation erhoben werden.103
+und Kommunikation erhoben werden.104
 
 7. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
@@ -2019,21 +2063,21 @@ Art. 69
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 13. Juni 1977104 über Wasch-, Spül- und Reinigungsmittel
+Die Verordnung vom 13. Juni 1977105 über Wasch-, Spül- und Reinigungsmittel
 (Waschmittelverordnung) wird aufgehoben.
 Art. 70
 
 Änderung bisherigen Rechts
 
-1. Die Giftverordnung vom 19. September 1983105 wird wie folgt geändert:
+1. Die Giftverordnung vom 19. September 1983106 wird wie folgt geändert:
 Art. 11 Abs. 2
 ...
 
-101
 102
 103
 104
 105
+106
 
 SR 172.021
 SR 173.110
@@ -2059,10 +2103,10 @@ Art. 75a
 ...
 Art. 76 Abs. 1 Bst. d
 ...
-2. Die Hilfsstoffverordnung106 wird wie folgt geändert:
+2. Die Hilfsstoffverordnung107 wird wie folgt geändert:
 Art. 4 Bst. e
 ...
-3. Der Bundesratsbeschluss vom 16. Oktober 1956107 betreffend den forstlichen
+3. Der Bundesratsbeschluss vom 16. Oktober 1956108 betreffend den forstlichen
 Pflanzenschutz wird wie folgt geändert:
 Titel
 ...
@@ -2070,11 +2114,11 @@ Ingress
 ...
 Art. 4a
 ...
-106
+107
 
 [AS 1955 147, 1968 1485 Ziff. II Abs. 2 Ziff. 13, 1972 871, 1985 466, 1992 1749
 Ziff. II 3. AS 1994 685]
-107 [AS 1956 1220, 1959 1626, 1977 2325 Ziff. I 19, 1987 2529, 1989 1124 Art. 2 Ziff. 2,
+108 [AS 1956 1220, 1959 1626, 1977 2325 Ziff. I 19, 1987 2529, 1989 1124 Art. 2 Ziff. 2,
 1992 1749 Ziff. II 4 2538 Art. 67 Bst. d. AS 1993 104 Art. 42 Bst. a]
 
 30
@@ -2099,18 +2143,20 @@ fe enthalten, noch bis zum 31. Dezember 1987 ohne Selbstkontrolle abgeben.
 2 Er darf alte Stoffe sowie Erzeugnisse und Gegenstände, die nur alte Stoffe enthal-
 
 ten, noch bis zum 31. Dezember 1989 ohne Selbstkontrolle abgeben.
-Art. 72108
+Art. 72109
 
 Anmeldung von Klärschlamm
 
 Der Hersteller muss die Abgabe von Klärschlamm, der nach Anhang 4.5 Ziffer 52
-Absatz 1 oder 53 Absatz 1 noch verwendet werden darf, gemäss Artikel 21 anmelden, wenn er für Verwendungen abgegeben werden soll, die nicht in den Geltungsbereich der DüV109 fallen.
+Absatz 1 oder 53 Absatz 1 noch verwendet werden darf, gemäss Artikel 21 anmelden, wenn er für Verwendungen abgegeben werden soll, die nicht in den Geltungsbereich der DüV110 fallen.
 Art. 73
 
 Zulassungsbewilligung von Holzschutz- und
-Pflanzenschutzmitteln110
+Pflanzenschutzmitteln111
 
-1 Hersteller und nach Artikel 44 bewilligungspflichtige Händler dürfen Pflanzenschutzmittel und Holzschutzmittel, die nach der Hilfsstoffverordnung111 bewilligt
+1 Hersteller und nach Artikel 44 bewilligungspflichtige Händler dürfen Pflanzen-
+
+schutzmittel und Holzschutzmittel, die nach der Hilfsstoffverordnung112 bewilligt
 sind, für die bewilligten Verwendungen weiterhin abgeben, sofern die Mittel die Bestimmungen des Anhangs 3 und des Anhangs 4.3 beziehungsweise 4.4 erfüllen. Erfüllt ein Mittel diese Bestimmungen nicht, so entzieht die Bewilligungsbehörde die
 Zulassungsbewilligung; sie gewährt eine angemessene Übergangsfrist.
 2 Vor dem Inkrafttreten dieser Verordnung bereits abgegebene Pflanzenschutzmittel
@@ -2118,13 +2164,13 @@ Zulassungsbewilligung; sie gewährt eine angemessene Übergangsfrist.
 für nichtlandwirtschaftliche Verwendungen und Holzschutzmittel dürfen noch bis
 zum 31. August 1988 ohne Zulassungsbewilligung abgegeben werden; diese Übergangsfrist gilt nicht für Beschichtungs- und Anstrichmaterial für Ställe, Milchkammern und Futterlager.
 
-108
+109
 
 Fassung gemäss Ziff. I der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS 2003
 940).
-109 SR 916.171
-110 Fassung gemäss Ziff. I der V vom 11. Mai 1988, in Kraft seit 1. Juli 1988 (AS 1988 911).
-111 [AS 1955 147, 1968 1485 Ziff. II Abs. 2 Ziff. 13, 1972 871, 1985 466, 1992 1749
+110 SR 916.171
+111 Fassung gemäss Ziff. I der V vom 11. Mai 1988, in Kraft seit 1. Juli 1988 (AS 1988 911).
+112 [AS 1955 147, 1968 1485 Ziff. II Abs. 2 Ziff. 13, 1972 871, 1985 466, 1992 1749
 Ziff. II 3. AS 1994 685]
 
 31
@@ -2134,13 +2180,18 @@ Ziff. II 3. AS 1994 685]
 Schutz des ökologischen Gleichgewichts
 
 3 Wer seine Pflanzenschutzmittel auch nach dem 31. August 1988 abgeben will,
+
 muss bis zum 31. August 1987 einen Bewilligungsantrag einreichen; wer Holzschutzmittel auch nach dem 31. August 1988 abgeben will, muss diesen bis zum
 28. Februar 1987 einreichen.
-4 Die Bewilligungsbehörde erteilt eine befristete Zulassungsbewilligung. Sie bestimmt die Geltungsdauer und die zusätzlich nötigen Prüfungen.
-5 Läuft die befristete Zulassungsbewilligung ab oder wird sie aufgrund der Prüfungsergebnisse widerrufen, so darf das Pflanzenschutzmittel beziehungsweise Holzschutzmittel noch bis Ende des Kalenderjahres, das dem Erlass der Verfügung folgt,
-abgegeben werden.
+4 Die
 
-Art. 73a112
+Bewilligungsbehörde erteilt eine befristete Zulassungsbewilligung. Sie bestimmt die Geltungsdauer und die zusätzlich nötigen Prüfungen.
+
+5 Läuft die befristete Zulassungsbewilligung ab oder wird sie aufgrund der Prüfungs-
+
+ergebnisse widerrufen, so darf das Pflanzenschutzmittel beziehungsweise Holzschutzmittel noch bis Ende des Kalenderjahres, das dem Erlass der Verfügung folgt,
+abgegeben werden.
+Art. 73a113
 
 Zulassungsbewilligung für Antifoulings
 
@@ -2155,7 +2206,7 @@ erteilt sie dem Antragsteller eine provisorische Zulassungsbewilligung.
 
 willigungsantrag abgelehnt wurde, dürfen noch bis zum 30. Juni 1989 an Händler
 und bis zum 30. Juni 1990 an Endverbraucher abgegeben werden.
-Art. 74113
+Art. 74114
 
 Sicherheitsdatenblatt, Verpackung und Werbung
 
@@ -2172,16 +2223,16 @@ kette den Vorschriften des bisherigen Rechts entspricht, noch bis zum 30. Novemb
 3 Der Hersteller oder Händler darf für Stoffe noch bis zum 30. November 1999 wer-
 
 ben, ohne den Vorschriften von Artikel 39 Absatz 2 zu genügen.
-Art. 74a114
+Art. 74a115
 
 Gute Laborpraxis
 
 Der Nachweis nach Artikel 31 Absatz 2 muss nicht erbracht werden für die Ergebnisse von Prüfungen, welche vor Inkrafttreten der noch zu erlassenden Verordnung
 des EDI über die Gute Laborpraxis (Art. 32 Abs. 3) begonnen worden sind.
 
-112
 113
 114
+115
 
 32
 
@@ -2193,17 +2244,17 @@ Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
 Stoffverordnung
 
-Art. 75115
+Art. 75116
 
 Fachbewilligung
 
 1 Die in Artikel 45 Absatz 1 Buchstaben a und b aufgeführten Tätigkeiten dürfen
 
-noch bis zum 31. August 1991 ohne Fachbewilligung ausgeübt werden.116
+noch bis zum 31. August 1991 ohne Fachbewilligung ausgeübt werden.117
 2 Die in Artikel 45 Absatz 1 Buchstabe c aufgeführten Tätigkeiten dürfen noch bis
 
 zum 31. Dezember 1992 ohne Fachbewilligung ausgeübt werden.
-Art. 75a117
+Art. 75a118
 
 Arzneimittel
 
@@ -2215,13 +2266,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 1986 in Kraft.
 
-115
+116
 
 Fassung gemäss Ziff. I der V vom 14. Aug. 1991, in Kraft seit 1. Okt. 1991
 (AS 1991 1981).
-116 Siehe jedoch Art. 13 Abs. 2 der V des EDI vom 16. April 1993 (SR 814.013.552) und
-Art. 14 Abs. 2 der V des EDI vom 16. April 1993 (SR 814.013.553).
-117 Eingefügt durch Ziff. II 6 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+117 Siehe jedoch Art. 13 Abs. 2 der V des EDI vom 16. April 1993 (SR 814.013.552) und Art.
+14 Abs. 2 der V des EDI vom 16. April 1993 (SR 814.013.553).
+118 Eingefügt durch Ziff. II 6 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3294).
 
 33
@@ -2231,7 +2282,7 @@ Art. 14 Abs. 2 der V des EDI vom 16. April 1993 (SR 814.013.553).
 Schutz des ökologischen Gleichgewichts
 
 Anhänge
-1118
+1119
 
 Piktogramme, Aufschriften und Einstufungskriterien
 
@@ -2241,11 +2292,11 @@ Piktogramme, Aufschriften und Einstufungskriterien
 Obligatorische Einstufung und Kennzeichnung sowie Sicherheitsratschläge
 Freiwillige Kennzeichnung
 
-2119
+2120
 
 Mindestangaben für die Anmeldung neuer Stoffe
 
-2a120
+2a121
 
 Weitere Anforderungen an die Selbstkontrolle bei Tierarzneimitteln
 
@@ -2255,9 +2306,9 @@ Weitere Bestimmungen für bestimmte Stoffe
 
 3.1
 3.2
-3.3121
-3.4122
-3.5123
+3.3122
+3.4123
+3.5124
 
 Halogenierte organische Verbindungen
 Quecksilber
@@ -2273,22 +2324,22 @@ Weitere Bestimmungen für Gruppen von Erzeugnissen und Gegenständen
 4.2
 4.3
 4.4
-4.5124
+4.5125
 4.6
 4.7
 4.8
 4.9
-4.10126
+4.10127
 4.11
 4.12
-4.13127
-4.14128
+4.13128
+4.14129
 
 Textilwaschmittel
 Reinigungsmittel
 Pflanzenschutzmittel
 Holzschutzmittel
-Dünger und diesen gleichgestellte Erzeugnisse125
+Dünger und diesen gleichgestellte Erzeugnisse126
 Auftaumittel
 Brennstoffzusätze
 Kondensatoren und Transformatoren
@@ -2299,7 +2350,6 @@ Gegen Korrosion behandelte Gegenstände
 Antifoulings (Unterwasseranstriche)
 Lösungsmittel
 
-118
 119
 120
 121
@@ -2310,6 +2360,7 @@ Lösungsmittel
 126
 127
 128
+129
 
 34
 
@@ -2332,16 +2383,16 @@ Stoffverordnung
 
 814.013
 
-4.15129 Kältemittel
-4.16130 Löschmittel
-4.17131 Bleihaltige Flaschenkapseln
+4.15130 Kältemittel
+4.16131 Löschmittel
+4.17132 Bleihaltige Flaschenkapseln
 5
 
 Gebühren für Dienstleistungen und Verfügungen des Bundesamtes
 
-129
 130
 131
+132
 
 Eingefügt durch Ziff. I der V vom 14. Aug. 1991, in Kraft seit 1. Okt. 1991 (AS 1991 1981).
 Eingefügt durch Ziff. I der V vom 14. Aug. 1991, in Kraft seit 1. Okt. 1991 (AS 1991 1981).
@@ -2353,7 +2404,7 @@ Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 1132
+Anhang 1133
 
 Piktogramme, Aufschriften und Einstufungskriterien
 
@@ -2382,15 +2433,15 @@ umweltgefährlicher Stoffe
 
 Die Einstufung und die Kennzeichnung mit Gefahrensätzen (R-Sätzen) richten sich
 nach den Kriterien gemäss Anhang VI Ziffer 5 in Verbindung mit Anhang III der
-Richtlinie 67/548/EWG vom 27. Juni 1967133 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, in der Fassung der Richtlinie 92/32/EWG des Rates vom 30. April
-1992134 zur siebten Änderung der Richtlinie 67/548/EWG zur Angleichung der
-132
+Richtlinie 67/548/EWG vom 27. Juni 1967134 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, in der Fassung der Richtlinie 92/32/EWG des Rates vom 30. April
+1992135 zur siebten Änderung der Richtlinie 67/548/EWG zur Angleichung der
 133
+134
 
 Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 ABl. Nr. L 196 vom 16. August 1967, S. 1ff. Der Text dieser Richtlinie kann beim BBL,
 Vertrieb Publikationen, 3003 Bern, gegen Verrechnung bezogen werden.
-134 ABl. Nr. L 154 vom 5.6.1992, S. 1, geändert durch die Richtlinien:
+135 ABl. Nr. L 154 vom 5.6.1992, S. 1, geändert durch die Richtlinien:
 – 92/37/EWG (ABl. Nr. L 154 vom 5.6.1992, S. 30);
 – 92/69/EWG (ABl. Nr. L 383 vom 29.12.1992, S. 113);
 – 93/21/EWG (ABl. Nr. L 110 vom 4.5.1993, S. 20);
@@ -2429,18 +2480,17 @@ Sicherheitsratschläge
 1 Sind Stoffe umweltgefährlich, müssen sie allenfalls mit einem oder mehreren der
 
 Sicherheitsratschläge S35, S56, S57, S59, S60, S61 nach Anhang IV der Richtlinie
-67/548/EWG vom 27. Juni 1967135 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe,
-in der Fassung der Richtlinie 92/32/EWG des Rates vom 30. April 1992136 zur siebten Änderung der Richtlinie 67/548/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe gekennzeichnet werden.
+67/548/EWG vom 27. Juni 1967136 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe,
+in der Fassung der Richtlinie 92/32/EWG des Rates vom 30. April 1992137 zur siebten Änderung der Richtlinie 67/548/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe gekennzeichnet werden.
 2 Die Kriterien zur Vergabe der Sicherheitsratschläge richten sich nach Anhang VI
 
 Ziffer 6 der in Absatz 1 erwähnten Richtlinie.
 
-135
 136
 
 ABl. Nr. L 196 vom 16. August 1967, S. 1 ff. Der Text dieser Richtlinie kann beim BBL,
 Vertrieb Publikationen, 3003 Bern, gegen Verrechnung bezogen werden.
-ABl. Nr. L 154 vom 5.6.1992, S. 1, geändert durch die Richtlinien:
+137 ABl. Nr. L 154 vom 5.6.1992, S. 1, geändert durch die Richtlinien:
 – 92/37/EWG (ABl. Nr. L 154 vom 5.6.1992, S. 30);
 – 92/69/EWG (ABl. Nr. L 383 vom 29.12.1992, S. 113);
 – 93/21/EWG (ABl. Nr. L 110 vom 4.5.1993, S. 20);
@@ -2477,8 +2527,8 @@ Bienengift
 Nicht in aufgehende oder offene Blüten
 spritzen
 Blattlausbefallene Pflanzen nicht behandeln
-Vorsicht, wenn benachbarte Kulturen
-in Blüte stehen oder mit blühenden Unkräutern durchsetzt sind
+Vorsicht, wenn benachbarte Kulturen in
+Blüte stehen oder mit blühenden Unkräutern durchsetzt sind
 Nur bei Windstille verwenden
 
 11
@@ -2489,9 +2539,10 @@ S2 und S3) von Quell- und Grundwasserfassungen verboten
 12
 
 Nicht auf Brache oder Teilbrache austragen
-Nicht in Karstgebiet oder auf durchlässigen Böden verwenden
+
 Grundwassergefährdung
 
+Nicht in Karstgebiet oder auf durchlässigen Böden verwenden
 Nicht im Gleisunterhalt verwenden
 Lagerung in der Schutzzone S (S1, S2
 und S3) von Quell- und Grundwasserfassungen verboten
@@ -2516,23 +2567,23 @@ Beispiele von Aufschriften
 Stoffverordnung
 
 814.013
-
 Als Sonderabfall der Firma ....... übergeben
 
 22
 
 Als Sonderabfall der Verkaufsstelle zurückgeben
-Als Sonderabfall der Giftsammelstelle
-zurückgeben
 Sonderabfälle
 
+Als Sonderabfall der Giftsammelstelle
+zurückgeben
 Als Sonderabfall der Altölsammelstelle
 übergeben
 Bemerkung: Aus der Aufschrift muss
 die empfohlene Beseitigung ersichtlich
 sein
 Reste nicht in den Ausguss oder das
-WC leeren, sondern der Kehrichtabfuhr übergeben
+WC leeren, sondern der Kehrichtabfuhr
+übergeben
 
 23
 
@@ -2552,7 +2603,7 @@ sein
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2137
+Anhang 2138
 
 Mindestangaben für die Anmeldung neuer Stoffe
 
@@ -2586,7 +2637,7 @@ Zusammensetzung
 – Art und Prozentanteil allfälliger Stabilisatoren, Inhibitoren oder anderer
 Zusätze
 
-137
+138
 
 40
 
@@ -2628,14 +2679,14 @@ Physikalisch-chemische Eigenschaften
 – Oberflächenspannung
 Ökologie
 – Abbaubarkeit in Wasser
-– Fischtoxizität138
+– Fischtoxizität139
 – Daphnien: Schwimmfähigkeit und Vermehrung
 Mutagenität
 – Bakterieller Test mit und ohne Stoffwechselaktivierung
-– Nichtbakterieller Test139
+– Nichtbakterieller Test140
 
-138
 139
+140
 
 Die Bestimmungen der Tierschutzgesetzgebung sind zu beachten.
 Die Bestimmungen der Tierschutzgesetzgebung sind zu beachten.
@@ -2646,11 +2697,11 @@ Die Bestimmungen der Tierschutzgesetzgebung sind zu beachten.
 
 Schutz des ökologischen Gleichgewichts
 
-Säugertoxizität140 141
+Säugertoxizität141 142
 Bekannte mittelbare langfristige Wirkungen auf den Menschen
 
-140
 141
+142
 
 42
 
@@ -2676,7 +2727,7 @@ einzureichen.
 
 Stoffverordnung
 
-Anhang 2a142
+Anhang 2a143
 (Art. 16 Abs. 2bis)
 
 Weitere Anforderungen an die Selbstkontrolle
@@ -2702,13 +2753,13 @@ Mittels für die Umwelt ergeben können, und die Feststellung gegebenenfalls erf
 Anforderungen an die Ökotoxizitätsprüfung
 
 Die Ökotoxizitätsprüfung richtet sich nach Teil 3 des Anhangs der Richtlinie
-81/852/EWG143 des Rates vom 28. September 1981 über die analytischen, toxikologisch-pharmakologischen und tierärztlichen oder klinischen Vorschriften und Nachweise über Versuche mit Tierarzneimitteln.
+81/852/EWG144 des Rates vom 28. September 1981 über die analytischen, toxikologisch-pharmakologischen und tierärztlichen oder klinischen Vorschriften und Nachweise über Versuche mit Tierarzneimitteln.
 
-142
+143
 
 Eingefügt durch Ziff. II 6 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3294).
-143 ABl. Nr. L 317 vom 6.11.1981, S. 16, geändert durch die Richtlinien:
+144 ABl. Nr. L 317 vom 6.11.1981, S. 16, geändert durch die Richtlinien:
 –
 87/20/EWG (ABl. Nr. L 15 vom 17.1.1987, S. 34);
 –
@@ -2730,7 +2781,7 @@ Anhang 3
 
 Weitere Bestimmungen für bestimmte Stoffe
 
-Anhang 3.1144
+Anhang 3.1145
 (Art. 9, 11, 35 und 61)
 
 Halogenierte organische Verbindungen
@@ -2761,7 +2812,7 @@ Ausnahmen
 
 Das Verbot gilt nicht für:
 
-144
+145
 
 44
 
@@ -2777,11 +2828,6 @@ c.
 
 ...
 
-d.
-
-das Einführen von Abfällen mit halogenierten organischen Verbindungen zur
-Entsorgung durch eine Unternehmung, die über eine Bewilligung nach Artikel 32 Absatz 2 Buchstabe b des Umweltschutzgesetzes verfügt.
-
 Bereinigt gemäss Ziff. I der V vom 29. Nov. 1995 (AS 1995 5505) und Anhang 5 Ziff. 3
 der Gewässerschutzverordnung vom 28. Okt. 1998, in Kraft seit 1. Jan. 1999
 (SR 814.201).
@@ -2790,7 +2836,12 @@ der Gewässerschutzverordnung vom 28. Okt. 1998, in Kraft seit 1. Jan. 1999
 
 Stoffverordnung
 
+d.
+
 3
+
+das Einführen von Abfällen mit halogenierten organischen Verbindungen zur
+Entsorgung durch eine Unternehmung, die über eine Bewilligung nach Artikel 32 Absatz 2 Buchstabe b des Umweltschutzgesetzes verfügt.
 
 Liste der verbotenen halogenierten organischen
 Verbindungen
@@ -2842,14 +2893,19 @@ DDT und ähnliche Verbindungen
 f.
 
 Trichlorphenoxyfettsäuren und Derivate
-– 2,4,5-Trichlorphenoxyessigsäure und ihre Salze sowie 2,4,5-Trichlorphenoxyacetylverbindungen;
-– 2-(2,4,5-Trichlorphenoxy)-propionsäure und ihre Salze sowie 2-(2,4,5Trichlorphenoxy)-propionylverbindungen.
+
 45
 
 814.013
 
 Schutz des ökologischen Gleichgewichts
 
+–
+
+2,4,5-Trichlorphenoxyessigsäure und ihre Salze sowie 2,4,5-Trichlorphenoxyacetylverbindungen;
+2-(2,4,5-Trichlorphenoxy)-propionsäure und ihre Salze sowie 2-(2,4,5Trichlorphenoxy)-propionylverbindungen.
+
+–
 g.
 
 Polychlorierte Phenole und Derivate
@@ -2912,6 +2968,9 @@ bis zum 31. August 1988 verwendet werden.
 3 Polychlorierte Phenole und Derivate (Ziff. 3 Bst. g) sowie Erzeugnisse mit solchen
 
 Stoffen, dürfen noch:
+
+46
+
 a.
 
 bis zum 31. August 1988 hergestellt, abgegeben oder eingeführt werden, und
@@ -2919,6 +2978,10 @@ bis zum 31. August 1988 hergestellt, abgegeben oder eingeführt werden, und
 b.
 
 bis zum 31. August 1989 verwendet werden.
+
+Stoffverordnung
+
+814.013
 
 4 Für Stoffe nach den Absätzen 2 und 3, die als Bestandteile von Pflanzenbehand-
 
@@ -2928,13 +2991,13 @@ nach Artikel 73.
 
 31. August 1989 als Handelsware eingeführt werden.
 
-46
+47
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 3.2145
+Anhang 3.2146
 (Art. 9, 11, 35 und 61)
 
 Quecksilber
@@ -2991,23 +3054,23 @@ Antiquitäten.;
 e.
 
 kosmetischen Mitteln, die nach der Verordnung des EDI vom 26. Juni
-1995146 über kosmetische Mittel Quecksilber enthalten dürfen.
+1995147 über kosmetische Mittel Quecksilber enthalten dürfen.
 
 2 Fehlt nach dem Stand der Technik ein Ersatz ohne Quecksilber und wird nicht
 
 mehr Quecksilber eingesetzt, als für die bestimmungsgemässe Verwendung nötig ist,
 
-145
+146
 
 Bereinigt gemäss Ziff. I der V vom 29. Nov. 1995 (AS 1995 5505) und 1. Juli 1998,
 in Kraft seit 1. Okt 1998 (AS 1998 2009).
-146 SR 817.042.1
+147 SR 817.042.1
 
-47
+48
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 so gilt das Verbot nicht für das Abgeben durch Hersteller und das Einführen als
 Handelsware von:
@@ -3091,25 +3154,23 @@ ist.
 
 diesem Anhang verboten ist, dürfen noch bis zum 31. August 1987 abgegeben oder
 eingeführt werden.
-
-48
-
-Stoffverordnung
+49
 
 814.013
-
 2 Elementares
+
+Schutz des ökologischen Gleichgewichts
 
 Quecksilber, Quecksilberverbindungen und quecksilberhaltige Erzeugnisse, deren Verwendung nach diesem Anhang verboten ist, dürfen noch bis
 zum 31. August 1989 verwendet werden.
 
-49
+50
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
-Anhang 3.3147
+Anhang 3.3148
 (Art. 9, 11, 35 und 61)
 
 Asbest
@@ -3171,25 +3232,24 @@ Erzeugnisse und Gegenstände
 
 nannten Daten nicht mehr abgegeben oder als Handelsware eingeführt werden:
 
-147
-
-50
+148
 
 Eingefügt durch Ziff. I der V vom 11. Jan. 1989 (AS 1989 270). Bereinigt gemäss
-Anhang 1 Ziff. 14 der V vom 19. Juni 1995 über die technischen Anforderungen an
-Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Anhang 1 Ziff. 14 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+51
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 Erzeugnis, Gegenstand
+
+Datum
 
 a.
 
 grossformatige ebene Platten und Wellplatten
-
-Datum
 
 1. Januar 1991
 
@@ -3232,25 +3292,23 @@ Anwendungen mit höchsten Ansprüchen
 
 1. Januar 1995
 
-h.
-
 Filter und Filterhilfsmittel für die Herstellung von
 Getränken
 
 1. Januar 1991
-
-i.
 
 Feinst- und Entkeimungsfilter für die Herstellung von
 Getränken und Arzneimittel
 
 1. Januar 1995
 
-k.
-
 Diaphragmen für Elektrolyseprozesse
 
 1. Januar 1995
+
+h.
+i.
+k.
 
 2 Andere asbesthaltige Erzeugnisse oder Gegenstände dürfen ab 1. März 1990 nicht
 
@@ -3274,21 +3332,22 @@ aufgrund besonderer Konstruktionsverhältnisse nur asbesthaltige Ersatzteile
 verwendet werden können.
 
 2 Erzeugnisse und Gegenstände können auch nach den in Ziffer 31 angegebenen
+
 Daten abgegeben und als Handelsware eingeführt werden, sofern die Bestimmungen
-der Richtlinie Nr. 76/769 des Rates vom 27. September 1976148 zur Angleichung der
+der Richtlinie Nr. 76/769 des Rates vom 27. September 1976149 zur Angleichung der
 Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für Beschränkungen des
 
-148
+149
+
+52
 
 ABl. Nr. L 262 vom 27. 9. 1976, S. 201 (bezüglich Asbest die Änderungen 83/478
 [ABl. Nr. L 263 vom 24. 9. 1983, S. 33], 85/610 [ABl. Nr. L 375 vom 31. 12. 1985,
 S. 1] und 91/659 [ABl. Nr. L 363 vom 31. 12. 1991, S. 36])
 
-51
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 Inverkehrbringens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen die Verwendung von Chrysotil für Strassenfahrzeuge erlauben.
 
@@ -3328,6 +3387,7 @@ oder weiss auf
 rotem Grund
 
 2 Wird die Aufschrift direkt auf das Erzeugnis oder den Gegenstand aufgedruckt, so
+
 genügt für Kopf und Feld eine einzige Farbe, die sich deutlich von der Unterlage abhebt. Die Textfelder können auch unter einem einzigen Kopf direkt neben- oder untereinander angebracht werden.
 3 Enthält ein Erzeugnis oder Gegenstand asbesthaltige Bestandteile, so genügt es,
 
@@ -3345,11 +3405,11 @@ Wird ein asbesthaltiges Erzeugnis oder ein asbesthaltiger Gegenstand im Rahmen
 seiner bestimmungsgemässen Verwendung so bearbeitet, dass dabei Feinstaub entstehen kann, so darf es der Hersteller nur abgeben, wenn die Gebrauchsanweisung in
 den drei Amtssprachen enthält:
 
-52
+53
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -3364,7 +3424,7 @@ Empfehlungen über die erforderlichen Schutzmassnahmen.
 Entsorgung
 
 Abfälle mit freien oder sich freisetzenden Asbestfasern dürfen nur an Empfänger abgegeben werden, die eine Bewilligung nach Artikel 17 der Verordnung vom
-12. November 1986149 über den Verkehr mit Sonderabfällen besitzen.
+12. November 1986150 über den Verkehr mit Sonderabfällen besitzen.
 
 5
 
@@ -3374,17 +3434,17 @@ Gebinde und Verpackungen für Asbest, asbesthaltige Erzeugnisse oder Gegenständ
 sowie unverpackte asbesthaltige Erzeugnisse oder Gegenstände, die den Ziffern 33
 und 34 nicht entsprechen, dürfen noch bis zum 28. Februar 1990 vom Hersteller abgegeben werden.
 
-149
+150
+
+54
 
 SR 814.610
 
-53
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
-Anhang 3.4150
+Anhang 3.4151
 (Art. 9, 11, 35 und 61)
 
 Ozonschichtabbauende Stoffe
@@ -3447,27 +3507,27 @@ Bromchlormethan.
 
 a.
 
-150
-
-54
+151
 
 einfache Stoffgemische mit Stoffen nach Absatz 1;
 
 Eingefügt durch Ziff. I der V vom 22. Nov. 1989 (AS 1989 2420). Fassung gemäss
 Ziff. I 2 der V vom 30. April 2003, in Kraft seit 1. Juli 2003 (AS 2003 1345).
 
+55
+
 814.013
-
-Stoffverordnung
-
 b.
+
+Schutz des ökologischen Gleichgewichts
 
 Erzeugnisse mit Stoffen nach Absatz 1, sofern sie sich in Behältern befinden,
 die ausschliesslich dem Transport oder der Lagerung dieser Erzeugnisse dienen.
 
 3 Als regenerierte ozonschichtabbauende Stoffe gelten Stoffe, die durch Verwertung
 
-gebrauchter ozonschichtabbauender Stoffe ohne deren chemische Veränderung hergestellt worden sind.
+gebrauchter ozonschichtabbauender Stoffe ohne deren chemische Veränderung
+hergestellt worden sind.
 4 Als Einfuhr gilt auch die Einlagerung in ein Zolllager.
 5 Als Ausfuhr gilt auch das Verbringen aus einem Zolllager ins Ausland.
 
@@ -3500,15 +3560,18 @@ Die Einfuhr von ozonschichtabbauenden Stoffen ist verboten.
 
 Ausnahme
 
-Für die Verwendungen nach Ziffer 62 dürfen ozonschichtabbauende Stoffe eingeführt werden aus Staaten, die sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls vom 16. September 1987151 über Stoffe, die zu
-einem Abbau der Ozonschicht führen, und seiner Änderungen vom 29. Juni 1990152,
-25. November 1992153, 17. September 1997154 und 3. Dezember 1999155 (Montrealer Protokoll) halten.
+Für die Verwendungen nach Ziffer 62 dürfen ozonschichtabbauende Stoffe eingeführt werden aus Staaten, die sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls vom 16. September 1987152 über Stoffe, die zu
+einem Abbau der Ozonschicht führen, und seiner Änderungen vom 29. Juni 1990153,
+25. November 1992154, 17. September 1997155 und 3. Dezember 1999156 (Montrealer
+Protokoll) halten.
 
-151
 152
 153
 154
 155
+156
+
+56
 
 SR 0.814.021
 SR 0.814.021.1
@@ -3516,14 +3579,12 @@ SR 0.814.021.2
 SR 0.814.021.3
 SR 0.814.021.4
 
-55
-
 814.013
+
+Stoffverordnung
 
 313
 3131
-
-Schutz des ökologischen Gleichgewichts
 
 Generaleinfuhrbewilligung
 Grundsätze
@@ -3551,8 +3612,12 @@ b.
 bei der Einlagerung in ein Zolllager dem Zollamt eine Kopie der Generaleinfuhrbewilligung vorlegen.
 
 6 Auf Verlangen des Bundesamtes muss mit entsprechenden Unterlagen jederzeit
-nachgewiesen werden, dass die Einfuhr zu Recht erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der zollamtlichen Abfertigung.
-7 Das Bundesamt entzieht die Generaleinfuhrbewilligung, wenn deren Bestimmungen durch den Inhaber verletzt werden oder nicht mehr erfüllt sind.
+
+nachgewiesen werden, dass die Einfuhr zu Recht erfolgt ist. Die Nachweispflicht
+erlischt fünf Jahre nach der zollamtlichen Abfertigung.
+7 Das Bundesamt entzieht die Generaleinfuhrbewilligung, wenn deren Bestimmun-
+
+gen durch den Inhaber verletzt werden oder nicht mehr erfüllt sind.
 8 Es informiert die Kantone über die Erteilung und den Entzug von Generaleinfuhr-
 
 bewilligungen.
@@ -3561,13 +3626,14 @@ bewilligungen.
 
 Gesuch
 
-1 Wer eine Generaleinfuhrbewilligung erhalten will, muss beim Bundesamt ein
+1 Wer
+
+eine Generaleinfuhrbewilligung erhalten will, muss beim Bundesamt ein
 Gesuch einreichen.
+
 2 Das Gesuch muss enthalten:
 
-156
-
-56
+157
 
 a.
 
@@ -3582,16 +3648,17 @@ c.
 zu jedem Stoff, der eingeführt werden soll:
 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
 2. die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom
-9. Oktober 1986156,
+9. Oktober 1986157,
 
 SR 632.10
 
+57
+
 814.013
-
-Stoffverordnung
-
 3.
 4.
+
+Schutz des ökologischen Gleichgewichts
 
 die vorgesehene Menge in Kilogramm,
 die Verwendungszwecke.
@@ -3614,8 +3681,7 @@ ozonschichtabbauende Stoffe enthalten;
 
 b.
 
-mit ozonschichtabbauenden Stoffen hergestellt worden sind und in einer
-Anlage zum Montrealer Protokoll aufgeführt sind.
+mit ozonschichtabbauenden Stoffen hergestellt worden sind und in einer Anlage zum Montrealer Protokoll aufgeführt sind.
 
 322
 
@@ -3650,33 +3716,41 @@ Das Verbot von Ziffer 41 Buchstabe a gilt nicht für die Ausfuhr in Staaten, die
 an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls
 halten.
 
-57
+58
 
 814.013
 
+Stoffverordnung
+
 43
 431
-
-Schutz des ökologischen Gleichgewichts
 
 Ausfuhrbewilligung
 Grundsätze
 
 1 Wer ozonschichtabbauende Stoffe ausführen will, braucht eine Bewilligung des
+
 Bundesamtes.
-2 Sie wird als Ausfuhrbewilligung für bestimmte Stoffe erteilt, auf 12 Monate befristet und mit einer Nummer versehen.
-3 Eine Ausfuhrbewilligung berechtigt deren Inhaber zur einmaligen Ausfuhr bestimmter Mengen ozonschichtabbauender Stoffe an einen bestimmten ausländischen
+2 Sie wird als Ausfuhrbewilligung für bestimmte Stoffe erteilt, auf 12 Monate befris-
+
+tet und mit einer Nummer versehen.
+3 Eine
+
+Ausfuhrbewilligung berechtigt deren Inhaber zur einmaligen Ausfuhr bestimmter Mengen ozonschichtabbauender Stoffe an einen bestimmten ausländischen
 Importeur in einem Staat, der sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls hält. Sie ist persönlich und nicht übertragbar.
+
 4 Stoffe, die ausgeführt werden, müssen mit einer Herkunftsbezeichnung versehen
 
 sein.
-5 Die zollmeldepflichtige Person muss die Ausfuhrbewilligung anlässlich der Zoll-
+5 Die zollmeldepflichtige Person muss die Ausfuhrbewilligung anlässlich der Zollab-
 
-abfertigung vorweisen.
+fertigung vorweisen.
 6 Auf Verlangen des Bundesamtes muss mit entsprechenden Unterlagen jederzeit
+
 nachgewiesen werden, dass die Ausfuhr zu Recht erfolgt ist. Die Nachweispflicht
 erlischt fünf Jahre nach der zollamtlichen Abfertigung.
 7 Das Bundesamt entzieht die Ausfuhrbewilligung, wenn deren Bestimmungen nicht
+
 mehr erfüllt sind.
 8 Es informiert die Kantone über die Erteilung und den Entzug von Ausfuhrbewilli-
 
@@ -3686,12 +3760,12 @@ gungen.
 
 Gesuch
 
-1 Wer eine Ausfuhrbewilligung erhalten will, muss beim Bundesamt ein Gesuch einreichen.
+1 Wer eine Ausfuhrbewilligung erhalten will, muss beim Bundesamt ein Gesuch
+
+einreichen.
 2 Das Gesuch muss enthalten:
 
-157
-
-58
+158
 
 a.
 
@@ -3706,15 +3780,17 @@ c.
 zu jedem Stoff, der ausgeführt werden soll:
 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
 2. die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom
-9. Oktober 1986157,
+9. Oktober 1986158,
 3. den Namen und die Adresse des vorherigen Inhabers,
 4. die vorgesehene Menge in Kilogramm.
 
 SR 632.10
 
+59
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 3 Das Bundesamt kann weitere Angaben über Herkunft und Bestimmung der Stoffe
 
@@ -3750,60 +3826,62 @@ Ausnahmen
 
 1 Das Verbot nach Ziffer 61 gilt nicht für die Verwendung ozonschichtabbauender
 
-Stoffe zur Herstellung von Erzeugnissen oder Gegenständen, die nach den Bestimmungen der Anhänge 4.9, 4.11, 4.14, 4.15 und 4.16 eingeführt oder abgegeben werden dürfen.
+Stoffe zur Herstellung von Erzeugnissen oder Gegenständen, die nach den Bestimmungen der Anhänge 4.9, 4.11, 4.14, 4.15 und 4.16 eingeführt oder abgegeben
+werden dürfen.
 2 Fehlt nach dem Stand der Technik ein Ersatz für die ozonschichtabbauenden Stoffe
-oder für die mit ozonschichtabbauenden Stoffen hergestellten Erzeugnisse und Gegenstände, so gilt das Verbot nach Ziffer 61 nicht für die Verwendung ozonschichtabbauender Stoffe:
 
+oder für die mit ozonschichtabbauenden Stoffen hergestellten Erzeugnisse und
+Gegenstände, so gilt das Verbot nach Ziffer 61 nicht für die Verwendung ozonschichtabbauender Stoffe:
 a.
 
 als Zwischenprodukte für die vollständige weitere chemische Umwandlung;
 
 b.
 
-zu den gemäss dem Beschluss X/19158 der Vertragsparteien des Montrealer
+zu den gemäss dem Beschluss X/19159 der Vertragsparteien des Montrealer
 Protokolls erlaubten Forschungs- und Analysezwecken.
 
 3 Das Bundesamt kann auf begründetes Gesuch für weitere Verwendungen befristete
 
 Ausnahmen gestatten, wenn:
-
-158
-
 a.
 
-nach dem Stand der Technik ein Ersatz für die ozonschichtabbauenden
-Stoffe oder für die mit ozonschichtabbauenden Stoffen hergestellten Erzeugnisse und Gegenstände fehlt; und
+159
 
-b.
+60
 
-nicht mehr ozonschichtabbauende Stoffe eingesetzt werden, als für den angestrebten Zweck nötig ist.
+nach dem Stand der Technik ein Ersatz für die ozonschichtabbauenden Stoffe oder für die mit ozonschichtabbauenden Stoffen hergestellten Erzeugnisse
+und Gegenstände fehlt; und
 
 Bezugsquelle: Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern.
 
-59
-
 814.013
+
+Stoffverordnung
+
+b.
 
 7
 
-Schutz des ökologischen Gleichgewichts
+nicht mehr ozonschichtabbauende Stoffe eingesetzt werden, als für den angestrebten Zweck nötig ist.
 
 Übergangsbestimmungen
 
 1 Erzeugnisse und Gegenstände, die mit ozonschichtabbauenden Stoffen hergestellt
+
 worden sind und die in einer Anlage zum Montrealer Protokoll aufgeführt sind
 (Ziff. 321 Bst. b), dürfen noch während eines Jahres nach Inkrafttreten der betreffenden Anlage zum Montrealer Protokoll eingeführt werden.
 2 Importeure und Exporteure müssen dem Bundesamt die Angaben nach Ziffer 5
 
 erstmals für das Jahr 2003 melden.
 
-60
+61
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 3.5159
+Anhang 3.5160
 (Art. 9, 11, 35 und 61)
 
 In der Luft stabile Stoffe
@@ -3839,11 +3917,7 @@ b.
 Erzeugnisse mit Stoffen nach Absatz 1, sofern sie sich in Behältern befinden,
 die ausschliesslich dem Transport oder der Lagerung dieser Erzeugnisse dienen.
 
-4 Für in der
-
-Luft stabile Stoffe, die ozonschichtabbauende Stoffe sind, gilt An-
-
-hang 3.4.
+4 Für in der Luft stabile Stoffe, die ozonschichtabbauende Stoffe sind, gilt Anhang 3.4.
 
 2
 21
@@ -3851,7 +3925,8 @@ hang 3.4.
 Einfuhr
 Verbot
 
-Die Einfuhr von Erzeugnissen und Gegenständen, die in der Luft stabile Stoffe enthalten, ist verboten.
+Die Einfuhr von Erzeugnissen und Gegenständen, die in der Luft stabile Stoffe
+enthalten, ist verboten.
 
 22
 
@@ -3859,7 +3934,9 @@ Ausnahmen
 
 Das Verbot nach Ziffer 21 gilt nicht für die Einfuhr von Erzeugnissen und Gegenständen:
 
-159
+160
+
+62
 
 a.
 
@@ -3873,14 +3950,12 @@ die nach den Bestimmungen der Anhänge 4.9, 4.11, 4.14, 4.15 und 4.16 eingeführ
 Eingefügt gemäss Ziff. I 3 der V vom 30. April 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1345).
 
-61
-
 814.013
+
+Stoffverordnung
 
 3
 31
-
-Schutz des ökologischen Gleichgewichts
 
 Meldepflicht für Importeure und Exporteure
 Grundsatz
@@ -3942,14 +4017,13 @@ zu Forschungs- und Analysezwecken.
 die Verwendung von Schwefelhexafluorid:
 a.
 
-62
-
 zur Herstellung des unter Hochspannung stehenden Teils von Teilchenbeschleunigern, deren Gasräume dauernd überwacht oder hermetisch abgeschlossen sind, namentlich von Röntgenapparaten, Elektronenmikroskopen
 und industriellen Teilchenbeschleunigern zur Kunststoffherstellung;
+63
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -3959,7 +4033,7 @@ c.
 
 zur Herstellung von elektrischen Versorgungsanlagen mit Bemessungsspannungen gemäss Internationaler Elektrotechnischer Kommission (IEC) von
 mehr als 1 kV, deren Gasräume dauernd überwacht oder gemäss IEC-Norm
-60694 in der Fassung 2002-01160 hermetisch abgeschlossen sind;
+60694 in der Fassung 2002-01161 hermetisch abgeschlossen sind;
 
 d.
 
@@ -3989,8 +4063,9 @@ d.
 
 ein funktionsfähiges System die umweltgerechte Entsorgung von Schwefelhexafluorid gewährleistet.
 
-4 Das Bundesamt erlässt für die Vollzugsbehörden Empfehlungen161 zum Stand der
-Technik bei der Verwendung von Schwefelhexafluorid zur Herstellung von elektrischen Versorgungsanlagen nach Absatz 2 Buchstabe c. Vor Erlass der Empfehlungen hört es die betroffenen Kreise an.
+4 Das Bundesamt erlässt für die Vollzugsbehörden Empfehlungen162 zum Stand der
+Technik bei der Verwendung von Schwefelhexafluorid zur Herstellung von elektrischen Versorgungsanlagen nach Absatz 2 Buchstabe c. Vor Erlass der Empfehlungen
+hört es die betroffenen Kreise an.
 5 Es kann auf begründetes Gesuch befristete Ausnahmen gestatten für weitere Ver-
 
 wendungen von in der Luft stabilen Stoffen, wenn:
@@ -4019,17 +4094,17 @@ Grundsatz
 
 oder ausser Betrieb nimmt, muss dies dem Bundesamt melden.
 
-160
 161
+162
+
+64
 
 Bezugsquelle: Schweizerische Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur.
 Bezugsquelle: Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern.
 
-63
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 2 Die Meldung muss folgende Angaben enthalten:
 
@@ -4049,9 +4124,9 @@ d.
 
 bei der Ausserbetriebnahme: den Empfänger des Schwefelhexafluorids.
 
-3 Inhaber von Geräten oder Anlagen nach Absatz 1, die vor Inkrafttreten dieses An-
+3 Inhaber von Geräten oder Anlagen nach Absatz 1, die vor Inkrafttreten dieses
 
-hangs in Betrieb genommen worden sind, müssen die Angaben nach Absatz 2 bis
+Anhangs in Betrieb genommen worden sind, müssen die Angaben nach Absatz 2 bis
 zum 31. März 2004 melden.
 
 432
@@ -4059,11 +4134,13 @@ zum 31. März 2004 melden.
 Ausnahmen
 
 1 Von der Meldepflicht nach Ziffer 431 ausgenommen sind die Mitglieder einer
+
 Branchenvereinbarung im Sinne von Artikel 41a des Umweltschutzgesetzes über
 Schwefelhexafluorid, wenn durch die Branchenvereinbarung die Information des
 Bundesamtes sichergestellt ist.
 2 Von der Meldepflicht nach Ziffer 431 ausgenommen sind zudem die Inhaber von
-Geräten oder Anlagen mit mehr als 1 kg Schwefelhexafluorid in hermetisch abgeschlossenen Drucksystemen nach der IEC-Norm 60694 in der Fassung 2002-01162,
+
+Geräten oder Anlagen mit mehr als 1 kg Schwefelhexafluorid in hermetisch abgeschlossenen Drucksystemen nach der IEC-Norm 60694 in der Fassung 2002-01163,
 wenn ein Mitglied einer Branchenvereinbarung die Meldepflicht übernimmt.
 
 44
@@ -4081,22 +4158,22 @@ auf diesen Stoff hinweisen und dessen Menge angeben.
 Importeure und Exporteure, die nicht nach Ziffer 32 von der Meldepflicht ausgenommen sind, müssen dem Bundesamt die Angaben nach Ziffer 31 erstmals für das
 Jahr 2003 melden.
 
-162
-
-64
+163
 
 Bezugsquelle: Schweizerische Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur.
 
+65
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 4
 
 Weitere Bestimmungen für Gruppen von Erzeugnissen
 und Gegenständen
 
-Anhang 4.1163
+Anhang 4.1164
 (Art. 9, 11, 35 und 61)
 
 Textilwaschmittel
@@ -4144,18 +4221,18 @@ Grundsatz
 Textilwaschmittel dürfen nur gewerbsmässig abgegeben, für den Eigengebrauch hergestellt und als Handelsware eingeführt werden, wenn sie die Anforderungen nach
 den Ziffern 22–24 erfüllen.
 
-163
+164
+
+66
 
 Bereinigt gemäss Ziff. I der V vom 29. Nov. 1995 (AS 1995 5505) und Ziff. I der V vom
 4. Nov. 1998 (AS 1999 39 1362).
 
-65
-
 814.013
 
-22
+Stoffverordnung
 
-Schutz des ökologischen Gleichgewichts
+22
 
 Zusammensetzung
 
@@ -4189,7 +4266,9 @@ f.
 
 Phosphor in Mengen über 0,5 Massenprozent.
 
-2 Das Departement legt fest, welche Abbaubarkeitsanforderungen organische grenzflächenaktive Stoffe erfüllen müssen, damit sie in Textilwaschmitteln enthalten sein
+2 Das Departement legt fest, welche Abbaubarkeitsanforderungen organische grenz-
+
+flächenaktive Stoffe erfüllen müssen, damit sie in Textilwaschmitteln enthalten sein
 dürfen.
 
 23
@@ -4251,13 +4330,13 @@ Seife;
 m. Zeolithe;
 n.
 
-66
-
 Polycarboxylate.
+
+67
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 2 In
 
@@ -4324,13 +4403,13 @@ gegeben, so gilt Absatz 1 nicht.
 
 Textilwaschmittel, die den bisherigen Bestimmungen der Ziffern 23 und 24 entsprechen, dürfen noch bis zum 30. November 1999 abgegeben werden.
 
-67
+68
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
-Anhang 4.2164
+Anhang 4.2165
 (Art. 9, 11, 35 und 61)
 
 Reinigungsmittel
@@ -4338,9 +4417,10 @@ Reinigungsmittel
 
 Begriff
 
-1 Reinigungsmittel sind Erzeugnisse, die zur Reinigung verwendet und mit dem
-Abwasser abgeleitet werden. Dazu gehören insbesondere:
+1 Reinigungsmittel
 
+sind Erzeugnisse, die zur Reinigung verwendet und mit dem
+Abwasser abgeleitet werden. Dazu gehören insbesondere:
 a.
 
 Geschirrspülmittel für Maschinen;
@@ -4406,18 +4486,18 @@ Grundsatz
 Reinigungsmittel dürfen nur gewerbsmässig abgegeben, für den Eigengebrauch hergestellt und als Handelsware eingeführt werden, wenn sie die Anforderungen nach
 den Ziffern 22–24 erfüllen.
 
-164
-
-68
+165
 
 Bereinigt gemäss Ziff. I der V vom 29. Nov. 1995 (AS 1995 5505) und Ziff. I der V vom
 4. Nov. 1998 (AS 1999 39 1362).
 
+69
+
 814.013
 
-Stoffverordnung
-
 22
+
+Schutz des ökologischen Gleichgewichts
 
 Zusammensetzung
 
@@ -4508,6 +4588,9 @@ l.
 Zeolithe;
 
 m. aromatische Kohlenwasserstoffe;
+
+70
+
 n.
 
 aliphatische Kohlenwasserstoffe;
@@ -4516,11 +4599,9 @@ o.
 
 Polycarboxylate;
 
-69
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 p.
 
@@ -4579,13 +4660,13 @@ der Gebrauchsanweisung die Dosierung so angegeben werden, dass bei ihrer Einhalt
 Reinigungsmittel, die den bisherigen Bestimmungen der Ziffer 23 entsprechen,
 dürfen noch bis zum 30. November 1999 abgegeben werden.
 
-70
+71
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 4.3165
+Anhang 4.3166
 (Art. 9, 11, 35 und 61)
 
 Pflanzenschutzmittel
@@ -4625,8 +4706,9 @@ Vorratsschutzmittel gelten nicht als Pflanzenschutzmittel.
 
 Abgabe und Einfuhr
 
-1 Pflanzenschutzmittel dürfen, ausgenommen zu Forschungszwecken, nicht abgegeben werden, wenn sie:
+1 Pflanzenschutzmittel dürfen, ausgenommen zu Forschungszwecken, nicht abgege-
 
+ben werden, wenn sie:
 a.
 
 Wirkstoffe mit unterschiedlichen Wirkungsbereichen wie Insektizide, Fungizide oder Herbizide enthalten;
@@ -4651,36 +4733,41 @@ im Wald an geschlagenem Holz.
 Vorschriften für die Abgabe entsprechen. Ausgenommen sind:
 a.
 
-165
+166
+
+72
 
 Pflanzenschutzmittel, die nach der Einfuhr so verändert oder so verpackt
 werden, dass sie den Vorschriften für die Abgabe oder für die Ausfuhr entsprechen;
 Fassung gemäss Anhang 2 Ziff. 3 der Pflanzenschutzmittel-V vom 23. Juni 1999,
 in Kraft seit 1. Aug. 1999 (SR 916.161).
 
-71
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 b.
 
-landwirtschaftliche Pflanzenschutzmittel, die in der vom BLW jeweils gültigen Liste nach Artikel 160 Absatz 7 des Landwirtschaftsgesetzes166 und zugleich in der vom Bundesamt für Gesundheit gültigen Liste nach Artikel 3a
-Absatz 1 des Giftgesetzes vom 21. März 1969167 aufgeführt sind;
+landwirtschaftliche Pflanzenschutzmittel, die in der vom BLW jeweils gültigen Liste nach Artikel 160 Absatz 7 des Landwirtschaftsgesetzes167 und
+zugleich in der vom Bundesamt für Gesundheit gültigen Liste nach Artikel
+3a Absatz 1 des Giftgesetzes vom 21. März 1969168 aufgeführt sind;
 
 c.
 
-landwirtschaftliche Pflanzenschutzmittel, die nach Artikel 22 Absatz 1 Buchstabe b der Pflanzenschutzmittel-Verordnung vom 23. Juni 1999168 zugelassen sind.
+landwirtschaftliche Pflanzenschutzmittel, die nach Artikel 22 Absatz 1 Buchstabe b der Pflanzenschutzmittel-Verordnung vom 23. Juni 1999169 zugelassen sind.
 
 4 Für die Einfuhr und Abgabe der in Absatz 3 Buchstaben b und c aufgeführten
+
 landwirtschaftlichen Pflanzenschutzmittel gilt die Pflanzenschutzmittel-Verordnung.
 5 Pflanzliches Vermehrungsmaterial und das daran haftende Erdmaterial darf als
+
 Handelsware nicht eingeführt werden, wenn es Stoffe enthält, die in der Schweiz
 nicht in einem Pflanzenschutzmittel für die entsprechende Verwendung bewilligt
 oder nicht in den in Absatz 3 Buchstabe b aufgeführten Listen enthalten sind. Die
 Bewilligungsbehörde kann Ausnahmen gestatten.
-6 In den schriftlichen Werbeunterlagen und auf der Etikette oder der Gebrauchsanweisung müssen die zulässigen Verwendungen präzise und abschliessend aufgeführt
+6 In den schriftlichen Werbeunterlagen und auf der Etikette oder der Gebrauchsan-
+
+weisung müssen die zulässigen Verwendungen präzise und abschliessend aufgeführt
 sein.
 
 3
@@ -4691,12 +4778,10 @@ Verwendung und Entsorgung
 
 werden:
 
-166
 167
 168
 169
-
-72
+170
 
 a.
 
@@ -4721,7 +4806,7 @@ entlang von oberirdischen Gewässern;
 
 e.
 
-in der Zone S1 von Grundwasserschutzzonen (Art. 29 Abs. 2 GSchV169);
+in der Zone S1 von Grundwasserschutzzonen (Art. 29 Abs. 2 GSchV170);
 
 f.
 
@@ -4735,9 +4820,11 @@ SR 813.0
 SR 916.161
 SR 814.201
 
+73
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 2 Unkrautvertilgungsmittel
 
@@ -4772,7 +4859,7 @@ im Zuströmbereich Zu ein, wenn dieses in einer Trinkwasserfassung festgestellt 
 Vorbehalten bleiben die Absätze 4 und 5.
 4 Für die Verwendung von Pflanzenschutzmitteln im Wald gilt die Waldverordnung
 
-vom 30. November 1992170.
+vom 30. November 1992171.
 5 Planzenschutzmittel dürfen auf und an Geleiseanlagen in den Zonen S1 und S2 von
 
 Grundwasserschutzzonen nicht verwendet werden. Für die Verwendung von Pflanzenschutzmitteln auf und an Geleiseanlagen ausserhalb der Zonen S1 und S2 von
@@ -4796,32 +4883,36 @@ Sinne von Ziffer 3 Absatz 1 Buchstabe f verfügen.
 teln und Regulatoren für die Pflanzenentwicklung Ziffer 3 Absatz 2 Buchstabe c in
 der Fassung vom 30. November 1992; vorbehalten bleibt Ziffer 3 Absatz 4.
 
-170
+171
+
+74
 
 SR 921.01
 
-73
+Stoffverordnung
 
 814.013
-
-Schutz des ökologischen Gleichgewichts
 
 3 Händler
 
 dürfen Pflanzenschutzmittel, deren Etikette oder Gebrauchsanweisung
 noch nicht an die Anforderungen an die Verwendung in der Zone S2 von Grundwasserschutzzonen (Ziff. 3 Abs. 1 Bst. f) angepasst ist, noch während längstens
-3 Monaten nach Erlass einer entsprechenden Auflage durch die Bewilligungsbehörde abgeben. Diese informiert die Händler in geeigneter Weise über neue Auflagen nach Ziffer 3 Absatz 1 Buchstabe f für bereits zugelassene Pflanzenschutzmittel.
+3 Monaten nach Erlass einer entsprechenden Auflage durch die Bewilligungsbehörde
+abgeben. Diese informiert die Händler in geeigneter Weise über neue Auflagen nach
+Ziffer 3 Absatz 1 Buchstabe f für bereits zugelassene Pflanzenschutzmittel.
+
 4 Pflanzenschutzmittel, deren Etikette oder Gebrauchsanweisung noch nicht an die
+
 Anforderungen an die Verwendung in der Zone S2 von Grundwasserschutzzonen
 (Ziff. 3 Abs. 1 Bst. f) angepasst ist, dürfen in dieser Zone weiterhin verwendet werden.
 
-74
+75
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 4.4171
+Anhang 4.4172
 (Art. 9, 11, 35 und 61)
 
 Holzschutzmittel
@@ -4835,18 +4926,20 @@ verwendet werden und zu diesem Zweck Stoffe gegen holzzerstörende und holzverf�
 2 Nicht dazu gehören Farben, Lacke und Beizen, die Wirkstoffe nur zur Eigenkon-
 
 servierung enthalten.
-3 Mittel zur
+3 Mittel
 
-Behandlung von Bäumen gegen Schädlinge und Krankheiten sowie
+zur Behandlung von Bäumen gegen Schädlinge und Krankheiten sowie
 Mittel, die an geschlagenem Holz im Wald verwendet werden, gelten als Pflanzenschutzmittel (Anhang 4.3).
 
 2
 
 Abgabe und Einfuhr
 
-1 Holzschutzmittel dürfen, ausgenommen zu Forschungszwecken, nur abgegeben
-werden, wenn sie:
+1 Holzschutzmittel
 
+dürfen, ausgenommen zu Forschungszwecken, nur abgegeben
+
+werden, wenn sie:
 a.
 
 weder Arsen noch Arsenverbindungen enthalten;
@@ -4863,15 +4956,17 @@ nach dem Stand der Technik möglich ist, höchstens aber:
 schriften für die Abgabe entsprechen; ausgenommen sind Holzschutzmittel, die für
 die Abgabe oder die Ausfuhr verändert oder neu verpackt werden.
 2bis Holz, das mit Holzschutzmittel behandelt worden ist, das die Anforderungen
-
 nach Absatz 1 Buchstabe b nicht erfüllt, darf nicht abgegeben werden; ausgenommen
 sind Bahnschwellen, die eine Eisenbahnunternehmung einer anderen zur Verwendung für Gleisanlagen abgibt.
-2ter Holz, das mit benzo(a)pyrenhaltigem Holzschutzmittel (insbesondere Teeröl) be-
+2ter Holz,
 
-handelt worden ist, das die Anforderungen nach Absatz 1 Buchstabe b erfüllt, darf
+das mit benzo(a)pyrenhaltigem Holzschutzmittel (insbesondere Teeröl)
+behandelt worden ist, das die Anforderungen nach Absatz 1 Buchstabe b erfüllt, darf
 nur abgegeben werden zur Verwendung für:
 
-171
+172
+
+76
 
 a.
 
@@ -4881,15 +4976,13 @@ b.
 
 Hang- und Lawinenverbauungen ausserhalb von Wohnsiedlungen;
 
-Bereinigt gemäss Anhang 5 Ziff. 3 der Gewässerschutzverordnung vom 28. Okt. 1998
-(SR 814.201) und Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Okt. 2001
+Bereinigt gemäss Anhang 5 Ziff. 3 der Gewässerschutzverordnung vom 28. Okt. 1998 (SR
+814.201) und Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Okt. 2001
 (AS 2001 1758).
-
-75
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 c.
 
@@ -4938,19 +5031,22 @@ nicht mehr verwendet werden, vom Verbraucher zurücknehmen und sachgemäss entso
 Übergangsbestimmung
 
 1 Holz, das mit Holzschutzmittel behandelt worden ist, das die Anforderungen nach
-Ziffer 2 Absatz 1 Buchstabe b nicht erfüllt, darf bis zum 1. Juli 2005 zu den in Ziffer 2 Absatz 2ter genannten Verwendungen abgegeben werden.
-2 Holz, das mit benzo(a)pyrenhaltigem Holzschutzmittel (insbesondere Teeröl) be-
 
-handelt worden ist, das die Anforderungen nach Ziffer 2 Absatz 1 Buchstabe b erfüllt, darf bis zum 1. Januar 2002 zu anderen als in Ziffer 2 Absatz 2ter genannten
+Ziffer 2 Absatz 1 Buchstabe b nicht erfüllt, darf bis zum 1. Juli 2005 zu den in Ziffer 2 Absatz 2ter genannten Verwendungen abgegeben werden.
+2 Holz,
+
+das mit benzo(a)pyrenhaltigem Holzschutzmittel (insbesondere Teeröl)
+behandelt worden ist, das die Anforderungen nach Ziffer 2 Absatz 1 Buchstabe b
+erfüllt, darf bis zum 1. Januar 2002 zu anderen als in Ziffer 2 Absatz 2ter genannten
 Verwendungen abgegeben werden.
 
-76
+77
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 4.5172
+Anhang 4.5173
 (Art. 9, 11, 35 und 61)
 
 Dünger
@@ -4961,7 +5057,9 @@ Begriffe
 1 Dünger sind Stoffe, die der Pflanzenernährung dienen.
 2 Als Dünger im Sinne dieser Verordnung gelten:
 
-172
+173
+
+78
 
 a.
 
@@ -4991,19 +5089,15 @@ werden, und Stoffe wie Cyanamid und Harnstoff;
 
 d.
 
-Organische und organisch-mineralische Dünger: Erzeugnisse, welche
-hauptsächlich aus kohlenstoffhaltigem Material pflanzlichen oder tierischen
-Ursprungs bestehen, und Mischungen solchen Materials mit Erzeugnissen,
-welche ganz oder teilweise mineralischen Ursprungs sind, oder mit Mineraldüngern;
+Organische und organisch-mineralische Dünger: Erzeugnisse, welche hauptsächlich aus kohlenstoffhaltigem Material pflanzlichen oder tierischen Ursprungs bestehen, und Mischungen solchen Materials mit Erzeugnissen, welche ganz oder teilweise mineralischen Ursprungs sind, oder mit
+Mineraldüngern;
 
 Fassung gemäss Ziff. II der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS 2003
 940).
 
-77
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 e.
 
@@ -5046,9 +5140,9 @@ Mittel zur Beeinflussung biologischer Vorgänge im Boden: Erzeugnisse,
 welche die Umwandlungsvorgänge von Nährstoffen und deren Freisetzung
 durch Bodenorganismen verändern.
 
-3 Futterflächen sind Wiesen und Weiden sowie bewachsene Ackerflächen, deren Er-
+3 Futterflächen sind Wiesen und Weiden sowie bewachsene Ackerflächen, deren
 
-trag ganz oder teilweise zu Futterzwecken verwendet wird. Davon ausgenommen
+Ertrag ganz oder teilweise zu Futterzwecken verwendet wird. Davon ausgenommen
 sind Ackerflächen, von denen nur die Körner oder die Kolben geerntet werden.
 
 2
@@ -5061,7 +5155,7 @@ Grundsatz
 
 a.
 
-sie nach der DüV173 zugelassen sind und den entsprechenden Anforderungen
+sie nach der DüV174 zugelassen sind und den entsprechenden Anforderungen
 genügen; dies gilt nicht für Hofdünger, die direkt an Endverbraucher abgegeben werden, sowie für Dünger, die ausschliesslich zur Ausfuhr bestimmt
 sind;
 
@@ -5076,18 +5170,18 @@ die Anforderungen nach den Ziffern 22–24 erfüllt sind.
 
 2 Klärschlamm darf nicht abgegeben werden; vorbehalten bleibt Ziffer 5.
 
-173
-
-78
+174
 
 SR 916.171
 
-814.013
+79
 
-Stoffverordnung
+814.013
 
 22
 221
+
+Schutz des ökologischen Gleichgewichts
 
 Qualitätsanforderungen
 Kompost, Gärgut und Presswasser
@@ -5134,8 +5228,8 @@ Kilogramm Trockensubstanz
 2
 
 Summe der folgenden 16 PAK-Leitverbindungen der EPA (Priority pollutants list):
-Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren, Benzo(a)anthracen, Chrysen, Benzo(b)fluoranthen, Benzo(k)fluoranthen,
-Benzo(a)pyren, Indeno (1,2,3-cd)pyren, Dibenzo(a,h)anthracen und Benzo(ghi)perylen
+Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen, Fluoranthen,
+Pyren, Benzo(a)anthracen, Chrysen, Benzo(b)fluoranthen, Benzo(k)fluoranthen, Benzo(a)pyren, Indeno (1,2,3-cd)pyren, Dibenzo(a,h)anthracen und Benzo(ghi)perylen
 I-TEQ = Internationale Toxizitätsäquivalente
 
 3 Kompost, Gärgut und Presswasser darf kein Klärschlamm beigegeben werden.
@@ -5159,6 +5253,7 @@ Cadmium (Cd) in Phosphordüngern mit einem
 Phosphorgehalt von mehr als 1 Prozent
 Chrom (Cr)
 Vanadium (V)
+80
 
 Phosphor
 
@@ -5166,11 +5261,9 @@ Phosphor
 2000
 4000
 
-79
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 2 Mineraldüngern und Erzeugnissen aus tierischen Abfällen dürfen weder Pflanzen-
 
@@ -5256,14 +5349,14 @@ Mittel zur Beeinflussung biologischer Vorgänge im Boden.
 ben nach Artikel 37 enthalten:
 a.
 
-80
-
 den Hinweis, dass das Erzeugnis bei nicht fachgerechter Verwendung
 die Fruchtbarkeit des Bodens gefährden, den Zustand der Gewässer und der
 
+81
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 Luft beeinträchtigen oder die Qualität der Pflanzen nachteilig beeinflussen
 kann;
@@ -5315,10 +5408,10 @@ Vergärungsanlagen
 Lieferschein
 
 1 Die Inhaber von Kompostierungs- und Vergärungsanlagen, die jährlich mehr als
+
 100 t kompostier- oder vergärbares Material verarbeiten und Kompost, Gärgut oder
 Presswasser abgeben, müssen den Abnehmern bei der Abgabe einen Lieferschein mit
 den folgenden Angaben ausstellen:
-
 a.
 
 die abgegebene Menge;
@@ -5343,18 +5436,18 @@ f.
 
 die erlaubte Verwendungsmenge für durchschnittliche Bedürfnisse.
 
-2 Wird Kompost oder Gärgut in Säcken abgegeben, so sind auf den Säcken das Ge-
+2 Wird Kompost oder Gärgut in Säcken abgegeben, so sind auf den Säcken das
 
-wicht und die Angaben nach Absatz 1 Buchstaben b–f anzubringen. In diesen Fällen
-gilt die Sackaufschrift als Lieferschein.
+Gewicht und die Angaben nach Absatz 1 Buchstaben b–f anzubringen. In diesen
+Fällen gilt die Sackaufschrift als Lieferschein.
 
-81
+82
 
 814.013
 
-242
+Stoffverordnung
 
-Schutz des ökologischen Gleichgewichts
+242
 
 Verzeichnis über die Abnehmer
 
@@ -5380,7 +5473,9 @@ d.
 
 die übrigen Angaben des Lieferscheins.
 
-3 Die Inhaber der Anlagen müssen das Verzeichnis mindestens zehn Jahre aufbewahren. Sie müssen es dem BLW, der kantonalen Behörde und den vom BLW bezeichneten Dritten auf Verlangen zur Verfügung stellen.
+3 Die Inhaber der Anlagen müssen das Verzeichnis mindestens zehn Jahre aufbewah-
+
+ren. Sie müssen es dem BLW, der kantonalen Behörde und den vom BLW bezeichneten Dritten auf Verlangen zur Verfügung stellen.
 
 243
 
@@ -5390,8 +5485,9 @@ Gärgut und Presswasser
 1 Die Inhaber von Anlagen nach Ziffer 241 Absatz 1 dürfen Kompost, Gärgut oder
 
 Presswasser zum Eigengebrauch nur abgeben, wenn die Abnehmer nachweisen, dass
-sie diese Dünger vorschriftsgemäss verwenden können (Bedarfsnachweis). Die Abnehmer müssen den Bedarfsnachweis erst erbringen, wenn sie jährlich mehr als 5 t
-Kompost-, Gärgut- oder Presswasser-Trockensubstanz beziehen.
+sie diese Dünger vorschriftsgemäss verwenden können (Bedarfsnachweis). Die
+Abnehmer müssen den Bedarfsnachweis erst erbringen, wenn sie jährlich mehr als
+5 t Kompost-, Gärgut- oder Presswasser-Trockensubstanz beziehen.
 2 Die Inhaber von Anlagen nach Ziffer 241 Absatz 1 dürfen Kompost, Gärgut oder
 
 Presswasser an Abnehmer, die ihn nicht auf dem eigenen oder gepachteten Land
@@ -5406,6 +5502,7 @@ Untersuchungen
 des BLW die notwendigen Untersuchungen durchführen, um sicherzustellen, dass
 die Anforderungen nach Ziffer 221 Absätze 1, 3 und 4 erfüllt werden.
 2 Sie sorgen dafür, dass die Ergebnisse der Untersuchungen unverzüglich dem BLW
+
 und der kantonalen Behörde zur Verfügung gestellt werden.
 
 3
@@ -5418,14 +5515,13 @@ Grundsatz
 
 a.
 
-82
-
 die im Boden vorhandenen Nährstoffe und den Nährstoffbedarf der Pflanzen
 (Düngungsempfehlungen);
+83
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -5454,10 +5550,12 @@ Stickstoffhaltige und flüssige Dünger
 
 Pflanzen den Stickstoff aufnehmen können. Erfordern besondere Bedürfnisse des
 Pflanzenbaus ausserhalb dieser Zeiten dennoch eine Düngung, so dürfen solche
-Dünger nur ausgebracht werden, wenn keine Beeinträchtigung der Gewässer zu befürchten ist.
+Dünger nur ausgebracht werden, wenn keine Beeinträchtigung der Gewässer zu
+befürchten ist.
 2 Flüssige Dünger dürfen nur ausgebracht werden, wenn der Boden saug- und auf-
 
-nahmefähig ist. Sie dürfen vor allem dann nicht ausgebracht werden, wenn der Boden wassergesättigt, gefroren, schneebedeckt oder ausgetrocknet ist.
+nahmefähig ist. Sie dürfen vor allem dann nicht ausgebracht werden, wenn der
+Boden wassergesättigt, gefroren, schneebedeckt oder ausgetrocknet ist.
 
 322
 
@@ -5465,8 +5563,10 @@ Kompost, Gärgut und Presswasser
 
 1 Auf einer Hektare dürfen innert drei Jahren bis zu 25 t Kompost und Gärgut (bezo-
 
-gen auf die Trockensubstanz) oder 100 m3 Presswasser verwendet werden, wenn dadurch der Bedarf der Pflanzen an Stickstoff und Phosphor nicht überstiegen wird.
+gen auf die Trockensubstanz) oder 100 m3 Presswasser verwendet werden, wenn
+dadurch der Bedarf der Pflanzen an Stickstoff und Phosphor nicht überstiegen wird.
 2 Auf einer Hektare dürfen innert zehn Jahren nicht mehr als 100 t Kompost und
+
 Gärgut (bezogen auf die Trockensubstanz) als Bodenverbesserer, Substrat, Erosionsschutz, für Rekultivierungen oder künstliche Kulturerden verwendet werden.
 
 323
@@ -5476,16 +5576,19 @@ und aus nichtlandwirtschaftlichen Abwassergruben
 ohne Abfluss
 
 Rückstände aus nichtlandwirtschaftlichen Abwasserreinigungsanlagen mit höchstens
-200 Einwohnerwerten und aus nichtlandwirtschaftlichen Abwassergruben ohne Abfluss dürfen mit Bewilligung der kantonalen Behörde auf Futterflächen in weit abgelegenen oder verkehrstechnisch schlecht erschlossenen Gebieten verwendet werden. Ihre Verwendung auf Gemüseflächen und ihr Einfüllen in Güllengruben ist
+200 Einwohnerwerten und aus nichtlandwirtschaftlichen Abwassergruben ohne
+Abfluss dürfen mit Bewilligung der kantonalen Behörde auf Futterflächen in weit
+abgelegenen oder verkehrstechnisch schlecht erschlossenen Gebieten verwendet
+werden. Ihre Verwendung auf Gemüseflächen und ihr Einfüllen in Güllengruben ist
 verboten; vorbehalten bleiben ausserdem die Verbote nach Ziffer 33.
 
-83
+84
 
 814.013
 
-33
+Stoffverordnung
 
-Schutz des ökologischen Gleichgewichts
+33
 
 Verbote
 
@@ -5514,14 +5617,14 @@ e.
 
 in der Zone S1 von Grundwasserschutzzonen (Fassungsbereich); ausgenommen ist das Liegenlassen von Mähgut.
 
-2 Flüssige
-
-Hofdünger dürfen in der Zone S2 von Grundwasserschutzzonen nicht
+2 Flüssige Hofdünger dürfen in der Zone S2 von Grundwasserschutzzonen nicht
 verwendet werden. Wenn auf Grund der Bodenbeschaffenheit gewährleistet ist, dass
-keine pathogenen Keime in die Grundwasserfassung oder -anreicherungsanlage gelangen, kann die kantonale Behörde gestatten, dass pro Vegetationsperiode bis dreimal in angemessenen Abständen je höchstens 20 m3 pro ha ausgebracht werden.
-
+keine pathogenen Keime in die Grundwasserfassung oder -anreicherungsanlage
+gelangen, kann die kantonale Behörde gestatten, dass pro Vegetationsperiode bis
+dreimal in angemessenen Abständen je höchstens 20 m3 pro ha ausgebracht werden.
 3 Für die Verwendung von Düngern in den Zuströmbereichen Zu und Zo (Art. 29
-Abs. 1 Bst. c und d GSchV174) legt die kantonale Behörde über die Absätze 1 und 2
+
+Abs. 1 Bst. c und d GSchV175) legt die kantonale Behörde über die Absätze 1 und 2
 hinausgehende Einschränkungen fest, soweit dies zum Schutz der Gewässer erforderlich ist.
 4 Klärschlamm darf nicht verwendet werden; vorbehalten bleibt Ziffer 5.
 
@@ -5530,7 +5633,7 @@ hinausgehende Einschränkungen fest, soweit dies zum Schutz der Gewässer erford
 Verwendung von Düngern im Wald
 
 Für die Verwendung von Düngern im Wald gilt die Waldverordnung vom
-30. November 1992175.
+30. November 1992176.
 
 4
 41
@@ -5540,10 +5643,8 @@ Befugnisse und Aufgaben des BLW
 
 1 Das BLW hat folgende Befugnisse und Aufgaben:
 
-174
 175
-
-84
+176
 
 a.
 
@@ -5554,15 +5655,18 @@ b.
 es erarbeitet und veröffentlicht Methoden für die Entnahme, Aufbereitung
 und Analyse von Proben sowie für die Berechnung und Auswertung der Ergebnisse;
 
-c.
-
-es anerkennt und berät die Stellen, welche Dünger untersuchen;
 SR 814.201
 SR 921.01
 
+85
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
+
+c.
+
+es anerkennt und berät die Stellen, welche Dünger untersuchen;
 
 d.
 
@@ -5581,12 +5685,12 @@ Absätze 1, 3 und 4 sowie nach den Ziffern 222, 223, 23 und 24 nicht erfüllen, 
 
 g.
 
-es erhebt die Gebühren, die in der Verordnung vom 18. Oktober 2000176
-über die Gebühren des Bundesamtes für Landwirtschaft vorgesehen sind.
+es erhebt die Gebühren, die in der Verordnung vom 18. Oktober 2000177 über
+die Gebühren des Bundesamtes für Landwirtschaft vorgesehen sind.
 
-2 Es kann die Abgabe von Kompost, Gärgut oder Presswasser, welche die Grenz-
+2 Es kann die Abgabe von Kompost, Gärgut oder Presswasser, welche die Grenzwer-
 
-werte nach Ziffer 221 Absatz 1 um höchstens 50 Prozent überschreiten, für eine beschränkte Dauer bewilligen, wenn:
+te nach Ziffer 221 Absatz 1 um höchstens 50 Prozent überschreiten, für eine beschränkte Dauer bewilligen, wenn:
 a.
 
 die Überschreitung der Grenzwerte ausnahmsweise oder während längstens
@@ -5594,13 +5698,13 @@ sechs Monaten erfolgt; oder
 
 b.
 
-die kantonale Behörde einen entsprechenden Antrag stellt und im Einzugsgebiet der betreffenden Anlage für die erforderlichen Sanierungsmassnahmen
-sorgt.
+die kantonale Behörde einen entsprechenden Antrag stellt und im Einzugsgebiet der betreffenden Anlage für die erforderlichen Sanierungsmassnahmen sorgt.
 
 3 Erteilt das BLW eine Bewilligung nach Absatz 2, so schränkt es die Abgabemenge
 
 so ein, dass die Schadstofffracht des Komposts, des Gärguts oder des Presswassers
-pro Hektare nicht grösser ist als bei Einhaltung der Grenzwerte nach Ziffer 221 Absatz 1.
+pro Hektare nicht grösser ist als bei Einhaltung der Grenzwerte nach Ziffer 221
+Absatz 1.
 4 Das BLW und die anerkannten Untersuchungsstellen nach Absatz 1 Buchstabe c
 
 können bei den Herstellern von Düngern, namentlich bei den Kompostierungs- und
@@ -5615,24 +5719,25 @@ Befugnisse und Aufgaben anderer Behörden
 Bundesamt untersucht in den fachlich gebotenen Zeitabständen Kompost,
 Gärgut und Presswasser auf den PAK-, Dioxin- und Furangehalt. Es veröffentlicht
 eine Zusammenfassung der ausgewerteten Ergebnisse und teilt sie vorher der kantonalen Behörde, dem BLW und den Inhabern der untersuchten Anlagen mit.
+
 2 Die Kantone ermitteln die Ursachen der Überschreitung von Richtwerten nach
 
 Ziffer 221 Absatz 2 und sorgen dafür, dass Kompost, Gärgut oder Presswasser nicht
 abgegeben werden, wenn durch deren Verwendung die Fruchtbarkeit des Bodens
 gefährdet werden kann.
 
-176
+177
+
+86
 
 SR 910.11
 
-85
-
 814.013
+
+Stoffverordnung
 
 5
 51
-
-Schutz des ökologischen Gleichgewichts
 
 Übergangsbestimmungen für Klärschlamm
 Abgabe
@@ -5694,20 +5799,21 @@ der Untersuchung unverzüglich dem BLW und der kantonalen Behörde zur Verfügun
 Verwendung
 
 1 Klärschlamm darf noch bis zum 30. September 2006 verwendet werden, jedoch
+
 nicht auf Futter- und Gemüseflächen, in den Zonen S von Grundwasserschutzzonen
 und für das Einfüllen in Güllengruben.
 2 Es darf nur so viel Klärschlamm verwendet werden, dass der Bedarf der Pflanzen
+
 an Stickstoff und Phosphor nicht überstiegen wird, höchstens aber 1,7 Tonnen pro
 Hektare und Jahr (bezogen auf die Trockensubstanz, ohne Berücksichtigung von
 Beigaben).
-
-86
+87
 
 814.013
 
-Stoffverordnung
-
 53
+
+Schutz des ökologischen Gleichgewichts
 
 Verlängerung der Übergangsfrist
 
@@ -5732,8 +5838,7 @@ sechs Monaten erfolgt; oder
 
 b.
 
-die kantonale Behörde einen entsprechenden Antrag stellt und im Einzugsgebiet der betreffenden Anlage für die erforderlichen Sanierungsmassnahmen
-sorgt.
+die kantonale Behörde einen entsprechenden Antrag stellt und im Einzugsgebiet der betreffenden Anlage für die erforderlichen Sanierungsmassnahmen sorgt.
 
 2 Erteilt das BLW eine Bewilligung nach Absatz 1, so schränkt es die Abgabemenge
 
@@ -5741,23 +5846,26 @@ so ein, dass die Schadstofffracht des Klärschlamms pro Hektare nicht grösser i
 bei Einhaltung der Grenzwerte nach Ziffer 51 Absatz 1 Buchstabe a.
 3 Es informiert die kantonale Behörde, wenn der Richtwert für AOX nach Ziffer 51
 
-Absatz 1 Buchstabe a überschritten ist, und verlangt von ihr die Abklärung der Ursache. Es stellt sicher, dass Klärschlamm nicht als Dünger abgegeben wird, wenn dadurch der Boden oder seine Kulturen beeinträchtigt werden können.
+Absatz 1 Buchstabe a überschritten ist, und verlangt von ihr die Abklärung der
+Ursache. Es stellt sicher, dass Klärschlamm nicht als Dünger abgegeben wird, wenn
+dadurch der Boden oder seine Kulturen beeinträchtigt werden können.
 4 Das
 
 BLW und die anerkannten Untersuchungsstellen nach Ziffer 41 Absatz 1
 Buchstabe c können bei den zentralen Abwasserreinigungsanlagen sowie am Ort der
 Klärschlammverwendung jederzeit Proben nehmen.
-5 Im Übrigen richten sich die Aufgaben und Befugnisse des BLW nach Ziffer 41 Ab-
 
-satz 1.
+5 Im Übrigen richten sich die Aufgaben und Befugnisse des BLW nach Ziffer 41
 
-87
+Absatz 1.
+
+88
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
-Anhang 4.6177
+Anhang 4.6178
 (Art. 9, 11, 35 und 61)
 
 Auftaumittel
@@ -5765,8 +5873,7 @@ Auftaumittel
 
 Begriff
 
-Auftaumittel sind Stoffe und Erzeugnisse zur Bekämpfung von Glatteis und
-Schneeglätte mit mehr als 10 Massenprozent tauwirksamen Stoffen.
+Auftaumittel sind Stoffe und Erzeugnisse zur Bekämpfung von Glatteis und Schneeglätte mit mehr als 10 Massenprozent tauwirksamen Stoffen.
 
 2
 
@@ -5774,10 +5881,11 @@ Abgabe
 
 Auftaumittel dürfen nur abgegeben werden, wenn sie keine anderen tauwirksamen
 Stoffe enthalten als:
-a.
 
 3
 31
+
+a.
 
 Natrium-, Kalzium- oder Magnesiumchlorid;
 
@@ -5805,21 +5913,23 @@ Einschränkungen
 
 onsgefährdeten Strassenabschnitten verwendet werden.
 3 Auftaumittel, die Natrium- oder Kaliumformiat oder Natrium- oder Kaliumacetat
+
 enthalten, dürfen nur auf Flugplätzen verwendet werden.
 4 Das Bundesamt kann einzelnen Verwendern erlauben, Auftaumittel, die Ziffer 2
+
 nicht entsprechen, zum Zweck der Eignungsprüfung anzuwenden. Eine solche Bewilligung ist auf höchstens drei Monate befristet und kann ausnahmsweise um höchstens drei Monate verlängert werden.
 
-177
-
-88
+178
 
 Bereinigt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 39 1362).
 
+89
+
 814.013
 
-Stoffverordnung
-
 32
+
+Schutz des ökologischen Gleichgewichts
 
 Verwendung im öffentlichen Winterdienst
 
@@ -5851,13 +5961,12 @@ werden dürfen und wie sie auszubringen sind.
 
 Streugeräte für den öffentlichen Winterdienst
 
-1 Geräte für
+1 Geräte für die maschinelle Streuung von Auftaumitteln dürfen im öffentlichen
 
-die maschinelle Streuung von Auftaumitteln dürfen im öffentlichen
 Winterdienst auf Strassen, Wegen und Plätzen nur verwendet werden, wenn sie die
 zu behandelnden Flächen mit einer gleichbleibenden Menge pro Flächeneinheit bestreuen.
-
 2 Wer solche Geräte verwendet, muss durch regelmässige Kontrollen sicherstellen,
+
 dass die verbrauchte Menge Auftaumittel mit der gewählten Dosierung übereinstimmt.
 
 4
@@ -5867,11 +5976,11 @@ dass die verbrauchte Menge Auftaumittel mit der gewählten Dosierung übereinsti
 Geräte für die maschinelle Streuung von Auftaumitteln, welche die Bestimmungen
 von Ziffer 33 Absatz 1 nicht erfüllen, dürfen noch bis zum 31. Dezember 1995 verwendet werden.
 
-89
+90
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 Anhang 4.7
 (Art. 9, 11, 35 und 61)
@@ -5903,7 +6012,7 @@ Stoffe wie Magnesiumverbindungen, die das Ergebnis der Russzahl- Messung bei der
 
 Brenn- und Treibstoffe
 
-Für Brenn- und Treibstoffe gelten die Anforderungen nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985178.
+Für Brenn- und Treibstoffe gelten die Anforderungen nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985179.
 
 4
 
@@ -5911,15 +6020,15 @@ Für Brenn- und Treibstoffe gelten die Anforderungen nach Anhang 5 der Luftreinh
 
 Brennstoffzusätze mit Halogen-, Magnesium- oder Schwermetallverbindungen (ausgenommen Eisenverbindungen) dürfen noch bis zum 31. August 1987 ohne die Angabe auf der Etikette nach Ziffer 2 abgegeben werden.
 
-178
-
-90
+179
 
 SR 814.318.142.1
 
+91
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 4.8
 (Art. 9, 11 35 und 61)
@@ -5951,6 +6060,7 @@ Abgabe und Einfuhr
 
 ren ist verboten.
 2 Ausgenommen ist das Abgeben oder Einführen zum Zwecke der Entsorgung nach
+
 Ziffer 4.
 
 3
@@ -5964,7 +6074,7 @@ Warnaufschrift
 eine Warnaufschrift tragen.
 2 Die Warnaufschrift muss enthalten:
 
-32
+92
 
 a.
 
@@ -5975,16 +6085,16 @@ b.
 
 die Aufforderung, bei Undichtigkeit oder Überhitzung sowie bei der Ausserbetriebnahme die kantonale Behörde zu informieren.
 
+814.013
+
+Stoffverordnung
+
+32
+
 Allgemeine Information der kantonalen Behörde
 
 Inhaber schadstoffhaltiger Kondensatoren von mehr als 1 kg Gesamtgewicht und Inhaber schadstoffhaltiger Transformatoren müssen der kantonalen Behörde bis zum
 31. August 1987 mitteilen:
-91
-
-814.013
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 den Standort der Apparate;
@@ -6009,6 +6119,7 @@ Kontrolle und Vorgehen bei Schadenfällen
 
 schadstoffhaltiger Transformatoren müssen mindestens einmal jährlich
 kontrollieren, ob die Apparate dicht sind.
+
 2 Stellt der Inhaber eine Undichtigkeit oder Überhitzung fest, so muss er die kanto-
 
 nale Behörde informieren.
@@ -6018,9 +6129,12 @@ nale Behörde informieren.
 Ausserbetriebnahme von Apparaten und Entsorgung
 
 1 Inhaber schadstoffhaltiger Kondensatoren von mehr als 1 kg Gesamtgewicht und
+
 Inhaber schadstoffhaltiger Transformatoren müssen dafür sorgen, dass diese Apparate spätestens bis zum 31. August 1998 ausser Betrieb genommen und der Entsorgung zugeführt werden. Die kantonale Behörde kann einem Inhaber innerhalb dieser
 Frist den Zeitpunkt vorschreiben, wenn dies nötig ist, um Engpässe bei der Entsorgung zu vermeiden.
-2 Die Inhaber der Apparate müssen der kantonalen Behörde das Datum der Ausserbetriebnahme und die Art der Entsorgung mitteilen.
+2 Die Inhaber der Apparate müssen der kantonalen Behörde das Datum der Ausser-
+
+betriebnahme und die Art der Entsorgung mitteilen.
 3 Schadstoffhaltige Kondensatoren und Transformatoren sowie die Flüssigkeiten aus
 
 solchen Apparaten müssen nach den Vorschriften über gefährliche Abfälle entsorgt
@@ -6036,13 +6150,13 @@ Besondere Aufgaben der Kantone
 
 Die Kantone sorgen dafür, dass die Ziffern 3 und 4 eingehalten werden.
 
-92
+93
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 4.9179
+Anhang 4.9180
 (Art. 9, 11, 35 und 61)
 
 Druckgaspackungen
@@ -6077,9 +6191,9 @@ nicht mehr ozonschichtabbauende oder in der Luft stabile Stoffe eingesetzt
 werden, als nach dem Stand der Technik nötig ist.
 
 2 Das Verbot gilt nicht für Druckgaspackungen mit in der Luft stabilen Stoffen zur
+
 Herstellung von Montageschäumen oder zur Reinigung von Anlagen und Geräten
 unter elektrischer Spannung, wenn:
-
 a.
 
 nach dem Stand der Technik ein Ersatz fehlt;
@@ -6094,23 +6208,23 @@ c.
 nur in der Luft stabile Stoffe mit einer möglichst kurzen mittleren Aufenthaltsdauer in der Luft eingesetzt werden.
 
 3 Das Bundesamt kann einem Hersteller oder Importeur auf begründetes Gesuch
+
 eine befristete Ausnahme für Druckgaspackungen mit in der Luft stabilen Stoffen zu
 weiteren Verwendungszwecken gestatten, wenn:
-
 a.
 
-179
+180
+
+94
 
 nach dem Stand der Technik ein Ersatz fehlt;
 
 Fassung gemäss Ziff. I der V vom 14. Aug. 1991 (AS 1991 1981). Bereinigt durch
 Ziff. I 4 der V vom 30. April 2003, in Kraft seit 1. Juli 2003 (AS 2003 1345).
 
-93
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 b.
 
@@ -6139,20 +6253,22 @@ Meldepflicht
 Die Hersteller, die Druckgaspackungen mit ozonschichtabbauenden oder in der Luft
 stabilen Stoffen selber abfüllen, und die Importeure von solchen Druckgaspackungen
 müssen dem Bundesamt jährlich bis zum 30. Juni für das Vorjahr die Mengen der
-einzelnen Stoffe mitteilen; die Angaben sind aufzuschlüsseln nach Einfuhr, Verbrauch im Inland und Ausfuhr sowie nach Verwendungszwecken.
+einzelnen Stoffe mitteilen; die Angaben sind aufzuschlüsseln nach Einfuhr,
+Verbrauch im Inland und Ausfuhr sowie nach Verwendungszwecken.
 
 3a
 
 Empfehlungen
 
-Das Bundesamt erlässt für die Vollzugsbehörden Empfehlungen180 zum Stand der
+Das Bundesamt erlässt für die Vollzugsbehörden Empfehlungen181 zum Stand der
 Technik:
 
 4
 
 a.
 
-für Arzneimittel nach Ziffer 22 Absatz 1: im Einvernehmen mit dem Schweizerischen Heilmittelinstitut (Swissmedic) und nach Anhörung der betroffenen Kreise;
+für Arzneimittel nach Ziffer 22 Absatz 1: im Einvernehmen mit dem
+Schweizerischen Heilmittelinstitut (Swissmedic) und nach Anhörung der betroffenen Kreise;
 
 b.
 
@@ -6164,22 +6280,24 @@ für Druckgaspackungen nach Ziffer 22 Absatz 2: nach Anhörung der betroffenen K
 
 Stoffe enthalten, am 1. Januar 2004 in Kraft.
 2 Die Hersteller, die Druckgaspackungen mit ozonschichtabbauenden oder in der
+
 Luft stabilen Stoffen selber abfüllen, und die Importeure von Druckgaspackungen
 mit solchen Stoffen müssen dem Bundesamt die Angaben nach Ziffer 3 erstmals für
 das Jahr 2003 mitteilen.
-3 Die Hersteller, die Druckgaspackungen selber abfüllen, und die Importeure müssen
 
-dem Bundesamt jährlich noch bis zum 30. Juni 1993 mitteilen:
-180
-
-94
+181
 
 Bezugsquelle: Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern.
 
-Stoffverordnung
+95
 
 814.013
 
+Schutz des ökologischen Gleichgewichts
+
+3 Die Hersteller, die Druckgaspackungen selber abfüllen, und die Importeure müssen
+
+dem Bundesamt jährlich noch bis zum 30. Juni 1993 mitteilen:
 a.
 
 die verwendete Menge an ozonschichtabbauenden Stoffen (Gewicht und
@@ -6223,13 +6341,13 @@ e.
 abfüllen, und die Importeure von Druckgaspackungen mit solchen Stoffen müssen
 die ersten Meldungen nach Ziffer 3 für das Jahr 1993 machen.
 
-95
+96
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
-Anhang 4.10181
+Anhang 4.10182
 (Art. 9, 11, 35 und 61)
 
 Batterien und Akkumulatoren
@@ -6238,11 +6356,17 @@ Batterien und Akkumulatoren
 Begriffe
 
 1 Als Batterien gelten Stromquellen, die chemische Energie direkt in elektrische
+
 Energie umwandeln und aus einer oder mehreren nicht wiederaufladbaren Zellen bestehen.
-2 Als Akkumulatoren gelten Stromquellen, die chemische Energie direkt in elektrische Energie umwandeln und aus einer oder mehreren wiederaufladbaren Zellen bestehen.
+2 Als Akkumulatoren gelten Stromquellen, die chemische Energie direkt in elektri-
+
+sche Energie umwandeln und aus einer oder mehreren wiederaufladbaren Zellen bestehen.
 3 Als Kleinakkumulatoren gelten Akkumulatoren mit einem Gewicht von weniger als
+
 1 kg.
-4 Als Gegenstände mit fest eingebauten Batterien oder Akkumulatoren gelten Gegenstände, bei denen die darin enthaltenen Batterien oder Akkumulatoren vom Verbraucher nur mit Mühe entfernt werden können.
+4 Als Gegenstände mit fest eingebauten Batterien oder Akkumulatoren gelten Gegen-
+
+stände, bei denen die darin enthaltenen Batterien oder Akkumulatoren vom Verbraucher nur mit Mühe entfernt werden können.
 
 2
 21
@@ -6275,23 +6399,22 @@ Cadmium
 2 Für Alkali-Mangan-Batterien und -Akkumulatoren, die für Verwendungen abgege-
 
 ben werden, bei denen während längerer Zeit ausserordentliche Bedingungen wie
-Temperaturen unter 0 C, Temperaturen über 50 C oder starke Erschütterungen auftreten, gilt ein Höchstwert von 0,05 Gewichtsprozent Quecksilber.
+Temperaturen unter 0 C, Temperaturen über 50 C oder starke Erschütterungen
+auftreten, gilt ein Höchstwert von 0,05 Gewichtsprozent Quecksilber.
 
-181
-
-96
+182
 
 Fassung gemäss Ziff. I der V vom 1. Juli 1998 (AS 1998 2009). Bereinigt gemäss Art. 22
 Abs. 2 der V vom 5 Juli 2000 über Getränkeverpackungen, in Kraft seit 1. Jan. 2001
 (SR 814.621).
 
+97
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-3 Die Höchstwerte nach den Absätzen 1 und 2 gelten
-
-nicht für Alkali-Mangan-
+3 Die Höchstwerte nach den Absätzen 1 und 2 gelten nicht für Alkali-Mangan-
 
 Knopfbatterien.
 
@@ -6318,8 +6441,8 @@ ein Austausch durch den Fachhandel üblich und vorgesehen ist; oder
 c.
 
 der Schutz der Anwender oder ein überwiegendes Interesse an der Funktionstüchtigkeit des Gegenstandes fest eingebaute Batterien oder Akkumulatoren
-erfordert und diese möglichst wenig Quecksilber, Cadmium und Blei enthalten. Das Bundesamt erlässt Richtlinien182 über diese Ausnahmen; es berücksichtigt dabei die Bestimmungen nach Anhang 2 der Richtlinie Nr.
-91/157 des Rates der Europäischen Gemeinschaften vom 18. März 1991183
+erfordert und diese möglichst wenig Quecksilber, Cadmium und Blei enthalten. Das Bundesamt erlässt Richtlinien183 über diese Ausnahmen; es berücksichtigt dabei die Bestimmungen nach Anhang 2 der Richtlinie Nr.
+91/157 des Rates der Europäischen Gemeinschaften vom 18. März 1991184
 über gefährliche Stoffe enthaltende Batterien und Akkumulatoren.
 
 Information
@@ -6327,33 +6450,33 @@ Kennzeichnung und Gebrauchsanweisung
 
 1 Auf Batterien und Akkumulatoren muss der Name des Herstellers oder die regi-
 
-strierte Marke nach dem Markenschutzgesetz vom 28. August 1992184 oder dem
-Madrider Abkommen vom 14. Juli 1967185 über die internationale Registrierung von
+strierte Marke nach dem Markenschutzgesetz vom 28. August 1992185 oder dem
+Madrider Abkommen vom 14. Juli 1967186 über die internationale Registrierung von
 Marken angebracht sein.
 2 Auf Batterien und Akkumulatoren, die mehr als 0,025 Gewichtsprozent Cadmium
 
 oder 0,4 Gewichtsprozent Blei oder pro Zelle mehr als 25 Milligramm Quecksilber
 enthalten, müssen zusätzlich Angaben über den Schwermetallgehalt und den Entsorgungsweg angebracht sein. Für diese Angaben gelten die Bestimmungen der Richtlinie Nr. 93/86 der Kommission der Europäischen Gemeinschaften vom 4. Oktober
-1993186 zur Anpassung der Richtlinie Nr. 91/157 des Rates der Europäischen
+1993187 zur Anpassung der Richtlinie Nr. 91/157 des Rates der Europäischen
 
-182
 183
+184
 
 Bezugsquelle: Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern
 EG Amtsblatt (Abl.) Nr. L 78 vom 26. 3. 1991, S. 38; Bezugsquelle: Bundesamt für
 Umwelt, Wald und Landschaft, 3003 Bern
-184 SR 232.11
-185 SR 0.232.112.3
-186 EG Amtsblatt (Abl.) Nr. L 264 vom 23. 10. 1993, S. 51; Bezugsquelle: Bundesamt für
+185 SR 232.11
+186 SR 0.232.112.3
+187 EG Amtsblatt (Abl.) Nr. L 264 vom 23. 10. 1993, S. 51; Bezugsquelle: Bundesamt für
 Umwelt, Wald und Landschaft, 3003 Bern
 
-97
+98
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
-Gemeinschaften vom 18. März 1991187 über gefährliche Stoffe enthaltende Batterien
+Gemeinschaften vom 18. März 1991188 über gefährliche Stoffe enthaltende Batterien
 und Akkumulatoren an den technischen Fortschritt.
 3 Auf Knopfbatterien und -akkumulatoren, die unverpackt abgegeben werden, müs-
 
@@ -6375,9 +6498,10 @@ Verpackung angebracht sein.
 
 Verkaufsstellen und Werbung
 
-1 In Verkaufsstellen, in denen Batterien und Akkumulatoren abgegeben werden,
-muss an gut sichtbarer Stelle deutlich darauf hingewiesen werden, dass:
+1 In
 
+Verkaufsstellen, in denen Batterien und Akkumulatoren abgegeben werden,
+muss an gut sichtbarer Stelle deutlich darauf hingewiesen werden, dass:
 a.
 
 gebrauchte Batterien und Akkumulatoren einer Verkaufsstelle oder einer für
@@ -6405,18 +6529,18 @@ Rückgabepflicht
 
 Verbraucher müssen gebrauchte Batterien und Akkumulatoren einem Rücknahmepflichtigen oder einer für Batterien und Akkumulatoren vorgesehenen Sammlung
 oder Sammelstelle übergeben.
-187
-
-98
+188
 
 EG Amtsblatt (Abl.) Nr. L 78 vom 26. 3. 1991, S. 38; Bezugsquelle: Bundesamt für
 Umwelt, Wald und Landschaft, 3003 Bern
 
+99
+
 814.013
 
-Stoffverordnung
-
 42
+
+Schutz des ökologischen Gleichgewichts
 
 Rücknahmepflicht
 
@@ -6428,7 +6552,6 @@ Absatz 2.
 
 einem Gewicht über 5 kg abgeben, müssen diejenigen Typen von Batterien und Akkumulatoren, die sie in ihrem Sortiment führen, von Verbrauchern zurücknehmen.
 3 Für Hersteller gelten die Pflichten nach den Absätzen 1 und 2 gegenüber Händlern
-
 und Verbrauchern.
 
 43
@@ -6458,6 +6581,7 @@ soll ab dem Jahr 2004 höchstens 3000 kg pro Jahr betragen.
 Cadmiumanteil nach Absatz 1 für ein Bezugsjahr berechnet sich aus der
 Durchschnittsmenge der im Bezugsjahr und den zwei vorangehenden Jahren abgegebenen Nickel-Cadmium-Kleinakkumulatoren, abzüglich der Menge der im Bezugsjahr verwerteten, exportierten und zwischengelagerten Nickel-Cadmium-Kleinakkumulatoren, multipliziert mit dem Faktor 0.16 (Mass für den mittleren Cadmiumgehalt von Nickel-Cadmium-Kleinakkumulatoren). Für diese Berechnung sind
 die Meldungen nach Ziffer 7 Absätze 1 und 2 massgebend.
+
 3 Das Bundesamt beurteilt ab dem Jahr 2001 jährlich, ob das Ziel nach Ziffer 51 Ab-
 
 satz 1 erreicht werden kann.
@@ -6470,11 +6594,11 @@ Erlass einer Pfandregelung
 
 kann das Departement ab dem Jahr 2002 verordnen, dass Hersteller und Händler bei
 der Abgabe von Nickel-Cadmium-Kleinakkumulatoren ein Pfand erheben müssen.
-99
+100
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 2 Verordnet das Departement die Erhebung eines Pfandes, so schreibt es vor:
 
@@ -6509,9 +6633,13 @@ pfandbelasteter Nickel-Cadmium-Kleinakkumulatoren ein, so besteht diese
 Pflicht fünf Jahre weiter.
 
 3 Verordnet das Departement die Erhebung eines Pfandes, so kann es vorschreiben,
+
 dass das Bundesamt eine geeignete private Organisation mit der Führung einer
 Pfandausgleichskasse (Kasse) beauftragt und diese beaufsichtigt. In diesem Fall
 schreibt es zudem vor:
+
+6
+61
 
 a.
 
@@ -6532,20 +6660,17 @@ d.
 Die Kasse muss dem Bundesamt alle erforderlichen Auskünfte erteilen und
 Akteneinsicht gewähren.
 
-6
-61
-
 Vorgezogene Entsorgungsgebühr
 Gebührenpflicht
 
 1 Hersteller, die Batterien, Akkumulatoren oder Gegenstände mit fest eingebauten
 
 Batterien oder Akkumulatoren abgeben, müssen für diese Batterien oder Akkumulatoren (gebührenpflichtige Batterien oder Akkumulatoren) einer vom Bundesamt
-100
+101
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
 beauftragten und beaufsichtigten privaten Organisation (Organisation) eine vorgezogene Entsorgungsgebühr (Gebühr) entrichten.
 2 Ausgenommen von der Gebühr sind:
@@ -6589,9 +6714,9 @@ fällig. Bei verspäteter Zahlung ist ein Verzugszins geschuldet.
 
 Verwendung der Gebühr
 
-1 Die Organisation muss die Gebühr für folgende Tätigkeiten verwenden, soweit die-
+1 Die Organisation muss die Gebühr für folgende Tätigkeiten verwenden, soweit
 
-se dem vom Bundesamt genehmigten Konzept (Ziff. 65 Abs. 4) entsprechen:
+diese dem vom Bundesamt genehmigten Konzept (Ziff. 65 Abs. 4) entsprechen:
 a.
 
 Sammlung und Beförderung von gebührenpflichtigen Batterien und Akkumulatoren;
@@ -6614,11 +6739,11 @@ ihre eigenen Tätigkeiten im Rahmen des Auftrages des Bundesamtes.
 
 gel insgesamt höchstens 25 Prozent der jährlichen Gebühreneinnahmen verwenden.
 
-101
+102
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 3 Wer Leistungen der Organisation für Tätigkeiten nach Absatz 1 beansprucht, muss
 
@@ -6630,6 +6755,7 @@ dieser ein begründetes Gesuch einreichen. Die Organisation kann die Angaben bes
 Organisation
 
 1 Das Bundesamt beauftragt eine geeignete private Organisation mit der Erhebung,
+
 der Verwaltung und der Verwendung der Gebühr. Die Organisation darf keine wirtschaftlichen Interessen im Zusammenhang mit der Herstellung, der Einfuhr oder der
 Entsorgung von gebührenpflichtigen Batterien und Akkumulatoren wahrnehmen.
 2 Das Bundesamt schliesst mit der Organisation jeweils für längstens fünf Jahre
@@ -6637,8 +6763,11 @@ Entsorgung von gebührenpflichtigen Batterien und Akkumulatoren wahrnehmen.
 einen Vertrag ab. Dieser regelt insbesondere die Kosten, welche die Organisation für
 ihre eigenen Tätigkeiten beanspruchen darf, sowie die Voraussetzungen und Folgen
 einer vorzeitigen Vertragsauflösung.
-3 Die Organisation muss unabhängige Dritte mit der Revision betrauen. Sie muss ihnen alle erforderlichen Auskünfte erteilen und Akteneinsicht gewähren.
+3 Die Organisation muss unabhängige Dritte mit der Revision betrauen. Sie muss
+
+ihnen alle erforderlichen Auskünfte erteilen und Akteneinsicht gewähren.
 4 Sie muss dem Bundesamt jährlich ein Konzept zur Genehmigung unterbreiten, das
+
 festlegt, wie die Tätigkeiten nach Ziffer 64 Absatz 1 flächendeckend, wirtschaftlich
 und sinnvoll ausgeführt werden sollen.
 5 Sie muss überprüfen, ob die Tätigkeiten, für die sie Zahlungen leistet, sachgemäss
@@ -6653,14 +6782,15 @@ schäftsgeheimnis.
 Aufsicht über die Organisation
 
 1 Das Bundesamt beaufsichtigt die Organisation und genehmigt das Konzept nach
+
 Ziffer 65 Absatz 4. Es kann der Organisation Weisungen erteilen, insbesondere über
 die Verwendung der Gebühr.
 2 Die Organisation muss dem Bundesamt alle erforderlichen Auskünfte erteilen so-
 
 wie Akteneinsicht gewähren.
-3 Sie muss dem Bundesamt jährlich bis spätestens am 31. Mai einen Bericht über ih-
+3 Sie muss dem Bundesamt jährlich bis spätestens am 31. Mai einen Bericht über
 
-re Tätigkeiten im Vorjahr einreichen. Dieser Bericht muss insbesondere enthalten:
+ihre Tätigkeiten im Vorjahr einreichen. Dieser Bericht muss insbesondere enthalten:
 a.
 
 die Jahresrechnung;
@@ -6672,16 +6802,13 @@ den Bericht der mit der Revision betrauten unabhängigen Dritten;
 c.
 
 die Menge der im Vorjahr abgegebenen gebührenpflichtigen Batterien und
-Akkumulatoren, aufgegliedert nach den für die Gebührenhöhe massgeblichen
-Kriterien;
-
-102
+Akkumulatoren, aufgegliedert nach den für die Gebührenhöhe massgeblichen Kriterien;
+103
 
 814.013
-
-Stoffverordnung
-
 d.
+
+Schutz des ökologischen Gleichgewichts
 
 die Menge der im Vorjahr verwerteten gebührenpflichtigen Batterien und
 Akkumulatoren sowie die Rücklaufrate gebührenpflichtiger Batterien und
@@ -6713,9 +6840,9 @@ Akkumulatoren (Ziff. 61 Abs. 1) melden. Die Meldungen müssen nach den Vorgaben 
 sein. Diese Meldepflicht gilt sinngemäss auch für Batterien und Akkumulatoren, die
 ausschliesslich für die Verwendung in der Armee bestimmt sind.
 2 Empfänger, die zur Annahme von Batterien und Akkumulatoren berechtigt sind
-aufgrund einer Bewilligung nach Artikel 16 Absatz 1 der Verordnung vom 12. November 1986188 über den Verkehr mit Sonderabfällen, müssen jährlich bis zum
-30. April folgendes melden:
 
+aufgrund einer Bewilligung nach Artikel 16 Absatz 1 der Verordnung vom 12. November 1986189 über den Verkehr mit Sonderabfällen, müssen jährlich bis zum
+30. April folgendes melden:
 a.
 
 dem Bundesamt die von ihnen im Vorjahr verwerteten, exportierten und am
@@ -6733,23 +6860,28 @@ Besondere Aufgaben der Kantone
 
 Die Kantone sorgen dafür, dass die Vorschriften nach Ziffer 32 eingehalten werden.
 
-188
+189
+
+104
 
 SR 814.610
 
-103
-
 814.013
+
+Stoffverordnung
 
 9
 
-Schutz des ökologischen Gleichgewichts
-
 Übergangsbestimmungen
 
-1 Batterien oder Akkumulatoren, welche die Anforderungen nach Ziffer 31 Absätze 1–4 nicht erfüllen, dürfen noch bis zum 31. Dezember 1999 als Handelsware
+1 Batterien
+
+oder Akkumulatoren, welche die Anforderungen nach Ziffer 31 Absätze 1–4 nicht erfüllen, dürfen noch bis zum 31. Dezember 1999 als Handelsware
 eingeführt oder von einem Hersteller abgegeben werden.
-2 Gegenstände mit fest eingebauten Batterien oder Akkumulatoren, welche die Anforderungen nach Ziffer 22 und Ziffer 31 Absatz 5 nicht erfüllen, dürfen noch bis
+
+2 Gegenstände mit fest eingebauten Batterien oder Akkumulatoren, welche die An-
+
+forderungen nach Ziffer 22 und Ziffer 31 Absatz 5 nicht erfüllen, dürfen noch bis
 zum 31. Dezember 1999 als Handelsware eingeführt oder von einem Hersteller abgegeben werden.
 3 Die
 
@@ -6764,13 +6896,13 @@ Menge der zu diesem Zeitpunkt zwischengelagerten Batterien und Akkumulatoren
 sowie den Anteil, dessen Verwertung bereits vergütet worden ist, melden. Diese
 Meldung muss jeweils per 30. Juni und 31. Dezember aktualisiert werden, bis sämtliche dieser Batterien und Akkumulatoren verwertet worden sind.
 
-104
+105
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 4.11189
+Anhang 4.11190
 (Art. 9, 11, 35 und 61)
 
 Kunststoffe
@@ -6779,13 +6911,14 @@ Kunststoffe
 Verbote
 
 1 Gegenstände, die ganz oder teilweise aus cadmiumhaltigen Kunststoffen bestehen,
+
 dürfen nicht als Handelsware eingeführt oder von einem Hersteller abgegeben werden.
 2 Schaumstoffe, bei deren Herstellung ozonschichtabbauende Stoffe (Anhang 3.4)
 
 verwendet werden, sowie Gegenstände mit solchen Schaumstoffen dürfen nicht hergestellt oder eingeführt werden.
-2bis Schaumstoffe, bei deren Herstellung in der Luft stabile Stoffe (Anhang 3.5) ver-
-
-wendet werden, sowie Gegenstände mit solchen Schaumstoffen dürfen nicht abgegeben oder verwendet werden.
+2bis Schaumstoffe, bei deren Herstellung in der Luft stabile Stoffe (Anhang 3.5)
+verwendet werden, sowie Gegenstände mit solchen Schaumstoffen dürfen nicht
+abgegeben oder verwendet werden.
 3 Für Druckgaspackungen zur Herstellung von Schaumstoffen gilt Anhang 4.9.
 
 2
@@ -6819,23 +6952,21 @@ b.
 
 bbis. für die Einfuhr von Kühlgeräten, Wassererwärmern und Warmwasserspeichern mit Schaumstoffen, die teilweise halogenierte Fluorchlorkohlenwasserstoffe (Anhang 3.4) enthalten, wenn sie vor dem 1. Januar 2000 hergestellt worden sind;
 
-189
+190
+
+106
 
 Fassung gemäss Ziff. I der V vom 14. Aug. 1991 (AS 1991 1981). Bereinigt gemäss
 Ziff. I der V vom 29. Nov. 1995 (AS 1995 5505), vom 4. Nov. 1998 (AS 1999 39 1362)
 und Ziff. I 4 der V vom 30. April 2003, in Kraft seit 1. Juli 2003 (AS 2003 1345).
 
-105
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 c.
 
-für die Einfuhr sowohl von Motorfahrzeugen mit Schaumstoffen, die mit
-Hilfe vollständig halogenierter Fluorchlorkohlenwasserstoffe (Anhang 3.4)
-hergestellt worden sind, als auch von dazu gehörenden Ersatz- und Zubehörteilen mit solchen Schaumstoffen, wenn sie vor dem 1. Oktober 1994
+für die Einfuhr sowohl von Motorfahrzeugen mit Schaumstoffen, die mit Hilfe vollständig halogenierter Fluorchlorkohlenwasserstoffe (Anhang 3.4) hergestellt worden sind, als auch von dazu gehörenden Ersatz- und Zubehörteilen mit solchen Schaumstoffen, wenn sie vor dem 1. Oktober 1994
 hergestellt worden sind;
 
 d.
@@ -6850,8 +6981,9 @@ e.
 
 2bis Das Verbot nach Ziffer 1 Absatz 2bis gilt nicht, wenn nach dem Stand der Tech-
 
-nik die nötige Wärmedämmung mit anderen Materialien nicht möglich ist. Das Bundesamt erlässt für die Vollzugsbehörden nach Anhörung der betroffenen Kreise und
-der Kantone Empfehlungen190 zum Stand der Technik.
+nik die nötige Wärmedämmung mit anderen Materialien nicht möglich ist. Das
+Bundesamt erlässt für die Vollzugsbehörden nach Anhörung der betroffenen Kreise
+und der Kantone Empfehlungen191 zum Stand der Technik.
 3 Das Bundesamt kann einem Hersteller oder Importeur auf begründeten Antrag eine
 
 befristete Ausnahme vom Verbot nach Ziffer 1 Absatz 2 oder 2bis gewähren, wenn:
@@ -6868,9 +7000,8 @@ werden, als nach dem Stand der Technik nötig ist.
 
 Information der Abnehmer
 
-1 Auf kunststoffhaltigen
+1 Auf kunststoffhaltigen Erzeugnissen und Gegenständen darf die Aufschrift «In
 
-Erzeugnissen und Gegenständen darf die Aufschrift «In
 Verbrennungsanlagen für Siedlungsabfälle unschädlich vernichtbar» oder, bei Platzmangel, die Kurzform «In KVA unschädlich vernichtbar» angebracht werden, wenn:
 a.
 
@@ -6899,28 +7030,28 @@ mg/kg
 10
 mg/kg
 
-2 Hersteller und Importeure von Schaumstoffen müssen die Abnehmer auf der Etikette oder in anderer gleichwertiger Form über die im Schaumstoff enthaltenen
+2 Hersteller und Importeure von Schaumstoffen müssen die Abnehmer auf der Eti-
+
+kette oder in anderer gleichwertiger Form über die im Schaumstoff enthaltenen
 Schäumungsmittel informieren.
 
-190
-
-106
+191
 
 Bezugsquelle: Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern.
 
-814.013
+107
 
-Stoffverordnung
+814.013
 
 3a
 
+Schutz des ökologischen Gleichgewichts
+
 Meldepflicht
 
-Hersteller und Importeure von Schaumstoffen, bei deren Herstellung in der Luft stabile Stoffe verwendet werden, müssen dem Bundesamt jährlich bis zum 31. März
+Hersteller und Importeure von Schaumstoffen, bei deren Herstellung in der Luft
+stabile Stoffe verwendet werden, müssen dem Bundesamt jährlich bis zum 31. März
 melden:
-
-4
-
 a.
 
 Art und Menge der im Vorjahr in der Schweiz abgegebenen Schaumstoffe,
@@ -6931,16 +7062,18 @@ b.
 Art und Menge der in der Luft stabilen Stoffe, die in den abgegebenen
 Schaumstoffen enthalten sind.
 
+4
+
 Übergangsbestimmungen
 
 1 Das Verbot nach Ziffer 1 Absatz 2bis tritt am 1. Januar 2004 in Kraft.
 2 Die Angaben nach Ziffer 3a müssen erstmals für das Jahr 2003 gemeldet werden.
 
-107
+108
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 Anhang 4.12
 (Art. 9, 11, 35 und 61)
@@ -7002,13 +7135,13 @@ c.
 
 die aufgebrachte Menge Cadmium nicht höher ist, als es für die bestimmungsgemässe Verwendung des Gegenstandes nötig ist.
 
-108
+109
 
 814.013
 
-Stoffverordnung
-
 2
+
+Schutz des ökologischen Gleichgewichts
 
 Verzinkte Gegenstände
 
@@ -7047,20 +7180,22 @@ der Cadmiumgehalt des aufgebrachten Zinks die Höchstwerte nach Absatz 1 nicht
 
 Übergangsbestimmungen
 
-1 Cadmierte Gegenstände dürfen noch bis zum 31. August 1988 entgegen den Bestimmungen dieses Anhangs eingeführt oder abgegeben werden.
+1 Cadmierte Gegenstände dürfen noch bis zum 31. August 1988 entgegen den Be-
+
+stimmungen dieses Anhangs eingeführt oder abgegeben werden.
 2 Gegenstände, die cadmierte Bestandteile enthalten, dürfen noch bis zum 31. August
 
 1990 entgegen den Bestimmungen dieses Anhangs eingeführt oder abgegeben werden. Das Departement kann einem Hersteller serienmässig hergestellter Gegenstände
 auf Antrag eine längere Frist einräumen, wenn er nachweist, dass die Umstellung der
 Produktion innert dieser Frist wirtschaftlich nicht tragbar ist.
 
-109
+110
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
-Anhang 4.13191
+Anhang 4.13192
 (Art. 9, 11, 35 und 61)
 
 Antifoulings (Unterwasseranstriche)
@@ -7077,9 +7212,9 @@ Abgabe und Einfuhr
 1 Antifoulings dürfen, ausser zu Forschungszwecken, nicht abgegeben werden, wenn
 
 sie Trialkyl- oder Triarylzinnverbindungen enthalten.
-2 Die Bewilligungsbehörde kann
+2 Die
 
-in begründeten Fällen Ausnahmen vom Verbot
+Bewilligungsbehörde kann in begründeten Fällen Ausnahmen vom Verbot
 nach Absatz 1 gestatten, wenn der aus Trialkyl- und Triarylzinnverbindungen stammende Zinngehalt im trockenen Anstrich 1,5 Massenprozent nicht übersteigt.
 
 3 Das Einführen von Antifoulings zum privaten Eigengebrauch ist verboten.
@@ -7092,19 +7227,21 @@ braucht eine Zulassungsbewilligung.
 Übergangsbestimmungen
 
 1 Für die Abgabe gelten die Fristen nach Artikel 73a.
-2 Die Einfuhr zum gewerblichen Gebrauch im eigenen Betrieb ist ohne Zulassungsbewilligung noch bis zum 30. Juni 1989 zulässig.
+2 Die Einfuhr zum gewerblichen Gebrauch im eigenen Betrieb ist ohne Zulassungs-
 
-191
+bewilligung noch bis zum 30. Juni 1989 zulässig.
 
-110
+192
 
 Eingefügt durch Ziff. I der V vom 11. Mai 1988, in Kraft seit 1. Juli 1988 (AS 1988 911).
 
+111
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 4.14192
+Anhang 4.14193
 (Art. 9, 11, 35 und 61)
 
 Lösungsmittel
@@ -7163,24 +7300,24 @@ Ausnahmen
 1 Das Verbot nach Ziffer 2 Buchstabe a gilt nicht für Lösungsmittel, die in der Luft
 
 stabile Stoffe enthalten und in Anlagen zur Oberflächenbehandlung nach Anhang 2
-Ziffer 87 der Luftreinhalte-Verordnung vom 16. Dezember 1985193 verwendet werden.
+Ziffer 87 der Luftreinhalte-Verordnung vom 16. Dezember 1985194 verwendet werden.
 2 Das
 
 Bundesamt kann befristete Ausnahmen von den Verboten nach Ziffer 2
 gewähren, wenn:
 
-192
+193
 
 Eingefügt durch Ziff. I der V vom 14. Aug. 1991 (AS 1991 1981). Bereinigt gemäss
 Ziff. I der V vom 29. Nov. 1995 (AS 1995 5505) und Ziff. I 4 der V vom 30. April 2003,
 in Kraft seit 1. Juli 2003 (AS 2003 1345).
-193 SR 814.318.142.1
+194 SR 814.318.142.1
 
-111
+112
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 a.
 
@@ -7229,6 +7366,7 @@ c.
 nicht mit anderen Abfällen, Stoffen, Erzeugnissen oder Gegenständen vermischen.
 
 2 Vom Verbot nach Absatz 1 Buchstabe b ausgenommen ist, wer pro Jahr nicht mehr
+
 als 20 Liter von einem Stoff nach Ziffer 1 Absatz 2 verwendet.
 3 Vom Verbot nach Absatz 1 ausgenommen ist, wer die halogenierten Lösungsmitte-
 
@@ -7242,13 +7380,13 @@ Wer einem Verbraucher halogenierte Lösungsmittel in Behältern von mehr als
 20 Litern abgibt, muss diese Lösungsmittel, einschliesslich der verfahrensbedingt
 hinzugekommenen Verunreinigungen oder Zusätze, zurücknehmen oder die Rücknahme durch einen Dritten sicherstellen, wenn der Verbraucher die Rücknahme verlangt.
 
-112
+113
 
 814.013
 
-Stoffverordnung
-
 3b3
+
+Schutz des ökologischen Gleichgewichts
 
 Verwertung
 
@@ -7267,13 +7405,13 @@ für die Verwertung dieser Abfälle sorgen, wenn dies technisch möglich und
 wirtschaftlich tragbar ist und keinen unverhältnismässigen Energieverbrauch
 verursacht.
 
-113
+114
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
-Anhang 4.15194
+Anhang 4.15195
 (Art. 9, 11, 35 und 61)
 
 Kältemittel
@@ -7281,11 +7419,14 @@ Kältemittel
 
 Begriffe
 
-1 Als Kältemittel gelten Stoffe oder Erzeugnisse, die in Geräten oder Anlagen Wärme von einer tieferen auf eine höhere Temperatur transportieren.
+1 Als Kältemittel gelten Stoffe oder Erzeugnisse, die in Geräten oder Anlagen Wär-
+
+me von einer tieferen auf eine höhere Temperatur transportieren.
 2 Als ozonschichtabbauende Kältemittel gelten Kältemittel, die ozonschichtabbauen-
 
 de Stoffe (Anhang 3.4) enthalten.
 3 Als in der Luft stabile Kältemittel gelten Kältemittel, die in der Luft stabile Stoffe
+
 (Anhang 3.5) enthalten.
 4 Der Umbau des Kälte erzeugenden Teils bestehender Anlagen ist der Abgabe von
 
@@ -7312,6 +7453,9 @@ werden.
 2 Verboten ist die Herstellung, Einfuhr und Abgabe folgender Geräte und Anlagen,
 
 die mit in der Luft stabilen Kältemitteln betrieben werden:
+
+22
+
 a.
 
 Kühl- und Gefriergeräte für den Haushalt;
@@ -7328,28 +7472,25 @@ d.
 
 Klimaanlagen, die in Motorfahrzeugen verwendet werden.
 
-22
-
 Ausnahmen
 
 1 Die Verbote nach Ziffer 21 Absätze 1 Buchstabe b und 2 Buchstaben a–c gelten
 
-nicht für die Einfuhr, Ausfuhr und Abgabe von Geräten, die zu einem privaten
-Haushalt gehören.
-
-194
-
-114
+nicht für die Einfuhr, Ausfuhr und Abgabe von Geräten, die zu einem privaten Haushalt gehören.
+195
 
 Eingefügt durch Ziff. I der V vom 14. Aug. 1991 (AS 1991 1981). Fassung gemäss
 Ziff. I 2 der V vom 30. April 2003, in Kraft seit 1. Juli 2003 (AS 2003 1345).
 
+115
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-2 Das Verbot nach Ziffer 21 Absatz 2 Buchstabe d für Klimaanlagen in Motorfahrzeugen gilt nicht, wenn:
+2 Das Verbot nach Ziffer 21 Absatz 2 Buchstabe d für Klimaanlagen in Motorfahr-
 
+zeugen gilt nicht, wenn:
 a.
 
 nach dem Stand der Technik ein Ersatz fehlt; und
@@ -7359,9 +7500,10 @@ b.
 die nach dem Stand der Technik verfügbaren Massnahmen zur Vermeidung
 von Emissionen des Kältemittels getroffen worden sind.
 
-3 Das Bundesamt kann auf begründetes Gesuch befristete Ausnahmen von den Ver-
+3 Das
 
-boten nach Ziffer 21 gewähren, wenn:
+Bundesamt kann auf begründetes Gesuch befristete Ausnahmen von den
+Verboten nach Ziffer 21 gewähren, wenn:
 a.
 
 nach dem Stand der Technik ein Ersatz fehlt; und
@@ -7375,10 +7517,10 @@ von Emissionen des Kältemittels getroffen worden sind.
 
 Information der Abnehmer und der Fachleute
 
-1 Hersteller und Händler von Kühl- und Gefriergeräten müssen die Abnehmer auf
-
-der Etikette oder in anderer gleichwertiger schriftlicher Form über das im Gerät enthaltene Kältemittel informieren.
+1 Hersteller und Händler von Kühl- und Gefriergeräten müssen die Abnehmer auf der
+Etikette oder in anderer gleichwertiger schriftlicher Form über das im Gerät enthaltene Kältemittel informieren.
 2 Art und Menge des verwendeten Kältemittels müssen vom Hersteller für Fachleute
+
 unmissverständlich, dauerhaft und gut sichtbar auf dem Gerät oder der Anlage angegeben werden.
 
 24
@@ -7388,9 +7530,9 @@ Vorschriften für die Abgabe von Kältemitteln
 1 Kältemittel dürfen nur an Empfänger abgegeben werden, welche die Anforderun-
 
 gen von Artikel 45 für den Umgang mit Kältemitteln erfüllen.
-2 Einzelmengen von mehr als 100 g Kältemittel dürfen nur in Mehrwegbehältern ab-
+2 Einzelmengen von mehr als 100 g Kältemittel dürfen nur in Mehrwegbehältern
 
-gegeben werden.
+abgegeben werden.
 
 3
 31
@@ -7398,7 +7540,8 @@ gegeben werden.
 Verwendung
 Sorgfaltspflicht
 
-Wer mit Kältemitteln oder mit Geräten oder Anlagen, die Kältemittel enthalten, umgeht, muss dafür sorgen, dass die Kältemittel die Umwelt nicht gefährden können.
+Wer mit Kältemitteln oder mit Geräten oder Anlagen, die Kältemittel enthalten,
+umgeht, muss dafür sorgen, dass die Kältemittel die Umwelt nicht gefährden können.
 
 32
 321
@@ -7409,13 +7552,13 @@ Verbot
 Das Nachfüllen von ozonschichtabbauenden Kältemitteln in Geräte oder Anlagen ist
 verboten.
 
-115
+116
 
 814.013
 
-322
+Stoffverordnung
 
-Schutz des ökologischen Gleichgewichts
+322
 
 Ausnahmen
 
@@ -7465,9 +7608,9 @@ ist; für die Mitwirkung des Bundesamtes und der Kantone gilt Artikel 41 Absätz
 
 Dichtigkeitskontrolle
 
-1 Die Inhaber der folgenden Geräte und Anlagen müssen diese regelmässig, minde-
+1 Die Inhaber der folgenden Geräte und Anlagen müssen diese regelmässig, mindes-
 
-stens aber bei jedem Eingriff und bei jeder Wartung, auf ihre Dichtigkeit überprüfen
+tens aber bei jedem Eingriff und bei jeder Wartung, auf ihre Dichtigkeit überprüfen
 lassen:
 a.
 
@@ -7479,15 +7622,17 @@ b.
 Kälte- und Klimaanlagen, die in Motorfahrzeugen verwendet werden und
 ozonschichtabbauende oder in der Luft stabile Kältemittel enthalten.
 
-2 Bei Feststellung einer Undichtigkeit muss der Inhaber umgehend die Instandstellung des Geräts oder der Anlage veranlassen.
+2 Bei Feststellung einer Undichtigkeit muss der Inhaber umgehend die Instandstel-
 
-116
+lung des Geräts oder der Anlage veranlassen.
+
+117
 
 814.013
 
-Stoffverordnung
-
 35
+
+Schutz des ökologischen Gleichgewichts
 
 Wartungsheft
 
@@ -7529,12 +7674,14 @@ die Firma sowie den eigenen Namen und die Unterschrift.
 Entsorgung
 
 1 Wer Kältemittel zur Entsorgung entgegennimmt, muss dafür sorgen, dass diese die
-Umwelt nicht gefährden können.
-2 Ozonschichtabbauende und in der Luft stabile Kältemittel sind nach den
 
-Vorschriften der Verordnung vom 12. November 1986195 über den Verkehr mit Sonderabfällen (VVS) und der Technischen Verordnung vom 10. Dezember 1990196 über
-Abfälle (TVA) zu entsorgen.
-3 Wer Geräte oder Anlagen, die Kältemittel enthalten, zur Entsorgung entgegennimmt, muss die darin enthaltenen Kältemittel entnehmen und nach den Vorschriften
+Umwelt nicht gefährden können.
+2 Ozonschichtabbauende und in der Luft stabile Kältemittel sind nach den Vorschrif-
+
+ten der Verordnung vom 12. November 1986196 über den Verkehr mit Sonderabfällen (VVS) und der Technischen Verordnung vom 10. Dezember 1990197 über Abfälle (TVA) zu entsorgen.
+3 Wer Geräte oder Anlagen, die Kältemittel enthalten, zur Entsorgung entgegen-
+
+nimmt, muss die darin enthaltenen Kältemittel entnehmen und nach den Vorschriften
 der Absätze 1 und 2 entsorgen.
 
 5
@@ -7548,9 +7695,6 @@ kantonalen Behörde oder der Bundesbehörde nach Ziffer 33 Absatz 3 Buchstabe b
 melden.
 2 Die Meldung muss folgende Angaben enthalten:
 
-195
-196
-
 a.
 
 das Datum der Inbetriebnahme bzw. der Ausserbetriebnahme;
@@ -7559,14 +7703,17 @@ b.
 
 die Art und den Standort der Anlage;
 
+196
+197
+
+118
+
 SR 814.610
 SR 814.600
 
-117
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
 c.
 
@@ -7577,16 +7724,18 @@ d.
 bei der Ausserbetriebnahme: den Empfänger des Kältemittels.
 
 3 Der Inhaber einer Anlage nach Absatz 1, die vor Inkrafttreten dieses Anhangs in
+
 Betrieb genommen worden ist, muss die Angaben nach Absatz 2 bis zum
 31. Dezember 2004 melden.
 4 Die Fachfirmen machen ihre Kunden in geeigneter Weise auf die Meldepflicht
+
 aufmerksam.
 
 6
 
 Empfehlungen
 
-Das Bundesamt erlässt für die Vollzugsbehörden Empfehlungen197:
+Das Bundesamt erlässt für die Vollzugsbehörden Empfehlungen198:
 a.
 
 zum Stand der Technik nach Ziffer 33 Absatz 2;
@@ -7607,32 +7756,43 @@ zum Wartungsheft nach Ziffer 35.
 
 mit vollständig halogenierten Fluorchlorkohlenwasserstoffen oder
 Bromtrifluormethan (Anhang 3.4) dürfen noch bis zum 31. Dezember 2003 hergestellt, abgegeben und in Geräte oder Anlagen nachgefüllt werden.
-2 Kältemittel mit teilweise halogenierten Fluorchlorkohlenwasserstoffen (Anhang
-3.4) dürfen noch bis zum 31. Dezember 2009 hergestellt, eingeführt, ausgeführt, abgegeben und in Geräte oder Anlagen nachgefüllt werden.
-3 Kältemittel mit regenerierten teilweise halogenierten Fluorchlorkohlenwasserstoffen dürfen noch bis zum 31. Dezember 2014 hergestellt, eingeführt, ausgeführt, abgegeben und in Geräte oder Anlagen nachgefüllt werden.
+
+2 Kältemittel
+
+mit teilweise halogenierten Fluorchlorkohlenwasserstoffen (Anhang
+3.4) dürfen noch bis zum 31. Dezember 2009 hergestellt, eingeführt, ausgeführt,
+abgegeben und in Geräte oder Anlagen nachgefüllt werden.
+
+3 Kältemittel mit regenerierten teilweise halogenierten Fluorchlorkohlenwasserstof-
+
+fen dürfen noch bis zum 31. Dezember 2014 hergestellt, eingeführt, ausgeführt,
+abgegeben und in Geräte oder Anlagen nachgefüllt werden.
 4 Geräte und Anlagen, die Kältemittel mit teilweise halogenierten Fluorchlorkohlen-
 
 wasserstoffen (Anhang 3.4) enthalten und vor dem 1. Januar 2002 hergestellt worden
 sind, dürfen eingeführt, ausgeführt und abgegeben werden.
 5 Das Herstellungsverbot nach Ziffer 21 Absatz 2 tritt für Kühl- und Gefriergeräte
+
 für den Haushalt, Geräte zum Entfeuchten und Klimageräte am 1. Januar 2005 in
 Kraft.
-6 Das Verbot der Einfuhr und Abgabe nach Ziffer 21 Absatz 2 gilt nicht für Kühlund Gefriergeräte für den Haushalt, Geräte zum Entfeuchten und Klimageräte, die
+6 Das Verbot der Einfuhr und Abgabe nach Ziffer 21 Absatz 2 gilt nicht für Kühl-
+
+und Gefriergeräte für den Haushalt, Geräte zum Entfeuchten und Klimageräte, die
 vor dem 1. Januar 2005 hergestellt worden sind.
 7 Die Bewilligungspflicht nach Ziffer 33, die Pflicht zur Durchführung einer Dichtigkeitskontrolle nach Ziffer 34 und die Pflicht zur Führung eines Wartungshefts
 nach Ziffer 35 treten am 1. Januar 2004 in Kraft.
 
-197
-
-118
+198
 
 Bezugsquelle: Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern.
 
+119
+
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 4.16198
+Anhang 4.16199
 (Art. 9, 11, 35 und 61)
 
 Löschmittel
@@ -7640,7 +7800,9 @@ Löschmittel
 
 Begriffe
 
-1 Als ozonschichtabbauende Löschmittel gelten Löschmittel, die ozonschichtabbauende Stoffe (Anhang 3.4) enthalten.
+1 Als ozonschichtabbauende Löschmittel gelten Löschmittel, die ozonschichtabbau-
+
+ende Stoffe (Anhang 3.4) enthalten.
 2 Als in der Luft stabile Löschmittel gelten Löschmittel, die in der Luft stabile Stoffe
 
 (Anhang 3.5) enthalten.
@@ -7663,8 +7825,6 @@ Ausnahmen
 Das Verbot nach Ziffer 21 gilt nicht:
 a.
 
-198
-
 für das Abgeben oder Einführen zum Zwecke der Unschädlichmachung;
 
 b.
@@ -7686,17 +7846,19 @@ Armee oder in Atomanlagen nach dem Stand der Technik der Brandverhütung ohne de
 Löschmittel nicht ausreichend gewährleistet ist; in weiteren, vergleichbaren
 Fällen kann das Bundesamt den Inhabern von Einzelobjekten befristete Ausnahmen gewähren.
 
+199
+
+120
+
 Eingefügt durch Ziff. I der V vom 14. Aug. 1991 (AS 1991 1981). Fassung gemäss Ziff. I
 der V vom 29. Nov. 1995 (AS 1995 5505). Bereinigt durch Ziff. I 4 der V vom 30. April
 2003, in Kraft seit 1. Juli 2003 (AS 2003 1345).
 
-119
-
 814.013
 
-23
+Stoffverordnung
 
-Schutz des ökologischen Gleichgewichts
+23
 
 Ausfuhr
 
@@ -7714,9 +7876,10 @@ Verwendung und Entsorgung
 welt gelangen, ausser bei der Bekämpfung von Bränden. Verboten ist insbesondere
 die Verwendung bei Übungen und Tests.
 2 Die Inhaber von nicht mehr gebrauchten ozonschichtabbauenden oder in der Luft
+
 stabilen Löschmitteln (Löschmittelabfälle) müssen diese nach den Vorschriften der
-Verordnung vom 12. November 1986199 über den Verkehr mit Sonderabfällen und
-der Technischen Verordnung vom 10. Dezember 1990200 über Abfälle entsorgen.
+Verordnung vom 12. November 1986200 über den Verkehr mit Sonderabfällen und
+der Technischen Verordnung vom 10. Dezember 1990201 über Abfälle entsorgen.
 Ozonschichtabbauende Löschmittelabfälle dürfen nur ausgeführt werden, wenn sie
 unschädlich gemacht, beseitigt oder nach der Behandlung wieder eingeführt werden.
 
@@ -7724,7 +7887,7 @@ unschädlich gemacht, beseitigt oder nach der Behandlung wieder eingeführt werd
 
 Richtlinien
 
-Das Bundesamt erlässt Richtlinien201 über die Ausfuhr und die sachgerechte Entsorgung ozonschichtabbauender Löschmittel.
+Das Bundesamt erlässt Richtlinien202 über die Ausfuhr und die sachgerechte Entsorgung ozonschichtabbauender Löschmittel.
 
 5
 
@@ -7736,7 +7899,13 @@ Information des Bundesamtes
 51
 
 1 Die Inhaber von Geräten, die mehr als 8 kg ozonschichtabbauende Löschmittel
-enthalten, oder von stationären Anlagen mit solchen Löschmitteln müssen dem Bundesamt mitteilen:
+
+enthalten, oder von stationären Anlagen mit solchen Löschmitteln müssen dem
+Bundesamt mitteilen:
+
+200
+201
+202
 
 a.
 
@@ -7750,23 +7919,18 @@ c.
 
 die Art des geschützten Objektes;
 
-d.
-
-das Datum der Beschaffung oder der Installation.
-
-199
-200
-201
-
-120
-
 SR 814.610
 SR 814.600
 Bezugsquelle: Bundesamt für Umwelt, Wald und Landschaft, 3003 Bern
 
-814.013
+121
 
-Stoffverordnung
+814.013
+d.
+
+Schutz des ökologischen Gleichgewichts
+
+das Datum der Beschaffung oder der Installation.
 
 2 Die Inhaber von Geräten, die mehr als 8 kg in der Luft stabile Löschmittel enthal-
 
@@ -7796,7 +7960,9 @@ Wartung
 
 Inhaber von Geräten, die ozonschichtabbauende oder in der Luft stabile
 Löschmittel enthalten, müssen ihre Geräte alle drei Jahre fachgerecht warten.
+
 2 Die Inhaber von stationären Anlagen, die ozonschichtabbauende oder in der Luft
+
 stabile Löschmittel enthalten, müssen ihre Anlagen einmal jährlich fachgerecht warten.
 
 53
@@ -7836,16 +8002,16 @@ e.
 
 die Menge nicht mehr gebrauchter Löschmittel, welche der Behandlung zugeführt wurde;
 
+122
+
+Stoffverordnung
+
 f.
-
-die Menge der nach einer Verwertung im Ausland wieder eingeführten
-Löschmittel (Ziff. 22 Bst. d).
-
-121
 
 814.013
 
-Schutz des ökologischen Gleichgewichts
+die Menge der nach einer Verwertung im Ausland wieder eingeführten
+Löschmittel (Ziff. 22 Bst. d).
 
 2 Die Angaben müssen sich auf das Vorjahr beziehen und aufgeschlüsselt sein nach:
 
@@ -7865,13 +8031,13 @@ der Art der Behandlung.
 
 bei der Ausfuhr die ausgeführte Menge und die Bestätigung nach Ziffer 23 bekanntgeben.
 
-122
+123
 
 814.013
 
-Stoffverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 4.17202
+Anhang 4.17203
 (Art. 9, 11, 35 und 61)
 
 Bleihaltige Flaschenkapseln
@@ -7899,18 +8065,18 @@ enthalten.
 nahme für die Verwendung von bleihaltigen Flaschenkapseln gewähren, wenn es
 sich um Kleinmengen aus aussereuropäischen Ländern handelt, in denen die Verwendung bleifreier Flaschenkapseln noch nicht üblich ist.
 
-202
+203
+
+124
 
 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5505).
 
-123
-
 814.013
 
-Schutz des ökologischen Gleichgewichts
+Stoffverordnung
 
-Anhang 5203
+Anhang 5204
 (Art. 67)
 
 Gebühren für Dienstleistungen und Verfügungen
@@ -7933,9 +8099,9 @@ Gebührenbemessung
 1 Die Gebühren für Dienstleistungen werden in der Regel nach Gebührenansätzen
 
 bemessen.
-2 Für Dienstleistungen ohne Gebührenansatz werden die Gebühren nach Zeitauf-
+2 Für Dienstleistungen ohne Gebührenansatz werden die Gebühren nach Zeitaufwand
 
-wand bemessen.
+bemessen.
 
 3
 
@@ -7944,7 +8110,7 @@ Auslagen
 Als Auslagen gelten die Kosten, die für die einzelne Dienstleistung zusätzlich anfallen, namentlich:
 a.
 
-Honorare nach der Verordnung vom 1. Oktober 1973204 über Entschädigungen für Kommissionsmitglieder, Experten und Beauftragte;
+Honorare nach der Verordnung vom 1. Oktober 1973205 über Entschädigungen für Kommissionsmitglieder, Experten und Beauftragte;
 
 b.
 
@@ -7962,21 +8128,21 @@ e.
 
 Kosten für Arbeiten, welche das Bundesamt durch Dritte erstellen lässt.
 
-203
+204
 
 Bereinigt gemäss Ziff. I der V vom 29. Nov. 1995 (AS 1995 5505) und Ziff. I der V vom
 4. Nov. 1998 (AS 1999 39 1362).
-204 [AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
+205 [AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
 Siehe heute die V des EFD vom 12. Dez. 1996 über die Taggelder und Vergütungen der
 Mitglieder ausserparlamentarischer Kommissionen (SR 172.311).
 
-124
+125
 
 814.013
 
-Stoffverordnung
-
 4
+
+Schutz des ökologischen Gleichgewichts
 
 Gebührenverfügung; Rechtsmittel
 
@@ -8054,10 +8220,4 @@ für Schreibarbeiten die Höhe der Gebühr je Seite.
 die Prüfung von Wiedererwägungsgesuchen können Gebühren von bis zu
 50 Prozent der vom Departement festgelegten Ansätze erhoben werden.
 
-125
-
-814.013
-
 126
-
-Schutz des ökologischen Gleichgewichts
