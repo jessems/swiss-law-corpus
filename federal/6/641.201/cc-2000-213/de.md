@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Verordnung vom 29. März 2000 zum Bundesgesetz über die Mehrwertsteuer (MWSTGV)"
 short: "MWSTGV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Mehrwertsteuer
 641.201
 
 (MWSTGV)
-vom 29. März 2000 (Stand am 30. Mai 2000)
+vom 29. März 2000 (Stand am 28. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 2. September 19991 über die Mehrwertsteuer
@@ -645,8 +645,7 @@ b.
 diplomatische Vertreter, Konsularbeamte und Hohe Beamte internationaler
 Organisationen (begünstigte Personen). Dazu zählen auch die unter dem
 Titel der Familienzusammenführung aufgenommenen Familienangehörigen
-der genannten Personen, sofern sie denselben diplomatischen Status wie
-diese geniessen.
+der genannten Personen, sofern sie denselben diplomatischen Status wie diese geniessen.
 
 2 Keinen Anspruch auf Steuerentlastung haben Personen mit Schweizer Bürgerrecht.
 3 Die Entlastung von der Mehrwertsteuer wird durch die Steuerbefreiung nach den
@@ -966,16 +965,16 @@ Art. 35
 Medikamente
 
 Als Medikamente im Sinne von Artikel 36 Absatz 1 Buchstabe a Ziffer 8 des Gesetzes gelten:
-a.
+a.14 verwendungsfertige Arzneimittel und Tierarzneimittel-Vormischungen, die
+in die Abgabekategorien A bis D eingeteilt sind;
+abis.15 verwendungsfertige Arzneimittel im Sinne von Artikel 9 Absatz 2 Buchstaben b und c des Heilmittelgesetzes vom 15. Dezember 200016;
+b.17 verwendungsfertige homöopathische und anthroposophische Arzneimittel,
+soweit sie der Heilmittelgesetzgebung entsprechen;
 
-pharmazeutische Spezialitäten, deren Abgabe im Detailhandel nach den Abgrenzungskriterien der Interkantonalen Kontrollstelle für Heilmittel (IKS)
-nur in Apotheken und Drogerien zulässig ist (konfektionierte Arzneimittel
-nach Liste A-D sowie Hausspezialitäten);
-
-b.
-
-im Voraus serienmässig konfektionierte, in gebrauchsfertiger Form im Handel erhältliche und den Richtlinien der IKS entsprechende homöopathische
-und anthroposophische Medikamente;
+14
+15
+16
+17
 
 c.
 
@@ -987,12 +986,23 @@ d.
 Blutprodukte (Blutderivate und Blutkomponenten), die aus menschlichem
 oder tierischem Vollblut gewonnen werden und für die unmittelbare Anwendung am Menschen oder Tier bestimmt sind;
 
+Fassung gemäss Ziff. II 4 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294).
+Eingefügt durch Ziff. II 4 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294).
+SR 812.21
+Fassung gemäss Ziff. II 4 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294).
+
+15
+
+641.201
+
+Steuern
+
 e.
 
-immunbiologische Erzeugnisse, die zur Verhütung, Erkennung (in vivo)
-oder Behandlung von übertragbaren Krankheiten des Menschen oder des
-Tiers verwendet werden und beim Bundesamt für Gesundheit oder beim
-Bundesamt für Veterinärwesen registriert sind;
+... 18
 
 f.
 
@@ -1003,11 +1013,6 @@ appliziert werden (in vivo);
 g.
 
 radioaktive Isotope, die für medizinische Zwecke bestimmt sind.
-15
-
-641.201
-
-Steuern
 
 12. Abschnitt: Münz- und Feingold
 (Art. 90 Abs. 2 Bst. d MWSTG)
@@ -1020,7 +1025,7 @@ Steuerbefreiung
 
 a.
 
-staatlich geprägten Goldmünzen der Zolltarifnummern14 7118.9010 und
+staatlich geprägten Goldmünzen der Zolltarifnummern19 7118.9010 und
 9705.0000;
 
 b.
@@ -1062,6 +1067,18 @@ Verlagerung der Entrichtung der Steuer auf der Einfuhr
 schuldete Steuer nicht der Eidgenössischen Zollverwaltung entrichten, sondern sie
 in der periodischen Steuerabrechnung mit der Eidgenössischen Steuerverwaltung
 deklarieren und als Vorsteuer abziehen will, bedarf hierzu einer Bewilligung.
+18
+19
+
+16
+
+Aufgehoben durch Ziff. II 4 der V vom 17. Okt. 2001 (AS 2001 3294).
+SR 632.10 Anhang
+
+Mehrwertsteuer - V
+
+641.201
+
 2 Die Bewilligung wird von der Eidgenössischen Steuerverwaltung erteilt.
 3 Bestehen Zweifel darüber, ob die Voraussetzungen für die Verlagerung der Ein-
 
@@ -1069,18 +1086,7 @@ fuhrsteuer erfüllt sind, erhebt die Eidgenössische Zollverwaltung die Steuer.
 4 Die Eidgenössische Steuerverwaltung regelt den Vollzug im Einvernehmen mit der
 
 Eidgenössischen Zollverwaltung.
-
-14
-
-16
-
-SR 632.10 Anhang
-
-Mehrwertsteuer - V
-
 Art. 39
-
-641.201
 
 Bewilligungsvoraussetzungen
 
@@ -1139,14 +1145,14 @@ Nichterhebung der Inlandumsatzsteuer
 1 Soweit Gegenstände im Sinne von Artikel 39 Absatz 1 Buchstabe b nach der Ein-
 
 fuhr im Inland noch bearbeitet oder verarbeitet werden, kann der steuerpflichtigen
-Person bewilligt werden, die bearbeiteten oder verarbeiteten Gegenstände ohne Berechnung der Steuer an andere steuerpflichtige Personen zu liefern.
-2 Die Artikel 39, 40 und 41 sind sinngemäss anwendbar.
-
 17
 
 641.201
 
 Steuern
+
+Person bewilligt werden, die bearbeiteten oder verarbeiteten Gegenstände ohne Berechnung der Steuer an andere steuerpflichtige Personen zu liefern.
+2 Die Artikel 39, 40 und 41 sind sinngemäss anwendbar.
 
 14. Abschnitt:
 Papierlose Übermittlung und Aufbewahrung von Daten und
@@ -1189,7 +1195,7 @@ direkten Zugriff auf die elektronisch oder in vergleichbarer Weise aufbewahrten
 Daten zu ermöglichen.
 2 Bezüglich elektronisch oder in vergleichbarer Weise geführter und aufbewahrter
 
-Geschäftsbücher, Buchungsbelege und Geschäftskorrespondenz sind die Vorschriften des Artikels 957 des Obligationenrechts (OR)15 sinngemäss anwendbar.
+Geschäftsbücher, Buchungsbelege und Geschäftskorrespondenz sind die Vorschriften des Artikels 957 des Obligationenrechts (OR)20 sinngemäss anwendbar.
 Art. 45
 
 Ausführungsbestimmungen
@@ -1197,8 +1203,7 @@ Ausführungsbestimmungen
 Das Eidgenössische Finanzdepartement ist zuständig, Bestimmungen technischer,
 organisatorischer und verfahrenstechnischer Natur zu erlassen, um die Sicherheit
 und Kontrolle elektronisch oder in vergleichbarer Weise übermittelter und aufbewahrter Daten und Informationen nach den Bestimmungen dieses Abschnitts angemessen zu gewährleisten.
-
-15
+20
 
 18
 
@@ -1216,24 +1221,24 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 26. Juni 199516 über die Entlastung von der Mehrwertsteuer für diplomatische Missionen, ständige Missionen, konsularische Posten und internationale Organisationen sowie bestimmte Kategorien von Personen;
+die Verordnung vom 26. Juni 199521 über die Entlastung von der Mehrwertsteuer für diplomatische Missionen, ständige Missionen, konsularische Posten und internationale Organisationen sowie bestimmte Kategorien von Personen;
 
 b.
 
-die Verordnung vom 14. Dezember 199417 über die Erstattung der Mehrwertsteuer an Abnehmer mit Wohn- oder Geschäftssitz im Ausland;
+die Verordnung vom 14. Dezember 199422 über die Erstattung der Mehrwertsteuer an Abnehmer mit Wohn- oder Geschäftssitz im Ausland;
 
 c.
 
-die Verordnung vom 14. Dezember 199418 über die Umschreibung der zum
+die Verordnung vom 14. Dezember 199423 über die Umschreibung der zum
 reduzierten Satz besteuerten Gegenstände;
 
 d.
 
-die Verordnung vom 14. Dezember 199419 über die Besteuerung der Umsätze und der Einfuhr von Münz- und Feingold;
+die Verordnung vom 14. Dezember 199424 über die Besteuerung der Umsätze und der Einfuhr von Münz- und Feingold;
 
 e.
 
-die Verordnung vom 14. Dezember 199420 über die Verlagerung der Steuerentrichtung.
+die Verordnung vom 14. Dezember 199425 über die Verlagerung der Steuerentrichtung.
 
 Art. 47
 
@@ -1250,11 +1255,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-16
-17
-18
-19
-20
+21
+22
+23
+24
+25
 
 [AS 1995 2888]
 [AS 1994 3162]

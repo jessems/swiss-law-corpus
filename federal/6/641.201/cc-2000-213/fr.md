@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée (OLTVA)"
 short: "OLTVA"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur la TVA
 641.201
 
 (OLTVA)
-du 29 mars 2000 (Etat le 30 mai 2000)
+du 29 mars 2000 (Etat le 28 décembre 2001)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA;
@@ -213,8 +213,7 @@ cas de facturation de forfaits conventionnels.
 qu’il s’agit d’un traitement médical.
 3 Si les conditions énoncées aux al. 1 et 2 ne sont pas remplies, les prestations par-
 
-tielles qui sont imposables doivent être estimées dans les limites du pouvoir
-d’appréciation.
+tielles qui sont imposables doivent être estimées dans les limites du pouvoir d’appréciation.
 
 Section 3
 
@@ -691,7 +690,7 @@ a.
 les missions diplomatiques, les missions permanentes, les postes consulaires
 et les organisations internationales (institutions bénéficiaires);
 [RO 1991 1288, 1993 1962 art. 36 ch. 2, 1999 ch. II 1. RO 2000 1227 annexe ch. I 2].
-Voir actuellement l'O du 23 fév. 2000 sur l'informatique dans l'administration fédérale
+Voir actuellement l’O du 23 fév. 2000 sur l’informatique dans l’administration fédérale
 (RS 172.010.58).
 RS 235.11
 RS 152.1
@@ -1007,16 +1006,30 @@ Art. 35
 Médicaments
 
 Sont réputés médicaments au sens de l’art. 36, al. 1, let. a, ch. 8, de la loi:
-a.
+a.14 les médicaments prêts à l’emploi et les prémélanges pour aliments médicamenteux à usage vétérinaire classés dans les catégories de remise A à D;
+abis.15 les médicaments prêts à l’emploi au sens de l’art. 9, al. 2, let. b et c de la
+loi du 15 décembre 2000 sur les produits thérapeutiques16;
+b.17 les médicaments homéopathiques et anthroposophiques prêts à l’emploi
+dans la mesure où ils correspondent à la législation sur les produits thérapeutiques;
 
-les spécialités pharmaceutiques dont la vente au détail n’est autorisée que
-dans les pharmacies et les drogueries, conformément aux principes de délimitation de l’Office intercantonal de contrôle des médicaments (OICM; médicaments confectionnés figurant dans les listes A à D et spécialités de
-comptoir);
+14
+15
+16
+17
 
-b.
+Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Introduite par le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3294).
+RS 812.21
+Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
 
-les médicaments homéopathiques et anthroposophiques confectionnés
-d’avance en série, mis sur le marché sous une forme prête à l’emploi et correspondant aux directives idoines de l’OICM;
+15
+
+641.201
+
+Impôts
 
 c.
 
@@ -1030,17 +1043,9 @@ les produits sanguins (dérivés et composants du sang) obtenus à partir de
 sang total humain ou animal et destinés à l’application directe à l’homme ou
 aux animaux;
 
-15
-
-641.201
-
-Impôts
-
 e.
 
-les produits immunobiologiques enregistrés à l’Office fédéral de la santé publique ou à l’Office vétérinaire fédéral et qui sont utilisés pour prévenir,
-diagnostiquer (in vivo) ou traiter des maladies transmissibles de l’homme ou
-des animaux;
+...18
 
 f.
 
@@ -1065,7 +1070,7 @@ Exonération de l’impôt
 a.
 
 les monnaies d’or émises par des Etats, des numéros 7118.9010 et
-9705.0000 du tarif douanier14;
+9705.0000 du tarif douanier19;
 
 b.
 
@@ -1083,9 +1088,9 @@ d.
 l’or sous forme de déchets ou de rebuts.
 
 2 Sont également réputés être de l’or au sens de l’al. 1, let. c et d, les alliages qui
+
 contiennent en poids 2 % ou plus d’or ou qui, comprenant du platine, contiennent
 plus d’or que de platine.
-
 Art. 37
 
 Déduction de l’impôt préalable
@@ -1094,7 +1099,19 @@ L’impôt grevant les livraisons et les importations de biens ainsi que les pre
 de services, affectées à des opérations et à des importations au sens de l’art. 36, est
 déductible au titre de l’impôt préalable.
 
+18
+19
+
+16
+
+Abrogée par le ch. II 4 de l'O du 17 oct. 2001 (RO 2001 3294).
+RS 632.10 annexe
+
+Ordonnance relative à la loi sur la TVA
+
 Section 13
+
+641.201
 
 Report du paiement de l’impôt
 (art. 90, al. 2, let. e, LTVA)
@@ -1106,17 +1123,6 @@ Report du paiement de l’impôt à l’importation
 1 L’assujetti qui désire ne pas acquitter à l’Administration fédérale des douanes
 
 l’impôt dû sur l’importation de biens, mais déclarer celui-ci dans les décomptes
-
-14
-
-16
-
-RS 632.10 annexe
-
-Ordonnance relative à la loi sur la TVA
-
-641.201
-
 d’impôt périodiques remis à l’Administration fédérale des contributions et le déduire
 au titre de l’impôt préalable, doit obtenir une autorisation.
 2 L’autorisation est délivrée par l’Administration fédérale des contributions.
@@ -1175,17 +1181,16 @@ Retrait de l’autorisation
 déroulement de la procédure ou s’il a enfreint les prescriptions fiscales. Dans les cas
 de peu de gravité, le maintien de l’autorisation peut être subordonné à la fourniture
 de sûretés destinées à couvrir les prétentions présumées.
-2 Aucune nouvelle autorisation ne pourra être accordée dans les cinq ans qui sui-
-
-vront la fin de l’année au cours de laquelle un retrait sera entré en force.
-
 17
 
 641.201
 
-Art. 42
-
 Impôts
+
+2 Aucune nouvelle autorisation ne pourra être accordée dans les cinq ans qui sui-
+
+vront la fin de l’année au cours de laquelle un retrait sera entré en force.
+Art. 42
 
 Non-perception de l’impôt sur les opérations réalisées sur
 le territoire suisse
@@ -1236,19 +1241,15 @@ garantir que ces données et ces informations puissent être lisibles en tout te
 fédérale des contributions d’accéder directement aux données conservées électroniquement ou de façon analogue.
 2 En ce qui concerne la tenue et la conservation par un moyen électronique ou de
 façon analogue des livres comptables, des pièces comptables et de la correspondance
-commerciale, les prescriptions de l’art. 957 du code des obligations (CO)15 sont applicables par analogie.
-
-15
 
 18
 
-RS 220
-
 Ordonnance relative à la loi sur la TVA
 
-Art. 45
-
 641.201
+
+commerciale, les prescriptions de l’art. 957 du code des obligations (CO)20 sont applicables par analogie.
+Art. 45
 
 Dispositions d’exécution
 
@@ -1268,26 +1269,26 @@ Sont abrogées:
 a.
 
 l’ordonnance du 26 juin 1995 relative au dégrèvement de la taxe sur la valeur ajoutée pour les missions diplomatiques, les missions permanentes, les
-postes consulaires et les organisations internationales, ainsi que pour certaines catégories de personnes16;
+postes consulaires et les organisations internationales, ainsi que pour certaines catégories de personnes21;
 
 b.
 
 l’ordonnance du 14 décembre 1994 régissant le remboursement de l’impôt à
-des destinataires dont le domicile ou le siège social est à l’étranger17;
+des destinataires dont le domicile ou le siège social est à l’étranger22;
 
 c.
 
-l’ordonnance du 14 décembre 1994 relative à la délimitation des biens imposables au taux réduit18;
+l’ordonnance du 14 décembre 1994 relative à la délimitation des biens imposables au taux réduit23;
 
 d.
 
 l’ordonnance du 14 décembre 1994 relative à l’imposition des opérations et
-de l’importation de monnaies d’or et d’or fin19;
+de l’importation de monnaies d’or et d’or fin24;
 
 e.
 
 l’ordonnance du 14 décembre 1994 relative au report du paiement de
-l’impôt20.
+l’impôt25.
 
 Art. 47
 
@@ -1299,18 +1300,14 @@ assujettis n’ont pas le droit de transmettre, de recevoir ni de conserver excl
 sont pertinentes pour la déduction de l’impôt préalable, pour la perception ou pour
 le recouvrement de l’impôt.
 
-Art. 48
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2001.
-
-16
-17
-18
-19
 20
+21
+22
+23
+24
+25
 
+RS 220
 [RO 1995 2888]
 [RO 1994 3162]
 [RO 1994 3164]
@@ -1321,6 +1318,12 @@ La présente ordonnance entre en vigueur le 1er janvier 2001.
 
 641.201
 
-20
+Art. 48
 
 Impôts
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2001.
+
+20
