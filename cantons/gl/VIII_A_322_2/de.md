@@ -1,0 +1,27 @@
+---
+jurisdiction: "GL"
+number: "VIII A/322/2"
+title: "Gewährung von Ruhegehältern an Hebammen"
+lang: "de"
+version: "1965-05-02"
+source: "https://www.lexfind.ch/tolv/34949/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7041"
+format: "pdf"
+---
+
+Kanton Glarus
+1995
+
+VIII A/322/2
+
+Gewährung von Ruhegehältern an Hebammen
+(Erlassen von der Landsgemeinde am 2. Mai 1965)
+
+1. Die Hebammen, die noch nicht sechzig Jahre alt sind, werden verpflichtet, eine Gruppenversicherung abzuschliessen. Die Prämien werden zu
+1/3 vom Kanton, zu 1/3 von der oder den betreuten Gemeinden und zu 1/3
+von der versicherten Hebamme entrichtet.
+2. Den heute über 60 Jahre alten Hebammen wird ein Ruhegehalt von 2000
+Franken ausbezahlt, an welches vom Kanton die Hälfte und die andere
+Hälfte von der oder den betreuten Gemeinden geleistet wird.
+
+1. 7.1995 – 20
