@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convention du 14 novembre 1970 concernant les mesures à prendre pour interdire et empêcher l'importation, l'exportation et le transfert de propriété illicites des biens culturels"
 lang: "fr"
-version: "2004-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20040103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20040103-fr-pdf-a.pdf"
+version: "2005-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20050308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20050308-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 12 juin 20031
 Instrument de ratification déposé par la Suisse le 3 octobre 2003
 Entrée en vigueur pour la Suisse le 3 janvier 2004
 
-(Etat le 15 juin 2004)
+(Etat le 29 mars 2005)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -283,14 +283,15 @@ danger par certains pillages archéologiques ou ethnologiques peut faire appel a
 Etats qui sont concernés. Les Etats parties à la présente Convention s’engagent à
 participer à toute opération internationale concertée dans ces circonstances, en vue
 de déterminer et d’appliquer les mesures concrètes nécessaires, y compris le contrôle
-de l’exportation, de l’importation et du commerce international des biens culturels
-spécifiques concernés. En attendant un accord, chaque Etat concerné prendra, dans
+
 5
 
 0.444.1
 
 Arts. Culture
 
+de l’exportation, de l’importation et du commerce international des biens culturels
+spécifiques concernés. En attendant un accord, chaque Etat concerné prendra, dans
 la mesure du possible, des dispositions provisoires pour prévenir un dommage irrémédiable au patrimoine culturel de l’Etat demandeur.
 Art. 10
 Les Etats parties à la présente Convention s’engagent:
@@ -335,17 +336,17 @@ b)
 à faire en sorte que leurs services compétents collaborent en vue de faciliter
 la restitution, à qui de droit, dans les délais les plus rapides des biens culturels exportés illicitement;
 
+Mesures à prendre pour interdire et empêcher l'importation, l'exportation
+et le transfert de propriété illicites des biens culturels
+
+0.444.1
+
 c)
 
 à admettre une action de revendication de biens culturels perdus ou volés
 exercée par le propriétaire légitime ou en son nom;
 
-Mesures à prendre pour interdire et empêcher l'importation, l'exportation
-et le transfert de propriété illicites des biens culturels
-
 d)
-
-0.444.1
 
 à reconnaître, en outre, le droit imprescriptible de chaque Etat partie à la présente Convention de classer et déclarer inaliénables certains biens culturels
 qui, de ce fait, ne doivent pas être exportés, et à faciliter la récupération par
@@ -381,17 +382,16 @@ c)
 
 la coordination et les bons offices.
 
-2. L’Organisation des Nations Unies pour l’éducation, la science et la culture peut,
-de sa propre initiative, entreprendre des recherches et publier des études sur les problèmes relatifs à la circulation illicite des biens culturels.
-3. A cette fin, l’Organisation des Nations Unies pour l’éducation, la science et la
-culture peut également recourir à la coopération de toute organisation non gouvernementale compétente.
-
 7
 
 0.444.1
 
 Arts. Culture
 
+2. L’Organisation des Nations Unies pour l’éducation, la science et la culture peut,
+de sa propre initiative, entreprendre des recherches et publier des études sur les problèmes relatifs à la circulation illicite des biens culturels.
+3. A cette fin, l’Organisation des Nations Unies pour l’éducation, la science et la
+culture peut également recourir à la coopération de toute organisation non gouvernementale compétente.
 4. L’Organisation des Nations Unies pour l’éducation, la science et la culture est
 habilitée à faire, de sa propre initiative, des propositions aux Etats parties en vue de
 la mise en œuvre de la présente Convention.
@@ -419,20 +419,21 @@ l’égard des Etats qui auront déposés leurs instruments respectifs de ratifi
 d’acceptation ou d’adhésion à cette date ou antérieurement. Elle entrera en vigueur
 pour chaque autre Etat trois mois après le dépôt de son instrument de ratification,
 d’acceptation ou d’adhésion.
-Art. 22
-Les Etats parties à la présente Convention reconnaissent que celle-ci est applicable
-non seulement à leurs territoires métropolitains mais aussi aux territoires dont ils
-assurent les relations internationales; ils s’engagent à consulter, si nécessaire, les
-gouvernements ou autres autorités compétentes desdits territoires, au moment de la
-ratification, de l’acceptation ou de l’adhésion, ou auparavant, en vue d’obtenir
-l’application de la Convention à ces territoires, ainsi qu’à notifier au Directeur géné8
+
+8
 
 Mesures à prendre pour interdire et empêcher l'importation, l'exportation
 et le transfert de propriété illicites des biens culturels
 
 0.444.1
 
-ral de l’Organisation des Nations Unies pour l’éducation, la science et la culture, les
+Art. 22
+Les Etats parties à la présente Convention reconnaissent que celle-ci est applicable
+non seulement à leurs territoires métropolitains mais aussi aux territoires dont ils
+assurent les relations internationales; ils s’engagent à consulter, si nécessaire, les
+gouvernements ou autres autorités compétentes desdits territoires, au moment de la
+ratification, de l’acceptation ou de l’adhésion, ou auparavant, en vue d’obtenir
+l’application de la Convention à ces territoires, ainsi qu’à notifier au Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture, les
 territoires auxquels la Convention s’appliquera, cette ratification devant prendre effet trois mois après la date de sa réception.
 Art. 23
 1. Chacun des Etats parties à la présente Convention aura la faculté de dénoncer la
@@ -457,14 +458,6 @@ révision.
 convention n’en dispose autrement, la présente Convention cesserait d’être ouverte à
 la ratification, à l’acceptation ou à l’adhésion, à partir de la date d’entrée en vigueur
 de la nouvelle convention portant révision.
-Art. 26
-Conformément à l’art. 102 de la Charte des Nations Unies2, la présente Convention
-sera enregistrée au Secrétariat des Nations Unies à la requête du Directeur général de
-l’Organisation des Nations Unies pour l’éducation, la science et la culture.
-En foi de quoi, ont apposé leur signature, ce dix-septième jour de novembre 1970.
-2
-
-RS 0.120
 
 9
 
@@ -472,6 +465,11 @@ RS 0.120
 
 Arts. Culture
 
+Art. 26
+Conformément à l’art. 102 de la Charte des Nations Unies2, la présente Convention
+sera enregistrée au Secrétariat des Nations Unies à la requête du Directeur général de
+l’Organisation des Nations Unies pour l’éducation, la science et la culture.
+En foi de quoi, ont apposé leur signature, ce dix-septième jour de novembre 1970.
 Fait à Paris, ce dix-septième jour de novembre 1970, en deux exemplaires authentiques portant la signature du Président de la Conférence générale, réunie en sa seizième session, et du Directeur général de l’Organisation des Nations Unies pour
 l’éducation, la science et la culture, qui seront déposés dans les archives de
 l’Organisation des Nations Unies pour l’éducation, la science et la culture, et dont
@@ -483,14 +481,18 @@ science et la culture à sa seizième session, qui s’est tenue à Paris et qui
 close le quatorzième jour de novembre 1970.
 (Suivent les signatures)
 
+2
+
 10
+
+RS 0.120
 
 Mesures à prendre pour interdire et empêcher l'importation, l'exportation
 et le transfert de propriété illicites des biens culturels
 
 0.444.1
 
-Champ d’application de la convention le 21 janvier 2004
+Champ d’application le 8 mars 2005
 Etats parties
 
 Ratification
@@ -498,6 +500,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Afrique du Sud
 Algérie
 Angola
 Arabie Saoudite
@@ -525,21 +528,20 @@ Colombie
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
+Côte d'Ivoire
 Costa Rica
-Côte d’Ivoire
 Croatie
 Cuba
-Danemark*
+Danemarka
+Groenland
 Egypte
 El Salvador
 Equateur
 Espagne
 Estonie
 Etats-Unis
-Finlande
-France
-Gabon
 
+18 décembre
 24 juin
 7 novembre
 8 septembre
@@ -567,23 +569,22 @@ Gabon
 23 septembre
 13 mai
 14 février
-6 mars
 30 octobre
+6 mars
 6 juillet
 30 janvier
 26 mars
+27 mai
 5 avril
 20 février
 24 mars
 10 janvier
 27 octobre
 2 septembre
-14 juin
-7 janvier
-29 août
 
 Entrée en vigueur
 
+2003
 1974
 1991
 1976
@@ -611,21 +612,20 @@ Entrée en vigueur
 1974
 1983
 1983
-1996
 1990
+1996
 1992 S
 1980
 2003
+2004
 1973
 1978
 1971
 1986
 1995
 1983
-1999
-1997
-2003
 
+18 mars
 24 septembre
 7 février
 8 décembre
@@ -653,21 +653,20 @@ Entrée en vigueur
 23 décembre
 13 août
 14 mai
-6 juin
 30 janvier
+6 juin
 25 juin
 30 avril
 26 juin
+27 mai
 5 juillet
 20 mai
 24 avril
 10 avril
 27 janvier
 2 décembre
-14 septembre
-7 avril
-29 novembre
 
+2004
 1974
 1992
 1976
@@ -695,20 +694,18 @@ Entrée en vigueur
 1974
 1983
 1983
-1996
 1991
+1996
 1991
 1980
 2003
+2004
 1973
 1978
 1972
 1986
 1996
 1983
-1999
-1997
-2003
 11
 
 0.444.1
@@ -722,6 +719,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Finlande
+France
+Gabon
 Géorgie
 Grèce
 Grenade
@@ -732,6 +732,7 @@ Hongrie
 Inde
 Iran
 Iraq
+Islande
 Italie
 Japon
 Jordanie
@@ -756,17 +757,15 @@ Oman
 Ouzbékistan
 Pakistan
 Panama
+Paraguay
 Pérou
 Pologne
 Portugal
 Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni*
-Russie
 
+14 juin
+7 janvier
+29 août
 4 novembre
 5 juin
 10 septembre
@@ -777,6 +776,7 @@ Russie
 24 janvier
 27 janvier
 12 février
+9 novembre
 2 octobre
 9 septembre
 15 mars
@@ -801,21 +801,19 @@ Russie
 15 mars
 30 avril
 13 août
+9 novembre
 24 octobre
 31 janvier
 9 décembre
 20 avril
-1er février
-7 mars
-26 mars
-6 décembre
-1er août
-28 avril
 
 12
 
 Entrée en vigueur
 
+1999
+1997
+2003
 1992 S
 1981
 1992
@@ -826,6 +824,7 @@ Entrée en vigueur
 1977
 1975
 1973
+2004 A
 1978
 2002
 1974
@@ -850,17 +849,15 @@ Entrée en vigueur
 1996
 1981
 1973
+2004 A
 1979
 1974
 1985
 1977
-1972
-1973
-1993 S
-1993
-2002
-1988
 
+14 septembre
+7 avril
+29 novembre
 9 avril
 5 septembre
 10 décembre
@@ -871,6 +868,7 @@ Entrée en vigueur
 24 avril
 27 avril
 12 mai
+9 février
 2 janvier
 9 décembre
 15 juin
@@ -895,17 +893,15 @@ Entrée en vigueur
 15 juin
 30 juillet
 13 novembre
+9 février
 24 janvier
 30 avril
 9 mars
 20 juillet
-1er mai
-7 juin
-1er janvier
-6 mars
-1er novembre
-28 juillet
 
+1999
+1997
+2003
 1991
 1981
 1992
@@ -916,6 +912,7 @@ Entrée en vigueur
 1977
 1975
 1973
+2005
 1979
 2002
 1974
@@ -940,16 +937,11 @@ Entrée en vigueur
 1996
 1981
 1973
+2005
 1980
 1974
 1986
 1977
-1972
-1973
-1993
-1994
-2002
-1988
 
 Mesures à prendre pour interdire et empêcher l'importation, l'exportation
 et le transfert de propriété illicites des biens culturels
@@ -961,9 +953,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni*
+Russie
 Rwanda
 Sénégal
 Serbie-et-Monténégro
+Seychelles
 Slovaquie
 Slovénie
 Sri Lanka
@@ -978,9 +977,16 @@ Ukraine
 Uruguay
 Zambie
 
+1er février
+7 mars
+26 mars
+6 décembre
+1er août
+28 avril
 25 septembre
 9 décembre
 11 septembre
+28 mai
 31 mars
 5 novembre
 7 avril
@@ -995,19 +1001,24 @@ Zambie
 9 août
 21 juin
 
-*
-
 0.444.1
 
 Entrée en vigueur
 
+1972
+1973
+1993 S
+1993
+2002
+1988
 2001
 1984
 2001 S
+2004 A
 1993 S
 1992 S
 1981
-0203
+2003
 2003
 1975
 1992 S
@@ -1018,9 +1029,16 @@ Entrée en vigueur
 1977
 1985
 
+1er mai
+7 juin
+1er janvier
+6 mars
+1er novembre
+28 juillet
 25 décembre
 9 mars
 27 avril
+28 août
 1er janvier
 25 juin
 7 juillet
@@ -1035,9 +1053,16 @@ Entrée en vigueur
 9 novembre
 21 septembre
 
+1972
+1973
+1993
+1994
+2002
+1988
 2001
 1985
 1992
+2004
 1993
 1991
 1981
@@ -1052,12 +1077,16 @@ Entrée en vigueur
 1977
 1985
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais et en
-français pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO):
-http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+*
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais et en français
+pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
+l’éducation, la science et la culture (UNESCO):
+http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+a La convention ne s'applique pas aux Iles Féroé.
 
 13
 
