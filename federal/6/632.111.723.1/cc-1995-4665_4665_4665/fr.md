@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010401-fr-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 6 mars 2001)
+du 26 octobre 1995 (Etat le 12 juin 2001)
 
 Le Département fédéral des finances,
-vu l’article 3 de l’ordonnance du 18 octobre 19951 réglant les contributions à
-l’exportation de produits agricoles transformés,
+vu l’art. 3 de l’ordonnance du 18 octobre 19951
+réglant les contributions à l’exportation de produits agricoles transformés,
 arrête:
 
 Art. 12
@@ -43,9 +43,9 @@ ex
 2010/2090
 3020
 
-9.—
-30.10b
-265.70b
+12.20—
+29.40b
+259.20b
 
 ex
 
@@ -61,12 +61,12 @@ ex
 ex
 9110/9910
 
-221.80
-335.30
-296.60c
-576.50
-116.10
-102.70c
+258.30
+350.10
+315.10c
+545.80
+121.20
+109.10c
 
 ex 0405.1011/1019
 ex
@@ -98,17 +98,17 @@ Fr.
 
 1101.0029
 
-103.—
+102.60
 
 1102.1029
 
-103.—
+102.60
 
 1103.1199
 1919
 
-103.—
-103.—
+102.60
+102.60—
 
 ex 1104.1919
 ex
@@ -118,10 +118,10 @@ ex
 ex
 3089
 
-103.—
-103.—
-94.30e
-64.80f
+102.60
+102.60
+85.20e
+55.60f
 
 1701.1100
 1200
@@ -137,8 +137,8 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 15 fév. 2001, en vigueur depuis le
-1er avril 2001 (RO 2001 507).
+Nouvelle teneur selon le ch. I de l’O du DFF du 30 mai 2001, en vigueur depuis le
+1er juillet 2001 (RO 2001 1489).
 
 1
 
@@ -224,8 +224,8 @@ Pour fabriquer des glaces comestibles:
 ex 0401.2010/2090
 ex 0401.3020
 L’intéressé renonce à son droit d’importer
-Fabrication de mayonnaise, sauces à salade ou produits similaires au
-sens des art. 114 à 117 de l’ordonnance sur les denrées alimentaires
+Fabrication de mayonnaise, sauces à salade ou produits similaires au sens
+des art. 114 à 117 de l’ordonnance sur les denrées alimentaires
 Pour les marchandises du no 1904.10 du tarif.
 Pour les autres marchandises relevant des chap. 15 à 22
 A l’état de sirop
@@ -241,8 +241,8 @@ Taux
 –.—
 1.05
 
-Contributions à l’exportation des produits présentant une autre
-teneur en graisse du lait
+Contributions à l’exportation des produits présentant
+une autre teneur en graisse du lait
 
 Lorsque la crème fraîche, le lait entier en poudre, la crème en poudre, le lait condensé ou le beurre utilisés présentent une teneur en graisse du lait qui déroge de plus
 d’un pour cent aux teneurs indiquées à l’article premier, les contributions à l’exportation sont ajustées proportionnellement à cet écart, compte tenu des prix suisses et

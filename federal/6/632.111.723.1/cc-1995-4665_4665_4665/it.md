@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordinanza del 26 ottobre 1995 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010401-it-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 26 ottobre 1995 (Stato 6 marzo 2001)
+del 26 ottobre 1995 (Stato 12 giugno 2001)
 
 Il Dipartimento federale delle finanze,
-visto l’articolo 3 dell’ordinanza del 18 ottobre 19951 concernente i contributi
-all’esportazione di prodotti agricoli trasformati,
+visto l’articolo 3 dell’ordinanza del 18 ottobre 19951
+concernente i contributi all’esportazione di prodotti agricoli trasformati,
 ordina:
 
 Art. 12
@@ -43,9 +43,9 @@ ex
 2010/2090
 3020
 
-0 9.—
-030.10b
-265.70b
+12.20
+29.40b
+259.20b
 
 ex
 
@@ -61,12 +61,12 @@ ex
 ex
 9110/9910
 
-221.80
-335.30
-296.60c
-576.50
-116.10
-102.70c
+258.30
+350.10
+315.10c
+545.80
+121.20
+109.10c
 
 ex 0405.1011/1019
 ex
@@ -82,7 +82,7 @@ ex
 1910/1990
 
 215.15
-082.95d
+82.95c
 
 ex
 
@@ -94,21 +94,21 @@ Fr.
 9910/9990
 
 156.73
-043.23
+43.23
 
 1101.0029
 
-103.—
+102.60
 
 1102.1029
 
-103.—
+102.60
 
 1103.1199
 1919
 
-103.—
-103.—
+102.60
+102.60
 
 ex 1104.1919
 ex
@@ -118,18 +118,18 @@ ex
 ex
 3089
 
-103.—
-103.—
-94.30e
-064.80f
+102.60
+102.60
+85.20e
+55.60f
 
 1701.1100
 1200
 9999
 
-040.40
-040.40
-040.20
+40.40
+40.40
+40.20
 
 ex
 
@@ -137,8 +137,8 @@ RU 1995 4665
 1
 RS 632.111.723
 2
-Nuovo testo giusta il n. I dell’O del DFF del 15 feb. 2001, in vigore dal 1° apr. 2001
-(RU 2001 507).
+Nuovo testo giusta il n. I dell’O del DFF del 30 mag. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1489).
 
 1
 
@@ -165,6 +165,7 @@ Fr.
 4019
 4021
 4029
+
 a
 b
 
@@ -177,10 +178,10 @@ g
 Voce di tariffa
 delle dogane
 
-014.65
+14.65
 15.95g
 18.89
-—.—
+–.—
 
 15.40
 40.40
@@ -190,6 +191,10 @@ delle dogane
 40.40
 53.55
 27.01
+
+Aliquota per 100 kg
+peso effettivo
+Fr.
 
 1702.6010
 6021
@@ -219,22 +224,18 @@ delle dogane
 53.55
 10.50
 
-RS 632.10 Allegato
+RS 632.10 allegato
 Per la fabbricazione di gelati commestibili:
 ex 0401.2010/2090
 ex 0401.3020
 L’interessato rinuncia al suo diritto di importare
-Per la fabbricazione di maionese, salse per insalata e prodotti simili ai
-sensi degli art. 114 – 117 dell’ordinanza sulle derrate alimentari
+Per la fabbricazione di maionese, salse per insalata e prodotti simili ai sensi
+degli art. 114–117 dell’ordinanza sulle derrate alimentari
 Per le merci della voce 1904.10 di tariffa
-Per le altre merci dei capitoli 15-22
+Per le altre merci dei capitoli 15–22
 Allo stato di sciroppo
 
 Art. 2
-
-Aliquota per 100 kg
-peso effettivo
-Fr.
 
 Aliquota
 –.—
