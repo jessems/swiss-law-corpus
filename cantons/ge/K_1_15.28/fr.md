@@ -1,0 +1,66 @@
+---
+jurisdiction: "GE"
+number: "K 1 15.28"
+title: "Règlement fixant le tarif applicable aux analyses effectuées par les services de bactériologie et de virologie"
+lang: "fr"
+version: "1994-01-01"
+source: "https://www.lexfind.ch/tolv/177669/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31625"
+format: "pdf"
+---
+
+Règlement fixant le tarif applicable aux analyses
+effectuées par les services de bactériologie et de
+virologie(1)
+
+K 1 15.28
+
+Tableau historique
+du 15 octobre 1986
+(Entrée en vigueur : 1 er novembre 1986)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies), du 18 décembre 1970;
+vu l'article 8 du règlement d'exécution de la loi d'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies), du 28 février 1979,
+arrête :
+Art. 1 (1) Tarif applicable
+Le tarif applicable aux analyses effectuées dans les services de bactériologie et de virologie est constitué par la liste des analyses obligatoirement prises en charge par les caissesmaladie reconnues, publiée par l'office fédéral des assurances sociales.
+Art. 2 (1) Gratuité
+Les analyses et les enquêtes ayant une portée de prophylaxie générale demandées par des services et organismes officiels sont exécutées gratuitement, en particulier celles qui
+intéressent le service de santé de la jeunesse, le service médical et prophylactique, le service de contrôle des denrées alimentaires (laboratoire cantonal de chimie), l'office vétérinaire
+cantonal et le centre antituberculeux.
+Art. 3 Facilités tarifaires
+Les examens effectués à la demande des établissements publics médicaux peuvent faire l'objet de facilités tarifaires.
+Art. 4 Examens préventifs de groupes
+Les examens de groupes demandés à titre préventif par des entreprises et collectivités privées sont facturés conformément à l'article 1; en raison du caractère prophylactique de ces
+travaux, un rabais est accordé aux requérants, après entente entre ces derniers et le département de l'économie et de la santé.
+Art. 5 Clause abrogatoire
+Le règlement fixant le tarif applicable aux analyses effectuées par le service de microbiologie médicale, du 10 décembre 1979, est abrogé.
+Art. 6 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er novembre 1986.
+
+RSG
+
+Intitulé
+
+K 1 15.28
+
+R fixant le tarif applicable aux analyses effectuées par les services de bactériologie et de virologie
+
+Date d'adoption
+
+Entrée en vigueur
+
+15.10.1986
+
+01.11.1986
+
+09.11.1988
+22.12.1993
+
+17.11.1988
+01.01.1994
+
+Modifications :
+1. n.t. : intitulé du règlement, 1, 2
+2. n.t. : dénomination du département (4)
