@@ -4,19 +4,19 @@ sr: "916.351.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/313"
 title: "Ordonnance du DFE du 13 avril 1999 réglant à l'assurance de la qualité dans l'entreprise industrielle de transformation du lait"
 lang: "fr"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/313/20001101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-313-20001101-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/313/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-313-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.351.021.2
-Ordonnance
+Ordonnance du DFE
 réglant l’assurance de la qualité dans l’entreprise
-industrielle de transformation du lait
-du 13 avril 1999 (Etat le 28 novembre 2000)
+industrielle de transformation du lait1
+du 13 avril 1999 (Etat le 18 février 2003)
 
 Le Département fédéral de l’économie,
-vu l’art. 4 de l’ordonnance du 7 décembre 1998 sur la qualité du lait1,
+vu l’art. 4 de l’ordonnance du 7 décembre 1998 sur la qualité du lait2,
 arrête:
 
 Section 1
@@ -36,7 +36,7 @@ Champ d’application
 La présente ordonnance est applicable:
 a.
 
-à la transformation industrielle du lait, y compris à la collecte et au traitement du lait, ainsi qu'à l’emballage et au transport; les centres de collecte et
+à la transformation industrielle du lait, y compris à la collecte et au traitement du lait, ainsi qu’à l’emballage et au transport; les centres de collecte et
 de centrifugation sont exceptés;
 
 b.
@@ -57,10 +57,13 @@ en produits cités à l’art. 2, let. b; les fromageries de village peuvent êt
 
 b.
 
-service d’inspection: le service d’inspection compétent du Service d'inspection et de consultation en matière d’économie laitière (SICL);
+service d’inspection: le service d’inspection compétent du Service d’inspection et de consultation en matière d’économie laitière (SICL);
 
 RO 1999 1952
 1
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+2
 RS 916.351.0
 
 1
@@ -88,11 +91,10 @@ f.
 
 lait traité par procédé thermique: le lait filtré qui a été chauffé et qui, immédiatement après cette opération, réagit négativement au test de la phosphatase;
 
-g.
-
-lait d’usine: le lait cru, thermisé ou pasteurisé qui ne relève plus de la responsabilité du producteur. Sa composition ne peut être modifiée que par
-l’ajout ou la soustraction de constituants naturels du lait.
-
+g.3 lait d’usine: le lait de vache, de bufflonne, de chèvre ou de brebis (lait cru,
+thermisé ou pasteurisé) qui ne relève plus de la responsabilité du producteur
+et dont la composition n’a pas été modifiée ou n’a été modifiée que par
+l’ajout ou le retrait de constituants naturels du lait.
 Art. 4
 
 Agrément des entreprises
@@ -113,7 +115,11 @@ l’entreprise peut justifier qu’elle dispose d’un système efficace propre 
 
 4 Le service d’inspection communique sa proposition à la Centrale des SICL à
 l’intention de l’Office vétérinaire fédéral. Ce dernier délivre l’agrément si les exigences de la présente ordonnance sont remplies.
+5 Les entreprises agréées doivent annoncer au service d’inspection les modifications
 
+importantes affectant les bâtiments ou l’exploitation, notamment l’assortiment et la
+répartition ou l’utilisation des locaux, et lui remettre immédiatement les documents
+y relatifs. Le service d’inspection vérifie que les exigences de l’agrément sont toujours remplies.4
 Art. 5
 
 Enregistrements relatifs à la qualité
@@ -121,6 +127,22 @@ Enregistrements relatifs à la qualité
 1 Les enregistrements relatifs à la qualité doivent être relevés par écrit ou d’une ma-
 
 nière indélébile.
+
+3
+4
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+Introduit par le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+
+Assurance de la qualité dans l’entreprise industrielle
+de transformation du lait
+
+916.351.021.2
+
 2 Ils doivent être conservés pendant deux ans au moins en ce qui concerne les produits non périssables et pendant deux mois au moins à compter de la date limite de
 consommation en ce qui concerne les produits frais.
 
@@ -132,14 +154,6 @@ Procédure à suivre en cas de danger pour la santé
 
 qu’un produit présente un danger sérieux pour la santé humaine, il y a lieu d’en
 avertir immédiatement les autorités responsables du contrôle des denrées alimentaires et le service d’inspection.
-
-2
-
-Assurance de la qualité dans l’entreprise industrielle
-de transformation du lait
-
-916.351.021.2
-
 2 En cas de danger imminent pour la santé humaine, il y a lieu de s’assurer que la
 totalité des produits fabriqués dans des conditions techniques comparables et susceptibles de présenter le même risque puissent être retirés du marché. A cette fin, il
 faut identifier ces produits. La suite de la procédure après le retrait du marché est du
@@ -182,7 +196,13 @@ documentation: les objectifs, la structure et l’exécution des programmes de
 formation doivent être documentés et conservés par l’établissement ou
 l’entreprise durant un minimum de deux ans.
 
+3
+
+916.351.021.2
+
 Art. 9
+
+Agriculture
 
 Hygiène du personnel
 
@@ -196,13 +216,7 @@ après chaque activité contaminante.
 n’ont aucun contact direct avec les produits, recevront une brochure contenant les
 exigences de base en matière d’hygiène du personnel et les règlements généraux de
 l’entreprise.
-3
-
-916.351.021.2
-
 Art. 10
-
-Agriculture
 
 Installations pour l’hygiène du personnel
 
@@ -223,16 +237,24 @@ Art. 11
 
 Etat de santé du personnel
 
-1 Lors de leur engagement, les personnes qui seront en contact direct avec des den-
-
-rées alimentaires ont l’obligation de présenter un certificat médical attestant qu'elles
-sont en bonne santé.
+1 ...5
 2 Le personnel a l’obligation d’annoncer tout symptôme de maladie pouvant avoir
 une conséquence en matière d’hygiène.
 3 Les personnes qui excrètent des agents infectieux pouvant contaminer les denrées
 alimentaires et en compromettre ainsi la sécurité, ne doivent exécuter pendant la durée de l’excrétion, que des travaux excluant tout danger de contamination des denrées alimentaires.
 
+5
+
+4
+
+Abrogé par le ch. I de l'O du DFE du 20 déc. 2002 (RO 2003 346).
+
+Assurance de la qualité dans l’entreprise industrielle
+de transformation du lait
+
 Art. 12
+
+916.351.021.2
 
 Locaux
 
@@ -243,16 +265,7 @@ més, ainsi que l’ordonnancement des locaux et le flux des produits réduisent
 équipements, de la ventilation et du personnel; le cas échéant, on procédera à une
 séparation des locaux de production en zones sèche et humide sur la base du concept
 HACCP.
-3 Les places de travail doivent être suffisamment grandes pour que l’on puisse y effectuer chaque opération, telle que l’utilisation, l’entretien et le nettoyage convenables des installations et des surfaces des bâtiments, dans des conditions d’hygiène
-irréprochables.
-
-4
-
-Assurance de la qualité dans l’entreprise industrielle
-de transformation du lait
-
-916.351.021.2
-
+3 Les places de travail doivent être suffisamment grandes pour que l’on puisse y effectuer chaque opération, telle que l’utilisation, l’entretien et le nettoyage convenables des installations et des surfaces des bâtiments, dans des conditions d’hygiène irréprochables.
 4 Les entreprises fabriquant des denrées alimentaires contenant du lait, du lait de
 consommation ou des produits laitiers, ainsi que d’autres ingrédients qui n’ont pas
 subi de traitement thermique ou d’une autre nature produisant les mêmes effets, doivent stocker ces produits séparément, afin d’éviter toute contamination réciproque,
@@ -266,7 +279,7 @@ Equipement des locaux
 
 1 Les sols des locaux de production et d’entreposage doivent être faits d’un matériau
 
-imperméable, résistant, facile à nettoyer et à désinfecter; on veillera à ce que l'écoulement de l’eau y soit assuré et que le système d’évacuation des eaux corresponde
+imperméable, résistant, facile à nettoyer et à désinfecter; on veillera à ce que l’écoulement de l’eau y soit assuré et que le système d’évacuation des eaux corresponde
 aux prescriptions d’hygiène.
 2 Dans les locaux d’entreposage réfrigérés, il suffit que les sols soient faciles à nettoyer et à désinfecter et que l’évacuation des eaux résiduelles y soit assurée de manière hygiénique. Dans les locaux de stockage des produits surgelés, il suffit que les
 sols soient imperméables, imputrescibles et faciles à nettoyer. Dans les caves d’affinage dépourvues de système d’évacuation des eaux, l’évacuation des eaux résiduelles doit être assurée.
@@ -281,7 +294,13 @@ emballées, ainsi que des produits de base, du lait de consommation ou des produ
 laitiers aisément contaminables, doivent être faciles à nettoyer.
 6 Les portes des locaux de production et d’entreposage seront constituées d’un matériau inaltérable et facile à nettoyer.
 
+5
+
+916.351.021.2
+
 Art. 14
+
+Agriculture
 
 Eclairage et aération
 
@@ -296,13 +315,7 @@ matières premières servant à leur fabrication.
 2 Un emplacement séparé sera réservé à l’entreposage des emballages réutilisables et
 on disposera d’une installation pour leur nettoyage mécanique et leur désinfection.
 
-5
-
-916.351.021.2
-
 Art. 16
-
-Agriculture
 
 Mesures pour empêcher la présence et l’intrusion d’animaux
 
@@ -337,18 +350,19 @@ remplissage et de fermeture non automatiques sont autorisés, pour autant que ce
 procédés offrent les mêmes garanties en matière d’hygiène.
 6 On disposera d’installations de refroidissement et d’installations de stockage réfrigéré pour le lait ayant subi un traitement thermique, les produits laitiers liquides et le
 lait cru pour autant que ces opérations aient lieu dans l’entreprise. Les équipements
-de refroidissement seront munis d’appareils de mesure de la température correctement étalonnés.
-7 On disposera d’installations et d’équipements de refroidissement, de conditionnement et de stockage pour les produits congelés et surgelés pour autant que ces opérations aient lieu dans l’entreprise.
-8 On disposera d’une installation et d’équipements pour le séchage et le conditionnement de la poudre de lait pour autant que ces opérations aient lieu dans l’entreprise.
 
 6
 
 Assurance de la qualité dans l’entreprise industrielle
 de transformation du lait
 
-Art. 18
-
 916.351.021.2
+
+de refroidissement seront munis d’appareils de mesure de la température correctement étalonnés.
+7 On disposera d’installations et d’équipements de refroidissement, de conditionnement et de stockage pour les produits congelés et surgelés pour autant que ces opérations aient lieu dans l’entreprise.
+8 On disposera d’une installation et d’équipements pour le séchage et le conditionnement de la poudre de lait pour autant que ces opérations aient lieu dans l’entreprise.
+
+Art. 18
 
 Exigences auxquelles l’entreprise doit satisfaire
 
@@ -398,17 +412,18 @@ Eau
 
 Sont applicables les dispositions contenues dans l’annexe 1 et celles de la législation
 sur les denrées alimentaires.
-2 Pour autant que toute contamination des produits de base, du lait de consommation
-et des produits laitiers soit exclue, l’utilisation d’eau non potable pour le refroidissement des appareils, la production de vapeur et la lutte contre l’incendie est autorisée.
-3 Les systèmes de distribution d’eau non potable ou de vapeur de qualité non alimentaire doivent être munis d’une marque distinctive permettant d’exclure toute contamination.
 
 7
 
 916.351.021.2
 
-Art. 21
-
 Agriculture
+
+2 Pour autant que toute contamination des produits de base, du lait de consommation
+et des produits laitiers soit exclue, l’utilisation d’eau non potable pour le refroidissement des appareils, la production de vapeur et la lutte contre l’incendie est autorisée.
+3 Les systèmes de distribution d’eau non potable ou de vapeur de qualité non alimentaire doivent être munis d’une marque distinctive permettant d’exclure toute contamination.
+
+Art. 21
 
 Installations pour le traitement thermique
 
@@ -444,20 +459,21 @@ une fois par jour d’utilisation au minimum.
 4 Les équipements, les récipients et les installations en contact, durant le processus
 de production, avec du lait, des produits laitiers ou d’autres produits de base périssables doivent être nettoyés en fonction de la fréquence et du mode d’utilisation et
 désinfectés si nécessaire.
-5 Les locaux servant à la transformation doivent être nettoyés aussi souvent que
-l’exige le mode d’exploitation.
-6 Un plan de nettoyage adopté par la direction doit être prévu pour les équipements,
-les récipients et les installations en contact avec des produits stables du point de vue
-microbiologique ainsi que pour les locaux qui les abritent.
 
 8
 
 Assurance de la qualité dans l’entreprise industrielle
 de transformation du lait
 
-Art. 24
-
 916.351.021.2
+
+5 Les locaux servant à la transformation doivent être nettoyés aussi souvent que
+l’exige le mode d’exploitation.
+6 Un plan de nettoyage adopté par la direction doit être prévu pour les équipements,
+les récipients et les installations en contact avec des produits stables du point de vue
+microbiologique ainsi que pour les locaux qui les abritent.
+
+Art. 24
 
 Dispositifs de nettoyage et de désinfection
 
@@ -502,32 +518,23 @@ Refus de réceptionner le lait et la crème
 Le lait d’usine et la crème d’usine peuvent être acceptés uniquement par des entreprises qui satisfont aux exigences légales et si les exigences relatives à la matière
 première sont remplies. Le lait et la crème provenant notamment d’exploitations
 frappées d’une suspension de livraison ne peuvent être réceptionnés.
-Art. 27
-
-Fréquence des réceptions
-
-1 Le lait doit en principe être réceptionné deux fois par jour, immédiatement après la
-
-traite. Des dérogations nécessitent un accord écrit entre l’exploitation de production
-laitière ou l’organisation des producteurs de lait et l’entreprise qui travaille ou
-transforme le lait.
-2 Le lait doit être réceptionné:
 
 9
 
 916.351.021.2
 
+Art. 276
+
 Agriculture
 
-a.
+Réception du lait
 
-au plus tard 22 heures après la traite la plus ancienne, s’il est destiné à être
-transformé en fromage à base de lait non traité thermiquement ou s’il est réceptionné dans un centre local de centrifugation;
-
-b.
-
-au plus tard 48 heures après la traite la plus ancienne dans les autres cas.
-
+Le lait traité en lait de consommation ou transformé en produits à base de lait traité
+par procédé thermique doit être réceptionné au plus tard 48 heures après la traite la
+plus ancienne. Lorsque le lait est destiné à la fabrication de produits à base de lait
+non traité thermiquement, le responsable de l’entreprise détermine le moment de la
+réception de manière que le lait puisse être transformé au plus tard 48 heures après
+la traite la plus ancienne.
 Art. 28
 
 Epuration physique du lait
@@ -548,16 +555,16 @@ d’usine
 
 1 Le lait d’usine et la crème d’usine doivent être pris en charge dans des conditions
 d’hygiène irréprochables.
-2 Lorsque le lait n'est pas collecté dans les deux heures suivant la fin de la traite, la
-
+2 Lorsque le lait n’est pas collecté dans les deux heures suivant la fin de la traite, la
 température du lait d’usine ne doit pas excéder 10 °C durant son acheminement vers
 l’entreprise de traitement ou de transformation. Des dispositions spéciales sont applicables pour le lait destiné à la transformation en fromage à base de lait non traité
 par procédé thermique.
-3 La crème de lait collectée tous les jours doit être refroidie à une température ne
+3 La crème de lait collectée tous les jours doit être refroidie après la production à une
 
-devant pas excéder 8 °C après la production; lorsque les intervalles entre les collectes sont plus grands, cette température ne doit pas excéder 6 °C. Lors du transport de
-la crème de lait refroidie vers les entreprises de traitement ou de transformation, la
-température de la crème de lait ne doit pas excéder 10 °C.
+température n’excédant pas 10 °C; lorsque les intervalles entre les collectes sont plus
+grands, cette température ne doit pas excéder 8 °C. Lors du transport de la crème de
+lait vers les entreprises de traitement ou de transformation, la température de la
+crème de lait ne doit pas excéder 12 °C.7
 Art. 31
 
 Contrôle relatif aux substances inhibitrices
@@ -568,7 +575,22 @@ substances inhibitrices.
 2 L’élimination du lait contaminé et de la crème contaminée est réglée par le système
 d’assurance de la qualité pratiqué en entreprise.
 
+6
+7
+
+10
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+
+Assurance de la qualité dans l’entreprise industrielle
+de transformation du lait
+
 Art. 32
+
+916.351.021.2
 
 Traçabilité
 
@@ -576,14 +598,6 @@ Traçabilité
 
 l’exploitation de production laitière d’origine. Des exceptions sont possibles pour
 autant que le lait provienne d’une région délimitée.
-
-10
-
-Assurance de la qualité dans l’entreprise industrielle
-de transformation du lait
-
-916.351.021.2
-
 2 Des documents d’accompagnement sont nécessaires lorsque du lait est transporté
 
 entre l’entreprise de traitement et l’entreprise de transformation. Ces documents doivent porter les indications suivantes:
@@ -614,11 +628,11 @@ d’agrément de l’entreprise.
 
 Art. 33
 
-Exigences relatives au lait d’usine non traité et à la crème de lait
+Exigences relatives au lait de vache et à la crème de lait8
 
-1 Le nombre de germes du lait d’usine non traité ne doit pas dépasser 300 000 UFC
+1 Le nombre de germes du lait cru de vache ne doit pas dépasser 300 000 ufc/ml
 
-(unités formant des colonies) par ml après incubation à 30 °C.2
+(unités formant des colonies/ml; incubation à 30 °C).9
 2 Dans le cas de la crème de lait, le nombre de germes ne doit pas dépasser 300 000
 
 UFC par ml lors de la prise en charge par l’entreprise de transformation et avant la
@@ -630,11 +644,29 @@ d’usine pasteurisé
 
 1 Le lait d’usine thermisé doit avoir été chauffé à une température comprise entre
 57 °C et 68 °C durant 15 secondes au minimum et réagir de manière positive au test
-de la phosphatase. Le nombre de germes avant la fabrication des laits de consommation pasteurisé, UHT ou stérilisé ne doit pas dépasser 100 000 UFC par ml.3
+de la phosphatase. Le nombre de germes du lait de vache thermisé avant la fabrication de lait de consommation pasteurisé, UHT ou stérilisé ne doit pas dépasser
+100 000 ufc/ml.10
 2 Le lait d’usine pasteurisé doit réagir de manière négative au test de la phosphatase
 et de manière positive au test de la peroxydase.
 
+8
+9
+10
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+
+11
+
+916.351.021.2
+
 Art. 35
+
+Agriculture
 
 Utilisation du lait d’usine
 
@@ -642,26 +674,8 @@ Utilisation du lait d’usine
 
 cation du lait de consommation ou des produits laitiers.
 2 Le lait de consommation et les produits laitiers fabriqués avec du lait périmé ou
-contaminé ne peuvent être mis dans le commerce.4
+contaminé ne peuvent être mis dans le commerce.11
 3 Les exigences suivantes doivent être remplies pour l’entreposage du lait d’usine:
-
-2
-3
-4
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 28 sept. 2000, en vigueur depuis le 1er
-nov. 2000 (RO 2000 2708).
-Nouvelle teneur selon le ch. I de l’O du DFE du 28 sept. 2000, en vigueur depuis le 1er
-nov. 2000 (RO 2000 2708).
-Nouvelle teneur selon le ch. I de l’O du DFE du 28 sept. 2000, en vigueur depuis le 1er
-nov. 2000 (RO 2000 2708).
-
-11
-
-916.351.021.2
-
-Agriculture
-
 Durée d’entreposage maximale
 
 Température maximale
@@ -672,7 +686,7 @@ Température maximale
 6 °C
 4 °C
 
-4 ...5
+4 Le lait d’usine qui sert à la fabrication de produits à base de lait non traité thermiquement doit être transformé au plus tard 48 heures après la traite la plus ancienne.12
 
 Section 3
 Exigences en matière d’hygiène et de qualité selon les produits
@@ -683,24 +697,46 @@ Lait de consommation
 1 Le lait de consommation traité par procédé thermique ne peut être commercialisé
 
 que s’il est fabriqué à partir de lait d’usine répondant aux exigences de la section 2.
-2 On s'assurera au moyen de contrôles par échantillonnage que:6
+2 On s’assurera au moyen de contrôles par échantillonnage que:13
 
-a.7 immédiatement avant le traitement thermique, le nombre de germes (30 °C)
-du lait cru ne dépasse pas 300 000 UFC par ml; lorsque le lait n’est pas traité
-dans les 36 heures suivant sa livraison, il faut toujours vérifier si le nombre
+a.14 immédiatement avant le traitement thermique, le nombre de germes du lait
+cru de vache ne dépasse pas 300 000 ufc/ml; lorsque le lait n’est pas traité
+dans les 36 heures suivant sa livraison, il faut toujours vérifier que le nombre
 de germes ne dépasse pas cette valeur; si le nombre de germes dépasse
-300 000 UFC, le lait ne peut être utilisé pour la fabrication de lait de consommation;
-b.
-
-immédiatement avant le second traitement thermique, le nombre de germes
-du lait préalablement pasteurisé ne dépasse pas 100 000 UFC par ml à une
-température de 30 °C;
-
+300 000 ufc/ml, le lait ne peut être utilisé pour la fabrication de lait de consommation;
+b.15 immédiatement avant le second traitement thermique, le nombre de germes
+du lait de vache préalablement pasteurisé ne dépasse pas 100 000 ufc/ml;
 c.
 
 preuve est faite que le lait ne contient pas d’eau d’origine étrangère.
 
 3 Exigences relatives au lait pasteurisé:
+
+11
+12
+
+13
+14
+15
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 28 sept. 2000, en vigueur depuis le
+1er nov. 2000 (RO 2000 2708).
+Abrogé par le ch. I de l’O du DFE du 28 sept. 2000 (RO 2000 2708). Nouvelle teneur
+selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 346).
+Nouvelle teneur selon le ch. I de l’O du DFE du 28 sept. 2000, en vigueur depuis le
+1er nov. 2000 (RO 2000 2708).
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+
+Assurance de la qualité dans l’entreprise industrielle
+de transformation du lait
+
+916.351.021.2
 
 a.
 
@@ -712,45 +748,24 @@ b.
 réaction négative au test de la phosphatase et réaction positive au test de la
 peroxydase;
 
-c.
-
-refroidissement immédiat et entreposage à une température de 5 °C au
+c.16 refroidissement immédiat et entreposage à une température de 6 °C au
 maximum.
-
 4 Exigences relatives au lait UHT:
 
 a.
 
-5
-6
-7
-
-12
-
 chauffage en flux continu durant quelques secondes à ultra-haute température entre 135 et 155 °C, et conditionnement aseptique en emballages stériles, opaques et hermétiques;
 
-Abrogé par le ch. I de l'O du DFE du 28 sept. 2000 (RO 2000 2708).
-Nouvelle teneur selon le ch. I de l'O du DFE du 28 sept. 2000, en vigueur depuis le 1er
-nov. 2000 (RO 2000 2708).
-Nouvelle teneur selon le ch. I de l'O du DFE du 28 sept. 2000, en vigueur depuis le 1er
-nov. 2000 (RO 2000 2708).
-
-Assurance de la qualité dans l’entreprise industrielle
-de transformation du lait
-
 b.
-
-916.351.021.2
 
 en cas de chauffage direct, utilisation de vapeur obtenue à partir d’eau potable, pas de modification du point de congélation et des valeurs de teneur.
 
 5 Du lait préalablement thermisé ou pasteurisé dans une autre entreprise peut être
-utilisé pour la fabrication de lait hautement pasteurisé, chauffé à ultra-haute température ou stérilisé. Avant le second traitement thermique, la réaction au test de la
-peroxydase doit être positif.
+utilisé pour la fabrication de lait hautement pasteurisé, chauffé à ultra-haute température ou stérilisé. Avant le second traitement thermique, la réaction au test de la peroxydase doit être positif.
 
 Art. 37
 
-Lait d'usine
+Lait d’usine
 
 1 Le lait utilisé pour la fabrication des produits laitiers doit répondre aux exigences
 
@@ -759,7 +774,7 @@ relatives au lait d’usine figurant à la section 2.
 une durée de maturation inférieure à 60 jours, ou de produits laitiers à base de lait
 non traité thermiquement, le lait d’usine doit répondre aux exigences fixées à
 l’annexe 2, chiffre 1. La direction de l’entreprise détermine la fréquence des analyses du lait cru. Si les résultats des analyses ne satisfont pas aux exigences, la fréquence doit être augmentée. En cas de dépassement répété des limites, des mesures
-efficaces doivent être prises dans le domaine de la production laitière. D’autres mesures spécifiques sont fixées dans le concept de sécurité correspondant. L'efficacité
+efficaces doivent être prises dans le domaine de la production laitière. D’autres mesures spécifiques sont fixées dans le concept de sécurité correspondant. L’efficacité
 des mesures prises doit être vérifiée par les résultats des analyses.
 3 Les matières premières à base de lait utilisées pour la fabrication de la crème glacée
 doivent répondre aux exigences relatives à chacun des produits de base.
@@ -771,14 +786,26 @@ Art. 38
 Exigences microbiologiques relatives aux produits laitiers
 
 Les exigences microbiologiques requises pour le lait de consommation et les produits laitiers figurent à l’annexe 2, ch. 2.
+
+16
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+
+13
+
+916.351.021.2
+
 Art. 39
+
+Agriculture
 
 Mesures
 
-1 Les plans de prélèvement des échantillons sont établis en fonction du type de lait
+1 Les plans de prélèvement des échantillons de matière première, de produits semi-
 
-de consommation et de produit laitier ainsi que de l’analyse des risques selon le
-concept HACCP.
+finis et de produits finis sont établis en fonction du type de lait de consommation,
+des produits laitiers et de l’analyse des risques selon le concept HACCP.17
 2 Si les normes établies à l’annexe 2, ch. 2.1 sont dépassées, les denrées alimentaires
 doivent être exclues de la consommation et retirées du marché.
 3 Si les normes établies à l’annexe 2, ch. 2.2 sont dépassées, il y a lieu:
@@ -793,18 +820,11 @@ b.
 d’informer le service d’inspection des améliorations apportées au système de
 surveillance de la production.
 
-13
-
-916.351.021.2
-
-Agriculture
-
 4 Outre les exigences énoncées à l’al. 3, il faut prendre des mesures supplémentaires
-pour les fromages à pâte molle. A chaque dépassement de la norme «M», on contrôlera s’il existe éventuellement des colonies de Staphylococcus aureus producteurs
-d’entérotoxines ou des colonies d’Escherichia coli présumées pathogènes et, le cas
-échéant, si ces produits sont contaminés par des toxines émises par des staphylocoques. Si la présence de colonies mentionnées ci-dessus ou de toxines émises par des
-staphylocoques a été constatée, tous les lots sujets à réclamation doivent être exclus
-de la consommation et retirés du marché.
+pour les fromages à pâte molle. A chaque dépassement de la norme «M», on contrôlera s’il existe éventuellement des colonies de Staphylocoques à coagulase positive18 producteurs d’entérotoxines ou des colonies d’Escherichia coli présumées
+pathogènes et, le cas échéant, si ces produits sont contaminés par des toxines émises
+par des staphylocoques. Si la présence de colonies mentionnées ci-dessus ou de
+toxines émises par des staphylocoques a été constatée, tous les lots sujets à réclamation doivent être exclus de la consommation et retirés du marché.
 
 Section 4
 
@@ -837,8 +857,24 @@ l’entreprise qui a traité le lait par procédé thermique.
 
 3 Le remplissage des bouteilles et d’autres récipients avec du lait traité par procédé
 thermique et des produits laitiers liquides, tout comme leur fermeture et leur conditionnement doivent se dérouler de façon totalement ou partiellement automatique.
-En cas de production de quantités limitées de lait de consommation traité par procédé thermique, un procédé de fermeture non automatique peut être utilisé à condition qu’il offre les mêmes garanties d’hygiène.
+En cas de production de quantités limitées de lait de consommation traité par pro-
 
+17
+18
+
+14
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+Nouvelle expression selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+
+Assurance de la qualité dans l’entreprise industrielle
+de transformation du lait
+
+916.351.021.2
+
+cédé thermique, un procédé de fermeture non automatique peut être utilisé à condition qu’il offre les mêmes garanties d’hygiène.
 Art. 41
 
 Emballage et conditionnement
@@ -852,14 +888,6 @@ travail hygiénique y soit garanti.
 
 les denrées alimentaires. Ils doivent être dans un état hygiénique irréprochable et
 suffisamment stables pour garantir une protection efficace du lait et des produits laitiers.
-
-14
-
-Assurance de la qualité dans l’entreprise industrielle
-de transformation du lait
-
-916.351.021.2
-
 4 Les emballages et récipients pour le lait et les produits laitiers ne doivent pas être
 
 réutilisés, sauf s’il s’agit d’emballages réutilisables nettoyés et désinfectés scrupuleusement.
@@ -867,7 +895,7 @@ Art. 42
 
 Marquage des produits
 
-L'annexe 3 règle l’apposition du numéro d’agrément de l'entreprise sur les produits.
+L’annexe 3 règle l’apposition du numéro d’agrément de l’entreprise sur les produits.
 Art. 43
 
 Matériel d’emballage
@@ -891,7 +919,13 @@ conditions hygiéniques et utilisés immédiatement; la manipulation des emballa
 est interdite aux personnes chargées du traitement du lait de consommation et des
 produits laitiers non emballés.
 
+15
+
+916.351.021.2
+
 Art. 44
+
+Agriculture
 
 Entreposage
 
@@ -905,12 +939,6 @@ alimentaires.
 3 En cas d’entreposage sous réfrigération, la température doit être enregistrée.
 4 Il y a lieu de s’assurer que le produit soit entreposé le plus rapidement possible à la
 température requise.
-
-15
-
-916.351.021.2
-
-Agriculture
 
 Section 5
 
@@ -935,10 +963,9 @@ désinfecter.
 des souillures et des intempéries; ils ne peuvent être utilisés ni pour le transport
 d’autres produits ou objets susceptibles d’altérer le lait, ni pour le transport d’animaux.
 4 Les véhicules et les récipients de transport du lait de consommation et des produits
+laitiers facilement périssables doivent être conçus et équipés de manière que la température requise de 6 °C au maximum puisse être maintenue pendant la durée du
+transport.19
 
-laitiers facilement périssables doivent être conçus et équipés de telle manière que la
-température requise de 5 °C au maximum puisse être maintenue pendant la durée du
-transport.
 Art. 46
 
 Réservoirs de transport
@@ -948,6 +975,16 @@ pour le transport du lait traité par procédé thermique doivent être nettoyé
 avant chaque nouvelle utilisation; avant le transport, ils doivent être fermés de façon
 étanche et le rester pendant toute la durée du transport.
 
+19
+
+16
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
+
+Assurance de la qualité dans l’entreprise industrielle
+de transformation du lait
+
 Section 6
 
 Dispositions finales
@@ -955,6 +992,8 @@ Dispositions finales
 Art. 47
 
 Dispositions transitoires
+
+916.351.021.2
 
 1 Du 1er janvier 2000 au 31 octobre 2001, les températures maximales suivantes sont
 
@@ -974,21 +1013,13 @@ lors du transport: 12 °C.
 2 Les prescriptions de marquage des produits fixées dans l’annexe 3 doivent être res-
 
 pectées à partir du 1er novembre 2001 au plus tard.
-
-16
-
-Assurance de la qualité dans l’entreprise industrielle
-de transformation du lait
-
 Art. 48
-
-916.351.021.2
 
 Entrée en vigueur
 
-1 La présente ordonnance entre en vigueur le 1er mai 1999, exceptés l'art. 30, al. 3 et
+1 La présente ordonnance entre en vigueur le 1er mai 1999, exceptés l’art. 30, al. 3 et
 
-l'art 33, al. 2.
+l’art 33, al. 2.
 2 L’art. 30 , al. 3 et l’art 33, al. 2 entrent en vigueur le 1er novembre 2001.
 
 17
@@ -1008,7 +1039,7 @@ Exigences
 
 Odeur/goût
 Conductibilité
-Chlore résiduel1
+Chlore résiduel a
 Germes aérobies mésophiles
 Escherichia coli
 Entérocoques
@@ -1022,7 +1053,7 @@ non décelable/100 ml
 non décelable/100 ml
 non décelable/20 ml
 
-1 Ou autres substances seulement en cas de traitement
+a Ou autres substances seulement en cas de traitement.
 
 2 Méthodes
 Les méthodes d’analyse destinées au contrôle sont fixées par le laboratoire national
@@ -1047,12 +1078,11 @@ Nombre d’échantillonnages/an
 Assurance de la qualité dans l’entreprise industrielle
 de transformation du lait
 
-Annexe 2
+Annexe 220
 (art. 37 à 39)
 
 Exigences microbiologiques
-Les exigences relatives aux germes cités ci-dessous correspondent à celles de l’ordonnance du 26 juin 1995 sur l’hygiène8. Elles tiennent compte en outre des normes
-requises pour l'exportation des produits laitiers.
+Les exigences relatives aux germes cités ci-dessous correspondent à celles de l’ordonnance du 26 juin 1995 sur l’hygiène21. Elles tiennent compte en outre des normes requises pour l’exportation des produits laitiers.
 Les paramètres «m», «M» «n» et «c» sont définis comme suit:
 m
 
@@ -1084,12 +1114,12 @@ germes des autres échantillons est inférieur ou égal à la valeur «m».
 
 1
 
-Lait cru destiné à la fabrication de produits non pasteurisés
+Lait d'usine servant à la fabrication de produits non traités
+par procédé thermique
 
-Les exigences applicables au lait cru destiné à la fabrication de produits laitiers et de
-fromage ayant une maturation de moins de 60 jours obtenus à partir de lait non pasteurisé sont les suivantes:
-Staphylococcus aureus:
-
+Les exigences applicables au lait lait d'usine servant à la fabrication de produits laitiers et de fromage ayant une maturation de moins de 60 jours obtenus à partir de lait
+non traité par procédé thermique sont les suivantes:
+Staphylocoques à coagulase positive:
 m = 500 UFC/ml M = 2000 UFC/ml
 n =5
 
@@ -1107,28 +1137,24 @@ Types de germes
 
 Produits
 
-Valeurs limites
-UFC/ml ou g
+Valeurs limites UFC/ml ou g
 
 Listeria monocytogenes
 Salmonella spp.
-Escherichia coli
-Staphylococcus aureus
 
-tous*
-Tous
-Tous
+tousa
 Tous
 
 non décelable / 25
 non décelable / 25
-10 000
-10 000
 
-* Echantillons de fromage: y compris la part proportionnelle de la surface du fromage
+a Echantillons de fromage: y compris la part proportionnelle de la surface du fromage.
 
-8
+20
+21
 
+Mise à jour selon les ch. I et II de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 346).
 RS 817.051
 
 19
@@ -1145,109 +1171,122 @@ Produits
 
 Types de germes
 
+Exigencesa UFC/ ml ou g
+
 Lait pasteurisé
 
 Germes aérobies
 mésophiles
 Enterobacteriaceae
-Babeurre, petit-lait, bois- Germes aérobies,
-sons au lait, au petit-lait mésophiles2
-Enterobacteriaceae
-ou au babeurre
-Lait acidulé, yoghourt
-Enterobacteriaceae
-(avec sans ingrédients)
-Levures
-Kéfir
-Enterobacteriaceae
-Poudre de lait
-Germes aérobies
-mésophiles
-Enterobacteriaceae
-Staph. Aureus
-Crème liquide (past.)
-Germes aérobies,
-mésophiles
-Enterobacteriaceae
-Fromage à pâte extra-dure Escherichia coli
-et dure (y compris sous
-Staphylococcus aureus
-forme râpée)
-Fromage à pâte mi-dure Escherichia coli
-(y compris sous forme
-Staphylococcus aureus
-râpée)
-Fromage à pâte molle
-Escherichia coli
-(y compris la croûte
-consommable)
-Staphylococcus aureus
-Fromages frais
-
-Fromage fondu, fromage
-fondu à tartiner, préparations au fromage fondu
-Beurre à base de crème
-pasteurisée
-
-Beurre à base de crème
-non pasteurisée
-
-20
-
-Exigences1 UFC/ ml ou g
 
 m = 50 000
 n = 5, c = 2
 m = 10
+
+M = 100 000
+
+Babeurre, petit-lait, bois- Germes aérobies,
+sons au lait, au petit-lait mésophilesb
+Enterobacteriaceae
+ou au babeurre
+
 m = 50 000,
 n = 5, c = 2
 m = 10
-m = 10
-m = 1000
-m = 10
-m = 50 000
 
 M = 100 000
+
+Lait acidulé, yoghourt
+(avec sans ingrédients)
+
+Enterobacteriaceae
+Levures
+
+m = 10
+m = 1000
+
+Kéfir
+
+Enterobacteriaceae
+
+m = 10
+
+Poudre de lait
+
+Germes aérobies
+mésophiles
+Enterobacteriaceae
+Staphylocoques à coagulase positive
+
+m = 50 000
+
+Crème liquide (past.)
+
+Germes aérobies,
+mésophiles
+Enterobacteriaceae
 
 n = 5, c = 2
 m = 0, M= 10
 m = 10, M = 100 n = 5, c = 2
 m = 50 000
-M = 100 000
 n = 5, c = 2
 m = 10
+
+Fromage à pâte extra-dure Escherichia coli
+et dure (y compris sous
+Staphylocoques à coaforme râpée)
+gulase positive
+
 m = 10
 m = 100
+
+Fromage à pâte mi-dure
+(y compris sous forme
+râpée)
+
 m = 1000
 m = 1000
 
-m = 100,
-n = 5, c = 2
-m = 100,
-n = 5, c = 2
-Entérobacteriaceae
-m = 1000
-Staphylococcus aureus m = 10,
-n = 5, c = 2
-Enterobacteriaceae
-m = 10
-Staphylococcus aureus m = 100
-
-Germes aérobies,
-mésophiles3
 Escherichia coli
-Levures
-Germes aérobies,
-mésophiles
-Escherichia coli
-Staph. aureus
+Staphylocoques à coagulase positive
 
 M = 100 000
 
-m = 100 000
-m = 10
-m = 50 000
-m = 1 000 000
+Fromage à pâte molle à
+Escherichia coli
+m = 1000
+base de lait cru ou de lait
+thermisé (y compris la
+Staphylocoques à coagu- m = 1000
+croûte consommable)
+lase positive
+Fromage à pâte molle à
+Escherichia coli
+m = 100,
+base de lait pasteurisé
+n = 5, c = 2
+(y compris la croûte con- Staphylocoques à coagu- m = 100,
+sommable)
+lase positive
+n = 5, c = 2
+Fromages frais
+
+Fromage fondu, fromage
+fondu à tartiner, préparations au fromage fondu
+
+20
+
+Entérobacteriaceae
+Staphylocoques à coagulase positive
+
+m = 1000
+m = 10,
+n = 5, c = 2
+
+Enterobacteriaceae
+Staphylocoques à coagulase positive
+
 m = 10
 m = 100
 
@@ -1265,23 +1304,46 @@ Produits
 
 Types de germes
 
+Exigencesa UFC/ ml ou g
+
+Beurre à base de crème
+pasteurisée
+
+Germes aérobies,
+mésophilesc
+Escherichia coli
+Levures
+
+m = 100 000
+
+Germes aérobies,
+mésophiles
+Escherichia coli
+Staphylocoques à coagulase positive
+
+m = 1 000 000
+
+Beurre à base de crème
+non pasteurisée
+
 Produits surgelés à base Germes aérobies,
 de lait (y compris la glace mésophiles
 et la crème glacée)
 Enterobacteriaceae
-Staph. aureus
+Staphylocoques à coagulase positive
 
-Exigences1 UFC/ ml ou g
+m = 10
+m = 50 000
 
+m = 10
+m = 100
 m = 100 000
-m = 10, M = 100
-n = 5, c = 2
-m = 10, M = 100
-n = 5, c = 2
+m = 10, M = 100 n = 5, c = 2
+m = 10, M = 100 n = 5, c = 2
 
-1 Voir les définitions ci-dessus
-2 n'est pas applicable aux produits acidifiés
-3 n'est pas applicable au beurre de crème acidulée
+a Voir les définitions ci-dessus.
+b N’est pas applicable aux produits acidifiés.
+c N’est pas applicable au beurre de crème acidulée.
 
 21
 
