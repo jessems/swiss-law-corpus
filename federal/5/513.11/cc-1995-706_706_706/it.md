@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/706_706_706"
 title: "Ordinanza del 16 novembre 1994 sull'organizzazione dell'esercito (OOE)"
 short: "OOE"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.11
 
 (OOE)
-del 16 novembre 1994 (Stato 19 dicembre 2000)
+del 16 novembre 1994 (Stato 28 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 6, 60 capoverso 3, 95 capoverso 3, 104 capoverso 3,
@@ -722,9 +722,9 @@ O
 d.21 per il servizio attivo e su ordine del generale, gli esclusi dal servizio militare
 giusta gli articoli 21-23 LM;
 e.22 gli Svizzeri che in stato di grave necessità sono obbligati a mettersi a disposizione del Paese e a concorrere alla sua difesa (art. 79 cpv. 2 LM).
-2 Le persone secondo il capoverso 1 lettere a–c possono inoltre essere attribuite o
+2 Le persone secondo il capoverso 1 lettere a–c possono inoltre essere attribuite o as-
 
-assegnate unicamente se:
+segnate unicamente se:
 a.
 
 sono state dichiarate idonee al servizio militare, per la funzione o per il compito previsti, da una Commissione per la visita sanitaria;
@@ -1235,9 +1235,9 @@ Responsabilità e vigilanza
 1 Il capo del Gruppo del personale dell’esercito è responsabile per le ZDA, il TRPB
 
 e il FISAO.
-2 I servizi informatici competenti del DDPS e dello Stato maggiore generale sono
+2 I servizi informatici competenti del DDPS e dello Stato maggiore generale sono re-
 
-responsabili della manutenzione tecnica e della sicurezza nonché dell’osservanza del
+sponsabili della manutenzione tecnica e della sicurezza nonché dell’osservanza del
 diritto d’accesso.
 3 Il Capo dello stato maggiore generale esercita l’alta vigilanza.
 
@@ -1428,12 +1428,6 @@ Ordinamento del comando:
 
 disciplinamento della subordinazione.
 
-Organo incaricato
-dell’amministrazione:
-
-il Gruppo del personale dell’esercito o un’autorità
-civile con compiti militari a cui, secondo la legge
-
 51
 
 Nuovo testo giusta il n. II dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
@@ -1443,13 +1437,19 @@ Nuovo testo giusta il n. II dell’O del 24 nov. 1999, in vigore dal 1° gen. 20
 
 513.11
 
+Organo incaricato
+dell’amministrazione:
+
 Organizzazione dell’esercito
 
+il Gruppo del personale dell’esercito o un’autorità
+civile con compiti militari a cui, secondo la legge
 militare, l’organizzazione dell’esercito o l’organizzazione dell’amministrazione, è assegnata
 un’Arma, un servizio ausiliario, lo Stato maggiore
 generale, il Servizio della Croce Rossa, la riserva di
 personale oppure una funzione secondo l’organizzazione dei corpi di truppa e delle formazioni per
 la chiamata delle formazioni federali.
+
 Persona assegnata o attribuita: persona che, giusta l’articolo 6 LM, assume volontariamente determinati compiti nell’esercito, occupando o non occupando un posto dell’effettivo regolamentare.
 Persona soggetta all’obbligo
 di prestare servizio militare:
@@ -1510,12 +1510,6 @@ stato maggiore di una Grande Unità o di un corpo di
 truppa, composto di militari di truppe combattenti di
 diverse Armi.
 
-Tenitore del controllo
-di corpo:
-
-unità amministrativa federale o cantonale cui, giusta
-l’organizzazione dell’esercito, è assegnata una formazione, una riserva di personale o uno stato maggiore
-
 22
 
 513.11
@@ -1523,8 +1517,12 @@ l’organizzazione dell’esercito, è assegnata una formazione, una riserva di 
 O
 
 Tenitore del controllo
+di corpo:
+Tenitore del controllo
 di corpo del comando:
 
+unità amministrativa federale o cantonale cui, giusta
+l’organizzazione dell’esercito, è assegnata una formazione, una riserva di personale o uno stato maggiore
 del Consiglio federale per la tenuta del controllo.
 comandante di truppa.
 
@@ -1565,4 +1563,5 @@ Appendice 252
 
 24
 
-Questa appendice e le sue mod. non sono pubblicate nella RS (vedi RU 2000 85 2860).
+Questa appendice e le sue mod. non sono pubblicate nella RS (vedi RU 2000 85 2860,
+2001 3333).

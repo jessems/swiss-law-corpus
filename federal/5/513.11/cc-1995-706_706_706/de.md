@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/706_706_706"
 title: "Verordnung vom 16. November 1994 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 513.11
 
 (VOA)
-vom 16. November 1994 (Stand am 19. Dezember 2000)
+vom 16. November 1994 (Stand am 28. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 6, 60 Absatz 3, 95 Absatz 3, 104 Absatz 3, 150
@@ -166,8 +166,7 @@ Es kann eidgenössische Truppenkörper und Formationen umbenennen, aufheben oder
 
 b.
 
-Es kann die Verwaltungs- und Kontrollführungszuweisung und die Verbandsnummern der eidgenössischen Truppenkörper und Formationen
-ändern.
+Es kann die Verwaltungs- und Kontrollführungszuweisung und die Verbandsnummern der eidgenössischen Truppenkörper und Formationen ändern.
 
 c.
 
@@ -239,17 +238,14 @@ schützenbataillonen nicht aus und müssen deshalb diese Truppenkörper aus Arme
 Grundsätze:
 a.
 
-Die Kantone stellen die Füsilier- und Schützenkompanien oder die
-Gebirgsfüsilier- und Gebirgsschützenkompanien, soweit ihnen dies aufgrund
+Die Kantone stellen die Füsilier- und Schützenkompanien oder die Gebirgsfüsilier- und Gebirgsschützenkompanien, soweit ihnen dies aufgrund
 des zur Verfügung stehenden Nachwuchses möglich ist (Art. 6 Abs. 1
 Bst. a).
 
 b.
 
 Der Bund stellt den Truppenkörperstab, die Stabskompanie, die Panzerabwehrlenkwaffenkompanie, die Schwere Kompanie sowie andere Einheiten,
-die im Truppenkörper nur einmal vorkommen, und allenfalls gemischte
-Füsilier- und Schützenkompanien oder gemischte Gebirgsfüsilier- und
-Gebirgsschützenkompanien.
+die im Truppenkörper nur einmal vorkommen, und allenfalls gemischte Füsilier- und Schützenkompanien oder gemischte Gebirgsfüsilier- und Gebirgsschützenkompanien.
 
 2 Für gemischte Formationen anderer Truppengattungen und Dienstzweige gilt Ab-
 
@@ -305,8 +301,7 @@ b.
 Die Ausbildungsmöglichkeiten für die gemeinsame Fachausbildung, allenfalls auch für die gemeinsame soldatische Grundausbildung, von weiblichen
 und männlichen Angehörigen der Armee müssen vorhanden sein.
 
-c.6 Die Einteilung in eine Funktion, die einen persönlichen Waffeneinsatz
-bedingt, ist nur zulässig, wenn der vorgesehene Waffeneinsatz dem Selbstschutz oder der Wahrnehmung polizeilicher Aufgaben dient.
+c.6 Die Einteilung in eine Funktion, die einen persönlichen Waffeneinsatz bedingt, ist nur zulässig, wenn der vorgesehene Waffeneinsatz dem Selbstschutz oder der Wahrnehmung polizeilicher Aufgaben dient.
 d.
 
 Den biologischen Unterschieden zwischen den Geschlechtern muss Rechnung getragen werden.
@@ -476,8 +471,7 @@ festlegen;
 
 b.
 
-für logistische Formationen sowie für Kader- und Spezialistenfunktionen
-eine grössere Mobilmachungsreserve bestimmen.
+für logistische Formationen sowie für Kader- und Spezialistenfunktionen eine grössere Mobilmachungsreserve bestimmen.
 
 Art. 19
 
@@ -542,8 +536,7 @@ eingesetzt werden;
 
 h.
 
-die aufgrund ihrer Kenntnisse, ihrer beruflichen Tätigkeit oder ihrer Dienstfähigkeit regelmässig als Hilfskräfte in der Militärverwaltung und deren
-Betriebe eingesetzt werden;
+die aufgrund ihrer Kenntnisse, ihrer beruflichen Tätigkeit oder ihrer Dienstfähigkeit regelmässig als Hilfskräfte in der Militärverwaltung und deren Betriebe eingesetzt werden;
 
 i.
 
@@ -605,11 +598,9 @@ Aufgehoben durch Ziff. I der V vom 24. Nov. 1999 (AS 2000 85).
 
 Verordnung
 
-2 Das
+2 Das Dienstpersonal darf aus maximal 30 000 Angehörigen der Personalreserve be-
 
-Dienstpersonal darf aus maximal 30 000 Angehörigen der Personalreserve
-bestehen.13
-
+stehen.13
 3 Die in den Sollbestandestabellen aufgeführten Funktionen dürfen nur mit derjeni-
 
 gen Zahl Angehöriger der Armee besetzt werden, die in den Tabellen vorgesehen ist.
@@ -619,9 +610,9 @@ Art. 2314
 
 Zuständigkeiten für die Datenbearbeitung
 
-1 Für die Bearbeitung der Daten der Angehörigen der Personalreserve nach den
+1 Für die Bearbeitung der Daten der Angehörigen der Personalreserve nach den Be-
 
-Bestimmungen über das militärische Kontrollwesen gelten als:
+stimmungen über das militärische Kontrollwesen gelten als:
 a.
 
 verwaltende Stelle:
@@ -688,8 +679,7 @@ von der Militärdienstleistung ausgeschlossen sind, können nur vorgenommen werd
 keine geeigneten Militärdienstpflichtigen zur Verfügung stehen.
 2 Personen nach Artikel 27 werden entweder in eine in den Sollbestandestabellen der
 
-Armee aufgeführte Funktion eingeteilt (Zuteilung) oder, ohne Belegung eines Sollbestandesplatzes, der Armee zur Erledigung sonstiger Aufgaben zugewiesen
-(Zuweisung).
+Armee aufgeführte Funktion eingeteilt (Zuteilung) oder, ohne Belegung eines Sollbestandesplatzes, der Armee zur Erledigung sonstiger Aufgaben zugewiesen (Zuweisung).
 Art. 27
 
 Zuteilungs- und Zuweisungsvoraussetzungen
@@ -741,8 +731,7 @@ für die vorgesehene Funktion oder Aufgabe von einer medizinischen Untersuchungs
 
 b.
 
-nicht bereits unentbehrliche Leistungen für einen anderen Bereich der
-Gesamtverteidigung zu erbringen haben.
+nicht bereits unentbehrliche Leistungen für einen anderen Bereich der Gesamtverteidigung zu erbringen haben.
 
 Art. 28
 
@@ -882,9 +871,7 @@ möglichst optimal zu decken;
 
 b.
 
-Abgänge und andere Mutationen in den personellen Beständen aufgrund
-deren raschen und vollständigen Erfassung und mittels entsprechender
-Massnahmen beim Nachwuchsbedarf oder durch Neueinteilungen und Versetzungen auszugleichen (Bestandesausgleich);
+Abgänge und andere Mutationen in den personellen Beständen aufgrund deren raschen und vollständigen Erfassung und mittels entsprechender Massnahmen beim Nachwuchsbedarf oder durch Neueinteilungen und Versetzungen auszugleichen (Bestandesausgleich);
 
 c.
 
@@ -921,8 +908,7 @@ Lösungen zur Behebung dieser Ungleichgewichte.
 
 c.
 
-Sie stellt rechtzeitig die notwendigen Entscheidungsgrundlagen für die
-Bewirtschaftung der personellen Bestände zur Verfügung.
+Sie stellt rechtzeitig die notwendigen Entscheidungsgrundlagen für die Bewirtschaftung der personellen Bestände zur Verfügung.
 
 d.
 
@@ -949,9 +935,7 @@ Organisation der Armee
 
 machung der im Zivilleben wie in der Armee erworbenen Kenntnisse der
 Armeeangehörigen notwendig sind.
-f.31 Sie legt, in Zusammenarbeit mit den Kantonen und interessierten Militärverwaltungsstellen des Bundes, aufgrund ihrer Erkenntnisse über die personellen Bestände und die Bestandesentwicklung alljährlich den Bedarf an
-Rekruten für die einzelnen Funktionen fest, die in den Aushebungszonen
-oder -kreisen und Kantonen ausgehoben werden müssen (Zahlenbuch).
+f.31 Sie legt, in Zusammenarbeit mit den Kantonen und interessierten Militärverwaltungsstellen des Bundes, aufgrund ihrer Erkenntnisse über die personellen Bestände und die Bestandesentwicklung alljährlich den Bedarf an Rekruten für die einzelnen Funktionen fest, die in den Aushebungszonen oder kreisen und Kantonen ausgehoben werden müssen (Zahlenbuch).
 Art. 36
 
 Verwaltende und kontrollführende Stellen
@@ -959,10 +943,9 @@ Verwaltende und kontrollführende Stellen
 1 Die Korpskontrollführer und die Kommandokorpskontrollführer wachen ebenfalls
 
 über die personellen Bestände der ihnen zur Verwaltung und Kontrollführung zugewiesenen Verbände.
-2 Die
+2 Die verwaltenden und kontrollführenden Stellen vollziehen die Planungs- und Be-
 
-verwaltenden und kontrollführenden Stellen vollziehen die Planungs- und
-Bewirtschaftungsentscheide der UG Pers A32.
+wirtschaftungsentscheide der UG Pers A32.
 
 3. Abschnitt: Bearbeitung von Daten für die Planung
 und die Bewirtschaftung der personellen Bestände der Armee
@@ -1153,8 +1136,7 @@ Formationstypendaten, insbesondere Formationstypentexte und -nummern;
 
 c.
 
-einheitsbezogene Daten, insbesondere Dienstleistungs-, Sprach-, Einsatzcodes, kontrollführende und verwaltende Stellen, für die Erfüllung der
-besonderen Aufgaben zuständige Kantone und die Grunddaten der Mobilmachung.
+einheitsbezogene Daten, insbesondere Dienstleistungs-, Sprach-, Einsatzcodes, kontrollführende und verwaltende Stellen, für die Erfüllung der besonderen Aufgaben zuständige Kantone und die Grunddaten der Mobilmachung.
 
 513.11
 
@@ -1186,8 +1168,7 @@ sowie des Kadernachwuchsbedarfes;
 
 d.
 
-ZDA-Daten und Personendaten aus dem PISA (Art. 38 Abs. 2) und aus
-anderen Datensammlungen (Art. 39 Abs. 2) für die Nutzbarmachung von im
+ZDA-Daten und Personendaten aus dem PISA (Art. 38 Abs. 2) und aus anderen Datensammlungen (Art. 39 Abs. 2) für die Nutzbarmachung von im
 Zivilleben und in der Armee erworbenen Kenntnissen der Angehörigen der
 Armee (Neueinteilung und Versetzung von Spezialisten).
 
@@ -1309,10 +1290,9 @@ Art. 56a46
 
 Übertritt vom Rotkreuzdienst in die Armee
 
-1 Angehörige des Rotkreuzdienstes, die vor Inkraftreten des Artikels 12 Absatz 3
+1 Angehörige des Rotkreuzdienstes, die vor Inkraftreten des Artikels 12 Absatz 3 be-
 
-bereits Militärdienst geleistet haben, können während längstens einem Jahr seit
-Inkrafttreten ein Gesuch auf Übertritt in die Armee stellen.
+reits Militärdienst geleistet haben, können während längstens einem Jahr seit Inkrafttreten ein Gesuch auf Übertritt in die Armee stellen.
 2 Ein Übertritt ist nur in begründeten Fällen möglich und grundsätzlich nur, wenn
 
 die Angehörige des Rotkreuzdienstes vor dem Übertritt alle Dienste, die von einer
@@ -1480,13 +1460,11 @@ Korpskontrollführer:
 
 eidgenössische oder kantonale Verwaltungseinheit,
 der nach Armeeorganisation eine Formation, eine
-Personalreserve oder ein Stab Bundesrat zur
-Kontrollführung zugewiesen ist.
+Personalreserve oder ein Stab Bundesrat zur Kontrollführung zugewiesen ist.
 
 Korpstruppen:
 
-Formationen oder Truppen, die dem
-Korpskommando direkt unterstehen.
+Formationen oder Truppen, die dem Korpskommando direkt unterstehen.
 
 Landesverteidigungsdienst:
 
@@ -1529,38 +1507,32 @@ seiner Aufgaben in der Gesamtverteidigung.
 
 Truppeneinheit:
 
-Armeestabsteil, Kompanie, Batterie, Kolonne,
-Staffel.
+Armeestabsteil, Kompanie, Batterie, Kolonne, Staffel.
 
 Truppengattung:
 
 Organisationselement, das Rekrutenschulen durchführt.
 
-22
-
-513.11
-
-Verordnung
-
 Truppenkörper:
 (Verbandstyp)
 
 Regiment, Mobilmachungsplatz,
-Bataillon, Abteilung, Geschwader,
-Luftwaffenunterhaltsdienst,
-Luftwaffenbetriebsgruppe.
+Bataillon, Abteilung, Geschwader, Luftwaffenunterhaltsdienst, Luftwaffenbetriebsgruppe.
+
+22
+
+Verordnung
 
 verwaltende Stelle:
 
+513.11
+
 Untergruppe Personelles der Armee oder eine zivile
 Behörde mit militärischen Aufgaben, denen nach
-Militärgesetz, Armeeorganisation und
-Verwaltungsorganisation eine Truppengattung, ein
-Dienstzweig, der Generalstab, der Rotkreuzdienst, die
-Personalreserve oder eine Funktion nach der
-Organisation der Truppenkörper und Formationen
-zugeordnet sind zur Stellung der eidgenössischen
-Formationen.
+Militärgesetz, Armeeorganisation und Verwaltungsorganisation eine Truppengattung, ein Dienstzweig,
+der Generalstab, der Rotkreuzdienst, die Personalreserve oder eine Funktion nach der Organisation der
+Truppenkörper und Formationen zugeordnet sind zur
+Stellung der eidgenössischen Formationen.
 
 zugeteilte bzw. zugewiesene Personen, die nach Artikel 6 MG freiwillig bestimmte
 Person:
@@ -1580,4 +1552,4 @@ Anhang 249
 24
 
 Dieser Anhang und seine Änd. sind in der AS nicht veröffentlicht (siehe AS 2000 85
-2860).
+2860, 2001 3333).
