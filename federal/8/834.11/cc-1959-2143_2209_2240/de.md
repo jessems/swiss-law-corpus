@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240"
 title: "Verordnung vom 24. Dezember 1959 zur Erwerbsersatzordnung (EOV)"
 short: "EOV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,13 @@ zur Erwerbsersatzordnung
 834.11
 
 (EOV)1
-vom 24. Dezember 1959 (Stand am 30. Dezember 2003)
+vom 24. Dezember 1959 (Stand am 19. Oktober 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002 über
-den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)
-und auf Artikel 34 Absatz 3 des Bundesgesetzes vom 25. September 19523 über
-die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz
-(EOG),4
+gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
+über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)
+und auf Artikel 34 Absatz 3 des Bundesgesetzes vom 25. September 19523
+über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz (EOG),4
 verordnet:
 
 I. Anspruchsberechtigung und Bemessung der Entschädigung5
@@ -33,7 +32,8 @@ Grundsatz
 
 1 Nach dieser Verordnung werden Personen als Erwerbstätige entschädigt, die in den
 
-letzten zwölf Monaten vor dem Einrücken während mindestens vier Wochen erwerbstätig waren, wenn sie:
+letzten zwölf Monaten vor dem Einrücken während mindestens vier Wochen
+erwerbstätig waren, wenn sie:
 a.
 
 Dienst in der schweizerischen Armee oder Rotkreuzdienst leisten;
@@ -116,14 +116,16 @@ e.
 
 anderer Gründe, die nicht auf ihr Verschulden zurückzuführen sind.
 
-2 Die Entschädigung für Arbeitnehmerinnen und Arbeitnehmer, die glaubhaft ma-
+2 Die
 
-chen, dass sie während des Dienstes eine unselbstständige Erwerbstätigkeit von
+Entschädigung für Arbeitnehmerinnen und Arbeitnehmer, die glaubhaft
+machen, dass sie während des Dienstes eine unselbstständige Erwerbstätigkeit von
 längerer Dauer aufgenommen hätten oder einen wesentlich höheren Lohn als vor
 dem Einrücken erzielt hätten, bemisst sich nach dem Lohn, der ihnen entgangen ist.
 Haben sie unmittelbar vor dem Einrücken ihre Ausbildung abgeschlossen oder
 hätten sie diese während des Dienstes beendet, so bemisst sich die Entschädigung
 nach dem ortsüblichen Anfangslohn im betreffenden Beruf.
+
 3 Die Entschädigung für mitarbeitende Familienglieder ohne Barlohn, die vor dem
 
 1. Januar des der Vollendung des 20. Altersjahres folgenden Jahres Dienst leisten,
@@ -165,7 +167,8 @@ in einem auf Dauer angelegten Arbeitsverhältnis stehen und deren Einkommen kein
 
 b.
 
-ihre Arbeit infolge Krankheit, Unfall, Arbeitslosigkeit, Dienst oder aus andern, von ihnen nicht verschuldeten Gründen unterbrochen haben.
+ihre Arbeit infolge Krankheit, Unfall, Arbeitslosigkeit, Dienst oder aus
+andern, von ihnen nicht verschuldeten Gründen unterbrochen haben.
 
 2 Ein auf Dauer angelegtes Arbeitsverhältnis liegt vor, wenn es unbefristet ist oder
 
@@ -182,7 +185,8 @@ normalen Arbeitswoche vor dem Einrücken geleisteten Arbeitsstunden vervielfacht
 b.
 
 Für Arbeitnehmerinnen und Arbeitnehmer mit Monatslöhnen wird der im
-letzten Kalendermonat vor dem Einrücken erzielte Monatslohn durch 30 geteilt.
+letzten Kalendermonat vor dem Einrücken erzielte Monatslohn durch 30
+geteilt.
 
 c.
 
@@ -332,7 +336,7 @@ Höhe der Zulage
 Diensttage entsprechende Vielfache von 27 Prozent des Höchstbetrages der Gesamtentschädigung.
 2 Auslagen unter 20 Franken werden nicht vergütet.
 
-Art. 10 - 1225
+Art. 10–1225
 
 20
 21
@@ -463,7 +467,8 @@ zuständigen Ausgleichskasse.
 
 2 Können auf der Meldekarte nicht alle für die Beurteilung des Entschädigungs-
 
-anspruches oder für die Bemessung der Entschädigung notwendigen Angaben gemacht werden, so ist ein Ergänzungsblatt auszufüllen. Dieses ist von der dienstleistenden Person soweit möglich vor dem Einrücken der Ausgleichskasse oder dem
+anspruches oder für die Bemessung der Entschädigung notwendigen Angaben
+gemacht werden, so ist ein Ergänzungsblatt auszufüllen. Dieses ist von der dienstleistenden Person soweit möglich vor dem Einrücken der Ausgleichskasse oder dem
 Arbeitgeber abzugeben.
 3 Das
 
@@ -594,7 +599,7 @@ Zuständige Ausgleichskasse
 
 Arbeitnehmerin oder vom Arbeitnehmer über den Arbeitgeber bei der Ausgleichskasse geltend zu machen, welche die Beiträge nach AHVG52 auf dem Einkommen
 bezogen hat, das für die Bemessung der Entschädigung massgebend ist. Waren
-gleichzeitig mehrere Ausgleichskassen zuständig, so wählt die dienstleistende
+gleichzeitig mehrere Ausgleichskassen zuständig, so wählt die dienstleistende Per-
 
 45
 46
@@ -625,7 +630,8 @@ SR 831.10
 
 Erwerbsersatz
 
-Person die Ausgleichskasse, welche die Entschädigungen festzusetzen und auszurichten hat.
+son die Ausgleichskasse, welche die Entschädigungen festzusetzen und auszurichten
+hat.
 2 Ist die dienstleistende Person nicht beitragspflichtig, so macht sie den Anspruch bei
 
 der kantonalen Ausgleichskasse ihres Wohnsitzkantons geltend.
@@ -711,9 +717,11 @@ aus.58
 2 Artikel 19 Absatz 2 ATSG ist auch anwendbar, wenn der Dienst ganz oder teilwei-
 
 se in die Freizeit der Arbeitnehmerin oder des Arbeitnehmers fällt.59
-3 Die Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt. Auf Ge-
+3 Die
 
-such kann bar ausbezahlt werden.60
+Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt. Auf
+Gesuch kann bar ausbezahlt werden.60
+
 4 Als Zahlungsnachweise gelten die kasseninternen Belege, Verrechnungsausweise
 
 der Post oder Belastungsanzeigen der Bank.61
@@ -868,20 +876,20 @@ von mindestens
 aber weniger als
 
 8 500
-15 000
-19 200
-21 300
-23 400
-25 500
-27 600
+15 900
+20 100
+22 200
+24 300
+26 400
+28 500
 
-15 000
-19 200
-21 300
-23 400
-25 500
-27 600
-29 700
+15 900
+20 100
+22 200
+24 300
+26 400
+28 500
+30 600
 
 74
 75
@@ -924,27 +932,27 @@ von mindestens
 
 aber weniger als
 
-29 700
-31 800
-33 900
-36 000
-38 100
-40 200
-42 300
-44 400
-46 500
-48 600
+30 600
+32 700
+34 800
+36 900
+39 000
+41 100
+43 200
+45 300
+47 400
+49 500
 
-31 800
-33 900
-36 000
-38 100
-40 200
-42 300
-44 400
-46 500
-48 600
-50 700
+32 700
+34 800
+36 900
+39 000
+41 100
+43 200
+45 300
+47 400
+49 500
+51 600
 
 Beitragsansatz in Prozenten
 des Erwerbseinkommens
@@ -958,18 +966,18 @@ des Erwerbseinkommens
 0,250
 0,262
 0,273
-0,285
+0,28581
 
 2 Nichterwerbstätige entrichten einen Beitrag von 13 bis 300 Franken im Jahr. Die
 
 Artikel 28–30 AHVV gelten sinngemäss.
-Art. 2481
+Art. 2482
 
 Anwendbare Bestimmungen
 
 Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird,
 gelten die Vorschriften des vierten Abschnittes sowie die Artikel 34–43, 200–203,
-205–211, 212bis und 213 AHVV82 sinngemäss.
+205–211, 212bis und 213 AHVV83 sinngemäss.
 Art. 25
 
 Abrechnung
@@ -979,7 +987,7 @@ Art. 26
 
 Auskunftspflicht
 
-1 ...83
+1 ...84
 2 Erhält ein Arbeitgeber Kenntnis davon, dass die Auszahlung einer Entschädigung
 
 auf Grund unrichtiger Angaben erfolgte, so hat er der Ausgleichskasse davon ohne
@@ -995,9 +1003,12 @@ Nichterwerbstätigen gelten die gleichen Ansätze wie in der Alters- und Hinterl
 81
 82
 83
+84
 
 14
 
+Fassung gemäss Ziff. I der V vom 24. Sept. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4377).
 Fassung gemäss Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1397).
 SR 831.101
@@ -1010,7 +1021,7 @@ EOV
 2 Allfällige Zuschüsse aus dem Ausgleichsfonds der Erwerbsersatzordnung an die
 
 Verwaltungskosten der Ausgleichskassen werden durch das Eidgenössische Departement des Innern festgesetzt.
-Art. 2884
+Art. 2885
 
 VII. Schlussbestimmungen
 Art. 29
@@ -1018,20 +1029,20 @@ Art. 29
 Inkrafttreten
 
 1 Diese Verordnung tritt am 1. Januar 1960 in Kraft.
-2 Die Vollzugsverordnung vom 26. Dezember 195285 zum Bundesgesetz über die
+2 Die Vollzugsverordnung vom 26. Dezember 195286 zum Bundesgesetz über die
 Erwerbsausfallentschädigungen an Wehrpflichtige (Erwerbsersatzordnung) sowie
-die Verordnung vom 9. April 195486 über die Durchführung der Erwerbsersatzordnung für Auslandschweizer werden aufgehoben.
+die Verordnung vom 9. April 195487 über die Durchführung der Erwerbsersatzordnung für Auslandschweizer werden aufgehoben.
 3 Das Eidgenössische Departement des Innern ist mit dem Vollzug beauftragt. Es
 
 kann ergänzende Vorschriften erlassen.
 
-Schlussbestimmung der Änderung vom 31. Mai 199987
+Schlussbestimmung der Änderung vom 31. Mai 199988
 Die Bestimmungen der 6. EO-Revision, die am 1. Juli 1999 in Kraft treten, gelten
 für alle Dienste, die nach diesem Zeitpunkt geleistet werden. Für Dienstleistungen,
 die vor dem 1. Juli 1999 begonnen haben, gelten die Bestimmungen der 6. EO-Revision auch für Abrechnungsperioden im Sinne von Artikel 15 Absatz 2, sofern diese
 vor dem 1. Juli 1999 begonnen haben und nach diesem Zeitpunkt enden.
 
-Schlussbestimmung der Änderung vom 5. Dezember 200388
+Schlussbestimmung der Änderung vom 5. Dezember 200389
 1 Die
 
 tägliche Grundentschädigung von zivildienstleistenden Personen, die am
@@ -1046,11 +1057,11 @@ ab dem 104. Diensttag nach Artikel 11 EOG.
 3 Für zivildienstleistende Personen, welche die Voraussetzungen nach den Absät-
 
 zen 1 und 2 nicht erfüllen, ist Artikel 13a Buchstabe a anwendbar.
-84
 85
 86
 87
 88
+89
 
 Aufgehoben durch Ziff. I der V vom 27. Okt. 1987 (AS 1987 1397).
 [AS 1952 1033]
