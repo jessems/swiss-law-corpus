@@ -4,8 +4,8 @@ sr: "420.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/280"
 title: "Ordinanza del 4 luglio 2001 sulla concessione di contributi per la cooperazione internazionale nell'ambito della formazione e della scienza"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/280/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-280-20010801-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/280/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-280-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,11 @@ format: "pdf"
 Ordinanza
 sulla concessione di contributi per la cooperazione
 internazionale nell’ambito della formazione e della scienza
-del 4 luglio 2001 (Stato 7 agosto 2001)
+del 4 luglio 2001 (Stato 7 dicembre 2004)
 
 Il Dipartimento federale dell’interno (Dipartimento),
-visto l’articolo 16 capoverso 3c della legge federale del 7 ottobre 19831 sulla
-ricerca,
+visto l’articolo 16 capoverso 3c della legge federale del 7 ottobre 19831 sulla ricerca,
 ordina:
-
 Art. 1
 
 Oggetto
@@ -64,13 +62,15 @@ della Confederazione;
 
 c.
 
-è sostenuto da un’istituzione o da un’organizzazione in grado di garantire
-che i contributi siano utilizzati in maniera economica e il dispendio amministrativo contenuto.
+è sostenuto da un’istituzione o da un’organizzazione in grado di garantire che
+i contributi siano utilizzati in maniera economica e il dispendio amministrativo contenuto.
 
 2 Per la partecipazione a incontri internazionali sono concessi contributi solo se il
 
 progetto non rientra nell’ambito di competenza della promozione della ricerca.
+3 I contributi sono concessi per cinque anni al massimo. Prima di accordare un’even-
 
+tuale prosecuzione del finanziamento se ne riesamina la fondatezza.
 RU 2001 1818
 1
 RS 420.1
@@ -78,17 +78,14 @@ RS 420.1
 1
 
 420.123
+Art. 4
 
 Scienza e ricerca
 
-3 I contributi sono concessi per cinque anni al massimo. Prima di accordare un’eventuale prosecuzione del finanziamento se ne riesamina la fondatezza.
-
-Art. 4
-
 Domande
 
-Le domande di contributo vanno inoltrate all’Ufficio federale dell’educazione e
-della scienza (Ufficio federale) e devono contenere le indicazioni seguenti:
+Le domande di contributo vanno inoltrate alla Segreteria di Stato per l’educazione e la
+ricerca (Segreteria di Stato) e devono contenere le indicazioni seguenti:2
 a.
 
 il nome del richiedente;
@@ -113,11 +110,11 @@ f.
 
 il contributo richiesto alla Confederazione.
 
-Art. 5
+Art. 53
 
 Consultazioni
 
-L’Ufficio federale consulta altri uffici o organi di ricerca coinvolti nel progetto.
+La Segreteria di Stato consulta altri uffici o organi di ricerca coinvolti nel progetto.
 Art. 6
 
 Assegnazione di contributi
@@ -148,46 +145,63 @@ Art. 7
 
 Decisioni
 
-1 Il direttore dell’Ufficio federale decide in merito ai contributi inferiori a 500 000
+1 ...4
+2 Il segretario di Stato per l’educazione e la ricerca decide in merito ai contributi
 
-franchi.
-2 Il Segretario di Stato dell’Aggruppamento per la scienza e la ricerca decide in me-
+inferiori a 1 milione di franchi.5
+3 Su proposta della Segreteria di Stato, il Dipartimento decide in merito ai contributi
 
-rito ai contributi compresi tra 500 000 franchi e 1 milione.
-3 Su proposta dell’Ufficio federale, il Dipartimento federale dell’interno decide in
-
-merito ai contributi che oltrepassano 1 milione di franchi.
-4 Per i contributi superiori a 2 milioni di franchi va ottenuto previamente il consenso
-
-del Dipartimento federale delle finanze. Se un accordo non è possibile, il Consiglio
-federale decide su proposta del Dipartimento.
+che oltrepassano 1 milione di franchi.6
+2
+3
+4
+5
+6
 
 2
+
+Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4873).
+Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4873).
+Abrogato dal n. I dell’O del DFI del 24 nov. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4873).
+Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4873).
+Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4873).
 
 Concessione di contributi per la cooperazione internazionale nell’ambito
 della formazione e della ricerca
 
-Art. 8
-
 420.123
 
-Controllo
+4 Per i contributi superiori a 2 milioni di franchi va ottenuto previamente il consenso
+del Dipartimento federale delle finanze. Se un accordo non è possibile, il Consiglio
+federale decide su proposta del Dipartimento.
 
-L’Ufficio federale controlla l’utilizzazione dei contributi federali.
+Art. 87
+
+Controlli
+
+La Segreteria di Stato controlla l’utilizzazione dei contributi federali.
 Art. 9
 
 Diritto previgente: abrogazione
 
-La presente ordinanza sostituisce le «Direttive del 9 marzo 19932 del Dipartimento
-per la concessione di contributi dal credito 327.3600.308: “Cooperazione internazionale Formazione e scienza”.
+La presente ordinanza sostituisce le «Direttive del 9 marzo 19938 del Dipartimento
+per la concessione di contributi dal credito 327.3600.308: «Cooperazione internazionale Formazione e scienza».
 Art. 10
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2001.
 
-2
+7
+8
 
+Nuovo testo giusta in n. I dell’O del DFI del 24 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4873).
 Non pubblicate nella RU.
 
 3
