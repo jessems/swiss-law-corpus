@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordonnance de l'OFAG du 7 décembre 1998 sur le catalogue des variétés de céréales, de pommes de terre, de plantes fourragères, de plantes oléagineuses et à fibres ainsi que de betteraves (Ordonnance sur le catalogue des variétés)"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20000301-fr-pdf-a.pdf"
+version: "2000-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20000615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20000615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le catalogue des variétés de céréales, de pommes
 de terre, de plantes fourragères, de plantes oléagineuses et à
 fibres ainsi que de betteraves1
 (Ordonnance sur le catalogue des variétés)
-du 7 décembre 1998 (Etat le 14 mars 2000)
+du 7 décembre 1998 (Etat le 20 juin 2000)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 4, al. 3, de l’ordonnance du 7 décembre 1998 sur les semences2,
@@ -2755,18 +2755,11 @@ RPS702
 Sierra
 Silvia
 
-3. Colza/Brassica napus L. (partim)
-Jockey
-
 8
 
 18
 
-2000
-
-CPB Twyford, GB
-
-Nouvelle teneur selon le ch. II de l'O de l'OFAG du 18 fév. 2000 (RO 2000 626).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 31 mai 2000 (RO 2000 1489).
 
 916.151.6
 
@@ -2777,6 +2770,19 @@ Dénomination de la variété
 Enregistrement
 
 Responsable de la sélection conservatrice
+
+3. Colza/Brassica napus L. (partim)
+Camélie
+Jockey
+Trigena
+
+2000
+2000
+2000
+
+Dekalb, F
+CPB Twyford, GB
+KWS, D
 
 4. Navette/Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna

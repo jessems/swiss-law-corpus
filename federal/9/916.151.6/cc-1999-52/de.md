@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für Getreide, Kartoffeln, Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben (Sortenkatalog-Verordnung)"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20000301-de-pdf-a.pdf"
+version: "2000-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20000615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20000615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über den Sortenkatalog für Getreide, Kartoffeln,
 Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben1
 (Sortenkatalog-Verordnung)
-vom 7. Dezember 1998 (Stand am 14. März 2000)
+vom 7. Dezember 1998 (Stand am 20. Juni 2000)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 4 Absatz 3 der Saatgut-Verordnung vom 7. Dezember 19982,
@@ -931,6 +931,8 @@ KWS, Einbeck, D
 
 Sortenkatalog-Verordnung
 
+Sortenbezeichnung
+
 Aufnahme
 
 Anwendungstyp a
@@ -1203,8 +1205,6 @@ Tassilo
 K.M.
 
 früh
-
-Sortenbezeichnung
 
 N
 
@@ -2489,7 +2489,7 @@ Sortenbezeichnung
 Registrierung
 
 THC-Gehalt
-(∆ 9-Tetrahydrocannabinol)
+( 9-Tetrahydrocannabinol)
 
 1. Hanf / Cannabis sativa
 Beniko
@@ -2519,19 +2519,19 @@ Uniko-B
 USO 31
 1999
 
-< 0,3 %
-< 0,3 %
-< 0,3 %
-< 0,3.%
-< 0,3 %
-< 0,3 %
-< 0,3 %
-< 0,3 %
-< 0,3 %
-< 0,3 %
-< 0,3 %
-< 0,3 %
-< 0,3 %
+0,3 %
+0,3 %
+0,3 %
+0,3.%
+0,3 %
+0,3 %
+0,3 %
+0,3 %
+0,3 %
+0,3 %
+0,3 %
+0,3 %
+0,3 %
 
 Sortenbezeichnung
 
@@ -2599,7 +2599,7 @@ DSP, CH
 
 8
 
-Fassung gemäss Ziff. II der V des BLW vom 18. Febr. 2000 (AS 2000 626).
+Fassung gemäss Ziff. I der V des BLW vom 31. Mai 2000 (AS 2000 1489).
 
 19
 
@@ -2612,12 +2612,18 @@ Landwirtschaft
 Registrierung
 
 3. Raps / Brassica napus L. (partim)
+Camélie
+2000
 Jockey
+2000
+Trigena
 2000
 
 Verantwortliche für die Erhaltungszüchtung
 
+Dekalb, F
 CPB Twyford, GB
+KWS, D
 
 4. Rübsen / Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna

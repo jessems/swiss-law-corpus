@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordinanza dell'UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole (Ordinanza sul catalogo delle varietà)"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20000301-it-pdf-a.pdf"
+version: "2000-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20000615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20000615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente il catalogo delle varietà di cereali,
 patate, piante foraggere, piante oleaginose e da fibra
 nonché di barbabietole1
 (Ordinanza sul catalogo delle varietà)
-del 7 dicembre 1998 (Stato 14 marzo 2000)
+del 7 dicembre 1998 (Stato 20 giugno 2000)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 4 capoverso 3 dell’ordinanza del 7 dicembre 19982 sulle sementi,
@@ -46,11 +46,11 @@ da fibra le cui sementi possono essere certificate e commercializzate.
 
 RU 1999 429
 1
-Nuovo testo giusta il n. I dell'O dell'UFAG del 18 feb. 2000 (RU 2000 626).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
 2
 RS 916.151
 3
-Nuovo testo giusta il n. I dell'O dell'UFAG del 18 feb. 2000 (RU 2000 626).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
 
 1
 
@@ -73,7 +73,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 2
 
-Introdotto dal n. I dell'O dell'UFAG del 18 feb. 2000 (RU 2000 626).
+Introdotto dal n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
 
 O dell'UFAG sul catalogo delle varietà
 
@@ -1658,7 +1658,7 @@ INRA, F
 
 12
 
-Nuovo testo giusta il n. II dell'O dell'UFAG del 18 feb. 2000 (RU 2000 626).
+Nuovo testo giusta il n. II dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
 
 916.151.6
 
@@ -2531,36 +2531,36 @@ Designazione delle varietà
 
 Ammissione
 
-1. Canapa / Cannabis sativa
-Beniko
-1999
-Fasamo
-1998
-Fédora 19
-1998
-Fédrina 74
-1999
-Félina 34
-1998
-Férimon 12
-1999
-Futura 77
-1998
-FxT
-1998
-HelvetiCA CH 03
-1998
-Kompolti
-1998
-Lovrin 110
-1999
-Uniko-B
-1998
-USO 31
-1999
-
 Tenore in THC
 (∆ 9-Tetrahydrocannabinol)
+
+Beniko
+Fasamo
+Fédora 19
+Fédrina 74
+Félina 34
+Férimon 12
+Futura 77
+FxT
+HelvetiCA CH 03
+Kompolti
+Lovrin 110
+Uniko-B
+USO 31
+
+1999
+1998
+1998
+1999
+1998
+1999
+1998
+1998
+1998
+1998
+1999
+1998
+1999
 
 < 0,3%
 < 0,3%
@@ -2583,25 +2583,7 @@ Ammissione
 Responsabile della selezione per la
 conservazione delle varietà
 
-2. Soia / Glycine max.
-Batida
-Ceresia
-CH21415
-CH21432
-CH21507
-CH21509
-CH21511
-CH21539
-Essor
-Maple Arrow
-OAC Erin
-Paradis
-Poya
-Pronto
-Quito
-RPS702
-Sierra
-
+2000
 2000
 2000
 2000
@@ -2637,42 +2619,66 @@ Rustica, F
 Asgrow, USA
 Rustica, F
 DSP, CH
+DSP, CH
+
+1. Canapa / Cannabis sativa
+
+2. Soia / Glycine max.
+Batida
+Ceresia
+CH21415
+CH21432
+CH21507
+CH21509
+CH21511
+CH21539
+Essor
+Maple Arrow
+OAC Erin
+Paradis
+Poya
+Pronto
+Quito
+RPS702
+Sierra
+Silvia
 
 8
 
-Nuovo testo giusta il n. II dell'O dell'UFAG del 18 feb. 2000 (RU 2000 626).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 31 mag. 2000 (RU 2000 1489).
 
 19
 
 916.151.6
+Designazione delle varietà
 
 Agricoltura
 
-Designazione delle varietà
-
 Ammissione
+
+3. Colza / Brassica napus L. (partim)
+Camélie
+2000
+Jockey
+2000
+Trigena
+2000
 
 Responsabile della selezione per la
 conservazione delle varietà
 
-Silvia
-
-2000
-
-DSP, CH
-
-3. Colza / Brassica napus L. (partim)
-Jockey
-2000
-
+Dekalb, F
 CPB Twyford, GB
+KWS, D
 
 4. Ravizzone / Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna
-2000
-Freudenberger, D
 
 20
+
+2000
+
+Freudenberger, D
 
 916.151.6
 
@@ -2686,14 +2692,15 @@ Designazione delle varietà
 
 Ammissione
 
+Responsabile della selezione per la
+conservazione delle varietà
+
 Barbabietole da zucchero / Beta vulgaris L.
 Risana
-2000
 
 9
 
-Responsabile della selezione per la
-conservazione delle varietà
+2000
 
 Hilleshög, S
 
