@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 short: "RVOG"
 lang: "de"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20000901-de-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20010201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsgesetz
 172.010
 
 (RVOG)
-vom 21. März 1997 (Stand am 29. August 2000)
+vom 21. März 1997 (Stand am 23. Januar 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,2
@@ -59,11 +59,11 @@ Grundsätze der Regierungs- und Verwaltungstätigkeit
 Gesetz.
 AS 1997 2022
 1
-[BS 1 3]. Der genannten Bestimmung entspricht heute Art. 173 Abs. 2 der BV vom 18.
-April 1999 (SR 101).
+[BS 1 3]. Der genannten Bestimmung entspricht heute Art. 173 Abs. 2 der BV vom
+18. April 1999 (SR 101).
 2
-Fassung gemäss Ziff. I des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Fassung gemäss Ziff. I des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 3
 BBl 1996 V 1
 
@@ -157,7 +157,7 @@ ne Lagebeurteilungen, Planungen, Entscheide und Vorkehren.
 3 Vorbehalten bleiben die besonderen Bestimmungen zum Schutz überwiegender öf-
 
 fentlicher oder privater Interessen.
-Art. 10a 4
+Art. 10a4
 
 Bundesratssprecher oder Bundesratssprecherin
 
@@ -909,8 +909,8 @@ erreichen können.
 
 14
 
-Eingefügt durch Ziff. I des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Eingefügt durch Ziff. I des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 SR 235.1
 
 Regierungs- und Verwaltungsorganisationsgesetz
@@ -930,6 +930,10 @@ nachgehen, die Stellung von Direktoren und Direktorinnen oder Geschäftsführern
 und Geschäftsführerinnen oder von Mitgliedern der Verwaltung, der Aufsichtsstelle
 oder der Kontrollstelle einnehmen.
 
+3 Den Mitgliedern des Bundesrates sowie dem Bundeskanzler oder der Bundes-
+
+kanzlerin ist die Ausübung einer amtlichen Funktion für einen ausländischen Staat
+sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.15
 Art. 61
 
 Familiäre Unvereinbarkeit
@@ -942,7 +946,7 @@ von Brüdern können nicht gleichzeitig Mitglieder des Bundesrates sein.
 
 und den Mitgliedern des Bundesrates.
 
-Zweites Kapitel:15
+Zweites Kapitel:16
 Genehmigung von kantonalem und interkantonalem Recht,
 Information über Verträge der Kantone mit dem Ausland
 Art. 61a
@@ -967,12 +971,11 @@ Ausland schliessen.
 2 Das zuständige Departement prüft, ob die Verträge dem Recht und den Interessen
 
 des Bundes sowie den Rechten anderer Kantone nicht zuwiderlaufen, und stellt im
-Fall einer Kollision dem Bundesrat Antrag, beim Kanton Einsprache zu erheben.
-Kann die Kollision nicht ausgeräumt werden, erhebt der Bundesrat Einsprache bei
-der Bundesversammlung.
-
 15
+16
 
+Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über Titel und Orden ausländischer
+Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114 117; BBl 1999 7922).
 Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS
 2000 289; BBl 1999 7922).
 
@@ -982,11 +985,14 @@ Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 20
 
 Organisation der Bundesverwaltung
 
+Fall einer Kollision dem Bundesrat Antrag, beim Kanton Einsprache zu erheben.
+Kann die Kollision nicht ausgeräumt werden, erhebt der Bundesrat Einsprache bei
+der Bundesversammlung.
 3
 
 Die Bundesversammlung entscheidet über die Genehmigung der Verträge der
 Kantone mit dem Ausland, wenn der Bundesrat oder ein Kanton Einsprache erhebt.
-16
+17
 
 Zweites Kapitelbis: Konzentriertes Entscheidverfahren
 Art. 62a
@@ -1047,13 +1053,7 @@ Fristen
 Der Bundesrat setzt für die Verfahren, mit denen die Pläne für Bauten und Anlagen
 genehmigt werden, Fristen fest, innert welchen der Entscheid zu treffen ist.
 
-2
-
-Sofern eine dieser Fristen nicht eingehalten werden kann, teilt die Leitbehörde dem
-Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen werden
-kann.
-
-16
+17
 
 16
 
@@ -1065,12 +1065,18 @@ Regierungs- und Verwaltungsorganisationsgesetz
 
 172.010
 
+2
+
+Sofern eine dieser Fristen nicht eingehalten werden kann, teilt die Leitbehörde dem
+Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen werden
+kann.
+
 Drittes Kapitel: Schlussbestimmungen
 Art. 63
 
 Aufhebung des Verwaltungsorganisationsgesetzes
 
-Das Bundesgesetz vom 19. September 197817 über die Organisation und die Geschäftsführung des Bundesrates und der Bundesverwaltung (Verwaltungsorganisationsgesetz [VwOG]) wird aufgehoben.
+Das Bundesgesetz vom 19. September 197818 über die Organisation und die Geschäftsführung des Bundesrates und der Bundesverwaltung (Verwaltungsorganisationsgesetz [VwOG]) wird aufgehoben.
 Art. 64
 
 Abweichung von besonderen Organisationsbestimmungen anderer
@@ -1087,8 +1093,8 @@ Art. 65
 
 Auswertung der Erfahrungen mit Leistungsaufträgen
 
-Der Bundesrat legt den eidgenössischen Räten spätestens vier Jahre nach Inkrafttreten dieses Gesetzes einen Evaluationsbericht vor zur Umsetzung von Artikel 44 sowie von Artikel 38a des Finanzhaushaltgesetzes vom 6. Oktober 198918 und von
-Artikel 2a des Bundesgesetzes vom 4. Oktober 197419 über Massnahmen zur Verbesserung des Bundeshaushaltes.
+Der Bundesrat legt den eidgenössischen Räten spätestens vier Jahre nach Inkrafttreten dieses Gesetzes einen Evaluationsbericht vor zur Umsetzung von Artikel 44 sowie von Artikel 38a des Finanzhaushaltgesetzes vom 6. Oktober 198919 und von
+Artikel 2a des Bundesgesetzes vom 4. Oktober 197420 über Massnahmen zur Verbesserung des Bundeshaushaltes.
 Art. 66
 
 Referendum und Inkrafttreten
@@ -1096,13 +1102,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199720
-
-17
+Datum des Inkrafttretens: 1. Oktober 199721
 
 18
+
 19
 20
+21
 
 [AS 1979 114, 1983 170, 1983 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
@@ -1121,28 +1127,28 @@ Organisation der Bundesverwaltung
 Anhang
 
 Änderung von anderen Bundesgesetzen
-1. Das Verwaltungsverfahrensgesetz21 wird wie folgt geändert:
+1. Das Verwaltungsverfahrensgesetz22 wird wie folgt geändert:
 Art. 47a
 ...
-2. Das Finanzhaushaltgesetz22 wird wie folgt geändert:
+2. Das Finanzhaushaltgesetz23 wird wie folgt geändert:
 Gliederungstitel vor Art. 37
 ...
 Art. 37 Sachüberschrift
 ...
 Art. 38a
 ...
-3. Das Bundesgesetz vom 4. Oktober 197423 über Massnahmen zur Verbesserung
+3. Das Bundesgesetz vom 4. Oktober 197424 über Massnahmen zur Verbesserung
 des Bundeshaushaltes wird wie folgt geändert:
 Art. 2a Sachüberschrift und Abs. 2
 ...
-4. Das Geschäftsverkehrsgesetz24 wird wie folgt geändert:
+4. Das Geschäftsverkehrsgesetz25 wird wie folgt geändert:
 Art. 22quater
 ...
 
-21
 22
 23
 24
+25
 
 18
 
