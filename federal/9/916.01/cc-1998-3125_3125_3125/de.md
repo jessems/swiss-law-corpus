@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050201-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Februar 2005)
+vom 7. Dezember 1998 (Stand am 8. März 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -701,10 +701,10 @@ Ziff. I der V vom 8. März 2002 (AS 2002 1482), vom 26. Juni 2002 (AS 2002 2506)
 Ziff. I der V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom 16. Okt.
 2002 (AS 2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529), Ziff. II 1
 der V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom 23. Juni 2004
-(AS 2004 3055), Ziff. I der V des BLW vom 20. Dez. 2004 (AS 2005 25) und Anhang
-Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004
-zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in
-Kraft seit 1. Febr. 2005 (AS 2005 503).
+(AS 2004 3055), Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des
+Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit
+Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503) und Ziff. I der V des BLW vom
+22. Febr. 2005 (AS 2005 1187).
 
 916.01
 
@@ -1828,17 +1828,17 @@ Tarif-Nr. Zollansatz
 
 16.00
 15.00
-23.00
+21.00 *
 4.85
-23.00
+21.00 *
 0.35
-2.20
-22.00
+2.00 *
+20.00 *
 4.85
-22.00
+20.00 *
 0.35
-2.20
-23.00
+2.00 *
+21.00 *
 4.85
 10.00
 10.00
@@ -1850,11 +1850,11 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-3.75
+3.25 *
 45.90
 10.00
 8.00
-19.00
+17.00 *
 0.35
 0.95
 28.35
@@ -1904,21 +1904,21 @@ Tarif-Nr. Zollansatz
 1103.1111
 
 14.00
-23.00
-2.30
-23.00
+21.00 *
+2.10 *
+21.00 *
 4.85
-22.00
+20.00 *
 1.25
-2.20
-22.00
+2.00 *
+20.00 *
 4.85
-22.00
+20.00 *
 0.35
-2.30
+2.10 *
 21.00
-14.00 *
-10.00 *
+14.00
+10.00
 8.00
 15.00
 25.00
@@ -1926,12 +1926,12 @@ Tarif-Nr. Zollansatz
 27.00
 12.00
 24.00
-2.70
+2.35 *
 49.00
-26.00
+24.00 *
 0.95
 3.35
-0.55
+0.50 *
 0.95
 16.00
 28.00
@@ -1981,17 +1981,17 @@ Tarif-Nr. Zollansatz
 1103.1112
 
 0.00
-26.00
+24.00 *
 1.25
-2.30
-22.00
+2.10 *
+20.00 *
 4.85
-22.00
+20.00 *
 1.25
-2.20
-22.00
+2.00 *
+20.00 *
 4.85
-22.00
+20.00 *
 0.35
 20.00
 13.00
@@ -2005,7 +2005,7 @@ Tarif-Nr. Zollansatz
 3.60
 45.90
 0.85
-2.60
+2.40 *
 7.00
 12.00
 0.95
@@ -2013,7 +2013,7 @@ Tarif-Nr. Zollansatz
 0.50
 2.80
 30.00
-28.00
+26.00 *
 31.00
 30.00
 
@@ -2058,21 +2058,21 @@ Tarif-Nr. Zollansatz
 1103.1191
 
 15.00
-26.00
-23.00
+24.00 *
+21.00 *
 0.35
-2.20
-22.00
+2.00 *
+20.00 *
 4.85
-22.00
+20.00 *
 1.25
-2.20
-22.00
+2.00 *
+20.00 *
 4.85
-23.00
+21.00 *
 18.00
-14.00 *
-10.00 *
+14.00
+10.00
 15.00
 11.90
 46.00
@@ -2080,8 +2080,8 @@ Tarif-Nr. Zollansatz
 56.50
 5.50
 48.00
-15.00
-6.50
+13.00 *
+6.00 *
 0.95
 3.35
 0.95
@@ -2090,7 +2090,7 @@ Tarif-Nr. Zollansatz
 62.00
 0.95
 27.00
-28.00
+26.00 *
 30.00
 38.00
 
@@ -2165,19 +2165,19 @@ Tarif-Nr. Zollansatz
 33.00
 30.00
 37.00
-31.00
+29.00 *
 8.00
 33.00
 96.65
 23.00
 23.00
-10.35
-10.35
+0.00 *
+0.00 *
 10.35
 10.35
 10.35
 19.00
-2.45 *
+2.45
 0.10
 0.10
 57.55
@@ -2196,17 +2196,17 @@ Tarif-Nr. Zollansatz
 2.40
 2.40
 21.80
-1.75 *
-1.75 *
-66.65 *
-2.50 *
-2.50 *
-31.25 *
-1.90 *
-1.90 *
-45.40 *
-1.60 *
-1.60 *
+1.75
+1.75
+66.65
+2.50
+2.50
+31.25
+1.90
+1.90
+45.40
+1.60
+1.60
 14.00
 24.00
 17.00
@@ -2293,8 +2293,8 @@ Tarif-Nr. Zollansatz
 0.00
 3.00
 5.00
-2.55 *
-2.55 *
+2.55
+2.55
 51.70
 19.00
 0.10
@@ -2302,27 +2302,27 @@ Tarif-Nr. Zollansatz
 0.00
 0.10
 54.75
-12.00
+14.00 *
 1.15
 54.75
-12.00
+14.00 *
 1.15
 60.90
-13.00
+10.00 *
 2.10
 63.25
 6.00
 0.10
-66.65 *
+66.65
 15.00
-1.45 *
-31.25 *
+1.45
+31.25
 6.00
-2.20 *
-59.55 *
+2.20
+59.55
 13.00
-1.90 *
-74.15 *
+1.90
+74.15
 21.00
 1.40
 4.00
@@ -2392,25 +2392,25 @@ Tarif-Nr. Zollansatz
 1502.0019
 1504.3010
 
-31.00
-28.00
+29.00 *
+26.00 *
 33.00
 33.00
-31.00
+29.00 *
 32.00
-31.00
+29.00 *
 29.00
 32.00
 74.10
 35.00
 18.00
-1.85
-1.85
+0.00 *
+0.00 *
 10.35
 6.35
 6.35
 10.35
-27.05 *
+27.05
 1.90
 44.35
 0.10
@@ -2430,16 +2430,16 @@ Tarif-Nr. Zollansatz
 56.20
 0.10
 0.10
-59.55 *
-1.60 *
-1.60 *
-24.20 *
-2.35 *
-2.35 *
-52.50 *
-2.05 *
-2.05 *
-67.05 *
+59.55
+1.60
+1.60
+24.20
+2.35
+2.35
+52.50
+2.05
+2.05
+67.05
 21.00
 22.00
 8.00
@@ -2520,14 +2520,14 @@ Tarif-Nr. Zollansatz
 10.35
 42.85
 10.35
-25.00
+23.00 *
 19.00
 21.00
 0.00
 0.00
 5.00
 6.00
-21.35 *
+21.35
 17.00
 0.10
 62.65
@@ -2540,23 +2540,23 @@ Tarif-Nr. Zollansatz
 6.00
 1.25
 61.85
-7.00
+4.00 *
 1.90
 68.45
 9.00
 2.20
 29.00
 17.00
-1.60 *
-73.75 *
+1.60
+73.75
 4.00
-2.35 *
-38.35 *
+2.35
+38.35
 13.00
-1.75 *
-52.50 *
+1.75
+52.50
 19.00
-1.45 *
+1.45
 9.00
 2.20
 13.00
@@ -2622,7 +2622,7 @@ Tarif-Nr. Zollansatz
 21.00
 0.00
 8.00
-9.00 *
+9.00
 12.00
 17.00
 13.00
@@ -2662,7 +2662,7 @@ Tarif-Nr. Zollansatz
 0.00
 45.00
 16.00
-4.00 *
+4.00
 26.00
 0.00
 28.00
@@ -2678,7 +2678,7 @@ Tarif-Nr. Zollansatz
 17.00
 21.00
 23.00
-16.00 *
+16.00
 17.00
 17.00
 5.00
@@ -2719,7 +2719,7 @@ Tarif-Nr. Zollansatz
 13.00
 21.00
 0.00
-25.00 *
+25.00
 2.00
 28.50
 16.00
@@ -2776,7 +2776,7 @@ Tarif-Nr. Zollansatz
 34.00
 0.00
 16.00
-9.00 *
+11.00 *
 0.00
 16.50
 0.00
@@ -2791,7 +2791,7 @@ Tarif-Nr. Zollansatz
 0.00
 21.00
 21.00
-18.00 *
+18.00
 1.00
 15.00
 2.00
