@@ -4,46 +4,46 @@ sr: "0.443.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/794_794_794"
 title: "Europäisches Übereinkommen vom 2. Oktober 1992 über die Gemeinschaftsproduktion von Kinofilmen (mit Anhängen)"
 lang: "de"
-version: "2001-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20010828/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20010828-de-pdf-a.pdf"
+version: "2004-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20040811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20040811-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
+0.443.2
+
 Europäisches Übereinkommen
 über die Gemeinschaftsproduktion
 von Kinofilmen
-
-0.443.2
-
 Abgeschlossen in Strassburg am 2. Oktober 1992
 Von der Schweiz unterzeichnet2 am 5. November 1992
 In Kraft getreten für die Schweiz am 1. April 1994
 
-(Stand am 23. April 2002)
+(Stand am 1. März 2005)
 
 Präambel
 Die Mitgliedstaaten des Europarats
 und
 die anderen Vertragsstaaten des Europäischen Kulturabkommens3
 die dieses Übereinkommen unterzeichnet haben,
-in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, um insbesondere die Ideale und Grundsäze, die ihr gemeinsames Erbe bilden, zu wahren und zu fördern;
+in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, um insbesondere die Ideale und Grundsätze, die ihr gemeinsames Erbe bilden, zu wahren und zu fördern;
 in der Erwägung, dass die schöpferische Freiheit und die Freiheit der Meinungsäusserung wesentliche Bestandteile dieser Grundsätze sind;
 in der Erwägung, dass der Schutz der kulturellen Vielfalt der verschiedenen europäischen Länder eines der Ziele des Europäischen Kulturabkommens ist;
 in der Erwägung, dass die Gemeinschaftsproduktion von Kinofilmen, ein Instrument
 der Gestaltung und des Ausdrucks der kulturellen Vielfalt auf europäischer Ebene,
 verstärkt werden sollte;
 in dem festen Willen, diese Grundsätze weiter zu entwickeln, und unter Hinweis auf
-die Empfehlungen des Ministerkomitees über das Kino und den audiovisuellen Bereich, insbesondere die Empfehlung Nr. R (86) 3 über die Förderung der audiovisuellen Produktion in Europa;
-in Anerkennung dessen, dass die Errichtung des Europäischen Fonds zur Unterstützung der Gemeinschaftsproduktion und der Verbreitung von Kino- und Fernsehfilmen, Eurimages, dem Anliegen gerecht wird, die europäische Gemeinschaftsproduktion von Kinofilmen zu fördern, und dass damit der Weiterentwicklung der Gemeinschafts roduktion von Kinofilmen in Europa ein neuer Impuls gegeben wird;
+die Empfehlungen des Ministerkomitees über das Kino und den audiovisuellen
+Bereich, insbesondere die Empfehlung Nr. R (86) 3 über die Förderung der audiovisuellen Produktion in Europa;
+in Anerkennung dessen, dass die Errichtung des Europäischen Fonds zur Unterstützung der Gemeinschaftsproduktion und der Verbreitung von Kino- und Fernsehfilmen, Eurimages, dem Anliegen gerecht wird, die europäische Gemeinschaftsproduktion von Kinofilmen zu fördern, und dass damit der Weiterentwicklung der
+Gemeinschaftsproduktion von Kinofilmen in Europa ein neuer Impuls gegeben wird;
 entschlossen, dieses kulturelle Ziel durch eine gemeinsame Anstrengung zu erreichen, die Produktion zu steigern und die Regeln festzulegen, die für die europäische
 mehrseitige Gemeinschaftsproduktion von Kinofilmen insgesamt gelten;
 
 AS 1996 794
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Ohne Ratifikationsvorbehalt.
 3
@@ -56,7 +56,8 @@ SR 0.440.1
 Kunst. Kultur
 
 in Erwägung, dass die Annahme gemeinsamer Regeln geeignet ist, im Bereich der
-Gemeinschaftsproduktion von Kinofilmen Beschränkungen abzubauen und die europäische Zusammenarbeit zu fördern –
+Gemeinschaftsproduktion von Kinofilmen Beschränkungen abzubauen und die
+europäische Zusammenarbeit zu fördern –
 sind wie folgt übereingekommen:
 
 Kapitel I
@@ -82,28 +83,28 @@ auf Gemeinschaftsproduktionen, an denen mindestens drei Gemeinschaftsproduzenten
 
 b)
 
-auf Gemeinschaftsproduktionen, an denen mindestens drei Gemeinschaftsproduzenten, die in drei verschiedenen Vertragsparteien des Übereinkommens niedergelassen sind, sowie ein oder mehrere Gemeinschaftsproduzenten, die nicht in solchen Vertrausparteien niedergelassen sind, beteiligt sind.
-Die Gesamtbeteiligung der Gemeinschaftsproduzenten, die nicht in den
-Vertragsparteien des Übereinkommens niedergelassen sind, darf jedoch 30
-Prozent der Gesamtproduktionskosten nicht übersteigen.
+auf Gemeinschaftsproduktionen, an denen mindestens drei Gemeinschaftsproduzenten, die in drei verschiedenen Vertragsparteien des Übereinkommens niedergelassen sind, sowie ein oder mehrere Gemeinschaftsproduzenten, die nicht in solchen Vertragsparteien niedergelassen sind, beteiligt sind.
+Die Gesamtbeteiligung der Gemeinschaftsproduzenten, die nicht in den Vertragsparteien des Übereinkommens niedergelassen sind, darf jedoch 30 Prozent der Gesamtproduktionskosten nicht übersteigen.
 Dieses Übereinkommen findet in jedem Fall nur unter der Voraussetzung
 Anwendung dass der Gemeinschaftsfilm ein europäischer Kinofilm im Sinne
 des Artikels 3 Absatz 3 ist.
 
-(3) Die zwischen den Vertragsparteien dieses Übereinkommens geschlossenen bilateralen Abkommen finden auf zweiseitige Gemeinschaftsproduktionen weiterhin
+(3) Die zwischen den Vertragsparteien dieses Übereinkommens geschlossenen
+bilateralen Abkommen finden auf zweiseitige Gemeinschaftsproduktionen weiterhin
 Anwendung.
 Im Fall mehrseitiger Gemeinschaftsproduktionen gehen die Bestimmungen dieses
-Übereinkommens den Bestimmungen bilateraler Abkommen zwischen den Vertrausparteien des Übereinkommens vor. Die Bestimmungen über zweiseitige Gemeinschaftsproduktionen bleiben in Kraft, sofern sie den Bestimmungen dieses
+Übereinkommens den Bestimmungen bilateraler Abkommen zwischen den Vertragsparteien des Übereinkommens vor. Die Bestimmungen über zweiseitige Gemeinschaftsproduktionen bleiben in Kraft, sofern sie den Bestimmungen dieses
 Übereinkommens nicht zuwiderlaufen.
 (4) Gibt es zwischen zwei Vertragsparteien dieses Übereinkommens kein bilaterales
-Abkommen über die Beziehungen im Bereich der Gemeinschaftsproduktion, so fin2
+Abkommen über die Beziehungen im Bereich der Gemeinschaftsproduktion, so
+2
 
 Gemeinschaftsproduktion von Kinofilmen – Europ. Übereink.
 
 0.443.2
 
-det das Übereinkommen auch auf bilaterale Gemeinschaftsproduktionen Anwendung, es sei denn, dass eine der beteiligten Vertragsparteien nach Artikel 20 einen
-Vorbehalt angrebracht hat.
+findet das Übereinkommen auch auf bilaterale Gemeinschaftsproduktionen Anwendung, es sei denn, dass eine der beteiligten Vertragsparteien nach Artikel 20 einen
+Vorbehalt angebracht hat.
 Art. 3
 
 Begriffsbestimmungen
@@ -146,8 +147,9 @@ Art. 5
 
 Voraussetzungen für die Anerkennung als Gemeinschaftsproduktion
 
-(1) Jeder in Gemeinschaftsproduktion hergestellte Kinofilm bedarf der Genehmigung durch die zuständigen Behörden der Vertragsparteien, in denen die Gemeinschaftsproduzenten niedergelassen sind. Der Entscheid über die Genehmigung erfolgt nach Konsultation zwischen diesen Behörden und im Einklang mit dem in Anhang 1 festgelegten Verfahren. Der Anhang ist Bestandteil dieses Übereinkommens.
-
+(1) Jeder in Gemeinschaftsproduktion hergestellte Kinofilm bedarf der Genehmigung durch die zuständigen Behörden der Vertragsparteien, in denen die Gemeinschaftsproduzenten niedergelassen sind. Der Entscheid über die Genehmigung
+erfolgt nach Konsultation zwischen diesen Behörden und im Einklang mit dem in
+Anhang 1 festgelegten Verfahren. Der Anhang ist Bestandteil dieses Übereinkommens.
 3
 
 0.443.2
@@ -178,7 +180,7 @@ Art. 7
 
 Rechte der Gemeinschaftsproduzenten
 
-(1) Der Gemeinschaftsproduktionsvertrac, muss jedem Gemeinschaftsproduzenten
+(1) Der Gemeinschaftsproduktionsvertrag, muss jedem Gemeinschaftsproduzenten
 das Miteigentum am Originalnegativ (Bild und Ton) gewährleisten. Der Vertrag
 muss die Bestimmung enthalten, dass dieses Negativ an einem von den Gemeinschaftsproduzenten einvernehmlich bestimmten Ort aufbewahrt wird, und ihnen
 freien Zugang dazu gewährleisten.
@@ -197,7 +199,8 @@ Gemeinschaftsproduktion von Kinofilmen – Europ. Übereink.
 0.443.2
 
 schaftsproduzenten an schöpferischem, technischem und künstlerischem Personal,
-an Darstellern und an technischen Einrichtungen ihrer finanziellen Beteiligung entsprechen.
+an Darstellern und an technischen Einrichtungen ihrer finanziellen Beteiligung
+entsprechen.
 (2) Unter Vorbehalt der internationalen Verpflichtungen der Vertragsparteien und
 der Erfordernisse des Drehbuches müssen die an den Dreharbeiten beteiligten technischen Mitarbeiter Angehörige der an der Gemeinschaftsproduktion beteiligten
 Staaten sein und wird die Postproduktion in der Regel in diesen Staaten durchgeführt.
@@ -205,8 +208,7 @@ Art. 9
 
 Finanzielle Gemeinschaftsproduktionen
 
-(1) Ungeachtet des Artikels 8 und unter Vorbehalt der durch die in den Vertragsparteien geltenden Gesetze und sonstigen Vorschriften festgelegten besonderen Voraussetzungen und Grenzen können Gemeinschaftsproduktionen aufgrund dieses
-Übereinkommens als solche anerkannt werden, wenn sie folgende Voraussetzungen
+(1) Ungeachtet des Artikels 8 und unter Vorbehalt der durch die in den Vertragsparteien geltenden Gesetze und sonstigen Vorschriften festgelegten besonderen Voraussetzungen und Grenzen können Gemeinschaftsproduktionen aufgrund dieses Übereinkommens als solche anerkannt werden, wenn sie folgende Voraussetzungen
 erfüllen:
 a)
 
@@ -214,8 +216,8 @@ Sie umfassen eine oder mehrere Minderheitsbeteiligungen, die lediglich finanziel
 
 b)
 
-sie umfassen einen Mehrheitsgemeinschaftsproduzenten, der einen tatsächlichen technischen und künstlerischen Beitrag leistet und die Voraussetzungen für die Anerkennung des Kinofilms als nationaler Film in seinem Land
-erfüllt;
+sie umfassen einen Mehrheitsgemeinschaftsproduzenten, der einen tatsächlichen technischen und künstlerischen Beitrag leistet und die Voraussetzungen
+für die Anerkennung des Kinofilms als nationaler Film in seinem Land erfüllt;
 
 c)
 
@@ -231,17 +233,18 @@ Art. 10
 
 Ausgewogene Beteiligung
 
-(1) In den Beziehungen zwischen den Vertrausparteien im Bereich des Kinofilms
+(1) In den Beziehungen zwischen den Vertragsparteien im Bereich des Kinofilms
 muss im Hinblick sowohl auf den investierten Gesamtbetrag als auch auf die künstlerische und technische Beteiligung an in Gemeinschaftsproduktion hergestellten
 Kinofilmen eine allgemeine Ausgewogenheit gewahrt bleiben.
 (2) Eine Vertragspartei, die über einen angemessenen Zeitraum feststellt, dass ihre
-Beziehungen zu einer oder mehreren Vertragsparteien im Bereich der Gemeinschaftsproduktionen unausgewogen sind, kann zur Wahrung ihrer eigenen kulturellen Identität die Wiederherstellung eines ausgewogenen Verhältnisses in ihren Beziehungen zu dieser oder diesen Vertragsparteien im Bereich des Kinofilms zur
-Voraussetzung für die Genehmigung einer weiteren Gemeinschaftsproduktion machen.
+Beziehungen zu einer oder mehreren Vertragsparteien im Bereich der Gemeinschaftsproduktionen unausgewogen sind, kann zur Wahrung ihrer eigenen kulturellen Identität die Wiederherstellung eines ausgewogenen Verhältnisses in ihren
+Beziehungen zu dieser oder diesen Vertragsparteien im Bereich des Kinofilms zur
+Voraussetzung für die Genehmigung einer weiteren Gemeinschaftsproduktion
+machen.
 
 5
 
 0.443.2
-
 Art. 11
 
 Kunst. Kultur
@@ -287,7 +290,8 @@ Art. 14
 
 Sprachen
 
-Bei der Anerkennung als Gemeinschaftsproduktion kann die zuständige Behörde einer Vertragspartei von dem in ihrem Hoheitsgebiet niedergelassenen Gemeinschaftsproduzenten eine Endfassung des Kinofilms in einer der Sprachen dieser
+Bei der Anerkennung als Gemeinschaftsproduktion kann die zuständige Behörde
+einer Vertragspartei von dem in ihrem Hoheitsgebiet niedergelassenen Gemeinschaftsproduzenten eine Endfassung des Kinofilms in einer der Sprachen dieser
 Vertragspartei verlangen.
 Art. 15
 
@@ -309,8 +313,9 @@ Art. 16
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung
 
-(1) Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats und die anderen Vertragsstaaten des Europäischen Kulturabkommens zur Unterzeichnung auf;
-sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
+(1) Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats und die
+anderen Vertragsstaaten des Europäischen Kulturabkommens zur Unterzeichnung
+auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
 a)
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
@@ -321,7 +326,7 @@ b)
 indem sie es unter Vorbehalt der Ratifikation, Annahme oder Genehmigung
 unterzeichnen und später ratifizieren, annehmen oder genehmigen.
 
-(2) Die Ratifikations-, Annahme- oder Genehmigunsurkunden werden beim Generalsekretär des Europarats hinterlegt.
+(2) Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 Art. 17
 
 Inkrafttreten
@@ -333,17 +338,18 @@ haben, durch das Übereinkommen gebunden zu sein.
 (2) Für jeden Unterzeichnerstaat, der später seine Zustimmung ausdrückt, durch das
 Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
 dem Ablauf von drei Monaten nach der Unterzeichnung oder der Hinterlegung der
-Ratifikations-, Annahmeoder Genehmigungsurkunde folgt.
+Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 Art. 18
 
 Beitritt von Nichtmitgliedstaaten
 
-(1) Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats durch einen mit der in Artikel 20 Buchstabe d der Satzung des Europarats4
-vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee haben, gefassten Beschluss
-jeden europäischen Nichtmitgliedstaat des Europarats sowie die Europäische Wirtschaftsgemeinschaft einladen, dem Übereinkommen beizutreten.
+(1) Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des
+Europarats durch einen mit der in Artikel 20 Buchstabe d der Satzung des Europarats4 vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der
+Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee haben, gefassten
+Beschluss jeden europäischen Nichtmitgliedstaat des Europarats sowie die Europäische Wirtschaftsgemeinschaft einladen, dem Übereinkommen beizutreten.
 (2) Für jeden beitretenden Staat oder die Europäische Wirtschaftsgemeinschaft im
 Fall ihres Beitritts tritt das Übereinkommen am ersten Tag des Monats in Kraft, der
-dem Ablauf von drei Monaten nach Hinterleguncy der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
+dem Ablauf von drei Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
 Art. 19
 
 Geltungsbereichsklausel
@@ -360,11 +366,12 @@ SR 0.192.030
 
 Kunst. Kultur
 
-das, oder die Hoheitsgebiete, auf die dieses Übereinkommen Anwendung findet, bezeichnen.
-(2) Jede Vertragspartei kann zu jedem späteren Zeitpunkt durch eine an den Generalsekretär des Europarats aerichtete Erklärung die Anwendung, dieses Übereinkommens auf jedes weitere in der Erklärung, bezeichnete Hoheitsgebiet erstrecken.
+das, oder die Hoheitsgebiete, auf die dieses Übereinkommen Anwendung findet,
+bezeichnen.
+(2) Jede Vertragspartei kann zu jedem späteren Zeitpunkt durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung, dieses Übereinkommens auf jedes weitere in der Erklärung, bezeichnete Hoheitsgebiet erstrecken.
 Das Übereinkommen tritt für dieses Hoheitsgebiet am ersten Tag des Monats in
 Kraft, der dem Ablauf von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
-(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
+(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
 wirksam, der dem Ablauf von drei Monaten nach Eingang der Notifikation beim
 Generalsekretär folgt.
@@ -374,7 +381,8 @@ Vorbehalte
 
 (1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass Artikel 2
 Absatz 4 auf seine zweiseitigen Beziehungen zu einer oder mehreren Vertragsparteien im Bereich der Gemeinschaftsproduktionen keine Anwendung findet. Er kann
-sich ausserdem das Recht vorbehalten, eine von Artikel 9 Absatz 1 Buchstabe a abweichende Höchstbeteiligung festzusetzen. Weitere Vorbehalte sind nicht zulässig.
+sich ausserdem das Recht vorbehalten, eine von Artikel 9 Absatz 1 Buchstabe a
+abweichende Höchstbeteiligung festzusetzen. Weitere Vorbehalte sind nicht zulässig.
 (2) Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 angebracht hat, kann ihn
 durch eine an den Generalsekretär des Europarats gerichtete Notifikation ganz oder
 teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation
@@ -386,7 +394,7 @@ Kündigung
 (1) Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
 Generalsekretär des Europarats gerichtete Notifikation kündigen.
 (2) Die Kündigung wird am ersten Tag des Monats wirksam, der dem Ablauf von
-sechs Monaten nach Eingrang, der Notifikation beim Generalsekretär folgt.
+sechs Monaten nach Eingang, der Notifikation beim Generalsekretär folgt.
 Art. 22
 
 Notifikationen
@@ -402,20 +410,19 @@ jede Unterzeichnung,
 
 b)
 
-jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder
-Beitrittsurkunde,
+jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde,
 
 c)
 
 jeden Zeitpunkt des Inkrafttretens dieses Übereinkommens nach den Artikeln 17, 18 und 19,
 
-d)
-
-jede nach Artikel 5 Absatz 5 abgegebene Erklärung,
-
 Gemeinschaftsproduktion von Kinofilmen – Europ. Übereink.
 
 0.443.2
+
+d)
+
+jede nach Artikel 5 Absatz 5 abgegebene Erklärung,
 
 e)
 
@@ -428,7 +435,8 @@ diesem Übereinkommen.
 
 Zu Urkund dessen haben die hierzu gehörig gefugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Strassburg am 2. Oktober 1992 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
-Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt den in Artikel 16 Absatz 1 bezeichneten Staaten sowie allen Staaten und der Europäischen Wirtschaftsgemeinschaft, die zum Beitritt zu diesem Übereinkommen
+Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt den in Artikel 16 Absatz 1 bezeichneten Staaten sowie allen Staaten und der
+Europäischen Wirtschaftsgemeinschaft, die zum Beitritt zu diesem Übereinkommen
 eingeladen worden sind, beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
@@ -444,12 +452,12 @@ Antragsverfahren
 Um an den Vergünstigungen dieses Übereinkommens teilzuhaben, müssen die in
 den Vertragsparteien niedergelassenen Gemeinschaftsproduzenten zwei Monate vor
 Drehbeginn unter Beifügung der nachstehend aufgeführten Unterlagen einen Antrag
-auf Anerkennung einer Gemeinschaftsproduktion als solche stellen. Diese Unterlagen müssen den zuständigen Behörden in ausreichender Anzahl, damit sie den Behörden der anderen Vertragsparteien übermittelt werden können, spätestens einen
+auf Anerkennung einer Gemeinschaftsproduktion als solche stellen. Diese Unterlagen müssen den zuständigen Behörden in ausreichender Anzahl, damit sie den
+Behörden der anderen Vertragsparteien übermittelt werden können, spätestens einen
 Monat vor Drehbeginn zugehen.
 –
 
-Eine Kopie des Vertrags oder ein anderer Beleg über den Erwerb der
-Urheberrechte für die wirtschaftliche Nutzung des Films;
+Eine Kopie des Vertrags oder ein anderer Beleg über den Erwerb der Urheberrechte für die wirtschaftliche Nutzung des Films;
 
 –
 
@@ -470,18 +478,15 @@ ein Drehplan für den Kinofilm;
 
 –
 
-der
-zwischen
-den
-Gemeinschaftsproduzenten
-geschlossene
-Gemeinschaftsproduktionsvertrag. Dieser Vertrag muss Bestimmungen über
-die Aufteilung der Einnahmen oder der Absatzgebiete unter den
-Gemeinschaftsproduzenten enthalten.
+der zwischen den Gemeinschaftsproduzenten geschlossene Gemeinschaftsproduktionsvertrag. Dieser Vertrag muss Bestimmungen über die Aufteilung
+der Einnahmen oder der Absatzgebiete unter den Gemeinschaftsproduzenten
+enthalten.
 
 Der Antrag und die anderen Unterlagen sind nach Möglichkeit in der Sprache der
 zuständigen Behörden vorzulegen, bei denen sie eingereicht werden.
-Die zuständigen nationalen Behörden übermitteln einander die Anträge und die beigefügten Unterlagen, sobald sie eingegangen sind. Die zuständige Behörde der Vertragspartei mit finanzieller Minderheitsbeteiligung erteilt ihre Zustimmung erst,
+Die zuständigen nationalen Behörden übermitteln einander die Anträge und die
+beigefügten Unterlagen, sobald sie eingegangen sind. Die zuständige Behörde der
+Vertragspartei mit finanzieller Minderheitsbeteiligung erteilt ihre Zustimmung erst,
 wenn die Stellungnahme der Vertragspartei mit der finanziellen Mehrheitsbeteiligung eingegangen ist.
 
 10
@@ -489,21 +494,22 @@ wenn die Stellungnahme der Vertragspartei mit der finanziellen Mehrheitsbeteilig
 Gemeinschaftsproduktion von Kinofilmen – Europ. Übereink.
 
 0.443.2
-
 Anhang II
+
 (1) Ein Kinofilm ist europäisch im Sinne des Artikels 3 Absatz 3, wenn er nach dem
 nachstehenden Verzeichnis europäischer Bestandteile wenigstens 15 Punkte von der
 möglichen Höchstzahl von 19 Punkten erreicht.
-(2) Unter Berücksichticung der Erfordernisse des Drehbuchs können die zuständigen Behörden nach Abstimmung untereinander einen Film, der weniger als die üblicherweise erforderlichen 15 Punkte erhält, als Gemeinschaftsproduktion anerkennen,
-wenn sie der Meinung sind, dass er cleichwohl die europäische Identität widerspiegelt.
+(2) Unter Berücksichtigung der Erfordernisse des Drehbuchs können die zuständigen Behörden nach Abstimmung untereinander einen Film, der weniger als die
+üblicherweise erforderlichen 15 Punkte erhält, als Gemeinschaftsproduktion anerkennen, wenn sie der Meinung sind, dass er gleichwohl die europäische Identität
+widerspiegelt.
 Europäische Bestandteile
+
+Gewichtspunkte
 
 Schöpferischer Bereich
 Regisseur
 Drehbuchautor
 Komponist
-
-Gewichtspunkte
 
 3
 3
@@ -536,14 +542,10 @@ Ort der Postproduktion
 1
 6
 
-N.
-B.
-a.
-b.
-
-Für die Festlegung der ersten, zweiten und
+N. B.
+a. Für die Festlegung der ersten, zweiten und
 dritten Filmrolle ist die Zahl der Arbeitstage entscheidend.
-Was Artikel 8 betrifft, so bezieht sich
+b. Was Artikel 8 betrifft, so bezieht sich
 «künstlerisch» auf den schöpferischen und
 darstellenden Bereich, «technisch» auf den
 technischen Bereich.
@@ -554,31 +556,43 @@ technischen Bereich.
 
 Kunst. Kultur
 
-Geltungsbereich des Übereinkommens am 28. August 2001
+Geltungsbereich des Übereinkommens am 11. August 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
 
-Aserbaidschan
+Aserbaidschan*
+Bulgarien
 Dänemark
 Deutschland
 Estland
 Finnland
-Irland
+Frankreich*
+Georgien
+Griechenland
+Irland*
 Island
 Italien
 Lettland
 Litauen*
 Luxemburg
+Malta
+Mazedonien
 Niederlande*
 Österreich
+Polen*
 Portugal*
+Rumänien
 Russland
 Schweden
 Schweiz
+Serbien und Montenegro
 Slowakei
+Slowenien
 Spanien
 Tschechische Republik
 Ungarn
@@ -586,23 +600,33 @@ Vereinigtes Königreich
 Zypern
 
 28. März
+27. April
 2. Oktober
 24. März
 29. Mai
 9. Mai
+9. November
+15. Oktober
+24. Juni
 28. April
 30. Mai
 14. Februar
 27. September
 22. Juni
 21. Juni
+17. September
+3. Juni
 24. März
 2. September
+30. Dezember
 13. Dezember
+28. März
 30. März
 10. Juni
 5. November
+2. Juni
 23. Januar
+28. November
 7. Oktober
 24. Februar
 24. Oktober
@@ -611,26 +635,38 @@ Zypern
 
 *
 
+12
+
 In-Kraft-Treten
 
 2000 B
+2004
 1992 U
 1995
 1997
 1995
+2001
+2002
+2002
 2000 U
 1997 U
 1997
 1993 U
 1999
 1996
+2001 U
+2003
 1995
 1994
+2002
 1996
+2002
 1994 U
 1993 U
 1992 U
+2004
 1995
+2003
 1996
 1997 U
 1996 U
@@ -638,23 +674,33 @@ In-Kraft-Treten
 2000
 
 1. Juli
+1. August
 1. April
 1. Juli
 1. September
 1. September
+1. März
+1. Februar
+1. Oktober
 1. August
 1. September
 1. Juni
 1. April
 1. Oktober
 1. Oktober
+1. Januar
+1. Oktober
 1. Juli
 1. Januar
 1. April
+1. April
+1. Juli
 1. Juli
 1. April
 1. April
+1. Oktober
 1. Mai
+1. März
 1. Februar
 1. Juni
 1. Februar
@@ -662,40 +708,43 @@ In-Kraft-Treten
 1. März
 
 2000
+2004
 1994
 1995
 1997
 1995
+2002
+2003
+2002
 2000
 1997
 1997
 1994
 1999
 1996
+2002
+2003
 1995
 1995
+2003
 1997
+2002
 1994
 1994
 1994
+2004
 1995
+2004
 1997
 1997
 1997
 1994
 2001
 
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Litauen
-Im Einklang mit Artikel 20 hat sich Litauen ausserdem das Recht vorbehalten, eine
-von Artikel 9 Absatz 1 Buchstabe a abweichende Höchstbeteiligung festzusetzen,
-die von der Landesgesetzgebung bestimmt sein wird.
-Niederlande
-Das Übereinkommen gilt für das Königreich in Europa.
-Portugal
-Im Einklang mit Artikel 20 Absatz 1 des Übereinkommens wird die in Artikel 9
-Absatz 1 Buchstabe a gennante Höchstbeteiligung auf 30% festgelegt.
-
-12
+Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zuständigen
+Behörden, gemäss Art. 5, Abs. 5, sind im oben erwähnten Geltungsbereich nicht mit *
+aufgeführt).
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
