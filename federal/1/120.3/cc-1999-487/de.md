@@ -4,8 +4,8 @@ sr: "120.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/487"
 title: "Verordnung vom 1. Dezember 1999 über das Staatsschutz-Informations-System (ISIS-Verordnung)"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000401-de-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 120.3
 
 (ISIS-Verordnung)
-vom 1. Dezember 1999 (Stand am 16. Mai 2000)
+vom 1. Dezember 1999 (Stand am 15. August 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absätze 3 und 5 und 30 des Bundesgesetzes vom
@@ -468,7 +468,8 @@ Kopieren von Daten in Datenbanken
 
 1 ISIS-Daten dürfen weder über Kommunikationseinrichtungen noch über Datenträ-
 
-ger in andere Datenbanken kopiert werden.
+ger in andere Datenbanken kopiert werden. Von dieser Bestimmung ausgenommen
+ist die elektronische Archivierung der ISIS-Daten im Bundesarchiv.8
 2 Zur Vornahme spezieller Auswertungen dürfen Daten aus ISIS kurzfristig in Ar-
 
 beitsdatenbanken überführt werden. Nach Abschluss der Auswertungsarbeiten sind
@@ -480,10 +481,10 @@ Auskunftsrecht von betroffenen Personen
 1 Das Auskunftsrecht richtet sich in der Regel nach Artikel 18 BWIS.
 2 Das Auskunftsrecht betreffend Daten aus laufenden Verfahren richtet sich nach
 
-Artikel 102bis des Bundesstrafrechtspflegegesetzes8.
+Artikel 102bis des Bundesstrafrechtspflegegesetzes9.
 3 Das Auskunftsrecht betreffend Daten der Datenbank DEWA richtet sich nach den
 
-Artikeln 8 und 9 des Bundesgesetzes über den Datenschutz9.
+Artikeln 8 und 9 des Bundesgesetzes über den Datenschutz10.
 Art. 15
 
 Periodische Gesamtbeurteilung der Daten in den Datenbanken ST
@@ -496,12 +497,12 @@ eine neue Gesamtbeurteilung des betreffenden Datensatzes (Stamm- und Vorgangsdat
 2 Er beurteilt unter Berücksichtigung der aktuellen Gefahren und Risiken, ob die in
 einem Datensatz registrierten Vorgänge bezüglich des Risikos für die innere Sicherheit, bzw. als gerichtspolizeiliche Erkenntnis oder für die administrative Beurteilung, einen erhöhten Plausibilitätsgrad aufweisen und die Daten für die weitere
 Staatsschutztätigkeit benötigt werden.
-3 Vorgangsdaten über eine Person, die seit über drei Jahren als ungesichert gespei-
-
-chert sind, können als solche («u»-Code) bis zur nächsten Gesamtbeurteilung nur
 8
 9
+10
 
+Zweiter Satz eingefügt durch Ziff. I der V vom 5. Juli 2000, in Kraft seit 1. Sept. 2000
+(AS 2000 2027).
 SR 312.0
 SR 235.1
 
@@ -511,6 +512,9 @@ SR 235.1
 
 Sicherheit der Eidgenossenschaft
 
+3 Vorgangsdaten über eine Person, die seit über drei Jahren als ungesichert gespei-
+
+chert sind, können als solche («u»-Code) bis zur nächsten Gesamtbeurteilung nur
 weiterbearbeitet werden, wenn sie für die Erfüllung der gesetzlichen Aufgaben notwendig sind und die Chefin oder der Chef der Bundespolizei oder deren oder dessen
 Stellvertreterin oder Stellvertreter diese Bearbeitung bewilligt hat.
 4 Angaben über Drittpersonen, die seit über drei Jahren ohne eigenen Stamm regi-
@@ -559,7 +563,7 @@ für Daten aus Korrespondenz mit Amtsstellen und Privaten: 30 beziehungsweise ze
 4 Die Daten der Datenbank DO können zeitlich unbeschränkt aufbewahrt werden.
 5 Die Löschung der Daten in der Datenbank DEWA richtet sich nach Artikel 45 der
 
-Waffenverordnung vom 21. September 199810.
+Waffenverordnung vom 21. September 199811.
 Art. 17
 
 Löschung der Daten
@@ -569,6 +573,11 @@ Löschung der Daten
 Monaten nach Ablauf ihrer Aufbewah-
 
 rungsdauer gelöscht, es sei denn:
+
+11
+
+8
+
 a.
 
 die Daten werden noch für die Strafverfolgung benötigt, namentlich wenn
@@ -581,19 +590,14 @@ Erfüllung der gesetzlichen Aufgaben nach dem Entscheid der Chefin oder
 des Chefs der Bundespolizei oder von deren Stellvertreterin oder dessen
 Stellvertreter unentbehrlich.
 
-2 In den Fällen nach Absatz 1 beträgt die weitere Aufbewahrungsdauer drei Jahre.
-Die Verlängerung kann nur einmal erfolgen.
-
-10
-
-8
-
 SR 514.541
 
 120.3
 
 ISIS-Verordnung
 
+2 In den Fällen nach Absatz 1 beträgt die weitere Aufbewahrungsdauer drei Jahre.
+Die Verlängerung kann nur einmal erfolgen.
 3 Mit der Löschung des letzten Vorgangs ist der gesamte Datensatz (Stamm- und
 
 Vorgangsdaten) zu löschen.
@@ -608,10 +612,9 @@ Art. 19
 
 Anbietepflicht von Akten
 
-1 Die Bundespolizei bietet nach der Löschung eines ganzen Datensatzes die zugehö-
+1 Nicht mehr benötigte oder zur Löschung bestimmte Daten und Unterlagen werden
 
-rigen Unterlagen beziehungsweise Bilddaten eines persönlichen Dossiers sowie ein
-Ausdruck der gelöschten Stammdaten dem Bundesarchiv zur Archivierung an. Unterlagen beziehungsweise Bilddaten, die nicht zu einem persönlichen Dossier gehören, werden dem Bundesarchiv angeboten, nachdem der letzte Vorgang im ISIS gelöscht wurde, der auf diese Grundlagen Bezug nimmt.
+dem Bundesarchiv zur Archivierung angeboten.12
 2 Klassifizierte Daten aus dem direkten Verkehr mit ausländischen Sicherheitsbe-
 
 hörden werden nicht zur Archivierung angeboten.
@@ -629,7 +632,7 @@ Datensicherheit und Protokollierung
 
 1 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-199311 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200012.13
+199313 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200014.15
 2 Die Bundespolizei regelt in einem Bearbeitungsreglement die organisatorischen
 und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten sowie die
 automatische Protokollierung der eingegebenen Daten.
@@ -637,12 +640,15 @@ automatische Protokollierung der eingegebenen Daten.
 
 ter Form übertragen werden.
 
-11
 12
 13
+14
+15
 
+Fassung gemäss Ziff. I der V vom 5. Juli 2000, in Kraft seit 1. Sept. 2000 (AS 2000
+2027).
 SR 235.11
-SR 172.010.58...
+SR 172.010.58
 Fassung gemäss Anhang Ziff. II 1 der Bundesinformatikverordnung vom 23. Febr. 2000,
 in Kraft seit 1. April 2000 (SR 172.010.58).
 
@@ -699,14 +705,14 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 31. August 199214 über das provisorische Staatsschutz-Informations-System (ISIS-Verordnung) wird aufgehoben.
+Die Verordnung vom 31. August 199216 über das provisorische Staatsschutz-Informations-System (ISIS-Verordnung) wird aufgehoben.
 Art. 25
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-14
+16
 
 10
 

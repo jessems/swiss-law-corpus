@@ -4,8 +4,8 @@ sr: "120.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/487"
 title: "Ordinanza del 1° dicembre 1999 sul sistema per il trattamento dei dati relativi alla protezione dello Stato (Ordinanza ISIS)"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000401-it-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ alla protezione dello Stato
 120.3
 
 (Ordinanza ISIS)
-del 1° dicembre 1999 (Stato 16 maggio 2000)
+del 1° dicembre 1999 (Stato 15 agosto 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoversi 3, 5 e 30 della legge federale del 21 marzo 19971 sulle
@@ -481,7 +481,9 @@ Copia di dati in altre banche dati
 
 1 I dati dell’ISIS non possono essere riportati in altre banche dati né ricorrendo a
 
-installazioni di comunicazione, né ricorrendo a supporti di dati.
+installazioni di comunicazione, né ricorrendo a supporti di dati. Da detta
+disposizione è esclusa l’archiviazione elettronica dei dati dell’ISIS nell’Archivio
+federale.8
 2 Per procedere a valutazioni speciali è possibile trasferire per breve tempo i dati
 
 dell’ISIS in banche dati di lavoro. Tali dati devono essere cancellati dopo la conclusione delle valutazioni.
@@ -492,10 +494,10 @@ Diritto d’essere informati delle persone interessate
 1 Il diritto d’essere informati è retto di norma dall’articolo 18 LMSI.
 2 Il diritto d’essere informati concernente dati provenienti da procedure in corso è
 
-retto dall’articolo 102bis della legge federale sulla procedura penale8.
+retto dall’articolo 102bis della legge federale sulla procedura penale9.
 3 Il diritto d’essere informati concernente dati della banca dati DEWA è retto dagli
 
-articoli 8 e 9 della legge federale del 19 giugno 19929 sulla protezione dei dati.
+articoli 8 e 9 della legge federale del 19 giugno 199210 sulla protezione dei dati.
 Art. 15
 
 Valutazione globale e periodica dei dati nelle banche dati ST e NS
@@ -503,12 +505,11 @@ Valutazione globale e periodica dei dati nelle banche dati ST e NS
 1 Il Servizio di controllo procede a una nuova valutazione globale di ciascun insieme
 
 di dati (dati di base e dati sugli antecedenti) al più tardi cinque anni dopo la registrazione del primo dato o tre anni dopo l’ultima valutazione globale.
-2 Esso valuta, tenendo conto dei pericoli e rischi attuali, se, per quanto concerne il
-
-rischio per la sicurezza interna oppure quale informazione di polizia giudiziaria o
 8
 9
+10
 
+Per. introdotto dal n. I dell'O del 5 lug. 2000, in vigore dal 1° set. 2000 (RU 2000 2027).
 RS 312.0
 RS 235.1
 
@@ -518,6 +519,8 @@ RS 235.1
 
 Sicurezza della Confederazione
 
+2 Esso valuta, tenendo conto dei pericoli e rischi attuali, se, per quanto concerne il
+rischio per la sicurezza interna oppure quale informazione di polizia giudiziaria o
 per la valutazione amministrativa, gli antecedenti registrati in un insieme di dati presentino un elevato grado di plausibilità e possano essere ulteriormente utilizzati per
 altre attività esplicate nel settore della protezione preventiva dello Stato.
 3 I dati sugli antecedenti di una persona memorizzati come poco affidabili da più di
@@ -573,17 +576,9 @@ organi amministrativi e privati.
 4 I dati della banca dati sulla documentazione (DO) possono essere conservati per
 una durata illimitata.
 5 La cancellazione dei dati contenuti nella banca dati DEWA è retta dall’articolo 45
-dell’ordinanza del 21 settembre 199810 sulle armi.
+dell’ordinanza del 21 settembre 199811 sulle armi.
 
-Art. 17
-
-Cancellazione dei dati
-
-1 Trascorsa la durata di conservazione, i dati sugli antecedenti sono cancellati entro
-
-3 mesi, eccetto che:
-
-10
+11
 
 8
 
@@ -593,6 +588,13 @@ RS 514.541
 
 Ordinanza ISIS
 
+Art. 17
+
+Cancellazione dei dati
+
+1 Trascorsa la durata di conservazione, i dati sugli antecedenti sono cancellati entro
+
+3 mesi, eccetto che:
 a.
 
 siano ancora necessari nel quadro del perseguimento penale, segnatamente
@@ -621,14 +623,10 @@ Art. 19
 
 Obbligo di offrire i documenti all’Archivio federale
 
-1 Dopo la cancellazione di un intero insieme di dati, la Polizia federale offre all’Ar-
+1 I dati e i documenti non più utilizzati o quelli destinati alla cancellazione sono
 
-chivio federale i documenti costituenti il fascicolo o le immagini della persona interessata nonché uno stampato dei dati di base cancellati. I documenti e le immagini
-che non fanno parte di un fascicolo personale sono offerti all’Archivio federale dopo
-che è stato cancellato nell’ISIS l’ultimo antecedente che si riferisce a tali documenti.
-2 Non sono offerti per l’archiviazione i dati classificati provenienti dal traffico di-
-
-retto con autorità di sicurezza straniere.
+versati all’Archivio federale per archiviazione.12
+2 Non sono offerti per l’archiviazione i dati classificati provenienti dal traffico diretto con autorità di sicurezza straniere.
 3 I documenti designati dall’Archivio federale come non degni di essere archiviati
 vengono distrutti. Sono salve le altre disposizioni legali in materia di distruzione dei
 documenti.
@@ -637,23 +635,10 @@ documenti.
 Polizia federale introduce nella banca dati relativa all’amministrazione la data di
 consegna, il numero di registrazione e le informazioni biografiche della persona interessata; tali informazioni vi sono conservate durante dieci anni e quindi cancellate.
 
-Sezione 4: Disposizioni organizzative
-Art. 20
-
-Sicurezza dei dati e verbalizzazione automatica
-
-1 La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 199311 relativa
-
-alla legge federale sulla protezione dei dati e dal capitolo 3 dell’ordinanza del 23
-febbraio 200012 sull’informatica nell’Amministrazione federale (OIAF).13
-11
 12
-13
 
-RS 235.11
-RS 172.010.58
-Nuovo testo giusta il n. II 1 dell’all. dell’O del 23 feb. 2000 sull’informatica
-nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
+Nuovo testo giusta il n. I dell'O del 5 lug. 2000, in vigore dal 1° set. 2000 (RU 2000
+2027).
 
 9
 
@@ -661,6 +646,15 @@ nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
 
 Sicurezza della Confederazione
 
+Sezione 4: Disposizioni organizzative
+Art. 20
+
+Sicurezza dei dati e verbalizzazione automatica
+
+1 La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 199313 relativa
+
+alla legge federale sulla protezione dei dati e dal capitolo 3 dell’ordinanza del 23
+febbraio 200014 sull’informatica nell’Amministrazione federale (OIAF).15
 2 La Polizia federale disciplina nel regolamento per il trattamento dei dati le misure
 organizzative e tecniche intese a evitare il trattamento non autorizzato dei dati e ad
 assicurare la verbalizzazione automatica dei dati introdotti.
@@ -709,20 +703,42 @@ Esigenze tecniche
 terminali dei Cantoni.
 2 I particolari sono fissati nel regolamento per il trattamento dei dati.
 
+13
+14
+15
+
+10
+
+RS 235.11
+RS 172.010.58
+Nuovo testo giusta il n. II 1 dell’all. dell’O del 23 feb. 2000 sull’informatica
+nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
+
+120.3
+
+Ordinanza ISIS
+
 Sezione 5: Disposizioni finali
 Art. 24
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 31 agosto 199214 sul sistema per il trattamento provvisorio dei dati
+L’ordinanza del 31 agosto 199216 sul sistema per il trattamento provvisorio dei dati
 relativi alla protezione dello Stato (Ordinanza ISIS) è abrogata.
 Art. 25
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
-14
 
-10
+16
 
 [RU 1992 1659, 1993 1962 art. 36 n. 4, 1996 3101, 1999 704 n. II 7]
+
+11
+
+120.3
+
+12
+
+Sicurezza della Confederazione
