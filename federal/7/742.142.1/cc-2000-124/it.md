@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti ferroviari (OPAPIF)"
 short: "OPAPIF"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20000301-it-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20010401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di impianti ferroviari
 742.142.1
 
 (OPAPIF)
-del 2 febbraio 2000 (Stato 28 marzo 2000)
+del 2 febbraio 2000 (Stato 1° maggio 2001)
 
 Il Consiglio federale svizzero,
 visti l’articolo 97 della legge del 20 dicembre 19571 sulle ferrovie (Lferr) e l’articolo
@@ -28,12 +28,9 @@ Art. 1
 
 Oggetto
 
-1 La presente ordinanza disciplina la procedura d’approvazione dei piani
+1 La presente ordinanza disciplina la procedura d’approvazione dei piani per le co-
 
-per le
-costruzioni e gli impianti, compresi quelli a corrente forte e a corrente debole, che
-servono esclusivamente o prevalentemente all’esercizio di una ferrovia (impianto
-ferroviario).
+struzioni e gli impianti, compresi quelli a corrente forte e a corrente debole, che servono esclusivamente o prevalentemente all’esercizio di una ferrovia (impianto ferroviario).
 2 I requisiti concernenti i progetti dei veicoli e la procedura per la loro approvazione
 
 sono disciplinati dall’ordinanza del 23 novembre 19833 sulle ferrovie (Oferr), dalle
@@ -66,15 +63,14 @@ b.
 un piano d’insieme;
 
 RU 2000 741
-RS 742.101
-RS 734.0
-RS 742.141.1
-RS 742.121
-
 1
+RS 742.101
 2
+RS 734.0
 3
+RS 742.141.1
 4
+RS 742.121
 
 1
 
@@ -156,12 +152,13 @@ qualora sia necessario procedere a un dissodamento del terreno, si devono
 indicare le superfici interessate e gli alberi che devono essere asportati.
 
 Art. 5
-1 Se,
 
 Procedura in caso di modifiche sostanziali del progetto
 
-nel corso della procedura d’approvazione, i progetti subiscono modifiche
-sostanziali rispetto al progetto iniziale, il progetto modificato deve essere nuovamente sottoposto agli interessati o, se del caso, pubblicato.
+1 Se, nel corso della procedura d’approvazione, i progetti subiscono modifiche so-
+
+stanziali rispetto al progetto iniziale, il progetto modificato deve essere nuovamente
+sottoposto agli interessati o, se del caso, pubblicato.
 
 2
 
@@ -190,6 +187,11 @@ una decisione separata passata in giudicato.
 3 La costruzione dell’impianto può essere iniziata soltanto sulla base di una deci-
 
 sione d’approvazione dei piani passata in giudicato.
+Art. 6a5
+
+Emolumenti
+
+Gli emolumenti si conformano all’ordinanza del 25 novembre 19986 sugli emolumenti dell’UFT.
 Art. 7
 
 Costi delle pubblicazioni
@@ -220,30 +222,33 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 dicembre 19325 sui progetti di costruzioni ferroviarie è abrogata.
-Art. 10
+L’ordinanza del 23 dicembre 19327 sui progetti di costruzioni ferroviarie è abrogata.
 
-Modifica del diritto vigente
-
-1. Ordinanza del 5 dicembre 19946 sulle installazioni elettriche delle ferrovie
-(OIEF):
-Per quanto la presente ordinanza non preveda disposizioni derogatorie, si applicano
-anche le seguenti ordinanze:
-Art. 2 lett. g
-...
 5
 6
+7
 
-[CS 7 31; RU 1984 1436, 1991 1476 art. 34 n. 2, 1999 689art. 11 cpv. 2 704 n. II 24]
-RS 734.42. La modificazione qui appresso è stata inserita nel testo menzionato.
+Introdotto dal n. II dell’O del 16 mar. 2001 (RU 2001 1081).
+RS 742.102
+[CS 7 31; RU 1984 1436, 1991 1476 art. 34 n. 2, 1999 689 art. 11 cpv. 2 704 n. II 24]
 
 3
 
 742.142.1
 
+Art. 10
+
 Ferrovie
 
-2. Ordinanza del 25 novembre 19987 sugli emolumenti relativi ai compiti dell’Ufficio federale dei trasporti:
+Modifica del diritto vigente
+
+1. Ordinanza del 5 dicembre 19948 sulle installazioni elettriche delle ferrovie
+(OIEF):
+Per quanto la presente ordinanza non preveda disposizioni derogatorie, si applicano
+anche le seguenti ordinanze:
+Art. 2 lett. g
+...
+2. Ordinanza del 25 novembre 19989 sugli emolumenti relativi ai compiti dell’Ufficio federale dei trasporti:
 Art. 23 cpv. 4
 ...
 
@@ -251,25 +256,26 @@ Art. 25 cpv. 1 e 2
 1 ...
 2 Abrogato
 
-3. Ordinanza del 26 febbraio 19928 sui binari di raccordo (OBR):
+3. Ordinanza del 26 febbraio 199210 sui binari di raccordo (OBR):
 Art. 7
 ...
 Art. 11
 
 Disposizione transitoria
 
-Ai requisiti concernenti i documenti da allegare alla domanda che sono stati presentati prima dell’entrata in vigore della presente ordinanza si applica il diritto
-anteriore.
+Ai requisiti concernenti i documenti da allegare alla domanda che sono stati presentati prima dell’entrata in vigore della presente ordinanza si applica il diritto anteriore.
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-7
 8
+9
+10
 
 4
 
+RS 734.42. La modificazione qui appresso è stata inserita nel testo menzionato.
 RS 742.102. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 RS 742.141.51. La modificazione qui appresso è stata inserita nel testo menzionato.
