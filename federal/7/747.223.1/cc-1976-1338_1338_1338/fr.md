@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338"
 title: "Ordonnance du 17 mars 1976 concernant la navigation sur le lac de Constance (Règlement de la Navigation sur le lac de Constance, RNC)"
 short: "RNC"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20020101-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Arrêtée le 13 janvier 1976
 Approuvée par le Conseil fédéral le 17 mars 19762
 Entrée en vigueur le 1er avril 19763
 
-(Etat le 5 mars 2002)
+(Etat le 27 avril 2004)
 
 Première partie: Prescriptions générales
 Art. 0.01
@@ -49,13 +49,13 @@ moyens de propulsion;
 c.
 
 Le terme «convoi remorqué» désigne tout groupement composé d’un ou de
-plusieurs bâtiments remorqués et d’un ou de plusieurs bâtiments remorqueurs motorisés; lorsque des bâtiments de plaisance sont remorqués, l’ensemble n’est pas considéré comme convoi remorqué;
+plusieurs bâtiments remorqués et d’un ou de plusieurs bâtiments remorqueurs
+motorisés; lorsque des bâtiments de plaisance sont remorqués, l’ensemble
+n’est pas considéré comme convoi remorqué;
 
 d.
 
-Le terme «engin flottant» désigne les constructions flottantes portant des
-installations mécaniques et destinées à travailler sur l’eau telles que dragues,
-bigues, grues, etc.;
+Le terme «engin flottant» désigne les constructions flottantes portant des installations mécaniques et destinées à travailler sur l’eau telles que dragues, bigues, grues, etc.;
 
 e.
 
@@ -86,7 +86,8 @@ compétente a attribué une priorité selon l’article 1.15;
 
 g.
 
-Le terme «bâtiment à passagers» désigne les bâtiments destinés au transports de passagers ou utilisés pour ces transports;
+Le terme «bâtiment à passagers» désigne les bâtiments destinés au transports
+de passagers ou utilisés pour ces transports;
 
 h.
 
@@ -130,11 +131,14 @@ soleil.
 p.4 Directive sur les bateaux de sport: directive 94/25/CE du Parlement européen
 et du Conseil de l’Europe du 16 juin 1994 concernant le rapprochement des
 dispositions législatives, réglementaires et administratives des Etats membres
-relatives aux bateaux de sport5.
+relatives aux bateaux de sport5;
+q.6 le terme «substances pouvant polluer l’eau» désigne les substances et préparations qui:
 
 4
 
 5
+
+6
 
 2
 
@@ -145,10 +149,37 @@ JO no L 164 du 30.6.1994, p. 15; corrigé dans: JO no L127 du 10.6.1995, p. 27 e
 du 15.2.2000, p. 20. Selon l’O du 21 déc. 1994 sur les émoluments de l’OCFIM
 (RS 172.041.11), le texte de la directive peut être obtenu de l’OFCL,
 Diffusion publications, 3003 Berne.
+Introduite par la D de la Commission internationale de la navigation du 23 oct. 2003,
+approuvée par le CF le 24 mars 2004 et en vigueur depuis le 1er mai 2004
+(RO 2004 2081 2079).
 
 Navigation sur le lac de Constance
 
+1.
+2.
+3.
+
+r.9
+
 747.223.1
+
+sont qualifiées de dangereuses pour l’environnement selon les directives
+67/548/CEE7 ou 1999/45/UE8,
+doivent être munies du symbole N et de la désignation «dangereux pour
+l’environnement», et
+doivent être munies des désignations suivantes indiquant des dangers
+particuliers ou des combinaisons de ceux-ci:
+– R50: très toxique pour les organismes aquatiques,
+– R51: toxique pour les organismes aquatiques,
+– R53: peut provoquer des effets nocifs à long terme dans les eaux;
+
+le terme «marchandises dangereuses» désigne des substances, y compris les
+solutions, les mélanges et les objets attribués aux classes 1 à 9 de la 2e partie
+de l’annexe A, à l’accord européen du 30 septembre 1957 relatif au transport
+de marchandises dangereuses par route (ADR)10, la version en vigueur faisant foi;
+
+s.11 le terme «ferry-boat» désigne un véhicule destiné au trafic de traversée ou
+utilisé à cet effet.
 
 Deuxième partie: Prescriptions concernant la circulation
 Chapitre premier: Généralités
@@ -160,19 +191,54 @@ Conducteurs
 
 capable de le diriger. Elle est appelée ci-après «conducteur».
 2 Sans préjudice des prescriptions concernant le permis de conduire, le conducteur
+
 d’un bâtiment motorisé doit être âgé de 14 ans au moins.
 3 Lorsque le bateau est en route, le conducteur doit être à bord. Il est responsable de
 
 l’observation des prescriptions de la présente ordonnance à bord de son bâtiment. A
 bord des engins flottants en travail, le maître de l’engin peut remplacer le conducteur. Le maître de l’engin n’est pas tenu d’être titulaire d’un permis de conduire.
+7
+
+8
+
+9
+
+10
+
+11
+
+Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des
+dispositions législatives, réglementaires et administratives relatives à la classification,
+l’emballage et l’étiquetage des substances dangereuses
+JO n° L 200 du 30.7.1999. Le texte de la directive peut être commandé auprès de l’OSEC,
+Euro Info-Center Suisse, Stampfenbachstrasse 85, 8035 Zurich, ou consulté sur Internet:
+www.osec.ch/eics ou www.europa.eu.int/eur-lex.
+Introduite par la D de la Commission internationale de la navigation du 23 oct. 2003,
+approuvée par le CF le 24 mars 2004 et en vigueur depuis le 1er mai 2004
+(RO 2004 2081 2079).
+RS 0.741.621
+Le texte de la convention peut être commandé auprès de l’Office fédéral des constructions
+et de la logistique, diffusion des publications, 3003 Berne, ou sur Internet:
+www.publicationsfederales.ch
+Introduite par la D de la Commission internationale de la navigation du 23 oct. 2003,
+approuvée par le CF le 24 mars 2004 et en vigueur depuis le 1er mai 2004
+(RO 2004 2081 2079).
+
+3
+
+747.223.1
+
+Navigation dans les eaux limitrophes
+
 4 Les bâtiments remorqués ou menés à couple ne doivent être placés sous l’autorité
+
 d’un conducteur que lorsque le conducteur du bâtiment assurant la propulsion du
 convoi ou de l’ensemble l’exige. Dans le cas contraire, il doit en même temps assumer les devoirs du conducteur manquant.
 5 Les conducteurs des bâtiments remorqués ou menés à couple doivent exécuter les
+
 ordres qui leur sont donnés par le conducteur de l’ensemble. Toutefois, même sans
 de tels ordres, ils doivent prendre toutes les mesures que les circonstances exigent
 d’adopter pour la bonne conduite de leurs bâtiments.
-
 Art. 1.02
 
 Devoirs de l’équipage et des autres personnes se trouvant à bord
@@ -182,9 +248,9 @@ Devoirs de l’équipage et des autres personnes se trouvant à bord
 ducteur dans les limites de sa responsabilité. Ils doivent contribuer à l’observation
 des prescriptions de la présente ordonnance.
 2 Toute autre personne se trouvant à bord est tenue de se conformer aux ordres qui
+
 lui sont donnés par le conducteur dans l’intérêt de la sécurité de la navigation et de
 l’ordre à bord.
-
 Art. 1.03
 
 Devoir général de vigilance
@@ -213,14 +279,7 @@ De polluer l’eau ou d’altérer ses propriétés.
 2 Les prescriptions du 1er alinéa s’appliquent également aux personnes sous la garde
 
 desquelles sont placés des établissements flottants.
-
-3
-
-747.223.1
-
 Art. 1.04
-
-Navigation dans les eaux limitrophes
 
 Comportement en cas de circonstances particulières
 
@@ -237,11 +296,18 @@ des marques sont apposées, l’enfoncement des bâtiments ne doit pas dépasser
 2 La charge doit être disposée de façon à ne pas mettre en danger la sécurité du bâti-
 
 ment et à ne pas gêner la visibilité nécessaire à la timonerie.
+
+4
+
+Navigation sur le lac de Constance
+
+747.223.1
+
 3 Le nombre maximal de personnes autorisé par l’autorité compétente ne doit pas
 
 être dépassé. Lorsque l’espace disponible sur les bâtiments de plaisance le permet,
 trois enfants de moins de douze ans peuvent compter comme deux adultes. En aucun
-cas, un bâtiment ne peut être chargé au point que sa sécurité soit compromise.6
+cas, un bâtiment ne peut être chargé au point que sa sécurité soit compromise.12
 Art. 1.06
 
 Documents
@@ -262,9 +328,9 @@ Protection des signaux de la voie navigable
 
 destination les signaux de la voie navigable ou de s’y amarrer.
 2 Le conducteur doit aviser le poste de police le plus proche lorsqu’il constate qu’un
+
 signal de la voie navigable a été enlevé, modifié, endommagé ou rendu impropre à sa
 destination.
-
 Art. 1.09
 
 Pollution de l’eau
@@ -275,21 +341,9 @@ de faire écouler des substances de nature à polluer ou à altérer les eaux. L
 suite d’une inadvertance, de telles substances sont tombées ou risquent de tomber
 dans l’eau, le conducteur doit aviser sans délai le poste de police le plus proche s’il
 ne lui est pas possible de faire disparaître le danger ou la pollution.
-6
-
-4
-
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
-
-Navigation sur le lac de Constance
-
-747.223.1
-
 2 Le conducteur ou le surveillant d’un établissement flottant doit aviser sans délai le
-poste de police le plus proche lorsqu’il constate la présence de carburant, de lubrifiants ou d’autres matières de nature à polluer les eaux.
 
+poste de police le plus proche lorsqu’il constate la présence de carburant, de lubrifiants ou d’autres matières de nature à polluer les eaux.
 Art. 1.10
 
 Protection contre le bruit, les fumées, les gaz d’échappement
@@ -298,7 +352,19 @@ et les odeurs
 Les bâtiments en service ne doivent pas produire plus de bruit, de fumées, de gaz
 d’échappement ou d’odeurs qu’il ne le faut lorsque le bâtiment se trouve dans un état
 de marche régulier et est utilisé selon les règles.
+
+12
+
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+
+5
+
+747.223.1
 Art. 1.11
+
+Navigation dans les eaux limitrophes
 
 Comportement en cas d’accidents, assistance
 
@@ -306,14 +372,15 @@ Comportement en cas d’accidents, assistance
 
 teur doit user de tous moyens pour sauver ces personnes.
 2 Après un accident, toute personne impliquée doit déterminer les conséquences de
+
 l’accident, décliner ses qualités et l’identité de son bâtiment et prêter son concours
 pour permettre de préciser le rôle qu’elle a joué dans l’accident. Est considérée
 comme impliquée dans un accident toute personne dont le comportement peut avoir,
 selon les circonstances, contribué à l’accident.
 3 Lorsqu’un conducteur constate que des personnes sont en danger sur l’eau ou que
+
 des bâtiments se trouvent en détresse, il doit, dans la mesure compatible avec la sécurité de son propre bâtiment, prêter immédiatement assistance. Si le conducteur ne
 peut pas prêter assistance lui-même, il doit sans tarder demander l’aide de tiers.
-
 Art. 1.12
 
 Bâtiments échoués et coulés
@@ -335,17 +402,10 @@ Ordres de caractère temporaire
 
 Dans certains cas particuliers, notamment lors des manifestations visées à l’article
 11.05, en cas de travaux dans l’eau ou sur les rives, ou en cas de danger de hautes
-eaux, l’autorité compétente peut édicter des prescriptions de caractère temporaire
-aux fins d’assurer la sécurité et la fluidité de la navigation, ainsi que d’éviter des
-dangers ou des désavantages qui peuvent être créés par celle-ci.
-
-5
-
-747.223.1
-
+eaux, l’autorité compétente peut édicter des prescriptions de caractère temporaire aux
+fins d’assurer la sécurité et la fluidité de la navigation, ainsi que d’éviter des dangers
+ou des désavantages qui peuvent être créés par celle-ci.
 Art. 1.15
-
-Navigation dans les eaux limitrophes
 
 Bâtiments prioritaires
 
@@ -353,7 +413,14 @@ Selon les prescriptions de la présente ordonnance, l’autorité compétente r�
 demande, la priorité aux bâtiments à passagers naviguant en cours régulier selon un
 horaire publié. Lorsque la sécurité et la fluidité de la navigation l’exigent, elle peut,
 sur demande, réserver une telle priorité à d’autres bâtiments, à l’exception des bâtiments de plaisance.
+
+6
+
+Navigation sur le lac de Constance
+
 Art. 1.16
+
+747.223.1
 
 Contrôle
 
@@ -378,12 +445,12 @@ b.
 Les planches à voile, les canoës et les canots de course sans moyens mécaniques de propulsion.
 
 Indépendamment de leur longueur, les bâtiments visés à la lettre b doivent porter le
-nom et l’adresse du propriétaire ou de l’ayant droit.7
+nom et l’adresse du propriétaire ou de l’ayant droit.13
 2 L’obligation imposée par le 1er alinéa, première phrase, est considérée comme rem-
 
 plie lorsqu’un bâtiment porte les signes distinctifs officiels qui sont attribués par
 l’autorité compétente pour d’autres voies navigables d’une des parties contractantes
-de l’accord concernant la navigation sur le lac de Constance8.
+de l’accord du 1er juin 1973 concernant la navigation sur le lac de Constance14.
 Art. 2.02
 
 Application des signes distinctifs
@@ -394,21 +461,6 @@ moins 8 cm de haut. Leur largeur et l’épaisseur des traits doivent être adap
 hauteur. Les caractères et chiffres seront clairs sur fond foncé ou foncés sur fond
 clair.
 
-7
-
-8
-
-6
-
-Nouvelle teneur selon le ch. I de la D de la commission internationale de la navigation du
-29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
-1er fév. 1989 (RO 1989 207 211).
-RS 0.747.223.11
-
-Navigation sur le lac de Constance
-
-747.223.1
-
 Chapitre III: Signalisation visuelle des bâtiments
 Art. 3.01
 
@@ -418,6 +470,22 @@ Feux
 
 être visibles sur tout l’horizon et émettre une lumière uniforme et continue.
 2 Par nuit sombre et air pur, la portée doit être d’environ:
+
+13
+
+14
+
+Nouvelle teneur selon le ch. I de la D de la commission internationale de la navigation du
+29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
+1er fév. 1989 (RO 1989 207 211).
+RS 0.747.223.11
+
+7
+
+747.223.1
+
+Navigation dans les eaux limitrophes
+
 Genre du feu
 
 blanc
@@ -467,7 +535,7 @@ e.
 f.
 
 «Lanterne tricolore»: lanterne qui réunit les feux de côté ainsi que le feu de
-poupe.9
+poupe.15
 
 Art. 3.02
 
@@ -478,25 +546,7 @@ Pavillons et ballons
 vent être ni passées ni salies. Les pavillons doivent être rectangulaires et avoir au
 moins 60 cm de hauteur et de largeur. Les ballons doivent avoir un diamètre d’au
 moins 50 cm pour les bâtiments à passagers et d’au moins 30 cm pour les bâtiments
-de pêche professionnelle.10
-
-9
-
-10
-
-Introduit par le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis
-le 1er janv. 1996 (RO 1996 976 984).
-Nouvelle teneur de la phrase selon le ch. I de la D de la Commission internationale de la
-navigation du 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en
-vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-
-7
-
-747.223.1
-
-Navigation dans les eaux limitrophes
-
+de pêche professionnelle.16
 2 Les pavillons peuvent être remplacés par des panneaux de mêmes dimensions et
 
 couleurs. Les ballons peuvent être remplacés par des dispositifs présentant à distance
@@ -507,8 +557,25 @@ Feux et signaux interdits
 
 1 Il est interdit de faire usage de feux ou de signaux autres que ceux qui sont prescrits
 
-par la présente ordonnance ou de les utiliser dans des conditions autres que celles
-qui sont prescrites ou admises.
+par la présente ordonnance ou de les utiliser dans des conditions autres que celles qui
+sont prescrites ou admises.
+15
+
+16
+
+8
+
+Introduit par le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis
+le 1er janv. 1996 (RO 1996 976 984).
+Nouvelle teneur de la phrase selon le ch. I de la D de la Commission internationale de la
+navigation du 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur
+depuis le 1er janv. 1996 (RO 1996 976 984).
+
+Navigation sur le lac de Constance
+
+747.223.1
+
 2 Il est interdit de faire usage de pavillons ou de ballons qui pourraient gêner la visi-
 
 bilité ou compliquer l’identification des signaux prévus par la présente ordonnance.
@@ -538,7 +605,7 @@ b.
 Produisant un éblouissement qui représenterait un danger ou une gêne pour
 la navigation ou pour la circulation à terre.
 
-Art. 3.0611
+Art. 3.0617
 
 Signalisation de nuit en cours de route ou par temps bouché
 
@@ -558,10 +625,6 @@ un feu de poupe.
 
 2 Tous les autres bâtiments faisant route de nuit et par temps bouché doivent porter
 
-11
-
-8
-
 a.
 
 des feux de côté et un feu de poupe; ou
@@ -570,18 +633,15 @@ b.
 
 un feu blanc visible de tous les côtés.
 
-Nouvelle teneur selon la D de la Commission internationale de la navigation du
-27 juin 2001, approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
-(RO 2002 284 283).
-
-Navigation sur le lac de Constance
-
-747.223.1
-
 3 En dérogation à l’al. 1 les bâtiments de plaisance motorisés peuvent porter des feux
+
 ordinaires en lieu et place des feux clairs.
-4 Les bâtiments ci-après peuvent, en dérogation aux al. 1 et 3, porter un feu blanc visible de tous les côtés à la place du feu de mât (feu de proue), des feux de côté et du
-feu de poupe:
+4 Les bâtiments ci-après peuvent, en dérogation aux al. 1 et 3, porter un feu blanc
+
+visible de tous les côtés à la place du feu de mât (feu de proue), des feux de côté et
+du feu de poupe:
+
+17
 
 a.
 
@@ -591,7 +651,16 @@ b.
 
 bâtiments de pêche professionnelle en opération de pêche;
 
+Nouvelle teneur selon la D de la Commission internationale de la navigation du
+27 juin 2001, approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
+(RO 2002 284 283).
+
+9
+
+747.223.1
 c.
+
+Navigation dans les eaux limitrophes
 
 bâtiments de plaisance et bâtiments de pêche professionnelle ayant une restriction d’autorisation entre Stein am Rhein (ponts) et Schaffhouse, dont la
 puissance de moteur ne dépasse pas 30 kW.
@@ -600,13 +669,15 @@ puissance de moteur ne dépasse pas 30 kW.
 
 peuvent remplacer les feux de côté par une lampe bicolore placée à l’avant du bateau
 dans l’axe longitudinal.
-6 En dérogation à l’al. 1. let. a et c, les bâtiments de plaisance motorisés, à l’exception des bâtiments à voile, ainsi que les bâtiments de pêche professionnelle peuvent
+6 En dérogation à l’al. 1. let. a et c, les bâtiments de plaisance motorisés, à l’excep-
+
+tion des bâtiments à voile, ainsi que les bâtiments de pêche professionnelle peuvent
 porter un feu blanc visible de tous les côtés dans l’axe longitudinal. Celui-ci peut
 aussi être placé à l’arrière du bâtiment.
 7 En dérogation à l’al. 2, let. a, les bâtiments à voile naviguant sous voile peuvent
+
 remplacer le feu de poupe et les feux de côté par une lampe tricolore placée au sommet du mât. S’ils sont motorisés à raison de plus de 4,4 kW, le feu de mât doit être
 allumé.
-
 Art. 3.07
 
 Signalisation supplémentaire de nuit pour les bâtiments prioritaires
@@ -620,7 +691,9 @@ Art. 3.08
 Signalisation de nuit des bâtiments et des établissements flottants en
 stationnement
 
-1 De nuit, les bâtiments et les établissements flottants en stationnement doivent porter un feu ordinaire blanc, visible de tous les côtés. Lorsque la sécurité de la navigation l’exige, les engins et établissements flottants doivent en outre être éclairés de
+1 De nuit, les bâtiments et les établissements flottants en stationnement doivent por-
+
+ter un feu ordinaire blanc, visible de tous les côtés. Lorsque la sécurité de la navigation l’exige, les engins et établissements flottants doivent en outre être éclairés de
 façon à indiquer leur contour.
 2 Les dispositions du 1er alinéa ne s’appliquent pas aux bâtiments et établissements
 
@@ -629,27 +702,34 @@ flottants qui sont en stationnement en des lieux autorisés ou qui sont amarrés
 
 danger pour la navigation doivent porter, outre le feu prescrit au 1er alinéa, au moins
 1 m au-dessous de ce feu, un deuxième feu ordinaire blanc, visible de tous les côtés.
-
-9
-
-747.223.1
-
-Navigation dans les eaux limitrophes
-
 Lorsque la sécurité de la navigation l’exige, les ancrages doivent en outre être signalés par des feux blancs.
-Art. 3.0912
+Art. 3.0918
 
 Signalisation de jour des bâtiments prioritaires en route
 
 Les bâtiments prioritaires doivent porter de jour un ballon vert.
+18
+
+10
+
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
+1er fév. 1989 (RO 1989 207 211). Selon le ch. II, cette disposition s’applique une année
+après l’entrée en vigueur de ladite modification (pour la Suisse dès le 1er fév. 1990).
+
+Navigation sur le lac de Constance
+
 Art. 3.10
+
+747.223.1
 
 Signalisation des bâtiments de pêche
 
-1 Les bâtiments de pêche professionnelle en
+1 Les
 
-opération peuvent porter un ballon
-blanc, placé de manière très visible au-dessus de la coque.13
+bâtiments de pêche professionnelle en opération peuvent porter un ballon
+blanc, placé de manière très visible au-dessus de la coque.19
+
 2 Les bâtiments desquels on pêche à la traîne doivent porter un pavillon blanc.
 
 Art. 3.11
@@ -661,13 +741,13 @@ Les bâtiments et les établissements flottants dont les ancrages peuvent consti
 danger pour la navigation doivent porter deux pavillons blancs superposés de façon
 qu’ils soient visibles de tous les côtés. Lorsque la sécurité de la navigation l’exige,
 les ancrages doivent en outre être signalés par des bouées jaunes.
-Art. 3.1214
+Art. 3.1220
 
 Feu bleu clignotant
 
 Les bâtiments assurant un service de sécurité public peuvent porter un feu bleu clignotant lorsqu’ils se trouvent en service urgent. Moyennant l’autorisation de l’autorité compétente, les bâtiments des pompiers, du service de lutte contre la pollution et
 du service public de sauvetage peuvent aussi porter un tel feu en cas de service urgent.
-Art. 3.1315
+Art. 3.1321
 
 Signalisation de la plongée
 
@@ -675,36 +755,8 @@ Signalisation de la plongée
 
 à la lettre «A» du règlement international des pavillons (doubles pavillons, dont la
 moitié du bâton est blanche, l’autre bleue).
-
-12
-
-13
-
-14
-
-15
-
-10
-
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
-1er fév. 1989 (RO 1989 207 211). Selon le ch. II, cette disposition s’applique une année
-après l’entrée en vigueur de ladite modification (pour la Suisse dès le 1er fév. 1990).
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
-1er fév. 1989 (RO 1989 207 211).
-Introduit par le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
-
-Navigation sur le lac de Constance
-
-747.223.1
-
 2 En cas de plongée à l’écart des rives, ce pavillon, installé sur le bâtiment ou sur une
+
 bouée apportée à cette fin, doit être visible de tous les côtés; il doit être éclairé de
 manière efficace la nuit et par temps bouché.
 
@@ -715,6 +767,29 @@ Généralités
 
 Les signaux sonores prévus par la présente ordonnance (Annexe A) doivent être émis
 en sons de hauteur constante. On entend par son bref un son d’une durée d’environ
+
+19
+
+20
+
+21
+
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
+1er fév. 1989 (RO 1989 207 211).
+Introduit par le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+
+11
+
+747.223.1
+
+Navigation dans les eaux limitrophes
+
 une seconde, par son prolongé un son d’une durée d’environ quatre secondes.
 L’intervalle entre deux sons consécutifs doit être d’environ une seconde.
 Art. 4.02
@@ -748,9 +823,9 @@ Quatre sons brefs: «Je suis incapable de manoeuvrer»
 2 En cas de besoin, le signal sonore «Attention» doit également être donné par les
 
 bâtiments à voile.
-3 En cas de danger, tout autre bâtiment peut émettre les signaux sonores prévus au
+3 En cas de danger, tout autre bâtiment peut émettre les signaux sonores prévus au 1er
 
-1er alinéa.
+alinéa.
 Art. 4.03
 
 Signaux sonores des ports et débarcadères
@@ -772,12 +847,6 @@ Il est interdit d’émettre des signaux sonores autres que ceux qui sont prévu
 présente ordonnance ou de faire usage de ceux-ci dans des conditions différentes de
 celles qui sont prescrites ou admises.
 
-11
-
-747.223.1
-
-Navigation dans les eaux limitrophes
-
 Chapitre V: Signalisation de la voie navigable
 Art. 5.01
 
@@ -787,16 +856,26 @@ Généralités
 
 doivent obéir aux indications qui sont portées à leur connaissance par les signaux de
 la voie navigable visés au 2e alinéa ci-dessous.
-2 L’annexe B de la présente ordonnance définit le genre et la signification des signaux d’interdiction, d’obligation, de restriction, de recommandation et d’indication,
-ainsi que les signaux additionnels.
-3 L’autorité compétente décide en ce qui concerne le lieu et le genre de signaux à
-installer ou à faire disparaître.
+2 L’annexe B de la présente ordonnance définit le genre et la signification des si-
 
+gnaux d’interdiction, d’obligation, de restriction, de recommandation et d’indication,
+ainsi que les signaux additionnels.
+
+12
+
+Navigation sur le lac de Constance
+
+747.223.1
+
+3 L’autorité compétente décide en ce qui concerne le lieu et le genre de signaux à
+
+installer ou à faire disparaître.
 Art. 5.02
 
-Signalisation des entrées des ports, des débarcadères et des installations fixes16
+Signalisation des entrées des ports, des débarcadères et des installations fixes22
 
 1 L’entrée des ports ouverts à la navigation (ports publics) est signalée de nuit et par
+
 temps bouché par un feu vert sur la jetée droite (vue du large) et par un feu rouge sur
 la jetée gauche. De plus, un feu de repérage jaune peut être prévu.
 2 S’ils sont situés en dehors des ports, les débarcadères pour les bâtiments à passa-
@@ -813,7 +892,7 @@ celle des autres feux d’environ 6 km.
 5 Les feux visés aux 1er et 2e alinéas, peuvent être clignotants ou scintillants. Leur
 
 couleur ou leur intervalle ne doivent pas permettre de les confondre avec des feux
-d’avertissement de tempête.17
+d’avertissement de tempête.23
 
 Chapitre VI: Règles de barre et de route
 Art. 6.01
@@ -823,36 +902,35 @@ Règles générales de comportement
 1 Le conducteur doit exécuter franchement et à temps toute manoeuvre nécessaire
 
 pour l’application des règles de barre et de route.
-
-16
-
-17
-
-12
-
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
-
-Navigation sur le lac de Constance
-
-747.223.1
-
 2 Quiconque n’est pas en mesure de conduire avec sûreté un bâtiment à cause d’un
+
 défaut physique ou mental, d’abus de boissons alcooliques ou pour d’autres raisons
 doit s’abstenir de conduire un bâtiment.
 3 L’interdiction visée à l’al. 2 s’applique notamment à une quantité de 0,40 mg/l ou
-plus d’alcool dans l’air expiré, ou à une concentration d’alcool dans le sang de 0,8
-ou plus pour mille, ou à une quantité d’alcool dans l’organisme qui corresponde à
-cette concentration d’alcool dans l’air expiré ou dans le sang. Pour les bateaux de
-passagers ou de marchandises, cette interdiction s’applique dès 0,05 mg/l ou plus
-d’alcool dans l’air expiré, ou à une concentration d’alcool dans le sang de 0,1 ou
-plus pour mille, ou à une quantité d’alcool dans l’organisme qui corresponde à cette
-concentration d’alcool dans l’air expiré ou dans le sang.18
 
+plus d’alcool dans l’air expiré, ou à une concentration d’alcool dans le sang de 0,8 ou
+plus pour mille, ou à une quantité d’alcool dans l’organisme qui corresponde à cette
+concentration d’alcool dans l’air expiré ou dans le sang. Pour les bateaux de passagers ou de marchandises, cette interdiction s’applique dès 0,05 mg/l ou plus d’alcool
+dans l’air expiré, ou à une concentration d’alcool dans le sang de 0,1 ou plus pour
+
+22
+
+23
+
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+
+13
+
+747.223.1
+
+Navigation dans les eaux limitrophes
+
+mille, ou à une quantité d’alcool dans l’organisme qui corresponde à cette concentration d’alcool dans l’air expiré ou dans le sang.24
 Art. 6.02
 
 Vitesse
@@ -862,7 +940,7 @@ ses obligations en matière de navigation. Toutefois, la vitesse ne doit pas dé
 km/h.
 Art. 6.03
 
-Comportement à l’égard des bâtiments portant un feu bleu clignotant19
+Comportement à l’égard des bâtiments portant un feu bleu clignotant25
 
 Tout bâtiment doit s’écarter de la route des bateaux portant le feu bleu clignotant
 prévu à l’article 3.12. S’il le faut, il doit s’arrêter.
@@ -874,38 +952,31 @@ Principes pour la rencontre et le dépassement
 
 route et de vitesse d’une manière qui pourrait créer un danger d’abordage, lorsqu’ils
 suivent une route qui ne présente pas un tel danger.
-2 Lorsque deux bâtiments suivent des routes qui se croisent et qu’un danger d’abordage n’est pas exclu, le bâtiment qui voit l’autre par tribord doit s’écarter.
+2 Lorsque deux bâtiments suivent des routes qui se croisent et qu’un danger d’abor-
+
+dage n’est pas exclu, le bâtiment qui voit l’autre par tribord doit s’écarter.
 3 Lorsque deux bâtiments suivent des routes directement ou à peu près opposées et
 
 qu’un danger d’abordage n’est pas exclu, chacun d’eux doit venir sur tribord de façon à passer bâbord sur bâbord.
-4 Dans des cas exceptionnels, notamment lors de manoeuvres d’accostage et en dérogation aux dispositions du 3e alinéa, le conducteur peut demander de passer tribord
-sur tribord à condition de s’être assuré que cela est possible sans danger. Dans ce
-cas, son bâtiment émet «deux sons brefs». L’autre bâtiment doit alors également
-émettre «deux sons brefs» et laisser l’espace nécessaire à tribord.
+4 Dans des cas exceptionnels, notamment lors de manoeuvres d’accostage et en dé-
 
-18
-
-19
-
-Introduit par la D de la Commission internationale de la navigation du 27 juin 2001,
-approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
-(RO 2002 284 283).
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
-1er fév. 1989 (RO 1989 207 211).
-
-13
-
-747.223.1
-
+rogation aux dispositions du 3e alinéa, le conducteur peut demander de passer tribord
+sur tribord à condition de s’être assuré que cela est possible sans danger. Dans ce cas,
+son bâtiment émet «deux sons brefs». L’autre bâtiment doit alors également émettre
+«deux sons brefs» et laisser l’espace nécessaire à tribord.
 Art. 6.05
-
-Navigation dans les eaux limitrophes
 
 Priorités
 
 En dérogation aux dispositions de l’article 6.04 et sans préjudice de l’article 6.03, en
 cas de rencontre et de dépassement:
+
+24
+
+25
+
+14
+
 a.
 
 Tout bâtiment doit s’écarter des bâtiments prioritaires et des convois remorqués;
@@ -914,6 +985,17 @@ b.
 
 Tout bâtiment, à l’exception des bâtiments prioritaires et des convois remorqués doit s’écarter des bâtiments de pêche professionnelle, portant le ballon
 prévu à l’article 3.10, 1er alinéa;
+
+Introduit par la D de la Commission internationale de la navigation du 27 juin 2001,
+approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
+(RO 2002 284 283).
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
+1er fév. 1989 (RO 1989 207 211).
+
+Navigation sur le lac de Constance
+
+747.223.1
 
 c.
 
@@ -926,13 +1008,15 @@ Tout bâtiment motorisé, à l’exception des bâtiments prioritaires, des conv
 remorqués et des bâtiments de pêche professionnelle portant le ballon prévu
 à l’article 3.10, 1er alinéa, doit s’écarter des bateaux à rames.
 
-Art. 6.0620
+Art. 6.0626
 
 Comportement à l’égard des bâtiments prioritaires, des convois
 remorqués et des bâtiments des pêcheurs professionnels
 et des plongeurs
 
-1 Tout bâtiment doit se tenir à une distance d’au moins 50 m des bâtiments prioritaires, des convois remorqués, des bâtiments de pêche professionnelle qui portent le
+1 Tout bâtiment doit se tenir à une distance d’au moins 50 m des bâtiments prioritai-
+
+res, des convois remorqués, des bâtiments de pêche professionnelle qui portent le
 ballon mentionné à l’article 3.10, 1er alinéa, ainsi que des bâtiments, bouées ou
 points terrestres signalisés selon l’article 3.13.
 2 En dérogation au 1er alinéa, les bâtiments doivent respecter à l’arrière une distance
@@ -948,32 +1032,13 @@ Comportement des bâtiments à voile entre eux
 
 Lorsque deux bâtiments à voile s’approchent l’un de l’autre de manière qu’un danger
 d’abordage ne soit pas exclu, ils doivent, en dérogation à l’article 6.04, 2e et 3e alinéas, s’écarter l’un de l’autre comme il suit:
-a.21 Lorsque les bâtiments à voile reçoivent le vent d’un bord diffèrent, celui qui
+a.27 Lorsque les bâtiments à voile reçoivent le vent d’un bord diffèrent, celui qui
 reçoit le vent de bâbord doit s’écarter de la route de l’autre (la proue de bâbord passe avant la proue de tribord);
-
-20
-
-21
-
-14
-
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
-
-Navigation sur le lac de Constance
-
 b.
 
-747.223.1
-
 Lorsque les deux bâtiments reçoivent le vent du même bord, celui qui est au
-vent doit s’écarter de la route de celui qui est sous le vent; dans ce cas, le
-côté d’où vient le vent doit être considéré comme étant celui du bord opposé
-au bord de brassage de la grande voile.
+vent doit s’écarter de la route de celui qui est sous le vent; dans ce cas, le côté d’où vient le vent doit être considéré comme étant celui du bord opposé au
+bord de brassage de la grande voile.
 
 Art. 6.08
 
@@ -981,7 +1046,24 @@ Comportement des bâtiments devant s’écarter d’autres bâtiments
 
 Les bâtiments qui doivent s’écarter d’autres bâtiments doivent leur laisser l’espace
 nécessaire pour poursuivre leur route et pour manoeuvrer.
+
+26
+
+27
+
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+
+15
+
+747.223.1
 Art. 6.09
+
+Navigation dans les eaux limitrophes
 
 Dispositions particulières pour le dépassement
 
@@ -997,12 +1079,14 @@ Entrée dans les ports et sortie hors de ceux-ci, débarcadères
 1 Les bâtiments ne peuvent entrer dans un port ou en sortir que lorsque ces manoeu-
 
 vres peuvent se faire sans danger et sans gêner d’autres bâtiments.
-2 Les bâtiments sortant d’un port ont la priorité sur ceux qui veulent y entrer. Ils doivent annoncer leur sortie assez tôt en émettant un son prolongé; on peut y renoncer
+2 Les bâtiments sortant d’un port ont la priorité sur ceux qui veulent y entrer. Ils doi-
+
+vent annoncer leur sortie assez tôt en émettant un son prolongé; on peut y renoncer
 lorsqu’il n’y a pas lieu de craindre la mise en danger d’autres bâtiments. Indépendamment de l’article 6.03, les bâtiments prioritaires, les convois remorqués et les
 bâtiments qui doivent se mettre à l’abri dans un port en cas de détresse, de tempête
 ou de fortes vagues ont la priorité sur les autres bâtiments lorsqu’ils annoncent leur
 arrivée assez tôt en émettant trois sons prolongés. Lorsque deux bâtiments ayant les
-mêmes droits se rencontrent, c’est le bâtiment sortant qui a toujours la priorité.22
+mêmes droits se rencontrent, c’est le bâtiment sortant qui a toujours la priorité.28
 3 Les bâtiments qui ne veulent pas entrer dans un port ne doivent pas se tenir sur les
 
 lieux où les bâtiments entrant ou sortant doivent passer.
@@ -1011,8 +1095,9 @@ lieux où les bâtiments entrant ou sortant doivent passer.
 en partir ne doit pas être gênée par d’autres bâtiments. Tout bâtiment doit se tenir en
 dehors des zones des débarcadères qui sont régulièrement utilisées par les bâtiments
 à passagers.
-5 En dérogation aux interdictions des 3e et 4e alinéas, les bâtiments de pêche professionnelle en opération peuvent se tenir dans les zones en question lorsque la circulation le permet et lorsque les bâtiments prioritaires ne sont pas gênés.
+5 En dérogation aux interdictions des 3e et 4e alinéas, les bâtiments de pêche profes-
 
+sionnelle en opération peuvent se tenir dans les zones en question lorsque la circulation le permet et lorsque les bâtiments prioritaires ne sont pas gênés.
 Art. 6.11
 
 Restrictions à la navigation
@@ -1021,29 +1106,36 @@ Restrictions à la navigation
 
 avec une puissance ne dépassant pas 2 kW, ne doivent naviguer à moins de 300 m
 des rives ou des roseaux s’étendant devant les rives (zone côtière) que pour accoster,
-22
+partir ou stationner.29 En pareil cas, ils doivent, sauf s’il s’agit de bâtiments prioritaires et de convois remorqués, choisir la route la plus courte et naviguer à une vitesse ne dépassant pas 10 km/h. Lorsque, dans des passages étroits, les zones côtières
+se touchent ou chevauchent, les bâtiments visés à la première phrase ci-dessus peuvent naviguer au milieu de la voie navigable à une vitesse ne dépassant pas 10 km/h;
+si des hauts-fonds ne permettent pas d’observer cette prescription, ils doivent se tenir
+à la plus grande distance possible de la rive.
+28
+
+29
+
+16
 
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
 1er fév. 1989 (RO 1989 207 211).
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
+1er fév. 1989 (RO 1989 207 211).
 
-15
+Navigation sur le lac de Constance
 
 747.223.1
 
-Navigation dans les eaux limitrophes
+2 A l’exception de la limitation de vitesse, les dispositions du 1er alinéa ne s’appli-
 
-partir ou stationner.23 En pareil cas, ils doivent, sauf s’il s’agit de bâtiments prioritaires et de convois remorqués, choisir la route la plus courte et naviguer à une vitesse ne dépassant pas 10 km/h. Lorsque, dans des passages étroits, les zones côtières
-se touchent ou chevauchent, les bâtiments visés à la première phrase ci-dessus peuvent naviguer au milieu de la voie navigable à une vitesse ne dépassant pas 10 km/h;
-si des hauts-fonds ne permettent pas d’observer cette prescription, ils doivent se tenir
-à la plus grande distance possible de la rive.
-2 A l’exception de la limitation de vitesse, les dispositions du 1er alinéa ne s’appliquent pas aux bâtiments de pêche professionnelle portant le ballon prévu à l’article
+quent pas aux bâtiments de pêche professionnelle portant le ballon prévu à l’article
 3.10, 1er alinéa.
 3 Il est interdit de naviguer dans les champs de végétation aquatique tels que roseaux,
 
 nénuphars ou joncs. Si les circonstances locales ne s’y opposent pas (p. ex. entrées
-de ports ou passages étroits), il faut observer une distance minimale de 25 m.24 Cette
-disposition ne s’applique pas aux bâtiments de pêche professionnelle.25
+de ports ou passages étroits), il faut observer une distance minimale de 25 m.30 Cette
+disposition ne s’applique pas aux bâtiments de pêche professionnelle.31
 Art. 6.12
 
 Navigation au radar
@@ -1052,7 +1144,7 @@ Le radar peut être utilisé comme moyen auxiliaire de navigation lorsque l’ob
 fournis par le radar. Toutefois, sauf disposition contraire, les prescriptions de la présente ordonnance restent applicables dans un tel cas.
 Art. 6.13
 
-Navigation par temps bouché, gros vent et tempête26
+Navigation par temps bouché, gros vent et tempête32
 
 1 Par temps bouché (par exemple brouillard, chute de neige), les bâtiments qui ne
 peuvent pas émettre les signaux sonores prescrits à l’article 6.14 ne doivent pas partir. Si le temps se bouche en cours de route, ces bâtiments doivent gagner sans délai
@@ -1061,22 +1153,25 @@ un port ou s’approcher de la rive autant que les circonstances le permettent.
 
 diminution de la visibilité. Font exception les bâtiments prioritaires naviguant à la
 boussole selon un cours déterminé et utilisant le radar comme moyen auxiliaire de
-navigation.27 A l’exception des bâtiments utilisant le radar comme moyen auxiliaire
-de navigation, tout bâtiment doit avoir une vigie lorsque la distance entre la timone23
+navigation.33 A l’exception des bâtiments utilisant le radar comme moyen auxiliaire
+de navigation, tout bâtiment doit avoir une vigie lorsque la distance entre la timonerie et la proue est supérieure à 15 m; en cas de groupement de bâtiments, la vigie doit
+se trouver sur le même bâtiment que le conducteur. La vigie doit être soit à portée de
+vue ou d’ouïe du conducteur soit en relation avec lui par interphone.
+3 Par temps bouché, les bâtiments doivent, de jour, porter en sus les feux prescrits
+pour la nuit.
+4 Dès l’annonce de gros vent ou de tempête, (annexe B, lettres H.1 et H.2), le con-
 
-24
+ducteur doit prendre les mesures imposées par les circonstances (art. 1.03 et 1.04).34
+30
 
-25
+31
 
-26
+32
 
-27
+33
 
-16
+34
 
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
-1er fév. 1989 (RO 1989 207 211).
 Phrase introduite par le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
 1er janv. 1996 (RO 1996 976 984).
@@ -1086,22 +1181,18 @@ Phrase introduite par le ch. I de la D de la Commission internationale de la nav
 Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin
 2001, approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
 (RO 2002 284 283).
-Nouvelle teneur des 1ère et 2e phases selon le ch. I de la D de la Commission
-internationale de la navigation du 29 avril 1988, approuvée par le Conseil fédéral le
+Nouvelle teneur des 1ère et 2e phases selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le Conseil fédéral le
 21 déc. 1988 et en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+Introduit par la D de la Commission internationale de la navigation du 27 juin 2001,
+approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
+(RO 2002 284 283).
 
-Navigation sur le lac de Constance
+17
 
 747.223.1
-
-rie et la proue est supérieure à 15 m; en cas de groupement de bâtiments, la vigie doit
-se trouver sur le même bâtiment que le conducteur. La vigie doit être soit à portée de
-vue ou d’ouïe du conducteur soit en relation avec lui par interphone.
-3 Par temps bouché, les bâtiments doivent, de jour, porter en sus les feux prescrits
-pour la nuit.
-4 Dès l’annonce de gros vent ou de tempête, (annexe B, lettres H.1 et H.2), le conducteur doit prendre les mesures imposées par les circonstances (art. 1.03 et 1.04).28
-
 Art. 6.14
+
+Navigation dans les eaux limitrophes
 
 Signaux sonores durant la marche par temps bouché
 
@@ -1127,6 +1218,7 @@ Utilisation de skis nautiques ou d’engins analogues
 
 par bonne visibilité.
 2 L’utilisation de skis nautiques ou d’engins analogues est interdite dans les zones
+
 côtières. L’autorité compétente peut autoriser des dérogations pour certains secteurs
 (chenaux pour le départ) et fixer, en dérogation à l’article 6.11, 1er alinéa, la vitesse
 admissible dans ces cas.
@@ -1137,19 +1229,6 @@ chargée du service de la remorque et de la surveillance du skieur, qui soit apt
 moins 50 m de tout autre bâtiment et des baigneurs. La corde de traction ne doit pas
 être élastique ni traînée à vide.
 5 Le remorquage simultané de plus de deux skieurs nautiques est interdit.
-
-28
-
-Introduit par la D de la Commission internationale de la navigation du 27 juin 2001,
-approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
-(RO 2002 284 283).
-
-17
-
-747.223.1
-
-Navigation dans les eaux limitrophes
-
 6 Le remorquage d’engins volants (cerfs-volants, parachutes et engins analogues) est
 
 interdit.
@@ -1158,6 +1237,9 @@ Art. 6.16
 Bâtiments en détresse
 
 Lorsqu’un bâtiment en détresse veut demander du secours, il doit:
+
+18
+
 a.
 
 Agiter circulairement un pavillon rouge, un feu ou tout autre objet approprié;
@@ -1169,6 +1251,10 @@ Faire partir des fusées rouges ou d’autres signaux lumineux rouges;
 c.
 
 Emettre une série de sons prolongés.
+
+Navigation sur le lac de Constance
+
+747.223.1
 
 Chapitre VII: Règles de stationnement
 Art. 7.01
@@ -1182,30 +1268,66 @@ dans chaque cas particulier. Cette disposition ne s’applique pas aux engins fl
 en travail.
 2 Sans préjudice des dispositions du 1er alinéa, les bâtiments et établissements flot-
 
-tants doivent choisir leur lieu de stationnement de manière à ne pas entraver la navigation, notamment les bâtiments qui ont la priorité.29
+tants doivent choisir leur lieu de stationnement de manière à ne pas entraver la navigation, notamment les bâtiments qui ont la priorité.35
 3 Les bâtiments et établissements flottants en stationnement doivent être ancrés ou
 
 amarrés de façon suffisamment solide, compte tenu des remous et de l’effet de succion causés par les autres bâtiments. Ils doivent pouvoir suivre les variations du niveau de l’eau.
 
-Chapitre VIII: Marchandises dangereuses
+Chapitre VIII:36
+Substances pouvant polluer les eaux et marchandises dangereuses
 Art. 8.01
 
-Interdiction du transport de marchandises pouvant polluer l’eau
+Interdiction de transport
 
-Le transport de marchandises pouvant polluer l’eau, notamment de combustibles ou
-de carburants liquides, de produits chimiques liquides, solides ou gazeux, est interdit.
+1 L’acheminement de substances pouvant polluer les eaux et de marchandises dange-
 
-29
+reuses est interdit.
+2 Sur les ferry-boats autorisés à transporter des véhicules automoteurs, l’interdiction
 
-18
+mentionnée à l’al. 1 ne s’applique pas à l’acheminement:
+
+35
+
+36
+
+37
+
+a.
+
+de véhicules automoteurs qui transportent des marchandises dans les conditions mentionnées dans les sous-sections 1.1.3.1 let. a, b, c et e, 1.1.3.2 let. a,
+b, d, e et g, et 1.1.3.3 ADR37, ou
+
+b.
+
+de voyageurs qui transportent des substances pouvant polluer l’eau ou des
+marchandises dangereuses, dans la mesure où ces substances ou marchandises sont emballées conformément aux règles du commerce de détail et destinées à l’usage personnel ou domestique, aux loisirs ou au sport, à condition
+que les voyageurs aient pris toutes les mesures propres à empêcher que, dans
+des conditions de transport normales, le contenu se répande. Les substances
+pouvant polluer l’eau ou les marchandises dangereuses en grands récipients
+pour vrac (GRV), grands emballages ou citernes ne peuvent être considérées
+comme emballées conformément aux règles du commerce de détail.
 
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
 1er janv. 1996 (RO 1996 976 984).
+Nouvelle teneur selon la D de la Commission internationale de la navigation
+du 23 oct. 2003, approuvée par le CF le 24 mars 2004 et en vigueur depuis le 1er mai 2004
+(RO 2004 2081 2079).
+RS 0.741.621
 
-Navigation sur le lac de Constance
+19
 
 747.223.1
+
+Navigation dans les eaux limitrophes
+
+3 Les conducteurs de véhicules automoteurs qui transportent des substances pouvant
+
+polluer l’eau ou des marchandises dangereuses ne peuvent embarquer leur véhicule
+sur le ferry-boat que si celui-ci est admis au transport conformément aux conditions
+mentionnées à l’al. 2 ou si le cas d’exception selon l’art. 16.02, al. 6, est réalisé. La
+1re phrase s’applique par analogie aux voyageurs qui transportent des substances
+pouvant polluer l’eau ou des marchandises dangereuses.
 
 Chapitre IX: Navigation des bâtiments à passagers
 Art. 9.01
@@ -1246,25 +1368,26 @@ préjudice des ordres qui leur sont donnés par le conducteur en vertu de l’ar
 mettre en danger le service de la navigation ou incommoder considérablement les
 autres passagers, elles doivent être refusées au transport.
 2 Les marchandises doivent être chargées de manière à ne pas mettre en danger ou
-gêner les passagers.
 
+gêner les passagers.
 Art. 9.04
 
 Interdiction de remorquer
 
 Sauf en cas de force majeure, les bâtiments ayant des passagers à bord ne doivent pas
 remorquer ou se faire remorquer ni naviguer en formation à couple.
+
+20
+
+Navigation sur le lac de Constance
+
 Art. 9.05
+
+747.223.1
 
 Nombre maximum des passagers
 
 Le nombre maximum des passagers doit être indiqué en un endroit bien visible.
-
-19
-
-747.223.1
-
-Navigation dans les eaux limitrophes
 
 Chapitre X: Dispositions particulières pour le Rhin
 Art. 10.01
@@ -1277,9 +1400,8 @@ a.
 Au vieux Rhin, du pont entre Rheineck et Gaussau à l’embouchure dans le
 lac de Constance (fin de la bonde);
 
-b.30 Au secteur compris entre le Frauenpfahl dans la baie de Constance et le débarcadère d’Ermatingen;
-c.31 Au secteur compris entre la ligne débarcadère Oehningen/débarcadère supérieur d’Eschenz en amont de la Stiegener Enge et le pont routier
-Schaffhouse-Feuerthalen.
+b.38 Au secteur compris entre le Frauenpfahl dans la baie de Constance et le débarcadère d’Ermatingen;
+c.39 Au secteur compris entre la ligne débarcadère Oehningen/débarcadère supérieur d’Eschenz en amont de la Stiegener Enge et le pont routier Schaffhouse-Feuerthalen.
 Art. 10.02
 
 Dispositions particulières
@@ -1307,20 +1429,13 @@ b.
 
 De 10 km/h sur le secteur mentionné à l’article 10.01, lettre b;
 
-c.32 De 10 km/h à la montée et de 20 km/h à la descente dans le secteur mentionné à l’article 10.01, lettre c.
-2 En dérogation au 1er alinéa, lettre b, la vitesse maximale admissible pour les bâti-
+c.40 De 10 km/h à la montée et de 20 km/h à la descente dans le secteur mentionné à l’article 10.01, lettre c.
 
-ments à passagers est de 10 km/h à la montée et de 20 km/h à la descente.33
+38
 
-30
+39
 
-31
-
-32
-
-33
-
-20
+40
 
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
@@ -1331,15 +1446,17 @@ Nouvelle teneur selon le ch. I de la D de la Commission internationale de la nav
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
 1er fév. 1989 (RO 1989 207 211).
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
 
-Navigation sur le lac de Constance
-
-Art. 10.04
+21
 
 747.223.1
+
+Navigation dans les eaux limitrophes
+
+2 En dérogation au 1er alinéa, lettre b, la vitesse maximale admissible pour les bâti-
+
+ments à passagers est de 10 km/h à la montée et de 20 km/h à la descente.41
+Art. 10.04
 
 Rencontre et dépassement
 
@@ -1363,16 +1480,16 @@ Passage sous les ponts
 ceux-ci. Lorsqu’il est à craindre que des bâtiments ne se rencontrent sous un pont, le
 bâtiment montant doit attendre à l’aval du pont jusqu’à ce que le bâtiment descendant l’ait franchi. Si la sécurité de la navigation l’exige, les bâtiments doivent annoncer qu’ils approchent d’un pont par «un son prolonge».
 2 En dérogation aux dispositions du 1er alinéa, la rencontre est autorisée lorsque, à
+
 proximité directe des ponts et sous ceux-ci, le chenal présente une largeur suffisante
 pour le passage simultané de deux bâtiments.
-
 Art. 10.06
 
 Devoir d’attente à l’égard des bâtiments à passagers
 
 Dans les cas visés aux articles 10.04, 3e alinéa, et 10.05, 1er alinéa, deuxième phrase,
-tout bâtiment doit attendre le passage d’un bâtiment à passagers prioritaire au sens
-de l’article 1.15.
+tout bâtiment doit attendre le passage d’un bâtiment à passagers prioritaire au sens de
+l’article 1.15.
 Art. 10.07
 
 Traversée
@@ -1384,7 +1501,20 @@ s’écarter des bâtiments descendants ou montants.
 
 d’un bâtiment à passagers prioritaire au sens de l’article 1.15, qui descend le fleuve,
 et à 100 m au moins de la proue d’un bâtiment qui le remonte.
+
+41
+
+22
+
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+
+Navigation sur le lac de Constance
+
 Art. 10.08
+
+747.223.1
 
 Utilisation de skis nautiques ou d’engins analogues
 
@@ -1395,14 +1525,7 @@ Navigation par temps bouché
 
 Les bâtiments doivent s’arrêter dès qu’en raison de la diminution de la visibilité, le
 voyage ne peut être poursuivi sans danger.
-
-21
-
-747.223.1
-
 Art. 10.10
-
-Navigation dans les eaux limitrophes
 
 Signalisation de nuit des engins flottants, des bâtiments en travail et
 des bâtiments échoués ou coulés
@@ -1419,10 +1542,11 @@ b.
 
 Du ou des côtés où le passage ne peut pas s’effectuer sans danger, un feu ordinaire rouge placé à la même hauteur que le feu rouge prévu à la lettre a.
 
-2 Les feux prévus au 1er alinéa doivent être placés à une hauteur telle qu’ils soient visibles de tous les côtés. Si la position d’un bâtiment coulé empêche de mettre les
+2 Les feux prévus au 1er alinéa doivent être placés à une hauteur telle qu’ils soient
+
+visibles de tous les côtés. Si la position d’un bâtiment coulé empêche de mettre les
 feux sur le bâtiment, ceux-ci doivent être placés sur un canot ou d’une autre manière
 appropriée.
-
 Art. 10.11
 
 Signalisation de jour des engins flottants, des bâtiments en travail et
@@ -1442,15 +1566,20 @@ b.
 Du ou des côtés où le passage ne peut pas s’effectuer sans danger, un pavillon rouge placé à la même hauteur que le pavillon rouge et blanc ou le pavillon rouge selon lettre a.
 
 2 Les pavillons visés au 1er alinéa doivent être placés à une hauteur telle qu’ils soient
-visibles de tous les côtés. Si la position d’un bâtiment coulé empêche de mettre les
-pavillons sur le bâtiment, ceux-ci doivent être placés sur un canot ou d’une autre
-manière appropriée.
 
+visibles de tous les côtés. Si la position d’un bâtiment coulé empêche de mettre les
+pavillons sur le bâtiment, ceux-ci doivent être placés sur un canot ou d’une autre manière appropriée.
 Art. 10.12
 
 Stationnement interdit
 
 Le stationnement est interdit dans les passages étroits, dans les chenaux et à proximité de ponts.
+
+23
+
+747.223.1
+
+Navigation dans les eaux limitrophes
 
 Chapitre XI: Divers
 Art. 11.01
@@ -1465,13 +1594,7 @@ chenaux des secteurs du Rhin que lorsque la navigation n’en est pas gênée.
 2 La position des filets, nasses et autres engins de pêche pouvant gêner la navigation
 
 doit être signalée par des bouées blanches suffisamment nombreuses.
-22
-
-Navigation sur le lac de Constance
-
 Art. 11.02
-
-747.223.1
 
 Pèche à la traîne
 
@@ -1485,14 +1608,14 @@ Les prescriptions concernant la circulation sont applicables aux hydravions dans
 mesure où le droit concernant la navigation aérienne ne s’applique pas.
 Art. 11.04
 
-Interdiction de se baigner et de plonger34
+Interdiction de se baigner et de plonger42
 
 1 Il est interdit de se baigner et de plonger en dehors des bains publics à une distance
 
-de 100 m des entrées de ports et des débarcadères des bâtiments à passagers si la navigation en est gênée.35
+de 100 m des entrées de ports et des débarcadères des bâtiments à passagers si la navigation en est gênée.43
 2 Il est interdit aux baigneurs de s’approcher des bâtiments ou de s’y accrocher sans
-autorisation.
 
+autorisation.
 Art. 11.05
 
 Approbation des manifestations
@@ -1506,31 +1629,31 @@ Art. 11.06
 Approbation de transports particuliers
 
 Le déplacement de bâtiments qui ne sont pas construits de manière à répondre aux
-prescriptions de la présente ordonnance et d’établissements flottants (transports particuliers) doit être approuvé par l’autorité compétente. L’approbation ne peut être
+prescriptions de la présente ordonnance et d’établissements flottants (transports par42
+
+43
+
+24
+
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
+23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
+1er janv. 1996 (RO 1996 976 984).
+
+Navigation sur le lac de Constance
+
+747.223.1
+
+ticuliers) doit être approuvé par l’autorité compétente. L’approbation ne peut être
 accordée que si la sécurité et la fluidité de la navigation ne sont pas compromises et
 qu’il n’y ait pas lieu de craindre des dangers ou des désavantages qui pourraient être
 causés par la navigation.
 
-34
-
-35
-
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
-
-23
-
-747.223.1
-
-Navigation dans les eaux limitrophes
-
 Troisième partie: Dispositions d’admission
-Chapitre XII: Autorisation de conduire des bâtiments
-Art. 12.0136
+Chapitre XII : Autorisation de conduire des bâtiments
+Art. 12.0144
 
 Obligation d’avoir un permis
 
@@ -1555,25 +1678,26 @@ Bâtiments à voile.
 
 2 Pour conduire des bâtiments à voile munis d’un moteur d’une puissance dépassant
 
-4,4 kW, une autorisation de catégorie A est exigée en plus.37
-3 Le permis de conduire de la catégorie B ou C est également valable pour les bâtiments de la catégorie A.
+4,4 kW, une autorisation de catégorie A est exigée en plus.45
+3 Le permis de conduire de la catégorie B ou C est également valable pour les bâti-
+
+ments de la catégorie A.
 4 Le permis de conduire peut être délivré sous conditions et avec certaines charges. Il
 
 peut notamment être limité à certains types de bâtiments et secteurs de la voie navigable dans chaque catégorie.
-5 Sans préjudice des dispositions du 1er alinéa, l’aptitude à conduire doit être prouvée quand il s’agit de bâtiments de construction particulière (art. 14.01, 3e al., 1re
-phrase).
+5 Sans préjudice des dispositions du 1er alinéa, l’aptitude à conduire doit être prouvée
+
+quand il s’agit de bâtiments de construction particulière (art. 14.01, 3e al., 1re phrase).
 6 Le permis de conduire de la catégorie A et D suffit pour la conduite des bâtiments
 
 pouvant transporter douze passagers au maximum. En dérogation à l’article 12.03,
-1er alinéa, lettre a, le titulaire du permis de conduire doit avoir au moins 21 ans.38
+1er alinéa, lettre a, le titulaire du permis de conduire doit avoir au moins 21 ans.46
 
-36
+44
 
-37
+45
 
-38
-
-24
+46
 
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
@@ -1585,17 +1709,19 @@ Introduit par le ch. I de la D de la Commission internationale de la navigation 
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
 1er janv. 1996 (RO 1996 976 984).
 
-Navigation sur le lac de Constance
-
-Art. 12.03
+25
 
 747.223.1
+
+Navigation dans les eaux limitrophes
+
+Art. 12.03
 
 Conditions générales dont dépend l’obtention du permis de conduire
 
 1 Le titulaire d’un permis de conduire doit:
 
-a.39 Avoir atteint l’âge de:
+a.47 Avoir atteint l’âge de:
 18 ans révolus pour les bâtiments de la catégorie A
 21 ans révolus pour les bâtiments de la catégorie B
 21 ans révolus pour les bâtiments de la catégorie C
@@ -1645,7 +1771,9 @@ Examen de conducteur
 
 Le requérant d’un permis de conduire doit prouver son aptitude par un examen théorique et pratique. Cet examen doit porter notamment sur les points suivants:
 
-39
+47
+
+26
 
 a.
 
@@ -1662,13 +1790,11 @@ Nouvelle teneur selon le ch. I de la D de la Commission internationale de la nav
 29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
 1er fév. 1989 (RO 1989 207 211).
 
-25
-
-747.223.1
+Navigation sur le lac de Constance
 
 d.
 
-Navigation dans les eaux limitrophes
+747.223.1
 
 Connaissance de la voie navigable pour les requérants d’un permis des catégories B et C.
 
@@ -1694,11 +1820,11 @@ d.
 
 Conditions et charges;
 
-e.40 Autorité qui a délivré le permis, lieu et date de l’établissement.
+e.48 Autorité qui a délivré le permis, lieu et date de l’établissement.
 2 Si un permis de conduire a été perdu, l’autorité d’établissement délivre sur de-
 
 mande un double désigné comme tel.
-Art. 12.0741
+Art. 12.0749
 
 Changement de résidence habituelle
 
@@ -1706,7 +1832,7 @@ Lorsque le titulaire d’un permis de conduire change de résidence habituelle p
 non riverain dans un Etat riverain autre que celui qui a délivré le permis de conduire,
 il doit faire actualiser son permis de conduire auprès de l’autorité compétente, selon
 le droit national.
-Art. 12.0842
+Art. 12.0850
 
 Retrait et limitation du permis de conduire
 
@@ -1714,21 +1840,19 @@ Le permis de conduire peut être retiré ou limité si les conditions d’octroi
 l’article 12.03, 1er alinéa, lettre b, ne sont plus remplies. Cette disposition est aussi
 valable lorsque le titulaire a navigué sous l’effet sensible de boissons alcooliques ou
 d’autres substances enivrantes ou qu’il a manqué notablement à ses devoirs de conducteur.
-Art. 12.0943
+Art. 12.0951
 
 Reconnaissance d’autres permis de conduire
 
 Si le conducteur d’un bateau de plaisance est titulaire d’un certificat de capacité officiel établi dans un Etat riverain du lac de Constance mais non valable pour ce lac, ou
 
-40
+48
 
-41
+49
 
-42
+50
 
-43
-
-26
+51
 
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
@@ -1743,11 +1867,13 @@ Nouvelle teneur selon la D de la Commission internationale de la navigation du
 27 juin 2001, approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
 (RO 2002 284 283).
 
-Navigation sur le lac de Constance
+27
 
 747.223.1
 
-du certificat international visé dans la Résolution ECE No 40 TRANS/SC.3/14744, le
+Navigation dans les eaux limitrophes
+
+du certificat international visé dans la Résolution ECE No 40 TRANS/SC.3/14752, le
 certificat de capacité et le certificat international sont néanmoins reconnus comme
 permis de conduire au sens de l’art. 12.02 pour 30 jours au total pendant une période
 d’une année civile. Les jours pour lesquels la reconnaissance est valable doivent être
@@ -1777,7 +1903,7 @@ Principe
 dispositions de la présente ordonnance et à assurer la sécurité de la navigation.
 2 S’il existe des doutes quant à la construction et à l’équipement, on pourra exiger
 
-des preuves ad hoc lors des contrôles.45
+des preuves ad hoc lors des contrôles.53
 Art. 13.02
 
 Flottabilité
@@ -1790,8 +1916,10 @@ Stabilité, franc-bord et marques d’enfoncement
 
 La stabilité et le franc-bord des bâtiments doivent être suffisants par toutes les conditions de charge correspondant à leur utilisation; les bâtiments à passagers et à marchandises doivent porter des marques d’enfoncement.
 
-44
-45
+52
+53
+
+28
 
 Selon l’O du 21 déc. 1994 sur les émoluments de l’OCFIM (RS 172.041.11), le texte de la
 résolution peut être obtenu auprès de l’OFCL, Diffusion publications, 3003 Berne.
@@ -1799,19 +1927,17 @@ Introduit par le ch. I de la D de la Commission internationale de la navigation 
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
 1er janv. 1996 (RO 1996 976 984).
 
-27
-
-747.223.1
+Navigation sur le lac de Constance
 
 Art. 13.04
 
-Navigation dans les eaux limitrophes
+747.223.1
 
 Manoeuvrabilité
 
 Tout bâtiment doit être pourvu d’une installation de gouverne d’un fonctionnement
 sûr, garantissant une bonne manoeuvrabilité.
-Art. 13.0546
+Art. 13.0554
 
 Bruit maximum admissible en service
 
@@ -1831,7 +1957,7 @@ tisseur sonore approprié, placé de manière à permettre la libre propagation 
 2 Les avertisseurs sonores des bâtiments à passagers, des bâtiments à marchandises,
 
 ainsi que des engins flottants doivent avoir un niveau de pression acoustique compris
-entre 130 et 140 dB (A), mesuré à 1 m en avant du centre de l’ouverture du pavillon.47
+entre 130 et 140 dB (A), mesuré à 1 m en avant du centre de l’ouverture du pavillon.55
 Art. 13.07
 
 Installations d’épuisement
@@ -1841,7 +1967,7 @@ Installations d’épuisement
 sants.
 2 Les installations d’épuisement automatiques aménagées en fond de cale sont inter-
 
-dites.48
+dites.56
 Art. 13.08
 
 Poste du timonier
@@ -1856,12 +1982,10 @@ Appareils radar
 Les appareils radar doivent être d’un type admis par l’autorité compétente et adaptés
 à la navigation sur le lac de Constance.
 
-46
+54
 
-47
-48
-
-28
+55
+56
 
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
@@ -1871,18 +1995,20 @@ Introduit par le ch. I de la D de la Commission internationale de la navigation 
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
 1er janv. 1996 (RO 1996 976 984).
 
-Navigation sur le lac de Constance
-
-Art. 13.1049
+29
 
 747.223.1
+Art. 13.1057
+
+Navigation dans les eaux limitrophes
 
 Protection des eaux
 
 1 Les bâtiments doivent être construits de manière à ne pas altérer les eaux.
 2 Les bâtiments de passagers, d’autres bâtiments ainsi que les établissements flottants
+
 pourvus de cuisines et d’installations sanitaires doivent être munis de récipients pour
-recueillir les matières fécales, les eaux usées et les déchets.50
+recueillir les matières fécales, les eaux usées et les déchets.58
 3 Pour la récupération d’huile et de carburant, une caisse appropriée doit être instal-
 
 lée sous les moteurs fixes. Elle n’est pas exigée lorsque des cloisons ou varangues
@@ -1893,34 +2019,41 @@ ou de carburant dans d’autres parties du bâtiment.
 5 Le bordé extérieur des bâtiments ne doit pas constituer en même temps une paroi
 
 pour des récipients contenant des liquides propres à altérer les eaux.
-6 La peinture des parties extérieures des bâtiments et établissements flottants doit
+6 La peinture des parties extérieures des bâtiments et établissements flottants doit être
 
-être de nature à ne pas altérer la qualité de l’eau.
-Art. 13.1151
+de nature à ne pas altérer la qualité de l’eau.
+Art. 13.1159
 
 Moteurs utilisant un mélange de carburant et de lubrifiant
 
 Les moteurs utilisant un mélange de carburant et de lubrifiant ne doivent être mis en
 service que lorsque le carburant ne contient pas plus de 2 pour cent d’huile (mélange
-1:50) ...52
-Art. 13.11a53 Emissions de gaz d’échappement
-1 L’annexe C de la présente ordonnance contient les prescriptions sur les gaz
+1:50) ...60
+Art. 13.11a61 Emissions de gaz d’échappement
+1 L’annexe
+
+C de la présente ordonnance contient les prescriptions sur les gaz
 d’échappement des moteurs de bateaux.
-2 Les véhicules équipés d’un moteur à allumage commandé ou d’un moteur à allumage par compression, servant à la propulsion, doivent répondre aux prescriptions
-de l’annexe C relatives à la construction.
+
+2 Les véhicules équipés d’un moteur à allumage commandé ou d’un moteur à allu-
+
+mage par compression, servant à la propulsion, doivent répondre aux prescriptions de
+l’annexe C relatives à la construction.
 3 La quantité de monoxyde de carbone (CO), d’hydrocarbures (HC) et d’oxydes
+
 d’azote (NOx) ne doit pas dépasser les valeurs-limites d’émission fixées dans
 l’annexe C, lesquelles sont applicables aux moteurs à allumage commandé et aux
 moteurs à allumage par compression. De plus, l’opacité des gaz d’échappement des
+57
+58
 
-49
-50
+59
 
-51
+60
 
-52
+61
 
-53
+30
 
 Pour l’entrée en vigueur, voir l’art. 16.04 al. 2 let. c de la présente ordonnance.
 Nouvelle teneur selon la D de la Commission internationale de la navigation du
@@ -1929,18 +2062,15 @@ Nouvelle teneur selon la D de la Commission internationale de la navigation du
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
 1er fév. 1989 (RO 1989 207 211).
-2e phrase abrogée, dès le 1er janv. 1993, par le ch. I de la D de la Commission
-internationale de la navigation du 4 juin 1991, approuvée par le Conseil fédéral le
+2e phrase abrogée, dès le 1er janv. 1993, par le ch. I de la D de la Commission internationale de la navigation du 4 juin 1991, approuvée par le Conseil fédéral le
 9 déc. 1991 (RO 1992 83 82).
 Introduit par le ch. I de la D de la Commission internationale de la navigation du
 4 juin 1991, approuvée par le Conseil fédéral le 9 déc. 1991 et en vigueur depuis le
 1er janv. 1992 (RO 1992 83 82).
 
-29
+Navigation sur le lac de Constance
 
 747.223.1
-
-Navigation dans les eaux limitrophes
 
 moteurs à allumage par compression ne doit pas dépasser les valeurs-limites figurant
 dans cette annexe.
@@ -1952,19 +2082,20 @@ rapportées à la puissance globale de tous les moteurs.
 l’annexe C relatives à la construction et les valeurs-limites sont respectées. Cette
 preuve sera fournie par la présentation d’un certificat d’expertise de type concernant
 les gaz d’échappement, délivré selon l’annexe C par l’autorité compétente et indiquant le moteur considéré et elle prendra la forme d’une attestation du titulaire dudit
-certificat.54 Ce certificat est octroyé sur la base d’un contrôle des gaz d’échappement
+certificat.62 Ce certificat est octroyé sur la base d’un contrôle des gaz d’échappement
 selon ladite annexe. Les prescriptions relatives à la construction, à l’exploitation, aux
 gaz d’échappement et aux contrôles ultérieurs, ainsi que les appareils de contrôle,
 découlant d’autres dispositions, limitant de manière au moins aussi sévère ou mesurant avec au moins autant de précision les émissions de gaz et de vapeurs, assurant
 un même niveau de protection et permettant d’atteindre les mêmes objectifs, peuvent
 également être reconnus par le Service d’homologation.
 6 Les expertises de type conformes à la directive 1999/96/EG du Parlement européen
+
 et du Conseil de l’Europe du 13 décembre 1999 concernant le rapprochement des
 dispositions législatives, réglementaires et administratives des Etats membres relatives aux mesures contre l’émission de substances polluantes à l’état gazeux et de particules polluantes provenant de moteurs à allumage par compression et contre
 l’émission de substances polluantes à l’état gazeux provenant de moteurs à allumage
-commandé au gaz naturel ou au gaz liquéfié et concernant la modification de la directive 88/77/CEE du Conseil de l’Europe55 ainsi que les expertises de type équivalentes basées sur celle-ci sont reconnues. Si un moteur a déjà passé une expertise de
+commandé au gaz naturel ou au gaz liquéfié et concernant la modification de la directive 88/77/CEE du Conseil de l’Europe63 ainsi que les expertises de type équivalentes basées sur celle-ci sont reconnues. Si un moteur a déjà passé une expertise de
 ce genre, les dispositions des règlements servant de base à ces expertises de type seront appliquées pour la demande, le marquage du moteur, le certificat d’expertise de
-type de gaz d’échappement et la procédure d’examen de la production.56
+type de gaz d’échappement et la procédure d’examen de la production.64
 7 Lors du contrôle subséquent ou périodique, du contrôle spécial ou du contrôle
 
 d’office visés par l’annexe C, les moteurs à allumage commandé et les moteurs à allumage par compression doivent être soumis à un examen externe; pour les moteurs
@@ -1973,37 +2104,36 @@ d’office visés par l’annexe C, les moteurs à allumage commandé et les mot
 dioxyde de carbone contenues dans les gaz d’échappement, ainsi que le régime du
 moteur. La mesure doit être effectuée sur le véhicule arrêté, moteur chaud tournant
 au ralenti. Les valeurs de référence inscrites sur le certificat d’expertise de type ne
+62
 
-54
+63
 
-55
-
-56
-
-30
+64
 
 Nouvelle teneur de la phrase selon le ch. I de la D de la Commission internationale de la
-navigation du 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en
-vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+navigation du 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur
+depuis le 1er janv. 1996 (RO 1996 976 984).
 JO no L 044 du 16.2.2000, p. 1–155. Selon l’O du 21 déc. 1994 sur les émoluments de
-l’OCFIM (RS 172.041.11), le texte de la directive peut être obtenu auprès de l’OFCL,
-Diffusion publications, 3003 Berne.
+l’OCFIM (RS 172.041.11), le texte de la directive peut être obtenu auprès de l’OFCL, Diffusion publications, 3003 Berne.
 Nouvelle teneur selon la D de la Commission internationale de la navigation du
 27 juin 2001, approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
 (RO 2002 284 283).
 
-Navigation sur le lac de Constance
+31
 
 747.223.1
+
+Navigation dans les eaux limitrophes
 
 doivent pas être dépassées lors du contrôle périodique, spécial ou d’office prévu par
 l’annexe C. La vérification de tous les systèmes présentant de l’importance pour les
 gaz d’échappement peut être exigée pour les moteurs à allumage commandé et les
 moteurs à allumage par compression. Lorsque des éléments de construction pertinents pour ces gaz sont plombés et qu’on dispose d’une attestation certifiant que les
 travaux d’entretien nécessaires ont été effectués, il est possible de renoncer à contrôler ces éléments de construction. Le résultat du contrôle doit être confirmé par
-écrit à l’autorité.57
-Art. 13.11b58 Echange des moteurs
+écrit à l’autorité.65
+Art. 13.11b66 Echange des moteurs
 1 Les véhicules selon l’article 13.11a, 2e alinéa, ne peuvent désormais être équipés
+
 que de moteurs (moteurs de remplacement) qui atteignent au moins les valeurs limites du degré 1 des prescriptions sur les gaz d’échappement.
 2 Les véhicules selon l’article 13.11a, 2e alinéa, ne peuvent désormais être équipés
 que de moteurs (moteurs de remplacement) qui atteignent au moins les valeurs limites du degré 2 des prescriptions sur les gaz d’échappement.
@@ -2015,7 +2145,7 @@ Tuyaux d’échappement
 Les tuyaux d’échappement des moteurs doivent être étanches aux gaz et installés de
 manière à exclure tout danger d’incendie et toute atteinte à la santé; si besoin est, ils
 doivent être isolés ou refroidis.
-Art. 13.1359
+Art. 13.1367
 
 Récipients à carburant
 
@@ -2029,11 +2159,13 @@ d’aération doivent être raccordées de manière étanche à la coque. Elles 
 conçues et construites de manière à empêcher toute fuite lors du remplissage.
 3 La tuyauterie d’alimentation doit être pourvue d’un dispositif de fermeture.
 
-57
+65
 
-58
+66
 
-59
+67
+
+32
 
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
@@ -2046,13 +2178,11 @@ Nouvelle teneur selon le ch. I de la D de la Commission internationale de la nav
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
 1er janv. 1996 (RO 1996 976 984).
 
-31
-
-747.223.1
+Navigation sur le lac de Constance
 
 Art. 13.14
 
-Navigation dans les eaux limitrophes
+747.223.1
 
 Installations électriques ou à gaz liquéfié
 
@@ -2072,7 +2202,7 @@ Art. 13.16
 Installations de chauffage, cuisinières et frigorifiques
 
 Les installations de chauffage, cuisinières et frigorifiques, y compris leurs accessoires, doivent être en état de fonctionnement sûr.
-Art. 13.1760
+Art. 13.1768
 
 Moteurs à bord des bâtiments à passagers
 
@@ -2083,7 +2213,7 @@ Puissance admissible des bâtiments de plaisance
 
 Sans préjudice de l’article 13.11, la puissance totale des moteurs des bâtiments de
 plaisance doit correspondre à la construction de ceux-ci.
-Art. 13.1961
+Art. 13.1969
 
 Equipement minimum des bâtiments
 
@@ -2092,11 +2222,9 @@ Equipement minimum des bâtiments
 res à l’émission des signaux prescrits dans la deuxième partie de la présente ordonnance.
 2 Doivent être munis d’extincteurs ou d’installations de protection contre l’incendie:
 
-60
-61
-62
-
-32
+68
+69
+70
 
 a.
 
@@ -2110,7 +2238,7 @@ et
 c.
 
 Les bâtiments ayant des moteurs hors-bord dont la puissance dépasse
-7,4 kW.62
+7,4 kW.70
 
 Pour l’entrée en vigueur, voir l’art. 16.04 al. 2 let. c de la présente ordonnance.
 Pour l’entrée en vigueur, voir l’art. 16.04 al. 2 let. a de la présente ordonnance.
@@ -2118,15 +2246,17 @@ Nouvelle teneur selon le ch. I de la D de la Commission internationale de la nav
 29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
 1er fév. 1989 (RO 1989 207 211).
 
-Navigation sur le lac de Constance
+33
 
 747.223.1
 
-3 A l’exception des bateaux à rames et des bateaux à voile sans ballast fixe et dont la
-puissance du moteur n’excède pas 4,4 kW, tout bâtiment doit être équipé d’un dispositif d’ancrage d’une tenue suffisante.63
-4 Les bâtiments à passagers et les bâtiments à marchandises motorisés doivent dis-
+Navigation dans les eaux limitrophes
 
-poser en outre:
+3 A l’exception des bateaux à rames et des bateaux à voile sans ballast fixe et dont la
+
+puissance du moteur n’excède pas 4,4 kW, tout bâtiment doit être équipé d’un dispositif d’ancrage d’une tenue suffisante.71
+4 Les bâtiments à passagers et les bâtiments à marchandises motorisés doivent disposer en outre:
+
 a.
 
 D’une boussole;
@@ -2140,8 +2270,10 @@ c.
 D’un mégaphone ou d’une installation de haut-parleur.
 
 5 Les dispositions du 4e alinéa, lettre c, ne s’appliquent ni aux bâtiments à passagers
+
 d’une capacité ne dépassant pas 12 passagers ni aux bâtiments à marchandises.
 6 Les bâtiments à voile et les bâtiments de plaisance motorisés pouvant aussi être
+
 mus par des pagaies ou des rames en cas de besoin, doivent être équipés de ces
 moyens.
 7 Le matériel d’équipement doit toujours être utilisable et placé à un endroit approprié.
@@ -2152,23 +2284,27 @@ Engins de sauvetage
 
 1 L’autorité compétente fixe le genre et le nombre des engins de sauvetage dont doi-
 
-vent disposer les bâtiments à passagers.64
+vent disposer les bâtiments à passagers.72
 2 A bord des bâtiments à passagers et à marchandises et des engins flottants, une
+
 bouée de sauvetage au moins doit être disponible en un endroit approprié et aisément
 accessible. A bord des bâtiments pouvant recevoir plus de 100 passagers, il doit y
 avoir au moins une bouée de sauvetage de plus pour chaque groupe de 100 personnes.
 3 Les bâtiments de plaisance motorisés, les bâtiments de pêche professionnelle et les
-bâtiments à voile doivent être équipés d’un engin de sauvetage approprié pour chaque personne se trouvant à bord. Chaque engin doit avoir au moins une poussée hydrostatique de 100 N.65
+
+bâtiments à voile doivent être équipés d’un engin de sauvetage approprié pour chaque personne se trouvant à bord. Chaque engin doit avoir au moins une poussée hydrostatique de 100 N.73
 4 Seuls les vestes de sauvetage munies de cols ou les cols de sauvetage peuvent être
-utilisés pour les enfants de moins de douze ans.66
+utilisés pour les enfants de moins de douze ans.74
 
-63
+71
 
-64
+72
 
-65
+73
 
-66
+74
+
+34
 
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
@@ -2178,26 +2314,24 @@ Nouvelle teneur selon le ch. I de la D de la Commission internationale de la nav
 1er janv. 1996 (RO 1996 976 984).
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984). Voir aussi la disp. fin. mod. 23 juin 1995, à la fin de
-la présente ordonnance.
+1er janv. 1996 (RO 1996 976 984). Voir aussi la disp. fin. mod. 23 juin 1995, à la fin de la
+présente ordonnance.
 Introduit par le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis
 le 1er janv. 1996 (RO 1996 976 984).
 
-33
+Navigation sur le lac de Constance
 
 747.223.1
 
-Navigation dans les eaux limitrophes
-
 5 Seuls les vestes et les cols de sauvetage précités sont autorisés sur les bâtiments à
 
-voile.67
+voile.75
 6 A bord des bâtiments de plaisance dont la puissance excède 30 kW et à bord des
 
 bâtiments à voile dotés de ballast fixe, il faut non seulement disposer des engins de
 sauvetage mentionnés au 3e alinéa, mais aussi d’un appareil de lancement de ceux-ci
-ayant une poussée hydrostatique d’au moins 100 N et d’une drisse de rappel flottante, d’une longueur d’au moins 10 m.68
+ayant une poussée hydrostatique d’au moins 100 N et d’une drisse de rappel flottante, d’une longueur d’au moins 10 m.76
 
 Chapitre XIV: Admission et inspection des bâtiments
 Art. 14.01
@@ -2211,23 +2345,23 @@ cuisine ou d’installations sanitaires ne peuvent être mis en service que s’
 subordonnée à certaines conditions et charges. Un document est délivré après
 l’inspection officielle.
 2 L’admission des bâtiments de plaisance motorisés devient caduque après trois ans.
-3 L’autorité compétente peut refuser l’admission de bâtiments de construction particulière, tels que bâtiments à coussin d’air, hydroglisseurs, bâtiments à ailes portantes, sous-marins, etc., si la sécurité et la fluidité de la navigation ou la protection de
+3 L’autorité compétente peut refuser l’admission de bâtiments de construction parti-
+
+culière, tels que bâtiments à coussin d’air, hydroglisseurs, bâtiments à ailes portantes,
+sous-marins, etc., si la sécurité et la fluidité de la navigation ou la protection de
 l’environnement et de la pêche l’exigent. Les bâtiments qui, par leur construction,
 leur mode d’exploitation et leur aménagement, sont essentiellement destinés à
 l’habitation (par exemple, bateaux-maisons ou bateaux d’habitation) et les bâtiments
 amphibies ne peuvent pas être admis.
-
 Art. 14.02
 
 Contenu du document d’admission
 
 1 Le document d’admission doit contenir au moins les indications suivantes:
 
-67
+75
 
-68
-
-34
+76
 
 a.
 
@@ -2257,15 +2391,16 @@ Introduit par le ch. I de la D de la Commission internationale de la navigation 
 le 1er janv. 1996 (RO 1996 976 984). Voir aussi la disp. fin. mod. 23 juin 1995, à la fin
 de la présente ordonnance.
 
-Navigation sur le lac de Constance
-
-f.
+35
 
 747.223.1
+f.
+
+Navigation dans les eaux limitrophes
 
 Port en lourd/déplacement;
 
-g.69 Genre, marque et type du moteur, numéro du moteur et puissance, numéro de
+g.77 Genre, marque et type du moteur, numéro du moteur et puissance, numéro de
 contrôle du type concernant les gaz d’échappement;
 h.
 
@@ -2293,7 +2428,7 @@ n.
 Autorité qui a établi le document, lieu et date de l’établissement, signature de
 la personne responsable;
 
-o.70 Numéro de coque (HIN), de construction ou de fabrication (s’il en existe un).
+o.78 Numéro de coque (HIN), de construction ou de fabrication (s’il en existe un).
 2 L’article 12.06, 2e alinéa, est applicable par analogie.
 
 Art. 14.03
@@ -2303,43 +2438,44 @@ Inspection
 1 Lors de l’inspection, on établira si le bâtiment répond aux prescriptions. Les détails
 
 de l’inspection sont fixés par l’autorité compétente.
-2 L’inspection peut être supprimée lorsqu’un organisme reconnu officiellement atteste que la construction et l’équipement du bâtiment répondent aux prescriptions.
+2 L’inspection peut être supprimée lorsqu’un organisme reconnu officiellement at-
+
+teste que la construction et l’équipement du bâtiment répondent aux prescriptions.
 3 La première enquête se limite à la vérification du respect des prescriptions des
+
 art. 13.05, 13.10 et 13.11a pour les composants déterminants pour la sécurité visés à
 l’annexe II de la directive sur les bateaux de sport, ainsi que pour les bâtiments de
 plaisance dont la conformité avec les exigences fondamentales en matière de sécurité
 de la directive sur les bateaux de sport est attestée et qui portent une plaque CE. Le
-certificat de conformité avec les exigences fondamentales en matière de sécurité de la
-directive sur les bateaux de sport et l’apposition de la marque CE se font sur présentation de la déclaration de conformité visée dans l’annexe XV de la directive sur les
-bateaux de sport. L’autorité compétente peut reconnaître les indications du manuel
-pour le propriétaire comme attestation que les prescriptions des art. 13.05 et 13.10
-sont remplies, à condition qu’il y ait équivalence avec les exigences du RNC.71
+certificat de conformité avec les exigences fondamentales en matière de sécurité de
+la directive sur les bateaux de sport et l’apposition de la marque CE se font sur présentation de la déclaration de conformité visée dans l’annexe XV de la directive sur
+les bateaux de sport. L’autorité compétente peut reconnaître les indications du manuel pour le propriétaire comme attestation que les prescriptions des art. 13.05 et
+13.10 sont remplies, à condition qu’il y ait équivalence avec les exigences du RNC.79
 
-69
+77
 
-70
+78
 
-71
+79
+
+36
 
 Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
 1er janv. 1996 (RO 1996 976 984).
 Introduite par le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis
-le 1er janv. 1996 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission
-internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001
+le 1er janv. 1996 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001
 et en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
 Introduit par la D de la Commission internationale de la navigation du 27 juin 2001,
 approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
 (RO 2002 284 283).
 
-35
-
-747.223.1
+Navigation sur le lac de Constance
 
 Art. 14.04
 
-Navigation dans les eaux limitrophes
+747.223.1
 
 Inspection périodique, inspection particulière, inspection d’office
 
@@ -2382,26 +2518,25 @@ d’admission
 dans les deux semaines à l’autorité qui a délivré le document d’admission tout fait
 exigeant une modification de celui-ci.
 2 Lorsque le lieu de stationnement habituel d’un bâtiment ou, si le bâtiment n’a pas
+
 de lieu de stationnement habituel dans un Etat riverain du lac de Constance, lorsque
 la résidence habituelle du propriétaire ou des personnes pouvant disposer du bâtiment, est déplacé dans la circonscription d’une autre autorité compétente, la demande d’établissement d’un nouveau document doit être présentée à cette autorité dans
 un délai de deux mois, en même temps que l’ancien document d’admission. Le document d’admission peut alors être délivré sans inspection du bâtiment. Il faut en
 l’occurrence fixer le moment de la prochaine inspection périodique.
-3 Lorsqu’un bâtiment est vendu, le vendeur doit annoncer, dans un délai de deux se-
-
-maines, l’adresse de l’acheteur et le futur lieu de stationnement habituel du bâtiment
+3 Lorsqu’un bâtiment est vendu, le vendeur doit annoncer, dans un délai de deux semaines, l’adresse de l’acheteur et le futur lieu de stationnement habituel du bâtiment
 à l’autorité qui a établi le document d’admission.
 
-36
-
-Navigation sur le lac de Constance
+37
 
 747.223.1
+
+Navigation dans les eaux limitrophes
 
 4 Lorsqu’un bâtiment est mis hors service pour une longue durée ou ne navigue plus
 
 sur le lac de Constance, le propriétaire ou les personnes pouvant disposer du bâtiment doivent l’annoncer sans délai à l’autorité qui a établi le document d’admission
 en présentant celui-ci.
-Art. 14.0872
+Art. 14.0880
 
 Admission à l’essai et au transfert
 
@@ -2433,6 +2568,7 @@ commerce des bateaux, ainsi qu’avec les réparations, les transformations et
 les autres travaux effectués sur des bateaux.
 
 4 Le titulaire du document d’admission doit tenir suffisamment compte des dangers
+
 accrus liés aux courses d’essai et de transfert.
 
 Chapitre XV: Equipage
@@ -2444,22 +2580,24 @@ Equipage
 
 surer la sécurité des personnes se trouvant à bord, de la navigation en général et des
 autres usagers de la voie navigable.
-2 L’autorité compétente fixe l’effectif minimum de l’équipage des bâtiments à passagers et à marchandises en tenant compte de la grandeur, de la construction, de
+2 L’autorité compétente fixe l’effectif minimum de l’équipage des bâtiments à pas-
+
+sagers et à marchandises en tenant compte de la grandeur, de la construction, de
 l’équipement, de l’utilisation et de la zone de navigation du bâtiment. Lorsque l’équipage est composé de plus d’une personne, l’un de ses membres doit être capable
 de remplacer temporairement le conducteur. De plus, un membre de l’équipage doit
 avoir été formé pour le service et l’entretien de la machinerie.
 
-72
+80
+
+38
 
 Introduit par le ch. I de la D de la Commission internationale de la navigation du
 23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis
 le 1er janv. 1996 (RO 1996 976 984).
 
-37
+Navigation sur le lac de Constance
 
 747.223.1
-
-Navigation dans les eaux limitrophes
 
 Quatrième partie: Dispositions finales
 Art. 16.01
@@ -2479,18 +2617,17 @@ Exceptions
 
 1 L’autorité compétente peut, dans des cas particuliers, autoriser des dérogations aux
 
-prescriptions des articles 3.06, 5.02, 1er, 2e, 4e et 5e alinéas, 6.02, 6.11, 6.15, 8.01
-(limitation aux petits fûts métalliques et à la classe 1 de mise en danger des eaux),
-9.01, 10.03, 10.08, 11.02, 11.04, 1er alinéa, 12.03, 1er alinéa, lettre a, 12.04, 13.03,
-dernière partie de la phrase, 13.05, 13.06, 13.10, 13.11, 13.11a, 13.11b, 13.8, 13.9 et
-14.08 s’il n’en résulte pas une atteinte à la sécurité et à la fluidité de la navigation et
-s’il n’y a pas lieu de craindre des dangers ou des désavantages qui pourraient être
-dus à la navigation.73
+prescriptions des art. 3.06, 5.02 al. 1, 2, 4 et 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08,
+11.02, 11.04 al. 1, 12.03 al. 1 let a, 12.04, 13.03 dernière partie de la phrase, 13.05,
+13.06, 13.10, 13.11, 13.11a, 13.11b, 13.18, 13.19 et 14.08 s’il n’en résulte pas une
+atteinte à la sécurité et à la fluidité de la navigation et s’il n’y a pas lieu de craindre
+des dangers ou des désavantages qui pourraient être dus à la navigation.81
 2 Lorsque des manifestations selon l’article 11.05, ainsi que des essais et contrôles de
+
 nouveautés techniques dans le domaine de la navigation sont autorisés, l’autorité
 compétente peut, sous les conditions prévues au 1er alinéa, autoriser d’autres exceptions à des prescriptions de la présente ordonnance.
 3 L’autorité compétente peut autoriser des dérogations aux prescriptions de
-l’art. 13.17, sous les conditions prévues à l’al. 1, pour les bâtiments à moteur horsbord, pour les bâtiments autorisés à transporter 12 passagers au plus et pour les bateaux à passagers dotés de nouvelles technologies de propulsion.74
+l’art. 13.17, sous les conditions prévues à l’al. 1, pour les bâtiments à moteur horsbord, pour les bâtiments autorisés à transporter 12 passagers au plus et pour les bateaux à passagers dotés de nouvelles technologies de propulsion.82
 4 L’autorité compétente peut autoriser des exceptions à l’article 13.20 lorsque le bâ-
 
 timent présente, en raison de sa construction, une flottabilité suffisante en cas
@@ -2498,19 +2635,19 @@ d’avarie.
 5 L’autorité compétente peut autoriser l’utilisation, dans certaines zones situées près
 
 de la rive, de bâtiments de plaisance qui, telles les planches à voile, ne répondent pas
-aux prescriptions du chapitre XIII.75
+aux prescriptions du chapitre XIII.83
+6 Si les conditions mentionnées à l’al. 1 sont réalisées, l’autorité compétente peut
 
-73
+autoriser des exceptions à l’interdiction de l’art. 8.01 al. 1. Avant de le faire, elle doit
+81
 
-74
+82
 
-75
+83
 
-38
-
-Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du
-23 juin 1995, approuvée par le Conseil fédéral le 29 nov. 1995 et en vigueur depuis le
-1er janv. 1996 (RO 1996 976 984).
+Nouvelle teneur selon la D de la Commission internationale de la navigation
+du 23 oct. 2003, approuvée par le CF le 24 mars 2004 et en vigueur depuis le 1er mai 2004
+(RO 2004 2081 2079).
 Nouvelle teneur selon la D de la Commission internationale de la navigation du
 27 juin 2001, approuvée par le CF le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002
 (RO 2002 284 283).
@@ -2518,33 +2655,40 @@ Nouvelle teneur selon le ch. I de la D de la Commission internationale de la nav
 29 avril 1988, approuvée par le Conseil fédéral le 21 déc. 1988 et en vigueur depuis le
 1er fév. 1989 (RO 1989 207 211).
 
-Navigation sur le lac de Constance
-
-Art. 16.03
+39
 
 747.223.1
+
+Navigation dans les eaux limitrophes
+
+en informer les autres Etats riverains du lac de Constance et fixer, en accord avec les
+autorités compétentes des autres Etats riverains du lac de Constance, les mêmes
+conditions pour le transport des substances ou des marchandises, ceci même si le
+transport n’a lieu que dans un seul Etat riverain.84
+Art. 16.03
 
 Dispositions transitoires
 
 1 Les permis de conduire délivrés avant l’entrée en vigueur de la présente ordon-
 
 nance restent valables.
-2 Pour les bâtiments qui, avant l’entrée en vigueur de la présente ordonnance, pouvaient être pilotés sans permis de conduire, l’obligation du permis selon l’article
+2 Pour les bâtiments qui, avant l’entrée en vigueur de la présente ordonnance, pou-
+
+vaient être pilotés sans permis de conduire, l’obligation du permis selon l’article
 12.01 n’existe qu’après deux ans.
-3 Les documents d’admission délivrés avant l’entrée en vigueur de la présente or-
+3 Les documents d’admission délivrés avant l’entrée en vigueur de la présente ordonnance restent valables. Le document d’admission des bâtiments de plaisance
+motorisés perd sa validité, sans préjudice des prescriptions des chapitres XIII et XIV,
+six ans après l’entrée en vigueur de la présente ordonnance.
+4 Les bâtiments dont les documents d’admission ont été délivrés avant l’entrée en
 
-donnance restent valables. Le document d’admission des bâtiments de plaisance
-motorisés perd sa validité, sans préjudice des prescriptions des chapitres XIII et
-XIV, six ans après l’entrée en vigueur de la présente ordonnance.
-4 Les bâtiments dont les documents d’admission ont été délivrés avant l’entrée en vi-
-
-gueur de la présente ordonnance doivent être inspectés dans un délai de trois ans à
+vigueur de la présente ordonnance doivent être inspectés dans un délai de trois ans à
 partir de cette entrée en vigueur, à moins qu’un délai plus court n’ait été imparti.
 5 Les bâtiments qui, avant l’entrée en vigueur de la présente ordonnance, pouvaient
+
 être mis en service sans autorisation et qui, désormais, auront besoin d’une telle autorisation doivent être inspectés et admis dans les deux ans à partir de l’entrée en vigueur de la présente ordonnance.
 6 La signalisation actuelle de la voie navigable doit être remplacée, dans les trois ans
-à partir de l’entrée en vigueur de la présente ordonnance, par la signalisation prescrite à l’annexe B; jusqu’alors, les anciens signaux conservent leur signification.
 
+à partir de l’entrée en vigueur de la présente ordonnance, par la signalisation prescrite à l’annexe B; jusqu’alors, les anciens signaux conservent leur signification.
 Art. 16.04
 
 Entrée en vigueur
@@ -2552,6 +2696,10 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er avril 1976.
 2 En dérogation au 1er alinéa, entrent en vigueur, pour les bâtiments qui, le 31 mars
 1976, étaient admis ou étaient dispensés de l’obligation d’admission:
+
+84
+
+40
 
 a.
 
@@ -2569,35 +2717,34 @@ d.
 
 L’article 13.11 , deuxième phrase, le 1er avril 1981.
 
-Disposition finale de la modification du 4 juin 199176
-La présente modification s’applique aux véhicules munis de moteurs de bateaux qui,
-pour la première fois, sont admis après le 1er janvier 1993 en vertu de l’ordonnance
-concernant la navigation sur le lac de Constance.
-
-76
-
-RO 1992 83
-
-39
-
-747.223.1
-
-Navigation dans les eaux limitrophes
-
-Disposition finale de la modification du 23 juin 199577
-L’exigence concernant la poussée hydrostatique des engins de sauvetage, qui figure à
-l’article 13.20, 3e et 6e alinéas, ne s’applique qu’aux engins de sauvetage et aux véhicules qui sont immatriculés pour la première fois après l’entrée en vigueur de la
-présente modification.
-
-77
-
-40
-
-RO 1996 976
+Introduite par la D de la Commission internationale de la navigation sur le lac de Constance du 23 oct. 2003, approuvée par le CF le 24 mars 2004 et en vigueur depuis le 1er mai
+2004 (RO 2004 2081 2079).
 
 Navigation sur le lac de Constance
 
 747.223.1
+
+Disposition finale de la modification du 4 juin 199185
+La présente modification s’applique aux véhicules munis de moteurs de bateaux qui,
+pour la première fois, sont admis après le 1er janvier 1993 en vertu de l’ordonnance
+concernant la navigation sur le lac de Constance.
+
+Disposition finale de la modification du 23 juin 199586
+L’exigence concernant la poussée hydrostatique des engins de sauvetage, qui figure à
+l’article 13.20, 3e et 6e alinéas, ne s’applique qu’aux engins de sauvetage et aux véhicules qui sont immatriculés pour la première fois après l’entrée en vigueur de la
+présente modification.
+
+85
+86
+
+RO 1992 83
+RO 1996 976
+
+41
+
+747.223.1
+
+Navigation dans les eaux limitrophes
 
 Annexe A
 
@@ -2713,37 +2860,35 @@ deux sons brefs trois
 fois par minute ou volée
 de cloches continue
 
+42
+
 «Signal de brume des portes, débarcadères et installations d’avertissement
 de brouillard»
 
 4.03
 
-41
+Navigation sur le lac de Constance
 
 747.223.1
+Annexe B87
 
-Navigation dans les eaux limitrophes
-
-Annexe B78
-
-Signalisation de la voie navigable79
+Signalisation de la voie navigable88
 Généralités
 
-78
+87
 
-79
-
-42
+88
 
 1.
 
-A l’exception des bouées jaunes selon lettre G, les signaux doivent être
-constitués de manière à présenter la forme prévue à l’annexe. Leurs dimensions doivent être telles que la longueur du côté le plus petit, respectivement
-leur diamètre soit de 0,80 m au moins.
+A l’exception des bouées jaunes selon lettre G, les signaux doivent être constitués de manière à présenter la forme prévue à l’annexe. Leurs dimensions
+doivent être telles que la longueur du côté le plus petit, respectivement leur
+diamètre soit de 0,80 m au moins.
 
 2.
 
-Lorsque le revers d’un signal ne porte pas d’indication, il est peint en couleur blanche.
+Lorsque le revers d’un signal ne porte pas d’indication, il est peint en couleur
+blanche.
 
 3.
 
@@ -2756,7 +2901,7 @@ du 27 juin 2001, approuvée par le Conseil fédéral le 21 nov. 2001 et en vigue
 1er janv. 2002 (RO 2002 284 283).
 Pour la légende des couleurs, voir à la fin de l’annexe.
 
-Navigation sur le lac de Constance
+43
 
 747.223.1
 
@@ -2772,7 +2917,11 @@ c. Interdiction du ski nautique
 
 d. Interdiction des planches à voile
 
-43
+44
+
+Navigation dans les eaux limitrophes
+
+Navigation sur le lac de Constance
 
 747.223.1
 
@@ -2786,11 +2935,7 @@ A.5 Interdiction d’ancrer
 
 A.6 Interdiction de s’amarrer
 
-44
-
-Navigation dans les eaux limitrophes
-
-Navigation sur le lac de Constance
+45
 
 747.223.1
 
@@ -2802,13 +2947,15 @@ des effets de succion
 A.9 Interdiction de naviguer en dehors des
 limites indiquées
 
-B. Signaux d’obligation
-45
-
-747.223.1
+46
 
 Navigation dans les eaux limitrophes
 
+Navigation sur le lac de Constance
+
+747.223.1
+
+B. Signaux d’obligation
 B.1 Obligation de prendre la direction indiquée
 par la flèche
 
@@ -2821,14 +2968,13 @@ B.4 Obligation de siffler
 
 B.5 Obligation d’observer une vigilance particulière
 
-C. Signaux de restriction
-
-46
-
-Navigation sur le lac de Constance
+47
 
 747.223.1
 
+Navigation dans les eaux limitrophes
+
+C. Signaux de restriction
 C.1 La hauteur de la passe est limitée
 
 C.2 La largeur de la passe est limitée
@@ -2837,12 +2983,13 @@ C.3 Le chenal est limité; le nombre porté sur le
 signal indique, en mètres, la distance à laquelle
 les bâtiments doivent se tenir de la rive
 
-D. Signaux de recommandation
+48
 
-47
+Navigation sur le lac de Constance
 
 747.223.1
 
+D. Signaux de recommandation
 D.1 Passe recommandée des ponts
 a. Dans les deux sens
 b. Dans le seul sens indiqué
@@ -2850,16 +2997,11 @@ b. Dans le seul sens indiqué
 D.2 Recommandation de se tenir dans
 l’espace indiqué en «vert»
 
-E. Signaux d’indication
-
-48
-
-Navigation dans les eaux limitrophes
-
-Navigation sur le lac de Constance
+49
 
 747.223.1
 
+E. Signaux d’indication
 E.1 Autorisation de stationner
 
 E.2 Autorisation d’ancrer
@@ -2870,6 +3012,14 @@ E.4 Autorisation de pratiquer le ski nautique
 
 E.5 Autorisation des planches à voile
 
+50
+
+Navigation dans les eaux limitrophes
+
+Navigation sur le lac de Constance
+
+747.223.1
+
 E.6 Signalisation du tirant d’eau minimum
 Lorsque le niveau de l’eau correspond à la cote
 de 2,5 m à l’échelle de Constance, le tirant d’eau minimum est de 2 m, côté large, du lieu signalé.
@@ -2877,28 +3027,22 @@ Le chiffre porté par le signal correspond
 à la numérotation systématique de la carte
 pour la navigation sur le lac de Constance
 des administrations de navigation réunies.
-49
+E.7 Signalisation des hauts-fonds et des obstacles
+
+E.8 Les obstacles à la navigation et les barrages peuvent être munis d’un feu à éclats
+ou d’un feu scintillant de couleur blanche.
+
+51
 
 747.223.1
 
 Navigation dans les eaux limitrophes
-
-E.7 Signalisation des hauts-fonds et des obstacles
-
-E.8 Les obstacles à la navigation et les barrages peuvent être munis d’un feu à
-éclats ou d’un feu scintillant de couleur blanche.
 
 F. Panneaux, cartouches et inscriptions additionnels
 Les signaux principaux peuvent être complétés par des panneaux, cartouches ou inscriptions additionnels, notamment de la façon suivante:
 1. Cartouches indiquant la distance à laquelle intervient la prescription ou la particularité indiquée par le signal principal. Les cartouches sont placés au-dessus du
 signal principal.
 Exemple:
-50
-
-Navigation sur le lac de Constance
-
-747.223.1
-
 Obligation de ne pas dépasser 12 km/h à 1000 m
 
 2. Flèches indiquant la direction du secteur auquel s’applique le signal principal.
@@ -2909,26 +3053,26 @@ Autorisation de stationner
 Exemple:
 Arrêt pour la douane
 
-G. Bouées jaunes; signalisation des limites de plans d’eaux auxquels
-des dispositions particulières sont applicables
+52
 
-51
+Navigation sur le lac de Constance
 
 747.223.1
 
-52
+G. Bouées jaunes; signalisation des limites de plans d’eaux auxquels
+des dispositions particulières sont applicables
+
+53
+
+747.223.1
+
+54
 
 Navigation dans les eaux limitrophes
 
 Navigation sur le lac de Constance
 
 747.223.1
-
-53
-
-747.223.1
-
-Navigation dans les eaux limitrophes
 
 H. Avis de gros vent et de tempête
 H.1
@@ -2942,8 +3086,7 @@ H.2
 
 Avis de tempête
 Feu orange clignotant d’environ 90 apparitions de lumière par minute provenant de la lampe d’avis de tempête.
-Les avis de tempête annoncent des rafales de vent de 34 nœuds et plus (à
-partir de 8 Beaufort).
+Les avis de tempête annoncent des rafales de vent de 34 nœuds et plus (à partir de 8 Beaufort).
 
 Légende des couleurs
 
@@ -2961,32 +3104,25 @@ Légende des couleurs
 
 = vert
 
-54
-
-Navigation suer le lac de Constance
-
-747.223.1
-
-Annexe C80
-
-Prescriptions concernant les gaz d’échappement
-des moteurs de bateaux
-
-80
-
-Introduite par le ch. I de la D de la Commission internationale de la navigation du
-4 juin 1991, approuvée par le CF le 9 déc. 1991 (RO 1992 83 82) . Mise à jour selon le
-ch. I des D de la Commission internationale de la navigation du 23 juin 1995, approuvée
-par le CF le 29 nov. 1995 (RO 1996 976 984) et du 27 juin 2001, approuvée par le
-Conseil fédéral le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
-N’étant pas publiées au RO, cette annexe et ses modifications ne figurent pas dans le
-présent recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL, Diffusion
-publications 3003 Berne.
-
 55
 
 747.223.1
 
-56
-
 Navigation dans les eaux limitrophes
+
+Annexe C89
+
+Prescriptions concernant les gaz d’échappement
+des moteurs de bateaux
+
+89
+
+Introduite par le ch. I de la D de la Commission internationale de la navigation du
+4 juin 1991, approuvée par le CF le 9 déc. 1991 (RO 1992 83 82) . Mise à jour selon le ch.
+I des D de la Commission internationale de la navigation du 23 juin 1995, approuvée par
+le CF le 29 nov. 1995 (RO 1996 976 984) et du 27 juin 2001, approuvée par le Conseil
+fédéral le 21 nov. 2001 et en vigueur depuis le 1er janv. 2002 (RO 2002 284 283). N’étant
+pas publiées au RO, cette annexe et ses modifications ne figurent pas dans le présent recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL, Diffusion publications 3003
+Berne.
+
+56
