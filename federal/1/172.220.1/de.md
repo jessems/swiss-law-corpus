@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Bundespersonalgesetz vom 24. März 2000 (BPG)"
 short: "BPG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalgesetz
 172.220.1
 
 (BPG)
-vom 24. März 2000 (Stand am 27. März 2001)
+vom 24. März 2000 (Stand am 28. Dezember 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -131,18 +131,14 @@ das Bundesgericht.
 
 2 Die eidgenössischen Schieds- und Rekurskommissionen, die Departemente, die
 
-Bundeskanzlei, die Gruppen und Ämter sowie die dezentralisierten Verwaltungseinheiten gelten als Arbeitgeber, soweit ihnen der Bundesrat die entsprechenden
-Befugnisse überträgt.
+Bundeskanzlei, die Gruppen und Ämter sowie die dezentralisierten Verwaltungseinheiten gelten als Arbeitgeber, soweit ihnen der Bundesrat die entsprechenden Befugnisse überträgt.
 Art. 4
 
 Personalpolitik
 
-1 Die
+1 Die Ausführungsbestimmungen (Art. 37 und 38), die Arbeitsverträge (Art. 8) so-
 
-Ausführungsbestimmungen (Art. 37 und 38), die Arbeitsverträge (Art. 8)
-sowie die Massnahmen und Entscheide sind so auszugestalten, dass sie zur Konkurrenzfähigkeit des Bundes auf dem Arbeitsmarkt und zur Erreichung der in den
-Absätzen 2 und 3 genannten Ziele beitragen.
-
+wie die Massnahmen und Entscheide sind so auszugestalten, dass sie zur Konkurrenzfähigkeit des Bundes auf dem Arbeitsmarkt und zur Erreichung der in den Absätzen 2 und 3 genannten Ziele beitragen.
 2 Die Arbeitgeber setzen ihr Personal auf zweckmässige, wirtschaftliche und sozial
 
 verantwortbare Weise ein; sie treffen geeignete Massnahmen:
@@ -370,7 +366,8 @@ Art. 11
 
 Auflösung befristeter Arbeitsverhältnisse
 
-Die Vertragsparteien können das befristete Arbeitsverhältnis in den Fällen nach Artikel 12 Absatz 7 fristlos kündigen.
+Die Vertragsparteien können das befristete Arbeitsverhältnis in den Fällen nach
+Artikel 12 Absatz 7 fristlos kündigen.
 Art. 12
 
 Auflösung unbefristeter Arbeitsverhältnisse
@@ -547,8 +544,8 @@ Teuerungsausgleich
 
 1 Der Arbeitgeber richtet den Angestellten auf den Lohn oder einzelne Lohnanteile
 
-sowie auf weitere Leistungen einen angemessenen Teuerungsausgleich aus. Er
-berücksichtigt dabei seine wirtschaftliche und finanzielle Lage sowie die Verhältnisse auf dem Arbeitsmarkt.
+sowie auf weitere Leistungen einen angemessenen Teuerungsausgleich aus. Er berücksichtigt dabei seine wirtschaftliche und finanzielle Lage sowie die Verhältnisse
+auf dem Arbeitsmarkt.
 2 Die Ausführungsbestimmungen regeln die Grundsätze.
 3 Wo das Arbeitsverhältnis durch Gesamtarbeitsvertrag (Art. 38) geregelt ist, enthält
 dieser Bestimmungen über den Teuerungsausgleich. Können sich die Vertragsparteien nicht über dessen Umfang einigen, so legt ihn das Schiedsgericht (Art. 38
@@ -581,8 +578,7 @@ Weitere Leistungen des Arbeitgebers
 1 Die
 
 Ausführungsbestimmungen regeln die Ausrüstung des Personals mit den
-Geräten, den Dienstkleidern und dem Material, die zur Erfüllung der Aufgaben
-erforderlich ist.
+Geräten, den Dienstkleidern und dem Material, die zur Erfüllung der Aufgaben erforderlich ist.
 
 2 Sie regeln ferner den Ersatz der Auslagen und die Vergütung für Inkonvenienzen.
 
@@ -737,18 +733,16 @@ sicherstellen.
 2 Bei Fahrlässigkeit können sie als Massnahmen die Verwarnung, den Verweis oder
 
 die Änderung des Aufgabenkreises vorsehen.
-3 Bei
+3 Bei Vorsatz oder Grobfahrlässigkeit können sie zudem die Lohnkürzung, die Bus-
 
-Vorsatz oder Grobfahrlässigkeit können sie zudem die Lohnkürzung, die
-Busse sowie die Änderung der Arbeitszeit und des Arbeitsortes vorsehen.
+se sowie die Änderung der Arbeitszeit und des Arbeitsortes vorsehen.
 Art. 26
 
 Vorsorgliche Massnahmen
 
-1 Der
+1 Der Arbeitgeber trifft die notwendigen vorsorglichen Massnahmen, wenn der ge-
 
-Arbeitgeber trifft die notwendigen vorsorglichen Massnahmen, wenn der
-geordnete Vollzug der Aufgaben gefährdet ist.
+ordnete Vollzug der Aufgaben gefährdet ist.
 2 Ist der Vollzug von Aufgaben durch Gründe gefährdet, die in der angestellten Per-
 
 son liegen, so kann der Arbeitgeber insbesondere das Arbeitsverhältnis mit dieser
@@ -825,8 +819,7 @@ der Geheimhaltung hat; oder
 
 b.
 
-diese den Arbeitgeber in der Durchführung seiner Aufgaben wesentlich
-beeinträchtigen würde; oder
+diese den Arbeitgeber in der Durchführung seiner Aufgaben wesentlich beeinträchtigen würde; oder
 
 c.
 
@@ -887,8 +880,7 @@ Arbeitsverhältnis durch Gesamtarbeitsvertrag (Art. 38) geregelt ist, legen die 
 einigen, so legt das Schiedsgericht (Art. 38 Abs. 3) den Sozialplan fest.
 5 Die Ausführungsbestimmungen können weitere Massnahmen und Leistungen zur
 
-sozialen Sicherung des Personals vorsehen, insbesondere die Unterstützung bei
-beruflicher Umorientierung oder Leistungen bei vorzeitiger Pensionierung.
+sozialen Sicherung des Personals vorsehen, insbesondere die Unterstützung bei beruflicher Umorientierung oder Leistungen bei vorzeitiger Pensionierung.
 Art. 32
 
 Weitere Massnahmen und Leistungen
@@ -994,11 +986,10 @@ Art. 36
 Personalrekurskommission und besondere richterliche
 Beschwerdeinstanzen
 
-1 Die
+1 Die Beschwerdeentscheide der internen Beschwerdeinstanz nach Artikel 35 Ab-
 
-Beschwerdeentscheide der internen Beschwerdeinstanz nach Artikel 35
-Absatz 1 sowie die Verfügungen der Organe nach Artikel 35 Absatz 2 können bei
-der eidgenössischen Personalrekurskommission angefochten werden.
+satz 1 sowie die Verfügungen der Organe nach Artikel 35 Absatz 2 können bei der
+eidgenössischen Personalrekurskommission angefochten werden.
 2 Beschwerden
 
 gegen Verfügungen, die ein Arbeitsverhältnis bei der eidgenössischen Personalrekurskommission oder beim Eidgenössischen Versicherungsgericht betreffen, werden vom Bundesgericht beurteilt. Beschwerden gegen Verfü17
@@ -1014,12 +1005,7 @@ Bundespersonal
 gungen, die ein Arbeitsverhältnis beim Bundesgericht betreffen, werden vom Eidgenössischen Versicherungsgericht beurteilt.
 3 Streitigkeiten
 
-über leistungsabhängige Lohnanteile unterliegen
-Beschwerde an die eidgenössische Personalrekurskommission.
-
-nicht
-
-der
+über leistungsabhängige Lohnanteile unterliegen nicht der Beschwerde an die eidgenössische Personalrekurskommission.
 
 7. Abschnitt: Ausführungsbestimmungen
 Art. 37
@@ -1028,8 +1014,7 @@ Ausführungsbestimmungen
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen. Er beachtet dabei, dass sie
 
-die Arbeitgeber in der zur Aufgabenerfüllung notwendigen Autonomie nicht
-einschränken.
+die Arbeitgeber in der zur Aufgabenerfüllung notwendigen Autonomie nicht einschränken.
 2 Die Ausführungsbestimmungen nach Absatz 1 gelten auch für das Personal der
 
 Parlamentsdienste und des Bundesgerichts, soweit die Bundesversammlung oder das
@@ -1127,8 +1112,8 @@ Art. 100 Abs. 1 Bst. e
 ...
 Art. 104 Bst. c Ziff. 2
 Aufgehoben
-4. Das Bundesgesetz vom 4. Oktober 197422 über Massnahmen zur
-Verbesserung des Bundeshaushaltes wird wie folgt geändert:
+4. Das Bundesgesetz vom 4. Oktober 197422 über Massnahmen zur Verbesserung
+des Bundeshaushaltes wird wie folgt geändert:
 Ingress
 ...
 Art. 2 und 2a
@@ -1142,6 +1127,16 @@ Art. 41
 
 rungsbestimmungen nach Artikel 37 oder des GAV nach Artikel 38 richtet sich das
 Arbeitsverhältnis:
+
+21
+22
+23
+
+24
+25
+
+16
+
 a.
 
 bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195923;
@@ -1155,38 +1150,30 @@ c.
 
 bei der Schweizerischen Post nach der Angestelltenordnung Post25.
 
-2 Der Bundesrat kann weitere Ausführungserlasse, die sich auf das Beamtengesetz
-
-vom 30. Juni 192726 stützten, zeitlich begrenzt für anwendbar erklären.
-
-21
-22
-23
-24
-25
-26
-
-16
-
 SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 611.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 172.221.104
+[AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
+1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
+1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
+1992 6, 1993 820 Anhang Ziff. 2 1565 Art. 13 Abs. 3 2819 2936, 1994 6 279 366,
+1995 9 3867 Anhang Ziff. 10 5099, 1997 237 305 804, 1998 732, 2000 457 Anhang
+2958. AS 2001 2197 Anhang Ziff. I 4]
 SR 742.389.21
 SR 781.611/.637
-SR 172.221.10
 
 172.220.1
 
 Gesetz
 
-3 Wurde zu einer Streitigkeit über Ansprüche aus dem Arbeitsverhältnis vor dem
+2 Der Bundesrat kann weitere Ausführungserlasse, die sich auf das Beamtengesetz
+vom 30. Juni 192726 stützten, zeitlich begrenzt für anwendbar erklären.
+3 Wurde zu einer Streitigkeit über Ansprüche aus dem Arbeitsverhältnis vor dem In-
 
-Inkrafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Beschwerdeverfahren nach dem alten Recht.
-4 Arbeitsverhältnisse, die vor Inkrafttreten dieses Gesetzes gemäss dem Beamtenge-
+krafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Beschwerdeverfahren nach dem alten Recht.
+4 Arbeitsverhältnisse, die vor Inkrafttreten dieses Gesetzes gemäss dem Beamten-
 
-setz vom 30. Juni 1927 bestehen, gelten automatisch nach dem neuen Recht, es sei
-denn, sie seien durch ordentliche Kündigung oder Nichtwiederwahl gemäss altem
-Recht aufgelöst worden.
+gesetz vom 30. Juni 1927 bestehen, gelten automatisch nach dem neuen Recht, es
+sei denn, sie seien durch ordentliche Kündigung oder Nichtwiederwahl gemäss altem Recht aufgelöst worden.
 Art. 42
 
 Inkrafttreten
@@ -1196,11 +1183,22 @@ Inkrafttreten
 
 Personalkategorien gestaffelt in Kraft setzen.
 
-Datum des Inkrafttretens für die SBB: 1. Januar 200127
+Datum des Inkrafttretens:
+für die SBB: 1. Januar 200127
+für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, die eidgenössischen
+Rekurs- und Schiedskommissionen, das Bundesgericht und die Parlamentsdienste28 sowie die
+Post29:
+1. Januar 2002
 
+26
 27
+28
+29
 
-BRB vom 20. Dez. 2000 (AS 2001 911).
+SR 172.221.10
+Art. 1 Abs. 1 der V vom 20. Dez. 2000 (SR 172.220.112)
+Art. 1 Abs. 1 der V vom 3. Juli 2001 (SR 172.220.111.2)
+Art. 1 Abs. 1 der V vom 21. Nov. 2001 (SR 172.220.116)
 
 17
 
