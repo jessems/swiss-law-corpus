@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/773_811_831"
 title: "Legge federale del 23 marzo 1962 concernente la procedura dell'Assemblea federale e la forma, la pubblicazione, l'entrata in vigore dei suoi atti (Legge sui rapporti fra i Consigli)"
 short: "LRC"
 lang: "it"
-version: "2000-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/773_811_831/20000601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-773_811_831-20000601-it-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/773_811_831/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-773_811_831-20010201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ dei suoi atti
 171.11
 
 (Legge sui rapporti fra i Consigli)
-del 23 marzo 1962 (Stato 29 agosto 2000)
+del 23 marzo 1962 (Stato 23 gennaio 2001)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 641bis, 85 numero 1, 10 e 11, 93 capoverso 1, e 122 della
@@ -45,11 +45,12 @@ garanzie politiche e di polizia in favore della Confederazione.
 
 RU 1962 831, 1966 1753
 1
-[CS 1 3]. Queste disposizioni corrispondono ora agli art. 123, 160, 167, 169 cpv. 1, 173
-cpv. 2 e 192 cpv. 2 della Cost. federale del 18 apr. 1999 (RS 101).
+[CS 1 3]. A queste disposizioni corrispondono ora gli art. 123, 160, 167, 169 cpv. 1,
+173 cpv. 2 e 192 della Cost. federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
-273 277; FF 1999 4178 4961).
+Nuovo testo giusta il n. I 1 della LF del 23 giu. 2000 concernente le liberalità e le
+onorificenze di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114 117; FF 1999
+6784).
 3
 Nuovo testo giusta il n. I della LF del 14 mar. 1974, in vigore dal 20 giu. 1974 (RU 1974
 1051; FF 1973 II 695 778).
@@ -92,6 +93,15 @@ Ib.11 Indicazione delle relazioni d’interesse
 Art. 3bis 12
 1 All’entrata nel Consiglio, ogni membro informa per scritto l’Ufficio:
 
+8
+9
+10
+
+11
+12
+
+2
+
 a.
 
 della sua attività professionale;
@@ -106,19 +116,7 @@ delle sue funzioni permanenti di direzione e consulenza per importanti gruppi d�
 
 d.
 
-della sua partecipazione a commissioni o ad altri organi della Confederazione.
-
-2 Le modificazioni devono essere indicate all’inizio di ogni anno civile.
-3 È fatto salvo il segreto professionale.
-
-8
-9
-10
-
-11
-12
-
-2
+della sua partecipazione a commissioni o ad altri organi della Confederazione;
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1º feb. 1992 (RU 1992
 2344; FF 1991 III 493 640).
@@ -135,30 +133,34 @@ Legge sui rapporti fra i Consigli
 
 171.11
 
-Art. 3ter 13
+e.13 delle funzioni ufficiali che esercita per uno Stato estero come pure dei titoli e
+delle insegne cavalleresche che ha accettato da autorità estere.
+2 Le modificazioni devono essere indicate all’inizio di ogni anno civile.
+3 È fatto salvo il segreto professionale.
+
+Art. 3ter 14
 La Segreteria generale compila un registro delle indicazioni fornite dai membri dei
 due Consigli. Il registro è pubblico.
-Art. 3quater 14
+Art. 3quater 15
 1 L’Ufficio di ciascun Consiglio vigila sull’osservanza dell’obbligo di informazione.
 2 Può ingiungere a un membro di farsi iscrivere nel registro. Questa ingiunzione non
 
 è impugnabile.
-Art. 3quinquies15
+Art. 3quinquies16
 I membri dei due Consigli che hanno un interesse personale diretto in un affare parlamentare sono tenuti ad indicarlo quando si esprimono in sede commissionale o
 consiliare.
+Art. 3sexies17
+È vietato ai membri dei Consigli esercitare una funzione ufficiale per uno Stato
+estero o accettare titoli e insegne cavalleresche da autorità estere.
 
 II. Forma degli atti legislativi
-Art. 416
+Art. 418
 1 L’Assemblea federale emana norme di diritto sotto forma di legge federale o di or-
 
 dinanza.
 2 Gli altri atti sono emanati sotto forma di decreto federale; il decreto federale non
 
 sottostante a referendum è definito decreto federale semplice.
-Art. 5 e 617
-Art. 718
-L’Assemblea federale emana norme di diritto in forma di ordinanza nella misura in
-cui vi sia autorizzata dalla Costituzione o dalla legge.
 
 13
 14
@@ -167,15 +169,16 @@ cui vi sia autorizzata dalla Costituzione o dalla legge.
 17
 18
 
+Introdotta dal n. I 1 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze
+di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114 117; FF 1999 6784).
 Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984 768
 776; FF 1982 I 1041 II 333).
 Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984 768
 776; FF 1982 I 1041 II 333).
 Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984 768
 776; FF 1982 I 1041 II 333).
-Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
-273 277; FF 1999 4178 4961).
-Abrogati dal n. I della LF dell'8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
+Introdotto dal n. I 1 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze
+di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114 117; FF 1999 6784).
 Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
 273 277; FF 1999 4178 4961).
 
@@ -185,9 +188,13 @@ Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 200
 
 Assemblea federale
 
-Art. 819
-Art. 8bis 20
-1 Le disposizioni esecutive concernenti l’attività dell’Assemblea federale, segnatamente circa gli affari amministrativi e la collaborazione a organizzazioni internazionali, sono emanate in forma di ordinanze dell’Assemblea federale.21
+Art. 5 e 619
+Art. 720
+L’Assemblea federale emana norme di diritto in forma di ordinanza nella misura in
+cui vi sia autorizzata dalla Costituzione o dalla legge.
+Art. 821
+Art. 8bis 22
+1 Le disposizioni esecutive concernenti l’attività dell’Assemblea federale, segnatamente circa gli affari amministrativi e la collaborazione a organizzazioni internazionali, sono emanate in forma di ordinanze dell’Assemblea federale.23
 2 Ciascun Consiglio si dà il proprio regolamento e approva quelli delle sue commis-
 
 sioni.
@@ -195,36 +202,31 @@ sioni.
 
 dei suoi organi (Ufficio, Commissione delle grazie).
 
-IIbis. Organizzazione22
-1. Conferenza di coordinamento23
-Art. 8ter 24
+IIbis. Organizzazione24
+1. Conferenza di coordinamento25
+Art. 8ter 26
 1 L’Ufficio del Consiglio nazionale e l’Ufficio del Consiglio degli Stati compongono
 la Conferenza di coordinamento.
 2 La Conferenza di coordinamento classifica gli oggetti secondo la loro urgenza e
 
 delibera sulla pianificazione degli oggetti della legislatura, nonché su quella annuale
 delle attività dell’Assemblea federale. Essa coordina le attività dei due Consigli durante le sessioni.
-3 La Conferenza di coordinamento regola le questioni inerenti ai rapporti fra i due
 
-Consigli e fra l’Assemblea federale e il Consiglio federale. Si occupa anche delle
-relazioni dell’Assemblea federale con i parlamenti esteri e le organizzazioni internazionali.
-4 La Conferenza di coordinamento nomina al suo interno, per la durata di una legi-
-
-slatura, tre membri del Consiglio nazionale e tre membri del Consiglio degli Stati
-chiamati a far parte della Delegazione amministrativa. Questa si costituisce autonomamente. Esercita la direzione suprema degli affari amministrativi dell’Assemblea
-federale.25
 19
 20
 21
 22
 23
 24
-
 25
+26
 
 4
 
-Abrogato dal n. I della LF dell’8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
+Abrogati dal n. I della LF dell’8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
+Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
+273 277; FF 1999 4178 4961).
+Abrogato dal n. I della LF dell'8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
 Introdotto dal n. I della LF del 14 mar. 1974, in vigore dal 20 giu. 1974 (RU 1974 1051;
 FF 1973 II 695 778).
 Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
@@ -236,16 +238,23 @@ Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1
 Introdotto dal n. I della LF del 23 mar. 1984 (RU 1984 768; FF 1982 I 1041 II 333).
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992
 2344; FF 1991 III 493 640).
-Nuovo testo del per. giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000
-(RU 2000 273 277; FF 1999 4178 4961).
 
 Legge sui rapporti fra i Consigli
 
 171.11
 
+3 La Conferenza di coordinamento regola le questioni inerenti ai rapporti fra i due
+
+Consigli e fra l’Assemblea federale e il Consiglio federale. Si occupa anche delle
+relazioni dell’Assemblea federale con i parlamenti esteri e le organizzazioni internazionali.
+4 La Conferenza di coordinamento nomina al suo interno, per la durata di una legi-
+
+slatura, tre membri del Consiglio nazionale e tre membri del Consiglio degli Stati
+chiamati a far parte della Delegazione amministrativa. Questa si costituisce autonomamente. Esercita la direzione suprema degli affari amministrativi dell’Assemblea
+federale.27
 4bis La Conferenza di coordinamento nomina il segretario generale dell’Assemblea
 
-federale. Tale nomina deve essere validata dall’Assemblea federale (Camere riunite).26
+federale. Tale nomina deve essere validata dall’Assemblea federale (Camere riunite).28
 5 La Conferenza di coordinamento può affidare compiti particolari a uno o più dei
 
 suoi membri.
@@ -258,8 +267,8 @@ coordinamento e il cancelliere della Confederazione a quelle della Conferenza di
 diritto di presentare proposte.
 Art. 8quater
 
-2. Commissioni27
-Art. 8quinquies 28
+2. Commissioni29
+Art. 8quinquies 30
 1 In più delle commissioni previste dalla legge, ogni Consiglio può istituire altre
 
 commissioni permanenti e non permanenti.
@@ -270,33 +279,20 @@ delle lingue ufficiali e delle diverse regioni del Paese.
 3 Le commissioni presentano al Consiglio un rapporto e proposte su i progetti e i
 
 mandati loro affidati.
-4 Le proposte respinte dalla maggioranza della commissione possono essere presen-
 
-tate come proposte di minoranza insieme alla proposta commissionale.
-5 Le
-
-commissioni possono presentare iniziative e interventi parlamentari, nonché
-rapporti su oggetti del loro campo d’attività.29
-6 Le commissioni dei due Consigli coordinano le loro attività. Possono decidere di
-tenere sedute comuni destinate a raccogliere informazioni e ad ascoltare la relazione
-di entrata in materia.30
-
-26
 27
 28
 29
 30
 
+Nuovo testo del per. giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000
+(RU 2000 273 277; FF 1999 4178 4961).
 Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000 273 277;
 FF 1999 4178 4961).
 Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984 768
 776; FF 1982 I 1041 II 333).
 Originario art. 8quater. Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen.
 1985 (RU 1984 768 776; FF 1982 I 1041 II 333).
-Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1º feb. 1992 (RU 1992
-2344; FF 1991 III 493 640).
-Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 2344;
-FF 1991 III 493 640).
 
 5
 
@@ -304,14 +300,25 @@ FF 1991 III 493 640).
 
 Assemblea federale
 
-Art. 8sexies 31
+4 Le proposte respinte dalla maggioranza della commissione possono essere presen-
+
+tate come proposte di minoranza insieme alla proposta commissionale.
+5 Le
+
+commissioni possono presentare iniziative e interventi parlamentari, nonché
+rapporti su oggetti del loro campo d’attività.31
+6 Le commissioni dei due Consigli coordinano le loro attività. Possono decidere di
+tenere sedute comuni destinate a raccogliere informazioni e ad ascoltare la relazione
+di entrata in materia.32
+
+Art. 8sexies 33
 1 Le commissioni permanenti possono dotarsi di un regolamento; questo dev’essere
 approvato dal rispettivo Consiglio.
 
-2 a 4 ...32
+2 a 4 ...34
 
-3. Gruppi e unioni33
-Art. 8septies 34
+3. Gruppi e unioni35
+Art. 8septies 36
 1 I gruppi comprendono i membri dello stesso partito che siedano nell’uno o nell’altro Consiglio. I membri di più partiti possono unirsi in un unico gruppo. Un gruppo
 può essere costituito se vi aderiscono almeno cinque membri di un Consiglio.
 2I
@@ -329,22 +336,20 @@ Promuovono il disbrigo razionale degli affari.
 
 istituire segreterie. Queste ricevono i documenti allo stesso modo dei
 membri dei Consigli. Per preparare l’attività dei gruppi, le segreterie possono avvalersi dei Servizi del Parlamento.
-Art. 8octies35
-Le unioni di membri di un Consiglio, che si costituiscono in funzione di tematiche o
-di interessi, ottengono, per quanto possibile, agevolazioni amministrative e sale di
-seduta per la loro attività se sono aperte in ogni tempo a tutti i parlamentari. Devono
-annunciare alla Segreteria generale la loro costituzione, i nomi del presidente e del
-segretario, l’elenco dei membri, come anche le date delle loro riunioni. L’elenco dei
-membri è pubblico.
 
 31
 32
 33
 34
 35
+36
 
 6
 
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1º feb. 1992 (RU 1992
+2344; FF 1991 III 493 640).
+Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 2344;
+FF 1991 III 493 640).
 Originario art. 8quinquies. Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen.
 1985 (RU 1984 768 776; FF 1982 I 1041 II 333).
 Abrogati dal n. I della LF del 4 ott. 1991 (RU 1992 2344; FF 1991 III 493 640).
@@ -352,15 +357,21 @@ Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1
 776; FF 1982 I 1041 II 333).
 Originario art. 8sexies. Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen.
 1985 (RU 1984 768 776; FF 1982 I 1041 II 333).
-Originario art. 8septies. Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen.
-1985 (RU 1984 768 776; FF 1982 I 1041 II 333).
 
 Legge sui rapporti fra i Consigli
 
 171.11
 
-4. Mansioni per l’Assemblea federale36
-Art. 8novies 37
+Art. 8octies37
+Le unioni di membri di un Consiglio, che si costituiscono in funzione di tematiche o
+di interessi, ottengono, per quanto possibile, agevolazioni amministrative e sale di
+seduta per la loro attività se sono aperte in ogni tempo a tutti i parlamentari. Devono
+annunciare alla Segreteria generale la loro costituzione, i nomi del presidente e del
+segretario, l’elenco dei membri, come anche le date delle loro riunioni. L’elenco dei
+membri è pubblico.
+
+4. Mansioni per l’Assemblea federale38
+Art. 8novies 39
 1 I servizi del Parlamento sono a disposizione dei due Consigli, dei loro organi e dei
 
 deputati. Svolgono in particolare i compiti seguenti:
@@ -368,7 +379,7 @@ a.
 
 pianificazione e organizzazione delle sessioni e delle sedute commissionali;
 
-b.38 lavori di segretariato, di traduzione e di verbalizzazione per l’Assemblea federale plenaria, per i due Consigli e per le loro commissioni.;
+b.40 lavori di segretariato, di traduzione e di verbalizzazione per l’Assemblea federale plenaria, per i due Consigli e per le loro commissioni.;
 c.
 
 raccolta, valutazione e archiviazione di documenti per i due Consigli, le
@@ -382,33 +393,23 @@ commissioni, in questioni tecniche e procedurali.
 1bis Su mandato dell’Assemblea federale o dei suoi organi, i servizi del Parlamento
 
 possono far capo a servizi dell’amministrazione federale per ulteriori mansioni necessarie allo svolgimento dell’attività parlamentare. Il ricorso a tali servizi avviene
-d’intesa con il dipartimento competente. In caso di divergenze, la Delegazione amministrativa decide, previa consultazione del Consiglio federale.39
+d’intesa con il dipartimento competente. In caso di divergenze, la Delegazione amministrativa decide, previa consultazione del Consiglio federale.41
 2 Quando operano per speciali organi dei due Consigli i servizi del Parlamento si at-
 
 tengono alle istruzioni tecniche dei medesimi.
-3 ...40
-4 I servizi del Parlamento sono diretti dal segretario generale dell’Assemblea fede-
-
-rale. Questi presiede la Direzione, cui appartengono inoltre due segretari generali
-aggiunti.
-5 e 6 41
-
-7 Salvo che un’ordinanza dell’Assemblea federale preveda altrimenti, le disposizioni
-
-esecutive che contengono norme di diritto applicabili all’Amministrazione generale
-della Confederazione si applicano anche agli affari amministrativi dell’Assemblea
-federale. Le competenze conferite al Consiglio federale o a servizi ad esso subordinati da simili disposizioni esecutive sono esercitate dalla Delegazione amministrativa
-o dal segretario generale dell’Assemblea federale.42
-36
+3 ...42
 
 37
-
 38
+
 39
+
 40
 41
 42
 
+Originario art. 8septies. Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen.
+1985 (RU 1984 768 776; FF 1982 I 1041 II 333).
 Introdotto dal n. I della LF del 23 mar. 1984 (RU 1984 768; FF 1982 I 1041 II 333).
 Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
 273 277; FF 1999 4178 4961).
@@ -420,9 +421,6 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1º feb. 1992
 Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000 273 277;
 FF 1999 4178 4961).
 Abrogato dal n. I della LF dell'8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
-Abrogati dal n. I della LF dell'8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
-Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000 273 277;
-FF 1999 4178 4961).
 
 7
 
@@ -430,11 +428,23 @@ FF 1999 4178 4961).
 
 Assemblea federale
 
+4 I servizi del Parlamento sono diretti dal segretario generale dell’Assemblea fede-
+
+rale. Questi presiede la Direzione, cui appartengono inoltre due segretari generali
+aggiunti.
+5 e 6 43
+
+7 Salvo che un’ordinanza dell’Assemblea federale preveda altrimenti, le disposizioni
+
+esecutive che contengono norme di diritto applicabili all’Amministrazione generale
+della Confederazione si applicano anche agli affari amministrativi dell’Assemblea
+federale. Le competenze conferite al Consiglio federale o a servizi ad esso subordinati da simili disposizioni esecutive sono esercitate dalla Delegazione amministrativa
+o dal segretario generale dell’Assemblea federale.44
 8 Nei disegni di preventivo e di consuntivo della Confederazione, il Consiglio federale riprende senza modifiche i progetti di preventivo e di consuntivo dell’Assemblea
 federale elaborati dalla Delegazione amministrativa. La Delegazione difende i sui
-progetti dinanzi alle Camere federali.43
+progetti dinanzi alle Camere federali.45
 
-Art. 8decies 44
+Art. 8decies 46
 La polizia è esercitata dai presidenti dei Consigli nelle rispettive sale e dalla Delegazione amministrativa negli altri locali dell’Assemblea federale e dei servizi del Parlamento.
 
 III. Deliberazioni nei due Consigli
@@ -446,18 +456,12 @@ dai Consigli è attribuita all’uno o all’altro Consiglio.
 2 I presidenti dei due Consigli si accordano sulla priorità, fatta salva l’approvazione
 
 della Conferenza di coordinamento. Se un’intesa non è raggiunta nella Conferenza di
-coordinamento, la priorità è attribuita mediante sorteggio.45
+coordinamento, la priorità è attribuita mediante sorteggio.47
 3 Se il Consiglio federale annuncia, prima della riunione dei due Consigli, un oggetto
 
 come particolarmente urgente, i presidenti di questi decidono definitivamente sulla
 priorità. In questo caso, gli uffici, se necessario, nominano le commissioni già prima
 della sessione.
-Art. 1046
-Art. 11
-1 La prima deliberazione di articoli costituzionali e di leggi federali non dichiarate
-
-urgenti può solo eccezionalmente avvenire in ambedue i Consigli durante la stessa
-sessione.47
 
 43
 44
@@ -467,26 +471,32 @@ sessione.47
 
 8
 
-Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000 273 277;
+Abrogati dal n. I della LF dell’8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
+Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000 273 277;
+FF 1999 4178 4961).
+Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000 273 277;
 FF 1999 4178 4961).
 Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000 273 277;
 FF 1999 4178 4961).
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1º feb. 1992 (RU 1992
 2344; FF 1991 III 493 640).
-Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 2344; FF 1991 III 493 640).
-Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
-273 277; FF 1999 4178 4961).
 
 Legge sui rapporti fra i Consigli
 
 171.11
 
+Art. 1048
+Art. 11
+1 La prima deliberazione di articoli costituzionali e di leggi federali non dichiarate
+
+urgenti può solo eccezionalmente avvenire in ambedue i Consigli durante la stessa
+sessione.49
 2 Il Consiglio federale può proporre che la deliberazione avvenga nei due Consigli
 
-nella stessa sessione. Presenta la proposta alla Conferenza di coordinamento. È applicabile l’articolo 8ter.48
+nella stessa sessione. Presenta la proposta alla Conferenza di coordinamento. È applicabile l’articolo 8ter.50
 
-2. Collaborazione fra i Consigli. Divergenze49
-Art. 1250
+2. Collaborazione fra i Consigli. Divergenze51
+Art. 1252
 1 Le decisioni di un Consiglio su oggetti da trattarsi in ambedue sono trasmesse
 
 senza indugio all’altro Consiglio. La stessa norma è applicabile alle mozioni accettate da un Consiglio.
@@ -497,27 +507,23 @@ non approva la decisione, il rinvio o il differimento diviene comunque operante 
 Art. 13
 1 Se ai Consigli è sottoposto un messaggio con parecchi disegni di atti legislativi,
 
-ognuno di questi, dopo la votazione sul complesso, può essere trasmesso separatamente all’altro Consiglio.51
+ognuno di questi, dopo la votazione sul complesso, può essere trasmesso separatamente all’altro Consiglio.53
 2 Quando si tratta di un disegno di legge o di decreto ampio che si presta a essere di-
 
 scusso partitamente, ciascuno dei due Consigli può eccezionalmente, con il consenso
 dell’altro, frazionarlo e trasmetterlo all’altro prima del voto sul complesso. In tal
 caso, i membri dei due Consigli possono presentare proposte di nuovo esame dell’intero disegno sino alla votazione sul complesso.
-3 Se le decisioni dei due Consigli circa il frazionamento divergono e se il Consiglio
-
-che ha respinto il frazionamento conferma la sua decisione, il disegno è trasmesso
-all’altro Consiglio solo dopo la votazione sul complesso.
-Art. 1452
-1 Per gli oggetti che devono essere trattati da ambedue i Consigli, è necessaria la loro
-
-decisione concorde.
 
 48
 49
 50
 51
 52
+53
 
+Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 2344; FF 1991 III 493 640).
+Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
+273 277; FF 1999 4178 4961).
 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
 768 776; FF 1982 I 1041 II 333).
 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
@@ -526,9 +532,6 @@ Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 198
 768 776; FF 1982 I 1041 II 333).
 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
 768 776; FF 1982 I 1041 II 333).
-Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992
-2344; FF 1991 III 493 640). Vedi anche le disp. fin. di detta modificazione alla fine del
-presente testo.
 
 9
 
@@ -536,35 +539,32 @@ presente testo.
 
 Assemblea federale
 
+3 Se le decisioni dei due Consigli circa il frazionamento divergono e se il Consiglio
+
+che ha respinto il frazionamento conferma la sua decisione, il disegno è trasmesso
+all’altro Consiglio solo dopo la votazione sul complesso.
+Art. 1454
+1 Per gli oggetti che devono essere trattati da ambedue i Consigli, è necessaria la loro
+decisione concorde.
 2 Il capoverso precedente non si applica alle petizioni e ai rapporti che il Consiglio
-federale sottopone all’Assemblea federale per conoscenza.53
+federale sottopone all'Assemblea federale per conoscenza.55
 3 Rimane salva la procedura prevista per le mozioni (art. 22).
 
-Art. 1554
+Art. 1556
 Art. 16
 1 Qualora, dopo la prima deliberazione su un affare nei due Consigli, rimangano di-
 
-vergenze da eliminare, le decisioni discordi di un Consiglio sono inviate per deliberazione all’altro Consiglio, fino al conseguimento di un’intesa.55
-1bis Le due commissioni coordinano il loro esame preliminare, ma decidono separatamente. Per preparare le loro decisioni, le commissioni possono tenere sedute comuni o istituire comitati di mediazione.56
-2 Dopo la prima deliberazione in ciascun Consiglio, la nuova deliberazione è esclusivamente limitata ai punti sui quali non è stata conseguita alcuna intesa.57
+vergenze da eliminare, le decisioni discordi di un Consiglio sono inviate per deliberazione all’altro Consiglio, fino al conseguimento di un’intesa.57
+1bis Le due commissioni coordinano il loro esame preliminare, ma decidono separatamente. Per preparare le loro decisioni, le commissioni possono tenere sedute comuni o istituire comitati di mediazione.58
+2 Dopo la prima deliberazione in ciascun Consiglio, la nuova deliberazione è esclusivamente limitata ai punti sui quali non è stata conseguita alcuna intesa.59
 3 Essa può estendersi ad altri punti solo se sia reso necessario dalle nuove decisioni o
 
 se sia proposto, di comune intesa, dalle commissioni dei due Consigli.
-Art. 17
-1 Se le divergenze sussistono dopo tre deliberazioni in ciascun Consiglio, le commis-
 
-sioni inviano ognuna 13 membri alla conferenza di conciliazione. Questa deve cercare il conseguimento di un’intesa.58 .
-2 Se la commissione di uno dei Consigli annovera meno di 13 membri, essa è com-
-
-pletata fino a raggiungere questo numero di membri. Per quanto concerne la composizione delle delegazioni delle due commissioni, è applicabile l’articolo 8quinquies
-capoverso 2.59
-
-53
 54
+
 55
-
 56
-
 57
 
 58
@@ -573,6 +573,9 @@ capoverso 2.59
 
 10
 
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992
+2344; FF 1991 III 493 640). Vedi anche le disp. fin. di detta modificazione alla fine del
+presente testo.
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° dic. 1995 (RU 1995
 4840 4841; FF 1995 II 495 499).
 Abrogato dal n. I della LF del 22 giu. 1990 (RU 1990 1642; FF 1986 II 1149 III 178).
@@ -585,17 +588,19 @@ testo.
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992
 2344; FF 1991 III 493 640). Vedi anche le disp. fin. di detta modificazione alla fine del
 presente testo.
-Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992
-2344; FF 1991 III 493 640). Vedi anche le disp. fin. di detta modificazione alla fine del
-presente testo.
-Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992
-2344; FF 1991 III 493 640). Vedi anche le disp. fin. di detta modificazione alla fine del
-presente testo.
 
 Legge sui rapporti fra i Consigli
 
 171.11
 
+Art. 17
+1 Se le divergenze sussistono dopo tre deliberazioni in ciascun Consiglio, le commis-
+
+sioni inviano ognuna 13 membri alla conferenza di conciliazione. Questa deve cercare il conseguimento di un’intesa.60 .
+2 Se la commissione di uno dei Consigli annovera meno di 13 membri, essa è com-
+
+pletata fino a raggiungere questo numero di membri. Per quanto concerne la composizione delle delegazioni delle due commissioni, è applicabile l’articolo 8quinquies
+capoverso 2.61
 3 La conferenza è presieduta dal presidente della commissione del Consiglio che ha
 
 avuto la priorità.
@@ -611,7 +616,7 @@ di conciliazione della conferenza.
 decide.
 Art. 19
 Se non è conseguita alcuna intesa, ciascuna commissione ne fa rapporto al suo Consiglio. Non vi è votazione. L’intero disegno cade ed è cancellato dall’elenco degli
-oggetti in deliberazione; è fatto salvo l’articolo 20 capoverso 4.60
+oggetti in deliberazione; è fatto salvo l’articolo 20 capoverso 4.62
 Art. 20
 1 Se è conseguita un’intesa, la proposta di conciliazione è trasmessa dapprima al
 Consiglio che ha avuto la priorità e poi, dopo che questo Consiglio ha preso la sua
@@ -624,8 +629,29 @@ liazione. Ciascun Consiglio può decidere una volta sola.
 disegno cade ed è cancellato dall’elenco degli oggetti in deliberazione.
 4 Se per il preventivo della Confederazione o per un’aggiunta al medesimo la confe-
 
-renza di conciliazione non presenta alcuna proposta, oppure se la proposta di conciliazione è respinta da uno o da entrambi i Consigli, prevalgono le decisioni della
-terza deliberazione che prevedono un importo o un effettivo di personale più bassi.61
+renza di conciliazione non presenta alcuna proposta, oppure se la proposta di conci60
+
+61
+
+62
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992
+2344; FF 1991 III 493 640). Vedi anche le disp. fin. di detta modificazione alla fine del
+presente testo.
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992
+2344; FF 1991 III 493 640). Vedi anche le disp. fin. di detta modificazione alla fine del
+presente testo.
+Nuovo testo del per. giusta il n. I della LF del 26 giugno 1998, in vigore dal 1° dic. 1998
+(RU 1999 468; FF 1998 1236 1241).
+
+11
+
+171.11
+
+Assemblea federale
+
+liazione è respinta da uno o da entrambi i Consigli, prevalgono le decisioni della
+terza deliberazione che prevedono un importo o un effettivo di personale più bassi.63
 Art. 21
 1 La procedura conformemente agli articoli 16 a 20 non è, tuttavia, applicata se le
 
@@ -636,23 +662,10 @@ questa è definitiva e il disegno è cancellato dall’elenco degli oggetti in d
 2 Il capoverso 1 è parimente applicabile se le decisioni divergenti dei due Consigli
 
 concernono un disegno nel suo complesso, in particolare l’approvazione di una convenzione internazionale o la garanzia a una costituzione cantonale.
-60
-61
 
-Nuovo testo del per. giusta il n. I della LF del 26 giugno 1998, in vigore dal 1° dic. 1998
-(RU 1999 468; FF 1998 1236 1241).
-Introdotto dal n. I della LF del 26 giugno 1998, in vigore dal 1° dic. 1998 (RU 1999 468;
-FF 1998 1236 1241).
-
-11
-
-171.11
-
-Assemblea federale
-
-2bis. Procedura in caso d’iniziative parlamentari62
-Art. 21bis 63
-1 Il diritto d’iniziativa giusta l’articolo 93 capoverso 1 della Costituzione federale64 è
+2bis. Procedura in caso d’iniziative parlamentari64
+Art. 21bis 65
+1 Il diritto d’iniziativa giusta l’articolo 93 capoverso 1 della Costituzione federale66 è
 il diritto di presentare un disegno di atto legislativo dell’Assemblea federale o di
 proporne l’elaborazione. I membri dei Consigli e le commissioni possono presentare
 un’iniziativa in forma elaborata o generica.
@@ -662,10 +675,35 @@ emendamento relativo a un disegno di atto legislativo già sottoposto all’Asse
 federale. Può tuttavia essere fatto uso del diritto d’iniziativa se l’esame del disegno è
 stato sospeso per probabilmente più d’un anno.
 
-Art. 21ter 65
+Art. 21ter 67
 1 L’iniziativa è trasmessa a una commissione per l’esame preliminare. La commissione presenta al Consiglio, il più tardi per la terza sessione ordinaria seguente la
 trasmissione, un rapporto corredato di una proposta concernente il seguito da dare
 all’iniziativa.
+
+63
+64
+65
+
+66
+67
+
+12
+
+Introdotto dal n. I della LF del 26 giugno 1998, in vigore dal 1° dic. 1998 (RU 1999 468;
+FF 1998 1236 1241).
+Introdotto dal n. I lett. B della LF del 24 giu. 1970, in vigore dal 15 ott. 1970 (RU 1970
+1249 1252; FF 1968 II 1321).
+Introdotto dal n. I lett. B della LF del 24 giu. 1970 (RU 1970 1249; FF 1968 Il 1321).
+Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
+768 776; FF 1982 I 1041 II 333).
+[CS 1 3]. Vedi ora l'art. 160 della Cost federale del 18 apr. 1999 (RS 101).
+Introdotto dal n. I lett. B della LF del 24 giu. 1970, in vigore dal 15 ott. 1970 (RU 1970
+1249 1252; FF 1968 II 1321).
+
+Legge sui rapporti fra i Consigli
+
+171.11
+
 2 La commissione riferisce segnatamente su:
 
 a.
@@ -687,36 +725,11 @@ l’opportunità di trattare l’iniziativa quando è formalmente riuscita
 un’iniziativa popolare sullo stesso oggetto.
 
 2bis Il Consiglio decide il seguito da dare all’iniziativa entro un anno dal deposito del
-rapporto della commissione.66
+rapporto della commissione.68
 3 La commissione, se fa uso del diritto d’iniziativa, può elaborare un progetto senza
 
 sottoporlo all’esame preliminare.
-
-62
-63
-
-64
-65
-66
-
-12
-
-Introdotto dal n. I lett. B della LF del 24 giu. 1970, in vigore dal 15 ott. 1970 (RU 1970
-1249 1252; FF 1968 II 1321).
-Introdotto dal n. I lett. B della LF del 24 giu. 1970 (RU 1970 1249; FF 1968 Il 1321).
-Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
-768 776; FF 1982 I 1041 II 333).
-[CS 1 3]. Vedi ora l'art. 160 della Cost federale del 18 apr. 1999 (RS 101).
-Introdotto dal n. I lett. B della LF del 24 giu. 1970, in vigore dal 15 ott. 1970 (RU 1970
-1249 1252; FF 1968 II 1321).
-Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 2344;
-FF 1991 III 493 640).
-
-Legge sui rapporti fra i Consigli
-
-171.11
-
-Art. 21quater 67
+Art. 21quater 69
 1 Un Consiglio, se decide di dar seguito all’iniziativa, incarica una commissione di
 
 elaborare un progetto. La commissione può presentare anche un controprogetto.
@@ -734,27 +747,19 @@ parere.
 5 Se la commissione non presenta rapporto e proposte entro due anni, il Consiglio
 
 decide se il termine dev’essere prorogato o l’iniziativa tolta di ruolo.
-Art. 21quinquies 68
+Art. 21quinquies 70
 1 Se non appartiene alla commissione, il promotore dell’iniziativa ha il diritto di assistere con voto consultivo alle sedute della commissione al momento dell’esame
-preliminare e all’atto delle deliberazioni sul merito.69
-2 Sino alla decisione di cui nell’articolo 21quater capoverso 1, l’iniziativa può essere
-ritirata in ogni momento. Successivamente, lo stralcio dal ruolo è deciso dal Consiglio.
-
-Art. 21sexies 70
-1 Il Consiglio che accetta il disegno di atto legislativo comunica la propria decisione
-
-all’altro Consiglio. Sono applicabili gli articoli 13 e 16 a 21.
-2 Qualora, per contro, esso non prenda il disegno in considerazione oppure lo re-
-
-spinga nella votazione sul complesso, l’affare è stralciato dal ruolo.
-
-67
+preliminare e all’atto delle deliberazioni sul merito.71
 
 68
-
 69
+
 70
 
+71
+
+Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 2344;
+FF 1991 III 493 640).
 Introdotto dal n. I lett. B della LF del 24 giu. 1970 (RU 1970 1249; FF 1968 II 1321).
 Nuovo testo giusta il n. I della LF 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984 768
 776; FF 1982 I 1041 II 333).
@@ -763,9 +768,6 @@ Nuovo testo giusta il n. I della LF 23 mar. 1984, in vigore dal 1° gen. 1985 (R
 776; FF 1982 I 1041 II 333).
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1º feb. 1992 (RU 1992
 2344; FF 1991 III 493 640).
-Introdotto dal n. I lett. B della LF del 24 giu. 1970 (RU 1970 1249; FF 1968 II 1321).
-Nuovo testo giusta il n. I della LF 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984 768
-776; FF 1982 I 1041 II 333).
 
 13
 
@@ -773,10 +775,21 @@ Nuovo testo giusta il n. I della LF 23 mar. 1984, in vigore dal 1° gen. 1985 (R
 
 Assemblea federale
 
-2abis.71 Procedura in caso d’iniziative dei Cantoni
+2 Sino alla decisione di cui nell’articolo 21quater capoverso 1, l’iniziativa può essere
+ritirata in ogni momento. Successivamente, lo stralcio dal ruolo è deciso dal Consiglio.
+
+Art. 21sexies 72
+1 Il Consiglio che accetta il disegno di atto legislativo comunica la propria decisione
+
+all’altro Consiglio. Sono applicabili gli articoli 13 e 16 a 21.
+2 Qualora, per contro, esso non prenda il disegno in considerazione oppure lo re-
+
+spinga nella votazione sul complesso, l’affare è stralciato dal ruolo.
+
+2abis.73 Procedura in caso d’iniziative dei Cantoni
 Art. 21septies
 Ogni Cantone può presentare all'Assemblea federale un disegno di atto legislativo o
-proporre l'elaborazione di un disegno (art. 93 cpv. 2 Cost.72).
+proporre l'elaborazione di un disegno (art. 93 cpv. 2 Cost.74).
 Art. 21octies
 1 L'iniziativa è trasmessa a una commissione di ogni Consiglio per l'esame prelimi-
 
@@ -798,24 +811,18 @@ proporre di trasmettere al Consiglio federale una mozione o un postulato ispirat
 
 Consiglio che non ha dato seguito all'iniziativa conferma la sua decisione, questa è
 definitiva e l'iniziativa è tolta di ruolo.
-Art. 21novies
-1 Se ambedue i Consigli decidono di dare seguito a un'iniziativa dei Cantoni, la prio-
-
-rità di trattazione è attribuita nuovamente all'uno o all'altro Consiglio conformemente
-all'articolo 9.
-2 L'articolo 21quater si applica alla procedura di elaborazione di un progetto.
-3 La collaborazione dei Consigli é regolata dagli articoli 12-21.
-4 Se le decisioni dei due Consigli relative alla levata di ruolo di un'iniziativa dei
-
-Cantoni divergono, quest'ultima è tolta di ruolo quando il Consiglio che ha proposto
-la levata conferma la sua decisione.
-
-71
 
 72
 
+73
+
+74
+
 14
 
+Introdotto dal n. I lett. B della LF del 24 giu. 1970 (RU 1970 1249; FF 1968 II 1321).
+Nuovo testo giusta il n. I della LF 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984 768
+776; FF 1982 I 1041 II 333).
 Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° nov. 1994 (RU 1994 2147
 2149; FF 1993 III 248 268). Vedi anche la disp. fin. di detta modificazione alle fine del
 presente testo.
@@ -825,8 +832,18 @@ Legge sui rapporti fra i Consigli
 
 171.11
 
-2ter.73 Procedura in caso di interventi
-Art. 2274
+Art. 21novies
+1 Se ambedue i Consigli decidono di dare seguito a un’iniziativa dei Cantoni, la priorità di trattazione è attribuita nuovamente all'uno o all'altro Consiglio conformemente
+all'articolo 9.
+2 L'articolo 21quater si applica alla procedura di elaborazione di un progetto.
+3 La collaborazione dei Consigli é regolata dagli articoli 12-21.
+4 Se le decisioni dei due Consigli relative alla levata di ruolo di un'iniziativa dei
+
+Cantoni divergono, quest'ultima è tolta di ruolo quando il Consiglio che ha proposto
+la levata conferma la sua decisione.
+
+2ter.75 Procedura in caso di interventi
+Art. 2276
 1 La mozione incarica il Consiglio federale di presentare un disegno di legge o di de-
 
 creto federale o di prendere un provvedimento.
@@ -841,33 +858,22 @@ può parimente trasmettere una mozione al Consiglio federale, totalmente o parzi
 5 Le decisioni di un Consiglio concernenti la classificazione di una mozione richie-
 
 dono l’adesione dell’altro Consiglio.
-Art. 22bis 75
+Art. 22bis 77
 1 Il postulato incarica il Consiglio federale di esaminare l’opportunità di proporre un
 disegno di legge o di decreto federale o di prendere un provvedimento, e di presentare un rapporto in merito. Un rapporto può essere chiesto anche su qualsiasi altro
 oggetto.
 2 Il Consiglio federale può dichiarare se accoglie il postulato.
 3 Il postulato è accettato se vi aderisce un Consiglio.
 
-Art. 22ter 76
-1 Con un’interpellanza o un’interrogazione ordinaria, il Consiglio federale può esse-
-
-re invitato a dare informazioni su affari della Confederazione.
-2 Il Consiglio federale risponde, di regola, entro la sessione seguente.
-3 L’interpellanza e l’interrogazione ordinaria possono essere dichiarate urgenti.
-4 Ogni Consiglio può decidere la discussione di un’interpellanza.
-
-73
-74
-
 75
 76
+
+77
 
 Introdotto dal n. I della LF del 22 giu. 1990, in vigore dal 1° gen. 1991 (RU 1990 1642
 1644; FF 1986 II 1149 III 178).
 Abrogato dall’art. 88 n. 2 della LF del 17 dic. 1976 sui diritti politici (RS 161.1). Nuovo
 testo giusta il n. I della LF del 22 giu. 1990, in vigore dal 1° gen. 1991 (RU 1990 1642
-1644; FF 1986 II 1149 III 178).
-Introdotto dal n. I della LF del 22 giu. 1990, in vigore dal 1° gen. 1991 (RU 1990 1642
 1644; FF 1986 II 1149 III 178).
 Introdotto dal n. I della LF del 22 giu. 1990, in vigore dal 1° gen. 1991 (RU 1990 1642
 1644; FF 1986 II 1149 III 178).
@@ -878,10 +884,18 @@ Introdotto dal n. I della LF del 22 giu. 1990, in vigore dal 1° gen. 1991 (RU 1
 
 Assemblea federale
 
-Art. 22quater 77
+Art. 22ter 78
+1 Con un’interpellanza o un’interrogazione ordinaria, il Consiglio federale può esse-
+
+re invitato a dare informazioni su affari della Confederazione.
+2 Il Consiglio federale risponde, di regola, entro la sessione seguente.
+3 L’interpellanza e l’interrogazione ordinaria possono essere dichiarate urgenti.
+4 Ogni Consiglio può decidere la discussione di un’interpellanza.
+
+Art. 22quater 79
 1 Il mandato incarica il Consiglio federale di adottare o di modificare un mandato di
 
-prestazioni conferito secondo l’articolo 44 della legge sull’organizzazione del Governo e dell’Amministrazione78. Il mandato ha rango di direttiva, alla quale è possibile derogare solamente in casi giustificati.
+prestazioni conferito secondo l'articolo 44 della legge sull'organizzazione del Governo e dell'Amministrazione80. Il mandato ha rango di direttiva, alla quale è possibile derogare solamente in casi giustificati.
 2 Il progetto di mandato può essere modificato.
 3 Al mandato occorre l'approvazione dell'altro Consiglio. Qualora il primo Consiglio
 
@@ -889,10 +903,10 @@ mantenga una divergenza nel corso della seconda deliberazione, è convocata la
 Commissione di conciliazione (art. 17 segg.).
 4 Alla decisione di stralcio di un Consiglio occorre l'approvazione dell'altro Consiglio.
 
-3. Procedura in caso di iniziativa popolare79
-Art. 2380
+3. Procedura in caso di iniziativa popolare81
+Art. 2382
 Accertata la riuscita dell’iniziativa, il Consiglio federale presenta all’Assemblea federale un messaggio e proposte sul contenuto della stessa.
-Art. 2481
+Art. 2483
 1 L’Assemblea federale, se accerta che le condizioni dell’articolo 139 capoverso 3
 della Costituzione federale non sono adempiute, dichiara la nullità dell’iniziativa o
 di parti della stessa.
@@ -900,20 +914,18 @@ di parti della stessa.
 stessa divergono e se il Consiglio che si è pronunciato per la validità conferma la sua
 decisione, l’iniziativa o le parti controverse sono considerate valide.
 
-Art. 25
-1 Qualora la domanda d’iniziativa dichiarata riuscita concerne la revisione totale
-della Costituzione federale82 , l’Assemblea federale, senza esprimere il proprio parere, sottopone a votazione popolare il quesito se tale revisione debba essere effettuata.
-
-77
 78
 79
 80
 81
 82
+83
 
 16
 
-Introdotto dal n. 4 dell’all. alla LF del 21 mar. 1997 sull’organizzazione del Governo e
+Introdotto dal n. I della LF del 22 giu. 1990, in vigore dal 1° gen. 1991 (RU 1990 1642
+1644; FF 1986 II 1149 III 178).
+Introdotto dal n. 4 dell'all. alla LF del 21 mar. 1997 sull'organizzazione del Governo e
 dell'Amministrazione, in vigore dal 1° ott. 1997 [RU 1979 114].
 RS 172.010
 Originariamente precedeva l’art. 22.
@@ -921,51 +933,53 @@ Nuovo testo giusta l’art. 88 n. 2 della LF del 17 dic. 1976 sui diritti politi
 1 lug. 1978 (RS 161.1).
 Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
 273 277; FF 1999 4178 4961).
-RS 101
 
 Legge sui rapporti fra i Consigli
 
 171.11
 
+Art. 25
+1 Qualora la
+
+domanda d’iniziativa dichiarata riuscita concerne la revisione totale
+della Costituzione federale84 , l’Assemblea federale, senza esprimere il proprio parere, sottopone a votazione popolare il quesito se tale revisione debba essere effettuata.
 2 Se la maggioranza dei cittadini svizzeri partecipanti alla votazione si pronuncia af-
 
 fermativamente, si procederà alla nuova elezione dei due Consigli, onde per mano
-alla revisione totale (art. 120 Cost.83).
+alla revisione totale (art. 120 Cost.85).
 Art. 26
 1 Qualora l'iniziativa popolare concerna una revisione parziale
 
 della Costituzione
 federale e rivesta la forma di proposta generale, l'Assemblea federale, entro due anni
-dal deposito dell'iniziativa, deve decidere se l'approva o no.84
+dal deposito dell'iniziativa, deve decidere se l'approva o no.86
 
 2 Se aderisce all'iniziativa, l'Assemblea federale elabora entro due anni una modifica-
 
-zione costituzionale nel senso indicato.85
+zione costituzionale nel senso indicato.87
 3 L’Assemblea federale, se non aderisce all’iniziativa, la sottopone alla votazione
 popolare, con o senza raccomandazione di respingerla.
 4 Se le decisioni dei due Consigli divergono, è applicabile l’articolo 21.
 5 Se una decisione concorde dei due Consigli non è conseguita entro il termine legale, il Consiglio federale ordina la votazione popolare.
 6 Se la maggioranza dei cittadini svizzeri partecipanti alla votazione si pronuncia af-
 
-fermativamente, l'Assemblea federale elabora entro due anni una modificazione costituzionale nel senso indicato.86
+fermativamente, l'Assemblea federale elabora entro due anni una modificazione costituzionale nel senso indicato.88
 Art. 27
 1 Per i disegni di leggi federali che vanno dichiarate urgenti, la clausola d’urgenza è
-sottratta alla votazione sul complesso.87
+sottratta alla votazione sul complesso.89
 2 L’Assemblea federale, se aderisce all’iniziativa, la sottopone alla votazione del popolo e dei Cantoni, con o senza raccomandazione di accettarla.
-3 L’Assemblea federale, se non aderisce all’iniziativa, la sottopone parimente alla
-votazione del popolo e dei Cantoni, con o senza raccomandazione di respingerla.
-Essa può nel contempo sottoporre loro un progetto di revisione, da essa elaborato,
-concernente la stessa materia costituzionale (controprogetto).
 
-83
 84
-
 85
-
 86
 
 87
 
+88
+
+89
+
+RS 101
 [CS 1 3; RU 1977 2230]. Vedi ora l’art. 136 della Cost. federale del 18 apr. 1999
 (RS 101).
 Nuovo testo giusta il n. II della LF del 21 giu. 1996 sui diritti politici, in vigore dal 1° apr.
@@ -989,38 +1003,42 @@ Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 200
 
 Assemblea federale
 
+3 L’Assemblea federale, se non aderisce all’iniziativa, la sottopone parimente alla
+votazione del popolo e dei Cantoni, con o senza raccomandazione di respingerla.
+Essa può nel contempo sottoporre loro un progetto di revisione, da essa elaborato,
+concernente la stessa materia costituzionale (controprogetto).
 3bis Se il Consiglio federale, la Commissione incaricata dell’esame preliminare od
 uno o più membri dei Consigli propongono un controprogetto, si delibera dapprima
 sul tenore del controprogetto. Il presidente avverte che tale deliberazione ha carattere
-eventuale.88
+eventuale.90
 3ter In seguito, si delibera sulla raccomandazione di voto dell’Assemblea federale. Se
 si raccomanda di accettare l’iniziativa, il controprogetto decade. Il Consiglio che
-raccomanda di respingere l’iniziativa o rinuncia a una proposta in merito decide anche se raccomandare al popolo e ai Cantoni di accettare il controprogetto e di preferirlo all’iniziativa nella domanda sussidiaria risolutiva.89
+raccomanda di respingere l’iniziativa o rinuncia a una proposta in merito decide anche se raccomandare al popolo e ai Cantoni di accettare il controprogetto e di preferirlo all’iniziativa nella domanda sussidiaria risolutiva.91
 4 Se le decisioni dei due Consigli divergono, gli articoli 16, 17, 18, 19 e 20 sono ap-
 
 plicabili.
 5 Qualora il rifiuto dell’urgenza renda vano il disegno di legge, ciascun membro dei
 
-due Consigli e il Consiglio federale possono, sino alla votazione finale (art. 36), proporne la cancellazione dall’elenco degli oggetti in deliberazione.90
+due Consigli e il Consiglio federale possono, sino alla votazione finale (art. 36), proporne la cancellazione dall’elenco degli oggetti in deliberazione.92
 5bis L’Assemblea federale può prorogare il termine di un anno se un Consiglio ha
 preso una decisione sul controprogetto o su un atto legislativo strettamente connesso
-con l’iniziativa popolare.91
+con l’iniziativa popolare.93
 6 Se i due Consigli non conseguono una decisione concorde, entro il termine legale,
 
 il Consiglio federale ordina la votazione del popolo e dei Cantoni.
 Art. 28
 1 Se alla Cancelleria federale sono state presentate più iniziative sulla stessa materia
 
-costituzionale, l’iniziativa presentata per prima è per prima trattata, nel termine stabilito agli articoli 26 e 27, e sottoposta alla votazione popolare.92
+costituzionale, l’iniziativa presentata per prima è per prima trattata, nel termine stabilito agli articoli 26 e 27, e sottoposta alla votazione popolare.94
 2 Le altre iniziative sono trattate dall’Assemblea federale nell’ordine in cui sono state
 presentate, ciascuna entro un anno dalla votazione popolare sull’ultima iniziativa
 trattata.
 
-88
-89
 90
 91
 92
+93
+94
 
 18
 
@@ -1039,10 +1057,10 @@ Legge sui rapporti fra i Consigli
 
 171.11
 
-Art. 2993
+Art. 2995
 1 Il Consiglio federale presenta il suo messaggio e la sua proposta all’Assemblea fe-
 
-derale al più tardi un anno:94
+derale al più tardi un anno:96
 a.
 
 dopo il deposito dell'iniziativa;
@@ -1058,11 +1076,11 @@ tivo strettamente connesso con l'iniziativa popolare, il termine è prorogato a 
 3 L'Assemblea federale può incominciare a deliberare prima che il Consiglio federale
 
 abbia presentato messaggio e proposta.
-Art. 3095
+Art. 3097
 La votazione popolare sull’iniziativa e la procedura ulteriore sono rette dalla legge
-federale del 17 dicembre 197696 sui diritti politici.
+federale del 17 dicembre 197698 sui diritti politici.
 
-3bis. 97 Revisione totale della Costituzione federale. Votazioni particolari
+3bis. 99 Revisione totale della Costituzione federale. Votazioni particolari
 Art. 30bis
 1 Il disegno per la revisione totale della Costituzione federale può essere presentato
 
@@ -1079,12 +1097,12 @@ Sono ritenute le varianti che ottengono il maggior numero di consensi.
 corrispondente regolamentazione del disegno di revisione, nella misura in cui
 quest’ultimo è accettato.
 
-93
-
-94
 95
+
 96
 97
+98
+99
 
 Nuovo testo giusta il n. II della LF del 21 giu. 1996 sui diritti politici, in vigore dal 1° apr.
 1997 (RU 1997 753 759, FF 1993 309). Questa modificazione si applica soltanto alle
@@ -1111,25 +1129,25 @@ una revisione totale della Costituzione, l’Assemblea federale è vincolata all
 della votazione preliminare.
 
 4. Redazione definitiva degli atti legislativi
-Art. 3198
+Art. 31100
 1 Prima della promulgazione, il testo degli atti legislativi è esaminato dalla Commissione di redazione.
 2 La Commissione di redazione consta di sottocommissioni per ogni lingua ufficiale.
 
 Ogni sottocommissione è composta di due consiglieri nazionali e di due consiglieri
 agli Stati. Ogni membro ha un supplente; i consiglieri agli Stati di lingua italiana
-possono farsi sostituire da consiglieri nazionali.99
+possono farsi sostituire da consiglieri nazionali.101
 3 I membri consiglieri sono eletti per quattro anni e sono rieleggibili. Un membro di
 
 ciascun gruppo linguistico di ogni Consiglio è eletto all’inizio della legislatura, gli
 altri, due anni dopo.
 4 I presidenti delle sottocommissioni decidono, sotto la direzione del presidente com-
 
-missionale, nel caso in cui le proposte delle sottocommissioni divergano.100
+missionale, nel caso in cui le proposte delle sottocommissioni divergano.102
 5 La Commissione di redazione si assicura un’adeguata collaborazione dei relatori
 
 delle commissioni che hanno esaminato preliminarmente i diversi progetti. I periti
-dell’amministrazione collaborano in qualità di consulenti.101
-Art. 32102
+dell’amministrazione collaborano in qualità di consulenti.103
+Art. 32104
 1 La Commissione di redazione stabilisce le versioni definitive dei testi, elimina le
 
 contraddizioni formali e assicura la concordanza dei testi nelle tre lingue ufficiali
@@ -1140,19 +1158,19 @@ portanti in ambedue i Consigli.
 3 La
 
 Commissione di redazione, se accerta lacune, imprecisioni o contraddizioni
-materiali, ne informa le commissioni incaricate dell’esame preliminare. Se la procedura d’eliminazione delle divergenze è già chiusa, essa sottopone ai Consigli, d’inte98
+materiali, ne informa le commissioni incaricate dell’esame preliminare. Se la procedura d’eliminazione delle divergenze è già chiusa, essa sottopone ai Consigli, d’inte100
 
 Nuovo testo giusta il n. I della LF del 14 mar. 1974, in vigore dal 20 giu. 1974 (RU 1974
 1051; FF 1973 II 695 778).
 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
 768 776; FF 1982 I 1041 II 333).
-100 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
+102 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
 768 776; FF 1982 I 1041 II 333).
-101 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
+103 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
 768 776; FF 1982 I 1041 II 333).
-102 Nuovo testo giusta il n. I della LF del 14 mar. 1974, in vigore dal 20 giu. 1974 (RU 1974
+104 Nuovo testo giusta il n. I della LF del 14 mar. 1974, in vigore dal 20 giu. 1974 (RU 1974
 1051; FF 1973 II 695 778).
-99
+101
 
 20
 
@@ -1161,8 +1179,8 @@ Legge sui rapporti fra i Consigli
 171.11
 
 sa con i presidenti di queste commissioni e tempestivamente prima del voto finale, le
-necessarie proposte scritte.103
-Art. 33104
+necessarie proposte scritte.105
+Art. 33106
 1 Se in un atto legislativo già promulgato si accertano imperfezioni che ne alterano il
 significato, la Commissione di redazione può, prima della pubblicazione nella Raccolta delle leggi federali, ordinare i miglioramenti necessari. Quest’ultimi devono
 essere indicati nella Raccolta medesima.
@@ -1171,14 +1189,14 @@ essere indicati nella Raccolta medesima.
 soltanto con una modificazione legislativa. I due Consigli decidono una tale modificazione senza ulteriore discussione commissionale e nella stessa sessione, qualora la
 Commissione di redazione, d’intesa con i presidenti delle commissioni incaricate
 dell’esame preliminare, se ancora membri dell’Assemblea federale, e con il Consiglio federale, presenti una proposta corredata di un breve commento scritto. La modificazione è pubblicata nel Foglio federale immediatamente dopo il voto finale ed
-entra in vigore il giorno dopo la scadenza del termine di referendum.105
+entra in vigore il giorno dopo la scadenza del termine di referendum.107
 
 5. Votazioni
 Art. 34
 La prima deliberazione è conchiusa, in ciascun Consiglio, con la votazione sul complesso del disegno.
 Art. 35
 1 Per i disegni di leggi federali che vanno dichiarate urgenti, la clausola d’urgenza è
-sottratta alla votazione sul complesso.106
+sottratta alla votazione sul complesso.108
 2 L’urgenza è discussa e decretata solo dopo l’eliminazione delle divergenze; la priorità spetta nuovamente al Consiglio che l’aveva sull’intero disegno. La votazione
 sulla clausola d’urgenza deve essere espressamente prevista nell’ordine del giorno.
 3 L’urgenza può essere decretata solo con la maggioranza di tutti i membri di ciascun
@@ -1188,15 +1206,15 @@ Consiglio; il voto del presidente conta come quello degli altri membri.
 
 Consiglio che l’ha respinta conferma la sua decisione, questa è definitiva e la clausola referendaria sostituisce la clausola di urgenza.
 
-103
+105
 
 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
 768 776; FF 1982 I 1041 II 333).
-104 Nuovo testo giusta il n. I della LF del 14 mar. 1974, in vigore dal 20 giu. 1974 (RU 1974
+106 Nuovo testo giusta il n. I della LF del 14 mar. 1974, in vigore dal 20 giu. 1974 (RU 1974
 1051; FF 1973 II 695 778).
-105 Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984 768
+107 Introdotto dal n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984 768
 776; FF 1982 I 1041 II 333).
-106 Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
+108 Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000
 273 277; FF 1999 4178 4961).
 
 21
@@ -1206,40 +1224,40 @@ Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 198
 Assemblea federale
 
 5 Qualora il rifiuto dell’urgenza renda vano il disegno di legge, ciascun membro dei
-due Consigli e il Consiglio federale possono, sino alla votazione finale (art. 36), proporne la cancellazione dall’elenco degli oggetti in deliberazione.107
+due Consigli e il Consiglio federale possono, sino alla votazione finale (art. 36), proporne la cancellazione dall’elenco degli oggetti in deliberazione.109
 
 Art. 36
 1 Se
 
 ambedue i Consigli hanno completamente deliberato su una legge federale,
-un’ordinanza dell’Assemblea federale o un decreto federale che sottostà al referendum obbligatorio o facoltativo e hanno approvato il testo stabilito dalla Commissione di redazione, una votazione finale sull’oggetto si svolge in ciascun Consiglio.108
+un’ordinanza dell’Assemblea federale o un decreto federale che sottostà al referendum obbligatorio o facoltativo e hanno approvato il testo stabilito dalla Commissione di redazione, una votazione finale sull’oggetto si svolge in ciascun Consiglio.110
 2 Se il disegno è respinto dall’uno o dall’altro Consiglio, esso cade ed è cancellato
 dall’elenco degli oggetti in deliberazione.
 
 IV. Consigli uniti in Assemblea federale
 Art. 37
-1 Per le deliberazioni in comune (art. 92 Cost.109), i due Consigli sono convocati
-dalla Conferenza di coordinamento. È applicabile l’articolo 8ter.110
-1bis Di regola, il giorno e l’ora delle sedute e gli oggetti in deliberazione sono comunicati ai membri con il programma della sessione.111
+1 Per le deliberazioni in comune (art. 92 Cost.111), i due Consigli sono convocati
+dalla Conferenza di coordinamento. È applicabile l’articolo 8ter.112
+1bis Di regola, il giorno e l’ora delle sedute e gli oggetti in deliberazione sono comunicati ai membri con il programma della sessione.113
 2 Il presidente del Consiglio nazionale o, qualora ne sia impedito, il presidente del
 
 Consiglio degli Stati dirige le deliberazioni.
-3 ...112
+3 ...114
 
-Art. 37bis 113
+Art. 37bis 115
 1 La Conferenza di coordinamento può convocare l’Assemblea federale a Consigli
 uniti per permettere al Consiglio federale di fare dichiarazioni su affari importanti. È
-applicabile l’articolo 8ter.114
+applicabile l’articolo 8ter.116
 2 Spetta ad ogni Consiglio di decidere la discussione in materia.
 
-107
-108
 109
 110
 111
 112
 113
 114
+115
+116
 
 22
 
@@ -1272,33 +1290,33 @@ Una commissione, che si costituisce da sé, è istituita ogni qualvolta sia nece
 preparare decisioni in caso di conflitti di competenza. Per la sua composizione, vale
 il rapporto di rappresentanza della commissione di grazia.
 
-V. Deliberazioni. Registrazione e pubblicazione115
-Art. 40116
+V. Deliberazioni. Registrazione e pubblicazione117
+Art. 40118
 Art. 41
 1 Le deliberazioni dei due Consigli sono registrate alla lettera.
 2 Il testo è sottoposto a ciascun oratore per eventuali miglioramenti stilistici, che non
 devono, tuttavia, modificare il significato del discorso.
 3 Le contestazioni concernenti il testo definitivo sono decise dall’Ufficio del Consiglio.
 
-Art. 42117
+Art. 42119
 Le deliberazioni dei due Consigli e dell’Assemblea federale (Camere riunite) vanno
 pubblicate nel Bollettino ufficiale dell’Assemblea federale.
 
 VI. Rapporti dell’Assemblea federale delle sue commissioni
 con il Consiglio federale
 1. Presentazione di messaggi e rapporti del Consiglio federale
-Art. 43118
+Art. 43120
 1 In ogni messaggio, il Consiglio federale commenta la relazione con le linee diret-
 
 tive della politica di governo e con il piano finanziario. Informa sui principali punti
 
-115
+117
 
 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
 768 776; FF 1982 I 1041 II 333).
-116 Abrogato dal n. I della LF del 23 mar. 1984 (RU 1984 768; FF 1982 I 1041 II 333).
-117 Nuovo testo giusta il n. I della LF del 9 mar. 1972 (RU 1972 1686; FF 1972 I 382 509).
-118 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
+118 Abrogato dal n. I della LF del 23 mar. 1984 (RU 1984 768; FF 1982 I 1041 II 333).
+119 Nuovo testo giusta il n. I della LF del 9 mar. 1972 (RU 1972 1686; FF 1972 I 382 509).
+120 Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° gen. 1985 (RU 1984
 768 776; FF 1982 I 1041 II 333).
 
 23
@@ -1310,12 +1328,12 @@ Assemblea federale
 sostenuti nello stadio preliminare della procedura legislativa e sulle soluzioni alternative respinte.
 2 In un capitolo speciale dei messaggi, il Consiglio federale tratta il problema della
 
-costituzionalità delle leggi federali e indica i fondamenti legali delle ordinanze dell’Assemblea federale e dei decreti federali semplici.119 Motiva le deleghe di competenza in materia di legislazione.
+costituzionalità delle leggi federali e indica i fondamenti legali delle ordinanze dell’Assemblea federale e dei decreti federali semplici.121 Motiva le deleghe di competenza in materia di legislazione.
 2bis Il Consiglio federale si pronuncia inoltre sull’attuazione delle leggi e dei decreti
 federali proposti. Specifica segnatamente in quale modo è stata esaminata la capacità
 d’esecuzione di un disegno, chi è responsabile dell’esecuzione, se e in quale modo
 gli organi incaricati dell’esecuzione sono stati sentiti, quali costi d’esecuzione devono essere assunti dai Cantoni e dai Comuni e in quale modo sono considerate e
-valutate le esperienze fatte in materia di esecuzione.120
+valutate le esperienze fatte in materia di esecuzione.122
 3 Nei messaggi e nei rapporti indica:
 
 a.
@@ -1334,10 +1352,10 @@ d.
 
 se possibile, il rapporto tra il costo e l’utilità del progetto;
 
-e.121 per i progetti d’aiuti finanziari e di indennità, la conformità con i principi
-della disciplina degli atti normativi, definiti nel capitolo 2 della legge federale del 5 ottobre 1990122 sugli aiuti finanziari e le indennità.
-f.123 per le prescrizioni tecniche, la conformità con i principi sulla legislazione
-(art. 4 a 6) della legge federale del 6 ottobre 1995124 sugli ostacoli tecnici al
+e.123 per i progetti d’aiuti finanziari e di indennità, la conformità con i principi
+della disciplina degli atti normativi, definiti nel capitolo 2 della legge federale del 5 ottobre 1990124 sugli aiuti finanziari e le indennità.
+f.125 per le prescrizioni tecniche, la conformità con i principi sulla legislazione
+(art. 4 a 6) della legge federale del 6 ottobre 1995126 sugli ostacoli tecnici al
 commercio.
 4 I messaggi e i rapporti iniziano con un breve compendio.
 
@@ -1348,12 +1366,12 @@ alla Segreteria dell’Assemblea federale così per tempo da poter essere inviat
 membri dei due Consigli, al più tardi, 10 giorni avanti la seduta della commissione
 che tratta, per prima, l’oggetto. È riservato l’articolo 45 capoverso 2.
 
-119
-120
 121
 122
 123
 124
+125
+126
 
 24
 
@@ -1375,8 +1393,8 @@ Legge sui rapporti fra i Consigli
 2 Gli inserti trasmessi dal Consiglio federale e dall’Amministrazione ai Consigli o
 
 alle loro commissioni sono consegnati ai membri dei Consigli per mezzo della Segreteria dell’Assemblea federale, salvo che disposizioni esecutive non prevedano
-altrimenti.125
-Art. 44bis126
+altrimenti.127
+Art. 44bis128
 1 Il Consiglio federale sottopone i rapporti all'Assemblea federale per conoscenza.
 2 Entrambi i Consigli possono decidere espressamente di prendere conoscenza di un
 
@@ -1386,7 +1404,7 @@ Art. 45
 
 porti sulla sua gestione e il conto di Stato, come anche il preventivo della Regìa degli alcool per l’anno seguente; per la sessione invernale, presenta il preventivo della
 Confederazione per l’anno seguente, come anche un rapporto sulla gestione e i conti
-della Regìa degli alcool nell’anno precedente.127
+della Regìa degli alcool nell’anno precedente.129
 2 Il rapporto del Consiglio federale sulla sua gestione, i conti di Stato e il bilancio di
 
 previsione della Confederazione sono trasmessi ai membri delle commissioni, al più
@@ -1394,21 +1412,21 @@ tardi, un mese prima dell’inizio della sessione.
 3 Se, nella sessione invernale, sono decise spese per l’anno seguente, il bilancio di
 previsione deve esserne completato, ancorché sia già stato approvato.
 4 Il rapporto di gestione indica brevemente a che punto è l’esame delle mozioni trasmesse al Consiglio federale e informa succintamente sui disegni d’atti legislativi o
-di convenzioni internazionali di cui s’occupa l’Amministrazione.128
+di convenzioni internazionali di cui s’occupa l’Amministrazione.130
 5 Il rapporto di gestione dà un breve compendio dello stato di attuazione delle linee
 
-direttive della politica di governo e motiva gli eventuali divari ed i nuovi progetti.129
-Art. 45bis 130
+direttive della politica di governo e motiva gli eventuali divari ed i nuovi progetti.131
+Art. 45bis 132
 1 Dopo l’inizio di una nuova legislatura, il Consiglio federale presenta all’Assemblea
 federale, per conoscenza, un rapporto sulle linee direttive della politica di governo. Il
 rapporto illustra l’adempimento delle direttive nella legislatura precedente; dà una
 
-125
-126
 127
 128
 129
 130
+131
+132
 
 Nuovo testo giusta il n. I della LF del 14 mar. 1974, in vigore dal 20 giu. 1974 (RU 1974
 1051; FF 1973 II 695 778).
@@ -1437,19 +1455,19 @@ di importanza e urgenza secondo queste finalità.
 3 Le linee direttive della politica di governo e il piano finanziario della legislatura
 
 sono coordinati quanto alla materia e alla durata.
-Art. 45ter 131
+Art. 45ter 133
 1 Il rapporto sulle linee direttive della politica di governo è discusso con il piano fi-
 
 nanziario della legislatura separatamente nei due Consigli, però durante la stessa sessione. La priorità di discussione si alterna all’inizio di ogni legislatura.
 2 Le mozioni inerenti ai due rapporti, tempestivamente depositate per essere trattate
 
 dal Consiglio federale, sono esaminate con i rapporti, in seduta plenaria. Il Consiglio
-federale può chiedere di differire la decisione alla sessione seguente.132
+federale può chiedere di differire la decisione alla sessione seguente.134
 Art. 46
 1 I Consigli possono trasmettere ogni oggetto di deliberazione al Consiglio federale
 
 perché riferisca.
-2 ...133
+2 ...135
 3 Per i rapporti fra il Consiglio federale e l’Assemblea federale in caso di trattazione
 di una iniziativa popolare valgono gli articoli 22 e seguenti.
 
@@ -1462,14 +1480,14 @@ Consiglio federale, per avere i necessari chiarimenti.
 
 disegni sottoposti al loro esame.
 
-131
+133
 
 Introdotto dal n. I della LF del 24 giu. 1970 (RU 1970 1253; FF 1969 II 1027). Nuovo
 testo giusta il n. I della LF del 22 giu. 1979 su le linee direttive della politica di governo e
 il piano finanziario, in vigore dal 1° nov. 1979 (RU 1979 1318 1320; FF 1978 II 93 851).
-132 Nuovo testo giusta il n. I della LF del 14 dic. 1984, in vigore dal 15 mag. 1985 (RU 1985
+134 Nuovo testo giusta il n. I della LF del 14 dic. 1984, in vigore dal 15 mag. 1985 (RU 1985
 452 453; FF 1983 III 315 832).
-133 Abrogato dal n. I della LF del 23 mar. 1984 (RU 1984 768; FF 1982 I 1041 II 333).
+135 Abrogato dal n. I della LF del 23 mar. 1984 (RU 1984 768; FF 1982 I 1041 II 333).
 
 26
 
@@ -1477,7 +1495,7 @@ Legge sui rapporti fra i Consigli
 
 171.11
 
-Art. 47a134
+Art. 47a136
 1 Nel caso di un’ordinanza da eseguire in ampia misura fuori dell’Amministrazione
 
 federale, la commissione competente può esigere che il Consiglio federale le sottoponga il disegno per consultazione.
@@ -1485,12 +1503,12 @@ federale, la commissione competente può esigere che il Consiglio federale le so
 3 Le commissioni hanno il diritto di consultare gli atti essenziali, per quanto gli stessi
 
 non servano alla decisione interna del Consiglio federale.
-Art. 47bis 135
+Art. 47bis 137
 1 Per gli affari il cui apprezzamento richiede cognizioni speciali, le commissioni dei
 
 due Consigli sono autorizzate ad aggregarsi dei periti. Qualora debbano essere chieste perizie scritte, la risoluzione è presa dalla commissione, la quale designa anche i
 periti e ne specifica il mandato.
-1bis Per esaminare la fattibilità delle misure proposte, le commissioni possono invitare ad esprimersi i Cantoni e altre cerchie interessate.136
+1bis Per esaminare la fattibilità delle misure proposte, le commissioni possono invitare ad esprimersi i Cantoni e altre cerchie interessate.138
 2 Inoltre, per schiarire circostanze particolarmente difficili, le commissioni possono,
 
 dopo avere sentito il Consiglio federale, invitare alle loro sedute e interrogare i funzionari. I rappresentanti del Consiglio federale hanno il diritto d’assistere a queste
@@ -1498,21 +1516,21 @@ audizioni e di dare informazioni completive.
 3 Per queste audizioni, soltanto il Consiglio federale può sciogliere i funzionari dal
 
 segreto d’ufficio e dal segreto militare e autorizzarli a produrre documenti ufficiali.
-Sono salvi gli articoli 47quater, 47quinquies, 59 e 61.137
+Sono salvi gli articoli 47quater, 47quinquies, 59 e 61.139
 4 Sono parificati ai funzionari gli altri agenti della Confederazione e ogni altra per-
 
 sona cui sia affidato un compito di diritto pubblico della Confederazione.
 5 Nessun danno deve derivare ai funzionari per le loro dichiarazioni veritiere; contro
 
-di essi può essere aperto un procedimento per dichiarazioni fatte davanti alla commissione soltanto previa consultazione di quest’ultima.138
+di essi può essere aperto un procedimento per dichiarazioni fatte davanti alla commissione soltanto previa consultazione di quest’ultima.140
 6 I membri, i segretari e i redattori dei processi verbali delle commissioni sono, dal
 
-canto loro, tenuti a serbare il segreto sulle dichiarazioni fatte dai funzionari e sottoposte al segreto d’ufficio secondo la legge federale del 30 giugno 1927139 sull’ordinamento dei funzionari o al segreto militare, e sui documenti ufficiali segreti pro134
-135
-136
+canto loro, tenuti a serbare il segreto sulle dichiarazioni fatte dai funzionari e sottoposte al segreto d’ufficio secondo la legge federale del 30 giugno 1927141 sull’ordinamento dei funzionari o al segreto militare, e sui documenti ufficiali segreti pro136
 137
 138
 139
+140
+141
 
 Introdotto dal n. I della LF del 22 dic. 1999, in vigore dal 1º giu. 2000 (RU 2000 2093
 2094; FF 1999 2375 292).
@@ -1533,9 +1551,9 @@ RS 172.221.10
 Assemblea federale
 
 dotti. Le dichiarazioni e i documenti cui si applica questa disposizione sono specificati in ciascun caso dal Consiglio federale.
-7 ...140
+7 ...142
 
-VIbis.141 Partecipazione nel campo della politica estera
+VIbis.143 Partecipazione nel campo della politica estera
 Art. 47bisa
 1 I due Consigli seguono gli sviluppi internazionali e accompagnano i negoziati che
 la Svizzera conduce con gli Stati esteri e le organizzazioni internazionali.
@@ -1560,7 +1578,7 @@ accordi internazionali.
 6 Le commissioni informano le altre commissioni permanenti sugli oggetti che con-
 
 cernono il settore di loro competenza. Le altre commissioni permanenti sono consultate. I presidenti delle commissioni coordinano i lavori.
-Art. 47bisb142
+Art. 47bisb144
 1 L’Assemblea federale approva i trattati internazionali.
 2 Il Consiglio federale può concludere autonomamente trattati internazionali se vi è
 
@@ -1568,13 +1586,13 @@ autorizzato da una legge federale o da un trattato internazionale approvato dall
 3 Può anche concludere autonomamente trattati internazionali di portata limitata.
 Sono segnatamente considerati tali i trattati che:
 
-140
-141
+142
+143
 
 Abrogato dal n. II 1 della LF del 14 mar. 1974 (RU 1974 1051; FF 1973 II 695 778).
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 2344;
 FF 1991 III 493 640).
-142 Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000 273 277;
+144 Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1º gen. 2000 (RU 2000 273 277;
 FF 1999 4178 4961).
 
 28
@@ -1605,31 +1623,31 @@ trattati internazionali. Nel caso di trattati internazionali di portata limitata
 5 Presenta ogni anno all’Assemblea federale un rapporto sui trattati da esso conclusi
 e su quelli la cui conclusione è stata delegata a dipartimenti, gruppi o uffici.
 
-VII. Esercizio dell’alta vigilanza sull’amministrazione e sulla giustizia143
-1. Diritti e doveri delle commissioni della gestione144
-Art. 47ter 145
+VII. Esercizio dell’alta vigilanza sull’amministrazione e sulla giustizia145
+1. Diritti e doveri delle commissioni della gestione146
+Art. 47ter 147
 1 Per l’esame dei rapporti di gestione del Consiglio federale, delle aziende e stabili-
 
 menti della Confederazione, nonchè dei Tribunali federali, l’esame e la vigilanza
 particolari circa la gestione dell’amministrazione federale e degli organi giudiziari,
-ogni Consiglio nomina una commissione permanente della gestione.146
+ogni Consiglio nomina una commissione permanente della gestione.148
 2 Ciascuna Commissione della gestione costituisce sezioni permanenti e se del caso
 
 gruppi di lavoro che, nell'ambito del loro mandato, hanno, riguardo alle autorità e
-agli uffici che controllano, gli stessi diritti della Commissione plenaria.147
+agli uffici che controllano, gli stessi diritti della Commissione plenaria.149
 3 Le sezioni lavorano in base a mandati della Commissione plenaria, che è la sola
 
 competente a rivolgere raccomandazioni al Consiglio federale o a sottoporre rapporti
 e proposte al proprio Consiglio. In casi urgenti, le sezioni permanenti possono iniziare un'ispezione senza averne ricevuto il mandato dalla Commissione; nel singolo
 caso, questa può delegare anche le sue altre competenze alla sezione o al gruppo di
-lavoro competenti.148
+lavoro competenti.150
 
-143
-144
 145
 146
 147
 148
+149
+150
 
 Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° feb. 1992 (RU 1992 2344;
 FF 1991 III 493 640).
@@ -1653,7 +1671,7 @@ Assemblea federale
 4 Di regola, i commissari devono appartenere alla medesima sezione almeno due
 
 anni.
-Art 47quater 149
+Art 47quater 151
 1 Nella misura in cui una commissione della gestione lo reputi necessario per apprez-
 
 zare la gestione dell’amministrazione federale, essa ha il diritto di chiedere a tutti i
@@ -1668,7 +1686,7 @@ può, in luogo della produzione dei documenti ufficiali, presentare un rapporto 
 Commissione della gestione ha il diritto di raccogliere informazioni scritte od orali
 presso persone o servizi al di fuori dell'amministrazione federale e chieder loro la
 produzione di documenti. Il diritto di rifiutare la testimonianza in virtù dell'articolo
-42 della legge di procedura civile federale150 è applicabile per analogia.151
+42 della legge di procedura civile federale152 è applicabile per analogia.153
 4 Le prescrizioni e le decisioni delle autorità e degli uffici non possono essere annul-
 
 late né modificate dalle commissioni della gestione o dall’Assemblea federale.
@@ -1678,7 +1696,7 @@ chevolezze che riscontrano nella gestione finanziaria.
 6 L’alta vigilanza sulla giustizia è esercitata in conformità delle prescrizioni speciali
 
 concernenti l’organizzazione dei Tribunali federali.
-Art. 47quinquies 152
+Art. 47quinquies 154
 1 Le commissioni della gestione designano ciascuna tre propri membri che si costi-
 
 tuiscono autonomamente in delegazione permanente.
@@ -1687,14 +1705,14 @@ tuiscono autonomamente in delegazione permanente.
 zione dello Stato e dei servizi d’informazione.
 3 Se i loro diritti non sono sufficienti all’esercizio dell’alta vigilanza in un altro settore dell’amministrazione federale, le commissioni della gestione possono, con decisione maggioritaria dei due terzi dei loro membri rispettivi, conferire alla delegazione il mandato di indagare su una questione concreta.
 
-149
+151
 
 Introdotto dal n. I lett. D della LF del 1° lug. 1966, in vigore dal 1° gen. 1967 (RU 1966
 1363; FF 1965 I 1125 II 713, 1966 1 173).
-150 RS 273
-151 Introdotto dal n. I della LF dell'8 ott. 1993, in vigore dal 1° mar. 1994 (RU 1994 360 361;
+152 RS 273
+153 Introdotto dal n. I della LF dell'8 ott. 1993, in vigore dal 1° mar. 1994 (RU 1994 360 361;
 FF 1992 VI 407, 1993 I 113).
-152 Introdotto dal n. I della LF del 13 dic. 1991, in vigore dal 1° feb. 1992 (RU 1992 641;
+154 Introdotto dal n. I della LF del 13 dic. 1991, in vigore dal 1° feb. 1992 (RU 1992 641;
 FF 1991 I 804 1179).
 
 30
@@ -1707,7 +1725,7 @@ Legge sui rapporti fra i Consigli
 
 segreto d’ufficio o militare, di esigere l’esibizione di documenti da parte di autorità
 della Confederazione, dei Cantoni o da parte di privati, nonché di interrogare privati
-e funzionari federali in qualità di persone chiamate a dare informazioni153 o di testimoni. Può inoltre interrogare funzionari cantonali in qualità di persone chiamate a
+e funzionari federali in qualità di persone chiamate a dare informazioni155 o di testimoni. Può inoltre interrogare funzionari cantonali in qualità di persone chiamate a
 dare informazioni. Per comunicazioni di servizi esteri ufficiali il Consiglio federale può riservare la protezione della fonte. Per la procedura, gli articoli 58 a 64 si applicano per
 analogia.
 5 Le attribuzioni della delegazione non si estendono agli atti di pratiche pendenti de-
@@ -1715,7 +1733,7 @@ analogia.
 stinati direttamente alla formazione dell’opinione del Consiglio federale.
 6 I membri, i segretari e i redattori dei processi verbali della delegazione sono, dal
 
-canto loro, tenuti a serbare il segreto sulle dichiarazioni fatte dai funzionari e sottoposte al segreto d’ufficio secondo l’ordinamento dei funzionari154 o al segreto militare, e sui documenti ufficiali segreti esibiti. Le dichiarazioni e i documenti cui si applica questa disposizione sono specificati in ciascun caso dalla delegazione, sentito il
+canto loro, tenuti a serbare il segreto sulle dichiarazioni fatte dai funzionari e sottoposte al segreto d’ufficio secondo l’ordinamento dei funzionari156 o al segreto militare, e sui documenti ufficiali segreti esibiti. Le dichiarazioni e i documenti cui si applica questa disposizione sono specificati in ciascun caso dalla delegazione, sentito il
 Consiglio federale.
 7 Sentito il Consiglio federale, la delegazione sottopone alle commissioni della ge-
 
@@ -1723,7 +1741,7 @@ stione un rapporto accompagnato da proposte. Sentito il Consiglio federale, le c
 8 Se, eccezionalmente, per ragioni di salvaguardia del segreto, la delegazione non
 
 può sottoporre alle commissioni della gestione né il rapporto, né le proposte, essa rivolge i suoi accertamenti e raccomandazioni direttamente al Consiglio federale.
-Art. 47sexies 155
+Art. 47sexies 157
 1 Le Commissioni della gestione dispongono di un organo parlamentare di controllo
 
 dell’amministrazione.
@@ -1736,13 +1754,13 @@ stessi diritti delle Commissioni della gestione riguardo all’ottenimento di in
 l’approvazione delle Commissioni della gestione, può ricorrere ad esperti conferendo
 loro anche gli stessi diritti.
 
-153
+155
 
 Nuova espressione giusta il n. II della LF del 10 ott. 1997, in vigore dal 1° mar. 1998
 (RU 1998 646 648; FF 1995 I 942 III 347). Di detta modificazione è tenuto conto in tutto
 il presente testo.
-154 RS 172.221.10
-155 Introdotto dal n. I della LF del 22 giu. 1990, in vigore dal 1° ott. 1990 (RU 1990 1531
+156 RS 172.221.10
+157 Introdotto dal n. I della LF del 22 giu. 1990, in vigore dal 1° ott. 1990 (RU 1990 1531
 1532; FF 1990 I 773 798).
 
 31
@@ -1755,13 +1773,13 @@ Assemblea federale
 
 con quello delle altre commissioni di alta vigilanza, nonché con quello degli organi
 di controllo del Consiglio federale.
-Art. 47septies 156 157
+Art. 47septies 158 159
 1 Le commissioni della gestione dispongono d’una segreteria permanente comune.
-Funzionalmente, il segretario è subordinato ai presidenti delle due commissioni.158
-2 ...159
+Funzionalmente, il segretario è subordinato ai presidenti delle due commissioni.160
+2 ...161
 
-2. Diritti e doveri delle commissioni delle finanze160
-Art. 48161
+2. Diritti e doveri delle commissioni delle finanze162
+Art. 48163
 Per l’esame del preventivo e del consuntivo della Confederazione, compresi quelli
 delle sue aziende e stabilimenti, ciascun Consiglio istituisce una commissione permanente delle finanze.
 Art. 49
@@ -1769,12 +1787,10 @@ Art. 49
 
 durata della legislatura, una delegazione, nella quale ciascuna commissione delega
 tre membri e che si costituisce da sé.
-2 Le commissioni delle finanze e la delegazione delle finanze dispongono d’una segretaria permanente comune. Funzionalmente, il segretario è subordinato ai presidenti delle due commissioni.162
+2 Le commissioni delle finanze e la delegazione delle finanze dispongono d’una segretaria permanente comune. Funzionalmente, il segretario è subordinato ai presidenti delle due commissioni.164
 3 I compiti e l’organizzazione della segreteria sono regolati nella legge federale sul
-controllo delle finanze163.164
+controllo delle finanze165.166
 
-156
-157
 158
 159
 160
@@ -1782,6 +1798,8 @@ controllo delle finanze163.164
 162
 163
 164
+165
+166
 
 32
 
@@ -1805,7 +1823,7 @@ Legge sui rapporti fra i Consigli
 
 171.11
 
-Art. 50165
+Art. 50167
 1 Alla
 
 delegazione delle finanze spettano l’esame e il controllo particolareggiati
@@ -1826,7 +1844,7 @@ tempo, degli atti concernenti la gestione finanziaria e di esigere da tutti i se
 schiarimenti utili.
 7 In particolare il controllo delle finanze le fornisce ogni informazione desiderata e, a
 
-tale scopo, le mette a disposizione regolarmente tutti i rapporti di revisione e i processi verbali, tutta la corrispondenza fra il Dipartimento federale delle finanze166 e
+tale scopo, le mette a disposizione regolarmente tutti i rapporti di revisione e i processi verbali, tutta la corrispondenza fra il Dipartimento federale delle finanze168 e
 gli altri Dipartimenti, la Cancelleria federale e i Tribunali federali, come anche tutti i
 decreti del Consiglio federale che concernono la vigilanza sui crediti iscritti in bilancio e, in generale, la gestione finanziaria della Confederazione.
 8 È applicabile l’articolo 47bis capoversi 4 a 6.
@@ -1834,18 +1852,18 @@ decreti del Consiglio federale che concernono la vigilanza sui crediti iscritti 
 10 La delegazione delle finanze comunica alle commissioni della gestione le manchevolezze che riscontra nella gestione finanziaria.
 
 3. ...
-Art. 51 a 53167
+Art. 51 a 53169
 
 4. ...
 
-165
+167
 
 Nuovo testo giusta il n. I lett. D della LF del 1° lug. 1966, in vigore dal 1° gen. 1967
 (RU 1966 1363; FF 1965 I 1125 II 713, 1966 I 173).
-166 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
+168 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
 (non pubblicato).
-167 Abrogati dal n. I della LF del 22 giu. 1990 (RU 1990 1642; FF 1986 II 1149 III 178).
+169 Abrogati dal n. I della LF del 22 giu. 1990 (RU 1990 1642; FF 1986 II 1149 III 178).
 
 33
 
@@ -1853,13 +1871,13 @@ delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti
 
 Assemblea federale
 
-5. Chiarimenti particolari168
-Art. 54169
+5. Chiarimenti particolari170
+Art. 54171
 In casi speciali, un Consiglio può affidare il chiarimento di una questione a una
 commissione che già si occupa dell’oggetto invece che alla Commissione della gestione o alla Commissione delle finanze.
 
-6. Commissioni parlamentari d’inchiesta170
-Art. 55171
+6. Commissioni parlamentari d’inchiesta172
+Art. 55173
 1 Allorché eventi di grande portata nell’amministrazione federale richiedano uno
 speciale schiarimento da parte dell’Assemblea federale, possono essere istituite
 commissioni d’inchiesta d’entrambi i Consigli per accertare i fatti e raccogliere altri
@@ -1869,7 +1887,7 @@ elementi d’apprezzamento.
 con un decreto federale semplice che ne specifica il mandato.
 3 Esse presentano ai loro Consigli un rapporto e proposte.
 
-Art. 56172
+Art. 56174
 1 Ove l’Assemblea federale risolva d’istituire commissioni d’inchiesta, ciascun Con-
 
 siglio nomina la sua commissione secondo il suo regolamento.
@@ -1881,12 +1899,12 @@ direttamente.
 
 amministrativa e giudiziaria alle commissioni d’inchiesta.
 
-168
-
-169
 170
+
 171
 172
+173
+174
 
 34
 
@@ -1906,7 +1924,7 @@ Legge sui rapporti fra i Consigli
 
 171.11
 
-Art. 57173
+Art. 57175
 1 Le due commissioni d’inchiesta possono, con il consenso della maggioranza dei
 
 membri di ciascuna, unirsi per le indagini e la stesura d’un rapporto in comune. Se,
@@ -1915,7 +1933,7 @@ l’inchiesta è continuata separatamente secondo il mandato.
 2 Ove le due commissioni d’inchiesta s’uniscano, sono applicabili per analogia gli
 articoli 17 capoversi 2 e 3, e 18. Del rimanente, esse sono considerate una commissione d’inchiesta secondo la presente legge.
 
-Art. 58174
+Art. 58176
 1 Ciascuna commissione d’inchiesta determina in conformità del suo mandato e della
 presente legge, i provvedimenti procedurali necessari alle indagini.
 2 In particolare, essa può, in conformità delle disposizioni qui appresso, sentire le
@@ -1923,12 +1941,12 @@ presente legge, i provvedimenti procedurali necessari alle indagini.
 persone chiamate a dare informazioni, interrogare testimoni e chiedere la produzione
 di documenti. Inoltre essa è autorizzata ad aggregarsi periti e a fare ispezioni locali.
 In quanto manchino speciali disposizioni sull’assunzione delle prove, sono applicabili per analogia gli articoli 42 a 48 e 51 a 54 della legge federale del 4 dicembre
-1947175 sulla procedura civile.
+1947177 sulla procedura civile.
 3 Sugli atti di procedura più importanti è steso processo verbale. Per l’audizione dei
 
 testimoni è applicabile per analogia l’articolo 7 della legge federale del 4 dicembre
 1947 sulla procedura civile.
-Art. 59176
+Art. 59178
 1 A una commissione d’inchiesta, che li domandi, devono essere forniti tutti i docu-
 
 menti ufficiali dell’amministrazione federale concernenti il caso.
@@ -1938,15 +1956,15 @@ menti ufficiali dell’amministrazione federale concernenti il caso.
 
 i documenti in loro possesso a una commissione d’inchiesta nella misura in cui siano
 sottoposte all’obbligo della testimonianza secondo l’articolo 60.
-Art. 60177
+Art. 60179
 1 Una commissione d’inchiesta può raccogliere informazioni scritte od orali dalle
 autorità e dagli uffici, dai membri di autorità, dai funzionari e dai privati.
 
-173
-174
 175
 176
 177
+178
+179
 
 Nuovo testo giusta il n. I lett. D della LF del 1° lug. 1966, in vigore dal 1° gen. 1967
 (RU 1966 1363; FF 1965 I 1125 II 713, 1966 I 173).
@@ -1966,19 +1984,19 @@ Assemblea federale
 
 1bis Le persone chiamate a dare informazioni devono essere rese attente al loro diritto
 
-di non deporre. 178
+di non deporre. 180
 2 Allorché i fatti non possano essere sufficientemente schiariti in altro modo, una
 
 commissione può ordinare l’audizione formale di testimoni.
 3 Ognuno è tenuto a testimoniare.
 4 Il diritto di non deporre è determinato secondo l’articolo 42 della legge federale del
 
-4 dicembre 1947179 sulla procedura civile.
+4 dicembre 1947181 sulla procedura civile.
 5 Ove dal mandato o dallo sviluppo delle indagini risulti chiaramente che un’in-
 
 chiesta concerne unicamente o principalmente una persona determinata, questa non
 può essere udita come testimonio, mal come persona chiamata a dare informazioni.
-Art. 61180
+Art. 61182
 1 Prima dell’audizione d’un funzionario, devesi stabilire se è sentito come persona
 chiamata a dare informazioni, testimonio oppure perito.
 2 È applicabile l’articolo 47bis; capoversi 4 e 5.
@@ -1991,17 +2009,17 @@ all’obbligo di serbare il segreto militare, dev’essere prima sentito il Cons
 d’inchiesta.
 5 I membri, i segretari e i redattori di processi verbali delle commissioni sono, dal
 
-canto loro, tenuti a serbare il segreto sulle dichiarazioni fatte dai funzionari e sottoposte al segreto d’ufficio secondo la legge federale del 30 giugno 1927181 sull’ordinamento dei funzionari o al segreto militare, e sui documenti ufficiali segreti
+canto loro, tenuti a serbare il segreto sulle dichiarazioni fatte dai funzionari e sottoposte al segreto d’ufficio secondo la legge federale del 30 giugno 1927183 sull’ordinamento dei funzionari o al segreto militare, e sui documenti ufficiali segreti
 prodotti. Le dichiarazioni e i documenti cui si applica questa disposizione sono specificati in ciascun caso dalla commissione, sentito il Consiglio federale.
-Art. 62182
+Art. 62184
 1 Il Consiglio federale ha il diritto d’assistere all’audizione persone chiamate a dare
 
 informazioni e dei testimoni, di porre domande completive e d’esaminare i documenti prodotti, i pareri, i rapporti peritali e i processi verbali d’audizione delle commissioni d’inchiesta.
-178
-179
 180
 181
 182
+183
+184
 
 36
 
@@ -2024,8 +2042,8 @@ porto ai Consigli.
 3 Il Consiglio federale designa uno dei suoi membri quale rappresentante in seno alle
 
 commissioni d’inchiesta. Il rappresentante del Consiglio federale può a sua volta incaricare un agente di collegamento idoneo di assistere alle audizioni o di consultare i
-documenti dell’indagine.183
-Art. 63184
+documenti dell’indagine.185
+Art. 63186
 1 La commissione d’inchiesta stabilisce chi è direttamente toccato nei suoi interessi
 
 dall’inchiesta. Queste persone vengono immediatamente informate della loro condizione di persone direttamente implicate. Esse dispongono parimenti del diritto menzionato nell’articolo 62 capoverso 1, per quanto ne siano implicate.
@@ -2047,23 +2065,23 @@ d’inchiesta.
 5 Il senso delle loro osservazioni, presentate a voce o per scritto, deve essere ripor-
 
 tato fedelmente nel rapporto.
-Art. 64185
+Art. 64187
 1 Chiunque, come testimonio, fa una falsa deposizione o, come perito, fa un falso
 
 accertamento o fornisce una falsa perizia davanti a una commissione d’inchiesta è
-punito in conformità dell’articolo 307 del Codice penale svizzero186.
+punito in conformità dell’articolo 307 del Codice penale svizzero188.
 2 Chiunque, senza una causa legale, nega di fare una dichiarazione o di produrre dei
 
 documenti è punito in conformità dell’articolo 292 del Codice penale svizzero.
-183
+185
 
 Introdotto n. I della LF del 10 ott. 1997, in vigore dal 1° mar. 1998 (RU 1998 646 648;
 FF 1995 I 942 III 347).
-184 Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° mar. 1998 (RU 1998
+186 Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° mar. 1998 (RU 1998
 646 648; FF 1995 I 942 III 347).
-185 Nuovo testo giusta il n. I lett. D della LF del 1° lug. 1966, in vigore dal 1° gen. 1967
+187 Nuovo testo giusta il n. I lett. D della LF del 1° lug. 1966, in vigore dal 1° gen. 1967
 (RU 1966 1363; FF 1965 I 1125 II 713, 1966 I 173).
-186 RS 311.0
+188 RS 311.0
 
 37
 
@@ -2073,11 +2091,11 @@ Assemblea federale
 
 3 Gli atti punibili sono sottoposti alla giurisdizione federale.
 
-Art. 65187
+Art. 65189
 1 Allorché l’Assemblea federale risolve d’istituire commissioni d’inchiesta, le altre
 commissioni parlamentari, permanenti o no, cessano d’occuparsi dei fatti e delle responsabilità che quelle sono incaricate d’accertare.
 2 L'istituzione di commissioni parlamentari d'inchiesta non impedisce l'esecuzione né
-di procedure giudiziarie civili ed amministrative né di istruzioni preparatorie e procedimenti giudiziari in materia penale.188
+di procedure giudiziarie civili ed amministrative né di istruzioni preparatorie e procedimenti giudiziari in materia penale.190
 3 Le indagini della polizia giudiziaria e le inchieste disciplinari
 
 o amministrative
@@ -2085,30 +2103,30 @@ della Confederazione riguardanti fatti che sono oppure sono già stati esaminati
 un'inchiesta parlamentare possono essere avviate unicamente con l'autorizzazione
 delle commissioni d'inchiesta. Le procedure in corso devono essere sospese finché le
 commissioni d'inchiesta non ne autorizzino il proseguimento. Le indagini penali possono riprendere dopo la conclusione dei lavori delle commissioni d'inchiesta, senza
-la loro autorizzazione.189
+la loro autorizzazione.191
 
 4 Se la necessità dell'autorizzazione è controversa, le commissioni d'inchiesta deci-
 
-dono in merito.190
+dono in merito.192
 5 Se le commissioni d'inchiesta sono sciolte, decide una commissione composta dei
 
-presidenti e vicepresidenti dei due Consigli.191
+presidenti e vicepresidenti dei due Consigli.193
 
 VIIbis. Rappresentanza del Consiglio federale
-e della Cancelleria federale nell’Assemblea federale192
-Art. 65bis 193
+e della Cancelleria federale nell’Assemblea federale194
+Art. 65bis 195
 1 D’intesa con il presidente della commissione, i membri del Consiglio federale possono farsi rappresentare nelle commissioni parlamentari dai propri segretari generali
 o capi di gruppi od uffici.
 2 I rappresentanti possono, come i capi di dipartimento, farsi accompagnare da col-
 
 laboratori specializzati.
-187
-188
 189
 190
 191
 192
 193
+194
+195
 
 38
 
@@ -2131,7 +2149,7 @@ Legge sui rapporti fra i Consigli
 
 171.11
 
-Art. 65ter 194
+Art. 65ter 196
 1 Alle deliberazioni dei due Consigli partecipa il capo del dipartimento competente
 
 per l’oggetto in trattazione. In casi eccezionali, il Consiglio federale stabilisce la
@@ -2139,13 +2157,13 @@ rappresentanza.
 2 Il capo di dipartimento può farsi accompagnare da un collaboratore. A richiesta del
 
 capo di dipartimento, al collaboratore potrà essere concessa la parola su affari presupponenti speciali conoscenze tecniche.
-Art 65quater 195
+Art 65quater 197
 Il cancelliere della Confederazione rappresenta gli affari della Cancelleria federale
 nelle commissioni parlamentari e nelle deliberazioni.
 
 VIII. Pubblicazione ed entrata in vigore
-degli atti legislativi196
-Art. 66197 198
+degli atti legislativi198
+Art. 66199 200
 1 Dopo
 
 che un atto legislativo è stato approvato dai due Consigli, la Segreteria
@@ -2156,18 +2174,18 @@ data d’approvazione.
 3 Il Consiglio che aveva la priorità trasmette l’atto legislativo al Consiglio federale,
 affinché provveda alla pubblicazione e all’esecuzione.
 
-Art. 67 a 69199 200
+Art. 67 a 69201 202
 
-194
-195
 196
-
 197
-
 198
+
 199
 
 200
+201
+
+202
 
 Introdotto dall’art. 66 della L del 19 set. 1978 sull’organizzazione dell’amministrazione,
 in vigore dal 1° giu. 1979 (RS 172.010).
@@ -2193,40 +2211,40 @@ Abrogati dall’art. 16 n. 3 della LF del 21 mar. 1986 sulle pubblicazioni uffic
 
 Assemblea federale
 
-IX. Disposizioni finali e transitorie201
-Art. 70202
+IX. Disposizioni finali e transitorie203
+Art. 70204
 La presente legge entra in vigore il 1° dicembre 1962.
-Art. 71203
+Art. 71205
 1 Alla stessa data sono abrogati:
 
 a.
 
-la legge federale del 9 ottobre 1902204 sui rapporti fra il Consiglio nazionale,
+la legge federale del 9 ottobre 1902206 sui rapporti fra il Consiglio nazionale,
 il Consiglio degli Stati e il Consiglio federale, e sulla forma della promulgazione e della pubblicazione delle leggi e dei decreti;
 
 b.
 
-gli articoli 6 a 10 e 15 della legge federale del 27 gennaio 1892205 concernente il modo di procedere per le domande d’iniziativa popolare e le votazioni relative alla revisione della Costituzione federale.
+gli articoli 6 a 10 e 15 della legge federale del 27 gennaio 1892207 concernente il modo di procedere per le domande d’iniziativa popolare e le votazioni relative alla revisione della Costituzione federale.
 
-2 Alla stessa data, la legge federale del 26 marzo 1934206 sulle garanzie politiche e di
+2 Alla stessa data, la legge federale del 26 marzo 1934208 sulle garanzie politiche e di
 polizia in favore della Confederazione è completata come segue:
 
-...207
-Art. 72208
+...209
+Art. 72210
 L’articolo 29 capoversi 1 e 2 nel tenore del 20 giugno 1986 si applica soltanto alle
 iniziative popolari presentate dopo il 1° gennaio 1987.
-
-201
-
-202
 
 203
 
 204
+
 205
+
 206
 207
 208
+209
+210
 
 40
 
@@ -2252,11 +2270,11 @@ Legge sui rapporti fra i Consigli
 
 171.11
 
-Disposizione finale della modificazione del 1° luglio 1966209
-La legge federale del 30 giugno 1927210 sull’ordinamento dei funzionari è completata come segue:
-...211
+Disposizione finale della modificazione del 1° luglio 1966211
+La legge federale del 30 giugno 1927212 sull’ordinamento dei funzionari è completata come segue:
+...213
 
-Disposizioni finali della modificazione del 4 ottobre 1991212
+Disposizioni finali della modificazione del 4 ottobre 1991214
 1 Per gli oggetti la cui prima deliberazione nei due Consigli è terminata prima dell’entrata in vigore della presente legge, in materia di eliminazione delle divergenze è
 applicabile il diritto previgente (art. 14–17). Per tutti gli altri oggetti il nuovo diritto
 è applicabile a partire dall’entrata in vigore della presente legge.
@@ -2264,21 +2282,21 @@ applicabile il diritto previgente (art. 14–17). Per tutti gli altri oggetti il
 prendono tutte le decisioni necessarie affinché il principio costituzionale della parità
 delle lingue ufficiali possa essere attuato in Parlamento.
 
-Disposizione finale della modificazione del 17 giugno 1994213
+Disposizione finale della modificazione del 17 giugno 1994215
 Alle procedure in corso relative alle iniziative dei Cantoni si applica il diritto attualmente in vigore, qualora il Consiglio al quale è attribuita la priorità di trattazione ne
 abbia terminato l'esame al momento dell'entrata in vigore della presente modificazione di legge. A tutte le altre iniziative dei Cantoni si applica il nuovo diritto a partire dall'entrata in vigore della presente modificazione di legge.
 
-Disposizione finale della modificazione del 15 febbraio 2000214
+Disposizione finale della modificazione del 15 febbraio 2000216
 Se su una controversia relativa a pretese derivanti da un rapporto di lavoro in seno ai
 servizi del Parlamento è stata pronunciata una decisione prima dell’entrata in vigore
 della presente modifica legislativa, la procedura di ricorso è retta dal diritto previgente.
 
-209
-210
 211
 212
 213
 214
+215
+216
 
 RU 1966 1363; FF 1965 I 1125 II 713, 1966 I 173.
 RS 172.221.10
