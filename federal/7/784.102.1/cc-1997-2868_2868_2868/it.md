@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868"
 title: "Ordinanza del 6 ottobre 1997 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC)"
 short: "OGC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20040101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 784.102.1
 
 (OGC)
-del 6 ottobre 1997 (Stato 22 dicembre 2003)
+del 6 ottobre 1997 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 22 capoverso 3, 24 capoverso 2, 26 capoverso 2, 62 e 64 della legge
@@ -94,16 +94,20 @@ b.
 interferenza: l’effetto, sulla ricezione in un sistema di radiocomunicazione,
 di un’energia indesiderata provocata da emissione, irradiazione o induzione.
 Esso si manifesta con un peggioramento della qualità di trasmissione oppure
-con una deformazione o una perdita del contenuto dell’informazione che sarebbe disponibile in assenza di questa energia indesiderata.
+con una deformazione o una perdita del contenuto dell’informazione che
+sarebbe disponibile in assenza di questa energia indesiderata.
 
 Capitolo 2: Gestione delle frequenze
 Art. 3
 
 Piano di attribuzione delle frequenze
 
-1 Il piano di attribuzione delle frequenze deriva dall’attribuzione (allocation) di de-
+1 Il
 
-terminate bande di frequenze per l’utilizzazione per uno o più scopi (services) o mediante uno o più sistemi secondo condizioni stabilite con precisione.
+piano di attribuzione delle frequenze deriva dall’attribuzione (allocation) di
+determinate bande di frequenze per l’utilizzazione per uno o più scopi (services) o
+mediante uno o più sistemi secondo condizioni stabilite con precisione.
+
 2 L’Ufficio federale delle comunicazioni (Ufficio federale) stabilisce il piano nazio-
 
 nale di attribuzione delle frequenze e lo sottopone per approvazione alla Commissione delle comunicazioni (Commissione).
@@ -165,9 +169,9 @@ Classi di frequenze
 1 Le frequenze esclusive sono assegnate in una determinata zona d’impiego a un solo
 
 concessionario (classe di frequenze 1).
-2 Le frequenze comuni sono assegnate in una determinata zona d’impiego a un nu-
+2 Le frequenze comuni sono assegnate in una determinata zona d’impiego a un
 
-mero limitato di concessionari (classe di frequenze 2).
+numero limitato di concessionari (classe di frequenze 2).
 3 Le frequenze collettive sono assegnate in una determinata zona d’impiego a un
 
 numero indeterminato di concessionari (classe di frequenze 3).
@@ -204,7 +208,9 @@ Eccezioni all’obbligo di concessione
 a.9 impianti di radiocomunicazione utilizzati su determinate frequente collettive;
 b.
 
-impianti di radiocomunicazione utilizzati in Svizzera per un periodo non superiore a tre mesi da persone con domicilio o sede all’estero, se l’Ufficio federale ha concluso un corrispondente accordo con la competente amministrazione delle telecomunicazioni estera;
+impianti di radiocomunicazione utilizzati in Svizzera per un periodo non
+superiore a tre mesi da persone con domicilio o sede all’estero, se l’Ufficio
+federale ha concluso un corrispondente accordo con la competente amministrazione delle telecomunicazioni estera;
 
 c.10 impianti che in qualità di telefoni senza cordone sono utilizzati sulle corrispondenti frequenze esclusivamente in connessione con una rete di telecomunicazione collegata per filo, quale prolungamento senza filo del collegamento per filo;
 d.11 impianti di radiocomunicazione utilizzati esclusivamente per la ricezione di
@@ -250,12 +256,12 @@ singolo caso come deve aver luogo l’identificazione.
 
 4
 
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999
-376).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999
-376).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999
-376).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 376).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 376).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 376).
 Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 376). Nuovo testo giusta il n. I dell’O
 del 14 giu. 2002 (RU 2002 2121).
 
@@ -265,7 +271,8 @@ Gestione delle frequenze e concessioni
 
 3 Se l’identificazione non è possibile altrimenti o se lo è soltanto con un onere spro-
 
-porzionato, l’autorità concedente può esigere che le sia messo a disposizione il contenuto del traffico di radiocomunicazione.
+porzionato, l’autorità concedente può esigere che le sia messo a disposizione il
+contenuto del traffico di radiocomunicazione.
 Art. 11
 
 Prescrizioni sul traffico di radiocomunicazione
@@ -498,9 +505,9 @@ capacità e al riconoscimento dei certificati esteri.
 
 8
 
-Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4773).
-Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4773).
-Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4773).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4773).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4773).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4773).
 Introdotta dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 
 Gestione delle frequenze e concessioni
@@ -511,13 +518,15 @@ Art. 25
 
 Bande di frequenze e aggiunte all’indicativo di chiamata
 
-L’Ufficio federale determina le bande di frequenze, i tipi di utilizzazione e le aggiunte all’indicativo di chiamata disponibili per le radiocomunicazioni dei radioamatori.
+L’Ufficio federale determina le bande di frequenze, i tipi di utilizzazione e le
+aggiunte all’indicativo di chiamata disponibili per le radiocomunicazioni dei radioamatori.
 Art. 26
 
 Potenza massima all’uscita del trasmettitore
 
 La potenza massima è la potenza media che un trasmettitore può erogare al massimo
-durante un periodo di oscillazione ad alta frequenza nel picco più elevato dell’inviluppo della modulazione.
+durante un periodo di oscillazione ad alta frequenza nel picco più elevato
+dell’inviluppo della modulazione.
 Art. 27
 
 Utilizzazione dell’impianto di radiocomunicazione
@@ -539,9 +548,9 @@ c.
 
 l’impiego di segnali internazionali d’emergenza, d’urgenza e di sicurezza.
 
-3 Se riceve informazioni di un radioamatore destinate a un altro radioamatore, il con-
+3 Se riceve informazioni di un radioamatore destinate a un altro radioamatore, il
 
-cessionario può trasmetterle a quest’ultimo.22
+concessionario può trasmetterle a quest’ultimo.22
 4 L’utilizzazione negli aeromobili è autorizzata con il consenso del pilota a tutte le
 
 altezze di volo.
@@ -569,7 +578,7 @@ di frequenze, i generi di trasmissione e la potenza come pure le caratteristiche
 
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3020).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3020).
-Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4773).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4773).
 Introdotto dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 
 9
@@ -577,11 +586,12 @@ Introdotto dal n. I dell’O del 15 apr. 2000 (RU 2000 1088).
 784.102.1
 b.
 
-Art. 29
-
 Telecomunicazioni
 
 uno schema dei circuiti dei trasmettitori e dei ricevitori non fabbricati industrialmente.
+
+Art. 29
+
 Registrazioni relative al traffico di radiocomunicazione
 
 L’autorità concedente può obbligare il concessionario a effettuare registrazioni relative al proprio traffico di radiocomunicazione.
@@ -590,14 +600,7 @@ Art. 30
 Impianto di radiocomunicazione di un’associazione di radioamatori
 
 Chi vuole utilizzare gli impianti di radiocomunicazione di un’associazione di radioamatori deve essere titolare del corrispondente certificato di capacità.
-Art. 31
-
-Annuario dei radioamatori
-
-1 L’Ufficio federale può allestire un annuario dei radioamatori. L’annuario può es-
-
-sere ottenuto dietro versamento di un emolumento.
-2 L’iscrizione nell’annuario è facoltativa.
+Art. 3125
 
 Sezione 4: Concessione per le prove di radiocomunicazione
 Art. 32
@@ -626,7 +629,11 @@ un verbale, il quale informa in merito allo scopo, alla modalità di esecuzione 
 all’inizio e al termine delle prove.
 2 Il verbale è conservato per tre anni e tenuto a disposizione dell’autorità concedente.
 
+25
+
 10
+
+Abrogato dal n. I dell’O del 19 gen. 2005 (RU 2005 685).
 
 Gestione delle frequenze e concessioni
 
@@ -687,23 +694,23 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 25 marzo 199225 sulle concessioni per le telecomunicazioni;
+l’ordinanza del 25 marzo 199226 sulle concessioni per le telecomunicazioni;
 
 b.
 
-l’ordinanza del DFTCE del 31 marzo 199226 concernente l’ordinanza sulle
+l’ordinanza del DFTCE del 31 marzo 199227 concernente l’ordinanza sulle
 concessioni per le telecomunicazioni;
 
 c.
 
-l’ordinanza del 25 marzo 199227 sugli esami in materia di telecomunicazione
+l’ordinanza del 25 marzo 199228 sugli esami in materia di telecomunicazione
 e di radiodiffusione.
 
 Art. 40
 
 Modifica del diritto vigente
 
-L’ordinanza dell’8 novembre 197828 sulla navigazione interna è modificata come
+L’ordinanza dell’8 novembre 197829 sulla navigazione interna è modificata come
 segue:
 Art. 133 cpv. 1
 Abrogato
@@ -711,24 +718,36 @@ Art. 41
 
 Domande di concessione pendenti
 
-Le domande di concessione inoltrate prima dell’entrata in vigore della presente ordinanza, che sono pendenti al momento dell’entrata in vigore della stessa, sono esaminate e valutate dall’autorità concedente secondo le disposizioni del nuovo diritto.
+Le domande di concessione inoltrate prima dell’entrata in vigore della presente
+ordinanza, che sono pendenti al momento dell’entrata in vigore della stessa, sono
+esaminate e valutate dall’autorità concedente secondo le disposizioni del nuovo
+diritto.
 Art. 42
 
 Concessioni rilasciate secondo il diritto previgente
 
 I diritti e gli obblighi dei titolari di concessioni sottoposte al diritto previgente sono
 retti dalla presente ordinanza. In particolare si applicano i seguenti disciplinamenti:
+
+26
+27
+28
+29
+30
+
+12
+
 a.
 
 la concessione per linee ai sensi dell’articolo 51 dell’ordinanza del 25 marzo
-199229 sulle concessioni per le telecomunicazioni è abrogata con l’entrata in
+199230 sulle concessioni per le telecomunicazioni è abrogata con l’entrata in
 vigore della presente ordinanza;
 
 b.
 
 la concessione per l’installazione di impianti di radiocomunicazione ai sensi
-dell’articolo 49 dell’ordinanza del 25 marzo 1992 sulle concessioni per le telecomunicazioni è sostituita, con l’entrata in vigore della presente ordinanza,
-con la concessione di radiocomunicazione per dimostrazioni;
+dell’articolo 49 dell’ordinanza del 25 marzo 1992 sulle concessioni per le
+telecomunicazioni è sostituita, con l’entrata in vigore della presente ordinanza, con la concessione di radiocomunicazione per dimostrazioni;
 
 c.
 
@@ -736,21 +755,26 @@ la concessione per impianti interni ai sensi dell’articolo 22 dell’ordinanza
 25 marzo 1992 sulle concessioni per le telecomunicazioni è abrogata con
 l’entrata in vigore della presente ordinanza.
 
-Art. 43
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 1998.
-25
-26
-27
-28
-29
-
-12
-
 [RU 1992 873, 1993 2548, 1995 747 5239]
 [RU 1992 1093, 1993 2795, 1994 1764 1932, 1995 1212 3546 5500]
 [RU 1992 889, 1995 3548]
 RS 747.201.1
 [RU 1992 873, 1993 2548, 1995 747 5239]
+
+Gestione delle frequenze e concessioni
+
+Art. 43
+
+784.102.1
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1998.
+
+13
+
+784.102.1
+
+14
+
+Telecomunicazioni

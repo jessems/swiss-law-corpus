@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868"
 title: "Ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication (OGC)"
 short: "OGC"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20040101-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 784.102.1
 
 (OGC)
-du 6 octobre 1997 (Etat le 22 décembre 2003)
+du 6 octobre 1997 (Etat le 1er février 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 22, al. 3, 24, al. 2, 26, al. 2, 62 et 64 de la loi du 30 avril 1997 sur les
@@ -459,8 +459,8 @@ ses hôtes.
 2
 
 Si l’utilisation d’une installation de radiocommunication requiert un certificat de
-capacité, les personnes mentionnées au 1er alinéa ne peuvent utiliser l’installation
-que si elles en détiennent un.
+capacité, les personnes mentionnées à l’al. 1 ne peuvent utiliser l’installation que si
+elles en détiennent un.
 Art. 19a16
 
 Retrait de la concession
@@ -555,7 +555,7 @@ Les personnes physiques qui veulent obtenir une concession de radioamateur doive
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2003 (RO 2003 4773).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4773).
 
 Gestion des fréquences et concessions de radiocommunication
 
@@ -623,10 +623,10 @@ l’accord de l’autorité concédante.22
 21
 22
 
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2003 (RO 2003 4773).
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2003 (RO 2003 4773).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4773).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4773).
 Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2003 (RO 2003 4773).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4773).
 
 9
 
@@ -665,17 +665,7 @@ Installation de radiocommunication d’une association de radioamateurs
 
 Celui qui souhaite utiliser les installations de radiocommunication d’une association
 de radioamateurs doit posséder le certificat de capacité approprié.
-Art. 31
-
-Annuaire des radioamateurs
-
-1
-
-L’office peut établir un annuaire des radioamateurs. Cet annuaire peut être obtenu
-contre versement d’un émolument.
-2
-
-L’inscription dans l’annuaire est facultative.
+Art. 3124
 
 Section 4
 
@@ -701,10 +691,12 @@ télécommunication ne sont autorisés que dans un cadre spatio-temporel et pour
 nombre de clients déterminés par l’autorité concédante.
 
 23
+24
 
 10
 
 Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
+Abrogé par le ch. I de l'O du 19 janv. 2005 (RO 2005 685).
 
 Gestion des fréquences et concessions de radiocommunication
 
@@ -792,31 +784,31 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 25 mars 199224 sur les concessions en matière de télécommunications;
+l’ordonnance du 25 mars 199225 sur les concessions en matière de télécommunications;
 
 b.
 
-l’ordonnance du DFTCE du 31 mars 199225 sur les concessions en matière
+l’ordonnance du DFTCE du 31 mars 199226 sur les concessions en matière
 de télécommunications;
 
 c.
 
-l’ordonnance du 25 mars 199226 sur les examens en matière de télécommunications et de radiodiffusion.
+l’ordonnance du 25 mars 199227 sur les examens en matière de télécommunications et de radiodiffusion.
 
 Art. 40
 
 Modification du droit en vigueur
 
-L’ordonnance du 8 novembre 1978 sur la navigation intérieure27 est modifiée
+L’ordonnance du 8 novembre 1978 sur la navigation intérieure28 est modifiée
 comme suit:
-Art. 13328, 1er al.
+Art. 13329, al. 1
 Abrogé
 
-24
 25
 26
 27
 28
+29
 
 12
 
@@ -846,7 +838,7 @@ sont régis par la présente ordonnance. En particulier:
 a.
 
 la concession de lignes au sens de l’art. 51 de l’ordonnance du 25 mars
-199229 sur les concessions en matière de télécommunications est abrogée
+199230 sur les concessions en matière de télécommunications est abrogée
 lors de l’entrée en vigueur de la présente ordonnance;
 
 b.
@@ -864,7 +856,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-29
+30
 
 [RO 1992 873, 1993 2548, 1995 747 5239]
 
