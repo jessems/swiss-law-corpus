@@ -1,0 +1,61 @@
+---
+jurisdiction: "GE"
+number: "M 3 25.03"
+title: "Règlement relatif au fonds cantonal des épizooties"
+lang: "fr"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/171138/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31012"
+format: "pdf"
+---
+
+Règlement relatif au fonds cantonal des
+épizooties
+
+M 3 25.03
+
+Tableau historique
+du 19 décembre 1990
+(Entrée en vigueur : 5 janvier 1991)
+
+Le CONSEIL D'ETAT de la République et canton de Genève
+arrête :
+Art. 1 Autorité compétente
+Le département des finances (1) est chargé de l'encaissement de la taxe sur les chiens de 4 F par animal et par an au profit du fonds cantonal des épizooties.
+Art. 2 Composition
+1 La commission de contrôle du fonds des épizooties est composée de :
+a) un représentant des éleveurs de bovins;
+b) un représentant des éleveurs de chevaux;
+c) un représentant des éleveurs de menu bétail;
+d) un représentant d'AgriGenève; (2)
+e) le chef du service de l'agriculture du département du territoire;
+f) le vétérinaire cantonal, à titre consultatif.
+2 La commission se réunit une fois par an.
+Art. 3 Clause abrogatoire
+Le règlement relatif au fonds cantonal des épizooties, du 10 juin 1950, est abrogé.
+
+RSG
+
+Intitulé
+
+M 3 25.03
+
+R relatif au fonds cantonal des épizooties
+
+Date d'adoption
+
+Entrée en vigueur
+
+19.12.1990
+
+05.01.1991
+
+22.12.1993
+06.12.200447
+
+01.01.1994
+01.01.2005
+
+Modifications :
+1. n.t. : dénomination du département (1, 2/1e)
+2. n.t. : 2/1d
