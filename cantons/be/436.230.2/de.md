@@ -1,0 +1,26 @@
+---
+jurisdiction: "BE"
+number: "436.230.2"
+title: "Reglement über den Studiengang und die Prüfungen der Nebenfachstudierenden aus der Phil.-Hist-Fakultät an der Rechtswissenschaftlichen Fakultät der Universität Bern (RSP NF RWF) vom 23. August 2001"
+lang: "de"
+version: "2002-01-01"
+source: "https://www.lexfind.ch/tolv/114035/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21021"
+format: "pdf"
+---
+
+436.230.2
+25. Oktober 2001
+
+Reglement
+über den Studiengang und die Prüfungen der Nebenfachstudierenden
+aus der Phil.-Hist-Fakultät an der Rechtswissenschaftlichen Fakultät
+der Universität Bern (RSP NF RWF) vom 23. August 2001
+Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes [BSG 103.1] in der Bernischen
+Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+Der Erlass kann bei folgender Stelle bezogen werden:
+Dekanat der Rechtswissenschaftlichen Fakultät
+Hochschulstrasse 4
+3012 Bern
+Anhang
+25. 10. 2001 R BAG 02–59, in Kraft am 1. 1. 2002
