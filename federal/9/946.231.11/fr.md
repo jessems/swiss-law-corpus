@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2004-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20040715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20040715-fr-pdf-a.pdf"
+version: "2004-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20040719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20040719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 20 juillet 2004)
+du 29 novembre 2002 (Etat le 13 juillet 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -236,6 +236,7 @@ Bulgarie
 Canada
 Chine
 Communauté européenne
+Congo
 Corée du Sud
 Côte d’Ivoire
 Croatie
@@ -246,8 +247,8 @@ Guinée
 Guyana
 Inde
 Israël
-Japon
 
+Japon
 Laos
 Lesotho
 Malaisie
@@ -279,5 +280,4 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mise à
 jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
 (RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075),
-du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387) et du 13 juillet 2004
-(RO 2004 3449).
+du 4 mai 2004 (RO 2004 2415) et du 30 juin 2004 (RO 2004 3387).
