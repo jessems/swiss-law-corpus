@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20021001-fr-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20021101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20021101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 15 octobre 2002)
+du 20 septembre 1999 (Etat le 12 novembre 2002)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -164,6 +164,11 @@ autres que de rentea
 pour la fabrication de
 fourrages pour animaux
 autres que de rentea
+pour la fabrication de
+denrées alimentaires ou
+comme aliment de
+complément pour les
+jeunes animaux
 
 —.10
 
@@ -192,6 +197,9 @@ Viandes et abats comestibles des
 Viandes et abats comestibles de lapins
 10 00 ou de lièvres ou de gibier, congelés
 90 10
+0404.
+Lactosérum en poudre, déminéralisé
+10 00
 
 Taux du droit
 Fr. par 100
@@ -200,6 +208,8 @@ kg brut
 —.10
 
 —.10
+
+50.—
 
 a
 
@@ -221,8 +231,8 @@ du 28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448), du 29 oct. 200
 du 20 déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327), du 27 mars 2002
 (RO 2002 568), du 29 mai 2002 (RO 2002 1472), du 31 mai 2002 (RO 2002 1473
 1475), du 27 juin 2002 (RO 2002 1768), du 28 juin 2002 (RO 2002 1927), du 20 août
-2002 (RO 2002 2711), du 13 sept. 2002 (RO 2002 3000) et du 30 sept. 2002
-(RO 2002 3173).
+2002 (RO 2002 2711), du 13 sept. 2002 (RO 2002 3000), du 30 sept. 2002
+(RO 2002 3173) et du 30 oct. 2002 (RO 2002 3479).
 
 3
 
@@ -236,15 +246,12 @@ Désignation de la marchandise
 
 Emploi
 
-0404.
+0405.
 
-Lactosérum en poudre, déminéralisé
+Beurre de chèvre
 
 pour la fabrication de
-denrées alimentaires ou
-comme aliment de
-complément pour les
-jeunes animaux
+produits pharmaceutiques
 œufs de transformation
 destinés à l’industrie
 alimentaire
@@ -273,8 +280,7 @@ pour la fabrication de
 confitures
 pour la mise en œuvre
 
-10 00
-
+10 19
 0407.
 
 Oeufs d’oiseaux, en coquilles, frais
@@ -333,7 +339,7 @@ Remarques
 
 4
 
-50.—
+20.––
 
 Sont considérés comme animaux de rente : les animaux des espèces chevaline, bovine,
 porcine, ovine et caprine, ainsi que les lapins et les volailles domestiques
@@ -363,7 +369,7 @@ Désignation de la marchandise
 
 Emploi
 
-1001
+1001.
 
 Froment (blé) dur, non dénaturé
 
@@ -384,12 +390,12 @@ pour usages techniques
 
 *10 39
 
-1001
+1001.
 
 Froment (blé) dur, non dénaturé
 10 39
 
-1001
+1001.
 
 Froment (blé) dur, non dénaturé
 *10 39
@@ -477,7 +483,7 @@ porcine, ovine et caprine, ainsi que les lapins et les volailles domestiques
 
 Remarques
 
-1001
+1001.
 
 L’allégement douanier est octroyé si, en moyenne, au cours d’un trimestre
 civil, au moins 64% de produits de la mouture sont extraits du blé dur et utilisés conformément à l’engagement d’emploi
@@ -1618,7 +1624,7 @@ substance pharmaceutique de base «Sadenosil-L-metionina
 10 10
 2001.
 90 91
-2001
+2001.
 90 99
 2002.
 90 10
@@ -1629,7 +1635,7 @@ substance pharmaceutique de base «Sadenosil-L-metionina
 40 10
 51 10
 90 11
-2005
+2005.
 9011
 2008.
 20 00
@@ -1868,7 +1874,7 @@ pour le tannage
 —.03
 
 90 98
-3906
+3906.
 
 Copolymère par greffage d’acrylonitrile90 90 méthacrylate sur un élastomère de
 butadiène-acrylonitrile
@@ -1879,7 +1885,7 @@ Autres plaques, feuilles et pellicules en
 99 00 associées à d’autres matières, sans
 support
 
-3920
+3920.
 
 Masse fibreuse formée de fibrilles
 10.00 en polyéthylène, sous forme de plaques
