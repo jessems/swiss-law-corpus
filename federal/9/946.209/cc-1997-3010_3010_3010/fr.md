@@ -4,21 +4,20 @@ sr: "946.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010"
 title: "Ordonnance du 8 décembre 1997 instituant des mesures à l'encontre de la Sierra Leone"
 lang: "fr"
-version: "2003-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20031016/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20031016-fr-pdf-a.pdf"
+version: "2004-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20040407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20040407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209
 Ordonnance
 instituant des mesures à l’encontre de la Sierra Leone
-du 8 décembre 1997 (Etat le 28 octobre 2003)
+du 8 décembre 1997 (Etat le 6 avril 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
 internationales (loi sur les embargos)1,2
 arrête:
-
 Art. 13
 
 Vente et exportation de marchandises
@@ -28,9 +27,11 @@ Vente et exportation de marchandises
 vente, l’exportation et le transport, à destination de la Sierra Leone,
 d’armements et de matériel connexe de tous types, y compris d’armes et de munitions, de véhicules et d’équipements militaires, d’équipements paramilitaires ainsi
 que les pièces détachées y afférentes sont interdits.
-2 Le Secrétariat d’Etat à l’économie (seco) peut toutefois autoriser la vente et
-l’exportation des armements et du matériel connexe cités à l’al. 1:
 
+2 Le
+
+Secrétariat d’Etat à l’économie (seco) peut toutefois autoriser la vente et
+l’exportation des armements et du matériel connexe cités à l’al. 1:
 a.
 
 à l’usage du Gouvernement sierra-léonais, à condition que l’importation en
@@ -38,9 +39,9 @@ Sierra Leone se fasse par les points d’entrée définis dans l’annexe;
 
 b.
 
-à l’usage exclusif, en Sierra Leone, du Groupe d’observateurs militaires de
-la Communauté économique des Etats de l’Afrique de l’Ouest (ECOMOG)
-ou de l’Organisation des Nations Unies.
+à l’usage exclusif, en Sierra Leone, du Groupe d’observateurs militaires de la
+Communauté économique des Etats de l’Afrique de l’Ouest (ECOMOG) ou
+de l’Organisation des Nations Unies.
 
 Art. 2
 
@@ -82,10 +83,10 @@ Entrée en Suisse et transit
 
 l’annexe 2.8
 2 L’entrée ou le passage en transit de l’une quelconque de ces personnes en Suisse
+
 peuvent néanmoins être autorisés par l’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)9 pour des raisons humanitaires avérés ou à des fins
 compatibles avec le rétablissement du gouvernement démocratiquement élu et le
 retour à l’ordre constitutionnel en Sierra Leone.
-
 Art. 3a10
 
 Contrôles
@@ -97,13 +98,14 @@ Art. 411
 
 Dispositions pénales
 
-1 Quiconque aura violé les dispositions des art. 1 et 3 sera puni conformément à
+1 Quiconque aura violé les dispositions des art. 1 et 3 sera puni conformément à l’art.
 
-l’art. 9 de la loi sur les embargos.12
+9 de la loi sur les embargos.12
 2 Le seco est chargé de la poursuite et du jugement des infractions
 
 au sens des art. 9
 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+
 3 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
 Art. 5 à 713
@@ -118,16 +120,16 @@ Art. 5 à 713
 
 2
 
-Introduit par le ch. I de l’O du 23 août 2000 (RO 2000 2120). Abrogé par le ch. I de l'O
+Introduit par le ch. I de l’O du 23 août 2000 (RO 2000 2120). Abrogé par le ch. I de l’O
 du 15 oct. 2003 (RO 2003 3767).
-Nouvelle teneur selon le ch. I de l'O du 15 oct. 2003 (RO 2003 3767).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2003 (RO 2003 3767).
 La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
 15 juin 1998 sur les publications officielles (RS 170.512.1).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3968).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3968).
-Nouvelle teneur selon le ch. I de l'O du 15 oct. 2003 (RO 2003 3767).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2003 (RO 2003 3767).
 Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3968).
 
 Mesures à l’encontre de la Sierra Leone
@@ -163,13 +165,12 @@ Annexe 117 18
 (art. 1, al. 2)
 
 Points d’entrée sur le territoire sierra-léonais
+–
 
 17
 18
 
 4
-
-–
 
 Kambia et Kabala (à partir de la République de Guinée)
 
@@ -191,8 +192,7 @@ Mesures à l’encontre de la Sierra Leone
 Annexe 219
 (art. 3, al. 1)
 
-Liste des personnes visées par l’interdiction d’entrée
-et de transit
+Liste des personnes visées par l’interdiction d’entrée et de transit
 The Supreme Council of the Armed Forces Revolutionary Council
 Name
 
@@ -203,8 +203,6 @@ BANGURA, Kandeh Sorie-Sebba/Mr.
 BANGURA, K./Sergeant
 BANGURA, Momoh/Corporal
 BOB-LAHAI, Hector/Lance Corporal
-BOKARIE, Sam/Colonel, aka
-Commander Moskita
 BRIMA, Alex Tamba/Staff Sergeant
 
 Arrested
@@ -212,7 +210,6 @@ Arrested
 CATER-TARAWALLIE, J.B./Major
 COLLINS, Eldred/Lieutenant
 
-Revolutionary United Front (RUF)
 Principal Liaison Officer II, Works and
 Labour, Sierra Tel, Customs and Excise,
 SALPOST
@@ -242,23 +239,19 @@ Member of the People’s Army Leadership
 MASSAQUOI, Gibril/Colonel
 Arrested
 MUNU, Abdulai Michael/Mr.
-SANKOH, Foday Sayabana/Corporal
-Deputy Chairman of the Supreme Council
-of AFRC, Deputy Head of State and
-Deputy Commander-in-Chief
 SANKOH, Haroun S./Mr.
-19
-
-Intoduite par le ch. II de l’O du 15 oct. 2003 (RO 2003 3767).
-
-5
-
-946.209
-
 SESAY, Abdul M./Lance Corporal
 SESAY, Ibrahim D./Lance Corporal
 SESAY, Issa H./Colonel
 TURAY, Sulaiman/Sergeant
+19
+
+Intoduite par le ch. II de l’O du 15 oct. 2003 (RO 2003 3767). Nouvelle teneur selon le
+ch. I de l'O du DFE du 31 mars 2004 (RO 2004 1785).
+
+5
+
+946.209
 WOMANDIA, Lawrence S./Captain
 
 Commerce extérieur
@@ -278,10 +271,9 @@ Secretary of State, Finance
 Secretary of State, Foreign Affairs &
 International Cooperation
 Secretary of State, Religious Affairs
-Secretary of State, Information,
-Tourism and Cultural Affairs
-Secretary of State,
-Development & Economic Planning
+Secretary of State, Information, Tourism
+and Cultural Affairs
+Secretary of State, Development & Economic Planning
 Secretary of State, Northern Region
 Secretary of State, Education
 
@@ -303,22 +295,26 @@ Attorney General & Secretary of State,
 Judicial Matters
 MANSARAY, A.Y.K./Captain
 Secretary of State, Eastern Region
-OSHO-WILLIAMS, Cecil Akindele/Mr. Secretary of State,
-Transport & Communications
+OSHO-WILLIAMS, Cecil Akindele/Mr. Secretary of State, Transport & Communications
 SESAY, UmaruDin/Mr.
 Secretary of State, Recreational Sports
 THOMAS, Paul/Captain
 Secretary of State, Marine Resources
 
 Others
-KAMARA, Allieu Badara/Mr.
-TURAY, Gabriel/Major
-MILTON, John E./Major
+Name
 
-6
+Title
+
+KAMARA, Allieu Badara/Mr.
 
 Under-Secretary of State, Information &
 Spokesman
 Under-Secretary of State, Foreign Affairs
 & International Cooperation
 Acting Director of Information
+
+TURAY, Gabriel/Major
+MILTON, John E./Major
+
+6
