@@ -4,8 +4,8 @@ sr: "916.146"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182"
 title: "Ordonnance du 28 mai 1997 sur le contrôle du commerce des vins"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20020601-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le contrôle du commerce des vins
 
 916.146
 
-du 28 mai 1997 (Etat le 11 juin 2002)
+du 28 mai 1997 (Etat le 24 juin 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 68, al. 3, 69, 177, al. 1, et 180, al. 3, de la loi du 29 avril 1998 sur
@@ -68,7 +68,7 @@ Nouvelle teneur selon le ch. I 9 de l’O du 7 déc. 1998 (RO 1999 303).
 3
 Nouvelle teneur selon le ch. I 9 de l’O du 7 déc. 1998 (RO 1999 303).
 4
-Nouvelle teneur selon le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1382).
 
 1
@@ -112,16 +112,17 @@ Inventaire
 
 produits, en indiquant les quantités pour chaque sorte de produit et pour chaque dénomination spécifique, de même que pour chaque millésime si le produit est mis en
 vente avec une telle indication.
-2 L’inventaire doit être établi chaque année au 30 juin, signé et envoyé à la direction
+2 L’inventaire doit être établi chaque année au 31 décembre, signé et envoyé à la
+direction le 15 janvier suivant au plus tard.5
 
-le 15 juillet au plus tard.
-Art. 55
+Art. 56
 
 Exceptions
 
 Les art. 1 à 4 ne s’appliquent pas:
 
 5
+6
 
 2
 
@@ -138,10 +139,19 @@ aux producteurs qui transforment et vendent leurs propres produits, qui
 n’achètent pas plus de 20 hl par an en provenance de la même région de
 production et qui font l’objet d’un contrôle cantonal équivalent. L’Office fédéral de l’agriculture décide sur demande de l’équivalence du contrôle cantonal.
 
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
+(RO 2003 1761).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1382).
 
 Contrôle du commerce des vins
+
+916.146
+
+Section 2a7 Exception à l’inscription au registre du commerce
+Art. 5a
+Les producteurs définis à l’art. 5, let. b, ne sont pas soumis à l’obligation de
+s’inscrire au registre du commerce selon l’art. 68, al. 1, let. a, de la loi sur l’agriculture.
 
 Section 3
 
@@ -150,8 +160,6 @@ Organes de contrôle
 Art. 6
 
 Commission et direction
-
-916.146
 
 Les organes chargés du contrôle de la comptabilité et des caves sont:
 a.
@@ -166,12 +174,12 @@ Art. 7
 
 Composition de la commission
 
-1 La commission se compose de dix membres et de neuf suppléants au maximum.6
+1 La commission se compose de dix membres et de neuf suppléants au maximum.8
 
-Ils sont nommés par le Département fédéral de l’économie7 (département) pour une
+Ils sont nommés par le Département fédéral de l’économie9 (département) pour une
 période de quatre ans. Le département désigne la présidente ou le président.
 2 Les organisations de consommateurs sont représentées dans la commission par
-deux membres.8 Les autres membres ainsi que leurs suppléants appartiennent aux
+deux membres.10 Les autres membres ainsi que leurs suppléants appartiennent aux
 milieux intéressés de l’économie vinicole. La présidente ou le président ne doit pas
 nécessairement appartenir à ces milieux.
 3 Un représentant de l’Office fédéral de l’agriculture, un représentant de l’Office fédéral de la santé publique et un représentant des autorités cantonales chargées du
@@ -183,6 +191,11 @@ Art. 8
 Attributions de la commission
 
 1 La commission a notamment les attributions suivantes:
+
+7
+8
+9
+10
 
 a.
 
@@ -196,34 +209,29 @@ c.
 
 conseiller la direction en ce qui concerne l’application de la présente ordonnance;
 
-d.
-
-surveiller la direction dans l’application de la présente ordonnance;
-
-e.9 formuler des requêtes en matière de protection des appellations au sens de
-l’art. 67, al. 1, de la loi du 29 avril 1998 sur l’agriculture.
-2 Le département peut confier d’autres attributions à la commission.
-
-6
-7
-8
-9
-
+Introduite par le le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
+(RO 2003 1761).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1382).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle teneur selon le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1382).
-Introduite par le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1382).
 
 3
 
 916.146
 
-Art. 9
+d.
 
 Police des denrées alimentaires et de divers objets usuels
+
+surveiller la direction dans l’application de la présente ordonnance;
+
+e.11 formuler des requêtes en matière de protection des appellations au sens de
+l’art. 67, al. 1, de la loi du 29 avril 1998 sur l’agriculture.
+2 Le département peut confier d’autres attributions à la commission.
+
+Art. 9
 
 Attributions de la direction
 
@@ -238,64 +246,60 @@ b.
 
 effectuer le contrôle de la comptabilité et des caves;
 
-c.10 porter plainte auprès du canton compétent, lorsqu’un délit au sens de l’art.
-172, al. 1 de la loi sur l’agriculture11 a été constaté;
+c.12 porter plainte auprès du canton compétent, lorsqu’un délit au sens de l’art.
+172, al. 1 de la loi sur l’agriculture13 a été constaté;
 d.
 
 remettre chaque année à l’Office fédéral de l’agriculture un résumé des inventaires selon l’article 4;
 
-e.12 percevoir les émoluments conformément au tarif d'émoluments;
+e.14 percevoir les émoluments conformément au tarif d’émoluments;
 f.
 
 établir le rapport de gestion à l’intention de la commission;
 
-g.13
-
-envoyer, par écrit et dans les plus brefs délais, des rappels aux entreprises
+g.15 envoyer, par écrit et dans les plus brefs délais, des rappels aux entreprises
 annoncées auprès d’elle qui n’ont pas envoyé l’inventaire ou communiqué
 leur chiffre d’affaires dans le délai imparti ou qui n’ont pas versé les émoluments requis et percevoir un émolument de sommation allant de 20 à 200
 francs;
-
-h.14 contrôler les documents d’accompagnement requis par l’Union européenne
+h.16 contrôler les documents d’accompagnement requis par l’Union européenne
 pour l’exportation et annoncer dans les plus brefs délais les éventuelles infractions à l’Office fédéral de l’agriculture.
 2 La direction peut se charger de tâches qui sont dans l’intérêt de la branche viticole,
 notamment de relevés statistiques, contre paiement des frais. Un tel mandat requiert
-l’approbation de la commission.15
+l’approbation de la commission.17
 
-Art. 9a16
-
-Emoluments
-
-La commission établit un tarif d’émoluments. Celui-ci doit être approuvé par le département..
-
-10
 11
 12
 13
 14
 15
 16
+17
 
 4
 
+Introduite par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1382).
 Nouvelle teneur selon le ch. I 9 de l’O du 7 déc. 1998 (RO 1999 303).
 RS 910.1
-Nouvelle teneur selon le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1382).
-Introduite par le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+Introduite par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1382).
-Introduite par le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+Introduite par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1382).
-Introduit par le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1382).
-Introduit par le ch. I 9 de l’O du 7 déc. 1998 (RO 1999 303). Nouvelle teneur selon le
-ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1382).
 
 Contrôle du commerce des vins
 
-Art. 10
+Art. 9a18
 
 916.146
+
+Emoluments
+
+La commission établit un tarif d’émoluments. Celui-ci doit être approuvé par le département..
+Art. 10
 
 Coopération avec les autorités
 
@@ -311,8 +315,8 @@ agricole ou à celles sur les denrées alimentaires observée dans le cadre de s
 
 4 Sur demande, les services fédéraux et cantonaux transmettent à la commission et à
 
-la direction tout renseignement utile à leur activité.17
-Art. 1118
+la direction tout renseignement utile à leur activité.19
+Art. 1120
 
 Section 4
 
@@ -339,36 +343,35 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-17
 18
 19
 20
 
-a.
-
-l’ordonnance du 12 mai 195919 sur le commerce des vins;
-
-b.
-
-l’ordonnance du DFI du 1er juillet 196120 sur le commerce des vins.
-
+Introduit par le ch. I 9 de l’O du 7 déc. 1998 (RO 1999 303). Nouvelle teneur selon le
+ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1382).
 Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1382).
-Abrogé par le ch. I de l'O du 8 mars 2002 (RO 2002 1382).
-[RO 1959 453, 1982 323, 1984 340, 1991 370 annexe ch. 9]
-[RO 1961 630, 1982 1236]
+Abrogé par le ch. I de l’O du 8 mars 2002 (RO 2002 1382).
 
 5
 
 916.146
 
-Art. 15
-
 Police des denrées alimentaires et de divers objets usuels
+
+a.
+
+l’ordonnance du 12 mai 195921 sur le commerce des vins;
+
+b.
+
+l’ordonnance du DFI du 1er juillet 196122 sur le commerce des vins.
+
+Art. 15
 
 Modification du droit en vigueur
 
-L’ordonnance du 23 décembre 197121 sur la viticulture et le placement des produits
+L’ordonnance du 23 décembre 197123 sur la viticulture et le placement des produits
 viticoles est modifiée comme suit:
 Art. 18, 1er et 2e al.
 ...
@@ -382,13 +385,12 @@ Les entreprises qui, au moment de l’entrée en vigueur de la présente ordonna
 sont titulaires d’un permis d’exercer le commerce des vins selon l’ancien droit et qui
 sont tenues de notifier leur activité conformément à la présente ordonnance, sont
 considérées comme inscrites, au sens de l’article 1er. Il en va de même des entreprises titulaires d’un permis provisoire.
-Art. 16a22
+Art. 16a24
 
 Disposition transitoire concernant la modification du 8 mars 2002
 
-Les producteurs qui sont nouvellement soumis au contrôle doivent s’annoncer
-jusqu’au 31 décembre 2002 auprès de l’organe de contrôle visé à l’art. 6 ou, si
-l’art. 5, let. b, est applicable, auprès de l’organe de contrôle cantonal.
+Les producteurs qui sont nouvellement soumis au contrôle doivent s’annoncer jusqu’au 31 décembre 2002 auprès de l’organe de contrôle visé à l’art. 6 ou, si l’art. 5,
+let. b, est applicable, auprès de l’organe de contrôle cantonal.
 Art. 17
 
 Entrée en vigueur
@@ -397,9 +399,13 @@ La présente ordonnance entre en vigueur le 1er juillet 1997.
 
 21
 22
+23
+24
 
 6
 
+[RO 1959 453, 1982 323, 1984 340, 1991 370 annexe ch. 9]
+[RO 1961 630, 1982 1236]
 [RO 1972 56 219, 1976 2042, 1980 355 ch. I 2, 1981 362, 1987 2498, 1993 1462, 1995
 2002, 1996 3087, 1997 1182 art. 15. RO 1999 295 art. 5 let. a]
 Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
