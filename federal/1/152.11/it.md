@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinanza dell' 8 settembre 1999 relativa alla legge federale sull'archiviazione (Ordinanza sull'archiviazione, OLAr)"
 short: "OLAr"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sull’archiviazione
 152.11
 
 (Ordinanza sull’archiviazione, OLAr)
-dell’8 settembre 1999 (Stato 28 dicembre 2001)
+dell’8 settembre 1999 (Stato 14 gennaio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 26 giugno 19981 sull’archiviazione (legge, LAr),
@@ -96,8 +96,8 @@ l’ultima aggiunta di documenti.
 
 il servizio tenuto ad offrire i suoi documenti possa dimostrare di avere ancora bisogno di essi.
 3 Categorie particolari di documenti vengono offerte rispettivamente versate subito
-dopo la stesura o la firma, gli accordi internazionali attraverso la Direzione del diritto internazionale pubblico. I dettagli sono disciplinati nelle corrispondenti istruzioni dell’Archivio federale.
 
+dopo la stesura o la firma, gli accordi internazionali attraverso la Direzione del diritto internazionale pubblico. I dettagli sono disciplinati nelle corrispondenti istruzioni dell’Archivio federale.
 Art. 5
 
 Modalità dell’obbligo di offerta e del versamento per i servizi
@@ -109,8 +109,11 @@ tenuti ad offrire i loro documenti
 preparati in modo tale da poter essere valutati ai fini della determinazione del loro
 valore archivistico e se del caso archiviati senza ulteriori oneri.
 2 Il servizio tenuto ad offrire i suoi documenti propone i documenti che hanno un
+
 valore archivistico dal profilo giuridico e amministrativo.
-3 Le esigenze di termini di protezione particolari giusta l’articolo 12 della legge devono essere indicate già al momento dell’offerta dei documenti.
+3 Le esigenze di termini di protezione particolari giusta l’articolo 12 della legge de-
+
+vono essere indicate già al momento dell’offerta dei documenti.
 4 I dettagli relativi all’obbligo di offerta e al versamento sono disciplinati per mezzo
 di istruzioni emanate dall’Archivio federale.
 
@@ -130,7 +133,6 @@ Determinazione del valore archivistico
 (art. 7 e 8 LAr)
 
 1 L’Archivio federale decide, tenuto conto delle proposte fatte dal servizio tenuto ad
-
 offrire i suoi documenti, in merito all’archiviazione permanente dei documenti. Giudica i documenti offerti dal profilo storico e dei principi dell’archiviazione.
 2 Se l’Archivio federale e il servizio tenuto ad offrire i suoi documenti non giungono
 
@@ -308,11 +310,13 @@ conformemente all’articolo 12 capoverso 2 della legge.
 Diritti fondamentali
 
 2 Se un interesse pubblico o privato preponderante degno di protezione si oppone
+
 alla consultazione da parte di terzi, il termine di protezione ordinario di cui all’articolo 9 della legge può essere prorogato per determinate categorie di archivi o nel
 caso particolare. Per le categorie, il termine di protezione prorogato è, di principio,
 complessivamente di 50 anni.
-3 Un interesse pubblico preponderante degno di protezione si oppone alla consultazione se quest’ultima è suscettibile di:
+3 Un interesse pubblico preponderante degno di protezione si oppone alla consulta-
 
+zione se quest’ultima è suscettibile di:
 a.
 
 mettere in pericolo la sicurezza interna o esterna della Confederazione;
@@ -342,11 +346,13 @@ Richieste di consultazione in generale
 (art. 9, 11, 12 e 13 LAr)
 
 1 La consultazione degli archivi può essere richiesta oralmente o per scritto.
-2 Le richieste di consultazione durante il termine di protezione devono essere motivate per scritto.
+2 Le richieste di consultazione durante il termine di protezione devono essere moti-
+
+vate per scritto.
 3 Nel caso di richieste di consultazione di documenti soggetti ancora al termine di
+
 protezione occorre se del caso provare che essi erano già accessibili al pubblico,
 sempre che l’accesso al pubblico non sia disciplinato per legge.
-
 Art. 16
 
 Richieste di consultazione durante il termine di protezione prorogato
@@ -595,138 +601,267 @@ RS 510.411. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Ordinanza sull’archiviazione
 
-Allegato 1
+Allegato 110
 (art. 2 cpv. 1)
 
 Elenco degli organi federali
-(art. 1 cpv. 1 lett. b-d LAr)
-a.
+(art. 1 cpv. 1 lett. b–d LAr)
+a. Unità amministrative dell’Amministrazione federale centrale:
+Conformemente all’allegato dell’ordinanza del 25 novembre 199811 sull’organizzazione del Governo e dell’Amministrazione.
+b. Unità amministrative dell’Amministrazione federale decentralizzata:
+Cancelleria federale
+–
 
-Unità amministrative dell’Amministrazione federale centrale:
-Conformemente all’allegato dell’ordinanza del 25 novembre 199810 sull’organizzazione del Governo e dell’Amministrazione.
+Incaricato federale della protezione dei dati
 
-b.
-
-Unità amministrative dell’Amministrazione federale decentralizzate:
-– Regìa federale degli alcool
-– Controllo federale delle finanze
-– Incaricato federale della protezione dei dati
-– Istituto svizzero di diritto comparato
-– Segreteria delle commissioni delle finanze e della delegazione delle finanze delle Camere federali
-– Commissione federale delle banche
-– Commissione federale delle comunicazioni
-– Commissione della concorrenza
-
-c.
-
-Formazioni dell’esercito:
-– Stato maggiore dell’esercito
-– Grandi Unità
-– Corpi di truppa
-– Unità di truppa
-
-d.
-
-Rappresentanze diplomatiche e consolari svizzere
-
-e.
-
-Commissioni federali di ricorso e di arbitrato
 Dipartimento federale degli affari esteri
-– Commissione di ricorso concernente le domande d’indennità nei confronti dell’estero
-Dipartimento federale dell’interno
-– Commissione di ricorso PF
-– Commissione di ricorso in materia di promovimento della ricerca
-– Commissione di ricorso per la Fondazione Pro Helvetia
+–
+
+Presenza Svizzera
+
+Dipartimento federale di giustizia e polizia
+–
+
+Ministero pubblico della Confederazione
+
+–
+
+Istituto svizzero di diritto comparato
+
+Dipartimento federale delle finanze
+–
+
+Regìa federale degli alcool
+
+–
+
+Controllo federale delle finanze
+
+–
+
+Segreteria delle commissioni delle finanze e della delegazione delle finanze
+delle Camere federali
+
+–
+
+Commissione federale delle banche
+
+Dipartimento federale dell’economia
+–
+
+Commissione della concorrenza
+
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia
+e delle comunicazioni
 
 10
+11
 
+–
+
+Ufficio d’inchiesta sugli infortuni aeronautici
+
+–
+
+Ufficio d’inchiesta sugli infortuni di ferrovie, funivie e battelli
+
+–
+
+Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+
+–
+
+Commissione federale sugli infortuni aeronautici
+
+Nuovo testo giusta il n. I dell’O del DFI del 30 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2003 2).
 RS 172.010.1
 
 11
 
 152.11
 
+–
+
 Diritti fondamentali
 
-–
-–
-–
+Commissione federale delle comunicazioni
+
+c. Formazioni dell’esercito:
 –
 
-Commissione di ricorso in materia di assicurazione per la vecchiaia, i
-superstiti e l’invalidità per le persone residenti all’estero
-Commissione di ricorso in materia di previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità
-Commissione di ricorso in materia di elenco delle specialità dell’assicurazione malattia
-Commissione di ricorso in materia di assicurazione contro gli infortuni
+Stato maggiore dell’esercito
+
+–
+
+Grandi Unità
+
+–
+
+Corpi di truppa
+
+–
+
+Unità di truppa
+
+d. Rappresentanze diplomatiche e consolari svizzere
+e. Commissioni federali di ricorso e di arbitrato
+Cancelleria federale
+–
+
+Commissione federale della protezione dei dati
+
+Dipartimento federale degli affari esteri
+–
+
+Commissione di ricorso concernente le domande d’indennità nei confronti
+dell’estero
+
+Dipartimento federale dell’interno
+–
+
+Commissione di ricorso dei PF
+
+–
+
+Commissione federale di ricorso per la promozione della ricerca
+
+–
+
+Commissione federale di ricorso per la Fondazione Pro Helvetia
+
+–
+
+Commissione federale di ricorso in materia di assicurazione per la vecchiaia,
+i superstiti e l’invalidità per le persone residenti all’estero
+
+–
+
+Commissione federale di ricorso in materia di previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità
+
+–
+
+Commissione federale di ricorso in materia di prestazioni collettive
+dell’assicurazione per la vecchiaia e l’invalidità
+
+–
+
+Commissione federale di ricorso in materia di elenco delle specialità
+dell’assicurazione malattia
+
+–
+
+Commissione federale di ricorso in materia di assicurazione contro gli infortuni
+
+–
+
+Commissione federale di ricorso in materia di agenti terapeutici
+
+–
+
+Commissione di ricorso per la formazione medica e il perfezionamento
 
 Dipartimento federale di giustizia e polizia
-– Commissione di ricorso in materia di proprietà intellettuale
-– Commissione di ricorso in materia di sorveglianza delle assicurazioni
-private
-– Commissione svizzera di ricorso in materia d’asilo11
-– Commissione arbitrale federale per la gestione dei diritti d’autore e dei
-diritti affini
-Dipartimento federale della difesa, della protezione della popolazione
-e dello sport
-– Commissione di ricorso DDPS
-– Commissione di ricorso in materia di protezione civile
-Dipartimento federale delle finanze
-– Commissione di ricorso in materia di personale federale
-– Commissione di ricorso in materia di contribuzioni
-– Commissione di ricorso in materia doganale
-– Commissione di ricorso dell’alcool
-– Commissione di ricorso in materia di acquisti pubblici
-– Istanza di ricorso paritetica
-Dipartimento federale dell’economia
-– Commissione di ricorso DFE
-– Commissione di ricorso per le questioni di concorrenza
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia
-e delle comunicazioni
-– Commissione federale di ricorso in materia di economia delle acque,
-telecomunicazioni e posta12
-– Commissione di arbitrato relativa alla legge sulle ferrovie
-– Autorità indipendente di ricorso in materia radiotelevisiva (AIRR)
-Cancelleria federale
-– Commissione federale della protezione dei dati
-11
-12
 
 12
 
-È fatto salvo l’art. 21 dell’O dell’11 ago. 1999 concernente la Commissione svizzera di
-ricorso in materia d’asilo (RS 142.317).
-Dal 1° gen. 2000, Commissione di ricorso DATEC.
+–
 
-152.11
+Commissione federale di ricorso in materia di proprietà intellettuale
+
+–
+
+Commissione federale di ricorso in materia di sorveglianza delle assicurazioni private
 
 Ordinanza sull’archiviazione
 
-Allegato 2
-(art. 2 cpv. 2)
+152.11
 
-Elenco degli istituti federali autonomi e delle istituzioni
-simili della Confederazione
-(art. 1 cpv. 1 lett. e LAr)
-a.
+–
 
-Istituti e istituzioni che archiviano in maniera autonoma i loro
-documenti:
-– La Posta
-– Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque
-– Istituto federale di ricerca per la foresta, la neve e il paesaggio
-– Laboratorio federale di prova dei materiali e di ricerca
-– Politecnici federali (Losanna e Zurigo)
-– Istituto Paul Scherrer
-– Consiglio dei Politecnici federali
-– Ferrovie federali svizzere FFS
-– Istituto nazionale svizzero di assicurazione contro gli infortuni (SUVA)
+Commissione svizzera di ricorso in materia d’asilo12
 
-b.
+–
 
-Istituto tenuto ad offrire i suoi documenti:
-– Istituto federale della Proprietà Intellettuale
+Commissione arbitrale federale per la gestione dei diritti d’autore e dei diritti
+affini
+
+–
+
+Commissione federale di ricorso delle case da gioco
+
+–
+
+Commissione federale di ricorso in materia di collocamento in vista d’adozione
+
+Dipartimento federale della difesa, della protezione della popolazione
+e dello sport
+–
+
+Commissione di ricorso DDPS
+
+–
+
+Commissione federale di ricorso in materia di protezione civile
+
+Dipartimento federale delle finanze
+–
+
+Commissione federale di ricorso in materia di personale federale
+
+–
+
+Commissione federale di ricorso in materia di contribuzioni
+
+–
+
+Commissione federale di ricorso in materia doganale
+
+–
+
+Commissione federale di ricorso dell’alcool
+
+–
+
+Commissione federale di ricorso in materia di acquisti pubblici
+
+–
+
+Commissione federale di ricorso in materia di prodotti da costruzione
+
+–
+
+Commissione di ricorso in materia di responsabilità dello Stato
+
+Dipartimento federale dell’economia
+–
+
+Commissione di ricorso DFE
+
+–
+
+Commissione federale di ricorso della concorrenza
+
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia
+e delle comunicazioni
+
+12
+
+–
+
+Commissione di ricorso DATEC
+
+–
+
+Commissione di arbitrato in materia ferroviaria
+
+–
+
+Autorità indipendente di ricorso in materia radiotelevisiva (AIRR)
+
+È fatto salvo l’art. 22 dell’O del DFI 18 dic. 1991 concernente la Commissione svizzera
+di ricorso in materia d’asilo (RS 142.317).
 
 13
 
@@ -734,7 +869,76 @@ Istituto tenuto ad offrire i suoi documenti:
 
 Diritti fondamentali
 
-Allegato 313
+Allegato 213
+(art. 2 cpv. 2)
+
+Elenco degli istituti federali autonomi e delle istituzioni
+simili della Confederazione
+(art. 1 cpv. 1 lett. e LAr)
+a. Istituti e istituzioni che archiviano in maniera autonoma i loro documenti:
+–
+
+La Posta
+
+–
+
+Istituto federale per l’approvvigionamento, la depurazione e la protezione
+delle acque
+
+–
+
+Istituto federale di ricerca per la foresta, la neve e il paesaggio
+
+–
+
+Laboratorio federale di prova dei materiali e di ricerca
+
+–
+
+Politecnici federali (Losanna e Zurigo)
+
+–
+
+Istituto Paul Scherrer
+
+–
+
+Consiglio dei Politecnici federali
+
+–
+
+Ferrovie federali svizzere FFS
+
+–
+
+Istituto nazionale svizzero di assicurazione contro gli infortuni (SUVA)
+
+–
+
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+
+b. Istituti tenuti ad offrire i loro documenti:
+
+13
+
+14
+
+–
+
+Istituto federale della Proprietà Intellettuale
+
+–
+
+Cassa pensioni della Confederazione PUBLICA
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2003 2).
+
+152.11
+
+Ordinanza sull’archiviazione
+
+Allegato 314
 (art. 14 cpv. 5)
 
 Elenco degli archivi con termine di protezione prorogato
@@ -771,57 +975,62 @@ E 1050.7
 1987/184
 E 1050.8
 
-Geschäftsprüfungskommissionen der
-Eidg. Räte
-Militärkommissionen der Eidg. Räte16
+Geschäftsprüfungskommissionen
+der Eidg. Räte
+Militärkommissionen der Eidg. Räte17
 
 E 1060.1
 1993/119
-E 2001 (E)
 
 Parlamentarische Untersuchungskommission EJPD
-Abteilung für politische Angelegen50 anni; vale solo per i docuheiten
-menti relativi a mandati di
 
 E 1003 (–)
 E 1005 (–)
 
-13
 14
 15
 16
-
-14
+17
 
 Osservazioni
 
 Termine di protezione illimitato; vale solo per le liste di
-firme14.
-Termine di protezione illimitato; vale solo per le liste di
 firme15.
+Termine di protezione illimitato; vale solo per le liste di
+firme16.
 
 50 anni; vale solo se i relativi
 documenti contenuti nei fondi
 del DDPS sono soggetti al termine di protezione prorogato.
 
-Nuovo testo giusta il n. I dell’O del DFI del 29 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3187).
-Conformemente agli art. 64 e 72 della legge federale del 17 dicembre 1976 relativa ai diritti politici (RS 161.1).
-Conformemente agli art. 64 e 72 della legge federale del 17 dicembre 1976 relativa ai diritti politici (RS 161.1).
-Fatti salvi l’art. 27 cpv. 2 del Regolamento del 22 giugno 1990 del Consiglio nazionale
-(RS 171.13) e l’art. 20 cpv. 2 del Regolamento del 24 settembre 1986 del Consiglio degli
-Stati (RS 171.14), ossia a condizione che i verbali delle deliberazioni in merito a testi di
-legge normativi siano disponibili per inchieste scientifiche e per l’applicazione del diritto
-dopo la votazione finale, se del caso dopo la scadenza del termine di referendum o dopo
-la votazione popolare.
+Nuovo testo giusta il n. I dell’O del 30 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2003 2).
+Conformemente agli art. 64 e 72 della LF del 17 dic. 1976 relativa ai diritti politici
+(RS 161.1).
+Conformemente agli art. 64 e 72 della lF del 17 dic. 1976 relativa ai diritti politici
+(RS 161.1).
+Fatti salvi l’art. 27 cpv. 2 del R del 22 giu. 1990 del Consiglio nazionale (RS 171.13) e
+l’art. 20 cpv. 2 del R del 24 sett. 1986 del Consiglio degli Stati (RS 171.14), ossia a
+condizione che i verbali delle deliberazioni in merito a testi di legge normativi siano
+disponibili per inchieste scientifiche e per l’applicazione del diritto dopo la votazione
+finale, se del caso dopo la scadenza del termine di referendum o dopo la votazione
+popolare.
+
+15
 
 152.11
 
-Ordinanza sull’archiviazione
+Diritti fondamentali
 
 Segnatura del fondo
 
 Designazione ufficiale del fondo
+
+Osservazioni
+
+E 2001 (E)
+
+Abteilung für politische Angelegenheiten
 
 E 2001–02
 
@@ -839,7 +1048,8 @@ E 2200.1 ss
 (da A a Z)
 
 Schweizerische diplomatische und
-konsularische Vertretungen im Ausland
+konsularische Vertretungen
+im Ausland
 
 E 3240 (A)
 
@@ -849,78 +1059,94 @@ E 3240 (B)
 
 Amt für Bundesbauten
 
-E 3241 (–)
-1971/158
-
-Direktion der Eidg. Bauten: Liegenschaftsverträge
-
-Osservazioni
-
+50 anni; vale solo per i documenti relativi a mandati di
 rappresentanza di interessi
 esteri (posizione B.24), fatti
 salvi accordi internazionali,
 per es. con la Gran Bretagna,
 gli Stati Uniti e il Giappone, i
-quali sono soggetti a un termine di protezione superiore a
-50 anni.
+quali sono soggetti a un termine di protezione superiore
+a 50 anni.
 50 anni; fatti salvi accordi
 internazionali, per es. con la
-Gran Bretagna, gli Stati Uniti e
-il Giappone, i quali sono soggetti a un termine di protezione
-superiore a 50 anni.
+Gran Bretagna, gli Stati Uniti
+e il Giappone, i quali sono
+soggetti a un termine di protezione superiore a 50 anni.
 50 anni; fatti salvi accordi
 internazionali, per es. con la
-Gran Bretagna, gli Stati Uniti e
-il Giappone, i quali sono soggetti a un termine di protezione
-superiore a 50 anni.
+Gran Bretagna, gli Stati Uniti
+e il Giappone, i quali sono
+soggetti a un termine di protezione superiore a 50 anni.
 50 anni; fatti salvi accordi
 internazionali, per es. con la
-Gran Bretagna, gli Stati Uniti e
-il Giappone, i quali sono soggetti a un termine di protezione
-superiore a 50 anni.
+Gran Bretagna, gli Stati Uniti
+e il Giappone, i quali sono
+soggetti a un termine di protezione superiore a 50 anni.
 50 anni; vale solo per i documenti relativi a mandati di
 rappresentanza di interessi
 esteri (dal 1966 sotto posizione
 82), fatti salvi accordi internazionali, per es. con la Gran
 Bretagna, gli Stati Uniti e il
 Giappone, i quali sono soggetti
-a un termine di protezione superiore a 50 anni.
+a un termine di protezione
+superiore a 50 anni.
 50 anni; vale solo per i documenti concernenti impianti
 classificati. A seconda della
 durata di utilizzazione dell’impianto, viene deciso un termine
-di protezione superiore a 50
-anni.
+di protezione superiore
+a 50 anni.
 50 anni; vale solo per i documenti concernenti impianti
 classificati. A seconda della
 durata di utilizzazione dell’impianto, viene deciso un termine
-di protezione superiore a 50
-anni.
-50 anni; vale solo per i documenti concernenti costruzioni
-classificate e annessi relativi
-agli accordi. A seconda della
+di protezione superiore
+a 50 anni.
 
-15
+16
 
 152.11
 
-Segnatura del fondo
+Ordinanza sull’archiviazione
 
-Diritti fondamentali
+Segnatura del fondo
 
 Designazione ufficiale del fondo
 
+Osservazioni
+
+E 3241 (–)
+1971/158
+
+Direktion der Eidg. Bauten:
+Liegenschaftsverträge
+
 E 3242
 
-Direktion der Eidg. Bauten: Ingenieurbau (Tiefbau)
+Direktion der Eidg. Bauten:
+Ingenieurbau (Tiefbau)
 
-E 4001 (C) a (E)
+E 4001 (D) a (E)
 
 Departementssekretariat des Eidg.
 Justiz- und Polizeidepartements
 
 E 4010 (A)
 
-Generalsekretariat des Eidg. Polizeiund Justizdepartementes
+Generalsekretariat des Eidg. Justizund Polizeidepartements
+
+50 anni; vale solo per i documenti concernenti costruzioni
+classificate e allegati relativi
+agli accordi. A seconda della
+durata di utilizzazione dell’impianto, viene deciso un termine
+di protezione superiore
+a 50 anni.
+50 anni; vale solo per i documenti concernenti costruzioni
+classificate e allegati relativi
+agli accordi. A seconda della
+durata di utilizzazione dell’impianto, viene deciso un termine
+di protezione superiore
+a 50 anni.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
 
 E 4113 (A)
 1982/54
@@ -964,30 +1190,6 @@ Bundesamt für Geistiges Eigentum
 Handakten Bundesanwalt
 Rudolf Gerber
 
-E 4800.4
-
-Handakten Bundesanwalt Werner Lüthi
-
-E 4800.7
-
-Bundesanwaltschaft
-
-16
-
-Osservazioni
-
-durata di utilizzazione dell’impianto, viene deciso un termine
-di protezione superiore a 50
-anni.
-50 anni; vale solo per i documenti concernenti costruzioni
-classificate e annessi relativi
-agli accordi. A seconda della
-durata di utilizzazione dell’impianto, viene deciso un termine
-di protezione superiore a 50
-anni.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
-
 50 anni; vale solo per i documenti concernenti la protezione dello Stato.
 50 anni; vale solo per i documenti concernenti la protezione dello Stato.
 50 anni; vale solo per i documenti concernenti la protezione dello Stato.
@@ -995,18 +1197,26 @@ anni.
 50 anni; vale solo per i documenti concernenti la protezione dello Stato.
 50 anni; vale solo per le richieste di reintegrazione.
 50 anni; vale solo per i documenti concernenti la protezione dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+
+17
 
 152.11
 
-Ordinanza sull’archiviazione
+Diritti fondamentali
 
 Segnatura del fondo
 
 Designazione ufficiale del fondo
 
 Osservazioni
+
+E 4800.4
+
+Handakten Bundesanwalt Werner Lüthi
+
+E 4800.7
+
+Bundesanwaltschaft
 
 E 5460 (A) e (B)
 
@@ -1041,6 +1251,55 @@ E 5465 (B) e (C)
 
 Direktion für Militärflugplätze
 
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari18.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+
+18
+
+18
+
+RS 510.411
+
+152.11
+
+Ordinanza sull’archiviazione
+
+Segnatura del fondo
+
+Designazione ufficiale del fondo
+
+Osservazioni
+
 E 5465 (D)
 
 Abteilung für Militärflugplätze
@@ -1050,51 +1309,6 @@ E 5480 (A)
 Abteilung (Waffenchef) für Genie und
 Festungen
 
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
-199017 sulla protezione
-d’informazioni militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-
-17
-
-RS 510.411
-
-17
-
-152.11
-
-Segnatura del fondo
-
-Diritti fondamentali
-
-Designazione ufficiale del fondo
-
 E 5480 (B)
 
 Abteilung für Genie und Festungen
@@ -1103,7 +1317,7 @@ E 5480 (C)
 
 Bundesamt für Genie und Festungen
 
-E 5481 (-)
+E 5481 (–)
 
 Büro für Befestigungsbauten
 
@@ -1114,6 +1328,36 @@ Festungsbüro Sargans
 E 5486 (A)
 
 Baubüro Sargans
+
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2
+dell’ordinanza del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
 
 E 5562
 E 5563
@@ -1136,59 +1380,54 @@ E 8170 (D)
 Bundesamt für Wasserwirtschaft
 
 E 8171
-E 9500.222
-1993/116
 
 Eidg. Amt für Wasserwirtschaft:
 Flussbau und Talsperren
-Aktenkommission Kinder der Landstrasse
+
+50 anni; vale solo per i documenti concernenti impianti
+classificati. A seconda della
+durata di utilizzazione dell’impianto, viene deciso un termine
+di protezione superiore
+a 50 anni.
+50 anni; vale solo per la posizione 33 sbarramenti e misure
+d’economia di guerra.
+50 anni; vale solo per i calcoli
+delle piene repentine.
+
+19
+
+152.11
+
+Diritti fondamentali
+
+Segnatura del fondo
+
+Designazione ufficiale del fondo
+
+Osservazioni
+
+E 9500.222
+1993/116
+
+Aktenkommission Kinder
+der Landstrasse
 
 E 9500.222
 1993/302
 E 9500.222
 1995/235
 
-Aktenkommission Kinder der Landstrasse
-Aktenkommission Kinder der Landstrasse
+Aktenkommission Kinder
+der Landstrasse
+Aktenkommission Kinder
+der Landstrasse
 
-18
-
-Osservazioni
-
-viene deciso un termine di
-protezione superiore a 50 anni.
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
-
-50 anni; vale solo per i documenti concernenti impianti
-classificati. A seconda della
-durata di utilizzazione dell’impianto, viene deciso un termine di protezione superiore a
-50 anni.
-50 anni; vale solo per la posizione 33 sbarramenti e misure
-d’economia di guerra.
-50 anni; vale solo per i calcoli
-delle piene repentine.
 100 anni; vale solo per i
 fascicoli concernenti casi
 particolari delle persone
 interessate.
 100 anni
+
+20
+
 100 anni
