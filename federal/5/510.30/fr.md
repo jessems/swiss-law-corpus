@@ -5,21 +5,21 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137"
 title: "Ordonnance de l'Assemblée fédérale du 30 mars 1949 concernant l'administration de l'armée (OAdma)"
 short: "OAdma"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1093_1185_1137-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1093_1185_1137-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Arrêté fédéral
+Ordonnance de l’Assemblée fédérale
 concernant l’administration de l’armée
 
 510.30
 
-(AFAA)1
-du 30 mars 1949 (Etat le 26 novembre 2002)
+(OAdma)1
+du 30 mars 1949 (Etat le 18 novembre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 11, 28, 33 et 200 de l’organisation militaire2;3
+vu les art. 29 et 149 de la loi du 3 février 1995 sur l’armée (LAAM)2,3
 vu le message du Conseil fédéral du 10 août 19484,
 arrête:
 
@@ -33,21 +33,21 @@ les carburants et le logement de l’armée.8
 
 ral des exploitations des Forces terrestres peut, au besoin, avoir recours aux autorités
 militaires cantonales.
+Art. 2
+1 L’Administration fédérale des finances est l’organe central du mouvement des
+
+fonds.
+2 Le Contrôle fédéral des finances est l’organe supérieur de révision.
 
 RO 1949 II 1185
 1
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le
+1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
 2
-[RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097
-art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11,
-1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
-1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043
-annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7]. Voir actuellement la
-LF du 3 fév. 1995 sur l’armée et l’administration militaire (RS 510.10).
+RS 510.10
 3
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le
+1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
 4
 FF 1948 II 997
 5
@@ -70,14 +70,6 @@ Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
 
 Organisation et administration
 
-Art. 2
-1 L’Administration fédérale des
-
-finances est l’organe central du mouvement des
-
-fonds.
-2 Le Contrôle fédéral des finances est l’organe supérieur de révision.
-
 Art. 39
 1 L’Office fédéral des exploitations des Forces terrestres a la haute direction du ser-
 
@@ -94,8 +86,9 @@ Art. 413
 
 commissariat et les quartiers maîtres contrôlent, en qualité d’organes techniques et
 de surveillance, le service du commissariat de l’armée, des Grandes Unités et des
-corps de troupe. Les commandants des Grandes Unités et des corps de troupe
-veillent à ce que les chefs du service du commissariat et les quartiers-maîtres remplissent leur tâche de contrôle.
+corps de troupe. Les commandants des Grandes Unités et des corps de troupe veillent
+à ce que les chefs du service du commissariat et les quartiers-maîtres remplissent leur
+tâche de contrôle.
 
 2. Comptabilité14
 Art. 515
@@ -103,6 +96,12 @@ Art. 515
 
 de l’unité ou de l’état-major tient la comptabilité de la troupe.
 2 Les formations de soutien tiennent la comptabilité de leur service technique.
+
+Art. 6
+1 La plus stricte économie doit être observée dans toutes les dépenses. Celles qui ne
+
+répondent pas à une nécessité doivent être évitées.
+
 9
 10
 11
@@ -130,23 +129,19 @@ Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
 Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
 1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
 
-Administration de l’armée – AF
+Administration de l’armée – O de l'Ass. féd.
 
 510.30
 
-Art. 6
-1 La plus stricte économie doit être observée dans toutes les dépenses. Celles qui ne
-
-répondent pas à une nécessité doivent être évitées.
 2 L’Office fédéral des exploitations des Forces terrestres peut édicter des directives
 
 pour l’application de ce principe.16
 ...17
 Art. 7
-1 L’Office fédéral des exploitations des Forces terrestres révise les comptabilités
+1 L’Office fédéral des exploitations des Forces terrestres révise les comptabilités re-
 
-remises par la troupe. La révision supérieure doit être faite par le Contrôle fédéral
-des finances dans le délai d’une année à compter de la remise des comptabilités à
+mises par la troupe. La révision supérieure doit être faite par le Contrôle fédéral des
+finances dans le délai d’une année à compter de la remise des comptabilités à
 l’Office fédéral des exploitations des Forces terrestres.18
 2 Lorsque des observations de révision sont communiquées à la troupe, celle-ci doit
 
@@ -165,7 +160,12 @@ Art. 9
 1 Tous les objets de valeur durable acquis par la troupe (objets d’inventaire) doivent
 
 figurer dans un inventaire.
+2 L’Office fédéral des exploitations des Forces terrestres exerce la haute surveillance
 
+sur la tenue des inventaires de l’armée.
+3 Les commandants de troupes s’assurent que les inventaires sont bien tenus et
+
+contrôlés.
 16
 17
 18
@@ -195,15 +195,9 @@ Anciennement ch. 4.
 
 Organisation et administration
 
-2 L’Office fédéral des exploitations des Forces terrestres exerce la haute surveillance
-
-sur la tenue des inventaires de l’armée.
-3 Les commandants de troupes s’assurent que les inventaires sont bien tenus et con-
-
-trôlés.
 4 Les chefs du service du commissariat, les officiers du commissariat et les quartiers
-maîtres vérifient les inventaires lors des révisions de caisse prescrites.
 
+maîtres vérifient les inventaires lors des révisions de caisse prescrites.
 Art. 10
 Après le départ des troupes, les communes sont tenues de mettre les installations de
 cantonnements en lieu sûr et d’en assurer la surveillance.
@@ -213,6 +207,7 @@ II. Solde
 Art. 11
 1 Les militaires reçoivent la solde de leur grade. L’art. 18 est réservé.23
 2 Le droit à la solde commence le jour d’entrée au service fixé par l’ordre de marche
+
 et cesse le jour du licenciement.
 3 Le Conseil fédéral fixe la solde.24
 
@@ -234,47 +229,44 @@ N’ont pas droit à la solde:
 
 2.
 
-Les militaires:
-a. Qui passent devant une commission de visite sanitaire en dehors d’un
+les militaires:
+a. qui passent devant une commission de visite sanitaire en dehors d’un
 service;
-b. Qui prennent part aux inspections de l’armement et de l’équipement
-personnel;
-c. Qui rendent, reprennent ou échangent l’armement et l’équipement, ...27.
-d.28 Qui présentent ou reprennent des chevaux de service;
+b. qui prennent part aux inspections de l’armement et de l’équipement personnel;
+c. qui rendent, reprennent ou échangent l’armement et l’équipement, ...27.
+d.28 qui présentent ou reprennent des chevaux de service;
+e. qui prennent part aux cours spéciaux pour l’accomplissement du tir obligatoire;
+f. qui sont en détention préventive ou subissent des peines en dehors du
+service;
 
-Nouvelle teneur selon le ch. 3 de l’appendice à la LF du 22 juin 1990, en vigueur depuis
-le 1er janv. 1991 (RO 1990 1882 1892 FF 1989 II 1078).
+Nouvelle teneur selon le ch. 3 de l’appendice à la LF du 22 juin 1990, en vigueur depuis le
+1er janv. 1991 (RO 1990 1882 1892 FF 1989 II 1078).
 Introduit par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
 militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
 Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
 (RO 1965 893; FF 1965 II 357).
-Abrogé par le ch. I de l'O de l'Ass. féd. du 4 oct. 2002 (RO 2002 3641; FF 2002 816).
+Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2003
+(RO 2002 3641 3642; FF 2002 816).
 Mots abrogés par le ch. 3 de l’appendice à la LF du 22 juin 1990 (RO 1990 1882:
 FF 1989 II 1078).
 Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
 1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
 
-Administration de l’armée – AF
+Administration de l’armée – O de l'Ass. féd.
 
-e.
-f.
 g.
 3.
 
 510.30
 
-Qui prennent part aux cours spéciaux pour l’accomplissement du tir
-obligatoire;
-Qui sont en détention préventive ou subissent des peines en dehors du
-service;
-Qui doivent se présenter à une autorité militaire;
+qui doivent se présenter à une autorité militaire;
 
-Les pilotes et observateurs instruits, pour l’entraînement individuel.
+les pilotes et observateurs instruits, pour l’entraînement individuel.
 
 Art. 1329
 Art. 14
-Les litiges concernant le droit à la solde sont tranchés par l’Office fédéral des
-exploitations des Forces terrestres, dont la décision peut être déférée à la Commission de recours DDPS, quelle que soit la valeur litigieuse.
+Les litiges concernant le droit à la solde sont tranchés par l’Office fédéral des exploitations des Forces terrestres, dont la décision peut être déférée à la Commission
+de recours DDPS, quelle que soit la valeur litigieuse.
 Art. 15
 Le droit du militaire à la solde et à d’autres indemnités se prescrit par une année à
 compter du jour où la prétention est devenue exigible.
@@ -282,15 +274,16 @@ compter du jour où la prétention est devenue exigible.
 2. Solde du grade
 Art. 1630
 Art. 1731
-1 Les officiers subalternes, aspirants officiers, sous-officiers, appointés et soldats
+1 Les officiers subalternes, aspirants officiers, sous-officiers, appointés et soldats re-
 
-reçoivent un supplément de solde pour les services qui ne sont pas imputés sur la
-durée des cours de répétition et qui sont exigés pour accéder à un grade supérieur ou
-obtenir une formation spéciale.32
+çoivent un supplément de solde pour les services qui ne sont pas imputés sur la durée
+des cours de répétition et qui sont exigés pour accéder à un grade supérieur ou obtenir une formation spéciale.32
 2 Les élèves pilotes, les élèves observateurs et les élèves opérateurs de bord reçoivent
+
 une indemnité de vol pendant l’école de sous-officiers, l’école d’aviation et pour les
 cours d’entraînement qu’ils doivent accomplir, au besoin, durant leur période d’instruction.33
 3 Le montant du supplément de solde et de l’indemnité de vol est fixé par le Conseil
+
 fédéral.
 
 29
@@ -358,7 +351,7 @@ FF 1989 II 1078).
 Abrogés par le ch. 3 de l’appendice à la LF du 22 juin 1990 (RO 1990 1882;
 FF 1989 II 1078).
 
-Administration de l’armée – AF
+Administration de l’armée – O de l'Ass. féd.
 
 510.30
 
@@ -373,20 +366,21 @@ Art. 2444
 Les militaires ci-après, qui ne reçoivent pas de solde, ont droit à la subsistance:
 a.
 
-Pour les repas pris à l’extérieur, les militaires qui doivent se mettre en route
+pour les repas pris à l’extérieur, les militaires qui doivent se mettre en route
 la veille pour entrer en service à l’heure fixée;
 
 b.
 
-Pour la journée entière, les participants aux cours de tir pour retardataires;
+pour la journée entière, les participants aux cours de tir pour retardataires;
 
 c.
 
-Pour la journée entière, les militaires aux arrêts en dehors du service.
+pour la journée entière, les militaires aux arrêts en dehors du service.
 
 Art. 2545
 1 Le militaire reçoit la subsistance en nature ou en pension.
 2 La subsistance en nature constitue la règle. Pour certains services, un supplément
+
 peut être accordé sous forme d’une augmentation de crédit.
 3 La subsistance en pension n’est accordée qu’aux troupes et aux militaires isolés qui
 
@@ -433,6 +427,7 @@ Art. 28
 
 fédéral des chevaux de l’armée, ainsi que les chevaux privés des instructeurs, reçoivent le fourrage du jour de leur réception par la troupe à celui de leur reddition.50
 2 Ces chevaux et mulets reçoivent également le fourrage pendant leur séjour dans un
+
 dépôt de chevaux ou une infirmerie.
 3 Le Conseil fédéral fixe la ration de fourrage et le taux de l’indemnité de fourrage.51
 
@@ -441,9 +436,9 @@ Art. 29
 L’approvisionnement en vivres et fourrages est assuré:
 1.
 
-Par les soins de la troupe elle-même;
+par les soins de la troupe elle-même;
 
-2.52 Par les magasins des subsistances de l’armée, les troupes de soutien ou les
+2.52 par les magasins des subsistances de l’armée, les troupes de soutien ou les
 autres troupes;
 
 46
@@ -471,14 +466,14 @@ l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
 Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
 
-Administration de l’armée – AF
+Administration de l’armée – O de l'Ass. féd.
 
 510.30
 
-3.53 Par les soins des commandants des places de mobilisation;
+3.53 par les soins des commandants des places de mobilisation;
 4.
 
-Par les soins des communes.
+par les soins des communes.
 
 Art. 30
 1 En temps de service actif, les dépôts de vivres, de fourrages, de bois ou de toute
@@ -496,18 +491,18 @@ Art. 31
 1 La Confédération pourvoit au logement des troupes.
 2 Les troupes peuvent être logées:
 
-a.54 Dans des casernes ou des bâtiments aménagés en casernes (casernement);
+a.54 dans des casernes ou des bâtiments aménagés en casernes (casernement);
 b.
 
-Dans des cantonnements appartenant aux communes ou aux habitants;
+dans des cantonnements appartenant aux communes ou aux habitants;
 
 c.
 
-Au bivouac;
+au bivouac;
 
 d.
 
-Chez l’habitant.
+chez l’habitant.
 
 3 Le Conseil fédéral fixe les indemnités pour le logement des troupes.
 
@@ -543,11 +538,10 @@ hommes, des animaux de l’armée, des véhicules et du matériel.56
 demandés et préparer les prestations qui leur incombent.
 
 Art. 34
-1 Les cantonnements seront choisis compte tenu des conditions hygiéniques. Les
+1 Les cantonnements seront choisis compte tenu des conditions hygiéniques. Les lo-
 
-localités où règnent des maladies contagieuses pour l’homme ou les animaux ne
-seront occupées qu’avec l’autorisation de l’officier préposé au service de santé ou au
-service vétérinaire.
+calités où règnent des maladies contagieuses pour l’homme ou les animaux ne seront
+occupées qu’avec l’autorisation de l’officier préposé au service de santé ou au service vétérinaire.
 2 Les autorités communales sont tenues de porter ces maladies à la connaissance des
 
 commandants de troupes ou des organes chargés de préparer les cantonnements.
@@ -560,6 +554,7 @@ Art. 35
 
 de troupes doivent s’adresser aussitôt que possible aux autorités communales, lesquelles sont tenues de faire les préparatifs nécessaires.
 2 La troupe n’a le droit de requérir des logements directement de l’habitant que si
+
 l’autorité communale ne peut pas être atteinte à temps, ou si elle ne remplit pas ou
 qu’imparfaitement ses obligations. Dans ce cas, les commandants de troupes porteront immédiatement les mesures prises à la connaissance des autorités communales
 et de leur supérieur.
@@ -567,10 +562,10 @@ et de leur supérieur.
 
 dent et n’occupent que les locaux dont elles ont réellement besoin.
 Art. 36
-1 Avant d’occuper et de quitter un cantonnement, la troupe constatera l’état des
-locaux, installations et ustensiles avec le propriétaire ou son mandataire, ou, en leur
-absence, avec un représentant de l’autorité communale.
+1 Avant d’occuper et de quitter un cantonnement, la troupe constatera l’état des lo-
 
+caux, installations et ustensiles avec le propriétaire ou son mandataire, ou, en leur
+absence, avec un représentant de l’autorité communale.
 56
 57
 
@@ -581,7 +576,7 @@ l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
 Abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
 militaire (RS 510.10).
 
-Administration de l’armée – AF
+Administration de l’armée – O de l'Ass. féd.
 
 510.30
 
@@ -591,29 +586,37 @@ par le représentant de la troupe et le propriétaire ou son mandataire, ou le r
 3 En quittant un cantonnement, la troupe doit rendre en bon état les places, locaux,
 
 installations et objets mobiliers employés; elle demandera une attestation écrite.
-4 Les dégâts causés par la troupe sont réglés conformément aux dispositions concernant les dommages aux cultures et à la propriété.
+4 Les dégâts causés par la troupe sont réglés conformément aux dispositions concer-
 
+nant les dommages aux cultures et à la propriété.
 Art. 37
 1 La troupe est tenue d’accepter les locaux et installations désignés par l’autorité
 
 communale s’ils répondent à leur destination.
-2 Les divergences entre les commandants de troupe et les autorités communales con-
+2 Les divergences entre les commandants de troupe et les autorités communales
 
-cernant la destination et l’usage des locaux et installations sont réglées par le commandant de la division ou de la brigade territoriale.58
-3 Les lieux servant au culte, ainsi que les locaux de luxe et les bâtiments qui ne pourraient être occupés qu’au risque de détériorations et de frais excessifs ou d’autres
+concernant la destination et l’usage des locaux et installations sont réglées par le
+commandant de la division ou de la brigade territoriale.58
+3 Les lieux servant au culte, ainsi que les locaux de luxe et les bâtiments qui ne pour-
+
+raient être occupés qu’au risque de détériorations et de frais excessifs ou d’autres
 graves inconvénients (tels que locaux d’un intérêt artistique ou historique, hôtels de
 premier rang, etc.) ne doivent être requis qu’en cas de nécessité absolue.
-
 Art. 3859
 1 Les officiers, les sous-officiers supérieurs et chaque militaire de sexe féminin pour-
 
 ront, en général, disposer de chambres avec lits.60
-2 Les sergents et les caporaux disposeront dans la mesure du possible de leurs propres locaux.61
-3 Les sergents et les caporaux qui, en raison du manque d’officiers ou de sous-officiers supérieurs, exercent des fonctions de ceux-ci, ont le même droit au logement
+2 Les sergents et les caporaux disposeront dans la mesure du possible de leurs pro-
+
+pres locaux.61
+3 Les sergents et les caporaux qui, en raison du manque d’officiers ou de sous-offi-
+
+ciers supérieurs, exercent des fonctions de ceux-ci, ont le même droit au logement
 que les officiers et les sous-officiers supérieurs. Les appointés et les soldats qui exercent une fonction de sous-officier, ont le même droit que ces derniers. Ce droit existe
 uniquement si l’effectif réglementaire selon les prescriptions concernant l’organisation de l’armée ne peut pas être atteint et s’il n’est pas possible d’équilibrer
 l’effectif dans le cadre du corps de troupe.62
 4 Les officiers supérieurs et les commandants d’unité ont droit, dans la mesure du
+
 possible, à des chambres particulières.
 
 58
@@ -640,17 +643,19 @@ l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
 Organisation et administration
 
 Art. 39
-1 Le droit à l’indemnité pour l’usage de locaux court du jour de la prise de possession à celui de la reddition. Le fait de laisser temporairement des locaux vacants ne
+1 Le droit à l’indemnité pour l’usage de locaux court du jour de la prise de posses-
+
+sion à celui de la reddition. Le fait de laisser temporairement des locaux vacants ne
 suspend pas l’obligation d’indemniser le propriétaire.
 2 Les indemnités sont déterminées par l’effectif des hommes et des animaux (sans
 
 déduction des hommes en congé pour une courte durée).
 3 Les indemnités couvrent l’usage et l’usure normale des locaux et ustensiles requis,
+
 le déménagement et l’emménagement, ainsi que le nettoyage.63
 4 Les litiges nés des prétentions du logeur envers la Confédération sont tranchés par
 
-l’Office fédéral des exploitations des Forces terrestres, dont la décision peut être
-déférée à la Commission de recours DDPS, quelle que soit la valeur litigieuse.
+l’Office fédéral des exploitations des Forces terrestres, dont la décision peut être déférée à la Commission de recours DDPS, quelle que soit la valeur litigieuse.
 Art. 4064
 1 La troupe établit le compte des indemnités de logement avec l’autorité communale.
 
@@ -665,19 +670,22 @@ l’activité exercée lors du logement des troupes.
 4 Les communes indemnisent à leurs frais, dans la limite des taux fixés par le Conseil
 
 fédéral pour le logement des troupes, les propriétaires des locaux qu’elles doivent
-fournir gratuitement en vertu de l’art. 132 de la loi fédérale du 3 février 1995 sur
-l’armée et l’administration militaire65 66.
+fournir gratuitement en vertu de l’art. 132 LAAM65.
 5 La Commission de recours de l’Administration militaire fédérale connaît des litiges
 
 nés des prétentions du logeur envers la commune.
-Art. 4167
+Art. 4166
+
+4. Bivouacs
+Art. 42
+1 Les communes et les habitants sont tenus de mettre à la disposition de la troupe les
+
+emplacements nécessaires aux bivouacs.
 
 63
 64
 65
-
 66
-67
 
 12
 
@@ -685,30 +693,20 @@ Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
 Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
 (RO 1965 893; FF 1965 II 357).
-[RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097
-art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11,
-1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
-1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043
-annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7]. Voir actuellement la
-LF du 3 fév. 1995 sur l’armée et l’administration militaire (RS 510.10).
 Nouvelle référence selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
 l’administration militaire, vigueur depuis le 1er janv. 1996 (RS 510.10).
 Abrogé par le ch. I de l’AF du 21 mars 1986 (RO 1986 1716; FF 1985 II 1261).
 
-Administration de l’armée – AF
+Administration de l’armée – O de l'Ass. féd.
 
 510.30
 
-4. Bivouacs
-Art. 42
-1 Les communes et les habitants sont tenus de mettre à la disposition de la troupe les
+2 Les communes sont en outre tenues de fournir la paille contre paiement d’une in-
 
-emplacements nécessaires aux bivouacs.
-2 Les communes sont en outre tenues de fournir la paille contre paiement d’une
-indemnité.
+demnité.
 3 Les terrains aménagés pour camper et les terrains de sport ne peuvent être utilisés
 
-qu’après entente avec les propriétaires.68
+qu’après entente avec les propriétaires.67
 
 5. Logement chez l’habitant
 Art. 43
@@ -722,23 +720,31 @@ L’art. 38 est applicable par analogie.
 d’une indemnité, de nourrir les hommes et les animaux.
 3 Les chambres et cuisines nécessaires à l’habitant demeurent à sa disposition.
 
-6. Prescription69
-Art. 43a70
+6.68 Prescription
+Art. 43a
 Toutes les prétentions concernant les indemnités pour le logement des troupes se
 prescrivent par une année à compter du jour du départ de la troupe.
 
-68
+V. Voyages et transports
+1. Chemins de fer, bateaux, poste et autres entreprises publiques
+de transport
+Art. 4469
+La Confédération prend à sa charge les frais de transport public lors de l’entrée en
+service et du licenciement des troupes, des voyages de service, ainsi que les frais de
+tous les transports de troupes, de véhicules, d’animaux de l’armée et de matériel destiné au service. Le Conseil fédéral peut prévoir que la Confédération prend totalement ou partiellement en charge les coûts des billets de congé.
 
+67
+
+68
 69
-70
 
 Introduit par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357). Nouvelle
 teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1716 1723; FF 1985 II 1261).
 Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1716 1723; FF 1985 II 1261).
-Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987
-(RO 1986 1716 1723; FF 1985 II 1261).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
+l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
 
 13
 
@@ -746,106 +752,98 @@ Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv.
 
 Organisation et administration
 
-V. Voyages et transports
-1. Chemins de fer, bateaux, poste et autres entreprises publiques
-de transport
-Art. 4471
-La Confédération prend à sa charge les frais de transport public lors de l’entrée en
-service et du licenciement des troupes, des voyages de service, ainsi que les frais de
-tous les transports de troupes, de véhicules, d’animaux de l’armée et de matériel
-destiné au service. Le Conseil fédéral peut prévoir que la Confédération prend totalement ou partiellement en charge les coûts des billets de congé.
-Art. 45 à 5672
+Art. 45 à 5670
 
-2. Autres transports
-Art. 57 et 5873
+2. ...
+Art. 57 et 5871
 
-VI. Chevaux et mulets de service
-Art. 59 à 7974
+VI. ...
+Art. 59 à 7972
 
-VII. Véhicules à moteur
-Art. 80 à 8575
+VII. ...
+Art. 80 à 8573
 
+VIII. Dommages aux cultures et à la propriété
+1. Généralités
+Art. 86 et 8774
+Art. 88
+1 et 2 ... 75
+3 La troupe prend possession des places de tir et les restitue si possible en présence
+
+du propriétaire ou de son représentant. Une indemnité forfaitaire, fixée par le Conseil
+fédéral, peut être versée au propriétaire.76
+
+70
 71
 72
 73
 74
 75
+76
 
 14
 
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
 Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Voir toutefois RO 1966 675 ch. I et RS 519.7 art. 128 al. 2 let. c.
+Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
 Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Voir toutefois RO 1966 675 ch. I et RS 519.7 art. 128 al. 2 let. c.
+Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
 Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Voir toutefois RO 1966 675 ch. I et RS 519.7 art. 128 al. 2 let. c.
+Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
 Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Voir toutefois RO 1966 675 ch. I et RS 519.7 art. 128 al. 2 let. c.
+Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
+Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
+Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
+Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987
+(RO 1986 1716 1723; FF 1985 II 1261).
 
-Administration de l’armée – AF
+Administration de l’armée – O de l'Ass. féd.
 
 510.30
 
-VIII. Dommages aux cultures et à la propriété
-1. Généralités
-Art. 8676
-Les dommages causés aux terrains et aux récoltes (dommages aux cultures), ainsi
-qu’aux bâtiments et aux objets mobiliers (dommages à la propriété), sont indemnisés
-conformément aux art. 87 à 99, lorsqu’ils sont imputables à la troupe à la suite
-d’exercices militaires ou d’activités de service et que la responsabilité de la Confédération est engagée en vertu de la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire77 78.
-Art. 87
-1 La Confédération répond notamment du dommage qui résulte de l’usage militaire
+2. ...
+a. ...
+Art. 89 à 9777
 
-de biens mobiliers et immobiliers.79 La responsabilité de la Confédération exclut
-l’action en dommages-intérêts des lésés contre les militaires en cause.
-2 Ne donnent toutefois pas lieu à une indemnité:
+VIIIa. Installations militaires78
+Art. 98
+1 Le droit d’acquérir des biens-fonds pour des installations militaires ou de constituer
 
-a.
+à cet effet des droits réels sur des biens-fonds appartient au Département fédéral de
+la défense, de la protection de la population et des sports (DDPS)79.
+2 Le DDPS peut, au besoin, requérir l’expropriation.
 
-Les dommages imputables à une force majeure ou à la faute du lésé;
+Art. 9980
 
-b.80 Les simples inconvénients ou le manque à gagner; toutefois, s’il est prouvé
-qu’une diminution du rendement normal d’un bien résulte d’un dommage
-ou, directement ou indirectement, de l’usage militaire de ce bien, elle ne sera
-pas considérée comme manque à gagner;
-c.
+c. ...
+Art. 10081
 
-L’usage de routes et de chemins ouverts à la circulation publique, à moins
-que le dommage n’ait été entraîné par l’intensité extraordinaire de cet usage.
+IX. ...
+1. ...
+Art. 101 à 10382
 
-3 Les art. 42, 43, al. 1, et 44, al. 1, du code des obligations81 sont applicables par
-analogie à la détermination de l’indemnité.
-
-Art. 88
-1 Les commandants de troupes chercheront, autant que possible, à éviter les dom-
-
-mages aux cultures et à la propriété.
-76
 77
-
 78
 79
+
 80
 81
+82
 
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
-[RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097
-art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11,
-1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
-1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043
-annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7]. Voir actuellement la
-LF du 3 fév. 1995 sur l’armée et l’administration militaire (RS 510.10).
-Nouvelle référence selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I de l’A de l’Ass. féd. du 15 déc. 1954 (RO 1954 1364;
-FF 1954 II 666).
-RS 220
+Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
+Anciennement tit. b. Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002,
+en vigueur depuis le 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+modification dans tout le présent texte.
+Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
+Abrogé par le ch. II de la LF du 22 juin 1984 modifiant l’OM (RO 1984 1324;
+FF 1983 II 486).
+Abrogés par le ch. V al. 2 de la LF du 5 oct. 1967 modifiant l’OM (RO 1968 73;
+FF 1966 II 387).
 
 15
 
@@ -853,280 +851,68 @@ RS 220
 
 Organisation et administration
 
-2 Dans la mesure du possible, la troupe réparera elle-même immédiatement les dommages qu’elle a causés.
-3 La troupe prend possession des places de tir et les restitue si possible en présence
-
-du propriétaire ou de son représentant. Une indemnité forfaitaire, fixée par le Conseil
-fédéral, peut être versée au propriétaire.82
-
-2. Compétences et procédure
-a. Dispositions générales
-Art. 89
-1 Le territoire de la Confédération est divisé en arrondissements d’estimation.
-2 Les dommages sont estimés, dans chaque arrondissement, par des commissions
-d’estimation composées d’un commissaire de campagne ou de son suppléant et d’un
-commissaire civil.
-3 Le Département fédéral de la défense, de la protection de la population et des
-sports (DDPS)83 détermine les arrondissements d’estimation et nomme les commissaires de campagne et leurs suppléants. Les commissaires civils sont désignés par
-l’autorité cantonale.
-4 Le DDPS peut, par des instructions spéciales, charger les commissaires de campa-
-
-gne ou la troupe de régler les cas de dommages peu importants.
-Art. 90
-1 La procédure d’estimation est placée sous la haute surveillance du commissaire de
-
-campagne en chef.
-2 Le commissaire de campagne en chef et son suppléant sont nommés par le DDPS.
-
-Art. 91
-Le commissaire de campagne dirige les estimations de son arrondissement. Le commissaire civil est convoqué aux opérations par le commissaire de campagne ou son
-suppléant.
-
-82
-83
-
-16
-
-Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987
-(RO 1986 1716 1723; FF 1985 II 1261).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
-
-Administration de l’armée – AF
-
-510.30
-
-Art. 9284
-1 Le lésé adresse l’avis de dommage à la commission d’estimation par l’intermédiaire
-du greffe municipal. La troupe prend part, si possible, à l’établissement de l’avis de
-dommage.
-2 Les avis de dommage doivent être présentés dans un délai de dix jours à compter
-
-du départ de la troupe. Lorsque le dommage est annoncé tardivement, le lésé doit
-justifier le retard.
-3 La prescription est régie par l’art. 143 de la loi fédérale du 3 février 1995 sur
-
-l’armée et l’administration militaire85.86
-Art. 93
-1 L’indemnité est fixée aussi exactement que possible d’après la valeur des cultures
-et le prix de la main-d’oeuvre dans la contrée.
-2 Sur demande, les commandants intéressés fourniront aux commissaires de cam-
-
-pagne les renseignements et les pièces nécessaires à l’évaluation du dommage. Ils
-mettront à leur disposition, le cas échéant, des représentants de la troupe.
-3 Les commissions d’estimation peuvent faire appel à des expert, qui ont voix consultative.
-
-Art. 94
-La commission d’estimation doit entendre le lésé ou son mandataire. Si le cas ne
-peut être réglé à l’amiable, la commission prononce définitivement sur toute
-demande d’indemnité portant, dans l’espèce, sur moins de 1000 francs.
-Art. 95
-Lorsque la responsabilité de la Confédération n’est pas nettement établie ou que les
-deux membres de la commission d’estimation ne s’entendent pas sur le montant de
-l’indemnité, le cas est réglé par le commissaire de campagne en chef.
-
-84
-85
-
-86
-
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-[RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097
-art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11,
-1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
-1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043
-annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7]. Voir actuellement la
-LF du 3 fév. 1995 sur l’armée et l’administration militaire (RS 510.10).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-
-17
-
-510.30
-
-Organisation et administration
-
-Art. 96
-1 Si la demande d’indemnité porte sur 1000 francs ou plus, la décision de la com-
-
-mission d’estimation ou du commissaire de campagne en chef peut faire l’objet d’un
-recours devant la Commission de recours DDPS.87
-2 La décision de la commission d’estimation qui est susceptible de recours doit être
-brièvement motivée et indiquer, le cas échéant, le montant de l’indemnité allouée,
-ainsi que la date de sa notification au lésé; une copie sera immédiatement remise,
-avec le dossier, au commissaire de campagne en chef, qui représente la commission
-d’estimation devant la Commission de recours.
-3 Le commissaire de campagne en chef peut aussi recourir contre les décisions des
-
-commissions d’estimation qui sont susceptibles de recours.
-Art. 97
-1 Dans les cas où la commission d’estimation ou le commissaire de campagne en
-
-chef prononce définitivement, l’indemnité accordée est payée au lésé contre quittance ou déposée au greffe municipal à son intention.
-2 L’indemnité est payée par ordre du commissaire de campagne en chef dans tous les
-cas susceptibles de recours.
-
-b. Dispositions spéciales
-Art. 98
-1 Le droit d’acquérir des biens-fonds pour des installations militaires ou de consti-
-
-tuer à cet effet des droits réels sur des biens-fonds appartient au DDPS.
-2 Le DDPS peut, au besoin, requérir l’expropriation.
-
-Art. 99
-1 Il est interdit de modifier sans droit, de quelque manière que ce soit, les ouvrages
-
-militaires ou leurs alentours immédiats.
-2 Les contraventions seront punies conformément aux dispositions pénales.
-3 Les contrevenants répondent envers la Confédération de tous les dommages dus à
-l’inobservation de ces prescriptions.
-
-87
-
-18
-
-Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 3 fév. 1993 concernant
-l’organisation et la procédure des commissions fédérales de recours et d’arbitrage,
-en vigueur depuis le 1er janv. 1994 (RS 173.31).
-
-Administration de l’armée – AF
-
-510.30
-
-c. Perte ou détérioration d’objets88
-Art. 10089
-
-IX. Dommages résultant d’accidents
-1. Généralités
-Art. 101 à 10390
-
-2. Compétence et procédure
-Art. 104
-1 Les demandes d’indemnités pour dommages causés par un accident (dommage aux
-personnes ou à la propriété) sont traitées par le Secrétariat général du DDPS91.
-2 Celui-ci peut faire appel à des experts pour fixer le montant du dommage.
-
-Art. 10592
-Art. 10693
-Le Secrétariat général du DDPS statue en première instance sur les prétentions
-résultant d’un accident. Sa décision peut faire l’objet d’un recours devant la Commission de recours DDPS, quelle que soit la valeur litigieuse.94
-Art. 107
-1 Lorsque des militaires ou des civils ont été tués ou blessés ou que des dommages
-
-graves ont été causés à la propriété, les commandants de troupe compétents ordon-
-
-88
-89
-90
-91
-
-92
-93
-94
-
-Nouvelle teneur selon le ch. I de l’A de l’Ass. féd. du 15 déc. 1954 (RO 1954 1364;
-FF 1954 II 666).
-Abrogé par le ch. II de la LF du 22 juin 1984 modifiant l’OM (RO 1984 1324;
-FF 1983 II 486).
-Abrogés par le ch. V al. 2 de la LF du 5 oct. 1967 modifiant l’OM (RO 1968 73;
-FF 1966 II 387).
-Nouvelle expression selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10). Il a été tenu
-compte de cette modification dans tout le présent texte.
-Abrogé par le ch 21 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Nouvelle teneur selon le ch 21 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-2e phrase introduite par le ch. 12 de l’annexe 3 à l’O du 3 fév. 1993 concernant
-l’organisation et la procédure des commissions fédérales de recours et d’arbitrage
-(RS 173.31).
-
-19
-
-510.30
-
-Organisation et administration
-
-nent une enquête en complément de preuves ou une enquête ordinaire selon les
-art. 101 et suivants de la procédure pénale militaire du 23 mars 197995.96
-2 Le commandant de troupes signale en même temps le cas, avec un bref exposé des
-
-faits, au Secrétariat général du DDPS .
-3 Lorsque des militaires ont été tués, leurs noms et qualités, ainsi que leur incorporation, doivent être communiqués télégraphiquement à l’Assurance militaire.
-
-Art. 108
-1 Les cas de dommages à la propriété peu importants et clairement établis sont trai-
-
-tés, sous réserve d’approbation, par les commandants de troupes, assistés au besoin
-d’experts pris dans la troupe.
-2 Lorsqu’une entente avec le lésé est intervenue, le dossier est adressé pour appro-
-
-bation directement au Secrétariat général du DDPS. Celui-ci ordonne, le cas échéant,
-le versement de l’indemnité.97
-3 Les commandants de troupes envoient sans délai et directement au
-
-Secrétariat
-général du DDPS , pour la suite à donner, les dossiers (exposé des faits, croquis,
-procès-verbaux d’interrogatoire, etc.) des cas qui ne peuvent pas être réglés à
-l’amiable.
+2. ...
+Art. 10483
+Art. 10584
+Art. 106 à 10885
 
 X. Réquisition
-Art. 10998
+Art. 10986
 1 En cas de service actif, les états-majors et les troupes peuvent se procurer par la
 
-réquisition les moyens auxiliaires dont ils ont besoin pour l’exécution de leurs
-tâches. Sont réservés les accords spéciaux avec des Etats étrangers.
+réquisition les moyens auxiliaires dont ils ont besoin pour l’exécution de leurs tâches. Sont réservés les accords spéciaux avec des Etats étrangers.
 2 La réquisition peut s’étendre à des biens mobiliers et immobiliers.
 3 Lorsqu’un droit de réquisition est dévolu aux organes de la protection civile et de
-l’économie de guerre, les dispositions ci-après s’appliquent par analogie à ces
-réquisitions. Le Conseil fédéral arrête les prescriptions réglant la coordination et la
-procédure.
 
-95
-96
-97
-98
-
-20
-
-RS 322.1
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-
-Administration de l’armée – AF
-
-510.30
-
-Art. 11099
+l’économie de guerre, les dispositions ci-après s’appliquent par analogie à ces réquisitions. Le Conseil fédéral arrête les prescriptions réglant la coordination et la procédure.
+Art. 11087
 1 La préparation de la réquisition comprend notamment:
 
 a.
 
-Le recensement des diverses catégories de biens pouvant être réquisitionnés;
+le recensement des diverses catégories de biens pouvant être réquisitionnés;
 
 b.
 
-L’obligation pour les cantons ou les communes et, avec leur assentiment,
-pour des organismes privés de tenir des contrôles de ces biens;
+l’obligation pour les cantons ou les communes et, avec leur assentiment, pour
+des organismes privés de tenir des contrôles de ces biens;
 
 c.
 
-L’établissement des ordres de fourniture pour ces biens;
+l’établissement des ordres de fourniture pour ces biens;
 
 d.
 
-L’obligation pour le détenteur de biens visés par un ordre de fourniture de
-signaler les mutations et de présenter ces biens gratuitement à des inspections périodiques.
+l’obligation pour le détenteur de biens visés par un ordre de fourniture de signaler les mutations et de présenter ces biens gratuitement à des inspections
+périodiques.
 
 2 Le Conseil fédéral arrête les prescriptions concernant les contrôles, les inscriptions
 
 obligatoires et les inspections.
-Art. 111100
+
+83
+84
+85
+86
+87
+
+16
+
+Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
+Abrogé par le ch 21 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
+Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
+(RO 1965 893; FF 1965 II 357).
+Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
+(RO 1965 893; FF 1965 II 357).
+
+Administration de l’armée – O de l'Ass. féd.
+
+510.30
+
+Art. 11188
 1 L’ordre de mise de piquet de l’armée s’applique aussi aux biens visés par un ordre
 
 de fourniture.
@@ -1136,250 +922,144 @@ exportation sans l’autorisation du DDPS sont interdits.
 3 Le détenteur de biens visés par un ordre de fourniture doit les tenir prêts à être pré-
 
 sentés en tout temps.
-Art. 112101
+Art. 11289
 1 Les détenteurs sont tenus de présenter, sans indemnité, les biens visés par un ordre
-
 de fourniture conformément aux ordres de l’affiche de mobilisation ou aux instructions particulières.
 2 Lorsque des biens visés par un ordre de fourniture doivent être présentés sur une
 
 place de fourniture ou d’inspection, la Confédération répond des dommages subis
-par le conducteur durant le trajet direct d’aller et retour, ainsi que pendant l’estimation d’entrée et de sortie ou l’inspection, à condition qu’aucune faute ne soit imputable au conducteur ou à un tiers. Les dispositions concernant les dommages résultant d’accidents sont applicables par analogie.
-
-99
-
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-100 Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-101 Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-
-21
-
-510.30
-
-Organisation et administration
-
-Art. 113102
+par le conducteur durant le trajet direct d’aller et retour, ainsi que pendant l’estimation d’entrée et de sortie ou l’inspection, à condition qu’aucune faute ne soit imputable au conducteur ou à un tiers. L’art. 135, al. 2 à 4, LAAM est applicable par
+analogie.90
+Art. 11391
 1 Une indemnité équitable est payée au détenteur durant la réquisition.
 2 La Confédération répond des dommages et pertes survenant durant la réquisition, à
 
 moins qu’ils ne soient imputables à l’usure normale ou à des défauts ou insuffisances
 existant avant la réquisition.
 3 La Confédération répond aussi des dommages survenant pendant les estimations
-d’entrée et de sortie ou lors des inspections, sauf si une faute a été commise par le
-détenteur ou un tiers.
+
+d’entrée et de sortie ou lors des inspections. L’art. 135, al. 2 à 4, LAAM est applicable par analogie.92
 4 Le Conseil fédéral arrête les prescriptions concernant les estimations d’entrée et de
 
 sortie; il fixe les taux maximaux d’estimation et d’indemnité pour les biens réquisitionnés.
 
-XI. Responsabilité découlant du service personnel
-1. Généralités
-Art. 114 à 118103
-
-2. Dispositions spéciales
-Art. 119 à 122104
-
-3. Compétence
-Art. 123
-1 L’action contre l’auteur du dommage est du ressort de l’office105 compétent du
-DDPS.
-2 Le Secrétariat général du DDPS connaît en première instance du recours contre
-
-l’auteur de dommages corporels ou matériels causés à des tiers.106
-
-102
-103
-104
-105
-106
-
-22
+88
+89
+90
+91
+92
 
 Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
 (RO 1965 893; FF 1965 II 357).
-Abrogés par le ch. V al. 2 de la LF du 5 oct. 1967 modifiant l’OM (RO 1968 73;
-FF 1966 II 387).
-Abrogés par le ch. II de la LF du 22 juin 1984 modifiant l’OM (RO 1984 1324;
-FF 1983 II 486).
-Nouvelle dénomination selon le ch. I de l’AF du 21 mars 1986 (RO 1986 1716;
-FF 1985 II 1261). Il a été tenu compte de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch 21 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
+(RO 1965 893; FF 1965 II 357).
+Nouvelle teneur de la phrase selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur
+depuis le 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
+(RO 1965 893; FF 1965 II 357).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le
+1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
 
-Administration de l’armée – AF
-
-510.30
-
-Art. 124107
-Les décisions des offices du DDPS peuvent faire l’objet d’un recours devant la
-commission de recours DDPS, quelle que soit la valeur litigieuse.
-
-XII. Procédure administrative militaire
-1. Généralités
-Art. 125108
-1 La
-
-procédure administrative militaire est applicable aux demandes litigieuses
-d’ordre administratif et pécuniaire, formées par la Confédération ou contre elle en
-vertu de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire109
-110 ou de ses dispositions d’exécution.
-2 Sont exceptés les litiges dont le règlement définitif est soumis par la loi à une autre
-
-procédure. Sont réservées notamment les dispositions fixant la compétence de statuer
-sur des prétentions concernant l’assurance militaire et sur des demandes en responsabilité fondées sur des lois spéciales111.
-3 L’instruction des litiges est régie par la loi fédérale du 20 décembre 1968 sur la
-
-procédure administrative112. Fait exception la procédure militaire d’estimation de
-première instance.
-
-2. Procédure de première instance
-Art. 126113
-1 Les offices du DDPS ainsi que les organes désignés expressément sont compétents
-
-pour statuer en premier ressort.
-2 Le Conseil fédéral fixe les domaines auxquels s’étend la compétence des offices.
-107
-
-108
-109
-
-110
-111
-112
-113
-
-Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 3 fév. 1993 concernant
-l’organisation et la procédure des commissions fédérales de recours et d’arbitrage
-(RS 173.31).
-Nouvelle teneur selon le ch. I de l’AF du 10 juin 1971, en vigueur depuis le 1er janv. 1972
-(RO 1971 936; FF 1970 II 1205).
-[RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097
-art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11,
-1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
-1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043
-annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7]. Voir actuellement la
-LF du 3 fév. 1995 sur l’armée et l’administration militaire (RS 510.10).
-Nouvelle référence selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch 21 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-RS 172.021
-Nouvelle teneur selon le ch. I de l’AF du 10 juin 1971, en vigueur depuis le 1er janv. 1972
-(RO 1971 936; FF 1970 II 1205).
-
-23
+17
 
 510.30
 
 Organisation et administration
 
-Art. 127114
-Les frais de procédure de première instance sont à la charge de la Confédération. Les
-débours peuvent être partiellement ou entièrement mis à la charge de la partie qui
-succombe.115
+XI. ...
+1. ...
+Art. 114 à 11893
 
-3. Procédure de recours
-Art. 128116
-1 Les
+2. ...
+Art. 119 à 12294
 
-décisions de première instance peuvent être déférées à la commission de
-recours DDPS117.
+3. ...
+Art. 123 et 12495
 
-2 En outre, la Commission de recours statue en premier ressort sur les litiges d’ordre
-pécuniaire en matière de logement des troupes opposant logeurs et communes.
+XII. ...
+1. ...
+Art. 12596
 
-Art. 129118
-1 La
+2. ...
+Art. 126 et 12797
 
-commission de recours est formée par le Conseil fédéral, qui en règle
-l’organisation et arrête, au besoin, des dispositions complémentaires sur la procédure.
+93
+94
+95
+96
+97
 
-2 Les membres et membres suppléants de la Commission de recours ne peuvent être
+18
 
-choisis au sein de l’administration fédérale.
-Art. 130119
-Dans les litiges sur lesquels la Commission de recours statue en premier ressort, un
-intérêt de 5 pour cent au plus de la somme reconnue, à compter du jour où le recours
-a été déposé, sera alloué sur demande à la partie qui a gain de cause.
-Art. 131120
-Les décisions de la Commission de recours peuvent faire l’objet d’un recours de
-droit administratif devant le Tribunal fédéral conformément aux articles 97 et suivants de la loi fédérale d’organisation judiciaire du 16 décembre 1943121.
-114
-115
-116
-117
-118
-119
-120
-121
+Abrogés par le ch. V al. 2 de la LF du 5 oct. 1967 modifiant l’OM (RO 1968 73;
+FF 1966 II 387).
+Abrogés par le ch. II de la LF du 22 juin 1984 modifiant l’OM (RO 1984 1324;
+FF 1983 II 486).
+Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
+Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
+Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
 
-24
-
-Nouvelle teneur selon le ch. I de l’AF du 10 juin 1971, en vigueur depuis le 1er janv. 1972
-(RO 1971 936; FF 1970 II 1205).
-2e phrase introduite par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I de l’AF du 10 juin 1971, en vigueur depuis le 1er janv. 1972
-(RO 1971 936; FF 1970 II 1205).
-Nouvelle teneur selon le ch 21 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Nouvelle teneur selon le ch. I de l’AF du 10 juin 1971, en vigueur depuis le 1er janv. 1972
-(RO 1971 936; FF 1970 II 1205).
-Nouvelle teneur selon le ch. I de l’AF du 10 juin 1971, en vigueur depuis le 1er janv. 1972
-(RO 1971 936; FF 1970 II 1205).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-RS 173.110
-
-Administration de l’armée – AF
+Administration de l’armée – O de l'Ass. féd.
 
 510.30
 
-Art. 132 à 164122
+3. ...
+Art. 128 à 13198
+Art. 132 à 16499
 
 XIII. Dispositions transitoires et finales
-Art. 165123
-Art. 166124
+Art. 165100
+Art. 166101
 Art. 167
-1 Le Conseil fédéral fixe la date de l’entrée en vigueur du présent arrêté.
-2 L’arrêté abroge à cette date toutes les prescriptions contraires, notamment:
+1 Le Conseil fédéral fixe la date d’entrée en vigueur du présent arrêté102.103
+2 L’arrêté104 abroge à cette date toutes les prescriptions contraires, notamment:
 
 a.
 
-L’arrêté fédéral du 27 mars 1885125 concernant l’introduction définitive du
-règlement d’administration pour l’armée suisse et le règlement d’administration de la même date126;
+l’arrêté fédéral du 27 mars 1885105 concernant l’introduction définitive du règlement d’administration pour l’armée suisse et le règlement d’administration de la même date106;
 
 b.
 
-L’arrêté de l’Assemblée fédérale du 19 décembre 1946127 approuvant la
-modification du règlement d’administration pour l’armée suisse.
+l’arrêté de l’Assemblée fédérale du 19 décembre 1946107 approuvant la modification du règlement d’administration pour l’armée suisse.
 
 3 Le Conseil fédéral est chargé de son exécution.
 
-Date de l’entrée en vigueur: 1er janvier 1950128
+Date de l’entrée en vigueur: 1er janvier 1950108
 
-122
-123
-124
-125
-126
-127
-128
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
 
+Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2002 3641, 2003 4005; FF 2002 816).
 Abrogés par le ch. I de l’AF du 10 juin 1971 (RO 1971 936; FF 1970 II 1205).
 Abrogé par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
 Abrogé par l’art. 22 al. 2 let. c de la LF du 4 oct. 1963 sur les constructions de protection
 civile (RS 520.2).
+Actuellement «ordonnance de l’Assemblée fédérale» (art. 163, al. 1, Cst. - RS 101).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le
+1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+Actuellement «ordonnance de l’Assemblée fédérale» (art. 163, al. 1, Cst. - RS 101).
 [RO 8 189]
 [RO 8 191, 62 1050]
 [RO 62 1050]
 ACF du 22 août 1949 (RO 1949 II 1226)
 
-25
+19
 
 510.30
 
-26
+20
 
 Organisation et administration
