@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)"
 short: "VAwG"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20030101-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 143.11
 
 (Ausweisverordnung, VAwG)
-vom 20. September 2002 (Stand am 15. Oktober 2002)
+vom 20. September 2002 (Stand am 29. Juli 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 3, 4 Absatz 3, 5 Absatz 2, 9 und 15
@@ -251,8 +251,11 @@ Art. 14
 
 Inhalt des Ausweises
 
-1 Der amtliche Name ist derjenige Name, der dem Familienregister entnommen wird.
+1 Der amtliche Name nach Artikel 2 Absatz 1 Buchstabe a AwG ist derjenige Name,
+
+der dem Familienregister oder dem elektronischen Personenstandsregister entnommen wird. Die antragstellende Person kann indessen verlangen, dass ihr Allianzname eingetragen werde.2
 2 Besitzt die antragstellende Person mehrere Heimatorte, so kann sie den Heimatort,
+
 der in den Ausweis eingetragen werden soll, frei wählen. Die ausstellende Behörde
 nimmt zusätzlich bis zu drei weitere Heimatorte ins Informationssystem Ausweisschriften (ISA) auf.
 3 Bei Kindern, die das 14. Altersjahr noch nicht zurückgelegt haben, werden Angaben über die Grösse weggelassen. Bei dauernd rollstuhlabhängigen Personen kann
@@ -266,7 +269,9 @@ unterschreiben.
 Tatsachen glaubhaft zu machen. Wer einen Künstlernamen eintragen lassen will, hat
 zu belegen, dass er oder sie unter diesem Namen in der Gesellschaft allgemein
 bekannt ist. Über diesen Antrag entscheidet die ausstellende Behörde.
-6 Besondere Einträge nach Artikel 2 Absätze 4 und 5 AwG sind bei der Identitätskarte nicht möglich.
+6 Bei der Identitätskarte sind, abgesehen vom Allianznamen, besondere Einträge
+
+nach Artikel 2 Absätze 4 und 5 AwG nicht möglich.3
 
 3. Abschnitt: Ausstellungsverfahren
 Art. 15
@@ -274,20 +279,26 @@ Art. 15
 Ausstellende Behörde im Ausland
 
 Ausstellende Behörde im Ausland ist eine schweizerische diplomatische oder konsularische Vertretung.
+
+2
+3
+
+4
+
+Fassung gemäss Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
+Fassung gemäss Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
+
+Ausweisverordnung
+
 Art. 16
+
+143.11
 
 Überprüfung und Erfassung der Ausweisdaten
 
 1 Die ausstellende Behörde überprüft die Anträge auf ihre Vollständigkeit und die
 
 Qualität des Fotos.
-
-4
-
-Ausweisverordnung
-
-143.11
-
 2 Sie erfasst die Daten im ISA. Die Daten und insbesondere das Vorliegen der
 
 Schweizer Staatsangehörigkeit werden anhand des Familienregisters beziehungsweise des elektronischen Personenstandsregisters überprüft.
@@ -345,6 +356,12 @@ Danach vernichtet sie es.
 
 wird das entsprechende Formular bis zum Entscheid über diesen Rechtsstreit aufbewahrt.
 
+5
+
+143.11
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 4. Abschnitt: Austauschpässe
 Art. 20
 
@@ -356,13 +373,7 @@ ein Austauschpass ausgestellt werden, wenn
 andernfalls eine Reise erschwert oder verunmöglicht würde.
 2 Der Antrag auf einen Austauschpass ist schriftlich zu begründen.
 
-5
-
-143.11
-
 Art. 21
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Hinterlegung
 
@@ -414,6 +425,12 @@ fen nicht weiterverwendet werden.
 
 werden. Diese informiert die Polizei.
 
+6
+
+Ausweisverordnung
+
+143.11
+
 6. Abschnitt: Rückgabe und Unbrauchbarmachung
 Art. 25
 
@@ -423,13 +440,6 @@ Grundsatz
 
 neuen Ausweis gestellt wird. Diese macht ihn unbrauchbar, bevor sie den Antrag
 weiterleitet.
-
-6
-
-Ausweisverordnung
-
-143.11
-
 2 Kann der alte Ausweis im Zeitpunkt der Antragstellung nicht abgegeben werden,
 
 weil er beispielsweise noch für einen Rechtsakt benötigt wird, so kann der Austausch der Ausweise über eine andere Behörde wie ein Zivilstandsamt oder ein
@@ -466,6 +476,12 @@ anschliessend.
 Mängel oder Beschädigungen hin zu überprüfen. Die Ausfertigungsstelle macht die
 Empfängerin oder den Empfänger ausdrücklich auf die Überprüfungspflicht aufmerksam.
 
+7
+
+143.11
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 3. Kapitel: Datenbearbeitung und Datenschutz
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 28
@@ -484,11 +500,6 @@ der Kontrolle über vorhandene gültige und ungültige Ausweise;
 c.
 
 der Verhinderung unberechtigter Ausstellung und Veränderung von Ausweisen;
-7
-
-143.11
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 d.
 
@@ -553,6 +564,12 @@ Zugriffsrechte
 1 Die Berechtigungen der beteiligten Behörden zum Zugriff auf das ISA und der
 
 Umfang der Zugriffsrechte sind im Anhang 1 geregelt.
+8
+
+Ausweisverordnung
+
+143.11
+
 2 Die Abfrage der ISA-Daten zur Identitätsabklärung erfolgt ausschliesslich mit der
 
 Ausweisnummer des zu kontrollierenden Ausweises.
@@ -569,13 +586,6 @@ Datenbekanntgabe für Aufnahme von Verlustmeldungen
 1 Die kantonalen Stellen tragen die Ausweisverluste in das automatisierte Fahn-
 
 dungssystem RIPOL ein.
-
-8
-
-Ausweisverordnung
-
-143.11
-
 2 Das ISA stellt zu diesem Zweck eine Schnittstelle zur Verfügung, damit die kanto-
 
 nalen Stellen aus dem ISA diejenigen Daten, die sie zur Vorbereitung der RIPOLEintragung benötigen, aus dem ISA in ihr kantonales Rapportiersystem übertragen
@@ -621,7 +631,13 @@ vorschriftsgemäss bearbeitet werden.
 
 die sie in das System eingibt oder der zuständigen Behörde bekannt gibt, vollständig
 und richtig sind und dem aktuellen Stand entsprechen.
+9
+
+143.11
+
 Art. 37
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Archivierung und Vernichtung von Daten
 
@@ -630,14 +646,7 @@ Archivierung und Vernichtung von Daten
 ersten Speicherung vernichtet, soweit sie nicht im Bundesarchiv aufzubewahren
 sind. Über die Archivwürdigkeit der Personendaten entscheidet das Bundesarchiv.
 2 Daten über Schriftensperren und Ausweishinterlegungen werden am gleichen Tag
-
 vernichtet, an dem die Aufhebungsverfügung eintrifft.
-
-9
-
-143.11
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 3. Abschnitt: Datensicherheit und Aufsicht
 Art. 38
@@ -686,28 +695,22 @@ sie bearbeitet werden.
 2 Die Auskunft erfolgt schriftlich und ist kostenlos. Sie enthält sämtliche im Infor-
 
 mationssystem gespeicherten Daten über die ersuchende Person.
-3 Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt
 
-Artikel 9 des Datenschutzgesetzes vom 19. Juni 19922.
+10
+
+Ausweisverordnung
+
+143.11
+
+3 Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt
+Artikel 9 des Datenschutzgesetzes vom 19. Juni 19924.
 4 Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 
 Art. 43
 
 Weitere Ansprüche der Betroffenen
 
-Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzgesetzes vom 19. Juni 19923.
-
-2
-3
-
-10
-
-SR 235.1
-SR 235.1
-
-Ausweisverordnung
-
-143.11
+Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzgesetzes vom 19. Juni 19925.
 
 5. Abschnitt: Aufteilung der Kosten zwischen Bund und Kantonen
 Art. 44
@@ -750,6 +753,19 @@ Ausstellung von provisorischen Pässen am Flughafen.
 2 Für die nachfolgenden weiteren Dienstleistungen können Gebühren erhoben wer-
 
 den:
+
+4
+5
+
+SR 235.1
+SR 235.1
+
+11
+
+143.11
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 a.
 
 besondere zusätzliche Abklärungen im Zusammenhang mit der Ausstellung
@@ -773,14 +789,7 @@ Art. 47
 Anwendbare Gebührensätze
 
 Die Gebührensätze sind im Anhang 2 aufgeführt.
-
-11
-
-143.11
-
 Art. 48
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Gebührenanpassungen
 
@@ -835,10 +844,16 @@ nur ihren Gebührenanteil; die restlichen Gebühren erhebt die ausstellende Beh�
 3 Gebühren für weitere Dienstleistungen und Auslagen sind bei der leistungserbrin-
 
 genden Behörde zu entrichten.
-4 Im Ausland sind die Gebühren und Auslagen in der entsprechenden Landeswäh-
 
-rung zu bezahlen. Das EDA kann abweichende Bestimmungen erlassen. Den
+12
+
+Ausweisverordnung
+
+143.11
+
+4 Im Ausland sind die Gebühren und Auslagen in der entsprechenden Landeswährung zu bezahlen. Das EDA kann abweichende Bestimmungen erlassen. Den
 Umrechnungskurs bestimmen die Vertretungen nach Weisung des EDA.
+
 Art. 51
 
 Kostenrückerstattung bei abgelehnten Ausweisen
@@ -853,12 +868,6 @@ Kostenübernahme bei Mängeln und Versäumnis der Zustellfrist
 
 digten Ausweis, so wird ihr kostenloser Ersatz geliefert, wenn sie den Mangel innert
 10 Tagen ab Erhalt geltend macht.
-12
-
-Ausweisverordnung
-
-143.11
-
 2 Die Frist für die Zustellung des Ausweises beträgt im Inland 15 Arbeitstage ab
 
 Beantragung. Im Ausland beträgt die Zustellfrist 40 Arbeitstage ab Eingang des
@@ -891,9 +900,13 @@ kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entschei
 2 Für Ausweise, die im Ausland beantragt worden sind, ist das Bundesamt die verfü-
 
 gende Behörde.
-3 Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen der Bundes-
+13
 
-rechtspflege.
+143.11
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+3 Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen der Bundesrechtspflege.
 
 6. Kapitel: Diplomaten- und Dienstpässe
 Art. 55
@@ -912,11 +925,6 @@ b.
 für Personen, die eine offizielle Funktion bei einer Bundesbehörde oder
 halbstaatlichen Organisation ausüben, im Amt oder im Ruhestand, sowie für
 deren Familienmitglieder und Begleitpersonen;
-13
-
-143.11
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 c.
 
@@ -961,73 +969,71 @@ Art. 58
 Vollzug
 
 1 Das Departement vollzieht diese Verordnung.
-2 Es erlässt für den ordentlichen Pass, den provisorischen Pass und die Identitätskarte Weisungen, die zur Durchführung dieser Verordnung erforderlich sind.
-3 Es erlässt Weisungen für die Benützung des ISA und für die Datensicherheit. Es
-
-bestimmt die Anforderungen an die technischen Einrichtungen für die Datenübermittlung. Dabei stützt es sich insbesondere auf die Empfehlungen des Informatikstrategieorganes des Bundes.
 
 14
 
 Ausweisverordnung
 
-Art. 59
-
 143.11
+
+2 Es erlässt für den ordentlichen Pass, den provisorischen Pass und die Identitätskarte Weisungen, die zur Durchführung dieser Verordnung erforderlich sind.
+3 Es erlässt Weisungen für die Benützung des ISA und für die Datensicherheit. Es
+
+bestimmt die Anforderungen an die technischen Einrichtungen für die Datenübermittlung. Dabei stützt es sich insbesondere auf die Empfehlungen des Informatikstrategieorganes des Bundes.
+Art. 59
 
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 17. Juli 19594 über den Schweizerpass;
+Verordnung vom 17. Juli 19596 über den Schweizerpass;
 
 2.
 
-Verordnung vom 18. Mai 19945 über die schweizerische Identitätskarte.
+Verordnung vom 18. Mai 19947 über die schweizerische Identitätskarte.
 
 Art. 60
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 27. Oktober 19996 über die Gebühren im Zivilstandswesen
+1. Verordnung vom 27. Oktober 19998 über die Gebühren im Zivilstandswesen
 Anhang 1, Ziff. 2.1
 ...
 Anhang 4, Ziff. 3.1–3.1.2
 Aufgehoben
-2. Organisationsverordnung vom 17. November 19997
+2. Organisationsverordnung vom 17. November 19999
 für das Eidgenössische Justiz- und Polizeidepartement
 Art. 11 Abs. 4
 ...
-3. RIPOL-Verordnung vom 19. Juni 19958
+3. RIPOL-Verordnung vom 19. Juni 199510
 Art. 3 Abs. 3 Bst. i
 ...
-4. Verordnung vom 30. Januar 19859 über die Gebühren der diplomatischen
-und konsularischen Vertretungen der Schweiz
-Art. 14
-Aufgehoben
 
-4
-5
 6
 7
 8
 9
+10
 
 [AS 1959 581, 1969 77 Ziff. II Bst. C Ziff. 1]
 [AS 1994 1412]
 SR 172.042.110. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 172.213.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 172.213.61. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 191.11
 
 15
 
 143.11
 
-Art. 61
-
 Bürgerrecht. Niederlassung. Aufenthalt
+
+4. Verordnung vom 30. Januar 198511 über die Gebühren der diplomatischen
+und konsularischen Vertretungen der Schweiz
+Art. 14
+Aufgehoben
+Art. 61
 
 Übergangsbestimmungen
 
@@ -1038,6 +1044,15 @@ nen nicht ins ISA eingetragen werden.
 kantonalen Register so lange zu konsultieren, als darin Einträge von gültigen Ausweisen bestehen. Zu diesem Zweck können sie die Daten aus dem ISA mit ihrem
 bestehenden Register vergleichen.
 
+Art. 61bis 12
+
+Neuer Ausweis mit Allianznamen
+
+1 Wer einen Ausweis ohne Allianznamen bereits erhalten oder bestellt hat, kann ei-
+
+nen neuen Ausweis mit Allianznamen zum durch den Bundesanteil (Anteil Produktion und Bundesanteil i. e. S.; Anhang 3) reduzierten Preis beantragen. Diese Bestimmung gilt nicht für provisorische Pässe.
+2 Diese Regelung gilt bis zum 31. Juli 2004.
+
 Art. 62
 
 Inkrafttreten
@@ -1045,13 +1060,19 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Oktober 2002 in Kraft.
 2 Die Artikel 59 und 60 treten am 1. Januar 2003 in Kraft.
 
+11
+12
+
 16
+
+SR 191.11
+Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
 
 143.11
 
 Ausweisverordnung
 
-Anhang 1
+Anhang 113
 (Art. 30 Abs. 1)
 
 Berechtigung zur Bearbeitung oder Abfrage
@@ -1072,8 +1093,9 @@ Pol St ID-Abkl
 
 Pol St Verlust
 
-Amtlicher Name, Art. 2
-Abs. 1 Bst. a AwG
+Amtlicher Name nach Art. 2
+Abs. 1 Bst. a AwG,
+oder Allianzname
 
 E
 
@@ -1371,6 +1393,69 @@ A
 
 E
 
+Asf St
+
+EDA Int AsB
+
+Dritte
+
+EDA Ext AsB
+
+Kantone
+
+BAP Pol
+
+Bund
+
+BAP Aw
+
+Datenfeldname
+
+Datensatz Ausweis + Datenbank
+I. Ausweisdaten
+
+13
+
+Bereinigt gemäss Ziff. II der V vom 2. Juli 2003 (AS 2003 2195).
+
+17
+
+143.11
+
+Datenfeldname
+
+Bund
+
+BAP Aw
+
+BAP Pol
+
+EDA Ext AsB
+
+EDA Int AsB
+
+EDA Int PPS
+
+EDA Ext PPS
+
+GWK
+
+Kant. AsB
+
+Kant. PPS
+
+Pol St ID-Abkl
+
+Pol St Verlust
+
+Asf St
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Kantone
+
+Dritte
+
 Ausweisnummer, Bst. m
 
 E
@@ -1421,65 +1506,6 @@ A
 
 A
 
-Asf St
-
-EDA Int AsB
-
-Dritte
-
-EDA Ext AsB
-
-Kantone
-
-BAP Pol
-
-Bund
-
-BAP Aw
-
-Datenfeldname
-
-Datensatz Ausweis + Datenbank
-I. Ausweisdaten
-
-17
-
-143.11
-
-Datenfeldname
-
-Bund
-
-BAP Aw
-
-BAP Pol
-
-EDA Ext AsB
-
-EDA Int AsB
-
-EDA Int PPS
-
-EDA Ext PPS
-
-GWK
-
-Kant. AsB
-
-Kant. PPS
-
-Pol St ID-Abkl
-
-Pol St Verlust
-
-Asf St
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-Kantone
-
-Dritte
-
 Maschinenlesbare Zone,
 Art. 2 Abs. 2 AwG
 
@@ -1504,8 +1530,6 @@ E
 A
 
 A
-
-E
 
 Einschränkung Geltungsbereich, Abs. 3
 
@@ -1848,6 +1872,31 @@ A
 
 A
 
+II. Zusatzdaten
+in Datenbank
+
+18
+
+E
+
+143.11
+
+Ausweisverordnung
+
+EDA Int PPS
+
+EDA Ext PPS
+
+GWK
+
+Kant. AsB
+
+Kant. PPS
+
+Pol St ID-Abkl
+
+Pol St Verlust
+
 Schutzmassnahmen für
 E
 Minderjährige / Entmündigte,
@@ -1873,20 +1922,29 @@ A
 
 A
 
-II. Zusatzdaten
-in Datenbank
+Unterschrift/en der gesetzlichen Vertretung bei Ausweisen für Minderjährige, Bst. h
 
-18
+E
 
-143.11
-
-EDA Ext PPS
+A
 
 E
 
 E
 
 E
+
+E
+
+A
+
+E
+
+E
+
+A
+
+A
 
 Verlust und Widerruf
 des Bürgerrechts, Bst. i
@@ -1905,67 +1963,35 @@ E
 
 E
 
-E
-
-Asf St
-
-EDA Int PPS
-
-E
-
-Pol St Verlust
-
-EDA Int AsB
-
 A
 
-Pol St ID-Abkl
-
-EDA Ext AsB
-
 E
 
-Dritte
-
-Kant. PPS
-
-BAP Pol
-
-Unterschrift/en der gesetzlichen Vertretung bei Ausweisen für Minderjährige, Bst. h
+E
 
 Besonderheiten diplomatische A
 und konsularische Ausweise,
 Bst. j (besonderes Feld)
 
+Asf St
+
+EDA Int AsB
+
+Dritte
+
+EDA Ext AsB
+
 Kantone
 
-Kant. AsB
+BAP Pol
 
 Bund
 
-GWK
+BAP Aw
 
 Datenfeldname
 
-BAP Aw
-
-Ausweisverordnung
-
-A
-
-E
-
-E
-
-A
-
-A
-
 K
-
-E
-
-A
 
 Abkürzungen:
 BAP Aw:
