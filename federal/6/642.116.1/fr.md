@@ -1,0 +1,58 @@
+---
+jurisdiction: "CH"
+sr: "642.116.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/1992/1795_1795_1793"
+title: "Ordonnance du 24 août 1992 sur les mesures en faveur de l'utilisation rationnelle de l'énergie et du recours aux énergies renouvelables"
+lang: "fr"
+version: "1995-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1795_1795_1793/19950101/fr/xml/fedlex-data-admin-ch-eli-cc-1992-1795_1795_1793-19950101-fr-xml-5.xml"
+format: "akn"
+---
+
+642.116.1
+
+Ordonnance <br>sur les mesures en faveur de l’utilisation rationnelle <br>de l’énergie et du recours aux énergies renouvelables
+
+du 24 août 1992 (État le 1<sup>er</sup> janvier 1995)
+
+Le Département fédéral des finances,
+
+vu l’art. 102, al. 1, de la loi fédérale du 14 décembre 1990[^1] <br>sur l’impôt fédéral direct (LIFD); <br>vu l’ordonnance du 24 août 1992[^2] sur la déduction des frais relatifs <br>aux immeubles privés dans le cadre de l’impôt fédéral direct,
+
+arrête:
+
+###### Art. 1 Mesures
+
+Sont en particulier considérés comme mesures en faveur de l’utilisation rationnelle de l’énergie et du recours aux énergies renouvelables:
+
+- a.
+  les mesures tendant à réduire les déperditions énergétiques de l’enveloppe du bâtiment, par exemple:
+  - 1. isolation thermique des sols, murs, toits et plafonds jouxtant l’extérieur, des locaux non chauffés ou le terrain,
+  - 2. remplacement des fenêtres par des modèles améliorés sur le plan énergétique,
+  - 3. pose de colmatages,
+  - 4. installation de sas non chauffés,
+  - 5. renouvellement de jalousies ou de volets à rouleau;
+- b.
+  les mesures en faveur de l’utilisation rationnelle de l’énergie dans les installations du bâtiment, par exemple:
+  - 1. renouvellement du générateur de chaleur, à l’exception de son renouvellement par des chauffages électriques fixes à résistances,
+  - 2. remplacement des chauffe-eau (à l’exception du remplacement des chauffe-eau à circulation par des chauffe-eau centraux),
+  - 3. raccordement à un réseau de chauffage à distance,
+  - 4. pose de pompes à chaleur, d’installations à couplage chaleur-force et d’équipements alimentés aux énergies renouvelables[^3];
+  - 5.
+    pose et renouvellement d’installations servant avant tout à l’utilisation rationnelle de l’énergie, notamment:
+    - – dispositifs de réglage, vannes thermostatiques de radiateurs, pompes de recirculation, ventilateurs,
+    - – isolation thermique des conduites, de la robinetterie ou de la chaudière,
+    - – dispositifs de mesure servant à l’enregistrement de la consommation et l’optimisation du fonctionnement,
+    - – appareils liés au décompte individuel des frais de chauffage et d’eau chaude;
+  - 6. assainissement de cheminée lié au renouvellement d’un générateur de chaleur,
+  - 7. mesures de récupération de la chaleur, par exemple dans des installations de ventilation et de climatisation;
+- c. les analyses énergétiques et les plans-directeurs de l’énergie;
+- d. le renouvellement d’appareils ménagers gros consommateurs d’énergie, tels que cuisinières, fours, réfrigérateurs, congélateurs, lave-vaisselle, lave-linge, équipements d’éclairage, etc., qui font partie de la valeur de l’immeuble.
+
+###### Art. 2 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1995.
+
+[^1]: RS 642.11
+[^2]: RS 642.116
+[^3]: Énergies renouvelables à encourager: énergie solaire, géothermie, chaleur ambiante captée avec ou sans pompe à chaleur, énergie éolienne et biomasse (y compris le bois ou le biogaz). L’utilisation des forces hydrauliques n’entre pas dans la catégorie des énergies renouvelables à encourager au sens de la LIFD.
