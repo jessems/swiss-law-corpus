@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "924.112"
 title: "Reglement betreffend Beiträge für die Umstellung auf biologischen Landbau"
 lang: "de"
-version: "2001-07-15"
-source: "https://www.lexfind.ch/tolv/106424/de"
+version: "2002-01-01"
+source: "https://www.lexfind.ch/tolv/106428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20242"
 format: "pdf"
 ---
@@ -19,7 +19,6 @@ Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. h und § 3 des Einführungsgesetzes Landwirtschaft
 vom 29. Juni 20002),
 erlässt folgendes Reglement:
-
 §1
 Grundsatz
 Der Kanton unterstützt die Umstellung auf biologischen Landbau als Beitrag zur Schonung der natürlichen Lebensgrundlagen und zur Anpassung der
@@ -42,7 +41,7 @@ SR 910.181
 2)
 
 1
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 924.112
 §3
@@ -94,8 +93,9 @@ der Ansätze gemäss § 4.
 §6
 Auszahlung
 1
-Wer die Umstellung einleitet und die Unterlagen gemäss § 5 Abs. 2 Bst.
-a und c einreicht, kann beim Landwirtschaftsamt die Ausrichtung eines Vorschusses beantragen. Der Vorschuss entspricht der Hälfte des ordentlichen
+Wer die Umstellung einleitet und die Unterlagen gemäss § 5 Abs. 2
+Bst. a und c einreicht, kann beim Landwirtschaftsamt die Ausrichtung eines
+Vorschusses beantragen. Der Vorschuss entspricht der Hälfte des ordentlichen
 Kantonsbeitrags.
 2
 Die Schlusszahlung erfolgt nach Einreichung der vollständigen Unterlagen gemäss § 5 Abs. 2 Bst. b und c.
@@ -116,12 +116,12 @@ a) soweit sie zu Unrecht bezogen wurden;
 b) wenn die Umstellung nicht innert 5 Jahren seit Bezug des Vorschusses abgeschlossen ist. In diesem Fall ist die ganze Vorschussleistung zurück zu
 erstatten;
 c) wenn der biologische Landbau vor Ablauf von 12 Jahren seit Beginn der
-Umstellung wieder aufgegeben wird. In diesem Fall beträgt der Rückerstattungsbetrag pro unvollendetes Jahr 1/12 des Beitrags für die Bewirtschaftungsfläche nach § 4 Abs. 2.
+Umstellung wieder aufgegeben wird. In diesem Fall beträgt der Rückerstattungsbetrag pro unvollendetes Jahr 1⁄12 des Beitrags für die Bewirtschaftungsfläche nach § 4 Abs. 2.
 2
 Rückerstattungspflichtig sind die Beitragsempfangenden sowie ihre
 Rechtsnachfolgerinnen und Rechtsnachfolger.
 3
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 924.112
 3
