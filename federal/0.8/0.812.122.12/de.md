@@ -4,8 +4,8 @@ sr: "0.812.122.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/50"
 title: "Zusatzprotokoll vom 12. September 2002 zum Übereinkommen gegen Doping"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20050201-de-pdf-a.pdf"
+version: "2005-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/50/20050216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-50-20050216-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,15 +20,15 @@ Von der Bundesversammlung genehmigt am 7. Juni 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 4. Oktober 2004
 Inkrafttreten für die Schweiz am 1. Februar 2005
 
-(Stand am 25. Januar 2005)
+(Stand am 5. April 2005)
 
 Die Vertragsparteien
 dieses Zusatzprotokolls zum Übereinkommen gegen Doping (Europäisches Übereinkommen Nr. 135), welches am 16. November 19893 in Strassburg unterzeichnet
 wurde (Übereinkommen),
-in der Erwägung, dass eine allgemeine Vereinbarung über die gegenseitige Anerkennung der in den Artikeln 4.3.d und 7.3.b des Übereinkommens erwähnten
-Dopingkontrollen deren Wirksamkeit steigern würde, indem sie zur Harmonisierung, Transparenz und Wirksamkeit der bestehenden und künftigen bilateralen und
-multilateralen Abkommen in diesem Bereich beiträgt sowie im Falle des Fehlens
-eines diesbezüglichen Abkommens die für solche Kontrollen erforderliche Zuständigkeit regelt,
+in der Erwägung, dass eine allgemeine Vereinbarung über die gegenseitige Anerkennung der in den Artikeln 4.3.d und 7.3.b des Übereinkommens erwähnten Dopingkontrollen deren Wirksamkeit steigern würde, indem sie zur Harmonisierung,
+Transparenz und Wirksamkeit der bestehenden und künftigen bilateralen und multilateralen Abkommen in diesem Bereich beiträgt sowie im Falle des Fehlens eines
+diesbezüglichen Abkommens die für solche Kontrollen erforderliche Zuständigkeit
+regelt,
 in dem Wunsch, die Anwendung der Bestimmungen des Übereinkommens zu
 verbessern und zu verstärken,
 sind wie folgt übereingekommen:
@@ -60,8 +60,7 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 eines bestehenden bilateralen oder sonstigen spezifischen Abkommens bereits
 durchgeführt werden. Um die Einhaltung der international anerkannten Normen
 sicherzustellen, müssen die Anti-Doping-Organisationen der Sportverbände oder die
-nationalen Anti-Doping-Organisationen gemäss den ISO-Qualitätsnormen für
-Dopingkontrollen zertifiziert sein, die von der nach Artikel 10 des Übereinkommens
+nationalen Anti-Doping-Organisationen gemäss den ISO-Qualitätsnormen für Dopingkontrollen zertifiziert sein, die von der nach Artikel 10 des Übereinkommens
 eingesetzten beobachtenden Begleitgruppe anerkannt sind.
 3. Die Vertragsparteien anerkennen ebenso die Zuständigkeit der Welt-AntiDoping-Agentur (WADA) sowie anderer in deren Auftrag arbeitender Dopingkontroll-Organisationen, bei ihren Sportlern und Sportlerinnen ausserhalb der Wettkämpfe auf ihrem Hoheitsgebiet oder anderorts Kontrollen durchzuführen. Die
 Ergebnisse dieser Kontrollen sind der nationalen Anti-Doping-Organisation des
@@ -80,8 +79,7 @@ vorgelegten nationalen Bericht und nimmt, falls erforderlich, Besuche vor Ort vo
 Auf Grund seiner Feststellungen betreffend die Umsetzung des Übereinkommens
 legt es der beobachtenden Begleitgruppe einen Evaluationsbericht vor, der seine
 Schlussfolgerungen und allfälligen Empfehlungen enthält. Die Beurteilungsberichte
-sind öffentlich. Die betreffende Vertragspartei ist berechtigt, zu den Schlussfolgerungen des Evaluationsteams Stellungnahme abzugeben, die Bestandteil des
-Berichts sein muss.
+sind öffentlich. Die betreffende Vertragspartei ist berechtigt, zu den Schlussfolgerungen des Evaluationsteams Stellungnahme abzugeben, die Bestandteil des Berichts sein muss.
 3. Die Erstellung der nationalen Berichte und die Durchführung der Evaluationsbesuche erfolgen gemäss einem von der beobachtenden Begleitgruppe verabschiedeten Programm und nach Absprache mit den betreffenden Vertragsparteien. Die
 Vertragsparteien genehmigen den Besuch des Evaluationsteams und verpflichten
 sich, die involvierten nationalen Stellen zur umfassenden Zusammenarbeit mit ihm
@@ -153,9 +151,8 @@ Hoheitsgebiete bezeichnen, auf die dieses Protokoll Anwendung findet.
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 2. Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Protokolls auf jedes weitere in der
-Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses
-Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von
-drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
+Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei
+Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
 3. Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär des Europarats
 gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten
@@ -199,9 +196,9 @@ e.
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Protokoll.
 
-0.812.122.12
-
 Übereinkommen gegen Doping - Zusatzprot.
+
+0.812.122.12
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu Warschau am 12. September 2002 in französischer und englischer
@@ -209,71 +206,90 @@ Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift
 im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Unterzeichner- oder Vertragsstaaten des Übereinkommens sowie jedem Staat, der zum Beitritt zum Übereinkommen eingeladen wurde, beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Protokolls am 10. November 2004
+Geltungsbereich am 16. Februar 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+In-Kraft-Treten
 
 Aserbaidschan
 Dänemark
+Estland
 Island
 Lettland
+Litauen
 Monaco
 Norwegen
 Österreich
 Schweden
 Schweiz
+Slowakei
+Tschechische Republik
 Tunesien
+Ukraine
+Zypern
 
 11. Februar
-12. September
+2004
+12. September 2002 U
+26. November 2004 U
 30. März
-9. Dezember
-28. November
-12. September
-3. Februar
-12. September
-4. Oktober
-26. Februar
-
-In-Kraft-Treten
-
-2004
-2002 U
 2004 U
-2003
-2003
-2002 U
+9. Dezember 2003
+9. November 2004
+28. November 2003
+12. September 2002 U
+3. Februar
 2004
-2002 U
+12. September 2002 U
+4. Oktober
 2004
+11. Januar
+2005
+12. Januar
+2005
+26. Februar
 2004 B
+4. November 2004
+15. Dezember 2004
 
 1. Juni
 1. April
+1. März
 1. Juli
 1. April
+1. März
 1. April
 1. April
 1. Juni
 1. April
 1. Februar
+1. Mai
+1. Mai
 1. Juni
+1. März
+1. April
 
 2004
 2004
+2005
 2004
 2004
+2005
 2004
 2004
 2004
 2004
 2005
+2005
+2005
 2004
+2005
+2005
 
 5
 
