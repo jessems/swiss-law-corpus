@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1666_1666_1666"
 title: "Fleischhygieneverordnung vom 1. März 1995 (FHyV)"
 short: "FHyV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1666_1666_1666/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1666_1666_1666-20040101-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1666_1666_1666/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1666_1666_1666-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Fleischhygieneverordnung
 817.190
 
 (FHyV)
-vom 1. März 1995 (Stand am 22. Dezember 2003)
+vom 1. März 1995 (Stand am 29. Juni 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 37 und 46 des Lebensmittelgesetzes1
-und Artikel 160 Absatz 8 des Landwirtschaftsgesetzes2 3
+gestützt auf die Artikel 37 und 46 des Lebensmittelgesetzes vom 9. Oktober 19921
+und Artikel 160 Absatz 8 des Landwirtschaftsgesetzes vom 29. April 19982,3
 verordnet:
 
 1. Kapitel: Geltungsbereich und Begriffe
@@ -170,18 +170,15 @@ a.
 
 Schlachterzeugnisse;
 
-b.
-
-tierische Abfälle nach Artikel 3 Absatz 1 der Verordnung vom 3. Februar
-19937 über die Entsorgung tierischer Abfälle.
-
+b.7 tierische Nebenprodukte nach Artikel 3 Absatz 1 der Verordnung vom
+23. Juni 20048 über die Entsorgung von tierischen Nebenprodukten.
 7 Schlachterzeugnisse sind Teile, namentlich auch Organe und Köpfe, die von den
 
 Schlachttierkörpern abgetrennt werden und zur Verwendung als Lebensmittel bestimmt sind.
 8 Leitende Tierärztin oder leitender Tierarzt ist die Person (namentlich die Kantons-
 
 tierärztin oder der Kantonstierarzt), die vom Kanton nach Artikel 40 Absatz 5 des
-Lebensmittelgesetzes8 eingesetzt wird.
+Lebensmittelgesetzes9 eingesetzt wird.
 
 2. Kapitel: Schlachtanlagen
 1. Abschnitt: Anforderungen an Schlachtanlagen
@@ -211,7 +208,10 @@ eingerichtet sein, dass die Untersuchungen vorschriftsgemäss und rationell durc
 
 7
 8
+9
 
+Fassung gemäss Art. 43 Abs. 2 Ziff. 1 der V vom 23. Juni 2004 über die Entsorgung von
+tierischen Nebenprodukten (SR 916.441.22).
 SR 916.441.22
 SR 817.0
 
@@ -243,6 +243,11 @@ Art. 9
 Gesuchsunterlagen
 
 Das Plangenehmigungsgesuch muss folgende Unterlagen und Angaben enthalten:
+
+10
+
+4
+
 a.
 
 einen Kartenausschnitt 1 : 50 000;
@@ -265,7 +270,7 @@ Aussenansichten;
 
 e.
 
-Grundrisse nach Buchstabe b (auf Format A4 oder A3 verkleinert), mit eingezeichneten Bewegungen von Personal, Fahrzeugen, Tieren, Schlachttierkörpern und Schlachterzeugnissen sowie tierischen Abfällen;
+Grundrisse nach Buchstabe b (auf Format A4 oder A3 verkleinert), mit eingezeichneten Bewegungen von Personal, Fahrzeugen, Tieren, Schlachttierkörpern und Schlachterzeugnissen sowie tierische Nebenprodukte10;
 
 f.
 
@@ -287,19 +292,21 @@ i.
 
 die maximale Schlachtfrequenz pro Stunde für jede Tierart.
 
-Art. 10
-1 Die
-
-Plangenehmigung
-
-zuständige Behörde genehmigt die Pläne, wenn die Anforderungen an
-Schlachtanlagen nach dieser Verordnung erfüllt sind.
-
-4
+Ausdruck gemäss Art. 43 Abs. 2 Ziff. 1 der V vom 23. Juni 2004 über die Entsorgung
+von tierischen Nebenprodukten (SR 916.441.22). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 Fleischhygieneverordnung
 
+Art. 10
+
 817.190
+
+Plangenehmigung
+
+1 Die
+
+zuständige Behörde genehmigt die Pläne, wenn die Anforderungen an
+Schlachtanlagen nach dieser Verordnung erfüllt sind.
 
 2 Sie hält in der Plangenehmigung fest:
 
@@ -375,16 +382,17 @@ Anforderungen an Tiere
 a.
 
 zum Zeitpunkt der Schlachtung gesund sind;
+5
+
+817.190
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 b.
 
 so gefüttert und gepflegt werden, dass sich im Fleisch keine verbotenen Stoffe und keine Stoffe in Mengen finden, welche die vorgeschriebenen Grenzoder Toleranzwerte übersteigen;
-5
 
-817.190
 c.
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 ohne offensichtliche Verunreinigungen zum Schlachten gebracht werden.
 
@@ -455,16 +463,19 @@ Art. 16
 Wild
 
 1 Wild kann im Freien getötet und gegebenenfalls ausgeweidet werden.
+
+6
+
+Fleischhygieneverordnung
+
+817.190
+
 2 Wild muss anschliessend in bewilligten Schlachtanlagen weiter bearbeitet werden.
 
 Davon ausgenommen ist:
 a.
 
-6
-
 Wild zum Eigengebrauch;
-
-Fleischhygieneverordnung
 
 b.
 
@@ -473,8 +484,6 @@ Wild in geringer Anzahl.
 Art. 17
 
 Fische
-
-817.190
 
 1 Fische können im Freien ausgeweidet, entschuppt und weiter bearbeitet werden.
 2 Fische müssen in bewilligten Anlagen bearbeitet werden, wenn ihre Menge Ein-
@@ -506,10 +515,10 @@ können.
 
 2 Ist ein Begleitdokument nach Artikel 12 der Tierseuchenverordnung vom 27. Juni
 
-19959 vorgeschrieben, muss dieses entweder eine Meldung nach Absatz 1 oder eine
+199511 vorgeschrieben, muss dieses entweder eine Meldung nach Absatz 1 oder eine
 Bestätigung enthalten, dass das Tier gesund ist und keine Medikamente erhalten hat,
-deren Absetzfrist noch nicht abgelaufen ist.10
-Art. 18a11
+deren Absetzfrist noch nicht abgelaufen ist.12
+Art. 18a13
 
 Aufzeichnungen über die Verabreichung von Antibiotika
 
@@ -520,24 +529,14 @@ und die Absetzfrist mitteilen.
 2 Die Tierhalterinnen und Tierhalter sorgen dafür, dass die verabreichenden Perso-
 
 nen folgende Aufzeichnungen vornehmen:
-
-9
-10
-11
-
 a.
+
+11
+12
+13
 
 das Datum der Verabreichung, bei mehrmaliger Verabreichung das Datum
 der ersten und der letzten Verabreichung;
-
-b.
-
-der Name der Tierärztin oder des Tierarztes, die oder der das Antibiotikum
-verabreicht oder die Verabreichung angeordnet hat;
-
-c.
-
-die Präparatebezeichnung des Arzneimittels;
 SR 916.401
 Fassung gemäss Anhang Ziff. 1 der V vom 15. März 1999, in Kraft seit 1. Juli 1999
 (AS 1999 1523).
@@ -547,8 +546,16 @@ Eingefügt durch Anhang Ziff. 1 der V vom 15. März 1999, in Kraft seit 1. Juli 
 7
 
 817.190
+b.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
+
+der Name der Tierärztin oder des Tierarztes, die oder der das Antibiotikum
+verabreicht oder die Verabreichung angeordnet hat;
+
+c.
+
+die Präparatebezeichnung des Arzneimittels;
 
 d.
 
@@ -557,7 +564,7 @@ die Absetzfrist in Tagen;
 e.
 
 die Kennzeichen der behandelten Tiere (Art. 10 der Tierseuchenverordnung
-vom 27. Juni 199512).
+vom 27. Juni 199514).
 
 3 Ist keine individuelle oder überhaupt keine Kennzeichnung vorgeschrieben und
 
@@ -583,9 +590,9 @@ reinigt und desinfiziert werden.
 3 Die Kantone können festlegen, dass Schlachtungen von kranken Tieren in den von
 
 ihnen bezeichneten Schlachtanlagen (Notschlachtanlagen) durchgeführt werden.
-4 Krankes oder verunfalltes Schlachtvieh, das ausserhalb einer Schlachtanlage getö-
+4 Krankes oder verunfalltes Schlachtvieh, das ausserhalb einer Schlachtanlage ge-
 
-tet werden musste, ist sofort zu entbluten. Die Schlachttierkörper und Schlachterzeugnisse müssen so rasch als möglich in eine Schlachtanlage verbracht werden.
+tötet werden musste, ist sofort zu entbluten. Die Schlachttierkörper und Schlachterzeugnisse müssen so rasch als möglich in eine Schlachtanlage verbracht werden.
 Art. 20
 
 Schlachtverbot
@@ -599,14 +606,8 @@ Zutritt zu Schlachtanlagen
 
 Der Schlachtbetrieb muss dafür sorgen, dass betriebsfremde Personen nicht ohne
 Erlaubnis Zutritt zu den Ställen, Arbeitsräumen und Lagerräumen haben.
-Art. 22
 
-Tiere, die nicht zum Schlachten bestimmt sind
-
-1 Der Schlachtbetrieb muss dafür sorgen, dass Tiere, die nicht zum Schlachten be-
-
-stimmt sind, keinen Zugang zur Schlachtanlage haben.
-12
+14
 
 8
 
@@ -614,8 +615,15 @@ SR 916.401
 
 Fleischhygieneverordnung
 
+Art. 22
+
 817.190
 
+Tiere, die nicht zum Schlachten bestimmt sind
+
+1 Der Schlachtbetrieb muss dafür sorgen, dass Tiere, die nicht zum Schlachten be-
+
+stimmt sind, keinen Zugang zur Schlachtanlage haben.
 2 Tiere, die in einer Schlachtanlage ausgeladen worden sind, müssen in der Anlage
 
 geschlachtet werden. Die Kantonstierärztin oder der Kantonstierarzt kann ausnahmsweise bewilligen, dass die Tiere wieder wegtransportiert werden.
@@ -631,7 +639,9 @@ Hygienemassnahmen beim Schlachten
 
 1 Beim Schlachten müssen die unreinen Teile so entfernt werden, dass der Schlacht-
 
-tierkörper und die Schlachterzeugnisse nicht verunreinigt werden.
+tierkörper und die Schlachterzeugnisse nicht verunreinigt werden. Die tierischen
+Nebenprodukte sind nach der Verordnung vom 23. Juni 200415 über die Entsorgung
+von tierischen Nebenprodukten zu entsorgen.16
 2 Die Hygienemassnahmen in den Schlachtanlagen richten sich nach den Bestim-
 
 mungen der Anhänge 2.1–2.3.
@@ -646,6 +656,11 @@ Art. 26
 Chemische und physikalische Behandlungen
 
 Tiere, Schlachttierkörper und Schlachterzeugnisse dürfen vor der Fleischuntersuchung weder chemisch noch physikalisch behandelt werden. Zulässig sind:
+
+15
+16
+17
+
 a.
 
 die Betäubungsverfahren nach der Tierschutzgesetzgebung;
@@ -657,7 +672,18 @@ die Elektrostimulation der Schlachttierkörper;
 c.
 
 die Verarbeitungshilfsstoffe nach Artikel 16 der Lebensmittelverordnung
-vom 1. März 199513 für das Brühen von Schweinen und Rupfen von Geflügel.
+vom 1. März 199517 für das Brühen von Schweinen und Rupfen von Geflügel.
+
+SR 916.441.22
+Fassung gemäss Art. 43 Abs. 2 Ziff. 1 der V vom 23. Juni 2004 über die Entsorgung von
+tierischen Nebenprodukten (SR 916.441.22).
+SR 817.02
+
+9
+
+817.190
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 5. Abschnitt: Kontroll- und Meldepflichten
 Art. 27
@@ -673,23 +699,13 @@ können.
 antwortlich ist.
 3 Die verantwortliche Person hat folgende Aufgaben:
 
-13
-
-SR 817.02
-
-9
-
-817.190
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-a.14 Sie überprüft die Identität der Schlachttiere anhand der Angaben des Begleitdokumentes.
+a.18 Sie überprüft die Identität der Schlachttiere anhand der Angaben des Begleitdokumentes.
 b.
 
 Sie meldet der Fleischkontrolleurin oder dem Fleischkontrolleur unverzüglich sichtbare Erkrankungen oder Verletzungen bei Tieren, soweit eine
 Fleischuntersuchung vorgeschrieben ist.
 
-c.15 Sie übergibt der Fleischkontrolleurin oder dem Fleischkontrolleur die Meldungen nach Artikel 18 sowie die Begleitdokumente.
+c.19 Sie übergibt der Fleischkontrolleurin oder dem Fleischkontrolleur die Meldungen nach Artikel 18 sowie die Begleitdokumente.
 Art. 28
 
 Anmeldung zur Fleischuntersuchung
@@ -717,8 +733,8 @@ Unterstützung bei der Fleischuntersuchung
 
 1 Wer Tiere schlachtet, muss vor der Fleischuntersuchung:
 
-14
-15
+18
+19
 
 10
 
@@ -735,6 +751,15 @@ c.
 
 die Schlachttierkörper so kennzeichnen, dass sie den einzelnen angelieferten
 Tieren eindeutig zugeordnet werden können;
+
+Fassung gemäss Anhang Ziff. 1 der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
+Fassung gemäss Anhang Ziff. 1 der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
+
+Fleischhygieneverordnung
+
+817.190
 
 d.
 
@@ -753,15 +778,6 @@ selbst festgestellte allfällige Veränderungen an Schlachttierkörpern und Teil
 g.
 
 den Schlachttierkörper und die für die Fleischuntersuchung vorgeschriebenen Teile im Schlachtraum belassen.
-
-Fassung gemäss Anhang Ziff. 1 der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
-Fassung gemäss Anhang Ziff. 1 der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
-
-Fleischhygieneverordnung
-
-817.190
 
 2 Der Schlachtbetrieb muss:
 
@@ -787,7 +803,7 @@ Selbstkontrolle im Schlachtbetrieb
 und Schlachterzeugnisse, die nicht einer systematischen
 Fleischkontrolle unterliegen, sind vom Schlachtbetrieb zu kontrollieren. Werden
 Abweichungen vom Normalzustand festgestellt, sind die Schlachttierkörper und
-Schlachterzeugnisse als tierische Abfälle zu entsorgen.
+Schlachterzeugnisse als tierische Nebenprodukte zu entsorgen.
 
 2 Der
 
@@ -807,6 +823,12 @@ die ununterbrochene Aufzeichnung der Temperatur in Räumen mit mehr als
 halten, die Unterlagen nach Absatz 2 ein Jahr lang aufbewahren und auf Verlangen
 den amtlichen Kontrollorganen vorweisen.
 
+11
+
+817.190
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 4. Kapitel: Schlachttier- und Fleischuntersuchung
 1. Abschnitt: Schlachttieruntersuchung
 Art. 31
@@ -816,7 +838,7 @@ Gegenstand der Untersuchung
 1 Rinder, die älter sind als sechs Monate, sowie Schafe und Ziegen, die älter sind als
 
 zwölf Monate, sind vor dem Schlachten zu untersuchen. Das übrige Schlachtvieh
-sowie Hausgeflügel und Hauskaninchen sind stichprobenweise zu untersuchen.16
+sowie Hausgeflügel und Hauskaninchen sind stichprobenweise zu untersuchen.20
 2 Wild kann in den Gehegen und Fische können in geschlossenen Gewässern stich-
 
 probenweise untersucht werden.
@@ -826,17 +848,8 @@ Ziel der Untersuchung
 
 Bei der Schlachttieruntersuchung muss geprüft werden, ob:
 a.
-16
 
 das Tier krank oder verletzt ist;
-Fassung gemäss Anhang Ziff. 1 der V vom 8. Juni 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 1575).
-
-11
-
-817.190
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 b.
 
@@ -886,12 +899,23 @@ nicht geschlachtet werden darf;
 
 g.
 
-getötet und als tierischer Abfall beseitigt werden muss.
+getötet und als tierisches Nebenprodukt beseitigt werden muss.
 
 2 In besonderen Fällen kann mit Bewilligung der Kantonstierärztin oder des Kan-
 
 tonstierarztes die Rückweisung eines Tieres in den Herkunftsbestand angeordnet
 werden.
+
+20
+
+12
+
+Fassung gemäss Anhang Ziff. 1 der V vom 8. Juni 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 1575).
+
+Fleischhygieneverordnung
+
+817.190
 
 2. Abschnitt: Fleischuntersuchung
 Art. 34
@@ -928,14 +952,7 @@ Hausgeflügel, Hauskaninchen, Wild und Fische zum Eigengebrauch.
 
 kaninchen, Wild ausgenommen solches nach Absatz 1 Buchstaben a und b und
 Fische in grosser Zahl geschlachtet und bearbeitet werden, regelmässig eine Fleischuntersuchung durchgeführt wird.
-
-12
-
-Fleischhygieneverordnung
-
 Art. 35
-
-817.190
 
 Untersuchung
 
@@ -986,7 +1003,13 @@ Trichinellen bei Wildschweinen, Bären und Nutrias.
 
 Eidgenössische Volkswirtschaftsdepartement regelt die Durchführung der
 Fleischuntersuchung.
+
+13
+
+817.190
 Art. 36
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Entscheid über die Geniessbarkeit
 
@@ -1009,12 +1032,6 @@ nahmt, wenn nicht sofort entschieden werden kann, ob sie geniessbar sind.
 
 dingungen für die Aufbewahrung anzuordnen.
 
-13
-
-817.190
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 3. Abschnitt: Beanstandungen bei der Fleischuntersuchung
 Art. 38
 
@@ -1024,7 +1041,7 @@ Entscheid
 
 von Schlachttierkörpern und Schlachterzeugnissen richten sich
 nach der Verordnung des Eidgenössischen Volkswirtschaftsdepartementes vom
-3. März 199517 über die Fleischuntersuchung.
+3. März 199521 über die Fleischuntersuchung.
 
 2 Aufgrund der Feststellungen bei der Fleischuntersuchung entscheidet die Fleisch-
 
@@ -1040,7 +1057,7 @@ können;
 
 c.
 
-ob der Schlachttierkörper oder Teile davon ungeniessbar sind und als tierische Abfälle entsorgt werden müssen.
+ob der Schlachttierkörper oder Teile davon ungeniessbar sind und als tierische Nebenprodukte entsorgt werden müssen.
 
 3 Ein Behandeln (Abs. 2 Bst. b) oder ein Wegschneiden ungeniessbarer Teile (Abs. 2
 
@@ -1052,6 +1069,16 @@ Stempelabdrücke an.
 5 Sind Blut oder andere Schlachterzeugnisse mehrerer Tiere vor dem Abschluss der
 
 Fleischuntersuchung in einen Sammelbehälter verbracht worden, so ist der gesamte
+21
+
+14
+
+SR 817.190.1
+
+Fleischhygieneverordnung
+
+817.190
+
 Inhalt des Behälters als ungeniessbar zu bezeichnen, wenn der Schlachttierkörper
 eines dieser Tiere beanstandet worden ist.
 Art. 39
@@ -1071,23 +1098,12 @@ Vertreter des Schlachtbetriebes verlangt wird.
 3 Die letzte Halterin oder der letzte Halter des Tieres kann ebenfalls eine schriftliche
 
 Mitteilung verlangen.
-
-17
-
-14
-
-SR 817.190.1
-
-Fleischhygieneverordnung
-
 Art. 40
-
-817.190
 
 Verzicht auf Einsprache
 
 Akzeptiert die Eigentümerin oder der Eigentümer den Entscheid sofort, müssen die
-ungeniessbaren Schlachttierkörper und Schlachterzeugnisse als tierische Abfälle entsorgt werden.
+ungeniessbaren Schlachttierkörper und Schlachterzeugnisse als tierische Nebenprodukte entsorgt werden.
 Art. 41
 
 Einsprache
@@ -1110,6 +1126,12 @@ Das Eidgenössische Volkswirtschaftsdepartement regelt im einzelnen, wie die Tie
 der Rinder-, Schaf-, Ziegen-, Schweine- und Pferdegattung auszuschlachten sind und
 wie das Schlachtgewicht zu ermitteln ist.
 
+15
+
+817.190
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 6. Kapitel: Vollzug, Kontrollorgane
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 43
@@ -1128,13 +1150,7 @@ Art. 45
 Entlöhnung der Kontrollorgane
 
 Der Kanton oder die Gemeinden entlöhnen die Kontrollorgane.
-
-15
-
-817.190
 Art. 46
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Laboratorien
 
@@ -1165,7 +1181,17 @@ Fleisch Rückstände verursachen können, erhoben werden.
 
 2 Die Aufzeichnungen über die Verabreichung von Antibiotika nach Artikel 18a
 werden von den amtlichen Tierärztinnen und Tierärzten kontrolliert. Das Bundesamt
-für Veterinärwesen erlässt Vorschriften technischer Art.18
+für Veterinärwesen erlässt Vorschriften technischer Art.22
+
+22
+
+16
+
+Eingefügt durch Anhang Ziff. 2 der V vom 28. März 2001 (AS 2001 1337).
+
+Fleischhygieneverordnung
+
+817.190
 
 2. Abschnitt: Aufgaben der Fleischinspektorinnen
 und Fleischinspektoren
@@ -1190,11 +1216,6 @@ die Koordination der Kontrolle in den Herkunftsbeständen der Tiere.
 2 Sie überprüfen in der Regel mindestens einmal im Jahr, ob die Gross- und die
 
 Kleinbetriebe:
-
-18
-
-16
-
 a.
 
 die Bedingungen der Betriebsbewilligung einhalten;
@@ -1206,12 +1227,6 @@ die Anlagen und Einrichtungen einwandfrei unterhalten;
 c.
 
 keine nicht genehmigten Umbauten vorgenommen haben.
-
-Eingefügt durch Anhang Ziff. 2 der V vom 28. März 2001 (AS 2001 1337).
-
-Fleischhygieneverordnung
-
-817.190
 
 3 Sie erstellen über jeden Betrieb einen Bericht zuhanden der leitenden Tierärztin
 
@@ -1251,9 +1266,14 @@ Fleischkontrolleur während der gesamten Dauer der Schlachtungen anwesend sein m
 
 Kanton kann in Grossbetrieben zusätzlich Fleischkontrolleurinnen und
 Fleischkontrolleure ohne tierärztlichen Abschluss einsetzen. Diese unterstützen die
+17
+
+817.190
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 Fleischkontrolleurinnen und Fleischkontrolleure mit tierärztlichem Abschluss und
 arbeiten nach deren Anweisungen.
-
 4 Der
 
 Kanton kann in Kleinbetrieben zusätzlich Fleischkontrolleurinnen und
@@ -1282,12 +1302,8 @@ Tiere:
 a.
 
 gesund zur Schlachtung geliefert worden sind;
-17
 
-817.190
 b.
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 leichtgradige Krankheitserscheinungen, Veränderungen oder Verletzungen
 ohne Störung des Allgemeinbefindens aufweisen, wie:
@@ -1309,12 +1325,18 @@ getroffen werden, wenn andere Krankheitserscheinungen, Veränderungen oder Verle
 ärztlichen Abschluss die gleichen Zuständigkeiten wie diejenigen mit tierärztlichem
 Abschluss.
 Art. 52
+1 Die
 
 Kontrolle der Schlachthygiene
 
-1 Die Fleischkontrolleurin oder der Fleischkontrolleur kontrolliert die Schlachthy-
+Fleischkontrolleurin oder der Fleischkontrolleur kontrolliert die Schlachthygiene und veranlasst die Behebung allfälliger Mängel.
 
-giene und veranlasst die Behebung allfälliger Mängel.
+18
+
+Fleischhygieneverordnung
+
+817.190
+
 2 Die
 
 Fleischkontrolleurin oder der Fleischkontrolleur kann anordnen, dass der
@@ -1347,12 +1369,6 @@ Vollzugsaufgaben in der Tierschutz- oder der Tierseuchengesetzgebung zu
 2 Die leitende Tierärztin oder der leitende Tierarzt kann die Fleischkontrolleurin
 oder den Fleischkontrolleur im Einzelfall beauftragen:
 
-18
-
-Fleischhygieneverordnung
-
-817.190
-
 a.
 
 Proben für Übersichtsuntersuchungen zu erheben;
@@ -1384,7 +1400,13 @@ drei Kalenderjahren aufzubewahren.
 3 Das Eidgenössische Volkswirtschaftsdepartement legt die Ausgestaltung der For-
 
 mulare und der Stempel fest.
+
+19
+
+817.190
 Art. 56
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Meldungen an die kantonale Behörde
 
@@ -1415,15 +1437,8 @@ Meldungen an das Bundesamt für Veterinärwesen
 Veterinärwesen bis zum 15. Februar jedes Jahres eine Zusammenfassung der Berichte der Kontrollorgane über die Tätigkeit im Vorjahr.
 1bis Die Ergebnisse der Schlachttier- und Fleischuntersuchung sind dem Bundesamt
 für Veterinärwesen mit Angabe der Kontrollnummern der Betriebe für die Grossbetriebe monatlich und für die anderen Betriebe vierteljährlich in elektronischer
-
-19
-
-817.190
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Form zu übermitteln. Das Bundesamt erlässt eine technische Weisung über die
-erforderlichen Daten und die Art der Übermittlung.19
+erforderlichen Daten und die Art der Übermittlung.23
 2 Die leitende Tierärztin oder der leitende Tierarzt meldet dem Bundesamt für Vete-
 
 rinärwesen bei der Fleischuntersuchung festgestellte Anwendungen von verbotenen
@@ -1439,6 +1454,11 @@ das Fleisch an eine unbestimmte Zahl von Konsumentinnen und Konsumenten abgegebe
 3 Die leitende Tierärztin oder der leitende Tierarzt stellt dem Bundesamt für Veteri-
 
 närwesen auf Verlangen zur Verfügung:
+
+23
+
+20
+
 a.
 
 die Berichte der Kontrollorgane (Art. 55 und 56);
@@ -1456,14 +1476,22 @@ d.
 
 die Genehmigungen und Bewilligungen für Kleinbetriebe (Art. 10 und 11).
 
+Eingefügt durch Art. 5 der V vom 26. Nov. 2003 über die Ausrichtung von Beiträgen an
+die Kosten der Entsorgung von tierischen Abfällen im Jahre 2004, in Kraft seit 1. Jan.
+2004 (SR 916.406).
+
+817.190
+
+Fleischhygieneverordnung
+
 7. Kapitel: Gebühren
 Art. 58
 
-Gebühren für die Schlachttier- und Fleischuntersuchung20
+Gebühren für die Schlachttier- und Fleischuntersuchung24
 
 1 Die Kantone setzen die Gebühren für die Schlachttier- und Fleischuntersuchung
 
-fest. Diese richten sich nach dem Aufwand für die Untersuchung.21
+fest. Diese richten sich nach dem Aufwand für die Untersuchung.25
 2 Je Schlachttier beträgt die Gebühr höchstens:
 
 Franken
@@ -1516,27 +1544,11 @@ Zucht-Schalenwild
 
 8.–
 
+i.
+
 Wild (zur Trichinellenuntersuchung)
 
 50.–
-
-i.
-19
-
-20
-21
-
-20
-
-Eingefügt durch Art. 5 der V vom 26. Nov. 2003 über die Ausrichtung von Beiträgen an
-die Kosten der Entsorgung von tierischen Abfällen im Jahre 2004, in Kraft seit 1. Jan.
-2004 (SR 916.406).
-Fassung gemäss Anhang Ziff. 1 der V vom 8. Juni 1998 (AS 1998 1575).
-Fassung gemäss Anhang Ziff. 1 der V vom 8. Juni 1998 (AS 1998 1575).
-
-Fleischhygieneverordnung
-
-817.190
 
 3 Die Kantone können überdies eine Grundgebühr von höchstens 20 Franken pro
 
@@ -1544,16 +1556,32 @@ Besuch des Schlachtbetriebes festlegen.
 4 Für die Tätigkeiten nach den Artikeln 52–54 sowie für die Laboruntersuchungen
 
 dürfen keine Gebühren erhoben werden. Vorbehalten bleibt Artikel 45 Absatz 2 des
-Lebensmittelgesetzes.22
+Lebensmittelgesetzes.26
 Art. 59
 
 Übrige Gebühren
 
 1 Die Gebühren für die Kontrollen, Dienstleistungen und Bewilligungen nach Arti-
 
-kel 45 Absatz 2 Buchstaben b–d des Lebensmittelgesetzes23 richten sich nach dem
+kel 45 Absatz 2 Buchstaben b–d des Lebensmittelgesetzes27 richten sich nach dem
 Zeitaufwand. Auslagen werden gesondert in Rechnung gestellt.
 2 Die Kantone bestimmen den Stundenansatz.
+
+24
+25
+26
+27
+
+Fassung gemäss Anhang Ziff. 1 der V vom 8. Juni 1998 (AS 1998 1575).
+Fassung gemäss Anhang Ziff. 1 der V vom 8. Juni 1998 (AS 1998 1575).
+SR 817.0
+SR 817.0
+
+21
+
+817.190
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 8. Kapitel: Schlussbestimmungen
 Art. 60
@@ -1580,24 +1608,26 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
+Schlussbestimmung der Änderung vom 23. Juni 200428
+Bestehende Schlachtanlagen haben sich innert sechs Monaten seit Inkrafttreten der
+Verordnungsänderung den Vorschriften über die Abwasserentsorgung anzupassen
+(Anhang 1.1 Ziff. 10).
+
+28
+
 22
-23
 
-SR 817.0
-SR 817.0
+AS 2004 3079
 
-21
+Fleischhygieneverordnung
 
 817.190
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Anhang 1
 (Art. 5)
 
 Anforderungen an Schlachtanlagen
 
-Anhang 1.1
+Anhang 1.129
 
 Allgemeine Anforderungen an alle Schlachtanlagen
 1
@@ -1648,19 +1678,25 @@ terial bestehen. Sie müssen so geschützt sein, dass sie bei der Reinigung nich
 
 mit einer hellen, abwaschbaren Oberfläche versehen sein, die glatt, fest und wasserundurchlässig ist. Sie sind so zu konstruieren, dass sich möglichst wenig Staub und
 Schmutz ablagert.
+
+29
+
+Bereinigt durch Art. 43 Abs. 2 Ziff. 1 der V vom 23. Juni 2004 über die Entsorgung von
+tierischen Nebenprodukten (SR 916.441.22). Siehe auch hiervor die SchlB der Änd. vom
+23. Juni 2004.
+
+23
+
+817.190
 2
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Wasser
 
 1 Kaltes und heisses Wasser oder Dampf mit Trinkwasserqualität muss dort vorhan-
 
 den sein, wo mit Schlachttierkörpern und Schlachterzeugnissen gearbeitet wird.
-22
-
-Fleischhygieneverordnung
-
-817.190
-
 2 Wasser, das die Anforderungen an Trinkwasser nicht erfüllt, kann dort verwendet
 
 werden, wo es nicht mit Schlachttierkörpern und Schlachterzeugnissen in Kontakt
@@ -1698,13 +1734,12 @@ an Plätzen für die Fleischuntersuchung
 
 540
 
-e.
-
 im Sanitätsstall, im Sanitätskühlraum oder in entsprechenden
 Bereichen
 
 220
 
+e.
 4
 
 Lüftung
@@ -1735,6 +1770,8 @@ der Nähe jedes Arbeitsplatzes muss eine Handwaschgelegenheit angebracht
 sein.
 2 Handwaschgelegenheiten müssen ausgestattet sein mit:
 
+24
+
 a.
 
 Armaturen, die:
@@ -1745,18 +1782,16 @@ b.
 
 Vorrichtungen zur Entnahme von Reinigungs- und Desinfektionsmitteln,
 
+Fleischhygieneverordnung
+
 c.
+
+7
+
+817.190
 
 hygienischen Einrichtungen zum Händetrocknen; Wegwerfhandtücher müssen in einem Handtuchspender gestapelt werden; für gebrauchte Tücher
 muss ein Behälter vorhanden sein.
-
-23
-
-817.190
-7
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Reinigung und Desinfektion von Arbeitsgeräten
 
 Zur Reinigung und Desinfektion der Arbeitsgeräte, die mit Schlachttierkörpern und
@@ -1785,17 +1820,16 @@ Schlachterzeugnissen in Berührung kommen.
 Schlachterzeugnisse verpackt sind.
 9
 
-Abfallentsorgung
+Entsorgung von tierischen Nebenprodukten
 
 1 In der Schlachtanlage müssen hygienisch einwandfreie Einrichtungen zur Entsor-
 
-gung der festen und flüssigen Abfälle vorhanden sein.
-2 Räume,
+gung der festen und flüssigen tierischen Nebenprodukte vorhanden sein.
+2 Räume, Behälter, Rohrleitungen und Abwurfschächte müssen so angelegt sein,
 
-Behälter, Rohrleitungen und Abwurfschächte müssen so angelegt sein,
-dass die Abfälle die Schlachttierkörper und Schlachterzeugnisse nicht verunreinigen.
-
-3 Für die Aufnahme der tierischen Abfälle müssen vorhanden sein:
+dass die tierischen Nebenprodukte die Schlachttierkörper und Schlachterzeugnisse
+nicht verunreinigen.
+3 Für die Aufnahme der tierischen Nebenprodukte müssen vorhanden sein:
 
 a.
 
@@ -1804,20 +1838,42 @@ oder
 
 b.
 
-ein besonderer, gekühlter Raum für grosse Mengen oder zur Zwischenlagerung, wenn die Abfälle nicht täglich abgeführt werden.
+ein besonderer Raum für grosse Mengen oder zur Zwischenlagerung.
 
-4 Die Behälter und Räume für die Aufnahme tierischer Abfälle müssen zum Schutz
+4 Die Behälter und Räume für die Aufnahme tierischer Nebenprodukte müssen zum
 
-vor unbefugtem Zugriff verschlossen werden können. Durch eine Aufschrift ist darauf hinzuweisen, dass sich darin Abfälle befinden.
-5 Für die Zwischenlagerung von Stoffwechselprodukten (Mist, Pansen-, Magen-
+Schutz vor unbefugtem Zugriff verschlossen werden können. Durch eine Aufschrift
+ist darauf hinzuweisen, dass sich darin tierische Nebenprodukte befinden. Diese
+müssen gekühlt sein, wenn sie nicht täglich abgeführt werden.
+5 Für die Zwischenlagerung von Stoffwechselprodukten (Mist, Pansen-, Magen- und
 
-und
 Darminhalt) auf dem Areal des Schlachtbetriebes muss ein eingefasster Platz vorhanden sein, wenn die Stoffwechselprodukte nicht täglich abgeführt werden. Dieser
 muss so angelegt sein, dass die Schlachttierkörper und Schlachterzeugnisse nicht
 nachteilig beeinflusst werden. Er muss gegen Vögel und Ungeziefer geschützt und
 mit einem Abfluss versehen sein.
 
-24
+25
+
+817.190
+10
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Abwasser
+
+1 Zur Entfernung von Feststoffen aus dem Abwasser müssen Schlachtanlagen ent-
+
+weder über eine Einrichtung zum Vorklären des Abwassers verfügen (Flotationsoder Filteranlage) oder mit Bodenabläufen ausgestattet sein, die durch Gitter mit
+einer maximalen Durchlassgrösse von 1 cm2 abgedeckt sind.
+2 Die anfallenden Feststoffe sind gemäss Verordnung vom 23. Juni 2004.30 über die
+
+Entsorgung von tierischen Nebenprodukten zu entsorgen.
+
+30
+
+26
+
+SR 916.441.22
 
 817.190
 
@@ -1900,13 +1956,13 @@ das Personal (Umkleideräume, Toiletten);
 
 k.
 
-die Entsorgung tierischer Abfälle;
+die Entsorgung tierischer Nebenprodukte;
 
 l.
 
 die amtlichen Kontrollen und Massnahmen.
 
-25
+27
 
 817.190
 3
@@ -1940,7 +1996,7 @@ wiederverwendbare textile Handtücher nach Gebrauch automatisch einziehen.
 
 sonderer Bereich in der Schlachtanlage vorhanden sein.
 
-26
+28
 
 Fleischhygieneverordnung
 
@@ -1960,8 +2016,7 @@ ein Kühlraum;
 
 c.
 
-je ein Raum oder, bei geringem Platzbedarf, Schränke in einem hiefür be
-stimmten Raum für das Lagern von:
+je ein Raum oder, bei geringem Platzbedarf, Schränke in einem hiefür bestimmten Raum für das Lagern von:
 1. Verpackungsmaterial sowie von Verarbeitungshilfsstoffen,
 2. Reinigungs- und Desinfektionsmitteln,
 3. Ersatzteilen, Werkzeugen und technischen Hilfsmitteln wie Schmiermittel;
@@ -1972,7 +2027,7 @@ ein Umkleideraum und Toiletten ohne direkten Zugang zum Schlachtraum;
 
 e.
 
-Behälter für die Entsorgung tierischer Abfälle.
+Behälter für die Entsorgung tierischer Nebenprodukte.
 
 2 Die Räume nach Absatz 1 Buchstaben b, c und d können sich auch ausserhalb der
 
@@ -1982,7 +2037,7 @@ Schlachtanlage befinden.
 neu zu errichtenden Schlachträumen beträgt die Mindestbodenfläche 25 m2.
 Dabei muss der Abstand zwischen einander gegenüberstehenden Wänden mindestens 3,5 m betragen.
 
-27
+29
 
 817.190
 
@@ -2053,13 +2108,14 @@ täuben hinfallen, ist ein Gitterrost nötig.
 ben und Entbluten bis in die Kühlräume sind Hängebahnen erforderlich.
 14
 
-Räume und Einrichtungen für die amtlichen Kontrollen und Massnahmen
+Räume und Einrichtungen für die amtlichen Kontrollen und
+Massnahmen
 
 1 Für die Durchführung der amtlichen Kontrollen und Massnahmen müssen folgende
 
 Räume und Einrichtungen verfügbar sein:
 
-28
+30
 
 a.
 
@@ -2133,7 +2189,7 @@ c.
 
 im Kühlraum eine Einrichtung zum gesonderten Aufbewahren beschlagnahmter Schlachttierkörper und Teile.
 
-29
+31
 
 817.190
 
@@ -2171,7 +2227,7 @@ Räumen müssen selbständig schliessende Türen haben.
 
 gesonderter Umkleideraum und Toiletten erforderlich.
 
-30
+32
 
 817.190
 
@@ -2241,7 +2297,7 @@ insbesondere Messer und Sägen, zudem nach jeder Verunreinigung.
 
 Stoffe, die Träger von Krankheitserregern sein können, ausgetreten, muss der
 Arbeitsplatz gründlich gereinigt und wenn nötig desinfiziert werden, bevor weitergearbeitet wird.
-31
+33
 
 817.190
 
@@ -2251,7 +2307,7 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 
 zu achten, dass Schlachttierkörper und Schlachterzeugnisse oder andere Lebensmittel nicht verunreinigt werden.
 
-32
+34
 
 817.190
 
@@ -2310,9 +2366,9 @@ c.
 
 allenfalls nach den Bestimmungen über die Ermittlung des Schlachtgewichtes abzutrennen sind.
 
-2 Nach Artikel 122 der Lebensmittelverordnung vom 1. März 199524 sind als Lebensmittel nicht zugelassen:
+2 Nach Artikel 122 der Lebensmittelverordnung vom 1. März 199531 sind als Lebensmittel nicht zugelassen:
 
-24
+31
 
 a.
 
@@ -2341,7 +2397,7 @@ das Horngewebe und die Haare.
 
 SR 817.02
 
-33
+35
 
 817.190
 3
@@ -2384,7 +2440,7 @@ vor der Fleischuntersuchung in stehendes Wasser zu tauchen.
 
 dürfen vor der Fleischuntersuchung nicht mit Wasser abgespritzt werden. Dagegen ist das Brühen der Schweine und das unmittelbar anschliessende Abspritzen erlaubt.
 
-34
+36
 
 Fleischhygieneverordnung
 
@@ -2404,7 +2460,7 @@ Wild
 
 Wild ist sobald als möglich auszuweiden und einer Kühlung zuzuführen.
 
-35
+37
 
 817.190
 
@@ -2413,20 +2469,20 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 Anhang 3
 
 Aufhebung und Änderung bisherigen Rechts
-1. Die Eidgenössische Fleischschauverordnung vom 11. Oktober 195725 wird mit
+1. Die Eidgenössische Fleischschauverordnung vom 11. Oktober 195732 wird mit
 Ausnahme der Artikel 35 Absatz 1, 35a, 35b erster und zweiter Satz, sowie 113a,
 aufgehoben.
-2. Der Bundesratsbeschluss vom 10. Januar 196426 betreffend anerkannte Flüchtlinge mit eidgenössischem Diplom für Tierärzte wird aufgehoben.
-3. Die Schlachtviehverordnung vom 22. März 198927 wird wie folgt geändert:
+2. Der Bundesratsbeschluss vom 10. Januar 196433 betreffend anerkannte Flüchtlinge mit eidgenössischem Diplom für Tierärzte wird aufgehoben.
+3. Die Schlachtviehverordnung vom 22. März 198934 wird wie folgt geändert:
 Ingress, zweites Alinea
 ...
 Art. 94 Abs. 2bis
 ...
-4. Die Verordnung vom 20. April 198828 über die Ein-, Durch- und Ausfuhr von
+4. Die Verordnung vom 20. April 198835 über die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten wird wie folgt geändert:
 Ingress, zweites Alinea
 ...
-5. Die Verordnung vom 30. Oktober 198529 über Gebühren des Bundesamtes für
+5. Die Verordnung vom 30. Oktober 198536 über Gebühren des Bundesamtes für
 Veterinärwesen wird wie folgt geändert:
 Ingress, zweites Alinea
 ...
@@ -2434,14 +2490,14 @@ Art. 1 Abs. 1 Bst. b
 ...
 Neuer Abschnitt nach Artikel 20
 ...
-25
+32
 
-26
-27
-28
-29
-
+33
+34
+35
 36
+
+38
 
 [AS 1957 919, 1964 63, 1970 160, 1985 43, 1987 820 Ziff. II 2, 1989 1442, 1991 370
 Anhang Ziff. 8, 1993 920 Art. 29 Ziff. 2 3373 Ziff. II 2, 1998 800 Art. 89 Ziff. 3.
@@ -2462,10 +2518,10 @@ Neuer Abschnitt nach Artikel 24
 Art. 24a
 ...
 
-37
+39
 
 817.190
 
-38
+40
 
 Lebensmittelpolizei und Gebrauchsgegenstände
