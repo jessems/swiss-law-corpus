@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2004-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040520/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040520-de-pdf-a.pdf"
+version: "2004-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040610-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 25. Mai 2004)
+vom 2. Oktober 2000 (Stand am 8. Juni 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -289,13 +289,11 @@ unabhängig vom entsprechenden politischen oder rechtlichen Status gemacht.
 
 6
 
-Fassung gemäss Ziff. II der V des EVD vom 31. März 2004 (AS 2004 1721).
-Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der
-vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende
-Änderungen sind beim Staatssekretariat für Wirtschaft (seco), Ressort Exportkontrollpolitik und Sanktionen, Effingerstrasse 27, 3003 Bern, erhältlich. Der Anhang 2 und
-dessen Änderungen sind auch im Internet über folgende Adresse abrufbar:
-http://www.seco.admin.ch, Zugriff via: Aussenwirtschaft, Sanktionen/Embargos,
-Sanktionsmassnahmen.
+Fassung gemäss Ziff. II der V des EVD vom 31. März 2004 (AS 2004 1721). Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text
+des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen sind
+beim Staatssekretariat für Wirtschaft (seco), Ressort Exportkontrollpolitik und Sanktionen, Effingerstrasse 27, 3003 Bern, erhältlich. Der Anhang 2 und dessen Änderungen sind
+auch im Internet über folgende Adresse abrufbar: http://www.seco.admin.ch, Zugriff via:
+Aussenwirtschaft, Sanktionen/Embargos, Sanktionsmassnahmen (siehe AS 2004 2761).
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
