@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Handelsabkommen vom 30. März 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,9 @@ Handels-Abkommen
 zwischen der Schweizerischen Eidgenossenschaft
 und der Republik Kuba
 Abgeschlossen am 30. März 1954
-Datum des Inkrafttretens: 14. April 1954
+Inkrafttreten am 14. April 1954
 
-(Stand am 31. August 2004)
+(Stand am 21. Juni 2005)
 
 Die Regierung der Schweizerischen Eidgenossenschaft
 und
@@ -47,7 +47,8 @@ andern Vertragsland haben.
 
 AS 1954 521
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 
 1
 
@@ -128,8 +129,8 @@ Miguel Angel Campa
 
 3
 
-Letzte Verlängerung - bis zum 31. Dez. 2004 - durch Briefwechsel vom 31. Dez. 2003
-(AS 2004 4025).
+Letzte Verlängerung - bis zum 31. Dez. 2005 - durch Briefwechsel vom 31. Dez. 2004
+(AS 2005 2467).
 
 3
 

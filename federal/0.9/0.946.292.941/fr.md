@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accord commercial du 30 mars 1954 entre la Confédération Suisse et la République de Cuba"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ et la République de Cuba
 Conclu le 30 mars 1954
 Entrée en vigueur le 14 avril 1954
 
-(Etat le 31 août 2004)
+(Etat le 21 juin 2005)
 
 Le Gouvernement de la Confédération Suisse
 et le Gouvernement de la République de Cuba,
@@ -72,7 +72,7 @@ Aux préférences douanières, faveurs, privilèges particuliers, etc., que la R
 tous les domaines régis par le présent accord.
 
 Art. IV
-Les dispositions du présent accord seront applicables à la principauté de Liechtenstein aussi longtemps que celles-ci sera liée à la Suisse par un traité d’union douanière1.
+Les dispositions du présent accord seront applicables à la principauté de Liechtenstein aussi longtemps que celle-ci sera liée à la Suisse par un traité d’union douanière1.
 Art. V
 En ce qui concerne tous les droits ou impôts, tous les règlements et toutes les formalités applicables au transit, chacune des Hautes Parties Contractantes accordera au
 trafic de marchandises en transit provenant de ou destinées à l’autre Haute Partie
@@ -117,14 +117,14 @@ de la Confédération suisse:
 Pour le Gouvernement
 de la République de Cuba:
 
-(signé) Ernest Schlatter
+Ernest Schlatter
 
-(signé) Miguel Angel Campa
+Miguel Angel Campa
 
 2
 
-Prorogé en dernier lieu jusqu’au 31 déc. 2004 par l’échange de lettres du
-31 déc. 2003 (RO 2004 4025).
+Prorogé en dernier lieu jusqu’au 31 déc. 2005 par l’échange de lettres du
+31 déc. 2004 (RO 2005 2467).
 
 3
 
