@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/49/279_279_293"
 title: "Legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli stranieri (LDDS)"
 short: "LDDS"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/279_279_293/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-49-279_279_293-20020601-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/279_279_293/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-49-279_279_293-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la dimora e il domicilio degli stranieri
 142.20
 
 (LDDS)1
-del 26 marzo 1931 (Stato 7 maggio 2002)
+del 26 marzo 1931 (Stato 17 dicembre 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 69ter della Costituzione federale2;3
@@ -63,7 +63,7 @@ delle persone (RU 2002 701; FF 1999 5092). Nuovo testo giusta il n. I 1 della LF
 dell’Acc. di emendamento della Conv. istitutiva dell’AELS, in vigore dal 1° giu. 2002
 (RU 2002 685 700; FF 2001 4435).
 8
-RS 0.142.112.681; FF 1999 5978
+RS 0.142.112.681
 9
 Le relazioni tra la Svizzera e il Liechtenstein sono rette dal protocollo del 21 giu. 2001,
 che è parte integrante dell’Accordo.
@@ -146,18 +146,19 @@ d’espulsione.
 
 eludere le prescrizioni in materia di dimora e domicilio degli stranieri, segnatamente
 quelle sulla limitazione dell’effettivo degli stranieri.
-Art. 8
-1 I permessi di dimora o di domicilio ... valgono solo per il Cantone che li ha rila-
+Art. 7a16
+1 L’affiliato ha diritto al rilascio e alla proroga del permesso di dimora se:
 
-sciati.
-2 Lo straniero ha però il diritto di risiedere temporaneamente, senza obbligo di
-notificazione, anche in un altro Cantone, e di esercitarvi un’attività lucrativa consentitagli dal Cantone che gli ha accordato il permesso, purché non vi trasferisca il centro di quest’ultima. Qualora la residenza nell’altro Cantone non fosse temporanea o
-lo straniero intendesse trasferire in esso il centro della sua attività, egli dovrà prima
-procurarsi il suo consenso. Se l’altro Cantone reputa indesiderabile la presenza dello
+a. è prevista un’adozione in Svizzera;
+b. sono adempiute le condizioni stabilite dal diritto civile in materia di affiliazione
+in vista d’adozione;
+c. l’entrata in Svizzera per dimorarvi è avvenuta legalmente.
 
 13
 14
 15
+
+16
 
 Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
 (RU 1949 I 225 232).
@@ -166,6 +167,8 @@ Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar.
 Abrogato dal n. I della LF del 20 giu. 1986 (RU 1987 1665; FF 1986 I 1). Nuovo testo
 giusta il n. III della LF del 23 mar. 1990, in vigore dal 1° gen. 1992 (RU 1991 1034 1043;
 FF 1987 III 245).
+Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2001 relativa alla Convenzione dell’Aia
+sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, in vigore dal 1° gen. 2003 (RS 211.221.31).
 
 3
 
@@ -173,12 +176,21 @@ FF 1987 III 245).
 
 Cittadinanza. Domicilio. Dimora
 
+2 Se l’adozione non ha luogo, l’affiliato ha diritto alla proroga del permesso di dimo-
+
+ra e, cinque anni dopo l’entrata in Svizzera, al rilascio del permesso di domicilio.
+Art. 8
+1 I permessi di dimora o di domicilio ... valgono solo per il Cantone che li ha rilasciati.
+2 Lo straniero ha però il diritto di risiedere temporaneamente, senza obbligo di
+notificazione, anche in un altro Cantone, e di esercitarvi un’attività lucrativa consentitagli dal Cantone che gli ha accordato il permesso, purché non vi trasferisca il centro di quest’ultima. Qualora la residenza nell’altro Cantone non fosse temporanea o
+lo straniero intendesse trasferire in esso il centro della sua attività, egli dovrà prima
+procurarsi il suo consenso. Se l’altro Cantone reputa indesiderabile la presenza dello
 straniero, può proporre all’autorità federale di ritirargli il permesso di dimora ... Prima di decidere, l’autorità federale sentirà il parere del Cantone che li ha rilasciati.
 3 Lo straniero che si trasferisca da un Cantone in un altro deve notificare, entro otto
 giorni, il suo arrivo all’autorità di polizia degli stranieri del nuovo luogo di dimora.
-A lui pure si applica l’articolo 3 capoverso 3.16
+A lui pure si applica l’articolo 3 capoverso 3.17
 
-Art. 917
+Art. 918
 1 Il permesso di dimora perde ogni validità:
 
 a.
@@ -219,6 +231,11 @@ quando il permesso sia stato accordato soltanto con riserva di revoca.
 
 3 Il permesso di domicilio perde ogni validità:
 
+17
+18
+
+4
+
 a.
 
 col rilascio di un permesso in un altro Cantone;
@@ -226,6 +243,15 @@ col rilascio di un permesso in un altro Cantone;
 b.
 
 in seguito ad espulsione o a rimpatrio;
+
+Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
+(RU 1949 I 225 232).
+Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
+(RU 1949 I 225 232).
+
+Dimora e domicilio degli stranieri – LF
+
+142.20
 
 c.
 
@@ -243,30 +269,16 @@ l’articolo 6 capoverso 2 è applicabile.
 
 a.
 
-16
-17
-
-4
-
 quando lo straniero l’abbia ottenuto dando indicazioni false o tacendo
 scientemente dei fatti d’importanza essenziale;
 
-Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
-(RU 1949 I 225 232).
-Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
-(RU 1949 I 225 232).
-
-Dimora e domicilio degli stranieri – LF
-
 b.
-
-142.20
 
 quando non venga fornita la garanzia richiesta secondo l’articolo 6 capoverso 2.
 
-5 ...18
+5 ...19
 
-Art 1019
+Art 1020
 1 Lo straniero non può essere espulso dalla Svizzera o da un Cantone se non per le
 seguenti ragioni:
 
@@ -296,29 +308,19 @@ ragionevolmente richiesto.
 
 e unicamente nel caso che lo straniero possegga o ottenga un permesso in un altro
 Cantone.
-4 La presente legge non tocca l’espulsione, prevista dalla Costituzione federale20,
+4 La presente legge non tocca l’espulsione, prevista dalla Costituzione federale21,
 
 degli stranieri che compromettono la sicurezza interna od esterna della Svizzera, nè
 quella pronunziata da un’autorità giudiziaria in via penale.
-Art 1121
-1 L’espulsione può essere pronunziata per un tempo indeterminato o per un termine
-non inferiore a due anni.
-2 ...22
-3 L’espulsione sarà pronunciata solo se dall’insieme delle circostanze sembri adeguata. Saranno parimente evitati rigori inutili nelle espulsioni decise secondo l’articolo 10 capoverso 1 lettera d. In questi casi potrà essere ordinato il solo rimpatrio.
 
-18
 19
 20
 21
-22
 
 Abrogato dal n. I della LF del 20 giu. 1986 (RU 1987 1665; FF 1986 I 1).
 Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
 (RU 1949 I 225 232).
 RS 101
-Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
-(RU 1949 I 225 232).
-Abrogato dal n. III della LF del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
 
 5
 
@@ -326,6 +328,11 @@ Abrogato dal n. III della LF del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
 
 Cittadinanza. Domicilio. Dimora
 
+Art 1122
+1 L’espulsione può essere pronunziata per un tempo indeterminato o per un termine
+non inferiore a due anni.
+2 ...23
+3 L’espulsione sarà pronunciata solo se dall’insieme delle circostanze sembri adeguata. Saranno parimente evitati rigori inutili nelle espulsioni decise secondo l’articolo 10 capoverso 1 lettera d. In questi casi potrà essere ordinato il solo rimpatrio.
 4 Le persone espulse non possono, per tutta la durata dell’espulsione, venire in Sviz-
 
 zera. In casi eccezionali, l’espulsione può essere temporaneamente sospesa o tolta
@@ -341,8 +348,9 @@ L’autorità federale competente può trasformare l’ordine di lasciare un Can
 ordine di lasciare la Svizzera.
 4 L’autorità assegna parimente un termine di partenza allo straniero espulso.
 
-Art. 1323
+Art. 1324
 1 L’autorità federale può vietare l’entrata in Svizzera di stranieri indesiderabili. Essa
+
 può parimente, ma per una durata non superiore a tre anni, vietare l’entrata in Svizzera di stranieri che abbiano contravvenuto gravemente o più volte alle prescrizioni
 sulla polizia degli stranieri, ad altre disposizioni di legge o a decisioni prese dall’autorità in base a queste disposizioni. Fintanto che vale questo divieto, lo straniero non
 potrà varcare il confine, senza il permesso esplicito dell’autorità che l’ha emanato.
@@ -352,34 +360,37 @@ niero la cui entrata o il ritorno in Svizzera per determinati scopi sia indeside
 Questa misura consiste nel divieto di venire in Svizzera per gli scopi indicati nella
 decisione, senza l’esplicita autorizzazione dell’autorità federale. La durata della
 restrizione non può superare due anni.
-Art. 13a24
-Allo scopo di garantire l’attuazione della procedura di allontanamento, la competente autorità cantonale può far incarcerare per tre mesi al massimo, durante la preparazione della decisione in merito al diritto di soggiorno, lo straniero privo di permesso di dimora o di domicilio che:
-a.
 
+22
 23
 24
 
 6
 
+Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
+(RU 1949 I 225 232).
+Abrogato dal n. III della LF del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
+Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
+(RU 1949 I 225 232).
+
+Dimora e domicilio degli stranieri – LF
+
+142.20
+
+Art. 13a25
+Allo scopo di garantire l’attuazione della procedura di allontanamento, la competente autorità cantonale può far incarcerare per tre mesi al massimo, durante la preparazione della decisione in merito al diritto di soggiorno, lo straniero privo di permesso di dimora o di domicilio che:
+a.
+
 nella procedura d’asilo o d’allontanamento rifiuta di dichiarare la propria
 identità, presenta più domande d’asilo sotto diverse identità o ripetutamente
 non dà seguito a una citazione senza sufficiente motivo;
 
-Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
-(RU 1949 I 225 232).
-Introdotto dal n. I della LF del 18 mar. 1994 concernente misure coercitive in materia di
-diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I 273).
-
-Dimora e domicilio degli stranieri – LF
-
 b.
-
-142.20
 
 abbandona il territorio che gli è attribuito giusta l’articolo 13e o accede a un
 territorio che gli è vietato;
 
-c.25 entra in territorio svizzero nonostante che gliene sia stato fatto divieto e non
+c.26 entra in territorio svizzero nonostante che gliene sia stato fatto divieto e non
 può essere allontanato immediatamente;
 d.
 
@@ -391,7 +402,7 @@ e.
 minaccia in modo grave o espone a serio pericolo la vita o la salute altrui e
 per questa ragione è perseguito penalmente o è stato condannato.
 
-Art. 13b26
+Art. 13b27
 1 Se l’allontanamento è eseguibile oppure se è stata notificata una decisione di prima
 
 istanza d’allontanamento o espulsione, l’autorità cantonale competente, allo scopo di
@@ -411,29 +422,21 @@ c.
 incarcerare lo straniero, se indizi concreti fanno temere che lo stesso intende
 sottrarsi all’espulsione, in particolare perché il suo comportamento precedente indica ch’egli non si attiene alle disposizioni delle autorità.
 
-2 La carcerazione può durare tre27 mesi al massimo; se particolari ostacoli si oppongono all’esecuzione dell’allontanamento o dell’espulsione, con il consenso dell’autorità giudiziaria cantonale la carcerazione può essere prorogata di sei mesi al massimo.
+2 La carcerazione può durare tre28 mesi al massimo; se particolari ostacoli si oppongono all’esecuzione dell’allontanamento o dell’espulsione, con il consenso dell’autorità giudiziaria cantonale la carcerazione può essere prorogata di sei mesi al massimo.
 3 Va fatto subito il necessario per l’esecuzione dell’allontanamento o dell’espulsione.
-
-Art. 13c28
-1 La carcerazione è ordinata dall’autorità del Cantone competente per l’esecuzione
-
-dell’allontanamento o dell’espulsione.
-2 La legalità e l’adeguatezza della carcerazione sono esaminate da un’autorità giudi-
-
-ziaria il più tardi entro 96 ore, dopo audizione in procedura orale.
 
 25
 26
 27
 28
 
+Introdotto dal n. I della LF del 18 mar. 1994 concernente misure coercitive in materia di
+diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I 273).
 Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° ott. 1999
 (RU 1999 1111 2253; FF 1996 II 1).
 Introdotto dal n. I della LF del 18 mar. 1994 concernente misure coercitive in materia di
 diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I 273).
 Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LCR-RS 171.11).
-Introdotto dal n. I della LF del 18 mar. 1994 concernente misure coercitive in materia di
-diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I 273).
 
 7
 
@@ -441,9 +444,16 @@ diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I
 
 Cittadinanza. Domicilio. Dimora
 
-3 Nel decidere la carcerazione o il mantenimento o la revoca di quest’ultima, l’autorità giudiziaria29 tiene conto, oltre che dei motivi di carcerazione, segnatamente della
+Art. 13c29
+1 La carcerazione è ordinata dall’autorità del Cantone competente per l’esecuzione
+
+dell’allontanamento o dell’espulsione.
+2 La legalità e l’adeguatezza della carcerazione sono esaminate da un’autorità giudi-
+
+ziaria il più tardi entro 96 ore, dopo audizione in procedura orale.
+3 Nel decidere la carcerazione o il mantenimento o la revoca di quest’ultima, l’autorità giudiziaria30 tiene conto, oltre che dei motivi di carcerazione, segnatamente della
 situazione familiare dell’interessato e delle circostanze in cui la carcerazione dev’essere eseguita. È esclusa la carcerazione preliminare o in vista di sfratto di fanciulli e
-adolescenti che non hanno ancora compiuto i 1530 anni.
+adolescenti che non hanno ancora compiuto i 1531 anni.
 4 Lo straniero incarcerato può, dopo un mese, presentare istanza di scarcerazione.
 L’autorità giudiziaria decide in merito all’istanza entro otto giorni feriali, sulla base
 di un’udienza. Una nuova istanza di scarcerazione può essere presentata dopo un
@@ -469,19 +479,13 @@ libertà.
 6 L’autorità competente decide immediatamente in merito al diritto di soggiorno
 
 dello straniero incarcerato.
-Art. 13d31
+Art. 13d32
 1 I Cantoni provvedono affinché in Svizzera sia informata una persona designata dal-
 
 l’incarcerato. Questi può comunicare verbalmente e per scritto con il rappresentante
 legale.
 2 La carcerazione è eseguita in locali adeguati. Va evitato di collocare le persone
 incarcerate in base alla presente legge con persone in carcerazione preventiva o detenute in esecuzione della pena. Per quanto possibile, all’incarcerato è offerta un’occupazione adeguata.
-
-Art. 13e32
-1 Allo straniero privo di permesso di dimora o di domicilio che disturba o mette in
-
-pericolo la sicurezza e l’ordine pubblico l’autorità cantonale competente può imporre di non abbandonare o di non accedere a un dato territorio, segnatamente al fine di
-lottare contro il traffico di stupefacenti.
 
 29
 30
@@ -490,10 +494,10 @@ lottare contro il traffico di stupefacenti.
 
 8
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LCR-RS 171.11).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LCR-RS 171.11).
 Introdotto dal n. I della LF del 18 mar. 1994 concernente misure coercitive in materia di
 diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I 273).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LCR-RS 171.11).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LCR-RS 171.11).
 Introdotto dal n. I della LF del 18 mar. 1994 concernente misure coercitive in materia di
 diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I 273).
 
@@ -501,6 +505,11 @@ Dimora e domicilio degli stranieri – LF
 
 142.20
 
+Art. 13e33
+1 Allo straniero privo di permesso di dimora o di domicilio che disturba o mette in
+
+pericolo la sicurezza e l’ordine pubblico l’autorità cantonale competente può imporre di non abbandonare o di non accedere a un dato territorio, segnatamente al fine di
+lottare contro il traffico di stupefacenti.
 2 Queste misure sono ordinate dall’autorità del Cantone competente per l’esecuzione
 
 dell’allontanamento o dell’espulsione. Il divieto di accedere a un dato territorio può
@@ -508,7 +517,7 @@ essere ordinato anche dall’autorità del Cantone in cui si trova questo territ
 3 Contro le misure ordinate è dato il ricorso a un’autorità giudiziaria cantonale. Il
 
 ricorso non ha effetto sospensivo.
-Art. 1433
+Art. 1434
 1 L’autorità cantonale competente può sfrattare uno straniero dal Paese verso uno
 
 Stato da essa designato, se:
@@ -538,28 +547,23 @@ di legittimazione. La perquisizione può essere attuata soltanto da persona dell
 
 ordinare la perquisizione di un’abitazione o di altri locali se è dato il sospetto che vi
 si tiene nascosto uno straniero che dev’essere allontanato o espulso.
-Art. 14a34
-1 Se l’esecuzione dell’allontanamento o dell’espulsione non è possibile, non ammis-
-
-sibile o non ragionevolmente esigibile, l’Ufficio federale dei rifugiati dispone l’ammissione provvisoria.35
-2 L’esecuzione non è possibile se lo straniero non può partire o essere allontanato né
-
-verso il Paese d’origine o di provenienza, né verso un Paese terzo.36
+Art. 14a35
+1 Se l’esecuzione dell’allontanamento o dell’espulsione non è possibile, non ammissibile o non ragionevolmente esigibile, l’Ufficio federale dei rifugiati dispone l’ammissione provvisoria.36
 
 33
-
 34
+
 35
 36
 
+Introdotto dal n. I della LF del 18 mar. 1994 concernente misure coercitive in materia di
+diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I 273).
 Nuovo testo giusta il n. I della LF del 18 mar. 1994 concernente misure coercitive in
 materia di diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152;
 FF 1994 I 273).
 Introdotto dal n. I della LF del 20 giu. 1986 (RU 1987 1665; FF 1986 I 1).
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 146 152; FF 1994 I 273).
-Nuovo testo giusta l’allegato alla legge del 26 giugno 1998 sull’asilo, in vigore dal
-1° ott. 1999 (RS 142.31).
 
 9
 
@@ -567,27 +571,29 @@ Nuovo testo giusta l’allegato alla legge del 26 giugno 1998 sull’asilo, in v
 
 Cittadinanza. Domicilio. Dimora
 
-3 L’esecuzione non è ammissibile se la prosecuzione del viaggio dello straniero verso il Paese d’origine o di provenienza o in uno Stato terzo è contrario a impegni di
-diritto internazionale.37
-4 L’esecuzione non è ragionevolmente esigibile in particolare se implica per lo straniero un’esposizione concreta a pericolo.38
+2 L’esecuzione non è possibile se lo straniero non può partire o essere allontanato né
+
+verso il Paese d’origine o di provenienza, né verso un Paese terzo.37
+3 L’esecuzione non è ammissibile se la prosecuzione del viaggio dello straniero ver-
+
+so il Paese d’origine o di provenienza o in uno Stato terzo è contrario a impegni di
+diritto internazionale.38
+4 L’esecuzione non è ragionevolmente esigibile in particolare se implica per lo straniero un’esposizione concreta a pericolo.39
 4bis Se l’esecuzione dell’allontanamento espone il richiedente l’asilo a una grave
 situazione personale ai sensi dell’articolo 44 capoverso 3 della legge sull’asilo del
-26 giugno 199839, l’Ufficio federale dei rifugiati può deciderne l’ammissione provvisoria.40
-5 ...41
+26 giugno 199840, l’Ufficio federale dei rifugiati può deciderne l’ammissione provvisoria.41
+5 ...42
 6 I capoversi 4 e 4bis non sono applicabili se lo straniero allontanato o espulso ha
-messo in pericolo la sicurezza e l’ordine pubblici o li compromette in maniera grave.42
+messo in pericolo la sicurezza e l’ordine pubblici o li compromette in maniera grave.43
 
-Art. 14b43
+Art. 14b44
 1 L’ammissione provvisoria può essere proposta dall’Ufficio federale degli stranieri,
 
 dal Ministero pubblico della Confederazione e dall’autorità cantonale di polizia degli
-stranieri.44
+stranieri.45
 2 L’ammissione provvisoria deve essere revocata se l’esecuzione è lecita e se lo straniero ha la possibilità di recarsi legalmente in uno Stato terzo o di ritornare nel Paese
 d’origine o di ultima residenza e lo si possa ragionevolmente pretendere da lui. Tali
-misure decadono se lo straniero lascia liberamente la Svizzera o vi ottiene un permesso di dimora.45
-2bis L’ammissione provvisoria ai sensi dell’articolo 14a capoverso 4bis può essere
-
-abrogata se lo straniero non si trova più in una grave situazione personale come defi-
+misure decadono se lo straniero lascia liberamente la Svizzera o vi ottiene un permesso di dimora.46
 
 37
 38
@@ -597,11 +603,14 @@ abrogata se lo straniero non si trova più in una grave situazione personale com
 42
 43
 44
-
 45
+
+46
 
 10
 
+Nuovo testo giusta l’allegato alla legge del 26 giugno 1998 sull’asilo, in vigore dal
+1° ott. 1999 (RS 142.31).
 Nuovo testo giusta l’allegato alla legge del 26 giugno 1998 sull’asilo, in vigore dal
 1° ott. 1999 (RS 142.31).
 Nuovo testo giusta l’allegato alla legge del 26 giugno 1998 sull’asilo, in vigore dal
@@ -624,47 +633,47 @@ Dimora e domicilio degli stranieri – LF
 
 142.20
 
-nita all’articolo 44 capoverso 3 della legge sull’asilo del 26 giugno 199846 o se sono
-dati motivi ai sensi dell’articolo 10 capoverso 1 lettere a o b.47
-3 ...48
+2bis L’ammissione provvisoria ai sensi dell’articolo 14a capoverso 4bis può essere
+
+abrogata se lo straniero non si trova più in una grave situazione personale come definita all’articolo 44 capoverso 3 della legge sull’asilo del 26 giugno 199847 o se sono
+dati motivi ai sensi dell’articolo 10 capoverso 1 lettere a o b.48
+3 ...49
 4 L’assunzione delle spese di partenza e il versamento di un aiuto al ritorno da parte
 della Confederazione sono retti dagli articoli 92 e 93 della legge sull’asilo, sempre
-che si applichino ai richiedenti l’asilo.49
+che si applichino ai richiedenti l’asilo.50
 
-Art. 14c50
+Art. 14c51
 1 Fatto salvo l’articolo 14b capoversi 2 e 2bis, l’ammissione provvisoria può essere
 
 pronunciata per dodici mesi. Il Cantone di dimora ne prolunga la durata, di norma, di
 dodici mesi ogni volta.
 1bis Se i Cantoni non riescono ad intendersi su un metodo di ripartizione, l’Ufficio
 federale dei rifugiati attribuisce loro gli stranieri ammessi a titolo provvisorio conformemente ai criteri di ripartizione previsti nell’articolo 27 capoverso 2 della legge
-sull’asilo del 26 giugno 199851. In tal modo, tiene conto degli interessi degni di
-protezione dei Cantoni e degli stranieri ammessi a titolo provvisorio.52
+sull’asilo del 26 giugno 199852. In tal modo, tiene conto degli interessi degni di
+protezione dei Cantoni e degli stranieri ammessi a titolo provvisorio.53
 1ter Lo straniero ammesso a titolo provvisorio sottopone la domanda di cambiamento
 
 di Cantone all’Ufficio federale dei rifugiati. Dopo aver sentito i Cantoni interessati,
 l’Ufficio federale pronuncia una decisione definitiva, fatto salvo il capoverso
-1quater.53
+1quater.54
 1quater La decisione di attribuzione o la decisione relativa al cambiamento di Cantone
 
-può essere impugnata solo se è violato il principio dell’unità della famiglia.54
+può essere impugnata solo se è violato il principio dell’unità della famiglia.55
 2 Lo straniero ammesso a titolo provvisorio può scegliere liberamente il luogo di
 
-dimora nel territorio dell’attuale Cantone di dimora o del Cantone di assegnazione.55
-3 Le autorità cantonali autorizzano lo straniero a esercitare un’attività lucrativa
-dipendente per quanto il mercato del lavoro e la situazione economica lo consentano.
+dimora nel territorio dell’attuale Cantone di dimora o del Cantone di assegnazione.56
 
-46
 47
 48
 49
 50
-
 51
+
 52
 53
 54
 55
+56
 
 RS 142.31
 Introdotto dall’allegato alla legge del 26 giugno 1998 sull’asilo, in vigore dal 1° ott. 1999
@@ -691,8 +700,12 @@ Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° ott. 199
 
 Cittadinanza. Domicilio. Dimora
 
+3 Le
+
+autorità cantonali autorizzano lo straniero a esercitare un’attività lucrativa
+dipendente per quanto il mercato del lavoro e la situazione economica lo consentano.
 4 Fissazione, versamento e conteggio delle prestazioni assistenziali sono retti dal
-diritto cantonale. Il capitolo 5 della legge sull’asilo del 26 giugno 199856 si applica
+diritto cantonale. Il capitolo 5 della legge sull’asilo del 26 giugno 199857 si applica
 per analogia. L’assistenza ai rifugiati ammessi provvisoriamente è retta dalle disposizioni dei capitoli 5 e 6 della legge sull’asilo applicabili ai rifugiati.
 5 Per ogni straniero ammesso provvisoriamente, la Confederazione versa ai Cantoni
 la somma forfettaria prevista dall’articolo 88 capoverso 1 lettera a della legge
@@ -704,18 +717,17 @@ e le disposizioni del capitolo 10 della legge sull’asilo si applicano per anal
 
 Art. 14d
 ...
-Art. 14e57
+Art. 14e58
 1 La Confederazione può finanziare in tutto od in parte la costruzione e la sistema-
 
 zione di stabilimenti cantonali destinati esclusivamente all’esecuzione della carcerazione preliminare o in vista di sfratto. Alla procedura si applicano per analogia le
-pertinenti disposizioni delle sezioni 2 e 5-8 della legge federale del 5 ottobre 198458
+pertinenti disposizioni delle sezioni 2 e 5-8 della legge federale del 5 ottobre 198459
 sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle
 misure.
 2 La Confederazione partecipa con una somma forfettaria giornaliera alle spese
 d’esercizio dei Cantoni per l’esecuzione della carcerazione preliminare o in vista di
 sfratto. Questa somma è versata per:
 
-56
 57
 58
 59
@@ -736,24 +748,21 @@ c.
 persone la cui incarcerazione è stata ordinata in relazione con una decisione
 d’espulsione dell’Ufficio federale dei rifugiati;
 
-d.
-
-rifugiati espulsi secondo l’articolo 44 della legge sull’asilo del 5 ottobre
-197959
-
 RS 142.31
 Introdotto dal n. I della LF del 18 mar. 1994 concernente misure coercitive in materia di
 diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I 273).
 RS 341
-[RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587, 1994 1634 2876, 1995 146
-1126 4536, 1997 2372 2394, 1998 1582]. Vedi attualmente la legge del 26 giugno 1998
-sull’asilo (RS 142.31).
 
 Dimora e domicilio degli stranieri – LF
 
+d.
+
 142.20
 
-Sezione 2:60 Delle autorità e della procedura
+rifugiati espulsi secondo l’articolo 44 della legge sull’asilo del 5 ottobre
+197960
+
+Sezione 2:61 Delle autorità e della procedura
 Art. 15
 1 Ogni Cantone designa un’autorità cantonale di polizia degli stranieri (polizia cantonale degli stranieri), la quale esercita tutte le funzioni che non spettano a un’autorità federale o che non sono affidate dalla legislazione cantonale ad altra autorità.
 2 La facoltà di espellere uno straniero nonché di rilasciare o di mantenere un permes-
@@ -762,37 +771,34 @@ so di dimora o di domicilio ... sarà conferita alla polizia cantonale degli str
 un’autorità ad essa preposta. In via eccezionale e col consenso del Consiglio federale, anche delle autorità subalterne potranno essere dichiarate competenti a decidere
 in materia di dimora; parimente, più autorità dello stesso grado, in materia
 d’espulsione.
-3 L’Ufficio federale degli stranieri61 esercita tutte le funzioni di polizia degli stranieri
+3 L’Ufficio federale degli stranieri62 esercita tutte le funzioni di polizia degli stranieri
 
 non affidate ad altra autorità federale.
 4 L’Ufficio federale dei rifugiati è competente per ordinare ed eseguire l’ammissione
 
-provvisoria, salvo che la presente legge ne incarichi i Cantoni.62 Il Dipartimento
+provvisoria, salvo che la presente legge ne incarichi i Cantoni.63 Il Dipartimento
 federale di giustizia e polizia determina i casi in cui è necessario il suo consenso per
 sospendere o revocare l’espulsione dal territorio svizzero pronunciata in virtù
-dell’articolo 10.63
+dell’articolo 10.64
 Art. 16
 1 Nelle loro decisioni, le autorità competenti a concedere i permessi terranno conto
 degli interessi morali ed economici del Paese nonché dell’eccesso della popolazione
 straniera.
 2 Prima di rilasciare un permesso che autorizzi ad assumere un impiego, si sentirà di
 regola il parere dell’ufficio di collocamento competente.
-3 Salve le eccezioni che avesse a consentire il Consiglio federale, agli stranieri di cui
-
-si presuma che si fermeranno a lungo in Svizzera, non si rilascerà alcun permesso,
-prima che abbiano presentato un estratto del casellario giudiziario.
-Art. 17
-1 Anche se è previsto che lo straniero si stabilisca durevolmente in Svizzera, di
-
-regola l’autorità gli rilascerà dapprima solo un permesso di dimora. L’Ufficio fede-
 
 60
-61
 
+61
 62
 
 63
 
+64
+
+[RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587, 1994 1634 2876, 1995 146
+1126 4536, 1997 2372 2394, 1998 1582]. Vedi attualmente la legge del 26 giugno 1998
+sull’asilo (RS 142.31).
 Originario Capo II.
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
@@ -809,13 +815,20 @@ Nuovo testo giusta il n. I della LF del 20 giu. 1986, in vigore dal 1° gen. 198
 
 Cittadinanza. Domicilio. Dimora
 
-rale degli stranieri stabilirà caso per caso la data a contare dalla quale potrà essere
+3 Salve le eccezioni che avesse a consentire il Consiglio federale, agli stranieri di cui
+si presuma che si fermeranno a lungo in Svizzera, non si rilascerà alcun permesso,
+prima che abbiano presentato un estratto del casellario giudiziario.
+
+Art. 17
+1 Anche se è previsto che lo straniero si stabilisca durevolmente in Svizzera, di
+
+regola l’autorità gli rilascerà dapprima solo un permesso di dimora. L’Ufficio federale degli stranieri stabilirà caso per caso la data a contare dalla quale potrà essere
 accordato il domicilio.
 2 Se questa data è già stata stabilita o se lo straniero possiede il permesso di domicilio, il coniuge ha diritto al rilascio e alla proroga del permesso di dimora fintanto che
 i coniugi vivono insieme. Dopo una dimora regolare e ininterrotta di cinque anni,
 anche il coniuge ha diritto al permesso di domicilio. I figli celibi d’età inferiore a
 18 anni hanno il diritto d’essere inclusi nel permesso di domicilio se vivono con i
-genitori. Questi diritti si estinguono se l’avente diritto viola l’ordine pubblico.64
+genitori. Questi diritti si estinguono se l’avente diritto viola l’ordine pubblico.65
 
 Art. 18
 1 La decisione cantonale che rifiuta un permesso è definitiva, salvo quanto dispone
@@ -833,23 +846,18 @@ agli studenti, sino alla fine dei loro studi;
 agli ammalati che si trovano in stabilimenti di cura, sino alla loro uscita dallo
 stabilimento;
 
-b.65 alle donne di servizio e alla mano d’opera nell’agricoltura sino a cinque anni;
+b.66 alle donne di servizio e alla mano d’opera nell’agricoltura sino a cinque anni;
 c.
 
 ai lavoranti di stagione, per una stagione, ma non oltre i nove mesi; se il
-Segretariato di Stato d’economia66 stabilisce che per determinati mestieri
+Segretariato di Stato d’economia67 stabilisce che per determinati mestieri
 non si possa ammettere ogni anno più di un dato numero di lavoranti di stagione, nell’accordare i permessi si starà nei limiti di questo contingente.
 
 3 Per
 
 tutti gli altri permessi occorre l’approvazione dell’Ufficio federale degli
 stranieri. Salvo disposizione contraria di esso, tutti i Cantoni possono accordare
-permessi nei limiti di quest’approvazione. Per la dimora ... l’approvazione può essere subordinata a condizioni e limitazioni.
-4 Il Consiglio federale può regolare la competenza dei Cantoni, dopo averli sentiti,
 
-derogando alle disposizioni dei capoversi 2 e 3.67
-
-64
 65
 66
 67
@@ -862,18 +870,22 @@ Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar.
 (RU 1949 I 225 232).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
 modificazione è stato tenuto conto in tutto il presente testo.
-Introdotto dall’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
-(RU 1949 I 225 232).
 
 Dimora e domicilio degli stranieri – LF
 
 142.20
 
-5 Anche nei casi in cui sia necessaria l’approvazione dell’Ufficio federale degli stranieri, i Cantoni possono accordare in via provvisoria un permesso di dimora ...
+permessi nei limiti di quest’approvazione. Per la dimora ... l’approvazione può essere subordinata a condizioni e limitazioni.
+4 Il Consiglio federale può regolare la competenza dei Cantoni, dopo averli sentiti,
+
+derogando alle disposizioni dei capoversi 2 e 3.68
+5 Anche nei casi in cui sia necessaria l’approvazione dell’Ufficio federale degli stra-
+
+nieri, i Cantoni possono accordare in via provvisoria un permesso di dimora ...
 quando l’esercizio di un’attività lucrativa da parte di uno straniero non ammetta
-indugi; essi devono però avvertirne immediatamente l’Ufficio federale degli stranieri.68
+indugi; essi devono però avvertirne immediatamente l’Ufficio federale degli stranieri.69
 6 Le autorità federali e cantonali devono sbrigare con la massima sollecitudine le
-domande loro presentate.69
+domande loro presentate.70
 
 Art. 19
 1 Qualora le decisioni menzionate nel capoverso 2 dell’articolo 15 non siano riservate al Governo cantonale o al capo di un suo Dipartimento o non sia ammesso il
@@ -885,23 +897,20 @@ decreti di espulsione e le decisioni che ritirano o revocano i permessi devono e
 motivati per iscritto; nei casi in cui si può ricorrere s’indicherà il termine e l’autorità
 di ricorso. Il ricorrente o il suo rappresentante ha il diritto di consultare gli atti, salvo
 che ragioni d’ordine pubblico o di sicurezza pubblica non vi si oppongano.
-Art. 2070
+Art. 2071
 1 Sono impugnabili con ricorso al Dipartimento federale di giustizia e polizia:
 
 a.
 
 le decisioni dell’Ufficio federale degli stranieri;
 
-b.71
+b.72
 
 le decisioni dell’Ufficio federale dei rifugiati sull’ammissione provvisoria di
-stranieri; fanno eccezione le decisioni prese in virtù dell’articolo 44 capoversi 2 e 3 della legge sull’asilo del 26 giugno 199872.73
+stranieri; fanno eccezione le decisioni prese in virtù dell’articolo 44 capoversi 2 e 3 della legge sull’asilo del 26 giugno 199873.74
 
 2 Hanno diritto di ricorrere, oltre lo straniero, l’autorità cantonale competente e altri
 interessati.
-3 Il Dipartimento federale di giustizia e polizia decide inappellabilmente, in quanto
-
-non sia dato il ricorso di diritto amministrativo al Tribunale federale.
 
 68
 69
@@ -909,7 +918,10 @@ non sia dato il ricorso di diritto amministrativo al Tribunale federale.
 71
 72
 73
+74
 
+Introdotto dall’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
+(RU 1949 I 225 232).
 Primitivo cpv. 4. Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal
 21 mar. 1949 (RU 1949 I 225 232).
 Primitivo cpv. 5.
@@ -927,12 +939,15 @@ Nuovo testo giusta il n. I della LF del 20 giu. 1986, in vigore dal 1° gen. 198
 
 Cittadinanza. Domicilio. Dimora
 
-Art. 2174
-Le disposizioni della legge federale del 20 dic. 196875 sulla procedura amministrativa e della legge federale del 16 dic. 194376 sull’organizzazione giudiziaria concernenti la sospensione dei termini non si applicano alla procedura ai sensi degli articoli
+3 Il Dipartimento federale di giustizia e polizia decide inappellabilmente, in quanto
+non sia dato il ricorso di diritto amministrativo al Tribunale federale.
+
+Art. 2175
+Le disposizioni della legge federale del 20 dic. 196876 sulla procedura amministrativa e della legge federale del 16 dic. 194377 sull’organizzazione giudiziaria concernenti la sospensione dei termini non si applicano alla procedura ai sensi degli articoli
 13a, 13b e 13e.
 Art. 22
 La presente legge non tocca il ricorso per violazione delle disposizioni di trattati internazionali di domicilio.
-Art. 22a77
+Art. 22a78
 Il Dipartimento federale di giustizia e polizia sostiene i Cantoni incaricati dell’esecuzione dell’allontanamento o dell’espulsione di stranieri adottando in particolare le
 misure seguenti:
 a.
@@ -947,18 +962,18 @@ c.
 
 coordina la collaborazione tra più Cantoni coinvolti nonché la collaborazione con il Dipartimento federale degli affari esteri.
 
-Sezione 3:78 Disposizioni concernenti la protezione dei dati
+Sezione 3:79 Disposizioni concernenti la protezione dei dati
 Art. 22b
 L’Ufficio federale degli stranieri e, nei limiti delle sue competenze, il Servizio dei
 ricorsi del Dipartimento federale di giustizia e polizia possono trattare o far trattare
 dati personali concernenti gli stranieri se necessari per l’adempimento del loro mandato legale. Possono essere trattati segnatamente i dati seguenti:
 
-74
-
 75
+
 76
 77
 78
+79
 
 16
 
@@ -969,14 +984,6 @@ generalità;
 b.
 
 regolamentazione di polizia degli stranieri;
-
-c.
-
-attività professionale;
-
-d.
-
-misure e sanzioni amministrative e penali;
 
 Abrogato dall’art. 51 n. 1 della L del 5 ott. 1979 sull’asilo [RU 1980 1718]. Nuovo testo
 giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° ott. 1999 (RU 1999 1111 2253;
@@ -990,9 +997,17 @@ Introdotta dal n. I della LF del 26 giu. 1998, in vigore dal 1° mar. 1999
 
 Dimora e domicilio degli stranieri – LF
 
-e.
-
 142.20
+
+c.
+
+attività professionale;
+
+d.
+
+misure e sanzioni amministrative e penali;
+
+e.
 
 inosservanza di obblighi di diritto pubblico o mancato versamento di pensioni alimentari.
 
@@ -1043,21 +1058,31 @@ stranieri e, in casi particolari, a facilitare l’assistenza amministrativa.
 
 matizzato dei visti. Allo scopo, è allestita una specifica raccolta di dati relativi ai
 visti. In tale ambito sono trattati anche dati degni di particolare protezione, segnatamente relativi agli allontanamenti, ai divieti di entrata in Svizzera e alle espulsioni.
+
+17
+
+142.20
+
+Cittadinanza. Domicilio. Dimora
+
 Art. 22e
 1 L’Ufficio
 
 federale degli stranieri può accordare alle autorità enumerate qui di
 seguito l’accesso diretto con procedura di richiamo ai dati personali del Registro
 centrale, nella misura in cui l’adempimento dei compiti legali lo esiga:
+
+80
+81
+82
+83
+
+18
+
 a.
 
 le autorità cantonali e comunali di polizia degli stranieri, per l’adempimento
 dei loro compiti secondo la presente legge;
-17
-
-142.20
-
-Cittadinanza. Domicilio. Dimora
 
 b.
 
@@ -1067,12 +1092,12 @@ c.
 
 le autorità federali, cantonali e comunali preposte al mercato del lavoro, per
 l’adempimento dei loro compiti conformemente all’ordinanza del 6 ottobre
-198679 che limita l’effettivo degli stranieri;
+198680 che limita l’effettivo degli stranieri;
 
 d.
 
 le autorità federali incaricate delle questioni dell’asilo, per l’adempimento dei
-loro compiti in virtù della legge sull’asilo del 26 giugno 199880 e della presente
+loro compiti in virtù della legge sull’asilo del 26 giugno 199881 e della presente
 legge;
 
 e.
@@ -1098,30 +1123,15 @@ prestazioni dovute loro;
 i.
 
 le autorità federali competenti nei settori della sicurezza interna e della polizia:
-1. ...81
+1. ...82
 2. esclusivamente per scopi d’identificazione delle persone in rapporto con
 i compiti nel settore dello scambio internazionale e intercantonale delle
 informazioni di polizia,
 3. esclusivamente per scopi d’identificazione delle persone in rapporto con
 le procedure d’estradizione, con l’assistenza giudiziaria e amministrativa, con il perseguimento e l’esecuzione penali in via sostitutiva nonché con il controllo delle registrazioni RIPOL ai sensi dell’ordinanza
-RIPOL del 19 giugno 199582,
+RIPOL del 19 giugno 199583,
 4. per la gestione della polizia politica degli stranieri, segnatamente per
 quanto concerne i divieti d’entrata e le espulsioni allo scopo di salvaguardare la sicurezza interna ed esterna della Svizzera,
-5. esclusivamente per l’identificazione delle persone in occasione delle
-inchieste di polizia di sicurezza e di polizia giudiziaria.
-
-2 Di norma i dati personali relativi a terzi non coinvolti non devono essere accessibili
-
-con la procedura di richiamo e non devono in alcun caso essere trattati ulteriormente.
-3 Il Consiglio federale emana disposizioni d’esecuzione concernenti l’organizzazione
-e la gestione del Registro centrale degli stranieri, il catalogo dei dati da rilevare,
-
-79
-80
-81
-82
-
-18
 
 RS 823.21
 RS 142.31
@@ -1131,20 +1141,31 @@ RS 172.213.61
 
 Dimora e domicilio degli stranieri – LF
 
+5.
+
 142.20
 
+esclusivamente per l’identificazione delle persone in occasione delle
+inchieste di polizia di sicurezza e di polizia giudiziaria.
+
+2 Di norma i dati personali relativi a terzi non coinvolti non devono essere accessibili
+
+con la procedura di richiamo e non devono in alcun caso essere trattati ulteriormente.
+3 Il Consiglio federale emana disposizioni d’esecuzione concernenti l’organizzazione
+e la gestione del Registro centrale degli stranieri, il catalogo dei dati da rilevare,
 l’accesso ai dati nonché le autorizzazioni di trattamento, la durata di conservazione,
 l’archiviazione e la distruzione dei dati.
+
 Art. 22f
 L’Ufficio federale degli stranieri gestisce, in collaborazione con il Servizio dei
 ricorsi del Dipartimento federale di giustizia e polizia e le autorità cantonali e comunali di polizia degli stranieri, un sistema di gestione elettronica dei fascicoli personali, delle informazioni e della documentazione. Tale sistema permette di semplificare le operazioni di procedura necessarie per l’adempimento dei compiti in virtù
 della presente legge e rende possibile un accesso rapido e semplice alla documentazione.
 Art. 22g
 I ricorsi fondati sulle disposizioni della presente sezione sono retti dall’articolo 25
-della legge federale del 19 giugno 1992 sulla protezione dei dati83.
+della legge federale del 19 giugno 1992 sulla protezione dei dati84.
 
-Sezione 4:84 Disposizioni penali
-Art. 2385
+Sezione 4:85 Disposizioni penali
+Art. 2386
 1 Chiunque contraffà i documenti di legittimazione da presentare alle autorità di
 
 polizia degli stranieri o ne altera di veri o chi scientemente adopera o procura siffatti
@@ -1157,11 +1178,7 @@ chiunque, in Svizzera o all’estero, facilita od aiuta a preparare l’entrata 
 illegale o un soggiorno illegale,
 è punito con la detenzione fino a sei mesi. A questa pena può essere aggiunta la
 multa fino a diecimila franchi; nei casi poco gravi, si potrà infliggere solo una multa.
-2 Chiunque, nell’intento di procurare a sé o ad altri un indebito arricchimento, facilita od aiuta a preparare l’entrata o il soggiorno illegali di uno straniero è punito con la
-detenzione e con la multa fino a centomila franchi. La stessa pena è applicabile se
-l’autore, senza fine di arricchimento, agisce per un’associazione o un gruppo di persone costituitosi per commettere ripetutamente tali atti.86
 
-83
 84
 85
 86
@@ -1170,8 +1187,6 @@ RS 235.1
 Originario sezione 3.
 Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
 (RU 1949 I 225 232).
-Nuovo testo giusta il n. I della LF del 9 ott. 1987, in vigore dal 1° mar. 1988
-(RU 1988 332 333; FF 1986 III 217).
 
 19
 
@@ -1179,29 +1194,26 @@ Nuovo testo giusta il n. I della LF del 9 ott. 1987, in vigore dal 1° mar. 1988
 
 Cittadinanza. Domicilio. Dimora
 
+2 Chiunque, nell’intento di procurare a sé o ad altri un indebito arricchimento, facilita od aiuta a preparare l’entrata o il soggiorno illegali di uno straniero è punito con la
+detenzione e con la multa fino a centomila franchi. La stessa pena è applicabile se
+l’autore, senza fine di arricchimento, agisce per un’associazione o un gruppo di persone costituitosi per commettere ripetutamente tali atti.87
 3 Nel caso in cui lo straniero sia immediatamente respinto al confine si potrà prescindere da ogni pena per entrata illegale. Non è punibile lo straniero che si rifugia
 in Svizzera, qualora la natura e la gravità delle persecuzioni alle quali è esposto giustifichino il passaggio illegale della frontiera; del pari, chi gli presta aiuto non è
-punibile se è spinto da motivi rispettabili.87
+punibile se è spinto da motivi rispettabili.88
 4 Chiunque, intenzionalmente, impiega stranieri non autorizzati a lavorare in Svizzera è punito, per ogni straniero impiegato illegalmente, con la multa fino a cinquemila franchi, cumulata se del caso con la pena prevista nel capoverso 1. Se l’autore
 ha agito per negligenza, la multa non può eccedere i tremila franchi. Nei casi di
-minima gravità, si potrà prescindere da ogni pena. Se l’autore ha agito per fine di lucro, il giudice non è vincolato da questi massimi.88
+minima gravità, si potrà prescindere da ogni pena. Se l’autore ha agito per fine di lucro, il giudice non è vincolato da questi massimi.89
 5 Chiunque è già stato oggetto di una condanna passata in giudicato per un atto
 intenzionale secondo il capoverso 4 e, entro cinque anni, reimpiega illegalmente uno
 straniero può essere punito, oltre che con la multa, con la detenzione fino a sei mesi
-o con l’arresto.89
+o con l’arresto.90
 6 Le altre infrazioni alle disposizioni di polizia degli stranieri o ai provvedimenti
 delle autorità competenti sono punite con la multa fino a duemila franchi; nei casi di
-minima gravità si potrà prescindere da ogni pena.90
+minima gravità si potrà prescindere da ogni pena.91
 
-Art. 23a91
+Art. 23a92
 Chi non ottempera alle misure giusta l’articolo 13e è punito con l’arresto o con la
 detenzione fino a un anno ove risulti che l’allontanamento o l’espulsione è inattuabile per motivi giuridici o effettivi.
-Art. 2492
-1 Le infrazioni di cui all’articolo 23 e 23a sono perseguite e giudicate dai Cantoni.93
-
-Sono applicabili le disposizioni generali del Codice penale svizzero del 21 dicembre
-193794. Se un’infrazione è stata commessa in più Cantoni, la competenza a procedere
-spetta al Cantone che per primo ha iniziato il procedimento.
 
 87
 88
@@ -1209,12 +1221,11 @@ spetta al Cantone che per primo ha iniziato il procedimento.
 90
 91
 92
-93
-
-94
 
 20
 
+Nuovo testo giusta il n. I della LF del 9 ott. 1987, in vigore dal 1° mar. 1988
+(RU 1988 332 333; FF 1986 III 217).
 Nuovo testo giusta il n. I della LF del 9 ott. 1987, in vigore dal 1° mar. 1988
 (RU 1988 332 333; FF 1986 III 217).
 Introdotto dal n. I della LF del 9 ott. 1987, in vigore dal 1° mar. 1988 (RU 1988 332 333;
@@ -1225,27 +1236,27 @@ Introdotto dal n. I della LF del 9 ott. 1987, in vigore dal 1° mar. 1988 (RU 19
 FF 1986 III 217).
 Introdotto dal n. I della LF del 18 mar. 1994 concernente misure coercitive in materia di
 diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152; FF 1994 I 273).
-Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
-(RU 1949 I 225 232).
-Nuovo testo giusta il n. I della LF del 18 mar. 1994 concernente misure coercitive in
-materia di diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152;
-FF 1994 I 273).
-RS 311.0
 
 Dimora e domicilio degli stranieri – LF
 
 142.20
 
+Art. 2493
+1 Le infrazioni di cui all’articolo 23 e 23a sono perseguite e giudicate dai Cantoni.94
+
+Sono applicabili le disposizioni generali del Codice penale svizzero del 21 dicembre
+193795. Se un’infrazione è stata commessa in più Cantoni, la competenza a procedere
+spetta al Cantone che per primo ha iniziato il procedimento.
 2 Nei casi poco gravi, e quando sia provato lo stato d’indigenza, le multe potranno
 essere condonate dai Governi cantonali.
-3 ...95
+3 ...96
 
-Art. 24a96
+Art. 24a97
 Su istruzione dell’Ufficio federale degli stranieri, le rappresentanze svizzere all’estero, i posti di frontiera e le autorità cantonali competenti possono confiscare, rispettivamente mettere al sicuro a destinazione degli aventi diritto, i documenti di viaggio
 falsi e falsificati nonché i documenti autentici utilizzati in maniera abusiva. È fatta
 salva la confisca nell’ambito di un procedimento penale.
 
-Sezione 5: Disposizioni finali97
+Sezione 5: Disposizioni finali98
 Art. 25
 1 Il Consiglio federale esercita l’alta vigilanza sull’applicazione delle disposizioni
 federali in materia di polizia degli stranieri. Esso emana le disposizioni necessarie
@@ -1253,6 +1264,14 @@ per l’esecuzione della presente legge. È particolarmente autorizzato a stabil
 norme circa:
 
 a.
+
+93
+94
+
+95
+96
+97
+98
 
 l’entrata e l’uscita degli stranieri, il controllo al confine e il piccolo traffico
 di confine;
@@ -1273,26 +1292,16 @@ con gli uffici pubblici di collocamento, e le competenze del Segretariato di Sta
 d’economia di fronte agli uffici cantonali di collocamento nelle questioni
 relative al mercato del lavoro;
 
-e.98 l’autorizzazione o l’istruzione alle autorità di polizia degli stranieri, di accordare, con riserva di revoca, permessi di dimora per i lavoranti e gli impiegati
-di stagione; eccezionalmente questa autorizzazione vale anche per altri lavoratori, qualora la situazione del mercato del lavoro sia instabile e debbano
-pur tuttavia poter essere concessi permessi di lunga durata;
-f.
-
-95
-96
-97
-98
-
-il trattamento particolare da usare, nel dominio della polizia degli stranieri,
-in confronto dei rappresentanti di Stati esteri o dei membri di organismi
-internazionali;
-
+Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
+(RU 1949 I 225 232).
+Nuovo testo giusta il n. I della LF del 18 mar. 1994 concernente misure coercitive in
+materia di diritto degli stranieri, in vigore dal 1° feb. 1995 (RU 1995 146 152;
+FF 1994 I 273).
+RS 311.0
 Abrogato dal n. I della LF del 9 ott. 1987 (RU 1998 332; FF 1986 III 217).
 Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° ott. 1999
 (RU 1999 1111 2253; FF 1996 II 1).
 Originario sezione 4.
-Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
-(RU 1949 I 225 232).
 
 21
 
@@ -1300,31 +1309,33 @@ Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar.
 
 Cittadinanza. Domicilio. Dimora
 
-g.99 le condizioni alle quali possono essere concessi permessi di domicilio a stranieri sprovvisti di documenti di legittimazione nazionali riconosciuti e valevoli;
-h.100 l’entrata e l’uscita di gruppi di fanciulli stranieri accolti in Svizzera da
+e.99 l’autorizzazione o l’istruzione alle autorità di polizia degli stranieri, di accordare, con riserva di revoca, permessi di dimora per i lavoranti e gli impiegati
+di stagione; eccezionalmente questa autorizzazione vale anche per altri lavoratori, qualora la situazione del mercato del lavoro sia instabile e debbano
+pur tuttavia poter essere concessi permessi di lunga durata;
+f.
+
+il trattamento particolare da usare, nel dominio della polizia degli stranieri,
+in confronto dei rappresentanti di Stati esteri o dei membri di organismi
+internazionali;
+
+g.100 le condizioni alle quali possono essere concessi permessi di domicilio a stranieri sprovvisti di documenti di legittimazione nazionali riconosciuti e valevoli;
+h.101 l’entrata e l’uscita di gruppi di fanciulli stranieri accolti in Svizzera da
 istituzioni benefiche a scopo di riposo e di cura, e il modo di regolare le condizioni di residenza di questi fanciulli;
-i.101 l’istituzione di una Commissione consultiva per le questioni relative agli
+i.102 l’istituzione di una Commissione consultiva per le questioni relative agli
 stranieri, composta di cittadini svizzeri e stranieri, e la definizione dei compiti attribuiti alla stessa.
 2 Il Consiglio federale può emanare disposizioni deroganti alle norme della presente
 
 legge, per quanto concerne il domicilio degli attinenti di Stati che trattano gli Svizzeri meno favorevolmente di quello che la Svizzera tratta i loro attinenti.
 3 I Cantoni emanano le disposizioni necessarie all’esecuzione della presente legge
 nel loro territorio; essi designano le autorità competenti determinandone i diritti e le
-incombenze. ...102
+incombenze. ...103
 
-Art. 25a103
+Art. 25a104
 1 La Confederazione può versare sussidi per l’integrazione sociale degli stranieri; di
 
 norma tali sussidi sono accordati soltanto se i Cantoni, i Comuni o terzi partecipano
 adeguatamente alla copertura delle spese. Il Consiglio federale disciplina la procedura.
 2 La Commissione consultiva istituita dal Consiglio federale conformemente all’articolo 25 capoverso 1 lettera i è autorizzata a proporre il versamento di sussidi e a fornire il proprio parere sulle richieste di sussidi.
-3 L’Assemblea federale fissa nel preventivo l’importo annuale massimo.
-
-Art. 25b104
-1 Il Consiglio federale può concludere con Stati esteri convenzioni sull’obbligo del
-visto, sulla riaccettazione e il transito delle persone residenti illegalmente in Svizzera
-e sul domicilio, nonché accordi sulla formazione e il perfezionamento professionali
-(accordi sui praticanti).
 
 99
 100
@@ -1335,6 +1346,8 @@ e sul domicilio, nonché accordi sulla formazione e il perfezionamento professio
 
 22
 
+Nuovo testo giusta l’art. 1 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
+(RU 1949 I 225 232).
 Introdotta dall’art. 2 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
 (RU 1949 I 225 232).
 Introdotta dall’art. 2 della LF dell’8 ott. 1948, in vigore dal 21 mar. 1949
@@ -1345,16 +1358,21 @@ Per. 2 abrogato dal n. II 11 della LF del 15 dic. 1989 concernente l’approvazi
 legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
 Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° ott. 1999
 (RU 1999 1111 2253; FF 1996 II 1).
-Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° mar. 1999
-(RU 1999 1111 1117; FF 1996 II 1).
 
 Dimora e domicilio degli stranieri – LF
 
 142.20
 
+3 L’Assemblea federale fissa nel preventivo l’importo annuale massimo.
+
+Art. 25b105
+1 Il Consiglio federale può concludere con Stati esteri convenzioni sull’obbligo del
+visto, sulla riaccettazione e il transito delle persone residenti illegalmente in Svizzera
+e sul domicilio, nonché accordi sulla formazione e il perfezionamento professionali
+(accordi sui praticanti).
 1bis Nell’ambito di accordi di riammissione e di transito, il Consiglio federale può
 disciplinare il trasporto in transito sotto scorta di polizia nonché lo statuto giuridico
-degli agenti di scorta delle Parti contraenti.105
+degli agenti di scorta delle Parti contraenti.106
 2 Il Dipartimento federale di giustizia e polizia può, d’intesa con il Dipartimento
 
 federale degli affari esteri, concludere convenzioni sulle modalità d’esecuzione tecnica degli accordi di riaccettazione e di transito con le autorità estere competenti in
@@ -1363,7 +1381,7 @@ materia di migrazioni o con organizzazioni internazionali.
 federali interessate, concludere con le autorità estere preposte al mercato del lavoro
 convenzioni concernenti le modalità d’esecuzione tecnica degli accordi sui praticanti.
 
-Art. 25c106
+Art. 25c107
 1 Per l’esecuzione degli accordi di riaccettazione e di transito di cui all’articolo 25b,
 le autorità competenti possono trasmettere i dati personali necessari anche a Stati che
 non dispongono di un’equivalente protezione dei dati.
@@ -1384,8 +1402,8 @@ c.
 altri dati che permettono di accertare l’identità di una persona.
 
 3 Ai fini del transito di cittadini di Stati terzi, possono essere comunicati all’altro
-
 Stato contraente i dati seguenti:
+
 a.
 
 dati secondo il capoverso 2;
@@ -1398,22 +1416,15 @@ c.
 
 indicazioni sull’autorizzazione di residenza e i visti accordati.
 
-4 Lo scopo per cui questi dati possono essere utilizzati, eventuali provvedimenti di
-
-sicurezza e le autorità competenti sono precisati nel relativo accordo.
-Art. 26
-1 La presente legge abroga l’ordinanza del 29 novembre 1921107 sul controllo degli
-
-stranieri, nonché tutte le disposizioni contrarie alla legge stessa.
-
 105
 
-Introdotto dal n. I della LF del 22 aprile 1999, in vigore dal 1° ott. 1999 (RU 1999 2411;
+Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° mar. 1999
+(RU 1999 1111 1117; FF 1996 II 1).
+106 Introdotto dal n. I della LF del 22 aprile 1999, in vigore dal 1° ott. 1999 (RU 1999 2411;
 FF 1999 1237).
-106 Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° mar. 1999 (RU 1999 1111
+107 Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° mar. 1999 (RU 1999 1111
 1117; FF 1996 II 1). Vedi anche cpv. 2 delle disp. fin. di detta modificazione alla fine del
 presente testo.
-107 [RU 37 923, 41 766, 44 811]
 
 23
 
@@ -1421,11 +1432,19 @@ presente testo.
 
 Cittadinanza. Domicilio. Dimora
 
+4 Lo scopo per cui questi dati possono essere utilizzati, eventuali provvedimenti di
+
+sicurezza e le autorità competenti sono precisati nel relativo accordo.
+Art. 26
+1 La presente legge abroga l’ordinanza del 29 novembre 1921108 sul controllo degli
+
+stranieri, nonché tutte le disposizioni contrarie alla legge stessa.
 2 I permessi di dimora e di domicilio rilasciati per un tempo illimitato o limitati nella
+
 loro durata solo a scopo di controllo e non vincolati a condizioni, e i cui titolari non
 sono più soggetti al controllo federale sono trasformati in permessi di domicilio nel
 senso della presente legge. Tutti gli altri permessi valgono come permessi di dimora
-secondo la presente legge.108
+secondo la presente legge.109
 3 Le altre disposizioni vigenti al momento dell’attuazione della presente legge continuano ad avere effetto; per i divieti e le restrizioni d’entrata, il termine di cui all’articolo 13 capoversi 1 e 2 comincia a decorrere dal giorno dell’entrata in vigore della
 legge.
 4 Le disposizioni penali della presente legge si applicano alle infrazioni commesse
@@ -1435,9 +1454,23 @@ momento della sua entrata in vigore. Tuttavia l’autorità che ha iniziato un p
 più competente.
 6 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° gennaio 1934109
+Data dell’entrata in vigore: 1° gennaio 1934110
 
-Disposizioni finali della modificazione del 18 marzo 1994110
+108
+109
+
+[RU 37 923, 41 766, 44 811]
+Nuovo testo giusta il n. I della LF del 20 giu. 1986, in vigore dal 1° gen. 1988
+(RU 1987 1665 1668; FF 1986 I 1).
+110 DCF del 5 mag. 1933 (RU 49 303).
+
+24
+
+Dimora e domicilio degli stranieri – LF
+
+142.20
+
+Disposizioni finali della modificazione del 18 marzo 1994111
 Art. 1 Esecuzione
 1 I Cantoni emanano le disposizioni d’attuazione necessarie all’esecuzione della presente legge.
 2 Fino all’emanazione delle stesse, ma per due anni al massimo, le disposizioni
@@ -1447,25 +1480,11 @@ Art. 2 Disposizione transitoria
 Le procedure pendenti alla data d’entrata in vigore della presente legge sono rette dal
 nuovo diritto. Sono tuttavia escluse la carcerazione preliminare o in vista di sfratto o
 una perquisizione in base ai fatti verificatisi prima dell’entrata in vigore della presente legge.
-
-108
-
-Nuovo testo giusta il n. I della LF del 20 giu. 1986, in vigore dal 1° gen. 1988
-(RU 1987 1665 1668; FF 1986 I 1).
-109 DCF del 5 mag. 1933 (RU 49 303).
-110 RU 1995 146; FF 1994 I 273
-
-24
-
-Dimora e domicilio degli stranieri – LF
-
-142.20
-
 Art. 3 Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Disposizioni finali della modificazione del 26 giugno 1998111
+Disposizioni finali della modificazione del 26 giugno 1998112
 1 Il Dipartimento federale di giustizia e polizia resta competente a trattare i ricorsi
 
 pendenti all’entrata in vigore della presente modifica.
@@ -1473,7 +1492,9 @@ pendenti all’entrata in vigore della presente modifica.
 dopo l’entrata in vigore della presente modifica.
 
 111
+112
 
+RU 1995 146; FF 1994 I 273
 RU 1999 1111 2253; FF 1996 II 1
 
 25
