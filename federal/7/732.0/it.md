@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/541_585_571"
 title: "Legge federale del 23 dicembre 1959 su l'uso pacifico dell'energia nucleare (Legge sull'energia nucleare, LEN)"
 short: "LEN"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/541_585_571/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-541_585_571-20030101-it-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/541_585_571/20040801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-541_585_571-20040801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’uso pacifico dell’energia nucleare
 732.0
 
 (Legge sull’energia nucleare)1
-del 23 dicembre 1959 (Stato 26 novembre 2002)
+del 23 dicembre 1959 (Stato 27 luglio 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24quinquies, 64 e 64bis della Costituzione federale2,3
@@ -33,21 +33,18 @@ cessi di trasmutazione nucleare.
 2 Sono impianti nucleari, secondo la presente legge, gli impianti che
 
 servono a produrre energia nucleare oppure a ricavare, trattare, immagazzinare, e a rendere innocui combustibili nucleari e residui radioattivi.
-2bis Per
+2bis Per attività di intermediario s’intende, indipendentemente dal luogo
+in cui si trovano le merci o le tecnologie nucleari:
 
-attività di intermediario s’intende, indipendentemente dal
-luogo in cui si trovano le merci o le tecnologie nucleari:
 a.
 
 la creazione delle premesse fondamentali per la conclusione di
 contratti aventi per oggetto la fabbricazione, l’offerta,
-l’acquisto oppure il trasferimento di merci o tecnologie
-nucleari;
+l’acquisto oppure il trasferimento di merci o tecnologie nucleari;
 
 b.
 
-la conclusione di contratti giusta la lettera a, quando la
-prestazione dev’essere fornita da terzi.5
+la conclusione di contratti giusta la lettera a, quando la prestazione dev’essere fornita da terzi.5
 
 3 Il Consiglio federale può definire, per ordinanza, le nozioni di com-
 
@@ -78,10 +75,10 @@ Energia
 
 4 Il Consiglio federale può equiparare ai residui le parti integranti di
 
-impianti nucleari che nella produzione dell’energia nucleare divengano radioattive. Esso può stabilire eccezioni alle norme della presente
+impianti nucleari che nella produzione dell’energia nucleare divengano
+radioattive. Esso può stabilire eccezioni alle norme della presente
 legge concernenti l’ordinamento della licenza, della responsabilità
-civile e dell’assicurazione obbligatoria, rispetto ai combustibili
-nucleari e ai residui le cui radiazioni siano di tenue intensità.
+civile e dell’assicurazione obbligatoria, rispetto ai combustibili nucleari e ai residui le cui radiazioni siano di tenue intensità.
 Art. 2
 Sussidi per
 ricerche
@@ -161,8 +158,7 @@ pubblico e importanti per la concezione, la costruzione, il funzionamento o la m
 e di ritrattamento di materie nucleari o di produzione d’acqua
 pesante, sia di componenti critiche essenziali di detti impianti;
 
-d.8 l’attività di intermediario, su territorio svizzero, di merci e
-tecnologia nucleari ai sensi del presente capoverso.9
+d.8 l’attività di intermediario, su territorio svizzero, di merci e tecnologia nucleari ai sensi del presente capoverso.9
 3 Sono riservate le competenze di polizia della Confederazione e dei
 
 Cantoni, in particolare quelle concernenti le costruzioni, il fuoco, le
@@ -172,23 +168,23 @@ altre disposizioni.
 Art. 5
 b. condizioni
 
-1 La licenza dev’essere negata o sottoposta all’adempimento di condizioni o oneri adeguati, quando sia necessario alla tutela della sicurezza
+1 La licenza dev’essere negata o sottoposta all’adempimento di condi-
+
+zioni o oneri adeguati, quando sia necessario alla tutela della sicurezza
 esterna della Svizzera, all’adempimento dei suoi impegni internazionali o alla protezione di persone, di cose altrui o di beni giuridici
 importanti, oppure se il Consiglio federale lo ritenga necessario per la
 non proliferazione delle armi nucleari.10
-2 La licenza dev’essere negata,
+2 La licenza dev’essere negata, se il richiedente non provi d’avere
 
-se il richiedente non provi d’avere
 provveduto alle cautele prescritte quanto all’assicurazione e alla costituzione di garanzie, se, nei casi previsti nell’articolo 4 capoverso 1
 lettere a e b, le persone responsabili della direzione e della vigilanza
 non posseggano la perizia necessaria, o se non sia certo che il richiedente osserverà le disposizioni della presente legge, oppure le condizioni od oneri che gli fossero imposti.
-3 Il Consiglio federale può far dipendere la concessione della licenza
+3 Il Consiglio federale può far dipendere la concessione della licenza di
 
-di costruire, o d’esercitare un impianto nucleare, dalla condizione che
-il richiedente sia cittadino svizzero, domiciliato in Svizzera. Se la
-licenza è richiesta da una persona giuridica, il Consiglio federale può
-esigere che almeno i due terzi dei consiglieri di amministrazione siano
-8
+costruire, o d’esercitare un impianto nucleare, dalla condizione che il
+richiedente sia cittadino svizzero, domiciliato in Svizzera. Se la licenza
+è richiesta da una persona giuridica, il Consiglio federale può esigere
+che almeno i due terzi dei consiglieri di amministrazione siano citta8
 9
 10
 
@@ -205,15 +201,21 @@ Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° apr. 1987
 
 Energia
 
-cittadini svizzeri, domiciliati in Svizzera, e che la persona giuridica
-abbia la sede in Svizzera.
-4 La licenza d’esportare combustibili nucleari radioattivi, materie
+dini svizzeri, domiciliati in Svizzera, e che la persona giuridica abbia
+la sede in Svizzera.
+4 La
+
+licenza d’esportare combustibili nucleari radioattivi, materie
 grezze, e materie, occorrenti alla tecnica nucleare, può essere negata,
 quando sia necessario per sopperire ai bisogni del Paese.
-5 La licenza d’esportare l’energia prodotta negli impianti nucleari
+
+5 La
+
+licenza d’esportare l’energia prodotta negli impianti nucleari
 dev’essere negata, se l’esportazione sia contraria all’utile pubblico e
 sia prevedibile che, nell’intervallo di tempo per il quale è doman-data
 la licenza, l’energia possa essere impiegata adeguatamente in Svizzera.
+
 6 La licenza di cui al capoverso 1 dev’essere negata, se sono state
 
 ordinate misure coercitive corrispondenti conformemente alla legge
@@ -223,12 +225,12 @@ c. competenza
 
 Sulle domande di licenza, risolve il Consiglio federale oppure l’ufficio
 da esso designato.
-Art. 7
 
 d. procedura
 
 1 La domanda di licenza di costruire, d’esercitare o di modificare un
 
+Art. 7
 impianto nucleare dev’essere corredata d’un rapporto tecnico particolareggiato. L’autorità competente è tenuta a provvedere, a spese del
 richiedente, una perizia, per la quale si possa segnatamente accertare
 se nel progetto siano prevedute tutte le misure che di ragione si possono esigere a tutela delle persone, dei beni altrui o di diritti degni di
@@ -284,15 +286,14 @@ tali, le condizioni con le quali sia stata concessa.
 deve rimuovere dall’impianto fermato ogni cagione di pericolo.
 4 Se è revocata la licenza di tenere combustibili nucleari e residui
 
-radioattivi, i medesimi devono essere trasferiti immediatamente al
-titolare d’una licenza o alla Confederazione; ove occorra, la Confederazione può ordinare che essi siano sequestrati (art. 39), oppure che
+radioattivi, i medesimi devono essere trasferiti immediatamente al titolare d’una licenza o alla Confederazione; ove occorra, la Confederazione può ordinare che essi siano sequestrati (art. 39), oppure che
 siano rimosse le cagioni di pericolo, a spese del titolare della licenza
 revocata.
 5 Se una licenza è revocata per ragioni non imputabili al titolare, la
 
 Confederazione paga al medesimo, per il danno cagionato dalla revoca, un’equa indennità. ...13
 
-Capo terzo:...14
+Capo terzo: ...14
 Art. 10 e 11
 
 Capo quarto: Responsabilità civile e assicurazione
@@ -331,8 +332,7 @@ ecc.
 1 Chiunque nell’intenzione di mettere in pericolo la vita o la salute
 
 delle persone, oppure una cosa altrui di grande valore, libera o tenta di
-liberare dell’energia nucleare, oppure perturba l’esercizio di un
-impianto nucleare è punito con la reclusione.
+liberare dell’energia nucleare, oppure perturba l’esercizio di un impianto nucleare è punito con la reclusione.
 Nei casi particolarmente gravi, segnatamente quando il colpevole
 metta in pericolo la vita o la salute d’un gran numero di persone, la
 pena è della reclusione fino a cinque anni o della reclusione perpetua.
@@ -358,7 +358,9 @@ l’esercizio d’un simile impianto, accessori difettosi,
 chiunque intenzionalmente guasta, distrugge, rimuove, rende altrimenti inservibile, mette fuori uso, oppure, contrariamente alle norme
 applicabili, omette di collocare un apparecchio destinato a prevenire
 gli infortuni in simile impianto,
-ed espone con ciò scientemente la vita o la salute delle persone, oppure una cosa altrui di grande valore, a un pericolo attenente a un processo di trasmutazione nucleare o a radiazioni da una materia radioattiva,
+ed espone con ciò scientemente la vita o la salute delle persone, oppure
+una cosa altrui di grande valore, a un pericolo attenente a un processo
+di trasmutazione nucleare o a radiazioni da una materia radioattiva,
 è punito con la reclusione o con la detenzione.
 2 La pena è della detenzione o della multa, se il colpevole ha agito per
 
@@ -392,9 +394,9 @@ altrui a radiazioni ionizzanti, al fine di cagionare grave pregiudizio alla
 loro utilità, è punito con la reclusione o con la detenzione.
 
 3 Chiunque per negligenza mette in pericolo la salute di una persona
-
 mediante radiazioni ionizzanti, è punito, a querela di parte, con la
 detenzione o con la multa.
+
 Art. 32
 Atti preparatori
 punibili
@@ -405,6 +407,7 @@ compie atti preparatori, diretti a liberare dell’energia
 nucleare per mettere in pericolo la vita o l’integrità delle persone,
 oppure una cosa altrui di grande valore, è punito con la reclusione sino
 a dieci anni o con la detenzione.
+
 2 Chiunque fabbrica materie radioattive o appronta impianti che emet-
 
 tono radiazioni ionizzanti, sapendo o dovendo presumere che sono
@@ -412,9 +415,9 @@ destinati a un uso delittuoso, è punito con la reclusione sino a dieci
 anni o con la detenzione.
 3 Chiunque si procura, consegna ad altri, riceve da altri, custodisce,
 
-nasconde o trasporta materie radioattive, impianti che emettono
-radiazioni ionizzanti, oppure sostanze destinate alla loro fabbricazione,
-è punito, se sa o deve presumere che sono destinati a un uso delittuoso, con la reclusione sino a cinque anni o con la detenzione.
+nasconde o trasporta materie radioattive, impianti che emettono radiazioni ionizzanti, oppure sostanze destinate alla loro fabbricazione, è
+punito, se sa o deve presumere che sono destinati a un uso delittuoso,
+con la reclusione sino a cinque anni o con la detenzione.
 4 Chiunque, sapendo o dovendo presumere che taluno si propone di
 
 fare uso delittuoso di materie radioattive o di impianti che emettono
@@ -445,10 +448,10 @@ Energia
 
 è punito con la detenzione o con la multa.
 Nei casi gravi, segnatamente se il colpevole ha agito a profitto di un
-organismo estero pubblico o privato, di un’impresa privata estera, oppure di loro agenti, può essere pronunciata la reclusione.
-2 La pena è della detenzione sino a un anno o della multa, se il colpe-
+organismo estero pubblico o privato, di un’impresa privata estera,
+oppure di loro agenti, può essere pronunciata la reclusione.
+2 La pena è della detenzione sino a un anno o della multa, se il colpevole ha agito per negligenza.
 
-vole ha agito per negligenza.
 Art. 34a17
 1 Chiunque, intenzionalmente, senza essere titolare di una licenza
 Infrazioni
@@ -458,8 +461,7 @@ tecnologie
 nucleari
 importa, fa transitare, esporta, offre o commercia merci o tecnologie
 
-nucleari ai sensi dell’articolo 4 capoverso 1 lettera c oppure capoverso
-2, oppure funge da intermediario a tale scopo,
+nucleari ai sensi dell’articolo 4 capoverso 1 lettera c oppure capoverso 2, oppure funge da intermediario a tale scopo,
 chiunque, in una domanda di licenza, fornisce in maniera inesatta o
 incompleta dati essenziali per il rilascio della licenza oppure impiega
 una siffatta domanda compilata da terzi,
@@ -475,36 +477,36 @@ chiunque partecipa ad un’operazione finanziaria relativa a un traffico
 illegale concernente merci o tecnologie nucleari, o funge da intermediario per il finanziamento,
 è punito con la detenzione o con la multa fino a un milione di franchi.
 2 Nei casi gravi la pena è della reclusione fino a 10 anni. A questa può
+
 essere cumulata la multa fino a cinque milioni di franchi.
 3 Se il colpevole ha agito per negligenza, la pena è della detenzione
 
 fino a sei mesi o della multa fino a 100 000 franchi.
-Art. 3518
-Contravvenzioni
 
 17
-18
 
 8
 
-1 Chiunque, tenuto a fornire informazioni, rifiuta intenzionalmente
-d’informare, produrre documenti o consentire l’accesso ad uffici, ai
-sensi dell’articolo 39 capoverso 1, oppure dà indicazioni inesatte,
-chiunque contravviene altrimenti alla presente legge, a disposizioni
-d’esecuzione la cui violazione è dichiarata punibile, a una decisione
-
 Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
-(RU 1995 4954 4958; FF 1994 I 1165).
-Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
 (RU 1995 4954 4958; FF 1994 I 1165).
 
 Uso pacifico dell’energia nucleare
 
 732.0
 
-che commina le pene previste dal presente articolo, senza essere
-punibile per un’altra fattispecie penale,
+Art. 3518
+Contravvenzioni
+
+1 Chiunque,
+
+tenuto a fornire informazioni, rifiuta intenzionalmente
+d’informare, produrre documenti o consentire l’accesso ad uffici, ai
+sensi dell’articolo 39 capoverso 1, oppure dà indicazioni inesatte,
+chiunque contravviene altrimenti alla presente legge, a disposizioni
+d’esecuzione la cui violazione è dichiarata punibile, a una decisione
+che commina le pene previste dal presente articolo, senza essere punibile per un’altra fattispecie penale,
 è punito con la detenzione o con la multa fino a 100 000 franchi.
+
 2 Il tentativo e la complicità sono punibili.
 3 Se il colpevole ha agito per negligenza, la pena è della multa fino a
 
@@ -516,13 +518,14 @@ un’azienda
 
 Alle infrazioni previste dalla presente legge è applicabile l’articolo 6
 della legge federale sul diritto penale amministrativo20.
-Art. 3621
 
 Atti commessi
 all’estero,
 partecipazione
 
 1 Lo Svizzero che commette all’estero un crimine o un delitto secondo
+
+Art. 3621
 la presente legge è punibile anche qualora l’atto non sia punibile nel
 luogo in cui è stato compiuto.
 2 Il diritto penale svizzero si applica, indipendentemente dalla legge
@@ -535,32 +538,22 @@ Prescrizione in
 materia di
 contravvenzioni
 
-L’azione penale in materia di contravvenzioni si prescrive in cinque
-anni. In caso d’interruzione, la prescrizione non può superare d’oltre la
-metà il termine ordinario.
-Art. 36b23
-
-Confisca di
-oggetti
-
+18
 19
 20
 21
 22
-23
 
-Il giudice, indipendentemente dalla punibilità di una data persona,
-ordina la confisca degli oggetti interessati, qualora non vi sia garanzia
-che gli oggetti saranno utilizzati in conformità della legge. Gli oggetti
-confiscati nonché l’eventuale profitto della realizzazione sono devoluti
-alla Confederazione.
+L’azione penale in materia di contravvenzioni si prescrive in cinque
+anni. In caso d’interruzione, la prescrizione non può superare d’oltre la
+metà il termine ordinario.
 
+Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
+(RU 1995 4954 4958; FF 1994 I 1165).
 Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
 (RU 1995 4954 4958; FF 1994 I 1165).
 RS 313.0
 Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
-(RU 1995 4954 4958; FF 1994 I 1165).
-Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
 (RU 1995 4954 4958; FF 1994 I 1165).
 Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
 (RU 1995 4954 4958; FF 1994 I 1165).
@@ -571,28 +564,38 @@ Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
 
 Energia
 
-Art. 36c24
+Art. 36b23
 Confisca di
-valori
-patrimoniali o di
-pretese di
-risarcimento
+oggetti
 
-I valori patrimoniali confiscati e le pretese di risarcimento sono devoluti alla Confederazione.
+Il giudice, indipendentemente dalla punibilità di una data persona,
+ordina la confisca degli oggetti in causa se e nella misura in cui non è
+data la garanzia di un ulteriore impiego conforme al diritto. Gli oggetti
+confiscati nonché l’eventuale ricavo della realizzazione sono devoluti
+alla Confederazione, fatta salva l’applicazione della legge federale del
+19 marzo 200424 sulla ripartizione dei valori patrimoniali confiscati.
+Art. 36c25
 
-Art. 36d25
+Confisca di
+valori patrimoniali o di risarcimenti equivalenti
+
+I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale
+del 19 marzo 200426 sulla ripartizione dei valori patrimoniali confiscati.
+Art. 36d27
+
 Relazione con il
 Codice penale
 
-Per altro, alla confisca ai sensi degli articoli 36be 36csono applicabili
-gli articoli 58 e 59 del Codice penale svizzero26.
-Art. 36e27
+Per altro, alla confisca ai sensi degli articoli 36b e 36c sono applicabili
+gli articoli 58 e 59 del Codice penale svizzero28.
+Art. 36e29
 
 Giurisdizione
 penale, obbligo
 di denuncia
 
 1 Il perseguimento e il giudizio delle infrazioni sono sottoposti alla
+
 giurisdizione penale federale.
 2 Le autorità preposte al rilascio della licenza e al controllo, gli organi
 
@@ -601,26 +604,11 @@ sono tenuti a denunciare al Ministero pubblico della Confederazione le
 infrazioni alla presente legge, che hanno accertato o di cui sono venuti
 a conoscenza nel quadro della loro attività.
 
-Capo settimo: Disposizioni d’applicazione e finali
-Art. 37
-Esecuzione
+23
 
-1 Il Consiglio federale emana le disposizioni d’applicazione necessarie
-e istituisce gli organi amministrativi che occorrono.
-1bis L’Ufficio
-
-federale di polizia28 dispone di un ufficio centrale
-incaricato di procurare, elaborare e trasmettere informazioni inerenti al
-campo d’applicazione della presente legge, a fini esecutivi, di prevenzione dei reati e d’azione penale.29
-
-2 Nell’applicazione, esso può farsi coadiuvare, sotto la sua vigilanza,
-dai Cantoni e dagli organismi dell’economia.
-3 Per la concessione delle licenze e l’esecuzione della vigilanza pos-
-
-sono essere riscosse delle tasse, il cui ammontare sarà stabilito dal
-Consiglio federale.
 24
 25
+
 26
 27
 28
@@ -628,15 +616,17 @@ Consiglio federale.
 
 10
 
-Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
-(RU 1995 4954 4958; FF 1994 I 1165).
+Introdotto dal n. I della LF del 3 feb. 1995 (RU 1995 4954; FF 1994 I 1165). Nuovo testo
+giusta il n. 4 dell'all. alla LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali
+confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
+RS 312.4
+Introdotto dal n. I della LF del 3 feb. 1995 (RU 1995 4954; FF 1994 I 1165). Nuovo testo
+giusta il n. 4 dell'all. alla LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali
+confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
+RS 312.4
 Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
 (RU 1995 4954 4958; FF 1994 I 1165).
 RS 311.0
-Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
-(RU 1995 4954 4958; FF 1994 I 1165).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
 (RU 1995 4954 4958; FF 1994 I 1165).
 
@@ -644,14 +634,31 @@ Uso pacifico dell’energia nucleare
 
 732.0
 
-4 Per
+Capo settimo: Disposizioni d’applicazione e finali
+Art. 37
+Esecuzione
 
-consentire l’importazione o l’esportazione di combustibili
-nucleari radioattivi, di beni nucleari o di dati tecnici giusta l’articolo 4
+1 Il Consiglio federale emana le disposizioni d’applicazione necessarie
+
+e istituisce gli organi amministrativi che occorrono.
+1bis L’Ufficio federale di polizia30 dispone di un ufficio centrale inca-
+
+ricato di procurare, elaborare e trasmettere informazioni inerenti al
+campo d’applicazione della presente legge, a fini esecutivi, di prevenzione dei reati e d’azione penale.31
+2 Nell’applicazione, esso può farsi coadiuvare, sotto la sua vigilanza,
+
+dai Cantoni e dagli organismi dell’economia.
+3 Per la concessione delle licenze e l’esecuzione della vigilanza pos-
+
+sono essere riscosse delle tasse, il cui ammontare sarà stabilito dal
+Consiglio federale.
+4 Per consentire l’importazione o l’esportazione di combustibili nuc-
+
+leari radioattivi, di beni nucleari o di dati tecnici giusta l’articolo 4
 capoverso 2, il Consiglio federale può concludere accordi bilaterali
 riguardanti la loro riesportazione o sicurezza, il loro controllo o la loro
-utilizzazione a fini non militari.30
-Art. 3831
+utilizzazione a fini non militari.32
+Art. 3833
 Commissioni
 
 Il Consiglio federale designa delle commissioni per lo studio dei problemi dell’energia nucleare.
@@ -663,32 +670,26 @@ Controllo, misure di sicurezza
 
 accertare, in ogni tempo, se le disposizioni della legge, le prescrizioni
 e le singole decisioni fondate sulla medesima, siano osservate; a tale
-fine, esse possono esigere segnatamente informazioni, comunicazioni e
-una speciale documentazione, esaminare qualunque documento; in
+fine, esse possono esigere segnatamente informazioni, comunicazioni
+e una speciale documentazione, esaminare qualunque documento; in
 quanto sia necessario all’esercizio del loro ufficio, esse possono accedere a tutti gli impianti, uffici e depositi.
 2 Ove occorra, l’ufficio competente può sequestrare materie e impianti
 
 pericolosi, far vietare temporaneamente l’accesso a fondi, edifici, o
 locali, determinati, prendere o fare prendere, a spese dell’esercente,
-qualunque misura di protezione, qualora esso, nonostante un avvertimento, non vi provveda nel termine assegnatogli.
-3 Nell’esercizio del loro ufficio, gli organi di controllo possono avvalersi della collaborazione della polizia dei Cantoni e dei Comuni nonché degli organi d’inchiesta dell’amministrazione delle dogane. Se vi
-sono indizi d’infrazioni alla presente legge, possono avvalersi della
-collaborazione dei competenti organi di polizia della Confederazione.32
-4 Il controllo alla frontiera compete agli organi doganali.33
-
 30
 31
 32
 33
 
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
+(RU 1995 4954 4958; FF 1994 I 1165).
 Introdotto dal n. I della LF del 9 ott. 1986, in vigore dal 1° apr. 1987 (RU 1987 544 545;
 FF 1985 II 371).
 Nuovo testo giusta l’art. 48 n. 1 della LF del 22 mar. 1991 sulla radioprotezione, in vigore
 dal 1° ott. 1994 (RS 814.50).
-Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
-(RU 1995 4954 4958; FF 1994 I 1165).
-Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
-(RU 1995 4954 4958; FF 1994 I 1165).
 
 11
 
@@ -696,31 +697,49 @@ Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
 
 Energia
 
-Art. 39a34
+qualunque misura di protezione, qualora esso, nonostante un avvertimento, non vi provveda nel termine assegnatogli.
+3 Nell’esercizio del loro ufficio, gli organi di controllo possono avva-
+
+lersi della collaborazione della polizia dei Cantoni e dei Comuni
+nonché degli organi d’inchiesta dell’amministrazione delle dogane. Se
+vi sono indizi d’infrazioni alla presente legge, possono avvalersi della
+collaborazione dei competenti organi di polizia della Confederazione.34
+4 Il controllo alla frontiera compete agli organi doganali.35
+
+Art. 39a36
 Assistenza
-amministrativa in
-Svizzera
+amministrativa
+in Svizzera
 
 I servizi federali competenti come pure gli organi di polizia dei Cantoni e dei Comuni possono comunicarsi reciprocamente e trasmettere
 alle autorità di vigilanza le informazioni necessarie all’esecuzione
 della presente legge.
-Art. 39b35
+Art. 39b37
 
 Assistenza
 amministrativa
 con autorità
 estere
 
-1 Le autorità federali competenti per l’esecuzione, il controllo, la prevenzione dei reati o l’azione penale possono collaborare e coordinare
+1 Le autorità federali competenti per l’esecuzione, il controllo, la pre-
+
+venzione dei reati o l’azione penale possono collaborare e coordinare
 le indagini con le competenti autorità estere, organizzazioni ed organismi internazionali, per quanto sia necessario ai fini dell’esecuzione
-della presente legge o delle prescrizioni estere ad essa corrispondenti,
-e a condizione che le autorità estere oppure le organizzazioni e gli
-organismi internazionali siano vincolati al segreto d’ufficio o a un
-obbligo di segretezza equivalente.
+della presente legge o delle prescrizioni estere ad essa corrispondenti, e
+a condizione che le autorità estere oppure le organizzazioni e gli organismi internazionali siano vincolati al segreto d’ufficio o a un obbligo
+di segretezza equivalente.
 2 In particolare, esse possono richiedere alle autorità estere competenti
 
 come pure alle organizzazioni ed organismi internazionali le informazioni necessarie. In cambio possono trasmettere loro informazioni
 concernenti:
+
+34
+35
+36
+37
+
+12
+
 a.
 
 la natura, la quantità, il luogo di destinazione e d’impiego,
@@ -735,6 +754,19 @@ c.
 
 le modalità finanziarie dell’affare.
 
+Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
+(RU 1995 4954 4958; FF 1994 I 1165).
+Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
+(RU 1995 4954 4958; FF 1994 I 1165).
+Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
+(RU 1995 4954 4958; FF 1994 I 1165).
+Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
+(RU 1995 4954 4958; FF 1994 I 1165).
+
+Uso pacifico dell’energia nucleare
+
+732.0
+
 3 Se lo Stato estero accorda la reciprocità, esse possono fornire le
 
 informazioni ai sensi del capoverso 2 anche di propria iniziativa o su
@@ -746,29 +778,12 @@ legge, e
 
 b.
 
-verranno impiegate in un procedimento penale solamente
-qualora siano state procurate posteriormente secondo le
-disposizioni sull’assistenza giudiziaria internazionale.
+verranno impiegate in un procedimento penale solamente qualora siano state procurate posteriormente secondo le disposizioni sull’assistenza giudiziaria internazionale.
 
 4 Esse possono fornire informazioni anche ad organizzazioni ed orga-
 
 nismi internazionali, alle condizioni previste dal capoverso 3 e con la
 possibilità di rinunciare alla reciprocità.
-
-34
-35
-
-12
-
-Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
-(RU 1995 4954 4958; FF 1994 I 1165).
-Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° dic. 1995
-(RU 1995 4954 4958; FF 1994 I 1165).
-
-Uso pacifico dell’energia nucleare
-
-732.0
-
 5 Sono salve le disposizioni sull’assistenza giudiziaria internazionale
 in materia penale.
 
@@ -781,14 +796,12 @@ Tutte le persone alle quali la Confederazione commette l’applicazione
 della presente legge e delle sue disposizioni d’applicazione sono
 assoggettate alle prescrizioni concernenti la responsabilità così penale
 come civile e l’obbligo del segreto, applicabili ai funzionari federali.
+Art. 41
 
 Restituzione
 di sussidi
 
-1I
-
-Art. 41
-sussidi e altre prestazioni della Confederazione possono essere
+1 I sussidi e altre prestazioni della Confederazione possono essere
 rivendicati, quando siano concessi a torto o quando il beneficiario,
 nonostante un avvertimento, non adempia le condizioni e gli oneri
 impostigli.
@@ -810,19 +823,11 @@ c.
 si sia spossessato dell’arricchimento, pur dovendo prevedere la
 rivendicazione.
 
-3 ...36
+3 ...38
 4 I diritti della Confederazione si prescrivono in un anno a contare dal
+
 giorno in cui gli organi federali ne hanno avuto cognizione, ma al più
-tardi in cinque anni dal giorno in cui il diritto è sorto. Se la pretesa
-della Confederazione deriva da un reato per il quale la legge penale
-prevede un termine di prescrizione più lungo, è applicabile quest’ultimo.
-5 La prescrizione è interrotta da qualunque atto
-
-d’esazione; essa è
-sospesa fintanto che la persona di cui si tratta possa essere escussa in
-Svizzera.
-
-36
+38
 
 Abrogato dal n. 9 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
 essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni
@@ -834,20 +839,28 @@ essere deferite al Tribunale federale e al Tribunale federale delle assicurazion
 
 Energia
 
+tardi in cinque anni dal giorno in cui il diritto è sorto. Se la pretesa
+della Confederazione deriva da un reato per il quale la legge penale
+prevede un termine di prescrizione più lungo, è applicabile quest’ultimo.
+5 La
+
+prescrizione è interrotta da qualunque atto d’esazione; essa è
+sospesa fintanto che la persona di cui si tratta possa essere escussa in
+Svizzera.
 Art. 42
+
 Entrata in vigore
 
 1 Il Consiglio federale stabilisce il giorno in cui la presente legge entra
 
 in vigore.
-2 A contare da quella data è abrogato il decreto federale del 18 dicem-
-
-bre 194637 concernente il promovimento di ricerche nel campo
+2 A contare da quella data è abrogato il decreto federale del 18 dicembre 194639 concernente il promovimento di ricerche nel campo
 dell’energia atomica.
-Data dell’entrata in vigore: 1° luglio 196038
 
-37
-38
+Data dell’entrata in vigore: 1° luglio 196040
+
+39
+40
 
 14
 
