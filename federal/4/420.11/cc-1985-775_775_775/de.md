@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Verordnung vom 10. Juni 1985 zum Forschungs- und Innovationsförderungsgesetz (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20000801-de-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20040301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20040301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Forschungsgesetz
 420.11
 
 (Forschungsverordnung)
-vom 10. Juni 1985 (Stand am 25. Juli 2000)
+vom 10. Juni 1985 (Stand am 5. Oktober 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 des Forschungsgesetzes vom 7. Oktober 19831 (FG)
@@ -33,8 +33,7 @@ Anerkennung
 Als neue Institutionen der Forschungsförderung können wissenschaftliche Institutionen anerkannt werden, die
 a.
 
-Aufgaben nach den Artikeln 7 und 9 des Gesetzes erfüllen, an denen ein
-bedeutendes öffentliches Interesse besteht und die nicht von bereits anerkannten Institutionen wahrgenommen werden, und
+Aufgaben nach den Artikeln 7 und 9 des Gesetzes erfüllen, an denen ein bedeutendes öffentliches Interesse besteht und die nicht von bereits anerkannten Institutionen wahrgenommen werden, und
 
 b.
 
@@ -44,10 +43,12 @@ Art. 2
 
 Gesuche
 
-1 Gesuche um Anerkennung sind dem Eidgenössischen Departement des Innern ein-
+1 Gesuche
 
-zureichen; dieses konsultiert die Institutionen der Forschungsförderung und holt
-anschliessend die Stellungnahme des Schweizerischen Wissenschafts- und Technologierates ein.2
+um Anerkennung sind dem Eidgenössischen Departement des Innern
+(EDI) einzureichen; dieses konsultiert die Institutionen der Forschungsförderung und
+holt anschliessend die Stellungnahme des Schweizerischen Wissenschafts- und
+Technologierates ein.2
 2 Jedes Gesuch enthält:
 
 a.
@@ -92,6 +93,7 @@ Genehmigung der Statuten und Reglemente
 1 Der Bundesrat genehmigt mit der Anerkennung der Institution ihre Statuten und
 
 Reglemente.
+
 2 Er kann Bedingungen und Auflagen festlegen.
 
 2. Abschnitt: Nationale Forschungsprogramme
@@ -147,8 +149,7 @@ Sichtung und Selektion der Themenvorschläge
 
 1 Die Bundesstellen und jede natürliche und juristische Person können dem Bundes-
 
-amt für Bildung und Wissenschaft Vorschläge für Nationale Forschungsprogramme
-einreichen.
+amt für Bildung und Wissenschaft (BBW) Vorschläge für Nationale Forschungsprogramme einreichen.
 
 3
 
@@ -161,26 +162,30 @@ Forschungsverordnung
 
 420.11
 
-2 Das Bundesamt für Bildung und Wissenschaft veranlasst einmal jährlich die Sich-
+2 Das BBW veranlasst periodisch die Sichtung aller eingereichten Vorschläge.4 Es
 
-tung aller eingereichten Vorschläge. Es erstellt unter Berücksichtigung des Zweckes
-Nationaler Forschungsprogramme nach Artikel 4 eine entsprechende Prioritätenliste.
-Es kann dazu aussenstehende Fachleute aus Verwaltung und anderen interessierten
-Kreisen beiziehen.
-3 Das Bundesamt für Bildung und Wissenschaft erarbeitet für die nach Absatz 2 als
-prioritär selektionierten Themen kurze Programmvorschläge, welche die zugehörigen
-Fragestellungen präzisieren sowie den massgeblichen Forschungsauftrag und weitere
-Programmvorgaben darlegen.
-4 Das Bundesamt für Bildung und Wissenschaft beauftragt den Schweizerischen
-Nationalfonds für alle Programmvorschläge nach Absatz 3 wissenschaftlich orientierte Programmskizzen und darauf bezogene Machbarkeitsstudien zu erstellen.
+erstellt unter Berücksichtigung des Zweckes Nationaler Forschungsprogramme nach
+Artikel 4 eine entsprechende Prioritätenliste. Es kann dazu aussenstehende Fachleute
+aus Verwaltung und anderen interessierten Kreisen beiziehen.
+3 Das BBW erarbeitet für die nach Absatz 2 als prioritär selektionierten Themen
 
-Art. 64
+kurze Programmvorschläge, welche die zugehörigen Fragestellungen präzisieren
+sowie den massgeblichen Forschungsauftrag und weitere Programmvorgaben darlegen.
+4 Es beauftragt den Schweizerischen Nationalfonds, alle Programmvorschläge einer
+
+Machbarkeitsprüfung zu unterziehen und gestützt auf die Ergebnisse dieser Prüfung
+wissenschaftlich orientierte Programmskizzen zu erstellen.5
+5 Es kann den Schweizerischen Nationalfonds beauftragen, dass dieser im Rahmen
+
+der Prüfung von Programmvorschlägen Sonderabklärungen vornimmt, namentlich
+mit Expertisen zum Wissensstand in ausgewählten Problembereichen.6
+Art. 67
 
 Prüfung und Wahl der Programme
 
+Die Gruppe für Wissenschaft und Forschung veranlasst die Prüfung der Programmskizzen und beauftragt:
 1
 
-Die Gruppe für Wissenschaft und Forschung veranlasst die Prüfung der Programmskizzen und beauftragt:
 a.
 
 den Steuerungsausschuss Bildung, Forschung und Technologie, die vorgeschlagenen Programme hinsichtlich ihrer Relevanz und Dringlichkeit für
@@ -188,32 +193,37 @@ Bundesaufgaben zu prüfen;
 
 b.
 
-das Bundesamt für Bildung und Wissenschaft, bei der Anwenderseite den
-erwarteten Nutzen der gemäss Programmskizzen in Aussicht gestellten Forschungsergebnisse abzuklären und zu diesem Zweck die Stellungnahme
-interessierter Kreise aus Politik und Gesellschaft einzuholen.
+das BBW, bei der Anwenderseite den erwarteten Nutzen der gemäss Programmskizzen in Aussicht gestellten Forschungsergebnisse abzuklären und
+zu diesem Zweck die Stellungnahme interessierter Kreise aus Politik und
+Gesellschaft einzuholen.
 
-2 Die Gruppe für Wissenschaft und Forschung trifft in Kenntnis der Konsultationsergebnisse nach Absatz 1 jährlich eine Auswahl von Vorschlägen für neue Programme
-und unterbreitet diese dem Eidgenössischen Departement des Innern. Sie kann sich
-dabei auf die Stellungnahme des Schweizerischen Wissenschafts- und Technologierates abstützen.
-3 Das Eidgenössische Departement des Innern beantragt dem Bundesrat jährlich die
+2 Die Gruppe für Wissenschaft und Forschung trifft in Kenntnis der Konsultationser-
 
-Durchführung von ein bis drei Nationalen Forschungsprogrammen. Dabei berücksichtigt es den pro Beitragsperiode im Durchschnitt auf maximal zwölf Prozent der
-ordentlichen Bundesmittel des Schweizerischen Nationalfonds limitierten Gesamtaufwand für Nationale Forschungsprogramme.
-Art. 7
+gebnisse nach Absatz 1 periodisch eine Auswahl von Vorschlägen für neue Programme und unterbreitet diese dem EDI.8 Sie kann sich dabei auf die Stellungnahme
+des Schweizerischen Wissenschafts- und Technologierates abstützen.
 
-Durchführung der Programme
-
-1 Der Schweizerische Nationalfonds erstellt für jedes beschlossene Programm einen
-
-Ausführungsplan. Er setzt dazu jeweils eine Leitungsgruppe ein.5
+3 Das EDI beantragt dem Bundesrat periodisch die Durchführung von ein bis drei
+Nationalen Forschungsprogrammen.9 Dabei berücksichtigt es den pro Beitragsperiode im Durchschnitt auf maximal zwölf Prozent der ordentlichen Bundesmittel des
 
 4
 5
+6
+7
+8
+9
 
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
+Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
 
 3
 
@@ -222,67 +232,92 @@ Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 Förderung im allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
-2 Der Ausführungsplan zeigt Ziele und Schwerpunkte des Programmes auf, in wel-
+Schweizerischen Nationalfonds limitierten Gesamtaufwand für Nationale Forschungsprogramme.
+Art. 7
 
-chem Zeitraum es durchgeführt werden soll und welche Grobaufteilung der finanziellen Mittel auf die Schwerpunkte vorgesehen ist.6
-3 Das Eidgenössische Departement des Innern genehmigt den Ausführungsplan nach
+Durchführung der Programme
 
-Rücksprache mit den interessierten Stellen der Bundesverwaltung.
-4 Der Schweizerische Nationalfonds schreibt die genehmigten Ausführungspläne öf-
+1 Der
 
-fentlich aus und führt die Programme durch.
+Schweizerische Nationalfonds setzt für jedes beschlossene Programm eine
+Leitungsgruppe ein oder errichtet eine andere geeignete Leitungsstruktur.10
+
+2 Er erstellt für jedes Programm einen Ausführungsplan. Dieser trägt in Umfang und
+
+Detaillierungsgrad der Grösse und der Dauer des Programms Rechnung und zeigt
+auf:
+a.
+
+Ziele und Schwerpunkte des Programms;
+
+b.
+
+den Zeitraum, in welchem es durchgeführt werden soll;
+
+c.
+
+die Grobaufteilung der finanziellen Mittel auf die Schwerpunkte.11
+
+3 Das EDI genehmigt den Ausführungsplan nach Rücksprache mit den interessierten
+
+Stellen der Bundesverwaltung.
+4 Der
+
+Schweizerische Nationalfonds schreibt die genehmigten Ausführungspläne
+öffentlich aus und führt die Programme durch.
 Art. 8
 
-Berichterstattung, Auswertung und Wirkungsprüfung7
+Berichterstattung, Auswertung und Wirkungsprüfung12
 
 1 Der Schweizerische Nationalfonds informiert die Öffentlichkeit und die Interes-
 
 sierten regelmässig über den Stand und den Fortgang der Arbeiten in den Nationalen
-Forschungsprogrammen.8
+Forschungsprogrammen.13
 2 Nach Abschluss eines Programms erstellt er einen Schlussbericht, der den Interes-
 
 sierten eine Auswertung und Verwendung der Ergebnisse ermöglicht und in welchem dargelegt wird, inwieweit die im Ausführungsplan vorgegebenen Ziele erreicht
 worden sind.
+
 3 Bei der Erfüllung ihrer Aufgaben berücksichtigt die Bundesverwaltung die Ergeb-
 
-nisse der Nationalen Forschungsprogramme; sie unterstützt deren Umsetzung
-ausserhalb der Verwaltung.
+nisse der Nationalen Forschungsprogramme; sie unterstützt deren Umsetzung ausserhalb der Verwaltung.
 4 Ein abgeschlossenes Nationales Forschungsprogramm wird nach Bedarf einer ein-
 
 maligen Wirkungsprüfung unterzogen. Die Gruppe für Wissenschaft und Forschung
-entscheidet in Absprache mit dem Schweizerischen Nationalfonds über die Modalitäten und erteilt die entsprechenden Aufträge.9
-Art. 8a10
+entscheidet in Absprache mit dem Schweizerischen Nationalfonds über die Modalitäten und erteilt die entsprechenden Aufträge.14
 
-Richtlinien
-
-Das Eidgenössische Departement des Innern erarbeitet Richtlinien, worin das Verfahren zur Sichtung und Prüfung der Themen für Nationale Forschungsprogramme
-sowie deren Kontrolle näher geregelt sind. Diese Richtlinien werden vom Bundesrat
-genehmigt.
-
-6
-7
-8
-9
 10
+11
+12
+13
+14
 
 4
 
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
 Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
 
 Forschungsverordnung
 
+Art. 8a15
+
 420.11
 
-2. Abschnittbis:11 Nationale Forschungsschwerpunkte
+Richtlinien
+
+Das EDI erarbeitet Richtlinien, worin das Verfahren zur Sichtung und Prüfung der
+Themen für Nationale Forschungsprogramme sowie deren Kontrolle näher geregelt
+sind. Diese Richtlinien16 werden vom Bundesrat genehmigt.
+
+2. Abschnittbis:17 Nationale Forschungsschwerpunkte
 (Art. 6 Abs. 2 und 8 Bst. h FG)
 
 Art. 8b
@@ -299,23 +334,26 @@ höchster Qualität;
 
 b.
 
-die nachhaltige Erneuerung und Optimierung der schweizerischen Forschungsstrukturen durch Förderung der Arbeitsteilung und Koordination
-unter den Forschungsinstitutionen sowie deren internationale Vernetzung;
+die nachhaltige Erneuerung und Optimierung der schweizerischen Forschungsstrukturen durch Förderung der Arbeitsteilung und Koordination unter den Forschungsinstitutionen sowie deren internationale Vernetzung;
 
 c.
 
 die verbesserte Abstimmung von Fördermassnahmen hinsichtlich der Grundlagenforschung, des Wissens- und Technologietransfers sowie der Ausbildung des wissenschaftlichen Nachwuchses durch eine entsprechend orientierte und kohärente Förderungsstrategie.
 
-2
-
 Ein Nationaler Forschungsschwerpunkt ist ein institutionell abgestütztes Forschungsvorhaben von gesamtschweizerischer Bedeutung. Er besteht aus einem Kompetenzzentrum (Leading House) und einem damit verbundenen Netz von Partnern
 und Partnerinstitutionen aus dem Hochschulbereich oder ausserhalb des Hochschulbereiches, ist einem klar bezeichneten und thematisch abgegrenzten Forschungsgebiet zugeordnet und verfügt über eine angemessene personelle und materielle
 Unterstützung durch die Institution, an welcher sein Kompetenzzentrum errichtet
 wird.
+2
 
 3 Ein Nationaler Forschungsschwerpunkt hat eine Laufdauer von maximal zwölf Jah-
 
 ren. Es gelten die folgenden Grundsätze:
+
+15
+16
+17
+
 a.
 
 Der Schweizerische Nationalfonds sichert, gestützt auf Artikel 8d Absatz 2,
@@ -324,14 +362,25 @@ erste Etappe von bis zu vier Jahren;
 
 b.
 
-Die Fortführung der Unterstützung erfolgt gestützt auf einen Antrag auf
-Weiterfinanzierung sowie das Ergebnis einer Zwischenevaluation.
+Die Fortführung der Unterstützung erfolgt gestützt auf einen Antrag auf Weiterfinanzierung sowie das Ergebnis einer Zwischenevaluation.
+
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Die Richtlinien werden nicht in der AS publiziert; sie können beim Bundesamt für
+Bildung und Wissenschaft bezogen werden (AS 2004 4263).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+
+5
+
+420.11
+
+Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
 
 4 Ein Kompetenzzentrum (Leading House) nach Absatz 2 ist die organisatorische
+
 und wissenschaftliche Leitstelle des jeweiligen Nationalen Forschungsschwerpunktes. Einem Kompetenzzentrum obliegen namentlich:
-
-11
-
 a.
 
 die übergeordnete Koordination aller am Nationalen Forschungsschwerpunkt
@@ -344,15 +393,6 @@ die wissenschaftliche Leitung und Gesamtausrichtung des Nationalen Forschungssch
 c.
 
 die operative Steuerung und Kontrolle der Finanzmittel des Nationalen Forschungsschwerpunktes.
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-
-5
-
-420.11
-
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
 
 5 Ein Kompetenzzentrum (Leading House) nach den Absätzen 2 und 4 kann an fol-
 
@@ -364,7 +404,7 @@ an Organen der Hochschulforschung nach Artikel 5 Buchstabe b des Gesetzes;
 b.
 
 an vom Bund anerkannten Fachhochschulen nach dem Fachhochschulgesetz
-vom 6. Oktober 199512;
+vom 6. Oktober 199518;
 
 c.
 
@@ -384,10 +424,11 @@ Art. 8c
 
 Allgemeine Zuständigkeiten im Auswahl- und Entscheidverfahren
 
-1 Der Schweizerische Nationalfonds führt im Auftrag des Eidgenössischen Departe-
+1 Der Schweizerische Nationalfonds führt im Auftrag des EDI die Ausschreibung des
 
-mentes des Innern die Ausschreibung des Programmes der Nationalen Forschungsschwerpunkte durch. Im Rahmen eines zweistufigen Auswahl- und Entscheidverfahrens (Skizzen und Anträge) ist er für die wissenschaftliche Beurteilung der Vorhaben
-verantwortlich. Dabei:
+Programmes der Nationalen Forschungsschwerpunkte durch. Im Rahmen eines
+zweistufigen Auswahl- und Entscheidverfahrens (Skizzen und Anträge) ist er für die
+wissenschaftliche Beurteilung der Vorhaben verantwortlich. Dabei:
 a.
 
 beurteilt und prüft er unter Beizug ausländischer Experten oder Expertinnen
@@ -400,11 +441,21 @@ Nationale Forschungsschwerpunkte zur Durchführung.
 
 2 Die Gruppe für Wissenschaft und Forschung ist für die forschungs- und hoch-
 
-schulpolitische Beurteilung und die Antragstellung zuhanden des Eidgenössischen
-Departements des Innern zuständig. Im Rahmen des Auswahl- und Entscheidverfahrens:
+schulpolitische Beurteilung und die Antragstellung zuhanden des EDI zuständig. Im
+Rahmen des Auswahl- und Entscheidverfahrens:
 a.
 
+18
+
+6
+
 leitet sie die erforderlichen Abklärungen und Verhandlungen mit den involvierten Hochschulen und Forschungsinstitutionen;
+
+SR 414.71
+
+Forschungsverordnung
+
+420.11
 
 b.
 
@@ -412,25 +463,14 @@ holt sie im Hinblick auf die Antragstellung nach Buchstabe c die Stellungnahme d
 
 c.
 
-stellt sie dem Eidgenössischen Departement des Innern einen begründeten
-Antrag zur Errichtung von Nationalen Forschungsschwerpunkten.
+stellt sie dem EDI einen begründeten Antrag zur Errichtung von Nationalen
+Forschungsschwerpunkten.
 
-3 Das Eidgenössische Departement des Innern entscheidet über die zu errichtenden
+3 Das EDI entscheidet über die zu errichtenden Nationalen Forschungsschwerpunkte
 
-Nationalen Forschungsschwerpunkte und bestimmt für jeden den Finanzrahmen. Es
-kann Auflagen zur Umsetzung festlegen. Bei Nationalen Forschungsschwerpunkten
-mit massgeblicher Beteiligung von Fachhochschulen entscheidet es im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement.
-12
-
-6
-
-SR 414.71
-
-Forschungsverordnung
-
+und bestimmt für jeden den Finanzrahmen. Es kann Auflagen zur Umsetzung festlegen. Bei Nationalen Forschungsschwerpunkten mit massgeblicher Beteiligung von
+Fachhochschulen entscheidet es im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement (EVD).
 Art. 8d
-
-420.11
 
 Eröffnung der Entscheide
 
@@ -438,23 +478,23 @@ Eröffnung der Entscheide
 
 lern von Nationalen Forschungsschwerpunkten, die er nach Prüfung der Anträge
 nicht zur Durchführung empfiehlt, seinen Entscheid mittels Verfügungen nach Artikel 13 Absätze 1 und 2 des Gesetzes.
-2 Das Eidgenössische Departement des Innern eröffnet den Antragstellerinnen und
-Antragstellern von Nationalen Forschungsschwerpunkten, die vom Schweizerischen
-Nationalfonds zur Durchführung empfohlen wurden, seinen Entscheid nach Artikel 8c Absatz 3.
+2 Das EDI eröffnet den Antragstellerinnen und Antragstellern von Nationalen For-
 
+schungsschwerpunkten, die vom Schweizerischen Nationalfonds zur Durchführung
+empfohlen wurden, seinen Entscheid nach Artikel 8c Absatz 3.
 Art. 8e
 
 Durchführung der Nationalen Forschungsschwerpunkte
 
-1 Der Schweizerische Nationalfonds finanziert, begleitet und überwacht die vom Eid-
+1 Der Schweizerische Nationalfonds finanziert, begleitet und überwacht die vom EDI
 
-genössischen Departement des Innern zur Errichtung bestimmten Nationalen Forschungsschwerpunkte.
+zur Errichtung bestimmten Nationalen Forschungsschwerpunkte.
+
 2 Er berücksichtigt bei der Regelung der Rechte und Pflichten der am Nationalen
 
-Forschungsschwerpunkt beteiligten Stellen den vom Eidgenössischen Departement
-des Innern gesetzten Finanzrahmen und die für die Umsetzung gemachten Auflagen.
-Er beachtet den Grundsatz, dass die im Rahmen von Nationalen Forschungsschwerpunkten erarbeiteten Forschungsresultate nach den Artikeln 7 Absatz 1 und 28
-Absatz 1 des Gesetzes öffentlich sind.
+Forschungsschwerpunkt beteiligten Stellen den vom EDI gesetzten Finanzrahmen
+und die für die Umsetzung gemachten Auflagen. Er beachtet den Grundsatz, dass die
+im Rahmen von Nationalen Forschungsschwerpunkten erarbeiteten Forschungsresultate nach den Artikeln 7 Absatz 1 und 28 Absatz 1 des Gesetzes öffentlich sind.
 3
 
 Er konsultiert die Gruppe für Wissenschaft und Forschung für die vorgesehene
@@ -469,28 +509,29 @@ laufenden Nationalen Forschungsschwerpunkte und erstattet darüber der Gruppe f�
 Wissenschaft und Forschung Bericht. Im Hinblick auf die Entscheide über die Weiterführung der Bundesunterstützung nach Artikel 8b Absatz 3 Buchstabe b führt er
 Zwischenevaluationen durch.
 2 Jeder auslaufende Nationale Forschungsschwerpunkt wird im Auftrag der Gruppe
-für Wissenschaft und Forschung einer umfassenden, unter der Leitfrage der Zielerreichung stehenden Wirkungsprüfung unterzogen. Die Gruppe für Wissenschaft
-und Forschung entscheidet über die Modalitäten und erteilt die entsprechenden Aufträge.
 
-Art. 8g
-
-Abbruch von Nationalen Forschungsschwerpunkten
-
-1 Das Eidgenössische Departement des Innern entscheidet auf Antrag des Schweize-
-
-rischen Nationalfonds vor Ablauf der vierjährigen Finanzierungsperiode über den
-Abbruch von Nationalen Forschungsschwerpunkten. Das Entscheidverfahren richtet
-sich nach den Bestimmungen von Artikel 8c Absätze 2 und 3.
-2 Sofern die Umstände es erfordern, kann ein Abbruchentscheid auch während der
-vierjährigen Finanzierungsperiode getroffen werden.
+für Wissenschaft und Forschung einer umfassenden, unter der Leitfrage der Zielerreichung stehenden Wirkungsprüfung unterzogen. Die Gruppe für Wissenschaft und
+Forschung entscheidet über die Modalitäten und erteilt die entsprechenden Aufträge.
 
 7
 
 420.11
 
+Art. 8g
+
 Förderung im allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
+Abbruch von Nationalen Forschungsschwerpunkten
+
+1 Das EDI entscheidet auf Antrag des Schweizerischen Nationalfonds vor Ablauf der
+
+vierjährigen Finanzierungsperiode über den Abbruch von Nationalen Forschungsschwerpunkten. Das Entscheidverfahren richtet sich nach den Bestimmungen von
+Artikel 8c Absätze 2 und 3.
+
+2 Sofern die Umstände es erfordern, kann ein Abbruchentscheid auch während der
+
+vierjährigen Finanzierungsperiode getroffen werden.
 3 Der Schweizerische Nationalfonds gewährt im Falle eines Abbruches von Natio-
 
 nalen Forschungsschwerpunkten eine Auslauffinanzierung von maximal zwölf
@@ -499,13 +540,13 @@ Art. 8h
 
 Richtlinien
 
-Das Eidgenössische Departement des Innern erarbeitet Richtlinien, worin Ausschreibung, Auswahl, Durchführung von Nationalen Forschungsschwerpunkten sowie
-deren Kontrolle näher geregelt sind. Diese Richtlinien werden vom Bundesrat
-genehmigt.
+Das EDI erarbeitet Richtlinien, worin Ausschreibung, Auswahl, Durchführung von
+Nationalen Forschungsschwerpunkten sowie deren Kontrolle näher geregelt sind.
+Diese Richtlinien19 werden vom Bundesrat genehmigt.
 
 3. Abschnitt:
 Direkte Beiträge und andere Massnahmen der Bundesverwaltung
-(Art. 6 Abs. 3, 15 und 16 FG) 13
+(Art. 6 Abs. 3 und 4 sowie Art. 15 und 16 FG) 20
 
 Art. 9
 
@@ -513,7 +554,8 @@ Errichtung und Übernahme von Forschungsstätten
 
 1 Gesuche zur Errichtung oder Übernahme von Forschungsstätten sind dem für die
 
-entsprechenden Aufgaben zuständigen Departement, in Zweifelsfällen dem Eidgenössischen Departement des Innern einzureichen.
+entsprechenden Aufgaben zuständigen Departement, in Zweifelsfällen dem EDI
+einzureichen.
 2 Jedes Gesuch ist zu begründen; vor allem muss dargelegt werden:
 
 a.
@@ -531,21 +573,33 @@ welche Leistungen vom Bund erwartet werden.
 
 3 Die Konsultationen nach dem Gesetz werden vom zuständigen Departement durch-
 
-geführt. Dieses stellt nach Anhören des Eidgenössischen Departements des Innern
-dem Bundesrat Antrag, wobei insbesondere darzulegen ist, welche personelle und finanzielle Belastungen die Errichtung oder Übernahme der Forschungsstätte mit sich
-bringen würde.
+geführt. Dieses stellt nach Anhören des EDI dem Bundesrat Antrag, wobei
+insbesondere darzulegen ist, welche personelle und finanzielle Belastungen die
+Errichtung oder Übernahme der Forschungsstätte mit sich bringen würde.
+
+19
+20
+
+8
+
+Die Richtlinien werden nicht in der AS publiziert; sie können beim Bundesamt für
+Bildung und Wissenschaft bezogen werden (AS 2004 4263).
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
+
+Forschungsverordnung
+
 Art. 10
+
+420.11
 
 Beiträge und andere Massnahmen
 
 1 Gesuche um Beiträge oder andere Massnahmen sind dem für die entsprechenden
 
-Aufgaben zuständigen Departement, in Zweifelsfällen dem Eidgenössischen Departement des Innern einzureichen.
+Aufgaben zuständigen Departement, in Zweifelsfällen dem EDI einzureichen.
+
 2 Jedes Gesuch ist zu begründen. Es enthält in der Regel:
-
-13
-
-8
 
 a.
 
@@ -553,17 +607,9 @@ Angaben über Aufgaben und Organisation des Gesuchsstellers;
 
 b.
 
-eine Darstellung der gegenwärtigen und geplanten Tätigkeiten und der
-Gründe, warum dafür ein Bundesbeitrag geleistet werden soll;
-
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-
-Forschungsverordnung
+eine Darstellung der gegenwärtigen und geplanten Tätigkeiten und der Gründe, warum dafür ein Bundesbeitrag geleistet werden soll;
 
 c.
-
-420.11
 
 eine Übersicht über die zur Erfüllung der Aufgaben benötigten Aufwendungen, die finanzielle Situation und die vom Bund erwarteten Leistungen.
 
@@ -574,45 +620,52 @@ Hilfsdienste und der Forschungsstätten müssen in einem angemessenen Verhältni
 stehen sowohl zu den Eigenleistungen als auch zur Kostenbeteiligung anderer interessierter Gemeinwesen, Institutionen oder Unternehmen.
 
 4 Das zuständige Departement entscheidet, gestützt auf Artikel 16 Absatz 7 des
+
 Gesetzes, über die administrative Zusammenfassung sowie über die zweckmässige
 Organisation von Forschungsstätten nach Artikel 16 Absatz 1 des Gesetzes. Es regelt
-die Umsetzung und das Verfahren nach Artikel 16 Absatz 2 des Gesetzes selbstständig und erarbeitet dazu Richtlinien, die vom Bundesrat genehmigt werden.14
+die Umsetzung und das Verfahren nach Artikel 16 Absatz 2 des Gesetzes selbstständig und erarbeitet dazu Richtlinien, die vom Bundesrat genehmigt werden.21
 5 Das zuständige Departement entscheidet, gestützt auf Artikel 16 Absatz 7 des
-Gesetzes, über Beitragszusprachen an Forschungsinstitutionen und wissenschaftliche
-Hilfsdienste. Für Beiträge ab 2 Millionen Franken muss vorgängig die Zustimmung
-des Eidgenössischen Finanzdepartementes eingeholt werden. Kommt in diesen Fällen keine Einigung zustande, entscheidet der Bundesrat auf Antrag des zuständigen
-Departementes.15
-6 Das Eidgenössische Departement des Innern kann Institutionen, die den Dialog
-zwischen Wissenschaft und Gesellschaft fördern, im Rahmen der bewilligten Kredite
-Beiträge gewähren. Dabei sind folgende Grundsätze zu beachten:
 
+Gesetzes, über Beitragszusprachen an Forschungsinstitutionen und wissenschaftliche
+Hilfsdienste.22
+
+6 Das EDI kann Institutionen, die den Dialog zwischen Wissenschaft und Gesell-
+
+schaft fördern, im Rahmen der bewilligten Kredite Beiträge gewähren. Dabei sind
+folgende Grundsätze zu beachten:
 a.
 
 Die Unterstützung erfolgt in Form von festen Beiträgen. Diese können einmalig oder wiederkehrend sein;
 
 b.
 
-Das Eidgenössische Departement des Innern schliesst mit den Begünstigten
-eine Leistungsvereinbarung ab.16
+Das EDI schliesst mit den Begünstigten eine Leistungsvereinbarung ab.23
 
-Art. 10a17 Gemeinsame Absichtserklärungen auf dem Gebiete von COST
-Das Eidgenössische Departement des Innern ist befugt, den Abschluss von gemeinsamen Absichtserklärungen im Rahmen der Europäischen Zusammenarbeit auf dem
-Gebiet der wissenschaftlichen und technischen Forschung (COST) zu beschliessen.
-Es kann diese Kompetenz der Gruppe für Wissenschaft und Forschung oder dem
-Bundesamt übertragen.
+7 Das EDI und das EVD können wissenschaftlichen Institutionen, namentlich den
+kantonalen Universitäten und den Fachhochschulen, im Rahmen der bewilligten
+Kredite Beiträge gewähren für ihre Bemühungen um die Valorisierung des Wissens
+und um den Technologie- und Wissenstransfer; sie können diese Bemühungen mit
+weiteren Massnahmen unterstützen. Dabei sind folgende Grundsätze zu beachten:
 
-14
-15
-16
-17
+21
+22
+23
+
+a.
+
+Wo Beiträge gewährt werden, erfolgt dies in Form von festen Beiträgen.
+Diese können einmalig oder wiederkehrend sein.
+
+b.
+
+Die Beiträge werden an Institutionen entrichtet, welche im Rahmen entsprechender Programme regional oder national vernetzt arbeiten.
 
 Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1861). Fassung gemäss Ziff. I
+der V vom 15. Sept. 2004, in Kraft seit 1. März 2004 (AS 2004 4263).
 Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 10. Juni 1996 (AS 1996 1807).
 
 9
 
@@ -621,11 +674,39 @@ Eingefügt durch Ziff. I der V vom 10. Juni 1996 (AS 1996 1807).
 Förderung im allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
-Art. 10b18 Vertretung im Ausschuss der COST
-Das Bundesamt für Bildung und Wissenschaft und das Integrationsbüro EDA/EVD
-im Namen des Staatssekretariat für Wirtschaft (seco)19 vertreten die Schweiz im
-Ausschuss Hoher Beamter der COST.
-Art. 10c20
+c.
+
+Die Höhe der Beiträge muss in einem angemessenen Verhältnis zu den
+Eigenleistungen der begünstigten Institutionen zu Gunsten der Valorisierung
+des Wissens sowie des Technologie- und Wissenstransfers stehen.
+
+d.
+
+Das zuständige Departement schliesst mit der begünstigten Institution eine
+Leistungsvereinbarung ab. Das EDI kann diese Kompetenz an die Gruppe für
+Wissenschaft und Forschung delegieren, das EVD an das Bundesamt für Berufsbildung und Technologie (Art. 31a FG).
+
+e.
+
+Die Bundesstellen koordinieren ihre Fördermassnahmen; sie stellen namentlich sicher, dass die Leistungsvereinbarungen hinsichtlich Höhe der Beiträge,
+Aufgabenzuweisung und Kontrollverfahren ausreichend aufeinander
+abgestimmt sind. Im Rahmen der Gesuchsprüfung können sie zu diesem
+Zweck gemeinsam beauftragte Fachleute beiziehen.24
+
+Art. 10a25
+
+Gemeinsame Absichtserklärungen auf dem Gebiete von COST
+
+Das EDI ist befugt, den Abschluss von gemeinsamen Absichtserklärungen im Rahmen der Europäischen Zusammenarbeit auf dem Gebiet der wissenschaftlichen und
+technischen Forschung (COST) zu beschliessen. Es kann diese Kompetenz der
+Gruppe für Wissenschaft und Forschung oder dem Bundesamt übertragen.
+Art. 10b26
+
+Vertretung im Ausschuss der COST
+
+Das BBW und das Integrationsbüro EDA/EVD im Namen des Staatssekretariat für
+Wirtschaft (seco)27 vertreten die Schweiz im Ausschuss Hoher Beamter der COST.
+Art. 10c28
 
 Vollzugsübereinkommen für die Zusammenarbeitsprogramme
 im Rahmen der Internationalen Energie-Agentur (IEA) und
@@ -633,7 +714,75 @@ der Nuklearenergie-Agentur (NEA)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation ist befugt, den Abschluss von Vollzugsübereinkommen sowie die Beteiligung an
 deren zugeordneten neuen Projekten zur Zusammenarbeit in der Energieforschung
-im Rahmen der Internationalen Energie-Agentur (IEA) und der NuklearenergieAgentur (NEA) der OECD zu beschliessen. Es kann diese Kompetenz dem Bundesamt für Energie übertragen.
+im Rahmen der Internationalen Energie-Agentur (IEA) und der NuklearenergieAgentur (NEA) der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (OECD) zu beschliessen. Es kann diese Kompetenz dem Bundesamt für Energie übertragen.
+
+24
+25
+26
+27
+28
+
+10
+
+Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
+Eingefügt durch Ziff. I der V vom 10. Juni 1996 (AS 1996 1807).
+Eingefügt durch Ziff. I der V vom 10. Juni 1996 (AS 1996 1807).
+Ausdruck gemäss Art. 21 Ziff. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
+(AS 2000 187).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+
+Forschungsverordnung
+
+Art. 10d29
+
+420.11
+
+Vollzugsübereinkommen im Rahmen der Europäischen
+Atomgemeinschaft (EURATOM)
+
+1 Das EDI ist befugt, die Erneuerung von Vollzugsübereinkommen im Rahmen des
+Abkommens vom 14. September 197830 über die Zusammenarbeit zwischen der
+Schweizerischen Eidgenossenschaft und der Europäischen Atomgemeinschaft auf
+dem Gebiet der kontrollierten Kernfusion und der Plasmaphysik zu beschliessen.
+2 Für Verlängerungen im Rahmen geltender Vollzugsübereinkommen ist das BBW
+
+zuständig.
+
+3 Das EDI und das BBW konsultieren in jedem Fall das Integrationsbüro EDA/EVD,
+
+das Bundesamt für Energie und die Eidgenössische Finanzverwaltung (EFD).
+Art. 10e31
+
+Erneuerung von Schweizer Delegationen im Rahmen internationaler
+Kooperationen
+
+1 Das BBW ist befugt, im Rahmen der jeweiligen Abkommen auf dem Gebiet der
+
+internationalen Forschungskooperation die Wiederwahl oder Erneuerung der
+Schweizer Delegationen in den Ausschüssen von internationalen Organisationen,
+Programmen und Zusammenarbeitsprojekten zu beschliessen, namentlich der Delegationen:
+a.
+
+beim Europäischen Laboratorium für Teilchenphysik (CERN);
+
+b.
+
+bei der Europäischen Südsternwarte (ESO);
+
+c.
+
+beim Europäischen Laboratorium für Molekularbiologie (EMBL);
+
+d.
+
+bei der Europäischen Atomgemeinschaft (EURATOM).
+
+2 Bei Vorhaben in der Zuständigkeit der Kommission der Europäischen Gemein-
+
+schaften konsultiert es das Integrationsbüro EDA/EVD und bei an EURATOM
+gebundenen Vorhaben das Bundesamt für Energie.
 
 4. Abschnitt: Forschungspolitische Planung
 (Art. 20–27 FG)
@@ -642,27 +791,39 @@ Art. 11
 
 Ziele für eine schweizerische Forschungspolitik
 
-1 Das Eidgenössische Departement des Innern setzt dem Schweizerischen Wissen-
+1 Das EDI setzt dem Schweizerischen Wissenschafts- und Technologierat eine Frist,
 
-schafts- und Technologierat eine Frist, in der er seine Vorschläge zu den Zielen für
-eine schweizerische Forschungspolitik einzureichen hat.21
+in der er seine Vorschläge zu den Zielen für eine schweizerische Forschungspolitik
+einzureichen hat.32
 2 Es führt die Konsultation nach Artikel 22 Absatz 2 des Gesetzes durch.
 
+29
+30
+31
+32
+
+Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
+SR 0.424.11
+Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
+(AS 2004 4263).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+
+11
+
+420.11
+
 Art. 12
+
+Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
 
 Mehrjahresprogramme
 
 1 Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die
 
 beabsichtigten Tätigkeiten in der nächsten Legislaturperiode, vor allem darüber:
-
-18
-19
-20
-21
-
-10
-
 a.
 
 welche Schwerpunkte und Prioritäten sie setzen und inwieweit diese mit den
@@ -675,30 +836,19 @@ wie sie ihre Mittel im Vergleich zur bisherigen Tätigkeit aufzuteilen beabsicht
 c.
 
 wie sie ihre Tätigkeiten nach den Artikeln 17 und 18 des Gesetzes koordinieren;
-Eingefügt durch Ziff. I der V vom 10. Juni 1996 (AS 1996 1807).
-Ausdruck gemäss Art. 21 Ziff. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
-(AS 2000 187).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-
-Forschungsverordnung
 
 d.
 
-420.11
-
 welche personellen und finanziellen Auswirkungen zu erwarten sind.
 
-2 Das
+2 Das BBW setzt den Institutionen der Forschungsförderung eine Frist, in der sie ihre
 
-Bundesamt für Bildung und Wissenschaft setzt den Institutionen der Forschungsförderung eine Frist, in der sie ihre Mehrjahresprogramme einzureichen
-haben. 22
+Mehrjahresprogramme einzureichen haben. 33
 
 3 Die Eidgenössischen Technischen Hochschulen und ihre Annexanstalten koordi-
 
-nieren ihre Mehrjahresprogramme mit der Planung nach dem Universitätsförderungsgesetz vom 8. Oktober 199923.24
+nieren ihre Mehrjahresprogramme mit der Planung nach dem Universitätsförderungsgesetz vom 8. Oktober 199934.35
+
 Art. 13
 
 Überprüfung der Mehrjahresprogramme
@@ -706,9 +856,11 @@ Art. 13
 1 Bei der Erstellung der Jahresplanung nach Artikel 27 des Gesetzes überprüft jedes
 
 Forschungsorgan sein Mehrjahresprogramm auf dessen Gültigkeit.
-2 Es teilt dem Eidgenössischen Departement des Innern allenfalls mit, aus welchen
 
-Gründen Änderungen erforderlich sind.
+2 Es teilt dem EDI allenfalls mit, aus welchen Gründen Änderungen erforderlich
+
+sind.
+
 Art. 14
 
 Verteilungsplan der Institutionen der Forschungsförderung
@@ -717,48 +869,34 @@ Der Verteilungsplan zeigt, wie die Mittel im kommenden Jahr verwendet werden
 sollen. Die Darstellung erfolgt in Franken und Anteilen am Gesamtaufwand; zum
 Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die geplante Verteilung ist zu begründen.
 
-5. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
-(Art. 28a, 31 und 31a FG)25
+33
+34
+35
 
-Art. 15
-
-Berichterstattung26
-
-1 Die Institutionen der Forschungsförderung und die Schweizerische Universitäts-
-
-konferenz berichten dem Eidgenössischen Departement des Innern summarisch
-zuhanden des Geschäftsberichts über ihre Tätigkeit.27
-2 Über die in den vier vorangegangenen Jahren mit Bundesmitteln finanzierten Tä-
-
-tigkeiten berichten die Institutionen der Forschungsförderung in den Mehrjahresprogrammen.
-
-22
-23
-24
-25
-26
-27
+12
 
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
 SR 414.20
 Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
 
-11
+Forschungsverordnung
 
 420.11
 
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
+5. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
+(Art. 28a, 31 und 31a FG)36
 
-Art. 15a28
+Art. 15
+
+Berichterstattung37
+
+1 Die Institutionen der Forschungsförderung und die Schweizerische Universitätskonferenz berichten dem EDI summarisch zuhanden des Geschäftsberichts über ihre
+Tätigkeit.38
+2 Über die in den vier vorangegangenen Jahren mit Bundesmitteln finanzierten Tätigkeiten berichten die Institutionen der Forschungsförderung in den Mehrjahresprogrammen.
+
+Art. 15a39
 
 Geistiges Eigentum
 
@@ -766,6 +904,13 @@ Geistiges Eigentum
 
 rung der Verwertung von Forschungsergebnissen, so umfassen diese Bedingungen
 insbesondere folgende Punkte:
+
+36
+37
+38
+39
+40
+
 a.
 
 Immaterialgüterrechte an Forschungsresultaten, welche der oder die Forschende in Ausübung seiner oder ihrer mit Bundesmitteln finanzierten Tätigkeit erzeugt, gehören der arbeitgebenden Institution;
@@ -778,25 +923,41 @@ Forschungsresultate erzeugt, hat die arbeitgebende Institution zu informieren;
 
 c.
 
-Der oder die Forschende und seine oder ihre arbeitgebende Institution verpflichten sich, die Verwertung von Immaterialgüterrechten an Forschungsresultaten nicht durch vorzeitige Veröffentlichungen oder in anderer Weise zu
-beeinträchtigen;
+Der oder die Forschende und seine oder ihre arbeitgebende Institution verpflichten sich, die Verwertung von Immaterialgüterrechten an Forschungsresultaten nicht durch vorzeitige Veröffentlichungen oder in anderer Weise
+zu beeinträchtigen;
 
 d.
 
 Verwertet die arbeitgebende Institution Immaterialgüterrechte an Forschungsresultaten, so leistet sie dem oder der Forschenden eine angemessene
-Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des Obligationenrechts29;
+Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des Obligationenrechts40;
 
 e.
 
 Verwertet die arbeitgebende Institution die Immaterialgüterrechte an den
-Forschungsresultaten nicht innerhalb von sechs Monaten nach erfolgter
-Information durch den oder die Forschende, kann der oder die Forschende
-die Rückübertragung der Immaterialgüterrechte verlangen;
+Forschungsresultaten nicht innerhalb von sechs Monaten nach erfolgter Information durch den oder die Forschende, kann der oder die Forschende die
+Rückübertragung der Immaterialgüterrechte verlangen;
+
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+SR 220
+
+13
+
+420.11
 
 f.
 
-Werden in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate
-erzeugt, so ist die vom Bund unterstützte Institution mindestens im Verhältnis der Bundesmittel zu den Gesamtkosten des betreffenden Forschungsprojektes an den Immaterialgüterrechten beteiligt. Die Bestimmungen der Buchstaben b - e kommen sinngemäss zur Anwendung.
+Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
+
+Werden in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate erzeugt, so ist die vom Bund unterstützte Institution mindestens im Verhältnis
+der Bundesmittel zu den Gesamtkosten des betreffenden Forschungsprojektes an den Immaterialgüterrechten beteiligt. Die Bestimmungen der Buchstaben b–e kommen sinngemäss zur Anwendung.
 
 2 Kommt eine arbeitgebende Institution ihrer an die Gewährung von Bundesmitteln
 
@@ -806,11 +967,4 @@ geknüpften Verpflichtungen nicht nach, kann der Bund die ausgerichteten Subvent
 Art. 16
 Diese Verordnung tritt am 1. Juli 1985 in Kraft.
 
-28
-29
-
-12
-
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-SR 220
+14
