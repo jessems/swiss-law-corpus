@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG)"
 short: "IHG"
 lang: "de"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20030301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20030301-de-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20040801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20040801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 901.1
 
 (IHG)
-vom 21. März 1997 (Stand am 4. Februar 2003)
+vom 21. März 1997 (Stand am 20. Juli 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 31bis Absatz 3 Buchstabe c der
@@ -89,9 +89,9 @@ b.
 
 das Ziel verfolgen, einen Teil ihrer Aufgaben gemeinsam zu lösen.
 
-2 Kantone und
+2 Kantone
 
-Gemeinden können die Zusammensetzung der Regionen, die im
+und Gemeinden können die Zusammensetzung der Regionen, die im
 Anhang aufgeführt sind, ändern.
 
 2. Abschnitt: Investitionshilfe
@@ -174,9 +174,7 @@ Festlegung und Zusicherung der Investitionshilfedarlehen
 
 wicklungsträger fest und sichern sie den Gesuchstellern zu. Dabei berücksichtigen
 sie die Leistungen aufgrund anderer Erlasse.
-2 Das Eidgenössische Volkswirtschaftsdepartement legt alle vier Jahre fest, inner-
-
-halb welcher Limiten die Kantone Investitionshilfedarlehen zusichern können. Es
+2 Das Eidgenössische Volkswirtschaftsdepartement legt alle vier Jahre fest, innerhalb welcher Limiten die Kantone Investitionshilfedarlehen zusichern können. Es
 kann die Zusicherungslimite eines Kantons kürzen oder die Zusicherung aussetzen,
 wenn dieser den gesetzlichen Bestimmungen zuwiderhandelt.
 3 Der Bundesrat legt das Verfahren und die Kriterien fest, nach denen die kantonalen
@@ -186,19 +184,20 @@ Art. 9
 
 Zinssatz
 
-Die Investitionshilfedarlehen werden unter Berücksichtigung der finanziellen Möglichkeiten des Darlehensnehmers oder der Darlehensnehmerin und der entwicklungspolitischen Bedeutung des Einzelvorhabens oder des Infrastrukturprogrammes
-zu tieferen als den marktüblichen Zinsen oder zinslos gewährt.
+Die Investitionshilfedarlehen werden unter Berücksichtigung der finanziellen Möglichkeiten des Darlehensnehmers oder der Darlehensnehmerin und der entwicklungspolitischen Bedeutung des Einzelvorhabens oder des Infrastrukturprogrammes zu
+tieferen als den marktüblichen Zinsen oder zinslos gewährt.
 Art. 10
 
 Rückzahlungsfrist
 
 1 Die gewährten Investitionshilfedarlehen müssen spätestens nach 30 Jahren zurück-
 
-bezahlt sein. Der Kanton kann den Beginn der Rückzahlung um höchstens fünf Jahre hinausschieben.
+bezahlt sein. Der Kanton kann den Beginn der Rückzahlung um höchstens fünf Jahre
+hinausschieben.
 2 Bei der Festlegung der Rückzahlungsfrist ist in der Regel der Lebensdauer der
+
 unterstützten Anlagen oder den Abschreibungsbestimmungen des für öffentliche
 Körperschaften geltenden Rechnungsmodells Rechnung zu tragen.
-
 Art. 11
 
 Verhältnis zu anderen Gesetzen
@@ -222,7 +221,6 @@ reduzieren oder darauf verzichten, diese geltend zu machen.
 3
 
 901.1
-
 Art. 13
 
 Wirtschaftliche Entwicklung
@@ -243,7 +241,10 @@ hilfefonds.
 zu weiteren Einlagen in den Fonds für Investitionshilfe an die Berggebiete gespeist.
 Nach dessen Ablauf können entsprechend den Bedürfnissen und in Berücksichtigung der Finanzlage des Bundes weitere Einlagen in den Fonds für Investitionshilfe
 auf dem ordentlichen Budgetweg erfolgen.
-3 Rückzahlungen von Investitionshilfedarlehen, Zinseinnahmen und Haftungsleistungen der Kantone nach Artikel 12 Absatz 2 sowie Garantieleistungen Dritter werden dem Fonds gutgeschrieben.
+3 Rückzahlungen von Investitionshilfedarlehen, Zinseinnahmen und Haftungsleis-
+
+tungen der Kantone nach Artikel 12 Absatz 2 sowie Garantieleistungen Dritter
+werden dem Fonds gutgeschrieben.
 
 3. Abschnitt:
 Organisation und Tätigkeiten der Regionen und deren Finanzierung
@@ -264,6 +265,7 @@ dern dessen Realisierung.
 
 arbeitung des Entwicklungskonzepts.
 3 Das Entwicklungskonzept und die Richtplanung sind aufeinander abzustimmen.
+
 Entwicklungskonzept und Richtplanung können als Teile einer Gesamtplanung
 gemeinsam erarbeitet werden. Die Kantone regeln die Einzelheiten.
 4 Die regionalen Entwicklungsträger ergreifen Massnahmen, die es erlauben, die
@@ -363,7 +365,6 @@ Die Beiträge des Bundes werden nur gewährt, soweit die Kantone sich an der Fin
 5
 
 901.1
-
 Art. 21
 
 Wirtschaftliche Entwicklung
@@ -390,9 +391,9 @@ Kantone
 1 Der Vollzug dieses Gesetzes ist Sache der Kantone, soweit er nicht ausdrücklich
 
 dem Bund vorbehalten ist.
-2 Im Rahmen
+2 Im
 
-einer Evaluation erstatten die Kantone dem Bund alle vier Jahre
+Rahmen einer Evaluation erstatten die Kantone dem Bund alle vier Jahre
 Bericht über den Vollzug.
 Art. 23
 
@@ -403,9 +404,9 @@ Bundesaufsicht
 3 Er sorgt für die Abstimmung der Ziele der verschiedenen Sektoralpolitiken mit
 
 jenen der Regionalpolitik.
-4 Er sorgt für die Evaluation der Massnahmen nach diesem Gesetz und informiert
+4 Er sorgt für die Evaluation der Massnahmen nach diesem Gesetz und informiert die
 
-die eidgenössischen Räte darüber.
+eidgenössischen Räte darüber.
 
 5. Abschnitt: Rechtsschutz
 Art. 24
@@ -452,13 +453,15 @@ Anhang7
 Das Berggebiet nach Artikel 2 umfasst folgende Regionen:
 Zürcher Berggebiet
 Gemeinden: Bäretswil, Bauma, Bichelsee-Balterswil, Fischenthal, Fischingen, Goldingen,
-Hinwil, Hofstetten bei Elgg, Schlatt, Sternenberg, St. Gallenkappel, Turbenthal, Wald (ZH),
-Wila, Wildberg.
+Hinwil, Hofstetten (ZH), Schlatt, Sternenberg, St. Gallenkappel, Turbenthal, Wald (ZH), Wila,
+Wildberg.
 Oberes Emmental
 Gemeinden: Eggiwil, Landiswil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
 Jura-Bienne
-Gemeinden: Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE), Corgémont, Cortébert, Court, Crémines, Diesse, Eschert, Evilard/Leubringen, Grandval, La Heutte, La Neuveville, Lamboing, Loveresse, Malleray, Monible, Moutier, Nods, Orvin, Perrefitte,
-Péry, Plagne, Pontenet, Prêles, Rebévelier (BE), Reconvilier, Roches (BE), Romont (BE), Saicourt, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sornetan, Sorvilier, Souboz,
+Gemeinden: Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE), Corgémont, Cortébert, Court, Crémines, Diesse, Eschert, Evilard/Leubringen, Grandval, La Heutte,
+La Neuveville, Lamboing, Loveresse, Malleray, Monible, Moutier, Nods, Orvin, Perrefitte,
+Péry, Plagne, Pontenet, Prêles, Rebévelier (BE), Reconvilier, Roches (BE), Romont (BE),
+Saicourt, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sornetan, Sorvilier, Souboz,
 Tavannes, Vauffelin.
 Oberland-Ost
 Gemeinden: Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Gadmen, Grindelwald,
@@ -484,15 +487,16 @@ Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mir
 8
 
 Bereinigt gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 179), vom 9. Januar 2002
-(AS 2002 290), vom 29. Mai 2002 (AS 2002 2504) und vom 18. Dez. 2002, in Kraft seit
-1. März 2003 (AS 2003 267).
+(AS 2002 290), vom 29. Mai 2002 (AS 2002 2504), vom 18. Dez. 2002 (AS 2003 267)
+und Art. 1 der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004 (AS 2004 3439).
 
 Investitionshilfe für Berggebiete - BG
 
 901.1
 
 Schwarzwasser
-Gemeinden: Albligen, Englisberg, Guggisberg, Niedermuhlern, Oberbalm, Riggisberg, Rüeggisberg, Rüschegg, Rüti bei Riggisberg, Wahlern, Zimmerwald.
+Gemeinden: Albligen, Guggisberg, Niedermuhlern, Oberbalm, Riggisberg, Rüeggisberg,
+Rüschegg, Rüti bei Riggisberg, Wahlern, Wald.
 Trachselwald
 Gemeinden: Affoltern im Emmental, Auswil, Dürrenroth, Eriswil, Gondiswil, Hasle bei Burgdorf, Heimiswil, Huttwil, Lützelflüh, Oeschenbach, Rohrbachgraben, Rüegsau, Sumiswald,
 Trachselwald, Walterswil (BE), Wynigen, Wyssachen.
@@ -505,25 +509,25 @@ Gemeinden: Altdorf (UR), Andermatt, Attinghausen, Bauen, Bürglen (UR), Erstfeld
 Göschenen, Gurtnellen, Hospental, Isenthal, Realp, Schattdorf, Seedorf (UR), Seelisberg, Silenen, Sisikon, Spiringen, Unterschächen, Wassen.
 Einsiedeln
 Gemeinden: Alpthal, Einsiedeln, Innerthal, Oberiberg, Rothenthurm, Unteriberg, Vorderthal.
-Innerschwyz
-Gemeinden: Arth, Gersau, Greppen, Illgau, Ingenbohl, Küssnacht am Rigi, Lauerz, Morschach, Muotathal, Riemenstalden, Sattel, Schwyz, Steinen, Steinerberg, Vitznau, Weggis.
+Rigi-Mythen
+Gemeinden: Arth, Gersau, Greppen, Illgau, Ingenbohl, Küssnacht (SZ), Lauerz, Morschach,
+Muotathal, Riemenstalden, Sattel, Schwyz, Steinen, Steinerberg, Vitznau, Weggis.
 Sarneraatal
 Gemeinden: Alpnach, Giswil, Kerns, Lungern, Sachseln, Sarnen.
 Nidwalden
 Gemeinden: Beckenried, Buochs, Dallenwil, Emmetten, Engelberg, Ennetbürgen, Ennetmoos,
 Hergiswil (NW), Oberdorf (NW), Stans, Stansstad, Wolfenschiessen.
 Glarner Hinterland-Sernftal
-Gemeinden: Betschwanden, Braunwald, Diesbach (GL), Elm, Engi, Haslen, Hätzingen, Leuggelbach, Linthal, Luchsingen, Matt, Mitlödi, Nidfurn, Rüti (GL), Schwanden (GL), Schwändi,
-Sool.
+Gemeinden: Betschwanden, Braunwald, Elm, Engi, Haslen, Leuggelbach, Linthal, Luchsingen,
+Matt, Mitlödi, Nidfurn, Rüti (GL), Schwanden (GL), Schwändi, Sool.
 Sense
 Gemeinden: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot, Plaffeien, Plasselb, Rechthalten, Schmitten (FR), St. Antoni, St. Silvester, St. Ursen, Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
 Gruyère
-Gemeinden: Avry-devant-Pont, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Enney, Estavannens, Grandvillard, Gruyères,
-Gumefens, Haut-Intyamon, Hauteville, Jaun, La Roche, La Tour-de-Trême, Le Bry, Le Pâquier
-(FR), Marsens, Morlon, Pont-la-Ville, Riaz, Sâles, Sorens, Vaulruz, Villarbeney, Villars-sousMont, Villarvolard, Vuadens.
+Gemeinden: Bas-Intyamon, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères, Haut-Intyamon, Hauteville, Jaun, La Roche, La Tour-de-Trême, Le Pâquier (FR), Marsens, Morlon, Pont-en-Ogoz,
+Pont-la-Ville, Riaz, Sâles, Sorens, Vaulruz, Villarbeney, Villarvolard, Vuadens.
 Glâne-Veveyse
-Gemeinden: Attalens, Auboranges, Berlens, Besencens, Billens-Hennens, Bossonnens, Bouloz,
-Chapelle (Glâne), Châtel-St-Denis, Chavannes-les-Forts, Ecublens (FR), Esmonts, Estévenens,
+Gemeinden: Attalens, Auboranges, Billens-Hennens, Bossonnens, Chapelle (Glâne), ChâtelSt-Denis, Ecublens (FR), Esmonts, Granges (Veveyse), Grangettes, La Verrerie, Le Châtelard,
+Le Flon, Lussy (FR), Massonnens, Mézières (FR), Montet (Glâne), Remaufens, Romont, Rue,
 
 9
 
@@ -531,13 +535,10 @@ Chapelle (Glâne), Châtel-St-Denis, Chavannes-les-Forts, Ecublens (FR), Esmonts
 
 Wirtschaftliche Entwicklung
 
-Fiaugères, Granges (Veveyse), Grangettes, Grattavache, La Joux (FR), La Magne, La Neirigue,
-Le Châtelard, Le Crêt, Les Ecasseys, Lieffrens, Lussy (FR), Massonnens, Mézières (FR),
-Montet (Glâne), Pont (Veveyse), Porsel, Prez-vers-Siviriez, Progens, Remaufens, Romont,
-Rue, Semsales, Siviriez, Sommentier, St-Martin (FR), Ursy, Villaraboud, Villariaz, Villorsonnens, Vuarmarens, Vuisternens-devant-Romont.
+Saint-Martin (FR), Semsales, Siviriez, Ursy, Villorsonnens, Vuarmarens, Vuisternens-devantRomont.
 Haute-Sarine
-Gemeinden: Arconciel, Bonnefontaine, Ependes (FR), Essert (FR), Estavayer-le-Gibloux, Farvagny, Ferpicloz, Montévraz, Oberried (FR), Praroman, Rossens (FR), Rueyres-St-Laurent,
-Senèdes, Treyvaux, Villarlod, Villarsel-le-Gibloux, Vuisternens-en-Ogoz, Zénauva.
+Gemeinden: Arconciel, Ependes (FR), Farvagny, Ferpicloz, Le Glèbe, Le Mouret, Rossens
+(FR), Senèdes, Treyvaux, Vuisternens-en-Ogoz.
 Thal
 Gemeinden: Aedermannsdorf, Balsthal, Gänsbrunnen, Herbetswil, Holderbank (SO), Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr.
 Appenzell A. Rh.
@@ -555,21 +556,25 @@ Gemeinden: Amden, Bad Ragaz, Filzbach, Flums, Mels, Mollis, Mühlehorn, Obstalde
 Surselva
 Gemeinden: Andiast, Breil/Brigels, Castrisch, Cumbel, Degen, Disentis/Mustér, Duvin, Falera,
 Flims, Flond, Ilanz, Laax, Ladir, Lumbrein, Luven, Medel (Lucmagn), Morissen, Obersaxen,
-Pigniu, Pitasch, Riein, Rueun, Ruschein, Safien, Sagogn, Schlans, Schluein, Schnaus,
-Sevgein, Siat, St. Martin, Sumvitg, Suraua, Surcuolm, Tenna, Trin, Trun, Tujetsch, Valendas,
-Vals, Vella, Versam, Vignogn, Vrin, Waltensburg/Vuorz.
+Pigniu, Pitasch, Riein, Rueun, Ruschein, Safien, Sagogn, Schlans, Schluein, Schnaus, Sevgein,
+Siat, St. Martin, Sumvitg, Suraua, Surcuolm, Tenna, Trin, Trun, Tujetsch, Valendas, Vals,
+Vella, Versam, Vignogn, Vrin, Waltensburg/Vuorz.
 Moesano
 Gemeinden: Arvigo, Braggio, Buseno, Cama, Castaneda, Cauco, Grono, Leggia, Lostallo,
 Mesocco, Rossa, Roveredo (GR), Selma, Soazza, Sta. Maria in Calanca, S. Vittore, Verdabbio.
-Heinzenberg-Domleschg/Hinterrhein
-Gemeinden: Almens, Andeer, Ausserferrera, Avers, Casti-Wergenstein, Cazis, Clugin, Donath,
+regioViamala
+Gemeinden: Almens, Andeer, Ausserferrera, Avers, Casti-Wergenstein, Cazis, Clugin, Donat,
 Feldis/Veulden, Flerden, Fürstenau, Hinterrhein, Innerferrera, Lohn (GR), Masein, Mathon,
-Medels im Rheinwald, Mutten, Nufenen, Paspels, Patzen-Fardün, Pignia, Portein, Pratval,
-Präz, Rodels, Rongellen, Rothenbrunnen, Sarn, Scharans, Scheid, Sils im Domleschg, Splügen, Sufers, Tartar, Thusis, Trans, Tschappina, Tumegl/Tomils, Urmein, Zillis-Reischen.
+Medels im Rheinwald, Mutten, Nufenen, Paspels, Pignia, Portein, Pratval, Präz, Rodels,
+Rongellen, Rothenbrunnen, Sarn, Scharans, Scheid, Sils im Domleschg, Splügen, Sufers,
+Tartar, Thusis, Trans, Tschappina, Tumegl/Tomils, Urmein, Zillis-Reischen.
 Prättigau
 Gemeinden: Conters im Prättigau, Fanas, Fideris, Furna, Grüsch, Jenaz, Klosters-Serneus,
 Küblis, Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina,
 Valzeina.
+Schanfigg
+Gemeinden: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist,
+Praden, St. Peter, Tschiertschen.
 
 10
 
@@ -577,8 +582,6 @@ Investitionshilfe für Berggebiete - BG
 
 901.1
 
-Schanfigg
-Gemeinden: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist, Praden, St. Peter, Tschiertschen.
 Mittelbünden
 Gemeinden: Alvaneu, Alvaschein, Bergün/Bravuogn, Bivio, Brienz/Brinzauls, Churwalden,
 Cunter, Filisur, Lantsch/Lenz, Malix, Marmorera, Mon, Mulegns, Parpan, Riom-Parsonz,
@@ -600,8 +603,8 @@ Isorno, Lavertezzo, Linescio, Locarno, Lodano, Losone, Magadino, Maggia, Menzoni
 Piazzogna, Prato-Sornico, Ronco sopra Ascona, S. Abbondio, S. Nazzaro, Someo, Sonogno,
 Tegna, Tenero-Contra, Vergeletto, Verscio, Vira (Gambarogno), Vogorno.
 Tre Valli
-Gemeinden: Airolo, Anzonico, Aquila, Bedretto, Biasca, Bodio, Calonico, Calpiogna, Campello, Campo (Blenio), Castro, Cavagnago, Chiggiogna, Chironico, Claro, Corzoneso, Cresciano, Dalpe, Dongio, Faido, Ghirone, Giornico, Gnosca, Iragna, Largario, Leontica, Lodrino,
-Lottigna, Ludiano, Mairengo, Malvaglia, Marolta, Moleno, Olivone, Osco, Osogna, Personico,
+Gemeinden: Airolo, Anzonico, Aquila, Bedretto, Biasca, Bodio, Calonico, Calpiogna, Campello, Campo (Blenio), Castro, Cavagnago, Chiggiogna, Chironico, Claro, Corzoneso, Cresciano,
+Dalpe, Dongio, Faido, Ghirone, Giornico, Gnosca, Iragna, Largario, Leontica, Lodrino, Lottigna, Ludiano, Mairengo, Malvaglia, Marolta, Moleno, Olivone, Osco, Osogna, Personico,
 Pollegio, Ponto Valentino, Prato (Leventina), Preonzo, Prugiasco, Quinto, Rossura, Semione,
 Sobrio, Torre.
 Malcantone
@@ -617,6 +620,9 @@ Gemeinden: Château-d’Oex, Rossinière, Rougemont.
 Nord Vaudois
 Gemeinden: Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bofflens, Bonvillars, Bretonnières,
 Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Corcelles-près-Concise, Croy, Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier,
+Giez, Grandevent, Grandson, Gressy, Juriens, La Praz, L’Abergement, Les Clées, Lignerolle,
+Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens (VD),
+Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey, SteCroix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe,
 
 11
 
@@ -624,9 +630,6 @@ Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Co
 
 Wirtschaftliche Entwicklung
 
-Giez, Grandevent, Grandson, Gressy, Juriens, La Praz, L’Abergement, Les Clées, Lignerolle,
-Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens (VD),
-Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey, SteCroix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe,
 Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf, Yverdon-les-Bains, Yvonand.
 Vallée de Joux
 Gemeinden: L’Abbaye, Le Chenit, Le Lieu.
@@ -634,9 +637,9 @@ Goms
 Gemeinden: Ausserbinn, Bellwald, Binn, Blitzingen, Ernen, Fiesch, Fieschertal, Geschinen,
 Gluringen, Grafschaft, Grengiols, Lax, Martisberg, Mühlebach, Münster (VS), Niederwald,
 Obergesteln, Oberwald, Reckingen (VS), Steinhaus, Ulrichen.
-Brig/östlich Raron
-Gemeinden: Betten, Birgisch, Bister, Bitsch, Brig-Glis, Filet, Goppisberg, Greich, Mörel,
-Mund, Naters, Ried-Brig, Ried-Mörel, Simplon, Termen, Zwischbergen.
+Brig-Aletsch
+Gemeinden: Betten, Birgisch, Bister, Bitsch, Brig-Glis, Filet, Mörel, Mund, Naters, Ried-Brig,
+Riederalp, Simplon, Termen, Zwischbergen.
 Visp/westlich Raron
 Gemeinden: Ausserberg, Baltschieder, Blatten, Bürchen, Eggerberg, Eischoll, Eisten, Embd,
 Ferden, Grächen, Hohtenn, Kippel, Lalden, Niedergesteln, Randa, Raron, Saas Almagell, Saas
@@ -664,6 +667,8 @@ Val-d’Illiez, Vérossaz, Villeneuve, Vionnaz, Vouvry, Yvorne.
 Centre-Jura
 Gemeinden: Brot-Plamboz, Cormoret, Courtelary, La Brévine, La Chaux-de-Fonds, La Chauxdu-Milieu, La Ferrière, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel, Mont-Tramelan, Renan (BE), Sonvilier, St-Imier, Tramelan,
 Villeret.
+Val-de-Travers
+Gemeinden: Boveresse, Buttes, Couvet, Fleurier, La Côte-aux-Fées, Les Bayards, Les Verrières, Môtiers (NE), Noiraigue, St-Sulpice (NE), Travers.
 
 12
 
@@ -671,8 +676,6 @@ Investitionshilfe für Berggebiete - BG
 
 901.1
 
-Val-de-Travers
-Gemeinden: Boveresse, Buttes, Couvet, Fleurier, La Côte-aux-Fées, Les Bayards, Les Verrières, Môtiers (NE), Noiraigue, St-Sulpice (NE), Travers.
 Val-de-Ruz
 Gemeinden: Boudevilliers, Brot-Dessous, Cernier, Chézard-St-Martin, Coffrane, Dombresson,
 Enges, Engollon, Fenin-Vilars-Saules, Fontainemelon, Fontaines (NE), Le Pâquier (NE), Les
