@@ -4,8 +4,8 @@ sr: "531.215.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/981_981_981"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von Speiseölen und Speisefetten sowie ihrer Rohstoffe und Halbfabrikate"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20020101-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und Halbfabrikate
 
 531.215.13
 
-vom 6. Juli 1983 (Stand am 4. September 2001)
+vom 6. Juli 1983 (Stand am 22. Juli 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52 und 55 des Landesversorgungsgesetzes1,2
@@ -195,25 +195,24 @@ von Fraktionen verschiedener Fette oder Öle dieses
 Kapitels, ausgenommen geniessbare Fette und Öle und
 ihre Fraktionen der Nr. 1516, zu Speisezwecken.4
 
-2 Die
+2 Die réservesuisse ist zuständig für die Bewilligungserteilung.5 Sie verfügt im Auf-
 
-Treuhandstelle der Schweizerischen Lebensmittelimporteure (TSL) ist zuständig für die Bewilligungserteilung. Sie verfügt im Auftrag des Bundesamtes für
-wirtschaftliche Landesversorgung (Bundesamt).
+trag des Bundesamtes für wirtschaftliche Landesversorgung (Bundesamt).
 3 Das
 
 Eidgenössische Volkswirtschaftsdepartement (EVD) bezeichnet im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) die Waren, welche im
 Sinne dieser Verordnung als Rohstoffe und Halbfabrikate zur Herstellung von Speiseölen und Speisefetten betrachtet werden.
 
 4 Warenmengen bis 20 kg brutto oder 20 Liter können ohne Bewilligung eingeführt
-werden.5
-5 Im Reisenden- und Grenzverkehr sind Waren für den privaten Bedarf von der Bewilligung ausgenommen.6
+werden.6
+5 Im Reisenden- und Grenzverkehr sind Waren für den privaten Bedarf von der Bewilligung ausgenommen.7
 
-Art. 27
+Art. 28
 
 Bewilligungsverfahren
 
 Es werden Generaleinfuhrbewilligungen erteilt.
-Art. 38
+Art. 39
 
 Bedingungen für die Bewilligungserteilung
 
@@ -225,17 +224,18 @@ Pflichtlager zu beteiligen.
 2 Für Kleinimporte sowie für Waren, die nicht auf Pflichtlager gelegt werden müssen
 
 (Art. 5), können Generaleinfuhrbewilligungen erteilt werden, wenn sich der Importeur durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
-
 4
 
 5
 6
 7
 8
+9
 
 Fassung gemäss Ziff. I der V vom 17. Mai 1995 (AS 1995 1801). Bereinigt gemäss
 Art. 3 Ziff. 1 der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4932) und
 Anhang Ziff. 3 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
+Fassung gemäss Anhang Ziff. 5 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 Fassung gemäss Ziff. I 3 der V vom 7. Dez. 1998 (AS 1999 303).
 Eingefügt durch Ziff. I 3 der V vom 7. Dez. 1998 (AS 1999 303).
 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
@@ -247,14 +247,14 @@ Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 
 531.215.13
 
-Art. 49
+Art. 410
 
 Wirtschaftliche Verteidigung
 
 Entzug und Verweigerung von Generaleinfuhrbewilligungen
 
-Das Bundesamt kann von sich aus oder auf Antrag der TSL Generaleinfuhrbewilligungen entziehen oder verweigern, wenn der Importeur die an die Generaleinfuhrbewilligung geknüpften Bedingungen betreffend Pflichtlagerhaltung oder die Verpflichtungen im Zusammenhang mit der Befreiung von der Lagerhaltungspflicht
-verletzt oder nicht erfüllt.
+Das Bundesamt kann von sich aus oder auf Antrag der réservesuisse einem Importeur Generaleinfuhrbewilligungen entziehen oder verweigern, wenn er die an die Generaleinfuhrbewilligung geknüpften Bedingungen betreffend Pflichtlagerhaltung
+oder die Verpflichtung im Zusammenhang mit der Befreiung von der Lagerhaltungspflicht verletzt oder nicht erfüllt.
 Art. 5
 
 Ausmass und Qualität der Pflichtlager
@@ -275,7 +275,7 @@ Pflichtlagerverträge
 
 Die Einzelheiten der Pflichtlagerhaltung werden durch einheitlich lautende Verträge
 zwischen dem Bundesamt und den Pflichtlagerhaltern geordnet.
-Art. 710
+Art. 711
 Art. 8
 
 Meldepflicht
@@ -288,19 +288,18 @@ Art. 9
 Schlussbestimmungen
 
 1 Das EVD und das EFD werden mit dem Vollzug beauftragt.
-2 Der Bundesratsbeschluss vom 16. Juli 196211 über die Vorratshaltung an Speise-
+2 Der Bundesratsbeschluss vom 16. Juli 196212 über die Vorratshaltung an Speise-
 
 ölen, Speisefetten sowie Rohstoffen und Halbfabrikaten zu deren Herstellung wird
 aufgehoben.
 3 Diese Verordnung tritt am 1. September 1983 in Kraft.
 
-9
 10
 11
+12
 
 4
 
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1801).
+Fassung gemäss Anhang Ziff. 5 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 Aufgehoben durch Ziff. I der V vom 17. Mai 1995 (AS 1995 1801).
 [AS 1962 854, 1967 1985 Ziff. I 1, 2, 1972 129 Ziff. I Bst. a]
