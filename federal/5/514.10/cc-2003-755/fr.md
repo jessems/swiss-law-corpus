@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Ordonnance du 5 décembre 2003 concernant l'équipement personnel des militaires (OEPM)"
 short: "OEPM"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20040101-fr-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20050401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’équipement personnel des militaires
 514.10
 
 (OEPM)
-du 5 décembre 2003 (Etat le 30 décembre 2003)
+du 5 décembre 2003 (Etat le 22 mars 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 110, al. 3, 113, 114, al. 2 et 3, et 150, al. 1, de la loi fédérale
@@ -216,13 +216,12 @@ priété.
 
 Equipement
 
-Art. 11
+Art. 112
 
-Cession du fusil d’assaut 57
+Cession du fusil d’assaut
 
-1 Le militaire qui quitte l’armée, reçoit gratuitement le fusil d’assaut 57 en toute
+1 Le militaire qui quitte l’armée reçoit le fusil d’assaut en toute propriété:
 
-propriété:
 a.
 
 s’il a droit à tout ou partie de son équipement conformément à l’art. 10;
@@ -231,60 +230,79 @@ b.
 
 s’il a accompli au moins deux programmes fédéraux à 300 m au cours des
 trois dernières années et s’il les a fait inscrire dans le livret de tir ou dans le
-livret de performances militaire;
+livret de performances militaires;
 
 c.
-
-si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
-toute propriété de l’armée personnelle. Il incombe au DDPS de désigner
-quels sont les motifs médicaux d’inaptitude au service;
-
-d.
-
-s’il n’y a aucun motif selon l’art. 8, al. 2, de la loi du 20 juin 1997 sur les armes2.
-
-2 Dans des cas exceptionnels dûment motivés, ces exigences peuvent être remplies
-
-dans l’année qui suit la libération des obligations militaires. La décision incombe à
-la Base logistique de l’armée (BLA).
-3 Le militaire équipé du fusil d’assaut 90, qui remplit les conditions de l’al. 1, reçoit
-
-gratuitement un fusil d’assaut 57 contre restitution de son arme.
-4 Avant d’être cédé, le fusil d’assaut est transformé par la BLA en arme à feu semi-
-
-automatique au tir coup par coup, aux frais de la Confédération.
-Art. 12
-
-Cession du pistolet
-
-Le pistolet est remis en toute propriété au militaire, sans présentation d’une attestation de tir:
-a.
-
-si le bénéficiaire a droit à tout ou partie de son équipement conformément à
-l’art. 10;
-
-b.
 
 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
 toute propriété de l’arme personnelle. Il incombe au DDPS de désigner quels
 sont les motifs médicaux d’inaptitude au service;
 
-c.
+d.
 
 s’il n’y a aucun motif selon l’art. 8, al. 2, de la loi du 20 juin 1997 sur les armes3.
 
+2 Le militaire qui remplit les conditions mentionnées à l’al. 1 reçoit en toute pro-
+
+priété, contre le versement d’une indemnité, le fusil d’assaut avec lequel il a été
+équipé pendant l’école de recrues. Le montant de l’indemnité est de:
+a.
+
+60 francs pour le fusil d’assaut 57;
+
+b.
+
+100 francs pour le fusil d’assaut 90.
+
+3 Avant d’être cédé, le fusil d’assaut est transformé par la Base logistique de l’armée
+
+(BLA) en arme à feu semi-automatique au tir coup par coup.
+Art. 12
+
+Cession du pistolet
+
+1 Le pistolet est remis en toute propriété au militaire, sans présentation d’une attesta-
+
+tion de tir:
+a.
+
+si le bénéficiaire a droit à tout ou partie de son équipement conformément à
+l’art. 10;
+
+b.4 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
+toute propriété du pistolet. Il incombe au DDPS de désigner quels sont les
+motifs médicaux d’inaptitude au service;
+c.
+
+s’il n’y a aucun motif selon l’art. 8, al. 2, de la loi du 20 juin 1997 sur les armes5.
+
+2 Le pistolet est remis au militaire contre le versement d’une indemnité de
+30 francs.6
+
+2
+3
+4
+5
+6
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du 11 mars 2005 (RO 2005 1413).
+RS 514.54
+Nouvelle teneur selon le ch. I de l'O du 11 mars 2005 (RO 2005 1413).
+RS 514.54
+Introduit par le ch. I de l'O du 11 mars 2005 (RO 2005 1413).
+
+Equipement personnel des militaires - O
+
 Art. 13
+
+514.10
 
 Agents du Corps des gardes-frontière (Cgfr)
 
 Les agents du Cgfr, lorsqu’ils quittent le Cgfr, peuvent choisir de recevoir en toute
 propriété un pistolet 75 ou un F ass 57, sans présentation d’une attestation de tir:
-
-2
-3
-
-4
-
 a.
 
 s’ils ne sont plus réincorporés dans l’armée;
@@ -295,16 +313,9 @@ si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
 toute propriété de l’arme personnelle. Il incombe au DDPS de désigner quels
 sont les motifs médicaux d’inaptitude au service;
 
-RS 514.54
-RS 514.54
-
-Equipement personnel des militaires - O
-
 c.
 
-514.10
-
-s’il n’y a aucun motif selon l’art. 8, al. 2, de la loi du 20 juin 1997 sur les armes4.
+s’il n’y a aucun motif selon l’art. 8, al. 2, de la loi du 20 juin 1997 sur les armes7.
 
 Art. 14
 
@@ -354,6 +365,9 @@ Exécution
 
 Le DDPS est chargé d’édicter les prescriptions complémentaires et les prescriptions
 d’exécution concernant notamment:
+
+7
+
 a.
 
 la composition et la nature de l’équipement personnel ainsi que les principes
@@ -366,6 +380,14 @@ la réparation des armes à feu d’ordonnance et des chaussures militaires;
 c.
 
 le dépôt de l’équipement;
+
+RS 514.54
+
+5
+
+514.10
+
+Equipement
 
 d.
 
@@ -380,23 +402,16 @@ Art. 17
 
 Abrogation du droit antérieur
 
-L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)5 est
+L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)8 est
 abrogée.
-4
-5
-
-RS 514.54
-[RO 1995 5194, 1997 2626, 2002 8]
-
-5
-
-514.10
 Art. 18
-
-Equipement
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
+8
+
 6
+
+[RO 1995 5194, 1997 2626, 2002 8]

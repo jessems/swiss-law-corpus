@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Verordnung vom 5. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)"
 short: "VPAA"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20040101-de-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20050401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die persönliche Ausrüstung der Armeeangehörigen
 (VPAA)
-vom 5. Dezember 2003 (Stand am 30. Dezember 2003)
+vom 5. Dezember 2003 (Stand am 22. März 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 110 Absatz 3, 113, 114 Absätze 2 und 3 sowie 150 Absatz 1
@@ -219,13 +219,13 @@ tum ausgenommen werden können.
 
 Ausrüstung
 
-Art. 11
+Art. 112
 
-Überlassung des Sturmgewehrs 57
+Überlassung des Sturmgewehrs
 
-1 Angehörige der Armee erhalten beim Ausscheiden aus der Armee das Sturmge-
+1 Angehörige der Armee erhalten beim Ausscheiden aus der Armee das Sturm-
 
-wehr 57 unentgeltlich zu Eigentum, wenn:
+gewehr zu Eigentum, wenn:
 a.
 
 sie Anrecht auf die Ausrüstung oder auf Teile davon haben (Art. 10);
@@ -236,58 +236,78 @@ sie in den letzten drei Jahren mindestens zwei Bundesübungen 300 m absolviert h
 
 c.
 
-keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung der persönlichen Waffen entgegenstehen. Das VBS bezeichnet die
-entsprechenden Dienstuntauglichkeitsgründe;
+keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung des Sturmgewehrs entgegenstehen. Das VBS bezeichnet die entsprechenden Dienstuntauglichkeitsgründe;
 
 d.
 
 keine Hinderungsgründe nach Artikel 8 Absatz 2 des Waffengesetzes vom
-20. Juni 19972 vorliegen.
+20. Juni 19973 vorliegen.
 
-2 In begründeten Ausnahmefällen können diese Anforderungen im Jahr nach dem
+2 Wer die Voraussetzungen nach Absatz 1 erfüllt, erhält das Sturmgewehr, mit dem
 
-Ausscheiden aus der Armee erfüllt werden. Der Entscheid liegt bei der Logistikbasis
-der Armee (LBA).
-3 Wer
+er in der Rekrutenschule ausgerüstet wurde, gegen eine Entschädigung zu Eigentum.
+Die Entschädigung beträgt:
+a.
 
-mit dem Sturmgewehr 90 ausgerüstet ist und die Voraussetzungen nach
-Absatz 1 erfüllt, erhält gegen Rückgabe dieser Waffe ein Sturmgewehr 57 unentgeltlich zu Eigentum.
+für das Sturmgewehr 57: 60 Franken;
 
-4 Vor der Überlassung wird das Sturmgewehr durch die LBA auf Kosten des Bundes
+b.
 
-zu einer halbautomatischen Einzelfeuerwaffe abgeändert.
+für das Sturmgewehr 90: 100 Franken.
+
+3 Vor der Überlassung wird das Sturmgewehr durch die Logistikbasis der Armee
+
+(LBA) zu einer halbautomatischen Einzelfeuerwaffe abgeändert.
 Art. 12
 
 Überlassung der Pistole
 
-Die Pistole geht ohne Schiessnachweis ins Eigentum der Angehörigen der Armee
+1 Die Pistole geht ohne Schiessnachweis ins Eigentum der Angehörigen der Armee
+
 über, wenn:
 a.
 
 sie Anrecht auf die Ausrüstung oder auf Teile davon haben (Art. 10);
 
-b.
+b.4
 
-keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung der persönlichen Waffen entgegenstehen. Das VBS bezeichnet die
-entsprechenden Dienstuntauglichkeitsgründe;
+keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung der Pistole entgegenstehen. Das VBS bezeichnet die entsprechenden
+Dienstuntauglichkeitsgründe;
 
 c.
 
 keine Hinderungsgründe nach Artikel 8 Absatz 2 des Waffengesetzes vom
-20. Juni 19973 vorliegen.
+20. Juni 19975 vorliegen.
+
+2 Die
+
+Pistole wird den Angehörigen der Armee gegen eine Entschädigung von
+30 Franken überlassen.6
+
+2
+3
+4
+5
+6
+
+4
+
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1413).
+SR 514.54
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1413).
+SR 514.54
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1413).
+
+Persönliche Ausrüstung der Armeeangehörigen - V
 
 Art. 13
+
+514.10
 
 Angehörige des Grenzwachtkorps (GWK)
 
 Angehörige des GWK erhalten beim Aussscheiden aus dem GWK wahlweise eine
 Pistole 75 oder ein Stgw 57 ohne Schiessnachweis zu Eigentum, wenn:
-
-2
-3
-
-4
-
 a.
 
 sie nicht wieder in die Armee eingeteilt werden;
@@ -297,17 +317,10 @@ b.
 keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung der persönlichen Waffen entgegenstehen. Das VBS bezeichnet die
 entsprechenden Dienstuntauglichkeitsgründe;
 
-SR 514.54
-SR 514.54
-
-Persönliche Ausrüstung der Armeeangehörigen - V
-
 c.
 
-514.10
-
 keine Hinderungsgründe nach Artikel 8 Absatz 2 des Waffengesetzes vom
-20. Juni 19974 vorliegen.
+20. Juni 19977 vorliegen.
 
 Art. 14
 
@@ -353,6 +366,9 @@ Art. 16
 Vollzug
 
 Das VBS erlässt ergänzende und ausführende Vorschriften, insbesondere über:
+
+7
+
 a.
 
 Umfang und Beschaffenheit sowie Abgabe und Rücknahme der persönlichen Ausrüstung;
@@ -364,6 +380,14 @@ die Reparatur von Ordonnanz-Feuerwaffen und von Militärschuhen;
 c.
 
 die Hinterlegung der Ausrüstung;
+
+SR 514.54
+
+5
+
+514.10
+
+Ausrüstung
 
 d.
 
@@ -378,24 +402,16 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. Oktober 19955 über die persönliche Ausrüstung (VPAus)
+Die Verordnung vom 25. Oktober 19958 über die persönliche Ausrüstung (VPAus)
 wird aufgehoben.
-
-4
-5
-
-SR 514.54
-[AS 1995 5194, 1997 2626, 2002 8]
-
-5
-
-514.10
 Art. 18
-
-Ausrüstung
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
+8
+
 6
+
+[AS 1995 5194, 1997 2626, 2002 8]
