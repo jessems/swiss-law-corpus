@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20040601-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ ainsi qu’entre les Etats membres de l’Association européenne
 de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 30 mars 2004)
+du 22 mai 2002 (Etat le 28 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 1, 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 1931 sur le séjour
@@ -284,11 +284,11 @@ Art. 11
 
 Nombres maximums
 
-1 L’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)21
+1 L’Office fédéral des migrations (ODM)21 répartit, entre les cantons et la Confédé-
 
-répartit, entre les cantons et la Confédération, les nombres maximums fixés à
-l’art. 10 de l’accord sur la libre circulation des personnes et à l’art. 10 de l’annexe K
-de la Convention instituant l’AELE, à titre de chiffres indicatifs non contraignants.
+ration, les nombres maximums fixés à l’art. 10 de l’accord sur la libre circulation des
+personnes et à l’art. 10 de l’annexe K de la Convention instituant l’AELE, à titre de
+chiffres indicatifs non contraignants.
 2 Les nombres maximums de la Confédération servent à établir un équilibre entre les
 
 cantons.
@@ -317,9 +317,9 @@ s’ils changent d’emploi ou de profession.23
 22
 23
 
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
+cette modification dans tout le présent texte.
 RS 823.21
 Introduit par le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 2004
 (RO 2004 1569).
@@ -330,22 +330,26 @@ Introduit par le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 
 
 Droit de cité. Etablissement. Séjour
 
+4 Les citoyens liechtensteinois ne sont pas imputés sur les nombres maximums selon
+
+l’art. 10 de l’annexe K de la Convention instituant l’AELE.24
+
 Section 5
 
 Prestations de services transfrontaliers
 
-Art. 1324
+Art. 1325
 
 Services fournis dans le cadre d’un accord sur les services
 (art. 5 de l’accord sur la libre circulation des personnes et art. 5 de l’annexe K
 de la Convention instituant l’AELE)
 
 Les personnes qui fournissent des services transfrontaliers dans le cadre d’un accord
-sur les services passé entre la Suisse et la CE25 ou entre les Etats membres de
+sur les services passé entre la Suisse et la CE26 ou entre les Etats membres de
 l’AELE n’ont pas besoin d’une autorisation de séjour de courte durée CE/AELE si
 leur séjour n’excède pas 90 jours ouvrables par année civile. Si la prestation de services dépasse 90 jours ouvrables, elles obtiennent une autorisation de séjour de
 courte durée ou de séjour CE/AELE pour la durée de la prestation de services.
-Art. 1426
+Art. 1427
 
 Prestations de services de 90 jours ouvrables au maximum
 (art. 5 de l’accord sur la libre circulation des personnes et art. 17 et 21 de l’annexe I de l’accord
@@ -365,7 +369,7 @@ de l’appendice 1 de l’annexe K de la Convention instituant l’AELE)
 de services dépasse 90 jours ouvrables, une autorisation de séjour de courte durée ou
 de séjour CE/AELE peut être accordée à des ressortissants de la CE et de l’AELE,
 au sens de l’art. 4, pour la durée de la prestation de services.
-2 L’admission est régie par les dispositions de la LSEE, du RSEE27 et de l’OLE28.29
+2 L’admission est régie par les dispositions de la LSEE, du RSEE28 et de l’OLE29.30
 
 24
 25
@@ -373,9 +377,11 @@ au sens de l’art. 4, pour la durée de la prestation de services.
 27
 28
 29
+30
 
 6
 
+Introduit par le ch. II de l'O du 10 déc. 2004 (RO 2004 5397).
 Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 2004
 (RO 2004 1569).
 Etats membres au moment de la signature de l’accord sur la libre circulation des
@@ -402,13 +408,13 @@ de l’appendice 1 de l’annexe K de la Convention instituant l’AELE)
 1 Les moyens financiers des ressortissants de la CE et de l’AELE ainsi que des
 membres de leur famille sont réputés suffisants s’ils dépassent les prestations
 d’assistance qui seraient allouées en fonction des directives «Aide sociale: concepts
-et normes de calcul» (directives CSIAS)30, à un ressortissant suisse, éventuellement
+et normes de calcul» (directives CSIAS)31, à un ressortissant suisse, éventuellement
 aux membres de sa famille, suite à la demande de l’intéressé et compte tenu de sa
 situation personnelle.
 2 Les moyens financiers d’un ayant droit à une rente, ressortissant de la CE ou de
 l’AELE ainsi que les membres de sa famille, sont réputés suffisants s’ils dépassent
 le montant donnant droit à un ressortissant suisse qui en fait la demande, éventuellement aux membres de sa famille, à des prestations complémentaires au sens de la loi
-fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité31.
+fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité32.
 
 Art. 17
 
@@ -437,8 +443,8 @@ année civile.
 soient en mesure de prouver les efforts déployés à cet effet et qu’il existe une réelle
 perspective d’engagement.
 
-30
 31
+32
 
 Disponibles auprès de la Conférence suisse des institutions d’action sociale (CSIAS),
 Mühlenplatz 3, 3000 Berne 13.
@@ -473,7 +479,7 @@ Section 7
 
 ...
 
-Art. 2132
+Art. 2133
 
 Section 8
 
@@ -505,7 +511,7 @@ délivrance ne sont plus remplies.
 
 blissement CE/AELE.
 
-32
+33
 
 8
 
@@ -541,18 +547,18 @@ Art. 26
 Compétence
 
 Les autorités cantonales compétentes délivrent les autorisations visées par la présente ordonnance.
-Art. 2733
+Art. 2734
 Art. 28
 
 Contrôle des autorisations
 
-Le contrôle par l’IMES des autorisations octroyées à des ressortissants de la CE et
-de l’AELE est régi, par analogie, par l’art. 18 LSEE et par l’art. 47 OLE34.
+Le contrôle par l’ODM des autorisations octroyées à des ressortissants de la CE et
+de l’AELE est régi, par analogie, par l’art. 18 LSEE et par l’art. 47 OLE35.
 Art. 29
 
-Compétence de l’IMES
+Compétence de l’ODM
 
-L’IMES est compétent pour:
+L’ODM est compétent pour:
 a.
 
 décider des exceptions aux mesures de limitation prévues à l’art. 12, al. 1;
@@ -567,11 +573,11 @@ c.
 
 contrôler les autorisations conformément à l’art. 28.
 
-Art. 3035
+Art. 3036
 
-33
 34
 35
+36
 
 Abrogé par le ch. I de l’O du 18 fév. 2004, avec effet au 1er juin 2004 (RO 2004 1569).
 RS 823.21
@@ -590,8 +596,8 @@ Voies de droit
 Art. 31
 1 La procédure des autorités fédérales est régie par la loi fédérale du 20 décembre
 
-196836 sur la procédure administrative et par la loi fédérale d’organisation judiciaire
-du 16 décembre 194337.
+196837 sur la procédure administrative et par la loi fédérale d’organisation judiciaire
+du 16 décembre 194338.
 2 La procédure des autorités cantonales est régie par le droit cantonal.
 
 Section 12
@@ -599,26 +605,26 @@ Section 12
 Sanctions administratives
 
 Art. 32
-Les sanctions administratives sont régies par l’art. 55 OLE38.
+Les sanctions administratives sont régies par l’art. 55 OLE39.
 
 Section 13
 
 Exécution
 
 Art. 33
-L’IMES surveille l’exécution de la présente ordonnance.
+L’ODM surveille l’exécution de la présente ordonnance.
 
 Section 14
 
 Abrogation du droit en vigueur
 
 Art. 34
-L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes39 est abrogée.
+L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes40 est abrogée.
 
-36
 37
 38
 39
+40
 
 10
 
@@ -638,28 +644,28 @@ Modifications du droit en vigueur
 Art. 35
 Les actes législatifs mentionnés ci-après sont modifiés comme suit:
 1. Ordonnance du 19 janvier 1965 concernant l’assurance d’autorisation
-de séjour pour prise d’emploi40
+de séjour pour prise d’emploi41
 Art. 1, al. 2 et 3
 ...
 2. Règlement d’exécution du 1er mars 1949 de la loi fédérale sur le séjour et
-l’établissement des étrangers41
+l’établissement des étrangers42
 Art. 2, al. 6, 2e phrase
 ...
-3. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers42
+3. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers43
 Art. 2, al. 1, let. a
 ...
 Art. 4, al. 1, let. e
 ...
-4. Ordonnance du 31 août 1983 sur l’assurance-chômage43
+4. Ordonnance du 31 août 1983 sur l’assurance-chômage44
 Art. 20a
 ...
 Art. 119, al. 1, let. f
 ...
 
-40
 41
 42
 43
+44
 
 RS 142.261. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 142.201. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
@@ -703,7 +709,7 @@ l’accord sur la libre circulation des personnes ainsi qu’art. 10 de l’anne
 instituant l’AELE et art. 25 à 32 de l’appendice 1 de l’annexe K de la Convention instituant
 l’AELE)
 
-1 ...44
+1 ...45
 2 Les dispositions afférentes aux nombres maximums, aux prescriptions spéciales
 
 régissant le statut des indépendants (période de mise en place et mobilité professionnelle), aux zones frontalières, au renouvellement et à la transformation de l’autorisation ainsi qu’au droit de retour figurant dans l’accord sur la libre circulation des
@@ -717,7 +723,7 @@ Entrée en vigueur
 Art. 39
 La présente ordonnance entre en vigueur le 1er juin 2002.
 
-44
+45
 
 12
 
