@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20001001-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 19 septembre 2000)
+du 9 décembre 1997 (Etat le 28 décembre 2000)
 
 L’Office fédéral de la communication,
-vu l'article 28 de la loi du 30 avril 1997 sur les télécommunications1;
+vu l’article 28 de la loi du 30 avril 1997 sur les télécommunications1;
 vu les articles 3b, al. 4, 15, al. 3, 18, al. 3, 19, al. 4, 21, al. 2, et 63, al. 1, de
 l’ordonnance du 6 octobre 1997 sur les services de télécommunication2;
 vu les articles 2, al, 1, 18, al. 1, 24a, al. 1, 24b, 32, et 52, al. 1, de l’ordonnance
@@ -71,17 +71,18 @@ Prescriptions techniques concernant l’accès aux annuaires électroniques et
 leur interconnexion
 Prescriptions techniques et administratives concernant la qualité du service
 universel
-Prescriptions techniques et administratives concernant l'acheminement des
-appels d'urgence et leur localisation (2e édition)
+Prescriptions techniques et administratives concernant l’acheminement des
+appels d’urgence et leur localisation (3e édition)
 Prescriptions techniques et administratives concernant les interfaces de réseaux de télécommunication
 Prescriptions techniques et administratives concernant le justificatif des
 taxes
 
-Mise à jour selon le ch. I des O de l'OFCOM du 15 déc. 1998 (RO 1999 600), du 17 avril
-2000 (RO 2000 1056), le ch. II des O de l'OFCOM du 22 mai 2000 (RO 2000 1486) et
-du 4 sept. 2000 (RO 2000 2229).
-Le texte des prescriptions techniques et administratives n'est publié ni au RO ni au RS. Il
-peut être obtenu auprès de l'OFCOM, rue de l‘Avenir 44, case postale, 2501 Bienne
+Mise à jour selon le ch. I des O de l’OFCOM du 15 déc. 1998 (RO 1999 600), du 17 avril
+2000 (RO 2000 1056), le ch. II des O de l’OFCOM du 22 mai 2000 (RO 2000 1486), du
+4 sept. 2000 (RO 2000 2229) et le ch. I de l'O de l'OFCOM du 27 nov. 2000, en vigueur
+depuis le 1er janv. 2001 (RO 2000 3009).
+Le texte des prescriptions techniques et administratives n’est publié ni au RO ni au RS. Il
+peut être obtenu auprès de l’OFCOM, rue de l’Avenir 44, case postale, 2501 Bienne
 
 Services de télécommunication et ressources d’adressage
 
@@ -100,9 +101,11 @@ Prescriptions techniques et administratives concernant l’utilisation d’indic
 6. Prescriptions techniques et administratives concernant l’utilisation de numéros courts sans attribution formelle
 7. Prescriptions de gestion des paramètres de communication (3e édition)
 8. Prescriptions techniques et administratives concernant la répartition des numéros E.164 (4e édition)
-9 Prescriptions techniques et administratives concernant l'utilisation de numéros d'appel sans attribution formelle
+9 Prescriptions techniques et administratives concernant l’utilisation de numéros d’appel sans attribution formelle
 10. Prescriptions techniques et administratives pour l’attribution individuelle de
 numéros13
+11. Prescriptions techniques et administratives concernant l'introduction du plan
+de numérotation E.164/2002
 1.
 2.
 3.
@@ -119,12 +122,13 @@ numéros13
 12
 13
 
-Mise à jour selon le ch. I des O de l'OFCOM du 15 déc. 1998 (RO 1999 600), du 1er sept.
-1999 (RO 1999 2470), du 5 nov. 1999 (RO 1999 3589), du 17 avril 2000 (RO 2000
-1056) , du 4 août 2000 (RO 2000 2066) et le ch. II de l'O de l'OFCOM du 4 sept. 2000
-(RO 2000 2229).
+Mise à jour selon le ch. I des O de l’OFCOM du 15 déc. 1998 (RO 1999 600), du 1er
+sept. 1999 (RO 1999 2470), du 5 nov. 1999 (RO 1999 3589), du 17 avril 2000 (RO 2000
+1056) , du 4 août 2000 (RO 2000 2066), le ch. II de l’O de l’OFCOM du 4 sept. 2000
+(RO 2000 2229) et le ch. I de l'O de l'OFCOM du 27 nov. 2000, en vigueur depuis le 1er
+janv. 2001 (RO 2000 3009).
 Le texte des plans nationaux de numérotation et des prescriptions techniques et
-administratives n’est publié ni au RO ni au RS. Il peut être obtenu auprès de l'OFCOM,
+administratives n’est publié ni au RO ni au RS. Il peut être obtenu auprès de l’OFCOM,
 rue de l’Avenir 44, case postale, 2501 Bienne.
 Approuvé par la Commission fédérale de la communication le 25 oct. 1999
 Approuvé par la Commission fédérale de la communication le 20 juin 2000
