@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1751_1751_1751"
 title: "Ordonnance du 1<sup>er</sup> mars 1995 sur l'importation, le transit et l'exportation des denrées alimentaires et des objets usuels (OITEDO)"
 short: "OITEDO"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1751_1751_1751/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1751_1751_1751-20020501-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1751_1751_1751/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1751_1751_1751-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ des denrées alimentaires et des objets usuels
 817.41
 
 (OITEDO)
-du 1er mars 1995 (Etat le 30 avril 2002) (Etat le 30 avril 2002)
+du 1er mars 1995 (Etat le 29 juin 2004)
 
 Le Conseil fédéral suisse,
-vu les art. 6, al. 2, 32 et 37 de la loi du du 9 octobre 1992 sur les denrées
-alimentaires1 (LDAl),
+vu les art. 6, al. 2, 32 et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1
+(LDAl),
 arrête:
 
 Section 1
@@ -36,8 +36,7 @@ Champ d’application
 
 a.
 
-le dédouanement des marchandises à l’importation, en transit et à l’exportation dans les bureaux de douane ou au domicile de l’expéditeur ou du
-destinataire agréé par la Direction générale des douanes;
+le dédouanement des marchandises à l’importation, en transit et à l’exportation dans les bureaux de douane ou au domicile de l’expéditeur ou du destinataire agréé par la Direction générale des douanes;
 
 b.
 
@@ -45,16 +44,16 @@ l’importation des médicaments vétérinaires;
 
 c.
 
-les contrôles dans les entreprises au sens de l’article 11;
+les contrôles dans les entreprises au sens de l’art. 11;
 
 d.
 
 les exigences auxquelles doivent satisfaire les marchandises destinées au
 transit et à l’exportation.
 
-2 L’entreposage dans un entrepôt douanier et la sortie d’un tel entrepôt sont
-assimilés au dédouanement en transit.
+2 L’entreposage dans un entrepôt douanier et la sortie d’un tel entrepôt sont assimilés
 
+au dédouanement en transit.
 Art. 2
 
 Définitions
@@ -62,8 +61,7 @@ Définitions
 Sont réputées marchandises au sens de la présente ordonnance:
 a.
 
-les denrées alimentaires, excepté la viande et les préparations à base de
-viande;
+les denrées alimentaires, excepté la viande et les préparations à base de viande;
 
 b.
 
@@ -84,7 +82,6 @@ RS 817.0
 1
 
 817.41
-
 Art. 3
 
 Police des denrées alimentaires et de divers objets usuels
@@ -95,6 +92,7 @@ Compétences
 
 té, ils peuvent demander le concours des organes du contrôle cantonal des denrées
 alimentaires.
+
 2 Les organes du contrôle cantonal des denrées alimentaires surveillent les entrepri-
 
 ses d’exportation.
@@ -126,6 +124,7 @@ document officiel.
 4 Les bureaux de douane envoient les échantillons au contrôle des denrées alimen-
 
 taires du canton de destination des marchandises.
+
 5 L’office peut demander aux bureaux de douane de transmettre à un laboratoire
 
 spécialisé des échantillons de certaines marchandises. Ces laboratoires sont désignés
@@ -140,9 +139,9 @@ contestent les marchandises qui ne satisfont pas aux exigences de la législatio
 suisse sur les denrées alimentaires. Ils communiquent par écrit à l’assujetti au contrôle douanier ou à l’importateur la raison de la contestation et le type de mesures
 prises.
 2 Si des marchandises font l’objet d’une contestation par les organes de contrôle des
+
 denrées alimentaires, ceux-ci peuvent percevoir directement auprès de l’importateur
 les taxes au sens de l’art. 45, al. 2, let. c, LDAl.
-
 2
 
 2
@@ -174,15 +173,13 @@ c.
 
 confisquer des marchandises lorsque cela s’avère nécessaire pour la protection des consommateurs et:
 1. que ces marchandises ont fait l’objet d’une contestation,
-2. qu’il existe un soupçon fondé que les marchandises en question ne
-satisfont pas aux prescriptions de la législation suisse sur les denrées
-alimentaires, ou
+2. qu’il existe un soupçon fondé que les marchandises en question ne satisfont pas aux prescriptions de la législation suisse sur les denrées alimentaires, ou
 3. que les marchandises ont été refoulées, mais non enlevées dans le délai
 fixé par les bureaux de douane.
 
 2 Lorsque des marchandises contestées sont transmises pour contrôle approfondi au
-contrôle cantonal des denrées alimentaires, celui-ci décide:
 
+contrôle cantonal des denrées alimentaires, celui-ci décide:
 a.
 
 des mesures à prendre au sens des art. 28 à 31 LDAl;
@@ -226,22 +223,20 @@ d.
 des indications de police sanitaire;
 
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 675). Les denrées alimentaires visées à l'al. 1, peuvent encore être importées
+(RO 2002 675). Les denrées alimentaires visées à l’al. 1, peuvent encore être importées
 sans certificat de santé et de salubrité jusqu’au 31 juillet 2002 (ch. II de ladite modification).
 
 3
 
 817.41
 
-e.
-
 Police des denrées alimentaires et de divers objets usuels
 
-une attestation certifiant que la viande ou le produit à base de viande ne
-contient aucune partie à risque au sens des art. 181 et 182, al. 1, de
-l’ordonnance du 27 juin 1995 sur les épizooties4.
-
+e.4 une attestation selon laquelle la viande ou les produits à base de viande ne
+contiennent pas de matériel à risque spécifié au sens des art. 179d, al. 1, et
+180c, al. 1, de l’ordonnance du 27 juin 1995 sur les épizooties5.
 2 En l’absence de certificat de santé et de salubrité, les importations visées à l’al. 1
+
 sont refoulées à la frontière.
 
 Section 3
@@ -264,6 +259,7 @@ Principe
 1 Les marchandises destinées à l’exportation peuvent déroger aux prescriptions de la
 
 législation suisse sur les denrées alimentaires si les prescriptions du pays de destination l’exigent ou l’admettent.
+
 2 De telles marchandises doivent être clairement étiquetées.
 
 Art. 11
@@ -297,27 +293,30 @@ b.
 les marchandises destinées à l’exportation sont propres à la consommation;
 
 et délivre, sur demande, une attestation.
-2 Pour délivrer l’attestation, il peut exiger que lui soit présentées les prescriptions
-
-légales applicables aux marchandises concernées dans le pays de destination.
-4
 
 4
+5
 
+4
+
+Nouvelle teneur selon le ch. II 2 de l'O du 23 juin 2004 (RO 2004 3065).
 RS 916.401
 
 Importation, transit et exportation des denrées alimentaires
 
-Art. 13
-
 817.41
+
+2 Pour délivrer l’attestation, il peut exiger que lui soient présentées les prescriptions
+
+légales applicables aux marchandises concernées dans le pays de destination.
+
+Art. 13
 
 Reconnaissance en tant qu’entreprise d’exportation
 
 1 Les demandes de reconnaissance officielle en tant qu’entreprise d’exportation et
 
-d’octroi d’un numéro de contrôle d’exportation sont adressées à l’office. Y sont
-jointes:
+d’octroi d’un numéro de contrôle d’exportation sont adressées à l’office. Y sont jointes:
 a.
 
 les prescriptions légales applicables dans le pays de destination à la denrée
@@ -353,7 +352,8 @@ Art. 16
 Renseignements
 
 L’Administration fédérale des douanes communique à l’office, à sa demande, les
-indications liées aux dédouanements qui sont nécessaires à l’exécution de la présente ordonnance.
+indications liées aux dédouanements qui sont nécessaires à l’exécution de la présente
+ordonnance.
 
 Section 6
 
@@ -374,7 +374,10 @@ Section 7
 Protection juridique
 
 Art. 18
-1 Les décisions rendues par les bureaux de douane en vertu de la présente ordonnance peuvent faire l’objet d’un recours auprès de l’office.
+1 Les décisions rendues par les bureaux de douane en vertu de la présente ordon-
+
+nance peuvent faire l’objet d’un recours auprès de l’office.
+
 2 Le délai de recours est régi par l’art. 55, al. 2, LDAl.
 
 Section 8
@@ -388,12 +391,12 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-l’ordonnance du 28 octobre 19325 réglementant le contrôle, à la frontière,
+l’ordonnance du 28 octobre 19326 réglementant le contrôle, à la frontière,
 des denrées alimentaires et objets usuels;
 
 b.
 
-le règlement du 30 décembre 19256 concernant le recrutement, l’instruction
+le règlement du 30 décembre 19257 concernant le recrutement, l’instruction
 et les attributions des fonctionnaires de l’administration des douanes chargés
 du contrôle, à la frontière, des denrées alimentaires et objets usuels.
 
@@ -403,8 +406,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-5
 6
+7
 
 6
 
