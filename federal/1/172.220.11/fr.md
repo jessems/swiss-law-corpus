@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20030101-fr-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20031101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 4 février 2003)
+du 20 décembre 2000 (Etat le 14 octobre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi fédérale du 24 mars 2000 sur le personnel de la Confédération
@@ -42,6 +42,7 @@ Employeurs
 
 aussi qualité d’employeur.
 2 Le Conseil des EPF édicte pour le personnel du domaine des EPF les dispositions
+
 d’exécution fixant les exigences minimales à remplir en matière de règles sociales et
 de droit du travail. Il peut confier aux directions des EPF et des établissements de
 recherche le soin de fixer les modalités.
@@ -85,8 +86,9 @@ Reporting
 
 1 Les employeurs font connaître les objectifs, les mesures et les instruments de leur
 
-politique du personnel qui ont une portée politique, financière ou économique majeure et rendent compte de leur mise en œuvre (reporting) afin que le Conseil fédéral
-et l’Assemblée fédérale puissent vérifier:
+politique du personnel qui ont une portée politique, financière ou économique
+majeure et rendent compte de leur mise en œuvre (reporting) afin que le Conseil
+fédéral et l’Assemblée fédérale puissent vérifier:
 a.
 
 si les objectifs fixés dans la LPers peuvent être atteints;
@@ -111,7 +113,6 @@ des changements planifiés et des changements effectifs survenus dans le
 domaine du personnel.
 
 3 Le Département fédéral des finances (DFF) peut demander que d’autres données
-
 concernant la politique du personnel lui soient fournies.
 4 Le rapport est adressé aux autorités suivantes:
 
@@ -151,7 +152,7 @@ Loi sur le personnel de la Confédération - Ordonnance-cadre
 
 convention visée à l’art. 5, al. 1, LPers. Il intègre également dans son rapport les
 indications convenues avec les commissions parlementaires de contrôle concernant
-le personnel du Tribunal fédéral et des Services du Parlement.
+le personnel des Tribunaux fédéraux et des Services du Parlement.3
 Art. 5
 
 Personnel soumis au droit des obligations
@@ -159,26 +160,27 @@ Personnel soumis au droit des obligations
 
 1 Les employeurs peuvent soumettre leur personnel auxiliaire, leurs stagiaires et
 
-leurs travailleurs à domicile au droit des obligations3.
+leurs travailleurs à domicile au droit des obligations4.
 2 En outre, ils peuvent soumettre au droit des obligations le personnel recruté et
 
 engagé à l’étranger pour autant que la législation en vigueur au lieu d’affectation le
 permette. Le contrat de travail désigne le droit applicable.
 3 Pour le personnel soumis au droit des obligations, la Poste et les CFF conviennent
 
-avec les associations du personnel des exigences minimales à respecter en matière de
-règles sociales et de droit du travail. Ces exigences ne s’appliquent pas aux cadres
-du plus haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting est régi par l’art. 4.
-3bis La Poste et les CFF peuvent engager des cadres jusqu'au deuxième échelon
+avec les associations du personnel des exigences minimales à respecter en matière
+de règles sociales et de droit du travail. Ces exigences ne s’appliquent pas aux cadres
+du plus haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences
+minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting
+est régi par l’art. 4.
+3bis La Poste et les CFF peuvent engager des cadres jusqu’au deuxième échelon
 
-hiérarchique ou des personnes appelées à satisfaire à des exigences spéciales,
-conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les conditions d'engagement de ces employés en tenant compte de la situation sur le marché
-de l’emploi et dans l'administration fédérale. Les associations du personnel doivent
-être consultées avant l’adoption du règlement.4
+hiérarchique ou des personnes appelées à satisfaire à des exigences spéciales, conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les conditions d’engagement de ces employés en tenant compte de la situation sur le marché
+de l’emploi et dans l’administration fédérale. Les associations du personnel doivent
+être consultées avant l’adoption du règlement.5
 4 Le reporting concernant les cadres du plus haut niveau hiérarchique engagés par la
-
 Confédération et ses entreprises en vertu du droit des obligations est assuré au Conseil fédéral, à l’intention de la Délégation des finances des Chambres fédérales, par
 l’intermédiaire du DFF/DETEC.
+
 Art. 6
 
 Contrats de durée déterminée
@@ -200,10 +202,15 @@ personnes travaillant à des projets financés par des tiers.
 rendent compte de ces contrats conformément à l’art. 4.
 
 3
-4
 
+4
+5
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
+de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er nov. 2003
+(RS 172.220.117).
 RS 220
-Introduit par le ch. I de l'O du 18 déc. 2002 (RO 2003 240).
+Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240).
 
 3
 
@@ -216,8 +223,9 @@ Personnel fédéral
 Salaire
 (art. 15, al. 2, LPers)
 
-1 Le salaire brut d’un employé à plein temps âgé de 18 ans qui ne peut justifier
-d’une formation professionnelle s’élève à 38 000 francs par an au minimum.
+1 Le salaire brut d’un employé à plein temps âgé de 18 ans qui ne peut justifier d’une
+
+formation professionnelle s’élève à 38 000 francs par an au minimum.
 2 Les employeurs peuvent réduire ce montant:
 
 a.
@@ -235,11 +243,11 @@ Temps de travail et vacances
 
 1 Le temps de travail maximum est déterminé par la loi du 8 octobre 1971 sur la
 
-durée du travail5 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail6 et les
-art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail7.
+durée du travail6 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail7 et les
+art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail8.
 2 La durée de vacances minimale est régie par les art. 329 ss du code des obliga-
 
-tions8.
+tions9.
 Art. 9
 
 Congé de maternité
@@ -279,10 +287,10 @@ qui a la garde de l’enfant ne peut pas prétendre à une allocation.
 et jusqu’à ce qu’il ait 25 ans révolus au moins s’il est en formation.
 3 L’allocation versée aux employés à plein temps s’élève à:
 
-5
 6
 7
 8
+9
 
 4
 
