@@ -5,20 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Ordinanza del 17 maggio 1972 sulle banche e le casse di risparmio (Ordinanza sulle banche, OBCR)"
 short: "OBCR"
 lang: "it"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20031201-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
 su le banche e le casse di risparmio
+
+952.02
+
 (Ordinanza sulle banche, OBCR1)2
-del 17 maggio 1972
+del 17 maggio 1972 (Stato 8 giugno 2004)
 
 Il Consiglio federale svizzero,
-visto gli articoli 3 capoverso 2 lettera b, 4 capoverso 2, 4bis capoverso 2, 6 capoverso
-5, 20 capoverso 1, 21 capoverso 1, 23 capoverso 4, e 56 della legge federale dell’8
-novembre 19343 su le banche e le casse di risparmio (detta qui di seguito «legge»),
+visto gli articoli 3 capoverso 2 lettera b, 4 capoverso 2, 4bis capoverso 2,
+6 capoverso 5, 20 capoverso 1, 21 capoverso 1, 23 capoverso 4, e 56 della legge
+federale dell’8 novembre 19343 su le banche e le casse di risparmio (detta qui di
+seguito «legge»),
 ordina:
 
 1
@@ -43,12 +47,12 @@ RU 1972 752
 1
 Abbreviazione introdotta dal n.I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1996 45).
-Nuovo testo giusta il n. I dell’O del 23 ago. 1989, in vigore dal 1° gen. 1990 (RU 1989 1772).
 2
+Nuovo testo giusta il n. I dell’O del 23 ago. 1989, in vigore dal 1° gen. 1990 (RU 1989 1772).
 3
 RS 952.0
-Introdotto dal n. I dell’O del 23 ago. 1989, in vigore dal 1° gen. 1990 (RU 1989 1772).
 4
+Introdotto dal n. I dell’O del 23 ago. 1989, in vigore dal 1° gen. 1990 (RU 1989 1772).
 5
 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
 (RU 1995 253).
@@ -77,11 +81,11 @@ accettare depositi del pubblico a titolo professionale, non possono fare pubblic
 tale scopo in nessuna forma, in particolare con inserzioni nella stampa o nei media
 elettronici, con prospetti o circolari.
 2 I banchieri privati non si rivolgono al pubblico per raccogliere depositi di capitali
-
 conformemente agli articoli 5 capoverso 2 e 6 capoverso 6 della legge, se la loro
 pubblicità si riferisce unicamente alla loro attività di amministratori di beni o di
 commercianti di valori mobiliari8, senza comprendere la possibilità di effettuare
 depositi presso di loro.
+
 Art. 3a9
 1 Oltre alle banche, solo gli enti ed istituti di diritto pubblico, come pure le casse, di
 
@@ -102,15 +106,13 @@ periodo più di 20 depositi del pubblico.
 
 a.
 
-i fondi ricevuti come controprestazione in virtù di un contratto relativo al
-trasferimento di proprietà o a prestazioni di servizi o consegnati a titolo di
+i fondi ricevuti come controprestazione in virtù di un contratto relativo al trasferimento di proprietà o a prestazioni di servizi o consegnati a titolo di
 garanzia;
 
 b.
 
 i prestiti in obbligazioni e altri titoli emessi secondo criteri unitari e in grande numero o diritti aventi la medesima funzione ma non incorporati in un
-titolo (diritti-valori), se i creditori vengono informati conformemente
-all’articolo 1156 del Codice delle obbligazioni10;
+titolo (diritti-valori), se i creditori vengono informati conformemente all’articolo 1156 del Codice delle obbligazioni10;
 
 c.
 
@@ -126,7 +128,7 @@ RU 1998 2828
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 RS 220
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 d.
 
@@ -134,8 +136,7 @@ d.
 
 i fondi la cui accettazione è vincolata ad un contratto di assicurazione sulla
 vita, di previdenza professionale o di altre forme previdenziali riconosciute
-conformemente all’articolo 82 della legge federale del 25 giugno 198211
-sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+conformemente all’articolo 82 della legge federale del 25 giugno 198211 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 4 Non sono considerati depositi del pubblico i depositi di:
 
@@ -145,8 +146,7 @@ banche svizzere ed estere o di altre imprese sottoposte a vigilanza statale;
 
 b.
 
-azionisti o soci del debitore aventi una partecipazione qualificata o di
-persone ad essi legate per motivi economici o familiari;
+azionisti o soci del debitore aventi una partecipazione qualificata o di persone ad essi legate per motivi economici o familiari;
 
 c.
 
@@ -165,9 +165,7 @@ di lavoro.
 Autorizzazione alla banca di esercitare l’attività
 
 Art. 4
-1 Il capitale minimo interamente liberato, prescritto dall’articolo 3 capoverso 2 lette-
-
-ra b della legge, deve ammontare ad almeno 10 milioni di franchi.13 Se la fondazione
+1 Il capitale minimo interamente liberato, prescritto dall’articolo 3 capoverso 2 lettera b della legge, deve ammontare ad almeno 10 milioni di franchi.13 Se la fondazione
 avviene mediante apporti in natura, un organo di revisione approvato dalla Commissione delle banche verifica il valore degli attivi e la somma dei passivi; parimenti
 avviene in caso di trasformazione di un’impresa in banca.
 2 In caso di trasformazione di un’impresa esistente in una banca, il capitale intera-
@@ -179,7 +177,6 @@ decide al riguardo di caso in caso.14
 
 11
 12
-
 13
 14
 15
@@ -218,8 +215,7 @@ Art. 5
 a.
 
 persone con sede o domicilio in Svizzera possono aprire nello Stato estero
-banche (società in proprio oppure sedi, succursali o agenzie di banche
-svizzere);
+banche (società in proprio oppure sedi, succursali o agenzie di banche svizzere);
 
 b.
 
@@ -247,6 +243,7 @@ b.
 per le società: gli statuti, un estratto del registro di commercio o un’attestazione corrispondente, una descrizione dell’attività, della situazione finanziaria e, all’occorrenza, della struttura del gruppo nonché indicazioni su procedimenti giudiziari e amministrativi conclusi o pendenti.
 
 2 Le domande di autorizzazione suppletive di cui all’articolo 3ter della legge e le
+
 informazioni sulle partecipazioni qualificate secondo l’articolo 3 capoversi 5 e 6
 della legge devono contenere le indicazioni richieste nel capoverso 1.
 3 Le persone che detengono una partecipazione qualificata devono consegnare alla
@@ -268,13 +265,13 @@ Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 199
 (RU 1995 253).
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
 
 2 L’elenco contiene indicazioni sull’identità e sulla quota di partecipazione degli
-azionisti con partecipazioni qualificate il giorno di chiusura nonché eventuali
-cambiamenti rispetto all’anno precedente.
+
+azionisti con partecipazioni qualificate il giorno di chiusura nonché eventuali cambiamenti rispetto all’anno precedente.
 3 Le indicazioni ed i documenti secondo l’articolo 6 capoversi 1 e 3 devono essere
 
 forniti inoltre riguardo agli azionisti che non erano stati annunciati in precedenza.
@@ -319,6 +316,7 @@ Art. 7
 regolamenti il campo materiale e geografico di attività.19
 2 ...20
 3 La sfera di attività e la sua estensione devono essere adeguate alle possibilità
+
 finanziarie e all’organizzazione amministrativa dell’istituto.
 4 La direzione effettiva della banca deve situarsi in Svizzera. Sono salve le istruzioni
 
@@ -346,6 +344,7 @@ Credito
 
 Art. 8
 1 Se lo scopo sociale e l’importanza degli affari esigono l’istituzione di un organo
+
 responsabile della direzione superiore, della vigilanza e del controllo, quest’ultimo
 deve constare di almeno 3 membri.
 2 Nessun membro dell’organo responsabile della direzione superiore, della vigilanza
@@ -361,19 +360,17 @@ cio, gestione patrimoniale e esecuzione delle transazioni. In singoli casi fonda
 Commissione delle banche può ammettere eccezioni o ordinare la separazione di
 ulteriori funzioni.
 2 La banca disciplina in un regolamento o in direttive interne i principi della gestione
-
 dei rischi nonché la competenza e la procedura di autorizzazione per gli affari a
 rischio. Essa deve in particolare rilevare, limitare e sorvegliare i rischi di mercato, di
 credito, di cedimento, di liquidazione, di liquidità e di immagine, nonché i rischi
 operativi e giuridici.
 3 La direzione riunisce tutta la documentazione relativa agli affari a rischio, neces-
 
-sari in sede decisionale e di sorveglianza. Questa documentazione deve altresì
-consentire all’organo di revisione di esprimere un giudizio attendibile sull’attività.
+sari in sede decisionale e di sorveglianza. Questa documentazione deve altresì consentire all’organo di revisione di esprimere un giudizio attendibile sull’attività.
 4 La banca provvede a istituire un efficace sistema di controllo interno. In particolare
+
 istituisce un organo di revisione interno indipendente dalla direzione (ispettorato). In
 singoli casi fondati la Commissione delle banche può esonerare la banca dall’obbligo di istituire un organo di revisione interno.
-
 Art. 10
 I banchieri privati devono inserire nel contratto di società o in un regolamento interno le disposizioni concernenti l’organizzazione della loro banca.
 
@@ -388,8 +385,7 @@ Fondi propri
 1 I fondi propri risultano dalla somma dei fondi propri di base (art. 11a; tier 1) con i
 
 fondi propri complementari (art. 11b; tier 2) e i fondi propri supplementari (art. 11c;
-tier 3), da cui si sottraggono le deduzioni di cui all’articolo 11d. I fondi propri
-22
+tier 3), da cui si sottraggono le deduzioni di cui all’articolo 11d. I fondi propri com22
 23
 
 6
@@ -399,22 +395,22 @@ mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16). Vedi anche le disp. fin. di
 detta modificaizone alla fine del presente tsto.
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
 
-complementari comprendono i fondi propri complementari superiori (art. 11b cpv. 1;
+plementari comprendono i fondi propri complementari superiori (art. 11b cpv. 1;
 upper tier 2) e i fondi propri complementari inferiori (art. 11b cpv. 2; lower tier 2).
 2 I fondi propri complementari e i fondi propri supplementari possono essere considerati complessivamente fino al 100 per cento al massimo dei fondi propri di base di
 cui all’articolo 11a. I fondi propri complementari inferiori possono essere considerati fino al 50 per cento al massimo dei fondi propri di base.
-3 I fondi propri supplementari possono servire unicamente a coprire i rischi di
-mercato di cui all’articolo 12l capoverso 1 e sono limitati al 250 per cento dei fondi
+3 I fondi propri supplementari possono servire unicamente a coprire i rischi di mer-
+
+cato di cui all’articolo 12l capoverso 1 e sono limitati al 250 per cento dei fondi
 propri di base utilizzati per la copertura dei rischi di mercato.
 4 I fondi propri complementari inferiori di cui all’articolo 11b capoverso 2 lettera a
 
 che non possono essere considerati a causa della deduzione cumulativa o del limite
-previsto dal capoverso 2 secondo periodo, sono computabili come fondi propri
-supplementari fino al 250 per cento dei fondi propri di base utilizzati per la copertura
+previsto dal capoverso 2 secondo periodo, sono computabili come fondi propri supplementari fino al 250 per cento dei fondi propri di base utilizzati per la copertura
 dei rischi di mercato, sempreché siano adempite le condizioni contemplate dall’articolo 11c.
 Art. 11a24
 
@@ -450,19 +446,19 @@ e.
 per banchieri privati (società individuali, società in nome collettivo e in
 accomandita) inoltre:
 1. il conto capitale, e
-2. gli averi dei soci illimitatamente responsabili, se da una dichiarazione
+2.25 gli averi dei soci illimitatamente responsabili, se da una dichiarazione
 scritta risulta irrevocabilmente che, in caso di liquidazione, fallimento o
-concordato, sono di grado posteriore ai crediti di tutti gli altri creditori e
-che non possono essere compensati da crediti della banca né garantiti da
-valori patrimoniali della stessa.
+procedura di risanamento, sono di grado posteriore ai crediti di tutti gli
+altri creditori e che non possono essere compensati da crediti della banca né garantiti da valori patrimoniali della stessa.
 
 2 Gli averi di cui alla lettera e numeri 1 e 2 possono essere considerati unicamente se
 
-in una dichiarazione scritta depositata presso l’ufficio di revisione, la banca si impegna a non ridurre nessuna delle due componenti del capitale sotto il limite del 120
-
-24
+in una dichiarazione scritta depositata presso l’ufficio di revisione, la banca si impe24
+25
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Nuovo testo giusta il n. I dell’O del 31 mar. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2777).
 
 7
 
@@ -470,12 +466,13 @@ Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1
 
 Credito
 
-per cento dei fondi propri necessari, senza preventiva approvazione dell’ufficio di
-revisione.
+gna a non ridurre nessuna delle due componenti del capitale sotto il limite del
+120 per cento dei fondi propri necessari, senza preventiva approvazione dell’ufficio
+di revisione.
 3 Dai fondi propri di base vanno dedotti:
 
-a.25 la posizione «long» netta, calcolata secondo l’articolo 12h, delle azioni
-proprie e degli altri titoli di partecipazione emessi dalla banca e da essa detenuti direttamente o indirettamente che non figurano nel portafoglio di negoziazione (art. 14 lett. e);
+a.26 la posizione «long» netta, calcolata secondo l’articolo 12h, delle azioni proprie e degli altri titoli di partecipazione emessi dalla banca e da essa detenuti
+direttamente o indirettamente che non figurano nel portafoglio di negoziazione (art. 14 lett. e);
 b.
 
 le perdite riportate e la perdita dell’esercizio corrente;
@@ -489,7 +486,7 @@ d.
 le differenze risultanti dal consolidamento del bilancio che non possono
 essere direttamente assegnate ad una voce dell’attivo (Goodwill).
 
-Art. 11b26
+Art. 11b27
 
 Fondi propri complementari
 
@@ -513,18 +510,16 @@ le riserve latenti contenute nella posta rettifiche di valore e accantonamenti,
 sempre che siano assegnate ad un conto speciale e designate come fondi
 propri. Il rapporto di revisione deve confermare che possono essere considerate come fondi propri complementari. Esse devono essere notificate spontaneamente alle autorità fiscali;
 
-c.27 le riserve di fluttuazione per rischi di credito: al massimo 1,25 per cento
-delle poste ponderate in funzione del rischio secondo l’articolo 12 capoverso
-2;
-d.28 le riserve latenti degli immobilizzi: al massimo la differenza tra il valore più
-elevato previsto dall’articolo 665 del Codice delle obbligazioni29 e il valore
+c.28 le riserve di fluttuazione per rischi di credito: al massimo 1,25 per cento delle poste ponderate in funzione del rischio secondo l’articolo 12 capoverso 2;
+d.29 le riserve latenti degli immobilizzi: al massimo la differenza tra il valore più
+elevato previsto dall’articolo 665 del Codice delle obbligazioni30 e il valore
 contabile, tenendo presente che l’importo computabile non può superare il
 45 per cento della differenza tra il valore di mercato e il valore contabile. Il
-25
 26
 27
 28
 29
+30
 
 8
 
@@ -534,47 +529,42 @@ Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Introdotta dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 RS 220
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
 
 rapporto di revisione deve confermare che tali riserve possono essere considerate come fondi propri complementari. Esse vanno notificate spontaneamente alle autorità fiscali.
 2 Fanno parte dei fondi propri complementari inferiori:
 
-a.
-
-i mutui concessi alla banca, inclusi prestiti obbligazionari con una durata
-iniziale di almeno cinque anni, se da una dichiarazione scritta risulta irrevocabilmente che in caso di liquidazione, fallimento o concordato sono di
-grado posteriore ai crediti di tutti gli altri creditori e che non possono essere
-compensati da crediti della banca né garantiti da valori patrimoniali della
-stessa. Nei cinque anni precedenti il rimborso, essi sono considerati tenendo
-conto di una deduzione cumulativa del 20 per cento all’anno dell’importo
-nominale iniziale. In caso di diritto di disdetta da parte del creditore, la fine
-determinante della durata del mutuo è data dalla scadenza più vicina;
-
+a.31 i mutui concessi alla banca, inclusi i prestiti obbligazionari con una durata
+iniziale di almeno cinque anni, se da una dichiarazione scritta risulta irrevocabilmente che in caso di liquidazione, di fallimento o di procedura di risanamento, sono di grado posteriore ai crediti di tutti gli altri creditori e che
+non possono essere compensati da crediti della banca né garantiti da valori
+patrimoniali della stessa. Nei cinque anni precedenti il rimborso essi sono
+considerati tenendo conto di una deduzione cumulativa del 20 per cento
+all’anno dell’importo nominale iniziale. In caso di diritto di disdetta da parte
+del creditore, la fine determinante della durata del mutuo è data dalla scadenza più vicina;
 b.
 
-per le banche cantonali: la lettera a si applica per analogia, sempre che i
-corrispondenti mutui di grado posteriore concessi alla banca non siano
-coperti da una garanzia dello Stato in seguito a rinuncia del creditore o per
-altri motivi;
+per le banche cantonali: la lettera a si applica per analogia, sempre che i corrispondenti mutui di grado posteriore concessi alla banca non siano coperti
+da una garanzia dello Stato in seguito a rinuncia del creditore o per altri
+motivi;
 
-c.30 per le società cooperative: il 50 per cento della somma dei versamenti
-suppletivi obbligatori riferiti ad un determinato importo per persona, sempre
-che vi sia una dichiarazione scritta irrevocabile dei soci giusta l’articolo 840
+c.32 per le società cooperative: il 50 per cento della somma dei versamenti suppletivi obbligatori riferiti ad un determinato importo per persona, sempre che
+vi sia una dichiarazione scritta irrevocabile dei soci giusta l’articolo 840
 capoverso 2 del Codice delle obbligazioni.
 3 La banca deve informare la Commissione delle banche, adducendone i motivi,
 
 qualora i suoi fondi considerati come fondi propri complementari inferiori secondo il
 capoverso 2 lettere a a b superino il 25 per cento dei fondi propri di base.
-Art. 11c31
+Art. 11c33
 
 Fondi propri supplementari
 
 Fanno parte dei fondi propri supplementari gli impegni che:
 
-30
 31
+32
+33
 
 a.
 
@@ -594,6 +584,8 @@ d.
 prevedono una clausola di sbarramento secondo cui non saranno pagati interessi né ammortamenti – nemmeno alla scadenza – se a causa di tale pagamento i fondi propri della banca dovessero scendere o rimanere al di sotto
 del minimo richiesto.
 
+Nuovo testo giusta il n. I dell’O del 31 mar. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2777).
 Vedi anche le disp. fin. della modificazione del 12 dic. 1994 alla fine del presente testo.
 Introdotto dal n. I dell’O del 12 dic. 1994 (RU 1995 253). Nuovo testo giusta il n. I dell’O
 dell’8 dic. 1997 (RU 1998 16).
@@ -604,7 +596,7 @@ dell’8 dic. 1997 (RU 1998 16).
 
 Credito
 
-Art. 11d32
+Art. 11d34
 
 Deduzioni
 
@@ -618,9 +610,7 @@ finanziario e dei crediti postergati nei confronti delle imprese interessate;
 
 b.
 
-delle partecipazioni, da non consolidare, a imprese operanti nel settore
-bancario o finanziario e dei crediti postergati nei confronti delle imprese
-interessate;
+delle partecipazioni, da non consolidare, a imprese operanti nel settore bancario o finanziario e dei crediti postergati nei confronti delle imprese interessate;
 
 c.
 
@@ -628,7 +618,7 @@ dei titoli di credito postergati non figuranti nel portafoglio di negoziazione
 (art. 14 lett. e), considerati come fondi propri complementari e fondi propri
 supplementari, emessi dalla banca e da essa detenuti direttamente o indirettamente.
 
-Art. 1233
+Art. 1235
 
 Condizioni in materia di fondi propri
 
@@ -636,7 +626,7 @@ Condizioni in materia di fondi propri
 
 spondere almeno alla somma dell’8 per cento delle poste ponderate in funzione del
 rischio di cui al capoverso 2 con i fondi propri necessari per la copertura dei rischi di
-mercato di cui al capoverso 5, dopo le deduzioni previste dall’articolo 13.34
+mercato di cui al capoverso 5, dopo le deduzioni previste dall’articolo 13.36
 2 Sono considerati poste ponderate in funzione del rischio:
 
 a.
@@ -671,14 +661,14 @@ capoverso 2 in relazione con l’articolo 12i;
 
 g.
 
-le posizioni nette in titoli propri e partecipazioni qualificate figuranti nel portafoglio di negoziazione (art. 14 lett. e) secondo l’articolo 12k.35
+le posizioni nette in titoli propri e partecipazioni qualificate figuranti nel portafoglio di negoziazione (art. 14 lett. e) secondo l’articolo 12k.37
 
 3 Indipendentemente dal genere di operazioni, ad una controparte dev’essere appli-
 
-cata in linea di massima la stessa aliquota di ponderazione del rischio. Questo prin32
-33
-34
+cata in linea di massima la stessa aliquota di ponderazione del rischio. Questo prin34
 35
+36
+37
 
 10
 
@@ -688,7 +678,7 @@ Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 199
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
 
@@ -698,14 +688,13 @@ una posta in funzione delle controparti, questa posta va ponderata con il 100 pe
 cento.
 4 I crediti che risultano da impegni di credito e non figurano fra gli attivi devono
 
-essere coperti come i crediti di cui all’articolo 12a.36
+essere coperti come i crediti di cui all’articolo 12a.38
 5 I fondi propri necessari per la copertura dei rischi di mercato comprendono:
 
 a.
 
-i fondi propri necessari per gli strumenti su tassi d’interesse e i titoli di
-partecipazione figuranti nel portafoglio di negoziazione (art. 14 lett. e),
-determinati secondo il metodo standardizzato di cui all’articolo 12m, sempreché non sia applicabile l’articolo 12l capoverso 2;
+i fondi propri necessari per gli strumenti su tassi d’interesse e i titoli di partecipazione figuranti nel portafoglio di negoziazione (art. 14 lett. e), determinati secondo il metodo standardizzato di cui all’articolo 12m, sempreché
+non sia applicabile l’articolo 12l capoverso 2;
 
 b.
 
@@ -715,12 +704,11 @@ della banca, determinati secondo il metodo standardizzato di cui all’articolo
 
 c.
 
-i fondi propri necessari per gli strumenti su tassi d’interesse e i titoli di
-partecipazione figuranti nel portafoglio di negoziazione (art. 14 lett. e)
-nonché per le divise, l’oro e le materie prime dell’insieme della banca,
-determinati secondo il metodo dei modelli di cui all’articolo 12o.37
+i fondi propri necessari per gli strumenti su tassi d’interesse e i titoli di partecipazione figuranti nel portafoglio di negoziazione (art. 14 lett. e) nonché
+per le divise, l’oro e le materie prime dell’insieme della banca, determinati
+secondo il metodo dei modelli di cui all’articolo 12o.39
 
-Art. 12a38
+Art. 12a40
 
 Ponderazione del rischio dei crediti in funzione della controparte
 
@@ -746,9 +734,9 @@ garanzia almeno di pari valore presso la banca;
 2.1 crediti nei confronti della Banca dei Regolamenti Internazionali;
 2.2 crediti nei confronti di banche multilaterali di sviluppo giusta l’articolo 14
 lettera b;
-36
-37
 38
+39
+40
 
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
@@ -780,12 +768,10 @@ a. immobili d’abitazione situati nei Paesi dell’OCSE fino a due terzi del
 valore venale,
 b. immobili agricoli fino a due terzi del valore venale, sempre che siano
 iscritti come tali nel registro fondiario svizzero;
-3.2 crediti con una durata residua superiore ad un anno e fino a tre anni nei
-confronti di banche con sede principale nei Paesi dell’OCSE;
+3.2 crediti con una durata residua superiore ad un anno e fino a tre anni nei confronti di banche con sede principale nei Paesi dell’OCSE;
 3.3 crediti con una durata residua fino ad un anno nei confronti di banche con
 sede principale in Paesi non appartenenti all’OCSE, compresi i saldi creditori secondo l’articolo 12f capoverso 2 lettera a;
-3.4 crediti postergati nei confronti di enti di diritto pubblico nei Paesi
-dell’OCSE;
+3.4 crediti postergati nei confronti di enti di diritto pubblico nei Paesi dell’OCSE;
 4
 
 75 per cento
@@ -806,7 +792,7 @@ mercato settimanale o, in presenza di situazioni straordinarie di mercato,
 
 12
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
 
@@ -831,9 +817,9 @@ con sede principale in Paesi non appartenenti all’OCSE;
 
 terzi di cui al capoverso 1 numeri 1 a 5, è applicabile la stessa aliquota di ponderazione del rischio dei crediti diretti nei confronti di terzi.
 3 Titoli di credito appartenenti ai portafogli destinati alla negoziazione, emessi da
-banche con sede principale nei Paesi dell’OCSE e negoziati in una borsa riconosciuta, sono considerati come crediti di durata non superiore ad un anno, indipendentemente dalla durata residua.
 
-Art. 12b39
+banche con sede principale nei Paesi dell’OCSE e negoziati in una borsa riconosciuta, sono considerati come crediti di durata non superiore ad un anno, indipendentemente dalla durata residua.
+Art. 12b41
 
 Ponderazione del rischio per attivi senza controparte
 
@@ -842,37 +828,31 @@ Gli attivi senza controparte devono essere ponderati nel seguente modo:
 
 0 per cento
 
-1.1 ... 40
-1.241 il saldo attivo del conto di compensazione, esposto a bilancio sotto altri
+1.1 ...42
+1.243 il saldo attivo del conto di compensazione, esposto a bilancio sotto altri
 attivi;
 2
 
 250 per cento
 
-2.1
-
-edifici bancari e partecipazioni a società immobiliari che detengono simili
+2.1 edifici bancari e partecipazioni a società immobiliari che detengono simili
 edifici;
-
 3
 
 375 per cento
 
-3.1
-
-altri immobili e partecipazioni ad altre società immobiliari;
-
+3.1 altri immobili e partecipazioni ad altre società immobiliari;
 4
 
 625 per cento
 
-4.142 gli altri immobilizzi materiali e immateriali, senza il goodwill, nonché gli
+4.144 gli altri immobilizzi materiali e immateriali, senza il goodwill, nonché gli
 investimenti da ammortare esposti a bilancio sotto altri attivi.
 
-39
-40
 41
 42
+43
+44
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Abrogato dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
@@ -882,16 +862,17 @@ Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 13
 
 952.02
-Art. 12c43
 
 Credito
+
+Art. 12c45
 
 Operazioni fuori bilancio
 
 Le operazioni fuori bilancio devono essere convertite nel loro equivalente di credito
 e infine ponderate con le aliquote definite in funzione della controparte previste
 dall’articolo 12a.
-Art. 12d44
+Art. 12d46
 
 Impegni eventuali e impegni irrevocabili
 
@@ -900,84 +881,71 @@ Impegni eventuali e impegni irrevocabili
 moltiplicando il valore nominale o il valore attuale di una determinata operazione
 con il relativo fattore di conversione del credito.
 2 Si applicano i seguenti fattori di conversione del credito:
-
 Fattore
 
 1
-1.1
-1.2
-1.3
-2
-2.1
-
-impegni mediante accreditivi su merci;
-impegni assunti mediante girata di effetti riscontati;
-garanzie su opere edili relative a costruzioni situate in Svizzera;
-0,5
-prestazioni di garanzie come garanzia d’offerente (bid bond), garanzia
-di fornitura e d’esecuzione (performance bond), comprese le garanzia
-su opere edili che non rientrano nel numero 1.3;
-altre garanzie, come avalli, fideiussioni e garanzie nonché altri impegni mediante accreditivi (standby letters of credit), che non sono
-destinate alla copertura del rischio del delcredere;
-approvazioni di credito scoperte, irrevocabili e non sfruttate, comprese
-le note issuance facilities, le revolving underwriting facilities e strumenti analoghi con un impegno fisso a scadenza residua di più di un
-anno;
-Garanzie sugli acconti versati per prestazioni;
-
-2.2
-2.3
-
-2.4
-3
-3.1
-
-1
-avalli, fideiussioni e garanzie come pure garanzie irrevocabili di crediti mediante accreditivo (standby letters of credit) per la copertura del
-rischio del credere;
-
-4
-4.1
-
-1,25
-
-5
-5.1
-
-2,5
-
-6
-6.1
-
-6,25
-
-43
-44
-
-14
 
 Strumento
 
 0,25
 
-impegni di versamento o di versamento suppletivo su azioni e altri
-titoli di partecipazione non esposti a bilancio sotto partecipazioni;
-impegni di versamento o di versamento suppletivo su azioni e altri
-titoli di partecipazione, nel caso di partecipazioni non consolidate;
-impegni di versamento o di versamento suppletivo su azioni e altri
-titoli di partecipazione, nel caso di partecipazioni consolidate.
+1.1 impegni mediante accreditivi su merci;
+1.2 impegni assunti mediante girata di effetti riscontati;
+1.3 garanzie su opere edili relative a costruzioni situate in Svizzera;
+2
+
+0,5
+
+2.1 prestazioni di garanzie come garanzia d’offerente (bid bond), garanzia di
+fornitura e d’esecuzione (performance bond), comprese le garanzia su opere
+edili che non rientrano nel numero 1.3;
+2.2 altre garanzie, come avalli, fideiussioni e garanzie nonché altri impegni
+mediante accreditivi (standby letters of credit), che non sono destinate alla
+copertura del rischio del delcredere;
+2.3 approvazioni di credito scoperte, irrevocabili e non sfruttate, comprese le
+note issuance facilities, le revolving underwriting facilities e strumenti analoghi con un impegno fisso a scadenza residua di più di un anno;
+2.4 Garanzie sugli acconti versati per prestazioni;
+3
+
+1
+
+3.1 avalli, fideiussioni e garanzie come pure garanzie irrevocabili di crediti
+mediante accreditivo (standby letters of credit) per la copertura del rischio
+del credere;
+4
+
+1,25
+
+4.1 impegni di versamento o di versamento suppletivo su azioni e altri titoli di
+partecipazione non esposti a bilancio sotto partecipazioni;
+5
+
+2,5
+
+5.1 impegni di versamento o di versamento suppletivo su azioni e altri titoli di
+partecipazione, nel caso di partecipazioni non consolidate;
+45
+46
+
+14
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 
 952.02
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
+6
+
+6,25
+
+6.1 impegni di versamento o di versamento suppletivo su azioni e altri titoli di
+partecipazione, nel caso di partecipazioni consolidate.
 3 Impegni eventuali per i quali la banca ha consegnato sottopartecipazioni possono
 
-essere ponderati, come crediti diretti, nei limiti della sottopartecipazione nei
-confronti dei rispettivi sottopartecipanti.
-Art.12e45
+essere ponderati, come crediti diretti, nei limiti della sottopartecipazione nei confronti dei rispettivi sottopartecipanti.
+Art.12e47
 
 Contratti a termine e opzioni comprate
 
@@ -985,15 +953,15 @@ Contratti a termine e opzioni comprate
 
 ste a bilancio), l’equivalente di credito può essere calcolato a scelta secondo il metodo di valutazione del prezzo di mercato o quello del rischio iniziale. Per le opzioni
 comprate va sempre applicato il metodo di valutazione del prezzo di mercato.
-2 Con il metodo di valutazione del prezzo di mercato, l’equivalente di credito è
+2 Con il metodo di valutazione del prezzo di mercato, l’equivalente di credito è cal-
 
-calcolato aggiungendo al valore di rimpiazzo (replacement value) del contratto un
-margine di sicurezza (add-on) per coprire il potenziale rischio di credito nel corso
-della durata residua del contratto. L’add-on può essere compensato, fino a concorrenza del suo importo, con un valore di rimpiazzo negativo del relativo contratto.
-3 Con il metodo di valutazione del rischio iniziale, l’equivalente del rischio di credito
+colato aggiungendo al valore di rimpiazzo (replacement value) del contratto un margine di sicurezza (add-on) per coprire il potenziale rischio di credito nel corso della
+durata residua del contratto. L’add-on può essere compensato, fino a concorrenza del
+suo importo, con un valore di rimpiazzo negativo del relativo contratto.
+3 Con il metodo di valutazione del rischio iniziale, l’equivalente del rischio di cre-
 
-risulta dalla moltiplicazione del valore nominale del contratto con il relativo fattore
-di conversione del credito.
+dito risulta dalla moltiplicazione del valore nominale del contratto con il relativo
+fattore di conversione del credito.
 4 Per contratti a termine ed opzioni comprate si applicano ad ogni valore di base i
 
 seguenti add-on e fattori di conversione del credito:
@@ -1005,7 +973,7 @@ Azioni
 Indici azionari
 Metalli preziosi
 (senza oro)
-Altre materie prime46
+Altre materie prime48
 
 Metodo di valutazione del prezzo
 di mercato
@@ -1075,10 +1043,9 @@ anno supplementare iniziato
 5 Per contratti su interesse è determinante la durata del valore di base, mentre per gli
 
 altri strumenti la durata del contratto.
-6 Add-on e fattori di conversione del credito sono calcolati secondo le basi seguenti:
 
-45
-46
+47
+48
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Nuova espressione giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
@@ -1088,6 +1055,8 @@ Nuova espressione giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 952.02
 
 Credito
+
+6 Add-on e fattori di conversione del credito sono calcolati secondo le basi seguenti:
 
 a.
 
@@ -1137,7 +1106,7 @@ costituiti in pegno o come garanzia almeno di pari valore;
 3. i contratti e la copertura sono valutati giornalmente al corso di mercato
 e sottostanno ad un margine call giornaliero.
 
-Art. 12f47
+Art. 12f49
 
 Compensazione (netting)
 
@@ -1146,20 +1115,22 @@ Compensazione (netting)
 compensare i valori positivi di rimpiazzo e gli add-on con i valori negativi di rimpiazzo risultanti da contratti a termine ed opzioni con la stessa controparte giusta il
 capoverso 2, sempre che con questa controparte sia stato stipulato un accordo bilaterale di cui si possa dimostrare che è riconosciuto e può essere eseguito nell’ambito
 dei seguenti ordinamenti giuridici:
-a.
 
-47
+49
 
 16
+
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+
+Banche e casse di risparmio – O
+
+952.02
+
+a.
 
 la legislazione dello Stato in cui la controparte ha sede e, se la succursale
 estera di un’impresa partecipa all’operazione, anche il diritto vigente nella
 sede della succursale; e
-Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-
-Banche e casse di risparmio - O
-
-952.02
 
 b.
 
@@ -1192,32 +1163,29 @@ pagamenti (payment-netting) secondo cui al giorno della scadenza si determina il
 pagato solo questo saldo.
 
 3 La compensazione secondo il capoverso 2 non è ammessa se l’accordo contiene
+
 una disposizione che consente alla parte non morosa di effettuare solo pagamenti
 limitati, o di non effettuarne alcuno, in favore della parte morosa, anche se quest’ultima beneficia di un saldo creditore (clausola di abbandono; walk-away-clause).
-
-Art. 12g48
+Art. 12g50
 
 Operazioni di mutuo e di pensione («repo») su valori mobiliari e
-materie prime49
+materie prime51
 
 Per quanto riguarda la copertura del rischio di credito nell’ambito di operazioni di
 mutuo e di pensione su valori mobiliari e materie prime, dev’essere coperta con
 fondi propri solo la differenza tra la garanzia e la posta valori mobiliari o materie
-prime, se tutte le seguenti condizioni sono adempite:50
-a.51 la copertura è costituita da depositi in contanti dati in pegno o come garanzia
+prime, se tutte le seguenti condizioni sono adempite:52
+a.53 la copertura è costituita da depositi in contanti dati in pegno o come garanzia
 almeno di pari valore, da valori mobiliari e materie prime negoziati in una
 borsa riconosciuta o su un mercato rappresentativo;
-b.52 sia la copertura sia la posta valori mobiliari o materie prime sono valutate
+b.54 sia la copertura sia la posta valori mobiliari o materie prime sono valutate
 giornalmente al corso di mercato;
-c.
 
-48
-49
 50
 51
 52
-
-eventuali coperture eccedenti o mancanti nei confronti della garanzia convenuta inizialmente sono corrette mediante compensazioni giornaliere o modificazioni dei depositi. In caso di inadempienza dell’obbligo di versamenti
+53
+54
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
@@ -1228,12 +1196,15 @@ Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 17
 
 952.02
+c.
 
 Credito
 
+eventuali coperture eccedenti o mancanti nei confronti della garanzia convenuta inizialmente sono corrette mediante compensazioni giornaliere o modificazioni dei depositi. In caso di inadempienza dell’obbligo di versamenti
 suppletivi, le operazioni sono liquidate nel lasso di tempo usuale per le borse
 di opzioni e futures.
-Art. 12h53
+
+Art. 12h55
 
 Calcolo della posizione netta
 
@@ -1279,7 +1250,7 @@ accantonamenti va dedotto dalla posizione netta.
 3 Per le posizioni che non figurano nel portafoglio di negoziazione (art. 14 lett. e),
 
 occorre considerare il valore contabile dell’effettivo fisicamente disponibile.
-Art. 12i54
+Art. 12i56
 
 Ponderazione del rischio delle posizioni nette non figuranti nel portafoglio di negoziazione e di quelle figuranti nel portafoglio di negoziazione secondo l’articolo 12l capoverso 2 («de minimis»)
 
@@ -1292,11 +1263,8 @@ del rischio è identica, la posizione netta dev’essere coperta da fondi propri
 2 Per gli strumenti su tassi d’interesse, la posizione netta per emittente dev’essere
 
 ponderata secondo le aliquote previste dall’articolo 12a capoverso 1; tuttavia, gli
-strumenti su tassi d’interesse postergati e negoziati in una borsa riconosciuta
-possono essere ponderati per metà. I titoli di partecipazione devono essere ponderati
-per ogni emittente come segue:
-53
-54
+55
+56
 
 18
 
@@ -1305,25 +1273,27 @@ dell’8 dic. 1997 (RU 1998 16).
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
 
+strumenti su tassi d’interesse postergati e negoziati in una borsa riconosciuta possono essere ponderati per metà. I titoli di partecipazione devono essere ponderati per
+ogni emittente come segue:
 1
 
 125 per cento
 1.1 azioni e altri titoli di partecipazione negoziati in una borsa riconosciuta
 e non esposti a bilancio sotto partecipazioni;
 1.2 quote di fondi d’investimento svizzeri e stranieri di cui è autorizzata la
-distribuzione al pubblico in Svizzera e il cui regolamento prevede un obbligo di riscatto giornaliero delle quote;
+distribuzione al pubblico in Svizzera e il cui regolamento prevede un
+obbligo di riscatto giornaliero delle quote;
 1.3 quote di fondi d’investimento immobiliare negoziati in una borsa riconosciuta.
 
 2
 
 250 per cento
 2.1 azioni e altri titoli di partecipazione non negoziati in una borsa riconosciuta e non esposti a bilancio sotto partecipazioni;
-2.2 quote di fondi d’investimento svizzeri e stranieri di cui non è autorizzata la distribuzione al pubblico in Svizzera o il cui regolamento non
-prevede alcun obbligo di riscatto giornaliero delle quote;
+2.2 quote di fondi d’investimento svizzeri e stranieri di cui non è autorizzata la distribuzione al pubblico in Svizzera o il cui regolamento non prevede alcun obbligo di riscatto giornaliero delle quote;
 2.3 quote di fondi d’investimento immobiliare non negoziati in una borsa
 riconosciuta.
 
@@ -1333,10 +1303,9 @@ riconosciuta.
 3.1 partecipazioni che non devono essere consolidate, salvo le partecipazioni nel settore bancario e finanziario;
 3.2 azioni e altri titoli di partecipazione esposti a bilancio sotto investimenti
 finanziari, sempreché da soli o con i titoli esposti a bilancio sotto partecipazioni o con quelli figuranti nel portafoglio di negoziazione (art. 14
-lett. e) costituiscano una partecipazione qualificata ai sensi dell’articolo
-3 capoverso 2 lettera cbis della legge.
+lett. e) costituiscano una partecipazione qualificata ai sensi dell’articolo 3 capoverso 2 lettera cbis della legge.
 
-Art. 12k55
+Art. 12k57
 
 Titoli propri e partecipazioni qualificate figuranti nel portafoglio
 di negoziazione
@@ -1347,8 +1316,8 @@ un’aliquota di 1250 per cento:
 a.
 
 azioni proprie e altri titoli di partecipazione emessi dalla banca e da essa
-detenuti direttamente o indirettamente nel portafoglio di negoziazione (art.
-14 lett. e);
+detenuti direttamente o indirettamente nel portafoglio di negoziazione
+(art. 14 lett. e);
 
 b.
 
@@ -1357,12 +1326,8 @@ direttamente o indirettamente nel portafoglio di negoziazione (art. 14 lett. e).
 
 2 Le posizioni nette in azioni e altri titoli di partecipazione figuranti nel portafoglio
 
-di negoziazione (art. 14 lett. e) devono essere ponderate secondo un’aliquota di 250
-per cento, sempreché tali titoli costituiscano, da soli o con quelli esposti a bilancio
-sotto investimenti finanziari o partecipazioni, una partecipazione qualificata ai sensi
-dell’articolo 3 capoverso 2 lettera cbis della legge.
-
-55
+di negoziazione (art. 14 lett. e) devono essere ponderate secondo un’aliquota di
+250 per cento, sempreché tali titoli costituiscano, da soli o con quelli esposti a bilan57
 
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 
@@ -1372,21 +1337,23 @@ Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 
 Credito
 
-Art. 12l 56
+cio sotto investimenti finanziari o partecipazioni, una partecipazione qualificata ai
+sensi dell’articolo 3 capoverso 2 lettera cbis della legge.
+Art. 12l 58
 
 Poste con rischio di mercato
 
 1 I fondi propri necessari per coprire i rischi di mercato degli strumenti su tassi
 
-d’interesse e dei titoli di partecipazione figuranti nel portafoglio di negoziazione (art.
-14 lett. e) nonché per le divise, l’oro e le materie prime dell’insieme della banca
+d’interesse e dei titoli di partecipazione figuranti nel portafoglio di negoziazione
+(art. 14 lett. e) nonché per le divise, l’oro e le materie prime dell’insieme della banca
 sono calcolate, a scelta, secondo il metodo standardizzato o il metodo dei modelli.
 2 La banca può calcolare i fondi propri necessari per gli strumenti su tassi d’interesse
 
 e i titoli di partecipazione figuranti nel portafoglio di negoziazione (art. 14 lett. e)
 secondo gli articoli 12a-12k, sempreché non vengano superati i valori limite stabiliti
 dalle direttive della Commissione delle banche («regola de minimis»).
-Art. 12m57
+Art. 12m59
 
 Metodo standardizzato di calcolo del rischio di mercato degli
 strumenti su tassi d’interesse e dei titoli di partecipazione figuranti
@@ -1397,8 +1364,7 @@ metodo standardizzato i fondi propri necessari per la copertura del rischio spec
 del rischio generale di mercato vanno calcolati separatamente.
 2 I fondi propri necessari per coprire il rischio specifico degli strumenti su tassi
 
-d’interesse risultano dalla moltiplicazione della posizione netta per emittente,
-calcolata secondo l’articolo 12h, con le aliquote seguenti:
+d’interesse risultano dalla moltiplicazione della posizione netta per emittente, calcolata secondo l’articolo 12h, con le aliquote seguenti:
 1
 
 0 per cento
@@ -1427,26 +1393,26 @@ il metodo delle scadenze o il metodo della durata.
 4 I fondi propri necessari per coprire il rischio specifico dei titoli di partecipazione
 ammontano all’8 per cento delle posizioni nette per emittente calcolate secondo
 l’articolo 12h. Per i portafogli azionari diversificati e liquidi ai sensi dell’articolo 14
-lettera h, tali fondi ammontano al 4 per cento della posizione netta per emittente
-secondo l’articolo 12h; per i contratti su indici azionari, al 2 per cento.
 
-56
-57
+58
+59
 
 20
 
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
 
+lettera h, tali fondi ammontano al 4 per cento della posizione netta per emittente
+secondo l’articolo 12h; per i contratti su indici azionari, al 2 per cento.
 5 I fondi propri necessari per coprire il rischio generale di mercato dei titoli di parte-
 
 cipazione corrispondono all’8 per cento della posizione netta per mercato nazionale
 o per area valutaria unitaria.
-Art. 12n58
+Art. 12n60
 
 Metodo standardizzato di calcolo del rischio di mercato delle divise,
 dell’oro e delle materie prime
@@ -1459,10 +1425,10 @@ delle posizioni «short» nette. È determinante il valore più elevato.
 posizione netta.
 3 I fondi propri necessari per coprire le poste in materie prime corrispondono alla
 
-somma del 20 per cento della posizione netta per gruppo di materie prime con il 3
-per cento della posizione lorda per gruppo di materie prime (somma dei valori
+somma del 20 per cento della posizione netta per gruppo di materie prime con il
+3 per cento della posizione lorda per gruppo di materie prime (somma dei valori
 assoluti delle posizioni «long» e «short»).
-Art. 12o59
+Art. 12o61
 
 Metodo dei modelli per il calcolo del rischio di mercato
 
@@ -1479,7 +1445,7 @@ fattore stabilito singolarmente per ciascun istituto dalla Commissione delle ban
 Il fattore di moltiplicazione ammonta almeno a tre unità e dipende dall’adempimento
 delle esigenze minime e dall’esattezza delle previsioni del modello di aggregazione
 del rischio dell’istituto.
-Art 12p60
+Art 12p62
 
 Direttive della Commissione delle banche
 
@@ -1487,21 +1453,14 @@ Nella determinazione dei fondi propri necessari per la copertura dei rischi di m
 secondo il metodo standardizzato e il metodo dei modelli e delle esigenze in materia
 di fondi propri consolidati, vanno osservate le direttive della Commissione delle
 banche.
-Art. 1361
 
-Deduzioni dai fondi propri necessari
-
-Dal totale dei fondi propri necessari si detrae:
-
-58
-59
 60
 61
+62
 
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
-Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 
 21
 
@@ -1509,18 +1468,21 @@ Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 199
 
 Credito
 
-a.62 per tutte le banche, il 6 per cento delle rettifiche di valore e degli accantonamenti esposti nel passivo del bilancio per la copertura di poste per le quali
+Art. 1363
+
+Deduzioni dai fondi propri necessari
+
+Dal totale dei fondi propri necessari si detrae:
+a.64 per tutte le banche, il 6 per cento delle rettifiche di valore e degli accantonamenti esposti nel passivo del bilancio per la copertura di poste per le quali
 sono necessari fondi propri, dedotte le riserve latenti considerate secondo
-l’articolo 11b capoverso 1 lettera b e le rettifiche di valore esposte nel
-passivo e considerate per calcolare la posizione netta di cui all’articolo 12h
+l’articolo 11b capoverso 1 lettera b e le rettifiche di valore esposte nel passivo e considerate per calcolare la posizione netta di cui all’articolo 12h
 capoverso 2;
 b.
 
-per le banche cantonali i cui impegni non postergati sono garantiti dal
-Cantone, al massimo un ulteriore 12,5 per cento dei fondi propri necessari,
-sempre che questi non siano controbilanciati da impegni postergati considerati giusta l’articolo 11b capoverso 2 lettera b.
+per le banche cantonali i cui impegni non postergati sono garantiti dal Cantone, al massimo un ulteriore 12,5 per cento dei fondi propri necessari, sempre che questi non siano controbilanciati da impegni postergati considerati
+giusta l’articolo 11b capoverso 2 lettera b.
 
-Art. 13a63
+Art. 13a65
 
 Consolidamento dei fondi propri
 
@@ -1535,14 +1497,11 @@ la banca detiene direttamente o indirettamente più della metà dei voti di un�
 operante nel settore bancario o finanziario o di una società immobiliare con sede in
 Svizzera o all’estero oppure se essa esercita in altro modo un influsso dominante
 sulle stesse.
-3 Se
+3 Se imprese dominate del settore bancario o finanziario, prese singolarmente o
 
-imprese dominate del settore bancario o finanziario, prese singolarmente o
 complessivamente, esercitano un’influenza irrilevante per il rispetto delle prescrizioni sui fondi propri a causa della loro relazione con la banca o delle loro dimensioni o attività, la banca può, con l’approvazione dell’ufficio di revisione, rinunciare
-ad includerle nel consolidamento o ad allestire un calcolo consolidato dei fondi
-propri. La Commissione delle banche può dispensare dal consolidamento dei fondi
-propri taluni sottogruppi se il gruppo principale sottostà, dal canto suo, ad un’adeguata vigilanza su base consolidata.
-
+ad includerle nel consolidamento o ad allestire un calcolo consolidato dei fondi propri. La Commissione delle banche può dispensare dal consolidamento dei fondi propri taluni sottogruppi se il gruppo principale sottostà, dal canto suo, ad un’adeguata
+vigilanza su base consolidata.
 4 L’obbligo di consolidamento è inoltre dato se la banca esercita un influsso domi-
 
 nante unitamente ad altri azionisti o soci non compresi nel consolidamento, sempre
@@ -1552,27 +1511,28 @@ sia giuridicamente obbligata o di fatto costretta a sostenere l’impresa collet
 proporzione alla sua quota di capitale.
 5 Le società sottoposte al consolidamento conformemente ai capoversi 1 e 2 sono
 
-considerate di principio secondo il metodo del consolidamento integrale. Le partecipazioni minoritarie alle imprese ai sensi del capoverso 4 devono essere considerate
-secondo il metodo del consolidamento proporzionale. Le partecipazioni pari al 50
-
-62
-63
+considerate di principio secondo il metodo del consolidamento integrale. Le parteci63
+64
+65
 
 22
 
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
 
-per cento ciascuna dei voti, detenute con un secondo azionista o socio, possono
+pazioni minoritarie alle imprese ai sensi del capoverso 4 devono essere considerate
+secondo il metodo del consolidamento proporzionale. Le partecipazioni pari al
+50 per cento ciascuna dei voti, detenute con un secondo azionista o socio, possono
 essere considerate secondo il consolidamento integrale o proporzionale.
-6 Con l’approvazione della Commissione delle banche, le partecipazioni di oltre il 50
+6 Con l’approvazione della Commissione delle banche, le partecipazioni di oltre il
 
-per cento dei voti possono essere consolidate secondo il metodo proporzionale, se si
-è stabilito contrattualmente che:
+50 per cento dei voti possono essere consolidate secondo il metodo proporzionale, se
+si è stabilito contrattualmente che:
 a.
 
 il sostegno della società sottoposta al consolidamento si limita alla quota da
@@ -1584,16 +1544,16 @@ gli altri azionisti o soci si impegnano ad un sostegno proporzionale alla loro
 quota e giuridicamente e finanziariamente sono in grado di farlo.
 
 7 In casi particolari, la Commissione delle banche può, in deroga al capoverso 1,
+
 dispensare, completamente o in parte, le banche dall’osservare le prescrizioni sui
 fondi propri su base individuale, segnatamente se un’organizzazione centrale soddisfa le condizioni dell’articolo 4 capoverso 3.
-
-Art. 13b64
+Art. 13b66
 
 Attestazione dei fondi propri
 
 1 L’attestazione dei fondi propri dev’essere allestita di volta in volta entro un termine
 
-di due mesi secondo un modulo stabilito dalla Commissione delle banche e consegnato alla Banca nazionale svizzera:65
+di due mesi secondo un modulo stabilito dalla Commissione delle banche e consegnato alla Banca nazionale svizzera:67
 a.
 
 trimestralmente su base individuale;
@@ -1609,23 +1569,21 @@ adempia le condizioni relative ai fondi propri.
 
 internazionale ai sensi dell’articolo 14 lettera c di presentarle un calcolo dei fondi
 propri computabili e necessari su base consolidata secondo le norme minime vigenti
-del Comitato di Basilea sul controllo delle banche.66
-Art. 1467
+del Comitato di Basilea sul controllo delle banche.68
+Art. 1469
 
 Definizioni
 
 Secondo gli articoli 12 a 13b si intende per:
-a.68 Paesi dell’OCSE:
+a.70 Paesi dell’OCSE:
 1. i Paesi che sono membri a tutti gli effetti dell’Organizzazione per la
 cooperazione e lo sviluppo economici;
-2. i Paesi che hanno concluso speciali accordi di credito con il Fondo
-monetario internazionale nell’ambito degli Accordi generali di credito;
 
-64
-65
 66
 67
 68
+69
+70
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
@@ -1640,6 +1598,11 @@ Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 952.02
 
 Credito
+
+2.
+
+i Paesi che hanno concluso speciali accordi di credito con il Fondo
+monetario internazionale nell’ambito degli Accordi generali di credito;
 
 fatti salvi i Paesi che hanno convertito il loro debito estero nel corso dei cinque
 anni precedenti e i Paesi il cui rating per gli impegni a lungo termine in valuta
@@ -1680,27 +1643,31 @@ un mercato organizzato che pubblica regolarmente le quotazioni, nel quale
 almeno tre market-maker indipendenti gli uni dagli altri allestiscono di
 regola bollettini giornalieri.
 
-e.69 portafoglio di negoziazione:
+e.71 portafoglio di negoziazione:
 il portafoglio di negoziazione si compone di posizioni che soddisfano tutte le
 condizioni seguenti:
 1. la banca gestisce le posizioni in modo attivo e con l’intenzione di
 approfittare delle fluttuazioni dei prezzi di mercato,
 2. la banca intende conservare a breve termine i rischi di posizione,
-3. i rischi di posizione possono essere negoziati in una borsa riconosciuta
-o su un mercato rappresentativo,
-4. le posizioni sono valutate giornalmente al prezzo di mercato;
 
-69
+71
 
 24
 
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
-f.70
+3.
+4.
+
+f.72
 
 952.02
+
+i rischi di posizione possono essere negoziati in una borsa riconosciuta
+o su un mercato rappresentativo,
+le posizioni sono valutate giornalmente al prezzo di mercato;
 
 strumenti qualificati su tassi d’interesse:
 strumenti su tassi d’interesse che soddisfano uno dei criteri seguenti:
@@ -1708,13 +1675,12 @@ strumenti su tassi d’interesse che soddisfano uno dei criteri seguenti:
 due agenzie di rating riconosciute dalla Commissione delle banche, o
 2. il rating «investment grade» o un rating superiore attribuito da
 un’agenzia di rating riconosciuta dalla Commissione delle banche,
-sempreché un’altra agenzia riconosciuta dalla Commissione delle
-banche non abbia attribuito un rating inferiore, o
+sempreché un’altra agenzia riconosciuta dalla Commissione delle banche non abbia attribuito un rating inferiore, o
 3. senza rating ma con un rendimento alla scadenza e una durata residua
 paragonabili a quelli dei titoli con un rating «investment grade», sempreché un titolo di tale emittente sia negoziato in una borsa riconosciuta
 o su un mercato rappresentativo ai sensi dell’articolo 14 lettera d;
 
-g.71
+g.73
 
 strumenti su tassi d’interesse «high yield»:
 strumenti su tassi d’interesse che soddisfano uno dei criteri seguenti:
@@ -1727,7 +1693,7 @@ paragonabili a quelli di titoli con rating quali «Caa», «CCC» o un rating
 inferiore, per strumenti su tassi d’interesse a lungo termine, oppure con
 un rating equivalente per strumenti su tassi d’interesse a breve termine;
 
-h.72
+h.74
 
 portafoglio azionario diversificato e liquido:
 un portafoglio è considerato diversificato e liquido se:
@@ -1735,13 +1701,13 @@ un portafoglio è considerato diversificato e liquido se:
 portafoglio complessivo e
 2. le azioni sono quotate in borsa.
 
-Art. 14a73
+Art. 14a75
 L’articolo 4 capoverso 2bis della legge non è applicabile se:
 
-70
-71
 72
 73
+74
+75
 
 a.
 
@@ -1752,10 +1718,6 @@ b.
 sono stati rilevati valori mobiliari per la durata normale di un’operazione
 d’emissione; oppure
 
-c.
-
-la differenza tra il valore contabile e i limiti massimi stabiliti per le partecipazioni è interamente coperta da fondi propri liberi che possono essere considerati.
-
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
@@ -1764,8 +1726,11 @@ Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1
 25
 
 952.02
+c.
 
 Credito
+
+la differenza tra il valore contabile e i limiti massimi stabiliti per le partecipazioni è interamente coperta da fondi propri liberi che possono essere considerati.
 
 5
 
@@ -1774,10 +1739,10 @@ Liquidità
 Art. 15
 Sono disponibilità secondo l’articolo 4 della legge l’esistenza in cassa, l’avere in
 conto giro e l’avere in conto corrente postale.
-Art. 1674
+Art. 1676
 1 Come attivi facilmente realizzabili ai sensi dell’articolo 4 della legge valgono al
 
-valore contabile:75
+valore contabile:77
 a.
 
 gli effetti cambiari, le rescrizioni, le obbligazioni e i crediti iscritti nel libro
@@ -1793,7 +1758,7 @@ c.
 i titoli di credito che possono essere scontati o costituiti in pegno presso la
 banca centrale del Paese di una succursale estera;
 
-d.76 obbligazioni, rescrizioni e altri titoli di Stati esteri e di altri enti di diritto
+d.78 obbligazioni, rescrizioni e altri titoli di Stati esteri e di altri enti di diritto
 pubblico se sono negoziati su un mercato rappresentativo;
 e.
 
@@ -1802,48 +1767,44 @@ scadenti entro sei mesi;
 
 f.
 
-i metalli preziosi (oro, argento, platino, palladio) e gli averi in metalli
-preziosi, scadenti entro un mese, previa deduzione degli impegni corrispondenti;
+i metalli preziosi (oro, argento, platino, palladio) e gli averi in metalli preziosi, scadenti entro un mese, previa deduzione degli impegni corrispondenti;
 
 g.
 
-i conti correnti debitori e le anticipazioni fisse, scadenti entro un mese
-coperti da valori accettati in pegno dalla Banca nazionale;
+i conti correnti debitori e le anticipazioni fisse, scadenti entro un mese coperti da valori accettati in pegno dalla Banca nazionale;
 
 h.
 
-l’eccedente degli attivi facilmente realizzabili (art. 16a) sugli impegni a
-breve scadenza da compensare (art. 17a).
+l’eccedente degli attivi facilmente realizzabili (art. 16a) sugli impegni a breve scadenza da compensare (art. 17a).
 
 2 Gli attivi facilmente realizzabili costituiti da un credito verso un debitore estero
 
 non possono essere considerati se non in quanto ne sia assicurato il pagamento in
 moneta svizzera o il trasferimento in Svizzera dei pagamenti da fare in valuta estera.
-3 Gli
+3 Gli attivi facilmente realizzabili costituiti in pegno devono essere dedotti, per
 
-attivi facilmente realizzabili costituiti in pegno devono essere dedotti, per
 quanto garantiscano impegni assunti, incluso il margine di copertura.
-Art. 16a77
 
-Sono considerati attivi da compensare facilmente realizzabili se scadono nel termine
-di un mese:
-a.
-74
-75
 76
 77
+78
 
 26
 
-gli averi in banca a vista o a termine;
 Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988 (RU 1988 106).
 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-Introdotto dal n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988 (RU 1988 106).
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
+
+Art. 16a79
+Sono considerati attivi da compensare facilmente realizzabili se scadono nel termine
+di un mese:
+a.
+
+gli averi in banca a vista o a termine;
 
 b.
 
@@ -1852,16 +1813,15 @@ inclusi all’articolo 16;
 
 c.
 
-i crediti contabili a breve termine; crediti contabili a breve termine sono
-crediti non garantiti, della durata fissa di un anno al massimo, nei confronti
-di debitori di primordine, i quali hanno in circolazione obbligazioni, notes o
+i crediti contabili a breve termine; crediti contabili a breve termine sono crediti non garantiti, della durata fissa di un anno al massimo, nei confronti di
+debitori di primordine, i quali hanno in circolazione obbligazioni, notes o
 valori del mercato monetario;
 
 d.
 
 tutti gli averi iscritti al bilancio come altre poste dell’attivo.
 
-Art. 1778
+Art. 1780
 Sono considerati impegni a breve scadenza secondo l’articolo 4 della legge:
 a.
 
@@ -1878,7 +1838,7 @@ c.
 il 15 per cento dei depositi su libretti o conti di risparmio e di deposito o su
 conti simili con un limite di prelevamento (senza i fondi di previdenza vincolati).
 
-Art. 17a79
+Art. 17a81
 1 Sono considerati impegni a breve scadenza da compensare se scadono nel termine
 
 di un mese:
@@ -1910,18 +1870,14 @@ tutti gli impegni iscritti al bilancio come altre poste del passivo.
 
 essere dedotti previamente dall’ammontare degli impegni a breve scadenza e non
 sono calcolati nella compensazione.
-Art. 1880
-1 Il totale delle disponibilità e degli attivi facilmente realizzabili deve rappresentare
 
-costantemente almeno il 33 per cento degli impegni a breve scadenza.
-
-78
 79
 80
+81
 
-Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988 (RU 1988 106).
 Introdotto dal n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988 (RU 1988 106).
 Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988 (RU 1988 106).
+Introdotto dal n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988 (RU 1988 106).
 
 27
 
@@ -1929,22 +1885,25 @@ Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 198
 
 Credito
 
+Art. 1882
+1 Il totale delle disponibilità e degli attivi facilmente realizzabili deve rappresentare
+
+costantemente almeno il 33 per cento degli impegni a breve scadenza.
 2 La banca informa l’ufficio di revisione se i suoi impegni a vista e scadenti entro un
 
 mese nei confronti di un cliente o d’una banca superano il 10 per cento del totale degli
 impegni a vista non compensati, scadenti entro un mese. I depositi giusta l’articolo 17
-lettera c sono presi in considerazione soltanto nei limiti della percentuale ivi indicata.81
+lettera c sono presi in considerazione soltanto nei limiti della percentuale ivi indicata.83
 Gli impegni nei confronti di società giuridicamente indipendenti e persone fisiche
 che, per il tramite del capitale di partecipazione, conseguono un’interdipendenza
 superiore al 50 per cento, sono considerati formanti un’unica entità.
 3 Le banche provvedono ad un’adeguata liquidità del gruppo nel senso dell’articolo
 
 12 capoverso 2.
-Art. 1982
+Art. 1984
 1 Nel corso di un mese (dal 20 d’ogni mese al 19 del mese successivo) le disponibi-
 
-lità in franchi svizzeri devono ammontare in media almeno a una determinata
-percentuale83 dei seguenti impegni, espressi in franchi svizzeri:
+lità in franchi svizzeri devono ammontare in media almeno a una determinata percentuale85 dei seguenti impegni, espressi in franchi svizzeri:
 a.
 
 debiti a vista o che scadono entro tre mesi presso banche (senza gli impegni
@@ -1965,51 +1924,48 @@ fondi di previdenza vincolati).
 Dipartimento federale delle finanze su proposta della Commissione delle banche e
 della Banca nazionale.
 3 Gli impegni sono calcolati come media dei valori costatati alla fine dei tre mesi che
-
 precedono il periodo di copertura.
 4 Per sorvegliare la liquidità conformemente al capoverso 1, la Commissione delle
 
 banche si avvale della collaborazione della Banca nazionale.
-Art. 2084
-Le banche compilano periodicamente i seguenti prospetti della loro liquidità
-conformemente ai moduli dell’allegato I:
 
-81
 82
 83
 84
+85
 
 28
 
+Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988 (RU 1988 106).
 RU 1988 1064
 Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
 (RU 1988 106).
 Ora il tasso applicabile alla liquidità di cassa ammonta al 2,5 per cento (art. 1 cpv. 1
 dell’O del DFF del 26 nov. 1987 che stabilisce i tassi applicabili alle liquidità di cassa
 delle banche RS 952.025).
-Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
-(RU 1988 106).
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
+952.02
+
+Art. 2086
+Le banche compilano periodicamente i seguenti prospetti della loro liquidità conformemente ai moduli dell’allegato I:
 a.
 
-mensilmente85, per la liquidità di cassa (art. 19);
+mensilmente87, per la liquidità di cassa (art. 19);
 
 b.
 
-trimestralmente86, per la liquidità globale (art. 18).
+trimestralmente88, per la liquidità globale (art. 18).
 
-687
-
-952.02
+689
 
 Ripartizione dei rischi
 
 Art. 21
 1 Un grande rischio è dato qualora una posta rischio calcolata secondo l’articolo 21d
 raggiunga o superi nei confronti di una controparte il 10 per cento dei fondi propri
-disponibili della banca in virtù degli articoli 11a-11d.88
+disponibili della banca in virtù degli articoli 11a-11d.90
 2 La banca allestisce trimestralmente un elenco di tutti i grandi rischi esistenti alle
 
 scadenze scelte e lo consegna al suo organo competente per la direzione superiore, la
@@ -2027,33 +1983,23 @@ finanziario di cui fa parte, o una società controllata dalla banca ma che non n
 consolidamento, il grande rischio è designato nell’elenco con la voce generale «operazioni con il gruppo». Sono parimenti annunciate le parti della posta rischio operazioni con il gruppo escluse dal limite massimo conformemente agli articoli 21a
 capoverso 2 e 22 capoverso 2 lettera b.
 5 I grandi rischi ai sensi dell’articolo 21a capoverso 5 sono annunciati prima della
+
 deduzione dei fondi propri liberamente disponibili considerati dalla banca.
 
-Art. 21a
-
-Limite massimo applicabile ai grandi rischi
-
-1 Una posta rischio non deve superare il 25 per cento dei fondi propri disponibili
-
-della banca in virtù degli articoli 11a-11d.89
-2 Se la banca è parte di un gruppo bancario o finanziario sottoposto a una vigilanza
-
-consolidata considerata idonea, le poste rischio delle società del gruppo integrate nel
-consolidamento dei fondi propri e della ripartizione dei rischi, le quali:
-
-85
 86
 87
 88
 89
+90
 
+Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
+(RU 1988 106).
 Lo stato di liquidità I dev’essere compilato la prima volta secondo la presente O per il
 29 feb. 1988 (n. III dell’O del 25 nov. 1987 - RU 1988 106).
 Lo stato di liquidità II dev’essere compilato la prima volta secondo la presente O per il
 31 mar. 1988 (n. III dell’O del 25 nov. 1987) - (RU 1988 106).
 Nuovo testo giusta il n.I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1996
 (RU 1996 45). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 
 29
@@ -2062,6 +2008,17 @@ Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 
 Credito
 
+Art. 21a
+
+Limite massimo applicabile ai grandi rischi
+
+1 Una posta rischio non deve superare il 25 per cento dei fondi propri disponibili
+
+della banca in virtù degli articoli 11a–11d.91
+2 Se la banca è parte di un gruppo bancario o finanziario sottoposto a una vigilanza
+
+consolidata considerata idonea, le poste rischio delle società del gruppo integrate nel
+consolidamento dei fondi propri e della ripartizione dei rischi, le quali:
 a.
 
 sono sottoposte da parte loro individualmente a una vigilanza idonea; o
@@ -2075,21 +2032,25 @@ massimo ai sensi del capoverso 1.
 3 Se la banca constata che una posta rischio supera il limite massimo, deve annunciarlo senza indugio al suo ufficio di revisione e alla Commissione delle banche.
 4 Il superamento dev’essere eliminato entro due anni se costituisce unicamente la
 
-conseguenza della riunione di controparti finora indipendenti tra loro o della
-riunione della banca con altre aziende del settore finanziario.
+conseguenza della riunione di controparti finora indipendenti tra loro o della riunione della banca con altre aziende del settore finanziario.
 5 Il limite massimo può essere superato senza annuncio immediato ai sensi del capo-
 
 verso 3 a condizione che il superamento sia coperto interamente mediante i fondi
-propri liberamente disponibili. Siffatta destinazione di fondi propri liberamente disponibili deve essere elencata nell’attestazione dei fondi propri in virtù dell’articolo
-13b.
+propri liberamente disponibili. Siffatta destinazione di fondi propri liberamente
+disponibili deve essere elencata nell’attestazione dei fondi propri in virtù dell’articolo 13b.
 Art. 21b
 
 Limite massimo applicabile alla somma dei grandi rischi
 
 1 La somma dei grandi rischi ai sensi dell’articolo 21 non deve superare l’800 per
 
-cento dei fondi propri disponibili della banca in virtù degli articoli 11a-11d.90
+cento dei fondi propri disponibili della banca in virtù degli articoli 11a-11d.92
 2 Le poste seguenti non devono essere integrate nel calcolo di cui al capoverso 1:
+
+91
+92
+
+30
 
 a.
 
@@ -2119,9 +2080,16 @@ lettera c, per quanto siano contemporaneamente inclusi come grande rischio
 nella posta rischio di uno o più consorziati conformemente all’articolo 21e
 capoverso 4.
 
-3 Gli articoli 21a capoversi 3, 4 e 5, 22 capoverso 2 lettere a e c sono applicabili per
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 
+Banche e casse di risparmio – O
+
+952.02
+
+3 Gli articoli 21a capoversi 3, 4 e 5, 22 capoverso 2 lettere a e c sono applicabili per
 analogia.
+
 Art. 21c
 
 Gruppo di controparti associate
@@ -2129,17 +2097,6 @@ Gruppo di controparti associate
 1 Due o più persone fisiche o giuridiche sono considerate gruppo di controparti asso-
 
 ciate e trattate come singola unità se:
-
-90
-
-30
-
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
-
-Banche e casse di risparmio - O
-
-952.02
-
 a.
 
 una di esse partecipa direttamente o indirettamente all’altra con oltre la metà
@@ -2148,9 +2105,8 @@ suoi confronti; o
 
 b.
 
-vi è fra esse un’interdipendenza palese tale da rendere verosimile che le
-difficoltà finanziarie dell’una producano difficoltà di pagamento da parte
-delle altre; o
+vi è fra esse un’interdipendenza palese tale da rendere verosimile che le difficoltà finanziarie dell’una producano difficoltà di pagamento da parte delle
+altre; o
 
 c.
 
@@ -2162,7 +2118,9 @@ essere addizionati.
 2 Le aziende dell’ente pubblico giuridicamente indipendenti non sono, fra esse e
 
 congiuntamente alla corporazione di diritto pubblico che le domina, considerate
-controparti se la corporazione di diritto pubblico non risponde degli impegni dell’azienda o se si tratta di una banca avente la sede principale in un Paese dell’OCSE.
+controparti se la corporazione di diritto pubblico non risponde degli impegni
+dell’azienda o se si tratta di una banca avente la sede principale in un Paese
+dell’OCSE.
 3 La posta rischio di un gruppo di controparti associate è la risultante delle singole
 
 poste rischio calcolate per ciascuna controparte.
@@ -2189,11 +2147,21 @@ le posizioni «long» nette in valori mobiliari calcolate in virtù dell’artic
 2 I titoli di partecipazione e i titoli di credito postergati dedotti dai fondi propri di
 
 base o dal totale dei fondi propri o ponderati secondo un’aliquota di 1250 per cento
-(art. 11a cpv. 3 lett. a, 11d e 12k cpv. 1) non sono integrati nella posta rischio.91
+(art. 11a cpv. 3 lett. a, 11d e 12k cpv. 1) non sono integrati nella posta rischio.93
 3 Ogni impegno di una controparte nei confronti della banca è conteggiato fino a
-
 concorrenza del limite autorizzato dall’organo competente e utilizzabile senza ulteriore decisione di erogazione del credito o, qualora sia più elevato, dell’importo
 effettivamente utilizzato.
+
+93
+
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
+
+31
+
+952.02
+
+Credito
+
 4 La compensazione di crediti e impegni è ammissibile unicamente alle condizioni e
 
 nella misura previste nelle prescrizioni concernenti il rendiconto e i fondi propri.
@@ -2204,39 +2172,25 @@ posta rischio, tuttavia prima della ponderazione del rischio.
 6 Le operazioni commerciali (operazioni di cassa e a termine, opzioni) per le quali è
 
 stata fornita la propria prestazione, ma per le quali la controparte non ha adempito la
-
-91
-
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
-
-31
-
-952.02
-
-Credito
-
 sua prestazione nel giorno di valuta convenuto, devono essere ponderate in funzione
 del rischio al valore della controprestazione.
 7 I crediti derivanti dalle operazioni di pagamento e dalle operazioni commerciali
 
-sono integrati nella posta rischio unicamente a partire dal terzo giorno feriale
-bancario seguente il giorno di valuta convenuto.
+sono integrati nella posta rischio unicamente a partire dal terzo giorno feriale bancario seguente il giorno di valuta convenuto.
 Art. 21e
 
 Ponderazione del rischio in funzione della controparte o delle
 garanzie
 
 1 A ciascuna posta di una controparte si applica la quota di ponderazione del rischio
+
 in virtù dell’articolo 12a capoverso 1 e corrispondente a siffatta controparte o alla
 copertura ottenuta. Per i crediti lombard ai sensi dell’articolo 12a capoverso 1 numero 4.3 si applica però una quota di ponderazione del rischio del 50 per cento.
 2 Se una posta è coperta o garantita mediante titoli di credito di terzi, rispettivamente
-
 depositi fiduciari presso terzi, la banca integra la quota coperta nella posta rischio
-della parte la cui solvibilità è stata considerata nella decisione di erogazione del
-credito.Tutti i crediti lombard sono però imputabili alla controparte.
-3 Se la solvibilità della controparte e del terzo sono state valutate equivalenti, la
+della parte la cui solvibilità è stata considerata nella decisione di erogazione del credito. Tutti i crediti lombard sono però imputabili alla controparte.
+3 Se la solvibilità della controparte e del terzo sono state valutate equivalenti, la banca può:
 
-banca può:
 a.
 
 trattare la parte coperta come un credito diretto nei confronti del terzo; oppure
@@ -2245,10 +2199,9 @@ b.
 
 integrare la parte coperta nella posta rischio della controparte senza considerare la copertura.
 
-4 I crediti nei confronti di un consorzio sono computati ai singoli consorziati in funzione della loro quota. In caso di solidarietà passiva, la banca deve computare
-l’intero credito nei confronti del consorziato la cui solvibilità è stata classificata al
-massimo rango nell’ambito della decisione di erogazione del credito.
+4 I crediti nei confronti di un consorzio sono computati ai singoli consorziati in fun-
 
+zione della loro quota. In caso di solidarietà passiva, la banca deve computare l’intero credito nei confronti del consorziato la cui solvibilità è stata classificata al massimo rango nell’ambito della decisione di erogazione del credito.
 Art. 21f
 
 Operazioni fuori bilancio
@@ -2256,14 +2209,20 @@ Operazioni fuori bilancio
 Le operazioni fuori bilancio in virtù degli articoli 21g e 21h sono convertite nel loro
 equivalente di credito e ponderate secondo la controparte o le garanzie con le quote
 applicabili conformemente all’articolo 21e.
+
+32
+
+Banche e casse di risparmio – O
+
 Art. 21g
+
+952.02
 
 Impegni eventuali e impegni irrevocabili
 
-1 Per
+1 Per gli impegni eventuali e gli impegni irrevocabili si calcola l’equivalente di cre-
 
-gli impegni eventuali e gli impegni irrevocabili si calcola l’equivalente di
-credito moltiplicando il valore nominale o il valore attuale di una determinata operazione con il suo fattore di conversione del credito conformemente all’articolo 12d
+dito moltiplicando il valore nominale o il valore attuale di una determinata operazione con il suo fattore di conversione del credito conformemente all’articolo 12d
 capoverso 2.
 2 Gli impegni di credito irrevocabili, coperti e scoperti, sono trattati, indipendente-
 
@@ -2272,13 +2231,7 @@ senza ulteriore decisione di erogazione del credito ai sensi dell’articolo 21d
 3 Agli impegni eventuali e agli impegni irrevocabili per i quali la banca ha conse-
 
 gnato sottopartecipazioni si applica per analogia l’articolo 21e capoversi 2 e 3.
-32
-
-Banche e casse di risparmio - O
-
 Art. 21h
-
-952.02
 
 Contratti a termine e opzioni comprate
 
@@ -2289,12 +2242,13 @@ tura di margine per quanto quest’ultima sia costituita da depositi in contanti
 pegno o come garanzia almeno di pari valore, da valori mobiliari, metalli preziosi o
 merci negoziati in una borsa riconosciuta o su un mercato rappresentativo e sia
 valutata giornalmente al corso di mercato.
-3 Qualora un’operazione esigibile non sia effettuata, le banche che applicano il
+3 Qualora
+
+un’operazione esigibile non sia effettuata, le banche che applicano il
 metodo di valutazione del prezzo di mercato la trattano fino al suo completamento
 come un’operazione a termine di durata inferiore a un anno. Le banche che praticano
 il metodo di valutazione del rischio iniziale devono applicare il fattore di conversione del credito corrispondente alla durata dell’operazione a partire dalla sua data di
 conclusione, aumentata di un anno supplementare.
-
 Art. 21i
 
 Operazioni di mutuo e di pensione («repo») su valori mobiliari,
@@ -2302,8 +2256,7 @@ metalli preziosi e merci
 
 Per le operazioni di mutuo e di pensione su valori mobiliari, metalli preziosi e merci,
 dev’essere considerata solo la differenza tra la garanzia e la posta valori mobiliari,
-metalli preziosi o merci, per quanto siano adempite le condizioni di cui all’articolo
-12g.
+metalli preziosi o merci, per quanto siano adempite le condizioni di cui all’articolo 12g.
 Art. 21k
 
 Poste con rischio di perdita proprio dell’emittente di valori mobiliari
@@ -2312,17 +2265,22 @@ Poste con rischio di perdita proprio dell’emittente di valori mobiliari
 
 emittente la cui ponderazione del rischio è identica, figuranti nel portafoglio di
 negoziazione (art. 14 lett. e) o fuori dello stesso, si calcola conformemente
-all’articolo 12h e va ponderata secondo gli articoli 12i capoverso 2 e 12k capoverso
-2. Per le partecipazioni che non devono essere consolidate ai sensi dell’articolo 12i
-capoverso 2 numero 3.1 si applica tuttavia un’aliquota di ponderazione del rischio di
-1662/3 per cento.92
+all’articolo 12h e va ponderata secondo gli articoli 12i capoverso 2 e 12k capoverso 2. Per le partecipazioni che non devono essere consolidate ai sensi dell’ articolo 12i capoverso 2 numero 3.1 si applica tuttavia un’aliquota di ponderazione del
+rischio di 1662/3 per cento.94
+94
+
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
+
+33
+
+952.02
+
+Credito
+
 2 Per il calcolo della posizione netta ai sensi dell’articolo 12h, le approvazioni fisse
 di assunzione relative ad emissioni, con deduzione delle sottopartecipazioni consegnate e delle sottoscrizioni fisse, nella misura in cui eliminano il rischio di prezzo
 cui è esposta la banca, possono essere moltiplicate con i fattori di conversione del
-credito seguenti:93
-
-92
-93
+credito seguenti:95
 
 a.
 
@@ -2339,15 +2297,6 @@ c.
 d.
 
 0,5 il quarto giorno feriale dopo la liberazione dell’emissione;
-
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
-
-33
-
-952.02
-
-Credito
 
 e.
 
@@ -2377,6 +2326,10 @@ Art. 22
 delle disposizioni concernenti gli articoli 21 a 21m o ordinare un inasprimento.
 2 La Commissione delle banche può segnatamente:
 
+95
+
+34
+
 a.
 
 stabilire un limite massimo inferiore al 25 per cento per una posta rischio;
@@ -2404,37 +2357,30 @@ di ponderazione del rischio ai sensi dell’articolo 21e capoverso 1;
 f.
 
 prescrivere i limiti massimi per gli immobili della banca.
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 16).
+
+Banche e casse di risparmio – O
 
 7
 
-Conti annuali94
+Conti annuali96
 
-Art 2395
+Art 2397
 
 Contenuto
+
+952.02
 
 1 Il conto annuale si compone del bilancio, del conto economico e dell’allegato. È
 
 completato dal rapporto annuale, il quale contiene anche informazioni sui principali
 avvenimenti verificatisi dopo il giorno di chiusura del bilancio.
-2 Le banche, il cui totale del bilancio è di almeno 100 milioni di franchi e le cui o
-perazioni di bilancio rappresentano una parte significativa dell’attività, devono pure
+2 Le banche, il cui totale del bilancio è di almeno 100 milioni di franchi e le cui
 
-94
-95
-
-34
-
-Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-
-Banche e casse di risparmio - O
-
-952.02
-
+operazioni di bilancio rappresentano una parte significativa dell’attività, devono pure
 allestire un conto del flusso di fondi, che costituisce parte integrante del conto
 annuale.
-Art. 23a96
+Art. 23a98
 
 Conto di gruppo
 
@@ -2478,6 +2424,11 @@ sede all’estero mediante maggioranza di voti o in altro modo.
 
 sottogruppo nel conto consolidato di una società madre, non deve allestire un conto
 di gruppo particolare se:
+
+96
+97
+98
+
 a.
 
 il conto consolidato della società madre è allestito ed esaminato secondo le
@@ -2487,7 +2438,17 @@ b.
 
 pubblica il conto consolidato della società madre come il suo conto annuale.
 
-Art. 23b97
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+
+35
+
+952.02
+
+Credito
+
+Art. 23b99
 
 Chiusura intermedia
 
@@ -2499,23 +2460,10 @@ consolidamento, una chiusura intermedia consolidata.
 3 Le chiusure intermedie devono essere allestite e valutate secondo gli stessi principi
 
 applicati al conto annuale.
-
-96
-97
-
-Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-
-35
-
-952.02
-
-Credito
-
 4 L’articolo 23a capoverso 2 si applica per analogia alle banche che hanno l’obbligo
 
 di consolidamento.
-Art. 2498
+Art. 24100
 
 Allestimento regolare dei conti
 
@@ -2569,40 +2517,44 @@ ottica economica.
 
 sul conto annuale in modo tale che il destinatario dello stesso potrebbe essere
 influenzato nella valutazione e nelle decisioni nei confronti della banca.
-4 La costituzione di riserve latenti è ammessa nell’ambito dell’articolo 25a capoverso 3. Se mediante lo scioglimento di riserve latenti il risultato pubblicato è presentato in modo molto più favorevole rispetto al risultato effettivamente conseguito, lo
+4 La costituzione di riserve latenti è ammessa nell’ambito dell’articolo 25a capover-
+
+so 3. Se mediante lo scioglimento di riserve latenti il risultato pubblicato è presentato in modo molto più favorevole rispetto al risultato effettivamente conseguito, lo
 scioglimento deve essere reso noto.
 5 Nel conto annuale occorre indicare le cifre dell’anno precedente. Nella chiusura
 
 intermedia, occorre indicare nel bilancio le cifre della chiusura dell’anno precedente
 e nel conto economico quelle della chiusura intermedia dell’anno precedente.
-Art. 2599
+
+99
+100
+
+36
+
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
+
+Banche e casse di risparmio – O
+
+Art. 25101
+
+952.02
 
 Struttura del bilancio
 
 1 Il bilancio della singola chiusura deve contenere almeno le poste seguenti:
 
 1
-1.1
-1.2
-1.3
-98
-99
-
-36
 
 Attivi
+
+1.1
 Liquidità
+1.2
 Crediti risultanti da titoli del mercato monetario
+1.3
 Crediti nei confronti di banche
-Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-
-Banche e casse di risparmio - O
-
-952.02
-
 1.4
 Crediti nei confronti della clientela
 1.5
@@ -2620,9 +2572,12 @@ Immobilizzi
 1.12 Capitale sociale non versato
 1.13 Totale attivi
 1.13.1 Totale dei crediti postergati
-1.13.2 Totale dei crediti nei confronti di società del gruppo e di titolari di partecipazioni qualificate
-Passivi
+1.13.2 Totale dei crediti nei confronti di società del gruppo e di titolari di
+partecipazioni qualificate
 2
+
+Passivi
+
 2.1
 Impegni risultanti da titoli del mercato monetario
 2.2
@@ -2653,22 +2608,11 @@ Rettifiche di valore e accantonamenti
 2.19 Perdite dell’esercizio
 2.20 Totale passivi
 2.20.1 Totale degli impegni postergati
-2.20.2 Totale degli impegni nei confronti di società del gruppo e di titolari di partecipazioni qualificate
-3
-3.1
-3.2
-3.3
-3.4
-3.5
-3.6
 
-Operazioni fuori bilancio
-Impegni eventuali
-Promesse irrevocabili
-Impegni di pagamento e di versamento suppletivo
-Impegni di credito
-Strumenti finanziari derivati
-Operazioni fiduciarie
+101
+
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
 
 37
 
@@ -2676,69 +2620,88 @@ Operazioni fiduciarie
 
 Credito
 
+2.20.2 Totale degli impegni nei confronti di società del gruppo e di titolari di partecipazioni qualificate
+3
+
+Operazioni fuori bilancio
+
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+
+Impegni eventuali
+Promesse irrevocabili
+Impegni di pagamento e di versamento suppletivo
+Impegni di credito
+Strumenti finanziari derivati
+Operazioni fiduciarie
+
 2 Le altre poste significative per una banca devono inoltre essere menzionate nel
+
 bilancio o nell’allegato. Le poste senza saldo possono essere tralasciate. Le poste
 non significative possono essere riassunte in modo adeguato.
 3 Le rettifiche di valore che possono essere attribuite direttamente a singole poste
 
-degli attivi possono, a scelta, essere compensate direttamente nella posta corrispondente degli attivi o menzionate nei passivi nella posta delle rettifiche di valore e degli accantonamenti conformemente al capoverso 1 numero 2.9. Il metodo scelto deve
-essere applicato in modo continuo ed indicato nell’allegato tra i principi di valutazione. Anche le rettifiche di valore compensate direttamente devono essere menzionate nell’allegato.
-4 È possibile rinunciare all’indicazione distinta delle riserve per rischi bancari gene-
-
-rali di cui al capoverso 1 numero 2.10; in tal caso, le riserve per rischi bancari generali devono essere menzionate nella posta delle rettifiche di valore e degli accantonamenti di cui al capoverso 1 numero 2.9.
+degli attivi possono, a scelta, essere compensate direttamente nella posta corrispondente degli attivi o menzionate nei passivi nella posta delle rettifiche di valore e
+degli accantonamenti conformemente al capoverso 1 numero 2.9. Il metodo scelto
+deve essere applicato in modo continuo ed indicato nell’allegato tra i principi di
+valutazione. Anche le rettifiche di valore compensate direttamente devono essere
+menzionate nell’allegato.
+4 È possibile rinunciare all’indicazione distinta delle riserve per rischi bancari generali di cui al capoverso 1 numero 2.10; in tal caso, le riserve per rischi bancari generali devono essere menzionate nella posta delle rettifiche di valore e degli accantonamenti di cui al capoverso 1 numero 2.9.
 5 I titoli propri di partecipazione del portafoglio destinati alla negoziazione non
+
 devono essere considerati nella costituzione della riserva specifica conformemente al
 capoverso 1 numero 2.13.
 6 Il bilancio intermedio deve essere strutturato conformemente al capoverso 1. Pos-
 
 sono essere tralasciate le poste crediti e impegni nei confronti di società del gruppo e
 di titolari di partecipazioni qualificate di cui al capoverso 1 numeri 1.13.2 e 2.20.2.
-Art. 25a100
+Art. 25a102
 
 Struttura del conto economico
 
 1 Il conto economico della singola chiusura deve contenere almeno le poste seguenti:
 
 1
+
+Ricavi e costi risultanti da operazioni bancarie ordinarie
+
 1.1
 1.1.1
 1.1.2
-1.1.3
-1.1.4
-1.1.5
-1.2
-1.2.1
-1.2.2
-1.2.4
-1.2.5
-1.3
-1.4
-1.4.1
 
-Ricavi e costi risultanti da operazioni bancarie ordinarie
 Risultato da operazioni su interessi
 Proventi per interessi e sconti
-Proventi per interessi e dividendi del portafoglio destinato alla negoziazione
+Proventi per interessi e dividendi del portafoglio destinato alla
+negoziazione
 Proventi per interessi e dividendi da investimenti finanziari
 Oneri per interessi
 Subtotale: risultato da operazioni su interessi
 Risultato da operazioni in commissione e da prestazioni di servizio
-Proventi per commissioni su operazioni di credito
-Proventi per commissioni su operazioni di negoziazione titoli e
-d’investimento
-Proventi per commissioni sulle altre prestazioni di servizio
-Oneri per commissioni
-Subtotale: risultato da operazioni in commissione e da prestazioni di servizio
-Risultato da operazioni di negoziazione
-Altri risultati ordinari
-Risultato da alienazioni di investimenti finanziari
 
-100 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+1.1.3
+1.1.4
+1.1.5
+1.2
+102
 
 38
 
-Banche e casse di risparmio - O
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 
+Banche e casse di risparmio – O
+
+1.2.1
+1.2.2
+
+952.02
+
+1.3
+1.4
+1.4.1
 1.4.2
 1.4.3
 1.4.4
@@ -2750,6 +2713,16 @@ Banche e casse di risparmio - O
 1.5.3
 1.6
 
+Proventi per commissioni su operazioni di credito
+Proventi per commissioni su operazioni di negoziazione titoli e
+d’investimento
+Proventi per commissioni sulle altre prestazioni di servizio
+Oneri per commissioni
+Subtotale: risultato da operazioni in commissione e da prestazioni di
+servizio
+Risultato da operazioni di negoziazione
+Altri risultati ordinari
+Risultato da alienazioni di investimenti finanziari
 Proventi da partecipazioni
 Risultato da immobili
 Altri proventi ordinari
@@ -2762,6 +2735,9 @@ Subtotale: costi d’esercizio
 Utile lordo
 
 2
+
+Utile dell’esercizio/perdita dell’esercizio
+
 2.1
 2.2
 2.3
@@ -2771,7 +2747,6 @@ Utile lordo
 2.7
 2.8
 
-Utile dell’esercizio/perdita dell’esercizio
 Utile lordo
 Ammortamenti sugli immobilizzi
 Rettifiche di valore, accantonamenti e perdite
@@ -2782,12 +2757,14 @@ Imposte
 Utile dell’esercizio/perdita dell’esercizio
 
 3
+
+Impiego dell’utile/risanamento delle perdite
+
 3.1
 3.2
 3.3
 3.4
 
-Impiego dell’utile/risanamento delle perdite
 Utile dell’esercizio/perdita dell’esercizio
 Utile riportato/perdita riportata
 Utile di bilancio/perdita di bilancio
@@ -2802,22 +2779,8 @@ Risanamento della perdita
 – Altri modi di risanamento della perdita
 Utile residuo riportato/perdita residua riportata
 
-952.02
-
-2 Le altre poste significative per una banca devono essere inoltre menzionate nel
-
-conto economico o nell’allegato. Le poste senza saldo possono essere tralasciate. Le
-poste non significative possono essere riassunte in modo adeguato.
-3 La costituzione di riserve latenti nel conto economico deve essere effettuata me-
-
-diante le poste ammortamenti sugli immobilizzi di cui al capoverso 1 numero 2.2,
-rettifiche di valore, accantonamenti e perdite di cui al capoverso 1 numero 2.3 o
-costi straordinari di cui al capoverso 1 numero 2.6; lo scioglimento di riserve latenti
-mediante la posta ricavi straordinari di cui al capoverso 1 numero 2.5.
-4 La posta risultato intermedio di cui al capoverso 1 numero 2.4 deve essere men-
-
-zionata solo se l’utile o le perdite d’esercizio sono influenzati in misura significativa
-da costi e ricavi straordinari.
+1.2.4
+1.2.5
 
 39
 
@@ -2825,6 +2788,22 @@ da costi e ricavi straordinari.
 
 Credito
 
+2 Le altre poste significative per una banca devono essere inoltre menzionate nel
+
+conto economico o nell’allegato. Le poste senza saldo possono essere tralasciate. Le
+poste non significative possono essere riassunte in modo adeguato.
+3 La
+
+costituzione di riserve latenti nel conto economico deve essere effettuata
+mediante le poste ammortamenti sugli immobilizzi di cui al capoverso 1 numero 2.2,
+rettifiche di valore, accantonamenti e perdite di cui al capoverso 1 numero 2.3 o
+costi straordinari di cui al capoverso 1 numero 2.6; lo scioglimento di riserve latenti
+mediante la posta ricavi straordinari di cui al capoverso 1 numero 2.5.
+
+4 La posta risultato intermedio di cui al capoverso 1 numero 2.4 deve essere men-
+
+zionata solo se l’utile o le perdite d’esercizio sono influenzati in misura significativa
+da costi e ricavi straordinari.
 5 La posta proventi per interessi e dividendi del portafoglio destinato alla negozia-
 
 zione di cui al capoverso 1 numero 1.1.2 può essere tralasciata se le spese di rifinanziamento delle operazioni di negoziazione sono compensate nella posta risultato da
@@ -2838,7 +2817,7 @@ al capoverso 1 numero 1.6; in questo caso, invece delle poste di cui al capovers
 numero 2, occorre illustrare l’evoluzione dei rischi, come pure le rettifiche di valore
 e gli accantonamenti. Per il resto, il conto economico della chiusura intermedia deve
 essere strutturato conformemente al capoverso 1.
-Art. 25b101
+Art. 25b103
 
 Struttura del conto del flusso di fondi
 
@@ -2864,15 +2843,28 @@ d.
 flusso di fondi risultante dall’attività bancaria.
 
 3 Il flusso di fondi risultante dall’attività bancaria deve essere strutturato in modo
-
 che il rifinanziamento risulti evidente.
-Art. 25c102
+
+Art. 25c104
 
 Struttura dell’allegato
 
 1 L’allegato della chiusura individuale deve contenere almeno le seguenti informa-
 
 zioni:
+
+103
+104
+
+40
+
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+
+Banche e casse di risparmio – O
+
+952.02
+
 1
 
 Spiegazioni relative all’estensione dei singoli settori d’attività e ai loro
@@ -2882,8 +2874,7 @@ influssi sul rapporto; effettivo del personale
 
 Criteri d’iscrizione a bilancio e di valutazione dei conti annuali; principi
 di rilevamento delle operazioni e spiegazioni relative alla gestione dei
-rischi, in particolare al trattamento del rischio di variazione dei tassi
-d’interesse, come pure all’impiego di strumenti finanziari derivati
+rischi, in particolare al trattamento del rischio di variazione dei tassi d’interesse, come pure all’impiego di strumenti finanziari derivati
 
 3
 
@@ -2896,15 +2887,6 @@ Sommario delle coperture di prestiti e delle operazioni fuori bilancio
 3.2
 
 Suddivisione dei portafogli titoli e metalli preziosi destinati alla negoziazione, degli investimenti finanziari e delle partecipazioni
-
-101 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-102 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-
-40
-
-Banche e casse di risparmio - O
-
-952.02
 
 3.2.1
 
@@ -2972,6 +2954,11 @@ altri accantonamenti
 
 Le rettifiche di valore e gli accantonamenti per rischi specifici devono
 essere menzionati obbligatoriamente nelle poste di cui al numero 3.9.1
+41
+
+952.02
+
+Credito
 
 3.9.3
 
@@ -2992,12 +2979,6 @@ Composizione del capitale sociale
 Le banche cantonali devono indicare le condizioni d’interesse e di scadenza del capitale di dotazione, nella misura in cui questo sia messo a
 disposizione a tassi d’interesse fissi convenuti e sussista un obbligo di
 remunerazione corrispondente, indipendente dall’utile d’esercizio
-
-41
-
-952.02
-
-Credito
 
 3.10.2
 
@@ -3056,6 +3037,12 @@ franchi o conta più di 50 dipendenti
 
 La banca può determinare essa stessa il grado di dettaglio della suddivisione
 
+42
+
+Banche e casse di risparmio – O
+
+952.02
+
 4
 
 Informazioni concernenti le operazioni fuori bilancio
@@ -3082,12 +3069,6 @@ in strumenti su tassi d’interesse, divise, metalli preziosi, titoli di parteci
 Operazioni fiduciarie suddivise in investimenti fiduciari presso banche
 terze, investimenti fiduciari presso banche del gruppo e banche collegate,
 crediti fiduciari e altre operazioni finanziarie fiduciarie
-
-42
-
-Banche e casse di risparmio - O
-
-952.02
 
 5
 
@@ -3123,8 +3104,8 @@ bancari generali e rettifiche di valore e accantonamenti liberati
 
 5.6
 
-Rivalutazioni negli immobilizzi sino al valore d’acquisto al massimo (art.
-665 a 665a del Codice delle obbligazioni103); le rivalutazioni devono
+Rivalutazioni negli immobilizzi sino al valore d’acquisto al massimo
+(art. 665 a 665a del Codice delle obbligazioni105); le rivalutazioni devono
 essere motivate
 
 5.7
@@ -3138,7 +3119,17 @@ franchi o conta più di 50 dipendenti.
 2 Le poste senza saldo possono essere tralasciate e le poste non significative possono
 
 essere riassunte in modo adeguato.
-Art. 25d104
+
+105
+
+RS 220
+
+43
+
+952.02
+Art. 25d106
+
+Credito
 
 Principi relativi al conto di gruppo
 
@@ -3149,29 +3140,16 @@ in particolare sui principi di cui all’articolo 24 capoversi 2 e 3.
 2 Per quanto concerne le cifre dell’anno precedente, si applica l’articolo 24 capo-
 
 verso 5.
-Art. 25e105
+Art. 25e107
 
 Principi relativi al consolidamento
 
 1 Le banche, le società finanziare e le società immobiliari con sede in Svizzera e
 
 all’estero, controllate mediante partecipazioni di oltre il 50 per cento sul capitale con
-
-103 RS 220
-104 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-105 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-
-43
-
-952.02
-
-Credito
-
 diritto di voto o in altro modo, devono essere consolidate secondo il metodo del
 consolidamento integrale.
-2 Il consolidamento del capitale avviene secondo il metodo anglosassone (purchase-
-
-method).
+2 Il consolidamento del capitale avviene secondo il metodo anglosassone (purchasemethod).
 3 Le partecipazioni minoritarie nelle società menzionate nel capoverso 1 e tutte le
 
 altre partecipazioni sulle quali la banca può esercitare un importante influsso devono
@@ -3182,16 +3160,13 @@ al capoverso 3; in caso di partecipazione di maggioranza o di controllo d’altr
 possono essere consolidate secondo il metodo del consolidamento integrale. In
 entrambi i casi occorre evidenziare nell’allegato gli influssi significativi sulle singole
 poste del conto annuale.
-5 Le
+5 Le partecipazioni del 50 per cento a imprese comuni possono essere integrate
 
-partecipazioni del 50 per cento a imprese comuni possono essere integrate
 secondo il metodo del consolidamento proporzionale o considerate secondo il metodo dell’equivalenza.
-
 6 Le partecipazioni temporanee non devono essere consolidate. L’iscrizione a bilan-
 
-cio di partecipazioni non consolidate deve avvenire al valore d’acquisto, dopo
-deduzione degli ammortamenti necessari per l’esercizio.
-Art. 25f106
+cio di partecipazioni non consolidate deve avvenire al valore d’acquisto, dopo deduzione degli ammortamenti necessari per l’esercizio.
+Art. 25f108
 
 Struttura del bilancio consolidato
 
@@ -3201,28 +3176,35 @@ del conto di gruppo deve essere strutturato conformemente all’articolo 25 capo
 2 Prima della posta altri attivi di cui all’articolo 25 capoverso 1 numero 1.11 deve
 
 essere inserita la posta valori immateriali.
-3 La posta riserve per rischi bancari generali di cui all’articolo 25 capoverso 1 nume-
 
-ro 2.10 deve essere menzionata obbligatoriamente.
-4 Le
-
-poste riserva di capitale, riserva dell’utile, quote minoritarie nel capitale
-proprio, riserva di nuova valutazione e utile del gruppo, come pure dedotte le perdite
-del gruppo sostituiscono le poste riserva legale generale, riserva per titoli propri di
-partecipazione, riserva di rivalutazione, altre riserve, utile riportato, utile dell’esercizio, perdite riportate e perdite dell’esercizio di cui all’articolo 25 capoverso 1
-numeri 2.12 a 2.19. Le poste utile e perdite del gruppo devono essere completate con
-le sottoposte «di cui quote minoritarie nell’utile del gruppo» e «di cui quote minoritarie nelle perdite del gruppo».
-5 È applicabile anche l’articolo 25 capoversi 2, 3 e 6.
-
-106 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+106
+107
+108
 
 44
 
-Banche e casse di risparmio - O
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 
-Art. 25g107
+Banche e casse di risparmio – O
 
 952.02
+
+3 La posta riserve per rischi bancari generali di cui all’articolo 25 capoverso 1 nume-
+
+ro 2.10 deve essere menzionata obbligatoriamente.
+4 Le poste riserva di capitale, riserva dell’utile, quote minoritarie nel capitale pro-
+
+prio, riserva di nuova valutazione e utile del gruppo, come pure dedotte le perdite del
+gruppo sostituiscono le poste riserva legale generale, riserva per titoli propri di partecipazione, riserva di rivalutazione, altre riserve, utile riportato, utile dell’esercizio,
+perdite riportate e perdite dell’esercizio di cui all’articolo 25 capoverso 1 numeri
+2.12 a 2.19. Le poste utile e perdite del gruppo devono essere completate con le
+sottoposte «di cui quote minoritarie nell’utile del gruppo» e «di cui quote minoritarie
+nelle perdite del gruppo».
+5 È applicabile anche l’articolo 25 capoversi 2, 3 e 6.
+
+Art. 25g109
 
 Struttura del conto economico consolidato
 
@@ -3231,6 +3213,7 @@ Struttura del conto economico consolidato
 economico del conto di gruppo deve essere strutturato conformemente all’articolo
 25a capoverso 1 numeri 1 e 2.
 2 La posta proventi da partecipazioni di cui all’articolo 25a capoverso 1 numero
+
 1.4.2 deve essere suddivisa e deve menzionare separatamente l’importo globale dei
 proventi delle partecipazioni calcolate secondo il metodo dell’equivalenza e quello
 delle altre partecipazioni non consolidate.
@@ -3240,27 +3223,41 @@ essere menzionata, quale utile del gruppo, indicando separatamente la quota dell
 parti minoritarie nel risultato.
 4 È applicabile anche l’articolo 25a capoversi 2 e 4 a 6.
 
-Art. 25h108
+Art. 25h110
 
 Struttura del conto del flusso di fondi consolidato
 
-1 Il
+1 Il conto del flusso di fondi relativo al conto di gruppo deve essere strutturato con-
 
-conto del flusso di fondi relativo al conto di gruppo deve essere strutturato
-conformemente all’articolo 25b capoversi 2 e 3.
-
+formemente all’articolo 25b capoversi 2 e 3.
 2 Le poste devono essere ampliate in funzione delle particolarità del conto di gruppo.
 
-Art. 25i109
+Art. 25i111
 
 Allegato del conto consolidato
 
 1 Nella misura in cui i seguenti capoversi non dispongano diversamente, l’allegato
 
 del conto consolidato deve essere strutturato conformemente all’articolo 25c capoverso 1.
-2 Oltre alle indicazioni di cui all’articolo 25c capoverso 1 numero 2, occorre menzionare i principi d’allestimento del conto di gruppo.
-3 Le indicazioni sulle partecipazioni secondo l’articolo 25c capoverso 1 numero 3.3
+2 Oltre alle indicazioni di cui all’articolo 25c capoverso 1 numero 2, occorre men-
 
+zionare i principi d’allestimento del conto di gruppo.
+
+109
+110
+111
+
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+
+45
+
+952.02
+
+Credito
+
+3 Le indicazioni sulle partecipazioni secondo l’articolo 25c capoverso 1 numero 3.3
 devono essere suddivise in: partecipazioni consolidate secondo il metodo del consolidamento integrale e di quello proporzionale, il metodo dell’equivalenza e altre
 partecipazioni non consolidate.
 4 Nella posta di cui all’articolo 25c capoverso 1 numero 3.4, le partecipazioni consi-
@@ -3275,17 +3272,7 @@ sensi dell’articolo 25f capoverso 4.
 6 Le indicazioni di cui all’articolo 25c capoverso 1 numero 3.10 devono essere trala-
 
 sciate.
-
-107 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-108 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-109 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-
-45
-
-952.02
-Art. 25k110
-
-Credito
+Art. 25k112
 
 Ripercussioni del conto consolidato sulla chiusura individuale
 
@@ -3297,7 +3284,7 @@ delle poste 3.1, 3.2, 3.3, 3.4, 3.8, 3.12, 3.14, 3.15, 3.16, 4.1, 4.2, 4.3, 5.1,
 2 L’obbligo di allestire una chiusura intermedia consolidata dispensa inoltre la banca
 
 dall’allestimento di una propria chiusura intermedia.
-Art. 26111
+Art. 26113
 
 Modo di pubblicazione
 
@@ -3316,7 +3303,21 @@ di gestione ed eventuali chiusure intermedie.
 4 Il rapporto di gestione e la chiusura intermedia devono essere inviati in tre esem-
 
 plari ciascuno alla Commissione delle banche e alla Banca nazionale svizzera.
-Art. 27112
+
+112
+113
+
+46
+
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
+
+Banche e casse di risparmio – O
+
+Art. 27114
+
+952.02
 
 Termini di pubblicazione
 
@@ -3326,50 +3327,58 @@ consultazione, conformemente all’articolo 26, entro quattro mesi e le chiusure
 2 La banca che non è in grado di osservare i termini previsti nel capoverso 1 deve
 
 chiedere tempestivamente una proroga alla Commissione delle banche. Se le circostanze lo giustificano, la Commissione delle banche proroga il termine.
-Art. 28113
+Art. 28115
 
 Direttive della Commissione delle banche
 
-1 Nell’allestimento e nella strutturazione dei conti annuali e delle chiusure interme-
+1 Nell’allestimento e nella strutturazione dei conti annuali e delle chiusure inter-
 
-die occorre seguire le direttive della Commissione delle banche.
-
-110 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-111 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995
-253).
-112 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-113 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-
-46
-
-Banche e casse di risparmio - O
-
-952.02
-
+medie occorre seguire le direttive della Commissione delle banche.
 2 Nelle sue direttive, la Commissione delle banche può consentire che l’allestimento
+
 dei conti deroghi alle disposizioni di cui sopra, sempreché sia eseguito secondo
 norme internazionali riconosciute che garantiscano un’informazione del pubblico
-almeno equivalente.114
+almeno equivalente.116
 
-8
+8117
 
-Tasso d’interesse delle obbligazioni di cassa
+...
 
-Art. 29115
+Art. 29
 
 9
 
 Disposizioni speciali per le banche cooperative
 
 Art. 30
-Le quote disdette da banche cooperative possono essere rimborsate prima del
-termine previsto nell’articolo 12 capoverso 1 della legge, se nel medesimo tempo
-sono sottoscritte e interamente liberate altre quote d’ammontare almeno equivalente.
+Le quote disdette da banche cooperative possono essere rimborsate prima del termine previsto nell’articolo 12 capoverso 1 della legge, se nel medesimo tempo sono
+sottoscritte e interamente liberate altre quote d’ammontare almeno equivalente.
 
-10 ...116
-Art. 31–32
+10118
+
+...
+
+Art. 31 a 32
+
+114
+115
+116
+117
+118
+
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
+Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
+Abrogato dal n. I dell’O del 12 dic. 1994 (RU 1995 253).
+Abrogato dal n. I dell’O del 30 ott. 1996 (RU 1996 3094).
+
+47
+
+952.02
+
+Credito
 
 11
 
@@ -3377,7 +3386,6 @@ Contratti di pegno
 
 Art. 33
 1 La banca che è stata autorizzata in conformità dell’articolo 17 capoverso 2 della
-
 legge a dare in pegno ad altri i valori da essa ricevuti in pegno deve invigilare a che
 nessun diritto, segnatamente nessun diritto di ritenzione, venga costituito in favore di
 terzi per un valore che superi la somma di cui è essa medesima creditrice verso il
@@ -3387,19 +3395,7 @@ proprio debitore pignoratizio. Essa ha l’obbligo di restituire il titolo di pe
 depositati a pegno per eseguire operazioni di riporto deve indicare il giorno in cui la
 banca gli ritrasferirà la proprietà di titoli uguali, anche se non portano necessariamente i medesimi numeri.
 3 È vietato ricostituire in pegno globale parecchi depositi gravati di un diritto di
-
 pegno.
-
-114 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
-115 Abrogato dal n. I dell’O del 12 dic. 1994 (RU 1995 253).
-116 Abrogato dal n. I dell’O del 30 ott. 1996 (RU 1996 3094).
-
-47
-
-952.02
-
-Credito
-
 4 La banca che fa firmare effetti cambiari ai suoi debitori per assicurare meglio i suoi
 
 crediti deve provvedere affinché in caso di risconto o di costituzione in pegno di
@@ -3410,54 +3406,55 @@ quello che le spetta.
 
 Uffici di revisione e controllo
 
-Art. 34117
+Art. 34119
 Art. 35
 1 Come uffici di revisione secondo l’articolo 20 della legge possono essere ricono-
 
 sciuti soltanto:
+
+119
+120
+121
+
+48
+
 a.
 
-i sindacati di revisione che raggruppino almeno dodici banche, che dispongano di fondi propri, che abbiano un capitale di garanzia di almeno un milione di franchi disponibili in ogni momento e attestato da titoli giustificativi
-dei loro membri conformemente all’articolo 870 capoverso 1 del Codice
-delle obbligazioni118 o che forniscano una cauzione di un milione di franchi;
+i sindacati di revisione che raggruppino almeno dodici banche, che dispongano di fondi propri, che abbiano un capitale di garanzia di almeno un
+milione di franchi disponibili in ogni momento e attestato da titoli giustificativi dei loro membri conformemente all’articolo 870 capoverso 1 del Codice
+delle obbligazioni120 o che forniscano una cauzione di un milione di franchi;
 tali sindacati devono disporre obbligatoriamente di un servizio d’ispezione
 autonomo;
 
 b.
 
 le società fiduciarie e di revisione in forma di persone giuridiche che possiedano un capitale sociale versato di almeno un milione di franchi; le società a
-garanzia limitata devono inoltre comporsi di almeno quattro soci.119
+garanzia limitata devono inoltre comporsi di almeno quattro soci.121
 
-2 L’ufficio di revisione, per essere riconosciuto, deve adempiere alle condizioni
-suppletive seguenti oltre a quelle già prescritte nell’articolo 20 della legge:
+Abrogato dal n. I dell’O del 12 dic. 1994 (RU 1995 253).
+RS 220
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
 
+Banche e casse di risparmio – O
+
+952.02
+
+2 L’ufficio di revisione, per essere riconosciuto, deve adempiere alle condizioni sup-
+
+pletive seguenti oltre a quelle già prescritte nell’articolo 20 della legge:
 a.
 
 l’organizzazione deve garantire l’esecuzione perita e regolare dei mandati
 affidatigli ed essere inoltre disciplinata dettagliatamente nello statuto o nel
 contratto di società o ancora in un regolamento;
 
-b.120 i membri della direzione devono godere di una buona reputazione e
-disporre, nella maggioranza, di conoscenze approfondite della revisione,
-della tecnica bancaria, del settore finanziario o del diritto;
-c.121 i revisori responsabili devono godere di una buona reputazione ed essere titolari di un diploma federale d’esperto contabile, di un diploma estero equivalente o dar prova in altro modo di conoscenze approfondite della tecnica
-bancaria e della revisione bancaria;
-
-117 Abrogato dal n. I dell’O del 12 dic. 1994 (RU 1995 253).
-118 RS 220
-119 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-120 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-121 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-
-48
-
-Banche e casse di risparmio - O
-
-952.02
-
+b.122 i membri della direzione devono godere di una buona reputazione e disporre,
+nella maggioranza, di conoscenze approfondite della revisione, della tecnica
+bancaria, del settore finanziario o del diritto;
+c.123 i revisori responsabili devono godere di una buona reputazione ed essere
+titolari di un diploma federale d’esperto contabile, di un diploma estero
+equivalente o dar prova in altro modo di conoscenze approfondite della tecnica bancaria e della revisione bancaria;
 d.
 
 l’ufficio di revisione si obbliga di prestare servizio unicamente a terzi e di
@@ -3470,42 +3467,36 @@ l’ufficio di revisione deve comprovare di essersi assicurato i mandati di revi
 almeno 300 milioni di franchi. La Commissione delle banche stabilisce un
 termine congruo per l’attuazione di questa condizione;
 
-f.122 l’ufficio di revisione deve disporre di un’assicurazione di responsabilità civile professionale adeguata alla sua attività.
+f.124 l’ufficio di revisione deve disporre di un’assicurazione di responsabilità civile professionale adeguata alla sua attività.
 3 Il riconoscimento di uffici fiduciari esteri o in mano straniera è lasciato all’apprez-
 
 zamento della Commissione delle banche la quale può subordinarlo a talune condizioni come l’apertura di una succursale in Svizzera, la fornitura di una sicurità o
 ancora la concessione della reciprocità da parte dello Stato in cui la società fiduciaria
 ha la sede sociale o la sede principale.
 4 La Commissione delle banche compila per l’uso delle cerchie interessate un elenco
-degli uffici di revisione riconosciuti.
 
+degli uffici di revisione riconosciuti.
 Art. 36
 1 I membri dell’amministrazione e della direzione e gli impiegati di una società
+
 fiduciaria o dell’ispettorato di un sindacato di revisione devono essere indipendenti
-dalla banca per cui fanno la revisione e dalle società ad essa collegate.123
-2 ...124
-3 L’ufficio di revisione non deve assumersi lavori amministrativi o contabili per la
+dalla banca per cui fanno la revisione e dalle società ad essa collegate.125
+2 ...126
 
-banca mandante nè accettare altre funzioni incompatibili con il mandato affidatogli.
-4 Gli onorari annui che l’ufficio di revisione riscuote in virtù di mandati affidatigli da
+122
+123
+124
+125
+126
 
-una banca o da un’impresa vincolata a questa banca non devono di norma superare il
-10 per cento degli onorari annui complessivi; la Commissione delle banche può
-autorizzare eccezioni a questa norma.125
-Art. 37
-1 La domanda scritta intesa al riconoscimento quale ufficio di revisione dev’essere
-
-corredata di tutti i documenti attestanti l’adempimento delle condizioni prescritte
-agli articoli 35 e 36.
-2 L’articolo 23quinquies capoverso 1 della legge s’applica per analogia agli uffici di
-revisione.
-
-122 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
-123 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
 (RU 1995 253).
-124 Abrogato dal n. I dell’O del 12 dic. 1994 (RU 1995 253).
-125 Nuovo testo giusta il n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976
-(RU 1976 91).
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
+Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
+Abrogato dal n. I dell’O del 12 dic. 1994 (RU 1995 253).
 
 49
 
@@ -3513,6 +3504,21 @@ revisione.
 
 Credito
 
+3 L’ufficio di revisione non deve assumersi lavori amministrativi o contabili per la
+
+banca mandante nè accettare altre funzioni incompatibili con il mandato affidatogli.
+4 Gli onorari annui che l’ufficio di revisione riscuote in virtù di mandati affidatigli
+
+da una banca o da un’impresa vincolata a questa banca non devono di norma superare il 10 per cento degli onorari annui complessivi; la Commissione delle banche può
+autorizzare eccezioni a questa norma.127
+Art. 37
+1 La domanda scritta intesa al riconoscimento quale ufficio di revisione dev’essere
+
+corredata di tutti i documenti attestanti l’adempimento delle condizioni prescritte
+agli articoli 35 e 36.
+2 L’articolo 23quinquies capoverso 1 della legge s’applica per analogia agli uffici di
+
+revisione.
 Art. 38
 Gli uffici di revisione riconosciuti dalla Commissione delle banche debbono:
 a.
@@ -3534,8 +3540,7 @@ informare immediatamente la Commissione delle banche di avere consegnato il rapp
 
 d.
 
-comunicare ogni anno alla Commissione delle banche il loro bilancio, il
-conto profitti e perdite e, se occorre, il rapporto di gestione.
+comunicare ogni anno alla Commissione delle banche il loro bilancio, il conto profitti e perdite e, se occorre, il rapporto di gestione.
 
 Art. 39
 1 Le banche debbono, ogni anno all’inizio dell’esercizio sociale, affidare a un ufficio
@@ -3544,38 +3549,35 @@ di revisione riconosciuto la verificazione dei loro conti annuali.
 2 La banca chiede l’approvazione della Commissione delle banche prima di desi-
 
 gnare inizialmente un ufficio di revisione o di far capo a un nuovo ufficio. La Commissione nega l’approvazione se l’ufficio previsto non offre ogni garanzia, nelle
-condizioni date, per una revisione conforme alle norme.126
-3 La banca che intende cambiare l’ufficio di revisione deve comunicarne i motivi
+condizioni date, per una revisione conforme alle norme.128
 
-alla Commissione delle banche.127
-4 La Commissione delle banche, se la revisione di una banca non avviene secondo le
+127
 
-norme, può obbligare l’istituto controllato ad affidare, dall’inizio dell’esercizio
-seguente, l’esame dei conti a un altro ufficio di revisione.128
-5 La banca che muta l’ufficio di revisione deve mettere a disposizione del nuovo
-
-mandatario l’ultimo rapporto di revisione.129
-Art. 40130
-L’organo di revisione effettua nel corso dell’anno revisioni intermedie non preannunciate.
-
-126 Nuovo testo giusta il n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976
+Nuovo testo giusta il n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976
 (RU 1976 91).
-127 Nuovo testo giusta il n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976
+128 Nuovo testo giusta il n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976
 (RU 1976 91).
-128 Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
-129 Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
-130 Nuovo testo giusta l’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
-mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
 
 50
 
-Banche e casse di risparmio - O
+Banche e casse di risparmio – O
 
 952.02
 
-Art. 40a131
-1 L’organo interno di revisione della banca presenta all’organo esterno di revisione i
+3 La banca che intende cambiare l’ufficio di revisione deve comunicarne i motivi
 
+alla Commissione delle banche.129
+4 La Commissione delle banche, se la revisione di una banca non avviene secondo le
+
+norme, può obbligare l’istituto controllato ad affidare, dall’inizio dell’esercizio
+seguente, l’esame dei conti a un altro ufficio di revisione.130
+5 La banca che muta l’ufficio di revisione deve mettere a disposizione del nuovo
+
+mandatario l’ultimo rapporto di revisione.131
+Art. 40132
+L’organo di revisione effettua nel corso dell’anno revisioni intermedie non preannunciate.
+Art. 40a133
+1 L’organo interno di revisione della banca presenta all’organo esterno di revisione i
 suoi rapporti e gli fornisce tutte le informazioni necessaire all’adempimento del
 mandato di controllo.
 2 L’organo interno e esterno di revisione coordinano le loro attività evitando nelle
@@ -3597,6 +3599,27 @@ Art. 42
 indirizzate per scritto, con la debita motivazione, alla Commissione delle banche da
 parte di un’associazione professionale degli organi di revisione. Si raccomanda, di
 stabilire per tutta la nazione tariffe unificate, prevedendo tuttavia riduzioni per i piccoli stabilimenti ipotecari e le piccole casse di risparmio di carattere locale.
+129
+130
+131
+132
+133
+
+Nuovo testo giusta il n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976
+(RU 1976 91).
+Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
+Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
+Nuovo testo giusta l’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
+mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
+Introdotto dall’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
+mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
+
+51
+
+952.02
+
+Credito
+
 2 È vietato concludere accomodamenti che prevedono per la revisione un’indennità
 
 globale o una durata determinata.
@@ -3618,20 +3641,10 @@ nate all’inizio del rapporto di revisione con rinvio al rispettivo passaggio.
 3 L’ufficio di revisione deve valutare lui stesso gli attivi e i passivi; per tale scopo la
 
 banca gli fornisce la documentazione necessaria.
-131 Introdotto dall’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
-mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
-
-51
-
-952.02
-
-Credito
-
 4 Se la banca è provvista di un ispettorato qualificato, i rapporti di questo saranno
 
-tenuti in debito conto dall’ufficio di revisione il quale può esigere che gli siano
-consegnati regolarmente. Esso nondimeno è responsabile degli accertamenti di cui
-nel capoverso 1.
+tenuti in debito conto dall’ufficio di revisione il quale può esigere che gli siano consegnati regolarmente. Esso nondimeno è responsabile degli accertamenti di cui nel
+capoverso 1.
 5 La Commissione delle banche è autorizzata a emanare istruzioni generali sulla
 
 forma e il contenuto del rapporto di revisione. In casi speciali, può inoltre determinare l’ampiezza e i particolari della revisione e del rapporto di revisione.
@@ -3642,8 +3655,13 @@ a.
 
 l’osservanza delle condizioni richieste per l’autorizzazione;
 
-b.132 l’allestimento corretto dei conti annuali e dei conti di gruppo, quanto alla
+b.134 l’allestimento corretto dei conti annuali e dei conti di gruppo, quanto alla
 forma e al contenuto;
+
+134
+
+52
+
 c.
 
 la tavola completa di tutti i rischi e di tutte le rivalutazioni d’attivi come
@@ -3663,11 +3681,16 @@ credito;
 f.
 
 i rischi inerenti a operazioni su divise a scadenza fissa;
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
 
-g.133 l’ampiezza e l’esecuzione corretta di operazioni fiduciarie; l’adeguamento
-della protezione del fiduciante riguardo al rischio di compensazione dei
-propri averi con i crediti del beneficiario verso la banca;
-h.134 l’osservanza delle prescrizioni concernenti la ripartizione dei rischi;
+Banche e casse di risparmio – O
+
+952.02
+
+g.135 l’ampiezza e l’esecuzione corretta di operazioni fiduciarie; l’adeguamento
+della protezione del fiduciante riguardo al rischio di compensazione dei propri averi con i crediti del beneficiario verso la banca;
+h.136 l’osservanza delle prescrizioni concernenti la ripartizione dei rischi;
 i.
 
 i crediti non rispondenti alle prescrizioni dell’articolo 4ter della legge;
@@ -3676,37 +3699,20 @@ k.
 
 l’osservanza della proporzione minima dei fondi propri rispetto agli impegni;
 
-l.135 l’osservanza della liquidità minima: gli impegni che superano il limite
+l.137 l’osservanza della liquidità minima: gli impegni che superano il limite
 secondo l’articolo 18 capoverso 2 riguardo all’adeguatezza in vista della
-distribuzione dei rischi connessi agli impegni a breve scadenza;
-l’adeguatezza dei provvedimenti per la liquidità del gruppo (art. 18 cpv. 3);
+distribuzione dei rischi connessi agli impegni a breve scadenza; l’adeguatezza dei provvedimenti per la liquidità del gruppo (art. 18 cpv. 3);
 m. l’osservanza delle disposizioni legali e statutarie riguardo le attribuzioni alle
 riserve;
-132 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-133 Nuovo testo giusta il n. I dell’O del 4 dic. 1989 (RU 1989 2542).
-134 Nuovo testo giusta il n.I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1996 45). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-135 Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
-(RU 1988 106).
-
-52
-
-Banche e casse di risparmio - O
-
-952.02
-
 n.
 
-la proporzione degli attivi all’estero rispetto al totale degli attivi. Per gli
-attivi all’estero è fatta distinzione tra quelli il cui capitale e il reddito sono
-trasferibili senza limitazioni e gli altri;
+la proporzione degli attivi all’estero rispetto al totale degli attivi. Per gli attivi all’estero è fatta distinzione tra quelli il cui capitale e il reddito sono trasferibili senza limitazioni e gli altri;
 
 o.
 
-la legalità, l’adeguatezza e il funzionamento dell’organizzazione interna
-della banca; segnatamente sono esaminati i provvedimenti organizzativi
-adottati per garantire la vigilanza e il controllo dell’attività e della presentazione dei conti della banca;
+la legalità, l’adeguatezza e il funzionamento dell’organizzazione interna della banca; segnatamente sono esaminati i provvedimenti organizzativi adottati
+per garantire la vigilanza e il controllo dell’attività e della presentazione dei
+conti della banca;
 
 p.
 
@@ -3727,16 +3733,33 @@ esportazione di capitali;
 
 s.
 
-...136
+...138
 
 Art. 45
 1 Il rapporto di revisione deve parimenti ragguagliare sui punti seguenti in quanto
+
 essi siano importanti per valutare la situazione finanziaria e la produttività della
 banca:
 
+135
+136
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 1989 (RU 1989 2542).
+Nuovo testo giusta il n.I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1996 45). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+137 Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
+(RU 1988 106).
+138 Abrogata dal n. I dell’O del 30 ott. 1996 (RU 1996 3094).
+
+53
+
+952.02
+
+Credito
+
 a.
 
-copertura dei debiti chirografari della banca mediante gli attivi liberi137, con
+copertura dei debiti chirografari della banca mediante gli attivi liberi139, con
 l’aggiunta di un elenco sommario degli attivi costituiti in pegno, dei crediti
 ottenuti su questi attivi e dell’ammontare effettivamente adoperato di questi
 crediti;
@@ -3771,22 +3794,13 @@ g.
 la situazione della banca quanto alle divise (confronto degli attivi e degli
 impegni in moneta estera, comprese le operazioni a termine).
 
-136 Abrogata dal n. I dell’O del 30 ott. 1996 (RU 1996 3094).
-137 Nuovo testo giusta il n. I dell’O del 1° dic. 1980 (RU 1980 1814).
-
-53
-
-952.02
-
-Credito
-
 2 Se l’ufficio di revisione accerta che un banchiere privato si rivolge in un modo o
 
 nell’altro al pubblico per raccogliere capitali di deposito, nonostante faccia valere i
 diritti preliminari inerenti alla rinuncia a questa propaganda, lo annuncia alla Commissione delle banche.
-3 L’ufficio di revisione ha la facoltà di estendere le sue investigazioni su altri
-elementi che gli sembrino importanti e di consegnarne il risultato nel suo rapporto.
+3 L’ufficio di revisione ha la facoltà di estendere le sue investigazioni su altri ele-
 
+menti che gli sembrino importanti e di consegnarne il risultato nel suo rapporto.
 Art. 46
 1 Il revisore che ha diretto i lavori deve dichiarare nel rapporto se ha ottenuto dalla
 
@@ -3803,6 +3817,10 @@ revisione deve avvertirne la Commissione delle banche, indicandole le ragioni de
 ritardo.
 2 Il rapporto di revisione è consegnato:
 
+139
+
+54
+
 a.
 
 per le società anonime: al presidente del consiglio d’amministrazione;
@@ -3810,6 +3828,12 @@ per le società anonime: al presidente del consiglio d’amministrazione;
 b.
 
 per le società in accomandita per azioni: all’organo di vigilanza;
+
+Nuovo testo giusta il n. I dell’O del 1° dic. 1980 (RU 1980 1814).
+
+Banche e casse di risparmio – O
+
+952.02
 
 c.
 
@@ -3828,37 +3852,26 @@ per le società in nome collettivo e in accomandita: a uno dei soci illimitatame
 
 in conformità dell’articolo 21 capoverso 3 della legge, allega anche il rapporto di
 revisione.
-Art. 47a138
+Art. 47a140
 1 La Commissione delle banche esige che i rapporti di revisione le siano presentati
 
 secondo la periodicità che le spetta di determinare.
 2 Nel caso delle casse Raiffeisen, la Commissione delle banche può rinunciare alla
 
 presentazione di rapporti di revisione.
-
-138 Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
-
-54
-
-Banche e casse di risparmio - O
-
-952.02
-
 Art. 48
 1 Le banche che hanno personalità giuridica devono far circolare il rapporto di revi-
 
-sione fra i membri dell’organo della direzione superiore, della vigilanza e del
-controllo e, ove occorra, fra i membri dell’organo di controllo prescritto dal Codice
-delle obbligazioni139 oppure mettere il rapporto a disposizione di questi organi per
+sione fra i membri dell’organo della direzione superiore, della vigilanza e del controllo e, ove occorra, fra i membri dell’organo di controllo prescritto dal Codice
+delle obbligazioni141 oppure mettere il rapporto a disposizione di questi organi per
 consultazione. Ciascun membro di questi organi deve attestare mediante firma di
 aver preso conoscenza del rapporto. Il rapporto di revisione deve essere discusso
-durante una seduta dell’organo della direzione superiore, della vigilanza e del
-controllo; deve essere tenuto un processo verbale della seduta.
+durante una seduta dell’organo della direzione superiore, della vigilanza e del controllo; deve essere tenuto un processo verbale della seduta.
 2 I conti annui possono essere sottoposti all’approvazione dell’assemblea generale
 
 soltanto dopo che i membri dell’organo responsabile della direzione superiore, della
 vigilanza e del controllo, come anche dell’organo del controllo prescritto dal Codice
-delle obbligazioni140 abbiano preso conoscenza, conformemente al capoverso 1, del
+delle obbligazioni142 abbiano preso conoscenza, conformemente al capoverso 1, del
 rapporto di revisione concernente l’esercizio precedente. Se è già stato allestito il
 rapporto di revisione concernente l’esercizio testè chiuso, i membri degli organi surriferiti devono prenderne parimenti conoscenza prima di sottoporre i conti di detto
 esercizio all’approvazione dell’assemblea generale.
@@ -3866,9 +3879,23 @@ esercizio all’approvazione dell’assemblea generale.
 
 l’utile netto d’esercizio soltanto quando tutti i soci illimitatamente responsabili
 hanno preso conoscenza del rapporto di revisione concernente l’esercizio precedente.
+
+140
+141
+142
+
+Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
+RS 220
+RS 220
+
+55
+
+952.02
+
+Credito
+
 Art. 49
 1 Il rapporto speciale di revisione prescritto negli articoli 11 capoverso 1 lettera a e
-
 25 capoverso 2 della legge dev’essere fatto ordinariamente dall’ufficio di revisione
 che ha verificato gli ultimi conti annuali della banca.
 2 Ove occorra, la Commissione delle banche può essa stessa commettere a un ufficio
@@ -3882,64 +3909,72 @@ Commissione federale delle banche
 
 Art. 50
 
-Commissari141
+Commissari143
 
 1 I membri della Commissione federale delle banche stanno in carica quattro anni.
+2 Il presidente, i vicepresidenti e gli altri commissari ricevono indennità il cui impor-
 
-2 Il
-
-presidente, i vicepresidenti e gli altri commissari ricevono indennità il cui
-importo è stabilito dal Consiglio federale. L’importo delle indennità tiene conto della
+to è stabilito dal Consiglio federale. L’importo delle indennità tiene conto della
 responsabilità e del carico di lavoro dei commissari. I commissari ricevono inoltre le
-diarie e le indennità di viaggio previste nelle relative ordinanze.142
+diarie e le indennità di viaggio previste nelle relative ordinanze.144
+Art. 50a145
 
-139 RS 220
-140 RS 220
-141 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-142 Nuovo testo giusta il n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-
-55
-
-952.02
-Art. 50a143
-
-Credito
-
-Presidente della commissione144
+Presidente della commissione146
 
 1 Il presidente tratta le questioni generali di sorveglianza. A tale scopo mantiene i
 
 contatti con le autorità svizzere e estere, nonché con i gruppi di banche, di fondi di
-investimento, di borse, di commercianti e di organi di revisione.145
+investimento, di borse, di commercianti e di organi di revisione.147
 2 Il presidente dirige le deliberazioni commissionali e sorveglia la gestione della
-
 segreteria, senza di norma interferire nell’esame di singoli casi.
+
 Art. 51
 
-Personale della segreteria146
+Personale della segreteria148
 
 1 Dopo aver sentito la Commissione delle banche, il Consiglio federale nomina il
 
-direttore e il direttore sostituto della segreteria della Commissione delle banche.147
+direttore e il direttore sostituto della segreteria della Commissione delle banche.149
 2 La Commissione delle banche assume l’altro personale della segreteria. Essa è
 
-competente a stabilire e a sciogliere i rapporti di servizio degli impiegati. Può delegare le sue attribuzioni alla segreteria.148
+competente a stabilire e a sciogliere i rapporti di servizio degli impiegati. Può delegare le sue attribuzioni alla segreteria.150
 3 I rapporti di lavoro del personale della segreteria sono disciplinati dalla legisla-
 
 zione applicabile al personale della Confederazione.
-4 Allo scopo di assumere e mantenere al suo servizio personale particolarmente
 
-qualificato, per singole persone la Commissione delle banche può, con il consenso
-del Dipartimento federale delle finanze, derogare alla classificazione di un posto e
-fissare liberamente la promozione e lo stipendio iniziale, a condizione che la situazione del mercato del lavoro lo richieda. In questi casi è applicabile l’ordinanza del 9
-dicembre 1996149 concernente il contratto di lavoro di diritto pubblico
-nell’Amministrazione generale della Confederazione.150
+143
+144
+145
+146
+147
+
+Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+Nuovo testo giusta il n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
+Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+Nuovo testo giusta l’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
+mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
+148 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+149 Nuovo testo giusta il n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+150 Nuovo testo giusta il n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+
+56
+
+Banche e casse di risparmio – O
+
+952.02
+
+4 Allo scopo di assumere e mantenere al suo servizio personale particolarmente qua-
+
+lificato, per singole persone la Commissione delle banche può, con il consenso del
+Dipartimento federale delle finanze, derogare alla classificazione di un posto e fissare liberamente la promozione e lo stipendio iniziale, a condizione che la situazione
+del mercato del lavoro lo richieda. In questi casi è applicabile l’ordinanza del 9 dicembre 1996151 concernente il contratto di lavoro di diritto pubblico nell’Amministrazione generale della Confederazione.152
 5 La Commissione delle banche non soggiace al massimale delle retribuzioni del
 
-personale della Confederazione.151
-Art. 51a152
+personale della Confederazione.153
+Art. 51a154
 
-Compiti della segreteria153
+Compiti della segreteria155
 
 1 La segreteria prepara gli inserti della Commissione, presenta la sua proposta ed
 
@@ -3950,157 +3985,85 @@ le decisioni concernenti casi d’importanza minore.
 3 La segreteria tratta direttamente con le banche, le borse, i commercianti, le società
 
 di revisione, le direzioni dei fondi di investimento e le banche di deposito, nonché
-143 Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
-144 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-145 Nuovo testo giusta l’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
-mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
-146 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-147 Nuovo testo giusta il n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-148 Nuovo testo giusta il n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-149 [RU 1997 3. RU 2001 2197 all. n. I 9]
-150 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-151 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-152 Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
-153 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-
-56
-
-Banche e casse di risparmio - O
-
-952.02
-
 con le altre persone interessate. Essa svolge tutta la procedura amministrativa. Se del
 caso effettua essa stessa inchieste presso le persone sottoposte alla legge federale
-sulle banche e le casse di risparmio, alla legge del 24 marzo 1995154 sulle borse o
-alla legge del 18 marzo 1994155 sui fondi di investimento.156
-Art. 51b157
+sulle banche e le casse di risparmio156, alla legge del 24 marzo 1995157 sulle borse o
+alla legge del 18 marzo 1994158 sui fondi di investimento.159
+Art. 51b160
 
-Audizione dei testimoni158
+Audizione dei testimoni161
 
 I funzionari competenti della segreteria e i membri della Commissione delle banche,
 sono autorizzati a procedere all’audizione dei testi nel quadro della procedura
 amministrativa.
-Art. 52159
+Art. 52162
 
 Rapporto
 
 La Commissione delle banche corrisponde con il Consiglio federale per il tramite del
 Dipartimento federale delle finanze e fa un rapporto annuo al Consiglio federale a
 destinazione dell’Assemblea federale. Il Consiglio federale e il Dipartimento federale delle finanze possono richiedere altri rapporti speciali.
-Art. 53
+151
+152
+153
+154
+155
+156
+157
+158
+159
 
-Conti160
-
-1 I conti della Commissione delle banche e della sua segreteria soggiacciono alle
-disposizioni che disciplinano le finanze della Confederazione.
-2 Nel suo preventivo la Commissione delle banche può iscrivere un credito globale
-
-secondo l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 1990161 sulle
-finanze della Confederazione. Vi può includere le spese di personale, beni e
-servizi.162
-Art. 54163
-
-Scambio di dati164
-
-1 La Commissione delle banche e la Banca nazionale svizzera sono autorizzate a
-
-scambiare i dati da loro raccolti presso banche, commercianti di valori mobiliari165,
-fondi d’investimento e sui mercati finanziari per procedere all’elaborazione statistica
-necessaria all’adempimento dei loro compiti legali.
-
-154 RS 954.1
-155 RS 951.31
-156 Nuovo testo giusta l’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
+[RU 1997 3. RU 2001 2197 all. n. I 9]
+Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
+Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+RS 952.0
+RS 954.1
+RS 951.31
+Nuovo testo giusta l’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
 mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
-157 Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
-158 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-159 Nuovo testo giusta il n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-160 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-161 RS 611.01
-162 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-163 Abrogato dall’art. 17 cpv. 2 dell’O del 4 dic. 1978 sulla tassa di vigilanza per banche e
-fondi d’investimento [RU 1978 1902]. Nuovo testo giusta il n. I dell’O del 21 ott. 1998, in
-vigore dal 1° dic. 1998 (RU 1998 2646).
-164 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
-165 RU 1998 2828
+160 Introdotto dal n. I dell’O del 14 gen. 1976, in vigore dal 1° apr. 1976 (RU 1976 91).
+161 Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+162 Nuovo testo giusta il n. I dell’O del 4 ott. 1999 (RU 1999 2891).
 
 57
 
 952.02
+Art. 53
 
 Credito
 
+Conti163
+
+1 I conti della Commissione delle banche e della sua segreteria soggiacciono alle
+
+disposizioni che disciplinano le finanze della Confederazione.
+2 Nel suo preventivo la Commissione delle banche può iscrivere un credito globale
+
+secondo l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 1990164 sulle finanze della Confederazione. Vi può includere le spese di personale, beni e servizi.165
+Art. 54166
+
+Scambio di dati167
+
+1 La Commissione delle banche e la Banca nazionale svizzera sono autorizzate a
+
+scambiare i dati da loro raccolti presso banche, commercianti di valori mobiliari168,
+fondi d’investimento e sui mercati finanziari per procedere all’elaborazione statistica
+necessaria all’adempimento dei loro compiti legali.
 2 Esse non possono scambiare dati che concernono singoli clienti di banche, di
 
-commercianti di valori mobiliari166 oppure della Banca nazionale svizzera.
+commercianti di valori mobiliari169 oppure della Banca nazionale svizzera.
 3 Uno scambio di informazioni integrale, che comprenda anche i dati di cui al capo-
 
 verso 2, è ammesso sempre che sia necessario per superare una crisi del mercato
 finanziario o di un singolo istituto.
 
-15
+15170
 
-Proroga delle scadenze, moratoria
+...
 
-Art. 55
-Le pubblicazioni concernenti la proroga delle scadenze e la moratoria, sono inserite
-nel Foglio ufficiale svizzero di commercio e nel Foglio ufficiale di ciascuno dei
-Cantoni nei quali la banca possiede succursali o ne possedeva al momento dell’inizio
-della procedura.
-Art. 56
-Prima di concedere la moratoria, di designare il commissario o di prendere le misure
-necessarie, il giudice consulta la Commissione delle banche e la Banca nazionale
-svizzera.
-Art. 57
-1 La rimunerazione del commissario è fissata ordinariamente ogni 6 mesi dal giudice
-
-della moratoria. Essa deve essere garantita dalla banca. L’ammontare e la forma di
-questa garanzia sono determinati dal giudice al momento della concessione della
-moratoria.
-2 Il commissario può aggregarsi dei periti e assumere egli stesso del personale o
-farselo aggregare dalla banca.
-3 Il commissario è autorizzato a sospendere provvisoriamente dalle funzioni o a
-licenziare definitivamente le persone al servizio della banca.
-
-Art. 58
-1 Prima di ordinare dei rimborsi in conformità dell’articolo 32 capoverso 2 della
-legge, il commissario può richiedere istruzioni al giudice della moratoria.
-2 Sono considerati in generale piccoli creditori quelli i cui crediti verso la banca non
-
-ammontano a 5000 franchi.
-Art. 59
-Nel caso in cui il commissario abbia dato il suo preavviso intorno a un risanamento
-stragiudiziale o a un concordato (art. 33 L) questo preavviso sarà depositato durante
-20 giorni, a disposizione dei soci e dei creditori, presso il giudice della moratoria in
-166 RU 1998 2828
-
-58
-
-Banche e casse di risparmio - O
-
-952.02
-
-tutti i luoghi dove si trovano succursali della banca o vi si trovavano al momento
-dell’inizio della procedura. Il luogo e la data del deposito saranno fatti pubblicamente noti.
-Art. 60
-Ogni assemblea dei creditori secondo gli articoli 1157 e seguenti del Codice delle
-obbligazioni167 deve essere convocata o presieduta dal commissario
-dell’amministrazione della massa.
-Art. 61
-1 I crediti coperti da pegno delle centrali di emissione di obbligazioni fondiarie sono
-
-esclusi dalla proroga delle scadenze prevista dall’articolo 25 della legge e dalla
-moratoria prevista nell’articolo 29 della legge, sono pure esclusi dalla moratoria
-prevista nell’articolo 37 capoverso 7 della legge.
-2 Restano riservate le disposizioni degli articoli 42 e 43 della legge federale del 25
-
-giugno 1930168 sulla emissione di obbligazioni fondiarie.
-3 Se una centrale di emissione di obbligazioni fondiarie deve far valere un credito in
-
-una procedura che non sia quella del fallimento, il Consiglio federale emana, in virtù
-dell’articolo 42 della legge sulla emissione di obbligazioni fondiarie, le misure che
-assicurino alla centrale un privilegio analogo a quello che è previsto nell’articolo 28
-di essa legge.
+Art. 55 a 61
 
 16
 
@@ -4114,23 +4077,43 @@ annui e ai bilanci intermedi chiusi prima del 31 dicembre 1972.
 
 sono applicabili ai conti annui e ai bilanci intermedi chiusi prima del 31 dicembre
 1974.
-3 L’articolo 8 capoverso 2 non si applica alle persone già membri dell’organo
-responsabile della direzione superiore, della vigilanza e del controllo di una banca
-oppure della direzione di quest’ultima, innanzi l’entrata in vigore della presente ordinanza.
-4 Le disposizioni degli articoli 11 e 19 concernenti i fondi propri e le liquidità sono
 
-applicabili per la prima volta al bilancio annuo o intermedio e allo stato delle liquidità del 31 dicembre 1973.
+163
+164
+165
+166
 
-167 RS 220
-168 RS 211.423.4. Ora: L sulle obbligazioni fondiarie; inoltre all’art. 42 corrisponde ora
-l’art. 40 e all’art. 43 l’art. 41.
+167
+168
+169
+170
 
-59
+58
+
+Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+RS 611.01
+Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+Abrogato dall’art. 17 cpv. 2 dell’O del 4 dic. 1978 sulla tassa di vigilanza per banche e
+fondi d’investimento [RU 1978 1902]. Nuovo testo giusta il n. I dell’O del 21 ott. 1998,
+in vigore dal 1° dic. 1998 (RU 1998 2646).
+Introdotto dal n. I dell’O del 4 ott. 1999 (RU 1999 2891).
+RU 1998 2828
+RU 1998 2828
+Abrogato dal n. I dell’O del 31 mar. 2004, con effetto dal 1° lug. 2004 (RU 2004 2777).
+
+Banche e casse di risparmio – O
 
 952.02
 
-Credito
+3 L’articolo
 
+8 capoverso 2 non si applica alle persone già membri dell’organo
+responsabile della direzione superiore, della vigilanza e del controllo di una banca
+oppure della direzione di quest’ultima, innanzi l’entrata in vigore della presente ordinanza.
+
+4 Le disposizioni degli articoli 11 e 19 concernenti i fondi propri e le liquidità sono
+
+applicabili per la prima volta al bilancio annuo o intermedio e allo stato delle liquidità del 31 dicembre 1973.
 5 La banca dichiara alla Commissione delle banche entro i tre mesi successivi all’en-
 
 trata in vigore della presente ordinanza gli impegni che un cliente ha già contratto
@@ -4147,15 +4130,14 @@ fondi propri richiesti nell’articolo 14 della presente ordinanza.
 prorogare i termini previsti ai capoversi 6 e 7.
 Art. 63
 1 La presente ordinanza entra in vigore il 1° luglio 1972.
-2 Con l’entrata in vigore è abrogato il regolamento omonimo del 30 agosto 1961169,
+2 Con l’entrata in vigore è abrogato il regolamento omonimo del 30 agosto 1961171,
 
 salvo le sue disposizioni concernenti il fallimento e il concordato (art. 49 cpv. 2 e 50
 a 54), che rimangono vigenti sino all’emanazione delle prescrizioni del Tribunale
 federale giusta gli articoli 36 capoverso 5, e 37 capoverso 9 della legge.
 
-Disposizioni finali della modificazione del 1° dicembre 1980170
+Disposizioni finali della modificazione del 1° dicembre 1980172
 1 L’attestazione dei fondi propri è compilata conformemente alla presente ordinanza,
-
 per la prima volta il 31 dicembre 1980.
 2 Una banca, se non soddisfa le esigenze della presente modificazione il 31 dicembre
 
@@ -4163,29 +4145,29 @@ per la prima volta il 31 dicembre 1980.
 Fino a questa data, i fondi propri della banca non potranno tuttavia essere inferiori
 all’importo prescritto nel diritto anteriore. La commissione delle banche può prorogare il termine d’adeguamento nei casi particolari.
 
-Disposizioni finali della modificazione del 23 agosto 1989171
+171
+172
+
+RS 952.821
+RU 1980 1814
+
+59
+
+952.02
+
+Credito
+
+Disposizioni finali della modificazione del 23 agosto 1989173
 1 Le imprese, che risultano a sottostare alla legge in virtù della presente modifica-
 
 zione dell’ordinanza, devono annunciarsi alla Commissione delle banche entro sei
 mesi dall’entrata in vigore e conformarsi alle esigenze della legge entro tre anni
 dall’entrata in vigore. La Commissione delle banche può, se sussistono circostanze
 particolari, prolungare o abbreviare questo termine nei singoli casi.
-
-169 RS 952.821
-170 RU 1980 1814
-171 RU 1989 1772
-
-60
-
-Banche e casse di risparmio - O
-
-952.02
-
 2 La Commissione delle banche può prolungare il termine secondo il capoverso 1 in
 
 particolare nei casi cui non è adempiuta l’esigenza della reciprocità giusta l’articolo
-3bis capoverso 1 lettera a della legge. Dopo la scadenza del nuovo termine, la
-Commissione delle banche prende adeguati provvedimenti.
+3bis capoverso 1 lettera a della legge. Dopo la scadenza del nuovo termine, la Commissione delle banche prende adeguati provvedimenti.
 3 Se un’impresa, che risulta a sottostare alla legge in virtù della presente modifica-
 
 zione dell’ordinanza, soddisfa le esigenze della legge, la Commissione delle banche
@@ -4197,10 +4179,10 @@ dell’ordinanza, se non soddisfa le esigenze della legge entro il termine di cu
 capoverso 1, deve sospendere la propria attività. Se non è disposta a provvedervi, la
 Commissione delle banche ne ordina la liquidazione. Sono riservati altri provvedimenti adeguati se non è adempiuta soltanto la condizione della reciprocità.
 
-Disposizioni finali della modificazione del 4 dicembre 1989172
-1 Lo stato dei fondi propri, il bilancio e il rapporto di revisione devono essere allestiti
+Disposizioni finali della modificazione del 4 dicembre 1989174
+1 Lo stato dei fondi propri, il bilancio e il rapporto di revisione devono essere alle-
 
-secondo la presente ordinanza, per la prima volta il 31 dicembre 1989.
+stiti secondo la presente ordinanza, per la prima volta il 31 dicembre 1989.
 2 La banca che non possa adempiere le esigenze di questa modificazione entro il
 
 31 dicembre 1989 adegua entro il 31 dicembre 1991 i fondi propri alla somma
@@ -4208,27 +4190,33 @@ richiesta. A tale data, lo stato dei fondi propri non dovrà risultare inferiore
 richiesto dal diritto previgente. La Commissione delle banche può in singoli casi
 prorogare il termine per l’adeguamento.
 
-Disposizioni finali della modificazione del 12 dicembre 1994173
-1 Le banche esistenti, il cui capitale minimo o i cui fondi propri di base non raggiungono l’importo menzionato nell’articolo 4 al momento dell’entrata in vigore della
+Disposizioni finali della modificazione del 12 dicembre 1994175
+1 Le banche esistenti, il cui capitale minimo o i cui fondi propri di base non raggiun-
+
+gono l’importo menzionato nell’articolo 4 al momento dell’entrata in vigore della
 presente modificazione, possono proseguire la loro attività. I loro fondi propri non
 possono tuttavia scendere al di sotto del livello raggiunto il 31 dicembre 1994
 secondo lo stato dei fondi propri.
 2 La Commissione delle banche può esigere che la revisione di una banca cantonale
+
 sia affidata a un ufficio di revisione riconosciuto ai sensi dell’articolo 20 della legge
-prima della scadenza del termine fissato nel capoverso 4 delle disposizioni finali
-della modificazione della legge del 18 marzo 1994174, se constata che la revisione
-interna è svolta da persone non qualificate o non indipendenti dalla direzione.
+173
+174
+175
 
-172 RU 1989 2542
-173 RU 1995 253
-174 RU 1995 246
+60
 
-61
+RU 1989 1772
+RU 1989 2542
+RU 1995 253
+
+Banche e casse di risparmio – O
 
 952.02
 
-Credito
-
+prima della scadenza del termine fissato nel capoverso 4 delle disposizioni finali
+della modificazione della legge del 18 marzo 1994176, se constata che la revisione
+interna è svolta da persone non qualificate o non indipendenti dalla direzione.
 3 Gli uffici di revisione esistenti devono soddisfare le prescrizioni previste dall’arti-
 
 colo 35 capoverso 1 lettere a e b entro due anni dall’entrata in vigore della presente
@@ -4237,20 +4225,17 @@ modificazione.
 
 finali della modificazione della legge del 18 marzo 1994 devono contenere le indicazioni previste negli articoli 6 a 6b della presente modificazione.
 5 Lo stato dei fondi propri e il calcolo conformemente all’articolo 13b capoverso 3
-
 devono essere allestiti per la prima volta al 31 dicembre 1995 conformemente alle
 presenti disposizioni. Le banche possono tuttavia decidere liberamente di allestire lo
 stato dei fondi propri secondo le nuove disposizioni già a partire dal 1° gennaio
 1995. La Commissione delle banche può, in casi particolari, prorogare il termine per
 il primo allestimento dello stato dei fondi propri consolidato.
-6 La
+6 La banca che non può adempiere le esigenze di questa modificazione entro il
 
-banca che non può adempiere le esigenze di questa modificazione entro il
 31 dicembre 1995, adegua i fondi propri alla somma richiesta entro il 31 dicembre
 1999. A tale data, lo stato dei fondi propri non dovrà tuttavia risultare inferiore a
 quello richiesto dal diritto previgente, ovvero l’importo mancante calcolato secondo
 le nuove disposizioni non potrà aumentare.
-
 7 Gli importi garantiti senza riserva dai Comuni, che potevano sinora essere conside-
 
 rati conformemente all’articolo 11 capoverso 1 lettera c, possono essere considerati
@@ -4269,52 +4254,59 @@ termine.
 al 31 dicembre 1996. L’applicazione delle nuove disposizioni è ammessa per i conti
 annuali 1994 e 1995; l’indicazione delle cifre dell’anno precedente secondo le nuove
 disposizioni può essere tralasciata.
-10 Una chiusura intermedia secondo le nuove disposizioni deve essere allestita
-soltanto dopo la presentazione del relativo conto annuale.
+10 Una chiusura intermedia secondo le nuove disposizioni deve essere allestita soltanto dopo la presentazione del relativo conto annuale.
 11 Con il passaggio alle nuove disposizioni sull’allestimento dei conti, le riserve
 latenti considerate come fondi propri possono essere contabilizzate direttamente sia
 nelle riserve per rischi bancari generali di cui all’articolo 25 capoverso 1 numero
 2.10 sia nelle altre riserve conformemente all’articolo 25 capoverso 1 numero 2.15.
+176
 
-62
+RU 1995 246
 
-Banche e casse di risparmio - O
-
-952.02
-
-Disposizioni finali della modificazione del 29 novembre 1995175
-1 Le prescrizioni modificate concernenti la ripartizione dei rischi devono essere
-applicate a partire dal 1° gennaio 1998.
-2 Una banca può applicare le prescrizioni modificate concernenti la ripartizione dei
-
-rischi prima del 1° gennaio 1998. Essa comunica alla Commissione delle banche la
-data di applicazione della modificazione. In questi casi la banca è esonerata dall’obbligo di annunciare i grandi rischi ai sensi degli articoli 21 capoverso 2 e 21m fino al
-31 dicembre 1997. Nonostante siffatto esonero, sono mantenuti i limiti massimi
-fissati in virtù degli articoli 21a e 21b.
-3 Fino a quando applica le prescrizioni vigenti concernenti la ripartizione dei rischi,
-
-la banca può, per la ripartizione dei rischi, calcolare i fondi propri disponibili sulla
-base delle prescrizioni vigenti prima del 1° febbraio 1995176.
-4 Entro il 31 dicembre 2000 tutte le poste costituite prima del 1° gennaio 1998
-devono essere ridotte conformemente ai limiti massimi previsti negli articoli 21a e
-21b. La Commissione delle banche può prorogare questo termine in casi particolari.
-
-Disposizioni finali della modificazione dell’8 dicembre 1997177
-Le disposizioni modificate sui fondi propri vanno applicate al più tardi il 31
-dicembre 1999. In casi particolari, la Commissione delle banche può prorogare tale
-termine.
-
-175 RU 1996 45
-176 RU 1972 752
-177 RU 1998 16
-
-63
+61
 
 952.02
 
 Credito
 
-Allegato I 178
+Disposizioni finali della modificazione del 29 novembre 1995177
+1 Le
+
+prescrizioni modificate concernenti la ripartizione dei rischi devono essere
+applicate a partire dal 1° gennaio 1998.
+
+2 Una banca può applicare le prescrizioni modificate concernenti la ripartizione dei
+
+rischi prima del 1° gennaio 1998. Essa comunica alla Commissione delle banche la
+data di applicazione della modificazione. In questi casi la banca è esonerata dall’obbligo di annunciare i grandi rischi ai sensi degli articoli 21 capoverso 2 e 21m fino al
+31 dicembre 1997. Nonostante siffatto esonero, sono mantenuti i limiti massimi fissati in virtù degli articoli 21a e 21b.
+3 Fino a quando applica le prescrizioni vigenti concernenti la ripartizione dei rischi,
+
+la banca può, per la ripartizione dei rischi, calcolare i fondi propri disponibili sulla
+base delle prescrizioni vigenti prima del 1° febbraio 1995178.
+4 Entro il 31 dicembre 2000 tutte le poste costituite prima del 1° gennaio 1998
+
+devono essere ridotte conformemente ai limiti massimi previsti negli articoli 21a e
+21b. La Commissione delle banche può prorogare questo termine in casi particolari.
+
+Disposizioni finali della modificazione dell’8 dicembre 1997179
+Le disposizioni modificate sui fondi propri vanno applicate al più tardi il 31 dicembre 1999. In casi particolari, la Commissione delle banche può prorogare tale termine.
+
+177
+178
+179
+
+62
+
+RU 1996 45
+RU 1972 752
+RU 1998 16
+
+952.02
+
+Banche e casse di risparmio – O
+
+Allegato I 180
 Banca:
 Periodo d’applicazione 20 al
 19
@@ -4329,160 +4321,185 @@ di fr.
 
 I. Impegni in franchi svizzeri
 (secondo l’art. 19)
-(Media dei valori rilevati alla fine dei tre mesi precedenti il periodo
-di riferimento senza gli impegni in metalli preziosi):
+(Media dei valori rilevati alla fine dei tre mesi precedenti il periodo di riferimento senza gli impegni in metalli preziosi):
 a. Crediti in banca a vista o che scadono entro tre mesi
-
-01
-
 b. Conti creditori a vista
-
-02
-
 c. Conti creditori a termine che scadono entro tre mesi
-
-03
-
-d. 20 per cento dei depositi su libretti e conti di risparmio o di deposito (senza i fondi di previdenza vincolati)
-
-04
-
+d. 20 per cento dei depositi su libretti e conti di risparmio o di deposito
+(senza i fondi di previdenza vincolati)
 Totale voci (01 a 04)
-
-05
-
-è richiesto il...%179 della voce 05
-
-06
-
+è richiesto il...%181 della voce 05
 II. Disponibilità in franchi svizzeri
 (secondo l’art. 19)
 (Media degli importi giornalieri nel periodo di copertura)
 a. Monete e banconote svizzere
-
-07
-
 b. Avere in conto corrente postale svizzero
-
-08
-
 c. Avere in conto giro presso la Banca nazionale Svizzera
-
-09
-
-d. Avere in conto giro presso una centrale clearing riconosciuta
-dalla Commissione delle banche
-
-10
-
+d. Avere in conto giro presso una centrale clearing riconosciuta dalla
+Commissione delle banche
 Totale (voci 07 a 10)
-
-11
-
 III. Liquidità di cassa
 Copertura eccedente (voce 11 meno voce 06)
-
-12
-
 O
 Copertura mancante (voce 06 meno voce 11)
+I. Attivi facilmente realizzabili compensabili
+(secondo l’art. 16a)
+a. Averi in banca a vista o che scadono entro un mese
+b. Obbligazioni, rescrizioni, effetti cambiari e titoli che scadono entro un
+mese, per quanto non inclusi all’articolo 16
+c. Crediti contabili a breve termine che scadono entro un mese
+d. Averi iscritti al bilancio come altre poste dell’attivo che scadono entro un
+mese
+Totale (voci 01 a 04)
 
+01
+02
+03
+04
+05
+06
+
+07
+08
+09
+10
+11
+12
 13
 
-178 Nuovo testo giusta il n. II dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
-(RU 1988 106).
-179 Percentuale stabilita dal Dipartimento federale delle finanze (RS 952.025).
+01
+02
+03
+04
+05
 
-64
+180
+
+Nuovo testo giusta il n. II dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
+(RU 1988 106).
+181 Percentuale stabilita dal Dipartimento federale delle finanze (RS 952.025).
+
+63
 
 952.02
 
-Banche e casse di risparmio - O
+Credito
 
-Stato di liquidità II
+Stato di liquidità I
 
 Pagina 1
 
-Liquidità globale
+Liquidità di cassa
 
 in migliaia
 di fr.
 
-I. Attivi facilmente realizzabili compensabili
-(secondo l’art. 16a)
-a. Averi in banca a vista o che scadono entro un mese
-
-01
-
-b. Obbligazioni, rescrizioni, effetti cambiari e titoli che scadono
-entro un mese, per quanto non inclusi all’articolo 16
-
-02
-
-c. Crediti contabili a breve termine che scadono entro un mese
-
-03
-
-d. Averi iscritti al bilancio come altre poste dell’attivo che scadono
-entro un mese
-
-04
-
-Totale (voci 01 a 04)
-
-05
-
 II. Impegni a breve scadenza compensabili
 (secondo l’art. 17a)
 a. Crediti in banca, a vista o rimborsabili entro un mese
+b. Conti creditori a termine che scadono entro un mese
+c. Fondi di previdenza vincolati che scadono entro un mese
+d. Obbligazioni, obbligazioni di cassa e buoni di cassa che scadono entro un
+mese
+e. Impegni in metalli preziosi che scadono entro un mese, previa deduzione
+degli averi o della consistenza corrispondenti
+f. Impegni iscritti al bilancio come altre poste del passivo che scadono entro
+un mese
+Totale (voci 06 a 11)
+da dedurre: debiti contratti impegnando attivi facilmente realizzabili
+Totale (voce 12 meno voce 13)
+Eccedente
+a. Eccedente degli impegni a breve scadenza sugli attivi facilmente realizzabili, da compensare (voce 14 meno voce 05)
+O
+b. Eccedente degli attivi facilmente realizzabili sugli impegni a breve scadenza, da compensare (voce 05 meno voce 14)
+III. Impegni a breve scadenza
+(secondo l’art. 17)
+a. Eccedente degli impegni a breve scadenza sugli attivi facilmente
+realizzabili da compensare (voce 15)
+b. 50 per cento dei conti creditori a vista e d’altri conti o libretti senza limiti di
+prelevamento
+c. 15 per cento dei depositi su libretti o conti di risparmio o di deposito o su
+conti simili con un limite di prelevamento (senza i fondi di previdenza
+vincolati)
+Totale (voci 17 a 19)
+Importo prescritto: 33 per cento degli impegni a breve scadenza (voce 20)
+IV. Disponibilità e attivi facilmente realizzabili
+(Disponibilità secondo l’art. 15)
+Attivi facilmente realizzabili secondo l’articolo 16
+a. Effetti cambiari, rescrizioni, obbligazioni e crediti iscritti nel libro del
+debito, scontabili presso la Banca nazionale
+b. Obbligazioni, rescrizioni, effetti cambiari e crediti iscritti nel libro del
+debito, accettati in pegno dalla Banca nazionale
+c. Titoli di credito scontabili o accettati in pegno presso la Banca centrale del
+Paese di una succursale straniera
+d. Obbligazioni, rescrizioni e rimanenti titoli di Stati e d’altri enti di diritto
+pubblico esteri negoziati su un mercato organizzato con regolare
+pubblicazione dei corsi
+e. Titoli e accettazioni di banche estere di primo ordine e valori analoghi,
+scadenti entro sei mesi
+f. Metalli preziosi (oro, argento, platino, palladio) e averi in metalli preziosi
+scadenti entro un mese, previa deduzione degli impegni corrispondenti
+g. Conti correnti debitori e anticipazioni fisse, scadenti entro un mese, coperti
+da valori accettati in pegno dalla Banca nazionale
+
+64
 
 06
-
-b. Conti creditori a termine che scadono entro un mese
-
 07
-
-c. Fondi di previdenza vincolati che scadono entro un mese
-
 08
-
-d. Obbligazioni, obbligazioni di cassa e buoni di cassa che scadono
-entro un mese
-
+09
 10
-
-e. Impegni in metalli preziosi che scadono entro un mese, previa
-deduzione degli averi o della consistenza corrispondenti
-
-10
-
-f. Impegni iscritti al bilancio come altre poste del passivo che scadono entro un mese
-
 11
-
-Totale (voci 06 a 11)
-
 12
-
-da dedurre: debiti contratti impegnando attivi facilmente realizzabili
-
 13
-
-Totale (voce 12 meno voce 13)
-
 14
-
-Eccedente
-a. Eccedente degli impegni a breve scadenza sugli attivi facilmente
-realizzabili, da compensare (voce 14 meno voce 05)
-
 15
+1
 
-O
-b. Eccedente degli attivi facilmente realizzabili sugli impegni a
-breve scadenza, da compensare (voce 05 meno voce 14)
+17
+18
+19
+20
+21
+22
 
-16
+23
+24
+25
+26
+27
+28
+29
+
+Banche e casse di risparmio – O
+
+952.02
+
+Stato di liquidità I
+
+Pagina 1
+
+Liquidità di cassa
+
+in migliaia
+di fr.
+
+h. Eccedente degli attivi facilmente realizzabili compensabili sugli impegni a
+breve scadenza compensabili (voce 16)
+Totale (voci 22 a 30)
+da dedurre: attivi facilmente realizzabili costituiti in pegno, per quanto garantiscano impegni assunti, incluso il margine di copertura
+Disponibilità e attivi facilmente realizzabili
+V. Liquidità totale
+Copertura eccedente (voce 33 meno voce 21)
+o
+Copertura mancante (voce 21 meno voce 33)
+
+30
+31
+32
+33
+34
+35
 
 65
 
@@ -4490,135 +4507,10 @@ breve scadenza, da compensare (voce 05 meno voce 14)
 
 Credito
 
-Stato di liquidità II
+Allegato II182
 
-Pagina 1
-
-Liquidità globale
-
-in migliaia
-di fr.
-
-III. Impegni a breve scadenza
-(secondo l’art. 17)
-a. Eccedente degli impegni a breve scadenza sugli attivi facilmente
-realizzabili da compensare (voce 15)
-
-17
-
-b. 50 per cento die conti creditori a vista e d’altri conti o libretti
-senza limiti di prelevamento
-
-18
-
-c. 15 per cento die depositi su libretti o conti di risparmio o di deposito o su conti simili con un limite di prelevamento (senza i
-fondi di previdenza vincolati)
-
-19
-
-Totale (voci 17 a 19)
-
-20
-
-Importo prescritto: 33 per cento degli impegni a breve scadenza
-(voce 20)
-
-21
-
-IV. Disponibilità e attivi facilmente realizzabili
-(Disponibilità secondo l’art. 15)
-
-22
-
-Attivi facilmente realizzabili secondo l’articolo 16
-a. Effetti cambiari, rescrizioni, obbligazioni e crediti iscritti nel
-libro del debito, scontabili presso la Banca nazionale
-
-23
-
-b. Obbligazioni, rescrizioni, effetti cambiari e crediti iscritti nel
-libro del debito, accettati in pegno dalla Banca nazionale
-
-24
-
-c. Titoli di credito scontabili o accettati in pegno presso la Banca
-centrale del Paese di una succursale straniera
-
-25
-
-d. Obbligazioni, rescrizioni e rimanenti titoli di Stati e d’altri enti di
-diritto pubblico esteri negoziati su un mercato organizzato con
-regolare pubblicazione die corsi
-
-26
-
-e. Titoli e accettazioni di banche estere di primo ordine e valori
-analoghi, scadenti entro sei mesi
-
-27
-
-f. Metalli preziosi (oro, argento, platino, palladio) e averi in metalli
-preziosi scadenti entro un mese, previa deduzione degli impegni
-corrispondenti
-
-28
-
-g. Conti correnti debitori e anticipazioni fisse, scadenti entro un
-mese, coperti da valori accettati in pegno dalla Banca nazionale
-
-29
-
-h. Eccedente degli attivi facilmente realizzabili compensabili sugli
-impegni a breve scadenza compensabili (voce 16)
-
-30
-
-Totale (voci 22 a 30)
-
-31
+182
 
 66
 
-952.02
-
-Banche e casse di risparmio - O
-
-Stato di liquidità II
-
-Pagina 1
-
-Liquidità globale
-
-in migliaia
-di fr.
-
-da dedurre: attivi facilmente realizzabili costituiti in pegno, per
-quanto garantiscano impegni assunti, incluso il margine di copertura
-
-32
-
-Disponibilità e attivi facilmente realizzabili
-
-33
-
-V. Liquidità totale
-Copertura eccedente (voce 33 meno voce 21)
-
-34
-
-o
-Copertura mancante (voce 21 meno voce 33)
-
-35
-
-67
-
-952.02
-
-Credito
-
-Allegato II180
-
-180 Abrogato dal n. II dell’O del 12 dic. 1994 (RU 1995 253).
-
-68
+Abrogato dal n. II dell’O del 12 dic. 1994 (RU 1995 253).
