@@ -4,8 +4,8 @@ sr: "689.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/246"
 title: "Ordonnance du 9 septembre 1998 concernant la gestion financière et le compte de la Régie fédérale des alcools"
 lang: "fr"
-version: "1998-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/246/19980630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-246-19980630-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/246/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-246-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ de la Régie fédérale des alcools
 
 689.7
 
-du 9 septembre 1998 (Etat le 15 juin 1999)
+du 9 septembre 1998 (Etat le 8 janvier 2002)
 
 Le Conseil fédéral suisse,
-vu les art. 70, al. 1, et 71, al. 1 et 3, de la loi fédérale sur l’alcool1,
+vu les art. 70, al. 1, et 71, al. 1 et 3, de la loi fédérale du 21 juin 1932 sur l’alcool1,
 arrête:
+
 Art. 1
 
 Principes régissant la gestion financière et la tenue du compte
@@ -34,9 +35,9 @@ de l’emploi efficace et ménager des fonds.
 
 cialité, de l’annualité et du produit brut.
 4 Le compte doit être conçu de telle façon que l’état de la fortune, l’état des créances
-
 et des engagements ainsi que les résultats d’exploitation puissent être entièrement
 constatés de manière fiable.
+
 Art. 2
 
 Structure
@@ -59,30 +60,32 @@ d.
 
 le projet de répartition du bénéfice net.
 
-2 L’articulation du plan comptable est ordonnée selon les groupes de comptes prévus
+2 L’articulation du plan comptable est ordonnée selon le plan comptable REFICO de
 
-à l’annexe 1. En outre, les principes reconnus de la reddition des comptes et les besoins
-spécifiques de la Régie sont déterminants.
-3 Les crédits supplémentaires et les dépassements de crédit doivent être justifiés sé-
-
-parément dans le compte annuel.
+l'administration générale de la Confédération.2 En outre, les principes reconnus de la
+reddition des comptes et les besoins spécifiques de la Régie sont déterminants.
+3 Les crédits supplémentaires et les dépassements de crédit doivent être justifiés séparément dans le compte annuel.
 4 Le bilan comprend l’ensemble des actifs et des engagements ainsi que le capital
-
 propre ou le découvert du bilan.
-5 Le compte d’investissements contient les investissements et les participations qui
 
-constituent des immobilisations dont la valeur dépasse 100 000 francs. Les crédits de
-paiements pour des investissements doivent être sollicités dans le cadre du budget.
 RO 1999 1631
 1
 RS 680
+2
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 10).
 
 1
 
 689.7
-Art. 3
 
-Monopole de l'alcool
+Monopole de l’alcool
+
+5 Le compte d’investissements contient les investissements et les participations qui
+constituent des immobilisations dont la valeur dépasse 100 000 francs. Les crédits
+de paiements pour des investissements doivent être sollicités dans le cadre du budget.
+
+Art. 33
 
 Principes d’évaluation
 
@@ -92,14 +95,25 @@ ralement reconnus.
 2 Les immobilisations sont comptabilisées à leur valeur d’acquisition ou de fabrica-
 
 tion. La valeur inscrite au bilan est celle qui ressort après déduction des amortissements d’exploitation nécessaires.
-3 Des provisions sont constituées pour couvrir des pertes prévisibles ou des risques
+Art. 3a4
+
+Réserves
+
+1 Des provisions sont constituées pour couvrir des pertes prévisibles ou des risques
 
 particuliers. Si elles perdent leur raison d’être, elles sont reportées à l’actif.
+2 Une réserve de 30 % au plus de la valeur de la marchandise peut être constituée
+pour couvrir les pertes dues à l’entreposage d’éthanol.
+3 Des réserves peuvent être constituées au moyen du bénéfice d’alcosuisse pour cou-
+
+vrir les travaux d’entretien à long terme ou les investissements. Elles ne doivent pas
+dépasser un montant correspondant raisonnablement aux besoins d’alcosuisse.
 Art. 4
 
 Crédits d’ouvrages
 
-Les demandes de crédits d’ouvrages supérieurs à 10 millions de francs pour des biensfonds et des constructions doivent être soumises aux Chambres fédérales, qui
+Les demandes de crédits d’ouvrages supérieurs à 10 millions de francs pour des
+biens-fonds et des constructions doivent être soumises aux Chambres fédérales, qui
 approuvent les crédits d’engagement.
 Art. 5
 
@@ -108,12 +122,30 @@ Suppléments
 1 Un crédit supplémentaire ou une autorisation de dépassement de crédit doivent être
 
 requis lorsque le montant budgétisé ne suffit pas à couvrir une dépense inévitable
-imputable aux groupes de comptes 5 à 8 ou au compte d’investissements.
+imputable aux groupes de comptes 4 à 6 et 8 ou au compte d’investissements.5
 2 Le Département fédéral des finances est compétent pour autoriser les crédits sup-
 
 plémentaires et les dépassements de crédits. Les Chambres fédérales les approuvent
 avec le compte de la Régie.
+
+3
+4
+5
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 10).
+Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 10).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 10).
+
+Gestion financière et compte de la Régie fédérale des alcools
+
 Art. 6
+
+689.7
 
 Révision
 
@@ -123,104 +155,99 @@ Art. 7
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 mai 19902 concernant la gestion financière et le compte de la
+L’ordonnance du 23 mai 19906 concernant la gestion financière et le compte de la
 Régie fédérale des alcools est abrogée.
-Art. 8
+Art. 87
 
-Disposition transitoire
+Disposition transitoire de la révision du 30 novembre 2001
 
-Le nouveau droit est applicable pour la première fois à l’exercice 1997/98.
+Dès 2003, l'année comptable commence le 1er janvier.
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif le 30 juin 1998.
 
-2
-
-2
+6
+7
 
 [RO 1990 898, 1991 2368]
-
-Gestion financière et compte de la Régie fédérale des alcools
-
-689.7
-Annexe 1
-(art. 2, al. 2)
-
-Le plan comptable de la Régie fédérale des alcools comprend les groupes de comptes
-suivants:
-1 Actif
-2
-
-Passif
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 10).
 
 3
 
-Produit net des charges fiscales
+689.7
 
-4
+Monopole de l’alcool
 
-Produit net des ventes d’éthanol
-
-5
-
-Personnel
-
-6
-
-Charges d’administration et d’exploitation
-
-7
-
-Prévention de l’alcoolisme et information
+Annexe 18
 
 8
 
-Résultats extraordinaires
+4
 
-3
+Abrogée par le ch. II al. 1 de l'O du 30 nov. 2001 (RO 2002 10).
 
 689.7
 
-Monopole de l'alcool
+Gestion financière et compte de la Régie fédérale des alcools
 
-Annexe 2
+Annexe9
 (art. 3, al. 2)
 Les taux d’amortissements de la Régie fédérale des alcools sont fixés comme suit:
 Objets
 
 Remarques
 
-En pour cent
+En pour-cent
 de
 
-a. Biens-fonds
-b. Participations
-c. Constructions
+a.
 
-d. Installations et
-équipements
-
-e. Véhicules et récipients pour le
-transport de
-l’alcool
-
-4
+Biens-fonds
 
 Ne sont pas amortis
+
+b.
+
+Participations
+
 Ne sont pas amorties
+
+c.
+
+Constructions
+
 Excavations, maçonnerie, travaux
 d’aménagement, plans originaux
-Autorisations, émoluments, taxes, copies de plans
+Autorisations, émoluments, taxes,
+copies de plans
+
+d.
+
+e.
+
+9
+
+Installations et
+équipements
+
 Voies ferrées, réseaux de conduites
 pour l’eau et l’alcool, réservoirs
-d’alcool, pompes, balances, installations de chauffage et d’aération-climatisation, extincteurs, équipement
-d’atelier, entrepôts et laboratoire
+d’alcool, pompes, balances,
+installations de chauffage et
+d’aération-climatisation, extincteurs,
+équipement d’atelier, entrepôts et
+laboratoire
 Matériel informatique et appareils de
 chimie
-Réservoirs, wagons-plats, locomotives
-Véhicules à moteur, conteneurs, caisses-palettes
+
+Véhicules et réciWagons-citernes, wagons-plats,
+pients pour le trans- locomotives
+port de l’alcool
+Véhicules à moteur, conteneurs,
+caisses-palettes
 
 à
 
@@ -237,11 +264,24 @@ Véhicules à moteur, conteneurs, caisses-palettes
 20
 
 15
+
+30
+
 4
 
-30
 10
 
 10
 
 30
+
+Anciennement annexe 2. Nouvelle teneur selon le ch. II al. 2 de l’O du 30 nov. 2001, en
+vigueur depuis le 1er janv. 2002 (RO 2002 10).
+
+5
+
+689.7
+
+6
+
+Monopole de l’alcool
