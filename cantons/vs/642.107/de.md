@@ -1,0 +1,60 @@
+---
+jurisdiction: "VS"
+number: "642.107"
+title: "Beschluss betreffend den vom Schuldner im Rahmen des Bezugsverfahrens zu tragenden Anteil an den Verwaltungskosten"
+lang: "de"
+version: "1991-07-12"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.107/versions/1919/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/18927"
+format: "lexwork"
+---
+
+642.107
+
+Beschluss<br>betreffend den vom Schuldner im Rahmen des Bezugsverfahrens zu tragenden Anteil an den Verwaltungskosten
+
+vom 11.02.1987 (Stand 12.07.1991)
+
+Der Staatsrat des Kantons Wallis
+
+eingesehen die der Bezugsbehörde für die Kantonssteuern erwachsenden Mahn- und Betreibungskosten;
+
+eingesehen den Artikel 94 des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG);
+
+eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
+
+eingesehen den Artikel 42 des Ausführungsreglements vom 25. August 1976 zum Steuergesetz vom 10. März 1976;
+
+auf Antrag des Finanzdepartements,
+
+beschliesst:
+
+###### Art. 1
+
+<sup>1</sup> Für jede eingeschriebene Mahnung wird eine Gebühr von zehn Franken erhoben. \*
+
+###### Art. 2
+
+<sup>1</sup> Für jede Einleitung eines Betreibungsverfahrens wird eine Gebühr von 20 Franken erhoben. \*
+
+###### Art. 3
+
+<sup>1</sup> Der vorliegende Beschluss tritt mit seiner Veröffentlichung im Amtsblatt in Kraft.
+
+CSW RO/AGS 1987 f 103 | d 107
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 11.02.1987 | 20.02.1987 | Erlass | Erstfassung | RO/AGS 1987 f 103 \| d 107 |
+| 03.07.1991 | 12.07.1991 | Art. 1 Abs. 1 | geändert | RO/AGS 1991 f 187 \| d 204 |
+| 03.07.1991 | 12.07.1991 | Art. 2 Abs. 1 | geändert | RO/AGS 1991 f 187 \| d 204 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 11.02.1987 | 20.02.1987 | Erstfassung | RO/AGS 1987 f 103 \| d 107 |
+| Art. 1 Abs. 1 | 03.07.1991 | 12.07.1991 | geändert | RO/AGS 1991 f 187 \| d 204 |
+| Art. 2 Abs. 1 | 03.07.1991 | 12.07.1991 | geändert | RO/AGS 1991 f 187 \| d 204 |
