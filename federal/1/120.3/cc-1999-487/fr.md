@@ -4,8 +4,8 @@ sr: "120.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/487"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 sur le système de traitement des données relatives à la protection de l'Etat (Ordonnance ISIS)"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000401-fr-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le système de traitement des données relatives
 120.3
 
 (Ordonnance ISIS)
-du 1er décembre 1999 (Etat le 16 mai 2000)
+du 1er décembre 1999 (Etat le 15 août 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3 et 5, et 30 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)1;
@@ -495,6 +495,8 @@ Copie de données
 1 Les données d’ISIS ne peuvent être reportées dans d’autres banques de données ni
 
 par le biais d’installations de communication ni au moyen de supports de données.
+L'archivage électronique des données ISIS aux Archives fédérales n'est pas soumis à
+la présente disposition.8
 2 Des données d’ISIS peuvent être passagèrement transférées dans des banques de
 données de travail aux fins de travaux d’exploitation particuliers. Ceux-ci terminés,
 les données doivent être effacées.
@@ -506,25 +508,27 @@ Droit d’être renseigné
 1 Le droit d’être renseigné est en principe régi par l’art. 18 LMSI.
 2 Le droit d’être renseigné sur des données en rapport avec des enquêtes en cours est
 
-régi par l’art. 102bis de la loi fédérale sur la procédure pénale (PPF)8.
-3 Le droit d’être renseigné sur la banque de données DEWA est régi par les art. 8 et
-9 de la loi fédérale du 19 juin 1992 sur la protection des données9.
+régi par l’art. 102bis de la loi fédérale sur la procédure pénale (PPF)9.
 
 7
 8
 9
 
 RS 732.0
+Phrase introduite par le ch. I de l’O du 5 juillet 2000, en vigueur depuis le 1er sept. 2000
+(RO 2000 2027).
 RS 312.0
-RS 235.1
 
 7
 
 120.3
 
-Art. 15
-
 Sécurité de la Confédération
+
+3 Le droit d’être renseigné sur la banque de données DEWA est régi par les art. 8 et
+9 de la loi fédérale du 19 juin 1992 sur la protection des données10.
+
+Art. 15
 
 Appréciation générale périodique des données des banques ST et NS
 
@@ -571,6 +575,8 @@ remplies;
 
 3 Pour les données ci-après, la durée de conservation maximale est la suivante:
 
+10
+
 8
 
 a.
@@ -583,6 +589,12 @@ b.
 dix ans au plus pour les données relatives à des interdictions d’entrée, à
 compter de leur expiration;
 
+RS 235.1
+
+Système de traitement des données relatives à la protection de l’Etat
+
+120.3
+
 c.
 
 cinq ans pour les données recueillies dans le cadre de procédures de contrôle
@@ -593,12 +605,8 @@ d.
 30 et 10 ans respectivement pour les données relevant de la correspondance
 avec des organes administratifs et des particuliers.
 
-Système de traitement des données relatives à la protection de l’Etat
-
-120.3
-
 4 Les données de la banque DO peuvent être conservées pendant une durée illimitée.
-5 L’effacement des données de la banque DEWA est régi par l’art. 45 de l'ordonnance du 21 septembre 1998 sur les armes10.
+5 L’effacement des données de la banque DEWA est régi par l’art. 45 de l'ordonnance du 21 septembre 1998 sur les armes11.
 
 Art. 17
 
@@ -634,12 +642,9 @@ Art. 19
 
 Obligation de proposer les documents aux Archives fédérales
 
-1 Après l’effacement d’un bloc de données complet, la Police fédérale propose aux
+1 Les données et les documents devenus inutiles ou destinés à être effacés sont pro-
 
-Archives fédérales, aux fins d’archivage, les documents et les données d’image
-constituant le dossier de la personne concernée ainsi qu’une copie-papier des données de base effacées. Les documents et les données d’image qui ne font pas partie
-d’un dossier personnel sont proposés aux Archives fédérales après l’effacement,
-dans ISIS, de la dernière saisie qui s’y réfère.
+posés aux Archives fédérales aux fins d'archivage.12
 2 Les données classifiées émanant des relations avec les autorités de sécurité étrangères ne seront pas proposées aux fins d'archivage.
 3 Les documents que les Archives fédérales jugent sans valeur archivistique sont dé-
 
@@ -647,10 +652,12 @@ truits. Les autres dispositions légales en matière de destruction de données 
 4 Avant la remise des documents d’un dossier personnel aux Archives fédérales, la
 Police fédérale introduit dans la banque de données VE la date de livraison, le numéro d’enregistrement, ainsi que les données établissant l’identité de la personne
 concernée; ces informations sont conservées pendant dix ans, puis effacées.
-
-10
+11
+12
 
 RS 514.541
+Nouvelle teneur selon le ch. I de l’O du 5 juillet 2000, en vigueur depuis le 1er sept. 2000
+(RO 2000 2027).
 
 9
 
@@ -668,9 +675,9 @@ Sécurité des données et journalisation
 
 1 Pour assurer la sécurité des données, sont applicables l’ordonnance du 14 juin
 
-1993 relative à la loi fédérale sur la protection des données11 et le chapitre 3 de
+1993 relative à la loi fédérale sur la protection des données13 et le chapitre 3 de
 l’ordonnance du 23 février 2000 sur l’informatique dans l’administration fédérale
-(OIAF)12.13
+(OIAF)14.15
 2 La Police fédérale précise dans un règlement ISIS les mesures organisationnelles et
 techniques contre le traitement non autorisé des données et les modalités de la journalisation automatique des données.
 3 Les données ISIS ne peuvent être transmises que sous forme chiffrée durant toute
@@ -715,9 +722,9 @@ Exigences techniques
 les terminaux des cantons.
 2 Les détails sont fixés dans le règlement ISIS.
 
-11
-12
 13
+14
+15
 
 10
 
@@ -739,14 +746,14 @@ Abrogation du droit en vigueur
 120.3
 
 L’ordonnance du 31 août 1992 sur le système provisoire de traitement des données
-relatives à la protection de l’Etat (Ordonnance ISIS)14 est abrogée.
+relatives à la protection de l’Etat (Ordonnance ISIS)16 est abrogée.
 Art. 25
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-14
+16
 
 [RO 1992 1659, 1993 1962 art. 36 ch. 4, 1996 3101, 1999 704 ch. II 7]
 
