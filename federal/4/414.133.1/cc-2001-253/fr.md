@@ -4,8 +4,8 @@ sr: "414.133.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/253"
 title: "Ordonnance du 16 décembre 2000 sur le doctorat délivré par l'Ecole polytechnique fédérale de Zurich (Ordonnance sur le doctorat de l'EPF de Zurich)"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20040601-fr-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20050301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le doctorat délivré par l’Ecole polytechnique fédérale
 de Zurich
 (Ordonnance sur le doctorat de l’EPF de Zurich1)
-du 16 décembre 2000 (Etat le 22 juin 2004)
+du 16 décembre 2000 (Etat le 1er mars 2005)
 
 La Direction de l’Ecole polytechnique fédérale de Zurich,
 vu l’art. 28, al. 4, let. a, de la loi du 4 octobre 1991 sur les EPF2,
@@ -60,7 +60,7 @@ de docteur de l’EPF de Zurich, complété par la mention «à titre honorifiqu
 «honoris causa».
 RO 2001 1665
 1
-Nouvelle expression selon le ch. I de l'O de la Direction de l'EPF de Zurich du 18 mai
+Nouvelle expression selon le ch. I de l’O de la Direction de l’EPF de Zurich du 18 mai
 2004 (RO 2004 2963). Il a été tenu compte de cette modification dans tout le présent
 texte.
 2
@@ -90,13 +90,27 @@ lequel le candidat au doctorat est immatriculé.
 4 Les autres départements concernés doivent être associés au processus de décision
 
 et représentés au sein des organes correspondants.
-Art. 5
+Art. 55
 
 Comité de doctorat
 
-Chaque département institue un Comité de doctorat, qui se compose d’au moins trois
-professeurs nommés. Ces personnes sont élues par la Conférence du département
-pour une période de deux ans. Elles sont rééligibles.
+1 Chaque département institue un Comité de doctorat, qui se compose d’au moins
+
+trois professeurs.
+2 Sont professeurs au sens de présente ordonnance:
+
+a.
+
+les professeurs selon l’art. 1, al. 1, de l’ordonnance du 18 septembre 2003
+sur le corps professoral des EPF6;
+
+b.
+
+les professeurs boursiers FNS7.
+
+3 Les membres du Comité de doctorat sont élus par la Conférence du département
+
+pour une période de deux ans. Ils sont rééligibles.
 
 Chapitre 2
 Section 1
@@ -109,12 +123,21 @@ Art. 6
 Exigences de base
 
 Peuvent demander leur inscription comme candidats au doctorat:
+
+4
+5
+6
+7
+8
+
+2
+
 a.
 
 les titulaires d’un diplôme délivré par une EPF ou du diplôme fédéral de
 pharmacien ainsi que les titulaires d’un diplôme de fin d’études en sciences
 de l’ingénieur ou en sciences naturelles délivré par une université suisse au
-sens de l’art. 11, al. 1, de la loi du 8 octobre 1999 sur l’aide aux universités5
+sens de l’art. 11, al. 1, de la loi du 8 octobre 1999 sur l’aide aux universités8
 ou par une haute école avec laquelle les EPF ont conclu une convention ad
 hoc;
 
@@ -123,6 +146,17 @@ b.
 les titulaires d’un diplôme universitaire dont le niveau correspond à celui
 d’une EPF quant au programme, à l’ampleur et à l’importance des études;
 
+Cette disposition est actuellement sans objet.
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPF de Zurich du 1er fév. 2005,
+en vigueur depuis le 1er mars 2005 (RO 2005 1099).
+RS 172.220.113.40
+Poste de professeur financé par le Fonds national suisse.
+RS 414.20
+
+Doctorat de l'EPF de Zurich
+
+414.133.1
+
 c.
 
 les titulaires d’un diplôme d’une haute école reconnue par l’EPF de Zurich;
@@ -130,37 +164,37 @@ les titulaires d’un diplôme d’une haute école reconnue par l’EPF de Zuri
 d.
 
 les personnes justifiant de qualifications spéciales, de très haut niveau scientifique.
-
-Art. 7
-
 Conditions
 
-1 Les personnes intéressées doivent faire acte de candidature auprès d’un professeur
+Art. 79
 
-selon l’art. 1, al. 1, de l’ordonnance du 18 septembre 2003 sur le corps professoral
-des EPF6, ou encore d’un professeur titulaire ou d’un privat-docent exerçant cette
-4
-5
-6
+1 Les personnes intéressées doivent faire acte de candidature auprès:
 
-2
+a.
 
-Cette disposition est actuellement sans objet.
-RS 414.20
-RS 172.220.113.40
+d’un professeur;
 
-Doctorat de l'EPF de Zurich
+b.
 
-414.133.1
+d’un professeur titulaire ou d’un privat-docent exerçant cette fonction à titre
+principal à l’EPF de Zurich.
 
-fonction à titre principal à l’EPF de Zurich, ou d’un professeur boursier FNS7.8
-L’engagement écrit de l’enseignant de diriger le travail de doctorat est la condition
-dont dépend l’ouverture de la procédure d’admission. Les personnes qui remplissent
-cette fonction sont appelées ci-après «directeur de thèse».
-2 L’ouverture de la procédure d’inscription à un doctorat pluridisciplinaire est sub-
+2 La procédure d’inscription est ouverte si une personne visée à l’al. 1 s’engage par
 
-ordonnée à l’engagement écrit du directeur de thèse et d’un co-rapporteur, ainsi
-qu’à la présentation d’un plan d’ensemble des travaux de thèse.
+écrit à diriger la thèse (directeur de thèse).
+3 L’ouverture
+
+de la procédure d’inscription à un doctorat pluridisciplinaire est
+
+subordonnée:
+a.
+
+à l’engagement écrit d’un directeur de thèse et d’un co-rapporteur;
+
+b.
+
+à la présentation d’un plan d’ensemble des travaux de thèse.
+
 Art. 8
 
 Procédure d’inscription
@@ -187,6 +221,18 @@ ditions supplémentaires.
 7 Le Comité de doctorat vérifie, sur la base des dossiers personnels, les qualifica-
 
 tions scientifiques des personnes définies à l’art. 6, let. c et d ou, exceptionnellement, b et propose au chef du département, après s’être mis d’accord avec le directeur de thèse, les conditions d’admission supplémentaires à imposer aux candidats.
+
+9
+
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPF de Zurich du 1er fév. 2005,
+en vigueur depuis le 1er mars 2005 (RO 2005 1099).
+
+3
+
+414.133.1
+
+Haute école
+
 8 Le recteur fixe, cas par cas, les conditions d’admission, sur proposition du chef du
 
 département.
@@ -196,19 +242,6 @@ Immatriculation et inscription
 
 Lorsque la demande d’inscription a été acceptée, les requérants sont immatriculés et
 inscrits.
-
-7
-8
-
-Poste de professeur financé par le Fonds National Suisse.
-Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPF de Zurich du 18 mai 2004
-(RO 2004 2963).
-
-3
-
-414.133.1
-
-Haute école
 
 Section 2
 
@@ -264,13 +297,15 @@ le cadre de la procédure d’inscription.
 
 bles pour tous les candidats; ils les soumettent préalablement à l’approbation du
 recteur.
-3 Le recteur décide de l’admission au doctorat, sur proposition du chef du départe-
-
-ment.
-
 4
 
 Doctorat de l'EPF de Zurich
+
+414.133.1
+
+3 Le recteur décide de l’admission au doctorat, sur proposition du chef du départe-
+
+ment.
 
 Section 3
 
@@ -279,8 +314,6 @@ Thèse de doctorat
 Art. 13
 
 Sujet de la thèse
-
-414.133.1
 
 1 Le sujet de la thèse doit s’inscrire de manière prépondérante dans une branche qui
 
@@ -292,9 +325,7 @@ Art. 14
 
 Direction de la thèse et encadrement
 
-1 En règle générale, les travaux sont dirigés par un professeur selon l’art. 1, al. 1, de
-
-l’ordonnance du 18 septembre 2003 sur le corps professoral des EPF9 ou d’un professeur boursier FNS10.11
+1 En règle générale, la thèse est dirigée par un professeur.10
 2 Les personnes exerçant, à titre principal, une fonction de privatdocent ou de pro-
 
 fesseur titulaire à l’EPF de Zurich peuvent également diriger des travaux de thèse.
@@ -322,14 +353,10 @@ les travaux peuvent être exécutés, en tout ou partie, en dehors du domaine de
 Cette dérogation doit être motivée dans le plan de recherche et autorisée par le département.
 3 Dans tous les cas, le directeur de thèse doit avoir accès sans réserve aux installations utilisées et aux documents d’expériences des candidats.
 
-9
 10
-11
 
-RS 172.220.113.40
-Poste de professeur financé par le Fonds National Suisse.
-Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPF de Zurich du 18 mai 2004
-(RO 2004 2963).
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPF de Zurich du 1er fév. 2005,
+en vigueur depuis le 1er mars 2005 (RO 2005 1099).
 
 5
 
@@ -389,7 +416,7 @@ d’une heure par semaine pendant un semestre. Le crédit n’est accordé que s
 3 Un minimum de douze unités de crédit est exigé des candidats au doctorat. Pour les
 
 candidats qui achèvent leur thèse en moins de trois ans, le nombre d’unités de crédit
-exigés peut être réduit au prorata de la durée effective.
+exigées peut être réduit au prorata de la durée effective.
 4 Les candidats doivent acquérir dans des matières étrangères au domaine sur lequel
 
 porte leur thèse au moins un tiers des crédits exigés.
@@ -458,9 +485,9 @@ e.
 les chefs des autres départements concernés ou leurs suppléants s’il s’agit
 d’une thèse pluridisciplinaire.
 
-2 Au moins une des personnes faisant fonction de rapporteur ou de co-rapporteur
+2 Lorsque le directeur de thèse n’est pas professeur, au moins un co-rapporteur doit
 
-doit être un professeur nommé de l’EPF de Zurich.
+l’être.11
 Art. 24
 
 Examen oral
@@ -475,16 +502,23 @@ auxquels a trait la thèse. Il a lieu devant la commission d’examen.
 l’examen oral est
 
 public.
+
+11
+
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPF de Zurich du 1er fév. 2005,
+en vigueur depuis le 1er mars 2005 (RO 2005 1099).
+
+7
+
+414.133.1
+
+Haute école
+
 3 L’examen oral a lieu, au plus tard, six ans après l’immatriculation du candidat.
 
 Dans des cas exceptionnels, le recteur peut accorder une prolongation de délai, sur
 demande du département.
-7
-
-414.133.1
 Art. 25
-
-Haute école
 
 Appréciation de la thèse de doctorat et de l’examen oral
 
@@ -495,7 +529,7 @@ donnent leur avis sur la thèse et le transmettent au département avant l’exa
 
 ainsi que
 
-l’examen oral et fait rapport aux Conférence de département concernées.
+l’examen oral et fait rapport aux Conférences de département concernées.
 Art. 26
 
 Octroi du doctorat
@@ -544,13 +578,6 @@ le sceau de l’EPF de Zurich.
 
 cérémonie de doctorat qui suit la fourniture du nombre requis d’exemplaires de la
 thèse.
-Art. 29
-
-Droit de porter le titre de docteur
-
-Une fois fourni le nombre d’exemplaires requis de leur thèse, les personnes à qui
-l’on a délivré un doctorat reçoivent une attestation qui les autorise à porter le titre
-de docteur.
 
 12
 
@@ -561,9 +588,16 @@ Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 
 
 Doctorat de l'EPF de Zurich
 
-Art. 30
+Art. 29
 
 414.133.1
+
+Droit de porter le titre de docteur
+
+Une fois fourni le nombre d’exemplaires requis de leur thèse, les personnes à qui
+l’on a délivré un doctorat reçoivent une attestation qui les autorise à porter le titre
+de docteur.
+Art. 30
 
 Taxe
 
@@ -626,7 +660,7 @@ Art. 34
 1 Les décisions prises en vertu de la présente ordonnance peuvent faire l’objet d’un
 
 recours administratif.
-2 Le Conseil des EPF est l’autorité de recours.
+2 La Commission de recours interne des EPF est l’autorité de recours.13
 
 Chapitre 6
 
@@ -672,7 +706,7 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 13 novembre 1991 sur le doctorat de l’EPFZ13 est abrogée.
+L’ordonnance du 13 novembre 1991 sur le doctorat de l’EPFZ14 est abrogée.
 Art. 37
 
 Dispositions transitoires
@@ -683,14 +717,17 @@ le 1er avril 2001.
 2 Les décisions relatives à l’admission prises sous l’ancien droit demeurent valables.
 
 13
+14
 
 10
 
+Nouvelle teneur selon le ch. I de l'O de la Direction de l'EPF de Zurich du 1er fév. 2005,
+en vigueur depuis le 1er mars 2005 (RO 2005 1099).
 [RO 1991 2567]
 
 Doctorat de l'EPF de Zurich
 
-Art. 37a14
+Art. 37a15
 
 414.133.1
 
@@ -705,7 +742,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2001.
 
-14
+15
 
 Introduit par le ch. I de l’O de la Direction de l’EPF de Zurich du 3 déc. 2002
 (RO 2003 209).
