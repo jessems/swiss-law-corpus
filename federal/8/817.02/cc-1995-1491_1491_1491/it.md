@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491"
 title: "Ordinanza del 1<sup>o</sup> marzo 1995 sulle derrate alimentari (ODerr)"
 short: "Oderr"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040201-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle derrate alimentari
 817.02
 
 (ODerr)
-del 1° marzo 1995 (Stato 27 gennaio 2004)
+del 1° marzo 1995 (Stato 27 luglio 2004)
 
 Il Consiglio federale svizzero,
 vista la legge del 9 ottobre 19921 sulle derrate alimentari (LDerr);
@@ -44,8 +44,7 @@ alla caratterizzazione ed alla pubblicità di derrate alimentari;
 
 c.
 
-alla produzione agricola, in quanto essa sia destinata alla produzione di
-derrate alimentari;
+alla produzione agricola, in quanto essa sia destinata alla produzione di derrate alimentari;
 
 d.
 
@@ -71,8 +70,9 @@ RS 818.101
 3
 RS 814.91
 4
-Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003
-4793).
+Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di
+ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
 5
 RS 817.06
 2000-1067
@@ -94,11 +94,7 @@ a.
 le derrate alimentari descritte in questa ordinanza con una denominazione
 specifica e che soddisfano i requisiti corrispondenti;
 
-b.
-
-le miscele e preparazioni di derrate alimentari ai sensi della lettera a, che si
-differenziano chiaramente, dai punti di vista sensorio e fisiologic-nutrizionale, dalle derrate alimentari descritte in questa ordinanza con una denominazione specifica.
-
+b.6 le miscele e le preparazioni di derrate alimentari ai sensi della lettera a.
 2 Derrate alimentari che non cadono sotto il capoverso 1 necessitano dell’autorizza-
 
 zione dell’Ufficio federale della sanità pubblica (Ufficio federale).
@@ -108,36 +104,41 @@ composizione, la destinazione d’uso e la caratterizzazione delle derrate alime
 secondo il capoverso 2. Esso tiene conto delle norme internazionali e delle legislazioni estere.
 3bis L’autorizzazione è rilasciata soltanto a persone con domicilio o sede sociale in
 Svizzera. I richiedenti stranieri devono creare una rappresentanza in Svizzera, che
-richiede l’autorizzazione ed è responsabile per l’ossequio delle prescrizioni.6
+richiede l’autorizzazione ed è responsabile per l’ossequio delle prescrizioni.7
 4 L’Ufficio federale può subordinare l’autorizzazione alla condizione che i richie-
 
 denti producano una perizia, allestita a loro spese, che risponda allo stato attuale
 della scienza e attesti che il prodotto è ineccepibile per la salute, che la sua composizione è idonea allo scopo e che esso possiede le qualità indicate. Previo accordo con
 i richiedenti, l’Ufficio federale può avvalersi, a loro spese, di periti esterni ed esigere
-ulteriori basi di valutazione (p. es. un certificato di analisi).7
+ulteriori basi di valutazione (p. es. un certificato di analisi).8
 5 L’Ufficio federale fissa, con l’autorizzazione, la denominazione specifica e asse-
 
 gna alla derrata alimentare un numero di autorizzazione, che dev’essere indicato
-sull’imballaggio o sull’etichetta.8
+sull’imballaggio o sull’etichetta.9
 6 L’autorizzazione è limitata a un massimo di dieci anni. Essa si estingue quando la
 
 derrata alimentare è definita in questa ordinanza sotto una denominazione specifica
 oppure se non è inoltrata un’istanza di rinnovo prima della scadenza della durata
-dell’autorizzazione.9
+dell’autorizzazione.10
 7 L’Ufficio federale può revocare l’autorizzazione se le condizioni alle quali essa è
 
 stata rilasciata non sono più soddisfatte. Questo è segnatamente il caso se, in base a
 nuove conoscenze scientifiche, non è possibile escludere un pericolo per la salute o
-un inganno dei consumatori.10
+un inganno dei consumatori.11
+8 L’Ufficio federale pubblica periodicamente sul Foglio ufficiale svizzero di com-
 
+mercio un elenco delle derrate alimentari autorizzate.12
 6
 7
 8
 9
 10
+11
+12
 
 2
 
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Vedi anche cpv. 7 delle disp. trans. di detta modificazione alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
@@ -147,14 +148,17 @@ Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 200
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
 Ordinanza sulle derrate alimentari
 
 817.02
 
-8 L’Ufficio federale pubblica periodicamente sul Foglio ufficiale svizzero di com-
+9 Una derrata alimentare autorizzata ai sensi del capoverso 2 può essere impiegata
+come ingrediente in una derrata alimentare composta ai sensi del capoverso 1
+lettera b. Le condizioni d’autorizzazione si applicano per analogia alla derrata
+alimentare composta.13
 
-mercio un elenco delle derrate alimentari autorizzate.11
 Art. 4
 
 Test di mercato
@@ -192,6 +196,9 @@ alimentari
 Per conservare o migliorare il valore nutritivo di derrate alimentari, nonché per
 motivi inerenti la salute pubblica è lecito aggiungere alle derrate alimentari delle
 sostanze essenziali o fisiologicamente utili, come vitamine e sali minerali. Il Dipartimento federale dell’interno (DFI) regola in un’ordinanza (allegato 1):
+
+13
+
 a.
 
 la dichiarazione;
@@ -204,6 +211,14 @@ c.
 
 la pubblicità ammissibile.
 
+Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+
+3
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Capitolo 2: Sostanze e microorganismi
 Art. 7
 
@@ -212,17 +227,7 @@ Componenti
 Il DFI regola in un’ordinanza (allegato 1) l’apprezzamento di componenti pericolosi
 per la salute oppure ad azione antinutritiva ai sensi dell’articolo 4 capoverso 1 LDerr
 (p. es. istamina, cianuri, metanolo) e fissa delle concentrazioni massime.
-11
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-3
-
-817.02
-
 Art. 8
-
-Ordinanza sulle derrate alimentari
 
 Additivi
 
@@ -242,9 +247,9 @@ odore o un sapore particolare (aromi); non sono considerati aromi:
 caffè, miele e frutti,
 2. sostanze con sapore esclusivamente dolce, acido o salato.
 
-2 Il DFI regola in un’ordinanza (allegato 1) l’ammissibilità, i valori limite e la
+2 Il DFI regola in un’ordinanza (allegato 1) l’ammissibilità, i valori limite e la di-
 
-dichiarazione dei singoli additivi.
+chiarazione dei singoli additivi.
 Art. 9
 
 Sostanze estranee
@@ -253,8 +258,7 @@ Sostanze estranee
 
 a.
 
-possono entrare nelle derrate alimentari in corso di produzione, fabbricazione, deposito e preparazione (preparati per il trattamento dei vegetali e
-delle scorte, medicamenti veterinari ecc.):
+possono entrare nelle derrate alimentari in corso di produzione, fabbricazione, deposito e preparazione (preparati per il trattamento dei vegetali e delle scorte, medicamenti veterinari ecc.):
 
 b.
 
@@ -266,17 +270,24 @@ processi chimici o biologici (idrocarburi clorati, metalli pesanti, nitrosammine
 e dei componenti e fissa concentrazioni massime. Esso può pure vietare l’impiego di
 determinati medicinali per animali destinati alla produzione di derrate alimentari
 qualora, in base alle attuali conoscenze scientifiche, non si possa escludere che gli
-alimenti ricavati da tali animali costituiscano un pericolo per la salute umana12.
+alimenti ricavati da tali animali costituiscano un pericolo per la salute umana14.
 Art. 10
 
 Microorganismi
 
-1 Sono microorganismi: i virus, i batteri, i lieviti, le muffe, i parassiti, i protozoi ecc..
+1 Sono microorganismi: i virus, i batteri, i lieviti, le muffe, i parassiti, i protozoi ecc.
 2 Il DFI regola in un’ordinanza (allegato 1):
 
 a.
+14
+
+4
 
 i requisiti igienici e microbiologici delle derrate alimentari;
+
+Per. introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+
+Ordinanza sulle derrate alimentari
 
 b.
 
@@ -284,23 +295,11 @@ i valori massimi per i microrganismi nelle derrate alimentari;
 
 c.
 
-i procedimenti per la determinazione dei valori di cui alla lettera b.13
-
-3 ... 14
-
-12
-13
-14
-
-4
-
-Per. introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Abrogato dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-
-Ordinanza sulle derrate alimentari
+i procedimenti per la determinazione dei valori di cui alla lettera b.15
 
 817.02
+
+3 ... 16
 
 Capitolo 3: Procedimenti di trattamento e tecnologia alimentare
 Art. 11
@@ -314,8 +313,7 @@ proprietà fisiche, fisiologico-nutrizionali ed organolettiche delle derrate ali
 2 I prodotti surgelati devono essere conservati ad una temperatura di –18 °C o più
 
 bassa. Questa temperatura può venir aumentata per breve tempo durante il trasporto
-e lo sbrinamento dei surgelatori nel commercio al dettaglio. La temperatura dei
-prodotti non deve tuttavia superare –15 °C negli strati marginali.
+e lo sbrinamento dei surgelatori nel commercio al dettaglio. La temperatura dei prodotti non deve tuttavia superare –15 °C negli strati marginali.
 3 I prodotti surgelati devono essere preimballati. Sono eccettuati i prodotti greggi o
 
 intermedi, destinati alla lavorazione industriale od artigianale.
@@ -345,6 +343,9 @@ essere raffreddate il più presto possibile a 5 °C dopo la produzione, la fabbr
 o la preparazione e mantenute a questa temperatura fino alla consegna ai consumatori.
 2 Sono riservate:
 
+15
+16
+
 a.
 
 le prescrizioni specifiche per i singoli prodotti, di cui alle disposizioni particolari;
@@ -354,20 +355,8 @@ b.
 le regolamentazioni speciali, promulgate dal DFI per certi prodotti, in base
 all’articolo 17 capoverso 4.
 
-Art. 13
-
-Trattamenti termici
-
-1 Le derrate alimentari a ciò adatte possono venir termizzate, pastorizzate, riscaldate
-
-a temperatura ultra alta o sterilizzate.15 Questi procedimenti vanno applicati in modo
-da modificare il meno possibile la composizione e le proprietà fisiche, fisiologiconutrizionali ed organolettiche delle derrate alimentari.
-2 Le derrate alimentari sono considerate come:
-
-15
-
-Per. introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Abrogato dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
 
 5
 
@@ -375,7 +364,17 @@ Per. introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 
 Ordinanza sulle derrate alimentari
 
-a.16 termizzate, se sono state riscaldate a temperature da 57 a 68 °C e mantenute
+Art. 13
+
+Trattamenti termici
+
+1 Le derrate alimentari a ciò adatte possono venir termizzate, pastorizzate, riscaldate
+
+a temperatura ultra alta o sterilizzate.17 Questi procedimenti vanno applicati in modo
+da modificare il meno possibile la composizione e le proprietà fisiche, fisiologiconutrizionali ed organolettiche delle derrate alimentari.
+2 Le derrate alimentari sono considerate come:
+
+a.18 termizzate, se sono state riscaldate a temperature da 57 a 68 °C e mantenute
 a tali temperature almeno per 15 secondi;
 b.
 
@@ -385,9 +384,9 @@ vegetativi;
 
 c.
 
-...17
+...19
 
-d.18
+d.20
 
 riscaldate a temperatura ultra alta (UHT), se esse vengono riscaldate per
 alcuni secondi a temperature da 135 a 155 °C in modo da eliminare tutti i
@@ -413,14 +412,20 @@ radiazioni ionizzanti;
 
 b.
 
-nuovi procedimenti fisici suscettibili di modificare in modo provato le
-proprietà fisiologiche o la composizione delle corrispondenti derrate alimentari.
+nuovi procedimenti fisici suscettibili di modificare in modo provato le proprietà fisiologiche o la composizione delle corrispondenti derrate alimentari.
 
 1bis Non sono considerate trattate con radiazioni ionizzanti le derrate alimentari
 irradiate con radiazioni ionizzanti provenienti da apparecchi di misurazione o di
 verifica, se la dose assorbita non supera 0,01 Gy nel caso di apparecchi di verifica a
 neutroni e 0,5 Gy nel caso di altri apparecchi. L’energia massima della radiazione
 non deve superare:
+
+17
+18
+19
+20
+
+6
 
 a.
 
@@ -430,36 +435,27 @@ b.
 
 14 MeV nel caso di neutroni;
 
-c.
-
-5 MeV negli altri casi.19
-
-2 L’autorizzazione è rilasciata quando, secondo lo stato attuale della scienza, si può
-
-escludere una minaccia per la salute. L’autorizzazione è limitata a un massimo di
-dieci anni. L’autorizzazione si estingue se non è inoltrata un’istanza di rinnovo
-prima della scadenza della durata dell’autorizzazione.20
-16
-17
-18
-19
-20
-
-6
-
+Per. introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
 
 Ordinanza sulle derrate alimentari
 
+c.
+
 817.02
 
+5 MeV negli altri casi.21
+
+2 L’autorizzazione è rilasciata quando, secondo lo stato attuale della scienza, si può
+
+escludere una minaccia per la salute. L’autorizzazione è limitata a un massimo di
+dieci anni. L’autorizzazione si estingue se non è inoltrata un’istanza di rinnovo
+prima della scadenza della durata dell’autorizzazione.22
 3 Le
 
 autorizzazioni vengono pubblicate periodicamente dall’Ufficio federale sul
@@ -478,10 +474,21 @@ incrocio o con ricombinazione naturale.
 contengono organismi giusta il capoverso 1 o che sono da essi ricavati e destinati ad
 essere venduti ai consumatori, necessitano dell’autorizzazione dell’Ufficio federale.
 Esso dirige e coordina la procedura di autorizzazione tenendo conto dell’ordinanza
-del 25 agosto 199921 sull’emissione deliberata nell’ambiente, se si tratta di derrate
+del 25 agosto 199923 sull’emissione deliberata nell’ambiente, se si tratta di derrate
 alimentari, additivi e sostanze ausiliarie per la lavorazione che sono OMG o che li
-contengono.22
+contengono.24
 3 L’autorizzazione è concessa se:
+
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
 
 a.
 
@@ -496,30 +503,13 @@ sono OMG o che li contengono, oltre alle condizioni della presente ordinanza son
 c.
 
 per prodotti ricavati da OMG, sono soddisfatte le esigenze giusta la legge del
-7 ottobre 198323 sulla protezione dell’ambiente, la legge del 18 dicembre
-197024 sulle epidemie, la legge del 29 aprile 199825 sull’agricoltura nonché
-la legge del 1° luglio 196626 sulle epizoozie e la legge del 9 marzo 197827
-sulla protezione degli animali.28
-
-4 Il DFI regola la procedura di autorizzazione in un’ordinanza.29
-
-Art. 16
-
-Sostanze ausiliarie per la lavorazione
-
-1 Le sostanze ausiliarie per la lavorazione sono sostanze o preparati che vengono
-
-usati per motivi tecnologici nella lavorazione di materie prime, di prodotti semilavorati o di derrate alimentari. Se vengono aggiunte alle materie prime, ai prodotti
-21
-22
-23
-24
-25
-26
-27
-28
-29
-
+7 ottobre 198325 sulla protezione dell’ambiente, la legge del 18 dicembre
+197026 sulle epidemie, la legge del 29 aprile 199827 sull’agricoltura nonché
+la legge del 1° luglio 196628 sulle epizoozie e la legge del 9 marzo 197829
+sulla protezione degli animali.30
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
 RS 814.911
 Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
@@ -530,8 +520,6 @@ RS 916.40
 RS 455
 Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
-Introdotto dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
 
 7
 
@@ -539,6 +527,15 @@ nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
 
 Ordinanza sulle derrate alimentari
 
+4 Il DFI regola la procedura di autorizzazione in un’ordinanza.31
+
+Art. 16
+
+Sostanze ausiliarie per la lavorazione
+
+1 Le sostanze ausiliarie per la lavorazione sono sostanze o preparati che vengono
+
+usati per motivi tecnologici nella lavorazione di materie prime, di prodotti semilavorati o di derrate alimentari. Se vengono aggiunte alle materie prime, ai prodotti
 semilavorati od alle derrate alimentari, esse devono venir nuovamente allontanate, in
 quanto ciò sia tecnicamente possibile, nel corso del processo di lavorazione.
 2 I residui o i derivati di sostanze ausiliarie, tecnicamente inevitabili, devono essere
@@ -556,16 +553,12 @@ Igiene
 1 Nella produzione, nella lavorazione, nella fabbricazione, nel confezionamento, nel
 
 deposito, nel trasporto, nella distribuzione, nella vendita e nel lavoro con derrate
-alimentari devono essere attuate tutte le misure necessarie, affinché la derrata
-alimentare resti igienicamente ineccepibile e non venga modificata sfavorevolmente
+alimentari devono essere attuate tutte le misure necessarie, affinché la derrata alimentare resti igienicamente ineccepibile e non venga modificata sfavorevolmente
 quanto all’odore, al sapore od alle altre caratteristiche.
-2I
+2 I recipienti, gli apparecchi, gli attrezzi, i materiali d’imballaggio, i mezzi di tra-
 
-recipienti, gli apparecchi, gli attrezzi, i materiali d’imballaggio, i mezzi di
-trasporto ecc., impiegati nei lavori con derrate alimentari, nonché i locali destinati
-alla fabbricazione, al deposito ed alla vendita di derrate alimentari, devono essere
-mantenuti puliti ed in buon stato.
-
+sporto ecc., impiegati nei lavori con derrate alimentari, nonché i locali destinati alla
+fabbricazione, al deposito ed alla vendita di derrate alimentari, devono essere mantenuti puliti ed in buon stato.
 3 Per garantire l’igiene delle derrate alimentari si devono esaminare i punti critici per
 
 la loro sicurezza. Si devono prevedere tutte le misure necessarie per eliminare i
@@ -584,6 +577,18 @@ infezioni che possono venir trasmesse alle derrate alimentari, e che in tal modo
 mettono in pericolo la sicurezza delle derrate alimentari, possono eseguire, durante il
 periodo di escrezione dei germi, solamente dei lavori che escludono ogni pericolo di
 contaminazione delle derrate alimentari.
+
+31
+
+8
+
+Introdotto dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 2 Le persone occupate in un’azienda alimentare devono annunciare ai responsabili
 
 dell’azienda i reperti di malattia secondo il capoverso 1, accertati da un medico. I
@@ -596,13 +601,6 @@ informare le competenti autorità cantonali di esecuzione.
 
 autorità cantonali di esecuzione sono autorizzate ad esigere, dalle persone
 occupate in un’azienda alimentare, la prova medica che esse non sono portatrici di
-
-8
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 agenti patogeni ai sensi del capoverso 1. Quale particolare misura di protezione, le
 autorità di esecuzione possono far congedare dal lavoro i portatori oppure proibire
 loro il lavoro con derrate alimentari non protette.
@@ -620,20 +618,21 @@ ai fatti e non devono essere tali da indurre in inganno sulla natura, la proveni
 fabbricazione, la composizione, il modo di produzione, il contenuto, la conservabilità ecc. della corrispondente derrata alimentare. In particolare sono vietate:
 a.
 
-indicazioni su effetti o proprietà di una derrata alimentare, che essa non
-possiede secondo lo stato attuale della scienza o non sufficientemente
-provate dal profilo scientifico;
+indicazioni su effetti o proprietà di una derrata alimentare, che essa non possiede secondo lo stato attuale della scienza o non sufficientemente provate
+dal profilo scientifico;
 
 b.
 
 indicazioni con le quali viene fatto credere che una derrata alimentare possiede caratteristiche particolari, quando queste sono comunque proprie di
 tutte le derrate alimentari identiche;
 
-c.30 allusioni di ogni genere che attribuiscono a una derrata alimentare proprietà
-atte a prevenire, curare o guarire una malattia umana oppure proprietà
-dimagranti o ancora che diano adito a supposizioni del genere; sono permesse allusioni agli effetti di aggiunte alle derrate alimentari, per motivi inerenti
-la salute pubblica (art. 6), di sostanze essenziali o utili dal punto di vista
-nutrizionale-fisiologico;
+c.32 allusioni di ogni genere che attribuiscono a una derrata alimentare proprietà
+atte a prevenire, curare o guarire una malattia umana oppure proprietà dimagranti o ancora che diano adito a supposizioni del genere; sono permesse
+allusioni agli effetti di aggiunte alle derrate alimentari, per motivi inerenti la
+salute pubblica (art. 6), di sostanze essenziali o utili dal punto di vista nutrizionale-fisiologico;
+
+32
+
 d.
 
 presentazioni di ogni genere che conferiscono ad una derrata alimentare
@@ -644,32 +643,23 @@ e.
 indicazioni che fanno ritenere che una derrata alimentare abbia un valore
 superiore alla sua reale costituzione;
 
-f.
-
-per le bevande alcoliche: indicazioni che comunque si riferiscono alla salute,
-come «rinforzante», «fortificante», «energetico», «per la vostra salute»,
-«tonico»;
-
-g.31 indicazioni o presentazioni di ogni genere che possono dare origine a confusione con definizioni protette secondo l’ordinanza del 28 maggio 199732
-sulle DOP e le IGP o secondo legislazioni cantonali o estere analoghe;
-h.33 nel caso di prodotti soggetti ad autorizzazione: richiami pubblicitari all’autorizzazione rilasciata dall’Ufficio federale.
-30
-31
-32
-33
-
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-RS 910.12
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
 9
 
 817.02
 
+f.
+
 Ordinanza sulle derrate alimentari
 
+per le bevande alcoliche: indicazioni che comunque si riferiscono alla salute,
+come «rinforzante», «fortificante», «energetico», «per la vostra salute»,
+«tonico»;
+
+g.33 indicazioni o presentazioni di ogni genere che possono dare origine a confusione con definizioni protette secondo l’ordinanza del 28 maggio 199734 sulle DOP e le IGP, una legislazione cantonale analoga oppure un trattato internazionale concluso con la Svizzera;
+h.35 nel caso di prodotti soggetti ad autorizzazione: richiami pubblicitari all’autorizzazione rilasciata dall’Ufficio federale.
 2 Il capoverso 1 vale anche per la pubblicità.
 
 Art. 20
@@ -682,31 +672,55 @@ alla specie od alla costituzione della derrata alimentare oppure alle materie pr
 utilizzate per la sua fabbricazione.
 2 Per denominazione specifica s’intende la denominazione espressamente prevista in
 
-questa ordinanza oppure la denominazione usata nella definizione delle singole
-derrate alimentari; vale in particolare quanto segue:
+questa ordinanza oppure la denominazione usata nella definizione delle singole derrate alimentari; vale in particolare quanto segue:
 a.
 
 se viene definita solamente una categoria di prodotti (p. es. «articoli di
 panetteria»), può venir usata la denominazione solitamente impiegata nel
 commercio per il prodotto corrispondente (p. es. «chifel»); oppure
 
-b.34 se una derrata alimentare è costituita esclusivamente di ingredienti di un
+b.36 se una derrata alimentare è costituita esclusivamente di ingredienti di un
 determinato genere o sorta, può essere utilizzata una denominazione che
 caratterizzi la derrata alimentare e dalla quale sia possibile riconoscere il
 genere o la sorta utilizzati (p. es. «succo d’uva», «Williams»);
 c.
 
-...35
+...37
 
 3 Per denominazione specifica di miscele e preparazioni di derrate alimentari (art. 3
 
 cpv. 1 lett. b) s’intende la denominazione usuale in ambito commerciale o una
 descrizione del prodotto e, se necessario, del suo impiego.
 3bis Una denominazione di origine protetta secondo l’ordinanza del 28 maggio
-199736 sulle DOP e le IGP, un’indicazione geografica protetta o una denominazione
-o indicazione analoga protetta in base a una legislazione cantonale o estera possono
-sostituire la denominazione specifica. Le denominazioni specifiche di carne e
-prodotti a base di carne sono disciplinate dall’articolo 123.37
+199738 sulle DOP e le IGP, un’indicazione geografica protetta o una denominazione
+o indicazione analoga protetta in base a un trattato internazionale concluso con la
+Svizzera può sostituire la denominazione specifica. Le denominazioni specifiche di
+carne e prodotti a base di carne sono rette dall’articolo 123, quelle del vino dagli
+articoli 366 e 372.39
+33
+34
+35
+36
+37
+38
+39
+
+10
+
+Introdotto dal n. I dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il n. I
+dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+RS 910.12
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+RS 910.12
+Introdotto dal n. I dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il n. I
+dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 4 Una marca di produttore o un marchio di commercio oppure un nome di fantasia
 
 non possono sostituire la denominazione specifica.
@@ -714,22 +728,13 @@ non possono sostituire la denominazione specifica.
 
 vietate le designazioni come «façon», «tipo», «genere» unitamente alla
 denominazione specifica.
-Art. 20a38
+Art. 20a40
 
 Indicazioni quantitative di ingredienti
 
 1 La quantità di un ingrediente utilizzato per produrre una derrata alimentare compo-
 
 sta dev’essere indicata se l’ingrediente:
-
-34
-35
-36
-37
-38
-
-10
-
 a.
 
 è menzionato nella denominazione specifica (p. es. «yogurt alle fragole»,
@@ -737,59 +742,68 @@ a.
 
 b.
 
-è abitualmente messo in relazione dai consumatori alla denominazione
-specifica della derrata alimentare (p. es. carne di manzo nel «gulasch»); o
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-RS 910.12
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-Ordinanza sulle derrate alimentari
+è abitualmente messo in relazione dai consumatori alla denominazione specifica della derrata alimentare (p. es. carne di manzo nel «gulasch»); o
 
 c.
-
-817.02
 
 è messo in evidenza sull’imballaggio o sull’etichetta con parole, immagini o
 rappresentazioni grafiche (p. es. «al burro», «con arachidi»).
 
-2 Il capoverso 1 non si applica a ingredienti:
+2 Il capoverso 1 non si applica:
 
 a.
 
-il cui peso sgocciolato è specificato;
+a ingredienti, il cui peso sgocciolato è specificato;
 
 b.
 
-usati in quantitativi minimi per conferire un sapore (p. es. spezie o loro estratti);
+a ingredienti, usati in quantitativi minimi per conferire un sapore (p. es. spezie o loro estratti);
 
 c.
 
-la cui menzione è chiesta da un’altra prescrizione della presente ordinanza
-(p. es. «con zucchero ed edulcorante(i)» giusta l’art. 169 cpv. 4);
+nei casi in cui, in base ad altre prescrizioni contenute nella presente ordinanza, occorre indicare la presenza di edulcoranti, alcool, caffeina, chinina, anidride carbonica o zucchero (p. es. «con zucchero ed edulcoranti», «contiene
+alcool», «contiene anidride carbonica», «zuccherato»);
 
 d.
 
-la cui quantità dev’essere indicata secondo un’altra prescrizione della
-presente ordinanza (p. es. la parte di succo di frutta nelle bevande da tavola
-secondo l’art. 245);
+a ingredienti, le cui quantità devono figurare in base a un’altra prescrizione
+della presente ordinanza (p. es. la parte di succo di frutta nelle bevande da
+tavola secondo l’art. 245);
 
 e.
 
-che, sebbene menzionati nella denominazione specifica, non sono determinanti per la scelta dei consumatori dato che le diverse quantità degli ingredienti non sono essenziali per la caratterizzazione della derrata alimentare in
-oggetto o non la distinguono da altre derrate alimentari.
+a ingredienti che, pur figurando nella denominazione specifica, non sono in
+grado di determinare la scelta dei consumatori, dato che la variazione di
+quantità degli ingredienti non è essenziale per caratterizzare la derrata alimentare in oggetto o non la distingue da altre derrate simili;
+
+f.
+
+a vitamine, sali minerali o altre sostanze essenziali o utili dal punto di vista
+fisiologico, nei casi in cui figurino nell’ambito della caratterizzazione del
+valore nutritivo (art. 36).41
 
 3 La quantità degli ingredienti dev’essere indicata in per cento in massa. Il momento
 
 della lavorazione è determinante. In deroga a quanto esposto:
 a.
 
-nel caso di derrate alimentari alle quali è stata sottratta acqua mediante trattamento termico o in altro modo, dev’essere indicata la quantità degli ingredienti elaborati in per cento in massa, riferita al prodotto finito. Se la quantità di un simile ingrediente o la quantità complessiva di tutti gli ingredienti
-supera il 100 per cento in massa, invece, dev’essere indicato il peso degli
-ingredienti utilizzati per fabbricare 100 g di prodotto finito;
+40
+41
 
+nel caso di derrate alimentari alle quali è stata sottratta acqua mediante trattamento termico o in altro modo, dev’essere indicata la quantità degli ingredienti elaborati in per cento in massa, riferita al prodotto finito. Se la quantità di un simile ingrediente o la quantità complessiva di tutti gli ingredienti
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+11
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+che devono figurare nella caratterizzazione supera il 100 per cento in massa,
+invece, dev’essere indicato il peso degli ingredienti utilizzati per fabbricare
+100 g di prodotto finito;42
 b.
 
 la quantità di ingredienti volatili dev’essere indicata secondo la loro parte in
@@ -810,24 +824,13 @@ acqua al momento della preparazione, la quantità degli ingredienti può essere 
 4 L’indicazione deve figurare nella denominazione specifica, nelle sue immediate
 
 vicinanze o nell’elenco degli ingredienti accanto all’ingrediente in questione.
-Art. 20b39
+Art. 20b43
 
 Derrate alimentari aromatizzate
 
 1 Se si allude a un determinato ingrediente con parole e se le sue caratteristiche
 
 organolettiche provengono prevalentemente da aromi, l’indicazione dev’essere «con
-
-39
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-11
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 aroma di X» o «con gusto di X» (p. es. «con aroma di fragola», «con gusto di vaniglia»).
 2 La rappresentazione grafica degli ingredienti di cui al capoverso 1 non è consenti-
 
@@ -845,10 +848,7 @@ indelebili;
 
 b.
 
-essere redatte in almeno una lingua ufficiale; se sono redatte in un’altra
-lingua, devono essere completate da corrispondenti diciture in una lingua
-ufficiale, qualora l’informazione dei consumatori sia insufficiente o vi sia
-possibilità di confusione.
+essere redatte in almeno una lingua ufficiale; se sono redatte in un’altra lingua, devono essere completate da corrispondenti diciture in una lingua ufficiale, qualora l’informazione dei consumatori sia insufficiente o vi sia possibilità di confusione.
 
 Art. 22
 
@@ -857,15 +857,27 @@ Indicazioni per le derrate alimentari preimballate
 1 Le derrate alimentari che, fuori della portata visiva del consumatore, vengono
 
 misurate e imballate in unità di vendita in modo tale che non sia possibile modificare
-il contenuto dell’imballaggio senza aprire o modificare quest’ultimo (derrate alimentari preimballate), al momento della consegna al consumatore devono recare, sugli
-imballaggi o sulle etichette, le seguenti indicazioni:40
+il contenuto dell’imballaggio senza aprire o modificare quest’ultimo (derrate alimen42
+43
+
+12
+
+Nuovo testo del per. giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+tari preimballate), al momento della consegna al consumatore devono recare, sugli
+imballaggi o sulle etichette, le seguenti indicazioni:44
 a.
 
 la denominazione specifica (art. 20); essa può venir omessa se la natura, il
-genere, la sorta, la specie e la costituzione della corrispondente derrata
-alimentare sono senz’altro riconoscibili dal consumatore;
+genere, la sorta, la specie e la costituzione della corrispondente derrata alimentare sono senz’altro riconoscibili dal consumatore;
 
-b.41 l’elenco dei componenti (art. 28);
+b.45 l’elenco dei componenti (art. 28);
 c.
 
 la datazione (art. 25 e 26);
@@ -875,33 +887,16 @@ d.
 il nome o la ragione sociale e l’indirizzo della persona che fabbrica o
 importa o imballa rispettivamente riempie o vende;
 
-e.42 il Paese di produzione (art. 22a), in quanto non deducibile dalla denominazione specifica o dall’indirizzo di cui alla lettera d;
+e.46 il Paese di produzione (art. 22a), in quanto non deducibile dalla denominazione specifica o dall’indirizzo di cui alla lettera d;
 f.
 
 «contiene alcool» per gli alimenti con un contenuto di etanolo superiore a
 0,5 per cento in massa;
 
-g.43 il tenore alcolico per le bevande con un contenuto di etanolo superiore a 0,5
-per cento in volume; l’indicazione va completata col simbolo «% vol»; il
+g.47 il tenore alcolico per le bevande con un contenuto di etanolo superiore a
+0,5 per cento in volume; l’indicazione va completata col simbolo «% vol»; il
 tenore effettivo può scostarsi da quello indicato al massimo dello 0,5 per
 cento in volume in più o in meno; è fatto salvo l’articolo 22c.
-40
-41
-42
-43
-
-12
-
-Nuovo testo giusta il n. I dell’O del 14 giu. 1999 (RU 1999 1848).
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 h.
 
 un’allusione allo stato fisico della derrata alimentare oppure al trattamento
@@ -913,7 +908,7 @@ i.
 per le derrate alimentari trattate con radiazioni ionizzanti: l’indicazione
 «trattato con radiazioni ionizzanti» o «irradiato» (art. 14);
 
-k. 44 una menzione conformemente all’articolo 22b per le derrate alimentari, gli
+k. 48 una menzione conformemente all’articolo 22b per le derrate alimentari, gli
 additivi e le sostanze ausiliarie per la lavorazione che sono organismi modificati con tecnologia genetica, contengono siffatti organismi o ne sono stati
 ricavati;
 l.
@@ -924,14 +919,36 @@ di fare un uso conforme alla destinazione della derrata alimentare;
 m. la partita (art. 27);
 n.
 
-... 45
+... 49
 
 2 Le derrate alimentari ricostituite mediante diluizione devono essere designate come
 
 tali.
+
+44
+45
+46
+47
+48
+49
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 1999 (RU 1999 1848).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 14 giu. 1999 (RU 1999 1848).
+Abrogata dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+
+13
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 3 Le derrate alimentari che, secondo l’articolo 12, devono essere refrigerate, devono
 
-essere munite di un’indicazione della temperatura di conservazione.46
+essere munite di un’indicazione della temperatura di conservazione.50
 4 Per le derrate alimentari surgelate le indicazioni prescritte nel capoverso 1 devono
 
 essere completate da:
@@ -957,39 +974,27 @@ maggiore è inferiore a 10 cm2, si possono tralasciare le indicazioni prescritte
 capoverso 1 lettere b, d–h, l ed m.
 5bis Nel caso di imballaggi multipli (ovvero di più prodotti uguali o diversi riuniti
 
-assieme in un nuovo imballaggio) si possono tralasciare le indicazioni sull’imballaggio esterno prescritte dalla presente ordinanza se le indicazioni figurano sugli
-imballaggi contenuti nell’imballaggio esterno e se sono leggibili dall’esterno per i
-consumatori.47
+assieme in un nuovo imballaggio) si possono tralasciare le indicazioni sull’imballaggio esterno prescritte dalla presente ordinanza se le indicazioni:
+a.
+
+figurano sugli imballaggi contenuti nell’imballaggio esterno; e
+
+b.
+
+sono leggibili dall’esterno per i consumatori oppure se nel punto vendita si è
+provveduto a informare in altro modo.51
+
 6 Per le derrate alimentari che vengono consegnate ad economie domestiche collet-
 
 tive, come esercizi pubblici, istituti di cura o cantine, le indicazioni secondo il capoverso 1 lettere b, e–l ed n possono figurare anche su un documento commerciale
 accompagnante il bollettino di fornitura, la fattura o l’invio.
-44
-45
-46
-47
+7 Per quanto concerne l’indicazione delle quantità, si applicano le prescrizioni del-
 
-Nuovo testo giusta il n. I dell’O del 14 giu. 1999 (RU 1999 1848).
-Abrogata dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-13
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
-7 Per
-
-quanto concerne l’indicazione delle quantità, si applicano le prescrizioni
-dell’ordinanza del 15 luglio 197048 sulle dichiarazioni.49
-
+l’ordinanza del 15 luglio 197052 sulle dichiarazioni.53
 8 Sono salve le prescrizioni specifiche per i singoli prodotti di cui alle disposizioni
 
-particolari.50
-Art. 22a51
+particolari.54
+Art. 22a55
 
 Paese di produzione
 
@@ -1005,6 +1010,29 @@ se vi è stata oggetto di un’elaborazione o una trasformazione considerate
 sufficienti.
 
 2 Sono considerati interamente ottenuti in Svizzera:
+
+50
+51
+52
+53
+54
+55
+
+14
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il n. I
+dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+[RU 1970 936, 1972 1928 2750, 1978 2074, 1986 1924, 1995 1491 art. 440 n. 3.
+RU 1998 1614 art. 32]. Vedi ora: O dell’8 giu 1998 (SR 941.281).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+
+Ordinanza sulle derrate alimentari
+
+817.02
 
 a.
 
@@ -1047,79 +1075,31 @@ le quali occorre indicare dei complementi d’informazione secondo il capoverso 
 Stabilisce i dettagli relativi all’etichettatura. Prima della pubblicazione di tale ordinanza e di ogni sua modifica, consulta le autorità federali competenti, le cerchie
 interessate e le organizzazioni dei consumatori.
 6 I capoversi 1–5 si applicano per analogia alle derrate alimentari prodotte all’estero.
-
-48
-49
-50
-51
-
-14
-
-[RU 1970 936, 1972 1928 2750, 1978 2074, 1986 1924, 1995 1491 art. 440 n. 3.
-RU 1998 1614 art. 32]. Vedi ora: O dell’8 giu 1998 (SR 941.281).
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 7 Quando sulla base dei capoversi 1–3 non sia possibile stabilire in maniera univoca
 
-né il Paese di produzione né quello da cui provengono le materie prime o gli ingredienti, va indicata la più piccola zona geografica di provenienza della derrata
-alimentare, delle materie prime o degli ingredienti (p. es. lattuga da taglio
-dell’Unione Europea, pesce del Mar Baltico).
-Art. 22b 52
+né il Paese di produzione né quello da cui provengono le materie prime o gli ingredienti, va indicata la più piccola zona geografica di provenienza della derrata alimentare, delle materie prime o degli ingredienti (p. es. lattuga da taglio dell’Unione
+Europea, pesce del Mar Baltico).
+Art. 22b56
 
 Organismi modificati con tecnologia genetica e prodotti derivati
 
 1 Le derrate alimentari, gli additivi e le sostanze di cui all’articolo 6, che sono orga-
 
 nismi modificati con tecnologia genetica, contengono siffatti organismi o ne sono
-stati ricavati devono essere contrassegnati con la menzione «ottenuto da X geneticamente modificato»53.54
+stati ricavati devono essere contrassegnati con la menzione «ottenuto da X geneticamente modificato»57.58
 2 Le sostanze ausiliarie per la lavorazione che vengono consegnate come tali e che
 
 sono organismi modificati con tecnologia genetica, contengono siffatti organismi o
-ne sono state ricavate devono essere contrassegnate con la menzione «ottenuto da X
-geneticamente modificato».55
-3 Le derrate alimentari che contengono microrganismi modificati con tecnologia
-
-genetica, impiegati per fini tecnologici, devono essere contrassegnate con la menzione «ottenuto da Y geneticamente modificato»56. Se vengono consegnati come
-tali, i microrganismi devono essere contrassegnati con la menzione «geneticamente
-modificato».57
-4 La menzione deve figurare nell’elenco dei componenti, tra parentesi, immediatamente dopo il nome del componente, della sostanza o del microrganismo corrispondente. Nel caso in cui non vi sia un elenco dei componenti, la menzione deve figurare accanto alla denominazione specifica del prodotto.
-5 Se un componente o una sostanza figura già nell’elenco dei componenti o nella
-
-denominazione specifica come ottenuto da X, la menzione può essere abbreviata in
-«geneticamente modificato».58
-6 Se devono essere contrassegnati più componenti o sostanze, la menzione «geneti-
-
-camente modificato» può essere riportata in una nota in calce all’elenco dei compo-
-
-52
-53
-54
-
-55
-
 56
 57
-
 58
 
 Introdotto dal n. n. I dell’O del 14 giu. 1999 (RU 1999 1848). Vedi anche le disp. fin.
 della mod. del 19 nov. 2003, alla fine del presente testo.
 X = nome dell’organismo modificato con tecnologia genetica.
-Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003
-4793).
-Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003
-4793).
-Y = nome dei microrganismi modificati con tecnologia genetica.
-Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003
-4793).
-Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003
-4793).
+Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di
+ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
 
 15
 
@@ -1127,8 +1107,22 @@ Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modific
 
 Ordinanza sulle derrate alimentari
 
-nenti. Le indicazioni figuranti nella nota devono essere stampate in caratteri di
-grandezza almeno equivalente a quella dei caratteri dell’elenco dei componenti.59
+ne sono state ricavate devono essere contrassegnate con la menzione «ottenuto da X
+geneticamente modificato».59
+3 Le derrate alimentari che contengono microrganismi modificati con tecnologia
+
+genetica, impiegati per fini tecnologici, devono essere contrassegnate con la menzione «ottenuto da Y geneticamente modificato»60. Se vengono consegnati come
+tali, i microrganismi devono essere contrassegnati con la menzione «geneticamente
+modificato».61
+4 La menzione deve figurare nell’elenco dei componenti, tra parentesi, immediatamente dopo il nome del componente, della sostanza o del microrganismo corrispondente. Nel caso in cui non vi sia un elenco dei componenti, la menzione deve figurare accanto alla denominazione specifica del prodotto.
+5 Se un componente o una sostanza figura già nell’elenco dei componenti o nella
+
+denominazione specifica come ottenuto da X, la menzione può essere abbreviata in
+«geneticamente modificato».62
+6 Se devono essere contrassegnati più componenti o sostanze, la menzione «geneti-
+
+camente modificato» può essere riportata in una nota in calce all’elenco dei componenti. Le indicazioni figuranti nella nota devono essere stampate in caratteri di
+grandezza almeno equivalente a quella dei caratteri dell’elenco dei componenti.63
 7 È possibile rinunciare alla menzione:
 
 a.
@@ -1148,50 +1142,56 @@ ausiliarie per la lavorazione di cui al capoverso 2 possono essere contrassegnat
 la menzione «ottenuto senza ricorso alla tecnologia genetica» se:
 a.
 
-per mezzo di una documentazione senza lacune può essere provato che:
-1. la derrata alimentare o i componenti, le sostanze, le sostanze ausiliarie
-per la lavorazione o i microrganismi di cui ai capoversi 1–3, utilizzati
-per la sua produzione, non provengono da organismi modificati con
-tecnologia genetica,
-2.60 per la produzione della derrata alimentare non è stato utilizzato alcun
-organismo modificato con tecnologia genetica; sono eccettuati i medicamenti per animali;
-
-b.
-
-è adempiuto uno dei due requisiti di cui al capoverso 7; e
-
-c.61 derrate alimentari, additivi, sostanze, sostanze ausiliarie per la lavorazione o
-microrganismi dello stesso tipo di cui ai capoversi 1–3:
-1. sono stati autorizzati conformemente all’articolo 15 capoverso 2,
-oppure
-2. possono essere prodotti, secondo il diritto svizzero, con materie ausiliarie dell’agricoltura o con prodotti di base che sono organismi modificati
-con tecnologia genetica, che contengono tali organismi o che sono
-prodotti da essi derivati.
-9 Non sono permesse menzioni diverse da quelle indicate nei capoversi 1–3, 5, 6
-
-oppure 8.62
-
 59
 
 60
 61
+
 62
+
+63
 
 16
 
-Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003
-4793).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+per mezzo di una documentazione senza lacune può essere provato che:
+1. la derrata alimentare o i componenti, le sostanze, le sostanze ausiliarie
+per la lavorazione o i microrganismi di cui ai capoversi 1–3, utilizzati
+
+Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di
+ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
+Y = nome dei microrganismi modificati con tecnologia genetica.
+Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di
+ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
+Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di
+ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
+Nuovo testo giusta il il n. I 4 dell’O del 19 nov. 2003 concernente la modifica di
+ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
 
 Ordinanza sulle derrate alimentari
 
-Art. 22c63
-
 817.02
+
+per la sua produzione, non provengono da organismi modificati con
+tecnologia genetica,
+2.64 per la produzione della derrata alimentare non è stato utilizzato alcun
+organismo modificato con tecnologia genetica; sono eccettuati i medicamenti per animali;
+b.
+
+è adempiuto uno dei due requisiti di cui al capoverso 7; e
+
+c.65 derrate alimentari, additivi, sostanze, sostanze ausiliarie per la lavorazione o
+microrganismi dello stesso tipo di cui ai capoversi 1–3:
+1. sono stati autorizzati conformemente all’articolo 15 capoverso 2, oppure
+2. possono essere prodotti, secondo il diritto svizzero, con materie ausiliarie dell’agricoltura o con prodotti di base che sono organismi modificati
+con tecnologia genetica, che contengono tali organismi o che sono prodotti da essi derivati.
+9 Non sono permesse menzioni diverse da quelle indicate nei capoversi 1–3, 5, 6
+
+oppure 8.66
+Art. 22c67
 
 Bevande alcoliche dolci
 
@@ -1208,7 +1208,7 @@ b.
 
 «contiene x % vol di alcool».
 
-Art. 2364
+Art. 2368
 
 Indicazioni per le derrate alimentari offerte sfuse
 
@@ -1222,6 +1222,26 @@ per quelle proposte in stabilimenti quali i ristoranti, gli ospedali e le impres
 
 l’informazione dei consumatori sia garantita in altro modo (p. es. mediante informazione verbale).
 3 In ogni caso, devono comunque essere menzionate per scritto:
+
+64
+65
+66
+67
+68
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+
+17
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 a.
 
@@ -1241,26 +1261,9 @@ le organizzazioni dei consumatori.
 6 Per
 
 quanto concerne l’indicazione delle quantità, si applicano le prescrizioni
-dell’ordinanza del 15 luglio 197065 sulle dichiarazioni.
+dell’ordinanza del 15 luglio 197069 sulle dichiarazioni.
 
-Art. 2466
-
-63
-64
-65
-66
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-[RU 1970 936, 1972 1928 2750, 1978 2074, 1986 1924, 1995 1491 art. 440 n. 3.
-RU 1998 1614 art. 32]. Vedi ora: O dell’8 giu. 1998 (SR 941.281).
-Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-
-17
-
-817.02
-
-Ordinanza sulle derrate alimentari
+Art. 2470
 
 Sezione 2: Datazione
 Art. 25
@@ -1276,10 +1279,16 @@ consumata. Dopo tale data la derrata alimentare non può più essere consegnata 
 tale ai consumatori.
 3 Sulle derrate alimentari preimballate dev’essere indicata la data minima di conser-
 
-vabilità. Sulle derrate preimballate che, secondo l’articolo 12, devono essere refrigerate, si deve indicare, invece della data minima di conservabilità, la data di consumo.67
+vabilità. Sulle derrate preimballate che, secondo l’articolo 12, devono essere refrigerate, si deve indicare, invece della data minima di conservabilità, la data di consumo.71
 4 L’indicazione della data minima di conservabilità non è richiesta nei seguenti casi:
 
 a.
+
+69
+70
+71
+
+18
 
 frutta e ortaggi freschi, che non sono stati sbucciati o tagliati oppure che non
 hanno subito trattamenti analoghi; questa eccezione non vale per i germi di
@@ -1297,8 +1306,19 @@ d.
 
 sale da cucina;
 
-e.68 sorte di zuccheri allo stato solido;
-f.69 prodotti di confetteria costituiti esclusivamente da sorte di zuccheri con sostanze aromatiche o coloranti;
+[RU 1970 936, 1972 1928 2750, 1978 2074, 1986 1924, 1995 1491 art. 440 n. 3.
+RU 1998 1614 art. 32]. Vedi ora: O dell’8 giu. 1998 (SR 941.281).
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+e.72 sorte di zuccheri allo stato solido;
+f.73 prodotti di confetteria costituiti esclusivamente da sorte di zuccheri con
+sostanze aromatiche o coloranti;
 g.
 
 miele;
@@ -1315,33 +1335,15 @@ k.
 
 derrate alimentari che vengono consegnate per il consumo entro le 24 ore.
 
-4bis Nel caso di frutti e di verdure facilmente deperibili che non siano stati né sbucciati né tagliati, né trattati con simili manipolazioni, è possibile indicare sull’etichetta, invece della data di consumo, la data dell’imballaggio o del raccolto. Questa
+4bis Nel caso di frutti e di verdure facilmente deperibili che non siano stati né sbuc-
+
+ciati né tagliati, né trattati con simili manipolazioni, è possibile indicare sull’etichetta, invece della data di consumo, la data dell’imballaggio o del raccolto. Questa
 deroga non vale per i semi germinati o altri prodotti simili (germogli di leguminose,
-ecc.).70
+ecc.).74
 5 Sono riservate le prescrizioni specifiche per i singoli prodotti di cui alle disposi-
 
 zioni particolari.
-
-67
-68
-69
-70
-
-18
-
-Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-
-Ordinanza sulle derrate alimentari
-
 Art. 26
-
-817.02
 
 Datazione
 
@@ -1362,15 +1364,34 @@ il giorno; «da consumare preferibilmente entro fine ...», negli altri casi;
 «mindestens haltbar bis Ende …», negli altri casi;
 3. in francese: «à consommer de préférence avant le …» o «à consommer
 de préférence jusqu’au …», se è menzionato il giorno; «à consommer
-de préférence avant fin …», negli altri casi.71
+de préférence avant fin …», negli altri casi.75
 
 2 Unitamente alle diciture del capoverso 1 dev’essere indicata la data stessa oppure il
 
-punto dell’imballaggio, in cui essa figura. Ove occorra, tali indicazioni vanno
-completate con un accenno alle condizioni di conservazione.
+punto dell’imballaggio, in cui essa figura. Ove occorra, tali indicazioni vanno completate con un accenno alle condizioni di conservazione.
 3 La data consiste nell’indicazione esplicita del giorno, del mese e dell’anno, nell’or-
 
 dine. Per le derrate alimentari, la cui conservabilità:
+
+72
+73
+74
+75
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+19
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 a.
 
 è inferiore a tre mesi, è sufficiente l’indicazione del giorno e del mese;
@@ -1393,21 +1414,9 @@ alimentare, la quale è stata prodotta, fabbricata o imballata in condizioni pra
 stabilire la partita alla quale appartengono.
 3 L’indicazione dev’essere preceduta dalla lettera «L». Salvo nel caso in cui essa si
 
-distingue già chiaramente dalle altre indicazioni della caratterizzazione. Per le
-derrate preimballate la designazione deve figurare sull’imballaggio e per le derrate
-non preimballate sul recipiente o sui corrispondenti documenti commerciali.
+distingue già chiaramente dalle altre indicazioni della caratterizzazione. Per le derrate preimballate la designazione deve figurare sull’imballaggio e per le derrate non
+preimballate sul recipiente o sui corrispondenti documenti commerciali.
 4 L’indicazione della partita non è richiesta:
-
-71
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-19
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 a.
 
@@ -1420,10 +1429,7 @@ b.
 quando, nei punti di vendita al consumatore finale, le derrate vengono imballate su richiesta del compratore o vengono preimballate ai fini della loro
 vendita immediata;
 
-c. 72 quando esista l’indicazione della data di conservabilità minima o di
-consumo, rispettivamente quella di imballaggio o della raccolta, e che tale
-indicazione contenga, in modo chiaro e nell’ordine, almeno il giorno e il
-mese.
+c.76 quando esista l’indicazione della data di conservabilità minima o di consumo, rispettivamente quella di imballaggio o della raccolta, e che tale indicazione contenga, in modo chiaro e nell’ordine, almeno il giorno e il mese.
 d.
 
 per le porzioni individuali di gelato è sufficiente l’indicazione sull’imballaggio collettivo.
@@ -1431,141 +1437,84 @@ per le porzioni individuali di gelato è sufficiente l’indicazione sull’imba
 Sezione 4: Dichiarazione della composizione di derrate alimentari
 Art. 28
 
-Elenco degli ingredienti73
+Elenco degli ingredienti77
 
-1 Tutti gli ingredienti nonché gli additivi, per i quali il DFI prevede una dichiara-
+1 Tutti gli ingredienti devono essere dichiarati con la loro denominazione in ordine di
 
-zione, devono essere dichiarati con la loro denominazione, in ordine di peso decrescente, sugli imballaggi o sulle etichette delle derrate alimentari preimballate. Non è
-lecito usare denominazioni di fantasia oppure marche.
-1bis Le seguenti derrate alimentari devono essere indicate nell’elenco degli ingredienti anche se sono capitate inavvertitamente in una derrata alimentare, sempreché
-il loro tenore superi 1 g per kg, riferito al prodotto finale:
+peso decrescente sugli imballaggi o sulle etichette delle derrate alimentari preimballa-
 
-72
-73
-74
+76
+77
 
 20
 
-a.
-
-cereali contenenti glutine come frumento, segale, orzo, avena, farro e
-prodotti derivati da tali cereali;
-
-b.
-
-latte e prodotti derivati (lattosio compreso);
-
-c.
-
-uova e prodotti derivati;
-
-d.
-
-pesci e prodotti derivati;
-
-e.
-
-crostacei e prodotti derivati;
-
-f.
-
-fagioli di soia e prodotti derivati;
-
-g.
-
-arachidi e prodotti derivati;
-
-h.
-
-frutta con guscio come noci, nocciole, mandorle, noci di pecan, macadamia,
-acagiù, pistacchi, pinoli e prodotti derivati;
-
-i.
-
-semi di sesamo e prodotti derivati;
-
-j.
-
-sedano e prodotti derivati (sale di sedano compreso).74
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+te; fanno eccezione gli additivi per i quali il DFI non prevede una dichiarazione.78
+Non è lecito usare denominazioni di fantasia oppure marche.
+1bis ...79
 2 Determinante è la parte in massa al momento della lavorazione. Sono riservati gli
 
 articoli 31 e 32.
 3 Per le miscele di frutti, ortaggi, spezie o preparazioni di spezie i generi di frutti,
 
-ortaggi o spezie, che non si differenziano sensibilmente nella loro parte in peso,
-possono essere elencati in un altro ordine, nel qual caso l’elenco va munito di un’indicazione, come «in parti in peso variabili ...».
+ortaggi o spezie, che non si differenziano sensibilmente nella loro parte in peso, possono essere elencati in un altro ordine, nel qual caso l’elenco va munito di un’indicazione, come «in parti in peso variabili ...».
 Art. 29
 
 Dichiarazione degli ingredienti
 
 1 Gli ingredienti devono essere elencati con la loro denominazione specifica.
-2 In deroga al capoverso 1 si possono usare le seguenti designazioni semplificate,
-
-sempreché non si tratti di derrate alimentari che figurano nell’articolo 28 capoverso 1bis:
+2 In deroga al capoverso 1 si possono usare le seguenti designazioni semplificate:
 Ingredienti
 
 Designazione semplificata
 
-Oli
+Oli raffinati, a eccezione dell’olio
+d’oliva, e grassi raffinati
 
-«Oli vegetali» oppure «Oli animali»,
-completata con «induriti» per gli oli
-induriti
+«Olio» o «Grasso/Materia grassa»,
+completata:
+– da «vegetale» o «animale» oppure
+– dall’indicazione della provenienza
+specifica vegetale o animale; l’indicazione è necessaria se l’olio o il grasso
+è stato ottenuto da derrate alimentari
+secondo l’articolo 30 capoverso 3,
+rimanendo salvo l’articolo 30 capoverso 4;
+– da «indurito», se l’olio o il grasso è
+indurito.
 
-Grassi
+Miscele di farine di due o più specie
+di cereali
 
-«Grassi vegetali» oppure «Grassi animali», completata con «induriti» per i grassi
-induriti
-«Farina»
+«Farina», seguita dalle specie di cereali
+da cui è ottenuta elencate in ordine
+decrescente rispetto alla loro percentuale
+sul peso.
 
-Miscele di farine di due o più specie di
-cereali (p. es. farina di frumento e di
-avena)
 Amidi naturali e amidi modificati per
 via fisica o enzimatica nonché amidi
-speciali (in quanto non siano considerati come additivi)
+speciali (se non sono considerati
+additivi)
 
-«Amidi»
+«Amido(i)/Fecola(e)», completata
+dall’indicazione della sua provenienza
+vegetale specifica, nel caso in cui
+potesse contenere «Glutine» (p. es.
+«Glutine di frumento»).
 
-Pesci di ogni specie, in quanto la
-denominazione e la presentazione non
-facciano riferimento a una determinata
-specie di pesce
+78
+79
 
-«Pesce»
-
-Formaggi di ogni specie, in quanto la
-denominazione e la presentazione non
-facciano riferimento a una determinata
-specie di formaggio
-
-«Formaggio»
-
-Spezie di ogni specie che non superano
-il 2 per cento di massa della derrata
-
-«Spezia(e)» oppure «Miscela di spezie»
-
-Erbe aromatiche di ogni specie o loro
-parti che non superano il 2 per cento di
-massa della derrata alimentare
-
-«Erbe aromatiche» o «Miscela di erbe
-aromatiche»
-
-Materie prime di ogni specie usate
-nella fabbricazione della gomma di
-base delle gomme da masticare
-
-«Gomma base»
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Introdotto dal n. I dell’O del 27 mar. 2002 (RU 2002 573). Abrogato dal n. I dell’O del
+15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457). Vedi anche le disp. trans. di
+detta modificazione alla fine del presente testo.
 
 21
 
@@ -1577,6 +1526,39 @@ Ingredienti
 
 Designazione semplificata
 
+Pesci di ogni specie, se la denominazione e la presentazione non fanno riferimento a una determinata specie di pesce
+
+«Pesci»
+
+Formaggi di ogni specie, se la denominazione e la presentazione non fanno
+riferimento a una determinata specie
+di formaggio
+
+«Formaggi»
+
+Spezie di ogni specie, se complessivamente non superano il 2 per cento di
+massa della derrata alimentare
+
+«Spezia(e)» oppure «Miscela di spezie»,
+completata dalla menzione delle derrate
+alimentari secondo l’articolo 30
+capoverso 3 eventualmente contenute.
+
+Erbe aromatiche di ogni specie o loro
+parti, se complessivamente non superano il 2 per cento di massa della derrata
+alimentare
+
+«Erbe aromatiche/Pianta(e) aromatica(che)» o «Miscela di erbe aromatiche/Miscela di piante aromatiche»,
+completata dalla menzione delle derrate
+alimentari secondo l’articolo 30
+capoverso 3 eventualmente contenute.
+
+Materie prime di ogni specie usate nella
+fabbricazione della gomma di base delle
+gomme da masticare
+
+«Gomma base»
+
 Saccarosio
 
 «Zucchero»
@@ -1586,64 +1568,187 @@ glucosio essiccato
 
 «Sciroppo di glucosio»
 
-Proteine di latte di ogni specie (caseine, caseinati e proteine di siero di latte)
-e loro mescolanze
+Proteine del latte di ogni specie (caseine,
+caseinati e proteine di siero di latte) e
+loro mescolanze
 
-«Proteine di latte»
+«Proteine del latte»
 
-Frutti canditi che non superano il
-10 per cento in massa della derrata
-alimentare
+Frutti canditi, se non superano il 10 per
+cento in massa della derrata alimentare
 
-«Frutti canditi»
+«Frutta candita»
 
 Vini di ogni specie
 
 «Vino»
 
-Mescolanze di ortaggi che non superano il 10 per cento in massa della
-derrata alimentare
+Mescolanze di ortaggi, se non superano
+il 10 per cento in massa della derrata
+alimentare
 
-«Ortaggi»
+«Ortaggi», completata dalla menzione
+delle derrate alimentari secondo
+l’articolo 30 capoverso 3 eventualmente
+contenute.
 
-Succo di sambuco, polvere di succo
-di sambuco ecc., come colorante
+Succo di sambuco, polvere di succo di
+sambuco ecc., come colorante
 
 «Succo di frutto colorante» o «Succo
 colorante di frutto»
 
-Succo di bietola rossa, polvere di
-succo di bietola rossa ecc., come
-colorante
+22
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Ingredienti
+
+Designazione semplificata
+
+Succo di bietola rossa, polvere di succo
+di bietola rossa ecc., come colorante
 
 «Succo di ortaggio colorante» o «Succo
-colorante di ortaggio» o «Succo colorante di bietola rossa»75
+colorante di ortaggio», completata dalla
+menzione delle derrate alimentari
+secondo l’articolo 30 capoverso 3
+eventualmente contenute.80
 
-Art. 3076
+3 Se una derrata alimentare autorizzata ai sensi dell’articolo 3 capoverso 2 è impie-
+
+gata come ingrediente in una derrata alimentare composta ai sensi dell’articolo 3
+capoverso 1 lettera b, il numero di autorizzazione di cui all’articolo 3 capoverso 5
+deve essere indicato tra parentesi nell’elenco degli ingredienti immediatamente dopo
+l’ingrediente.81
+Art. 3082
 
 Dichiarazione degli ingredienti composti
 
-1 Se è costituito da parecchi ingredienti e se è descritto nella presente ordinanza, un
+1 Un ingrediente costituito da due o più ingredienti (ingrediente composto; p. es.
 
-ingrediente può essere dichiarato con la sua denominazione specifica purché, immediatamente dopo, sia dichiarata la composizione dell’ingrediente.
-2 Se la parte dell’ingrediente composto è inferiore a 5 per cento in massa del prodot-
+cioccolato come ingrediente, costituito a sua volta dagli ingredienti zucchero, burro
+di cacao, massa di cacao ecc.) e descritto nella presente ordinanza, può essere designato con la sua denominazione specifica (p. es. cioccolato) purché, immediatamente dopo, figuri la composizione dell’ingrediente.
+2 Se la parte dell’ingrediente composto è inferiore al 5 per cento in massa del prodot-
 
-to finito, in deroga al capoverso 1 devono essere indicati soltanto gli additivi e gli
-ingredienti secondo l’articolo 28 capoverso 1bis.
-3 Se gli ingredienti sono componenti sia della derrata alimentare sia dell’ingrediente
-composto, è sufficiente indicarli soltanto una volta nell’elenco degli ingredienti. In
-questo caso, nelle immediate vicinanze dell’elenco degli ingredienti si deve precisare che essi cono contenuti nella derrata alimentare in questione sia come ingrediente
-semplice sia come ingrediente di un ingrediente composto.
+to finito, in deroga al capoverso 1 devono essere indicati soltanto gli additivi ancora
+efficaci dal punto di vista tecnologico nel prodotto finale; è fatto salvo il capoverso 3.
+3 Devono essere sempre indicate le seguenti derrate alimentari, compresi i prodotti
 
-75
-76
+da esse ottenuti, e i solfiti:
 
-22
+80
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
+81
+82
+
+a.
+
+cereali contenenti glutine, quali frumento, segale, orzo, avena, farro;
+
+b.
+
+latte compreso il lattosio;
+
+c.
+
+uova;
+
+d.
+
+pesci;
+
+e.
+
+crostacei;
+
+f.
+
+fagioli di soia;
+
+g.
+
+arachidi;
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457). Vedi anche le disp. trans. di detta modificazione alla fine del presente
+testo.
+Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457). Vedi anche le disp. trans. di detta modificazione alla fine del presente
+testo.
+
+23
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+h.
+
+noci comuni (Juglans regia), noci di acagiù (Anacardium occidentale), nocciole (Corylus avellana), macadamia o noci dell’Australia o noci del Queensland (Macadamia ternifolia), mandorle (Amygdalus communis), noci del
+Brasile (Bertholletia excelsa), noci di pecan (Carya illinoiesis), pistacchi
+(Pistacia vera);
+
+i.
+
+semi di sesamo;
+
+j.
+
+sedano;
+
+k.
+
+senape;
+
+l.
+
+solfiti (E 220–224, 226–228) in una concentrazione di oltre 10 mg SO2 per
+chilogrammo o litro riferita alla derrata alimentare pronta al consumo.
+
+4 Se si prova che singoli prodotti fabbricati con le derrate alimentari menzionate nel
+
+capoverso 3 non provocano allergie o intolleranze, si può rinunciare a indicarli.
+5 Se un ingrediente entra nella composizione sia della derrata alimentare sia di un
+
+ingrediente composto menzionato nell’elenco degli ingredienti sotto la sua denominazione specifica, è sufficiente indicarlo soltanto una volta nell’elenco degli ingredienti. In questo caso, nelle immediate vicinanze dell’elenco degli ingredienti si
+deve precisare che esso entra sia nella composizione della derrata alimentare in
+questione sia in quella dell’ingrediente composto.
+Art. 30a83
+
+Dichiarazione di mescolanze prodottesi inavvertitamente
+
+1 Le derrate alimentari e i solfiti menzionati nell’articolo 30 capoverso 3 devono
+
+essere indicati anche se sono stati mescolati inavvertitamente in un’altra derrata
+alimentare sempreché il loro tenore, riferito al prodotto finale:
+a.
+
+superi o possa superare 1 g per chilogrammo o litro nel caso di derrate alimentari;
+
+b.
+
+superi o possa superare 10 mg SO2 per chilogrammo o litro nel caso di solfiti.
+
+2 Si deve poter provare che sono state adottate tutte le misure necessarie nell’ambito
+della «buona prassi di fabbricazione» al fine di evitare o di ridurre per quanto possibile mescolanze prodottesi inavvertitamente secondo il capoverso 1.
+3 È ammesso indicare mescolanze con derrate alimentari o solfiti secondo l’articolo
+30 capoverso 3 la cui presenza è inferiore ai valori massimi stabiliti nel capoverso 1.
+4 Le indicazioni secondo i capoversi 1 e 3 (p. es. «può contenere arachidi») devono
+
+essere riportate immediatamente dopo l’elenco degli ingredienti.
+5 L’articolo 30 capoverso 4 è applicato per analogia.
+
+83
+
+24
+
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457). Vedi anche le disp. trans. di detta modificazione alla fine del presente
+testo.
 
 Ordinanza sulle derrate alimentari
 
@@ -1675,27 +1780,25 @@ Dichiarazione di ingredienti concentrati od essiccati
 
 1 Gli ingredienti che vengono usati in forma concentrata od essiccata e che vengono
 
-ricostituiti allo stato originale in corso di fabbricazione della derrata alimentare, possono esser indicati secondo la loro parte in massa prima della concentrazione o
-dell’essiccamento.
+ricostituiti allo stato originale in corso di fabbricazione della derrata alimentare, possono esser indicati secondo la loro parte in massa prima della concentrazione o dell’essiccamento.
 2 Nel caso delle derrate concentrate od essiccate, alle quali dev’essere aggiunta
 
 acqua al momento della preparazione, gli ingredienti e gli additivi possono essere
 indicati secondo la loro parte in massa nella derrata pronta per il consumo;
 in tal caso l’elenco degli ingredienti e degli additivi va preceduto dall’allusione:
 «Composizione della preparazione pronta per il consumo: ...».
-Art. 3377
+Art. 3384
 
 «Vegetariano», «vegano»
 
 Le derrate alimentari sono considerate:
 
-77
+84
 
 a.
 
-«vegetariane» o «latto-ovo-vegetariane» o «latto-ovo-vegane», se non
-contengono ingredienti di origine animale a eccezione di latte, componenti
-del latte (p. es. lattosio), uova, componenti dell’uovo o miele;
+«vegetariane» o «latto-ovo-vegetariane» o «latto-ovo-vegane», se non contengono ingredienti di origine animale a eccezione di latte, componenti del
+latte (p. es. lattosio), uova, componenti dell’uovo o miele;
 
 b.
 
@@ -1713,32 +1816,28 @@ d.
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-23
+25
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Art. 3478
+Art. 3485
 Art. 35
 
 Dichiarazione dei prodotti intermedi e semilavorati
 
 Le indicazioni riguardanti i prodotti intermedi e semilavorati devono permettere di
-designare, in conformità alla legge, le derrate alimentari che con essi vengono
-fabbricate.
+designare, in conformità alla legge, le derrate alimentari che con essi vengono fabbricate.
 
 Sezione 5: Caratterizzazione del valore nutritivo
 Art. 36
-1 Per
+1 Per caratterizzazione del valore nutritivo s’intendono le indicazioni, figuranti sul-
 
-caratterizzazione del valore nutritivo s’intendono le indicazioni, figuranti
-sull’imballaggio o sull’etichetta di una derrata alimentare e riassunte possibilmente
-in una tabella, sul suo valore energetico e sul suo contenuto di sostanze nutrienti.
-Con riserva del capoverso 2 e delle disposizioni per derrate alimentari che sono
-destinate ad un’alimentazione speciale, la caratterizzazione del valore nutritivo è
-facoltativa.
-
+l’imballaggio o sull’etichetta di una derrata alimentare e riassunte possibilmente in
+una tabella, sul suo valore energetico e sul suo contenuto di sostanze nutrienti. Con
+riserva del capoverso 2 e delle disposizioni per derrate alimentari che sono destinate
+ad un’alimentazione speciale, la caratterizzazione del valore nutritivo è facoltativa.
 2 Qualora nelle rappresentazioni pubblicitarie, nella presentazione o sull’etichetta di
 
 una derrata alimentare si accenni a sue particolari proprietà nutrizionali, la dichiarazione del valore energetico è obbligatoria, fatta eccezione per le campagne pubblicitarie globali di prodotti. Non sono considerate riferimento a particolari proprietà
@@ -1746,19 +1845,19 @@ nutrizionali le indicazioni prescritte da disposizioni, come per esempio «zucch
 per i succhi di frutta.
 3 Il DFI regola in un’ordinanza (allegato 1) le indicazioni ammissibili.
 
-Capitolo 6: Disposizioni comuni sulle bevande alcoliche79
-Art. 3780
+Capitolo 6: Disposizioni comuni sulle bevande alcoliche86
+Art. 3787
 
 Pubblicità per le bevande alcoliche
 
 Ogni pubblicità di bevande alcoliche rivolta espressamente ai giovani di età inferiore
 ai 18 anni (giovani) è vietata. È segnatamente vietata la pubblicità:
 
-78
-79
-80
+85
+86
+87
 
-24
+26
 
 a.
 
@@ -1779,6 +1878,7 @@ mediante oggetti pubblicitari che vengono consegnati gratuitamente a giovani com
 e.
 
 su giocattoli;
+
 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Vedi anche cpv. 7 delle disp. trans. di detta modificazione alla fine del presente testo.
@@ -1798,7 +1898,7 @@ g.
 in manifestazioni culturali, sportive o altre frequentate principalmente da
 giovani.
 
-Art. 37a81
+Art. 37a88
 
 Consegna di bevande alcoliche
 
@@ -1818,15 +1918,15 @@ dal capoverso 2 e dalla legislazione sull’alcool.
 colare ai giovani di età inferiore ai 18 anni.
 5 Alla presentazione delle bevande alcoliche è applicabile per analogia il capoverso 4.
 
-Capitolo 7:82 Regime della notifica
-Art. 37b83
+Capitolo 7:89 Regime della notifica
+Art. 37b90
 Le autorità cantonali di esecuzione notificano all’Ufficio federale i superamenti dei
 valori limite constatati ai sensi dell’articolo 10 capoverso 2 LDerr, quando:
 
-81
+88
 
-82
-83
+89
+90
 
 a.
 
@@ -1834,7 +1934,9 @@ esiste un pericolo acuto per la salute; oppure
 
 b.
 
-le derrate alimentari o gli additivi contestati sono stati distribuiti ad un numero indeterminato di consumatori ed è minacciata la popolazione di parecchi Cantoni.
+le derrate alimentari o gli additivi contestati sono stati distribuiti ad un
+numero indeterminato di consumatori ed è minacciata la popolazione di
+parecchi Cantoni.
 
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Vedi anche le disp. trans. di detta modificazione alla fine del presente
@@ -1842,14 +1944,14 @@ testo.
 Originario cap. 6.
 Originario art. 37.
 
-25
+27
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
 Titolo secondo: Disposizioni speciali
-Capitolo primo:84 Latte
+Capitolo primo:91 Latte
 Sezione 1: Definizioni
 Art. 38
 1 Il latte è tutto il prodotto della mungitura di una o più mucche munte regolarmente.
@@ -1885,23 +1987,38 @@ uccidere gli organismi patogeni.
 
 Art. 40
 
-Latte pronto al consumo, trattamento termico
+Latte pronto al consumo, trattamenti92
 
 1 Il latte è considerato pronto al consumo e può essere consegnato a tale scopo ai
 
-consumatori soltanto se è stato sottoposto a un trattamento termico sufficiente.
+consumatori soltanto se è stato sottoposto a un trattamento sufficiente.93
 2 Sono considerati trattamenti termici sufficienti:
 
-84
+a.94 la pastorizzazione: riscaldamento a una temperatura minima di 71,7 °C
+durante 15 secondi o rapporti tempo/temperatura con effetti uguali, che por91
+92
+93
+94
 
-26
+28
 
-a.
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
 
-la pastorizzazione a una temperatura minima di 71,7 °C durante 15 secondi o
-rapporti tempo/temperatura con effetti uguali, che portino a una reazione
-negativa al test della fosfatasi e positiva a quello della perossidasi;
+Ordinanza sulle derrate alimentari
 
+817.02
+
+tino a una reazione negativa al test della fosfatasi e positiva a quello della
+perossidasi oppure riscaldamento a una temperatura compresa tra 85 e
+134 °C, che porti in più a una reazione negativa al test della perossidasi
+(pastorizzazione alta);
 b.
 
 il riscaldamento a temperatura ultra alta secondo l’articolo 13 capoverso 2
@@ -1910,17 +2027,9 @@ lettera d;
 c.
 
 la sterilizzazione secondo l’articolo 13 capoverso 2 lettera e;
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
 
-Ordinanza sulle derrate alimentari
-
-d.
-
-817.02
-
-altri procedimenti che portino a una conservabilità e a un’igienizzazione equivalenti almeno a quelle dei procedimenti menzionati alla lettera a.
-
+d.95 altri procedimenti che portino a una conservabilità e a un’igienizzazione
+equivalenti almeno a quelle dei procedimenti menzionati alla lettera a; è fatto salvo l’articolo 14.
 3 Prima di essere riscaldato a temperatura ultra alta o sterilizzato, il latte dev’essere
 
 pastorizzato una sola volta.
@@ -1928,18 +2037,12 @@ Art. 41
 
 Trattamento successivo al trattamento termico del latte
 
-1 Immediatamente
+1 Immediatamente dopo il trattamento termico, il latte pastorizzato dev’essere raf-
 
-dopo il trattamento termico, il latte pastorizzato dev’essere
-raffreddato a una temperatura uguale o inferiore a 6 °C, alla quale va conservato in
+freddato a una temperatura uguale o inferiore a 6 °C, alla quale va conservato in
 recipienti chiusi e in condizioni protette fino alla consegna.
-
-2 Il
-
-latte riscaldato a temperatura ultra alta e il latte sterilizzato devono essere
-conservati in recipienti chiusi. Una volta riempite, le confezioni non devono più
-essere sottoposte a un nuovo riscaldamento.
-
+2 Il latte riscaldato a temperatura ultra alta e il latte sterilizzato devono essere conservati in recipienti chiusi. Una volta riempite, le confezioni non devono più essere
+sottoposte a un nuovo riscaldamento.
 3 Negli esercizi pubblici, il latte pronto al consumo servito sfuso può essere riscalda-
 
 to una sola volta mediante introduzione di vapore acqueo secco. È permesso riscaldare unicamente porzioni di 0,5 litri al massimo.
@@ -1962,10 +2065,20 @@ Categorie di tenori di grasso permesse nel latte pronto al consumo
 segue:
 a.
 
+95
+
 nel latte intero il tenore di grasso non dev’essere modificato né aggiungendo
 o togliendo grasso di latte né mescolandolo con latte dal tenore di grasso
 modificato. Il tenore di grasso, tuttavia, non può essere inferiore a 35 g per
 kg;
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+29
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 b.
 
@@ -1981,18 +2094,8 @@ d.
 il latte scremato (latte magro) deve avere un tenore di grasso di 5 g per kg al
 massimo;
 
-e.
-
-il latte arricchito con panna (latte arricchito) deve avere un tenore di grasso
-di almeno 50 g per kg. Il tenore di grasso, però, non può superare i 150 g per
-kg.
-
-27
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
+e.96 il latte arricchito con panna (latte arricchito di grasso) deve avere un tenore
+di grasso di almeno 50 g per kg, ma inferiore a 150 g per kg.
 2 La
 
 regolazione del tenore di grasso deve avvenire solamente aggiungendo o
@@ -2019,7 +2122,8 @@ corrispondente;
 
 c.
 
-in presenza di un tenore di grasso di 35 g per kg, almeno 85 g per kg di sostanza secca non grassa oppure, se il tenore di grasso è diverso, una parte
+in presenza di un tenore di grasso di 35 g per kg, almeno 85 g per kg di
+sostanza secca non grassa oppure, se il tenore di grasso è diverso, una parte
 corrispondente di sostanza secca non grassa.
 
 Art. 45
@@ -2037,10 +2141,25 @@ Non è permesso ridurre in precedenza il tenore di proteine del latte.
 4 Al fine di diminuire il tenore di lattosio nel latte è permesso trasformare il lattosio
 
 in glucosio e galattosio.
-Art. 46
-Abrogato
 
-Sezione 3: Caratterizzazione
+96
+
+30
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+Sezione 3: 97 Caratterizzazione
+Art. 4698
+
+Denominazioni specifiche per il latte
+
+Le denominazioni di cui all’articolo 43 capoverso 1 devono essere impiegate quali
+denominazioni specifiche per il latte.
 Art. 47
 
 Latte crudo
@@ -2048,40 +2167,28 @@ Latte crudo
 1 Se il latte crudo è consegnato preimballato, oltre alle indicazioni secondo l’arti-
 
 colo 22 devono figurare:
-
-28
-
 a.
 
-la menzione «conservare a 6 °C al massimo»; il pittogramma previsto
-nell’allegato 8 è permesso;
+la menzione «conservare a 6 °C al massimo»; il pittogramma previsto nell’allegato 8 è permesso;
 
 b.
 
 una menzione che il latte crudo dev’essere riscaldato ad almeno 70 °C prima
 del consumo.
 
-Ordinanza sulle derrate alimentari
-
-817.02
-
 2 Se il latte crudo è servito sfuso, il punto di consegna è tenuto a informare adegua-
 
 tamente i consumatori sul fatto che il latte crudo non è pronto al consumo e che
-dev’essere riscaldato almeno a 70 °C prima di consumarlo. Inoltre, il punto di
-consegna è tenuto a informare sulla conservabilità e le condizioni di conservazione
-del latte crudo.
+dev’essere riscaldato almeno a 70 °C prima di consumarlo. Inoltre, il punto di consegna è tenuto a informare sulla conservabilità e le condizioni di conservazione del
+latte crudo.
 Art. 48
 
-Latte trattato termicamente
+Latte pronto al consumo99
 
-Nel caso del latte trattato termicamente, oltre alle indicazioni secondo l’articolo 22
-devono figurare:
-a.
-
-il tipo di trattamento termico; sono ammesse abbreviazioni quali «past.»,
-«UHT» o «sterile»;
-
+Nel caso del latte pronto al consumo, oltre alle indicazioni secondo l’articolo 22
+devono figurare:100
+a.101 il tipo di trattamento; sono ammesse abbreviazioni quali «past», «UHT» o
+«sterile»;
 b.
 
 il tenore di grasso in «grammi per chilogrammo» o in percentuale (%); nel
@@ -2104,56 +2211,119 @@ f.
 
 se il latte è stato sottoposto a un’omogeneizzazione, la menzione «omogeneizzato».
 
-Capitolo 2:85 Prodotti di latte
-Sezione 1: Esigenze generali
-Art. 49
+97
 
-Definizione
+Originario avanti art. 47. Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal
+1° mag. 2004 (RU 2004 457).
+98
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il n. I
+dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+99
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+100 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+101 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
 
-I prodotti di latte sono prodotti ottenuti dal latte, che possono contenere ingredienti e
-additivi specifici per quel determinato prodotto o processo di produzione.
-Art. 50
-
-Trattamento termico
-
-1 Il latte utilizzato per fabbricare prodotti di latte dev’essere sottoposto a un tratta-
-
-mento termico secondo l’articolo 13 capoverso 2 lettere b–e.
-2 Nella fabbricazione di formaggio, latte acidulato, latte acidificato, yogurt, kefir e
-
-burro si può rinunciare a un trattamento termico se è garantita la sicurezza della
-derrata alimentare.
-Art. 51
-
-Caratterizzazione
-
-1 Per la caratterizzazione dei prodotti di latte, sono applicabili per analogia le dispo-
-
-sizioni concernenti il latte (cap. 1), sempreché si riferiscano alla percentuale di latte.
-85
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-29
+31
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Sono fatte salve le prescrizioni relative alla caratterizzazione del formaggio secondo
-l’articolo 56.
+Capitolo 2:102 Prodotti di latte
+Sezione 1: Esigenze generali
+Art. 49103
+
+Definizione
+
+1 I prodotti di latte sono prodotti ottenuti dalla lavorazione del latte e che possono
+
+contenere ingredienti e additivi specifici per quel determinato prodotto o processo di
+produzione.
+2 Sono fatte salve le disposizioni specifiche per quel determinato prodotto.
+
+Art. 50104
+
+Trattamento termico
+
+1 A un trattamento termico secondo l’articolo 13 capoverso 2 lettere b–e devono
+
+essere sottoposti:
+a.
+
+il latte utilizzato per fabbricare prodotti di latte; oppure
+
+b.
+
+i prodotti di latte, se il latte utilizzato per fabbricarli non è stato sottoposto a
+un trattamento termico.
+
+2 Nella fabbricazione di formaggio, latte acidulato, latte acidificato, yogurt, kefir,
+
+burro e grassi lattieri da spalmare si può rinunciare a un trattamento termico se è
+garantita la sicurezza della derrata alimentare.
+Art. 51
+
+Caratterizzazione
+
+1 Nel caso dei prodotti di latte, oltre alle indicazioni secondo l’articolo 22 devono
+
+figurare:
+a.105 il tenore di grasso in grammi per chilogrammo, in grammi per ettogrammo o
+in percentuale («%»);
+b.
+
+se devono essere conservati al fresco, la menzione «conservare a 6 °C al
+massimo» oppure il pittogramma previsto nell’allegato 8;
+
+c.
+
+il tipo di trattamento termico.106
+
+1bis Sono fatte salve le prescrizioni relative alla caratterizzazione specifiche per quel
+determinato prodotto.107
+
+102
+103
+104
+105
+106
+107
+
+32
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 2 Nel caso di prodotti di 20 g al massimo per unità contenuti in imballaggi multipli,
-le indicazioni secondo gli articoli 22 capoverso 1 e 80 possono figurare sul rivestimento dell’imballaggio multiplo. Sono eccettuate le indicazioni secondo l’articolo 22 capoverso 1 lettere a, i e k.
+le indicazioni secondo gli articoli 22 capoverso 1 e 8 possono figurare sul rivestimento dell’imballaggio multiplo.108 Sono eccettuate le indicazioni secondo l’articolo 22 capoverso 1 lettere a, i e k.
 3 I prodotti di latte crudo secondo l’articolo 50 capoverso 2 devono essere dichiarati
 
 come tali. Sono fatte salve le disposizioni specifiche per un determinato prodotto.
-Art. 52
+Art. 52109
 
 Prodotti di latte con ingredienti non lattei
 
-I prodotti di latte possono contenere al massimo 300 g di ingredienti non lattei per
-kg. Sono fatte salve le disposizioni specifiche per un determinato prodotto.
+1 I prodotti di latte possono contenere al massimo 300 g di ingredienti non lattei per
+
+kg. Gli ingredienti non lattei non possono sostituire i componenti del latte dal profilo
+funzionale né interamente né in parte.
+2 Sono fatte salve le disposizioni specifiche per quel determinato prodotto.
 
 Sezione 2: Formaggio
 Art. 53
@@ -2164,9 +2334,12 @@ Definizioni
 
 presame, altre sostanze o procedimenti coagulanti. A seconda della sua natura, esso
 può essere sottoposto a ulteriore trattamento o a maturazione.
+1bis Nella fabbricazione di formaggio maturato devono essere aggiunti, oltre alle
+sostanze di cui all’articolo 54, soltanto componenti del latte.110
 2 Il formaggio non maturato o il formaggio fresco (p. es. quark, mozzarella, cottage
 
-cheese, fromage blanc, mascarpone) è formaggio pronto al consumo immediatamente dopo la fabbricazione.
+cheese, gelatina di formaggio fresco, mascarpone) è considerato formaggio pronto al
+consumo immediatamente dopo la fabbricazione.111
 3 Il formaggio maturato (p. es. con crosta fiorita, morgia, crosta secca o anche matu-
 
 rato senza crosta) è formaggio pronto al consumo soltanto se è maturato per un certo
@@ -2182,17 +2355,33 @@ a.
 colture di batteri acidolattici e aromatizzanti (colture speciali incluse), lieviti
 e muffe ineccepibili dal punto di vista della salute;
 
+108
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+109 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+110 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+111 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+33
+
+817.02
+
 b.
+
+Ordinanza sulle derrate alimentari
 
 l’impiego di sostanze ausiliarie per la lavorazione (art. 16) e di sale commestibile.
 
 2 Per conferire sapore sono permessi:
 
-30
-
 a.
 
-il trattamento con bevande spiritose secondo gli articoli 399–421a, vino, sidro e aceto;
+il trattamento con bevande spiritose secondo gli articoli 399–421a, vino,
+sidro e aceto;
 
 b.
 
@@ -2200,12 +2389,7 @@ l’affumicatura;
 
 c.
 
-l’aggiunta di spezie e di loro estratti nonché di altri ingredienti adatti a
-conferire sapore.
-
-817.02
-
-Ordinanza sulle derrate alimentari
+l’aggiunta di spezie e di loro estratti nonché di altri ingredienti adatti a conferire sapore.
 
 Art. 55
 
@@ -2224,31 +2408,31 @@ b.
 
 formaggio alla panna
 
-550-649 g/kg
+550–649 g/kg;
 
 c.
 
 formaggio grasso
 
-450-549 g/kg
+450–549 g/kg;
 
 d.
 
 formaggio tre quarti grasso
 
-350-449 g/kg
+350–449 g/kg;
 
 e.
 
 formaggio mezzo grasso
 
-250-349 g/kg
+250–349 g/kg;
 
 f.
 
 formaggio quarto grasso
 
-150-249 g/kg
+150–249 g/kg;
 
 g.
 
@@ -2299,8 +2483,14 @@ origine, di provenienza e di sorta nonché le indicazioni di provenienza.
 
 a.
 
+34
+
 è permesso usare un’indicazione di origine se il formaggio è fabbricato e
 maturato in una regione di produzione tradizionale, geograficamente limitata, secondo procedimenti locali e costanti;
+
+Ordinanza sulle derrate alimentari
+
+817.02
 
 b.
 
@@ -2308,7 +2498,8 @@ b.
 
 c.
 
-è lecito usare un nome di sorta se il formaggio è fabbricato e maturato secondo un procedimento universalmente noto, ma che non gode della protezione di origine o di provenienza;
+è lecito usare un nome di sorta se il formaggio è fabbricato e maturato
+secondo un procedimento universalmente noto, ma che non gode della protezione di origine o di provenienza;
 
 d.
 
@@ -2318,13 +2509,7 @@ specifica «formaggio»;
 e.
 
 il DFI elenca in un’ordinanza (allegato 1) i formaggi che possono recare una
-designazione di origine, provenienza e sorta e fissa le esigenze che tali
-formaggi devono soddisfare.
-31
-
-817.02
-
-Ordinanza sulle derrate alimentari
+designazione di origine, provenienza e sorta e fissa le esigenze che tali formaggi devono soddisfare.
 
 3 Il formaggio con una designazione di fantasia o con una designazione di formaggio
 
@@ -2336,21 +2521,13 @@ a.
 le sostanze o i trattamenti che conferiscono un sapore come spezie, erbe
 aromatiche, affumicatura, bevande spiritose o altri ingredienti;
 
-b.
-
-la parte di latticello in per cento in massa;
-
+b.112 se viene impiegato latticello, la sua parte in per cento in massa;
 c.
 
-la categoria di tenore di grasso secondo l’articolo 55 capoverso 1;
+...113
 
-d.
-
-nel caso del formaggio maturato il grado di consistenza secondo l’articolo 55
-capoverso 2, nel caso del formaggio non maturato il tenore di acqua presente
-nel formaggio sgrassato (tafs) secondo l’articolo 55 capoverso 3, a eccezione
-del quark e della gelatina di formaggio fresco;
-
+d.114 nel caso del formaggio maturato, la definizione del grado di consistenza
+(duro, semiduro ecc.) secondo l’articolo 55 capoverso 2;
 e.
 
 la denominazione «pastorizzato» o «da latte pastorizzato», se in una fase
@@ -2368,8 +2545,45 @@ l’articolo 13 capoverso 2 lettera a oppure a un trattamento con effetto analog
 
 zione da cui si deduca che è stato utilizzato latte crudo per fabbricare il formaggio è
 ammessa soltanto se tutta la quantità di latte impiegata per la fabbricazione del
-formaggio soddisfa le esigenze poste al latte crudo secondo l’articolo 38 capoverso
-2.
+formaggio soddisfa le esigenze poste al latte crudo secondo l’articolo 38 capoverso 2.
+
+112
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+113 Abrogata dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457).
+114 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+35
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+6 Invece del tenore di grasso secondo l’articolo 51 capoverso 1 lettera a deve figura-
+
+re la definizione delle categorie di tenore di grasso secondo l’articolo 55 capoverso 1.115
+Art. 56a116
+
+Altre disposizioni
+
+1 Il formaggio fresco deve essere conservato in luogo fresco a una temperatura
+
+massima di 6 °C.
+2 Per marchiare la crosta del formaggio possono essere impiegati:
+
+a.
+
+gli additivi ammessi dal DFI per colorare derrate alimentari;
+
+b.
+
+l’Ultramarino (n. CI 77007);
+
+c.
+
+il Violetto di metile B (n. CI 42535).
 
 Sezione 3: Prodotti di formaggio
 Art. 57
@@ -2388,12 +2602,34 @@ di formaggio dev’essere di almeno 500 g per kg.
 2 Invece della denominazione specifica «preparazione di formaggio» possono essere
 
 utilizzate denominazioni dalle quali risultino inequivocabilmente la preparazione e la
-mescolanza degli ingredienti (p. es. «preparazione di quark», «insalata di formaggio»
-oppure «ziger con burro»).
-3 Oltre alle indicazioni secondo l’articolo 22, devono figurare le indicazioni secondo
+mescolanza degli ingredienti (p. es. «preparazione di quark» oppure «insalata di
+formaggio»).117
+3 Oltre alle indicazioni secondo l’articolo 51 capoverso 1 devono figurare, riferiti
 
-l’articolo 56 capoverso 4, salvo la lettera d.
-32
+alla parte di formaggio, le sostanze o i trattamenti che conferiscono un sapore come
+spezie, erbe aromatiche, affumicature, bevande spiritose o altri ingredienti.118
+4 Invece del tenore di grasso secondo l’articolo 51 capoverso 1 lettera a può figurare,
+
+riferita alla parte di formaggio, la definizione delle categorie di tenore di grasso
+secondo l’articolo 55 capoverso 1.119
+115
+116
+117
+118
+119
+
+36
+
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
 
 817.02
 
@@ -2413,17 +2649,14 @@ a.
 la sostanza secca dev’essere di almeno 300 g per kg di prodotto finito ed
 essere composta di almeno 700 g di sostanza secca di formaggio per kg;
 
-b.
-
-a seconda del tenore di grasso presente nella sostanza secca (grasso s.s.), la
+b.120 a seconda del tenore di grasso presente nella sostanza secca (grasso s.s.), la
 fondue pronta è suddivisa nelle seguenti categorie di tenore di grasso:
-1. fondue pronta alla panna
+1. fondue pronta categoria alla panna
 almeno 500 g/kg,
-2. fondue pronta tutto grasso
-400-499 g/kg,
-3. fondue pronta semigrassa
-200-399 g/kg.
-
+2. fondue pronta categoria tutto grasso
+400–499 g/kg,
+3. fondue pronta categoria semigrassa
+200–399 g/kg.
 c.
 
 la fondue pronta può contenere al massimo 30 g di amido per kg.
@@ -2432,9 +2665,8 @@ la fondue pronta può contenere al massimo 30 g di amido per kg.
 
 tuali ingredienti. La sostanza secca dev’essere di almeno 950 g per kg ed essere
 composta di almeno 600 g di sostanza secca di formaggio per kg.
-3 Nel caso della fondue pronta e dei chips di formaggio, oltre alle indicazioni secon-
+3 ...121
 
-do l’articolo 22 deve figurare il tenore assoluto di grasso nel prodotto finale.
 Art. 60
 
 Formaggio fuso e formaggio fuso da spalmare
@@ -2482,38 +2714,61 @@ doppia panna
 panna
 tutto grasso
 tre quarti grasso
-mezzo grasso
-quarto grasso
-magro
 
 650
 550
 450
 350
-250
-150
-meno di 150
 
 530
 500
 500
 450
-400
-400
-400
 
 450
 450
 400
 400
-300
-300
-300
-33
+
+120
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+121 Abrogato dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457).
+
+37
 
 817.02
 
 Ordinanza sulle derrate alimentari
+
+Categoria di tenore
+di grasso
+
+Grasso s.s.
+in g/kg (min.)
+
+Formaggio fuso
+s.s. in g/kg (min.)
+
+Formaggio fuso da spalmare
+s.s. in g/kg (min.)
+
+mezzo grasso
+quarto grasso
+magro
+
+250
+150
+meno di 150
+
+400
+400
+400
+
+300
+300
+300
 
 4 Per il formaggio fuso e il formaggio fuso da spalmare recanti un riferimento al
 
@@ -2535,12 +2790,13 @@ acqua potabile.
 a.
 
 se con la denominazione specifica viene usata una designazione di origine,
-per la fusione può essere usato esclusivamente il formaggio a essa
-corrispondente;
+per la fusione può essere usato esclusivamente il formaggio a essa corrispondente;
 
 b.
 
-se oltre alla denominazione specifica viene usata un’indicazione di provenienza o di sorta fissata dal DFI (art. 56 cpv. 2 lett. e), la mescolanza di fusione deve contenere almeno 750 g per kg del formaggio menzionato. Il resto della mescolanza deve essere formaggio di composizione simile;
+se oltre alla denominazione specifica viene usata un’indicazione di provenienza o di sorta fissata dal DFI (art. 56 cpv. 2 lett. e), la mescolanza di
+fusione deve contenere almeno 750 g per kg del formaggio menzionato. Il
+resto della mescolanza deve essere formaggio di composizione simile;
 
 c.
 
@@ -2565,6 +2821,9 @@ da sostanza secca di formaggio.
 3 Conformemente al tenore di grasso nella sostanza secca (grasso s.s.), il prodotto
 
 finito deve avere la seguente sostanza secca:
+
+38
+
 a.
 
 per 450 g per kg (grasso s.s.) e oltre: almeno 400 g di sostanza secca per kg;
@@ -2574,70 +2833,75 @@ b.
 per meno di 450 g per kg (grasso s.s.): almeno 200 g di sostanza secca per
 kg.
 
-Art. 62
+Ordinanza sulle derrate alimentari
+
+Art. 62122
+
+817.02
 
 Caratterizzazione di formaggio fuso, formaggio fuso da spalmare
 e preparazioni di formaggio fuso
 
-Oltre alle indicazioni secondo l’articolo 22 devono figurare:
+1 Oltre alle indicazioni secondo l’articolo 51 capoverso 1 devono figurare, riferiti
 
-34
+alla parte di formaggio, le sostanze o i trattamenti che conferiscono un sapore come
+spezie, erbe aromatiche, affumicature, bevande spiritose o altri ingredienti.
+2 Invece del tenore di grasso secondo l’articolo 51 capoverso 1 lettera a può figurare
 
-a.
-
-il sapore conferito;
-
-b.
-
-la categoria del tenore di grasso o il tenore minimo di grasso nella sostanza
-secca (grasso s.s.) oppure il tenore assoluto di grasso.
-
-Ordinanza sulle derrate alimentari
-
-817.02
+anche la categoria del tenore di grasso o il tenore minimo di grasso nella sostanza
+secca (grasso s.s.) secondo l’articolo 60 capoverso 3.
 
 Sezione 4: Panna
-Art. 63
-1 La panna è la parte ricca di grasso di latte ottenuta mediante procedimenti di separazione fisici. Il tenore di grasso di latte dev’essere di almeno 150 g per kg. La
-sostanza secca della parte priva di grasso di latte dev’essere di almeno 85 g per kg.
-2 Nel caso della panna preimballata, oltre alle indicazioni secondo l’articolo 22
-
-devono figurare anche:
-a.
-
-la natura del trattamento termico;
-
-b.
-
-il tenore del grasso di latte.
-
-3 La panna può essere addizionata con al massimo 30 g di componenti del latte per
+Art. 63123
+1 La panna è la parte ricca di grasso di latte ottenuta mediante procedimenti di separazione fisici. La sostanza secca della parte priva di grasso di latte dev’essere di
+almeno 85 g per kg.
+2 La panna può essere addizionata con al massimo 30 g di componenti del latte per
 
 kg ai fini della stabilizzazione.
-4 Per la caratterizzazione possono essere impiegate le seguenti denominazioni senza
+3 Sono ammesse le seguenti categorie di tenore di grasso:
 
-indicare il tenore di grasso:
 a.
 
-«doppia panna»: per panna con almeno 450 g di grasso di latte per kg;
+«doppia panna»: almeno 450 g di grasso di latte per kg;
 
 b.
 
-«panna intera», «panna da montare» o «panna»: per panna con almeno 350 g
-di grasso di latte per kg;
+«panna intera», «panna da montare» o «panna»: almeno 350 g di grasso di
+latte per kg;
 
 c.
 
-«mezza panna» o «panna da caffè»: per panna con almeno 150 g di grasso di
-latte per kg.
+«mezza panna» o «panna da caffè»: almeno 150 g di grasso di latte per kg.
 
-5 La panna acidula (crème fraîche compresa) è una panna acidificata con microrga-
+4 Le denominazioni menzionate nel capoverso 3 devono essere impiegate come
+
+denominazioni specifiche.
+5 Nel caso della panna preimballata, oltre alle indicazioni secondo l’articolo 51
+
+capoverso 1, deve figurare anche la natura del trattamento termico.
+6 La panna, a eccezione della panna UHT non aperta, deve essere conservata al
+
+fresco a una temperatura massima di 6 °C.
+7 La panna acidula (crème fraîche compresa) è una panna acidificata con microrga-
 
 nismi appropriati e trattata termicamente. Alla panna acidula sono applicabili per
-analogia i capoversi 1–4.
-6 La panna addensata è una panna sottoposta all’azione di addensanti fino a diventa-
+analogia i capoversi 1–6.
+8 La panna addensata è una panna sottoposta all’azione di addensanti fino a diventa-
 
-re da densa a spalmabile. Alla panna addensata sono applicabili per analogia i capoversi 1, 2, 3 e 5.
+re da densa a spalmabile. Alla panna addensata sono applicabili per analogia i capoversi 1, 2 e 5–7.
+
+122
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+123 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+39
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 Sezione 5:
 Burro, prodotti del burro, preparazioni al burro, grassi lattieri
@@ -2649,25 +2913,13 @@ Definizioni
 1 Il burro è un’emulsione di acqua in grasso di latte. Nella fabbricazione del burro si
 
 possono utilizzare esclusivamente le sostanze di cui all’articolo 65. È ammessa
-l’aggiunta di sale.86
+l’aggiunta di sale.124
 1bis I grassi lattieri da spalmare (compresi il burro tre quarti grasso e il burro mezzo
 grasso) sono prodotti in forma di emulsione solida e malleabile, prevalentemente del
 tipo acqua in grasso, ottenuti esclusivamente dal latte o da determinati prodotti di
-
-86
-
-Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° feb. 2004
-(RU 2004 457).
-
-35
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 latte, di cui i grassi sono la parte valorizzante essenziale; vi si possono aggiungere
 altre sostanze necessarie alla loro fabbricazione; sempreché non siano destinate a
-sostituire del tutto o in parte un componente del latte.87
+sostituire del tutto o in parte un componente del latte.125
 2 Le preparazioni di burro sono mescolanze di burro con ingredienti che modificano
 
 sensibilmente le loro caratteristiche organolettiche.
@@ -2681,11 +2933,7 @@ Art. 65
 
 Burro di panna dolce e burro acidulato
 
-1 Per
-
-la fabbricazione di burro di panna dolce si può utilizzare esclusivamente
-panna.
-
+1 Per la fabbricazione di burro di panna dolce si può utilizzare esclusivamente panna.
 2 Per la fabbricazione di burro acidulato si possono utilizzare:
 
 a.
@@ -2701,6 +2949,8 @@ Art. 66
 Esigenze minime e caratteristiche di composizione
 
 1 I valori limite del contenuto di grasso di latte sono:
+
+124
 
 a.
 
@@ -2726,11 +2976,19 @@ per il burro salato
 
 almeno 800 g per kg;
 
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 457).
+125 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 457).
+
+40
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 e.
 
 per le preparazioni al burro
-
-almeno 620 g per kg;
 
 f.
 
@@ -2739,11 +2997,9 @@ per i grassi lattieri da spalmare:
 2. più di 410 e meno di 600 g per kg, oppure
 3. più di 620 e meno di 820 g per kg.
 
+almeno 620 g per kg;
+
 2 I valori limite del grado di acidità del grasso di burro sono:
-
-87
-
-36
 
 a.
 
@@ -2756,12 +3012,6 @@ grasso;
 b.
 
 per il burro disidratato: al massimo 20 mmol NaOH/kg di grasso.
-
-Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 457).
-
-Ordinanza sulle derrate alimentari
-
-817.02
 
 3 Il valore pH nel siero dev’essere almeno 6,0 nel burro di panna dolce e al massimo
 
@@ -2794,12 +3044,10 @@ c.
 2 Per i grassi lattieri da spalmare la denominazione specifica dev’essere completata
 
 indicando il tenore di grasso in per cento.
-3 Le
+3 Le denominazioni specifiche secondo il capoverso 1 lettera a devono essere com-
 
-denominazioni specifiche secondo il capoverso 1 lettera a devono essere
-completate con la menzione «non pastorizzato», se i prodotti sono stati fabbricati
-con materie prime o ingredienti non trattati termicamente.
-
+pletate con la menzione «non pastorizzato», se i prodotti sono stati fabbricati con
+materie prime o ingredienti non trattati termicamente.
 4 Il burro secondo l’articolo 66 capoverso 1 lettera a può essere denominato anche
 
 «burro di panna di latte», «burro di panna dolce» oppure «burro di panna acidula» se
@@ -2809,6 +3057,13 @@ panna di latte e panna di latticello.
 5 Il burro di latticello fabbricato in un caseificio può essere denominato «burro di
 
 caseificio».
+
+41
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 6 Invece della denominazione specifica «burro» è permesso usare indicazioni di
 
 carattere qualitativo quali «burro speciale» o «burro dell’alpe non pastorizzato» in
@@ -2820,20 +3075,13 @@ da il termine burro (p. es. biscotti al burro, margarina con burro) può essere 
 
 grasso» e il burro mezzo grasso «burro a basso tenore di grasso», «burro leggero»
 oppure «burro light».
-
-37
-
-817.02
-
 Art. 68
-
-Ordinanza sulle derrate alimentari
 
 Ulteriori caratterizzazioni
 
 1 Oltre alle indicazioni secondo l’articolo 51 capoverso 1 deve figurare la menzione
 
-«conservare al riparo dalla luce».88
+«conservare al riparo dalla luce».126
 2 Se nelle colture di acidificazione sono impiegate colture speciali, le menzioni
 
 corrispondenti sono permesse unicamente se esse sono reperibili in quantità di
@@ -2844,11 +3092,11 @@ da spalmare il tenore di sale dev’essere indicato in per cento nell’elenco d
 4 Per le frazioni di burro deve figurare, immediatamente in combinazione con la
 denominazione specifica, il punto di fusione limpido in °C.
 
-Art. 68a89
+Art. 68a127
 
 Conservazione
 
-Il burro (art. 66 cpv. 1) e i grassi lattieri da spalmare (art. 66 cpv. 1bis) devono essere
+Il burro (art. 64 cpv. 1) e i grassi lattieri da spalmare (art. 64 cpv. 1bis) devono essere
 conservati al fresco a una temperatura massima di 6 °C.
 
 Sezione 6: Latte acidulato, latte acidificato, yogurt, kefir, latticello
@@ -2861,11 +3109,26 @@ Latte acidulato, latte acidificato
 microrganismi adeguati.
 2 Il latte acidificato è prodotto mediante aggiunta di acidificanti adeguati.
 3 Nel caso del latte acidulato deve figurare che il trattamento termico è stato effettuato dopo la fermentazione acido-lattica. È ammessa una menzione dei microrganismi
-utilizzati soltanto se sono presenti in quantitativi di almeno 1 milione di unità
-formanti colonia per grammo.
-4 Circa i dati relativi al tenore di grasso nella percentuale di latte è applicabile per
+utilizzati soltanto se sono presenti in quantitativi di almeno 1 milione di unità formanti colonia per grammo.
 
-analogia la disposizione relativa allo yogurt (art. 70 cpv. 3).
+126
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 457).
+127 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 457).
+
+42
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+4 Per il tenore di grasso di latte sono applicabili per analogia le disposizioni relative
+allo yogurt (art. 70 cpv. 3).128
+5 Il latte acidulato deve essere conservato al fresco a una temperatura massima di
+
+6 °C.129
 Art. 70
 
 Yogurt
@@ -2873,21 +3136,6 @@ Yogurt
 1 Lo yogurt è ottenuto dal latte fermentato con il Lactobacillus delbrueckii ssp
 
 bulgaricus e lo Streptococcus thermophilus. Il prodotto finito deve contenere complessivamente almeno 10 milioni di unità formanti colonia per grammo dei microrganismi menzionati.
-
-88
-89
-
-38
-
-Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° feb. 2004
-(RU 2004 457).
-Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° feb. 2004
-(RU 2004 457).
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 2 Lo yogurt può contenere anche altri microrganismi adeguati. È permesso indicarli
 
 se sono presenti in quantitativi di almeno 1 milione di unità formanti colonia per
@@ -2922,6 +3170,8 @@ indicato nella denominazione specifica se contiene i microrganismi utilizzati in
 quantitativi di almeno 1 milione di unità formanti colonia per grammo di derrata
 alimentare. Se la concentrazione di microrganismi è inferiore, lo yogurt può figurare
 soltanto nell’elenco degli ingredienti.
+6 Lo yogurt deve essere conservato al fresco a una temperatura massima di 6 °C.130
+
 Art. 71
 
 Kefir
@@ -2932,9 +3182,26 @@ luogo una fermentazione alcolica con lieviti.
 2 Il kefir deve contenere almeno 1 milione di batteri acidolattici formanti colonia e
 
 almeno 10 000 lieviti vitali per grammo di prodotto finito.
-3 Per il tenore di grasso di latte sono applicabili per analogia le disposizioni relative
 
+128
+129
+
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+130 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+43
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+3 Per il tenore di grasso di latte sono applicabili per analogia le disposizioni relative
 allo yogurt (art. 70 cpv. 3).
+4 Il kefir deve essere conservato al fresco a una temperatura massima di 6 °C.131
+
 Art. 72
 
 Latticello, latticello acidulato
@@ -2950,30 +3217,25 @@ microbica.
 3 Il tenore di sostanza secca sgrassata del latte può essere aumentato mediante con-
 
 centrazione di latticello e di latticello acidulato.
-
-39
-
-817.02
-
-Ordinanza sulle derrate alimentari
+4 Il latticello deve essere conservato al fresco a una temperatura massima di 6 °C.132
 
 Sezione 7: Siero di latte, scotta
 Art. 73
 
 Siero di latte
 
-1 Il siero di latte (petit-lait, Molke) è il liquido residuale della coagulazione del latte
+1 Il siero di latte (petit-lait, siero) è il liquido residuale della coagulazione del latte
 
-nella fabbricazione del formaggio e della caseina.
+nella fabbricazione del formaggio oppure della caseina.133
 2 Il siero di latte acidulo è un siero di latte il cui lattosio è stato parzialmente o total-
 
 mente fermentato con microrganismi adeguati.
 3 Il siero di latte acidificato è prodotto mediante l’aggiunta di acidificanti adeguati al
 
 siero di latte.
-4 Per la caratterizzazione e la consegna sono applicabili per analogia le disposizioni
+4 Il siero di latte deve essere conservato al fresco a una temperatura massima di
 
-sul latte (cap. 1).
+6 °C.134
 Art. 74
 
 Scotta
@@ -2981,6 +3243,23 @@ Scotta
 La scotta è il liquido residuale dopo l’estrazione della proteina e del grasso dal latte
 o dal siero di latte. L’articolo 73 capoversi 2 e 3 è applicabile per analogia alla scotta
 acidula e acidificata.
+
+131
+
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+132 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+133 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+134 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+44
+
+Ordinanza sulle derrate alimentari
+
+817.02
 
 Sezione 8: Ziger
 Art. 75
@@ -3000,8 +3279,7 @@ dev’essere di almeno 510 g per kg;
 
 b.
 
-la parte della sostanza secca deve comportare almeno 200 g per kg del
-prodotto finito;
+la parte della sostanza secca deve comportare almeno 200 g per kg del prodotto finito;
 
 c.
 
@@ -3021,11 +3299,7 @@ l’azi), l’acido citrico o l’acido acetico.
 
 a.
 
-40
-
 il sale commestibile;
-
-Ordinanza sulle derrate alimentari
 
 b.
 
@@ -3034,8 +3308,6 @@ le spezie e le erbe aromatiche nonché i loro estratti;
 c.
 
 l’affumicatura.
-
-817.02
 
 Sezione 9:
 Latte concentrato, latte in polvere, prodotti di latte in polvere,
@@ -3058,17 +3330,21 @@ b.
 latte magro concentrato (latte magro condensato): almeno 200 g di sostanza
 secca per kg e un tenore massimo di grasso di 10 g per kg;
 
-c.
+45
 
-latte concentrato arricchito di grasso: un tenore minimo di grasso di 150 g
-per kg.
+817.02
 
+Ordinanza sulle derrate alimentari
+
+c.135 latte concentrato arricchito di grasso: almeno 265 g di sostanza secca per kg;
+un tenore minimo di grasso di 150 g per kg.
 2 Per il latte concentrato zuccherato sono applicabili i valori secondo il capoverso 1
 
 tenendo conto della percentuale di zucchero.
 3 Il tenore di proteine del latte concentrato può essere standardizzato a un valore di
 
-almeno il 34 per cento di proteine del latte su sostanza secca di latte sgrassata.
+almeno il 34 per cento di proteine del latte su sostanza secca di latte sgrassata. Per
+standardizzare il tenore di proteine del latte sono ammessi esclusivamente componenti del latte. Il rapporto tra le proteine del siero e la caseina non deve essere modificato.136
 Art. 77
 
 Latte in polvere
@@ -3076,9 +3352,9 @@ Latte in polvere
 1 Il latte in polvere è un latte al quale è stata sottratta la maggior parte dell’acqua. Il
 
 tenore di acqua non deve superare i 50 g per kg.
-2 La polvere di latte magro può avere un tenore di grasso di un massimo di 15 g
+2 La polvere di latte magro può avere un tenore di grasso di un massimo di 15 g per
 
-per kg.
+kg.
 3 Il latte in polvere con ridotto tenore di grasso o parzialmente scremato deve avere
 
 un tenore di grasso inferiore a 260 g e superiore a 15 g per kg.
@@ -3090,15 +3366,9 @@ almeno 260 g, ma meno di 420 g per kg.
 panna in polvere) deve avere un tenore di grasso di almeno 420 g per kg.
 6 Il latte in polvere può essere standardizzato, nel suo tenore di proteine del latte, a
 
-un valore di almeno il 34 per cento della sostanza secca sgrassata di latte.
-
-41
-
-817.02
-
+un valore di almeno il 34 per cento della sostanza secca sgrassata di latte. Per standardizzare il tenore di proteine del latte sono ammessi esclusivamente componenti
+del latte. Il rapporto tra le proteine del siero e la caseina non deve essere modificato.137
 Art. 78
-
-Ordinanza sulle derrate alimentari
 
 Prodotti di latte in polvere
 
@@ -3109,7 +3379,23 @@ parte d’acqua.
 2 Lo yogurt in polvere deve contenere almeno 1 milione di unità formanti colonia di
 
 germi di fermentazione (art. 70 cpv. 1 e 2) per grammo.
+
+135
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+136 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+137 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+46
+
+Ordinanza sulle derrate alimentari
+
 Art. 79
+
+817.02
 
 Proteina del latte
 
@@ -3123,61 +3409,54 @@ Art. 80
 
 Caratterizzazione
 
-1 Sui prodotti destinati alla consegna ai consumatori, oltre alle indicazioni secondo
+1 Sui prodotti destinati alla consegna ai consumatori, invece del tenore di grasso
 
-l’articolo 22 devono figurare anche:
+secondo l’articolo 51 capoverso 1 lettera a devono figurare:
 a.
-
-il tipo di trattamento termico;
-
-b.
 
 il tenore di sostanza secca sgrassata proveniente dal latte, a eccezione del
 latte in polvere;
 
-c.
-
-il tenore di grasso in per cento, a eccezione del latte magro concentrato (zuccherato e non zuccherato) e del latte magro in polvere.
-
+b.138 il tenore di grasso in grammi per chilogrammo, in grammi per ettogrammo o
+in percentuale, a eccezione del latte magro concentrato (zuccherato e non
+zuccherato) e del latte magro in polvere.
 2 Le indicazioni previste al capoverso 1 lettere b e c devono figurare nello stesso
 
 campo visivo della denominazione specifica.
-3 Nel caso dello yogurt in polvere, nella denominazione specifica il tenore di grasso
+3 Nel caso dello yogurt in polvere, nella denominazione specifica deve essere indica-
 
-dev’essere riferito alla percentuale di latte (p. es. «yogurt alla fragola in polvere
-prodotto con latte al 26% di grasso»).
+to il tenore di grasso nella parte di latte (p.es. «yogurt alla fragola in polvere con
+260 g di grasso nella parte di latte/kg»).139
 4 Nel caso del latte in polvere con elevato tenore di grasso, nella denominazione
 
 specifica deve figurare il tenore di grasso.
 
-Sezione 10: Bevande a base di latte e di prodotti di latte
-Art. 81
-1 Le bevande a base di latte e di prodotti di latte sono mescolanze di latte o di pro-
+...
+Art. 81140
 
-dotti di latte da bere e altri ingredienti.
-2 Per
-
-la percentuale massima consentita di ingredienti non lattei è applicabile
-l’articolo 52.
-3 La percentuale di latte e il tenore di grasso presente nella percentuale di latte
-
-devono essere indicati.
-
-42
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
-4 Per la caratterizzazione e la consegna sono applicabili per analogia le disposizioni
-
-sul latte (cap. 1).
-
-Capitolo 3:90 Latte e prodotti di latte di altri mammiferi
+Capitolo 3:141 Latte e prodotti di latte di altri mammiferi
 Art. 82
 1 Per il latte e i prodotti di latte di altri mammiferi sono applicabili per analogia le
 disposizioni dei capitoli 1 e 2.
 2 Il latte di altri mammiferi dev’essere designato come tale.
+
+138
+139
+140
+
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Abrogato dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004
+(RU 2004 457).
+141 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+47
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 3 I prodotti di latte fabbricati con il latte di altri mammiferi devono essere designati
 
 come tali.
@@ -3207,21 +3486,8 @@ della derrata alimentare mediante una garanzia di qualità specifica per il prod
 Art. 83 a 92
 Abrogati
 
-Capitolo 491 ...
+Capitolo 4142 ...
 Art. 93 a 97
-
-90
-91
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-
-43
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 Capitolo 5: Olio commestibile e grasso commestibile
 Sezione 1: Olio commestibile
@@ -3233,9 +3499,22 @@ L’olio commestibile è olio di origine animale o vegetale, i cui componenti pr
 ambiente.
 Art. 99
 
-Esigenze minime e caratteristiche di composizione92
+Esigenze minime e caratteristiche di composizione143
 
 1 Il grado di acidità (acidità di 100 g di olio) non deve superare:
+
+142
+143
+
+48
+
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
+817.02
 
 a.
 
@@ -3252,7 +3531,7 @@ per l’olio d’oliva designato come «extra vergine»: 3,55 ml NaOH (1 mole/l)
 2 L’olio
 
 commestibile può essere aromatizzato con ingredienti che conferiscono
-sapore quali spezie o erbe aromatiche come pure con aromi.93
+sapore quali spezie o erbe aromatiche come pure con aromi.144
 
 Art. 100
 
@@ -3262,14 +3541,14 @@ Denominazione specifica
 
 bile». Se sono stati impiegati esclusivamente oli vegetali è ammessa la designazione
 «olio vegetale».
-2 La denominazione specifica delle mescolanze di oli commestibili può avvenire an-
+2 La denominazione specifica delle mescolanze di oli commestibili può avvenire
 
-che indicando le diverse materie prime impiegate, se esse vengono indicate secondo
-le quantità, per esempio «olio d’oliva col 15 per cento di olio di sesamo».
+anche indicando le diverse materie prime impiegate, se esse vengono indicate
+secondo le quantità, per esempio «olio d’oliva col 15 per cento di olio di sesamo».
 3 Gli oli commestibili aromatizzati devono contenere, nella denominazione specifi-
 
 ca, una menzione relativa all’aromatizzazione (p. es. «con erbe della Provenza» o
-«con aroma di tartufo»).94
+«con aroma di tartufo»).145
 Art. 101
 
 Ulteriore caratterizzazione
@@ -3280,29 +3559,12 @@ cerne le sostanze estranee ed i componenti, i criteri del DFI, può essere desig
 come segue:
 a.
 
-92
-93
-94
-
-44
-
 «spremuto a freddo» (rispettivamente «lavato a freddo», «nativo», «nativo
 extra», «allo stato naturale» o «non raffinato»), se:
 1. è stato ottenuto per pressione o centrifugazione da materie prime non
 preventivamente riscaldate, e
 2. la temperatura alla pressione non ha superato 50 °C, e
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
-3.
-
-817.02
-
-non è stato sottoposto a raffinazione di ogni genere, ossia nessuna neutralizzazione, nessun trattamento con adsorbenti, con terra chiarificante
+3. non è stato sottoposto a raffinazione di ogni genere, ossia nessuna neutralizzazione, nessun trattamento con adsorbenti, con terra chiarificante
 o con vapore;
 
 b.
@@ -3323,6 +3585,17 @@ d.
 
 indurito» o «olio commestibile, parzialmente indurito»).
 3 Per l’olio che è usato come ingrediente, vale per analogia il capoverso 2.
+144
+145
+
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+49
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 Sezione 2: Grasso commestibile
 Art. 102
@@ -3332,7 +3605,7 @@ Definizione
 Il grasso commestibile è grasso di origine animale o vegetale, i cui componenti preponderanti sono gli esteri glicerici degli acidi grassi naturali. Esso è solido a temperatura ambiente.
 Art. 103
 
-Esigenze minime e caratteristiche di composizione95
+Esigenze minime e caratteristiche di composizione146
 
 1 Il grado di acidità di 100 g di grasso non deve superare:
 
@@ -3347,7 +3620,7 @@ per il grasso di noce di cocco, di palmisti ed i grassi induriti: 2 ml NaOH
 
 2 Il grasso commestibile può essere aromatizzato con ingredienti che conferiscono
 
-sapore quali spezie o erbe aromatiche come pure con aromi.96
+sapore quali spezie o erbe aromatiche come pure con aromi.147
 Art. 104
 
 Denominazione specifica
@@ -3360,22 +3633,10 @@ vegetali od animali è permessa la designazione «grasso vegetale» rispettivame
 2 Per le mescolanze di grassi commestibili vale per analogia l’articolo 100 capoverso
 
 2.
-95
-96
+3 Per
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+i grassi commestibili aromatizzati vale per analogia l’articolo 100 capoverso 3.148
 
-45
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
-3 Per i grassi commestibili aromatizzati vale per analogia l’articolo 100 capoverso
-
-3.97
 Art. 105
 
 Ulteriore caratterizzazione
@@ -3383,7 +3644,20 @@ Ulteriore caratterizzazione
 1 Il grasso totalmente o parzialmente indurito dev’essere designato come tale.
 2 Per il grasso che è usato come ingrediente, vale per analogia il capoverso 1.
 
-Capitolo 6:98 Margarina, minarina, grasso da spalmare
+146
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+147 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+148 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+50
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+Capitolo 6:149 Margarina, minarina, grasso da spalmare
 Art. 106
 
 Definizione
@@ -3432,20 +3706,6 @@ Denominazione specifica
 
 le denominazioni specifiche «margarina», «margarina tre quarti grassa», «margarina
 mezzo grassa», «minarina» oppure «grasso da spalmare».
-
-97
-98
-
-46
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 2 Per il grasso da spalmare la denominazione specifica dev’essere completata indi-
 
 cando il tenore di grasso in per cento («grasso da spalmare X%»). Invece della
@@ -3459,6 +3719,17 @@ anche «grasso misto», «grasso misto tre quarti grasso» ecc.
 
 tenore di grasso», la margarina mezzo grassa e la minarina «margarina a basso
 tenore di grasso», «margarina leggera» oppure «margarina light».
+149
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+51
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 5 La margarina, la minarina e il grasso da spalmare possono essere denominati
 
 «margarina vegetale», «minarina vegetale», «grasso da spalmare vegetale» oppure
@@ -3487,22 +3758,15 @@ Art. 114
 
 Definizione
 
-La mayonnaise e la mayonnaise per insalata sono preparazioni contenenti olio
-commestibile, uova di gallina (intere o tuorli) e aceto di fermentazione, ai quali
-possono essere aggiunti sale commestibile, spezie, senape ed altri ingredienti come
-zucchero, sorte di zuccheri o succo di limone.
+La mayonnaise e la mayonnaise per insalata sono preparazioni contenenti olio commestibile, uova di gallina (intere o tuorli) e aceto di fermentazione, ai quali possono
+essere aggiunti sale commestibile, spezie, senape ed altri ingredienti come zucchero,
+sorte di zuccheri o succo di limone.
 Art. 115
 
 Esigenze minime e caratteristiche di composizione
 
 La mayonnaise deve contenere almeno 70 per cento in massa, la mayonnaise per
 insalata 50 per cento in massa di olio commestibile.
-
-47
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 Sezione 2: Salsa per insalata
 Art. 116
@@ -3516,7 +3780,13 @@ ingredienti.
 2 La salsa per insalata senza olio è una mescolanza secondo il capoverso 1, che però
 
 non contiene olio commestibile.
+52
+
+Ordinanza sulle derrate alimentari
+
 Art. 117
+
+817.02
 
 Esigenze minime e caratteristiche di composizione
 
@@ -3551,7 +3821,7 @@ d.
 
 l’impiego di sostanze ausiliarie per la lavorazione.
 
-Art. 11999
+Art. 119150
 
 Prodotti a base di carne
 
@@ -3559,19 +3829,7 @@ Per prodotti a base di carne s’intendono le derrate alimentari fabbricate impi
 più del 20 per cento in massa di carne, che sono state sottoposte a un trattamento
 diverso di quelli menzionati all’articolo 118 capoverso 2 e le cui caratteristiche sono
 determinate dal genere di carne.
-Art. 120100
-
-99
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-100 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-
-48
-
-Ordinanza sulle derrate alimentari
-
-817.02
+Art. 120151
 
 Sezione 2: Materie prime
 Art. 121
@@ -3579,10 +3837,23 @@ Art. 121
 Specie animali ammesse
 
 La carne può essere ottenuta esclusivamente da:
-a.101 animali addomesticati delle famiglie zoologiche dei Bovidae (bovidi, ovidi,
-capridi), Cervidae (cervidi), Camelidae (cammelli), Suidae (suini) ed
-Equidae (equini);
-b.102 volatili domestici (gallina, tacchino, faraona, oca, anitra, piccione, quaglia da
+a.152 animali addomesticati delle famiglie zoologiche dei Bovidae (bovidi, ovidi,
+capridi), Cervidae (cervidi), Camelidae (cammelli), Suidae (suini) ed Equidae (equini);
+
+150
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+151 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+152 Vedi anche le disp. fin. della modificazione del 19 dic. 1997 alla fine del presente testo.
+
+53
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+b.153 volatili domestici (gallina, tacchino, faraona, oca, anitra, piccione, quaglia da
 allevamento);
 c.
 
@@ -3622,7 +3893,7 @@ k.
 
 echinodermi.
 
-Art. 122103
+Art. 122154
 
 Parti del corpo di animali improprie al consumo
 
@@ -3630,11 +3901,6 @@ Parti del corpo di animali improprie al consumo
 
 mammiferi terrestri viventi allo stato selvatico o allevati in cattività non devono
 essere trasformate in derrate alimentari né consegnate al consumatore:
-
-101
-102
-103
-
 a.
 
 apparati urinari e genitali, eccettuati i reni, la vescica urinaria e i testicoli;
@@ -3655,17 +3921,6 @@ e.
 
 trippa con linfonodi e grasso, eccettuata quella di vitello;
 
-Vedi anche le disp. fin. della modificazione del 19 dic. 1997 alla fine del presente testo.
-Vedi anche le disp. fin. della modificazione del 19 dic. 1997 alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108). Vedi anche le disp. fin.
-di detta modificazione alla fine del presente testo.
-
-49
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 f.
 
 tessuto corneo e peli;
@@ -3674,69 +3929,83 @@ g.
 
 per i volatili domestici: l’intestino, gli organi genitali femminili e le piume.
 
-2 La carne ottenuta mediante il disossamento meccanico della colonna vertebrale di
+2 La carne ottenuta mediante il disossamento meccanico di animali delle specie
 
-animali appartenenti alla specie bovina, ovina o caprina (carne separata meccanicamente) non può essere utilizzata per la fabbricazione di derrate alimentari né consegnata come tale al consumatore.
-3 L’impiego di parti di carcassa secondo gli articoli 181 e 182 dell’ordinanza del
+bovina, ovina o caprina (carne separata meccanicamente) non può essere utilizzata
+per la fabbricazione di derrate alimentari né consegnata come tale al consumatore.155
+3 L’impiego di materiale a rischio specificato secondo gli articoli 179d capoverso 1
+e 180c capoverso 1 dell’ordinanza del 27 giugno 1995156 sulle epizoozie per
+fabbricare gelatina commestibile, sevo o prodotti a base di sevo o per produrre
+153
+154
 
-27 giugno 1995104 sulle epizoozie per fabbricare gelatina commestibile, sevo o
-prodotti a base di sevo o per produrre aminoacidi e peptidi è vietato.105
+Vedi anche le disp. fin. della modificazione del 19 dic. 1997 alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108). Vedi anche le disp. fin.
+di detta modificazione alla fine del presente testo.
+155 Nuovo testo giusta il n. II 1 dell’O del 23 giu. 2004 (RU 2004 3065).
+156 RS 916.401
+
+54
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+care gelatina commestibile, sevo o prodotti a base di sevo o per produrre aminoacidi
+e peptidi è vietato.157
 
 Sezione 3: Caratterizzazione delle carne e dei prodotti a base di carne
 Art. 123
 
 Denominazione specifica
 
-1 La
+1 La denominazione specifica per la carne ed i prodotti a base di carne deve com-
 
-denominazione specifica per la carne ed i prodotti a base di carne deve
-comprendere:
+prendere:
 a.
 
 un cenno alle specie animali dalle quali proviene la carne;
 
-b.106 una delle seguenti designazioni corrispondenti alle caratteristiche del prodotto:
+b.158 una delle seguenti designazioni corrispondenti alle caratteristiche del prodotto:
 1. «carne» oppure la denominazione dei pezzi di carne usuale nel ramo
 specifico,
 2. «prodotto a base di carne (oppure la denominazione dei pezzi di carne
 usuale nel ramo specifico) da consumare dopo cottura» per prodotti a
-base di carne che devono essere riscaldati prima del consumo (per
-prodotti di carne macinata crudi, salsicce crude, prodotti salmistrati da
+base di carne che devono essere riscaldati prima del consumo (per prodotti di carne macinata crudi, salsicce crude, prodotti salmistrati da
 cuocere ecc.),
-3. «prodotto a base di carne (oppure la denominazione dei pezzi di carne
-usuale nel ramo specifico) da consumare crudo» per prodotti a base di
-carne che possono essere consumati crudi (prodotti salmistrati crudi,
-insaccati crudi ecc.),
+3.159 «prodotto a base di carne (oppure la denominazione delle parti usuale
+nel ramo specifico) da consumare crudo» per prodotti a base di carne
+che possono essere consumati crudi (prodotti salmistrati crudi, insaccati
+crudi ecc.),
 4. «prodotto a base di carne (oppure la denominazione dei pezzi di carne
 usuale nel ramo specifico) cotto» per tutti i prodotti a base di carne cotti
-(per prodotti salmistrati cotti, salsicce scottate e insaccati scottati,
-salsicce cotte e insaccati cotti, pasticci, terrine, mousse ecc.),
-5. «(specie animale)» per carne di pesci, crostacei e molluschi,
-6. «prodotto di (specie animale) da consumare dopo cottura» per prodotti
-ittici, di crostacei o molluschi che devono essere riscaldati prima del
-consumo,
-104
-105
+(per prodotti salmistrati cotti, salsicce scottate e insaccati scottati, salsicce cotte e insaccati cotti, pasticci, terrine, mousse ecc.),
+5.160 «(specie animale)» oppure la denominazione delle parti usuale nel ramo
+specifico per carne di pesci, crostacei e molluschi,
+6.161 «prodotto di (specie animale, oppure la denominazione delle parti usuale nel ramo specifico) da consumare dopo cottura» per prodotti ittici, di
+crostacei o molluschi che devono essere riscaldati prima del consumo,
 
-RS 916.401
+157
+158
+
+Nuovo testo giusta il n. II 1 dell’O del 23 giu. 2004 (RU 2004 3065).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-106 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
+159 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+160 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+161 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
 
-50
-
-Ordinanza sulle derrate alimentari
-
-7.
-8.
+55
 
 817.02
 
-«prodotto di (specie animale) da consumare crudo» per prodotti ittici, di
-crostacei e molluschi che possono essere consumati crudi,
-«prodotto di (specie animale) cotto» per tutti i prodotti ittici, di crostacei e molluschi cotti.
+Ordinanza sulle derrate alimentari
 
+7.162 «prodotto di (specie animale, oppure la denominazione delle parti usuale nel ramo specifico) da consumare crudo» per prodotti ittici, di crostacei e molluschi che possono essere consumati crudi,
+8.163 «prodotto di (specie animale, oppure la denominazione delle parti usuale nel ramo specifico) cotto» per tutti i prodotti ittici, di crostacei e molluschi cotti.
 2 Se non è possibile assegnare il prodotto a nessuno dei gruppi di prodotti menzio-
 
 nati nel capoverso 1 lettera b, allora vanno indicati al loro posto la tecnologia di
@@ -3750,16 +4019,14 @@ di provenienza e commerciale abituale può essere impiegata come denominazione
 specifica soltanto per i seguenti prodotti a base di carne:
 sanguinaccio (sanguinaccio alla panna), carne secca dei Grigioni, cervelas, fleischkäse, salsiccia di vitello da arrostire, landjäger, salsiccia di fegato, salsiccia di Lione,
 mortadella, pancetta piana, prosciutto crudo, salame (Milano, Nostrano, Varzi),
-prosciutto (cotto contadino, cotto di coscia, cotto di spalla, cotto sottovuoto),
-schüblig, salsiccia di maiale da arrostire, carne secca del Ticino, carne secca del
-Vallese, salsicce di Vienna.107
+prosciutto (cotto contadino, cotto di coscia, cotto di spalla, cotto sottovuoto), schüblig, salsiccia di maiale da arrostire, carne secca del Ticino, carne secca del Vallese,
+salsicce di Vienna.164
 5 Non è richiesto l’accenno alla specie di animali per i prodotti a base di carne, che
 
 sono costituiti esclusivamente da carne animali delle specie bovina e suina e quando
 viene impiegata una designazione tradizionale secondo il capoverso 4 Se nella
 denominazione specifica si menziona una delle due specie, la parte di carne della
-specie animale menzionata deve eccedere il 50 per cento in massa della carne
-presente nella composizione del prodotto108.
+specie animale menzionata deve eccedere il 50 per cento in massa della carne presente nella composizione del prodotto165.
 Art. 124
 
 Ulteriore caratterizzazione
@@ -3767,54 +4034,56 @@ Ulteriore caratterizzazione
 1 Nell’elenco della composizione dei prodotti a base di carne gli ingredienti carnei
 
 devono essere indicati nel seguente modo:
+
+162
+163
+164
+165
+166
+167
+168
+
+56
+
 a.
 
-carne muscolare, cuore e lingua compresi: «carne di ...»109;
+carne muscolare, cuore e lingua compresi: «carne di ...»166;
 
 b.
 
-frattaglie (organi): «...110» (indicazione dell’organo);
+frattaglie (organi): «...167» (indicazione dell’organo);
 
 c.
 
-tessuto grasso: «grasso di ...»111 ;
+tessuto grasso: «grasso di ...»168;
 
-d.
-
-lardo, cotenna, sangue e plasma: possono essere dichiarati senza indicare le
-specie animali.
-
-1bis Il capoverso 1 è applicabile per analogia anche alle derrate alimentari prodotte
-con un massimo del 20 per cento in massa di carne.112
-
-107
-108
-109
-110
-111
-112
-
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 Nuovo testo del per. giusta n. I dell’O del 19 dic. 1997 (RU 1998 108).
 Specie animale.
 Specie animale.
 Specie animale.
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-51
-
-817.02
 
 Ordinanza sulle derrate alimentari
 
-2 Gli involucri degli insaccati devono essere dichiarati nell’elenco della composizio-
+d.
 
-ne nel seguente modo:
+817.02
+
+lardo, cotenna, sangue e plasma: possono essere dichiarati senza indicare le
+specie animali.
+
+1bis Il capoverso 1 è applicabile per analogia anche alle derrate alimentari prodotte
+con un massimo del 20 per cento in massa di carne.169
+2 Gli involucri degli insaccati devono essere dichiarati nell’elenco della composizione nel seguente modo:
+
 a.
 
-per gli involucri di insaccati di budello naturale od artificiale non atti al
-consumo: «involucro non atto al consumo»;
+per gli involucri di insaccati di budello naturale od artificiale non atti al consumo: «involucro non atto al consumo»;
 
 b.
 
@@ -3868,12 +4137,12 @@ crostacei, molluschi ed echinodermi, cotti;
 
 k.
 
-salsicce crude da arrostire.113
+salsicce crude da arrostire.170
 
 4 Le derrate alimentari menzionate nel capoverso 3 possono essere munite della data
 
 minima di conservabilità (art. 26 cpv. 1 lett. b) se sono surgelate o se sono state
-sottoposte a un procedimento che ne prolunga evidentemente la conservabilità.114
+sottoposte a un procedimento che ne prolunga evidentemente la conservabilità.171
 5 Sugli imballaggi della carne o dei prodotti a base di carne non destinati a essere
 
 consegnati ai consumatori deve figurare una datazione ai sensi degli articoli 25 e 26.
@@ -3885,53 +4154,53 @@ per la carne: la data di confezione;
 
 b.
 
-per i prodotti a base di carne: la data di fabbricazione.115
+per i prodotti a base di carne: la data di fabbricazione.172
 
-6 L’affumicatura, il condimento, la marinatura o l’impanatura di carne e prodotti a
+169
+170
 
-base di carne non sono considerati una lavorazione o trasformazione sufficienti
-secondo l’articolo 22a capoverso 3.116
-
-113
-
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-114 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-115 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-116 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Vedi anche le disp. trans. di detta modificazione alla fine del presente testo.
+171 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+172 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
-52
+57
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+6 L’affumicatura, il condimento, la marinatura o l’impanatura di carne e prodotti a
+
+base di carne non sono considerati una lavorazione o trasformazione sufficienti
+secondo l’articolo 22a capoverso 3.173
+
 Sezione 4: Lavorazione, trattamento e conservazione
 Art. 125
 
-...117
+...174
 
 1 Durante il trasporto, il deposito e la vendita della carne e dei prodotti a base di
 
 carne devono essere rispettate le seguenti temperature massime:
 Trasporto
 
-a.
-
-carne
-
 Conservazione
 
 Vendita
+
+a.
+
+carne
 
 7 °C
 
 2 °C
 
-Trasporto
+5 °C
 
-Conservazione
+b.
 
 carne macinata, prodotti crudi di carne
 macinata, sminuzzata
@@ -3963,31 +4232,25 @@ interi o in pezzi, a eccezione di quelli vivi
 
 2 °C
 
+–18 °C
+
+–18 °C
+
 e.
 
 prodotti surgelati
 
 –18 °C
 
-–18 °C
-
-–18 °C
-
 f.
 
-carne congelata in lavorazione quale
-prodotto intermedio
+carne congelata in lavorazione quale prodotto intermedio
 
 –12 °C
 
-b.
-
-5 °C
-Vendita
-
 2 Le temperature massime secondo il capoverso 1 non valgono per:
 
-117
+173
 
 a.
 
@@ -4015,17 +4278,19 @@ prodotti sterilizzati, insaccati crudi da maturazione interrotta, insaccati crud
 maturati e insaccati salmistrati crudi nonché altri prodotti con un valore a w
 inferiore a 0,93.
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Vedi anche le disp. trans. di detta modificazione alla fine del presente testo.
+174 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-53
-
-817.02
+58
 
 Ordinanza sulle derrate alimentari
 
+817.02
+
 Capitolo 9:
-Estratto di carne, brodi di carne, gelatina e gelatina commestibile118
+Estratto di carne, brodi di carne, gelatina e gelatina commestibile175
 Art. 126
 
 Definizioni
@@ -4037,17 +4302,14 @@ carne muscolare fresca, il più possibile priva di grasso, liberato da sostanze 
 liquide che danno minestre e che contengono carne o estratto di carne. Vi si possono
 aggiungere ingredienti come estratti di ossi, grassi animali o vegetali, condimenti,
 estratti di lievito, ortaggi, estratti di ortaggi, sorte di zuccheri, sale commestibile,
-amidi, spezie o erbe oppure loro estratti.119
+amidi, spezie o erbe oppure loro estratti.176
 3 La gelatina di carne è una massa gelatinosa fabbricata cuocendo a fondo tendini,
 
-cartilagini, ossi ecc. con aggiunta di ingredienti quali condimenti, spezie, sale
-commestibile o sorte di zuccheri. Può essere preparata anche a base di gelatina
-commestibile. Stemperata in acqua, riscaldata e versata in stampi, deve dare al
-raffreddamento una massa gelatinosa.120
+cartilagini, ossi ecc. con aggiunta di ingredienti quali condimenti, spezie, sale commestibile o sorte di zuccheri. Può essere preparata anche a base di gelatina commestibile. Stemperata in acqua, riscaldata e versata in stampi, deve dare al raffreddamento una massa gelatinosa.177
 4 La gelatina commestibile è una proteina ottenuta mediante idrolisi parziale dal
 
 collagene di pelle, tendini, bandelle, ossi ecc. di animali. Alla gelatina commestibile
-è applicabile per analogia l’articolo 122.121
+è applicabile per analogia l’articolo 122.178
 Art. 127
 
 Esigenze minime e caratteristiche di composizione
@@ -4057,49 +4319,50 @@ Esigenze minime e caratteristiche di composizione
 matori, non deve essere superiore a 40 per cento in massa ed il tenore di creatinina
 non deve essere inferiore ad 8,5 per cento in massa (calcolato sulla sostanza secca
 senza il sale commestibile aggiunto).
-2 Il
+2 Il brodo di carne deve contenere, per ogni litro di prodotto finale, preparato con-
 
-brodo di carne deve contenere, per ogni litro di prodotto finale, preparato
-conformemente al modo d’uso, almeno 35 mg di creatinina, e il consommé di carne
+formemente al modo d’uso, almeno 35 mg di creatinina, e il consommé di carne
 almeno 52,5 mg di creatinina, proveniente dalla carne o dall’estratto aggiunti. Il
 tenore di sale commestibile non deve essere superiore a 12,5 g per litro.
-
 3 Il brodo di volatili deve contenere tanta carne o estratto di carne oppure grasso di
 
 volatili, quanto basta per far risaltare l’odore ed il sapore dei volatili. Il contenuto di
 azoto totale del prodotto finale, preparato secondo la prescrizione, non deve essere
-inferiore a 100 mg per litro. Il contenuto di sale commestibile non deve essere superiore a 12,5 g per litro.
+inferiore a 100 mg per litro. Il contenuto di sale commestibile non deve essere
+superiore a 12,5 g per litro.
 4 Al brodo di pesce è applicabile per analogia il capoverso 3.
 
-118
+175
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-119 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+176 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-120 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+177 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-121 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+178 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
-54
-
-Ordinanza sulle derrate alimentari
+59
 
 817.02
 
+Ordinanza sulle derrate alimentari
+
 5 La gelatina commestibile deve avere un tenore di proteine di almeno l’84 per cento
 
-in massa.122
-Art. 128123
+in massa.179
+Art. 128180
 
 Caratterizzazione
 
 1 Gli estratti di carne e i brodi di carne che non provengono da carne di manzo,
 
 devono essere designati in modo corrispondente (p. es. «estratto di carne di maiale»).
-2 La gelatina commestibile proveniente da materie prime di maiale dev’essere di-
+2 La
 
-chiarata come «gelatina commestibile» oppure «gelatina». Per le gelatine commestibili che non provengono esclusivamente da materie prime di maiale si devono indicare gli animali corrispondenti (p. es. «gelatina commestibile di manzo»).
+gelatina commestibile proveniente da materie prime di maiale dev’essere
+dichiarata come «gelatina commestibile» oppure «gelatina». Per le gelatine commestibili che non provengono esclusivamente da materie prime di maiale si devono
+indicare gli animali corrispondenti (p. es. «gelatina commestibile di manzo»).
 
 Capitolo 10: Condimento, brodo, minestra, salsa
 Art. 129
@@ -4110,11 +4373,11 @@ Definizioni
 
 proteiche, che serve a migliorare od a rafforzare il sapore di cibi. Per ottenere certe
 tonalità di sapore, vi si possono aggiungere estratti di carne, di lievito, di spezie
-oppure estratti di ortaggi nonché sorte di zuccheri.124
+oppure estratti di ortaggi nonché sorte di zuccheri.181
 2 Il condimento in polvere è un prodotto solido e miscelabile a base di sale comme-
 
 stibile. Vi si possono aggiungere altri ingredienti quali lievito, ortaggi, funghi o
-spezie e, per migliorarne la scorrevolezza, amido o grasso.125
+spezie e, per migliorarne la scorrevolezza, amido o grasso.182
 3 Mescolanza di condimenti è un condimento in polvere con almeno 10 per cento in
 
 massa di spezie, erbette o loro mescolanze.
@@ -4122,18 +4385,20 @@ massa di spezie, erbette o loro mescolanze.
 
 enzimatica e in parte idrolisi acida soprattutto di fagioli di soia e di farina di soia
 sgrassata. Per influenzarne il gusto, può essere addizionata con sale commestibile o
-sorte di zuccheri.126
+sorte di zuccheri.183
 5 Brodo (minestra chiara) è una preparazione solida, semisolida o liquida di ingre-
 
 dienti come estratto di lievito, condimento, grasso, sorte di zuccheri, ortaggi, spezie,
-estratti di spezie oppure sale commestibile.127
+estratti di spezie oppure sale commestibile.184
 
-122
-123
-124
-125
-126
-127
+179
+180
+181
+182
+183
+184
+
+60
 
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
@@ -4147,15 +4412,13 @@ dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-55
+Ordinanza sulle derrate alimentari
 
 817.02
 
-Ordinanza sulle derrate alimentari
-
 6 Minestre e salse sono prodotti ottenuti a partire da ingredienti quali brodi, farine di
 
-cereali o di leguminose, fecole, uova o latte.128
+cereali o di leguminose, fecole, uova o latte.185
 Art. 130
 
 Esigenze minime e caratteristiche di composizione
@@ -4170,18 +4433,18 @@ essere al massimo del 50 per cento in massa della sostanza secca.
 cento in massa di azoto di aminoacidi e 25 per cento in massa di sostanza secca.
 3 Il brodo (minestra chiara) può contenere, per litro del prodotto finale preparato
 
-secondo le istruzioni, non meno di 120 mg di azoto di aminoacidi, 200 mg di azoto
-totale e non più di 12,5 g di sale commestibile.
-4 L’estratto di lievito, che viene consegnato come tale ai consumatori, non può
+secondo le istruzioni, non meno di 50 mg di azoto totale e non più di 12,5 g di sale
+commestibile.186
+4 L’estratto di lievito, che viene consegnato come tale ai consumatori, non può con-
 
-contenere più di 25 per cento in massa di acqua e non più di 15 per cento in massa di
+tenere più di 25 per cento in massa di acqua e non più di 15 per cento in massa di
 sale commestibile. Il tenore di azoto da aminoacidi dev’essere di almeno 3 per cento
 in massa.
 5 La salsa d’arrosto deve contenere per litro di prodotto finale preparato secondo le
 
 istruzioni almeno 140 mg di creatinina proveniente dalla carne o dall’estratto di
 carne aggiunti.
-Art. 131129
+Art. 131187
 
 Caratterizzazione
 
@@ -4208,20 +4471,21 @@ Art. 133
 Leguminose
 
 Le leguminose sono i semi maturi e secchi di determinate papilionacee, in particolare piselli, lenticchie, fagioli, arachidi e fagioli di soia, che sono adatti alla fabbricazione di prodotti di macinazione.
-
-128
-129
-
-56
+185
+186
+187
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+
+61
+
+817.02
 
 Ordinanza sulle derrate alimentari
 
 Art. 134
-
-817.02
 
 Prodotti di macinazione
 
@@ -4269,9 +4533,7 @@ germe: l’embrione contenente grasso e proteina, con o senza scutello (cotiledo
 
 i.
 
-crusca: è il prodotto di macinazione che comprende gli strati esterni del
-grano, contenenti le fibre alimentari, ed una gran parte dello strato aleurone
-sottostante;
+crusca: è il prodotto di macinazione che comprende gli strati esterni del grano, contenenti le fibre alimentari, ed una gran parte dello strato aleurone sottostante;
 
 k.
 
@@ -4282,14 +4544,16 @@ l.
 
 farina rigonfiante («Quellmehe», «farine de gonflement»): farina il cui amido è stato pregelatinizzato.
 
-Art. 135130
+Art. 135188
 
 Farina normale
 
 1 La farina normale (farina) è il prodotto di macinazione ottenuto dal frumento.
 2 Si distinguono le seguenti sorte:
 
-130
+188
+
+62
 
 a.
 
@@ -4306,16 +4570,14 @@ farina bigia: farina che contiene ancora una parte di tegumenti esterni;
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-57
-
-817.02
+Ordinanza sulle derrate alimentari
 
 d.
 
-Ordinanza sulle derrate alimentari
+817.02
 
-farina integrale: farina ottenuta dalla macinazione dell’intero chicco di
-grano, sbarazzato o meno degli strati superficiali dell’involucro; la resa totale dev’essere di almeno il 98 per cento dell’intero grano di cereale.
+farina integrale: farina ottenuta dalla macinazione dell’intero chicco di grano, sbarazzato o meno degli strati superficiali dell’involucro; la resa totale
+dev’essere di almeno il 98 per cento dell’intero grano di cereale.
 
 3 Per migliorare l’idoneità alla cottura al forno, alla farina possono essere incorpora-
 
@@ -4324,27 +4586,32 @@ acerola in polvere oppure altre derrate alimentari adeguate che abbiano un eleva
 tenore naturale di acido ascorbico.
 4 L’acerola in polvere secondo il capoverso 3 può contenere ingredienti che fungono
 
-da supporto quali amido di manioca, maltodestrine o amido di frumento fino al 70
-per cento in massa.
+da supporto quali amido di manioca, maltodestrine o amido di frumento fino al
+70 per cento in massa.
 Art. 136
 
 Farina speciale
 
 La farina speciale è una farina che si differenzia dalla farina normale o per la sua
 composizione oppure per la sua destinazione (p. es. farina di farro, farina di segale,
-farina di orzo, farina di cinque cereali, farina con aggiunta di germi di frumento, farina per torte, farine per biscotti).
+farina di orzo, farina di cinque cereali, farina con aggiunta di germi di frumento,
+farina per torte, farine per biscotti).
 Art. 137
 
 Fecola, amido
 
 Fecola o amido (amido di frumento, di riso, di patate, sago o tapioca ecc.) è il polisaccaride di riserva, che viene ottenuto da vegetali.
+Art. 137a189
+
+Maltodestrina
+
+La maltodestrina è un carboidrato idrosolubile ottenuto mediante parziale demolizione dell’amido e che ha la proprietà di essere destrosio-equivalente di 3–20 per
+cento in massa.
 Art. 138
 
 Pane grattugiato
 
-Il pane grattugiato è il prodotto di macinazione ottenuto da pane essiccato o da
-prodotto di panetteria espressamente preparato a tale scopo, mediante tostatura,
-triturazione e setacciatura oppure con il procedimento di estrusione.
+Il pane grattugiato è il prodotto di macinazione ottenuto da pane essiccato o da prodotto di panetteria espressamente preparato a tale scopo, mediante tostatura, triturazione e setacciatura oppure con il procedimento di estrusione.
 Art. 139
 
 Malto, farina di malto, estratto di malto
@@ -4355,23 +4622,25 @@ nati e seccati.
 2 L’estratto di malto può essere ottenuto anche da una mescolanza di malto e orzo
 
 con aggiunta di enzimi naturalmente presenti nel malto. La parte di malto dev’essere
-almeno del 25 per cento in massa.131
+almeno del 25 per cento in massa.190
+
+189
+190
+
+Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+63
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 Sezione 2: Esigenze minime e caratteristiche di composizione
 Art. 140
 1 Il tenore di acqua dei prodotti di macinazione non deve essere superiore a 16 per
 
 cento in massa. È riservato il capoverso 3.
-131
-
-58
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 2 Le farine normali devono presentare i seguenti tenori di sostanze minerali (tenore
 
 di ceneri) (riferiti alla sostanza secca):
@@ -4436,17 +4705,17 @@ Art. 142
 devono essere caratterizzati in modo corrispondente.
 2 Aggiunte secondo l’articolo 135 capoverso 3, comprese le sostanze fonti naturali di
 
-acido ascorbico, devono figurare nell’elenco degli ingredienti.132
+acido ascorbico, devono figurare nell’elenco degli ingredienti.191
 
-132
+191
+
+64
 
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
-59
+Ordinanza sulle derrate alimentari
 
 817.02
-
-Ordinanza sulle derrate alimentari
 
 Capitolo 12: Pane, articoli di panetteria e di biscotteria
 Sezione 1: Pane
@@ -4469,7 +4738,7 @@ b.
 la pasta cotta al forno, da farina speciale (art. 136) con o senza ingredienti
 come latte, grasso o frutti.
 
-Art. 144133
+Art. 144192
 
 Caratteristiche di composizione
 
@@ -4486,13 +4755,10 @@ no essere designati solo pani normali (art. 143 cpv. 1).
 
 segale, pane di farro, pane Graham, pane di cinque cereali, pane al latte, treccia al
 burro, pane per toast oppure pane ai frutti). Per tali pani valgono le seguenti esigenze:
-a.134 se il pane speciale viene denominato secondo una specie di cereale, la parte
+a.193 se il pane speciale viene denominato secondo una specie di cereale, la parte
 di farina di tale specie dev’essere superiore al 50 per cento in massa nel caso
 di farina di frumento, farro e segale e al 25 per cento in massa nel caso di
 mais, riso, orzo, avena, sorgo, miglio e triticale.
-
-133
-
 b.
 
 se il pane speciale viene designato come «pane al latte», allora per la sua
@@ -4508,22 +4774,23 @@ sua fabbricazione dev’essere stato impiegato almeno tanto latte quanta acqua
 d.
 
 nella denominazione specifica si può accennare ad un contenuto di burro
-(p. es. treccia al burro), se il prodotto presenta un contenuto di grasso di burro nella sostanza secca di almeno 70 g per chilogrammo. L’aggiunta di
+(p. es. treccia al burro), se il prodotto presenta un contenuto di grasso di burro nella sostanza secca di almeno 70 g per chilogrammo. L’aggiunta di gras-
+
+192
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-134 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+193 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-60
-
-Ordinanza sulle derrate alimentari
+65
 
 817.02
 
-grassi o oli commestibili, nonché di margarina o minarina, è in questo caso
-vietata135.
-Art. 145a136
+Ordinanza sulle derrate alimentari
+
+si o oli commestibili, nonché di margarina o minarina, è in questo caso vietata194.
+Art. 145a195
 
 Ulteriore caratterizzazione
 
@@ -4538,7 +4805,7 @@ Definizioni
 1 I prodotti di panetteria sono derrate alimentari fabbricate mediante cottura o siste-
 
 mi simili (p. es. estrusione), con o senza ripieni, rivestimenti, guarnizioni ecc., con
-prodotti di macinazione, sorte di zuccheri, grassi, uova o componenti delle uova.137
+prodotti di macinazione, sorte di zuccheri, grassi, uova o componenti delle uova.196
 Quali ulteriori ingredienti possono venir impiegati latte e prodotti di latte, cacao,
 cioccolato, copertura, masse per glassare, miele, spezie, noci, preparazioni di frutti
 ecc.
@@ -4560,41 +4827,39 @@ a.
 per il latte: 1 kg di prodotto deve contenere almeno 100 g di latte oppure la
 quantità corrispondente di polvere di latte intero;
 
-b.138 burro: 1 kg della parte biscotto deve contenere almeno 100 g di burro.
+b.197 burro: 1 kg della parte biscotto deve contenere almeno 100 g di burro.
 L’aggiunta di grassi o oli commestibili, nonché di margarina o minarina, non
 è permessa, salvo nel tradizionale petit-beurre. Il petit-beurre deve avere un
 tenore di burro pari ad almeno 25 g per kg di prodotto finito, e il grasso di
-burro deve rappresentare almeno il 20 per cento in massa della materia
-grassa totale;
+burro deve rappresentare almeno il 20 per cento in massa della materia grassa totale;
 c.
+
+194
+195
+196
 
 per le uova: 1 kg di prodotto deve contenere almeno 100 g di contenuto di
 uova oppure la quantità corrispondente di uovo intero in polvere;
-
-135
-136
-137
 
 Per. introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-138 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+197 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
 
-61
-
-817.02
+66
 
 Ordinanza sulle derrate alimentari
 
-d.139 per il miele: la parte di prodotto di panetteria deve contenere almeno la
-stessa quantità di miele e di sorte di zucchero;
+817.02
+
+d.198 per il miele: la parte di prodotto di panetteria deve contenere almeno la stessa quantità di miele e di sorte di zucchero;
 e.
 
 per il grano integrale: la parte di farina deve contenere almeno 70 per cento
 in massa di prodotto di macinazione di grano integrale.
 
-Art. 147a140
+Art. 147a199
 
 Ulteriore caratterizzazione
 
@@ -4634,17 +4899,17 @@ non deve superare 75 per cento in massa.
 secco instant di almeno 93 per cento in massa.
 3 Il tenore di acqua del lievito liquido non deve superare 80 per cento in massa.
 
-139
+198
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-140 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+199 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
-62
-
-Ordinanza sulle derrate alimentari
+67
 
 817.02
+
+Ordinanza sulle derrate alimentari
 
 Capitolo 14: Budini e creme
 Art. 150
@@ -4654,7 +4919,7 @@ Budini e creme
 1 I budini e le creme sono preparazioni semisolide o dense da prodotti di macinazio-
 
 ne o amido di cereali, leguminose, patate e altri tuberi con latte, grasso, uova, sorte
-di zuccheri, acqua o altri ingredienti.141
+di zuccheri, acqua o altri ingredienti.200
 2 Essi possono contenere ingredienti che conferiscono sapore, come succo di frutto,
 
 cacao, farina di mandorle, noci macinate, frutta secca o costituenti di frutti oppure
@@ -4667,7 +4932,7 @@ Le polveri per budini o creme devono dare, se preparate secondo le istruzioni d�
 derrate alimentari secondo l’articolo 150.
 
 Capitolo 15: Paste alimentari
-Art. 152142
+Art. 152201
 
 Definizioni
 
@@ -4686,40 +4951,32 @@ Art. 153
 
 Esigenze minime e caratteristiche di composizione
 
-1 Il tenore di acqua di paste alimentari secche di ogni specie non deve superare 13
+1 Il tenore di acqua di paste alimentari secche di ogni specie non deve superare
 
-per cento in massa.
-2 L’acidità
+13 per cento in massa.
+2 L’acidità titolabile delle paste alimentari secche, fatta eccezione per le paste ali-
 
-titolabile delle paste alimentari secche, fatta eccezione per le paste
-alimentari all’uovo, non deve superare 10 ml di NaOH (1 mol/l) per 100 g.
+mentari all’uovo, non deve superare 10 ml di NaOH (1 mol/l) per 100 g.
+3 e 4 ...202
+5 L’aggiunta di proteine di uova e di glutine, di grasso commestibile e di olio com-
 
-3 Le paste alimentari all’uovo (tagliatelle all’uovo ecc.) sono paste alimentari con
+mestibile nonché di sale commestibile è permessa.
 
-almeno 135 g di contenuto di uova in guscio o congelate oppure 36 g di polvere di
-uovo intero per kg di prodotti di macinazione. Se vengono impiegate conserve di
-uova, il rapporto tra albume e tuorlo deve corrispondere a quello dell’uovo intero.
-L’aggiunta di sale commestibile è permessa.
-141
+200
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-142 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+201 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
+202 Abrogati dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
 
-63
-
-817.02
+68
 
 Ordinanza sulle derrate alimentari
 
-4 Le paste alimentari al latte devono contenere almeno 20 g di sostanza secca del
-
-latte per kg di prodotto di macinazione.
-5 L’aggiunta di proteine di uova e di glutine, di grasso commestibile e di olio
-
-commestibile nonché di sale commestibile è permessa.
 Art. 154
+
+817.02
 
 Denominazione specifica
 
@@ -4729,9 +4986,19 @@ con prodotti di macinazione del frumento.
 2 Se le paste alimentari vengono fabbricate con altri prodotti di macinazione (p. es.
 
 farina di segale, orzo, avena, farro o soia), ciò dev’essere indicato nella denominazione specifica.
-3 L’aggiunta di uova, latte, ortaggi o di altri ingredienti deve venir indicata nella de-
+3 L’aggiunta di ortaggi o di altri ingredienti deve venir indicata nella denominazione
 
-nominazione specifica. Sono eccettuati gli ingredienti secondo l’articolo 153 capoverso 5.
+specifica. Sono eccettuati gli ingredienti secondo l’articolo 153 capoverso 5 nonché
+le uova e il latte.203
+3bis Nella denominazione specifica si può accennare alle uova («paste alimentari
+all’uovo», «tagliatelle all’uovo») quando il prodotto contiene almeno 135 g di uova
+in guscio o congelate oppure 36 g di polvere di uovo intero per kg di prodotti di
+macinazione. Se vengono impiegate conserve di uova, il rapporto tra albume e tuorlo
+deve corrispondere a quello dell’uovo intero.204
+3ter Nella denominazione specifica si può accennare al latte («paste alimentari al
+
+latte»), quando il prodotto contiene almeno 20 g di sostanza secca del latte per kg di
+prodotto di macinazione.205
 4 Se le paste all’uovo contengono uova che non provengono dalla gallina, la specie
 
 delle uova aggiunte dev’essere indicata nella denominazione specifica.
@@ -4748,10 +5015,13 @@ guscio calcareo intatto, della gallina domestica (Gallus domesticus) o di altre 
 di uccelli.
 2 L’uovo è costituito da:
 
+203
+204
+205
+
 a.
 
-tuorlo (giallo): la parte più interna, trasparente, giallastra ed omogenea
-dell’uovo;
+tuorlo (giallo): la parte più interna, trasparente, giallastra ed omogenea dell’uovo;
 
 b.
 
@@ -4762,6 +5032,16 @@ c.
 
 pellicola del guscio: la membrana situata tra l’albume ed il guscio calcareo.
 
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+
+69
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Art. 156
 
 Ovoprodotti
@@ -4769,19 +5049,12 @@ Ovoprodotti
 Gli ovoprodotti sono i prodotti ottenuti da uova di gallina, di anitra, di tacchina, di
 faraona o di quaglia oppure da loro componenti. Essi possono essere liquidi, concentrati, essiccati, cristallizzati, pastorizzati, congelati, surgelati o coagulati.
 
-64
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 Sezione 2: Uova di gallina
 Art. 157
 
 Esigenze minime
 
-Le uova destinate alla consegna ai consumatori devono soddisfare le seguenti
-esigenze:
+Le uova destinate alla consegna ai consumatori devono soddisfare le seguenti esigenze:
 a.
 
 altezza della camera d’aria: al massimo 9 mm;
@@ -4817,8 +5090,7 @@ Uova con difetti
 
 1 Le uova con gusci danneggiati, ma ancora interi e con la pellicola intatta («uova
 
-fissurate»), nonché le uova che non soddisfano le esigenze dell’articolo 157,
-possono essere usate unicamente per la fabbricazione di ovoprodotti.
+fissurate»), nonché le uova che non soddisfano le esigenze dell’articolo 157, possono essere usate unicamente per la fabbricazione di ovoprodotti.
 2 Non possono essere usate come derrate alimentari:
 
 a.
@@ -4832,8 +5104,8 @@ le uova provenienti dall’incubatrice, non fecondate oppure appena incubate e
 con embrione morto.
 
 3 Al controllo di una partita di uova, destinate alla consegna ai consumatori, può
-
 essere presente il 7 per cento di uova con difetti di qualità, di cui al massimo:
+
 a.
 
 4 per cento di uova ammaccate o uova fissurate, con difetto che deve essere
@@ -4846,7 +5118,14 @@ b.
 4 Se la partita controllata secondo il capoverso 3 comprende meno di 180 uova, le
 
 tolleranze per difetti di qualità vanno raddoppiate.
+
+70
+
+Ordinanza sulle derrate alimentari
+
 Art. 159
+
+817.02
 
 Conservazione
 
@@ -4858,27 +5137,19 @@ acqua di condensazione), a meno di 20 °C.
 
 previa refrigerazione a 5 °C o meno. Esse devono essere completamente asciutte e
 vanno depositate con buona ventilazione. La refrigerazione non deve essere interrotta.
-65
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 3 Se le uova vengono raffreddate a 5 °C prima del 21° giorno, il raffreddamento non
 
 deve più venir interrotto fino alla consegna ai consumatori.
-4 I capoversi 1–3 non valgono per le uova sode con guscio intatto, se sono state
+4 I capoversi 1–3 non valgono per le uova sode con guscio intatto, se sono state sot-
 
-sottoposte ad un trattamento della superficie che impedisce la penetrazione di
-microorganismi.
+toposte ad un trattamento della superficie che impedisce la penetrazione di microorganismi.
 Art. 160
 
 Caratterizzazione
 
-1 Sugli
+1 Sugli imballaggi di vendita al dettaglio, le indicazioni richieste dall’articolo 22
 
-imballaggi di vendita al dettaglio, le indicazioni richieste dall’articolo
-22 devono venir completate da:
+devono venir completate da:
 a.
 
 allusione come «non refrigerato da vendere entro il ... (20 giorni dopo la data
@@ -4914,14 +5185,17 @@ dati a 5 °C o meno e mantenuti a questa temperatura fino all’ulteriore utiliz
 3 La polvere d’uova non dev’essere raffreddata.
 4 È vietato mescolare uova di diverse specie animali.
 
+71
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Art. 162
 
 Caratterizzazione
 
 Le indicazioni secondo l’articolo 22 devono venir completate da:
-
-66
-
 a.
 
 allusione come «conservare sotto refrigerazione» oppure indicazione della
@@ -4931,10 +5205,6 @@ b.
 
 se gli ovoprodotti vengono mescolati ad altre derrate alimentari: indicazione
 del contenuto di uova in per cento in massa, riferito al prodotto finale.
-
-Ordinanza sulle derrate alimentari
-
-817.02
 
 Sezione 4: Prescrizioni speciali
 Art. 163
@@ -4999,8 +5269,15 @@ l.
 
 Guscio di noce (Juglans regia);
 
-m.143 silicato di potassio e alluminio (E555).
+m.206
+
+silicato di potassio e alluminio (E555).
+
 2 Per stampigliare le uova possono venir usati:
+
+206
+
+72
 
 a.
 
@@ -5009,6 +5286,12 @@ i coloranti menzionati nel capoverso 1 lettere a, d ed e;
 b.
 
 il Violetto di metile B (n. CI 42535).
+
+Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
+817.02
 
 Capitolo 17: Alimenti speciali
 Sezione 1: Disposizioni generali
@@ -5019,16 +5302,6 @@ Definizione
 1 Gli alimenti speciali sono derrate alimentari, destinate ad un’alimentazione specia-
 
 le e che in base alla loro composizione oppure allo speciale procedimento di fabbricazione:
-143
-
-Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-67
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 a.
 
 corrispondono alle particolari esigenze nutrizionali di persone, le quali, per
@@ -5072,28 +5345,20 @@ h.
 
 gli alimenti adatti per diabetici (art. 177);
 
-i.144 gli alimenti arricchiti di proteine (art. 179);
-j.145 gli alimenti ricchi di fibre alimentari (art. 180);
-k.146 gli alimenti destinati al controllo del peso (art. 181);
-l.147 gli alimenti per lattanti e alimenti di proseguimento (art. 182);
-m.148 gli alimenti per lo svezzamento a base di cereali e altre pappe di complemento per lattanti e bambini in tenera età (art. 183);
-n.149 gli alimenti per persone con un elevato fabbisogno nutritivo ed energetico
+i.207 gli alimenti arricchiti di proteine (art. 179);
+j.208 gli alimenti ricchi di fibre alimentari (art. 180);
+k.209 gli alimenti destinati al controllo del peso (art. 181);
+l.210 gli alimenti per lattanti e alimenti di proseguimento (art. 182);
+m.211 gli alimenti per lo svezzamento a base di cereali e altre pappe di complemento per lattanti e bambini in tenera età (art. 183);
+n.212 gli alimenti per persone con un elevato fabbisogno nutritivo ed energetico
 (art. 184);
-o.150 gli alimenti contenenti estratto di malto (art. 184a);
-p.151 gli integratori alimentari (art. 184b);
-q.152 le bevande speciali contenenti caffeina (art. 184c).
 
-144
-145
-146
-147
-148
-149
-150
-151
-152
-
-68
+207
+208
+209
+210
+211
+212
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
@@ -5106,25 +5371,24 @@ Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 200
 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+73
+
+817.02
 
 Ordinanza sulle derrate alimentari
 
+o.213 gli alimenti contenenti estratto di malto (art. 184a);
+p.214 gli integratori alimentari (art. 184b);
+q.215 le bevande speciali contenenti caffeina (art. 184c).
 Art. 166
-
-817.02
 
 Esigenze generali
 
 1 Gli alimenti speciali devono distinguersi nettamente dalle normali derrate alimen-
 
-tari (prodotti normali) per la loro composizione oppure per il procedimento di
-fabbricazione. Essi possono contenere alcool soltanto se quest’ultimo è un prodotto
-della loro fermentazione e se la quantità assorbita nell’uso conforme alla destinazione dell’alimento in questione non supera 1 grammo per razione giornaliera.153
+tari (prodotti normali) per la loro composizione oppure per il procedimento di fabbricazione. Essi possono contenere alcool soltanto se quest’ultimo è un prodotto
+della loro fermentazione e se la quantità assorbita nell’uso conforme alla destinazione dell’alimento in questione non supera 1 grammo per razione giornaliera.216
 2 Le esigenze valevoli per i prodotti normali corrispondenti valgono per analogia per
 
 gli alimenti speciali, a meno che la loro destinazione particolare esiga delle deroghe.
@@ -5137,7 +5401,7 @@ Menzioni pubblicitarie
 
 Sono ammesse le allusioni generali alla destinazione particolare ed alla speciale
 azione fisiologico-nutrizionale di un alimento speciale, come per esempio «per l’alimentazione speciale in caso di diabete mellito nell’ambito di un piano dietetico».
-Art. 168154
+Art. 168217
 Art. 169
 
 Caratterizzazione
@@ -5156,43 +5420,47 @@ la dichiarazione del valore nutritivo secondo l’articolo 36;
 
 c.
 
-...155
+...218
 
-2 Oltre alle indicazioni secondo il capoverso 1, può figurare l’allusione «10 g di
-
-carboidrati (compresi i succedanei dello zucchero) sono contenuti in X g oppure in
-ml».
+2 Oltre alle indicazioni secondo il capoverso 1, può figurare l’allusione «10 g di carboidrati (compresi i succedanei dello zucchero) sono contenuti in X g oppure in ml».
 3 Gli alimenti speciali possono essere caratterizzati con la menzione «dietetico». È
 
 fatta eccezione per gli alimenti per lattanti e gli alimenti di proseguimento nonché
-per gli alimenti per lo svezzamento a base di cereali e altre pappe di complemento.156
-4 Gli
+213
+214
+215
+216
+217
+218
 
-alimenti speciali che contengono edulcoranti o succedanei dello zucchero
-devono recare, accanto alla denominazione specifica, una menzione corrispondente
-(p. es. «con edulcorante(i)». Sui prodotti nei quali, oltre a edulcoranti, sono state
+74
 
-153
-
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-154 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-155 Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-156 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-69
-
-817.02
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
 
 Ordinanza sulle derrate alimentari
 
-aggiunte anche sorte di zuccheri, deve figurare una menzione come «con zucchero
-ed edulcorante(i)».157
-5 e 6 ...158
+817.02
+
+per gli alimenti per lo svezzamento a base di cereali e altre pappe di complemento.219
+4 Gli
+
+alimenti speciali che contengono edulcoranti devono recare, accanto alla
+denominazione specifica, la menzione «con edulcorante (i)».220 Sui prodotti nei
+quali, oltre a edulcoranti, sono state aggiunte anche sorte di zuccheri, deve figurare
+una menzione come «con zucchero ed edulcorante(i)».221
+
+5 e 6 ...222
 7 I prodotti contenenti dell’aspartame devono recare la menzione: «contiene una
 
-fonte di fenilanilina».159
+fonte di fenilanilina».223
 
 Sezione 2: Disposizioni speciali
 Art. 170
@@ -5223,34 +5491,40 @@ come rigorosamente poveri di sodio, quando il loro tenore di sodio non è superi
 0,12 g per 100 g.
 3 Per surrogato di sale commestibile o sale dietetico s’intendono mescolanze di sol-
 
-fato di potassio, di sali di potassio, magnesio, ammonio, calcio e colina di acidi organici e inorganici, come gli acidi glutammico, adipico, carbonico, piruvico, lattico,
-citrico, malico, tartarico, acetico, cloridrico od ortofosforico.160 Il tenore di sodio
-non deve superare 0,12 g per 100 g.
-4 Il tenore di sodio e quello di potassio dell’alimento pronto al consumo devono
+fato di potassio, di sali di potassio, magnesio, ammonio, calcio e colina di acidi
+organici e inorganici, come gli acidi glutammico, adipico, carbonico, piruvico,
 
-essere indicati in g per 100 g oppure 100 ml.
+219
+220
+221
+222
+223
 
-157
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-158 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-159 Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-160 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
 
-70
-
-Ordinanza sulle derrate alimentari
-
-Art. 172
+75
 
 817.02
 
+Ordinanza sulle derrate alimentari
+
+lattico, citrico, malico, tartarico, acetico, cloridrico od ortofosforico.224 Il tenore di
+sodio non deve superare 0,12 g per 100 g.
+4 Il tenore di sodio e quello di potassio dell’alimento pronto al consumo devono
+
+essere indicati in g per 100 g oppure 100 ml.
+Art. 172
+
 Alimenti poveri di proteine
 
-Un alimento è considerato come povero di proteine quando il tenore di proteine
-dell’alimento pronto al consumo è ridotto di almeno la metà rispetto all’alimento
-normale corrispondente e non supera 1 g per 100 g di sostanza secca.
+Un alimento è considerato come povero di proteine quando il tenore di proteine dell’alimento pronto al consumo è ridotto di almeno la metà rispetto all’alimento normale corrispondente e non supera 1 g per 100 g di sostanza secca.
 Art. 173
 
 Alimenti privi di glutine
@@ -5266,7 +5540,7 @@ Alimenti di valore energetico ridotto e debole
 1 Un alimento è considerato come di valore energetico ridotto (ridotto in calorie),
 
 quando il valore energetico nell’alimento pronto al consumo è ridotto di almeno il
-30 per cento rispetto all’alimento normale corrispondente.161 Questa riduzione non
+30 per cento rispetto all’alimento normale corrispondente.225 Questa riduzione non
 deve essere ottenuta mediante la riduzione del tenore di proteine.
 2 Un alimento è considerato come povero di valore energetico (povero di calorie),
 
@@ -5286,23 +5560,23 @@ Alimenti privi di zucchero
 
 1 Un alimento è considerato come privo di zucchero, quando le sorte di zucchero,
 
-rispetto all’alimento normale corrispondente, sono state tralasciate o sostituite completamente con edulcoranti e quando il tenore di sorte di zucchero, contenute naturalmente, non è superiore a 1 g per 100 g di sostanza secca.162
-2 Le designazioni «preserva i denti», «amico dei denti», figuranti sugli imballaggi o
+rispetto all’alimento normale corrispondente, sono state tralasciate o sostituite com224
+225
 
-le etichette o nella pubblicità, devono essere dimostrate da una perizia medico-dentaria.
-161
+76
 
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-162 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-71
-
-817.02
 
 Ordinanza sulle derrate alimentari
 
+817.02
+
+pletamente con edulcoranti e quando il tenore di sorte di zucchero, contenute naturalmente, non è superiore a 1 g per 100 g di sostanza secca.226
+2 Le designazioni «preserva i denti», «amico dei denti», figuranti sugli imballaggi o
+
+le etichette o nella pubblicità, devono essere dimostrate da una perizia medico-dentaria.
 Art. 177
 
 Alimenti adatti per diabetici
@@ -5315,15 +5589,14 @@ il tenore di grasso non deve esser superiore a quello del corrispondente aliment
 b.
 
 non devono contenere i seguenti ingredienti:
-1. glucosio, sciroppo di glucosio, zucchero intervertito, e disaccaridi; il
-lattosio può essere aggiunto unicamente nella misura in cui esso è usato
+1.227 glucosio, sciroppo di glucosio, zucchero invertito e disaccaridi; il lattosio può essere aggiunto unicamente nella misura in cui esso è usato
 come supporto di edulcoranti e la mescolanza possiede un potere edulcorante di almeno venti volte quello dello zucchero,
 2. maltodestrine, tranne quando sono usate come supporto e nella misura
-in cui la proporzione nell’alimento pronto al consumo è al massimo di 2
-per cento in massa;
+in cui la proporzione nell’alimento pronto al consumo è al massimo di
+2 per cento in massa;
 
-c.163 al posto delle sostanze secondo la lettera b possono essere aggiunti unicamente fruttosio, edulcoranti e polidestrosio.
-Art. 178164
+c.228 al posto delle sostanze secondo la lettera b possono essere aggiunti unicamente fruttosio, edulcoranti e polidestrosio.
+Art. 178229
 Art. 179
 
 Alimenti arricchiti di proteine
@@ -5342,10 +5615,27 @@ Alimenti ricchi di fibre alimentari
 alimentari naturali od aggiunte (sostanze di zavorra) è di almeno il 10 per cento in
 massa nell’alimento pronto al consumo e nella razione giornaliera sono contenuti
 almeno 10 g di tali fibre alimentari.
-2 Per le bevande ricche di fibre alimentari è sufficiente un tenore di 10 g nella ra-
 
-zione giornaliera.
-Art. 181165
+226
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+227 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+228 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+229 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+
+77
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+2 Per le bevande ricche di fibre alimentari è sufficiente un tenore di 10 g nella
+
+razione giornaliera.
+Art. 181230
 
 Derrate alimentari per un’alimentazione mirante al controllo
 del peso
@@ -5353,17 +5643,6 @@ del peso
 1 Le derrate alimentari per un’alimentazione mirante al controllo del peso sono ali-
 
 menti di composizione particolare che, se utilizzati secondo le istruzioni del fabbricante, sostituiscono completamente o parzialmente il fabbisogno alimentare quotidiano. Tali alimenti si suddividono in due categorie:
-163
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-164 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-165 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-
-72
-
-Ordinanza sulle derrate alimentari
-
 a.
 
 prodotti sostitutivi dell’intera razione giornaliera;
@@ -5371,8 +5650,6 @@ prodotti sostitutivi dell’intera razione giornaliera;
 b.
 
 prodotti sostitutivi di uno o più pasti.
-
-817.02
 
 2 La loro composizione deve corrispondere ai criteri specificati nell’allegato 7.
 3 Tutti gli elementi costitutivi di un prodotto destinato a sostituire l’intera razione
@@ -5387,19 +5664,25 @@ per un’alimentazione mirante al controllo del peso»;
 
 b.
 
-per i prodotti sostitutivi di uno o più pasti: «pasto per un’alimentazione mirante al controllo del peso».
+per i prodotti sostitutivi di uno o più pasti: «pasto per un’alimentazione
+mirante al controllo del peso».
 
-5 In deroga all’articolo 8 dell’ordinanza del 26 giugno 1995166 sui valori nutritivi, il
+5 In deroga all’articolo 8 dell’ordinanza del 26 giugno 1995231 sui valori nutritivi, il
 valore energetico, il tenore di proteine, carboidrati e lipidi e il tenore di ogni sale
 minerale e vitamina elencati nell’allegato 7 vanno indicati in quantità specifica del
 prodotto pronto all’uso proposto per il consumo. Nel caso di prodotti sostitutivi di
 uno o più pasti, oltre all’indicazione del tenore, l’indicazione relativa alle vitamine e
-ai sali minerali deve pure essere espressa in percentuale della dose giornaliera
-raccomandata secondo l’allegato 1 dell’ordinanza sui valori nutritivi.
+ai sali minerali deve pure essere espressa in percentuale della dose giornaliera raccomandata secondo l’allegato 1 dell’ordinanza sui valori nutritivi.
 6 Oltre
 
 alle indicazioni specificate nell’articolo 169 capoverso 1 lettere a e b,
 l’etichettatura dei prodotti in questione deve recare le indicazioni seguenti:
+
+230
+231
+
+78
+
 a.
 
 se necessario, il modo d’uso corretto e una menzione sull’importanza della
@@ -5423,7 +5706,14 @@ prodotto fornisce quantità sufficienti di tutte le sostanze nutritive essenzial
 per una giornata e una menzione riguardante il fatto che il prodotto non può
 essere consumato per oltre tre settimane senza consultazione medica;
 
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+RS 817.021.55
+
+Ordinanza sulle derrate alimentari
+
 e.
+
+817.02
 
 per i prodotti sostitutivi di uno o più pasti, l’indicazione relativa al fatto che
 avranno l’effetto desiderato solo nell’ambito di una dieta ipocalorica e che,
@@ -5433,17 +5723,6 @@ in tale ambito, vanno completati con altri alimenti.
 
 risultare dal consumo di queste derrate o relativo alla riduzione dell’appetito o
 all’accentuazione della sensazione di sazietà che potrebbero manifestarsi.
-
-166
-
-RS 817.021.55
-
-73
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 Art. 182
 
 Alimenti per lattanti e alimenti di proseguimento
@@ -5451,7 +5730,8 @@ Alimenti per lattanti e alimenti di proseguimento
 1 Alimenti per lattanti sono derrate alimentari, destinate all’alimentazione speciale di
 
 lattanti sani (bambini di meno di 12 mesi) durante i primi quattro a sei mesi di vita e
-che sono in grado di soddisfare già di per sé stesse il fabbisogno nutritivo di tale categoria di persone.
+che sono in grado di soddisfare già di per sé stesse il fabbisogno nutritivo di tale
+categoria di persone.
 2 Alimenti di proseguimento sono derrate alimentari, destinate alla particolare ali-
 
 mentazione di lattanti sani di oltre quattro mesi di vita, costituenti il principale elemento liquido dell’alimentazione progressivamente diversificata di tale categoria di
@@ -5462,6 +5742,10 @@ a.
 
 la composizione deve soddisfare i criteri di cui all’allegato 2 di questa ordinanza;
 
+abis.232essa è fabbricata con le fonti proteiche menzionate nell’allegato 2 e, se del
+caso, con altri ingredienti, la cui idoneità alla particolare alimentazione dei
+lattanti sin dalla nascita deve essere confermata da dati scientifici universalmente accettati. Devono essere osservati i divieti e le limitazioni stabiliti
+nell’allegato 2;
 b.
 
 devono essere pronte al consumo con l’aggiunta di acqua potabile;
@@ -5472,14 +5756,27 @@ per la fabbricazione possono esservi aggiunte unicamente le sostanze nutritive d
 
 4 Per gli alimenti di proseguimento valgono le seguenti esigenze:
 
-a.
+a.233 la composizione deve soddisfare i criteri di cui all’allegato 4 di questa ordinanza;
+abis.234essa è fabbricata con le fonti proteiche menzionate nell’allegato 4 e, se del
+caso, con altri ingredienti, la cui idoneità alla particolare alimentazione dei
+lattanti di età superiore ai quattro mesi deve essere confermata da dati scientifici universalmente accettati. Devono essere osservati i divieti e le limitazioni stabiliti nell’allegato 4;
 
-la composizione deve corrispondere ai criteri di cui all’allegato 4 di questa
-ordinanza; sono ammessi altri ingredienti, se è provato scientificamente che
-essi sono adatti per l’alimentazione particolare di lattanti di oltre quattro
-mesi;
+232
+
+Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+233 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+234 Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+79
+
+817.02
 
 b.
+
+Ordinanza sulle derrate alimentari
 
 vi possono essere aggiunte unicamente le sostanze nutritive di cui all’allegato 3 di questa ordinanza.
 
@@ -5493,9 +5790,6 @@ proseguimento».
 lattanti ed alimenti di proseguimento devono fornire le informazioni necessarie per il
 corretto uso del prodotto. Oltre alle indicazioni secondo l’articolo 169 capoverso 1
 lettere a e b devono figurare:
-
-74
-
 a.
 
 per gli alimenti per lattanti: un’indicazione come «avvertimento importante», seguita da un cenno alla superiorità dell’allattamento al seno e dalla raccomandazione di usare il prodotto unicamente su consiglio di specialisti nel
@@ -5503,18 +5797,15 @@ campo della medicina o dell’alimentazione oppure di altre persone competenti n
 
 b.
 
-per gli alimenti per lattanti non arricchiti con ferro, l’indicazione che il fabbisogno totale di ferro, nella somministrazione ai lattanti di oltre 4 mesi, deve venir coperto con altre fonti complementari;
+per gli alimenti per lattanti non arricchiti con ferro, l’indicazione che il fabbisogno totale di ferro, nella somministrazione ai lattanti di oltre 4 mesi,
+deve venir coperto con altre fonti complementari;
 
 c.
 
 per gli alimenti di proseguimento: l’indicazione che l’alimento deve costituire solo parte di una nutrizione mista e che esso non deve venir usato in
 sostituzione del latte materno durante i primi quattro mesi di vita;
 
-Ordinanza sulle derrate alimentari
-
-817.02
-
-d.167 la quantità media di ogni sale minerale e di ogni vitamina di cui agli allegati
+d.235 la quantità media di ogni sale minerale e di ogni vitamina di cui agli allegati
 2 e 4 ed eventualmente di colina, inositolo, carnitina a taurina per 100 ml di
 preparato pronto al consumo.
 e.
@@ -5525,15 +5816,28 @@ le istruzioni per la corretta preparazione dell’alimento, nonché un avvertime
 
 mine e sali minerali, possono figurare indicazioni espresse in percentuale dei valori
 di riferimento specificati nell’allegato 6, purché le quantità presenti siano pari ad
-almeno il 15 per cento dei valori di riferimento.168
-7 Sull’imballaggio, sull’etichetta oppure sui prospetti allegati possono essere fatte af-
+almeno il 15 per cento dei valori di riferimento.236
+7 Sull’imballaggio, sull’etichetta oppure sui prospetti allegati possono essere fatte
 
-fermazioni pubblicitarie sulla particolare composizione di un alimento per lattanti,
+affermazioni pubblicitarie sulla particolare composizione di un alimento per lattanti,
 unicamente nei casi contemplati dall’allegato 5 di questa ordinanza ed alle condizioni ivi fissate.
 8 Gli alimenti per lattanti non devono recare né immagini né testi che idealizzano il
 
 prodotto; in particolare, non devono essere raffigurati bambini.
-Art. 183169
+
+235
+236
+
+80
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+
+Ordinanza sulle derrate alimentari
+
+Art. 183237
+
+817.02
 
 Alimenti per lo svezzamento a base di cereali e altre pappe
 di complemento per lattanti e bambini in tenera età
@@ -5541,15 +5845,10 @@ di complemento per lattanti e bambini in tenera età
 1 Gli alimenti per lo svezzamento a base di cereali e le altre pappe di complemento
 
 per lattanti e bambini in tenera età sono alimenti che corrispondono alle particolari
-esigenze nutrizionali di:
-a.
-
-lattanti sani in età compresa tra i 4 e i 12 mesi; oppure
-
-b.
-
-bambini sani in età compresa tra i 12 mesi e i 3 anni.
-
+esigenze nutrizionali di lattanti e bambini sani in età compresa tra i 4 mesi e i
+3 anni.238
+1bis Non è considerato pappa di complemento il latte destinato a lattanti e bambini in
+tenera età.239
 2 Gli alimenti per lo svezzamento a base di cereali possono essere offerti come:
 
 a.
@@ -5562,10 +5861,8 @@ b.
 prodotti di cereali con aggiunta di alimenti altamente proteici che sono o
 devono essere preparati con il latte o altri liquidi privi di proteine;
 
-c.
-
-paste alimentari;
-
+c.240 paste alimentari che possono essere consumate dopo una cottura in acqua
+bollente o in altri liquidi adatti;
 d.
 
 fette biscottate e biscotti che possono essere consumati direttamente o, dopo
@@ -5576,22 +5873,6 @@ essere stati sbriciolati, con aggiunta di acqua, latte o altri liquidi adatti.
 per lattanti e bambini in tenera età devono essere fabbricati con ingredienti la cui
 idoneità alla particolare nutrizione dei bambini secondo il capoverso 1 è avvalorata
 da dati scientifici generalmente riconosciuti. Per la composizione valgono le seguenti esigenze:
-
-167
-168
-169
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-75
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 a.
 
 gli alimenti per lo svezzamento a base di cereali devono soddisfare i criteri
@@ -5605,57 +5886,110 @@ c.
 
 durante la fabbricazione possono essere impiegate soltanto le sostanze nutritive secondo l’allegato 11.
 
-4 La denominazione specifica deve indicare l’idoneità particolare (p. es. «alimento
-
-per lo svezzamento a base di cereali» oppure «pappa di complemento»).
+4 ...241
 5 Oltre alle indicazioni secondo l’articolo 169 capoverso 1, le indicazioni sull’im-
 
-ballaggio, l’etichetta o i prospetti allegati devono contenere le seguenti informazioni:
+ballaggio, l’etichetta o i prospetti allegati devono contenere le seguenti informazioni:242
+237
+238
+239
+240
+241
+242
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Abrogato dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+81
+
+817.02
+
 a.
+
+Ordinanza sulle derrate alimentari
 
 una menzione che indichi a partire da quale età è possibile usare il prodotto,
 tenuto conto della sua composizione, della costituzione o di altre caratteristiche particolari;
 
-b.
+b.243 informazioni sul tenore (p. es. «contenente glutine») o l’assenza di glutine,
+se l’età raccomandata è inferiore a sei mesi;
+c.244 la quantità media dei singoli sali minerali e delle singole vitamine per i quali
+l’allegato 9 (alimenti per lo svezzamento a base di cereali) e 10 (altre pappe
+di complemento) stabiliscono tenori specifici, per ogni 100 g o 100 ml del
+prodotto in commercio e, se del caso, per ogni porzione del prodotto;
+d.245 se necessario, un’istruzione in merito alla corretta preparazione e una menzione sull’importanza di attenervisi.
+5bis Le menzioni del tenore medio delle sostanze nutritive contenute nell’allegato 11
+sono permesse per ogni 100 g o 100 ml del prodotto in commercio e, se del caso, per
+ogni porzione del prodotto.246
+6 Le menzioni di vitamine e sali minerali contenute nell’allegato 11, espresse in
 
-informazioni sul tenore di glutine o l’assenza di glutine, se l’età raccomandata è inferiore a sei mesi;
+parte percentuale dei valori di riferimento indicati nell’allegato 6, per ogni 100 g o
+100 ml del prodotto in commercio e, se del caso, per ogni porzione del prodotto,
+sono permesse se il tenore è superiore al 15 per cento dei valori di riferimento.247
+7 Se agli alimenti per lo svezzamento a base di cereali e alle altre pappe di complemento per lattanti e bambini in tenera età vengono aggiunti vitamine, sali minerali e
+oligoelementi, valgono le quantità massime menzionate nell’allegato 12.248
 
-c.
-
-la quantità media di tutti i sali minerali e le vitamine contenuti negli allegati
-9 e 10 per ogni 100 g o 100 ml del prodotto in commercio e, se del caso, per
-ogni porzione del prodotto;
-
-d.
-
-se necessario, un’istruzione in merito alla corretta preparazione e una menzione sull’importanza di attenervisi.
-
-6 Le menzioni di vitamine e sali minerali contenuti nell’allegato 12 (espresse in parte
-
-percentuale dei valori di riferimento indicati nell’allegato 6) per ogni 100 g o 100 ml
-del prodotto in commercio e se del caso per ogni porzione del prodotto, sono permesse se il tenore è superiore al 15 per cento dei valori di riferimento.
-Art. 184170
+Art. 184249
 
 Alimenti per persone con un elevato fabbisogno nutritivo
-ed energetico
+o energetico (alimenti di complemento)250
 
 1 Una derrata alimentare è considerata alimento per persone con un elevato fabbiso-
 
-gno nutritivo ed energetico (alimento di complemento) quando soddisfa i loro bisogni particolari di nutrizione e copre il loro ulteriore fabbisogno fisiologico-nutrizionale. Si distinguono le seguenti categorie:
+gno nutritivo o energetico (alimento di complemento) quando soddisfa i loro bisogni
+particolari di nutrizione e copre il loro ulteriore fabbisogno fisiologico-nutrizionale.
+Si distinguono le seguenti categorie:251
+243
+244
+245
+246
+247
+248
+249
+250
+251
 
-170
+82
 
-76
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+Ordinanza sulle derrate alimentari
 
 a.
 
+817.02
+
 prodotti energetici;
 
-b.
-
-prodotti con un tenore definito di vitamine, sali minerali (macroelementi oppure oligoelementi) o altre sostanze rilevanti per le persone con un elevato
-fabbisogno nutritivo ed energetico;
-
+b.252 prodotti con un tenore definito di vitamine, sali minerali (macroelementi
+oppure oligoelementi) o altre sostanze rilevanti per le persone con un elevato
+fabbisogno nutritivo o energetico;
 c.
 
 preparati proteici e aminoacidi;
@@ -5663,13 +5997,6 @@ preparati proteici e aminoacidi;
 d.
 
 combinazioni dei gruppi di prodotti di cui alle lettere a-c.
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
-817.02
 
 2I
 
@@ -5679,7 +6006,8 @@ a.
 
 i prodotti ricchi di carboidrati devono contenere numerose sorte di zuccheri
 o prodotti di demolizione dell’amido diversamente riassorbibili. Almeno
-l’80 per cento dell’energia deve provenire dai carboidrati. L’energia da carboidrati può provenire per un massimo del 50 per cento dal saccarosio. Il tenore energetico nel prodotto pronto al consumo non può essere inferiore a
+l’80 per cento dell’energia deve provenire dai carboidrati. L’energia da carboidrati può provenire per un massimo del 50 per cento dal saccarosio. Il
+tenore energetico nel prodotto pronto al consumo non può essere inferiore a
 300 kJ per 100 ml oppure a 1400 kJ per 100 g di sostanza secca;
 
 b.
@@ -5689,29 +6017,41 @@ il tenore energetico nei prodotti ricchi di energia non può essere inferiore a
 
 c.
 
-le bevande energetiche devono essere adatte a compensare la perdita di sostanze nutritive. Il tenore energetico dev’essere di almeno 190 kJ per 100 ml.
-Almeno il 50 per cento di questa energia deve provenire da carboidrati e al
-massimo il 30 per cento da grassi.
+le bevande energetiche devono essere adatte a compensare la perdita di
+sostanze nutritive. Il tenore energetico dev’essere di almeno 190 kJ per
+100 ml. Almeno il 50 per cento di questa energia deve provenire da carboidrati e al massimo il 30 per cento da grassi.
 
-3 I prodotti con un tenore definito di vitamine, macroelementi oppure oligoelementi
-
-o altre sostanze rilevanti per le persone con un elevato fabbisogno nutritivo ed
-energetico devono tener conto della perdita di sostanze nutritive dovuta all’attività
-sportiva. Oltre a carboidrati facilmente riassorbibili, le bevande contenenti elettroliti
-devono contenere i sali minerali più importanti presenti nel sudore come natrio,
-potassio, calcio o magnesio. Se la loro osmolarità è di 250-340 mOsmol per litro,
-possono essere definiti isotoni.
+3 I prodotti con un tenore definito di vitamine, sali minerali (macroelementi oppure
+oligoelementi) o altre sostanze rilevanti per le persone con un elevato fabbisogno
+nutritivo o energetico devono tener conto della perdita di sostanze nutritive dovuta
+all’attività sportiva. Le bevande contenenti elettroliti devono contenere i sali minerali più importanti presenti nel sudore come natrio, potassio, calcio o magnesio. Se la
+loro osmolarità è di 250–340 mOsmol per litro, possono essere definiti isotoni.253
 4 Nei preparati proteici e aminoacidi è permesso l’impiego di proteine animali o
 vegetali di alto valore biologico. Se a queste mescolanze vengono aggiunte proteine
 di collagene, la loro parte non deve superare il 20 per cento della parte proteica.
 L’aggiunta totale massima di proteine, comprese quelle assunte con la normale
 alimentazione, non deve superare 2 g per kg di peso corporeo e per giornata.
-5 I preparati combinati sono forme miste dei prodotti secondo i capoversi 2-4.
+5 I preparati combinati sono forme miste dei prodotti secondo i capoversi 2–4.
 6 L’ammissibilità degli additivi, la loro caratterizzazione, le quantità massime e la
-pubblicità sono disciplinate nell’allegato 13.
+pubblicità sono disciplinate negli allegati 13 e 14.254
 7 L’Ufficio federale può autorizzare, su richiesta, ulteriori additivi. Esso verifica
 
 l’ineccepibilità per la salute, l’idoneità allo scopo, la caratterizzazione e le menzioni
+252
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+253 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+254 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+83
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 pubblicitarie degli additivi in questione. L’articolo 3 capoversi 3 e 8 è applicabile
 per analogia.
 8 Oltre alle indicazioni contenute nell’articolo 169 capoverso 1, i prodotti secondo il
@@ -5726,14 +6066,10 @@ b.
 le istruzioni per l’uso.
 
 9 La denominazione specifica è disciplinata nell’articolo 20 capoverso 2 lettera a.
+10 Nella caratterizzazione si deve precisare il tenore di vitamine alla fine del termine
+di conservabilità.255
 
-77
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
-Art. 184a171
+Art. 184a256
 
 Alimenti contenenti estratto di malto
 
@@ -5752,7 +6088,7 @@ estratto di malto si riferisce alla sostanza secca senza i componenti del latte.
 minerali elencati nell’allegato 14 nelle quantità ivi descritte.
 5 La razione giornaliera dev’essere indicata sull’imballaggio o sull’etichetta.
 
-Art. 184b172
+Art. 184b257
 
 Integratori alimentari
 
@@ -5775,12 +6111,25 @@ servono a integrare gli alimenti con tali sostanze.
 to 14.
 3 La razione giornaliera raccomandata deve contenere almeno il 30 per cento della
 
-dose giornaliera raccomandata agli adulti, indipendentemente dal fatto che le vitamine e i sali minerali siano aggiunti direttamente o provengano da ingredienti che li
-contengono naturalmente. La razione giornaliera raccomandata deve figurare
-sull’imballaggio o sull’etichetta.
+dose giornaliera ammessa per gli adulti secondo l’allegato 14.258 La razione giornaliera raccomandata deve figurare sull’imballaggio o sull’etichetta.
 4 Per rispondere ai bisogni fisiologico-nutrizionali specifici di determinati gruppi di
 
 popolazione, il tenore di vitamine secondo l’allegato 14 può essere superato fino a
+255
+
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+256 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+257 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+258 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+84
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 tre volte la dose giornaliera raccomandata. Per la vitamina A è permesso soltanto un
 iperdosaggio fino al 100 per cento, per la vitamina D fino al 50 per cento.
 5 Oltre alle indicazioni secondo l’articolo 169 capoverso 1, gli integratori alimentari
@@ -5803,19 +6152,7 @@ dose giornaliera raccomandata di 50 µg di selenio non dev’essere superata.
 6 Nella caratterizzazione si deve precisare il tenore di vitamine alla fine del termine
 
 di conservabilità.
-171
-172
-
-78
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
-Art.184c173
+Art. 184c259
 
 Bevande speciali contenenti caffeina
 
@@ -5831,58 +6168,62 @@ a.
 
 Caffeina
 
-32 mg
+32 mg;
 
 b.
 
 Taurina
 
-400 mg
+400 mg;
 
 c.
 
 Gamma lattone dell’acido glucuronico
 
-240 mg
+240 mg;
 
 d.
 
 Inositolo
 
-20 mg
+20 mg;
 
 e.
 
 Niacina
 
-8 mg
+8 mg;
 
 f.
 
 Vitamina B6
 
-2 mg
+2 mg;
 
 g.
 
 Acido pantotenico
 
-2 mg
+2 mg;
 
 h.
 
 Vitamina B12
 
-0,002 mg
+0,002 mg.
 
 3 Oltre
 
 alle indicazioni secondo l’articolo 169 capoverso 1, le bevande speciali
 contenenti caffeina devono presentare:
+
+259
+
 a.
 
 una menzione che, a causa del maggiore contenuto di caffeina, le bevande
-dovrebbero essere consumate soltanto in quantità limitate e che non sono adatte a bambini, donne incinte e persone sensibili alla caffeina;
+dovrebbero essere consumate soltanto in quantità limitate e che non sono
+adatte a bambini, donne incinte e persone sensibili alla caffeina;
 
 b.
 
@@ -5893,7 +6234,15 @@ c.
 
 la menzione «non mescolare con alcool»;
 
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+85
+
+817.02
+
 d.
+
+Ordinanza sulle derrate alimentari
 
 il tenore di caffeina, taurina e gamma lattone dell’acido glucuronico in mg
 per 100 ml.
@@ -5905,16 +6254,6 @@ di conservabilità.
 
 alla denominazione specifica «bevanda speciale contenente caffeina» è
 permessa la denominazione «energy drink».
-
-173
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-79
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 Capitolo 18: Frutta e verdura
 Sezione 1: Frutta
@@ -5935,7 +6274,8 @@ frutta a nocciolo: albicocche, ciliege, pesche, susine, prugne, mirabelle, reine
 
 c.
 
-frutta a bacche: more, fragole, mirtilli, lamponi, ribes, uvaspina, uva da tavola, ecc.;
+frutta a bacche: more, fragole, mirtilli, lamponi, ribes, uvaspina, uva da
+tavola, ecc.;
 
 d.
 
@@ -5949,13 +6289,14 @@ f.
 
 frutta con guscio: castagne, arachidi, noci, nocciole, noci di cocco, mandorle, noci del Brasile, pistacchi, ecc.
 
-2 La frutta da tavola è frutta che, alla consegna ai consumatori, dev’essere fresca, pulita e matura, sviluppata normalmente quanto alla forma, al colore ed alla costituzione, esente da difetti che ne compromettano il valore di consumo.
+2 La frutta da tavola è frutta che, alla consegna ai consumatori, dev’essere fresca,
+
+pulita e matura, sviluppata normalmente quanto alla forma, al colore ed alla costituzione, esente da difetti che ne compromettano il valore di consumo.
 3 La frutta da conserva o da cuocere è la frutta che non soddisfa o non soddisfa più le
 esigenze per la frutta da tavola, ma è adatta alla cottura, all’essicazione e ad altri
 modi di conservazione o di utilizzazione. Essa può presentare difetti esteriori, non
 essere perfettamente matura od essere troppo matura, essere leggermente alterata
-nella freschezza e la conservabilità e leggermente diminuita di valore a causa di
-conservazione inadeguata o troppo lunga oppure per danni dovuti al trasporto.
+nella freschezza e la conservabilità e leggermente diminuita di valore a causa di conservazione inadeguata o troppo lunga oppure per danni dovuti al trasporto.
 4 La frutta di coltivazione ecologica può presentare piccoli difetti esteriori. Valgono
 per analogia le esigenze dei capoversi 2 e 3.
 
@@ -5964,7 +6305,14 @@ Art. 186
 Denominazione specifica
 
 Sui contenitori e gli imballaggi di mele e di pere dev’essere indicata la sorta.
+
+86
+
+Ordinanza sulle derrate alimentari
+
 Art. 187
+
+817.02
 
 Tolleranza per difetti
 
@@ -5979,12 +6327,6 @@ Definizione
 1 Verdura sono le piante e le parti di piante, destinate all’alimentazione umana. Si
 
 distinguono le seguenti specie di verdura:
-80
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 a.
 
 tuberi e radici: patate, carote, sedano-rapa, barbabietola, scorzonera, rape,
@@ -6045,7 +6387,8 @@ Art. 190
 
 Denominazione specifica
 
-La designazione della sorta deve figurare sui contenitori e sugli imballaggi delle patate.
+La designazione della sorta deve figurare sui contenitori e sugli imballaggi delle
+patate.
 Art. 191
 
 Deposito, trasporto, vendita
@@ -6053,6 +6396,13 @@ Deposito, trasporto, vendita
 Le insalate miste e la verdura pronte per essere cucinate devono essere conservate,
 trasportate e vendute a temperature di 12 °C o meno. È ammesso un breve aumento
 di temperatura durante il trasporto.
+
+87
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Art. 192
 
 Tolleranza per difetti
@@ -6063,22 +6413,17 @@ Art. 193
 
 Bagnatura
 
-È vietato far aumentare il peso della frutta, della verdura e delle patate da tavola mediante bagnatura. Non è considerata bagnatura l’umidificazione praticata esclusivamente per mantenere i prodotti allo stato di freschezza.
-
-81
-
-817.02
-
-Ordinanza sulle derrate alimentari
+È vietato far aumentare il peso della frutta, della verdura e delle patate da tavola
+mediante bagnatura. Non è considerata bagnatura l’umidificazione praticata esclusivamente per mantenere i prodotti allo stato di freschezza.
 
 Sezione 3: Conserve di frutta e conserve di verdura
 Art. 194
 
 Definizioni
 
-1 Le conserve di frutta e di verdura sono prodotti di frutta e di verdura, le cui
+1 Le conserve di frutta e di verdura sono prodotti di frutta e di verdura, le cui con-
 
-conservabilità ed idoneità al deposito vengono garantite con adeguati procedimenti.
+servabilità ed idoneità al deposito vengono garantite con adeguati procedimenti.
 2 Per specialità («delicatesses») s’intendono delle conserve di frutta o di verdura di
 
 un genere speciale, come conserve di cetrioli, olive ripiene, paste di rafano ecc., che
@@ -6121,36 +6466,30 @@ altri procedimenti atti a prolungare la conservabilità; sono riservate le dispo
 2 Le conserve di frutta e di verdura sterilizzate devono essere conservate in recipienti
 
 ermetici ai germi (p. es. boccali di vetro o scatole metalliche).
+
+88
+
+Ordinanza sulle derrate alimentari
+
 Art. 196
+
+817.02
 
 Esigenze minime e caratteristiche di composizione
 
 1 Le conserve umide (acidule o acide) possono contenere, per la conservazione,
 
 spiritosi, oli vegetali, aceto di fermentazione, sale commestibile nonché sorte di
-zuccheri.174 È pure permessa l’aggiunta di spezie e di erbe.
+zuccheri.260 È pure permessa l’aggiunta di spezie e di erbe.
 2 Il contenuto di farina nelle conserve di spinaci pronte per la cottura o designate in
 
 modo simile, non può superare il 2 per cento in massa, calcolato come amido anidro.
 3 La frutta secca può contenere, per la conservazione, oltre agli additivi ammessi,
 
-anche sale commestibile o sorte di zuccheri.175
+anche sale commestibile o sorte di zuccheri.261
 4 Alla verdura essiccata può venir aggiunto sale commestibile.
 
-174
-
-Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-175 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-82
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
-Capitolo 18a:176
+Capitolo 18a:262
 Tofu, bevanda di soia, tempeh e altri prodotti a base
 di proteine vegetali
 Sezione 1: Tofu, bevanda di soia, tempeh
@@ -6158,9 +6497,9 @@ Art. 196a
 
 Definizioni
 
-1 Il tofu è un prodotto ottenuto da fagioli di soia e acqua con l’aggiunta di una so-
+1 Il tofu è un prodotto ottenuto da fagioli di soia e acqua con l’aggiunta di una
 
-stanza coagulante con o senza sottrazione di liquidi.
+sostanza coagulante con o senza sottrazione di liquidi.
 2 La bevanda di soia («sojadrink») è l’estratto acquoso dei fagioli di soia ammollati e
 
 macinati e infine filtrato o decantato e cotto.
@@ -6193,6 +6532,20 @@ f.
 
 colture di batteri acidolattici ineccepibili dal punto di vista della salute.
 
+260
+
+Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+261 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+262 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+89
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Sezione 2: Altri prodotti a base di proteine vegetali
 Art. 196c
 
@@ -6207,16 +6560,6 @@ Denominazione specifica
 
 La denominazione specifica è disciplinata nell’articolo 20. I prodotti surrogati della
 carne possono essere definiti, inoltre, come «fettina vegetale», «scaloppina vegetale», «ragù vegetale» ecc.
-
-176
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-83
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 Capitolo 19: Funghi commestibili
 Art. 197
@@ -6239,7 +6582,7 @@ vegetali, salamoia, aceto di fermentazione, spiritosi, ecc.
 
 freschi o resi conservabili, che sono stati elaborati in una forma di granulati, polveri,
 paste, masse per guarnire, estratti o concentrati e che come tali o come derrate alimentari pronte per la cottura vengono consegnati ai consumatori.
-Art. 198177
+Art. 198263
 Art. 199
 
 Denominazione specifica
@@ -6247,14 +6590,24 @@ Denominazione specifica
 Sui contenitori e gli imballaggi dei funghi commestibili deve figurare la denominazione della specie. Se essa non esiste oppure se non è chiara, dev’essere indicata la
 denominazione latina.
 
+263
+
+90
+
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
 Art. 200
+
+817.02
 
 Ulteriore caratterizzazione
 
 Oltre alle indicazioni secondo l’articolo 22 devono essere indicate:
 a.
 
-... 178
+... 264
 
 b.
 
@@ -6270,19 +6623,6 @@ Disposizioni esecutive
 
 Il DFI fissa in un’ordinanza (allegato 1) le specie di funghi commestibili ammissibili
 ed emana prescrizioni su:
-
-177
-178
-
-84
-
-Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-Abrogata dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 a.
 
 esigenze per i funghi commestibili freschi e resi conservabili, nonché per la
@@ -6305,9 +6645,9 @@ e.
 
 controllo dei funghi selvatici;
 
-f.179 formazione e requisiti per gli esami per persone che, in una funzione ufficiale, controllano le specie di funghi.
+f.265 formazione e requisiti per gli esami per persone che, in una funzione ufficiale, controllano le specie di funghi.
 
-Capitolo 20: Miele, melassa, pappa reale, polline di fiori180
+Capitolo 20: Miele, melassa, pappa reale, polline di fiori266
 Sezione 1: Miele
 Art. 202
 
@@ -6328,10 +6668,25 @@ Esigenze minime e caratteristiche di composizione
 
 miele di brughiera (Calluna) ed il miele di trifoglio (Trifolium sp.) del 23 per cento
 in massa.
+264
+265
+
+Abrogata dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+266 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+91
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 2 Il miele non dev’essere surriscaldato. Quali criteri di surriscaldamento valgono la
 
 diastasi ed il tenore di idrossimetilfurfurale del miele. I requisiti sono regolati dal
-capitolo 23A «Miele» (edizione 1995) del Manuale svizzero delle derrate alimentari181.
+capitolo 23A «Miele» (edizione 1995) del Manuale svizzero delle derrate alimentari267.
 Art. 204
 
 Denominazione specifica
@@ -6343,21 +6698,6 @@ a.
 
 miele di fiori; per il miele proveniente principalmente dai succhi del nettare
 di fiori;
-
-179
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-180 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-181 Non pubblicato nella RU; ottenibile presso l’UFCL, Distribuzione pubblicazioni,
-3003 Berna.
-
-85
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 b.
 
@@ -6404,8 +6744,21 @@ un’indicazione, concernente la provenienza da determinati fiori o piante, se
 il miele deriva principalmente da questi ultimi e ne presenta le caratteristiche
 organolettiche, fisico-chimiche e microscopiche;
 
-b.182 un nome regionale, territoriale o topografico, se il miele proviene dalla
-regione indicata. Sono fatte salve le disposizioni dell’ordinanza del 28 maggio 1997183 sulle DOP e le IPG.
+b.268 un nome regionale, territoriale o topografico, se il miele proviene dalla
+regione indicata. Sono fatte salve le disposizioni dell’ordinanza del 28 maggio 1997269 sulle DOP e le IPG.
+267
+
+Non pubblicato nella RU; ottenibile presso l’UFCL, Distribuzione pubblicazioni,
+3003 Berna.
+268 Nuovo testo giusta l’art. 24 dell’O del 28 mag. 1997 sulle DOP/IGP, in vigore dal
+1° lug. 1997 (RS 910.12).
+269 RS 910.12
+
+92
+
+Ordinanza sulle derrate alimentari
+
+817.02
 
 Sezione 2: Melassa
 Art. 205
@@ -6421,19 +6774,7 @@ Denominazione specifica
 Per la designazione di mescolanze di melassa con miele non può essere usato il
 nome «miele».
 
-182
-
-Nuovo testo giusta l’art. 24 dell’O del 28 mag. 1997 sulle DOP/IGP, in vigore dal
-1° lug. 1997 (RS 910.12).
-183 RS 910.12
-
-86
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
-Sezione 3:184 Pappa reale
+Sezione 3:270 Pappa reale
 Art. 206a
 
 Definizione
@@ -6451,7 +6792,7 @@ Esigenze minime e caratteristiche di composizione
 1 La pappa reale può contenere al massimo il 70 per cento in massa di acqua.
 2 Il tenore di acido 10-idrossidecenoico dev’essere di almeno l’1,4 per cento in massa.
 
-Sezione 4:185 Polline di fiori
+Sezione 4:271 Polline di fiori
 Art. 206d
 1 Il polline di fiori consiste nelle cellule germinali maschili delle antere di faneroga-
 
@@ -6463,30 +6804,27 @@ tra le api a fini di nutrimento come palline di polline e raccolte con speciali 
 nicamente in modo tale che il contenuto possa essere utilizzato meglio dall’organismo umano.
 3 Il polline di fiori può contenere al massimo l’8 per cento in massa di acqua.
 
-Capitolo 21: Sorte di zuccheri
-Sezione 1:
-Definizioni, esigenze minime e caratteristiche di composizione
-Art. 206e186
-
-Sorte di zuccheri
-
-Sono considerate sorte di zuccheri tutti i mono e disaccaridi presenti nelle derrate
-alimentari. Ne fanno parte segnatamente i prodotti definiti negli articoli 207-213.
-
-184
-185
-186
+270
+271
 
 Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
-87
+93
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+Capitolo 21: Sorte di zuccheri
+Sezione 1:
+Definizioni, esigenze minime e caratteristiche di composizione
+Art. 206e272
+
+Sorte di zuccheri
+
+Sono considerate sorte di zuccheri tutti i mono e disaccaridi presenti nelle derrate
+alimentari. Ne fanno parte segnatamente i prodotti definiti negli articoli 207–213.
 Art. 207
 
 Zucchero
@@ -6508,7 +6846,8 @@ perdita all’essiccazione: al massimo 0,1 per cento in massa.
 
 2 Lo zucchero greggio è il prodotto di minor purezza che viene prelevato precoce-
 
-mente dal processo di cristallizzazione nella fabbricazione del saccarosio. Al momento della consegna ai consumatori esso deve soddisfare le seguenti esigenze:
+mente dal processo di cristallizzazione nella fabbricazione del saccarosio. Al
+momento della consegna ai consumatori esso deve soddisfare le seguenti esigenze:
 a.
 
 tenore di saccarosio: almeno 90 per cento in massa;
@@ -6536,20 +6875,33 @@ cento in massa, riferito alla sostanza secca;
 
 c.
 
-ceneri conduttometriche: al massimo 0,4 per cento in massa riferito alla sostanza secca.
+ceneri conduttometriche: al massimo 0,4 per cento in massa riferito alla
+sostanza secca.
 
 2 Lo sciroppo di zucchero intervertito è la soluzione acquosa, anche cristallizzata, di
 
 saccarosio parzialmente intervertito, mediante idrolisi, nella quale il tenore di zucchero intervertito è superiore al 50 per cento in massa, riferito alla sostanza secca.
 Per il resto valgono le esigenze secondo il capoverso 1 lettere a e c.
+
+272
+
+94
+
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
 Art. 209
 
-Sciroppo di glucosio e sciroppo di glucosio disidratato
+817.02
 
-1 Lo sciroppo di glucosio (sciroppo d’amido) è la soluzione acquosa depurata e con-
+Sciroppo di glucosio, sciroppo di glucosio-fruttosio, sciroppo
+di fruttosio-glucosio e sciroppo di glucosio essiccato, sciroppo di
+glucosio-fruttosio essiccato, sciroppo di fruttosio-glucosio essiccato273
 
-centrata di saccaridi ottenuti da amido, che sono idonei all’alimentazione. Esso deve
-soddisfare le seguenti esigenze:
+1 Lo sciroppo di glucosio è la soluzione acquosa depurata e concentrata di saccaridi
+ottenuti da amido o da inulina, che sono idonei all’alimentazione. Esso deve soddisfare le seguenti esigenze:274
+
 a.
 
 sostanza secca: almeno 70 per cento in massa;
@@ -6563,25 +6915,26 @@ c.
 
 ceneri solfatiche: al massimo 1 per cento in massa, riferito alla sostanza secca.
 
-2 Lo sciroppo di glucosio disidratato è uno sciroppo di glucosio con una sostanza
+d.275 contenuto di fruttosio: al massimo 5 per cento in massa, riferito alla sostanza
+secca.
+1bis Se lo sciroppo di glucosio è ottenuto esclusivamente da amido, può essere utilizzata la designazione «sciroppo d’amido».276
+2 Lo sciroppo di glucosio essiccato è uno sciroppo di glucosio con una sostanza
 
-secca di almeno 93 per cento in massa. Per il resto valgono le esigenze del capoverso 1 lettere b e c.
+secca di almeno 93 per cento in massa. Per il resto valgono le esigenze del capoverso 1 lettere b, c e d. Se è stato ottenuto esclusivamente da amido, può essere
+utilizzata la designazione «zucchero d’amido».277
+3 Se le derrate alimentari di cui ai capoversi 1 o 2 contengono più del 5 per cento in
 
-88
-
-Ordinanza sulle derrate alimentari
-
+massa di fruttosio, riferito alla sostanza secca, devono essere designate come sciroppo di glucosio-fruttosio oppure sciroppo di fruttosio-glucosio o come sciroppo di
+glucosio-fruttosio essiccato oppure come sciroppo di fruttosio-glucosio essiccato, a
+seconda se è maggiore la parte di glucosio o quella di fruttosio.278
 Art. 210
-
-817.02
 
 Zucchero d’uva (glucosio o destrosio)
 
-1 Lo
+1 Lo zucchero d’uva (glucosio o destrosio), con acqua di cristallizzazione, è il D-glu-
 
-zucchero d’uva (glucosio o destrosio), con acqua di cristallizzazione, è il
-D-glucosio purificato e cristallizzato con una molecola d’acqua di cristallizzazione
-per ogni molecola di D-glucosio. Esso deve soddisfare le seguenti esigenze:
+cosio purificato e cristallizzato con una molecola d’acqua di cristallizzazione per
+ogni molecola di D-glucosio. Esso deve soddisfare le seguenti esigenze:
 a.
 
 contenuto: almeno 99,5 per cento in massa, riferito alla sostanza secca;
@@ -6598,6 +6951,26 @@ secca.
 2 Lo zucchero d’uva senza acqua di cristallizzazione è il D-glucosio purificato e cri-
 
 stallizzato. Esso deve soddisfare le seguenti esigenze:
+273
+274
+275
+276
+277
+278
+
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotta dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+
+95
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 a.
 
 contenuto: almeno 99,5 per cento in massa, riferito alla sostanza secca;
@@ -6620,10 +6993,8 @@ altre piante mediante idrolisi oppure dallo zucchero intervertito (art. 208) od 
 da sciroppo di glucosio isomerizzato (art. 209) mediante metodi fisico-chimici.
 2 Esso deve soddisfare le seguenti esigenze:
 
-a.
-
-contenuto: almeno 99,5 per cento in massa, riferito alla sostanza secca;
-
+a.279 contenuto di fruttosio: almeno 98 per cento in massa, riferito alla sostanza
+secca;
 b.
 
 sostanza secca: almeno 99,5 per cento in massa;
@@ -6631,8 +7002,9 @@ sostanza secca: almeno 99,5 per cento in massa;
 c.
 
 ceneri solfatiche: al massimo 0,1 per cento in massa, riferito alla sostanza
-secca.
+secca;
 
+d.280 contenuto di glucosio: al massimo 0,5 per cento in massa.
 Art. 212
 
 Zucchero di latte (lattosio)
@@ -6657,13 +7029,6 @@ Zucchero vanigliato, zucchero vanillinato
 1 Lo zucchero vanigliato è una mescolanza di zucchero con almeno il 10 per cento in
 
 massa di frutto della vaniglia essiccato.
-
-89
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 2 Lo zucchero vanillinato è una mescolanza di zucchero con almeno il 2 per cento in
 
 massa di vanillina.
@@ -6671,65 +7036,90 @@ massa di vanillina.
 
 vanno designate come «zucchero vanillinato».
 
+279
+280
+
+96
+
+Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotta dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+
+Ordinanza sulle derrate alimentari
+
+Art. 215a281
+
+817.02
+
+Zucchero caramellato (caramello)
+
+Lo zucchero caramellato (caramello) è il prodotto ottenuto esclusivamente per
+riscaldamento controllato di saccarosio – eventualmente con l’aggiunta di altre sorte
+di zuccheri – senza aggiunta di basi, di acidi minerali o di altri additivi chimici.
+
 Sezione 2: Caratterizzazione
 Art. 216
 Per i prodotti secondo gli articoli 207–214, che pesano meno di 50 g, si può rinunciare all’indicazione del peso netto.
 
-Sezione 3:187 Sorte di zuccheri in tavolette
+Sezione 3:282 Sorte di zuccheri in tavolette
 Art. 217
 Le sorte di zuccheri offerte in tavolette possono contenere burro di cacao e amido.
 La quantità di questi ingredienti e degli additivi ammessi non dev’essere superiore al
 5 per cento in massa.
 
 Capitolo 22: Articoli di confetteria e dolciumi
-Art. 218188
+Art. 218283
 
 Definizioni
 
 Gli articoli di confetteria e i dolciumi sono derrate alimentari di sapore dolce, che
 contengono principalmente sorte di zuccheri.
-Art. 218a189
+Art. 218a284
 
 Esigenze minime e caratteristiche di composizione
 
 L’aggiunta di caffeina, compresa quella naturale, agli articoli di confetteria e ai
 dolciumi è ammessa, ma al massimo fino a 250 mg per kg.
-Art. 219190
+Art. 219285
 
 Denominazione specifica
 
 1 Possono essere usate le denominazioni seguenti:
 
-a.
+281
+282
+283
+284
+285
 
-187
-
-marzapane: per una mescolanza di mandorle sbucciate e macinate e di sorte
-di zuccheri; il tenore delle sorte di zuccheri può essere al massimo del 68 per
-
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-188 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-189 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-190 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-90
-
-Ordinanza sulle derrate alimentari
+97
 
 817.02
 
+Ordinanza sulle derrate alimentari
+
+a.
+
+marzapane: per una mescolanza di mandorle sbucciate e macinate e di sorte
+di zuccheri; il tenore delle sorte di zuccheri può essere al massimo del 68 per
 cento in massa, il tenore d’acqua al massimo del 12,5 per cento in massa del
 prodotto finito;
+
 b.
 
 persipane: per una mescolanza di semi deamaricati e macinati di albicocche
 o di pesche con sorte di zuccheri; il tenore delle sorte di zuccheri può essere
-al massimo del 74 per cento in massa, il tenore d’acqua al massimo dell’8
-per cento in massa del prodotto finito; è ammessa un’aggiunta di amido fino
-allo 0,2 per cento in massa;
+al massimo del 74 per cento in massa, il tenore d’acqua al massimo
+dell’8 per cento in massa del prodotto finito; è ammessa un’aggiunta di amido fino allo 0,2 per cento in massa;
 
 c.
 
@@ -6760,7 +7150,7 @@ b.
 nel medesimo campo visivo dell’immagine si aggiunga la menzione «con
 aroma di X» oppure «con gusto di X» (p. es. «con aroma di fragola»).
 
-Art. 219a191
+Art. 219a286
 
 Ulteriore caratterizzazione
 
@@ -6777,28 +7167,27 @@ Gelati
 1 I gelati sono preparazioni congelate o semicongelate fabbricate con latte, latticini,
 
 acqua potabile, sorte di zuccheri, ovoprodotti, frutta o succhi di frutta, grassi vegetali
-oppure con mescolanze di cui all’articolo 228.192 È permesso aggiungervi noci,
+oppure con mescolanze di cui all’articolo 228.287 È permesso aggiungervi noci,
 articoli di panetteria, dolciumi, conserve di frutta, miele, bevande alcoliche.
+286
+287
 
-191
-192
+98
 
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-91
+Ordinanza sulle derrate alimentari
 
 817.02
-
-Ordinanza sulle derrate alimentari
 
 2 Le miscele di base destinate alla fabbricazione di gelati devono essere pastorizzate
 
 prima del congelamento. Fanno eccezione i prodotti di cui all’articolo 228.
 3 Il peso del gelato commestibile non deve essere inferiore a 450 g per litro di pro-
 
-dotto finito.193
+dotto finito.288
 Art. 221
 
 Gelato alla panna
@@ -6807,7 +7196,7 @@ Gelato alla panna
 
 ta di panna, latte e sorte di zuccheri. Al posto di panna liquida o latte possono anche
 essere usati burro, panna in polvere o latte in polvere. A complemento possono
-essere aggiunti altri prodotti di latte. L’aggiunta di altri ingredienti quali noci, articoli di panetteria, dolciumi, cioccolato, frutta o succhi di frutta è permessa.194
+essere aggiunti altri prodotti di latte. L’aggiunta di altri ingredienti quali noci, articoli di panetteria, dolciumi, cioccolato, frutta o succhi di frutta è permessa.289
 2 Il tenore di grasso di latte del gelato alla panna secondo il capoverso 1 deve essere:
 
 a.
@@ -6818,19 +7207,19 @@ cento in massa;
 b.
 
 nel gelato alla panna al quale non sono stati aggiunti ingredienti: almeno
-l’8 per cento in massa.195
+l’8 per cento in massa.290
 
 3 La sostanza secca totale non deve essere inferiore a 30 per cento in massa.
 4 Nel gelato alla panna non devono essere presenti altri grassi, salvo quelli prove-
 
-nienti dagli ingredienti permessi secondo il capoverso 1.196
+nienti dagli ingredienti permessi secondo il capoverso 1.291
 Art. 222
 
 Gelato alla doppia panna
 
 Il gelato alla doppia panna è il gelato, fabbricato secondo le prescrizioni valide per il
-gelato alla panna, che contiene almeno 12 per cento in massa di grasso di latte e 33
-per cento in massa di sostanza secca.
+gelato alla panna, che contiene almeno 12 per cento in massa di grasso di latte e
+33 per cento in massa di sostanza secca.
 Art. 223
 
 Gelato al latte
@@ -6846,23 +7235,23 @@ Il sorbetto è un gelato con almeno 25 per cento in massa di sostanza secca tota
 Esso deve contenere almeno 20 per cento in massa di frutta o 6 per cento in massa di
 limone oppure 10 per cento in massa di altri agrumi.
 
-193
-194
+288
+289
 
 Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-195 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+290 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-196 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+291 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
-92
+99
 
-Ordinanza sulle derrate alimentari
+817.02
 
 Art. 225
 
-817.02
+Ordinanza sulle derrate alimentari
 
 Gelato all’acqua
 
@@ -6890,9 +7279,9 @@ Polveri per gelati, preparati, liquidi per la fabbricazione di gelati
 per gelato all’acqua) sono mescolanze conservabili, trattate col calore, le quali, dopo
 aggiunta di acqua, latte pastorizzato o panna pastorizzata, con o senza aggiunta di
 aromi, frutti, succhi di frutti, noci, cioccolato ecc., danno, allo stato gelato o semicongelato, dei gelati.
-2 I preparati liquidi, conservabili, destinati alla fabbricazione di gelati o di gelati se-
+2 I preparati liquidi, conservabili, destinati alla fabbricazione di gelati o di gelati
 
-mifreddi, sono miscele sottoposte a trattamento col calore, con o senza aggiunta di
+semifreddi, sono miscele sottoposte a trattamento col calore, con o senza aggiunta di
 aromi, frutti, succhi di frutta, noci, cioccolata, ecc., che allo stato congelato o semicongelato danno dei gelati.
 3 Per i gelati, che vengono fabbricati secondo i capoversi 1 e 2, valgono le prescri-
 
@@ -6901,7 +7290,7 @@ zioni per i gelati secondo questo capitolo.
 Sezione 2: Caratterizzazione
 Art. 229
 
-... 197
+... 292
 
 1 Al posto della denominazione specifica «gelato» possono essere usate le corri-
 
@@ -6909,19 +7298,19 @@ spondenti denominazioni specifiche secondo gli articoli 221–227.
 2 Il gelato che reca il nome yogurt (p. es. gelato allo yogurt) deve contenere tanto
 
 yogurt da soddisfare le esigenze dell’articolo 70 capoverso 5.
-Art. 230198
+Art. 230293
 
-197
-198
+292
+293
+
+100
 
 Abrogato dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
 Abrogato dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-
-93
-
-817.02
 
 Ordinanza sulle derrate alimentari
+
+817.02
 
 Capitolo 24: Succo di frutta, nettare di frutta
 Sezione 1: Succo di frutta
@@ -6982,22 +7371,22 @@ e.
 
 il tenore di alcool etilico non dev’essere superiore a 0,5 per cento in volume;
 
-f.199 l’aggiunta di zucchero, glucosio o fruttosio, a eccezione dei succhi di mela,
+f.294 l’aggiunta di zucchero, glucosio o fruttosio, a eccezione dei succhi di mela,
 pera e uva, è permessa alle seguenti condizioni:
 1. per la correzione di una carenza naturale di sorte di zuccheri: 15 g per
 litro al massimo (in sostanza secca),
-199
-
-94
+294
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
+101
+
+817.02
+
 Ordinanza sulle derrate alimentari
 
 2.
-
-817.02
 
 per ottenere un sapore dolce: 100 g per litro al massimo (in sostanza
 secca); nel caso dei succhi di limone, limetta, bergamotto nonché ribes
@@ -7009,7 +7398,8 @@ lo zuccheraggio e l’acidificazione di un medesimo succo di frutta si escludono
 
 h.
 
-l’aroma di succo di frutta ricostituito deve venir ripristinato mediante le sostanze aromatiche volatili, che erano state raccolte nel corso della concentrazione del succo originale.
+l’aroma di succo di frutta ricostituito deve venir ripristinato mediante le
+sostanze aromatiche volatili, che erano state raccolte nel corso della concentrazione del succo originale.
 
 2 Per il succo concentrato, disidratato e diluito, destinato alla consegna diretta ai
 
@@ -7025,7 +7415,8 @@ le sostanze aromatiche raccolte nel corso della concentrazione o della disidrata
 
 c.
 
-per il succo di frutta diluito la parte di succo di frutta nel prodotto finale deve essere di almeno 50 per cento in massa;
+per il succo di frutta diluito la parte di succo di frutta nel prodotto finale
+deve essere di almeno 50 per cento in massa;
 
 d.
 
@@ -7042,14 +7433,15 @@ frutti»). È pure permessa l’indicazione delle singole sorte di succhi di fru
 decrescente di quantità (p. es. «succo di arancia e di albicocca»).
 2 Le mescolanze di succhi di mela e di pera possono essere designate come «succo
 
-di frutti a granelli», «succo di frutti» oppure «sidro dolce».200
+di frutti a granelli», «succo di frutti» oppure «sidro dolce».295
 3 Per i succhi di frutta ai quali sono state aggiunte sorte di zuccheri allo scopo di
 
 adolcirli, la denominazione specifica deve venir completata dalla menzione «zuccherato» o «con aggiunta di zucchero», seguita dall’indicazione della quantità massima
-delle sorte di zuccheri aggiunte.201
+delle sorte di zuccheri aggiunte.296
 4 Se nella denominazione specifica viene menzionata una sorta di frutta (p. es.
 
-«succo di mele Gravenstein»), il suo contenuto di succo nel prodotto finito deve essere di almeno 80 per cento in massa.
+«succo di mele Gravenstein»), il suo contenuto di succo nel prodotto finito deve
+essere di almeno 80 per cento in massa.
 5 Per il succo di frutta disidratato il termine «disidratato» o «essiccato» può essere
 
 sostituito con «in polvere» e completato o sostituito con l’indicazione del trattamento speciale applicato (p. es. «liofilizzato»).
@@ -7058,14 +7450,14 @@ Art. 234
 Ulteriore caratterizzazione
 
 Oltre alle indicazioni secondo l’articolo 22 vanno aggiunti:
-200
-201
+295
+296
+
+102
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-
-95
 
 817.02
 
@@ -7082,20 +7474,20 @@ per il succo di frutta diluito, il tenore minimo di succo di frutta, di polpa di
 frutta oppure di una mescolanza di tali componenti, accanto alla denominazione specifica.
 
 Sezione 2: Nettare di frutta
-Art. 235202
+Art. 235297
 
 Definizione
 
-Il nettare di frutta è un prodotto non fermentato ma fermentiscibile, fabbricato mediante diluizione con acqua potabile di succo di frutta, succo di frutta concentrato,
-polpa di frutta, polpa di frutta concentrata o di una loro mescolanza con aggiunta di
-sorte di zuccheri.
+Il nettare di frutta è un prodotto non fermentato ma fermentiscibile, fabbricato
+mediante diluizione con acqua potabile di succo di frutta, succo di frutta concentrato, polpa di frutta, polpa di frutta concentrata o di una loro mescolanza con aggiunta
+di sorte di zuccheri.
 Art. 236
 
 Esigenze minime e caratteristiche di composizione
 
-1 I prodotti finiti devono presentare, secondo la loro specie, i seguenti contenuti mi-
+1 I prodotti finiti devono presentare, secondo la loro specie, i seguenti contenuti
 
-nimi di succo di frutta o di polpa di frutta in per cento in massa:
+minimi di succo di frutta o di polpa di frutta in per cento in massa:
 a.
 
 frutti con succo acido non atto al consumo immediato:
@@ -7121,10 +7513,7 @@ lamponi
 fragole
 more
 mirtilli rossi (airelles)
-
-202
-
-96
+297
 
 25
 25
@@ -7150,6 +7539,8 @@ mirtilli rossi (airelles)
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
+103
+
 817.02
 
 Ordinanza sulle derrate alimentari
@@ -7161,7 +7552,13 @@ limoni e limette
 altri frutti di questa categoria
 b.
 
+50
+25
+25
+
 frutti con bassa acidità o molta polpa oppure frutti molto aromatici con succo non atto all’immediato consumo:
+per cento in massa
+
 mango
 banane
 goyave
@@ -7176,12 +7573,7 @@ mele cachou
 susine mombin rosse (Spondias purpurea)
 umbu (Spondias tuberosa Aroda)
 altri frutti di questa categoria
-
 c.
-
-50
-25
-25
 
 35
 25
@@ -7199,6 +7591,8 @@ c.
 25
 
 frutti con succo atto al consumo diretto:
+per cento in massa
+
 mele
 pere
 pesche
@@ -7215,32 +7609,30 @@ altri frutti di questa categoria
 
 2 Le sorte di zuccheri sono permesse fino al 20 per cento al massimo in massa del
 
-prodotto finito.203
+prodotto finito.298
 3 La miscelazione di nettari di frutti di una o più specie di frutti, eventualmente con
 
 aggiunta di succo di frutta o di polpa di frutta, è permessa. In tal caso la somma dei
 singoli quozienti (aliquota di succo di frutta e di polpa divisa per il tenore minimo
 del frutto corrispondente secondo il cpv. 1) dev’essere almeno 1.
-4 Le sorte di zuccheri possono essere sostituite completamente con miele; in tal caso
 
-la quantità massima di cui al capoverso 2 non può essere superata.204
-5 Le disposizioni dell’articolo 232 capoverso 1 lettere d e e sono applicabili per ana-
+298
 
-logia.
-
-203
+104
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-204 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-97
-
-817.02
 
 Ordinanza sulle derrate alimentari
 
+817.02
+
+4 Le sorte di zuccheri possono essere sostituite completamente con miele; in tal caso
+
+la quantità massima di cui al capoverso 2 non può essere superata.299
+5 Le disposizioni dell’articolo 232 capoverso 1 lettere d e e sono applicabili per ana-
+
+logia.
 Art. 237
 
 Denominazione specifica
@@ -7264,7 +7656,7 @@ Capitolo 25:
 Sciroppo di frutta, sciroppo con aromi, bevanda da tavola, gazosa,
 polvere e concentrato per la preparazione di bevande analcoliche
 Sezione 1: Sciroppo di frutta, sciroppo con aromi
-Art. 239205
+Art. 239300
 
 Definizioni
 
@@ -7284,30 +7676,30 @@ Esigenze minime e caratteristiche di composizione
 
 1 La sostanza secca solubile dello sciroppo deve costituire almeno il 60 per cento
 
-della massa. Lo sciroppo di frutta deve avere un tenore di frutti pari ad almeno il 30
-per cento della massa.206
-2 La miscelazione di diversi sciroppi di frutta o di diversi sciroppi con aromi è per-
-
-messa.
-3 Per lo sciroppo di frutta di agrumi è permesso utilizzare anche i componenti
-
-aromatici della buccia.
-4 Il tenore di alcool etilico della diluizione pronta al consumo non dev’essere supe-
-
-riore a 0,5 per cento in volume.
-205
+della massa. Lo sciroppo di frutta deve avere un tenore di frutti pari ad almeno il
+30 per cento della massa.301
+299
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-206 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+300 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+301 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
 
-98
+105
+
+817.02
 
 Ordinanza sulle derrate alimentari
 
-Art. 241
+2 ...302
+3 Per lo sciroppo di frutta di agrumi è permesso utilizzare anche i componenti aro-
 
-817.02
+matici della buccia.
+4 Il tenore di alcool etilico della diluizione pronta al consumo non dev’essere supe-
+
+riore a 0,5 per cento in volume.
+Art. 241
 
 Denominazione specifica
 
@@ -7318,7 +7710,7 @@ quantità (p. es. «Sciroppo di arance-albicocche»).
 2 Allo sciroppo con aromi si applica per analogia il capoverso 1. Lo sciroppo secon-
 
 do l’articolo 239 capoverso 3 può essere denominato «sciroppo di granatina» o
-«granatina».207
+«granatina».303
 
 Sezione 2: Bevanda da tavola con succo di frutta
 Art. 242
@@ -7326,7 +7718,7 @@ Art. 242
 Definizione
 
 La bevanda da tavola con succo di frutta è una bevanda fabbricata mediante diluizione con acqua potabile o con acqua minerale naturale di succo di frutta, succo di
-frutta concentrato o sciroppo di frutta. È ammessa l’aggiunta di sorte di zuccheri.208
+frutta concentrato o sciroppo di frutta. È ammessa l’aggiunta di sorte di zuccheri.304
 Art. 243
 
 Esigenze minime e caratteristiche di composizione
@@ -7342,10 +7734,26 @@ Art. 244
 
 Denominazione specifica
 
-1 Se una bevanda da tavola contiene parecchie specie di succo di frutta, ciò deve ri-
+1 Se una bevanda da tavola contiene parecchie specie di succo di frutta, ciò deve
 
-sultare chiaramente dalla denominazione specifica (p. es. «bevanda da tavola con
+risultare chiaramente dalla denominazione specifica (p. es. «bevanda da tavola con
 succhi di frutti»). È permessa l’indicazione delle specie di succhi di frutti utilizzate
+
+302
+303
+
+Abrogato dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+304 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+106
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 in ordine decrescente delle quantità (p. es. «bevanda da tavola con succo di arance
 ed albicocche»).
 2 Se nella fabbricazione del prodotto viene utilizzata un’acqua minerale naturale,
@@ -7356,20 +7764,6 @@ Art. 245
 Ulteriore caratterizzazione
 
 Le indicazioni secondo l’articolo 22 vanno completate con:
-
-207
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-208 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-99
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 a.
 
 l’indicazione della parte di succo di frutta nel prodotto finito, in per cento in
@@ -7381,7 +7775,7 @@ una menzione «contiene anidride carbonica», accanto alla denominazione
 specifica, per i prodotti che contengono oltre a 2 g/l di anidride carbonica.
 
 Sezione 3: Gazosa
-Art. 246209
+Art. 246305
 
 Definizione
 
@@ -7394,46 +7788,48 @@ Esigenze minime e caratteristiche di composizione
 
 1 La gazzosa con anidride carbonica deve contenere almeno 2 g di anidride carboni-
 
-ca per litro.210
+ca per litro.306
 2 Il tenore di alcool etilico non dev’essere superiore a 0,5 per cento in volume.
 3 Le gazose con caffeina non devono contenere più di 150 mg di caffeina per litro.
-4 Le gazose con chinina non devono contenere più di 80 mg di chinina per litro,
+4 Le gazose con chinina non devono contenere più di 80 mg di chinina per litro, cal-
 
-calcolata come chinina cloridrato.
+colata come chinina cloridrato.
 Art. 248
 
 Denominazione specifica
 
 1 Se la parte di succo di frutta è di almeno 4 per cento in massa, nella denominazione
 
-specifica si può indicare il tenore di succo di frutta (p. es. «gazosa con succo di limone»). Il tenore di succo di frutta nel prodotto finito va indicato in per cento in
+specifica si può indicare il tenore di succo di frutta (p. es. «gazosa con succo di
+limone»). Il tenore di succo di frutta nel prodotto finito va indicato in per cento in
 massa, accanto alla denominazione specifica.
 2 Se la parte di succo è inferiore a 4 per cento in massa la denominazione specifica è
 
 per esempio «gazosa con aroma di limone»; in tal caso tutta la denominazione specifica deve figurare in caratteri di uguale grandezza.
+305
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+306 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+107
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 3 Se per la fabbricazione è stata usata un’acqua minerale naturale invece di acqua
 potabile, il prodotto può essere designato come «acqua da tavola» (p. es. «acqua da
 tavola con succo di limone» rispettivamente «con aroma di limone»). È vietata l’indicazione dell’analisi dettagliata dell’acqua minerale.
 4 Se il prodotto contiene diverse specie di succo di frutta o aromi ciò deve risultare
 
 chiaramente dalla denominazione specifica (p. es. «gazosa con succhi di frutti»
-rispettivamente «gazosa con aromi di frutti»). È permessa l’indicazione delle singole specie di succhi di frutti od aromi in ordine decrescente di quantità (p. es. «gazosa
-209
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-210 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-100
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
+rispettivamente «gazosa con aromi di frutti»). È permessa l’indicazione delle singole
+specie di succhi di frutti od aromi in ordine decrescente di quantità (p. es. «gazosa
 con succo di arancio e di limone» rispettivamente «gazosa con aroma di arancia e di
 limone»).
-5 La gazzosa senza anidride carbonica dev’essere caratterizzata come tale.211
+5 La gazzosa senza anidride carbonica dev’essere caratterizzata come tale.307
 
 Art. 249
 
@@ -7443,8 +7839,7 @@ Oltre alle indicazioni secondo l’articolo 22 devono figurare:
 a.
 
 una menzione come «contiene caffeina», accanto alla denominazione specifica, per i prodotti con un tenore di caffeina superiore a 30 mg per litro; se il
-tenore di caffeina di una bevanda, che abitualmente contiene caffeina, è inferiore ad 1 mg per litro, ciò va fatto rilevare, accanto alla denominazione
-specifica (p. es. con la menzione «senza caffeina»);
+tenore di caffeina di una bevanda, che abitualmente contiene caffeina, è inferiore ad 1 mg per litro, ciò va fatto rilevare, accanto alla denominazione specifica (p. es. con la menzione «senza caffeina»);
 
 b.
 
@@ -7466,9 +7861,23 @@ Le bevande da tavola con latte, siero di latte, latticello o altri prodotti di l
 prodotti fabbricati diluendo latte fermentato o non fermentato, latte parzialmente
 scremato, latte magro, latte di burro, latticello o siero di latte con acqua potabile
 oppure acqua minerale naturale ed eventualmente con aggiunta di altri ingredienti
-come sorte di zuccheri, succo di frutta o estratti vegetali.212 Essi possono essere
+come sorte di zuccheri, succo di frutta o estratti vegetali.308 Essi possono essere
 limpidi o torbidi.
+
+307
+308
+
+108
+
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
 Art. 251
+
+817.02
 
 Esigenze minime e caratteristiche di composizione
 
@@ -7478,19 +7887,6 @@ di almeno 10 per cento in massa, quella di siero di latte di almeno 20 per cento
 massa e quella di latticello di almeno 25 per cento in massa.
 2 L’aggiunta di anidride carbonica è permessa.
 3 Il tenore di alcool etilico non dev’essere superiore a 0,5 per cento in volume.
-
-211
-212
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-101
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 Art. 252
 
@@ -7540,6 +7936,13 @@ secondo gli articoli 231 capoverso 5, 235, 242, 246 oppure 250.
 2 Le polveri possono contenere idrogencarbonato di potassio o di sodio per produrre
 
 anidride carbonica.
+
+109
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Art. 256
 
 Denominazione specifica
@@ -7547,12 +7950,6 @@ Denominazione specifica
 Invece della denominazione specifica «polvere per la preparazione di una gazosa»
 oppure «concentrato per la preparazione di una gazosa», possono essere usate anche
 combinazioni di parole come «polvere effervescente» oppure «polvere per gazosa».
-
-102
-
-Ordinanza sulle derrate alimentari
-
-817.02
 
 Capitolo 26: Succo di verdura
 Art. 257
@@ -7598,27 +7995,30 @@ c.
 
 sono permessi come ingredienti:
 1. sale commestibile,
-2.213 sorte di zuccheri o miele fino a un totale di 50 g per kg,
+2.309 sorte di zuccheri o miele fino a un totale di 50 g per kg,
 3. spezie, erbe ed estratti da essi ricavati,
-4. succhi di frutti,
-5. latticello o siero di latte aventi subìto una fermentazione acidolattica,
-fino a 100 g/kg.
 
-2 Per il succo di verdura concentrato ed il succo di verdura diluito, destinati alla
+309
 
-consegna immediata ai consumatori, valgono le seguenti esigenze:
-
-213
+110
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-103
+Ordinanza sulle derrate alimentari
+
+4.
+5.
 
 817.02
 
-Ordinanza sulle derrate alimentari
+succhi di frutti,
+latticello o siero di latte aventi subìto una fermentazione acidolattica,
+fino a 100 g/kg.
 
+2 Per il succo di verdura concentrato ed il succo di verdura diluito, destinati alla con-
+
+segna immediata ai consumatori, valgono le seguenti esigenze:
 a.
 
 per un concentrato di succo di verdura il tenore di sostanza secca solubile
@@ -7668,23 +8068,26 @@ aggiunte al concentrato per ottenere la densità originale del corrispondente
 succo di verdura; per i concentrati di pomodoro questa indicazione può essere sostituita dalla menzione del tenore minimo della sostanza secca derivante
 dal pomodoro in per cento in massa oppure dalle seguenti indicazioni:
 – «semplice concentrato»
+per almeno il 12 per cento in massa di
+sostanza secca,
 – «doppio concentrato»
-– «triplo concentrato»
+per almeno il 24 per cento in massa di
+sostanza secca,
 
-b.
+111
 
-104
-
-per almeno il 12 per cento in massa di sostanza secca,
-per almeno il 24 per cento in massa di sostanza secca,
-per almeno il 36 per cento in massa di sostanza secca;
-
-per il succo di verdura diluito: l’indicazione della parte di succo di verdura
-nel prodotto finito, in per cento in massa, accanto alla denominazione specifica.
+817.02
 
 Ordinanza sulle derrate alimentari
 
-817.02
+– «triplo concentrato»
+b.
+
+per almeno il 36 per cento in massa di
+sostanza secca;
+
+per il succo di verdura diluito: l’indicazione della parte di succo di verdura
+nel prodotto finito, in per cento in massa, accanto alla denominazione specifica.
 
 2 La polpa di pomodoro concentrata può essere designata come «purea di pomodoro» o «concentrato di pomodoro».
 
@@ -7692,7 +8095,7 @@ Capitolo 27:
 Confettura, gelatina, marmellata di frutta, crema di marroni e prodotto
 da spalmare
 Sezione 1: Definizioni
-Art. 261214
+Art. 261310
 
 Confetture e gelatine
 
@@ -7710,9 +8113,9 @@ Confettura semplice e confettura extra
 
 1 Per confettura semplice s’intende la mescolanza, portata alla consistenza appro-
 
-priata, di sorte di zuccheri e di polpa o di purea di una o più specie di frutti.215
+priata, di sorte di zuccheri e di polpa o di purea di una o più specie di frutti.311
 2 Per confettura extra s’intende la mescolanza, portata alla consistenza gelificata
-appropriata, di sorte di zuccheri e di polpa o di purea di una o più specie di frutti.216
+appropriata, di sorte di zuccheri e di polpa o di purea di una o più specie di frutti.312
 Non possono venir utilizzati mele, pere, susine a nocciolo aderente, meloni, angurie,
 uva, zucche, cetrioli e pomodori.
 
@@ -7722,80 +8125,73 @@ Gelatina semplice e gelatina extra
 
 1 Per gelatina s’intende la mescolanza, sufficientemente gelificata, di sorte di zuc-
 
-cheri nonché di succo o di estratti acquosi di una o più specie di frutti.217
-2 Per gelatina extra s’intende la mescolanza, sufficientemente gelificata, di sorte di
+cheri nonché di succo o di estratti acquosi di una o più specie di frutti.313
 
-di zuccheri nonché di succo o di estratti acquosi di una o più specie di frutti.218
-Mele, pere, prugne a nocciolo aderente, meloni, angurie, uve, zucche, cetrioli e
-pomodori non possono essere utilizzati.
-
-214
-215
-216
-217
-218
+310
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+311 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+312 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+313 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-105
+112
+
+Ordinanza sulle derrate alimentari
 
 817.02
 
-Art. 264
+2 Per gelatina extra s’intende la mescolanza, sufficientemente gelificata, di sorte di
 
-Ordinanza sulle derrate alimentari
+di zuccheri nonché di succo o di estratti acquosi di una o più specie di frutti.314
+Mele, pere, prugne a nocciolo aderente, meloni, angurie, uve, zucche, cetrioli e
+pomodori non possono essere utilizzati.
+Art. 264
 
 Marmellata, marmellata-gelatina
 
 1 Per marmellata s’intende la mescolanza, portata alla consistenza gelificata appro-
 
-priata, di sorte di zuccheri con polpa, purea, succo, estratti acquosi o bucce di agrumi.219
+priata, di sorte di zuccheri con polpa, purea, succo, estratti acquosi o bucce di agrumi.315
 2 Per marmellata-gelatina s’intende il prodotto esente totalmente da sostanze inso-
 
 lubili, salvo eventuali esigui quantitativi di buccia tagliata finemente.
-Art. 265220
+Art. 265316
 
 Crema di marroni
 
 Per crema di marroni o purea di castagne s’intende la mescolanza, portata alla consistenza appropriata, di sorte di zuccheri con la purea della castagna nobile.
-Art. 266221
+Art. 266317
 
 Prodotto da spalmare sul pane
 
 Per prodotto da spalmare sul pane s’intende una derrata alimentare ottenuta da
 ingredienti quali la purea di frutti, il concentrato di succhi di frutta o la pasta di noci
 che, per la sua consistenza, si presta a essere spalmata sul pane. Non rientrano in
-questa categoria burro, margarina, minarina, grasso spalmabile e pasta da spalmare
-lattiera, confettura, gelatina, marmellata, marmellata-gelatina e marmellata di panetteria.
-Art. 266a222
+questa categoria le derrate alimentari già descritte nella presente ordinanza sotto una
+denominazione specifica.318
+Art. 266a319
 
 Marmellata di panetteria
 
 Per marmellata di panetteria s’intende una pasta a base di frutta o un preparato a
 base di frutta e altri ingredienti, adatta alla farcitura di articoli di panetteria o di
 pasticceria.
-Art. 266b223
+Art. 266b320
 
 Confettura di latte
 
 La confettura di latte (confiture de lait) è un prodotto dal sapore di caramello ottenuto addensando latte e zucchero fino a ottenere una consistenza pastosa.
-
-219
-220
-221
-222
-223
-
-106
+314
+315
+316
+317
+318
+319
+320
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
@@ -7803,13 +8199,19 @@ Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 200
 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo del per. giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
 Introdotto dal n. I dell’O del 19 dic. 2002 (RU 1998 108) e nuovo testo giusta il n. I
 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
-Ordinanza sulle derrate alimentari
+113
 
 817.02
+
+Ordinanza sulle derrate alimentari
 
 Sezione 2: Esigenze minime e caratteristiche di composizione
 Art. 267
@@ -7835,9 +8237,9 @@ d.
 
 frutto di granadiglia (frutto della passione): 60 g.
 
-2 Per la gelatina i quantitativi indicati al capoverso 1 vengono calcolati previa de-
+2 Per la gelatina i quantitativi indicati al capoverso 1 vengono calcolati previa dedu-
 
-duzione del peso dell’acqua utilizzata per la preparazione degli estratti acquosi.
+zione del peso dell’acqua utilizzata per la preparazione degli estratti acquosi.
 Art. 268
 
 Confettura extra e gelatina extra
@@ -7869,7 +8271,8 @@ Art. 269
 
 Marmellata
 
-La quantità di agrumi utilizzata per la fabbricazione di 1000 g di prodotto finito dev’essere di almeno 200 g. Di essi almeno 75 g devono provenire dall’endocarpo.
+La quantità di agrumi utilizzata per la fabbricazione di 1000 g di prodotto finito
+dev’essere di almeno 200 g. Di essi almeno 75 g devono provenire dall’endocarpo.
 Art. 270
 
 Crema di marroni (purea di castagne)
@@ -7890,21 +8293,19 @@ acqua potabile;
 b.
 
 oli e grassi commestibili quali agenti antischiuma;
-107
 
-817.02
+114
 
 Ordinanza sulle derrate alimentari
 
 c.
 
+817.02
+
 miele, melassa di zucchero o zucchero bruno;
 
-d.
-
-bevande spiritose, vino e vino liquoroso, noci, nocciole, mandorle, miele,
-erbe aromatiche, spezie;
-
+d.321 bevande spiritose, vino e vino liquoroso, noci, nocciole, mandorle, erbe
+aromatiche, spezie;
 e.
 
 altri, sempre che influiscano sul sapore.
@@ -7914,15 +8315,10 @@ altri, sempre che influiscano sul sapore.
 a.
 
 prodotti contenenti pectina, ottenuti da residui essiccati di mele spremute o
-da bucce essiccate di agrumi oppure da loro mescolanze, mediante trattamento con acido diluito e successiva neutralizzazione parziale con sali di sodio o potassio; a tutti i prodotti descritti negli articoli 262–264;
+da bucce essiccate di agrumi oppure da loro mescolanze, mediante trattamento con acido diluito e successiva neutralizzazione parziale con sali di
+sodio o potassio; a tutti i prodotti descritti negli articoli 262–264;
 
-b.
-
-vaniglia ed estratti di vaniglia a:
-1. confettura extra, confettura semplice, confettura, gelatina extra, gelatina
-semplice e gelatina, se sono fabbricati con mele, cotogne o rosa canina,
-2. crema di marroni;
-
+b.322 vaniglia ed estratti di vaniglia ai prodotti descritti agli articoli 261–265;
 c.
 
 scorze di agrumi e foglie di Pelargonium odoratissimum: alla confettura
@@ -7965,17 +8361,23 @@ c.
 
 concentrazione, a condizione che essi siano tecnicamente adatti.
 
-2 Le albicocche destinate alla fabbricazione della confettura semplice possono su-
+2 Le albicocche destinate alla fabbricazione della confettura semplice possono subi-
 
-bire, oltre alla liofilizzazione, altri trattamenti di disidratazione.
+re, oltre alla liofilizzazione, altri trattamenti di disidratazione.
 3 Le bucce di agrumi possono venir conservate in salamoia.
 4 Lo zenzero può essere conservato per essiccazione o in sciroppo.
 
-108
+321
 
-Ordinanza sulle derrate alimentari
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+322 Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+
+115
 
 817.02
+
+Ordinanza sulle derrate alimentari
 
 Sezione 4: Caratterizzazione
 Art. 273
@@ -7996,14 +8398,16 @@ l’indicazione «fabbricato con ... g di frutti ogni 100 g di prodotto finito»
 qualora vengano utilizzati:
 1. polpa, purea, succo ed estratti acquosi nella fabbricazione di confettura
 extra, confettura semplice, gelatina extra, gelatina semplice e crema di
-marroni (purea di castagne), nella misura in cui è necessario, dopo deduzione del peso dell’acqua usata per la preparazione degli estratti acquosi,
+marroni (purea di castagne), nella misura in cui è necessario, dopo
+deduzione del peso dell’acqua usata per la preparazione degli estratti
+acquosi,
 2. agrumi nella fabbricazione di marmellata;
 
 b.
 
-l’indicazione «tenore totale di zucchero: ... g per 100 g», in cui il numero indicato rappresenta il valore rifrattometrico del prodotto finito, misurato a 20
-°C; nella determinazione rifrattometrica è ammessa una differenza di ± 3 per
-cento in massa;
+l’indicazione «tenore totale di zucchero: ... g per 100 g», in cui il numero indicato rappresenta il valore rifrattometrico del prodotto finito, misurato a
+20 °C; nella determinazione rifrattometrica è ammessa una differenza di ± 3
+per cento in massa;
 
 c.
 
@@ -8033,17 +8437,17 @@ di specie di frutti utilizzate oppure dalla menzione «frutti».
 
 designate in modo corrispondente.
 
-109
-
-817.02
+116
 
 Ordinanza sulle derrate alimentari
 
+817.02
+
 Capitolo 28:
 Acqua potabile, acqua sorgiva, acqua minerale naturale e artificiale,
-acqua gasata224
-Sezione 1: Acqua potabile225
-Art. 275226
+acqua gasata323
+Sezione 1: Acqua potabile324
+Art. 275325
 
 Definizione
 
@@ -8055,7 +8459,7 @@ contatto con derrate alimentari.
 
 servare prodotti e sostanze destinate all’uso umano, dev’essere potabile qualora la
 qualità dell’acqua possa pregiudicare l’idoneità al consumo del prodotto finale.
-Art. 275a227
+Art. 275a326
 
 Esigenze minime
 
@@ -8067,52 +8471,52 @@ chimico e fisico.
 utilizzata:
 a.
 
-soddisfa i requisiti igienici e microbiologici stabiliti dal DFI per l’acqua potabile;
+soddisfa i requisiti igienici e microbiologici stabiliti dal DFI per l’acqua
+potabile;
 
 b.
 
-non supera i valori limite e di tolleranza dei componenti e delle sostanze estranee fissati dal DFI per l’acqua potabile; e
+non supera i valori limite e di tolleranza dei componenti e delle sostanze
+estranee fissati dal DFI per l’acqua potabile; e
 
 c.
 
 è ineccepibile dal punto di vista del gusto, dell’odore e dell’aspetto.
 
-Art. 275b228
+Art. 275b327
 
 Ghiaccio, vapore acqueo
 
 Il ghiaccio e il vapore acqueo utilizzati per gli scopi secondo l’articolo 275 devono
 essere prodotti con acqua potabile.
-Art. 275c229
+
+323
+324
+325
+326
+327
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+117
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Art. 275c328
 
 Caratterizzazione
 
 Sui recipienti di acqua potabile che vengono consegnati ai consumatori non possono
 figurare:
-
-224
-225
-226
-227
-228
-229
-
-110
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 a.
 
 allusioni a luoghi o nomi di sorgenti nonché disegni, raffigurazioni o designazioni che possano dare adito a confusioni con un’acqua minerale naturale
@@ -8122,7 +8526,7 @@ b.
 
 allusioni pregiative concernenti la salute.
 
-Art. 275d230
+Art. 275d329
 
 Informazioni
 
@@ -8138,15 +8542,14 @@ Impianti, mezzi e procedimenti per acqua potabile
 trattamento, adduzione, accumulazione o distribuzione di acqua potabile, che viene
 fornita a terzi), lo deve preventivamente notificare alla competente autorità esecutiva
 cantonale.
-2 Gli impianti, gli apparecchi e le installazioni devono essere costruiti, ampliati
+2 Gli impianti, gli apparecchi e le installazioni devono essere costruiti, ampliati o
 
-o modificati secondo le regole riconosciute della tecnica. Il proprietario è obbligato a
-farli sorvegliare e mantenere regolarmente da parte di persone appositamente
-istruite.231
+modificati secondo le regole riconosciute della tecnica. Il proprietario è obbligato a
+farli sorvegliare e mantenere regolarmente da parte di persone appositamente istruite.330
 3 Gli impianti, gli apparecchi, le installazioni e i procedimenti per la preparazione
 
 dell’acqua potabile possono essere utilizzati soltanto se l’acqua potabile trattata
-soddisfa sempre le esigenze di cui all’articolo 275a.232
+soddisfa sempre le esigenze di cui all’articolo 275a.331
 4 Necessitano di un’autorizzazione dell’Ufficio federale:
 
 a.
@@ -8159,34 +8562,34 @@ le sostanze chimiche aggiunte durante la preparazione dell’acqua potabile;
 
 c.
 
-i procedimenti per la preparazione dell’acqua potabile.233
+i procedimenti per la preparazione dell’acqua potabile.332
 
-Sezione 2:234 Acqua minerale naturale
-Art. 277
+328
+329
+330
+
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+331 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+332 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+118
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+Sezione 2: Acqua sorgiva333
+Art. 277334
 
 Definizione
 
 L’acqua sorgiva è un’acqua potabile imbottigliata alla sorgente, non trattata o trattata soltanto con il procedimento permesso per l’acqua minerale naturale.
-
-230
-231
-
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-232 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-233 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-234 Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-111
-
-817.02
-
-Art. 278
-
-Ordinanza sulle derrate alimentari
+Art. 278335
 
 Esigenze minime e caratteristiche di composizione
 
@@ -8198,17 +8601,17 @@ esigenze di purezza applicabili all’acqua potabile. Deve soddisfare inoltre le
 additivi. Sono eccettuati i procedimenti secondo l’articolo 281 capoverso 2.
 3 All’acqua sorgiva sono applicabili per analogia gli articoli 285 e 286.
 
-Art. 278a
+Art. 278a336
 
 Caratterizzazione
 
 1 La denominazione specifica dell’acqua sorgiva è «acqua sorgiva».
 2 A complemento delle indicazioni secondo l’articolo 22 capoverso 1 devono figura-
 
-re il nome della sorgente e il luogo in cui scaturisce. L’articolo 283 capoversi 3
-e 5-7 è applicabile anche all’acqua sorgiva. La denominazione specifica «acqua
-sorgiva con aggiunta di anidride carbonica» è ammessa se all’acqua sorgiva è stata
-aggiunta anidride carbonica.
+re il nome della sorgente e il luogo in cui scaturisce. L’articolo 283 capoversi 3 e 5–
+7 è applicabile anche all’acqua sorgiva. La denominazione specifica «acqua sorgiva
+con aggiunta di anidride carbonica» è ammessa se all’acqua sorgiva è stata aggiunta
+anidride carbonica.
 3 Per l’acqua sorgiva sono vietate indicazioni o presentazioni che possano dare adito
 
 a confusioni con un’acqua minerale naturale. Ciò vale anche per immagini, nomi di
@@ -8216,8 +8619,25 @@ fantasia, ragioni sociali e materiale pubblicitario. Sono vietate in particolare
 denominazione «acqua minerale» o denominazioni simili contenenti il termine
 «minerale».
 
-Sezione 3:235 Acqua minerale naturale
-Art. 279236
+333
+
+Introdotta dal n. I dell’O del 27 mar. 2002 (RU 2002 573).Nuovo testo giusta il n. I dell’O
+del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+334 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+335 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+336 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+119
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Sezione 3:337 Acqua minerale naturale
+Art. 279338
 
 Definizione e campo di applicazione
 
@@ -8237,18 +8657,6 @@ Esigenze minime
 
 gica, per la natura e la quantità dei componenti minerali, per la sua purezza originale, nonché per la composizione, la temperatura e la portata, che devono rimanere
 costanti nei limiti delle oscillazioni naturali. Ciò deve essere stabilito con procedimenti scientifici riconosciuti, secondo i criteri seguenti:
-
-235
-236
-
-112
-
-Originario sez. 2.
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
 a.
 
 geologici ed idrogeologici;
@@ -8260,8 +8668,6 @@ fisici, chimici e fisico-chimici;
 c.
 
 microbiologici.
-
-817.02
 
 2 Il DFI fissa in un’ordinanza (allegato 1) la natura e l’estensione delle analisi e delle
 
@@ -8292,7 +8698,20 @@ c.
 
 l’aggiunta di anidride carbonica;
 
+337
+338
+
+120
+
+Originario sez. 2.
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
 d.
+
+817.02
 
 altri trattamenti, che:
 1. sono assolutamente necessari,
@@ -8321,13 +8740,7 @@ b.
 «acqua minerale naturale addizionata di anidride carbonica della stessa sorgente», se il suo tenore di anidride carbonica proviene dalla stessa sorgente
 ed è più elevato, dopo l’imbottigliamento, di quello alla sorgente;
 
-113
-
-817.02
-
 c.
-
-Ordinanza sulle derrate alimentari
 
 «acqua minerale naturale con aggiunta di anidride carbonica», se all’acqua
 minerale viene aggiunta dell’anidride carbonica non proveniente dalla stessa
@@ -8342,7 +8755,8 @@ nazione specifica deve essere completata con la menzione «totalmente sgasata» 
 indicazioni seguenti:
 a.
 
-«debolmente mineralizzata», se il tenore di sali minerali, calcolato come residuo fisso, non supera 500 mg/l;
+«debolmente mineralizzata», se il tenore di sali minerali, calcolato come
+residuo fisso, non supera 500 mg/l;
 
 b.
 
@@ -8377,6 +8791,11 @@ i.
 
 «contenente bicarbonato» o «contenente idrogencarbonato», se il tenore di
 idrogencarbonato è superiore a 600 mg/l;
+121
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 k.
 
@@ -8407,22 +8826,12 @@ Ulteriore caratterizzazione
 1 Sui recipienti, a complemento delle indicazioni secondo l’articolo 22 capoverso 1,
 
 deve figurare il luogo in cui scaturisce la sorgente.
-2 L’elenco degli ingredienti (art. 28) dev’essere sostituito da:237
-
-237
-
-114
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
-817.02
+2 L’elenco degli ingredienti (art. 28) dev’essere sostituito da:339
 
 a.
 
-indicazione dei quantitativi delle componenti caratteristiche dell’acqua minerale naturale; oppure
+indicazione dei quantitativi delle componenti caratteristiche dell’acqua
+minerale naturale; oppure
 
 b.
 
@@ -8435,12 +8844,13 @@ lettera a o trattata secondo la lettera d, dev’essere indicata la natura del t
 
 diverse sorgenti, che si differenzia nella mineralizzazione totale oppure nel tipo di
 mineralizzazione, dev’essere aggiunto il nome della sorgente.
-5 L’acqua minerale della stessa sorgente non può essere messa in commercio con di-
+5 L’acqua minerale della stessa sorgente non può essere messa in commercio con
 
-versi marchi o nomi di fantasia.
+diversi marchi o nomi di fantasia.
 6 Se le etichette o le scritte sui recipienti di vendita di acqua minerale naturale reca-
 
-no un nome di fantasia, deve figurare anche il luogo o il nome della sorgente in caratteri almeno della stessa grandezza ed in modo ugualmente visibile del nome di
+no un nome di fantasia, deve figurare anche il luogo o il nome della sorgente in
+caratteri almeno della stessa grandezza ed in modo ugualmente visibile del nome di
 fantasia. Ciò vale anche per la pubblicità.
 7 Le disposizioni sulla caratterizzazione del valore nutritivo (art. 36) non sono appli-
 
@@ -8451,7 +8861,19 @@ Menzione di proprietà particolari
 
 La menzione «indicata per un’alimentazione povera di sodio» è permessa, se il tenore di sodio è inferiore a 20 mg/l. Ulteriori menzioni di tal genere sono permesse, se è
 comprovata una particolare azione fisiologica rispetto ad una normale acqua potabile.
+
+339
+
+122
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
 Art. 285
+
+817.02
 
 Captazione e riempimento
 
@@ -8469,14 +8891,7 @@ mento unicamente mediante condotte. Non è permesso l’ulteriore trasporto in a
 4 I recipienti dell’acqua minerale naturale devono essere muniti di una chiusura che
 
 impedisca una falsificazione od una contaminazione.
-
-115
-
-817.02
-
 Art. 286
-
-Ordinanza sulle derrate alimentari
 
 Controllo
 
@@ -8491,7 +8906,7 @@ Le acque minerali naturali estere possono essere fornite in Svizzera ai consumat
 unicamente se la competente autorità del Paese di provenienza attesta che le acque
 soddisfano le disposizioni degli articoli 279–281, 285 cpv. 2–4 e 286.
 
-Sezione 4:238 Acqua minerale artificiale
+Sezione 4:340 Acqua minerale artificiale
 Art. 288
 
 Definizione
@@ -8500,47 +8915,47 @@ L’acqua minerale artificiale è un’acqua potabile, alla quale sono stati agg
 minerale naturale, acque madri saline, sali naturali di sorgente od imitazioni di tali
 miscele saline. Anche un’acqua minerale naturale, alla quale sono stati aggiunti sali
 minerali, è considerata come acqua minerale artificiale.
+
+340
+
+Originario sez. 3.
+
+123
+
+817.02
+
 Art. 289
+
+Ordinanza sulle derrate alimentari
 
 Requisiti minimi e caratteristiche di composizione
 
 1 L’acqua minerale artificiale deve soddisfare, alla consegna ai consumatori, i requi-
 
 siti di purezza valevoli per l’acqua potabile. Deve soddisfare inoltre le esigenze igieniche fissate dal DFI per le acque minerali artificiali.
-2 All’acqua minerale artificiale possono essere aggiunti solo sali puri di sodio, po-
+2 All’acqua
 
-tassio, calcio o magnesio, dell’acido carbonico, dell’acido cloridrico o dell’acido
+minerale artificiale possono essere aggiunti solo sali puri di sodio,
+potassio, calcio o magnesio, dell’acido carbonico, dell’acido cloridrico o dell’acido
 solforico, ma non come idrogensolfati. È permessa l’aggiunta di anidride carbonica.
 Art. 290
 
 Denominazione specifica
 
 La denominazione specifica è: «acqua minerale artificiale»; queste due ultime parole
-devono figurare sull’imballaggio in caratteri di uguale grandezza e colore, immediatamente una accanto all’altra. Un’acqua minerale artificiale che contiene almeno 600
-mg/l di idrogencarbonato di sodio può essere designata come «acqua di soda».
+devono figurare sull’imballaggio in caratteri di uguale grandezza e colore, immediatamente una accanto all’altra. Un’acqua minerale artificiale che contiene almeno
+600 mg/l di idrogencarbonato di sodio può essere designata come «acqua di soda».
 Art. 291
 
 Ulteriore caratterizzazione
 
-1 Se ad un’acqua minerale artificiale è stata aggiunta dell’anidride carbonica in mi-
+1 Se ad un’acqua minerale artificiale è stata aggiunta dell’anidride carbonica in
 
-sura superiore a 2 g/l, accanto alla denominazione specifica deve figurare una menzione «contiene anidride carbonica».
-2 L’articolo 275c è applicabile per analogia.239
-
-238
-239
-
-116
-
-Originario sez. 3.
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
+misura superiore a 2 g/l, accanto alla denominazione specifica deve figurare una
+menzione «contiene anidride carbonica».
+2 L’articolo 275c è applicabile per analogia.341
 
 Art. 292
-
-817.02
 
 Polvere per la preparazione di acque minerali artificiali
 
@@ -8550,9 +8965,9 @@ disciolta in acqua potabile secondo le prescrizioni, dà un’acqua minerale art
 2 Per la produzione di anidride carbonica tale polvere può contenere dell’idrogen-
 
 carbonato di sodio o di potassio ed acido citrico o tartarico. Essa deve peraltro soddisfare l’articolo 289 capoverso 2.
-3 L’articolo 275c è applicabile per analogia.240
+3 L’articolo 275c è applicabile per analogia.342
 
-Sezione 5:241 Acqua gasata
+Sezione 5:343 Acqua gasata
 Art. 293
 
 Acqua gasata
@@ -8563,8 +8978,22 @@ nica. Il tenore di anidride carbonica deve essere di almeno 4 g/l.
 2 L’acqua gasata, al momento della consegna ai consumatori, deve essere conforme
 
 ai requisiti di purezza valevoli per l’acqua potabile.
+341
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+342 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+343 Originario sez. 4.
+
+124
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 3 La denominazione specifica è: «acqua gasata», «acqua potabile gasata» o «seltz».
-4 L’articolo 275c è applicabile per analogia.242
+4 L’articolo 275c è applicabile per analogia.344
 
 Art. 294
 
@@ -8572,37 +9001,16 @@ Polvere per la preparazione di acqua gasata
 
 1 La polvere per la preparazione di acqua gasata è una polvere con idrogencarbonato
 
-di sodio o di potassio ed acido citrico o tartarico, che, sciolta in acqua potabile secondo le prescrizioni, dà un’acqua gasata.
-2 L’articolo 275c è applicabile per analogia.243
+di sodio o di potassio ed acido citrico o tartarico, che, sciolta in acqua potabile
+secondo le prescrizioni, dà un’acqua gasata.
+2 L’articolo 275c è applicabile per analogia.345
 
 Capitolo 29:
 Vermut analcolico, bitter analcolico, sidro analcolico, birra analcolica
 Sezione 1: Vermut analcolico
 Art. 295
 1 Il vermut analcolico è una bevanda fabbricata con acqua potabile, sorte di zuccheri,
-estratto di artemisia ed eventualmente di altre piante aromatiche o di parti di esse.244
-240
-241
-242
-243
-244
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Originario sez. 4.
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-117
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
+estratto di artemisia ed eventualmente di altre piante aromatiche o di parti di esse.346
 2 Valgono le seguenti esigenze minime:
 
 a.
@@ -8628,6 +9036,21 @@ Esigenze minime e caratteristiche di composizione
 2 Il tenore di alcool etilico non deve superare 0,5 per cento in volume.
 3 Il vermut analcolico diluito può essere addizionato di anidride carbonica.
 
+344
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+345 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+346 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+125
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Art. 298
 
 Denominazione specifica
@@ -8651,16 +9074,8 @@ Art. 300
 1 Il bitter analcolico è una bevanda fabbricata con acqua potabile ed estratti di piante
 
 o di loro parti amare ed aromatiche; vi possono venir aggiunti spezie, oli essenziali,
-aromi naturali nonché sorte di zuccheri.245
+aromi naturali nonché sorte di zuccheri.347
 2 Esso deve soddisfare le seguenti esigenze minime:
-245
-
-118
-
-Nuovo testo della sec. parte del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal
-1° mag. 2002 (RU 2002 573).
-
-Ordinanza sulle derrate alimentari
 
 a.
 
@@ -8669,8 +9084,6 @@ l’estratto senza zuccheri dev’essere di almeno 10 g/l;
 b.
 
 il tenore di alcool etilico non deve superare 0,5 per cento in volume.
-
-817.02
 
 Sezione 4: Bitter analcolico diluito
 Art. 301
@@ -8687,7 +9100,18 @@ Esigenze minime e caratteristiche di composizione
 2 Il tenore di alcool etilico non deve superare 0,5 per cento in volume.
 3 Il bitter analcolico diluito può essere addizionato di anidride carbonica.
 
+347
+
+126
+
+Nuovo testo della sec. parte del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal
+1° mag. 2002 (RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
 Art. 303
+
+817.02
 
 Denominazione specifica
 
@@ -8702,7 +9126,8 @@ Art. 304
 
 Ulteriore caratterizzazione
 
-Se al bitter analcolico diluito è stata aggiunta dell’anidride carbonica in quantità superiore a 2 g per litro, accanto alla denominazione specifica deve figurare la menzione «contiene anidride carbonica».
+Se al bitter analcolico diluito è stata aggiunta dell’anidride carbonica in quantità
+superiore a 2 g per litro, accanto alla denominazione specifica deve figurare la menzione «contiene anidride carbonica».
 
 Sezione 5: Sidro analcolico
 Art. 305
@@ -8718,13 +9143,6 @@ Esigenze minime e caratteristiche di composizione
 
 cento.
 2 Esso può essere addizionato di anidride carbonica.
-
-119
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 3 Il succo di mele o quello di pere oppure i loro concentrati possono venir aggiunti in
 
 forma pura oppure ricostituita.
@@ -8735,9 +9153,10 @@ Art. 307
 
 Denominazione specifica
 
-1 La denominazione specifica è: «sidro analcolico» oppure «sidro senz’alcool» op-
+1 La
 
-pure «sidro dealcolizzato».
+denominazione specifica è: «sidro analcolico» oppure «sidro senz’alcool»
+oppure «sidro dealcolizzato».
 Art. 308
 
 Ulteriore caratterizzazione
@@ -8745,11 +9164,17 @@ Ulteriore caratterizzazione
 Se la bevanda è stata addizionata di oltre 2 g/l di anidride carbonica, accanto alla
 denominazione specifica deve figurare la menzione «contiene anidride carbonica».
 
+127
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Sezione 6: Birra senz’alcool
 Art. 309
 1 La birra senz’alcool è birra (art. 394), che è stata privata dell’alcool o della quale si
 
-è fatto fermentare il mosto in modo da non produrre alcool. Essa può essere ricostituita mediante diluizione partendo dal concentrato.246
+è fatto fermentare il mosto in modo da non produrre alcool. Essa può essere ricostituita mediante diluizione partendo dal concentrato.348
 2 Valgono le seguenti esigenze minime:
 
 a.
@@ -8771,22 +9196,10 @@ Art. 310
 
 Caffè crudo
 
-1 Per caffè crudo (caffè verde) si intendono i semi maturi della pianta di caffè (ge-
+1 Per caffè crudo (caffè verde) si intendono i semi maturi della pianta di caffè (gene-
 
-nere Coffea), liberati completamente dal guscio del chicco e quasi completamente
+re Coffea), liberati completamente dal guscio del chicco e quasi completamente
 dalla loro buccia.
-
-246
-
-120
-
-Per. introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 2 Il caffè crudo non può contenere più di 13 per cento in massa di acqua nonché non
 
 più di 5 per cento in massa di impurezze (semi neri o semi comunque guasti od alterati, bucce, cascami o corpi estranei).
@@ -8811,6 +9224,17 @@ Caffè decaffeinato
 
 la torrefazione, presenta un tenore di caffeina di 0,1 per cento in massa al massimo,
 riferito alla sostanza secca.
+348
+
+128
+
+Per. introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 2 Al caffè possono essere aggiunte unicamente sostanze, che sono state involonta-
 
 riamente sottratte con l’estrazione. I quantitativi aggiunti non devono superare i
@@ -8843,18 +9267,12 @@ Art. 314
 
 Estratto di caffè
 
-1 L’estratto di caffè è il prodotto, più o meno concentrato, ottenuto unicamente me-
+1 L’estratto di caffè (estratto di caffè solubile, caffè solubile, caffè istantaneo) è il
 
-diante estrazione acquosa del caffè torrefatto. Esso può contenere, oltre alle sostanze
-insolubili inevitabili, unicamente i componenti solubili ed aromatici del caffè. Sono
-vietati i procedimenti di idrolisi con aggiunta di acidi o di basi.
-
-121
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
+prodotto, più o meno concentrato, ottenuto unicamente mediante estrazione acquosa
+del caffè torrefatto.349 Esso può contenere, oltre alle sostanze insolubili inevitabili,
+unicamente i componenti solubili ed aromatici del caffè. Sono vietati i procedimenti
+di idrolisi con aggiunta di acidi o di basi.
 2 Il tenore della sostanza secca derivante dal caffè deve essere:
 
 a.
@@ -8874,10 +9292,23 @@ c.
 
 quelle provenienti dalla sua estrazione. L’estratto di caffè liquido può contenere
 sorte di zuccheri, caramellizzate o meno, fino a un massimo del 12 per cento in
-massa.247
+massa.350
 4 L’estratto di caffè senza caffeina non deve contenere più di 0,3 per cento in massa
 di caffeina, rispetto alla sostanza secca.
 5 Agli estratti di caffè trattato è applicabile per analogia l’articolo 313.
+
+349
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+350 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+129
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 Art. 315
 
@@ -8886,7 +9317,7 @@ Surrogati di caffè, aggiunte per caffè
 1 I surrogati di caffè e le aggiunte per caffè sono polveri composte di parti di vegetali
 
 appropriate, torrefatte, contenenti amidi o zuccheri, come cicoria, cereali, frutta,
-malto, ghiande oppure di sorte di zuccheri o melassa.248
+malto, ghiande oppure di sorte di zuccheri o melassa.351
 2 I surrogati di caffè e le aggiunte per caffè devono contenere almeno 95 per cento in
 
 massa di sostanza secca.
@@ -8894,10 +9325,9 @@ Art. 316
 
 Estratto di cicoria
 
-1 L’estratto di cicoria è un estratto, ottenuto esclusivamente mediante estrazione ac-
+1 L’estratto di cicoria (estratto di cicoria solubile, cicoria solubile, cicoria istantanea)
 
-quosa della cicoria torrefatta. Sono vietati i procedimenti di idrolisi con aggiunta di
-acidi o di basi.
+è un estratto ottenuto unicamente mediante estrazione acquosa della cicoria torrefatta.352 Sono vietati i procedimenti di idrolisi con aggiunta di acidi o di basi.
 2 Il tenore di sostanza secca proveniente dalla cicoria dev’essere:
 
 a.
@@ -8918,23 +9348,8 @@ che quelle provenienti dalla sua estrazione. Il contenuto di sostanze non deriva
 dalla cicoria non deve essere superiore ad 1 per cento in massa.
 4 L’estratto di cicoria liquido può contenere sorte di zuccheri fino al 35 per cento in
 
-massa.249
-247
-
-Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-248 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-249 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-122
-
-Ordinanza sulle derrate alimentari
-
+massa.353
 Art. 317
-
-817.02
 
 Estratti di altri surrogati di caffè
 
@@ -8944,6 +9359,21 @@ senza caffè si intendono i prodotti solubili più o meno concentrati od essicca
 2 L’estratto in forma solida deve avere un tenore di sostanza secca di almeno 95 per
 
 cento in massa.
+
+351
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+352 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+353 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+130
+
+Ordinanza sulle derrate alimentari
+
+817.02
 
 Sezione 2: Caratterizzazione
 Art. 318
@@ -8978,22 +9408,28 @@ il contenuto minimo di sostanza secca proveniente dal caffè o dai succedanei
 di caffè, espresso in per cento in massa del prodotto finito, per l’estratto in
 forma liquida od in pasta;
 
-c.250 la menzione «torrefatto con zucchero» per gli estratti liquidi di caffè e di cicoria ottenuti da materie prime torrefatte con zucchero; se vengono impiegate altre sorte di zuccheri invece dello zucchero, esse vanno menzionate;
-d.251 la menzione «zuccherato» o «reso conservabile con zucchero» oppure «con
+c.354 la menzione «torrefatto con zucchero» per gli estratti liquidi di caffè e di
+cicoria ottenuti da materie prime torrefatte con zucchero; se vengono
+impiegate altre sorte di zuccheri invece dello zucchero, esse vanno
+menzionate;
+355
+d. la
+menzione «zuccherato» o «reso conservabile con zucchero» oppure «con
 aggiunta di zucchero», se lo zucchero è stato aggiunto alla materia prima
 dopo la torrefazione; se vengono impiegate altre sorte di zuccheri invece dello zucchero, esse vanno menzionate.
 2 Per le miscele di caffè con surrogati di caffè nonché per le miscele di estratti di
 
-caffè con estratti di surrogati di caffè, il tenore di caffè nella miscela di partenza deve figurare in per cento in massa sull’imballaggio e sui testi pubblicitari.
+caffè con estratti di surrogati di caffè, il tenore di caffè nella miscela di partenza
+deve figurare in per cento in massa sull’imballaggio e sui testi pubblicitari.
 
-250
+354
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-251 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+355 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-123
+131
 
 817.02
 
@@ -9044,13 +9480,13 @@ alle erbe per cucina (art. 188), o alle spezie (art. 357), le erbe non velenose 
 presentano un effetto prevalente farmacologico.
 3 Per la preparazione di tè di frutti possono venir usati unicamente i frutti menzionati
 
-nell’articolo 185. Invece dei frutti interi possono essere usate anche parti di essi (p.
-es. la buccia).
+nell’articolo 185. Invece dei frutti interi possono essere usate anche parti di essi
+(p. es. la buccia).
 4 Sono autorizzate le mescolanze di tè di erbe, tè di frutta e tè nero. È permessa la
 
 colorazione con succhi di frutta e di verdura oppure con i loro concentrati.
 
-124
+132
 
 Ordinanza sulle derrate alimentari
 
@@ -9064,12 +9500,12 @@ di frutti, ciò deve chiaramente risultare dalla denominazione specifica (p. es.
 decrescente di quantità (p. es. «tè di menta, tè di melissa e buccia di mela»).
 2 Per il tè nero, il tè di erbe o il tè di frutti aromatizzato, la denominazione specifica
 
-è «tè aromatizzato (di erbe o di frutti)» oppure «tè (di erbe o di frutti) aromatizzato».252
+è «tè aromatizzato (di erbe o di frutti)» oppure «tè (di erbe o di frutti) aromatizzato».356
 3 In deroga all’articolo 20b capoverso 2, per il tè nero, il tè di erbe o il tè di frutti
 aromatizzato sono permesse immagini di ingredienti anche se, al posto di questi
 ultimi, sono addizionati prevalentemente aromi, sempreché nel medesimo campo
 visivo dell’immagine si aggiunga la menzione «con aroma di X» oppure «con gusto
-di X» (p. es. «con aroma di fragola»).253
+di X» (p. es. «con aroma di fragola»).357
 
 Capitolo 32: Guaranà
 Art. 325
@@ -9090,30 +9526,30 @@ tenore di caffeina è superiore a 30 mg per razione giornaliera.
 
 Capitolo 33:
 Bevande istantanee e bevande pronte a base di ingredienti quali il caffè,
-i succedanei del caffè, il tè, le erbe, i frutti e il guaranà254
+i succedanei del caffè, il tè, le erbe, i frutti e il guaranà358
 Art. 326
 
 Definizione
 
 Le bevande istantanee e le bevande pronte (p. es. «ice-tea») sono bevande pronte
 alla preparazione o al consumo, a base di ingredienti quali il caffè, i succedanei del
-252
-253
-254
+356
+357
+358
 
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
 
-125
+133
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-caffè, il tè, le erbe, i frutti, il guaranà oppure di loro estratti o concentrati.255 Esse
+caffè, il tè, le erbe, i frutti, il guaranà oppure di loro estratti o concentrati.359 Esse
 possono contenere ingredienti come sorte di zuccheri, maltodestrina, polvere di latte
-o anidride carbonica.256
+o anidride carbonica.360
 Art. 327
 
 Caratterizzazione
@@ -9128,7 +9564,7 @@ b.
 
 la menzione «contiene anidride carbonica» accanto alla denominazione specifica, se il prodotto contiene oltre 2 g per litro di anidride carbonica;
 
-c.257 la menzione «contiene caffeina» accanto alla denominazione specifica se il
+c.361 la menzione «contiene caffeina» accanto alla denominazione specifica se il
 prodotto contiene oltre 30 mg di caffeina per litro, ad eccezione dei prodotti
 la cui denominazione specifica alluda esplicitamente al loro contenuto di
 caffè o tè.
@@ -9143,7 +9579,7 @@ Semi di cacao, mandorle di cacao, massa di cacao, burro di cacao
 1 I semi di cacao sono i semi dell’albero di cacao (Theobroma cacao L.) fermentati
 
 ed essiccati.
-2 Le mandorle di cacao sono i semi di cacao, torrefatti o no, puliti e decorticati.258
+2 Le mandorle di cacao sono i semi di cacao, torrefatti o no, puliti e decorticati.362
 3 La massa di cacao è il prodotto ottenuto con procedimento meccanico dalle man-
 
 dorle di cacao lavorate, alle quali non sono stati sottratti i grassi naturali.
@@ -9157,37 +9593,38 @@ Cacao in polvere
 
 trasformato in polvere con un procedimento meccanico e contenente almeno 20 per
 cento di burro di cacao e non oltre 9 per cento di acqua, entrambi riferiti alla sostanza secca.
-2 Il cacao in polvere magro (cacao in polvere povero di grasso, cacao magro, cacao
 
-in polvere fortemente sgrassato, cacao fortemente sgrassato) è un cacao in polvere, il
-255
-256
+359
+360
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-257 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-258 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+361 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+362 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-126
+134
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+2 Il cacao in polvere magro (cacao in polvere povero di grasso, cacao magro, cacao
+
+in polvere fortemente sgrassato, cacao fortemente sgrassato) è un cacao in polvere, il
 cui tenore minimo di burro di cacao è di 8 per cento in massa, riferito alla sostanza
 secca.
 3 Il cacao in polvere zuccherato (cacao zuccherato, cioccolato in polvere) è il prodot-
 
 to ottenuto con la miscelazione di cacao in polvere e sorte di zuccheri, avente un
-contenuto di almeno il 32 per cento in massa di cacao in polvere.259
+contenuto di almeno il 32 per cento in massa di cacao in polvere.363
 4 Il cacao in polvere zuccherato povero di grasso o magro (cacao zuccherato povero
 
 di grasso o magro, cacao zuccherato in polvere fortemente sgrassato, cacao zuccherato fortemente sgrassato) è cacao in polvere ottenuto con la miscelazione di cacao
 magro in polvere con sorte di zuccheri, avente un contenuto di almeno il 32 per
-cento in massa di cacao magro in polvere.260
-Art. 330261
+cento in massa di cacao magro in polvere.364
+Art. 330365
 
 Cacao in polvere zuccherato per uso domestico
 
@@ -9200,8 +9637,8 @@ in polvere.
 
 zuccherato povero di grasso o magro per uso domestico, cacao in polvere zuccherato
 fortemente sgrassato per uso domestico, cacao zuccherato per uso domestico fortemente sgrassato) è una mescolanza di polvere di cacao povera di grasso e sorte di
-zuccheri, avente un contenuto di cacao in polvere povero di grasso o magro del 25
-per cento in massa.
+zuccheri, avente un contenuto di cacao in polvere povero di grasso o magro del
+25 per cento in massa.
 Art. 331
 
 Cioccolato
@@ -9209,7 +9646,7 @@ Cioccolato
 Il cioccolato è una derrata alimentare ottenuta con mandorle di cacao, massa di
 cacao, cacao in polvere o cacao in polvere povero di grasso e sorte di zuccheri con o
 senza aggiunta di burro di cacao, che presenta la seguente composizione (calcolo
-secondo l’art. 349):262
+secondo l’art. 349):366
 a.
 
 sostanza secca totale di cacao
@@ -9228,36 +9665,34 @@ burro di cacao
 
 almeno 18 per cento in massa.
 
+363
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+364 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+365 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+366 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+135
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Art. 332
 
 Cioccolato per uso domestico
 
 Il cioccolato per uso domestico è una derrata alimentare ottenuta con mandorle di
 cacao, massa di cacao, cacao in polvere o cacao in polvere povero di grasso o magro
-259
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-260 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-261 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-262 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-127
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 e sorte di zuccheri con o senza aggiunta di burro di cacao, che presenta la seguente
-composizione (calcolo secondo l’art. 349):263
+composizione (calcolo secondo l’art. 349):367
 a.
 
 sostanza secca totale di cacao
-
-almeno 30 per cento in massa;
 
 b.
 
@@ -9271,7 +9706,9 @@ burro di cacao
 
 almeno 18 per cento in massa.
 
-Art. 333264
+Art. 333368
+
+almeno 30 per cento in massa;
 
 Cioccolato al latte
 
@@ -9311,13 +9748,29 @@ e.
 tenore totale di grasso (ottenuto da burro almeno 25 per cento in massa;
 di cacao e grasso di latte).
 
-Art. 334265
+Art. 334369
 
 Cioccolato al latte per uso domestico
 
 Il cioccolato al latte per uso domestico è un prodotto ottenuto dagli stessi ingredienti
 del cioccolato al latte, che presenta la seguente composizione (calcolo secondo
 l’art. 349):
+
+367
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+368 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+369 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+136
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 a.
 
 sostanza secca totale di cacao
@@ -9346,21 +9799,6 @@ grasso di latte
 
 almeno il 3,5 per cento in massa;
 
-263
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-264 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-265 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-128
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 e.
 
 tenore totale di grasso (ottenuto da burro almeno 25 per cento in massa;
@@ -9373,7 +9811,7 @@ Cioccolato al latte magro
 Il cioccolato al latte magro è una derrata alimentare ottenuta con mandorle di cacao,
 massa di cacao, cacao in polvere oppure cacao in polvere povero di grasso, sorte di
 zuccheri e latte magro (liquido o disidratato) con o senza aggiunta di burro di cacao,
-che presenta la seguente composizione (calcolo secondo l’art. 349):266
+che presenta la seguente composizione (calcolo secondo l’art. 349):370
 a.
 
 sostanza secca totale di cacao
@@ -9381,8 +9819,8 @@ sostanza secca totale di cacao
 almeno 25 per cento in massa; in
 caso d’impiego di burro di cacao
 la percentuale di sostanza secca di
-cacao deve essere di almeno 10
-per cento in massa;
+cacao deve essere di almeno
+10 per cento in massa;
 
 b.
 
@@ -9392,20 +9830,37 @@ almeno 12,5 per cento in massa;
 
 c.
 
-...267
+...371
 
-Art. 336268
+Art. 336372
 
 Cioccolato alla panna
 
 Il cioccolato alla panna è un cioccolato al latte che contiene almeno il 5,5 per cento
 in massa di grasso di latte.
-Art. 337269
+Art. 337373
 
 Cioccolato alla doppia panna
 
 Il cioccolato alla doppia panna è un cioccolato al latte che contiene almeno il 10 per
 cento in massa di grasso di latte.
+
+370
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+371 Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+372 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+373 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+137
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Art. 338
 
 Granelli di cioccolato, fiocchi di cioccolato
@@ -9426,30 +9881,16 @@ sostanza secca totale di cacao
 
 almeno 20 per cento in massa;
 
-266
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-267 Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-268 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-269 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-129
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 b.
 
 sostanza secca totale di latte, ottenuta
 dalle componenti, menzionate nell’articolo 333
 
+almeno 12 per cento in massa;
+
 c.
 
-...270
+...374
 
 d.
 
@@ -9457,11 +9898,9 @@ grasso totale
 
 e.
 
-...271
+...375
 
 Art. 340
-
-almeno 12 per cento in massa;
 
 almeno 12 per cento in massa;
 
@@ -9494,13 +9933,28 @@ massimo 40 per cento in massa
 
 2 È permessa l’aggiunta di:
 
-a.272 latte, latte parzialmente o totalmente scremato oppure suoi componenti; il
+a.376 latte, latte parzialmente o totalmente scremato oppure suoi componenti; il
 prodotto finito non deve contenere più del 5 per cento in massa di sostanza
 secca totale di latte;
 b.
 
+374
+375
+376
+
+138
+
 mandorle, nocciole ed altre noci, intere o in pezzetti, se il peso di tali ingredienti, compreso quello delle nocciole macinate, non supera il 60 per cento
 in massa del peso del prodotto.
+
+Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 Art. 341
 
@@ -9524,21 +9978,6 @@ almeno 15 ed al massimo 40 per
 cento in massa (riferito al prodotto
 finale).
 
-270
-271
-272
-
-130
-
-Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 2 L’aggiunta di mandorle, di nocciole e di altre noci, intere o a pezzetti, è autorizzata
 
 se il peso di queste aggiunte, compreso quello delle nocciole macinate, non supera
@@ -9549,7 +9988,7 @@ Cioccolato bianco
 
 Il cioccolato bianco è una derrata alimentare ottenuta con burro di cacao, sorte di
 zuccheri, latte ed eventualmente latte totalmente o parzialmente scremato oppure sue
-componenti, che presenta la seguente composizione (calcolo secondo l’art. 349):273
+componenti, che presenta la seguente composizione (calcolo secondo l’art. 349):377
 a.
 
 burro di cacao
@@ -9571,7 +10010,7 @@ almeno 3,5 per cento in massa;
 
 d.
 
-...274
+...378
 
 al massimo 55 per cento in massa.
 
@@ -9594,6 +10033,18 @@ Art. 345
 Cioccolato di copertura bianco
 
 Il cioccolato di copertura bianco (copertura bianca) è cioccolato bianco con un tenore di sostanza grassa di almeno 31 per cento in massa.
+377
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+378 Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+
+139
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Art. 346
 
 Cioccolato ripieno
@@ -9605,19 +10056,6 @@ almeno 25 per cento in massa del cioccolato utilizzato.
 2 I prodotti cotti al forno e di biscotteria, che presentano una parte esterna ai sensi
 
 del capoverso 1, non sottostanno alla presente disposizione.
-
-273
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-274 Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-
-131
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 Art. 347
 
 Pralinés
@@ -9629,22 +10067,25 @@ cioccolato ripieno;
 
 b.
 
-strati di cioccolati secondo gli articoli 331–337 e 340–345 e strati di altre sostanze commestibili; gli strati dei prodotti di cioccolato devono essere perlomeno in parte chiaramente visibili e costituire almeno il 25 per cento in massa della derrata alimentare finita; oppure
+strati di cioccolati secondo gli articoli 331–337 e 340–345 e strati di altre
+sostanze commestibili; gli strati dei prodotti di cioccolato devono essere perlomeno in parte chiaramente visibili e costituire almeno il 25 per cento in
+massa della derrata alimentare finita; oppure
 
 c.
 
-una mescolanza di cioccolati secondo gli articoli 331-337 e 342-345 con altre sostanze commestibili; la parte dei cioccolati utilizzati costituisce almeno
-il 25 per cento in massa della derrata alimentare finita.275
+una mescolanza di cioccolati secondo gli articoli 331-337 e 342-345 con
+altre sostanze commestibili; la parte dei cioccolati utilizzati costituisce
+almeno il 25 per cento in massa della derrata alimentare finita.379
 
 Art. 348
 
 Articoli di confetteria al cioccolato
 
 Gli articoli di confetteria al cioccolato, ad eccezione dei pralinés (art. 347), sono
-derrate alimentari come bouchées, branche o bastoncini che contengono almeno 10
-per cento in massa di cioccolato (art. 331–337 nonché 342) o burro di cacao oppure
-sono ricoperti da almeno 20 per cento in massa di cioccolato di copertura (art. 343–
-345).
+derrate alimentari come bouchées, branche o bastoncini che contengono almeno
+10 per cento in massa di cioccolato (art. 331–337 nonché 342) o burro di cacao
+oppure sono ricoperti da almeno 20 per cento in massa di cioccolato di copertura
+(art. 343–345).
 Art. 349
 
 Calcolo delle parti percentuali
@@ -9668,28 +10109,26 @@ gli emulgatori aggiunti.
 
 prescritta si calcola secondo il peso totale del prodotto finito, compresa la guarnitura.
 
+379
+
+140
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 Sezione 2: Ingredienti ammessi
-Art. 350276
+Art. 350380
 Art. 351
 
 Grassi vegetali
 
 Ai cioccolati secondo gli articoli 331–335 nonché 342–345 è permesso aggiungere
 anche grassi o oli vegetali diversi dal burro di cacao fino ad un massimo di 5 per
-
-275
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-276 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-
-132
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
-cento in massa del prodotto finito.277 Il tenore minimo prescritto di burro di cacao e
+cento in massa del prodotto finito.381 Il tenore minimo prescritto di burro di cacao e
 di sostanza secca totale di cacao non deve tuttavia essere ridotto.
 Art. 352
 
@@ -9700,7 +10139,7 @@ Ulteriori ingredienti
 342–345. La quantità globale di tali ingredienti, riferita al peso totale, non può essere superiore al 40 per cento in massa del peso totale.
 2 Non è permesso aggiungervi farine di cereali, amidi nonché grassi e oli animali, ad
 
-eccezione del grasso di latte.278
+eccezione del grasso di latte.382
 
 Sezione 3: Caratterizzazione
 Art. 353
@@ -9742,9 +10181,19 @@ Ulteriore caratterizzazione
 1 Oltre alle indicazioni secondo l’articolo 22 deve figurare l’indicazione del conte-
 
 nuto minimo di sostanza secca di cacao in per cento in massa, nei seguenti casi:
+380
+381
+382
 
-277
-278
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+
+141
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 a.
 
@@ -9770,15 +10219,6 @@ f.
 
 cioccolato per uso domestico;
 
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-
-133
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 g.
 
 cioccolato al latte;
@@ -9797,25 +10237,40 @@ giolini, ecc., per i pralinés e gli articoli di confetteria di cioccolato, il c
 su un cartellino ben visibile, posto in vicinanza immediata dei prodotti corrispondenti.
 3 In deroga all’articolo 22 capoverso 3:
 
-a.279 i cioccolati di cui agli articoli 331-341, 343 e 344 sono ritenuti prodotti in
+a.383 i cioccolati di cui agli articoli 331-341, 343 e 344 sono ritenuti prodotti in
 Svizzera se sono stati interamente fabbricati in Svizzera da fave di cacao o
 massa di cacao. I cioccolati bianchi di cui agli articoli 342 e 345 sono ritenuti prodotti in Svizzera soltanto se sono stati interamente fabbricati in Svizzera a partire dal burro di cacao.
 b.
 
-per i prodotti di cui agli articoli 346–348, non interamente fabbricati a partire dal cioccolato secondo la lettera a, occorre inoltre indicare il Paese di provenienza di tale cioccolato.280
+per i prodotti di cui agli articoli 346–348, non interamente fabbricati a partire dal cioccolato secondo la lettera a, occorre inoltre indicare il Paese di provenienza di tale cioccolato.384
 
 4 Per gli articoli di cioccolato che, oltre a burro di cacao, contengono anche altri
 
-grassi vegetali, deve figurare nel medesimo campo visivo dell’elenco degli ingredienti la menzione «oltre a burro di cacao contiene anche altri grassi vegetali».281
+grassi vegetali, deve figurare nel medesimo campo visivo dell’elenco degli ingredienti la menzione «oltre a burro di cacao contiene anche altri grassi vegetali».385
 
 Sezione 4: Ulteriori disposizioni
-Art. 355282
+Art. 355386
 
 Prodotti per bevande al cacao
 
 I prodotti per la preparazione di bevande al cacao sono mescolanze di cacao in
 polvere o di cacao in polvere povero di grasso (art. 329) in forma di polvere, granulato o soluzione (concentrato) con ingredienti come sorte di zuccheri, latte o componenti del latte.
+383
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+384 Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+385 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+386 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+142
+
+Ordinanza sulle derrate alimentari
+
 Art. 356
+
+817.02
 
 Paste per glassare con acqua e paste per glassare grasse
 
@@ -9825,21 +10280,6 @@ acqua.
 2 Le paste per glassare con grasso sono miscele di cacao o cioccolato, zucchero e
 
 grasso vegetale o di latte.
-
-279
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-280 Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-281 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-282 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-134
-
-Ordinanza sulle derrate alimentari
-
-817.02
 
 Capitolo 35: Spezie, sale commestibile, senape
 Sezione 1: Spezie
@@ -9858,11 +10298,11 @@ frutti, semi o loro parti), essiccate, di odore o di sapore pronunciato, che si 
 
 altri ingredienti come oli, grassi, sorte di zuccheri, amidi, estratto di lievito o sale
 commestibile, che vengono aggiunte per influenzare il sapore o per conservare
-l’aroma.283
+l’aroma.387
 5 Il curry o la polvere di curry è una mescolanza di curcuma con altre spezie, come
 
 pepe, paprica, zenzero, coriandolo, cardamomo, garofano. Possono essere aggiunti
-anche altri ingredienti per migliorare l’aroma e il sapore come amido, sorte di zuccheri o sale commestibile.284
+anche altri ingredienti per migliorare l’aroma e il sapore come amido, sorte di zuccheri o sale commestibile.388
 Art. 358
 
 Esigenze minime e caratteristiche di composizione
@@ -9873,31 +10313,32 @@ Art. 359
 
 Caratterizzazione
 
-1 Per le preparazioni di spezie con un contenuto di sale commestibile superiore al 5
+1 Per le preparazioni di spezie con un contenuto di sale commestibile superiore al
 
-per cento in massa, la menzione del sale commestibile nell’elenco della composizione dev’essere completata con l’indicazione della percentuale.
-2 Se per le preparazioni di spezie sono usate esclusivamente erbe aromatiche, la de-
+5 per cento in massa, la menzione del sale commestibile nell’elenco della composizione dev’essere completata con l’indicazione della percentuale.
+2 Se per le preparazioni di spezie sono usate esclusivamente erbe aromatiche, la
 
-nominazione specifica può essere «preparazione di erbe aromatiche (da cucina)».
+denominazione specifica può essere «preparazione di erbe aromatiche (da cucina)».
+
+387
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+388 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+143
+
+817.02
+
 Art. 360
+
+Ordinanza sulle derrate alimentari
 
 Uso di estratti di spezie invece delle spezie
 
 Per quanto questa ordinanza non disponga altrimenti, l’uso di estratti invece delle
 spezie è ammissibile nell’ambito della buona prassi di fabbricazione.
-
-283
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-284 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-135
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 Sezione 2: Sale commestibile
 Art. 361
@@ -9911,7 +10352,7 @@ dall’acqua marina oppure da salamoie naturali, idoneo all’alimentazione uman
 
 con aggiunte come spezie (sale con spezie) od aromi (p. es. sale con aromi di fumo).
 Esso può inoltre contenere altre aggiunte per migliorare l’aroma e il sapore come
-lievito, estratto di lievito, malto, sorte di zuccheri o farine amidacee.285
+lievito, estratto di lievito, malto, sorte di zuccheri o farine amidacee.389
 Art. 362
 
 Esigenze minime e caratteristiche di composizione
@@ -9921,7 +10362,7 @@ Esigenze minime e caratteristiche di composizione
 cento in massa di cloruro di sodio per kg di sostanza secca.
 2 La sostanza secca del sale commestibile non deve contenere più di 1 per cento in
 
-massa di sostanze d’accompagnamento.
+massa di sostanze d’accompagnamento insolubili.390
 3 Il sale commestibile con speciali aggiunte deve contenere più di 40 per cento in
 
 massa di sale commestibile.
@@ -9937,9 +10378,23 @@ di acqua va indicato vicino alla denominazione specifica.
 caso, vicino alla denominazione specifica deve figurare il contenuto di cloruro di
 sodio e di eventuali sali di accompagnamento (perlopiù cloruri e solfati di potassio,
 calcio e magnesio).
-3 Il sale commestibile finemente cristallizzato o finemente macinato può essere de-
+3 Il
 
-signato come sale da tavola.
+sale commestibile finemente cristallizzato o finemente macinato può essere
+designato come sale da tavola.
+
+389
+
+Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+390 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+144
+
+Ordinanza sulle derrate alimentari
+
+817.02
 
 Sezione 3: Senape
 Art. 364
@@ -9947,22 +10402,8 @@ Art. 364
 Definizione
 
 La senape è una mescolanza di semi di senape (grani di senape) con aceto, vino od
-acqua. Possono essere aggiunti ingredienti come sale commestibile, sorte di zuccheri, spezie, farina di riso o di amido.286
-
-285
-
-Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-286 Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-136
-
-Ordinanza sulle derrate alimentari
-
+acqua. Possono essere aggiunti ingredienti come sale commestibile, sorte di zuccheri, spezie, farina di riso o di amido.391
 Art. 365
-
-817.02
 
 Esigenze minime e caratteristiche di composizione
 
@@ -9973,7 +10414,7 @@ Capitolo 36:
 Vino, vino-mosto pastorizzato in fase di fermentazione, prodotti
 contenenti vino
 Sezione 1: Vino
-Art. 366287
+Art. 366392
 
 Definizioni
 
@@ -9987,13 +10428,13 @@ b.
 il vino è il prodotto ottenuto per fermentazione alcolica di uve fresche (frutti
 della specie Vitis), anche ammostate, oppure di mosto d’uva fresco;
 
-c.288 il vino rosso e il vino rosato («rosé») sono vini ottenuti da uve nere fermentate a contatto del mosto per un tempo più o meno lungo e in seguito torchiate per l’ulteriore fermentazione;
+c.393 il vino rosso e il vino rosato («rosé») sono vini ottenuti da uve nere fermentate a contatto del mosto per un tempo più o meno lungo e in seguito torchiate per l’ulteriore fermentazione;
 d.
 
 il vino bianco è il vino ottenuto da uve bianche oppure da uve nere torchiate
 non fermentate;
 
-e.289 ...;
+e.394 ...;
 f.
 
 il vino frizzante è il vino con anidride carbonica disciolta, la quale esercita
@@ -10004,50 +10445,49 @@ g.
 il vino spumante è il vino con anidride carbonica disciolta, la quale esercita
 una sovrappressione di almeno 3 bar a 20 °C;
 
-h.290 il vino liquoroso è il vino dal tenore alcolico di almeno il 15 per cento in volume e al massimo il 22 per cento in volume, ottenuto da mosto d’uva, mosto d’uva in fermentazione o vino, con aggiunta di vino o distillato ottenuto
-da uve essiccate o alcool neutro di vino;
-i.291 lo Schiller è un vino ottenuto da uve di categoria 1, rosse e bianche, provenienti dalla medesima parcella e vinificate assieme.
+391
 
-287
-288
-
-Vedi anche le disp. fin. della modificazione del 19 dic. 1997 alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-289 Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-290 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+392 Vedi anche le disp. fin. della modificazione del 19 dic. 1997 alla fine del presente testo.
+393 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-291 Introdotta dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+394 Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
 
-137
+145
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+h.395 il vino liquoroso è il vino dal tenore alcolico di almeno il 15 per cento in
+volume e al massimo il 22 per cento in volume, ottenuto da mosto d’uva,
+mosto d’uva in fermentazione o vino, con aggiunta di vino o distillato ottenuto da uve essiccate o alcool neutro di vino;
+i.396 lo Schiller è un vino ottenuto da uve di categoria 1, nere e bianche, provenienti dalla medesima parcella e vinificate assieme.
 Art. 367
 
 Categorie di vini
 
 1 I vini sono suddivisi in tre categorie:
 
-a.292 categoria 1: vini con denominazione di origine controllata;
+a.397 categoria 1: vini con denominazione di origine controllata;
 b.
 
 categoria 2: vini con denominazione di provenienza;
 
-c.293 categoria 3: vini senza denominazione di origine controllata o di provenienza.
+c.398 categoria 3: vini senza denominazione di origine controllata o di provenienza.
 2 Per la produzione di vini svizzeri devono essere utilizzati i mosti d’uva corrispon-
 
 denti a queste categorie, conformemente all’aticolo 64 capoverso 1 della legge del
-29 aprile 1998294 sull’agricoltura.295
+29 aprile 1998399 sull’agricoltura.400
 Art. 368
 
 Esigenze minime e caratteristiche di composizione
 
 1 Il vino deve presentare un tenore alcolico totale (acquisito e potenziale) di almeno
 
-7 per cento in volume e un tenore alcolico acquisito di almeno 5,5 per cento in volume.296
+7 per cento in volume e un tenore alcolico acquisito di almeno 5,5 per cento in
+volume.401
 2 Possono essere aggiunti i seguenti ingredienti:
 
 a.
@@ -10065,48 +10505,49 @@ anidride carbonica per la produzione di vini spumanti o frizzanti con anidride c
 3 Il tenore alcolico dei vini spumanti e dei vini frizzanti non deve aumentare di oltre
 l’1,5 per cento in volume con l’aggiunta di sciroppo zuccherino, e di oltre lo 0,5 per
 cento in volume con l’aggiunta di sciroppo di dosaggio.
+
+395
+396
+397
+398
+399
+400
+401
+
+146
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Introdotta dal n. I dell’O del 19 dic. 1997 (RU 1998 108). Nuovo testo giusta il n. I dell’O
+del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+Nuovo testo giusta il n. II dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4915).
+Nuovo testo giusta il n. II dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4915).
+RS 910.1
+Nuovo testo giusta il n. I 8 dell’O del 7 dic. 1998 (RU 1999 303).
+Nuovo testo giusta n. I dell’O del 19 dic. 1997 (RU 1998 108).
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 4 Il DFI stabilisce in un’ordinanza (allegato 1) i procedimenti e i trattamenti enologi-
 
-ci permessi.297
-Art. 369298
+ci permessi.402
+Art. 369403
 
 Decolorazione
 
 È vietata la decolorazione del vino rosso e del vino rosato.
-
-292
-293
-294
-295
-296
-297
-298
-
-138
-
-Nuovo testo giusta il n. II dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4915).
-Nuovo testo giusta il n. II dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4915).
-RS 910.1
-Nuovo testo giusta il n. I 8 dell’O del 7 dic. 1998 (RU 1999 303).
-Nuovo testo giusta n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
 Art. 370
-
-817.02
 
 Aumento del tenore alcolico
 
 1 Per aumentare il tenore alcolico naturale può essere aggiunto alle uve, al mosto
 
 d’uva o al vino in fase di fermentazione zucchero in forma secca o succo d’uva
-concentrato oppure concentrato di mosto d’uva rettificato.299
+concentrato oppure concentrato di mosto d’uva rettificato.404
 2 Il tenore alcolico naturale del vino svizzero può essere aumentato a seguito delle
 
 aggiunte secondo il capoverso 1, di 2,5 per cento in volume al massimo.
@@ -10117,7 +10558,7 @@ e il 12,5 per cento in volume per il vino rosso ed il rosé.
 4 A seguito dell’aggiunta di mosto d’uva concentrato o di concentrato di mosto
 
 d’uva rettificato, il volume iniziale può essere aumentato dell’8 per cento al massimo.
-5 Le aggiunte di cui al capoverso 1 non sono considerate taglio.300
+5 Le aggiunte di cui al capoverso 1 non sono considerate taglio.405
 
 Art. 371
 
@@ -10134,9 +10575,16 @@ il taglio di vini svizzeri delle categorie 1 e 2 con vini esteri;
 
 b.
 
-il taglio di vini esteri delle categorie 1 e 2.301
+il taglio di vini esteri delle categorie 1 e 2.406
 
 3 Per quanto riguarda il taglio di vino svizzero con vino svizzero vale quanto segue:
+
+402
+403
+404
+405
+406
+407
 
 a.
 
@@ -10146,20 +10594,11 @@ ugual colore;
 b.
 
 il vino della categoria 2 può essere tagliato fino al 15 per cento con vini di
-ugual colore.302
+ugual colore.407
 
-4 Il vino della categoria 3 può essere tagliato a piacimento.303
-5 Il vino estero con una denominazione d’origine protetta o un’altra denominazione
-protetta ai sensi di una legislazione estera, deve corrispondere, alla consegna, alla
-legislazione estera in questione per quanto riguarda taglio e denominazione specifica.304
-
-299
-300
-301
-302
-303
-304
-
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
@@ -10167,15 +10606,17 @@ Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 200
 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
-139
+147
 
 817.02
 
 Ordinanza sulle derrate alimentari
+
+4 Il vino della categoria 3 può essere tagliato a piacimento.408
+5 Il vino estero con una denominazione d’origine protetta o un’altra denominazione
+protetta ai sensi di una legislazione estera, deve corrispondere, alla consegna, alla
+legislazione estera in questione per quanto riguarda taglio e denominazione specifica.409
 
 Art. 372
 
@@ -10188,10 +10629,10 @@ Denominazione specifica
 
 completata con l’indicazione della provenienza geografica. In aggiunta si può indicare il colore del vino. La denominazione specifica «nostrano», completata con
 l’indicazione della provenienza geografica, è anche ammessa se la produzione d’uva
-è soggetta a una limitazione di quantità in virtù dell’articolo 14 capoverso 3 dell’ordinanza del 7 dicembre 1998305 sul vino.306
+è soggetta a una limitazione di quantità in virtù dell’articolo 14 capoverso 3 dell’ordinanza del 7 dicembre 1998410 sul vino.411
 3 Il vino della categoria 3 deve recare la denominazione specifica «vino». Essa può
 
-essere completata con l’indicazione del colore del vino. Sono vietate altre indicazioni come origine, provenienza, vitigno o annata.307
+essere completata con l’indicazione del colore del vino. Sono vietate altre indicazioni come origine, provenienza, vitigno o annata.412
 4 Se ad un vino frizzante o ad un vino spumante è stata aggiunta anidride carbonica,
 
 la denominazione specifica è «vino frizzante con anidride carbonica aggiunta» rispettivamente «spumante con anidride carbonica aggiunta».
@@ -10210,32 +10651,22 @@ b.
 
 il nome o la ragione sociale del produttore, dell’imbottigliatore, dell’importatore o del venditore, della cantina e del negoziante;
 
-c.308 il Paese di produzione dei vini, in quanto esso non sia riconoscibile dalla denominazione specifica o dal nome oppure dalla ditta e dall’indirizzo del produttore;
-d.
+c.413 il Paese di produzione dei vini, in quanto esso non sia riconoscibile dalla
+denominazione specifica o dal nome oppure dalla ditta e dall’indirizzo del
+produttore;
 
-...309
+408
+409
+410
+411
+412
+413
 
-e.
+148
 
-le indicazioni secondo l’articolo 22 capoverso 1 lettere g, i, k, m ed n.
-
-2 L’indicazione secondo l’articolo 22 capoverso 1 lettera m (partita) può figurare, in-
-
-vece che sull’etichetta, in un altro punto della bottiglia.
-3 L’indicazione dell’annata è permessa se il vino proviene per almeno l’85 per cento
-
-da uve dell’annata indicata. Le aggiunte ai sensi dell’articolo 370 capoverso 1 non
-sono considerate. 310
-
-305
-306
-307
-308
-309
-310
-
-140
-
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 RS 916.140
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
@@ -10243,56 +10674,94 @@ Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 200
 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-Per. introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+d.
+
+...414
+
+e.
+
+le indicazioni secondo l’articolo 22 capoverso 1 lettere g, i, k, m ed n.
+
+2 L’indicazione secondo l’articolo 22 capoverso 1 lettera m (partita) può figurare,
+
+invece che sull’etichetta, in un altro punto della bottiglia.
+3 L’indicazione dell’annata è permessa se il vino proviene per almeno l’85 per cento
+
+da uve dell’annata indicata. Le aggiunte ai sensi dell’articolo 370 capoverso 1 non
+sono considerate. 415
 4 L’indicazione del nome di uno o più vitigni è permessa se il vino proviene per al-
 
 meno l’85 per cento dai vitigni menzionati. Le aggiunte ai sensi dell’articolo 370
 capoverso 1 non sono considerate. Se si menzionano più vitigni, l’indicazione deve
-avvenire in ordine decrescente quantitativo.311
+avvenire in ordine decrescente quantitativo.416
 5 Per i vini spumanti le indicazioni di cui all’articolo 22 devono essere completate,
 
 secondo il tenore di zucchero residuo per litro, con le menzioni seguenti:
 –
-–
-–
-–
-–
-–
 
 «extra brut»
-«brut»
-«extra secco»
-«secco»
-«semisecco»
-«dolce»
 
 da 0 a 6 g
+
+–
+
+«brut»
+
 meno di 15 g
+
+–
+
+«extra secco»
+
 da 12 a 20 g
+
+–
+
+«secco»
+
 da 17 a 35 g
+
+–
+
+«semisecco»
+
 da 33 a 50 g
-oltre 50 g
 
-6 Per gli altri vini, a meno che non siano stati vinificati come vini secchi, devono
-
-figurare, secondo il tenore di zucchero residuo per litro, le menzioni seguenti:
-–
-–
 –
 
-«semisecco» o «leggermente dolce»
-«amabile»
 «dolce»
 
-da 4 a 12 g
-da più di 12 a 45 g
-oltre 45 g312
+oltre 50 g
+
+6 Per gli altri vini possono figurare, secondo il tenore di zucchero residuo per litro, le
+
+menzioni seguenti:
+–
+
+«secco»
+
+fino a un massimo di 4 g;
+
+–
+
+«semisecco» o «leggermente dolce» da più di 4 a 12 g;
+
+–
+
+«amabile»
+
+da più di 12 a 45 g;
+
+–
+
+«dolce»
+
+da più di 45 g.417
 
 Sezione 2:
 Vino-mosto, succo d’uva e mosto d’uva pastorizzato in fase di
@@ -10304,13 +10773,32 @@ Vino-mosto, vino-mosto pastorizzato
 1 Il vino-mosto è un mosto d’uva o un succo d’uva recente ed in fase di fermenta-
 
 zione.
+
+414
+415
+416
+417
+
+Abrogata dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Per. introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+149
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 2 Il tenore di alcool etilico dev’essere superiore a 0,5 per cento in volume.
 3 La denominazione specifica dev’essere completata con l’indicazione della prove-
 
 nienza geografica.
 4 Il vino-mosto pastorizzato dev’essere denominato come tale.
-5 L’indicazione del tenore alcolico per il vino-mosto non pastorizzato dev’essere sostituita con la menzione «contenente alcool».
+5 L’indicazione del tenore alcolico per il vino-mosto non pastorizzato dev’essere
 
+sostituita con la menzione «contenente alcool».
 Art. 375
 
 Succo d’uva e mosto d’uva pastorizzati in fase di fermentazione
@@ -10320,77 +10808,313 @@ Succo d’uva e mosto d’uva pastorizzati in fase di fermentazione
 ottenute da succo d’uva o da mosto d’uva con parziale fermentazione e successiva
 pastorizzazione.
 2 Il tenore di alcool etilico dev’essere superiore a 0,5 per cento in volume.
-
-311
-312
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-141
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 3 La denominazione specifica è «succo d’uva pastorizzato in fase di fermentazione»
 
 oppure «succo d’uva parzialmente fermentato» rispettivamente «mosto d’uva parzialmente fermentato». Essa dev’essere completata con l’indicazione della provenienza geografica.
 
 Sezione 3: Bevande contenenti vino
-Art. 376
+Art. 376418
 
-Bevande a base di vino
+Bevande aromatizzate a base di vino
 
-1 Le bevande a base di vino sono bevande che contengono come principale compo-
+1 Le bevande aromatizzate a base di vino sono bevande:
 
-nente il vino e alle quali possono essere aggiunti ingredienti come acqua potabile,
-acqua minerale naturale, succhi di frutta, bevande spiritose, sorte di zuccheri o miele
-nonché estratti di piante aromatiche o parti di esse oppure aromi naturali o naturidentici.313
-2 Il tenore di vino nel prodotto finito dev’essere almeno del 50 per cento in massa.
+a.
 
-Per gli ingredienti valgono le disposizioni della presente ordinanza.
-3 La denominazione specifica è disciplinata dall’articolo 20.
-4 Se alla bevanda è stata aggiunta anidride carbonica in una quantità superiore a 2
+ottenute da vino;
 
-g/l, accanto alla denominazione specifica deve figurare una menzione come «contenente anidride carbonica».
-Art. 377
+b.
 
-Vermut e vino vermut
+senza aggiunta di alcool di qualsiasi tipo, a eccezione della Zurra;
 
-1 Il vermut ed il vino vermut sono bevande a base di vino (art. 366), il cui aroma ca-
+c.
 
-ratteristico è ottenuto con l’impiego di sostanze appropriate, segnatamente di quelle
-ricavate dalle specie di artemisia.
-2 Il contenuto di vino nel prodotto finito dev’essere almeno del 75 per cento in
+con aggiunta di sostanze aromatiche naturali o naturidentiche, estratti aromatici, spezie, erbe aromatiche o altre derrate alimentari che conferiscono
+sapore;
 
-massa.
-3 Per addolcire il vermut possono essere impiegati unicamente zucchero caramellato,
+d.
 
-zucchero, mosto d’uva, mosto d’uva concentrato o concentrato d’uva rettificato.
-4 Il tenore alcolico dev’essere almeno 14,5 ed al massimo 22,5 per cento in volume.
+sottoposte, se del caso, a un’edulcorazione secondo l’articolo 400g; e
 
-313
+e.
 
-142
+contenenti, se del caso, altri ingredienti.
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
+2 Il tenore di vino nel prodotto finito deve essere almeno del 50 per cento in massa.
+Il tenore alcolico deve essere almeno del 7 per cento in volume, ma non superare il
+14,5 per cento in volume.
+3 A complemento della denominazione «bevanda aromatizzata a base di vino»
+possono essere impiegati i termini seguenti:
+a.
+
+418
+
+150
+
+Sangria: per una bevanda aromatizzata a base di vino con un tenore alcolico
+inferiore al 12 per cento in volume, aromatizzata con aromi o estratti naturali
+di agrumi, che può contenere succo di agrumi, anidride carbonica o spezie
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457). Vedi anche le disp. trans. di detta modificazione alla fine del presente
+testo.
 
 Ordinanza sulle derrate alimentari
 
 817.02
 
+ed essere stata eventualmente dolcificata. La denominazione «Sangria» deve
+essere sempre accompagnata dalla menzione «prodotta in …» seguita dal
+nome del Paese di produzione, a meno che non sia stata fabbricata in Spagna
+o in Portogallo;
+b.
+
+Clarea: per una bevanda aromatizzata a base di vino ottenuta da vino bianco,
+aromatizzata con aromi o estratti naturali di agrumi, che può contenere succo
+di agrumi, anidride carbonica o spezie ed essere stata eventualmente dolcificata. La denominazione «Clarea» deve essere sempre accompagnata dalla
+menzione «prodotta in …» seguita dal nome del Paese di produzione, a
+meno che non sia stata fabbricata in Spagna;
+
+c.
+
+Zurra: per una bevanda aromatizzata a base di vino ottenuta aggiungendo
+acquavite di vino o brandy, che ha un tenore alcolico minimo pari al 9 per
+cento in volume e inferiore al 14 per cento in volume e che può contenere
+pezzi di frutta;
+
+d.
+
+Bitter soda: per una bevanda aromatizzata a base di vino contenente almeno
+il 50 per cento di bitter vino (art. 377 cpv. 3 lett. b), che ha un tenore alcolico
+minimo pari all’8 per cento in volume e inferiore al 10,5 per cento in volume
+e che contiene anidride carbonica;
+
+e.
+
+Kalte Ente: per una bevanda aromatizzata a base di vino ottenuta da una
+mescolanza di vino, vino frizzante e vino spumante con aggiunta di limone
+naturale o suoi estratti e il cui tenore di vino spumante nel prodotto finito
+non deve essere inferiore al 25 per cento in massa;
+
+f.
+
+Vin brûlé: per una bevanda aromatizzata a base di vino ottenuta esclusivamente da vino rosso o vino bianco, aromatizzata principalmente con cannella
+o chiodi di garofano. Per il vin brûlé a base di vino bianco la denominazione
+deve essere accompagnata dalla menzione «di vino bianco»;
+
+g.
+
+Maiwein: per una bevanda aromatizzata a base di vino con aggiunta di piante o estratti di asperula odorata, in modo che il gusto dell’asperula predomini.
+
+h.
+
+Maitrank: per una bevanda aromatizzata a base di vino ottenuta da vino
+bianco secco in cui sono state macerate piante o estratti di asperula odorata,
+con aggiunta di arance o altra frutta e del 5 per cento al massimo di zucchero. La frutta può essere aggiunta anche sotto forma di succo, di concentrato o
+d’estratto.
+
+Art. 376a419
+
+Cocktail aromatizzati a base di vino
+
+1 I cocktail aromatizzati a base di vino sono bevande:
+
+419
+
+a.
+
+ottenute da vino o mosto d’uva;
+
+b.
+
+senza aggiunta di alcool di qualsiasi tipo;
+
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457). Vedi anche le disp. trans. di detta modificazione alla fine del presente
+testo.
+
+151
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+c.
+
+con aggiunta di sostanze aromatiche naturali o naturidentiche, estratti aromatici, spezie, erbe aromatiche o altre derrate alimentari che conferiscono
+sapore;
+
+d.
+
+sottoposte, se del caso, a un’edulcorazione secondo l’articolo 400g; e
+
+e.
+
+contenenti, se del caso, altri ingredienti.
+
+2 Il tenore di vino o mosto d’uva nel prodotto finito deve essere almeno del 50 per
+
+cento in massa. Il tenore alcolico non deve superare il 7 per cento in volume.
+3 A complemento della denominazione «cocktail aromatizzato a base di vino» pos-
+
+sono essere impiegati i termini seguenti:
+a.
+
+cocktail a base di vino: per un cocktail aromatizzato a base di vino in cui la
+proporzione di succo d’uva concentrato non supera il 10 per cento del volume totale del prodotto finito e il tenore di zucchero, espresso come zucchero
+invertito, è inferiore a 80 g per litro.
+
+b.
+
+frizzante di uva aromatizzato: per un cocktail aromatizzato a base di vino
+ottenuto esclusivamente da mosto d’uva, il cui tenore alcolico è inferiore al
+4 per cento in volume e la cui anidride carbonica proviene esclusivamente
+dalla fermentazione dei prodotti utilizzati.
+
+Art. 377420
+
+Vini aromatizzati
+
+1 I vini aromatizzati sono bevande:
+
+a.
+
+ottenute da vino o da mosto d’uva addizionato di alcool (mutizzato);
+
+b.
+
+con aggiunta di alcool etilico di origine agricola, distillato di origine agricola, acquavite di vino, brandy o acquavite di vinaccia;
+
+c.
+
+con aggiunta di sostanze aromatiche naturali o naturidentiche, estratti aromatici, spezie, erbe aromatiche o altre derrate alimentari che conferiscono
+sapore;
+
+d.
+
+sottoposte di norma a un’edulcorazione secondo l’articolo 400g; e
+
+e.
+
+contenenti, se del caso, altri ingredienti.
+
+2 Il tenore di vino o di mosto d’uva addizionato di alcool (mutizzato) nel prodotto
+
+finito deve essere almeno del 75 per cento in massa. Il tenore alcolico deve essere
+almeno del 14,5 per cento in volume, ma non superare il 22 per cento in volume.
+3 I seguenti termini possono sostituire la denominazione «vino aromatizzato»:
+
+a.
+
+420
+
+152
+
+vermut o vino vermut: per un vino aromatizzato il cui aroma caratteristico è
+ottenuto impiegando sostanze appropriate; in particolare devono essere sempre utilizzate anche sostanze estratte da specie appartenenti al genere artemisia. Per addolcire il vermut possono essere impiegati unicamente zucchero,
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457). Vedi anche le disp. trans. di detta modificazione alla fine del presente
+testo.
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+zucchero caramellato, mosto d’uva, mosto d’uva concentrato o concentrato
+d’uva rettificato.
+b.
+
+vino aromatizzato amaro: per un vino aromatizzato dal caratteristico aroma
+amaro. Il termine «vino aromatizzato amaro» può essere seguito dal nome
+della sostanza aromatizzante amara, ma può essere anche sostituito da una
+delle denominazioni seguenti:
+1. «vino aromatizzato con corteccia di china», se l’aromatizzazione è stata
+ottenuta essenzialmente mediante l’aroma naturale della corteccia di
+china,
+2. «Bitter vino», se l’aromatizzazione è stata ottenuta essenzialmente
+mediante l’aroma naturale della genziana e la bevanda ha subito una colorazione gialla o rossa,
+3. «Americano», se l’aromatizzazione è stata ottenuta essenzialmente
+mediante sostanze aromatizzanti naturali provenienti dall’artemisia e
+dalla genziana e la bevanda ha subito una colorazione gialla o rossa.
+
+c.
+
+vino aromatizzato all’uovo: per un vino aromatizzato contenente almeno
+10 g di tuorlo d’uovo e 200 g di zucchero, espresso come zucchero invertito,
+per litro di prodotto finito.
+
+4 Il termine «vino aromatizzato» può essere sostituito con il termine «aperitivo a
+
+base di vino».
+Art. 377a421
+
+Disposizione generale
+
+1 Se la denominazione dei prodotti menzionati negli articoli 376 e 377 comprende il
+
+termine «spumante», la quantità di vino spumante impiegata nel prodotto finito deve
+essere pari almeno al 95 per cento.
+2 Le denominazioni elencate negli articoli 376 e 377 possono essere completate, a
+
+seconda del tenore di zucchero residuo per litro, dalle menzioni seguenti:
+–
+
+«extra secco» inferiore a 30 g per litro
+
+–
+
+«secco»
+
+inferiore a 50 g per litro
+
+–
+
+«semisecco»
+
+da 50 a 90 g per litro
+
+–
+
+«amabile»
+
+da oltre 90 a 130 g per litro
+
+–
+
+«dolce»
+
+superiore a 130 g per litro
+
+3 Le menzioni «amabile» e «dolce» possono essere sostituite dall’indicazione del
+
+tenore in zucchero espresso in g per litro.
+4 Se a uno dei prodotti menzionati è stata aggiunta anidride carbonica in una quantità
+
+superiore a 2 g per litro, accanto alla denominazione specifica deve figurare una
+menzione come «contenente anidride carbonica».
+
+421
+
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+153
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Capitolo 37:
 Sidro e vino di frutti, succhi di frutti a granelli in fase di fermentazione,
-bevande a base di sidro o vino di frutti, idromele314
+bevande a base di sidro o vino di frutti, idromele422
 Sezione 1: Sidro
 Art. 378
 
 Definizione
 
-Il sidro è una bevanda alcolica ottenuta con succo di mele o di pere, spremuto di recente o reso conservabile con un procedimento fisico, mediante fermentazione alcolica parziale o totale.
+Il sidro è una bevanda alcolica ottenuta con succo di mele o di pere, spremuto di
+recente o reso conservabile con un procedimento fisico, mediante fermentazione
+alcolica parziale o totale.
 Art. 379
 
 Esigenze minime e caratteristiche di composizione
@@ -10402,7 +11126,7 @@ a.
 
 succo di mele o di pere;
 
-b.315 sorte di zuccheri per la fermentazione secondaria nella produzione di sidro
+b.423 sorte di zuccheri per la fermentazione secondaria nella produzione di sidro
 spumante;
 c.
 
@@ -10421,7 +11145,8 @@ bonica è di almeno 4 g/l, la denominazione specifica è «sidro spumante con an
 carbonica aggiunta».
 3 Se nella denominazione specifica è fatta menzione di un tipo di frutto (p. es. sidro
 
-di mele Sauergrauech), la quantità di succo della varietà menzionata deve essere almeno 80 per cento in massa del prodotto finito.
+di mele Sauergrauech), la quantità di succo della varietà menzionata deve essere
+almeno 80 per cento in massa del prodotto finito.
 Art. 381
 
 Ulteriore caratterizzazione
@@ -10433,45 +11158,57 @@ tenore di zucchero invertito di 9–11 g/l, dev’essere designato, accanto alla
 
 designazioni seguenti:
 
-314
+422
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-315 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+423 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-143
-
-817.02
-
-–
-–
-–
-–
-–
+154
 
 Ordinanza sulle derrate alimentari
 
+–
+
 brut
-extra secco
-secco
-semisecco
-dolce
 
 per uno zucchero residuo inferiore a 10 g/l
+
+–
+
+extra secco
+
 per uno zucchero residuo tra 8 e 20 g/l
+
+–
+
+secco
+
 per uno zucchero residuo tra 17 e 40 g/l
+
+–
+
+emisecco
+
 per uno zucchero residuo tra 37 e 65 g/l
+
+–
+
+dolce
+
 per uno zucchero residuo superiore a 65 g/l.
+
+817.02
 
 Sezione 2: Sidro diluito
 Art. 382
 
 Definizione
 
-Il sidro diluito è una bevanda alcolica fabbricata mediante diluizione di sidro (art.
-390) con acqua potabile oppure con la fermentazione alcolica parziale o totale di
-succo diluito di mele o di pere.
+Il sidro diluito è una bevanda alcolica fabbricata mediante diluizione di sidro
+(art. 390) con acqua potabile oppure con la fermentazione alcolica parziale o totale
+di succo diluito di mele o di pere.
 Art. 383
 
 Esigenze minime e caratteristiche di composizione
@@ -10505,6 +11242,12 @@ Il sidro diluito con una densità relativa (20/20) superiore a 1,005, corrispond
 un tenore di zucchero invertito di 9–11 g/l, deve recare accanto alla denominazione
 specifica la menzione «parzialmente fermentato».
 
+155
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Sezione 3:
 Succo di frutti a granelli pastorizzato in fase di fermentazione
 Art. 386
@@ -10514,14 +11257,7 @@ Definizione
 Il succo di frutti a granelli in fase di fermentazione è sidro parzialmente fermentato
 (art. 378) con un tenore di alcool etilico superiore a 0,5 ed inferiore a 3 per cento in
 volume.
-
-144
-
-Ordinanza sulle derrate alimentari
-
 Art. 387
-
-817.02
 
 Denominazione specifica
 
@@ -10539,7 +11275,7 @@ Ulteriore caratterizzazione
 Per il sidro non pastorizzato in fase di fermentazione l’indicazione del tenore alcolico dev’essere sostituita con la menzione «contiene alcool».
 
 Sezione 4: Vino di frutti
-Art. 389316
+Art. 389424
 
 Definizione
 
@@ -10553,11 +11289,25 @@ Esigenze minime e caratteristiche di composizione
 
 1 La mescolanza sottoposta a fermentazione deve contenere almeno il 30 per cento
 
-in massa di succo di bacche o di frutti.317
+in massa di succo di bacche o di frutti.425
 2 Il tenore alcolico dev’essere di almeno 3 per cento in volume.
-3 Dopo la fermentazione è permesso aggiungere:318
 
-a.319 succo di bacche o di frutti nonché sorte di zuccheri;
+424
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+425 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+156
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+3 Dopo la fermentazione è permesso aggiungere:426
+
+a.427 succo di bacche o di frutti nonché sorte di zuccheri;
 b.
 
 anidride carbonica.
@@ -10571,35 +11321,17 @@ Denominazione specifica
 1 Se il contenuto di anidride carbonica è stato ottenuto con fermentazione naturale e
 
 se esso è di almeno 4 g/l, la denominazione specifica è «vino spumante di frutti».
-
-316
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-317 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-318 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-319 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-145
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 2 Se al vino di frutti viene aggiunta anidride carbonica e se il tenore di anidride car-
 
 bonica totale è di 4 g/l o superiore, la denominazione specifica è «vino spumante di
-X con anidride carbonica aggiunta» (X=specie di frutto o di bacca).
+X con anidride carbonica aggiunta»428 .
 Art. 392
 
 Ulteriore caratterizzazione
 
 1 Se il vino di frutti non è stato prodotto con succo di bacche o di frutti diluito, la
 
-parte del succo in questione dev’essere indicata, accanto alla denominazione specifica, come segue: «dal Y% di succo di X»320.
+parte del succo in questione dev’essere indicata, accanto alla denominazione specifica, come segue: «dal Y% di succo di X»429.
 2 È applicabile per analogia l’articolo 381.
 
 Sezione 5: Bevande con sidro e vino di frutti
@@ -10608,13 +11340,34 @@ Art. 393
 
 sidro o vino di frutti e alle quali possono essere aggiunti acqua potabile, acqua
 minerale naturale, succo di frutti, bevande spiritose, sorte di zuccheri, miele, estratti
-di piante aromatiche o parti di piante oppure aromi naturali o naturidentici.321
+di piante aromatiche o parti di piante oppure aromi naturali o naturidentici.430
 2 Il tenore di sidro o di vino di frutti dev’essere di almeno 50 per cento in massa. Per
 
 gli ingredienti valgono le disposizioni della presente ordinanza.
 3 Le disposizioni dell’articolo 376 capoversi 3 e 4 si applicano per analogia.
 
-Sezione 6:322 Idromele
+426
+427
+428
+429
+430
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+X=specie di frutto o di bacca.
+X = specie di frutto o di bacca, Y = contenuto minimo di succo di frutto o di bacca.
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+157
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Sezione 6:431 Idromele
 Art 393a
 
 Definizione
@@ -10628,20 +11381,6 @@ Esigenze minime e caratteristiche di composizione
 1 L’idromele deve avere un tenore alcolico di almeno il 7 per cento in volume.
 2 È vietata l’aggiunta di sorte di zuccheri prima della fermentazione.
 3 È permesso aromatizzare con spezie ed erbe aromatiche.
-
-320
-321
-
-X = specie di frutto o di bacca, Y = contenuto minimo di succo di frutto o di bacca.
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-322 Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-146
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 Capitolo 38: Birra
 Art. 394
@@ -10681,8 +11420,17 @@ amido fino a 20 per cento in massa.
 5 Il tenore in anidride carbonica dev’essere almeno 0,30 per cento in massa.
 6 La birra deve provenire da un mosto iniziale di almeno 10 per cento in massa. È
 fatto salvo l’articolo 396 capoversi 3 e 4.
+431
+
+158
+
+Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+
+Ordinanza sulle derrate alimentari
 
 Art. 396
+
+817.02
 
 Denominazione specifica
 
@@ -10712,13 +11460,6 @@ almeno 14 per cento in massa.
 
 essere designata come «birra leggera». Il tenore di mosto iniziale della birra leggera
 non è soggetto a limitazioni.
-
-147
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 4 La birra con un tenore di carboidrati fino a 7,5 g per litro ed un tenore alcolico fino
 
 a 4,5 per cento in volume può essere designata come povera di carboidrati. Il tenore
@@ -10739,14 +11480,13 @@ azoto.
 2 Il raccordo al sifone od alla testa di spinatura del tubo per il gas sotto pressione
 
 dev’essere munito di una valvola di ritenuta.
-3 Il rubinetto di mescita della birra non dev’essere usato per la mescita di altre be-
+3 Il rubinetto di mescita della birra non dev’essere usato per la mescita di altre
 
-vande.
+bevande.
 4 È vietato servire birra sgocciolata o resti di birra.
 
-Capitolo 39:
-Bevande spiritose, bevande alcoliche diluite a base di bevande spiritose
-Sezione 1:323 Disposizioni generali
+Capitolo 39: Bevande spiritose432
+Sezione 1:433 Disposizioni generali
 Art. 399
 
 Bevande spiritose
@@ -10755,51 +11495,50 @@ Bevande spiritose
 
 lari qualità organolettiche e il cui tenore alcolico minimo deve essere del 15 per
 cento in volume.
+432
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+433 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+159
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 2 Esse sono ottenute per:
 
 a.
 
-distillazione di prodotti fermentati naturalmente con o senza aggiunta di sostanze aromatiche naturali o naturidentiche;
+distillazione di prodotti fermentati naturalmente con o senza aggiunta di
+sostanze aromatiche naturali o naturidentiche;
 
-b.
-
-macerazione di sostanze vegetali in alcool etilico di origine agricola, in distillati di origine agricola o in un’acquavite secondo gli articoli 401-424;
-
+b.434 macerazione di sostanze vegetali in alcool etilico di origine agricola, in
+distillati di origine agricola o in un’acquavite secondo gli articoli 401–424,
+con o senza successiva distillazione;
 c.
 
-aggiunta di sostanze aromatiche naturali o naturidentiche, di sorte di zuccheri o di altri edulcoranti oppure di altri prodotti agricoli ad alcool etilico di origine agricola;
+aggiunta di sostanze aromatiche naturali o naturidentiche, di sorte di zuccheri o di altri edulcoranti oppure di altri prodotti agricoli ad alcool etilico di
+origine agricola;
 
 d.
 
 miscelazione di una bevanda spiritosa secondo le lettere a e b con:
 1. altre bevande spiritose,
+2. alcool etilico di origine agricola, distillati di origine agricola o un’acquavite secondo gli articoli 401–424, oppure
+3. altre bevande alcoliche o non alcoliche.
 
-323
-
-148
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
-2.
-3.
 Art. 400
 
-817.02
-
-alcool etilico di origine agricola, distillati di origine agricola o un’acquavite secondo gli articoli 401-424, oppure
-altre bevande alcoliche o non alcoliche.
 Alcool etilico di origine agricola (alcool potabile)
 
 1 L’alcool etilico di origine agricola (alcool potabile) è alcool ottenuto per distilla-
 
 zione di alcool proveniente dalla fermentazione di prodotti agricoli che ha le caratteristiche elencate nell’allegato 15.
 2 L’alcool etilico di origine agricola non è destinato al consumo diretto.
-3 Se nella caratterizzazione si fa allusione alle materie prime usate, l’alcool etilico di
-origine agricola dev’essere stato prodotto esclusivamente con la corrispondente
-materia prima.
+3 ...435
 
 Art. 400a
 
@@ -10810,10 +11549,8 @@ Distillato di origine agricola
 prodotti agricoli sottoposti a fermentazione alcolica e non ha né le caratteristiche
 dell’alcool etilico né quelle di una bevanda spiritosa, tuttavia ha conservato un
 aroma e un sapore derivanti dalle materie prime usate.
-2 Se nella caratterizzazione si fa allusione alle materie prime usate, il distillato di
+2 ...436
 
-origine agricola dev’essere stato prodotto esclusivamente con la corrispondente
-materia prima.
 Art. 400b
 
 Categoria di bevande spiritose
@@ -10826,7 +11563,20 @@ Tenore alcolico
 
 Il tenore alcolico di una bevanda spiritosa è il rapporto tra il suo volume in alcool
 puro e il volume totale a una temperatura di 20 °C.
+434
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+435 Abrogato dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457).
+436 Abrogato dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457).
+
+160
+
+Ordinanza sulle derrate alimentari
+
 Art. 400d
+
+817.02
 
 Tenore di sostanze volatili
 
@@ -10844,11 +11594,6 @@ dall’altra al massimo per le caratteristiche seguenti:
 a.
 
 procedimento di produzione;
-149
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 b.
 
@@ -10865,17 +11610,31 @@ luogo geografico di produzione.
 2 La bevanda ottenuta appartiene alla stessa categoria di bevande spiritose della
 
 quale fanno parte le bevande spiritose originali prima della miscelazione.
-Art. 400f
+Art. 400f437
 
 Taglio
 
-Il taglio è il procedimento secondo il quale a una bevanda spiritosa è aggiunto alcool
-etilico di origine agricola.
+Il taglio è il procedimento secondo il quale a una bevanda spiritosa sono aggiunti:
+a.
+
+alcool etilico di origine agricola;
+
+b.
+
+distillato di origine agricola; o
+
+c.
+
+una o più bevande spiritose.
+
 Art. 400g
 
 Edulcorazione
 
 L’edulcorazione è il procedimento che impiega per la produzione di bevande spiritose uno o alcuni dei prodotti seguenti:
+
+437
+
 a.
 
 zucchero: solido, liquido o caramellato;
@@ -10911,19 +11670,21 @@ miele;
 i.
 
 sciroppo di carruba;
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+161
+
+817.02
 
 j.
+
+Ordinanza sulle derrate alimentari
 
 altre sostanze zuccherine naturali, che hanno un effetto analogo ai prodotti
 summenzionati.
 
-Art. 400h
-
-Zucchero caramellato
-
-Lo zucchero caramellato è il prodotto ottenuto esclusivamente per riscaldamento
-controllato di saccarosio senza aggiunta di basi, di acidi minerali o di altri additivi
-chimici.
+Art. 400h438
 Art. 400i
 
 Maturazione o invecchiamento
@@ -10932,14 +11693,7 @@ La maturazione o l’invecchiamento è il procedimento secondo il quale, in reci
 adatti, i processi possono aver luogo naturalmente e che consente alla bevanda
 spiritosa in questione di assumere caratteristiche organolettiche che non aveva in
 precedenza.
-
-150
-
-Ordinanza sulle derrate alimentari
-
 Art. 400j
-
-817.02
 
 Riduzione
 
@@ -10947,8 +11701,8 @@ La riduzione è il procedimento nel quale è aggiunta acqua a una bevanda spirit
 fine di diminuirne il tenore alcolico. L’acqua deve soddisfare i requisiti dell’acqua
 potabile giusta l’articolo 275 e può eventualmente essere stata distillata o demineralizzata.
 
-Sezione 2: Categorie di bevande spiritose324
-Art. 401325
+Sezione 1a: Categorie di bevande spiritose439
+Art. 401440
 
 Acquavite di vino
 
@@ -10960,22 +11714,40 @@ vino precedentemente prodotto a meno dell’86 per cento in volume.
 
 alcool puro; le sostanze volatili devono provenire esclusivamente dalla relativa
 materia prima.
-Art. 402326
+Art. 402441
 
 Brandy
 
-1 Il brandy è una bevanda spiritosa ottenuta dall’acquavite di vino con o senza mi-
+1 Il brandy è una bevanda spiritosa ottenuta dall’acquavite di vino con o senza
 
-scelazione di distillato di vino. Il distillato di vino deve essere inferiore al 94,8 per
+miscelazione di distillato di vino. Il distillato di vino deve essere inferiore al 94,8 per
 cento in volume e non può superare il 50 per cento del tenore alcolico del prodotto
 finito.
 2 Il brandy deve avere un tenore di sostanze volatili pari almeno a 1,25 g per litro di
 
 alcool puro provenienti esclusivamente dalla relativa materia prima.
+
+438
+439
+440
+
+Abrogato dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457).
+Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+441 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+162
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 3 Esso deve essere invecchiato in fusti di quercia per almeno un anno o per almeno
 
 sei mesi se la capacità dei fusti di quercia è inferiore a 1000 l.
-Art. 402a327
+Art. 402a442
 
 Acquavite di birra (Bierbrand)
 
@@ -10983,24 +11755,7 @@ L’acquavite di birra (Bierbrand) è una bevanda spiritosa ottenuta esclusivame
 mediante distillazione diretta della birra fresca con un grado alcolometrico inferiore
 all’86 per cento in volume. Il distillato deve presentare caratteristiche organolettiche
 derivanti dalla birra.
-
-324
-325
-
-Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-326 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-327 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-151
-
-817.02
-
-Art. 403328
-
-Ordinanza sulle derrate alimentari
+Art. 403443
 
 Acquavite di vinaccia, marc, grappa
 
@@ -11020,14 +11775,14 @@ quantità totale di alcool del prodotto finito.
 Calanca, Val Bregaglia, Val Mesolcina o nella Valle di Poschiavo con uve delle
 relative regioni.
 
-Art. 404329
+Art. 404444
 Art. 405
 
 Acquavite di fecce
 
 L’acquavite di fecce è una bevanda spiritosa ottenuta per distillazione da fecce di
 vino oppure da una mescolanza di fecce di vino con resti di vino.
-Art. 406330
+Art. 406445
 
 Bevanda spiritosa di cereali, acquavite di cereali
 
@@ -11037,7 +11792,24 @@ fermentati e ha le caratteristiche organolettiche delle materie prime.
 2 L’acquavite di cereali è una bevanda spiritosa di cereali ottenuta per distillazione
 
 inferiore al 95 per cento in volume da cereali ammostati e fermentati e ha le caratteristiche organolettiche delle materie prime.
-Art. 407331
+
+442
+443
+
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+444 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+445 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+163
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Art. 407446
 
 Whisky, whiskey
 
@@ -11050,23 +11822,7 @@ delle materie prime usate.
 2 Il whisky (whiskey) deve essere invecchiato per almeno tre anni in fusti di legno di
 
 capacità di 700 litri al massimo.
-328
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-329 Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-330 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-331 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-152
-
-Ordinanza sulle derrate alimentari
-
-Art. 408332
-
-817.02
+Art. 408447
 
 Acquavite di frutta
 
@@ -11085,7 +11841,22 @@ conservi l’aroma e il sapore della frutta utilizzata.
 2 Essa deve avere un tenore di sostanze volatili di almeno 2,0 g per litro di alcool
 
 puro.
-Art. 409333
+Art. 408a448
+
+Bevanda spiritosa di frutta
+
+1 La bevanda spiritosa di frutta è una bevanda spiritosa ottenuta mediante macera-
+
+zione di un frutto in alcool etilico di origine agricola o in distillati di origine agricola
+o in un’acquavite ai sensi del presente capitolo.
+2 Per la macerazione devono essere utilizzati almeno 5 kg di frutta ogni 20 litri di
+
+alcool puro.
+3 Per l’aromatizzazione possono essere aggiunti aromi naturali o naturidentici che
+
+non provengono dal frutto elaborato. Il gusto caratteristico della bevanda e il suo
+colore devono tuttavia provenire esclusivamente dal frutto elaborato.
+Art. 409449
 
 Acquavite di sidro di mele, acquavite di sidro di pere
 
@@ -11100,10 +11871,26 @@ b.
 distillata a meno dell’86 per cento in volume di alcool in modo tale che il
 distillato conservi l’aroma e il sapore della frutta utilizzata.
 
+446
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+447 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+448 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° giu. 2006 (RU 2002 573).
+449 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+164
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 2 Entrambe devono avere un tenore di sostanze volatili di almeno 2,0 g per litro di
 
 alcool puro.
-Art. 410334
+Art. 410450
 
 Acquavite di residui di frutta
 
@@ -11121,36 +11908,19 @@ Acquavite di fecce di frutta
 
 L’acquavite di fecce di frutta è una bevanda spiritosa ottenuta per distillazione di
 fecce di sidro oppure di una miscela di fecce di sidro e resti di sidro.
-Art. 412335
+Art. 412451
 
 Acquavite di bacche o di altri tipi di frutti
 
 1 L’acquavite di bacche o di altri tipi di frutti è una bevanda spiritosa ottenuta per
 
 macerazione di bacche o di altri tipi di frutti fermentati parzialmente o non fermentati, come lamponi, more, mirtilli, sambuco o kiwi, in alcool etilico di origine agricola,
-332
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-333 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-334 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-335 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-153
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 in un distillato di origine agricola o in un’acquavite secondo il presente capitolo e
 per successiva distillazione.
-2 Per la macerazione devono essere utilizzati almeno 100 kg di frutta ogni 20 litro di
+2 Per la macerazione devono essere utilizzati almeno 100 kg di frutta ogni 20 litri di
 
-alcool puro.
-Art. 413336
+alcool puro.452
+Art. 413453
 
 Rum
 
@@ -11163,12 +11933,31 @@ rum.
 2 Il rum ottenuto dal succo di canna da zucchero deve avere un tenore di sostanze
 
 volatili di almeno 2,25 g per litro di alcool puro.
-Art. 414337
+
+450
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+451 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+452 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+453 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+165
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Art. 414454
 Art. 415
 
 Acquavite di patate
 
-L’acquavite di patate è una bevanda spiritosa ottenuta per distillazione di patate ammostate e fermentate.
+L’acquavite di patate è una bevanda spiritosa ottenuta per distillazione di patate
+ammostate e fermentate.
 Art. 416
 
 Vodka
@@ -11180,11 +11969,11 @@ a.
 mediante rettificazione o filtrazione su carbone attivo, seguita eventualmente
 da una distillazione semplice; oppure
 
-b.338 mediante un trattamento equivalente, che permetta di attenuare selettivamente le caratteristiche organolettiche delle materie prime utilizzate.
+b.455 mediante un trattamento equivalente, che permetta di attenuare selettivamente le caratteristiche organolettiche delle materie prime utilizzate.
 2 Con l’aggiunta di sostanze aromatiche possono essere conferite al prodotto partico-
 
-lari proprietà organolettiche, segnatamente un sapore morbido.339
-Art. 417340
+lari proprietà organolettiche, segnatamente un sapore morbido.456
+Art. 417457
 
 Bevanda spiritosa al ginepro
 
@@ -11192,28 +11981,6 @@ Bevanda spiritosa al ginepro
 
 ginepro (Juniperus communis) di alcool etilico di origine agricola, di distillato di
 cereali o di acquavite di cereali.
-336
-337
-338
-339
-340
-
-154
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 2 Possono essere aggiunte altre sostanze aromatiche naturali o naturidentiche, altri
 
 estratti aromatici o altre piante aromatiche. Tuttavia, le caratteristiche organolettiche
@@ -11237,13 +12004,30 @@ b.
 
 nella ridistillazione il sapore del ginepro deve prevalere;
 
+454
+455
+
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+456 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+457 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+166
+
+Ordinanza sulle derrate alimentari
+
 c.
+
+817.02
 
 per l’aromatizzazione possono essere utilizzate anche sostanze aromatiche
 naturali o naturidentiche oppure estratti aromatici.
 
-Art. 418341
-Art. 419342
+Art. 418458
+Art. 419459
 
 Acquavite di genziana
 
@@ -11262,26 +12046,11 @@ distillazione di erbe macerate in alcool etilico di origine agricola o in un’a
 
 b.
 
-aggiunta di un estratto di erbe ad alcool etilico di origine agricola o a un’acquavite secondo il presente capitolo.343
+aggiunta di un estratto di erbe ad alcool etilico di origine agricola o a un’acquavite secondo il presente capitolo.460
 
 2 Sono permesse la colorazione con estratti vegetali nonché l’aggiunta di oli essenziali.
 
-341
-342
-
-Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-343 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-155
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
-Art. 421344
+Art. 421461
 
 Carvi, aquavit
 
@@ -11315,12 +12084,29 @@ e.
 
 il tenore in estratto non deve essere superiore a 1,5 g per 100 ml.
 
-Art. 421a345
+458
+459
+
+Abrogato dal n. I dell’O del 27 mar. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+460 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+461 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+167
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Art. 421a462
 
 Distillato di agave
 
 Il distillato di agave è una bevanda spiritosa ottenuta mediante distillazione e rettificazione di almeno il 51 per cento di agave blu fermentata (Agave tequilana Weber).
-Art. 422346
+Art. 422463
 
 Liquore
 
@@ -11353,56 +12139,29 @@ sa (cognac all’uovo, liquore al kirsch, liquore al williams) deve provenire es
 4 Il liquore deve avere un tenore minimo di zucchero, espresso come zucchero
 
 invertito, di 100 g per litro. I seguenti valori derogano a tale disposizione:
-
-344
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-345 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-346 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-156
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 a.
 
-per la «vieille prune»:
-
-50 g per l;
+...464
 
 b.
 
-per il liquore al kirsch:
-
-70 g per l;
+per il liquore al kirsch: 70 g per l;
 
 c.
 
-per il liquore alla genziana:
-
-80 g per l;
+per il liquore alla genziana: 80 g per l;
 
 d.
 
-per il liquore all’uovo e il liquore con uovo:
-
-150 g per l;
+per il liquore all’uovo e il liquore con uovo: 150 g per l;
 
 e.
 
-per la «crema di X347»:
-
-250 g per l;
+per la «crema di X465»: 250 g per l;
 
 f.
 
-per la crema di cassis (ribes nero):
-
-400 g per l.
+per la crema di cassis (ribes nero): 400 g per l.
 
 5 Il liquore all’uovo (Advokat, Avocaat, Avocat) è una bevanda spiritosa ottenuta da
 
@@ -11413,20 +12172,37 @@ per litro.
 
 agricola, i cui elementi sono tuorlo d’uovo di qualità, albume e zucchero o miele. Il
 prodotto finito deve contenere almeno 70 g di tuorlo d’uovo per litro.
-Art. 423348
+
+462
+463
+
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+464 Abrogata dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457).
+465 Denominazione del frutto impiegato o della materia prima impiegata, a eccezione dei
+latticini.
+
+168
+
+Ordinanza sulle derrate alimentari
+
+Art. 423466
+
+817.02
 
 Aperitivo, bevanda spiritosa con sapore amaro, bitter
 
-1 L’aperitivo è una bevanda composta di alcool etilico di origine agricola o di be-
+1 L’aperitivo è una bevanda composta di alcool etilico di origine agricola o di
 
-vande spiritose secondo gli articoli 401-421a, acqua ed estratti aromatici di piante o
-sostanze aromatiche naturali o naturidentiche, che conferiscono proprietà organolettiche caratteristiche. L’aperitivo può contenere sorte di zuccheri, miele o vino. Per
+bevande spiritose secondo gli articoli 401-421a, acqua ed estratti aromatici di piante
+o sostanze aromatiche naturali o naturidentiche, che conferiscono proprietà organolettiche caratteristiche. L’aperitivo può contenere sorte di zuccheri, miele o vino. Per
 l’aperitivo a base di vino si applicano le disposizioni del capitolo 36.
 2 La bevanda spiritosa con sapore amaro (bitter) è ottenuta per aromatizzazione di
 
 alcool etilico di origine agricola con sostanze aromatiche naturali o naturidentiche
 oppure con estratti aromatici. Essa deve avere un sapore amaro.
-Art. 424349
+Art. 424467
 
 Bevanda spiritosa all’anice
 
@@ -11452,21 +12228,6 @@ d.
 
 impiego combinato dei procedimenti elencati nelle lettere a-c.
 
-347
-
-Denominazione del frutto impiegato o della materia prima impiegata, a eccezione dei
-latticini.
-348 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-349 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-157
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 2 Oltre agli estratti naturali di piante o ai semi aromatici menzionati nel capoverso 1,
 ne possono essere utilizzati anche altri. Tuttavia, il sapore dell’anice deve prevalere.
 3 Il pastis è una bevanda spiritosa all’anice che contiene inoltre estratti naturali di
@@ -11480,8 +12241,8 @@ massimo di 0,5 g per litro;
 
 b.
 
-il tenore di anetolo deve essere almeno di 1,5 g per litro e al massimo di 2,0
-g per litro;
+il tenore di anetolo deve essere almeno di 1,5 g per litro e al massimo di
+2,0 g per litro;
 
 c.
 
@@ -11493,8 +12254,20 @@ o dal finocchio (Foeniculum vulgare).
 6 Il distillato di anice è anice, la cui parte alcolica è costituita almeno per il 20 per
 
 cento di alcool distillato mediante l’aggiunta di semi delle piante di cui al capoverso 1.
+466
 
-Sezione 3:350 Tenore alcolico, edulcorazione, taglio
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+467 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+
+169
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Sezione 2:468 Tenore alcolico, edulcorazione, taglio
 Art. 425
 
 Tenore alcolico delle bevande spiritose
@@ -11521,6 +12294,7 @@ d.
 
 brandy: 36,0 per cento;
 
+fbis.469 bevanda spiritosa di frutta: 25,0 per cento;
 e.
 
 bevanda spiritosa di cereali, acquavite di cereali, distillato di agave, anice:
@@ -11532,21 +12306,9 @@ carvi (eccettuata l’aquavit): 30,0 per cento;
 
 g.
 
-liquori, bevanda spiritosa all’anice, bevanda spiritosa con sapore amaro nonché tutte le altre bevande spiritose non indicate: 15,0 per cento; sono eccet-
-
-350
-
-158
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573). Originario sez. 2.
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
-tuati il liquore all’uovo (14,0%), il pastis (lett. a), l’ouzo (lett.c) e l’anice
+liquori, bevanda spiritosa all’anice, bevanda spiritosa con sapore amaro nonché tutte le altre bevande spiritose non indicate: 15,0 per cento; sono eccettuati il liquore all’uovo (14,0%), il pastis (lett. a), l’ouzo (lett.c) e l’anice
 (lett. e).
+
 2 Le bevande spiritose con un tenore alcolico più elevato possono essere ridotte
 
 secondo l’articolo 400j.
@@ -11565,17 +12327,27 @@ piante, i coloranti e le sostanze aromatiche naturali o naturidentiche.
 
 essere di 10 g per litro al massimo. Per l’acquavite di frutta esso non deve superare 3 g
 per litro.
+
+468
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+469 Introdotta dal n. I dell’O del 27 mar. 2002, in vigore dal 1° giu. 2006 (RU 2002 573).
+
+170
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+4bis Le specialità come la «vieille prune» possono contenere tra 20 e 80 g di zucchero
+per litro.470
 5 Nella denominazione deve essere indicata l’edulcorazione o l’aggiunta di correttivi.
 
-Art. 426a
+Art. 426a471
 
-Taglio
-
-Le bevande spiritose che rientrano in una categoria di bevande spiritose secondo la
-presente ordinanza non possono essere tagliate con alcool etilico di origine agricola.
-
-Sezione 4:351 Caratterizzazione
-Art. 427352
+Sezione 3:472 Caratterizzazione
+Art. 427473
 
 Denominazione specifica
 
@@ -11589,6 +12361,79 @@ specifica.
 esigenze minime di una categoria di bevande spiritose non possono assumere la
 relativa denominazione specifica. Esse devono essere designate come «bevanda
 spiritosa» o «bevanda alcolica».
+2bis Se le seguenti bevande spiritose vengono tagliate, esse non possono recare la
+propria denominazione specifica:
+
+a.
+
+acquavite di vino (art. 401);
+
+b.
+
+brandy (art. 402);
+
+c.
+
+acquavite di vinaccia, marc, grappa (art. 403);
+
+d.
+
+acquavite di fecce (art. 405);
+
+e.
+
+bevanda spiritosa di cereali, acquavite di cereali (art. 406);
+
+f.
+
+whisky, whiskey (art. 407);
+
+g.
+
+acquavite di frutta (art. 408);
+
+h.
+
+acquavite di sidro di mele474, acquavite di sidro di pere (art. 409);
+
+i.
+
+acquavite di fecce di frutta (art. 411);
+
+j.
+
+rum (art. 413);
+
+k.
+
+acquavite di patate (art. 415);
+
+l.475 acquavite di erbe (art. 420).
+
+470
+471
+472
+473
+474
+475
+
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+Abrogato dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+RU 2004 3553
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+Vedi anche le disp. trans. di detta modificazione alla fine del presente testo.
+
+171
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 3 L’acquavite di frutta è designata come «acquavite di X», dove X è il nome del
 
 frutto utilizzato (es. «acquavite di mirabelle», «acquavite di prugne»). Essa può
@@ -11597,20 +12442,6 @@ essere designata anche come «acqua di X», dove X è il nome del frutto utilizz
 
 «acquavite di frutta». A titolo complementare, i singoli frutti possono essere indicati
 in ordine decrescente rispetto alle quantità utilizzate.
-
-351
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573). Originario sez. 3.
-352 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-159
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 5 Per le seguenti acqueviti di frutta, la denominazione «acquavite di X» può essere
 
 sostituita dall’indicazione del frutto:
@@ -11659,7 +12490,7 @@ per more, fragole, mirtilli, lamponi, ribes, prugnoli, sorba, sorbo selvatico, a
 8 L’acquavite di bacche o di altri frutti, fabbricata per macerazione di frutti interi,
 
 non fermentati, in alcool etilico di origine agricola e per successiva distillazione, può
-essere denominata «acquavite di X», dove X è il nome del frutto utilizzato (p. es.
+essere denominata «acquavite di X», dove X è il nome del frutto utilizzato p. es.
 «acquavite di lamponi»).
 Art. 428
 
@@ -11669,56 +12500,84 @@ Ulteriore caratterizzazione
 
 utilizzato più giovane. È vietata la designazione «vecchio» per prodotti di una distillazione, il cui componente più giovane risale a meno di un anno, nonché indicazioni
 di età che si contraddicono o che altrimenti si prestano a confusione.
-2 Se vengono fatte indicazioni geografiche, la fase di produzione nella quale la be-
+2 Se vengono fatte indicazioni geografiche, la fase di produzione nella quale la
 
-vanda spiritosa ha assunto il suo carattere definitivo, dev’essersi svolta nella regione
-geografica menzionata. Sono fatte salve le disposizioni dell’ordinanza del 28 maggio
-1997353 sulle DOP e le IPG.354 L’indicazione del Paese di produzione è regolata
-dall’articolo 22a355.
+bevanda spiritosa ha assunto il suo carattere definitivo, dev’essersi svolta nella
+regione geografica menzionata. Sono fatte salve le disposizioni dell’ordinanza del
 
-353
-354
-
-RS 910.12
-Per. introdotto dall’art. 24 dell’O del 28 mag. 1997 sulle DOP/IGP, in vigore dal
-1° lug. 1997 (RS 910.12).
-355 Per. introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
-
-160
+172
 
 Ordinanza sulle derrate alimentari
 
 817.02
 
+28 maggio 1997476 sulle DOP e le IPG.477 L’indicazione del Paese di produzione è
+regolata dall’articolo 22a478.
 3 Le
 
 denominazioni di fantasia utilizzate per le bevande spiritose all’anice non
 devono dare l’impressione che potrebbe trattarsi di assenzio oppure di imitazioni di
-assenzio.356
+assenzio.479
 
 4 Nella denominazione di alcool etilico o di distillato di origine agricola può essere
 
-menzionata soltanto una determinata materia prima se l’alcool è ottenuto esclusivamente da tale materia prima.357
+menzionata soltanto una determinata materia prima se l’alcool è ottenuto esclusivamente da tale materia prima.480
 5 In deroga all’articolo 22 capoverso 1 lettera b, per le bevande spiritose di cui agli
 
-articoli 401-421a l’elenco degli ingredienti non deve essere indicato.358
+articoli 401-421a l’elenco degli ingredienti non deve essere indicato.481
+6 L’etichetta dei tagli menzionati nell’articolo 427 capoverso 2bis può recare il rife-
+
+rimento a una categoria di bevande spiritose soltanto al di fuori della denominazione
+specifica. In tal caso, dopo la denominazione «miscela di bevande spiritose», devono
+essere indicati i singoli componenti alcolici seguiti dalla percentuale in volume di
+tutto il tenore alcolico della mescolanza in ordine decrescente secondo i quantitativi
+impiegati.482
 Art. 429
 
 Designazioni negli esercizi pubblici
 
 1 Sulle carte delle bevande negli esercizi pubblici devono figurare per le bevande
 
-spiritose la denominazione specifica, il tenore alcolico e la quantità. L’obbligo
-dell’indicazione della quantità e del tenore alcolico sulle liste delle bevande non si
-applica alle bevande spiritose o alle bevande alcoliche diluite a base di bevande
-spiritose (art. 432) preparate appositamente nell’esercizio stesso.359
+spiritose la denominazione specifica, il tenore alcolico e la quantità. L’obbligo di
+indicare la quantità e il tenore alcolico sulle liste delle bevande non si applica alle
+bevande spiritose o alle bevande a base di bevande spiritose preparate appositamente
+nell’esercizio stesso.483
 2 Sui recipienti di bevande spiritose venduti negli esercizi pubblici devono figurare,
 
 in modo ben visibile e leggibile, la denominazione specifica, il Paese di produzione
 ed il tenore alcolico in per cento in volume.
 
-Sezione 5:360 Disposizioni speciali
-Art. 430361
+476
+477
+478
+479
+480
+481
+482
+483
+
+RS 910.12
+Per. introdotto dall’art. 24 dell’O del 28 mag. 1997 sulle DOP/IGP, in vigore dal
+1° lug. 1997 (RS 910.12).
+Per. introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+Vedi anche le disp. trans. di detta modificazione alla fine del presente testo.
+Nuovo testo del per. giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+173
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Sezione 4: Disposizioni speciali
+Art. 430484
 
 Bevande spiritose estere
 
@@ -11735,45 +12594,12 @@ Art. 431
 Altro diritto applicabile
 
 Sono fatte salve le disposizioni della legge federale sull’alcool del 21 giugno
-1932362 e del corrispondente diritto di esecuzione.
-356
-357
-358
-359
-360
-361
-362
+1932485 e del corrispondente diritto di esecuzione.
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-Nuovo testo del per. giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-Originario sez. 4.
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-RS 680
+...
+Art. 432486
 
-161
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
-Sezione 6:363 Bevande alcoliche diluite a base di bevande spiritose
-Art. 432
-1 Le bevande alcoliche diluite a base di bevande spiritose sono mescolanze di be-
-
-vande alcoliche giusta gli articoli 401-424 con altre bevande definite nella presente
-ordinanza.364
-2 Il tenore alcolico di queste bevande dev’essere superiore a 0,5 per cento in volume;
-
-esso non dev’essere superiore a 15 per cento in volume.
-3 La denominazione specifica è disciplinata nell’articolo 20.365
-
-Capitolo 39a:366 Altre bevande alcoliche
+Capitolo 39a:487 Altre bevande alcoliche
 Art. 432a
 
 Definizione
@@ -11783,10 +12609,7 @@ a.
 
 hanno un tenore alcolico superiore allo 0,5 per cento in volume; e
 
-b.
-
-non sono disciplinate negli articoli 366-432.
-
+b.488 non sono disciplinate negli articoli 366–431.
 Art. 432b
 
 Esigenze minime e caratteristiche di composizione
@@ -11797,7 +12620,28 @@ litro.
 2 Le bevande contenenti chinina non devono contenere più di 80 mg di chinina per
 
 litro, calcolata come chinina cloridrato.
+
+484
+485
+486
+487
+488
+
+174
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
+RS 680
+Abrogata dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004 (RU 2004 457).
+Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+
+Ordinanza sulle derrate alimentari
+
 Art. 432c
+
+817.02
 
 Denominazione specifica
 
@@ -11818,23 +12662,7 @@ b.
 una menzione come «contenente caffeina» per una bevanda con un tenore di
 caffeina superiore a 30 mg per litro;
 
-363
-364
-
-Originario sez. 5.
-Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-365 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-366 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-162
-
-Ordinanza sulle derrate alimentari
-
 c.
-
-817.02
 
 una menzione come «contenente chinina» per una bevanda che contiene chinina.
 
@@ -11845,7 +12673,8 @@ Art. 433
 a scopo di vendita dell’assenzio o di sue imitazioni.
 2 Per assenzio s’intende ogni bevanda spiritosa che contiene tujona e composti aro-
 
-matici dell’assenzio in combinazione con altre sostanze aromatiche come anice, finocchio e simili, ha odore di anice o di finocchio e che, diluito con acqua, dà una
+matici dell’assenzio in combinazione con altre sostanze aromatiche come anice,
+finocchio e simili, ha odore di anice o di finocchio e che, diluito con acqua, dà una
 bevanda torbida.
 3 Per imitazioni di assenzio s’intendono tutte le bevande alcoliche aromatizzate con
 
@@ -11874,6 +12703,11 @@ di alcolici.
 a.
 
 l’aceto di vino: aceto di fermentazione ottenuto esclusivamente per fermentazione acetica del vino;
+175
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 b.
 
@@ -11898,11 +12732,6 @@ f.
 altre specie di aceto di fermentazione (p. es. aceto di malto, di birra, di miele
 ecc.), ottenute per fermentazione alcolica ed acetica di derrate alimentari
 contenenti carboidrati.
-163
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 3 Sono considerate mescolanze di aceti di fermentazione:
 
@@ -11949,7 +12778,8 @@ e per l’aceto vinoso all’1 per cento in volume;
 
 c.
 
-è permesso l’impiego di nutrienti necessari alla crescita dei batteri, come fosfati, solfati, oligoelementi e glucosio (al massimo 0,1% in massa);
+è permesso l’impiego di nutrienti necessari alla crescita dei batteri, come
+fosfati, solfati, oligoelementi e glucosio (al massimo 0,1% in massa);
 
 d.
 
@@ -11967,6 +12797,13 @@ f.
 2 Le diverse specie di aceto, le loro materie prime e gli ingredienti devono inoltre
 
 soddisfare le esigenze seguenti:
+
+176
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
 a.
 
 il vino ed il sidro destinati alla fabbricazione di aceto devono soddisfare le
@@ -11981,8 +12818,7 @@ massa;
 
 c.
 
-l’aceto di sidro deve contenere almeno 28 per cento in massa di estratto
-senza zucchero, riferito all’acidità totale (calcolata come acido acetico); il
+l’aceto di sidro deve contenere almeno 28 per cento in massa di estratto senza zucchero, riferito all’acidità totale (calcolata come acido acetico); il
 tenore di ceneri, calcolato nello stesso modo, dev’essere di almeno 3 per
 cento in massa;
 
@@ -11990,12 +12826,6 @@ d.
 
 l’aceto vinoso deve avere un’acidità totale, calcolata come acido acetico, da
 30 a 45 g/l ed un tenore alcolico da 3,0 a 6,0 per cento in volume;
-
-164
-
-Ordinanza sulle derrate alimentari
-
-817.02
 
 e.
 
@@ -12043,6 +12873,13 @@ anche essere designate come «aceto da tavola» o «aceto commestibile».
 3 Per l’aceto di limone si deve indicare nella denominazione specifica la specie di
 
 aceto di fermentazione utilizzata unitamente al succo di limone.
+
+177
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Art. 437
 
 Ulteriore caratterizzazione
@@ -12056,12 +12893,6 @@ grammi per litro;
 b.
 
 per l’aceto vinoso, il tenore alcolico in per cento in volume.
-
-165
-
-817.02
-
-Ordinanza sulle derrate alimentari
 
 Sezione 2: Acido acetico commestibile
 Art. 438
@@ -12084,41 +12915,24 @@ Abrogazione di diritto vigente
 Sono abrogate:
 a.
 
-l’ordinanza del 26 maggio 1936367 sul commercio delle derrate alimentari e
+l’ordinanza del 26 maggio 1936489 sul commercio delle derrate alimentari e
 degli oggetti d’uso e consumo;
 
 b.
 
-il decreto del Consiglio federale del 26 novembre 1940368 che autorizza il
+il decreto del Consiglio federale del 26 novembre 1940490 che autorizza il
 Dipartimento dell’interno a modificare l’ordinanza sul commercio delle derrate alimentari e degli oggetti d’uso e consumo;
 
 c.
 
-l’ordinanza del DFI del 28 giugno 1989369 sui limiti massimi di vendita della
+l’ordinanza del DFI del 28 giugno 1989491 sui limiti massimi di vendita della
 carne e delle preparazioni di carne (OLV);
 
 d.
 
-l’ordinanza del 9 aprile 1975370 sul trattamento dell’acqua potabile;
+l’ordinanza del 9 aprile 1975492 sul trattamento dell’acqua potabile;
 
-e.
-
-l’ordinanza d’esecuzione del 12 dicembre 1912371 per la legge federale sul
-divieto del vino artificiale e del sidro artificiale;
-
-f.
-
-l’ordinanza del 20 agosto 1965372 sul divieto dell’assenzio.
-
-367
-
-368
-369
-370
-371
-372
-
-166
+489
 
 [CS 4 473; RU 1948 499, 1951 132, 1952 905, 1954 1415, 1957 953 art. 120 cpv. 2 1009,
 1960 318, 1963 1198, 1964 941 1476, 1965 411 1316, 1966 525, 1967 1565, 1969 245,
@@ -12126,21 +12940,30 @@ l’ordinanza del 20 agosto 1965372 sul divieto dell’assenzio.
 1979 1760, 1980 216 1155 1514, 1981 1364 2004, 1982 1966 2304, 1983 254,
 1984 427 602 876, 1985 633, 1986 418 1924 n. II 1, 1987 530 art. 14 1727, 1988 800
 art. 89 n. 2 1345, 1989 2365 2498, 1990 1549 art. 37, 1991 370 all. n. 7 1981 II n. 2].
-[CS 4 616]
-[RU 1989 1444]
-[RU 1975 665, 1976 2738]
-[CS 4 694]
-[RU 1965 665, 1991 952]
+490 [CS 4 616]
+491 [RU 1989 1444]
+492 [RU 1975 665, 1976 2738]
+
+178
 
 Ordinanza sulle derrate alimentari
 
-Art. 440
-
 817.02
+
+e.
+
+l’ordinanza d’esecuzione del 12 dicembre 1912493 per la legge federale sul
+divieto del vino artificiale e del sidro artificiale;
+
+f.
+
+l’ordinanza del 20 agosto 1965494 sul divieto dell’assenzio.
+
+Art. 440
 
 Modificazione di diritto vigente
 
-1. L’ordinanza sulle uova del 15 agosto 1990373 è modificata come segue:
+1. L’ordinanza sulle uova del 15 agosto 1990495 è modificata come segue:
 Art. 15 cpv. 3 secondo periodo
 ...
 Art. 17 cpv. 1
@@ -12149,10 +12972,10 @@ Art. 20 cpv. 1 e 2
 ...
 2 Abrogato
 
-2. L’ordinanza del 9 giugno 1986374 sulle sostanze pericolose per l’ambiente (ordinanza sulle sostanze, OSos) è modificata come segue:
+2. L’ordinanza del 9 giugno 1986496 sulle sostanze pericolose per l’ambiente (ordinanza sulle sostanze, OSos) è modificata come segue:
 Art. 20 cpv. 1 lett. b
 ...
-3. L’ordinanza del 15 luglio 1970375 sulle dichiarazioni è modificata come segue:
+3. L’ordinanza del 15 luglio 1970497 sulle dichiarazioni è modificata come segue:
 Art. 11
 ...
 Art. 441
@@ -12161,81 +12984,86 @@ Disposizioni transitorie
 
 1 Le derrate alimentari possono essere fabbricate, imballate, caratterizzate ed impor-
 
-tate secondo il vecchio diritto fino al 31 dicembre 1997. Esse possono essere consegnate ai consumatori fino al 31 dicembre 1998.376
-2 In deroga al capoverso 1 vale quanto segue:
+tate secondo il vecchio diritto fino al 31 dicembre 1997. Esse possono essere consegnate ai consumatori fino al 31 dicembre 1998.498
 
-a.
+493
+494
+495
+496
+497
+498
 
-373
-374
-375
-376
-377
-
-il vino secondo l’articolo 366 nonché le bevande spiritose secondo l’articolo
-399 possono essere ancora fabbricati conformemente al vecchio diritto fino
-al 31 dicembre 1997.377 I prodotti fabbricati fino a questa data possono essere ancora consegnati ai consumatori secondo il vecchio diritto;
-
+[CS 4 694]
+[RU 1965 665, 1991 952]
 [RU 1990 1549, 1992 957, 1995 2093. RU 1996 838 art. 20]
 RS 814.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
 [RU 1970 936, 1972 1928 2750, 1978 2074, 1986 1924. RU 1998 1614 art. 32]
 Nuovo testo giusta il n. I dell’O del 21 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1145).
-Nuovo testo giusta il n. I dell’O del 21 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1145).
 
-167
+179
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+2 In deroga al capoverso 1 vale quanto segue:
+
+a.
+
+il vino secondo l’articolo 366 nonché le bevande spiritose secondo l’articolo
+399 possono essere ancora fabbricati conformemente al vecchio diritto fino
+al 31 dicembre 1997.499 I prodotti fabbricati fino a questa data possono
+essere ancora consegnati ai consumatori secondo il vecchio diritto;
+
 b.
 
 per le concentrazioni massime di sostanze estranee (art. 9 cpv. 2) e per le
-quantità massime di microorganismi (art. 10 cpv. 2), fissate per le derrate alimentari dal DFI, si applicano le disposizioni transitorie stabilite dal DFI;
+quantità massime di microorganismi (art. 10 cpv. 2), fissate per le derrate
+alimentari dal DFI, si applicano le disposizioni transitorie stabilite dal DFI;
 
 c.
 
-il termine transitorio non è applicabile agli articoli 15 capoverso 2 e 22 capoverso 1 lettera k. Per contro, fino al 31 dicembre 1997; invece che sugli imballaggi o sulle etichette, la menzione «prodotto OGM» giusta l’articolo 22
-capoverso 1 lettera k può essere apposta altrove (ad es. su cartelloni sistemati presso gli scaffali, su lavagne o su tavole). In ogni caso occorre assicurarsi che tale indicazione risulti ben visibile e facilmente leggibile.378
+il termine transitorio non è applicabile agli articoli 15 capoverso 2 e 22 capoverso 1 lettera k. Per contro, fino al 31 dicembre 1997; invece che sugli
+imballaggi o sulle etichette, la menzione «prodotto OGM» giusta l’articolo
+22 capoverso 1 lettera k può essere apposta altrove (ad es. su cartelloni
+sistemati presso gli scaffali, su lavagne o su tavole). In ogni caso occorre
+assicurarsi che tale indicazione risulti ben visibile e facilmente leggibile.500
 
-d.379 alla consegna della carne di animali di cui all’articolo 121 lettere a e b, nonché di prodotti a base di carne di questi animali, il termine transitorio concernente l’indicazione del Paese di produzione (art. 22 cpv. 1 lett. e) è il 30
-aprile 1996. Per le altre derrate alimentari il termine transitorio è fissato al
-31 dicembre 1999380.
-e.381 per l’articolo 17 si applica un termine transitorio fino al 30 giugno 1997.
-3 Le autorizzazioni rilasciate secondo il vecchio diritto devono essere rinnovate en-
+d.501 alla consegna della carne di animali di cui all’articolo 121 lettere a e b, nonché di prodotti a base di carne di questi animali, il termine transitorio concernente l’indicazione del Paese di produzione (art. 22 cpv. 1 lett. e) è il
+30 aprile 1996. Per le altre derrate alimentari il termine transitorio è fissato
+al 31 dicembre 1999502.
+e.503 per l’articolo 17 si applica un termine transitorio fino al 30 giugno 1997.
+3 Le autorizzazioni rilasciate secondo il vecchio diritto devono essere rinnovate
 
-tro il 30 giugno 1998. Le autorizzazioni non rinnovate entro tale data diventano caduche.
+entro il 30 giugno 1998. Le autorizzazioni non rinnovate entro tale data diventano
+caduche.
 Art. 442
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-Disposizioni finali della modificazione del 19 dicembre 1997382
+Disposizioni finali della modificazione del 19 dicembre 1997504
 1 Le derrate alimentari possono essere consegnate al consumatore conformemente al
 
-diritto anteriore (versione del 1° marzo 1995383) sino al 31 dicembre 1999.
+diritto anteriore (versione del 1° marzo 1995505) sino al 31 dicembre 1999.
 2 L’indicazione del Paese di produzione per le carni di animali di cui all’articolo 121
 
 lettere a e b, nonché per i prodotti a base di carne contenenti carni di tali animali è
-retta, sino a scadenza del termine transitorio ai sensi del capoverso 1, dal diritto anteriore (compresa la revisione del 3 aprile 1996384).
-3 Il vino ai sensi dell’articolo 366, nonché le bevande spiritose ai sensi dell’articolo
+retta, sino a scadenza del termine transitorio ai sensi del capoverso 1, dal diritto
+anteriore (compresa la revisione del 3 aprile 1996506).
+499
+500
+501
+502
+503
+504
+505
+506
 
-399 possono essere fabbricati conformemente al diritto anteriore sino al 31 dicembre
-1999. I prodotti fabbricati sino a tale data potranno essere consegnati al consumatore
-conformemente al diritto anteriore anche dopo.
-4 Nessun termine transitorio si applica all’articolo 122 capoversi 2 e 3.
+180
 
-378
-379
-380
-381
-382
-383
-384
-
-168
-
+Nuovo testo giusta il n. I dell’O del 21 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1145).
 Secondo e terzo periodo introdotti dal n. I dell’O del 15 gen. 1997 (RU 1997 292).
 Introdotta dal n. I dell’O del 3 apr. 1996 (RU 1996 1211).
 Per. introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 108).
@@ -12248,11 +13076,18 @@ Ordinanza sulle derrate alimentari
 
 817.02
 
-Disposizione finale della modificazione del 14 giugno 1999385
+3 Il vino ai sensi dell’articolo 366, nonché le bevande spiritose ai sensi dell’articolo
+
+399 possono essere fabbricati conformemente al diritto anteriore sino al 31 dicembre
+1999. I prodotti fabbricati sino a tale data potranno essere consegnati al consumatore
+conformemente al diritto anteriore anche dopo.
+4 Nessun termine transitorio si applica all’articolo 122 capoversi 2 e 3.
+
+Disposizione finale della modificazione del 14 giugno 1999507
 I prodotti di cui all’articolo 22b capoversi 1a 3 possono ancora essere consegnati ai
 consumatori conformemente al diritto vigente fino al 31 dicembre 1999.
 
-Disposizioni finali della modificazione del 27 marzo 2002386
+Disposizioni finali della modificazione del 27 marzo 2002508
 1 Le derrate alimentari possono essere fabbricate, importate e caratterizzate secondo
 
 il diritto anteriore fino al 30 aprile 2004. Esse possono essere consegnate ai consumatori fino a esaurimento delle scorte. Sono fatti salvi i capoversi 3-7.
@@ -12270,22 +13105,35 @@ stata presentata richiesta di rinnovo entro questo termine.
 
 4 Le bevande spiritose e i vini aromatizzati, le bevande aromatizzate a base di vino e
 i cocktail a base di alcool aromatizzati protetti in virtù dell’allegato 8 dell’accordo
-del 21 giugno 1999387 tra la Comunità europea e la Confederazione Svizzera sul
+del 21 giugno 1999509 tra la Comunità europea e la Confederazione Svizzera sul
 commercio di prodotti agricoli e che sono fabbricati, caratterizzati e presentati in
-vendita fino al 30 giugno 2002, possono essere consegnati secondo il diritto anteriore fino al 30 giugno 2003 dai commercianti all’ingrosso (art. 39 cpv. 3 della L del 21
-giu. 1932388 sull’alcool) e fino a esaurimento delle scorte dai commercianti al minuto (art. 39 cpv. 4 della L del 21 giu. 1932 sull’alcool).
+vendita fino al 30 giugno 2002, possono essere consegnati secondo il diritto anteriore fino al 30 giugno 2003 dai commercianti all’ingrosso (art. 39 cpv. 3 della L del
+21 giu. 1932510 sull’alcool) e fino a esaurimento delle scorte dai commercianti al
+minuto (art. 39 cpv. 4 della L del 21 giu. 1932 sull’alcool).
 5 Il vino rosso svizzero e il vino rosato svizzero delle categorie 1 e 2 possono essere
 
 tagliati con vino estero secondo il diritto anteriore fino all’annata 2005 compresa.
 Essi possono essere consegnati ai consumatori fino a esaurimento delle scorte.
 6 Il vino bianco svizzero delle categorie 1 e 2 può essere tagliato con vino estero
 secondo il diritto anteriore fino all’annata 2001 compresa. Esso può essere consegnato ai consumatori fino a esaurimento delle scorte.
-7 Non vi è alcun termine transitorio per:
 
-385
-386
-387
-388
+507
+508
+509
+510
+
+RU 1999 1848
+RU 2002 573
+FF 1999 5582
+RS 680
+
+181
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+7 Non vi è alcun termine transitorio per:
 
 a.
 
@@ -12299,146 +13147,148 @@ c.
 
 l’articolo 124 capoverso 6.
 
-RU 1999 1848
-RU 2002 573
-FF 1999 5582
-RS 680
-
-169
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
-Disposizioni finali della modifica del 19 novembre 2003389
+Disposizioni finali della modifica del 19 novembre 2003511
 Gli organismi modificati con tecnologia genetica e i prodotti da essi derivati contrassegnati con le menzioni «ottenuto da X geneticamente modificato», «ottenuto da Y
 geneticamente modificato» o «geneticamente modificato» conformemente all’articolo 22b possono essere messi in commercio fino al 31 dicembre 2004.
 
-389
+Disposizioni finali della modifica del 15 dicembre 2003512
+1 Le bevande contenenti vino di cui agli articoli 376–377 possono essere consegnate
 
-170
+ai consumatori secondo il diritto vigente soltanto fino al 31 maggio 2005.
+2 Agli articoli 28 capoverso 1bis513, 29 capoverso 2, 30, 30a, 427 capoverso 2bis e
+
+428 capoverso 6 si applica un periodo transitorio fino al 31 maggio 2005.
+
+Disposizione finale della modifica del 7 giugno 2004514
+Le derrate alimentari possono essere consegnate ai consumatori secondo il diritto
+anteriore ancora fino al 31 dicembre 2005.
+
+511
+512
+513
+514
+
+182
 
 RU 2003 4793 n. I 4
+RU 2004 457
+RU 2002 577
+RU 2004 3035
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Allegato 1390
+Allegato 1515
 
-Lista delle ordinanze del Dipartimento emanate in virtù
+Elenco delle ordinanze del Dipartimento emanate in virtù
 delle disposizioni di delega della presente ordinanza
+
+515
+516
+517
+518
+519
+520
+521
+522
+523
+524
+525
+
 a.
 
 ad articoli 6 e 36 capoverso 3:
-ordinanza del 26 giugno 1995391 sul valore nutritivo;
+ordinanza del DFI del 26 giugno 1995516 sul valore nutritivo;
 
 b.
 
 ad articoli 7, 9 capoverso 2 e 16 capoverso 3:
-ordinanza del 26 giugno 1995392 sulle sostanze estranee e sui componenti
-presenti negli alimenti;
+ordinanza del DFI del 26 giugno 1995517 sulle sostanze estranee e sui componenti;
 
 c.
 
-ad articoli 8 capoverso 2 e 178393 capoverso 3:
-ordinanza del 26 giugno 1995394 sugli additivi ammessi nelle derrate alimentari;
+ad articolo 8 capoverso 2:
+ordinanza del DFI del 27 marzo 2002518 sugli additivi;
 
 d.
 
 ad articoli 10 capoverso 2 e 17 capoverso 4:
-ordinanza del 26 giugno 1995395 sui requisiti igienico-microbiologici delle
-derrate alimentari, degli oggetti d’uso, dei locali, degli impianti e del personale;
+ordinanza del DFI del 26 giugno 1995519 sui requisiti igienici;
 
 e.
 
-ad articolo 15 capoverso 3396:
-ordinanza del 19 novembre 1996397 concernente la procedura di autorizzazione per le derrate alimentali OMG, gli additivi OMG e le sostanze ausiliarie di lavorazione OMG;
+ad articolo 15 capoverso 4:
+ordinanza del 19 novembre 1996520 concernente la procedura di autorizzazione per le derrate alimentari OMG, gli additivi OMG e le sostanze ausiliarie di lavorazione OMG;
 
 f.
 
-ad articolo 39 capoverso 2:
-ordinanza dell’11 agosto 1976398 sul latte speciale;
+ad articolo 22a capoverso 5:
+ordinanza del 6 marzo 2000521 sulla dichiarazione delle materie prime;
 
 g.
 
 ad articolo 56 capoverso 2 lettera e:
-ordinanza del DFI del 10 dicembre 1981399 concernente la designazione dei
+ordinanza del DFI del 10 dicembre 1981522 concernente la designazione dei
 formaggi svizzeri;
 
 h.
 
 ad articolo 201 lettere a–e:
-ordinanza del 26 giugno 1995400 sui funghi commestibili;
-
-390
-391
-392
-393
-394
-395
-396
-397
-398
-399
-400
-
-Aggiornato secondo il n. II cpv. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-RS 817.021.55
-RS 817.021.23
-Questo articolo è abrogato.
-RS 817.021.22
-RS 817.051
-Ora cpv. 4.
-RS 817.021.35
-RS 817.121.1
-RS 817.141
-RS 817.022.291
-
-171
-
-817.02
+ordinanza del DFI del 26 giugno 1995523 sui funghi;
 
 i.
 
-Ordinanza sulle derrate alimentari
-
 ad articolo 201 lettera f:
-ordinanza del DFI del 26 giugno 1995401 sui requisiti dei controllori ufficiali
-di funghi (Ordinanza sui controllori di funghi, OCfung);
+ordinanza del DFI del 26 giugno 1995524 sui micologi;
+
+j.
+
+ad articolo 280 capoverso 2:
+ordinanza del 12 febbraio 1986525 sul riconoscimento delle acque minerali
+naturali;
+
+Nuovo testo giusta il n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+RS 817.021.55
+RS 817.021.23
+RS 817.021.22
+RS 817.051
+RS 817.021.35
+RS 817.021.51
+RS 817.141
+RS 817.022.291
+RS 817.49
+RS 817.364
+
+183
+
+817.02
 
 k.
 
-ad articolo 280 capoverso 2:
-ordinanza del 12 febbraio 1986402 sul riconoscimento delle acque minerali
-naturali;
+526
 
-l.
+184
+
+Ordinanza sulle derrate alimentari
 
 ad articolo 368 capoverso 4:
-ordinanza del DFI del 27 marzo 2002403 sui procedimenti e i trattamenti enologici permessi.
+ordinanza del DFI del 27 marzo 2002526 concernente le procedure e i trattamenti enologici ammessi.
 
-401
-402
-403
-
-172
-
-RS 817.49
-RS 817.364
 RS 817.022.361
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Allegato 2404
-(art. 182 cpv. 3 lett. a)
+Allegato 2527
+(art. 182 cpv. 3 lett. a e abis)
 
 Composizione essenziale di alimenti per lattanti
 dopo ricostituzione secondo le istruzioni del produttore
 Osservazione: i valori indicati si riferiscono al prodotto pronto al consumo.
+
 1
 
 Energia
@@ -12472,8 +13322,7 @@ al massimo
 
 A parità di valore energetico l’alimento deve contenere tutti gli aminoacidi
 essenziali e semiessenziali in quantità almeno pari a quella della proteina di
-riferimento (latte materno, secondo il n. 26); in questo calcolo è tuttavia
-possibile sommare assieme i tenori di metionina e cistina.
+riferimento (latte materno, secondo il n. 26); in questo calcolo è tuttavia possibile sommare assieme i tenori di metionina e cistina.
 22
 
 Alimenti a base di idrolizzati parziali di proteine
@@ -12483,25 +13332,25 @@ almeno
 
 al massimo
 0,7 g/100 kJ
-(3 g/100 ml)
+(3 g/100 kcal)
 
 A parità di valore energetico l’alimento deve contenere tutti gli aminoacidi
 essenziali e semiessenziali in quantità almeno pari a quella della proteina di
-riferimento (latte materno, secondo il n. 26); in questo calcolo è tuttavia
-possibile sommare assieme i tenori di metionina e cistina.
-Il coefficiente di efficienza proteico (protein efficiency ratio, PER) e lo
-sfruttamento proteico netto (net protein utilisation NPU) devono esser almeno uguali a quelli della caseina.
+riferimento (latte materno, secondo il n. 26); in questo calcolo è tuttavia possibile sommare assieme i tenori di metionina e cistina.
 
-404
+527
 
-Nuovo testo giusta il n. II dell’O del 19 dic. 1997 (RU 1998 108).
+Nuovo testo giusta il n. II dell’O del 19 dic. 1997 (RU 1998 108). Aggiornato dal n. II
+cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
 
-173
+185
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+Il coefficiente di efficienza proteico (protein efficiency ratio, PER) e lo
+sfruttamento proteico netto (net protein utilisation NPU) devono esser almeno uguali a quelli della caseina.
 Il tenore di taurina e di L-carnitina non devono essere inferiori rispettivamente a 10 mol/100 kJ (42 mol/100 kcal) e 1,8 mol/100 kJ (7.5 mol/100
 kcal).
 23
@@ -12533,7 +13382,7 @@ necessaria a tale fine.
 25
 
 I tenori in acidi amminici delle proteine del latte materno sono i seguenti (in
-g/100g di proteine)1:
+g/100g di proteine)528:
 Arginina
 Cistina
 Istidina
@@ -12546,6 +13395,10 @@ Treonina
 Triptofano
 Tirosina
 Valina
+
+528
+
+186
 
 3,8
 1,3
@@ -12560,10 +13413,8 @@ Valina
 3,2
 4,5
 
-1 Tenore in acidi amminici delle derrate alimentari e dati biologici sulle proteine.
+Tenore in acidi amminici delle derrate alimentari e dati biologici sulle proteine.
 Studi della FAO sulla nutrizione, n. 24, Roma 1970, art. 375 e 383.
-
-174
 
 817.02
 
@@ -12588,7 +13439,19 @@ Valina
 
 3
 
-32
+mg/100 kJ
+
+mg/100 kcal
+
+16
+6
+11
+17
+
+69
+24
+45
+72
 
 mg/100 kJ
 
@@ -12612,21 +13475,35 @@ mg/100 kcal
 59
 80
 
+Lipidi
+almeno
+1,05 g/100 kJ
+(4,4 g/100 kcal)
+
+31
+
 al massimo
 1,5 g/100 kJ
 (6,5 g/100 kcal)
 
-olio di sesamo;
+L’impiego delle seguenti sostanze è vietato:
+– olio di sesamo;
+– olio di semi di cotone.
 
-–
-
-olio di semi di cotone.
+32
 
 Acido laurinico
-al massimo
-15 per cento in massa del tenore di grasso totale.
+almeno
+–
+
+33
 
 Acido miristinico
+almeno
+–
+
+34
+
 al massimo
 15 per cento in massa del tenore di grasso totale.
 
@@ -12637,38 +13514,8 @@ almeno
 
 35
 
-69
-24
-45
-72
-
-–
-
-almeno
-–
-34
-
-16
-6
-11
-17
-
-L’impiego delle seguenti sostanze è vietato:
-
-almeno
-–
-33
-
-mg/100 kcal
-
-Lipidi
-almeno
-1,05 g/100 kJ
-(4,4 g/100 kcal)
-
-31
-
-mg/100 kJ
+al massimo
+15 per cento in massa del tenore di grasso totale.
 
 al massimo
 285 mg/100 kJ
@@ -12679,15 +13526,16 @@ Il tenore di acido alfalinoleico non deve essere inferiore a 12 mg/100 kJ
 Il rapporto acido linoleico/acido alfalinoleico non deve essere inferiore a
 5 né superiore a 15.
 
-36
-
-Il tenore di transacidi grassi non deve essere superiore al 4 per cento del
-tenore di grassi totale.
-175
+187
 
 817.02
 
 Ordinanza sulle derrate alimentari
+
+36
+
+Il tenore di transacidi grassi non deve essere superiore al 4 per cento del
+tenore di grassi totale.
 
 37
 
@@ -12697,20 +13545,13 @@ totale.
 38
 
 È permessa l’aggiunta di acidi grassi polinsaturi a lunga catena (atomi di
-carbonio 20 e 22). In questi casi, la loro parte rispetto al tenore di grassi
-totale può essere:
-–
-
-per acidi grassi-n-3 polinsaturi a lunga catena, al massimo
-l’1 per cento, e
-
-–
-
-per acidi grassi-n-6 polinsaturi a lunga catena, al massimo il 2 per
-cento (1% per gli acidi arachidonici).
-
+carbonio 20 e 22). In questi casi, la loro parte rispetto al tenore di grassi totale può essere:
+– per acidi grassi-n-3 polinsaturi a lunga catena, al massimo l’1 per cento, e
+– per acidi grassi-n-6 polinsaturi a lunga catena, al massimo il 2 per cento
+(1% per gli acidi arachidonici).
 Il tenore di acido eicosapentaenico (20:5 n-3) non può essere superiore a
 quello dell’acido docosaexaenico (22:6 n-3).
+
 4
 
 Carboidrati (Glucidi)
@@ -12720,40 +13561,20 @@ almeno
 
 41
 
-42
-
 al massimo
 3,4 g/100 kJ
 (14 g/100 kcal)
 
 Possono essere usati solo i seguenti carboidrati:
-–
+– lattosio;
+– maltosio;
+– saccarosio;
+– maltodestrine;
+– sciroppo di glucosio o sciroppo di glucosio disidratato;
+– amido precotto (per natura senza glutine);
+– amido gelatinizzato (per natura senza glutine).
 
-lattosio;
-
-–
-
-maltosio;
-
-–
-
-saccarosio;
-
-–
-
-maltodestrine;
-
-–
-
-sciroppo di glucosio o sciroppo di glucosio disidratato;
-
-–
-
-amido precotto (per natura senza glutine);
-
-–
-
-amido gelatinizzato (per natura senza glutine).
+42
 
 Lattosio
 almeno
@@ -12765,8 +13586,7 @@ al massimo
 –
 
 Questa disposizione non si applica agli alimenti per lattanti nei quali le
-proteine di soia costituiscono oltre il 50 per cento in massa del tenore di
-proteine totale.
+proteine di soia costituiscono oltre il 50 per cento in massa del tenore di proteine totale.
 43
 
 Saccarosio
@@ -12779,10 +13599,11 @@ Amido precotto e/o amido gelatinizzato
 almeno
 –
 
-176
+188
 
 al massimo
-20 per cento in massa del tenore di carboidrati totale.
+20 per cento in massa del tenore di carboidrati
+totale.
 al massimo
 2 g/100 ml e 30 per cento in massa del tenore di
 carboidrati totale.
@@ -12806,6 +13627,11 @@ Cloro (mg)
 Calcio (mg)
 Fosforo (mg)
 Magnesio (mg)
+Ferro (mg)529
+Zinco (mg)
+Rame (g)
+Iodio (g)
+Selenio (g)530
 
 ogni 100 kcal
 
@@ -12823,71 +13649,50 @@ al massimo
 12
 6
 1,2
-
-14
-35
-29
-–
-22
-3,6
-
-20
-60
-50
-50
-25
-5
-
-60
-145
-125
-–
-90
-15
-
-ogni 100 kJ
-
-Ferro (mg)1
-Zinco (mg)
-Rame (g)
-Iodio (g)
-Selenio (g)2
-
-ogni 100 kcal
-
-almeno
-
-al massimo
-
-almeno
-
-al massimo
-
 0,12
 0,12
 4,8
 1,2
 –
 
+14
+35
+29
+
+20
+60
+50
+50
+25
+
+60
+145
+125
+
+–
+22
+3,6
 0,36
 0,36
 19
 –
 0,7
 
+5
 0,5
 0,5
 20
 5
+–
 
+–
+90
+15
 1,5
 1,5
 80
 –
 3
-
-1 I valori limite valgono per alimenti arricchiti con ferro.
-2 I valori limite valgono per alimenti con aggiunta di selenio.
 
 Il rapporto calcio/fosforo dev’essere compreso tra 1,2 e 2,0.
 52
@@ -12899,7 +13704,9 @@ ogni 100 kJ
 
 Ferro (mg)
 Zinco (mg)
-6
+
+529
+530
 
 ogni 100 kcal
 
@@ -12923,122 +13730,115 @@ al massimo
 2
 2,4
 
-Vitamine
-ogni 100 kJ
+I valori limite valgono per alimenti arricchiti con ferro.
+I valori limite valgono per alimenti con aggiunta di selenio.
 
-Vitamina A (-ER)1
-Vitamina D (g)2
-Tiamina (g) 12
-Riboflavina (g)
-
-ogni 100 kcal
-
-almeno
-
-al massimo almeno
-
-al massimo
-
-14
-0,25
-10
-14
-
-43
-0,65
-–
-–
-
-180
-2,5
-–
-–
-
-60
-1
-40
-60
-
-177
+189
 
 817.02
 
+6
+
 Ordinanza sulle derrate alimentari
 
+Vitamine
 ogni 100 kJ
+almeno
 
-Niacina (mg-NE)3
-Acido pantotenico
-(g)
+Vitamina A (-ER)531
+Vitamina D (g)532
+
+Tiamina (g) 12
+Riboflavina (g)
+Niacina (mg-NE)533
+Acido pantotenico (g)
 Vitamina B 6 (g)
 Biotina (g)
 Acido folico (g)
 Vitamina B 12 (g)
 Vitamina C (mg)
 Vitamina K (g)
-Vitamina E
-(mg--ET)4
+Vitamina E (mg--ET)534
 
-ogni 100 kcal
+7
 
-almeno
+al massimo
 
-al massimo almeno
-
+14
+43
+0,25
+0,65
+10
+–
+14
+–
 0,2
-
-0,8
-
+–
 70
+–
 9
+–
 0,4
+–
 1
+–
 0,025
+–
 1,9
+–
 1
-
 –
+0,5/g
 –
-–
-–
-–
-–
-–
-
-0,5/g di acidi –
-polinsaturi,
-espressi come
-acido linoleico,
-ma in nessun
-caso meno di
-0,1 mg/100 kJ
-disponibili
-
-300
-35
-1,5
-4
-0,1
-8
-4
 0,5/g di acidi
 polinsaturi,
 espressi come
-acido linoleico
-ma in nessun
-caso meno di
-0,5 mg/100 kcal
+acido linoleico, ma in
+nessun caso
+meno di
+0,1 mg/
+100 kJ
 disponibili
 
-1 ER=equivalente retinolo, tutti trans.
-2 Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 g=400 U.I. di
+almeno
 
-vitamina D.
+al massimo
 
-3 EN=equivalente niacina=mg acido nicotinico+mg triptofano/60.
-4 -ET=equivalente --tocoferolo.
-
-7
+60
+180
+1
+2,5
+40
+–
+60
+–
+0,8
+–
+300
+–
+35
+–
+1,5
+–
+4
+–
+0,1
+–
+8
+–
+4
+–
+0,5/g
+–
+0,5/g di acidi
+polinsaturi,
+espressi come
+acido linoleico ma in
+nessun caso
+meno di
+0,5 mg/
+100 kcal
+disponibili
 
 È permesso utilizzare i seguenti nucleotidi
 
@@ -13048,9 +13848,17 @@ adenosina-5monofosfato
 guanosina-5monofosfato
 inosina-5monofosfato
 
-al massimo1
+531
+532
+533
+534
+535
 
-al massimo1
+ogni 100 kcal
+
+al massimo535
+
+al massimo536
 
 mg/100 kJ
 
@@ -13068,33 +13876,26 @@ mg/100 kcla
 0,50
 1,00
 
-1 La concentrazione globale di nucleotidi non deve superare
+ER=equivalente retinolo, tutti trans.
+Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 g=400 U.I. di vitamina D.
+EN=equivalente niacina=mg acido nicotinico+mg triptofano/60.
+ET=equivalente tocoferolo.
+La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 Kj
+(5 mg/100 kcal).
+536 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
+(5 mg/100 kcal).
 
-1,2 mg/100 kJ (5 mg/100 kcal).
-
-178
-
-al massimo
-
-–
-–
-–
-–
-–
-–
-–
+190
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Allegato 3405
+Allegato 3537
 (art. 182 cpv. 3 lett. c, e cpv. 4 lett. b)
 
 Sostanze nutritive
-1
-
-Vitamine
+1 Vitamine
 Vitamine
 
 Preparato vitaminico
@@ -13116,24 +13917,6 @@ Acido nicotinico
 Piridossina cloridrato
 Piridossina-5-fosfato
 Acido folico
-
-Vitamina D
-Vitamina B 1
-Vitamina B 2
-Niacina
-Vitamina B 6
-Folati
-Acido pantotenico
-Vitamina B 12
-Biotina
-Vitamina C
-
-Vitamina E
-
-Vitamina K
-
-405
-
 D-Pantotenato di calcio
 D-Pantotenato di sodio
 Dexpantenolo (Pantotenolo)
@@ -13151,17 +13934,32 @@ D-alfa-Tocoferilacetato
 DL-alfa-Tocoferilacetato
 Fillochinone (Fitomenadione)
 
+Vitamina D
+Vitamina B 1
+Vitamina B 2
+Niacina
+Vitamina B 6
+Folati
+Acido pantotenico
+Vitamina B 12
+Biotina
+Vitamina C
+
+Vitamina E
+
+Vitamina K
+
+537
+
 Nuovo testo giusta il n. II dell’O del 19 dic. 1997 (RU 1998 108).
 
-179
+191
 
 817.02
 
-2
-
 Ordinanza sulle derrate alimentari
 
-Sostanze minerali
+2 Sostanze minerali
 Sostanze minerali
 
 Sali permessi
@@ -13210,7 +14008,6 @@ Cloruro di manganese
 Citrato di manganese
 Solfato di manganese
 Gluconato di manganese
-Bicarbonato di sodio
 
 Magnesio (Mg)
 
@@ -13223,24 +14020,18 @@ Zinco (Zn)
 
 Manganese (Mn)
 
-Sodio (Na)
-180
-
-817.02
+192
 
 Ordinanza sulle derrate alimentari
 
-Cloruro di sodio
 Sostanze minerali
-
-Potassio (K)
-
-Selenio (Se)
-
-3
 
 Sali permessi
 
+Sodio (Na)
+
+Bicarbonato di sodio
+Cloruro di sodio
 Citrato di sodio
 Gluconato di sodio
 Carbonato di sodio
@@ -13258,7 +14049,13 @@ Idrossido di potassio
 Seleniato di sodio
 Seleniuro di sodio
 
-Aminoacidi ed altri composti azotati
+Potassio (K)
+
+Selenio (Se)
+
+817.02
+
+3 Aminoacidi ed altri composti azotati
 L-Arginina ed il suo cloridrato
 L-Cistina ed il suo cloridrato
 L-Istidina ed il suo cloridrato
@@ -13275,38 +14072,38 @@ L-Valina
 L-Carnitina ed il suo cloridrato
 Taurina
 Citidina-5-monofosfato e i suoi sali di sodio
+
+193
+
+817.02
+
 Uridina-5-monofosfato e i suoi sali di sodio
 Adenosina-5-monofosfato e i suoi sali di sodio
 Guanosina-5-monofosfato e i suoi sali di sodio
 Inosina-5-monofosfato e i suoi sali di sodio
 
-4
-
-Altre
+4 Altre
 Colina
 Cloruro di colina
 Citrato di colina
-181
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 Tartrato di colina
 Inositol
 
-182
+194
+
+Ordinanza sulle derrate alimentari
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Allegato 4406
-(art. 182 cpv. 4 lett. a)
+Allegato 4538
+(art. 182 cpv. 4 lett. a e abis)
 
 Composizione essenziale di alimenti di proseguimento
 dopo ricostituzione secondo le istruzioni del produttore
 Osservazione: i valori indicati si riferiscono al prodotto pronto al consumo.
+
 1
 
 Energia
@@ -13321,8 +14118,8 @@ al massimo
 (80 kcal/100 ml)
 
 Proteine
-Tenore di proteine = tenore di azoto×6,38 per le proteine di latte.
-Tenore di proteine = tenore di azoto×6,25 per le proteine di soia.
+Tenore di proteine = tenore di azoto × 6,38 per le proteine del latte.
+Tenore di proteine = tenore di azoto × 6,25 per le proteine di soia
 almeno
 0,5 g/100 kJ
 (2,25 g/100 kcal)
@@ -13333,7 +14130,7 @@ al massimo
 
 L’indice chimico delle proteine presenti non è inferiore all’80 per cento in
 massa di quello della proteina di riferimento (caseina o latte materno) i cui
-tenori in acidi amminici sono i seguenti (g/100g di proteina)1:
+tenori in acidi amminici sono i seguenti (g/100g di proteina)539:
 
 Arginina
 Cistina
@@ -13378,29 +14175,28 @@ Latte materno
 3,2
 4,5
 
-1 Tenore in acidi amminici delle derrate alimentari e dati biologici
+538
 
-sulle proteine. Studi della FAO sulla nutrizione, n. 14, Roma 1970,
-art. 375 e 383.
+Nuovo testo giusta il n. I cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
+539 Tenore in acidi amminici delle derrate alimentari e dati biologici sulle proteine. Studi
+della FAO sulla nutrizione, n. 14, Roma 1970, art. 375 e 383.
 
-406
-
-Nuovo testo giusta il n. II dell’O del 19 dic. 1997 (RU 1998 108).
-
-183
+195
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-L’«indice chimico» è il più basso rapporto tra la quantità di ciascun aminoacido essenziale della proteina presente e la quantità di ciascun aminoacido
+L’«indice chimico» è il rapporto più basso tra la quantità di ciascun aminoacido essenziale della proteina presente e la quantità di ciascun aminoacido
 corrispondente della proteina di riferimento.
-Per gli alimenti di proseguimento a base di proteine di soia, sole o unitamente a proteine di latte, possono essere impiegate solo proteine di soia.
+Per gli alimenti di proseguimento a base di proteine di soia, sole o unitamente a proteine del latte, possono essere impiegate solo proteine di soia.
 Per migliorare il valore nutritivo delle proteine impiegate, agli alimenti di
 proseguimento possono essere aggiunti aminoacidi, nella proporzione necessaria a tal fine.
 A parità di valore energetico, l’alimento pronto deve contenere una quantità
 disponibile di metionina pari a quella del latte materno (secondo Allegato 2,
 cifra 26).
+
 3
 
 Lipidi
@@ -13410,25 +14206,21 @@ almeno
 
 31
 
-32
+al massimo
+1,5 g/100 kJ
+(6,5 g/100 kcal)
 
 L’impiego delle seguenti sostanze è vietato:
-–
+– olio di sesamo
+– olio di semi di cotone
 
-olio di sesamo
-
-–
-
-olio di semi di cotone
+32
 
 Acido laurico
 almeno
 –
 
 33
-
-al massimo
-15 per cento in massa del tenore di grasso totale.
 
 Acido miristico
 almeno
@@ -13437,13 +14229,11 @@ almeno
 34
 
 al massimo
-1,5 g/100 kJ
-(6,5 g/100 kcal)
-
+15 per cento in massa del tenore di grasso totale
 al massimo
-15 per cento in massa del tenore di grasso totale.
+15 per cento in massa del tenore di grasso totale
 
-Acido linoleico (sotto forma di gliceridi=linoleati)
+Acido linoleico (sotto forma di gliceridi = linoleati)
 almeno
 70 mg/100 kJ
 (300 mg/100 kcal):
@@ -13451,8 +14241,7 @@ almeno
 al massimo
 –
 
-questo valore minimo vale solo per latte di proseguimento con aggiunta di
-olio vegetale.
+questo valore minimo si applica soltanto al latte di proseguimento con aggiunta di olio vegetale.
 35
 
 Il tenore di transacidi grassi non deve essere superiore al 4 per cento del
@@ -13463,22 +14252,22 @@ tenore di grassi totale.
 Il tenore di acido erucico non deve superare l’1 per cento del tenore di grassi
 totale.
 
-4
-
-Carboidrati (Glucidi)
-almeno
-1,7 g/100 kJ
-(7 g/100 kcal)
-
-184
-
-al massimo
-3,4 g/100 kJ
-(14 g/100 kcal)
+196
 
 817.02
 
 Ordinanza sulle derrate alimentari
+
+4
+
+Carboidrati (glucidi)
+almeno
+1,7 g/100 kJ
+(7 g/100 kcal)
+
+al massimo
+3,4 g/100 kJ
+(14 g/100 kcal)
 
 41
 
@@ -13494,8 +14283,9 @@ almeno
 al massimo
 –
 
-La disposizione non vale per alimenti di proseguimento nei quali la parte di
-proteine di soia ammonta ad oltre 50 per cento in massa del tenore di proteine totale.
+La disposizione non si applica agli alimenti di proseguimento nei quali la
+parte di proteine di soia rappresenta più del 50 per cento in massa del tenore
+totale di proteine.
 43
 
 Saccarosio, fruttosio, miele
@@ -13504,20 +14294,20 @@ almeno
 
 5
 
-Sostanze minerali
+Sali minerali
 
 51
 
 Ferro, iodio
 
 al massimo
-singolarmente o in totale: 20 per cento in massa del
-tenore di carboidrati totale.
+singolarmente o in totale: 20 per cento in massa
+del tenore totale di carboidrati.
 
 ogni 100 kJ
 
 Ferro (mg)
-Iodio (g)
+Iodio (µg)
 
 ogni 100 kcal
 
@@ -13567,59 +14357,96 @@ al massimo
 al massimo
 –
 
-Altre sostanze minerali
-Il loro contenuto corrisponde almeno ai valori normalmente riscontrati nel
-latte, eventualmente nello stesso rapporto ridotto come il tenore di proteine
-degli alimenti di proseguimento al confronto col tenore del latte.
+Altri sali minerali
+Il loro tenore corrisponde almeno ai valori normalmente riscontrati nel latte,
+ridotto, eventualmente, nella stessa proporzione del tenore di proteine degli
+alimenti di proseguimento rispetto al tenore del latte. Fungono da riferimento i seguenti tenori di sali minerali:
+
+197
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+ogni 100 g di componenti ogni grammo di proteina
+solidi privi di grasso
+
+Sodio (mg)
+Potassio (mg)
+Cloruro (mg)
+Calcio (mg)
+Fosforo (mg)
+Magnesio (mg)
+Rame (µg)
+
+550
+1680
+1050
+1350
+1070
+135
+225
+
+15
+43
+28
+35
+28
+3,5
+6
 
 54
 
 Il rapporto calcio/fosforo ammonta a 2,0 al massimo.
 
-185
-
-817.02
-
 6
-
-Ordinanza sulle derrate alimentari
 
 Vitamine
 ogni 100 kJ
+almeno
 
-Vitamina A
-(g-ER)1
-Vitamina D (g)2
+Vitamina A (µg-ER)540
+Vitamina D (µg)541
 Vitamina C (mg)
-Vitamina E
-(mg--ET)3
+Vitamina E (mg-α-ET)542
+
+540
+541
+542
+
+198
 
 ogni 100 kcal
-
-almeno
-
-al massimo
-
-almeno
-
 al massimo
 
 14
-0,25
-1,9
-
 43
+0,25
 0,75
+1,9
 –
+0,5/g
+–
+di acidi grassi
+polinsaturi,
+espressi come
+acido linoleico, ma in
+nessun caso
+meno di
+0,1 mg/
+100 kJ
+disponibili
+
+almeno
+
+al massimo
 
 60
-1
-8
-
 180
+1
 3
+8
 –
-
 0,5/g
 –
 di acidi grassi
@@ -13627,44 +14454,36 @@ polinsaturi,
 espressi come
 acido linoleico, ma in
 nessun caso
-meno di 0,1
-mg/100 kJ
+meno di
+0,5 mg/
+100 kcal
 disponibili
 
-0,5/g
-–
-di acidi grassi
-polinsaturi,
-espressi come
-acido linoleico, ma in
-nessun caso
-meno di 0,5
-mg/100 kcal
-disponibili
+ER = equivalente retinolo, tutti trans.
+Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
+α-ET = δ-α-equivalente tocoferolo.
 
-1 ER=equivalente retinolo, tutti trans.
-2 Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 U.I
+817.02
 
-di vitamina D.
-3 -ET = equivalente --tocoferolo.
+Ordinanza sulle derrate alimentari
 
 7
 
-È permesso utilizzare i seguenti nucleotidi
+È permesso utilizzare i seguenti nucleotidi:
 
-citidina-5monofosfato
-uridina-5monofosfato
-adenosina-5monofosfato
-guanosina-5monofosfato
-inosina-5monofosfato
+citidina-5’ monofosfato
+uridina-5’ monofosfato
+adenosina-5’ monofosfato
+guanosina-5’ monofosfato
+inosina-5’ monofosfato
 
-al massimo1
+al massimo543
 
-al massimo1
+al massimo544
 
-mg/100 kJ
+(mg/100 kJ)
 
-mg/100 kcla
+(mg/100 kcal)
 
 0,60
 0,42
@@ -13678,17 +14497,20 @@ mg/100 kcla
 0,50
 1,00
 
-1 La concentrazione globale di nucleotidi non deve superare
+543
 
-1,2 mg/100 kJ (5 mg/100 kcal).
+La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
+(5 mg/100 kcal).
+544 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
+(5 mg/100 kcal).
 
-186
+199
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Allegato 5407
+Allegato 5545
 (art. 182 cpv. 7)
 
 Criteri per la composizione di alimenti per lattanti
@@ -13697,100 +14519,121 @@ Indicazione relativa a
 
 Condizioni che giustificano l’indicazione
 
-1. Proteina "adattata"
+1.
 
-Il tenore di proteina è inferiore a 0,6 g/100 kJ (2,5
-g/100 kcal) e il rapporto proteine di siero del
-latte/caseina non è inferiore ad 1,0.
+Proteina «adattata»
 
-2. Basso tenore di sodio
+Il tenore di proteina è inferiore a 0,6 g/100 kJ
+(2,5 g/100 kcal) e il rapporto proteine di siero
+del latte/caseina non è inferiore ad 1,0.
 
-Il tenore di sodio è inferiore a 9 mg/100 kJ (39
-mg/100 kcal).
+2.
 
-3. Senza saccarosio
+Basso tenore di sodio
+
+Il tenore di sodio è inferiore a 9 mg/100 kJ
+(39 mg/100 kcal).
+
+3.
+
+Senza saccarosio
 
 Assenza di saccarosio.
 
-4. Unicamente lattosio
+4.
+
+Unicamente lattosio
 
 Il lattosio è l’unico glucide presente.
 
-5. Senza lattosio
+5.
 
-Assenza di lattosio1.
+Senza lattosio
 
-6. Arricchito con ferro
+Assenza di lattosio546.
+
+6.
+
+Arricchito con ferro
 
 Aggiunta di ferro.
 
-a.
-7. Riduzione del rischio di
-allergie alle proteine del
-latte.
-In questo contesto possono
-essere utilizzati concetti che
-si riferiscono a termini come
-ipoallergico e ipoantigenico.
+7.
 
-Gli alimenti per lattanti devono soddisfare alle
-disposizioni dell’Allegato 2, cifra 22; la quantità di proteina che provoca la reazione immunitaria deve essere provata mediante metodi di
-misura generalmente accettati e può costituire
-al massimo l’1 per cento delle sostanze azotate
-contenute nell’alimento.
-
+Riduzione del rischio di allergie a. Gli alimenti per lattanti devono soddisfare
+alle disposizioni dell’Allegato 2, cifra 22;
+alle proteine del latte.
+In questo contesto possono essere la quantità di proteina che provoca la reautilizzati concetti che si riferisco- zione immunitaria deve essere provata
+mediante metodi di misura generalmente
+no a termini come ipoallergico e
+accettati e può costituire al massimo l’1
+ipoantigenico.
+per cento delle sostanze azotate contenute
+nell’alimento.
 b. Nella descrizione occorre dichiarare che i
-lattanti che fossero allergici alle proteine intatte
-di cui l’alimento è composto non devono
-consumare quest’ultimo, a meno che test
-clinici generalmente riconosciuti non abbiano
-dimostrato la tollerabilità dell’alimento per
-lattanti in almeno il 90 per cento dei casi
-(intervallo di confidenza 95 per cento) di
-lattanti ipersensibili alla proteina che compone
-l’idrolizzato.
+lattanti che fossero allergici alle proteine
+intatte di cui l’alimento è composto non
+devono consumare quest’ultimo, a meno
+che test clinici generalmente riconosciuti
+non abbiano dimostrato la tollerabilità
+dell’alimento per lattanti in almeno il 90
+per cento dei casi (intervallo di confidenza
+95 per cento) di lattanti ipersensibili alla
+proteina che compone l’idrolizzato.
 c. Sugli animali, l’alimento per lattanti non
-dovrebbe provocare sensibilizzazione alcuna
-nei confronti delle proteine intatte di cui è
-costituito.
-d. A riprova delle presunte caratteristiche vanno
-presentati dati oggettivi e scientificamente
-validi.
-1 Se determinato con un metodo i cui limiti di rivelazione verranno stabiliti più tardi.
-407
+dovrebbe provocare sensibilizzazione alcuna nei confronti delle proteine intatte di
+cui è costituito.
+
+545
+546
 
 Nuovo testo giusta il n. II dell’O del 19 dic. 1997 (RU 1998 108).
+Se determinato con un metodo i cui limiti di rivelazione verranno stabiliti più tardi.
 
-187
+200
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Allegato 6408
-(art. 182 cpv. 6bis)
+Indicazione relativa a
 
-Valori di riferimento per la definizione dei valori nutritivi
-di derrate alimentari destinate a lattanti e bambini in tenera età
-Sostanza
+Condizioni che giustificano l’indicazione
 
-valore di riferimento
+d. A riprova delle presunte caratteristiche
+vanno presentati dati oggettivi e scientificamente validi.
 
-vitamina A
-vitamina D
-vitamina C
-tiamina
-riboflavina
-equivalente della niacina
-vitamina B6
-folato
-vitamina B12
-calcio
-ferro
-zinco
-iodio
-selenio
-rame
+201
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
+Allegato 6547
+(art. 182 cpv. 6bis e 183 cpv. 6)
+
+Valori di riferimento per la caratterizzazione
+del valore nutritivo di derrate alimentari destinate
+a lattanti e bambini in tenera età
+Sostanza nutritiva
+
+Valore di riferimento
+
+Vitamina A
+Vitamina D
+Vitamina C
+Vitamina B1 (tiamina)
+Vitamina B2 (riboflavina)
+Equivalente della niacina
+Vitamina B6
+Folato
+Vitamina B12
+Calcio
+Ferro
+Zinco
+Iodio
+Selenio
+Rame
 
 (µg)
 (µg)
@@ -13808,9 +14651,9 @@ rame
 (µg)
 (mg)
 
-408
+547
 
-188
+202
 
 400
 10
@@ -13828,19 +14671,21 @@ rame
 10
 0,4
 
-Introdotto dal n. II dell’O del 19 dic. 1997 (RU 1998 108).
+Introdotto dal n. II dell’O del 19 dic. 1997 (RU 1998 108). Nuovo testo giusta il n. II
+cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Allegato 7409
+Allegato 7548
 (art. 181 cpv. 2 e 5)
 
 Criteri per la composizione di alimenti
 destinati a un’alimentazione mirante al controllo del peso
 I dati si riferiscono a prodotti pronti al consumo, distribuiti come tali o pronti alla
 preparazione secondo le istruzioni del fabbricante.
+
 1
 
 Valore energetico
@@ -13864,19 +14709,18 @@ Proteine
 21
 
 Il valore energetico dei prodotti menzionati nell’articolo 181 capoverso 1
-lettere a e b deve provenire almeno per il 25 per cento e al massimo per il 50
-per cento dalle proteine. In nessun caso, un prodotto di cui all’articolo 181
-capoverso 1 lettera b deve contenere più di 125 g di proteine.
+lettere a e b deve provenire almeno per il 25 per cento e al massimo per il
+50 per cento dalle proteine. In nessun caso, un prodotto di cui all’articolo 181 capoverso 1 lettera b deve contenere più di 125 g di proteine.
 
 22
 
 Le prescrizioni di cui sopra, relative alle proteine, si riferiscono a proteine il
 cui indice chimico corrisponde a quello delle seguenti proteine di riferimento della FAO/WHO (1985).
 
-409
-410
+548
+549
 
-Proteine di riferimento410
+Proteine di riferimento549
 
 g/100 g proteine
 
@@ -13902,9 +14746,10 @@ valina
 
 Introdotto dal n. II dell’O del 19 dic. 1997 (RU 1998 108).
 Organizzazione mondiale della sanità, Energy and protein requirements (valore energetico
-e esigenze proteiche). Rapporto di una seduta comune FAO/WHO/UNU. Ginevra: Organizzazione mondiale della sanità, 1985 (WHO Technical Report Series: 724).
+e esigenze proteiche). Rapporto di una seduta comune FAO/WHO/UNU. Ginevra:
+Organizzazione mondiale della sanità, 1985 (WHO Technical Report Series: 724).
 
-189
+203
 
 817.02
 
@@ -13915,7 +14760,7 @@ proteina di riferimento, il tenore proteico minimo va aumentato di conseguenza. 
 almeno l’80 per cento dell’indice della proteina di riferimento.
 23
 
-L’"indice chimico" è il più basso rapporto tra la quantità di ciascun aminoacido essenziale della proteina presente e la quantità di ciascun aminoacido
+L’«indice chimico» è il più basso rapporto tra la quantità di ciascun aminoacido essenziale della proteina presente e la quantità di ciascun aminoacido
 corrispondente della proteina di riferimento.
 
 24
@@ -13960,8 +14805,7 @@ minerali contenuti nella tabella seguente.
 52
 
 I prodotti menzionati nell’articolo 181 capoverso 1 lettera b devono fornire,
-per ogni pasto, almeno il 30 per cento delle vitamine e dei sali minerali
-contenuti nella tabella seguente; per contro, questi prodotti devono contenere
+per ogni pasto, almeno il 30 per cento delle vitamine e dei sali minerali contenuti nella tabella seguente; per contro, questi prodotti devono contenere
 almeno 500 mg di potassio per ogni pasto.
 Vitamina A
 Vitamina D
@@ -13972,24 +14816,18 @@ Riboflavina
 Niacina
 Vitamina B6
 Folati
-Vitamina B12
-Biotina
-Acido pantotenico
 
-190
+204
 
-(µg di equivalente del retinolo)
+(µg Retinol-Äquivalent)
 (µg)
-(mg di equivalente del tocoferolo)
+(mg Tocopherol-Äquivalent)
 (mg)
 (mg)
 (mg)
-(mg di equivalente dell’acido nicotinico)
+(mg Nicotinsäureamid-Äquivalent)
 (mg)
 (µg)
-(µg)
-(µg)
-(mg)
 
 700
 5
@@ -14000,14 +14838,14 @@ Acido pantotenico
 18
 1,5
 200
-1,4
-15
-3
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+Vitamina B12
+Biotina
+Acido pantotenico
 Calcio
 Fosforo
 Potassio
@@ -14020,6 +14858,9 @@ Sodio
 Magnesio
 Manganese
 
+(µg)
+(µg)
+(mg)
 (mg)
 (mg)
 (mg)
@@ -14032,6 +14873,9 @@ Manganese
 (mg)
 (mg)
 
+1,4
+15
+3
 700
 550
 3100
@@ -14044,13 +14888,13 @@ Manganese
 150
 1
 
-191
+205
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Allegato 8411
+Allegato 8550
 (art. 47 cpv. 1 lett. a e 48 lett. d)
 
 Pittogramma indicante la temperatura massima
@@ -14058,9 +14902,9 @@ di conservazione autorizzata
 
 6
 
-411
+550
 
-192
+206
 
 Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
@@ -14069,83 +14913,86 @@ Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 20
 
 Ordinanza sulle derrate alimentari
 
-Allegato 9412
+Allegato 9551
 (art. 183 cpv. 3 lett. a e 5 lett. c)
 
 Composizione essenziale di alimenti per lo svezzamento
 a base di cereali per lattanti e bambini in tenera età
 I requisiti fisiologico-nutrizionali si riferiscono al prodotto consegnato ai consumatori pronto al consumo oppure al prodotto pronto al consumo preparato secondo le
 istruzioni del produttore.
+
 1
 
-Parte di cereali
-Gli alimenti per lo svezzamento a base di cereali sono fabbricati principalmente con uno o più prodotti di cereali o di fecola. La parte di prodotti di
-cereali e di fecola dev’essere almeno del 25 per cento in massa della mescolanza finale (parte del peso a secco).
+Tenore di cereali
+
+Gli alimenti per lo svezzamento a base di cereali sono fabbricati principalmente con
+uno o più prodotti di cereali o di fecola macinati. La quantità di prodotti di cereali e
+di fecola non deve essere inferiore al 25 per cento in massa (peso secco) della
+mescolanza finale.
 
 2
 
-Proteina
+Proteine
 
 21
 
 Nei prodotti menzionati nell’articolo 183 capoverso 2 lettere b e d il tenore
-di proteine dev’essere al massimo di 1,3 g/100 kJ (5,5 g/100 kcal).
+di proteine non deve superare 1,3 g/100 kJ (5,5 g/100 kcal).
 
 22
 
-Il tenore della proteina aggiunta dev’essere di almeno 0,48 g/100 kJ
-(2 g/100 kcal).
+Nei prodotti menzionati nell’articolo 183 capoverso 2 lettera b il tenore della
+proteina aggiunta non deve essere inferiore a 0,48 g/100 kJ (2 g/100 kcal).
 
 23
 
 I biscotti menzionati nell’articolo 183 capoverso 2 lettera d fabbricati
-aggiungendo una derrata alimentare ad elevato tenore di proteine devono
-presentare un tenore di proteina aggiunta di almeno 0,36 g/100 kJ
-(1,5 g/100 kcal).
+aggiungendo una derrata alimentare a elevato tenore di proteine devono presentare un tenore di proteina aggiunta di almeno 0,36 g/100 kJ (1,5 g/100
+kcal).
 
 24
 
-L’indice chimico della proteina aggiunta dev’essere di almeno l’80 per cento
-della proteina di riferimento (caseina, cfr. la tavola al n. 25) oppure il rendimento energetico della proteina (PER) nella mescolanza dev’essere di almeno il 70 per cento della proteina di riferimento. In tutti i casi si possono aggiungere aminoacidi esclusivamente allo scopo di migliorare il valore
-nutritivo della mescolanza di proteine e unicamente nella proporzione necessaria a tal fine.
+L’indice chimico della proteina aggiunta deve essere pari almeno all’80 per
+cento di quello della proteina di riferimento (caseina, cfr. la tavola al n. 25)
+oppure il rendimento energetico della proteina (PER) nella mescolanza deve
+essere pari almeno al 70 per cento di quello della proteina di riferimento. In
+tutti i casi si possono aggiungere aminoacidi esclusivamente allo scopo di
+migliorare il valore nutritivo della miscela proteica e unicamente nella proporzione necessaria a tal fine.
+
+551
+
+Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il
+n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+
+207
+
+817.02
 
 25
 
+Ordinanza sulle derrate alimentari
+
 Composizione degli aminoacidi nella caseina
-(in g per ogni 100 g di proteina)
+(g per ogni 100 g di proteina)
 
 Arginina
 Cistina
 Istidina
 Isoleucina
 Leucina
-412
+Lisina
+Metionina
+Fenilalanina
+Treonina
+Triptofano
+Tirosina
+Valina
 
 3,7
 0,3
 2,9
 5,4
 9,5
-
-Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-193
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
-(in g per ogni 100 g di proteina)
-
-Lisina
-Metionina
-Fenilanina
-Treonina
-Triptofano
-Tirosina
-Valina
-
 8,1
 2,8
 5,2
@@ -14161,16 +15008,18 @@ Carboidrati
 31
 
 Se ai prodotti secondo l’articolo 183 capoverso 2 lettere a e d sono aggiunti
-saccarosio, fruttosio, glucosio, sciroppo di glucosio o miele, la parte di carboidrati proveniente da tali aggiunte dev’essere al massimo di 1,8 g/100 kJ
-(7,5 g/100 kcal) e l’aggiunta di fruttosio al massimo di 0,9 g/100 kJ
-(3,75 g/100 kcal).
+saccarosio, fruttosio, glucosio, sciroppo di glucosio o miele, la quantità
+di carboidrati proveniente da tali aggiunte non deve essere superiore a
+1,8 g/100 kJ (7,5 g/100 kcal) e la quantità di fruttosio aggiunto non deve
+essere superiore a 0,9 g/100 kJ (3,75 g/100 kcal).
 
 32
 
 Se ai prodotti secondo l’articolo 183 capoverso 2 lettera b sono aggiunti
-saccarosio, fruttosio, glucosio, sciroppo di glucosio o miele, la parte di carboidrati proveniente da tali aggiunte dev’essere al massimo di 1,2 g per ogni
-100 kJ (5 g/100 kcal) e l’aggiunta di fruttosio al massimo di 0,6 g/100 kJ
-(2,5 g/100 kcal).
+saccarosio, fruttosio, glucosio, sciroppo di glucosio o miele, la quantità di
+carboidrati proveniente da tali aggiunte non deve essere superiore a 1,2 g per
+ogni 100 kJ (5 g/100 kcal) e la quantità di fruttosio aggiunto non deve essere
+superiore a 0,6 g/100 kJ (2,5 g/100 kcal).
 
 4
 
@@ -14179,22 +15028,25 @@ Grassi
 41
 
 Nei prodotti menzionati nell’articolo 183 capoverso 2 lettere a e d, il tenore
-di grasso dev’essere al massimo di 0,8 g/100 kJ (3,3 g/100 kcal).
+di grasso non deve essere superiore a 0,8 g/100 kJ (3,3 g/100 kcal).
 
 42
 
-I prodotti menzionati nell’articolo 183 capoverso 2 lettera b possono presentare un tenore di grasso di 1,1 g/100 kJ (4,5 g/100 kcal) al massimo. Se il tenore di grasso supera gli 0,8 g/100 kJ (3,3 g/100 kcal):
-a.
-b.
-c.
+I prodotti menzionati nell’articolo 183 capoverso 2 lettera b possono presentare un tenore di grasso di 1,1 g/100 kJ (4,5 g/100 kcal) al massimo. Se il
+tenore di grasso supera gli 0,8 g/100 kJ (3,3 g/100 kcal):
+a. il tenore di acido laurico non deve superare il 15 per cento del tenore
+totale di grasso;
+b. il tenore di acido miristico non deve superare il 15 per cento del tenore
+totale di grasso;
+c. il tenore di acido linoleico (sotto forma di gliceridi = linoleati) deve
+raggiungere un valore pari almeno a 70 mg/100 kJ (300 mg/100 kcal) e
+non deve superare 285 mg/100 kJ (1200 mg/100 kcal).
 
-il tenore di acido laurico può essere al massimo del 15 per cento
-del tenore di grasso totale;
-il tenore di acido miristico può essere al massimo del 15 per cento
-del tenore di grasso totale;
-il tenore di acido linoleico (sotto forma di gliceridi = linoleati) deve raggiungere un valore pari ad almeno 70 mg/100 kJ (300
-mg/100 kcal) e non può superare 285 mg/100 kJ (1200 mg/100
-kcal).
+208
+
+817.02
+
+Ordinanza sulle derrate alimentari
 
 5
 
@@ -14204,25 +15056,19 @@ Sali minerali
 
 Sodio
 a. I sali di sodio possono essere aggiunti agli alimenti per lo svezzamento
-a base di cereali soltanto se necessario per motivi tecnici.
+a base di cereali unicamente a scopo tecnologico.
 b. Il tenore di sodio negli alimenti per lo svezzamento a base di cereali
-può essere al massimo di 25 mg/100 kJ (100 mg/100 kcal).
-
-194
-
-817.02
-
-Ordinanza sulle derrate alimentari
+non deve essere superiore a 25 mg/100 kJ (100 mg/100 kcal).
 
 52
 
 Calcio
 a. I prodotti menzionati nell’articolo 183 capoverso 2 lettera b devono
-presentare un tenore di calcio di almeno 20 mg/100 kJ (80 mg/100
+presentare un tenore di calcio pari almeno a 20 mg/100 kJ (80 mg/100
 kcal).
 b. I prodotti menzionati nell’articolo 183 capoverso 2 lettera d fabbricati
 utilizzando latte (biscotti al latte) e offerti come tali devono presentare
-un tenore di calcio di almeno 12 mg/100 kJ (50 mg/100 kcal).
+un tenore di calcio pari almeno a 12 mg/100 kJ (50 mg/100 kcal).
 
 6
 
@@ -14231,60 +15077,68 @@ Vitamine
 61
 
 Gli alimenti per lo svezzamento a base di cereali devono presentare un
-tenore di tiamina di almeno 25 µg/100 kJ (100 µg/100 kcal).
+tenore di tiamina pari almeno a 25 µg/100 kJ (100 µg/100 kcal).
 
 62
 
-Per i prodotti menzionati nell’articolo 183 capoverso 2 lettera b valgono i
-seguenti tenori:
+Per i prodotti menzionati nell’articolo 183 capoverso 2 lettera b si applicano
+i seguenti tenori:
 ogni 100 kJ
+al massimo
 
-Vitamina A (µg ER (1)
-Vitamina D (µg)(2)
+almeno
+
+al massimo
+
+Vitamina A (µg RE)1
+
+14
+
+43
+
+60
+
+180
+
+Vitamina D (µg)2
+
+0,25
+
+0,75
+
+1
+
+3
+
+1
+2
+
+63
 
 ogni 100 kcal
 
 almeno
 
-al massimo
+ER = equivalente retinolo, tutti trans.
+Sotto forma di colecalciferolo, di cui 10 µg = 400 U.I. di vitamina D.
 
-almeno
-
-al massimo
-
-14
-0,25
-
-43
-0,75
-
-60
-1
-
-180
-3
-
-(1) ER = equivalente retinolo, tutti trans.
-(2) Sotto forma di colecalciferolo, di cui 10 µg = 400 U.I. di vitamina D.
-
-63
-
-I valori massimi riportati rimangono validi anche quando le vitamine A e D
+I valori massimi riportati si applicano anche quando le vitamine A e D
 sono aggiunte ad altri alimenti per lo svezzamento a base di cereali.
 
-195
+209
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
-Allegato 10413
+Allegato 10552
 (art. 183 cpv. 3 lett. b e 5 lett. c)
 
 Composizione essenziale di altre pappe di complemento
 per lattanti e bambini in tenera età
 I requisiti fisiologico-nutrizionali si riferiscono al prodotto consegnato ai consumatori pronto al consumo oppure al prodotto pronto al consumo preparato secondo le
 istruzioni del produttore.
+
 1
 
 Proteine
@@ -14296,9 +15150,9 @@ a. la parte menzionata di carne, volatili, pesce, interiora o altre fonti tradiz
 prodotto totale;
 b. la parte menzionata di carne, volatili, pesce, interiora o di altre fonti
 tradizionali di proteine deve costituire almeno il 25 per cento in massa
-delle fonti di proteine;
-c. il tenore di proteine provenienti dalle fonti menzionate dev’essere di
-almeno 1,7 g/100 kJ (7g/100 kcal).
+delle fonti proteiche;
+c. il tenore di proteine provenienti dalle fonti menzionate deve costituire
+almeno l’1,7 g/100 kJ (7g/100 kcal).
 
 12
 
@@ -14308,9 +15162,9 @@ a. la parte menzionata di carne, volatili, pesce, interiora o altre fonti tradiz
 prodotto totale;
 b. la parte menzionata di carne, volatili, pesce, interiora o di altre fonti
 tradizionali di proteine deve costituire almeno il 25 per cento in massa
-delle fonti di proteine;
-c. il tenore di proteine provenienti dalle fonti menzionate dev’essere di
-almeno 1 g/100 kJ (4 g/100 kcal).
+delle fonti proteiche;
+c. il tenore di proteine provenienti dalle fonti menzionate non deve essere
+inferiore a 1 g/100 kJ (4 g/100 kcal).
 
 13
 
@@ -14320,12 +15174,12 @@ a. la parte menzionata di carne, volatili, pesce, interiora o di altre fonti
 tradizionali di proteine deve costituire almeno l’8 per cento in massa
 del prodotto totale;
 
-413
+552
 
-196
+210
 
-Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
+Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il
+n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
 
 Ordinanza sulle derrate alimentari
 
@@ -14337,34 +15191,33 @@ d.
 
 la parte menzionata di carne, volatili, pesce, interiora o di altre fonti
 tradizionali di proteine deve costituire almeno il 25 per cento in massa
-delle fonti di proteine;
-il tenore di proteine provenienti dalle fonti menzionate dev’essere di
-almeno 0,5 g/100 kJ (2,2 g/100 kcal);
-il tenore totale di proteine di ogni tipo presenti nel prodotto dev’essere
-di almeno 0,7 g/100 kJ (3 g/100 kcal).
+delle fonti proteiche;
+il tenore di proteine provenienti dalle fonti menzionate non deve essere
+inferiore a 0,5 g/100 kJ (2,2 g/100 kcal);
+il tenore totale di proteine di ogni tipo presenti nel prodotto non deve
+essere inferiore a 0,7 g/100 kJ (3 g/100 kcal).
 
 14
 
 Se il formaggio è menzionato assieme ad altri ingredienti nella denominazione di un prodotto non dolce, il tenore di proteine provenienti da prodotti
-di latte dev’essere di almeno 0,5 g/100 kJ (2,2 g/100 kcal) e il tenore
-di proteine provenienti da ogni fonte presenti nel prodotto di almeno
-0,7 g/100 kJ (3 g/100 kcal), indipendentemente dal fatto che il prodotto sia
-presentato come pasto.
+di latte non deve essere inferiore a 0,5 g/100 kJ (2,2 g/100 kcal) e il tenore di
+proteine provenienti da ogni fonte presenti nel prodotto non deve essere inferiore a 0,7 g/100 kJ (3 g/100 kcal), indipendentemente dal fatto che il prodotto sia presentato come pasto.
 
 15
 
 Se il prodotto è definito come pasto sull’etichetta, ma la carne, i volatili, il
-pesce, le interiora o altre fonti tradizionali di proteine non sono menzionati nella denominazione del prodotto, il tenore totale di proteine del prodotto provenienti da tutte le fonti dev’essere di almeno 0,7 g/100 kJ (3 g/100 kcal).
+pesce, le interiora o altre fonti tradizionali di proteine non sono menzionati nella denominazione del prodotto, il tenore totale di proteine del prodotto provenienti da tutte le fonti non deve essere inferiore a 0,7 g/100 kJ (3 g/100 kcal).
 
 16
 
-I requisiti menzionati nei numeri 11-15 non sono applicabili alle salse presentate come contorno a un pasto.
+I requisiti menzionati nei numeri 11–15 non sono applicabili alle salse
+presentate come contorno a un pasto.
 
 17
 
 I dolci nella cui denominazione di vendita sono indicati prodotti di latte
 come primo o unico ingrediente devono contenere almeno 2,2 g di proteine
-di latte/100 kcal. A tutti gli altri dolci non sono applicabili i requisiti menzionati nei numeri 11-15.
+del latte/100 kcal. A tutti gli altri dolci non sono applicabili i requisiti menzionati nei numeri 11–15.
 
 18
 
@@ -14374,34 +15227,38 @@ necessaria a tal fine.
 2
 
 Carboidrati
-Il tenore di carboidrati di succhi e nettare di frutta e verdura, di preparazioni
-a base di pura frutta, di dessert o di budini può raggiungere al massimo i seguenti valori:
-a. nei succhi di verdura e nelle bevande a base di succo di verdura:
-10 g/100 ml;
-b. nei succhi o nel nettare di frutta e nelle bevande fabbricate su tale base:
-15 g/100 ml;
-c. nelle preparazioni a base di pura frutta: 20 g/100 g;
-d. nei dessert e nei budini: 25 g/100 g;
-e. nelle altre bevande che non sono a base di latte: 5 g/100 g.
+Il tenore di carboidrati presenti nei succhi e nel nettare di frutta e verdura,
+nelle preparazioni a base di pura frutta, nei dessert o nei budini non può
+essere superiore ai seguenti valori:
+a. 10 g/100 ml per i succhi e le bevande di verdura a base di succo di verdura;
+b. 15 g/100 ml per i succhi o il nettare di frutta e le bevande fabbricate su
+tale base;
+c. 20 g/100 g per le preparazioni a base di pura frutta;
+d. 25 g/100 g per i dessert e i budini;
+e. 5 g/100 g per le altre bevande che non sono a base di latte.
 
-3
-
-Grasso
-
-31
-
-Se nei prodotti secondo il numero 11 carne o formaggio sono gli unici ingredienti menzionati nella denominazione del prodotto o se sono al primo posto, il tenore totale di grasso proveniente da ogni fonte può essere al massimo di 1,4 g/100 kJ (6 g/100 kcal).
-197
+211
 
 817.02
 
 Ordinanza sulle derrate alimentari
 
+3
+
+Grassi
+
+31
+
+Se nei prodotti di cui al numero 11 del presente allegato carne o formaggio
+sono gli unici ingredienti menzionati nella denominazione del prodotto o se
+sono al primo posto, il tenore totale di grasso proveniente da ogni fonte non
+deve essere superiore a 1,4 g/100 kJ (6 g/100 kcal).
+
 32
 
-In tutti gli altri prodotti il tenore totale di grasso proveniente da ogni
-fonte contenuto nel prodotto può essere al massimo di 1,1 g/100 kJ
-(4,5 g/100 kcal).
+In tutti gli altri prodotti il tenore totale di grasso proveniente da ogni fonte
+contenuto nel prodotto non deve essere superiore a 1,1 g/100 kJ (4,5 g/100
+kcal).
 
 4
 
@@ -14409,10 +15266,9 @@ Sodio
 
 41
 
-Il tenore di sodio del prodotto finito può essere al massimo di 48 mg/100 kJ
-(200 mg/100 kcal) oppure al massimo di 200 mg/100 g. Se però il formaggio
-è l’unico ingrediente menzionato nella denominazione del prodotto, il tenore
-di sodio può essere al massimo di 70 mg/100 kJ (300 mg/100 kcal).
+Il tenore di sodio nel prodotto finito non deve superare 48 mg/100 kJ
+(200 mg/100 kcal) oppure 200 mg/100 g. Se però il formaggio è l’unico ingrediente menzionato nella denominazione del prodotto, il tenore di sodio
+non deve superare 70 mg/100 kJ (300 mg/100 kcal).
 
 42
 
@@ -14426,32 +15282,33 @@ Vitamine
 51
 
 Vitamina C
-Nel succo di frutta, nel nettare di frutta e nel succo di verdura il tenore di vitamina C del prodotto finito dev’essere di almeno 6 mg/100 kJ (25 mg/100
-kcal) oppure di 25 mg/100 g.
+Nel succo di frutta, nel nettare di frutta e nel succo di verdura il tenore di
+vitamina C del prodotto finito non deve essere inferiore a 6 mg/100 kJ
+(25 mg/100 kcal) oppure a 25 mg/100 g.
 
 52
 
 Vitamina A
-Nel succo di verdura il tenore di vitamina A del prodotto finito dev’essere di
-almeno 25 ìg ER/100 kJ (100 ìg ER/100 kcal)414. La vitamina A non può essere aggiunta ad altre pappe di complemento.
-
+Nel succo di verdura il tenore di vitamina A del prodotto finito non deve
+essere inferiore a 25 µg ER/100 kJ (100 µg ER/100 kcal)553. La vitamina A
+non può essere aggiunta ad altre pappe di complemento.
 53
+
+553
+
+212
 
 Vitamina D
 La vitamina D non può essere aggiunta ad altre pappe di complemento.
 
-414
-
-198
-
-ER = equivalente di retinolo, tutti trans.
-
-817.02
+ER = equivalente retinolo, tutti trans.
 
 Ordinanza sulle derrate alimentari
 
-Allegato 11415
-(art. 183 cpv. 3 lett. c)
+817.02
+
+Allegato 11554
+((art. 183 cpv. 3 lett. c, 5bis e 6)
 
 Sostanze nutritive
 1. Vitamine
@@ -14463,18 +15320,18 @@ Beta-carotene
 Vitamina D
 Vitamina D2 (= ergocalciferolo)
 Vitamina D3 (= colecalciferolo)
-Vitamina B1
+Vitamina B1 (tiamina)
 Tiamina cloridrato
 Tiamina mononitrato
-Vitamina B2
+Vitamina B2 (riboflavina)
 Riboflavina
-Riboflavina-5´-fosfato di sodio
+Riboflavina-5’-fosfato di sodio
 Niacina
 Nicotinamide
 Acido nicotinico
 Vitamina B6
 Piridossina cloridrato
-Piridossina-5´-fosfato
+Piridossina-5-fosfato
 Dipalmitato di piridossina
 Acido pantotenico
 D-Pantotenato di calcio
@@ -14485,6 +15342,17 @@ Acido folico
 Vitamina B12
 Cianocobalamina
 Idrossocobalamina
+554
+
+Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il
+n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+
+213
+
+817.02
+
+Ordinanza sulle derrate alimentari
+
 Biotina
 D-Biotina
 Vitamina C
@@ -14492,17 +15360,6 @@ Acido L-ascorbico
 L-Ascorbato di sodio
 L-Ascorbato di calcio
 Acido 6-palmitoil-L-ascorbico (L-palmitato di ascorbile)
-415
-
-Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-199
-
-817.02
-
-Ordinanza sulle derrate alimentari
-
 Ascorbato di potassio
 Vitamina K
 Fillochinone (fitomenadione)
@@ -14511,20 +15368,22 @@ D-alfa-tocoferolo
 DL-alfa-tocoferolo
 D-alfa-tocoferilacetato
 DL-alfa-tocoferilacetato
+
 2. Aminoacidi
-L-arginina
-L-cistina
-L-istidina
-L-isoleucina e i suoi cloridrati
-L-leucina
-L-lisina
-L-cisteina
+L-arginina e il suo cloridrato
+L-cistina e il suo cloridrato
+L-istidina e il suo cloridrato
+L-isoleucina e il suo cloridrato
+L-leucina e il suo cloridrato
+L-lisina e il suo cloridrato
+L-cisteina e il suo cloridrato
 L-metionina
 L-fenilalanina
 L-treonina
 L-triptofano
 L-tirosina
 L-valina
+
 3. Altri
 Colina
 Cloruro di colina
@@ -14533,7 +15392,14 @@ Bitartrato di colina
 Inositolo
 L-carnitina
 L-cloridrato di carnitina
-4. Sostanze minerali (macroelementi e oligoelementi)
+
+214
+
+Ordinanza sulle derrate alimentari
+
+817.02
+
+4. Sali minerali (macroelementi e oligoelementi)
 Calcio
 Carbonato di calcio
 Cloruro di calcio
@@ -14546,12 +15412,6 @@ Idrossido di calcio
 Ortofosfato di calcio
 Magnesio
 Carbonato di magnesio
-200
-
-Ordinanza sulle derrate alimentari
-
-817.02
-
 Cloruro di magnesio
 Citrato di magnesio
 Gluconato di magnesio
@@ -14582,6 +15442,10 @@ Carbonato ferroso (II)
 Rame
 Complesso rame-lisina
 Carbonato rameico (II)
+215
+
+817.02
+
 Citrato rameico (II)
 Gluconato rameico (II)
 Solfato rameico (II)
@@ -14589,7 +15453,7 @@ Zinco
 Acetato di zinco
 Cloruro di zinco
 Citrato di zinco
-Acetato di zinco
+Lattato di zinco
 Solfato di zinco
 Ossido di zinco
 Gluconato di zinco
@@ -14599,10 +15463,6 @@ Cloruro di manganese (II)
 Citrato di manganese (II)
 Gluconato di manganese (II)
 Solfato di manganese (II)
-201
-
-817.02
-
 Glicerofosfato di manganese (II)
 Iodio
 Ioduro di sodio
@@ -14610,7 +15470,7 @@ Ioduro di potassio
 Iodato di potassio
 Iodato di sodio
 
-202
+216
 
 Ordinanza sulle derrate alimentari
 
@@ -14618,25 +15478,25 @@ Ordinanza sulle derrate alimentari
 
 Ordinanza sulle derrate alimentari
 
-Allegato 12416
-(art. 183 cpv. 6)
+Allegato 12555
+(art. 183 cpv. 7)
 
-Quantità massime di vitamine, minerali e oligoelementi
-aggiunti ad alimenti per lo svezzamento a base di cereali
-e ad altre pappe di complemento per lattanti e bambini
-in tenera età
+Quantità massime di vitamine, sali minerali e oligoelementi
+aggiunti ad alimenti per lo svezzamento a base di cereali e ad
+altre pappe di complemento per lattanti e bambini in tenera età
 I requisiti delle sostanze nutritive si riferiscono al prodotto consegnato ai consumatori pronto al consumo o preparato pronto al consumo in base alle istruzioni del
 produttore. Fanno eccezione potassio e calcio, nel cui caso i requisiti si riferiscono al
-prodotto pronto al consumo destinato alla consegna ai consumatori.
+prodotto destinato alla consegna ai consumatori.
 Sostanza nutritiva
 
 Valore massimo ogni 100 kcal
 
 Vitamina A (µg ER)
+Vitamina D (µg)
 Vitamina E (mg a-ET)
 Vitamina C (mg)
-Tiamina (mg)
-Riboflavina (mg)
+Vitamina B1 (tiamina) (mg)
+Vitamina B2 (riboflavina) (mg)
 Niacina (mg NE)
 Vitamina B6 (mg)
 Acido folico (µg)
@@ -14652,10 +15512,11 @@ Rame (µg)
 Iodio (µg)
 Manganese (mg)
 
-180(1)
+180a
+3a
 3
-12,5/25(2)/125(3)
-0,25/0,5(4)
+12,5/25b/125c
+0,25/0,5d
 0,4
 4,5
 0,35
@@ -14664,7 +15525,7 @@ Manganese (mg)
 1,5
 10
 160
-80/180(5)/100(6)
+80/180e/100f
 40
 3
 2
@@ -14672,85 +15533,52 @@ Manganese (mg)
 35
 0,6
 
-(1 )
-(2 )
-(3 )
-(4 )
-(5 )
-(6 )
+a
+b
+c
+d
+e
+f
 
-416
+555
 
-In conformità alle disposizioni degli allegati 10 e 11.
+In conformità alle disposizioni degli allegati 9 e 10.
 Valore massimo applicabile ai prodotti arricchiti di ferro.
 Valore massimo applicabile ai piatti a base di frutta, succhi e nettari di frutta e succhi
 di verdura.
 Valore massimo applicabile alle derrate alimentari a base di cereali trasformate.
-Valore massimo applicabile ai prodotti menzionati nell’articolo 183 cpv. 2 lett. a e b.
-Valore massimo applicabile ai prodotti menzionati nell’articolo 183 cpv. 2 lett. d.
+Valore massimo applicabile ai prodotti menzionati nell’articolo 183 capoverso 2
+lettere a e b.
+Valore massimo applicabile ai prodotti menzionati nell’articolo 183 capoverso 2
+lettera d.
 
-Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
+Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il
+n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
 
-203
+217
 
-base, tartrato,
-fumarato
+219
 
-monoidrato
+556
 
-L-carnitina
+in mg per 100 g/100 ml e fino a 3 volte il fabbisoper razione giornaliera
+gno giornaliero per
+razione giornaliera; a
+eccezione delle vitamine
+AeD
 
-Creatina
+non può essere pubblicizzato come alimento
+dalle proprietà dimagranti o atto a ridurre la
+massa di grasso
 
-205
+Condizioni
 
-417
-
-in mg per 100 g e per
-porzione giornaliera
-
-in mg per 100 g e per
-porzione giornaliera
-
-in mg per porzione
-giornaliera
-
-in mg per porzione
-giornaliera
-
-Dichiarazione
-
-fino a 1 g al giorno
-300-1000 mg/giorno
-fino a 3 volte il fabbisogno giornaliero per
-porzione giornaliera; a
-eccezione delle vitamine A e D
-secondo il fabbisogno
-giornaliero raccomandato giusta l’art. 6
-ODerr
-
-dose iniziale: fino a 20
-g/giorno per 7 giorni
-dose di mantenimento:
-2-4 g/giorno
-
-1000 mg/giorno
-
-Quantità massima
-
-Introdotto dal n. II dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
-
-Sostanze
-minerali
-
-Colina
-Inositolo
-Vitamine
-
-Sali
-
-Sostanza
+aumento delle prestazioni non adatto a bambini e
+di corta durata in ambito adolescenti in fase di
+anaerobico
+crescita, non idoneo a
+essere assunto a lungo
+termine
 
 serve come molecola di
 trasporto degli acidi
@@ -14759,27 +15587,8 @@ dove consente una
 combustione ottimale
 degli stessi (emissione
 di energia)
-aumento delle prestazioni di corta durata in
-ambito anaerobico
 
 Menzione pubblicitaria
-
-non adatto a bambini e
-adolescenti in fase di
-crescita, non idoneo a
-essere assunto a lungo
-termine
-
-non può essere pubblicizzato come alimento
-dalle proprietà dimagranti o atto a ridurre la
-massa di grasso
-
-Condizioni
-
-817.02
-
-Allegato 13417
-(art. 184 cpv. 6)
 
 avvertire che si
 può verificare
@@ -14788,64 +15597,145 @@ peso
 
 Osservazioni
 
-Elenco delle sostanze permesse negli alimenti per persone con un elevato fabbisogno nutritivo ed energetico
+Introdotto dal n. II dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
+(RU 2004 457).
 
-Ordinanza sulle derrate alimentari
+Vitamine
 
-come selenito o lievito
-arricchito con selenio
+300–1000 mg/giorno
 
-Selenio
+in g per razione giornalie- dose iniziale: fino a
+ra
+20 g/giorno per 7 giorni
+dose di mantenimento:
+2–4 g/giorno
 
-206
+1000 mg/giorno
 
-Taurina
-Aminoacidi
+Inositolo
 
-L-Ornitina
+monoidrato
 
-L-Arginina
+Creatina
 
-Rame
+in mg per razione
+giornaliera
 
-Manganese
+Quantità massima
 
-Molibdeno
+fino a 1 g al giorno
 
-Cromo
+base, tartrato,
+fumarato
+
+L-carnitina
+
+Dichiarazione
+
+Colina
 
 Sali
 
 Sostanza
 
+817.02
+
+Allegato 13556
+(art. 184 cpv. 6)
+
+Elenco delle sostanze permesse negli alimenti per persone con un elevato fabbisogno nutritivo ed energetico
+(alimenti di complemento)
+
 Ordinanza sulle derrate alimentari
 
-in mg per porzione
-giornaliera o in
-mg/100g di proteine
+Quantità massima
 
-in µg per porzione
-giornaliera
-in µg per porzione
-giornaliera
-in µg per porzione
-giornaliera
-in mg per porzione
-giornaliera
-in mg per porzione
-giornaliera
-in mg per porzione
-giornaliera
-in mg per porzione
-giornaliera
+in mg per razione giorna- 1–1,5 mg/giorno
+liera
+
+in mg per razione giorna- fino a 2 g/giorno
+liera
+
+in mg per razione giorna- fino a 2 g/giorno
+liera
+
+Rame
+
+L-Arginina
+
+L-Ornitina
+
+220
+
+fino a 1 g/razione
+
+in mg per razione giorna- 2–5 mg/giorno
+liera
+
+Manganese
+
+Taurina
+
+in µg per razione giorna- 50–100 µg/giorno
+liera
+
+Molibdeno
+
+in mg per 100 g/100 ml e secondo il fabbisogno
+per razione giornaliera
+giornaliero raccomandato
+giusta l’art. 6 ODerr
+in µg per razione giorna- 50 µg/giorno
+liera
 
 Dichiarazione
 
-fino a 1 g/porzione
-fabbisogno minimo
+in µg per razione giorna- 30–100 µg/giorno
+liera
+
+come selenito o lievito
+arricchito con selenio
+
+Sali
+
+Cromo
+
+Selenio
+
+Sostanze
+minerali
+
+Sostanza
+
+Ordinanza sulle derrate alimentari
+
+Menzione pubblicitaria
+
+il dosaggio non può essere
+superato
+
+Condizioni
+
+Osservazioni
+
+817.02
+
+Aminoacidi
+
+Sostanza
+
+Sali
+
+Ordinanza sulle derrate alimentari
+
+Quantità massima
+
+in mg per razione giorna- fabbisogno minimo
+liera o in mg/100g di
 giornaliero
-(il fabbisogno ottimale
-è ca. 2 volte maggiore):
+proteine
+(il fabbisogno ottimale è
+ca. 2 volte maggiore):
 L-lisina 700 mg
 L-leucina 1,1 g
 L-treonina 500 mg
@@ -14854,180 +15744,99 @@ L-valina 800 mg
 L-fenilalanina 1,1 g
 L-isoleucina 700 mg
 
-fino a 2 g/giorno
-
-fino a 2 g/giorno
-
-1-1.5 mg/giorno
-
-2-5 mg/giorno
-
-50-100 µg/giorno
-
-30-100 µg/giorno
-
-50 µg/giorno
-
-Quantità massima
+Dichiarazione
 
 Menzione pubblicitaria
-
-il dosaggio non può
-essere superato
 
 Condizioni
 
 Osservazioni
 
-817.02
+221
 
-817.02
+RU 2002
 
-Ordinanza sulle derrate alimentari
-
-Allegato 14418
-(art. 184a, 184b cpv. 2 e 4)
+817.02 sulle derrate alimentari
+Ordinanza
+Allegato 14557
+(art. 184 cpv. 6, 184a cpv. 4 e 184b cpv. 2–4)
 
 Vitamine e sali minerali permessi negli integratori alimentari
-e dosi giornaliere raccomandate agli adulti
+e dosi giornaliere ammesse per adulti
 Vitamina/sale minerale
 
-Dosi giornaliere raccomandate agli adulti
+Dosi giornaliere ammesse per adulti
 
 Vitamina A
-
-800 µg
-
-β-carotene (provitamina A)
-
-4,8 mg
-
+β- carotene (provitamina A)
 Vitamina D
-
-5 µg
-
 Vitamina E
-
-10 mg
-
 Vitamina C
-
-60 mg
-
 Vitamina K
-
-0,1 mg
-
 Vitamina B1 (tiamina)
-
-1,4 mg
-
 Vitamina B2 (riboflavina)
-
-1,6 mg
-
+Niacina (vitamina PP)
 Vitamina B6
-
-2 mg
-
-Vitamina B12
-
-1 µg
-
-Niacina
-
-18 mg
-
 Acido folico/folacina
-
-200 µg
-
+Vitamina B12
 Biotina
-
-150 µg
-
 Acido pantotenico
-
-6 mg
-
 Calcio
-
-800 mg
-
-Magnesio
-
-300 mg
-
-Iodio
-
-150 µg
-
-Zinco
-
-15 mg
-
-Ferro
-
-14 mg
-
-Rame
-
-1,5 mg
-
-Manganese
-
-5 mg
-
-Selenio
-
-50 µg
-
-Cromo
-
-100 µg
-
-Molibdeno
-
-100 µg
-
 Fosforo
-
-800 mg
-
-418
-
-Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
-
-207
-
-817.02
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
-
-Vitamina/sale minerale
-
-Dosi giornaliere raccomandate agli adulti
-
+Ferro
+Magnesio
+Zinco
+Iodio
+Selenio
+Rame
+Manganese
+Cromo
+Molibdeno
 Sodio
-
-2500 mg
-
 Potassio
-
-4000 mg
-
 Cloro
 
+800 µg
+4,8 mg
+5 µg
+10 mg
+60 mg
+0,1 mg
+1,4 mg
+1,6 mg
+18 mg
+2 mg
+200 µg
+1 µg
+150 µg
+6 mg
+800 mg
+800 mg
+14 mg
+300 mg
+15 mg
+150 µg
+50 µg
+1,5 mg
+5 mg
+100 µg
+100 µg
+2500 mg
+4000 mg
 3500 mg
 
-208
+557
+
+Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il
+n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
+
+222
 
 817.02
 
 O sulle derrate alimentari
 
-Allegato 15419
+Allegato 15558
 (art. 400 cpv. 1)
 
 Proprietà dell’alcool etilico di origine agricola
@@ -15041,7 +15850,7 @@ nessun sapore strano avvertibile
 
 3. Valori massimi dei composti minoritari
 
-(tutti i valori sono espressi in g / l
+(tutti i valori sono espressi in g/l
 di alcool al 100% in volume):
 
 Tenore di acidità totale, espressa come acido acetico
@@ -15053,7 +15862,7 @@ Residuo (solido) di evaporazione
 Basi azotate volatili, espresse come azoto
 Furfurolo
 
-419
+558
 
 0.015
 0.013
@@ -15067,10 +15876,2703 @@ non individuabile
 Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-209
+223
 
 817.02
 
-210
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Indice delle materie
+Termini
+
+Articoli
+
+Aceto
+Aceto alle erbe aromatiche
+Aceto alle spezie
+Aceto Balsamico di Modena
+Aceto commestibile
+Aceto da tavola
+Aceto di alcool
+Aceto di birra
+Aceto di fermentazione
+
+25, 54, 364, 434, 435, 438
+436
+436
+434, 435
+436
+436
+434, 436
+434
+114, 116, 117, 196, 197, 434, 435,
+436
+434, 435
+434, 435, 436
+434
+434
+434, 435
+434, 435
+434, 435
+434, 435, 437
+438
+248, 249
+290
+293, 294
+294
+
+Aceto di latticello
+Aceto di limone
+Aceto di malto
+Aceto di miele
+Aceto di sidro
+Aceto di siero di latte
+Aceto di vino
+Aceto vinoso
+Acido acetico commestibile
+Acqua da tavola
+Acqua di soda
+Acqua gassata
+Acqua gassata, polvere per la
+preparazione
+Acqua minerale artificiale
+Acqua minerale naturale
+
+Acqua potabile
+
+Acqua sorgiva
+Acquavite
+Acquavite di fecce
+Acquavite di fecce di frutta
+Acquavite d’uva
+Acquavite di bacche o di altri frutti
+Acquavite di ciliege
+Acquavite di erbe
+Acquavite di frutta
+Acquavite di genziana
+Acquavite di grano
+224
+
+288, 289, 290, 291, 292
+242, 244, 246, 248, 250, 252, 275c,
+277, 278, 278a, 279, 280, 281, 282,
+283, 285, 288, 289, 296, 298, 301,
+303, 393
+60, 182, 220, 228, 231, 235, 239,
+242, 246, 248, 250, 257, 271, 275–
+296, 300, 301, 382, 389, 393, 394,
+400j, 438
+275c, 277, 278, 278a
+401, 402, 425
+405, 425, 427
+411, 425, 427
+403, 425
+412, 425, 427
+427
+420, 425, 427
+408, 425, 427
+419, 425, 426
+425
+
+817.02
+
+O sulle derrate alimentari
+
+Termini
+
+Articoli
+
+Acquavite di patate
+Acquavite di pere Williams
+Acquavite di prugne
+Acquavite di sidro di mele
+Acquavite di sidro di pere
+Acquavite di vinacce di frutta
+Acquavite di vinacce d’uva
+Acquavite di vino
+Additivi
+Additivi alimentari per colorare i gusci
+Agenti patogeni
+Aggiunte per caffè
+Agrumi
+Alcool etilico di origine agricola
+
+415, 425, 427
+427
+427
+409, 425, 427
+409, 425, 427
+410, 425
+403, 425, 427
+401, 425, 427
+8, 15, 22, 22b, 28, 29, 30, 32, 37b
+164
+39
+315, 317
+185
+399, 400, 400f, 412, 416, 417, 419–
+424, 427, 428
+400
+165, 169, 183
+
+Alcool potabile
+Alimenti a base di cereali per lattanti e
+bambini in tenera età
+Alimenti adatti per diabetici
+Alimenti arricchiti di proteine
+Alimenti di complemento
+Alimenti di tenore ridotto di carboidrati
+Alimenti di valore energetico ridotto e
+debole
+Alimenti facilmente deperibili
+Alimenti per lattanti e bambini in tenera
+età
+Alimenti poveri di lattosio o privi di
+lattosio
+Alimenti poveri di proteine
+Alimenti poveri di sodio
+Alimenti preimballati
+Alimenti privi di glutine
+Alimenti privi di zucchero
+Alimenti ricostituiti mediante diluizione
+Alimenti speciali
+Allergie
+Allusioni concernenti la salute
+Alta pastorizzazione
+Americano
+Amico dei denti
+Amido
+Anis
+Anis distillato
+
+165, 177
+165, 179
+165, 184
+165, 175
+165, 174
+12, 25
+165, 183
+165, 170
+165, 172
+165, 171
+22, 23, 25, 27, 28
+165, 173, 183
+165, 176
+22, 232, 258
+165, 166, 167, 169
+30, 30a
+19, 275
+13, 40
+377, 377a
+176
+29, 59, 106, 126, 129, 132,134, 137,
+140, 149, 150, 196, 209, 213, 217,
+219, 315, 352, 357, 361, 394, 395
+424, 425, 428, 433
+424, 425
+225
+
+817.02
 
 Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Termini
+
+Articoli
+
+Aperitivo
+Aperitivo anisato
+Apparecchi
+Applicazioni generali
+Arachidi
+Articoli di biscotteria
+Articoli di confetteria
+Articoli di confetteria e dolciumi
+Articoli di panetteria
+Aumento del peso mediante bagnatura
+Autorità cantonale
+Autorizzazione
+
+423
+424, 425, 428, 433
+17, 276, 398
+2, 49-52, 166
+20a, 30, 133, 185
+146, 175, 346
+218, 218a, 219, 266a
+218, 218a, 219, 348, 354
+20, 146, 147a, 175, 220, 221, 346
+193
+4, 18, 37b, 276, 280, 285
+3, 4, 14, 15, 19, 276, 441
+
+Bacche
+Bevande a base di latticello
+Bevande a base di siero di latte
+Bevande alcoliche, altre
+Bevande alcoliche, disposizioni speciali
+Bevande aromatizzate a base di vino
+Bevande con sidro e vino di frutti
+Bevande contenenti elettroliti
+Bevande da tavola con latte
+Bevande da tavola con latticello
+Bevande da tavola con prodotti di latte
+Bevande da tavola con siero di latte
+Bevande da tavola con succo di frutta
+Bevande di cacao
+Bevande di soia
+Bevande istantanee
+Bevande speciali contenenti caffeina
+Bevande spiritose
+
+25, 185, 187, 194, 315, 427
+72
+73
+432a–432d
+19, 22, 22c, 25, 37, 37a
+376, 377a
+393
+184
+250
+250
+250
+250
+242
+354, 355
+196a
+326
+165, 184c
+54, 56, 58, 62, 196, 197, 219, 271,
+353, 393, 399–431, 433, 441
+417, 425
+406, 425, 427
+408, 425
+430
+394-398, 402a
+398
+396
+396
+396
+396
+396
+309
+397
+423, 425
+
+Bevande spiritose al ginepro
+Bevande spiritose di cereali
+Bevande spiritose di frutta
+Bevande spiritose estere
+Birra
+Birra da fusti
+Birra forte
+Birra leggera
+Birra normale
+Birra speciale
+Birra, povera di carboidrati
+Birra, senz’alcool
+Birra, torbida
+Bitter
+226
+
+817.02
+
+O sulle derrate alimentari
+
+Termini
+
+Articoli
+
+Bitter, analcolico
+Bitter, analcolico, diluito
+Bitter, analcolico, pronto da bere
+Bitter soda
+Bitter vino
+Blend
+Brandy
+Brodo
+Brodo di carne
+Brodo di pesce
+Brodo di volatili
+Budini
+Burro
+
+300
+301–304
+303
+376, 377a
+377, 377a
+400e
+402, 425, 427
+129–131
+126–128
+127
+127
+150, 151
+20a, 50, 64–68, 147, 221, 266, 333,
+334
+145, 147
+67
+67
+82
+217, 328, 329, 331, 332, 333, 334,
+335, 338, 342, 343, 348, 351, 354
+82
+63
+63, 65
+64–67
+64, 66, 67
+66–68
+67
+66–68
+
+Burro, accenno ad un’aggiunta
+Burro anidro
+Burro, denominazioni specifiche
+Burro di altre specie di mammiferi
+Burro di cacao
+Burro di capra
+Burro di panna di latte
+Burro di panna acidula
+Burro di panna dolce
+Burro disidratato
+Burro frazionato
+Burro fuso
+Burro salato
+Cacao
+Cacao in semi
+Cacao in polvere
+Cacao in polvere magro
+Cacao in polvere magro, zuccherato
+Cacao in polvere zuccherato
+Cacao in polvere zuccherato per uso
+domestico
+Cacao in polvere zuccherato per uso dom.,
+povero di grasso
+Caffè
+Caffè decaffeinato
+Caffè torrefatto
+Caffè trattato
+Caffè verde
+Cagliate di formaggio fresco
+Caglio
+
+8, 146, 150, 219, 329, 356
+328
+329, 330, 331, 332, 335, 354, 355
+329, 330
+329
+329
+330, 354
+330, 354
+8, 310, 312, 313, 319, 326, 327, 353
+312
+311
+313
+310
+55, 56
+53
+227
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Termini
+
+Articoli
+
+Campo d’applicazione
+Caramelle al latte
+Caramelle alla panna
+Caramello (zucchero caramellato)
+Caratterizzazione del valore nutritivo
+Carne
+
+1
+219
+219
+215a, 400g
+36, 169, 283
+20, 22a, 118, 119, 121–128, 130,
+131, 439, 441
+122
+20, 20a, 123
+429
+421, 425
+29
+29
+400b, 400e, 427, 428
+132, 395
+59
+146, 221, 228, 331, 338, 340, 342,
+343, 345, 346, 347, 348, 349, 351,
+352, 353, 354, 356
+333, 334, 336, 337, 339, 341, 344,
+354
+341
+335
+334, 354
+337
+336
+340
+342
+343, 344, 345
+344
+329
+330, 354
+332, 354
+346, 347, 353
+376, 377a
+376a
+7, 101, 275a, 286
+22, 28
+260
+258, 260
+257, 258
+254
+
+Carne facilmente deperibile
+Carne, denominazione specifica
+Carte delle bevande
+Carvi
+Caseinati
+Caseine
+Categoria di bevande spiritose
+Cereali
+Chips di formaggio
+Cioccolato
+Cioccolato al latte
+Cioccolato al latte e alle nocciole gianduia
+Cioccolato al latte magro
+Cioccolato al latte per uso domestico
+Cioccolato alla doppia panna
+Cioccolato alla panna
+Cioccolato alle nocciole gianduia
+Cioccolato bianco
+Cioccolato di copertura
+Cioccolato di copertura al latte
+Cioccolato in polvere
+Cioccolato in polvere per uso domestico
+Cioccolato per uso domestico
+Cioccolato ripieno
+Clarea
+Cocktail aromatizzati a base di vin
+Componenti
+Composizione
+Concentrato di pomodoro
+Concentrato di succo di pomodoro
+Concentrato di succo di verdura
+Concentrato per la preparazione di
+bevande analcoliche
+Condimento
+Condimento in polvere
+228
+
+126, 129, 130, 131, 171, 309, 394,
+395
+129, 171
+
+817.02
+
+O sulle derrate alimentari
+
+Termini
+
+Articoli
+
+Confettura
+Confettura di latte
+Confettura extra
+Confettura semplice
+Conservabilità
+
+261, 266, 271, 274
+266b
+262, 268, 271, 274
+262, 267, 271, 272, 274
+11, 19, 26, 40, 42, 47, 124, 185, 194,
+195
+159
+194, 195, 220
+194, 195
+196
+165, 184c, 219a, 247, 249, 322, 325,
+327, 432b, 432d
+343, 344, 345
+426
+36, 169, 283
+265, 270, 271, 274
+30, 121, 124, 125
+56a
+134
+421, 425
+357, 358
+
+Conservazione delle uova
+Conserve di frutta
+Conserve di verdura
+Conserve umide
+Contiene caffeina
+Copertura
+Correttivi
+Caratterizzazione del valore nutritivo
+Crema di marroni
+Crostacei
+Crosta del formaggio (marchiare)
+Crusca
+Cumino
+Curry
+Data di confezionamento
+Datazione
+Decolorazione del vino
+Denominazione di fantasia
+Denominazione specifica
+Denominazioni di provenienza
+Deposito
+Derrate alimentari a base di proteine
+vegetali
+Derrate alimentari ammesse
+Derrate alimentari aromatizzate
+Derrate alimentari contenenti estratto
+di malto
+Derrate alimentari per
+l’approvvigionamento di energia
+Derrate alimentari per un’alimentazione
+mirante al controllo
+del peso
+Derrate alimentari per persone con un
+elevato fabbisogno
+nutritivo o energetico (alimenti di
+complemento)
+Derrate alimentari offerte sfuse
+
+25–27, 124
+22, 25, 26
+369
+20, 278a, 283
+3, 20, 20a, 22, 22a, 22b, 29, 30
+56, 60, 367
+17
+196c
+3
+20b
+165, 184a
+184
+
+165, 181
+165, 184
+23, 42
+
+229
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Termini
+
+Articoli
+
+Derrate ottenute con organismi modificati
+geneticamente
+Derrate ricostituite mediante diluizione
+Designazione di formaggio
+Designazione di origine
+Designazione delle bevande spiritose nei
+ristoranti
+Designazione delle derrate alimentari
+
+15, 22, 22b
+
+Designazione semplificata
+Destrosio
+Dichiarazione degli additivi
+Dichiarazione degli ingredienti
+Dichiarazione dei prodotti intermedi
+Dichiarazione dei prodotti semilavorati
+Distillato di agave
+Distillato di origine agricola
+Divieto d’inganno
+Divieto dell’assenzio
+Doppia panna
+Edulcoranti
+Elenco degli ingredienti
+Energy Drinks
+Erbe aromatiche
+Estratto di caffè (caffè solubile, caffè
+istantaneo)
+Estratto di carne
+Estratto di cicoria (cicoria solubile, cicoria
+istantanea)
+Estratto di lievito
+Estratto di malto
+Estratto di spezie
+Etichettatura delle bevande spiritose nei
+ristoranti
+Fagiolo di soia
+Faricello
+Farina
+Farina bianca
+Farina bigia
+Farina di amido
+Farina di malto
+230
+
+22, 232, 258
+75, 84, 85
+56, 60, 367
+429
+3, 19, 20, 20a–20c, 21, 22, 22a, 22b,
+23
+29
+210, 395, 400g
+8, 28, 30, 32
+20a, 28–30, 32
+35
+35
+421a, 425
+399, 400, 400a, 412, 422, 428
+19
+433, 439f
+60, 63
+169, 177
+22, 28
+184c
+29, 56, 60, 75, 99, 100, 103, 126,
+196, 258, 271, 323, 326, 357, 393b,
+420
+314, 318, 319
+126-128, 130
+316, 318, 319
+126, 129, 130, 357, 361
+139, 142, 184a
+129, 357, 360
+429
+30, 129, 133, 196a
+134
+29, 134, 135, 136, 141, 145, 148,
+154, 196, 361
+135, 140
+135, 140
+129, 364, 365
+135, 139, 142
+
+817.02
+
+O sulle derrate alimentari
+
+Termini
+
+Articoli
+
+Farina di soia
+Farina integrale
+Farina normale
+Farina semibianca
+Farina speciale
+Fecola
+Fecola di patate
+Fiocchi
+Fiocchi di cioccolato
+Fiocchi di cioccolato al latte
+Fondue
+Fondue pronta
+Formaggio
+Formaggio alla doppia panna
+Formaggio alle erbe
+Formaggio di capra
+Formaggio di pecora
+Formaggio fresco
+Formaggio fuso
+Formaggio fuso da spalmare
+Formaggio grattugiato
+Frattaglie
+Frazioni di burro
+Friscello
+Frutta
+
+Frutta a nocciolo
+Frutta con guscio
+Frutta da conserva
+Frutta da cuocere
+Frutta da tavola
+Frutta secca
+Frutti per infusione
+Fruttosio
+Funghi commestibili
+Funghi commestibili selvatici
+
+129
+135, 140
+135, 136, 140, 143, 145a, 147a
+135, 140
+136, 143
+29, 129, 364, 365
+137, 140
+134, 338, 339
+338
+339
+57
+59
+29, 50, 51, 53, 55–59, 60, 82
+55
+60
+82
+82
+53, 55
+60–62
+60, 62
+57
+124
+64, 66-68
+134
+8, 28, 29, 143, 150, 185, 211, 220,
+221, 228, 231, 236, 239, 261, 266a,
+271, 272, 274, 323, 326, 357, 366,
+376, 408a, 412, 425, 427
+185
+185
+185
+185
+185
+196
+323, 324
+177, 211, 232, 400g
+197, 199, 200, 201
+201
+
+Gazzosa
+Gelatina
+Gelatina commestibile
+Gelatina di carne
+Gelatina di formaggio fresco
+Gelatina extra
+Gelatina semplice
+
+22, 246–248, 256
+261, 266, 267, 271
+122, 126–128
+126
+53, 55
+263, 268, 271, 274
+263, 267, 271, 274
+231
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Termini
+
+Articoli
+
+Gelato
+Gelato al latte
+Gelato all’acqua
+Gelato alla doppia panna
+Gelato alla panna
+Gelato allo yogurt
+Gelato commestibile
+Gelato semifreddo
+Genetica: organismi modificati geneticamente
+Gin
+Gin distillato
+Glucosio
+Glutine
+Glutine di frumento
+Granelli di cioccolato
+Granelli di cioccolato al latte
+Grappa
+Grasso
+
+226
+223
+225
+222
+221
+229
+25, 27, 220–229
+227, 228
+15, 22, 22b, 441
+
+Grasso animale
+Grasso commestibile
+Grasso da spalmare
+Grasso lattiero da spalmare
+Grasso di cucina
+Grasso vegetale
+Guaranà
+Ice-tea
+Idromele
+Igiene
+Igienizzazione
+Imballaggi multipli
+Immagini
+Impianti
+Indicazione di provenienza, origine
+Indicazione di un’età per le bevande
+spiritose
+Indicazioni sulle derrate alimentari
+Indicazioni generale
+Indicazioni geografiche
+Ingredienti
+Ingredienti composti
+232
+
+417, 425
+417, 425
+177, 209, 210, 232, 435
+30, 134, 135, 183
+134, 135
+338
+339
+403, 425, 427
+29, 55, 59-62, 66, 74, 75, 80, 102,
+103, 105, 107–109, 122, 124, 129,
+143, 146, 150, 177, 181, 184, 221,
+225, 328, 357
+29, 102, 104, 108, 126, 352
+102–104, 106, 141, 145, 147, 153
+106–109, 266
+64, 67
+104
+29, 102, 104, 108, 126, 351, 354
+325, 326
+22c, 326
+393a, 393b
+17
+40
+22
+19, 20a, 34, 131, 168, 275
+17
+19, 56, 60, 367
+22, 22c, 374, 388
+19-23
+19, 20a, 21, 22, 22c, 23, 25-36
+19, 20, 428
+20, 20a, 22, 22a, 22b, 28, 29, 30, 32,
+33
+30
+
+817.02
+
+O sulle derrate alimentari
+
+Termini
+
+Articoli
+
+Ingredienti concentrata
+Ingredienti essiccata
+Ingredienti estranei alla carne
+Ingredienti non lattei
+Ingredienti volatili
+Insalata di formaggio
+Intolleranze
+Istruzioni per l’uso
+
+20a, 32
+20a, 32
+123
+52
+20a
+58
+30. 30a
+22, 184
+
+Kefir
+
+50, 71
+
+Latte
+
+30, 33, 38, 39, 40, 41, 42, 43, 45, 48,
+49, 50, 51, 53, 56, 60, 63, 69, 70, 71,
+73, 75, 76, 77, 79, 80, 82, 106,129,
+143, 145, 146, 147, 150, 152, 154,
+183, 184a, 220, 221, 228, 250, 251,
+266b, 333, 334, 340, 342, 353, 355,
+422
+50, 69
+50
+43, 76
+76
+76
+38, 39, 47, 56
+82
+82
+82
+77
+77, 80, 221, 326
+43–45, 48, 76, 333, 334
+76
+76
+77, 145, 147
+43, 76
+76
+
+Latte acidificato
+Latte acidulato
+Latte arricchito di grasso
+Latte condensato, concentrato
+Latte condensato zuccherato
+Latte crudo
+Latte di altri mammiferi
+Latte di capra
+Latte di pecora
+Latte disidratato
+Latte in polvere
+Latte intero
+Latte intero concentrato, condensato
+Latte intero condensato zuccherato
+Latte intero in polvere
+Latte parzialmente scremato
+Latte parzialmente scremato condensato,
+zuccherato
+Latte pastorizzato
+Latte pronto al consumo
+Latte riscaldato a temperatura ultra alta
+Latte scremato
+Latte scremato condensato, zuccherato
+Latte semiscremato
+Latte, specie
+Latte speciale
+Latte sterilizzato
+Latte trattato termicamente
+
+41, 42, 48, 56, 228
+40–43, 45
+40–42
+43, 76
+76
+43
+82
+39, 41, 46, 54, 55, 58
+41, 42
+41, 48
+233
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Termini
+
+Articoli
+
+Latte vaccino
+Latticello
+Lattosio
+Lavorazione
+Leguminose
+Lievito
+Lievito compresso
+Lievito di panetteria
+Lievito di panetteria liquido
+Lievito di panetteria secco
+Lievito di panetteria secco instant
+Lingue ufficiali
+Liquore alla crema
+Liquore all’uovo
+Liquori
+Locali
+
+38
+56, 72, 75, 250-252
+30, 33, 73, 170, 177, 212
+15, 16, 22, 22b, 54, 75, 118
+25, 133, 134, 188, 196c
+10, 54, 71, 129, 361, 394, 407
+148, 149
+143, 148, 149
+148, 149
+148, 149
+148, 149
+21
+422
+422, 425
+422, 425
+17
+
+Macadamia
+Malto
+Maltodestrina
+Maltosio
+Mandorle
+Margarina
+Margarina mezzo grassa
+Marmellata
+Marmellata di panetteria
+Marmellata-gelatina
+Marzapane
+Mascarpone
+Massa di cacao
+Mate
+Materiale d’imballaggio
+Materie prime
+
+30
+139, 142, 315, 361
+137a
+213
+30, 185
+67, 106–109, 145, 147, 266
+107
+264, 266, 269, 274
+266a
+264
+219
+53
+328, 331, 332, 335, 354
+322
+17
+5, 16, 20, 22a, 67, 100, 101, 213,
+317, 394, 395, 435
+114, 115
+205, 206, 315, 413
+20a, 22, 22c, 374, 388
+20a, 184c, 234, 238, 245, 249, 253,
+291, 299, 304, 308, 327, 377a, 432d
+20a, 219a, 249, 322, 325, 327, 432b,
+432d
+20a, 247, 249, 432b, 432d
+1, 6, 167, 176, 184, 275c, 284
+398
+28, 357
+57
+
+Maionese
+Melassa
+Menzione «contiene alcool»
+Menzione «contiene anidride carbonica»
+Menzione «contiene caffeina»
+Menzione «contiene chinina»
+Menzioni pubblicitarie
+Mescita della birra
+Mescolanze di spezie
+Mescolanze di formaggi
+234
+
+817.02
+
+O sulle derrate alimentari
+
+Termini
+
+Articoli
+
+Mescolanze di grassi commestibili
+Mescolanze di oli commestibili
+Mescolanze di tè di erbe
+Mescolanze di tè di frutta
+Mescolanze prodottesi inavvertitamente
+Mezza panna
+Mezza panna in polvere
+Microrganismi
+
+Miele centrifugato
+Miele con parti di favi
+Miele di fiori
+Miele di mielata
+Miele in favi o dischi
+Miele per industria
+Miele per pasticceria
+Miele scolato
+Miele torchiato
+Minarina
+Minestra
+Mosto d’uva
+Mosto d’uva pastorizzato
+
+103, 104
+100
+323, 324
+323, 324
+30a
+63
+77
+10, 12, 13, 15, 22b, 63, 69, 70, 73,
+159, 441
+8, 25, 33, 146, 147, 202, 203, 204,
+206, 220, 236, 258, 271, 393, 400g,
+422, 423, 434
+204
+204
+204
+204
+204
+204
+204
+204
+204
+106-109, 145, 147, 266
+126, 129, 130, 131, 174
+375
+374
+
+Nettare di frutta
+Nocciole
+Noci comuni
+Noci del Brasile
+Noci di acagiù
+Noci di pecan
+Nome di sorta
+
+235, 236
+30, 185
+30, 185
+30, 185
+30
+30
+56, 60
+
+Olio
+
+29, 98, 99, 100, 101, 109, 196, 197,
+300, 351, 352, 357, 420, 421
+101
+98, 99, 100, 101, 106, 114, 115, 116,
+141, 149, 153, 271
+29, 99, 100
+300, 420, 421
+29, 101
+101
+29, 100
+15, 22, 22b, 441
+424, 425
+
+Miele
+
+Olio allo stato naturale
+Olio commestibile
+Olio d’oliva
+Olio essenziale
+Olio idrogenato
+Olio spremuto a freddo
+Olio vegetale
+Organismi modificati geneticamente
+Ouzo
+
+235
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Termini
+
+Articoli
+
+Ovoprodotti
+Paese di produzione
+
+106, 156, 158, 161, 220
+22, 22a, 23, 160, 373, 428, 429, 441,
+disposizioni finali
+138, 143, 175, 266
+145
+145
+145
+138
+145
+145
+143-145
+43, 60, 63, 65, 66, 70, 72, 123, 221,
+228, 333, 334
+63, 65
+63
+63
+63
+77, 221
+63
+122
+
+Pane
+Pane al latte
+Pane bianco
+Pane bigio
+Pane grattugiato
+Pane integrale
+Pane semibianco
+Pane speciale
+Panna
+Panna acidula
+Panna addensata
+Panna da caffè
+Panna da montare
+Panna in polvere
+Panna intera
+Parti del corpo di animali improprie al
+consumo
+Pasta per tartufi
+Paste alimentari
+Paste alimentari all’uovo
+Paste per glassare con acqua
+Paste per glassare grasse
+Pastis
+Pastorizzazione
+Patate
+Persipane
+Persone malate
+Pesci
+Piante per infusione
+Pistacchi
+Polline di fiori
+Polline involucro, modificato meccanicamente
+Polvere di latticello
+Polvere per budini, creme
+Polvere per gelati
+Polvere per la preparazione di acqua
+gassata
+Polvere per la preparazione di acque
+minerali artificiali
+Polvere per la preparazione di bevande
+analcoliche
+236
+
+219
+152, 154, 175, 153
+153, 154
+356
+356
+424, 425
+13, 40, 56, 152, 195
+150, 173, 188-190
+219
+18
+30, 29, 121, 123, 125
+323, 324
+30, 185, 219
+206d
+206d
+78
+151
+228
+294
+292
+254
+
+817.02
+
+O sulle derrate alimentari
+
+Termini
+
+Articoli
+
+Polvere per la preparazione di una
+gazzosa
+Pralinés
+Preparati proteici e aminoacidi
+Preparazioni di formaggio
+Preparazioni di formaggio fuso
+Preparazioni di proseguimento
+Preparazioni di spezie
+Preparazioni per lattanti
+Preserva i denti
+Pressioni della birra
+Procedimento di produzione
+Procedimento di trattamento
+Procedimento per acqua potabile
+Prodotti a base di carne
+Prodotti a base di sevo
+Prodotti con aggiunta di formaggio
+Prodotti da spalmare sul pane
+Prodotti del luppolo
+Prodotti di latte
+
+256
+
+Pubblicità
+Purea di pomodoro
+
+347-349
+184
+58
+61, 62
+165, 169, 182
+28, 357, 359
+165, 182
+176
+398
+16, 134, 166, 395, 400e
+11–14, 141
+276
+126-128, 130
+122
+58
+266
+394
+49, 50, 51, 52, 60, 78, 82, 106, 146,
+220, 221, 250, 422
+78
+133, 134, 140, 141, 146, 150, 152–
+154
+5, 11, 16, 35
+15, 22, 22b, 441
+22, 25, 27, 28
+184
+5, 35, 124
+196d
+196c
+196c
+29, 45, 79, 182
+196c
+19, 33, 163, 204, 280, 320, 371, 372,
+374, 375
+19, 37, 283
+260
+
+Quark
+
+53, 55
+
+Radiazioni ionizzanti
+Raffigurazioni
+
+14, 22
+19, 20b, 37a, 131, 219, 275c, 278a,
+324
+17
+
+Prodotti di latte in polvere
+Prodotti di macinazione
+Prodotti intermedi
+Prodotti OMG
+Prodotti preimballati
+Prodotti ricchi di carboidrati
+Prodotti semilavorati
+Prodotti surrogati della carne
+Proteine di cereali
+Proteine di legumi
+Proteine del latte
+Proteine vegetali
+Provenienza
+
+Recipienti
+
+237
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Termini
+
+Articoli
+
+Refrigerazione
+Refrigerazione d’uova
+Regime della notifica
+Ricotta
+Riscaldamento
+Ristorante
+Rum
+
+12, 38, 152, 159
+159
+37
+75
+13, 40
+429
+413, 425, 427
+
+Sale commestibile
+
+25, 54, 60, 66, 75, 106, 107, 109,
+114, 126, 127, 129, 130, 143, 153,
+196, 258, 357, 358, 359, 361-364,
+435
+361, 362
+361
+363
+363
+6, 20a, 181, 182, 183, 184, 184a,
+184b, 184c
+130
+129, 130
+116, 117
+129
+376, 377a
+366
+239–241
+209
+239-242
+29, 177, 209, 211, 395
+208
+74
+30, 188, 258
+293, 398
+328, 354
+134
+30, 114, 171, 364
+30
+122
+11
+54, 305–308, 378, 380-382, 384–386,
+422, 434, 435
+305, 307, 308
+380, 409
+379–381
+379, 380, 381
+73, 74, 250, 251, 253, 258, 434
+67, 73, 75
+
+Sale commestibile con speciali aggiunte
+Sale con spezie
+Sale da tavola
+Sale marino
+Sale minerali
+Salsa d’arrosto
+Salsa di soia
+Salsa per insalata
+Salse
+Sangria
+Schiller
+Sciroppo con aromi
+Sciroppo d’amido
+Sciroppo di frutta
+Sciroppo di glucosio
+Sciroppo di zucchero intervertito
+Scotta
+Sedano
+Seltz
+Semi di cacao
+Semola
+Senape
+Sesamo, semi
+Sevo
+Sicurezza igienico-batteriologica
+Sidro
+Sidro analcolico
+Sidro di mele
+Sidro diluito
+Sidro spumante
+Siero di latte
+Siero di latte acidulo
+238
+
+817.02
+
+O sulle derrate alimentari
+
+Termini
+
+Articoli
+
+Siero di latte acidulo in polvere
+Siero di latte in polvere
+Soft Ice
+Soia
+Solfiti
+Sorbetto
+Sostanze ausiliare per la lavorazione
+Sostanze essenziali
+Sostanze estranee
+Sostanze volatili
+Specialità
+Specie animali ammesse
+Specie di cereali
+Spezie
+
+78
+78
+227
+154, 173, 188
+30, 30a
+224
+15, 16, 22, 22b, 54, 75, 118
+6, 20a
+9, 441
+31, 306, 401–404, 408, 409, 413
+194
+121
+29, 132, 134, 145
+8, 20a, 28, 29, 54, 56, 58, 60, 62, 75,
+99, 103, 114, 126, 129, 146, 150,
+196, 258, 271, 300, 323, 357, 360,
+361, 364, 376, 376a, 377, 393b, 434,
+435
+13, 40–42, 48, 152, 195
+53
+171
+169, 175
+29, 258, 271, 274
+258, 259
+20a, 29, 150, 231–236, 239, 240,
+241, 242, 243, 244, 245, 246, 248,
+250, 261, 266, 390, 392, 435
+233
+386–388
+
+Sterilizzare
+Succedanei del caglio
+Succedanei del sale commestibile
+Succedanei dello zucchero
+Succo di bietole rosse
+Succo di carote
+Succo di frutta
+Succo di frutta a granelli
+Succo di frutta a granelli in fase di
+fermentazione
+Succo di frutta concentrato
+Succo di frutta diluito
+Succo di frutta disidratato
+Succo di pomodori
+Succo di sedano
+Succo di verdura
+Succo di verdura concentrato
+Succo di verdura diluito
+Succo di verdura disidratato
+Succo d’uva
+Surgelazione
+Surrogati di caffè
+Taglio
+Taglio del vino
+Tartufo
+
+231, 232
+231, 232, 234
+231–233
+258
+258
+29, 257, 258, 259, 260
+257, 258, 260
+257, 258, 260
+257
+375
+11, 22, 125, 152, 195
+315, 317, 319, 326
+370, 371, 400f
+371
+219
+239
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Termini
+
+Articoli
+
+Tè
+Tè decaffeinato (senza caffeina)
+Tè del Paraguay
+Tè nero
+Tè verde
+Tempeh
+Temperature massime per la carne e i
+prodotti a base di carne
+Tenore alcolico di bevande alcoliche
+
+320, 322, 323, 324, 326, 327
+321
+322
+320, 323, 324
+320
+196a
+125
+
+Tenore alcolico di bevande analcoliche
+Tenore alcolico, aumento
+Test di mercato
+Tofu
+Trasporto
+Trattamento
+
+Trattamento termico
+Trattamenti fisici
+Trattato internazionale
+Treccia al burro
+Tritello
+Unità
+Uova
+
+22, 22c, 25, 366, 368, 370, 374, 375,
+376, 376a, 377, 379, 383, 386, 388,
+390, 393b, 396, 399, 400c, 400j, 402,
+403, 410, 417, 422, 425, 429, 432a,
+435, 437
+232, 240, 247, 251, 295, 297, 300,
+302, 306, 309
+370
+4
+196a
+11, 17, 125, 191, 276, 433
+5, 14, 19, 22, 38, 40, 48, 54, 56, 101,
+118, 119, 123, 141, 152, 197, 271,
+272, 275, 278, 281-283, 285, 368,
+416, 439
+13, 20a, 39, 41, 50, 63, 67, 69, 80, 82
+14
+19, 20
+145
+133, 134, 140, 141, 146, 150, 152,
+153, 154
+
+Uova che non provengono da galline
+Uova con difetti
+Uova di anitra
+Uova di gallina
+Uova fissurate
+Uova incubate
+
+22, 27
+30, 33, 129, 146, 147, 150, 152, 154,
+155, 157, 158, 159, 160, 161, 163,
+164
+163
+158
+163
+114, 157
+158
+158
+
+Valore nutritivo, aggiunta di additivi
+Vegane
+Vegetaliane
+Vegetariane
+Verdura
+
+6
+33
+33
+33, 196d
+25, 28, 29, 126, 129, 152, 154, 188,
+
+240
+
+817.02
+
+O sulle derrate alimentari
+
+Termini
+
+Articoli
+
+Vino aromatizzato
+Vino da tavola
+Vino di bacche
+Vino di frutti
+Vino frizzante
+Vino liquoroso
+Vino nostrano
+Vino spumante
+Vino spumante di frutti
+Vino, aggiunta di zucchero
+Vino-mosto
+Vitamine
+Vodka
+
+189, 191–194, 257, 258, 323
+196
+377, 377a
+295
+296-299
+426
+403, 425
+29, 54, 271, 364, 366–373, 376, 377,
+401, 422, 423, 434, 435, 441
+377, 377a
+372
+389, 390, 392
+389–393
+366, 368, 372, 376
+371, 366
+372
+366, 368, 372, 373, 376, 377a, 391
+391
+370
+374
+6, 20a, 181–184c
+416, 425
+
+Whisky
+
+407, 425, 427
+
+Yerba
+Yogurt
+Yogurt in polvere
+
+322
+55, 70, 229
+78, 80
+
+Ziger
+Zucchero
+Zucchero caramellato (caramello)
+Zucchero d’amido
+Zucchero d’uva
+Zucchero di frutta
+Zucchero di latte
+Zucchero di malto
+Zucchero gelificante
+Zucchero greggio
+Zucchero in tavolette
+Zucchero intervertito liquido
+Zucchero vanigliato
+Zucchero vanillinato
+Zurra
+
+75
+29, 106, 207segg
+215a, 400g
+141, 209
+210, 350
+211
+212
+213
+214
+207
+217
+208
+215
+215
+376, 377a
+
+Verdura essiccata
+Vermut (vino vermut)
+Vermut analcolico
+Vermut analcolico diluito
+Vielle prune
+Vinaccia
+Vino
+
+241
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Indice
+Titolo primo: Disposizioni generali
+Capitolo primo: Campo d’applicazione ed esigenze
+per le derrate alimentari
+Campo d’applicazione ................................................................... Art. 1
+Esigenze generali ........................................................................... Art. 2
+Derrate alimentari ammesse .......................................................... Art. 3
+Test di mercato .............................................................................. Art. 4
+Materie prime, prodotti intermedi e semilavorati .......................... Art. 5
+Aggiunta di sostanze essenziali o fisiologicamente utili alle derrate alimentari ....................................................................... Art. 6
+
+Capitolo 2: Sostanze e microorganismi
+Componenti.................................................................................... Art. 7
+Additivi .......................................................................................... Art. 8
+Sostanze estranee ........................................................................... Art. 9
+Microorganismi............................................................................ Art. 10
+
+Capitolo 3: Procedimenti di trattamento e tecnologia
+alimentare
+Surgelazione ................................................................................ Art. 11
+Refrigerazione.............................................................................. Art. 12
+Trattamenti termici ...................................................................... Art. 13
+Altri trattamenti fisici .................................................................. Art. 14
+Organismi modificati geneticamente e prodotti derivati ............. Art. 15
+Sostanze ausiliarie per la lavorazione.......................................... Art. 16
+
+Capitolo 4: Disposizioni sull’igiene
+Igiene ........................................................................................... Art. 17
+Persone malate in contatto con derrate alimentari....................... Art. 18
+
+Capitolo 5: Indicazioni sulle derrate alimentari (caratterizzazione)
+Sezione 1: Disposizioni generali
+Divieto d’inganno ........................................................................ Art. 19
+Denominazione specifica............................................................. Art. 20
+Indicazioni quantitative di ingredienti ....................................... Art. 20a
+Derrate alimentari aromatizzate................................................. Art. 20b
+242
+
+O sulle derrate alimentari
+
+817.02
+
+Caratterizzazione delle derrate alimentari ....................................Art. 21
+Indicazioni per le derrate alimentari preimballate........................Art. 22
+Paese di produzione ....................................................................Art. 22a
+Bevande alcoliche dolci..............................................................Art. 22c
+Indicazioni per le derrate alimentari offerte sfuse ........................Art. 23
+......................................................................................................Art. 24
+
+Sezione 2: Datazione
+Data minima di conservabilità, data di consumo..........................Art. 25
+Datazione ......................................................................................Art. 26
+
+Sezione 3: Partita
+......................................................................................................Art. 27
+
+Sezione 4: Dichiarazione della composizione di derrate alimentari
+Elenco degli ingredienti................................................................Art. 28
+Dichiarazione degli ingredienti ....................................................Art. 29
+Dichiarazione degli ingredienti composti.....................................Art. 30
+Dichiarazione di mescolanze prodottesi inavvertitamente .........Art. 30a
+Dichiarazione dell’acqua e delle sostanze volatili........................Art. 31
+Dichiarazione di ingredienti concentrati od essiccati ...................Art. 32
+«Vegetariano», «vegano» .............................................................Art. 33
+......................................................................................................Art. 34
+Dichiarazione dei prodotti intermedi e semilavorati ....................Art. 35
+
+Sezione 5: Caratterizzazione del valore nutritivo
+......................................................................................................Art. 36
+
+Capitolo 6: Disposizioni comuni sulle bevande alcoliche
+Pubblicità per le bevande alcoliche ..............................................Art. 37
+Consegna di bevande alcoliche ..................................................Art. 37a
+
+Capitolo 7: Regime della notifica
+....................................................................................................Art. 37b
+
+Titolo secondo: Disposizioni speciali
+Capitolo primo: Latte
+Sezione 1: Definizioni
+......................................................................................................Art. 38
+
+243
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Sezione 2: Esigenze minime e caratteristiche
+di composizione
+Latte crudo ................................................................................... Art. 39
+Latte pronto al consumo, trattamenti ........................................... Art. 40
+Trattamento successivo al trattamento termico del latte.............. Art. 41
+Consegna di latte pronto al consumo........................................... Art. 42
+Categorie di tenori di grasso permesse nel latte pronto al
+consumo....................................................................................... Art. 43
+Esigenze minime del latte intero.................................................. Art. 44
+Modifiche del tenore permesse.................................................... Art. 45
+
+Sezione 3: Caratterizzazione
+Denominazioni specifiche per il latte .......................................... Art. 46
+Latte crudo ................................................................................... Art. 47
+Latte pronto al consumo .............................................................. Art. 48
+
+Capitolo 2: Prodotti di latte
+Sezione 1: Esigenze generali
+Definizione .................................................................................. Art. 49
+Trattamento termico..................................................................... Art. 50
+Caratterizzazione ......................................................................... Art. 51
+Prodotti di latte con ingredienti non lattei ................................... Art. 52
+
+Sezione 2: Formaggio
+Definizioni ................................................................................... Art. 53
+Sostanze ausiliarie per la lavorazione e procedimenti ................. Art. 54
+Categorie di tenore di grasso e di consistenza ............................. Art. 55
+Caratterizzazione ......................................................................... Art. 56
+Altre disposizioni....................................................................... Art. 56a
+
+Sezione 3: Prodotti di formaggio
+Formaggio grattugiato e mescolanze di formaggi ....................... Art. 57
+Preparazioni di formaggio ........................................................... Art. 58
+Fondue pronta, chips di formaggio .............................................. Art. 59
+Formaggio fuso e formaggio fuso da spalmare ........................... Art. 60
+Preparazioni di formaggio fuso ................................................... Art. 61
+Caratterizzazione di formaggio fuso, formaggio fuso da
+spalmare e preparazioni di formaggio fuso ................................. Art. 62
+
+244
+
+O sulle derrate alimentari
+
+817.02
+
+Sezione 4: Panna
+Sezione 5: Burro, prodotti del burro, preparazioni
+al burro, grassi lattieri da spalmare
+Definizioni ....................................................................................Art. 64
+Burro di panna dolce e burro acidulato ........................................Art. 65
+Esigenze minime e caratteristiche di composizione .....................Art. 66
+Denominazioni specifiche ............................................................Art. 67
+Ulteriori caratterizzazioni .............................................................Art. 68
+Conservazione ............................................................................Art. 68a
+
+Sezione 6: Latte acidulato, latte acidificato, yogurt, kefir,
+latticello
+Latte acidulato, latte acidificato....................................................Art. 69
+Yogurt...........................................................................................Art. 70
+Kefir..............................................................................................Art. 71
+Latticello, latticello acidulato .......................................................Art. 72
+
+Sezione 7: Siero di latte, scotta
+Siero di latte..................................................................................Art. 73
+Scotta ............................................................................................Art. 74
+
+Sezione 8: Ziger
+Ziger .............................................................................................Art. 75
+
+Sezione 9: Latte concentrato, latte in polvere, prodotti di
+latte in polvere, proteina del latte
+Latte concentrato ..........................................................................Art. 76
+Latte in polvere.............................................................................Art. 77
+Prodotti di latte in polvere ............................................................Art. 78
+Proteina del latte ...........................................................................Art. 79
+Caratterizzazione ..........................................................................Art. 80
+
+...
+......................................................................................................Art. 81
+
+Capitolo 3: Latte e prodotti di latte di altri mammiferi
+......................................................................................................Art. 82
+................................................................................................Art. 83–92
+
+Capitolo 4 ...
+................................................................................................Art. 93–97
+
+245
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Capitolo 5: Olio commestibile e grasso commestibile
+Sezione 1: Olio commestibile
+Definizioni ................................................................................... Art. 98
+Esigenze minime e caratteristiche di composizione .................... Art. 99
+Denominazione specifica........................................................... Art. 100
+Ulteriore caratterizzazione......................................................... Art. 101
+
+Sezione 2: Grasso commestibile
+Definizione ................................................................................ Art. 102
+Esigenze minime e caratteristiche di composizione .................. Art. 103
+Denominazione specifica........................................................... Art. 104
+Ulteriore caratterizzazione......................................................... Art. 105
+
+Capitolo 6: Margarina, minarina, grasso da spalmare
+Definizione ................................................................................ Art. 106
+Esigenze minime e caratteristiche di composizione .................. Art. 107
+Denominazione specifica........................................................... Art. 108
+Ulteriore caratterizzazione......................................................... Art. 109
+..........................................................................................Art. 110 a 113
+
+Capitolo 7: Mayonnaise, salsa per insalata
+Sezione 1: Mayonnaise, mayonnaise per insalata
+Definizione ................................................................................ Art. 114
+Esigenze minime e caratteristiche di composizione .................. Art. 115
+
+Sezione 2: Salsa per insalata
+Definizione ................................................................................ Art. 116
+Esigenze minime e caratteristiche di composizione .................. Art. 117
+
+Capitolo 8: Carne, prodotti a base di carne
+Sezione 1: Definizioni
+Carne.......................................................................................... Art. 118
+Prodotti a base di carne.............................................................. Art. 119
+................................................................................................... Art. 120
+
+Sezione 2: Materie prime
+Specie animali ammesse ............................................................ Art. 121
+Parti del corpo di animali improprie al consumo....................... Art. 122
+
+246
+
+O sulle derrate alimentari
+
+817.02
+
+Sezione 3: Caratterizzazione delle carne e dei prodotti a
+base di carne
+Denominazione specifica............................................................Art. 123
+Ulteriore caratterizzazione..........................................................Art. 124
+
+Sezione 4: Lavorazione, trattamento e conservazione
+... .................................................................................................Art. 125
+
+Capitolo 9: Estratto di carne, brodi di carne, gelatina
+e gelatina commestibile
+Definizioni ..................................................................................Art. 126
+Esigenze minime e caratteristiche di composizione ...................Art. 127
+Caratterizzazione ........................................................................Art. 128
+
+Capitolo 10: Condimento, brodo, minestra, salsa
+Definizioni ..................................................................................Art. 129
+Esigenze minime e caratteristiche di composizione ...................Art. 130
+Caratterizzazione ........................................................................Art. 131
+
+Capitolo 11: Cereali e leguminose,
+prodotti di macinazione
+Cereali.........................................................................................Art. 132
+Leguminose ................................................................................Art. 133
+Prodotti di macinazione ..............................................................Art. 134
+Farina normale............................................................................Art. 135
+Farina speciale ............................................................................Art. 136
+Fecola, amido .............................................................................Art. 137
+Maltodestrina ............................................................................Art. 137a
+Pane grattugiato ..........................................................................Art. 138
+Malto, farina di malto, estratto di malto .....................................Art. 139
+
+Sezione 2: Esigenze minime e caratteristiche
+di composizione
+....................................................................................................Art. 140
+
+Sezione 3: Procedimenti di trattamento
+....................................................................................................Art. 141
+
+Sezione 4: Caratterizzazione
+....................................................................................................Art. 142
+
+247
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Capitolo 12: Pane, articoli di panetteria e
+di biscotteria
+Sezione 1: Pane
+Definizioni ................................................................................. Art. 143
+Caratteristiche di composizione................................................. Art. 144
+Denominazione specifica........................................................... Art. 145
+Ulteriore caratterizzazione....................................................... Art. 145a
+
+Sezione 2: Prodotti di panetteria e di biscotteria
+Definizioni ................................................................................. Art. 146
+Denominazione specifica........................................................... Art. 147
+Ulteriore caratterizzazione....................................................... Art. 147a
+
+Capitolo 13: Lievito di panetteria
+Definizioni ................................................................................. Art. 148
+Esigenze minime e caratteristiche di composizione .................. Art. 149
+
+Capitolo 14: Budini e creme
+Budini e creme........................................................................... Art. 150
+Polveri per budini o per creme................................................... Art. 151
+
+Capitolo 15: Paste alimentari
+Definizioni ................................................................................. Art. 152
+Esigenze minime e caratteristiche di composizione .................. Art. 153
+Denominazione specifica........................................................... Art. 154
+
+Capitolo 16: Uova e ovoprodotti
+Sezione 1: Definizioni
+Uova........................................................................................... Art. 155
+Ovoprodotti................................................................................ Art. 156
+
+Sezione 2: Uova di gallina
+Esigenze minime........................................................................ Art. 157
+Uova con difetti ......................................................................... Art. 158
+Conservazione............................................................................ Art. 159
+Caratterizzazione ....................................................................... Art. 160
+
+Sezione 3: Ovoprodotti
+Esigenze minime e caratteristiche di composizione .................. Art. 161
+Caratterizzazione ....................................................................... Art. 162
+
+248
+
+O sulle derrate alimentari
+
+817.02
+
+Sezione 4: Prescrizioni speciali
+Uova che non provengono da galline .........................................Art. 163
+Coloranti ammessi ......................................................................Art. 164
+
+Capitolo 17: Alimenti speciali
+Sezione 1: Disposizioni generali
+Definizione .................................................................................Art. 165
+Esigenze generali........................................................................Art. 166
+Menzioni pubblicitarie................................................................Art. 167
+....................................................................................................Art. 168
+Caratterizzazione ........................................................................Art. 169
+
+Sezione 2: Disposizioni speciali
+Alimenti poveri di lattosio o privi di lattosio .............................Art. 170
+Alimenti poveri di sodio e rigorosamente poveri di sodio,
+succedanei del sale commestibile ...............................................Art. 171
+Alimenti poveri di proteine ........................................................Art. 172
+Alimenti privi di glutine .............................................................Art. 173
+Alimenti di valore energetico ridotto e debole ...........................Art. 174
+Alimenti con tenore ridotto di carboidrati ..................................Art. 175
+Alimenti privi di zucchero..........................................................Art. 176
+Alimenti adatti per diabetici .......................................................Art. 177
+....................................................................................................Art. 178
+Alimenti arricchiti di proteine ....................................................Art. 179
+Alimenti ricchi di fibre alimentari ..............................................Art. 180
+Derrate alimentari per un’alimentazione mirante al controllo del peso .............................................................................Art. 181
+Alimenti per lattanti e alimenti di proseguimento ......................Art. 182
+Alimenti per lo svezzamento a base di cereali e altre pappe
+di complemento per lattanti e bambini in tenera età...................Art. 183
+Alimenti per persone con un elevato fabbisogno nutritivo
+o energetico (alimenti di complemento).....................................Art. 184
+Alimenti contenenti estratto di malto .......................................Art. 184a
+Integratori alimentari ................................................................Art. 184b
+Bevande speciali contenenti caffeina ........................................Art.184c
+
+249
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Capitolo 18: Frutta e verdura
+Sezione 1: Frutta
+Definizioni ................................................................................. Art. 185
+Denominazione specifica........................................................... Art. 186
+Tolleranza per difetti.................................................................. Art. 187
+
+Sezione 2: Verdura
+Definizione ................................................................................ Art. 188
+Esigenze minime........................................................................ Art. 189
+Denominazione specifica........................................................... Art. 190
+Deposito, trasporto, vendita ....................................................... Art. 191
+Tolleranza per difetti.................................................................. Art. 192
+Bagnatura................................................................................... Art. 193
+
+Sezione 3: Conserve di frutta e conserve di verdura
+Definizioni ................................................................................. Art. 194
+Procedimenti ammessi, conservazione ...................................... Art. 195
+Esigenze minime e caratteristiche di composizione .................. Art. 196
+
+Capitolo 18a: Tofu, bevanda di soia, tempeh e altri
+prodotti a base di proteine vegetali
+Sezione 1: Tofu, bevanda di soia, tempeh
+Definizioni ............................................................................... Art. 196a
+Sostanze coagulanti ................................................................. Art. 196b
+
+Sezione 2: Altri prodotti a base di proteine vegetali
+Definizione ...............................................................................Art. 196c
+Denominazione specifica......................................................... Art. 196d
+
+Capitolo 19: Funghi commestibili
+Definizioni ................................................................................. Art. 197
+................................................................................................... Art. 198
+Denominazione specifica........................................................... Art. 199
+Ulteriore caratterizzazione......................................................... Art. 200
+Disposizioni esecutive ............................................................... Art. 201
+
+250
+
+O sulle derrate alimentari
+
+817.02
+
+Capitolo 20: Miele, melassa, pappa reale,
+polline di fiori
+Sezione 1: Miele
+Definizione .................................................................................Art. 202
+Esigenze minime e caratteristiche di composizione ...................Art. 203
+Denominazione specifica............................................................Art. 204
+
+Sezione 2: Melassa
+Definizione .................................................................................Art. 205
+Denominazione specifica............................................................Art. 206
+
+Sezione 3: Pappa reale
+Definizione ...............................................................................Art. 206a
+Denominazione specifica..........................................................Art. 206b
+Esigenze minime e caratteristiche di composizione .................Art. 206c
+
+Sezione 4: Polline di fiori
+..................................................................................................Art. 206d
+
+Capitolo 21: Sorte di zuccheri
+Sezione 1: Definizioni, esigenze minime e caratteristiche
+di composizione
+Sorte di zuccheri .......................................................................Art. 206e
+Zucchero .....................................................................................Art. 207
+Zucchero intervertito liquido e sciroppo di zucchero intervertito..........................................................................................Art. 208
+Sciroppo di glucosio, sciroppo di glucosio-fruttosio,
+sciroppo di fruttosio-glucosio e sciroppo di glucosio essiccato, sciroppo di glucosio-fruttosio essiccato, sciroppo di
+fruttosio-glucosio essiccato ........................................................Art. 209
+Zucchero d’uva (glucosio o destrosio) .......................................Art. 210
+Zucchero di frutta (fruttosio) ......................................................Art. 211
+Zucchero di latte (lattosio)..........................................................Art. 212
+Zucchero di malto (maltosio) .....................................................Art. 213
+Zucchero gelificante ...................................................................Art. 214
+Zucchero vanigliato, zucchero vanillinato..................................Art. 215
+Zucchero caramellato (caramello) ............................................Art. 215a
+
+Sezione 2: Caratterizzazione
+....................................................................................................Art. 216
+
+251
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Sezione 3: Sorte di zuccheri in tavolette
+................................................................................................... Art. 217
+
+Capitolo 22: Articoli di confetteria e dolciumi
+Definizioni ................................................................................. Art. 218
+Esigenze minime e caratteristiche di composizione ................ Art. 218a
+Denominazione specifica........................................................... Art. 219
+Ulteriore caratterizzazione....................................................... Art. 219a
+
+Capitolo 22: Gelati
+Sezione 1: Definizioni, esigenze minime e caratteristiche
+di composizione
+Gelati.......................................................................................... Art. 220
+Gelato alla panna ....................................................................... Art. 221
+Gelato alla doppia panna ........................................................... Art. 222
+Gelato al latte............................................................................. Art. 223
+Sorbetto...................................................................................... Art. 224
+Gelato all’acqua ......................................................................... Art. 225
+Gelato......................................................................................... Art. 226
+Gelato semifreddo...................................................................... Art. 227
+Polveri per gelati, preparati, liquidi per la fabbricazione di
+gelati .......................................................................................... Art. 228
+
+Sezione 2: Caratterizzazione
+... ................................................................................................ Art. 229
+................................................................................................... Art. 230
+
+Capitolo 24: Succo di frutta, nettare di frutta
+Sezione 1: Succo di frutta
+Definizioni ................................................................................. Art. 231
+Esigenze minime e caratteristiche di composizione .................. Art. 232
+Denominazione specifica........................................................... Art. 233
+Ulteriore caratterizzazione......................................................... Art. 234
+
+Sezione 2: Nettare di frutta
+Definizione ................................................................................ Art. 235
+Esigenze minime e caratteristiche di composizione .................. Art. 236
+Denominazione specifica........................................................... Art. 237
+Ulteriore caratterizzazione......................................................... Art. 238
+
+252
+
+O sulle derrate alimentari
+
+817.02
+
+Capitolo 25: Sciroppo di frutta, sciroppo con aromi,
+bevanda da tavola, gazosa, polvere e concentrato per
+la preparazione di bevande analcoliche
+Sezione 1: Sciroppo di frutta, sciroppo con aromi
+Definizioni ..................................................................................Art. 239
+Esigenze minime e caratteristiche di composizione ...................Art. 240
+Denominazione specifica............................................................Art. 241
+
+Sezione 2: Bevanda da tavola con succo di frutta
+Definizione .................................................................................Art. 242
+Esigenze minime e caratteristiche di composizione ...................Art. 243
+Denominazione specifica............................................................Art. 244
+Ulteriore caratterizzazione..........................................................Art. 245
+
+Sezione 3: Gazosa
+Definizione .................................................................................Art. 246
+Esigenze minime e caratteristiche di composizione ...................Art. 247
+Denominazione specifica............................................................Art. 248
+Ulteriore caratterizzazione..........................................................Art. 249
+
+Sezione 4: Bevanda da tavola con latte, siero di latte, latticello od altri prodotti di latte
+Definizione .................................................................................Art. 250
+Esigenze minime e caratteristiche di composizione ...................Art. 251
+Denominazione specifica............................................................Art. 252
+Ulteriore caratterizzazione..........................................................Art. 253
+
+Sezione 5: Polvere e concentrato per la preparazione di
+bevande analcoliche
+Definizione .................................................................................Art. 254
+Esigenze minime e caratteristiche di composizione ...................Art. 255
+Denominazione specifica............................................................Art. 256
+
+Capitolo 26: Succo di verdura
+Definizioni ..................................................................................Art. 257
+Esigenze minime e caratteristiche di composizione ...................Art. 258
+Denominazione specifica............................................................Art. 259
+Ulteriore caratterizzazione..........................................................Art. 260
+
+253
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Capitolo 27: Confettura, gelatina, marmellata di frutta, crema di marroni e prodotto da spalmare
+Sezione 1: Definizioni
+Confetture e gelatine.................................................................. Art. 261
+Confettura semplice e confettura extra ...................................... Art. 262
+Gelatina semplice e gelatina extra ............................................. Art. 263
+Marmellata, marmellata-gelatina............................................... Art. 264
+Crema di marroni....................................................................... Art. 265
+Prodotto da spalmare sul pane ................................................... Art. 266
+Marmellata di panetteria .......................................................... Art. 266a
+Confettura di latte .................................................................... Art. 266b
+
+Sezione 2: Esigenze minime e caratteristiche di composizione
+Confettura semplice e gelatina semplice ................................... Art. 267
+Confettura extra e gelatina extra................................................ Art. 268
+Marmellata................................................................................. Art. 269
+Crema di marroni (purea di castagne) ....................................... Art. 270
+Ingredienti ammessi................................................................... Art. 271
+
+Sezione 3: Trattamento e conservazione dei prodotti di
+partenza
+................................................................................................... Art. 272
+
+Sezione 4: Caratterizzazione
+Denominazione specifica........................................................... Art. 273
+Ulteriore caratterizzazione......................................................... Art. 274
+
+Capitolo 28: Acqua potabile, acqua sorgiva, acqua
+minerale naturale e artificiale, acqua gasata
+Sezione 1: Acqua potabile
+Definizione ................................................................................ Art. 275
+Esigenze minime...................................................................... Art. 275a
+Ghiaccio, vapore acqueo.......................................................... Art. 275b
+Caratterizzazione ......................................................................Art. 275c
+Informazioni ............................................................................ Art. 275d
+Impianti, mezzi e procedimenti per acqua potabile ................... Art. 276
+
+254
+
+O sulle derrate alimentari
+
+817.02
+
+Sezione 2: Acqua sorgiva
+Definizione .................................................................................Art. 277
+Esigenze minime e caratteristiche di composizione ...................Art. 278
+Caratterizzazione ......................................................................Art. 278a
+
+Sezione 3: Acqua minerale naturale
+Definizione e campo di applicazione .........................................Art. 279
+Esigenze minime ........................................................................Art. 280
+Trattamenti ammessi ed esigenze di purezza .............................Art. 281
+Denominazione specifica............................................................Art. 282
+Ulteriore caratterizzazione..........................................................Art. 283
+Menzione di proprietà particolari ...............................................Art. 284
+Captazione e riempimento ..........................................................Art. 285
+Controllo.....................................................................................Art. 286
+Importazioni ...............................................................................Art. 287
+
+Sezione 4: Acqua minerale artificiale
+Definizione .................................................................................Art. 288
+Requisiti minimi e caratteristiche di composizione....................Art. 289
+Denominazione specifica............................................................Art. 290
+Ulteriore caratterizzazione..........................................................Art. 291
+Polvere per la preparazione di acque minerali artificiali............Art. 292
+
+Sezione 5: Acqua gasata
+Acqua gasata...............................................................................Art. 293
+Polvere per la preparazione di acqua gasata...............................Art. 294
+
+Capitolo 29: Vermut analcolico, bitter analcolico,
+sidro analcolico, birra analcolica
+Sezione 1: Vermut analcolico
+....................................................................................................Art. 295
+
+Sezione 2: Vermut analcolico diluito
+Definizione .................................................................................Art. 296
+Esigenze minime e caratteristiche di composizione ...................Art. 297
+Denominazione specifica............................................................Art. 298
+Ulteriore caratterizzazione..........................................................Art. 299
+
+Sezione 3: Bitter analcolico
+....................................................................................................Art. 300
+
+255
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Sezione 4: Bitter analcolico diluito
+Definizione ................................................................................ Art. 301
+Esigenze minime e caratteristiche di composizione .................. Art. 302
+Denominazione specifica........................................................... Art. 303
+Ulteriore caratterizzazione......................................................... Art. 304
+
+Sezione 5: Sidro analcolico
+Definizione ................................................................................ Art. 305
+Esigenze minime e caratteristiche di composizione .................. Art. 306
+Denominazione specifica........................................................... Art. 307
+Ulteriore caratterizzazione......................................................... Art. 308
+
+Sezione 6: Birra senz’alcool
+................................................................................................... Art. 309
+
+Capitolo 30: Caffè, surrogati di caffè
+Sezione 1: Definizioni, requisiti minimi e caratteristiche di
+composizione
+Caffè crudo ................................................................................ Art. 310
+Caffè torrefatto........................................................................... Art. 311
+Caffè decaffeinato...................................................................... Art. 312
+Caffè trattato .............................................................................. Art. 313
+Estratto di caffè.......................................................................... Art. 314
+Surrogati di caffè, aggiunte per caffè ........................................ Art. 315
+Estratto di cicoria....................................................................... Art. 316
+Estratti di altri surrogati di caffè ................................................ Art. 317
+
+Sezione 2: Caratterizzazione
+Denominazione specifica........................................................... Art. 318
+Ulteriore caratterizzazione......................................................... Art. 319
+
+Capitolo 31: Tè, mate, tè di erbe e di frutti
+Sezione 1: Definizioni, esigenze minime e caratteristiche
+di composizione
+Tè ............................................................................................... Art. 320
+Tè decaffeinato .......................................................................... Art. 321
+Mate ........................................................................................... Art. 322
+Tè di erbe, tè di frutti ................................................................. Art. 323
+
+Sezione 2: Caratterizzazione
+................................................................................................... Art. 324
+
+256
+
+O sulle derrate alimentari
+
+817.02
+
+Capitolo 32: Guaranà
+....................................................................................................Art. 325
+
+Capitolo 33: Bevande istantanee e bevande pronte a
+base di ingredienti quali il caffè, i succedanei del caffè,
+il tè, le erbe, i frutti e il guaranà
+Definizione .................................................................................Art. 326
+Caratterizzazione ........................................................................Art. 327
+
+Capitolo 34: Cacao, cioccolati, altri prodotti di cacao
+Sezione 1: Definizioni, esigenze minime e caratteristiche
+di composizione
+Semi di cacao, mandorle di cacao, massa di cacao, burro di
+cacao ...........................................................................................Art. 328
+Cacao in polvere .........................................................................Art. 329
+Cacao in polvere zuccherato per uso domestico.........................Art. 330
+Cioccolato...................................................................................Art. 331
+Cioccolato per uso domestico.....................................................Art. 332
+Cioccolato al latte .......................................................................Art. 333
+Cioccolato al latte per uso domestico .........................................Art. 334
+Cioccolato al latte magro............................................................Art. 335
+Cioccolato alla panna .................................................................Art. 336
+Cioccolato alla doppia panna......................................................Art. 337
+Granelli di cioccolato, fiocchi di cioccolato...............................Art. 338
+Granelli di cioccolato al latte, fiocchi di cioccolato al latte .......Art. 339
+Cioccolato alle nocciole gianduja...............................................Art. 340
+Cioccolato al latte e alle nocciole gianduja ................................Art. 341
+Cioccolato bianco .......................................................................Art. 342
+Cioccolato di copertura...............................................................Art. 343
+Cioccolato di copertura al latte...................................................Art. 344
+Cioccolato di copertura bianco ...................................................Art. 345
+Cioccolato ripieno ......................................................................Art. 346
+Pralinés .......................................................................................Art. 347
+Articoli di confetteria al cioccolato ............................................Art. 348
+Calcolo delle parti percentuali....................................................Art. 349
+
+Sezione 2: Ingredienti ammessi
+....................................................................................................Art. 350
+Grassi vegetali ............................................................................Art. 351
+Ulteriori ingredienti ....................................................................Art. 352
+257
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Sezione 3: Caratterizzazione
+Denominazione specifica........................................................... Art. 353
+Ulteriore caratterizzazione......................................................... Art. 354
+
+Sezione 4: Ulteriori disposizioni
+Prodotti per bevande al cacao .................................................... Art. 355
+Paste per glassare con acqua e paste per glassare grasse........... Art. 356
+
+Capitolo 35: Spezie, sale commestibile, senape
+Sezione 1: Spezie
+Definizioni ................................................................................. Art. 357
+Esigenze minime e caratteristiche di composizione .................. Art. 358
+Caratterizzazione ....................................................................... Art. 359
+Uso di estratti di spezie invece delle spezie............................... Art. 360
+
+Sezione 2: Sale commestibile
+Definizioni ................................................................................. Art. 361
+Esigenze minime e caratteristiche di composizione .................. Art. 362
+Caratterizzazione ....................................................................... Art. 363
+
+Sezione 3: Senape
+Definizione ................................................................................ Art. 364
+Esigenze minime e caratteristiche di composizione .................. Art. 365
+
+Capitolo 36: Vino, vino-mosto pastorizzato in fase di
+fermentazione, prodotti contenenti vino
+Sezione 1: Vino
+Definizioni ................................................................................. Art. 366
+Categorie di vini ........................................................................ Art. 367
+Esigenze minime e caratteristiche di composizione .................. Art. 368
+Decolorazione ............................................................................ Art. 369
+Aumento del tenore alcolico ...................................................... Art. 370
+Taglio ......................................................................................... Art. 371
+Denominazione specifica........................................................... Art. 372
+Caratterizzazione ....................................................................... Art. 373
+
+Sezione 2: Vino-mosto, succo d’uva e mosto d’uva pastorizzato in fase di fermentazione
+Vino-mosto, vino-mosto pastorizzato........................................ Art. 374
+Succo d’uva e mosto d’uva pastorizzati in fase di fermentazione........................................................................................ Art. 375
+
+258
+
+O sulle derrate alimentari
+
+817.02
+
+Sezione 3: Bevande contenenti vino
+Bevande aromatizzate a base di vino..........................................Art. 376
+Cocktail aromatizzati a base di vino.........................................Art. 376a
+Vini aromatizzati ........................................................................Art. 377
+Disposizione generale...............................................................Art. 377a
+
+Capitolo 37: Sidro e vino di frutti, succhi di frutti a
+granelli in fase di fermentazione, bevande a base di
+sidro o vino di frutti, idromele
+Sezione 1: Sidro
+Definizione .................................................................................Art. 378
+Esigenze minime e caratteristiche di composizione ...................Art. 379
+Denominazione specifica............................................................Art. 380
+Ulteriore caratterizzazione..........................................................Art. 381
+
+Sezione 2: Sidro diluito
+Definizione .................................................................................Art. 382
+Esigenze minime e caratteristiche di composizione ...................Art. 383
+Denominazione specifica............................................................Art. 384
+Ulteriore caratterizzazione..........................................................Art. 385
+
+Sezione 3: Succo di frutti a granelli pastorizzato in fase di
+fermentazione
+Definizione .................................................................................Art. 386
+Denominazione specifica............................................................Art. 387
+Ulteriore caratterizzazione..........................................................Art. 388
+
+Sezione 4: Vino di frutti
+Definizione .................................................................................Art. 389
+Esigenze minime e caratteristiche di composizione ...................Art. 390
+Denominazione specifica............................................................Art. 391
+Ulteriore caratterizzazione..........................................................Art. 392
+
+Sezione 5: Bevande con sidro e vino di frutti
+....................................................................................................Art. 393
+
+Sezione 6: Idromele
+Definizione ................................................................................Art 393a
+Esigenze minime e caratteristiche di composizione .................Art. 393b
+
+259
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Capitolo 38: Birra
+Definizione ................................................................................ Art. 394
+Requisiti minimi e caratteristiche di composizione................... Art. 395
+Denominazione specifica........................................................... Art. 396
+Ulteriore caratterizzazione......................................................... Art. 397
+Mescita....................................................................................... Art. 398
+
+Capitolo 39: Bevande spiritose
+Sezione 1: Disposizioni generali
+Bevande spiritose....................................................................... Art. 399
+Alcool etilico di origine agricola (alcool potabile).................... Art. 400
+Distillato di origine agricola .................................................... Art. 400a
+Categoria di bevande spiritose................................................. Art. 400b
+Tenore alcolico .........................................................................Art. 400c
+Tenore di sostanze volatili ....................................................... Art. 400d
+Miscelazione (blend) ................................................................Art. 400e
+Edulcorazione .......................................................................... Art. 400g
+................................................................................................. Art. 400h
+Maturazione o invecchiamento................................................. Art. 400i
+Riduzione.................................................................................. Art. 400j
+
+Sezione 1a: Categorie di bevande spiritose
+Acquavite di vino....................................................................... Art. 401
+Brandy........................................................................................ Art. 402
+Acquavite di birra (Bierbrand)................................................. Art. 402a
+Acquavite di vinaccia, marc, grappa.......................................... Art. 403
+................................................................................................... Art. 404
+Acquavite di fecce ..................................................................... Art. 405
+Bevanda spiritosa di cereali, acquavite di cereali ...................... Art. 406
+Whisky, whiskey........................................................................ Art. 407
+Acquavite di frutta ..................................................................... Art. 408
+Bevanda spiritosa di frutta ....................................................... Art. 408a
+Acquavite di sidro di mele, acquavite di sidro di pere .............. Art. 409
+Acquavite di residui di frutta ..................................................... Art. 410
+Acquavite di fecce di frutta........................................................ Art. 411
+Acquavite di bacche o di altri tipi di frutti................................. Art. 412
+Rum............................................................................................ Art. 413
+................................................................................................... Art. 414
+Acquavite di patate .................................................................... Art. 415
+
+260
+
+O sulle derrate alimentari
+
+817.02
+
+Vodka .........................................................................................Art. 416
+Bevanda spiritosa al ginepro ......................................................Art. 417
+....................................................................................................Art. 418
+Acquavite di genziana ................................................................Art. 419
+Acquavite di erbe........................................................................Art. 420
+Carvi, aquavit .............................................................................Art. 421
+Distillato di agave.....................................................................Art. 421a
+Liquore .......................................................................................Art. 422
+Aperitivo, bevanda spiritosa con sapore amaro, bitter ...............Art. 423
+Bevanda spiritosa all’anice.........................................................Art. 424
+
+Sezione 2: Tenore alcolico, edulcorazione, taglio
+Tenore alcolico delle bevande spiritose......................................Art. 425
+Edulcorazione, aggiunta di correttivi .........................................Art. 426
+
+Sezione 3: Caratterizzazione
+Denominazione specifica............................................................Art. 427
+Ulteriore caratterizzazione..........................................................Art. 428
+Designazioni negli esercizi pubblici...........................................Art. 429
+
+Sezione 4: Disposizioni speciali
+Bevande spiritose estere .............................................................Art. 430
+Altro diritto applicabile ..............................................................Art. 431
+
+...
+....................................................................................................Art. 432
+
+Capitolo 39a: Altre bevande alcoliche
+Definizione ...............................................................................Art. 432a
+Esigenze minime e caratteristiche di composizione .................Art. 432b
+Denominazione specifica..........................................................Art. 432c
+Ulteriore caratterizzazione........................................................Art. 432d
+
+Capitolo 40: Divieto dell’assenzio
+....................................................................................................Art. 433
+
+Capitolo 41: Aceto di fermentazione, acido acetico
+commestibile
+Sezione 1: Aceto di fermentazione
+Definizioni ..................................................................................Art. 434
+Esigenze minime e caratteristiche di composizione ...................Art. 435
+Denominazione specifica............................................................Art. 436
+261
+
+817.02
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+Ulteriore caratterizzazione......................................................... Art. 437
+
+Sezione 2: Acido acetico commestibile
+................................................................................................... Art. 438
+
+Titolo 3: Disposizioni finali
+Abrogazione di diritto vigente ................................................... Art. 439
+Modificazione di diritto vigente ................................................ Art. 440
+Disposizioni transitorie.............................................................. Art. 441
+Entrata in vigore ........................................................................ Art. 442
+
+Disposizioni finali della modificazione
+del 19 dicembre 1997
+Disposizione finale della modificazione
+del 14 giugno 1999
+Disposizioni finali della modificazione
+del 27 marzo 2002
+Disposizioni finali della modifica del 19 novembre 2003
+Disposizioni transitorie della modifica
+del 15 dicembre 2003
+
+262
