@@ -4,21 +4,21 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées"
 lang: "fr"
-version: "2001-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20011108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20011108-fr-pdf-a.pdf"
+version: "2002-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20020502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20020502-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-instituant des mesures à l’encontre du groupe
-«Al-Qaïda» et d’organisations apparentées
+interdisant le groupe «Al-Qaïda»
+et les organisations apparentées1
 
 122
 
-du 7 novembre 2001 (Etat le 19 mars 2002)
+du 7 novembre 2001 (Etat le 9 juillet 2002)
 
 Le Conseil fédéral suisse,
-vu les art. 184, al. 3, et 185, al. 3, de la Constitution1,
+vu les art. 184, al. 3, et 185, al. 3, de la Constitution2,
 arrête:
 
 Art. 1
@@ -29,7 +29,7 @@ Interdiction du groupe
 2 L’interdiction
 
 s’étend aux groupes de couverture, à ceux qui émanent d’«AlQaïda» et aux organisations ou groupes dont les dirigeants, les buts et les moyens
-sont identiques à ceux d’«Al-Qaïda», ou qui agissent sur son ordre.2
+sont identiques à ceux d’«Al-Qaïda», ou qui agissent sur son ordre.3
 Art. 2
 
 Dispositions pénales
@@ -38,15 +38,15 @@ Dispositions pénales
 
 met à sa disposition des ressources humaines ou matérielles, organise des actions de
 propagande en faveur du groupe ou de ses objectifs, recrute des adeptes ou encourage ses activités de toute autre manière sera puni de l’emprisonnement ou de
-l’amende, sous réserve de dispositions pénales plus sévères.3
+l’amende, sous réserve de dispositions pénales plus sévères.4
 2 Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en
-Suisse et n’est pas extradé. L’art. 6, ch. 2, du code pénal4 est applicable.
+Suisse et n’est pas extradé. L’art. 6, ch. 2, du code pénal5 est applicable.
 
 Art. 3
 
 Confiscation de valeurs patrimoniales
 
-Les dispositions générales du code pénal5, en particulier l’art. 59, ch. 3 et 4, sont
+Les dispositions générales du code pénal6, en particulier l’art. 59, ch. 3 et 4, sont
 applicables.
 Art. 4
 
@@ -58,14 +58,16 @@ jugements, prononcés administratifs et ordonnances de non-lieu.
 
 RO 2001 3040
 1
-RS 101
+Nouvelle teneur selon le ch. II de l’O du 1er mai 2002 (RO 2002 1646).
 2
-RO 2002 376
+RS 101
 3
 RO 2002 376
 4
-RS 311.0
+RO 2002 376
 5
+RS 311.0
+6
 RS 311.0
 
 1
