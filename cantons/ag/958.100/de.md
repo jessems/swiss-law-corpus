@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "958.100"
 title: "Gesetz über den Betrieb von Geschicklichkeitsspielautomaten und die Kursaalabgabe"
 lang: "de"
-version: "2000-09-24"
-source: "https://www.lexfind.ch/tolv/4152/de"
+version: "2001-01-01"
+source: "https://www.lexfind.ch/tolv/4155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1198"
 format: "pdf"
 ---
@@ -12,235 +12,252 @@ format: "pdf"
 958.100
 
 Gesetz
-über den Betrieb von
-Geschicklichkeitsspielautomaten
-und die Kursaalabgabe
-(Spielbetriebsgesetz, SpBG)
-Vom 20. Juni 2000
+über den Betrieb von Geschicklichkeitsspielautomaten und
+die Kursaalabgabe (Spielbetriebsgesetz, SpBG)
+Vom 20. Juni 2000 (Stand 1. Januar 2001)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf Art. 106 Abs. 4 der Bundesverfassung, Art. 43 und Art. 60
-Abs. 2 des Bundesgesetzes über Glücksspiele und Spielbanken (Spielbankengesetz, SBG) vom 18. Dezember 1998 1) sowie § 52 der Kantonsverfassung,
+gestützt auf Art. 106 Abs. 4 der Bundesverfassung, Art. 43 und Art. 60 Abs. 2 des
+Bundesgesetzes über Glücksspiele und Spielbanken (Spielbankengesetz, SBG) vom
+18. Dezember 1998 1) sowie § 52 der Kantonsverfassung,
 beschliesst:
 
-A. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 § 1
+Zweck
 1
-Dieses Gesetz regelt den Betrieb von Geschicklichkeitsspielautomaten. Zweck
+Dieses Gesetz regelt den Betrieb von Geschicklichkeitsspielautomaten.
 2
 Es legt die kantonale Spielbankenabgabe für die nach Bundesrecht konzessionierten Kursäle fest.
 § 2
-1
-Geschicklichkeitsspielautomaten sind Geräte, die gegen Entgelt ein Spiel Begriffe
-Geschicklichanbieten, das im Wesentlichen automatisch abläuft und dessen Verlauf a)
-keitsspielvon der Geschicklichkeit der Spielerin oder des Spielers abhängt.
-automaten
-2
-Der Regierungsrat kann Spielgeräte ohne erhebliche geldwerte Gewinnmöglichkeit bezeichnen, die von der Anwendung dieses Gesetzes befreit
-sind.
 
-1) SR 935.52
+Begriffe
+a) Geschicklichkeitsspielautomaten
+1
+Geschicklichkeitsspielautomaten sind Geräte, die gegen Entgelt ein Spiel anbieten,
+das im Wesentlichen automatisch abläuft und dessen Verlauf von der
+Geschicklichkeit der Spielerin oder des Spielers abhängt.
+2
+Der Regierungsrat kann Spielgeräte ohne erhebliche geldwerte Gewinnmöglichkeit
+bezeichnen, die von der Anwendung dieses Gesetzes befreit sind.
+
+1)
+
+SR 935.52
+
+AGS 2000 S. 298
 
 1
 
 958.100
-
-Spielbetriebsgesetz
-
-b) Geldspielautomaten
-
 § 3
-Geldspielautomaten sind Geschicklichkeitsspielautomaten, welche die
-Ausschüttung eines Geldgewinns oder eines erheblichen geldwerten Vorteils in Aussicht stellen.
-
-c) Unterhaltungsspielautomaten
-
-Einsatz und
-Gewinn
-
-Zulässigkeit
-
-Spiellokale
-
-2
-
-§ 4
-Unterhaltungsspielautomaten sind Geschicklichkeitsspielautomaten, die in
-erster Linie der Unterhaltung dienen und weder die Ausschüttung eines
-Geldgewinns noch eines erheblichen geldwerten Vorteils in Aussicht
-stellen.
-§ 5
+b) Geldspielautomaten
 1
+Geldspielautomaten
+sind
+Geschicklichkeitsspielautomaten,
+welche
+die
+Ausschüttung eines Geldgewinns oder eines erheblichen geldwerten Vorteils in
+Aussicht stellen.
+§ 4
+c) Unterhaltungsspielautomaten
+Unterhaltungsspielautomaten sind Geschicklichkeitsspielautomaten, die in erster
+Linie der Unterhaltung dienen und weder die Ausschüttung eines Geldgewinns noch
+eines erheblichen geldwerten Vorteils in Aussicht stellen.
+
+1
+
+§ 5
+Einsatz und Gewinn
 Der Einsatz pro Spiel darf Fr. 5.– nicht übersteigen.
 2
-Der Regierungsrat kann Vorschriften über die zulässigen Zahlungsmittel
-erlassen.
+Der Regierungsrat kann Vorschriften über die zulässigen Zahlungsmittel erlassen.
 3
-Der Gewinn bei Geldspielautomaten darf höchstens das Zwanzigfache
-des Einsatzes betragen. Die Vernetzung mehrerer Geldspielautomaten zur
-Bildung eines Jackpots ist nicht gestattet.
+Der Gewinn bei Geldspielautomaten darf höchstens das Zwanzigfache des
+Einsatzes betragen. Die Vernetzung mehrerer Geldspielautomaten zur Bildung eines
+Jackpots ist nicht gestattet.
+1
+
 § 6
-Der Betrieb von Geld- und Unterhaltungsspielautomaten ist ausschliesslich in Spiellokalen und in beaufsichtigten Räumen von Gaststätten
-erlaubt. Geldspielautomaten sind von der Aufstellerin oder vom Aufsteller
-zu melden.
+Zulässigkeit
+Der Betrieb von Geld- und Unterhaltungsspielautomaten ist ausschliesslich in
+Spiellokalen und in beaufsichtigten Räumen von Gaststätten erlaubt.
+Geldspielautomaten sind von der Aufstellerin oder vom Aufsteller zu melden.
 2
-Der Betrieb von Spielautomaten, die zu Gewalt verleiten, diese verherrlichen oder das sittliche Empfinden verletzen, ist verboten.
+Der Betrieb von Spielautomaten, die zu Gewalt verleiten, diese verherrlichen oder
+das sittliche Empfinden verletzen, ist verboten.
 3
-In Spiellokalen dürfen höchstens 10 Geldspielautomaten und unbeschränkt viele Unterhaltungsspielautomaten betrieben werden, in Gaststätten 1 Geldspielautomat und höchstens 3 Unterhaltungsspielautomaten.
+In Spiellokalen dürfen höchstens 10 Geldspielautomaten und unbeschränkt viele
+Unterhaltungsspielautomaten betrieben werden, in Gaststätten 1 Geldspielautomat
+und höchstens 3 Unterhaltungsspielautomaten.
 4
-Pro Geldspielautomat muss mindestens 1 Unterhaltungsspielautomat
-angeboten werden.
+Pro Geldspielautomat muss mindestens 1 Unterhaltungsspielautomat angeboten
+werden.
 5
-Der Regierungsrat kann weitere Standorte für Unterhaltungsspielautomaten bezeichnen und die Anzahl der Automaten pro Standort festlegen.
+Der Regierungsrat kann weitere Standorte für Unterhaltungsspielautomaten
+bezeichnen und die Anzahl der Automaten pro Standort festlegen.
 1
 
 § 7
-1
+Spiellokale
 Der Betrieb eines Spiellokals mit Geldspielautomaten ist bewilligungspflichtig.
 2
-Die Erteilung einer Spiellokalbewilligung setzt die Eignung der Betreiberin oder des Betreibers voraus. Diese müssen namentlich handlungs-
-
-Spielbetriebsgesetz
-
-958.100
-
-fähig sein, über einen guten Leumund verfügen und Gewähr für eine einwandfreie Betriebsführung bieten.
+Die Erteilung einer Spiellokalbewilligung setzt die Eignung der Betreiberin oder
+des Betreibers voraus. Diese müssen namentlich handlungsfähig sein, über einen
+guten Leumund verfügen und Gewähr für eine einwandfreie Betriebsführung bieten.
 3
 Der Regierungsrat erlässt die für eine einwandfreie Betriebsführung von
-Spiellokalen erforderlichen weiteren Vorschriften, namentlich über die
-räumlichen Voraussetzungen, die Aufsicht, die Öffnungszeiten und das
-Wirten.
-§ 8
+Spiellokalen erforderlichen weiteren Vorschriften, namentlich über die räumlichen
+Voraussetzungen, die Aufsicht, die Öffnungszeiten und das Wirten.
 1
-Jugendlichen unter 16 Jahren ist das Spiel an Geldspielautomaten verbo- Jugendschutz
-ten.
-2
-Diese Vorschrift ist in Gaststätten in unmittelbarer Nähe der Automaten
-und bei Spiellokalen am Eingang des Lokals gut erkennbar anzubringen.
-3
-Die für die Führung des Spiellokals oder der Gaststätte verantwortliche
-Person sorgt für die Beachtung des Spielverbots.
 
-B. Abgaben
-§ 9
+2
+
+958.100
+§ 8
+Jugendschutz
 1
-Der Kanton erhebt auf dem Spielbetrieb in Kursälen eine Abgabe. Sie Kursaalabgabe
-beträgt 40 % vom Gesamttotal der dem Bund gemäss Art. 41–43 SBG
-zustehenden Abgabe.
+Jugendlichen unter 16 Jahren ist das Spiel an Geldspielautomaten verboten.
+2
+Diese Vorschrift ist in Gaststätten in unmittelbarer Nähe der Automaten und bei
+Spiellokalen am Eingang des Lokals gut erkennbar anzubringen.
+3
+Die für die Führung des Spiellokals oder der Gaststätte verantwortliche Person
+sorgt für die Beachtung des Spielverbots.
+
+2. Abgaben
+§ 9
+Kursaalabgabe
+1
+Der Kanton erhebt auf dem Spielbetrieb in Kursälen eine Abgabe. Sie beträgt 40 %
+vom Gesamttotal der dem Bund gemäss Art. 41–43 SBG zustehenden Abgabe.
 2
 Die Festsetzung der Abgabe erfolgt gestützt auf die Veranlagung der
 Eidgenössischen Spielbankenkommission.
 § 10
-1
-Der Kanton erhebt auf jedem Geldspielautomaten eine jährliche Abgabe. Abgabe auf
-Sie beträgt 5 % des vom Automaten zu registrierenden Bruttospielertra- Geldspielautomaten
-ges, mindestens aber Fr. 1'500.–.
+Abgabe auf Geldspielautomaten
+Der Kanton erhebt auf jedem Geldspielautomaten eine jährliche Abgabe. Sie
+beträgt 5 % des vom Automaten zu registrierenden Bruttospielertrages, mindestens
+aber Fr. 1'500.–.
 2
 Abgabepflichtig sind die Aufstellerinnen und Aufsteller der Automaten.
-§ 11
-Für die Behandlung von Gesuchen um Erteilung von Bewilligungen und Gebühren
-für die Kontrolltätigkeit beim Vollzug dieses Gesetzes werden auch von
-der ersten Instanz Gebühren erhoben.
+1
 
-C. Verfahrensvorschriften
+§ 11
+Gebühren
+Für die Behandlung von Gesuchen um Erteilung von Bewilligungen und für die
+Kontrolltätigkeit beim Vollzug dieses Gesetzes werden auch von der ersten Instanz
+Gebühren erhoben.
+
+1
+
+3. Verfahrensvorschriften
 § 12
+Zuständigkeit
 1
 Der Regierungsrat bezeichnet die für den Vollzug zuständige Stelle.
-
-Zuständigkeit
+2
+Diese erteilt die Bewilligung für den Betrieb eines Spiellokals, wenn die
+rechtlichen Voraussetzungen gegeben sind. Sie versieht die Bewilligung mit den
+erforderlichen Auflagen und Bedingungen.
+3
+Die Bewilligung wird entzogen, wenn die Voraussetzungen, die für die Erteilung
+erfüllt sein mussten, nicht mehr gegeben sind, oder wenn Auflagen oder
+Bedingungen nicht eingehalten werden.
 
 3
 
 958.100
-
-Spielbetriebsgesetz
-
-Diese erteilt die Bewilligung für den Betrieb eines Spiellokals, wenn die
-rechtlichen Voraussetzungen gegeben sind. Sie versieht die Bewilligung
-mit den erforderlichen Auflagen und Bedingungen.
-3
-Die Bewilligung wird entzogen, wenn die Voraussetzungen, die für die
-Erteilung erfüllt sein mussten, nicht mehr gegeben sind, oder wenn Auflagen oder Bedingungen nicht eingehalten werden.
-2
-
-Verfahren
-
 § 13
-Der Regierungsrat regelt das Verfahren für die Veranlagung und den
-Bezug der Abgaben. Im Übrigen richtet sich das Verfahren nach den
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 1).
-
-D. Verwaltungsstrafe
-
-Strafbestimmung
-
-Strafverfahren
-
-§ 14
+Verfahren
 1
-Widerhandlungen gegen die Vorschriften dieses Gesetzes oder gegen
-gestützt darauf ergangene Verordnungen und Verfügungen werden mit
-Busse bis zu Fr. 5'000.– bestraft.
+Der Regierungsrat regelt das Verfahren für die Veranlagung und den Bezug der
+Abgaben. Im Übrigen richtet sich das Verfahren nach den Bestimmungen des
+Gesetzes über die Verwaltungsrechtspflege 1).
+
+4. Verwaltungsstrafe
+§ 14
+Strafbestimmung
+1
+Widerhandlungen gegen die Vorschriften dieses Gesetzes oder gegen gestützt
+darauf ergangene Verordnungen und Verfügungen werden mit Busse bis zu
+Fr. 5'000.– bestraft.
 2
 Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung.
 3
 Im Übrigen gelten die Bestimmungen des Schweizerischen Strafgesetzbuches 2).
 § 15
-Verfolgung und Beurteilung der Übertretungen richten sich nach den Vorschriften der Strafprozessordnung 3).
+Strafverfahren
+Verfolgung und Beurteilung der Übertretungen richten sich nach den Vorschriften
+der Strafprozessordnung 3).
+1
 
-E. Schluss- und Übergangsbestimmungen
-
-Publikation und
-Inkrafttreten
-
+5. Schluss- und Übergangsbestimmungen
 § 16
-Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat
-in Kraft gesetzt und ist in der Gesetzessammlung zu publizieren.
+Publikation und Inkrafttreten
+1
+Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft
+gesetzt und ist in der Gesetzessammlung zu publizieren.
+§ 17
+Aufhebung bisherigen Rechts
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über das Wirtschaftswesen
+und den Handel mit geistigen Getränken (Wirtschaftsgesetz, WG) vom 2. März
+1903 4) aufgehoben.
 
-1) SAR 271.200
-2) SR 311.0
-3) SAR 251.100
+1
+
+§ 18
+Änderung geltenden Rechts
+1
+Das Gesetz über Lotterien und Glücksspiele vom 8. Mai 1838 5) wird wie folgt
+geändert:
+Text im betreffenden Erlass eingefügt.
+1)
+2)
+3)
+4)
+
+5)
 
 4
 
-Spielbetriebsgesetz
+SAR 271.200
+SR 311.0
+SAR 251.100
+AGS Bd. 1 S. 484; Bd. 6 S. 375; Bd. 9 S. 307; Bd. 10 S. 290; Bd. 12 S. 5; 1995 S. 137, 171;
+1998 S. 109
+AGS Bd. 1 S. 45 (SAR 959.100)
 
 958.100
-
-§ 17
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über das Wirt- Aufhebung
-schaftswesen und den Handel mit geistigen Getränken (Wirtschaftsgesetz, bisherigen Rechts
-WG) vom 2. März 1903 1) aufgehoben.
-§ 18
-Das Gesetz über Lotterien und Glücksspiele vom 8. Mai 1838 2) wird wie Änderung
-geltenden Rechts
-folgt geändert:
-Text im betreffenden Erlass eingefügt.
 § 19
-Nach Inkrafttreten 3) des Bundesgesetzes über Glücksspiele und Spiel- Altrechtliche
-banken dürfen in einem Lokal höchstens 5 durch den Bund homologierte Geldspielautomaten
-Geldspielautomaten, die vor dem 1. November 1997 mit einer gültigen
-Bewilligung in Betrieb waren, während 5 Jahren unverändert weiter
-betrieben werden.
+Altrechtliche Geldspielautomaten
+1
+Nach Inkrafttreten 1) des Bundesgesetzes über Glücksspiele und Spielbanken
+dürfen in einem Lokal höchstens 5 durch den Bund homologierte
+Geldspielautomaten, die vor dem 1. November 1997 mit einer gültigen Bewilligung
+in Betrieb waren, während 5 Jahren unverändert weiter betrieben werden.
 2
-Der Einsatz pro Spiel darf Fr. 1.– nicht übersteigen. Der Gewinn darf
-höchstens das Zwanzigfache des Einsatzes betragen.
+Der Einsatz pro Spiel darf Fr. 1.– nicht übersteigen. Der Gewinn darf höchstens
+das Zwanzigfache des Einsatzes betragen.
 3
 Pro Automat wird eine jährliche Abgabe von Fr. 1'600.– erhoben.
-1
+
+Aarau, 20. Juni 2000
+
+Präsident des Grossen Rates
+FISCHER
+Staatsschreiber
+i.V. MEIER
 
 Angenommen in der Volksabstimmung vom 24. September 2000.
+Inkrafttreten der §§ 1–17 und 19: 1. Januar 2001 2)
 
-Inkrafttreten der §§ 1–17 und 19: 1. Januar 2001 4)
+1)
+2)
 
-1) AGS Bd. 1 S. 484; Bd. 6 S. 375; Bd. 9 S. 307; Bd. 10 S. 290; Bd. 12 S. 5; 1995
-
-S. 137, 171; 1998 S. 109 (SAR 971.100)
-2) AGS Bd. 1 S. 45 (SAR 959.100)
-3) 1. April 2000
-4) § 13 der Verordnung über den Betrieb von Geschicklichkeitsspielautomaten und
-
-die Kursaalabgabe (Spielbetriebsverordnung, SpBV) vom 22. November 2000
-(SAR 958.111)
+1. April 2000
+§ 13 der Verordnung über den Betrieb von Geschicklichkeitsspielautomaten und die
+Kursaalabgabe (Spielbetriebsverordnung, SpBV) vom 22. November 2000 (SAR 958.111)
 
 5
