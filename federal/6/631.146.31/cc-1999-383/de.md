@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2003-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030901-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 23. September 2003)
+vom 20. September 1999 (Stand am 7. Oktober 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -107,10 +107,10 @@ Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
 2
 
-[AS 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912, 1994 396
-808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757, 1997 48
-Art. 11 Ziff. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063
-1381 1448 2201]
+[AS 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912,
+1994 396 808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757,
+1997 48 Art. 11 Ziff. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723,
+1999 1063 1381 1448 2201]
 [AS 1987 2592, 1989 1226]
 
 631.146.31
@@ -156,10 +156,6 @@ zur Herstellung von
 Tierfutter für andere
 als landwirtschaftliche
 Nutztierea
-zur Herstellung von
-Tierfutter für andere
-als landwirtschaftliche
-Nutztierea
 
 —.10
 
@@ -185,15 +181,10 @@ von Tieren der Rindvieh-, Schweineoder Schafgattung, gefroren
 Schweineschwarten, frisch, gekühlt oder
 30 91 gefroren
 49 91
-0207.
-Fleisch und geniessbare Schlachtneben14 99 produkte von Geflügel der Nr. 0105,
+Fleisch und geniessbare Schlachtneben0207.
+14 99 produkte von Geflügel der Nr. 0105,
 27 99 gefroren
 36 99
-0208.
-Fleisch und geniessbare Schlachtneben10 00 produkte von Kaninchen oder Hasen
-90 10 oder von Wild
-
-—.10
 
 a
 
@@ -218,53 +209,30 @@ vom 31. Mai 2002 (AS 2002 1473 1475), vom 27. Juni 2002 (AS 2002 1768), vom
 (AS 2002 3000), vom 30. Sept. 2002 (AS 2002 3173), vom 30. Okt. 2002 (AS 2002
 3479), vom 31. Dez. 2002 (AS 2003 135), vom 28. Febr. 2003 (AS 2003 467), vom
 9. Mai 2003 (AS 2003 1194), vom 30. Mai 2003 (AS 2003 1559), vom 5. Juni 2003
-(AS 2003 1636), vom 30. Juni 2003 (AS 2003 2178), vom 29. Juli 2003 (AS 2003 2573),
-vom 31. Juli 2003 (AS 2003 2674) und vom 29. Aug. 2003 (AS 2003 3367).
+(AS 2003 1636), vom 30. Juni 2003 (AS 2003 2178), vom 29. Juli 2003 (AS 2003 2573)
+vom 31. Juli 2003 (AS 2003 2674), vom 27. Aug. 2003 (AS 2003 3241), vom 29. Aug.
+2003 (AS 2003 3367) und vom 26. Sept. 2003 (AS 2003 3519).
 
 3
 
 631.146.31
 
-Zollordnung im allgemeinen
-
 Tarifnummer
+
+0208.
+
+Zollordnung im allgemeinen
 
 Warenbezeichnung
 
-Verwendung
+Fleisch und geniessbare Schlachtneben10 00 produkte von Kaninchen oder Hasen
+90 10 oder von Wild
 
 0404.
 
 Molke in Pulverform, demineralisiert
-
-zur Herstellung von
-Nahrungsmitteln oder
-als Ergänzungsfutter für
-Jungtiere
-zur Herstellung von
-pharmazeutischen
-Produkten
-als Verarbeitungseier
-für die Nahrungsmittelindustrie
-Verarbeitungseier für
-die Nahrungsmittelindustrie, zur Gewinnung
-von Flüssigeigelb und
-Herstellung von
-Produkten der Tarifnummer 2103.9000
-zur Herstellung von
-Produkten der
-Tarifnummer 2103.9000
-zur Herstellung von
-Tierfutter für andere als
-landwirtschaftliche
-Nutztierea
-zur Fabrikation von
-Kaffeesurrogaten
-zur Herstellung von
-Konfitüre
-zur Weiterverarbeitung
-
 10 00
+
 0405
 
 Ziegenbutter
@@ -302,9 +270,47 @@ Bitterorangen, nicht gewickelt, in loser
 10 00 Schüttung
 0811.
 Früchte, nicht gekocht oder in Wasser
-*10 00 oder Dampf gekocht, gefroren, ohne Zu*20 90 satz von Zucker oder anderen Süssstof*90 10 fen, en gros
+*10 00 oder Dampf gekocht, gefroren, ohne
+*20 90 Zusatz von Zucker oder anderen Süss*90 10 stoffen, en gros
 
 a
+
+zur Herstellung von
+Tierfutter für andere
+als landwirtschaftliche
+Nutztierea
+zur Herstellung von
+Nahrungsmitteln oder
+als Ergänzungsfutter für
+Jungtiere
+zur Herstellung von
+pharmazeutischen
+Produkten
+als Verarbeitungseier
+für die Nahrungsmittelindustrie
+Verarbeitungseier für
+die Nahrungsmittelindustrie, zur Gewinnung
+von Flüssigeigelb und
+Herstellung von
+Produkten der Tarifnummer 2103.9000
+zur Herstellung von
+Produkten der
+Tarifnummer 2103.9000
+zur Herstellung von
+Tierfutter für andere als
+landwirtschaftliche
+Nutztierea
+zur Fabrikation von
+Kaffeesurrogaten
+zur Herstellung von
+Konfitüre
+zur Weiterverarbeitung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+—.10
 
 50.—
 
@@ -327,9 +333,7 @@ als landwirtschaftliche Nutztiere gelten: Tiere der Pferde-, Rindvieh-, Schweine
 
 4
 
-Zollansatz
-Fr. je 100 kg
-brutto
+Verwendung
 
 Bemerkungen
 
@@ -659,7 +663,8 @@ Triticale
 Zwecken
 19 29 – – von Hafer
 zur menschlichen
-Ernährung ohne Futtermittelanfall
+Ernährung ohne
+Futtermittelanfall
 19 29 – – von Hafer
 zu technischen
 Zwecken
@@ -816,7 +821,7 @@ brutto
 40.—
 4.—
 10.—
-18.00
+15.60
 
 631.146.31
 
@@ -1540,9 +1545,11 @@ Tomatenkonzentrat, in Behältnissen
 und zum Abfüllen in
 von mehr als 5 kg, mit einem Gehalt an
 luftdicht verschlossene
-Trockensubstanz von 25 GewichtsproBehältnisse von nicht
-zent oder mehr, aus Tomaten und Wasmehr als 5 kg sowie zur
-ser bestehend, auch mit Salz oder ande- industriellen Herstelren Würzzusätzen
+Trockensubstanz von 25 GewichtsBehältnisse von nicht
+prozent oder mehr, aus Tomaten und
+mehr als 5 kg sowie zur
+Wasser bestehend, auch mit Salz oder
+industriellen Herstelanderen Würzzusätzen
 lung von Tomatenpulver
 Tomatenpulpe, mit einem Trockengehalt zur Herstellung von
 von 7 bis 10 %
@@ -1857,8 +1864,7 @@ auch lediglich Auftragen einer Haftschicht
 für die lichtempfindliche Emulsion; Herstellung von antistatisierten
 oder beschichteten
 Folien zum Bedrucken
-oder
-Beschriften
+oder Beschriften
 zum Gerben
 
 10.—
@@ -2282,18 +2288,12 @@ Kratzengarnituren
 
 5. —
 
-zum Reissen oder zur
-Herstellung von Putzlappen
+zur Verwendung in
+Spitälern und Kliniken
+zur Verwendung in
+Spitälern und Kliniken
 
-—.03
-
-zur Herstellung von
-Schlittschuhen oder
-Rollschuhen
-zur Herstellung von
-Filtern
-
-48.—
+40.––
 
 99 10
 99 20
@@ -2309,7 +2309,16 @@ Gewirke aus Jute, im Eintauchverfahren
 91 00 mit Naturkautschuk imprägniert, am
 Stück
 5911.
-Kardentücher, mit Kautschuk oder ähnli10 00 chen Massen als Zwischenlage oder Auflage
+Kardentücher, mit Kautschuk oder
+10 00 ähnlichen Massen als Zwischenlage oder
+Auflage
+6210.
+Bekleidung aus Vliesstoff aus
+10 00 Polypropylen, für den Einmalgebrauch
+6307.
+Andere konfektionierte Waren aus
+90 99 Vliesstoff aus Polypropylen, für den
+Einmalgebrauch
 6309.
 Altwaren aus Spinnstoffen, mit
 00 00 beträchtlichen Gebrauchsspuren, lose
@@ -2330,22 +2339,31 @@ Gebrauchte Automobile aus Eisen
 Elektrobleche aus Siliciumstahl, in
 11 11/ Tafeln oder Bändern, ohne Rücksicht
 19 90 auf die Breite
-7226.
-11 11/
-19 90
-7601.
-Aluminium in Rohform
-20 00
-7605.
-Draht aus Aluminium
-21 00
+
+40.––
+
+zum Reissen oder zur
+Herstellung von Putzlappen
+
+—.03
+
+zur Herstellung von
+Schlittschuhen oder
+Rollschuhen
+zur Herstellung von
+Filtern
+
+48.—
 
 zum Shreddern
 
 27.—
 frei
 
-zum Bau des elektrischen Teiles von Maschinen und Apparaten
+zum Bau des
+elektrischen Teiles von
+Maschinen und
+Apparaten
 
 —.20
 
@@ -2355,6 +2373,20 @@ zum Ziehen und zur
 industriellen Weiterverarbeitung
 
 10.—
+
+7226.
+11 11/
+19 90
+7601.
+
+Aluminium in Rohform
+20 00
+
+7605.
+
+Draht aus Aluminium
+21 00
+
 —.60
 
 21

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2003-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030901-it-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20031001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 23 settembre 2003)
+del 20 settembre 1999 (Stato 7 ottobre 2003)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -137,7 +137,8 @@ Impiego
 
 Animali della specie suina, vivi
 
-per la ricerca o la medicina
+per la ricerca o la
+medicina
 
 10.—
 
@@ -205,23 +206,24 @@ caprina nonché i conigli e il pollame domestico
 
 Aggiornato dal n. I delle O del DFF del 29 set. 1999 (RU 1999 2706), del 30 nov. 1999
 (RU 1999 3550 ), dal n. II dell’O del DFF del 10 dic. 1999 (RU 2000 209), dal n. I delle
-O del DFF del 19 gen. 2000 (RU 2000 321), del 30 mar. 2000 (RU 2000 1016), del
-7 apr. 2000 (RU 2000 1133), del 24 mag. 2000 (RU 2000 1432), del 29 giu. 2000
+O del DFF del 19 gen. 2000 (RU 2000 321), del 30 mar. 2000 (RU 2000 1016),
+del 7 apr. 2000 (RU 2000 1133), del 24 mag. 2000 (RU 2000 1432), del 29 giu. 2000
 (RU 2000 1752), del 12 set. 2000 (RU 2000 2483), del 29 set. 2000 (RU 2000 2533),
 dal n. II dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF
 dell’8 gen. 2001 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del 25 mag. 2001
 (RU 2001 1487), del 29 giu. 2001 (RU 2001 1651), del 31 lug. 2001
-(RU 2001 1974), del 28 ago. 2001 (RU 2001 2268), del 28 set. 2001 (RU 2001 2448), del
-29 ott. 2001 (RU 2001 2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 2001 (RU
-2001 3077), del 20 dic. 2001 (RU 2002 206), del 28 feb. 2002 (RU 2002 327), del 27 mar.
-2002 (RU 2002 568), del 29 mag. 2002 (RU 2002 1472), del 31 mag. 2002
-(RU 2002 1473 1475), del 27 giu. 2002 (RU 2002 1768), del 28 giu. 2002 (RU 2002
-1927), del 20 ago. 2002 (RU 2002 2711), del 13 set. 2002 (RU 2002 3000), del 30 set.
-2002 (RU 2002 3173), del 30 ott. 2002 (RU 2002 3479), del 31 dic. 2002 (RU 2003 135),
-del 28 feb. 2003 (RU 2003 467), del 9 mag. 2003 (RU 2003 1194), del 30 mag. 2003 (RU
-2003 1559) del 5 giu. 2003 (RU 2003 1636), del 30 giu. 2003 (RU 2003 2178), del 29
-lug. 2003 (RU 2003 2573), del 31 lug. 2003 (RU 2003 2674) e del 29 ago. 2003 (RU
-2003 3367).
+(RU 2001 1974), del 28 ago. 2001 (RU 2001 2268), del 28 set. 2001 (RU 2001 2448),
+del 29 ott. 2001 (RU 2001 2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 2001
+(RU 2001 3077), del 20 dic. 2001 (RU 2002 206), del 28 feb. 2002 (RU 2002 327),
+del 27 mar. 2002 (RU 2002 568), del 29 mag. 2002 (RU 2002 1472), del 31 mag. 2002
+(RU 2002 1473 1475), del 27 giu. 2002 (RU 2002 1768), del 28 giu. 2002
+(RU 2002 1927), del 20 ago. 2002 (RU 2002 2711), del 13 set. 2002 (RU 2002 3000),
+del 30 set. 2002 (RU 2002 3173), del 30 ott. 2002 (RU 2002 3479), del 31 dic. 2002
+(RU 2003 135), del 28 feb. 2003 (RU 2003 467), del 9 mag. 2003 (RU 2003 1194),
+del 30 mag. 2003 (RU 2003 1559) del 5 giu. 2003 (RU 2003 1636), del 30 giu. 2003
+(RU 2003 2178), del 29 lug. 2003 (RU 2003 2573) del 31 lug. 2003 (RU 2003 2674), del
+27 ago. 2003 (RU 2003 3241), del 29 ago. 2003 (RU 2003 3367) e del 26 set. 2003 (RU
+2003 3529).
 
 3
 
@@ -514,26 +516,32 @@ Sorgo a grani
 
 per la fabbricazione di
 derrate alimentari, con
-residui per il foraggiamento
+residui per il
+foraggiamento
 per la fabbricazione di
 derrate alimentari,
 senza residui per il
 foraggiamento
 per la fabbricazione di
 derrate alimentari, con
-residui per il foraggiamento
+residui per il
+foraggiamento
 per la fabbricazione di
 derrate alimentari, con
-residui per il foraggiamento
+residui per il
+foraggiamento
 per la fabbricazione di
 derrate alimentari, con
-residui per il foraggiamento
+residui per il
+foraggiamento
 per la fabbricazione di
 derrate alimentari, con
-residui per il foraggiamento
+residui per il
+foraggiamento
 per la fabbricazione di
 derrate alimentari, con
-residui per il foraggiamento
+residui per il
+foraggiamento
 per la fabbricazione
 di amido
 per usi tecnici
@@ -611,7 +619,7 @@ peso lordo
 
 8.—
 
-12.00
+12.—
 
 12.50
 
@@ -680,7 +688,8 @@ o di triticale
 1104.
 
 20 99 – – – di altri cereali
-Cereali altrimenti lavorati (p. es. mondati, schiacciati, in fiocchi, perlati,
+Cereali altrimenti lavorati (p. es.
+mondati, schiacciati, in fiocchi, perlati,
 tagliati o spezzati), escluso il riso della
 voce 1006; germi di cereali, interi,
 schiacciati, in fiocchi o macinati
@@ -864,7 +873,8 @@ per usi tecnici
 
 per la fabbricazione di
 derrate alimentari, con
-residui per il foraggiamento
+residui per il
+foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -880,12 +890,12 @@ umana, senza residui
 per il foraggiamento
 per usi tecnici
 
-4.00
+4.—
 
 40.—
 
 10.—
-18.—
+15.60
 
 10.—
 10.—
@@ -949,7 +959,8 @@ per l’alimentazione
 umana, ma non per la
 sgrassatura parziale
 per la sgrassatura
-parziale, per l’alimentazione umana
+parziale, per
+l’alimentazione umana
 per usi tecnici
 
 per l’alimentazione
@@ -966,7 +977,8 @@ umana, senza residui
 per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 per la fabbricazione
 di estratti di malto per
 alimenti
@@ -1050,9 +1062,12 @@ Impiego
 per lettiera nelle stalle o
 per la fabbricazione di
 lettiera
-per la filatura, fabbricazione di carta, preparazione di materie esplosive, cotone-collodio,
-celluloide, acetato di
-cellulosa e viscosa
+per la filatura,
+fabbricazione di carta,
+preparazione di materie
+esplosive, cotonecollodio, celluloide,
+acetato di cellulosa e
+viscosa
 per la fabbricazione di
 grassi commestibili
 
@@ -1172,7 +1187,8 @@ Grassi e oli vegetali
 1508.
 
 Olio di arachide e sue frazioni, anche
-10 90 raffinati, ma non modificati chimica90 18 mente
+10 90 raffinati, ma non modificati
+90 18 chimicamente
 90 19
 90 98
 90 99
@@ -1189,7 +1205,8 @@ di arachide
 – raffinati
 1509.
 Olio di oliva e sue frazioni, anche
-10 91 raffinati, ma non modificati chimica10 99 mente
+10 91 raffinati, ma non modificati
+10 99 chimicamente
 90 91
 90 99
 1510.
@@ -1250,13 +1267,15 @@ Osservazioni
 
 1507.
 
-L’agevolazione doganale è accordata solo se le frazioni subiscono un procedi90 18 mento di fabbricazione per effetto della loro miscelazione con altre materie
-90 19 prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più
-piccoli o in determinate forme per la vendita al minuto, non basta.
+L’agevolazione doganale è accordata solo se le frazioni subiscono un
+90 18 procedimento di fabbricazione per effetto della loro miscelazione con altre
+90 19 materie prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti
+più piccoli o in determinate forme per la vendita al minuto, non basta.
 1508.
-L’agevolazione doganale è accordata solo se le frazioni subiscono un procedi90 18 mento di fabbricazione per effetto della loro miscelazione con altre materie
-90 19 prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più
-piccoli o in determinate forme per la vendita al minuto, non basta.
+L’agevolazione doganale è accordata solo se le frazioni subiscono un
+90 18 procedimento di fabbricazione per effetto della loro miscelazione con altre
+90 19 materie prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti
+più piccoli o in determinate forme per la vendita al minuto, non basta.
 
 11
 
@@ -1281,9 +1300,10 @@ peso lordo
 90 19
 90 98
 90 99
-*90 18 Frazioni dell’olio di palma, non modifi*90 19 cate chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio di
-palma
+*90 18 Frazioni dell’olio di palma, non
+*90 19 modificate chimicamente, aventi un
+punto di fusione più elevato di quello
+dell’olio di palma
 – semiraffinati
 – raffinati
 1512.
@@ -1304,8 +1324,9 @@ quello dell’olio di girasole o di cartamo
 *19 18 – semiraffinati
 *19 19 – raffinati
 1513. 11 90 Oli di cocco (olio di copra), di palmisti o
-19 18 di babassù e loro frazioni, anche raffi19 19 nati, ma non modificati chimicamente
-19 98
+19 18 di babassù e loro frazioni, anche
+19 19 raffinati, ma non modificati
+19 98 chimicamente
 19 99
 21 90
 29 18
@@ -1474,7 +1495,8 @@ commestibili
 Grassi e oli animali o vegetali e loro
 *10 91 frazioni, parzialmente o totalmente
 *10 99 idrogenati, interesterificati, riesterificati
-*20 91 o elaidinizzati, raffinati, ma non altri*20 99 menti preparati, diversi dagli oli di
+*20 91 o elaidinizzati, raffinati, ma non
+*20 99 altrimenti preparati, diversi dagli oli di
 cocco o di palmisti
 – semiraffinati
 – raffinati
@@ -1605,7 +1627,7 @@ Peperoncini (capsicum annuum L.),
 per l’ulteriore lavorain recipienti eccedenti 50 kg
 zione industriale
 Polpe, puré e concentrati di pomodori, in per l’ulteriore lavorarecipienti di più di 5 kg, il cui tenore in
-zione e condizionaestratto secco è di 25% in peso o più,
+zione e condizionaestratto secco è di 25 % in peso o più,
 mento in recipienti
 composti di pomodori e acqua, con o
 ermeticamente chiusi di
@@ -1758,7 +1780,8 @@ per l’ulteriore
 lavorazione, diversi
 dalla fabbricazione di
 bevande alcoliche
-inviato direttamente all’alcosuisse, centro di
+inviato direttamente
+all’alcosuisse, centro di
 profitti della Regia
 federale degli alcool,
 per scorte obbligatorie
@@ -1772,7 +1795,8 @@ per scorte obbligatorie
 per usi dietetici per
 l’alimentazione umana
 per usi come prodotto
-ausiliario per la preparazione del pane
+ausiliario per la
+preparazione del pane
 
 Osservazioni
 
@@ -1895,8 +1919,8 @@ adesivo per l’emulsione
 sensibilizzata;
 per la fabbricazione di
 film antistatici o con
-trattamento di superficie, su uno o ambedue i
-lati
+trattamento di superficie, su uno o ambedue
+i lati
 per la concia
 
 10.—
@@ -2005,7 +2029,8 @@ Tessuti di lana pettinata o di peli fini
 18
 
 per la fabbricazione di
-carte e cartoni, pannolini e simili
+carte e cartoni,
+pannolini e simili
 
 —.10
 —.35
@@ -2037,7 +2062,8 @@ stampatura
 
 200.—
 
-tessuti di fondo per ricami chimici
+tessuti di fondo per
+ricami chimici
 
 25.—
 
@@ -2335,6 +2361,12 @@ Stoffe a maglia di iuta, impregnate
 Stoffe per carde, con intercalazione o
 10 00 spalmatura di gomma o di sostanze
 simili
+6210
+Indumenti in stoffa non tessuta di poli10 00 propilene, utilizzabili una sola volta
+6307.
+Altri manufatti confezionati in stoffa non
+90 99 tessuta di polipropilene, utilizzabili una
+sola volta
 6309.
 Oggetti da rigattiere, di materie tessili,
 00 00 recanti tracce apprezzabili di uso e
@@ -2343,14 +2375,6 @@ o imballaggi simili
 6403.
 Calzature
 19 00
-7019.
-
-Sacchi filtranti (tasche) di fliselina di
-90 90 fibre di poliestere con strati intermedi di
-fibre di vetro
-7204.
-Autoveicoli, usati, di ferro o di acciaio
-49 00
 
 ricami industriali
 
@@ -2367,6 +2391,13 @@ guarniture di carde
 
 38.—
 
+per utilizzo negli
+ospedali e nelle cliniche
+per utilizzo negli
+ospedali e nelle cliniche
+
+40.––
+
 per la sfilacciatura o per
 la fabbricazione di
 strofinacci
@@ -2376,18 +2407,12 @@ strofinacci
 per la fabbricazione di
 pattini da ghiaccio e
 pattini a rotelle
-per la fabbricazione di
-filtri
 
 48.—
 
-per la frantumazione
-(shredder)
-
 5. —
 
-27.—
-esenti
+40.––
 
 21
 
@@ -2395,15 +2420,33 @@ esenti
 
 Voce di tariffa
 
-7225.
+7019.
 
 Fondamenti per la riscossione del dazio
 
 Designazione della merce
 
+Sacchi filtranti (tasche) di fliselina di
+90 90 fibre di poliestere con strati intermedi di
+fibre di vetro
+7204.
+Autoveicoli, usati, di ferro o di acciaio
+49 00
+7225.
 Lamiere dette «magnetiche«, di acciaio
 11 11/ al silicio, in lastre o in nastri, senza
 19 90 riguardo alla larghezza
+7226.
+11 11/
+19 90
+7601.
+Alluminio greggio
+20 00
+7605.
+Fili di alluminio
+21 00
+
+22
 
 Impiego
 
@@ -2412,11 +2455,18 @@ favore
 Fr. / 100 kg
 peso lordo
 
+per la fabbricazione di
+filtri
+
+27.—
+
+per la frantumazione
+(shredder)
 costruzione di parti
 elettriche di macchine
 ed apparecchi
 
-—.20
+esenti
 
 per la pressione, laminazione o trafilatura
 per la trafilatura e
@@ -2425,19 +2475,6 @@ industriale
 
 10.—
 
-7226.
-11 11/
-19 90
-7601.
-
-Alluminio greggio
-20 00
-
-7605.
-
-Fili di alluminio
-21 00
-
-22
+—.20
 
 —.60
