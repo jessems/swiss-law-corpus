@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 24 décembre 2002)
+du 30 octobre 2002 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -28,8 +28,8 @@ Mesures d’entraide
 
 Art. 1
 1 Les mesures d’entraide des interprofessions et des organisations de producteurs
-peuvent être étendues dans les domaines suivants:
 
+peuvent être étendues dans les domaines suivants:
 a.
 
 la promotion de la qualité;
@@ -82,9 +82,12 @@ RS 910.1
 
 Agriculture
 
-3 Les mesures visées à l’al. 2, let. b et c, doivent être décidées par une interprofession, le cas échéant par une organisation de producteurs lorsqu’il n’existe pas
+3 Les mesures visées à l’al. 2, let. b et c, doivent être décidées par une interprofes-
+
+sion, le cas échéant par une organisation de producteurs lorsqu’il n’existe pas
 d’interprofession.
 4 Les produits vendus directement par le producteur au consommateur final pour son
+
 ménage ne sont pas soumis aux mesures d’entraide.
 
 Section 2
@@ -138,8 +141,8 @@ sont représentées équitablement en son sein;
 d.
 
 les trois quarts au moins des représentants des producteurs, des transformateurs et, le cas échéant, des commerçants au sein de l’assemblée de
-l’interprofession exercent personnellement une activité dans la production,
-la transformation ou le commerce du produit ou du groupe de produits concerné;
+l’interprofession exercent personnellement une activité dans la production, la
+transformation ou le commerce du produit ou du groupe de produits concerné;
 
 e.
 
@@ -188,8 +191,7 @@ Gestion de l’offre
 
 Si la demande d’extension porte sur des mesures visant à adapter la production ou
 l’offre aux exigences du marché, les statuts des groupements de producteurs ou, le
-cas échéant, ceux de l’interprofession pour les mesures prises à l’échelon de la
-transformation ou du commerce, doivent au moins contenir:
+cas échéant, ceux de l’interprofession pour les mesures prises à l’échelon de la transformation ou du commerce, doivent au moins contenir:
 a.
 
 des règles communes régissant la mise sur le marché des produits;
@@ -209,6 +211,7 @@ Procédure de décision
 appartient à l’assemblée des représentants de l’interprofession ou de
 l’organisation de producteurs d’accepter une mesure d’entraide et de demander au
 Conseil fédéral son extension.
+
 2 Une organisation de producteurs doit prendre les décisions à la majorité des deux
 
 tiers.
@@ -217,9 +220,9 @@ tiers.
 interprofession doit prendre les décisions à la majorité des deux tiers à
 l’échelon de la production, à celui de la transformation et, le cas échéant, à celui du
 commerce.
-4 Lorsqu’une entreprise cumule deux tiers ou plus des droits de vote à son échelon,
 
-il est tenu compte des voix des autres votants du même échelon.
+4 Lorsqu’une entreprise cumule deux tiers ou plus des droits de vote à son échelon, il
+est tenu compte des voix des autres votants du même échelon.
 
 3
 
@@ -281,7 +284,9 @@ Publication des demandes
 
 publie dans la Feuille officielle suisse du commerce les demandes
 d’extension des mesures d’entraide présentées par les interprofessions et les organisations de producteurs.
+
 2 Toute personne peut adresser ses commentaires à l’office dans les 30 jours suivant
+
 la publication.
 
 Section 4
@@ -349,7 +354,9 @@ Exécution des mesures
 mesures.
 2 Elles facturent les contributions aux non-membres.
 3 Des entreprises ou des organisations peuvent collaborer à l’exécution.
-4 Les interprofessions et les organisations de producteurs ordonnent par voie de décision l’exécution des mesures lorsque les intéressés ne les exécutent pas ou qu’ils
+4 Les interprofessions et les organisations de producteurs ordonnent par voie de dé-
+
+cision l’exécution des mesures lorsque les intéressés ne les exécutent pas ou qu’ils
 demandent une décision concernant leurs contributions.
 5 Les mesures administratives qui peuvent être ordonnées par les interprofessions et
 
@@ -410,8 +417,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2003.
 Interprofessions et organisations de producteurs
 
 919.117.72
-
-Annexe 1
+Annexe 13
 (art. 10)
 
 Interprofession du Gruyère
@@ -451,7 +457,17 @@ Taxation
 150.–
 
 2.2. L’Interprofession du Gruyère est chargée d’encaisser les montants.
-2.3. Les montants sont versés à la Confédération après déduction des frais généraux.
+2.3. Les montants sont versés à la Confédération après déduction des frais d’encaissement.
+3. Informations concernant les autres fromages fabriqués
+dans les fromageries produisant du Gruyère
+Les fabricants de Gruyère transmettent sur demande à l’Interprofession du Gruyère
+les quantités d’autres fromages fabriqués, le nom de l’acheteur et la dénomination
+sous laquelle le produit est vendu.
+
+3
+
+Mise à jour selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4983).
 
 7
 
@@ -459,53 +475,56 @@ Taxation
 
 Agriculture
 
-3. Transmission de données
-3.1. La Fiduciaire de l’économie laitière (TSM) transmet sur demande à
-l’Interprofession du Gruyère les données suivantes:
+4. Transmission de données
+4.1. La Fiduciaire de l’économie laitière (TSM) transmet sur demande à l’Interprofession du Gruyère les données suivantes par fabricant produisant du Gruyère ou
+«d’autres fromages à pâte dure, gras» (let. d), selon la liste des produits du Service
+administratif chargé des aides dans le secteur laitier (SAAL):
 a.
 
 les adresses des fabricants et, le cas échéant, celles des affineurs;
 
 b.
 
-les quantités de Gruyère fabriquées;
+les quantités de Gruyère fabriquées (poids du fromage en blanc) et le nombre de meules;
 
 c.
 
-les quantités de Gruyère commercialisées par la vente directe;
+la quantité de lait transformée en Gruyère;
 
 d.
 
-la quantité de lait non pasteurisée, transformée en fromage.
+la quantité «d’autres fromages à pâte dure, gras», d’un poids de meule compris entre 15 et 62 kilos (poids du fromage en blanc) et le nombre de meules;
 
-3.2. L’Interprofession du Gruyère peut transmettre aux services régionaux d'inspection et de consultation en matière d’économie laitière ainsi qu’à la Station fédérale
+e.
+
+la quantité de lait transformée en «autres fromages à pâte dure, gras», d’un
+poids de meule compris entre 15 et 62 kilos.
+
+4.2. L’Interprofession du Gruyère peut transmettre aux services régionaux d’inspection et de consultation en matière d’économie laitière ainsi qu’à la Station fédérale
 de recherches laitières les données nécessaires ainsi que les résultats d’analyses.
-4. Durée de validité
-Les mesures de la présente annexe sont applicables jusqu’au 31 décembre 2003.
+5. Durée de validité
+Les mesures sont applicables jusqu’au 31 décembre 2005.
 
 8
 
 Interprofessions et organisations de producteurs
 
 919.117.72
-
-Annexe 2
+Annexe 24
 (art. 11)
 
 A. Organisation de producteurs Producteurs Suisses de Lait
 1. Montant des contributions
 La Fédération des Producteurs Suisses de Lait (PSL), en tant qu’organisation de
-producteurs au sens de l’art. 2, est habilitée à percevoir auprès des non-membres les
-contributions suivantes:
+producteurs au sens de l’art. 2, al. 2, est habilitée à percevoir auprès des non-membres les contributions suivantes:
 a.
 
-2 ct./kg de lait commercialisé au maximum pour les mesures prévues au
-ch. 2.1.;
+1.5 ct./kg de lait commercialisé au plus pour les mesures visées au ch. 2.1;
 
 b.
 
-0,6 ct./kg de lait commercialisé au maximum pour les mesures prévues au
-ch. 2.3.
+0.525 ct./kg de lait commercialisé au maximum pour les mesures prévues au
+ch. 2.5.
 
 2. Utilisation des contributions
 2.1. La contribution perçue en vertu du ch. 1a doit être utilisée pour les mesures suivantes:
@@ -524,11 +543,18 @@ l’ouverture de nouveaux débouchés.
 
 2.2. L’organisation des artisans fromagers (Fromarte) et l’Association de l’industrie
 laitière suisse seront consultées avant l’application des mesures prévues au ch. 2.1.
-2.3. La contribution perçue en vertu du ch. 1b doit être utilisée pour les mesures
+2.3. Un appel d’offres doit être organisé pour les mesures visées au ch. 2.1, lorsque
+cela est possible sur le plan technique.
+2.4. Les moyens engagés par entreprise doivent être indiqués, à l’attention de
+l’administration, dans le rapport annuel visé à l’art. 13.
+2.5. La contribution perçue en vertu du ch. 1 let. b, doit être utilisée pour les mesures
 d’entraide nationales ou régionales ci-après servant à promouvoir les ventes indépendamment de la marque:
+
+4
+
 a.
 
-la recherche en matière de marketing;
+la recherche marketing;
 
 b.
 
@@ -546,7 +572,16 @@ qualité du lait et des produits laitiers;
 e.
 
 les mesures portant sur plusieurs branches prises en collaboration avec
-Agro-Marketing Suisse (AMS).
+Agro-Marketing Suisse AMS.
+
+Mise à jour selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4983).
+
+9
+
+919.117.72
+
+Agriculture
 
 3. Transmission de données
 Les services administratifs chargés du contingentement laitier et la TSM transmettent sur demande à la PSL les données suivantes:
@@ -557,15 +592,10 @@ les adresses des utilisateurs de lait et des vendeurs sans intermédiaire;
 b.
 
 la quantité de lait vendue aux utilisateurs par les producteurs.
-9
-
-919.117.72
-
-Agriculture
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2003.
+31 décembre 2005.
 
 B. Organisation de producteurs Union suisse des paysans
 1. Montant des contributions
@@ -590,20 +620,15 @@ d.
 2. Utilisation des contributions
 Les contributions perçues en vertu du ch. 1 doivent être utilisées pour des mesures
 de communication liées au marketing de l’agriculture suisse conformément à l’art. 1
-de l’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes de produits agricoles3.
+de l’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes de produits agricoles5.
 3. Transmission de données
 L’office transmet sur demande à l’USP les adresses des détenteurs de bétail et les
 données concernant leurs cheptels.
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2003.
+31 décembre 2005.
 
-C. Organisation de producteurs GalloSuisse
-1. Montant des contributions
-GalloSuisse, en tant qu’organisation de producteurs au sens de l’art. 2, est habilitée
-à percevoir auprès des non-membres les contributions suivantes:
-
-3
+5
 
 10
 
@@ -613,27 +638,32 @@ Interprofessions et organisations de producteurs
 
 919.117.72
 
+C. Organisation de producteurs GalloSuisse
+1. Montant des contributions
+GalloSuisse en tant qu’organisation de producteurs au sens de l’art. 2, al. 2, est habilitée à percevoir auprès de non-membres les contributions suivantes:
 a.
 
-25 centimes au maximum par animal auprès des acheteurs de poussins
+30 centimes au maximum par animal auprès des acheteurs de poussins
 femelles ou de poulettes;
 
 b.
 
-10 centimes au maximum par œuf auprès des acheteurs d’œufs à couver.
+12 centimes au maximum par œuf auprès des acheteurs d’œufs à couver.
 
-Seuls les acheteurs gardant au moins 500 poules pondeuses sont assujettis à
-l’obligation de payer des contributions.
+Seuls les acheteurs gardant au moins 500 animaux d’élevage destinés à la ponte
+(production d’œufs) ou 500 poules pondeuses sont assujettis à l’obligation de payer
+des contributions.
 2. Utilisation des contributions
 Les contributions perçues en vertu du ch. 1 doivent être utilisées pour des mesures
 de communication liées au marketing pour les œufs conformément à l’art. 1 de
 l’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes de produits
-agricoles4.
+agricoles.
 3. Transmission de données
 L’office transmet sur demande à GalloSuisse les données suivantes:
 a.
 
-les adresses de producteurs suisses d’œufs détenant plus de 500 poules pondeuses et le nombre des animaux effectivement détenus;
+les adresses des producteurs suisses détenant plus de 500 animaux d’élevage
+destinés à la ponte ou 500 poules pondeuses et le nombre des animaux effectivement détenus;
 
 b.
 
@@ -642,31 +672,16 @@ ainsi que les quantités importées.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2003.
+31 décembre 2005.
 
 D. Interprofession Emmentaler Switzerland
 1. Montant des contributions
-L’Emmentaler Switzerland (ES), en tant qu’interprofession au sens de l’art. 1, est
-habilitée à percevoir auprès des non-membres une contribution maximale de
-55 ct./kg d’Emmental fabriqué.
-2. Utilisation des contributions
-La contribution perçue en vertu du ch. 1 doit être utilisée pour les mesures suivantes:
-
-4
-
-a.
-
-la publicité;
-
-b.
-
-les relations publiques;
-
-c.
-
-les foires et expositions.
-
-RS 916.010
+1.1. L’Emmentaler Switzerland (ES), en tant qu’interprofession au sens de l’art. 2,
+al. 1, est habilitée à percevoir auprès des fabricants non-membres (fromagers) une
+contribution maximale de 17 ct./kg d’Emmentaler fabriqué.
+1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée
+en Emmentaler, le facteur de conversion entre le poids mûr et le lait utilisé doit être
+de 8,15.
 
 11
 
@@ -674,30 +689,7 @@ RS 916.010
 
 Agriculture
 
-3. Transmission de données
-La TSM transmet sur demande à l’ES les données suivantes:
-a.
-
-les adresses des fabricants et, le cas échéant, celles des affineurs;
-
-b.
-
-les quantités d’Emmental fabriquées;
-
-c.
-
-les quantités d’Emmental commercialisées par la vente directe.
-
-4. Durée de validité
-L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2003.
-
-E. Interprofession du Vacherin Fribourgeois
-1. Contributions financières visant à soutenir les mesures d’entraide
-L’Interprofession du Vacherin Fribourgeois, en tant qu’interprofession au sens de
-l’art. 1, est habilitée à percevoir auprès des non-membres une contribution maximale
-de 80 ct./kg de Vacherin Fribourgeois fabriqué.
-2. Mesure d’entraide
+2. Utilisation des contributions
 La contribution perçue en vertu du ch. 1 doit être utilisée pour les mesures suivantes:
 a.
 
@@ -712,22 +704,148 @@ c.
 les foires et expositions.
 
 3. Transmission de données
-La TSM transmet sur demande à l’Interprofession du Vacherin Fribourgeois les
-données suivantes:
+La TSM transmet sur demande à ES les données suivantes par fabricant produisant
+de l’Emmentaler ou «d’autres fromages à pâte dure, gras» (let. d), selon la liste des
+produits SAAL:
 a.
 
 les adresses des fabricants et, le cas échéant, celles des affineurs;
 
 b.
 
-les quantités de Vacherin Fribourgeois fabriquées;
+les quantités d’Emmentaler fabriquées (poids du fromage en blanc) et le
+nombre de meules;
 
 c.
 
-les quantités de Vacherin Fribourgeois commercialisées par la vente directe.
+la quantité de lait transformée en Emmentaler;
+
+d.
+
+les quantités fabriquées «d’autres fromages à pâte dure, gras», d’un poids de
+meule supérieur à 70 kg (poids du fromage en blanc), et le nombre de meules;
+
+e.
+
+la quantité de lait transformée en «autres fromages à pâte dure, gras», d’un
+poids de meule supérieur à 70 kilos;
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2003.
+31 décembre 2005.
+
+E. Interprofession du Vacherin Fribourgeois
+1. Contributions financières visant à soutenir les mesures d’entraide
+1.1. L’Interprofession du Vacherin Fribourgeois, en tant qu’interprofession au sens
+de l’art. 1, al. 1, est habilitée à percevoir auprès des fabricants non-membres (fromagers) une contribution maximale de 80 ct./kg de Vacherin Fribourgeois fabriqué.
+1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée
+en Vacherin fribourgeois, le facteur de conversion entre le poids mûr et le lait utilisé
+doit être de 11,026.
+2. Mesure d’entraide
+La contribution perçue en vertu du ch. 1 doit être utilisée pour les mesures suivantes:
 
 12
+
+a.
+
+la publicité;
+
+b.
+
+les relations publiques;
+
+c.
+
+les foires et expositions.
+
+Interprofessions et organisations de producteurs
+
+919.117.72
+
+3. Transmission de données
+La TSM transmet sur demande à l’Interprofession du Vacherin fribourgeois les données suivantes par fabricant produisant du Vacherin fribourgeois ou «d’autres fromages à pâte mi-dure, gras» (let. d), selon la liste des produits SAAL:
+a.
+
+les adresses des fabricants et, le cas échéant, celles des affineurs;
+
+b.
+
+les quantités de Vacherin fribourgeois fabriquées (poids du fromage en
+blanc) et le nombre de meules;
+
+c.
+
+la quantité de lait transformée en Vacherin fribourgeois;
+
+d.
+
+les quantités fabriquées «d’autres fromages à pâte mi-dure, gras», d’un poids
+de meule compris entre 5 et 12 kilos (poids du fromage en blanc), et le nombre de meules;
+
+e.
+
+la quantité de lait transformée en «autres fromages à pâte mi-dure, gras»,
+d’un poids de meule compris entre 5 et 12 kilos;
+
+4. Durée de validité
+L’obligation des non-membres de payer des contributions s’applique jusqu’au
+31 décembre 2005.
+
+F. Interprofession Sbrinz Käse GmbH
+1. Montant des contributions
+1.1. La Sbrinz Käse GmbH, en tant qu’interprofession au sens de l’art. 2, al. 1, est
+habilitée à percevoir auprès des fabricants non-membres (fromagers) une contribution maximale de 1,15 fr./kg de Sbrinz fabriqué.
+1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée
+en Sbrinz, le facteur de conversion entre le poids mûr et le lait utilisé doit être de
+7,8.
+2. Utilisation des contributions
+La contribution perçue en vertu du ch. 1 doit être utilisée pour les mesures suivantes:
+a.
+
+la publicité;
+
+b.
+
+la communication;
+
+c.
+
+les foires et expositions.
+
+3. Transmission de données
+La TSM transmet sur demande à la Sbrinz Käse GmbH les données suivantes par
+fabricant, produisant du Sbrinz ou «d’autres fromages à pâte dure, gras» (let. d), selon la liste des produits SAAL:
+a.
+
+les adresses des fabricants et, le cas échéant, celles des affineurs;
+
+b.
+
+les quantités de Sbrinz fabriquées (poids du fromage en blanc) et le nombre
+de meules;
+13
+
+919.117.72
+
+Agriculture
+
+c.
+
+la quantité de lait transformée en Sbrinz;
+
+d.
+
+les quantités fabriquées «d’autres fromages à pâte dure, gras», d’un poids de
+meule compris entre 20 kg et 50 kg (poids du fromage blanc) et le nombre
+de meules;
+
+e.
+
+la quantité de lait transformée en «autres fromages à pâte dure, gras», d’un
+poids de meule compris entre 20 et 50 kilos.
+
+4. Durée de validité
+L’obligation des non-membres de payer des contributions s’applique jusqu’au
+31 décembre 2005.
+
+14
