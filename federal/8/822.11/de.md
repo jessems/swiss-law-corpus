@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/57_57_57"
 title: "Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG)"
 short: "ArG"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20000801-de-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20000901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ Bundesgesetz
 
 (Arbeitsgesetz)
 
-vom 13. März 1964 (Stand am 27. Juni 2000)
+vom 13. März 1964 (Stand am 2. August 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 26, 31bis Absatz 2, 34bis, 34ter, 36, 64, 64bis, 85, 103
-und 114bis der Bundesverfassung1,
-nach Einsicht in eine Botschaft des Bundesrates vom 30. September 19602,
+und 114bis der Bundesverfassung1,2
+nach Einsicht in eine Botschaft des Bundesrates vom 30. September 19603,
 beschliesst:
 
 I. Geltungsbereich
@@ -33,40 +33,34 @@ Geltungsbereich
 
 1 Das Gesetz ist, unter Vorbehalt der Artikel 2–4, anwendbar auf alle
 
-öffentlichen und privaten Betriebe.3
+öffentlichen und privaten Betriebe.4
 2 Ein Betrieb im Sinne des Gesetzes liegt vor, wenn ein Arbeitgeber
 
-dauernd oder vorübergehend einen oder mehrere Arbeitnehmer beschäftigt, unabhängig davon, ob bestimmte Einrichtungen oder Anlagen vorhanden sind. Wenn die Voraussetzungen für die Anwendbarkeit des Gesetzes nur für einzelne Teile eines Betriebes gegeben sind,
-ist das Gesetz nur auf diese anwendbar.
+dauernd oder vorübergehend einen oder mehrere Arbeitnehmer
+beschäftigt, unabhängig davon, ob bestimmte Einrichtungen oder
+Anlagen vorhanden sind. Wenn die Voraussetzungen für die Anwendbarkeit des Gesetzes nur für einzelne Teile eines Betriebes gegeben
+sind, ist das Gesetz nur auf diese anwendbar.
 3 Auf Arbeitnehmer, welche ein im Auslande gelegener Betrieb in der
 
 Schweiz beschäftigt, ist das Gesetz anwendbar, soweit dies nach den
 Umständen möglich ist.
-Art. 2
-Ausnahmen vom
-betrieblichen
-Geltungsbereich
-
-1 Das Gesetz ist, unter Vorbehalt von Artikel 3a, nicht anwendbar:4
-
-a.
-
-auf Verwaltungen des Bundes, der Kantone und Gemeinden,
-unter Vorbehalt von Absatz 2;
 
 AS 1966 57
 1
-[BS 1 3; AS 1976 2001]. Den genannten Bestimmungen entsprechen heute die Art. 13,
-41, 45, 57, 59, 63, 87, 92, 94–96, 98, 103, 110, 117, 122, 123, 147, 164, 166–169, 172,
-173, 177, 178, 187, 188, 190 und 191 der BV vom 18. April 1999 (SR 101).
+[BS 1 3; AS 1976 2001]. Den genannten Bestimmungen entsprechen heute die Art. 63,
+87, 92, 95, 110, 117, 122, 177 Abs. 3, 188 Abs. 2 und 190 Abs. 1 (nach Inkrafttreten des
+Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz; BBl 1999 8633;
+Art. 188 Abs. 2, 189 Abs. 1, 191 Abs. 3 und 191a Abs. 2) der BV vom 18. April 1999
+(SR 101).
 2
-BBl 1960 II 909
+Fassung gemäss Ziff. VII 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 3
+BBl 1960 II 909
+4
 Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
 1569 1580; BBl 1998 1394).
-4
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1993, in Kraft seit 1. Mai 1994 (AS 1994
-1035 1036; BBl 1993 I 805).
 
 1
 
@@ -74,7 +68,19 @@ Fassung gemäss Ziff. I des BG vom 8. Okt. 1993, in Kraft seit 1. Mai 1994 (AS 1
 
 Arbeitnehmerschutz
 
-b.5 auf Betriebe, die der Bundesgesetzgebung über die Arbeit in
+Art. 2
+Ausnahmen vom
+betrieblichen
+Geltungsbereich
+
+1 Das Gesetz ist, unter Vorbehalt von Artikel 3a, nicht anwendbar:5
+
+a.
+
+auf Verwaltungen des Bundes, der Kantone und Gemeinden,
+unter Vorbehalt von Absatz 2;
+
+b.6 auf Betriebe, die der Bundesgesetzgebung über die Arbeit in
 Unternehmen des öffentlichen Verkehrs unterstehen;
 c.
 
@@ -108,28 +114,27 @@ der Lehrlinge erforderlich ist.
 4 Die Bestimmungen des Gesetzes und seiner Verordnungen über das
 
 Mindestalter sind anwendbar auf Betriebe im Sinne von Absatz 1
-Buchstaben d–g.6
+Buchstaben d–g.7
 Art. 3
 Ausnahmen vom
 persönlichen
 Geltungsbereich
 
+Das Gesetz ist, unter Vorbehalt von Artikel 3a, ferner nicht anwendbar:8
+a.
+
 5
 6
 7
+8
 
 2
 
-Das Gesetz ist, unter Vorbehalt von Artikel 3a, ferner nicht anwendbar:7
-a.
-
 auf Personen geistlichen Standes und andere Personen, die im
-Dienste von Kirchen stehen, sowie auf Angehörige von Ordens- und Mutterhäusern oder anderer religiöser Gemeinschaften;
+Dienste von Kirchen stehen, sowie auf Angehörige von Or-
 
-b.
-
-auf das in der Schweiz wohnhafte Personal öffentlicher Verwaltungen ausländischer Staaten oder internationaler Organisationen;
-
+Fassung gemäss Ziff. I des BG vom 8. Okt. 1993, in Kraft seit 1. Mai 1994 (AS 1994
+1035 1036; BBl 1993 I 805).
 Fassung gemäss Art. 28 Abs. 2 des Arbeitszeitgesetzes vom 8. Okt. 1971, in Kraft seit
 28. Mai 1972 (SR 822.21).
 Eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Aug. 2000 (AS 2000
@@ -141,7 +146,12 @@ Fassung gemäss Ziff. I des BG vom 8. Okt. 1993, in Kraft seit 1. Mai 1994 (AS 1
 
 Arbeitsgesetz
 
-c.8 auf die Besatzungen von schweizerischen Flugbetriebsunternehmen;
+dens- und Mutterhäusern oder anderer religiöser Gemeinschaften;
+b.
+
+auf das in der Schweiz wohnhafte Personal öffentlicher Verwaltungen ausländischer Staaten oder internationaler Organisationen;
+
+c.9 auf die Besatzungen von schweizerischen Flugbetriebsunternehmen;
 d.
 
 auf Arbeitnehmer, die eine höhere leitende Tätigkeit oder eine
@@ -153,24 +163,31 @@ e.
 auf Assistenzärzte, Lehrer an Privatschulen sowie auf Lehrer,
 Fürsorger, Erzieher und Aufseher in Anstalten;
 
-f.9
-
-auf Heimarbeitnehmer;
-
+f.10 auf Heimarbeitnehmer;
 g.
 
 auf Handelsreisende im Sinne der Bundesgesetzgebung;
 
-h.10 auf Arbeitnehmer, die dem Abkommen vom 21. Mai
-195411 über die Arbeitsbedingungen der Rheinschiffer unterstehen.
-Art. 3a12
+h.11 auf Arbeitnehmer, die dem Abkommen vom 21. Mai
+195412 über die Arbeitsbedingungen der Rheinschiffer unterstehen.
+Art. 3a13
 Vorschriften
 über den
-Gesundheitsschutz13
+Gesundheitsschutz14
+
+9
+10
+11
+12
+13
+14
+15
+16
+17
 
 Die Vorschriften dieses Gesetzes über den Gesundheitsschutz (Art. 6,
-35 und 36a) sind jedoch anwendbar:14
-a.15 auf die Verwaltungen des Bundes, der Kantone und Gemeinden;
+35 und 36a) sind jedoch anwendbar:15
+a.16 auf die Verwaltungen des Bundes, der Kantone und Gemeinden;
 b.
 
 auf Arbeitnehmer, die eine höhere leitende Tätigkeit oder eine
@@ -180,24 +197,7 @@ ausüben;
 c.
 
 auf Assistenzärzte, Lehrer an Privatschulen sowie auf Lehrer,
-Fürsorger, Erzieher16 und Aufseher in Anstalten.
-
-Art. 4
-Familienbetriebe
-
-1 Das Gesetz ist nicht anwendbar auf Betriebe, in denen lediglich der
-
-Ehegatte des Betriebsinhabers, seine Blutsverwandten in auf- und ab-
-
-8
-9
-10
-11
-12
-13
-14
-15
-16
+Fürsorger, Erzieher17 und Aufseher in Anstalten.
 
 Fassung gemäss Ziff. II 2 des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995 (AS 1994
 3010 3024; BBl 1992 I 607).
@@ -222,7 +222,12 @@ Berichtigt von der Redaktionskommissionder BVers (Art. 33 des Geschäftsverkehrs
 
 Arbeitnehmerschutz
 
-steigender Linie und deren Ehegatten sowie seine Stief- und Adoptivkinder tätig sind.
+Art. 4
+Familienbetriebe
+
+1 Das Gesetz ist nicht anwendbar auf Betriebe, in denen lediglich der
+
+Ehegatte des Betriebsinhabers, seine Blutsverwandten in auf- und absteigender Linie und deren Ehegatten sowie seine Stief- und Adoptivkinder tätig sind.
 2 Sind im Betrieb auch andere als die in Absatz 1 erwähnten Personen
 
 tätig, so ist das Gesetz nur auf diese anwendbar.
@@ -236,14 +241,14 @@ Sondervorschriften für industrielle Betriebe
 1 Die besonderen Vorschriften des Gesetzes für industrielle Betriebe
 
 sind auf den einzelnen Betrieb oder auf einzelne Betriebsteile nur anwendbar aufgrund einer Unterstellungsverfügung des Bundesamtes für
-Wirtschaft und Arbeit (Bundesamt)17 .18
+Wirtschaft und Arbeit (Bundesamt)18.19
 2 Als industrielle Betriebe im Sinne des Gesetzes gelten Betriebe mit
 
 fester Anlage von dauerndem Charakter für die Herstellung, Verarbeitung oder Behandlung von Gütern oder für die Erzeugung, Umwandlung oder Übertragung von Energie, sofern
 
-17
-
 18
+
+19
 
 4
 
@@ -271,15 +276,15 @@ Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (A
 
 Arbeitsgesetz
 
-II. Gesundheitsschutz19 und Plangenehmigung20
-Art. 621
+II. Gesundheitsschutz20 und Plangenehmigung21
+Art. 622
 Pflichten der
 Arbeitgeber und
 Arbeitnehmer
 
 1 Der Arbeitgeber ist verpflichtet, zum Schutze der Gesundheit der Ar-
 
-beitnehmer alle Massnahmen zu treffen, die nach der Erfahrung notwendig, nach dem Stand der Technik anwendbar und den Verhältnissen des Betriebes angemessen sind. Er hat im weiteren die erforderlichen Massnahmen zum Schutze der persönlichen Integrität der Arbeitnehmer vorzusehen.22
+beitnehmer alle Massnahmen zu treffen, die nach der Erfahrung notwendig, nach dem Stand der Technik anwendbar und den Verhältnissen des Betriebes angemessen sind. Er hat im weiteren die erforderlichen Massnahmen zum Schutze der persönlichen Integrität der Arbeitnehmer vorzusehen.23
 2 Der
 
 Arbeitgeber hat insbesondere die betrieblichen Einrichtungen
@@ -288,7 +293,7 @@ und Überbeanspruchungen der Arbeitnehmer nach Möglichkeit vermieden werden.
 
 2bis Der Arbeitgeber hat dafür zu sorgen, dass der Arbeitnehmer in
 
-Ausübung seiner beruflichen Tätigkeit keinen Alkohol oder andere berauschende Mittel konsumieren muss. Der Bundesrat regelt die Ausnahmen.23
+Ausübung seiner beruflichen Tätigkeit keinen Alkohol oder andere berauschende Mittel konsumieren muss. Der Bundesrat regelt die Ausnahmen.24
 3 Für den Gesundheitsschutz hat der Arbeitgeber die Arbeitnehmer zur
 
 Mitwirkung heranzuziehen. Diese sind verpflichtet, den Arbeitgeber in
@@ -297,18 +302,18 @@ unterstützen.
 4 Durch Verordnung wird bestimmt, welche Massnahmen für den Ge-
 
 sundheitsschutz in den Betrieben zu treffen sind.
-Art. 724
+Art. 725
 1 Wer einen industriellen Betrieb errichten oder umgestalten will, muss
 Plangenehmigung und Betriebsbewilligung bei der kantonalen Behörde um die Genehmigung der geplanten Anla-
 
 ge nachsuchen. Diese holt den Bericht des Eidgenössischen Arbeitsinspektorats und durch dessen Vermittlung den Mitbericht der Schweizerischen Unfallversicherungsanstalt ein. Die im Bericht und Mitbericht ausdrücklich als Weisungen bezeichneten Anträge werden von
 der kantonalen Behörde als Auflagen in die Plangenehmigung aufgenommen.
-19
 20
 21
 22
 23
 24
+25
 
 Ausdruck gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
 1569 1580; BBl 1998 1394). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -340,9 +345,9 @@ Einrichtung des Betriebes der Plangenehmigung entsprechen.
 4
 
 Ist für die Errichtung oder Umgestaltung eines Betriebs die Genehmigung einer Bundesbehörde erforderlich, so erteilt diese auch die
-Plangenehmigung im Verfahren nach Absatz 1. Auf Berichte und Mitberichte sind die Artikel 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199725 anwendbar.26
+Plangenehmigung im Verfahren nach Absatz 1. Auf Berichte und Mitberichte sind die Artikel 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199726 anwendbar.27
 
-Art. 827
+Art. 828
 Nichtindustrielle
 Betriebe
 
@@ -354,24 +359,24 @@ Art. 9
 1 Die wöchentliche Höchstarbeitszeit beträgt:
 Wöchentliche
 Höchstarbeitszeit
-a.28 45 Stunden für Arbeitnehmer in industriellen Betrieben sowie
+a.29 45 Stunden für Arbeitnehmer in industriellen Betrieben sowie
 
 für Büropersonal, technische und andere Angestellte, mit Einschluss des Verkaufspersonals in Grossbetrieben des Detailhandels;
 b.
 
 50 Stunden für alle übrigen Arbeitnehmer.
 
-2 ...29
+2 ...30
 3 Für bestimmte Gruppen von Betrieben oder Arbeitnehmern kann die
 
 wöchentliche Höchstarbeitszeit durch Verordnung zeitweise um höch-
 
-25
 26
-
 27
+
 28
 29
+30
 
 6
 
@@ -402,7 +407,7 @@ werden, sofern und solange zwingende Gründe dies rechtfertigen.
 des Verkaufspersonals in Grossbetrieben des Detailhandels, die im
 gleichen Betrieb oder Betriebsteil zusammen mit Arbeitnehmern beschäftigt werden, für die eine längere wöchentliche Höchstarbeitszeit
 gilt, ist diese ebenfalls anwendbar.
-Art. 1030
+Art. 1031
 Tages- und
 Abendarbeit
 
@@ -422,7 +427,7 @@ Art. 11
 Ausgleich ausfallender
 Arbeitszeit
 
-30
+31
 
 Wird die Arbeit wegen Betriebsstörungen, wegen Betriebsferien, zwischen arbeitsfreien Tagen oder unter ähnlichen Umständen für verhältnismässig kurze Zeit ausgesetzt oder werden einem Arbeitnehmer auf
 seinen Wunsch arbeitsfreie Tage eingeräumt, so darf der Arbeitgeber
@@ -468,9 +473,9 @@ a.
 
 b.
 
-140 Stunden für Arbeitnehmer mit einer wöchentlichen Höchstarbeitszeit von 50 Stunden.31
+140 Stunden für Arbeitnehmer mit einer wöchentlichen Höchstarbeitszeit von 50 Stunden.32
 
-3 - 4 ...32
+3 - 4 ...33
 
 Art. 13
 Lohnzuschlag für 1 Der Arbeitgeber hat den Arbeitnehmern für die Überzeitarbeit einen
@@ -484,7 +489,7 @@ für Überzeitarbeit, die 60 Stunden im Kalenderjahr übersteigt.
 
 mer innert eines angemessenen Zeitraums durch Freizeit von gleicher
 Dauer ausgeglichen, so ist kein Zuschlag auszurichten.
-Art. 1433
+Art. 1434
 
 2. Ruhezeit
 Art. 15
@@ -493,9 +498,9 @@ Pausen
 1 Die Arbeit ist durch Pausen von folgender Mindestdauer zu unterbre-
 
 chen:
-31
 32
 33
+34
 
 8
 
@@ -526,7 +531,7 @@ Stunden.
 2 Die Pausen gelten als Arbeitszeit, wenn die Arbeitnehmer ihren Ar-
 
 beitsplatz nicht verlassen dürfen.
-Art. 15a34
+Art. 15a35
 Tägliche
 Ruhezeit
 
@@ -537,14 +542,14 @@ aufeinanderfolgenden Stunden zu gewähren.
 
 che bis auf acht Stunden herabgesetzt werden, sofern die Dauer von elf
 Stunden im Durchschnitt von zwei Wochen eingehalten wird.
-Art. 1635
+Art. 1636
 Verbot der
 Nachtarbeit
 
 Die Beschäftigung von Arbeitnehmern ausserhalb der betrieblichen
 Tages- und Abendarbeit nach Artikel 10 (Nachtarbeit) ist untersagt.
 Vorbehalten bleibt Artikel 17.
-Art. 1736
+Art. 1737
 
 Ausnahmen
 vom Verbot
@@ -568,9 +573,9 @@ bewilligt.
 6 Der Arbeitgeber darf den Arbeitnehmer ohne dessen Einverständnis
 
 nicht zu Nachtarbeit heranziehen.
-34
 35
 36
+37
 
 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
 1569 1580; BBl 1998 1394).
@@ -585,7 +590,7 @@ Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (A
 
 Arbeitnehmerschutz
 
-Art. 17a37
+Art. 17a38
 Dauer der
 Nachtarbeit
 
@@ -599,7 +604,7 @@ genden Nächten beschäftigt, so darf die tägliche Arbeitszeit unter den
 Voraussetzungen, welche durch Verordnung festzulegen sind, zehn
 Stunden betragen; sie muss aber, mit Einschluss der Pausen, innerhalb
 eines Zeitraumes von zwölf Stunden liegen.
-Art. 17b38
+Art. 17b39
 Lohn- und
 Zeitzuschlag
 
@@ -638,8 +643,8 @@ gleichwertige Ausgleichsruhezeiten innerhalb eines Jahres gewährt werden.
 amt zur Beurteilung vorzulegen; dieses stellt die Gleichwertigkeit mit
 der gesetzlichen Ausgleichsruhezeit nach Absatz 2 fest.
 
-37
 38
+39
 
 10
 
@@ -652,7 +657,7 @@ Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (
 
 Arbeitsgesetz
 
-Art. 17c39
+Art. 17c40
 Medizinische
 Untersuchung
 und Beratung
@@ -668,14 +673,14 @@ Gruppen von Arbeitnehmern kann die medizinische Untersuchung obligatorisch erkl�
 3 Die Kosten der medizinischen Untersuchung und der Beratung trägt
 
 der Arbeitgeber, soweit nicht die Krankenkasse oder ein anderer Versicherer des Arbeitnehmers dafür aufkommt.
-Art. 17d40
+Art. 17d41
 Untauglichkeit
 zur Nachtarbeit
 
 Der Arbeitgeber hat den Arbeitnehmer, der aus gesundheitlichen
 Gründen zur Nachtarbeit untauglich erklärt wird, nach Möglichkeit zu
 einer ähnlichen Tagesarbeit zu versetzen, zu der er tauglich ist.
-Art. 17e41
+Art. 17e42
 
 Weitere Massnahmen bei
 Nachtarbeit
@@ -688,7 +693,7 @@ namentlich im Hinblick auf die Sicherheit des Arbeitsweges, die Organisation des
 2 Die Bewilligungsbehörden können die Arbeitszeitbewilligungen mit
 
 entsprechenden Auflagen verbinden.
-Art. 1842
+Art. 1843
 Verbot der
 Sonntagsarbeit
 
@@ -700,10 +705,10 @@ schäftigung von Arbeitnehmern untersagt. Vorbehalten bleibt Artikel 19.
 stens eine Stunde vorgezogen oder verschoben werden, wenn die Arbeitnehmervertretung im Betrieb oder, wo eine solche nicht besteht,
 die Mehrheit der betroffenen Arbeitnehmer dem zustimmt.
 
-39
 40
 41
 42
+43
 
 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
 1569 1580; BBl 1998 1394).
@@ -720,7 +725,7 @@ Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (A
 
 Arbeitnehmerschutz
 
-Art. 1943
+Art. 1944
 Ausnahmen vom
 Verbot der
 Sonntagsarbeit
@@ -740,7 +745,7 @@ Bundesamt, vorübergehende Sonntagsarbeit von der kantonalen Behörde bewilligt.
 5 Der Arbeitgeber darf den Arbeitnehmer ohne dessen Einverständnis
 
 nicht zu Sonntagsarbeit heranziehen.
-Art. 2044
+Art. 2045
 Freier Sonntag
 und Ersatzruhe
 
@@ -759,7 +764,7 @@ mindestens 24 aufeinanderfolgenden Stunden zu gewähren.
 übergehend zur Arbeit heranziehen, soweit dies notwendig ist, um dem
 Verderb von Gütern vorzubeugen oder um Betriebsstörungen zu vermeiden oder zu beseitigen; doch ist die Ersatzruhe spätestens in der
 folgenden Woche zu gewähren.
-Art. 20a45
+Art. 20a46
 Feiertage und
 religiöse Feiern
 
@@ -771,9 +776,9 @@ gleichstellen und sie nach Kantonsteilen verschieden ansetzen.
 
 anerkannten religiösen Feiertagen die Arbeit auszusetzen. Er hat je-
 
-43
 44
 45
+46
 
 12
 
@@ -805,9 +810,9 @@ Ausnahme der Wochen, in die ein arbeitsfreier Tag fällt.
 2 Der Arbeitgeber darf im Einverständnis mit dem Arbeitnehmer die
 
 wöchentlichen freien Halbtage für höchstens vier Wochen zusammenhängend gewähren; die wöchentliche Höchstarbeitszeit ist im Durchschnitt einzuhalten.
-3 Artikel 20 Absatz 3 ist sinngemäss anwendbar.46
+3 Artikel 20 Absatz 3 ist sinngemäss anwendbar.47
 
-Art. 2247
+Art. 2248
 Verbot der
 Abgeltung der
 Ruhezeit
@@ -815,9 +820,9 @@ Ruhezeit
 Soweit das Gesetz Ruhezeiten vorschreibt, dürfen diese nicht durch
 Geldleistungen oder andere Vergünstigungen abgegolten werden, ausser bei Beendigung des Arbeitsverhältnisses.
 
-3. Ununterbrochener Betrieb48
-Art. 2349
-Art. 2450
+3. Ununterbrochener Betrieb49
+Art. 2350
+Art. 2451
 Ununterbrochener Betrieb
 
 1 Der ununterbrochene Betrieb bedarf der Bewilligung.
@@ -830,11 +835,11 @@ sofern
 
 ein dringendes Bedürfnis nachgewiesen wird.
 
-46
 47
 48
 49
 50
+51
 
 Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
 1569 1580; BBl 1998 1394).
@@ -865,8 +870,8 @@ werden.
 
 über die Nacht- und Sonntagsarbeit anwendbar.
 
-4. Weitere Vorschriften51
-Art. 2552
+4. Weitere Vorschriften52
+Art. 2553
 Schichtenwechsel
 
 1 Die Arbeitszeit ist so einzuteilen, dass der einzelne Arbeitnehmer
@@ -890,7 +895,7 @@ Weitere Schutzbestimmungen
 die Überzeit-, Nacht- und Sonntagsarbeit sowie über die
 Schichtarbeit und den ununterbrochenen Betrieb können zum Schutze
 der Arbeitnehmer durch Verordnung im Rahmen der wöchentlichen
-Höchstarbeitszeit weitere Bestimmungen aufgestellt werden.53
+Höchstarbeitszeit weitere Bestimmungen aufgestellt werden.54
 
 2 Die wöchentliche Höchstarbeitszeit kann für bestimmte Gruppen von
 
@@ -898,9 +903,9 @@ Betrieben oder Arbeitnehmern durch Verordnung verkürzt werden,
 soweit dies zum Schutze der Gesundheit der Arbeitnehmer erforderlich
 ist.
 
-51
 52
 53
+54
 
 14
 
@@ -920,10 +925,10 @@ Sonderbestimmungen für bestimmte Gruppen durch Verordnung ganz oder teilweise v
 kel 9–17a, 17b Absatz 1, 18–20, 21, 24, 25, 31 und 36 ausgenommen
 oder Arbeitnehund entsprechenden Sonderbestimmungen unterstellt werden, soweit
 mern
-dies mit Rücksicht auf ihre besonderen Verhältnisse notwendig ist.54
+dies mit Rücksicht auf ihre besonderen Verhältnisse notwendig ist.55
 
 1bis Insbesondere werden kleingewerbliche Betriebe, für die Nachtund Sonntagsarbeit betriebsnotwendig ist, von der Bewilligungspflicht
-ausgenommen.55
+ausgenommen.56
 2 Solche Sonderbestimmungen können insbesondere erlassen werden
 
 a.
@@ -977,8 +982,8 @@ Ordnung der Arbeitszeit erforderlich ist;
 
 m. für Arbeitnehmer, deren Arbeitszeit in erheblichem Masse blosse Präsenzzeit ist oder deren Tätigkeit in erheblichem Masse
 
-54
 55
+56
 
 Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
 1569 1580; BBl 1998 1394).
@@ -1002,7 +1007,7 @@ dieser Vorschriften ausserordentliche Schwierigkeiten entgegenstehen
 und das Einverständnis der Mehrheit der beteiligten Arbeitnehmer
 oder deren Vertretung im Betriebe vorliegt.
 
-IV. Sonderschutzvorschriften56
+IV. Sonderschutzvorschriften57
 1. Jugendliche Arbeitnehmer
 Art. 29
 Allgemeine
@@ -1041,7 +1046,7 @@ dem vollendeten 15. Altersjahr dürfen Jugendliche nicht beschäftigt werden. Vo
 ben oder Arbeitnehmern sowie unter welchen Voraussetzungen:
 a.
 
-56
+57
 
 16
 
@@ -1059,7 +1064,7 @@ b.
 
 Jugendliche im Alter von unter 15 Jahren bei kulturellen,
 künstlerischen und sportlichen Darbietungen sowie in der
-Werbung beschäftigt werden dürfen.57
+Werbung beschäftigt werden dürfen.58
 
 3 Die Kantone, in denen die Schulpflicht vor dem vollendeten 15. Al-
 
@@ -1071,30 +1076,30 @@ Ruhezeit
 
 1 Die tägliche Arbeitszeit der Jugendlichen darf diejenige der andern
 
-im Betriebe beschäftigten Arbeitnehmer und, falls keine anderen Arbeitnehmer vorhanden sind, die ortsübliche Arbeitszeit nicht überschreiten und nicht mehr als neun Stunden betragen. Auf die Arbeitszeit sind allfällige Überzeitarbeit sowie obligatorischer Unterricht, soweit er in die Arbeitszeit fällt, anzurechen.58
+im Betriebe beschäftigten Arbeitnehmer und, falls keine anderen Arbeitnehmer vorhanden sind, die ortsübliche Arbeitszeit nicht überschreiten und nicht mehr als neun Stunden betragen. Auf die Arbeitszeit sind allfällige Überzeitarbeit sowie obligatorischer Unterricht, soweit er in die Arbeitszeit fällt, anzurechen.59
 2 Die Tagesarbeit der Jugendlichen muss, mit Einschluss der Pausen,
 
 innerhalb eines Zeitraumes von zwölf Stunden liegen. Jugendliche bis
 zum vollendeten 16. Altersjahr dürfen höchstens bis 20 Uhr und Jugendliche von mehr als 16 Jahren höchstens bis 22 Uhr beschäftigt
 werden. Vorbehalten bleiben abweichende Bestimmungen über die
-Beschäftigung Jugendlicher im Sinne von Artikel 30 Absatz 2.59
+Beschäftigung Jugendlicher im Sinne von Artikel 30 Absatz 2.60
 3 Jugendliche dürfen bis zum vollendeten 16. Altersjahr zu Überzeitar-
 
-beit nicht eingesetzt werden. 60
+beit nicht eingesetzt werden. 61
 4 Der Arbeitgeber darf Jugendliche während der Nacht und an Sonnta-
 
 gen nicht beschäftigen. Ausnahmen können, insbesondere im Interesse
 der beruflichen Ausbildung sowie für die Beschäftigung Jugendlicher
-im Sinne von Artikel 30 Absatz 2, durch Verordnung vorgesehen werden. 61
+im Sinne von Artikel 30 Absatz 2, durch Verordnung vorgesehen werden. 62
 Art. 32
 Besondere Fürsorgepflichten
 des Arbeitgebers
 
-57
 58
 59
 60
 61
+62
 
 1 Erkrankt der Jugendliche, erleidet er einen Unfall oder erweist er sich
 
@@ -1122,9 +1127,9 @@ Arbeitnehmerschutz
 
 hat dieser für eine ausreichende und dem Alter entsprechende Verpflegung sowie für gesundheitlich und sittlich einwandfreie Unterkunft zu
 sorgen.
-Art. 33–3462
+Art. 33–3463
 
-2. 63 Schwangere Frauen und stillende Mütter64
+2. 64 Schwangere Frauen und stillende Mütter65
 Art. 35
 Gesundheitsschutz bei
 Mutterschaft
@@ -1161,9 +1166,9 @@ nicht und danach bis zur 16. Woche nur mit ihrem Einverständnis beschäftigt we
 
 schen 20 Uhr und 6 Uhr nicht beschäftigt werden.
 
-62
 63
 64
+65
 
 18
 
@@ -1193,8 +1198,8 @@ während der in Absatz 1 festgelegten Zeiträume Anspruch auf
 einer angemessenen Vergütung für ausfallenden Naturallohn, soweit
 ihnen keine andere gleichwertige Arbeit angeboten werden kann.
 
-3. Arbeitnehmer mit Familienpflichten65
-Art. 3666
+3. Arbeitnehmer mit Familienpflichten66
+Art. 3667
 1 Bei der Festsetzung der Arbeits- und Ruhezeit ist auf Arbeitnehmer
 
 mit Familienpflichten besonders Rücksicht zu nehmen. Als Familienpflichten gelten die Erziehung von Kindern bis 15 Jahren sowie die
@@ -1209,14 +1214,14 @@ Der Arbeitgeber hat Arbeitnehmern mit Familienpflichten gegen
 Vorlage eines ärztlichen Zeugnisses die zur Betreuung kranker Kinder
 erforderliche Zeit im Umfang bis zu drei Tagen freizugeben.
 
-4. 67 Andere Gruppen von Arbeitnehmern
+4. 68 Andere Gruppen von Arbeitnehmern
 Art. 36a
 Durch Verordnung kann die Beschäftigung anderer Gruppen von Arbeitnehmern für beschwerliche und gefährliche Arbeiten aus gesundheitlichen Gründen untersagt oder von besonderen Voraussetzungen
 abhängig gemacht werden.
 
-65
 66
 67
+68
 
 Titel eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS
 2000 1569 1580; BBl 1998 1394).
@@ -1247,7 +1252,7 @@ schriften dieses Abschnittes freiwillig eine Betriebsordnung aufstellen.
 
 den Arbeitnehmern frei gewählten Vertretung schriftlich vereinbart
 oder vom Arbeitgeber nach Anhören der Arbeitnehmer erlassen.
-Art. 3868
+Art. 3869
 1 Die Betriebsordnung hat Bestimmungen über den Gesundheitsschutz
 
 Inhalt
@@ -1268,20 +1273,20 @@ wird.
 für den Arbeitgeber verbindlichen Gesamtarbeitsverträgen nicht widersprechen.
 Art. 39
 Kontrolle,
-Wirkungen69
-
-68
+Wirkungen70
 
 69
 
 70
+
+71
 
 20
 
 1 Die Betriebsordnung ist der kantonalen Behörde zuzustellen; stellt
 
 diese fest, dass Bestimmungen der Betriebsordnung mit den Vorschriften dieses Gesetzes nicht übereinstimmen, so ist das Verfahren gemäss
-Artikel 51 durchzuführen.70
+Artikel 51 durchzuführen.71
 
 Fassung gemäss Ziff. II Art. 5 des BG vom 25. Juni 1971 über die Revision des Zehnten
 Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), in Kraft seit
@@ -1372,39 +1377,146 @@ Zahl sowie aus Vertretern weiterer Organisationen.
 
 Fragen der Gesetzgebung und des Vollzugs. Sie ist befugt, von sich
 aus Anregungen zu machen.
-Art. 44
+Art. 4472
 Schweigepflicht
 
-Personen, die mit dem Vollzug oder der Aufsicht betraut sind oder dabei mitwirken, und die Mitglieder der Eidgenössischen Arbeitskommission sind verpflichtet, über die Tatsachen, die ihnen bei ihrer Tätigkeit zur Kenntnis gelangen, das Amtsgeheimnis zu wahren.
+1 Personen, die mit Aufgaben nach diesem Gesetz betraut sind oder
 
-3. Pflichten der Arbeitgeber und Arbeitnehmer
-Art. 45
-Auskunftspflicht
+dabei mitwirken, sind verpflichtet, über Tatsachen, die ihnen bei ihrer
+Tätigkeit zur Kenntnis gelangen, gegenüber Dritten Stillschweigen zu
+bewahren.
+2 Die mit der Aufsicht und dem Vollzug dieses Gesetzes betrauten
 
-1 Der Arbeitgeber und die Arbeitnehmer sind verpflichtet, den Voll-
+kantonalen Behörden und das Bundesamt unterstützen sich gegenseitig
+in der Erfüllung ihrer Aufgaben; sie erteilen einander die benötigten
+Auskünfte kostenlos und gewähren auf Verlangen Einsicht in amtliche
+Akten. Die in Anwendung dieser Vorschrift gemeldeten oder festgestellten Tatsachen unterliegen der Schweigepflicht nach Absatz 1.
+Art. 44a73
+Datenbekanntgabe
 
-zugs- und Aufsichtsorganen die erforderlichen Auskünfte für den
-Vollzug des Gesetzes und der Verordnungen zu erteilen.
-2 Der Arbeitgeber hat den Vollzugs- und Aufsichtsorganen den Zutritt
+1 Das Bundesamt oder die zuständige kantonale Behörde kann auf
 
-zum Betriebe, die Vornahme von Feststellungen und die Entnahme
-von Proben zu gestatten.
-Art. 46
-Verzeichnisse
-und andere Unterlagen
+begründetes schriftliches Gesuch hin Daten bekannt geben an:
+a.
+
+72
+
+73
+
+74
 
 22
 
-Der Arbeitgeber hat Verzeichnisse oder andere Unterlagen, aus denen
-die für den Vollzug des Gesetzes und der Verordnungen erforderlichen
-Angaben ersichtlich sind, den Vollzugs- und Aufsichtsorganen zur
-Verfügung zu halten.
+die Aufsichts- und Vollzugsbehörde über die Arbeitssicherheit
+nach dem Bundesgesetz vom 20. März 198174 über die Unfallversicherung, sofern diese die Daten zur Erfüllung ihrer Aufgaben benötigt;
+
+Fassung gemäss Ziff. VII 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Eingefügt durch Ziff. VII 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+SR 832.20
 
 822.11
 
 Arbeitsgesetz
 
-Art. 4771
+b.
+
+Gerichte und Strafuntersuchungsbehörden, sofern es die
+Ermittlung eines rechtlich relevanten Sachverhaltes erfordert;
+
+c.
+
+Versicherer, sofern es die Abklärung eines versicherten Risikos erfordet;
+
+d.
+
+den Arbeitgeber, sofern die Anordnung personenbezogener
+Massnahmen nötig wird;
+
+e.
+
+die Organe des Bundesamtes für Statistik, sofern diese die
+Daten zur Erfüllung ihrer Aufgaben benötigen.
+
+2 An andere Behörden von Bund, Kantonen und Gemeinden oder an
+
+Dritte dürfen Daten auf begründetes schriftliches Gesuch hin bekannt
+gegeben werden, wenn die betroffene Person schriftlich eingewilligt
+hat oder die Einwilligung nach den Umständen vorausgesetzt werden
+darf.
+3 Zur Abwendung einer Gefahr für Leben oder Gesundheit der Arbeit-
+
+nehmer oder von Dritten können Daten ausnahmsweise bekannt gegeben werden.
+4 Die Weitergabe von anonymisierten Daten, die namentlich der Pla-
+
+nung, Statistik oder Forschung dienen, kann ohne Zustimmung der
+betroffenen Personen erfolgen.
+5 Der Bundesrat kann eine generelle Bekanntgabe von nicht besonders
+
+schützenswerten Daten an Behörden oder Institutionen vorsehen,
+sofern diese Daten für den Empfänger zur Erfüllung einer gesetzlichen
+Aufgabe notwendig sind. Er kann zu diesem Zweck ein Abrufverfahren vorsehen.
+Art. 44b75
+Informationsund Dokumentationssysteme
+
+1 Die Kantone und das Bundesamt führen zur Erfüllung der Aufgaben
+
+nach diesem Gesetz Informations- oder Dokumentationssysteme.
+2 Die Informations- und Dokumentationssysteme können besonders
+
+schützenswerte Daten enthalten über:
+a.
+
+den Gesundheitszustand einzelner Arbeitnehmer im Zusammenhang mit den von diesem Gesetz und seinen Verordnungen
+vorgesehenen medizinischen Abklärungen, Risikoanalysen und
+Gutachten;
+
+b.
+
+Verwaltungs- und Strafverfahren nach diesem Gesetz.
+
+3 Der Bundesrat bestimmt die Kategorien der zu erfassenden Daten
+und deren Aufbewahrungsdauer sowie die Zugriffs- und Bearbeitungsberechtigung. Er regelt die Zusammenarbeit mit den beteiligten
+Organen, den Datenaustausch und die Datensicherheit.
+75
+
+Eingefügt durch Ziff. VII 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+23
+
+822.11
+
+Arbeitnehmerschutz
+
+3. Pflichten der Arbeitgeber und Arbeitnehmer
+Art. 45
+Auskunftspflicht
+
+1 Der
+
+Arbeitgeber und seine Arbeitnehmer sowie Personen, die im
+Auftrag des Arbeitgebers Aufgaben nach diesem Gesetz wahrnehmen,
+haben den Vollzugs- und Aufsichtsbehörden alle Auskünfte zu erteilen, die diese zur Erfüllung ihrer Aufgaben benötigen.76
+
+2 Der Arbeitgeber hat den Vollzugs- und Aufsichtsorganen den Zutritt
+
+zum Betriebe, die Vornahme von Feststellungen und die Entnahme
+von Proben zu gestatten.
+Art. 4677
+Verzeichnisse
+und andere
+Unterlagen
+
+Der Arbeitgeber hat die Verzeichnisse oder andere Unterlagen, aus
+denen die für den Vollzug dieses Gesetzes und seiner Verordnungen
+erforderlichen Angaben ersichtlich sind, den Vollzugs- und Aufsichtsorganen zur Verfügung zu halten. Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 199278 über den Datenschutz.
+Art. 4779
+
 Bekanntgabe
 des Stundenplanes und der
 Arbeitszeitbewilligungen
@@ -1423,7 +1535,7 @@ die damit zusammenhängenden besonderen Schutzvorschriften.
 2 Durch Verordnung wird bestimmt, welche Stundenpläne der kanto-
 
 nalen Behörde mitzuteilen sind.
-Art. 4872
+Art. 4880
 Mitwirkungsrechte
 
 1 Den Arbeitnehmern oder deren Vertretung im Betrieb stehen in fol-
@@ -1431,7 +1543,33 @@ Mitwirkungsrechte
 genden Angelegenheiten Mitspracherechte zu:
 a.
 
+76
+
+77
+
+78
+79
+80
+
+24
+
 in allen Fragen des Gesundheitsschutzes;
+
+Fassung gemäss Ziff. VII 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Fassung gemäss Ziff. VII 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+SR 235.1
+Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
+1569 1580; BBl 1998 1394).
+Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
+1569 1580; BBl 1998 1394).
+
+822.11
+
+Arbeitsgesetz
 
 b.
 
@@ -1460,25 +1598,7 @@ nicht voraussehbaren Fällen von geringfügiger Tragweite kann auf die
 nachträgliche Einreichung eines Gesuches verzichtet werden.
 3 Für
 
-Arbeitszeitbewilligungen dürfen lediglich mässige Kanzleigebühren erhoben werden.73
-
-71
-72
-73
-
-Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
-1569 1580; BBl 1998 1394).
-Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
-1569 1580; BBl 1998 1394).
-Fassung gemäss Ziff. II Art. 5 des BG vom 25. Juni 1971 über die Revision des Zehnten
-Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), in Kraft seit
-1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
-
-23
-
-822.11
-
-Arbeitnehmerschutz
+Arbeitszeitbewilligungen dürfen lediglich mässige Kanzleigebühren erhoben werden.81
 
 4. Verwaltungsverfügungen und Verwaltungsmassnahmen
 Art. 50
@@ -1498,13 +1618,26 @@ Nichtbefolgung
 von Vorschriften
 oder Verfügungen
 
+81
+
 1 Werden Vorschriften des Gesetzes oder einer Verordnung oder wird
 
 eine Verfügung nicht befolgt, so macht die kantonale Behörde, das
 Eidgenössische Arbeitsinspektorat oder der Arbeitsärztliche Dienst
+
+Fassung gemäss Ziff. II Art. 5 des BG vom 25. Juni 1971 über die Revision des Zehnten
+Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), in Kraft seit
+1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
+
+25
+
+822.11
+
+Arbeitnehmerschutz
+
 den Fehlbaren darauf aufmerksam und verlangt die Einhaltung der
 nicht befolgten Vorschrift oder Verfügung.
-2 Leistet der Fehlbare dem Verlangen keine Folge, so erlässt die kantonale Behörde eine entsprechende Verfügung, verbunden mit der Strafandrohung des Artikels 292 des Strafgesetzbuches74.
+2 Leistet der Fehlbare dem Verlangen keine Folge, so erlässt die kantonale Behörde eine entsprechende Verfügung, verbunden mit der Strafandrohung des Artikels 292 des Strafgesetzbuches82.
 3 Wird durch einen Verstoss im Sinne von Absatz 1 zugleich ein Ge-
 
 samtarbeitsvertrag verletzt, so kann die kantonale Behörde in geeigneter Weise auf die Massnahmen der Vertragsparteien zur Durchsetzung des Gesamtarbeitsvertrages Rücksicht nehmen.
@@ -1526,21 +1659,10 @@ Art. 53
 Entzug und
 Sperre von Arbeitszeitbewilligungen
 
-74
-
-24
-
-SR 311.0
-
 1 Wird eine Arbeitszeitbewilligung nicht eingehalten, so kann die Be-
 
 willigungsbehörde, unabhängig vom Verfahren gemäss den Artikeln
 51 und 52, die Bewilligung nach vorheriger schriftlicher Androhung
-
-822.11
-
-Arbeitsgesetz
-
 aufheben und, wenn die Verhältnisse dies rechtfertigen, die Erteilung
 neuer Bewilligungen für eine bestimmte Zeit sperren.
 2 Missbraucht ein Arbeitgeber die Befugnis zur Anordnung von Überzeitarbeit ohne Bewilligung, so kann ihm die kantonale Behörde diese
@@ -1558,8 +1680,18 @@ verfahren.
 
 ren, so kann die übergeordnete Behörde angerufen werden.
 
+82
+
+26
+
+SR 311.0
+
+822.11
+
+Arbeitsgesetz
+
 5. Verwaltungsrechtspflege
-Art. 5575
+Art. 5583
 Verfügungen und
 Beschwerdeentscheide des
 Bundesamtes
@@ -1581,45 +1713,49 @@ Entscheid ist dem Beschwerdeführer und der Behörde, deren
 Verfügung angefochten wurde, schriftlich mit Angabe der Gründe und
 mit Rechtsmittelbelehrung zu eröffnen. Im übrigen richtet sich das
 Verfahren nach kantonalem Recht.
-Art. 5776
+Art. 5784
 
 Weiterzug von
 Entscheiden der
 letzten kantonalen Instanz
 
-75
-76
-
 Entscheide der letzten kantonalen Instanz unterliegen der Beschwerde
 an den Bundesrat, soweit die Verwaltungsgerichtsbeschwerde an das
 Bundesgericht unzlässig ist.
 
-Fassung gemäss Anhang Ziff. 33 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-Fassung gemäss Anhang Ziff. 33 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-
-25
-
-822.11
-
-Arbeitnehmerschutz
-
-Art. 58
 Beschwerdeberechtigung und
 aufschiebende
 Wirkung
 
 1 Beschwerdeberechtigt sind ausser den beteiligten Arbeitgebern und
 
+Art. 58
 Arbeitnehmern deren Verbände sowie Personen, die ein unmittelbares
-Interesse nachweisen.77
+Interesse nachweisen.85
 2 Beschwerden gemäss den Artikeln 55 Absatz 1 und 57 Absatz 1 ha-
 
 ben aufschiebende Wirkung.
 
+83
+84
+85
+
+Fassung gemäss Anhang Ziff. 33 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
+(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+Fassung gemäss Anhang Ziff. 33 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
+(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+Heute ist die Beschwerdelegitimation wie folgt geregelt: im Verwaltungsverfahren durch
+Art. 48 VwVG (SR 172.021), im Beschwerdeverfahren vor Bundesgericht durch Art. 103
+OG, in der Fassung vom 20. Dez. 1968 (SR 173.110).
+
+27
+
+822.11
+
+Arbeitnehmerschutz
+
 6. Strafbestimmungen
-Art. 5978
+Art. 5986
 Strafrechtliche
 Verantwortlichkeit des Arbeitgebers
 
@@ -1638,9 +1774,10 @@ c.
 
 den Sonderschutz der jugendlichen oder weiblichen Arbeitnehmer vorsätzlich oder fahrlässig zuwiderhandelt.
 
-2 Artikel 6 des Verwaltungsstrafrechtsgesetzes79 ist anwendbar.
+2 Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 197487
 
-Art. 6080
+ist anwendbar.
+Art. 6088
 Strafrechtliche
 Verantwortlichkeit des Arbeitnehmers
 
@@ -1650,7 +1787,7 @@ Gesundheitsschutz vorsätzlich zuwiderhandelt.
 2 Gefährdet er dadurch andere Personen ernstlich, so ist auch die fahr-
 
 lässige Widerhandlung strafbar.
-Art. 6181
+Art. 6189
 Strafen
 
 1 Der Arbeitgeber wird mit Gefängnis bis zu sechs Monaten oder mit
@@ -1658,18 +1795,23 @@ Strafen
 Busse bestraft.
 2 Der Arbeitnehmer wird mit Haft oder Busse bestraft.
 
-77
+Art. 62
+Vorbehalt des
+Strafgesetzbuches und Strafverfolgung
 
-78
-79
-80
-81
+86
+87
+88
+89
+90
 
-26
+28
 
-Heute ist die Beschwerdelegitimation wie folgt geregelt: im Verwaltungsverfahren durch
-Art. 48 VwVG (SR 172.021), im Beschwerdeverfahren vor Bundesgericht durch Art. 103
-OG, in der Fassung vom 20. Dez. 1968 (SR 173.110).
+1 Die besonderen Bestimmungen des Strafgesetzbuches90 bleiben vor-
+
+behalten.
+2 Die Strafverfolgung ist Sache der Kantone.
+
 Fassung gemäss Ziff. 9 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit 1. Jan.
 1984 (SR 832.20, 832.201 Art. 1 Abs. 1).
 SR 313.0
@@ -1677,19 +1819,11 @@ Fassung gemäss Ziff. 9 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit
 1984 (SR 832.20, 832.201 Art. 1 Abs. 1).
 Fassung gemäss Ziff. 9 des Anhangs zum Unfallversicherungsgesetz, in Kraft seit 1. Jan.
 1984 (SR 832.20, 832.201 Art. 1 Abs. 1).
+SR 311.0
 
 822.11
 
 Arbeitsgesetz
-
-Art. 62
-Vorbehalt des
-Strafgesetzbuches und Strafverfolgung
-
-1 Die besonderen Bestimmungen des Strafgesetzbuches82 bleiben vor-
-
-behalten.
-2 Die Strafverfolgung ist Sache der Kantone.
 
 VII. Änderung von Bundesgesetzen
 Art. 63
@@ -1697,14 +1831,14 @@ Bundesgesetz
 über Schuldbetreibung und
 Konkurs
 
-Das Schuldbetreibungs- und Konkursgesetz83 wird wie folgt geändert:
+Das Schuldbetreibungs- und Konkursgesetz91 wird wie folgt geändert:
 Art. 219 Abs. 4 Erste Klasse
 ...
-Art. 6484
+Art. 6492
 
 Mitwirkungsgesetz
 
-Das Mitwirkungsgesetz vom 17. Dezember 199385 wird wie folgt geändert:
+Das Mitwirkungsgesetz vom 17. Dezember 199393 wird wie folgt geändert:
 Art. 10 Bst. a
 ...
 Art. 65
@@ -1712,48 +1846,47 @@ Art. 65
 Bundesgesetz
 über die Kranken- und Unfallversicherung
 
-Das Bundesgesetz vom 13. Juni 191186 über die Kranken- und Unfallversicherung wird wie folgt geändert:
+Das Bundesgesetz vom 13. Juni 191194 über die Kranken- und Unfallversicherung wird wie folgt geändert:
 1. Art. 60 Abs. 1 Ziff. 2
 ...
 2. Art. 60bis Ziff. 3
 ...
 
-82
-83
-84
+3. Art. 65 Abs. 1,1bis und 3
+...
+4. Art. 65ter
+...
 
-85
-86
+91
+92
 
-SR 311.0
+93
+94
+
 SR 281.1. Die hiernach aufgeführten Änderungen sind eingefügt im genannten BG.
 Aufgehoben durch Ziff. II Art. 6 Ziff. 12 des BG vom 25. Juni 1971 über die Revision des
 Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag)
 (SR 220 am Schluss, Schl- und UeB zum X. Tit.). Fassung gemäss Ziff. I des BG vom
 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000 1569 1580; BBl 1998 1394).
 SR 822.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 832.10. Heute: BG über die Krankenversicherung. Die hiernach aufgeführten Änd.
-sind eingefügt im genannten BG.
+SR 832.10. Heute: BG vom 18. März 1994 über die Krankenversicherung. Die hiernach
+aufgeführten Änd. sind eingefügt im genannten BG.
 
-27
+29
 
 822.11
 
 Arbeitnehmerschutz
 
-3. Art. 65 Abs. 1,1bis und 3
-...
-4. Art. 65ter
-...
 5. Art. 132
 ...
-Art. 6687
+Art. 6695
 Art. 67
 Bundesgesetz
 über das Dienstverhältnis der
 Bundesbeamten
 
-Das Bundesgesetz vom 30. Juni 192788 über das Dienstverhältnis der
+Das Bundesgesetz vom 30. Juni 192796 über das Dienstverhältnis der
 Bundesbeamten wird wie folgt geändert:
 Art. 62 Abs. 1 Satz 2
 ...
@@ -1762,7 +1895,7 @@ Art. 68
 Bundesgesetz
 über die Heimarbeit
 
-Das Bundesgesetz vom 12. Dezember 194089 über die Heimarbeit wird
+Das Bundesgesetz vom 12. Dezember 194097 über die Heimarbeit wird
 wie folgt geändert:
 1. Art. 3 Abs. 1
 ...
@@ -1772,16 +1905,20 @@ wie folgt geändert:
 Aufgehoben
 4. Art. 11
 ...
+5. Art. 12 Abs. 1
+...
+6. Art. 16 Abs. 2
+...
 
-87
-88
-89
+95
+96
+97
 
-28
+30
 
 Aufgehoben durch Art. 28 Abs. 1 des Arbeitszeitgesetzes vom 8. Oktober 1971 (SR
 822.21).
-SR 172.221.10. Die hiernach aufgeführte Änd. sind eingefügt im genannten BG.
+SR 172.221.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 [BS 8 229; AS 1951 1231 Art. 14 Abs. 2; SR 220 am Schluss, Schl- und UeB zum X. Tit.
 Art. 6 Ziff. 4. SR 822.31 Art. 21 Ziff. 3]
 
@@ -1789,10 +1926,6 @@ Art. 6 Ziff. 4. SR 822.31 Art. 21 Ziff. 3]
 
 Arbeitsgesetz
 
-5. Art. 12 Abs. 1
-...
-6. Art. 16 Abs. 2
-...
 7. Art. 20 Abs. 1 Bst. C
 Aufgehoben
 Art. 69
@@ -1800,7 +1933,7 @@ Bundesgesetz
 über das Anstellungsverhältnis
 der Handelsreisenden
 
-Das Bundesgesetz vom 13. Juni 194190 über das Anstellungsverhältnis
+Das Bundesgesetz vom 13. Juni 194198 über das Anstellungsverhältnis
 der Handelsreisenden wird wie folgt geändert:
 ...
 Art. 70
@@ -1808,7 +1941,7 @@ Art. 70
 Bundesgesetz
 über die Organisation der Bundesrechtspflege
 
-Das Bundesgesetz vom 16. Dezember 194391 über die Organisation
+Das Bundesgesetz vom 16. Dezember 194399 über die Organisation
 der Bundesrechtspflege wird wie folgt geändert:
 ...
 
@@ -1827,33 +1960,15 @@ die Bundesgesetzgebung über die berufliche Ausbildung, über
 die Verhütung von Unfällen und Berufskrankheiten sowie über
 die Arbeits und Ruhezeit der berufmässigen Motorfahrzeugführer;
 
-b.92 Vorschriften des Bundes, der Kantone und der Gemeinden
+b.100 Vorschriften des Bundes, der Kantone und der Gemeinden
 über das öffentlich-rechtliche Dienstverhältnis; von den Vorschriften über den Gesundheitsschutz darf dabei jedoch nur
 zugunsten der Arbeitnehmer abgewichen werden;
 c.
 
-90
-91
-
-92
-
 Polizeivorschriften des Bundes, der Kantone und der Gemeinden, wie namentlich solche über die Bau-, Feuer-, Gesundheits- und Wasserpolizei sowie über die Sonntagsruhe und
-
-[BS 2 776. SR 220 am Schluss, Schl- und UeB zum X. Tit. Art. 6 Ziff. 5]
-SR 173.110. Es handelt sich um die Änderung des Art. 99 Ziff. IX in der Fassung vom
-16. Dez. 1943 betreffend die Verwaltungsgerichtsbeschwerde (BS 3 531), die heute neu
-geordnet ist.
-Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
-1569 1580; BBl 1998 1394).
-
-29
-
-822.11
-
-Arbeitnehmerschutz
-
 über die Öffnungszeiten von Betrieben, die dem Detailverkauf,
 der Bewirtung oder der Unterhaltung dienen.
+
 Art. 72
 Aufhebung
 eidgenössischer
@@ -1862,35 +1977,52 @@ Vorschriften
 1 Mit dem Inkrafttreten des Gesetzes sind folgende Bundesgesetze auf-
 
 gehoben:
+
+98
+99
+
+[BS 2 776. SR 220 am Schluss, Schl- und UeB zum X. Tit. Art. 6 Ziff. 5]
+SR 173.110. Es handelt sich um die Änderung des Art. 99 Ziff. IX in der Fassung vom
+16. Dez. 1943 betreffend die Verwaltungsgerichtsbeschwerde (BS 3 531), die heute neu
+geordnet ist.
+100 Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Aug. 2000 (AS 2000
+1569 1580; BBl 1998 1394).
+
+31
+
+822.11
+
+Arbeitnehmerschutz
+
 a.
 
-das Bundesgesetz vom 2. November 189893 betreffend die Fabrikation und den Vertrieb von Zündhölzern;
+das Bundesgesetz vom 2. November 1898101 betreffend die Fabrikation und den Vertrieb von Zündhölzern;
 
 b.
 
-das Bundesgesetz vom 18. Juni 191494 betreffend die Arbeit in
-den Fabriken, unter Vorbehalt von Absatz 2;
+das Bundesgesetz vom 18. Juni 1914102 betreffend die Arbeit
+in den Fabriken, unter Vorbehalt von Absatz 2;
 
 c.
 
-das Bundesgesetz vom 31. März 192295 über die Beschäftigung der jugendlichen und weiblichen Personen in den Gewerben;
+das Bundesgesetz vom 31. März 1922103 über die Beschäftigung der jugendlichen und weiblichen Personen in den Gewerben;
 
 d.
 
-das Bundesgesetz vom 26. September 193196 über die wöchentliche Ruhezeit;
+das Bundesgesetz vom 26. September 1931104 über die wöchentliche Ruhezeit;
 
 e.
 
-das Bundesgesetz vom 24. Juni 193897 über das Mindestalter
+das Bundesgesetz vom 24. Juni 1938105 über das Mindestalter
 der Arbeitnehmer.
 
 2 Auf
 
 industrielle Betriebe bleiben die folgenden Vorschriften des
-Bundesgesetzes vom 18. Juni 191498 betreffend die Arbeit in den Fabriken weiterhin anwendbar:
+Bundesgesetzes vom 18. Juni 1914106 betreffend die Arbeit in den Fabriken weiterhin anwendbar:
 a.
 
-...99
+...107
 
 b.
 
@@ -1898,16 +2030,6 @@ die Vorschriften der Artikel 30, 31 und 33-35 über das Einigungswesen.
 
 Art. 73
 Aufhebung kantonaler Vorschriften
-
-93
-94
-95
-96
-97
-98
-99
-
-30
 
 1 Mit dem Inkrafttreten des Gesetzes sind ferner aufgehoben:
 
@@ -1920,6 +2042,20 @@ b.
 die kantonalen Vorschriften über die Ferien, unter Vorbehalt
 von Absatz 2.
 
+2 Kantonale Vorschriften über die Feriendauer, die längere Ferien als
+
+Artikel 341bis Absatz 1 des Obligationenrechts108 vorsehen, bleiben als
+zivilrechtliche Bestimmungen im Rahmen von Artikel 341bis Absatz 2
+des Obligationenrechts weiterhin in Kraft.
+
+101
+102
+103
+104
+105
+106
+107
+
 [BS 8 117]
 SR 821.41
 [BS 8 206]
@@ -1929,20 +2065,19 @@ SR 821.41
 Aufgehoben durch Ziff. II Art. 6 Ziff. 12 des BG vom 25. Juni 1971 über die Revision des
 Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag)
 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
+108 SR 220. Dem Art. 341bis Abs. 1 und 2 in der Fassung des vorliegenden BG (AS 1966 57
+Art. 64) entspricht heute Art. 329a Abs. 1 in der Fassung vom 16. Dez. 1983.
+
+32
 
 822.11
 
 Arbeitsgesetz
 
-2 Kantonale Vorschriften über die Feriendauer, die längere Ferien als
-
-Artikel 341bis Absatz 1 des Obligationenrechts100 vorsehen, bleiben als
-zivilrechtliche Bestimmungen im Rahmen von Artikel 341bis Absatz 2
-des Obligationenrechts weiterhin in Kraft.
 3 Vorbehalten bleiben kantonale Vorschriften über die ärztliche Unter-
 
 suchung der Jugendlichen, soweit der Bund von seiner Befugnis gemäss Artikel 29 Absatz 4 keinen Gebrauch macht.
-4 ...101
+4 ...109
 
 Art. 74
 Inkrafttreten
@@ -1954,9 +2089,9 @@ späteren Zeitpunkt in Kraft setzen.
 2 Setzt der Bundesrat nicht alle Vorschriften des Gesetzes auf den glei-
 
 chen Zeitpunkt in Kraft, so bestimmt er mit der Inkraftsetzung der einzelnen Vorschriften, ob und inwieweit die in Artikel 72 Absatz 1 genannten Bundesgesetze aufgehoben sind.
-Datum des Inkrafttretens: 1. Februar 1966102
+Datum des Inkrafttretens: 1. Februar 1966110
 
-Schlussbestimmungen der Änderung vom 20. März 1998103
+Schlussbestimmungen der Änderung vom 20. März 1998111
 Artikel 17b Absätze 2–4 wird wie folgt in Kraft gesetzt:
 1.
 
@@ -1967,19 +2102,17 @@ für Frauen, die bisher dem Nachtarbeitsverbot unterstellt waren und die neu Nac
 für alle andern Arbeitnehmer drei Jahre nach Inkrafttreten der
 übrigen Bestimmungen dieses Gesetzes.
 
-100
+109
 
-SR 220. Dem Art. 341bis Abs. 1 und 2 in der Fassung des vorliegenden BG (AS 1966 57
-Art. 64) entspricht heute Art. 329a Abs. 1 in der Fassung vom 16. Dez. 1983.
-101 Aufgehoben durch Ziff. II 408 des BG vom 15. Dez. 1989 über die Genehmigung
+Aufgehoben durch Ziff. II 408 des BG vom 15. Dez. 1989 über die Genehmigung
 kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
-102 BRB vom 14. Jan. 1966 (AS 1966 85)
-103 AS 2000 1569 1580; BBl 1998 1394
+110 BRB vom 14. Jan. 1966 (AS 1966 85)
+111 AS 2000 1569 1580; BBl 1998 1394
 
-31
+33
 
 822.11
 
-32
+34
 
 Arbeitnehmerschutz
