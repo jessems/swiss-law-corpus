@@ -4,8 +4,8 @@ sr: "743.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/632_632_632"
 title: "Ordonnance du 10 mars 1986 sur la construction et l'exploitation de téléphériques et funiculaires à concession fédérale (Ordonnance sur les installations de transport à câbles)"
 lang: "fr"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/632_632_632/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-632_632_632-20001001-fr-pdf-a.pdf"
+version: "2000-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/632_632_632/20001115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-632_632_632-20001115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de téléphériques et funiculaires
 743.12
 
 (Ordonnance sur les installations de transport à câbles)
-du 10 mars 1986 (Etat le 29 août 2000)
+du 10 mars 1986 (Etat le 5 décembre 2000)
 
 Le Conseil fédéral suisse,
 vu l’art. 21 de la loi du 18 juin 19931 sur le transport de voyageurs et les entreprises
@@ -42,8 +42,7 @@ Installations de transports à câbles
 1 Sont considérées comme installations de transport à câbles, au sens de la présente
 
 ordonnance, les téléphériques, les funiculaires, les funiluges, les ascenseurs et autres
-installations analogues dont les véhicules sont mus ou portés par des
-câbles.
+installations analogues dont les véhicules sont mus ou portés par des câbles.
 2 On distingue les types suivants de téléphériques: les téléphériques à va-et-vient, les
 téléphériques à mouvement continu à pinces débrayables, les téléphériques à mouvement continu à pinces fixes ainsi que les téléphériques à mouvement continu exploités périodiquement comme téléskis.
 
@@ -54,7 +53,9 @@ Règles de la technique et de la sécurité
 1 Les prescriptions de la présente ordonnance ainsi que ses dispositions d’exécution
 
 seront appliquées compte tenu des règles reconnues de la technique.
+2 L'élaboration des plans, les calculs ainsi que la fabrication et le montage des ins-
 
+tallations de transport à câbles seront dirigés par des hommes de métier.
 RO 1986 632
 1
 RS 744.10
@@ -70,9 +71,6 @@ RS 742.101
 
 Téléphériques à concession fédérale
 
-2 L'élaboration des plans, les calculs ainsi que la fabrication et le montage des ins-
-
-tallations de transport à câbles seront dirigés par des hommes de métier.
 3 Les éléments utilisés pour les constructions, installations et véhicules seront cons-
 
 truits de manière à satisfaire aux exigences posées par la sécurité de l’exploitation et
@@ -141,35 +139,31 @@ Construction et exploitation – O
 
 743.12
 
-3 Pour les câbles, on appliquera l’ordonnance du 21 mai 194614 sur les câbles des
-chemins de fer funiculaires.
+3 Pour les câbles, on appliquera les dispositions ad hoc du Département fédéral de
+
+l'environnement, des transports, de l'énergie et de la communication (Département).14
 4 Les émoluments sont fixés d'après l’ordonnance du 25 novembre 199815 sur les
 émoluments de l’OFT.16
 
-Art. 6
+Art. 617
 
-Dérogations aux prescriptions
+Dérogations
 
-1 Dans des cas particuliers, l’Office fédéral des transports (Office fédéral) peut or-
-
-donner des dérogations aux prescriptions de la présente ordonnance pour éviter des
-dangers menaçant les personnes, les choses ou d’importants biens juridiques.
-2 Dans des cas exceptionnels,
-
-il peut autoriser des dérogations si des conditions
-d’exploitation simples ou des connaissances techniques nouvelles le permettent et
-que le niveau de sécurité reste le même.
-
-Art. 7
+Dans des cas particuliers, l’Office fédéral des transports (Office fédéral) peut autoriser des dérogations aux prescriptions de la présente ordonnance lorsqu’il est prouvé
+qu’on atteint au moins le même degré de sécurité.
+Art. 718
 
 Surveillance
 
-1 L’Office fédéral surveille le construction, l’exploitation et la maintenance des ins-
+1 L’Office fédéral contrôle l’observation des exigences de sécurité lors de la cons-
 
-tallations de transport à câbles en procédant à des contrôles. Le cas échéant, il ordonne une mise en état conforme aux prescriptions.
-2 En cas d’accidents ou de perturbations extraordinaires de l’exploitation, l’Office
-fédéral surveille l’enquête technique.
-3 Les entreprises de transport à câbles sont tenues de fournir en tout temps aux fonctionnaires de l’Office fédéral tous renseignements utiles, de leur donner libre accès à
+truction et de l’exploitation des installations de transport à câbles dans le cadre de
+l’approbation des plans, de l’autorisation d’exploiter, de la reconnaissance de la direction technique, du contrôle des câbles et des annonces à l’autorité de surveillance.
+Ce faisant, il se conforme aux principes de la proportionnalité.
+2 L’Office fédéral peut exécuter des contrôles d’exploitation et ordonner une mise en
+état conforme aux prescriptions lorsque la sécurité est compromise.
+3 En cas d’accidents ou de perturbations extraordinaires de l’exploitation, les dispositions de l’ordonnance du 28 juin 2000 sur les enquêtes en cas d’accident des transports publics19 sont applicables.
+4 Les entreprises de transport à câbles sont tenues de fournir en tout temps aux fonctionnaires de l’Office fédéral tous renseignements utiles, de leur donner libre accès à
 toutes les parties des installations, et de leur prêter gratuitement assistance lors de
 leurs inspections.
 
@@ -177,42 +171,48 @@ Art. 8
 
 Responsabilité des entreprises de transport à câbles
 
-1 Les entreprises de transport à câbles veilleront à ce que l’installation soit construite
+1 Les entreprises de transport à câbles veilleront au montage de l’installation confor-
 
-conformément aux prescriptions et qu’elle soit exploitée et entretenue de manière
-sûre.
+mément aux prescriptions et sont responsables de la sûreté de son exploitation et de
+sa maintenance.20
 2 Les tiers qu’une entreprise charge de traiter avec l’Office fédéral doivent avoir une
 procuration écrite.
-
-Art. 9
-
-Annonces à l’autorité de surveillance
-
-1 Les entreprises de transport à câbles renseignent l’Office fédéral sur l’état de leurs
-
-constructions, installations et véhicules. Le Département fédéral de l'environnement,
 
 14
 15
 16
 
-[RS 7 293; RO 1973 1017. RO 1994 27]
+17
+18
+19
+20
 
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
 RS 742.102
 Introduit par l’art. 52 let. f de l’O du 1er juillet 1987 sur les émoluments de l’OFT [RO
 1987 1052]. Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 25 nov. 1998 sur les
 émoluments de l'OFT, en vigueur depuis le 1er janv. 1999 (RS 742.102).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 2000 (RO 2000 2538 2777).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 2000 (RO 2000 2538 2777).
+RS 742.161
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 2000 (RO 2000 2538 2777).
 
 3
 
 743.12
 
+Art. 9
+
 Téléphériques à concession fédérale
 
-des transports, de l’énergie et de la communication17 détermine les annonces à faire
-périodiquement à l’Office fédéral.
+Annonces à l’autorité de surveillance
+
+1 Les entreprises de transport à câbles renseignent l’Office fédéral sur l’état de leurs
+
+constructions, installations et véhicules. Le Département détermine les annonces à
+faire périodiquement à l’Office fédéral.
 2 Pour le reste, l’ordonnance du 28 juin 2000 sur les enquêtes en cas d'accident des
-transports publics18 est applicable.19
+transports publics21 est applicable.22
 
 Chapitre 2: Prescriptions de construction
 Art. 10
@@ -255,15 +255,11 @@ Parallélismes et croisements
 
 S’ils ne peuvent être évités, les parallélismes et les croisements avec d’autres installations de transport, avec des routes et des lignes électriques, seront établis de telle
 manière qu’il n’en résulte aucune entrave ou mise en danger lors de l’exploitation,
-
-17
-18
-19
+21
+22
 
 4
 
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
 RS 742.161
 Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 28 juin 2000 sur les enquêtes en cas
 d'accident des transports publics, en vigueur depuis le 1er oct. 2000 (RS 742.161).
@@ -315,12 +311,12 @@ Hypothèses de charge
 1 Pour le calcul et le dimensionnement des constructions, des installations et des vé-
 
 hicules, il sera tenu compte de toutes les combinaisons possibles de charge.
-2 Pour les hypothèses de charge particulières, on considérera les situations en service
+2 Pour les hypothèses de charge, on prendra en considération les situations en service
 
-et hors service.
-3 Les éléments des installations mécaniques, importants pour la sécurité de l’exploi-
+et hors service, ainsi que les influences extraordinaires.23
+3 Les éléments de construction et les pièces mécaniques importantes pour la sécurité
+offriront une résistance suffisante à la fatigue.24
 
-tation, de même que les éléments portants des véhicules, offriront une sécurité suffisante à la fatigue.
 Art. 18
 
 Câbles
@@ -328,17 +324,23 @@ Câbles
 1 Le mode de fabrication des câbles devra correspondre au but d’utilisation. Les câ-
 
 bles devront avoir un coefficient de sécurité suffisant à la traction.
-2 Les câbles des téléphériques seront, en règle générale, tendus par des contrepoids.
 
-Les dispositifs de mise en tension permettront les variations de longueurs nécessaires.
+23
+24
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
 
 5
 
 743.12
 
-Art. 19
-
 Téléphériques à concession fédérale
+
+2 Les câbles des téléphériques seront, en règle générale, tendus par des contrepoids.
+
+Les dispositifs de mise en tension permettront les variations de longueurs nécessaires.
+Art. 19
 
 Guidage des câbles et dispositifs de guidage des véhicules
 
@@ -391,17 +393,16 @@ Dispositifs de sécurité
 1 Une installation de transport à câbles ne doit pas pouvoir se mettre en marche de
 
 manière inopinée. Elle sera équipée de dispositifs de sécurité destinés à provoquer
-automatiquement l’arrêt dans toute situation comportant un risque de perturbation du
-service ou un danger pour les passagers.
-2 Les dispositifs et circuits de sécurité, ainsi que les circuits de surveillance, agiront
-sur la commande aux fins de la sécurité.
-
 6
 
 Construction et exploitation – O
 
 743.12
 
+automatiquement l’arrêt dans toute situation comportant un risque de perturbation du
+service ou un danger pour les passagers.
+2 Les dispositifs et circuits de sécurité, ainsi que les circuits de surveillance, agiront
+sur la commande aux fins de la sécurité.
 3 L’interruption, les contacts réciproques et la mise à la terre des câbles, conducteurs
 et autres, qui sont tendus par les pylônes – à l’exception des câbles porteurs-tracteurs, porteurs et tracteurs-bas – seront surveillés par des circuits de surveillance.
 
@@ -448,7 +449,14 @@ permettre d’abriter les voyageurs, le personnel et les véhicules.
 2 Les parties des bâtiments qui supportent des installations mécaniques ou qui subis-
 
 sent les efforts provoqués par les câbles seront exécutées avec des matériaux appropriés.
+
+7
+
+743.12
+
 Art. 26
+
+Téléphériques à concession fédérale
 
 Pylônes
 
@@ -456,13 +464,6 @@ Pylônes
 
 manière que l’appui des câbles soit assuré dans les conditions d’exploitation les plus
 défavorables. Les pylônes seront en principe accessibles à partir du sol.
-
-7
-
-743.12
-
-Téléphériques à concession fédérale
-
 2 Les pylônes seront d’une construction assez rigide et ne devront permettre que de
 
 petites déformations, même sous les charges de service. Les fondations offriront une
@@ -472,17 +473,31 @@ sécurité suffisante au soulèvement, au glissement et au renversement.
 manière à faciliter l’entretien et les contrôles.
 
 Chapitre 3: Approbation des plans
-Art. 27
+Art. 2725
 
 Principe
 
-1 Une installation de transport à câbles ne peut être construite ou modifiée qu’après
+1 Avant de construire ou de transformer une installation de transport à câbles, il faut
 
-approbation des plans par l’Office fédéral.
-2 Pour des véhicules ou des éléments de construction qui sont utilisés plusieurs fois,
+faire approuver ses plans par l’Office fédéral. Les travaux de construction ne peuvent
+commencer qu’au moment où l’approbation des plans est exécutoire.
+2 Par l’approbation des plans, l’Office fédéral constate que les plans approuvés per-
 
-exactement de la même manière et pour la même fonction, l’Office fédéral peut octroyer une homologation.
-3 L’approbation des plans des installations fixes de funiculaires sera conforme à l’article 18 de la loi fédérale du 20 décembre 195720 sur les chemins de fer et à l’ordonnance du 23 décembre 193221 sur les projets de construction de chemins de fer.
+mettent de construire sur le terrain, conformément aux prescriptions, une installation
+de transport à câbles.
+3 Avant d’être exécutées, les modifications des plans approuvés doivent être approu-
+
+vées par l’Office fédéral.
+4 L’Office fédéral peut octroyer une homologation pour les véhicules et les éléments
+
+de construction qui sont réutilisés exactement de la même manière et dans la même
+fonction.
+5 L’Office fédéral ne procède qu’aux vérifications prévues par l’annexe 2.
+6 Les autorisations de construire requises par le droit cantonal ou communal sont
+réservées.
+7 L’approbation des plans des installations fixes des funiculaires est régie par
+l’art. 18 de la loi du 20 décembre 1957 sur les chemins de fer26 et par l’ordonnance
+du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires 27.
 
 Art. 28
 
@@ -491,10 +506,26 @@ Procédure d’approbation des plans
 1 Les droits indispensables à la construction et à l’exploitation devront être acquis ou
 
 assurés au moment où la procédure d’approbation des plans est engagée.
-2 Les plans, documents et calculs des constructions, installations et véhicules servant
-à l’exploitation d’une installation de transport à câbles seront présentés à temps à
-l’Office fédéral.
+
+25
+26
+27
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+RS 742.101
+RS 742.142.1
+
+Construction et exploitation – O
+
+743.12
+
+2 Les documents prévus par l’annexe 1 doivent être présentés à l’Office fédéral pour
+
+que la procédure d’approbation des plans puisse être effectuée.28
 3 Avant d’approuver les plans des constructions et des installations fixes, l’Office
+
 fédéral consulte les autorités fédérales et cantonales intéressées. Il incombe aux
 cantons de consulter les communes. La procédure de consultation peut être assortie
 d’un délai.
@@ -504,113 +535,93 @@ ment en ce qui concerne la police des constructions, du feu, des forêts et de
 l’hygiène publique, seront retenues dans la mesure où elles seront compatibles
 avec les dispositions du droit fédéral sur les installations de transport à câbles et avec
 les exigences posées par la construction et l’exploitation sûre de ces installations.
+Art. 29 à 3129
 
-20
-21
-
-8
-
-RS 742.101
-[RS 7 31; RO 1984 1436, 1991 1476 art. 34 ch. 2, 1999 689 art. 11, al. 2 704 ch. II 24].
-Voir actuellement l'O du 2 fév. 2000 sur la procédure d'approbation des plans des
-installations ferroviaires (RS 742.142.1)
-
-Construction et exploitation – O
-
-Art. 29
-
-743.12
-
-Portée de l’approbation des plans
-
-1 En approuvant les plans, l’Office fédéral atteste que les prescriptions de la présente
-
-ordonnance et les dispositions d’exécution sont respectées. L’autorisation de construire, qui peut être requise en vertu du droit cantonal ou communal, est réservée.
-2 L’approbation des plans peut être assortie de charges.
-
-Art. 30
-
-Début des travaux de construction
-
-Le début des travaux de construction sera annoncé par écrit à l’Office fédéral.
-Art. 31
-
-Renouvellement
-
-Les plans nouveaux ou les modifications de plans exigés par le remplacement, la
-transformation ou la remise en état des installations seront soumis à l’approbation de
-l’Office fédéral.
-
-Chapitre 4: Autorisation d’exploiter
-Art. 32
+Chapitre 4: Autorisation d’exploiter et dossier de sécurité30
+Art. 3231
 
 Principe
 
-Une installation de transport à câbles ne peut être mise en service qu’avec l’autorisation écrite de l’Office fédéral.
-Art. 33
+1 Une installation de transport à câbles ne peut être exploitée qu’avec une autorisa-
 
-Contrôle par l’Office fédéral
+tion de l’Office fédéral.
+2 L’exploitation de l’installation doit être interrompue spontanément une fois que
+l’autorisation d’exploiter a expiré.
+3 L’autorisation d’exploiter est octroyée lorsque:
 
-1 L’Office fédéral contrôle l’installation avant d’accorder l’autorisation d’exploiter.
-2 L’entreprise annoncera assez tôt à l’Office fédéral, en règle générale au moins deux
-
-mois avant la date envisagée pour l’ouverture de l’exploitation, que l’installation est
-prête à être contrôlée. Après avoir entendu l’entreprise, l’Office fédéral fixe le plan
-des contrôles. Ce plan prend en considération l’état de la procédure d’approbation
-des plans, le déroulement de la construction de l’installation, ainsi que les contrôles
-effectués par l’entreprise ou son mandataire.
-3 L’Office fédéral ne contrôle l’installation ou des parties de celle-ci que lorsqu’elles
-sont en état d’être inspectées.
-
-Art. 34
-
-Octroi de l’autorisation d’exploiter
-
-1 L’autorisation d’exploiter est accordée à une entreprise de transport à câbles bé-
-
-néficiant d’une concession fédérale lorsque:
 a.
 
-Les plans sont approuvés ou, s’il s’agit des schémas des installations électriques, s’ils sont à jour;
+le dossier de sécurité et les installations sont vérifiés conformément à l’art.
+34;
 
 b.
 
-Les charges auxquelles la concession et l’approbation des plans subordonnent l’ouverture de l’exploitation sont remplies;
+les charges importantes auxquelles la concession et l’approbation des plans
+subordonnent l’ouverture de l’exploitation sont remplies;
 
 c.
 
-Les contrôles de l’Office fédéral sont achevés et toutes les attestations prévues dans les dispositions d’exécution sont présentées;
+l’organisation de l’exploitation, de la maintenance et du sauvetage est prête,
+et le personnel formé;
+
+d.
+
+l’attestation d’une assurance responsabilité civile est présentée.
+
+Art. 3332
+
+Dossier de sécurité
+
+1 L’entreprise de transport à câbles doit présenter à l’Office fédéral le dossier de sé-
+
+curité prescrit par l’annexe 3.
+2 Le dossier de sécurité sera établi par des spécialistes et dûment signé par ceux-ci.
+
+28
+29
+30
+31
+32
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+Abrogés par le ch. I de l'O du 18 oct. 2000 (RO 2000 2538 2777).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 2000 (RO 2000 2538 2777).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 2000 (RO 2000 2538 2777) .
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 2000 (RO 2000 2538 2777).
+
 9
 
 743.12
 
 Téléphériques à concession fédérale
 
-d.
+3 La vérification des éléments mentionnés au ch. 4 de l’annexe 3, doit être confiée à
+des experts. Les rapports d’examen seront joints au dossier de sécurité.
 
-L’entreprise dispose d’un service d’exploitation et de maintenance, d’un service de sauvetage, ainsi que du personnel formé à cet effet;
+Art. 3433
 
-e.
+Vérifications par l’Office fédéral
 
-Les prescriptions d’exploitation ont été présentées.
+1 L’Office fédéral vérifie si le dossier de sécurité est complet.
+2 Se fondant sur le dossier de sécurité, l'Office fédéral examine aussi si les mesures
 
-2 L’Office fédéral peut fixer des charges dans l’autorisation d’exploiter.
-3 Dans des cas particuliers,
+indiquées dans le rapport de sécurité sont appliquées.
+3 L'Office fédéral peut vérifier des parties du dossier de sécurité, notamment la justi-
 
-notamment lorsque des charges sont contestées mais
-qu’elles ne jouent pas de rôle important en matière de sécurité de l’exploitation,
-l’Office fédéral peut délivrer une autorisation provisoire d’exploiter.
-Art. 35
+fication de l’aptitude à l’exploitation selon l’annexe 3, ch. 3, let. j, en procédant luimême à des contrôles sur l’installation.
+Art. 3534
 
 Durée de validité et prolongation de l’autorisation d’exploiter
 
-1 L’autorisation d’exploiter est valable vingt ans.
-2 Lorsqu’une installation de transport à câbles doit rester en service après l’expiration de l’autorisation d’exploiter, l’entreprise présentera à temps et spontanément
-une demande de prolongation. Les plans des parties de l’installation qu’elle envisage
-de renouveler seront soumis simultanément à l’Office fédéral.
-3 L’autorisation d’exploiter est prolongée lorsque, d’après l’expérience de l’exploitation et l’état de la technique, la sûreté de l’installation est garantie. L’Office fédéral
-fixe la durée de validité de la prolongation; en règle générale, celle-ci est également
-de vingt ans.
+1 L’autorisation d’exploiter est octroyée pour la durée de la concession, mais au plus
+
+pour une période de 20 ans.
+2 La demande de prolongation de l’autorisation d’exploiter doit être assortie d’un
+dossier de sécurité actualisé.
+3 L’autorisation est prolongée de 20 ans lorsque la demande est accompagnée d’un
+dossier de sécurité attestant que l’exploitation de l’installation est sûre et qu’elle correspond à l’état de la technique. Une prolongation est octroyée pour une période plus
+courte lorsque la concession expire plus tôt ou que l’installation doit être adaptée
+préalablement à l'état de la technique.
 
 Art. 36
 
@@ -632,25 +643,28 @@ Suspension de l’exploitation
 tation ne peut plus être assurée.
 2 L’Office fédéral peut suspendre temporairement l’exploitation.
 
-Art. 38
-
-Installations transformées
-
-1 Les
-
-installations transformées nécessitent une nouvelle autorisation d’exploiter
-lorsque la transformation modifie sensiblement les dimensions des constructions,
-entraîne le remplacement de parties importantes, ou augmente sensiblement la capacité de transport. La modification de la concession demeure réservée.
-
-2 Toute transformation ou rénovation des parties de l’installation qui ont une importance notable sur le plan de la sécurité sera soumise à l’examen de l’Office fédéral et
-leur mise en service sera subordonnée à l’autorisation dudit office. Celui-ci doit être
-informé à temps des modifications envisagées.
+33
+34
 
 10
 
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+
 Construction et exploitation – O
 
+Art. 3835
+
 743.12
+
+Transformations et modifications des installations de transport à
+câbles
+
+1 L’autorisation d’exploiter doit être adaptée lorsque des transformations et des modifications d’une installation de transport à câbles entraînent une modification des
+documents approuvés ou des justifications présentées.
+2 Un dossier de sécurité selon l’art. 32 doit être présenté pour les éléments d’une
+installation de transport à câbles renouvelés ou installés pour la première fois et qui
+ont une importance fondamentale pour la sécurité.
 
 Chapitre 5: Organisation de l’exploitation
 Art. 39
@@ -691,6 +705,15 @@ Organisation du sauvetage
 
 Les entreprises de transport à câbles prouveront par des essais périodiques que
 l’organisation du sauvetage répond aux exigences posées.
+35
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+
+11
+
+743.12
+
+Téléphériques à concession fédérale
 
 Chapitre 6: Personnel d’exploitation
 Art. 43
@@ -703,22 +726,14 @@ connu apte après examen et familiarisé avec les installations et leur fonction
 La connaissance du service, de même que l’état de santé des employés seront contrôlés périodiquement, au moins une fois tous les deux ans, par les entreprises de
 transport à câbles. La consommation d’alcool est interdite avant l’entrée en service et
 pendant la durée de celui-ci.
-
-11
-
-743.12
-
-Téléphériques à concession fédérale
-
 2 L’effectif du personnel devra satisfaire aux exigences d’une exploitation sûre et
 d’une maintenance conforme aux prescriptions.
 
 Art. 44
 
-Chef technique
+Direction technique36
 
 1 Chaque entreprise de transport à câbles désignera un chef technique, ainsi qu’un
-
 remplaçant; ces agents devront avoir les connaissances nécessaires au service et à la
 maintenance des constructions, des installations et des véhicules, ainsi qu’une pratique suffisante de l’exploitation.
 2 Au point de vue sécurité, l’entreprise de transport à câbles déléguera au chef tech-
@@ -729,14 +744,12 @@ l’exercice de leurs fonctions. En cas de dérangement ou d’accident, le chef
 prend les dispositions nécessaires.
 Art. 45
 
-Reconnaissance du chef technique
+Reconnaissance de la direction technique37
 
-1 Le chef technique et son remplaçant doivent être reconnus par l’Office fédéral.
-
-Cette reconnaissance présuppose que la formation professionnelle préalable des intéressés et leurs connaissances en matière d’installations de transport à câbles sont
-suffisantes.
+1 Le chef technique et son suppléant doivent être reconnus par l’Office fédéral.38
 2 Après avoir consulté l’Association suisse des entreprises de transport à câbles, le
-Département fédéral de l'environnement, des transports, de l'énergie et de la communication édicte des prescriptions sur la formation du chef technique et de son remplaçant.
+Département édicte des prescriptions sur la formation du chef technique et de son
+remplaçant.
 3 Les fonctions de chef technique et de chef d’exploitation peuvent être exercées par
 la même personne.
 
@@ -749,6 +762,20 @@ Principes
 
 lations et les véhicules dans un état garantissant la sécurité de l’exploitation.
 2 La maintenance sera organisée de telle manière que:
+
+36
+37
+38
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+
+Construction et exploitation – O
+
+743.12
 
 a.
 
@@ -763,14 +790,7 @@ des installations et des véhicules.
 3 La maintenance sera planifiée et régie par des instructions, ainsi que par des règles
 
 concernant le déroulement des travaux.
-
-12
-
-Construction et exploitation – O
-
 Art. 47
-
-743.12
 
 Contrôles par les entreprises de transport à câbles
 
@@ -794,8 +814,10 @@ chargés d’exécuter des travaux de maintenance, notamment des contrôles, qui
 le contrôle exercé par l’entreprise sur la maintenance est insuffisant,
 l’Office fédéral peut ordonner que l’on fasse appel à des tiers.
 
-3 L’Office fédéral peut ordonner des essais non destructifs de câbles. Ces essais seront confiés au Laboratoire fédéral d’essai des matériaux et Institut de recherches
-pour l’industrie, le génie civil et les arts et métiers (LFEM).
+3 L’Office fédéral peut ordonner des essais non destructifs de câbles. De tels essais
+
+doivent être confiés à un organe de contrôle des câbles reconnu par l’Office fédéral.39
+4 Le Département édicte des dispositions sur la reconnaissance des organes de contrôle des câbles.40
 
 Chapitre 8: Litiges et infractions
 Art. 49
@@ -804,12 +826,25 @@ Recours
 
 Les décisions de l’Office fédéral peuvent faire l’objet d’un recours. La procédure est
 réglée par les dispositions générales sur la procédure fédérale.
+
+39
+40
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+
+13
+
+743.12
+
 Art. 50
+
+Téléphériques à concession fédérale
 
 Dispositions pénales et mesures administratives
 
 En cas d’infractions aux prescriptions de la présente ordonnance, à ses dispositions
-d’exécution ainsi qu’aux décisions et instructions de l’Office fédéral, seront appliqués les articles 88 et 89 de la loi fédérale du 20 décembre 195722 sur les chemins de
+d’exécution ainsi qu’aux décisions et instructions de l’Office fédéral, seront appliqués les articles 88 et 89 de la loi fédérale du 20 décembre 195741 sur les chemins de
 fer.
 
 Chapitre 9: Dispositions finales
@@ -817,41 +852,285 @@ Art. 51
 
 Dispositions d’exécution
 
-Le Département fédéral de l'environnement, des transports, de l'énergie et de la
-communication édicte les dispositions d’exécution. Il rédige séparément les exigences techniques de sécurité pour les différents types d’installations.
+1 Le Département édicte les dispositions d’exécution. Il rédige séparément les exi-
 
-22
-
-RS 742.101
-
-13
-
-743.12
+gences techniques de sécurité pour les différents types d’installations.
+2 L’Office fédéral édicte des directives sur le recours à des experts.42
 
 Art. 52
 
-Téléphériques à concession fédérale
-
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 septembre 196323 sur la construction et l’exploitation de téléphériques et de funiculaires à concession fédérale est abrogée.
+L’ordonnance du 23 septembre 196343 sur la construction et l’exploitation de téléphériques et de funiculaires à concession fédérale est abrogée.
 Art. 53
 
 Disposition transitoire
 
-Dans le délai d’un an à compter de l’entrée en vigueur de la présente ordonnance,
+1 Dans le délai d’un an à compter de l’entrée en vigueur de la présente ordonnance,
+
 l’Office fédéral fixera, pour toutes les installations existantes, la date à laquelle devra
 être présentée la demande en vue de la prolongation de l’autorisation d’exploiter.
 Cette prolongation sera au minimum de deux ans, au maximum de vingt ans. S’il
 s’agit d’une nouvelle autorisation d’exploiter, l’article 35 s’applique.
+2 Les demandes d’approbation des plans et d’autorisation d’exploiter peuvent être
+
+présentées et évaluées selon l’ancien droit jusqu’au 1er juillet 2001.44
 Art. 54
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 1986.
 
-23
+41
+42
+43
+44
 
 14
 
+RS 742.101
+Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
 [RO 1963 799]
+Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+
+Construction et exploitation – O
+
+743.12
+
+Annexe 145
+(art. 28, al. 2)
+
+Les documents suivants doivent être fournis par
+l’entreprise de transports à câbles à l’Office fédéral
+aux fins de l’approbation des plans :
+1. Plan de situation et conception globale de l’installation avec les indications suivantes:
+a.
+
+le site, le tracé, les dimensions, la construction et l’aménagement technique
+des installations;
+
+b.
+
+le profil en long et les profils transversaux déterminants;
+
+c.
+
+les profils d’espace libre;
+
+d.
+
+les espaces libres pour les oscillations longitudinales et transversales sur le
+parcours et dans les stations;
+
+e.
+
+les parallélismes et les croisements avec d’autres installations de transport,
+des routes et des lignes électriques;
+
+2. Le concept pour le plan d’utilisation de l’installation, y compris le concept
+d’exploitation;
+3. Le rapport technique concernant l’aménagement, la disposition, l’affectation et les
+homologations déjà disponibles des principaux éléments du système (à savoir les
+stations, les pylônes, la voie, le système de tension, les véhicules, l’entraînement et
+les freins);
+4. Le concept et le schéma global des dispositifs électriques de l’installation, y compris des systèmes des dispositifs de sécurité électriques et les homologations déjà
+disponibles.
+5. La présentation des facteurs environnementaux, notamment les caractéristiques du
+sol, du vent et de la neige et la situation concernant les avalanches;
+6. Les justifications des tensions minimales et maximales des câbles, le coefficient de
+sécurité à la traction des câbles, le coefficient de frottement à la poulie motrice et les
+forces d’appui minimales des câbles sur les pylônes et les galets;
+7. Le concept de sauvetage pour ramener les passagers;
+8. Le rapport de sécurité mettant en évidence les risques de la construction et de
+l’exploitation pour les personnes et l’environnement et décrivant les mesures à prendre contre les risques non acceptables;
+
+45
+
+Introduite par le ch. II de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+
+15
+
+743.12
+
+Téléphériques à concession fédérale
+
+9. L’organisation de la construction et les responsabilités lors du montage de
+l’installation de transport à câbles, notamment pour les constructeurs des parties mécaniques et électriques de l’installation, les ingénieurs civils ainsi que les organes de
+vérification et d’évaluation de la conformité;
+10. La liste des documents et des justifications.
+
+16
+
+Construction et exploitation – O
+
+743.12
+
+Annexe 246
+(art. 27, al. 5)
+
+Lors de la procédure d’approbation des plans, l’Office fédéral
+procède aux vérifications suivantes:
+1. Sur la base des documents présentés, l’Office fédéral vérifie la disposition des
+éléments suivants de l’installation, compte tenu des impératifs de la sécurité:
+a.
+
+le tracé sur le terrain;
+
+b.
+
+les constructions portantes des pylônes et des stations;
+
+c.
+
+les véhicules et leurs éléments mécaniques;
+
+d.
+
+les systèmes des dispositifs électriques de sécurité;
+
+e.
+
+les postes de commande;
+
+f.
+
+la salle des machines;
+
+g.
+
+les espaces réservés aux passagers;
+
+h.
+
+la protection contre les intempéries.
+
+2. L’Office fédéral examine en outre:
+
+46
+
+a.
+
+le respect des distances prescrites en cas de parallélismes et de croisements
+avec d’autres installations de transport ou avec des routes ou des lignes électrique, des distances prescrites au-dessus du sol et par rapport aux objets
+fixes étrangers à l’installation, ainsi que le respect des espaces libres prescrits
+pour les oscillations longitudinales et transversales des véhicules sur la ligne
+et dans les stations;
+
+b.
+
+si les systèmes des dispositifs de sécurité sont déjà introduits dans d’autres
+installations de transport à câbles et si l’on bénéfice d’une expérience quant à
+leur utilisation;
+
+c.
+
+la prise en compte des rapports concernant les influences de l’environnement, notamment les caractéristiques du sol, du vent et de la neige, le risque
+de givrage, la situation concernant les avalanches, et les dangers d’incendie;
+
+d.
+
+le respect des prescriptions en ce qui concerne la preuve des tensions minimales et maximales des câbles, le coefficient de sécurité à la traction des câbles, le coefficient de frottement à la poulie motrice, les forces d’appui minimales des câbles sur les pylônes et les galets, et le respect du temps maximal prévu dans le concept de sauvetage;
+
+e.
+
+les conséquences, sur la sécurité de l’installation, des charges résultant de
+l’autorisation de construire délivrée en vertu du droit cantonal.
+
+Introduite par le ch. II de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+
+17
+
+743.12
+
+Téléphériques à concession fédérale
+
+Annexe 347
+(art. 33, al. 1)
+
+Dossier de sécurité
+1. Le dossier de sécurité se rapporte à la construction et à l’exploitation. Il doit démontrer de manière probante que toutes les parties de l’installation dont l'exécution
+est régie par des prescriptions sont conformes à ces dernières et que les exigences de
+sécurité sont remplies. Il doit en outre prouver que les mesures présentées dans le
+rapport de sécurité (annexe 1, ch. 8) ont été appliquées.
+2. Le dossier de sécurité doit signaler les écarts par rapport aux prescriptions et les
+risques inévitables constatés seulement au moment du montage de l’installation. Il
+montrera que, même avec ces écarts et ces risques, on atteint le même degré de sécurité que si l’installation était construite conformément aux prescriptions.
+3. Le dossier de sécurité comprend les éléments suivants:
+
+47
+
+18
+
+a.
+
+l’analyse de sécurité tenue à jour;
+
+b.
+
+les justifications concernant l’exécution des différents éléments conformément aux prescriptions;
+
+c.
+
+le mode d’exploitation et le plan d’utilisation des installations;
+
+d.
+
+les instructions de service complètes et claires pour l’exploitation de l'installation;
+
+e.
+
+le plan de sauvetage avec la justification que le temps maximal prescrit est
+respecté;
+
+f.
+
+la justification que le personnel de l’installation a été suffisamment instruit
+par les constructeurs;
+
+g.
+
+le certificat de conformité des éléments de construction homologues;
+
+h.
+
+l’attestation de reconnaissance de l’organe de contrôle, établie par l’autorité
+de surveillance compétente, lorsqu’on utilise des certificats de conformité
+d’organes de contrôle étrangers;
+
+i.
+
+l’évaluation et l’attestation de la conformité des parties d’installation, fournies par des experts indépendants sur la base de l’approbation des plans;
+
+j.
+
+l’évaluation de la conformité et du bon fonctionnement de l’installation et
+l’attestation ad hoc délivrée par les participants à la construction, compte
+tenu des contrôles effectués sur l’installation;
+
+Introduite par le ch. II de l’O du 18 oct. 2000 (RO 2000 2538 2777).
+
+Construction et exploitation – O
+
+743.12
+
+4. Le contrôle effectué par les experts porte au moins sur:
+a.
+
+le plan d’utilisation et de sécurité;
+
+b.
+
+la vérification de la sécurité structurale et de la résistance à la fatigue des
+éléments de construction dont la défaillance peut constituer un danger immédiat pour la vie et l’intégrité corporelle;
+
+c.
+
+les nouveaux systèmes des dispositifs de sécurité.
+
+19
+
+743.12
+
+20
+
+Téléphériques à concession fédérale

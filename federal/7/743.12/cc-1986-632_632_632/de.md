@@ -4,8 +4,8 @@ sr: "743.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/632_632_632"
 title: "Verordnung vom 10. März 1986 über den Bau und Betrieb der eidgenössisch konzessionierten Seilbahnen (Seilbahnverordnung)"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/632_632_632/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-632_632_632-20001001-de-pdf-a.pdf"
+version: "2000-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/632_632_632/20001115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-632_632_632-20001115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der eidgenössisch konzessionierten Seilbahnen
 743.12
 
 (Seilbahnverordnung)
-vom 10. März 1986 (Stand am 29. August 2000)
+vom 10. März 1986 (Stand am 31. Oktober 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 21 des Personenbeförderungsgesetzes vom 18. Juni 19931,2
@@ -100,9 +100,9 @@ d.10 der Verordnung vom 9. April 199711 über die elektromagnetische Verträglic
 
 und Kreuzungen mit elektrischen Leitungen gilt die Leitungsverordnung vom 30. März 199412 (LeV).13
 
-3 Für die Seile gilt die Verordnung vom 21. Mai 194614 über die Drahtseile von Seil-
+3 Für die Seile gelten die entsprechenden Bestimmungen des Eidgenössischen De-
 
-bahnen.
+partementes für Umwelt, Verkehr, Energie und Kommunikation (Departement).14
 4 Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November
 
 199815.16
@@ -140,7 +140,7 @@ SR 734.5
 SR 734.31
 Fassung gemäss Art. 145 der Leitungsverordnung vom 30. März 1994, in Kraft seit 1.
 Juni 1994 (SR 734.31).
-SR 743.122
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
 SR 742.102
 Eingefügt durch Art. 52 Bst. f der Gebührenverordnung BAV vom 1. Juli 1987 [AS 1987
 1052]. Fassung gemäss Anhang Ziff. 5 der Gebührenverordnung BAV vom 25. Nov.
@@ -148,39 +148,39 @@ Eingefügt durch Art. 52 Bst. f der Gebührenverordnung BAV vom 1. Juli 1987 [AS
 
 Seilbahnverordnung
 
-Art. 6
+Art. 617
 
 743.12
 
-Abweichungen von den Vorschriften
+Ausnahmen
 
-1 Das Bundesamt für Verkehr (Bundesamt) kann in Ausnahmefällen Abweichungen
-
-von Vorschriften dieser Verordnung anordnen, um Gefahren für Menschen, Sachen
-oder wichtige Rechtsgüter abzuwenden.
-2 Es kann in Einzelfällen Abweichungen bewilligen, wenn einfache Verhältnisse oder
-
-neue Erkenntnisse dies mit dem gleichen Grad an Sicherheit erlauben.
-Art. 7
+Das Bundesamt für Verkehr (Bundesamt) kann in Einzelfällen Ausnahmen von den
+Vorschriften dieser Verordnung bewilligen, wenn nachgewiesen wird, dass mindestens der gleiche Grad an Sicherheit erreicht wird.
+Art. 718
 
 Aufsicht
 
-1 Das Bundesamt überwacht Bau, Betrieb und Instandhaltung der Seilbahnen mit
+1 Das Bundesamt überwacht die Einhaltung der Sicherheitsanforderungen beim Bau
 
-Stichproben. Gegebenenfalls ordnet es die Herstellung des vorschriftsgemässen Zustandes an.
-2 Bei Unfällen oder ausserordentlichen Betriebsstörungen überwacht das Bundesamt
+und Betrieb der Seilbahnen im Rahmen der Plangenehmigung, der Betriebsbewilligung, der Anerkennung der technischen Leitung, der Seilprüfung sowie der Meldung
+an die Aufsichtsbehörde. Es handelt dabei nach den Grundsätzen der Verhältnismässigkeit.
+2 Es kann Betriebskontrollen durchführen und die Herstellung des vorschriftsgemä-
 
-die technische Untersuchung.
-3 Die Seilbahnunternehmen haben den Beamten des Bundesamtes jederzeit Auskunft
+ssen Zustandes anordnen, sofern die Sicherheit gefährdet ist.
+3 Bei Unfällen oder ausserordentlichen Betriebsstörungen gelten die Bestimmungen
 
-zu erteilen, freien Zutritt zu allen Teilen der Seilbahnen zu gewähren und sie bei ihren Prüfungen kostenlos zu unterstützen.
+der Unfalluntersuchungsverordnung vom 28. Juni 200019.
+4 Die Seilbahnunternehmen haben den Vertretern des Bundesamtes jederzeit Aus-
+
+kunft zu erteilen, freien Zutritt zu allen Teilen der Seilbahnen zu gewähren und sie
+bei der Prüf- und Kontrolltätigkeit kostenlos zu unterstützen.
 Art. 8
 
 Verantwortlichkeit der Seilbahnunternehmen
 
 1 Die Seilbahnunternehmen sorgen für die vorschriftsgemässe Erstellung der Seil-
 
-bahn sowie für deren sicheren Betrieb und Instandhaltung.
+bahn und sind für den sicheren Betrieb und die Instandhaltung verantwortlich.20
 2 Dritte, die im Auftrag der Seilbahnunternehmen dem Bundesamt gegenüber han-
 
 deln, müssen eine schriftliche Vollmacht besitzen.
@@ -190,16 +190,21 @@ Meldungen an die Aufsichtsbehörde
 
 1 Die Seilbahnunternehmen orientieren das Bundesamt über den Zustand ihrer Bau-
 
-ten, Anlagen und Fahrzeuge. Das Eidgenössische Departement für Umwelt, Verkehr,
-Energie und Kommunikation17 bestimmt, welche Meldungen sie dem Bundesamt periodisch übermitteln müssen.
-2 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200018.19
+ten, Anlagen und Fahrzeuge. Das Departement bestimmt, welche Meldungen sie dem
+Bundesamt periodisch übermitteln müssen.
+2 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200021.22
 
 17
 18
 19
+20
+21
+22
 
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+SR 742.161
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
 SR 742.161
 Fassung gemäss Anhang Ziff. II 3 der Unfalluntersuchungsverordnung vom 28. Juni
 2000, in Kraft seit 1. Okt. 2000 (SR 742.161).
@@ -300,10 +305,10 @@ Belastungsannahmen
 gebenden Lastkombinationen einzubeziehen.
 2 Bei den einzelnen Belastungsannahmen müssen die Zustände in und ausser Betrieb
 
-berücksichtigt werden.
-3 Die für die Betriebssicherheit wichtigen Teile der mechanischen Einrichtungen und
+sowie aussergewöhnliche Einflüsse berücksichtigt werden.23
+3 Die für die Sicherheit wichtigen mechanischen und baulichen Teile müssen eine
 
-die tragenden Teile der Fahrzeuge müssen eine ausreichende Sicherheit gegen Ermüdung aufweisen.
+ausreichende Festigkeit gegen Ermüdung aufweisen.24
 Art. 18
 
 Seile
@@ -331,13 +336,19 @@ Antriebe und Bremsen
 1 Für den Antrieb müssen in der Regel zwei voneinander unabhängige Energiequel-
 
 len und entsprechende Motoren zur Verfügung stehen. Für den Hauptantrieb ist in
-der Regel ein Elektromotor, für den Hilfs- oder Notantrieb in der Regel ein Verbrennungsmotor vorzusehen.
+23
+24
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+
 5
 
 743.12
 
 Luftseilbahnen
 
+der Regel ein Elektromotor, für den Hilfs- oder Notantrieb in der Regel ein Verbrennungsmotor vorzusehen.
 2 Der Antrieb einer Seilbahn muss unter allen im Betrieb auftretenden Belastungen
 
 eine gefahrlose Fahrt gewährleisten.
@@ -450,13 +461,17 @@ geringe Verformungen erleiden. Die Fundamente müssen gegen das Abheben, Verschi
 sind aus witterungsbeständigem Material herzustellen sowie instandhaltungsgerecht zu gestalten.
 
 3. Abschnitt: Plangenehmigung
-Art. 27
+Art. 2725
 
 Grundsatz
 
-1 Eine Seilbahn darf nur nach Plänen erstellt oder erneuert werden, die das Bundes-
+1 Bau und Umbau bedürfen einer Plangenehmigung durch das Bundesamt. Mit den
 
-amt genehmigt hat.
+Bauarbeiten darf begonnen werden, wenn die Plangenehmigung vollstreckbar ist.
+
+25
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
 
 7
 
@@ -464,15 +479,21 @@ amt genehmigt hat.
 
 Luftseilbahnen
 
-2 Für
+2 Mit der Plangenehmigung stellt das Bundesamt fest, dass die genehmigten Pläne
+die Erstellung einer vorschriftskonformen Seilbahn im konkreten Gelände erlauben.
+3 Änderungen genehmigter Pläne bedürfen vor ihrer Ausführung der Genehmigung
 
-Fahrzeuge und Bauelemente, die in genau gleicher Weise und in gleicher
+durch das Bundesamt.
+4 Für Fahrzeuge und Bauelemente, die in genau gleicher Weise und in gleicher
+
 Funktion wiederverwendet werden, kann das Bundesamt eine Typenzulassung erteilen.
+5 Das Bundesamt führt nur die Prüfungen nach Anhang 2 durch.
+6 Nach kantonalem oder kommunalem Recht erforderliche Baubewilligungen bleiben
+vorbehalten.
+7 Die Genehmigung der Pläne für die festen Anlagen von Standseilbahnen richtet
+sich nach Artikel 18 des Eisenbahngesetzes vom 20. Dezember 195726 und nach der
+Verordnung vom 2. Februar 200027 über das Plangenehmigungsverfahren für Eisenbahnanlagen.
 
-3 Die Genehmigung der Pläne für die festen Anlagen von Standseilbahnen richtet
-
-sich nach Artikel 18 des Eisenbahngesetzes vom 20. Dezember 195720 und nach der
-Verordnung vom 23. Dezember 193221 über die Planvorlagen von Eisenbahnbauten.
 Art. 28
 
 Plangenehmigungsverfahren
@@ -480,9 +501,9 @@ Plangenehmigungsverfahren
 1 Bei der Einleitung des Plangenehmigungsverfahrens müssen die zum Bau und Be-
 
 trieb erforderlichen Rechte erworben oder zugesichert sein.
-2 Die Pläne, Unterlagen und Berechnungen der dem Betrieb der Seilbahn dienenden
+2 Für die Durchführung der Plangenehmigungsverfahren sind dem Bundesamt die
 
-Bauten, Anlagen und Fahrzeuge sind dem Bundesamt rechtzeitig vorzulegen.
+Unterlagen nach Anhang 1 einzureichen.28
 3 Das Bundesamt hört vor der Genehmigung der Pläne für Bauten und feste Anlagen
 
 die interessierten eidgenössischen und kantonalen Behörden an. Das Anhören der
@@ -492,62 +513,68 @@ Gemeinden ist Sache der Kantone. Das Vernehmlassungsverfahren wird befristet.
 träge, namentlich über die Bau-, Feuer-, Forst- und Gesundheitspolizei, soweit sie
 mit den bundesrechtlichen Bestimmungen über die Seilbahnen und den Bedürfnissen
 des Seilbahnbaues und des sicheren Betriebes vereinbar sind.
-Art. 29
+Art. 29–3129
 
-Bedeutung der Plangenehmigung
+4. Abschnitt: Betriebsbewilligung und Sicherheitsnachweis30
+Art. 3231
 
-1 Mit der Genehmigung der Pläne wird festgestellt, dass die Vorschriften dieser Ver-
+Grundsatz
 
-ordnung und der Ausführungsbestimmungen eingehalten sind. Nach kantonalem
-oder kommunalem Recht erforderliche Baubewilligungen bleiben vorbehalten.
-2 Die Plangenehmigung kann Auflagen enthalten.
+1 Eine Seilbahn darf nur mit einer Betriebsbewilligung des Bundesamtes betrieben
 
-Art. 30
-
-Beginn der Erstellung der Seilbahn
-
-Der Erstellungsbeginn ist dem Bundesamt schriftlich zu melden.
-Art. 31
-
-Erneuerung
-
-Werden für den Ersatz, den Umbau oder die Instandsetzung neue Pläne erstellt oder
-bestehende geändert, so sind sie dem Bundesamt zur Genehmigung vorzulegen.
-
-20
-21
+werden.
+26
+27
+28
+29
+30
+31
 
 8
 
 SR 742.101
-[BS 7 31; AS 1984 1436, 1991 1476 Art. 34 Ziff. 2, 1999 689 Art. 11 Abs. 2 704 Ziff. II
-24]. Siehe heute die V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen (SR 742.142.1)
+SR 742.142.1
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+Augehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
 
 Seilbahnverordnung
 
 743.12
 
-4. Abschnitt: Betriebsbewilligung
-Art. 32
+2 Nach Ablauf der Betriebsbewilligung ist der Betrieb der Anlage unaufgefordert einzustellen.
+3 Eine Betriebsbewilligung wird erteilt, wenn:
 
-Grundsatz
+a.
 
-Eine Seilbahn darf nur mit schriftlicher Bewilligung des Bundesamtes in Betrieb genommen werden.
-Art. 33
+die Prüfung des Sicherheitsnachweises und der Anlagen nach Artikel 34 erfolgt ist;
+
+b.
+
+die für die Betriebsaufnahme bedeutsamen Auflagen gemäss der Konzession
+und der Plangenehmigung erfüllt sind;
+
+c.
+
+die Betriebs- und Instandhaltungsorganisation, die Bergungsorganisation sowie das ausgebildete Personal bereit sind;
+
+d.
+
+der Nachweis über die erforderliche Haftpflichtversicherung vorliegt.
+
+Art. 3332
 
 Prüfung durch das Bundesamt
 
-1 Das Bundesamt prüft die Seilbahn, bevor es die Betriebsbewilligung erteilt.
-2 Das Seilbahnunternehmen meldet die Seilbahn dem Bundesamt frühzeitig, in der
+1 Das Seilbahnunternehmen muss dem Bundesamt einen Sicherheitsnachweis nach
 
-Regel mindestens zwei Monate vor der geplanten Betriebsaufnahme, zur Prüfung an.
-Das Bundesamt legt nach Anhören des Seilbahnunternehmens den Prüfungsplan fest.
-Dieser berücksichtigt den Stand des Plangenehmigungsverfahrens, den Ablauf der
-Erstellung der Seilbahn sowie die Prüfungen des Seilbahnunternehmens oder von
-dessen Beauftragten.
-3 Das Bundesamt prüft die Seilbahn oder Teile davon nur in prüfbereitem Zustand.
+Anhang 3 einreichen.
+2 Der Sicherheitsnachweis ist durch Fachleute zu erstellen und von ihnen zu unterzeichnen.
+3 Die im Anhang 3 Ziffer 4 genannten Teile sind durch Sachverständige überprüfen
 
-Art. 34
+zu lassen. Die Prüfberichte sind dem Sicherheitsnachweis beizulegen.
+Art. 3433
 
 Erteilung der Betriebsbewilligung
 
@@ -580,25 +607,35 @@ die Betriebsvorschriften eingereicht sind.
 
 che Auflagen streitig sind, kann das Bundesamt eine vorläufige Betriebsbewilligung
 ausstellen.
-Art. 35
 
-Gültigkeitsdauer und Verlängerung der Betriebsbewilligung
+32
+33
 
-1 Die Betriebsbewilligung ist 20 Jahre gültig.
-2 Soll eine Seilbahn nach Ablauf der Betriebsbewilligung weiterhin in Betrieb blei-
-
-ben, hat das Seilbahnunternehmen unaufgefordert und rechtzeitig das Gesuch um deren Verlängerung zu stellen. Gleichzeitig sind die Pläne der auf diesen Zeitpunkt
-vorgesehenen Erneuerungen einzureichen.
-3 Die Betriebsbewilligung wird verlängert, wenn die Seilbahn aufgrund der Betriebserfahrung und des Standes der Technik als betriebssicher gelten kann. Das
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
 
 9
 
 743.12
 
+Art. 3534
+
 Luftseilbahnen
 
-Bundesamt setzt die Gültigkeitsdauer der Verlängerung fest; in der Regel beträgt sie
-wiederum 20 Jahre.
+Gültigkeitsdauer und Verlängerung der Betriebsbewilligung
+
+1 Die Betriebsbewilligung wird für die Dauer der Konzession erteilt, jedoch höchs-
+
+tens für 20 Jahre.
+2 Mit einem Gesuch um Verlängerung der Betriebsbewilligung ist ein aktualisierter
+
+Sicherheitsnachweis einzureichen.
+3 Die Bewilligung wird für weitere 20 Jahre verlängert, wenn der mit dem Gesuch
+
+eingereichte Sicherheitsnachweis belegt, dass die Anlage betriebssicher ist und dem
+Stand der Technik entspricht. Eine Verlängerung wird für eine kürzere Zeit erteilt,
+wenn die Konzession früher abläuft oder die Anlage vorher dem Stand der Technik
+angepasst werden muss.
 Art. 36
 
 Betriebsaufnahme
@@ -620,18 +657,16 @@ Betriebseinstellung
 cherheit nicht gewährleistet werden kann.
 2 Das Bundesamt kann eine vorübergehende Betriebseinstellung anordnen.
 
-Art. 38
+Art. 3835
 
-Umgebaute Seilbahnen
+Umgebaute Seilbahnen und Änderungen an Seilbahnen
 
-1 Eine umgebaute Seilbahn benötigt eine neue Betriebsbewilligung, wenn durch den
+1 Umbauten und Änderungen an einer Seilbahn, die eine Anpassung der genehmigten
 
-Umbau die Abmessungen der Bauten wesentlich verändert, wichtige Teile ersetzt
-oder die Förderleistungen massgeblich gesteigert wurden. Die Änderung der Konzession bleibt vorbehalten.
-2 Neu eingebaute oder erneuerte Teile der Seilbahn, die für die Sicherheit von we-
+Unterlagen oder der eingereichten Nachweise zur Folge haben, bedürfen einer Anpassung der Betriebsbewilligung.
+2 Für neu eingebaute oder erneuerte Teile der Seilbahn, die für die Sicherheit von
 
-sentlicher Bedeutung sind, müssen vom Bundesamt geprüft und zur Inbetriebnahme
-zugelassen werden. Diesem ist rechtzeitig Meldung zu erstatten.
+wesentlicher Bedeutung sind, ist ein Sicherheitsnachweis nach Artikel 32 einzureichen.
 
 5. Abschnitt: Betriebsorganisation
 Art. 39
@@ -640,7 +675,19 @@ Allgemeine Anforderungen
 
 Die Organisation für Betrieb und Instandhaltung (Betriebsorganisation) muss der
 Grösse, den technischen Eigenschaften sowie den Risiken des Standortes der Seilbahn angepasst sein und die einwandfreie Erfüllung der Aufgaben gewährleisten.
+34
+35
+
+10
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+
+Seilbahnverordnung
+
 Art. 40
+
+743.12
 
 Betriebsvorschriften
 
@@ -652,13 +699,7 @@ wendigen Betriebsvorschriften und legen sie dem Bundesamt vor.
 Instandhaltung für eine Seilbahn und ihre Teile sollen zusammen eine geeignete Betriebsanleitung ergeben.
 3 Das Bundesamt sorgt für die notwendige Einheitlichkeit der Betriebsvorschriften.
 
-10
-
-Seilbahnverordnung
-
 Art. 41
-
-743.12
 
 Sicherheitsvorkehren
 
@@ -694,27 +735,15 @@ Sie verbieten den Alkoholgenuss vor Dienstantritt und während der Dienstzeit.
 schriftsgemässe Instandhaltung gewährleistet werden können.
 Art. 44
 
-Technischer Leiter
+Technische Leitung36
 
 1 Jedes Seilbahnunternehmen ernennt einen Technischen Leiter sowie einen Stell-
 
 vertreter, die zur Bedienung und zur Instandhaltung der Bauten, Anlagen und Fahrzeuge die nötigen Kenntnisse und Betriebserfahrungen besitzen müssen.
-2 Das Seilbahnunternehmen überträgt dem Technischen Leiter die Verantwortung für
 
-den Betrieb und die Instandhaltung der Seilbahn bezüglich Sicherheit und räumt ihm
-sowie seinem Stellvertreter die entsprechenden Kompetenzen ausdrücklich ein. Bei
-Störungen und Unfällen trifft der Technische Leiter die nötigen Anordnungen.
-Art. 45
+36
 
-Anerkennung des Technischen Leiters
-
-1 Der Technische Leiter bedarf der Anerkennung des Bundesamtes. Sie setzt den
-
-Nachweis genügender beruflicher Vorbildung und seilbahnspezifischer Ausbildung
-voraus.
-2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
-
-tion erlässt nach Anhören des Schweizerischen Verbandes der Seilbahnunterneh-
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
 
 11
 
@@ -722,7 +751,22 @@ tion erlässt nach Anhören des Schweizerischen Verbandes der Seilbahnunterneh-
 
 Luftseilbahnen
 
-mungen Vorschriften über die Ausbildung des Technischen Leiters und dessen Stellvertreter.
+2 Das Seilbahnunternehmen überträgt dem Technischen Leiter die Verantwortung für
+
+den Betrieb und die Instandhaltung der Seilbahn bezüglich Sicherheit und räumt ihm
+sowie seinem Stellvertreter die entsprechenden Kompetenzen ausdrücklich ein. Bei
+Störungen und Unfällen trifft der Technische Leiter die nötigen Anordnungen.
+Anerkennung der technischen Leitung37
+
+Art. 45
+
+1 Der Technische Leiter und der Stellvertreter bedürfen der Anerkennung des Bun-
+
+desamtes.38
+2 Das Departement erlässt nach Anhören des Schweizerischen Verbandes der Seil-
+
+bahnunternehmungen Vorschriften über die Ausbildung des Technischen Leiters und
+dessen Stellvertreter.
 3 Die Funktionen des Technischen Leiters und des Betriebsleiters können von der
 
 gleichen Person ausgeübt werden.
@@ -759,7 +803,20 @@ führung der in den Ausführungsbestimmungen und den Betriebsvorschriften vorges
 
 standhaltetätigkeiten, festgestellte Mängel und Störungen, ungewöhnliche Betriebsereignisse sowie getroffene Massnahmen ersichtlich sind. Die Aufzeichnungen sind
 dem Bundesamt auf Verlangen vorzulegen.
+
+37
+38
+
+12
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+
+Seilbahnverordnung
+
 Art. 48
+
+743.12
 
 Beizug von Dritten
 
@@ -773,13 +830,10 @@ fachkundigen Dritten übertragen.
 desamt den Beizug aussenstehender Dritter anordnen.
 3 Das Bundesamt kann zerstörungsfreie Seiluntersuchungen anordnen. Solche Unter-
 
-suchungen sind der Eidgenössischen Materialprüfungs- und Versuchsanstalt für Industrie, Bauwesen und Gewerbe (EMPA) übertragen.
+suchungen sind einer vom Bundesamt anerkannten Seilprüfstelle zu übertragen.39
+4 Das Departement erlässt Bestimmungen über die Anerkennung von Seilprüfstel-
 
-12
-
-Seilbahnverordnung
-
-743.12
+len.40
 
 8. Abschnitt: Streitigkeiten und Widerhandlungen
 Art. 49
@@ -793,44 +847,286 @@ Art. 50
 Strafbestimmungen und Verwaltungsmassnahmen
 
 Bei Widerhandlungen gegen die Vorschriften dieser Verordnung, die dazu erlassenen Ausführungsbestimmungen sowie die Verfügungen und Weisungen des Bundesamtes gelten die Artikel 88 und 89 des Eisenbahngesetzes vom 20. Dezember
-195722.
+195741.
 
 9. Abschnitt: Schlussbestimmungen
 Art. 51
 
 Ausführungsbestimmungen
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation erlässt die Ausführungsbestimmungen. Es umschreibt darin insbesondere die
-technischen Sicherheitsanforderungen an die einzelnen Seilbahnarten.
+1 Das Departement erlässt die Ausführungsbestimmungen. Es umschreibt darin ins-
+
+besondere die technischen Sicherheitsanforderungen an die einzelnen Seilbahnarten.
+2 Das Bundesamt erlässt Richtlinien über den Beizug von Sachverständigen.42
+
 Art. 52
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. September 196323 über Bau und Betrieb von eidgenössisch
+Die Verordnung vom 23. September 196343 über Bau und Betrieb von eidgenössisch
 konzessionierten Seilbahnen wird aufgehoben.
-Art. 53
 
-Übergangsbestimmung
+39
+40
+41
+42
+43
 
-Das Bundesamt legt innerhalb eines Jahres nach Inkrafttreten dieser Verordnung für
-alle bestehenden Seilbahnen fest, wann sie das Gesuch um Verlängerung der Betriebsbewilligung zu stellen haben. Die kürzeste Frist beträgt zwei, die längste Frist
-20 Jahre. Für die neue Betriebsbewilligung gilt Artikel 35.
-Art. 54
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Mai 1986 in Kraft.
-
-22
-23
-
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
 SR 742.101
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
 [AS 1963 803]
 
 13
 
 743.12
 
-14
+Art. 53
 
 Luftseilbahnen
+
+Übergangsbestimmung
+
+1 Das Bundesamt legt innerhalb eines Jahres nach Inkrafttreten dieser Verordnung
+
+für alle bestehenden Seilbahnen fest, wann sie das Gesuch um Verlängerung der Betriebsbewilligung zu stellen haben. Die kürzeste Frist beträgt zwei, die längste Frist
+20 Jahre. Für die neue Betriebsbewilligung gilt Artikel 35.
+2 Gesuche um Plangenehmigung und Betriebsbewilligung können bis zum 1. Juli
+
+2001 nach bisherigem Recht eingereicht und beurteilt werden.44
+Art. 54
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Mai 1986 in Kraft.
+
+44
+
+14
+
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2538).
+
+743.12
+
+Seilbahnverordnung
+
+Anhang 145
+(Art. 28 Abs. 2)
+
+Für die Plangenehmigung hat das Seilbahnunternehmen
+dem Bundesamt folgende Unterlagen einzureichen:
+1. Situierung und Gesamtkonzeption der Anlage, mit folgenden Angaben:
+a.
+
+Standort, Linienführung, Abmessungen, Konstruktion und seilbahntechnische Ausgestaltung der Anlagen;
+
+b.
+
+Längenprofil und massgebliche Querprofile;
+
+c.
+
+Lichtraumprofile;
+
+d.
+
+Längs- und Querbewegungsfreiheiten auf der Strecke und in den Stationen;
+
+e.
+
+Parallelführungen und Kreuzungen mit anderen Transportanlagen, Strassen
+und elektrischen Leitungen;
+
+2. Konzept für Anlagenutzungsplan inkl. Betriebskonzept;
+3. Technischer Bericht, enthaltend Gestaltung, Anordnung, Verwendungszweck und
+bereits vorhandene Zulassungen der hauptsächlichen Systemelemente (namentlich
+Stationen, Stützen, Fahrbahn, Spannsystem, Fahrzeuge, Antrieb und Bremsen);
+4. Konzept und Übersichtsschema der bahntechnischen elektrischen Einrichtungen,
+insbesondere der Systeme der elektrischen Sicherheitseinrichtungen und die bereits
+vorhandenen Zulassungen.
+5. Darstellung der Umwelteinflüsse, namentlich die Baugrundverhältnisse, die Windund Schneeverhältnisse und die Lawinensituation;
+6. Nachweise über die minimalen und maximalen Seilkräfte, das Einhalten der vorgeschriebenen Seilsicherheiten, die Reibwerte an der Antriebsscheibe und der minimalen Seilauflagekräfte auf den Stützen und Seilrollen;
+7. Bergungskonzept zur Rückführung der Fahrgäste;
+8. Sicherheitsbericht, der die Risiken aufzeigt, die sich aus dem Bau und Betrieb der
+Anlage für die Menschen und die Umwelt ergeben und der die Massnahmen aufzeigt, die zum Schutze gegen nicht akzeptierbare Risiken ergriffen werden;
+9. Bauorganisation und Verantwortlichkeiten bei der Erstellung der Seilbahn, namentlich für die Ersteller der mechanischen und elektrischen Anlagenteile, die Bauingenieure sowie die Prüf- und Konformitätsbewertungsstellen;
+10. Verzeichnis über die Vorlagen und Nachweise.
+
+45
+
+Eingefügt durch Ziff. II der V vom 18. Okt. 2000 (AS 2000 2538).
+
+15
+
+743.12
+
+Luftseilbahnen
+
+Anhang 246
+(Art. 27 Abs. 5)
+
+Das Bundesamt führt im Rahmen des Plangenehmigungsverfahrens
+folgende Prüfungen durch:
+1. Auf Grund der eingereichten Vorlagen prüft das Bundesamt unter dem Gesichtspunkt der Sicherheit die Anordnung der folgenden Bahnelemente:
+a.
+
+Linienführung im Gelände;
+
+b.
+
+Tragkonstruktionen der Stützen und Stationen;
+
+c.
+
+Fahrzeuge und mechanische Komponenten;
+
+d.
+
+Systeme der elektrischen Sicherheitseinrichtungen;
+
+e.
+
+Kommandostellen;
+
+f.
+
+Maschinenraum;
+
+g.
+
+Fahrgastbereiche;
+
+h.
+
+Witterungsschutz.
+
+2. Ferner prüft das Bundesamt:
+
+46
+
+16
+
+a.
+
+das Einhalten der vorgeschriebenen Abstände bei Parallelführungen und
+Kreuzungen mit anderen Transportanlagen bzw. Strassen und elektrischen
+Leitungen, der vorgeschriebenen Abstände zum Boden und gegenüber bahnfremden festen Gegenständen sowie der vorgeschriebenen Freiheiten für die
+Längs- und Querbewegung der Fahrzeuge auf der Strecke und in den Stationen;
+
+b.
+
+ob die Systeme für die Sicherheitseinrichtungen bei anderen Seilbahnen bereits eingeführt sind und ob Erfahrungen bei deren Anwendung vorliegen;
+
+c.
+
+die Berücksichtigung der Berichte über die Umwelteinflüsse, namentlich die
+Baugrundverhältnisse, die Wind- und Schneeverhältnisse, die Vereisungsgefahr, die Lawinensituation und die Brandgefahr;
+
+d.
+
+das Einhalten der Vorschriften bei den Nachweisen über die minimalen und
+maximalen Seilkräfte, das Einhalten der vorgeschriebenen Seilsicherheiten,
+der Reibwerte an der Antriebsscheibe und der minimalen Seilauflagekräfte
+auf den Stützen und Seilrollen und das Einhalten der vorgeschriebenen
+Maximalzeit beim Bergungskonzept;
+
+e.
+
+die Bedeutung der Auflagen aus der Baubewilligung nach kantonalem Recht
+für die Sicherheit der Anlage.
+
+Eingefügt durch Ziff. II der V vom 18. Okt. 2000 (AS 2000 2538).
+
+743.12
+
+Seilbahnverordnung
+
+Anhang 347
+(Art. 33 Abs. 1)
+
+Der Sicherheitsnachweis
+1. Der Sicherheitsnachweis bezieht sich auf den Betrieb und den Bau. Er muss für
+alle Teile, deren Ausführung durch Vorschriften geregelt ist, in nachvollziehbarer
+Weise darlegen, dass die Vorschriften eingehalten und die Sicherheitsanforderungen
+erfüllt sind. Er muss zudem darlegen, dass die im Sicherheitsbericht (Anh. 1 Ziff. 8)
+dargelegten Massnahmen umgesetzt wurden.
+2. Der Sicherheitsnachweis muss diejenigen Abweichungen von den Vorschriften
+und diejenigen Risiken, die erst bei der Erstellung der Anlage als unvermeidbar erkannt wurden, aufgezeigen. Im Sicherheitsnachweis ist zudem aufzuzeigen, dass
+auch mit diesen Abweichungen oder Risiken der gleiche Grad an Sicherheit erreicht
+wird wie bei vorschriftenkonformer Ausführung.
+3. Der Sicherheitsnachweis umfasst folgende Teile:
+a.
+
+die nachgeführte Sicherheitsanalyse;
+
+b.
+
+die erforderlichen Nachweise über die vorschriftskonforme Ausführung der
+Teile;
+
+c.
+
+das Betriebskonzept und den Anlagenutzungsplan;
+
+d.
+
+eine gebrauchsfähige, vollständige Betriebsanleitung für die Anlage;
+
+e.
+
+das Bergungskonzept mit dem Nachweis über das Einhalten der vorgeschriebenen Maximalzeit;
+
+f.
+
+den Nachweis über die ausreichend erfolgte Instruktion des Bahnpersonals
+durch die Ersteller;
+
+g.
+
+die Konformitätsbescheinigung von Bauelementen mit Typenzulassung;
+
+h.
+
+die Bescheinigung der Anerkennung einer Prüfstelle durch die zuständige
+Aufsichtsbehörde, bei der Verwendung von Prüfzeugnissen ausländischer
+Prüfstellen;
+
+i.
+
+die Bewertung und Bescheinigung der Konformität von Anlageteilen, die auf
+Grund der Plangenehmigung durch unabhängige Fachleute durchgeführt
+werden mussten;
+
+j.
+
+die Bewertung und Bescheinigung der Konformität und Betriebstauglichkeit
+der Anlage, ausgestellt durch die am Bau Beteiligten, auf Grund der von
+ihnen durchgeführten Prüfungen an der Anlage.
+
+4. Die Prüfung durch Sachverständige umfasst mindestens:
+a.
+
+47
+
+den Nutzungs- und Sicherheitsplan;
+
+Eingefügt durch Ziff. II der V vom 18. Okt. 2000 (AS 2000 2538).
+
+17
+
+743.12
+
+18
+
+Luftseilbahnen
+
+b.
+
+die Tragsicherheits- und Ermüdungsnachweise für diejenigen Bauteile, deren
+Versagen eine unmittelbare Gefahr für Leib und Leben zur Folge haben
+kann;
+
+c.
+
+neue Systeme der Sicherheitseinrichtungen.
