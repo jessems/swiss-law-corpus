@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Verordnung vom 23. Juni 1999 über Massnahmen gegenüber bestimmten Personen aus der ehemaligen Bundesrepublik Jugoslawien"
 lang: "de"
-version: "2001-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20011220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20011220-de-pdf-a.pdf"
+version: "2002-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20021129/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20021129-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Bundesrepublik Jugoslawien
 
 946.207
 
-vom 23. Juni 19991 (Stand am 12. Februar 2002)
+vom 23. Juni 19991 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 102 Ziffer 8 der Bundesverfassung2,3
@@ -169,7 +169,8 @@ an das Amtsgeheimnis gebunden ist;
 
 c.
 
-bestätigt, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen nicht ausgeschlossen wäre; das seco entscheidet im Einvernehmen mit dem Bundesamt für Polizeiwesen;
+bestätigt, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen nicht ausgeschlossen wäre; das
+seco entscheidet im Einvernehmen mit dem Bundesamt für Polizeiwesen;
 
 d.
 
@@ -217,7 +218,7 @@ Art. 12
 Inkrafttreten und Geltungsdauer16
 
 1 Diese Verordnung tritt am 16. Juli 1999 um 12 Uhr in Kraft.
-2 Sie gilt bis zum 28. November 2002.17
+2 Sie gilt bis zum 31. Dezember 2002.17
 
 15
 16
@@ -228,7 +229,8 @@ Inkrafttreten und Geltungsdauer16
 Eingefügt durch Z. I der V vom 10 Okt. 2000 (AS 2000 2589). Fassung gemäss Ziff. I
 der V vom 19. Dez. 2001 (AS 2002 238).
 Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
-Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110). Fassung gemäss Ziff. I
+der V vom 20. Nov. 2002 (AS 2002 3963).
 
 Massnahmen gegenüber der Bundesrepublik Jugoslawien
 
