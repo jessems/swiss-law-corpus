@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordonnance du DFE du 15 février 2000 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation"
 lang: "fr"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010201-fr-pdf-a.pdf"
+version: "2001-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010508-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ avec la garantie contre les risques à l’exportation
 
 946.111.6
 
-du 15 février 2000 (Etat le 27 mars 2001)
+du 15 février 2000 (Etat le 19 juin 2001)
 
 Le Département fédéral de l’économie,
 Vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
@@ -142,7 +142,7 @@ CY
 1
 7
 7
-6
+5
 3
 6
 7
@@ -181,8 +181,8 @@ CY
 2
 
 Mise à jour selon le ch. I des O du DFE du 5 juillet 2000 (RO 2000 1887), du 30 août
-2000 (RO 2000 2313), du 30 nov. 2000 (RO 2001 22) et du 6 mars 2001, en vigueur
-depuis le 1er fév. 2001 (RO 2001 963)..
+2000 (RO 2000 2313), du 30 nov. 2000 (RO 2001 22), du 6 mars 2001 (RO 2001 963) et
+du 15 mai 2001 (RO 2001 1522).
 
 946.111.6
 
@@ -617,7 +617,7 @@ TG
 6
 7
 4
-7
+4
 6
 7
 6
@@ -684,12 +684,12 @@ ZW
 2
 3
 7
-5
+6
 6
 7
 3
 6
-5
+4
 6
 7
 7
