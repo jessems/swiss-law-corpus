@@ -1,69 +1,83 @@
 ---
 jurisdiction: "GL"
 number: "I D/21/3"
-title: "Reglement betreffend den Stimmberechtigungsausweis für die Landsgemeinde"
+title: "Verordnung über den Stimmberechtigungsausweis für die Landsgemeinde"
 lang: "de"
-version: "1989-03-28"
-source: "https://www.lexfind.ch/tolv/33643/de"
+version: "2005-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/21/3/versions/1018/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6848"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Glarus
-1999
-
 I D/21/3
 
-Reglement betreffend den Stimmberechtigungsausweis
-für die Landsgemeinde
-(Erlassen vom Regierungsrat am 22. März 1922)
+Reglement über den Stimmberechtigungsausweis für die Landsgemeinde
 
-Art. 1
-1
+Vom 21.12.2004 (Stand 01.01.2005)
 
-Die Stimmkarte für die Landsgemeinde wird den Gemeindekanzleien von
-der Regierungskanzlei in genügender Anzahl zugestellt.
-2 Die Ausfüllung der Karte mit dem Stempel der Ortsgemeinde und dem
-Namen des Stimmberechtigten ist Sache der Gemeindekanzlei.
-Art. 2
-Die Stimmkarte lautet auf den Namen und ist nicht übertragbar.
-Art. 3
-Die Zustellung der Stimmkarte an die Stimmberechtigten erfolgt aufgrund
-des Stimmregisters der Ortsgemeinde durch die Gemeindekanzlei des
-Wohnortes des Stimmberechtigten spätestens 14 Tage vor dem vom Landrate für die Abhaltung der Landsgemeinde vorläufig bestimmten Tage.
-Art. 4*
-1
-Reklamationen wegen Nichtabgabe der Stimmkarte sind spätestens drei
-Tage vor dem Landsgemeindetage bei der Gemeindekanzlei des Wohnortes
-anzubringen.
-2 Für das Verfahren bei Streitigkeiten über die Stimmberechtigung gelten
-sinngemäss Artikel 56 des Gesetzes über die Wahlen und Abstimmungen an
-der Urne und im übrigen das Verwaltungsrechtspflegegesetz1).
+(Erlassen vom Regierungsrat am 21. Dezember 2004)
 
-Art. 5
-Der Inhaber der Stimmkarte hat diese während der Dauer seiner Stimmberechtigung sorgfältig aufzubewahren.
-Art. 6*
-Beim Wegzug des Stimmberechtigten aus der Gemeinde oder Tod desselben ist die Stimmkarte an die Gemeindekanzlei des Wohnortes zurückzugeben.
+###### Art. 1 Grundsatz
 
-1) GS III G/1
+<sup>1</sup> Der Stimmberechtigungsausweis (Stimmrechtsausweis) für die Landsgemeinde wird von der Staatskanzlei den Gemeindekanzleien jeweils in wechselnder, gut unterscheidbarer Farbe in genügender Anzahl für die ordentliche Landsgemeinde im 1. Jahresquartal zugestellt.
 
-1. 7.1989 –14
+<sup>2</sup> Er enthält in vorgedruckter Form den Ausweis über die Stimmberechtigung für die kommende Landsgemeinde. Er kann mit weiteren Hinweisen bezüglich Ausübung des Stimmrechts versehen werden. Auf der Rückseite wird die Traktandenliste aufgedruckt.
 
-1
+<sup>3</sup> Die Gemeindekanzleien versehen den Stimmrechtsausweis mit den notwendigen Angaben.
 
-I D/21/3
+###### Art. 2 Gültigkeit
 
-Stimmberechtigungsausweis für Landsgemeinde – R
+<sup>1</sup> Der Stimmrechtsausweis ist persönlich und nicht übertragbar. Er ist nur für die im Aufdruck angegebene Landsgemeinde gültig.
 
-Art. 7*
-Für die Ersetzung verlorengegangener Stimmkarten kann eine Gebühr bis zu
-5 Franken erhoben werden.
-Art. 8 **
-......
-Aenderung des Reglementes:
-RR 28. März 1989 (SBE 4. Bd. Heft 1 S. 9)
-Art. 4 Abs. 2 (n), 6, 7, 8 (+) in Kraft ab sofort
+###### Art. 3 Zustellung an die Stimmberechtigten
 
-** Art. 8 aufgehoben RR 28. 3. 1989
+<sup>1</sup> Die Zustellung des Stimmrechtsausweises an die Stimmberechtigten erfolgt aufgrund des Stimmregisters der Ortsgemeinde durch die Gemeindekanzlei des Wohnortes des Stimmberechtigten spätestens zehn Tage vor dem für die Abhaltung der Landsgemeinde vorläufig bestimmten Tag.
 
-2
+###### Art. 4 Ausübung des Stimmrechts
+
+<sup>1</sup> Das Stimmrecht wird durch Hochhalten des Stimmrechtsausweises ausgeübt.
+
+###### Art. 5 Kontrolle der Stimmberechtigung an der Landsgemeinde
+
+<sup>1</sup> Die Organe der Kantonspolizei sowie allfällige Hilfspersonen sind berechtigt, mit einer geeigneten Kontrolle die Stimmberechtigung zu überprüfen.
+
+<sup>2</sup> Auf Verlangen ist den Kontrollorganen der Stimmrechtsausweis vorzuweisen.
+
+###### Art. 6 Rechtsschutz
+
+<sup>1</sup> Reklamationen wegen Nichtabgabe des Stimmrechtsausweises sind spätestens drei Tage vor dem Landsgemeindetag bei der Gemeindekanzlei des Wohnortes anzubringen.
+
+<sup>2</sup> Für das Verfahren bei Streitigkeiten über die Stimmberechtigung gelten sinngemäss Artikel 56 des Gesetzes über die Wahlen und Abstimmungen an der Urne[^1] und im Übrigen das Verwaltungsrechtspflegegesetz[^2].
+
+###### Art. 7 Rückgabe
+
+<sup>1</sup> Bei Wegzug des Stimmberechtigten aus der Gemeinde oder Tod desselben nach der Zustellung, jedoch vor der Landsgemeinde, ist der Stimmrechtsausweis unverzüglich der Gemeindekanzlei des Wohnortes zurückzugeben.
+
+###### Art. 8 Kosten
+
+<sup>1</sup> Die Kosten für den Druck des Stimmrechtsausweises trägt der Kanton; die Kosten für die Zustellung tragen die Gemeinden.
+
+<sup>2</sup> Für den Ersatz eines verlorengegangenen Stimmrechtsausweises kann die Gemeinde eine Gebühr von maximal 10 Franken erheben.
+
+###### Art. 9 Inkrafttreten; Aufhebung bisherigen Rechts
+
+<sup>1</sup> Dieses Reglement tritt per 1. Januar 2005 in Kraft.
+
+<sup>2</sup> Das gleichlautende Reglement vom 22. März 1922 wird aufgehoben.
+
+SBE IX/3 186
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 21.12.2004 | 01.01.2005 | Erlass | Erstfassung | SBE IX/3 186 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.12.2004 | 01.01.2005 | Erstfassung | SBE IX/3 186 |
+
+[^1]: GS I D/22/2
+[^2]: GS III G/1
