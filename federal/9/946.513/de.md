@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Interkantonale Vereinbarung vom 23. Oktober 1998 zum Abbau technischer Handelshemmnisse (IVTH)"
 short: "IVTH"
 lang: "de"
-version: "2003-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031104-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Abbau technischer Handelshemmnisse
 946.513
 
 (IVTH)
-vom 23. Oktober 1998 (Stand am 4. November 2003)
+vom 23. Oktober 1998 (Stand am 1. Juni 2004)
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -271,9 +271,7 @@ Abbau technischer Handelshemmnisse – Interkant. Vereinbarung
 
 Von der Konferenz der Kantonsregierungen beschlossen in Bern am 23. Oktober
 1998.
-
-Beitritte
-(Stand 4. November 2003)
+Dem Konkordat sind folgende Kantone beigetreten:
 Kanton
 
 Datum des Beitrittes
@@ -300,6 +298,7 @@ Graubünden
 Aargau
 Thurgau
 Tessin
+Waadt
 Wallis
 Neuenburg
 Genf
@@ -325,6 +324,7 @@ Jura
 27.06.2000
 02.03.2003
 05.11.2001
+01.05.2004
 10.07.2003
 07.01.2003
 25.07.2001
@@ -350,19 +350,22 @@ Jura
 04.02.2003
 08.04.20037
 04.02.2003
-28.10.20038
-08.04.20039
+01.06.20048
+28.10.20039
+08.04.200310
 04.02.2003
-04.11.200310
+04.11.200311
 
 6
 7
 8
 9
 10
+11
 
 AS 2003 786 1270
 AS 2003 625
+AS 2004 2733
 AS 2003 3773
 AS 2003 625
 AS 2003 3885
