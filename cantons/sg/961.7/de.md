@@ -1,0 +1,43 @@
+---
+jurisdiction: "SG"
+number: "961.7"
+title: "Grossratsbeschluss über den Beitritt zum Konkordat über die Schiedsgerichtsbarkeit"
+lang: "de"
+version: "1973-01-01"
+source: "https://www.lexfind.ch/tolv/76619/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15336"
+format: "pdf"
+---
+
+961.7
+
+Grossratsbeschluss
+über den Beitritt zum Konkordat über die Schiedsgerichtsbarkeit
+vom 18. April 1972 1
+Der Grosse Rat des Kantons St.Gallen
+hat von der Botschaft des Regierungsrates vom 2. November 1971 2 Kenntnis
+genommen und
+erlässt
+gestützt auf Art. 55 Ziff. 6 der Kantonsverfassung vom 16. November 1890 3
+als Beschluss:
+
+1.
+1 Der Kanton St.Gallen tritt dem Konkordat über die Schiedsgerichtsbarkeit
+vom 27. März 19694 bei.
+2.
+1 Dieser Beschluss ist an die Voraussetzung geknüpft, dass das VI.
+Nachtragsgesetz zum Gesetz über die Zivilrechtspflege5 rechtsgültig wird.
+3.
+1 Der Regierungsrat ist ermächtigt, dem Vorstand der Konferenz kantonaler
+Justiz- und Polizeidirektoren den Beitritt zum Konkordat über die
+Schiedsgerichtsbarkeit vom 27. März 19696 zu erklären. 7
+
+1 nGS 8, 275. In Vollzug ab 1. Januar 1973.
+2 ABl 1971, 1798.
+3 sGS 111.1.
+4 sGS 961.71.
+5 Das VI. NG zum ZP ist am 5. Dezember 1972 rechtsgültig geworden, nGS
+8, 296 (sGS 961.1).
+6 sGS 961.71.
+7 Der Regierungsrat hat den Beitritt mit Schreiben vom 20. Dezember 1972
+mitgeteilt.
