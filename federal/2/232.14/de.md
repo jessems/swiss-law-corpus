@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG)"
 short: "PatG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20010101-de-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20020701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 232.14
 
 (Patentgesetz, PatG)1
-vom 25. Juni 1954 (Stand am 3. Oktober 2000)
+vom 25. Juni 1954 (Stand am 25. Juni 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung2,3
@@ -52,7 +52,7 @@ AS 1955 871
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995 (AS 1995
 2879 2887; BBl 1993 III 706).
 2
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute Art.122 und 123 der BV vom
+[BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 122 und 123 der BV vom
 18. April 1999 (SR 101).
 3
 Fassung gemäss Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
@@ -177,8 +177,7 @@ Prioritätsdatum der Öffentlichkeit durch schriftlich oder mündliche
 Beschreibung, durch Benützung oder in sonstiger Weise zugänglich
 gemacht worden ist.
 Art. 7a15
-II. Aelteres
-Recht
+II. Älteres Recht
 
 Eine Erfindung gilt nicht als neu, wenn sie, obwohl sie nicht zum
 Stand der Technik gehört, Gegenstand eines gültigen Patentes ist, das
@@ -683,7 +682,7 @@ Erfindungspatente – BG
 Streitfall vom Bundesgericht festgesetzt wird; die Bestimmungen des
 II. Abschnittes des Enteignungsgesetzes59 sind entsprechend anwendbar.
 Art. 33
-C. Uebergang
+C. Übergang
 der Rechte
 auf das Patent
 und am Patent
@@ -1253,7 +1252,7 @@ halt, aber nicht über denjenigen einer späteren Fassung des früheren
 Patentgesuches hinaus, so erhält das Teilgesuch als Anmeldedatum
 den Tag der Einreichung dieser späteren Fassung.
 Art. 58
-III. Bei Aenderung der technischen
+III. Bei Änderung der technischen
 Unterlagen94
 
 1 Der Patentbewerber kann bis zum Abschluss des Prüfungsverfahrens
@@ -1454,7 +1453,7 @@ die Bekanntmachung des Patentgesuches mit den in Artikel.
 
 die Zurückziehung oder die Zurückweisung des schon bekanntgemachten Patentgesuches.113
 
-3 Der Bundesrat bestimmt das Publikationsorgan.114
+3 Das Institut bestimmt das Publikationsorgan.114
 
 Art. 62
 II. Verschiebung
@@ -1484,8 +1483,9 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS
 1997 2026; BBl 1976 II 1).
 113 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977
 1997 2026; BBl 1976 II 1).
-114 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999
-1363 1366; BBl 1998 1529).
+114 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998 (AS 1999 1363; BBl 1998 1529).
+Fassung gemäss Anhang Ziff. II 4 des Designgesetzes vom 5. Okt. 2001, in Kraft seit
+1. Juli 2002 (SR 232.12).
 115 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977
 1997 2026; BBl 1976 II 1).
 112
@@ -1755,13 +1755,13 @@ I. Voraussetzungen
 1 Zur
 
 Beweissicherung, zur Aufrechterhaltung des bestehenden Zustandes oder zur vorläufigen Vollstreckung streitiger Unterlassungsoder Beseitigungsansprüche verfügt die zuständige Behörde auf Antrag eines Klageberechtigten vorsorgliche Massnahmen; sie kann insbesondere eine genaue Beschreibung der angeblich widerrechtlich angewendeten Verfahren oder hergestellten Erzeugnisse und der zur
-Herstellung dieser Erzeugnisse dienenden Einrichtungen, Geräte usw.,
+Herstellung dieser Erzeugnisse dienenden Einrichtungen, Geräte usw.
 oder die Beschlagnahme dieser Gegenstände anordnen.
 
-2 Der Antragsteller hat Glaubhaft zu machen, dass die Gegenpartei ei-
+2 Der Antragsteller hat glaubhaft zu machen, dass die Gegenpartei eine
 
-ne gegen dieses Gesetz verstossende Handlung begangen hat oder
-vorzunehmen beabsichtigt und dass ihm daraus ein nicht leicht ersetzbarer Nachteil droht, der nur durch eine vorsorgliche Massnahme abgewendet werden kann.
+gegen dieses Gesetz verstossende Handlung begangen hat oder vorzunehmen beabsichtigt und dass ihm daraus ein nicht leicht ersetzbarer
+Nachteil droht, der nur durch eine vorsorgliche Massnahme abgewendet werden kann.
 3 Bevor eine vorsorgliche Massnahme verfügt wird, ist die Gegenpar-
 
 tei anzuhören. In Fällen dringender Gefahr kann schon vorher eine
@@ -2197,7 +2197,7 @@ des Sachverhaltes
 
 In der Verfügung über die Erteilung des Patentes sowie nach vollständiger oder teilweiser Zurückziehung des Patentgesuches oder des Einspruchs bestimmt die Prüfungsstelle oder die Einspruchsabteilung, inwieweit die Kosten für die Abklärung des Sachverhaltes von den Beteiligten zu tragen sind.
 
-E. Aenderung
+E. Änderung
 der technischen
 Unterlagen167
 
@@ -2281,7 +2281,7 @@ Geltungsbereich
 des Gesetzes;
 Verhältnis zum
 Europäischen
-Uebereinkommen
+Übereinkommen
 
 1 Dieser Titel gilt für europäische Patentanmeldungen und europäische
 
@@ -2348,7 +2348,7 @@ europäischen Patentanmeldung Kenntnis erlangt hatte, spätestens jedoch seit de
 Patentamt.
 Art. 112181
 C. Vorbehalt von
-Uebersetzungen
+Übersetzungen
 I. Für veröffentlichte europäische Anmeldungen
 
 Ist die europäische Patentanmeldung nicht in einer schweizerischen
@@ -2403,7 +2403,7 @@ Erfindungspatente – BG
 
 Art. 114184
 III. Berichtigung
-von Uebersetzungen
+von Übersetzungen
 
 1 Der Anmelder oder Patentinhaber darf die Übersetzungen berichti-
 
@@ -2420,7 +2420,7 @@ I. Verfahrenssprache
 Für den sachlichen Geltungsbereich der europäischen Patentanmeldung und des europäischen Patentes ist die Fassung in der Verfahrenssprache des Europäischen Patentamtes verbindlich.
 
 II. Sprache der
-Uebersetzung;
+Übersetzung;
 Mitbenützungsrecht
 
 1 Dritte können sich gegenüber dem Patentinhaber auf die nach die-
@@ -2537,7 +2537,7 @@ sind, gelten als gleichzeitig beim Institut eingereicht.
 
 ben gewahrt.
 Art. 123194
-C. Uebersetzung
+C. Übersetzung
 
 Ist die Sprache der ursprünglichen Fassung der europäischen Patentanmeldung nicht eine schweizerische Amtssprache, so setzt das Institut dem Patentbewerber eine Frist zur Einreichung einer Übersetzung
 in eine schweizerische Amtssprache.
@@ -3137,7 +3137,7 @@ Massnahmen.
 Prüfungsstellen, der Einspruchsabteilungen und der Beschwerdekammern, über deren Geschäftskreis und Verfahren sowie über Fristen
 und Gebühren.
 Art. 142230
-B. Uebergang
+B. Übergang
 vom alten zum
 neuen Recht
 I. Patente
