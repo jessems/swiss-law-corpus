@@ -1,0 +1,45 @@
+---
+jurisdiction: "CH"
+sr: "418.3"
+eli: "https://fedlex.data.admin.ch/eli/cc/63/946_953_954"
+title: "Reglement vom 23. August 1947 für den Anton-Cadonau-Fonds"
+lang: "de"
+version: "1996-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/946_953_954/19960801/de/xml/fedlex-data-admin-ch-eli-cc-63-946_953_954-19960801-de-xml-5.xml"
+format: "akn"
+---
+
+418.3
+
+Reglement <br>für den Anton-Cadonau-Fonds
+
+vom 23. August 1947 (Stand am 1. August 1996)
+
+Der Schweizerische Bundesrat
+
+beschliesst:
+
+###### Art. 1
+
+Der am 24. Januar 1930 dank einer Zuwendung von 300 000 Franken aus der Erbschaft des Herrn Anton Cadonau, von Waltensburg/Vuorz, unter der Bezeichnung «Anton-Cadonau-Fonds» konstituierte Spezialfonds des Bundes wird nach den Bestimmungen des Bundesgesetzes vom 28. Juni 1928[^1] über die Anlage eidgenössischer Staatsgelder und Spezialfonds verwaltet.
+
+###### Art. 2
+
+Das Fondskapital kann durch anderweitige Zuwendungen wie Schenkungen, Legate, Ergebnisse aus Sammlungen usw. vermehrt werden.
+
+###### Art. 3
+
+Die jährlichen Zinsen des gesamten Fondskapitals werden dem Bundesamt für Kultur zur Verfügung gestellt,[^2] das sie zur Unterstützung der anerkannten Schweizerschulen im Ausland und ihrer Lehrkräfte zu verwenden hat. Dabei ist insbesondere denjenigen Bedürfnissen Rechnung zu tragen, die im Bundesbeschluss vom 26. März 1947[^3] betreffend die Unterstützung der Schweizerschulen im Ausland keine oder nicht genügende Berücksichtigung finden konnten.
+
+###### Art. 4
+
+Das Fondskapital selbst darf nur in ausserordentlichen Fällen und auf Grund eines besonderen Beschlusses des Bundesrates angegriffen werden und auch dann nicht unter die ursprüngliche Summe von 300 000 Franken sinken.
+
+###### Art. 5
+
+Dieses Reglement tritt am 28. August 1947 in Kraft. Es ersetzt das gleichnamige Reglement vom 24. Januar 1930[^4].
+
+[^1]: [BS 6 5. AS 1969 291 Art. 35 Bst. C]. Heute: nach den Bestimmungen des BG vom 6. Okt. 1989 über den eidgenössischen Finanzhaushalt (SR 611.0).
+[^2]: Fassung gemäss Ziff. I 24 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^3]: [BS 4 21; AS 1960 987. AS 1964 237 Art. 13 Abs. 1]. Heute: im BG vom 21. März 2014 über die Vermittlung schweizerischer Bildung im Ausland (SR 418.0).
+[^4]: In der AS nicht veröffentlicht.
