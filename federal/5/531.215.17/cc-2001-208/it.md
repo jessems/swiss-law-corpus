@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Ordinanza del 25 aprile 2001 concernente la costituzione di scorte obbligatorie di cereali, cereali speciali e alimenti ricchi di energia e di proteine per l'alimentazione di animali (Ordinanza concernente la costituzione di scorte obbligatorie di cereali)"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20040701-it-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20041001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la costituzione di scorte
 obbligatorie di cereali, cereali speciali e alimenti ricchi
 di energia e di proteine per l’alimentazione di animali
 (Ordinanza concernente la costituzione di scorte obbligatorie di cereali)
-del 25 aprile 2001 (Stato 3 febbraio 2004)
+del 25 aprile 2001 (Stato 24 agosto 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 52, 53, 55 e 57 della legge dell’8 ottobre 19821
@@ -300,9 +300,8 @@ Voce di tariffa13 Designazione della merce
 0508. 0091
 0511.
 
-9110
-
 9
+
 10
 11
 12
@@ -315,11 +314,10 @@ Prodotti di origine animale, non nominati né compresi altrove; animali morti de
 capitoli 1 o 3, non atti all’alimentazione umana:
 – prodotti di pesci o di crostacei, molluschi o di altri invertebrati acquatici;
 animali morti del capitolo 3:
-– – pesciolini (esclusi i pesci freschi, salati o congelati), crostacei e molluschi,
-anche macinati, per l’alimentazione di animali
 
-Aggiornato giusta il n. 4 dell’all. all’O del 3 lug. 2001 (RU 2001 2091) e giusta il n. I
-dell’O del DFE del 21 gen. 2004, in vigore dal 1° lug. 2004 (RU 2004 639).
+Aggiornato giusta il n. 4 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), i n. I dell’O del
+DFE del 21 gen. 2004 (RU 2004 639) e del 5 lug. 2004, in vigore dal 1° ott. 2004
+(RU 2004 3865).
 RS 632.10 Allegato
 N. cont. 26 Contingente per frumento (grano) duro max. 110 000 t/anno
 N. cont. 27 Contingente per frumento (grano) tenero max. 70 000 t/anno
@@ -331,6 +329,7 @@ RS 632.10 Allegato
 
 Voce di tariffa
 
+9110
 9911
 9919
 0708. 9010
@@ -365,8 +364,6 @@ Voce di tariffa
 2120
 2210
 2220
-3110
-3120
 
 6
 
@@ -374,6 +371,8 @@ Difesa economica
 
 Designazione della merce
 
+– – pesciolini (esclusi i pesci freschi, salati o congelati), crostacei e molluschi,
+anche macinati, per l’alimentazione di animali
 – altri, per l’alimentazione di animali:
 – – sangue di animali
 – – altri
@@ -425,115 +424,97 @@ Altre frutta a guscio, fresche o secche, anche sgusciate o decorticate:
 – – sgusciate:
 – – – per l’alimentazione di animali
 – – – per la fabbricazione di oli
-– noci comuni:
-– – con guscio:
-– – – per l’alimentazione di animali
-– – – per la fabbricazione di oli
 
 Scorte obbligatorie di cereali
 
 Voce di tariffa
 
-3210
-3220
-0813.
-4081
-4092
-
-5012
-5021
-5081
-
-5092
-0901. 9011
-1001.
-1040
-9040
-1002. 0040
-1003.
-0030
-0070
-1004. 0040
-1005. 9030
-1006.
-1020
-2020
-3020
-4020
-1007. 0030
-1008.
-1030
-2030
-3030
-9031
-9061
-1101.
-
-0012
-0031
-
-1102.
-1011
-1031
-2012
-
 531.215.17
 
 Designazione della merce
 
-– – sgusciate:
+– noci comuni:
+– – con guscio:
+3110
 – – – per l’alimentazione di animali
+3120
 – – – per la fabbricazione di oli
+– – sgusciate:
+3210
+– – – per l’alimentazione di animali
+3220
+– – – per la fabbricazione di oli
+0813.
 Frutta secche, diverse da quelle delle voci da 0801 a 0806; miscugli di frutta
 secche o di frutta a guscio di questo capitolo:
+4081
 – frutta a nocciolo, altre, intiere, per l’alimentazione di animali
+4092
 – altre, per l’alimentazione di animali
 – miscugli di frutta secche o di frutta a guscio di questo capitolo:
 – – di frutta a guscio delle voci 0801 o 0802:
 – – – aventi tenore, in peso, di mandorle e/o noci comuni eccedente 50 %:
+5012
 – – – – contenenti nocciole e/o noci comuni, per l’alimentazione di animali
 – – – altri:
+5021
 – – – – contenenti nocciole e/o noci comuni, per l’alimentazione di animali
 – – altri:
+5081
 – – – aventi tenore, in peso, di prugne intiere eccedente 40 % e, in totale,
 di albicocche e/o frutta a granella non eccedente 20 %,
 per l’alimentazione di animali:
 – – – altri:
+5092
 – – – – contenenti frutta delle voci 0813.4081 a 0813.4099,
 per l’alimentazione di animali
+0901. 9011
 Bucce e pellicole di caffè, per l’alimentazione di animali
+1001.
 Frumento (grano) e frumento segalato:
+ex 1039 – frumento (grano) duro, non denaturato, per l’alimentazione di animali
+nelle aziende biologiche
+1040
 – frumento (grano) duro, denaturato, per l’alimentazione di animali
+ex 9039 – frumento (grano) tenero e frumento segalato, non denaturati, per
+l’alimentazione di animali nelle aziende biologiche
+9040
 – altri, denaturati, per l’alimentazione di animali
+1002. ex 0039 Segala, non denaturata, per l’alimentazione di animali nelle aziende
+biologiche
+0040
 Segala, denaturata, per l’alimentazione di animali
+1003.
 Orzo:
+0030
 – malto poco germogliato o per la fabbricazione di malto poco germogliato
+0070
 – altri, per l’alimentazione di animali
+1004. 0040
 Avena, per l’alimentazione di animali
+1005. 9030
 Mais, per l’alimentazione di animali
+1006.
 Riso:
+1020
 – riso greggio (riso «paddy» o risone), per l’alimentazione di animali
+2020
 – riso decorticato (riso cargo o riso bruno), per l’alimentazione di animali
+3020
 – riso semi-imbianchito o imbianchito, anche lucidato o brillato,
 per l’alimentazione di animali
+4020
 – rotture di riso, per l’alimentazione di animali
+1007. 0030
 Sorgo a grani, per l’alimentazione di animali
+1008.
 Grano saraceno, miglio e scagliola; altri cereali:
+1030
 – grano saraceno, per l’alimentazione di animali
+2030
 – miglio, per l’alimentazione di animali
+3030
 – scagliola, per l’alimentazione di animali
-– altri cereali:
-– – triticale, denaturato, per l’alimentazione di animali
-– – altri, per l’alimentazione di animali
-Farine di frumento (grano) o di frumento segalato:
-– non denaturate, farine gonfianti, per l’alimentazione di animali
-– denaturate, per l’alimentazione di animali
-Farine di cereali diversi dal frumento (grano) o dal frumento segalato:
-– farina di segala:
-– – non denaturata, farine gonfianti, per l’alimentazione di animali
-– – denaturata, per l’alimentazione di animali
-– farina di granturco:
-– – non denaturata, per l’alimentazione di animali
 
 7
 
@@ -541,29 +522,103 @@ Farine di cereali diversi dal frumento (grano) o dal frumento segalato:
 
 Voce di tariffa
 
-2021
-3012
-3021
-9012
-9021
-9031
-1103.
-1112
-1192
-1320
-1912
-1922
-1932
-1993
-2012
-2022
-2992
-1104.
+Difesa economica
 
-1220
+Designazione della merce
+
+– altri cereali:
+ex 9029 – – triticale, non denaturato, per l’alimentazione di animali nelle aziende
+biologiche
+9031
+– – triticale, denaturato, per l’alimentazione di animali
+9061
+– – altri, per l’alimentazione di animali
+1101.
+Farine di frumento (grano) o di frumento segalato:
+0012
+– non denaturate, farine gonfianti, per l’alimentazione di animali
+ex 0029 – non denaturate, per l’alimentazione di animali nelle aziende biologiche
+0031
+– denaturate, per l’alimentazione di animali
+1102.
+Farine di cereali diversi dal frumento (grano) o dal frumento segalato:
+– farina di segala:
+1011
+– – non denaturata, farine gonfianti, per l’alimentazione di animali
+ex 1029 – – non denaturata, per l’alimentazione di animali nelle aziende biologiche
+1031
+– – denaturata, per l’alimentazione di animali
+– farina di granturco:
+2012
+– – non denaturata, per l’alimentazione di animali
+2021
+– – denaturata, per l’alimentazione di animali
+farina di riso:
+3012
+– – non denaturata, per l’alimentazione di animali
+3021
+– – denaturata, per l’alimentazione di animali
+– altre:
+ex 9010 – – di triticale, non denaturate, per l’alimentazione di animali nelle
+aziende biologiche
+9012
+– – di triticale, denaturate, per l’alimentazione di animali
+– – altre:
+9021
+– – – non denaturate, per l’alimentazione di animali
+9031
+– – – denaturate, per l’alimentazione di animali
+1103.
+Semole, semolini e agglomerati in forma di pellets, di cereali:
+– semole e semolini:
+– – di frumento (grano):
+1112
+– – – semolino di grano duro, in recipienti eccedenti 5 kg, per l’alimentazione
+di animali
+1192
+– – – altri, per l’alimentazione di animali
+1320
+– – di granoturco, per l’alimentazione di animali
+– – di altri cereali:
 1912
+– – – di segala, di frumento segalato o di triticale, per l’alimentazione
+di animali
 1922
+– – – di avena, per l’alimentazione di animali
+1932
+– – – di riso, per l’alimentazione di animali
 1993
+– – – di altri cereali, per l’alimentazione di animali
+– agglomerati in forma di pellets:
+2012
+– – di frumento, per l’alimentazione di animali
+2022
+– – di segala, di frumento segalato o di triticale, per l’alimentazione
+di animali
+2992
+– – di altri cereali, per l’alimentazione di animali
+1104.
+Cereali altrimenti lavorati (p. es., mondati, schiacciati, in fiocchi, perlati,
+tagliati o spezzati), escluso il riso della voce 1006; germi di cereali, interi,
+schiacciati, in fiocchi o macinati:
+– cereali schiacciati o in fiocchi:
+1220
+– – di avena, per l’alimentazione di animali
+– – di altri cereali:
+1912
+– – – di frumento (grano), di segala, di frumento segalato o di triticale,
+per l’alimentazione di animali
+1922
+– – – di orzo, per l’alimentazione di animali
+1993
+– – – di altri cereali, per l’alimentazione di animali
+
+8
+
+Scorte obbligatorie di cereali
+
+Voce di tariffa
+
 2230
 2320
 2912
@@ -576,73 +631,6 @@ Voce di tariffa
 3021
 3039
 3070
-
-8
-
-Difesa economica
-
-Designazione della merce
-
-– – denaturata, per l’alimentazione di animali
-– farina di riso:
-– – non denaturata, per l’alimentazione di animali
-– – denaturata , per l’alimentazione di animali
-– altre:
-– – di triticale, denaturate, per l’alimentazione di animali
-– – altre:
-– – – non denaturate, per l’alimentazione di animali
-– – – denaturate, per l’alimentazione di animali
-Semole, semolini e agglomerati in forma di pellets, di cereali:
-– semole e semolini:
-– – di frumento (grano):
-– – – semolino di grano duro, in recipienti eccedenti 5 kg, per l’alimentazione
-di animali
-– – – altri, per l’alimentazione di animali
-– – di granoturco, per l’alimentazione di animali
-– – di altri cereali:
-– – – di segala, di frumento segalato o di triticale, per l’alimentazione
-di animali
-– – – di avena, per l’alimentazione di animali
-– – – di riso, per l’alimentazione di animali
-– – – di altri cereali, per l’alimentazione di animali
-– agglomerati in forma di pellets:
-– – di frumento, per l’alimentazione di animali
-– – di segala, di frumento segalato o di triticale, per l’alimentazione
-di animali
-– – di altri cereali, per l’alimentazione di animali
-Cereali altrimenti lavorati (p. es., mondati, schiacciati, in fiocchi, perlati,
-tagliati o spezzati), escluso il riso della voce 1006; germi di cereali, interi,
-schiacciati, in fiocchi o macinati:
-– cereali schiacciati o in fiocchi:
-– – di avena, per l’alimentazione di animali
-– – di altri cereali:
-– – – di frumento (grano), di segala, di frumento segalato o di triticale,
-per l’alimentazione di animali
-– – – di orzo, per l’alimentazione di animali
-– – – di altri cereali, per l’alimentazione di animali
-– altri cereali lavorati (p. es., mondati, perlati, tagliati o spezzati):
-– – di avena, per l’alimentazione di animali
-– – di granoturco, per l’alimentazione di animali
-– – di altri cereali:
-– – – di frumento( grano), di segala, di frumento segalato o di triticale,
-per l’alimentazione di animali
-– – – di miglio, per l’alimentazione di animali
-– – – di orzo, per l’alimentazione di animali
-– – – di altri cereali, per l’alimentazione di animali
-– germi di cerali, interi, schiacciati, in fiocchi o macinati:
-– – per la fabbricazione di oli o di grassi, per l’alimentazione umana o
-per usi tecnici:
-– – – germi di granoturco:
-– – – – per imprese di estrazione
-– – – – per imprese di pressatura
-– – – germi di frumento
-– – – altri
-– – per la fabbricazione di oli o di grassi, per l’alimentazione di animali
-
-Scorte obbligatorie di cereali
-
-Voce di tariffa
-
 3081
 3093
 1105.
@@ -670,23 +658,29 @@ Voce di tariffa
 1201.
 
 0010
-0021
-0023
-0024
-0026
-0027
-
-1202.
-1010
-1021
-1023
-1024
-1026
 
 531.215.17
 
 Designazione della merce
 
+– altri cereali lavorati (p. es., mondati, perlati, tagliati o spezzati):
+– – di avena, per l’alimentazione di animali
+– – di granoturco, per l’alimentazione di animali
+– – di altri cereali:
+– – – di frumento( grano), di segala, di frumento segalato o di triticale,
+per l’alimentazione di animali
+– – – di miglio, per l’alimentazione di animali
+– – – di orzo, per l’alimentazione di animali
+– – – di altri cereali, per l’alimentazione di animali
+– germi di cerali, interi, schiacciati, in fiocchi o macinati:
+– – per la fabbricazione di oli o di grassi, per l’alimentazione umana o
+per usi tecnici:
+– – – germi di granoturco:
+– – – – per imprese di estrazione
+– – – – per imprese di pressatura
+– – – germi di frumento
+– – – altri
+– – per la fabbricazione di oli o di grassi, per l’alimentazione di animali
 – – – altri
 – – di cereali panificabili, per l’alimentazione di animali
 – – altri, per l’alimentazione di animali
@@ -723,25 +717,6 @@ Amidi e fecole; inulina:
 – inulina, per l’alimentazione di animali
 Fave di soia, anche frantumate:
 – per l’alimentazione di animali, escluse quelle per la fabbricazione dell’olio
-– per la fabbricazione dell’olio:
-– – per l’alimentazione di animali
-– – per la fabbricazione di oli commestibili:
-– – – tramite estrazione
-– – – tramite pressatura
-– – altre:
-– – – tramite estrazione
-– – – tramite pressatura
-Arachidi, non tostate né altrimenti cotte, anche sgusciate o frantumate:
-– con guscio:
-– – per l’alimentazione di animali, escluse quelle per la fabbricazione
-dell’olio
-– – per la fabbricazione dell’olio:
-– – – per l’alimentazione di animali
-– – – per la fabbricazione di oli commestibili:
-– – – – tramite estrazione
-– – – – tramite pressatura
-– – – altre:
-– – – – tramite estrazione
 
 9
 
@@ -749,6 +724,17 @@ dell’olio
 
 Voce di tariffa
 
+0021
+0023
+0024
+0026
+0027
+1202.
+1010
+1021
+1023
+1024
+1026
 1027
 2010
 2021
@@ -777,15 +763,6 @@ Voce di tariffa
 1205.
 1010
 1021
-1023
-1024
-1026
-1027
-1040
-1051
-1053
-1054
-1056
 
 10
 
@@ -793,10 +770,27 @@ Difesa economica
 
 Designazione della merce
 
+– per la fabbricazione dell’olio:
+– – per l’alimentazione di animali
+– – per la fabbricazione di oli commestibili:
+– – – tramite estrazione
+– – – tramite pressatura
+– – altre:
+– – – tramite estrazione
+– – – tramite pressatura
+Arachidi, non tostate né altrimenti cotte, anche sgusciate o frantumate:
+– con guscio:
+– – per l’alimentazione di animali, escluse quelle per la fabbricazione dell’olio
+– – per la fabbricazione dell’olio:
+– – – per l’alimentazione di animali
+– – – per la fabbricazione di oli commestibili:
+– – – – tramite estrazione
+– – – – tramite pressatura
+– – – altre:
+– – – – tramite estrazione
 – – – – tramite pressatura
 – sgusciate, anche frantumate:
-– – per l’alimentazione di animali, escluse quelle per la fabbricazione
-dell’olio
+– – per l’alimentazione di animali, escluse quelle per la fabbricazione dell’olio
 – – per la fabbricazione dell’olio:
 – – – per l’alimentazione di animali
 – – – per la fabbricazione di oli commestibili:
@@ -806,8 +800,7 @@ dell’olio
 – – – – tramite estrazione
 – – – – tramite pressatura
 Copra:
-– per l’alimentazione di animali, escluso quello per la fabbricazione
-dell’olio
+– per l’alimentazione di animali, escluso quello per la fabbricazione dell’olio
 – per la fabbricazione dell’olio:
 – – per l’alimentazione di animali
 – – per la fabbricazione di oli commestibili:
@@ -833,27 +826,20 @@ Semi di ravizzone o di colza, anche frantumati:
 dell’olio
 – – – per la fabbricazione dell’olio:
 – – – – per l’alimentazione di animali
-– – – – per la fabbricazione di oli commestibili:
-– – – – – tramite estrazione
-– – – – – tramite pressatura
-– – – – – altri:
-– – – – – – tramite estrazione
-– – – – – – tramite pressatura
-– – semi di colza:
-– – – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
-– – – per la fabbricazione dell’olio:
-– – – – per l’alimentazione di animali
-– – – – per la fabbricazione di oli commestibili:
-– – – – – tramite estrazione
-– – – – – tramite pressatura
-– – – – altri:
-– – – – – tramite estrazione
 
 Scorte obbligatorie di cereali
 
 Voce di tariffa
 
+1023
+1024
+1026
+1027
+1040
+1051
+1053
+1054
+1056
 1057
 9010
 9021
@@ -877,19 +863,27 @@ Voce di tariffa
 0040
 0041
 0053
-0054
-0056
-0057
-1207.
-1010
-1021
-1023
-1024
 
 531.215.17
 
 Designazione della merce
 
+– – – – per la fabbricazione di oli commestibili:
+– – – – – tramite estrazione
+– – – – – tramite pressatura
+– – – – – altri:
+– – – – – – tramite estrazione
+– – – – – – tramite pressatura
+– – semi di colza:
+– – – per l’alimentazione di animali, esclusi quelli per la fabbricazione
+dell’olio
+– – – per la fabbricazione dell’olio:
+– – – – per l’alimentazione di animali
+– – – – per la fabbricazione di oli commestibili:
+– – – – – tramite estrazione
+– – – – – tramite pressatura
+– – – – altri:
+– – – – – tramite estrazione
 – – – – – tramite pressatura
 – altri:
 – – semi di ravizzone:
@@ -916,8 +910,7 @@ dell’olio
 – – – – – tramite pressatura
 Semi di girasole, anche frantumati:
 – non sgusciati:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione dell’olio
 – – per la fabbricazione dell’olio:
 – – – per l’alimentazione di animali
 – – – per la fabbricazione di oli commestibili:
@@ -927,25 +920,11 @@ dell’olio
 – – – – tramite estrazione
 – – – – tramite pressatura
 – sgusciati:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione dell’olio
 – – per la fabbricazione dell’olio:
 – – – per l’alimentazione di animali
 – – – per la fabbricazione di oli commestibili:
 – – – – tramite estrazione
-– – – – tramite pressatura
-– – – altri:
-– – – – tramite estrazione
-– – – – tramite pressatura
-Altri semi e frutti oleosi, anche frantumati:
-– noci e mandorle di palmisti:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
-– – per la fabbricazione dell’olio:
-– – – per l’alimentazione di animali
-– – – per la fabbricazione di oli commestibili:
-– – – – tramite estrazione
-– – – – tramite pressatura
 
 11
 
@@ -953,6 +932,14 @@ dell’olio
 
 Voce di tariffa
 
+0054
+0056
+0057
+1207.
+1010
+1021
+1023
+1024
 1026
 1027
 2010
@@ -980,10 +967,6 @@ Voce di tariffa
 5026
 5027
 6010
-6021
-6023
-6024
-6026
 
 12
 
@@ -991,12 +974,23 @@ Difesa economica
 
 Designazione della merce
 
+– – – – tramite pressatura
+– – – altri:
+– – – – tramite estrazione
+– – – – tramite pressatura
+Altri semi e frutti oleosi, anche frantumati:
+– noci e mandorle di palmisti:
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione dell’olio
+– – per la fabbricazione dell’olio:
+– – – per l’alimentazione di animali
+– – – per la fabbricazione di oli commestibili:
+– – – – tramite estrazione
+– – – – tramite pressatura
 – – – altri:
 – – – – tramite estrazione
 – – – – tramite pressatura
 – semi di cotone:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione dell’olio
 – – per la fabbricazione dell’olio:
 – – – per l’alimentazione di animali
 – – – per la fabbricazione di oli commestibili:
@@ -1006,8 +1000,7 @@ dell’olio
 – – – – tramite estrazione
 – – – – tramite pressatura
 – semi di ricino:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione dell’olio
 – – per la fabbricazione dell’olio:
 – – – per l’alimentazione di animali
 – – – per la fabbricazione di oli commestibili:
@@ -1017,8 +1010,7 @@ dell’olio
 – – – – tramite estrazione
 – – – – tramite pressatura
 – semi di sesamo:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione dell’olio
 – – per la fabbricazione dell’olio:
 – – – per l’alimentazione di animali
 – – – per la fabbricazione di oli commestibili:
@@ -1028,8 +1020,7 @@ dell’olio
 – – – – tramite estrazione
 – – – – tramite pressatura
 – semi di senape:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione dell’olio
 – – per la fabbricazione dell’olio:
 – – – per l’alimentazione di animali
 – – – per la fabbricazione di oli commestibili:
@@ -1039,20 +1030,16 @@ dell’olio
 – – – – tramite estrazione
 – – – – tramite pressatura
 – semi di cartamo:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
-– – per la fabbricazione dell’olio:
-– – – per l’alimentazione di animali
-– – – per la fabbricazione di oli commestibili:
-– – – – tramite estrazione
-– – – – tramite pressatura
-– – – altri:
-– – – – tramite estrazione
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione dell’olio
 
 Scorte obbligatorie di cereali
 
 Voce di tariffa
 
+6021
+6023
+6024
+6026
 6027
 9111
 9113
@@ -1082,16 +1069,17 @@ Voce di tariffa
 9911
 9991
 
-1212.
-
-1091
-2010
-9110
-
 531.215.17
 
 Designazione della merce
 
+– – per la fabbricazione dell’olio:
+– – – per l’alimentazione di animali
+– – – per la fabbricazione di oli commestibili:
+– – – – tramite estrazione
+– – – – tramite pressatura
+– – – altri:
+– – – – tramite estrazione
 – – – – tramite pressatura
 – altri:
 – – semi di papavero, nero o bianco:
@@ -1138,16 +1126,6 @@ Semi, frutti e spore da sementa:
 – altre:
 – – semi di tamarindo, per l’alimentazione di animali
 – – altri , per l’alimentazione di animali
-Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche,
-refrigerate, congelate o essiccate, anche polverizzate; noccioli e mandorle
-di frutti e altri prodotti vegetali (comprese le radici di cicoria non torrefatte della
-varietà Cichorium intybus sativum) impiegati principalmente
-nell’alimentazione umana, non nominati né compresi altrove:
-– carrube (eccetto noccioli interi), anche polverizzate (compresa la farina
-di noccioli), per l’alimentazione di animali
-– alghe, farina, per l’alimentazione di animali
-– altri:
-– – barbabietole da zucchero per l’alimentazione di animali:
 
 13
 
@@ -1159,10 +1137,18 @@ Voce di tariffa
 
 Designazione della merce
 
-9911
-9991
-1213. 0099
+1212.
 
+Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche,
+refrigerate, congelate o essiccate, anche polverizzate; noccioli e mandorle
+di frutti e altri prodotti vegetali (comprese le radici di cicoria non torrefatte della
+varietà Cichorium intybus sativum) impiegati principalmente
+nell’alimentazione umana, non nominati né compresi altrove:
+– carrube (eccetto noccioli interi), anche polverizzate (compresa la farina
+di noccioli), per l’alimentazione di animali
+– alghe, farina, per l’alimentazione di animali
+– altri:
+– – barbabietole da zucchero per l’alimentazione di animali:
 – – radici di cicoria, essiccate per l’alimentazione di animali:
 – – altri
 Paglia e lolla di cereali, gregge, anche trinciate, macinate, pressate
@@ -1189,8 +1175,8 @@ voce 1503, per l’alimentazione di animali
 – altri:
 – – greggi
 – – altri
-Stearina solare, olio di strutto, oleostearina, oleomargarina e olio di sevo, non
-emulsionati, non mescolati né altrimenti preparati, per l’alimentazione di
+Stearina solare, olio di strutto, oleostearina, oleomargarina e olio di sevo,
+non emulsionati, non mescolati né altrimenti preparati, per l’alimentazione di
 animali
 Grassi e oli e loro frazioni, di pesci o di mammiferi marini, anche raffinati, ma
 non modificati chimicamente:
@@ -1206,17 +1192,13 @@ Grasso di lana e sostanze grasse derivate, compresa la lanolina:
 Altri grassi e oli animali e loro frazioni, anche raffinati, ma non modificati
 chimicamente, per l’alimentazione di animali:
 – non fusi né altrimenti estratti
-– altri:
-– – greggi
-– – altri
-Olio di soia e sue frazioni, anche raffinati, ma non modificati chimicamente:
-– olio greggio, anche depurato delle mucillagini, per l’alimentazione
-di animali
-– altri:
-– – frazioni aventi un punto di fusione più elevato di quello dell’olio di soia,
-per l’alimentazione di animali
-– – altri, per l’alimentazione di animali
 
+1091
+2010
+9110
+9911
+9991
+1213. 0099
 1214.
 1010
 9019
@@ -1242,6 +1224,13 @@ per l’alimentazione di animali
 
 1506.
 0011
+
+14
+
+Scorte obbligatorie di cereali
+
+Voce di tariffa
+
 0012
 0019
 1507.
@@ -1250,18 +1239,49 @@ per l’alimentazione di animali
 9011
 9091
 
-14
+1508.
+1010
+9011
+9091
+1509.
 
-Scorte obbligatorie di cereali
+1010
+9010
+1510. 0010
+1511.
+
+1010
+9011
+9091
+
+1512.
+1110
+1911
+1991
+2110
+2910
+1513.
+1110
+1911
+1991
+2110
+2911
+2991
 
 531.215.17
 
-Voce di tariffa
-
 Designazione della merce
 
-1508.
-
+– altri:
+– – greggi
+– – altri
+Olio di soia e sue frazioni, anche raffinati, ma non modificati chimicamente:
+– olio greggio, anche depurato delle mucillagini, per l’alimentazione
+di animali
+– altri:
+– – frazioni aventi un punto di fusione più elevato di quello dell’olio di soia,
+per l’alimentazione di animali
+– – altri, per l’alimentazione di animali
 Olio di arachide e sue frazioni, anche raffinati, ma non modificati
 chimicamente:
 – olio greggio, per l’alimentazione di animali
@@ -1269,15 +1289,13 @@ chimicamente:
 – – frazioni aventi un punto di fusione più elevato di quello dell’olio
 di arachide, per l’alimentazione di animali
 – – altri, per l’alimentazione di animali
-Olio di oliva e sue frazioni, anche raffinati, ma non modificati
-chimicamente:
+Olio di oliva e sue frazioni, anche raffinati, ma non modificati chimicamente:
 – vergini, per l’alimentazione di animali
 – altri, per l’alimentazione di animali
 Altri oli e loro frazioni, ottenuti esclusivamente dalle olive, anche raffinati,
 ma non modificati chimicamente e miscele di tali oli o frazioni con gli oli
 o le frazioni della voce 1509, per l’alimentazione di animali
-Olio di palma e sue frazioni, anche raffinati, ma non modificati
-chimicamente:
+Olio di palma e sue frazioni, anche raffinati, ma non modificati chimicamente:
 – olio greggio, per l’alimentazione di animali
 – altri:
 – – frazioni aventi un punto di fusione più elevato di quello dell’olio
@@ -1309,44 +1327,6 @@ di cocco (olio di copra), per l’alimentazione di animali
 – – – frazioni aventi un punto di fusione più elevato di quello degli oli
 di palmisti o di babassù, per l’alimentazione di animali
 – – – altri, per l’alimentazione di animali
-Oli di ravizzone, di colza o di senape, e loro frazioni, anche raffinati, ma non
-modificati chimicamente:
-– oli di ravizzone o di colza a basso tenore di acido erucico e loro frazioni:
-– – oli greggi, per l’alimentazione di animali
-– – altri, per l’alimentazione di animali
-– altri oli di ravizzone, di colza o di senape e loro frazioni:
-– – oli greggi, per l’alimentazione di animali
-– – altri, per l’alimentazione di animali
-
-1010
-9011
-9091
-1509.
-1010
-9010
-1510. 0010
-1511.
-1010
-9011
-9091
-1512.
-1110
-1911
-1991
-2110
-2910
-1513.
-1110
-1911
-1991
-2110
-2911
-2991
-1514.
-1110
-1910
-9110
-9910
 
 15
 
@@ -1358,8 +1338,16 @@ Voce di tariffa
 
 Designazione della merce
 
-1515.
+1514.
 
+Oli di ravizzone, di colza o di senape, e loro frazioni, anche raffinati, ma non
+modificati chimicamente:
+– oli di ravizzone o di colza a basso tenore di acido erucico e loro frazioni:
+– – oli greggi, per l’alimentazione di animali
+– – altri, per l’alimentazione di animali
+– altri oli di ravizzone, di colza o di senape e loro frazioni:
+– – oli greggi, per l’alimentazione di animali
+– – altri, per l’alimentazione di animali
 Altri grassi e oli vegetali (compreso l’olio di ioioba) e loro frazioni, anche
 raffinati, ma non modificati chimicamente:
 – olio di lino e sue frazioni:
@@ -1406,14 +1394,12 @@ in peso, allo stato secco, meno di 20% di fruttosio:
 – glucosio e sciroppo di glucosio, contenenti, in peso, allo stato secco,
 da 20% incluso a 50% escluso di fruttosio, escluso lo zucchero invertito:
 – – allo stato solido, per l’alimentazione di animali
-– altro fruttosio e sciroppo di fruttosio, contenenti, in peso, allo stato
-secco più di 50% di fruttosio, escluso lo zucchero invertito:
-– – sciroppo di fruttosio, per l’alimentazione di animali
-– altri, allo stato, zucchero invertito, per l’alimentazione di animali
-Melassi per l’alimentazione di animali:
-Gusci, pellicole (bucce) e altri residui di cacao, per l’alimentazione
-di animali
 
+1110
+1910
+9110
+9910
+1515.
 1110
 1910
 2110
@@ -1441,30 +1427,60 @@ di animali
 3021
 3033
 4011
-6022
-9011
-1703. 9091
-1802. 0010
 
 16
 
 Scorte obbligatorie di cereali
 
-531.215.17
-
 Voce di tariffa
+
+6022
+9011
+1703. 9091
+1802. 0010
+1905. 9021
+
+2102.
+1091
+2011
+2021
+2103. 3011
+2301.
+
+1011
+1019
+2010
+2302.
+1010
+2011
+2019
+3021
+3022
+4021
+4022
+5010
+2303.
+
+1011
+
+531.215.17
 
 Designazione della merce
 
-1905. 9021
-
+– altro fruttosio e sciroppo di fruttosio, contenenti, in peso, allo stato
+secco più di 50% di fruttosio, escluso lo zucchero invertito:
+– – sciroppo di fruttosio, per l’alimentazione di animali
+– altri, allo stato, zucchero invertito, per l’alimentazione di animali
+Melassi per l’alimentazione di animali:
+Gusci, pellicole (bucce) e altri residui di cacao, per l’alimentazione
+di animali
 Prodotti della panetteria, della pasticceria o della biscotteria, anche con
 aggiunta di cacao; ostie, capsule vuote dei tipi adoperati per medicamenti, ostie
 per sigilli, paste in sfoglie essiccate di farina, di amido o di fecola e prodotti
 simili: pane e altri prodotti della panetteria comune, senza aggiunta di zuccheri
-o di altri dolcificanti, di miele, di uova, di materie grasse,
-di formaggio o di frutta: non condizionati per la vendita al minuto:
-grattatura di pane, per l’alimentazione di animali
+o di altri dolcificanti, di miele, di uova, di materie grasse, di formaggio o di
+frutta: non condizionati per la vendita al minuto: grattatura di pane, per
+l’alimentazione di animali
 Lieviti (vivi o morti); altri microrganismi monocellulari morti (esclusi i vaccini
 della voce 3002):
 – lieviti vivi, diversi dal lievito pressato (lievito da panetteria),
@@ -1472,8 +1488,9 @@ per l’alimentazione di animali
 – altri microrganismi monocellulari morti:
 – – lieviti morti, per l’alimentazione di animali
 – – altri microrganismi monocellulari morti, per l’alimentazione di animali
-Preparazioni per salse e salse preparate: condimenti composti; farina di senape e
-senape preparata; farine di senape e senape preparata, per l’alimentazione di animali
+Preparazioni per salse e salse preparate: condimenti composti; farina di senape
+e senape preparata; farine di senape e senape preparata, per l’alimentazione di
+animali
 Farine, polveri e agglomerati in forma di pellets, di carni, di frattaglie,
 di pesci o di crostacei, di molluschi o di altri invertebrati acquatici, non atti
 all’alimentazione umana; ciccioli:
@@ -1502,6 +1519,54 @@ alcoli, anche agglomerati in forma di pellets:
 – residui della fabbricazione degli amidi e altri residui simili,
 per l’alimentazione di animali
 – – proteine di patate
+
+17
+
+531.215.17
+
+Voce di tariffa
+
+1012
+1018
+2010
+3010
+2304. 0010
+2305. 0010
+2306.
+1010
+2010
+3010
+4110
+4910
+5010
+6010
+7010
+9010
+2308.
+
+0020
+0030
+0040
+0050
+0060
+2309.
+9011
+9041
+
+9081
+9082
+9089
+3505.
+1010
+2010
+3506. 9910
+
+18
+
+Difesa economica
+
+Designazione della merce
+
 – altri:
 – – con tenore di proteine commisurato al tenore di sostanza secca non
 eccedente 30 % del peso
@@ -1510,46 +1575,6 @@ eccedente 30 % del peso
 della fabbricazione dello zucchero, per l’alimentazione di animali
 – avanzi della fabbricazione della birra o della distillazione degli alcoli,
 per l’alimentazione di animali
-
-2102.
-1091
-2011
-2021
-2103. 3011
-2301.
-
-1011
-1019
-2010
-2302.
-1010
-2011
-2019
-3021
-3022
-4021
-4022
-5010
-2303.
-
-1011
-1012
-1018
-2010
-3010
-
-17
-
-531.215.17
-
-Difesa economica
-
-Voce di tariffa
-
-Designazione della merce
-
-2304. 0010
-
 Panelli e altri residui solidi, anche macinati o agglomerati in forma di pellets,
 dell’estrazione dell’olio di soia, per l’alimentazione di animali
 Panelli e altri residui solidi, anche macinati o agglomerati in forma di pellets,
@@ -1595,6 +1620,17 @@ modificati:
 – colle, per l’alimentazione di animali
 Colle e altri adesivi preparati, non nominati né compresi altrove; in recipienti
 eccedenti 1 kg, per l’alimentazione di animali
+
+Scorte obbligatorie di cereali
+
+531.215.17
+
+Voce di tariffa
+
+Designazione della merce
+
+3809. 1010
+
 Agenti di apprettatura o di finitura e altri prodotti e preparazioni
 (p. es., bozzime preparate e preparazioni per la mordenzatura), dei tipi
 utilizzati nelle industrie tessili, della carta, del cuoio o in industrie simili,
@@ -1604,59 +1640,6 @@ Acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
 – acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
 – – acido stearico, per l’alimentazione di animali
 – – acido oleico, per l’alimentazione di animali
-
-2305. 0010
-2306.
-1010
-2010
-3010
-4110
-4910
-5010
-6010
-7010
-9010
-2308.
-
-0020
-0030
-0040
-0050
-0060
-2309.
-9011
-9041
-
-9081
-9082
-9089
-3505.
-1010
-2010
-3506. 9910
-3809. 1010
-
-3823.
-1110
-1210
-
-18
-
-Scorte obbligatorie di cereali
-
-Voce di tariffa
-
-1910
-3824.
-1010
-9091
-3825
-9010
-
-531.215.17
-
-Designazione della merce
-
 – – altri (esclusi gli acidi grassi del tallolio), per l’alimentazione di animali
 Leganti preparati per forme o per anime da fonderia; prodotti chimici e preparazioni delle industrie chimiche o delle industrie connesse (comprese quelle
 costituite da miscele di prodotti naturali), non nominati né compresi altrove:
@@ -1667,6 +1650,16 @@ Prodotti residuali delle industrie chimiche o delle industrie connesse, non
 nominati né compresi altrove; rifiuti urbani; fanghi di depurazione; altri rifiuti
 menzionati alla nota 6 del presente capitolo:
 – altri, per l’alimentazione di animali
+
+3823.
+1110
+1210
+1910
+3824.
+1010
+9091
+3825
+9010
 
 19
 
