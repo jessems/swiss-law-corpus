@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20000801-de-pdf-a.pdf"
+version: "2000-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20001101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Durchführung von statistischen Erhebungen
 des Bundes
-vom 30. Juni 1993 (Stand am 11. Juli 2000)
+vom 30. Juni 1993 (Stand am 14. November 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1 und 6 Absatz 1 des Bundesstatistikgesetzes
@@ -422,8 +422,8 @@ Bereinigt gemäss Ziff. I der V vom 29. Juni 1994 (AS 1994 1580), 27. Juni 1995
 1529), II 23 der V vom 1. Dez. 1997 (AS 1997 2779), I der V vom 8. Juni 1998
 (AS 1998 1750), Ziff. II 12 der V vom 25. Nov. 1998 (AS 1999 704), Ziff. I der V vom
 7. Juni 1999 (AS 1999 2117), Anhang Ziff. II 9 der Bundesinformatikverordnung vom
-23. Febr. 2000 (SR 172.010.58) und Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug.
-2000 (AS 2000 1723).
+23. Febr. 2000 (SR 172.010.58), Ziff. I der V vom 13. Juni 2000 (AS 2000 1723) und
+vom 18. Okt. 2000 (AS 2000 2619).
 
 7
 
@@ -1758,30 +1758,9 @@ Keine
 
 431.012.1
 
-Statistik
-
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-
-Bundesamt
-für Statistik
-Schweizerische
-Forststatistik
-
 Erhebungsgegenstand:
-
-Waldflächen, Holzschlag, Pflanzungen, Einnahmen, Ausgaben und Investitionen der Betriebe
-Vollerhebung mit Fragebogen. Bei
-den Betrieben mit Betriebsabrechnung (BAR) werden die notwendigen Informationen den Buchhaltungsgrundlagen entnommen
-Öffentliche Forstbetriebe und
-Forstdienste
-Obligatorisch
-Dezember–April
-Jährlich
-Bundesamt für Umwelt, Wald und
-Landschaft, Kantonsforstämter,
-Kreis- und Revierförster
-Keine
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -1794,6 +1773,23 @@ Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
 44
+
+Statistik
+
+Bundesamt für Statistik
+Schweizerische Forststatistik
+Waldflächen, Holzschlag, Pflanzungen, Einnahmen, Ausgaben und Investitionen der Betriebe
+Vollerhebung mit Fragebogen. Bei
+den Betrieben mit Betriebsabrechnung (BAR) werden die notwendigen Informationen den Buchhaltungsgrundlagen entnommen
+Öffentliche Forstbetriebe und
+Forstdienste
+Obligatorisch
+Dezember–April
+Jährlich
+Bundesamt für Umwelt, Wald und
+Landschaft, Kantonsforstämter,
+Kreis- und Revierförster
+Keine
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -2113,7 +2109,8 @@ Generalstab/Logistik,
 Eidg. Fahrzeugkontrolle
 Zusatzerhebung: Güterverkehr an
 der Schweizer Grenze
-(Durchführung: Dienst für Gesamtverkehrsfragen)
+(Durchführung: Bundesamt für
+Raumentwicklung)
 
 53
 
@@ -2222,13 +2219,10 @@ Durchführung von statistischen Erhebungen des Bundes
 431.012.1
 
 Erhebungsorgan:
-Bezeichnung
-der Erhebung:
+Bezeichnung der Erhebung:
 
-Bundesamt
-Statistik
-Statistik desfür
-öffentlichen
+Bundesamt für Statistik
+Statistik des öffentlichen
 Verkehrs und
 Eisenbahnrechnung
 
@@ -4482,43 +4476,6 @@ Erhebungsgegenstand:
 
 Art der Erhebung und Erhebungsmethode:
 Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-431.012.1
-
-Bundesamt für Raumplanung
-Touristische Transportanlagen
-der Schweiz
-Technische Angaben von eidgenössisch konzessionierten Seilbahnen
-sowie von kantonalen Seilbahnen
-und Skiliften
-Vollerhebung
-Interkantonales Konkordat
-Seilbahnen und Skilifte IKSS, Thun,
-eidgenössisch konzessionierte
-Seilbahnunternehmungen
-Obligatorisch
-Erstmals 1978
-Alle drei bis fünf Jahre
-Bundesamt für Verkehr, Bundesamt
-für Statistik
-Keine
-
-119
-
-431.012.1
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
 Auskunftspflicht:
 Zeitpunkt der Durchführung:
 Periodizität:
@@ -4526,9 +4483,7 @@ Mitwirkende bei der Durchführung:
 
 Besondere Bestimmungen:
 
-120
-
-Statistik
+431.012.1
 
 Eidgenössische
 Finanzverwaltung
@@ -4546,7 +4501,9 @@ Verwaltungen des Bundes, der
 Kantone und der Gemeinden, kantonale Statistikämter
 Keine
 
-Durchführung von statistischen Erhebungen des Bundes
+119
+
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -4562,7 +4519,9 @@ Mitwirkende bei der Durchführung:
 
 Besondere Bestimmungen:
 
-431.012.1
+120
+
+Statistik
 
 Eidgenössische
 Finanzverwaltung
@@ -4582,9 +4541,7 @@ Verwaltungen des Bundes, Verwaltungen der Kantone und Gemeinden
 später
 Keine
 
-121
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -4598,9 +4555,7 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-122
-
-Statistik
+431.012.1
 
 Eidgenössische
 Steuerverwaltung
@@ -4617,7 +4572,9 @@ Alle zwei Jahre
 Kantonale Steuerverwaltungen
 Lieferung der Daten durch die Kantone auf EDV-Datenträgern oder Listen
 
-Durchführung von statistischen Erhebungen des Bundes
+121
+
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -4632,7 +4589,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-431.012.1
+122
+
+Statistik
 
 Eidgenössische
 Steuerverwaltung
@@ -4649,9 +4608,7 @@ Alle zwei Jahre
 Kantonale Steuerverwaltungen
 Lieferung der Daten durch die Kantone auf EDV-Datenträgern oder Listen
 
-123
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -4664,9 +4621,7 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-124
-
-Statistik
+431.012.1
 
 Eidgenössische
 Steuerverwaltung
@@ -4681,6 +4636,41 @@ Obligatorisch
 Jährlich
 Kantonale Steuerverwaltungen
 Keine
+
+123
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+Erhebungsgegenstand:
+
+Art der Erhebung und Erhebungsmethode:
+Befragte:
+Auskunftspflicht:
+Zeitpunkt der Durchführung:
+Periodizität:
+Mitwirkende bei der Durchführung:
+Besondere Bestimmungen:
+
+124
+
+Statistik
+
+Eidgenössische
+Steuerverwaltung
+Gesamtschweizerische
+Vermögensstatistik
+Vermögen der natürlichen Personen
+nach Kantonen und Stufen des
+Reinvermögens
+Vollerhebung
+Kantonale Steuerverwaltungen
+Obligatorisch
+–
+Alle sechs Jahre
+Kantonale Steuerverwaltungen
+Lieferung der Daten durch die Kantone auf EDV-Datenträgern oder Listen
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -4700,18 +4690,18 @@ Besondere Bestimmungen:
 
 Eidgenössische
 Steuerverwaltung
-Gesamtschweizerische
-Vermögensstatistik
-Vermögen der natürlichen Personen
-nach Kantonen und Stufen des
-Reinvermögens
+Mehrwertsteuer: Umsätze
+und Steuererträge
+Steuerbare Umsätze, von der Steuer
+ausgenommene und steuerfreie Umsätze, Umsatzsteuer vor und nach
+Vorsteuerabzug; nach Wirtschaftssektoren, Rechtsformen und Umsatzklassen
 Vollerhebung
-Kantonale Steuerverwaltungen
+Mehrwertsteuerpflichtige
 Obligatorisch
 –
-Alle sechs Jahre
-Kantonale Steuerverwaltungen
-Lieferung der Daten durch die Kantone auf EDV-Datenträgern oder Listen
+Jährlich
+–
+Keine
 
 125
 
@@ -4733,20 +4723,19 @@ Besondere Bestimmungen:
 
 Statistik
 
-Eidgenössische
-Steuerverwaltung
-Mehrwertsteuer: Umsätze
-und Steuererträge
-Steuerbare Umsätze, von der Steuer
-ausgenommene und steuerfreie Umsätze, Umsatzsteuer vor und nach
-Vorsteuerabzug; nach Wirtschaftssektoren, Rechtsformen und Umsatzklassen
+Eidgenössische Zollverwaltung
+Aussenhandelsstatistik
+Importe und Exporte von Warenmengen und -werten nach Zolltarifpositionen, Herkunfts- und Bestimmungsländern
 Vollerhebung
-Mehrwertsteuerpflichtige
+Importeure, Exporteure, Spediteure
 Obligatorisch
 –
-Jährlich
+Monatlich
 –
-Keine
+Die Ein- und Ausfuhren werden in
+Abweichung zu Artikel 10 nach den
+Nummern des schweizerischen Gebrauchszolltarifs (SR 632.10 Anhang) veröffentlicht. Im Einzelfall
+können gewisse Zahlen zusammengefasst werden
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -4765,18 +4754,18 @@ Besondere Bestimmungen:
 431.012.1
 
 Eidgenössische Zollverwaltung
-Aussenhandelsstatistik
-Importe und Exporte von Warenmengen und -werten nach Zolltarifpositionen, Herkunfts- und Bestimmungsländern
-Vollerhebung
-Importeure, Exporteure, Spediteure
+Transitstatistik
+Transit der Waren nach Menge, aufgeschlüsselt nach Produktgruppen,
+Land, Verkehrszweigen und Übertrittszonen
+Vollerhebung, Auswertung von
+Transport- oder Transitdokumenten
+Bahntransit: SBB; Strassentransit:
+Zollmeldepflichtige
 Obligatorisch
 –
 Monatlich
 –
-Die Ein- und Ausfuhren werden in
-Abweichung zu Artikel 10 nach den
-Nummern des schweizerischen Gebrauchszolltarifs (SR 632.10 Anhang) veröffentlicht. Im Einzelfall
-können gewisse Zahlen zusammengefasst werden
+Keine
 
 127
 
@@ -4799,36 +4788,6 @@ Besondere Bestimmungen:
 Statistik
 
 Eidgenössische Zollverwaltung
-Transitstatistik
-Transit der Waren nach Menge, aufgeschlüsselt nach Produktgruppen,
-Land, Verkehrszweigen und Übertrittszonen
-Vollerhebung, Auswertung von
-Transport- oder Transitdokumenten
-Bahntransit: SBB; Strassentransit:
-Zollmeldepflichtige
-Obligatorisch
-–
-Monatlich
-–
-Keine
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-431.012.1
-
-Eidgenössische Zollverwaltung
 Mineralölsteuerstatistik
 Verkehr mit Waren, die dem Mineralölsteuergesetz unterliegen, nach Art
 und Menge
@@ -4840,9 +4799,7 @@ Monatlich
 –
 Keine
 
-129
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -4855,9 +4812,7 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-130
-
-Statistik
+431.012.1
 
 Staatssekretariat für
 Wirtschaft
@@ -4872,7 +4827,9 @@ Jährlich
 –
 Keine
 
-Durchführung von statistischen Erhebungen des Bundes
+129
+
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -4887,7 +4844,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-431.012.1
+130
+
+Statistik
 
 Staatssekretariat für
 Wirtschaft
@@ -4905,9 +4864,7 @@ Monatlich
 Kantone, Gemeinden, private Vermittlungsbüros
 Keine
 
-131
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -4922,9 +4879,7 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-132
-
-Statistik
+431.012.1
 
 Staatssekretariat für
 Wirtschaft
@@ -4943,7 +4898,9 @@ Gemäss Artikel 10 der Verordnung
 vom 14. Dezember 1992 über das
 Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
 
-Durchführung von statistischen Erhebungen des Bundes
+131
+
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -4958,7 +4915,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-431.012.1
+132
+
+Statistik
 
 Staatssekretariat für
 Wirtschaft
@@ -4981,6 +4940,36 @@ vom 28. November 1983 über die
 Informations- und Auszahlungssysteme der Arbeitslosenversicherung
 (SR 837.063.1)
 
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+Erhebungsgegenstand:
+Art der Erhebung und Erhebungsmethode:
+Befragte:
+Auskunftspflicht:
+Zeitpunkt der Durchführung:
+Periodizität:
+Mitwirkende bei der Durchführung:
+Besondere Bestimmungen:
+
+431.012.1
+
+Staatssekretariat für
+Wirtschaft
+Kurzarbeit
+Kurzarbeit gemäss Arbeitslosenversicherungsgesetz
+Vollerhebung für Betriebe mit sechs
+und mehr Arbeitnehmern
+Arbeitgeber
+Obligatorisch
+–
+Monatlich
+Kantonale Arbeitsämter
+Gemäss Artikel 10 der Verordnung
+vom 14. Dezember 1992 über das
+Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik
+
 133
 
 431.012.1
@@ -5002,36 +4991,6 @@ Statistik
 
 Staatssekretariat für
 Wirtschaft
-Kurzarbeit
-Kurzarbeit gemäss Arbeitslosenversicherungsgesetz
-Vollerhebung für Betriebe mit sechs
-und mehr Arbeitnehmern
-Arbeitgeber
-Obligatorisch
-–
-Monatlich
-Kantonale Arbeitsämter
-Gemäss Artikel 10 der Verordnung
-vom 14. Dezember 1992 über das
-Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-431.012.1
-
-Staatssekretariat für
-Wirtschaft
 Offene Stellen
 Bei den Arbeitsämtern gemeldete offene Stellen
 Teilerhebung
@@ -5044,9 +5003,7 @@ Gemäss Artikel 10 der Verordnung
 vom 14. Dezember 1992 über das
 Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik
 
-135
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5061,9 +5018,7 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-136
-
-Statistik
+431.012.1
 
 Staatssekretariat für
 Wirtschaft
@@ -5081,7 +5036,9 @@ Gemäss Artikel 10 der Verordnung
 vom 14. Dezember 1992 über das
 Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik
 
-Durchführung von statistischen Erhebungen des Bundes
+135
+
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5096,7 +5053,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-431.012.1
+136
+
+Statistik
 
 Staatssekretariat für
 Wirtschaft
@@ -5114,9 +5073,7 @@ Gemäss Artikel 10 der Verordnung
 über das Informationssystem für die
 Arbeitsvermittlung und Arbeitsmarktstatistik
 
-137
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5130,9 +5087,7 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-138
-
-Statistik
+431.012.1
 
 Staatssekretariat für
 Wirtschaft
@@ -5147,7 +5102,9 @@ Jährlich
 Kantone
 Keine
 
-Durchführung von statistischen Erhebungen des Bundes
+137
+
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5160,7 +5117,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-431.012.1
+138
+
+Statistik
 
 Staatssekretariat für
 Wirtschaft
@@ -5175,9 +5134,7 @@ Vierteljährlich
 Befragungsinstitute
 Keine
 
-139
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5191,9 +5148,7 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-140
-
-Statistik
+431.012.1
 
 Bundesamt für Berufsbildung
 und Technologie
@@ -5208,11 +5163,13 @@ Jährlich
 Kantone
 Keine
 
-Durchführung von statistischen Erhebungen des Bundes
+139
+
+431.012.1
 
 Erhebungsorgan:
 
-431.012.1
+Statistik
 
 Bundesamt für Landwirtschaft
 (Eidgenössische Forschungsanstalt
@@ -5242,9 +5199,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-141
+140
 
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5258,9 +5215,7 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-142
-
-Statistik
+431.012.1
 
 Bundesamt für Landwirtschaft
 Obstkulturen in der Schweiz
@@ -5277,7 +5232,9 @@ Jährlich
 Bundesamt für Statistik
 Die KZO werden für ihre Arbeit entschädigt
 
-Durchführung von statistischen Erhebungen des Bundes
+141
+
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5292,7 +5249,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-431.012.1
+142
+
+Statistik
 
 Bundesamt für Landwirtschaft
 Ertrag der Apfel- und
@@ -5310,14 +5269,12 @@ Jährlich
 Office arboricole professionnel Lausanne
 Keine
 
-143
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Statistik
+431.012.1
 
 Bundesamt für Landwirtschaft
 Rebbau-Statistik
@@ -5363,9 +5320,9 @@ Verordnung über Rebbau und die
 Einfuhr von Wein erhobenen Daten
 der Kantone
 
-144
+143
 
-Durchführung von statistischen Erhebungen des Bundes
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5380,7 +5337,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-431.012.1
+144
+
+Statistik
 
 Bundesamt für Landwirtschaft
 Schätzung des Ertrages der
@@ -5401,13 +5360,11 @@ Jährlich
 –
 Die KZO werden für ihre Arbeit entschädigt
 
-145
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 
-Statistik
+431.012.1
 
 Bezeichnung der Erhebung:
 
@@ -5433,9 +5390,9 @@ Wöchentlich
 Kantonale Veterinärämter
 Keine
 
-146
+145
 
-Durchführung von statistischen Erhebungen des Bundes
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5449,7 +5406,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-431.012.1
+146
+
+Statistik
 
 Bundesamt für
 Veterinärwesen
@@ -5465,9 +5424,7 @@ Jährlich
 Gemeinden, kantonale Veterinärämter
 Keine
 
-147
-
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5481,9 +5438,7 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-148
-
-Statistik
+431.012.1
 
 Bundesamt für
 Veterinärwesen
@@ -5498,7 +5453,9 @@ Jährlich
 Kantonale Veterinärämter
 Keine
 
-Durchführung von statistischen Erhebungen des Bundes
+147
+
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -5511,7 +5468,9 @@ Periodizität:
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-431.012.1
+148
+
+Statistik
 
 Bundesamt
 für Wohnungswesen
@@ -5526,6 +5485,42 @@ Obligatorisch
 –
 Halbjährlich
 Kantonale Justizdirektionen / Kantonale Obergerichte
+Keine
+
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+Erhebungsgegenstand:
+
+Art der Erhebung und Erhebungsmethode:
+Befragte:
+
+Auskunftspflicht:
+Zeitpunkt der Durchführung:
+Periodizität:
+Mitwirkende bei der Durchführung:
+Besondere Bestimmungen:
+
+431.012.1
+
+Bundesamt für
+Raumentwicklung
+Touristische Transportanlagen
+der Schweiz
+Technische Angaben von eidgenössisch konzessionierten Seilbahnen
+sowie von kantonalen Seilbahnen
+und Skiliften
+Vollerhebung
+Interkantonales Konkordat
+Seilbahnen und Skilifte IKSS, Thun,
+eidgenössisch konzessionierte
+Seilbahnunternehmungen
+Obligatorisch
+Erstmals 1978
+Alle drei bis fünf Jahre
+Bundesamt für Verkehr, Bundesamt
+für Statistik
 Keine
 
 149
@@ -5551,8 +5546,8 @@ Besondere Bestimmungen:
 
 Statistik
 
-Dienst für
-Gesamtverkehrsfragen
+Bundesamt für
+Raumentwicklung
 Alpenquerender Güterverkehr
 auf Strasse und Schiene
 Anzahl schwere Strassengüterfahrzeuge und technische Merkmale;
@@ -5589,8 +5584,8 @@ Besondere Bestimmungen:
 
 431.012.1
 
-Dienst für
-Gesamtverkehrsfragen
+Bundesamt für
+Raumentwicklung
 Grenzüberquerender
 Güterverkehr Strasse
 Schwere Strassengüterfahrzeuge mit
@@ -5625,8 +5620,8 @@ Besondere Bestimmungen:
 
 Statistik
 
-Dienst für
-Gesamtverkehrsfragen
+Bundesamt für
+Raumentwicklung
 Alpen- und grenzüberquerender Personenverkehr
 Personenverkehr auf Schiene und
 Strasse an den Alpen- und Grenzübergängen der Schweiz
@@ -5655,8 +5650,8 @@ Besondere Bestimmungen:
 
 431.012.1
 
-Dienst für
-Gesamtverkehrsfragen
+Bundesamt für
+Raumentwicklung
 Mikrozensus Verkehr
 Von der Wohnbevölkerung benutzte
 Verkehrsmittel und zurückgelegte
@@ -5688,8 +5683,8 @@ Besondere Bestimmungen:
 
 Statistik
 
-Dienst für
-Gesamtverkehrsfragen
+Bundesamt für
+Raumentwicklung
 Periodische Erhebung
 der Fahrleistungen
 Fahrleistungsdaten des privaten
