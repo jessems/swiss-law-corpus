@@ -4,8 +4,8 @@ sr: "912.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/46"
 title: "Verordnung vom 7. Dezember 1998 über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen (Landwirtschaftliche Zonen-Verordnung)"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-46-20020601-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-46-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ und die Ausscheidung von Zonen
 912.1
 
 (Landwirtschaftliche Zonen-Verordnung)
-vom 7. Dezember 1998 (Stand am 11. Juni 2002)
+vom 7. Dezember 1998 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4 Absatz 3 und 177 Absatz 1 des Landwirtschaftsgesetzes1,
+gestützt auf die Artikel 4 Absatz 3 und 177 Absatz 1 des Landwirtschaftsgesetzes
+vom 29. April 19981,
 verordnet:
-
 Art. 1
 
 Zonen und Gebiete
@@ -80,10 +80,6 @@ a.
 
 die klimatische Lage;
 
-b.
-
-die Verkehrslage; und
-
 AS 1999 404
 1
 SR 910.1
@@ -94,9 +90,14 @@ Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS
 1
 
 912.1
-c.
 
 Landwirtschaft
+
+b.
+
+die Verkehrslage; und
+
+c.
 
 die Oberflächengestaltung.
 
@@ -113,13 +114,19 @@ für die Übergangszone und die erweiterte Übergangszone die Erschwernisse
 bei Anbau und Ernte im Ackerbau.
 
 3 Die Ackerbauzone umfasst die Flächen des Talgebietes ausserhalb der Hügelzone,
+
 der Übergangszone und der erweiterten Übergangszone.
 4 Flächen im Ausland werden jener Zone zugewiesen, in welcher der Hauptteil der
-Inlandflächen eines Betriebes liegt.
-5 Für Massnahmen, die eine Einteilung der Betriebe nach Tal- oder Berggebiet verlangen, werden die Betriebe jenem Gebiet zugeteilt, in welchem der Hauptteil der
-landwirtschaftlichen Nutzfläche liegt.
 
-Art. 33
+Inlandflächen eines Betriebes liegt.
+5 Für Massnahmen, die eine Einteilung der Betriebe nach Tal- oder Berggebiet ver-
+
+langen, werden die Betriebe jenem Gebiet zugeteilt, in welchem der Hauptteil der
+landwirtschaftlichen Nutzfläche liegt.
+6 Betriebe ohne landwirtschaftliche Nutzfläche werden jener Zone zugewiesen, in
+
+welcher das Betriebszentrum liegt.3
+Art. 34
 
 Abgrenzung des Sömmerungsgebietes
 
@@ -139,11 +146,27 @@ Festlegung der Abgrenzung
 
 ton, auf dessen Gebiet die fragliche Grenze verläuft, ist anzuhören.
 2 Das Bundesamt zieht die Grenzen so, dass die Anwendung der Gesetzgebung
+
 möglichst einfach ist.
 3 Für die Abgrenzung des Sömmerungsgebietes nach Artikel 3 stützt sich das Bund-
 
 esamt auf den Alpkataster und auf die durch die Kantone festgesetzte Abgrenzung.
+
+3
+4
+
+2
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4881).
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1379).
+
+Landwirtschaftliche Zonen-Verordnung
+
 Art. 5
+
+912.1
 
 Darstellung der Grenzen der Zonen und Gebiete
 
@@ -155,17 +178,8 @@ Produktionskataster.
 3 Die Karten sind aufzubewahren:
 
 a.
-3
-
-2
 
 vom Bundesamt für die ganze Schweiz;
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1379).
-
-Landwirtschaftliche Zonen-Verordnung
-
-912.1
 
 b.
 
@@ -190,11 +204,11 @@ oder auf Gesuch des Bewirtschafters oder der Bewirtschafterin die Grenzen des
 Sömmerungsgebietes ändern. Der Kanton, auf dessen Gebiet die fragliche Grenze
 verläuft, ist anzuhören. Gesuche des Bewirtschafters oder der Bewirtschafterin sind
 beim Kanton einzureichen; dieser leitet sie mit einer begründeten Stellungnahme an
-das Bundesamt weiter.4
+das Bundesamt weiter.5
 3 Das Bundesamt veröffentlicht bei einer Änderung der Zonen- und Gebietsgrenzen
 
 die Verfügung in einem amtlichen Blatt des Kantons, auf dessen Gebiet die fragliche
-Grenze verläuft.5
+Grenze verläuft.6
 4 Die Entscheide sind aufzubewahren:
 
 a.
@@ -205,32 +219,23 @@ b.
 
 in den von den Kantonen bezeichneten Amtsstellen für das Kantonsgebiet.
 
-Art. 7
-
-Übergangsbestimmungen
-
-1 Hängige Gesuche werden nach jenem Recht beurteilt, das zur Zeit des Entscheides
-
-gilt.6
-2 Solange die Grenzen des Sömmerungsgebietes nach Artikel 3 nicht rechtskräftig
-sind, gilt für die Abgrenzung der landwirtschaftlichen Nutzfläche der für die Festsetzung der Beiträge für das Jahr 1998 geltende Zustand.
-
+Art. 77
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-4
 5
 6
+7
 
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1379).
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1379).
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1379).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4881).
 
 3
 
