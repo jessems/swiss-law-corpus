@@ -1,0 +1,364 @@
+---
+jurisdiction: "SZ"
+number: "173.111"
+title: "Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz"
+lang: "de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/84341/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17075"
+format: "pdf-layout"
+---
+
+# Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^1]
+
+(Vom 20. Januar 1975)
+
+Der Regierungsrat des Kantons Schwyz,
+
+gestützt auf § 150 Abs. 3 der Gerichtsordnung vom 10. Mai 1974,[^2]
+
+beschliesst:
+
+# I. Allgemeine Bestimmungen
+
+###### § 1[^3]
+
+<sup>1</sup> Diese Verordnung regelt die Gebühren für die Verwaltung des Kantons, der Bezirke und der Gemeinden und für die Rechtspflege, soweit nicht durch Bundesrecht, Staatsverträge oder besondere Erlasse des Kantons und, im Rahmen ihrer Autonomie, der Bezirke und der Gemeinden eine abweichende Regelung gilt.
+
+<sup>2</sup> Der Regierungsrat erlässt einen Gebühren-Tarif.
+
+###### § 2[^4]
+
+<sup>1</sup> Benützungs-, Verwaltungs- und Gerichtsgebühren dürfen nur erhoben werden, soweit sie in dieser Verordnung oder in einem andern gesetzlichen Erlass oder im Gebühren-Tarif vorgesehen sind.
+
+<sup>2</sup> Für Amtshandlungen, für welche in den nachstehenden Bestimmungen und in andern Erlassen keine besonderen Gebühren bezeichnet sind, kann eine Gebühr von Fr. 30.- bis Fr. 5000.- erhoben werden.
+
+###### § 3[^5]
+
+<sup>1</sup> Die Verwaltungs- und Gerichtsgebühren sowie die Entschädigungen sind unter Vorbehalt von Abs. 3 gemäss den gesetzlichen Ansätzen festzusetzen.
+
+<sup>2</sup> Besteht ein Mindest- und Höchstansatz, so ist die Gebühr für den Einzelfall nach der Bedeutung der Sache und nach Zeitaufwand festzusetzen. Dabei darf für die Berechnung des Zeitaufwandes ein Ansatz von Fr. 180.-- für die Stunde nicht überschritten werden.
+
+<sup>3</sup> Der Höchstansatz darf ausnahmsweise um bis zu 50 Prozent überschritten werden, wenn eine Amtshandlung einen so grossen Aufwand erfordert, dass der Höchstansatz dazu in einem offensichtlichen Missverhältnis steht.
+
+<sup>4</sup> Gebühren und Auslagen können für Rechtsmittelverfahren als Pauschalbetrag festgesetzt werden.
+
+###### § 4[^6]
+
+Barauslagen und Entschädigungen sind zu den Gebühren hinzuzurechnen, ausgenommen Kanzleigebühren, die in der Gebühr enthalten sein können.
+
+###### § 5[^7]
+
+<sup>1</sup> Die Gebühr trägt, wer die öffentliche Sache oder Anstalt beansprucht oder eine Amtshandlung veranlasst hat.
+
+<sup>2</sup> Gebühren für verfahrensleitende Verfügungen können mit der Verfügung selbst oder mit dem Entscheid auferlegt werden.
+
+<sup>3</sup> Haben mehrere Personen für eine Gebühr aufzukommen, so haften sie mangels anderer Vorschriften solidarisch.
+
+###### § 6
+
+<sup>1</sup> Benützungsgebühren fallen in die Staats-, Bezirks- oder Gemeindekasse.
+
+<sup>2</sup> Verwaltungsgebühren kantonaler Behörden und Amtsstellen fallen in die Staatskasse.
+
+<sup>3</sup> Verwaltungsgebühren von Behörden und Amtsstellen der Bezirke und Gemeinden fallen in die Bezirks- oder Gemeindekasse, sofern die Bezirke und Gemeinden keine andere Regelung getroffen haben.
+
+<sup>4</sup> Gerichtsgebühren fallen in die Gerichtskasse; Abs. 3 ist sinngemäss anwendbar.
+
+<sup>5</sup> Die Gebühren können, sofern sie Fr. 1000.- nicht übersteigen, durch Nachnahme erhoben werden.
+
+###### § 7
+
+<sup>1</sup> Die Gebühren, Entschädigungen und Barauslagen sind auf den Ausfertigungen vorzumerken, sofern nicht gesondert Rechnung gestellt wird.
+
+<sup>2</sup> Der Gebührenpflichtige kann gegen Vergütung eine detaillierte Abrechnung verlangen.
+
+###### § 8
+
+<sup>1</sup> Die Kostenrechnung ist mit der Hauptsache anfechtbar. Sie ist durch Beschwerde auch für sich allein anfechtbar.
+
+<sup>2</sup> Verlangt der Gebührenpflichtige innert zehn Tagen im Sinne von § 7 Abs. 2 eine detaillierte Abrechnung, so beginnt die Beschwerdefrist für die Anfechtung der Gebühr erst mit deren Zustellung zu laufen.
+
+###### § 9
+
+Unrichtige oder unangemessene Kostenbemessungen, welche die Aufsichtsbehörde bei Ausübung ihrer Tätigkeit feststellt, sind von Amtes wegen zu rügen und zu berichtigen.
+
+# II. Allgemeine Gerichts- und Verwaltungsgebühren sowie Entschädigungen
+
+###### § 10[^8] Kanzleigebühren
+
+<sup>1</sup> Es werden folgende Kanzleigebühren erhoben:
+
+| a) Ausfertigung von Verfügungen oder Entscheiden je angefangene Seite | Fr. 15.- |
+|---|---|
+| b) für das erstmalige Kopieren des Originals, je Seite | Fr. 1.- |
+| für die weiteren Kopien, je Seite | Fr. --.30 |
+| c) für Vorladungen, Anzeigen und Schreiben | Fr. 10.- bis 40.- |
+| d) Zustellgebühr inklusive Porti, Zustellung von Beschlüssen, Urteilen, Verfügungen | Fr. 30.- bis 50.- |
+| e) Zustellgebühr für die kostenpflichtige Zustellung von Beglaubigungen, Nachdrucken von Gesetzerlassen | Fr. 12.- bis 20.- |
+
+<sup>2</sup> Für Bescheinigungen beträgt die Gebühr Fr. 15.- bis Fr. 200.-.
+
+<sup>3</sup> Ausfertigungen, die von Amtes wegen einer Behörde oder einer Amtsstelle zuzustellen sind, sind gebührenfrei.
+
+###### § 11[^9] Beglaubigungen
+
+Für die Beglaubigung einer Unterschrift oder eines Handzeichens beträgt die Gebühr Fr. 20.-. Sind mehrere Unterschriften auf dem gleichen Aktenstück zu beglaubigen, so beträgt die Gebühr für jede Unterschrift Fr. 10.-. Für die Beglaubigung der Richtigkeit eines Auszuges, einer Abschrift, einer Fotokopie und dergleichen beträgt die Gebühr Fr. 10.- je Seite.
+
+###### § 12[^10] Dienstleistungen, Auskünfte
+
+<sup>1</sup> Für Dienstleistungen und Auskünfte, die vorwiegend im privaten Interesse erbracht werden und einen erheblichen Zeitaufwand verursachen, kann nach dem Stundenansatz gemäss § 3 Abs. 2 eine Gebühr erhoben werden.
+
+<sup>2</sup> Für Dienstleistungen und Auskünfte an Behörden und Amtsstellen werden in der Regel keine Gebühren erhoben.
+
+<sup>3</sup> Im Bereich der Strassenverwaltung kann für Dienstleistungen und Auskünfte (wie Beratungen, Augenscheine und Stellungnahmen), die im Aufwand über eine Kurzberatung hinausgehen (mehr als eine Stunde Aufwand), nach dem Stundenansatz gemäss § 3 Abs. 2 bzw. gemäss Gebührentarif (Tiefbauamt, Dienstleistungen Strassenverwaltung) eine Gebühr erhoben werden.
+
+###### § 13[^11] Entschädigungen an Zeugen und Auskunftspersonen
+
+<sup>1</sup> Zeugen, die einen Verdienstausfall nachweisen oder glaubhaft machen, erhalten eine Entschädigung von Fr. 40.- bis Fr. 200.- pro Stunde. Für andere Zeugen beträgt das Zeugengeld je nach Zeitaufwand Fr. 20.- bis Fr. 300.-.
+
+<sup>2</sup> Die Zeit für die Hin- und Rückfahrt vom Wohn- und Arbeitsort ist in Anrechnung zu bringen.
+
+<sup>3</sup> Für Auskünfte von Drittpersonen können die gleichen Entschädigungen wie für Zeugen ausgerichtet werden.
+
+###### § 14 Entschädigung an Sachverständige und Übersetzer
+
+Die Entschädigung des Sachverständigen und des Übersetzers wird von der Behörde, welche die Begutachtung veranlasst oder den Übersetzer beigezogen hat, nach Ermessen festgesetzt. § 8 ist sinngemäss anwendbar.
+
+###### § 15[^12] Reise-, Verpflegungs- und Nachtquartierentschädigungen
+
+Für Einzelbehörden, Zeugen, Auskunftspersonen, Sachverständige und Übersetzer darf eine Reise-, Verpflegungs- und Nachtquartierentschädigung gemäss den Bestimmungen über die Personal- und Besoldungsverordnung belastet werden.
+
+# III. Gebühren für die Verwaltungsrechtspflege und die allgemeine Staats- und Gemeindeverwaltung
+
+###### § 16[^13] Gemeindekanzlei
+
+| Nr. |  |  |  | Fr. |
+|---|---|---|---|---|
+| 1 | Abfassung und Beurkundung einer öffentlichen letztwilligen Verfügung | 60.- | bis | 600.- |
+
+###### § 16a[^14] Einwohnerkontrolle
+
+| 1a | Ausstellung eines Niederlassungsausweises | 10.- |
+|---|---|---|
+| 1b | Ausstellung oder Erneuerung eines Aufenthaltsausweises | 30.- |
+| 1c | Entgegennahme der Meldung einer Geschäftseröffnung | 10.- |
+| 1d | Erteilung von Auskünften an Private (unter Berücksichtigung der Datenschutzbestimmungen) Adressen volle Personalien | 5.- 10.- |
+| 1e | Wohnsitzbescheinigung | 10.- |
+| 1f | Lebensbescheinigung | 5.- |
+| 1g | Bestätigung für Verkehrsamt | 10.- |
+
+In diesen Gebühren sind allfällige Spesen (Portoauslagen, Telefonspesen, Kosten von Publikationen usw.) nicht inbegriffen.
+
+###### § 17[^15] Gemeindepräsidium
+
+| 2 | Amtliche Verfügungen | 30.- | bis | 500.- |
+|---|---|---|---|---|
+| 3 | Amtliche Leitung von öffentlichen Versteigerungen, von Gründungsversammlungen und ähnlichen Veranstaltungen | 110.- | bis | 600.- |
+
+###### § 18[^16] Vormundschaftsbehörde
+
+| 4 Protokollführung bei der Eröffnung einer letztwilligen Verfügung | 30.- | bis 100.- |
+|---|---|---|
+| 5 Bestellung eines gesetzlichen Vertreters und andere Verfügungen | 50.- | bis 1 000.- |
+| 6 Abnahme und Prüfung der Verwaltungsrechnung eines Vormundes, Beistandes oder Beirates | 50.- | bis 500.- |
+
+7 Prüfung und Vormerkung des Berichtes des überlebenden Ehegatten über das Kindsvermögen: ½ Promille des reinen Vermögens, jedoch höchstens Fr. 50.- 8 Mitwirkung bei einer amtlichen Siegelung, Inventaraufnahmen, Erbteilung oder Versteigerung:
+
+|  | für jede halbe Stunde | 25.- |  |  |
+|---|---|---|---|---|
+| 9 | Hinterlegung und Änderung der Registrierung einer letztwilligen Verfügung | 40.- |  |  |
+| 10 | Erbbescheinigungen | 60.- | bis | 700.- |
+| 11 | Eröffnung einer letztwilligen Verfügung | 40.- | bis | 300.- |
+| 12 | Genehmigung von Rechtsgeschäften | 40.- | bis | 300.- |
+| 13 | Erstmalige Entgegennahme des Mündelvermögens zur Aufbewahrung und Vormerkung: bei Vermögen bis Fr. 10 000.- bei Vermögen über Fr. 10 000.- Die gleiche Gebühr wird erhoben beim endgültigen Rückzug des Vermögens. | 30.- 50.- |  |  |
+| 14 | Einvernahmen: für jede halbe Stunde | 25.- |  |  |
+
+###### § 19[^17] Gemeinderat
+
+15 Konzessionen für die Beanspruchung von Gemeindegut: Die einmalige und jährliche Gebühr richtet sich nach der Bedeutung der Anlage.
+
+| 16 | Erlass von Verfügungen | 60.- | bis 20 000.- |
+|---|---|---|---|
+| 17 | Behandlung anderer Geschäfte | 60.- | bis 4 000.- |
+
+###### § 20[^18] Betreibungsamt
+
+18 Für die Aufnahme und Ausfertigung von Wechselprotesten sind die Ansätze der Pfändung im Betreibungsverfahren sinngemäss anzuwenden.
+
+###### § 21[^19] Bezirksbehörden
+
+19 Die Gebührenansätze der Gemeinden sind sinngemäss für die Amtshandlungen der Bezirksbehörden anzuwenden.
+
+###### § 22[^20] Steuerkommission
+
+| 20 Behandlung und Entscheid im Einspracheverfahren | 50.- | bis 2 000.- |
+|---|---|---|
+
+###### § 23[^21] Departemente des Regierungsrates und kantonale Amtsstellen
+
+| 21 | Erlass von Verfügungen | 50.- | bis 20 000.- |
+|---|---|---|---|
+| 22 | Behandlung anderer Geschäfte | 50.- | bis 10 000.- |
+
+###### § 24[^22] Regierungsrat
+
+23 Konzessionen für die Beanspruchung von Staatsgut: Die einmalige und jährliche Gebühr ist nach der Bedeutung der Anlage festzulegen.
+
+| 24 | Erlass von Verfügungen | 50.- | bis 20 000.- |
+|---|---|---|---|
+| 25 | Behandlung anderer Geschäfte | 50.- | bis 10 000.- |
+
+26 Für die Verwaltungsrechtssprechung gelten die Ansätze des Verwaltungsgerichtes.
+
+###### § 25[^23] Verwaltungsgericht
+
+| 27 | Behandlung und Entscheid einer Vor- oder Zwischenfrage, wenn sie nicht mit der Hauptsache entschieden wird | 60.- | bis 700.- |
+|---|---|---|---|
+| 28 | Einzelrichterentscheide | 60.- | bis 2 000.- |
+| 29 | Behandlung und Entscheid einer Beschwerde oder einer Revision | 100.- | bis 7 000.- |
+| 30 | Behandlung und Entscheid einer Klage | 100.- | bis 20 000.- |
+| 31 | Erläuterung eines Entscheides | 40.- | bis 500.- |
+
+32 Wird ein Verfahren abgeschrieben, so kann die Gebühr erlassen oder unter den Mindestansatz herabgesetzt werden.
+
+# IV. Gebühren für die Strafrechtspflege
+
+###### § 26[^24] Verfahren bei Verbrechen und Vergehen
+
+A. Untersuchung
+
+| Nr. |  | Fr. |
+|---|---|---|
+| 1 | Amtshandlungen der gerichtlichen Polizei |  |
+
+(Hausdurchsuchungen, Beschlagnahmen, Tatbestandesaufnahmen, Gutachtenberichte, Pläne, Leumundsberichte, Ausführung von Vorführungs- und Haftbefehlen, Teilnahme an oder Durchführung von Einvernahmen, Ermittlungen, Aktenauswertung usw.)
+
+| je angebrochene halbe Stunde |  | 40.- |
+|---|---|---|
+| 2 Erlass von Verfügungen im Untersuchungsverfahren | 30.- | bis 600.- |
+| 3 Durchführung der Strafuntersuchung (Beweisabnahmen, Aktenstudium usw.) | 60.- | bis 100 000.- |
+
+B. Einstellung / Strafbefehl / Anklage
+
+| 4 | Einstellungsverfügung; andere Verfügungen | 50.- | bis 2 000.- |
+|---|---|---|---|
+| 5 | Strafbefehl | 100.- | bis 1 500.- |
+| 6 | Anklageerhebung inklusive Vorbereitung und Teilnahme an Verhandlung; Anklagevertretung vor 2. Instanz; Nichtigkeitsbeschwerden, Vernehmlassungen zu Beschwerden | 100.- | bis 10 000.- |
+
+C. Einzelrichter / Gericht
+
+| 7 | Verhandlung vor Einzelrichter und Entscheid inklusive Vorbereitung und Beweisaufnahmen | 100.- | bis | 3 000.- |
+|---|---|---|---|---|
+| 8 | Richterliche Verfügungen | 30.- | bis | 600.- |
+| 9 | Behandlung und Entscheid einer selbständigen Vor- oder Zwischenfrage | 30.- | bis | 800.- |
+| 10 | Verhandlung vor Gericht und Entscheid inklusive Vorbereitung und Beweisaufnahmen | 100.- | bis | 50 000.- |
+| 11 | Behandlung und Entscheid einer Revision | 90.- | bis | 4 000.- |
+| 12 | Redaktion eines Entscheides | 100.- | bis | 4 000.- |
+| 13 | Erläuterung eines Entscheides | 100.- | bis | 900.- |
+| 14 | Behandlung einer Haftbeschwerde durch Gerichtspräsident | 60.- | bis | 900.- |
+
+###### § 27[^25] Verfahren bei Übertretungen
+
+| 15 | Erlass einer Strafverfügung | 20.- | bis | 300.- |
+|---|---|---|---|---|
+| 16 | Einstellungsverfügung | 30.- | bis | 300.- |
+| 17 | Einsprache und Anklage an Einzelrichter | 60.- | bis | 1 500.- |
+
+18 Im Übrigen gelten die Gebührenansätze nach § 26.
+
+###### § 28[^26] Verfahren gegen Kinder und Jugendliche
+
+19 In Verfahren gegen Jugendliche können die Gebühren zur Hälfte erlassen werden.
+
+###### § 29[^27] Begnadigung
+
+| 21 Behandlung und Beurteilung eines Begnadigungsgesuches | 100.- | bis | 1 000.- |
+|---|---|---|---|
+
+###### § 30[^28] Besondere Bestimmungen
+
+Für die Tätigkeit der gerichtlichen Polizei setzt der Regierungsrat die Gebührenvergütung der Bezirke an den Kanton fest. Der Regierungsrat regelt das Abrechnungsverfahren.
+
+# V. Gebühren für die Zivilrechtspflege
+
+###### § 31[^29] Vermittler
+
+| Nr. |  |  |  | Fr. |
+|---|---|---|---|---|
+| 1 | Vermittlungsvorstand Damit sind Gebühren und Auslagen des Sühneverfahrens pauschal abgegolten. Vorbehalten bleibt § 76 ZPO. Für die Tätigkeit als Einzelrichter gelten die Ansätze von § 33. | 100.- | bis | 500.- |
+
+###### § 32[^30] Gerichtskanzleien
+
+| 2 | Anlage des Aktenheftes, Protokoll- und Buchführung | 40.- | bis 400.- |
+|---|---|---|---|
+| 3 | Redaktion eines Entscheides | 100.- | bis 4 000.- |
+
+###### § 33[^31] Einzelrichter und Bezirksgericht
+
+| 4 Behandlung durch den Einzelrichter und Entscheid des Einzelrichters | 100.- | bis 50 000.- |
+|---|---|---|
+| 5 Prüfung und Unterzeichnung von Gülten und Schuldbriefen: bis zum Wert von Fr. 100 000.- von Fr. 100 001.- bis Fr. 2 000 000.-, pro |  | 10.- |
+| Fr. 10 000.- |  | 1.- |
+| über Fr. 2 000 000.- 6 Behandlung durch das Bezirksgericht und |  | 200.- |
+| Entscheid des Bezirksgerichtes | 100.- | bis 100 000.- |
+
+###### § 34[^32] Kantonsgericht
+
+| 7 | Behandlung und Entscheid einer Berufung Behandlung und Entscheid eines Rekurses, einer Nichtigkeitsbeschwerde, einer Beschwerde oder einer Revision | 500.- 200.- | bis 100 000.- bis 20 000.- |
+|---|---|---|---|
+| 8 | Verfügungen des Präsidenten Ist das Kantonsgericht erste Instanz, so gelten die Ansätze des Bezirksgerichtes. | 100.- | bis 10 000.- |
+
+###### § 35[^33] Gemeinsame Bestimmungen für Einzelrichter, Bezirksgericht und Kantonsgericht
+
+| 9 | Erläuterung eines Entscheides | 100.- | bis | 900.- |
+|---|---|---|---|---|
+| 10 | Beweismassnahmen ausserhalb eines Verfahrens des betreffenden Gerichtes | 60.- | bis | 1 500.- |
+
+11 Wird ein Verfahren abgeschrieben, so kann die Gebühr unter den Mindestansatz herabgesetzt werden.
+
+12 Für Hinterlegungen gilt der Tarif für Notare und Grundbuchverwalter.
+
+# VI. Schlussbestimmung
+
+###### § 36[^34]
+
+<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
+<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^35]
+
+[^1]: GS 16-638 mit Änderungen vom 20. August 1979 (GS 17-157), vom 11. Dezember 1984 (GS 17-518), vom 18. Dezember 1990 (GS 18-75), vom 1. Dezember 1992 (GS 18-288), vom 29. November 1994 (GS 18-517), vom 17. Dezember 1996 (GS 19-172), vom 14. Dezember 1999 (GS 19-478), vom 10. Dezember 2002 (Abl 2002 2133), vom 2. Dezember 2003 (Abl 2003 1983) und vom 7. Dezember 2004 (Abl 2004 2099).
+[^2]: In der Fassung gemäss § 240 ZPO (GS 16-563).
+[^3]: Abs. 2 neu eingefügt am 18. Dezember 1990. In Kraft getreten am 1. Januar 1991.
+[^4]: Abs. 1 in der Fassung vom 18. Dezember 1990 und Abs. 2 in der Fassung vom 1. Dezember 1992.
+[^5]: Abs. 1 und 3 in der Fassung vom 11. Dezember 1984, Abs. 2 in der Fassung vom und Abs. 4 neu eingefügt am 2. Dezember 2003.
+[^6]: Fassung vom 14. Dezember 1999.
+[^7]: Abs. 2 und 3 in der Fassung vom 11. Dezember 1984.
+[^8]: Überschrift in der Fassung vom 29. November 1994, Abs. 1 in der Fassung vom 7. Dezember 2004 und Abs. 2 in der Fassung vom 1. Dezember 1992.
+[^9]: Fassung vom 7. Dezember 2004.
+[^10]: Fassung vom 7. Dezember 2004.
+[^11]: Überschrift und Abs. 3 (neu) in der Fassung vom 18. Dezember 1990; Abs. 1 in der Fassung vom 2. Dezember 2003.
+[^12]: Fassung vom 1. Dezember 1992.
+[^13]: Nr. 1 in der Fassung vom 1. Dezember 1992 und Nr. 2 aufgehoben am 17. Dezember 1996.
+[^14]: Neu eingefügt am 2. Dezember 2003.
+[^15]: Die bisherigen Nrn. 3 und 4 wurden in der Fassung vom 17. Dezember 1996 zu Nrn. 2 und 3.
+[^16]: Nr. 5 in der Fassung vom 14. Dezember 1999, Nrn. 6 bis 14 in der Fassung vom 1. Dezember 1992 und Nr. 4 neu eingefügt am 17. Dezember 1996.
+[^17]: Nr. 17 in der Fassung vom 1. Dezember 1992 und Nr. 16 in der Fassung vom 17. Dezember 1996.
+[^18]: Die bisherige Nr. 17 wird neu Nr. 18 (Änderung vom 18. Dezember 1990).
+[^19]: Die bisherige Nr. 18 wird neu Nr. 19 (Änderung vom 18. Dezember 1990).
+[^20]: Fassung vom 7. Dezember 2004.
+[^21]: In der Fassung vom 1. Dezember 1992.
+[^22]: Nrn. 24 und 25 in der Fassung vom 1. Dezember 1992.
+[^23]: Nrn. 27 bis 31 in der Fassung vom 1. Dezember 1992.
+[^24]: Nrn. 2, 8, 9, 11, 12 und 14 in der Fassung vom 1. Dezember 1992, Nrn. 5, 7 und 13 in der Fassung vom 17. Dezember 1996 und Nrn. 1, 3, 4, 6 und 10 in der Fassung vom 7. Dezember 2004.
+[^25]: Nr. 18 in der Fassung vom 18. Dezember 1990 und Nrn. 15-17 in der Fassung vom 1. Dezember 1992.
+[^26]: Die bisherigen Nrn. 18 und 19 werden neu zu Nrn. 19 und 20 (Änderung vom 8. Dezember 1990). Nr. 20 aufgehoben am 14. Dezember 1999.
+[^27]: In der Fassung vom 18. Dezember 1990.
+[^28]: In der Fassung vom 11. Dezember 1984.
+[^29]: In der Fassung vom 14. Dezember 1999.
+[^30]: In der Fassung vom 1. Dezember 1992.
+[^31]: Nr. 5 in der Fassung vom 18. Dezember 1990; Nrn. 4 und 6 in der Fassung vom 7. Dezember 2004.
+[^32]: Nrn. 7 und 8 in der Fassung vom 7. Dezember 2004.
+[^33]: Nrn. 11 und 12 in der Fassung vom 18. Dezember 1990, Nr. 10 in der Fassung vom 1. Dezember 1992 und Nr. 9 in der Fassung vom 17. Dezember 1996.
+[^34]: In der Fassung vom 11. Dezember 1994.
+[^35]: Änderungen vom 10. Dezember 2002 sind am 1. Januar 2003 (Abl 2002 2134), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1984) und vom 7. Dezember 2004 am 1. Januar 2005 (Abl 2004 2100) in Kraft getreten.
