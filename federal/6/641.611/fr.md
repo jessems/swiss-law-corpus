@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393"
 title: "Ordonnance du 20 novembre 1996 sur l'imposition des huiles minérales (Oimpmin)"
 short: "Oimpmin"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20020101-fr-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20020801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’imposition des huiles minérales
 641.611
 
 (Oimpmin)
-du 20 novembre 1996 (Etat le 4 septembre 2001)
+du 20 novembre 1996 (Etat le 30 juillet 2002)
 
 Le Conseil fédéral suisse,
 vu la loi du 21 juin 19961 sur l’imposition des huiles minérales (loi),
@@ -303,12 +303,12 @@ Tarif de l’impôt sur les huiles minérales
 numéro du tarif des douanes applicable à cette marchandise.
 2 Le taux de 11 fr. 90 par 1000 kg de gazole du numéro 2710.19999 du tarif des
 
-douanes correspond à 9 fr. 90 par 1000 l à 15 C.
+douanes correspond à 9 fr. 90 par 1000 l à 15° C.
 Art. 19
 
 Surtaxe sur les huiles minérales
 
-La surtaxe sur les huiles minérales de 300 francs par 1000 l à 15 C pour le gaz naturel et les autres hydrocarbures gazeux des numéros 2711.2110 et 2910 du tarif des
+La surtaxe sur les huiles minérales de 300 francs par 1000 l à 15° C pour le gaz naturel et les autres hydrocarbures gazeux des numéros 2711.2110 et 2910 du tarif des
 douanes correspond à 399 fr. 30 par 1000 kg.
 
 Section 2: Impôt différencié selon l’emploi de la marchandise
@@ -351,20 +351,26 @@ d’une copie de l’attestation mentionnée à l’art. 20, al. 3, établie au 
 
 Art. 22
 
-Simplification de la procédure
+Procédure10
 
-Pour autant que la sécurité fiscale soit assurée, la Direction générale des douanes
+1 Pour autant que la sécurité fiscale soit assurée, la Direction générale des douanes
+
 peut prévoir que l’allégement fiscal sera accordé sans la procédure mentionnée aux
 art. 20 et 21 pour certaines marchandises et pour certains emplois.
+2 Le Département peut exiger l’imposition au taux supérieur et accorder le remboursement de l’impôt une fois que l’utilisation bénéficiant de l’allégement est établie.11
+
 Art. 23
 
-Comptabilité-matières
+Obligation de tenir une comptabilité et de fournir des preuves12
 
 1 Quiconque livre de l’huile de chauffage extra-légère ou d’autres marchandises im-
 
 posées au taux inférieur doit tenir une comptabilité sur les entrées, sur les sorties, sur
 la consommation propre et sur les stocks. Pour chaque opération doivent apparaître
 la date, la quantité et le genre de marchandise et, pour les sorties, le destinataire.
+1bis Si l’utilisation ou la livraison ne sont prouvées ni par des factures, ni par des
+
+bulletins de livraison, ni par une comptabilité-matières, ni par des relevés de la consommation (contrôles de la consommation), le taux supérieur est applicable.13
 2 L’inventaire des stocks et l’ouverture de la comptabilité-matières avec les stocks
 constatés doivent être effectués une fois par an.
 
@@ -378,6 +384,13 @@ posées au taux inférieur doit faire figurer une réserve d’emploi dans les b
 livraison et dans les factures.
 2 La réserve d’emploi a la teneur suivante:
 
+10
+11
+12
+13
+
+6
+
 a.
 
 pour l’huile de chauffage: «Cette huile de chauffage a été imposée à un taux
@@ -390,7 +403,16 @@ b.
 pour les autres marchandises: «Cette marchandise a été imposée à un taux de
 faveur; elle ne peut dès lors être utilisée qu’aux fins indiquées dans la déclaration de garantie ou dans la désignation de l’emploi figurant dans la facture.»
 
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002 (RO 2002 2084).
+Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 2084).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002 (RO 2002 2084).
+Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 2084).
+
+Imposition des huiles minérales - O
+
 Art. 25
+
+641.611
 
 Huile de chauffage extra-légère
 
@@ -398,12 +420,6 @@ Huile de chauffage extra-légère
 
 ou pouvant être relié à un moteur à combustion.
 2 L’huile de chauffage extra-légère qui se trouve dans un tel récipient est réputée utilisée en violation du droit.
-
-6
-
-Imposition des huiles minérales - O
-
-641.611
 
 Chapitre 3: Exonérations
 Section 1:
@@ -420,7 +436,7 @@ les missions diplomatiques à Berne;
 
 b.
 
-les organisations internationales ayant leur siège en Suisse, qui sont mentionnées dans l’annexe de l’ordonnance du 13 novembre 198510 concernant
+les organisations internationales ayant leur siège en Suisse, qui sont mentionnées dans l’annexe de l’ordonnance du 13 novembre 198514 concernant
 les privilèges douaniers des organisations internationales, des Etats dans
 leurs relations avec ces organisations et des missions spéciales d’Etats étrangers;
 
@@ -466,16 +482,8 @@ l’étranger;
 
 m. les chefs et les membres de missions spéciales, pour autant que leur rang soit
 équivalent à celui des membres du personnel diplomatique.
-2 Les missions, les organisations et les personnes citées à l’al. 1 ont droit à de l’huile
 
-de chauffage extra-légère exonérée de l’impôt pour autant qu’elles la consomment
-dans des immeubles utilisés exclusivement par elles-mêmes.
-3 Les membres de la famille qui font partie du ménage d’une personne mentionnée à
-
-l’al. 1 et qui sont porteurs d’une pièce de légitimation de la même catégorie ont
-également droit à du carburant exonéré de l’impôt.
-
-10
+14
 
 RS 631.145.0
 
@@ -485,6 +493,14 @@ RS 631.145.0
 
 Impôts
 
+2 Les missions, les organisations et les personnes citées à l’al. 1 ont droit à de l’huile
+
+de chauffage extra-légère exonérée de l’impôt pour autant qu’elles la consomment
+dans des immeubles utilisés exclusivement par elles-mêmes.
+3 Les membres de la famille qui font partie du ménage d’une personne mentionnée à
+
+l’al. 1 et qui sont porteurs d’une pièce de légitimation de la même catégorie ont
+également droit à du carburant exonéré de l’impôt.
 4 N’ont pas droit à du carburant exonéré de l’impôt ni à de l’huile de chauffage extra-légère exonérée de l’impôt les personnes:
 
 a.
@@ -550,7 +566,13 @@ Echantillons
 Sont réputés échantillons d’analyse exonérés de l’impôt les échantillons qui n’ont
 pas de valeur intrinsèque en raison de leur insignifiance et qui servent à analyser la
 qualité, la composition et les propriétés de la marchandise.
+8
+
+Imposition des huiles minérales - O
+
 Art. 30
+
+641.611
 
 Disparition de marchandises
 
@@ -558,13 +580,6 @@ Disparition de marchandises
 
 des douanes l’exonération de ces marchandises visées à l’art. 17, al. 1, let. c, de la
 loi.
-
-8
-
-Imposition des huiles minérales - O
-
-641.611
-
 2 La demande doit indiquer les conclusions, les motifs, les moyens de preuve et les
 
 justificatifs et porter la signature du requérant; celui-ci y joindra les pièces tenant
@@ -591,7 +606,7 @@ Ravitaillement d’aéronefs
 
 1 Les carburants qui, sur des aérodromes douaniers au sens de l’art. 12 de l’ordon-
 
-nance douanière du 7 juillet 195011 sur la navigation aérienne, servent à ravitailler
+nance douanière du 7 juillet 195015 sur la navigation aérienne, servent à ravitailler
 des aéronefs engagés dans le trafic de lignes, sont exonérés de l’impôt à condition
 qu’ils soient utilisés:
 a.
@@ -626,15 +641,9 @@ accorde la réciprocité.
 
 avec des travaux de maintenance, de réparation et de transformation dans des ateliers
 suisses avant leur envol à destination de l’étranger est exonéré d’impôt. Le pétrole
-pour avions destiné à tester les réacteurs sur le banc d’essai est imposé à un taux de
-faveur; le Département fixe le taux de l’impôt.12
-
-11
-12
+15
 
 RS 631.254.1
-Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3135).
 
 9
 
@@ -642,7 +651,10 @@ Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 
 
 Impôts
 
+pour avions destiné à tester les réacteurs sur le banc d’essai est imposé à un taux de
+faveur; le Département fixe le taux de l’impôt.16
 4 Seul est réputé vol à destination de l’étranger le vol où l’aéronef se pose sur un aérodrome étranger.
+5 Le Département définit la procédure régissant l’exonération.17
 
 Art. 34
 
@@ -691,7 +703,14 @@ les conditions d’octroi ne sont plus remplies.
 l’al. 3, let. a et b, et si leur production totale excède 5 millions de litres d’équivalent
 diesel, le Département exonère de l’impôt les divers requérants proportionnellement.
 
+16
+17
+
 10
+
+Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 3135).
+Introduit par le ch. I de l'O du 3 juillet 2002 (RO 2002 2084).
 
 Imposition des huiles minérales - O
 
@@ -873,9 +892,15 @@ Chapitre 5: Remboursements de l’impôt
 Section 1: Dispositions générales
 Art. 46
 
-Conservation des justificatifs
+Obligation de conserver les justificatifs et de fournir des preuves18
 
-Le bénéficiaire doit conserver pendant cinq ans toutes les pièces prouvant l’allégement fiscal et les présenter sur demande à l’autorité fiscale.
+1 Le bénéficiaire doit conserver pendant cinq ans toutes les pièces prouvant l’allége-
+
+ment fiscal et les présenter sur demande à l’autorité fiscale.
+2 Si la personne ayant droit à l’allégement n’est pas en mesure de prouver de la
+manière prescrite quelles quantités de carburant elle a utilisées à des fins bénéficiant
+de l’allégement, elle n’a droit à aucun remboursement. 19
+
 Art. 47
 
 Montants non remboursés
@@ -891,15 +916,22 @@ suivent la clôture annuelle des comptes, sauf dans les cas mentionnés à l’a
 al. 1, de la loi.
 2 Il n’existe pas de droit au remboursement de l’impôt pour les marchandises ayant
 été consommées plus de deux ans avant la présentation de la demande.
-3 La Direction générale des douanes peut, dans un cas d’espèce, prévoir le rembour-
 
-sement de l’impôt pour des marchandises consommées antérieurement si le requérant n’a pas observé le délai sans qu’il y ait eu faute de sa part ou au cas où le paiement de l’impôt constituerait pour lui une rigueur excessive.
+18
+19
+
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002 (RO 2002 2084).
+Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 2084).
 
 13
 
 641.611
 
 Impôts
+
+3 La Direction générale des douanes peut, dans un cas d’espèce, prévoir le rembour-
+
+sement de l’impôt pour des marchandises consommées antérieurement si le requérant n’a pas observé le délai sans qu’il y ait eu faute de sa part ou au cas où le paiement de l’impôt constituerait pour lui une rigueur excessive.
 
 Section 2:
 Remboursement de l’impôt aux entreprises de transport
@@ -956,19 +988,19 @@ Conditions formelles
 douanes sur formulaire officiel.
 2 Elles peuvent porter sur la consommation de un à douze mois.
 
+14
+
+Imposition des huiles minérales - O
+
+641.611
+
 Section 3:
 Remboursement de l’impôt pour les vapeurs d’hydrocarbures
 Art. 52
 
 Installations
 
-Les dispositions de cette section ne sont applicables que si les installations de transbordement de carburants et de récupération de carburants liquides à partir des va14
-
-Imposition des huiles minérales - O
-
-641.611
-
-peurs d’hydrocarbures provenant dudit transbordement sont conformes aux dispositions de l’ordonnance du 16 décembre 198513 sur la protection de l’air.
+Les dispositions de cette section ne sont applicables que si les installations de transbordement de carburants et de récupération de carburants liquides à partir des vapeurs d’hydrocarbures provenant dudit transbordement sont conformes aux dispositions de l’ordonnance du 16 décembre 198520 sur la protection de l’air.
 Art. 53
 
 Conditions du remboursement
@@ -1018,15 +1050,7 @@ Obligation de tenir un contrôle
 L’entrepositaire agréé doit tenir un contrôle des heures de marche de l’installation
 de récupération à l’intention de l’autorité fiscale.
 
-Section 4:
-Remboursement de l’impôt pour les marchandises réacheminées vers
-un entrepôt agréé
-Art. 57
-L’entrepositaire agréé doit demander par écrit à la Direction générale des douanes le
-remboursement visé à l’art. 18, al. 1, let. b, de la loi. Il joindra à sa demande les
-moyens de preuve, en particulier ceux qui concernent les marchandises sorties de
-l’entrepôt, l’imposition et le réentreposage de la marchandise dans l’entrepôt agréé.
-13
+20
 
 RS 814.318.142.1
 
@@ -1035,6 +1059,15 @@ RS 814.318.142.1
 641.611
 
 Impôts
+
+Section 4:
+Remboursement de l’impôt pour les marchandises réacheminées vers
+un entrepôt agréé
+Art. 57
+L’entrepositaire agréé doit demander par écrit à la Direction générale des douanes le
+remboursement visé à l’art. 18, al. 1, let. b, de la loi. Il joindra à sa demande les
+moyens de preuve, en particulier ceux qui concernent les marchandises sorties de
+l’entrepôt, l’imposition et le réentreposage de la marchandise dans l’entrepôt agréé.
 
 Section 5: Remboursement de l’impôt aux agriculteurs
 Art. 58
@@ -1094,8 +1127,11 @@ demande conformément aux instructions de la Direction générale des douanes.
 2 Les offices communaux de la culture des champs:
 
 a.
+16
 
 vérifient que les demandes sont remplies en bonne et due forme;
+
+Imposition des huiles minérales - O
 
 b.
 
@@ -1109,18 +1145,14 @@ d.
 
 transmettent les demandes à la Direction générale des douanes.
 
+641.611
+
 3 Les offices communaux de la culture des champs sont habilités à effectuer des
 
 contrôles chez les requérants.
 4 Le Département fixe les indemnités versées aux offices communaux de la culture
 
 des champs en contrepartie de leur collaboration.
-
-16
-
-Imposition des huiles minérales - O
-
-641.611
 
 Section 6: Remboursement de l’impôt aux sylviculteurs
 Art. 61
@@ -1167,6 +1199,12 @@ Procédure de remboursement
 des douanes au moyen du formulaire officiel.
 2 Elles portent sur l’année civile écoulée ou sur l’exercice forestier écoulé; la situation de l’exploitation le dernier jour du sixième mois est déterminante.
 
+17
+
+641.611
+
+Impôts
+
 Section 7: Remboursement de l’impôt aux pêcheurs professionnels
 Art. 63
 
@@ -1186,14 +1224,9 @@ Conditions matérielles
 2 Il doit avoir utilisé le carburant pour propulser des bateaux de pêche utilisés pour
 
 la pêche.
+3 Il doit prouver quelles quantités de carburant ont été utilisées par lui à des fins bé-
 
-17
-
-641.611
-
-Impôts
-
-3 Il doit prouver quelles quantités de carburant ont été utilisées par lui à des fins bénéficiant de l’allégement fiscal; il doit à cet effet tenir des relevés sur la consommation (contrôles de la consommation).
+néficiant de l’allégement fiscal; il doit à cet effet tenir des relevés sur la consommation (contrôles de la consommation).
 4 Les contrôles de la consommation doivent:
 
 a.
@@ -1223,13 +1256,20 @@ douanes au moyen du formulaire officiel.
 
 Section 8: Autres remboursements de l’impôt
 Art. 66
-1 Quiconque utilise des marchandises pour lesquelles le Département prévoit un
+1 Quiconque utilise des marchandises pour lesquelles le Département, se fondant sur
 
-remboursement de l’impôt en vertu de l’article 18, 3e alinéa, de la loi doit tenir des
-relevés (contrôles de la consommation) sur les entrées, les sorties, la consommation
-et les stocks.
+l’art. 18, al. 3, de la loi ou sur l’art. 22, al. 2, de laprésente ordonnance, prévoit le
+remboursement de l’impôt, doit prouver les quantités qui ont été utilisées à des fins
+bénéficiant de l’allégement; à cet effet, il doit tenir des relevés (contrôles de la con-
+
+18
+
+Imposition des huiles minérales - O
+
+641.611
+
+sommation) sur les entrées, les sorties, la consommation et les stocks de marchandises. 21
 2 Les demandes de remboursement doivent être remises à la Direction générale des
-
 douanes. Elles peuvent porter sur la consommation ou sur l’emploi des marchandises de un à douze mois.
 3 La Direction générale des douanes prescrit la forme des contrôles de la consom-
 
@@ -1243,13 +1283,7 @@ Raffineries de pétrole
 
 Les raffineries de pétrole sont des établissements qui transforment des marchandises
 du numéro 2709 du tarif des douanes et dans lesquels des marchandises non imposées visées par la loi peuvent être entreposées.
-18
-
-Imposition des huiles minérales - O
-
 Art. 68
-
-641.611
 
 Etablissements de fabrication
 
@@ -1287,6 +1321,16 @@ Dépôts francs
 Les dépôts francs sont des dépôts et des accumulateurs de gaz naturel dans lesquels
 des commerçants entreposent pour une durée indéterminée des marchandises non
 imposées visées par la loi.
+
+21
+
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002 (RO 2002 2084).
+
+19
+
+641.611
+
+Impôts
 
 Section 2:
 Conditions techniques que doivent remplir les entrepôts agréés
@@ -1326,12 +1370,6 @@ pompe servant à ravitailler les véhicules et les machines ni la pompe à combu
 g.
 
 l’installation de raffinage.
-
-19
-
-641.611
-
-Impôts
 
 2 Les réservoirs, même mobiles, doivent:
 
@@ -1376,13 +1414,19 @@ dernier, les résultats des compteurs doivent pouvoir être traités manuellemen
 
 a.
 
+20
+
 dans certains cas renoncer à appliquer certaines exigences ou accorder des
 délais à ceux qui doivent les remplir tant que la sécurité fiscale est assurée;
+
+Imposition des huiles minérales - O
+
+641.611
 
 b.
 
 autoriser qu’il ne soit pas fait usage de compensateurs de température, que
-soit mesurée la température de la marchandise qui s’écoule et que son volume soit automatiquement converti par l’ordinateur en litres à 15 C.
+soit mesurée la température de la marchandise qui s’écoule et que son volume soit automatiquement converti par l’ordinateur en litres à 15° C.
 
 Art. 71
 
@@ -1406,13 +1450,6 @@ Demande
 1 L’autorisation conférant le statut d’entrepôt agréé doit être demandée à la Direc-
 
 tion générale des douanes.
-
-20
-
-Imposition des huiles minérales - O
-
-641.611
-
 2 Doivent être jointes à la demande toutes les pièces importantes, en particulier:
 
 a.
@@ -1457,6 +1494,11 @@ si la sécurité fiscale est assurée;
 c.
 
 si des sûretés adéquates sont fournies pour l’impôt et pour les autres redevances.
+21
+
+641.611
+
+Impôts
 
 2 L’autorisation est incessible.
 3 Le résultat de la demande est notifié à l’intéressé par une décision.
@@ -1481,13 +1523,6 @@ agréé, il doit en informer la Direction générale des douanes, par écrit, tr
 préalable. Tel est également le cas s’il renonce au statut d’entrepôt agréé pour une
 partie de l’entrepôt.
 2 La renonciation prend effet à la fin d’un mois.
-
-21
-
-641.611
-
-Impôts
-
 3 Aucun entrepôt agréé ne peut être autorisé au même endroit pendant le délai d’un
 
 an en faveur d’un entrepositaire agréé qui a renoncé à l’autorisation. Le délai de carence court à compter du jour où la renonciation est effective.
@@ -1520,6 +1555,12 @@ Naissance de la créance fiscale en cas d’expiration de l’autorisation
 La créance fiscale naît au moment où l’autorisation conférant le statut d’entrepôt
 agréé expire.
 
+22
+
+Imposition des huiles minérales - O
+
+641.611
+
 Section 4: Surveillance des entrepôts agréés
 Art. 78
 
@@ -1549,9 +1590,6 @@ Comptabilité-matières
 1 Les entrepositaires agréés doivent tenir, pour toutes les marchandises, des relevés
 
 sur:
-
-22
-
 a.
 
 les entrées;
@@ -1562,8 +1600,6 @@ les sorties, y compris la consommation propre, les pertes de fabrication,
 l’énergie de production, les gaz brûlés dans la torche, les échantillons pour
 analyses, les boues;
 
-Imposition des huiles minérales - O
-
 c.
 
 la fabrication, l’extraction ou la production;
@@ -1571,8 +1607,6 @@ la fabrication, l’extraction ou la production;
 d.
 
 les stocks.
-
-641.611
 
 2 Les relevés doivent contenir les indications suivantes:
 
@@ -1597,7 +1631,7 @@ a.
 
 b.
 
-être établie en litres à 15 C pour les marchandises dont la base de calcul est
+être établie en litres à 15° C pour les marchandises dont la base de calcul est
 exprimée en volume;
 
 c.
@@ -1608,6 +1642,12 @@ exprimée en masse;
 d.
 
 être tenue à jour au fur et à mesure et bouclée à la fin de chaque mois civil;
+
+23
+
+641.611
+
+Impôts
 
 e.
 
@@ -1629,6 +1669,7 @@ Stocks et inventaire
 
 autres stocks constatés de manière appropriée.
 2 Les quantités manquantes et les excédents doivent faire l’objet de relevés et de
+
 constats.
 3 La comptabilité-matières est ouverte périodiquement, mais au moins le 1er janvier,
 avec les stocks constatés visés à l’al. 1.
@@ -1643,13 +1684,6 @@ Rapports
 
 lité-matières pour le 12e jour du mois suivant, selon les instructions données par la
 Direction générale des douanes.
-
-23
-
-641.611
-
-Impôts
-
 2 Les rapports doivent:
 
 a.
@@ -1660,7 +1694,7 @@ b.
 
 contenir toutes les indications requises pour le contrôle de la taxation et pour
 la surveillance fiscale, qui servent notamment à surveiller le trafic des marchandises non imposées, à exécuter les mesures d’approvisionnement du
-pays (art. 7 de l’O du 6 juillet 198314 sur la constitution de réserves obligatoires de carburants et combustibles liquides), et à établir les statistiques;
+pays (art. 7 de l’O du 6 juillet 198322 sur la constitution de réserves obligatoires de carburants et combustibles liquides), et à établir les statistiques;
 
 c.
 
@@ -1675,6 +1709,16 @@ Entreposeurs
 
 Les entreposeurs qui exécutent des tâches de la présente section sur ordre et sous la
 responsabilité d’entrepositaires agréés doivent établir séparément les comptabilitésmatières et les rapports pour chaque entrepositaire agréé.
+
+22
+
+24
+
+RS 531.215.41
+
+Imposition des huiles minérales - O
+
+641.611
 
 Section 6:
 Entrepôts de réserves obligatoires en dehors des raffineries de pétrole
@@ -1702,18 +1746,7 @@ Instructions destinées à la Carbura
 
 La Direction générale des douanes édicte, après avoir entendu la Carbura, des instructions sur l’exécution de la législation sur l’imposition des huiles minérales dans
 les entrepôts de réserves obligatoires. Elle règle en particulier les procédures administratives et les exigences techniques concernant les équipements des entrepôts.
-
-14
-
-24
-
-RS 531.215.41
-
-Imposition des huiles minérales - O
-
 Art. 87
-
-641.611
 
 Autres stocks obligatoires
 
@@ -1738,6 +1771,12 @@ Obligations de l’entrepositaire et de l’importateur
 
 et marquer l’huile de chauffage extra-légère, conformément aux dispositions de
 l’art. 90.
+25
+
+641.611
+
+Impôts
+
 2 Les importateurs doivent, avant la naissance de la créance fiscale, colorer et mar-
 
 quer l’huile de chauffage extra-légère importée, conformément aux dispositions de
@@ -1746,7 +1785,7 @@ Art. 90
 
 Substances et proportions du mélange
 
-1 Par 1000 litres à 15
+1 Par 1000 litres à 15°
 
 C, l’huile de chauffage extra-légère doit contenir, uniformément répartis, au moins:
 a.
@@ -1755,11 +1794,8 @@ a.
 6,3 g de N-(tridécyl)-1-[[2-méthyl-4-[(2méthylphényl)azo]phényl]azo]naphthyl-2-amine,ou encore
 un mélange de ces colorants produisant un effet équivalent; et
 
-b.
-
-4,6 g de N-éthyl-N-[2-(1-isobutoxyéthoxy)éthyl]-azobenzène-4-amine.
-
-2 Les dosages peuvent être dépassés d’au maximum 20 %.
+b.23 6,0 g de N-éthyl-N-[2-(1-isobutoxyéthoxy)éthyl]-4-(phénylazo)aniline.
+2 ... 24
 
 Art. 91
 
@@ -1768,17 +1804,19 @@ Mélanges lors de la livraison
 1 Il est interdit de mélanger de l’huile de chauffage extra-légère et des autres huiles
 
 minérales transportées sur le même véhicule dans diverses chambres.
-
-25
-
-641.611
-
-Impôts
-
 2 Les mélanges avec des quantités restées dans les conduites, dans la robinetterie et
 
 dans le tuyau de ravitaillement ou dans certaines de ces parties sont tolérés s’il n’en
 résulte aucun avantage fiscal.
+3 Si de l’huile de chauffage extra-légère se trouve dans les conduites, la robinetterie
+et le tuyau de ravitaillement ou dans certaines de ces parties, les parties en question
+doivent être rincées.25
+4 Si le rinçage est effectué avec du carburant imposé, l’impôt peut être remboursé; le
+
+montant à rembourser est calculé sur la base de la différence entre le taux d’impôt
+applicable aux carburants et celui applicable aux produits destinés à d’autres fins,
+ainsi que sur la base de la quantité utilisée, preuve à l’appui. La procédure est régie
+par l’art. 66, al. 2 et 3.26
 Art. 92
 
 Mélanges dans les entrepôts agréés
@@ -1790,9 +1828,25 @@ minérales dans un entrepôt agréé.
 
 a.
 
+23
+24
+25
+26
+
+26
+
 si la part des genres d’huiles minérales ajoutées n’excède pas 0,5 % du volume du mélange, et
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002 (RO 2002 2084). Voir aussi l’al. 1
+des disp. trans. de cette modification, à la fin du présent texte.
+Abrogé par le ch. I de l'O du 3 juillet 2002 (RO 2002 2084).
+Introduit par le ch. I de l'O du 3 juillet 2002 (RO 2002 2084).
+Introduit par le ch. I de l'O du 3 juillet 2002 (RO 2002 2084).
+
+Imposition des huiles minérales - O
 
 b.
+
+641.611
 
 s’il n’en résulte aucun avantage fiscal.
 
@@ -1832,13 +1886,7 @@ Demande d’homologation
 par écrit à la Direction générale des douanes.
 2 La demande doit être accompagnée d’une présentation schématique et d’une description précise du dispositif de coloration et de marquage et de son fonctionnement.
 
-26
-
-Imposition des huiles minérales - O
-
 Art. 95
-
-641.611
 
 Homologation des doseurs
 
@@ -1861,10 +1909,17 @@ de l’huile de chauffage extra-légère;
 d.
 
 sont équipés de contrôleurs d’écoulement ou de dispositifs techniques ayant
-la même fonction, qui arrêtent ou qui bloquent les pompes et autres dispositifs destinés au chargement lors du chargement de la remise ou du recensement quantitatif spécial d’huile de chauffage extra-légère si le processus de
+la même fonction, qui arrêtent ou qui bloquent les pompes et autres dispositifs destinés au chargement lors du chargement de la remise ou du recense-
+
+27
+
+641.611
+
+Impôts
+
+ment quantitatif spécial d’huile de chauffage extra-légère si le processus de
 coloration et de marquage est interrompu; ils peuvent comporter des dispositifs permutant sur un compteur destiné à une autre huile minérale (p. ex. à
 du diesel) si le processus de coloration et de marquage est interrompu;
-
 e.
 
 sont munis d’avertisseurs acoustique et optique signalant les dérangements
@@ -1905,13 +1960,6 @@ du gazole et ce, même si le récipient d’entreposage a atteint la limite maxi
 remplissage.
 2 L’homologation est délivrée par écrit. Elle est révoquée si l’une des exigences
 mentionnées à l’al 1 n’est plus satisfaite.
-
-27
-
-641.611
-
-Impôts
-
 3 Toute modification envisagée affectant des mélangeurs, des émulseurs et autres
 dispositifs analogues homologués doit être préalablement annoncée par écrit à la Direction générale des douanes et autorisée par cette dernière.
 
@@ -1925,6 +1973,12 @@ Demande
 autorisation de la Direction générale des douanes. Ils doivent l’avoir demandée au
 plus tard huit semaines avant de commencer à colorer et à marquer l’huile de chauffage extra-légère.
 2 Doivent être jointes à la demande:
+
+28
+
+Imposition des huiles minérales - O
+
+641.611
 
 a.
 
@@ -1967,9 +2021,6 @@ Conditions d’octroi de l’autorisation
 1 La Direction générale des douanes autorise l’entrepositaire agréé à procéder à la
 
 coloration et au marquage:
-
-28
-
 a.
 
 si le dispositif de coloration et de marquage est homologué;
@@ -1977,10 +2028,6 @@ si le dispositif de coloration et de marquage est homologué;
 b.
 
 si le dispositif de coloration et de marquage est conçu, monté et utilisé conformément à l’homologation;
-
-Imposition des huiles minérales - O
-
-641.611
 
 c.
 
@@ -2007,6 +2054,12 @@ si la fiabilité de l’entrepositaire agréé envers le fisc ne laisse aucun do
 a.
 
 autoriser des serrures d’entreprise au lieu des serrures officielles;
+
+29
+
+641.611
+
+Impôts
 
 b.
 
@@ -2054,16 +2107,12 @@ annoncer immédiatement à la Direction générale des douanes tout dérangement
 
 2 En cas de dérangement selon le al. 1, let. e, la Direction générale des douanes peut:
 
+30
+
 a.
 
 ordonner des mesures de surveillance supplémentaires pour le maintien de
 l’exploitation;
-
-29
-
-641.611
-
-Impôts
 
 b.
 
@@ -2075,6 +2124,10 @@ c.
 renoncer à la coloration et au marquage subséquents et autoriser qu’elle soit
 utilisée en tant qu’huile de chauffage extra-légère si la coloration et le marquage subséquents ne sauraient raisonnablement être imposés pour des motifs économiques, si des avantages fiscaux sont exclus et si la sécurité fiscale
 est préservée.
+
+Imposition des huiles minérales - O
+
+641.611
 
 Chapitre 8: Transport de marchandises non imposées
 Art. 101
@@ -2098,7 +2151,7 @@ l’expéditeur, le destinataire, l’entrepôt ou le bureau de douane de destin
 b.
 
 le moyen de transport utilisé, le genre de marchandise selon tarif de l’impôt
-sur les huiles minérales, la quantité (en litres à 15 C pour les marchandises
+sur les huiles minérales, la quantité (en litres à 15° C pour les marchandises
 mesurées en fonction du volume et en kilogrammes pour les marchandises
 mesurées en fonction de la masse);
 
@@ -2115,8 +2168,6 @@ Procédure
 
 1 La procédure régissant le transport de marchandises non imposées commence:
 
-30
-
 a.
 
 pour les marchandises importées: à l’instant où le bureau de douane accepte
@@ -2126,10 +2177,6 @@ b.
 
 pour les autres marchandises: à l’instant où la marchandise quitte l’entrepôt
 agréé et où le bulletin d’accompagnement est intégralement rempli et signé.
-
-Imposition des huiles minérales - O
-
-641.611
 
 2 La procédure prend fin:
 
@@ -2147,7 +2194,13 @@ la quantité totale est comptabilisée en bonne et due forme dans la comptabilit
 la Carbura dans le bulletin d’accompagnement. L’entrée d’autres stocks obligatoires
 (art. 87) doit être attestée par l’Association suisse des importateurs d’huiles de graissage.
 
+31
+
+641.611
+
 Art. 103
+
+Impôts
 
 Délais
 
@@ -2184,13 +2237,6 @@ Transport de marchandises non imposées livrées
 1 Pour le transport de marchandises non imposées livrées dans le cadre des relations
 
 diplomatiques et consulaires et pour le transport de carburants servant au ravitaillement d’aéronefs, l’entrepositaire agréé procédant à l’expédition ou l’importateur établit un bulletin d’accompagnement.
-
-31
-
-641.611
-
-Impôts
-
 2 La procédure visée à l’al. 1:
 
 a.
@@ -2210,7 +2256,13 @@ Art. 107
 Marchandises importées en exonération totale ou partielle des droits
 
 Les personnes assujetties à l’impôt doivent remettre une déclaration fiscale à la Direction générale des douanes avant de céder ou d’utiliser les marchandises mentionnées aux art. 44 et 45 de la loi.
+32
+
+Imposition des huiles minérales - O
+
 Art. 108
+
+641.611
 
 Marchandises se trouvant dans des entrepôts agréés
 
@@ -2221,7 +2273,7 @@ les réservoirs et constater de manière appropriée les autres stocks; la compt
 2 Les marchandises qui, avant l’entrée en vigueur de la loi, ont été importées sous
 
 acquit-à-caution conformément à l’art. 41 de la loi fédérale du 1er octobre 1925 sur
-les douanes15 et placées dans un entrepôt agréé doivent être reprises dans la comptabilité-matières. L’entrepositaire agréé demandera la décharge de l’acquit-à-caution à
+les douanes27 et placées dans un entrepôt agréé doivent être reprises dans la comptabilité-matières. L’entrepositaire agréé demandera la décharge de l’acquit-à-caution à
 la Direction générale des douanes.
 3 Les marchandises se trouvant dans des dépôts francs antérieurement réputés sis à
 
@@ -2240,22 +2292,8 @@ en dehors des raffineries et des dépôts francs
 1 Les marchandises qui, avant l’entrée en vigueur de la loi, ont été importées sous
 
 acquit-à-caution conformément à l’art. 41 de la loi fédérale du 1er octobre 1925 sur
-les douanes16 et qui sont entreposées en dehors des raffineries ou des dépôts francs
-sous la surveillance de la Carbura doivent être reprises dans la comptabilité-
-
-15
-16
-
-32
-
-RS 631.0
-RS 631.0
-
-Imposition des huiles minérales - O
-
-641.611
-
-matières. La Carbura demandera la décharge de l’acquit-à-caution à la Direction générale des douanes.
+les douanes28 et qui sont entreposées en dehors des raffineries ou des dépôts francs
+sous la surveillance de la Carbura doivent être reprises dans la comptabilitématières. La Carbura demandera la décharge de l’acquit-à-caution à la Direction générale des douanes.
 2 Le jour de l’entrée en vigueur de la loi, les propriétaires de réserves obligatoires
 
 doivent dédouaner les carburants non dédouanés qui sont entreposés en dehors des
@@ -2274,9 +2312,21 @@ Autres marchandises se trouvant en dehors des entrepôts agréés
 
 jetties à l’impôt doivent remettre une déclaration fiscale à la Direction générale des
 douanes dans un délai de 30 jours à compter de l’entrée en vigueur de la loi.
+27
+28
+
+RS 631.0
+RS 631.0
+
+33
+
+641.611
+
+Impôts
+
 2 Pour les marchandises qui, avant l’entrée en vigueur de la loi, ont été importées
 sous acquit-à-caution conformément à l’art. 41 de la loi fédérale du 1er octobre 1925
-sur les douanes17 et qui sont entreposées en dehors d’un entrepôt agréé, le détenteur
+sur les douanes29 et qui sont entreposées en dehors d’un entrepôt agréé, le détenteur
 de l’acquit-à-caution peut, durant le délai de la validité de ce dernier, demander à la
 Direction générale des douanes qu’elle le remplace par un bulletin d’accompagnement (art. 32 de la loi).
 
@@ -2310,21 +2360,27 @@ cette dernière dispose pour effectuer la coloration et le marquage.
 
 à la perception subséquente de l’impôt, la Direction générale des douanes fixe le
 montant de l’impôt par voie de décision.
-17
-
-RS 631.0
-
-33
-
-641.611
 
 Section 2: Entrée en vigueur
 Art. 112
 La présente ordonnance entre en vigueur le 1er janvier 1997.
 
+Disposition transitoire de la modification du 3 juillet 200230
+1 La modification de l’art. 90, al. 1, let. b, ne s’applique pas à l’huile de chauffage
+
+extra-légère qui, le 1er août 2002, se trouve déjà dans des entrepôts agréés.
+2 Les substances colorantes et les substances de marquage qui, le 1er août 2002, sont
+
+déjà disponibles dans des entrepôts agréés peuvent continuer à être utilisées pour la
+coloration et le marquage.
+
+29
+30
+
 34
 
-Impôts
+RS 631.0
+RO 2002 2084
 
 Imposition des huiles minérales - O
 
@@ -2336,35 +2392,33 @@ Abrogation et modification du droit en vigueur
 1. Sont abrogées:
 a.
 
-l’ordonnance du 20 décembre 197218 réglant le traitement en douane de
+l’ordonnance du 20 décembre 197231 réglant le traitement en douane de
 l’huile minérale travaillée (ordonnance douanière sur les raffineries);
 
 b.
 
-l’ordonnance du 9 août 197219 concernant les taux selon le poids et la restitution de la surtaxe sur les carburants.
+l’ordonnance du 9 août 197232 concernant les taux selon le poids et la restitution de la surtaxe sur les carburants.
 
-2. L’ordonnance du 30 juin 199320 concernant l’exécution des relevés statistiques
+2. L’ordonnance du 30 juin 199333 concernant l’exécution des relevés statistiques
 fédéraux est modifiée comme suit:
 Annexe
 ...
-3. L’ordonnance du 6 juillet 198321 sur la constitution de réserves obligatoires de
+3. L’ordonnance du 6 juillet 198334 sur la constitution de réserves obligatoires de
 carburants et combustibles liquides est modifiée comme suit:
 Art. 7, al. 2
 ...
 Art. 8
 Abrogé
-4. L’ordonnance du 22 août 198422 sur les taxes de l’administration des douanes est
+4. L’ordonnance du 22 août 198435 sur les taxes de l’administration des douanes est
 modifiée comme suit:
 Annexe
 ...
-5. L’ordonnance du 3 juillet 198523 concernant l’allégement douanier pour
-l’essence non additionnée de plomb est modifiée comme suit:
-18
-19
-20
-21
-22
-23
+
+31
+32
+33
+34
+35
 
 [RO 1972 3037, 1987 2346]
 [RO 1972 1712, 1975 1711, 1985 826, 1986 350, 1987 2366]
@@ -2372,8 +2426,6 @@ RS 431.012.1. La modification mentionnée ci-dessous est insérée dans ladite o
 RS 531.215.41. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
 RS 631.152.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 632.112.751. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
 
 35
 
@@ -2381,6 +2433,8 @@ ordonnance.
 
 Impôts
 
+5. L’ordonnance du 3 juillet 198536 concernant l’allégement douanier pour
+l’essence non additionnée de plomb est modifiée comme suit:
 Titre
 ...
 Préambule
@@ -2390,44 +2444,45 @@ Art. premier
 Art. 3
 Abrogé
 6. Dans
+
+36
+37
+38
+39
+40
+41
+
+36
+
 a.
 
-l’ordonnance du 8 avril 198724 sur les routes principales [préambule, art. 1,
+l’ordonnance du 8 avril 198737 sur les routes principales [préambule, art. 1,
 art. 3, al. 2, let. c, et art. 5];
 
 b.
 
-l’ordonnance du 25 avril 199025 concernant les contributions aux frais des
+l’ordonnance du 25 avril 199038 concernant les contributions aux frais des
 mesures nécessitées par le trafic routier et prises en vertu de l’ordonnance
 sur la protection de l’air [préambule, art. 3, let. a et b];
 
 c.
 
-l’ordonnance du 9 décembre 198526 concernant la répartition des parts du
+l’ordonnance du 9 décembre 198539 concernant la répartition des parts du
 produit des droits d’entrée sur les carburants destinées au financement de
 mesures autres que techniques [titre, préambule, art. 1, al. 1, phrase introductive, et al. 2, phrase introductive, art. 5, al. 3, let. c];
 
 d.
 
-l’ordonnance du 6 novembre 199127 sur les contributions aux frais de suppression de passages à niveau ou d’amélioration de leur sécurité et aux frais
+l’ordonnance du 6 novembre 199140 sur les contributions aux frais de suppression de passages à niveau ou d’amélioration de leur sécurité et aux frais
 d’autres mesures visant à séparer les transports publics du trafic privé (ordonnance sur la séparation des courants de trafic) [préambule et art. 1,
 phrase introductive];
 
 e.
 
-l’ordonnance du 30 avril 198628 sur les contributions aux frais de construction des places de parc près des gares desservies par des moyens de transports publics (O sur les places de parc près des gares) [préambule et art. 8,
+l’ordonnance du 30 avril 198641 sur les contributions aux frais de construction des places de parc près des gares desservies par des moyens de transports publics (O sur les places de parc près des gares) [préambule et art. 8,
 al. 2],
 
-le terme de «loi fédérale du 22 mars 1985 concernant l’utilisation du produit des
-droits d’entrée sur les carburants» est remplacé par celui de «loi fédérale du 22 mars
-1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire»; le terme de «parts du produit des droits d’entrée sur les carburants» est remplacé par celui de «parts du produit de l’impôt sur les huiles minérales»; l’abréviation «LUDEC» est remplacée par l’expression de «loi fédérale du 22 mars 1985 con24
-25
-26
-27
-28
-
-36
-
+[RO 1985 831, 1987 2367, 1988 2002, 1993 3195, 1997 2832]
 RS 725.116.23
 RS 725.116.244
 RS 725.116.25
@@ -2438,7 +2493,9 @@ Imposition des huiles minérales - O
 
 641.611
 
-cernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire»; le
+le terme de «loi fédérale du 22 mars 1985 concernant l’utilisation du produit des
+droits d’entrée sur les carburants» est remplacé par celui de «loi fédérale du 22 mars
+1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire»; le terme de «parts du produit des droits d’entrée sur les carburants» est remplacé par celui de «parts du produit de l’impôt sur les huiles minérales»; l’abréviation «LUDEC» est remplacée par l’expression de «loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire»; le
 terme de «produit des droits d’entrée sur les carburants» est remplacé par celui de
 «produit de l’impôt sur les huiles minérales».
 

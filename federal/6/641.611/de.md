@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393"
 title: "Mineralölsteuerverordnung vom 20. November 1996 (MinöStV)"
 short: "MinöStV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20020101-de-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20020801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Mineralölsteuerverordnung
 641.611
 
 (MinöStV)
-vom 20. November 1996 (Stand am 4. September 2001)
+vom 20. November 1996 (Stand am 30. Juli 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Mineralölsteuergesetz vom 21. Juni 19961 (Gesetz),
@@ -349,19 +349,27 @@ Art. 22
 
 Steuern
 
-Vereinfachtes Verfahren
+Verfahren10
 
-Sofern die Steuersicherheit gewährleistet ist, kann die Oberzolldirektion für bestimmte Waren und Verwendungen vorsehen, dass die Steuerbegünstigung ohne das
+1 Sofern die Steuersicherheit gewährleistet ist, kann die Oberzolldirektion für be-
+
+stimmte Waren und Verwendungen vorsehen, dass die Steuerbegünstigung ohne das
 Verfahren nach den Artikeln 20 und 21 gewährt wird.
+2 Das Departement kann die Versteuerung zum höheren Satz verlangen und bei
+
+Nachweis der steuerbegünstigten Verwendung die Steuerrückerstattung gewähren.11
 Art. 23
 
-Warenbuchhaltung
+Aufzeichnungs- und Nachweispflicht12
 
 1 Wer Heizöl extraleicht oder andere Waren, die zum tieferen Satz versteuert wer-
 
 den, liefert, muss über die Eingänge, die Ausgänge, den Eigenverbrauch und die Lagerbestände Aufzeichnungen führen. Diese müssen für jeden Vorgang das Datum,
 die Menge und die Warenart sowie für die Ausgänge den Warenempfänger oder die
 Warenempfängerin enthalten.
+1bis Soweit die Verwendung oder die Lieferung nicht mit Rechnungen, Lieferschei-
+
+nen, einer Warenbuchhaltung oder Aufzeichnungen über den Verbrauch (Verbrauchskontrollen) nachgewiesen wird, ist der höhere Satz anwendbar.13
 2 Einmal jährlich sind die Lagerbestände festzustellen und ist die Warenbuchhaltung
 
 mit den festgestellten Beständen zu eröffnen.
@@ -395,8 +403,17 @@ Verbrennungsmotor verbunden ist oder mit einem solchen verbunden werden kann.
 2 Befindet sich Heizöl extraleicht in einem solchen Behälter, so gilt es als rechts-
 
 widrig verwendet.
+10
+11
+12
+13
 
 6
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
 
 Mineralölsteuerverordnung
 
@@ -419,7 +436,7 @@ die diplomatischen Missionen in Bern;
 b.
 
 die internationalen Organisationen mit Sitz in der Schweiz, die im Anhang
-zur Verordnung vom 13. November 198510 über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten aufgeführt sind;
+zur Verordnung vom 13. November 198514 über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten aufgeführt sind;
 
 c.
 
@@ -470,8 +487,7 @@ steuerfreies Heizöl extraleicht, sofern sie dieses in Gebäuden verbrauchen, di
 3 Familienmitglieder, die zum Haushalt einer Person nach Absatz 1 gehören und ei-
 
 nen Ausweis der gleichen Kategorie besitzen, haben ebenfalls Anspruch auf steuerfreien Treibstoff.
-
-10
+14
 
 SR 631.145.0
 
@@ -582,7 +598,7 @@ Versorgung von Luftfahrzeugen
 1 Treibstoffe,
 
 die auf Zollflugplätzen nach Artikel 12 der Luftzollordnung vom
-7. Juli 195011 zur Versorgung von Luftfahrzeugen im Linienverkehr getankt werden,
+7. Juli 195015 zur Versorgung von Luftfahrzeugen im Linienverkehr getankt werden,
 sind steuerfrei, sofern sie verwendet werden:
 a.
 
@@ -618,9 +634,9 @@ dische Staat Gegenrecht hält.
 mit deren Wartung, Reparatur und Umbau in schweizerischen Werkstätten sowie mit
 dem anschliessenden Abflug ins Ausland ist steuerfrei. Flugpetrol, das zum Testen
 von Flugtriebwerken auf dem Prüfstand verwendet wird, wird steuerlich begünstigt;
-das Departement legt den Steuersatz fest.12
-11
-12
+das Departement legt den Steuersatz fest.16
+15
+16
 
 SR 631.254.1
 Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
@@ -635,6 +651,8 @@ Steuern
 4 Als Flüge nach dem Ausland gelten nur solche, bei denen das Luftfahrzeug auf der
 
 Abstellfläche des ausländischen Flugplatzes anhält.
+5 Das Departement bestimmt das Verfahren für die Steuerbefreiung.17
+
 Art. 34
 
 Betriebsmittel
@@ -689,7 +707,11 @@ ruft sie, wenn die Voraussetzungen dafür nicht mehr bestehen.
 und übersteigt die gesamte Produktionsmenge 5 Millionen Liter Dieselöläquivalent,
 so befreit das Departement die einzelnen Gesuchsteller anteilmässig von der Steuer.
 
+17
+
 10
+
+Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
 
 Mineralölsteuerverordnung
 
@@ -837,7 +859,6 @@ Steuerveranlagung
 1 Wird die Steuer bei der Wareneinfuhr definitiv vom Zollamt veranlagt, so erfolgen
 
 die Veranlagung und die Zahlung nach der Zollgesetzgebung.
-
 12
 
 Mineralölsteuerverordnung
@@ -870,9 +891,15 @@ nehmen. Der Gesuchsteller oder die Gesuchstellerin ist verpflichtet, bei der Fes
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 46
 
-Aufbewahrung von Belegen
+Aufbewahrungs- und Nachweispflicht18
 
-Die begünstigte Person muss alle für die Steuerbegünstigung wesentlichen Unterlagen während fünf Jahren aufbewahren und der Steuerbehörde auf Verlangen vorlegen.
+1 Die begünstigte Person muss alle für die Steuerbegünstigung wesentlichen Unter-
+
+lagen während fünf Jahren aufbewahren und der Steuerbehörde auf Verlangen vorlegen.
+2 Kann die begünstigte Person nicht in der vorgeschriebenen Art nachweisen, wel-
+
+che Treibstoffmengen sie für steuerbegünstigte Zwecke verwendet hat, so hat sie
+keinen Anspruch auf Rückerstattung.19
 Art. 47
 
 Geringfügige Beträge
@@ -889,17 +916,23 @@ Gesetzes.
 2 Für Waren, die mehr als zwei Jahre vor Einreichen des Antrages verbraucht wor-
 
 den sind, besteht kein Anspruch auf Steuerrückerstattung mehr.
-3 Im Einzelfall kann die Oberzolldirektion die Steuerrückerstattung auch für früher
+18
+19
 
-verbrauchte Waren vorsehen, wenn der Antragsteller oder die Antragstellerin die
-Frist unverschuldet nicht eingehalten hat oder wenn die Bezahlung der Steuer für
-den Antragsteller oder die Antragstellerin eine unzumutbare Härte bedeuten würde.
+Fassung gemäss Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
 
 13
 
 641.611
 
 Steuern
+
+3 Im Einzelfall kann die Oberzolldirektion die Steuerrückerstattung auch für früher
+
+verbrauchte Waren vorsehen, wenn der Antragsteller oder die Antragstellerin die
+Frist unverschuldet nicht eingehalten hat oder wenn die Bezahlung der Steuer für
+den Antragsteller oder die Antragstellerin eine unzumutbare Härte bedeuten würde.
 
 2. Abschnitt:
 Steuerrückerstattung an die konzessionierten
@@ -953,6 +986,12 @@ Formelle Voraussetzungen
 einzureichen.
 2 Sie können den Verbrauch von einem Monat bis zu zwölf Monaten umfassen.
 
+14
+
+Mineralölsteuerverordnung
+
+641.611
+
 3. Abschnitt: Steuerrückerstattung für gasförmige Kohlenwasserstoffe
 Art. 52
 
@@ -960,13 +999,7 @@ Anlagen
 
 Die Bestimmungen dieses Abschnitts sind nur anwendbar, wenn die Anlagen für den
 Treibstoffumschlag und für die Wiedergewinnung von flüssigen Treibstoffen aus
-14
-
-Mineralölsteuerverordnung
-
-641.611
-
-gasförmigen Kohlenwasserstoffen aus dem Treibstoffumschlag der LuftreinhalteVerordnung vom 16. Dezember 198513 entsprechen.
+gasförmigen Kohlenwasserstoffen aus dem Treibstoffumschlag der LuftreinhalteVerordnung vom 16. Dezember 198520 entsprechen.
 Art. 53
 
 Voraussetzungen für die Rückerstattung
@@ -1015,16 +1048,7 @@ Kontrollpflicht
 
 Der zugelassene Lagerinhaber muss über die Betriebszeiten der Rückgewinnungsanlage eine Kontrolle zuhanden der Steuerbehörde führen.
 
-4. Abschnitt:
-Steuerrückerstattung für Waren, die in ein zugelassenes Lager
-rücküberführt werden
-Art. 57
-Der zugelassene Lagerinhaber muss die Rückerstattung nach Artikel 18 Absatz 1
-Buchstabe b des Gesetzes schriftlich bei der Oberzolldirektion beantragen. Dem
-Antrag sind die Beweismittel beizulegen, insbesondere über die Auslagerung, die
-Versteuerung und die Wiedereinlagerung der Ware im zugelassenen Lager.
-
-13
+20
 
 SR 814.318.142.1
 
@@ -1033,6 +1057,15 @@ SR 814.318.142.1
 641.611
 
 Steuern
+
+4. Abschnitt:
+Steuerrückerstattung für Waren, die in ein zugelassenes Lager
+rücküberführt werden
+Art. 57
+Der zugelassene Lagerinhaber muss die Rückerstattung nach Artikel 18 Absatz 1
+Buchstabe b des Gesetzes schriftlich bei der Oberzolldirektion beantragen. Dem
+Antrag sind die Beweismittel beizulegen, insbesondere über die Auslagerung, die
+Versteuerung und die Wiedereinlagerung der Ware im zugelassenen Lager.
 
 5. Abschnitt: Steuerrückerstattung an die Landwirtschaft
 Art. 58
@@ -1093,6 +1126,10 @@ Oberzolldirektion.
 
 2 Die Ackerbaustellen:
 
+16
+
+Mineralölsteuerverordnung
+
 a.
 
 prüfen, ob die Anträge vollständig ausgefüllt sind;
@@ -1109,18 +1146,13 @@ d.
 
 leiten die Anträge an die Oberzolldirektion weiter.
 
+641.611
+
 3 Die Ackerbaustellen sind befugt, bei den Antragstellern und Antragstellerinnen
 
 Kontrollen durchzuführen.
 4 Das Departement setzt die Entschädigungen fest, die den Ackerbaustellen für ihre
-
 Mitwirkung ausgerichtet werden.
-
-16
-
-Mineralölsteuerverordnung
-
-641.611
 
 6. Abschnitt: Steuerrückerstattung an die Forstwirtschaft
 Art. 61
@@ -1168,6 +1200,12 @@ einzureichen.
 
 Betriebsverhältnisse am letzten Tag des sechsten Monats.
 
+17
+
+641.611
+
+Steuern
+
 7. Abschnitt: Steuerrückerstattung an die Berufsfischerei
 Art. 63
 
@@ -1185,13 +1223,6 @@ Materielle Voraussetzungen
 1 Die begünstigte Person muss Inhaberin eines kantonalen Gewerbefischerpatentes
 
 sein.
-
-17
-
-641.611
-
-Steuern
-
 2 Sie muss den Treibstoff zum Antrieb von Fischerbooten zu Fischereizwecken ver-
 
 wendet haben.
@@ -1228,9 +1259,21 @@ einzureichen.
 
 8. Abschnitt: Andere Steuerrückerstattungen
 Art. 66
-1 Wer Waren verwendet, für die das Departement gestützt auf Artikel 18 Absatz 3
+1 Wer Waren verwendet, für die das Departement
 
-des Gesetzes eine Steuerrückerstattung vorsieht, muss Aufzeichnungen (Verbrauchskontrollen) über ihren Eingang, Ausgang und Verbrauch sowie über die Lagerbestände führen.
+nach Artikel 18 Absatz 3 des
+Gesetzes oder nach Artikel 22 Absatz 2 dieser Verordnung die Steuerrückerstattung
+vorsieht, muss nachweisen, welche Mengen für steuerbegünstigte Zwecke verwendet
+wurden; er oder sie muss zu diesem Zweck Aufzeichnungen (Verbrauchskontrollen)
+
+18
+
+Mineralölsteuerverordnung
+
+641.611
+
+über Eingang, Ausgang und Verbrauch der Waren sowie über die Lagerbestände
+führen.21
 2 Rückerstattungsanträge sind der Oberzolldirektion einzureichen. Sie können den
 
 Verbrauch bzw. die Verwendung der Waren von einem Monat bis zu zwölf Monaten
@@ -1245,13 +1288,7 @@ Erdölraffinerien
 
 Erdölraffinerien sind Betriebe, die Waren der Zolltarifnummer 2709 verarbeiten und
 in denen unversteuerte Waren nach dem Gesetz gelagert werden dürfen.
-18
-
-Mineralölsteuerverordnung
-
 Art. 68
-
-641.611
 
 Herstellungsbetriebe
 
@@ -1288,6 +1325,16 @@ Steuerfreilager
 
 Steuerfreilager sind Tankanlagen und Erdgas-Speicheranlagen, in denen im Handel
 tätige Personen unversteuerte Waren nach dem Gesetz auf unbestimmte Zeit lagern.
+
+21
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
+
+19
+
+641.611
+
+Steuern
 
 2. Abschnitt: Technische Anforderungen an zugelassene Lager
 Art. 70
@@ -1335,13 +1382,8 @@ b.
 
 zur Identifikation eine individuelle Bezeichnung aufweisen, die am Tank gut
 sichtbar anzubringen ist;
-19
-
-641.611
 
 c.
-
-Steuern
 
 so gebaut sein, dass Waren verschiedener Art getrennt gelagert werden können.
 
@@ -1368,10 +1410,16 @@ Temperaturkompensatoren bestehen; die Volumenzähler müssen mit dem EDVSystem v
 
 a.
 
+20
+
 im Einzelfall auf einzelne Anforderungen verzichten oder für deren Erfüllung Übergangsfristen gewähren, sofern die Steuersicherheit gewährleistet
 ist;
 
+Mineralölsteuerverordnung
+
 b.
+
+641.611
 
 zulassen, dass nicht Temperaturkompensatoren verwendet, sondern die Temperatur der durchfliessenden Ware laufend gemessen und die Volumen im
 EDV-System automatisch in Liter bei 15 °C umgerechnet werden.
@@ -1398,13 +1446,6 @@ Antrag
 1 Die Bewilligung für ein zugelassenes Lager ist bei der Oberzolldirektion zu bean-
 
 tragen.
-
-20
-
-Mineralölsteuerverordnung
-
-641.611
-
 2 Dem Antrag sind alle für die Beurteilung wesentlichen Unterlagen beizulegen, ins-
 
 besondere:
@@ -1449,6 +1490,11 @@ die Steuersicherheit gewährleistet ist;
 c.
 
 für die Steuer und die anderen Abgaben eine angemessene Sicherheit geleistet worden ist.
+21
+
+641.611
+
+Steuern
 
 2 Die Bewilligung ist nicht übertragbar.
 3 Der Entscheid über den Antrag wird mit Verfügung eröffnet.
@@ -1476,14 +1522,7 @@ er auf den Status des zugelassenen Lagers für einen Teil des Lagers verzichtet.
 
 einjährigen Sperrfrist am gleichen Ort kein zugelassenes Lager bewilligt werden.
 Die Sperrfrist beginnt am Tag, an dem der Verzicht wirksam geworden ist.
-
-21
-
-641.611
-
 Art. 76
-
-Steuern
 
 Ende der Bewilligung
 
@@ -1516,7 +1555,14 @@ Art. 78
 Der Aufsicht unterstehende Lager
 
 Die Oberzolldirektion bestimmt, welche zugelassenen Lager ihrer Aufsicht unterstehen.
+
+22
+
+Mineralölsteuerverordnung
+
 Art. 79
+
+641.611
 
 Pflichten des zugelassenen Lagerinhabers
 
@@ -1540,9 +1586,6 @@ Warenbuchhaltung
 führen
 
 über:
-
-22
-
 a.
 
 Eingänge;
@@ -1559,10 +1602,6 @@ Herstellung, Gewinnung oder Erzeugung;
 d.
 
 Lagerbestände.
-
-Mineralölsteuerverordnung
-
-641.611
 
 2 Die Aufzeichnungen müssen folgende Angaben enthalten:
 
@@ -1609,7 +1648,14 @@ mit allen dazugehörigen Belegen während zehn Jahren aufbewahrt werden.
 4 Die Oberzolldirektion kann in begründeten Fällen gestatten, dass die Warenbuch-
 
 haltung ohne EDV geführt wird.
+
+23
+
+641.611
+
 Art. 81
+
+Steuern
 
 Lagerbestände und Inventar
 
@@ -1639,17 +1685,10 @@ b.
 
 alle Angaben enthalten, die für die Überprüfung der Steuerveranlagung und
 für die Steueraufsicht benötigt werden, insbesondere für die Überwachung
-des Verkehrs mit unversteuerten Waren und für den Vollzug von Massnah-
-
-23
-
-641.611
-
-Steuern
-
-men der wirtschaftlichen Landesversorgung (Art. 7 der V vom 6. Juli 198314
+des Verkehrs mit unversteuerten Waren und für den Vollzug von Massnahmen der wirtschaftlichen Landesversorgung (Art. 7 der V vom 6. Juli 198322
 über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen), sowie
 zur Erstellung der Statistiken dienen;
+
 c.
 
 die Angaben über den vorangegangenen Kalendermonat umfassen.
@@ -1671,7 +1710,18 @@ Grundsatz
 
 Unversteuerte Pflichtlagerbestände von Treibstoffen sowie von gefärbtem und gekennzeichnetem Heizöl extraleicht können unter Aufsicht der Carbura ausserhalb
 von Erdölraffinerien und Steuerfreilagern gelagert werden.
+
+22
+
+24
+
+SR 531.215.41
+
+Mineralölsteuerverordnung
+
 Art. 85
+
+641.611
 
 Steuerforderung und Steuerpflicht
 
@@ -1693,20 +1743,8 @@ Art. 87
 Andere Pflichtlagerbestände
 
 Die Oberzolldirektion kann bewilligen, dass unversteuerte Pflichtlagerbestände von
-Mineralölen der Tarifnummer 2710 nach Zolltarifgesetz15, die nicht Treibstoffe und
-Heizöl extraleicht sind, ebenfalls ausserhalb von Erdölraffinerien und Steuerfrei14
-15
-
-24
-
-SR 531.215.41
-SR 632.10 Anhang
-
-Mineralölsteuerverordnung
-
-641.611
-
-lagern gelagert werden. Die Lager stehen unter der Aufsicht des Verbandes schweizerischer Schmierölimporteure.
+Mineralölen der Tarifnummer 2710 nach Zolltarifgesetz23, die nicht Treibstoffe und
+Heizöl extraleicht sind, ebenfalls ausserhalb von Erdölraffinerien und Steuerfreilagern gelagert werden. Die Lager stehen unter der Aufsicht des Verbandes schweizerischer Schmierölimporteure.
 Art. 88
 
 Ausfuhrverbot
@@ -1736,18 +1774,26 @@ Stoffe und Mischverhältnisse
 1 Heizöl extraleicht muss je 1000 Liter bei 15 °C, gleichmässig verteilt, mindestens
 
 enthalten:
+
+23
+
+SR 632.10 Anhang
+
+25
+
+641.611
+
 a.
+
+Steuern
 
 4,2 g N-Ethyl-1-4(4-phenylazophenylazo)naphtyl-2-amin, oder
 5,5 g N-(2-Ethylhexyl)-1-[[2-methyl-4-[(2methylphenyl)azo]phenyl]azo]naphthyl-2-amin, oder
 6,3 gN-(Tridecyl)-1-[[2-methyl-4-[(2-methylphenyl)azo]phenyl]azo]naphthyl-2-amin, oder
 ein in der Farbwirkung äquivalentes Gemisch aus diesen Farbstoffen; und
 
-b.
-
-4,6 g N-Ethyl-N-[2-(1-isobutoxyethoxy)ethyl]-azobenzol-4-amin.
-
-2 Die Dosierungsmengen dürfen höchstens um 20 Prozent überschritten werden.
+b.24 6,0 g N-Ethyl-N-[2-(1-isobutoxyethoxy)ethyl]-4-(phenylazo)anilin.
+2 ... 25
 
 Art. 91
 
@@ -1759,6 +1805,14 @@ schiedenen Kammern befördert werden, dürfen nicht vermischt werden.
 2 Vermischungen mit Mengen, die in Rohrleitungen, Armaturen und im Abgabe-
 
 schlauch oder in einzelnen dieser Teile verblieben sind, werden bei der Abgabe toleriert, sofern daraus kein Steuervorteil entsteht.
+3 Befindet sich in Rohrleitungen und Armaturen sowie im Abgabeschlauch oder in
+
+einzelnen dieser Teile Heizöl extraleicht, so sind die betreffenden Teile zu spülen.26
+4 Erfolgt die Spülung mit versteuertem Treibstoff, so kann die Steuer rückerstattet
+
+werden; der Rückerstattungsbetrag wird aufgrund des Unterschiedes zwischen dem
+Steuersatz für Treibstoffe und demjenigen für andere Zwecke sowie aufgrund der
+nachweislich verbrauchten Menge berechnet. Das Verfahren richtet sich nach Artikel 66 Absätze 2 und 3.27
 Art. 92
 
 Vermischungen in zugelassenen Lagern
@@ -1766,13 +1820,6 @@ Vermischungen in zugelassenen Lagern
 1 In einem zugelassenen Lager dürfen Heizöl extraleicht und anderes Mineralöl nicht
 
 vermischt werden.
-
-25
-
-641.611
-
-Steuern
-
 2 Bei der Manipulation nicht vermeidbare Vermischungen werden toleriert, sofern:
 
 a.
@@ -1789,6 +1836,23 @@ der Reinigung von Leitungen, Lagerbehältern, anderen Lagereinrichtungen und
 Transportmitteln Heizöl extraleicht mit der notwendigen Spülmenge von anderem
 Mineralöl vermischt wird. Der zugelassene Lagerinhaber muss über die vermischten
 Mineralöle Aufzeichnungen führen.
+
+24
+25
+26
+27
+
+26
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2002 (AS 2002 2084). Siehe jedoch die SchlB
+dieser Änd. am Ende dieses Textes.
+Aufgehoben durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
+Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 2084).
+
+Mineralölsteuerverordnung
+
+641.611
 
 2. Abschnitt: Färbungs- und Kennzeichnungseinrichtungen
 Art. 93
@@ -1827,8 +1891,6 @@ Zulassung von Dosiereinrichtungen
 
 1 Die Oberzolldirektion lässt Dosiereinrichtungen zu, wenn diese:
 
-26
-
 a.
 
 übersichtlich sind und an gut zugänglicher Stelle eingebaut werden können;
@@ -1841,10 +1903,6 @@ c.
 
 mit einem Impulsgeber versehen sind, der mit der Messeinrichtung für das
 Heizöl extraleicht verbunden ist;
-
-Mineralölsteuerverordnung
-
-641.611
 
 d.
 
@@ -1864,6 +1922,12 @@ f.
 gegen unbefugte Eingriffe gesichert sind; zur Sicherung müssen Verschlüsse
 angelegt werden können;
 
+27
+
+641.611
+
+Steuern
+
 g.
 
 die Vermischung von Heizöl extraleicht mit nicht gefärbtem und gekennzeichnetem Mineralöl verunmöglichen;
@@ -1877,6 +1941,7 @@ Mengenverhältnis gleichmässig verteilt enthalten sind.
 
 kann auf einzelne Anforderungen verzichten, sofern die
 Steuersicherheit gewährleistet ist.
+
 3 Die Zulassung wird schriftlich erteilt. Sie wird widerrufen, wenn eine der Anfor-
 
 derungen nach Absatz 1 nicht mehr erfüllt ist.
@@ -1887,7 +1952,9 @@ Art. 96
 
 Zulassung von anderen Färbungs- und Kennzeichnungseinrichtungen
 
-1 Rührwerke sowie Mischdüsen und ähnliche Vorrichtungen werden von der Oberzolldirektion zugelassen, wenn sie eine gleichmässige Verteilung der Farb- und
+1 Rührwerke sowie Mischdüsen und ähnliche Vorrichtungen werden von der Ober-
+
+zolldirektion zugelassen, wenn sie eine gleichmässige Verteilung der Farb- und
 Kennzeichnungsstoffe in allen Schichten des Gasöls, auch bei höchster Füllhöhe des
 Lagerbehälters, in angemessener Zeit gewährleisten.
 2 Die Zulassung wird schriftlich erteilt. Sie wird widerrufen, wenn eine der Anforde-
@@ -1896,12 +1963,6 @@ rungen nach Absatz 1 nicht mehr erfüllt ist.
 3 Geplante Änderungen an zugelassenen Rührwerken, Mischdüsen und ähnlichen
 
 Vorrichtungen müssen der Oberzolldirektion schriftlich gemeldet und von ihr bewilligt werden.
-
-27
-
-641.611
-
-Steuern
 
 3. Abschnitt: Bewilligung der Färbung und Kennzeichnung
 Art. 97
@@ -1913,6 +1974,8 @@ Antrag
 willigung der Oberzolldirektion. Sie muss spätestens acht Wochen vor Beginn der
 Färbung und Kennzeichnung beantragt werden.
 2 Dem Antrag sind beizufügen:
+
+28
 
 a.
 
@@ -1927,6 +1990,10 @@ der Zulassung entspricht;
 c.
 
 die Darstellung der für die Mengenermittlung des Heizöls extraleicht vorgesehenen Einrichtungen;
+
+Mineralölsteuerverordnung
+
+641.611
 
 d.
 
@@ -1953,9 +2020,6 @@ Voraussetzungen für die Bewilligung
 1 Die Oberzolldirektion bewilligt den zugelassenen Lagerinhabern die Färbung und
 
 Kennzeichnung, wenn:
-
-28
-
 a.
 
 die Färbungs- und Kennzeichnungseinrichtungen zugelassen sind;
@@ -1975,10 +2039,6 @@ d.
 in den Leitungen für Heizöl extraleicht an gut sichtbarer Stelle Schaugläser
 vorhanden sind, welche die Beschaffenheit des Leitungsinhaltes erkennen
 lassen;
-
-Mineralölsteuerverordnung
-
-641.611
 
 e.
 
@@ -2007,7 +2067,14 @@ Beschaffenheit des Leitungsinhaltes feststellen lässt.
 
 den Anlagen oder im technischen Ablauf schriftlich der Oberzolldirektion melden
 und von ihr bewilligen lassen.
+
+29
+
+641.611
+
 Art. 99
+
+Steuern
 
 Entzug der Bewilligung
 
@@ -2055,12 +2122,6 @@ c.
 
 auf die Nachfärbung und -kennzeichnung verzichten und die Verwendung
 als Heizöl extraleicht zulassen, wenn die Nachfärbung und -kennzeichnung
-29
-
-641.611
-
-Steuern
-
 aus wirtschaftlichen Gründen nicht zumutbar ist, Steuervorteile ausgeschlossen sind und die Steuersicherheit gewährleistet ist.
 
 8. Kapitel: Beförderung unversteuerter Waren
@@ -2080,8 +2141,14 @@ oder Zollamt zuführen.
 Darauf sind anzugeben:
 a.
 
+30
+
 Versender, Empfänger, Bestimmungslager oder -zollamt, Versanddatum,
 fortlaufende Nummer;
+
+Mineralölsteuerverordnung
+
+641.611
 
 b.
 
@@ -2127,14 +2194,7 @@ der Warenbuchhaltung ordnungsgemäss verbucht wird.
 serhalb von Erdölraffinerien und Steuerfreilagern muss von der Carbura auf dem
 Begleitschein bestätigt werden. Die Einlagerung anderer Pflichtlagerbestände
 (Art. 87) muss vom Verband schweizerischer Schmierölimporteure bestätigt werden.
-
-30
-
-Mineralölsteuerverordnung
-
 Art. 103
-
-641.611
 
 Fristen
 
@@ -2155,6 +2215,13 @@ Unregelmässigkeiten
 1 Die zugelassenen Lagerinhaber müssen jede Unregelmässigkeit im Zusammenhang
 
 mit der Beförderung unversteuerter Waren unverzüglich der Oberzolldirektion melden; diese entscheidet über das weitere Vorgehen.
+
+31
+
+641.611
+
+Steuern
+
 2 Stellt der zugelassene Lagerinhaber beim Empfang unversteuerter Waren Fehl-
 
 mengen fest, so muss er dies auf dem Begleitschein bestätigen; er verbucht in seiner
@@ -2194,14 +2261,7 @@ Zollfrei oder zollbegünstigt eingeführte Waren
 Steuerpflichtige Personen müssen für die in den Artikeln 44 und 45 des Gesetzes
 aufgeführten Waren vor deren Abgabe oder Verwendung eine Steueranmeldung bei
 der Oberzolldirektion abgeben.
-
-31
-
-641.611
-
 Art. 108
-
-Steuern
 
 Waren in zugelassenen Lagern
 
@@ -2212,7 +2272,7 @@ Lagerbestände auf geeignete Weise feststellen; die Warenbuchhaltung ist mit den
 festgestellten Beständen zu eröffnen.
 2 Waren, die vor Inkrafttreten des Gesetzes mit Geleitschein nach Artikel 41 des
 
-Zollgesetzes16 eingeführt worden sind und die in einem zugelassenen Lager gelagert
+Zollgesetzes28 eingeführt worden sind und die in einem zugelassenen Lager gelagert
 werden, sind in die Warenbuchhaltung aufzunehmen. Der zugelassene Lagerinhaber
 beantragt bei der Oberzolldirektion die Löschung des Geleitscheins.
 3 Waren
@@ -2220,6 +2280,16 @@ beantragt bei der Oberzolldirektion die Löschung des Geleitscheins.
 in Steuerfreilagern, die vorher als Zollausland gegolten haben (Art. 2
 Abs. 3 des Zollgesetzes), sind am Tag, von dem an das Lager Steuerfreilager ist, zu
 verzollen.
+
+28
+
+32
+
+SR 631.0
+
+Mineralölsteuerverordnung
+
+641.611
 
 4 Die zugelassenen Lagerinhaber beantragen Rückerstattungen nach Artikel 46 Ab-
 
@@ -2230,11 +2300,9 @@ Waren in Pflichtlagern ausserhalb von Erdölraffinerien und Steuerfreilagern
 
 1 Waren, die vor Inkrafttreten des Gesetzes mit Geleitschein nach Artikel 41 des
 
-Zollgesetzes17 eingeführt worden sind und die ausserhalb von Erdölraffinerien oder
+Zollgesetzes29 eingeführt worden sind und die ausserhalb von Erdölraffinerien oder
 Steuerfreilagern unter Aufsicht der Carbura gelagert werden, sind in die Warenbuchhaltung aufzunehmen. Die Carbura beantragt bei der Oberzolldirektion die Löschung des Geleitscheins.
-2 Die
-
-Pflichtlagerhalter müssen die unverzollten Treibstoffe, die ausserhalb von
+2 Die Pflichtlagerhalter müssen die unverzollten Treibstoffe, die ausserhalb von
 Erdölraffinerien oder Steuerfreilagern unter Aufsicht der Carbura gelagert werden,
 am Tag des Inkrafttretens des Gesetzes verzollen. Die Carbura muss diese Bestände
 beim Inkrafttreten des Gesetzes der Oberzolldirektion melden.
@@ -2254,21 +2322,7 @@ Andere Waren ausserhalb von zugelassenen Lagern
 geführten Waren innerhalb von 30 Tagen ab dessen Inkrafttreten die Steueranmeldung bei der Oberzolldirektion abgeben.
 2 Für Waren, die vor Inkrafttreten des Gesetzes mit Geleitschein nach Artikel 41 des
 
-Zollgesetzes18 eingeführt worden sind und die ausserhalb eines zugelassenen Lagers
-16
-17
-18
-
-32
-
-SR 631.0
-SR 631.0
-SR 631.0
-
-Mineralölsteuerverordnung
-
-641.611
-
+Zollgesetzes30 eingeführt worden sind und die ausserhalb eines zugelassenen Lagers
 lagern, kann der Inhaber des Geleitscheins innerhalb der Gültigkeitsfrist bei der
 Oberzolldirektion beantragen, diesen durch einen Begleitschein zu ersetzen (Art. 32
 des Gesetzes).
@@ -2284,10 +2338,20 @@ Pflichtlagerbestände, die ausserhalb von Erdölraffinerien und Steuerfreilagern
 Aufsicht der Carbura gelagert werden, sofern:
 
 a.
+29
+30
 
 im gleichen Tank keine versteuerten Waren lagern; und
+SR 631.0
+SR 631.0
+
+33
+
+641.611
 
 b.
+
+Steuern
 
 das Gasöl vor Entstehung der Steuerforderung im Tank gefärbt und gekennzeichnet wird.
 
@@ -2305,11 +2369,23 @@ mit Verfügung fest.
 Art. 112
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-33
+Schlussbestimmung zur Änderung vom 3. Juli 200231
+1 Für Heizöl extraleicht, das sich am 1. August 2002 bereits in zugelassenen Lagern
+
+befindet, gilt die Änderung von Artikel 90 Absatz 1 Buchstabe b nicht.
+2 Farb- und Kennzeichnungsstoffe, die am 1. August 2002 bereits in zugelassenen
+
+Lagern vorhanden sind, können weiterhin für die Färbung und Kennzeichnung verwendet werden.
+
+31
+
+34
+
+AS 2002 2084
+
+Mineralölsteuerverordnung
 
 641.611
-
-Steuern
 
 Anhang
 
@@ -2317,36 +2393,34 @@ Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
 a.
 
-die Verordnung vom 20. Dezember 197219 über die Zollbehandlung von
+die Verordnung vom 20. Dezember 197232 über die Zollbehandlung von
 verarbeitetem Erdöl (Raffineriezollordnung);
 
 b.
 
-die Verordnung vom 9. August 197220 über die Gewichtsansätze und die
+die Verordnung vom 9. August 197233 über die Gewichtsansätze und die
 Rückerstattung des Zollzuschlages auf Treibstoffen.
 
-2. Die Verordnung vom 30. Juni 199321 über die Durchführung von statistischen
+2. Die Verordnung vom 30. Juni 199334 über die Durchführung von statistischen
 Erhebungen des Bundes wird wie folgt geändert:
 Anhang
 ...
-3. Die Verordnung vom 6. Juli 198322 über die Pflichtlagerhaltung von flüssigen
+3. Die Verordnung vom 6. Juli 198335 über die Pflichtlagerhaltung von flüssigen
 Treib- und Brennstoffen wird wie folgt geändert:
 Art. 7 Abs. 2
 ...
 Art. 8
 Aufgehoben
-4. Die Verordnung vom 22. August 198423 über die Gebühren der Zollverwaltung
+4. Die Verordnung vom 22. August 198436 über die Gebühren der Zollverwaltung
 wird wie folgt geändert:
 Anhang
 ...
 
-19
-20
-21
-22
-23
-
+32
+33
 34
+35
+36
 
 [AS 1972 2982, 1987 2347]
 [AS 1972 1684, 1975 1711, 1985 826, 1986 350, 1987 2364]
@@ -2354,11 +2428,13 @@ SR 431.012.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass
 SR 531.215.41. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 631.152.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
-Mineralölsteuerverordnung
+35
 
 641.611
 
-5. Die Verordnung vom 3. Juli 198524 über die Zollbegünstigung für unverbleites
+Steuern
+
+5. Die Verordnung vom 3. Juli 198537 über die Zollbegünstigung für unverbleites
 Benzin wird wie folgt geändert:
 Titel
 ...
@@ -2375,36 +2451,38 @@ vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer»,
 «Bundesgesetz vom 22. März 1985 über die Verwendung der zweckgebundenen
 Mineralölsteuer» ersetzt:
 
-24
-25
-26
-27
-28
-29
+37
+38
+39
+40
+41
+42
+
+36
 
 a.
 
-Verordnung vom 8. April 198725 über die Hauptstrassen: Ingress, Art. 1,
+Verordnung vom 8. April 198738 über die Hauptstrassen: Ingress, Art. 1,
 Art. 3 Abs. 2 Bst. c und Art. 5;
 
 b.
 
-Verordnung vom 25. April 199026 über Beiträge an strassenverkehrsbedingte Massnahmen gemäss Luftreinhalte-Verordnung: Ingress, Art. 3 Bst. a
+Verordnung vom 25. April 199039 über Beiträge an strassenverkehrsbedingte Massnahmen gemäss Luftreinhalte-Verordnung: Ingress, Art. 3 Bst. a
 und b;
 
 c.
 
-Verordnung vom 9. Dezember 198527 über die Verteilung der nicht werkgebundenen Treibstoffzollanteile: Titel, Ingress, Art. 1 Abs. 1 Einleitungssatz
+Verordnung vom 9. Dezember 198540 über die Verteilung der nicht werkgebundenen Treibstoffzollanteile: Titel, Ingress, Art. 1 Abs. 1 Einleitungssatz
 und Abs. 2 Einleitungssatz, Art. 5 Abs. 3 Bst. c;
 
 d.
 
-Verkehrstrennungsverordnung vom 6. November 199128: Ingress, Art. 1
+Verkehrstrennungsverordnung vom 6. November 199141: Ingress, Art. 1
 Einleitungssatz;
 
 e.
 
-Bahnhofparkplatz-Verordnung vom 30. April 198629: Ingress, Art. 8 Abs. 2
+Bahnhofparkplatz-Verordnung vom 30. April 198642: Ingress, Art. 8 Abs. 2
 
 SR 632.112.751. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass
 SR 725.116.23
@@ -2412,11 +2490,3 @@ SR 725.116.244
 SR 725.116.25
 SR 725.121
 [AS 1986 1201, 1987 874]
-
-35
-
-641.611
-
-36
-
-Steuern
