@@ -1,0 +1,886 @@
+---
+jurisdiction: "CH"
+sr: "0.748.710.4"
+eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
+title: "Übereinkommen vom 1. März 1991 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens (mit Anhang)"
+lang: "de"
+version: "1998-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/19980621/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-19980621-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung1
+
+0.748.710.4
+
+Übereinkommen
+über die Markierung von Plastiksprengstoffen
+zum Zweck des Aufspürens
+Abgeschlossen in Montreal am 1. März 1991
+Von der Bundesversammlung genehmigt am 14. Juni 19942
+Ratifikationsurkunde von der Schweiz hinterlegt am 3. April 1995
+In Kraft getreten für die Schweiz am 21. Juni 1998
+
+(Stand am 12. November 2002)
+
+Die Vertragsstaaten dieses Übereinkommens,
+im Bewusstsein der Folgen terroristischer Handlungen für die internationale Sicherheit,
+mit dem Ausdruck tiefer Besorgnis über terroristische Handlungen, die auf die Zerstörung von Luftfahrzeugen, anderen Verkehrsmitteln und sonstigen Zielen gerichtet
+sind,
+besorgt darüber, dass Plastiksprengstoffe für solche terroristischen Handlungen verwendet worden sind,
+in der Erwägung, dass die Markierung solcher Sprengstoffe zum Zweck des Aufspürens entscheidend zur Verhinderung solcher widerrechtlichen Handlungen beitragen
+würde,
+in der Erkenntnis, dass zum Zweck der Abschreckung von solchen widerrechtlichen
+Handlungen eine internationale Übereinkunft dringend erforderlich ist, welche die
+Staaten verpflichtet, geeignete Massnahmen zu beschliessen, um sicherzustellen,
+dass Plastiksprengstoffe ordnungsgemäss markiert werden,
+in Anbetracht der Resolution 635 des Sicherheitsrats der Vereinten Nationen vom
+14. Juni 1989 und der Resolution 44/29 der Generalversammlung der Vereinten
+Nationen vom 4. Dezember 1989, in denen die Internationale Zivilluftfahrt-Organisation nachdrücklich ersucht wird, verstärkt an der Entwicklung einer internationalen Regelung zur Markierung von Plastik- und Foliensprengstoffen zum Zweck des
+Aufspürens zu arbeiten,
+eingedenk der von der Versammlung der Internationalen Zivilluftfahrt-Organisation
+(27. Tagung) einstimmig angenommenen Resolution A27-8, in der bekräftigt wurde,
+dass eine neue internationale Übereinkunft über die Markierung von Plastik- und
+Foliensprengstoffen zum Zweck des Aufspürens mit höchstem Vorrang ausgearbeitet werden möge,
+
+AS 2002 3546; BBl 1993 IV 372
+1
+Gemeinsame Übersetzung der Schweiz, der Bundesrepublik Deutschland und
+Österreichs. Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
+2
+AS 2002 3545
+
+1
+
+0.748.710.4
+
+Luftfahrt
+
+in Anerkennung der Rolle, die der Rat der Internationalen Zivilluftfahrt-Organisation bei der Ausarbeitung des Übereinkommens gespielt hat, sowie seiner Bereitschaft, Aufgaben im Zusammenhang mit der Durchführung des Übereinkommens zu
+übernehmen,
+sind wie folgt übereingekommen:
+
+Art. I
+Im Sinne dieses Übereinkommens
+1.
+
+bedeutet «Sprengstoffe» im Technischen Anhang dieses Übereinkommens
+beschriebene explosive Erzeugnisse, die gemeinhin als «Plastiksprengstoffe»
+bezeichnet werden, einschliesslich Sprengstoffe in Form flexibler oder elastischer Folien;
+
+2.
+
+bedeutet «Markierungsstoff» einen im Technischen Anhang dieses Übereinkommens beschriebenen Stoff, der einem Sprengstoff beigemischt wird, um
+ihn aufspürbar zu machen;
+
+3.
+
+bedeutet «Markierung» die Beimischung eines Markierungsstoffs entsprechend dem Technischen Anhang dieses Übereinkommens zu einem Sprengstoff;
+
+4.
+
+bedeutet «Herstellung» jedes Verfahren, das Sprengstoffe erzeugt, einschliesslich der Wiederaufarbeitung;
+
+5.
+
+umfasst der Begriff «ordnungsgemäss genehmigte militärische Vorrichtungen», ohne darauf beschränkt zu sein, Geschosse, Bomben, Projektile,
+Minen, Flugkörper, Raketen, Hohlladungen, Granaten und Perforationsladungen, die nach den Gesetzen und sonstigen Vorschriften des betroffenen
+Vertragsstaats ausschliesslich für militärische oder polizeiliche Zwecke hergestellt werden;
+
+6.
+
+bedeutet «Herstellerstaat» jeden Staat, in dessen Hoheitsgebiet Sprengstoffe
+hergestellt werden.
+
+Art. II
+Jeder Vertragsstaat trifft die notwendigen und wirksamen Massnahmen, um die Herstellung nicht markierter Sprengstoffe in seinem Hoheitsgebiet zu verbieten und zu
+verhindern.
+Art. III
+1. Jeder Vertragsstaat trifft die notwendigen und wirksamen Massnahmen, um die
+Verbringung nicht markierter Sprengstoffe in sein Hoheitsgebiet oder aus seinem
+Hoheitsgebiet zu verbieten und zu verhindern.
+
+2
+
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+
+0.748.710.4
+
+2. Absatz 1 findet keine Anwendung auf die Verbringung nicht markierter Sprengstoffe, die der Kontrolle eines Vertragsstaats nach Artikel IV Absatz 1 unterliegen,
+durch militärische oder polizeiliche Aufgaben wahrnehmende Behörden dieses Vertragsstaats für Zwecke, die den Zielen dieses Übereinkommens nicht entgegenstehen.
+Art. IV
+1. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um über den Besitz und
+die Übertragung des Besitzes nicht markierter Sprengstoffe, die vor Inkrafttreten
+dieses Übereinkommens für diesen Staat in seinem Hoheitsgebiet hergestellt oder
+dorthin gebracht wurden, eine strenge und wirksame Kontrolle auszuüben, um
+dadurch ihre Abzweigung oder Verwendung für Zwecke zu verhindern, die den
+Zielen des Übereinkommens entgegenstehen.
+2. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um sicherzustellen, dass
+innerhalb von drei Jahren nach Inkrafttreten dieses Übereinkommens für diesen
+Staat alle Vorräte der in Absatz 1 bezeichneten Sprengstoffe, die sich nicht im
+Besitz seiner militärische oder polizeiliche Aufgaben wahrnehmenden Behörden
+befinden, vernichtet oder für Zwecke verwendet werden, die den Zielen des Übereinkommens nicht entgegenstehen, oder markiert oder für immer unwirksam
+gemacht werden.
+3. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um sicherzustellen, dass
+innerhalb von fünfzehn Jahren nach Inkrafttreten dieses Übereinkommens für diesen
+Staat alle Vorräte der in Absatz 1 bezeichneten Sprengstoffe, die sich im Besitz seiner militärische oder polizeiliche Aufgaben wahrnehmenden Behörden befinden und
+die nicht als Bestandteil in ordnungsgemäss genehmigten militärischen Vorrichtungen enthalten sind, vernichtet oder für Zwecke verwendet werden, die den Zielen
+des Übereinkommens nicht entgegenstehen, oder markiert oder für immer unwirksam gemacht werden.
+4. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um sicherzustellen, dass
+in den Absätzen 1, 2 und 3 nicht bezeichnete nicht markierte Sprengstoffe, die in
+seinem Hoheitsgebiet entdeckt werden und bei denen es sich zum Zeitpunkt des
+Inkrafttretens dieses Übereinkommens für diesen Staat nicht um Vorräte nicht markierter Sprengstoffe handelt, die sich im Besitz von militärische oder polizeiliche
+Aufgaben wahrnehmenden Behörden befinden und als Bestandteil in ordnungsgemäss genehmigten militärischen Vorrichtungen enthalten sind, in seinem Hoheitsgebiet so bald wie möglich vernichtet werden.
+5. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um über den Besitz und
+die Übertragung des Besitzes der in Teil 1 Abschnitt II des Technischen Anhangs
+dieses Übereinkommens genannten Sprengstoffe eine strenge und wirksame Kontrolle auszuüben, um dadurch ihre Abzweigung oder Verwendung für Zwecke zu
+verhindern, die den Zielen des Übereinkommens entgegenstehen.
+6. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um sicherzustellen, dass
+nicht markierte Sprengstoffe, die seit Inkrafttreten dieses Übereinkommens für diesen Staat hergestellt wurden und nicht Bestandteile im Sinne des Teiles 1 Abschnitt II Buchstabe d des Technischen Anhangs des Übereinkommens sind, sowie
+3
+
+0.748.710.4
+
+Luftfahrt
+
+nicht markierte Sprengstoffe, die nicht mehr unter andere Buchstaben des genannten
+Abschnitts II fallen, in seinem Hoheitsgebiet so bald wie möglich vernichtet werden.
+Art. V
+1. Durch dieses Übereinkommen wird eine Internationale Technische Sprengstoffkommission (im folgenden als «Kommission» bezeichnet) gegründet, die aus mindestens fünfzehn und höchstens neunzehn Mitgliedern besteht, die vom Rat der
+Internationalen Zivilluftfahrt-Organisation (im folgenden als «Rat» bezeichnet) aus
+einem Kreis von Personen bestellt werden, die von den Vertragsstaaten des Übereinkommens vorgeschlagen werden.
+2. Die Mitglieder der Kommission müssen Sachverständige mit unmittelbaren und
+umfangreichen Erfahrungen auf dem Gebiet der Herstellung, des Aufspürens oder
+der Erforschung von Sprengstoffen sein.
+3. Die Amtszeit der Mitglieder der Kommission beträgt drei Jahre; sie können wiederernannt werden.
+4. Die Tagungen der Kommission werden mindestens einmal jährlich am Sitz der
+Internationalen Zivilluftfahrt-Organisation oder an Orten und zu Zeiten einberufen,
+die vom Rat festgelegt oder genehmigt werden.
+5. Die Kommission gibt sich eine Geschäftsordnung; diese bedarf der Genehmigung
+durch den Rat.
+Art. VI
+1. Die Kommission bewertet technische Entwicklungen bei der Herstellung, der
+Markierung und dem Aufspüren von Sprengstoffen.
+2. Die Kommission erstattet den Vertragsstaaten und den betroffenen internationalen Organisationen über den Rat Bericht über ihre Erkenntnisse.
+3. Falls notwendig, empfiehlt die Kommission dem Rat Änderungen des Technischen Anhangs dieses Übereinkommens. Die Kommission bemüht sich, ihre
+Beschlüsse über solche Empfehlungen durch Konsens zu fassen. Kommt ein Konsens nicht zustande, so fasst die Kommission diese Beschlüsse mit Zweidrittelmehrheit der Stimmen ihrer Mitglieder.
+4. Der Rat kann den Vertragsstaaten auf Empfehlung der Kommission Änderungen
+des Technischen Anhangs dieses Übereinkommens vorschlagen.
+Art. VII
+1. Jeder Vertragsstaat kann dem Rat innerhalb von neunzig Tagen nach der Notifikation eines Änderungsvorschlags zum Technischen Anhang dieses Übereinkommens seine Stellungnahme übermitteln. Der Rat leitet diese Stellungnahme so bald
+wie möglich an die Kommission zur Prüfung weiter. Der Rat fordert jeden Vertragsstaat, der zu dem Änderungsvorschlag Stellung nimmt oder dagegen Einspruch
+erhebt, auf, die Kommission zu konsultieren.
+
+4
+
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+
+0.748.710.4
+
+2. Die Kommission prüft die nach Absatz 1 vorgebrachten Ansichten der Vertragsstaaten und erstattet dem Rat Bericht. Nach Prüfung des Berichts der Kommission und unter Berücksichtigung der Art der Änderung und der Stellungnahmen der
+Vertragsstaaten einschliesslich der Herstellerstaaten kann der Rat die Änderung
+allen Vertragsstaaten zur Annahme vorschlagen.
+3. Haben gegen einen Änderungsvorschlag innerhalb von neunzig Tagen nach der
+Notifikation der Änderung durch den Rat nicht fünf oder mehr Vertragsstaaten
+durch eine an den Rat gerichtete schriftliche Notifikation Einspruch erhoben, so gilt
+die Änderung als angenommen und tritt für die Vertragsstaaten, die nicht ausdrücklich Einspruch erhoben haben, nach einhundertachtzig Tagen oder nach der im
+Änderungsvorschlag festgelegten Frist in Kraft.
+4. Die Vertragsstaaten, die ausdrücklich Einspruch gegen den Änderungsvorschlag
+erhoben haben, können später durch Hinterlegung einer Annahme- oder Genehmigungsurkunde ihre Zustimmung ausdrücken, durch die Änderung gebunden zu sein.
+5. Haben fünf oder mehr Vertragsstaaten Einspruch gegen den Änderungsvorschlag
+erhoben, so verweist der Rat ihn zu weiterer Prüfung an die Kommission.
+6. Ist der Änderungsvorschlag nicht nach Absatz 3 angenommen worden, so kann
+der Rat auch eine Konferenz aller Vertragsstaaten einberufen.
+Art. VIII
+1. Die Vertragsstaaten übermitteln dem Rat nach Möglichkeit Informationen, die
+der Kommission bei der Wahrnehmung ihrer Aufgaben nach Artikel VI Absatz 1
+nützen können.
+2. Die Vertragsstaaten halten den Rat über die Massnahmen auf dem laufenden, die
+sie zur Durchführung dieses Übereinkommens getroffen haben. Der Rat übermittelt
+diese Auskünfte allen Vertragsstaaten und betroffenen internationalen Organisationen.
+Art. IX
+Der Rat trifft in Zusammenarbeit mit den Vertragsstaaten und den betroffenen internationalen Organisationen geeignete Massnahmen, um die Durchführung dieses
+Übereinkommens zu erleichtern, einschliesslich der Gewährung technischer Unterstützung sowie Massnahmen zum Austausch von Informationen über technische
+Entwicklungen bei der Markierung und dem Aufspüren von Sprengstoffen.
+Art. X
+Der Technische Anhang dieses Übereinkommens ist Bestandteil des Übereinkommens.
+Art. XI
+1. Jede Streitigkeit zwischen zwei oder mehr Vertragsstaaten über die Auslegung
+oder Anwendung dieses Übereinkommens, die nicht durch Verhandlungen beigelegt
+
+5
+
+0.748.710.4
+
+Luftfahrt
+
+werden kann, wird auf Verlangen eines dieser Staaten einem Schiedsverfahren
+unterworfen. Können sich die Parteien innerhalb von sechs Monaten nach dem Zeitpunkt, zu dem das Schiedsverfahren verlangt worden ist, über seine Ausgestaltung
+nicht einigen, so kann jede dieser Parteien die Streitigkeit dem Internationalen
+Gerichtshof unterbreiten, indem sie einen seinem Statut entsprechenden Antrag
+stellt.
+2. Jeder Vertragsstaat kann bei der Unterzeichnung, Ratifikation, Annahme oder
+Genehmigung dieses Übereinkommens oder dem Beitritt zu diesem erklären, dass er
+sich durch Absatz 1 nicht als gebunden betrachtet. Die anderen Vertragsstaaten sind
+gegenüber einem Vertragsstaat, der einen solchen Vorbehalt gemacht hat, durch
+Absatz 1 nicht gebunden.
+3. Jeder Vertragsstaat, der einen Vorbehalt nach Absatz 2 gemacht hat, kann diesen.
+Vorbehalt jederzeit durch eine an den Depositar gerichtete Notifikation zurückziehen.
+Art. XII
+Mit Ausnahme des in Artikel XI vorgesehenen Falles sind Vorbehalte zu diesem
+Übereinkommen nicht zulässig.
+Art. XIII
+1. Dieses Übereinkommen liegt am 1. März 1991 in Montreal für die Teilnehmerstaaten der vom 12. Februar bis 1. März 1991 in Montreal abgehaltenen Internationalen Luftrechtskonferenz zur Unterzeichnung auf. Nach dem 1. März 1991 liegt
+das Übereinkommen für alle Staaten am Sitz der Internationalen ZivilluftfahrtOrganisation in Montreal zur Unterzeichnung auf, bis es nach Absatz 3 in Kraft tritt.
+Ein Staat, der das Übereinkommen nicht unterzeichnet, kann ihm jederzeit beitreten.
+2. Dieses Übereinkommen bedarf der Ratifikation, der Annahme, der Genehmigung
+oder des Beitritts durch die Staaten. Die Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunden werden bei der Internationalen Zivilluftfahrt-Organisation
+hinterlegt, die hiermit zum Depositar bestimmt wird. Bei der Hinterlegung seiner
+Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklärt jeder Staat,
+ob er ein Herstellerstaat ist oder nicht.
+3. Dieses Übereinkommen tritt am sechzigsten Tag nach Hinterlegung der fünfunddreissigsten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim
+Depositar in Kraft, sofern mindestens fünf hinterlegende Staaten nach Absatz 2
+erklärt haben, dass sie Herstellerstaaten sind. Sollten fünfunddreissig Urkunden
+hinterlegt sein, bevor fünf Herstellerstaaten ihre Urkunden hinterlegt haben, so tritt
+das Übereinkommen am sechzigsten Tag nach Hinterlegung der Ratifikations-,
+Annahme-, Genehmigungs- oder Beitrittsurkunde des fünften Herstellerstaats in
+Kraft.
+4. Für andere Staaten tritt dieses Übereinkommen sechzig Tage nach Hinterlegung
+ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
+
+6
+
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+
+0.748.710.4
+
+5. Der Depositar lässt dieses Übereinkommen sogleich nach seinem Inkrafttreten
+gemäss Artikel 102 der Charta der Vereinten Nationen und gemäss Artikel 83 des
+Abkommens über die Internationale Zivilluftfahrt (Chicago, 19443) registrieren.
+Art. XIV
+Der Depositar notifiziert allen Unterzeichnern und Vertragsstaaten umgehend
+1.
+
+jede Unterzeichnung dieses Übereinkommens und deren Zeitpunkt;
+
+2.
+
+jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde und deren Zeitpunkt, mit besonderem Hinweis darauf, ob ein
+Staat sich als Herstellerstaat bezeichnet hat;
+
+3.
+
+den Zeitpunkt des Inkrafttretens dieses Übereinkommens;
+
+4.
+
+den Zeitpunkt des Inkrafttretens jeder Änderung dieses Übereinkommens
+oder seines Technischen Anhangs;
+
+5.
+
+jede Kündigung nach Artikel XV;
+
+6.
+
+jede Erklärung nach Artikel XI Absatz 2.
+
+Art. XV
+1. Jeder Vertragsstaat kann dieses Übereinkommen durch eine an den Depositar
+gerichtete schriftliche Notifikation kündigen.
+2. Die Kündigung wird einhundertachtzig Tage nach Eingang der Notifikation beim
+Depositar wirksam.
+Zu Urkund dessen haben die unterzeichneten, hierzu von ihren Regierungen gehörig
+befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+Geschehen zu Montreal am 1. März 1991 in einer Urschrift in fünf gleichermassen
+verbindlichen Wortlauten in englischer, französischer, russischer, spanischer und
+arabischer Sprache.
+(Es folgen die Unterschriften)
+
+3
+
+SR 0.748.0
+
+7
+
+0.748.710.4
+
+Luftfahrt
+
+Technischer Anhang
+Teil 1: Beschreibung der Sprengstoffe
+I. Die in Artikel I Absatz l bezeichneten Sprengstoffe sind solche
+a)
+
+die aus einem oder mehreren hochbrisanten Stoffen zusammengesetzt sind,
+die in reiner Form bei einer Temperatur von 25 °C einen Dampfdruck von
+weniger als 10–4 Pa haben;
+
+b)
+
+die mit einem Bindemittel versehen sind und
+
+c)
+
+die als Gemisch bei normaler Zimmertemperatur verformbar oder elastisch
+sind.
+
+II. Folgende Sprengstoffe gelten, selbst wenn sie der Beschreibung in Abschnitt I
+entsprechen, nicht als Sprengstoffe, solange sie für die im folgenden genannten
+Zwecke in Besitz gehalten oder verwendet werden oder im nachstehenden Sinne als
+Bestandteil enthalten bleiben, nämlich solche Sprengstoffe,
+a)
+
+die in begrenzten Mengen ausschliesslich zur Verwendung in ordnungsgemäss genehmigter Forschung, Entwicklung oder Erprobung neuer oder
+modifizierter Sprengstoffe hergestellt oder in Besitz gehalten werden;
+
+b)
+
+die in begrenzten Mengen ausschliesslich zur Verwendung in ordnungsgemäss genehmigter Ausbildung auf dem Gebiet des Aufspürens von
+Sprengstoffen und/oder der Entwicklung oder Erprobung von Geräten zum
+Aufspüren von Sprengstoffen hergestellt oder in Besitz gehalten werden;
+
+c)
+
+die in begrenzten Mengen ausschliesslich zur Verwendung für ordnungsgemäss genehmigte Zwecke der forensischen Wissenschaften hergestellt
+oder in Besitz gehalten werden oder
+
+d)
+
+die im Hoheitsgebiet des Herstellerstaats innerhalb von drei Jahren nach
+Inkrafttreten dieses Übereinkommens für diesen Staat dazu bestimmt sind,
+Bestandteile ordnungsgemäss genehmigter militärischer Vorrichtungen zu
+sein, oder als solche darin enthalten sind. Solche innerhalb dieses Dreijahreszeitraums hergestellten Vorrichtungen gelten als ordnungsgemäss
+genehmigte militärische Vorrichtungen im Sinne des Artikels IV Absatz 4.
+
+III. In diesem Teil
+–
+
+bedeutet «ordnungsgemäss genehmigt» in Abschnitt II Buchstaben a, b und
+c nach den Gesetzen und sonstigen Vorschriften des betreffenden Vertragsstaats erlaubt
+und
+
+–
+
+8
+
+umfasst der Begriff «hochbrisante Stoffe», ohne darauf beschränkt zu sein,
+Cyclotetramethylen-tetranitramin (HMX, Oktogen), Pentaerythrit-tetranitrat
+(PETN, Nitropenta) und Cyclotrimethylen-trinitramin (RDX, Hexogen).
+
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+
+0.748.710.4
+
+Teil 2: Markierungsstoffe
+Ein Markierungsstoff ist jeder der in der folgenden Tabelle aufgeführten Stoffe. Die
+in dieser Tabelle beschriebenen Markierungsstoffe sind dazu bestimmt, durch ihr
+Verdampfen die Aufspürbarkeit von Sprengstoffen zu verbessern. In jedem Fall hat
+die Beimischung eines Markierungsstoffs zu einem Sprengstoff so zu erfolgen, dass
+eine homogene Verteilung im Endprodukt erreicht wird. Die Mindestkonzentration
+eines Markierungsstoffs im Endprodukt zur Zeit der Herstellung muss dem in der
+Tabelle angegebenen Wert entsprechen.
+Tabelle
+Name des Markierungsstoffs
+
+Bruttoformel
+
+Molekulargewicht
+
+Mindestkonzentration
+
+Ethylenglykoldinitrat
+(EGON)
+
+C2H4(NO3)2
+
+152
+
+0,2 % Massengehalt
+
+2,3-Dimethyl-2,3-dinitrobutan (DMNB)
+
+C6H12(NO2)2
+
+176
+
+0,1 % Massengehalt
+
+para-Mononitrotoluol
+(p-MNT)
+
+C7H7NO2
+
+137
+
+0,5 % Massengehalt
+
+ortho-Mononitrotoluol
+(o-MNT)
+
+C7H7NO2
+
+137
+
+0,5 % Massengehalt
+
+Jeder Sprengstoff, der als Ergebnis seiner üblichen Herstellung einen der aufgeführten Markierungsstoffe in der erforderlichen Mindestkonzentration oder darüber enthält, gilt als markiert.
+
+9
+
+0.748.710.4
+
+Luftfahrt
+
+Geltungsbereich des Übereinkommens am 5. Juli 2002
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
+Ägypten1
+Algerien*1
+Argentinien2
+Aserbaidschan1
+Bahrain1
+Belarus1
+Botswana1
+Brasilien*2
+Bulgarien2
+Chile1
+China-Hongkong1 3
+Dänemark*1
+Deutschland2
+Ecuador1
+El Salvador1
+Eritrea1
+Estland1
+Finnland2
+Frankreich2
+Gambia1
+Georgien1
+Ghana1
+Griechenland2
+Guatemala1
+Indien*2
+Japan2
+Jordanien1
+Kamerun1
+Kanada2
+Kasachstan1
+Katar1
+Kirgisistan1
+Kuba*1
+Kuwait1
+Lettland1
+Libanon1
+Litauen1
+Malediven1
+
+19. Juli
+1993
+14. November 1996 B
+8. März
+1999
+4. Juli
+2000 B
+30. Januar
+1996 B
+1. Februar
+2002
+19. September 2000 B
+4. Oktober
+2001
+8. September 1999
+2. August
+2000
+22. März
+2001
+5. Oktober
+1998
+17. Dezember 1998
+15. Dezember 1995
+18. Februar
+2000 B
+1. Dezember 1994 B
+5. März
+1996 B
+5. Dezember 2001
+21. Mai
+1997
+20. Juni
+2000 B
+25. April
+2000 B
+22. April
+1998
+30. Oktober
+1995
+26. November 1997 B
+16. November 1999 B
+26. September 1997 B
+23. Mai
+1996
+3. Juni
+1998 B
+29. November 1996
+18. Mai
+1995 B
+9. November 1998 B
+14. Juli
+2000 B
+30. November 2001 B
+18. März
+1996
+17. August
+1999 B
+26. November 1997
+21. November 1996 B
+22. März
+1999 B
+
+21. Juni
+1998
+21. Juni
+1998
+7. Mai
+1999
+2. September 2000
+21. Juni
+1998
+7. April
+2002
+18. November 2000
+3. Dezember 2001
+7. November 1999
+1. Oktober 2000
+1. Juli
+1997
+4. Dezember 1998
+15. Februar
+1999
+21. Juni
+1998
+18. April
+2000
+21. Juni
+1998
+21. Juni
+1998
+3. Februar
+2002
+21. Juni
+1998
+19. August
+2000
+24. Juni
+2000
+21. Juni
+1998
+21. Juni
+1998
+21. Juni
+1998
+15. Januar
+2000
+21. Juni
+1998
+21. Juni
+1998
+2. August
+1998
+21. Juni
+1998
+21. Juni
+1998
+8. Januar
+1999
+12. September 2000
+29. Januar
+2002
+21. Juni
+1998
+16. Oktober 1999
+21. Juni
+1998
+21. Juni
+1998
+21. Mai
+1999
+
+10
+
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+
+0.748.710.4
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
+Mali1
+Malta1
+Marokko1
+Mazedonien1
+Mexiko1
+Moldova1
+Monaco1
+Mongolei1
+Niederlande1
+Norwegen2
+Oman1
+Österreich2
+Palau1
+Panama1
+Peru*1
+Rumänien1
+Sambia1
+Samoa1
+Saudi-Arabien*1
+Schweiz2
+Slowakei2
+Slowenien1
+Spanien2
+Sri Lanka1
+Südafrika2
+Sudan1
+Trinidad und Tobago1
+Tschechische Republik2
+Tunesien1
+Türkei*1
+Ukraine1
+Ungarn1
+Uruguay1
+Usbekistan1
+Vereinigte Arabische Emirate1
+Vereinigte Staaten2
+Vereinigtes Königreich2
+Britische Jungferninseln
+Falklandinseln
+Guernsey
+
+28. September 2000
+15. November 1994 B
+26. Mai
+1999 B
+21. September 1998 B
+9. April
+1992
+1. Dezember 1997 B
+14. Mai
+1998 B
+22. September 1999 B
+4. Mai
+1998
+9. Juli
+1992
+13. Dezember 2001 B
+31. Mai
+1999
+30. November 2001 B
+12. April
+1996 B
+7. Februar
+1996
+21. September 1998 B
+31. Mai
+1995 B
+9. Juli
+1998 B
+11. Juli
+1996 B
+3. April
+1995
+20. März
+1995 N
+5. Juni
+2000 B
+31. Mai
+1994
+11. Oktober
+2001 B
+1. Dezember 1999 B
+25. Mai
+2000 B
+3. April
+2001 B
+25. März
+1993 N
+28. Mai
+1997 B
+14. Dezember 1994
+18. März
+1999
+11. Januar
+1994
+14. Juni
+2001 B
+9. Juni
+1999 B
+21. Dezember 1992 B
+9. April
+1997
+28. April
+1997
+27. November 2000
+31. August
+1999
+31. August
+1999
+
+27. November 2000
+21. Juni
+1998
+25. Juli
+1999
+20. November 1998
+21. Juni
+1998
+21. Juni
+1998
+13. Juli
+1998
+21. November 1999
+3. Juli
+1998
+21. Juni
+1998
+11. Februar
+2002
+30. Juli
+1999
+29. Januar
+2002
+21. Juni
+1998
+21. Juni
+1998
+20. November 1998
+21. Juni
+1998
+7. September 1998
+21. Juni
+1998
+21. Juni
+1998
+21. Juni
+1998
+4. August
+2000
+21. Juni
+1998
+10. Dezember 2001
+30. Januar
+2000
+24. Juli
+2000
+2. Juni
+2001
+21. Juni
+1998
+21. Juni
+1998
+21. Juni
+1998
+17. Mai
+1999
+21. Juni
+1998
+13. August
+2001
+8. August
+1999
+21. Juni
+1998
+21. Juni
+1998
+21. Juni
+1998
+26. Januar
+2001
+30. Oktober 1999
+30. Oktober 1999
+
+11
+
+0.748.710.4
+
+Vertragsstaaten
+
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+*
+1
+2
+3
+
+Luftfahrt
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+31. August
+31. August
+31. August
+31. August
+
+In-Kraft-Treten
+
+1999
+1999
+1999
+1999
+
+30. Oktober
+30. Oktober
+30. Oktober
+30. Oktober
+
+1999
+1999
+1999
+1999
+
+Vorbehalte und Erklärungen siehe hiernach.
+Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereinkommens,
+dass er nicht ein Herstellerstaat ist.
+Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereinkommens,
+dass er ein Herstellerstaat ist.
+Auf Grund einer Erklärung der Volksrepublik China vom 22. März 2001
+ist das Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion
+(SAR) Hongkong anwendbar.
+
+Vorbehalte und Erklärungen
+Algerien
+Nicht an Artikel XI Absatz 1 des Übereinkommens gebunden.
+Brasilien
+Gleicher Vorbehalt wie Algerien.
+Dänemark
+Bis auf weiteres findet das Übereinkommen keine Anwendung auf die Färöer.
+Indien
+Gleicher Vorbehalt wie Algerien.
+Kuba
+Gleicher Vorbehalt wie Algerien.
+Peru
+Gleicher Vorbehalt wie Algerien.
+Saudi-Arabien
+Das Königreich Saudi-Arabien ist durch Artikel XI Absatz 1 nur bei Vorliegen einer
+ausdrücklichen Erklärung seinerseits und auf der Grundlage einer Einzelfallentscheidung gebunden.
+Türkei
+Gleich Vorbehalt wie Algerien.
+
+12
