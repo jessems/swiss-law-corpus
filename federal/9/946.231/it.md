@@ -5,362 +5,196 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/564"
 title: "Legge federale del 22 marzo 2002 sull'applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb)"
 short: "LEmb"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-564-20030101-it-pdf-a.pdf"
-format: "pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20040801/it/xml/fedlex-data-admin-ch-eli-cc-2002-564-20040801-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sull’applicazione di sanzioni internazionali
-
 946.231
 
-(Legge sugli embarghi, LEmb)
-del 22 marzo 2002 (Stato 26 novembre 2002)
+Legge federale<br>sull’applicazione di sanzioni internazionali<br>(Legge sugli embarghi, LEmb)
+
+del 22 marzo 2002 (Stato 1° agosto 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 54 capoverso 1, 122 capoverso 1 e 123 capoverso 1
-della Costituzione federale1;
-visto il messaggio del Consiglio federale del 20 dicembre 20002,
+
+visti gli articoli 54 capoverso 1, 122 capoverso 1 e 123 capoverso 1<br>della Costituzione federale[^1], <br>visto il messaggio del Consiglio federale del 20 dicembre 2000[^2],
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
-1 La Confederazione può disporre misure coercitive per applicare le sanzioni volte a
+<sup>1</sup> La Confederazione può disporre misure coercitive per applicare le sanzioni volte a far rispettare il diritto internazionale pubblico, in particolare i diritti dell’uomo, adottate dall’Organizzazione delle Nazioni Unite, dall’Organizzazione per la sicurezza e la cooperazione in Europa o dai principali partner commerciali della Svizzera.
 
-far rispettare il diritto internazionale pubblico, in particolare i diritti dell’uomo,
-adottate dall’Organizzazione delle Nazioni Unite, dall’Organizzazione per la sicurezza e la cooperazione in Europa o dai principali partner commerciali della Svizzera.
-2 Sono fatte salve le misure del Consiglio federale volte a preservare gli interessi del
+<sup>2</sup> Sono fatte salve le misure del Consiglio federale volte a preservare gli interessi del Paese ai sensi dell’articolo 184 capoverso 3 della Costituzione federale.
 
-Paese ai sensi dell’articolo 184 capoverso 3 della Costituzione federale.
-3 Le misure coercitive possono segnatamente:
+<sup>3</sup>
 
-a.
+Le misure coercitive possono segnatamente:
 
-limitare, direttamente o indirettamente, il traffico delle merci, dei servizi, dei
-pagamenti e dei capitali, la circolazione delle persone e gli scambi scientifici, tecnologici e culturali;
+- a. limitare, direttamente o indirettamente, il traffico delle merci, dei servizi, dei pagamenti e dei capitali, la circolazione delle persone e gli scambi scientifici, tecnologici e culturali;
+- b. consistere in divieti, obblighi di autorizzazione e di notificazione nonché in altre restrizioni di diritti.
 
-b.
+###### Art. 2 Competenza
 
-consistere in divieti, obblighi di autorizzazione e di notificazione nonché in
-altre restrizioni di diritti.
+<sup>1</sup> Il Consiglio federale è competente per emanare le misure coercitive. Può stabilire deroghe per sostenere attività umanitarie o per tutelare interessi svizzeri.
 
-Art. 2
+<sup>2</sup> Può segnatamente stabilire deroghe ai sensi del capoverso 1 per la fornitura di derrate alimentari, medicinali e mezzi terapeutici che servono a scopi umanitari.
 
-Competenza
+<sup>3</sup> Le misure coercitive sono emanate sotto forma di ordinanza.
 
-1 Il Consiglio federale è competente per emanare le misure coercitive. Può stabilire
+# Sezione 2: Controllo
 
-deroghe per sostenere attività umanitarie o per tutelare interessi svizzeri.
-2 Può segnatamente stabilire deroghe ai sensi del capoverso 1 per la fornitura di der-
-
-rate alimentari, medicinali e mezzi terapeutici che servono a scopi umanitari.
-3 Le misure coercitive sono emanate sotto forma di ordinanza.
-
-AS 2002 3673
-1
-RS 101
-2
-FF 2001 1247
-
-1
-
-946.231
-
-Commercio con l’estero
-
-Sezione 2: Controllo
-Art. 3
-
-Obbligo di informare
+###### Art. 3 Obbligo di informare
 
 Chiunque è interessato, direttamente o indirettamente, da misure previste dalla presente legge è tenuto a fornire agli organi di controllo tutte le informazioni e a presentare i documenti necessari per una valutazione o un controllo esaustivi.
-Art. 4
 
-Attribuzioni degli organi di controllo
+###### Art. 4 Attribuzioni degli organi di controllo
 
-1 Gli organi di controllo sono autorizzati ad accedere, senza preavviso e durante
+<sup>1</sup> Gli organi di controllo sono autorizzati ad accedere, senza preavviso e durante l’orario di lavoro usuale, ai locali commerciali delle persone tenute a fornire informazioni, a ispezionarli e a consultare i documenti pertinenti. Assicurano le prove a carico.
 
-l’orario di lavoro usuale, ai locali commerciali delle persone tenute a fornire informazioni, a ispezionarli e a consultare i documenti pertinenti. Assicurano le prove a
-carico.
-2 Essi possono avvalersi delle polizie dei Cantoni e dei Comuni e degli organi
-istruttori dell’Amministrazione delle dogane.
-3 Gli organi di controllo e le autorità di cui essi si avvalgono sono tenuti al segreto
-d’ufficio e prendono, nel proprio campo, le precauzioni necessarie per impedire lo
-spionaggio economico.
+<sup>2</sup> Essi possono avvalersi delle polizie dei Cantoni e dei Comuni e degli organi istruttori dell’Amministrazione delle dogane.
 
-Sezione 3: Protezione dei dati e collaborazione fra autorità
-Art. 5
+<sup>3</sup> Gli organi di controllo e le autorità di cui essi si avvalgono sono tenuti al segreto d’ufficio e prendono, nel proprio campo, le precauzioni necessarie per impedire lo spionaggio economico.
 
-Trattamento dei dati
+# Sezione 3: Protezione dei dati e collaborazione fra autorità
 
-1 Le autorità federali competenti possono trattare dati personali nella misura in cui è
+###### Art. 5 Trattamento dei dati
 
-necessario per l’esecuzione della presente legge e delle ordinanze di cui all’articolo 2 capoverso 3.
-2 Esse possono trattare dati personali degni di particolare protezione solo se tali dati
-concernono sanzioni e procedimenti amministrativi o penali. Altri dati personali degni di particolare protezione possono essere trattati solo se è indispensabile per la
-trattazione di un singolo caso.
+<sup>1</sup> Le autorità federali competenti possono trattare dati personali nella misura in cui è necessario per l’esecuzione della presente legge e delle ordinanze di cui all’articolo 2 capoverso 3.
 
-Art. 6
+<sup>2</sup> Esse possono trattare dati personali degni di particolare protezione solo se tali dati concernono sanzioni e procedimenti amministrativi o penali. Altri dati personali degni di particolare protezione possono essere trattati solo se è indispensabile per la trattazione di un singolo caso.
 
-Assistenza amministrativa in Svizzera
+###### Art. 6 Assistenza amministrativa in Svizzera
 
-Le autorità federali competenti e gli organi di polizia dei Cantoni e dei Comuni possono comunicarsi e comunicare alle competenti autorità di vigilanza dati, inclusi dati
-personali degni di particolare protezione, nella misura in cui è necessario all’esecuzione della presente legge e delle ordinanze di cui all’articolo 2 capoverso 3.
-Art. 7
+Le autorità federali competenti e gli organi di polizia dei Cantoni e dei Comuni possono comunicarsi e comunicare alle competenti autorità di vigilanza dati, inclusi dati personali degni di particolare protezione, nella misura in cui è necessario all’esecuzione della presente legge e delle ordinanze di cui all’articolo 2 capoverso 3.
 
-Assistenza amministrativa e giudiziaria tra autorità svizzere e estere
+###### Art. 7 Assistenza amministrativa e giudiziaria tra autorità svizzere e estere
 
-1 Le autorità federali competenti in materia di esecuzione, di controllo, di preven-
+<sup>1</sup>
 
-zione dei reati o di perseguimento penale possono collaborare con le autorità estere
-competenti nonché con organizzazioni o consessi internazionali, nella misura in cui:
+Le autorità federali competenti in materia di esecuzione, di controllo, di prevenzione dei reati o di perseguimento penale possono collaborare con le autorità estere competenti nonché con organizzazioni o consessi internazionali, nella misura in cui:
 
-2
+- a. è necessario all’esecuzione della presente legge e delle ordinanze di cui all’articolo 2 capoverso 3 o di prescrizioni estere corrispondenti o di prescrizioni di organizzazioni internazionali; e
+- b. le autorità estere, le organizzazioni o i consessi internazionali sono vincolati dal segreto d’ufficio o da un obbligo analogo di mantenere il segreto e garantiscono nel loro campo la protezione contro lo spionaggio industriale.
 
-Legge sugli embarghi
+<sup>2</sup>
 
-946.231
+Esse possono in particolare chiedere alle autorità estere nonché a organizzazioni o consessi internazionali la comunicazione dei dati necessari. A tale scopo possono comunicare loro dati, inclusi dati personali degni di particolare protezione, concernenti segnatamente:
 
-a.
+- a. la qualità, la quantità, il luogo di destinazione e di utilizzazione, l’impiego previsto e i destinatari dei beni;
+- b. le persone che partecipano alla fabbricazione, alla fornitura o alla mediazione dei beni;
+- c. le modalità finanziarie dell’operazione;
+- d. i conti bloccati e i valori patrimoniali.
 
-è necessario all’esecuzione della presente legge e delle ordinanze di cui
-all’articolo 2 capoverso 3 o di prescrizioni estere corrispondenti o di prescrizioni di organizzazioni internazionali; e
+<sup>3</sup>
 
-b.
+Le autorità federali possono comunicare i dati di cui al capoverso 2, di propria iniziativa o su domanda dello Stato estero, se lo Stato in questione:
 
-le autorità estere, le organizzazioni o i consessi internazionali sono vincolati
-dal segreto d’ufficio o da un obbligo analogo di mantenere il segreto e garantiscono nel loro campo la protezione contro lo spionaggio industriale.
+- a. accorda la reciprocità e applica esso pure le sanzioni internazionali;
+- b. garantisce che i dati sono trattati unicamente per scopi conformi alla presente legge; e
+- c. garantisce che i dati sono utilizzati in un procedimento penale soltanto se l’assistenza giudiziaria in materia penale non sarebbe esclusa in virtù della natura del reato.
 
-2 Esse possono in particolare chiedere alle autorità estere nonché a organizzazioni o
+<sup>4</sup> L’amministrazione federale interessata valuta, d’intesa con l’ufficio federale competente per l’assistenza giudiziaria[^3], se sono soddisfatte le condizioni per l’utilizzo di dati in un procedimento penale secondo il capoverso 3 lettera c.
 
-consessi internazionali la comunicazione dei dati necessari. A tale scopo possono
-comunicare loro dati, inclusi dati personali degni di particolare protezione, concernenti segnatamente:
-a.
+<sup>5</sup> Le autorità federali possono comunicare i dati anche a organizzazioni o consessi internazionali, alle condizioni di cui al capoverso 3; in tal caso si può rinunciare al requisito della reciprocità.
 
-la qualità, la quantità, il luogo di destinazione e di utilizzazione, l’impiego
-previsto e i destinatari dei beni;
+<sup>6</sup> In caso d’infrazioni alla presente legge, è possibile accordare assistenza giudiziaria alle autorità estere, alle organizzazioni o ai consessi internazionali di cui al capoverso 1. Tali infrazioni non sono considerate reati contro provvedimenti di politica monetaria, commerciale o economica ai sensi dell’articolo 3 capoverso 3 della legge sull’assistenza internazionale in materia penale del 20 marzo 1981[^4]; rimangono applicabili le disposizioni procedurali di tale legge.
 
-b.
+# Sezione 4: Protezione giuridica
 
-le persone che partecipano alla fabbricazione, alla fornitura o alla mediazione dei beni;
+###### Art. 8
 
-c.
+La procedura per i ricorsi contro le decisioni adottate in virtù della presente legge è disciplinata dalle disposizioni generali sulla procedura federale.
 
-le modalità finanziarie dell’operazione;
+# Sezione 5: Disposizioni penali e misure[^5]
 
-d.
+###### Art. 9 Delitti
 
-i conti bloccati e i valori patrimoniali.
+<sup>1</sup> Chiunque intenzionalmente viola disposizioni delle ordinanze di cui all’articolo 2 capoverso 3, la cui violazione è dichiarata punibile, è punito con la detenzione fino a un anno o con la multa fino a 500 000 franchi.
 
-3 Le autorità federali possono comunicare i dati di cui al capoverso 2, di propria ini-
+<sup>2</sup> Nei casi gravi, la pena è la detenzione fino a cinque anni. Con la pena privativa della libertà può essere cumulata la multa fino a un milione di franchi.
 
-ziativa o su domanda dello Stato estero, se lo Stato in questione:
-a.
+<sup>3</sup> Se il reato è commesso per negligenza, la pena è la detenzione fino a tre mesi o la multa fino a 100 000 franchi.
 
-accorda la reciprocità e applica esso pure le sanzioni internazionali;
+###### Art. 10 Contravvenzioni
 
-b.
+<sup>1</sup>
 
-garantisce che i dati sono trattati unicamente per scopi conformi alla presente legge; e
+Chiunque intenzionalmente:
 
-c.
-
-garantisce che i dati sono utilizzati in un procedimento penale soltanto se
-l’assistenza giudiziaria in materia penale non sarebbe esclusa in virtù della
-natura del reato.
-
-4 L’amministrazione federale interessata valuta, d’intesa con l’ufficio federale competente per l’assistenza giudiziaria3, se sono soddisfatte le condizioni per l’utilizzo
-di dati in un procedimento penale secondo il capoverso 3 lettera c.
-5 Le autorità federali possono comunicare i dati anche a organizzazioni o consessi
-internazionali, alle condizioni di cui al capoverso 3; in tal caso si può rinunciare al
-requisito della reciprocità.
-6 In caso d’infrazioni alla presente legge, è possibile accordare assistenza giudiziaria
-
-alle autorità estere, alle organizzazioni o ai consessi internazionali di cui al capoverso 1. Tali infrazioni non sono considerate reati contro provvedimenti di politica monetaria, commerciale o economica ai sensi dell’articolo 3 capoverso 3 della legge
-sull’assistenza internazionale in materia penale del 20 marzo 19814; rimangono
-applicabili le disposizioni procedurali di tale legge.
-
-3
-4
-
-Attualmente l’Ufficio federale di giustizia
-RS 351.1
-
-3
-
-946.231
-
-Commercio con l’estero
-
-Sezione 4: Protezione giuridica
-Art. 8
-La procedura per i ricorsi contro le decisioni adottate in virtù della presente legge è
-disciplinata dalle disposizioni generali sulla procedura federale.
-
-Sezione 5: Disposizioni penali e misure
-Art. 9
-
-Delitti
-
-1 Chiunque intenzionalmente viola disposizioni delle ordinanze di cui all’articolo 2
-
-capoverso 3, la cui violazione è dichiarata punibile, è punito con la detenzione fino a
-un anno o con la multa fino a 500 000 franchi.
-2 Nei casi gravi, la pena è la detenzione fino a cinque anni. Con la pena privativa
-
-della libertà può essere cumulata la multa fino a un milione di franchi.
-3 Se il reato è commesso per negligenza, la pena è la detenzione fino a tre mesi o la
-multa fino a 100 000 franchi.
-
-Art. 10
-
-Contravvenzioni
-
-1 Chiunque intenzionalmente:
-
-a.
-
-rifiuta di fornire le informazioni, i documenti o l’accesso ai locali commerciali secondo gli articoli 3 e 4 capoverso 1, o fornisce indicazioni false o
-fallaci in merito;
-
-b.
-
-viola in altro modo disposizioni della presente legge o disposizioni delle ordinanze di cui all’articolo 2 capoverso 3, la cui violazione è dichiarata punibile, o viola una decisione emanata sotto comminatoria della pena prevista
-dal presente articolo, senza che tale comportamento sia punibile secondo
-un’altra fattispecie penale,
+- a. rifiuta di fornire le informazioni, i documenti o l’accesso ai locali commerciali secondo gli articoli 3 e 4 capoverso 1, o fornisce indicazioni false o fallaci in merito;
+- b. viola in altro modo disposizioni della presente legge o disposizioni delle ordinanze di cui all’articolo 2 capoverso 3, la cui violazione è dichiarata punibile, o viola una decisione emanata sotto comminatoria della pena prevista dal presente articolo, senza che tale comportamento sia punibile secondo un’altra fattispecie penale,
 
 è punito con l’arresto o con la multa fino a 100 000 franchi.
-2 Il tentativo e la complicità sono punibili.
-3 Se il reato è commesso per negligenza, la pena è la multa fino a 40 000 franchi.
-4 L’azione penale si prescrive in cinque anni. In caso di interruzione, il termine ordinario della prescrizione non può essere superato di più della metà.
 
-Art. 11
+<sup>2</sup> Il tentativo e la complicità sono punibili.
 
-Concorso di diverse disposizioni penali
+<sup>3</sup> Se il reato è commesso per negligenza, la pena è la multa fino a 40 000 franchi.
 
-1 Se un’infrazione alla presente legge costituisce simultaneamente un’infrazione alla
+<sup>4</sup> L’azione penale si prescrive in cinque anni. In caso di interruzione, il termine ordinario della prescrizione non può essere superato di più della metà.
 
-legge sul materiale bellico del 13 dicembre 19965, alla legge sul controllo dei beni
-a duplice impiego del 13 dicembre 19966 o alla legge sull’energia nucleare del
-5
-6
+###### Art. 11 Concorso di diverse disposizioni penali
 
-4
+<sup>1</sup> Se un’infrazione alla presente legge costituisce simultaneamente un’infrazione alla legge sul materiale bellico del 13 dicembre 1996[^6], alla legge sul controllo dei beni a duplice impiego del 13 dicembre 1996[^7] o alla legge sull’energia nucleare del 23 dicembre 1959[^8], sono applicabili solo le disposizioni penali di quella legge che prevede la pena più severa.
 
-RS 514.51
-RS 946.202
+<sup>2</sup> Se un’infrazione alla presente legge costituisce simultaneamente un’infrazione ai divieti secondo l’articolo 76 della legge sulle dogane del 1° ottobre 1925[^9], sono applicabili solo le disposizioni penali della legge sulle dogane; è fatto salvo il capoverso 1.
 
-Legge sugli embarghi
+###### Art. 12 Infrazioni commesse nelle aziende
 
-946.231
+Alle infrazioni commesse nelle aziende è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^10] sul diritto penale amministrativo.
 
-23 dicembre 19597, sono applicabili solo le disposizioni penali di quella legge che
-prevede la pena più severa.
-2 Se un’infrazione alla presente legge costituisce simultaneamente un’infrazione ai
-divieti secondo l’articolo 76 della legge sulle dogane del 1° ottobre 19258, sono applicabili solo le disposizioni penali della legge sulle dogane; è fatto salvo il capoverso 1.
+###### Art. 13 Confisca di oggetti e di valori patrimoniali
 
-Art. 12
+<sup>1</sup> Oggetti e valori patrimoniali sottostanti a una misura coercitiva sono confiscati, indipendentemente dalla punibilità di una data persona, se non è garantito che saranno ulteriormente utilizzati conformemente al diritto.
 
-Infrazioni commesse nelle aziende
+<sup>2</sup> Gli oggetti e i valori patrimoniali confiscati nonché l’eventuale ricavo della loro realizzazione sono devoluti alla Confederazione, fatta salva la legge federale del 19 marzo 2004[^11] sulla ripartizione dei valori patrimoniali confiscati.[^12]
 
-Alle infrazioni commesse nelle aziende è applicabile l’articolo 6 della legge federale
-del 22 marzo 19749 sul diritto penale amministrativo.
-Art. 13
+###### Art. 14 Giurisdizione
 
-Confisca di oggetti e di valori patrimoniali
+<sup>1</sup> È applicabile la legge federale del 22 marzo 1974[^13] sul diritto penale amministrativo.
 
-1 Oggetti e valori patrimoniali sottostanti a una misura coercitiva sono confiscati,
+<sup>2</sup> Se le disposizioni penali della presente legge sono applicabili, il Ministero pubblico della Confederazione può, su richiesta dell’amministrazione federale interessata, aprire un’inchiesta se l’importanza del reato lo giustifica. L’apertura dell’inchiesta da parte del Ministero pubblico della Confederazione fonda la giurisdizione federale.
 
-indipendentemente dalla punibilità di una data persona, se non è garantito che saranno ulteriormente utilizzati conformemente al diritto.
-2 Gli oggetti e i valori patrimoniali confiscati nonché l’eventuale ricavo della loro
-realizzazione sono devoluti alla Confederazione.
+# Sezione 6: Disposizioni finali
 
-Art. 14
+###### Art. 15 Rapporto
 
-Giurisdizione
+Il Consiglio federale informa l’Assemblea federale sull’applicazione della presente legge mediante i rapporti sulla politica economica esterna.
 
-1 È applicabile la legge federale del 22 marzo 197410 sul diritto penale amministra-
+###### Art. 16 Aggiornamento degli allegati di ordinanze
 
-tivo.
-2 Se le disposizioni penali della presente legge sono applicabili, il Ministero pubbli-
+Il Dipartimento competente[^14] può aggiornare gli allegati delle ordinanze di cui all’articolo 2 capoverso 3.
 
-co della Confederazione può, su richiesta dell’amministrazione federale interessata,
-aprire un’inchiesta se l’importanza del reato lo giustifica. L’apertura dell’inchiesta
-da parte del Ministero pubblico della Confederazione fonda la giurisdizione federale.
-
-Sezione 6: Disposizioni finali
-Art. 15
-
-Rapporto
-
-Il Consiglio federale informa l’Assemblea federale sull’applicazione della presente
-legge mediante i rapporti sulla politica economica esterna.
-Art. 16
-
-Aggiornamento degli allegati di ordinanze
-
-Il Dipartimento competente11 può aggiornare gli allegati delle ordinanze di cui
-all’articolo 2 capoverso 3.
-7
-8
-9
-10
-11
-
-RS 732.0
-RS 631.0
-RS 313.0
-RS 313.0
-Attualmente il Dipartimento federale dell’economia.
-
-5
-
-946.231
-
-Art. 17
-
-Commercio con l’estero
-
-Modifica del diritto vigente
+###### Art. 17 Modifica del diritto vigente
 
 Le seguenti leggi federali sono modificate come segue:
-1. Legge sul materiale bellico del 13 dicembre 199612
-Ingresso
-…
-Art. 25
-…
-2. Legge sul controllo dei beni a duplice impiego del 13 dicembre 199613
-Ingresso
-…
-Art. 6 cpv. 1
-…
-3. Legge sull’energia nucleare del 23 dicembre 195914
-Ingresso
-…
-Art. 5 cpv. 6
-…
 
-Art. 18
+…[^15]
 
-Referendum ed entrata in vigore
+###### Art. 18 Referendum ed entrata in vigore
 
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-Data dell’entrata in vigore: 1° gen. 200315
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-12
-13
-14
-15
+Data dell’entrata in vigore: 1° gen. 2003[^16]
 
-6
-
-RS 514.51. La modificazione qui appresso é stata inserita nella L menzionata.
-RS 946.202. La modificazione qui appresso é stata inserita nella L menzionata.
-RS 732.0. La modificazione qui appresso é stata inserita nella L menzionata.
-DCF del 30 ott. 2002 (RU 2002 3679)
+[^1]: RS 101
+[^2]: FF 2001 1247
+[^3]: Attualmente: l’Ufficio federale di giustizia
+[^4]: RS 351.1
+[^5]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
+[^6]: RS 514.51
+[^7]: RS 946.202
+[^8]: RS 732.0
+[^9]: RS 631.0
+[^10]: RS 313.0
+[^11]: RS 312.4
+[^12]: Nuovo testo giusta il n. 7 dell’all. della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503).
+[^13]: RS 313.0
+[^14]: Attualmente il Dipartimento federale dell’economia, della formazione e della ricerca.
+[^15]: Le mod. possono essere consultate alla RU 2002 3673.
+[^16]: DCF del 30 ott. 2002
