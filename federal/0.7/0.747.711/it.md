@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocollo del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2002-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20020321/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20020321-it-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20040301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20040301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 28 settembre 19922
 Depositato dalla Svizzera con strumento ratificato il 12 marzo 1993
 Entrato in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 3 dicembre 2002)
+(Stato 1° giugno 2004)
 
 Gli Stati Parti del presente Protocollo,
 essendo Parti della Convenzione per la repressione di atti illeciti contro la sicurezza
@@ -33,7 +33,6 @@ tenendo conto delle disposizioni della predetta Convenzione,
 affermando che le questioni che non sono regolate dal presente Protocollo continueranno ad essere disciplinate dalle norme e dai principi del diritto internazionale
 generale,
 hanno convenuto quanto segue:
-
 Art. 1
 1. Le disposizioni degli articoli 5 e 7 e quelle degli articoli da 10 a 16 della Convenzione3 per la repressione di atti illeciti contro la sicurezza della navigazione marittima (in appresso denominata «la Convenzione») si applicano anche, mutatis mutandis, ai reati previsti all’articolo 2 del presente Protocollo quando tali reati sono
 commessi a bordo o contro piattaforme fisse situate sulla piattaforma continentale.
@@ -43,10 +42,10 @@ scoperto nel territorio di uno Stato Parte diverso dallo Stato nelle acque inter
 mare territoriale nel quale è situata la piattaforma fissa.
 3. Ai fini del presente Protocollo, per «piattaforma fissa» si intende un’isola artificiale, una installazione o struttura fissata in permanenza sul fondo del mare ai fini
 della esplorazione o dello sfruttamento di risorse o ad altri fini economici.
-
 RU 1993 1923; FF 1992 II 1313
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente
 Raccolta.
 2
 Art. 1 lett. b del DF del 28 sett. 1992 (RU 1993 1909)
@@ -63,13 +62,13 @@ Art. 2
 1. Commette un reato chiunque, illecitamente ed intenzionalmente:
 a)
 
-s’impadronisce di una piattaforma fissa o ne esercita il controllo, con la violenza o con minaccia di violenza, oppure
+s’impadronisce di una piattaforma fissa o ne esercita il controllo, con la
+violenza o con minaccia di violenza, oppure
 
 b)
 
 compie un atto di violenza nei confronti di una persona che si trova a bordo
-di una piattaforma fissa se questo atto è di natura tale da pregiudicare la
-sicurezza della piattaforma; oppure
+di una piattaforma fissa se questo atto è di natura tale da pregiudicare la sicurezza della piattaforma; oppure
 
 c)
 
@@ -78,9 +77,7 @@ pericolo la sua sicurezza; oppure
 
 d)
 
-colloca o fa collocare su una piattaforma fissa, con qualsiasi mezzo, un
-dispositivo o una sostanza atta a distruggere la piattaforma fissa o di natura
-tale da mettere in pericolo la sua sicurezza; oppure
+colloca o fa collocare su una piattaforma fissa, con qualsiasi mezzo, un dispositivo o una sostanza atta a distruggere la piattaforma fissa o di natura tale da mettere in pericolo la sua sicurezza; oppure
 
 e)
 
@@ -100,8 +97,8 @@ commette tale reato; oppure
 c)
 
 minaccia di commettere uno qualunque dei reati di cui alle lettere b) e c) del
-paragrafo 1, se la minaccia è tale da compromettere la sicurezza della piattaforma fissa, sia che tale minaccia sia o no accompagnata, secondo la legislazione nazionale, da una condizione mirante a costringere una persona
-fisica o morale a compiere o ad astenersi dal compiere un qualsivoglia atto.
+paragrafo 1, se la minaccia è tale da compromettere la sicurezza della piattaforma fissa, sia che tale minaccia sia o no accompagnata, secondo la legislazione nazionale, da una condizione mirante a costringere una persona fisica
+o morale a compiere o ad astenersi dal compiere un qualsivoglia atto.
 
 Art. 3
 1. Ogni Stato Parte adotta i provvedimenti necessari al fine di istituire la propria
@@ -138,13 +135,15 @@ Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
 
 0.747.711
 
-3. Ogni Stato Parte che ha istituito la propria giurisdizione nei casi di cui al paragrafo 2 lo notifica al Segretario generale dell’Organizzazione marittima internazionale (in appresso denominato «Segretario generale»). Se in seguito detto Stato Parte
+3. Ogni Stato Parte che ha istituito la propria giurisdizione nei casi di cui al paragrafo 2 lo notifica al Segretario generale dell’Organizzazione marittima internazionale
+(in appresso denominato «Segretario generale»). Se in seguito detto Stato Parte
 elimina la legislazione che istituisce tal caso di giurisdizione, ne dà notifica al
 Segretario generale.
 4. Ogni Stato Parte adotta i provvedimenti necessari al fine di istituire la propria
 giurisdizione per giudicare i reati di cui all’articolo 2 nei casi in cui il presunto si
-trova nel suo territorio ed esso non lo estrada verso uno qualsiasi degli Stati Parti
-che hanno istituito la loro giurisdizione in conformità con i paragrafi 1 e 2 del presente articolo.
+trova nel suo territorio ed esso non lo estrada verso uno qualsiasi degli Stati Parti che
+hanno istituito la loro giurisdizione in conformità con i paragrafi 1 e 2 del presente
+articolo.
 5. Il presente Protocollo non esclude alcuna giurisdizione penale esercitata in conformità con la legislazione nazionale.
 Art. 4
 Nessuna disposizione del presente Protocollo pregiudica in qualsiasi modo le norme
@@ -177,7 +176,8 @@ la Convenzione o vi ha aderito, può divenire Parte al presente Protocollo.
 Art. 6
 1. Il presente Protocollo entra in vigore novanta giorni dopo la data alla quale tre
 Stati hanno, sia firmato il Protocollo senza riserva per quanto riguarda la ratifica,
-l’accettazione o l’approvazione, sia depositato uno strumento di ratifica, di accettazione, di approvazione o di adesione. Tuttavia, il presente Protocollo non può entrare in vigore prima dell’entrata in vigore della Convenzione.
+l’accettazione o l’approvazione, sia depositato uno strumento di ratifica, di accettazione, di approvazione o di adesione. Tuttavia, il presente Protocollo non può entrare
+in vigore prima dell’entrata in vigore della Convenzione.
 3
 
 0.747.711
@@ -203,8 +203,8 @@ Art. 8
 del presente Protocollo.
 2. Il Segretario generale convoca una conferenza degli Stati Parti al presente Protocollo per la procedura alla revisione o all’adozione di emendamento al presente
 Protocollo, a richiesta di un terzo degli Stati Parti che non siano inferiori a cinque.
-3. Ogni strumento di ratifica, di accettazione, di approvazione o di adesione, depositato dopo la data di entrata in vigore di un emendamento al presente Protocollo
-sarà considerato avere ad oggetto il Protocollo così come emendato.
+3. Ogni strumento di ratifica, di accettazione, di approvazione o di adesione, depositato dopo la data di entrata in vigore di un emendamento al presente Protocollo sarà
+considerato avere ad oggetto il Protocollo così come emendato.
 Art. 9
 1. Il presente Protocollo è depositato presso il Segretario generale.
 2. Il Segretario generale:
@@ -231,9 +231,10 @@ b)
 trasmette copie certificate conformi del presente Protocollo a tutti gli Stati
 che lo hanno firmato o vi hanno aderito.
 
-3. All’atto dell’entrata in vigore del presente Protocollo, una copia certificata conforme è trasmessa dal Depositario al Segretario generale dell’Organizzazione delle
-Nazioni Unite per essere registrata e pubblicata in conformità con l’articolo 102
-della Carta delle Nazione Unite.
+3. All’atto dell’entrata in vigore del presente Protocollo, una copia certificata
+conforme è trasmessa dal Depositario al Segretario generale dell’Organizzazione
+delle Nazioni Unite per essere registrata e pubblicata in conformità con l’articolo
+102 della Carta delle Nazione Unite4.
 Art. 10
 Il presente Protocollo è redatto in un unico esemplare originale nelle lingue araba,
 cinese, francese, inglese, russa e spagnola, ciascun testo facente ugualmente fede.
@@ -242,241 +243,235 @@ Governi, hanno apposto la loro firma al presente Protocollo.
 Fatto a Roma il dieci marzo millenovecentottantotto.
 (Seguono le firme)
 
+4
+
+RS 0.120
+
 5
 
 0.747.711
 
 Navigazione
 
-Campo d’applicazione del Protocollo il 21 marzo 2002
+Campo d'applicazione del Protocollo il 1° marzo 2004
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
+Albania
+Argentina
 Australia
 Austria
+Azerbaigian
 Barbados
+Belarus
+Bolivia
+Bosnia e Erzegovina
 Botswana
+Brunei
 Bulgaria
+Burkina Faso
 Canada
+Capo Verde
 Cile
 Cina*
 Cipro
+Corea (Sud)
+Costa Rica
+Cuba*
 Danimarca*
+Ecuador
 Egitto*
 El Salvador
+Estonia
+Filippine
 Finlandia
 Francia*
 Germania
+Ghana
 Giappone
+Grenada
+Guinea equatoriale
+Guyana
 India
+Islanda
+Isole Marshall
 Italia
-Libano
-Liberia
-Marshall, Isole
-Messico*
-Norvegia
-Nuova Zelanda
-Oman
-Paesi Bassi*
-Pakistan
-Polonia
-Portogallo
-Regno Unito
-Isola di Man
-Romania
-Seicelle
-Slovacchia
-Spagna
-Stati Uniti
-Sudan
-Svezia
-Svizzera
-Trinidad e Tobago
-Tunisia
-Turchia*
-Turkmenistan
+Kazakstan
 
+23 settembre
+19 giugno
+26 novembre
 19 febbraio
 28 dicembre
+26 gennaio
 6 maggio
+4 dicembre
+13 febbraio
+28 luglio
 14 settembre
+4 dicembre
 8 luglio
+15 gennaio
 18 giugno
+3 gennaio
 22 aprile
 20 agosto
 2 febbraio
+10 giugno
+25 marzo
+20 novembre
 25 agosto
+10 marzo
 8 gennaio
 7 dicembre
+28 gennaio
+6 gennaio
 28 aprile
 2 dicembre
 6 novembre
+1° novembre
 24 aprile
+9 gennaio
+14 gennaio
+30 gennaio
 15 ottobre
-26 gennaio
-16 dicembre
-5 ottobre
+28 maggio
 16 ottobre
-13 maggio
-18 aprile
-10 giugno
-24 settembre
-5 marzo
-20 settembre
-25 giugno
-5 gennaio
-3 maggio
-8 febbraio
-2 giugno
-24 gennaio
-8 dicembre
-7 luglio
-6 dicembre
-22 maggio
-13 settembre
-12 marzo
-27 luglio
-6 marzo
-6 marzo
-8 giugno
+26 gennaio
+24 novembre
 
 6
 
 Entrata in vigore
 
+2003 A
+2002 A
+2003
 1993 A
 1989 A
+2004 A
 1994 A
+2002 A
+2002 A
+2003 A
 2000 A
+2003
 1999
+2004 A
 1993
+2003 A
 1994
 1991
 2000 A
+2003
+2003
+2001 A
 1995
+2003 A
 1993
 2000 A
+2004 A
+2004
 2000 A
 1991
 1990 A
+2002 A
 1998 A
+2002 A
+2004 A
+2003 A
 1999 A
-1990
-1994 A
-1995
+2002 A
 1995 A
-1994 A
-1991
-1999
-1990 A
-1992
-2000 A
-1991
-1996 A
-1991
-1999
-1993 A
-1989
-2000 A
-1989
-1994
-2000 A
 1990
-1993
-1989 A
-1998 A
-1998
-1999 A
+2003 A
 
+22 dicembre
+17 settembre
+24 febbraio
 20 maggio
 1° marzo
+25 aprile
 4 agosto
+4 marzo
+14 maggio
+26 ottobre
 13 dicembre
+3 marzo
 6 ottobre
+14 aprile
 16 settembre
+3 aprile
 21 luglio
 1° marzo
 2 maggio
+8 settembre
+23 giugno
+18 febbraio
 23 novembre
+8 giugno
 8 aprile
 7 marzo
+27 aprile
+5 aprile
 27 luglio
 1° marzo
 1° marzo
+30 gennaio
 23 luglio
+9 aprile
+13 aprile
+30 aprile
 13 gennaio
-1° marzo
-16 marzo
-3 gennaio
+26 agosto
 14 gennaio
-11 agosto
 1° marzo
-8 settembre
-1° marzo
-3 giugno
-19 dicembre
-1° marzo
-4 aprile
-1° marzo
-7 maggio
-31 agosto
-1° marzo
-8 marzo
-1° marzo
-6 marzo
-20 agosto
-1° marzo
-10 giugno
-1° marzo
-4 giugno
-4 giugno
-6 settembre
+24 febbraio
 
+2003
+2002
+2004
 1993
 1992
+2004
 1994
+2003
+2002
+2003
 2000
+2004
 1999
+2004
 1993
+2003
 1994
 1992
 2000
+2003
+2003
+2002
 1995
+2003
 1993
 2001
+2004
+2004
 2000
 1992
 1992
+2003
 1998
+2002
+2004
+2003
 2000
-1992
-1995
-1996
-1996
-1994
-1992
-1999
-1992
-1992
-2000
-1992
+2002
 1996
 1992
-1999
-1993
-1992
-2000
-1992
-1995
-2000
-1992
-1993
-1992
-1998
-1998
-1999
+2004
 
 Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
 
@@ -485,88 +480,297 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Ucraina
-Ungheria
-Uzbekistan
-Vanuatu
-Yemen
+Kenya
+Lettonia
+Libano
+Liberia
+Libia
+Liechtenstein
+Lituania
+Mali
+Malta
+Marocco
+Messico*
+Monaco
+Mozambico
+Myanmar
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi*
+Pakistan
+Palau
+Panama
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Isola di Man
+Romania
+Russia
+Saint Vincent e Grenadine
+Seicelle
+Siria
+Slovacchia
+Spagna
+Stati Uniti
+Sudan
+Svezia
+Svizzera
+Swaziland
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia*
+Turkmenistan
 
-21 aprile
-9 novembre
-25 settembre
-18 febbraio
-30 giugno
-
-*
+21 gennaio
+4 dicembre
+16 dicembre
+5 ottobre
+8 agosto
+8 novembre
+30 gennaio
+29 aprile
+20 novembre
+8 gennaio
+13 maggio
+25 gennaio
+8 gennaio
+19 settembre
+18 aprile
+10 giugno
+24 settembre
+5 marzo
+20 settembre
+4 dicembre
+3 luglio
+19 luglio
+25 giugno
+5 gennaio
+18 settembre
+3 maggio
+8 febbraio
+2 giugno
+4 maggio
+9 ottobre
+24 gennaio
+24 marzo
+8 dicembre
+7 luglio
+6 dicembre
+22 maggio
+13 settembre
+12 marzo
+17 aprile
+10 marzo
+6 dicembre
+27 luglio
+6 marzo
+6 marzo
+8 giugno
 
 0.747.711
 
 Entrata in vigore
 
-1994
+2002 A
+2002 A
+1994 A
+1995
+2002 A
+2002 A
+2003 A
+2002 A
+2001 A
+2002
+1994 A
+2002 A
+2003 A
+2003 A
+1991
+1999
+1990 A
+1992
+2000 A
+2001 A
+2002 A
+2001 A
+1991
+1996 A
+2003 A
+1991
+1999
+1993 A
+2001
+2001 A
 1989
+2003 A
 2000 A
-1999 A
-2000 A
-
-20 luglio
-1° marzo
-24 dicembre
-19 maggio
-28 settembre
-
+1989
 1994
+2000 A
+1990
+1993
+2003 A
+2003 A
+2002 A
+1989 A
+1998 A
+1998
+1999 A
+
+21 aprile
+4 marzo
+16 marzo
+3 gennaio
+6 novembre
+6 febbraio
+30 aprile
+28 luglio
+18 febbraio
+8 aprile
+11 agosto
+25 aprile
+8 aprile
+18 dicembre
+1° marzo
+8 settembre
+1° marzo
+3 giugno
+19 dicembre
+4 marzo
+1° ottobre
+17 ottobre
+1° marzo
+4 aprile
+17 dicembre
+1° marzo
+7 maggio
+31 agosto
+2 agosto
+7 gennaio
+1° marzo
+22 marzo
+8 marzo
+1° marzo
+6 marzo
+20 agosto
+1° marzo
+10 giugno
+16 luglio
+8 giugno
+6 marzo
+1° marzo
+4 giugno
+4 giugno
+6 settembre
+
+2002
+2003
+1995
+1996
+2002
+2003
+2003
+2002
+2002
+2002
+1994
+2002
+2003
+2003
+1992
+1999
+1992
 1992
 2000
+2002
+2002
+2001
+1992
+1996
+2003
+1992
 1999
+1993
+2001
+2002
+1992
+2003
 2000
-
-Riserve e dichiarazioni vedi qui appresso
-
-Riserve e dichiarazioni
-Cina
-Il Governo della Repubblica popolare cinese riafferma che la Repubblica popolare
-di Cina non è vincolata dalle disposizioni dell’articolo 16 paragrafo 1 della Convenzione.
-Danimarca
-La Convenzione e il Protocollo non si applicano né alle Isole Faeroer né alla
-Groenlandia.
-Egitto
-È formulata una riserva all’articolo 6 paragrafo 2 della Convenzione e all’articolo 3
-paragrafo 2 del Protocollo dato che questi articoli consentono di istituire la giurisdizione facoltativa di Stati sottoposti a ricatto (richiesti dall’autore di un atto terroristico allo scopo di costringere uno Stato a compiere un qualunque atto o ad astenersene).
-Le riserve qui innanzi sono formulate conformemente alle disposizioni del paragrafo
-4 di ciascuno dei due articoli.
-Francia
-1. Riguardo all’articolo 2 paragrafo 2, la Repubblica francese interpreta i termini
-«tentativo», «istigazione», «complicità» e «minaccia», nel senso dato dalla propria
-legislazione penale.
-2. La Repubblica francese non si considera vincolata dalle disposizioni dell’articolo
-16 paragrafo 1, in quanto rinviano all’articolo 16 paragrafo 1 della Convenzione,
-secondo cui: «ogni controversia tra due o più Stati Parti relativa all’interpretazione o
-all’applicazione della presente Convenzione che non possa essere risolta per via
-negoziale entro un termine ragionevole, è sottoposta ad arbitrato a richiesta di uno di
-essi. Se le Parti, entro sei mesi dalla data della richiesta di arbitrato, non raggiungono un accordo sull’organizzazione dell’arbitrato, una qualsiasi tra di loro può sottoporre la controversia alla Corte Internazionale di Giustizia, presentando un ricorso
-unilaterale ai sensi dello Statuto della Corte».
-
+1992
+1995
+2000
+1992
+1993
+2003
+2003
+2003
+1992
+1998
+1998
+1999
 7
 
 0.747.711
 
 Navigazione
 
-Messico
-Il Messico aderisce alla Convenzione e al Protocollo, restando inteso che in materia
-di estradizione le disposizioni dell’articolo 11 della Convenzione e dell’articolo 3
-del Protocollo si applicheranno nella Repubblica messicana conformemente alle
-modalità e procedure previste dalle disposizioni applicabili della legislazione nazionale.
-Paesi Bassi
-Per quanto concerne l’obbligo di cui all’articolo 1 del Protocollo vincolato alle disposizioni dell’articolo 10 della Convenzione per la repressione di atti illeciti contro
-la sicurezza della navigazione marittima, di esercitare una competenza nei casi in cui
-le autorità giudiziarie olandesi non possano farlo per nessuno dei motivi elencati nel
-paragrafo 1 dell’articolo 3 dei Protocollo, il Governo del Regno dei Paesi Bassi si
-riserva il diritto di non esercitare tale competenza qualora abbia ricevuto e respinto
-una domanda di estradizione formulata da uno Stato Parte.
-Turchia
-La Repubblica di Turchia dichiara, conformemente alle disposizioni del paragrafo 2
-dell’articolo 16 della Convenzione, di non essere vincolata dalle disposizioni del paragrafo 1 di questo articolo.
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ucraina
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Vietnam
+Yemen
+
+21 aprile
+9 novembre
+10 agosto
+25 settembre
+18 febbraio
+12 luglio
+30 giugno
+
+*
 
 8
+
+Entrata in vigore
+
+1994
+1989
+2001 A
+2000 A
+1999 A
+2002 A
+2000 A
+
+20 luglio
+1° marzo
+8 novembre
+24 dicembre
+19 maggio
+10 ottobre
+28 settembre
+
+1994
+1992
+2001
+2000
+1999
+2002
+2000
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare sul sito Internet dell’Organisazzione internazionale per la navigazione marittima (IMO):
+http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf od ottenere
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.

@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocole du 10 mars 1988 pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2002-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20020321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20020321-fr-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20040301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entré en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 3 décembre 2002)
+(Etat le 1er juin 2004)
 
 Les Etats Parties au présent Protocole,
 étant parties à la Convention pour la répression d’actes illicites contre la sécurité de
@@ -31,7 +31,6 @@ tenant compte des dispositions de ladite Convention,
 affirmant que les questions qui ne sont pas réglementées par le présent Protocole
 continueront d’être régies par les règles et principes du droit international général,
 sont convenus de ce qui suit:
-
 Art. 1
 1. Les dispositions des art. 5 et 7 et celles des art. 10 à 16 de la Convention pour la
 répression d’actes illicites contre la sécurité de la navigation maritime (ci-après dénommée «la Convention») s’appliquent également mutatis mutandis aux infractions
@@ -44,9 +43,9 @@ intérieures ou dans la mer territoriale duquel la plate-forme fixe est située.
 installation ou un ouvrage attaché en permanence au fond de la mer aux fins de
 l’exploration ou de l’exploitation de ressources ou à d’autres fins économiques.
 
-RO 1993 1923
+RO 1993 1923; FF 1992 II 1533
 1
-Art. 1er al.1 let. b de l’AF du 28 sept. 1992 (RO 1993 1909).
+Art. 1 al.1 let. b de l’AF du 28 sept. 1992 (RO 1993 1909).
 2
 RS 0.747.71
 
@@ -77,8 +76,7 @@ compromettre sa sécurité; ou
 d)
 
 place ou fait placer sur une plate-forme fixe, par quelque moyen que ce soit,
-un dispositif ou une substance propre à détruire la plate-forme fixe ou de
-nature à compromettre sa sécurité; ou
+un dispositif ou une substance propre à détruire la plate-forme fixe ou de nature à compromettre sa sécurité; ou
 
 e)
 
@@ -100,9 +98,7 @@ c)
 
 menace de commettre l’une quelconque des infractions prévues aux al. b) et
 c) du par. 1, si cette menace est de nature à compromettre la sécurité de la
-plate-forme fixe, ladite menace étant ou non assortie, selon la législation
-nationale, d’une condition visant à contraindre une personne physique ou
-morale à accomplir ou à s’abstenir d’accomplir un acte quelconque.
+plate-forme fixe, ladite menace étant ou non assortie, selon la législation nationale, d’une condition visant à contraindre une personne physique ou morale à accomplir ou à s’abstenir d’accomplir un acte quelconque.
 
 Art. 3
 1. Tout Etat Partie prend les mesures nécessaires pour établir sa compétence aux
@@ -130,14 +126,14 @@ b)
 lorsque, au cours de sa perpétration, un ressortissant de cet Etat est retenu,
 menacé, blessé ou tué; ou
 
+Sécurité des plates-formes fixes situées sur le plateau continental – prot.
+
 c)
+
+0.747.711
 
 lorsqu’elle est commise dans le but de contraindre cet Etat à accomplir un
 acte quelconque ou à s’en abstenir.
-
-Sécurité des plates-formes fixes situées sur le plateau continental – prot.
-
-0.747.711
 
 3. Tout Etat Partie qui a établi sa compétence pur les cas visés au par. 2 le notifie au
 Secrétaire général de l’Organisation maritime internationale (dénommé ci-après «le
@@ -178,10 +174,8 @@ adhésion.
 l’acceptation ou l’approbation ou qui a ratifié, accepté, approuvé la Convention ou y
 a adhéré, peut devenir Partie au présent Protocole.
 Art. 6
-1. Le présent Protocole entre en vigueur quatre-vingt-dix jours après la date à
-laquelle trois Etats ont, soit signé le Protocole sans réserve quant à la ratification,
-l’acceptation ou l’approbation, soit déposé un instrument de ratification, d’acceptation, d’approbation ou d’adhésion. Toutefois, le présent Protocole ne peut entrer
-en vigueur avant l’entrée en vigueur de la Convention.
+1. Le présent Protocole entre en vigueur quatre-vingt-dix jours après la date à laquelle trois Etats ont, soit signé le Protocole sans réserve quant à la ratification,
+l’acceptation ou l’approbation, soit déposé un instrument de ratification, d’accep-
 
 3
 
@@ -189,11 +183,12 @@ en vigueur avant l’entrée en vigueur de la Convention.
 
 Navigation
 
+tation, d’approbation ou d’adhésion. Toutefois, le présent Protocole ne peut entrer en
+vigueur avant l’entrée en vigueur de la Convention.
 2. Pour un Etat qui dépose un instrument de ratification, d’acceptation ou d’approbation du présent Protocole ou d’adhésion à celui-ci après que les conditions régissant son entrée en vigueur ont été remplies, la ratification, l’acceptation, l’approbation ou l’adhésion prend effet quatre-vingt-dix jours après la date du dépôt.
 Art. 7
 1. Le présent Protocole peut être dénoncé par l’un quelconque des Etats Parties à
-tout moment après l’expiration d’une période de un an à compter de la date à
-laquelle le présent Protocole entre en vigueur à l’égard de cet Etat.
+tout moment après l’expiration d’une période de un an à compter de la date à laquelle le présent Protocole entre en vigueur à l’égard de cet Etat.
 2. La dénonciation s’effectue au moyen du dépôt d’un instrument de dénonciation
 auprès du Secrétaire général.
 3. La dénonciation prend effet un an après la date à laquelle le Secrétaire général a
@@ -213,21 +208,21 @@ a)
 
 4
 
-informe tous les Etats qui ont signé le présent Protocole ou y ont adhéré ainsi que tous les Membres de l’Organisation:
+informe tous les Etats qui ont signé le présent Protocole ou y ont adhéré ainsi
+que tous les Membres de l’Organisation:
 i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
 leur date;
 ii) de la date d’entrée en vigueur du présent Protocole;
 iii) du dépôt de tout instrument de dénonciation du présent Protocole ainsi
 que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet;
-iv) de la réception de toute déclaration ou notification faite en vertu du
-présent Protocole ou de la Convention, concernant le présent Protocole;
 
 Sécurité des plates-formes fixes situées sur le plateau continental – prot.
 
-b)
-
 0.747.711
+
+iv) de la réception de toute déclaration ou notification faite en vertu du présent Protocole ou de la Convention, concernant le présent Protocole;
+b)
 
 transmet des copies certifiées conformes du présent Protocole à tous les
 Etats qui l’ont signé ou qui y ont adhéré.
@@ -235,14 +230,106 @@ Etats qui l’ont signé ou qui y ont adhéré.
 3. Dès l’entrée en vigueur du présent Protocole, une copie certifiée conforme en est
 transmise par le Dépositaire au Secrétaire général de l’Organisation des Nations
 Unies pour être enregistrée et publiée conformément à l’art. 102 de la Charte des
-Nations Unies.
+Nations Unies3.
 Art. 10
-Le présent Protocole est établie en un seul exemplaire original en langues anglaise,
+Le présent Protocole est établi en un seul exemplaire original en langues anglaise,
 arabe, chinoise, espagnole, française et russe, chaque texte faisant également foi.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont apposé leur signature au présent Protocole.
 Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 (Suivent les signatures)
+
+Champ d’application du protocole le 1er mars 2004
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Afghanistan
+Albanie
+Allemagne
+Argentine
+Australie
+Autriche
+Azerbaïdjan
+Barbade
+Bélarus
+Bolivie
+Bosnie et Herzégovine
+Botswana
+Brunéi
+Bulgarie
+Burkina Faso
+
+23 septembre
+19 juin
+6 novembre
+26 novembre
+19 février
+28 décembre
+26 janvier
+6 mai
+4 décembre
+13 février
+28 juillet
+14 septembre
+4 décembre
+8 juillet
+15 janvier
+
+3
+
+Entrée en vigueur
+
+2003 A
+2002 A
+1990 A
+2003
+1993 A
+1989 A
+2004 A
+1994 A
+2002 A
+2002 A
+2003 A
+2000 A
+2003
+1999
+2004 A
+
+22 décembre
+17 septembre
+1er mars
+24 février
+20 mai
+1er mars
+25 avril
+4 août
+4 mars
+14 mai
+26 octobre
+13 décembre
+3 mars
+6 octobre
+14 avril
+
+2003
+2002
+1992
+2004
+1993
+1992
+2004
+1994
+2003
+2002
+2003
+2000
+2004
+1999
+2004
+
+RS 0.120
 
 5
 
@@ -250,235 +337,244 @@ Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 
 Navigation
 
-Champ d’application du protocole le 21 mars 2002
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Allemagne
-Australie
-Autriche
-Barbade
-Botswana
-Bulgarie
 Canada
+Cap-Vert
 Chili
 Chine*
 Chypre
+Corée (Sud)
+Costa Rica
+Cuba*
 Danemark*
 Egypte*
 El Salvador
+Equateur
 Espagne
+Estonie
 Etats-Unis
 Finlande
 France*
+Ghana
+Grenade
+Guinée équatoriale
+Guyana
 Hongrie
 Inde
+Islande
 Italie
 Japon
+Kazakhstan
+Kenya
+Lettonie
 Liban
 Libéria
+Libye
+Liechtenstein
+Lituanie
+Mali
+Malte
+Maroc
 Marshall, Iles
 Mexique*
+Monaco
+Mozambique
+Myanmar
 Norvège
 Nouvelle-Zélande
 Oman
-Ouzbékistan
-Pakistan
-Pays-Bas*
-Pologne
-Portugal
-Roumanie
-Royaume-Uni
-Île de Man
-Seychelles
-Slovaquie
-Soudan
-Suède
-Suisse
-Trinité-et-Tobago
-Tunisie
 
-6 novembre
-19 février
-28 décembre
-6 mai
-14 septembre
-8 juillet
 18 juin
+3 janvier
 22 avril
 20 août
 2 février
+10 juin
+25 mars
+20 novembre
 25 août
 8 janvier
 7 décembre
+10 mars
 7 juillet
+28 janvier
 6 décembre
 28 avril
 2 décembre
+1er novembre
+9 janvier
+14 janvier
+30 janvier
 9 novembre
 15 octobre
+28 mai
 26 janvier
 24 avril
+24 novembre
+21 janvier
+4 décembre
 16 décembre
 5 octobre
+8 août
+8 novembre
+30 janvier
+29 avril
+20 novembre
+8 janvier
 16 octobre
 13 mai
+25 janvier
+8 janvier
+19 septembre
 18 avril
 10 juin
 24 septembre
-25 septembre
-20 septembre
-5 mars
-25 juin
-5 janvier
-2 juin
-3 mai
-8 février
-24 janvier
-8 décembre
-22 mai
-13 septembre
-12 mars
-27 juillet
-6 mars
 
 6
 
 Entrée en vigueur
 
-1990 A
-1993 A
-1989 A
-1994 A
-2000 A
-1999
 1993
+2003 A
 1994
 1991
 2000 A
+2003
+2003
+2001 A
 1995
 1993
 2000 A
+2003 A
 1989
+2004 A
 1994
 2000 A
 1991
+2002 A
+2002 A
+2004 A
+2003 A
 1989
 1999 A
+2002 A
 1990
 1998 A
+2003 A
+2002 A
+2002 A
 1994 A
 1995
+2002 A
+2002 A
+2003 A
+2002 A
+2001 A
+2002
 1995 A
 1994 A
+2002 A
+2003 A
+2003 A
 1991
 1999
 1990 A
-2000 A
-2000 A
-1992
-1991
-1996 A
-1993 A
-1991
-1999
-1989
-2000 A
-2000 A
-1990
-1993
-1989 A
-1998 A
 
-1er mars
-20 mai
-1er mars
-4 août
-13 décembre
-6 octobre
 16 septembre
+3 avril
 21 juillet
 1er mars
 2 mai
+8 septembre
+23 juin
+18 février
 23 novembre
 8 avril
 7 mars
+8 juin
 1er mars
+27 avril
 6 mars
 27 juillet
 1er mars
+30 janvier
+9 avril
+13 avril
+30 avril
 1er mars
 13 janvier
+26 août
 1er mars
 23 juillet
+24 février
+21 avril
+4 mars
 16 mars
 3 janvier
+6 novembre
+6 février
+30 avril
+28 juillet
+18 février
+8 avril
 14 janvier
 11 août
+25 avril
+8 avril
+18 décembre
 1er mars
 8 septembre
 1er mars
-24 décembre
-19 décembre
-3 juin
-1er mars
-4 avril
-31 août
-1er mars
-7 mai
-1er mars
-8 mars
-20 août
-1er mars
-10 juin
-1er mars
-4 juin
 
-1992
 1993
-1992
-1994
-2000
-1999
-1993
+2003
 1994
 1992
 2000
+2003
+2003
+2002
 1995
 1993
 2001
+2003
 1992
+2004
 1995
 2000
 1992
+2003
+2002
+2004
+2003
 1992
 2000
+2002
 1992
 1998
+2004
+2002
+2003
 1995
 1996
+2002
+2003
+2003
+2002
+2002
+2002
 1996
 1994
+2002
+2003
+2003
 1992
 1999
 1992
-2000
-2000
-1992
-1992
-1996
-1993
-1992
-1999
-1992
-2001
-2000
-1992
-1993
-1992
-1998
 
 Sécurité des plates-formes fixes situées sur le plateau continental – prot.
 
@@ -487,89 +583,190 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Turkménistan
-Turquie*
-Ukraine
-Vanuatu
-Yémen
-
-8 juin
+Ouzbékistan
+25 septembre
+Pakistan
+20 septembre
+Palaos
+4 décembre
+Panama
+3 juillet
+5 mars
+Pays-Bas*
+Pérou
+19 juillet
+Philippines
+6 janvier
+Pologne
+25 juin
+Portugal
+5 janvier
+Qatar
+18 septembre
+Roumanie
+2 juin
+Royaume-Uni
+3 mai
+Ile de Man
+8 février
+Russie
+4 mai
+Saint-Vincent-et-les Grenadines 9 octobre
+Seychelles
+24 janvier
+Slovaquie
+8 décembre
+Soudan
+22 mai
+Suède
+13 septembre
+Suisse
+12 mars
+Swaziland
+17 avril
+Syrie
+24 mars
+Togo
+10 mars
+Tonga
+6 décembre
+Trinité-et-Tobago
+27 juillet
+Tunisie
 6 mars
+Turkménistan
+8 juin
+Turquie*
+6 mars
+Ukraine
 21 avril
+Uruguay
+10 août
+Vanuatu
 18 février
+Vietnam
+12 juillet
+Yémen
 30 juin
-
 *
 
 0.747.711
 
 Entrée en vigueur
 
+2000 A
+2000 A
+2001 A
+2002 A
+1992
+2001 A
+2004
+1991
+1996 A
+2003 A
+1993 A
+1991
+1999
+2001
+2001 A
+1989
+2000 A
+2000 A
+1990
+1993
+2003 A
+2003 A
+2003 A
+2002 A
+1989 A
+1998 A
 1999 A
 1998
 1994
+2001 A
 1999 A
+2002 A
 2000 A
 
+24 décembre
+19 décembre
+4 mars
+1er octobre
+3 juin
+17 octobre
+5 avril
+1er mars
+4 avril
+17 décembre
+31 août
+1er mars
+7 mai
+2 août
+7 janvier
+1er mars
+8 mars
+20 août
+1er mars
+10 juin
+16 juillet
+22 mars
+8 juin
+6 mars
+1er mars
+4 juin
 6 septembre
 4 juin
 20 juillet
+8 novembre
 19 mai
+10 octobre
 28 septembre
 
+2000
+2000
+2002
+2002
+1992
+2001
+2004
+1992
+1996
+2003
+1993
+1992
+1999
+2001
+2002
+1992
+2000
+2000
+1992
+1993
+2003
+2003
+2003
+2003
+1992
+1998
 1999
 1998
 1994
+2001
 1999
+2002
 2000
 
 Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Chine
-Le Gouvernement de la République populaire de Chine réaffirme que la République
-populaire de Chine n’est pas liée par les dispositions du par. 1 de l’art. 16 de la
-Convention.
-Danemark
-«… sous la réserve, toutefois, que jusqu’à décision ultérieure la convention ainsi que
-le protocole ne s’appliqueront pas aux îles Féroé, ni au Groenland.»
-Egypte
-Une réserve est faite à l’art. 6, par. 2, de la convention et à l’art. 3, par. 2, du protocole, parce que ces articles permettent la juridiction facultative d’Etats faisant l’objet
-de chantages (qui sont requis par l’auteur d’un acte de terrorisme d’accomplir un
-acte quelconque ou de s’en abstenir).
-Ces réserves sont faites conformément aux dispositions du par. 4 de chacun des deux
-articles.
-France
-1. En ce qui concerne l’art. 2, par. 2, la République française entend par «tentative»,
-«incitation», «complicité» et «menace», la tentative, l’incitation, la complicité et la
-menace telles quelle sont définies dans les conditions prévues par la législation
-pénale française.
-2. La République française ne se considère pas liée par les dispositions de l’art. 1,
-par. 1, en ce qu’elles renvoient aux dispositions de l’art. 16, par. 1, de la Convention
-selon lequel: «Tout différend entre des Etats Parties concernant l’interprétation ou
-l’application de la présente Convention qui ne peut pas être réglé par voie de négociation dans un délai raisonnable est soumis à l’arbitrage, à la demande de l’un
-d’entre eux. Si, dans les six mois qui suivent la date de la demande d’arbitrage, les
-Parties ne parviennent pas à se mettre d’accord sur l’organisation de l’arbitrage,
-l’une quelconque d’entre elles peut soumettre le différend à la Cour internationale
-de Justice, en déposant une requête conformément au statut de la Cour».
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront être
+consultés à l’adresse du site Internet l’Organisation maritime internationale (OMI):
+http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
 7
 
 0.747.711
 
-Navigation
-
-Mexique
-Le Mexique adhère à la convention et à son protocole, étant entendu qu’en matière
-d’extradition, les dispositions de l’art. 11 de ladite convention et de l’art. 3 du protocole y relatif s’appliqueront en République mexicaine conformément aux modalités et procédures prévues par les dispositions applicables de la législation nationale.
-Pays-Bas
-Pour ce qui concerne l’obligation stipulée à l’art. 1 du Protocole et liée aux dispositions de l’art. 10 de la Convention pour la répression d’actes illicites contre la sécurité de la navigation maritime, d’exercer une compétence dans les cas où les autorités judiciaires néerlandaises ne peuvent exercer de compétence pour aucun des
-motifs visés au par. 1 de l’art. 3 du protocole, le Gouvernement du Royaume des
-Pays-Bas se réserve le droit de n’être tenu à exercer cette compétence que lorsque le
-Royaume aura reçu et rejeté une demande d’extradition formée par un Etat Partie.
-Turquie
-La République de Turquie déclare, conformément aux dispositions du par. 2 de
-l’art. 16 de la convention, qu’elle ne sera liée par aucune disposition du par. 1 de cet
-article.
-
 8
+
+Navigation
