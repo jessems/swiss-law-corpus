@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465"
 title: "Bundesgesetz vom 30. April 1997 über die Organisation der Postunternehmung des Bundes (Postorganisationsgesetz, POG)"
 short: "POG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2465_2465_2465-20010101-de-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2465_2465_2465-20010301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundes
 783.1
 
 (Postorganisationsgesetz, POG)
-vom 30. April 1997 (Stand am 3. Oktober 2000)
+vom 30. April 1997 (Stand am 13. März 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 36 der Bundesverfassung1,2
@@ -153,8 +153,8 @@ f.
 
 783.1
 
-den Geschäftsbericht zu erstellen (Jahresbericht, Bilanz mit Anhang,
-Erfolgsrechnung, Prüfungsbericht der Revisionsstelle sowie Konzernrechnung mit dem Konzernprüfungsbericht) zur Genehmigung durch den Bundesrat.
+den Geschäftsbericht zu erstellen (Jahresbericht, Bilanz mit Anhang, Erfolgsrechnung, Prüfungsbericht der Revisionsstelle sowie Konzernrechnung
+mit dem Konzernprüfungsbericht) zur Genehmigung durch den Bundesrat.
 
 Art. 10
 
@@ -195,8 +195,7 @@ Die Post bildet je nach Geschäftsgang und den zu erwartenden Investitionen Rese
 2
 
 Nach Vornahme der Abschreibungen, Wertberichtigungen und Rückstellungen
-sowie nach Äufnung der Reserven liefert die Post dem Bund den verbleibenden
-Gewinn ab.
+sowie nach Äufnung der Reserven liefert die Post dem Bund den verbleibenden Gewinn ab.
 Art. 13
 
 Steuerpflicht
@@ -229,15 +228,17 @@ Art. 15
 
 Die Dienstverhältnisse des Personals der Post unterstehen der Gesetzgebung über
 das Bundespersonal. Das Personal ist bei der Pensionskasse des Bundes versichert.
+Die Post kann mit Zustimmung des Bundesrates eine eigene Pensionskasse führen
+oder sich anderen Vorsorgeeinrichtungen anschliessen.6
 
 2
 
-Die Post kann in begründeten Fällen Bedienstete nach dem Obligationenrecht6 anstellen.
+Die Post kann in begründeten Fällen Bedienstete nach dem Obligationenrecht7 anstellen.
 
-6. Abschnitt: Rechtsbeziehungen und Haftung7
+6. Abschnitt: Rechtsbeziehungen und Haftung8
 Art. 16
 
-...8
+...9
 
 1
 
@@ -248,29 +249,25 @@ Verkehr.
 
 Soweit die Bestimmungen der Postgesetzgebung und der Gesetzgebung über den
 öffentlichen Verkehr nichts anderes vorsehen, richtet sich die Haftung nach dem
-Verantwortlichkeitsgesetz9.
+Verantwortlichkeitsgesetz10.
 
 3
 
 Es kann in keinem Fall ein direkter Anspruch gegen das Personal der Post erhoben
 werden.
-Art. 1710
-
-7. Abschnitt: Verträge mit dem Ausland
-Art. 18
-1
-
-Der Bundesrat schliesst die Staatsverträge über das Postwesen mit dem Ausland
-ab.
+Art. 1711
 
 6
 7
 8
 9
 10
+11
 
 4
 
+Dritter Satz eingefügt durch Art. 31 Ziff. 3 des PKB-Gesetzes vom 23. Juni 2000, in
+Kraft seit 1. März 2001 (SR 172.222.0).
 SR 220
 Fassung gemäss Anhang Ziff. 22 des Gerichtsstandsgesetzes vom 24. März 2000, in
 Kraft seit 1. Jan. 2001 (SR 272).
@@ -284,6 +281,13 @@ Postorganisationsgesetz
 
 783.1
 
+7. Abschnitt: Verträge mit dem Ausland
+Art. 18
+1
+
+Der Bundesrat schliesst die Staatsverträge über das Postwesen mit dem Ausland
+ab.
+
 2
 
 Die Post schliesst die Vereinbarungen mit ausländischen Postverwaltungen und
@@ -294,7 +298,7 @@ Art. 19
 
 Organisation der Telekommunikationsunternehmung
 
-Falls das Telekommunikationsunternehmungsgesetz vom 30. April 199711 nicht
+Falls das Telekommunikationsunternehmungsgesetz vom 30. April 199712 nicht
 gleichzeitig mit diesem Gesetz in Kraft tritt, erlässt der Bundesrat bis zum Inkrafttreten einer gesetzlichen Regelung die nötigen Bestimmungen für die Überführung
 des Fernmeldedepartementes der PTT-Betriebe in eine selbständige Anstalt mit eigener Rechtspersönlichkeit. Er bestimmt die Organe und deren Befugnisse und trägt
 den Bedürfnissen nach betrieblicher, personalrechtlicher, beteiligungspolitischer und
@@ -336,15 +340,7 @@ Organisationsreglement der Post.
 Im Zusammenhang mit der Erstellung der Eröffnungsbilanz genehmigt der Bundesrat die letzte Rechnung und den letzten Geschäftsbericht der PTT-Betriebe; der
 Verwaltungsrat der PTT-Betriebe stellt entsprechend Antrag.
 
-4
-
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation kann die Zuweisungen nach Absatz 2 Buchstabe b innert 15 Jahren nach Inkrafttreten dieses Gesetzes mittels Verfügung bereinigen.
-
-5
-
-Die Post führt als Arbeitgeberin die bestehenden Dienst- und Anstellungsverhältnisse weiter.
-
-11
+12
 
 SR 784.11
 
@@ -352,9 +348,16 @@ SR 784.11
 
 783.1
 
-Art. 21
-
 Post
+
+4
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation kann die Zuweisungen nach Absatz 2 Buchstabe b innert 15 Jahren nach Inkrafttreten dieses Gesetzes mittels Verfügung bereinigen.
+
+5
+
+Die Post führt als Arbeitgeberin die bestehenden Dienst- und Anstellungsverhältnisse weiter.
+Art. 21
 
 Rechtspersönlichkeit
 
@@ -407,11 +410,11 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 12
+Datum des Inkrafttretens: 13
 Ziff. 20 des Anhanges: 1. Januar 2001
 alle übrigen Bestimmungen: 1. Januar 1998
 
-12
+13
 
 6
 
@@ -424,18 +427,18 @@ Postorganisationsgesetz
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
-1. Das PTT-Organisationsgesetz vom 6. Oktober 196013 wird aufgehoben.
-2. Das Verwaltungsorganisationsgesetz14 wird wie folgt geändert:
+1. Das PTT-Organisationsgesetz vom 6. Oktober 196014 wird aufgehoben.
+2. Das Verwaltungsorganisationsgesetz15 wird wie folgt geändert:
 Art. 58 Abs. 1 Bst. E
 ...
-3. Das Bundesgesetz vom 16. Dezember 199415 über das öffentliche Beschaffungswesen wird wie folgt geändert:
+3. Das Bundesgesetz vom 16. Dezember 199416 über das öffentliche Beschaffungswesen wird wie folgt geändert:
 Art. 2 Abs. 1 Bst. d
 ...
 Art. 6 Abs. 1 Bst. d
 ...
 Art. 18 Abs. 2
 ...
-4. Das Beamtengesetz16 wird wie folgt geändert:
+4. Das Beamtengesetz17 wird wie folgt geändert:
 Art. 5 Abs. 3
 ...
 Art. 36 Abs. 2
@@ -444,12 +447,12 @@ Art. 62a
 ...
 Art. 62b
 ...
-13
-
 14
 
 15
+
 16
+17
 
 [AS 1961 17, 1970 706 1619 Art. 1, 1977 2117, 1979 114 Art. 68 679, 1987 600 Art. 17
 Ziff. 4, 1992 288 Anhang Ziff. 31 581 Anhang Ziff. 3, 1993 901 Anhang Ziff. 16, 1995
@@ -468,33 +471,33 @@ SR 172.221.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erl
 
 Art. 65 Abs. 2
 ...
-5. Das Bundesrechtspflegegesetz17 wird wie folgt geändert:
+5. Das Bundesrechtspflegegesetz18 wird wie folgt geändert:
 Art. 32 Abs. 3
 ...
 Art. 119 Abs. 1
 ...
-6. Das Patentgesetz vom 25. Juni 195418 wird wie folgt geändert:
+6. Das Patentgesetz vom 25. Juni 195419 wird wie folgt geändert:
 Art. 56 Abs. 2
 ...
-7. Die Bundesstrafrechtspflege19 wird wie folgt geändert:
+7. Die Bundesstrafrechtspflege20 wird wie folgt geändert:
 Art. 31 Abs. 1
 ...
-8. Das Verwaltungsstrafrechtsgesetz20 wird wie folgt geändert:
+8. Das Verwaltungsstrafrechtsgesetz21 wird wie folgt geändert:
 Art. 48 Abs. 3
 ...
-9. Der Militärstrafprozess21 wird wie folgt geändert:
+9. Der Militärstrafprozess22 wird wie folgt geändert:
 Art. 51 Abs. 2
 ...
-10. Das Bundesstatistikgesetz vom 9. Oktober 199222 wird wie folgt geändert:
+10. Das Bundesstatistikgesetz vom 9. Oktober 199223 wird wie folgt geändert:
 Art. 2 Abs. 1 Bst. b und 2
 ...
 
-17
 18
 19
 20
 21
 22
+23
 
 8
 
@@ -511,18 +514,18 @@ Postorganisationsgesetz
 
 783.1
 
-11. Das Finanzhaushaltgesetz23 wird wie folgt geändert:
+11. Das Finanzhaushaltgesetz24 wird wie folgt geändert:
 Art. 1 Abs. 2
 ...
 Art. 22 Abs. 3
 Aufgehoben
 Art. 35 Abs. 2 erster Satz
 ...
-12. Das Bundesgesetz vom 4. Oktober 197424 über Massnahmen zur Verbesserung
+12. Das Bundesgesetz vom 4. Oktober 197425 über Massnahmen zur Verbesserung
 des Bundeshaushaltes wird wie folgt geändert:
 Art. 2 Abs. 1
 ...
-13. Das Zollgesetz25 wird wie folgt geändert:
+13. Das Zollgesetz26 wird wie folgt geändert:
 Art. 29 Abs. 2 letztes Lemma
 ...
 Art. 57 Abs. 2–4
@@ -533,14 +536,15 @@ Art. 89 Abs. 1
 ...
 Art. 139 Abs. 2
 ...
-14. Das Bundesgesetz vom 14. Dezember 199026 über die direkte Bundessteuer wird
+14. Das Bundesgesetz vom 14. Dezember 199027 über die direkte Bundessteuer wird
 wie folgt geändert:
 Art. 112 Abs. 3
 ...
-23
+
 24
 25
 26
+27
 
 SR 611.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 611.010. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -553,10 +557,10 @@ SR 642.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Post
 
-15. Das Strassenverkehrsgesetz27 wird wie folgt geändert:
+15. Das Strassenverkehrsgesetz28 wird wie folgt geändert:
 Art. 25 Abs. 2 Bst. f
 ...
-16. Das Eisenbahngesetz vom 20. Dezember 195728 wird wie folgt geändert:
+16. Das Eisenbahngesetz vom 20. Dezember 195729 wird wie folgt geändert:
 Art. 38 Abs. 1
 ...
 Art. 45 Randtitel und Abs. 1
@@ -565,24 +569,24 @@ Art. 48 Abs. 2 Bst. b
 ...
 Art. 92
 ...
-17. Das Bundesgesetz vom 21. Dezember 189929 über den Bau und Betrieb der
+17. Das Bundesgesetz vom 21. Dezember 189930 über den Bau und Betrieb der
 schweizerischen Nebenbahnen wird wie folgt geändert:
 Art. 4 Abs. 4
 ...
-18. Das Luftfahrtgesetz vom 21. Dezember 194830 wird wie folgt geändert:
+18. Das Luftfahrtgesetz vom 21. Dezember 194831 wird wie folgt geändert:
 Art. 100bis Abs. 2
 ...
 Art. 104
 ...
-19. Das Betäubungsmittelgesetz vom 3. Oktober 195131 wird wie folgt geändert:
+19. Das Betäubungsmittelgesetz vom 3. Oktober 195132 wird wie folgt geändert:
 Art. 29 Abs. 1
 ...
 
-27
 28
 29
 30
 31
+32
 
 10
 
@@ -596,15 +600,15 @@ Postorganisationsgesetz
 
 783.1
 
-20. Das Arbeitszeitgesetz vom 8. Oktober 197132 wird wie folgt geändert:
+20. Das Arbeitszeitgesetz vom 8. Oktober 197133 wird wie folgt geändert:
 Art. 1 Abs. 1 Bst. a
 ...
-21. Das Nationalbankgesetz vom 23. Dezember 195333 wird wie folgt geändert:
+21. Das Nationalbankgesetz vom 23. Dezember 195334 wird wie folgt geändert:
 Art. 53 Abs. 4
 ...
 
-32
 33
+34
 
 SR 822.21. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 951.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.

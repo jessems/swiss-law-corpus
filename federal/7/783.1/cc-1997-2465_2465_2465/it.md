@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465"
 title: "Legge federale del 30 aprile 1997 sull'organizzazione dell'azienda delle poste della Confederazione (Legge sull'organizzazione delle poste, LOP)"
 short: "LOP"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2465_2465_2465-20010101-it-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2465_2465_2465-20010301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 783.1
 
 (Legge sull’organizzazione delle poste, LOP)
-del 30 aprile 1997 (Stato 3 ottobre 2000)
+del 30 aprile 1997 (Stato 13 marzo 2001)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 36 della Costituzione federale1;2
@@ -56,7 +56,7 @@ RU 1997 2465
 [CS 1 3]. Questa disposizione corrisponde all’art. 92 della Cost. federale del 18 apr. 1999
 (RS 101).
 2
-Nuovo testo giusta il n. 22 dell'all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen.
+Nuovo testo giusta il n. 22 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen.
 2001 (RS 272).
 3
 FF 1996 III 1201
@@ -221,61 +221,65 @@ Sezione 5: Personale
 Art. 15
 1 I rapporti di servizio del personale della Posta sottostanno alla legislazione sul per-
 
-sonale federale. Il personale è affiliato alla Cassa pensioni della Confederazione.
+sonale federale. Il personale è affiliato alla Cassa pensioni della Confederazione. La
+Posta può, con l’approvazione del Consiglio federale, gestire una propria Cassa pensioni o affiliarsi a un’altra istituzione di previdenza.6
 2 La Posta è autorizzata in casi giustificati ad assumere personale secondo il Codice
 
-delle obbligazioni6.
+delle obbligazioni7.
 
-Sezione 6: Rapporti giuridici e responsabilità7
+Sezione 6: Rapporti giuridici e responsabilità8
 Art. 16
 
-...8
+...9
 
 1 I rapporti giuridici tra la Posta e la clientela sono retti dalle disposizioni della legi-
 
 slazione sulle poste e sui trasporti pubblici.
 2 Per quanto le disposizioni della legislazione sulle poste e sui trasporti pubblici non
 
-dispongano altrimenti, la responsabilità è retta dalla legge sulla responsabilità9.
+dispongano altrimenti, la responsabilità è retta dalla legge sulla responsabilità10.
 3 In nessun caso può essere avanzata una pretesa diretta nei confronti del personale
 
 della Posta.
-Art. 1710
+Art. 1711
 
 Sezione 7: Trattati internazionali
 Art. 18
 1 Il Consiglio federale conclude i trattati internazionali che riguardano il settore delle
 
 poste.
-2 La Posta conclude gli accordi con le amministrazioni postali e i fornitori esteri di
-
-prestazioni del servizio postale e del traffico dei pagamenti.
-
 6
 7
 8
 9
 10
+11
 
 4
 
+Per. introdotto dall’art. 31 n. 3 della LF del 23 giu. 2000 sulla Cassa pensioni della
+Confederazione, in vigore dal 1° mar. 2001 (RS 172.222.0).
 RS 220
-Nuovo testo giusta il n. 22 dell'all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen.
+Nuovo testo giusta il n. 22 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen.
 2001 (RS 272).
-Abrogato dal n. 22 dell'all. alla L del 24 mar. 2000 sul foro (RS 272).
+Abrogato dal n. 22 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
 RS 170.32
-Abrogato dal n. 22 dell'all. alla L del 24 mar. 2000 sul foro (RS 272).
+Abrogato dal n. 22 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
 
 Organizzazione - LF
 
 783.1
+
+2 La Posta conclude gli accordi con le amministrazioni postali e i fornitori esteri di
+
+prestazioni del servizio postale e del traffico dei pagamenti.
 
 Sezione 8: Disposizioni finali
 Art. 19
 
 Organizzazione dell’azienda delle telecomunicazioni
 
-Se la legge del 30 aprile 199711 sull’azienda delle telecomunicazioni non dovesse
+Se la legge del 30 aprile 199712 sull’azienda delle telecomunicazioni non dovesse
 entrare in vigore contemporaneamente alla presente legge, il Consiglio federale
 emana fino all’entrata in vigore di una regolamentazione legale le disposizioni necessarie per la trasformazione del dicastero Telecom dell’Azienda delle PTT in un
 ente autonomo dotato di personalità giuridica propria. Il Consiglio federale determina gli organi e i loro poteri e tiene adeguatamente conto delle loro esigenze di
@@ -319,22 +323,22 @@ cazioni può eliminare, mediante decisione, le assegnazioni di cui al capoverso 
 
 Posta continua quale datore di lavoro i rapporti di servizio e i rapporti
 d’impiego esistenti.
-Art. 21
 
-Personalità giuridica
-
-Con l’entrata in vigore della presente legge la Posta acquista personalità giuridica.
-
-11
+12
 
 RS 784.11
 
 5
 
 783.1
-Art. 22
+Art. 21
 
 Poste
+
+Personalità giuridica
+
+Con l’entrata in vigore della presente legge la Posta acquista personalità giuridica.
+Art. 22
 
 Ripresa degli attivi e dei passivi
 
@@ -371,10 +375,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199812
+Data dell’entrata in vigore: 1° gennaio 199813
 Il numero 20 dell’allegato entra in vigore il 1° gennaio 2001
 
-12
+13
 
 6
 
@@ -386,11 +390,11 @@ Organizzazione - LF
 Allegato
 
 Abrogazione e modifica del diritto vigente
-1. La legge del 6 ottobre 196013 sull’organizzazione delle PTT è abrogata.
-2. La legge sull’organizzazione dell’amministrazione14 è modificata come segue:
+1. La legge del 6 ottobre 196014 sull’organizzazione delle PTT è abrogata.
+2. La legge sull’organizzazione dell’amministrazione15 è modificata come segue:
 Art. 58 cpv. 1 lett. E
 ...
-3. La legge federale del 16 dicembre 199415 sugli acquisti pubblici è modificata
+3. La legge federale del 16 dicembre 199416 sugli acquisti pubblici è modificata
 come segue:
 Art. 2 cpv. 1 lett. d
 ...
@@ -398,7 +402,7 @@ Art. 6 cpv. 1 lett. d
 ...
 Art. 18 cpv. 2
 ...
-4. L’ordinamento dei funzionari16 è modificato come segue:
+4. L’ordinamento dei funzionari17 è modificato come segue:
 Art. 5 cpv. 3
 ...
 Art. 36 cpv. 2
@@ -406,12 +410,12 @@ Art. 36 cpv. 2
 Art. 62a
 ...
 
-13
-
 14
 
 15
+
 16
+17
 
 [RU 1961 17, 1970 706 1623 art. 1, 1977 2117, 1979 114 art. 68, 679, 1987 600 art. 17
 n. 4, 1992 288 all. n. 31 581 all. n. 3, 1993 901 all. n. 16, 1995 3680 II n. 4 5489 II.
@@ -435,29 +439,29 @@ Art. 62b
 ...
 Art. 65 cpv. 2
 ...
-5. La legge federale sull’organizzazione giudiziaria17 è modificata come segue:
+5. La legge federale sull’organizzazione giudiziaria18 è modificata come segue:
 Art. 32 cpv. 3
 ...
 Art. 119 cpv. 1
 ...
-6. La legge federale sui brevetti del 25 giugno 195418 è modificata come segue:
+6. La legge federale sui brevetti del 25 giugno 195419 è modificata come segue:
 Art. 56 cpv. 2
 ...
-7. La legge federale sulla procedura penale19 è modificata come segue:
+7. La legge federale sulla procedura penale20 è modificata come segue:
 Art. 31 cpv. 1
 ...
-8. La legge federale sul diritto penale amministrativo20 è modificata come segue:
+8. La legge federale sul diritto penale amministrativo21 è modificata come segue:
 Art. 48 cpv. 3
 ...
-9. La procedura penale militare21 è modificata come segue:
+9. La procedura penale militare22 è modificata come segue:
 Art. 51 cpv. 2
 ...
 
-17
 18
 19
 20
 21
+22
 
 8
 
@@ -476,20 +480,20 @@ Organizzazione - LF
 
 783.1
 
-10. La legge del 9 ottobre 199222 sulla statistica federale è modificata come segue:
+10. La legge del 9 ottobre 199223 sulla statistica federale è modificata come segue:
 Art. 2 cpv. 1 lett. b e 2
 ...
-11. La legge federale sulle finanze della Confederazione23 è modificata come segue:
+11. La legge federale sulle finanze della Confederazione24 è modificata come segue:
 Art. 1 cpv. 2
 ...
 Art. 22 cpv. 3
 Abrogato
 Art. 35 cpv. 2 primo periodo
 ...
-12. La legge federale del 4 ottobre 197424 a sostegno di provvedimenti per migliorare le finanze federali è modificata come segue:
+12. La legge federale del 4 ottobre 197425 a sostegno di provvedimenti per migliorare le finanze federali è modificata come segue:
 Art. 2 cpv. 1
 ...
-13. La legge federale sulle dogane25 è modificata come segue:
+13. La legge federale sulle dogane26 è modificata come segue:
 Art. 29 cpv. 2 ultimo comma
 ...
 Art. 57 cpv. 2-4
@@ -499,10 +503,10 @@ Art. 88
 Art. 89 cpv. 1
 ...
 
-22
 23
 24
 25
+26
 
 RS 431.01. Le modificazioni elencate qui appresso, sono state inserite nella LF
 menzionata.
@@ -521,13 +525,13 @@ Poste
 
 Art. 139 cpv. 2
 ...
-14. La legge federale del 14 dicembre 199026 sull’imposta federale diretta è modificata come segue:
+14. La legge federale del 14 dicembre 199027 sull’imposta federale diretta è modificata come segue:
 Art. 112 cpv. 3
 ...
-15. La legge federale sulla circolazione stradale27 è modificata come segue:
+15. La legge federale sulla circolazione stradale28 è modificata come segue:
 Art. 25 cpv. 2 lett. f
 ...
-16. La legge federale del 20 dicembre 195728 sulle ferrovie è modificata come segue:
+16. La legge federale del 20 dicembre 195729 sulle ferrovie è modificata come segue:
 Art. 38 cpv. 1
 ...
 Art. 45 titolo marginale e cpv. 1
@@ -536,15 +540,15 @@ Art. 48 cpv. 2 lett. b
 ...
 Art. 92
 ...
-17. La legge federale del 21 dicembre 189929 concernente la costruzione e
+17. La legge federale del 21 dicembre 189930 concernente la costruzione e
 l’esercizio delle ferrovie secondarie svizzere è modificata come segue:
 Art. 4 cpv. 4
 ...
 
-26
 27
 28
 29
+30
 
 10
 
@@ -561,28 +565,28 @@ Organizzazione - LF
 
 783.1
 
-18. La legge federale del 21 dicembre 194830 sulla navigazione aerea è modificata
+18. La legge federale del 21 dicembre 194831 sulla navigazione aerea è modificata
 come segue:
 Art. 100bis cpv. 2
 ...
 Art. 104
 ...
-19. La legge federale del 3 ottobre 195131 sugli stupefacenti è modificata come segue:
+19. La legge federale del 3 ottobre 195132 sugli stupefacenti è modificata come segue:
 Art. 29 cpv. 1
 ...
-20. La legge federale dell’8 ottobre 197132 sulla durata del lavoro è modificata come
+20. La legge federale dell’8 ottobre 197133 sulla durata del lavoro è modificata come
 segue:
 Art. 1 cpv. 1 lett. a
 ...
-21. La legge federale del 23 dicembre 195333 sulla Banca nazionale è modificata
+21. La legge federale del 23 dicembre 195334 sulla Banca nazionale è modificata
 come segue:
 Art. 53 cpv. 4
 ...
 
-30
 31
 32
 33
+34
 
 RS 748.0. Le modificazioni elencate qui appresso, sono state inserite nella LF
 menzionata.
