@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordonnance du 7 décembre 1998 concernant les suppléments et les aides dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040101-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -38,9 +38,9 @@ Art. 2
 
 Supplément versé pour le lait transformé en fromage
 
-1 La Confédération verse aux producteurs un supplément de 20 centimes par kilo-
+1 La Confédération verse aux producteurs un supplément de 19 centimes par kilo-
 
-gramme de lait transformé en fromage.5
+gramme de lait transformé en fromage. 5
 2 Lorsque dans une entreprise de transformation, la totalité du lait est ajustée à une
 
 teneur en matière grasse déterminée par centrifugation avant la transformation en
@@ -49,24 +49,21 @@ de la teneur en matière grasse.6
 3 Le lait servant à la fabrication de mascarpone ou de sérac destiné à la production
 
 de fromage aux herbes est réputé lait transformé en fromage.
-4 Le lait transformé en séré, en caillé de fromage frais et en préparations au fromage
-
-n’est pas réputé lait transformé en fromage.
 
 RO 1999 1226
 1
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
 2
 RS 910.1
 3
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
 4
-Abrogée par le ch. I de l'O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5491).
+Abrogée par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5491).
 5
-Nouvelle teneur selon le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 3050)
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er mai 2004
+(RO 2003 5491).
 6
 Nouvelle teneur selon le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3050)
@@ -77,6 +74,9 @@ Nouvelle teneur selon le ch. I de l’O du 28 août 2002, en vigueur depuis le 1
 
 Agriculture
 
+4 Le lait transformé en séré, en caillé de fromage frais et en préparations au fromage
+
+n’est pas réputé lait transformé en fromage.
 5 ...7
 
 Art. 2a8
@@ -110,10 +110,11 @@ mi-dur.10
 teneur en matière grasse déterminée par centrifugation avant la transformation en
 fromage, le supplément est multiplié par le facteur figurant à l’annexe 2, en fonction
 de la teneur en matière grasse.11
-2 Ce supplément n’est versé que pour le lait qui a été transformé sans les additifs vi-
+2 Ce supplément n’est versé que pour le lait qui a été transformé sans les additifs
 
-sés par la législation relative aux denrées alimentaires, à l’exception des cultures, de
-la présure et du sel, et qui n’a pas été pasteurisé, bactofugé ni traité par un autre procédé équivalent.
+visés par la législation relative aux denrées alimentaires, à l’exception des cultures,
+de la présure et du sel, et qui n’a pas été pasteurisé, bactofugé ni traité par un autre
+procédé équivalent.
 Art. 4
 
 Demandes
@@ -124,7 +125,29 @@ ments au service administratif (art. 17) .
 2 Les demandes de versement des suppléments aux exploitations d’estivage doivent
 
 être adressées au service administratif au moins une fois par an.
+
+7
+8
+9
+10
+11
+
+2
+
+Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5491).
+Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 842).
+RS 817.02
+Nouvelle teneur selon le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 3050)
+Introduit par le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 3050)
+
+Soutien du prix du lait
+
 Art. 5
+
+916.350.2
 
 Décompte et péremption du droit aux suppléments
 
@@ -136,24 +159,6 @@ décompte des suppléments est établi pour la période du 1er novembre au
 2 Le droit aux suppléments s’éteint si la demande n’est pas déposée le 15 décembre
 
 au plus tard.
-7
-8
-9
-10
-11
-
-2
-
-Abrogé par le ch. I de l'O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5491).
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 842).
-RS 817.02
-Nouvelle teneur selon le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 3050)
-Introduit par le ch. I de l’O du 28 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 3050)
-
-Soutien du prix du lait
 
 Section 3
 
@@ -162,8 +167,6 @@ Aides accordées dans le pays
 Art. 612
 
 Aides pour le beurre
-
-916.350.2
 
 1 La Confédération verse pour la fabrication de beurre en emballages d’un kilo-
 
@@ -209,10 +212,23 @@ qui, sous la forme de lait écrémé en poudre ou de lait écrémé, sert à la 
 
 a.
 
-qui produisent et vendent ou utilisent eux-mêmes dans leur entreprise des
-concentrés de protéine, de la caséine acide, de la caséine-présure et des caséinates;
+12
+13
 
+qui produisent et vendent ou utilisent eux-mêmes dans leur entreprise des
+concentrés de protéine, de la caséine acide, de la caséine-présure et des
+caséinates;
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5491).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5491).
+
+3
+
+916.350.2
 b.
+
+Agriculture
 
 qui produisent et vendent ou mettent en valeur dans leur exploitation ou dans
 leur entreprise des succédanés du lait contenant au moins 30 % d’extrait sec
@@ -223,20 +239,6 @@ de lait écrémé.
 lait écrémé et contenant au moins 50 % de protéine. Le Département fédéral de
 l’économie (DFE) désigne les produits à base de concentrés de protéine donnant
 droit à des aides.
-12
-13
-
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5491).
-Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5491).
-
-3
-
-916.350.2
-
-Agriculture
-
 4 La poudre de lait écrémé servant à la fabrication de succédanés du lait doit satisfaire aux exigences qualitatives fixées en annexe.
 5 Par succédanés du lait, on entend les aliments pour animaux contenant au moins
 
@@ -260,9 +262,9 @@ L’aide est aussi octroyée si la poudre de lait entier est fabriquée dans l�
 2 L’aide est fixée par kilo net de poudre de lait entier contenant 26 % de matière
 
 grasse du lait.
-3 Le lait concentré produit à base de lait du pays est assimilé à la poudre de lait en-
+3 Le lait concentré produit à base de lait du pays est assimilé à la poudre de lait
 
-tier.
+entier.
 Art. 9
 
 Montant
@@ -278,14 +280,6 @@ vice administratif.
 2 Les demandes de versement des aides aux exploitations d’estivage doivent être
 
 adressées au service administratif au moins une fois par an.
-Art. 11
-
-Décompte et péremption du droit aux suppléments
-
-1 Le décompte des aides est établi pour la période du 1er novembre au 31 octobre.
-2 Le droit aux aides s’éteint si la demande n’est pas déposée le 15 décembre au plus
-
-tard.
 
 14
 
@@ -296,6 +290,17 @@ Introduit par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er mai 200
 
 Soutien du prix du lait
 
+Art. 11
+
+916.350.2
+
+Décompte et péremption du droit aux suppléments
+
+1 Le décompte des aides est établi pour la période du 1er novembre au 31 octobre.
+2 Le droit aux aides s’éteint si la demande n’est pas déposée le 15 décembre au plus
+
+tard.
+
 Section 4
 
 Aides à l’exportation
@@ -303,8 +308,6 @@ Aides à l’exportation
 Art. 12
 
 Versement
-
-916.350.2
 
 1 La Confédération verse des aides à l’exportation:
 
@@ -357,23 +360,22 @@ du tarif.
 
 l’accorder pour autant que les conditions visées aux art. 12, al. 1, let. b, et 13 soient
 remplies.
+15
+
+RS 632.10 annexe
+
+5
+
+916.350.2
+
+Agriculture
+
 4 La demande doit être accompagnée de la décision de l’office visée à l’al. 3 et de la
 
 déclaration d’exportation des autorités douanières suisses.
 5 ...16
 
-15
-16
-
-RS 632.10 annexe
-Abrogé par le ch. I de l’O du 28 août 2002 (RO 2002 3050).
-
-5
-
-916.350.2
 Art. 16
-
-Agriculture
 
 Décompte et péremption du droit aux suppléments
 
@@ -437,24 +439,26 @@ portée, la procédure, les conditions et la rétribution des prestations exigé
 l’objet d’un contrat.
 2 Le mandat de prestations est adjugé conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics17.
 
+16
+17
+
+6
+
+Abrogé par le ch. I de l’O du 28 août 2002 (RO 2002 3050).
+RS 172.056.1
+
+Soutien du prix du lait
+
 Art. 19
+
+916.350.2
 
 Décision concernant les demandes et le versement
 
 1 L’office statue sur les demandes.
 2 Il verse les suppléments et les aides.
 
-17
-
-6
-
-RS 172.056.1
-
-Soutien du prix du lait
-
 Art. 20
-
-916.350.2
 
 Obligation faite à l’utilisateur de lait de verser les suppléments et
 de tenir une comptabilité
@@ -519,30 +523,29 @@ la quantité de produits fabriquée.19
 2ter Les données sont communiquées conformément à la structure de saisie prédéfinie
 
 par le service administratif.20
-3 L’utilisateur de lait est tenu de conserver pendant au moins trois ans les enregis-
-
-trements, rapports et justificatifs concernant les aides et les suppléments qui sont
-nécessaires aux contrôles.21
 
 18
 19
 20
-21
 
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
-Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
-Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
-Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 406).
 
 7
 
 916.350.2
-Art. 21a22
 
 Agriculture
+
+3 L’utilisateur de lait est tenu de conserver pendant au moins trois ans les enregis-
+
+trements, rapports et justificatifs concernant les aides et les suppléments qui sont
+nécessaires aux contrôles.21
+Art. 21a22
 
 Mention d’utilisation
 
@@ -551,7 +554,8 @@ Mention d’utilisation
 let. b, sous «autre fromage gras» conformément à la liste de produits OFAG/TSM
 doit être mentionné comme tel sur la facture.
 2 Lorsqu’un utilisateur de lait fait valoir un droit à une aide pour du beurre en vertu
-de l’art. 6, il doit faire figurer sur la facture et sur l’emballage l’indication selon laquelle le beurre en question ne peut être utilisé que dans l’artisanat ou l’industrie et
+de l’art. 6, il doit faire figurer sur la facture et sur l’emballage l’indication selon
+laquelle le beurre en question ne peut être utilisé que dans l’artisanat ou l’industrie et
 ne peut être revendu à des consommateurs.
 
 Section 6
@@ -570,11 +574,13 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 1er mai 1999.
 2 Elle a effet jusqu’au 30 avril 2009.
 
+21
 22
 
 8
 
-Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 406).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
 
 916.350.2

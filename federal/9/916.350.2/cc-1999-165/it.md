@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordinanza del 7 dicembre 1998 concernente i supplementi e gli aiuti nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040101-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -30,9 +30,9 @@ Art. 2
 
 Supplemento per il latte trasformato in formaggio
 
-1 Per ogni chilogrammo di latte trasformato in formaggio la Confederazione versa ai
+1 La Confederazione versa ai produttori un supplemento di 19 centesimi per ogni
 
-produttori un supplemento di 20 centesimi.5
+chilogrammo di latte trasformato in formaggio. 5
 2 Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte è
 
 corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il rispettivo
@@ -42,19 +42,19 @@ prime per il formaggio alle erbe è considerato latte trasformato in formaggio.
 
 RU 1999 1226
 1
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5491).
 2
 RS 910.1
 3
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5491).
 4
-Abrogata dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004
+Abrogata dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004
 (RU 2003 5491).
 5
-Nuovo testo giusta il n. I dell’O del 28 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 3050).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004
+(RU 2003 5491).
 6
 Nuovo testo giusta il n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002
 (RU 2002 3050).
@@ -116,11 +116,7 @@ supplementi al servizio d’amministrazione (art. 17).
 2 Le domande di versamento dei supplementi alle aziende di estivazione devono
 
 essere presentate al servizio d’amministrazione almeno una volta all’anno.
-Art. 5
 
-Conteggio e perenzione del diritto ai supplementi
-
-1 Il periodo di conteggio dei supplementi va dal 1° novembre al 31 ottobre.
 7
 8
 9
@@ -129,7 +125,7 @@ Conteggio e perenzione del diritto ai supplementi
 
 2
 
-Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004
 (RU 2003 5491).
 Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1° mag. 2001 (RU 2001 842).
 RS 817.02
@@ -139,8 +135,13 @@ Introdotto dal n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002 (RU 20
 
 Sostegno del prezzo del latte
 
+Art. 5
+
 916.350.2
 
+Conteggio e perenzione del diritto ai supplementi
+
+1 Il periodo di conteggio dei supplementi va dal 1° novembre al 31 ottobre.
 2 Il diritto ai supplementi si estingue qualora non sia presentata una domanda al più
 tardi entro il 15 dicembre.
 
@@ -192,36 +193,36 @@ di succedanei del latte da foraggio.
 
 2 Ha diritto all’aiuto colui che:
 
+a.
+
 12
 13
-
-a.
 
 fabbrica, vende o valorizza ulteriormente nella propria azienda concentrati di
 proteine, caseina acida, paracaseina e caseinati;
 
-b.
-
-fabbrica, vende o valorizza nella propria azienda o nella propria impresa
-succedanei del latte da foraggio con una quota delle componenti essiccate
-del latte scremato di almeno il 30 per cento.
-
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5491).
-Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5491).
 
 3
 
 916.350.2
+b.
 
 Commercio
 
-3 Per concentrati di proteine s’intendono i prodotti fabbricati esclusivamente medi-
+fabbrica, vende o valorizza nella propria azienda o nella propria impresa
+succedanei del latte da foraggio con una quota delle componenti essiccate
+del latte scremato di almeno il 30 per cento.
 
-ante latte scremato e contenenti almeno il 50 per cento di proteine. Il Dipartimento
-federale dell’economia (DFE) designa i prodotti dei concentrati di proteine per i
-quali è versato l’aiuto.
+3 Per
+
+concentrati di proteine s’intendono i prodotti fabbricati esclusivamente
+mediante latte scremato e contenenti almeno il 50 per cento di proteine. Il Dipartimento federale dell’economia (DFE) designa i prodotti dei concentrati di proteine
+per i quali è versato l’aiuto.
+
 4 Il latte scremato in polvere utilizzato per la fabbricazione di succedanei del latte da
 
 foraggio deve rispondere ai requisiti di qualità descritti nell’allegato.
@@ -233,23 +234,20 @@ Art. 8
 
 Aiuto per il latte scremato somministrato agli animali
 
-La Confederazione versa un aiuto per il latte scremato indigeno prodotto nella
-propria azienda o acquistato, utilizzato allo stato fresco come foraggio.
+La Confederazione versa un aiuto per il latte scremato indigeno prodotto nella propria azienda o acquistato, utilizzato allo stato fresco come foraggio.
 Art. 8a14
 
 Aiuto per il latte intero in polvere e per il latte condensato
 
 1 La Confederazione versa un aiuto per il latte intero in polvere indigeno trasformato
 
-nella propria azienda, se si rinuncia all’importazione all’aliquota di dazio dei contingenti. L’aiuto è versato anche quando il latte intero in polvere è prodotto nella
-propria azienda con latte indigeno.
+nella propria azienda, se si rinuncia all’importazione all’aliquota di dazio dei contingenti. L’aiuto è versato anche quando il latte intero in polvere è prodotto nella propria azienda con latte indigeno.
 2 L’aiuto è stabilito per ogni chilogrammo netto di latte intero in polvere con un
 
 contenuto in grasso di latte del 26 per cento.
-3 Il
+3 Il latte condensato prodotto con latte indigeno è equiparato al latte intero in pol-
 
-latte condensato prodotto con latte indigeno è equiparato al latte intero in
-polvere.
+vere.
 Art. 9
 
 Importo
@@ -263,17 +261,9 @@ Domande
 1 Le domande di versamento degli aiuti devono essere presentate mensilmente al
 
 servizio d’amministrazione.
-2 Le domande di versamento di aiuti alle aziende d’estivazione devono essere
-presentate al servizio d’amministrazione almeno una volta all’anno.
+2 Le domande di versamento di aiuti alle aziende d’estivazione devono essere pre-
 
-Art. 11
-
-Conteggio e perenzione del diritto all’aiuto
-
-1 Il periodo di conteggio degli aiuti va dal 1° novembre al 31 ottobre.
-2 Il diritto agli aiuti si estingue qualora non sia presentata una domanda al più tardi
-
-entro il 15 dicembre.
+sentate al servizio d’amministrazione almeno una volta all’anno.
 
 14
 
@@ -283,7 +273,16 @@ Introdotto dal n. I dell’O 7 nov. 2001, in vigore dal 1° mag. 2002 (RU 2002 2
 
 Sostegno del prezzo del latte
 
+Art. 11
+
 916.350.2
+
+Conteggio e perenzione del diritto all’aiuto
+
+1 Il periodo di conteggio degli aiuti va dal 1° novembre al 31 ottobre.
+2 Il diritto agli aiuti si estingue qualora non sia presentata una domanda al più tardi
+
+entro il 15 dicembre.
 
 Sezione 4: Aiuti all’esportazione
 Art. 12
@@ -327,47 +326,38 @@ Art. 15
 
 Domande
 
-1 Le
+1 Le domande di versamento di aiuti all’esportazione devono essere presentate men-
 
-domande di versamento di aiuti all’esportazione devono essere presentate
-mensilmente al servizio d’amministrazione.
-
+silmente al servizio d’amministrazione.
 2 Prima della presentazione di una domanda di aiuti all’esportazione per altri latticini
 
-non considerati formaggio dev’essere presentata presso l’Ufficio federale
-dell’agricoltura (Ufficio federale) la ricetta del prodotto unitamente all’indicazione
+non considerati formaggio dev’essere presentata presso l’Ufficio federale dell’agricoltura (Ufficio federale) la ricetta del prodotto unitamente all’indicazione
 dell’equivalente composizione e della voce di tariffa.
-3 L’Ufficio
+3 L’Ufficio federale calcola l’aiuto all’esportazione per ogni chilogrammo di pro-
 
-federale calcola l’aiuto all’esportazione per ogni chilogrammo di
-prodotto e decide se il diritto all’aiuto è dato secondo gli articoli 12 capoverso 1
-lettera b e 3.
+dotto e decide se il diritto all’aiuto è dato secondo gli articoli 12 capoverso 1 lettera b e 3.
+15
+
+RS 632.10 allegato
+
+5
+
+916.350.2
+
+Commercio
 
 4 Alla domanda devono essere allegate la decisione dell’Ufficio federale secondo il
 
 capoverso 3 e la dichiarazione d’esportazione delle autorità doganali svizzere.
 5 ...16
 
-15
-16
-
-RS 632.10 allegato
-Abrogato dal n. I dell’O del 28 ago 2002 (RU 2002 3050).
-
-5
-
-916.350.2
 Art. 16
-
-Commercio
 
 Conteggio e perenzione del diritto agli aiuti
 
-1 Il
+1 Il periodo di conteggio degli aiuti all’esportazione va dal 1° novembre al 31 otto-
 
-periodo di conteggio degli aiuti all’esportazione va dal 1° novembre al
-31 ottobre.
-
+bre.
 2 Il diritto agli aiuti si estingue qualora non sia presentata una domanda al più tardi
 
 entro il 15 dicembre.
@@ -422,24 +412,27 @@ in un contratto.
 2 Il mandato di prestazioni è assegnato ai sensi della legge federale del 16 dicembre
 
 199417 sugli acquisti pubblici.
+
+16
+17
+
+6
+
+Abrogato dal n. I dell’O del 28 ago 2002 (RU 2002 3050).
+RS 172.056.1
+
+Sostegno del prezzo del latte
+
 Art. 19
+
+916.350.2
 
 Decisione sulle domande e pagamento
 
 1 L’Ufficio federale decide sulle domande.
 2 Esso paga i supplementi e gli aiuti.
 
-17
-
-6
-
-RS 172.056.1
-
-Sostegno del prezzo del latte
-
 Art. 20
-
-916.350.2
 
 Obbligo di pagamento e di tenere la contabilità da parte
 del valorizzatore
@@ -490,6 +483,9 @@ trasformate nell’azienda.18
 
 2bis Riguardo alla quantità di materie prime trasformate nell’azienda occorre indicare:
 
+18
+19
+
 a.
 
 la quantità di materie prime trasformate;
@@ -502,32 +498,24 @@ c.
 
 la quantità di prodotti fabbricati.19
 
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
+
+7
+
+916.350.2
+
+Commercio
+
 2ter I dati devono essere notificati conformemente alla struttura data dal servizio
 
 d’amministrazione.20
 3 Il valorizzatore è tenuto a conservare per almeno tre anni le registrazioni, i rapporti
 
 e le ricevute inerenti agli aiuti e ai supplementi, necessari ai controlli.21
-
-18
-19
-20
-21
-
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5491).
-Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5491).
-Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5491).
-Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 406).
-
-7
-
-916.350.2
 Art. 21a22
-
-Commercio
 
 Nota sull’utilizzazione
 
@@ -554,11 +542,16 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° maggio 1999.
 2 Essa rimane in vigore fino al 30 aprile 2009.
 
+20
+21
 22
 
 8
 
-Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
+Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 406).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5491).
 
 916.350.2

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Verordnung vom 7. Dezember 1998 über Zulagen und Beihilfen im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040101-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -34,7 +34,7 @@ Zulage für verkäste Milch
 
 1 Für Milch, die zu Käse verarbeitet wird, richtet der Bund den Produzenten und
 
-Produzentinnen eine Zulage von 20 Rappen pro Kilogramm aus.5
+Produzentinnen eine Zulage von 19 Rappen pro Kilogramm aus.5
 2 Wird in einem Verarbeitungsbetrieb sämtliche Milch vor der Verkäsung mittels
 
 Zentrifugieren auf einen bestimmten Fettgehalt eingestellt, so wird die Zulage entsprechend dem Fettgehalt mit dem betreffenden Faktor nach Anhang 2 multipliziert.6
@@ -58,8 +58,8 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5491).
 5
-Fassung gemäss Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
-(AS 2002 3050).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Mai 2004
+(AS 2003 5491).
 6
 Fassung gemäss Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 3050).
@@ -217,9 +217,9 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Handel
 
-3 Als Proteinkonzentrate gelten Produkte, die ausschliesslich aus Magermilch herge-
+3 Als Proteinkonzentrate gelten Produkte, die ausschliesslich aus Magermilch her-
 
-stellt werden und mindestens 50 Prozent Protein enthalten. Das Eidgenössische
+gestellt werden und mindestens 50 Prozent Protein enthalten. Das Eidgenössische
 Volkswirtschaftsdepartement (EVD) bezeichnet die Produkte der Proteinkonzentrate, für welche die Beihilfe ausgerichtet wird.
 4 Das zur Herstellung von Milchersatzfuttermitteln verwendete Magermilchpulver
 
@@ -390,8 +390,8 @@ Sie übermittelt dem Bundesamt die Daten, welche dieses für den Entscheid
 
 c.
 
-Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers oder jeder Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen
-und Beihilfen.
+Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers oder jeder
+Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen und Beihilfen.
 
 d.
 
