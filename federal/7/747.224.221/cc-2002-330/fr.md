@@ -4,15 +4,15 @@ sr: "747.224.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/330"
 title: "Règlement du 19 avril 2002 relatif à la délivrance des patentes du Rhin supérieur"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/330/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-330-20020701-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/330/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-330-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 747.224.221
 Règlement
 relatif à la délivrance des patentes du Rhin supérieur
-du 19 avril 2002 (Etat le 6 août 2002)
+du 19 avril 2002 (Etat le 9 mars 2004)
 Entré en vigueur le 1er juillet 20021
 
 Chapitre 1
@@ -34,8 +34,7 @@ Dans le présent règlement on appelle:
 
 3.
 
-«engin flottant» un matériel flottant portant des installations destinées à
-travailler, telles que grues, dragues, sonnettes, élévateurs;
+«engin flottant» un matériel flottant portant des installations destinées à travailler, telles que grues, dragues, sonnettes, élévateurs;
 
 4.
 
@@ -58,7 +57,8 @@ convoi poussé;
 
 8.
 
-«bateau de service de l’administration» un bateau dont la longueur ne dépasse pas 25 m et qui est exploité dans le cadre du service de
+«bateau de service de l’administration» un bateau dont la longueur ne
+dépasse pas 25 m et qui est exploité dans le cadre du service de
 l’administration;
 
 9.
@@ -85,9 +85,10 @@ délivrance des patentes du Rhin supérieur (RS 747.224.221.1).
 
 Navigation sur le Rhin
 
-13. «équipage de pont» l’équipage nautique à l’exclusion du personnel des machines;
-14. «homme de pont», «matelot léger (mousse)», «matelot», «matelot gardemoteur», «maître-matelot», «timonier», «conducteur», «mécanicien» une personne possédant l’aptitude à cet effet en vertu des prescriptions du règlement
-de visite des bateaux du Rhin du 18 mai 19942 relatives aux équipages;
+13. «équipage de pont» l’équipage nautique à l’exclusion du personnel des
+machines;
+14. «homme de pont», «matelot léger (mousse)», «matelot», «matelot gardemoteur», «maître-matelot», «timonier», «conducteur», «mécanicien» une
+personne possédant l’aptitude à cet effet en vertu des prescriptions du règlement de visite des bateaux du Rhin du 18 mai 19942 relatives aux équipages;
 15. «temps de navigation» le temps passé à bord d’un bateau se trouvant en
 cours de voyage.
 Art. 1.02
@@ -105,7 +106,8 @@ Patente obligatoire
 
 Pour conduire un bateau sur le secteur du Rhin entre Bâle (pont «Mittlere
 Rheinbrücke», p.k. 166.64) et Rheinfelden (pont-route, p.k. 149.22), il faut
-être titulaire d’une patente du Rhin supérieur, conformément au présent règlement, pour le type et la dimension du bateau concerné.
+être titulaire d’une patente du Rhin supérieur, conformément au présent
+règlement, pour le type et la dimension du bateau concerné.
 
 2.
 
@@ -115,8 +117,8 @@ aval de l’écluse d’Augst (p.k. 156.02) ou pour le secteur entre Bâle (pont
 «Mittlere Rheinbrücke», p.k. 166.64) et Rheinfelden (pont-route, p.k.
 149.22).
 La patente de sport du Rhin supérieur et la patente de l’administration du
-Rhin supérieur ne sont délivrées que pour le secteur du Rhin entre Bâle
-(pont «Mittlere Rheinbrücke», p.k. 166.64) et Rheinfelden (pont-route, p.k.
+Rhin supérieur ne sont délivrées que pour le secteur du Rhin entre Bâle (pont
+«Mittlere Rheinbrücke», p.k. 166.64) et Rheinfelden (pont-route, p.k.
 149.22).
 
 3.
@@ -149,7 +151,8 @@ c.
 
 747.224.221
 
-chandises et de personnes dans la Communauté dans la version en vigueur, selon les restrictions y mentionnées et à condition que le détenteur soit âgé de 21 ans au moins, ou
+chandises et de personnes dans la Communauté dans la version en
+vigueur, selon les restrictions y mentionnées et à condition que le détenteur soit âgé de 21 ans au moins, ou
 d’un autre certificat de conduite valable, reconnu comme équivalent par
 la Direction de la navigation rhénane de Bâle (Rheinschifffahrtsdirektion)
 
@@ -164,11 +167,12 @@ la Belgique pour les voies de navigation intérieure suffit.
 
 5.
 
-La patente obligatoire pour les bateaux dont la longueur est inférieure à
-15 m qui:
+La patente obligatoire pour les bateaux dont la longueur est inférieure à 15 m
+qui:
 a. ne sont actionnés que par la force musculaire;
 b. ne naviguent qu’à la voile, ou
-c. ne sont munis que d’une machine de propulsion d’une puissance ne dépassant pas 3,68 kW
+c. ne sont munis que d’une machine de propulsion d’une puissance ne
+dépassant pas 3,68 kW
 est exclusivement régie par la loi fédérale du 3 octobre 1975 sur la navigation intérieure5 ou par les prescriptions nationales des Etats riverains du
 Rhin ou de la Belgique.
 
@@ -180,8 +184,10 @@ Types de patente
 
 1.
 
-Au sens du présent règlement on distingue les types de patentes du Rhin supérieur suivants:
-a. la grande patente du Rhin supérieur pour la conduite de tous les bateaux;
+Au sens du présent règlement on distingue les types de patentes du Rhin
+supérieur suivants:
+a. la grande patente du Rhin supérieur pour la conduite de tous les
+bateaux;
 b. la petite patente du Rhin supérieur pour la conduite des bateaux dont la
 longueur est inférieure à 35 m, à l’exception des remorqueurs, des
 pousseurs et des bateaux propulsant une formation à couple, et pour la
@@ -215,8 +221,7 @@ Grande patente du Rhin supérieur
 
 Le candidat à la grande patente du Rhin supérieur doit être âgé de 21 ans au
 moins, être réputé apte et justifier d’un temps de navigation de quatre ans en
-tant que membre d’un équipage de pont, dont au moins deux ans en navigation intérieure à bord d’un bateau motorisé comme matelot ou matelot
-garde-moteur ou au moins un an comme maître-matelot.
+tant que membre d’un équipage de pont, dont au moins deux ans en navigation intérieure à bord d’un bateau motorisé comme matelot ou matelot gardemoteur ou au moins un an comme maître-matelot.
 Le candidat doit en outre être titulaire d’un certificat d’opérateur radio au
 sens de l’annexe 5 de l’Arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure
 
@@ -225,8 +230,9 @@ sens de l’annexe 5 de l’Arrangement régional relatif au service radiotélé
 Le candidat est réputé apte lorsqu’il:
 a. est physiquement et psychiquement en mesure d’être conducteur d’un
 bateau. L’aptitude doit être attestée par un certificat médical délivré
-conformément aux annexes B1 et B2 par un médecin désigné par la Direction de la navigation rhénane de Bâle. La présentation d’un certificat
-d’aptitude selon le règlement du 28 novembre 1996 relatif à la délivrance des patentes du Rhin6 est également valable;
+conformément aux annexes B1 et B2 par un médecin désigné par la
+Direction de la navigation rhénane de Bâle. La présentation d’un certificat d’aptitude selon le règlement du 28 novembre 1996 relatif à la
+délivrance des patentes du Rhin6 est également valable;
 b. n’a pas commis de délits dans la navigation, que son comportement
 antérieur permet de présumer une conduite sûre d’un bateau et qu’il est
 apte au commandement d’un équipage;
@@ -242,8 +248,9 @@ Le temps de navigation doit avoir été effectué à bord de bateaux dont la
 conduite nécessite la grande ou la petite patente du Rhin supérieur ou la
 grande ou la petite patente du Rhin selon le règlement du 28 novembre 1996
 relatif à la délivrance des patentes du Rhin. 180 jours de navigation effective
-en navigation intérieure comptent pour un an de temps de navigation. 365
-jours consécutifs comptent, au maximum, pour 180 jours de navigation effective.
+en navigation intérieure comptent pour un an de temps de navigation.
+365 jours consécutifs comptent, au maximum, pour 180 jours de navigation
+effective.
 Est pris en compte comme temps de navigation selon le ch. 1, que le candidat n’est pas tenu d’effectuer en tant que matelot, matelot garde-moteur ou
 maître-matelot:
 a. jusqu’à concurrence de deux ans au maximum, le temps de formation
@@ -262,7 +269,8 @@ b.
 
 4.
 
-cès une formation professionnelle dans le domaine de la navigation intérieure comprenant des parties d’apprentissage pratique;
+cès une formation professionnelle dans le domaine de la navigation
+intérieure comprenant des parties d’apprentissage pratique;
 jusqu’à concurrence de deux ans au maximum le temps de navigation
 en mer effectué comme membre d’un équipage de pont, étant entendu
 que 250 jours de navigation maritime comptent pour un an de temps de
@@ -298,15 +306,16 @@ d’un bateau motorisé.
 Le candidat est réputé apte lorsqu’il:
 a. est physiquement et psychiquement en mesure d’être conducteur d’un
 bateau. L’aptitude doit être attestée par un certificat médical délivré
-conformément aux annexes B1 et B2 par un médecin désigné par la Direction de la navigation rhénane de Bâle. La présentation d’un certificat
-d’aptitude selon le règlement du 28 novembre 1996 relatif à la délivrance des patentes du Rhin7 est également valable;
+conformément aux annexes B1 et B2 par un médecin désigné par la
+Direction de la navigation rhénane de Bâle. La présentation d’un certificat d’aptitude selon le règlement du 28 novembre 1996 relatif à la
+délivrance des patentes du Rhin7 est également valable;
 b. n’a pas commis de délits dans le domaine de la navigation, que son
 comportement antérieur permet de présumer une conduite sûre d’un
 bateau et qu’il est apte au commandement d’un équipage;
-c. est qualifié, à savoir qu’il dispose des aptitudes et connaissances professionnelles nécessaires, aussi dans le domaine nautique, ainsi que
-d’une connaissance suffisante des règlements et de la voie navigable,
-notamment du secteur pour lequel la patente est demandée. Les conditions sont considérées comme remplies lorsque le candidat a réussi
-l’examen prévu à cet effet.
+c. est qualifié, à savoir qu’il dispose des aptitudes et connaissances professionnelles nécessaires, aussi dans le domaine nautique, ainsi que d’une
+connaissance suffisante des règlements et de la voie navigable, notamment du secteur pour lequel la patente est demandée. Les conditions
+sont considérées comme remplies lorsque le candidat a réussi l’examen
+prévu à cet effet.
 
 3.
 
@@ -347,16 +356,17 @@ Patente de sport du Rhin supérieur
 
 1.
 
-Le candidat à la patente de sport du Rhin supérieur doit être âgé de 18 ans
-au moins et être réputé apte.
+Le candidat à la patente de sport du Rhin supérieur doit être âgé de 18 ans au
+moins et être réputé apte.
 
 2.
 
 Le candidat est réputé apte lorsqu’il:
 a. est physiquement et psychiquement en mesure d’être conducteur d’un
 bateau. L’aptitude doit être attestée par un certificat médical délivré
-conformément aux annexes B1 et B2 par un médecin désigné par la Direction de la navigation rhénane de Bâle. La présentation d’un certificat
-d’aptitude selon le règlement du 28 novembre 19968 relatif à la délivrance des patentes du Rhin est également valable;
+conformément aux annexes B1 et B2 par un médecin désigné par la
+Direction de la navigation rhénane de Bâle. La présentation d’un certificat d’aptitude selon le règlement du 28 novembre 19968 relatif à la
+délivrance des patentes du Rhin est également valable;
 b. n’a pas commis de délits dans le domaine de la navigation et que son
 comportement antérieur permet de présumer une conduite sûre d’un
 bateau;
@@ -397,7 +407,8 @@ b. appartenir à une autorité de police ou de douane, à une autre autorité ou
 à un service d’incendie suisse agréé;
 c. être physiquement et psychiquement en mesure d’être conducteur d’un
 bateau. L’aptitude doit être attestée par un certificat médical délivré
-conformément aux annexes B1 et B2 par un médecin désigné par la Direction de la navigation rhénane de Bâle;
+conformément aux annexes B1 et B2 par un médecin désigné par la
+Direction de la navigation rhénane de Bâle;
 d. être qualifié, à savoir disposer des aptitudes et connaissances professionnelles nécessaires, aussi dans le domaine nautique, ainsi que d’une
 connaissance suffisante des règlements et de la voie navigable, notamment du secteur pour lequel la patente est demandée. Les conditions
 sont considérées comme remplies lorsque la personne a réussi l’examen
@@ -434,8 +445,8 @@ visite des bateaux du Rhin du 18 mai 19949.
 2.
 
 Le temps de navigation peut aussi être justifié par un certificat de conduite
-ou un certificat de capacité selon l’art. 3.05, ch. 3, dans la mesure où il a
-déjà été justifié pour l’obtention dudit certificat.
+ou un certificat de capacité selon l’art. 3.05, ch. 3, dans la mesure où il a déjà
+été justifié pour l’obtention dudit certificat.
 
 3.
 
@@ -451,7 +462,6 @@ RS 747.224.131
 7
 
 747.224.221
-
 5.
 
 Navigation sur le Rhin
@@ -471,14 +481,9 @@ La Direction de la navigation rhénane de Bâle institue une commission d’exam
 Celle-ci se compose d’un président appartenant à la Direction de la navigation rhénane de Bâle et d’au moins un examinateur titulaire de la patente du type demandé
 ou de la grande patente du Rhin supérieur.
 Art. 3.02
-
-10
-
-8
+1.
 
 Demande
-
-1.
 
 Le candidat à une patente du Rhin supérieur ou à une extension de la patente
 du Rhin supérieur doit adresser à la Direction de la navigation rhénane de
@@ -488,36 +493,53 @@ a. nom et prénom(s), date de naissance, lieu de naissance, adresse;
 b. type de la patente demandée;
 c. secteur du Rhin pour lequel la patente est demandée.
 
-2.
+2.10 La demande doit être accompagnée des pièces suivantes:
+a. une photographie d’identité récente;
+b. un certificat médical conforme à l’annexe B2 ne datant pas de plus de
+trois mois. S’il subsiste un doute sur l’aptitude physique et psychique,
+la Direction de la navigation rhénane de Bâle peut exiger la présentation de certificats additionnels de médecins spécialisés;
+c. si nécessaire, la justification du temps de navigation et des voyages
+accomplis;
+d. une copie de la carte d’identité ou du passeport;
+e. si nécessaire, une copie du certificat d’opérateur radio au sens de
+l’annexe 5 de l’Arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure.
+2bis.11 A la place du certificat médical visé à l’annexe B2, la preuve de l’aptitude
+physique et psychique peut être apportée par l’un des documents suivants,
+reconnus par la Direction de la navigation rhénane de Bâle:
 
-La demande doit être accompagnée:
-a. d’une photo d’identité récente;
-b. d’un certificat médical conforme à l’annexe B2 ne datant pas de plus de
-trois mois. La preuve de l’aptitude physique et psychique peut aussi
-être apportée par un certificat de capacité reconnu par la Commission
-Centrale pour la Navigation du Rhin pour lequel s’appliquent les exigences fixées à l’annexe B1 et B2 ainsi qu’à l’article 4.01 du règlement
-du 28 novembre 1996 relatif à la délivrance des patentes du Rhin10. S’il
-subsiste des doutes quant à l’aptitude physique et psychique du candidat, la Direction de la navigation rhénane de Bâle peut exiger la présentation de certificats additionnels de médecins spécialisés;
-c. si nécessaire, de la justification du temps de navigation et des voyages
-effectués;
-d. d’une copie de la carte d’identité ou du passeport du candidat.
+10
+11
 
+8
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 20 janv. 2004, en vigueur depuis le
+1er avril 2004 (RO 2004 1255).
+Introduit par le ch. I de l’O du DETEC du 20 janv. 2004, en vigueur depuis le
+1er avril 2004 (RO 2004 1255).
+
+Délivrance des patentes du Rhin supérieur
+
+a.
+
+b.
 3.
+
+747.224.221
+
+un certificat de capacité valable, pour lequel s’appliquent au minimum
+les mêmes exigences que celles fixées aux annexes B1 et B2 et à
+l’art. 4.01 du règlement du 28 novembre 1996 relatif à la délivrance des
+patentes du Rhin12, ou
+un certificat médical ne datant pas de plus de trois mois, établi conformément aux exigences minimales fixées aux annexes B1 et B2.
 
 L’exigence relative à l’aptitude visée aux art. 2.01, ch. 2, let. b, 2.02, ch. 2,
 let. b, ou 2.03, ch. 2, let. b, est considérée comme remplie lorsque le candidat présente à la Direction de la navigation rhénane de Bâle:
 a. un extrait, en bonne et due forme, de son casier judiciaire, ou
 b. un document équivalent.
-
-RS 747.224.121
-
-Délivrance des patentes du Rhin supérieur
-
-747.224.221
-
 Les personnes dont le domicile ne relève pas du champ d’application du présent règlement doivent présenter le document correspondant, établi en bonne
 et due forme en vertu du droit applicable à leur domicile. Ces documents ne
 doivent pas dater de plus de six mois.
+
 4.
 
 Si la grande ou la petite patente du Rhin supérieur doit être étendue à l’autre
@@ -529,15 +551,20 @@ n’est pas tenue d’exiger une nouvelle présentation du certificat visé au c
 let. b, ni du document visé au ch. 3 ci-dessus.
 
 Art. 3.03
+
+12
+13
+
+Admission
+
 1.
 
 Le candidat est autorisé à passer l’examen s’il remplit les exigences visées
-aux art. 2.01, 2.02 ou 2.03, à l’exception des ch. 2, let. c, ainsi que les conditions visées à l’art. 3.02. Si le certificat médical conclut à une aptitude
-restreinte, le candidat est néanmoins autorisé à passer l’examen. Dans ce cas,
-la Direction de la navigation rhénane de Bâle peut lier l’octroi de la patente
-à des conditions devant être mentionnées dans cette dernière. Si l’aptitude
-est attestée par la présentation d’un certificat valable selon le règlement du
-28 novembre 199611 relatif à la délivrance des patentes du Rhin et si ce certificat est assorti de conditions en raison d’une aptitude restreinte, la validité
+aux art. 2.01, 2.02 ou 2.03, à l’exception des ch. 2, let. c, ainsi que les conditions visées à l’art. 3.02. Si le certificat médical conclut à une aptitude restreinte, le candidat est néanmoins autorisé à passer l’examen. Dans ce cas, la
+Direction de la navigation rhénane de Bâle peut lier l’octroi de la patente à
+des conditions devant être mentionnées dans cette dernière. Si l’aptitude est
+attestée par la présentation d’un certificat valable selon le règlement du
+28 novembre 199613 relatif à la délivrance des patentes du Rhin et si ce certificat est assorti de conditions en raison d’une aptitude restreinte, la validité
 de la patente est limitée par lesdites conditions. Le refus de la demande doit
 être motivé.
 
@@ -548,11 +575,13 @@ qui ne remplit pas les exigences visées à l’art. 2.01, ch. 2, let. b, à l�
 ch. 2, let. b ou à l’art. 2.03, ch. 2, let. b, n’est pas autorisé à passer l’examen
 avant l’expiration d’un délai d’un mois au minimum (délai d’opposition).
 
+RS 747.224.121
+RS 747.224.121
+
+9
+
+747.224.221
 Art. 3.04
-
-11
-
-Admission
 
 Examen
 
@@ -560,9 +589,9 @@ Examen
 
 Le candidat doit prouver à la commission d’examen que, conformément au
 programme d’examen de l’annexe C, il:
-a. maîtrise suffisamment les prescriptions relatives à la conduite des bateaux, a acquis les connaissances nautiques et techniques nécessaires à
-la conduite sûre de ces derniers, dispose des capacités professionnelles
-requises et connaît les principes de base de la prévention des accidents;
+a. maîtrise suffisamment les prescriptions relatives à la conduite des
+bateaux, a acquis les connaissances nautiques et techniques nécessaires
+à la conduite sûre de ces derniers, dispose des capacités professionnelles requises et connaît les principes de base de la prévention des accidents;
 b. connaît suffisamment le secteur en question.
 
 2.
@@ -570,16 +599,9 @@ b. connaît suffisamment le secteur en question.
 Compte tenu des exigences relatives au temps de navigation visées à
 l’art. 2.01, ch. 1, et à l’art. 2.02, ch. 1, l’examen nécessaire pour l’obtention
 de la grande patente du Rhin supérieur ou de la petite patente du Rhin supérieur est théorique; l’examen nécessaire pour l’obtention de la patente de
+sport du Rhin supérieur ou de la patente de l’administration pour le Rhin
+supérieur est composé d’une partie théorique et d’une partie pratique.
 
-RS 747.224.121
-
-9
-
-747.224.221
-
-Navigation sur le Rhin
-
-sport du Rhin supérieur ou de la patente de l’administration pour le Rhin supérieur est composé d’une partie théorique et d’une partie pratique.
 3.
 
 Les raisons d’un échec éventuel sont communiquées au candidat. La commission d’examen peut lier la participation à une nouvelle session d’examen
@@ -587,12 +609,17 @@ Les raisons d’un échec éventuel sont communiquées au candidat. La commissio
 
 Art. 3.05
 
+10
+
+Navigation sur le Rhin
+
 Dispenses et extensions
 
 1.
 
 Le candidat qui a réussi l’examen final d’une formation professionnelle peut
-être dispensé de la partie de l’examen portant sur les connaissances et aptitudes qui ont fait l’objet d’un examen reconnu comme équivalent par la Direction de la navigation rhénane de Bâle.
+être dispensé de la partie de l’examen portant sur les connaissances et aptitudes qui ont fait l’objet d’un examen reconnu comme équivalent par la
+Direction de la navigation rhénane de Bâle.
 
 2.
 
@@ -604,14 +631,16 @@ portant sur les connaissances nautiques.
 Pour l’obtention d’une patente du Rhin supérieur, le titulaire d’un certificat
 de conduite valable délivré par un Etat riverain du Rhin ou la Belgique ou
 d’un autre certificat de capacité reconnu comme équivalent par la Direction
-de la navigation rhénane de Bâle doit remplir les conditions d’admission visées à l’art. 3.03. Lors de l’examen, il ne doit toutefois justifier que de la
+de la navigation rhénane de Bâle doit remplir les conditions d’admission
+visées à l’art. 3.03. Lors de l’examen, il ne doit toutefois justifier que de la
 connaissance des règlements et dispositions en vigueur sur le secteur du
 Rhin entre Bâle (pont «Mittlere Rheinbrücke», p.k. 166.64) et Rheinfelden
 (pont-route, p.k. 149.22).
 
 4.
 
-Sur demande, le titulaire d’une patente de l’administration pour le Rhin supérieur obtient sans examen une patente de sport du Rhin supérieur.
+Sur demande, le titulaire d’une patente de l’administration pour le Rhin
+supérieur obtient sans examen une patente de sport du Rhin supérieur.
 
 5.
 
@@ -620,18 +649,21 @@ patente du Rhin supérieur selon l’art. 1.04 ou l’extension de sa patente à
 autre secteur peut être dispensé de la partie de l’examen portant sur les connaissances et aptitudes qui ont déjà été testées avant l’octroi de la patente du
 Rhin supérieur.
 
+Délivrance des patentes du Rhin supérieur
+
 Art. 3.06
 1.
+
+747.224.221
 
 Délivrance et extension des patentes du Rhin supérieur
 
 Si le candidat a réussi l’examen, la Direction de la navigation rhénane de
-Bâle lui délivre la patente du Rhin supérieur correspondante, selon le modèle de l’annexe A. La mention suivante est portée sur la patente:
+Bâle lui délivre la patente du Rhin supérieur correspondante, selon le modèle
+de l’annexe A. La mention suivante est portée sur la patente:
 «Grande patente du Rhin supérieur», «Petite patente du Rhin supérieur»,
 «Patente de sport du Rhin supérieur» ou «Patente de l’administration pour le
 Rhin supérieur».
-
-10
 
 2.
 
@@ -640,15 +672,12 @@ art. 1.03, ch. 2, et 5.02, ch. 3, doivent être mentionnées sur la patente.
 
 3.
 
-En cas de détérioration ou de perte d’une patente du Rhin supérieur, la Direction de la navigation rhénane de Bâle établit, sur demande, un duplicata
+En cas de détérioration ou de perte d’une patente du Rhin supérieur, la
+Direction de la navigation rhénane de Bâle établit, sur demande, un duplicata
 désigné comme tel. Le titulaire doit faire une déclaration de perte à la Direction de la navigation rhénane de Bâle. Toute patente détériorée ou retrouvée
-
-Délivrance des patentes du Rhin supérieur
-
-747.224.221
-
 doit être remise à la Direction de la navigation rhénane de Bâle ou lui être
 présentée en vue de son annulation.
+
 Art. 3.07
 
 Frais
@@ -683,9 +712,15 @@ Cette autorité transmettra les documents à la Direction de la navigation rhén
 Indépendamment du ch. 1 ci-dessus, la Direction de la navigation rhénane de
 Bâle peut, lorsqu’elle a des doutes quant à l’aptitude physique et psychique
 du titulaire d’une patente du Rhin supérieur, exiger la présentation d’un certificat médical délivré conformément à l’annexe B2 et attestant l’aptitude
+
+11
+
+747.224.221
+
+Navigation sur le Rhin
+
 physique et psychique du titulaire. Le titulaire n’en supporte les frais que
 dans le cas où les doutes étaient justifiés.
-
 3.
 
 Si le certificat médical conclut à une aptitude restreinte, la Direction de la
@@ -693,27 +728,16 @@ navigation rhénane de Bâle peut assortir la patente de conditions qui doivent
 y être inscrites. L’art. 3.03, ch. 2, 4e phrase s’applique par analogie.
 
 Art. 4.02
-1.
-
-Suspension de la validité de la patente du Rhin supérieur
 
 La validité de la patente du Rhin supérieur est suspendue:
-a. sur décision de la Direction de la navigation rhénane de Bâle, qui fixe
-la durée de la suspension. L’autorité peut prendre une telle décision
-lorsque les conditions d’un retrait ne sont pas encore réunies mais
-qu’elle a des doutes quant à l’aptitude du titulaire de la patente. Si les
-doutes sont levés pendant la durée de la suspension, la décision doit
-être abrogée;
-11
-
-747.224.221
-
-b.
+a. sur décision de la Direction de la navigation rhénane de Bâle, qui fixe la
+durée de la suspension. L’autorité peut prendre une telle décision lorsque les conditions d’un retrait ne sont pas encore réunies mais qu’elle a
+des doutes quant à l’aptitude du titulaire de la patente. Si les doutes sont
+levés pendant la durée de la suspension, la décision doit être abrogée;
+b. d’office, même en l’absence d’une décision, jusqu’au renouvellement
+de la preuve de l’aptitude physique et psychique, si le titulaire ne fournit pas la preuve exigée dans les trois mois suivant les délais de renouvellement fixés à l’art. 4.01, ch. 1, phrase 1.
 
 2.
-
-d’office, même en l’absence d’une décision, jusqu’au renouvellement
-de la preuve de l’aptitude physique et psychique, si le titulaire ne fournit pas la preuve exigée dans les trois mois suivant les délais de renouvellement fixés à l’art. 4.01, ch. 1, phrase 1.
 
 Dans le cas visé au ch. 1, let. a ci-dessus, la patente du Rhin supérieur doit
 être remise à la Direction de la navigation rhénane de Bâle, afin qu’elle la
@@ -721,12 +745,19 @@ conserve en dépôt.
 
 Art. 4.03
 
+12
+
+Suspension de la validité de la patente du Rhin supérieur
+
+1.
+
 Retrait de la patente du Rhin supérieur
 
 1.
 
-Lorsqu’il est prouvé que le titulaire d’une patente du Rhin supérieur est inapte au sens de l’art. 2.01, 2.02 ou 2.03 à conduire un bateau, la Direction de
-la navigation rhénane de Bâle doit lui retirer sa patente.
+Lorsqu’il est prouvé que le titulaire d’une patente du Rhin supérieur est
+inapte au sens de l’art. 2.01, 2.02 ou 2.03 à conduire un bateau, la Direction
+de la navigation rhénane de Bâle doit lui retirer sa patente.
 
 2.
 
@@ -736,7 +767,8 @@ l’art. 3.06, ch. 2, la Direction de la navigation rhénane de Bâle peut lui r
 
 3.
 
-La patente du Rhin supérieur perd sa validité au moment du retrait. La patente invalidée doit être remise sans délai à la Direction de la navigation
+La patente du Rhin supérieur perd sa validité au moment du retrait. La
+patente invalidée doit être remise sans délai à la Direction de la navigation
 rhénane de Bâle ou être présentée à celle-ci pour annulation.
 
 4.
@@ -753,11 +785,11 @@ Une fois que le candidat a déposé sa demande en vue de l’obtention d’une
 nouvelle patente du Rhin supérieur, la Direction de la navigation rhénane de
 Bâle peut le dispenser de tout ou partie de l’examen.
 
+Délivrance des patentes du Rhin supérieur
+
 Art. 4.04
 
-12
-
-Navigation sur le Rhin
+747.224.221
 
 Confiscation de patentes du Rhin supérieur
 
@@ -775,13 +807,9 @@ confiscation.
 3.
 
 La Direction de la navigation rhénane de Bâle, après avoir été informée de la
-décision de confiscation, rend immédiatement sa décision relative à la suspension ou au retrait de la patente du Rhin supérieur. Si un tribunal est compétent, il rend sa décision conformément aux prescriptions nationales. En
-cas de décision visée à la phrase 1 ou 2, la décision de confiscation équivaut
-à une décision conformément à l’art. 4.02, ch. 1, let. a.
-
-747.224.221
-
-Délivrance des patentes du Rhin supérieur
+décision de confiscation, rend immédiatement sa décision relative à la suspension ou au retrait de la patente du Rhin supérieur. Si un tribunal est compétent, il rend sa décision conformément aux prescriptions nationales. En cas
+de décision visée à la phrase 1 ou 2, la décision de confiscation équivaut à
+une décision conformément à l’art. 4.02, ch. 1, let. a.
 
 4.
 
@@ -822,8 +850,13 @@ modèle de l’annexe A.
 Les dispositions des art. 4.02 et 4.03 sont applicables aux patentes du Rhin
 supérieur visées au ch. 1 ci-dessus.
 
+13
+
+747.224.221
 Art. 5.02
 1.
+
+Navigation sur le Rhin
 
 Correspondance des types de patentes
 
@@ -834,27 +867,27 @@ Les patentes de batelier pour le
 Rhin supérieur suivantes valables
 en vertu de l’art. 5.01, ch. 1,
 
+correspondent aux patentes du Rhin supérieur visées à
+l’art. 1.04, ch. 1, du présent règlement
+
 Patente de batelier pour le
+Æ
 Rhin supérieur
 Petite patente de batelier
+Æ
 pour le Rhin supérieur
-Patente de bâtiment de police
+Patente de bâtiment de police Æ
 pour le Rhin supérieur
 Patente de bâtiment des
+Æ
 douanes pour le Rhin supérieur
 Patente de bâtiment des
+Æ
 services d’incendie pour
-
-correspondent
-
-Å
-Å
-Å
-Å
-Å
-
-aux patentes du Rhin supérieur visées à
-l’art. 1.04, ch. 1, du présent règlement
+le Rhin supérieur
+Patente de sport pour
+Æ
+le Rhin supérieur
 
 Grande patente du Rhin supérieur
 Petite patente du Rhin supérieur
@@ -864,28 +897,8 @@ Patente de l’administration
 pour le Rhin supérieur
 Patente de l’administration
 pour le Rhin supérieur
-13
-
-747.224.221
-
-Navigation sur le Rhin
-
-Les patentes de batelier pour le
-Rhin supérieur suivantes valables
-en vertu de l’art. 5.01, ch. 1,
-
-correspondent
-
-le Rhin supérieur
-Patente de sport pour
-le Rhin supérieur
-
-Å
-
-aux patentes du Rhin supérieur visées à
-l’art. 1.04, ch. 1, du présent règlement
-
-Patente de sport du Rhin supérieur
+Patente de sport du Rhin
+supérieur
 
 2.
 
@@ -915,15 +928,13 @@ patente pour la conduite de bateaux dont le déplacement est inférieur à
 l’autorité compétente dans le secteur qui sera parcouru.
 Prise en compte des temps de navigation
 
-Les temps de navigation et les voyages effectués avant l’entrée en vigueur du présent
-règlement sont pris en compte conformément aux prescriptions antérieures.
+Les temps de navigation et les voyages effectués avant l’entrée en vigueur du présent règlement sont pris en compte conformément aux prescriptions antérieures.
 
 14
 
 Délivrance des patentes du Rhin supérieur
 
 747.224.221
-
 Annexe A
 (Modèle)
 
@@ -937,124 +948,123 @@ Modèle de la patente du Rhin supérieur
 
 Navigation sur le Rhin
 
-Annexe B1
+Annexe B114
 
 Exigences minimales d’aptitude pour les candidats à une patente
 du Rhin supérieur
 I. Vision
 1. Acuité visuelle diurne:
 
-Acuité du meilleur œil avec ou sans correction
+Acuité des deux yeux en même temps ou du
+meilleur œil, avec ou sans correction,
 supérieure ou égale à 0,8. La monophtalmie
 est admise.
 
-2. Acuité visuelle nocturne:
+2. Vision à l’aube et au crépuscule:
 
-Contraste 1:2, à vérifier en cas de doute
-uniquement.
+A vérifier en cas de doute uniquement.
+Mesotest sans éblouissement avec un champ
+périphérique de 0,032 cd/m2, résultat:
+contraste 1 : 2,7.
 
 3. Adaptation au noir:
 
-A vérifier en cas de doute uniquement. Le
-résultat ne doit pas diverger de plus d’une
+A vérifier en cas de doute uniquement.
+Le résultat ne doit pas diverger de plus d’une
 unité logarithmique de la courbe normale.
 
 4. Champ visuel:
 
-Des écarts dans le champ visuel de l’œil avec
-la meilleure acuité visuelle ne sont pas admis.
-En cas de doute, examen périmétrique.
+Des restrictions du champ visuel de l’œil présentant la meilleure acuité visuelle ne sont pas
+admises. En cas de doute, examen
+périmétrique.
 
 5. Sens chromatique:
 
 Le sens chromatique est considéré comme
-suffisant si le candidat satisfait au test
-Farnsworth Panel D15, au test d’Ishihara
-pour les tableaux 12 à 14 ou à un autre test
-reconnu comme équivalent. En cas de doute,
-vérification à l’anomaloscope, les résultats
-devant être équivalents à ceux des tests
-susmentionnés.
+suffisant si le candidat satisfait au test Farnworth Panel D15 ou à un test agréé pour le diagramme de chromaticité. En cas de doute,
+contrôle avec l’anomaloscope, le quotient à
+l’anomaloscope pour un trichromatisme
+normal devant être compris entre 0,7 et 1,4, ou
+contrôle avec un autre test équivalent agréé.
+Les tests agréés pour les diagrammes de
+chromaticité sont les suivants:
+a) Ishihara, diagrammes 12 à 14,
+b) Stilling/Velhagen,
+c) Boström,
+d) HRR (résultat au moins «léger»),
+e) TMC (résultat au moins «second degré»),
+f) Holmer Wright B (résultat avec 8 erreurs au
+maximum pour «small»).
 
 6. Motilité:
 
-Motilité des yeux, pas de doubles images.
+Pas de doubles images. En cas de monophtalmie: motilité normale de l’œil valide.
 
-Corrections:
-
-Les exigences relatives à l’acuité visuelle et au
-champ visuel doivent également être remplies
-en cas d’utilisation de moyens de correction
-(lentilles, lunettes).
-
-II. Ouïe
-L’ouïe est considérée comme suffisante si la parole chuchotée peut être comprise
-distinctement des deux côtés avec ou sans appareil auditif:
-–
-
-jusqu’à 25 ans accomplis, à une distance de 3 m,
-
-–
-
-au-delà de 25 ans accomplis, à une distance de 2 m.
-
-Si une surdité progressive est à craindre et, en cas de doute, il y a lieu d’effectuer un
-audiogramme tonal ou vocal. La valeur moyenne de la perte auditive de la meilleure
-oreille ne doit pas dépasser 40 dB sur les fréquences de 500, 1000 et 2000 Hz.
+14
 
 16
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 20 janv. 2004, en vigueur depuis le
+1er avril 2004 (RO 2004 1255).
 
 Délivrance des patentes du Rhin supérieur
 
 747.224.221
 
-III. Capacité de soulever seul une charge de 20 kg
-IV. Il ne faut pas qu’il y ait d’autres résultats d’examen médical qui s’opposent
-à l’aptitude.
-La présence des maladies ou des défaillances physiques suivantes peut donner lieu à
-des doutes quant à l’aptitude du candidat comme conducteur:
+II. Ouïe
+L’ouïe est considérée comme suffisante si la valeur moyenne de la perte auditive
+des deux oreilles ne dépasse pas 40 dB sur les fréquences de 500, 1000, 2000 et
+3000 Hz. Si la valeur de 40 dB est dépassée, l’ouïe est toutefois considérée comme
+suffisante lorsque la parole de conversation est comprise par chaque oreille à une
+distance de 2 m avec un appareil auditif.
+III. Il ne faut pas qu’il y ait d’autres résultats d’examen médical qui
+s’opposent à l’aptitude
+La présence des maladies ou des défaillances physiques suivantes peuvent donner
+lieu à des doutes quant à l’aptitude du candidat comme conducteur:
 1.
 
-des maladies accompagnées de troubles de la conscience ou de l’équilibre;
+maladies accompagnées de troubles de la conscience ou de l’équilibre;
 
 2.
 
-des maladies ou des atteintes du système nerveux central ou périphérique
-entraînant des troubles fonctionnels importants, notamment des maladies organiques du cerveau ou de la moelle épinière et leurs conséquences, des
-troubles fonctionnels consécutifs à des lésions cranio-cérébrales, des troubles vasculaires cérébraux;
+maladies ou atteintes du système nerveux central ou périphérique entraînant
+des troubles fonctionnels importants, notamment maladies du cerveau ou de
+la moelle épinière et leurs conséquences, troubles fonctionnels consécutifs à
+des lésions cranio-cérébrales, troubles vasculaires cérébraux;
 
 3.
 
-des maladies mentales;
+maladies mentales;
 
 4.
 
-le diabète sucré présentant de fortes variations non contrôlables du taux de
-glycémie;
+diabète sucré présentant de fortes variations non contrôlables du taux de glycémie;
 
 5.
 
-un dysfonctionnement important des glandes endocrines;
+dysfonctionnement important des glandes endocrines;
 
 6.
 
-de graves anomalies du système hématopoïétique;
+graves anomalies du système hématopoïétique;
 
 7.
 
-de l’asthme bronchique avec des crises;
+asthme bronchique avec des crises;
 
 8.
 
-des affections cardio-vasculaires entraînant une réduction significative de la
+affections cardio-vasculaires entraînant une réduction significative de la
 capacité fonctionnelle cardiaque;
 
 9.
 
-des maladies ou séquelles d’accident entraînant une diminution considérable
-de la mobilité, une perte ou une réduction de la force d’un membre nécessaire à l’exécution de la tâche;
+maladies ou séquelles d’accident entraînant une diminution considérable de
+la mobilité, une perte ou une réduction de la force d’un membre nécessaire à
+l’exécution de la tâche;
 
-10. l’éthylisme chronique et toute forme de toxicomanie ou de pharmacodépendance.
+10. éthylisme chronique et toute forme de toxicomanie ou de pharmaco dépendance.
 
 17
 
@@ -1062,27 +1072,19 @@ de la mobilité, une perte ou une réduction de la force d’un membre nécessai
 
 Navigation sur le Rhin
 
-Annexe B2
+Annexe B215
 (Modèle)
 Service médical du travail
 
-Certificat médical relatif à l’aptitude de conducteur
-en navigation rhénane
+Certificat médical relatif à l’aptitude physique et psychique
+de conducteur en navigation rhénane
 Cocher la mention qui convient ou remplir
 Nom, nom de jeune fille s’il y a lieu, prénoms
 Date et lieu de naissance
 I.
 
-Piéce d’identité
-
 Vision
 1. Vision diurne
-gauche
-
-droite
-
-gauche
-
 non corrigée
 
 II.
@@ -1091,98 +1093,103 @@ droite
 
 corrigée
 
-2. Vision nocturne1
-3. Adaptation au noir1
-4. Champ visuel sans écarts
-examen périmétrique1
-5. Sens chromatique suffisant
-examen à l’anomaloscope1
-6. Motilité constatée
+gauche
 
-Contraste 1:2
+droite
+
+2. Vision à l’aube et au crépusculea
+3. Adaptation au noira: suffisante
+4. Champ visuel sans restrictions
+examen périmétriquea
+5. Sens chromatique suffisant
+examen à l’anomaloscopea
+6. Problème de motilité minime
+
+oui
+oui
+oui
+
+non
+non
+non
+
+oui
+
+non
+
+oui
+
+non
 
 Résultat de l’examen
+
+suffisante après correction
+insuffisante
 
 suffisante
 
 Ouïe
 Appareil auditif
-Pertes auditives dépassent 40 dB sur
-les fréquences 500, 1000 et 2000 Hz
+Pertes auditives dépassant 40 dB sur les
+fréquences 500, 1000, 2000 et 3000 Hz
 Résultat de l’examen
-
-gauche
-droite
-suffisante
-
-oui
-oui
-oui
-
-non
-non
-non
-
-oui
-
-non
-
-oui
-
-non
-
-insuffisante
-
-non
-non
-non
-
-oui
-oui
-oui
-
-insuffisante
 
 III.
 
-Capacité de soulever une charge de 20 kg
+gauche
 
-oui
+Pièce d’identité
+
+suffisante
+
+gauche
+droite
 
 non
+non
+non
 
-IV.
+oui
+oui
+oui
+
+suffisante avec appareil auditif
+insuffisante
 
 Maladies ou défaillances physiques
 Signes d’autres maladies ou défaillances physiques de nature à exclure ou à limiter
 l’aptitude comme conducteur
 non existants
 existants
-Remarques (Indication de conditions, voir au verso)
+
 Appréciation globale
 En tant que conducteur
 
-apte
-
 Lieu, date
 
-1
+apte
+aptitude limitée (indication des conditions, voir au verso)
+aptitude limitée, avec appareil auditif
+aptitude limitée, avec correction de la vision
+inapte
+Signature/cachet
+
+a
+
+A vérifier uniquement en cas de doute. Exigences et méthodes de contrôle: voir annexe B1
+
+15
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 20 janv. 2004, en vigueur depuis le
+1er avril 2004 (RO 2004 1255).
 
 18
-
-A examiner seulement en cas de doute
-
-inapte
-Signature/Cachet
-
-aptitude restreinte
-(voir IV)
 
 Délivrance des patentes du Rhin supérieur
 
 747.224.221
 
-Observations relatives à la section IV – Maladies ou défaillances physiques
+Observations relatives à la partie III – Maladies ou défaillances physiques
 
 19
 
@@ -1229,22 +1236,7 @@ Chiffre
 
 Matières examinées
 
-1
-
-Connaissance des règlements et guides
-
-1.1
-
-Règlement de police pour la navigation du Rhin
-(y compris les prescriptions de caractère temporaire)
-Chapitre 1 à 7, 15
-Chapitre 8
-Chapitre 9, 10, 12, 14 (pour les secteurs demandés)
-Chapitre 11
-
-1.2
-
-20
+3
 
 4
 
@@ -1261,6 +1253,19 @@ B
 C
 
 D
+
+1
+
+Connaissance des règlements et guides
+
+1.1
+
+Règlement de police pour la navigation du Rhin
+(y compris les prescriptions de caractère temporaire)
+Chapitre 1 à 7, 15
+Chapitre 8
+Chapitre 9, 10, 12, 14 (pour les secteurs demandés)
+Chapitre 11
 
 1
 1
@@ -1350,11 +1355,13 @@ x
 
 x
 
+1.2
+
+20
+
 Ordonnance mettant en vigueur le règlement de
 police pour la navigation du Rhin entre Bâle et
 Rheinfelden
-
-3
 
 747.224.221
 
@@ -1417,6 +1424,14 @@ x
 
 x
 x
+
+Règlement pour le transport de matières
+dangereuses sur le Rhin (ADNR)
+Structure
+Documents/consignes
+Connaissance de la signalisation prescrite en matière
+de cônes bleus/feux bleus
+Recherche des prescriptions de service
 
 2
 2
@@ -1529,18 +1544,17 @@ x
 
 1.6
 
-Règlement pour le transport de matières dangereuses sur le Rhin (ADNR)
-Structure
-Documents/consignes
-Connaissance de la signalisation prescrite en matière
-de cônes bleus/feux bleus
-Recherche des prescriptions de service
+3
 
 3
 
 x
 x
 x
+
+Connaissances professionnelles
+(capacités nautiques, techniques de l’exploitation du
+bateau)
 
 21
 
@@ -1553,12 +1567,6 @@ x
 Chiffre
 
 Matières examinées
-
-3
-
-Connaissances professionnelles
-(capacités nautiques, techniques de l’exploitation du
-bateau)
 
 3.1
 
