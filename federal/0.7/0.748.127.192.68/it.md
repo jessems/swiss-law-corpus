@@ -4,14 +4,15 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (con allegato e atto finale)"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20020601-it-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20040601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Testo originale
 
 0.748.127.192.68
+
 Accordo
 tra la Confederazione Svizzera e la Comunità europea
 sul trasporto aereo
@@ -20,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 9 luglio 2002)
+(Stato 15 giugno 2004)
 
 La Confederazione Svizzera, in seguito denominata «Svizzera», e
 la Comunità europea, in seguito denominata «Comunità»,
@@ -46,7 +47,6 @@ civile. Tali norme lasciano impregiudicate le norme del trattato CE, e in partic
 poteri spettanti alla Comunità in virtù delle regole di concorrenza e dei regolamenti
 di applicazione di tali regole, nonché in forza di tutta la legislazione comunitaria
 pertinente indicata nell’allegato del presente Accordo.
-2. A tal fine, le norme stabilite dal presente Accordo, nonché i regolamenti e le direttive specificati nell’allegato si applicano alle seguenti condizioni. Nella misura in
 RU 2002 1705; FF 1999 5092
 1
 Art. 1 cpv. 1 lett. e del DF dell’8 ott. 1999 (RU 2002 1527).
@@ -57,7 +57,9 @@ Art. 1 cpv. 1 lett. e del DF dell’8 ott. 1999 (RU 2002 1527).
 
 Aviazione
 
-cui sono sostanzialmente identiche alle corrispondenti norme del trattato CE e agli
+2. A tal fine, le norme stabilite dal presente Accordo, nonché i regolamenti e le
+direttive specificati nell’allegato si applicano alle seguenti condizioni. Nella misura
+in cui sono sostanzialmente identiche alle corrispondenti norme del trattato CE e agli
 atti adottati in virtù del medesimo trattato, tali norme devono essere interpretate, ai
 fini della loro attuazione ed applicazione, in conformità delle pertinenti sentenze e
 decisioni della Corte di giustizia e della Commissione delle Comunità europee
@@ -67,7 +69,8 @@ comunicate alla Svizzera. Su richiesta di una delle parti contraenti, le consegu
 di queste ultime sentenze e decisioni saranno determinate dal Comitato misto al fine
 di assicurare la corretta attuazione del presente Accordo.
 Art. 2
-Le disposizioni del presente Accordo e del suo allegato si applicano solo nella misura in cui concernono il trasporto aereo o materie direttamente connesse al trasporto aereo secondo quanto disposto dall’allegato del presente Accordo.
+Le disposizioni del presente Accordo e del suo allegato si applicano solo nella
+misura in cui concernono il trasporto aereo o materie direttamente connesse al trasporto aereo secondo quanto disposto dall’allegato del presente Accordo.
 
 Capo 2
 Disposizioni generali
@@ -75,19 +78,20 @@ Art. 3
 Nel campo di applicazione del presente Accordo e fatte salve disposizioni speciali in
 esso contenute, è vietata ogni discriminazione in base alla nazionalità.
 Art. 4
-Nel campo di applicazione del presente Accordo, fatte salve le disposizioni del regolamento (CEE) del Consiglio n. 2407/92, così come richiamato dall’allegato del
+Nel campo di applicazione del presente Accordo, fatte salve le disposizioni del
+regolamento (CEE) del Consiglio n. 2407/92, così come richiamato dall’allegato del
 presente regolamento, è vietata qualsiasi restrizione alla libertà di stabilimento dei
 cittadini di uno Stato membro della CE o della Svizzera nel territorio di ciascuno di
 tali Stati. Tale principio si applica anche alla costituzione di agenzie, succursali e
 società controllate da parte di cittadini di uno Stato membro della CE o di cittadini
 svizzeri stabiliti nel territorio di uno di tali Stati. La libertà di stabilimento comporta
-l’accesso alle attività non salariate e al loro esercizio, nonché la costituzione e la gestione di imprese e in particolare società ai sensi dell’articolo 5, paragrafo 2 alle
+l’accesso alle attività non salariate e al loro esercizio, nonché la costituzione e la
+gestione di imprese e in particolare società ai sensi dell’articolo 5, paragrafo 2 alle
 condizioni definite dalla legislazione del paese di stabilimento nei confronti dei propri cittadini.
 Art. 5
 1. Nel campo di applicazione del presente Accordo, le società costituite conformemente alla legislazione di uno Stato membro della CE o alla legislazione svizzera, e
 aventi la sede sociale, l’amministrazione centrale o il centro d’attività principale
 nella Comunità o in Svizzera, sono equiparate alle persone fisiche aventi la cittadinanza svizzera o di uno Stato membro della CE.
-
 2
 
 Trasporto aereo - Acc. con la CE
@@ -108,7 +112,10 @@ pubblica o pubblica sicurezza.
 Art. 8
 1. Sono vietati in quanto incompatibili con il presente Accordo tutti gli accordi tra
 imprese, tutte le decisioni di associazioni di imprese e tutte le pratiche concordate
-che possano pregiudicare il commercio tra le parti contraenti e che abbiano per oggetto e per effetto di impedire, restringere o falsare il gioco della concorrenza all’interno del territorio a cui si applica il presente Accordo ed in particolare quelli consistenti nel:
+che possano pregiudicare il commercio tra le parti contraenti e che abbiano per
+oggetto e per effetto di impedire, restringere o falsare il gioco della concorrenza
+all’interno del territorio a cui si applica il presente Accordo ed in particolare quelli
+consistenti nel:
 a)
 
 fissare direttamente o indirettamente i prezzi di acquisto o di vendita, ovvero
@@ -116,7 +123,8 @@ altre condizioni di transazione;
 
 b)
 
-limitare o controllare la produzione, gli sbocchi, lo sviluppo tecnico o gli investimenti;
+limitare o controllare la produzione, gli sbocchi, lo sviluppo tecnico o gli
+investimenti;
 
 c)
 
@@ -189,8 +197,9 @@ svantaggio per la concorrenza;
 
 d)
 
-nel subordinare la conclusione di contratti all’accettazione da parte degli altri contraenti di prestazioni supplementari, che, per loro natura o secondo gli
-usi commerciali, non abbiano alcun nesso con l’oggetto dei contratti stessi.
+nel subordinare la conclusione di contratti all’accettazione da parte degli
+altri contraenti di prestazioni supplementari, che, per loro natura o secondo
+gli usi commerciali, non abbiano alcun nesso con l’oggetto dei contratti stessi.
 
 Art. 10
 Tutti gli accordi, le decisioni e le pratiche concordate, che abbiano lo scopo ovvero
@@ -202,8 +211,8 @@ Art. 11
 indicata nell’allegato del presente Accordo, tenendo conto dell’esigenza di una
 stretta cooperazione tra le istituzioni della Comunità e le autorità svizzere.
 2. Le autorità svizzere regolano, in conformità delle disposizioni degli articoli 8 e 9,
-l’ammissibilità di tutti gli accordi, le decisioni e le pratiche concordate, nonché i casi di sfruttamento abusivo di posizione dominante, che concernono le rotte tra la
-Svizzera e paesi terzi.
+l’ammissibilità di tutti gli accordi, le decisioni e le pratiche concordate, nonché i casi
+di sfruttamento abusivo di posizione dominante, che concernono le rotte tra la Svizzera e paesi terzi.
 
 4
 
@@ -212,14 +221,17 @@ Trasporto aereo - Acc. con la CE
 0.748.127.192.68
 
 Art. 12
-1. Gli Stati membri della CE e la Svizzera non emanano né mantengono, nei confronti delle imprese pubbliche e delle imprese a cui riconoscono diritti speciali o
+1. Gli Stati membri della CE e la Svizzera non emanano né mantengono, nei
+confronti delle imprese pubbliche e delle imprese a cui riconoscono diritti speciali o
 esclusivi, alcuna misura contraria alle norme del presente Accordo.
 2. Le imprese incaricate della gestione di servizi d’interesse economico generale o
 aventi carattere di monopolio fiscale sono sottoposte alle norme del presente Accordo, e in particolare alle regole di concorrenza, nei limiti in cui l’applicazione di
-tali norme non osti all’adempimento, in linea di diritto o di fatto, della specifica missione loro affidata. Lo sviluppo degli scambi non deve essere compromesso in misura contraria agli interessi delle parti contraenti.
+tali norme non osti all’adempimento, in linea di diritto o di fatto, della specifica missione loro affidata. Lo sviluppo degli scambi non deve essere compromesso in
+misura contraria agli interessi delle parti contraenti.
 Art. 13
 1. Salvo diversa disposizione del presente Accordo, sono incompatibili con il presente Accordo nella misura in cui incidano sugli scambi tra le parti contraenti, gli
-aiuti concessi dalla Svizzera o da uno Stato membro della CE, ovvero mediante risorse statali, sotto qualsiasi forma che, favorendo talune imprese o talune produzioni, falsino o minaccino di falsare la concorrenza.
+aiuti concessi dalla Svizzera o da uno Stato membro della CE, ovvero mediante
+risorse statali, sotto qualsiasi forma che, favorendo talune imprese o talune produzioni, falsino o minaccino di falsare la concorrenza.
 2. Sono compatibili con il mercato comune:
 a)
 
@@ -245,15 +257,17 @@ dell’economia di una parte contraente;
 
 c)
 
-gli aiuti destinati ad agevolare lo sviluppo di talune attività o di talune regioni economiche, sempreché non alterino le condizioni degli scambi in misura contraria al comune interesse.
+gli aiuti destinati ad agevolare lo sviluppo di talune attività o di talune
+regioni economiche, sempreché non alterino le condizioni degli scambi in
+misura contraria al comune interesse.
 
 Art. 14
 La Commissione e le autorità svizzere procedono all’esame permanente delle questioni menzionate all’articolo 12 e dei regimi di aiuti esistenti rispettivamente negli
 Stati membri della CE e in Svizzera. Ciascuna parte contraente provvede ad informare l’altra parte contraente di qualsiasi procedura avviata per garantire
 l’osservanza delle disposizioni degli articoli 12 e 13 e, se necessario, può presentare
 osservazioni prima che sia assunta una decisione definitiva. Su richiesta di una parte
-contraente, il Comitato misto esamina qualsiasi misura opportuna che si renda necessaria ai fini e per gli effetti del presente Accordo.
-
+contraente, il Comitato misto esamina qualsiasi misura opportuna che si renda
+necessaria ai fini e per gli effetti del presente Accordo.
 5
 
 0.748.127.192.68
@@ -289,19 +303,19 @@ una licenza di esercizio in conformità delle disposizioni del regolamento
 
 3. Le parti contraenti apriranno negoziati sulla possibilità di estendere la portata del
 presente articolo a diritti di traffico tra punti situati all’interno della Svizzera e tra
-punti situati all’interno degli Stati membri della CE cinque anni dopo l’entrata in vigore del presente Accordo.
+punti situati all’interno degli Stati membri della CE cinque anni dopo l’entrata in
+vigore del presente Accordo.
 Art. 16
 Le norme del presente capitolo prevalgono sulle norme disciplinanti la stessa materia contenute in accordi bilaterali vigenti tra la Svizzera e gli Stati membri della CE.
 Tuttavia, i diritti di traffico in vigore, che sono sorti da tali accordi bilaterali e che
 non rientrano nel disposto dell’articolo 15, possono continuare ad essere esercitati, a
-condizione che ciò non comporti discriminazioni in ragione della nazionalità né distorsioni della concorrenza.
+condizione che ciò non comporti discriminazioni in ragione della nazionalità né
+distorsioni della concorrenza.
 
 Capo 4
 Applicazione del presente Accordo
 Art. 17
-Le parti contraenti adottano tutte le misure, di carattere generale o particolare, idonee a garantire l’osservanza degli obblighi derivanti dal presente Accordo e si asten-
-
-6
+Le parti contraenti adottano tutte le misure, di carattere generale o particolare, idonee a garantire l’osservanza degli obblighi derivanti dal presente Accordo e si asten6
 
 Trasporto aereo - Acc. con la CE
 
@@ -309,13 +323,13 @@ Trasporto aereo - Acc. con la CE
 
 gono da qualsiasi misura che possa recare pregiudizio alla realizzazione degli obiettivi del presente Accordo.
 Art. 18
-1. Fatto salvo il paragrafo 2 e le norme del capitolo 2, ciascuna parte contraente è responsabile nel proprio territorio dell’osservanza del presente Accordo, e in particolare dei regolamenti e delle direttive elencati nell’allegato.
-2. Quando possono essere pregiudicati i servizi aerei che devono essere autorizzati
-ai sensi del capitolo 3, le istituzioni comunitarie esercitano i poteri loro conferiti
-dalle norme dei regolamenti e delle direttive la cui applicazione è espressamente
-confermata dall’allegato. Tuttavia, se la Svizzera ha adottato o intende adottare misure di tutela dell’ambiente ai sensi dell’articolo 8, paragrafo 2 o dell’articolo 9 del
-regolamento (CEE) n. 2408/92 del Consiglio, il Comitato misto, su richiesta di una
-delle parti contraenti, stabilisce se tali misure siano o meno conformi al presente Accordo.
+1. Fatto salvo il paragrafo 2 e le norme del capitolo 2, ciascuna parte contraente è
+responsabile nel proprio territorio dell’osservanza del presente Accordo, e in particolare dei regolamenti e delle direttive elencati nell’allegato.
+2. Quando possono essere pregiudicati i servizi aerei che devono essere autorizzati ai
+sensi del capitolo 3, le istituzioni comunitarie esercitano i poteri loro conferiti dalle
+norme dei regolamenti e delle direttive la cui applicazione è espressamente confermata dall’allegato. Tuttavia, se la Svizzera ha adottato o intende adottare misure di
+tutela dell’ambiente ai sensi dell’articolo 8, paragrafo 2 o dell’articolo 9 del regolamento (CEE) n. 2408/92 del Consiglio, il Comitato misto, su richiesta di una delle
+parti contraenti, stabilisce se tali misure siano o meno conformi al presente Accordo.
 3. Qualsiasi intervento volto a garantire l’osservanza del presente Accordo, ai sensi
 dei paragrafi 1 e 2, deve essere attuato secondo le disposizioni dell’articolo 19.
 Art. 19
@@ -323,11 +337,13 @@ Art. 19
 presta tutta l’assistenza necessaria in caso di indagini su eventuali infrazioni, condotte dall’altra parte contraente nell’ambito delle proprie competenze, secondo
 quanto previsto dal presente Accordo.
 2. Quando le istituzioni comunitarie intervengono in virtù dei poteri loro conferiti
-dal presente Accordo in questioni in cui la Svizzera abbia interesse e che concernono le autorità svizzere o imprese svizzere, le autorità svizzere devono essere pienamente informate e poste in condizioni di esprimere i loro commenti prima che sia
+dal presente Accordo in questioni in cui la Svizzera abbia interesse e che concernono
+le autorità svizzere o imprese svizzere, le autorità svizzere devono essere pienamente informate e poste in condizioni di esprimere i loro commenti prima che sia
 assunta una decisione definitiva.
 Art. 20
-Tutte le questioni concernenti la validità delle decisioni assunte dalle istituzioni
-della Comunità in base ai poteri loro conferiti dal presente Accordo, sono di competenza esclusiva della Corte di giustizia delle Comunità europee.
+Tutte le questioni concernenti la validità delle decisioni assunte dalle istituzioni della
+Comunità in base ai poteri loro conferiti dal presente Accordo, sono di competenza
+esclusiva della Corte di giustizia delle Comunità europee.
 
 Capo 5
 Comitato misto
@@ -335,13 +351,15 @@ Art. 21
 1. È istituito un comitato composto da rappresentanti delle parti contraenti, denominato «Comitato per il trasporto aereo Comunità/Svizzera» (in seguito denominato
 Comitato misto), demandato a gestire il presente Accordo e ad assicurare che esso
 sia correttamente attuato. A tal fine, il Comitato emana raccomandazioni ed adotta
+decisioni nei casi previsti dal presente Accordo. Le decisioni del Comitato misto
 7
 
 0.748.127.192.68
 
 Aviazione
 
-decisioni nei casi previsti dal presente Accordo. Le decisioni del Comitato misto sono eseguite dalle parti contraenti in conformità alle rispettive legislazioni. Il Comitato misto opera in base al mutuo consenso.
+sono eseguite dalle parti contraenti in conformità alle rispettive legislazioni. Il
+Comitato misto opera in base al mutuo consenso.
 2. Ai fini di una corretta attuazione del presente Accordo, le parti contraenti si
 scambiano informazioni e, a richiesta, si consultano nell’ambito del Comitato misto.
 3. Il Comitato misto adotta con decisione il proprio regolamento interno che stabilisce, tra l’altro, le modalità per la convocazione delle riunioni, la designazione del
@@ -386,15 +404,19 @@ Art. 23
 fermo restando l’obbligo di osservare il divieto di discriminazione e le norme del
 presente Accordo, di modificare unilateralmente la propria legislazione su una materia regolata dal presente Accordo.
 2. Non appena avviata l’elaborazione di un nuovo testo legislativo, ciascuna parte
-contraente deve consultare informalmente gli esperti dell’altra parte contraente. Prima dell’adozione formale di un nuovo testo legislativo, le parti contraenti si informano e si consultano reciprocamente nel modo più esauriente possibile. A richiesta di una parte contraente, può aver luogo uno scambio di opinioni preliminare in
+contraente deve consultare informalmente gli esperti dell’altra parte contraente.
+Prima dell’adozione formale di un nuovo testo legislativo, le parti contraenti si informano e si consultano reciprocamente nel modo più esauriente possibile. A richiesta di una parte contraente, può aver luogo uno scambio di opinioni preliminare in
 seno al Comitato misto.
 3. Non appena adottata una modifica della propria legislazione, ciascuna parte contraente ne informa l’altra parte contraente al più tardi entro otto giorni dalla pubblicazione sulla Gazzetta ufficiale delle Comunità europee o sulla Raccolta ufficiale
-delle leggi federali. A richiesta di una parte contraente, il Comitato misto, al più tardi entro sei settimane dalla data della richiesta, tiene uno scambio di opinioni sulle
-conseguenze di tale modifica per l’attuazione del presente Accordo.
+delle leggi federali. A richiesta di una parte contraente, il Comitato misto, al più
+tardi entro sei settimane dalla data della richiesta, tiene uno scambio di opinioni
+sulle conseguenze di tale modifica per l’attuazione del presente Accordo.
 4. Il Comitato misto può alternativamente:
 –
 
-proporre una revisione delle norme del presente Accordo o adottare una decisione che modifichi l’allegato per recepire, eventualmente in base alla reciprocità, le modifiche apportate alla legislazione considerata;
+proporre una revisione delle norme del presente Accordo o adottare una
+decisione che modifichi l’allegato per recepire, eventualmente in base alla
+reciprocità, le modifiche apportate alla legislazione considerata;
 
 –
 
@@ -408,7 +430,8 @@ del presente Accordo.
 Capo 7
 Paesi terzi ed organizzazioni internazionali
 Art. 24
-Le parti contraenti sono tenute a consultarsi reciprocamente, in tempo utile ed a richiesta, in conformità delle procedure previste dagli articoli, 25, 26 e 27:
+Le parti contraenti sono tenute a consultarsi reciprocamente, in tempo utile ed a
+richiesta, in conformità delle procedure previste dagli articoli, 25, 26 e 27:
 a)
 
 sulle questioni di trasporto aereo trattate nell’ambito di organizzazioni internazionali, e
@@ -416,14 +439,15 @@ sulle questioni di trasporto aereo trattate nell’ambito di organizzazioni inte
 b)
 
 sui vari aspetti dei possibili sviluppi delle relazioni tra le parti contraenti e i
-paesi terzi nel settore del trasporto aereo, nonché sull’applicazione di elementi significativi di accordi bilaterali o multilaterali conclusi in questo
-settore.
+paesi terzi nel settore del trasporto aereo, nonché sull’applicazione di ele-
+
 9
 
 0.748.127.192.68
 
 Aviazione
 
+menti significativi di accordi bilaterali o multilaterali conclusi in questo settore.
 Le consultazioni devono tenersi entro un mese dalla data della richiesta o non appena possibile nei casi urgenti.
 Art. 25
 1. I principali obiettivi delle consultazioni previste dall’articolo 24, lettera a) sono i
@@ -450,10 +474,12 @@ e dell’operatività di accordi bilaterali o multilaterali conclusi in questo s
 Art. 27
 1. Le consultazioni di cui agli articoli 24, 25 e 26 hanno luogo in seno al Comitato
 misto.
-2. Se un Accordo tra una delle parti contraenti ed un paese terzo o un’organizzazione internazionale reca pregiudizio agli interessi dell’altra parte contraente,
-quest’ultima, in deroga alle disposizioni del regolamento (CEE) n. 2408/92 del Consiglio, così come richiamato dall’allegato, può adottare le opportune misure temporanee di salvaguardia in materia di accesso al mercato allo scopo di preservare
-l’equilibrio del presente Accordo. Tuttavia tali misure possono essere adottate solo
-previe consultazioni sul punto in seno al Comitato misto.
+2. Se un Accordo tra una delle parti contraenti ed un paese terzo o un’organizzazione
+internazionale reca pregiudizio agli interessi dell’altra parte contraente, quest’ultima,
+in deroga alle disposizioni del regolamento (CEE) n. 2408/92 del Consiglio, così
+come richiamato dall’allegato, può adottare le opportune misure temporanee di
+salvaguardia in materia di accesso al mercato allo scopo di preservare l’equilibrio
+del presente Accordo. Tuttavia tali misure possono essere adottate solo previe consultazioni sul punto in seno al Comitato misto.
 
 10
 
@@ -474,14 +500,17 @@ tutte le informazioni utili per consentire un esame approfondito della situazion
 fine di trovare una soluzione accettabile. In tale ottica, il Comitato misto esamina
 tutte le possibilità che consentano di mantenere la corretta applicazione del presente
 Accordo. Le disposizioni del presente articolo non si applicano alle questioni che
-sono di competenza esclusiva della Corte di giustizia delle Comunità europee ai sensi dell’articolo 20.
+sono di competenza esclusiva della Corte di giustizia delle Comunità europee ai
+sensi dell’articolo 20.
 Art. 30
 1. Se una parte contraente intende procedere a una revisione del presente Accordo,
-ne informa il Comitato misto. La modifica del presente Accordo entra in vigore dopo l’espletamento delle rispettive procedure interne delle parti contraenti.
+ne informa il Comitato misto. La modifica del presente Accordo entra in vigore
+dopo l’espletamento delle rispettive procedure interne delle parti contraenti.
 2. Il Comitato misto può, su proposta di una parte contraente e mediante decisione
 assunta in conformità dell’articolo 23, decidere di modificare l’allegato.
 Art. 31
-Se una parte contraente rifiuta di adempiere un obbligo derivante dal presente Accordo, l’altra parte contraente può, fatto salvo l’articolo 22 e dopo aver espletato
+Se una parte contraente rifiuta di adempiere un obbligo derivante dal presente
+Accordo, l’altra parte contraente può, fatto salvo l’articolo 22 e dopo aver espletato
 ogni altra procedura applicabile prevista dal presente Accordo, adottare le opportune
 misure temporanee di salvaguardia al fine di preservare l’equilibrio del presente Accordo.
 Art. 32
@@ -505,12 +534,13 @@ Art. 35
 1. In caso di denuncia del presente Accordo ai sensi dell’articolo 36, paragrafo 4, i
 servizi aerei operati in virtù delle disposizioni dell’articolo 15 alla data di cessazione
 dell’Accordo possono continuare ad essere operati fino alla fine della stagione aeronautica in corso alla data di cessazione.
-2. La denuncia del presente Accordo ai sensi dell’articolo 36, paragrafo 4, lascia impregiudicati i diritti e gli obblighi acquisiti dalle imprese in virtù degli articoli 4 e 5
-del presente Accordo e delle norme del regolamento (CEE) n. 2407/92 del Consiglio, così come richiamato dall’allegato del presente Accordo.
+2. La denuncia del presente Accordo ai sensi dell’articolo 36, paragrafo 4, lascia
+impregiudicati i diritti e gli obblighi acquisiti dalle imprese in virtù degli articoli 4 e
+5 del presente Accordo e delle norme del regolamento (CEE) n. 2407/92 del Consiglio, così come richiamato dall’allegato del presente Accordo.
 Art. 36
 1. Il presente Accordo sarà ratificato o approvato dalle parti contraenti secondo le
-procedure previste dai rispettivi ordinamenti. Esso entra in vigore il primo giorno
-del secondo mese successivo all’ultima notificazione del deposito degli strumenti di
+procedure previste dai rispettivi ordinamenti. Esso entra in vigore il primo giorno del
+secondo mese successivo all’ultima notificazione del deposito degli strumenti di
 ratifica o di approvazione dei sette accordi seguenti:
 –
 
@@ -530,7 +560,8 @@ Accordo sul commercio di prodotti agricoli4;
 
 –
 
-Accordo sul reciproco riconoscimento in materia di valutazione della conformità5;
+Accordo sul reciproco riconoscimento in materia di valutazione della
+conformità5;
 
 –
 
@@ -546,7 +577,6 @@ o la Svizzera non notifichi la propria intenzione contraria all’altra parte co
 prima della scadenza del periodo iniziale. In caso di notifica, si applicano le disposizioni del paragrafo 4.
 3. La Comunità europea o la Svizzera possono denunciare il presente Accordo notificando tale decisione all’altra parte contraente. In caso di notifica, si applicano le
 disposizioni del paragrafo 4.
-
 2
 3
 4
@@ -589,7 +619,7 @@ Hans van den Broek
 
 Aviazione
 
-Allegato
+Allegato8
 Ai fini del presente Accordo:
 –
 
@@ -601,7 +631,9 @@ collegamento identico con tale paese;
 
 –
 
-fatto salvo l’articolo 15 del presente Accordo, il termine «vettore aereo comunitario», menzionato nelle direttive e nei regolamenti comunitari seguenti, comprende i vettori aerei che hanno ottenuto licenza di esercizio ed
+fatto salvo l’articolo 15 del presente Accordo, il termine «vettore aereo
+comunitario», menzionato nelle direttive e nei regolamenti comunitari
+seguenti, comprende i vettori aerei che hanno ottenuto licenza di esercizio ed
 hanno il centro d’attività principale ed, eventualmente, la sede legale in
 Svizzera, in conformità delle disposizioni del regolamento (CEE) n. 2407/92
 del Consiglio.
@@ -612,7 +644,8 @@ n. 2407/92
 Regolamento del Consiglio, del 23 luglio 1992, sul rilascio delle licenze ai vettori
 aerei.
 (Art. 1-18)
-(Per quanto riguarda l’applicazione dell’articolo 13, paragrafo 3, il rinvio all’articolo 169 del trattato CE va inteso come rinvio alle procedure applicabili del presente
+(Per quanto riguarda l’applicazione dell’articolo 13, paragrafo 3, il rinvio all’articolo
+169 del trattato CE va inteso come rinvio alle procedure applicabili del presente
 Accordo.)
 n. 2408/92
 Regolamento del Consiglio, del 23 luglio 1992, sull’accesso dei vettori aerei della
@@ -623,28 +656,61 @@ n. 2409/92
 Regolamento del Consiglio, del 23 luglio 1992, sulle tariffe aeree per il trasporto di
 passeggeri e di merci.
 (Art. 1-11)
-n. 295/91
-Regolamento del Consiglio, del 4 febbraio 1991, che stabilisce norme comuni relative ad un sistema di compensazione per negato imbarco nei trasporti aerei di linea.
-(Art. 1-9)
+
+8
 
 14
+
+Aggiornato dagli art. 1a 3 della Dec. n° 1/2004 del Comitato per il trasporto aereo Comunità/Svizzera del 6 apr. 2004 (RU 2004 2895) e dagli art. 1e 2 della Dec. n° 3/2004 del Comitato
+per il trasporto aereo Comunità/Svizzera del 22 apr. 2004, in vigore dal 1° giu. 2004 (RU
+2004 2988).
 
 Trasporto aereo - Acc. con la CE
 
 0.748.127.192.68
 
+n. 295/91
+Regolamento del Consiglio, del 4 febbraio 1991, che stabilisce norme comuni relative ad un sistema di compensazione per negato imbarco nei trasporti aerei di linea.
+(Art. 1-9)
 n. 2299/89
-Regolamento del Consiglio, del 24 luglio 1989, relativo ad un codice di comportamento in materia di sistemi telematici di prenotazione, così come modificato dal regolamento del Consiglio n. 3089/93.
-(Art. 1-22)
-n. 3089/93
-Regolamento del Consiglio, del 29 ottobre 1993, che modifica il regolamento (CEE)
-n. 2299/89 relativo ad un codice di comportamento in materia di sistemi telematici
-di prenotazione.
-(Art. 1)
+Regolamento del Consiglio, del 24 luglio 1989, relativo ad un codice di comportamento in materia di sistemi telematici di prenotazione, così come modificato dal
+regolamento del Consiglio n. 3089/93 e dal regolamento n. 323/1999 del Consiglio,
+dell’8 febbraio 1999.
+(Art. 1 - 22)
+2002/30/CE
+Direttiva del Parlamento europeo e del Consiglio, del 26 marzo 2002, che istituisce
+norme e procedure per l’introduzione di restrizioni operative ai fini del contenimento
+del rumore negli aeroporti della Comunità. (Art. 1–12, 14–18)
+Ai fini dell’accordo le disposizioni della direttiva si intendono adattate come in
+appresso:
+La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
+periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità.
+2000/79/CE
+Direttiva del Consiglio, del 27 novembre 2000, relativa all’attuazione dell’accordo
+europeo sull’organizzazione dell’orario di lavoro del personale di volo nell’ aviazione civile concluso da Association of European Airlines (AEA), European Transport Workers’ Federation (ETF), European Cockpit Association (ECA), European
+Regions Airline Association (ERA) e International Air Carrier Association (IACA).
+Ai fini dell’accordo le disposizioni della direttiva si intendono adattate come in
+appresso:
+La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
+periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità.
+93/104/CE
+Direttiva del Consiglio, del 23 novembre 1993, concernente taluni aspetti
+dell’organizzazione dell’orario di lavoro, modificata dalla direttiva 2000/34/CE del
+22 giugno 2000.
+Ai fini dell’accordo le disposizioni della direttiva si intendono adattate come in
+appresso:
+La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
+periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità.
 n. 80/51
 Direttiva del Consiglio, del 20 dicembre 1979, per la limitazione delle emissioni sonore
 degli aeromobili subsonici, così come modificata dalla direttiva 83/206/CEE.
 (Art. 1-9)
+15
+
+0.748.127.192.68
+
+Aviazione
+
 n. 89/629
 Direttiva del Consiglio, del 4 dicembre 1989, sulla limitazione delle emissioni sonore degli aerei subsonici civili a reazione.
 (Art. 1-8)
@@ -661,34 +727,29 @@ Regolamento del Consiglio, del 18 gennaio 1993, relativo a norme comuni per
 l’assegnazione di bande orarie negli aeroporti della Comunità.
 (Art. 1-12)
 n. 96/67
-Direttiva del Consiglio, del 15 ottobre 1996, relativa all’accesso al mercato dei servizi
-di assistenza a terra negli aeroporti della Comunità.
+Direttiva del Consiglio, del 15 ottobre 1996, relativa all’accesso al mercato dei servizi di
+assistenza a terra negli aeroporti della Comunità.
 (Art. 1-9, 11-23, 25)
-
-15
-
-0.748.127.192.68
-
-Aviazione
-
 n. 2027/97
 Regolamento del Consiglio, del 9 ottobre 1997, sulla responsabilità del vettore aereo in
 caso di incidenti.
 (Art. 1-8)
-n. 323/99
-Regolamento del Consiglio, dell’8 febbraio 1999, che modifica il regolamento (CEE)
-n. 2299/89 relativo ad un codice di comportamento in materia di sistemi telematici
-di prenotazione.
-(Art. 1, 2)
 
 2. Regole di concorrenza
 Ogni rinvio contenuto negli atti seguenti agli articoli 81 e 82 del trattato va inteso come
 rinvio agli articoli 8 e 9 del presente Accordo.
 n. 17/62
-Regolamento del Consiglio del 6 febbraio 1962 di applicazione degli articoli 81 e 82
-del trattato, così come modificato dal regolamento n. 59, dal regolamento (CEE)
-n. 118/63 e dal regolamento (CEE) n. 2822/71.
+Regolamento del Consiglio del 6 febbraio 1962 di applicazione degli articoli 81 e 82 del
+trattato, così come modificato dal regolamento n. 59, dal regolamento (CEE) n. 118/63,
+dal regolamento (CEE) n. 2822/71 e dal regolamento (CE) n. 1216/1999 del Consiglio, del 10 giugno 1999.
 (Art. 1-9, 10, par. 1- 2, 11-14, 15 par. 1-2, par. 4-6, 16, par. 1-2, 17-24)
+
+16
+
+Trasporto aereo - Acc. con la CE
+
+0.748.127.192.68
+
 n. 141/62
 Regolamento del Consiglio, del 26 novembre 1962, relativo alla non applicazione
 del regolamento n. 17 del Consiglio al settore dei trasporti, come modificato dai regolamenti nn. 165/65/CEE e 1002/67/CEE.
@@ -701,46 +762,28 @@ n. 99/63
 Regolamento della Commissione del 25 luglio 1963 relativo alle audizioni previste
 all’articolo 19, paragrafi 1 e 2, del regolamento n. 17 del Consiglio.
 (Art. 1-11)
-
-16
-
-Trasporto aereo - Acc. con la CE
-
-0.748.127.192.68
-
 n. 2988/74
 Regolamento del Consiglio, del 26 novembre 1974, relativo alla prescrizione in
 materia di azioni e di esecuzione nel settore del diritto dei trasporti e della concorrenza della Comunità economica europea.
 (Art. 1-7)
 n. 3975/87
-Regolamento del Consiglio del 14 dicembre 1987 relativo alle modalità di applicazione delle regole di concorrenza alle imprese di trasporti aerei, così come modificato
-dai regolamenti (CEE) n. 1284/91 e (CEE) n. 2410/92 (cfr. infra).
+Regolamento del Consiglio del 14 dicembre 1987 relativo alle modalità di applicazione delle regole di concorrenza alle imprese di trasporti aerei, così come modificato dal regolamento n. 1284/91 del Consiglio, del 14 maggio 1991, (art. 1) e dal
+regolamento n. 2410/92 del Consiglio, del 23 luglio 1992 (art. 1).
 (Art. 1-7, 8, par. 1-2, 9-11, 12 par.1-2, par. 4-5, 13 par. 1-2, 14-19)
-n. 1284/91
-Regolamento del Consiglio, del 14 maggio 1991, che modifica il regolamento (CEE)
-n. 3975/87 relativo alle modalità di applicazione delle regole di concorrenza alle
-imprese di trasporti aerei.
-(Art. 1)
-n. 2410/92
-Regolamento del Consiglio, del 23 luglio 1992, che modifica il regolamento (CEE)
-n. 3975/87 relativo alle modalità di applicazione delle regole di concorrenza alle
-imprese di trasporti aerei.
-(Art. 1)
 n. 3976/87
 Regolamento del Consiglio, del 14 dicembre 1987, relativo all’applicazione dell’articolo 81, paragrafo 3 del trattato a talune categorie di accordi e pratiche concordate
-nel settore dei trasporti aerei, così come modificato dai regolamenti (CEE) n. 2344/90
-e (CEE) n. 2411/92 (cfr. infra).
+nel settore dei trasporti aerei, così come modificato dal regolamento n. 2344/90 del
+Consiglio, del 24 luglio 1990, (art. 1) e dal regolamento n. 2411/92 del Consiglio,
+del 23 luglio 1992 (art. 1).
 (Art. 1-5, 7)
-n. 2344/90
-Regolamento del Consiglio, del 24 luglio 1990, che modifica il regolamento (CEE)
-n. 3976/87 relativo all’applicazione dell’articolo 81, paragrafo 3 del trattato a talune
-categorie di accordi e pratiche concordate nel settore dei trasporti aerei.
-(Art. 1)
-n. 2411/92
-Regolamento del Consiglio, del 23 luglio 1992, che modifica il regolamento (CEE)
-n. 3976/87 relativo all’applicazione dell’articolo 81, paragrafo 3 del trattato a talune
-categorie di accordi e pratiche concordate nel settore dei trasporti aerei.
-(Art. 1)
+n. 3652/93*
+Regolamento della Commissione, del 22 dicembre 1993, relativo all’applicazione
+dell’articolo 81, paragrafo 3 del trattato CE ad alcune categorie di accordi fra imprese sui sistemi telematici di prenotazione per i servizi di trasporto aereo.
+(Art. 1-15)
+*
+
+Scaduto, ma da utilizzare a fini di orientamento politico sino all’adozione del regolamento
+che lo sostituirà.
 
 17
 
@@ -748,29 +791,21 @@ categorie di accordi e pratiche concordate nel settore dei trasporti aerei.
 
 Aviazione
 
-n. 3652/93*
-Regolamento della Commissione, del 22 dicembre 1993, relativo all’applicazione
-dell’articolo 81, paragrafo 3 del trattato CE ad alcune categorie di accordi fra imprese sui sistemi telematici di prenotazione per i servizi di trasporto aereo.
-(Art. 1-15)
-*
-
-Scaduto, ma da utilizzare a fini di orientamento politico sino all’adozione del regolamento che lo sostituirà.
-
-n. 1617/93*
-Regolamento della Commissione, del 25 giugno 1993, relativo all’applicazione dell’articolo 81, paragrafo 3 del Trattato CEE ad alcune categorie di accordi, decisioni
-e pratiche concordate aventi per oggetto, sui servizi aerei di linea, la programmazione congiunta e il coordinamento degli orari, gli esercizi congiunti, le consultazioni sulle tariffe per i passeggeri e le merci e l’assegnazione di bande orarie negli
-aeroporti.
+n. 1617/93
+Regolamento della Commissione, del 25 giugno 1993, relativo all’applicazione dell’articolo 81, paragrafo 3 del Trattato CEE ad alcune categorie di accordi, decisioni e
+pratiche concordate aventi per oggetto, sui servizi aerei di linea, la programmazione
+congiunta e il coordinamento degli orari, gli esercizi congiunti, le consultazioni sulle
+tariffe per i passeggeri e le merci e l’assegnazione di bande orarie negli aeroporti,
+così come modificato dal regolamento (CE) n. 1523/96 della Commissione, del 24
+luglio 1996, (art. 1 e 2), dal regolamento (CE) n. 1083/99 della Commissione, del
+26 maggio 1999, dal regolamento (CE) n. 1324/2001 della Commissione, del
+29 giugno 2001 e dal regolamento (CE) n. 1105/2002 della Commissione, del 25
+giugno 2002.
 (Art. 1-7)
-*
-
-Scaduto, ma da utilizzare a fini di orientamento politico sino all’adozione del regolamento che lo sostituirà.
-
-n. 1523/96
-Regolamento della Commissione, del 24 luglio 1996, che modifica il regolamento
-(CEE) n. 1617/93 della Commissione, relativo all’applicazione dell’articolo 81, paragrafo 3 del Trattato CEE ad alcune categorie di accordi, decisioni e pratiche concordate aventi per oggetto, sui servizi aerei di linea, la programmazione congiunta e
-il coordinamento degli orari, gli esercizi congiunti, le consultazioni sulle tariffe per i
-passeggeri e le merci e l’assegnazione di bande orarie negli aeroporti.
-(Art. 1, 2)
+Ai fini dell’accordo le disposizioni del regolamento si intendono adattate come in
+appresso.
+La Svizzera applica il regolamento dopo un periodo di transizione di durata pari
+al periodo di attuazione previsto dal regolamento per gli Stati membri della Comunità.
 n. 4261/88
 Regolamento della Commissione del 16 dicembre 1988 relativo alle denunce, domande e audizioni previste dal regolamento (CEE) n. 3975/87.
 (Art. 1-14)
@@ -781,6 +816,14 @@ n. 1310/97
 Regolamento del Consiglio, del 30 giugno 1997, che modifica il regolamento (CEE)
 n. 4064/89 relativo al controllo delle operazioni di concentrazione tra imprese.
 (Art. 1, 2)
+n. 3384/94
+Regolamento della Commissione, del 21 dicembre 1994, relativo alle notificazioni,
+ai termini e alle audizioni di cui al regolamento (CEE) n. 4064/89 del Consiglio relativo al controllo delle operazioni di concentrazione tra imprese.
+(Art. 1-23)
+n. 80/723
+Direttiva della Commissione, del 25 giugno 1980, relativa alla trasparenza delle relazioni finanziarie fra gli Stati membri e le loro imprese pubbliche, modificata dalla
+direttiva n. 85/413 della Commissione, del 24 luglio 1985. (Art. 1–3)
+(Art. 1-9)
 
 18
 
@@ -788,18 +831,15 @@ Trasporto aereo - Acc. con la CE
 
 0.748.127.192.68
 
-n. 3384/94
-Regolamento della Commissione, del 21 dicembre 1994, relativo alle notificazioni,
-ai termini e alle audizioni di cui al regolamento (CEE) n. 4064/89 del Consiglio relativo al controllo delle operazioni di concentrazione tra imprese.
-(Art. 1-23)
-n. 80/723
-Direttiva della Commissione, del 25 giugno 1980, relativa alla trasparenza delle relazioni finanziarie fra gli Stati membri e le loro imprese pubbliche, come modificata
-dalla direttiva 85/413/CEE del 24 luglio 1985.
-(Art. 1-9)
-n. 85/413
-Direttiva della Commissione, del 24 luglio 1985, che modifica la direttiva 80/723/CEE
-sulla trasparenza delle relazioni finanziarie fra Stati membri e imprese pubbliche
-(Art. 1-3)
+n. 447/98
+Regolamento della Commissione, del 1º marzo 1998, relativo alle notificazioni, ai
+termini e alle audizioni di cui al regolamento (CEE) n. 4064/89 del Consiglio relativo al controllo delle operazioni di concentrazione tra imprese.
+n. 2842/98
+Regolamento della Commissione, del 22 dicembre 1998, relativo alle audizioni in
+taluni procedimenti a norma dell’articolo 85 e dell’articolo 86 del trattato CE.
+n. 2843/98
+Regolamento della Commissione, del 22 dicembre 1998, relativo alla forma, al
+contenuto ed alle altre modalità delle domande e delle notificazioni di cui ai regolamenti (CEE) n. 1017/68, (CEE) n. 4056/86 e (CEE) n. 3975/87 del Consiglio, recanti applicazione delle regole di concorrenza al settore dei trasporti.
 
 3. Armonizzazione tecnica
 n. 3922/91
@@ -813,21 +853,22 @@ traffico aereo.
 (L’allegato dovrebbe essere adattato in modo da includere «Swisscontrol» ed ogni
 altra organizzazione svizzera coperta dall’art. 5.)
 n. 97/15
-Direttiva della Commissione, del 25 marzo 1997, che adotta le norme Eurocontrol e
-che modifica la direttiva del Consiglio 93/65/CEE relativa alla definizione e all’utilizzazione di specifiche tecniche compatibili per l’acquisto di apparecchiature e di sistemi per la gestione del traffico aereo.
+Direttiva della Commissione, del 25 marzo 1997, che adotta le norme Eurocontrol e che
+modifica la direttiva del Consiglio 93/65/CEE relativa alla definizione e all’utilizzazione
+di specifiche tecniche compatibili per l’acquisto di apparecchiature e di sistemi per la
+gestione del traffico aereo.
 (Art. 1-4, 6)
-
-19
-
-0.748.127.192.68
-
-Aviazione
 
 4. Sicurezza aerea
 n. 94/56/CE
 Direttiva del Consiglio, del 21 novembre 1994, che stabilisce i principi fondamentali
 in materia di inchieste su incidenti e inconvenienti nel settore dell’aviazione civile.
 (Art. 1-13)
+19
+
+0.748.127.192.68
+
+Aviazione
 
 5. Altri
 n. 90/314
@@ -884,7 +925,7 @@ principi.
 
 Dichiarazione comune in merito a futuri negoziati supplementari
 La Comunità europea e la Confederazione Svizzera dichiarano che intendono avviare negoziati per la conclusione di accordi nei settori di comune interesse quali
-l’aggiornamento del Protocollo n. 28 dell’Accordo di libero scambio del 1972 e la
+l’aggiornamento del Protocollo n. 29 dell’Accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
 rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
@@ -913,10 +954,10 @@ concorrenza nel settore dei trasporti aerei.
 I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dai presenti accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica
 per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità
-dell’articolo 100 dell’accordo SEE9.
+dell’articolo 100 dell’accordo SEE10.
 
-8
 9
+10
 
 22
 
@@ -930,8 +971,9 @@ Trasporto aereo - Acc. con la CE
 Dichiarazione della Svizzera relativa ad un’eventuale modifica dello
 Statuto della Corte di giustizia delle Comunità europee
 Il Governo svizzero auspica che, in caso di modifica dello statuto e del regolamento
-di procedura della Corte di giustizia delle Comunità europee per consentire agli avvocati abilitati al patrocinio davanti ai tribunali di Stati che abbiano concluso accordi analoghi al presente Accordo di patrocinare davanti alla Corte di giustizia
-delle Comunità europee, tali modifiche diano anche agli avvocati svizzeri abilitati al
+di procedura della Corte di giustizia delle Comunità europee per consentire agli avvocati abilitati al patrocinio davanti ai tribunali di Stati che abbiano concluso accordi
+analoghi al presente Accordo di patrocinare davanti alla Corte di giustizia delle
+Comunità europee, tali modifiche diano anche agli avvocati svizzeri abilitati al
 patrocinio davanti ai tribunali svizzeri la possibilità di patrocinare davanti alla Corte
 di giustizia delle Comunità europee nelle cause riguardanti questioni deferite alla
 Corte ai sensi del presente Accordo.

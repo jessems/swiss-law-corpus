@@ -4,14 +4,15 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (mit Anhang und Schlussakte)"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20020601-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Originaltext
 
 0.748.127.192.68
+
 Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft über den Luftverkehr
@@ -20,13 +21,14 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 9. Juli 2002)
+(Stand am 15. Juni 2004)
 
 Die Schweizerische Eidgenossenschaft, nachstehend «Schweiz» genannt,
 die Europäische Gemeinschaft, nachstehend «Gemeinschaft» genannt,
 nachstehend «Vertragsparteien» genannt,
 in Anbetracht der engen Verknüpfungen in der internationalen Zivilluftfahrt und
-vom Wunsche geleitet, die Vorschriften für den Luftverkehr innerhalb Europas einander anzugleichen,
+vom Wunsche geleitet, die Vorschriften für den Luftverkehr innerhalb Europas
+einander anzugleichen,
 vom Wunsche geleitet, Regeln für die Zivilluftfahrt innerhalb des Gebietes der
 Gemeinschaft und der Schweiz aufzustellen, die unbeschadet der im Vertrag zur
 Gründung der Europäischen Gemeinschaft (nachstehend «EG-Vertrag» genannt)
@@ -42,11 +44,7 @@ Gemeinschaftsrechts, die inhaltlich in dieses Abkommen aufgenommen wurden, zu
 erzielen,
 sind wie folgt übereingekommen:
 
-Kapitel 1
-Ziele
-Art. 1
-(1) Dieses Abkommen legt für die Vertragsparteien Regeln im Bereich der Zivilluftfahrt fest. Diese Bestimmungen lassen die im EG-Vertrag enthaltenen Regeln
-und insbesondere die bestehenden Befugnisse der Gemeinschaft nach den WettbeAS 2002 1705; BBl 1999 6128
+AS 2002 1705; BBl 1999 6128
 1
 Art. 1 Ab. 1 Bst. e des BB vom 8. Okt. 1999 (AS 2002 1527)
 
@@ -56,7 +54,11 @@ Art. 1 Ab. 1 Bst. e des BB vom 8. Okt. 1999 (AS 2002 1527)
 
 Luftfahrt
 
-werbsregeln und den Durchführungsvorschriften zu diesen Regeln sowie die Befugnisse auf Grund aller einschlägigen Rechtsvorschriften der Gemeinschaft, die im
+Kapitel 1
+Ziele
+Art. 1
+(1) Dieses Abkommen legt für die Vertragsparteien Regeln im Bereich der Zivilluftfahrt fest. Diese Bestimmungen lassen die im EG-Vertrag enthaltenen Regeln
+und insbesondere die bestehenden Befugnisse der Gemeinschaft nach den Wettbewerbsregeln und den Durchführungsvorschriften zu diesen Regeln sowie die Befugnisse auf Grund aller einschlägigen Rechtsvorschriften der Gemeinschaft, die im
 Anhang zu diesem Abkommen aufgeführt sind, unberührt.
 (2) Zu diesem Zweck gelten die Bestimmungen, die in diesem Abkommen sowie in
 den im Anhang aufgeführten Verordnungen und Richtlinien enthalten sind, unter
@@ -65,9 +67,8 @@ EG-Vertrags erlassenen Rechtsvorschriften übereinstimmen, sind sie hinsichtlich
 ihrer Umsetzung und Anwendung in Übereinstimmung mit den vor der Unterzeichnung dieses Abkommens erlassenen Urteilen, Beschlüssen und Entscheidungen des
 Gerichtshofs und der Kommission der Europäischen Gemeinschaften auszulegen.
 Die nach Unterzeichnung dieses Abkommens erlassenen Urteile, Beschlüsse und
-Entscheidungen werden der Schweiz übermittelt. Auf Verlangen einer Vertragspartei werden die Folgen der letztgenannten Urteile, Beschlüsse und Entscheidungen
-im Hinblick auf ein ordnungsgemässes Funktionieren dieses Abkommens vom
-Gemeinsamen Ausschuss festgestellt.
+Entscheidungen werden der Schweiz übermittelt. Auf Verlangen einer Vertragspartei werden die Folgen der letztgenannten Urteile, Beschlüsse und Entscheidungen im
+Hinblick auf ein ordnungsgemässes Funktionieren dieses Abkommens vom Gemeinsamen Ausschuss festgestellt.
 Art. 2
 Die Bestimmungen dieses Abkommens und des Anhangs gelten in dem Umfang, in
 dem sie den Luftverkehr oder unmittelbar damit zusammenhängende Angelegenheiten wie im Anhang aufgeführt betreffen.
@@ -82,11 +83,6 @@ Im Anwendungsbereich dieses Abkommens unterliegt die freie Niederlassung von
 Staatsangehörigen eines EG-Mitgliedstaats oder der Schweiz im Hoheitsgebiet eines
 dieser Staaten vorbehaltlich der Verordnung (EWG) Nr. 2407/92 des Rates, wie sie
 im Anhang zu diesem Abkommen angeführt ist, keinen Beschränkungen. Das gilt
-gleichermassen für die Gründung von Agenturen, Zweigniederlassungen oder
-Tochtergesellschaften durch Angehörige eines EG-Mitgliedstaats oder der Schweiz,
-die im Hoheitsgebiet eines dieser Staaten ansässig sind. Die Niederlassungsfreiheit
-umfasst das Recht zur Aufnahme und Ausübung selbstständiger Erwerbstätigkeiten
-sowie zur Gründung und Leitung von Unternehmungen, insbesondere von Gesellschaften im Sinne des Artikels 5 Absatz 2, nach den Bestimmungen des Aufnahmestaats für seine eigenen Angehörigen.
 
 2
 
@@ -94,6 +90,10 @@ Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
 
+gleichermassen für die Gründung von Agenturen, Zweigniederlassungen oder Tochtergesellschaften durch Angehörige eines EG-Mitgliedstaats oder der Schweiz, die
+im Hoheitsgebiet eines dieser Staaten ansässig sind. Die Niederlassungsfreiheit
+umfasst das Recht zur Aufnahme und Ausübung selbstständiger Erwerbstätigkeiten
+sowie zur Gründung und Leitung von Unternehmungen, insbesondere von Gesellschaften im Sinne des Artikels 5 Absatz 2, nach den Bestimmungen des Aufnahmestaats für seine eigenen Angehörigen.
 Art. 5
 (1) Im Anwendungsbereich dieses Abkommens stehen nach dem Recht eines EGMitgliedstaats oder der Schweiz gegründete Gesellschaften, die ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung in der Gemeinschaft
 oder in der Schweiz haben, natürlichen Personen gleich, die Staatsangehörige eines
@@ -128,6 +128,12 @@ c)
 
 die Aufteilung der Märkte oder Versorgungsquellen;
 
+3
+
+0.748.127.192.68
+
+Luftfahrt
+
 d)
 
 die Anwendung unterschiedlicher Bedingungen bei gleichwertigen Leistungen gegenüber Handelspartnern, wodurch diese im Wettbewerb benachteiligt werden;
@@ -139,12 +145,6 @@ Handelsbrauch in Beziehung zum Vertragsgegenstand stehen.
 
 (2) Die nach diesem Artikel verbotenen Vereinbarungen oder Beschlüsse sind
 nichtig.
-3
-
-0.748.127.192.68
-
-Luftfahrt
-
 (3) Die Bestimmungen des Absatzes 1 können für nicht anwendbar erklärt werden
 auf
 –
@@ -177,6 +177,9 @@ Art. 9
 Mit diesem Abkommen unvereinbar und verboten ist die missbräuchliche Ausnutzung einer beherrschenden Stellung im räumlichen Geltungsbereich dieses Abkommens oder in einem wesentlichen Teil desselben durch ein oder mehrere Unternehmen, soweit dies dazu führen kann, den Handel zwischen den Vertragsparteien zu
 beeinträchtigen.
 Dieser Missbrauch kann insbesondere in Folgendem bestehen:
+
+4
+
 a)
 
 der unmittelbaren oder mittelbaren Erzwingung von unangemessenen Einkaufs- oder Verkaufspreisen oder sonstigen Geschäftsbedingungen;
@@ -194,17 +197,14 @@ d)
 der an den Abschluss von Verträgen geknüpften Bedingung, dass die Vertragspartner zusätzliche Leistungen annehmen, die weder sachlich noch nach
 Handelsbrauch in Beziehung zum Vertragsgegenstand stehen.
 
-Art. 10
-Vereinbarungen, Beschlüsse und aufeinander abgestimmte Verhaltensweisen, die
-eine Verhinderung, Einschränkung oder Verfälschung des Wettbewerbs bezwecken
-oder bewirken, sowie die missbräuchliche Ausnutzung einer beherrschenden Stellung, die sich nur auf den Handel innerhalb der Schweiz auswirken können, unterliegen schweizerischem Recht und der Zuständigkeit der schweizerischen Behörden.
-
-4
-
 Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
 
+Art. 10
+Vereinbarungen, Beschlüsse und aufeinander abgestimmte Verhaltensweisen, die
+eine Verhinderung, Einschränkung oder Verfälschung des Wettbewerbs bezwecken
+oder bewirken, sowie die missbräuchliche Ausnutzung einer beherrschenden Stellung, die sich nur auf den Handel innerhalb der Schweiz auswirken können, unterliegen schweizerischem Recht und der Zuständigkeit der schweizerischen Behörden.
 Art. 11
 (1) Die Organe der Gemeinschaft wenden die Artikel 8 und 9 an und kontrollieren
 Zusammenschlüsse zwischen Unternehmen gemäss den im Anhang aufgeführten
@@ -238,6 +238,11 @@ b)
 
 Beihilfen zur Beseitigung von Schäden, die durch Naturkatastrophen oder
 sonstige aussergewöhnliche Ereignisse entstanden sind.
+5
+
+0.748.127.192.68
+
+Luftfahrt
 
 (3) Als mit diesem Abkommen vereinbar können angesehen werden:
 a)
@@ -245,12 +250,6 @@ a)
 Beihilfen zur Förderung der wirtschaftlichen Entwicklung von Gebieten, in
 denen die Lebenshaltung aussergewöhnlich niedrig ist oder eine erhebliche
 Unterbeschäftigung herrscht;
-
-5
-
-0.748.127.192.68
-
-Luftfahrt
 
 b)
 
@@ -263,15 +262,13 @@ Wirtschaftsgebiete, soweit sie die Handelsbedingungen nicht in einer Weise
 verändern, die dem gemeinsamen Interesse zuwiderläuft.
 
 Art. 14
-Die Kommission und die schweizerischen Behörden werden die in Artikel 12
-genannten Angelegenheiten und alle in den EG-Mitgliedstaaten beziehungsweise der
+Die Kommission und die schweizerischen Behörden werden die in Artikel 12 genannten Angelegenheiten und alle in den EG-Mitgliedstaaten beziehungsweise der
 Schweiz bestehenden Beihilferegelungen fortlaufend prüfen. Jede Vertragspartei
 trägt Sorge, dass die andere Vertragspartei über Verfahren in Kenntnis gesetzt wird,
 mit denen die Einhaltung der Regeln von Artikel 12 und 13 sichergestellt werden
 soll, und sich gegebenenfalls vor einer endgültigen Entscheidung äussern kann. Auf
 Verlangen einer Vertragspartei erörtert der Gemischte Ausschuss alle geeigneten
-Massnahmen, die im Hinblick auf den Zweck und das Funktionieren dieses
-Abkommens erforderlich sind.
+Massnahmen, die im Hinblick auf den Zweck und das Funktionieren dieses Abkommens erforderlich sind.
 
 Kapitel 3
 Verkehrsrechte
@@ -280,8 +277,7 @@ Art. 15
 Rates, wie sie im Anhang zu diesem Abkommen angeführt ist, gilt:
 –
 
-Luftfahrtunternehmen der Gemeinschaft und der Schweiz erhalten Verkehrsrechte zwischen jedem Punkt in der Schweiz und jedem Punkt in der
-Gemeinschaft;
+Luftfahrtunternehmen der Gemeinschaft und der Schweiz erhalten Verkehrsrechte zwischen jedem Punkt in der Schweiz und jedem Punkt in der Gemeinschaft;
 
 –
 
@@ -290,26 +286,24 @@ Luftfahrtunternehmen Verkehrsrechte zwischen Punkten in verschiedenen
 EG-Mitgliedstaaten.
 
 (2) Im Sinne von Absatz 1 gilt:
+–
 
 6
-
-–
 
 Luftfahrtunternehmen der Gemeinschaft ist ein Luftfahrtunternehmen, das
 seine Hauptniederlassung und, sofern vorhanden, seinen eingetragenen Sitz
 in der Gemeinschaft hat und über eine Genehmigung nach den Bestimmungen der Verordnung (EWG) Nr. 2407/92 des Rates, wie sie im Anhang zu
 diesem Abkommen angeführt ist, verfügt;
 
+Luftverkehr - Abk. mit der EG
+
 –
+
+0.748.127.192.68
 
 Luftfahrtunternehmen der Schweiz ist ein Luftfahrtunternehmen, das seine
 Hauptniederlassung und, sofern vorhanden, seinen eingetragenen Sitz in der
-Schweiz hat und über eine Genehmigung nach den Bestimmungen der Verordnung (EWG) Nr. 2407/92 des Rates, wie sie im Anhang zu diesem
-Abkommen angeführt ist, verfügt.
-
-Luftverkehr - Abk. mit der EG
-
-0.748.127.192.68
+Schweiz hat und über eine Genehmigung nach den Bestimmungen der Verordnung (EWG) Nr. 2407/92 des Rates, wie sie im Anhang zu diesem Abkommen angeführt ist, verfügt.
 
 (3) Die Vertragsparteien nehmen fünf Jahre nach Inkrafttreten dieses Abkommens
 Verhandlungen über die mögliche Erweiterung des Anwendungsbereichs dieses
@@ -334,11 +328,6 @@ den Bestimmungen der im Anhang ausdrücklich als anwendbar bestätigten Verordnu
 (EWG) Nr. 2408/92 des Rates getroffen hat oder zu treffen beabsichtigt, entscheidet
 der Gemischte Ausschuss auf Verlangen einer der Vertragsparteien über die Vereinbarkeit der betreffenden Massnahmen mit diesem Abkommen.
 (3) Alle Vollzugsmassnahmen nach den Absätzen 1 und 2 werden gemäss Artikel 19 durchgeführt.
-Art. 19
-(1) Jede Vertragspartei übermittelt der anderen Vertragspartei alle erforderlichen
-Informationen und unterstützt sie bei der Untersuchung möglicher Verstösse, die die
-andere Vertragspartei im Rahmen ihrer Zuständigkeit nach diesem Abkommen
-durchführt.
 
 7
 
@@ -346,6 +335,11 @@ durchführt.
 
 Luftfahrt
 
+Art. 19
+(1) Jede Vertragspartei übermittelt der anderen Vertragspartei alle erforderlichen
+Informationen und unterstützt sie bei der Untersuchung möglicher Verstösse, die die
+andere Vertragspartei im Rahmen ihrer Zuständigkeit nach diesem Abkommen
+durchführt.
 (2) Wenn die Organe der Gemeinschaft im Rahmen der Befugnisse, die ihnen durch
 dieses Abkommen übertragen sind, in Angelegenheiten tätig werden, die für die
 Schweiz von Interesse sind und die die schweizerischen Behörden oder schweizerische Unternehmen betreffen, werden die schweizerischen Behörden umfassend
@@ -360,9 +354,9 @@ Kapitel 5
 Gemischter Ausschuss
 Art. 21
 (1) Es wird ein als «Luftverkehrsausschuss Gemeinschaft/Schweiz» bezeichneter
-Ausschuss (nachstehend «Gemischter Ausschuss» genannt) aus Vertretern der Vertragsparteien eingesetzt, der für die Verwaltung und ordnungsgemässe Anwendung
-dieses Abkommens zuständig ist. Zu diesem Zweck spricht er Empfehlungen aus
-und beschliesst in den in diesem Abkommen vorgesehenen Fällen. Die Vertragsparteien führen die Beschlüsse des Gemischten Ausschusses nach ihren eigenen
+Ausschuss (nachstehend «Gemischter Ausschuss» genannt) aus Vertretern der
+Vertragsparteien eingesetzt, der für die Verwaltung und ordnungsgemässe Anwendung dieses Abkommens zuständig ist. Zu diesem Zweck spricht er Empfehlungen
+aus und beschliesst in den in diesem Abkommen vorgesehenen Fällen. Die Vertragsparteien führen die Beschlüsse des Gemischten Ausschusses nach ihren eigenen
 Bestimmungen durch. Der Gemischte Ausschuss handelt im gegenseitigen Einvernehmen.
 (2) Die Vertragsparteien tauschen zur ordnungsgemässen Anwendung dieses Abkommens Informationen aus und führen auf Verlangen einer der Vertragsparteien
 Konsultationen im Gemischten Ausschuss durch.
@@ -372,19 +366,20 @@ Vorsitzenden und der Festlegung des Mandats des Vorsitzenden regelt.
 (4) Der Gemischte Ausschuss tritt bei Bedarf, mindestens jedoch einmal jährlich,
 zusammen. Jede Vertragspartei kann die Einberufung einer Sitzung verlangen.
 (5) Der Gemischte Ausschuss kann die Einsetzung von Arbeitsgruppen beschliessen, die ihn bei der Erfüllung seiner Aufgaben unterstützen.
-Art. 22
-(1) Die Beschlüsse des Gemischten Ausschusses sind für die Vertragsparteien bindend.
-(2) Ist eine Vertragspartei der Ansicht, dass ein Beschluss des Gemischten Ausschusses von der anderen Vertragspartei nicht ordnungsgemäss angewendet wird,
-kann sie verlangen, dass die Angelegenheit vom Gemischten Ausschuss behandelt
+
 8
 
 Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
 
+Art. 22
+(1) Die Beschlüsse des Gemischten Ausschusses sind für die Vertragsparteien
+bindend.
+(2) Ist eine Vertragspartei der Ansicht, dass ein Beschluss des Gemischten Ausschusses von der anderen Vertragspartei nicht ordnungsgemäss angewendet wird,
+kann sie verlangen, dass die Angelegenheit vom Gemischten Ausschuss behandelt
 wird. Kann der Gemischte Ausschuss die Angelegenheit nicht innerhalb von zwei
-Monaten, nachdem er damit befasst wurde, klären, kann die betreffende Vertragspartei für einen Zeitraum von längstens sechs Monaten geeignete zeitweilige
-Schutzmassnahmen nach Artikel 31 treffen.
+Monaten, nachdem er damit befasst wurde, klären, kann die betreffende Vertragspartei für einen Zeitraum von längstens sechs Monaten geeignete zeitweilige Schutzmassnahmen nach Artikel 31 treffen.
 (3) Die Beschlüsse des Gemischten Ausschusses werden im Amtsblatt der Europäischen Gemeinschaften und in der Amtlichen Sammlung des Bundesrechts der
 Schweiz veröffentlicht. Zu jedem Beschluss werden der Zeitpunkt der Anwendung
 in den Vertragsparteien und alle weiteren Informationen, die die beteiligten Wirtschaftskreise betreffen können, angegeben. Die Beschlüsse werden gegebenenfalls
@@ -408,24 +403,27 @@ Neue Rechtsvorschriften
 Art. 23
 (1) Dieses Abkommen lässt das Recht jeder Vertragspartei unberührt, unter Beachtung des Grundsatzes der Nichtdiskriminierung und der Bestimmungen dieses Abkommens ihre Rechtsvorschriften zu einem von diesem Abkommen geregelten
 Sachverhalt einseitig zu ändern.
-(2) Bei der Ausarbeitung neuer Rechtsvorschriften holt die betreffende Vertragspartei auf informellem Weg den Rat von Sachverständigen der anderen Vertragspartei ein. In der Zeit vor der förmlichen Verabschiedung der neuen Rechtsvorschriften informieren und konsultieren die Vertragsparteien einander so umfassend
-wie möglich. Auf Verlangen einer der Vertragsparteien kann ein erster Meinungsaustausch im Gemischten Ausschuss erfolgen.
-(3) Hat eine Vertragspartei eine Änderung ihrer Rechtsvorschriften verabschiedet,
-informiert sie die andere Vertragspartei spätestens acht Tage nach der entsprechenden Veröffentlichung im Amtsblatt der Europäischen Gemeinschaften oder in der
-Amtlichen Sammlung des Bundesrechts der Schweiz. Auf Verlangen einer Ver9
+(2) Bei der Ausarbeitung neuer Rechtsvorschriften holt die betreffende Vertragspartei auf informellem Weg den Rat von Sachverständigen der anderen Vertragspartei
+ein. In der Zeit vor der förmlichen Verabschiedung der neuen Rechtsvorschriften
+
+9
 
 0.748.127.192.68
 
 Luftfahrt
 
-tragspartei erfolgt im Gemischten Ausschuss binnen sechs Wochen nach einem solchen Verlangen ein Meinungsaustausch über die Auswirkungen dieser Änderung auf
-das ordnungsgemässe Funktionieren dieses Abkommens.
+informieren und konsultieren die Vertragsparteien einander so umfassend wie möglich. Auf Verlangen einer der Vertragsparteien kann ein erster Meinungsaustausch
+im Gemischten Ausschuss erfolgen.
+(3) Hat eine Vertragspartei eine Änderung ihrer Rechtsvorschriften verabschiedet,
+informiert sie die andere Vertragspartei spätestens acht Tage nach der entsprechenden Veröffentlichung im Amtsblatt der Europäischen Gemeinschaften oder in der
+Amtlichen Sammlung des Bundesrechts der Schweiz. Auf Verlangen einer Vertragspartei erfolgt im Gemischten Ausschuss binnen sechs Wochen nach einem
+solchen Verlangen ein Meinungsaustausch über die Auswirkungen dieser Änderung
+auf das ordnungsgemässe Funktionieren dieses Abkommens.
 (4) Der Gemischte Ausschuss
 –
 
 beschliesst eine Änderung des Anhangs oder schlägt gegebenenfalls eine
-Änderung der Bestimmungen dieses Abkommens vor, um darin – falls
-erforderlich, auf der Grundlage der Gegenseitigkeit – die Änderungen der
+Änderung der Bestimmungen dieses Abkommens vor, um darin – falls erforderlich, auf der Grundlage der Gegenseitigkeit – die Änderungen der
 betreffenden Rechtsvorschriften aufzunehmen, oder
 
 –
@@ -450,9 +448,7 @@ behandelt werden, und
 
 b)
 
-zu den verschiedenen Aspekten möglicher Entwicklungen in den Beziehungen zwischen Vertragsparteien und Drittländern im Bereich des Luftverkehrs
-sowie zum Funktionieren wesentlicher Elemente zwei- oder mehrseitiger
-Übereinkünfte auf diesem Gebiet.
+zu den verschiedenen Aspekten möglicher Entwicklungen in den Beziehungen zwischen Vertragsparteien und Drittländern im Bereich des Luftverkehrs sowie zum Funktionieren wesentlicher Elemente zwei- oder mehrseitiger Übereinkünfte auf diesem Gebiet.
 
 Die Konsultationen erfolgen innerhalb eines Monats nach dem Verlangen oder bei
 Dringlichkeit so bald wie möglich.
@@ -460,9 +456,15 @@ Art. 25
 (1) Hauptzweck der Konsultationen nach Artikel 24 Buchstabe a ist,
 a)
 
+10
+
 gemeinsam zu ermitteln, ob die Angelegenheiten Probleme von gemeinsamem Interesse aufwerfen, und
 
+Luftverkehr - Abk. mit der EG
+
 b)
+
+0.748.127.192.68
 
 je nach Art der Probleme
 – gemeinsam in Betracht zu ziehen, ob das Vorgehen der Vertragsparteien in den betreffenden internationalen Organisationen koordiniert werden sollte, oder
@@ -470,13 +472,6 @@ je nach Art der Probleme
 
 (2) Die Vertragsparteien tauschen so bald wie möglich alle Informationen aus, die
 für die Ziele des Absatzes 1 von Bedeutung sind.
-
-10
-
-Luftverkehr - Abk. mit der EG
-
-0.748.127.192.68
-
 Art. 26
 (1) Hauptzweck der Konsultationen nach Artikel 24 Buchstabe b ist es, relevante
 Angelegenheiten zu prüfen und geeignete Vorgehensweisen zu erwägen.
@@ -489,8 +484,9 @@ Art. 27
 Gemischten Ausschusses.
 (2) Falls eine Vereinbarung zwischen einer Vertragspartei und einem Drittland oder
 einer internationalen Organisation die Interessen der anderen Vertragspartei beeinträchtigt, kann letztere ungeachtet der Bestimmungen der Verordnung (EWG)
-Nr. 2408/92, wie sie im Anhang dieses Abkommens angeführt ist, geeignete zeitweilige Schutzmassnahmen im Bereich des Marktzugangs treffen, um das Gleichgewicht dieses Abkommens aufrechtzuerhalten. Derartige Massnahmen dürfen
-jedoch nur getroffen werden, nachdem Konsultationen in der betreffenden Angelegenheit im Gemischten Ausschuss stattgefunden haben.
+Nr. 2408/92, wie sie im Anhang dieses Abkommens angeführt ist, geeignete zeitweilige Schutzmassnahmen im Bereich des Marktzugangs treffen, um das Gleichgewicht dieses Abkommens aufrechtzuerhalten. Derartige Massnahmen dürfen jedoch
+nur getroffen werden, nachdem Konsultationen in der betreffenden Angelegenheit
+im Gemischten Ausschuss stattgefunden haben.
 
 Kapitel 8
 Schlussbestimmungen
@@ -502,17 +498,16 @@ Art. 29
 Jede Vertragspartei kann den Gemischten Ausschuss mit einer Streitigkeit befassen,
 die die Auslegung oder Anwendung dieses Abkommens betrifft. Der Gemischte
 Ausschuss bemüht sich, die Streitigkeit beizulegen. Dem Gemischten Ausschuss
-werden alle Informationen zur Verfügung gestellt, die für eine eingehende Prüfung
-der Angelegenheit im Hinblick auf eine annehmbare Lösung von Nutzen sein können. Zu diesem Zweck untersucht der Gemischte Ausschuss alle Möglichkeiten, das
-ordnungsgemässe Funktionieren dieses Abkommens aufrechtzuerhalten. Dieser
-Artikel findet keine Anwendung auf Angelegenheiten, für die nach Artikel 20 ausschliesslich der Gerichtshof der Europäischen Gemeinschaften zuständig ist.
-
 11
 
 0.748.127.192.68
 
 Luftfahrt
 
+werden alle Informationen zur Verfügung gestellt, die für eine eingehende Prüfung
+der Angelegenheit im Hinblick auf eine annehmbare Lösung von Nutzen sein können. Zu diesem Zweck untersucht der Gemischte Ausschuss alle Möglichkeiten, das
+ordnungsgemässe Funktionieren dieses Abkommens aufrechtzuerhalten. Dieser
+Artikel findet keine Anwendung auf Angelegenheiten, für die nach Artikel 20 ausschliesslich der Gerichtshof der Europäischen Gemeinschaften zuständig ist.
 Art. 30
 (1) Wünscht eine Vertragspartei eine Änderung dieses Abkommens, setzt sie den
 Gemischten Ausschuss davon in Kenntnis. Die Änderung dieses Abkommens tritt
@@ -520,8 +515,7 @@ nach Abschluss der jeweiligen internen Verfahren der Vertragsparteien in Kraft.
 (2) Der Gemischte Ausschuss kann nach Artikel 23 auf Vorschlag einer Vertragspartei beschliessen, den Anhang zu ändern.
 Art. 31
 Lehnt eine Vertragspartei es ab, eine sich aus diesem Abkommen ergebende Verpflichtung zu erfüllen, kann die andere Vertragspartei unbeschadet des Artikels 22
-und nachdem alle anderen nach diesem Abkommen anwendbaren Verfahren
-erschöpft sind, geeignete zeitweilige Schutzmassnahmen treffen, um das Gleichgewicht dieses Abkommens aufrechtzuerhalten.
+und nachdem alle anderen nach diesem Abkommen anwendbaren Verfahren erschöpft sind, geeignete zeitweilige Schutzmassnahmen treffen, um das Gleichgewicht dieses Abkommens aufrechtzuerhalten.
 Art. 32
 Der Anhang ist Bestandteil dieses Abkommens.
 Art. 33
@@ -536,16 +530,16 @@ Art. 35
 Flugdienste, die zum Zeitpunkt dieses Ausserkrafttretens gemäss Artikel 15 durchgeführt werden, bis zum Ende der Flugplanperiode, in die der Zeitpunkt des Ausserkrafttretens fällt, durchgeführt werden.
 (2) Rechte und Pflichten, die von Unternehmen gemäss den Artikeln 4 und 5 dieses
 Abkommens und den Bestimmungen der Verordnung (EWG) Nr. 2407/92 des
-Rates, wie sie im Anhang zu diesem Abkommen angeführt ist, erworben wurden,
-bleiben vom Ausserkrafttreten dieses Abkommens nach Artikel 36 Absatz 4 unberührt.
-Art. 36
-(1) Dieses Abkommen bedarf der Ratifikation oder Genehmigung durch die Vertragsparteien gemäss ihren eigenen Verfahren. Es tritt am ersten Tag des zweiten
 12
 
 Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
 
+Rates, wie sie im Anhang zu diesem Abkommen angeführt ist, erworben wurden,
+bleiben vom Ausserkrafttreten dieses Abkommens nach Artikel 36 Absatz 4 unberührt.
+Art. 36
+(1) Dieses Abkommen bedarf der Ratifikation oder Genehmigung durch die Vertragsparteien gemäss ihren eigenen Verfahren. Es tritt am ersten Tag des zweiten
 Monats in Kraft, der auf die letzte Notifikation der Hinterlegung der Ratifikationsoder Genehmigungsurkunden aller nachstehenden sieben Abkommen folgt:
 –
 
@@ -586,21 +580,6 @@ findet Absatz 4 Anwendung.
 Erhalt der Notifikation über die Nichtverlängerung gemäss Absatz 2 oder über die
 Kündigung gemäss Absatz 3 ausser Kraft.
 
-Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig in zwei Urschriften in dänischer, deutscher, englischer, finnischer, französischer, griechischer, italienischer, niederländischer, portugiesischer, schwedischer
-und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
-
-Für die
-Schweizerische Eidgenossenschaft:
-
-Für die
-Europäische Gemeinschaft:
-
-Pascal Couchepin
-Joseph Deiss
-
-Joschka Fischer
-Hans van den Broek
-
 2
 3
 4
@@ -621,12 +600,34 @@ SR 0.420.513.1; BBl 1999 6489
 
 Luftfahrt
 
-Anhang
+Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig in zwei Urschriften in dänischer, deutscher, englischer, finnischer, französischer, griechischer, italienischer, niederländischer, portugiesischer, schwedischer
+und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
+
+Für die
+Schweizerische Eidgenossenschaft:
+
+Für die
+Europäische Gemeinschaft:
+
+Pascal Couchepin
+Joseph Deiss
+
+Joschka Fischer
+Hans van den Broek
+
+14
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+Anhang8
+
 Im Sinne dieses Abkommens gilt Folgendes:
 –
 
 In allen Fällen, in denen in diesem Anhang auf die Mitgliedstaaten der Gemeinschaft oder das Erfordernis einer Bindung an diese Bezug genommen
-wird, ist diese Bezugnahme für die Zwecke dieses Abkommens so zu verstehen, dass sie auch auf die Schweiz oder das Erfordernis einer gleichen Bindung an sie verweist.
+wird, ist diese Bezugnahme für die Zwecke dieses Abkommens so zu verstehen, dass sie auch auf die Schweiz oder das Erfordernis einer gleichen
+Bindung an sie verweist.
 
 –
 
@@ -641,7 +642,8 @@ Nr. 2407/92
 Verordnung des Rates vom 23. Juli 1992 über die Erteilung von Betriebsgenehmigungen an Luftfahrtunternehmen
 (Art. 1–18)
 (Im Hinblick auf die Anwendung von Art. 13 Abs. 3 ist der Verweis auf Art. 169
-EG-Vertrag als Verweis auf die anwendbaren Verfahren dieses Abkommens zu verstehen.)
+EG-Vertrag als Verweis auf die anwendbaren Verfahren dieses Abkommens zu
+verstehen.)
 Nr. 2408/92
 Verordnung des Rates vom 23. Juli 1992 über den Zugang von Luftfahrtunternehmen der Gemeinschaft zu Strecken des innergemeinschaftlichen Flugverkehrs
 (Art. 1–10, 12–15)
@@ -653,22 +655,53 @@ Nr. 295/91
 Verordnung des Rates vom 4. Februar 1991 über eine gemeinsame Regelung für ein
 System von Ausgleichsleistungen bei Nichtbeförderung im Linienluftverkehr
 (Art. 1–9)
+
+8
+
+Bereinigt durch Art. 1–3 des Beschlusses Nr. 1/2004 vom 6. April 2004 des Luftverkehrsausschusses Gemeinschaft/Schweiz (AS 2004 2895) und Art. 1–2 des Beschlusses
+Nr. 3/2004 des Luftverkehrsausschusses Gemeinschaft/Schweiz vom 22. April 2004, in
+Kraft seit 1. Juni 2004 (AS 2004 2899).
+
+15
+
+0.748.127.192.68
+
+Luftfahrt
+
 Nr. 2299/89
-Verordnung des Rates vom 24. Juli 1989 über einen Verhaltenskodex im Zusammenhang mit computergesteuerten Buchungssystemen
+Verordnung des Rates vom 24. Juli 1989 über einen Verhaltenskodex im Zusammenhang mit computergesteuerten Buchungssystemen, geändert durch die Verordnung Nr. 323/1999 des Rates vom 8. Februar 1999.
 (Art. 1–22)
-14
+Nr. 2002/30
+Richtlinie des Europäischen Parlaments und des Rates vom 26. März 2002 über
+Regeln und Verfahren für lärmbedingte Betriebsbeschränkungen auf Flughäfen der
+Gemeinschaft (Art. 1–12, 14–18)
+Die Bestimmungen der Richtlinie sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
+Die Schweiz wendet die Richtlinie nach einer Übergangsfrist an, die genauso lang
+ist wie die Umsetzungsfrist, die in der Richtlinie für die Mitgliedstaaten der Gemeinschaft festgelegt wurde.
+Nr. 2000/79
+Richtlinie des Rates vom 27. November 2000 über die Durchführung der von der
+Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European
+Regions Airline Association (ERA) und der International Air Carrier Association
+(IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation
+für das fliegende Personal der Zivilluftfahrt.
+Die Bestimmungen der Richtlinie sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
+Die Schweiz wendet die Richtlinie nach einer Übergangsfrist an, die genauso lang
+ist wie die Umsetzungsfrist, die in der Richtlinie für die Mitgliedstaaten der Gemeinschaft festgelegt wurde.
+Nr. 93/104
+Richtlinie des Rates vom 23. November 1993 über bestimmte Aspekte der Arbeitszeitgestaltung, geändert durch die Richtlinie 2000/34/EG vom 22. Juni 2000
+Die Bestimmungen der Richtlinie sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
+Die Schweiz wendet die Richtlinie nach einer Übergangsfrist an, die genauso lang
+ist wie die Umsetzungsfrist, die in der Richtlinie für die Mitgliedstaaten der Gemeinschaft festgelegt wurde.
+Nr. 80/51
+Richtlinie des Rates vom 20. Dezember 1979 zur Verringerung der Schallemissionen von Unterschallluftfahrzeugen, geändert durch die Richtlinie 83/206/EWG
+(Art. 1–9)
+
+16
 
 Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
 
-Nr. 3089/93
-Verordnung des Rates vom 29. Oktober 1993 zur Änderung der Verordnung (EWG)
-Nr. 2299/89 über einen Verhaltenskodex im Zusammenhang mit computergesteuerten Buchungssystemen
-(Art. 1)
-Nr. 80/51
-Richtlinie des Rates vom 20. Dezember 1979 zur Verringerung der Schallemissionen von Unterschallluftfahrzeugen, geändert durch die Richtlinie 83/206/EWG
-(Art. 1–9)
 Nr. 89/629
 Richtlinie des Rates vom 4. Dezember 1989 zur Begrenzung der Schallemission von
 zivilen Unterschallstrahlflugzeugen
@@ -691,27 +724,24 @@ Nr. 2027/97
 Verordnung des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunternehmen bei Unfällen
 (Art. 1–8)
 
-15
+2. Wettbewerbsregeln
+Verweise in den folgenden Rechtsakten auf Artikel 81 und 82 EG-Vertrag sind als
+Verweise auf Artikel 8 und 9 dieses Abkommens zu verstehen.
+Nr. 17/62
+Verordnung des Rates vom 6. Februar 1962: Erste Durchführungsverordnung zu den
+Artikeln 81 und 82 des EWG-Vertrags in der durch Verordnung Nr. 59, Verordnung
+Nr. 118/63/EWG, Verordnung (EWG) Nr. 2822/71 geänderten und ergänzten Fassung und durch Verordnung (EG) Nr. 1216/1999 des Rates vom 10. Juni 1999.
+(Art. 1–9, 10 Abs. 1–2, Art. 11–14, 15 Abs. 1–2, 4–6, Art. 16 Abs. 1–2, Art. 17–24)
+
+17
 
 0.748.127.192.68
 
 Luftfahrt
 
-Nr. 323/1999
-Verordnung des Rates vom 8. Februar 1999 zur Änderung der Verordnung (EWG)
-Nr. 2299/89 über einen Verhaltenskodex im Zusammenhang mit computergesteuerten Buchungssystemen
-(Art. 1, 2)
-
-2. Wettbewerbsregeln
-Verweise in den folgenden Rechtsakten auf Artikel 81 und 82 EG-Vertrag sind als
-Verweise auf Artikel 8 und 9 dieses Abkommens zu verstehen.
-Nr. 17/62
-Verordnung des Rates vom 6. Februar 1962: Erste Durchführungsverordnung zu
-den Artikeln 81 und 82 des EWG-Vertrags in der durch Verordnung Nr. 59, Verordnung Nr. 118/63/EWG und Verordnung (EWG) Nr. 2822/71 geänderten und
-ergänzten Fassung
-(Art. 1–9, 10 Abs. 1–2, Art. 11–14, 15 Abs. 1–2, 4–6, Art. 16 Abs. 1–2, Art. 17–24)
 Nr. 141/62
-Verordnung des Rates vom 26. November 1962 über die Nichtanwendung der Verordnung Nr. 17 des Rates auf den Verkehr, geändert durch die Verordnungen
+Verordnung des Rates vom 26. November 1962 über die Nichtanwendung der
+Verordnung Nr. 17 des Rates auf den Verkehr, geändert durch die Verordnungen
 Nr. 165/65/EWG und 1002/67/EWG
 (Art. 1–3)
 Nr. 3385/94
@@ -726,70 +756,38 @@ Absätze 1 und 2 der Verordnung Nr. 17 des Rates
 Nr. 2988/74
 Verordnung des Rates vom 26. November 1974 über die Verfolgungs- und Vollstreckungsverjährung im Verkehrs- und Wettbewerbsrecht der Europäischen Wirtschaftsgemeinschaft
 (Art. 1–7)
+Nr. 3975/87
+Verordnung des Rates vom 14. Dezember 1987 über die Einzelheiten der Anwendung der Wettbewerbsregeln auf Luftfahrtunternehmen, geändert durch die Verordnung Nr. 1284/91 des Rates vom 14. Mai 1991 (Artikel 1) und durch die Verordnung Nr. 2410/92 des Rates vom 23. Juli 1992 (Artikel 1)
+(Art. 1–7, 8 Abs. 1–2, Art. 9–11, 12 Abs. 2, 4–5, Art. 13 Abs. 1–2, Art. 14–19)
+Nr. 3976/87
+Verordnung des Rates vom 14. Dezember 1987 zur Anwendung von Artikel 81
+Absatz 3 des Vertrages auf bestimmte Gruppen von Vereinbarungen und aufeinander abgestimmten Verhaltensweisen im Luftverkehr, geändert durch die Verordnung
+Nr. 2344/90 des Rates vom 24. Juli 1990 (Artikel 1) und durch die Verordnung
+Nr. 2411/92 des Rates vom 23. Juli 1992 (Artikel 1)
+(Art. 1–5, 7)
+Nr. 3652/93*
+Verordnung der Kommission vom 22. Dezember 1993 zur Anwendung vom Artikel 81 Absatz 3 des Vertrages auf bestimmte Gruppen von Vereinbarungen zwischen Unternehmen über computergesteuerte Buchungssysteme für den Luftverkehr
+* Abgelaufen, aber bis zur Annahme einer neuen Regelung von Bedeutung zur Politikausrichtung
 
-16
+18
 
 Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
 
-Nr. 3975/87
-Verordnung des Rates vom 14. Dezember 1987 über die Einzelheiten der Anwendung der Wettbewerbsregeln auf Luftfahrtunternehmen, geändert durch Verordnungen (EWG) Nr. 1284/91 und (EWG) Nr. 2410/92 (siehe unten)
-(Art. 1–7, 8 Abs. 1–2, Art. 9–11, 12 Abs. 2, 4–5, Art. 13 Abs. 1–2, Art. 14–19)
-Nr. 1284/91
-Verordnung des Rates vom 14. Mai 1991 zur Änderung der Verordnung (EWG)
-Nr. 3975/87 über die Einzelheiten der Anwendung der Wettbewerbsregeln auf
-Luftfahrtunternehmen
-(Art. 1)
-Nr. 2410/92
-Verordnung des Rates vom 23. Juli 1992 zur Änderung der Verordnung (EWG)
-Nr. 3975/87 über die Einzelheiten der Anwendung der Wettbewerbsregeln auf
-Luftfahrtunternehmen
-(Art. 1)
-Nr. 3976/87
-Verordnung des Rates vom 14. Dezember 1987 zur Anwendung von Artikel 81 Absatz 3 des Vertrages auf bestimmte Gruppen von Vereinbarungen und aufeinander
-abgestimmten Verhaltensweisen im Luftverkehr, geändert durch die Verordnungen
-(EWG) Nr. 2344/90 und (EWG) Nr. 2411/92 (siehe unten)
-(Art. 1–5, 7)
-Nr. 2344/90
-Verordnung des Rates vom 24. Juli 1990 zur Änderung der Verordnung (EWG)
-Nr. 3976/87 zur Anwendung von Artikel 81 Absatz 3 des Vertrages auf bestimmte
-Gruppen von Vereinbarungen und aufeinander abgestimmten Verhaltensweisen im
-Luftverkehr
-(Art. 1)
-Nr. 2411/92
-Verordnung des Rates vom 23. Juli 1992 zur Änderung der Verordnung (EWG)
-Nr. 3976/87 zur Anwendung von Artikel 81 Absatz 3 des Vertrages auf bestimmte
-Gruppen von Vereinbarungen und aufeinander abgestimmten Verhaltensweisen im
-Luftverkehr
-(Art. 1)
-Nr. 3652/93*
-Verordnung der Kommission vom 22. Dezember 1993 zur Anwendung vom Artikel 81 Absatz 3 des Vertrages auf bestimmte Gruppen von Vereinbarungen zwischen Unternehmen über computergesteuerte Buchungssysteme für den Luftverkehr
-* Abgelaufen, aber bis zur Annahme einer neuen Regelung von Bedeutung zur
-Politikausrichtung
-
-17
-
-0.748.127.192.68
-
-Luftfahrt
-
-Nr. 1617/93*
+Nr. 1617/93
 Verordnung der Kommission vom 25. Juni 1993 zur Anwendung von Artikel 81
 Absatz 3 EWG-Vertrag auf Gruppen von Vereinbarungen, Beschlüssen und aufeinander abgestimmten Verhaltensweisen betreffend die gemeinsame Planung und
 Koordinierung von Flugplänen, den gemeinsamen Betrieb von Flugdiensten, Tarifkonsultationen im Personen- und Frachtlinienverkehr sowie die Zuweisung von
-Zeitnischen auf Flughäfen
-(Art. 1–7)
-* Abgelaufen, aber bis zur Annahme einer neuen Regelung von Bedeutung zur
-Politikausrichtung
-
-Nr. 1523/96
-Verordnung der Kommission vom 24. Juli 1996 zur Änderung der Verordnung
-(EWG) Nr. 1617/93 zur Anwendung von Artikel 81 Absatz 3 EWG-Vertrag auf
-Gruppen von Vereinbarungen, Beschlüssen und aufeinander abgestimmten Verhaltensweisen betreffend die gemeinsame Planung und Koordinierung von Flugplänen,
-den gemeinsamen Betrieb von Flugdiensten, Tarifkonsultationen im Personen- und
-Frachtlinienverkehr sowie die Zuweisung von Zeitnischen auf Flughäfen
-(Art. 1, 2)
+Zeitnischen auf Flughäfen, geändert durch die Verordnung (EG) Nr. 1523/96 der
+Kommission vom 24. Juli 1996 (Artikel 1, 2), durch die Verordnung (EG)
+Nr. 1083/99 der Kommission vom 26. Mai 1999, durch die Verordnung (EG)
+Nr. 1324/2001 der Kommission vom 29. Juni 2001 und durch die Verordnung (EG)
+Nr. 1105/2002 der Kommission vom 25. Juni 2002 (Art. 1–7)
+Die Bestimmungen der Verordnung sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
+Die Schweiz wendet die Verordnung nach einer Übergangsfrist an, die genauso lang
+ist wie die Umsetzungsfrist, die in der Verordnung für die Mitgliedstaaten der
+Gemeinschaft festgelegt wurde.
 Nr. 4261/88
 Verordnung der Kommission vom 16. Dezember 1988 über die Beschwerden,
 Anträge sowie über die Anhörung gemäss der Verordnung (EWG) Nr. 3975/87 des
@@ -807,22 +805,29 @@ Verordnung der Kommission vom 21. Dezember 1994 über die Anmeldungen, über
 die Fristen sowie über die Anhörung nach der Verordnung (EWG) Nr. 4064/89 des
 Rates über die Kontrolle von Unternehmenszusammenschlüssen
 (Art. 1–23)
-
-18
-
-Luftverkehr - Abk. mit der EG
-
-0.748.127.192.68
-
 Nr. 80/723
 Richtlinie der Kommission vom 25. Juni 1980 über die Transparenz der finanziellen
 Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen,
-geändert durch die Richtlinie Nr. 85/413/EWG vom 24. Juli 1985
+geändert durch die Richtlinie 85/413 der Kommission vom 24. Juli 1985 (Art. 1–3)
 (Art. 1–9)
-Nr. 85/413
-Richtlinie der Kommission vom 24. Juli 1985 zur Änderung der Richtlinie
-80/723/EWG über die Transparenz der finanziellen Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen
-(Art. 1–3)
+
+19
+
+0.748.127.192.68
+
+Luftfahrt
+
+Nr. 447/98
+Verordnung der Kommission vom 1. März 1998 über die Anmeldungen, über die
+Fristen sowie über die Anhörung nach der Verordnung (EWG) Nr. 4064/89 des
+Rates über die Kontrolle von Unternehmenszusammenschlüssen
+Nr. 2842/98
+Verordnung der Kommission vom 22. Dezember 1998 über die Anhörung in
+bestimmten Verfahren nach Artikel 85 und 86 EG-Vertrag
+Nr. 2843/98
+Verordnung der Kommission vom 22. Dezember 1998 über die Form, den Inhalt
+und die anderen Einzelheiten der Anträge und Anmeldungen nach den Verordnungen (EWG) Nr. 1017/68, (EWG) Nr. 4056/86 und (EWG) Nr. 3975/87 des Rates
+über die Anwendung der Wettbewerbsregeln auf den Bereich Verkehr.
 
 3. Technische Harmonisierung
 Nr. 3922/91
@@ -845,12 +850,11 @@ Nr. 94/56/EC
 Richtlinie des Rates vom 21. November 1994 über Grundsätze für die Untersuchung
 von Unfällen und Störungen in der Zivilluftfahrt
 (Art. 1–13)
+20
 
-19
+Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
-
-Luftfahrt
 
 5. Sonstiges
 Nr. 90/314
@@ -860,7 +864,7 @@ Nr. 93/13
 Richtlinie des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen
 (Art. 1–11)
 
-20
+21
 
 Schlussakte
 
@@ -873,12 +877,10 @@ und der Europäischen Gemeinschaft über den Luftverkehr zusammengetreten sind,
 haben die folgenden, dieser Schlussakte beigefügten gemeinsamen Erklärungen
 angenommen:
 Gemeinsame Erklärung über die Abkommen mit Drittländern
-
 Sie haben ferner die folgenden, dieser Schlussakte beigefügten Erklärungen zur
 Kenntnis genommen:
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen
 Erklärung der Schweiz zu einer etwaigen Änderung des Statuts des EuGH.
-
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 
 Für die
@@ -893,12 +895,6 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-21
-
-0.748.127.192.68
-
-Luftfahrt
-
 Gemeinsame Erklärung
 über die Abkommen mit Drittländern
 Die Vertragsparteien kommen überein, dass es wünschenswert ist, die notwendigen
@@ -909,14 +905,22 @@ Gemeinsame Erklärung
 über künftige zusätzliche Verhandlungen
 Die Schweizerische Eidgenossenschaft und die Europäische Gemeinschaft erklären,
 dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss
+22
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
 von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
-des Protokolls 28 des Freihandelsabkommens von 1972 und der Beteiligung der
+des Protokolls 29 des Freihandelsabkommens von 1972 und der Beteiligung der
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
 Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
 Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
 
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen
-Der Rat kommt überein, dass die Vertreter der Schweiz für die sie betreffenden Fragen als Beobachter an den Sitzungen folgender Ausschüsse und Sachverständigengruppen teilnehmen:
+Der Rat kommt überein, dass die Vertreter der Schweiz für die sie betreffenden
+Fragen als Beobachter an den Sitzungen folgender Ausschüsse und
+Sachverständigengruppen teilnehmen:
 –
 
 Ausschüsse von Forschungsprogrammen einschliesslich des Ausschusses für
@@ -935,31 +939,22 @@ Koordinierungsgruppe für die Anerkennung der Hochschuldiplome
 Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln im Luftverkehr.
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
-Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese
-Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand
-übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die
-Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen9 konsultieren.
-
-8
-9
-
-22
-
-SR 0.632.401.2
-BBl 1992 IV 668
-
-Luftverkehr - Abk. mit der EG
-
-0.748.127.192.68
+Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100
+EWR-Abkommen10 konsultieren.
 
 Erklärung der Schweiz
 zu einer etwaigen Änderung des Statuts des EuGH
 Die schweizerische Regierung bringt ihren Wunsch zum Ausdruck, dass bei einer
 Änderung der Satzung und der Verfahrensordnung des Gerichtshofs der Europäischen Gemeinschaften, mit der es Anwälten, die bei Gerichten von Staaten auftreten
-dürfen, die Vertragsparteien ähnlicher Abkommen wie des vorliegenden sind,
-ermöglicht wird, beim Gerichtshof der Europäischen Gemeinschaften aufzutreten,
+dürfen, die Vertragsparteien ähnlicher Abkommen wie des vorliegenden sind, ermöglicht wird, beim Gerichtshof der Europäischen Gemeinschaften aufzutreten,
 auch für schweizerische Anwälte, die bei schweizerischen Gerichten zugelassen
 sind, die Möglichkeit geschaffen wird, beim Gerichtshof der Europäischen Gemeinschaften in Angelegenheiten aufzutreten, die dem Gerichtshof nach diesem Abkommen vorgelegt werden.
+
+9
+10
+
+SR 0.632.401.2
+BBl 1992 IV 668
 
 23
 
