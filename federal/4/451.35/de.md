@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Verordnung vom 1. Mai 1996 über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung)"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20000801-de-pdf-a.pdf"
+version: "2001-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20010801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Verordnung
 über den Schutz der Moorlandschaften
 von besonderer Schönheit und von nationaler Bedeutung
 (Moorlandschaftsverordnung)
-vom 1. Mai 1996 (Stand am 25. Juli 2000)
+vom 1. Mai 1996 (Stand am 14. August 2001)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 23b Absatz 3 und 23c Absatz 1 des Bundesgesetzes vom
-1. Juli 19661 über den Natur- und Heimatschutz (NHG),
+gestützt auf die Artikel 23b Absatz 3 und 23c Absatz 1 des Bundesgesetzes
+vom 1. Juli 19661 über den Natur- und Heimatschutz (NHG),
 verordnet:
 
 Art. 1
@@ -161,12 +161,11 @@ e.
 
 die touristische Nutzung und die Nutzung zur Erholung mit den Schutzzielen in Einklang stehen;
 
-f.3
+f.
 
-dort, wo eine Wiederherstellung nach Artikel 25b NHG nicht möglich oder
-für die Erreichung der Schutzziele unverhältnismässig ist, angemessener
-Ersatz oder Ausgleich erfolgt, insbesondere durch die Schaffung, Vergrösserung oder Revitalisierung von Biotopen, die Aufwertung von für die Moorlandschaft charakteristischen Elementen und Strukturen, die Verbesserung
-der nachhaltigen moor-und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV4.
+dort, wo eine Wiederherstellung nach Artikel 25a NHG nicht möglich oder
+für die Erreichung der Schutzziele unverhältnismässig ist, angemessener Ersatz oder Ausgleich erfolgt, insbesondere durch die Schaffung, Vergrösserung oder Revitalisierung von Biotopen, die Aufwertung von für die Moorlandschaft charakteristischen Elementen und Strukturen, die Verbesserung
+der nachhaltigen moor- und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV3.
 
 Art. 6
 
@@ -188,8 +187,7 @@ Art. 8
 
 Behebung von Beeinträchtigungen
 
-Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei
-jeder sich bietenden Gelegenheit soweit als möglich behoben werden.
+Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei jeder sich bietenden Gelegenheit soweit als möglich behoben werden.
 Art. 9
 
 Pflichten des Bundes
@@ -208,10 +206,7 @@ Solange die Kantone die nach Artikel 3 Absatz 1 und Artikel 5 erforderlichen Mas
 Bericht über den Stand des Moorlandschaftsschutzes auf ihrem Gebiet.
 
 3
-4
 
-Fassung gemäss Ziff. III der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1869).
 SR 451.1
 
 3
@@ -229,14 +224,14 @@ Leistungen des Bundes
 dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
-dieser Verordnung richten sich nach Artikel 22 NHV5 .
+dieser Verordnung richten sich nach Artikel 22 NHV4 .
 Art. 12
 
 Änderung bisherigen Rechts
 
-Die Öko-Beitragsverordnung vom 24. Januar 19966 wird wie folgt geändert:
+Die Öko-Beitragsverordnung vom 24. Januar 19965 wird wie folgt geändert:
 Art. 7 Abs. 3
-...
+...6
 Art. 13
 
 Übergangsbestimmung
@@ -254,6 +249,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
+4
 5
 6
 7
@@ -261,162 +257,152 @@ Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 4
 
 SR 451.1
-[AS 1996 1007 1842 Art. 12, 1997 2458 Art. 35. AS 1999 295 Art. 6 Bst. b]
+SR 910.132
+Text eingefügt in der genannten V.
 SR 451.1
 
 451.35
 
 Moorlandschaftsverordnung
 
-Anhang 1
+Anhang 18
 (Art. 1)
 
-Liste der Moorlandschaften von besonderer Schönheit und von
-nationaler Bedeutung
+Liste der Moorlandschaften von besonderer Schönheit
+und von nationaler Bedeutung
 Nr.
 
 Lokalität
 
-Kanton(e)
-
 Gemeinde(n)
 
-1
-
-Rothenthurm
-
-ZG, SZ
-
-Einsiedeln, Feusisberg, Oberägeri,
-Rothenthurm
+1996
 
 2
 
-Les Ponts-de-Martel
-
-NE
-
-Brot-Plamboz, Les Ponts-deMartel, Noiraigue, Travers
-
-3
-
-Schwantenau
-
-SZ
-
-Einsiedeln
-
-5
-
-Pfäffikersee
-
-ZH
-
-Fehraltorf, Pfäffikon, Seegräben,
-Wetzikon
+1996
 
 6
-
-Zugerberg
-
-ZG
-
-Walchwil, Zug
-
 7
-
-Etang de la Gruère
-
-JU, BE
-
-Le Bémont, Montfaucon,
-Saignelégier, Tramelan
-
 8
-
-Hinter Höhi
-
-SG
-
-Amden, Nesslau
-
 9
+10
+11
+12
+13
 
-La Vraconnaz
+15
 
-VD
+16
+19
+21
+22
+25
+27
 
-Sainte-Croix
-
-10 Breitried/Unteriberg
-
+ZG, SZ Einsiedeln, Feusisberg,
+Oberägeri, Rothenthurm
+Les Ponts-de-Martel
+NE
+Brot-Plamboz, Les Pontsde-Martel, Noiraigue,
+Travers
+Schwantenau
 SZ
-
-Einsiedeln, Unteriberg
-
-11 Chaltenbrunnen
-
-BE
-
-Meiringen, Schattenhalb
-
-12 La Chaux-des-Breuleux
-
-JU, BE
-
-La Chaux-des-Breuleux, MontTramelan, Saignelégier, Tramelan
-
-13 Habkern/Sörenberg
-
-LU, BE
-
-Beatenberg, Eriz, Flühli, Habkern,
-Horrenbach-Buchen, Niederried bei
-Interlaken, Oberried am Brienzersee,
-Schangnau
-
-15 Glaubenberg
-
-OW, LU
-
-Alpnach, Entlebuch, Flühli, Giswil,
-Hasle, Sarnen, Schüpfheim,
-Schwarzenberg
-
-16 Bellelay
-
-BE
-
-Châtelat, Saicourt
-
-19 Lauenensee
-
-BE
-
-Gsteig, Lauenen
-
-21 Vallée de Joux
-
-VD8
-
-L'Abbaye, Le Chenit
-
-22 Gamperfin
-
+Einsiedeln
+Pfäffikersee
+ZH
+Fehraltorf, Pfäffikon,
+Seegräben, Wetzikon
+Zugerberg
+ZG
+Walchwil, Zug
+Etang de la Gruère
+JU, BE Le Bémont, Montfaucon,
+Saignelégier, Tramelan
+Hinter Höhi
 SG
-
-Grabs
-
-25 Ibergeregg
-
+Amden, Nesslau
+La Vraconnaz
+VD
+Sainte-Croix
+Breitried/Unteriberg
 SZ
+Einsiedeln, Unteriberg
+Chaltenbrunnen
+BE
+Meiringen, Schattenhalb
+La Chaux-des-Breuleux JU, BE La Chaux-des-Breuleux,
+Mont-Tramelan,
+Saignelégier, Tramelan
+Habkern/Sörenberg
+LU, BE Beatenberg, Eriz, Flühli,
+Habkern, HorrenbachBuchen, Niederried bei
+Interlaken, Oberried am
+Brienzersee, Schangnau
+Glaubenberg
+OW, LU Alpnach, Entlebuch,
+Flühli, Giswil, Hasle,
+Sarnen, Schüpfheim,
+Schwarzenberg
+Bellelay
+BE
+Châtelat, Saicourt
+Lauenensee
+BE
+Gsteig, Lauenen
+Vallée de Joux
+VD
+L'Abbaye, Le Chenit
+Gamperfin
+SG
+Grabs
+Ibergeregg
+SZ
+Alpthal, Einsiedeln,
+Oberiberg, Schwyz,
+Unteriberg
+Les Pontins
+BE
+Saint-Imier, Sonvilier
 
-Alpthal, Einsiedeln, Oberiberg,
-Schwyz, Unteriberg
+Aufnahme
+
+1 Rothenthurm
+
+3
+5
 
 8
 
-AS 1996 2448
+Kanton(e)
+
+Revision
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1966
+1996
+
+1996
+
+1996
+1996
+1996
+1996
+1996
+
+2001
+
+1996
+
+Fassung gemäss Ziff. I 1 der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001 (AS 2001
+1894).
 
 5
 
@@ -426,166 +412,166 @@ Nr.
 
 Lokalität
 
+33 Les Gurles
+35
+37
+38
+39
+45
+53
+55
+56
+59
+62
+
+66
+88
+93
+94
+98
+99
+105
+106
+109
+110
+118
+119
+132
+163
+189
+6
+
 Natur- und Heimatschutz
 
 Kanton(e)
 
+FR
+
 Gemeinde(n)
 
-27 Les Pontins
-
-BE
-
-Saint-Imier, Sonvilier
-
-33 Les Gurles
-
-FR
-
-Grangettes, Marsens, Maules, Riaz,
-Romanens
-
-35 La Chaux-d’Abel
-
-BE, JU
-
-Le Noirmont, Les Bois, Muriaux,
-Saint-Imier, Sonvilier
-
-37 Hirzel
-
+Grangettes, Marsens,
+Maules, Riaz, Romanens
+La Chaux-d’Abel
+BE, JU Le Noirmont, Les Bois,
+Muriaux, Saint-Imier,
+Sonvilier
+Hirzel
 ZH
-
 Hirzel, Horgen, Schönenberg, Wädenswil
-
-38 Rotmoos/Eriz
-
+Rotmoos/Eriz
 BE
-
 Eriz, Horrenbach-Buchen,
 Schangnau, Sigriswil
-
-39 Lac de Lussy
-
+Lac de Lussy
 FR
-
-Châtel-Saint-Denis, Remaufens
-
-45 God da Staz/Stazerwald
-
+Châtel-Saint-Denis,
+Remaufens
+God da Staz/Stazerwald GR
+Celerina/Schlarigna,
+St. Moritz
+San Bernardino
 GR
-
-Celerina/Schlarigna, St. Moritz
-
-53 San Bernardino
-
-GR
-
 Hinterrhein, Mesocco
-
-55 Schwändital
-
+Schwändital
 GL
-
 Näfels, Oberurnen
-
-56 Alp Nadéls
-
+Alp Nadéls
 GR
-
 Trun
-
-59 Wolzenalp
-
+Wolzenalp
 SG
-
 Ebnat-Kappel, Nesslau
-
-62 Schwägalp
-
-SG, AR,
+Schwägalp
+SG, AR, Alt St. Johann, Gonten,
 AI
-
-Alt St. Johann, Gonten, Hundwil,
-Krummenau, Nesslau, Schwende,
-Stein, Urnäsch
-
-66 Chellen
-
+Hundwil, Krummenau,
+Nesslau, Schwende, Stein,
+Urnäsch
+Chellen
 SG
-
 Ebnat-Kappel, Hemberg,
 Krummenau, Wattwil
-
-88 Creux du Croue
-
+Creux du Croue
 VD
-
 Arzier
-
-93 Le Niremont
-
+Le Niremont
 FR
-
-Châtel-Saint-Denis, Semsales
-
-94 La Brévine
-
+Châtel-Saint-Denis,
+Semsales
+La Brévine
 NE
-
-La Brévine, La Chaux-du-Milieu,
-Le Cerneux-Péquignot
-
-98 Klein Entlen
-
+La Brévine, La Chaux-duMilieu, Le CerneuxPéquignot
+Klein Entlen
 LU
-
-Entlebuch, Flühli, Hasle, Schüpfheim
-
-99 Col des Mosses/
-La Lécherette
-
+Entlebuch, Flühli, Hasle,
+Schüpfheim
+Col des Mosses/
 VD
-
-Château-d'Øx, Ormont-Dessous
-
-105 Unterägeri
-
+Château-d'Oex, OrmontLa Lécherette
+Dessous
+Unterägeri
 ZG
-
 Unterägeri, Zug
-
-106 Wetzikon/Hinwil
-
+Wetzikon/Hinwil
 ZH
-
-Dürnten, Gossau, Hinwil, Wetzikon
-
-109 Furner Berg
-
+Dürnten, Gossau, Hinwil,
+Wetzikon
+Furner Berg
 GR
-
 Furna, Jenaz, Schiers
-
-110 Fulensee
-
+Fulensee
 UR
-
 Erstfeld
-
-118 Sparenmoos/Neuenberg
-
-BE
-
+Sparenmoos/Neuenberg BE
 Boltigen, Zweisimmen
-
-119 Haslerberg/Betelberg
-
+Haslerberg/Betelberg
 BE
-
 Lauenen, Lenk
+Unter Hüttenbüel
+SG
+Ebnat-Kappel, Gommiswald, Rieden, Wattwil
+Gurnigel/Gantrisch
+BE
+Blumenstein, Guggisberg,
+Rüeggisberg, Rüschegg,
+Rüti bei Riggisberg
+Lucomagno/Dötra
+TI
+Olivone
 
-6
+Aufnahme
+
+Revision
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
+2001
 
 451.35
 
@@ -597,165 +583,197 @@ Lokalität
 
 Kanton(e)
 
-Gemeinde(n)
+204
+217
+226
+227
+232
+235
+251
 
-132 Unter Hüttenbüel
-
-SG
-
-Ebnat-Kappel, Gommiswald,
-Rieden, Wattwil
-
-163 Gurnigel/Gantrisch
-
-BE
-
-Blumenstein, Guggisberg,
-Rüeggisberg, Rüschegg, Rüti bei
-Riggisberg
-
-189 Lucomagno/Dötra
-
-TI
-
-Olivone
-
-204 Göscheneralp
+Göscheneralp
+Alp Flix
+Val Fenga
+Faninpass
+Oberbauen/Scheidegg
+Sägel/Lauerzersee
+Maschwander Allmend
 
 UR
-
 Göschenen
-
-217 Alp Flix
-
 GR
-
 Sur
-
-226 Val Fenga
-
 GR
-
 Ramosch, Sent
-
-227 Faninpass
-
 GR
-
 Fideris, Jenaz, Peist
-
-232 Oberbauen/Scheidegg
-
-NW, UR
-
-Emmetten, Seelisberg
-
-235 Sägel/Lauerzersee
-
+NW, UR Emmetten, Seelisberg
 SZ
-
 Arth, Lauerz, Steinen
-
-251 Maschwander Allmend
-
-ZG, ZH
-
-Cham, Hünenberg, Maschwanden,
-Obfelden
+ZG, ZH Cham, Hünenberg,
+Maschwanden, Obfelden
+TI
+Cadenazzo, Cugnasco,
+Giubiasco, Gordola, Gudo,
+Locarno, Magadino,
+S. Antonino, Sementina
+GR
+Bivio
+GR
+Scuol, Valchava
+BE
+Erlach, Twann
+BE
+Allmendingen, Belp, Muri
+bei Bern, Rubigen
+VD
+Noville
+VD
+Apples, Ballens, Mollens,
+Montricher, Pampigny
+VS
+Nax
+GR
+Tujetsch
+SG
+Mels
+GR
+Luzein
+VS
+Binn
+SG
+Alt St. Johann, Amden
+TI
+Osco, Quinto
+TI
+Isone, Medeglia,
+Robasacco
+BE
+Amsoldingen, Höfen,
+Thierachern, Uebeschi
+BE
+St. Stephan
+TI
+Fusio
+SZ
+Freienbach
+UR, GL Linthal, Spiringen
+GR
+Flims
+GR
+Mon, Salouf, Stierva
+GR
+Casti-Wergenstein
+GR
+Tschierv
+GR
+Poschiavo
+LU
+Escholzmatt, Flühli, Marbach
+ZH
+Dielsdorf, Hochfelden,
+Höri, Neerach, Niederglatt,
+Niederhasli, Stadel,
+Steinmaur
 
 260 Piano di Magadino
 
-TI
+263
+265
+275
+280
 
-Cadenazzo, Cugnasco, Giubiasco,
-Gordola, Gudo, Locarno,
-Magadino, S. Antonio, Sementina
-
-263 Val da Sett
-
-GR
-
-Bivio
-
-265 Tamangur
-
-GR
-
-Scuol, Valchava
-
-275 Petersinsel
-
-BE
-
-Erlach, Twann
-
-280 Aare/Giessen
-
-BE
-
-Allmendingen, Belp, Muri bei Bern,
-Rubigen
+Val da Sett
+Tamangur
+Petersinsel
+Aare/Giessen
 
 289 Les Grangettes
-
-VD
-
-Noville
-
 296 Le Marais des Monod
+302
+315
+319
+320
+322
+324
+325
+326
 
-VD
+Val de Réchy
+Maighels
+Riet/Tamons
+Tratza-Pany
+Albrun
+Vorder Höhi
+Alpe di Chièra
+Monti di Medeglia
 
-Apples, Ballens, Mollens,
-Montricher, Pampigny
+336 Amsoldingen
+339
+347
+351
+357
+359
+364
+365
+368
+369
+370
 
-302 Val de Réchy
+Albrist
+Alpe Zaria
+Frauenwinkel
+Urnerboden
+Plaun Segnas Sut
+Alp da Stierva
+Alp Anarosa
+Buffalora
+Plan da San Franzesch
+Hilferenpass
 
-VS
+378 Neeracher Ried
 
-Nax
+Gemeinde(n)
 
-315 Maighels
+Aufnahme
 
-GR
+Revision
 
-Tujetsch
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
 
-319 Riet/Tamons
-
-SG
-
-Mels
-
-320 Tratza-Pany
-
-GR
-
-Luzein
-
-322 Albrun
-
-VS
-
-Binn
-
-324 Vorder Höhi
-
-SG
-
-Alt St. Johann, Amden
-
-325 Alpe di Chièra
-
-TI
-
-Osco, Quinto
-
-326 Monti di Medeglia
-
-TI
-
-Isone, Medeglia, Robasacco
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
 
 7
 
@@ -765,166 +783,90 @@ Nr.
 
 Lokalität
 
+385 Lützelsee
+387
+390
+391
+414
+
+Gräppelen
+Bachsee
+Grosse Scheidegg
+Durannapass
+
+416 Grande Cariçaie
+
+419 Steingletscher
+420 Fänerenspitz
+421 Val da Campasc/
+Passo del Bernina
+
+8
+
 Natur- und Heimatschutz
 
 Kanton(e)
 
+ZH
+
 Gemeinde(n)
 
-336 Amsoldingen
-
-BE
-
-Amsoldingen, Höfen, Thierachern,
-Uebeschi
-
-339 Albrist
-
-BE
-
-St. Stephan
-
-347 Alpe Zaria
-
-TI
-
-Fusio
-
-351 Frauenwinkel
-
-SZ
-
-Freienbach
-
-357 Urnerboden
-
-UR, GL
-
-Linthal, Spiringen
-
-359 Plaun Segnas Sut
-
-GR
-
-Flims
-
-364 Alp da Stierva
-
-GR
-
-Mon, Salouf, Stierva
-
-365 Alp Anarosa
-
-GR
-
-Casti-Wergenstein
-
-368 Buffalora
-
-GR
-
-Tschierv
-
-369 Plan da San Franzesch
-
-GR
-
-Poschiavo
-
-370 Hilferenpass
-
-LU
-
-Escholzmatt, Flühli, Marbach
-
-378 Neeracher Ried
-
-ZH
-
-Dielsdorf, Hochfelden, Höri,
-Neerach, Niederglatt, Niederhasli,
-Stadel, Steinmaur
-
-385 Lützelsee
-
-ZH
-
-Bubikon, Gossau, Grüningen,
-Hombrechtikon, Stäfa
-
-387 Gräppelen
-
+Bubikon, Gossau, Grüningen, Hombrechtikon, Stäfa
 SG
-
 Alt St. Johann
-
-390 Bachsee
-
 BE
-
 Grindelwald
-
-391 Grosse Scheidegg
-
 BE
-
 Grindelwald
-
-414 Durannapass
-
 GR
-
-Conters im Prättigau, Langwies
-
-416 Grande Cariçaie
-
-VD, FR,
-BE, NE
-
-Autavaux, Chabrey, Champmartin,
-Cheseaux-Noréaz, Chevroux,
-Cheyres, Châbles, Cudrefin, Delley,
-Estavayer-le-Lac, Font, Forel,
-Gampelen, Gletterens, Haut-Vully,
-Ins, Marin-Epagnier, Portalban,
-Yverdon-les-Bains, Yvonand
-
-419 Steingletscher
-
+Conters im Prättigau,
+Langwies
+VD, FR, Autavaux, Chabrey,
+BE, NE Champmartin, CheseauxNoréaz, Chevroux, Cheyres, Châbles, Cudrefin,
+Delley, Estavayer-le-Lac,
+Font, Forel, Gampelen,
+Gletterens, Haut-Vully,
+Ins, Marin-Epagnier, Portalban, Yverdon-les-Bains,
+Yvonand
 BE
-
 Gadmen
-
-420 Fänerenspitz
-
-AI, SG
-
-Altstätten, Oberriet, Rüte
-
-421 Val da Campasc/
-Passo del Bernina
-
+AI, SG Altstätten, Oberriet, Rüte
 GR
-
 Poschiavo
 
-8
+Aufnahme
+
+Revision
+
+1996
+1996
+1996
+1996
+1996
+1996
+
+1996
+1996
+1996
+
+2001
 
 Moorlandschaftsverordnung
 
 451.35
 
-Anhang 2
+Anhang 29
 (Art. 2 und 4)
 
 Umschreibung der Moorlandschaften von besonderer Schönheit
-und von nationaler Bedeutung9
+und von nationaler Bedeutung
 
 9
 
-Der Text dieses Anhanges wird in der AS nicht veröffentlicht. Nach Art. 2 Abs. 2 kann er
-jederzeit bei der BK, beim Bundesamt und bei den Kantonen eingesehen werden.
+Der Text des Anhangs und seiner Änderung wird in der AS nicht veröffentlicht
+(AS 1996 1847, 2001 1894). Der Text kann nach Artikel 2 Absatz 2 jederzeit bei der
+Bundeskanzlei, beim Bundesamt für Umwelt, Wald und Landschaft und bei den
+Kantonen eingesehen werden.
 
 9
 
@@ -965,7 +907,7 @@ lockere Wald aus Arven, Föhren, Lärchen und Birken am Ufer des Grimselsees, de
 als Urwald bezeichnet werden kann. Der Arvenwald gilt als der schönste des Berner
 Oberlands und prägt zusammen mit den Rundhöckern und den Mooren ein besonders malerisches Gebiet.
 Die Moorlandschaft ist reich an kleinen Bächen, welche sich durch Moore schlängeln und in kleine vermoorte Tümpel münden; beim Überfliessen der Rundhöcker
-bilden sie vielerorts Wasserfälle. Im allgemeinen werden die Bäche von Hochstau10
+bilden sie vielerorts Wasserfälle. Im allgemeinen werden die Bäche von Hochstaudenfluren und Gehölzen aus Erlen und Birken begleitet. Ein beeindruckender Was10
 
 10
 
@@ -976,7 +918,7 @@ Moorlandschaftsverordnung
 
 451.35
 
-denfluren und Gehölzen aus Erlen und Birken begleitet. Ein beeindruckender Wasserfall stürzt über die Felsen von Jüchli und ergiesst sich in den Grimselsee; es ist
+serfall stürzt über die Felsen von Jüchli und ergiesst sich in den Grimselsee; es ist
 Wasser aus dem benachbarten Bächlital, das zur Speisung des Stausees umgeleitet
 wird.
 Die Moorlandschaft ist weitgehend frei von baulichen Beeinträchtigungen. Insbesondere der Hang oberhalb des Grimselsees ist unberührt; nur ein mit Granitplatten
