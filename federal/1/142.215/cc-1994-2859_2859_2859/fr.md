@@ -4,8 +4,8 @@ sr: "142.215"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859"
 title: "Ordonnance du 23 novembre 1994 sur le Registre central des étrangers (Ordonnance RCE)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20020101-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le Registre central des étrangers
 142.215
 
 (Ordonnance RCE)
-du 23 novembre 1994 (Etat le 28 décembre 2001)
+du 23 novembre 1994 (Etat le 16 juillet 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 22b à 22g, ainsi que 25b et 25c, de la loi fédérale du 26 mars 1931
@@ -39,11 +39,11 @@ Tâches
 
 1 Le RCE permet:
 
-a.
-
-la gestion automatisée et le contrôle des conditions d’entrée et de résidence
-des étrangers conformément aux dispositions de la LSEE;
-
+a.4 la gestion automatisée et le contrôle des conditions d’entrée et de résidence
+des étrangers conformément aux dispositions de la LSEE, de l’accord du
+21 juin 1999 entre la Communauté européenne et ses Etats membres, d’une
+part, et la Confédération suisse, d’autre part, sur la libre circulation des personnes5 ainsi que conformément aux dispositions de l’accord du 21 juin
+2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange6;
 b.
 
 l’établissement automatisé des mesures d’éloignement;
@@ -62,14 +62,6 @@ a.
 
 un système d’élaboration et de contrôle automatisé des visas (EVA);
 
-b.
-
-un système de gestion électronique des dossiers personnels, de l’information
-et de la documentation (EPOS).
-
-3 La recherche dans le RCE induit une consultation directe (on-line) de la banque de
-données RIPOL. Lors de l’élaboration de visas par le système EVA, cette consultation s’étend à la banque de données AUPER.
-
 RO 1994 2859
 1
 RS 142.20
@@ -77,12 +69,27 @@ RS 142.20
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 3
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+4
+Nouvelle teneur selon l'art. 35 ch. 3 de l'O du 22 mai 2002 sur l’introduction de la libre
+circulation des personnes (RS 142.203).
+5
+RS 0.142.112.681
+6
+RS 0.632.31
 
 1
 
 142.215
 
+b.
+
 Droit de cité. Etablissement. Séjour
+
+un système de gestion électronique des dossiers personnels, de l’information
+et de la documentation (EPOS).
+
+3 La recherche dans le RCE induit une consultation directe (on-line) de la banque de
+données RIPOL. Lors de l’élaboration de visas par le système EVA, cette consultation s’étend à la banque de données AUPER.
 
 Section 2
 
@@ -110,7 +117,7 @@ c.
 
 entrée et séjour en Suisse, départ de Suisse;
 
-d.4 déclarations de garantie ainsi que nom et adresse des garants;
+d.7 déclarations de garantie ainsi que nom et adresse des garants;
 e.
 
 activité exercée, employeur;
@@ -123,7 +130,7 @@ g.
 
 remarques type;
 
-h.5
+h.8
 
 parents nourriciers.
 
@@ -136,8 +143,8 @@ Annonce de données personnelles par les cantons et les communes
 
 1 Les cantons et les communes annoncent sans tarder au RCE:
 
-4
-5
+7
+8
 
 2
 
@@ -158,10 +165,14 @@ d.
 
 les licenciements annoncés par l’employeur;
 
-e.
+Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+Introduite par le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
 
-l’arrivée et le départ d’étrangers;
+Registre central des étrangers
 
+142.215
+
+e.9 l’arrivée et le départ d’étrangers, ainsi que leur changement de domicile;
 f.
 
 les autorisations d’établissement nouvellement octroyées;
@@ -183,19 +194,12 @@ k.
 
 les naturalisations ordinaires et les constatations du droit de cité;
 
-Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-Introduite par le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
-
-Registre central des étrangers
-
 l.
-
-142.215
 
 les changements et les rectifications d’identité;
 
-m.6 les autorisations habilitant à délivrer un visa, les visas de retour, les modifications de visa;
-n.7 les assurances d’autorisation de séjour.
+m.10 les autorisations habilitant à délivrer un visa, les visas de retour, les modifications de visa;
+n.11 les assurances d’autorisation de séjour.
 2 Les autorités cantonales et communales du marché du travail annoncent réguliè-
 
 rement les données suivantes au RCE:
@@ -213,18 +217,21 @@ Annonce de données personnelles par d’autres services
 
 1 Le RCE reçoit:
 
-...8
+...12
 
 a.
 
-b.9 de l’Office fédéral des réfugiés, régulièrement, les données personnelles
+b.13 de l’Office fédéral
+
+des réfugiés, régulièrement, les données personnelles
 concernant les réfugiés reconnus et ceux ayant perdu leur statut, de même
 que les données personnelles nécessaires à l’établissement des livrets pour
 les requérants d’asile, les étrangers admis provisoirement et les personnes à
 protéger;
+
 c.
 
-...10
+...14
 
 d.
 
@@ -232,45 +239,46 @@ de l’Office fédéral de la statistique les numéros du REE des entreprises et
 des établissements avec l’indication de la branche économique à laquelle ils
 appartiennent;
 
-e.11 de la Direction politique du Département fédéral des affaires étrangères et
+e.15 de la Direction politique du Département fédéral des affaires étrangères et
 des représentations suisses à l’étranger, conformément aux directives de
 l’office fédéral, les données relatives aux visas délivrés pour autant que ces
 données soient nécessaires à l’exécution des tâches prescrites par la LSEE;
-f.
 
-des postes-frontière, conformément aux directives de l’office fédéral, les
-données personnelles sur les refoulements et les visas exceptionnels délivrés;
-
-g.12 des autorités fédérales et cantonales compétentes des listes d’étrangers pour
-lesquels un examen approfondi d’une éventuelle demande d’entrée et de séjour est nécessaire.
-2 L’office fédéral peut également recueillir des informations sur les étrangers qui ne
-
-s’acquittent pas de leur obligations de droit public ou de leurs dettes alimentaires
-lorsqu’ils ont quitté la Suisse ou n’y ont aucun lieu de résidence connu.
-
-6
-7
-8
 9
 10
 11
 12
+13
+14
+15
 
+Nouvelle teneur selon l’art. 35 ch. 3 de l’O du 22 mai 2002 sur l’introduction de la libre
+circulation des personnes (RS 142.203).
 Introduite par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Introduite par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Abrogée par le ch. I de l’O du 21 nov. 2001 (RO 2001 3184).
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Abrogée par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-Introduite par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 
 3
 
 142.215
 
-Art. 6
+f.
 
 Droit de cité. Etablissement. Séjour
+
+des postes-frontière, conformément aux directives de l’office fédéral, les
+données personnelles sur les refoulements et les visas exceptionnels délivrés;
+
+g.16 des autorités fédérales et cantonales compétentes des listes d’étrangers pour
+lesquels un examen approfondi d’une éventuelle demande d’entrée et de séjour est nécessaire.
+2 L’office fédéral peut également recueillir des informations sur les étrangers qui ne
+s’acquittent pas de leur obligations de droit public ou de leurs dettes alimentaires
+lorsqu’ils ont quitté la Suisse ou n’y ont aucun lieu de résidence connu.
+
+Art. 6
 
 Procédure d’annonce
 
@@ -296,7 +304,7 @@ elles doivent être vérifiées avant leur transmission (tests de plausibilité)
 3 L’office fédéral édicte des directives relatives à la communication des données per-
 
 sonnelles par les instances fédérales, les cantons et les communes ainsi que par les
-représentations suisses à l’étranger et les postes-frontière;13 il approuve les formulaires d’annonce de données. Les instances fédérales, les cantons et les communes sont
+représentations suisses à l’étranger et les postes-frontière;17 il approuve les formulaires d’annonce de données. Les instances fédérales, les cantons et les communes sont
 consultés lors de la procédure d’annonce des données.
 
 Section 3
@@ -308,6 +316,12 @@ Communication par procédure d’appel
 1 Conformément aux tâches prescrites par la LSEE, l’office fédéral communique les
 
 données personnelles selon une procédure d’appel:
+
+16
+17
+
+4
+
 a.
 
 aux autorités cantonales et communales de police des étrangers pour ce qui
@@ -317,34 +331,23 @@ b.
 
 au Service des recours du Département fédéral de justice et police (Département, DFJP) pour l’instruction des recours;
 
-c.14 aux autorités cantonales et communales du marché du travail pour l’accomplissement de leurs tâches en application de l’ordonnance du 6 octobre 1986
-limitant le nombre des étrangers15;
-d.
-
-aux postes-frontière pour le contrôle des personnes à la frontière et l’octroi
-de visas exceptionnels;
-
-e.16 à la Direction politique du Département fédéral des affaires étrangères et aux
-représentations suisses à l’étranger pour l’élaboration et le contrôle automatisé des visas.
-2 A d’autres fins, l’office fédéral communique des données personnelles par procé-
-
-dure d’appel:
-
-13
-14
-15
-16
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-RS 823.21
+Introduite par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 
 Registre central des étrangers
 
 142.215
+
+c.18 aux autorités cantonales et communales du marché du travail pour l’accomplissement de leurs tâches en application de l’ordonnance du 6 octobre 1986
+limitant le nombre des étrangers19;
+d.
+
+aux postes-frontière pour le contrôle des personnes à la frontière et l’octroi
+de visas exceptionnels;
+
+e.20 à la Direction politique du Département fédéral des affaires étrangères et aux
+représentations suisses à l’étranger pour l’élaboration et le contrôle automatisé des visas.
+2 A d’autres fins, l’office fédéral communique des données personnelles par procédure d’appel:
 
 a.
 
@@ -359,39 +362,35 @@ des prestations auxquelles ils ont droit;
 c.
 
 à l’Office fédéral des réfugiés pour l’accomplissement de ses tâches au sens
-de la loi du 5 octobre 1979 sur l’asile17 et de la LSEE;
+de la loi du 5 octobre 1979 sur l’asile21 et de la LSEE;
 
 d.
 
 aux autorités cantonales et communales de police pour leurs tâches de contrôle en matière de police des étrangers de même que pour l’identification
 des personnes lors des enquêtes de la police de la sûreté et de la police criminelle;
 
-e.18 à la Commission suisse de recours en matière d’asile pour l’encaissement
+e.22 à la Commission suisse de recours en matière d’asile pour l’encaissement
 des frais de procédure;
-f.19 à l’Office fédéral de la police:
+f.23 à l’Office fédéral de la police:
 1. au Service des étrangers, pour les enquêtes de la police préventive, en
 particulier pour ce qui concerne les interdictions d’entrée et les expulsions décidées pour sauvegarder la sûreté intérieure et extérieure de la
 Suisse,
 2. au service chargé de la gestion du RIPOL, exclusivement pour
 l’identification des personnes dans le cadre du contrôle des saisies
-RIPOL au sens de l’ordonnance du 19 juin 1995 sur le système de recherches informatisées de police20,
-3. aux services chargés de la permanence en matière de correspondance
-Interpol, exclusivement pour l’identification des personnes, dans le cadre de tâches relatives à l’échange intercantonal et international
-d’informations policières,
-4. aux services compétents de la Police judiciaire fédérale, exclusivement
-pour l’identification des personnes dans le cadre de l’entraide administrative, ainsi que lors d’enquêtes de la police de sûreté et de la police
-judiciaire,
-5. au service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches concernant la résidence de personnes,
-6. au service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’ordonnance du 21 novembre 2001 sur le
-traitement des données signalétiques21;
-
-17
+RIPOL au sens de l’ordonnance du 19 juin 1995 sur le système de recherches informatisées de police24,
 
 18
 19
 20
 21
 
+22
+23
+24
+
+Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+RS 823.21
+Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 [RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1
 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262
 art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31).
@@ -399,7 +398,6 @@ Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3184).
 RS 172.213.61
-RS 361.3
 
 5
 
@@ -407,7 +405,25 @@ RS 361.3
 
 Droit de cité. Etablissement. Séjour
 
-g.22 à la Division de l’entraide judiciaire internationale de l’Office fédéral de la
+3.
+
+aux services chargés de la permanence en matière de correspondance
+Interpol, exclusivement pour l’identification des personnes, dans le cadre de tâches relatives à l’échange intercantonal et international
+d’informations policières,
+aux services compétents de la Police judiciaire fédérale, exclusivement
+pour l’identification des personnes dans le cadre de l’entraide administrative, ainsi que lors d’enquêtes de la police de sûreté et de la police
+judiciaire,
+au service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches concernant la résidence de personnes,
+au service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’ordonnance du 21 novembre 2001 sur le
+traitement des données signalétiques25;
+
+4.
+
+5.
+
+6.
+
+g.26 à la Division de l’entraide judiciaire internationale de l’Office fédéral de la
 justice, exclusivement pour l’identification des personnes dans le cadre de la
 délégation de la poursuite et de l’exécution des peines, de procédures
 d’extradition et de l’entraide judiciaire et administrative.
@@ -421,48 +437,47 @@ Art. 8
 Communication occasionnelle aux fins d’exécution des tâches
 prescrites par la LSEE
 
-1 Dans des cas particuliers, l’office fédéral communique aux autorités de la Confédé-
-
-ration, des cantons et des communes les données personnelles sur les étrangers dont
+1 Dans des cas particuliers, l’office fédéral communique aux autorités de la Confédération, des cantons et des communes les données personnelles sur les étrangers dont
 ils ont besoin pour accomplir les tâches prescrites par la LSEE.
 2 Lorsque leurs tâches l’exigent, des données personnelles sur les étrangers peuvent
 être communiquées aux autorités, aux particuliers ou à des organisations privées.
-
 3 Il peut communiquer de cas en cas, par le système EVA, des données personnelles
 
 à d’autres autorités fédérales ainsi qu’aux autorités cantonales de police des étrangers en vue d’obtenir des renseignements sur un étranger qui a déposé une demande
-d’entrée.23
+d’entrée.27
 Art. 9
 
 Communication occasionnelle à d’autres fins
 
 1 Dans des cas particuliers, l’office fédéral peut communiquer aux autorités de la
 
-Confédération, des cantons et des communes toutes données personnelles nécessaires à l’accomplissement de leurs tâches légales. L’office fédéral transmet aux personnes concernées les demandes de renseignements émanant d’autorités étrangères,
+Confédération, des cantons et des communes toutes données personnelles nécessaires à l’accomplissement de leurs tâches légales. L’office fédéral transmet aux per-
+
+25
+26
+27
+
+6
+
+RS 361.3
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3184).
+Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+
+Registre central des étrangers
+
+142.215
+
+sonnes concernées les demandes de renseignements émanant d’autorités étrangères,
 de particuliers ou d’organisations privées pour réponse éventuelle. En outre, il les
 rendra attentives au fait qu’il n’y a aucune obligation de répondre à ces requêtes et
 que l’office fédéral ne communiquera pas les renseignements demandés; l’al. 2 demeure réservé.
 2 Exceptionnellement, des données personnelles telles que l’adresse et le genre d’autorisation de séjour d’un étranger peuvent être communiquées à des autorités étrangères, à des particuliers et à des organisations privées lorsque le requérant rend vraisemblable que l’étranger concerné a refusé le renseignement afin de l’empêcher de
 faire valoir ses droits ou de sauvegarder d’autres intérêts dignes de protection; dans
 la mesure du possible, la personne concernée sera auparavant invitée à se prononcer.
-3 et 4...24
+3 et 4...28
 
-22
-23
-24
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3184).
-Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-Abrogés par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-
-Registre central des étrangers
-
-Art. 9a25
-
-142.215
+Art. 9a29
 
 Transfert des données en temps réel
 
@@ -478,7 +493,7 @@ concernant la sécurité informatique sont applicables par analogie. Les modalit
 fixées dans un contrat écrit.
 3 L’organe de contrôle cantonal prévu à l’art. 37, al. 2, de la loi fédérale du 19 juin
 
-1992 sur la protection des données26 (LPD) veille au respect de la protection des
+1992 sur la protection des données30 (LPD) veille au respect de la protection des
 données.
 Art. 10
 
@@ -488,11 +503,28 @@ nominatives d’étrangers
 1 L’office fédéral peut remettre aux autorités des listes de données personnelles sur
 
 des supports de données lorsque celles-ci sont directement utiles à l’accomplissement de leurs tâches légales et que l’emploi qu’elles en font répond à l’objectif fixé
-par la LSEE pour leur exploitation; l’art. 6, al. 1, LPD27, demeure réservé.
+par la LSEE pour leur exploitation; l’art. 6, al. 1, LPD31, demeure réservé.
 2 Il est interdit de remettre sur quelque support de données que ce soit des listes no-
 
 minatives d’étrangers aux particuliers ainsi qu’aux organisations privées.
+
+28
+29
+30
+31
+
+Abrogés par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+RS 235.1
+RS 235.1
+
+7
+
+142.215
+
 Art. 11
+
+Droit de cité. Etablissement. Séjour
 
 Données à des fins de planification, d’étude scientifique
 et de statistiques
@@ -505,11 +537,6 @@ l’évolution de cet effectif.
 2 Il peut communiquer des données personnelles rendues anonymes concernant les
 
 étrangers:
-
-25
-26
-27
-
 a.
 
 à des fins de planification, aux autorités et services officiels suisses ainsi
@@ -522,16 +549,6 @@ b.
 c.
 
 à des fins statistiques, à des services officiels suisses.
-
-Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-RS 235.1
-RS 235.1
-
-7
-
-142.215
-
-Droit de cité. Etablissement. Séjour
 
 3 Exceptionnellement, des données personnelles peuvent être communiquées à ces
 
@@ -568,7 +585,14 @@ Art. 13
 1 Les autorités cantonales de police des étrangers, les services officiels chargés de
 tenir pour les communes le contrôle des étrangers ainsi que tous les autres services
 officiels qui, en application de la LSEE, recueillent ou utilisent des données personnelles sur les étrangers ne peuvent les communiquer à d’autres autorités qu’à la condition que le secret de fonction et les prescriptions cantonales et communales sur la
-protection des données le permettent et que l’étranger ne soit pas lésé dans ses intérêts personnels dignes de protection.28
+
+8
+
+Registre central des étrangers
+
+142.215
+
+protection des données le permettent et que l’étranger ne soit pas lésé dans ses intérêts personnels dignes de protection.32
 2 En l’absence de disposition cantonale en matière de protection des données, les
 art. 8 à 10 s’appliquent par analogie pour la transmission de données personnelles
 du RCE par les autorités cantonales et communales.
@@ -577,23 +601,13 @@ les tâches qui leur sont imparties par la loi et est compatible avec la LSEE.
 4 L’art. 11, al. 2 et 3, s’appliquent par analogie à la communication de données à des
 fins de planification et à des fins scientifiques.
 
-28
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
-
-Registre central des étrangers
-
 Section 5
-
-142.215
 
 Statistiques
 
 Art. 14
 1 Dans le cadre de la LSEE et en accord avec l’Office fédéral de la statistique, l’office fédéral établit des statistiques périodiques sur les étrangers et en particulier sur
-les demandes de visa refusées.29
+les demandes de visa refusées.33
 2 Il communique aux autorités de la Confédération, des cantons et des communes les
 
 statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LSEE.
@@ -613,13 +627,22 @@ Section 6
 Contrôles
 
 Art. 15
-1 Avec l’aide du RCE, l’office fédéral contrôle périodiquement les autorisations dé-
-
-livrées et l’effectif des étrangers.
+1 Avec l’aide du RCE, l’office fédéral contrôle périodiquement les autorisations délivrées et l’effectif des étrangers.
 2 A cet effet, il fournit des listes d’étrangers et d’autorisations avec indication de
-
 leurs dates d’échéance, aux autorités cantonales de police des étrangers ainsi qu’aux
 services chargés du contrôle des étrangers dans les communes. Ces autorités collaborent aux travaux de contrôle.
+
+32
+33
+
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
+Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+
+9
+
+142.215
+
+Droit de cité. Etablissement. Séjour
 
 Section 7
 
@@ -632,20 +655,7 @@ Sécurité des données
 1 L’office fédéral, les autorités cantonales de police des étrangers, les services des
 
 communes chargées du contrôle des étrangers et les autres services collaborant avec
-le RCE prennent, chacun dans son secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données. L’office fédéral émet des prescriptions en matière de sécurité des données et se charge de la coordination en conformité avec les recommandations de l’Office fédéral de l’informatique et de la télécommunication30.
-
-29
-30
-
-Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-
-9
-
-142.215
-
-Droit de cité. Etablissement. Séjour
-
+le RCE prennent, chacun dans son secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données. L’office fédéral émet des prescriptions en matière de sécurité des données et se charge de la coordination en conformité avec les recommandations de l’Office fédéral de l’informatique et de la télécommunication34.
 2 Les données personnelles, les programmes et la documentation relative à ces pro-
 
 grammes doivent être protégés afin d’empêcher que des personnes non autorisées y
@@ -662,7 +672,7 @@ Conseiller à la protection des données
 
 Ce dernier veille à ce que l’exactitude et la sécurité des données soient régulièrement contrôlées.
 2 L’office fédéral règle les mesures organisationnelles et techniques à prendre pour
-éviter le traitement non autorisé des données et pour assurer la journalisation automatique du traitement des données.31
+éviter le traitement non autorisé des données et pour assurer la journalisation automatique du traitement des données.35
 
 Art. 18
 
@@ -683,39 +693,38 @@ après deux ans.
 3 Le nom des parents nourriciers est à remplacer par le nom de l’enfant dès que ce-
 
 lui-ci est connu; au plus tard un mois après l’obtention de l’annonce de l’adoption,
-toutes les données relatives à l’enfant et à ses parents nourriciers doivent être radiées
-du RCE.32
-4 Les données personnelles annoncées par l’Office fédéral des réfugiés conformément à l’art. 5, al. 1, let. b, en vue de l’établissement des livrets pour les requérants
-d’asile, les personnes admises provisoirement et les personnes à protéger ne doivent
-être accessibles aux utilisateurs du RCE que dans ce but et pour le prélèvement des
-taxes correspondantes.33
 
-31
-32
-33
+34
+35
 
 10
 
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-Introduit par le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
-Introduit par le ch. I de l’O du 4 déc. 1995 (RO 1996 194). Nouvelle teneur selon le ch. I
-de l’O du 17 fév. 1999 (RO 1999 1240).
 
 Registre central des étrangers
 
 142.215
 
+toutes les données relatives à l’enfant et à ses parents nourriciers doivent être radiées
+du RCE.36
+4 Les données personnelles annoncées par l’Office fédéral des réfugiés conformément à l’art. 5, al. 1, let. b, en vue de l’établissement des livrets pour les requérants
+d’asile, les personnes admises provisoirement et les personnes à protéger ne doivent
+être accessibles aux utilisateurs du RCE que dans ce but et pour le prélèvement des
+taxes correspondantes.37
 5 L’office fédéral propose aux Archives fédérales toutes les données destinées à la
 
-radiation, conformément à la loi fédérale du 26 juin 1998 sur l’archivage34. Il détruit
-les données que les Archives fédérales jugent sans valeur archivistique.35
+radiation, conformément à la loi fédérale du 26 juin 1998 sur l’archivage38. Il détruit
+les données que les Archives fédérales jugent sans valeur archivistique.39
 
 Section 8
 
 Taxes
 
 Art. 20
-1 L’office fédéral perçoit une taxe de 20 francs pour une demande d’adresse présentée par un particulier ou une organisation privée au sens de l’art. 9, al. 2.36
+1 L’office fédéral perçoit une taxe de 20 francs pour une demande d’adresse présen-
+
+tée par un particulier ou une organisation privée au sens de l’art. 9, al. 2.40
 2 Il perçoit une taxe couvrant ses frais:
 
 a.
@@ -729,10 +738,38 @@ lorsqu’il fournit des statistiques spéciales aux services cantonaux et commun
 
 3 Il peut exceptionnellement réduire ou remettre la taxe. Il règle les détails dans une
 
-directive.37
-4 Les dispositions générales du tarif des taxes LSEE du 20 mai 198738 sont applicables.39
+directive.41
+4 Les dispositions générales du tarif des taxes LSEE du 20 mai 198742 sont applica-
+
+bles.43
+
+36
+37
+38
+39
+40
+41
+42
+43
+
+Introduit par le ch. I de l’O du 4 déc. 1995 (RO 1996 194).
+Introduit par le ch. I de l’O du 4 déc. 1995 (RO 1996 194). Nouvelle teneur selon le ch. I
+de l’O du 17 fév. 1999 (RO 1999 1240).
+RS 152.1
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3184).
+Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+RS 142.241
+Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
+
+11
+
+142.215
 
 Section 9
+
+Droit de cité. Etablissement. Séjour
 
 Partage des frais et exigences techniques
 
@@ -746,27 +783,6 @@ frais d’installation et d’exploitation des lignes secondaires nécessaires s
 
 répondre aux prescriptions techniques des installations d’informatique de la Confédération. Le Département fixe les détails.
 
-34
-35
-36
-37
-38
-39
-
-RS 152.1
-Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3184).
-Nouvelle teneur selon le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-RS 142.241
-Introduit par le ch. I de l’O du 17 fév. 1999 (RO 1999 1240).
-
-11
-
-142.215
-
-Droit de cité. Etablissement. Séjour
-
 Section 10
 
 Dispositions finales
@@ -775,7 +791,7 @@ Art. 22
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 octobre 198240 sur le Registre central des étrangers est abrogée.
+L’ordonnance du 20 octobre 198244 sur le Registre central des étrangers est abrogée.
 Art. 23
 
 Dispositions transitoires
@@ -788,7 +804,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-40
+44
 
 12
 
@@ -798,7 +814,7 @@ Registre central des étrangers
 
 142.215
 
-Annexe41
+Annexe45
 (art. 3, al. 3)
 
 Liste des abréviations
@@ -859,7 +875,7 @@ Collaborateurs spécialisés
 – III:
 Service des dossiers
 
-41
+45
 
 Nouvelle teneur selon le ch. II de l’O du 17 fév. 1999 (RO 1999 1240). Mise à jour selon
 le ch. II de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3184).
