@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Ordonnance du 23 juin 1999 instituant des mesures à l'encontre de certaines personnes originaires de l'ancienne République fédérale de Yougoslavie"
 lang: "fr"
-version: "2000-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20001011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20001011-fr-pdf-a.pdf"
+version: "2000-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20001128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20001128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ de la République fédérale de Yougoslavie
 
 946.207
 
-du 23 juin 19991 (Etat le 7 novembre 2000)
+du 23 juin 19991 (Etat le 16 janvier 2001)
 
 Le Conseil fédéral suisse,
-vu l’art. 102, ch. 8, de la constitution fédérale2,
+vu l’art. 102, ch. 8, de la constitution2,3
 arrête:
 
 Art. 1
@@ -37,42 +37,31 @@ du matériel cité à l’annexe 1, susceptible d’être utilisé à des fins d
 également interdits.
 3 Les al. 1 et 2 ne s’appliquent que dans la mesure où la loi fédérale du 13 décembre
 
-1996 sur le contrôle des biens3, la loi fédérale du 13 décembre 1996 sur le matériel
-de guerre4 ainsi que leurs ordonnances d’application ne sont pas applicables.
-Art. 2
+1996 sur le contrôle des biens4, la loi fédérale du 13 décembre 1996 sur le matériel
+de guerre5 ainsi que leurs ordonnances d’application ne sont pas applicables.
+Art. 26
 
 Gel des avoirs et trafic de fonds
 
-1 Les avoirs appartenant aux autorités et personnes suivantes sont gelés:
-
-a.
-
-le gouvernement de la République fédérale de Yougoslavie;
-
-b.
-
-le gouvernement de la République de Serbie;
-
-c.
-
-les personnes morales, où qu’elles aient leur siège et où qu’elles déploient
-leur activité, qui sont directement ou indirectement contrôlées par les autorités mentionnées aux let. a et b;
-
-d.
-
-les personnes physiques qui agissent ou sont présumées agir au nom du gouvernement de la République fédérale de Yougoslavie ou du gouvernement
-de la République de Serbie, y compris celles qui sont mentionnées à
-l’annexe 2.
+1 Les avoirs des personnes physiques mentionnées à l’annexe 2 sont gelés.
+2 Il est interdit de fournir des fonds aux personnes physiques mentionnées à l’al. 1,
+ou d’en mettre, directement ou indirectement, à leur disposition.
+3 Le Secrétariat d’Etat à l’économie (seco) peut, pour des motifs humanitaires, autoriser le paiement d’avoirs visés par l’al. 1 ou 2.
 
 RO 1999 2224
 1
 Mise en vigueur par décision présidentielle du 15 juillet 1999
 2
-[RS 1 3]
+[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 184, al. 3 de la
+Constitution du 18 avril 1999 (RS 101).
 3
-RS 946.202
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 4
+RS 946.202
+5
 RS 514.51
+6
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 
 1
 
@@ -80,85 +69,13 @@ RS 514.51
 
 Commerce extérieur
 
-2 Il est interdit de fournir des fonds aux personnes physiques mentionnées à l'al. 1,
-
-let. d, ou d’en mettre, directement ou indirectement, à leur disposition.5
-2bis Les versements et la mise à disposition de fonds, directe ou indirecte, aux gou-
-
-vernements et personnes morales mentionnés à l’al. 1, let. a à c, sont admis à partir
-du 11 octobre 2000 à condition d’être effectués sur un compte ouvert spécialement à
-cet effet. 6
-3 Sont exceptés des dispositions des al. 1 et 2:
-
-a.
-
-le règlement de dépenses courantes, y compris les salaires du personnel local
-des missions diplomatiques, des représentations permanentes et des consulats du gouvernement de la République fédérale de Yougoslavie qui sont situés en Suisse;
-
-b.
-
-les paiements réguliers de salaires, de rémunérations et de loyers, dans la
-mesure où ces paiements sont effectués sur des comptes ouverts auprès de
-banques ou d’instituts financiers en Suisse;
-
-c.
-
-les paiements, en Suisse, d’impôts, de primes d’assurances obligatoires et
-d’émoluments pour des services d’utilité publique, y compris les services de
-télécommunication, du gaz, de l’eau et de l’électricité;
-
-d.
-
-le transfert de prestations de sécurité sociale et de prévoyance à des personnes physiques résidant dans la République fédérale de Yougoslavie, ainsi
-que le transfert d’autres versements destinés à sauvegarder des droits dans le
-domaine des assurances sociales;
-
-e.
-
-les paiements liés à des projets en faveur de la démocratisation ou à des activités humanitaires;
-
-f.
-
-les paiements en contrepartie de services essentiels de transit fournis par les
-gouvernements de la République fédérale de Yougoslavie ou de la République de Serbie, à condition qu’ils soient fournis aux tarifs habituels.
-
-4 Des versements prélevés sur des comptes bloqués et des transferts de biens en capital gelés peuvent être autorisés à titre exceptionnel s’ils servent à protéger des intérêts suisses. Le Secrétariat d’Etat à l’économie (seco) se prononce sur ces exceptions
-après avoir consulté les services compétents du Département fédéral des affaires
-étrangères et du Département fédéral des finances.
-
 Art. 37
 Art. 4
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
-
-5
-6
-7
-
-2
-
-gouvernement de la République fédérale de Yougoslavie: le gouvernement
-de la République fédérale de Yougoslavie, y compris ses autorités, ses servi-
-
-Nouvelle teneur selon le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
-Introduit par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
-Abrogé par le ch. I de l'O du 10 oct. 2000 (RO 2000 2589).
-
-Mesures à l'encontre de la République fédérale de Yougoslavie
-
-946.207
-
-ces et organes, les sociétés, entreprises, établissements et corporations qui
-sont sa propriété ou qu’il contrôle;
-b.
-
-gouvernement de la République de Serbie: le gouvernement de la République de Serbie, y compris ses autorités, ses services et organes, les sociétés,
-entreprises, établissements et corporations qui sont sa propriété ou qu’il
-contrôle;
-
+a. et b. ...8
 c.
 
 avoirs: les biens en capital, y compris l’argent liquide, les chèques, les
@@ -166,7 +83,7 @@ créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les créances et reconnaissances de dette, les titres et
 titres de dette, les certificats de titres, les obligations, les titres de créance,
 les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
-les crédits, les droits à des compensations, les cautions, les garanties d'exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
+les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
 des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 
 d.
@@ -177,39 +94,22 @@ effectuées par des instituts financiers;
 
 e.
 
-contrôle de personnes morales: le droit de désigner la majorité des membres
-des organes de gestion, de direction ou de surveillance; le fait d’avoir désigné par le seul exercice de ses droits de vote, la majorité des membres des
-organes de gestion, de direction ou de surveillance de l’exercice en cours ou
-de l’exercice précédent; la libre disposition de la majorité des droits de vote
-des actionnaires ou des participants en vertu d’un accord passé avec d’autres
-actionnaires ou participants; le droit ou le pouvoir d’exercer une influence
-prépondérante en vertu d’un accord ou d’une disposition inscrite dans l’acte
-de fondation ou les statuts; le droit d’utiliser tout ou partie des biens en capital.
+...9
 
-Art. 58
-Art. 6
+Art. 510
+Art. 611
 
 Déclarations obligatoires
 
-1 et 2...9
-3 Quiconque détient ou gère des avoirs dont il faut admettre qu’ils tombent sous le
-coup du gel des avoirs défini à l’art. 2, al. 1, doit les déclarer sans délai au seco. Sur
-la déclaration doivent figurer le nom du bénéficiaire, l’objet et le montant des avoirs
-gelés.
+1 Les personnes physiques et les personnes morales telles que les banques, les
 
-8
-9
+institutions financières et les compagnies d’assurance qui détiennent ou gèrent des
+avoirs dont il y a lieu d’admettre qu’ils tombent sous le coup du gel des avoirs prévu
+à l’art. 2, al. 1, doivent les déclarer sans délai au seco.
+2 Sur la déclaration doivent figurer le nom du bénéficiaire, ainsi que l’objet et le
 
-Abrogé par le ch. I de l'O du 10 oct. 2000 (RO 2000 2589).
-Abrogés par le ch. I de l'O du 10 oct. 2000 (RO 2000 2589).
-
-3
-
-946.207
-
+montant des avoirs gelés.
 Art. 7
-
-Commerce extérieur
 
 Dispositions pénales
 
@@ -218,8 +118,27 @@ Dispositions pénales
 sera puni des arrêts ou d’une amende de 500 000 francs au plus.
 2 En cas d’infraction par négligence, l’amende sera de 50 000 francs au plus.
 3 La tentative est punissable.
+
+7
+8
+9
+10
+11
+
+2
+
+Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
+Abrogées par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+Abrogée par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+
+Mesures à l'encontre de la République fédérale de Yougoslavie
+
+946.207
+
 4 L’action pénale se prescrit par cinq ans.
-5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif10 est applicable. Le
+5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif12 est applicable. Le
 
 seco est chargé de la poursuite et du jugement des infractions, sous réserve de l’art.
 21, al. 1 et 3, de ladite loi.
@@ -228,9 +147,9 @@ seco est chargé de la poursuite et du jugement des infractions, sous réserve d
 les véhicules ou tout autre moyen de transport servant à leur acheminement.
 7 S’il y a simultanément violation des dispositions de la présente ordonnance et de
 
-celles de la loi fédérale du 1er octobre 1925 sur les douanes11, de la loi fédérale du
-13 décembre 1996 sur le matériel de guerre12, ou de la loi fédérale du 13 décembre
-1996 sur le contrôle des biens13, seules les dispositions pénales de la loi en question
+celles de la loi fédérale du 1er octobre 1925 sur les douanes13, de la loi fédérale du
+13 décembre 1996 sur le matériel de guerre14, ou de la loi fédérale du 13 décembre
+1996 sur le contrôle des biens15, seules les dispositions pénales de la loi en question
 sont applicables, à l’exception des infractions aux déclarations obligatoires prévus à
 l’art. 6 de la présente ordonnance.
 Art. 8
@@ -264,25 +183,14 @@ des Nations Unies
 
 1 Les autorités compétentes en matière d’exécution, de contrôle, de prévention et de
 poursuite judiciaire sont aussi habilitées à fournir des renseignements aux autorités
-
-10
-11
-12
-13
-
-4
-
-RS 313.0
-RS 631.0
-RS 514.51
-RS 946.202
-
-Mesures à l'encontre de la République fédérale de Yougoslavie
-
-946.207
-
 étrangères et aux Nations Unies, conformément à l’art. 8, al. 2, lorsque l’autorité
 requérante:
+
+12
+13
+14
+15
+
 a.
 
 a besoin de ces renseignements pour la prévention ou la poursuite d’actes
@@ -291,6 +199,17 @@ délictueux dans son pays;
 b.
 
 est tenue au secret de fonction;
+
+RS 313.0
+RS 631.0
+RS 514.51
+RS 946.202
+
+3
+
+946.207
+
+Commerce extérieur
 
 c.
 
@@ -307,7 +226,7 @@ e.
 
 assure la réciprocité.
 
-2 La loi du 20 mars 1981 sur l’entraide pénale internationale14 est réservée. Les vio-
+2 La loi du 20 mars 1981 sur l’entraide pénale internationale16 est réservée. Les vio-
 
 lations de l’embargo ne constituent pas des infractions à des mesures monétaires,
 économiques ou commerciales au sens de l’art. 3, al. 3, de cette loi.
@@ -324,32 +243,37 @@ Art. 11
 Abrogation du droit en vigueur
 
 L’ordonnance du 1er juillet 1998 instituant des mesures à l’encontre à l’encontre de
-la République fédérale de Yougoslavie15 est abrogée.
-Art. 11a16
+la République fédérale de Yougoslavie17 est abrogée.
+Art. 11a18
 
 Adaptation des annexes
 
-Le Département fédéral de l'économie peut, après consultation du Département fédéral des affaires étrangères et du Département fédéral de justice et police, adapter les
-annexes 1 et 2.
+Le Département fédéral de l’économie peut, après consultation du Département fédéral des affaires étrangères et du Département fédéral de justice et police, adapter
+les annexes 1 et 2.
 Art. 12
 
-Entrée en vigueur
+Entrée en vigueur et durée de validité19
 
-La présente ordonnance entre en vigueur le 16 juillet 1999, à 12 heures.
+1 La présente ordonnance entre en vigueur le 16 juillet 1999, à 12 heures.
+2 Elle a effet jusqu’au 28 novembre 2002.20
 
-14
-15
 16
+17
+18
+19
+20
+
+4
 
 RS 351.1
 [RO 1998 1845 2696, 1999 1793]
 Introduit par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
-
-5
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 
 946.207
 
-Commerce extérieur
+Mesures à l'encontre de la République fédérale de Yougoslavie
 
 Annexe 1
 (art. 1, al. 2)
@@ -359,8 +283,7 @@ interne ou de terrorisme, dont la fourniture, la vente et
 le transport sont interdits
 1.
 
-Casques offrant une protection balistique, casques anti-émeutes, boucliers
-anti-émeutes et balistiques, ainsi que leurs composants spécialement conçus
+Casques offrant une protection balistique, casques anti-émeutes, boucliers anti-émeutes et balistiques, ainsi que leurs composants spécialement conçus
 
 2.
 
@@ -449,12 +372,11 @@ Appareils acoustiques présentés par le fabricant ou fournisseur comme
 
 Fers à entraver, chaînes, manilles et ceintures à choc électrique, spécialement
 conçus pour entraver les êtres humains
-
-6
-
-Mesures à l'encontre de la République fédérale de Yougoslavie
+5
 
 946.207
+
+Commerce extérieur
 
 22.
 
@@ -519,39 +441,33 @@ d’image ou senseurs transistorisés conçus à cette fin
 Logiciels spécialement conçus et technologies requises pour tous les biens
 énumérés ci-dessus
 
+6
+
+Mesures à l'encontre de la République fédérale de Yougoslavie
+
+946.207
+
+Annexe 221
+(art. 2, al. 1)
+
+21
+
+Non publiée au RO, cette annexe ne figure pas dans le présent recueil
+(voir RO 2001 110). Le tiré à part de l’annexe peut être obtenu auprès de l’EDMZ,
+3003 Berne. L’annexe peut également être consultée à l’adresse internet qui suit:
+http://www.seco-admin.ch
+Seule la version imprimée fait foi.
+
 7
 
 946.207
 
 Commerce extérieur
 
-Annexe 217
-(art. 2, al. 1, let. d)
+Annexe 322
 
-17
+22
 
 8
 
-Non publiée au RO, cette annexe ne figure pas dans le présent recueil
-(voir RO 2000 2591). Le tiré à part de l’annexe peut être obtenu auprès de l’EDMZ,
-3003 Berne. L’annexe peut également être consultée à l’adresse internet qui suit:
-http://www.seco-admin.ch
-Seule la version imprimée fait foi.
-
-Mesures à l'encontre de la République fédérale de Yougoslavie
-
-946.207
-
-Annexe 318
-
-18
-
-Abrogée par le ch. I de l'O du 10 oct. 2000 (RO 2000 2589).
-
-9
-
-946.207
-
-10
-
-Commerce extérieur
+Abrogée par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
