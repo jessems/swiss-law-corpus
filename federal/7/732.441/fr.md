@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898"
 title: "Ordonnance du 5 décembre 1983 sur la responsabilité civile en matière nucléaire (ORCN)"
 short: "ORCN"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la responsabilité civile en matière nucléaire
 732.441
 
 (ORCN)
-du 5 décembre 1983 (Etat le 24 décembre 2002)
+du 5 décembre 1983
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 11, al. 2 et 3, 14, al. 2 et 3, et 35 de la loi du 18 mars 19831
@@ -270,9 +270,11 @@ mais financièrement autonome, pour la couverture des dommages nucléaires (le
 fonds).
 2 L’Office fédéral de l’énergie gère le fonds. Il en publie les comptes annuels, le
 bilan et l’état de la fortune.10
-3 Le fonds est soumis à la surveillance du Contrôle fédéral des finances, dont le rap-
+3 Le DETEC charge une société indépendante de réviser les comptes annuels du
 
-port est envoyé aux cotisants.
+fonds. Le rapport de cette dernière est envoyé aux cotisants. La surveillance
+financière du fonds par le Contrôle fédéral des finances, fondée sur la loi du 28 juin
+1967 sur le contrôle des finances11, est réservée.12
 Art. 9
 
 Recettes et dépenses
@@ -297,7 +299,7 @@ a.
 
 les prestations selon les art. 12 et 13 de la loi;
 
-b.11 les frais administratifs, y compris les frais de liquidation des sinistres;
+b.13 les frais administratifs, y compris les frais de liquidation des sinistres;
 c.
 
 les intérêts selon l’art. 10, al. 2.
@@ -314,7 +316,24 @@ Intérêts et avances
 
 portent intérêts et sont remboursables.
 
+10
+11
+12
+13
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 1985 (RO 1985 1981).
+RS 614.0
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2478).
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 1985 (RO 1985 1981).
+
+Responsabilité civile en matière nucléaire – O
+
 Section 5
+
+732.441
 
 Coûts des mesures prises par les autorités
 (art. 4 de la loi)
@@ -326,19 +345,6 @@ Imputation des coûts
 1 Les coûts des mesures prises par les autorités en vertu de l’art. 4 de la loi sont
 
 imputés par une décision de celles-ci.
-
-10
-11
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 2 déc. 1985 (RO 1985 1981).
-Nouvelle teneur selon le ch. I de l’O du 2 déc. 1985 (RO 1985 1981).
-
-Responsabilité civile en matière nucléaire – O
-
-732.441
-
 2 Pour les frais déboursés par le canton et les communes, la législation cantonale fixe
 
 les compétences et la procédure. La décision cantonale de dernière instance peut être
@@ -364,15 +370,15 @@ Abrogation du droit en vigueur
 
 1.
 
-l’ordonnance du 13 juin 196012 concernant le Fonds pour dommages atomiques différés;
+l’ordonnance du 13 juin 196014 concernant le Fonds pour dommages atomiques différés;
 
 2.
 
-l’arrêté du Conseil fédéral du 19 décembre 196013 concernant les contributions au Fonds pour dommages atomiques différés;
+l’arrêté du Conseil fédéral du 19 décembre 196015 concernant les contributions au Fonds pour dommages atomiques différés;
 
 3.
 
-l’ordonnance du 30 novembre 198114 relative à la couverture de la responsabilité civile résultant de l’exploitation de centrales nucléaires.
+l’ordonnance du 30 novembre 198116 relative à la couverture de la responsabilité civile résultant de l’exploitation de centrales nucléaires.
 
 2 Le Fonds pour dommages atomiques différés étant dissous, ses actifs et passifs sont
 transférés au Fonds pour dommages nucléaires, à la date d’entrée en vigueur de la
@@ -384,9 +390,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-12
-13
 14
+15
+16
 
 [RO 1960 607, 1969 81 ch. II let. F ch. 3]
 
