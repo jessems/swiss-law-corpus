@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000101-it-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’Amministrazione
 172.010.1
 
 (OLOGA)
-del 25 novembre 1998 (Stato 22 febbraio 2000)
+del 25 novembre 1998 (Stato 9 maggio 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge sull’organizzazione del Governo e dell’Amministrazione1 (LOGA),
@@ -80,11 +80,10 @@ della Cancelleria federale, al cancelliere.
 proposte al Consiglio federale devono farlo per il tramite della Cancelleria federale o
 del dipartimento che ha il più stretto legame con l’affare di cui trattasi.
 4 Il Consiglio federale dibatte in via preliminare segnatamente su questioni di ampia
-
 importanza. Se è necessario, prende decisioni interlocutorie, stabilisce i tratti essenziali di una soluzione e impartisce al dipartimento competente o alla Cancelleria federale disposizioni per la trattazione dell’affare.
 5 I dipartimenti o la Cancelleria federale possono trasmettere in ogni momento senza
-
 proposta formale al Consiglio federale annotazioni su informazioni concernenti importanti avvenimenti e attività relativi alla loro sfera di competenza.
+
 Art. 4
 
 Consultazione degli uffici
@@ -95,7 +94,6 @@ cointeressate a esprimere un parere entro un termine adeguato. In casi ecceziona
 debitamente motivati, si può rinunciare alla consultazione degli uffici o limitarla a
 una stretta cerchia di destinatari.
 2 Le divergenze vengono appianate nella misura del possibile nella consultazione
-
 degli uffici; il dipartimento responsabile riferisce in merito al Consiglio federale.
 3 Sono considerate cointeressate le unità amministrative che hanno un rapporto con
 
@@ -110,7 +108,6 @@ Procedura di corapporto
 federale. Deve permettergli di concentrare le deliberazioni sugli aspetti essenziali
 dell’affare.
 2 Il dipartimento responsabile presenta tempestivamente alla Cancelleria federale la
-
 proposta definitiva per la procedura di corapporto.
 
 2
@@ -223,9 +220,7 @@ Altri compiti amministrativi
 
 della fabbricazione o della fornitura di prodotti o della fornitura di prestazioni di
 servizio, nella misura necessaria per l’adempimento dei loro compiti legali.
-2 Per il resto, la partecipazione di terzi a compiti amministrativi necessita di una spe-
-
-ciale base giuridica.
+2 Per il resto, la partecipazione di terzi a compiti amministrativi necessita di una speciale base giuridica.
 
 Capitolo 3: Direzione dell’attività del Governo e dell’Amministrazione
 Sezione 1: Principi
@@ -301,11 +296,8 @@ federale centrale
 1 La competenza decisionale secondo l’articolo 47 capoverso 1 LOGA è attribuita in
 
 funzione dell’importanza dell’affare.
-2 Di massima, l’attribuzione è effettuata all’unità presso cui è concentrata la necessa-
-
-ria competenza politica e materiale. L’attribuzione a unità al di sotto del livello dell’ufficio è effettuata soltanto in casi eccezionali, debitamente motivati.
+2 Di massima, l’attribuzione è effettuata all’unità presso cui è concentrata la necessaria competenza politica e materiale. L’attribuzione a unità al di sotto del livello dell’ufficio è effettuata soltanto in casi eccezionali, debitamente motivati.
 3 Eccezionalmente, un affare viene sottoposto all’unità superiore per decisione o per
-
 ottenere istruzioni se la sua importanza o la sua complessità particolare lo richiede.
 
 Sezione 2: Collaborazione
@@ -317,7 +309,6 @@ Collaborazione tra le unità amministrative
 
 vicenda.
 2 Coordinano la loro attività e l’armonizzano con la politica globale del Consiglio
-
 federale.
 3 Danno ad altre unità amministrative le informazioni necessarie per l’adempimento
 
@@ -340,10 +331,9 @@ tutte le unità cointeressate.
 
 dente base giuridica preveda l’approvazione. Di massima l’audizione è effettuata per
 scritto.
-3 Se è necessaria l’approvazione, le divergenze vengono appianate dalle unità am-
-
-ministrative interessate. In casi eccezionali, queste ultime possono domandare un
+3 Se è necessaria l’approvazione, le divergenze vengono appianate dalle unità amministrative interessate. In casi eccezionali, queste ultime possono domandare un
 appianamento delle divergenze al livello immediatamente superiore.
+
 Art. 16
 
 Conferenza dei segretari generali
@@ -372,7 +362,7 @@ a.
 
 pianificazioni globali che comprendono tutti gli ambiti della politica della
 Confederazione; ne fanno parte le linee direttive della politica di governo secondo l’articolo 18 e gli obiettivi annui del Consiglio federale secondo l’articolo 19 come pianificazioni materiali, nonché le pianificazioni finanziarie
-previste dalla legge federale sulle finanze della Confederazione4 e dalla relativa ordinanza dell’11 giugno 1990 5;
+previste dalla legge federale sulle finanze della Confederazione4 e dalla relativa ordinanza dell’11 giugno 19905;
 
 b.
 
@@ -428,7 +418,7 @@ tività governativa per l’anno successivo, determinano gli obiettivi e i provv
 e designano gli affari da licenziare a destinazione delle Camere federali.
 2 Gli obiettivi annui costituiscono la base per la pianificazione degli affari del Consiglio federale secondo l’articolo 2, per la supervisione secondo l’articolo 21, per la
 vigilanza secondo la sezione 5, nonché per la presentazione del rapporto annuo di
-gestione secondo l’articolo 45 della legge sui rapporti fra i Consigli 7 (LRC).
+gestione secondo l’articolo 45 della legge sui rapporti fra i Consigli7 (LRC).
 
 Art. 20
 
@@ -439,8 +429,8 @@ Obiettivi annui dei dipartimenti e della Cancelleria federale
 
 pianificazioni del Consiglio federale e glieli sottopongono per conoscenza.
 2 Riferiscono sulla loro attività nel quadro della presentazione del rapporto annuo di
+gestione del Consiglio federale in virtù dell’articolo 45 LRC8.
 
-gestione del Consiglio federale in virtù dell’articolo 45 LRC 8.
 Art. 21
 
 Supervisione
@@ -481,9 +471,7 @@ per una regolare costituzione e gestione degli atti.
 2 L’Archivio federale coordina e controlla la gestione degli atti e assiste le unità
 
 amministrative.
-3 L’Ufficio federale dell’informatica coordina e sostiene l’impiego di mezzi informa-
-
-tici per la gestione degli atti, segnatamente nel campo della burotica.
+3 L’Ufficio federale dell’informatica coordina e sostiene l’impiego di mezzi informatici per la gestione degli atti, segnatamente nel campo della burotica.
 4 Per il resto si applica la legislazione federale sull’archiviazione.
 
 Sezione 4: Informazione e comunicazione
@@ -499,7 +487,6 @@ comunicazione interna ed esterna relativa ai loro affari. Vi provvedono tenendo
 conto del contesto globale della politica di comunicazione del Consiglio federale.
 Regolano i compiti d’informazione delle unità loro subordinate.
 3 La Cancelleria federale è competente per il coordinamento dell’informazione e
-
 della comunicazione in collaborazione con la Conferenza dei servizi d’informazione
 della Confederazione e a questo scopo può emanare istruzioni.
 4 In caso di necessità, il Consiglio federale può centralizzare l’informazione e la co-
@@ -553,7 +540,6 @@ Controllo da parte del Consiglio federale
 (art. 8 cpv. 3 e 4, 25 cpv. 2 lett. c e d, 32 lett. e LOGA)
 
 1 Nell’esercizio dei compiti legali di controllo, il Consiglio federale, il presidente
-
 della Confederazione e il cancelliere della Confederazione sono assistiti, soprattutto
 nell’ambito interdipartimentale, dal Servizio di controllo amministrativo del Consiglio federale (CCF).
 2 I mandati al CCF di procedere a inchieste vengono conferiti dal Consiglio federale
@@ -588,7 +574,6 @@ Cancelleria federale e degli uffici.
 Organizzazione dell’Amministrazione federale
 
 4 Il CCF procede a controlli di compiti federali interdipartimentali, in collaborazione
-
 con le unità amministrative, sempreché, a norma di legge, non sia competente un
 altro servizio.
 
@@ -639,8 +624,8 @@ la procura a firmare.
 
 celleria federale possono emanare un regolamento interno comune.
 3 I regolamenti interni sono accessibili al pubblico; non sono però pubblicati nella
-
 Raccolta ufficiale delle leggi federali.
+
 Art. 30
 
 Istruzioni e documenti ausiliari
@@ -680,7 +665,7 @@ i principi dell’attribuzione delle competenze al livello adeguato;
 f.
 
 la procedura legislativa preliminare, nella misura in cui non sia disciplinata
-nell’ordinanza del 17 giugno 1991 9 sulla procedura di consultazione;
+nell’ordinanza del 17 giugno 19919 sulla procedura di consultazione;
 
 g.
 
@@ -712,7 +697,7 @@ le abilitazioni del presidente della Confederazione in applicazione dell’artic
 m. il coordinamento dell’informazione e della comunicazione.
 
 Sezione 2:
-Autorizzazioni secondo l’articolo 271 numero 1 del Codice penale 10
+Autorizzazioni secondo l’articolo 271 numero 1 del Codice penale10
 Art. 31
 1 Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle au-
 
@@ -750,9 +735,8 @@ Gestione con mandato di prestazioni e budget globale (GEMAP)
 (art. 44 LOGA)
 
 Art. 33
-1 Per le unità GEMAP secondo l’articolo 7 capoverso 3 si applicano le seguenti con-
+1 Per le unità GEMAP secondo l’articolo 7 capoverso 3 si applicano le seguenti condizioni quadro minime:
 
-dizioni quadro minime:
 a.
 
 in base al mandato di prestazioni del Consiglio federale, i dipartimenti concludono con ogni unità GEMAP una convenzione annuale sulle prestazioni.
@@ -767,9 +751,7 @@ c.
 le unità GEMAP tengono un conto dei costi e delle prestazioni, definiscono
 prodotti e gruppi di prodotti nonché indicatori delle prestazioni.
 
-2 Il Consiglio federale determina nel mandato di prestazioni se le prestazioni a fa-
-
-vore di altre unità amministrative sono conteggiate pro forma o effettivamente.
+2 Il Consiglio federale determina nel mandato di prestazioni se le prestazioni a favore di altre unità amministrative sono conteggiate pro forma o effettivamente.
 3 Le unità GEMAP possono concludere speciali accordi tra di loro o con altre unità
 
 amministrative. Le controversie risultanti da questi accordi vengono appianate dal
@@ -797,9 +779,7 @@ Organizzazione del Governo e dell’Amministrazione - O
 Sezione 6: Entrata in vigore
 Art. 35
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
-2 Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza sull’organiz-
-
-zazione della Cancelleria federale14.
+2 Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza sull’organizzazione della Cancelleria federale14.
 
 14
 
@@ -842,10 +822,11 @@ Servetschs da parlament
 
 Aggiornato giusta l’art. 17 cpv. 4 dell’O del 14 giu. 1999 (RS 172.216.1), il n. 2 dell’all.
 all'O del 6 dic. 1999 sull’organizzazione del Dipartimento federale dell’ambiente, dei
-trasporti, dell’energia e delle comunicazioni (RS 172.217.1), il n. II 5 dell'all. all'O del 17
-nov. 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia, in vigore
-dal 1° gen. 2000 (RS 172.213.1) e l'art. 18 cpv. 3 dell'O del 13 dic. 1999
-sull'organizzaizone del DDPS (RS 172.214.1).
+trasporti, dell’energia e delle comunicazioni (RS 172.217.1), il n. II 5 dell'all. all'O del
+17 nov. 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia, in
+vigore dal 1° gen. 2000 (RS 172.213.1), l'art. 18 cpv. 3 dell'O del 13 dic. 1999
+sull'organizzazione del DDPS (RS 172.214.1) e l'art. 19 dell'O del 23 feb. 2000 sulla
+meteorologia e la climatologia, in vigore dal 1° apr. 2000 (RS 429.11).
 
 Organizzazione del Governo e dell’Amministrazione - O
 
@@ -910,10 +891,10 @@ Archivio federale
 Schweizerisches Bundesarchiv
 Archives fédérales
 Archiv federal
-Istituto svizzero di meteorologia
-Schweizerische Meteorologische Anstalt
-Institut suisse de météorologie
-Institut svizzer da meteorologia
+Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
+Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
+Office fédéral de météorologie et de climatologie (MétéoSuisse)
+Uffizi federal per meteorologia e climatologia (MeteoSvizra)
 Ufficio federale della sanità pubblica
 Bundesamt für Gesundheit
 Office fédéral de la santé publique
@@ -1017,16 +998,16 @@ Bundesamt für Flüchtlinge
 Office fédéral des réfugiés
 Uffizi federal per fugitivs
 
-2. Unità dell’Amministrazione federale decentralizzata:
-Ministero pubblico della Confederazione
-Bundesanwaltschaft
-Ministère public de la Confédération
 18
 
 Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
+2. Unità dell’Amministrazione federale decentralizzata:
+Ministero pubblico della Confederazione
+Bundesanwaltschaft
+Ministère public de la Confédération
 Procura publica federala
 Istituto svizzero di diritto comparato
 Schweizerisches Institut für Rechtsvergleichung
