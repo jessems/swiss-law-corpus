@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "812.111.1"
 title: "Verordnung über die Anstellungsverhältnisse an den kantonalen Spitälern"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/6956/de"
+version: "2001-01-01"
+source: "https://www.lexfind.ch/tolv/187063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1926"
 format: "pdf"
 ---
 
-654
+748
 
 Ausserrhodische Gesetzessammlung
 
@@ -19,1823 +19,675 @@ Verordnung über die Anstellungsverhältnisse
 an den kantonalen Spitälern
 (Dienst- und Besoldungsverordnung
 der Spitäler)
-vom 16. Dezember 1997
-
-Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 1 Abs. 2 der Angestelltenverordnung1) sowie auf Art. 5
-Abs. 1 lit. b des Gesetzes über die öffentliche Krankenpflege2),
-verordnet:
-
-I. Allgemeine Bestimmungen
+Änderung vom 19. Dezember 2000
+Der Regierungsrat des Kantons Appenzell A.Rh.
+beschliesst:
+I.
+Die Verordnung vom 16. Dezember 1997 über die Anstellungsverhältnisse an
+den kantonalen Spitälern (Dienst- und Besoldungsverordnung der Spitäler)
+wird wie folgt geändert:
 Art. 1
-
-Zweck und Geltungsbreich
-
 1
 
 Diese Verordnung regelt in Ergänzung zur Angestelltenverordnung AVO die
-Rechte und Pflichten der öffentlich-rechtlich Angestellten der kantonalen
-Spitäler3).
+Rechte und Pflichten der öffentlich-rechtlich Angestellten des Spitalverbundes AR1).
 2
-Die Bestimmungen dieser Verordnung gelten anstelle der vom Regierungsrat erlassenen Ausführungsbestimmungen zur Angestelltenverordnung (ABAVO) und berücksichtigen die Erfordernisse der kantonalen Spitäler.
-3
-Die Chefärztinnen und Chefärzte sowie die leitenden Ärztinnen und Ärzte
-unterstehen nicht dieser Verordnung.
-Art. 2
-
-Anstellungsformen (zu Art. 2 AVO)
-
-Unter kurzfristige oder unregelmässige Anstellungen fallen insbesondere
-Arbeitsverhältnisse von nicht mehr als sechs Monaten Dauer, betriebseigene
-Lehrverträge sowie befristete Verträge für Wiedereingliederungen. Die Arbeitsverträge sind schriftlich abzufassen.
+Die Bestimmungen dieser Verordnung gelten anstelle der vom Regierungsrat erlassenen Ausführungsbestimmungen zur Angestelltenverordnung (ABAVO) und berücksichtigen die Erfordernisse der kantonalen Spitäler2).
+(Abs. 3 unverändert)
+Art. 3
+Die Anstellungskompetenzen richten sich nach dem Gesetz über die öffentliche Krankenpflege3) und nach der Verordnung über den Betrieb des Spitalverbundes AR4).
 1)
 
-bGS 142.211 (im folgenden AVO genannt)
-bGS 812.11
-3)
-Gesetz über die öffentliche Krankenpflege Art. 9 Abs. 1 und Art. 10 Abs. 1
+Art. 9 des Gesetzes über die öffentliche Krankenpflege (Krankenpflegegesetz; bGS
+812.11)
 2)
+Unter den Begriff «Spitäler» fallen die Akutspitäler Herisau und Heiden sowie die Psychiatrische Klinik Herisau (vgl. Art. 9 Krankenpflegegesetz).
+3)
+bGS 812.11
+4)
+bGS 812.111
 
 1
 
 812.111.1
-Art. 3
 
-Spitäler; Dienst- und Besoldungsverordnung
+Dienst- und Besoldungsverordnung Spitäler
 
-654
+748
 
-Anstellungskompetenzen (zu Art. 4 AVO)
-
-Die Anstellungskompetenzen richten sich nach dem Gesetz über die öffentliche Krankenpflege1) und nach der Verordnung über den Betrieb der kantonalen Spitäler2).
 Art. 4
-
-Aus-, Fort- und Weiterbildung (zu Art. 7 AVO)
-
 Für die Aus-, Fort- und Weiterbildung von Angestellten kann das Spital Arbeitszeit zur Verfügung stellen und allenfalls die Kosten ganz oder teilweise
 übernehmen. Voraussetzung dafür ist, dass die Ausbildung einen Bezug zur
-ausgeübten Tätigkeit hat und im Interesse des Spitals liegt. Die Spitalleitung
-legt die Höhe der Kostenbeteiligung sowie eine daraus folgende Treueverpflichtung in einer separaten Aus- und Weiterbildungsregelung fest.
-
-II. Besondere Bestimmungen
+ausgeübten Tätigkeit hat und im Interesse des Spitals liegt. Die Geschäftsleitung legt die Höhe der Kostenbeteiligung sowie eine daraus folgende Treueverpflichtung in einer separaten Aus- und Weiterbildungsregelung fest.
 Art. 5
-
-Verhaltensregeln (zu Art. 8 AVO)
-
-1
-
-Die Angestellten unterstehen dem Berufsgeheimnis während und ausserhalb des Dienstes. Die Schweigepflicht erstreckt sich auf alle dienstlichen Angelegenheiten und Patienten. Sie gilt auch nach Beendigung des Arbeitsverhältnisses3). Ausnahmen richten sich nach Art. 35 der Patientenverordnung4).
-2
-Die Angestellten achten auf persönliche Reinlichkeit. Die vom Spital erlassenen Hygienevorschriften sind einzuhalten.
-3
-Die Arbeitsfähigkeit darf nicht durch Alkohol oder Drogen beeinträchtigt
-sein. Während der Arbeitszeit ist der Konsum von Alkohol und Drogen verboten.
+(Abs. 1, 2 und 3 unverändert)
 4
-Das Rauchen ist nur in den von der Spitalleitung bezeichneten Räumen erlaubt.
+
+Das Rauchen ist nur in den von der Betriebsleitung bezeichneten Räumen
+erlaubt.
 Art. 6
-
-Arbeitszeit (zu Art. 10 AVO)
-
-1
-
-Die betriebliche Sollarbeitszeit beträgt für das nichtärztliche Personal 42
-Stunden pro Woche. Bei Bedarf ist Überzeit zu leisten.
-2
-Die wöchentliche Arbeits- und Präsenzzeit für ärztliches Personal richtet
-sich nach den Bedürfnissen des Spitals.
-Art. 5 Abs. 2
-bGS 812.111
-3)
-Schweiz. Strafgesetzbuch Art. 321 (SR 311.0)
-4)
-bGS 812.112
-1)
-2)
-
-2
-
-654
-
-Spitäler; Dienst- und Besoldungsverordnung
-
-812.111.1
-
+(Abs. 1 und 2 unverändert)
 3
-Die tägliche Arbeitszeit beträgt in der Regel ein Fünftel der Wochenarbeitszeit.
-4
-Die Spitalleitung regelt die Arbeitszeiten der einzelnen Betriebsbereiche
-sowie mögliche Arbeitszeitmodelle in besonderen Weisungen1).
 
+Der Regierungsrat regelt die Arbeitszeit der Assistenzärztinnen und -ärzte
+und der Oberärztinnen und -ärzte in den ersten sieben Funktionsjahren als
+Oberärztin oder als Oberarzt (Ärztinnen und Ärzte in Weiterbildung)1). Für
+Oberärztinnen und Oberärzte mit besonderen Aufgaben können im gegenseitigen Einvernehmen und mit Zustimmung der Geschäftsleitung abweichende Arbeitsverträge abgeschlossen werden.
+(bisheriger Abs. 3 wird Abs. 4 und bisheriger Abs. 4 wird Abs. 5)
+5
+
+Die Geschäftsleitung regelt die Arbeitszeiten der einzelnen Betriebsbereiche sowie mögliche Arbeitszeitmodelle in besonderen Weisungen2).
 Art. 7
-
-Überzeitkompensation (zu Art. 10 AVO)
-
 1
-
 Angeordnete Überzeit ist möglichst rasch mit Freizeit im gleichen Verhältnis
 nach Absprache mit den Vorgesetzten zu kompensieren. Auf Wünsche der
-Angestellten wird soweit Rücksicht genommen, als diese sich mit den Interessen des Betriebes vereinbaren lassen. Barauszahlung ist nur in Vereinbarung mit der Verwaltungsleitung möglich.
-2
-Ein bei Stellenaustritt noch bestehender Überzeitsaldo kann nur ausbezahlt
-werden, wenn das Guthaben mehr als einen Arbeitstag beträgt.
-
+Angestellten wird soweit Rücksicht genommen, als diese sich mit den Interessen des Betriebes vereinbaren lassen. Barauszahlung ist nur in Vereinbarung mit der Geschäftsleitung möglich.
+(Abs. 2 unverändert)
 Art. 8
-
-Nachtdienst/Präsenz- und Bereitschaftsdienst
-
-1
-
-Zur Sicherstellung des durchgehenden Spitalbetriebes sind die Angestellten verpflichtet, auch nachts und an Samstagen, Sonn- und Feiertagen Arbeitsdienste zu leisten.
-2
-
-Je nach den betrieblichen Bedürfnissen fallen diese Dienste in Form von
-Arbeitszeit, Präsenz- oder Bereitschaftsdiensten an. Präsenz- und Bereitschaftsdienste zählen nicht als Arbeitszeit.
-3
-
-Präsenzdienst liegt vor, wenn der oder die Angestellte auf Abruf sofort am
-Arbeitsplatz zur Verfügung zu stehen hat. Das Spital kann den Bezug eines
-Zimmers im Spitalareal anordnen. Präsenzdienst wird geleistet von Montag
-bis Freitag von 19.00 bis 07.00 sowie an Samstagen, Sonn- und Feiertagen
-ab 07.00 während 24 Stunden.
-4
-Bereitschaftsdienst liegt vor, wenn sich der oder die Angestellte auf Abruf
-bereitzuhalten hat, um innert der vom Spital vorgegebenen Frist am Arbeitsplatz zur Verfügung zu stehen. Bereitschaftsdienst wird geleistet von Montag
-bis Freitag von 19.00 bis 07.00, sowie an Samstagen Sonn- und Feiertagen
-ab 07.00 während 24 Stunden.
-5
-
-Die Entschädigung für diese Dienste wird vom Reglement «Arbeitszeit und
-Inkonvenienzen der Kantonalen Spitäler» geregelt.
+(Abs. 1 bis 4 unverändert)
 1)
 
-Anhang ll Reglement Arbeitszeit und Inkonvenienzen der Kantonalen Spitäler, vgl.
-auch Art. 8 Abs. 5
-
-3
-
-812.111.1
-Art. 9
-
-Spitäler; Dienst- und Besoldungsverordnung
-
-654
-
-Nebenbeschäftigung (zu Art. 12 AVO)
-
-1
-
-Nebenbeschäftigungen, welche die berufliche Tätigkeit zeitlich oder sachlich beeinträchtigen können, bedürfen einer Bewilligung durch die Spitalleitung, bei grosser Beanspruchung durch die Gesundheitsdirektion.
-2
-Die Mitarbeit in Fach- und Berufsverbänden und Kommissionen bedarf der
-Bewilligung der Spitalleitung, sofern dafür Arbeitszeit beansprucht wird. Das
-Bewilligungsgesuch ist vor der Annahme einer Aufgabe zu stellen.
-Art. 10
-
-Beschwerde und Anzeige (zu Art. 14 AVO)
-
-Gegen Verfügungen der Spitalleitung kann innert 20 Tagen Rekurs an die Betriebskommission erhoben werden.
-Art. 11
-
-Personalkommission (zu Art. 15 AVO)
-
-Vertreterinnen und Vertreter in der kantonalen Personalkommission sind
-gleichzeitig Mitglied der Betriebskonferenz1).
-III. Entlöhnung
-Art. 12
-
-Basiseinstufung (zu Art. 16 bis 19 AVO)
-
-1
-
-Die Einstufung der Angestellten erfolgt gemäss Gehaltsklassen Art. 17 AVO.
-Die Festsetzung des Anfangsgehaltes erfolgt gemäss den Einstufungsrichtlinien2).
-3
-Die Spitäler führen ein Qualifikationssystem. Es enthält mindestens drei
-Stufen.
-4
-Teilzeitbeschäftigte mit unregelmässigem Einsatz werden in der Regel im
-Stundenlohn angestellt.
-5
-Im Gehalt der im Stundenlohn angestellten Personen werden zum Basislohn Anteile für Ferien, Feiertage, 13. Gehalt und Kurzabsenzen hinzugerechnet. Die Berechnung erfolgt gemäss dem Reglement Arbeitszeit und Inkonvenienzen3).
-2
-
-Art. 13
-
-Besoldungserhöhungen (zu Art. 20 AVO)
-
-1
-
-Die Löhne werden auf Beginn jedes Kalenderjahres durch die Spitalleitung
-festgelegt, soweit nicht der Regierungsrat zuständig ist.
-Art. 11 Verordnung über den Betrieb der kantonalen Spitäler (bGS 812.111)
-Anhang I
-3)
-Anhang II
-1)
 2)
 
-4
+2
 
-654
+Vgl. Art. 3 Abs. 2 und Art. 16 ff. des Reglements Arbeitszeit und Inkonvenienzen (Anhang II)
+Anhang II: Reglement Arbeitszeit und Inkonvenienzen; vgl. auch Art. 8 Abs. 5
 
-Spitäler; Dienst- und Besoldungsverordnung
+748
+
+Dienst- und Besoldungsverordnung Spitäler
 
 812.111.1
 
-2
+5
 
-Die Gewährung von Stufen- oder Klassenerhöhungen hängt von der bisherigen Einstufung und von der Qualifikation der Mitarbeiterin bzw. des Mitarbeiters ab. Es können auch Zwischenstufen gewährt werden.
-Art. 14
-
-13. Gehalt (zu Art. 21 AVO)
-
-Das 13. Gehalt entspricht einem Zwölftel des im betreffenden Jahr anfallenden Bruttolohnes für 12 Monate. Zulagen, Prämien und Überstundenentschädigungen fallen für die Berechnung ausser Betracht.
-Art. 15
-
-Leistungsprämien
-
-Für besondere Leistungen können die Spitalleitungen einzelnen Angestellten
-einmalige Leistungsprämien zusprechen. Hiefür steht jedem Spital pro Jahr
-ein Betrag von 0,2% seiner Lohnsumme zur Verfügung. Die einzelnen Leistungsprämien betragen höchstens 20% des Monatsgehaltes der betreffenden Angestellten.
-Art. 16
-
-Dienstaltersgeschenk (zu Art. 23 AVO)
-
+Die Entschädigung für diese Dienste werden durch das Reglement Arbeitszeit und Inkonvenienzen1) geregelt.
+Art. 9
 1
-
-Das Dienstaltersgeschenk entspricht dem monatlichen Grundgehalt1) und
-berechnet sich nach dem durchschnittlichen Beschäftigungsgrad des entsprechenden Zeitraums. Zulagen werden nicht berücksichtigt.
+Nebenbeschäftigungen, welche die berufliche Tätigkeit zeitlich oder sachlich beeinträchtigen können, bedürfen einer Bewilligung durch die Geschäftsleitung, bei grosser Beanspruchung durch die Gesundheitsdirektion.
 2
-Pro Arbeitsstunde entschädigte Angestellte haben Anspruch auf Dienstaltersgeschenke, soweit ihre Anstellung mindestens 20 % eines vollen Pensums ausmacht.
-3
-Für die Berechnung der Dienstjahre werden mitberücksichtigt:
-a) eine im Spital oder beim Kanton absolvierte Berufslehrzeit (Lehrvertrag mit
-Spital oder Kantonaler Verwaltung);
-b) früher im Spital oder beim Kanton geleistete Dienstjahre, sofern der Unterbruch im Anstellungsverhältnis weniger als 10 Jahre gedauert hat und
-soweit sich die früheren Dienstjahre aus dem letzten Anstellungsverhältnis
-ergeben. Weiter zurückliegende Anstellungen werden nicht mehr berücksichtigt. Unbezahlte Urlaube von insgesamt mehr als drei Monaten werden
-abgezählt.
-4
+Die Mitarbeit in Fach- und Berufsverbänden und Kommissionen bedarf der
+Bewilligung der Geschäftsleitung, sofern dafür Arbeitszeit beansprucht wird.
+Das Bewilligungsgesuch ist vor der Annahme einer Aufgabe zu stellen.
 
-Nach Vollendung des 5. Dienstjahres kann eine Dienstaltersprämie von
-⁄4 eines Monatslohnes ausbezahlt werden. Das Dienstaltersgeschenk beim
-10. Dienstjahr beträgt dann noch 3⁄4 eines Monatslohnes.
-1
-
-1)
-
+Art. 10
+aufgehoben
+Art. 11
+Vertreterinnen und Vertreter in der kantonalen Personalkommission sind
+gleichzeitig Mitglied der Personalkommission.2)
 Art. 12
-
-5
-
-812.111.1
-Art. 17
-
-Spitäler; Dienst- und Besoldungsverordnung
-
-654
-
-Dienstkleider und Namensschilder
-
 1
 
-Es kann eine einheitliche Berufskleidung verlangt werden. Alle Angestellten
-erhalten leihweise Dienstkleider, welche vom Spital gewaschen und ausgebessert werden. Die Spitalleitung erlässt ein Reglement.
+Die Einstufung der Angestellten erfolgt gemäss den Gehaltsklassen nach
+Art. 12a dieser Verordnung.
 2
-Das Tragen der Namensschilder ist obligatorisch.
-
-IV.
-
-Ferien, Freitage, Militärdienst
-
-Art. 18
-
-Ferien (zu Art. 27 AVO)
-
-1
-
-Jugendliche bis und mit dem Jahr, in dem sie das 20. Altersjahr erfüllen,
-haben Anspruch auf fünf Wochen Ferien.
-2
-Oberärztinnen und Oberärzte und Assistenzärztinnen und -ärzte haben
-Anspruch auf eine Woche Kompensation pro Jahr.
+Die Festsetzung des Anfangsgehaltes erfolgt gemäss den vom Regierungsrat erlassenen Einstufungsrichtlinien3).
 3
-Die Ferien sind innerhalb der verschiedenen Bereiche so einzuteilen, dass
-der Betrieb ohne Einschränkung gewährleistet ist. Auf die Wünsche der Angestellten wird soweit Rücksicht genommen, als sich diese mit den Interessen des Betriebes vereinbaren lassen.
-4
-Ferienansprüche können in der Regel nicht auf das folgende Kalenderjahr
-übertragen werden. Ausnahmsweise können Teile davon im Einverständnis
-mit der Spitalleitung in den ersten drei Monaten des folgenden Jahres bezogen werden.
+Die Spitäler führen ein Qualifikationssystem.
+(Abs. 4 unverändert)
 5
-Die Barauszahlung des Ferienanspruches ist nur in begründeten Fällen bei
-Beendigung des Arbeitsverhältnisses möglich.
-6
-Abwesenheit vom Arbeitsplatz infolge Krankheit oder Unfall wird bis zu drei
-Monaten je Kalenderjahr auf den Ferienanspruch nicht angerechnet. Bei Abwesenheit von mehr als drei Monaten wird der Ferienanspruch ab 4. Monat
-für jeden Monat um 1⁄12 gekürzt. Bei freiwilligem Aussetzen (unbezahlter Urlaub) wird der Ferienanspruch im Verhältnis zur vollen Abwesenheit gekürzt.
-7
-In die Ferien fallende gesetzliche Feiertage werden nicht als Ferien angerechnet.
-Art. 19
+Im Gehalt der im Stundenlohn angestellten Personen werden zum Basislohn Anteile für Ferien, Freitage und 13. Gehalt hinzugerechnet. Die Berechnung erfolgt gemäss dem Reglement Arbeitszeit und Inkonvenienzen1).
+Art. 12a
+
+Tabelle der Gehaltsklassen (neu)
+
 1
 
-Wöchentliche Freitage
-
-Die Einteilung der wöchentlichen Freitage erfolgt durch die Vorgesetzten der
-verschiedenen Betriebsbereiche. Die Wünsche der Angestellten sollen nach
-Möglichkeit berücksichtigt werden.
-6
-
-654
-
-Spitäler; Dienst- und Besoldungsverordnung
-
-812.111.1
-
+Die Tabelle der Gehaltsklassen enthält Monatsgehälter (Stand 1. Januar
+2001). Diese Monatsgehälter werden entsprechend dem Beschluss des Regierungsrates über den Teuerungsausgleich (vgl. Art. 22 AVO) angepasst.
 2
-Bei Abwesenheit wegen Militärdienst, Zivilschutzdienst, Krankheit, Unfall,
-Schwangerschaft, unbezahltem Urlaub oder Diensteinstellung gelten die in
-diese Dienstaussetzung fallenden Freitage sowie gesetzliche und betriebliche
-Feiertage als bezogen.
-
-Art. 20
-
-Urlaub (zu Art. 28 AVO)
-
-1
-
-Angestellten, die länger als ein Jahr im Spital tätig sind, kann auf Gesuch
-hin unbezahlter Urlaub gewährt werden. Gesuche sind zuhanden der Spitalleitung der vorgesetzten Stelle einzureichen. Die Bewilligung hängt ab von der
-Arbeits- und Stellensituation im betreffenden Betriebsbereich und von der
-Einhaltung der in der betreffenden internen Weisung festgehaltenen Bedingungen. Ein Rechtsanspruch auf Gewährung von unbezahltem Urlaub besteht nicht.
-2
-Stundenweise Kurzurlaube zur Erledigung unaufschiebbarer privater Angelegenheiten können durch die vorgesetzte Stelle gewährt werden. Die ausfallende Arbeitszeit ist zu kompensieren.
-Art. 21
-
-Feier- und Freitage
-
-1
-
-Als Feiertage gelten Neujahr, 2. Januar, Karfreitag, Ostermontag, Auffahrt,
-Pfingstmontag, 1. August, Weihnachtstag und Stephanstag. Fallen diese
-Feiertage auf einen Samstag oder Sonntag, so ist ein Nachbezug nicht möglich. Fallen sie in die Ferien, so können sie nachbezogen werden, ausser wenn
-sie auf einen Samstag oder Sonntag fallen.
-2
-Ein weiterer halber Tag kann von den Spitalleitungen für ortsübliche oder
-betriebsinterne Anlässe festgelegt werden.
-3
-An den Vortagen zu folgenden Feiertagen wird die Arbeitszeit um zwei Stunden (bei Teilpensum anteilmässig) gekürzt: Karfreitag, Auffahrt, Weihnachten
-und Neujahr.
-4
-Für besondere Anlässe werden folgende Freitage gewährt:
-– Eigene Hochzeit
-2 Tage
-– Hochzeit in der Familie oder näheren Verwandtschaft 1 Tag
-– Niederkunft der Ehefrau
-1 Tag
-– Todesfall in der Familie:
-im eigenen Haushalt
-– ausserhalb des eigenen Haushaltes nach Bedarf
-– Tod von andern Verwandten oder nahen
-Bekannten
-
-3 Tage
-1–3 Tage
-Teilnahme
-an der Bestattung
-7
-
-812.111.1
-
-Spitäler; Dienst- und Besoldungsverordnung
-
-– Aushebung
-– Entlassung aus der Wehrpflicht
-– Umzug des eigenen Haushaltes, sofern damit nicht
-ein Stellenwechsel verbunden ist
-
-654
-
-1 Tag
-1
-⁄2 Tag
-1 Tag
-
-5
-
-Fallen die Ereignisse gemäss Abs. 4 auf einen arbeitsfreien Tag, so kann
-kein Anspruch geltend gemacht werden.
-6
-Bei Verhinderung aus sozialen Gründen, z.B. infolge Erkrankung eines Familienmitgliedes im eigenen Haushalt, können bis zu 3 Freitage pro Jahr gewährt werden.
-Art. 22
-
-Militärische und ähnliche Dienstleistungen (zu Art. 29 AVO)
-
-1
-
-Bei befohlener Militärdienstleistung an Freitagen (Wochenende, Feiertage)
-geht die Lohnausfallentschädigung an den Arbeitgeber.
-2
-Freiwillige Militärdienstleistungen (Sommer- und Wintergebirgskurse usw.),
-die mehrere Arbeitstage Abwesenheit bedingen, bedürfen der vorausgehenden Genehmigung durch die Spitalleitung.
-Für fünf Diensttage pro Kalenderjahr kann dabei gewählt werden zwischen
-a) Beanspruchung der Lohnausfallentschädigung gegen entsprechenden
-Ferienbezug, sofern diese Diensttage auf Arbeitstage fallen,
-b) keine Ferienbeanspruchung, dafür Ablieferung der Lohnausfallentschädigung an den Arbeitgeber.
-3
-
-Bewilligte freiwillige Dienstleistungen sind dem Personalbüro zu melden.
-Für freiwillige Dienstleistungen, die keine Abwesenheit bedingen, weil sie
-nur über Samstag und Sonntag dauern, kann die Lohnausfallentschädigung
-für maximal fünf Tage pro Jahr beansprucht werden.
-5
-Für alle weiteren bewilligten freiwilligen Militärdiensttage geht die Lohnausfallentschädigung in jedem Fall an den Arbeitgeber.
-4
-
-V. Vorsorge und Versicherung
-Art. 23
-
-Pensionskasse (zu Art. 30 AVO)
-
-1
-
-Vorbehältlich der Regelung in Abs. 2 und 3 treten die der beruflichen Vorsorge unterstehenden Angestellten der kantonalen Pensionskasse von Appenzell A.Rh. bei.1)
+Tabelle der Gehaltsklassen:
 1)
+2)
+3)
+
+Vgl. Anhang II
+Vgl. Art. 6 der Verordnung über den Betrieb des Spitalverbundes AR (bGS 812.111)
+Vgl. Anhang I
+
+3
+
+812.111.1
+Stufen 1
+
+748
+
+Dienst- und Besoldungsverordnung Spitäler
+
+2
+
+3
+
+4
+
+5
+
+6
+
+2’033
+2’135
+2’242
+2’354
+2’472
+2’595
+2’725
+2’861
+3’004
+3’154
+3’312
+3’478
+3’652
+3’834
+4’026
+4’128
+4’227
+4’439
+4’567
+4’661
+4’782
+4’894
+4’955
+5’138
+5’395
+5’665
+5’948
+6’246
+6’558
+6’886
+7’230
+7’592
+7’971
+8’370
+8’788
+
+2’093
+2’197
+2’307
+2’422
+2’544
+2’671
+2’804
+2’945
+3’092
+3’246
+3’409
+3’579
+3’758
+3’946
+4’143
+4’249
+4’350
+4’568
+4’700
+4’796
+4’921
+5’036
+5’100
+5’288
+5’552
+5’830
+6’121
+6’428
+6’749
+7’086
+7’441
+7’813
+8’203
+8’614
+9’044
+
+2’152
+2’259
+2’372
+2’491
+2’616
+2’746
+2’884
+3’028
+3’179
+3’338
+3’505
+3’680
+3’864
+4’058
+4’261
+4’369
+4’474
+4’697
+4’833
+4’932
+5’060
+5’179
+5’244
+5’438
+5’710
+5’995
+6’295
+6’609
+6’940
+7’287
+7’651
+8’034
+8’436
+8’857
+9’300
+
+2’211
+2’322
+2’438
+2’560
+2’688
+2’822
+2’963
+3’111
+3’267
+3’430
+3’602
+3’782
+3’971
+4’169
+4’378
+4’489
+4’597
+4’827
+4’966
+5’068
+5’200
+5’321
+5’388
+5’587
+5’867
+6’160
+6’468
+6’791
+7’131
+7’487
+7’862
+8’255
+8’668
+9’101
+9’556
+
+2’270
+2’384
+2’503
+2’628
+2’760
+2’898
+3’042
+3’195
+3’354
+3’522
+3’698
+3’883
+4’077
+4’281
+4’495
+4’609
+4’720
+4’956
+5’099
+5’204
+5’339
+5’464
+5’533
+5’737
+6’024
+6’325
+6’641
+6’973
+7’322
+7’688
+8’072
+8’476
+8’900
+9’345
+9’812
+
+7
 
 8
 
-bGS 142.231
-
-654
-
-Spitäler; Dienst- und Besoldungsverordnung
-
-812.111.1
-
-2
-
-Die bei der Übernahme durch den Kanton am 1. Januar 1993 im Dienste der
-Spitäler Herisau und Heiden stehenden Angestellten können bei der Pensionskasse «Winterthur» versichert bleiben.
-3
-Assistenz- und Oberärztinnen und -ärzte können in der Pensionsversicherung VSAO oder in Ausnahmefällen in einer anderen Vorsorgeeinrichtung
-versichert werden. Das Spital trägt die Hälfte der Versicherungsprämien, im
-Maximum aber soviel, wie das Spital bei einem Beitritt zur Pensionskasse von
-Appenzell A.Rh. zu entrichten hätte.
-
-Art. 24
-
-Unfallversicherung (zu Art. 31 AVO)
-
-1
-
-Sämtliche Angestellten des Spitals sind gemäss den Bestimmungen des
-Bundesgesetzes über die Unfallversicherung1) obligatorisch gegen die Folgen
-eines Berufsunfalles für die allgemeine Abteilung versichert.
-2
-Versicherung gegen Nichtberufsunfälle besteht, sofern die Arbeitszeit im
-Durchschnitt pro Woche mehr als 12 Stunden beträgt.
-3
-Unfälle auf dem direkten Weg von und zur Arbeit gelten als Betriebsunfall.
-4
-Die Nichtberufsunfall-Versicherung deckt Schadenfälle längstens bis zum
-30. Tag nach dem letzten Lohnbezug.
-5
-Im Falle eines unbezahlten Urlaubs können die Angestellten eine Abredeversicherung abschliessen. Die Prämien gehen zu ihren Lasten. Die Vereinbarung hierüber muss vor Antritt des Urlaubs unterzeichnet werden.
-6
-Das Spital kann auf Wunsch des Personals seine Angestellten für Leistungen versichern, die über das UVG-Obligatorium hinausgehen, sofern die
-Mehrkosten durch entsprechende Lohnabzüge finanziert werden.
-
-Art. 25
-
-Schwangerschaft und Geburt (zu Art. 32 AVO)
-
-1
-
-Gesuche um unbezahlten Urlaub oder reduzierte Beschäftigung sind spätestens drei Monate vor der voraussichtlichen Geburt an die Spitalleitung zu
-richten.
-2
-Bei unregelmässig beschäftigten Angestellten ist für die Lohnberechnung
-der Beschäftigungsdurchschnitt der letzten sechs Monate vor Beginn des
-Schwangerschaftsurlaubes massgebend.
-3
-Die Änderung des Arbeitspensums nach erfolgter Schwangerschaft erfordert in jedem Fall die schriftliche Zustimmung des Arbeitgebers.
-
-1)
-
-SR 832.20
-
 9
 
+10
+
+11
+
+Klassen
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+
+4
+
+1’974
+2’073
+2’177
+2’285
+2’400
+2’520
+2’646
+2’778
+2’917
+3’063
+3’216
+3’377
+3’545
+3’723
+3’909
+4’008
+4’104
+4’309
+4’434
+4’525
+4’643
+4’751
+4’811
+4’989
+5’238
+5’500
+5’775
+6’064
+6’367
+6’685
+7’020
+7’370
+7’739
+8’126
+8’532
+
+2’310 2’349 2’389 2’428 2’468
+2’425 2’467 2’508 2’550 2’591
+2’547 2’590 2’634 2’677 2’721
+2’674 2’720 2’765 2’811 2’857
+2’808 2’856 2’904 2’952 3’000
+2’948 2’998 3’049 3’099 3’150
+3’095 3’148 3’201 3’254 3’307
+3’250 3’306 3’361 3’417 3’472
+3’413 3’471 3’529 3’588 3’646
+3’583 3’644 3’706 3’767 3’828
+3’762 3’827 3’891 3’955 4’020
+3’951 4’018 4’086 4’153 4’221
+4’148 4’219 4’290 4’361 4’432
+4’355 4’430 4’504 4’579 4’653
+4’573 4’651 4’730 4’808 4’886
+4’690 4’770 4’850 4’930 5’010
+4’802 4’884 4’966 5’048 5’130
+5’042 5’128 5’214 5’301 5’387
+5’187 5’276 5’365 5’453 5’542
+5’294 5’385 5’475 5’566 5’656
+5’432 5’525 5’618 5’710 5’803
+5’559 5’654 5’749 5’844 5’939
+5’629 5’725 5’821 5’918 6’014
+5’837 5’936 6’036 6’136 6’236
+6’129 6’233 6’338 6’443 6’548
+6’435 6’545 6’655 6’765 6’875
+6’757 6’872 6’988 7’103 7’219
+7’095 7’216 7’337 7’458 7’580
+7’449 7’577 7’704 7’831 7’959
+7’822 7’955 8’089 8’223 8’357
+8’213 8’353 8’494 8’634 8’774
+8’623 8’771 8’918 9’066 9’213
+9’055 9’209 9’364 9’519 9’674
+9’507 9’670 9’832 9’995 10’157
+9’983 10’153 10’324 10’495 10’665
+
+748
+Stufen 12
+
+Dienst- und Besoldungsverordnung Spitäler
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
 812.111.1
+21
+
+22
+
+Klassen
+
+1 2’507 2’537 2’566 2’596 2’626 2’655 2’685 2’714 2’744 2’774 2’803
+2 2’633 2’664 2’695 2’726 2’757 2’788 2’819 2’850 2’881 2’912 2’943
+3 2’764 2’797 2’829 2’862 2’895 2’927 2’960 2’993 3’025 3’058 3’091
+4 2’902 2’937 2’971 3’005 3’040 3’074 3’108 3’142 3’177 3’211 3’245
+5 3’048 3’084 3’120 3’156 3’191 3’227 3’263 3’299 3’335 3’371 3’407
+6 3’200 3’238 3’275 3’313 3’351 3’389 3’427 3’464 3’502 3’540 3’578
+7 3’360 3’400 3’439 3’479 3’519 3’558 3’598 3’638 3’677 3’717 3’757
+8 3’528 3’570 3’611 3’653 3’695 3’736 3’778 3’820 3’861 3’903 3’945
+9 3’704 3’748 3’792 3’836 3’879 3’923 3’967 4’011 4’054 4’098 4’142
+10 3’889 3’935 3’981 4’027 4’073 4’119 4’165 4’211 4’257 4’303 4’349
+11 4’084 4’132 4’180 4’229 4’277 4’325 4’373 4’422 4’470 4’518 4’566
+12 4’288 4’339 4’389 4’440 4’491 4’541 4’592 4’643 4’693 4’744 4’795
+13 4’503 4’556 4’609 4’662 4’715 4’768 4’822 4’875 4’928 4’981 5’034
+14 4’728 4’784 4’839 4’895 4’951 5’007 5’063 5’119 5’174 5’230 5’286
+15 4’964 5’023 5’081 5’140 5’199 5’257 5’316 5’375 5’433 5’492 5’550
+16 5’090 5’151 5’211 5’271 5’331 5’391 5’451 5’511 5’571 5’632 5’692
+17 5’212 5’274 5’335 5’397 5’459 5’520 5’582 5’643 5’705 5’766 5’828
+18 5’473 5’538 5’602 5’667 5’731 5’796 5’861 5’925 5’990 6’055 6’119
+19 5’631 5’697 5’764 5’830 5’897 5’963 6’030 6’096 6’163 6’229 6’296
+20 5’747 5’814 5’882 5’950 6’018 6’086 6’154 6’222 6’290 6’357 6’425
+21 5’896 5’966 6’035 6’105 6’175 6’244 6’314 6’384 6’453 6’523 6’593
+22 6’034 6’105 6’176 6’248 6’319 6’390 6’461 6’533 6’604 6’675 6’747
+23 6’110 6’182 6’254 6’327 6’399 6’471 6’543 6’615 6’687 6’760 6’832
+24 6’336 6’410 6’485 6’560 6’635 6’710 6’785 6’859 6’934 7’009 7’084
+25 6’652 6’731 6’809 6’888 6’967 7’045 7’124 7’202 7’281 7’359 7’438
+26 6’985 7’067 7’150 7’232 7’315 7’397 7’480 7’562 7’645 7’727 7’810
+27 7’334 7’421 7’507 7’594 7’681 7’767 7’854 7’941 8’027 8’114 8’200
+28 7’701 7’792 7’883 7’974 8’065 8’156 8’247 8’338 8’429 8’520 8’610
+29 8’086 8’181 8’277 8’372 8’468 8’563 8’659 8’755 8’850 8’946 9’041
+30 8’490 8’591 8’691 8’791 8’891 8’992 9’092 9’192 9’293 9’393 9’493
+31 8’915 9’020 9’125 9’231 9’336 9’441 9’547 9’652 9’757 9’862 9’968
+32 9’361 9’471 9’582 9’692 9’803 9’913 10’024 10’134 10’245 10’356 10’466
+33 9’829 9’945 10’061 10’177 10’293 10’409 10’525 10’641 10’757 10’873 10’989
+34 10’320 10’442 10’564 10’686 10’808 10’929 11’051 11’173 11’295 11’417 11’539
+35 10’836 10’964 11’092 11’220 11’348 11’476 11’604 11’732 11’860 11’988 12’116
+
+5
+
+812.111.1
+
+Dienst- und Besoldungsverordnung Spitäler
+
+748
+
+3
+
+Bei Angestellten mit ausgesprochen grosser Verantwortung und besonders
+qualifizierten Leistungen können Gehälter festgesetzt werden, die über die
+Ansätze der Tabelle hinausgehen.
+Art. 13
+1
+Die Löhne werden auf Beginn jedes Kalenderjahres durch die Geschäftsleitung festgelegt, soweit nicht der Regierungsrat zuständig ist.
+2
+Die Gewährung von Stufen- oder Klassenerhöhungen hängt von der Funktion und Qualifikation der Mitarbeiterin oder des Mitarbeiters ab.
+
+Art. 15
+Für besondere Leistungen kann die Geschäftsleitung einzelnen Angestellten
+einmalige Leistungsprämien zusprechen. Hierfür steht dem Spitalverbund AR
+pro Jahr ein Betrag von 0,2 % seiner Lohnsumme zur Verfügung. Die einzelnen Leistungsprämien betragen höchstens 20 % des Monatsgehaltes der
+oder des betreffenden Angestellten.
+
+Art. 16
+1
+Das Dienstaltersgeschenk entspricht dem monatlichen Grundgehalt1) und
+berechnet sich nach dem durchschnittlichen Beschäftigungsgrad des entsprechenden Zeitraums. Zulagen werden nicht berücksichtigt.
+
+(Abs. 2 unverändert)
+3
+
+Für die Berechnung der Dienstjahre werden mitberücksichtigt:
+
+a) eine im Spitalverbund AR oder beim Kanton absolvierte Berufslehrzeit
+(Lehrvertrag mit Spitalverbund AR oder kantonaler Verwaltung);
+b) früher im Spitalverbund AR oder beim Kanton geleistete Dienstjahre, sofern der Unterbruch im Anstellungsverhältnis weniger als 10 Jahre gedauert hat und soweit sich die früheren Dienstjahre aus dem letzten Anstellungsverhältnis ergeben. Weiter zurückliegende Anstellungen werden
+nicht mehr berücksichtigt. Unbezahlte Urlaube von insgesamt mehr als
+drei Monaten werden abgezählt.
+4
+
+Nach Vollendung des 5. Dienstjahres kann eine Dienstaltersprämie von 1/4
+eines Monatslohnes ausbezahlt werden. Das Dienstaltersgeschenk beim 10.
+Dienstjahr beträgt 3/4 eines Monatslohnes.
+1)
+
+6
+
+Art. 12 und Art. 12a
+
+748
+
+Dienst- und Besoldungsverordnung Spitäler
+
+812.111.1
+
+Art. 17
+1
+Es kann eine einheitliche Berufskleidung verlangt werden. Alle Angestellten
+erhalten leihweise Dienstkleider, welche vom Spital gewaschen und ausgebessert werden. Die Geschäftsleitung erlässt ein Reglement.
+(Abs. 2 unverändert)
+Art. 18
+(Abs. 1 und 3 sowie Abs. 5 bis 7 unverändert)
+Abs. 2 aufgehoben
+4
+Ferienansprüche können in der Regel nicht auf das folgende Kalenderjahr
+übertragen werden. Ausnahmsweise können Teile davon im Einverständnis
+mit der Betriebsleitung in den ersten drei Monaten des folgenden Jahres bezogen werden.
+
+Art. 20
+1
+
+Angestellten, die länger als ein Jahr im Spitalverbund AR tätig sind, kann
+auf Gesuch hin unbezahlter Urlaub gewährt werden. Gesuche sind zuhanden
+der Betriebsleitung der vorgesetzten Stelle einzureichen. Die Bewilligung
+hängt ab von der Arbeits- und Stellensituation im betreffenden Betriebsbereich und von der Einhaltung der in der betreffenden internen Weisung festgehaltenen Bedingungen. Ein Rechtsanspruch auf Gewährung von unbezahltem Urlaub besteht nicht.
+(Abs. 2 unverändert)
+Art. 21
+(Abs. 1 sowie Abs. 3 bis 6 unverändert)
+2
+
+Ein weiterer halber Tag kann von den Betriebsleitungen für ortsübliche oder
+betriebsinterne Anlässe festgelegt werden.
+Art. 22
+(Abs. 1, 4 und 5 unverändert)
+2
+Freiwillige Militärdienstleistungen (Sommer- und Wintergebirgskurse usw.),
+die mehrere Arbeitstage Abwesenheit bedingen, bedürfen der vorausgehenden Genehmigung durch die Betriebsleitung.
+Für fünf Diensttage pro Kalenderjahr kann dabei gewählt werden zwischen:
+a) Beanspruchung der Lohnausfallentschädigung gegen entsprechenden
+Ferienbezug, sofern diese Diensttage auf Arbeitstage fallen;
+7
+
+812.111.1
+
+Dienst- und Besoldungsverordnung Spitäler
+
+748
+
+b) keine Ferienbeanspruchung, dafür Ablieferung der Lohnausfallentschädigung an den Arbeitgeber.
+3
+Bewilligte freiwillige Dienstleistungen sind dem Personaldienst zu melden.
+Art. 23
+(Abs. 1 und 2 unverändert)
+3
+Assistenz- und Oberärztinnen und -ärzte können in der Pensionsversicherung VSAO oder in Ausnahmefällen in einer anderen Vorsorgeeinrichtung versichert werden. Der Spitalverbund AR trägt die Hälfte der Versicherungsprämien, im Maximum aber soviel, wie der Spitalverbund AR bei einem Beitritt
+zur Pensionskasse von Appenzell A.Rh. zu entrichten hätte.
+
+Art. 24
+1
+
+Sämtliche Angestellten des Spitalverbundes AR sind gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung1) obligatorisch gegen die Folgen eines Berufsunfalls für die allgemeine Abteilung versichert.
+2
+
+Die Versicherung gegen Nichtbetriebsunfälle besteht, sofern die Arbeitszeit
+im Durchschnitt pro Woche mehr als acht Stunden beträgt.
+(Abs. 3 bis 5 unverändert)
+6
+
+Der Spitalverbund AR kann auf Wunsch des Personals seine Angestellten
+für Leistungen versichern, die über das UVG-Obligatorium hinausgehen, sofern die Mehrkosten durch entsprechende Lohnabzüge finanziert werden.
+Art. 25
+1
+Gesuche um unbezahlten Urlaub oder reduzierte Beschäftigung sind spätestens drei Monate vor der voraussichtlichen Geburt an die Betriebsleitung
+zu richten.
+
+(Abs. 2 und 3 unverändert)
 Art. 26
-
-Spitäler; Dienst- und Besoldungsverordnung
-
-654
-
-Lohnfortzahlung bei Krankheit, Unfall (zu Art. 33 AVO)
-
 1
 
 Über eine Erkrankung oder einen Unfall ist die vorgesetzte Stelle sofort zu
 informieren. Länger als drei Tage dauernde Krankheits- oder Unfallabsenzen
-sind mit einem ärztlichen Zeugnis nachzuweisen. Das Spital ist berechtigt,
-krankheits- oder unfallbedingte Absenzen überprüfen zu lassen und bei Bedarf vertrauensärztliche Untersuchungen anzuordnen.
-2
-Taggeldleistungen der Unfallversicherung gehören dem Spital, solange dieses mindestens im gleichen Umfang die Lohnzahlung übernimmt.
-3
-Entstehen aus dem gleichen Ereignis mehrere Erwerbsunfähigkeiten, so
-werden diese für die Bemessung gemäss Art. 33 Abs. 2 und 3 AVO zusammengezogen.
-Art. 27
-
-Gesundheitsdienst
-
-Personalärztliche Untersuchungen können nach Stellenantritt oder später in
-periodischen Abständen angeordnet werden.
-Vl. Beendigung des Anstellungsverhältnisses
-Art. 28
-
-Ordentliche Kündigung (zu Art. 36 AVO)
-
-Die Kündigung muss schriftlich erfolgen und spätestens am letzten Werktag
-des Monats in den Händen der Gegenpartei sein.
-Art. 29
-
-Kündigungsbeschränkungen
-
-Die Kündigungsbeschränkungen (Kündigung zur Unzeit, missbräuchliche
-Kündigungsgründe etc.) richten sich nach den Bestimmungen des Obligationenrechtes1).
-Art. 30
-
-Ruhestand (zu Art. 39 AVO)
-
-Das Arbeitsverhältnis endigt am letzten Tag des Monats, in welchem das
-63. Altersjahr erreicht wird, ohne dass vorher eine Kündigung erfolgen muss.
-Art. 31
-
-Übergangsbestimmungen
-
-Mitarbeiterinnen und Mitarbeiter der Kantonalen Psychiatrischen Klinik, die
-bis zum 31. Dezember 1997 in einem Arbeitsverhältnis standen und deren Arbeitsleistung dauernd und erheblich von der ordentlichen abweicht, haben ab
-zurückgelegtem 40. Altersjahr fünf Wochen Ferien pro Jahr.
+sind mit einem ärztlichen Zeugnis nachzuweisen. Der Spitalverbund AR ist
+berechtigt, krankheits- oder unfallbedingte Absenzen überprüfen zu lassen
+und bei Bedarf vertrauensärztliche Untersuchungen anzuordnen.
+(Abs. 2 und 3 unverändert)
 1)
 
-Art. 335 ff.
+8
 
-10
+SR 832.20
 
-654
-Art. 32
+748
 
-Spitäler; Dienst- und Besoldungsverordnung
+Dienst- und Besoldungsverordnung Spitäler
 
 812.111.1
 
-Aufhebung bisherigen Rechts
+Art. 29
+Die Kündigungsbeschränkung (Kündigung zur Unzeit, missbräuchliche Kündigungsgründe etc.) richten sich nach den Bestimmungen des Obligationenrechts1).
 
-Es werden aufgehoben
-1. Verordnung vom 4. Dezember 1990 über die Dienstverhältnisse und Besoldungen des Personals der Kantonalen Psychiatrischen Klinik1).
-2. Die Dienst- und Besoldungsordnungen und die Allgemeinen Anstellungsbedingungen der Spitäler Herisau und Heiden
-Art. 33
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+II.
+Diese Änderungen treten am 1. Januar 2001 in Kraft.
 
 1)
 
-bGS 812.213 (lf. Nr. 345)
+Art. 335 ff. OR (SR 220)
 
-11
-
-Anhang I
-
-Einstufungsrichtlinien
-
-Funktion
-
-Qualifikationsstufe
-
-Lohnklassen
-
-und
--stufen
-
-Minimum
-
-Maximum
-
-a) Pflegepersonal
-Schwesternhilfen/
-Pflegehelferinnen
-Jugendliche ohne Berufskenntnisse
-oder solche mit ungenügenden
-Deutschkenntnissen
-
-1
-
-6/1.0
-
-6/3.0
-
-Schwesternhilfen/Pflegehelferinnen
-ohne Vorkenntnisse (über 18 Jahre
-und mit guten Deutschkenntnissen)
-
-1
-
-6/3.0
-
-7/4.0
-
-Schwesternhilfen/Pflegehelferinnen
-mit Vorkenntnissen (Rotkreuzkurs,
-Pflegepraktikum)
-
-1/2
-
-6/3.5
-
-8/5.0
-
-3
-
-9/3.5
-
-10/5.0
-
-1
-2
-3
-
-7/2.0
-9/2.5
-11/2.5
-
-9/4.5
-10/4.5
-11/5.0
-
-1
-
-10/1.0
-
-11/5.0
-
-1
-2
-3
-4
-
-11/3.0
-13/3.0
-15/3.0
-
-12/5.0
-14/5.0
-15/5.0
-16/5.0
-
-1
-2
-3
-
-10/3.0
-11/2.5
-13/1.0
-
-12/5.0
-14/4.0
-15/5.0
-
-Pflegeassistentinnen
-Dipl. (1jährige Lehre)
-Pflegerinnen
-Angelernt, FA SRK nicht voll
-entsprechend, jedoch qualifizierter
-als Spitalgehilfin
-Plegerin FA SRK (2jährig)
-
-Krankenschwestern/-pfleger
-Nicht SRK-anerkannte Diplome
-(Einstufung je nach Leistung
-und Deutschkenntnissen)
-12
-
-Funktion
-
-Krankenschwester
-Krankenpfleger
-(Stufe DN I, 3jährige Ausb.)
-
-Krankenschwestern/-pfleger
-mit Diplom SRK (Stufe DN II)
-(AKP, KWS, PsyKP, IKP) oder SRKanerkanntes ausländisches
-Diplom; OP-Lernsr., IPS-Sr.
-ohne Zusatzausbildung, Notfall und
-Endoskopie, Hebammen
-mit Höfa 1, 1 Stufe höher
-Krankenschwestern/-pfleger
-mit besonderen Aufgaben
-(m.b.A.)
-die nur mit Zusatzbildung
-(Doppeldiplom) durchgeführt
-werden können; OPS/Anästhesie/
-IPS/Notfall/Hämodialyse
-Abteilungs-(Stations-)
-Leitung m. Kaderausbild.
-(Grösse und Schwierigkeitsgrad der
-Abteilung berücksichtigt); ohne Zusatzausbildung 1 Klasse
-tiefer
-Oberpflege (Stellvertretung Pflegedienstleitung)
-(auch Höfa 2 und 3 entsprechend
-der Funktion)
-Spezialfunktionen
-Unterrichtsassistentin, Lehrerin für
-Krankenpflege
-Onkologie-Fachschwester,
-Diabetes-Fachschwester u.ä.
-
-Qualifikationsstufe
-
-Lohnklassen
-
-und
--stufen
-
-Minimum
-
-Maximum
-
-1
-2
-3
-4
-
-12/3.0
-13/4.0
-15/3.0
-
-14/5.0
-15/5.0
-16/5.0
-17/5.0
-
-1
-2
-3
-3*
-
-15/2.5
-18/2.0
-19/3.0
-
-16/5.0
-18/5.0
-19/5.0
-20/5.0
-
-1
-2
-3
-3*
-
-18/2.0
-20/3.0
-21/4.0
-
-19/5.0
-20/5.0
-21/5.0
-23/5.0
-
-1
-2
-3
-3*
-
-20/1.0
-21/2.0
-22/4.0
-
-20/5.0
-21/5.0
-22/5.0
-23/5.0
-
-26/1.0
-
-28/5.0
-
-18/1.0
-
-24/5.0
-
-13
-
-Funktion
-
-Qualifikationsstufe
-
-Lohnklassen
-
-und
--stufen
-
-Minimum
-
-Maximum
-
-1
-2
-3
-3*
-
-18/2.0
-20/3.0
-21/4.0
-
-19/5.0
-20/5.0
-21/5.0
-22/5.0
-
-1
-2
-3
-3*
-
-15/2.5
-18/2.0
-19/3.0
-
-16/5.0
-18/5.0
-19/5.0
-20/5.0
-
-1
-2
-3
-
-11/1.0
-14/1.5
-14/4.0
-
-12/5.0
-14/5.0
-15/5.0
-
-Laborant/Laborantin mit 3jähriger
-Lehre
-
-1
-2
-3
-3*
-
-14/1.0
-16/2.0
-18/4.0
-
-15/5.0
-17/5.0
-18/5.0
-19/5.0
-
-Radiologieassistent/-in (MTRA)
-
-1
-2
-3
-3*
-
-14/1.5
-16/2.0
-18/4.0
-
-15/5.0
-17/5.0
-18/5.0
-19/5.0
-
-Psychologen
-
-1
-2
-3
-3*
-
-25/1.5
-26/4.0
-28/3.5
-
-25/5.0
-27/5.0
-29/5.0
-30/5.0
-
-Sozialarbeiter/Sozialarbeiterinnen
-(Mit Ausbildung, 2. Berufsabschluss
-oder Maturität)
-
-1
-2
-3
-3*
-
-20/1.0
-21/4.0
-22/4.0
-
-20/5.0
-21/5.0
-22/5.0
-23/5.0
-
-b) Medizinisches Fachpersonal
-Operationssaal/Anästhesie
-Dipl. Schwester/Pfleger mit
-zusätzl. Spezialausbildung
-
-TOA (Techn. OP-Assistentin)
-mit abgeschlossener Ausbildung
-(3jährig); mit besonderen Aufgaben 1 Klasse höher
-OP-Anlernpersonal gleich wie dipl. AKP
-
-Labor
-Laborant/Laborantin mit 2jähriger
-Lehre (z.B. Arztgehilfin)
-
-Medizinisch technische
-Radiologieassistent/-in
-
-14
-
-Funktion
-
-Qualifikationsstufe
-
-Lohnklassen
-
-und
--stufen
-
-Minimum
-
-Maximum
-
-Arbeitstherapeuten/
--therapeutinnen
-mit 2jähriger AT-Ausbildung oder
-guten sozialen Kenntnissen und
-handw. Ausbildung/Berufserfahrung
-
-1
-2
-3
-3*
-
-16/1.0
-17/4.0
-18/4.5
-
-16/5.0
-17/5.0
-19/5.0
-20/5.0
-
-Ergotherapeuten/-therapeutinnen
-mit 3jähriger ET-Ausbildung oder
-sozialer Ausbildung und guten
-handwerklichen Kenntnissen
-
-1
-2
-3
-3*
-
-16/1.0
-17/4.0
-18/4.5
-
-16/5.0
-17/5.0
-19/5.0
-20/5.0
-
-Musiktherapeuten/-therapeutinnen
-mit 3jähriger MT-Ausbildung oder
-3- bis 4jähriger musikalischer Ausbildung
-mit sozialen Kenntnissen oder
-3- bis 4jährige sozial-medizinische
-Ausbildung und guten musik. Kenntn.
-
-1
-2
-3
-3*
-
-16/1.0
-17/4.0
-18/4.5
-
-16/5.0
-17/5.0
-19/5.0
-20/5.0
-
-1
-2
-3
-3*
-
-16/1.0
-17/4.0
-18/4.5
-
-16/5.0
-17/5.0
-19/5.0
-20/5.0
-
-Physiotherapie
-Dipl. Therapeutln (4jährige
-Ausbildung), (bei 3jähriger
-Ausbildung 1 Stufe tiefer)
-
-1
-2
-3
-
-16/1.5
-18/2.5
-20/3.5
-
-17/5.0
-19/5.0
-21/5.0
-
-Hebammen
-Dipl. Hebammen (3jähr. Ausbildung)
-wenn Doppeldiplom (3 J. + 11/2 J.)
-1 Kl. höher
-
-1
-2
-3
-3*
-
-15/2.5
-18/2.0
-19/3.0
-
-16/5.0
-18/5.0
-19/5.0
-20/5.0
-
-Pharmaassistentin
-
-1
-2
-3
-
-14/1.0
-16/1.0
-18/1.0
-
-15/5.0
-17/5.0
-20/5.0
-
-Bewegungstherapeuten und
-medizinische Masseure
-mit 2jähriger Ausbildung oder
-Massage-Ausbildung mit sozialem
-Zweitberuf
-
-3jährige Ausbildung
-
-15
-
-Funktion
-
-Qualifikationsstufe
-
-Lohnklassen
-
-und
--stufen
-
-Minimum
-
-Maximum
-
-Jugendliche unter 18 Jahren
-je nach Fähigkeiten und
-Deutschkenntnissen
-
-6/1.0
-
-6/3.0
-
-Angestellte für einfache
-Hilfsarbeiten
-
-6/1.0
-
-6/4.0
-
-c) Ökonomiepersonal
-
-Angestellte für Hilfsarbeiten
-(1 Klasse höher bei Arbeit
-unter erschwerten Bedingungen, z.B.
-Nässe, Hitze, Lärm etc.)
-
-1
-2
-3
-4
-
-6/3.0
-7/1.0
-8/3.0
-10/3.5
-
-6/4.0
-7/5.0
-9/5.0
-10/5.0
-
-Angestellte mit Fachausbildung
-(z.B. Hauswirtschaftslehre)
-
-1
-2
-3
-
-9/1.0
-11/1.0
-13/1.0
-
-10/5.0
-12/5.0
-15/5.0
-
-Angestellte mit
-Gruppenleitung
-
-1
-2
-3
-
-10/1.0
-11/1.0
-12/1.0
-
-11/5.0
-12/5.0
-14/5.0
-
-Koch (3jährige Lehre)
-
-1
-2
-3
-4
-
-10/1.0
-15/1.0
-16/1.0
-
-13/5.0
-16/5.0
-18/5.0
-19/5.0
-
-1–3
-
-10/1.0
-
-15/5.0
-
-1
-2
-3
-
-11/1.0
-15/1.0
-16/1.0
-
-13/5.0
-16/5.0
-18/5.0
-
-3–4
-
-16/1.0
-
-22/5.0
-
-mit Zusatzausbildung (z.B.
-Diätkoch) 1 Klasse höher
-
-d) Technisches Personal
-Angelernte Handwerker
-Handwerker mit Berufslehre
-
-Technische Mitarbeiter mit Spezialkenntnissen, vielseitig einsetzbar
-(je nach Aufgabenbereich,
-Selbständigkeit und Leistung)
-16
-
-Funktion
-
-Qualifikationsstufe
-
-Lohnklassen
-
-und
--stufen
-
-Minimum
-
-Maximum
-
-1
-2
-3
-
-8/1.0
-10/1.0
-11/1.0
-
-10/5.0
-11/5.0
-12/5.0
-
-1
-2
-3
-
-10/1.0
-11/1.0
-12/1.0
-
-13/5.0
-16/5.0
-18/5.0
-
-3–4
-
-16/1.0
-
-22/5.0
-
-1
-2–3
-
-10/1.0
-13/1.0
-
-12/5.0
-15/5.0
-
-1
-2
-3
-
-13/1.0
-15/1.0
-16/1.0
-
-15/5.0
-17/5.0
-18/5.0
-
-16/1.0
-
-22/5.0
-
-19/1.0
-
-26/5.0
-
-19/1.0
-
-28/5.0
-
-e) Verwaltungspersonal
-Mit Handelsausbildung
-(1–2 Jahre, z.B. Büroangestellte)
-Mit kaufmännischer Lehre
-(3 Jahre)
-
-Sachbearbeiter (je nach Aufgabenbereich, Selbständigkeit,
-Leistung)
-Arztsekretariate
-Arztgehilfin mit zusätzlicher
-kaufm. Ausbildung (ohne KV)
-
-Arztgehilfin mit kaufm. Lehre
-oder Verwaltungslehre
-Selbständige Führung von
-Chefsekretariaten
-
-f) Kaderpersonal
-Einstufung je nach Erfahrung,
-Fähigkeit und Leistung
-Chef Röntgen, Labor,
-Physiotherapie, Anästhesie, OPS,
-Leitung Arbeits- oder Ergotheraphie
-Küchenchef, hauswirtschaftliche
-Betriebsleiterin, Chef-Buchhalter,
-Chef technischer Dienst
-
-17
-
-Funktion
-
-Qualifikationsstufe
-
-Lohnklassen
-
-und
--stufen
-
-Minimum
-
-Maximum
-
-g) Ärzte
-Assistenzärzte
-Anzahl Berufsmonate: unter 6 Mte
-6–17 Mte.
-18–29 Mte.
-30–41 Mte.
-42–53 Mte.
-54–65 Mte.
-66–77 Mte.
-78–89 Mte.
-> 90 Mte.
-
-24/1.5
-24/2.5
-25/2.5
-25/3.5
-26/4.0
-27/3.0
-28/3.0
-29/3.0
-29/4.5
-
-Assistenzärzte mit FMH
-
-26/1.0
-
-31/4.5
-
-Oberassistenzärzte (mit Ausübung
-Oberarztfunktion)
-
-27/1.0
-
-32/4.5
-
-Oberärzte ohne FMH
-mit FMH
-
-32/3.5
-32/3.5
-
-38/5.0
-39/5.0
-
-Oberarzt I
-(mit FMH, nicht mehr in Ausbildung)
-nach 7 OA-Jahren
-
-39/1.0
-
-40/3.5
-
-* Beförderungen in die oberste Lohnklasse einer Berufsgruppe erfolgen nur
-bei sehr guten Leistungen.
-
-18
-
-Anhang ll
-
-Reglement Arbeitszeit und Inkonvenienzen
-
-1. Arbeitszeitmodelle und Jahresarbeitszeit
-Art. 1
-
-Arbeitszeiten der Bertriebsbereiche
-
-1
-
-Die vom Regierungsrat festgelegte Sollarbeitszeit beträgt für das nichtärztliche Personal 42 Stunden pro Woche. Pro vollen Arbeitstag werden zweimal
-15 Minuten Pause gewährt. Die Spitalleitung regelt die Tagesarbeitszeiten
-nach den Bedürfnissen des Betriebes.
-2
-
-Der Pflegedienst leistet Arbeitszeit rund um die Uhr an Werk-, Sonn- und
-Feiertagen. Die Leitung des Pflegedienstes hat den Personaleinsatz so zu
-organisieren, wie es die Bedürfnisse der Behandlung und Pflege verlangen.
-3
-Der ärztliche Dienst leistet zur Sicherstellung der Notfallversorgung, neben
-der ordentlichen Arbeitszeit an den Werktagen, Präsenz- und Bereitschaftsdienst nachts sowie an Sonn- und Feiertagen. Die ärztliche Leitung bestimmt,
-wieviel Ärzte und Ärztinnen ausserhalb der ordentlichen Arbeitszeiten im Spital anwesend zu sein haben.
-4
-
-Die medizintechnischen Dienste leisten zur Sicherstellung der Notfallversorgung, neben der ordentlichen Arbeitszeit an den Werktagen, Präsenz- oder
-Bereitschaftsdienst. Die Spitalleitung regelt die Organisation nach den Bedürfnissen des Betriebes.
-5
-Die infrastrukturellen Dienste (Verpflegung, Reinigung, Wäschedienst,
-techn. Dienst, Telefonzentrale und Information) leisten neben der ordentlichen
-Arbeitszeit an den Werktagen, zusätzliche Arbeitszeit an Sonn- und Feiertagen und nachts allfällige Bereitschaftsdienste, soweit dies für die Sicherstellung des Betriebes notwendig ist.
-6
-
-Verwaltung und medizinische Sekretariate leisten ausserhalb der ordentlichen Arbeitszeit in der Regel keine zusätzlichen Dienste.
-7
-
-Die anrechenbare Arbeitszeit bei Tätigkeiten ausser Haus beträgt maximal
-8,4 Stunden pro Arbeitstag.
-
-Art. 2
-
-Arbeitszeitmodelle
-
-1
-
-Je nach Betriebsbereich eines Spitals werden Arbeitszeitmodelle mit fixen,
-flexiblen oder Gleit-/Blockzeit-Arbeitszeiten angewendet.
-19
-
-2
-Es sind nur Arbeitszeitmodelle zulässig, deren jährliche Arbeitszeit die
-Bruttojahresstunden nicht übersteigt. Die jährliche Arbeitszeit ist gleichmässig auf alle Monate aufzuteilen.
-3
-
-Die täglichen Arbeitszeiten sind so zu gestalten, dass sie den Vorschriften
-des Bundesgesetzes über die Arbeit (ArG) nicht widersprechen.
-4
-Die Spitalleitung entscheidet darüber, welches Arbeitszeitmodell in den einzelnen Spitalbereichen eingesetzt wird.
-
-Art. 3
-
-Bruttojahresstunden
-
-Die Bruttojahresstunden werden nach folgendem Muster errechnet:
-Wochen x Wochenstunden (52 x 42)
-
-2184 Stunden
-
-Die monatliche Bruttoarbeitszeit beträgt ein Zwölftel davon
-
-182 Stunden
-
-II. Nettoarbeitszeit und Stundenlohnberechnung
-Art. 4
-
-Nettoarbeitszeit
-
-Tabelle 1, Nettoarbeitszeit pro Jahr, je nach Ferienanspruch
-Komponente
-
-Jahresarbeitszeit
-bei einem Ferienanspruch von 20 Tagen/Jahr (4 Wochen)
-
-Jahresarbeitszeit
-bei einem Ferienanspruch von 25 Tagen/Jahr (5 Wochen)
-
-Jahresarbeitszeit
-bei einem Ferienanspruch von 30 Tagen/Jahr (6 Wochen)
-
-Bruttojahresarbeitszeit
-
-2184.0 Stunden
-
-2184.0 Stunden
-
-2184.0 Stunden
-
-gesetzliche und örtliche Feiertage:
-9.5 Tage pro Jahr1)
-
-– 80.0 Stunden
-(4.13%)
-
-– 80.0 Stunden
-(4.22%)
-
-– 80.0 Stunden
-(4.31%)
-
-Ferienanspruch
-(do. in Prozent der
-Nettoarbeitszeit)
-
-– 168.0 Stunden
-
-– 210.0 Stunden
-
-– 252.0 Stunden
-
-(8.68%)
-
-(11.07%)
-
-(13.59%)
-
-Nettoarbeitszeit I
-pro Jahr
-
-1936.0 Stunden
-
-1896.0 Stunden
-
-1854.0 Stunden
-
-Kurzabsenzen:
-3 Tage Krankheit und
-2 Tage andere Absenzen
-
-– 42.0 Stunden
-(2.21%)
-
-– 42.0 Stunden
-(2.26%)
-
-– 42.0 Stunden
-(2.32%)
-
-Nettoarbeitszeit ll
-pro Jahr
-
-1896.0 Stunden
-
-1854.0 Stunden
-
-1812.0 Stunden
-
-1)
-
-inklusive 2 Stunden Arbeitszeitverkürzung an Tagen vor Feiertagen.
-
-20
-
-Art. 5
-
-Berechnung des Stundenlohnes
-
-Tabelle 2, Berechnung des Stundenlohnes je nach Ferienanspruch
-
-Komponente
-
-Stundenlohn
-bei einem Ferienanspruch von 20 Tagen/Jahr (4 Wochen)
-
-Stundenlohn
-bei einem Ferienanspruch von 25 Tagen/Jahr (5 Wochen)
-
-Stundenlohn
-bei einem Ferienanspruch von 30 Tagen/Jahr (6 Wochen)
-
-Basisstundenlohn
-
-Monatslohn/
-182.0 Std.
-= Stundenlohn SL
-100.00%
-
-Monatslohn/
-182.0 Std.
-= Stundenlohn SL
-100.00%
-
-Monatslohn/
-182.0 Std.
-= Stundenlohn SL
-100.00%
-
-Ferienanteil
-
-Zuschlag = 8.68%
-
-Zuschlag = 11.07%
-
-Zuschlag = 13.59%
-
-Feiertage
-
-Zuschlag = 4.13%
-
-Zuschlag = 4.22%
-
-Zuschlag = 4.31%
-
-13. Gehaltsanteil
-
-Zuschlag = 9.40%
-
-Zuschlag = 9.61%
-
-Zuschlag = 9.82%
-
-22.21%
-
-24.90%
-
-27.72%
-
-122.21%
-
-124.90%
-
-127.72%
-
-2.21%
-
-2.26%
-
-2.32%
-
-124.42%
-
-127.16%
-
-130.04%
-
-Total Zuschläge auf
-Basisstundenlohn für
-Ferien und 13. Anteil
-Total Lohn pro Arbeitsstunde inkl. Abgeltung für Feiertage,
-Ferienanspruch und
-13. Gehaltsanteil
-Zuschlag für Kurzabsenzen
-Total Lohn pro Arbeitsstunde inkl. Abgeltung
-für Feiertage, Ferienanspruch, Kurzabsenzen und 13. Gehaltsanteil1)
-
-1)
-
-Bei Berechnung des Stundenlohnes nach Nettoarbeitszeit ll sind Kurzabsenzen bis
-zu 5 Tagen pro Jahr abgegolten (siehe Art. 7).
-
-Art. 6
-
-Zuschläge für Ferien, Feiertage und 13. Gehaltsanteil
-
-In den Arbeitsverträgen für Angestellte mit Entlöhnung im Stundenlohn sind
-der Basisstundenlohn, die Zuschläge für Ferien, Feiertage, der 13. Gehaltsanteil und der Gesamtstundenlohn auszuweisen.
-21
-
-Art. 7
-
-Gehaltsunterbruch bei Kurzabsenzen sowie bei Unfall und Krankheit
-
-Angestellte mit Entlöhnung im Stundenlohn, für welche im Stundenlohn ein
-Zuschlag für Kurzabsenzen eingerechnet wurde, haben für Kurzabsenzen
-sowie für die ersten drei Tage bei Krankheit oder Unfall keinen Gehaltsanspruch.
-
-III. Überzeit
-Art. 8
-
-Definition der Überzeit
-
-1
-
-Als Überzeit wird diejenige Arbeitszeit bezeichnet, die innerhalb eines Jahres über die Nettoarbeitszeit gemäss Art. 4 hinaus geleistet wird.
-2
-Angestellte, deren Vertrag eine Arbeitszeit von weniger als die Nettojahresarbeitszeit vorsieht, gelten als Teilzeitangestellte.
-Art. 9
-
-Entschädigung der Überzeit
-
-1
-
-Wird für die geleistete Überzeit Entschädigung in Geld vereinbart, so hat der
-oder die Angestellte Anspruch auf einen pauschalen Zuschlag von 25% auf
-den Basisstundenlohn. Mit diesem pauschalen Zuschlag sind die Anteile
-für Freitage, Feiertage, Ferien, Kurzabsenzen und 13. Gehaltsanteil abgegolten.
-2
-Leisten Teilzeitangestellte über das vertraglich fixierte Arbeitspensum hinaus Arbeitsstunden, so werden diese zusätzlich geleisteten Stunden gemäss
-Art. 5 abgerechnet.
-
-IV. Inkonvenienzen (Dienstzulagen und Zeitgutschriften)
-Art. 10
-
-Entschädigung der Arbeit ausserhalb der ordentlichen Arbeitszeit
-
-Die während dem Präsenz- oder Bereitschaftsdienst geleistete Arbeitszeit
-wird als ordentliche Arbeitszeit angerechnet. Sie ist im gleichen Verhältnis mit
-Freizeit zu kompensieren
-Art. 11
-
-Dienstzulage für Arbeit ausserhalb der ordentlichen Arbeitszeit
-
-Für angeordnete Arbeitsleistungen ausserhalb der ordentlichen Arbeitszeit
-nachts von Montag bis Freitag von 19.00 bis 07.00 sowie an Samstagen,
-Sonn- und Feiertagen wird pro Arbeitsstunde eine Zulage von Fr. 5.– gewährt
-(vorbehältlich Art. 14).
-22
-
-Art. 12
-
-Dienstzulage für Präsenzdienst
-
-Komponente
-
-von Montag bis Freitag
-nachts von 19.00 bis 07.00
-
-Tag und Nacht an Samstagen,
-Sonn- und Feiertagen
-
-Entschädigung pro
-geleistete Dienststunde
-
-2.–
-
-2.50
-
-Zeitgutschrift Variante 1
-
-+ 2 Arbeitsstunden pro
-12 Stunden Dienst
-
-+ 2 Arbeitsstunden pro
-12 Stunden Dienst
-
-Zeitgutschrift Variante 2
-
-+ 20% der Netto-Präsenzdienstzeit (Präsenzdienstzeit
-abzüglich effektiv geleistete
-Arbeitszeit)
-
-+ 20% der Netto-Präsenzdienstzeit (Präsenzdienstzeit
-abzüglich effektiv geleistete
-Arbeitszeit)
-
-Art. 13
-
-Dienstzulage für Bereitschaftsdienst
-
-Komponente
-
-von Montag bis Freitag
-nachts von 19.00 bis 07.00
-
-Tag und Nacht an Samstagen,
-Sonn- und Feiertagen
-
-Entschädigung pro
-geleistete Dienststunde
-
-1.50
-
-2.–
-
-Zeitgutschrift Variante 1
-
-+ 1 Arbeitsstunde pro
-12 Stunden Dienst
-
-+ 1 Arbeitsstunde pro
-12 Stunden Dienst
-
-Zeitgutschrift Variante 2
-
-+ 10% der Netto-Bereitschaftszeit (Bereitschaftszeit
-abzüglich effektiv geleistete
-Arbeitszeit)
-
-+ 10% der Netto-Bereitschaftszeit (Bereitschaftszeit
-abzüglich effektiv geleistete
-Arbeitszeit)
-
-Art. 14
-
-Kumulation der Dienstzulagen
-
-Die Dienstzulagen gemäss Artikel 11, 12 und 13 können nicht kumuliert werden.
-
-Art. 15
-
-Zeitgutschrift, Anwendung der Variante 1 oder 2
-
-Für die Zeitgutschrift hat sich das einzelne Spital gesamtheitlich für eine der
-beiden Varianten zu entscheiden.
-23
-
-V. Ausnahmebestimmungen
-Art. 16
-
-Spitalleitung und Ärzteschaft
-
-Für die Mitglieder der Spitalleitung sowie die Ärzte und Ärztinnen kommen die
-Abschnitte ll bis IV nicht zur Anwendung.
-
-24
+9
