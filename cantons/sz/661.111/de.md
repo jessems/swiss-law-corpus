@@ -1,0 +1,504 @@
+---
+jurisdiction: "SZ"
+number: "661.111"
+title: "Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge"
+lang: "de"
+version: "2004-07-01"
+source: "https://www.lexfind.ch/tolv/83187/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16844"
+format: "pdf"
+---
+
+661.111
+Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge
+
+1
+
+(Vom 30. April 2003)
+
+Der Regierungsrat des Kantons Schwyz,
+2
+
+gestützt auf § 22 der Verordnung über Ausbildungsbeiträge vom 29. Mai 2002,
+
+beschliesst:
+I. Voraussetzungen für Ausbildungsbeiträge
+§1
+
+Anerkannte Ausbildungen
+
+1
+
+Inländische Ausbildungen und Ausbildungsstätten müssen vom Bund oder vom
+Standortkanton auf Grund eidgenössischen oder kantonalen Rechts beziehungsweise einer interkantonalen Vereinbarung anerkannt sein.
+2
+Ausländische Ausbildungen und Ausbildungsstätten müssen vom Bund oder
+von der Interkantonalen Stipendienkonferenz (IKSK) anerkannt sein.
+3
+Das Amt für Berufsbildung führt ein Verzeichnis der stipendienrechtlich anerkannten Ausbildungen und Ausbildungsstätten.
+§2
+
+Beitragsberechtigte Vorbildungen
+
+Vorbildungen, die nach Erfüllung der Schulpflicht absolviert werden, sind stipendienberechtigt, wenn sie als Vorbereitung auf eine Erstausbildung nach § 2
+Absatz 1 und 2 der Verordnung gelten. Dazu zählen insbesondere:
+a) Berufsvorbereitungsschulen wie 10. Schuljahr, Berufseinführungsjahr, Werkjahr;
+b) Ausbildungen, die Voraussetzung für den Besuch von Berufsausbildungen
+sind wie Handels- und Diplommittelschulen, Vorschulen für medizinische,
+soziale und künstlerische Ausbildungen;
+c) Fachkurse und Berufsmaturitätsschulen, die für den Besuch einer Höheren
+Fachschule oder Hochschule vorausgesetzt werden.
+§3
+
+Beitragsberechtigte Weiterbildungen
+
+Zu den Weiterbildungen gemäss § 2 Abs. 4 der Verordnung, die Anspruch auf
+den Bezug von Studiendarlehen begründen, zählen insbesondere:
+a) von Berufsverbänden oder vom Bund anerkannte Ausbildungsgänge für
+Verbandsprüfungen, Berufsprüfungen und Höhere Fachprüfungen;
+b) Ausbildungsgänge an Fachschulen und Höhere Fachschulen, die zu einem
+anerkannten Abschluss führen;
+c) Nachdiplomstudiengänge;
+d) Berufsergänzende Ausbildungen;
+e) Kaderausbildungen.
+SRSZ 1.2.2005
+
+1
+
+661.111
+§4
+
+Mindestdauer der Ausbildung
+
+Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs
+Monaten sowie berufsbegleitende Kurse, die umgerechnet wenigstens sechs
+Vollzeitmonate dauern oder 600 Lektionen umfassen.
+
+II. Berechnung der Ausbildungsbeiträge
+§5
+
+Anrechenbare Eigenleistung
+a) Elternbeitrag
+aa) Allgemeines
+
+1
+
+Massgebend sind die Einkommens- und Vermögensverhältnisse der Eltern zu
+Beginn der Beitragsperiode. Grundlage bildet die letzte rechtskräftige Steuerveranlagung.
+2
+Der zumutbare Elternbeitrag wird auf der Grundlage des anrechenbaren Einkommens nach Massgabe von Anhang 1 ermittelt.
+3
+Stehen mehrere Kinder gleichzeitig in einer Ausbildung nach § 2 der Verordnung, wird der ermittelte zumutbare Elternbeitrag gleichmässig auf die einzelnen Ausbildungen verteilt.
+4
+Werden die Eltern steuerlich getrennt erfasst, wird ihr anrechenbares Einkommen zusammengerechnet und das Vermögen beider Elternteile berücksichtigt.
+§6
+
+bb) Ermittlung
+
+1
+
+Das anrechenbare Einkommen entspricht dem Reineinkommen gemäss Veranlagungsverfügung zur direkten Bundessteuer. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 100 000.-- übersteigenden Reinvermögens gemäss
+Veranlagungsverfügung zur Kantonssteuer.
+2
+Zum Reineinkommen hinzugerechnet werden:
+a) Unterhalts- und Verwaltungskosten infolge Liegenschaftsbesitz sowie sämtliche Schuldzinsen, soweit deren Gesamtbetrag den Ertrag der Liegenschaft
+um 20 % übersteigt;
+b) freiwillige Einkäufe bei Vorsorgeeinrichtungen der 2. Säule.
+3
+Vom Reineinkommen abgerechnet werden:
+a) Fr. 4 000.-- für jedes Kind, zu dessen Unterhalt die Eltern verpflichtet sind;
+b) Fr. 50 000.-- bei Zweitausbildungen und Weiterbildungen, sofern die Voraussetzungen von § 9 Absatz 2 Bst. a der Verordnung erfüllt sind;
+c) Fr. 20 000.-- bei Eltern, die steuerlich getrennt erfasst werden.
+§7
+1
+
+b) Beitrag der auszubildenden Person
+aa) Allgemeines
+
+Massgebend sind die Einkommensverhältnisse der auszubildenden Person
+während und die Vermögensverhältnisse zu Beginn der Beitragsperiode. Für die
+Vermögensverhältnisse bildet die letzte rechtskräftige Steuerveranlagung die
+
+2
+
+661.111
+Grundlage. Bei den Einkommensverhältnissen wird auf das aktuelle Einkommen
+während der Beitragsperiode abgestellt.
+2
+Der Beitrag ergibt sich aus dem zumutbaren Eigenerwerb pro Jahr zuzüglich
+der zumutbaren Vermögensleistung.
+§8
+
+bb) Ermittlung
+
+1
+
+Als zumutbarer Eigenerwerb pro Jahr gilt:
+a) bei Ausbildungen mit Einkünften aus dem Ausbildungsverhältnis (Lehre,
+Praktikum) 70 % des Bruttoeinkommens, mindestens jedoch Fr. 1 500.--.
+b) bei Ausbildungen ohne Einkünfte aus dem Ausbildungsverhältnis 50 % des
+Bruttoeinkommens, mindestens jedoch Fr. 1 500.-- für Ausbildungen der
+Sekundärstufe II, Fr. 3 000.-- für Ausbildungen der Tertiär- und Quartärstufe.
+2
+Alle weiteren Einkünfte wie Unterhaltsbeiträge oder Renten, auf welche die
+auszubildende Person einen eigenen Anspruch hat, werden zu 50 % als Eigenerwerb angerechnet.
+3
+Für jedes Kind, zu dessen Unterhalt die auszubildende Person verpflichtet ist,
+werden Fr. 10 000.-- vom Bruttoeinkommen abgezogen.
+4
+Das nach Abzug der Freigrenze verbleibende Reinvermögen, dividiert durch die
+Anzahl bevorstehender Ausbildungsjahre, wird als jährlich zumutbare Leistung
+aus dem Vermögen angerechnet. Die Freigrenze beträgt:
+a) Fr. 20 000.--;
+b) Fr. 10 000.-- zusätzlich für jedes Kind, zu dessen Unterhalt die auszubildende Person verpflichtet ist.
+§9
+
+c) Beitrag des Ehegatten
+
+1
+
+Massgebend sind die Einkommensverhältnisse und die Vermögensverhältnisse
+des Ehegatten zu Beginn der Beitragsperiode. Grundlage bildet die letzte rechtskräftige Steuerveranlagung.
+2
+Der Beitrag ergibt sich aus 50 % des Reineinkommens gemäss Veranlagungsverfügung zur direkten Bundessteuer zuzüglich 10 % des Fr. 30 000.-- übersteigenden Reinvermögens gemäss Veranlagungsverfügung zur Kantonssteuer.
+3
+Für jedes Kind, zu dessen Unterhalt die auszubildende Person verpflichtet ist,
+werden Fr. 10 000.-- vom Reineinkommen abgezogen, sofern der Abzug nicht
+bereits gemäss § 8 Abs. 3 erfolgt ist.
+4
+Geht der Ehegatte keinem Erwerb nach, wäre die Aufnahme einer Erwerbstätigkeit jedoch zumutbar, wird ein fiktives Ehegatteneinkommen hinzugerechnet.
+Dieses entspricht dem mutmasslichen Verdienst, den der Ehegatte auf Grund
+seiner Ausbildung bei ausgeglichener Wirtschaftslage erzielen könnte.
+§ 10
+
+d) Grundlagen für die Einkommens- und Vermögensverhältnisse
+
+1
+
+Liegt keine rechtskräftige Steuerveranlagung vor, ist die Leistungsfähigkeit
+nach analogen Berechnungsgrundsätzen auf Grund der aktuellen Einkommensund Vermögensverhältnisse zu ermitteln.
+
+SRSZ 1.2.2005
+
+3
+
+661.111
+2
+
+Das anrechenbare Einkommen von quellenbesteuerten Personen beträgt 80 %
+des der Quellensteuer zugrundeliegenden, auf ein Jahr aufgerechneten aktuellen
+Bruttolohnes.
+3
+Hat sich das bundessteuerpflichtige Reineinkommen seit der letzten rechtskräftigen Steuerveranlagung um mindestens 20 % geändert, ist dies zu berücksichtigen.
+4
+Die gesuchstellende Person hat auf die veränderten wirtschaftlichen Verhältnisse hinzuweisen und diese zusammen mit dem Gesuch zu belegen.
+§ 11
+
+3
+
+Massgebende Kosten
+a) Ausbildungs- und Lebenshaltungskosten
+
+1
+
+Für folgende ausbildungsbedingten Ausgaben werden die effektiven Kosten bis
+zum nachstehenden Maximum pro Jahr angerechnet:
+a) Schul- und Studiengelder:
+- Sekundärstufe II und Vorbildungen
+Fr.
+5 000.-- Tertiär- und Quartärstufe
+Fr. 10 000.-b) Auswärtige Unterkunft und Verpflegung im Internat
+Fr.
+8 500.-c) Reisekosten
+Fr.
+3 000.-2
+Für folgende ausbildungsbedingten Ausgaben werden die nachstehenden Pauschalen pro Jahr angerechnet:
+a) Schulmaterial:
+- Sekundärstufe II und Berufsvorbereitungsschulen
+Fr.
+1 000.-- Tertiär- und Quartärstufe
+Fr.
+2 000.-b) Mittagsverpflegung zu Hause
+Fr.
+1 000.-c) Mittagsverpflegung auswärts
+Fr.
+2 500.-d) Auswärtige Unterkunft und Verpflegung:
+- bis 20-jährig
+Fr.
+8 500.-- ab 20-jährig
+Fr. 12 000.-e) Übrige Auslagen (Kleider, Schuhe, Versicherung, Taschengeld):
+- bis 20-jährig
+Fr.
+1 800.-- ab 20-jährig
+Fr.
+2 400.-3
+Für jedes Kind, zu dessen Unterhalt die auszubildende
+Person verpflichtet ist, werden angerechnet
+Fr.
+4 000.-§ 12
+
+b) Auswärtige Unterkunft und Verpflegung
+
+Fallen Kosten für Unterkunft und Verpflegung ausserhalb des Elternhauses an,
+wird die Pauschale berücksichtigt, wenn:
+a) der Ausbildungsort vom Wohnort der Eltern der auszubildenden Person in
+der Regel nicht innerhalb von 60 Minuten mit öffentlichen Verkehrsmitteln
+(Haltestelle zu Haltestelle) erreicht werden kann;
+b) die auszubildende Person nach Abschluss einer ersten Berufsausbildung
+oder einer Mittelschule während mindestens zwei Jahren durch eigene Erwerbstätigkeit finanziell von den Eltern unabhängig war;
+c) die auszubildende Person verheiratet ist;
+d) gesundheitliche oder familiäre Gründe die Unterkunft bei den Eltern unzumutbar machen.
+4
+
+661.111
+§ 13
+
+c) Ausnahme
+
+1
+
+Für Ausbildungen im Ausland werden die effektiven Schul- oder Studiengelder
+angerechnet, maximal aber Fr. 20 000.— pro Jahr. Die übrigen ausbildungsbedingten Kosten werden nach den §§ 11 und 12 angerechnet.
+2
+Für den Besuch ausländischer Ausbildungsstätten werden höhere Kosten nur
+dann angerechnet, wenn der Auslandaufenthalt zwingender Bestandteil einer in
+der Schweiz besuchten Ausbildung ist oder wenn die Ausbildungsmöglichkeit in
+der Schweiz nicht besteht.
+§ 14
+
+Höhe der Stipendien
+
+Die Höchstansätze für Stipendien betragen pro Ausbildungsjahr:
+a) Fr. 10 000.-- für Ausbildungen der Sekundärstufe II;
+b) Fr. 13 000.-- für Ausbildungen der Tertiär- und Quartärstufe;
+c) Sie erhöhen sich für jedes in der Unterhaltspflicht der auszubildenden Person stehende Kind um Fr. 3 000.--.
+§ 15
+
+4
+
+Studiendarlehen
+
+1
+
+Als Ergänzung zu Stipendien können Darlehen gewährt werden, wenn die Höhe
+des Stipendiums den ausgewiesenen Bedarf nicht zu decken vermag, auf Grund
+des berechneten Betrages kein Stipendium ausgerichtet werden kann, die vorausgesetzten Einnahmen aus anerkennenswerten Gründen nicht erzielt werden
+können oder die Beendigung der Ausbildung kurz bevor steht, die übliche Ausbildungsdauer aber bereits überschritten ist.
+2
+Für Studiendarlehen ist ein Kreditvertrag zwischen der Darlehensnehmerin oder
+dem Darlehensnehmer und der Schwyzer Kantonalbank abzuschliessen. Dieser
+hat namentlich die Höhe des Darlehens, die mutmassliche Darlehensdauer, die
+Verzinsung und die Rückerstattung zu regeln. Es können weitere Bedingungen
+aufgenommen werden.
+3
+Bei verspäteter Rückzahlung ist ein Verzugszins in der Höhe des Zinssatzes
+einer ersten Hypothek der Schwyzer Kantonalbank, mindestens aber von fünf
+Prozent zu entrichten.
+4
+Das Amt für Berufsbildung entscheidet über Erleichterungen der Rückzahlung,
+der Regierungsrat über den Verzicht auf die Verzinsung oder Rückzahlung von
+Darlehen gemäss § 14 Abs. 3 der Verordnung.
+III. Verfahren
+§ 16
+
+Gesuch um Ausbildungsbeiträge
+
+1
+
+Gesuche um Ausbildungsbeiträge sind mit dem amtlichen Formular und den
+verlangten Unterlagen der Stipendienstelle innerhalb der nachfolgend aufgeführter Fristen einzureichen:
+a) bei Ausbildungsbeginn zwischen Mai und Oktober bis am darauf folgenden
+1. Dezember;
+b) bei Ausbildungsbeginn zwischen November und April bis am darauf folgenden 1. Juni.
+
+SRSZ 1.2.2005
+
+5
+
+661.111
+2
+
+Bei unmündigen Personen reichen die gesetzliche Vertreterin oder der gesetzliche Vertreter das Gesuch ein.
+3
+Die Stipendienstelle kann bei Bedarf weitere Unterlagen einfordern.
+4
+Auf Gesuche wird nicht eingetreten, wenn sie:
+a) nicht fristgerecht eingereicht werden;
+b) unvollständig eingereicht werden und die benötigten Unterlagen trotz Aufforderung nicht innerhalb der gesetzten Frist nachgereicht werden.
+5
+Bei mehrjährigen Ausbildungen ist jährlich vor Ablauf der Eingabefristen ein
+Erneuerungsgesuch einzureichen.
+§ 17
+
+Entscheid
+
+Das Amt für Berufsbildung entscheidet über die Gesuche um Ausbildungsbeiträge.
+§ 18
+
+Auszahlung der Ausbildungsbeiträge
+
+1
+
+Stipendien werden in der Regel in zwei Raten an die Person ausbezahlt, die
+das Gesuch eingereicht hat.
+Die Auszahlung der Raten erfolgt nach Eingang einer Bestätigung über die
+Aufnahme bzw. Fortsetzung der Ausbildung.
+3
+Bewilligte Stipendien verfallen, wenn sie nicht während des Ausbildungsjahres,
+für das sie bestimmt sind, beansprucht werden.
+4
+Studiendarlehen können nach Vertragsunterzeichnung mit der Schwyzer Kantonalbank beansprucht werden.
+2
+
+IV. Übergangs- und Schlussbestimmungen
+§ 19
+
+Übergangsbestimmung
+
+1
+
+Ausbildungsbeiträge für Ausbildungen bzw. Ausbildungsjahre mit Beginn nach
+dem 1. Juli 2003 werden nach neuem Recht berechnet.
+2
+Ausbildungsbeiträge für Ausbildungen bzw. Ausbildungsjahre mit Beginn vor
+dem 1. Juli 2003 werden nach altem Recht berechnet, sofern das Gesuch bis
+am 30. Juni 2003 eingereicht wird. Auf nach dem 30. Juni 2003 eingereichte
+Gesuche kommt in jedem Fall das neue Recht zur Anwendung.
+§ 20
+
+Aufhebung bisherigen Rechts
+
+Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarle5
+hen vom 28. Oktober 1986 wird aufgehoben.
+§ 21
+1
+
+Inkrafttreten
+
+Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+2
+6
+Sie tritt am 1. Juli 2003 in Kraft.
+
+6
+
+661.111
+Anhang 1
+Elternbeitrag pro Jahr
+Anrechenbares
+Einkommen
+
+Elternbeitrag
+
+Anrechenbares
+Einkommen
+
+Elternbeitrag
+
+50 000
+51 000
+52 000
+53 000
+54 000
+55 000
+56 000
+57 000
+58 000
+59 000
+60 000
+61 000
+62 000
+63 000
+64 000
+65 000
+66 000
+67 000
+68 000
+69 000
+70 000
+
+0
+300
+600
+900
+1 200
+1 500
+1 800
+2 200
+2 600
+3 000
+3 400
+3 800
+4 200
+4 600
+5 100
+5 600
+6 100
+6 600
+7 100
+7 600
+8 100
+
+71 000
+72 000
+73 000
+74 000
+75 000
+76 000
+77 000
+78 000
+79 000
+80 000
+81 000
+82 000
+83 000
+84 000
+85 000
+86 000
+87 000
+88 000
+89 000
+90 000
+91 000
+
+8 600
+9 200
+9 800
+10 400
+11 000
+11 600
+12 200
+12 800
+13 400
+14 000
+14 700
+15 400
+16 100
+16 800
+17 500
+18 200
+18 900
+19 600
+20 300
+21 000
+21 800
+
+Je weitere Fr. 1 000.-- anrechenbares Einkommen erhöht sich der zumutbare
+Elternbeitrag um Fr. 800.--.
+1
+
+Abl 2003 732 und Änderung vom 29. Juni 2004 (Abl 2004 1117).
+SRSZ 661.110.
+3
+Abs. 2 Bst. e in der Fassung vom 29. Juni 2004.
+4
+Abs. 4 neue eingefügt am 29. Juni 2004.
+5
+GS 17-607.
+6
+Abl 2003 737; Änderung vom 29. Juni 2004 ist am 1. Juli 2004 in Kraft getreten.
+2
+
+SRSZ 1.2.2005
+
+7
