@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/985_985_985"
 title: "Legge federale del 6 ottobre 1989 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20000101-it-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20010301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sulle finanze della Confederazione
 611.0
 
 (LFC)
-del 6 ottobre 1989 (Stato 15 febbraio 2000)
+del 6 ottobre 1989 (Stato 13 marzo 2001)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 85 numeri 1, 2 e 10 della Costituzione federale 1;2
-visto il messaggio del Consiglio federale del 24 agosto 1988 3,
+visto l’articolo 85 numeri 1, 2 e 10 della Costituzione federale1;2
+visto il messaggio del Consiglio federale del 24 agosto 19883,
 decreta:
 
 Capitolo 1: Campo di applicazione e principi
@@ -57,11 +57,11 @@ lordo, della specificazione e dell’annualità.
 
 RU 1990 985
 1
-[CS 1 3]. A queste disposizioni corrispondono ora gli articoli 167 e 178 della Cost.
-federale del 18 apr. 1999 (RS 101).
+[CS 1 3]. A questa disposizione corrisponde ora l’articolo 167 della Cost. federale del
+18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. 7 dell'all. della LF dell'8 ott. 1999, in vigore dal 1° gen. 2000 (RU
-2000 273 277; FF 1999 4178 4961).
+Nuovo testo giusta l’art. 31 n. 2 della LF del 23 giu. 2000 sulla Cassa pensioni della
+Confederazione, in vigore dal 1° mar. 2001 (RS 172.222.0).
 3
 FF 1988 III 721
 4
@@ -108,8 +108,7 @@ riducono il patrimonio;
 
 b.
 
-creano valori patrimoniali direttamente destinati a scopi amministrativi
-(patrimonio amministrativo).
+creano valori patrimoniali direttamente destinati a scopi amministrativi (patrimonio amministrativo).
 
 3 Le entrate sono i pagamenti di terzi che:
 
@@ -129,7 +128,7 @@ Contenuto del conto economico
 
 1 Il conto economico determina l’eccedenza dei ricavi o delle spese dell’esercizio.
 
-Procedendo dal saldo del conto finanziario, include tutte le spese e i ricavi conta bili.
+Procedendo dal saldo del conto finanziario, include tutte le spese e i ricavi contabili.
 2 Le spese e i ricavi totali dell’esercizio devono inoltre essere articolati per categoria.
 
 Art. 7
@@ -147,7 +146,7 @@ Art. 8
 Conti delle aziende e degli istituti federali non autonomi
 
 I conti delle aziende e degli istituti federali non autonomi sono presentati con il
-conto amministrativo e il conto capitale della Confederazione. 6
+conto amministrativo e il conto capitale della Confederazione.6
 
 2
 
@@ -218,11 +217,10 @@ Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC - RS 171
 
 Gestione finanziaria
 
-2 Nel disegno, il Consiglio federale riprende senza modifiche il progetto della Dele-
-
-gazione amministrativa dell’Assemblea federale per il preventivo della stessa e il
+2 Nel disegno, il Consiglio federale riprende senza modifiche il progetto della Delegazione amministrativa dell’Assemblea federale per il preventivo della stessa e il
 progetto del Tribunale federale e del Tribunale federale delle assicurazioni per il
 loro preventivo.7
+
 Art. 15
 
 Uscite ed entrate
@@ -233,9 +231,8 @@ presunte per l’esercizio relativo, classificate secondo gli uffici e il genere
 2 Le uscite e le entrate sono iscritte per l’ammontare totale, senza compensazione,
 
 nel preventivo concernente l’anno cui si riferiscono.
-3 Le rimunerazioni tra uffici sono di regola vietate. Le eccezioni devono essere men-
+3 Le rimunerazioni tra uffici sono di regola vietate. Le eccezioni devono essere menzionate separatamente nel preventivo.
 
-zionate separatamente nel preventivo.
 Art. 16
 
 Valutazione dei crediti di pagamento
@@ -259,7 +256,6 @@ Aggiunte ordinarie
 o non basti, dev’essere chiesto un credito aggiuntivo. Il Consiglio federale presenta
 periodicamente all’Assemblea federale le domande di crediti aggiuntivi.
 2 L’Assemblea federale può riportare all’anno in corso la parte non utilizzata di un
-
 credito di pagamento stanziato nell’anno precedente, se trattasi della continuazione
 o del compimento di opere, lavori o provvedimenti.
 3 Non devono essere chiesti crediti aggiuntivi per le parti di terzi al ricavo di deter-
@@ -279,7 +275,7 @@ Delegazione delle finanze delle Camere federali.
 
 4
 
-Introdotto dal n. 7 dell'all. della LF dell'8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Introdotto dal n. 7 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000
 273 277; FF 1999 4178 4961).
 
 611.0
@@ -287,9 +283,9 @@ Introdotto dal n. 7 dell'all. della LF dell'8 ott. 1999, in vigore dal 1° gen. 
 Legge federale
 
 2 Il Consiglio federale sottopone tali spese urgenti all’approvazione dell’Assemblea
-
 federale con la successiva aggiunta al bilancio oppure, se ciò non fosse più possibile,
 con il consuntivo.
+
 Art. 19
 
 Riserve
@@ -304,15 +300,13 @@ Finanziamenti speciali
 
 perati fondi a destinazione vincolata. Per operare un tale finanziamento è necessaria
 una base legale.
-2 Le uscite che non servono per l’acquisto di valori patrimoniali possono essere ca-
+2 Le uscite che non servono per l’acquisto di valori patrimoniali possono essere capitalizzate soltanto se devono essere coperte da entrate a destinazione vincolata.
 
-pitalizzate soltanto se devono essere coperte da entrate a destinazione vincolata.
 Art. 21
 
 Aumento e diminuzione del patrimonio amministrativo
 
-L’aumento di valori patrimoniali direttamente assegnati a scopi amministrativi
-(patrimonio amministrativo) è iscritto al valore d’acquisto; la diminuzione, al valore
+L’aumento di valori patrimoniali direttamente assegnati a scopi amministrativi (patrimonio amministrativo) è iscritto al valore d’acquisto; la diminuzione, al valore
 contabile.
 Art. 22
 
@@ -324,7 +318,6 @@ della loro durata d’impiego e della possibilità di realizzazione.
 2 I prestiti e le partecipazioni sono di regola valutati secondo principi commerciali.
 3 ... 8
 4 Gli ammortamenti non influiscono sull’esistenza e sull’ammontare delle pretese
-
 dello Stato verso terzi.
 
 Capitolo 4: Pianificazione finanziaria
@@ -334,7 +327,6 @@ Nozione e contenuto
 
 1 Il Consiglio federale provvede a una pianificazione finanziaria pluriennale.
 2 Dopo l’inizio della legislatura, sottopone per conoscenza all’Assemblea federale,
-
 insieme con le linee direttive della politica di governo, il piano finanziario della legislatura.
 3 Il piano finanziario della legislatura stabilisce il fabbisogno finanziario per la legi-
 
@@ -376,7 +368,6 @@ Credito d’impegno
 
 finanziari la cui durata supera l’anno di preventivo.
 2 Il credito d’impegno determina l’ammontare entro cui il Consiglio federale può
-
 contrarre impegni finanziari.
 3 Esso è limitato nel tempo soltanto se lo prevede il decreto di stanziamento.
 4 I crediti d’impegno sono segnatamente necessari per:
@@ -422,9 +413,8 @@ zione. Ove non sia possibile un computo esatto, deve menzionarlo nella domanda,
 Legge federale
 
 indicando gli elementi di calcolo e i fattori d’incertezza; occorrendo, vanno espressamente previste e indicate le opportune riserve.
-3 Ove sia necessario per chiarire l’ampiezza e il costo d’un progetto complesso, de-
+3 Ove sia necessario per chiarire l’ampiezza e il costo d’un progetto complesso, dev’essere previamente domandato un credito di studio.
 
-v’essere previamente domandato un credito di studio.
 Art. 27
 
 Autorizzazione
@@ -459,8 +449,8 @@ Rendiconto dei crediti d’impegno
 gno.
 2 I crediti d’impegno inutilizzati decadono se il progetto è stato attuato.
 3 L’Assemblea federale revoca i crediti d’impegno inutilizzati se l’attuazione del
-
 progetto non è più opportuna o possibile.
+
 Art. 31
 
 Crediti aggiuntivi
@@ -468,9 +458,7 @@ Crediti aggiuntivi
 1 Se, prima o durante l’attuazione d’un progetto, risulta che il credito d’impegno non
 
 basta, dev’essere domandato senza indugio un credito aggiuntivo.
-2 Per i costi dovuti al rincaro, il credito aggiuntivo può essere chiesto dopo l’esecu-
-
-zione del progetto.
+2 Per i costi dovuti al rincaro, il credito aggiuntivo può essere chiesto dopo l’esecuzione del progetto.
 3 Per i progetti la cui esecuzione non ammette indugi, il Consiglio federale può au-
 
 torizzare l’avvio o il proseguimento dei lavori prima dello stanziamento del credito
@@ -503,9 +491,7 @@ Servizi
 1 Ogni servizio è responsabile dell’impiego accurato, economico e parsimonioso dei
 
 valori patrimoniali e dei crediti che gli sono affidati.
-2 I servizi possono contrarre impegni e fare pagamenti soltanto nell’ambito dei cre-
-
-diti stanziati. I crediti possono essere utilizzati unicamente per lo scopo assegnato e
+2 I servizi possono contrarre impegni e fare pagamenti soltanto nell’ambito dei crediti stanziati. I crediti possono essere utilizzati unicamente per lo scopo assegnato e
 per bisogni indispensabili.
 3 Il servizio che amministra crediti per i bisogni di più servizi accerta la fondatezza
 
@@ -557,13 +543,12 @@ patrimonio finanziario.
 delle finanze ed i prestiti loro concessi dalla Confederazione sono rimunerati alle
 condizioni di mercato.
 4 Gli ordini emessi dalle unità amministrative della Confederazione ed eseguiti per il
-
 tramite dell’Amministrazione federale delle finanze costituiscono il fondamento
-delle scritture contabili riguardanti le spese. 10
+delle scritture contabili riguardanti le spese.10
 5 L’Amministrazione federale delle finanze è autorizzata a rappresentare in giudizio
-
 la Confederazione per l’esazione dei crediti contestati o per respingere le pretese pecuniarie infondate. Essa può rinunciare all’esazione ove appaia che sarà infruttuosa
 o che la spesa risulterà sproporzionata all’ammontare litigioso.
+
 Art. 36
 
 Investimento di capitali disponibili
@@ -572,17 +557,14 @@ Investimento di capitali disponibili
 
 e fruttino un interesse alle condizioni di mercato. Il Consiglio federale emana istruzioni per gli investimenti all’estero.
 2 L’acquisto di fondi o di diritti di partecipazione a imprese con fine lucrativo non è
-
 permesso a scopo d’investimento.
 3 La Banca nazionale svizzera custodisce e gestisce gratuitamente i titoli della Con-
 
 federazione. Essa consiglia l’Amministrazione federale delle finanze nelle questioni
 d’investimento.
-4 Per l’investimento dei capitali della Cassa pensioni della Confederazione sono ap-
+4 Il denaro di fondi speciali, costituiti in virtù di un atto legislativo, può essere inve-
 
-plicabili le disposizioni sulla previdenza professionale. Tali disposizioni sono pure
-applicabili per l’investimento dei capitali di fondi speciali che sono stati costituiti
-mediante un atto legislativo.11
+stito conformemente alle disposizioni in materia di previdenza professionale.11
 Art. 36a12
 
 Raccolta di fondi
@@ -597,12 +579,14 @@ concernente la tesoreria e la raccolta di fondi.
 
 10
 11
+
 12
 
 Nuovo testo giusta il n. II della LF del 7 ott. 1994, in vigore dal 1° lug. 1995
 (RU 1995 836 840; FF 1994 II 645).
-Introdotto dal n. I della LF del 18 dic. 1998, in vigore dal 1° lug. 1999 (RU 1999 2456
-2457; FF 1998 2393).
+Introdotto dal n. I della LF del 18 giu. 1999 (RU 1999 3131; FF 1999 698).Nuovo testo
+giusta l’art. 31 n. 2 della LF del 23 giu. 2000 sulla Cassa pensioni della Confederazione,
+in vigore dal 1° mar. 2001 (RS 172.222.0).
 Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000 (RU 1999 3131
 3132; FF 1999 698).
 
@@ -612,7 +596,7 @@ Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000 (RU 1
 
 Gestione finanziaria
 
-Capitolo 7: Compilazione dei conti in casi speciali 13
+Capitolo 7: Compilazione dei conti in casi speciali13
 Art. 37 ... 14
 Le finanze e la contabilità delle aziende e degli istituti federali non autonomi devono
 essere conformi, salvi restando i principi generali (art. 2 e 3), alle esigenze dell’esercizio. I conti devono essere compilati in modo che sia possibile verificarne con sicurezza e compiutezza lo stato patrimoniale, i debiti, i crediti e il risultato d’esercizio.
