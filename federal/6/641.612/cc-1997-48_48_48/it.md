@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Ordinanza del DFF del 28 novembre 1996 sulle agevolazioni fiscali e l'interesse di mora per l'imposta sugli oli minerali"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per l’imposta sugli oli minerali
 
 641.612
 
-del 28 novembre 1996 (Stato 27 novembre 2001)
+del 28 novembre 1996 (Stato 28 dicembre 2001)
 
 Il Dipartimento federale delle finanze,
 vista la legge federale del 21 giugno 19961 sull’imposizione degli oli minerali
@@ -44,8 +44,7 @@ Art. 3
 L’imposta è restituita su:
 a.
 
-l’1,2 per mille del volume imponibile all’atto del trasbordo nelle
-autocisterne;
+l’1,2 per mille del volume imponibile all’atto del trasbordo nelle autocisterne;
 
 b.
 
@@ -84,8 +83,7 @@ dall’allegato 2.
 4 Alle aziende che utilizzano, in proprio o in coproprietà, almeno un veicolo a mo-
 
 tore a due assi è restituita l’imposta corrispondente al consumo integrale secondo
-norma; alle altre aziende è restituita la metà dell’imposta al consumo secondo
-norma.
+norma; alle altre aziende è restituita la metà dell’imposta al consumo secondo norma.
 Art. 5
 
 Veicoli e macchine
@@ -113,12 +111,10 @@ e.
 
 veicoli per terreno vario usualmente impiegati nell’agricoltura.
 
-2 La
+2 La mezza restituzione è accordata per trattori monoassi, le motofalciatrici, gli spia-
 
-mezza restituzione è accordata per trattori monoassi, le motofalciatrici, gli
-spianatoi a motore, gli erpici a motore e le motosarchiatrici, le macchine semoventi
-per raccogliere l’erba o il fieno.
-
+natoi a motore, gli erpici a motore e le motosarchiatrici, le macchine semoventi per
+raccogliere l’erba o il fieno.
 Art. 6
 
 Superfici determinanti
@@ -422,8 +418,7 @@ carburanti;
 
 b.
 
-l’ordinanza del 15 agosto 19725 che regola la restituzione dei tributi
-doganali riscossi sui carburanti impiegati per scopi agricoli e forestali.
+l’ordinanza del 15 agosto 19725 che regola la restituzione dei tributi doganali riscossi sui carburanti impiegati per scopi agricoli e forestali.
 
 2. L’ordinanza del DFF del 5 novembre 19876 sulle merci reversali è modificata
 come segue:
@@ -473,13 +468,9 @@ Allegato 18
 (art. 1)
 
 Agevolazioni fiscali
-Voce
-di tariffa 9
+Voce di tariffa9 Designazione della merce
 
-Designazione della merce
-
-Aliquota di dazio sugli
-oli minerali
+Aliquota di favore
 Imposta
 
 Impiego
@@ -489,11 +480,10 @@ fiscale
 
 per 1000 l
 a 15°C
-Fr.
+fr.
 
 Gruppo 1: Trasporti pubblici
-2707.
-1010
+2707. 1010
 2010
 3010
 4010
@@ -501,20 +491,46 @@ Gruppo 1: Trasporti pubblici
 6010
 9110
 9910
-2709.
-0010
+2709. 0010
+2710. 1111
+1112
+1119
+1911
+1912
+1919
+2711.
+1110
+1210
+1310
+1410
+1910
 
-benzoli
-toluoli
-xiloli
+benzolo
+toluolo
+xilolo
 naftalene
-altre miscele di idrocarburi
-aromatici
+altre miscele
+di idrocarburi aromatici
 fenoli
 oli di creosoto
 altri prodotti della voce 2707
-Oli greggi di petrolio o di minerali
-bituminosi
+Oli greggi di petrolio
+o di minerali bituminosi
+benzina e sue frazioni
+white spirit
+oli di questa voce
+petrolio
+olio diesel
+oli di questa voce
+Gas di petrolio
+e altri idrocarburi gassosi:
+– liquidi:
+– – gas di petrolio
+– – propano
+– – butani
+– – etilene, propilene,
+butilene e butadiene
+– – altri
 
 154.—
 154.—
@@ -534,10 +550,6 @@ esente
 esente
 esente
 esente
-esente
-
-154.—
-
 esente
 
 154.—
@@ -546,7 +558,9 @@ esente
 172.80
 165.60
 172.80
+172.80
 
+esente
 esente
 esente
 esente
@@ -568,85 +582,58 @@ esente
 esente
 esente
 
-2710.
-0011
-0012
-0013
-0014
-0015
-0019
-2711.
-1110
-1210
-1310
-1410
-1910
-
-Benzina
-– non addizionata di piombo
-– altra
-white spirit
-olio diesel
-petrolio
-oli di questa voce
-Gas di petrolio e altri idrocarburi
-gassosi
-– liquidi:
-– – gas di petrolio
-– – propano
-– – butani
-– – etilene, propilene, butilene e
-butadiene
-– – altri
-
-Le seguenti corse di
-imprese pubbliche di
-trasporto effettuate
-nell’ambito di una concessione del Dipartimento federale
-dell’ambiente, dei trasporti, dell’energia e
-delle comunicazioni:
+Le seguenti corse
+di imprese pubbliche
+di trasporto effettuate
+nell’ambito di una
+concessione del
+Dipartimento federale
+dell’ambiente, dei
+trasporti, dell’energia
+e delle telecomunicazioni:
 – con veicoli su rotaia;
 – con natanti;
 – su strada
 Sono incluse le corse
-sostitutive o di rinforzo
-nonché le corse con
-veicoli vuoti eseguite
-per necessità dell’esercizio.
+sostitutive o di rinforzo nonché le corse
+con veicoli vuoti eseguite per necessità
+dell’esercizio.
 
-per 1000 kg
-Fr.
+per
+1000 kg
+fr.
 
-– gassosi
-2110 – – gas di petrolio
-2910 – – altri
+2110
+2910
 
 8
 9
 
+– gassosi:
+– – gas di petrolio
+– – altri
+
 180.—
 180.—
 
 esente
 esente
 
-Aggiornato giusta il n. I dell’O del DFF dell’8 dic. 1998 (RU 1999 595), del 30 mar.
-1999 (RU 1999 2707) e del 30 ott. 2001, in vigore dal 1° gen. 2001 (RU 2001 2754).
+Nuovo testo giusta il n. I dell’O del DFF del 23 nov. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3383).
 RS 632.10 allegato
 
 7
 
 641.612
 
-Voce
-di tariffa
+Voce di tariffa
 
 Imposte
 
 Designazione della merce
 
-Aliquota di dazio sugli
-oli minerali
+Aliquota di favore
 Imposta
 
 Impiego
@@ -656,63 +643,59 @@ fiscale
 
 per 1000 l
 a 15°C
-Fr.
+fr.
 
-2901.
-
-Idrocarburi aciclici, gassosi
-
-91.80
-
-esente
-
-Metanolo
-
-59.90
-
-esente
-
-Estere metilico di colza
-
-122.80
-
-esente
-
-1011
+2901. 1011
 2110
 2210
 2310
 2411
 2911
-2905.
-1110
-3824.
-9030
-Gruppo 2: Agricoltura, silvicoltura, pesca
-professionale
-2710.
+2905. 1110
+3824. 9030
 
-Benzina:
-0011 – non addizionata di piombo
-0012 – altra
-0014 – olio diesel
+Idrocarburi aciclici, gassosi
 
-154.—
+metanolo
+estere metilico di colza
+
+91.80
+91.80
+91.80
+91.80
+91.80
+91.80
+59.90
+122.80
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+Gruppo 2: Agricoltura, silvicoltura, pesca professionale
+2710. 1111
+1912
+
+benzina e sue frazioni
+olio diesel
+
 154.—
 172.80
 
 esente
 esente
-esente
 
-Per l’agricoltura, la
-silvicoltura e la pesca
-professionale
+Per l’agricoltura,
+la silvicoltura e la
+pesca professionale
 
-Gruppo 3: Carburanti per determinate utilizzazioni
-stazionarie10
-2707.
-1010
+Gruppo 3: Carburanti per determinate utilizzazioni stazionarie10
+2707. 1010
 2010
 3010
 4010
@@ -720,117 +703,121 @@ stazionarie10
 6010
 9110
 9910
-
-benzoli
-toluoli
-xiloli
-naftalene
-altre miscele di idrocarburi aromatici
-fenoli
-oli di creosoto
-altri prodotti della voce 2707
-
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-2709.
-0010
-
-Oli greggi di petrolio o di minerali
-bituminosi
-
-8.80
-
-esente
-
-2710.
-0011
-0012
-0013
-0014
-
-benzina, non addizionata di piombo
-altre benzine
-white spirit
-olio diesel
-
-8.80
-8.80
-9.20
-3.–
-
-esente
-esente
-esente
-esente
-
+2709. 0010
+2710. 1111
+1112
+1119
+1911
+1912
+1919
+2901. 1091
+2421
+2991
+2902. 1110
+1910
+2010
 10
 
 11
 
 8
 
-– Propulsione
-di motori per
-impianti di
-cogenerazione
-– Impianti fissi
-per la produzione di energia elettrica
-(propulsione
-di generatori)11
-– Prova al banco di motori
-nuovi di costruzione propria
+benzolo
+toluolo
+xilolo
+naftalene
+altre miscele
+di idrocarburi aromatici
+fenoli
+oli di creosoto
+altri prodotti della voce 2707
+Oli greggi di petrolio
+o di minerali bituminosi
+benzina e sue frazioni
+white spirit
+oli di questa voce
+petrolio
+olio diesel
+oli di questa voce
+Idrocarburi aciclici,
+diversi da quelli gassosi
+Idrocarburi ciclici
 
-I motori a combustione interna fissi nonché le turbine a gas possono essere azionati
-soltanto con combustibili e carburanti secondo l’allegato 5 dell’ordinanza del 16
-dicembre 1985 contro l’inquinamento atmosferico (RS 814.318.142.1).
-Sono reputati impianti fissi per la produzione d’energia elettrica anche gli impianti
-trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine e
-veicoli diesel-elettrici.
+8.80
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+esente
+
+8.80
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+esente
+
+8.80
+8.80
+9.20
+3.—
+9.50
+3.—
+3.—
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+– Propulsione di
+motori per impianti di cogenerazione
+– Impianti fissi per
+la produzione di
+energia elettrica
+(propulsione di
+generatori)11
+– Prova al banco
+di motori nuovi di
+costruzione propria
+
+I motori a combustione interna fissi nonché le turbine a gas possono essere azionati soltanto con combustibili e carburanti secondo l’allegato 5 dell’ordinanza contro
+l’inquinamento atmosferico (RS 814.318.142.1).
+Sono reputati impianti fissi per la produzione d’energia elettrica anche gli impianti trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine
+e veicoli diesel-elettrici.
 
 641.612
 
 Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
 
-Voce
-di tariffa
-
-2710.
-0011
-0012
+Voce di tariffa
 
 Designazione della merce
 
-petrolio
-oli di questa voce
+Aliquota di favore
+Imposta
 
-2901.
-1091
-2421
-2991
-
-Idrocarburi aciclici,
-diversi da quelli gassosi
-
-2902.
-1110
-1910
-2010
 3010
 4110
 4210
@@ -839,11 +826,7 @@ diversi da quelli gassosi
 6010
 7010
 9010
-
-Idrocarburi ciclici
-
-2905.
-1110
+2905. 1110
 1210
 1410
 1510
@@ -851,11 +834,7 @@ Idrocarburi ciclici
 1910
 2210
 2910
-
-Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi
-
-2909.
-1910
+2909. 1910
 2010
 3010
 4210
@@ -864,41 +843,51 @@ Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi
 4910
 5010
 6010
+3811. 9010
 
-Eteri, eteri-alcoli, eteri-fenoli, eteri
-alcoli-fenoli, perossidi di alcoli, perossidi di eteri, perossidi di chetoni
-(di costituzione chimica definita o
-no) e loro derivati alogenati, solfonati, nitrati o nitrosi
+3814. 0010
 
-3811.
-9010
+3817. 0010
+3824. 9030
+
+...
+
+Alcoli aciclici
+e loro derivati alogenati,
+solfonati, nitrati o nitrosi
+
+Eteri, eteri-alcoli, eteri-fenoli,
+eteri-alcoli-fenoli, perossidi di
+alcoli, perossidi di eteri, perossidi di
+chetoni (di costituzione chimica
+definita o no), e loro derivati alogenati, solfonati, nitrati o nitrosi
 
 Inibitori di ossidazione, additivi
-peptizzanti, preparazioni per migliorare la viscosità, additivi contro
-la corrosione e altri additivi preparati, per oli minerali o per altri liquidi adoperati per gli stessi scopi
-degli oli minerali, diversi dagli additivi per gli oli lubrificanti
+peptizzanti, preparazioni per
+migliorare la viscosità, additivi
+contro la corrosione e altri additivi
+preparati, per oli minerali o per
+altri liquidi adoperati per gli stessi
+scopi degli oli minerali, diversi
+dagli additivi per gli oli lubrificanti
+Solventi e diluenti organici
+compositi, non nominati né
+compresi altrove; preparazioni
+per togliere pitture e vernici
+Alchilbenzeni e alchilnaftaleni
+in miscele
+Prodotti chimici e preparazioni delle
+industrie chimiche o delle industrie
+connesse (comprese quelle costituite
+da miscele di prodotti naturali), non
+nominati né compresi altrove
+Carburanti di altri prodotti di base
 
-Aliquota di dazio sugli
-oli minerali
-Imposta
+Impiego
 
 Supplemento
 fiscale
 
-9.50
-3.–
-
-esente
-esente
-
-8.80
-8.80
-8.80
-
-esente
-esente
-esente
-
 8.80
 8.80
 8.80
@@ -910,37 +899,12 @@ esente
 8.80
 8.80
 8.80
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
 8.80
 8.80
 8.80
 8.80
 8.80
 8.80
-8.80
-8.80
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
 8.80
 8.80
 8.80
@@ -960,105 +924,87 @@ esente
 esente
 esente
 esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
 8.80
 
 esente
 
-Impiego
+8.80
+
+esente
+
+8.80
+
+esente
+
+8.80
+
+esente
 
 9
 
 641.612
 
-Voce
-di tariffa
-
-3814.
-0010
-
-3817.
-1010
-2010
+Voce di tariffa
 
 Imposte
 
 Designazione della merce
 
-Aliquota di dazio sugli
-oli minerali
+Aliquota di favore
 Imposta
 
-Supplemento
-fiscale
-
-Solventi e diluenti organici compositi, non nominati né compresi altrove; preparazioni per togliere
-pitture e vernici
-
-8.80
-
-esente
-
-alchilbenzeni in miscele
-alchilnaftalene in miscele
-
-8.80
-8.80
-
-esente
-esente
-
-8.80
-
-esente
-
-3824.
-9030
-
-Prodotti chimici e preparazioni
-delle industrie chimiche o delle industrie connesse (comprese quelle
-costituite da miscele di prodotti
-naturali), non nominati né compresi
-altrove
-
-...
-
-Carburanti di altri prodotti di base
-
-8.80
-
-esente
-
 2710.
-0024
+1992
 
 oli per il riscaldamento:
 – extra leggero
 
-3.–
+3.—
 
 esente
 
-per 1000 kg
+per
+1000 kg
 fr.
 
-– medio o pesante
+– medio e pesante
 
 3.60
 
-esente
-
 Impiego
 
-– Propulsione di
-motori per impianti di cogenerazione12
-– Impianti fissi
-per la produzione di energia elettrica
-(propulsione
-di generatori)12 13
+Supplemento
+fiscale
+
+esente
+
+– Propulsione di motori per impianti di
+cogenerazione12
+– Impianti fissi per la
+produzione di
+energia elettrica
+(propulsione di generatori)12 13
 
 per 1000 l
-a 15 °C
+a 15°C
 fr.
 
 2711.
@@ -1068,19 +1014,14 @@ fr.
 1410
 1910
 
-12
-13
-
-10
-
-Gas di petrolio e altri idrocarburi
-gassosi:
+Gas di petrolio
+e altri idrocarburi gassosi:
 – liquefatti:
 – – gas naturale
 – – propano
 – – butani
-– – etilene, propilene, butilene
-e butadiene
+– – etilene, propilene,
+butilene e butadiene
 – – altri
 
 –.90
@@ -1097,44 +1038,10 @@ esente
 esente
 esente
 
-– Propulsione
-di turbine a
-gas per comprimere il gas
-di petrolio
-trasportato in
-gasdotti di
-transito, ecc.
-– Propulsione
-di turbine a
-gas di impianti fissi per
-la
-
-L’olio da riscaldamento per il riscaldamento può essere utilizzato solo se il consumatore
-ha depositato un impegno di garanzia presso la Direzione generale delle dogane.
-Sono reputati impianti fissi per la produzione d’energia elettrica anche gli impianti
-trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine e
-veicoli diesel-elettrici.
-
-641.612
-
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
-
-Voce
-di tariffa
-
-Designazione della merce
-
-Aliquota di dazio sugli
-oli minerali
-Imposta
-
-Supplemento
-fiscale
-
-per 1000 kg
+per
+1000 kg
 fr.
 
-2711.
 2110
 2910
 
@@ -1145,32 +1052,45 @@ fr.
 2.10
 2.10
 
-Impiego
-
 esente
 esente
 
-produzione di
-energia elettrica e di impianti di cogenerazione
-– Prova al banco di motori e
-di turbine a
-gas nuovi, di
-costruzione
-propria
+– Propulsione di
+turbine a gas per
+comprimere il gas
+di petrolio trasportato in gasdotti
+di
+transito, ecc.
+– Propulsione di
+turbine a gas di
+impianti fissi per
+la produzione di
+energia elettrica e
+di impianti di
+cogenerazione
+– Prova al banco di
+motori e di turbine
+a gas nuovi, di
+costruzione propria
 
 per 1000 l
 a 15°C
 fr.
 
-2901.
-1011
+2901. 1011
 2110
 2210
 2310
 2411
 2911
 
+12
+13
+
+10
+
 Idrocarburi aciclici, gassosi
+
 1.10
 1.10
 1.10
@@ -1185,41 +1105,40 @@ esente
 esente
 esente
 
-– Propulsione
-di turbine a
-gas di impianti fissi per
-la produzione
-di energia
-elettrica e di
-impianti di
+– Propulsione di
+turbine a gas di
+impianti fissi per
+la produzione di
+energia elettrica e
+di impianti di
 cogenerazione
-– Prova al banco di motori e
-di turbine a
-gas nuovi, di
-costruzione
-propria
+– Prova al banco di
+motori e di turbine
+a gas nuovi, di costruzione propria
+
+L’olio da riscaldamento per il riscaldamento può essere utilizzato solo se il consumatore
+ha depositato un impegno di garanzia presso la Direzione generale delle dogane.
+Sono reputati impianti fissi per la produzione d’energia elettrica anche gli impianti trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine
+e veicoli diesel-elettrici.
+
+641.612
+
+Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
+
+Voce di tariffa
+
+Designazione della merce
+
+Aliquota di favore
+Imposta
+
+Impiego
+
+Supplemento
+fiscale
 
 Gruppo 4: Altri
-2710.
-0015
-
-petrolio per aeromobili
-
-esente
-
-esente
-
-2710.
-0015
-
-petrolio per aeromobili
-
-9.50
-
-esente
-
-2710.
-0021
+2710. 1191
 
 benzina e sue frazioni
 
@@ -1227,40 +1146,7 @@ benzina e sue frazioni
 
 esente
 
-Rifornimento di
-aeromobili esteri
-in correlazione
-con lavori di
-manutenzione, di
-riparazione e di
-trasformazione
-in officine svizzere indi involo a
-destinazione
-dell’estero
-Test di reattori
-sul banco di prova
-Per la trasformazione petrolchimica
-
-11
-
-641.612
-
-Voce
-di tariffa
-
-Imposte
-
-Designazione della merce
-
-Aliquota di dazio sugli
-oli minerali
-Imposta
-
-Supplemento
-fiscale
-
-2710.
-0021
+2710. 1191
 
 benzina e sue frazioni
 
@@ -1268,48 +1154,68 @@ benzina e sue frazioni
 
 esente
 
-2710.
-0029
+2710. 1911
+
+petrolio per aeromobili
+
+esente
+
+esente
+
+2710. 1911
+
+petrolio per aeromobili
+
+9.50
+
+esente
+
+2710. 1999
 
 gasolio
 
-3.–
+3.—
 
 esente
 
-2905.
-1110
+2905. 1110
+3824. 9030
 
 metanolo
-
-59.90
-
-esente
-
-3824.
-9030
-
 estere metilico di colza
 
+59.90
 122.80
 
 esente
+esente
 
-12
+Per la trasformazione
+petrolchimica
+Per il riscaldamento
+industriale
+Rifornimento di
+aeromobili esteri in
+correlazione con lavori di manutenzione, di
+riparazione e di trasformazione in officine svizzere indi involo a destinazione
+dell’estero
+Test di reattori sul
+banco di prova
+Per la lavatura dei gas
+grezzi in impianti
+petrolchimici
+Prove per l’impiego
+nell’agricoltura e
+nella silvicoltura,
+sempre
+che non si eseguano
+trasporti
 
-Impiego
-
-Per il riscaldamento industriale
-Per la lavatura
-dei gas grezzi in
-impianti petrolchimici
-Prove per l’impiego nell’agricoltura e nella
-silvicoltura, sempre che non si
-eseguano trasporti
-
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
+11
 
 641.612
+
+Imposte
 
 Allegato 2
 (art. 4 cpv. 2)
@@ -1325,7 +1231,10 @@ di superficie
 5
 6
 
+12
+
 Consumo secondo le norme in litri
+
 Benzina
 
 Olio diesel
@@ -1355,6 +1264,7 @@ di superficie
 12
 
 Consumo secondo le norme in litri
+
 Benzina
 
 Olio diesel
@@ -1373,11 +1283,9 @@ Olio diesel
 1196
 1275
 
-13
-
 641.612
 
-Imposte
+Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
 
 Allegato 3
 (art. 10 cpv. 1)
@@ -1419,8 +1327,6 @@ per m3 di legname trasportato
 b. trasporto con argani a motore, gru-teleferiche fisse e mobili
 – sino a 800 metri, per m3 di legname trasportato
 – più di 800 metri, per m3 di legname trasportato
-
-14
 
 Benzina
 
@@ -1481,3 +1387,11 @@ Olio diesel
 
 0,8
 0,9
+
+13
+
+641.612
+
+14
+
+Imposte

@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Ordonnance du DFF du 28 novembre 1996 sur les allégements fiscaux et l'intérêt de retard pour l'impôt sur les huiles minérales"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour l’impôt sur les huiles minérales
 
 641.612
 
-du 28 novembre 1996 (Etat le 27 novembre 2001)
+du 28 novembre 1996 (Etat le 28 décembre 2001)
 
 Le Département fédéral de finances,
 vu la loi du 21 juin 19961 sur l’imposition des huiles minérales;
@@ -433,8 +433,8 @@ Abrogée
 6
 
 [RO 1975 989, 1987 2345]
-[RO 1972 2341, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883 ch. I et II, 1995
-4425 annexe 1 ch. II 1]
+[RO 1972 2341, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883 ch. I et II,
+1995 4425 annexe 1 ch. II 1]
 [RO 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912, 1994 396
 808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757, 1997 48
 art. 11 ch. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063
@@ -489,143 +489,135 @@ par 1000 l
 Fr.
 
 Groupe 1: transport public
-2707.
-1010
+2707. 1010
 2010
 3010
 4010
 5010
-
-Benzols
-Toluols
-Xylols
-Naphthalène
-autres mélanges d’hydrocarbures
-aromatiques
-Phénols
-Huiles de créosote
-autres produits du no 2707
-
-154.––
-154.––
-154.––
-154.––
-154.––
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-154.––
-154.––
-154.––
-
-exempt
-exempt
-exempt
-
-2709.
-0010
-
-Huiles brutes de pétrole ou
-de minéraux bitumineux
-
-154.––
-
-exempt
-
-2710.
-0011
-0012
-0013
-0014
-0015
-0019
-
-Essences:
-– non additionnées de plomb
-– autres
-White spirit
-Huile diesel
-Pétrole
-Huiles de ce numéro
-
-154.––
-154.––
-161.50
-172.80
-165.60
-172.80
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-2711.
-
-Gaz naturel et autres
-hydrocarbures
-gazeux:
-– liquéfiés:
-– – gaz naturel
-– – propane
-– – butane
-– – éthylène, propylène et
-butadiène
-– – autres
-
-81.20
-91.80
-91.80
-91.80
-
-exempt
-exempt
-exempt
-exempt
-
-91.80
-
-exempt
-
 6010
 9110
 9910
-
+2709. 0010
+2710. 1111
+1112
+1119
+1911
+1912
+1919
+2711.
 1110
 1210
 1310
 1410
 1910
 
-8
-9
+benzol
+154.—
+toluol
+154.—
+xylol
+154.—
+naphtalène
+154.—
+autres mélanges
+d’hydrocarbures aromatiques
+154.—
+phénols
+154.—
+huiles de créosote
+154.—
+autres produits du no 2707
+154.—
+Huiles brutes de pétrole ou
+154.—
+de minéraux bitumineux
+154.—
+essence et ses fractions
+161.50
+white spirit
+172.80
+huiles de ce numéro
+165.60
+pétrole
+172.80
+huile diesel
+172.80
+huiles de ce numéro
+Gaz naturel et autres hydrocarbures
+gazeux:
+– liquéfiés:
+81.20
+– – gaz naturel
+91.80
+– – propane
+91.80
+– – butanes
+– – éthylène, propylène,
+91.80
+butylène et butadiène
+91.80
+– – autres
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
 Les courses suivantes
 des entreprises de
 transport publiques
 exécutées dans les limites d’une concession
 du Département fédéral
-de l’environnement,
-des transports, de
-l’énergie et de la
-communication:
+de l’environnement, des
+transports, de l’énergie
+et de la communication:
 – avec des véhicules
 ferroviaires;
-– avec des bateaux
-– par la route
+– avec des bateaux;
+– par route
 Sont comprises les
-courses de remplacement ou de dédoublement ainsi que les
-courses à vide nécessitées par les besoins de
-service.
+courses de remplacement ou de dédoublement ainsi que les courses à vide nécessitées
+par les besoins de service.
 
-Mise à jour par le ch. I des O du DFF du 8 déc. 1998 (RO 1999 595), du 30 mars 1999
-(RO 1999 2707) et du 30 oct. 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 2754).
+exempt
+exempt
+exempt
+exempt
+exempt
+
+par
+1000 kg
+Fr.
+
+2110
+2910
+
+8
+9
+
+– à l’état gazeux:
+– – gaz naturel
+– – autres
+
+180.—
+180.—
+
+exempt
+exempt
+
+Nouvelle teneur selon le ch. I de l'O du DFF du 23 nov. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3383).
 RS 632.10 annexe
 
 7
@@ -633,7 +625,7 @@ RS 632.10 annexe
 641.612
 
 No du tarif
-de douane
+de douane9
 
 Impôts
 
@@ -641,442 +633,6 @@ Désignation de la marchandise
 
 Taux de faveur
 Impôt
-
-Emploi
-
-Surtaxe
-
-par 1000 kg
-Fr.
-
-2110
-2910
-
-– à l’état gazeux:
-– – gaz naturel
-– – autres
-
-180.––
-180.––
-
-exempt
-exempt
-
-par 1000 l
-à 15°C
-Fr.
-
-2901.
-1011
-2110
-2210
-2310
-2411
-2911
-
-Hydrocarbures acycliques,
-à l’état gazeux
-
-91.80
-
-exempt
-
-2905.
-1110
-
-Méthanol
-
-59.90
-
-exempt
-
-3824.
-9030
-
-Ester de méthyle de colza
-
-122.80
-
-exempt
-
-2710.
-0011
-0012
-0014
-
-6010
-9110
-9910
-
-Groupe 3: carburants pour des usages stationnaires déterminés10
-– Propulsion de
-benzols
-8.80
-exempt
-moteurs dans les
-toluols
-8.80
-exempt
-systèmes de
-xylols
-8.80
-exempt
-couplage
-naphtalène
-8.80
-exempt
-chaleur-force
-autres mélanges d’hydrocarbures
-– Mise en marche de
-aromatiques
-8.80
-exempt
-groupes électrogènes
-phénols
-8.80
-exempt
-stationnaires
-huiles de créosote
-8.80
-exempt
-(propulsion de
-autres produits du no 2707
-8.80
-exempt
-générateurs)11
-
-0010
-
-Huiles brutes de pétrole ou
-de minéraux bitumineux
-
-2707.
-1010
-2010
-3010
-4010
-5010
-
-2709.
-
-10
-
-11
-
-8
-
-Groupe 2: agriculture, sylviculture, pêche professionnelle
-Essences:
-Pour l’agriculture et la
-– non additionnées de plomb
-154.––
-exempt
-sylviculture ainsi que
-– autres
-154.––
-exempt
-la pêche professionHuile diesel
-172.80
-exempt
-nelle.
-
-8.80
-
-exempt
-
-– Essais de moteurs
-neufs de propre
-construction, sur le
-banc d’essai
-
-Les moteurs à combustion interne stationnaires ainsi que les turbines à gaz ne peuvent
-être actionnés qu’avec des combustibles et carburants selon l’annexe 5 de l’ordonnance
-du 16 décembre 1985 sur la protection de l’air (RS 814.318.142.1).
-On considère aussi comme groupes électrogènes stationnaires les groupes transportables à
-fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
-ne sont pas considérés comme groupes électrogènes stationnaires.
-
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
-
-No du tarif
-de douane
-
-Désignation de la marchandise
-
-Taux de faveur
-Impôt
-
-Surtaxe
-
-8.80
-8.80
-9.20
-3.—
-9.50
-3.—
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-8.80
-8.80
-8.80
-
-exempt
-exempt
-exempt
-
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-Alcools acycliques et leurs dérivés
-1110 halogénés, sulfonés, nitrés ou
-8.80
-1210 nitrosés
-8.80
-1410
-8.80
-1510
-8.80
-1610
-8.80
-1910
-8.80
-2210
-8.80
-2910
-8.80
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-641.612
-
-Emploi
-
-2710.
-0011
-0012
-0013
-0014
-0015
-0019
-2901.
-
-Hydrocarbures acycliques,
-1091 autres qu’à l’état gazeux
-2421
-2991
-
-2902.
-
-Hydrocarbures cycliques
-1110
-1910
-2010
-3010
-4110
-4210
-4310
-4410
-6010
-7010
-9010
-
-2905.
-
-essences, non additionnées de
-plomb
-autres essences
-white spirit
-huile diesel
-pétrole
-autres huiles de ce numéro
-
-2909.
-1910
-2010
-3010
-4210
-4310
-4410
-4910
-5010
-6010
-3811.
-9010
-
-Ethers, éthers-alcools, éthersphénols, éthers-alcools-phénols, 8.80
-peroxydes d’alcools, peroxydes
-8.80
-d’éthers, peroxydes de cétones (de 8.80
-constitution chimique définie ou 8.80
-non), et leurs dérivés halogénés, 8.80
-sulfonés, nitrés ou nitrosés
-8.80
-8.80
-8.80
-8.80
-Inhibiteurs d’oxydation, additifs
-peptisants, améliorants de
-8.80
-viscosité, additifs anticorrosifs et
-autres additifs préparés pour
-huiles minérales ou pour autres
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-9
-
-641.612
-
-No du tarif
-de douane
-
-Impôts
-
-Désignation de la marchandise
-
-Taux de faveur
-Impôt
-
-Emploi
-
-Surtaxe
-
-liquides utilisés aux mêmes fins
-que les huiles minérales, autres
-que les additifs pour huiles
-lubrifiantes
-3814.
-0010
-
-Solvants et diluants organiques
-composites, non dénommés ni
-8.80
-compris ailleurs; préparations
-conçues pour enlever les peintures
-ou les vernis
-
-exempt
-
-3817.
-1010 alkylbenzènes en mélanges
-2010 alkylnaphtalènes en mélanges
-3824.
-9030
-
-2710.
-0024
-
-8.80
-8.80
-
-Produits chimiques et préparations
-des industries chimiques ou des 8.80
-industries connexes (y compris
-celles consistant en mélanges de
-produits naturels), non dénommés
-ni compris ailleurs
-
-exempt
-exempt
-exempt
-
-Carburants d’autres matières
-premières
-
-8.80
-
-exempt
-
-huiles pour le chauffage:
-– extra-légère
-
-3.—
-
-exempt
-
-par
-1000 kg Fr.
-
-– moyenne et lourde
-
-12
-13
-
-10
-
-3.60
-
-exempt
-
-– Propulsion de
-moteurs dans les
-systèmes de couplage chaleur-force12
-– Mise en marche de
-groupes électrogènes
-stationnaires
-(propulsion de
-générateurs)12 13
-
-L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur a
-déposé une déclaration de garantie auprès de la Direction générale des douanes.
-On considère aussi comme groupes électrogènes stationnaires les groupes transportables à
-fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
-ne sont pas considérés comme groupes électrogènes stationnaires.
-
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
-
-No du tarif
-de douane
-
-Désignation de la marchandise
-
-Taux de faveur
-Impôt
-
-641.612
 
 Emploi
 
@@ -1086,36 +642,376 @@ par 1000 l
 à 15 °C
 Fr.
 
-2711.
-1110
+2901. 1011
+2110
+2210
+2310
+2411
+2911
+2905. 1110
+3824. 9030
+
+Hydrocarbures acycliques, à l’état
+gazeux
+
+méthanol
+ester de méthyle de colza
+
+91.80
+91.80
+91.80
+91.80
+91.80
+91.80
+59.90
+122.80
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+Groupe 2: agriculture, sylviculture, pêche professionnelle
+2710. 1111
+1912
+
+essence et ses fractions
+huile diesel
+
+154.—
+172.80
+
+exempt Pour l’agriculture et la
+exempt sylviculture ainsi que la
+pêche professionnelle
+
+Groupe 3: carburants pour des usages stationnaires déterminés10
+2707. 1010
+2010
+3010
+4010
+5010
+6010
+9110
+9910
+2709. 0010
+2710. 1111
+1112
+1119
+1911
+1912
+1919
+2901. 1091
+2421
+2991
+2902. 1110
+1910
+10
+
+11
+
+8
+
+benzol
+toluol
+xylol
+naphtalène
+autres mélanges
+d’hydrocarbures aromatiques
+phénols
+huiles de créosote
+autres produits du no 2707
+Huiles brutes de pétrole
+ou de minéraux bitumineux
+essence et ses fractions
+white spirit
+huiles de ce numéro
+pétrole
+huile diesel
+huiles de ce numéro
+Hydrocarbures acycliques,
+autres qu’à l’état gazeux
+Hydrocarbures cycliques
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+9.20
+3.—
+9.50
+3.—
+3.—
+8.80
+8.80
+8.80
+8.80
+8.80
+
+exempt – Propulsion de
+moteurs dans les
+exempt
+exempt
+systèmes de couplage
+exempt
+chaleur-force
+– Mise en marche
+exempt
+de groupes
+exempt
+électrogènes
+exempt
+stationnaires
+exempt
+(propulsion de
+générateurs)11
+exempt – Essais de moteurs
+neufs de propre
+exempt
+construction, sur le
+exempt
+banc d’essai
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+Les moteurs à combustion interne stationnaires ainsi que les turbines à gaz ne peuvent
+être actionnés qu’avec des combustibles et carburants selon l’annexe 5 de l’ordonnance
+sur la protection de l’air (RS 814.318.142.1).
+On considère aussi comme groupes électrogènes stationnaires les groupes transportables à
+fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
+ne sont pas considérés comme groupes électrogènes stationnaires.
+
+Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+
+No du tarif
+de douane9
+
+Désignation de la marchandise
+
+Taux de faveur
+Impôt
+
+2010
+3010
+4110
+4210
+4310
+4410
+6010
+7010
+9010
+2905. 1110
 1210
-1310
 1410
+1510
+1610
+1910
+2210
+2910
+2909. 1910
+2010
+3010
+4210
+4310
+4410
+4910
+5010
+6010
+3811. 9010
+
+3814. 0010
+
+3817. 0010
+3824. 9030
+
+...
+
+Alcools acycliques et leurs dérivés
+halogénés, sulfonés, nitrés ou
+nitrosés
+
+Ethers, éthers-alcools, éthersphénols, éthers-alcools-phénols,
+peroxydes d’alcools, peroxydes
+d’éthers, peroxydes de cétones
+(de constitution chimique définie
+ou non), et leurs dérivés halogénés,
+sulfonés, nitrés ou nitrosés
+Inhibiteurs d’oxydation, additifs
+peptisants, améliorants de viscosité,
+additifs anticorrosifs et autres additifs préparés pour huiles minérales
+ou pour autres liquides utilisés aux
+mêmes fins que les huiles minérales,
+autres que les additifs pour huiles
+lubrifiantes
+Solvants et diluants organiques
+composites, non dénommés ni
+compris ailleurs; préparations conçues pour enlever les peintures ou
+les vernis
+Alkylbenzènes et alkylnaphtalènes
+en mélanges
+Produits chimiques et préparations
+des industries chimiques ou des
+industries connexes (y compris
+celles consistant en mélanges de
+produits naturels), non dénommés
+ni compris ailleurs
+Carburants d’autres matières
+premières
+
+641.612
+
+Emploi
+
+Surtaxe
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+8.80
+
+exempt
+
+8.80
+
+exempt
+
+8.80
+
+exempt
+
+8.80
+
+exempt
+
+9
+
+641.612
+
+No du tarif
+de douane9
+
+Impôts
+
+Désignation de la marchandise
+
+Taux de faveur
+Impôt
+
+2710.
+1992
+
+huiles pour le chauffage:
+– extra-légère
+
+– moyenne et lourde
+
+Emploi
+
+Surtaxe
+
+– Propulsion de
+moteurs dans les
+systèmes de couplage
+par
+chaleur-force12
+1000 kg Fr.
+– Mise en marche de
+groupes électrogènes
+3.60 exempt
+stationnaires
+(propulsion de
+générateurs)13 14
+3.—
+
+exempt
+
+par 1000 l
+à 15 °C
+Fr.
+
+2711.
+
 1910
 
-Gaz de pétrole et autres
-hydrocarbures gazeux:
+Gaz de pétrole
+et autres hydrocarbures gazeux:
 – liquéfiés:
 – – gaz naturel
-–.90
 – – propane
-1.10
 – – butanes
-1.10
-– – éthylène, propylène, butylène 1.10
-et
-butadiène
-1.10
+– – éthylène, propylène,
+butylène et butadiène
 – – autres
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-par
-1000 kg Fr.
 
 2110
 2910
@@ -1124,8 +1020,33 @@ par
 – – gaz naturel
 – – autres
 
+1110
+1210
+1310
+1410
+
+–.90
+1.10
+1.10
+
+exempt
+exempt
+exempt
+
+1.10
+1.10
+
+exempt
+exempt
+
+par
+1000 kg Fr.
+
 2.10
 2.10
+
+exempt
+exempt
 
 – Propulsion de
 turbines à gaz pour
@@ -1139,11 +1060,8 @@ moteurs à gaz de
 groupes électrogènes
 et de systèmes de
 couplage chaleurforce stationnaires
-
-exempt
-exempt
-– Essais de moteurs et
-de turbines à gaz,
+– Essais de moteurs
+et de turbines à gaz,
 neufs, de propre
 construction, sur le
 banc d’essai
@@ -1152,13 +1070,18 @@ par 1000 l
 à 15 °C
 Fr.
 
-2901.
-1011
+2901. 1011
 2110
 2210
 2310
 2411
 2911
+
+12
+13
+14
+
+10
 
 Hydrocarbures acycliques,
 à l’état gazeux
@@ -1170,136 +1093,101 @@ Hydrocarbures acycliques,
 1.10
 1.10
 
+exempt – Propulsion de
 exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-– Propulsion de
 turbines et de
+exempt
 moteurs à gaz de
+exempt
 groupes électrogènes
+exempt
 et de systèmes de
+exempt
 couplage chaleurforce stationnaires
-– Essais de moteurs et
-de turbines à gaz,
+– Essais de moteurs
+et de turbines à gaz,
+
+L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur
+a déposé une déclaration de garantie auprès de la Direction générale des douanes.
+L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur
+a déposé une déclaration de garantie auprès de la Direction générale des douanes.
+On considère aussi comme groupes électrogènes stationnaires les groupes transportables à
+fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
+ne sont pas considérés comme groupes électrogènes stationnaires.
+
+Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+
+No du tarif
+de douane9
+
+Désignation de la marchandise
+
+Taux de faveur
+Impôt
+
+641.612
+
+Emploi
+
+Surtaxe
+
 neufs, de propre
 construction, sur le
 banc d’essai
+Groupe 4: autres
+2710. 1191
+
+essence et ses fractions
+
+2710. 1191
+2710. 1911
+
+essence et ses fractions
+pétrole pour avions
+
+2710. 1911
+
+pétrole pour avions
+
+2710. 1999
+
+gas-oil
+
+2905. 1110
+3824. 9030
+
+méthanol
+ester de méthyle de colza
+
+–.90
+
+exempt Transformations
+pétrochimiques
+2.60 exempt Chauffage industriel
+exempt exempt Ravitaillement
+d’aéronefs étrangers en
+relation avec des
+travaux de maintenance,
+de réparation et de
+transformation dans des
+ateliers suisses puis
+envol à destination de
+l’étranger
+9.50 exempt Tests de réacteurs sur le
+banc d’essai
+3.— exempt Lavage des gaz bruts
+dans les installations
+pétrochimiques
+59.90 exempt Essais en vue de l’utili122.80 exempt sation dans l’agriculture
+et la sylviculture, à la
+condition qu’aucun
+transport ne soit exécuté
 
 11
 
 641.612
 
-No du tarif
-de douane
-
 Impôts
-
-Désignation de la marchandise
-
-Taux de faveur
-
-Emploi
-
-Impôt
-
-Surtaxe
-
-0015 pétrole pour avions
-
-exempt
-
-exempt
-
-0015 pétrole pour avions
-
-9.50
-
-exempt
-
-Tests de réacteurs sur le
-banc d’essai
-
-0021 essence et ses fractions
-
-–.90
-
-exempt
-
-Transformations
-pétrochimiques
-
-0021 essence et ses fractions
-
-2.60
-
-exempt
-
-0029 gas-oil
-
-3.—
-
-exempt
-
-1110
-
-méthanol
-
-59.90
-
-exempt
-
-9030
-
-ester de méthyle de colza
-
-122.80
-
-exempt
-
-Groupe 4: autres
-2710.
-
-2710.
-2710.
-2710.
-
-Chauffage industriel
-
-2710.
-
-2905.
-3824.
-
-12
-
-Ravitaillement
-d’aéronefs étrangers en
-relation avec des
-travaux de
-maintenance, de
-réparation et de
-transformation dans des
-ateliers suisses puis
-envol à destination de
-l’étranger
-
-Lavage des gaz bruts
-dans les installations
-pétrochimiques
-Essais en vue de
-l’utilisation dans
-l’agriculture et la
-sylviculture, à la
-condition qu’aucun
-transport ne soit exécuté
-
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
-
-641.612
 
 Annexe 2
 (art. 4, 2e al.)
@@ -1314,6 +1202,8 @@ de superficie
 4
 5
 6
+
+12
 
 Consommation selon les normes
 en litres
@@ -1365,11 +1255,9 @@ diesel
 1196
 1275
 
-13
-
 641.612
 
-Impôts
+Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
 
 Annexe 3
 (art. 10, 1er al.)
@@ -1385,8 +1273,6 @@ les normes en litres
 3.
 
 4.
-
-14
 
 Transports d’ouvriers, de matériel et de machines à l’intérieur
 des forêts, au moyen des tracteurs, chariots à moteur, machines à
@@ -1476,3 +1362,11 @@ diesel
 
 0,8
 0,9
+
+13
+
+641.612
+
+14
+
+Impôts
