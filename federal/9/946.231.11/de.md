@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2003-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030521/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030521-de-pdf-a.pdf"
+version: "2003-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030829/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030829-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,12 @@ format: "pdf"
 Verordnung
 über den internationalen Handel mit Rohdiamanten
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 27. Mai 2003)
+vom 29. November 2002 (Stand am 9. September 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
 in Ausführung des Beschlusses der Kimberley-Prozess-Konferenz
-vom 5. November 2002,
+vom 5. November 20022,
 verordnet:
 
 Art. 1
@@ -47,7 +47,7 @@ Dokument, das eine Rohdiamantensendung als mit dem KP-Zertifizierungssystem in E
 
 d.
 
-«Rohdiamanten»: Diamanten der Zolltarifnummern2 7102.10, 7102.21 und
+«Rohdiamanten»: Diamanten der Zolltarifnummern3 7102.10, 7102.21 und
 7102.31.
 
 Art. 3
@@ -74,6 +74,8 @@ AS 2002 4357
 1
 SR 946.231
 2
+BBl 2003 3769
+3
 SR 632.10 Anhang
 
 1
@@ -192,11 +194,11 @@ Art. 12
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 25. November 19983 über Massnahmen gegenüber
+1. Verordnung vom 25. November 19984 über Massnahmen gegenüber
 der UNITA
 Art. 5
 ...
-2. Verordnung vom 8. Dezember 19974 über Massnahmen gegenüber
+2. Verordnung vom 8. Dezember 19975 über Massnahmen gegenüber
 Sierra Leone
 Art. 2a
 ...
@@ -213,8 +215,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-3
 4
+5
 
 [AS 1999 151, 2000 187 Art. 21 Ziff. 14, 2001 3583, 2002 1947 3957. AS 2003 133]
 SR 946.209. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -225,45 +227,34 @@ SR 946.209. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Aussenhandel
 
-Anhang5
+Anhang6
 (Art. 2 Bst. b)
 
 Liste der Teilnehmer
-Algerien*
 Angola
 Armenien
 Australien
 Belarus*
 Botswana
-Brasilien
-Burkina Faso
 China
 Côte d’Ivoire (Elfenbeinküste)
 Demokratische Republik Kongo
-Demokratische Volksrepublik Korea*
 Europäische Gemeinschaft
-Gabun
-Ghana
 Guinea
 Guyana*
 Indien
 Israel
 Japan
-Kamerun*
 Kanada
+Kroatien**
 Laos
 Lesotho
 Libanon*
-Malaysia*
-Mali*
-Malta*
 Mauritius
 *
+**
 
-Mexiko
 Namibia
-Norwegen
-Philippinen
 Polen*
 Republik Kongo*
 Republik Korea
@@ -274,28 +265,23 @@ Simbabwe
 Slowenien*
 Sri Lanka
 Südafrika
-Swasiland
 Tansania
 Thailand
-Togo*
-Tschechische Republik*
-Tunesien*
-Türkei*
 Ukraine
 Ungarn*
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigte Staaten von Amerika
-Vietnam
 Zentralafrikanische Republik
-Zypern*
 
 Neue Teilnehmer seit 21. Mai 2003
+Neuer Teilnehmer seit 28. Aug. 2003
 
 Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 
-5
+6
 
 4
 
-Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200).
+Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200). Bereinigt
+durch Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260).

@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2003-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030521-fr-pdf-a.pdf"
+version: "2003-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030829-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 27 mai 2003)
+du 29 novembre 2002 (Etat le 9 septembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
-vu la décision du 5 novembre 2002 de la Conférence du Processus de Kimberley,
+vu la décision du 5 novembre 2002 de la Conférence du Processus de Kimberley2,
 arrête:
 
 Art. 1
@@ -47,7 +47,7 @@ c.
 
 d.
 
-«diamant brut»: un diamant des positions tarifaires douanières2 7102.10,
+«diamant brut»: un diamant des positions tarifaires douanières3 7102.10,
 7102.21 et 7102.31.
 
 Art. 3
@@ -76,6 +76,8 @@ RO 2002 4357
 1
 RS 946.231
 2
+FF 2003 3333
+3
 RS 632.10 annexe
 
 1
@@ -191,11 +193,11 @@ Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 1. Ordonnance du 25 novembre 1998 instituant des mesures à l’encontre
-de l’UNITA3
+de l’UNITA4
 Art. 5
 ...
 2. Ordonnance du 8 décembre 1997 instituant des mesures à l’encontre
-de la Sierra Leone4
+de la Sierra Leone5
 Art. 2a
 ...
 Art. 13
@@ -209,8 +211,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-3
 4
+5
 
 [RO 1999 151, 2000 187 art. 21 ch. 14, 2001 3583, 2002 1947 3957. RO 2003 133]
 RS 946.209. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
@@ -221,77 +223,59 @@ RS 946.209. La modification mentionnée ci-dessous est insérée dans ladite ord
 
 Commerce extérieur
 
-Annexe5
+Annexe6
 (art. 2, let. b)
 
 Liste des participants
 Afrique du Sud
-Algérie*
 Angola
 Arménie
 Australie
 Bélarus*
 Botswana
-Brésil
-Burkina Faso
-Cameroun*
 Canada
 Chine
-Chypre*
 Communauté européenne
 Congo*
 Corée du Sud
 Côte d’Ivoire
+Croatie**
 Emirats arabes unis
 Etats-Unis d’Amérique
-Gabon
-Ghana
 Guinée
 Guyana*
 Hongrie*
 Inde
 Israël
+
 Japon
 Laos
 Lesotho
-*
-
 Liban*
-Malaisie*
-Mali*
-Malte*
 Maurice
-Mexique
 Namibie
-Norvège
-Philippines
 Pologne*
 République centrafricaine
 République démocratique du Congo
-République populaire démocratique de Corée*
-République tchèque*
 Russie
 Sierra Leone
 Slovénie*
 Sri Lanka
 Suisse
-Swaziland
 Tanzanie
 Thaïlande
-Togo*
-Tunisie*
-Turquie*
 Ukraine
 Venezuela*
-Vietnam
 Zimbabwe
 
-Nouveaux participants depuis le 21 mai 2003
+* Nouveaux participants depuis le 21 mai 2003.
+** Nouveaux participants depuis le 28 août 2003.
 
 Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
-5
+6
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200).
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mise à
+jour selon le ch. I de l'O du DFE du 28 août 2003 (RO 2003 3260).
