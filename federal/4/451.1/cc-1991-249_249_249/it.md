@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordinanza del 16 gennaio 1991 sulla protezione della natura e del paesaggio (OPN)"
 short: "OPN"
 lang: "it"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20000801-it-pdf-a.pdf"
+version: "2001-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20010501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20010501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione della natura e del paesaggio
 451.1
 
 (OPN)
-del 16 gennaio 1991 (Stato 10 luglio 2001)
+del 16 gennaio 1991 (Stato 15 maggio 2001)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge federale del 1° luglio 19661 sulla protezione della natura e del paesaggio (LPN);
@@ -1337,7 +1337,7 @@ Lindernia procumbens (Krock.) Philcox
 20
 
 Nuovo testo giusta il n. II dell’O del 19 giu. 2000, in vigore dal 1° ago 2000 (RU 2000
-1869, 2001 1662).
+1869).
 
 451.1
 
@@ -1421,12 +1421,12 @@ Bryum versicolor B. & S.
 Drepanocladus vernicosus (Mitt.) Warnst.
 Frullania parvistipula Steph.
 Leucobryum glaucum aggr.
-Phaeoceros laevis ssp. carolinianus
-(Michx.) Prosk.
+Phaeoceros laevis (L.) Prosk.
 Riccia breidleri Steph.
 Ricciocarpos natans (L.) Corda
 Sphagnum sp.
 Sfagni (tutte le specie)
+Tayloria rudolphiana (Garov.) B., S. & G.
 
 21
 
@@ -1438,7 +1438,6 @@ Protezione della natura e del paesaggio
 
 Italiano
 
-Tayloria rudolphiana (Garov.) B., S. & G.
 Lichenes
 Licheni
 Gyalecta ulmi (Sw.) Zahlbr.
@@ -1872,10 +1871,8 @@ Andreaea blyttii Schimp. ssp. angustata
 (Limpr.) Schultze-Mot. (=A. heinemannii)
 Andreaea rothii Web. & Mohr
 Atractylocarpus alpinus (Milde) Lindb.
-Barbula rigidula ssp. verbana
-(Nich.&Dix.) Podp.
-Bryum argenteum ssp. veronense (De
-Not.) Amann
+Barbula rigidula (Hedw.) Mitt.
+Bryum argenteum Hedw.
 Buxbaumia viridis (Lam. & DC.) Moug. &
 Nestl.
 Dicranum viride (Sull. & Lesq.) Lindb.
@@ -1895,26 +1892,25 @@ Scapania scapanioides (Mass.) Grolle
 Seligeria austriaca Schauer
 Seligeria carniolica (Breidl. & Beck) Nyh.
 Tetrodontium ovatum (Funck) Schwaegr.
+Ulota rehmannii Jur. ssp. macrospora
+(Bauer & Warnst.) Podp. (=U. macrospora)
 
 73
 
 28
 
 Nuovo testo giusta il n. II dell’O del 19 giu. 2000, in vigore dal 1° ago 2000 (RU 2000
-1869, 2001 1662).
+1869).
 
 451.1
 
 Ordinanza
 
+Specie animali
 Nome scientifico
 
 Italiano
 
-Ulota rehmannii Jur. ssp. macrospora
-(Bauer & Warnst.) Podp. (=U. macrospora)
-
-Specie animali
 Anellida
 
 Anellidi
