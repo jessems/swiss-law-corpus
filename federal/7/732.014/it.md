@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/159"
 title: "Ordinanza del 6 marzo 2000 sul Fondo di smaltimento delle scorie radioattive prodotte dalle centrali nucleari (Ordinanza sul Fondo di smaltimento, OFSma)"
 short: "OFSma"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/159/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-159-20000401-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/159/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-159-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
