@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/164"
 title: "Verordnung des UVEK vom 16. Februar 2000 über die Bemessung der Trassenpreisverbilligung im kombinierten Verkehr"
 short: "VTPV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/164/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-164-20000101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/164/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-164-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im kombinierten Verkehr
 
 742.149.4
 
-vom 16. Februar 2000 (Stand am 25. April 2000)
+vom 16. Februar 2000 (Stand am 12. Februar 2002)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -33,33 +33,30 @@ Art. 2
 Höhe der Trassenpreisverbilligung
 
 Die vom Bund übernommene Trassenpreisverbilligung setzt sich zusammen aus:
-a.
-
-0.002 Fr. pro Bruttotonnenkilometer;
-
+a.3 0.0015 Fr. pro Bruttotonnenkilometer;
 b.
-
-dem Deckungsbeitrag nach Artikel 20 Absatz 1 der Eisenbahn-Netzzugangsverordnung vom 25. November 19983; dieser wird von der Infrastrukturbetreiberin im Einvernehmen mit dem Bundesamt für Verkehr festgelegt.
 
 Art. 3
 
+dem Deckungsbeitrag nach Artikel 20 Absatz 1 der Eisenbahn-Netzzugangsverordnung vom 25. November 19984; dieser wird von der Infrastrukturbetreiberin im Einvernehmen mit dem Bundesamt für Verkehr festgelegt.
 Vollzug
 
-Das Bundesamt vollzieht diese Verordnung.
+Das Bundesamt für Verkehr vollzieht diese Verordnung.
 Art. 4
 
 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 
-AS 2000 1043
-SR 742.149
-SR 742.149
-SR 742.122
-
+AS 2002 1043
 1
+SR 742.149
 2
+SR 742.149
 3
+Fassung gemäss Ziff. I der V des UVEK vom 21. Dez. 2001 (AS 2002 227).
+4
+SR 742.122
 
 1
 
@@ -67,4 +64,4 @@ SR 742.122
 
 2
 
-Eisenbahnen
+Bemessung der Trassenpreisverbilligung im kombinierten Verkehr
