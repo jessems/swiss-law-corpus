@@ -4,8 +4,8 @@ sr: "916.351.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/312"
 title: "Ordonnance du DFE du 13 avril 1999 réglant à l'assurance de la qualité dans l'exploitation de production laitière"
 lang: "fr"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/312/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-312-20030201-fr-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/312/20040901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-312-20040901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dans l’exploitation de production laitière1
 
 916.351.021.1
 
-du 13 avril 1999 (Etat le 18 février 2003)
+du 13 avril 1999 (Etat le 7 septembre 2004)
 
 Le Département fédéral de l’économie,
 vu l’art. 4 de l’ordonnance du 7 décembre 1998 sur la qualité du lait2,
@@ -40,9 +40,9 @@ Champ d’application
 munautés qui produisent du lait de vaches et qui commercialisent celui-ci ou les
 produits qui en sont issus.
 2 Les formes d’exploitations et de communautés sont définies au chap. 2, section 2,
+
 de l’ordonnance du 7 décembre 1998 sur la terminologie agricole3. D’autres termes
 utilisés dans la présente ordonnance sont définis à l’annexe 1.
-
 Art. 3
 
 Responsabilité
@@ -51,13 +51,14 @@ Responsabilité
 
 duction laitière.
 2 Ils veillent à ce que les prescriptions relatives à la qualité soient respectées et que
+
 les moyens et les matières auxiliaires soient utilisés conformément aux dispositions
 en vigueur.
 3 Dans les exploitations d’estivage, l’exploitant est réputé producteur.
 
 RO 1999 1930
 1
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
 1er fév. 2003 (RO 2003 343).
 2
 RS 916.351.0
@@ -75,12 +76,16 @@ Agriculture
 Fumure
 
 Art. 4
-1 L’épandage exagéré, déséquilibré ou en temps inopportun de fumure sur des surfaces fourragères est interdit. Les fourrages de ces surfaces ne doivent pas être souillés
+1 L’épandage exagéré, déséquilibré ou en temps inopportun de fumure sur des surfa-
+
+ces fourragères est interdit. Les fourrages de ces surfaces ne doivent pas être souillés
 par des engrais de ferme ou des engrais à base de déchets.
 2 Les bulletins de livraison des boues d’épuration doivent être conservés durant trois
 
 ans.4
-3 Le compostage en bordure des champs doit s’effectuer conformément aux prescriptions et recommandations de l’Institut de recherches en protection de l’environnement et en agriculture de la Station fédérale de recherches en écologie et agriculture
+3 Le compostage en bordure des champs doit s’effectuer conformément aux prescrip-
+
+tions et recommandations de l’Institut de recherches en protection de l’environnement et en agriculture de la Station fédérale de recherches en écologie et agriculture
 et aux directives des offices cantonaux compétents.
 
 Section 3
@@ -95,15 +100,20 @@ Dispositions générales
 
 énergie, en éléments nutritifs et en substances actives soient couverts de manière
 optimale (alimentation adaptée à l’espèce et au rendement).
-2 La ration totale doit garantir une digestion et une composition du lait et de sa matière grasse normales.
+2 La ration totale doit garantir une digestion et une composition du lait et de sa ma-
+
+tière grasse normales.
 3 L’affouragement et l’eau d’abreuvement ne doivent altérer ni la santé des bêtes, ni
+
 la qualité du lait. On ne distribuera que des fourrages propres, irréprochables du
 point de vue l’hygiène et non avariés.
 4 Les fourrages interdits ou d’utilisation restreintes figurent à l’annexe 2. La liste de
+
 ces fourrages concerne tous les animaux détenus dans les étables abritant du bétail
 laitier.
-5 En cas d’événement impliquant une contamination radioactive, il convient de s’informer auprès des services compétents de la façon de procéder à l’affouragement.
+5 En cas d’événement impliquant une contamination radioactive, il convient de s’in-
 
+former auprès des services compétents de la façon de procéder à l’affouragement.
 Art. 6
 
 Ensilage
@@ -111,14 +121,17 @@ Ensilage
 1 L’ensilage doit être produit et conservé de manière que la qualité du lait (odeur,
 
 goût et teneur en spores) ne soit pas altérée.
-2 Il ne faut utiliser que des agents d’ensilage autorisés par la Station fédérale de recherches en production animale.
-3 Le prélèvement d’ensilage doit être effectué de manière qu’il ne provoque de fermentation secondaire ni à la surface du prélèvement ni dans le fourrage prêt à la distribution.
+2 Il ne faut utiliser que des agents d’ensilage autorisés par la Station fédérale de re-
 
+cherches en production animale.
+3 Le prélèvement d’ensilage doit être effectué de manière qu’il ne provoque de fer-
+
+mentation secondaire ni à la surface du prélèvement ni dans le fourrage prêt à la distribution.
 4
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
 1er fév. 2003 (RO 2003 343).
 
 Assurance de la qualité dans l’exploitation de production laitière
@@ -126,23 +139,28 @@ Assurance de la qualité dans l’exploitation de production laitière
 916.351.021.1
 
 4 L’ensilage présentant un défaut ne doit être distribué qu’après la traite. L’ensilage
+
 de mauvaise qualité ne doit pas être distribué aux vaches laitières et doit être tenu à
 l’écart des étables abritant du bétail laitier. La qualité de l’ensilage doit être évaluée
 sur la base des directives de la Station fédérale de recherches laitières (FAM).
-
 Art. 7
 
 Affouragement sans ensilage
 
 1 Lorsque le lait est destiné à la fabrication de fromage au sens de l’art. 3 de l’ordon-
 
-nance du 7 décembre 1998 sur le soutien du prix du lait5, l’affouragement des vaches laitières doit être exempt d’ensilage.
+nance du 7 décembre 1998 sur le soutien du prix du lait5, l’affouragement des vaches
+laitières doit être exempt d’ensilage.
 2 L’annexe 3, ch. 1, fixe les exigences de l’affouragement sans ensilage.
-3 Outre les fourrages mentionnés à l’annexe 2, certains fourrages sont interdits ou
+3 Outre les fourrages mentionnés à l’annexe 2, certains fourrages
+
+sont interdits ou
 d’utilisation restreinte pendant la durée de la production fromagère et durant les
 quatre semaines qui la précèdent. Ces fourrages sont cités à l’annexe 3, ch. 2.
-4 La distribution d’ensilage à d’autres animaux que des vaches en lactation est autorisée seulement si les conditions et charges figurant à l’annexe 3, ch. 3, sont respectées.
 
+4 La distribution d’ensilage à d’autres animaux que des vaches en lactation est auto-
+
+risée seulement si les conditions et charges figurant à l’annexe 3, ch. 3, sont respectées.
 Art. 8
 
 Stockage du fourrage
@@ -154,9 +172,9 @@ parasites.
 
 sés pour la protection des végétaux et pour la protection et la conservation des récoltes.
 3 La Station de recherches en économie et technologie rurales (FAT) détermine les
+
 produits de protection du bois qui peuvent être utilisés pour traiter les locaux de
 stockage des fourrages.
-
 Art. 9
 
 Nettoyage et entretien des locaux de stockage des fourrages et des
@@ -189,11 +207,12 @@ RS 916.350.2
 Agriculture
 
 2 Les aires de repos doivent être maintenues sèches et propres. Seules sont autorisées
+
 comme litières la paille de céréales et d’autres matières adéquates, telles que la paille
 de jonc, les feuillages, la sciure de bois sèche, lesquels doivent être dans un état irréprochable.
 3 L’emploi des moyens de lutte contre les mouches à base d’insecticides est limité
-aux produits reconnus par la FAM.
 
+aux produits reconnus par la FAM.
 Art. 11
 
 Soins et détention des animaux
@@ -218,7 +237,8 @@ qualité du lait ne doit pas en être altérée;
 
 d.
 
-toutes les vaches laitières d’un troupeau doivent être clairement identifiables, sans confusion possible.
+toutes les vaches laitières d’un troupeau doivent être clairement identifiables,
+sans confusion possible.
 
 Section 5
 
@@ -232,6 +252,7 @@ Exécution des contrôles sanitaires laitiers
 
 moins une fois par mois, à l’aide du test de Schalm, les mamelles de toutes les vaches dont le lait est commercialisé. Est défectueux le lait des quartiers réagissant positivement (++, +++) au test.
 2 Dans les exploitations d’estivage, le premier contrôle est effectué au plus tard sept
+
 jours après l’arrivée à l’alpage.
 3 Le test de Schalm peut être remplacé par le dénombrement, pour chaque vache, des
 
@@ -256,32 +277,19 @@ Section 6
 
 Traitements médicamenteux
 
-Art. 14
+Art. 147
 
 Traitement des vaches
 
-Les traitements avec des médicaments soumis à ordonnance ne doivent être exécutés
-que par le vétérinaire ou avec son accord.
-Art. 15
+Les traitements médicamenteux doivent être conformes aux dispositions de
+l’ordonnance du 18 août 2004 sur les médicaments vétérinaires8.
+Art. 159
 
-Relevé de l’administration des médicaments
+Registre concernant l’utilisation de médicaments
 
-1 Lorsqu’un traitement fait intervenir des médicaments imposant un délai d’attente
-
-avant la reprise de la livraison du lait, on consignera par écrit sur le journal des traitements, sur la carte sanitaire du bétail laitier ou sur tout autre support approprié, le
-numéro de l’animal, la date du traitement, le nom du vétérinaire traitant, le nom du
-médicament, le délai d’attente prescrit et la date de la reprise de la livraison du lait.
-2 Ces relevés doivent être conservés durant trois ans.7
-
-Art. 16
-
-Tarisseurs
-
-1 Les tarisseurs (protection des mamelles) ne doivent pas être administrés aux vaches
-
-en lactation.
-2 S’il y a vêlage ou avortement avant échéance de la période de tarissement minimale
-indiquée par le fabricant après administration de tarisseurs, le lait ne doit être commercialisé que lorsque l’analyse a établi qu’il ne contient plus de résidus.
+L’obligation de tenir un registre est régie par les art. 25 à 29 de l’ordonnance du
+18 août 2004 sur les médicaments vétérinaires10.
+Art. 1611
 
 Section 7
 
@@ -294,26 +302,18 @@ Principe
 
 Seul peut être commercialisé le lait de qualité irréprochable et dont la composition
 n’a pas été modifiée.
-
-6
-7
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
-1er fév. 2003 (RO 2003 343).
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
-1er fév. 2003 (RO 2003 343).
-
-5
-
-916.351.021.1
-
 Art. 18
-
-Agriculture
 
 Lait ne pouvant être commercialisé
 
 1 Il est notamment interdit de commercialiser:
+
+6
+7
+8
+9
+10
+11
 
 a.
 
@@ -329,6 +329,20 @@ c.
 
 du lait de quartiers manifestement infectés et du lait de quartiers réagissant
 positivement au test de Schalm (++, +++);
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 343).
+Nouvelle teneur selon le ch. I de l'O du 20 août 2004 (RO 2004 4093).
+RS 812.212.27
+Nouvelle teneur selon le ch. I de l'O du 20 août 2004 (RO 2004 4093).
+RS 812.212.27
+Abrogé par le ch. I de l'O du 20 août 2004 (RO 2004 4093).
+
+5
+
+916.351.021.1
+
+Agriculture
 
 d.
 
@@ -360,9 +374,12 @@ du lait d’ammouillage.
 2 D’entente avec le vétérinaire cantonal, le chimiste cantonal décide de l’utilisation
 
 du lait visé à l’al. 1, let. a, et arrête les mesures qui s’imposent.
-3 Lorsqu’en cas d’achat d’animaux un doute subsiste sur l’utilisation de médicaments au sens de l’al. 1, let. b, le lait doit être contrôlé avant sa commercialisation
+3 Lorsqu’en cas d’achat d’animaux un doute subsiste sur l’utilisation de médica-
+
+ments au sens de l’al. 1, let. b, le lait doit être contrôlé avant sa commercialisation
 quant à la présence de résidus d’inhibiteurs.
 4 Les vaches dont le lait ne doit pas être commercialisé doivent être marquées de
+
 manière adéquate à l’aide d’un signe distinctif visible et permanent (bracelet de
 plastique, marque de couleur, bande de tissu, etc.). En cas de recours à un système
 d’identification électronique des animaux, il faut disposer d’un système de blocage
@@ -381,36 +398,38 @@ Hygiène personnelle
 
 alimentaires et en compromettre ainsi la sécurité ne doivent être affectées ni à la
 traite ni à la manipulation du lait.
-
-6
-
-Assurance de la qualité dans l’exploitation de production laitière
-
-916.351.021.1
-
-2 Le personnel affecté à la traite et à la manipulation du lait doit déclarer au produc-
-
-teur de lait commercialisé toute maladie éventuelle décelée par un médecin. Le producteur est tenu d’informer le personnel, à son entrée en fonction, du caractère obligatoire de cette déclaration et de le rendre attentif à cette obligation.
+2 Le personnel affecté à la traite et à la manipulation du lait doit déclarer au producteur de lait commercialisé toute maladie éventuelle décelée par un médecin. Le producteur est tenu d’informer le personnel, à son entrée en fonction, du caractère obligatoire de cette déclaration et de le rendre attentif à cette obligation.
 3 Les personnes travaillant à la traite et à la manipulation du lait doivent porter des
 vêtements propres et appropriés.
 4 Le personnel doit se laver soigneusement les mains et les avant-bras juste avant la
+
 traite et les maintenir propres durant la traite.
 5 Le producteur de lait commercialisé doit veiller à ce que le lieu de traite soit équipé
 
 d’une installation sanitaire appropriée.
 6 Toute blessure doit être recouverte d’un pansement étanche.
 
+6
+
+Assurance de la qualité dans l’exploitation de production laitière
+
 Art. 20
+
+916.351.021.1
 
 Traite
 
 1 Aucun travail susceptible d’altérer la qualité du lait ne doit être effectué pendant la
 
 traite ou juste avant la traite. Cela vaut en particulier pour les travaux avec de l’ensilage et pour tout traitement médicamenteux.
-2 Avant la traite, il faut évacuer l’eau résiduelle des récipients et de ceux des éléments des installations qui sont en contact avec le lait.
+2 Avant la traite, il faut évacuer l’eau résiduelle des récipients et de ceux des élé-
+
+ments des installations qui sont en contact avec le lait.
 3 Lors de l’ammouillage, il faut contrôler les premiers jets du lait de chaque quartier
+
 pour s’assurer qu’il ne présente pas d’anomalie visible (lait d’ammouillage). On utilisera à cet effet un tamis noir ou tout autre dispositif approprié.
 4 Les vaches souffrant d’une maladie des mamelles ou sous traitement antibiotique
+
 seront traites en dernier. Toute exception n’est autorisée que s’il y a garantie
 qu’aucune contamination du lait n’est possible.
 5 Avant la traite, il faut nettoyer les mamelles à l’aide de matériel à usage unique (à
@@ -420,28 +439,22 @@ pour l’hygiène des mamelles) ou les doucher. Si l’on nettoie les mamelles �
 faut les sécher à l’aide de matériel à usage unique. Seuls peuvent être utilisés pour
 l’hygiène des mamelles avant la traite les produits reconnus pour cet usage par la
 FAM.
-6 L’eau servant au nettoyage des mamelles doit être bactériologiquement irréprochable.
+6 L’eau servant au nettoyage des mamelles doit être bactériologiquement irréprocha-
+
+ble.
 7 Pour la traite manuelle, il ne faut utiliser que de la graisse à traire propre reconnue
+
 par la FAM.
-8 Seuls les produits autorisés par l’Institut suisse des produits thérapeutiques peuvent être utilisés pour désinfecter le pis.8
+8 Seuls les produits autorisés par l’Institut suisse des produits thérapeutiques peuvent
 
-8
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
-1er fév. 2003 (RO 2003 343).
-
-7
-
-916.351.021.1
-
-Agriculture
+être utilisés pour désinfecter le pis.12
 
 Section 9
 
 Nettoyage et désinfection des installations de traite
 et des ustensiles à lait
 
-Art. 219
+Art. 2113
 
 Principe
 
@@ -454,8 +467,25 @@ Produits de nettoyage et de désinfection
 1 Pour le nettoyage et la désinfection des surfaces en contact avec le lait, il ne faut
 
 utiliser que des produits chimiques reconnus figurant sur la liste établie par la FAM.
-2 Les produits de nettoyage et de désinfection doivent être gardés dans leur emballage original ou placés dans des récipients spéciaux pourvus des dispositifs et de la
-désignation exigés par la loi du 21 mars 1969 sur les toxiques10; ils doivent être bien
+
+12
+13
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 343).
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 343).
+
+7
+
+916.351.021.1
+
+Agriculture
+
+2 Les produits de nettoyage et de désinfection doivent être gardés dans leur embal-
+
+lage original ou placés dans des récipients spéciaux pourvus des dispositifs et de la
+désignation exigés par la loi du 21 mars 1969 sur les toxiques14; ils doivent être bien
 fermés et conservés à un endroit suffisamment éloigné des denrées alimentaires et
 des denrées fourragères.
 3 Les substances de la classe de toxicité 2 doivent être conservées sous clé.
@@ -468,8 +498,8 @@ Qualité de l’eau
 
 rinçage doit correspondre à celle de l’eau potable.
 2 La quantité de bactéries sporulées contenue dans l’eau ne doit pas être telle que la
-qualité des fromages à pâte dure et à pâte mi-dure puisse en être altérée.
 
+qualité des fromages à pâte dure et à pâte mi-dure puisse en être altérée.
 Art. 24
 
 Matériel auxiliaire et matériel d’usage courant
@@ -488,32 +518,31 @@ Nettoyage des installations de traite à pot et en lactoduc, des salles
 de traite et des ustensiles à lait
 
 1 La surface externe des faisceaux trayeurs (griffes) et, le cas échéant, la salle de
+
 traite, doivent être nettoyées à fond immédiatement après la traite. Les conduites à
 lait de l’installation de traite doivent être ensuite rincées à l’eau.
 2 Les ustensiles à lait doivent être rincés immédiatement après usage.
+3 Après rinçage préalable, les conduites à lait de l’installation ainsi que les ustensiles
 
-9
-10
+doivent être nettoyés et désinfectés à l’aide d’eau et d’un produit de nettoyage et de
+désinfection reconnu par la FAM. Les parties exposées de l’installation telles que les
+robinets, les joints d’étanchéité, les soupapes de vidange, les raccords à vis tuyaufiltre et les éponges doivent être nettoyées et désinfectées manuellement si nécessaire.
+
+14
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
-1er fév. 2003 (RO 2003 343).
 RS 813.0
 
 Assurance de la qualité dans l’exploitation de production laitière
 
 916.351.021.1
 
-3 Après rinçage préalable, les conduites à lait de l’installation ainsi que les ustensiles
-doivent être nettoyés et désinfectés à l’aide d’eau et d’un produit de nettoyage et de
-désinfection reconnu par la FAM. Les parties exposées de l’installation telles que les
-robinets, les joints d’étanchéité, les soupapes de vidange, les raccords à vis tuyaufiltre et les éponges doivent être nettoyées et désinfectées manuellement si nécessaire.
 4 Pour les installations de traite en lactoduc dans les étables à stabulation entravée et
 
 pour les salles de traite avec système de nettoyage entièrement automatisé ou dosage
 automatisé des produits de nettoyage, la durée du nettoyage, la température en début
-et en fin de nettoyage et la quantité de produit utilisée doivent être contrôlées régulièrement et consignées au moins une fois par mois. Les relevés doivent être conservés pendant trois ans.11
+et en fin de nettoyage et la quantité de produit utilisée doivent être contrôlées régulièrement et consignées au moins une fois par mois. Les relevés doivent être conservés pendant trois ans.15
 5 Les installations à traire en lactoduc dans les étables à stabulation entravée et dans
 
 les salles de traite peuvent être nettoyées et désinfectées en permanence ou en alternance avec de l’eau bouillante en circuit continu (entrée/sortie) additionnée d’un
@@ -553,10 +582,14 @@ par un professionnel, dans le cas des exploitations d’estivage tous les deux a
 conformément aux directives de la FAT. Les producteurs doivent l’attester à l’aide
 du formulaire mis à disposition par la FAM, dûment complété et signé par ledit
 professionnel.
+3 Il faut contrôler au moins une fois par semaine les surfaces des ustensiles qui ont
 
-11
+été en contact avec le lait pour déceler tout dommage et signe d’usure. Les ustensiles
+ou leurs éléments devront être remplacés si nécessaire.
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+15
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
 1er fév. 2003 (RO 2003 343).
 
 9
@@ -564,10 +597,6 @@ Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis
 916.351.021.1
 
 Agriculture
-
-3 Il faut contrôler au moins une fois par semaine les surfaces des ustensiles qui ont
-été en contact avec le lait pour déceler tout dommage et signe d’usure. Les ustensiles
-ou leurs éléments devront être remplacés si nécessaire.
 
 Section 10
 
@@ -577,16 +606,16 @@ Art. 30
 
 Traitement du lait depuis l’installation de traite
 
-1 L’acheminement
+1 L’acheminement du lait par le système de conduites et de conditionnement jus-
 
-du lait par le système de conduites et de conditionnement
-jusqu’aux récipients de transport et de stockage doit se dérouler avec le plus de ménagement possible.
+qu’aux récipients de transport et de stockage doit se dérouler avec le plus de ménagement possible.
 2 Il faut limiter la formation de mousse pour empêcher toute altération de la matière
+
 grasse préjudiciable à la qualité du lait.
 3 L’étanchéité, la propreté et l’usure du système d’acheminement du lait doivent être
+
 contrôlées régulièrement. Les pièces défectueuses, poreuses ou usagées doivent être
 remplacées.
-
 Art. 31
 
 Filtration du lait
@@ -595,16 +624,16 @@ Filtration du lait
 
 tre propre à servir dans le secteur alimentaire et au moyen de tamis à ouate ou en
 non-tissé. Seuls sont autorisés les filtres à usage unique, qui doivent être remplacés à
-chaque traite.12
+chaque traite.16
 2 Pour les autres types de filtres propres à servir dans le secteur alimentaire, le pro-
 
 ducteur de lait doit exiger du fabricant ou du fournisseur la preuve que ceux-ci ont le
 même pouvoir filtrant. L’utilisation de filtres influençant le nombre de cellules est
-interdite.13
+interdite.17
 3 Si le lait de fromagerie est livré directement et deux fois par jour, l’utilisateur et le
+
 producteur peuvent convenir par accord écrit que le lait sera filtré à son arrivée à la
 fromagerie.
-
 Art. 32
 
 Fréquence des livraisons de lait et conditions d’entreposage
@@ -612,35 +641,38 @@ Fréquence des livraisons de lait et conditions d’entreposage
 1 En règle générale, le lait doit être livré deux fois par jour immédiatement après la
 
 traite.
-2 Les dérogations ne sont admises qu’aux conditions suivantes:14
-
-12
-13
-14
-
-10
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
-1er fév. 2003 (RO 2003 343).
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
-1er fév. 2003 (RO 2003 343).
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
-1er fév. 2003 (RO 2003 343).
-
-Assurance de la qualité dans l’exploitation de production laitière
+2 Les dérogations ne sont admises qu’aux conditions suivantes:18
 
 a.
-
-916.351.021.1
 
 le lait doit pouvoir être refroidi conformément à l’art. 33, al. 2, et entreposé
 dans un local de stockage ou une chambre à lait conformément à l’art. 40;
 
-b.15 si le lait est utilisé pour produire du lait de consommation ou pour fabriquer
+b.19 si le lait est utilisé pour produire du lait de consommation ou pour fabriquer
 des produits à partir de lait pasteurisé, UHT ou stérilisé, la première traite
 peut être stockée pendant au maximum 48 heures jusqu’à son acheminement
 vers l’établissement de transformation;
-c.16 si le lait est transformé en produits à base de lait cru ou thermisé, la durée
+16
+17
+18
+19
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 343).
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 343).
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 343).
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 343).
+
+Assurance de la qualité dans l’exploitation de production laitière
+
+916.351.021.1
+
+c.20 si le lait est transformé en produits à base de lait cru ou thermisé, la durée
 de stockage est régie par les instructions du responsable de l’établissement
 de transformation.
 Art. 33
@@ -651,15 +683,14 @@ Refroidissement du lait
 
 courante froide, et cela pendant toute l’année. L’utilisateur de lait peut fixer des exceptions à cette règle.
 2 Si la livraison a lieu une fois par jour ou tous les deux jours, le lait doit être refroidi
+
 immédiatement au moyen d’une installation frigorifique appropriée, de manière à
-atteindre dans les deux heures une température n’excédant pas 8 °C en cas de livraison quotidienne et 6 °C en cas de livraison tous les deux jours, température à
-laquelle il sera stocké. Le producteur doit vérifier régulièrement la durée de refroidissement et la température de stockage. Durant le refroidissement et le stockage,
-aucune altération de la matière grasse préjudiciable à la qualité du lait ne doit se produire. L’utilisateur peut fixer des températures de refroidissement différentes pour
+atteindre dans les deux heures une température n’excédant pas 8 °C en cas de livraison quotidienne et 6 °C en cas de livraison tous les deux jours, température à laquelle il sera stocké. Le producteur doit vérifier régulièrement la durée de refroidissement et la température de stockage. Durant le refroidissement et le stockage, aucune altération de la matière grasse préjudiciable à la qualité du lait ne doit se produire. L’utilisateur peut fixer des températures de refroidissement différentes pour
 les laits de fromagerie.
 3 Le lait produit dans les exploitations d’estivage doit être immédiatement refroidi et
+
 entreposé après la traite de telle manière que la qualité du lait et des produits qui en
 sont issus ne soit pas altérée.
-
 Art. 34
 
 Emplacement des récipients de transport du lait
@@ -672,21 +703,7 @@ de l’étable, du tas de fumier et de la fosse à lisier. Aucun objet ne servan
 traite ou au stockage du lait ne doit être déposé à cet emplacement et tout animal ou
 insecte doit en être éloigné; les personnes non autorisées ne doivent pas y avoir accès.
 
-15
-16
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
-1er fév. 2003 (RO 2003 343).
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
-1er fév. 2003 (RO 2003 343).
-
-11
-
-916.351.021.1
-
 Art. 35
-
-Agriculture
 
 Transport du lait
 
@@ -695,11 +712,19 @@ Transport du lait
 et conformément aux normes d’hygiène. Le véhicule de transport doit être toujours
 propre. Il ne doit transporter avec le lait aucun animal ou objet susceptible d’en altérer la qualité.
 2 Si le lait destiné à être transporté est déposé hors de la ferme, il doit être placé sous
-
 surveillance.
-3 Les lactoducs des exploitations d’estivage doivent être nettoyés et entretenus con-
+3 Les lactoducs des exploitations d’estivage doivent être nettoyés et entretenus conformément aux instructions du fabricant.
 
-formément aux instructions du fabricant.
+20
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 343).
+
+11
+
+916.351.021.1
+
+Agriculture
 
 Section 11
 
@@ -711,8 +736,8 @@ Etables, aires de promenade et lieux de traite
 
 1 Les étables et aires de promenade doivent être aménagées de manière à assurer à
 
-l’animal de bonnes conditions de vie, de propreté et de santé. Les lieux de traite
-dans les installations de traite, dans l’étable à stabulation entravée ou à la place
+l’animal de bonnes conditions de vie, de propreté et de santé. Les lieux de traite dans
+les installations de traite, dans l’étable à stabulation entravée ou à la place
 d’affouragement doivent être conçus de façon à garantir la propreté et l’hygiène de
 la traite.
 2 Les exigences suivantes doivent être respectées:
@@ -760,23 +785,31 @@ Aire de promenade et cour devant les chalets d’alpages
 
 La nature des sols des aires de promenade et des cours devant les chalets d’alpages
 ne doit pas altérer la qualité du lait.
-12
-
-Assurance de la qualité dans l’exploitation de production laitière
-
 Art. 38
-
-916.351.021.1
 
 Exigences que doivent remplir les installations de traite
 
 1 Les parties de l’installation en contact avec le lait doivent être faciles à nettoyer et
 
 résister à la corrosion. Elles ne doivent pas nuire à la qualité du lait.
-2 Les installations de traite, les éléments pour ces installations ou les pièces de rechange doivent répondre au moins à la norme ISO 570717.
-3 Les installations de traite en lactoduc doivent être montées conformément aux directives de la FAT.
+2 Les installations de traite, les éléments pour ces installations ou les pièces de re-
+
+change doivent répondre au moins à la norme ISO 570721.
+3 Les installations de traite en lactoduc doivent être montées conformément aux di-
+
+rectives de la FAT.
+21
+
+12
+
+A commander auprès de l’Association suisse de normalisation, Mühlebachstrasse 54,
+8008 Zurich.
+
+Assurance de la qualité dans l’exploitation de production laitière
 
 Art. 39
+
+916.351.021.1
 
 Equipement des installations de traite
 
@@ -839,21 +872,11 @@ bon éclairage.
 répondre aux exigences suivantes:
 a.
 
-17
-
 ils doivent être séparés de l’étable et du local de traite. Si le local de stockage ou la chambre à lait communiquent directement avec l’étable, la porte
 doit se fermer automatiquement; un seuil ou une grille, une déclivité du sol
-A commander auprès de l’Association suisse de normalisation, Mühlebachstrasse 54,
-8008 Zurich.
-
-13
-
-916.351.021.1
-
-Agriculture
-
 côté étable et une porte séparée donnant accès à l’extérieur sont également
 indispensables;
+
 b.
 
 il ne doit pas y avoir de communication directe (porte, bouche d’aération,
@@ -867,6 +890,12 @@ parfait;
 d.
 
 les parois doivent résister aux chocs; le sol doit être stable et avoir une déclivité suffisante garantissant l’écoulement;
+
+13
+
+916.351.021.1
+
+Agriculture
 
 e.
 
@@ -899,6 +928,7 @@ si des ustensiles à lait y sont conservés, les supports et étagères doivent 
 adaptés à cet usage.
 
 4 Tous les locaux cités aux al. 1 à 3 ne doivent être utilisés que pour des activités en
+
 rapport avec le lait; les équipements ne servant ni à la traite ni au refroidissement ni
 au stockage du lait y sont interdits. Dans les exploitations d’estivage, le stockage de
 denrées alimentaires dans des récipients clos est autorisée.
@@ -909,7 +939,7 @@ Art. 41
 Installation de refroidissement du lait
 
 L’installation de refroidissement du lait doit répondre au moins à la norme ISO
-570818. Sa puissance doit être réglée de manière que la température du lait puisse
+570822. Sa puissance doit être réglée de manière que la température du lait puisse
 passer de 3 °C à 5 °C en l’espace de deux heures.
 Art. 42
 
@@ -919,8 +949,19 @@ Ustensiles à lait
 
 mentaire. L’acier inoxydable au chrome-nickel et l’aluminium sont les seuls matériaux autorisés pour les seaux à traire, pour les parties des installations frigorifiques
 en contact avec le lait et pour les récipients de transport et de stockage.
+2 Les ustensiles à lait ne doivent être utilisés que pour la traite, la manipulation, le
 
-18
+refroidissement, le stockage, le transport et la reprise du lait, mais pas pour le stockage du petit-lait ou du lait écrémé.
+3 Le lieu où sont entreposés les faisceaux trayeurs (griffes) et les ustensiles à lait doit
+
+être protégé; il doit être séparé de l’étable et suffisamment éloigné du tas de fumier
+et de la fosse à lisier. L’entreposage des faisceaux trayeurs dans les salles de traite
+est autorisé dans la mesure où des conditions d’hygiène parfaite sont respectées.
+4 Tout l’équipement utilisé pour l’entreposage doit être propre et répondre aux nor-
+
+mes d’hygiène. La matériel doit pouvoir sécher rapidement et rester sec jusqu’à ce
+qu’il soit réutilisé.
+22
 
 14
 
@@ -928,17 +969,6 @@ A commander auprès de l’Association suisse de normalisation, Mühlebachstrass
 8008 Zurich.
 
 Assurance de la qualité dans l’exploitation de production laitière
-
-916.351.021.1
-
-2 Les ustensiles à lait ne doivent être utilisés que pour la traite, la manipulation, le
-refroidissement, le stockage, le transport et la reprise du lait, mais pas pour le stockage du petit-lait ou du lait écrémé.
-3 Le lieu où sont entreposés les faisceaux trayeurs (griffes) et les ustensiles à lait doit
-être protégé; il doit être séparé de l’étable et suffisamment éloigné du tas de fumier
-et de la fosse à lisier. L’entreposage des faisceaux trayeurs dans les salles de traite
-est autorisé dans la mesure où des conditions d’hygiène parfaite sont respectées.
-4 Tout l’équipement utilisé pour l’entreposage doit être propre et répondre aux normes d’hygiène. La matériel doit pouvoir sécher rapidement et rester sec jusqu’à ce
-qu’il soit réutilisé.
 
 Section 12
 
@@ -948,14 +978,18 @@ Art. 43
 
 Dispositions transitoires
 
-1 Pour l’adaptation des bâtiments et des installations existants visés à la section 11,
+916.351.021.1
 
-le Service d’inspection et de consultation peut accorder un délai transitoire jusqu’au
-31 décembre 1999 pour les exploitations qui vont cesser leurs activités et jusqu’au
-31 octobre 2001 pour les exploitations d’estivage. La qualité du lait ne doit cependant pas être altérée.
-2 Les exploitations qui ne livrent le lait qu’une fois par jour doivent remplir les prescriptions relatives au refroidissement du lait et au local de stockage (art. 33 et 40) le
+1 Pour l’adaptation des bâtiments et des installations existants visés à la section 11, le
+
+Service d’inspection et de consultation peut accorder un délai transitoire jusqu’au 31
+décembre 1999 pour les exploitations qui vont cesser leurs activités et jusqu’au 31
+octobre 2001 pour les exploitations d’estivage. La qualité du lait ne doit cependant
+pas être altérée.
+2 Les exploitations qui ne livrent le lait qu’une fois par jour doivent remplir les pres-
+
+criptions relatives au refroidissement du lait et au local de stockage (art. 33 et 40) le
 31 octobre 2001 au plus tard.
-
 Art. 44
 
 Entrée en vigueur
@@ -987,8 +1021,8 @@ règles de l’art au contact de l’air et utilisées comme engrais, amendement
 culture des sols ou pour des terres cultivables artificielles);
 2. matières végétales non décomposées, telles que les déchets de légumes,
 les résidus de distilleries et de cidreries ou les tourteaux d’extraction;
-3. produits issus de déchets d’animaux, tels que la farine d’os, de viande
-et de sang et la poudre de corne, d’onglons ou de cuir;
+3. produits issus de déchets d’animaux, tels que la farine d’os, de viande et
+de sang et la poudre de corne, d’onglons ou de cuir;
 4. boues d’épuration (boues, traitées ou non, issues de l’épuration des
 eaux usées, utilisées directement comme engrais ou ajoutées à du compost);
 
@@ -1034,7 +1068,7 @@ lait ne doit pas être commercialisé.
 
 Agriculture
 
-Annexe 219
+Annexe 223
 (art. 5, al. 4)
 
 Fourrages interdits ou d’utilisation restreinte
@@ -1095,15 +1129,15 @@ Oignons
 –
 
 Fourrages ne répondant pas aux exigences de l’ordonnance du 1er mars 1995
-sur le Livre des aliments pour animaux20
+sur le Livre des aliments pour animaux24
 Fourrages composés qui ne sont pas destinés aux vaches laitières
 
 –
 
 2. Fourrages à usage quantitativement limité
 
-19
-20
+23
+24
 
 18
 
@@ -1117,7 +1151,7 @@ par animal et par jour
 Feuilles de chou, feuilles de chou-rave, chou moellier, colza, navette, spergule, mélanges fourragers à base de vesces: au total max. 1/3 de la ration totale (matière sèche)
 
 Mise à jour selon le ch. I de l’O du DFE du 28 sept. 2000 (RO 2000 2707) et le ch. II de
-l'O du DFE du 20 déc. 2002, en vigueur depuis le 1er fév. 2003 (RO 2003 343).
+l’O du DFE du 20 déc. 2002, en vigueur depuis le 1er fév. 2003 (RO 2003 343).
 [RO 1995 1065. RO 1999 2084 art. 31]. Voir actuellement l’O du 10 juin 1999
 (RS 916.307.1).
 
@@ -1199,7 +1233,7 @@ même jour).
 
 Agriculture
 
-Annexe 321
+Annexe 325
 (art. 7)
 
 Exigences requises pour l’affouragement sans ensilage
@@ -1233,11 +1267,12 @@ Outre les fourrages mentionnés à l’annexe 2, les fourrages ci-dessous sont i
 ou d’utilisation restreinte pendant la durée de la production fromagère et durant les
 quatre semaines qui la précèdent:
 2.1 Fourrages interdits
-–
 
-21
+25
 
 20
+
+–
 
 Fourrages secs humidifiés
 
@@ -1249,7 +1284,7 @@ Pommes de terre étuvées
 
 Drêches de brasserie fraîches
 
-Mise à jour selon le ch. II de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+Mise à jour selon le ch. II de l’O du DFE du 20 déc. 2002, en vigueur depuis le
 1er fév. 2003 (RO 2003 343).
 
 Assurance de la qualité dans l’exploitation de production laitière
@@ -1269,7 +1304,8 @@ Tous types de sucre et eau sucrée comme fourrage simple
 916.351.021.1
 
 2.2 Fourrage interdit à certaines périodes
-Flocons de pommes de terre: leur distribution directe dans la crèche vide est interdite durant la période de végétation.
+Flocons de pommes de terre: leur distribution directe dans la crèche vide est interdite
+durant la période de végétation.
 3 Ensilage affouragé à d’autres animaux que des vaches en lactation
 Les exigences suivantes sont à remplir pour l’affouragement d’ensilage à d’autres
 animaux que les vaches en lactation, tels que le bétail à l’engrais, le jeune bétail, le
@@ -1293,8 +1329,8 @@ par des parois fixes (sans ouvertures).
 
 –
 
-Les récipients d’ensilage sont suffisamment éloignés des étables, des aires de
-détente et des aires d’affouragement des vaches laitières.
+Les récipients d’ensilage sont suffisamment éloignés des étables, des aires
+de détente et des aires d’affouragement des vaches laitières.
 
 –
 
