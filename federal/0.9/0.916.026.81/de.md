@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2003-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20031125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20031125-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 4. Mai 2004)
+(Stand am 21. Dezember 2004)
 
 Die Schweizerische Eidgenossenschaft,
 im Folgenden «Schweiz» genannt, und
@@ -2571,10 +2571,1456 @@ dieses Anhangs.
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-Anlage 5
+Anlage 119
+
+Pflanzen, Pflanzenerzeugnisse und andere Gegenstände
+A. Pflanzen, Pflanzenerzeugnisse und andere Gegenstände mit
+Ursprung im Gebiet einer der beiden Parteien , für die beide Parteien
+vergleichbare Rechtsvorschriften haben, die einen gleichwertigen
+Schutz bieten, und den Pflanzenpass anerkennen
+1
+
+Pflanzen und Pflanzenerzeugnisse
+
+1.1
+
+Pflanzen zum Anpflanzen bestimmt, ausgenommen Samen
+Beta vulgaris L.
+Humulus lupulus L.
+Prunus L., andere als Prunus laurocerasus L. und Prunus lusitanica L.
+
+1.2
+
+Pflanzen, ausgenommen Früchte und Samen, jedoch einschliesslich
+lebendem Blütenstaub zur Bestäubung
+Chaenomeles Lindl.
+Crataegus L.
+Cydonia Mill.
+Eriobotrya Lindl.
+Malus Mill.
+Mespilus L.
+Pyracantha Roem.
+Pyrus L.
+Sorbus L., ausser Sorbus intermedia (Ehrh.) Pers.
+
+1.3
+
+Ausläufer- oder knollenbildende Pflanzen, zum Anpflanzen bestimmt
+Solanum L. nebst Hybriden
+
+1.4
+
+Pflanzen, ausgenommen Früchte
+Vitis L.
+
+1.5
+
+Pflanzen, ausgenommen Früchte und Samen
+Rhododendron spp., andere als Rhododendron simsii Planch.
+Viburnum spp.
+
+19
+
+Eingefügt durch Art. 1 des Beschlusses Nr. 1/2004 des Gemischten Ausschusses für
+Landwirtschaft vom 8. März 2004 (AS 2004 2227).
+
+33
+
+0.916.026.81
+
+1.6
+
+Landwirtschaft
+
+Holz, dessen natürliche Oberflächenrundung ganz oder teilweise
+erhalten ist, mit oder ohne Rinde, oder in Form von Plättchen,
+Schnitzeln, Spänen, Holzabfall oder Holzausschuss
+a)
+
+ganz oder teilweise aus:
+– Castanea Mill., ausgenommen entrindetes Holz,
+– Platanus L., auch Holz ohne seine natürliche Oberflächenrundung,
+
+und
+b)
+
+wenn es einer der folgenden Bezeichnungen entspricht:
+
+KN-Code
+
+Warenbezeichnung
+
+4401 10 00
+
+Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen
+
+4401 22 00
+
+Holz in Form von Plättchen oder Schnitzeln
+
+ex 4401 30
+
+Sägespäne, Holzabfälle und Holzausschuss, nicht zu Pellets,
+Briketts, Scheiten oder ähnlichen Formen zusammengesetzt
+
+4403 99
+
+Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig zugerichtet:
+– nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
+– anderes als Nadelholz, Quercus spp. oder Fagus spp.
+
+ex 4404 20 00
+
+Holzpfähle gespalten: Pfähle und Pflöcke aus Holz, gespitzt, nicht
+in der Längsrichtung gesägt:
+– anderes Holz als Nadelholz
+
+4406 10 00
+ex 4407 99
+
+1.7
+
+Bahnschwellen aus Holz
+– nicht imprägniert
+Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder
+geschält, nicht gehobelt, geschliffen oder keilverzinkt, mit einer
+Dicke von mehr als 6 mm, insbesondere Balken, Bohlen, Friese,
+Dielen:
+– anderes als Nadelholz, Tropenholz, Quercus spp. oder Fagus
+spp.
+
+Lose Rinde
+Castanea Mill.
+
+34
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+2
+
+Pflanzen, Pflanzenerzeugnisse und andere Gegenstände von Erzeugern
+mit Genehmigung für Erzeugung und Verkauf an Personen, die sich mit
+gewerbsmässiger Pflanzenerzeugung befassen, ausgenommen für den
+Verkauf an den Endverbraucher vorbereitete und verkaufsfertige
+Pflanzen, Pflanzenerzeugnisse und andere Gegenstände, für welche den
+Vertragsparteien gewährleistet wird, dass deren Erzeugung deutlich
+von derjenigen anderer Erzeugnisse getrennt ist
+
+2.1
+
+Pflanzen zum Anpflanzen bestimmt, ausgenommen Samen
+Abies Mill.
+Apium graveolens L.
+Argyranthemum spp.
+Aster spp.
+Brassica spp.
+Castanea Mill.
+Cucumis spp.
+Dendranthema (DC) Des Moul.
+Dianthus L. nebst Hybriden
+Exacum spp.
+Fragaria L.
+Gerbera Cass.
+Gypsophila L.
+Impatiens L.: alle Hybridsorten aus Neuguinea
+Lactuca spp.
+Larix Mill.
+Leucanthemum L.
+Lupinus L.
+Pelargonium L’Hérit. ex Ait.
+Picea A. Dietr.
+Pinus L.
+Platanus L.
+Populus L.
+Prunus laurocerasus L. und Prunus lusitanica L.
+Pseudotsuga Carr.
+Quercus L.
+Rubus L.
+35
+
+0.916.026.81
+
+Landwirtschaft
+
+Spinacia L.
+Tanacetum L.
+Tsuga Carr.
+Verbena L.
+Andere Pflanzen von krautigen Arten, ausser Pflanzen der Familie
+Gramineae und ausser Zwiebeln, Kormi, Rhizomen, Samen und Knollen.
+2.2
+
+Pflanzen zum Anpflanzen bestimmt, ausgenommen Samen
+Solanaceae, ausgenommen Pflanzen der Nummer 1.3
+
+2.3
+
+Pflanzen, bewurzelt oder mit anhaftendem oder beigefügtem
+Kultursubstrat
+Araceae
+Marantaceae
+Musaceae
+Persea spp.
+Strelitziaceae
+
+2.4
+
+Samen und Zwiebeln, zum Anpflanzen bestimmt
+Allium ascalonicum L.
+Allium cepa L.
+Allium schoenoprasum L.
+
+2.5
+
+Zum Anpflanzen bestimmte Pflanzen
+Allium porrum L.
+
+2.6
+
+Zwiebeln und zwiebelartige Knollen, zum Anpflanzen bestimmt
+Camassia Lindl.
+Chionodoxa Boiss.
+Crocus flavus Weston cv. Golden Yellow
+Galanthus L.
+Galtonia candicans (Baker) Decne
+Gladiolus Tourn. ex L.: Miniatursorten und deren Hybriden wie
+G. callianthus Marais, G. colvillei Sweet, G. nanus hort.,
+G. ramosus hort. und G. tubergenii hort.
+Hyacinthus L.
+Iris L.
+Ismene Herbert (= Hymenocallis Salisb.)
+
+36
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Muscari Mill.
+Narcissus L.
+Ornithogalum L.
+Puschkinia Adams
+Scilla L.
+Tigridia Juss.
+Tulipa L.
+
+B. Pflanzen, pflanzliche Erzeugnisse und andere Gegenstände mit
+Ursprung in anderen Gebieten als demjenigen einer der beiden
+Parteien, bei denen die Pflanzenschutzrechtlichen Vorschriften bei der
+Einfuhr in die beiden Parteien gleichwertige Ergebnisse bewirken und
+die zwischen den beiden Parteien mit einem Pflanzenpass, wenn sie in
+Abschnitt A dieser Anlage genannt sind, oder andernfalls frei gehandelt
+werden können
+1
+
+Unbeschadet der in Abschnitt C dieser Anlage genannten Pflanzen alle
+zum Anpflanzen bestimmten Pflanzen, ausgenommen Same
+
+2
+
+Samen
+
+2.1
+
+Samen mit Ursprung in Argentinien, Australien, Bolivien, Chile,
+Neuseeland und Uruguay
+Cruciferae
+Gramineae, andere als von Oryza spp.
+Trifolium spp.
+
+2.2
+
+Samen, gleich welchen Ursprungs, sofern er nicht das Gebiet einer der
+beiden Parteien betrifft
+Allium ascalonicum L.
+Allium cepa L.
+Allium porrum L.
+Allium schoenoprasum L.
+Capsicum spp.
+Helianthus annuus L.
+Lycopersicon lycopersicum (L.) Karst. ex Farw.
+Medicago sativa L.
+Phaseolus L.
+Prunus L.
+37
+
+0.916.026.81
+
+Landwirtschaft
+
+Rubus L.
+Zea mays L.
+2.3
+
+Samen mit Ursprung in Afghanistan, Südafrika, Indien, Irak, Mexiko,
+Nepal, Pakistan und den Vereinigten Staaten von Amerika
+Triticum
+Secale
+X Triticosecale
+
+3
+
+Pflanzenteile, ausgenommen Früchte und Samen
+Acer saccharum Marsh., mit Ursprung in nordamerikanischen Ländern
+Apium graveolens L. (Blattgemüse)
+Aster spp., mit Ursprung in aussereuropäischen Ländern (Schnittblumen)
+Castanea Mill.
+Nadelholz (Coniferales)
+Dendranthema (DC) Des Moul.
+Dianthus L.
+Eryngium L., mit Ursprung in aussereuropäischen Ländern (Schnittblumen)
+Gypsophila L.
+Hypericum L., mit Ursprung in aussereuropäischen Ländern (Schnittblumen)
+Lisianthus L., mit Ursprung in aussereuropäischen Ländern (Schnittblumen)
+Ocimum L. (Blattgemüse)
+Orchidaceae (Schnittblumen)
+Pelargonium L’Hérit. ex Ait.
+Populus L.
+Prunus L., mit Ursprung in aussereuropäischen Ländern
+Rhododendron spp. andere als Rhododendron simsii Planch.
+Rosa L., mit Ursprung in aussereuropäischen Ländern (Schnittblumen)
+Quercus L.
+Solidago L.
+Trachelium L., mit Ursprung in aussereuropäischen Ländern
+(Schnittblumen)
+Viburnum spp.
+
+38
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+4
+
+0.916.026.81
+
+Früchte
+Annona L., mit Ursprung in aussereuropäischen Ländern
+Cydonia Mill., mit Ursprung in aussereuropäischen Ländern
+Diospyros L., mit Ursprung in aussereuropäischen Ländern
+Malus Mill., mit Ursprung in aussereuropäischen Ländern
+Mangifera L., mit Ursprung in aussereuropäischen Ländern
+Momordica L.
+Passiflora L., mit Ursprung in aussereuropäischen Ländern
+Prunus L., mit Ursprung in aussereuropäischen Ländern
+Psidium L., mit Ursprung in aussereuropäischen Ländern
+Pyrus L., mit Ursprung in aussereuropäischen Ländern
+Ribes L., mit Ursprung in aussereuropäischen Ländern
+Solanum melongena L.
+Syzygium Gaertn., mit Ursprung in aussereuropäischen Ländern
+Vaccinium L., mit Ursprung in aussereuropäischen Ländern
+
+5
+
+Knollen, nicht zum Anpflanzen bestimmt
+Solanum tuberosum L.
+
+6
+
+Holz, dessen natürliche Oberflächenrundung ganz oder teilweise
+erhalten ist, mit oder ohne Rinde, oder in Form von Plättchen,
+Schnitzeln, Spänen, Holzabfall oder Holzausschuss
+a)
+
+ganz oder teilweise aus:
+– Castanea Mill.
+– Castanea Mill., Quercus L., auch ohne seine natürliche Oberflächenrundung, mit Ursprung in nordamerikanischen Ländern
+– Nadelhölzer (Coniferales), andere als Pinus L., mit Ursprung in aussereuropäischen Ländern, auch ohne seine natürliche Oberflächenrundung
+– Platanus L., Pinus L., auch ohne seine natürliche Oberflächenrundung
+– Populus L., mit Ursprung in Ländern des amerikanischen Kontinents
+– Acer saccharum Marsh., auch ohne seine natürliche Oberflächenrundung, mit Ursprung in nordamerikanischen Ländern
+
+und
+b)
+
+wenn es einer der folgenden Bezeichnungen entspricht:
+
+39
+
+0.916.026.81
+
+KN-Code
+
+Landwirtschaft
+
+Warenbezeichnung
+
+4401 10 00
+
+Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen
+
+ex 4401 21 00
+
+Holz in Form von Plättchen oder Schnitzeln:
+– von Nadelholz mit Ursprung in aussereuropäischen Ländern
+
+4401 22
+
+Holz in Form von Plättchen oder Schnitzeln:
+– andere als von Nadelholz
+
+ex 4401 30
+
+Sägespäne, Holzabfälle und Holzausschuss, nicht zu Pellets,
+Briketts, Scheiten oder ähnlichen Formen zusammengesetzt
+
+ex 4403 20
+
+Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig zugerichtet:
+– nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
+– von Nadelholz mit Ursprung in aussereuropäischen Ländern
+
+4403 91 00
+
+Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig zugerichtet:
+– nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
+– von Quercus spp.
+
+4403 99
+
+Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig zugerichtet:
+– nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
+– anderes als von Nadelholz, Quercus spp. oder Fagus spp.
+
+ex 4404 10 00
+
+Holzpfähle gespalten: Pfähle und Pflöcke aus Holz, gespitzt, nicht
+in der Längsrichtung gesägt:
+– von Nadelholz mit Ursprung in aussereuropäischen Ländern
+
+ex 4404 20 00
+
+Holzpfähle gespalten: Pfähle und Pflöcke aus Holz, gespitzt, nicht
+in der Längsrichtung gesägt:
+– andere als von Nadelholz
+
+4406 10 00
+
+Bahnschwellen aus Holz:
+– nicht imprägniert
+
+ex 4407 10
+
+Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder
+geschält, nicht gehobelt, geschliffen oder keilverzinkt, mit einer
+Dicke von mehr als 6 mm, insbesondere Balken, Bohlen, Friese,
+Dielen:
+– von Nadelholz mit Ursprung in aussereuropäischen Ländern
+
+ex 4407 91
+
+Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder
+geschält, nicht gehobelt, geschliffen oder keilverzinkt, mit einer
+Dicke von mehr als 6 mm, insbesondere Balken, Bohlen, Friese,
+Dielen:
+– von Quercus spp.
+
+40
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+KN-Code
+
+Warenbezeichnung
+
+ex 4407 99
+
+Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder
+geschält, nicht gehobelt, geschliffen oder keilverzinkt, mit einer
+Dicke von mehr als 6 mm, insbesondere Balken, Bohlen, Friese,
+Dielen:
+– anderes als von Nadelholz, Tropenholz, Quercus spp. oder
+Fagus spp.
+
+ex 4415 10
+
+Kisten, Kistchen, Verschläge und Trommeln aus Holz mit
+Ursprung in aussereuropäischen Ländern
+
+ex 4415 20
+
+Flachpaletten, Boxpaletten und andere Ladungsträger aus Holz
+mit Ursprung in aussereuropäischen Ländern
+
+ex 4416 00
+
+Fässer aus Holz, einschliesslich Fassstäbe, von Quercus spp.
+
+Flachpaletten und Boxpaletten (KN-Code ex 4415 20) sind auch freigestellt, wenn
+sie die Normen für «UIC»-Paletten erfüllen und ein entsprechendes Konformitätszeichen tragen.
+7
+
+8
+
+Erde und Kultursubstrat
+a)
+
+Erde und Kultursubstrat als solche(s), ganz oder teilweise bestehend aus
+Erde oder organischen Stoffen wie Teilen von Pflanzen, Humus, einschliesslich Torf oder Rinden, anderer Art als eigentlicher Torf;
+
+b)
+
+Pflanzen anhaftende oder beigefügte Erde oder Kultursubstrat, ganz
+oder teilweise bestehend aus den unter Buchstabe a) genannten Stoffen,
+oder ganz oder teilweise bestehend aus Torf oder einem festen organischen Stoff zur Erhaltung der Lebensfähigkeit der Pflanzen, mit
+Ursprung in
+– der Türkei,
+– Belarus, Estland, Georgien, Lettland, Litauen, Moldau, Russland und
+der Ukraine,
+– anderen aussereuropäischen Ländern als Algerien, Ägypten, Israel,
+Libyen, Marokko und Tunesien.
+
+Lose Rinde von:
+– Nadelbäumen (Coniferales)
+
+9
+
+Getreide mit Ursprung in Afghanistan, Südafrika, Indien, Irak,
+Mexiko, Nepal, Pakistan und den Vereinigten Staaten von Amerika, der
+Gattungen
+Triticum
+Secale
+X Triticosecale
+
+41
+
+0.916.026.81
+
+Landwirtschaft
+
+C. Pflanzen, Pflanzenerzeugnisse und andere Gegenstände mit
+Ursprung in einer der beiden Parteien, für die die Parteien nicht über
+vergleichbare Rechtsvorschriften verfügen und den Pflanzenpass nicht
+anerkennen
+1
+
+Pflanzen und Pflanzenerzeugnisse mit Ursprung in der Schweiz, die
+von einem Pflanzengesundheitszeugnis begleitet werden müssen, wenn
+sie durch einen Mitgliedstaat der Gemeinschaft eingeführt werden
+
+1.1
+
+Pflanzen zum Anpflanzen bestimmt, ausgenommen Samen
+Clausena Burm. f.
+Murraya Koenig ex L.
+Palmae, andere als von Phoenix spp. mit Ursprung in Algerien und Marokko
+
+1.2
+
+Pflanzenteile, ausgenommen Früchte und Samen
+Phoenix spp.
+
+1.3
+
+Samen
+Oryza spp.
+
+1.4
+
+Früchte
+Citrus L. nebst Hybriden
+Fortunella Swingle nebst Hybriden
+Poncirus Raf. nebst Hybriden
+
+2
+
+Pflanzen und Pflanzenerzeugnisse mit Ursprung in einem Mitgliedstaat
+der Gemeinschaft, die von einem Pflanzengesundheitszeugnis begleitet
+werden müssen, wenn sie in die Schweiz eingeführt werden
+
+3
+
+Pflanzen und Pflanzenerzeugnisse mit Ursprung in der Schweiz, deren
+Einfuhr in einen Mitgliedstaat der Gemeinschaft verboten ist
+
+3.1
+
+Pflanzen, ausgenommen Früchte und Samen
+Citrus L. nebst Hybriden
+Fortunella Swingle nebst Hybriden
+Phoenix spp. mit Ursprung in Algerien oder Marokko
+Poncirus Raf. nebst Hybriden
+
+4
+
+Pflanzen und Pflanzenerzeugnisse mit Ursprung in einem Mitgliedstaat
+der Gemeinschaft, deren Einfuhr in die Schweiz verboten ist
+
+4.1
+
+Pflanzen
+Cotoneaster Ehrh.
+Stranvaesia Lindl.
+
+42
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+Anlage 220
+
+Rechtsvorschriften
+Bestimmungen der Europäischen Gemeinschaft:
+
+20
+
+–
+
+Richtlinie 69/464/EWG des Rates vom 8. Dezember 1969 zur Bekämpfung
+des Kartoffelkrebses
+
+–
+
+Richtlinie 69/465/EWG des Rates vom 8. Dezember 1969 zur Bekämpfung
+des Kartoffelnematoden
+
+–
+
+Richtlinie 69/466/EWG des Rates vom 8. Dezember 1969 zur Bekämpfung
+der San-José-Schildlaus
+
+–
+
+Richtlinie 74/647/EWG des Rates vom 9. Dezember 1974 zur Bekämpfung
+von Nelkenwicklern
+
+–
+
+Entscheidung 91/261/EWG der Kommission vom 2. Mai 1991 zur Anerkennung Australiens als frei von Erwinia amylovora (Burr.) Winsl. et al.
+
+–
+
+Richtlinie 92/70/EWG der Kommission vom 30. Juli 1992 mit Einzelheiten
+zu den für die Anerkennung von Schutzgebieten in der Gemeinschaft erforderlichen Untersuchungen
+
+–
+
+Richtlinie 92/90/EWG der Kommission vom 3. November 1992 über die
+Verpflichtungen der Erzeuger und Einführer von Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen sowie über die Einzelheiten ihrer Registrierung
+
+–
+
+Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine
+begrenzte Vereinheitlichung der bei der Verbringung bestimmter Pflanzen,
+Pflanzenerzeugnisse oder anderer Gegenstände innerhalb der Gemeinschaft
+zu verwendenden Pflanzenpässe, zur Festlegung des Verfahrens für ihre
+Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe
+
+–
+
+Entscheidung 93/359/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in den Vereinigten Staaten von Amerika Ausnahmen von bestimmten Vorschriften der
+Richtlinie 77/93/EWG des Rates vorzusehen
+
+–
+
+Entscheidung 93/360/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in Kanada
+Ausnahmen von bestimmten Vorschriften der Richtlinie 77/93/EWG des
+Rates vorzusehen
+
+–
+
+Entscheidung 93/365/EWG der Kommission vom 2. Juni 1993 zur Ermächtigung der Mitgliedstaaten, für wärmebehandeltes Nadelholz mit Ursprung
+in Kanada Ausnahmen von bestimmten Vorschriften der Richtlinie
+Eingefügt durch Art. 1 des Beschlusses Nr. 1/2004 des Gemischten Ausschusses für
+Landwirtschaft vom 8. März 2004 (AS 2004 2227).
+
+43
+
+0.916.026.81
+
+Landwirtschaft
+
+77/93/EWG des Rates vorzusehen, und zur Festlegung der Kennzeichnung
+des wärmebehandelten Holzes
+
+44
+
+–
+
+Entscheidung 93/422/EWG der Kommission vom 22. Juni 1993 zur Ermächtigung der Mitgliedstaaten, für künstlich getrocknetes Nadelholz mit
+Ursprung in Kanada Ausnahmen von bestimmten Vorschriften der Richtlinie
+77/93/EWG des Rates vorzusehen, und zur Festlegung der Kennzeichnung
+des künstlich getrockneten Holzes
+
+–
+
+Entscheidung 93/423/EWG der Kommission vom 22. Juni 1993 zur Ermächtigung der Mitgliedstaaten, für künstlich getrocknetes Nadelholz mit
+Ursprung in den Vereinigten Staaten von Amerika Ausnahmen von
+bestimmten Vorschriften der Richtlinie 77/93/EWG des Rates vorzusehen,
+und zur Festlegung der Kennzeichnung des künstlich getrockneten Holzes
+
+–
+
+Richtlinie 93/50/EWG der Kommission vom 24. Juni 1993 über die amtliche
+Registrierung der Erzeuger bestimmter, nicht in Anhang V Teil A der Richtlinie 77/93/EWG des Rates aufgeführter Pflanzen bzw. der Sammel- und
+Versandstellen im Gebiet der Erzeugung
+
+–
+
+Richtlinie 93/51/EWG der Kommission vom 24. Juni 1993 mit Vorschriften
+über das Verbringen bestimmter Pflanzen, Pflanzenerzeugnisse und anderer
+Gegenstände durch Schutzgebiete und über das Verbringen bestimmter
+Pflanzen, Pflanzenerzeugnisse und anderer Gegenstände mit Ursprung in
+und innerhalb von Schutzgebieten
+
+–
+
+Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der
+bakteriellen Ringfäule der Kartoffel
+
+–
+
+Richtlinie 94/3/EG der Kommission vom 21. Januar 1994 über ein Verfahren zur Meldung der Beanstandung einer Sendung oder eines Schadorganismus, die aus einem Drittland stammen und eine unmittelbare Gefahr für die
+Pflanzengesundheit darstellen
+
+–
+
+Richtlinie 95/44/EG der Kommission vom 26. Juli 1995 mit den Bedingungen, unter denen bestimmte Pflanzen, Pflanzenerzeugnisse und andere
+Gegenstände gemäss den Anhängen I bis V der Richtlinie 77/93/EWG des
+Rates zu Versuchs-, Forschungs- und Züchtungszwecken in die Gemeinschaft oder bestimmte Schutzgebiete derselben eingeführt oder darin verbracht werden dürfen, zuletzt geändert durch die Richtlinie 97/46/EG der
+Kommission vom 25. Juli 1997
+
+–
+
+Entscheidung 97/5/EG der Kommission vom 12. Dezember 1996 zur Anerkennung Ungarns als frei von Clavibacter michiganensis (Smith) Davis et al.
+spp. sepedonicus (Spieckerman. et Kotthoff) Davis et al.
+
+–
+
+Richtlinie 98/22/EG der Kommission vom 15. April 1998 mit Mindestanforderungen für die Durchführung von Pflanzengesundheitskontrollen von
+aus Drittländern eingeführten Pflanzen, Pflanzenerzeugnissen oder anderen
+Gegenständen in der Gemeinschaft an anderen Kontrollstellen als denen des
+Bestimmungsorts
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+–
+
+Richtlinie 98/57/EG des Rates vom 20. Juli 1998 zur Bekämpfung von
+Ralstonia solanacearum (Smith) Yabuuchi et al.
+
+–
+
+Entscheidung 98/83/EG der Kommission vom 8. Januar 1998 zur Anerkennung mehrerer Drittländer und Gebiete von Drittländern als frei von
+Xanthomonas campestris (für Citrus pathogene Stämme), Cercospora angolensis Carv. et Mendes und Guignardia citricarpa Kiely (für Citrus pathogene Stämme), zuletzt geändert durch die Entscheidung 2003/129/EG vom
+25. Februar 2003
+
+–
+
+Entscheidung 98/109/EG der Kommission vom 2. Februar 1998 zur Ermächtigung der Mitgliedstaaten, vorübergehend Sofortmassnahmen gegen die
+Verbreitung von Thrips palmi Karny hinsichtlich Thailands zu treffen
+
+–
+
+Entscheidung 1999/355/EG der Kommission vom 26. Mai 1999 über
+Sofortmassnahmen gegenüber China (ausgenommen Hongkong) zum Schutz
+gegen die Verbreitung von Anoplophora glabripennis (Motschulsky), zuletzt
+geändert durch die Entscheidung 1999/516/EG vom 28. Juli 1999
+
+–
+
+Richtlinie 2000/29/EG des Rates vom 8. Mai 2000 über Massnahmen zum
+Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von
+Schadorganismen der Pflanzen und Pflanzenerzeugnisse, zuletzt geändert
+durch die Richtlinie 2003/116/EG vom 4. Dezember 2003
+
+–
+
+Entscheidung 2001/219/EG der Kommission vom 12. März 2001 über
+befristete Sofortmassnahmen in Bezug auf ganz oder teilweise aus unbehandeltem Nadelholz hergestelltes Verpackungsmaterial mit Ursprung in Kanada, China, Japan und den USA
+
+–
+
+Entscheidung 2001/218/EG der Kommission vom 12. März 2001 zur Verpflichtung der Mitgliedstaaten, vorübergehend zusätzliche Massnahmen
+gegen die Verbreitung von Bursaphelenchus xylophilus (Steiner et Buhrer)
+Nickle et al. (dem Kiefernfadenwurm) gegenüber anderen Gebieten Portugals zu treffen als denjenigen, in denen dieser Schadorganismus bekanntermassen nicht vorkommt, zuletzt geändert durch die Entscheidung
+2003/127/EG vom 24. Februar 2003
+
+–
+
+Entscheidung 2003/64/EG der Kommission vom 28. Januar 2003 mit vorübergehenden Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung des Pepino mosaic virus bei zum Anpflanzen
+bestimmten Tomatenpflanzen
+
+–
+
+Entscheidung 2001/575/EG der Kommission vom 13. Juli 2001 zur Anerkennung der Slowakei und Sloweniens als frei von Clavibacter michiganensis (Smith) Davis et al. ssp. sepedonicus (Spieckerman et Kotthoff) Davis
+et al.
+
+–
+
+Entscheidung 2002/757/EG der Kommission vom 19. September 2002 über
+vorläufige Sofortmassnahmen zur Verhinderung der Einschleppung und
+Ausbreitung von Phytophthora ramorum Werres, De Cock & Man in ’t Veld
+sp. nov. in die bzw. in der Gemeinschaft
+
+45
+
+0.916.026.81
+
+Landwirtschaft
+
+–
+
+Entscheidung 2002/360/EG der Kommission vom 13. Mai 2002 zur Änderung der Massnahmen Österreichs zum Schutz gegen die Einschleppung von
+Anoplophora glabripennis (Motschulsky)
+
+–
+
+Entscheidung 2002/674/EG der Kommission vom 22. August 2002 zur
+Anerkennung der Slowakischen Republik als frei von Erwinia amylovora
+(Burr.) Winsl. et al.
+
+–
+
+Entscheidung 2003/450/EG der Kommission vom 18. Juni 2003 zur Anerkennung der Bestimmungen der Tschechischen Republik zur Bekämpfung
+von Clavibacter michiganensis (Smith) Davis et al. ssp. sepedonicus (Spieckerman et Kotthoff) Davis et al. als gleichwertig mit den Bestimmungen
+der Gemeinschaft.
+
+Bestimmungen der Schweiz:
+
+46
+
+–
+
+Verordnung vom 28. Februar 2001 über Pflanzenschutz (AS 2001 1191),
+zuletzt geändert am 26. November 2003 (AS 2003 4925).
+
+–
+
+Verordnung des EVD vom 15. April 2002 über die verbotenen Pflanzen
+(AS 2002 1098).
+
+–
+
+Verordnung des BLW vom 25. Februar 2004 über vorübergehende Pflanzenschutzmassnahmen (AS 2004 1599).
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+Anlage 321
+
+Für die Ausstellung des Pflanzenpasses zuständige
+amtliche Stellen
+Europäische Gemeinschaft:
+B
+Agence fédérale pour la sécurité
+de la chaîne alimentaire
+Administration du contrôle
+de la production végétale primaire
+W.T.C. III, 24e étage
+Boulevard Simon Bolivar, 30
+B-1000 Bruxelles
+Tél.: +32 2 208 50 48
+Fax: +32 2 208 51 70
+
+Federaal Agentschap voor de Veiligheid
+van de Voedselketen
+Bestuur Controle Primaire Productie
+Plantaardige sector
+W.T.C. III, 24 ste verdieping
+Simon Bolivarlaan, 30
+B-1000 Brussel
+Tel.: +32 2 208 50 48
+Fax: +32 2 208 51 70
+
+DK
+Ministeriet for Fødevarer, Landbrug og Fiskeri
+Plantedirektoratet
+Skovbrynet 20
+DK-2800 Lyngby
+Tel.: +45-45 26 36 00
+Fax: +45-45 26 36 13
+D
+Baden-Württemberg
+
+21
+
+Landesanstalt für Pflanzenschutz
+Reinsburgstrasse 107
+70197 Stuttgart
+Regierungspräsidium Stuttgart
+Pflanzenschutzdienst
+Stuttgart
+Regierungspräsidium Karlsruhe
+Pflanzenschutzdienst
+Karlsruhe
+Regierungspräsidium Freiburg
+Pflanzenschutzdienst
+Freiburg
+
+Eingefügt durch Art. 1 des Beschlusses Nr. 1/2004 des Gemischten Ausschusses für
+Landwirtschaft vom 8. März 2004 (AS 2004 2227).
+
+47
+
+0.916.026.81
+
+Landwirtschaft
+
+Bayern
+
+Bayerische Landesanstalt
+für Landwirtschaft
+Institut für Pflanzenschutz
+Freising
+
+Berlin
+
+Pflanzenschutzamt Berlin
+Amtliche Pflanzengesundheitskontrolle
+Berlin
+
+Brandenburg
+
+Landesamt für Verbraucherschutz
+und Landwirtschaft
+Abteilung PS-Pflanzenschutzdienst
+Frankfurt (Oder)
+
+Bremen
+
+Lebensmittelüberwachungs-, Tierschutzund Veterinärdienst des Landes Bremen
+Pflanzengesundheitskontrolle
+Bremen und Bremerhaven
+
+Hamburg
+
+Institut für Angewandte Botanik der
+Universität Hamburg
+Abteilung Amtliche Pflanzenbeschau
+Hamburg
+
+Hessen
+
+Regierungspräsidium Giessen
+Pflanzenschutzdienst Hessen
+Wetzlar
+
+Mecklenburg-Vorpommern
+
+Landespflanzenschutzamt
+Mecklenburg-Vorpommern
+Rostock
+
+Niedersachsen
+
+Landwirtschaftskammer Hannover
+Pflanzenschutzamt
+Hannover
+Landwirtschaftskammer Weser-Ems
+Pflanzenschutzamt
+Oldenburg
+
+Nordrhein-Westfalen
+
+Pflanzenschutzdienst der
+Landwirtschaftskammer Rheinland
+Bonn
+Pflanzenschutzdienst der
+Landwirtschaftskammer Westfalen-Lippe
+Münster
+
+Rheinland-Pfalz
+
+Aufsichts- und Dienstleistungsdirektion
+Trier
+Aufsichts- und Dienstleistungsdirektion
+Koblenz
+Aufsichts- und Dienstleistungsdirektion
+Neustadt a.d. Weinstrasse
+
+48
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Saarland
+
+Landwirtschaftskammer für das Saarland
+Pflanzenschutzamt
+Saarbrücken
+
+Sachsen
+
+Sächsische Landesanstalt für
+Landwirtschaft
+Fachbereich Pflanzliche Erzeugung
+Dresden
+
+Sachsen-Anhalt
+
+Amt für Landwirtschaft und
+Flurneuordnung Altmark
+Sachgebiet Pflanzenschutz
+Stendal
+Amt für Landwirtschaft und
+Flurneuordnung Mitte
+Sachgebiet Pflanzenschutz
+Halberstadt
+Amt für Landwirtschaft und
+Flurneuordnung Anhalt
+Sachgebiet Pflanzenschutz
+Dessau
+Amt für Landwirtschaft und
+Flurneuordnung Süd
+Sachgebiet Pflanzenschutz
+Weissenfels
+
+Schleswig-Holstein
+
+Amt für ländliche Räume Kiel
+Abteilung Pflanzenschutz
+Kiel
+Amt für ländliche Räume Lübeck
+Abteilung Pflanzenschutz
+Lübeck
+Amt für ländliche Räume Husum
+Abteilung Pflanzenschutz
+Husum
+
+Thüringen
+
+Thüringer Landesanstalt für
+Landwirtschaft Jena
+Referat Pflanzenschutz
+Erfurt-Kühnhausen
+
+49
+
+0.916.026.81
+
+Landwirtschaft
+
+EL
+Ministry of Agriculture
+Directorate of Plant Produce Protection
+Division of Phytosanitary Control
+3–5, Ippokratous Str.
+EL-10 164 Athens
+Te1.: +30-210-361 5394
+Fax: +30-210-361 7103
+E
+Ministerio de Agricultura, Pesca y Alimentación
+Dirección General de Agricultura
+Subdirección General de Sanidad Vegetal
+C Alfonso XII no. 62
+28014 Madrid
+Tel.: 34 91 347 82 54
+Fax: 34 91 347 82 63
+1. Andalucia
+
+Dirección General
+de la Producción Agraria
+c/ Tabladilla, s/n
+41013 Sevilla
+Tel.: 34 95 503 22 79
+Fax: 34 95 503 31 62
+
+2. Aragon
+
+Centro de Protección Vegetal
+Av. Montañana, 930
+50059 Zaragoza
+Tel.: 34 976 71 63 85
+Fax: 34 976 71 63 88
+
+3. Asturias
+
+Dirección General de Agroalimentación
+c/ Coronel Aranda, 2
+33005 Oviedo – Astúrias
+Tel.: 34 985 10 56 37
+Fax: 34 985 10 55 17
+
+4. Baleares
+
+Dirección General de Agricultura
+c/ Foners, 10
+07006 Palma de Mallorca – Baleares
+Tel.: 34 971 17 61 05
+Fax: 34 971 17 61 56
+
+5. Cantabria
+
+Dirección General de Agricultura
+c/ Gutierrez Solana, s/n
+39011 Santander
+Tel.: 34 942 20 78 39
+Fax: 34 942 20 78 03
+
+50
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+6. Castilla y Leon
+
+Dirección General de
+Producción Agropecuaria
+c/ Rigoberto Cortejoso, 14
+47014 Valladolid
+Tel.: 34 983 41 90 02
+Fax: 34 983 41 92 38
+
+7. Castilla la Mancha
+
+Dirección General de la
+Producción Agropecuaria
+c/ Pintor Matías Moreno, 4
+45002 Toledo
+Tel.: 34 925 26 67 11
+Fax: 34 925 26 68 97
+
+8. Cataluña
+
+Dirección General de Producción Agraria
+e Innovación Rural
+Gran Vía de les Corts Catalanes, 612
+08007 Barcelona
+Tel.: 34 93 304 67 00
+Fax: 34 93 304 67 60
+
+9. Extremadura
+
+Servicio de Sanidad Vegetal
+Av. De Portugal, s/n
+06800 Mérida – Badajoz
+Tel: 34 924 00 23 40
+Fax: 34 924 00 21 36
+
+10. Galicia
+
+Dirección General de Producción y
+Sanidad Agropecuaria
+Edificio Administrativo San Cayetano, s/n
+15781 Santiago de Compostela –
+A Coruña
+Tel.: 34 981 54 47 77
+Fax: 34 981 54 57 35
+
+11. La Rioja
+
+Dirección General del Instituto de Calidad
+de la Rioja
+Av. de la Paz, 8
+26071 Logroño – La Rioja
+Tel.: 34 941 29 16 00
+Fax: 34 941 29 16 02
+
+12. Madrid
+
+Dirección General de Agricultura
+Ronda de Atocha, 17
+28012 Madrid
+Tel.: 34 91 580 19 28
+Fax: 34 91 580 19 53
+
+51
+
+0.916.026.81
+
+Landwirtschaft
+
+13. Murcia
+
+Dirección General de Industrias y
+Asociacionismo Agrario
+Plaza Juan XXIII, s/n
+30071 Murcia
+Tel.: 34 968 36 27 31
+Fax: 34 968 36 22 26
+
+14. Navarra
+
+Dirección General de Agricultura y
+Ganadería
+c/ Tudela, 20
+31003 Pamplona – Navarra
+Tel.: 34 848 42 66 32
+Fax: 34 848 42 67 10
+
+15. Pais Vasco
+
+Dirección de Agricultura y Ganadería
+c/ Donostia – San Sebastian, 1
+01010 Vitoria – Gasteiz – Alava
+Tel.: 34 945 01 96 36
+Fax: 34 945 01 97 01
+
+16. Valencia
+
+Dirección General de Investigación e
+Innovación Agraria y Ganadería
+c/ Amadeo de Saboya, 2
+46010 Valencia
+Tel.: 34 96 342 48 36
+Fax: 34 96 342 48 43
+
+F
+Ministère de l’Agriculture, de l’Alimentation, de la Pêche et des Affaires Rurales
+Direction Générale de l’Alimentation
+Sous-direction de la Qualité et de la Protection des végétaux
+251, Rue de Vaugirard
+F-75732 Paris Cedex 15
+Tél.: +33.1-49558153
+Fax: +33.1-49555949
+IRL
+Department of Agriculture and Food
+Horticulture and Plant Health Division
+Maynooth Business Campus
+IRL-Maynooth Co. Kildare
+Tel.: +353-1-5053354
+Fax: +353-1-5053564
+
+52
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+I
+Ministero delle Politiche Agricole e Forestali (MiPAF)
+Servizio Fitosanitario
+Via XX Settembre 20
+I-00187 ROMA
+Tel.: + 39 06 46656098
+Fax: + 39 06 4814628
+L
+Ministère de l’Agriculture
+A.S.T.A.
+16, route d’Esch – BP 1904
+L-10 19 Luxembourg
+Tél.: +352-457172-218
+Fax: +352-457172-340
+NL
+Ministerie van Landbouw, Natuur en Voedselkwaliteit
+Plantenziektenkundige Dienst
+Geertjesweg 15 – Postbus 9102
+NL-6700 HC Wageningen
+Tel.: +31-317-496911
+Fax: +31-317-421701
+A
+Burgenland
+
+Burgenländische Landwirtschaftskammer
+Esterhazystrasse 15
+7001 Eisenstadt
+Tel. 02682/702/656
+Fax. 02682/702/691
+
+Kärnten
+
+Amt der Kärntner Landesregierung
+Abteilung 11, Agrarrecht
+Amtlicher Pflanzenschutzdienst
+Kohldorfer Strasse 98
+9020 Klagenfurt
+Tel. 0463/536/31108
+Fax. 0463/536/31100
+
+Niederösterreich
+
+Niederösterreichische
+Landes-Landwirtschaftskammer
+Amtlicher Pflanzenschutzdienst
+Wiener Strasse 64
+3100 St. Pölten
+Tel. 02742/259/2600
+Fax. 02742/259/2209
+53
+
+0.916.026.81
+
+Landwirtschaft
+
+Oberösterreich
+
+Landwirtschaftskammer
+für Oberösterreich
+Amtlicher Pflanzenschutzdienst
+Auf der Gugl 3
+4021 Linz
+Tel. 0732/6902/1412
+Fax. 0732/6902/1427
+
+Salzburg
+
+Kammer für Land- und Forstwirtschaft
+in Salzburg
+Amtlicher Pflanzenschutzdienst
+Schwarzstrasse 19
+5024 Salzburg
+Tel. 0662/870571/241
+Fax. 0662/870571/295
+
+Steiermark
+
+Landwirtschaftliches Versuchszentrum
+Steiermark
+Fachabteilung 10 B
+Amtlicher Pflanzenschutzdienst
+Burggasse 2
+8010 Graz
+Tel. 0316/877/2817
+Fax. 0316/877/6643
+
+Tirol
+
+Amt der Tiroler Landesregierung
+Abteilung III c –
+Amtlicher Pflanzenschutzdienst
+Meinhardstrasse 8
+6020 Innsbruck
+Tel. 0512/508/2549
+Fax. 0512/508/2545
+
+Vorarlberg
+
+Landwirtschaftskammer für Vorarlberg
+Amtlicher Pflanzenschutzdienst
+Montfortstrasse 9–11
+6901 Bregenz
+Tel. 05574/400/230
+Fax. 05574/400/602
+
+Wien
+
+Magistrat der Stadt Wien
+Magistratsabteilung 42
+Amtlicher Pflanzenschutzdienst
+Am Heumarkt 2b
+1030 Wien
+Tel. 01/9112555
+Fax. 01/9112555/42
+
+54
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+P
+Direcção-Geral de Protecção das Culturas
+Quinta do Marquês
+P-2780-155 Oeiras
+Tel.: +351-21-446 40 50
+Fax: +351-21-442 06 16
+FIN
+Plant Production Inspection Centre (KTTK)
+Plant Protection Department
+P.O. Box 42
+FIN-00501 HELSINKI, Finland
+Te1.: +358-9-5765 111
+Fax: +358-9-5765 2734
+S
+Swedish Board of Agriculture
+Plant Protection Service
+S-551 82 Jönköping
+Tel.: +46-36-155000
+Fax: +46-36-122522
+UK
+Department for Environment, Food and Rural Affairs
+Plant Health Division
+Foss House, King’s Pool
+1–2 Peasholme Green
+UK-York YO I 7PX
+Te1.: +44-1904-455161
+Fax: +44-1904-455163
+Scottish Executive Environment and Rural Affairs Dept. (SEERAD)
+Pentland House
+47 Robb’s Loan
+UK-Edinburgh EH14 1TW
+National Assembly for Wales
+Animal and Plant Health Division
+Welsh Assembly Government
+Crown Buildings
+Cathays Park
+UK-Cardiff CF10 3NQ
+Department of Agriculture and Rural Developments (DARD)
+Dundonald House
+Upper Newtonards Road
+UK-Belfast BT4 3SB
+55
+
+0.916.026.81
+
+Department of Agriculture and Fisheries
+P.O. Box 327
+Howard Davis Farm
+Trinity
+UK-Jersey JE4 8UF
+Chief Executive Officer
+Committee for Horticulture
+Raymond Falla House, PO Box 459
+Longue Rue (Burnt Lane)
+St. Martin’s
+UK-Guernsey GY1 6AF
+Ministry of Agriculture
+Knockaloe Peel
+UK-Isle of Man IM5 3AJ
+Forestry Commission
+231 Corstorphine Road
+UK-Edinburgh EH12 7AT
+Schweiz
+Bundesamt für Landwirtschaft
+Eidgenössischer Pflanzenschutzdienst
+CH-3003 Bern
+Tel.: +41-31-3222550
+Fax: +41-31-3222634
+
+56
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+Anlage 422
+
+Gebiete gemäss Artikel 4 und für sie geltende
+besondere Anforderungen
+Die in Artikel 4 genannten Gebiete und die für sie geltenden besonderen Anforderungen, die von beiden Parteien eingehalten werden müssen, sind in den nachstehenden Rechts- und Verwaltungsvorschriften der beiden Parteien festgelegt:
+
+Bestimmungen der Europäischen Gemeinschaft:
+Richtlinie 2001/32/EG der Kommission vom 8. Mai 2001 zur Anerkennung pflanzengesundheitlich besonders gefährdeter Schutzgebiete innerhalb der Gemeinschaft
+und zur Aufhebung der Richtlinie 92/76/EWG, zuletzt geändert durch die Richtlinie
+2003/46/EG vom 4. Juni 2003.
+Richtlinie 2000/29/EG des Rates vom 8. Mai 2000 über Massnahmen zum Schutz
+der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen
+der Pflanzen und Pflanzenerzeugnisse, zuletzt geändert durch die Richtlinie
+2003/116/EG vom 4. Dezember 2003.
+
+Bestimmungen der Schweiz:
+Verordnung vom 28. Februar 2001 über Pflanzenschutz, Anhang 4, Teil B (AS 2001
+1191), zuletzt geändert am 26. November 2003 (AS 2003 4925).
+
+22
+
+Eingefügt durch Art. 1 des Beschlusses Nr. 1/2004 des Gemischten Ausschusses für
+Landwirtschaft vom 8. März 2004 (AS 2004 2227).
+
+57
+
+0.916.026.81
+
+Landwirtschaft
+
+Anlage 523
 
 Informationsaustausch
-Bei den in Artikel 9 Absatz 1 genannten Informationen handelt es sich um folgende:
+Bei den in Artikel 9 Absatz 1 genannten Informationen handelt es sich um Folgende:
+
+23
+
+58
+
 –
 
 die Notifizierung der Beanstandung von Sendungen oder Schaderregern aus
@@ -2583,14 +4029,14 @@ Gefahr für die Pflanzengesundheit gemäss der Richtlinie 94/3/EG darstellen;
 
 –
 
-die Notifizierung gemäss Artikel 15 der Richtlinie 77/93/EG.
+die Notifizierung gemäss Artikel 16 der Richtlinie 2000/29/EG.
 
-33
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2004 des Gemischten Ausschusses für
+Landwirtschaft vom 8. März 2004 (AS 2004 2227).
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anhang 5
 
 Futtermittel
@@ -2649,13 +4095,12 @@ ihre Kontrollprogramme, mit denen sichergestellt werden soll, dass die Erzeugnis
 Die unter dem vierten Gedankenstrich genannten Programme müssen den besonderen Bedingungen der Parteien Rechnung tragen und insbesondere vorsehen, wie und
 wie oft die Kontrollen, die regelmässig stattfinden müssen, durchzuführen sind.
 
-34
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Art. 4
+59
 
 0.916.026.81
+Art. 4
+
+Landwirtschaft
 
 Allgemeine Kontrollbestimmungen
 
@@ -2710,14 +4155,14 @@ Bestimmungen dieses Anhangs entsprechen, so trifft sie die geeigneten Vorkehrung
 auf, eine der folgenden Massnahmen durchzuführen:
 –
 
+60
+
 Behebung der Vorschriftswidrigkeit in Bezug auf die Erzeugnisse innerhalb
 einer festzusetzenden Frist,
 
-35
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -2782,13 +4227,12 @@ Erzeugnisse, für die eine vorherige Zulassung erforderlich ist
 2. Die Parteien unterrichten einander über die Anträge auf Zulassung der in Absatz 1
 genannten Erzeugnisse.
 
-36
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Art. 10
+61
 
 0.916.026.81
+Art. 10
+
+Landwirtschaft
 
 Konsultationen und Schutzmassnahmen
 
@@ -2832,11 +4276,11 @@ verwendet werden; für andere Zwecke dürfen sie nur mit vorheriger schriftliche
 Genehmigung der die Auskunft erteilenden Verwaltungsbehörde und gegebenenfalls
 mit den von dieser Behörde auferlegten Einschränkungen genutzt werden.
 
-37
+62
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Unbeschadet von Absatz 1 können die Auskünfte für Gerichts- oder Verwaltungsverfahren herangezogen werden, die bei Verstössen gegen das allgemeine Strafrecht
 eingeleitet werden, sofern diese Auskünfte im Rahmen der internationalen Rechtshilfe eingeholt wurden.
@@ -2844,11 +4288,12 @@ eingeleitet werden, sofern diese Auskünfte im Rahmen der internationalen Rechts
 Verfahren und Ermittlungen können die Parteien die Auskünfte und Schriftstücke,
 die in Anwendung dieses Artikels eingeholt bzw. eingesehen wurden, als Beweismittel verwenden.
 
-38
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+63
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 2
 
 Verzeichnis der Rechtsvorschriften gemäss Artikel 9
@@ -2865,12 +4310,11 @@ Inverkehrbringen von Futtermitteln, zuletzt geändert am 7. Dezember 1998 (AS
 Verordnung des Eidgenössischen Volkswirtschaftsdepartements vom 1. März 1995
 über die Herstellung und das Inverkehrbringen von Futtermitteln, Futtermittelzusatzstoffen und Siliermitteln, zuletzt geändert am 10. Januar 1996 (AS 1996 208).
 
-39
+64
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anhang 6
 
 Saatgutsektor
@@ -2916,13 +4360,12 @@ des Abkommens einzubeziehen.
 Bestimmungen dieser Anlage unterliegenden Bereich deren Auswirkungen nach
 dem Verfahrens der Artikel 11 und 12 des Abkommens zu prüfen.
 
-40
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Art. 5
+65
 
 0.916.026.81
+Art. 5
+
+Landwirtschaft
 
 Sorten
 
@@ -2960,11 +4403,11 @@ Gemeinschaft geführten Sorte in ihrem Gebiet zu verbieten.
 geführten Sorte in ihrem Gebiet oder einem Teil ihres Gebiets zu verbieten.
 (5) Die Bestimmungen der Absätze 3 und 4 gelten für die in den Rechtsvorschriften
 gemäss Anlage 1 Teil I der Parteien vorgesehenen Fälle.
-41
+66
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 (6) Die Parteien können die Bestimmungen der Absätze 3 und 4 geltend machen
 –
@@ -3014,11 +4457,11 @@ Saatgut, nachstehend «Arbeitsgruppe» genannt, prüft jedwede Frage, die mit di
 Anhang und seiner Durchführung in Zusammenhang steht.
 (2) Die Arbeitsgruppe prüft regelmässig die Entwicklung der internen Rechts- und
 Verwaltungsvorschriften der Parteien in den abkommensrelevanten Bereichen. Sie
-42
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+67
 
 0.916.026.81
+
+Landwirtschaft
 
 arbeitet insbesondere Vorschläge zur Anpassung und Überarbeitung dieses Abkommens aus, die dem Gemischten Ausschuss vorzulegen sind.
 Art. 10
@@ -3030,12 +4473,11 @@ zur Anerkennung der Berichte, Bescheinigungen und Kennzeichen einer Konformität
 Fällen, in denen zwischen den Parteien eine ausdrückliche Vereinbarung hierüber
 getroffen wurde.
 
-43
+68
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 1
 
 Rechtsvorschriften
@@ -3059,14 +4501,12 @@ S. 42).
 –
 
 Richtlinie 70/457/EWG des Rates vom 29. September 1970 über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten (ABl. L 225
-vom 12.10.1970, S. 1), zuletzt geändert durch die Beitrittsakte von 199419.
+vom 12.10.1970, S. 1), zuletzt geändert durch die Beitrittsakte von 199424.
 
-2. Durchführungsbestimmungen20
+2. Durchführungsbestimmungen25
 
-19
-20
-
-44
+24
+25
 
 –
 
@@ -3098,9 +4538,11 @@ vom 29.8.1981, S. 26), zuletzt geändert durch die Entscheidung
 Gegebenenfalls nur in Bezug auf Getreidesaatgut und Kartoffelpflanzgut.
 Gegebenenfalls nur in Bezug auf Getreidesaatgut und Kartoffelpflanzgut.
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+69
 
 0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -3125,7 +4567,7 @@ und Prüfung von Saatgut im Rahmen der Richtlinien 66/400/EWG,
 66/401/EWG, 66/402/EWG und 69/208/EWG des Rates (ABl. L 140 vom
 12.5.1998, S. 14).
 
-B. Bestimmungen der Schweiz21:
+B. Bestimmungen der Schweiz26:
 –
 
 Bundesgesetz vom 29. April 1998 über die Landwirtschaft (AS 1998 3033).
@@ -3142,14 +4584,16 @@ Acker- und Futterpflanzenarten (AS 1999 781).
 –
 
 Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für
-Getreide, Kartoffeln, Futterpflanzen und Hanf (AS 1999 429)22.
+Getreide, Kartoffeln, Futterpflanzen und Hanf (AS 1999 429)27.
 
 Teil II (gegenseitige Anerkennung der Bescheinigungen)
 A. Bestimmungen der Europäischen Gemeinschaft:
 1. Grundlegende Bestimmungen
 
-21
-22
+26
+27
+
+70
 
 –
 
@@ -3168,22 +4612,19 @@ Unter Ausschluss von Saatgut von Landsorten, das zum freien Verkehr in der Schwe
 zugelassen ist.
 Gegebenenfalls nur für Getreidesaatgut und Kartoffelpflanzgut.
 
-45
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 –
 
-Landwirtschaft
+0.916.026.81
 
 Richtlinie 69/208/EWG des Rates vom 30. Juni 1969 über den Verkehr mit
 Saatgut von Öl- und Faserpflanzen (ABl. L 169 vom 10.7.1969, S. 3), zuletzt geändert durch die Richtlinie des Rates 96/72/EG (ABl. L 304 vom
 27.11.1996, S. 10).
 
-2. Durchführungsbestimmungen23
+2. Durchführungsbestimmungen28
 
-23
-
-46
+28
 
 –
 
@@ -3235,9 +4676,11 @@ Entscheidung 98/174/EG der Kommission (ABl. L 63 vom 4.3.1998, S. 3).
 
 Entscheidung 95/232/EG der Kommission, vom 27. Juni 1995 zur Durchführung eines befristeten Versuchs gemäss der Richtlinie 69/208/EWG des RaGegebenenfalls unter Ausschluss von Getreidesaatgut und Kartoffelpflanzgut.
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+71
 
 0.916.026.81
+
+Landwirtschaft
 
 tes zwecks Festlegung der Anforderungen an Saatgut von Raps- und Rübsen-Hybriden und Verbundsorten dieser Arten (ABl. L 154 vom 5.7.1995,
 S. 22), zuletzt geändert durch die Entscheidung 98/173/EG der Kommission
@@ -3297,12 +4740,11 @@ die von der Schweiz verlangt werden:
 Die amtlichen EG- oder OECD-Verpackungsetiketten, die von den in Anlage 2 dieses Anhangs genannten Stellen ausgestellt werden, sowie der Internationale Orange Bericht oder der Internationale Grüne Bericht der ISTA
 oder ein gleichwertiger Saatgutanalysebericht für jede Saatgutpartie.
 
-47
+72
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 2
 
 Saatgutkontroll- und -anerkennungsstellen
@@ -3344,9 +4786,6 @@ Bayerische Landesanstalt für Bodenkultur und
 FS
 Pflanzenbau
 - Amtliche Saatenanerkennung für landwirtsch. Saatgut Freising
-
-48
-
 Landwirtschaftskammer Hannover
 Referat 32
 Hannover
@@ -3374,9 +4813,13 @@ Hamburg
 
 HH
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+73
 
 0.916.026.81
+
+74
+
+Landwirtschaft
 
 Landesforschungsanstalt für Landwirtschaft und
 Fischerei Mecklenburg-Vorpommern
@@ -3453,11 +4896,9 @@ Saarbrücken
 
 SB
 
-49
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Regierungspräsidium Tübingen
 Referat 34
@@ -3512,11 +4953,11 @@ Murcia
 Diputación General de Aragón
 Consejería de Agricultura y Medio Ambiente
 
-50
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+75
 
 0.916.026.81
+
+Landwirtschaft
 
 Zaragoza
 Junta de Comunidades de Castilla-La Mancha
@@ -3571,13 +5012,13 @@ L’Administration des Services Techniques de l’Agriculture
 Service de la Production Végétale
 Luxemburg
 
-51
+76
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 Österreich
 
-Landwirtschaft
+0.916.026.81
 
 Bundesamt und Forschungszentrum für Landwirtschaft
 Wien
@@ -3635,11 +5076,11 @@ Scottish Office Agriculture Fisheries and Environment
 Department
 Edinburgh
 
-52
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+77
 
 0.916.026.81
+
+Landwirtschaft
 
 Northern Ireland
 Department of Agriculture for Northern Ireland
@@ -3653,16 +5094,15 @@ Dienst für Saat- und Pflanzgut
 FAL Reckenholz
 Zürich
 
-53
+78
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 3
 
 Von der Schweiz anerkannte Ausnahmereglungen
-der Gemeinschaft24
+der Gemeinschaft29
 (a) Zur Entbindung einiger Mitgliedstaaten von der Verpflichtung, die Richtlinie 66/402/EWG des Rates über den Verkehr mit Futterpflanzensaatgut hinsichtlich einiger Arten anzuwenden
 – Entscheidung 69/270/EWG der Kommission (ABl. L 220 vom
 1.9.1969, S. 8)
@@ -3694,23 +5134,22 @@ von Avena fatua in Futterpflanzensaatgut und in Getreidesaatgut strengere
 Vorschriften zu erlassen
 – Entscheidung 74/269/EWG der Kommission (ABl. L 141 vom
 24.5.1974, S. 20), geändert durch die Entscheidung 78/512/EWG der
-Kommission (ABl. L 157 vom 15.6.1978, S. 35)25
+Kommission (ABl. L 157 vom 15.6.1978, S. 35)30
 – Entscheidung 74/531/EWG der Kommission (ABl. L 299 vom
 7.11.1974, S. 13)
-24
-25
-
-54
+29
+30
 
 Gegebenenfalls nur für Getreidesaatgut und Kartoffelpflanzgut.
 Gegebenenfalls nur in Bezug auf Getreidesaatgut.
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-–
-–
+79
 
 0.916.026.81
+–
+–
+
+Landwirtschaft
 
 Entscheidung 95/75/EG der Kommission (ABl. L 60 vom 18.3.1995,
 S. 30)
@@ -3726,15 +5165,14 @@ Massnahmen gegen bestimmte Krankheitserreger anzuwenden
 – 95/76/EG (ABl. L 60 vom 18.3.1995, S. 31) et
 – 96/332/EG (ABl. L 127 vom 25.5.1996, S. 31).
 
-55
+80
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 4
 
-Liste der Drittländer26
+Liste der Drittländer31
 Argentinien
 Australien
 Bulgarien
@@ -3756,9 +5194,7 @@ Ungarn
 Uruguay
 Vereinigte Staaten von Amerika
 
-26
-
-56
+31
 
 Die Anerkennung basiert bezüglich der Feldbesichtigung der Samenträgerbestände und
 der Saatgutkontrollen auf der Entscheidung 95/514/EG des Rates (ABl. L 296 vom
@@ -3767,9 +5203,12 @@ L 53 vom 24.2.1998, S. 21) sowie bezüglich der Kontrolle der Sortenerhaltungsz�
 auf der Entscheidung 97/788/EG des Rates (ABl. L 322 vom 25.11.1998, S. 39), ausser
 für Norwegen; in diesem Fall gilt das Abkommen von 1992 über den Europäischen Wirtschaftsraum.
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+81
 
 0.916.026.81
+
+Landwirtschaft
+
 Anhang 7
 
 Handel mit Weinbauerzeugnissen
@@ -3780,23 +5219,25 @@ Art. 2
 Dieser Anhang gilt für Weinbauerzeugnisse, die
 –
 
-für die Gemeinschaft in der Verordnung (EWG) Nr. 822/87 des Rates27, zuletzt geändert durch die Verordnung (EG) Nr. 1627/9828, definiert sind und
+für die Gemeinschaft in der Verordnung (EWG) Nr. 822/87 des Rates32, zuletzt geändert durch die Verordnung (EG) Nr. 1627/9833, definiert sind und
 unter die KN-Codes 2009 60 und 2204 fallen;
 
 –
 
 für die Schweiz in Kapitel 36 der Lebensmittelverordnung vom 1. März
-199529 definiert sind und unter die schweizerischen Zolltarifnummern
+199534 definiert sind und unter die schweizerischen Zolltarifnummern
 2009.60 und 2204 fallen.
 
 Art. 3
 Im Sinne dieses Anhangs sind, vorbehaltlich anderslautender Angaben in diesem
 Anhang:
 
-27
-28
-29
-30
+32
+33
+34
+35
+
+82
 
 a)
 
@@ -3806,7 +5247,7 @@ worden ist, die ausschliesslich im Gebiet dieser Partei geerntet wurden.
 
 b)
 
-«geographische Angabe»: jede Angabe im Sinne von Artikel 22 des Übereinkommens über handelsbezogene Aspekte der Rechte des geistigen Eigentums im Anhang zum Übereinkommen zur Errichtung der Welthandelsorganisation30
+«geographische Angabe»: jede Angabe im Sinne von Artikel 22 des Übereinkommens über handelsbezogene Aspekte der Rechte des geistigen Eigentums im Anhang zum Übereinkommen zur Errichtung der Welthandelsorganisation35
 (nachstehend
 «TRIPS-Übereinkommen»
 genannt),
@@ -3826,11 +5267,9 @@ ABl. L 210 vom 28.7.1998, S. 8.
 AS 1995 1491
 SR 0.632.20 Anhang 1.C
 
-57
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 nung und Aufmachung eines solchen Erzeugnisses anerkannt ist, das seinen
 Ursprung im Gebiet dieser Partei hat;
@@ -3873,11 +5312,11 @@ oder die Anwendung dieser Rechtsakte gelten nicht für diesen Anhang.
 4. Die Anwendung des einzelstaatlichen oder gemeinschaftlichen Steuerrechts sowie
 die diesbezüglichen Kontrollmassnahmen bleiben von diesem Anhang unberührt.
 
-58
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+83
 
 0.916.026.81
+
+Landwirtschaft
 
 Titel II
 Gegenseitiger Schutz der Namen der in Artikel 2
@@ -3928,16 +5367,17 @@ dem Gebiet der betreffenden Partei.
 5. Bei Übereinstimmung von traditionellen Begriffen gilt Folgendes:
 a)
 
+84
+
 Stimmen zwei gemäss diesem Anhang geschützte Begriffe miteinander
 überein, so werden beide Begriffe geschützt, sofern der Verbraucher nicht
 hinsichtlich des tatsächlichen Ursprungs des Weinbauerzeugnisses irregeführt wird.
 
-59
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 b)
 
-Landwirtschaft
+0.916.026.81
 
 Stimmt ein gemäss diesem Anhang geschützter Begriff mit einem Namen
 überein, der für ein nicht aus den Gebieten der Parteien stammendes Weinbauerzeugnis verwendet wird, so darf dieser Name zur Bezeichnung und
@@ -3980,13 +5420,12 @@ Art. 7
 1. Die Eintragung einer Handelsmarke für ein in Artikel 2 genanntes Weinbauerzeugnis, die eine geographische Angabe oder einen traditionellen Begriff enthält, die
 bzw. der gemäss diesem Anhang geschützt ist, wird abgelehnt oder auf Antrag eines
 Betroffenen annulliert, wenn das betreffende Erzeugnis
-60
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-–
+85
 
 0.916.026.81
+–
+
+Landwirtschaft
 
 nicht aus dem in der geographischen Angabe genannten Ort stammt
 oder
@@ -4012,6 +5451,9 @@ unlauteren Wettbewerb zu bekämpfen oder die missbräuchliche Verwendung des
 geschützten Namens auf jede andere Weise zu verbieten.
 2. Die in Absatz 1 genannten Massnahmen und Verfahren werden insbesondere
 eingeleitet, wenn
+
+86
+
 a)
 
 die Übersetzung von Angaben, die in den Rechtsvorschriften der Gemeinschaft oder der Schweiz vorgesehen sind, in einer der Sprachen der anderen
@@ -4028,11 +5470,10 @@ c)
 
 Behältnisse oder Verpackungen verwendet werden, die eine Irreführung über
 den Ursprung des Weinbauerzeugnisses hervorrufen können.
-61
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Art. 11
 Dieser Anhang schliesst nicht aus, dass die Parteien den auf Grund dieses Anhangs
@@ -4080,11 +5521,11 @@ Amtshilfe, Aufdeckung und Ermittlung von Zuwiderhandlungen gegen diese Vorschrif
 2. Die Amtshilfe im Sinne dieses Titels berührt weder die Vorschriften über das
 Strafverfahren noch die gegenseitige Rechtshilfe der Parteien in Strafsachen.
 
-62
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+87
 
 0.916.026.81
+
+Landwirtschaft
 
 Untertitel II
 Von den Parteien durchzuführende Kontrollen
@@ -4131,6 +5572,9 @@ oder bei einer Gefahr für die öffentliche Gesundheit.
 Art. 15
 1. Beauftragt eine Partei mehrere zuständige Stellen mit der Kontrolle, so gewährleistet sie die Koordinierung von deren Tätigkeiten.
 2. Jede Partei benennt eine einzige Kontaktstelle. Diese Stelle
+
+88
+
 –
 
 übermittelt den Kontaktstellen der anderen Parteien die Zusammenarbeitsersuchen im Hinblick auf die Durchführung dieses Titels;
@@ -4140,11 +5584,10 @@ Art. 15
 nimmt die Zusammenarbeitsersuchen der vorgenannten Stellen entgegen und
 leitet sie an die zuständige(n) Stelle(n) der betreffenden Partei weiter, deren
 Zuständigkeit sie unterliegen;
-63
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -4188,14 +5631,14 @@ Kontrollen zuständig.
 Die Bediensteten der ersuchenden Stelle
 –
 
-64
-
 legen eine schriftliche Vollmacht vor, in der ihre Personalien und ihre
 dienstliche Stellung angegeben sind;
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+89
 
 0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -4250,11 +5693,11 @@ Parteien von besonderem Interesse und geeignet ist, Verwaltungsmassnahmen oder e
 so unterrichtet diese zuständige Stelle über die Kontaktstelle, der sie untersteht,
 hievon unverzüglich die Kontaktstelle der betroffenen Partei.
 
-65
+90
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Art. 18
 1. Amtshilfeersuchen gemäss diesem Titel sind schriftlich zu stellen. Dem Ersuchen
@@ -4305,10 +5748,9 @@ Art. 21
 1. Den in den Artikeln 16 und 17 genannten Informationen werden Unterlagen oder
 andere sachdienliche Beweisstücke sowie Angaben über etwaige verwaltungsbehördliche oder gerichtliche Massnahmen beigefügt. Sie beziehen sich vor allem auf
 folgende Aspekte des betreffenden Weinbauerzeugnisses:
-66
+91
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 –
 
 Zusammensetzung und organoleptische Eigenschaften,
@@ -4321,7 +5763,7 @@ Bezeichnung und Aufmachung,
 
 Einhaltung der Herstellungs- und Vermarktungsvorschriften.
 
-0.916.026.81
+Landwirtschaft
 
 2. Die Kontaktstellen, die von der Angelegenheit, deretwegen die Amtshilfe gemäss
 den Artikeln 16 und 17 eingeleitet worden ist, betroffen sind, unterrichten einander
@@ -4361,11 +5803,11 @@ Auskünfte gewähren.
 2. Dieser Titel verpflichtet eine Partei mit strengeren Rechts- und Verwaltungsvorschriften für den Schutz von Industrie- und Geschäftsgeheimnissen als die in diesem
 Titel niedergelegten Vorschriften nicht, Auskünfte zu liefern, wenn die ersuchende
 Partei keine Vorkehrungen zur Einhaltung dieser strengeren Massstäbe trifft.
-67
+92
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 3. Die erlangten Auskünfte dürfen nur für Zwecke dieses Titels verwendet werden;
 zu anderen Zwecken dürfen sie im Gebiet einer Partei nur mit vorheriger schriftlicher Zustimmung der auskunfterteilenden Stelle und gegebenenfalls mit von dieser
@@ -4399,8 +5841,6 @@ Art. 26
 Die Parteien
 a)
 
-68
-
 übermitteln einander zum Zeitpunkt des Inkrafttretens dieses Anhangs:
 – die Verzeichnisse der Stellen, die für die Ausstellung der Begleitpapiere
 für die Beförderung von Weinbauerzeugnissen gemäss Artikel 4 Absatz
@@ -4408,12 +5848,13 @@ für die Beförderung von Weinbauerzeugnissen gemäss Artikel 4 Absatz
 – die Verzeichnisse der Stellen, die für die Bescheinigung der Ursprungsbezeichnung in den Begleitpapieren für die Beförderung von Weinbauerzeugnissen gemäss Artikel 4 Absatz 1 zuständig sind;
 – die Verzeichnisse der zuständigen Stellen und der Kontaktstellen gemäss Artikel 12 Buchstaben b und c;
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+93
 
+0.916.026.81
 –
 b)
 
-0.916.026.81
+Landwirtschaft
 
 die Verzeichnisse der Laboratorien, die zur Durchführung der Analysen
 gemäss Artikel 22 Absatz 2 befugt sind,
@@ -4450,11 +5891,11 @@ oder die Wirksamkeit der Massnahmen zur Betrugsbekämpfung beeinträchtigen
 könnte, können ohne vorherige Konsultationen geeignete vorläufige Schutzmassnahmen getroffen werden, sofern Konsultationen unmittelbar nach Ergreifen dieser
 Massnahme stattfinden.
 
-69
+94
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 4. Haben die Parteien nach Ablauf der Konsultationen gemäss den Absätzen 1 und 3
 keine Einigung erzielt, so kann die Partei, die die Konsultationen beantragt oder die
@@ -4462,20 +5903,20 @@ in Absatz 3 genannten Massnahmen getroffen hat, geeignete Schutzmassnahmen
 ergreifen, um die ordnungsgemässe Anwendung dieses Anhangs zu ermöglichen.
 Art. 30
 Die Anwendung des Briefwechsels zwischen der Gemeinschaft und der Schweiz
-über die Zusammenarbeit bei der amtlichen Kontrolle von Weinen, der am 15. Oktober 198431 in Brüssel unterzeichnet wurde, wird ausgesetzt, solange dieser Anhang
+über die Zusammenarbeit bei der amtlichen Kontrolle von Weinen, der am 15. Oktober 198436 in Brüssel unterzeichnet wurde, wird ausgesetzt, solange dieser Anhang
 in Kraft ist.
 
-31
-
-70
+36
 
 SR 0.817.423
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+95
 
 0.916.026.81
-Anlage 1
 
+Landwirtschaft
+
+Anlage 1
 Verzeichnis der in Artikel 4 genannten Rechtsakte über Weinbauerzeugnisse
 
 A. Rechtsakte betreffend die Einfuhr von Weinbauerzeugnissen mit
@@ -4484,6 +5925,8 @@ daselbst
 Rechtsakte, auf die Bezug genommen wird*
 
 *
+
+96
 
 1.
 
@@ -4527,11 +5970,9 @@ bestimmter Flüssigkeiten nach Volumen in Fertigpackungen (ABl. L 42 vom
 Für die Rechtsvorschriften der Gemeinschaft: Stand 1. August 1998.
 Für die Rechtsvorschriften der Schweiz: Stand 1. Januar 1999.
 
-71
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 6.
 
@@ -4578,11 +6019,11 @@ zur Festlegung besonderer Vorschriften für Qualitätsweine bestimmter Anbaugebi
 – 396 R 1426: Verordnung (EG) Nr. 1426/96 des Rates vom 26. Juni
 1996 (ABl. L 184 vom 24.7.1996, S.1).
 
-72
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+97
 
 0.916.026.81
+
+Landwirtschaft
 
 14. 388 R 3377: Verordnung (EWG) Nr. 3377/88 der Kommission vom
 28. Oktober 1988 zur Ermächtigung des Vereinigten Königreichs, unter bestimmten Voraussetzungen eine zusätzliche Erhöhung des Alkoholgehalts
@@ -4621,11 +6062,11 @@ geändert durch
 S. 71), zuletzt geändert durch
 – 397 L 0071: Richtlinie Nr. 97/71/EG der Kommission vom 15. Dezember 1997 (ABl. L Nr. 347 vom 18.12.1997, S.42).
 
-73
+98
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 22. 390 R 2676: Verordnung (EWG) Nr. 2676/90 der Kommission vom
 17. September 1990 zur Festlegung gemeinsamer Analysemethoden für den
@@ -4661,13 +6102,12 @@ bestimmter Weine und bestimmter zur Weinherstellung vorgesehener Erzeugnisse zu 
 zur Festlegung der Grundregeln für die Bezeichnung und Aufmachung von
 Schaumwein und Schaumwein mit zugesetzter Kohlensäure (ABl. L 231
 vom 13.8.1992, S. 9), zuletzt geändert durch
-74
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-–
+99
 
 0.916.026.81
+–
+
+Landwirtschaft
 
 396 R 1429: Verordnung (EG) Nr. 1429/96 des Rates vom 26. Juni
 1996 (ABl. L 184 vom 24.7.1996, S. 9).
@@ -4706,11 +6146,11 @@ Empfänger übergeben;
 – die Ausfertigung 2 begleitet das Erzeugnis vom Verladen bis
 zum Entladen in der Schweiz und wird dem Empfänger oder
 seinem Vertreter übergeben,
-75
+100
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -4748,11 +6188,11 @@ Rates vom 19. Dezember 1996 (ABl. L 86 vom 28.3.1997, S. 4).
 1995 mit den 1995 bezüglich des Gesamtsäuregehalts von in Spanien und
 Portugal erzeugtem und dort in Verkehr gebrachtem Tafelwein anzuwendenden Übergangsmassnahmen (ABl. L 60 vom 18.3.1995, S. 5).
 
-76
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+101
 
 0.916.026.81
+
+Landwirtschaft
 
 43. 395 R 0878: Verordnung (EG) Nr. 878/95 der Kommission vom 21. April
 1995 zur Abweichung von der Verordnung (EWG) Nr. 822/87 des Rates
@@ -4788,20 +6228,21 @@ a)
 
 *
 
+102
+
 in Anwendung der Artikel 11 bis 16 sind folgende önologische Verfahren
 und Behandlungen zugelassen:
 
 Für die Rechtsvorschriften der Gemeinschaft: Stand 1. August 1998.
 Für die Rechtsvorschriften der Schweiz: Stand 1. Januar 1999.
 
-77
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 1)
 2)
 3)
-
-Landwirtschaft
 
 Belüftung oder Einleitung von Argon, Stickstoff oder Sauerstoff;
 thermische Behandlung;
@@ -4842,14 +6283,13 @@ Weinsäure, erhöht werden darf;
 17) Verwendung einer oder mehrerer der nachstehenden Substanzen für die
 Entsäuerung:
 – neutrales Kaliumtartrat,
-78
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+103
 
 0.916.026.81
+–
+–
 
-–
-–
+Landwirtschaft
 
 Kaliumbikarbonat
 Kalziumkarbonat, gegebenenfalls mit geringen Mengen von Doppelkalziumsalz der L(+)-Weinsäure und der L(-)-Apfelsäure,
@@ -4889,11 +6329,11 @@ oder geruchlichen Mangels des Weins bis zu einem Grenzwert von
 29) Zusatz von Kalziumsulfat zur Herstellung von Likörwein, sofern der
 Sulfatgehalt des so behandelten Weins, ausgedrückt als Kalziumsulfat,
 2 g/l nicht übersteigt;
-79
+104
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 30) Elektrodialysebehandlung zur Verhinderung der Weinsteinausfällung
 unter Bedingungen, die den Regeln des Internationalen Weinamts entsprechen;
@@ -4909,9 +6349,6 @@ der schweizerischen Regelung vorgesehenen spezifischen Bedingungen
 betreffend Saccharose;
 34) Zusatz von Traubenmost oder rektifiziertem konzentriertem Traubenmost zur Süssung von Wein unter den in der schweizerischen Regelung
 vorgesehenen Bedingungen.
-
-80
-
 b)
 
 Abweichend von Artikel 371 der Verordnung ist der Verschnitt folgender
@@ -4940,10 +6377,11 @@ Buchstabe c vorgesehene Angabe des Importeurs durch jene
 des schweizerischen Erzeugers, der Weinkellerei, des Händlers oder des Abfüllers ersetzt werden;
 bb) abweichend von Artikel 2 Absatz 3 Buchstabe i, Artikel 28
 Absatz 1 und Artikel 43 Absatz 1 Buchstabe b der Verordnung kann der Begriff «Tafelwein», gegebenenfalls ergänzt
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+105
 
 0.916.026.81
+
+Landwirtschaft
 
 durch den Begriff «Landwein», unter den in der schweizerischen Regelung festgelegten Bedingungen für schweizerische
 Weine mit Herkunftsbezeichnung (Weine der Kategorie 2)
@@ -4985,11 +6423,11 @@ Kohlensäure (ABl. L 56 vom 14.3.1995, S. 3), geändert durch
 Die Verordnung gilt für die Zwecke dieses Anhangs mit folgender
 Anpassung:
 
-81
+106
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 abweichend von Artikel 2 Unterabsatz 1 der Verordnung kann der
 Alkoholgehalt in Volumenprozenten durch Zehnteleinheiten angegeben werden.
@@ -5037,13 +6475,13 @@ Rechtsvorschriften.
 Rechtsakte, die die Parteien zur Kenntnis nehmen
 Die Parteien nehmen den Inhalt der folgenden Rechtsakte zur Kenntnis:
 
-82
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+107
 
 0.916.026.81
-Anlage 2
 
+Landwirtschaft
+
+Anlage 2
 Geschützte Namen gemäss Artikel 6
 
 A. Geschützte Namen von Weinbauerzeugnissen mit Ursprung
@@ -5053,7 +6491,7 @@ I. Besondere traditionelle Begriffe der Gemeinschaft
 
 Folgende Begriffe, die in Artikel 1 der Verordnung (EWG) Nr. 823/87 des
 Rates zur Festlegung besonderer Vorschriften für Qualitätsweine bestimmter
-Anbaugebiete32, zuletzt geändert durch die Verordnung (EG) Nr. 1426/9633,
+Anbaugebiete37, zuletzt geändert durch die Verordnung (EG) Nr. 1426/9638,
 genannt sind:
 (i) der Begriff «Qualitätswein bestimmter Anbaugebiete», einschliesslich
 seiner Abkürzung «Qualitätswein b. A.», sowie die entsprechenden
@@ -5069,45 +6507,40 @@ Gemeinschaft, und der Begriff «Sekt bestimmter Anbaugebiete» oder
 
 Folgende Begriffe, die in der Verordnung (EWG) Nr. 4252/88 des Rates
 über die Herstellung und Vermarktung von in der Gemeinschaft erzeugten
-Likörweinen34, zuletzt geändert durch die Verordnung (EG) Nr. 1629/98 des
-Rates35, genannt sind:
+Likörweinen39, zuletzt geändert durch die Verordnung (EG) Nr. 1629/98 des
+Rates40, genannt sind:
 – «οινοζ ϕυσικοζ γλυκυζ»
 – «vino generoso»
 – «vino generoso de licor»
 – «vinho generoso»
 – «vino dulce natural»
 
-32
-33
-34
-35
+37
+38
+39
+40
+
+108
 
 ABl. L 84 vom 27.3.1987, S. 59.
 ABl. L 184 vom 24.7.1996. S.1.
 ABl. L 373 vom 31.12.1988, S. 59.
 ABl. L 210 vom 28.7.1998, S. 11.
 
-83
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 –
 –
 –
 1.3
 
-84
+0.916.026.81
 
 «vino dolce naturale»
 «vinho dolce natural»
 «vin doux naturel».
 
 Der Begriff «Crémant».
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
 
 II. Geographische Angaben und traditionelle Begriffe
 der Mitgliedstaaten
@@ -5147,12 +6580,6 @@ IX.
 
 Weine mit Ursprung in Österreich
 
-85
-
-0.916.026.81
-
-Landwirtschaft
-
 I. Weine mit Ursprung in der Bundesrepublik Deutschland
 A. Geographische Angaben
 1
@@ -5187,10 +6614,13 @@ Bestimmtes Anbaugebiet Ahr
 (a) Bereich:
 Bereich Walporzheim/Ahrtal
 (b) Grosslage:
+109
+
+0.916.026.81
+
+Landwirtschaft
+
 Klosterberg
-
-86
-
 (c) Einzellagen:
 Blume
 Burggarten
@@ -5225,11 +6655,7 @@ Rech
 Reimerzhoven
 Walporzheim
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 1.2.2
-
-0.916.026.81
 
 Bestimmtes Anbaugebiet Hessische Bergstrasse
 
@@ -5256,7 +6682,7 @@ Bensheim-Schönberg
 Dietzenbach
 Erbach
 Gross-Umstadt
-1.2.3
+110
 
 Maiberg
 Paulus
@@ -5271,6 +6697,8 @@ Klein-Umstadt
 Rossdorf
 Seeheim
 Zwingenberg
+
+1.2.3
 
 Bestimmtes Anbaugebiet Mittelrhein
 
@@ -5306,11 +6734,7 @@ Wolfshöhle
 
 (d) Gemeinden oder Ortsteile:
 Ariendorf
-
 Bacharach
-87
-
-0.916.026.81
 Bacharach-Steeg
 Bad Ems
 Bad Hönningen
@@ -5339,6 +6763,7 @@ Kamp-Bornhofen
 Karthaus
 Kasbach-Ohlenberg
 Kaub
+
 Kestert
 Koblenz
 Königswinter
@@ -5347,8 +6772,6 @@ Langscheid
 Leubsdorf
 Leutesdorf
 Linz
-1.2.4
-
 Manubach
 Medenscheid
 Nassau
@@ -5371,6 +6794,9 @@ Rheinbreitbach
 Rheinbrohl
 Rheindiebach
 Rhens
+111
+
+0.916.026.81
 Rhöndorf
 Sankt-Goar
 Sankt-Goarshausen
@@ -5378,6 +6804,10 @@ Schloss Fürstenberg
 Spay
 Steeg
 Trechtingshausen
+1.2.4
+
+Landwirtschaft
+
 Unkel
 Urbar
 Vallendar
@@ -5397,14 +6827,6 @@ Saar
 Bereich Bernkastel
 Bereich Moseltor
 Bereich Obermosel
-88
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
 Bereich Saar-Ruwer
 Bereich Zell
 (c) Grosslagen:
@@ -5432,6 +6854,17 @@ Brauneberg
 Braunfels
 Brüderberg
 Bruderschaft
+112
+
+Römerlay
+Rosenhang
+Sankt Michael
+Scharzlay
+Schwarzberg
+Schwarze Katz
+Vom heissem Stein
+Weinhex
+
 Burg Warsberg
 Burgberg
 Burglay
@@ -5446,21 +6879,14 @@ Edelberg
 Elzhofberg
 Engelgrube
 Engelströpfchen
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Euchariusberg
 Falkenberg
 Falklay
 Felsenkopf
 Fettgarten
-
-Römerlay
-Rosenhang
-Sankt Michael
-Scharzlay
-Schwarzberg
-Schwarze Katz
-Vom heissem Stein
-Weinhex
-
 Feuerberg
 Frauenberg
 Funkenberg
@@ -5494,9 +6920,6 @@ Kapellchen
 Kapellenberg
 Kardinalsberg
 Karlsberg
-89
-
-0.916.026.81
 Kätzchen
 Kehrnagel
 Kirchberg
@@ -5506,6 +6929,9 @@ Klostergarten
 Klosterkammer
 Klosterlay
 Klostersegen
+
+0.916.026.81
+
 Königsberg
 Kreuzlay
 Krone
@@ -5537,17 +6963,6 @@ Osterlämmchen
 Paradies
 Paulinsberg
 Paulinslay
-(e) Gemeinden oder Ortsteile:
-Alf
-Alken
-Andel
-Avelsbach
-Ayl
-Bausendorf
-90
-
-Landwirtschaft
-
 Pfirsichgarten
 Quiriniusberg
 Rathausberg
@@ -5564,6 +6979,9 @@ Rosenlay
 Roterd
 Sandberg
 Schatzgarten
+113
+
+0.916.026.81
 Scheidterberg
 Schelm
 Schiesslay
@@ -5576,27 +6994,19 @@ Sonnenberg
 Sonnenlay
 Sonnenuhr
 St. Georgshof
-St. Martin
-St. Matheiser
-Stefanslay
-Steffensberg
-Stephansberg
-Stubener
-Treppchen
-Vogteiberg
-Weisserberg
-Würzgarten
-Zellerberg
-
+(e) Gemeinden oder Ortsteile:
+Alf
+Alken
+Andel
+Avelsbach
+Ayl
+Bausendorf
 Beilstein
 Bekond
 Bengel
 Bernkastel-Kues
 Beuren
 Biebelhausen
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Biewer
 Bitzingen
 Brauneberg
@@ -5619,6 +7029,22 @@ Ediger-Eller
 Edingen
 Eitelsbach
 Ellenz-Poltersdorf
+114
+
+Landwirtschaft
+
+St. Martin
+St. Matheiser
+Stefanslay
+Steffensberg
+Stephansberg
+Stubener
+Treppchen
+Vogteiberg
+Weisserberg
+Würzgarten
+Zellerberg
+
 Eller
 Enkirch
 Ensch
@@ -5644,9 +7070,6 @@ Hamm
 Hatzenport
 Helfant-Esingen
 Hetzerath
-
-0.916.026.81
-
 Hockweiler
 Hupperath
 Igel
@@ -5656,6 +7079,9 @@ Kanzem
 Karden
 Kasel
 Kastel-Staadt
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Kattenes
 Kenn
 Kernscheid
@@ -5694,9 +7120,6 @@ Lösnich
 Maring-Noviand
 Maximin Grünhaus
 Mehring
-91
-
-0.916.026.81
 Mennig
 Merl
 Mertesdorf
@@ -5706,6 +7129,9 @@ Metternich
 Metzdorf
 Meurich
 Minheim
+
+0.916.026.81
+
 Monzel
 Morscheid
 Moselkern
@@ -5744,10 +7170,6 @@ Pommern
 Portz
 Pünderich
 Rachtig
-92
-
-Landwirtschaft
-
 Ralingen
 Rehlingen
 Reil
@@ -5757,6 +7179,9 @@ Riveris
 Ruwer
 Saarburg
 Scharzhofberg
+115
+
+0.916.026.81
 Schleich
 Schoden
 Schweich
@@ -5778,6 +7203,10 @@ Thörnich
 Traben-Trarbach
 Trarbach
 Treis-Karden
+1.2.5
+
+Landwirtschaft
+
 Trier
 Trittenheim
 Ürzig
@@ -5795,15 +7224,8 @@ Winningen
 Wintersdorf
 Wintrich
 Wittlich
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Wolf
 Zell
-1.2.5
-
-0.916.026.81
-
 Zeltingen-Rachtig
 Zewen-Oberkirch
 
@@ -5832,6 +7254,8 @@ Becherbrunnen
 Berg
 Bergborn
 Birkenberg
+116
+
 Domberg
 Drachenbrunnen
 Edelberg
@@ -5842,6 +7266,9 @@ Frühlingsplätzchen
 Galgenberg
 Graukatz
 Herrenzehntel
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Hinkelstein
 Hipperich
 Hofgut
@@ -5851,7 +7278,6 @@ Höllenpfad
 Honigberg
 Hörnchen
 Johannisberg
-
 Kapellenberg
 Karthäuser
 Kastell
@@ -5872,28 +7298,6 @@ Mönchberg
 Mühlberg
 Narrenkappe
 Nonnengarten
-Osterhöll
-Otterberg
-Palmengarten
-Paradies
-Pastorei
-Pastorenberg
-Pfaffenstein
-Ratsgrund
-Rheingrafenberg
-93
-
-0.916.026.81
-Römerberg
-Römerhelde
-Rosenberg
-Rosenteich
-Rothenberg
-Saukopf
-Schlossberg
-Sonnenberg
-Sonnenweg
-Sonnnenlauf
 (d) Gemeinden oder Ortsteile:
 Alsenz
 Altenbamberg
@@ -5912,6 +7316,38 @@ Burgsponheim
 Cölln
 Dalberg
 Desloch
+
+0.916.026.81
+
+Osterhöll
+Otterberg
+Palmengarten
+Paradies
+Pastorei
+Pastorenberg
+Pfaffenstein
+Ratsgrund
+Rheingrafenberg
+Römerberg
+Römerhelde
+Rosenberg
+Rosenteich
+Rothenberg
+Saukopf
+Schlossberg
+Sonnenberg
+Sonnenweg
+Sonnnenlauf
+St. Antoniusweg
+St. Martin
+Steinchen
+Steyerberg
+Straussberg
+Teufelsküche
+Tilgesbrunnen
+Vogelsang
+Wildgrafenberg
+
 Dorsheim
 Duchroth
 Ebernburg
@@ -5929,22 +7365,11 @@ Hüffelsheim
 Ippesheim
 Kalkofen
 Kirschroth
+117
+
+0.916.026.81
 Langenlonsheim
 Laubenheim
-94
-
-Landwirtschaft
-
-St. Antoniusweg
-St. Martin
-Steinchen
-Steyerberg
-Straussberg
-Teufelsküche
-Tilgesbrunnen
-Vogelsang
-Wildgrafenberg
-
 Lauschied
 Lettweiler
 Mandel
@@ -5970,6 +7395,10 @@ Planig
 Raumbach
 Rehborn
 Roxheim
+1.2.6
+
+Landwirtschaft
+
 Rüdesheim
 Rümmelsheim
 Schlossböckelheim
@@ -5981,9 +7410,6 @@ Sponheim
 St. Katharinen
 Staudernheim
 Steckweiler
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Steinhardt
 Schweppenhausen
 Traisen
@@ -5992,10 +7418,6 @@ Wald Erbach
 Waldalgesheim
 Waldböckelheim
 Waldhilbersheim
-1.2.6
-
-0.916.026.81
-
 Waldlaubersheim
 Wallhausen
 Weiler
@@ -6030,6 +7452,7 @@ Gutenberg
 Hasensprung
 Hendelberg
 Herrnberg
+
 Höllenberg
 Jungfer
 Kapellenberg
@@ -6039,6 +7462,10 @@ Kläuserweg
 Klosterberg
 Königin
 
+118
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Langenstück
 Lenchen
 Magdalenenkreuz
@@ -6047,15 +7474,6 @@ Michelmark
 Mönchspfad
 Nussbrunnen
 Rosengarten
-Sandgrub
-Schönhell
-Schützenhaus
-Selingmacher
-Sonnenberg
-St. Nikolaus
-Taubenberg
-Viktoriaberg
-
 (d) Gemeinden oder Ortsteile:
 Assmannshausen
 Aulhausen
@@ -6067,7 +7485,6 @@ Frankfurt
 Geisenheim
 Hallgarten
 Hattenheim
-
 Hochheim
 Johannisberg
 Kiedrich
@@ -6075,12 +7492,21 @@ Lorch
 Lorchhausen
 Mainz-Kostheim
 Martinsthal
+1.2.7
+
+0.916.026.81
+
+Sandgrub
+Schönhell
+Schützenhaus
+Selingmacher
+Sonnenberg
+St. Nikolaus
+Taubenberg
+Viktoriaberg
 Massenheim
 Mittelheim
 Niederwalluf
-95
-
-0.916.026.81
 Oberwalluf
 Oestrich
 Rauenthal
@@ -6088,10 +7514,6 @@ Reichartshausen
 Rüdesheim
 Steinberg
 Vollrads
-1.2.7
-
-Landwirtschaft
-
 Wicker
 Wiesbaden
 Wiesbaden-Dotzheim
@@ -6105,9 +7527,6 @@ Bestimmtes Anbaugebiet Rheinhessen
 Bereich Bingen
 Bereich Nierstein
 Bereich Wonnegau
-
-96
-
 (b) Grosslagen:
 Abtey
 Adelberg
@@ -6136,6 +7555,9 @@ Sybillinenstein
 Vögelsgärten
 
 (c) Einzellagen:
+119
+
+0.916.026.81
 Adelpfad
 Äffchen
 Alte Römerstrasse
@@ -6155,7 +7577,6 @@ Daubhaus
 Doktor
 Ebersberg
 Edle Weingärten
-
 Eiserne Hand
 Engelsberg
 Fels
@@ -6175,9 +7596,6 @@ Goldberg
 Goldenes Horn
 Goldgrube
 Goldpfad
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Goldstückchen
 Gottesgarten
 Götzenborn
@@ -6187,6 +7605,10 @@ Hasensprung
 Haubenberg
 Heil
 Heiligenhaus
+120
+
+Landwirtschaft
+
 Heiligenpfad
 Heilighäuschen
 Heiligkreuz
@@ -6225,9 +7647,6 @@ Klosterbruder
 Klostergarten
 Klosterweg
 Knopf
-
-0.916.026.81
-
 Königsstuhl
 Kranzberg
 Kreuz
@@ -6237,6 +7656,9 @@ Kreuzkapelle
 Kreuzweg
 Leckerberg
 Leidhecke
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Lenchen
 Liebenberg
 Liebfrau
@@ -6275,11 +7697,18 @@ Rotes Kreuz
 Rothenberg
 Sand
 Sankt Georgen
-97
-
-0.916.026.81
 Saukopf
 Sauloch
+(d) Gemeinden oder Ortsteile:
+Abenheim
+Albig
+Alsheim
+Alzey
+Appenheim
+Armsheim
+
+0.916.026.81
+
 Schelmen
 Schildberg
 Schloss
@@ -6299,36 +7728,6 @@ Sommerwende
 Sonnenberg
 Sonnenhang
 Sonnenweg
-(d) Gemeinden oder Ortsteile:
-Abenheim
-Albig
-Alsheim
-Alzey
-Appenheim
-Armsheim
-Aspisheim
-Badenheim
-Bechenheim
-Bechtheim
-Bechtolsheim
-Bermersheim
-Bermersheim vor der Höhe
-Biebelnheim
-Biebelsheim
-Bingen
-Bodenheim
-Bornheim
-Bretzenheim
-Bubenheim
-Budenheim
-Büdesheim
-Dalheim
-Dalsheim
-Dautenheim
-98
-
-Landwirtschaft
-
 Sonnheil
 Spitzberg
 St. Annaberg
@@ -6350,6 +7749,28 @@ Zechberg
 Zellerweg am schwarzen
 Herrgott
 
+Aspisheim
+Badenheim
+Bechenheim
+Bechtheim
+Bechtolsheim
+Bermersheim
+121
+
+0.916.026.81
+Bermersheim vor der Höhe
+Biebelnheim
+Biebelsheim
+Bingen
+Bodenheim
+Bornheim
+Bretzenheim
+Bubenheim
+Budenheim
+Büdesheim
+Dalheim
+Dalsheim
+Dautenheim
 Dexheim
 Dienheim
 Dietersheim
@@ -6375,9 +7796,6 @@ Flomborn
 Flonheim
 Flörsheim-Dalsheim
 Framersheim
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Freilaubersheim
 Freimersheim
 Frettenheim
@@ -6387,6 +7805,10 @@ Gabsheim
 Gau-Algesheim
 Gau-Bickelheim
 Gau-Bischofshei
+122
+
+Landwirtschaft
+
 Gau-Heppenheim
 Gau-Köngernheim
 Gau-Odernheim
@@ -6425,9 +7847,6 @@ Laubenheim
 Leiselheim
 Lonsheim
 Lörzweiler
-
-0.916.026.81
-
 Ludwigshöhe
 Mainz
 Mauchenheim
@@ -6437,6 +7856,9 @@ Mommenheim
 Monsheim
 Monzernheim
 Mörstadt
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Nack
 Nackenheim
 Neu-Bamberg
@@ -6463,6 +7885,10 @@ Stadecken-Elsheim
 Stein-Bockenheim
 Sulzheim
 Tiefenthal
+1.2.8
+
+0.916.026.81
+
 Udenheim
 Uelversheim
 Uffhofen
@@ -6475,9 +7901,6 @@ Wahlheim
 Wallertheim
 Weinheim
 Weinolsheim
-99
-
-0.916.026.81
 Weinsheim
 Weisenau
 Welgesheim
@@ -6485,10 +7908,6 @@ Wendelsheim
 Westhofen
 Wies-Oppenheim
 Wintersheim
-1.2.8
-
-Landwirtschaft
-
 Wolfsheim
 Wöllstein
 Wonsheim
@@ -6530,6 +7949,9 @@ Schwarzerde
 Trappenberg
 
 (c) Einzellagen:
+123
+
+0.916.026.81
 Abtsberg
 Altenberg
 Altes Löhl
@@ -6549,7 +7971,6 @@ Eselsbuckel
 Eselshaut
 Forst
 Frauenländchen
-
 Frohnwingert
 Fronhof
 Frühmess
@@ -6569,11 +7990,6 @@ Heilig Kreuz
 Heiligenberg
 Held
 Herrenberg
-
-100
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Herrenmorgen
 Herrenpfad
 Herrgottsacker
@@ -6583,6 +7999,10 @@ Höhe
 Hohenrain
 Hölle
 Honigsack
+124
+
+Landwirtschaft
+
 Im Sonnenschein
 Johanniskirchel
 Kaiserberg
@@ -6612,18 +8032,6 @@ Neuberg
 Nonnengarten
 Nonnenstück
 Nussbien
-(d) Gemeinden oder Ortsteile:
-Albersweiler
-Albisheim
-Albsheim
-Alsterweiler
-Altdorf
-Appenhofen
-Asselheim
-Arzheim
-
-0.916.026.81
-
 Nussriegel
 Oberschloss
 Ölgassel
@@ -6642,6 +8050,9 @@ Rosengarten
 Rosenkranz
 Rosenkränzel
 Roter Berg
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Sauschwänzel
 Schäfergarten
 Schlossberg
@@ -6652,16 +8063,15 @@ Silberberg
 Sonnenberg
 St. Stephan
 Steinacker
-Steingebiss
-Steinkopf
-Stift
-Venusbuckel
-Vogelsang
-Vogelsprung
-Wolfsberg
-Wonneberg
-Zchpeter
-
+(d) Gemeinden oder Ortsteile:
+Albersweiler
+Albisheim
+Albsheim
+Alsterweiler
+Altdorf
+Appenhofen
+Asselheim
+Arzheim
 Bad Dürkheim
 Bad Bergzabern
 Barbelroth
@@ -6670,9 +8080,6 @@ Bellheim
 Berghausen
 Biedesheim
 Billigheim
-101
-
-0.916.026.81
 Billigheim-Ingenheim
 Birkweiler
 Bischheim
@@ -6693,6 +8100,19 @@ Diedesfeld
 Dierbach
 Dirmstein
 Dörrenbach
+
+0.916.026.81
+
+Steingebiss
+Steinkopf
+Stift
+Venusbuckel
+Vogelsang
+Vogelsprung
+Wolfsberg
+Wonneberg
+Zchpeter
+
 Drusweiler
 Duttweiler
 Edenkoben
@@ -6720,10 +8140,6 @@ Gleiszellen-Gleishorbach
 Göcklingen
 Godramstein
 Gommersheim
-102
-
-Landwirtschaft
-
 Gönnheim
 Gräfenhausen
 Gronau
@@ -6733,6 +8149,9 @@ Grossniedesheim
 Grünstadt
 Haardt
 Hainfeld
+125
+
+0.916.026.81
 Hambach
 Harxheim
 Hassloch
@@ -6770,9 +8189,6 @@ Klingen
 Klingenmünster
 Knittelsheim
 Knöringen
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Königsbach an der
 Weinstrasse
 Lachen/Speyerdorf
@@ -6783,6 +8199,10 @@ Lautersheim
 Leinsweiler
 Leistadt
 Lustadt
+126
+
+Landwirtschaft
+
 Maikammer
 Marnheim
 Mechtersheim
@@ -6810,10 +8230,6 @@ Obrigheim
 Offenbach
 Ottersheim/Zellerthal
 Ottersheim
-1.2.9
-
-0.916.026.81
-
 Pleisweiler
 Pleisweiler-Oberhofen
 Queichheim
@@ -6834,6 +8250,9 @@ Schweigen-Rechtenbach
 Schweighofen
 Siebeldingen
 Speyerdorf
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 St. Johann
 St. Martin
 Steinfeld
@@ -6843,6 +8262,10 @@ Ungstein
 Venningen
 Vollmersweiler
 Wachenheim
+1.2.9
+
+0.916.026.81
+
 Walsheim
 Weingarten
 Weisenheim am Berg
@@ -6862,19 +8285,13 @@ Bereich Steigerwald
 (b) Grosslagen:
 Burgweg
 Ewig Leben
-
 Heiligenthal
 Herrenberg
-103
-
-0.916.026.81
 Hofrat
 Honigberg
 Kapellenberg
 Kirchberg
 Markgraf Babenberg
-Ölspiel
-Ravensburg
 (c) Einzellagen:
 Abtsberg
 Abtsleite
@@ -6895,6 +8312,16 @@ Feuerstein
 First
 Fischer
 Fürstenberg
+
+Ölspiel
+Ravensburg
+Renschberg
+Rosstal
+Schild
+Schlossserg
+Schlossstück
+Teufelstor
+
 Glatzen
 Harstell
 Heiligenberg
@@ -6914,18 +8341,10 @@ Kalb
 Kalbenstein
 Kallmuth
 Kapellenberg
+127
+
+0.916.026.81
 Karthäuser
-104
-
-Landwirtschaft
-
-Renschberg
-Rosstal
-Schild
-Schlossserg
-Schlossstück
-Teufelstor
-
 Katzenkopf
 Kelter
 Kiliansberg
@@ -6948,29 +8367,6 @@ Ratsherr
 Reifenstein
 Rosenberg
 Scharlachberg
-Schlossberg
-Schwanleite
-Sommertal
-Sonnenberg
-Sonnenleite
-Sonnenschein
-Sonnenstuhl
-St. Klausen
-Stein
-Stein/Harfe
-Steinbach
-Stollberg
-Storchenbrünnle
-Tannenberg
-Teufel
-Teufelskeller
-Trautlestal
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Vögelein
-Vogelsang
-Wachhügel
 (d) Gemeinden oder Ortsteile:
 Abtswind
 Adelsberg
@@ -6995,6 +8391,33 @@ Bischwind
 Böttigheim
 Breitbach
 Brück
+128
+
+Landwirtschaft
+
+Schlossberg
+Schwanleite
+Sommertal
+Sonnenberg
+Sonnenleite
+Sonnenschein
+Sonnenstuhl
+St. Klausen
+Stein
+Stein/Harfe
+Steinbach
+Stollberg
+Storchenbrünnle
+Tannenberg
+Teufel
+Teufelskeller
+Trautlestal
+Vögelein
+Vogelsang
+Wachhügel
+Weinsteig
+Wölflein
+Zehntgaf
 Buchbrunn
 Bullenheim
 Bürgstadt
@@ -7015,15 +8438,12 @@ Eisenheim
 Elfershausen
 Elsenfeld
 Eltmann
-
-0.916.026.81
-
-Weinsteig
-Wölflein
-Zehntgaf
 Engelsberg
 Engental
 Ergersheim
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Erlabrunn
 Erlasee
 Erlenbach bei Marktheidenfeld
@@ -7063,9 +8483,6 @@ Hassfurt
 Hassloch
 Heidingsfeld
 Helmstadt
-105
-
-0.916.026.81
 Hergolshausen
 Herlheim
 Herrnsheim
@@ -7073,6 +8490,9 @@ Hesslar
 Himmelstadt
 Höchberg
 Hoheim
+
+0.916.026.81
+
 Hohenfeld
 Höllrich
 Holzkirchen
@@ -7113,10 +8533,6 @@ Laudenbach
 Leinach
 Lengfeld
 Lengfurt
-106
-
-Landwirtschaft
-
 Lenkersheim
 Lindac
 Lindelbach
@@ -7124,6 +8540,9 @@ Lülsfeld
 Machtilshausen
 Mailheim
 Mainberg
+129
+
+0.916.026.81
 Mainbernheim
 Mainstockheim
 Margetshöchheim
@@ -7164,9 +8583,6 @@ Prappach
 Prichsenstadt
 Prosselsheim
 Ramsthal
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Randersacker
 Remlingen
 Repperndorf
@@ -7174,6 +8590,10 @@ Retzbach
 Retzstadt
 Reusch
 Riedenheim
+130
+
+Landwirtschaft
+
 Rimbach
 Rimpar
 Rödelsee
@@ -7214,9 +8634,6 @@ Sulzheim
 Sulzthal
 Tauberrettersheim
 Tauberzell
-
-0.916.026.81
-
 Theilheim
 Thüngen
 Thüngersheim
@@ -7224,6 +8641,9 @@ Tiefenstockheim
 Tiefenthal
 Traustadt
 Triefenstein
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Trimberg
 Uettingen
 Uffenheim
@@ -7247,6 +8667,10 @@ Weigenheim
 Weiher
 Weilbach
 Weimersheim
+1.2.10
+
+0.916.026.81
+
 Wenigumstadt
 Werneck
 Westheim
@@ -7264,16 +8688,9 @@ Würzburg
 Wüstenfelden
 Wüstenzell
 Zeil am Main
-107
-
-0.916.026.81
 Zeilitzheim
 Zell am Ebersberg
 Zell am Main
-1.2.10
-
-Landwirtschaft
-
 Zellingen
 Ziegelanger
 
@@ -7300,10 +8717,23 @@ Altenberg
 Berg
 Burgberg
 Burghalde
+
+Schozachtal
+Sonnenbühl
+Stautenberg
+Stromberg
+Tauberberg
+Wartbühl
+Weinsteige
+Wunnenstein
+
 Dachsberg
 Dachsteiger
 Dezberg
 Dieblesberg
+131
+
+0.916.026.81
 Eberfürst
 Felsengarten
 Flatterberg
@@ -7320,17 +8750,6 @@ Hohenberg
 Hoher Berg
 Hundsberg
 Jupiterberg
-108
-
-Schozachtal
-Sonnenbühl
-Stautenberg
-Stromberg
-Tauberberg
-Wartbühl
-Weinsteige
-Wunnenstein
-
 Kaiserberg
 Katzenbeisser
 Katzenöhrle
@@ -7347,29 +8766,6 @@ Margarete
 Michaelsberg
 Mönchberg
 Mönchsberg
-Mühlbächer
-Neckarhälde
-Paradies
-Propstberg
-Ranzenberg
-Rappen
-Reichshalde
-Rozenberg
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Sankt Johännser
-Schafsteige
-Schanzreiter
-Schelmenklinge
-Schenkenberg
-Scheuerberg
-Schlossberg
-Schlosssteige
-Schmecker
-Schneckenhof
-Sommerberg
-Sommerhalde
 (d) Gemeinden oder Ortsteile:
 Abstatt
 Adolzfurt
@@ -7385,6 +8781,42 @@ Baach
 Bad Mergentheim
 Bad Friedrichshall
 Bad Cannstatt
+132
+
+Landwirtschaft
+
+Mühlbächer
+Neckarhälde
+Paradies
+Propstberg
+Ranzenberg
+Rappen
+Reichshalde
+Rozenberg
+Sankt Johännser
+Schafsteige
+Schanzreiter
+Schelmenklinge
+Schenkenberg
+Scheuerberg
+Schlossberg
+Schlosssteige
+Schmecker
+Schneckenhof
+Sommerberg
+Sommerhalde
+Sonnenberg
+Sonntagsberg
+Steinacker
+Steingrube
+Stiftsberg
+Wachtkopf
+Wanne
+Wardtberg
+Wildenberg
+Wohlfahrtsberg
+Wurmberg
+Zweifelsberg
 Beihingen
 Beilstein
 Beinstein
@@ -7399,27 +8831,15 @@ Bietigheim-Bisssingen
 Bissingen
 Bodolz
 Bönnigheim
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Botenheim
 Brackenheim
 Brettach
 Bretzfeld
 Breuningsweiler
 Bürg
-
-0.916.026.81
-
-Sonnenberg
-Sonntagsberg
-Steinacker
-Steingrube
-Stiftsberg
-Wachtkopf
-Wanne
-Wardtberg
-Wildenberg
-Wohlfahrtsberg
-Wurmberg
-Zweifelsberg
 Burgbronn
 Cleebronn
 Cleversulzbach
@@ -7454,9 +8874,6 @@ Forchtenberg
 Frauenzimmern
 Freiberg am Neckar
 Freudenstein
-109
-
-0.916.026.81
 Freudenthal
 Frickenhausen
 Gaisburg
@@ -7464,6 +8881,9 @@ Geddelsbach
 Gellmersbach
 Gemmrigheim
 Geradstetten
+
+0.916.026.81
+
 Gerlingen
 Grantschen
 Gronau
@@ -7504,10 +8924,6 @@ Ingersheim
 Kappishäusern
 Kernen
 Kesselfeld
-110
-
-Landwirtschaft
-
 Kirchberg
 Kirchheim
 Kleinaspach
@@ -7515,6 +8931,9 @@ Kleinbottwar
 Kleingartach
 Kleinheppach
 Kleiningersheim
+133
+
+0.916.026.81
 Kleinsachsenheim
 Klingenberg
 Knittlingen
@@ -7555,9 +8974,6 @@ Neckarweihingen
 Neckarwestheim
 Neipperg
 Neudenau
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Neuenstadt am Kocher
 Neuenstein
 Neuffen
@@ -7565,6 +8981,10 @@ Neuhausen
 Neustadt
 Niederhofen
 Niedernhall
+134
+
+Landwirtschaft
+
 Niederstetten
 Nonnenhorn
 Nordhausen
@@ -7605,9 +9025,6 @@ Schorndorf
 Schozach
 Schützingen
 Schwabbach
-
-0.916.026.81
-
 Schwaigern
 Siebeneich
 Siglingen
@@ -7615,6 +9032,9 @@ Spielberg
 Steinheim
 Sternenfels
 Stetten im Remstal
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Stetten am Heuchelberg
 Stockheim
 Strümpfelbach
@@ -7637,6 +9057,10 @@ Vorbachzimmern
 Waiblingen
 Waldbach
 Walheim
+1.2.11
+
+0.916.026.81
+
 Wangen
 Wasserburg
 Weikersheim
@@ -7655,15 +9079,8 @@ Windischenbach
 Winnenden
 Winterbach
 Winzerhausen
-111
-
-0.916.026.81
 Wurmlingen
 Wüstenrot
-1.2.11
-
-Landwirtschaft
-
 Zaberfeld
 Zuffenhausen
 
@@ -7691,7 +9108,24 @@ Rittersberg
 Schloss Rodeck
 (c) Einzellagen:
 Abtsberg
+
+Schutterlindenberg
+Stiftsberg
+Stiftsberg
+Tauberklinge
+Tauberklinge
+Vogtei Rötteln
+Vogtei Rötteln
+Vulkanfelsen
+Vulkanfelsen
+
 Alte Burg
+135
+
+0.916.026.81
+
+Landwirtschaft
+
 Altenberg
 Alter Gott
 Bassgeige
@@ -7711,18 +9145,6 @@ Enselberg
 Feuerberg
 Fohrenberg
 Gänsberg
-112
-
-Schutterlindenberg
-Stiftsberg
-Stiftsberg
-Tauberklinge
-Tauberklinge
-Vogtei Rötteln
-Vogtei Rötteln
-Vulkanfelsen
-Vulkanfelsen
-
 Gestühl
 Haselstaude
 Hasenberg
@@ -7744,11 +9166,9 @@ Klepberg
 Kochberg
 Kreuzhalde
 Kronenbühl
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Kuhberg
 Lasenberg
+
 Lerchenberg
 Lotberg
 Maltesergarten
@@ -7769,34 +9189,6 @@ Rotgrund
 Schäf
 Scheibenbuck
 Schlossberg
-(d) Gemeinden oder Ortsteile:
-Achern
-Achkarren
-Altdorf
-Altschweier
-Amoltern
-Auggen
-Bad Bellingen
-Bad Rappenau
-Bad Krozingen
-Bad Mingolsheim
-Bad Mergentheim
-Baden-Baden
-Badenweiler
-Bahlingen
-Bahnbrücken
-Ballrechten-Dottingen
-Bamlach
-Bauerbach
-Beckstein
-Berghaupten
-Berghausen
-Bermatingen
-Bermersbach
-Berwangen
-
-0.916.026.81
-
 Schlossgarten
 Silberberg
 Sommerberg
@@ -7819,6 +9211,38 @@ Weingarten
 Weinhecke
 Winklerberg
 Wolfhag
+
+(d) Gemeinden oder Ortsteile:
+Achern
+Achkarren
+Altdorf
+Altschweier
+
+Amoltern
+Auggen
+Bad Bellingen
+Bad Rappenau
+
+136
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+Bad Krozingen
+Bad Mingolsheim
+Bad Mergentheim
+Baden-Baden
+Badenweiler
+Bahlingen
+Bahnbrücken
+Ballrechten-Dottingen
+Bamlach
+Bauerbach
+Beckstein
+Berghaupten
+Berghausen
+Bermatingen
+Bermersbach
+Berwangen
 Bickensohl
 Biengen
 Bilfingen
@@ -7843,9 +9267,6 @@ Bühl
 Bühlertal
 Burkheim
 Dainbach
-113
-
-0.916.026.81
 Dattingen
 Denzlingen
 Dertingen
@@ -7853,6 +9274,9 @@ Diedesheim
 Dielheim
 Diersburg
 Diestelhausen
+
+0.916.026.81
+
 Dietlingen
 Dittigheim
 Dossenheim
@@ -7893,10 +9317,6 @@ Gengenbach
 Gerlachsheim
 Gissigheim
 Glottertal
-114
-
-Landwirtschaft
-
 Gochsheim
 Gottenheim
 Grenzach
@@ -7904,6 +9324,9 @@ Grossrinderfeld
 Grosssachsen
 Grötzingen
 Grunern
+137
+
+0.916.026.81
 Hagnau
 Haltingen
 Haslach
@@ -7944,9 +9367,6 @@ Karlsruhe-Durlach
 Kembach
 Kenzingen
 Kiechlinsbergen
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Kippenhausen
 Kippenheim
 Kirchardt
@@ -7954,6 +9374,10 @@ Kirchberg
 Kirchhofen
 Kleinkems
 Klepsau
+138
+
+Landwirtschaft
+
 Klettgau
 Köndringen
 Königheim
@@ -7994,9 +9418,6 @@ Michelfeld
 Mietersheim
 Mösbach
 Mühlbach
-
-0.916.026.81
-
 Mühlhausen
 Müllheim
 Münchweier
@@ -8004,6 +9425,9 @@ Mundingen
 Münzesheim
 Munzingen
 Nack
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Neckarmühlbach
 Neckarzimmern
 Nesselried
@@ -8044,9 +9468,6 @@ Ohlsbach
 Opfingen
 Ortenberg
 Östringen
-115
-
-0.916.026.81
 Ötlingen
 Ottersweier
 Paffenweiler
@@ -8054,6 +9475,9 @@ Rammersweier
 Rauenberg
 Rechberg
 Rechberg
+
+0.916.026.81
+
 Reichenau
 Reichenbach
 Reichholzheim
@@ -8094,10 +9518,6 @@ Stetten
 Stettfeld
 Sulz
 Sulzbach
-116
-
-Landwirtschaft
-
 Sulzburg
 Sulzfeld
 Tairnbach
@@ -8105,6 +9525,9 @@ Tannenkirch
 Tauberbischofsheim
 Tiefenbach
 Tiengen
+139
+
+0.916.026.81
 Tiergarten
 Tunsel
 Tutschfelden
@@ -8126,6 +9549,9 @@ Walzbachtal
 Wasenweiler
 Weiher
 Weil
+
+Landwirtschaft
+
 Weiler
 Weingarten
 Weinheim
@@ -8145,12 +9571,8 @@ Zaisenhausen
 Zell-Weierbach
 Zeutern
 Zungweier
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
 Zunzingen
+
 (e) Andere Namen:
 Affental/Affentaler
 Badisch Rotgold
@@ -8178,12 +9600,17 @@ Burgscheidungen
 Domburg
 Dorndorf
 Eulau
+140
+
 Freyburg
 Gleina
 Goseck
 Grossheringen
 Grossjena
 Gröst
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Höhnstedt
 Jena
 Kaatschen
@@ -8192,14 +9619,16 @@ Karsdorf
 Kirchscheidungen
 Klosterhäseler
 Langenbogen
-1.2.13
-
 Laucha
 Löbaschütz
 Müncheroda
 Naumburg
 Nebra
 Neugönna
+1.2.13
+
+0.916.026.81
+
 Reinsdorf
 Rollsdorf
 Rossbach
@@ -8220,12 +9649,6 @@ Bestimmtes Anbaugebiet Sachsen
 (a) Bereiche:
 Bereich Dresden
 Bereich Elstertal
-117
-
-0.916.026.81
-
-Landwirtschaft
-
 (b) Grosslagen:
 Elbhänge
 Lössnitz
@@ -8244,6 +9667,13 @@ Ostritz
 Pesterwitz
 1.2.14
 
+Pillnitz
+Proschwitz
+Radebeul
+Schlieben
+Seusslitz
+Weinböhla
+
 Andere Namen
 
 Liebfraumilch
@@ -8257,6 +9687,12 @@ Altrheingauer Landwein
 Bayerischer Bodensee-Landwein
 Fränkischer Landwein
 Landwein der Ruwer
+141
+
+0.916.026.81
+
+Landwirtschaft
+
 Landwein der Saar
 Landwein der Mosel
 Mitteldeutscher Landwein
@@ -8272,19 +9708,6 @@ Starkenburger Landwein
 Südbadischer Landwein
 Taubertäler Landwein
 Unterbadischer Landwein
-
-118
-
-Pillnitz
-Proschwitz
-Radebeul
-Schlieben
-Seusslitz
-Weinböhla
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
 
 B. Traditionnelle Begriffe
 Auslese
@@ -8322,6 +9745,10 @@ Elsass / Ostfrankreich
 
 Appellations d’origine contrôlées
 
+142
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Alsace
 Alsace, ergänzt durch den Lagenamen:
 – Altenberg de Bergbieten
@@ -8340,7 +9767,6 @@ Alsace, ergänzt durch den Lagenamen:
 – Goldert
 – Hatschbourg
 – Hengst
-
 – Kanzlerberg
 – Kastelberg
 – Kessler
@@ -8349,6 +9775,10 @@ Alsace, ergänzt durch den Lagenamen:
 – Kitterlé
 – Mambourg
 – Mandelberg
+1.1.1.2
+
+0.916.026.81
+
 – Marckrain
 – Moenchberg
 – Muenchberg
@@ -8360,9 +9790,6 @@ Alsace, ergänzt durch den Lagenamen:
 – Rangen
 – Rosacker
 – Saering
-119
-
-0.916.026.81
 – Schlossberg
 – Schoenenbourg
 – Sommerberg
@@ -8371,10 +9798,6 @@ Alsace, ergänzt durch den Lagenamen:
 – Sporen
 – Steingrubler
 – Steinert
-1.1.1.2
-
-Landwirtschaft
-
 – Steinklotz
 – Vorbourg
 – Wiebelsberg
@@ -8411,12 +9834,16 @@ Auxey-Duresses
 Auxey-Duresses Côte de Beaune
 Bâtard-Montrachet
 Beaujolais
+
 Beaujolais, ergänzt durch den
 Gemeindenamen:
 – Arbuisonnas
 – Beaujeu
 – Blacé
 – Cercié
+143
+
+0.916.026.81
 – Chânes
 – Charentay
 – Chenas
@@ -8431,8 +9858,6 @@ Gemeindenamen:
 – Lancié
 – Lantignié
 – Le Perréon
-120
-
 – Les Ardillats
 – Leynes
 – Marchampt
@@ -8458,9 +9883,6 @@ Beaujolais-Villages
 Beaune
 Bienvenues Bâtard-Montrachet
 Blagny
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Blagny Côte de Beaune
 Bonnes Mares
 Bourgogne
@@ -8468,6 +9890,10 @@ Bourgogne Aligoté
 Bourgogne oder Bourgogne Clairet,
 auch ergänzt durch den Bereichsnamen:
 – Côte Chalonnaise
+144
+
+Landwirtschaft
+
 – Côtes d’Auxerre
 – Hautes-Côtes de Beaune
 – Hautes-Côtes de Nuits
@@ -8506,9 +9932,6 @@ oder eine der folgendenen Angaben:
 – Chapelot
 – Pied d’Aloup
 – Côte de Bréchain
-
-0.916.026.81
-
 – Fourchaume
 – Côte de Fontenay
 – L’Homme mort
@@ -8517,6 +9940,9 @@ oder eine der folgendenen Angaben:
 – Chatains
 – Séchers
 – Beugnons
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 – Les Lys
 – Mélinots
 – Roncières
@@ -8556,9 +9982,6 @@ Chenas
 Chevalier-Montrachet
 Chiroubles
 Chorey-lès-Beaune
-121
-
-0.916.026.81
 Chorey-lès-Beaune Côte de Beaune
 Clos de la Roche
 Clos des Lambrays
@@ -8567,6 +9990,9 @@ Clos de Vougeot
 Clos Saint-Denis
 Corton
 Corton-Charlemagne
+
+0.916.026.81
+
 Côte de Beaune
 Côte de Beaune-Villages
 Côte de Brouilly
@@ -8605,10 +10031,6 @@ Mâcon, ergänzt durch den Gemeindenamen:
 – Cruzilles
 – Davayé
 – Fuissé
-122
-
-Landwirtschaft
-
 – Grévilly
 – Hurigny
 – Igé
@@ -8617,6 +10039,9 @@ Landwirtschaft
 – Leynes
 – Loché
 – Lugny
+145
+
+0.916.026.81
 – Milly-Lamartine
 – Montbellet
 – Peronne
@@ -8654,9 +10079,6 @@ Monthélie
 Monthélie Côte de Beaune
 Montrachet
 Morey-Saint-Denis
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Morgon
 Moulin-à-Vent
 Musigny
@@ -8664,6 +10086,11 @@ Nuits
 Nuits-Saint-Georges
 Pernand-Vergelesses
 Pernand-Vergelesses Côte de Beaune
+
+146
+
+Landwirtschaft
+
 Petit Chablis, auch ergänzt durch den
 Gemeindenamen:
 – Beine
@@ -8686,10 +10113,6 @@ Gemeindenamen:
 – Viviers
 Pommard
 Pouilly-Fuissé
-1.1.3.2
-
-0.916.026.81
-
 Pouilly-Loché
 Pouilly-Vinzelles
 Puligny-Montrachet
@@ -8715,8 +10138,15 @@ Savigny-lès-Beaune
 Savigny-lès-Beaune Côte de Beaune
 Tâche (La)
 Vin Fin de la Côte de Nuits
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Volnay
 Volnay Santenots
+1.1.3.2
+
+0.916.026.81
+
 Vosne-Romanée
 Vougeot
 
@@ -8743,28 +10173,24 @@ L’Etoile
 Macvin du Jura
 Savoie, ergänzt durch die Angabe:
 – Abymes
-
 – Apremont
 – Arbin
 – Ayze
 – Bergeron
 – Chautagne
+1.1.4.2
+
 – Chignin
 – Chignin Bergeron
 – Cruet
 – Frangy
 – Jongieux
 – Marignan
-123
-
-0.916.026.81
 – Marestel
 – Marin
 – Monterminod
 – Monthoux
 – Montmélian
-1.1.4.2
-
 – Ripaille
 – Saint-Jean de la Porte
 – Saint-Jeoire Prieuré
@@ -8796,6 +10222,14 @@ Côte Rôtie
 Coteaux de Die
 Coteaux de Pierrevert
 Coteaux du Tricastin
+
+– Chanay
+– Lagnieu
+– Machuraz
+– Manicle
+– Montagnieu
+– Virieu-le-Grand
+
 Côtes du Lubéron
 Côtes du Rhône
 Côtes du Rhône Villages
@@ -8806,19 +10240,11 @@ durch den Gemeindenamen:
 – Chusclan
 – Laudun
 – Rasteau
+147
+
+0.916.026.81
 – Roaix
 – Rochegude
-1.1.5.2
-
-Landwirtschaft
-
-– Chanay
-– Lagnieu
-– Machuraz
-– Manicle
-– Montagnieu
-– Virieu-le-Grand
-
 – Rousset-les-Vignes
 – Sablet
 – Saint-Gervais
@@ -8829,6 +10255,10 @@ Landwirtschaft
 – Vinsobres
 – Visan
 Côtes du Ventoux
+1.1.5.2
+
+Landwirtschaft
+
 Crozes-Hermitage
 Crozes Ermitage
 Die
@@ -8849,11 +10279,6 @@ Côtes du Vivarais, ergänzt durch den Namen des Gewächses:
 – Orgnac-l’Aven
 – Saint-Montant
 – Saint-Remèze
-
-124
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 1.1.6
 
 Provence und Korsika
@@ -8891,6 +10316,18 @@ Coteaux du Languedoc, auch ergänzt
 durch den Namen:
 – Cabrières
 – Coteaux de La Méjanelle
+148
+
+– Sartène
+– Porto Vecchio
+Coteaux d’Aix-en-Provence
+Les-Baux-de-Provence
+Coteaux Varois
+Côtes de Provence
+Palette
+Patrimonio
+Provence
+
 – Coteaux de Saint-Christol
 – Coteaux de Vérargues
 – La Clape
@@ -8903,25 +10340,15 @@ durch den Namen:
 – Saint-Georges-d’Orques
 – Saint-Saturnin
 – Vérargues
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Côtes du Roussillon
 Côtes du Roussillon Villages
 Côtes du Roussillon Villages
 Caramany
 Côtes du Roussillon Villages
 Latour de France
-
-0.916.026.81
-
-– Sartène
-– Porto Vecchio
-Coteaux d’Aix-en-Provence
-Les-Baux-de-Provence
-Coteaux Varois
-Côtes de Provence
-Palette
-Patrimonio
-Provence
-
 Côtes du Roussillon Villages
 Lesquerde
 Côtes du Roussillon Villages Tautavel
@@ -8933,6 +10360,10 @@ Gemeindenamen:
 – Adissan
 – Aspiran
 – Le Bosc
+1.1.7.2
+
+0.916.026.81
+
 – Cabrières
 – Ceyras
 – Fontès
@@ -8950,14 +10381,6 @@ Saint-Jean-de-Minervois
 Rivesaltes
 Roussillon
 Saint-Chinian
-
-125
-
-0.916.026.81
-
-1.1.7.2
-
-Landwirtschaft
 
 Vins délimités de qualité supérieure
 
@@ -8988,12 +10411,35 @@ Côtes de Montravel
 Floc de Gascogne
 1.1.8.2
 
+Gaillac
+Gaillac Premières Côtes
+Haut-Montravel
+Irouléguy
+Jurançon
+Madiran
+Marcillac
+Monbazillac
+Montravel
+Pacherenc du Vic-Bilh
+Pécharmant
+Rosette
+Saussignac
+
 Vins délimités de qualité supérieure
 
 Côtes de Brulhois
 Côtes de Saint-Mont
 Tursan
 Entraygues
+
+Estaing
+Fel
+Lavilledieu
+
+149
+
+0.916.026.81
+
 1.1.9
 
 Bordeaux
@@ -9017,25 +10463,6 @@ Côtes Canon-Fronsac
 Canon-Fronsac
 Côtes de Blaye
 Côtes de Bordeaux Saint-Macaire
-126
-
-Gaillac
-Gaillac Premières Côtes
-Haut-Montravel
-Irouléguy
-Jurançon
-Madiran
-Marcillac
-Monbazillac
-Montravel
-Pacherenc du Vic-Bilh
-Pécharmant
-Rosette
-Saussignac
-Estaing
-Fel
-Lavilledieu
-
 Côtes de Castillon
 Entre-Deux-Mers
 Entre-Deux-Mers Haut-Benauge
@@ -9051,9 +10478,6 @@ Margaux
 Médoc
 Montagne Saint-Emilion
 Moulis
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Moulis-en-Médoc
 Néac
 Pauillac
@@ -9065,6 +10489,11 @@ Premières Côtes de Bordeaux, ergänzt durch den Gemeindenamen:
 – Bassens
 – Baurech
 – Béguey
+
+150
+
+Landwirtschaft
+
 – Bouliac
 – Cadillac
 – Cambes
@@ -9080,10 +10509,6 @@ Premières Côtes de Bordeaux, ergänzt durch den Gemeindenamen:
 – Gabarnac
 – Haux
 – Latresne
-1.1.10
-
-0.916.026.81
-
 – Langoiran
 – Laroque
 – Le Tourne
@@ -9112,6 +10537,12 @@ Saint-Georges Saint-Emilion
 Saint-Julien
 Sauternes
 
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+1.1.10
+
+0.916.026.81
+
 Val de Loire
 
 1.1.10.1 Appellations d’origine contrôlées
@@ -9132,7 +10563,6 @@ den Gemeindenamen:
 – Beaulieu-sur Layon
 – Faye-d’Anjou
 – Rablay-sur-Layon
-
 – Rochefort-sur-Loire
 – Saint-Aubin-de-Luigné
 – Saint-Lambert-du-Lattay
@@ -9147,12 +10577,10 @@ den Gemeindenamen:
 – Aubinges
 – Menetou-Salon
 – Morogues
+
 – Parassy
 – Pigny
 – Quantilly
-127
-
-0.916.026.81
 – Saint-Céols
 – Soulangis
 – Vignoux-sous-les-Aix
@@ -9167,9 +10595,6 @@ Pouilly Fumé
 Quarts-de-Chaume
 Quincy
 Reuilly
-
-Landwirtschaft
-
 Sancerre
 Saint-Nicolas-de-Bourgueil
 Saumur
@@ -9195,9 +10620,8 @@ durch den Gemeindenamen:
 – Châteaugay
 – Corent
 – Madargues
-Fiefs-Vendéens, obligatorisch ergänzt durch den Namen:
-1.1.11
 
+Fiefs-Vendéens, obligatorisch ergänzt durch den Namen:
 – Brem
 – Mareuil
 – Pissotte
@@ -9207,7 +10631,14 @@ Haut Poitou
 Orléanais
 Saint-Pourçain
 Thouarsais
+151
+
+0.916.026.81
+
+Landwirtschaft
+
 Valençay
+1.1.11
 
 Cognac
 
@@ -9228,8 +10659,6 @@ Vin de pays de l’Ardailhou
 Vin de pays de l’Ardèche
 Vin de pays d’Argens
 Vin de pays de l’Ariège
-128
-
 Vin de pays de l’Aude
 Vin de pays de l’Aveyron
 Vin de pays des Balmes dauphinoises
@@ -9241,9 +10670,6 @@ Vin de pays des Bouches du Rhône
 Vin de pays du Bourbonnais
 Vin de pays de Cassan
 Vin de pays Catalans
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Vin de pays de Caux
 Vin de pays de Cessenon
 Vin de pays des Cévennes
@@ -9257,6 +10683,8 @@ Vin de pays des CharentesMaritimes
 Vin de pays du Cher
 Vin de pays de la cité de Carcassonne
 Vin de pays des collines de la Moure
+152
+
 Vin de pays des collines rhodaniennes
 Vin de pays du comté de Grignan
 Vin de pays du comté tolosan
@@ -9283,9 +10711,6 @@ Vin de pays des coteaux de Peyriac
 Vin de pays des coteaux des Baronnies
 Vin de pays des coteaux des
 Fenouillèdes
-
-0.916.026.81
-
 Vin de pays des coteaux du Cher et
 de l’Arnon
 Vin de pays des coteaux du
@@ -9295,6 +10720,9 @@ Vin de pays des coteaux du Littoral
 audois
 Vin de pays des coteaux du Pont du
 Gard
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Vin de pays des coteaux du Quercy
 Vin de pays des coteaux du Salagou
 Vin de pays des coteaux du Verdon
@@ -9333,9 +10761,6 @@ Vin de pays des Hautes-Pyrénées
 Vin de pays d’Hauterive
 Vin de pays d’Hauterive
 «Val d’Orbieu»
-129
-
-0.916.026.81
 Vin de pays d’Hauterive «Coteaux
 du Termenès»
 Vin de pays d’Hauterive «Côtes de
@@ -9344,6 +10769,9 @@ Vin de pays de la Haute-Saône
 Vin de pays de la Haute-Vienne
 Vin de pays de la haute vallée de
 l’Aude
+
+0.916.026.81
+
 Vin de pays de la haute vallée de
 l’Orb
 Vin de pays des hauts de Badens
@@ -9376,15 +10804,6 @@ Vin de pays de la Petite Crau
 Vin de pays de Pézenas
 Vin de pays de la principauté
 d’Orange
-
-B. Traditionelle Begriffe
-1er cru
-Premier cru
-1er cru classé
-130
-
-Landwirtschaft
-
 Vin de pays du Puy de Dôme
 Vin de pays des PyrénéesAtlantiques
 Vin de pays des Pyrénées-Orientales
@@ -9399,6 +10818,9 @@ Vin de pays de Seine et Marne
 Vin de pays du Tarn
 Vin de pays du Tarn et Garonne
 Vin de pays des Terroirs landais
+153
+
+0.916.026.81
 Vin de pays des Terroirs landais
 «Coteaux de Chalosse»
 Vin de pays des Terroirs landais
@@ -9412,23 +10834,11 @@ Vin de pays du Torgan
 Vin de pays d’Urfé
 Vin de pays du Val de Cesse
 Vin de pays du Val de Dagne
-Vin de pays du Val de Montferrand
-Vin de pays de la vallée du Paradis
-Vin de pays des vals d’Agly
-Vin de pays du Var
-Vin de pays du Vaucluse
-Vin de pays de la Vaunage
-Vin de pays de la Vendée
-Vin de pays de la Vicomté
-d’Aumelas
-Vin de pays de la Vienne
-Vin de pays de la Vistrenque
-Vin de pays de l’Yonne
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
+B. Traditionelle Begriffe
+1er cru
+Premier cru
+1er cru classé
 Premier cru classé
 1er grand cru classé
 Premier grand cru classé
@@ -9451,6 +10861,27 @@ Vendange tardive
 Vin de paille
 Vin de pays
 Vin délimité de qualité supérieure/V.D.Q.S.
+
+154
+
+Landwirtschaft
+
+Vin de pays du Val de Montferrand
+Vin de pays de la vallée du Paradis
+Vin de pays des vals d’Agly
+Vin de pays du Var
+Vin de pays du Vaucluse
+Vin de pays de la Vaunage
+Vin de pays de la Vendée
+Vin de pays de la Vicomté
+d’Aumelas
+Vin de pays de la Vienne
+Vin de pays de la Vistrenque
+Vin de pays de l’Yonne
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 
 III. Weine mit Ursprung im Königreich Spanien
 A. Geographische Angaben
@@ -9479,7 +10910,6 @@ Chacolí de Bizkaia-Bizkaiko
 Txakolína
 Chacoli de Getaria-Getariako
 Txakolína
-
 Cigales
 Conca de Barbera
 Condado de Huelva
@@ -9491,14 +10921,12 @@ Lanzarote
 Madrid
 Malaga
 Mancha
+
 Manzanilla-Sanlúcar de Barrameda
 Méntrida
 Monterrei
 Montilla-Moriles
 Navarra
-131
-
-0.916.026.81
 Palma
 Penedés
 Priorato
@@ -9510,9 +10938,6 @@ Rueda
 Somontano
 Tacoronte-Acentejo
 Tarragona
-
-Landwirtschaft
-
 Terra Alta
 Toro
 Utiel-Requena
@@ -9538,27 +10963,33 @@ Arona
 San Miguel de Abona
 1.2.2
 
+Granadilla de Abona
+Villa de Arico
+Fasnia
+
 Bestimmtes Anbaugebiet Alella
 
 Alella
 Argentona
 Cabrils
 Martorelles
+
 Masnou
 Mongat
 Montornés del Vallès
 Orrius
+155
+
+0.916.026.81
 Premià de Dalt
-1.2.3
-
-Granadilla de Abona
-Villa de Arico
-Fasnia
-
 Premià de Mar
 Roca del vallès
 San Fost de Campcentelles
 Santa Maria de Martorelles
+1.2.3
+
+Landwirtschaft
+
 Teia
 Tiana
 Vallromanes
@@ -9595,14 +11026,8 @@ Villena
 (b) La Marina
 Alcalali
 Beniarbeig
-
 Benichembla
 Benidoleig
-
-132
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Benimeli
 Benissa
 Benitachell
@@ -9613,37 +11038,9 @@ Gata de Gorgos
 Jalón
 Lliber
 Miraflor
+
 Murla
 Ondara
-1.2.4
-
-Higueruela
-Hoya Gonzalo
-Pétrola
-Villar de Chinchilla
-
-Bestimmtes Anbaugebiet Ampurdán-Costa Brava
-
-Agullana
-Aviñonet de Puigventós
-Boadella
-Cabanes
-Cadaqués
-Cantallops
-Capmany
-Colera
-Darnius
-Espolla
-Figueres
-Garriguella
-Jonquera
-Llançà
-Llers
-Masarach
-Mollet de Perelada
-Palau-Sabardera
-1.2.6
-
 Orba
 Parcent
 Pedreguer
@@ -9657,6 +11054,8 @@ Vall de Laguart
 Vergel
 Xabia
 
+1.2.4
+
 Bestimmtes Anbaugebiet Almansa
 
 Alpera
@@ -9666,11 +11065,41 @@ Chinchilla de Monte-Aragón
 Corral-Rubio
 1.2.5
 
-0.916.026.81
+Bestimmtes Anbaugebiet Ampurdán-Costa Brava
 
+Agullana
+Aviñonet de Puigventós
+Boadella
+156
+
+Higueruela
+Hoya Gonzalo
+Pétrola
+Villar de Chinchilla
+
+Cabanes
+Cadaqués
+Cantallops
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+Capmany
+Colera
+Darnius
+Espolla
+Figueres
+Garriguella
+Jonquera
+Llançà
+Llers
+Masarach
+Mollet de Perelada
+Palau-Sabardera
 Pau
 Pedret i Marsà
 Perelada
+1.2.6
+
 Pont de Molins
 Port-Bou
 Port de la Selva
@@ -9694,26 +11123,22 @@ Borrenes
 Cabañas Raras
 Cacabelos
 Camponaraya
-
 Carracedelo
 Carucedo
 Castropodame
 Congosto
 Corullón
 Cubillos del Sil
-133
+1.2.7
 
 0.916.026.81
+
 Fresnedo
 Molinaseca
 Noceda
 Ponferrada
 Priaranza
 Puente de Domingo Flórez
-1.2.7
-
-Landwirtschaft
-
 Sancedo
 Toral de los Vados
 Vega de Espinareda
@@ -9728,27 +11153,27 @@ Santa María del Camí
 Sancellas
 Santa Eugenia
 1.2.8
-
-Bestimmtes Anbaugebiet Bullas
-
 Bullas
 Cehegín
 Mula
 Ricote
 1.2.9
+Abanto
+Acered
+Alarba
 
+Bestimmtes Anbaugebiet Bullas
 Calasparra
 Caravaca
 Moratalla
 Lorca
 Bestimmtes Anbaugebiet Calatayud
-
-Abanto
-Acered
-Alarba
 Alhama de Aragón
 Aniñón
 Ateca
+157
+
+0.916.026.81
 Belmonte de Gracián
 Bubierca
 Calatayud
@@ -9763,69 +11188,10 @@ Godojos
 Ibdes
 Maluenda
 Mara
-1.2.10
-
-Bestimmtes Anbaugebiet Campo de Borja
-
-Agón
-Ainzón
-Alberite de San Juan
-Albeta
-134
-
 Miedes
 Monterde
 Montón
-Morata de Jiloca
-Moros
-Munébrega
-Nuévalos
-Olvés
-Orera
-Paracuellos de Jiloca
-Ruesca
-Sediles
-Terrer
-Torralba de Ribota
-Torrijo de la Cañada
-Valtorres
-Villalba del Perejil
-Villalengua
-Villaroya de la Sierra
-Viñuela
-Ambel
-Bisimbre
-Borja
-Bulbuente
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Bureta
-Buste
-Fuendejalón
-Magallón
-1.2.11
-
-Rocafort de Queralt
-Sarral
-Senan
-Solivella
-Vallclara
-Vilaverd
-Vimbodí
-
-Bestimmtes Anbaugebiet Condado de Huelva
-
-Almonte
-Beas
-Bollullos del Condado
-Bonares
-Chucena
-Hinojos
-Lucena del Puerto
-Manzanilla
-Moguer
-1.2.15
+1.2.10
 
 Mucientes
 Quintanilla de Trigueros
@@ -9837,13 +11203,7 @@ Valoria la Buena
 Bestimmtes Anbaugebiet Conca de Barbera
 
 Barberà de la Conca
-Blancafort
-Conesa
-Forés
-Espluga de Francolí
-Montblanc
-Pira
-1.2.14
+158
 
 Encinacorba
 Longares
@@ -9863,6 +11223,10 @@ Dueñas
 Fuensaldaña
 1.2.13
 
+Bureta
+Buste
+Fuendejalón
+Magallón
 Maleján
 Pozuelo de Aragón
 Tabuenca
@@ -9878,6 +11242,70 @@ Alpartir
 Cariñena
 Cosuenda
 1.2.12
+
+Morata de Jiloca
+Moros
+Munébrega
+Nuévalos
+Olvés
+Orera
+Paracuellos de Jiloca
+Ruesca
+Sediles
+Terrer
+Torralba de Ribota
+Torrijo de la Cañada
+Valtorres
+Villalba del Perejil
+Villalengua
+Villaroya de la Sierra
+Viñuela
+
+Bestimmtes Anbaugebiet Campo de Borja
+
+Agón
+Ainzón
+Alberite de San Juan
+Albeta
+Ambel
+Bisimbre
+Borja
+Bulbuente
+1.2.11
+
+Landwirtschaft
+
+Blancafort
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+Conesa
+Forés
+Espluga de Francolí
+Montblanc
+Pira
+Rocafort de Queralt
+1.2.14
+
+Sarral
+Senan
+Solivella
+Vallclara
+Vilaverd
+Vimbodí
+
+Bestimmtes Anbaugebiet Condado de Huelva
+
+Almonte
+Beas
+Bollullos del Condado
+Bonares
+Chucena
+Hinojos
+Lucena del Puerto
+Manzanilla
+Moguer
+1.2.15
 
 0.916.026.81
 
@@ -9900,22 +11328,13 @@ Lleida
 b)
 
 Bereich Artesa
-135
-
-0.916.026.81
-
-Landwirtschaft
-
 Alòs de Balaguer
 Artesa de Segre
 Foradada
 Penelles
 Preixens
+
 c)
-
-d)
-
-1.2.16
 
 Bereich Valle del Rio Corb
 Belianes
@@ -9951,10 +11370,16 @@ La Pobla de Cérvoles
 Tarrés
 Vinaixa
 
-Bestimmtes Anbaugebiet Chacolí de Bizkaia / Bizkaiko Txakolína
+d)
 
+1.2.16
 Bakio
+
+Bestimmtes Anbaugebiet Chacolí de Bizkaia / Bizkaiko Txakolína
 Balmaseda
+159
+
+0.916.026.81
 Barakaldo
 Derio
 Durango
@@ -9969,14 +11394,11 @@ Gordexola
 Gueñes
 Larrabetzu
 Lezama
-1.2.17
-Aia
-Getaria
-Zarautz
-
-136
-
 Lekeitio
+1.2.17
+
+Landwirtschaft
+
 Markina
 Mendata
 Mendexa
@@ -9994,11 +11416,10 @@ Zaratamo
 
 Bestimmtes Anbaugebiet Chacolí de Getaria / Getariako Txakolína
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+Aia
+Getaria
+Zarautz
 1.2.18
-
-0.916.026.81
 
 Bestimmtes Anbaugebiet El Hierro
 
@@ -10024,6 +11445,8 @@ Hellin
 Jumilla
 1.2.21
 
+160
+
 Montealegre del Castillo
 Ontur
 Tobarra
@@ -10041,11 +11464,13 @@ Rota
 Sanlucar de Barrameda
 Trebujena
 
+Bestimmtes Anbaugebiet Málaga
+
 Tías
 Tinajo
 Yaiza
 
-Bestimmtes Anbaugebiet Málaga
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 Alameda
 Alcaucin
@@ -10068,12 +11493,15 @@ Canillas del Aceituno
 Casabermeja
 Casares
 Colmenar
-
 Cómares
 Competa
 Cuevas de San Marcos
 Cuevas Bajas
 Cutar
+1.2.23
+
+0.916.026.81
+
 Estepona
 Frigiliana
 Fuente Piedra
@@ -10090,16 +11518,11 @@ Riogordo
 Salares
 Sayalonga
 Sedella
-137
-
-0.916.026.81
 Sierra de Yeguas
 Torrox
 Totalán
 Velez-Málaga
 Villanueva del Trabuco
-1.2.23
-
 Villanueva de Tapia
 Villanueva del Rosario
 Villanueva de Algaidas
@@ -10126,6 +11549,7 @@ Almonacid de Toledo
 Arenas de San Juan
 Argamasilla de Alba
 Argamasilla de Calatrava
+
 Atalaya del Cañavate
 Ballesteros de Calatrava
 Barajas de Melo
@@ -10145,12 +11569,11 @@ Carríon de Calatrava
 Carrizosa
 Casas de Fernando Alonso
 Casas de Haro
+161
+
+0.916.026.81
 Casas de los Pinos
 Casas de Benitez
-138
-
-Landwirtschaft
-
 Casas de Guijarro
 Castellar de Santiago
 Castillo de Garcimuñoz
@@ -10191,14 +11614,15 @@ Manzaneque
 Marjaliza
 Mascaraque
 Membrilla
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Mesas
 Miguel Esteban
 Miguelturra
 Minaya
 Monreal del Llano
+162
+
+Landwirtschaft
+
 Montalbanejo
 Montalvos
 Montiel
@@ -10241,14 +11665,14 @@ San Clemente
 Santa Cruz de la Zarza
 Santa Maria de los Llanos
 Santa Cruz de los Cañamos
-
-0.916.026.81
-
 Santa Maria del Campo
 Sisante
 Socuéllamos
 Solana
 Sonseca con Casalgordo
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Tarancón
 Tarazona de la Mancha
 Tembleque
@@ -10275,6 +11699,10 @@ Villahermosa
 Villamanrique
 Villamayor de Calatrava
 Villamayor de Santiago
+1.2.24
+
+0.916.026.81
+
 Villaminaya
 Villamuelas
 Villanueva de Alcardete
@@ -10291,60 +11719,11 @@ Villarejo de Fuentes
 Villares del Saz
 Villarrobledo
 Villarrubia de Santiago
-139
-
-0.916.026.81
 Villarrubia de los Ojos
 Villarrubio
 Villarta de San Juan
 Villasequilla de Yepes
 Villatobas
-1.2.24
-
-Bestimmtes Anbaugebiet Navarra
-
-(a) Bereich Ribera Baja
-140
-
-Lominchar
-Lucillos
-Maqueda
-Mentrida-Montearagón
-Nombela
-Novés
-Otero
-Palomeque
-Paredes
-Paredas de Escalona
-Pelahustán
-Portillo
-Real de San Vincente
-Recas
-Rielves
-Santa Olalla
-Santa Cruz del Retamar
-Torre de Esteban Hambrán
-Torrijos
-Val de Santo Domingo
-Valmojado
-Ventas de Retamosa
-Villamiel
-Viso
-Yunclillos
-
-Bestimmtes Anbaugebiet Montilla-Moriles
-
-Aguilar de la Frontera
-Baena
-Cabra
-Castro del Rio
-Doña Mencia
-Espejo
-Fernán-Nuñez
-Lucena
-Montalbán
-1.2.26
-
 Villaverde y Pasaconsol
 Yebénes
 Yepes
@@ -10371,13 +11750,56 @@ Cerralbos
 Chozas de Canales
 Domingo Pérez
 Escalona
+
 Escalonilla
 Fuensalida
 Gerindote
 Hinojosa de San Vincente
 Hormigos
 Huecas
+Lominchar
+Lucillos
+Maqueda
+Mentrida-Montearagón
+Nombela
+Novés
+Otero
+Palomeque
+Paredes
+Paredas de Escalona
+Pelahustán
+Portillo
+Real de San Vincente
+163
+
+0.916.026.81
+Recas
+Rielves
+Santa Olalla
+Santa Cruz del Retamar
+Torre de Esteban Hambrán
+Torrijos
 1.2.25
+
+Val de Santo Domingo
+Valmojado
+Ventas de Retamosa
+Villamiel
+Viso
+Yunclillos
+
+Bestimmtes Anbaugebiet Montilla-Moriles
+
+Aguilar de la Frontera
+Baena
+Cabra
+Castro del Rio
+Doña Mencia
+Espejo
+Fernán-Nuñez
+Lucena
+Montalbán
+1.2.26
 
 Landwirtschaft
 
@@ -10390,8 +11812,9 @@ Puente Genil
 Rambla
 Santaella
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+Bestimmtes Anbaugebiet Navarra
 
+(a) Bereich Ribera Baja
 Ablitas
 Arguedas
 Barillas
@@ -10399,8 +11822,6 @@ Cascante
 Castejón
 Cintruénigo
 Corella
-
-0.916.026.81
 
 Fitero
 Monteagudo
@@ -10443,19 +11864,27 @@ Aberin
 Allo
 Arcos
 Arellano
+
 Arróniz
 Ayeguí
 Barbarín
 Busto
+
+164
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
 Desojo
 Discastillo
 Espronceda
 Estella
-
 Igúzquiza
 Lazagurria
 Luquín
 Mendaza
+
 Morentin
 Oteiza de la Solana
 Sansol
@@ -10477,9 +11906,9 @@ Enériz
 Garinoain
 Guirguillano
 Legarda
-
 Leoz
 Mañeru
+
 Mendigorria
 Muruzábal
 Obanos
@@ -10489,11 +11918,10 @@ Puente la Reina
 Pueyo
 Tiebas-Muruarte de Reta
 Tirapu
-141
-
-0.916.026.81
 Ucar
 Unzué
+Uterga
+
 (e) Bereich Baja Montaña
 Aibar
 Aoiz
@@ -10503,9 +11931,6 @@ Ezprogui
 Gallipienzo
 Javier
 Leache
-1.2.27
-
-Uterga
 
 Lerga
 Llédena
@@ -10514,6 +11939,8 @@ Sada
 San Martin de Unx
 Sanguesa
 Ujué
+
+1.2.27
 
 Bestimmtes Anbaugebiet Penedès
 
@@ -10530,6 +11957,7 @@ Cabanyas
 Cabrera d’Igualada
 Calafell
 Canyelles
+
 Castellet i Gornal
 Castellvi Rosanes
 Castellvi de la Marca
@@ -10543,17 +11971,15 @@ Gelida
 Granada
 Hostalets de Pierola
 Llacuna
+165
+
+0.916.026.81
 Llorenç del Penedès
 Martorell
 Mascefa
 Mediona
 Montmell
 Olèrdola
-
-142
-
-Landwirtschaft
-
 Olesa de Bonesvalls
 Olivella
 Pacs del Penedès
@@ -10567,6 +11993,42 @@ Sant Quinti de Mediona
 Sant Sadurni d’Anoia
 Sant Cugat Sesgarrigues
 Sant Esteve Sesrovires
+
+1.2.28
+
+a)
+
+Porrerá
+Torroja del Priorat
+Vilella Alta
+Vilella Baixa
+
+Bestimmtes Anbaugebiet Rias Baixas
+Bereich Val do Salnés
+Caldas de Reis
+Cambados
+Meaño
+Meis
+Portas
+
+b)
+
+Bereich Condado do Tea
+A Cañiza
+Arbo
+As Neves
+Crecente
+Salvaterra de Miño
+
+c)
+
+Bereich O Rosal
+O Rosal
+Tomiño
+Tui
+
+166
+
 Sant Jaume dels Domenys
 Santa Margarida i els Monjos
 Santa Fe del Penedès
@@ -10586,10 +12048,6 @@ Vilafranca del Penedès
 Vilanova i la Geltrú
 Viloví
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-1.2.28
-
 Bestimmtes Anbaugebiet Priorato
 
 Bellmunt del Priorat
@@ -10598,32 +12056,17 @@ Lloà
 Morera de Montsant
 Poboleda
 1.2.29
-a)
 
-Bereich Val do Salnés
-Caldas de Reis
-Cambados
-Meaño
-Meis
-Portas
-Bereich Condado do Tea
-A Cañiza
-Arbo
-As Neves
-Crecente
-Salvaterra de Miño
-
-c)
-
-Bereich O Rosal
-O Rosal
-Tomiño
-Tui
+Landwirtschaft
 
 Ribadumia
 Sanxenxo
 Vilanova de Arousa
 Villagracia de Arousa
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+1.2.30
 
 Bestimmtes Anbaugebiet Ribeiro
 
@@ -10633,17 +12076,6 @@ Carballeda de Avia
 Castrelo de Miño
 Cenlle
 1.2.31
-
-Porrerá
-Torroja del Priorat
-Vilella Alta
-Vilella Baixa
-
-Bestimmtes Anbaugebiet Rias Baixas
-
-b)
-
-1.2.30
 
 0.916.026.81
 
@@ -10666,7 +12098,6 @@ Boada de Roa
 Bocos de Duero
 Burgo de Osma
 Caleruega
-
 Campillo de Aranda
 Canalejas de Peñafiel
 Castillejo de Robledo
@@ -10679,9 +12110,6 @@ Fresnilla de las Dueñas
 Fuentecén
 Fuentelcésped
 Fuentelisendo
-143
-
-0.916.026.81
 Fuentemolinos
 Fuentenebro
 Fuentespina
@@ -10697,6 +12125,7 @@ Hoyales de Roa
 Langa de Duero
 Mambrilla de Castrejón
 Manzanillo
+
 Milagros
 Miño de san Esteban
 Montejo de la Vega de la Zerrezuela
@@ -10714,15 +12143,6 @@ Piñel de Abajo
 Piñel de Arriba
 Quemada
 Quintana del Pidio
-1.2.32
-a)
-
-b)
-
-144
-
-Landwirtschaft
-
 Quintanamanvirgo
 Quintanilla de Onésimo
 Quintanilla de Arriba
@@ -10745,11 +12165,23 @@ Valbuena de Duero
 Valcabado de Roa
 Valdeande
 Valdearcos de la Vega
+167
+
+0.916.026.81
 Valdezate
 Vid
 Villaescusa de Roa
 Villalba de Duero
 Villalbilla de Gumiel
+1.2.32
+a)
+
+b)
+
+168
+
+Landwirtschaft
+
 Villatuelda
 Villaverde de Montejo
 Villovela de Esgueva
@@ -10779,15 +12211,7 @@ Yécora
 
 Bereich Rioja Alta
 Abalos
-
 Alesón
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-c)
-
-0.916.026.81
-
 Alesanco
 Anguciana
 Arenzana de Arriba
@@ -10814,6 +12238,7 @@ Cidamón
 Cihuri
 Cirueña
 Cordovín
+
 Cuzcurrita de Rio Tirón
 Daroca de Rioja
 Entrena
@@ -10825,7 +12250,6 @@ Galbárruli
 Gimileo
 Haro
 Herramélluri
-
 Hervias
 Hormilleja
 Hormilla
@@ -10843,6 +12267,15 @@ Ochándurí
 Ollaurí
 Rodezno
 Sajazarra
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+c)
+
+1.2.33
+
+0.916.026.81
+
 San Millán de Yécora
 San Torcuato
 San Vicente de la Sonsierra
@@ -10853,6 +12286,7 @@ Sorzano
 Sotés
 Tirgo
 Tormantos
+
 Torrecilla Sobre Alesanco
 Torremontalbo
 Treviana
@@ -10874,7 +12308,6 @@ Aldeanueva de Ebro
 Alfaro
 Andosilla
 Aras
-
 Arnedo
 Arrúbal
 Ausejo
@@ -10884,14 +12317,12 @@ Bargota
 Bergasa
 Bergasilla
 Calahorra
-145
-
-0.916.026.81
 Cervera del rio alhama
 Clavijo
 Corera
 Cornago
 Galilea
+
 Grávalos
 Herce
 Igea
@@ -10901,8 +12332,6 @@ Mendavia
 Molinos de Ocón
 Murillo del Rio Leza
 Nalda
-1.2.33
-
 Ocón
 Pradejón
 Quel
@@ -10931,6 +12360,7 @@ Blasconuño de Matacabras
 Bobadilla del Campo
 Bócigas
 Brahojos de Medina
+
 Campillo
 Carpio del Campo
 Castrejón
@@ -10942,6 +12372,9 @@ Fresno el Viejo
 Fuente Olmedo
 Fuente de Santa Cruz
 Fuente el sol
+169
+
+0.916.026.81
 Gomeznarro
 Hornillos
 Juarros de Voltoya
@@ -10951,10 +12384,6 @@ Madrigal de las Altas Torres
 Matapozuelos
 Medina del Campo
 Mojados
-146
-
-Landwirtschaft
-
 Montejo de Arévalo
 Montuenga
 Moraleja de Coca
@@ -10971,6 +12400,8 @@ Pozáldez
 Puras
 Ramiro
 Rapariegos
+1.2.34
+
 Rodilana
 Rubi de bracamonte
 Rueda
@@ -10986,51 +12417,11 @@ San Vicente del Palacio
 Torrecilla de la Orden
 Torrecilla de la Abadesa
 Torecilla del Valle
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 Tolocirio
 Valdestillas
 Velascalvaro
 Ventosa de la Cuesta
 Villafranca de Duero
-1.2.34
-
-Fonz
-Grado
-
-a)
-
-Graus
-Hoz y Costean
-Ibieca
-Ilche
-Laluenga
-Laperdiguera
-Lascellas-Ponzano
-Naval
-Olvena
-Peralta de Alcofea
-Peraltilla
-Perarrúa
-Pertusa
-Pozán de Vero
-Puebla de Castro
-Salas Altas
-Salas Bajas
-Santa Maria Dulcis
-Secastilla
-Siétamo
-Torres de Alcanadre
-
-Bestimmtes Anbaugebiet Tacoronte-Acentejo
-
-El Sauzal
-Matanza de Acentejo
-Victoria de Acentejo
-Laguna
-1.2.36
-
 Villagonzalo de Coca
 Villanueva de Duero
 Villaverde de Medina
@@ -11058,10 +12449,50 @@ Castillazuelo
 Colungo
 Estada
 Estadilla
+170
 
-1.2.35
+Landwirtschaft
+
+Fonz
+Grado
+Graus
+Hoz y Costean
+Ibieca
+Ilche
+Laluenga
+Laperdiguera
+Lascellas-Ponzano
+Naval
+Olvena
+Peralta de Alcofea
+Peraltilla
+Perarrúa
+Pertusa
+Pozán de Vero
+Puebla de Castro
+Salas Altas
+Salas Bajas
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+Santa Maria Dulcis
 
 0.916.026.81
+
+Siétamo
+Torres de Alcanadre
+
+Secastilla
+1.2.35
+
+Bestimmtes Anbaugebiet Tacoronte-Acentejo
+
+El Sauzal
+Matanza de Acentejo
+Victoria de Acentejo
+Laguna
+1.2.36
+a)
 
 Santa Úrsula
 Tacoronte
@@ -11077,7 +12508,6 @@ Almoster
 Altafulla
 Argentera
 Ascó
-
 Benisanet
 Borges del Camp
 Botarell
@@ -11086,12 +12516,34 @@ Cabra del Camp
 Cambrils
 Castellvell del Camp
 Catllar
-147
+Colldejou
+Constantí
+Cornudella
+Duesaigües
+Figuerola del Camp
+Garcia
+Garidells
+Ginestar
+Masó
+Masllorens
+Maspujols
+Milà
+Miraver
+Montbrió del Camp
+Montferrí
+Mont-roig
+Mora d’Ebre
+Mora la Nova
+Morell
 
-0.916.026.81
-
-Landwirtschaft
-
+Nou de Gaià
+Nulles
+Pallaresos
+Perafort
+Pla da Santa María
+Pobla de Montornès
+Pobla de Mafumet
+Puigpelat
 Renau
 Reus
 Riera de Gaià
@@ -11119,33 +12571,10 @@ Vilaseca i Salou
 Vinebre
 Vinyols i els Arcs
 
-Colldejou
-Constantí
-Cornudella
-Duesaigües
-Figuerola del Camp
-Garcia
-Garidells
-Ginestar
-Masó
-Masllorens
-Maspujols
-Milà
-Miraver
-Montbrió del Camp
-Montferrí
-Mont-roig
-Mora d’Ebre
-Mora la Nova
-Morell
-Nou de Gaià
-Nulles
-Pallaresos
-Perafort
-Pla da Santa María
-Pobla de Montornès
-Pobla de Mafumet
-Puigpelat
+171
+
+0.916.026.81
+
 b)
 
 1.2.37
@@ -11155,47 +12584,6 @@ Cabassers
 Capçanes
 Figuera
 Guiamets, Els, Marçà
-Bestimmtes Anbaugebiet Terra Alta
-
-Arnés
-Batea
-Bot Pinell de Brai
-Caseres
-Corbera de Terra Alta
-1.2.38
-
-Fatarella, Gandesa
-Horta de Sant Joan
-Pobla de Massalauca
-Prat de Comte
-Vilalba dels Arcs
-
-Bestimmtes Anbaugebiet Toro
-
-Argujillo
-Bóveda de Toro
-Morales de Toro
-Pego
-Peleagonzalo
-148
-
-Masroig
-Pradell
-Torre de Fontaubella
-
-Piñero
-San Román de Hornija
-San Miguel de la Ribera
-Sanzoles
-Toro
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Valdefinjas
-Venialbo
-1.2.39
-
-b)
 
 Santa Cruz de Mudela
 Torrenueva
@@ -11208,7 +12596,8 @@ Caudete de las Fuentes
 Fuenterrobles
 Requena
 Sieteaguas
-a)
+
+172
 
 Petín
 Rúa
@@ -11235,6 +12624,11 @@ Carballeda de Valdeorras
 Laroco
 1.2.41
 
+San Miguel de la Ribera
+Sanzoles
+Toro
+Valdefinjas
+Venialbo
 Villabuena del Puente
 Villafranca de Duero
 
@@ -11246,12 +12640,66 @@ Fuenterrobles
 Siete Aguas
 1.2.40
 
-0.916.026.81
+Fatarella, Gandesa
+Horta de Sant Joan
+Pobla de Massalauca
+Prat de Comte
+Vilalba dels Arcs
+
+Bestimmtes Anbaugebiet Toro
+
+Argujillo
+Bóveda de Toro
+Morales de Toro
+Pego
+Peleagonzalo
+Piñero
+San Román de Hornija
+1.2.39
+
+Masroig
+Pradell
+Torre de Fontaubella
+
+Bestimmtes Anbaugebiet Terra Alta
+
+Arnés
+Batea
+Bot Pinell de Brai
+Caseres
+Corbera de Terra Alta
+1.2.38
+
+Landwirtschaft
+
+Sinarcas
+Utiel
+Venta del Moro
+Villargordo del Cabriel
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+a)
+
+b)
+
+c)
+
+d)
+
+1.2.43
 
 Bereich Alto Turia
 Alpuente
 Aras de Alpuente
 Chelva
+
+0.916.026.81
+
+La Yesa
+Titaguas
+Tuéjar
+
 Bereich Valentino
 Alborache
 Alcublas
@@ -11267,14 +12715,6 @@ Estivella
 Gestalgar
 Godelleta
 
-Sinarcas
-Utiel
-Venta del Moro
-Villargordo del Cabriel
-
-La Yesa
-Titaguas
-Tuéjar
 Higueruelas
 Lliria
 Losa del Obispo
@@ -11287,17 +12727,6 @@ Real de Montroy
 Turís
 Villamarxant
 Villar del Arzobispo
-
-149
-
-0.916.026.81
-c)
-
-d)
-
-1.2.43
-
-Landwirtschaft
 
 Bereich Moscatel de Valencia
 Catadau
@@ -11350,6 +12779,12 @@ Vallada
 Bestimmtes Anbaugebiet Valle de Güimar
 
 Arafo
+173
+
+0.916.026.81
+
+Landwirtschaft
+
 Candelaria
 Güimar
 1.2.44
@@ -11362,7 +12797,11 @@ Los Realejos
 1.2.45
 a)
 
-150
+b)
+
+c)
+
+1.2.46
 
 Bestimmtes Anbaugebiet Vinos de Madrid
 Bereich Arganda
@@ -11375,35 +12814,10 @@ Carabaña
 Chinchón
 Colmenar de Oreja
 Fuentidueña de Tajo
-
 Getafe
 Loeches
 Mejorada del Campo
 Morata de Tajuña
-Orusco
-Perales de Tajuña
-Pezuela de las Torres
-Pozuelo del Rey
-Tielmes
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-b)
-
-c)
-
-1.2.46
-
-Titulcia
-Valdaracete
-Valdelaguna
-Valdilecha
-
-Villaconejos
-Villamanrique de Tajo
-Villar del Olmo
-Villarejo de Salvanés
-
 Bereich Navalcarnero
 Álamo
 Aldea del Fresno
@@ -11415,6 +12829,12 @@ Griñón
 Humanes de Madrid
 Moraleja de Enmedio
 Móstoles
+Bereich San Martín del Valdeiglesias
+Cadalso de los Vidrios
+Cenicientos
+Chapinería
+Colmenar de Arroyo
+Navas del Rey
 
 Navalcarnero
 Parla
@@ -11425,13 +12845,6 @@ Villamanta
 Villamantilla
 Villanueva de la Cañada
 Villaviciosa de Odón
-
-Bereich San Martín del Valdeiglesias
-Cadalso de los Vidrios
-Cenicientos
-Chapinería
-Colmenar de Arroyo
-Navas del Rey
 
 Pelayos de la Presa
 Rozas de Puerto Real
@@ -11444,15 +12857,33 @@ San Juan de la Rambla
 La Guancha
 Icod de los vinos
 Garachico
+174
+
+Orusco
+Perales de Tajuña
+Pezuela de las Torres
+Pozuelo del Rey
+Tielmes
+Titulcia
+Valdaracete
+Valdelaguna
+Valdilecha
+Villaconejos
+Villamanrique de Tajo
+Villar del Olmo
+Villarejo de Salvanés
+
 Los Silos
-1.2.47
-
-0.916.026.81
-
 Buenavista del Norte
 El Tanque
 Santiago del Teide
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
 Guía de Isora
+1.2.47
 
 Bestimmtes Anbaugebiet Yecla
 
@@ -11474,9 +12905,9 @@ Gálvez
 La Gomera
 Gran Canaria-El Monte
 Manchuela
-
 Matanegra
 Medina del Campo
+
 Montánchez
 Plà i Llevant de Mallorca
 Pozohondo
@@ -11488,14 +12919,8 @@ Sierra de Alcaraz
 Tierra de Barros
 Tierra del Vino de Zamora
 Tierra Baja de Aragón
-151
-
-0.916.026.81
 Valdejalón
 Valdevimbre-Los Oteros
-
-Landwirtschaft
-
 Valle del Cinca
 Valle del Miño-Ourense
 
@@ -11517,6 +12942,10 @@ Raya
 Vendimia temprana
 Vendimia seleccionada
 Vino de la Tierra
+
+175
+
+0.916.026.81
 
 IV. Weine mit Ursprung in der Griechischen Republik
 A. Geographische Angaben
@@ -11549,12 +12978,6 @@ Namen der bestimmten Anbaugebiete
 Σαντορινη (Santorin)
 ∆αϕνες (Dafnes)
 Ροδος (Rhodos)
-152
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
 Ναουσα (Naoussa)
 Κεϕαλληνιας (Kephallonia)
 Ραψανη (Rapsani)
@@ -11584,6 +13007,14 @@ Tafelweine
 Μεσογειων (Messoghion)
 Κρωπιας (Kropias)
 Κορωπιου (Koropiou)
+176
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
 Μαρκοπουλου (Markopoulou)
 Μεγαρων (Megaron)
 Παιανιας (Peanias)
@@ -11609,9 +13040,6 @@ Tafelweine
 Τοπικος οινος Πλαγιες Βερτισκου (Vertiskos)
 Ηρακλειωτικος τοπικος οινος (Heraklion)
 Λασιθιωτικος τοπικος οινος (Lasithi)
-153
-
-0.916.026.81
 Πελοποννησιακος τοπικος οινος (Peloponnes)
 Μεσσηνιακος τοπικος οινος (Messenien)
 Μακεδονικος τοπικος οινος (Makedonien)
@@ -11636,6 +13064,12 @@ Tafelweine
 Τοπικος οινος πλαγιων Πετρωτου (Petrotos)
 Τοπικος οινος Γερανιων (Gerania)
 Παλληνιωτικος τοπικος οινος (Pallini)
+177
+
+0.916.026.81
+
+Landwirtschaft
+
 Αττικος τοπικος οινος (Attika)
 Αγοριανος τοπικος οινος (Agorianos)
 Τοπικος οινος Κοιλαδας ΑταλαντηςAtalanti)
@@ -11659,14 +13093,6 @@ Tafelweine
 Τοπικος οινος Θαψανων (Thapsanon)
 Σιατιστινος τοπικος οινος (Siatistia)
 Τοπικος οινος Ριτσωνας Αυλιδος (Ritsona Avlidos)
-154
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
 Τοπικος οινος Λετρινων (Letrina)
 Τοπικος οινος Τεγεας (Tegea)
 Αιγαιοπελαγιτικος τοπικος οινος η (Ägäische Inseln)
@@ -11687,10 +13113,18 @@ Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 B. Traditionelle Begriffe
 Ονοµασια προελευσεως ελεγχοµενη (Kontrollierte Ursprungsbezeichnung)
 Ονοµασια προελευσεως ανωτερας ποιοτητας
-(Ursprungsbezeichnung von
+(Ursprungsbezeichnung
 höherer Qualität)
 Ονοµασια κατα παραδοση Ρετσινα (Traditionelle Bezeichnung Retsina)
-Ονοµασια κατα παραδοση Βερντεα Ζακυνθου (Traditionelle Bezeichnung
+178
+
+von
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Ονοµασια κατα παραδοση Βερντεα Ζακυνθου
 Verdea Zante)
 Τοπικος οινος (Landwein)
 απο διαλεκτους αµπελωνες («grand cru»)
@@ -11701,7 +13135,11 @@ Verdea Zante)
 Αµπελωνες (Ampelones)
 Οινος φυσικως γλυκυς («vin doux naturel»)
 
-155
+Bezeichnung
+
+(Traditionelle
+
+179
 
 0.916.026.81
 
@@ -11781,7 +13219,7 @@ Colli tortonesi
 Colline novaresi
 Colline saluzzesi
 
-156
+180
 
 Coste della Sesia
 Diano d’Alba
@@ -11902,7 +13340,7 @@ Garda
 Lessini Durello
 Lison Pramaggiore
 Lugana
-157
+181
 
 0.916.026.81
 Montello
@@ -11935,7 +13373,7 @@ Carmignano
 Chianti
 Chianti classico
 Colli Apuani
-158
+182
 
 Finale
 Finalese
@@ -12102,7 +13540,7 @@ Abruzzo
 Abruzzo Colline teramane
 Controguerra
 Molise
-159
+183
 
 0.916.026.81
 1.2.14
@@ -12186,7 +13624,7 @@ Donnici
 Lamezia
 Melissa
 
-160
+184
 
 Kalabrien
 Pollino
@@ -12294,7 +13732,7 @@ Locride
 Palizzi
 Pellaro
 Scilla
-161
+185
 
 0.916.026.81
 Val di Neto
@@ -12378,7 +13816,7 @@ Molise
 Osco
 Rotae
 Terre degli Osci
-162
+186
 
 Pavia
 Quistello
@@ -12481,7 +13919,7 @@ Veneto
 Veneto orientale
 Verona
 Veronese
-163
+187
 
 0.916.026.81
 
@@ -12515,7 +13953,7 @@ Vin Santo Occhio di Pernice
 Vin Santo
 Vino nobile
 
-164
+188
 
 Landwirtschaft
 
@@ -12580,7 +14018,7 @@ Marque nationale Appellation contrôlée / AC
 Premier cru
 Landwein
 
-165
+189
 
 0.916.026.81
 
@@ -12641,7 +14079,7 @@ Meda
 Sabrosa
 Vila Real
 
-166
+190
 
 Bestimmtes Anbaugebiet Douro
 
@@ -12744,7 +14182,7 @@ Ruby
 Tawny
 Vintage
 
-167
+191
 
 0.916.026.81
 
@@ -12766,7 +14204,7 @@ Welsh Counties
 B. Traditionelle Angaben
 Regional wine
 
-168
+192
 
 Landwirtschaft
 
@@ -12850,7 +14288,7 @@ Hansagweg
 Heideboden
 Henneberg
 Herrnjoch
-169
+193
 
 0.916.026.81
 
@@ -12936,7 +14374,7 @@ Gaisrücken
 Goldberg
 Grossgebirge / Veliki vrh
 Hasenriegel
-170
+194
 
 Haussatz
 Hochkramer
@@ -13044,7 +14482,7 @@ Dürrau
 Gfanger
 Goldberg
 Himmelsthron
-171
+195
 
 0.916.026.81
 Hochäcker
@@ -13120,7 +14558,7 @@ Deutschschützen-Eisenberg
 Deutsch Bieling
 Deutsch Ehrensdorf
 Deutsch Kaltenbrunn
-172
+196
 
 Deutsch-Schützen
 Eberau
@@ -13227,7 +14665,7 @@ Grossriede Les’hanl
 Hochleiten
 Holzspur
 In Brunnerberg
-173
+197
 
 0.916.026.81
 Jenibergen
@@ -13277,7 +14715,7 @@ Lichtenwörth
 Lindabrunn
 Maria Enzersdorf
 Markt Piesting
-174
+198
 
 Landwirtschaft
 
@@ -13422,7 +14860,7 @@ Unterrohrendorf
 Walkersdorf am Kamp
 Weinzierl bei Krems
 
-175
+199
 
 0.916.026.81
 
@@ -13509,7 +14947,7 @@ Altenberg
 Bromberg
 Erdpress
 Franzhauser
-176
+200
 
 Fuchsberg
 Gänsacker
@@ -13614,7 +15052,7 @@ Saladorf
 Sieghartskirchen
 Sitzenberg-Reidling
 Spital
-177
+201
 
 0.916.026.81
 St. Andrä-Wördern
@@ -13711,7 +15149,7 @@ Neustift
 Nussdorf ob derTraisen
 Oberndorf am Gebirge
 
-178
+202
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -13808,7 +15246,7 @@ Maria Ellend
 Moosbrunn
 Pachfurth
 Petronell
-179
+203
 
 0.916.026.81
 Petronell-Carnuntum
@@ -13902,7 +15340,7 @@ Willendorf
 Willendorf in der Wachau
 Wösendorf/Wachau
 
-180
+204
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -13998,7 +15436,7 @@ Köhlberg
 Königsbergen
 Kreuten
 Lamstetten
-181
+205
 
 0.916.026.81
 Lange Ried
@@ -14048,7 +15486,7 @@ Alt Ruppersdorf
 Altenmarkt im Thale
 Altenmarkt
 Altlichtenwarth
-182
+206
 
 Landwirtschaft
 
@@ -14198,7 +15636,7 @@ Grossharras
 Grosskadolz
 Grosskrut
 Grossmeiseldorf
-183
+207
 
 0.916.026.81
 Grossmugl
@@ -14248,7 +15686,7 @@ Hollabrunn
 Hollenstein
 Hörersdorf
 Horn
-184
+208
 
 Landwirtschaft
 
@@ -14399,7 +15837,7 @@ Peigarten
 Pellendorf
 Pernersdorf
 Pernhofen
-185
+209
 
 0.916.026.81
 Pettendorf
@@ -14449,7 +15887,7 @@ Rohrbach
 Rohrendorf/Pulkau
 Ronthal
 Röschitz
-186
+210
 
 Landwirtschaft
 
@@ -14596,7 +16034,7 @@ Kranachberg
 Lubekogel
 Mitteregg
 Nussberg
-187
+211
 
 0.916.026.81
 Obegg
@@ -14646,7 +16084,7 @@ Kitzeck im Sausal
 Kogelberg
 Kranach
 Kranachberg
-188
+212
 
 Landwirtschaft
 
@@ -14780,7 +16218,7 @@ Weibling
 Wernersdorf
 Wies
 
-189
+213
 
 0.916.026.81
 1.3.15
@@ -14878,7 +16316,7 @@ Gleichenberg-Dorf
 Gleisdorf
 Glojach
 
-190
+214
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -14978,7 +16416,7 @@ Mitterdorf an der Raab
 Mitterlabill
 Mortantsch
 Muggendorf
-191
+215
 
 0.916.026.81
 Mühldorf bei Feldbach
@@ -15027,7 +16465,7 @@ Radkersburg Umgebung
 Radochen
 Ragnitz
 Raning
-192
+216
 
 Landwirtschaft
 
@@ -15167,7 +16605,7 @@ Schenkenberg
 Steinberg
 Wiesthalen
 
-193
+217
 
 0.916.026.81
 
@@ -15220,7 +16658,7 @@ Auslese
 Auslesewein
 Beerenauslese
 Beerenauslesewein
-194
+218
 
 Landwirtschaft
 
@@ -15285,7 +16723,7 @@ Neuchâtel
 Genève
 Jura
 
-195
+219
 
 0.916.026.81
 1.1
@@ -15361,7 +16799,7 @@ Buch am Irchel
 Dachsen
 Dättlikon
 Dinhard
-196
+220
 
 Niederhasli
 Niederwenigen
@@ -15473,7 +16911,7 @@ Leutschen
 Wangen
 Wollerau
 
-197
+221
 
 0.916.026.81
 1.6
@@ -15556,7 +16994,7 @@ Dörflingen
 – Heerenberg
 Gächlingen
 Hallau
-198
+222
 
 Hofstetten
 Rodersdorf
@@ -15665,7 +17103,7 @@ San Vittore
 Verdabbio
 Zizers
 
-199
+223
 
 0.916.026.81
 1.17
@@ -15722,7 +17160,7 @@ Produktionszone I
 
 Diessenhofen
 – St. Katharinental
-200
+224
 
 Landwirtschaft
 
@@ -15867,7 +17305,7 @@ Robasacco
 Sanantonino
 Sementina
 
-201
+225
 
 0.916.026.81
 1.19.2
@@ -15927,7 +17365,7 @@ Bioggio
 Bironico
 Bissone
 Busco Luganese
-202
+226
 
 Loco
 Losone
@@ -16059,7 +17497,7 @@ Cresciano
 Iragna
 Lodrino
 Osogna
-203
+227
 
 0.916.026.81
 1.19.8
@@ -16145,7 +17583,7 @@ Bursinel
 Bursins
 Bussigny-près-Lausanne
 Bussy-Chardonney
-204
+228
 
 Landwirtschaft
 
@@ -16263,7 +17701,7 @@ Novalles
 Onnens
 Valeyres-sous-Montagny
 
-205
+229
 
 0.916.026.81
 1.20.5
@@ -16323,7 +17761,7 @@ Lens
 Leytron
 – Grand-Brûlé
 – Montagnon
-206
+230
 
 Landwirtschaft
 
@@ -16468,7 +17906,7 @@ Meinier
 Meyrin
 Perly-Certoux
 Plans-les-Ouates
-207
+231
 
 0.916.026.81
 – Lully
@@ -16520,7 +17958,7 @@ Vin de pays
 Vinatura
 VITI
 Winzerwy
-208
+232
 
 Landwirtschaft
 
@@ -16637,7 +18075,7 @@ Vin doux naturel
 
 Weissherbst.
 
-209
+233
 
 0.916.026.81
 
@@ -16674,7 +18112,7 @@ f)
 
 die sich im Bordvorrat internationaler Transportmittel befinden.
 
-210
+234
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -16695,7 +18133,7 @@ Spirituosen, die folgendermassen definiert sind:
 geändert durch die Akte über die Bedingungen für den Beitritt der Republik Österreich, der Republik Finnland und des Königreichs Schweden,
 – für die Schweiz in Kapitel 39 der Lebensmittelverordnung, zuletzt geändert am 7. Dezember 1998 (RO 1999 303),
 und die der Position 2208 des Internationalen Übereinkommens über das
-Harmonisierte System zur Bezeichnung und Codierung der Waren angehören36;
+Harmonisierte System zur Bezeichnung und Codierung der Waren angehören41;
 
 b)
 
@@ -16713,7 +18151,7 @@ Art. 3
 Im Sinne dieses Anhangs sind
 a)
 
-36
+41
 
 «Spirituose mit Ursprung in» gefolgt vom Namen einer der Parteien: eine in
 den Anlagen 1 und 2 aufgeführte Spirituose, die im Gebiet der genannten
@@ -16721,7 +18159,7 @@ Partei hergestellt wurde;
 
 SR 0.632.11
 
-211
+235
 
 0.916.026.81
 
@@ -16777,7 +18215,7 @@ Art. 5
 Sie dürfen nur gemäss den Rechts- und Verwaltungsvorschriften der Gemeinschaft
 verwendet werden und
 
-212
+236
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -16790,7 +18228,7 @@ Sie dürfen nur gemäss den Rechts- und Verwaltungsvorschriften der Schweiz verw
 sie sind ausschliesslich den Spirituosen und aromatisierten Getränken mit Ursprung
 in der Schweiz vorbehalten, auf welche sie sich beziehen.
 3. Unbeschadet der Artikel 22 und 23 des Abkommens über handelsbezogene Aspekte der Rechte des geistigen Eigentums, die in Anhang 1C des Übereinkommens
-zur Errichtung der Welthandelsorganisation37 (im folgenden TRIPS genannt) aufgeführt sind, treffen die Parteien gemäss diesem Anhang alle erforderlichen Massnahmen, um den gegenseitigen Schutz der Bezeichnungen gemäss Artikel 4 zu gewährleisten, die für Spirituosen oder aromatisierte Getränke mit Ursprung im Gebiet der
+zur Errichtung der Welthandelsorganisation42 (im folgenden TRIPS genannt) aufgeführt sind, treffen die Parteien gemäss diesem Anhang alle erforderlichen Massnahmen, um den gegenseitigen Schutz der Bezeichnungen gemäss Artikel 4 zu gewährleisten, die für Spirituosen oder aromatisierte Getränke mit Ursprung im Gebiet der
 Parteien verwendet werden. Jede Partei stellt den Beteiligten die Rechtsmittel zur
 Verfügung, um die Verwendung der Bezeichnung einer Spirituose oder eines aromatisierten Getränks zu verhindern, die bzw. das nicht den Ursprung hat, der in der
 betreffenden Bezeichnung genannt wird oder in dem diese Bezeichnung traditionell
@@ -16810,11 +18248,11 @@ Art. 8
 Dieser Anhang darf in keiner Weise das Recht einer Person beeinträchtigen, im
 Handel ihren Namen oder den Namen ihres Geschäftsvorgängers zu verwenden,
 sofern der Name nicht so verwendet wird, dass die Verbraucher irregeführt werden.
-37
+42
 
 SR 0.632.20
 
-213
+237
 
 0.916.026.81
 
@@ -16858,7 +18296,7 @@ höchstens 1 hl eingeführt;
 ee) sie sind für diplomatische, konsularische oder vergleichbare Einrichtungen bestimmt und werden als Teil der ihnen eingeräumten Freimengen eingeführt;
 ff) sie befinden sich im Bordvorrat internationaler Verkehrsmittel.
 
-214
+238
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -16915,7 +18353,7 @@ oder die Wirksamkeit der Massnahmen zur Betrugsbekämpfung beeinträchtigt, so
 können ohne vorherige Konsultationen geeignete vorläufige Schutzmassnahmen
 getroffen werden, sofern unmittelbar nach Ergreifen der Massnahmen Konsultationen stattfinden.
 
-215
+239
 
 0.916.026.81
 
@@ -16948,7 +18386,7 @@ bezeichnet oder aufgemacht sind, deren Bezeichnung oder Aufmachung jedoch nach
 einer Änderung dieses Abkommens dessen Bestimmungen nicht mehr entspricht, bis
 zur Erschöpfung der Bestände in den Verkehr gebracht werden.
 
-216
+240
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -16995,7 +18433,7 @@ Cognac
 – Bons Bois.)
 Fine Bordeaux
 Armagnac
-217
+241
 
 0.916.026.81
 Bas-Armagnac
@@ -17043,7 +18481,7 @@ Marc de Savoie
 Marc d’Auvergne
 Eau-de-vie de marc originaire des Coteaux de la Loire
 Eau-de-vie de marc des Côtes du Rhône
-218
+242
 
 Landwirtschaft
 
@@ -17097,7 +18535,7 @@ Südtiroler Aprikot oder Südtiroler
 Marille/Aprikot dell’Alto Adige oder Marille dell’Alto Adige
 Südtiroler Kirsch/Kirsch dell’Alto Adige
 Südtiroler Zwetschgeler/Zwetschgeler dell’Alto Adige
-219
+243
 
 0.916.026.81
 Südtiroler Obstler/Obstler dell’Alto Adige
@@ -17142,7 +18580,7 @@ Genziana trentina ou del Trentino
 Pacharán
 Pacharán navarro
 
-220
+244
 
 Landwirtschaft
 
@@ -17193,7 +18631,7 @@ Mariazeller Magenlikör
 Mariazeller Jagasaftl
 Puchheimer Bitter
 Puchheimer Schlossgeist
-221
+245
 
 0.916.026.81
 Steinfelder Magenbitter
@@ -17208,7 +18646,7 @@ Svensk Punsch/Swedish Punch
 Svensk Vodka/Swedish Vodka
 Suomalainen Vodka/Finsk Vodka/Vodka of Finland
 
-222
+246
 
 Landwirtschaft
 
@@ -17259,7 +18697,7 @@ Kirsch suisse
 Luzerner Kirsch
 Luzerner Zwetschgenwasser
 Mirabelle d’Ajoie
-223
+247
 
 0.916.026.81
 Mirabelle du Valais
@@ -17301,7 +18739,7 @@ Gotthard Kräuterbrand
 Luzerner Chrüter (Kräuterbrand)
 Walliser Chrüter (Kräuterbrand)
 
-224
+248
 
 Landwirtschaft
 
@@ -17314,7 +18752,7 @@ Lie du Mandement
 Lie de Dôle du Valais
 Lie du Valais
 
-225
+249
 
 0.916.026.81
 
@@ -17331,7 +18769,7 @@ Thüringer Glühwein
 Vermouth de Chambéry
 Vermouth di Torino
 
-226
+250
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -17342,7 +18780,7 @@ Geschützte Bezeichnungen für aromatisierte Getränke
 mit Ursprung in der Schweiz
 Keine
 
-227
+251
 
 0.916.026.81
 
@@ -17386,7 +18824,7 @@ Die Parteien treffen nach ihren einschlägigen internen Verfahren die erforderli
 Massnahmen, damit die Erzeugnisse gemäss Artikel 2, sofern sie den in Anlage 1
 genannten Rechts- und Verwaltungsvorschriften der jeweils anderen Partei entsprechen, eingeführt und in den Verkehr gebracht werden können.
 
-228
+252
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -17452,7 +18890,7 @@ dafür zuständig,
 
 die Gleichwertigkeit der Rechts- und Verwaltungsvorschriften der Parteien
 im Hinblick auf ihre Aufnahme in Anlage 1 zu prüfen;
-229
+253
 
 0.916.026.81
 
@@ -17481,7 +18919,7 @@ kann die Partei, die um die Konsultation ersucht oder die Massnahmen gemäss
 Absatz 1 erlassen hat, geeignete vorläufige Massnahmen treffen, um die Anwendung
 dieses Anhangs zu gewährleisten.
 
-230
+254
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -17534,7 +18972,7 @@ am 7. Dezember 1998 (AS 1999 292).
 Von der Gleichwertigkeitsregelung ausgeschlossen sind:
 Schweizerische Erzeugnisse, deren Bestandteile im Zuge der Umstellung auf den
 ökologischen Landbau gewonnen wurden.
-231
+255
 
 0.916.026.81
 
@@ -17545,7 +18983,7 @@ Anlage 2
 Durchführungsvorschriften
 Keine
 
-232
+256
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -17602,7 +19040,7 @@ Kontrollbescheinigung
 die vorgesehene Bescheinigung in Anhang I der Verordnung (EWG)
 Nr. 2251/92;
 
-233
+257
 
 0.916.026.81
 
@@ -17652,7 +19090,7 @@ Partei alle für eine eingehende Prüfung des betreffenden Falles erforderlichen
 Schweiz oder – im Falle einer Wiederausfuhr aus der Schweiz in die Gemeinschaft –
 mit Ursprung in der Gemeinschaft festgestellt, dass sie den geltenden Normen nicht
 entsprechen, und im Falle einer Verzögerung die Betrugsbekämpfungsmassnahmen
-234
+258
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -17676,30 +19114,29 @@ Verwaltungsvorschriften der Parteien in den unter diesen Anhang fallenden Bereic
 (2) Insbesondere unterbreitet sie Vorschläge zur Anpassung und Überarbeitung der
 Anlage zu diesem Anhang und legt sie dem Unterausschuss vor.
 
-235
+259
 
 0.916.026.81
 
 Landwirtschaft
 
-Anlage
+Anlage43
 
 Schweizerische Kontrollstellen, die zur Ausstellung
 der in Anhang 10 Artikel 3 vorgesehenen Kontrollbescheinigung
 zugelasssen sind
 1.
 
-Fruit-Union Suisse
-Baarer Str. 88
-CH-6302 ZUG
+43
 
-2.
+260
 
-Union Suisse du Légume
-Bahnhofstr. 87
-CH-3232 INS
+Qualiservice
+Kapellenstrasse 5
+CH-3011 Bern
 
-236
+Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Auschusses vom 18. März 2004
+(AS 2004 5235).
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -17739,7 +19176,7 @@ Durchführungsbestimmungen zu diesen Vorschriften sind in Anlage 3 aufgeführt.
 Die Anwendung dieser Rechtsvorschriften unterliegt den besonderen Bedingungen
 derselben Anlage.
 
-237
+261
 
 0.916.026.81
 
@@ -17766,7 +19203,7 @@ Art. 8
 Multilaterale Verpflichtungen
 
 Die Bestimmungen dieses Titels berühren nicht die Rechte und Pflichten, die sich
-für die Parteien aus dem WTO-Übereinkommen und seinen Anhängen und insbesondere dem SPS-Übereinkommen38 ergeben.
+für die Parteien aus dem WTO-Übereinkommen und seinen Anhängen und insbesondere dem SPS-Übereinkommen44 ergeben.
 Art. 9
 
 Geltungsbereich
@@ -17778,9 +19215,9 @@ für die veterinärhygienischen Massnahmen in Bezug auf Lebensmittelzusatzstoffe
 (alle Zusatzstoffe und Farbstoffe, Verarbeitungshilfen und Essenzen), die Bestrahlung, Schadstoffe (äussere physikalische Schadstoffe und Tierarzneimittelrückstände), aus Verpackungsmaterialien austretende chemische Stoffe, unzulässige chemische Substanzen (unzulässige Lebensmittelzusatzstoffe, Verarbeitungshilfen, gesetzlich verbotene Tierarzneimittel usw.) und die Etikettierung von Lebensmitteln,
 Futtermitteln und Arzneimittelvormischungen.
 
-38
+44
 
-238
+262
 
 SR 0.632.20 Anhang 1 A.4
 
@@ -17850,7 +19287,7 @@ Massnahmen in den Bereichen bzw. Teilbereichen der tierischen Erzeugung, auf
 Rechtsvorschriften, auf Überwachungs- und Kontrollregelungen bzw. -teilregelungen oder auf spezifische Rechtsvorschriften und Anforderungen auf dem Gebiet der
 Überwachung und/oder Hygiene.
 
-239
+263
 
 0.916.026.81
 Art. 13
@@ -17912,7 +19349,7 @@ b)
 
 im Falle der nicht als gleichwertig anerkannten Massnahmen: den Bedingungen gemäss Anlage 10 Teil B;
 
-240
+264
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -17984,7 +19421,7 @@ der Verbrauchergesundheit getroffen wurden, hinausgehen, sowie über jede
 Änderung ihrer Seuchenverhütungspolitik, einschliesslich ihrer Impfpolitik.
 
 3. Die Unterrichtung gemäss Absatz 2 erfolgt schriftlich an die in Anlage 11 genannten Verbindungsstellen.
-241
+265
 
 0.916.026.81
 
@@ -18028,7 +19465,7 @@ Daten, mit denen sie ihre Auffassung bzw. ihre Ansprüche begründen, den zustä
 4. Die Verbindungsstellen für diesen Informationsaustausch sind in Anlage 11
 angegeben.
 
-242
+266
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -18072,7 +19509,7 @@ entsprechend unterrichtet.
 Behörden. Nach Prüfung der Lage übernimmt die Schweiz die beschlossenen
 Schutzmassnahmen, es sei denn, sie hält die Massnahmen für ungerechtfertigt. In
 
-243
+267
 
 0.916.026.81
 
@@ -18085,12 +19522,12 @@ unverzüglich in Kraft zu setzen, treten die zuständigen Dienststellen der Komm
 finden. Gegebenenfalls kann auf Antrag einer der Parteien der Gemischte Ausschuss
 befasst werden.
 
-244
+268
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-Anlage 139
+Anlage 145
 
 Seuchenbekämpfung/Seuchenmeldung
 I. Maul- und Klauenseuche
@@ -18146,12 +19583,12 @@ Impfstoff gegen die Maul- und Klauenseuche)
 
 B. Besondere Durchführungsbestimmungen
 1. Grundsätzlich teilen sich die EG-Kommission und das Bundesamt für Veterinärwesen gegenseitig mit, wenn sie eine Notimpfung durchzuführen beabsichtigen. In
-39
+45
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-245
+269
 
 0.916.026.81
 
@@ -18198,7 +19635,7 @@ Seuchen), 116 bis 121 (Feststellung der
 Schweinepest bei der Schlachtung,
 besondere Massnahmen zur Bekämpfung der Schweinepest)
 
-246
+270
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -18244,7 +19681,7 @@ dieser Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und
 Aufgaben dieses Laboratoriums sind in Anhang IV der Richtlinie 2001/89/EWG
 festgelegt.
 
-247
+271
 
 0.916.026.81
 
@@ -18296,7 +19733,7 @@ im Rahmen der sich aus dieser Ernennung ergebenden Vorgänge angelastet werden
 können. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang III der
 Richtlinie 92/35/EWG festgelegt.
 
-248
+272
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -18346,7 +19783,7 @@ B. Besondere Durchführungsbestimmungen
 1. Das Central Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB,
 Vereinigtes Königreich, wird zum gemeinsamen Referenzlaboratorium für Geflügelpest ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus dieser
 
-249
+273
 
 0.916.026.81
 
@@ -18396,7 +19833,7 @@ Volkswirtschaftsdepartement
 (SR 172.216.1), insbesondere Artikel 8
 (Referenzlaboratorium)
 
-250
+274
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -18429,7 +19866,7 @@ den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
 Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-251
+275
 
 0.916.026.81
 
@@ -18487,7 +19924,7 @@ Gemischten Veterinärausschuss mitgeteilt.
 8200 Aarhus, Dänemark, wird zum gemeinsamen Referenzlaboratorium für Fischseuchen ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus
 dieser Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und
 
-252
+276
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -18549,7 +19986,7 @@ Artikel 40 (Lebensmittelkontrolle)
 1. März 1995 (FhyV), zuletzt geändert
 am 28. März 2001 (SR 817.190), insbesondere die Artikel 31, 32 und 33
 (Schlachttieruntersuchung), Artikel 48
-253
+277
 
 0.916.026.81
 
@@ -18591,7 +20028,7 @@ B. Besondere Durchführungsbestimmungen
 1. Die Veterinary Laboratories Agency, Woodham Lane New Haw, Addlestone,
 Surrey KT15 3NB, Vereinigtes Königreich, werden zum gemeinsamen Referenzlaboratorium für bovine spongiforme Enzephalopathie (BSE) ernannt. Die Schweiz
 trägt die Kosten, die ihr im Rahmen der sich aus dieser Ernennung ergebenden
-254
+278
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -18626,7 +20063,7 @@ Gemäss Artikel 175a der Tierseuchenverordnung führt die Schweiz obligatorisch 
 allen mehr als 30 Monate alten Rindern, die notgeschlachtet wurden, im Betrieb
 verendet sind oder bei der Schlachttieruntersuchung für krank befunden wurden,
 sowie an einer Stichprobe von mehr als 30 Monate alten Rindern, die zum Verzehr
-geschlachtet wurden, einen BSE-Schnelltest durch. Ausserdem führen die Marktteil255
+geschlachtet wurden, einen BSE-Schnelltest durch. Ausserdem führen die Marktteil279
 
 0.916.026.81
 
@@ -18659,7 +20096,7 @@ Gemäss Artikel 4a der Verordnung über die Entsorgung tierischer Abfälle (VETA
 werden in der Schweiz Fleischabfälle, einschliesslich spezifizierten Risikomaterials
 und im Betrieb verendeter Tiere, verbrannt.
 
-256
+280
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -18720,7 +20157,7 @@ die Kosten, die ihr im Rahmen der sich aus dieser Ernennung ergebenden Vorgänge
 angelastet werden können. Funktionen und Aufgaben dieses Laboratoriums sind in
 Anhang III der Richtlinie 92/119/EWG festgelegt.
 
-257
+281
 
 0.916.026.81
 
@@ -18765,12 +20202,12 @@ Artikel 291 (Meldepflicht, Berichterstattung) und die Artikel 292 bis 299 (Aufsi
 B. Besondere Durchführungsbestimmungen
 In Zusammenarbeit mit dem Bundesamt für Veterinärwesen beteiligt die Kommission die Schweiz nach Massgabe der Richtlinie 82/894/EWG am Tierseuchenmeldesystem.
 
-258
+282
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-Anlage 240
+Anlage 246
 
 Tiergesundheit: Handel und Vermarktung
 I. Rinder und Schweine
@@ -18811,12 +20248,12 @@ für Veterinärwesen Sammelstellen im Sinne des Artikels 2 der Richtlinie
 2. Die Informationen gemäss Artikel 11 Absatz 3 der Richtlinie 64/432/EWG
 werden dem Gemischten Veterinärausschuss mitgeteilt.
 3. Zum Zwecke dieses Anhangs wird anerkannt, dass die Schweiz die Anforderungen des Anhangs A Teil II Nummer 7 der Richtlinie 64/432/EWG hinsichtlich der
-40
+46
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-259
+283
 
 0.916.026.81
 
@@ -18884,7 +20321,7 @@ g)
 der Status der amtlich anerkannten Tuberkulosefreiheit kann nur erlangt
 werden, sofern alle als infiziert geltenden Tiere des Bestands eliminiert und
 
-260
+284
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -18933,7 +20370,7 @@ Status verpflichtet sich die Schweiz, folgende Anforderungen zu erfüllen:
 a)
 
 Der nationale Rinderbestand wird im Rahmen von Stichprobenuntersuchungen überwacht. Der Umfang der Stichprobe wird so festgelegt, dass mit
-261
+285
 
 0.916.026.81
 
@@ -18995,7 +20432,7 @@ Bestimmungen der Entscheidung 2001/618/EG (ABl. L 215 vom 9.8.2001, S. 48),
 zuletzt geändert durch die Entscheidung 2002/270/EG (ABl. L 93 vom 10.4.2002,
 S. 7), mutatis mutandis.
 
-262
+286
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -19045,7 +20482,7 @@ Schweiz» eingefügt;
 «– in Bezug auf (Seuche): Infektiöse Bovine Rhinotracheitis
 – gemäss der Entscheidung 93/42/EWG der Kommission, welche
 mutatis mutandis anzuwenden ist;
-263
+287
 
 0.916.026.81
 
@@ -19113,7 +20550,7 @@ Behörden handelt es sich in der Anmerkung (*) zur Unterschrift am Ende
 von Abschnitt C der Muster 1 und 2 um die Schweiz («in der Schweiz» oder
 «in die Schweiz»);
 
-264
+288
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -19149,7 +20586,7 @@ der Diagnose geboren wurden;
 – nicht aus Beständen stammen, die wegen eines BSE-Verdachtfalls untersucht werden;
 – nach dem 1. Juni 2001 geboren wurden.»
 
-265
+289
 
 0.916.026.81
 
@@ -19208,7 +20645,7 @@ geeignete Massnahmen getroffen werden können.
 Jahr, das auf den Tag des Inkrafttretens dieses Anhangs folgt, folgende Anforderungen erfüllen:
 –
 
-266
+290
 
 Alle über sechs Monate alte Ziegen des Herkunftsbetriebs sind in den letzten
 drei Jahren in einem Abstand von jeweils 12 Monaten dreimal und mit
@@ -19268,7 +20705,7 @@ es wird eine Fussnote 6 mit folgendem Wortlaut angefügt: «Für die Schweiz
 nach AS 2002 2147 und dem Abkommen zwischen der Europäischen
 Gemeinschaft und der Schweiz vom 21. Juni 1999.».
 
-267
+291
 
 0.916.026.81
 
@@ -19329,7 +20766,7 @@ b)
 Die Bestimmungen des Anhangs C der Richtlinie 90/426/EWG mit nachstehenden Anpassungen gelten mutatis mutandis für die Schweiz:
 – Im Titel werden die Worte «und der Schweiz (e)» angefügt;
 
-268
+292
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -19389,7 +20826,7 @@ Gemischten Veterinärausschuss einen Plan, in dem die Massnahmen für die Zulass
 3. Die Haltungsbedingung gemäss Artikel 7 Absatz 1 erster Gedankenstrich der
 Richtlinie 90/539/EWG gilt mutatis mutandis für die Schweiz.
 
-269
+293
 
 0.916.026.81
 
@@ -19439,7 +20876,7 @@ Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2 Ziffer IV)» ersetzt;
 – in der Fussnote 3 der Muster 1, 3, 4 und 5 sowie in der Fussnote 4 von
 Muster 2 werden nach dem Wort «Schweden)» die Worte «oder bei
 Versendung in die Schweiz» eingefügt;
-270
+294
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -19483,7 +20920,7 @@ Muster 5:
 des Abkommens zwischen der Europäischen Gemeinschaft und der
 Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2 Ziffer IV)»;
 
-271
+295
 
 0.916.026.81
 
@@ -19540,7 +20977,7 @@ Schweiz fällt in den Zuständigkeitsbereich des Gemischten Veterinärausschusse
 4. Zur Anwendung des Artikels 15 der Richtlinie 91/67/EWG verpflichten sich die
 schweizerischen Behörden, die Probenahmepläne und die Diagnoseverfahren vorschriftsmässig festzulegen.
 
-272
+296
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -19598,7 +21035,7 @@ Behörden unter Punkt V Buchstabe c) die Worte «im Anhang A Spalte 2 der
 Listen I und II der Richtlinie 91/67/EWG aufgeführten» durch die Worte «je
 nach Art für IHN, VHS, Bonamiose bzw. Marteilliose».
 
-273
+297
 
 0.916.026.81
 f)
@@ -19650,7 +21087,7 @@ des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
 Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 2. a)
 
-274
+298
 
 Für Sendungen aus der Europäischen Gemeinschaft in die Schweiz gilt die
 Gesundheitsbescheinigung gemäss Anhang C der Richtlinie 89/556/EWG
@@ -19713,7 +21150,7 @@ B. Besondere Durchführungsbestimmungen
 wird zur Kenntnis genommen, dass sich in allen schweizerischen Besamungsstationen ausschliesslich Tiere befinden, die mit Negativbefund einem Serumneutralisationstest oder ELISA-Test unterzogen wurden.
 2. Die Informationen gemäss Artikel 5 Absatz 2 der Richtlinie 88/407/EWG werden
 dem Gemischten Veterinärausschuss mitgeteilt.
-275
+299
 
 0.916.026.81
 
@@ -19775,7 +21212,7 @@ Ausfuhrbetriebe)
 B. Besondere Durchführungsbestimmungen
 1. Die Informationen gemäss Artikel 5 Absatz 2 der Richtlinie 90/429/EWG werden
 dem Gemischten Veterinärausschuss mitgeteilt.
-276
+300
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -19810,7 +21247,7 @@ Gemeinschaft und der Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2 Ziffer VIII)�
 AS 2002 2147 und dem Abkommen zwischen der Europäischen
 Gemeinschaft und der Schweiz vom 21. Juni 1999.».
 
-277
+301
 
 0.916.026.81
 
@@ -19870,7 +21307,7 @@ denen, die sich aus der Anwendung dieses Anhangs und insbesondere im Zuge der
 etwaigen Schutzmassnahmen gemäss Artikel 20 ergeben, verboten oder beschränkt
 wird.
 
-278
+302
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -19921,7 +21358,7 @@ mit folgenden Anpassungen:
 – unter Nummer 14.5 werden nach dem Wort «Richtlinie» die Worte
 «, für die Schweiz nach dem Abkommen zwischen der Europäischen
 Gemeinschaft und der Schweiz vom 21. Juni 1999 (Anhang 11 Anlage 2 Ziffer IX)» angefügt;
-279
+303
 
 0.916.026.81
 –
@@ -19980,7 +21417,7 @@ c)
 Sendungen von Hunden und Katzen aus der Schweiz in das Vereinigte
 Königreich, nach Irland und nach Schweden, unterliegen den Bestimmungen
 
-280
+304
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -20030,7 +21467,7 @@ die Schweiz gilt die Bescheinigung gemäss der Entscheidung 95/307/EG der
 Kommission mit folgenden Anpassungen:
 – in Feld 9 wird das Wort «Bestimmungsmitgliedstaat» durch die Worte
 «Bestimmungsland: Schweiz (6)» ersetzt;
-281
+305
 
 0.916.026.81
 –
@@ -20078,7 +21515,7 @@ Entscheidung 95/483/EG der Kommission mit folgenden Anpassungen:
 – Im Titel der Bescheinigung werden nach dem Wort «Handel» die Worte «oder für den Handel mit der Schweiz (3)» eingefügt;
 – in Feld 9 wird das Wort «Bestimmungsmitgliedstaat» durch die Worte
 «Bestimmungsland: Schweiz» ersetzt;
-282
+306
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -20139,7 +21576,7 @@ Für die Bescheinigung in Teil 3 gilt Folgendes:
 –
 
 in Feld 1 werden vor dem Wort «Herkunftsmitgliedstaat» die Worte «Herkunftsland: Schweiz (10) oder» eingefügt;
-283
+307
 
 0.916.026.81
 
@@ -20172,12 +21609,12 @@ Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz vom
 es wird eine Fussnote 10 mit folgendem Wortlaut angefügt: «Für die
 Schweiz nach AS 2002 2147 und dem Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz vom 21. Juni 1999.».
 
-284
+308
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-Anlage 341
+Anlage 347
 
 Einfuhr lebender Tiere und bestimmter tierischer Erzeugnisse
 aus Drittländern
@@ -20202,12 +21639,12 @@ vom 24.9.1991, S. 1), zuletzt geändert durch die Entscheidung 2002/226/EG der
 Kommission (ABl. L 75 vom 16.3.2002, S. 65)
 F. Rinderembryonen
 Richtlinie 89/556/EWG des Rates vom 25. September 1989 über viehseuchenrechtliche Fragen beim innergemeinschaftlichen Handel mit Embryonen von Hausrindern
-41
+47
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-285
+309
 
 0.916.026.81
 
@@ -20249,12 +21686,12 @@ strenge Massnahmen durchzuführen beabsichtigt, unterrichtet es die zuständigen
 Kommissionsdienststellen entsprechend. In diesem Falle tritt der Gemischte Veterinärausschuss zusammen, um über geeignete Massnahmen zur Klärung der Lage zu
 beraten. Die schweizerischen Behörden führen die geplanten Massnahmen nicht
 durch, solange die Lage nicht geklärt ist.
-286
+310
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-Anlage 442
+Anlage 448
 
 Tierzucht, einschliesslich Einfuhr von Zuchtmaterial
 aus Drittländern
@@ -20293,12 +21730,12 @@ Richtlinie 94/28/EG des Rates vom 23. Juni 1994 über die grundsätzlichen tierz
 Eizellen und Embryonen aus Drittländern und zur Änderung der Richtlinie
 77/504/EWG über reinrassige Zuchtrinder (ABl. L 178 vom 12.7.1994, S. 66)
 
-42
+48
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-287
+311
 
 0.916.026.81
 
@@ -20316,12 +21753,12 @@ dass bei der Versendung von Tieren, Sperma, Eizellen und Embryonen die einschlä
 Bei Handelskonflikten wird auf Antrag einer der beiden Parteien der Gemischte
 Veterinärausschuss befasst.
 
-288
+312
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-Anlage 543
+Anlage 549
 
 Kontrollen und Kontrollgebühren
 Kapitel 1
@@ -20360,12 +21797,12 @@ erfüllen.
 3. Die Tiere stehen während der gesamten Weidezeit unter zollamtlicher Kontrolle.
 4. Der Tierhalter erklärt schriftlich,
 
-43
+49
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
 
-289
+313
 
 0.916.026.81
 
@@ -20415,7 +21852,7 @@ Hoheitsgebiet der Schweiz an einem anderen Ort im Hoheitsgebiet der Gemeinschaft
 zu informieren. Diese Regelung gilt nur für Züge, deren Zusammenstellung während
 des Transports nicht geändert wird.
 
-290
+314
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -20427,8 +21864,10 @@ A. Bei lebenden Tieren aus der Gemeinschaft, die durch das Hoheitsgebiet der
 Schweiz durchzuführen sind, nehmen die schweizerischen Behörden lediglich eine
 Dokumentenprüfung vor. Sie können in Verdachtsfällen andere erforderliche Kontrollen durchführen.
 B. Bei lebenden Tieren aus der Schweiz, die durch das Hoheitsgebiet der Gemeinschaft durchzuführen sind, nehmen die Gemeinschaftsbehörden lediglich eine
-Dokumentenprüfung vor. Sie können in Verdachtsfällen andere erforderliche Kontrollen durchführen. Die schweizerischen Behörden gewährleisten, dass diese Tiere
-von einer von den Behörden des ersten Bestimmungsdrittlands ausgestellten Rückübernahmebescheinigung begleitet sind.
+Dokumentenprüfung vor. Sie können in Verdachtsfällen andere erforderliche
+Kontrollen durchführen. Die schweizerischen Behörden gewährleisten, dass diese
+Tiere von einer von den Behörden des ersten Bestimmungsdrittlands ausgestellten
+Rückübernahmebescheinigung begleitet sind.
 
 VI. Allgemeine Vorschriften
 Die folgenden Bestimmungen gelten für die Fälle, die nicht unter die Abschnitte II
@@ -20471,7 +21910,7 @@ Italien
 
 Bahn
 Strasse/Bahn
-291
+315
 
 0.916.026.81
 
@@ -20547,7 +21986,7 @@ B. Insbesondere auf der Grundlage des Artikels 19 der Richtlinie 91/496/EWG und
 des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
 Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-292
+316
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -20589,7 +22028,7 @@ B. Besondere Durchführungsbestimmungen
 Die Anwendung der Artikel 10, 11 und 16 der Richtlinie 89/608/EWG fällt in den
 Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-293
+317
 
 0.916.026.81
 
@@ -20639,7 +22078,7 @@ Schweiz ausschlaggebende Datum gemäss Artikel 5 Absatz 3 ist der 1. Juli 1999.
 3. Die Koordinierung der etwaigen Einführung einer elektronischen Kennzeichnungsvorrichtung im Sinne des Artikels 10 der Richtlinie 92/102/EWG fällt in den
 Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-294
+318
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -20703,7 +22142,7 @@ von Tieren und Tierprodukten (EDAV),
 zuletzt geändert am 16. Oktober 2002
 (SR 916.443.11)
 
-295
+319
 
 0.916.026.81
 
@@ -20769,7 +22208,7 @@ durchgeführt werden;
 
 Equiden.
 
-296
+320
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -20787,9 +22226,9 @@ gleichen Typs definiert, für die ein und dieselbe Veterinärbescheinigung gilt,
 ein und demselben Transportmittel befördert wurde, von ein und demselben Versender verschickt wurde, aus ein und demselben Ausfuhrland bzw. Ausfuhrgebiet
 stammt und ein und dieselbe Bestimmung hat.
 
-297
+321
 
-298
+322
 
 Verordnung vom 7. Dezember
 Ja
@@ -20843,7 +22282,7 @@ Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 20
 Öffentliche
 Gesundheit
 
-44
+50
 
 64/432/EWG
 92/46/EWG
@@ -20875,11 +22314,11 @@ Ja
 
 Gleichwertigkeit
 
-Anlage 644
+Anlage 650
 
 Landwirtschaft
 
-299
+323
 
 EG-Normen
 
@@ -20940,7 +22379,7 @@ Gleichwertigkeit
 
 0.916.026.81
 
-300
+324
 
 Verordnung vom
 Ja
@@ -21096,7 +22535,7 @@ Sonderbedingungen
 
 Landwirtschaft
 
-301
+325
 
 Schweizer Normen
 
@@ -21196,7 +22635,7 @@ Kapitel II zu Kapitel I vom Gemischten Veterinärausschuss geprüft. Kapitel I d
 Anlage wird umgehend geändert, um den Ergebnissen dieser Prüfung Rechnung zu
 tragen.
 
-302
+326
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -21237,7 +22676,7 @@ der Einhaltung der Produktionsbedingungen und insbesondere für die gesetzlich v
 die Europäische Kommission ist zuständig für die allgemeine Koordinierung, die Kontrollen/Prüfungen, die Überwachungssysteme und die gesetzlichen Regelungen, die erforderlich sind, um die einheitliche Anwendung
 der Normen und Vorschriften im Europäischen Binnenmarkt zu gewährleisten.
 
-303
+327
 
 0.916.026.81
 
@@ -21248,7 +22687,7 @@ Anlage 8
 Anpassung an regionale Bedingungen
 Keine
 
-304
+328
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -21325,7 +22764,7 @@ Prüfer der Geheimhaltungspflicht; Interessenskonflikte sind zu vermeiden;
 2.7
 
 Einhaltung der Vorschriften für Hygiene und Sicherheit am Arbeitsplatz
-305
+329
 
 0.916.026.81
 
@@ -21378,7 +22817,7 @@ Rechnung zu tragen ist, die für die betreffenden Tiere oder Erzeugnisse von
 Belang sind. Diese Massnahme kann auch eine Prüfung der einschlägigen
 Kontroll- und Bescheinigungsregister und -unterlagen beinhalten.
 
-306
+330
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -21432,7 +22871,7 @@ Prüfer die Prüfungsergebnisse vor. Die Informationen sollten möglichst klar
 und präzise formuliert sein, um Missverständisse zu vermeiden.
 Die geprüfte Stelle erstellt einen Aktionsplan, einschliesslich Zeitplan, zur
 Behebung der beanstandeten Mängel.
-307
+331
 
 0.916.026.81
 
@@ -21445,7 +22884,7 @@ Ein Entwurf des Prüfungsberichts wird der geprüften Stelle so bald wie
 möglich übermittelt. Diese wird gebeten, innerhalb eines Monats zu dem
 Entwurf Stellung zu nehmen; die Stellungnahmen werden in den Schlussbericht aufgenommen.
 
-308
+332
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -21498,13 +22937,13 @@ anerkannt wird, werden folgende Gebühren erhoben:
 Die Bestimmungen dieses Abschnitts werden ein Jahr nach dem Inkrafttreten dieses
 Anhangs im Gemischten Veterinärausschuss geprüft.
 
-309
+333
 
 0.916.026.81
 
 Landwirtschaft
 
-Anlage 1145
+Anlage 1151
 
 Verbindungsstellen
 – Für die Europäische Gemeinschaft
@@ -21542,9 +22981,9 @@ Schweiz
 Telefon: 41 (0)31 322 95 55
 Fax: 41 (0)31 322 95 74
 
-45
+51
 
-310
+334
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2003 des Auschusses vom 25. Nov. 2003
 (AS 2004 2255).
@@ -21560,7 +22999,7 @@ Schweiz
 Telefon: 41 (0)31 323 81 03
 Fax: 41 (0)31 323 82 27.
 
-311
+335
 
 0.916.026.81
 
@@ -21599,7 +23038,7 @@ Erklärung der Schweiz zu Grappa,
 Erklärung der Schweiz zur Bezeichnung von Geflügel in Bezug auf die Haltungsform,
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 
-312
+336
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -21619,7 +23058,7 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-313
+337
 
 0.916.026.81
 
@@ -21657,7 +23096,7 @@ Im Gegenzug wird die Schweiz im selben Zeitraum ihre Zugeständnisse von
 aufrechterhalten.
 Es gelten die Ursprungsregeln der nichtpräferentiellen Regelung.
 
-314
+338
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -21680,7 +23119,8 @@ Gegenstände im Zuge der Angleichung der schweizerischen Rechtsvorschriften an
 die in Anlage B dieser Erklärung aufgeführten Rechtsvorschriften der Europäischen
 Gemeinschaft nach einem Verfahren, das auf die Einbeziehung der Pflanzen, Pflanzenerzeugnisse und anderen Gegenstände in die Anlage 1 des Anhangs 4 bzw. der
 Rechtsvorschriften der beiden Parteien in die Anlage 2 des genannten Anhangs
-abzielt. Dieses Verfahren dient ferner der Ergänzung der Anlagen 3 und 4 des genannten Anhangs auf der Grundlage der Anlagen C und D dieser Erklärung für die
+abzielt. Dieses Verfahren dient ferner der Ergänzung der Anlagen 3 und 4 des
+genannten Anhangs auf der Grundlage der Anlagen C und D dieser Erklärung für die
 Gemeinschaft einerseits und auf der Grundlage der einschlägigen Bestimmungen für
 die Schweiz andererseits.
 Die Artikel 9 und 10 des Anhangs 4 werden zum Zeitpunkt des Inkrafttretens des
@@ -21699,7 +23139,7 @@ Erklärung aufgeführte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände
 angewandt wird.
 Um die Ausarbeitung von Rechtsvorschriften voranzubringen, die einen gleichwertigen Schutz gegen die Einschleppung und Verschleppung von Schaderregern der
 Pflanzen und Pflanzenerzeugnisse bewirken, verpflichten sich die Parteien, technische Beratungen zu führen.
-315
+339
 
 0.916.026.81
 
@@ -21723,7 +23163,7 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L46
+Prunus L52
 1.2
 
 Teile von Pflanzen, ausgenommen Früchte und Samen, jedoch
@@ -21751,9 +23191,9 @@ Pflanzen, ausgenommen Früchte und Samen
 
 Vitis L.
 
-46
+52
 
-316
+340
 
 Vorbehaltlich der erwogenen Sonderbestimmungen zum Schutz vor dem Sharkavirus
 
@@ -21810,7 +23250,7 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Solanaceae, ausgenommen Pflanzen der Nummer 1.3
 
-317
+341
 
 0.916.026.81
 2.3
@@ -21875,7 +23315,7 @@ Clausena Burm. f.
 Fortunella Swingle
 Murraya König ex L.
 
-318
+342
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -21941,7 +23381,7 @@ Quercus L.
 Früchte (mit Ursprung in aussereuropäischen Ländern)
 
 Annona L.
-319
+343
 
 0.916.026.81
 
@@ -22008,7 +23448,7 @@ ex 4430 20
 
 4403 91
 
-320
+344
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -22085,7 +23525,7 @@ teilweise bestehend aus den in Buchstabe a genannten Stoffen, oder ganz
 oder teilweise bestehend aus Torf oder einem festen anorganischen Stoff zur
 Erhaltung der Lebensfähigkeit der Pflanzen.
 
-321
+345
 
 0.916.026.81
 
@@ -22157,7 +23597,7 @@ Richtlinie 77/93/EWG des Rates vorzusehen
 
 Entscheidung 93/360/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in Kanada
 
-322
+346
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -22216,7 +23656,7 @@ bakteriellen Ringfäule der Kartoffel
 –
 
 Richtlinie 95/44/EG der Kommission vom 26. Juli 1995 mit den Bedingungen, unter denen bestimmte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände gemäss den Anhängen I bis V der Richtlinie 77/93/EWG des Rates zu Versuchs-, Forschungs- und Züchtungszwecken in die Gemeinschaft
-323
+347
 
 0.916.026.81
 
@@ -22258,7 +23698,7 @@ Richtlinie 98/22/EG der Kommission vom 15. April 1998 mit Mindestanforderungen f
 Drittländern eingeführten Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen in der Gemeinschaft an anderen Kontrollstellen als denen des
 Bestimmungsorts.
 
-324
+348
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -22308,7 +23748,7 @@ FIN-00501 Helsinki
 Tel.: +358-0-134-211
 Fax: +358-0-13421499
 
-325
+349
 
 0.916.026.81
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
@@ -22353,7 +23793,7 @@ L-1019 Luxembourg
 Tel.: +352-457172-218
 Fax: +352-457172-340
 
-326
+350
 
 Landwirtschaft
 
@@ -22375,7 +23815,7 @@ UK-York YO1 2PX
 Tel.: +44-1904-455161
 Fax: +44-1904-455163
 
-327
+351
 
 0.916.026.81
 
@@ -22437,7 +23877,7 @@ Richtlinie 95/66/EG der Kommission vom 14. Dezember 1995 zur Änderung bestimmte
 Richtlinie 96/14/Euratom, EGKS, EG der Kommission vom 12. März 1996
 zur Änderung bestimmter Anhänge der Richtlinie 77/93/EWG des Rates
 
-328
+352
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -22487,7 +23927,7 @@ beseitigen, kommen die Parteien wie folgt überein:
 Die Schweiz verpflichtet sich, ihre einschlägigen Rechtsvorschriften an die entsprechenden Rechtsvorschriften der Gemeinschaft anzugleichen und umgehend die hierfür vorgesehenen Verfahren einzuleiten, um spätestens drei Jahre nach Inkrafttreten
 des Abkommens die Rechtsvorschriften der Schweiz über die Begriffsbestimmung,
 die Bezeichnung und die Aufmachung von Spirituosen und aromatisierten weinhaltigen Getränken entsprechend anzupassen.
-329
+353
 
 0.916.026.81
 
@@ -22527,7 +23967,7 @@ mit den betreffenden Mitgliedstaaten die Entwicklung der Rinderseuche BSE und
 die Massnahmen genau, welche die Schweiz zu ihrer Bekämpfung erlassen hat. In
 diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandelsorganisation keine Verfahren gegen die Gemeinschaft oder ihre Mitgliedstaaten
 einzuleiten.
-330
+354
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -22570,7 +24010,7 @@ solches mit Ursprung in der Gemeinschaft in lauterem Wettbewerb miteinander
 stehen. Die Schweiz trägt insbesondere dafür Sorge, dass die Verwendung von
 falschen oder irreführenden Angaben für den Konsumenten hinsichtlich der Art der
 
-331
+355
 
 0.916.026.81
 
@@ -22601,10 +24041,10 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des
-Artikels 100 des EWR-Abkommens47 konsultieren.
+Artikels 100 des EWR-Abkommens53 konsultieren.
 
-47
+53
 
-332
+356
 
 BBl 1992 IV 668
