@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordinanza del 26 ottobre 1995 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20031001-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 26 ottobre 1995 (Stato 30 settembre 2003)
+del 26 ottobre 1995 (Stato 2 dicembre 2003)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 3 dell’ordinanza del 18 ottobre 19951
@@ -33,34 +33,6 @@ delle dogane3
 Aliquota per 100 kg
 peso effettivo
 Fr.
-
-ex 0401. 1010/1090
-ex
-2010/2090
-3020
-
-25.80
-25.30a
-221.10a
-
-ex 0402. 1000
-ex
-2111/2119
-ex
-2111/2119
-ex
-2120
-ex
-9110/9910
-ex
-9110/9910
-
-368.20
-419.50
-419.80b
-676.50
-145.20
-145.30b
 
 Voce di tariffa
 delle dogane
@@ -82,17 +54,17 @@ ex
 
 1101. 0029
 
-99.50
+95.60
 
 1102. 1029
 
-99.50
+95.60
 
 1103. 1199
 1919
 
-99.50
-99.50
+95.60
+95.60
 
 ex 1104. 1919
 ex
@@ -102,10 +74,53 @@ ex
 ex
 3089
 
-99.50
-99.50
-88.40d
+95.60
+95.60
+88.30d
 58.40e
+
+Per la fabbricazione di gelati commestibili:
+ex 0401.2010/2090
+ex 0401.3020
+L’interessato rinuncia al suo diritto di importare
+Per la fabbricazione di prodotti della voce di tariffa 2103.9000
+Per le merci della voce 1904.10 di tariffa
+Per le altre merci dei capitoli 15–22
+
+Aliquota
+1.20
+-.—
+
+ex 0401. 1010/1090
+ex
+2010/2090
+3020
+
+23.60
+25.10a
+219.—a
+
+ex 0402. 1000
+
+348.20
+
+ex
+ex
+ex
+ex
+ex
+
+398.40
+393.50b
+651.80
+137.90
+136.20b
+
+2111/2119
+2111/2119
+2120
+9110/9910
+9110/9910
 
 ex
 
@@ -123,30 +138,20 @@ c
 d
 e
 
-1099.60
-749.60
-794.70
+1081.30
+734.30
+767.40
 
-Per la fabbricazione di gelati commestibili:
-Aliquota
-ex 0401.2010/2090
-1.40
-ex 0401.3020
-1.10
-L’interessato rinuncia al suo diritto di importare
-Per la fabbricazione di maionese, salse per insalata e prodotti simili ai sensi
-degli art. 114–117 dell’ordinanza sulle derrate alimentari (RS 817.02)
 1.05
-Per le merci della voce 1904.10 di tariffa
-Per le altre merci dei capitoli 15–22
 
 RU 1995 4665
 1
 RS 632.111.723
 2
-Nuovo testo giusta il n. I dell’O del DFF del 17 set. 2003 (RU 2003 3487).
+Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4207).
 3
-RS 632.10 all.
+RS 632.10
 
 1
 
@@ -155,7 +160,7 @@ RS 632.10 all.
 Tariffa doganale svizzera
 
 Voce di tariffa
-delle dogane
+delle dogane3
 
 f
 g
@@ -186,7 +191,7 @@ Fr.
 4029
 
 14.65f
-15.95f g
+15.95f,g
 18.89f
 —.—
 15.40f

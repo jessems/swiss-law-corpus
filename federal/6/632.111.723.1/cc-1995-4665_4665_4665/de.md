@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20031001-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 30. September 2003)
+vom 26. Oktober 1995 (Stand am 2. Dezember 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951
 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten,
 verordnet:
-
 Art. 12
 
 Ausfuhrbeitragsansätze
@@ -38,9 +37,9 @@ ex
 2010/2090
 3020
 
-25.80
-25.30b
-221.10b
+23.60
+25.10b
+219.—b
 
 ex 0402. 1000
 ex
@@ -54,12 +53,12 @@ ex
 ex
 9110/9910
 
-368.20
-419.50
-419.80c
-676.50
-145.20
-145.30c
+348.20
+398.40
+393.50c
+651.80
+137.90
+136.20c
 
 Zolltarifnummer
 
@@ -80,17 +79,17 @@ ex
 
 1101. 0029
 
-99.50
+95.60
 
 1102. 1029
 
-99.50
+95.60
 
 1103. 1199
 1919
 
-99.50
-99.50
+95.60
+95.60
 
 ex 1104. 1919
 ex
@@ -100,9 +99,9 @@ ex
 ex
 3089
 
-99.50
-99.50
-88.40e
+95.60
+95.60
+88.30e
 58.40f
 
 ex
@@ -122,30 +121,30 @@ d
 e
 f
 
-1099.60
-749.60
-794.70
+1081.30
+734.30
+767.40
 
 SR 632.10 Anhang
 Zur Herstellung von Speiseeis:
 ex 0401.2010/2090
 ex 0401.3020
 Bei Importverzicht
-Zur Herstellung von Mayonnaise, Salatsaucen oder ähnlichen Produkten
-im Sinne der Art. 114–117 der Lebensmittelverordnung (SR 817.02)
+Zur Herstellung von Produkten der Tarifnummer 2103.9000
 Für Waren der Tarif-Nr. 1904.10
 Für andere Waren der Kap. 15–22
 
 Ansatz
-1.40
-1.10
+1.20
+–.—
 1.05
 
 AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2003 (AS 2003 3487).
+Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4207).
 
 1
 
