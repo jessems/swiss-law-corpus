@@ -4,26 +4,29 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Ordonnance du DFF du 28 novembre 1996 sur les allégements fiscaux et l'intérêt de retard pour l'impôt sur les huiles minérales"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20020101-fr-pdf-a.pdf"
+version: "2002-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20021026/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20021026-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du DFF
 sur les allégements fiscaux et l’intérêt de retard
-pour l’impôt sur les huiles minérales
+pour l’impôt sur les huiles minérales1
 
 641.612
 
-du 28 novembre 1996 (Etat le 28 décembre 2001)
+du 28 novembre 1996 (Etat le 26 novembre 2002)
 
 Le Département fédéral de finances,
-vu la loi du 21 juin 19961 sur l’imposition des huiles minérales;
-vu l’ordonnance du 20 novembre 19962 sur l’imposition des huiles minérales
+vu la loi du 21 juin 19962 sur l’imposition des huiles minérales;
+vu l’ordonnance du 20 novembre 19963 sur l’imposition des huiles minérales
 (Oimpmin),
 arrête:
 
-Section 1: Tarif et intérêt de retard
+Section 1
+
+Tarif et intérêt de retard
+
 Art. 1
 
 Tarif
@@ -38,7 +41,50 @@ Intérêt de retard
 
 dent pas le début de l’assujettissement à l’intérêt.
 
-Section 2:
+Section 1a4 Exonération fiscale de carburants pour avions
+Art. 2a
+1 Le pétrole pour avions destiné au ravitaillement d’aéronefs engagés dans le trafic
+
+de ligne ou dans les autres formes de trafic commercial, qui est utilisé pour des vols
+donnant droit à l’exonération fiscale et des vols n’y donnant pas droit, peut être
+obtenu franc d’impôt:
+a.
+
+si la quantité non exonérée de l’impôt est imposée après coup, et
+
+b.
+
+si la compagnie aérienne ravitaille des aéronefs sur des aérodromes douaniers suisses à raison d’au moins 300 millions de litres de pétrole pour
+avions par année civile.
+
+RO 1997 48
+1
+Nouvelle teneur selon le ch. I de l’O du DFF du 15 oct. 2002 (RO 2002 3647).
+2
+RS 641.61
+3
+RS 641.611
+4
+Introduite par le ch. I de l’O du DFF du 15 oct. 2002 (RO 2002 3647).
+
+1
+
+641.612
+
+Impôts
+
+2 La quantité non exonérée de l’impôt est calculée sur la base du bulletin de ravi-
+
+taillement ou sur la base de la consommation moyenne de l’aéronef et du nombre de
+minutes de vol.
+3 Une autorisation de la Direction générale des douanes est requise pour l’obtention
+
+en exonération d’impôt.
+4 L’exonération fiscale pour les carburants pour avions peut aussi être octroyée en
+
+procédure de remboursement.
+
+Section 2
 Remboursement de l’impôt pour les vapeurs d’hydrocarbures
 Art. 3
 L’impôt est remboursé sur:
@@ -50,19 +96,10 @@ b.
 
 0,9 pour mille du volume imposable lors du chargement dans les wagonsciternes.
 
-RO 1997 48
-1
-RS 641.61
-2
-RS 641.611
+Section 3
 
-1
+Remboursement de l’impôt aux agriculteurs
 
-641.612
-
-Impôts
-
-Section 3: Remboursement de l’impôt aux agriculteurs
 Art. 4
 
 Principe
@@ -96,6 +133,10 @@ Véhicules et machines
 1 Le remboursement intégral est accordé pour les véhicules à moteur à deux essieux
 
 suivants:
+2
+
+Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+
 a.
 
 les tracteurs;
@@ -104,13 +145,15 @@ b.
 
 les porte-engins;
 
+641.612
+
 c.
 
 les chariots à moteurs;
 
 d.
 
-les véhicules agricoles combinés visés à l’article 161, 3e alinéa, de l’ordonnance du 19 juin 19953 concernant les exigences techniques requises pour
+les véhicules agricoles combinés visés à l’article 161, 3e alinéa, de l’ordonnance du 19 juin 19955 concernant les exigences techniques requises pour
 les véhicules routiers;
 
 e.
@@ -127,23 +170,15 @@ Surfaces déterminantes
 1 Pour déterminer les chiffres de superficie, on tiendra compte des surfaces et des
 
 cultures suivantes:
+
+5
+
 a.
 
-3
-
-2
-
 des prés naturels et artificiels, c’est-à-dire des surfaces d’affouragement qui,
-durant la période de remboursement (art. 59, 2e al., Oimpmin), ont été fau-
-
-RS 741.41
-
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
-
-641.612
-
-chées au moins une fois au moyen d’un engin à moteur pour la récolte du
+durant la période de remboursement (art. 59, 2e al., Oimpmin), ont été fauchées au moins une fois au moyen d’un engin à moteur pour la récolte du
 fourrage;
+
 b.
 
 des aérodromes, places d’exercice et allmends qui, durant la période de remboursement, ont été fauchés au moins une fois au moyen d’un engin à moteur pour la récolte du fourrage;
@@ -188,6 +223,14 @@ des roseaux de Chine;
 l.
 
 des cultures de fleurs à couper.
+
+RS 741.41
+
+3
+
+641.612
+
+Impôts
 
 2 Le chiffre de superficie est la somme qui résulte de la multiplication des surfaces
 
@@ -260,13 +303,7 @@ cultures de fleurs à couper
 
 3
 
-3
-
-641.612
-
 Art. 7
-
-Impôts
 
 Calcul des surfaces de prairies en zone de montagne
 
@@ -335,7 +372,13 @@ jour déterminant fixé par la Direction générale des douanes. On tiendra comp
 des propres animaux placés en estivage.
 5 Les corporations alpestres n’ont pas droit au remboursement de l’impôt.
 
+4
+
+Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+
 Art. 8
+
+641.612
 
 Divers genres de carburants
 
@@ -369,9 +412,6 @@ Art. 9
 Indemnités versées aux offices communaux de la culture des champs
 
 L’indemnité de la Confédération se monte à 7 francs:
-
-4
-
 a.
 
 par demande d’examen ou d’éclaircissement;
@@ -380,11 +420,10 @@ b.
 
 par quart d’heure entamé de la coopération aux contrôles d’entreprise.
 
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+Section 4
 
-641.612
+Remboursement de l’impôt aux sylviculteurs
 
-Section 4: Remboursement de l’impôt aux sylviculteurs
 Art. 10
 1 Le remboursement est accordé pour les machines, les véhicules, les travaux et les
 
@@ -407,7 +446,25 @@ munies de moteur à essence et à huile diesel.
 3 Sont réputées exploitants forestiers au sens de l’article 61, 2e alinéa, les personnes
 qui exploitent la forêt pour leur propre compte et à leurs risques.
 
-Section 5: Dispositions finales
+5
+
+641.612
+
+Impôts
+
+Section 4a6 Autres remboursements de l’impôt
+Art. 10a
+1 Les marchandises dont l’emploi n’est pas connu au moment de la naissance de la
+créance fiscale doivent être imposées au taux supérieur.
+2 Sur administration de la preuve que la marchandise a été utilisée à des fins donnant
+
+droit à l’allégement fiscal, la différence entre le taux supérieur et le taux inférieur est
+remboursée.
+
+Section 5
+
+Dispositions finales
+
 Art. 11
 
 Abrogation et modification du droit en vigueur
@@ -415,23 +472,34 @@ Abrogation et modification du droit en vigueur
 1. Sont abrogées:
 a.
 
-l’ordonnance du 28 mai 19754 concernant le remboursement de droits de
+l’ordonnance du 28 mai 19757 concernant le remboursement de droits de
 douane grevant les carburants;
 
 b.
 
-l’ordonnance du 15 août 19725 réglant le remboursement des redevances
+l’ordonnance du 15 août 19728 réglant le remboursement des redevances
 douanières perçues sur les carburants utilisés à des fins agricoles et sylvicoles.
 
-2. L’ordonnance du 5 novembre 19876 sur le régime du revers est modifiée comme
+2. L’ordonnance du 5 novembre 19879 sur le régime du revers est modifiée comme
 suit:
 Annexe, IIe partie
 Abrogée
+3. L’ordonnance du 15 juin 199010 sur les compétences de l’Administration des
+douanes en matière pénale est modifiée comme suit:
+Préambule
+...
+Art. 2, let. a
+...
+6
+7
+8
+9
 
-4
-5
+10
+
 6
 
+Introduite par le ch. I de l’O du DFF du 15 oct. 2002 (RO 2002 3647).
 [RO 1975 989, 1987 2345]
 [RO 1972 2341, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883 ch. I et II,
 1995 4425 annexe 1 ch. II 1]
@@ -439,20 +507,13 @@ Abrogée
 808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757, 1997 48
 art. 11 ch. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063
 1381 1448 2201. RO 1999 2474 art. 3 let. a]
+[RO 1990 1036. RO 1999 746 art. 5]
 
-5
+Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+
+Art. 12
 
 641.612
-
-Impôts
-
-3. L’ordonnance du 15 juin 19907 sur les compétences de l’Administration des
-douanes en matière pénale est modifiée comme suit:
-Préambule
-...
-Art. 2, let. a
-...
-Art. 12
 
 Entrée en vigueur
 
@@ -460,20 +521,16 @@ La présente ordonnance entre en vigueur le 1er janvier 1997.
 
 7
 
-6
-
-[RO 1990 1036. RO 1999 746 art. 5]
-
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
-
 641.612
 
-Annexe 18
+Impôts
+
+Annexe 111
 (art. 1er)
 
 Allégement fiscal
 No du tarif
-de douane9
+de douane12
 
 Désignation de la marchandise
 
@@ -489,7 +546,8 @@ par 1000 l
 Fr.
 
 Groupe 1: transport public
-2707. 1010
+2707.
+1010
 2010
 3010
 4010
@@ -497,40 +555,33 @@ Groupe 1: transport public
 6010
 9110
 9910
-2709. 0010
-2710. 1111
-1112
-1119
-1911
-1912
-1919
-2711.
-1110
-1210
-1310
-1410
-1910
+2709.
+0010
 
-benzol
 154.—
-toluol
 154.—
-xylol
 154.—
-naphtalène
 154.—
-autres mélanges
-d’hydrocarbures aromatiques
+
+exempt
+exempt
+exempt
+exempt
+
 154.—
-phénols
 154.—
-huiles de créosote
 154.—
-autres produits du no 2707
 154.—
-Huiles brutes de pétrole ou
+
+exempt
+exempt
+exempt
+exempt
+
 154.—
-de minéraux bitumineux
+
+exempt
+
 154.—
 essence et ses fractions
 161.50
@@ -564,15 +615,32 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
+
+benzol
+toluol
+xylol
+naphtalène
+autres mélanges
+d’hydrocarbures aromatiques
+phénols
+huiles de créosote
+autres produits du no 2707
+Huiles brutes de pétrole ou
+de minéraux bitumineux
+
+2710.
+1111
+1112
+1119
+1911
+1912
+1919
+2711.
+1110
+1210
+1310
+1410
+1910
 
 Les courses suivantes
 des entreprises de
@@ -603,8 +671,10 @@ Fr.
 2110
 2910
 
+11
+12
+
 8
-9
 
 – à l’état gazeux:
 – – gaz naturel
@@ -616,23 +686,21 @@ Fr.
 exempt
 exempt
 
-Nouvelle teneur selon le ch. I de l'O du DFF du 23 nov. 2001, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFF du 23 nov. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3383).
 RS 632.10 annexe
 
-7
-
-641.612
+Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
 
 No du tarif
-de douane9
-
-Impôts
+de douane12
 
 Désignation de la marchandise
 
 Taux de faveur
 Impôt
+
+641.612
 
 Emploi
 
@@ -642,41 +710,53 @@ par 1000 l
 à 15 °C
 Fr.
 
-2901. 1011
+2901.
+1011
 2110
 2210
 2310
 2411
 2911
-2905. 1110
-3824. 9030
 
 Hydrocarbures acycliques, à l’état
 gazeux
 
+91.80
+91.80
+91.80
+91.80
+91.80
+91.80
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+2905.
+1110
+
 méthanol
+
+59.90
+
+exempt
+
+9030
+
 ester de méthyle de colza
 
-91.80
-91.80
-91.80
-91.80
-91.80
-91.80
-59.90
 122.80
 
 exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
+
+3824.
 
 Groupe 2: agriculture, sylviculture, pêche professionnelle
-2710. 1111
+2710.
+1111
 1912
 
 essence et ses fractions
@@ -685,12 +765,13 @@ huile diesel
 154.—
 172.80
 
-exempt Pour l’agriculture et la
+Pour l’agriculture et la
 exempt sylviculture ainsi que la
-pêche professionnelle
+exempt pêche professionnelle
 
-Groupe 3: carburants pour des usages stationnaires déterminés10
-2707. 1010
+Groupe 3: carburants pour des usages stationnaires déterminés13
+2707.
+1010
 2010
 3010
 4010
@@ -698,23 +779,6 @@ Groupe 3: carburants pour des usages stationnaires déterminés10
 6010
 9110
 9910
-2709. 0010
-2710. 1111
-1112
-1119
-1911
-1912
-1919
-2901. 1091
-2421
-2991
-2902. 1110
-1910
-10
-
-11
-
-8
 
 benzol
 toluol
@@ -725,48 +789,55 @@ d’hydrocarbures aromatiques
 phénols
 huiles de créosote
 autres produits du no 2707
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+2709.
+0010
+
 Huiles brutes de pétrole
 ou de minéraux bitumineux
+
+8.80
+
 essence et ses fractions
 white spirit
 huiles de ce numéro
 pétrole
 huile diesel
-huiles de ce numéro
-Hydrocarbures acycliques,
-autres qu’à l’état gazeux
-Hydrocarbures cycliques
 
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
 8.80
 9.20
 3.—
 9.50
 3.—
-3.—
-8.80
-8.80
-8.80
-8.80
-8.80
 
-exempt – Propulsion de
+2710.
+1111
+1112
+1119
+1911
+1912
+
+13
+
+14
+
+– Propulsion de
 moteurs dans les
 exempt
 exempt
 systèmes de couplage
 exempt
 chaleur-force
-– Mise en marche
-exempt
+exempt – Mise en marche
 de groupes
 exempt
 électrogènes
@@ -774,17 +845,13 @@ exempt
 stationnaires
 exempt
 (propulsion de
-générateurs)11
-exempt – Essais de moteurs
-neufs de propre
 exempt
+générateurs)14
+– Essais de moteurs
+neufs de propre
 construction, sur le
 exempt
 banc d’essai
-exempt
-exempt
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -798,16 +865,122 @@ On considère aussi comme groupes électrogènes stationnaires les groupes trans
 fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
 ne sont pas considérés comme groupes électrogènes stationnaires.
 
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+9
+
+641.612
 
 No du tarif
-de douane9
+de douane12
+
+Impôts
 
 Désignation de la marchandise
 
 Taux de faveur
 Impôt
 
+1919
+2901.
+1091
+2421
+2991
+2902.
+
+huiles de ce numéro
+Hydrocarbures acycliques,
+autres qu’à l’état gazeux
+
+Surtaxe
+
+3.—
+
+exempt
+
+8.80
+8.80
+8.80
+
+exempt
+exempt
+exempt
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+8.80
+
+exempt
+
+8.80
+
+exempt
+
+8.80
+
+exempt
+
+Hydrocarbures cycliques
+1110
+1910
 2010
 3010
 4110
@@ -817,7 +990,9 @@ Impôt
 6010
 7010
 9010
-2905. 1110
+
+2905.
+1110
 1210
 1410
 1510
@@ -825,7 +1000,8 @@ Impôt
 1910
 2210
 2910
-2909. 1910
+2909.
+1910
 2010
 3010
 4210
@@ -834,25 +1010,30 @@ Impôt
 4910
 5010
 6010
-3811. 9010
+3811.
+9010
 
-3814. 0010
+3814.
+0010
 
-3817. 0010
-3824. 9030
+3817.
+0010
 
-...
+10
+
+Emploi
 
 Alcools acycliques et leurs dérivés
 halogénés, sulfonés, nitrés ou
 nitrosés
 
-Ethers, éthers-alcools, éthersphénols, éthers-alcools-phénols,
+Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols,
 peroxydes d’alcools, peroxydes
 d’éthers, peroxydes de cétones
 (de constitution chimique définie
 ou non), et leurs dérivés halogénés,
 sulfonés, nitrés ou nitrosés
+
 Inhibiteurs d’oxydation, additifs
 peptisants, améliorants de viscosité,
 additifs anticorrosifs et autres additifs préparés pour huiles minérales
@@ -866,6 +1047,24 @@ compris ailleurs; préparations conçues pour enlever les peintures ou
 les vernis
 Alkylbenzènes et alkylnaphtalènes
 en mélanges
+
+Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+
+No du tarif
+de douane12
+
+Désignation de la marchandise
+
+Taux de faveur
+Impôt
+
+3824.
+9030
+
+...
+2710.
+1992
+
 Produits chimiques et préparations
 des industries chimiques ou des
 industries connexes (y compris
@@ -874,123 +1073,37 @@ produits naturels), non dénommés
 ni compris ailleurs
 Carburants d’autres matières
 premières
-
-641.612
-
-Emploi
-
-Surtaxe
-
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-8.80
-
-exempt
-
-8.80
-
-exempt
-
-8.80
-
-exempt
-
-8.80
-
-exempt
-
-9
-
-641.612
-
-No du tarif
-de douane9
-
-Impôts
-
-Désignation de la marchandise
-
-Taux de faveur
-Impôt
-
-2710.
-1992
-
 huiles pour le chauffage:
 – extra-légère
 
 – moyenne et lourde
 
+641.612
+
 Emploi
 
 Surtaxe
+
+8.80
+
+exempt
+
+8.80
+
+exempt
 
 – Propulsion de
 moteurs dans les
 systèmes de couplage
 par
-chaleur-force12
+chaleur-force15
 1000 kg Fr.
 – Mise en marche de
 groupes électrogènes
 3.60 exempt
 stationnaires
 (propulsion de
-générateurs)13 14
+générateurs)16 17
 3.—
 
 exempt
@@ -1042,6 +1155,10 @@ exempt
 par
 1000 kg Fr.
 
+15
+16
+17
+
 2.10
 2.10
 
@@ -1066,22 +1183,43 @@ neufs, de propre
 construction, sur le
 banc d’essai
 
+L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur
+a déposé une déclaration de garantie auprès de la Direction générale des douanes.
+L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur
+a déposé une déclaration de garantie auprès de la Direction générale des douanes.
+On considère aussi comme groupes électrogènes stationnaires les groupes transportables à
+fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
+ne sont pas considérés comme groupes électrogènes stationnaires.
+
+11
+
+641.612
+
+No du tarif
+de douane12
+
+Impôts
+
+Désignation de la marchandise
+
+Taux de faveur
+Impôt
+
+Emploi
+
+Surtaxe
+
 par 1000 l
 à 15 °C
 Fr.
 
-2901. 1011
+2901.
+1011
 2110
 2210
 2310
 2411
 2911
-
-12
-13
-14
-
-10
 
 Hydrocarbures acycliques,
 à l’état gazeux
@@ -1093,79 +1231,71 @@ Hydrocarbures acycliques,
 1.10
 1.10
 
-exempt – Propulsion de
 exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+– Propulsion de
 turbines et de
-exempt
 moteurs à gaz de
-exempt
 groupes électrogènes
-exempt
 et de systèmes de
-exempt
 couplage chaleurforce stationnaires
 – Essais de moteurs
 et de turbines à gaz,
-
-L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur
-a déposé une déclaration de garantie auprès de la Direction générale des douanes.
-L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur
-a déposé une déclaration de garantie auprès de la Direction générale des douanes.
-On considère aussi comme groupes électrogènes stationnaires les groupes transportables à
-fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
-ne sont pas considérés comme groupes électrogènes stationnaires.
-
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
-
-No du tarif
-de douane9
-
-Désignation de la marchandise
-
-Taux de faveur
-Impôt
-
-641.612
-
-Emploi
-
-Surtaxe
-
 neufs, de propre
 construction, sur le
 banc d’essai
+
 Groupe 4: autres
-2710. 1191
+2710.
+1191
 
 essence et ses fractions
 
-2710. 1191
-2710. 1911
+1191
 
 essence et ses fractions
+
+1911
+
 pétrole pour avions
 
-2710. 1911
+1911
 
 pétrole pour avions
 
-2710. 1999
+1999
 
 gas-oil
 
-2905. 1110
-3824. 9030
+1110
 
 méthanol
+
+9030
+
 ester de méthyle de colza
 
-–.90
+2710.
+2710.
 
-exempt Transformations
-pétrochimiques
-2.60 exempt Chauffage industriel
-exempt exempt Ravitaillement
-d’aéronefs étrangers en
+2710.
+2710.
+2905.
+3824.
+
+12
+
+Transformations
+exempt pétrochimiques
+Chauffage industriel
+2.60 exempt
+Ravitaillement
+exempt exempt d’aéronefs étrangers en
 relation avec des
 travaux de maintenance,
 de réparation et de
@@ -1173,21 +1303,20 @@ transformation dans des
 ateliers suisses puis
 envol à destination de
 l’étranger
-9.50 exempt Tests de réacteurs sur le
-banc d’essai
-3.— exempt Lavage des gaz bruts
-dans les installations
+Tests de réacteurs sur le
+9.50 exempt banc d’essai
+Lavage des gaz bruts
+3.— exempt dans les installations
 pétrochimiques
-59.90 exempt Essais en vue de l’utili122.80 exempt sation dans l’agriculture
+Essais en vue de l’utili59.90 exempt sation dans l’agriculture
 et la sylviculture, à la
-condition qu’aucun
+122.80 exempt condition qu’aucun
 transport ne soit exécuté
+–.90
 
-11
+Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
 
 641.612
-
-Impôts
 
 Annexe 2
 (art. 4, 2e al.)
@@ -1202,8 +1331,6 @@ de superficie
 4
 5
 6
-
-12
 
 Consommation selon les normes
 en litres
@@ -1255,9 +1382,11 @@ diesel
 1196
 1275
 
+13
+
 641.612
 
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+Impôts
 
 Annexe 3
 (art. 10, 1er al.)
@@ -1273,6 +1402,8 @@ les normes en litres
 3.
 
 4.
+
+14
 
 Transports d’ouvriers, de matériel et de machines à l’intérieur
 des forêts, au moyen des tracteurs, chariots à moteur, machines à
@@ -1362,11 +1493,3 @@ diesel
 
 0,8
 0,9
-
-13
-
-641.612
-
-14
-
-Impôts
