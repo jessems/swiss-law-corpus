@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012"
 title: "Ordinanza del 10 dicembre 1990 per la promozione delle attività giovanili extrascolastiche (Ordinanza sulle attività giovanili, OAG)"
 short: "OAG"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2012_2012_2012-20020101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2012_2012_2012-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ extrascolastiche
 446.11
 
 (Ordinanza sulle attività giovanili, OAG)
-del 10 dicembre 1990 (Stato 29 gennaio 2002)
+del 10 dicembre 1990 (Stato 18 novembre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 12 capoverso 1 della legge federale del 6 ottobre 19891 sulla promozione delle attività giovanili extrascolastiche (legge sulle attività giovanili – LAG),
@@ -49,7 +49,6 @@ Importo globale annuo
 
 globale annuo è determinato in considerazione del campo d’attività
 (art. 4) e delle strutture (art. 5 cpv. 1) dell’istituzione responsabile.
-
 2 L’importo globale annuo è assegnato per un anno civile, in base alle condizioni
 
 vigenti negli ultimi tre anni.2
@@ -63,7 +62,6 @@ Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 179).
 1
 
 446.11
-
 Art. 4
 
 Lingue. Arti. Cultura
@@ -101,9 +99,8 @@ Le convenzioni in materia di prestazioni possono essere concluse con istituzioni
 a.
 
 che rappresentano a livello nazionale, in qualità di associazione mantello, di
-piattaforma di coordinamento o in modo analogo, un numero notevole di
-istituzioni responsabili che adempiono compiti di cui all’articolo 5 capoverso
-1 lettere a–c LAG;
+piattaforma di coordinamento o in modo analogo, un numero notevole di istituzioni responsabili che adempiono compiti di cui all’articolo 5 capoverso 1
+lettere a–c LAG;
 
 b.
 
@@ -119,7 +116,6 @@ Formazione dei responsabili d’attività giovanili
 dette per i giovani dalle istituzioni responsabili (corsi, seminari, cicli di formazione,
 ecc.). Questa formazione deve distinguersi chiaramente dalle attività statutarie ordinarie, curare il perfezionamento o la formazione continua dei partecipanti destinati a
 funzioni direttive e di consulenza, nonché migliorare le loro conoscenze e capacità.
-
 3
 4
 5
@@ -135,17 +131,19 @@ Promozione delle attività giovanili extrascolastiche – O
 446.11
 
 2 L’UFC conviene con le istituzioni responsabili i requisiti riguardanti la formazione
-dei responsabili di attività giovanili.6
 
+dei responsabili di attività giovanili.6
 Art. 87
 
 Calcolo delle indennità assegnate per la formazione dei responsabili
 di attività giovanili
 
-1 La formazione dei responsabili di attività giovanili è indennizzata una volta
-all’anno.
-2 Le prestazioni delle istituzioni responsabili sono valutate secondo un sistema di
+1 La
 
+formazione dei responsabili di attività giovanili è indennizzata una volta
+all’anno.
+
+2 Le prestazioni delle istituzioni responsabili sono valutate secondo un sistema di
 punteggi che tiene conto in particolare del numero di giorni di formazione, del numero dei partecipanti e dell’importanza regionale o nazionale dei corsi.
 3 Le istituzioni responsabili ricevono un’indennità calcolata in funzione del numero
 
@@ -159,9 +157,9 @@ Sussidio a progetti particolari
 1 I crediti disponibili come sussidi a progetti particolari vengono adibiti a progetti
 
 nazionali ed internazionali.
-2 I sussidi per progetti particolari sono assegnati
+2I
 
-quattro volte l’anno. Tre quarti
+sussidi per progetti particolari sono assegnati quattro volte l’anno. Tre quarti
 dell’importo in questione vengono pagati, di regola, al momento della decisione
 d’assegnamento. La rimanenza è pagata a progetto ultimato, in base a un rapporto e a
 un consuntivo.
@@ -198,7 +196,6 @@ Nuovo testo giusta il n. I dell’O del 22 dic. 1993 (RU 1994 18).
 3
 
 446.11
-
 Art. 12
 
 Lingue. Arti. Cultura
@@ -220,9 +217,10 @@ Presentazione delle domande
 
 domande inerenti all’ottenimento di importi globali annui vanno presentate
 all’UFC entro la fine di marzo, corredate del conto dei risultati e del bilancio dell’esercizio decorso, nonché del programma e del preventivo dell’anno corrente.
-L’UFC notifica le sue decisioni e conclude le convenzioni in materia di prestazioni
-al più tardi entro il 1° luglio.8
+L’UFC notifica le sue decisioni e conclude le convenzioni in materia di prestazioni al
+più tardi entro il 1° luglio.8
 2 Le domande d’indennità per la formazione dei responsabili delle attività giovanili
+
 vanno presentate all’UFC, corredate del conteggio delle spese, al più tardi alle seguenti scadenze: 31 maggio per il 1° trimestre, 31 agosto per il 2° trimestre, 30 novembre per il 3° trimestre, 28 febbraio per il 4° trimestre. L’UFC decide al più tardi
 alla fine di aprile dell’anno seguente.9
 3 Le domande di sussidio inerenti a determinati progetti vanno presentate all’UFC
@@ -238,23 +236,27 @@ Consegna gratuita di stampati federali
 
 1 Le istituzioni sussidiabili giusta la LAG possono ottenere gratuitamente dall’Uffi-
 
-cio centrale federale degli stampati e del materiale (UCFSM) gli stampati federali
+cio centrale federale degli stampati e del materiale (UCFSM)11 gli stampati federali
 occorrenti per le loro attività.
 2 D’intensa con la Cancelleria federale e con gli Uffici interessati, l’UFC allestisce
 ogni anno in casi giustificati, anche più spesso - un elenco degli stampati ottenibili
 gratuitamente.
-3 Presupposto per la consegna gratuita è la presentazione di un’attestazione
+3 Presupposto
+
+per la consegna gratuita è la presentazione di un’attestazione
 dell’UFC, che va presentata all’UFCMS.
 
 8
 9
 10
+11
 
 4
 
 Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 179).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1993 (RU 1994 18).
 Abrogato dal n. I dell’O del 22 dic. 1993 (RU 1994 18).
+Ora: Ufficio federale delle costruzioni e della logistica, Diffusione delle pubblicazioni.
 
 Promozione delle attività giovanili extrascolastiche – O
 
@@ -267,9 +269,9 @@ Materiale dell’esercito e materiale sportivo
 1 Per la formazione dei responsabili d’attività giovanili è prestato gratuitamente ma-
 
 teriale dell’esercito e materiale sportivo.
-2 La Scuola federale dello sport di Macolin (SFSM) è competente per la consegna
+2 La Scuola federale dello sport di Macolin (SFSM) è competente per la consegna del
 
-del materiale.
+materiale.
 3 Presupposto per il prestito gratuito del materiale è la presentazione di un’attesta-
 
 zione dell’UFC, che va presentata alla SFSM.
@@ -282,13 +284,16 @@ Coordinamento con la promozione della ginnastica e dello sport
 1 Una
 
 medesima attività non può esser promossa simultaneamente in virtù della
-legge federale, del 17 marzo 197211, che promuove la ginnastica e lo sport, e della
+legge federale, del 17 marzo 197212, che promuove la ginnastica e lo sport, e della
 LAG.
+2 Se è fatto valere un riconoscimento nel senso dell’articolo l9 dell’ordinanza del DFI
 
-2 Se è fatto valere un riconoscimento nel senso dell’articolo l9 dell’ordinanza del
-DFI del 10 novembre 198012 concernente Gioventù e Sport (OG + S) per la formazione di responsabili delle attività giovanili la procedura è disciplinata dal capitolo 3
-della OG + S. Il riconoscimento va chiesto direttamente alla SFSM.
-3 L’UFC non rilascia riconoscimenti a chi abbia compiuto una formazione di responsabile di attività giovanili.
+del 10 novembre 198013 concernente Gioventù e Sport (OG + S) per la formazione di
+responsabili delle attività giovanili la procedura è disciplinata dal capitolo 3 della
+OG + S. Il riconoscimento va chiesto direttamente alla SFSM.
+3 L’UFC non rilascia riconoscimenti a chi abbia compiuto una formazione di respon-
+
+sabile di attività giovanili.
 4 L’UFC e la SFSM coordinano l’esecuzione delle due leggi federali.
 
 Art. 18
@@ -297,26 +302,33 @@ Collaborazione con le associazioni mantello che si occupano
 d’attività giovanili
 
 L’UFC indice almeno una volta all’anno una seduta di coordinamento con le associazioni mantello che si occupano d’attività giovanili.
-Art. 19
+Art. 1914
 
-Commissione federale per la gioventù
+Commissione federale per l’infanzia e la gioventù
 
-La Commissione federale per la gioventù elabora il proprio regolamento che deve
-essere approvato dal DFI.
+La Commissione federale per l’infanzia e la gioventù elabora il proprio regolamento
+che deve essere approvato dal DFI.
 
-Capitolo 4: Entrata in vigore
-Art. 20
-La presente ordinanza entra in vigore il 1° gennaio 1991.
-
-11
 12
+13
+
+14
 
 RS 415.0
-RS 415.31
+[RU 1980 1749, 1981 398, 1983 385 1055 , 1984 1021, 1986 20, 1987 30, 1988 52,
+1989 302, 1990 1079, 1991 2574, 1993 12 3185, 1994 101 1462, 1995 1402 4842,
+1996 3115, 1997 1381, 2000 2974. RU 2002 4040 art. 55]. Vedi ora l'O del DDPS del 7
+nov. 2002 concernente Gioventù e Sport (RS 415.31).
+Nuovo testo giusta il n. I dell'O del 26 set. 2003, in vigore dal 1° gen. 2004 (RU 2003
+3993).
 
 5
 
 446.11
+
+Capitolo 4: Entrata in vigore
+Art. 20
+La presente ordinanza entra in vigore il 1° gennaio 1991.
 
 6
 
