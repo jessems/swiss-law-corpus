@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordonnance du 7 mars 2003 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)"
 short: "Org-DDPS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’organisation du Département fédéral de la défense,
 de la protection de la population et des sports
 (Org-DDPS)
-du 7 mars 2003 (Etat le 1er juillet 2003)
+du 7 mars 2003 (Etat le 28 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi fédérale du 21 mars 1997
@@ -32,8 +32,7 @@ Art. 1
 
 Objectifs
 
-Dans ses principaux domaines d’activité que sont la défense, la protection de la
-population et les sports, le Département fédéral de la défense, de la protection de la
+Dans ses principaux domaines d’activité que sont la défense, la protection de la population et les sports, le Département fédéral de la défense, de la protection de la
 population et des sports (département) poursuit les objectifs suivants:
 a.
 
@@ -44,13 +43,11 @@ et de défense à long terme et apporte, dans le domaine militaire, ses contribu
 
 b.
 
-il contribue à la protection de la population contre les conséquences de
-catastrophes, de situations d’urgence et de menaces politico-militaires;
+il contribue à la protection de la population contre les conséquences de catastrophes, de situations d’urgence et de menaces politico-militaires;
 
 c.
 
-il crée les conditions nécessaires à la promotion du sport dans l’intérêt du
-développement de la jeunesse et de la santé publique en général;
+il crée les conditions nécessaires à la promotion du sport dans l’intérêt du développement de la jeunesse et de la santé publique en général;
 
 d.
 
@@ -66,7 +63,6 @@ RS 172.010.1
 1
 
 172.214.1
-
 Art. 2
 
 Chancellerie fédérale et départements fédéraux
@@ -108,8 +104,10 @@ Art. 4
 
 Compétences particulières
 
-Le département défend les intérêts de la Confédération en sa qualité d’actionnaire de
-la société de participation des entreprises d’armement de la Confédération.
+1 Le département défend les intérêts de la Confédération en sa qualité d’actionnaire
+
+de la société de participation des entreprises d’armement de la Confédération.
+2 Il édicte des prescriptions visant à la sauvegarde du secret militaire.3
 
 Chapitre 2
 Les groupements, offices et autres unités administratives
@@ -121,20 +119,23 @@ Objectifs et fonctions
 
 Le Secrétariat général exerce les fonctions prévues à l’art. 42 LOGA et assume les
 tâches suivantes à l’échelon départemental:
+a.
+
+3
 
 2
 
-a.
-
 il soutient le chef du département dans son rôle de membre du Conseil fédéral et dans la conduite des affaires du département;
 
-b.
-
-il est chargé de la stratégie, de la planification, du contrôle, de la coordination et de la révision interne;
+Introduit par le ch. I de l'O du 10 déc. 2004 (RO 2004 5257).
 
 Organisation du DDPS
 
 172.214.1
+
+b.
+
+il est chargé de la stratégie, de la planification, du contrôle, de la coordination et de la révision interne;
 
 c.
 
@@ -157,8 +158,7 @@ des archives au sein du département et de l’armée;
 
 g.
 
-il pourvoit à la législation et à l’application du droit et donne des conseils
-juridiques.
+il pourvoit à la législation et à l’application du droit et donne des conseils juridiques.
 
 Art. 6
 
@@ -167,12 +167,11 @@ la situation et de détection précoce
 
 1 Le coordonnateur des renseignements et le Bureau d’appréciation de la situation et
 
-de détection précoce veillent à la collaboration des services de renseignement et
-optimisent l’appui fourni au Conseil fédéral dans son activité de direction au sein du
+de détection précoce veillent à la collaboration des services de renseignement et optimisent l’appui fourni au Conseil fédéral dans son activité de direction au sein du
 domaine de la sécurité.
-2 Ils sont subordonnés administrativement au Secrétariat général et techniquement
+2 Ils sont subordonnés administrativement au Secrétariat général et techniquement au
 
-au président de l’organe de direction pour la sécurité.
+président de l’organe de direction pour la sécurité.
 
 Section 2
 
@@ -180,6 +179,7 @@ Direction de la politique de sécurité
 
 Art. 7
 1 La Direction de la politique de sécurité est au service du chef du département en
+
 tant qu’état-major pour diriger les affaires essentielles dans les domaines de la
 défense, de la protection de la population et de l’armement.
 2 Pour atteindre cet objectif, elle assume les tâches suivantes:
@@ -214,7 +214,7 @@ Art. 8
 1 Conformément aux directives politiques, la Direction du renseignement stratégique
 
 assure le service de renseignement étranger permanent conformément à l’art. 99 de
-la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire3.
+la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire4.
 2 Elle est subordonnée au chef du département en tant qu’état-major.
 
 Section 4
@@ -264,7 +264,7 @@ Objectifs et fonctions
 1 Le Groupement Défense est dirigé par le chef de l’armée.
 2 Il poursuit, conformément aux directives politiques, les objectifs suivants:
 
-3
+4
 
 4
 
@@ -277,8 +277,7 @@ il assure la disponibilité de l’armée dans la perspective:
 
 b.
 
-il assure le développement de l’armée dans la perspective des exigences
-futures.
+il assure le développement de l’armée dans la perspective des exigences futures.
 
 RS 510.10
 
@@ -344,26 +343,42 @@ professionnels et des officiers de milice;
 e.
 
 les Forces terrestres:
-elles assurent les disponibilités de base et opérationnelles des formations
-subordonnées;
+elles assurent les disponibilités de base et opérationnelles des formations subordonnées;
 
 f.
 
 les Forces aériennes:
-elles assurent les disponibilités de base et opérationnelles des formations
-subordonnées;
+elles assurent les disponibilités de base et opérationnelles des formations subordonnées;
 
 g.
 
 la base logistique de l’armée:
-elle assume les tâches transversales des Forces terrestres et des Forces
-aériennes et appuie celles-ci pour l’instruction et l’engagement.
+elle assume les tâches transversales des Forces terrestres et des Forces aériennes et appuie celles-ci pour l’instruction et l’engagement.
+
+h.5 la Base d’aide au commandement:
+elle fournit des prestations pour l’ensemble de l’aide au commandement de
+l’armée et pour le soutien technique de la gestion nationale des crises dans
+les domaines des technologies de l’information et de la communication
+(TIC), des infrastructures de conduite, des méthodes de conduite, de la
+conduite de la guerre électronique, de la cryptologie et de la radio d’ambas5
+
+Introduite par le ch. I de l'O du 10 déc. 2004 (RO 2004 5257).
 
 5
 
 172.214.1
 
 Chancellerie fédérale et départements fédéraux
+
+sade; elle fournit également des prestations ordinaires dans le domaine TIC
+au profit de l’administration du département.
+Art. 11a6
+
+Compétences particulières
+
+Le Groupement Défense édicte des prescriptions concernant la sécurité lors de la
+manutention des munitions et des explosifs au sein de l’armée, de l’administration et
+de leurs exploitations.
 
 Section 6
 
@@ -373,11 +388,12 @@ Art. 12
 
 Objectifs et fonctions
 
-1 En tant que centre pour les systèmes militaires et civils, le groupement armasuisse
+1 En tant que centre pour les systèmes militaires et civils et conformément aux di-
 
-assure, en temps utile et conformément aux directives politiques et aux principes
-économiques, l’approvisionnement de l’armée, du département et de tiers, en produits et services dans les domaines des systèmes, de l’informatique, du matériel et
-des constructions.
+rectives politiques, le Groupement armasuisse assure un approvisionnement de
+l’armée, du département et des tiers en produits et services dans les domaines des
+systèmes d’armes, des systèmes informatiques, du matériel et des constructions; cet
+approvisionnement est effectué selon les principes économiques et dans les délais.7
 2 Pour poursuivre cet objectif, il assume les tâches suivantes:
 
 a.
@@ -404,36 +420,35 @@ Art. 13
 Unités administratives subordonnées et leurs fonctions
 
 Sont subordonnés au groupement armasuisse avec les fonctions suivantes:
+a.8 l’Office fédéral des systèmes de conduite, télématiques et d’instruction:
+il assure l’évaluation préliminaire, l’évaluation, l’acquisition, l’introduction,
+la vente et l’élimination dans les domaines techniques attribués et fait profiter les responsables des systèmes de ses compétences pour les phases de planification, d’utilisation et de mise hors service;
+
+6
+7
+8
 
 6
 
-a.
-
-l’Office fédéral des systèmes de conduite, télématiques et d’instruction:
-il évalue et acquiert des biens et des services dans les domaines techniques
-qui lui sont attribués et il est responsable de leur gestion économique durant
-toute leur durée d’existence, depuis la définition jusqu’à l’élimination;
-
-b.
-
-l’Office fédéral des systèmes d’armes, des véhicules et du matériel:
-il évalue et acquiert des biens et des services dans les domaines techniques
-qui lui sont attribués et il est responsable de leur gestion économique durant
-toute leur durée d’existence, depuis la définition jusqu’à l’élimination;
-
-c.
-
-l’Office fédéral de topographie (swisstopo):
-il gère la mensuration nationale géodésique et topographique, établit les
-cartes nationales, assume la direction générale et la haute surveillance de la
-mensuration officielle et fournit des prestations commerciales dans son
-domaine de spécialisation; il coordonne les besoins de l’administration fédérale en matière de données dans le secteur des systèmes d’information géographique, en gérant un centre d’expertise habilité à donner des directives.
+Introduit par le ch. I de l'O du 10 déc. 2004 (RO 2004 5257).
+Nouvelle teneur selon le ch. I de l'O du 10 déc. 2004 (RO 2004 5257).
+Nouvelle teneur selon le ch. I de l'O du 10 déc. 2004 (RO 2004 5257).
 
 Organisation du DDPS
 
-Section 7
-
 172.214.1
+
+b.9 l’Office fédéral des systèmes d’armes, des véhicules et du matériel:
+il assure l’évaluation préliminaire, l’évaluation, l’acquisition, l’introduction,
+la vente et l’élimination dans les domaines techniques attribués et fait profiter les responsables des systèmes de ses compétences pour les phases de planification, d’utilisation et de mise hors service;
+c.
+
+l’Office fédéral de topographie (swisstopo):
+il gère la mensuration nationale géodésique et topographique, établit les cartes nationales, assume la direction générale et la haute surveillance de la
+mensuration officielle et fournit des prestations commerciales dans son domaine de spécialisation; il coordonne les besoins de l’administration fédérale
+en matière de données dans le secteur des systèmes d’information géographique, en gérant un centre d’expertise habilité à donner des directives.
+
+Section 7
 
 Office fédéral de la protection de la population
 
@@ -450,7 +465,10 @@ b.
 
 il contribue, avec le concours de ses partenaires, à faire face à de tels événements.
 
-2 Pour atteindre ces objectifs, il assume les tâches suivantes:
+2 Pour ces objectifs, il assume les tâches suivantes:10
+
+9
+10
 
 a.
 
@@ -470,38 +488,39 @@ c.
 il élabore les bases utiles à l’organisation et à l’administration de la protection civile, à l’instruction dans ce domaine, au matériel et aux ouvrages de
 protection;
 
+Nouvelle teneur selon le ch. I de l'O du 10 déc. 2004 (RO 2004 5257).
+Nouvelle teneur selon le ch. I de l'O du 10 déc. 2004 (RO 2004 5257).
+
+7
+
+172.214.1
 d.
+
+Chancellerie fédérale et départements fédéraux
 
 il surveille l’exécution par les cantons des prescriptions fédérales concernant
 la protection civile et appuie ces derniers lors de l’instruction et de l’engagement des organisations de la protection de la population;
 
-e.
-
-il garantit l’information du public lorsque les médias civils ne sont plus en
-mesure d’assurer leur mission d’information.
+e.11 il permet la diffusion des informations lors de situations extraordinaires en
+mettant à disposition les infrastructures techniques nécessaires en cas de
+défaillance des moyens civils ordinaires.
 
 Section 8
 
 Office fédéral du sport
 
 Art. 15
-1 L’Office fédéral
+1 L’Office
 
-du sport favorise, conformément aux directives politiques, le
-développement diversifié et durable du sport pour la jeunesse, les adultes et les
-aînés.
+fédéral du sport favorise, conformément aux directives politiques, le
+développement diversifié et durable du sport pour la jeunesse, les adultes et les aînés.
+
 2 Dans ce cadre, il exerce les fonctions suivantes:
 
 a.
 
 il développe des objectifs et des stratégies en faveur de la promotion du
 sport, et en évalue les conséquences;
-
-7
-
-172.214.1
-
-Chancellerie fédérale et départements fédéraux
 
 b.
 
@@ -532,7 +551,7 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de
 
-la défense, de la protection de la population et des sports4 est abrogée.
+la défense, de la protection de la population et des sports12 est abrogée.
 2 La modification du droit actuel figure dans l’annexe.
 
 Art. 18
@@ -541,24 +560,25 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-4
+11
+12
 
 8
 
+Nouvelle teneur selon le ch. I de l'O du 10 déc. 2004 (RO 2004 5257).
 [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 appendice 2 ch. 1 1453, 2003 237]
 
 Organisation du DDPS
 
 172.214.1
-
 Annexe
 (art. 17, al. 2)
 
 Modification du droit en vigueur
-L’annexe de l’OLOGA5 est modifiée comme suit:
+L’annexe de l’OLOGA13 est modifiée comme suit:
 ...
 
-5
+13
 
 RS 172.010.1. Cette modification est insérée dans ladite ordonnance.
 
