@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041201-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -109,10 +109,10 @@ Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
 2
 
-[AS 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912, 1994 396
-808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757, 1997 48
-Art. 11 Ziff. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063
-1381 1448 2201]
+[AS 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912,
+1994 396 808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757,
+1997 48 Art. 11 Ziff. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723,
+1999 1063 1381 1448 2201]
 [AS 1987 2592, 1989 1226]
 
 631.146.31
@@ -218,10 +218,11 @@ brutto
 —.10
 
 Fassung gemäss Ziff. I der V des EFD vom 22. Dez. 2003 (AS 2004 81). Bereinigt durch
-Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 2004
-1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004 (AS 2004 2965), vom
-30. Juni 2004 (AS 2004 3381), vom 30. Aug. 2004 (AS 2004 4127), vom 30. Sept. 2004
-(AS 2004 4349) und vom 30. Nov. 2004 (AS 2004 4969).
+Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004
+(AS 2004 1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004
+(AS 2004 2965), vom 30. Juni 2004 (AS 2004 3381), vom 30. Aug. 2004
+(AS 2004 4127), vom 30. Sept. 2004 (AS 2004 4349), vom 28. Okt. 2004, in Kraft seit
+1. Jan. 2005 (AS 2004 4563) und vom 30. Nov. 2004 (AS 2004 4969).
 
 3
 
@@ -663,32 +664,28 @@ Triticale
 
 Verwendung
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
+zu Futterzwecken in
+Biobetrieben
+zu Futterzwecken in
+Biobetrieben
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-
 20.—
-
-zu Futterzwecken in
-Biobetrieben
-zu Futterzwecken in
-Biobetrieben
-
-30.––
-
 40.—
 20.—
 19.50
-
+30.––
 32.––
 
 zur Teigwarenfabrikation
@@ -818,7 +815,7 @@ Ernährung
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
-23 90 – – Maisgrütze, d.h. grob gebrochene
+23 90 – – Maisgrütze, d. h. grob gebrochene
 zur Herstellung von
 (geschrotete) Maiskörner, entkeimt Cornflakes
 und geschliffen
@@ -1050,7 +1047,7 @@ Schweinefett (einschliesslich Schweine00 18 schmalz) und Geflügelfett
 00 28
 00 29
 1502.
-Fette von Tieren der Rindvieh-, Schaf00 91 oder Ziegengattung, roh oder ausge00 99 schmolzen, auch ausgepresst oder
+Fette von Tieren der Rindvieh-, Schaf00 91 oder Ziegengattung, roh oder aus00 99 geschmolzen, auch ausgepresst oder
 mit Lösungsmitteln ausgezogen
 
 10
@@ -1109,7 +1106,7 @@ Warenbezeichnung
 
 1502.
 
-Fette von Tieren der Rindvieh-, Schaf00 91 oder Ziegengattung, roh oder ausge00 99 schmolzen, auch ausgepresst oder
+Fette von Tieren der Rindvieh-, Schaf00 91 oder Ziegengattung, roh oder aus00 99 geschmolzen, auch ausgepresst oder
 mit Lösungsmitteln ausgezogen
 1503.
 Schmalzstearin, Schmalzöl, Oleostearin,
@@ -1246,7 +1243,7 @@ Zwecken
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1255,7 +1252,7 @@ Entsäuern, Entfärben,
 Desodorieren)
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1296,7 +1293,8 @@ modifiziert
 
 12
 
-Fraktionen von Erdnussöl, auch raffi90 18 niert, nicht chemisch modifiziert,
+Fraktionen von Erdnussöl, auch
+90 18 raffiniert, nicht chemisch modifiziert,
 90 19 mit einem Schmelzpunkt, der über
 demjenigen des Erdnussöls liegt
 
@@ -1395,7 +1393,7 @@ Zwecken
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1453,9 +1451,9 @@ des Sonnenblumen- oder Safloröls liegt
 1512.
 
 Fraktionen von Sonnenblumenöl oder
-19 18 Safloröl, aber nicht chemisch modifi19 19 ziert, mit einem Schmelzpunkt, der über
-demjenigen des Sonnenblumen- oder
-Safloröls liegt, raffiniert
+19 18 Safloröl, aber nicht chemisch
+19 19 modifiziert, mit einem Schmelzpunkt,
+der über demjenigen des Sonnenblumenoder Safloröls liegt, raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt,
 wenn die Fraktionen durch Vermischen
@@ -1475,7 +1473,7 @@ brutto
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1489,7 +1487,7 @@ Zwecken
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1498,7 +1496,7 @@ Entsäuern, Entfärben,
 Desodorieren)
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1535,7 +1533,7 @@ Zwecken
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1544,7 +1542,7 @@ Entsäuern, Entfärben,
 Desodorieren)
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1699,7 +1697,7 @@ brutto
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1713,7 +1711,7 @@ Zwecken
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1749,7 +1747,7 @@ nicht anders zubereitet
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
-und –fetten
+und -fetten
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
@@ -1946,7 +1944,9 @@ Grundstoffen zur
 Weiterverarbeitung
 zur Herstellung von
 alkoholfreiem
-Traubensaft
+Traubensaft oder alkoholfreien Mischungen
+von Traubensaft mit
+anderen Fruchtsäften
 
 3.—
 3.—
@@ -1990,7 +1990,7 @@ zur Weiterverarbeitung
 10 99
 
 Gärkellerhefen mit einem
-10 99 Trockenstoffgehalt bis 20%
+10 99 Trockenstoffgehalt bis 20 %
 
 10 00
 90 00
@@ -2181,10 +2181,11 @@ Faserzement
 zur Herstellung von
 fotografischen Filmen,
 auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten
-oder beschichteten
-Folien zum Bedrucken
-oder Beschriften
+für die lichtempfindliche Emulsion;
+Herstellung von antistatisierten oder
+beschichteten Folien
+zum Bedrucken oder
+Beschriften
 zum Gerben
 
 10.—
@@ -2308,7 +2309,7 @@ ZigarettenVerpackungsZuschnitten, sog.
 hinge lid (HL)
 zur Beschichtung von
 geschäumten
-Polystyrol-platten
+Polystyrolplatten
 zur Verwendung für
 den Displaymarkt oder
 als Standbaumaterial

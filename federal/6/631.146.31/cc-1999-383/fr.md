@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041201-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -80,7 +80,8 @@ b.
 Bases de la perception des droits
 
 pour les reproducteurs de volailles de chair, selon le nombre des volailles de
-chair abattues, la consommation d’aliments fourragers admise pour les reproducteurs étant de 600 g par pièce de volaille de chair abattue.
+chair abattues, la consommation d’aliments fourragers admise pour les
+reproducteurs étant de 600 g par pièce de volaille de chair abattue.
 
 4 Ont droit à un remboursement les agriculteurs indigènes engraisseurs de volailles
 
@@ -229,9 +230,10 @@ brut
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 22 déc. 2003 (RO 2004 81). Mise à jour
 selon le ch. I des O du DFF du 14 janv. 2004 (RO 2004 453), du 31 mars 2004
-(RO 2004 1841), du 30 avril 2004 (RO 2004 2351), du 28 mai 2004 (RO 2004 2965), du
-30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127), du 30 sept. 2004
-(RO 2004 4349) et du 30 nov. 2004 (RO 2004 4969).
+(RO 2004 1841), du 30 avril 2004 (RO 2004 2351), du 28 mai 2004 (RO 2004 2965),
+du 30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127), du 30 sept. 2004
+(RO 2004 4349), du 28 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4563) et
+du 30 nov. 2004 (RO 2004 4969).
 
 3
 
@@ -374,7 +376,7 @@ Froment (blé) dur, non dénaturé
 10 39 Remarque:
 L’allégement douanier est octroyé si,
 en moyenne, au cours d’un trimestre
-civil, au moins 64% de produits de la
+civil, au moins 64 % de produits de la
 mouture sont extraits du blé dur et
 utilisés conformément à l’engagement
 d’emploi.
@@ -386,7 +388,7 @@ Froment (blé) dur, non dénaturé
 10 39 Remarque:
 L’allégement douanier est octroyé si,
 en moyenne, au cours d’un trimestre
-civil, au moins 64% de produits de la
+civil, au moins 64 % de produits de la
 mouture sont extraits du blé dur et
 utilisés conformément à l’engagement
 d’emploi.
@@ -395,7 +397,7 @@ Froment (blé) dur, non dénaturé
 10 39 Remarque:
 L’allégement douanier est octroyé si,
 en moyenne, au cours d’un trimestre
-civil, au moins 64% de produits de la
+civil, au moins 64 % de produits de la
 mouture sont extraits du blé dur et
 utilisés conformément à l’engagement
 d’emploi.
@@ -427,7 +429,6 @@ Froment (blé) tendre et méteil
 1002.
 
 00 11
-00 39
 
 Seigle à ensemencer
 Seigle
@@ -492,7 +493,6 @@ animaux dans des exploitations biologiques
 destiné à être fauché
 à l’état vert
 pour la fabrication de
-succédanés de café
 
 26.––
 exempt
@@ -502,23 +502,89 @@ exempt
 
 631.146.31
 
-Bases de la perception des droits
-
 No du tarif
+
+Bases de la perception des droits
 
 Désignation de la marchandise
 
 Emploi
 
-1002.
-
 Seigle
 
+succédanés de café
 pour usages techniques
 
-28.—
+00 39
+1002.
+1002.
+1003.
+1005.
+1007.
+
+1008.
+
+1008.
+
+1008.
+
+1008.
+
+1008.
+
+1008.
+1008.
+
+1101.
+
+00 39
+00 39
+00 69
+90 29
+00 29
+
+10 29
+
+10 29
+
+20 29
+
+30 20
+
+90 29
+
+90 29
+90 59
 
 Seigle
+Orge
+Grains de maïs
+Sorgho à grains
+
+Sarrasin
+
+Sarrasin
+
+Millet
+
+Alpiste
+
+Triticale
+
+Triticale
+Autres céréales
+
+Farine industrielle de froment, non
+00 29 dénaturée
+Remarque:
+Le régime de faveur n’est accordé
+que si aucun autre produit n’est extrait
+de la farine importée.
+1101.
+Farine de froment, non dénaturée
+00 29
+
+6
 
 pour l’alimentation des
 animaux dans des exploitations biologiques
@@ -560,82 +626,14 @@ l’affouragement
 pour la fabrication
 d’amidon
 
-28.––
-
-1002.
-1003.
-1005.
-1007.
-
-1008.
-
-1008
-
-1008.
-
-1008.
-
-1008.
-
-1008.
-1008.
-
-1101.
-
-00 39
-00 39
-00 69
-90 29
-00 29
-
-10 29
-
-10 29
-
-20 29
-
-30 20
-
-90 29
-
-90 29
-90 59
-
-Orge
-Grains de maïs
-Sorgho à grains
-
-Sarrasin
-
-Sarrasin
-
-Millet
-
-Alpiste
-
-Triticale
-
-Triticale
-Autres céréales
-
-Farine industrielle de froment, non
-00 29 dénaturée
-Remarque:
-Le régime de faveur n’est accordé
-que si aucun autre produit n’est extrait
-de la farine importée.
-1101.
-Farine de froment, non dénaturée
-00 29
-
-6
-
 pour usages techniques
 
 Taux du droit
 Fr. par 100 kg
 brut
 
+28.—
+28.––
 1.85
 —.50
 9.50
@@ -1719,15 +1717,6 @@ suivantes du raffinage:
 désacidification, décoloration, désodorisation)
 pour usages techniques
 
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
-(Par raffinage subséquent, on entend une ou
-plusieurs des étapes
-suivantes du raffinage:
-
-142.70
-
 Autres graisses et huiles végétales
 11 90 (y compris l’huile de jojoba) et leurs
 19 91 fractions, même raffinées, mais non
@@ -1760,14 +1749,8 @@ Autres graisses et huiles végétales
 90 28
 90 98
 
-1516.
-
 16
 
-10 91
-10 99
-20 91
-20 99
 10 91
 10 99
 20 91
@@ -1775,12 +1758,6 @@ Autres graisses et huiles végétales
 
 Graisses et huiles animales ou végétales
 et leurs fractions, partiellement ou
-totalement hydrogénées, interestérifiées,
-réestérifiées ou élaïdinisées, même
-raffinées, mais non autrement préparées
-Graisses et huiles animales ou végétales
-et leurs fractions, autres que les huiles de
-coco et de palmiste, partiellement ou
 totalement hydrogénées, interestérifiées,
 réestérifiées ou élaïdinisées, même
 raffinées, mais non autrement préparées
@@ -1797,8 +1774,23 @@ No du tarif
 
 Désignation de la marchandise
 
+1516.
+
+Graisses et huiles animales ou végétales
+et leurs fractions, autres que les huiles de
+coco et de palmiste, partiellement ou
+totalement hydrogénées, interestérifiées,
+réestérifiées ou élaïdinisées, même
+raffinées, mais non autrement préparées
+
 Emploi
 
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
 désacidification, décoloration, désodorisation)
 1516.
 Graisses et huiles animales ou végétales pour la fabrication de
@@ -1843,38 +1835,16 @@ Glucose, à l’état solide, chimiquement
 pour usages techniques
 30 29 pur ou non
 30 38
-1904.
-Grains de céréales, concassés et préparés pour la fabrication de
-90 90 Remarque:
-corn flakes et produits
-similaires
-Marchandises de la Communauté européenne, de l’Association européenne
-de libre-échange et des pays bénéficiaires
-de préférences selon l’ordonnance
-du 27 juin 1995 sur les droits de douane
-applicables aux marchandises dans
-le trafic avec les Etats ayant conclu des
-accords de libre-échange8: Fr. 4.80.
-2001.
-Cornichons, en récipients
-pour la mise en œuvre
-10 10 excédant 50 kg
-industrielle
-2001.
-Oignons perlés, en récipients
-pour la mise en œuvre
-90 91 excédant 50 kg
-industrielle
-2001.
-Peperoncini (capsicum annuum L.),
-pour la mise en oeuvre
-90 99 en récipients de plus de 50 kg
-industrielle
-8
+10 91
+10 99
+20 91
+20 99
 
 Taux du droit
 Fr. par 100 kg
 brut
+
+142.70
 
 148.––
 
@@ -1885,26 +1855,93 @@ brut
 
 43.—
 7.—
-6.—
-
-3.—
-3.—
-3.—
-
-RS 632.319
 
 17
 
 631.146.31
 
-Bases de la perception des droits
-
 No du tarif
+
+Bases de la perception des droits
 
 Désignation de la marchandise
 
+1904.
+
+Grains de céréales, concassés et préparés
+90 90 Remarque:
+Marchandises de la Communauté européenne, de l’Association européenne
+de libre-échange et des pays bénéficiaires
+de préférences selon l’ordonnance
+du 27 juin 1995 sur les droits de douane
+applicables aux marchandises dans
+le trafic avec les Etats ayant conclu des
+accords de libre-échange8: Fr. 4.80.
+2001.
+Cornichons, en récipients
+10 10 excédant 50 kg
+2001.
+Oignons perlés, en récipients
+90 91 excédant 50 kg
+2001.
+Peperoncini (capsicum annuum L.),
+90 99 en récipients de plus de 50 kg
+2002.
+Pulpes, purées et concentrés de tomates,
+90 10 en récipients de plus de 5 kg, d’une
+teneur en extrait sec de 25 % en poids
+ou plus, composés de tomates et d’eau,
+même additionnés de sel ou
+d’assaisonnement
 2002.
 
+Pulpes de tomates, d’une teneur en
+90 10 extrait sec de 7 à 10 % en poids
+
+2005.
+
+Légumes à cosse, écossés, précuits ou
+40 10 étuvés, séchés, en récipients de plus
+51 10 de 5 kg
+90 11
+2005.
+Peperoncini (capsicum annuum L.),
+9011 en récipients de plus de 50 kg
+2008.
+Pulpes
+20 00
+30 10
+70 10
+70 90
+80 00
+2008.
+Aloe vera
+99 99
+
+8
+
+18
+
+RS 632.319
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour la fabrication de
+corn flakes et produits
+similaires
+
+6.—
+
+pour la mise en œuvre
+industrielle
+pour la mise en œuvre
+industrielle
+pour la mise en oeuvre
+industrielle
 pour la mise en œuvre et
 conditionnement dans
 des récipients hermétiquement fermés
@@ -1912,124 +1949,29 @@ n’excédant pas 5 kg
 ainsi que fabrication
 industrielle de poudre de
 tomates
-Pulpes de tomates, d’une teneur en
 pour la fabrication de
-extrait sec de 7 à 10 % en poids
 sauces prêtes à la
 consommation
-Légumes à cosse, écossés, précuits ou
 pour la fabrication de
-étuvés, séchés, en récipients de plus
 soupes et de sauces
-de 5 kg
 prêtes à la cuisson ou à
 la consommation
-Peperoncini (capsicum annuum L.),
 pour la mise en oeuvre
-en récipients de plus de 50 kg
 industrielle
-Pulpes
 pour la fabrication de
 confitures, de marmelades ou de matières
 premières à base de
 fruits pour mise en
 œuvre ultérieure
-Aloe vera
 pour la fabrication de
 substances de base
 pour la mise en œuvre
 ultérieure
-Jus de raisin, non concentré, non fermen- pour la préparation de
-té, sans addition d’alcool, en récipients
-jus de raisins sans
-d’une contenance excédant 3 l
-alcool
-Suspensions de levures «Metiozim»
-pour l’extraction de la
-substance pharmaceutique de base «Sadenosil-L-metionina
-(SAMe)»
-Levures fermentées en cave, d’une
-pour la mise en œuvre
-teneur en substances sèches
-pour obtention
-n’excédant pas 20 %
-d’extraits, de poudre
-et de flocons pour
-l’industrie alimentaire
-Sauce de soja
-pour la mise en œuvre
 
+3.—
+3.—
+3.—
 exempt
-
-Sauces
-
-10.—
-
-2002.
-2005.
-
-2005.
-2008.
-
-2008
-
-2009.
-2102.
-
-2102.
-
-2103.
-2103.
-2106.
-
-18
-
-Emploi
-
-Pulpes, purées et concentrés de tomates,
-90 10 en récipients de plus de 5 kg, d’une
-teneur en extrait sec de 25 % en poids
-ou plus, composés de tomates et d’eau,
-même additionnés de sel ou
-d’assaisonnement
-
-90 10
-40 10
-51 10
-90 11
-9011
-20 00
-30 10
-70 10
-70 90
-80 00
-99 99
-
-61 11
-10 99
-
-10 99
-
-10 00
-90 00
-
-Hydrolysats de protéines et autolysats de
-90 30 levure
-Remarque:
-Marchandises provenant des pays de la
-Communauté européenne Fr. 5.–.
-
-pour la fabrication de
-produits du numéro de
-tarif 2103.9000
-pour la mise en œuvre
-(préparation de
-condiments pour
-potages, etc.)
-
-Taux du droit
-Fr. par 100 kg
-brut
 
 exempt
 4.50
@@ -2039,79 +1981,135 @@ exempt
 
 10.––
 
-15.—
-1.—
-
-1.—
-
-10.—
-
-20.—
-
 631.146.31
 
 Allégement douanier selon l'emploi
 
 No du tarif
 
+2009.
+
 Désignation de la marchandise
 
 Emploi
 
+Jus de raisin, non concentré, non fermen- pour la préparation de
+61 11 té, sans addition d’alcool, en récipients
+jus de raisins sans
+d’une contenance excédant 3 l
+alcool ou mélanges de
+jus de raisins avec
+d’autres jus de fruits
+sans alcool
+2102.
+Suspensions de levures «Metiozim»
+pour l’extraction de la
+10 99
+substance pharmaceutique de base «Sadenosil-L-metionina
+(SAMe)»
+2102.
+Levures fermentées en cave, d’une
+pour la mise en œuvre
+10 99 teneur en substances sèches
+pour obtention
+n’excédant pas 20 %
+d’extraits, de poudre
+et de flocons pour
+l’industrie alimentaire
+2103.
+Sauce de soja
+pour la mise en œuvre
+10 00
+2103.
+Sauces
+pour la fabrication de
+90 00
+produits du numéro de
+tarif 2103.9000
+2106.
+Hydrolysats de protéines et autolysats de pour la mise en œuvre
+90 30 levure
+(préparation de
+condiments pour
+Remarque:
+potages, etc.)
+Marchandises provenant des pays de la
+Communauté européenne Fr. 5.–.
 2204.
-
 Vins industriels, blancs et rouges
-
 pour la mise en œuvre,
+29 41
 autre que pour la
+29 42
 fabrication de boissons
 contenant de l’alcool
-acheminement direct
+2207.
+Alcool éthylique non dénaturé d’un titre acheminement direct
+10 00 alcoométrique volumique de 80 % vol
 à alcosuisse, centre de
+ou plus
 profits de la Régie fédérale des alcools, pour
 réserves obligatoires
+2207.
+Alcool éthylique, non dénaturé, d’un
 pour la dénaturation par
+10 00 titre alcoométrique volumique de
 alcosuisse, centre de
+80 % vol ou plus
 profits de la Régie
 fédérale des alcools
-acheminement direct
+2208.
+Alcool éthylique non dénaturé d’un titre acheminement direct
+90 10 alcoométrique volumique de moins de
 à alcosuisse, centre de
+80 % vol
 profits de la Régie fédérale des alcools, pour
 réserves obligatoires
+2302.
+Sons de froment
 pour usages diététiques
+30 10
 pour l’alimentation
 humaine
-adjuvant de panification
-
-29 41
-29 42
-
-2207.
-
-Alcool éthylique non dénaturé d’un titre
-10 00 alcoométrique volumique de 80 % vol
-ou plus
-
-2207.
-
-Alcool éthylique, non dénaturé, d’un
-10 00 titre alcoométrique volumique de
-80 % vol ou plus
-
-2208.
-
-Alcool éthylique non dénaturé d’un titre
-90 10 alcoométrique volumique de moins de
-80 % vol
-
 2302.
-2302.
-
-30 10
-30 10
-
-Sons de froment
 Sons de malt de froment, aromatisés
+adjuvant de panification
+30 10
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+15.—
+
+1.—
+
+1.—
+
+10.—
+10.—
+20.—
+
+4.—
+
+18.—
+
+—.70
+
+15.—
+
+70.—
+70.—
+
+19
+
+631.146.31
+
+No du tarif
+
+Bases de la perception des droits
+
+Désignation de la marchandise
 
 2309.
 
@@ -2130,9 +2128,6 @@ Chloroforme (trichlorométhane),
 3823.
 
 3824.
-3906.
-
-9
 
 11 90
 
@@ -2142,23 +2137,39 @@ Acide stéarique
 
 Préparations à base de kaolin (Slurry)
 
+3906.
+
 Copolymère par greffage d’acrylonitrile90 90 méthacrylate sur un élastomère de
 butadiène-acrylonitrile
+3920.
+Masse fibreuse formée de fibrilles
+10 00 en polyéthylène, sous forme de plaques
+rectangulaires, imbibées d’eau
+3920.
+Autres plaques, feuilles et pellicules
+10 00/ en matières plastiques non alvéolaires,
+71 90 autres qu’en fibre vulcanisée, non
+73 00/ renforcées ni stratifiées ni pareillement
+99 00 associées à d’autres matières, sans
+support
+
+4104.
+4105.
+4106.
+
+9
+
+20
+
+Cuirs prétannés humides, présentant
+11 00 une teneur en poids d’eau de plus
+19 00 de 50 %
+
+Emploi
 
 Taux du droit
 Fr. par 100 kg
 brut
-
-4.—
-
-18.—
-
-—.70
-
-15.—
-
-70.—
-70.—
 
 auxiliaire technique
 pour les aliments pour
@@ -2181,50 +2192,14 @@ papiers dits «autocopiants»
 pour la mise en œuvre
 
 1.50
+1.—
+
+—.03
 
 pour la fabrication
 de feuilles d’emballage
 
-1.—
-
-—.03
 ––.10
-
-La désignation de l’unité administrative a été adaptée par l’art. 4a de l’O du 15 juin 1998
-sur les publications officielles (RS 170.512.1).
-
-19
-
-631.146.31
-
-No du tarif
-
-Bases de la perception des droits
-
-Désignation de la marchandise
-
-3920.
-
-Masse fibreuse formée de fibrilles
-10 00 en polyéthylène, sous forme de plaques
-rectangulaires, imbibées d’eau
-3920.
-Autres plaques, feuilles et pellicules
-10 00/ en matières plastiques non alvéolaires,
-71 90 autres qu’en fibre vulcanisée, non
-73 00/ renforcées ni stratifiées ni pareillement
-99 00 associées à d’autres matières, sans
-support
-
-4104.
-4105.
-4106.
-
-Cuirs prétannés humides, présentant
-11 00 une teneur en poids d’eau de plus
-19 00 de 50 %
-
-Emploi
 
 pour la fabrication de
 fibrociment
@@ -2245,10 +2220,29 @@ pour le tannage
 
 10.—
 
+—.30
+
+10 00
 21 00
 31 00
 40 00
 91 00
+
+La désignation de l’unité administrative a été adaptée par l’art. 4a de l’O du 15 juin 1998
+sur les publications officielles (RS 170.512.1).
+
+631.146.31
+
+Allégement douanier selon l'emploi
+
+No du tarif
+
+Désignation de la marchandise
+
+Emploi
+
+4703.
+
 Pâtes chimiques de bois, au sulfate,
 autres que la pâte à dissoudre
 
@@ -2272,22 +2266,10 @@ Thermo-Mecanical Pulp)
 4810.
 Carton en cellulose, en rouleaux, d’un
 13 10 poids au m2 excédant 150 g
-
 4810.
 
-20
-
-—.30
-
-10 00
-
-4703.
-
 4810.
-
-Taux du droit
-Fr. par 100 kg
-brut
+5007.
 
 Papier, lisse, non imprimé, blanchi, sans
 13 10 fibres obtenues par un procédé
@@ -2297,44 +2279,11 @@ d’un poids au m2 excédant 150 g
 
 39 10
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 Carton Kraft, couché sur une face
-
-pour la fabrication de
-papiers et cartons,
-couches et similaires
-pour la fabrication de
-découpages pour
-l’emballage de
-cigarettes (hinge lid/HL)
-recouvrement de
-plaques alvéolaires en
-polystyrène, destinées à
-être utilisées comme
-support d’affichage de
-messages ou comme
-matériel de construction
-de stands pour foires
-pour la fabrication
-d’emballages
-
-—.10
-—.10
-
-6.—
-
-6.—
-
-exempt
-
-631.146.31
-
-Allégement douanier selon l'emploi
-
-No du tarif
-
-5007.
-
-Désignation de la marchandise
 
 Tissus de soie ou de déchets de soie,
 10 00 écrus, décreusés, blanchis ou teints
@@ -2364,41 +2313,34 @@ Batiste, calicot, cambric, mousseline,
 11 00/ nansouk, percale et voile, tissées, de
 19 00 coton, écrus, d’un poids n’excédant pas
 60 g par m2
-5210.
-11 00/
-19 00
-5212.
-11 00
-5208.
-Batiste, calicot, cambric, mousseline,
-11 00/ nansouk, percale et voile, tissées, de
-19 00 coton, écrus, d’un poids supérieur à 60 g
-par m2, mais n’excédant pas 120 g par
-m2
-5210.
-11 00/
-19 00
-5212.
-11 00
-5208.
-Tissus de coton, écrus ou crémés sur
-12 00/ écru, pesant plus de 120 g par m2
-19 00
-5209.
-11 00/
-19 00
-5210.
-11 00/
-19 00
 
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
+pour la fabrication de
+papiers et cartons,
+couches et similaires
+pour la fabrication de
+découpages pour
+l’emballage de
+cigarettes (hinge lid/HL)
+recouvrement de
+plaques alvéolaires en
+polystyrène, destinées à
+être utilisées comme
+support d’affichage de
+messages ou comme
+matériel de construction
+de stands pour foires
+pour la fabrication
+d’emballages
 broderie industrielle
 
+—.10
+—.10
+
+6.—
+
+6.—
+
+exempt
 150.—
 
 pour la teinture ou pour
@@ -2420,20 +2362,21 @@ broderie industrielle
 
 50.—
 
-broderie industrielle
-
-10.—
-
-broderie industrielle
-
-20.—
-
 21
 
 631.146.31
 
 No du tarif
 
+5210.
+5212.
+5208.
+
+5210.
+5212.
+5208.
+5209.
+5210.
 5211.
 5212.
 5402.
@@ -2443,14 +2386,6 @@ No du tarif
 5402.
 5402.
 5402.
-
-5404.
-5404.
-
-5404.
-5407.
-
-5407.
 
 22
 
@@ -2467,6 +2402,33 @@ brut
 11 00/
 19 00
 11 00
+Batiste, calicot, cambric, mousseline,
+11 00/ nansouk, percale et voile, tissées, de
+19 00 coton, écrus, d’un poids supérieur à 60 g
+par m2, mais n’excédant pas 120 g par
+m2
+
+broderie industrielle
+
+10.—
+
+broderie industrielle
+
+20.—
+
+11 00/
+19 00
+11 00
+Tissus de coton, écrus ou crémés sur
+12 00/ écru, pesant plus de 120 g par m2
+19 00
+11 00/
+19 00
+11 00/
+19 00
+11 00/
+19 00
+11 00
 21 00
 Fils de multifilaments de polyamide,
 10 00 titrant de 220 à 5500 décitex
@@ -2478,25 +2440,6 @@ Fils de multifilaments de polyamide,
 32 00
 49 00
 59 00
-
-10 00
-10 00
-
-90 00
-41 00
-42 00
-51 00
-52 00
-61 10
-61 20
-69 10
-69 20
-71 00
-72 00
-81 00
-82 00
-91 00
-92 00
 
 pour la fabrication de
 cordes, cordelettes,
@@ -2525,25 +2468,6 @@ pour le guipage
 blanchis ou matés en blanc, simples, non
 texturés, non conditionnés pour la vente
 au détail
-Monofilaments (élastomères) en polyuré- pour le guipage
-thane, écrus, blanchis ou matés en blanc
-Monofilaments synthétiques, d’une
-pour la fabrication
-longueur maximale de 1,5 m, même en
-d’ouvrages de brosserie,
-bottes ou mélangés à d’autres fibres
-pinceaux, balais et
-plumeaux
-Lames de polypropylène fibrillées
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-Tissus de fils de filaments synthétiques, broderie industrielle
-écrus, blanchis, matés en blanc ou teints
-
-Tissus de fils de filaments en alcool de
-
-tissus de fond pour la
 
 –.50
 10.—
@@ -2553,14 +2477,6 @@ tissus de fond pour la
 40.—
 10.—
 
-10.—
-30.—
-
-–.50
-100.—
-
-30.—
-
 631.146.31
 
 Allégement douanier selon l'emploi
@@ -2569,6 +2485,59 @@ No du tarif
 
 Désignation de la marchandise
 
+Monofilaments (élastomères) en polyuré10 00 thane, écrus, blanchis ou matés en blanc
+5404.
+Monofilaments synthétiques, d’une
+10 00 longueur maximale de 1,5 m, même en
+bottes ou mélangés à d’autres fibres
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+5404.
+
+pour le guipage
+
+10.—
+30.—
+
+5404.
+
+pour la fabrication
+d’ouvrages de brosserie,
+pinceaux, balais et
+plumeaux
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+broderie industrielle
+
+5407.
+
+90 00
+
+Lames de polypropylène fibrillées
+
+Tissus de fils de filaments synthétiques,
+41 00 écrus, blanchis, matés en blanc ou teints
+42 00
+51 00
+52 00
+61 10
+61 20
+69 10
+69 20
+71 00
+72 00
+81 00
+82 00
+91 00
+92 00
+5407.
+Tissus de fils de filaments en alcool de
 71 00 polyvinyle, écrus ou teints, d’un poids
 72 00 n’excédant pas 50 g par m2 (fonds pour
 81 00 broderies chimiques)
@@ -2597,7 +2566,39 @@ poids par m2
 – supérieur à 170 g
 11 00/
 29 00
+
+–.50
+100.—
+
+tissus de fond pour la
+broderie chimique
+
+30.—
+
+broderie industrielle
+
+70.—
+
+broderie industrielle
+
+50.—
+
+broderie industrielle
+50.—
+50.—
+
+23
+
+631.146.31
+
+No du tarif
+
+Bases de la perception des droits
+
+Désignation de la marchandise
+
 5515.
+
 Autres tissus de fibres synthétiques
 11 10 discontinues, écrus, blanchis ou teints
 11 20
@@ -2619,42 +2620,7 @@ Autres tissus de fibres synthétiques
 92 20
 99 10
 99 20
-
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-broderie chimique
-
-broderie industrielle
-
-70.—
-
-broderie industrielle
-
-50.—
-
-broderie industrielle
-50.—
-50.—
-broderie industrielle
-
-50.—
-
-23
-
-631.146.31
-
-No du tarif
-
-Bases de la perception des droits
-
-Désignation de la marchandise
-
 5516.
-
 Tissus de fibres artificielles dis11 00 continues, écrus
 21 00
 31 00
@@ -2662,12 +2628,32 @@ Tissus de fibres artificielles dis11 00 continues, écrus
 91 00
 5906.
 Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pièces
+5911.
+
+Etoffes pour cardes, avec intercalation
+10 00 ou recouvrement de caoutchouc ou de
+matières similaires
+6210.
+Vêtements en nontissés de
+10 00 polypropylène, à usage unique
+6307
+Autres articles confectionnés
+90 99 en nontissés de polypropylène,
+à usage unique
+6309.
+Articles de friperie en matières textiles,
+00 00 portant des traces appréciables d’usage et
+présentés en vrac ou en balles, sacs ou
+conditionnements similaires
+6403.
+Souliers
+19 00
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
+broderie industrielle
+
+50.—
 
 broderie industrielle
 
@@ -2704,68 +2690,81 @@ Véhicules automobiles, usagés, en fer
 pour découpage au
 49 00 ou en acier
 shredder
-7225.
-Tôles magnétiques en acier au silicium,
-construction de parties
-11 11/ en feuilles ou en bandes, sans égard à la électriques de machines
-19 90 largeur
-et d’appareils
-7226.
-11 11/
-19 90
-7601.
-Aluminium sous forme brute
-pour matriçage,
-20 00
-laminage ou étirage
-7605.
-Fils en aluminium
-pour l’étirage et pour
-21 00
-la mise en oeuvre
-industrielle
-8408
-Moteurs à piston, à allumage par
-pour le montage dans
-20 10 compression (moteur diesel)
-des chariots de transport
-à moteur pour l’agriculture de la position du
-tarif 8704
-.
-
-48.—
-
-5911.
-
-Etoffes pour cardes, avec intercalation
-10 00 ou recouvrement de caoutchouc ou de
-matières similaires
-6210
-Vêtements en nontissés de
-10 00 polypropylène, à usage unique
-6307
-Autres articles confectionnés
-90 99 en nontissés de polypropylène,
-à usage unique
-6309.
-Articles de friperie en matières textiles,
-00 00 portant des traces appréciables d’usage et
-présentés en vrac ou en balles, sacs ou
-conditionnements similaires
-6403.
-Souliers
-19 00
 
 24
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 5. —
 
 40.––
 
+48.—
 27.—
 exempt
+
+631.146.31
+
+Allégement douanier selon l'emploi
+
+No du tarif
+
+7225.
+7226.
+7601.
+7605.
+8408.
+
+Désignation de la marchandise
+
+Tôles magnétiques en acier au silicium,
+11 11/ en feuilles ou en bandes, sans égard à la
+19 90 largeur
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+construction de parties
+électriques de machines
+et d’appareils
+
 —.20
 
+pour matriçage,
+laminage ou étirage
+pour l’étirage et pour
+la mise en oeuvre
+industrielle
+pour le montage dans
+des chariots de transport
+à moteur pour l’agriculture de la position du
+tarif 8704
+
 10.—
+
+11 11/
+19 90
+20 00
+21 00
+
+Aluminium sous forme brute
+Fils en aluminium
+
+Moteurs à piston, à allumage par
+20 10 compression (moteur diesel)
+
 —.60
 21.––
+
+25
+
+631.146.31
+
+26
+
+Bases de la perception des droits
