@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2002-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20020726/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20020726-de-pdf-a.pdf"
+version: "2003-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20030331/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20030331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 19. November 2002)
+(Stand am 12. August 2003)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -208,7 +208,8 @@ zwei Jahren nach dem Inkrafttreten des Protokolls für den betreffenden Vertrags
 einen Bericht mit umfassenden Angaben über die Massnahmen vor, die er zur
 Durchführung der Bestimmungen des Protokolls, einschliesslich derjenigen betreffend Teilnahme und Einziehung, ergriffen hat.
 2. Nach Abgabe des umfassenden Berichts nimmt jeder Vertragsstaat in die Berichte, die er dem Ausschuss für die Rechte des Kindes nach Artikel 44 des Übereinkommens vorlegt, alle weiteren Angaben in Bezug auf die Durchführung des
-Protokolls auf. Die anderen Vertragsstaaten des Protokolls legen alle fünf Jahre einen Bericht vor.
+Protokolls auf. Die anderen Vertragsstaaten des Protokolls legen alle fünf Jahre
+einen Bericht vor.
 3. Der Ausschuss für die Rechte des Kindes kann die Vertragsstaaten um weitere
 Angaben über die Durchführung des Protokolls ersuchen.
 Art. 9
@@ -276,22 +277,28 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich des Protokolls am 15. September 2002
+Geltungsbereich des Protokolls am 31. März 2003
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Andorra*
+Argentinien*
 Aserbaidschan*
 Bangladesch*
-Belgien*
+Belgien* a
 Bulgarien*
+Costa Rica*
+Dominica*
+Dänemark* b
 El Salvador*
 Finnland*
+Frankreich*
 Guatemala*
 Heiliger Stuhl*
 Honduras*
+Irland*
 Island*
 Italien*
 Jamaika*
@@ -300,37 +307,42 @@ Kap Verde*
 Katar*
 Kenia*
 Kongo (Kinshasa)*
+Kroatien*
+Litauen*
 Mali*
 Malta*
 Marokko*
 Mexiko*
 Monaco*
 Namibia*
-Neuseeland* a
+Neuseeland* c
 Österreich*
 Panama*
+Paraguay*
 Peru*
 Ruanda*
 Rumänien*
+Schweden*
 Schweiz*
+Serbien und Montenegro*
 Sierra Leone*
-Spanien*
-Sri Lanka*
-Tadschikistan*
-Tschechische Republik*
-Uganda*
-Vietnam*
 
 30. April
+10. September
 3. Juli
 6. September
 6. Mai
 12. Februar
+24. Januar
+20. September
+27. August
 18. April
 10. April
+5. Februar
 9. Mai
 24. Oktober
 14. August
+18. November
 1. Oktober
 9. Mai
 9. Mai
@@ -339,6 +351,8 @@ Vietnam*
 25. Juli
 28. Januar
 11. November
+13. Mai
+20. Februar
 16. Mai
 9. Mai
 22. Mai
@@ -348,20 +362,14 @@ Vietnam*
 12. November
 1. Februar
 8. August
+27. September
 8. Mai
 23. April
 10. November
+20. Februar
 26. Juni
+31. Januar
 15. Mai
-8. März
-8. September
-5. August
-30. November
-6. Mai
-20. Dezember
-
-*
-a
 
 8
 
@@ -369,53 +377,64 @@ In-Kraft-Treten
 
 2001
 2002
-2000
-2002
-2002
-2002
-2002
-2002
-2001
-2002 B
-2001
-2002
 2002
 2000
+2002
+2002
+2003
 2002 B
+2002
+2002
+2002
+2003
+2002
+2001
 2002 B
 2002
 2001
-2002
-2002
-2002
-2002
-2001
-2002
-2001
-2002
-2001
-2002
-2002 B
-2001
-2002
 2002
 2002
 2000
 2002 B
+2002 B
+2002
 2001
+2002
+2003
+2002
+2002
+2002
+2002
+2001
+2002
+2001
+2002
+2001
+2002
+2002
 2002 B
 2001
+2003
+2002
+2003
+2002
 
 12. Februar
+10. Oktober
 3. August
 12. Februar
 6. Juni
 12. März
+24. Februar
+20. Oktober
+27. September
 18. Mai
 10. Mai
+5. März
 9. Juni
 12. Februar
 14. September
+18. Dezember
 12. Februar
 9. Juni
 9. Juni
@@ -424,6 +443,8 @@ In-Kraft-Treten
 25. August
 12. Februar
 12. Februar
+13. Juni
+20. März
 16. Juni
 9. Juni
 22. Juni
@@ -433,17 +454,14 @@ In-Kraft-Treten
 12. Februar
 12. Februar
 12. Februar
+27. Oktober
 8. Juni
 23. Mai
 12. Februar
+20. März
 26. Juli
+28. Februar
 5. Juni
-8. April
-12. Februar
-5. September
-12. Februar
-6. Juni
-12. Februar
 
 2002
 2002
@@ -451,6 +469,12 @@ In-Kraft-Treten
 2002
 2002
 2002
+2003
+2002
+2002
+2002
+2002
+2003
 2002
 2002
 2002
@@ -464,6 +488,7 @@ In-Kraft-Treten
 2002
 2002
 2002
+2003
 2002
 2002
 2002
@@ -477,20 +502,76 @@ In-Kraft-Treten
 2002
 2002
 2002
+2003
 2002
-2002
-2002
-2002
-2002
+2003
 2002
 
-Vorbehalte und Erklärungen siehe hiernach.
-Diese Ratifikation wird erst auf Tokelau angewandt, wenn die neuseeländische Regierung eine entsprechende Erklärung beim Depositar hinterlegt hat.
+0.107.1
 
 Beteiligung von Kindern an bewaffneten Konflikten.
 Fakultativprot. zum Übereink. über die Rechte des Kindes
 
-0.107.1
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Spanien*
+Sri Lanka*
+Tadschikistan*
+Tschechische Republik*
+Tunesien*
+Uganda*
+Vereinigte Staaten*
+Vietnam*
+
+8. März
+8. September
+5. August
+30. November
+2. Januar
+6. Mai
+23. Dezember
+20. Dezember
+
+In-Kraft-Treten
+
+2002
+2000
+2002 B
+2001
+2003
+2002 B
+2002
+2001
+
+8. April
+12. Februar
+5. September
+12. Februar
+2. Februar
+6. Juni
+23. Januar
+12. Februar
+
+2002
+2002
+2002
+2002
+2003
+2002
+2003
+2002
+
+*
+
+Vorbehalte und Erklärungen siehe hiernach.
+Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige Gemeinschaft.
+b Das Protokoll gilt nicht für die Färöer-Inseln und für Groenland.
+c Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
+beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
+a
 
 Vorbehalte und Erklärungen
 Andorra
@@ -499,6 +580,9 @@ Zollverwaltung. Hier liegt das Mindestalter für die Zulassung nicht unter dem i
 Artikel 2 des Fakultativprotokolls festgesetzten Mindestalter. Des Weiteren erklärt
 das Fürstentum Andorra erneut, dass es dem Inhalt des Artikels 2 insofern nicht zustimmt, als er die Einziehung von Freiwilligen zulässt, die das 18. Lebensjahr nicht
 vollendet haben.
+Argentinien
+Die argentinische Republik erklärt, dass das Mindestalter für die Einziehung von
+Freiwilligen zu den nationalen Streitkräften 18 Jahre beträgt.
 Aserbaidschan
 In Anwendung der Bestimmungen von Artikel 3 des Protokolls erklärt die Republik
 Aserbaidschan, dass gemäss dem nationalen Gesetz vom 3. November 1992 über
@@ -508,6 +592,12 @@ Alter von 17 Jahren an Freiwillige zum aktiven Dienst an der Militärschule für
 Gesetzgebung garantiert, dass niemand unter Zwang oder Druck zum Militärdienst
 herangezogen wird. Die Rekrutierung erfolge mit der Zustimmung der Eltern oder
 Vertreter der betreffenden Person und in voller Kenntnis der Dinge; die betreffenden
+9
+
+0.107.1
+
+Menschenrechte und Grundfreiheiten
+
 Personen werden über die ihnen im Rahmen dieses Dienstes obliegenden Pflichten
 informiert sind, und ausserdem haben sie Unterlagen vorzulegen, aus denen ihr Alter
 hervorgeht, bevor sie in die nationalen Streitkräfte aufgenommen werden.
@@ -527,12 +617,6 @@ in der Presse und in den landesweiten Medien.
 Die Vereidigung der Rekruten findet grundsätzlich an einem öffentlichen
 Ort, auf einem Schulgelände oder einem vergleichbaren Ort statt. Sie ist der
 Öffentlichkeit zugänglich.
-
-9
-
-0.107.1
-
-Menschenrechte und Grundfreiheiten
 
 –
 
@@ -560,6 +644,14 @@ im Unterricht vermittelt werden, zu verstehen.
 Die Regierung der Volksrepublik Bangladesch erklärt, dass die strengen Kontrollen,
 zu denen sie laut Fakultativprotokoll verpflichtet ist, auch weiterhin systematisch
 und ohne Ausnahme durchgeführt werden.
+
+10
+
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
+0.107.1
+
 Belgien
 1. In Anwendung von Artikel 3 Absatz 2 und unter Berücksichtigung von Artikel 3
 Absatz 5 erklärt die Regierung des Königreichs Belgien, dass das Mindestalter für
@@ -576,19 +668,44 @@ Gleichbehandlung von Konfliktparteien auch im Falle eines nicht internationalen
 bewaffneten Konflikts verstösst.
 Bulgarien
 Die Republik Bulgarien erklärt, dass alle bulgarischen Staatsbürger männlichen Geschlechts mit Vollendung des 18. Lebensjahres militärdienstpflichtig sind.
-
-10
-
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
-
-0.107.1
-
 Bulgarische Staatsbürger, die vereidigt worden sind und ihren Militärdienst oder
 zwei Drittel der Dauer des Militärpflichtdienstes abgeleistet haben, werden auf Ersuchen zum regulären Dienst zugelassen.
 Minderjährige werden in Militärschulen aufgenommen unter der Voraussetzung,
 dass sie eine von ihren Eltern oder ihrem Vormund unterzeichnete Einverständniserklärung vorlegen. Mit Erreichen der Volljährigkeit unterzeichnen die Schüler
 eine Einverständniserklärung im Hinblick auf eine Ausbildung im regulären Militärdienst.
+Costa Rica
+Gemäss Artikel 12 der politischen Verfassung der Republik Costa Rica ist die Armee als ständige Institution verboten. Nach Ansicht der costaricanischen Regierung
+wäre eine Erklärung in Anwendung von Artikel 3 Absatz 2 des Fakultativprotokolls
+deshalb gegenstandslos.
+Dänemark
+Die dänische Regierung erklärt, dass die dänische Gesetzgebung die Einziehung von
+Personen unter 18 Jahren zu den Streitkräften verbietet.
+Dominica
+–
+
+Das Mindestalter für die Einziehung von Freiwilligen zu den Polizeikräften
+(es gibt keine nationalen Streitkräfte) beträgt gemäss Artikel 5 Absatz a) des
+Kapitels 14.01 des Polizeigesetzes 18 Jahre.
+
+–
+
+Die Einziehung erfolgt ausschliesslich durch eine staatlich anerkannte Stelle.
+
+11
+
+0.107.1
+
+Menschenrechte und Grundfreiheiten
+
+–
+
+Die Zustimmung des Rekruten erfolgt freiwillig und wird durch die Unterzeichnung einer Erklärung bestätigt.
+
+–
+
+Vor der Einziehung findet eine Informationsveranstaltung statt, an der sich
+der Rekrut aus freien Stücken zurückziehen kann.
+
 El Salvador
 In Anwendung von Artikel 3 Absatz 2 des Fakultativprotokolls erklärt die Regierung der Republik El Salvador, dass das Mindestalter für die Einziehung von Freiwilligen zu den nationalen Streitkräften in Übereinstimmung mit den Artikeln 2 und
 6 des salvadorianischen Gesetzes über den Militärdienst und die Reservetruppen
@@ -619,29 +736,68 @@ Finnland
 Die finnische Regierung erklärt, dass das Mindestalter für die Einziehung von Freiwilligen zu den nationalen Streitkräften in Übereinstimmung mit Artikel 3 Absatz 2
 des Fakultativprotokolls 18 Jahre beträgt. Dieses Mindestalter gilt sowohl für den
 Militärdienst der Männer als auch für den freiwilligen Dienst der Frauen.
+Frankreich
+Frankreich erklärt, dass nur Freiwillige eingezogen werden, die das 17. Altersjahr
+zurückgelegt haben und über die mit dem Status eines Angehörigen der Streitkräfte
+verbundenen Rechte und Pflichten informiert sind, und dass bei Bewerbern unter
+18 Jahren das Einverständnis der gesetzlichen Vertreter notwendig ist.
 Guatemala
 In Anwendung von Artikel 3 Absatz 2 des Fakultativprotokolls erklärt die Regierung der Republik Guatemala, dass Guatemala die Einziehung von Personen unter
 18 Jahren im Rahmen der Wehrpflicht nicht zulässt; in Anwendung von Artikel 3
 Absatz 4 des Fakultativprotokolls wird Guatemala zu einem späteren Zeitpunkt die
 Schutzmassnahmen erläutern, mit denen sichergestellt wird, dass eine solche Einziehung nicht gewaltsam oder zwangsweise erfolgt.
+12
 
-11
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
+0.107.1
+
+Heiliger Stuhl
+Im Sinne von Artikel 3 Absatz 2 des Fakultativprotokolls und in Bezug auf das
+Hoheitsgebiet von Vatikanstadt erklärt der Heilige Stuhl, dass das seit 1976 geltende
+Reglement der Päpstlichen Schweizergarde nur eine freiwillige Einziehung vorsieht
+sowie diesbezüglich ein Mindestalter von 19 Jahren vorschreibt.
+Honduras
+Im Bestreben, den Anwendungsbereich des vorliegenden Protokolls zu präzisieren
+und die Annahmeurkunde zu hinterlegen, erklärt die Regierung der Republik Honduras gemäss Artikel 3 des Protokolls, dass der Staat Honduras nach seinem geltenden Recht das Mindestalter für den freiwilligen Dienst bei den nationalen Streitkräften unter Berücksichtigung eines Bildungs-, sozialen, menschlichen und
+demokratischen Systems auf 18 Jahre festgelegt hat.
+Er hat beschlossen, die vorliegende Vereinbarung im Hinblick auf Artikel 205, Absatz 30 der Verfassung der Republik dem souveränen Nationalkongress zu unterbreiten.
+Irland
+Irland gibt in Anwendung von Artikel 3 Absatz 2 des Fakultativprotokolls folgende
+Erklärung ab:
+Das Mindestalter für die Aufnahme in die irländischen Streitkräfte beträgt allgemein
+17 Jahre. Eine Ausnahme besteht jedoch für Lehrlinge, die im Alter von 16 Jahren
+eingezogen werden können. Sie sind jedoch nicht verpflichtet, Militärdienst zu leisten, solange sie ihre vierjährige Lehre nicht beendet haben, nach deren Abschluss
+alle das 18. Altersjahr zurückgelegt haben.
+Irland hat folgende Vorkehrungen getroffen um sicherzustellen, dass Personen unter
+18 Jahren nicht gewaltsam oder zwangsweise eingezogen werden können:
+–
+
+jede Einziehung zu den irländischen Streitkräften muss freiwillig erfolgen.
+Irland kennt keine Wehrpflicht, und seine Anwerbekampagnen sind rein informativer Art. Bewerber müssen ein Gesuch ausfüllen und werden aufgrund
+ihrer Fähigkeiten ausgewählt. Bewerber, denen eine Stelle angeboten wird,
+sind nicht verpflichtet, diese anzunehmen;
+
+–
+
+alle Bewerber müssen einen Altersnachweis vorlegen. Ledige Personen unter 18 Jahren müssen die schriftliche Zustimmung eines Elternteils oder ihres Vormundes vorlegen. In Irland ist eine Person volljährig, wenn sie das
+18. Altersjahr zurückgelegt hat oder wenn sie vor Erreichen des
+18. Altersjahres heiratet. Gemäss irländischem Recht kann eine Person unter
+18 Jahren die Ehe nur gültig eingehen, wenn der Circuit Court oder der High
+Court die entsprechende Bewilligung erteilt.
+
+13
 
 0.107.1
 
 Menschenrechte und Grundfreiheiten
 
-Heiliger Stuhl
-Im Sinne von Artikel 3 Absatz 2 des Fakultativprotokolls und in Bezug auf das Hoheitsgebiet von Vatikanstadt erklärt der Heilige Stuhl, dass das seit 1976 geltende
-Reglement der Päpstlichen Schweizergarde nur eine freiwillige Einziehung vorsieht
-sowie diesbezüglich ein Mindestalter von 19 Jahren vorschreibt.
-Honduras
-Im Bestreben, den Anwendungsbereich des vorliegenden Protokolls zu präzisieren
-und die Annahmeurkunde zu hinterlegen, erklärt die Regierung der Republik Honduras gemäss Artikel 3 des Protokolls, dass der Staat Honduras nach seinem geltenden Recht das Mindestalter für den freiwilligen Dienst bei den nationalen Streitkräften unter Berücksichtigung eines Bildungs-, sozialen, menschlichen und demokratischen Systems auf 18 Jahre festgelegt hat.
-Er hat beschlossen, die vorliegende Vereinbarung im Hinblick auf Artikel 205, Absatz 30 der Verfassung der Republik dem souveränen Nationalkongress zu unterbreiten.
 Island
-Unter Bezugnahme auf Artikel 3 Absatz 2 des Fakultativprotokolls erklärt die Republik Island, dass sie nicht über nationale Streitkräfte verfügt; infolgedessen sind
-die Bestimmungen zum Mindestalter bei der Einziehung im Falle der Republik Island gegenstandslos.
+Unter Bezugnahme auf Artikel 3 Absatz 2 des Fakultativprotokolls erklärt die
+Republik Island, dass sie nicht über nationale Streitkräfte verfügt; infolgedessen sind
+die Bestimmungen zum Mindestalter bei der Einziehung im Falle der Republik
+Island gegenstandslos.
 Italien
 Die Regierung der Italienischen Republik erklärt im Sinne von Artikel 3,
 –
@@ -661,7 +817,7 @@ Jamaika
 In Anwendung der Bestimmungen von Artikel 3 Absatz 2 des Fakultativprotokolls
 erklärt Jamaika hiermit:
 
-12
+14
 
 1.
 
@@ -672,12 +828,6 @@ beträgt 18 Jahre.
 
 Die Streitkräfte Jamaikas haben nach dem Gesetz von 1962 über die Landesverteidigung (Regular Force Enlistment and Service Regulations) die
 nachstehend aufgeführten Schutzmassnahmen ergriffen, um sicherzustellen,
-
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
-
-0.107.1
-
 dass die Einziehung von Personen unter 18 Jahren nicht gewaltsam oder
 zwangsweise erfolgt:
 a) Die Streitkräfte Jamaikas dürfen niemanden gegen seinen Willen einziehen. Jede Person, die in die Streitkräfte Jamaikas eintreten will, muss
@@ -689,8 +839,17 @@ ob der oder die Freiwillige das 18. Lebensjahr vollendet hat.
 d) Die für die Einziehung verantwortliche Person muss der antragstellenden Person die in dem Formular gestellten Fragen vorlesen oder sie von
 der Person vorlesen lassen, um sich zu vergewissern, ob alle Fragen
 ordnungsgemäss beantwortet worden sind.
-e) Für Freiwillige ab siebzehneinhalb Jahren ist eine schriftliche Erlaubnis
+
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
+e)
+
+0.107.1
+
+Für Freiwillige ab siebzehneinhalb Jahren ist eine schriftliche Erlaubnis
 der Eltern erforderlich. Personen dieser Altersgruppe dürfen vor Vollendung ihres achtzehnten (18.) Lebensjahres kein von einer militärischen Ausbildungseinrichtung ausgestelltes Diplom erhalten.
+
 3.
 
 Antragsteller/innen müssen einen verlässlichen Altersnachweis erbringen,
@@ -718,37 +877,30 @@ a) Die Einziehung in die kanadischen Streitkräfte ist grundsätzlich freiwillig
 Anwerbekampagnen der kanadischen Streitkräfte rein informativer Art.
 Jede Person, die in die kanadischen Streitkräfte eintreten will, stellt einen entsprechenden Antrag. Wenn die kanadischen Streitkräfte dem
 Antragsteller eine bestimmte Stelle vorschlagen, dann ist er nicht verpflichtet, sie anzunehmen.
-
-13
+b) Die Eingliederung von Personen unter 18 Jahren bedarf seitens der Eltern oder des Vormunds einer schriftlichen Zustimmung in Kenntnis
+der Sachlage. Artikel 20 Absatz 3 des Gesetzes über die Landesverteidigung sieht vor, dass «die Eingliederung von Personen unter 18 Jahren
+in die kanadischen Streitkräfte von der Zustimmung des Vaters, der
+Mutter oder des Vormunds abhängig ist».
+c) Personen unter 18 Jahren werden ausführlich über die mit dem Dienst
+in den Streitkräften verbundenen Pflichten in Kenntnis gesetzt. Zahlreiche Filme und Informationsschriften über die mit dem Dienst in den
+Streitkräften verbundenen Pflichten stehen denjenigen Personen zur
+Verfügung, die sich den kanadischen Streitkräften anschliessen wollen.
+d) Personen unter 18 Jahren müssen einen verlässlichen Altersnachweis
+vorlegen, bevor sie in die Streitkräfte aufgenommen werden. Bewerber
+müssen zum Nachweis ihres Alters ein amtliches Dokument vorlegen,
+und zwar entweder das Original oder eine beglaubigte Abschrift ihrer
+Geburtsurkunde oder ihrer Taufbescheinigung.
+15
 
 0.107.1
 
 Menschenrechte und Grundfreiheiten
 
-b)
-
-c)
-
-d)
-
-Die Eingliederung von Personen unter 18 Jahren bedarf seitens der Eltern oder des Vormunds einer schriftlichen Zustimmung in Kenntnis
-der Sachlage. Artikel 20 Absatz 3 des Gesetzes über die Landesverteidigung sieht vor, dass «die Eingliederung von Personen unter 18 Jahren
-in die kanadischen Streitkräfte von der Zustimmung des Vaters, der
-Mutter oder des Vormunds abhängig ist».
-Personen unter 18 Jahren werden ausführlich über die mit dem Dienst
-in den Streitkräften verbundenen Pflichten in Kenntnis gesetzt. Zahlreiche Filme und Informationsschriften über die mit dem Dienst in den
-Streitkräften verbundenen Pflichten stehen denjenigen Personen zur
-Verfügung, die sich den kanadischen Streitkräften anschliessen wollen.
-Personen unter 18 Jahren müssen einen verlässlichen Altersnachweis
-vorlegen, bevor sie in die Streitkräfte aufgenommen werden. Bewerber
-müssen zum Nachweis ihres Alters ein amtliches Dokument vorlegen,
-und zwar entweder das Original oder eine beglaubigte Abschrift ihrer
-Geburtsurkunde oder ihrer Taufbescheinigung.
-
 Kap Verde
 Die Republik Kap Verde erklärt im Namen der kapverdischen Regierung, dass das
 Mindestalter für die – besondere – Einziehung Freiwilliger zu den kapverdischen
-Streitkräften 17 Jahre beträgt, und zwar in Übereinstimmung mit Artikel 31 der legislativen Verordnung Nr. 6/93 vom 24. Mai 1993, die im Amtlichen Gesetzblatt
+Streitkräften 17 Jahre beträgt, und zwar in Übereinstimmung mit Artikel 31 der
+legislativen Verordnung Nr. 6/93 vom 24. Mai 1993, die im Amtlichen Gesetzblatt
 Nr. 18 Reihe I veröffentlicht wurde.
 Die Gesetzesverordnung Nr. 37/96 vom 30. September 1986 , die im Amtlichen Gesetzblatt Nr. 32 Reihe I veröffentlicht wurde und die Ausführungsbestimmungen für
 die vorstehend genannte legislative Verordnung festlegt, sieht in Artikel 60 Folgendes vor:
@@ -772,25 +924,25 @@ Artikel 17 der legislativen Verordnung Nr. 6/93 sowie die Artikel 29 und 63 der 
 ausführlich über die mit dem Militärdienst verbundenen Pflichten informiert werden, und zwar mittels einer vom Generalstab der Streitkräfte zu diesem Zweck ausgearbeiteten Dokumentation.
 Laut Artikel 28 der genannten Gesetzesverordnung müssen alle Freiwilligen vor ihrer Einziehung ihre Identität anhand eines Personalausweises oder eines Passes
 nachweisen.
+Obgleich Artikel 8 der legislativen Verordnung Nr. 6/93 vorsieht, dass im Kriegsfall
+das Mindest- bzw. Höchstalter für die Einziehung geändert werden kann, folgt aus
+der Tatsache, dass Kap Verde dem Übereinkommen über die Rechte des Kindes beigetreten und Vertragsstaat des Fakultativprotokolls betreffend die Beteiligung von
+Kindern an bewaffneten Konflikten ist, dass es in keinem Fall ein Mindestalter von
+weniger als 17 Jahren anwenden darf. In der Tat sieht Artikel 12 Absatz 4 der Verfassung der Republik vor, dass die Normen und Grundsätze des allgemeinen Völkerrechts und der unterzeichneten oder ratifizierten völkerrechtlichen Verträge nach
+ihrem Inkrafttreten in der internationalen und der nationalen Rechtsordnung Vorrang haben vor allen legislativen und normativen Beschlüssen mit Ausnahme von
+Akten mit Verfassungsrang.
+Katar
+In Anwendung der Bestimmungen von Artikel 3 Absatz 2 des Fakultativprotokolls
+erklärt der Staat Katar, dass die Einziehung in seine Streitkräfte und in die anderen
+regulären Kräfte freiwillig ist und jedem offen steht, der das 18. Lebensjahr vollendet hat; er erklärt des weiteren, dass er die in Absatz 3 des genannten Artikels angesprochenen Schutzmassnahmen berücksichtigt.
 
-14
+16
 
 Beteiligung von Kindern an bewaffneten Konflikten.
 Fakultativprot. zum Übereink. über die Rechte des Kindes
 
 0.107.1
 
-Obgleich Artikel 8 der legislativen Verordnung Nr. 6/93 vorsieht, dass im Kriegsfall
-das Mindest- bzw. Höchstalter für die Einziehung geändert werden kann, folgt aus
-der Tatsache, dass Kap Verde dem Übereinkommen über die Rechte des Kindes beigetreten und Vertragsstaat des Fakultativprotokolls betreffend die Beteiligung von
-Kindern an bewaffneten Konflikten ist, dass es in keinem Fall ein Mindestalter von
-weniger als 17 Jahren anwenden darf. In der Tat sieht Artikel 12 Absatz 4 der Verfassung der Republik vor, dass die Normen und Grundsätze des allgemeinen Völkerrechts und der unterzeichneten oder ratifizierten völkerrechtlichen Verträge nach ihrem Inkrafttreten in der internationalen und der nationalen Rechtsordnung Vorrang
-haben vor allen legislativen und normativen Beschlüssen mit Ausnahme von Akten
-mit Verfassungsrang.
-Katar
-In Anwendung der Bestimmungen von Artikel 3 Absatz 2 des Fakultativprotokolls
-erklärt der Staat Katar, dass die Einziehung in seine Streitkräfte und in die anderen
-regulären Kräfte freiwillig ist und jedem offen steht, der das 18. Lebensjahr vollendet hat; er erklärt des weiteren, dass er die in Absatz 3 des genannten Artikels angesprochenen Schutzmassnahmen berücksichtigt.
 Der Staat Katar weist ferner darauf hin, dass seine innerstaatliche Gesetzgebung keine Bestimmung enthält, die in irgendeiner Form eine Wehrpflicht oder eine
 Zwangseinziehung vorsieht.
 Kenia
@@ -808,13 +960,46 @@ der Streitkräfte angehören. Sie verpflichtet sich des Weiteren, alle durchfüh
 Massnahmen zu ergreifen, um sicherzustellen, dass Personen unter 18 Jahren in keiner Weise zu den kongolesischen Streitkräften oder zu jedweder öffentlichen oder
 privaten bewaffneten Gruppierung im gesamten Hoheitsgebiet der Demokratischen
 Republik Kongo eingezogen werden.
+Kroatien
+Um zu verhindern, dass Personen unter 18 Jahren in die Streitkräfte eintreten, hat
+die Republik Kroatien folgende Vorkehrungen getroffen:
+–
 
-15
+Das Gesetz sieht vor, dass der Militärdienst in der Verpflichtung besteht,
+sich als Rekrut zu melden, sich ausheben zu lassen (Wehrpflicht) und in der
+Reserve der Streitkräfte der Republik Kroatien zu dienen.
+
+–
+
+Die Pflicht, sich als Rekrut zu melden, beginnt in dem Kalenderjahr, in dem
+das 18. Altersjahr zurückgelegt wird, und bleibt bestehen, bis die betreffende
+Person ihren Militärdienst leistet (ausgehoben wurde) oder einen Dienst leistet, d. h. bis sie der Reserve zugeteilt wird oder ihren Militärdienst abgeschlossen hat, wie dies die Bestimmungen des Verteidigungsgesetzes vorsehen. Die Aushebung umfasst die Eintragung in die Militärregister, medizinische und andere Untersuchungen, psychologische Tests und die eigentliche Aushebung. Dieses Vorverfahren ist notwendig um abzuklären, ob eine
+Person die erforderlichen Voraussetzungen für den Militärdienst erfüllt. Der
+Rekrutenstatus einer Person bleibt bestehen, bis der Militärdienst abgeleistet
+wird (Wehrpflicht), was laut Gesetz nicht vor dem vollendeten 18. Altersjahr
+möglich ist.
+
+17
 
 0.107.1
 
+–
+
 Menschenrechte und Grundfreiheiten
 
+Rekruten, die die erforderlichen Bedingungen erfüllen, leisten ihren Militärdienst (Wehrpflicht) nach Erreichen der Volljährigkeit (18 Jahre), und zwar
+grundsätzlich im Kalenderjahr, in dem sie das 19. Altersjahr zurücklegen;
+danach sind sie Wehrpflichtige. Die Rekruten sind nicht Teil der Streitkräfte
+der Republik Kroatien, während die Wehrpflichtigen Teil der Streitkräfte der
+Republik Kroatien sind.
+
+Litauen
+In Anwendung von Artikel 3 Absatz 2 des Fakultativprotokolls erklärt die Republik
+Litauen, dass litauische Staatsbürger unter 18 Jahren gemäss der nationalen Gesetzgebung nicht in den nationalen Streitkräften dienen dürfen: Das Mindestalter für die
+freiwillige Einziehung von Staatsbürgern der Republik Litauen zum aktiven Militärdienst beträgt 18 Jahre, und das Mindestalter für den obligatorischen Militärdienst
+der Staatsbürger der Republik Litauen beträgt 19 Jahre. Die gewaltsame Einziehung
+von Kindern unter 18 Jahren ist gemäss der Gesetzgebung der Republik Litauen
+strafbar.
 Mali
 In Anwendung von Artikel 3 Absatz 2 des Fakultativprotokolls erklärt die Regierung der Republik Mali, dass das Mindestalter für die Einziehung von Freiwilligen
 zu den nationalen Streitkräften das vollendete 18. Lebensjahr ist. Junge Männer und
@@ -831,9 +1016,19 @@ Personen unter 18 Jahren können nur mit schriftlicher Zustimmung des Vaters ode
 – wenn der Betreffende nicht der väterlichen Sorge untersteht – der Mutter oder des
 Vormunds eingezogen werden. In jedem Fall erlischt die Einziehung mit Vollendung des 18. Lebensjahres und muss infolgedessen erneuert werden. Alle potenziellen Rekruten müssen eine vom Standesamt ausgestellte Geburtsurkunde vorlegen,
 um ihr Alter nachzuweisen.
-Das Gesetz über die Streitkräfte von Malta sieht des Weiteren vor, dass Personen jeder Altersgruppe, die eine Einziehung zu den regulären Streitkräften beantragt haben, vor ihrer Einziehung mittels eines Standardformulars über die allgemeinen Bedingungen der Einziehung in Kenntnis gesetzt werden; der zuständige Beamte darf
-nur dann eine Einziehung zu den regulären Streitkräften vornehmen, wenn er zweifelsfrei festgestellt hat, dass der Bewerber die Mitteilung erhalten und verstanden hat
-und eingezogen werden will.
+Das Gesetz über die Streitkräfte von Malta sieht des Weiteren vor, dass Personen
+jeder Altersgruppe, die eine Einziehung zu den regulären Streitkräften beantragt
+haben, vor ihrer Einziehung mittels eines Standardformulars über die allgemeinen
+Bedingungen der Einziehung in Kenntnis gesetzt werden; der zuständige Beamte
+darf nur dann eine Einziehung zu den regulären Streitkräften vornehmen, wenn er
+18
+
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
+0.107.1
+
+zweifelsfrei festgestellt hat, dass der Bewerber die Mitteilung erhalten und verstanden hat und eingezogen werden will.
 In der Praxis ziehen die Streitkräfte von Malta bereits seit 1970 keine Personen unter 18 Jahren mehr ein. Die Regierung von Malta erklärt des Weiteren, dass für den
 Fall, dass künftig Personen unter 18 Jahren eingezogen werden sollten, diese nicht
 an Feindseligkeiten teilnehmen werden.
@@ -842,13 +1037,6 @@ zu Ausbildungszwecken teilnehmen können, sie aber keine Kampffunktionen ausübe
 Marokko
 In Anwendung von Absatz 2 des Artikels, der die Beteiligung von Kindern an bewaffneten Konflikten betrifft, erklärt das Königreich Marokko, dass das gesetzliche
 Mindestalter für die Einziehung von Freiwilligen zu den Streitkräften 18 Jahre beträgt.
-16
-
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
-
-0.107.1
-
 Mexiko
 In Anwendung der Bestimmungen von Artikel 3 Absatz 2 des Fakultativprotokolls
 erklären die Vereinigten Mexikanischen Staaten:
@@ -877,6 +1065,12 @@ II. Der Betreffende ist aufgrund seiner Studien unabkömmlich.
 Die Höchstzahl der Personen, deren Einziehung vorgezogen werden
 kann, wird jährlich vom Verteidigungsministerium festgelegt.
 
+19
+
+0.107.1
+
+Menschenrechte und Grundfreiheiten
+
 Auslegende Erklärung:
 Die Regierung der Vereinigten Mexikanischen Staaten erklärt, dass die Verantwortung für die Rekrutierung Minderjähriger unter 18 Jahren durch bewaffnete Gruppen
 oder für ihre Beteiligung an Feindseligkeiten ausschliesslich besagten Gruppen zukommt und nicht dem mexikanischen Staat zuzuschreiben ist, welcher gehalten ist,
@@ -888,16 +1082,12 @@ Französischen Republik wahrgenommen wird.
 Die einzigen Organe des Fürstentums, die militärischen Status besitzen, sind die
 Fürstliche Polizei und die Feuerwehr. In Übereinstimmung mit der Fürstlichen
 Verordnung Nr. 8017 vom 1. Juni 1984 zum Statut des Personals der Ordnungskräfte müssen Polizisten und Feuerwehrleute mindestens 21 Jahre alt sein.
-
-17
-
-0.107.1
-
-Menschenrechte und Grundfreiheiten
-
 Namibia
 In Anwendung von Artikel 3 Absatz 2 des Fakultativprotokolls erklärt Namibia wie
 folgt:
+
+20
+
 1.
 
 Das für die Einziehung von Freiwilligen zu den namibischen Streitkräften
@@ -922,6 +1112,11 @@ Zwang ausgeübt werden kann, ziehen die namibischen Streitkräfte ausschliesslic
 i) nicht vorbestraft sind;
 ii) namibische Staatsbürger sind.
 
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
+0.107.1
+
 3.
 
 Da die namibischen Streitkräfte grundsätzlich keine Freiwilligen unter
@@ -940,14 +1135,7 @@ getroffen hat, um sicherzustellen, dass eine solche Einziehung nicht gewaltsam o
 zwangsweise erfolgt:
 a)
 
-18
-
 Das Einziehungsverfahren verpflichtet das zuständige Personal, sich zu vergewissern, dass es sich tatsächlich um eine freiwillige Entscheidung handelt.
-
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
-
-0.107.1
 
 b)
 
@@ -975,10 +1163,23 @@ Die Bestimmungen des österreichischen Wehrgesetzes von 1990 sowie die von der
 österreichischen Verfassung vorgesehenen Rechtsmittel gewähren den Freiwilligen,
 die zum Zeitpunkt der Entscheidung ihr 18. Lebensjahr noch nicht vollendet haben,
 den erforderlichen Rechtsschutz. Weiteren Schutz bieten auch die strenge Anwendung des Legalitätsprinzips sowie gute Regierungsführung und wirksamer Rechtsschutz.
+
+21
+
+0.107.1
+
+Menschenrechte und Grundfreiheiten
+
 Panama
 Die Republik Panama erklärt, dass sie keine Streitkräfte hat. Sie verfügt über zivile
 Ordnungskräfte, die die nationale Polizei, den nationalen Luftfahrtdienst, den nationalen Schifffahrtsdienst und den Institutionenschutzdienst umfassen. In der Satzung
 dieser Ordnungskräfte wird als eine von mehreren Voraussetzungen für die Aufnahme in eine ihrer Komponenten die Volljährigkeit (18 Jahre) genannt.
+Paraguay
+Die Regierung der Republik Paraguay erklärt, dass das Mindestalter für die Einziehung von Freiwilligen zu den nationalen Streitkräften in Übereinstimmung mit
+den einschlägigen nationalen und internationalen Rechtsvorschriften auf sechzehn
+(16) Jahre festgesetzt wurde. Die Schutzmassnahmen, die für die Einziehung von
+Freiwilligen erlassen werden müssen, werden sich nach Artikel 3 Absatz 3 des
+Fakultativprotokolls richten.
 Peru
 Die peruanische Regierung erklärt in Übereinstimmung mit den Bestimmungen von
 Artikel 3 Absatz 2 des Fakultativprotokolls, dass das Mindestalter für die Einziehung von Freiwilligen zu den nationalen Streitkräften nach peruanischem Gesetz
@@ -986,22 +1187,40 @@ Artikel 3 Absatz 2 des Fakultativprotokolls, dass das Mindestalter für die Einz
 Ruanda
 Mindestalter für die Einziehung Freiwilliger: 18 Jahre.
 Mindestalter für die Aufnahme in Schulen, die von den Streitkräften betrieben werden oder ihrer Aufsicht unterstehen: gegenstandslos.
-
-19
-
-0.107.1
-
-Menschenrechte und Grundfreiheiten
-
 Status der Schüler/innen dieser Schulen (sind sie Angehörige der Streitkräfte?): gegenstandslos.
 Altersnachweis: Geburtsurkunde.
 Zusammensetzung der Streitkräfte: erwachsene Männer und Frauen.
 Rumänien
 Jeder rumänische Bürger männlichen Geschlechts ist verpflichtet, Militärdienst zu
 leisten, und wird im Alter von 20 Jahren eingezogen; in Kriegszeiten oder auf besonderen Antrag auch in Friedenszeiten kann er bereits im Alter von 18 Jahren eingezogen werden.
+Schweden
+Die Regierung von Schweden erklärt in Anwendung von Artikel 3 Absatz 2 des
+Fakultativprotokolls, dass das Mindestalter für die Einziehung zu den nationalen
+Streitkräften Schwedens achtzehn (18) Jahre beträgt.
+
+22
+
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
+0.107.1
+
 Schweiz8
-Die schweizerische Regierung erklärt in Übereinstimmung mit Art. 3 Abs. 2 des Fakultativprotokolls, dass das Mindestalter für die Rekrutierung von Freiwilligen in ihre nationalen Streitkräfte 18 Jahre beträgt. Die schweizerische Rechtsordnung sieht
-dieses Alter vor.
+Die schweizerische Regierung erklärt in Übereinstimmung mit Art. 3 Abs. 2 des
+Fakultativprotokolls, dass das Mindestalter für die Rekrutierung von Freiwilligen in
+ihre nationalen Streitkräfte 18 Jahre beträgt. Die schweizerische Rechtsordnung
+sieht dieses Alter vor.
+Serbien und Montenegro
+Die Regierung von Serbien und Montenegro erklärt in Anwendung von Artikel 3
+Absatz 2 des Fakultativprotokolls, dass gemäss Artikel 291 und 301 des Gesetzes
+über die jugoslawische Armee alle Personen, die das 18. Altersjahr zurückgelegt haben, im laufenden Kalenderjahr in die Armee der Bundesrepublik Jugoslawien aufgenommen werden können. In Ausnahmefällen können auf eigenes Ersuchen oder in
+Kriegszeiten auf Anordnung des Präsidenten der Republik Jugoslawien auch Personen, die das 17. Altersjahr zurückgelegt haben, im laufenden Kalenderjahr eingezogen werden.
+Da aufgrund des oben erwähnten Gesetzes lediglich Personen, die Militärdienst geleistet oder die erforderliche militärische Ausbildung erhalten haben, einberufen
+werden können, wurde das Mindestalter für die Einziehung von Freiwilligen in der
+Bundesrepublik Jugoslawien auf 18 Jahre erhöht. Schutzmassnahmen, mit denen sichergestellt wird, dass Personen, die das Mindestalter noch nicht erreicht haben,
+nicht gewaltsam oder zwangsweise eingezogen werden, sind in den Bestimmungen
+des Strafgesetzbuches der Bundesrepublik Jugoslawien und ihrer Teilrepubliken
+über die Verletzung der bürgerlichen Rechte und Grundfreiheiten und die Nichteinhaltung von Vorschriften geregelt.
 Sierra Leone
 Unter Bezugnahme auf Artikel 3 Absatz 2 des Fakultativprotokolls erklärt die Regierung der Republik Sierra Leone wie folgt:
 1.
@@ -1024,10 +1243,15 @@ beträgt.
 Sri Lanka
 Die Demokratische Sozialistische Republik Sri Lanka erklärt in Anwendung von
 Artikel 3 Absatz 2 des Fakultativprotokolls, dass nach der Gesetzgebung Sri Lankas
-
 8
 
-20
+Art. 1 Abs. 3 des BB vom 12. Juni 2002 (AS 2002 3578)
+
+23
+
+0.107.1
+
+Menschenrechte und Grundfreiheiten
 
 a)
 
@@ -1043,13 +1267,6 @@ c)
 das Mindestalter für die Einziehung von Freiwilligen zu den nationalen
 Streitkräften 18 Jahre beträgt.
 
-Art. 1 Abs. 3 des BB vom 12. Juni 2002 (AS 2002 3578)
-
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
-
-0.107.1
-
 Tadschikistan
 Nach Artikel 3 Absatz 2 des Fakultativprotokolls erklärt das Ministerium im Namen
 der Republik Tadschikistan, dass Personen unter 18 Jahren nicht freiwillig in die
@@ -1059,6 +1276,51 @@ Anlässlich der Annahme des Fakultativprotokolls erklärt die Tschechische Repub
 in Anwendung von Artikel 3 Absatz 2, dass Freiwillige ab dem Alter von 18 Jahren
 zu den nationalen Streitkräften eingezogen werden dürfen. Dieses Mindestalter ist
 gesetzlich vorgeschrieben.
+Tunesien
+Die Tunesische Republik gibt in Anwendung von Artikel 3 Absatz 2 des Fakultativprotokolls folgende Erklärung ab:
+
+24
+
+–
+
+Gemäss der tunesischen Gesetzgebung beträgt das Mindestalter für die Einziehung von freiwilligen tunesischen Staatsbürgern zu den nationalen Streitkräften 18 Jahre.
+
+–
+
+Gemäss Artikel 1 des Gesetzes Nr. 51-1989 vom 14. März 1989 über den
+Militärdienst muss "jeder Bürger im Alter von 20 Jahren persönlich Militärdienst leisten, sofern ein Arzt keine körperliche Untauglichkeit feststellt.
+
+–
+
+Auf eigenes Ersuchen und mit dem Einverständnis ihres Vormundes können
+Bürger ihren Militärdienst auch mit 18 Jahren leisten, sofern eine Genehmigung des Generalsekretärs für die Landesverteidigung (Secrétaire Général de
+la Défense Nationale) vorliegt.
+
+–
+
+Gemäss Artikel 27 des Gesetzes Nr. 51-1989 vom 14. März 1989 über den
+Militärdienst kann "jeder Bürger im Alter von mindestens 18 und höchstens
+23 Jahren unter den vom Generalsekretär für die Landesverteidigung (Secrétaire Général de la Défense Nationale) festgelegten Bedingungen eine
+Militärschule absolvieren.
+
+–
+
+Das Einverständnis des Vormundes ist unerlässlich bei Jugendlichen, die
+noch nicht volljährig sind; in diesem Fall wird das erste Dienstjahr gemäss
+der Militärdienstpflicht als vorzeitiger Militärdienst absolviert.
+
+–
+
+Die Bestimmungen des tunesischen Gesetzes vom 14. März 1989 über den
+Militärdienst gewährleisten den 18-jährigen Bürgern Rechtsschutz gemäss
+Artikel 1 und 27 dieses Gesetzes, da der Eintritt in den Militärdienst oder in
+den Heerdienst völlig freiwillig ist.
+
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
+0.107.1
+
 Uganda
 Die Regierung der Republik Uganda erklärt, dass das gesetzliche Mindestalter für
 die Einziehung zu den Streitkräften 18 Jahre beträgt. Die Einziehung ist uneingeschränkt freiwillig und erfolgt nur mit sachkundiger Zustimmung der betreffenden
@@ -1066,6 +1328,76 @@ Person. In Uganda gibt es keine Wehrpflicht.
 Die Regierung der Republik Uganda behält sich das Recht vor, diese Erklärung jederzeit abzuändern oder zu verschärfen, indem sie eine entsprechende Notifikation
 an den Generalsekretär der Vereinten Nationen richtet. Die Notifikation wird mit
 dem Tag ihres Eingangs beim Generalsekretär wirksam.
+Vereinigte Staaten von Amerika
+Erklärung:
+a)
+
+Das Mindestalter für die Einziehung von Freiwilligen zu den nationalen
+Streitkräften beträgt 17 Jahre.
+
+b)
+
+Die Vereinigten Staaten haben Schutzmassnahmen erlassen um sicherzustellen, dass eine Einziehung nicht gewaltsam oder zwangsweise erfolgt; dazu gehört insbesondere Artikel 505 Absatz a) des 10. Titels des United States Code, wonach Personen unter 18 Jahren nur mit der schriftlichen
+Einwilligung des Elternteils oder Vormundes, unter dessen Obhut und Aufsicht sie sich befinden, in die Streitkräfte der Vereinigten Staaten eintreten
+können.
+
+c)
+
+Alle Personen, die in die Streitkräfte der Vereinigten Staaten eintreten, erhalten ausführliche mündliche Instruktionen und müssen einen Dienstvertrag
+unterzeichnen; beides zusammen legt die Pflichten der Militärdienstleistenden fest.
+
+d)
+
+Alle in die Streitkräfte der Vereinigten Staaten eintretenden Personen müssen einen verlässlichen Altersnachweis erbringen, bevor sie zum Militärdienst zugelassen werden.
+
+Ratifizierung des Fakultativprotokolls unter folgenden Vorbehalten:
+1. Es wird keine Verpflichtung in Bezug auf das Übereinkommen über die Rechte
+des Kindes eingegangen. Die Vereinigten Staaten sind der Meinung, dass sie mit ihrem Beitritt zum Protokoll keine Verpflichtung in Bezug auf das Übereinkommen
+über die Rechte des Kindes eingehen.
+2. Umsetzung der Verpflichtung sicherzustellen, dass Kinder nicht unmittelbar an
+Feindseligkeiten teilnehmen. In Bezug auf Artikel 1 des Protokolls vertreten die
+Vereinigten Staaten folgenden Standpunkt:
+a)
+
+der Ausdruck «durchführbare Massnahmen» meint praktische oder praktisch
+durchführbare Massnahmen unter Berücksichtigung der herrschenden Umstände, einschliesslich humanitärer und militärischer Überlegungen.
+
+b)
+
+der Ausdruck «nicht unmittelbar an Feindseligkeiten teilnehmen»:
+i) meint unmittelbare und tatsächliche Handlungen auf dem Schlachtfeld,
+die geeignet sind, der gegnerischen Partei Schaden zuzufügen, weil ein
+25
+
+0.107.1
+
+Menschenrechte und Grundfreiheiten
+
+ii)
+
+c)
+
+direkter Kausalzusammenhang zwischen den Handlungen und dem der
+gegnerischen Partei entstandenen Schaden besteht; und
+meint nicht die indirekte Beteiligung an Feindseligkeiten, wie das
+Sammeln und Weiterleiten von militärischen Informationen, der Transport von Waffen, Munition und anderem Material, oder den Aufmarsch.
+
+jeder Entscheid eines militärischen Befehlshabers, eines Soldaten oder einer
+anderen Person, die für die Planung, Bewilligung oder Durchführung einer
+militärischen Operation, einschliesslich der Entsendung von Angehörigen
+der Streitkräfte, verantwortlich ist, kann nur aufgrund aller relevanten Umstände und der Einschätzung der Informationen, über die die betreffende
+Person bei der Planung, Bewilligung oder Durchführung der entsprechenden
+Operation vernünftigerweise verfügen konnte, beurteilt werden und darf
+nicht aufgrund von Informationen beurteilt werden, die erst nach Abschluss
+der entsprechenden Operation verfügbar wurden.
+
+3. Mindestalter für die Einziehung von Freiwilligen. Die Vereinigten Staaten sind
+der Ansicht, dass Artikel 3 die Vertragsstaaten des Protokolls verpflichtet, das Mindestalter für die Einziehung von Freiwilligen zu den nationalen Streitkräften im
+Verhältnis zur geltenden völkerrechtlichen Norm, die ein Mindestalter von
+15 Jahren vorsieht, anzuheben.
+4. Bewaffnete Gruppen. Die Vereinigten Staaten sind der Ansicht, dass der in Artikel 4 des Protokolls verwendete Ausdruck «bewaffnete Gruppen» bewaffnete nichtstaatliche Gruppen wie Rebellengruppen, abtrünnige Streitkräfte und andere Gruppen von Aufständischen meint.
+5. Keine Grundlage für die Zuständigkeit eines Gerichts. Die Vereinigten Staaten
+sind der Ansicht, dass keine Bestimmung des Protokolls eine Grundlage für die Zuständigkeit eines internationalen Gerichts, einschliesslich des Internationalen Strafgerichtshofs, darstellt.
 Vietnam
 Es ist die heilige Pflicht und das Recht eines jeden Bürgers, das Vaterland zu verteidigen. Die Bürger sind verpflichtet, ihren Militärdienst abzuleisten und beim Aufbau
 der Landesverteidigung mitzuwirken.
@@ -1075,10 +1407,17 @@ Bürger männlichen Geschlechts bis zum Alter von höchstens 17 Jahren die eine 
 werden. Die freiwillige Rekrutierung zu den Militärschulen wird wie folgt organisiert:
 –
 
+26
+
 Das Gesetz über die Wehrpflicht und die anderen für die Rekrutierung zu
 Militärschulen geltenden Bestimmungen werden über die Medien verbreitet.
 
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
 –
+
+0.107.1
 
 Alle, die die Aufnahme in eine Militärschule beantragen wollen, stellen
 freiwillig einen Antrag. Sodann müssen sie Prüfungen bestehen und eine
@@ -1087,10 +1426,10 @@ ihre Zeugnisse und das Abschlusszeugnis der Sekundarstufe vorlegen. Abschliessen
 Betreffende körperlich in der Lage ist, die Militärschule zu besuchen und in
 der Armee zu dienen.
 
-21
+27
 
 0.107.1
 
-22
+28
 
 Menschenrechte und Grundfreiheiten
