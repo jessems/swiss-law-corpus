@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection (avec annexe)"
 lang: "fr"
-version: "2003-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20031021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20031021-fr-pdf-a.pdf"
+version: "2005-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20050219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20050219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ Convention
 sur le marquage des explosifs plastiques
 et en feuilles aux fins de détection
 Conclue à Montréal le 1er mars 1991
-Approuvée par l’Assemblé fédérale le 14 juin 19941
+Approuvée par l’Assemblée fédérale le 14 juin 19941
 Instrument de ratification déposé par la Suisse le 3 avril 1995
 Entrée en vigueur pour la Suisse le 21 juin 1998
 
-(Etat le 2 mars 2004)
+(Etat le 5 avril 2005)
 
 Les Etats parties à la présente Convention,
 conscients des incidences des actes de terrorisme sur la sécurité dans le monde,
@@ -458,7 +458,7 @@ requise, est considéré comme étant marqué.
 
 Aviation
 
-Champ d’application de la convention le 21 octobre 2003
+Champ d’application de la convention le 18 février 2005
 Etats parties
 
 Ratification
@@ -466,7 +466,9 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Afghanistanb
 Afrique du Suda
+Albanieb
 Algérie*b
 Allemagnea
 Arabie Saoudite*b
@@ -476,10 +478,13 @@ Azerbaïdjanb
 Bahreïnb
 Barbadeb
 Bélarusb
+Béninb
 Bolivieb
+Bosnie et Herzégovinea
 Botswanab
 Brésil*a
 Bulgariea
+Burkina Fasob
 Camerounb
 Canadaa
 Cap-Vertb
@@ -489,6 +494,7 @@ Chyprea
 Corée (Sud)*a
 Cuba*b
 Danemark*b
+Djiboutib
 Egypteb
 El Salvadorb
 Emirats arabes unisb
@@ -502,14 +508,10 @@ Francea
 Gambieb
 Géorgieb
 Ghanab
-Grècea
-Grenadeb
-Guatemalab
-Hongrieb
-Inde*a
-Islandeb
 
+1 octobre
 1er décembre
+20 octobre
 14 novembre
 17 décembre
 11 juillet
@@ -519,10 +521,13 @@ Islandeb
 30 janvier
 12 septembre
 1er février
+30 mars
 1er février
+3 mai
 19 septembre
 4 octobre
 8 septembre
+7 juillet
 3 juin
 29 novembre
 4 novembre
@@ -532,6 +537,7 @@ Islandeb
 2 janvier
 30 novembre
 5 octobre
+11 juin
 19 juillet
 18 février
 21 décembre
@@ -545,18 +551,16 @@ Islandeb
 20 juin
 25 avril
 22 avril
-30 octobre
-15 janvier
-26 novembre
-11 janvier
-16 novembre
-24 mai
 
 10
 
+er
+
 Entrée en vigueur
 
+2003
 1999 A
+2004 A
 1996 A
 1998
 1996 A
@@ -566,10 +570,13 @@ Entrée en vigueur
 1996 A
 2002 A
 2002
+2004 A
 2002
+2004 A
 2000 A
 2001
 1999
+2004 A
 1998 A
 1996
 2002 A
@@ -579,6 +586,7 @@ Entrée en vigueur
 2002
 2001 A
 1998
+2004 A
 1993
 2000 A
 1992 A
@@ -592,14 +600,10 @@ Entrée en vigueur
 2000 A
 2000 A
 1998
-1995
-2002 A
-1997 A
-1994
-1999 A
-2002 A
 
+30 novembre
 30 janvier
+19 décembre
 21 juin
 15 février
 21 juin
@@ -609,10 +613,13 @@ Entrée en vigueur
 21 juin
 11 novembre
 7 avril
+29 mai
 2 avril
+2 juillet
 18 novembre
 3 décembre
 7 novembre
+5 septembre
 2 août
 21 juin
 3 janvier
@@ -622,6 +629,7 @@ Entrée en vigueur
 3 mars
 29 janvier
 4 décembre
+10 août
 21 juin
 18 avril
 21 juin
@@ -635,27 +643,26 @@ Entrée en vigueur
 19 août
 24 juin
 21 juin
-21 juin
-16 mars
-21 juin
-21 juin
-15 janvier
-23 juillet
 
+2003
+2000
+2004
+1998
+1999
+1998
+1999
+1999
 2000
 1998
-1999
-1998
-1999
-1999
-2000
-1998
 2002
 2002
+2004
 2002
+2004
 2000
 2001
 1999
+2004
 1998
 1998
 2003
@@ -665,6 +672,7 @@ Entrée en vigueur
 2002
 2002
 1998
+2004
 1998
 2000
 1998
@@ -678,12 +686,6 @@ Entrée en vigueur
 2000
 2000
 1998
-1998
-2002
-1998
-1998
-2000
-2002
 
 Marquage des explosifs plastiques et en feuilles aux fins de détection
 
@@ -694,6 +696,14 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Grècea
+Grenadeb
+Guatemalab
+Guinéeb
+Honduras* b
+Hongrieb
+Inde*a
+Islandeb
 Italieb
 Japona
 Jordanieb
@@ -707,6 +717,7 @@ Libyeb
 Liechtensteinb
 Lituanieb
 Macédoineb
+Madagascarb
 Maldivesb
 Malib
 Malteb
@@ -716,14 +727,217 @@ Mexiqueb
 Moldovab
 Monacob
 Mongolieb
+Myanmar* b
 Nigériab
 Norvègea
+Nouvelle-Zélandeb
 Omanb
+Ougandab
 Ouzbékistanb
 Palaosb
 Panamab
+Paraguay
 Pays-Basb
 Pérou*b
+Philippinesb
+
+30 octobre
+15 janvier
+26 novembre
+23 janvier
+18 février
+11 janvier
+16 novembre
+24 mai
+26 septembre
+26 septembre
+23 mai
+18 mai
+22 octobre
+14 juillet
+18 mars
+17 août
+26 novembre
+10 octobre
+4 décembre
+21 novembre
+21 septembre
+23 décembre
+22 mars
+28 septembre
+15 novembre
+26 mai
+6 février
+9 avril
+1er décembre
+14 mai
+22 septembre
+er
+1 septembre
+10 mai
+9 juillet
+19 décembre
+13 décembre
+2 juillet
+9 juin
+30 novembre
+12 avril
+15 octobre
+4 mai
+7 février
+17 décembre
+
+0.748.710.4
+
+Entrée en vigueur
+
+1995
+2002 A
+1997 A
+2004
+2004
+1994
+1999 A
+2002 A
+2002 A
+1997 A
+1996
+1995 A
+2002 A
+2000 A
+1996
+1999 A
+1997
+2002 A
+2002 A
+1996 A
+1998 A
+2003
+1999 A
+2000
+1994 A
+1999 A
+2003 A
+1992
+1997 A
+1998 A
+1999 A
+2004 A
+2002 A
+1992
+2003
+2001 A
+2004 A
+1999 A
+2001 A
+1996 A
+2004 A
+1998
+1996
+2003
+
+21 juin
+16 mars
+21 juin
+23 mars
+18 avril
+21 juin
+15 janvier
+23 juillet
+25 novembre
+21 juin
+21 juin
+21 juin
+21 décembre
+12 septembre
+21 juin
+16 octobre
+21 juin
+9 décembre
+2 février
+21 juin
+20 novembre
+21 février
+21 mai
+27 novembre
+21 juin
+25 juillet
+7 avril
+21 juin
+21 juin
+13 juillet
+21 novembre
+31 octobre
+9 juillet
+21 juin
+17 février
+11 février
+31 août
+8 août
+29 janvier
+21 juin
+14 décembre
+3 juillet
+21 juin
+15 février
+
+1998
+2002
+1998
+2004
+2004
+1998
+2000
+2002
+2002
+1998
+1998
+1998
+2002
+2000
+1998
+1999
+1998
+2002
+2003
+1998
+1998
+2004
+1999
+2000
+1998
+1999
+2003
+1998
+1998
+1998
+1999
+2004
+2002
+1998
+2004
+2002
+2004
+1999
+2002
+1998
+2004
+1998
+1998
+2004
+11
+
+0.748.710.4
+
+Aviation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration
+de succession (S)
+
 Portugalb
 Qatarb
 République tchèquea
@@ -738,203 +952,10 @@ Jersey
 Montserrat
 Saint-Kitts-et-Nevisb
 Samoab
-
-26 septembre
-26 septembre
-23 mai
-18 mai
-22 octobre
-14 juillet
-18 mars
-17 août
-26 novembre
-10 octobre
-4 décembre
-21 novembre
-21 septembre
-22 mars
-28 septembre
-15 novembre
-26 mai
-6 février
-9 avril
-1er décembre
-14 mai
-22 septembre
-10 mai
-9 juillet
-13 décembre
-9 juin
-30 novembre
-12 avril
-4 mai
-7 février
-9 octobre
-9 novembre
-25 mars
-21 septembre
-28 avril
-31 août
-31 août
-31 août
-31 août
-27 novembre
-31 août
-31 août
-9 mai
-9 juillet
-
-0.748.710.4
-
-Entrée en vigueur
-
-2002 A
-1997 A
-1996
-1995 A
-2002 A
-2000 A
-1996
-1999 A
-1997
-2002 A
-2002 A
-1996 A
-1998 A
-1999 A
-2000
-1994 A
-1999 A
-2003 A
-1992
-1997 A
-1998 A
-1999 A
-2002 A
-1992
-2001 A
-1999 A
-2001 A
-1996 A
-1998
-1996
-2002 A
-1998 A
-1993 S
-1998 A
-1997
-1999
-1999
-1999
-1999
-2000
-1999
-1999
-2002 A
-1998 A
-
-25 novembre
-21 juin
-21 juin
-21 juin
-21 décembre
-12 septembre
-21 juin
-16 octobre
-21 juin
-9 décembre
-2 février
-21 juin
-20 novembre
-21 mai
-27 novembre
-21 juin
-25 juillet
-7 avril
-21 juin
-21 juin
-13 juillet
-21 novembre
-9 juillet
-21 juin
-11 février
-8 août
-29 janvier
-21 juin
-3 juillet
-21 juin
-8 décembre
-8 janvier
-21 juin
-20 novembre
-21 juin
-30 octobre
-30 octobre
-30 octobre
-30 octobre
-26 janvier
-30 octobre
-30 octobre
-8 juillet
-7 septembre
-
-2002
-1998
-1998
-1998
-2002
-2000
-1998
-1999
-1998
-2002
-2003
-1998
-1998
-1999
-2000
-1998
-1999
-2003
-1998
-1998
-1998
-1999
-2002
-1998
-2002
-1999
-2002
-1998
-1998
-1998
-2002
-1999
-1998
-1998
-1998
-1999
-1999
-1999
-1999
-2001
-1999
-1999
-2002
-1998
-11
-
-0.748.710.4
-
-Aviation
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration
-de succession (S)
-
+Sénégalb
+Seychellesb
+Syrie*b
+Togob
 Singapourb
 Slovaquiea
 Slovénieb
@@ -952,6 +973,24 @@ Ukraineb
 Uruguayb
 Zambieb
 
+9 octobre
+9 novembre
+25 mars
+21 septembre
+28 avril
+31 août
+31 août
+31 août
+31 août
+27 novembre
+31 août
+31 août
+9 mai
+9 juillet
+11 février
+14 août
+29 septembre
+22 juillet
 20 janvier
 20 mars
 5 juin
@@ -970,12 +1009,32 @@ Zambieb
 31 mai
 
 *
-a
 
+a
 b
+
+12
 
 Entrée en vigueur
 
+2002 A
+1998 A
+1993 S
+1998 A
+1997
+1999
+1999
+1999
+1999
+2000
+1999
+1999
+2002 A
+1998 A
+2004
+2003 A
+2004
+2003
 2003 A
 1995 S
 2000 A
@@ -993,6 +1052,24 @@ Entrée en vigueur
 2001 A
 1995 A
 
+8 décembre
+8 janvier
+21 juin
+20 novembre
+21 juin
+30 octobre
+30 octobre
+30 octobre
+30 octobre
+26 janvier
+30 octobre
+30 octobre
+8 juillet
+7 septembre
+11 avril
+13 octobre
+28 novembre
+20 septembre
 21 mars
 21 juin
 4 août
@@ -1010,6 +1087,24 @@ Entrée en vigueur
 13 août
 21 juin
 
+2002
+1999
+1998
+1998
+1998
+1999
+1999
+1999
+1999
+2001
+1999
+1999
+2002
+1998
+2004
+2003
+2004
+2003
 2003
 1998
 2000
@@ -1027,48 +1122,11 @@ Entrée en vigueur
 2001
 1998
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
+être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): http://www.icao.int ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 Cet Etat partie déclare conformément au par. 2 de l’art. XIII de la convention, qu’il est un
 Etat producteur.
-Cet Etat partie déclare conformément au par. 2 de l’art. XIII de la convention qu’il n'est
+Cet Etat partie déclare conformément au par. 2 de l’art. XIII de la convention qu’il n’est
 pas un Etat producteur.
-
-Réserves et déclarations
-Algérie
-Ne se considère pas lié par les dispositions du par. 1 de l’art. XI de la convention.
-Arabie saoudite
-Le Royaume d’Arabie saoudite n’est pas lié par le par. 1 de l’art. XI, à moins d’une
-déclaration explicite de sa part, au cas par cas.
-Brésil
-Même réserve que l’Algérie.
-Chine
-En vertu d’une déclaration de la République populaire de Chine du 22 mars 2001, la
-convention est applicable à la Région administrative spéciale (RAS) de Hong Kong
-à partir du 1er juillet 1997.
-
-12
-
-Marquage des explosifs plastiques et en feuilles aux fins de détection
-
-0.748.710.4
-
-Corée (Sud)
-Même réserve que l’Algérie.
-Cuba
-Même réserve que l’Algérie.
-Danemark
-Jusqu’à décision ultérieure la convention ne s’appliquera pas aux Iles Féroé.
-Inde
-Même réserve que l’Algérie.
-Pérou
-Même réserve que l’Algérie.
-Turquie
-Même réserve que l’Algérie.
-
-13
-
-0.748.710.4
-
-14
-
-Aviation

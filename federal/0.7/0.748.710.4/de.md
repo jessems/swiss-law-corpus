@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Übereinkommen vom 1. März 1991 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens (mit Anhang)"
 lang: "de"
-version: "2003-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20031021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20031021-de-pdf-a.pdf"
+version: "2005-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20050219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20050219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19942
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. April 1995
 In Kraft getreten für die Schweiz am 21. Juni 1998
 
-(Stand am 2. März 2004)
+(Stand am 5. April 2005)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein der Folgen terroristischer Handlungen für die internationale Sicherheit,
@@ -199,7 +199,7 @@ Art. VIII
 1. Die Vertragsstaaten übermitteln dem Rat nach Möglichkeit Informationen, die
 der Kommission bei der Wahrnehmung ihrer Aufgaben nach Artikel VI Absatz 1
 nützen können.
-2. Die Vertragsstaaten halten den Rat über die Massnahmen auf dem laufenden, die
+2. Die Vertragsstaaten halten den Rat über die Massnahmen auf dem Laufenden, die
 sie zur Durchführung dieses Übereinkommens getroffen haben. Der Rat übermittelt
 diese Auskünfte allen Vertragsstaaten und betroffenen internationalen Organisationen.
 Art. IX
@@ -435,31 +435,35 @@ Jeder Sprengstoff, der als Ergebnis seiner üblichen Herstellung einen der aufge
 
 Luftfahrt
 
-Geltungsbereich des Übereinkommens am 21. Oktober 2003
+Geltungsbereich am 18. Februar 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
 
 In-Kraft-Treten
 
+Afghanistana
 Ägyptena
-Algerien*a
+Albaniena
+Algerien* a
 Argentinienb
 Aserbaidschana
 Bahraina
 Barbadosa
 Belarusa
+Benina
 Boliviena
+Bosnien und Herzegowinab
 Botswanaa
 Brasilien* b
 Bulgarienb
+Burkina Fasoa
 Chilea
 China-Hongkong* a
 Dänemark* a
 Deutschlandb
+Dschibutia
 Ecuadora
 El Salvadora
 Eritreaa
@@ -472,6 +476,8 @@ Ghanaa
 Grenadaa
 Griechenlandb
 Guatemalaa
+Guineaa
+Honduras* a
 Indien* b
 Islanda
 Italiena
@@ -479,16 +485,11 @@ Japanb
 Jordaniena
 Kameruna
 Kanadab
-Kap Verdea
-Kasachstana
-Katara
-Keniaa
-Kirgisistana
-Korea (Süd-)* b
-Kuba* a
 
+1. Oktober 2003
 19. Juli
 1993
+20. Oktober 2004 B
 14. November 1996 B
 8. März
 1999
@@ -499,19 +500,25 @@ Kuba* a
 12. September 2002 B
 1. Februar
 2002
+30. März
+2004 B
 1. Februar
 2002
+3. Mai
+2004 B
 19. September 2000 B
-4. Oktober
-2001
+4. Oktober 2001
 8. September 1999
+7. Juli
+2004 B
 2. August
 2000
 22. März
 2001
-5. Oktober
-1998
+5. Oktober 1998
 17. Dezember 1998
+11. Juni
+2004 B
 15. Dezember 1995
 18. Februar
 2000 B
@@ -529,9 +536,12 @@ Kuba* a
 1998
 15. Januar
 2002 B
-30. Oktober
-1995
+30. Oktober 1995
 26. November 1997 B
+23. Januar
+2004
+18. Februar
+2004
 16. November 1999 B
 24. Mai
 2002 B
@@ -542,20 +552,11 @@ Kuba* a
 3. Juni
 1998 B
 29. November 1996
-4. November 2002 B
-18. Mai
-1995 B
-9. November 1998 B
-22. Oktober
-2002 B
-14. Juli
-2000 B
-2. Januar
-2002
-30. November 2001 B
 
+30. November 2003
 21. Juni
 1998
+19. Dezember 2004
 21. Juni
 1998
 7. Mai
@@ -566,18 +567,24 @@ Kuba* a
 11. November 2002
 7. April
 2002
+29. Mai
+2004
 2. April
 2002
+2. Juli
+2004
 18. November 2000
 3. Dezember 2001
 7. November 1999
-1. Oktober
-2000
+5. September 2004
+1. Oktober 2000
 1. Juli
 1997
 4. Dezember 1998
 15. Februar
 1999
+10. August
+2004
 21. Juni
 1998
 18. April
@@ -602,9 +609,14 @@ Kuba* a
 1998
 21. Juni
 1998
+23. März
+2004
+18. April
+2004
 15. Januar
 2000
 23. Juli
+2002
 25. November 2002
 21. Juni
 1998
@@ -614,18 +626,6 @@ Kuba* a
 1998
 21. Juni
 1998
-3. Januar
-2003
-21. Juni
-1998
-8. Januar
-1999
-21. Dezember 2002
-12. September 2000
-3. März
-2002
-29. Januar
-2002
 
 10
 
@@ -637,17 +637,23 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
 
 In-Kraft-Treten
 
+Kap Verdea
+Kasachstana
+Katara
+Keniaa
+Kirgisistana
+Korea (Süd-)* b
+Kuba* a
 Kuwaita
 Lettlanda
 Libanona
 Libyena
 Liechtensteina
 Litauena
+Madagaskara
 Maledivena
 Malia
 Maltaa
@@ -658,43 +664,47 @@ Mexikoa
 Moldaua
 Monacoa
 Mongoleia
+Myanmar* a
+Neuseelanda
 Niederlandea
 Nigeriaa
 Norwegenb
 Omana
 Österreichb
 Palaua
+Paraguaya
 Panamaa
-Peru*a
+Peru*
+Philippinena
 Portugala
 Rumäniena
 Sambiaa
 Samoaa
 Saudi-Arabien* a
 Schweizb
+Senegala
+Seychellena
 Singapura
-Slowakeib
-Sloweniena
-Spanienb
-Sri Lankaa
-St. Kitts und Nevisa
-Südafrikab
-Sudana
-Surinamea
-Swasilanda
-Tansaniaa
-Tongaa
-Trinidad und Tobagoa
 
+4. November 2002 B
+18. Mai
+1995 B
+9. November 1998 B
+22. Oktober 2002 B
+14. Juli
+2000 B
+2. Januar
+2002
+30. November 2001 B
 18. März
 1996
 17. August
 1999 B
 26. November 1997
-10. Oktober
-2002 B
+10. Oktober 2002 B
 4. Dezember 2002 B
 21. November 1996 B
+23. Dezember 2003
 22. März
 1999 B
 28. September 2000
@@ -710,6 +720,8 @@ Trinidad und Tobagoa
 14. Mai
 1998 B
 22. September 1999 B
+1. September 2004 B
+19. Dezember 2003
 4. Mai
 1998
 10. Mai
@@ -720,12 +732,13 @@ Trinidad und Tobagoa
 31. Mai
 1999
 30. November 2001 B
+15. Oktober 2004 B
 12. April
 1996 B
 7. Februar
 1996
-9. Oktober
-2002 B
+17. Dezember 2003
+9. Oktober 2002 B
 21. September 1998 B
 31. Mai
 1995 B
@@ -735,35 +748,28 @@ Trinidad und Tobagoa
 1996 B
 3. April
 1995
+11. Februar
+2004
+14. August
+2003 B
 20. Januar
 2003 B
-20. März
-1995 N
-5. Juni
-2000 B
-31. Mai
-1994
-11. Oktober
-2001 B
-9. Mai
-2002 B
-1. Dezember 1999 B
-25. Mai
-2000 B
-27. März
-2003 B
-13. Mai
-2003 B
-11. Februar
-2003 B
-10. Dezember 2002 B
-3. April
-2001 B
 
+3. Januar
+2003
 21. Juni
 1998
-16. Oktober
+8. Januar
 1999
+21. Dezember 2002
+12. September 2000
+3. März
+2002
+29. Januar
+2002
+21. Juni
+1998
+16. Oktober 1999
 21. Juni
 1998
 9. Dezember 2002
@@ -771,6 +777,8 @@ Trinidad und Tobagoa
 2003
 21. Juni
 1998
+21. Februar
+2004
 21. Mai
 1999
 27. November 2000
@@ -788,6 +796,9 @@ Trinidad und Tobagoa
 13. Juli
 1998
 21. November 1999
+31. Oktober 2004
+17. Februar
+2004
 3. Juli
 1998
 9. Juli
@@ -800,10 +811,13 @@ Trinidad und Tobagoa
 1999
 29. Januar
 2002
+14. Dezember 2004
 21. Juni
 1998
 21. Juni
 1998
+15. Februar
+2004
 8. Dezember 2002
 20. November 1998
 21. Juni
@@ -813,31 +827,11 @@ Trinidad und Tobagoa
 1998
 21. Juni
 1998
+11. April
+2004
+13. Oktober 2003
 21. März
 2003
-21. Juni
-1998
-4. August
-2000
-21. Juni
-1998
-10. Dezember 2001
-8. Juli
-2002
-30. Januar
-2000
-24. Juli
-2000
-26. Mai
-2003
-12. Juli
-2003
-12. April
-2003
-8. Februar
-2003
-2. Juni
-2001
 11
 
 0.748.710.4
@@ -848,14 +842,27 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
 
 In-Kraft-Treten
 
+Slowakeib
+Sloweniena
+Spanienb
+Sri Lankaa
+St. Kitts und Nevisa
+Südafrikab
+Sudana
+Surinamea
+Swasilanda
+Syrien* a
+Tansaniaa
+Togoa
+Tongaa
+Trinidad und Tobagoa
 Tschechische Republikb
 Tunesiena
 Türkei* a
+Ugandaa
 Ukrainea
 Ungarna
 Uruguaya
@@ -872,11 +879,37 @@ Kaimaninseln
 Montserrat
 Zyperna
 
+20. März
+1995 N
+5. Juni
+2000 B
+31. Mai
+1994
+11. Oktober 2001 B
+9. Mai
+2002 B
+1. Dezember 1999 B
+25. Mai
+2000 B
+27. März
+2003 B
+13. Mai
+2003 B
+29. September 2004 B
+11. Februar
+2003 B
+22. Juli
+2003
+10. Dezember 2002 B
+3. April
+2001 B
 25. März
 1993 N
 28. Mai
 1997 B
 14. Dezember 1994
+2. Juli
+2004 B
 18. März
 1999
 11. Januar
@@ -907,10 +940,37 @@ Zyperna
 
 21. Juni
 1998
+4. August
+2000
+21. Juni
+1998
+10. Dezember 2001
+8. Juli
+2002
+30. Januar
+2000
+24. Juli
+2000
+26. Mai
+2003
+12. Juli
+2003
+28. November 2004
+12. April
+2003
+20. September 2003
+8. Februar
+2003
+2. Juni
+2001
 21. Juni
 1998
 21. Juni
 1998
+21. Juni
+1998
+31. August
+2004
 17. Mai
 1999
 21. Juni
@@ -927,66 +987,26 @@ Zyperna
 1998
 26. Januar
 2001
-30. Oktober
-1999
-30. Oktober
-1999
-30. Oktober
-1999
-30. Oktober
-1999
-30. Oktober
-1999
-30. Oktober
-1999
+30. Oktober 1999
+30. Oktober 1999
+30. Oktober 1999
+30. Oktober 1999
+30. Oktober 1999
+30. Oktober 1999
 19. November 2002
 
 *
+
 a
 b
 
-Vorbehalte und Erklärungen siehe hiernach.
-Dieser Vertragsstaat erklärt gemäss Art. XIII Abs. 2 des Übereinkommens,
-dass er nicht ein Herstellerstaat ist.
-Dieser Vertragsstaat erklärt gemäss Art. XIII Abs. 2 des Übereinkommens,
-dass er ein Herstellerstaat ist.
-
-Vorbehalte und Erklärungen
-Algerien
-Nicht an Artikel XI Absatz 1 des Übereinkommens gebunden.
-Brasilien
-Gleicher Vorbehalt wie Algerien.
-China
-Auf Grund einer Erklärung der Volksrepublik China vom 22. März 2001 ist das
-Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR)
-Hongkong anwendbar.
-Dänemark
-Bis auf weiteres findet das Übereinkommen keine Anwendung auf die Färöer.
-
 12
 
-Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
-
-0.748.710.4
-
-Indien
-Gleicher Vorbehalt wie Algerien.
-Korea (Süd)
-Gleicher Vorbehalt wie Algerien.
-Kuba
-Gleicher Vorbehalt wie Algerien.
-Peru
-Gleicher Vorbehalt wie Algerien.
-Saudi-Arabien
-Das Königreich Saudi-Arabien ist durch Artikel XI Absatz 1 nur bei Vorliegen einer
-ausdrücklichen Erklärung seinerseits und auf der Grundlage einer Einzelfallentscheidung gebunden.
-Türkei
-Gleich Vorbehalt wie Algerien.
-
-13
-
-0.748.710.4
-
-14
-
-Luftfahrt
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internet-Seite der Internationalen Zivilluftfahrtsorganisation:
+http://www.icao.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er nicht ein
+Herstellerstaat ist.
+Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er ein
+Herstellerstaat ist.
