@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Ordinanza del 13 novembre 1985 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3)"
 short: "OPP 3"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20010101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ per i contributi a forme di previdenza riconosciute
 831.461.3
 
 (OPP 3)
-del 13 novembre 1985 (Stato 24 aprile 2001)
+del 13 novembre 1985 (Stato 23 novembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 82 capoverso 2 della legge federale del 25 giugno 19821 sulla
 previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP)
-e l’articolo 99 della legge federale sul contratto d’assicurazione2 (LCA),
+e l’articolo 99 della legge federale del 2 aprile 19082 sul contratto d’assicurazione
+(LCA),
 ordina:
 
 Sezione 1: Forme di previdenza riconosciute
@@ -40,27 +41,29 @@ b.
 
 la convenzione di previdenza vincolata conclusa con le fondazioni bancarie.
 
-2 Per contratti di previdenza vincolata s’intendono i contratti speciali d’assicurazio-
+2 Per contratti di previdenza vincolata s’intendono i contratti speciali d’assicurazione
 
-ne di capitale e di rendite sulla vita o in caso d’invalidità o di morte, comprese eventuali assicurazioni complementari in caso di morte per infortunio o d’invalidità3, che
+di capitale e di rendite sulla vita o in caso d’invalidità o di morte, comprese eventuali
+assicurazioni complementari in caso di morte per infortunio o d’invalidità3, che
 a.
 
 sono conclusi con un istituto d’assicurazione sottoposto alla sorveglianza
-delle assicurazioni o con un istituto d’assicurazione di diritto pubblico secondo l’articolo 67 capoverso 1 LPP e
+delle assicurazioni o con un istituto d’assicurazione di diritto pubblico
+secondo l’articolo 67 capoverso 1 LPP e
 
 b.
 
 sono destinati esclusivamente e irrevocabilmente alla previdenza.
 
-3 Per convenzioni di previdenza vincolata s’intendono i contratti speciali di rispar-
+3 Per convenzioni di previdenza vincolata s’intendono i contratti speciali di risparmio
 
-mio conclusi con fondazioni bancarie e destinate irrevocabilmente alla previdenza.
-Essi possono essere completati da un’assicurazione di previdenza rischio.
+conclusi con fondazioni bancarie e destinate irrevocabilmente alla previdenza. Essi
+possono essere completati da un’assicurazione di previdenza rischio.
 4 I modelli di contratti di previdenza vincolata e quelli di convenzione di previdenza
 
 vincolata sono sottoposti all’amministrazione federale delle contribuzioni, la quale
-verifica se la forma e il contenuto sono conformi alle disposizioni legali e comunica
-il risultato.
+verifica se la forma e il contenuto sono conformi alle disposizioni legali e comunica il
+risultato.
 
 RU 1985 1778
 1
@@ -73,7 +76,6 @@ RU 1986 326
 1
 
 831.461.3
-
 Art. 2
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
@@ -86,16 +88,16 @@ a.
 
 in caso di sopravvivenza, l’intestatario della previdenza;
 
-b.
-
-dopo la sua morte, le persone qui di seguito enumerate nell’ordine seguente:
+b.4 dopo la sua morte, le persone qui di seguito enumerate nell’ordine seguente:
 1. il coniuge superstite;
-2. i discendenti diretti nonché le persone al cui mantenimento il defunto
-sovveniva in modo determinante;
+2. i discendenti diretti e le persone fisiche al cui sostentamento la persona
+defunta ha provveduto in modo considerevole oppure la persona che ha
+convissuto ininterrottamente con quest’ultima durante i cinque anni
+precedenti il decesso o deve provvedere al sostentamento di uno o più
+figli comuni;
 3. i genitori;
 4. i fratelli e le sorelle;
-5. i rimanenti eredi.
-
+5. gli altri eredi.
 2 L’intestatario ha diritto di modificare l’ordine dei beneficiari di cui al capoverso 1
 lettera b numeri 3 a 5 e di precisare i diritti di ciascuna di queste persone.
 
@@ -106,38 +108,44 @@ Pagamento delle prestazioni
 1 Le prestazioni di vecchiaia possono essere versate al più presto cinque anni prima
 
 del raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 della LF del
-20 dic. 19464 sull’assicurazione per la vecchiaia e per i superstiti; LAVS). Esse
+20 dic. 1946 5 sull’assicurazione per la vecchiaia e per i superstiti; LAVS). Esse
 diventano esigibili al più tardi al raggiungimento dell’età ordinaria della rendita
-AVS.5
-2 Un versamento anticipato delle prestazioni di vecchiaia è ammissibile se il rappor-
+AVS.6
+2 Un versamento anticipato delle prestazioni di vecchiaia è ammissibile se il rapporto
 
-to di previdenza è sciolto per uno dei motivi seguenti:
+di previdenza è sciolto per uno dei motivi seguenti:
 a.
 
-l’intestatario beneficia d’una rendita intera d’invalidità dell’assicurazione federale per l’invalidità e il rischio d’invalidità non è assicurato;
+l’intestatario beneficia d’una rendita intera d’invalidità dell’assicurazione
+federale per l’invalidità e il rischio d’invalidità non è assicurato;
 
 b.
 
 l’intestatario utilizza il capitale di previdenza per il riscatto di quote in una
-istituzione di previdenza esente da imposte o l’impiega per un’altra forma riconosciuta di previdenza;
+istituzione di previdenza esente da imposte o l’impiega per un’altra forma
+riconosciuta di previdenza;
 
 c.
 
 l’intestatario pone termine all’attività lucrativa indipendente esercitata finora
 e ne inizia un’altra indipendente di genere diverso;
 
-d.6 l’istituto di previdenza è tenuto, giusta l’articolo 5 della legge del 17 dicembre 19937 sul libero passaggio, al pagamento in contanti.
+d.7 l’istituto di previdenza è tenuto, giusta l’articolo 5 della legge del 17 dicembre
+19938 sul libero passaggio, al pagamento in contanti.
 
 4
 5
 6
 7
+8
 
 2
 
+Nuovo testo giusta il n. 4 dell'all. all'O del 27 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4643).
 RS 831.10
-Nuovo testo giusta il n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001 (RU 2001
-1068).Vedi le disp. fin. di detta modificazione alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001
+(RU 2001 1068).Vedi le disp. fin. di detta modificazione alla fine del presente testo.
 Nuovo testo giusta l’art. 22 n. 2 dell’O del 3 ott. 1994 sul libero passaggio, in vigore dal
 1° gen. 1995 (RS 831.425).
 RS 831.42
@@ -158,45 +166,45 @@ l’acquisizione di partecipazioni ad una proprietà d’abitazione per uso prop
 
 c.
 
-la restituzione di mutui ipotecari.8
+la restituzione di mutui ipotecari.9
 
-4 Il prelievo anticipato può essere richiesto ogni cinque anni.9
+4 Il prelievo anticipato può essere richiesto ogni cinque anni.10
 5 I concetti di «proprietà d’abitazioni per uso proprio», di «partecipazioni» e di «uso
 
-proprio» sono definiti negli articoli 2–4 dell’ordinanza del 3 ottobre 199410 sulla
-promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale.11
+proprio» sono definiti negli articoli 2–4 dell’ordinanza del 3 ottobre 199411 sulla
+promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale.12
 Art. 4
 
 Cessione, costituzione in pegno, compensazione
 
-1 Per la cessione, la costituzione in pegno e la compensazione di diritti alle presta-
+1 Per la cessione, la costituzione in pegno e la compensazione di diritti alle prestazioni
 
-zioni si applica per analogia l’articolo 39 LPP.12
+si applica per analogia l’articolo 39 LPP.13
 2 Per la costituzione in pegno del capitale o delle prestazioni di previdenza per la
 
-proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30b LPP13
-o l’articolo 331d del Codice delle obbligazioni14 e gli articoli 8-10 dell’ordinanza
-del 3 ottobre 199415 sulla promozione della proprietà d’abitazioni mediante i fondi
-della previdenza professionale.16
+proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30b LPP14 o
+l’articolo 331d del Codice delle obbligazioni15 e gli articoli 8–10 dell’ordinanza del
+3 ottobre 199416 sulla promozione della proprietà d’abitazioni mediante i fondi della
+previdenza professionale.17
 3 In caso di scioglimento del regime matrimoniale per cause diverse dal decesso, tutti
 
 o parte dei diritti alle prestazioni di vecchiaia possono essere ceduti dall’intestatario
 della previdenza al coniuge o essere assegnati a quest’ultimo dal giudice. Fatto salvo
 l’articolo 3, l’istituto dell’intestatario della previdenza deve versare l’importo da trasferire all’istituto indicato dal coniuge o ad un istituto di previdenza ai sensi
-dell’articolo 1 capoverso 1.17
-
-8
+dell’articolo 1 capoverso 1.18
 
 9
+
 10
 11
 12
-
 13
+
 14
 15
 16
 17
+18
 
 Introdotto dal n. I dell’O del 18 set. 1989 (RU 1989 1903). Nuovo testo giusta l’art. 20
 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni mediante i fondi della
@@ -219,7 +227,6 @@ Introdotto dal n. I dell’O del 9 dic. 1996 (RU 1996 3455).
 3
 
 831.461.3
-
 Art. 5
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
@@ -229,16 +236,17 @@ Investimenti
 1 I fondi della convenzione di previdenza vincolata possono essere investiti solo
 
 presso o tramite una banca assoggettata alla legge federale sulle banche e le casse di
-risparmio18.
+risparmio19.
 2 Gli investimenti effettuati in nome proprio da una fondazione bancaria presso una
 
 banca sono considerati depositi a risparmio di ogni singolo intestatario ai sensi della
 legge sulle banche e le casse di risparmio.
 3 L’articolo 71 capoverso 1 LPP e gli articoli 49 a 60 dell’ordinanza del 18 aprile
-198419 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-(OPP 2) si applicano agli investimenti. I limiti previsti all’articolo 54 lettera b OPP
-2 non si applicano tuttavia alla concessione o alla ripresa di prestiti ipotecari destinati a finanziare la proprietà d’una abitazione che serve al fabbisogno
-dell’intestatario.
+
+1984 20 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+(OPP 2) si applicano agli investimenti. I limiti previsti all’articolo 54 lettera b OPP 2
+non si applicano tuttavia alla concessione o alla ripresa di prestiti ipotecari destinati a
+finanziare la proprietà d’una abitazione che serve al fabbisogno dell’intestatario.
 
 Sezione 2: Trattamento fiscale
 Art. 6
@@ -252,9 +260,10 @@ Art. 7
 
 Deduzione dei contributi
 
-1 I salariati e gli indipendenti possono dedurre dal loro reddito, per quanto riguarda
+1 I salariati e gli indipendenti possono dedurre dal loro reddito, per quanto riguarda le
 
-le imposte dirette della Confederazione, dei Cantoni e dei Comuni, i contributi versati a forme riconosciute di previdenza nella misura seguente:
+imposte dirette della Confederazione, dei Cantoni e dei Comuni, i contributi versati a
+forme riconosciute di previdenza nella misura seguente:
 a.
 
 annualmente, fino all’8 per cento dell’importo limite superiore secondo
@@ -263,21 +272,22 @@ sensi dell’articolo 80 LPP;
 
 b.
 
-annualmente, fino al 20 per cento del reddito proveniente da un’attività lucrativa, ma al massimo fino al 40 per cento dell’importo limite superiore stabilito nell’articolo 8 capoverso 1 LPP, se non sono affiliati a un istituto di
+annualmente, fino al 20 per cento del reddito proveniente da un’attività
+lucrativa, ma al massimo fino al 40 per cento dell’importo limite superiore
+stabilito nell’articolo 8 capoverso 1 LPP, se non sono affiliati a un istituto di
 previdenza ai sensi dell’articolo 80 LPP.
 
-2 I coniugi possono pretendere queste deduzioni, ciascuno per conto proprio, se am-
+2 I coniugi possono pretendere queste deduzioni, ciascuno per conto proprio, se
 
-bedue esercitano un’attività lucrativa e pagano i contributi a una forma riconosciuta
-di previdenza.
+ambedue esercitano un’attività lucrativa e pagano i contributi a una forma riconosciuta di previdenza.
 3 I contributi a forme riconosciute di previdenza possono essere versati al più tardi
 
-fino al raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1
-LAVS20).21
-18
+fino al raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 LAVS21).22
+
 19
 20
 21
+22
 
 4
 
@@ -290,9 +300,9 @@ Introdotto dal n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001 (RU 2
 
 OPP 3
 
-4 Nell’anno in cui è raggiunta l’età ordinaria della rendita, può essere versato l’in-
+4 Nell’anno in cui è raggiunta l’età ordinaria della rendita, può essere versato l’intero
+contributo.23
 
-tero contributo.22
 Art. 8
 
 Obbligo d’attestazione
@@ -305,13 +315,13 @@ Art. 9
 1 La presente ordinanza, eccettuato l’articolo 6, entra in vigore il 1° gennaio 1987.
 2 L’articolo 6 entra retroattivamente in vigore il 1° gennaio 1985.
 
-Disposizione finale della modificazione del 21 febbraio 200123
+Disposizione finale della modificazione del 21 febbraio 200124
 Alle beneficiarie delle classi d’età 1944, 1945 e 1946 possono essere versate prestazioni di vecchiaia al più presto sei anni prima del raggiungimento dell’età ordinaria
-della rendita AVS (art. 21 cpv. 1 LAVS24).
+della rendita AVS (art. 21 cpv. 1 LAVS25).
 
-22
 23
 24
+25
 
 Introdotto dal n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001 (RU 2001 1068).
 RU 2001 1068
