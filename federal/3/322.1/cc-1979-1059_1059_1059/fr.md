@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procédure pénale militaire du 23 mars 1979 (PPM)"
 short: "PPM"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20040401-fr-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20040601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Procédure pénale militaire
 322.1
 
 (PPM)
-du 23 mars 1979 (Etat le 24 février 2004)
+du 23 mars 1979 (Etat le 1er juin 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 20 de la constitution fédérale1;2
@@ -264,14 +264,9 @@ de quatre juges et d’un greffier.
 
 partiennent en outre au Tribunal militaire de cassation quatre juges suppléants, dont
 deux sont officiers et deux sous-officiers, ... ou soldats.
-3 Le président désigne parmi les juges ordinaires un officier pour le remplacer.
+3 Le président désigne parmi les juges ordinaires un officier pour le remplacer; celui-
 
-Art. 15a9
-
-Serment et promesse solennelle
-
-Le président, les juges et les juges suppléants prêtent serment ou font la promesse
-solennelle devant le tribunal militaire de cassation.
+ci décide notamment à la place du président:
 
 7
 8
@@ -279,13 +274,34 @@ solennelle devant le tribunal militaire de cassation.
 
 4
 
+a.
+
+de la détention préventive;
+
+b.
+
+de la surveillance de la correspondance par poste et télécommunication;
+
+c.
+
+des mesures de protection des participants à la procédure.9
+
 RS 321.0
 Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
 2004 (RO 2004 921 943; FF 2002 7285).
-Introduit par le ch. II 6 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, en vigueur
-depuis le 1er déc. 2003 (RS 171.10).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003, en vigueur depuis le 1er juin 2004
+(RO 2004 2691 2694; FF 2003 693).
 
 Procédure pénale militaire
+
+Art. 15a10
+
+322.1
+
+Serment et promesse solennelle
+
+Le président, les juges et les juges suppléants prêtent serment ou font la promesse
+solennelle devant le tribunal militaire de cassation.
 
 Chapitre 4
 
@@ -295,11 +311,9 @@ Art. 16
 
 Fonction
 
-322.1
-
 1 L’auditeur en chef administre la justice militaire sous la surveillance du Départe-
 
-ment fédéral de la défense, de la protection de la population et des sports10.
+ment fédéral de la défense, de la protection de la population et des sports11.
 2 Il surveille l’activité des auditeurs et des juges d’instruction.
 
 Art. 17
@@ -339,24 +353,27 @@ Communication de dossiers
 
 Lorsque des personnes non soumises au droit pénal militaire auront participé à une
 infraction avec d’autres personnes auxquelles le droit militaire s’applique, les autorités pénales militaires et ordinaires se communiqueront leurs dossiers.
-Art. 20
-
-Admissibilité de l’entraide
-
-Une autorité pénale ne doit requérir assistance que pour des opérations auxquelles
-elle ne peut procéder faute de compétence ou sans rencontrer des difficultés considérables.
 
 10
+11
 
+Introduit par le ch. II 6 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, en vigueur
+depuis le 1er déc. 2003 (RS 171.10).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
 
 5
 
 322.1
-Art. 2111
+Art. 20
 
 Justice pénale militaire
+
+Admissibilité de l’entraide
+
+Une autorité pénale ne doit requérir assistance que pour des opérations auxquelles
+elle ne peut procéder faute de compétence ou sans rencontrer des difficultés considérables.
+Art. 2112
 
 Différends
 
@@ -383,12 +400,23 @@ congé nécessaire, à moins que des intérêts militaires importants ne s’y o
 2 Le tribunal doit être informé immédiatement d’un refus de congé.
 3 La poursuite ordinaire contre une personne se trouvant au service est réservée
 
-(art. 222 CPM12).
+(art. 222 CPM13).
 Art. 25
 
 Gratuité
 
 L’entraide judiciaire est gratuite. Le remboursement de frais particuliers est réservé.
+
+12
+13
+
+6
+
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+RS 321.0
+
+Procédure pénale militaire
 
 Titre 2
 Chapitre 1
@@ -398,32 +426,18 @@ Procédure
 Dispositions générales
 For
 
-Art. 2613
+Art. 2614
 
 Incorporation
+
+322.1
 
 1 Les militaires qui sont incorporés ou affectés à une formation sont justiciables du
 
 tribunal militaire dont relève cette formation.
 2 Le Conseil fédéral désigne le tribunal militaire compétent.
 
-11
-12
-13
-
-6
-
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-RS 321.0
-Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
-2004 (RO 2004 921 943; FF 2002 7285).
-
-Procédure pénale militaire
-
-Art. 2714
-
-322.1
+Art. 2715
 
 Ecoles, stages de formation et cours
 
@@ -462,6 +476,21 @@ For en cas de pluralité d’actes et d’auteurs
 tribunal qui connaît de l’infraction la plus grave. A gravité égale, est compétent le
 tribunal qui a ouvert l’enquête en premier lieu.
 2 S’il y a des coauteurs, le tribunal qui a ouvert l’enquête en premier lieu est compétent.
+
+14
+15
+
+Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
+2004 (RO 2004 921 943; FF 2002 7285).
+Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
+2004 (RO 2004 921 943; FF 2002 7285).
+
+7
+
+322.1
+
+Justice pénale militaire
+
 3 Les instigateurs et complices sont justiciables du tribunal compétent pour l’auteur.
 
 Art. 31
@@ -476,18 +505,6 @@ Conflit de compétence
 1 Le tribunal militaire de cassation statue définitivement sur les conflits de compé-
 
 tence entre tribunaux militaires.
-
-14
-
-Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
-2004 (RO 2004 921 943; FF 2002 7285).
-
-7
-
-322.1
-
-Justice pénale militaire
-
 2 Jusqu’à la clôture de l’enquête, le Département fédéral de la défense, de la protec-
 
 tion de la population et des sports statue sur les déclinatoires soulevés sans contestation de la juridiction militaire.
@@ -527,6 +544,9 @@ Récusation facultative
 
 Un juge, auditeur, juge d’instruction ou greffier peut être récusé par une partie ou
 demander lui-même sa récusation:
+
+8
+
 a.
 
 s’il se trouve avec l’une des parties en cause dans un rapport d’amitié étroite
@@ -537,7 +557,11 @@ b.
 s’il existe des circonstances de nature à lui donner l’apparence de prévention
 dans le procès.
 
+Procédure pénale militaire
+
 Art. 35
+
+322.1
 
 Avis obligatoire
 
@@ -553,13 +577,6 @@ Demande de récusation
 1 Les parties qui entendent user du droit de récusation (art. 33 ou 34) sont tenues, dès
 
 que le cas de récusation s’est produit ou qu’elles en ont eu connaissance, de présenter une demande de récusation au tribunal compétent.
-
-8
-
-Procédure pénale militaire
-
-322.1
-
 2 La demande de récusation doit énoncer les faits sur lesquels elle se fonde et les
 
 rendre vraisemblables. La personne visée s’expliquera sur les motifs de récusation. Il
@@ -604,6 +621,12 @@ Débats
 
 et contenir les réquisitions présentées à l’audience, les décisions intervenues et le
 dispositif du jugement.
+9
+
+322.1
+
+Justice pénale militaire
+
 2 D’office ou sur réquisition d’une partie, le président ordonne qu’une déclaration
 
 soit consignée intégralement, lorsque sa teneur présente une importance particulière.
@@ -619,12 +642,7 @@ Visite des lieux et perquisitions
 le résultat de ces opérations, en indiquant leur lieu, leur moment et les noms des participants. Au besoin, des plans, photographies et dessins y seront annexés.
 2 Les procès-verbaux sont signés par celui qui a procédé à l’opération.
 
-9
-
-322.1
 Art. 41
-
-Justice pénale militaire
 
 Séquestre et dépôt
 
@@ -649,7 +667,7 @@ Décisions
 soit la voie, l’autorité et le délai de recours.
 2 Les décisions et leur exécution sont consignées au dossier.
 
-Art. 4315
+Art. 4316
 
 Gestion des dossiers
 
@@ -665,7 +683,20 @@ dure d’appel au sens de la législation sur la protection des données.
 
 règle générale, durant cinq ans. Ils sont ensuite transmis aux Archives fédérales.
 L’Office de l’auditeur en chef peut les réclamer en cas de besoin.
+
+16
+
+10
+
+Nouvelle teneur selon le ch. V 1 de la LF du 24 mars 2000 sur la création et l’adaptation
+de bases légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+
+Procédure pénale militaire
+
 Art. 44
+
+322.1
 
 Restitution de pièces
 
@@ -683,15 +714,6 @@ n’est en opposition avec aucun intérêt prépondérant.
 2 L’auditeur en chef décide de l’octroi de l’autorisation de consulter les dossiers et
 
 de l’étendue de cette autorisation.
-15
-
-10
-
-Nouvelle teneur selon le ch. V 1 de la LF du 24 mars 2000 sur la création et l’adaptation
-de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-
-Procédure pénale militaire
 
 Section 5
 
@@ -700,8 +722,6 @@ Délais
 Art. 46
 
 Supputation, observation et prolongation
-
-322.1
 
 1 Si le délai est compté en jours, il commence à courir le jour qui suit sa communi-
 
@@ -737,6 +757,11 @@ a.
 
 au président du tribunal militaire de première instance, si la décision a été
 rendue par le juge d’instruction;
+11
+
+322.1
+
+Justice pénale militaire
 
 b.
 
@@ -757,13 +782,6 @@ Publicité des débats
 1 Les débats des tribunaux militaires sont publics, mais non la délibération et les vo-
 
 tes.
-
-11
-
-322.1
-
-Justice pénale militaire
-
 2 Le tribunal peut ordonner le huis clos dans la mesure où l’exigent l’intérêt de la dé-
 
 fense nationale, de la sûreté de l’Etat, de l’ordre public ou des bonnes moeurs ou
@@ -798,6 +816,10 @@ militaires les locaux nécessaires. La Confédération rembourse les frais parti
 le détachement nécessaire à l’exécution des mesures qu’il ordonne, notamment en
 vue d’amener les accusés et de maintenir l’ordre.
 
+12
+
+Procédure pénale militaire
+
 Section 7
 
 Interrogatoire de l’inculpé; sauf-conduit
@@ -806,28 +828,18 @@ Art. 51
 
 Citation
 
+322.1
+
 1 L’inculpé est cité en principe par écrit pour être interrogé. Son attention est attirée
 
 sur les conséquences légales de son défaut.
 2 La citation lui est notifiée par La Poste Suisse, par un militaire ou, s’il le faut, par
 
-l’entremise d’une autorité civile.16
+l’entremise d’une autorité civile.17
 3 Si l’inculpé ne donne pas suite à la citation, il peut être amené. Le mandat d’ame-
 
 ner est décerné en principe par écrit.
-
-16
-
-12
-
-Nouvelle teneur selon le ch. 9 de l’appendice à la loi du 30 avril 1997 sur l’organisation
-de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-
-Procédure pénale militaire
-
 Art. 52
-
-322.1
 
 Procédure
 
@@ -863,16 +875,24 @@ que les conditions imposées ne sont pas remplies.
 
 sauf-conduit.
 
+17
+
+Nouvelle teneur selon le ch. 9 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
+
+13
+
+322.1
+
+Justice pénale militaire
+
 Section 8
-Droit d’appréhender, arrestation provisoire et détention préventive17
-Art. 5418
+Droit d’appréhender, arrestation provisoire et détention préventive18
+Art. 5419
 
 Droit général d’appréhender
 
 1 Toute personne peut en appréhender une autre:
-
-17
-18
 
 a.
 
@@ -886,21 +906,11 @@ c.
 
 qui fait l’objet d’un avis de recherche public.
 
-Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
-2004 (RO 2004 921 943; FF 2002 7285).
-Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
-2004 (RO 2004 921 943; FF 2002 7285).
+2 La personne appréhendée doit être remise immédiatement à la troupe la plus pro-
 
-13
-
-322.1
-
-Justice pénale militaire
-
-2 La personne appréhendée doit être remise immédiatement à la troupe la plus proche ou à la police. Les éclaircissements nécessaires obtenus, la personne appréhendée sera remise en liberté à moins que les conditions de l’arrestation provisoire ne
+che ou à la police. Les éclaircissements nécessaires obtenus, la personne appréhendée sera remise en liberté à moins que les conditions de l’arrestation provisoire ne
 soient remplies.
-
-Art. 54a19
+Art. 54a20
 
 Droit des organes de police d’appréhender une personne
 
@@ -919,7 +929,7 @@ d’ouvrir son véhicule et les objets mobiliers qu’elle transporte.
 4 Ces organes peuvent demander à des militaires de leur prêter main-forte lors de
 
 l’appréhension d’une personne prise en flagrant délit.
-Art. 5520
+Art. 5521
 
 Arrestation provisoire
 
@@ -928,6 +938,26 @@ Arrestation provisoire
 vent maintenir une personne en état d’arrestation provisoire si les investigations et
 l’audition font apparaître que les conditions de la détention préventive visées à l’art.
 56 sont remplies.
+18
+19
+20
+21
+
+14
+
+Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
+2004 (RO 2004 921 943; FF 2002 7285).
+Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
+2004 (RO 2004 921 943; FF 2002 7285).
+Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO
+2004 921 943; FF 2002 7285).
+Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
+2004 (RO 2004 921 943; FF 2002 7285).
+
+Procédure pénale militaire
+
+322.1
+
 2 L’arrestation de toute personne fait immédiatement l’objet d’un procès-verbal. Ce
 
 dernier mentionne au minimum l’identité de la personne arrêtée et celle d’éventuelles personnes appelées à fournir des renseignements, ainsi que le motif, le lieu et
@@ -939,22 +969,7 @@ de celle-ci.
 4 L’art. 117, al. 3, s’applique par analogie à l’indemnité due en cas d’arrestation pro-
 
 visoire subie à tort.
-
-19
-20
-
-14
-
-Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO
-2004 921 943; FF 2002 7285).
-Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
-2004 (RO 2004 921 943; FF 2002 7285).
-
-Procédure pénale militaire
-
-322.1
-
-Art. 55a21
+Art. 55a22
 
 Durée de l’arrestation provisoire
 
@@ -999,6 +1014,8 @@ Mandat d’arrêt
 mandat d’arrêt décerné par écrit par le juge d’instruction ou, après la clôture de l’enquête, par le président du tribunal compétent.
 2 Le mandat d’arrêt indique:
 
+22
+
 a.
 
 l’identité de l’inculpé;
@@ -1006,6 +1023,15 @@ l’identité de l’inculpé;
 b.
 
 l’acte punissable qui lui est imputé;
+
+Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004
+(RO 2004 921 943; FF 2002 7285).
+
+15
+
+322.1
+
+Justice pénale militaire
 
 c.
 
@@ -1027,17 +1053,6 @@ Recherches
 1 S’il est impossible d’exécuter le mandat, des recherches sont ordonnées. Le mandat
 
 peut être publié. La publication indique à qui l’inculpé doit être amené.
-21
-
-Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO
-2004 921 943; FF 2002 7285).
-
-15
-
-322.1
-
-Justice pénale militaire
-
 2 La police est tenue de participer aux recherches.
 3 Dans les cas graves, le mandat peut être diffusé par la presse, la radio ou la télévi-
 
@@ -1080,6 +1095,12 @@ Ordre de procéder
 
 Les opérations d’enquête sont ordonnées par le juge d’instruction et, après la clôture
 de l’enquête ordinaire, par le président du tribunal militaire de première instance ou
+16
+
+Procédure pénale militaire
+
+322.1
+
 du tribunal militaire d’appel. La police judiciaire cantonale peut être chargée de les
 exécuter.
 Art. 63
@@ -1089,20 +1110,13 @@ Séquestre
 Les objets et valeurs qui peuvent servir de pièces à conviction dans l’instruction ou
 qui sont confisqués doivent être séquestrés et placés en lieu sûr ou conservés intacts
 de toute autre manière.
-
-16
-
-Procédure pénale militaire
-
 Art. 64
-
-322.1
 
 Remise des objets et valeurs séquestrés
 
 Le détenteur d’un objet ou d’une valeur frappé de séquestre est tenu de les délivrer
 sur sommation. En cas de refus, l’objet lui sera enlevé de force.
-Art. 6522
+Art. 6523
 
 Examen physique et psychique, prise de sang
 
@@ -1138,6 +1152,18 @@ Secrets privés ou professionnels
 1 La perquisition visant des écrits et des porteurs d’image ou de son doit être opérée
 
 de façon que les secrets de caractère privé soient respectés dans toute la mesure possible et que le secret professionnel visé à l’art. 75, let. b, soit sauvegardé.
+
+23
+
+Selon le ch. IV 2 de la LF du 23 mars 1979 sur la protection de la vie privée
+(RO 1979 1170; FF 1976 I 521 II 1529), les anciens art. 66 à 70 ont reçu les nos 65 à 69.
+
+17
+
+322.1
+
+Justice pénale militaire
+
 2 En particulier, ces objets ne sont examinés que s’il y a lieu de présumer que cer-
 
 tains d’entre eux intéressent l’enquête.
@@ -1147,18 +1173,7 @@ si possible, mis en mesure de s’exprimer sur leur contenu. S’il s’oppose �
 sur l’admissibilité de la perquisition appartient au président du tribunal militaire de
 première instance compétent jusqu’aux débats et au tribunal durant les débats. La
 décision est définitive.
-
-22
-
-Selon le ch. IV 2 de la LF du 23 mars 1979 sur la protection de la vie privée
-(RO 1979 1170; FF 1976 I 521 II 1529), les anciens art. 66 à 70 ont reçu les nos 65 à 69.
-
-17
-
-322.1
 Art. 68
-
-Justice pénale militaire
 
 Restitution ou réalisation des objets et valeurs séquestrés
 
@@ -1166,12 +1181,11 @@ Restitution ou réalisation des objets et valeurs séquestrés
 
 la Confédération, ne sont plus nécessaires à l’enquête, ils sont restitués à l’ayant
 droit.
-2 Les objets et valeurs confisqués en vertu des art. 41 et 42 CPM23 qui doivent être
+2 Les objets et valeurs confisqués en vertu des art. 41 et 42 CPM24 qui doivent être
 déposés en lieu sûr ou réalisés ou rendus inutilisables sont remis par le juge au
 Commissariat central des guerres dès que le jugement est exécutoire.
-3 L’Office fédéral des exploitations des Forces terrestres24 procède à la réalisation, à
-moins que, dans le délai fixé à l’art. 41a, al. 3, CPM, un tiers ne fasse valoir des
-prétentions. Les objets et valeurs exposés à une détérioration ou à une prompte dépréciation sont réalisés à temps. Pendant le délai précité, le produit de leur réalisation est tenu à la disposition des tiers qui pourraient y prétendre.
+3 L’Office fédéral des exploitations des Forces terrestres25 procède à la réalisation, à
+moins que, dans le délai fixé à l’art. 41a, al. 3, CPM, un tiers ne fasse valoir des prétentions. Les objets et valeurs exposés à une détérioration ou à une prompte dépréciation sont réalisés à temps. Pendant le délai précité, le produit de leur réalisation est tenu à la disposition des tiers qui pourraient y prétendre.
 4 Lorsque les tiers ne peuvent être atteints autrement, le Commissariat central des
 
 guerres peut les inviter à faire valoir leurs prétentions, en publiant un appel unique
@@ -1183,32 +1197,45 @@ Autopsie, exhumation
 L’autopsie, l’ajournement de la sépulture et l’exhumation du cadavre ou l’ouverture
 de l’urne cinéraire peuvent être ordonnés pour des motifs impérieux.
 
-Section 10
-Surveillance de la correspondance postale et des télécommunications,
-appareils de surveillance25
-Art. 7026 Conditions
-La surveillance de la correspondance par poste et des télécommunications est régie
-par la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par
-poste et télécommunication27. Cette loi s’applique par analogie à l’utilisation
-d’appareils techniques de surveillance (art. 179bis ss CP28).
-
-23
 24
-
 25
-
-26
-
-27
-28
 
 18
 
 RS 321.0
 La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1). Voir actuellement l'O du 7
+15 juin 1998 sur les publications officielles (RS 170.512.1). Voir actuellement l’O du 7
 mars 2003 sur l’organisation du Département fédéral de la défense, de la protection de la
 population et des sports (RS 172 214.1).
+
+Procédure pénale militaire
+
+322.1
+
+Section 10
+Surveillance de la correspondance postale et des télécommunications,
+appareils de surveillance26
+Art. 7027 Conditions
+La surveillance de la correspondance par poste et des télécommunications est régie
+par la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par
+poste et télécommunication28. Cette loi s’applique par analogie à l’utilisation
+d’appareils techniques de surveillance (art. 179bis ss CP29).
+Art. 71 et 7230
+Art. 72a31
+Art. 7332
+
+26
+
+27
+
+28
+29
+30
+
+31
+
+32
+
 Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée
 (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon le ch. 8 de l’appendice à
 la loi du 21 juin 1991 sur les télécommunications, en vigueur depuis le 1er mai 1992
@@ -1218,54 +1245,6 @@ Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie p
 à la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er janv. 2002 (RS 780.1).
 RS 780.1
 RS 311.0
-
-Procédure pénale militaire
-
-322.1
-
-Art. 71 et 7229
-Art. 72a30
-Art. 7331
-
-Section 1132
-Témoins, tiers appelés à fournir des renseignements et victimes33
-Art. 7434
-
-Obligation de témoigner
-
-Quiconque est assigné comme témoin est tenu de comparaître devant le juge et, sous
-réserve des dispositions suivantes, de témoigner.
-Art. 75
-
-Refus de témoigner
-
-Ont le droit de refuser de témoigner:
-
-29
-
-30
-
-31
-
-32
-
-33
-34
-
-a.
-
-les parents et alliés de l’inculpé ou du suspect en ligne directe, ses frères et
-soeurs, beaux-frères et belles-soeurs, son conjoint même divorcé, les enfants
-placés chez lui, les enfants d’un autre lit, ses parents nourriciers, ses parâtre
-et marâtre, ses demi-frères et demi-soeurs, ainsi que la personne qui est fiancée avec lui, la famille adoptive étant assimilée à la famille naturelle;
-
-b.
-
-les ecclésiastiques, avocats, notaires, médecins, dentistes, pharmaciens,
-sages-femmes, ainsi que leurs auxiliaires, sur des secrets à eux confiés en
-raison de leur profession ou dont ils ont eu connaissance dans l’exercice de
-leur activité; s’ils ont été déliés du secret par l’intéressé, ils doivent témoigner, sauf si l’intérêt au secret l’emporte;
-
 Introduits par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée
 (RO 1979 1170; FF 1976 I 521 II 1529). Abrogés par le ch. 3 de l’annexe à la LF du
 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication,
@@ -1278,14 +1257,6 @@ Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie p
 (RO 1979 1170; FF 1976 I 521 II 1529). Abrogé par le ch. 3 de l’annexe à la LF du
 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication,
 avec effet au 1er janv. 2002 (RS 780.1).
-Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée
-(RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les
-nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée
-(RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les
-nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
 
 19
 
@@ -1293,13 +1264,35 @@ nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
 
 Justice pénale militaire
 
-c.
+Section 1133
+Témoins, tiers appelés à fournir des renseignements et victimes34
+Art. 7435
 
-les personnes qui allèguent d’une manière digne de foi que leurs réponses les
-exposeraient ou exposeraient l’un de leurs proches, au sens de la let. a, à des
-poursuites pénales ou à un grave préjudice, en particulier dans leur honneur
-et leur patrimoine.
+Obligation de témoigner
 
+Quiconque est assigné comme témoin est tenu de comparaître devant le juge et, sous
+réserve des dispositions suivantes, de témoigner.
+Art. 75
+
+Refus de témoigner
+
+Ont le droit de refuser de témoigner:
+a.36 les parents et alliés en ligne directe de l’inculpé ou du suspect, ses frères et
+sœurs, beaux-frères et belles-sœurs, son époux actuel ou passé ou son partenaire actuel, les enfants placés chez lui, les enfants d’un autre lit, ses parents
+nourriciers, ses parâtre et marâtre, ses demi-frères et demi-sœurs, ainsi que
+la personne qui est fiancée avec lui; la famille adoptive est assimilée à la famille naturelle;
+b.
+
+les ecclésiastiques, avocats, notaires, médecins, dentistes, pharmaciens,
+sages-femmes, ainsi que leurs auxiliaires, sur des secrets à eux confiés en
+raison de leur profession ou dont ils ont eu connaissance dans l’exercice de
+leur activité; s’ils ont été déliés du secret par l’intéressé, ils doivent témoigner, sauf si l’intérêt au secret l’emporte;
+
+c.37 les personnes qui allèguent d’une manière digne de foi que leurs réponses les
+exposeraient ou exposeraient l’un de leurs proches selon la let. a à des poursuites pénales ou à un grave préjudice, en particulier dans leur honneur et
+leur patrimoine; les personnes auxquelles l’anonymat a été garanti selon les
+art. 98b à 98d ne peuvent toutefois invoquer le risque d’être identifiées pour
+refuser de témoigner.
 Art. 76
 
 Avis au témoin
@@ -1310,16 +1303,43 @@ consigné au procès-verbal.
 2 Si le témoin s’est néanmoins déclaré prêt à déposer, il peut révoquer cette déclara-
 
 tion au cours de son audition. Les dépositions faites subsistent.
+33
+
+34
+35
+
+36
+37
+
+20
+
+Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée
+(RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les
+nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée
+(RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les
+nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003, en vigueur depuis
+le 1er juin 2004 (RO 2004 2691 2694; FF 2003 693).
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003, en vigueur depuis
+le 1er juin 2004 (RO 2004 2691 2694; FF 2003 693).
+
+Procédure pénale militaire
+
 Art. 77
+
+322.1
 
 Secret de service et secret de fonction
 
 1 Si un témoin doit être entendu sur des faits qui relèvent du secret de service (art. 77
 
-CPM35), le juge doit auparavant le faire délier de son devoir de garder le secret par
+CPM38), le juge doit auparavant le faire délier de son devoir de garder le secret par
 l’office compétent.
 2 Un fonctionnaire ne peut être entendu comme témoin sur un secret de fonction
-(art. 320 CP36) ou astreint à produire des documents officiels qu’avec le consentement de l’autorité supérieure. Au surplus, les prescriptions du droit administratif fédéral et cantonal sont applicables.
+(art. 320 CP39) ou astreint à produire des documents officiels qu’avec le consentement de l’autorité supérieure. Au surplus, les prescriptions du droit administratif fédéral et cantonal sont applicables.
 
 Art. 78
 
@@ -1343,20 +1363,7 @@ Circonstances personnelles
 Les circonstances personnelles touchant le témoin, notamment ses rapports avec
 l’inculpé, le suspect ou le lésé, sont établies dans la mesure où la crédibilité de sa
 déposition peut en dépendre.
-
-35
-36
-
-20
-
-RS 321.0
-RS 311.0
-
-Procédure pénale militaire
-
 Art. 81
-
-322.1
 
 Défaut de comparution
 
@@ -1376,7 +1383,20 @@ Refus illicite de témoigner
 
 être mis aux arrêts pour vingt-quatre heures au plus ou frappé d’une amende d’ordre
 de 300 francs au plus. Il doit être menacé, en cas de refus prolongé, d’une peine
-d’arrêts ou de l’amende, prévue à l’art. 292 du code pénal suisse37 réprimant l’insoumission à une décision de l’autorité.
+
+38
+39
+
+RS 321.0
+RS 311.0
+
+21
+
+322.1
+
+Justice pénale militaire
+
+d’arrêts ou de l’amende, prévue à l’art. 292 du code pénal suisse40 réprimant l’insoumission à une décision de l’autorité.
 2 Le témoin qui, malgré cette menace, persiste dans son refus est dénoncé à l’autorité
 
 pénale ordinaire.
@@ -1414,23 +1434,27 @@ citation et au mandat d’amener.
 5 Ils peuvent être indemnisés pour perte de temps et frais de voyage selon les pres-
 
 criptions édictées par le Conseil fédéral.
-
-37
-
-RS 311.0
-
-21
-
-322.1
-Art. 84a38
-
-Justice pénale militaire
+Art. 84a41
 
 Victimes
 
 La protection et les droits de la victime sont régis par les dispositions des art. 5 à 7,
-8, al. 2, et 10, de la loi fédérale du 4 octobre 199139 sur l’aide aux victimes
-d’infractions.
+8, al. 2, 10 et 10a, de la loi fédérale du 4 octobre 1991 sur l’aide aux victimes
+d’infractions42.
+
+40
+41
+
+42
+
+22
+
+RS 311.0
+Introduit par le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions (RS 312.5). Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003, en vigueur depuis le 1er juin 2004 (RO 2004 2691 2694; FF 2003 693).
+RS 312.5
+
+Procédure pénale militaire
 
 Section 12
 
@@ -1439,6 +1463,8 @@ Experts
 Art. 85
 
 Experts
+
+322.1
 
 1 Lorsque des connaissances spéciales sont nécessaires pour élucider un fait, le juge
 
@@ -1452,7 +1478,7 @@ Art. 86
 Devoir de discrétion
 
 Les experts sont soumis au secret de fonction au sens de l’art. 320 du code pénal
-suisse40.
+suisse43.
 Art. 87
 
 Désignation
@@ -1480,21 +1506,6 @@ Carence de l’expert
 
 fuse d’assumer cette fonction, ne livre pas son rapport ou ne le livre pas à temps ou
 qui sans excuse ne donne pas suite à une assignation, est tenu de payer les frais
-38
-39
-40
-
-22
-
-Introduit par le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-RS 312.5
-RS 311.0
-
-Procédure pénale militaire
-
-322.1
-
 qu’entraîne son comportement. En outre, il peut être puni d’une amende d’ordre de
 300 francs au plus.
 2 En cas d’excuse ultérieure suffisante, ces prononcés sont rapportés.
@@ -1505,7 +1516,17 @@ Présentation du rapport
 
 Le juge détermine si le rapport d’expertise sera présenté par écrit ou oralement et
 dans quel délai.
+
+43
+
+RS 311.0
+
+23
+
+322.1
 Art. 92
+
+Justice pénale militaire
 
 Nouvelle expertise
 
@@ -1549,29 +1570,136 @@ pas.
 3 Lorsque des écrits sont rédigés dans une autre langue que celle du tribunal, le juge
 
 fait, s’il le faut, appel à un traducteur.
-
-23
-
-322.1
 Art. 96
-
-Justice pénale militaire
 
 Devoir de discrétion
 
 Les interprètes et les traducteurs sont soumis au secret de fonction au sens de
-l’art. 320 du code pénal suisse41.
+l’art. 320 du code pénal suisse44.
 Art. 97
 
 Conséquences pénales d’une fausse traduction
 
 Les interprètes et traducteurs sont instruits des conséquences pénales d’une traduction fausse.
+44
+
+24
+
+RS 311.0
+
+Procédure pénale militaire
+
 Art. 98
+
+322.1
 
 Récusation
 
 Les dispositions sur la récusation des membres du tribunal s’appliquent par analogie
 aux interprètes et aux traducteurs.
+
+Section 14a45
+Art. 98a
+
+Protection des participants à la procédure
+Principe
+
+S’il y a lieu de craindre qu’un témoin, un tiers appelé à fournir des renseignements,
+un inculpé, un expert, un interprète ou un traducteur (participant à la procédure)
+puisse, en raison de sa participation à la procédure, mettre en danger sa propre personne ou un de ses proches au sens de l’art. 75, let. a, le juge d’instruction ou le président du tribunal prend les mesures de protection nécessaires.
+Art. 98b
+
+Garantie de l’anonymat
+1. Conditions
+
+L’anonymat peut être garanti d’office ou sur demande à un témoin ou à un tiers appelé à fournir des renseignements afin qu’il ne puisse être identifié par les personnes
+pouvant l’exposer à un préjudice:
+a.
+
+si la procédure porte sur une infraction passible de plus de cinq ans de réclusion, et
+
+b.
+
+s’il paraît vraisemblable que le témoin ou le tiers appelé à fournir des renseignements puisse, en raison de sa déposition, exposer lui-même ou un de ses
+proches selon l’art. 75, let. a, à un danger sérieux d’atteinte grave à l’un de
+ses biens juridiquement protégés.
+
+Art. 98c
+
+2. Procédure
+
+1 La garantie de l’anonymat est octroyée par le juge d’instruction ou par le président
+
+du tribunal. Elle doit être approuvée par le président du Tribunal militaire de cassation.
+2 La demande d’approbation, qui comprend tous les éléments nécessaires à l’appréciation du bien-fondé de la mesure, doit être présentée au président du Tribunal militaire de cassation dans les 30 jours qui suivent l’octroi de la garantie. Le président
+peut demander des renseignements complémentaires ou des moyens de preuve.
+3 Si l’approbation n’est pas demandée dans le délai de 30 jours ou si elle est refusée,
+
+les déclarations déjà recueillies sous la garantie de l’anonymat ne peuvent être utilisées dans la procédure; les procès-verbaux concernés sont retirés du dossier pénal,
+conservés séparément et sous clef jusqu’à la clôture définitive de la procédure, puis
+détruits. Le tribunal ne peut procéder à aucune audition sous la garantie de
+l’anonymat avant que celle-ci ait été approuvée.
+45
+
+Introduite par le ch. I de la LF du 19 déc. 2003, en vigueur depuis le 1er juin 2004
+(RO 2004 2691 2694; FF 2003 693).
+
+25
+
+322.1
+
+Justice pénale militaire
+
+4 La garantie de l’anonymat approuvée par le président du Tribunal militaire de cas-
+
+sation lie irrévocablement toutes les autorités saisies de l’affaire. La personne protégée peut cependant renoncer à la garantie de l’anonymat.
+Art. 98d
+
+3. Mesures
+
+1 Pour garantir l’anonymat, le juge d’instruction ou le président du tribunal peut:
+
+a.
+
+procéder aux auditions en l’absence des parties;
+
+b.
+
+vérifier l’identité de la personne à entendre en l’absence des parties;
+
+c.
+
+procéder à l’audition de la personne sans révéler son nom;
+
+d.
+
+modifier l’apparence et la voix de la personne entendue ou camoufler celle-ci;
+
+e.
+
+lire aux débats, en lieu et place d’une audition, les déclarations faites devant
+le juge d’instruction par la personne entendue;
+
+f.
+
+limiter le droit de consulter le dossier;
+
+g.
+
+procéder, aux débats, à un interrogatoire écrit en lieu et place d’une audition.
+
+2 Le juge d’instruction ou le président du tribunal détermine lesquelles de ces mesu-
+
+res sont appropriées, à qui elles s’appliquent et leur durée; il ne restreint pas les
+droits de la défense au-delà de ce qui paraît nécessaire à la protection de la personne
+entendue.
+3 Le juge d’instruction ou le président du tribunal qui procède à l’audition d’une per-
+
+sonne à qui l’anonymat a été garanti prend préalablement les mesures appropriées
+pour éviter tout risque d’erreur sur la personne.
+4 La personne entendue peut être protégée ou assistée par d’autres moyens dans la
+
+mesure où il n’en résulte aucune atteinte aux droits des parties.
 
 Section 15
 
@@ -1594,6 +1722,9 @@ défenseurs d’office.
 de la défense nationale ou de la sûreté de l’Etat, le président du tribunal peut refuser
 le défenseur que s’est choisi l’inculpé. Il est enjoint à ce dernier d’en désigner un
 autre. Le président du tribunal attire l’attention du défenseur sur les dispositions relatives au maintien du secret dans l’armée.
+26
+
+Procédure pénale militaire
 
 Chapitre 2
 Section 1
@@ -1605,22 +1736,13 @@ Art. 100
 
 Mesures à prendre dans la troupe
 
+322.1
+
 1 Lorsqu’une infraction relevant de la juridiction militaire a été commise, le chef
 
 exerçant le commandement au lieu de l’infraction ou un officier ou sous-officier
 qualifié désigné par lui prend immédiatement les mesures nécessaires afin d’empêcher la fuite du suspect, de constater les traces de l’infraction et de conserver les
 preuves. Au besoin, il appelle la police militaire ou civile.
-
-41
-
-24
-
-RS 311.0
-
-Procédure pénale militaire
-
-322.1
-
 2 Les mesures prises ainsi que, le cas échéant, les déclarations essentielles du suspect
 
 et des autres personnes interrogées sont consignées dans un procès-verbal.
@@ -1643,7 +1765,7 @@ b.
 dans les services de la troupe:
 1. pour les formations rattachées à un bataillon: le commandant du bataillon;
 2. pour les formations inférieures accomplissant leur service indépendamment: leur commandant;
-3. pour les autres cas: le commandant de la troupe ou de l’état-major.42
+3. pour les autres cas: le commandant de la troupe ou de l’état-major.46
 
 2 Lorsqu’à la suite d’une enquête en complément de preuves, le commandant n’or-
 
@@ -1662,8 +1784,19 @@ Conditions et but de l’enquête en complément de preuves
 complément de preuves est ordonnée. C’est le cas notamment:
 a.
 
+46
+
 si les preuves doivent être recueillies ou complétées, en particulier si l’auteur
 est inconnu et si l’affaire est confuse ou compliquée;
+
+Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
+2004 (RO 2004 921 943; FF 2002 7285).
+
+27
+
+322.1
+
+Justice pénale militaire
 
 b.
 
@@ -1672,7 +1805,7 @@ tribunal militaire.
 
 2 En cas de mort ou de lésions corporelles graves de militaires ou de civils ainsi que
 
-de graves dommages à la propriété, une enquête en complément de preuves est ordonnée même si aucune infraction n’a été commise. 43
+de graves dommages à la propriété, une enquête en complément de preuves est ordonnée même si aucune infraction n’a été commise. 47
 Art. 103
 
 Conditions et but de l’enquête ordinaire
@@ -1680,20 +1813,6 @@ Conditions et but de l’enquête ordinaire
 1 Lorsqu’un individu est soupçonné d’une infraction et qu’un règlement disciplinaire
 
 n’entre pas en ligne de compte, une enquête ordinaire est ordonnée.
-42
-43
-
-Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
-2004 (RO 2004 921 943; FF 2002 7285).
-Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
-2004 (RO 2004 921 943; FF 2002 7285).
-
-25
-
-322.1
-
-Justice pénale militaire
-
 2 L’enquête ordinaire a pour but d’établir si une infraction a été commise. Sont
 
 éclaircies toutes les circonstances qui ont de l’importance soit pour le jugement de
@@ -1744,7 +1863,19 @@ par une autre personne.
 2 Lorsque les circonstances l’exigent, l’auditeur en chef peut charger de l’enquête un
 
 autre juge d’instruction.
+
+47
+
+28
+
+Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
+2004 (RO 2004 921 943; FF 2002 7285).
+
+Procédure pénale militaire
+
 Art. 107
+
+322.1
 
 Indépendance du juge d’instruction
 
@@ -1760,14 +1891,7 @@ avec célérité.
 3 L’inculpé ou le suspect peut être appelé à assister à l’audition de témoins et d’ex-
 
 perts.
-
-26
-
-Procédure pénale militaire
-
 Art. 109
-
-322.1
 
 Assistance d’un défenseur
 
@@ -1801,7 +1925,14 @@ Extension de l’enquête ordinaire
 S’il le faut, le juge d’instruction étend d’office l’enquête ordinaire à des personnes et
 à des faits qui ne sont pas mentionnés dans l’ordonnance d’enquête. Les personnes
 concernées doivent en être informées.
-Art. 11244
+
+29
+
+322.1
+
+Justice pénale militaire
+
+Art. 11248
 
 Clôture de l’enquête ordinaire
 
@@ -1809,26 +1940,11 @@ Lorsque le juge d’instruction a clôturé l’enquête ordinaire, il transmet 
 l’auditeur pour que celui-ci dresse l’acte d’accusation, ordonne le non-lieu ou rende
 une ordonnance de condamnation. L’inculpé et le lésé sont informés de la clôture de
 l’enquête.
-Art. 11345
+Art. 11349
 
 Complément de l’enquête ordinaire
 
 L’auditeur, l’inculpé et le lésé peuvent requérir un complément de l’enquête ordinaire, dans un délai approprié que leur impartit le juge d’instruction.
-
-44
-45
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-
-27
-
-322.1
-
-Justice pénale militaire
-
 Art. 114
 
 Acte d’accusation; ordonnance de condamnation
@@ -1837,7 +1953,7 @@ Acte d’accusation; ordonnance de condamnation
 
 lit, l’auditeur dresse sans retard un acte d’accusation. Il envoie celui-ci au président
 du tribunal militaire de première instance, avec le dossier, et un double à l’accusé et
-au lésé.46
+au lésé.50
 2 Lorsque l’auditeur estime que les conditions sont réunies, il rend une ordonnance
 
 de condamnation conformément à l’art. 119.
@@ -1866,7 +1982,7 @@ e.
 
 le cas échéant, les demandes de récusation formulées par l’auditeur.
 
-Art. 11647
+Art. 11651
 
 Non-lieu et sanction disciplinaire
 
@@ -1875,8 +1991,30 @@ Non-lieu et sanction disciplinaire
 lieu.
 2 Si l’auditeur admet que l’infraction est de peu de gravité, s’agissant d’un crime ou
 
-d’un délit pour lequel le CPM48 prévoit cette éventualité, ou qu’il estime que l’acte
+d’un délit pour lequel le CPM52 prévoit cette éventualité, ou qu’il estime que l’acte
 commis constitue une simple faute disciplinaire, il rend une ordonnance de non-lieu
+48
+49
+50
+51
+52
+
+30
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
+2004 (RO 2004 921 943; FF 2002 7285).
+RS 321.0
+
+Procédure pénale militaire
+
+322.1
+
 et inflige une sanction disciplinaire, lorsque l’accusé reconnaît les faits qui lui sont
 imputés et se déclare coupable.
 3 L’auditeur peut prononcer toutes les sanctions disciplinaires. L’art. 183, al. 2, CPM
@@ -1890,31 +2028,14 @@ l’inculpé, au lésé et à l’auditeur en chef.
 
 l’Office de l’auditeur en chef pour archivage. Cet office se charge de l’exécution de
 l’éventuelle peine disciplinaire prononcée.
-
-46
-47
-48
-
-28
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
-2004 (RO 2004 921 943; FF 2002 7285).
-RS 321.0
-
-Procédure pénale militaire
-
 Art. 117
-
-322.1
 
 Frais et indemnité
 
 1 Les frais de l’enquête clôturée par un non-lieu sont supportés par la Confédération.
 
 L’auditeur peut mettre une partie des frais de l’enquête à la charge de la personne
-punie disciplinairement. 49
+punie disciplinairement. 53
 2 Les frais peuvent être mis en tout ou en partie à la charge de l’inculpé qui, par un
 
 comportement répréhensible, a occasionné ou compliqué l’enquête.
@@ -1936,26 +2057,20 @@ une indemnité équitable pour ses frais d’avocat.
 
 4 L’ordonnance de non-lieu contient la décision sur les frais et l’indemnité.
 
-Art. 11850
+Art. 11854
 
-Recours et recours disciplinaire au tribunal 51
+Recours et recours disciplinaire au tribunal 55
 
 1 L’inculpé le lésé et l’auditeur en chef peuvent recourir au tribunal militaire de pre-
 
 mière instance contre les ordonnances de non-lieu et les décisions fixant une indemnité. Les art. 197 à 199 sont applicables par analogie.
-2 La victime d’une infraction selon l’art. 2 de la loi fédérale du 4 octobre 199152 sur
+2 La victime d’une infraction selon l’art. 2 de la loi fédérale du 4 octobre 199156 sur
 l’aide aux victimes d’infractions peut également recourir contre l’ordonnance de
 non-lieu.
-3 Contre la sanction disciplinaire infligée par l’auditeur, la personne punie peut in-
-
-terjeter auprès de la section du tribunal militaire d’appel compétent un recours disciplinaire au sens des art. 209 à 213 CPM53.54
-
-49
-50
-51
-52
 53
 54
+55
+56
 
 Phrase introduite par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
 2004 (RO 2004 921 943; FF 2002 7285).
@@ -1964,15 +2079,16 @@ d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
 Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars
 2004 (RO 2004 921 943; FF 2002 7285).
 RS 312.5
-RS 321.0
-Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004
-(RO 2004 921 943; FF 2002 7285).
 
-29
+31
 
 322.1
 
 Justice pénale militaire
+
+3 Contre la sanction disciplinaire infligée par l’auditeur, la personne punie peut in-
+
+terjeter auprès de la section du tribunal militaire d’appel compétent un recours disciplinaire au sens des art. 209 à 213 CPM57.58
 
 Section 2
 
@@ -2003,13 +2119,13 @@ b.
 
 lorsqu’est mise en question une révocation de sursis, entraînant l’exécution
 de la peine ou son remplacement par les mesures prévues à l’art. 32, ch. 3,
-al. 1 et 2, CPM55 ou à l’art. 41, ch. 3, al. 1 et 2, du code pénal suisse56;
+al. 1 et 2, CPM59 ou à l’art. 41, ch. 3, al. 1 et 2, du code pénal suisse60;
 
 c.
 
 lorsque le domicile de l’accusé est inconnu.
 
-d.57
+d.61
 
 lorsqu’il y a lieu de statuer sur des prétentions civiles contestées.
 
@@ -2020,11 +2136,13 @@ Forme et contenu
 L’ordonnance de condamnation est rendue par écrit, sommairement motivée. Elle
 contient:
 
-55
-56
 57
+58
+59
+60
+61
 
-30
+32
 
 a.
 
@@ -2055,6 +2173,18 @@ g.
 la décision sur les frais, sur l’indemnité à allouer à l’accusé (art. 151) et, le
 cas échéant, sur une prétention civile reconnue;
 
+RS 321.0
+Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004
+(RO 2004 921 943; FF 2002 7285).
+RS 321.0
+RS 311.0
+Introduite par le ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions,
+en vigueur depuis le 1er janv. 1993 (RS 312.5).
+
+Procédure pénale militaire
+
+322.1
+
 h.
 
 l’avis que l’ordonnance de condamnation deviendra définitive, à moins que
@@ -2065,16 +2195,7 @@ i.
 
 la date ainsi que la signature de l’auditeur.
 
-RS 321.0
-RS 311.0
-Introduite par le ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions,
-en vigueur depuis le 1er janv. 1993 (RS 312.5).
-
-Procédure pénale militaire
-
 Art. 121
-
-322.1
 
 Notification
 
@@ -2089,7 +2210,7 @@ Opposition
 
 peuvent faire opposition à l’ordonnance de condamnation par une déclaration écrite
 adressée à l’auditeur. Le lésé peut faire opposition si l’ordonnance de condamnation
-touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières.58
+touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières.62
 2 Si l’opposition est faite en temps utile, la procédure ordinaire est suivie. L’ordon-
 
 nance de condamnation tient lieu d’acte d’accusation.
@@ -2121,7 +2242,18 @@ Fixation des débats
 
 A réception de l’acte d’accusation et du dossier, le président du tribunal militaire de
 première instance fixe sans retard le lieu et la date des débats. Dans les affaires complexes, il peut mettre tout ou partie du dossier en circulation auprès des juges.
+
+62
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
+d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
+
+33
+
+322.1
 Art. 125
+
+Justice pénale militaire
 
 Citation de l’accusé
 
@@ -2130,17 +2262,7 @@ Citation de l’accusé
 moins cinq jours avant les débats.
 2 La citation contient les noms des juges et du greffier.
 
-58
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
-d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
-
-31
-
-322.1
 Art. 126
-
-Justice pénale militaire
 
 Juges suppléants
 
@@ -2188,7 +2310,7 @@ l’administration de la preuve ou en charge un ou plusieurs juges.
 de la preuve. Si elles n’y assistent pas, le procès-verbal leur en sera communiqué
 avant les débats.
 
-32
+34
 
 Procédure pénale militaire
 
@@ -2261,7 +2383,7 @@ l’accusé.
 
 2 Lecture est donnée de l’acte d’accusation, à moins que les parties n’y renoncent.
 
-33
+35
 
 322.1
 Art. 136
@@ -2277,7 +2399,7 @@ fait et en droit, de continuer les débats.
 2 Le tribunal décline d’office sa compétence lorsque la cause ne relève pas de la juri-
 
 diction militaire. Les arrêts rendus par le Tribunal pénal fédéral en vertu de l’art. 223
-CPM59 lient le tribunal et les parties.60
+CPM63 lient le tribunal et les parties.64
 Art. 137
 
 Interrogatoire de l’accusé
@@ -2320,10 +2442,10 @@ Consultation des experts
 
 Les experts sont entendus en règle générale après les témoins.
 
-59
-60
+63
+64
 
-34
+36
 
 RS 321.0
 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
@@ -2406,7 +2528,7 @@ Délibération
 1 Le tribunal apprécie librement les preuves, d’après la conviction qu’il a acquise au
 
 cours des débats.
-35
+37
 
 322.1
 
@@ -2415,7 +2537,7 @@ Justice pénale militaire
 2 Le jugement est rendu à la majorité simple. Il en est de même pour les décisions
 
 incidentes.
-3 ...61
+3 ...65
 
 Art. 147
 
@@ -2443,12 +2565,12 @@ Cas de peu de gravité
 
 1 Lorsque le tribunal admet que l’infraction est de peu de gravité, s’agissant d’un
 
-crime ou d’un délit pour lequel le CPM62 prévoit cette éventualité, ou lorsqu’il estime que l’acte commis constitue une simple faute de discipline, il acquitte l’accusé
-pénalement et lui inflige une sanction disciplinaire. Le tribunal peut mettre une partie des frais de l’enquête et des débats à la charge de la personne punie disciplinairement. 63
+crime ou d’un délit pour lequel le CPM66 prévoit cette éventualité, ou lorsqu’il estime que l’acte commis constitue une simple faute de discipline, il acquitte l’accusé
+pénalement et lui inflige une sanction disciplinaire. Le tribunal peut mettre une partie des frais de l’enquête et des débats à la charge de la personne punie disciplinairement. 67
 2 Le tribunal peut prononcer toutes les sanctions disciplinaires. L’art. 183, al. 2,
 
 CPM est réservé pour les membres du corps des gardes-frontière; le cas échéant,
-l’affaire est transmise à l’autorité compétente pour l’ouverture d’une procédure disciplinaire. 64
+l’affaire est transmise à l’autorité compétente pour l’ouverture d’une procédure disciplinaire. 68
 3 L’accusé que le tribunal a condamné, auquel il a infligé une sanction disciplinaire
 
 ou qu’il a acquitté n’encourt plus de sanction disciplinaire en raison des mêmes faits.
@@ -2459,12 +2581,12 @@ Arrestation immédiate
 Le tribunal peut ordonner l’arrestation immédiate du condamné ou de l’accusé
 acquitté comme irresponsable, en vue d’assurer l’exécution de la peine privative de
 liberté ou des mesures de sûreté.
-61
-62
-63
-64
+65
+66
+67
+68
 
-36
+38
 
 Abrogé par le ch. II de la LF du 20 mars 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
 RS 321.0
@@ -2537,7 +2659,7 @@ c.
 en cas d’acquittement selon l’art. 149:
 1. l’état de fait;
 2. ceux des faits qui constituent les éléments de la faute de discipline;
-37
+39
 
 322.1
 
@@ -2569,7 +2691,7 @@ ou l’acquitté, au lésé, à l’auditeur, à l’auditeur en chef, au canton
 
 de la défense nationale ou de la sûreté de l’Etat ne sont remis qu’au Département fédéral de la défense, de la protection de la population et des sports et à l’auditeur en
 chef. Sur demande, l’auditeur et le défenseur obtiennent pour consultation une expédition du jugement. Le condamné et, dans la mesure où la sentence touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières, le lésé, sont
-autorisés, sur demande, à consulter le jugement.65
+autorisés, sur demande, à consulter le jugement.69
 
 Section 5
 
@@ -2589,9 +2711,9 @@ débats. Il recueille néanmoins les preuves dont l’administration ne souffre 
 3 Le tribunal prononce une condamnation ou l’acquittement.
 4 Le jugement contient une référence aux art. 156 et 157.
 
-65
+69
 
-38
+40
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
@@ -2654,7 +2776,7 @@ pas mis à néant et le relief n’est pas accordé.
 
 qués et la nouvelle procédure selon l’art. 156 si le condamné revient en Suisse.
 
-39
+41
 
 322.1
 
@@ -2682,18 +2804,18 @@ Section 7
 
 ...
 
-Art. 160 à 16266
+Art. 160 à 16270
 
 Section 8
 
 Action civile
 
-Art. 16367
+Art. 16371
 
 Principe
 
 Le lésé peut exercer devant les tribunaux militaires contre l’accusé l’action civile qui
-dérive d’une infraction réprimée par le CPM68. Dans ces limites, il exerce les droits
+dérive d’une infraction réprimée par le CPM72. Dans ces limites, il exerce les droits
 attachés à la qualité de partie.
 Art. 164
 
@@ -2702,7 +2824,7 @@ Procédure
 1 La constitution de partie civile peut intervenir dès l’ouverture de l’enquête ordi-
 
 naire jusqu’au commencement des débats. Le lésé a le droit de présenter des requêtes tendant à établir ses prétentions et leur montant. Il peut consulter le dossier dans
-la mesure où cela s’avère nécessaire à l’exercice de ses droits.69
+la mesure où cela s’avère nécessaire à l’exercice de ses droits.73
 2 Si le lésé a fait valoir ses prétentions avant les débats, il est convoqué à ceux-ci. Sa
 
 présence est facultative.
@@ -2711,14 +2833,14 @@ présence est facultative.
 ses conclusions.
 4 Le tribunal militaire peut, dans un premier temps, ne statuer que sur la question pé-
 
-nale et traiter ultérieurement les prétentions civiles.70
-66
-67
-68
-69
+nale et traiter ultérieurement les prétentions civiles.74
 70
+71
+72
+73
+74
 
-40
+42
 
 Abrogés par le ch. III de la LF du 3 oct. 2003, avec effet au 1er mars 2004
 (RO 2004 921 943; FF 2002 7285).
@@ -2737,7 +2859,7 @@ Procédure pénale militaire
 5 Dans le cas où le jugement complet des prétentions civiles exigerait un travail dis-
 
 proportionné, le tribunal militaire peut se limiter à adjuger l’action civile dans son
-principe et à renvoyer le lésé pour le reste devant les tribunaux civils. Dans la mesure du possible, il doit cependant juger complètement les prétentions de faible importance.71
+principe et à renvoyer le lésé pour le reste devant les tribunaux civils. Dans la mesure du possible, il doit cependant juger complètement les prétentions de faible importance.75
 Art. 165 Admissibilité du prononcé
 Le jugement ne peut porter sur l’action civile que si l’accusé est condamné ou a fait
 l’objet d’une sanction disciplinaire.
@@ -2765,7 +2887,7 @@ Compétence
 
 Statuent définitivement:
 
-71
+75
 
 a.
 
@@ -2789,7 +2911,7 @@ le président du tribunal militaire de cassation sur les plaintes contre les dé
 Introduit par le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
 
-41
+43
 
 322.1
 Art. 168
@@ -2852,11 +2974,11 @@ peut également dans l’intérêt de l’accusé.
 1bis Le lésé peut interjeter appel s’il était déjà partie à la procédure auparavant et
 
 dans la mesure où la sentence peut avoir des effets sur le jugement de ses prétentions
-civiles.72
+civiles.76
 2 L’appel suspend l’exécution du jugement.
-72
+76
 
-42
+44
 
 Introduit par le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
@@ -2873,7 +2995,7 @@ Dépôt, délai
 
 première instance dans les cinq jours dès la communication orale du jugement. Il
 peut être limité à une partie du jugement.
-2 Le tribunal donne connaissance de la déclaration d’appel aux parties.73
+2 Le tribunal donne connaissance de la déclaration d’appel aux parties.77
 
 Art. 175
 
@@ -2884,7 +3006,7 @@ Retrait
 soit oralement avec consignation au procès-verbal.
 2 L’accusé ou le lésé qui retirent leur appel supportent en principe les frais qui en ont
 
-résulté.74
+résulté.78
 3 La cause est rayée du rôle par le président du tribunal qui détient le dossier.
 
 Art. 176
@@ -2908,18 +3030,18 @@ délai approprié pour formuler leurs demandes de récusation et pour indiquer l
 moyens de preuves. Après l’expiration du délai, il met les dossiers en circulation auprès des juges. Les art. 124 à 129 sont applicables par analogie.
 Art. 179
 
-Accusé ou lésé défaillant75
+Accusé ou lésé défaillant79
 
 1 Lorsque la citation aux débats n’a pu être notifiée à l’accusé ou au lésé qui ont fait
 
 appel ou que, sans dispense de comparution et quoique dûment cité, l’appelant ne se
 présente pas, l’instance est périmée une heure après celle qui avait été fixée pour les
-débats.76
+débats.80
 
-73
-74
-75
-76
+77
+78
+79
+80
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
@@ -2930,7 +3052,7 @@ d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
 
-43
+45
 
 322.1
 
@@ -2962,7 +3084,7 @@ débats.
 2 L’appelant plaide le premier. Si plusieurs parties ont appelé, l’auditeur a la parole
 
 en premier et l’accusé en dernier. Chaque partie a le droit de répliquer. L’accusé a la
-parole en dernier lieu.77
+parole en dernier lieu.81
 3 Les art. 130, 132 à 134, 135, al. 1, 136 à 142, 145 à 147, 148, al. 1, 149, 150, 152 à
 
 154, s’appliquent par analogie aux débats devant le tribunal militaire d’appel.
@@ -2988,12 +3110,12 @@ frais selon son appréciation.
 2 Le tribunal statue de la même manière sur l’allocation d’une équitable indemnité
 pour les frais d’avocat, à moins que l’accusé ne soit assisté d’un défenseur d’office.
 Si le lésé est seul à avoir interjeté appel, il peut être condamné à rembourser les frais
-à la caisse du tribunal.78
+à la caisse du tribunal.82
 
-77
-78
+81
+82
 
-44
+46
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
@@ -3006,7 +3128,7 @@ Procédure pénale militaire
 
 2bis Lorsque l’appel du lésé est admis en totalité ou en partie, le tribunal peut lui allouer une indemnité pour ses frais d’avocat dans la mesure où il ne bénéficiait pas de
 l’assistance judiciaire gratuite. Le condamné peut être astreint à rembourser les frais
-à la caisse du tribunal.79
+à la caisse du tribunal.83
 3 Le tribunal statue sur d’autres demandes d’indemnité selon les règles fixées à
 
 l’art. 117, al. 3.
@@ -3072,12 +3194,12 @@ le résultat de l’administration des preuves.
 si, au cours des débats, la partie a pris des conclusions à cet égard ou signalé
 l’irrégularité.
 
-79
+83
 
 Introduit par le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
 
-45
+47
 
 322.1
 Art. 186
@@ -3090,7 +3212,7 @@ Qualité pour se pourvoir en cassation; délais
 
 l’auditeur ne s’est pas pourvu, l’auditeur en chef a le droit de se pourvoir en cassation.
 1bis Le lésé peut se pourvoir en cassation s’il était déjà partie à la procédure auparavant et dans la mesure où la sentence peut avoir des effets sur le jugement de ses
-prétentions civiles.80
+prétentions civiles.84
 2 Le pourvoi doit être annoncé par écrit au tribunal qui a statué, dans les cinq jours
 
 dès la communication orale du jugement.
@@ -3132,9 +3254,9 @@ ordonné.
 4 Lorsque le pourvoi se fonde sur l’art. 185, al. 1, let. d, e ou f, le Tribunal militaire
 de cassation n’est pas lié par les moyens soulevés dans le pourvoi.
 
-80
+84
 
-46
+48
 
 Introduit par le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
@@ -3173,7 +3295,7 @@ sation.
 
 seul en cassation ou lorsque l’auditeur ou l’auditeur en chef l’a fait expressément en
 sa faveur.
-Art. 19381
+Art. 19385
 
 Frais; indemnité
 
@@ -3199,7 +3321,7 @@ La voie du recours au Tribunal militaire de cassation est ouverte contre les dé
 des tribunaux militaires de première instance et des tribunaux militaires d’appel, à
 moins qu’elles ne soient susceptibles d’être attaquées en appel ou en cassation, notamment dans les cas suivants:
 
-81
+85
 
 a.
 
@@ -3213,7 +3335,7 @@ réintégration dans la capacité d’exercer une charge ou une fonction;
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
 
-47
+49
 
 322.1
 
@@ -3247,7 +3369,7 @@ i.
 
 ordonnance d’arrestation immédiate lors de la communication du jugement.
 
-Art. 19682
+Art. 19686
 
 Qualité pour recourir
 
@@ -3274,16 +3396,16 @@ Décision
 
 Lorsque le Tribunal militaire de cassation admet le recours, il peut renvoyer la cause
 au tribunal qui a rendu la décision attaquée ou statuer lui-même.
-Art. 19983
+Art. 19987
 
 Frais; indemnité
 
 Les frais et l’indemnité sont fixés conformément à l’art. 183.
 
-82
-83
+86
+87
 
-48
+50
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
@@ -3331,9 +3453,9 @@ e.
 des dispositions sur la récusation ont été violées et que cette violation n’a pu
 être invoquée plus tôt;
 
-f.84 la Cour européenne des droits de l’homme ou le Comité des Ministres du
+f.88 la Cour européenne des droits de l’homme ou le Comité des Ministres du
 Conseil de l’Europe a admis le bien-fondé d’une requête individuelle pour
-violation de la convention de sauvegarde des droits de l’homme et des libertés fondamentales, du 4 novembre 195085 ou de ses protocoles, et que réparation ne peut être obtenue que par la voie de la révision; dans ce cas, la
+violation de la convention de sauvegarde des droits de l’homme et des libertés fondamentales, du 4 novembre 195089 ou de ses protocoles, et que réparation ne peut être obtenue que par la voie de la révision; dans ce cas, la
 demande de révision doit être introduite dans les 90 jours à compter de la
 notification de la décision des autorités européennes par l’Office fédéral de
 la justice.
@@ -3360,14 +3482,14 @@ sur les prétentions civiles.
 trente jours à compter de celui où ils ont été découverts. Elle ne peut plus être
 demandée à l’expiration de dix ans après que l’expédition du jugement a été remise.
 
-84
-85
+88
+89
 
 Introduite par le ch. 16 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 15 fév. 1992 (RO 1992 288; RS 173.110.0 art. 2 al. 1 let. i; FF 1991 II 461).
 RS 0.101
 
-49
+51
 
 322.1
 
@@ -3391,7 +3513,7 @@ c.
 
 le représentant légal du condamné;
 
-d.86
+d.90
 
 le lésé s’il était déjà partie à la procédure auparavant et dans la mesure où le
 jugement touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières.
@@ -3405,14 +3527,13 @@ Demande; effet suspensif
 cassation.
 2 Elle indique les motifs de la révision et les preuves à l’appui.
 3 Elle ne suspend l’exécution du jugement que si le président l’ordonne.
-4 ...87
+4 ...91
 
 Art. 204
 
 Défenseur d’office
 
-A moins que la demande de révision n’apparaisse d’emblée vouée à l’échec, le
-président du Tribunal militaire de cassation peut désigner au requérant un défenseur
+A moins que la demande de révision n’apparaisse d’emblée vouée à l’échec, le président du Tribunal militaire de cassation peut désigner au requérant un défenseur
 d’office pour le dépôt d’un mémoire et pour la suite de la procédure.
 Art. 205
 
@@ -3433,10 +3554,10 @@ Décision; frais
 néant l’ordonnance de condamnation ou le jugement et renvoie la cause pour nouveau jugement, à l’autorité qui a rendu le jugement définitif, sauf dans les cas où,
 selon l’art. 198, il a statué lui-même.
 
-86
-87
+90
+91
 
-50
+52
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 1991 sur l’aide aux victimes
 d’infractions, en vigueur depuis le 1er janv. 1993 (RS 312.5).
@@ -3488,7 +3609,7 @@ Recouvrement des amendes; confiscation
 
 particulier les dons et autres libéralités, dévolus à l’Etat, pour autant qu’ils ne l’aient
 pas encore été par les autorités judiciaires militaires. Le produit revient au canton
-qui a procédé au recouvrement ou à la confiscation.88
+qui a procédé au recouvrement ou à la confiscation.92
 2 Les cantons rendent possible le rachat des amendes par la prestation de travail.
 
 Art. 212
@@ -3503,31 +3624,31 @@ mesures de sûreté sont exécutées par le canton de domicile du condamné.
 sports peut exceptionnellement charger un autre canton de l’exécution de la peine. Il
 désigne le canton chargé de l’exécution si le condamné n’a pas de domicile en
 Suisse.
-88
+92
 
 Nouvelle teneur de la phrase selon le ch. I 1 de la LF du 22 mars 1991, en vigueur depuis
 le 1er janv. 1993 (RO 1992 2392 2393; FF 1988 II 1293).
 
-51
+53
 
 322.1
 
 Justice pénale militaire
 
-Art. 21389
+Art. 21393
 Art. 214
 
 Encaissement des frais de justice
 
 Les frais mis à la charge du condamné sont encaissés selon les dispositions sur
 l’exécution des jugements ordinaires. Ils ne peuvent être convertis en détention.
-Art. 21590
+Art. 21594
 
 Frais d’exécution; action récursoire
 
 1 Les frais de l’exécution des peines et des mesures sont supportés par les cantons.
 2 Pour les frais de l’exécution des mesures prévues aux art. 43, 44 et 100bis du code
-pénal suisse91, les cantons ont un droit de recours contre les intéressés.
+pénal suisse95, les cantons ont un droit de recours contre les intéressés.
 
 Chapitre 5
 
@@ -3538,7 +3659,7 @@ Art. 216
 Conventions de Genève
 
 Dans les actions pénales dirigées en temps de guerre contre les étrangers, sont réservées les dispositions des Conventions de Genève pour la protection des victimes de
-la guerre92 qui dérogent à la présente loi.
+la guerre96 qui dérogent à la présente loi.
 Art. 217
 
 Dérogation aux minimums de peine
@@ -3559,16 +3680,16 @@ Art. 219
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 28 juin 188993 sur l’organisation judiciaire et la procédure pénale
+La loi fédérale du 28 juin 188997 sur l’organisation judiciaire et la procédure pénale
 pour l’armée fédérale est abrogée.
 
-89
-90
-91
-92
 93
+94
+95
+96
+97
 
-52
+54
 
 Abrogé par le ch. II de la LF du 20 mars 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
 Nouvelle teneur selon le ch. I 1 de la LF du 22 mars 1991, en vigueur depuis le
@@ -3601,16 +3722,16 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198094
+Date de l’entrée en vigueur: 1er janvier 198098
 
-94
+98
 
 ACF du 11 juillet 1979 (RO 1979 1106)
 
-53
+55
 
 322.1
 
-54
+56
 
 Justice pénale militaire
