@@ -3,20 +3,16 @@ jurisdiction: "SZ"
 number: "783.110.1"
 title: "Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte"
 lang: "de"
-version: "1953-12-15"
-source: "https://www.lexfind.ch/tolv/84663/de"
+version: "1972-11-27"
+source: "https://www.lexfind.ch/tolv/84665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17166"
 format: "pdf"
 ---
 
 783.110.1
 Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und
-1
-Skilifte
-(Vom 15. Oktober 1951)
-
-2
-
+Skilifte 1
+(Vom 15. Oktober 1951) 2
 Um den Betrieb auf den nicht eidgenössisch konzessionierten Luftseilbahnen
 und Skiliften möglichst sicher zu gestalten, wird von den Konkordatskantonen,
 gestützt auf Art. 7 Abs. 2 der Bundesverfassung, das nachstehende Konkordat
@@ -34,16 +30,18 @@ b) um eine interkantonale Kontrollstelle einzusetzen, die technische Fragen
 zuhanden der Kantone begutachtet;
 c) um die einheitliche Anwendung der technischen Vorschriften zu fördern. Die
 Halbkantone sind in allen Teilen den Kantonen gleichgestellt.
-Art. 2
+Art. 2 3
 
 Anwendungsbereich
 
-Das Konkordat bezieht sich auf alle Luftseilbahnen für Personen- oder Warentransporte. Hievon ausgenommen sind:
+Das Konkordat bezieht sich auf alle Luftseilbahnen für Personen- oder Warentransporte, insbesondere Luftseilbahnen, Skilifte und schräg geführte Lifte.
+Hievon ausgenommen sind:
 a) Luftseilbahnen, die der eidgenössischen Konzessionspflicht unterstehen,
 b) Luftseilbahnen für den ausschliesslichen Warentransport, sofern sie den
 öffentlichen Verkehr oder öffentliche Anlagen nicht gefährden können.
-In allen Fällen ist die Erstellung einer Luftseilbahn der zuständigen kantonalen
-Behörde zu melden.
+In allen Fällen ist die Erstellung einer Luftseilbahn, die ein Flughindernis im
+Sinne der Artikel 67 ff. der Vollziehungsverordnung vom 5. Juni 1950 zum
+Luftfahrtgesetz darstellt, der zuständigen kantonalen Behörde zu melden.
 Das Konkordat bezieht sich ferner auf alle Skilifte, die nur als solche betrieben
 werden.
 II. Bau und Betrieb der Anlagen
@@ -55,28 +53,38 @@ Für den Bau und Betrieb der unter das Konkordat fallenden Luftseilbahnen und
 Skilifte sind Bewilligungen desjenigen Kantons erforderlich, auf dessen Gebiet
 die Anlage errichtet und betrieben werden soll. Überquert eine solche Anlage
 das Gebiet verschiedener Kantone, so ist die Bewilligung aller beteiligten Kantone einzuholen.
-Mit der Erteilung der Bau- und Betriebsbewilligung übernimmt der Kanton keinerlei Haftung für Mängel oder Schäden. Der Betriebsinhaber hat hiefür allein
-einzustehen.
-SRSZ 31.1.2000
+
+SRSZ 1.1.2015
 
 1
 
 783.110.1
+Mit der Erteilung der Bau- und Betriebsbewilligung übernimmt der Kanton keinerlei Haftung für Mängel oder Schäden. Der Betriebsinhaber hat hiefür allein
+einzustehen.
 Art. 4
 
 Enteignungsrecht
 
 Die Kantone können dem Inhaber der Bewilligung das Enteignungsrecht nach
 kantonalem Recht verleihen.
-Art. 5
+Art. 5 4
 
 Voraussetzungen der Bewilligungen
 
 Die Kantone erteilen die Bewilligung zum Bau oder zum Betrieb einer Anlage
 erst dann, wenn das Projekt oder die Anlage in baulicher, technischer und finanzieller Hinsicht den Bestimmungen dieses Konkordates und des zugehörigen
-Reglementes entspricht und wenn insbesondere die vorgeschriebenen Versicherungen abgeschlossen sind.
+Reglementes entspricht, wenn die vorgeschriebenen Versicherungen abgeschlossen sind und wenn
+a) die Anlage nicht öffentliche Interessen des Bundes, wie namentlich Interessen der Landesverteidigung, der Forstpolizei, der Raumplanung und des Natur- und Heimatschutzes, verletzt;
+b) sie weder dem Bund gehörende oder von ihm konzessionierte Transportunternehmen noch unter der Hoheit des Kantons stehende Skilifte und Luftseilbahnen wesentlich konkurrenziert;
+c)
+sie einem Bedürfnis entspricht;
+d)
+die Sicherheit ihres Betriebes gewährleistet ist;
+e)
+die Betriebsbewilligung auf längstens 20 Jahre befristet ist.
 Vor Erteilung der Bewilligungen werden die Bauprojekte und die betriebsbereiten
-Anlagen im Auftrage des zuständigen Kantons von einer technischen Kontrollinstanz nach den Bestimmungen dieses Konkordates und des Reglementes begutachtet.
+Anlagen im Auftrage des zuständigen Kantons von einer technischen Kontrollinstanz nach den Bestimmungen dieses Konkordates und des Reglementes
+begutachtet.
 Art. 6
 
 Unterhalt und Kontrolle
@@ -92,10 +100,14 @@ Art. 7
 Sanktionen
 
 Die Kantone sind berechtigt, die erteilte Bewilligung vorübergehend oder dauernd zu entziehen oder eine zum Schutze von Personen als dringend notwendig
-erachtete Änderung der Anlage auf Kosten des Betriebsinhabers selber anzuordnen, wenn wichtige Bestimmungen dieses Konkordates oder der Ausführungsvorschriften verletzt werden oder wenn Anordnungen der Aufsichtsbehörden
-nicht oder nicht rechtzeitig Folge geleistet wird.
+erachtete Änderung der Anlage auf Kosten des Betriebsinhabers selber anzuordnen, wenn wichtige Bestimmungen dieses Konkordates oder der Ausführungsvor2
+
+783.110.1
+schriften verletzt werden oder wenn Anordnungen der Aufsichtsbehörden nicht
+oder nicht rechtzeitig Folge geleistet wird.
 Die strafrechtliche Verfolgung, beispielsweise wegen Ungehorsams gegen amtliche Verfügungen, obliegt den Kantonen.
 Für die Sicherstellung ihrer Forderungen sind die Kantone befugt, vom Bewilligungsempfänger die Stellung einer Kaution zu verlangen.
+
 III. Organisation
 Art. 8
 
@@ -103,9 +115,6 @@ Organe
 
 Die Organe des Konkordates sind die Konferenz, die Geschäftsleitung und die
 Rechnungsrevisoren.
-2
-
-783.110.1
 Die am Konkordat interessierten Kreise können zu den Beratungen beigezogen
 werden.
 Art. 9
@@ -135,6 +144,12 @@ Die Konferenz tritt ordentlicherweise einmal jährlich zusammen. Der Präsident
 ist befugt, jederzeit eine ausserordentliche Konferenz einzuberufen. Er ist hiezu
 verpflichtet, wenn dies von mindestens einem Viertel der Konkordatskantone
 verlangt wird.
+
+SRSZ 1.1.2015
+
+3
+
+783.110.1
 Die Verhandlungsgegenstände sind rechtzeitig bekannt zu geben. Andere Geschäfte dürfen nur dann abschliessend behandelt werden, wenn alle vertretenen
 Kantone damit einverstanden sind.
 Art. 10
@@ -147,11 +162,6 @@ Die Geschäftsleitung besorgt alle jene Geschäfte, die nicht ausdrücklich eine
 andern Organ übertragen sind. Sie hat insbesondere folgende Aufgaben:
 1. Vorbereitung und Vollzug der Konferenzbeschlüsse;
 2. Beaufsichtigung der technischen Kontrollstelle;
-SRSZ 31.1.2000
-
-3
-
-783.110.1
 3. Führung des gesamten Rechnungswesens, Erstellung der Jahresrechnung
 und Antragstellung zum Voranschlag;
 4. Abfassung des Jahresberichtes;
@@ -181,6 +191,9 @@ Lockerung oder Verschärfung bestehender Bestimmungen;
 Jahresbericht und für die Berechnung von Gebühren.
 Bei unmittelbar drohender Gefahr hat die technische Kontrollstelle, wenn nötig
 mit Polizeigewalt, die betreffende Anlage sofort stillzulegen und diesen Entscheid dem zuständigen Kanton auf dem schnellsten Wege zu melden. Der
+4
+
+783.110.1
 endgültige Entscheid über die Betriebseinstellung steht der zuständigen kantonalen Amtsstelle zu.
 Die Konferenz kann der technischen Kontrollstelle weitere Aufgaben übertragen.
 Diese darf, soweit nötig, für Spezialfragen Fachleute beiziehen. Über den Geschäftsverkehr und die Befugnisse der Kontrollstelle wird ein Pflichtenheft aufgestellt.
@@ -193,9 +206,6 @@ Gebühren der Betriebsinhaber und durch Beiträge der Kantone beschafft.
 Die Gebühren für die Tätigkeit der technischen Kontrollstelle werden von den
 Betriebsinhabern erhoben. Dabei wird die aufgewendete Zeit und die Bedeutung
 der Anlage berücksichtigt.
-4
-
-783.110.1
 Es wird eine Gebührenordnung aufgestellt.
 Die Beiträge der Kantone werden nach Zahl und Bedeutung der Anlagen berechnet.
 Art. 14
@@ -212,6 +222,7 @@ unter das Konkordat fallenden Anlagen befindet.
 Der Austritt kann auf Ende eines Kalenderjahres und unter Berücksichtigung
 einer wenigstens einjährigen Kündigungsfrist erfolgen, nachdem sämtliche aus
 dem Konkordat fliessenden Verbindlichkeiten erfüllt sind.
+
 IV. Schlussbestimmungen
 Art. 16
 
@@ -221,6 +232,12 @@ Schon bestehende Anlagen sind innert der vom zuständigen Kanton festzusetzenden
 Die Kantone erteilen den Inhabern solcher Anlagen nach Inkrafttreten des Konkordates eine für die Übergangszeit gültige Betriebsbewilligung, sofern die minimalen Sicherheiten gewährleistet sind.
 Dieses Konkordat gilt im übrigen sinngemäss auch für die schon bestehenden
 Anlagen.
+
+SRSZ 1.1.2015
+
+5
+
+783.110.1
 Art. 17
 
 Verhältnis zu anderen Rechtsquellen
@@ -236,11 +253,15 @@ Inkrafttreten
 Das Konkordat tritt nach Annahme durch wenigstens fünf Kantone in Kraft.
 
 1
-2
 
 GS 13-665.
 Vom Bundesrat am 17. Juni 1955 genehmigt.
+3
+Abs. 1 und Abs. 2 in der Fassung vom 27. November 1972.
+2
 
-SRSZ 31.1.2000
+4
 
-5
+6
+
+Abs. 1 in der Fassung vom 27. November 1972.
