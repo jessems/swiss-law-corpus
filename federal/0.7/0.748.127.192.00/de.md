@@ -4,8 +4,8 @@ sr: "0.748.127.192.00"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/277"
 title: "Abkommen vom 20. November 1992 zwischen der Schweizerischen Eidgenossenschaft und der Regierung von Brunei Darussalam über den Luftlinienverkehr (mit Anhang)"
 lang: "de"
-version: "1997-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/277/19970423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-277-19970423-de-pdf-a.pdf"
+version: "2001-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/277/20010702/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-277-20010702-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ und der Regierung von Brunei Darussalam
 Abgeschlossen am 20. November 1992
 In Kraft getreten durch Notenaustausch am 23. April 1997
 
-(Stand am 31. Juli 2001)
+(Stand am 3. Dezember 2002)
 
 Da die Schweizerische Eidgenossenschaft
 und
@@ -502,7 +502,8 @@ Dato Mahawangsa Haji Sulaiman
 
 Luftfahrt
 
-Anhang
+Anhang7
+Übersetzung8
 
 Linienpläne
 Linienplan I
@@ -511,22 +512,22 @@ Abflugpunkte
 
 Zwischenlandepunkte
 
+Punkte in Brunei
+
+Punkte über Brunei hinaus
+
 Punkte in
-Brunei Darussalam
-
-Punkte über Brunei
-Darussalam hinaus
-
-Punkte in der Schweiz
+der Schweiz
 
 Drei Punkte
 
 Ein Punkt
 
-–
+Zwei Punkte
 
 Linienplan II
-Strecken, auf denen das von Brunei Darussalam bezeichnete Unternehmen Luftverkehrslinien betreiben kann:
+Strecken, auf denen das von Brunei bezeichnete Unternehmen Luftverkehrslinien
+betreiben kann:
 Abflugpunkte
 
 Zwischenlandepunkte
@@ -536,24 +537,38 @@ Punkte in der Schweiz
 Punkte über die Schweiz
 hinaus
 
-Punkte in
-Brunei Darussalam
+Punkte in Brunei
 
-Zwei Punkte
+Drei Punkte
 
-Ein Punkt
+Punkte
 
-Ein Punkt in
+Zwei Punkte in
 Europa
 
-Anmerkungen
-1. Die Zwischenlandepunkte und die Punkte darüber hinaus können auf den festgelegten Strecken nach Belieben der bezeichneten Unternehmen auf allen oder einem
-Teil der Flüge ausgelassen werden.
-2. Jedes bezeichnete Unternehmen kann eine oder mehrere der vereinbarten Linien
-auf dem Gebiet der anderen Vertragspartei enden lassen.
-3. Jedes bezeichnete Unternehmen kann nicht im Anhang zu diesem Abkommen
-aufgeführte Zwischenlandepunkte oder Punkte darüber hinaus unter der Bedingung
-bedienen, dass zwischen diesen Punkten und dem Gebiet der anderen Vertragspartei
-keine Verkehrsrechte ausgeübt werden.
+Anmerkungen:
+
+7
+8
 
 12
+
+1.
+
+Zwischenlandepunkte und Punkte darüber hinaus auf den festgelegten
+Strecken können nach Belieben der bezeichneten Unternehmen auf allen
+oder einem Teil der Flüge ausgelassen werden.
+
+2.
+
+Jedes bezeichnete Unternehmen kann jede seiner vereinbarten Linien auf
+dem Gebiet der anderen Vertragspartei enden lassen.
+
+3.
+
+Jedes bezeichnete Unternehmen kann nicht im Anhang zu diesem Abkommen aufgeführte Zwischenlandepunkte und Punkte darüber hinaus unter der
+Bedingung bedienen, dass keine Verkehrsrechte zwischen diesen Punkten
+und dem Gebiet der anderen Vertragspartei ausgeübt werden.
+
+Fassung gemäss Notenaustausch vom 2. Juli 2001 (AS 2002 3841).
+Übersetzung des englischen Originaltextes.

@@ -4,8 +4,8 @@ sr: "0.748.127.192.00"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/277"
 title: "Accordo del 20 novembre 1992 tra il Consiglio federale svizzero e il Governo del Brunei Darussalam concernente il traffico aereo di linea (con all.)"
 lang: "it"
-version: "1997-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/277/19970423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-277-19970423-it-pdf-a.pdf"
+version: "2001-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/277/20010702/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-277-20010702-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ concernente il traffico aereo di linea
 Concluso il 20 novembre 1992
 Entrato in vigore mediante scambio di note il 23 aprile 1997
 
-(Stato 31 luglio 2001)
+(Stato 3 dicembre 2002)
 
 Considerando che la Confederazione Svizzera
 e
@@ -66,7 +66,7 @@ altre rimunerazioni supplementari per l’emissione o la vendita di titoli di tr
 
 RU 2001 1773
 1
-Il testo originale è pubblicato sotto lo stesso numero nell'ediz. franc. della presente
+Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
 RS 0.748.0
@@ -90,8 +90,7 @@ Concessione di diritti
 l’apertura dei servizi aerei internazionali regolari sulle linee indicate nelle tavole
 dell’Allegato. Detti servizi e linee sono qui di seguito designati «servizi convenuti»
 e «linee indicate».
-2. Fatte salve le disposizioni del presente Accordo, nell’esercizio di servizi aerei
-internazionali regolari l’impresa designata di ciascuna Parte fruisce del diritto di:
+2. Fatte salve le disposizioni del presente Accordo, nell’esercizio di servizi aerei internazionali regolari l’impresa designata di ciascuna Parte fruisce del diritto di:
 a)
 
 sorvolare, senza atterrarvi, il territorio dell’altra Parte;
@@ -203,8 +202,8 @@ situati sul loro territorio, si conformino a dette disposizioni concernenti la s
 dell’aviazione.
 4. Ciascuna Parte conviene che detti esercenti possono essere tenuti a osservare, nei
 loro Paesi rispettivi, le leggi e i regolamenti relativi alla sicurezza dell’aviazione al
-momento dell’entrata, dell’uscita o durante il soggiorno sul territorio dell’altra
-Parte, di cui si tratta nel numero 3 del presente articolo. Ciascuna Parte vigila affinché vengano effettivamente applicati sul suo territorio provvedimenti per proteggere
+momento dell’entrata, dell’uscita o durante il soggiorno sul territorio dell’altra Parte, di cui si tratta nel numero 3 del presente articolo. Ciascuna Parte vigila affinché
+vengano effettivamente applicati sul suo territorio provvedimenti per proteggere
 qualsiasi aeromobile e per garantire l’ispezione dei passeggeri, dell’equipaggio, dei
 bagagli a mano, delle merci e delle provviste di bordo prima e durante l’imbarco e il
 carico. Ciascuna Parte esamina anche con spirito favorevole qualsiasi richiesta dell’altra di prendere ragionevoli provvedimenti di sicurezza speciali per fronteggiare
@@ -218,8 +217,7 @@ Art. 6
 
 Designazione e autorizzazione d’esercizio
 
-1. Ciascuna Parte ha il diritto di designare un’impresa di trasporti aerei per l’esercizio dei servizi convenuti. La designazione è notificata per scritto fra le autorità
-aeronautiche delle due Parti.
+1. Ciascuna Parte ha il diritto di designare un’impresa di trasporti aerei per l’esercizio dei servizi convenuti. La designazione è notificata per scritto fra le autorità aeronautiche delle due Parti.
 2. Fatte salve le disposizioni dei numeri 3 e 4 del presente articolo, le autorità aeronautiche che hanno ricevuto la notifica accordano senza indugio all’impresa designata dall’altra Parte la necessaria autorizzazione d’esercizio.
 3. Le autorità aeronautiche di una Parte possono esigere che l’impresa designata
 dall’altra Parte provi di essere in grado di soddisfare le condizioni stabilite dalle
@@ -238,9 +236,7 @@ memente alle disposizioni della Convenzione, che disciplinano l’esercizio dei 
 numero 2 del presente articolo, oppure, nei limiti ch’essa ritenga necessari, condizionare l’attuazione dei diritti definiti nell’articolo 2 del presente Accordo, qualora
 non avesse la prova che una parte preponderante della proprietà e il controllo effettivo dell’impresa appartengano alla Parte che l’ha designata o a cittadini di
 quest’ultima.
-5. Una volta ricevuta l’autorizzazione d’esercizio di cui al numero 2 del presente
-articolo, l’impresa designata può, in ogni momento, esercitare qualsiasi servizio
-convenuto, sempre che sia in vigore una tariffa stabilita conformemente alle disposizioni dell’articolo 13 del presente Accordo.
+5. Una volta ricevuta l’autorizzazione d’esercizio di cui al numero 2 del presente articolo, l’impresa designata può, in ogni momento, esercitare qualsiasi servizio convenuto, sempre che sia in vigore una tariffa stabilita conformemente alle disposizioni dell’articolo 13 del presente Accordo.
 Art. 7
 
 Revoca e sospensione dell’autorizzazione d’esercizio
@@ -312,8 +308,7 @@ quando detti approvvigionamenti sono utilizzati dagli aeromobili in volo sopra i
 
 d)
 
-i documenti necessari all’impresa designata da una Parte, ivi compresi i biglietti di passaggio, i titoli di trasporto aereo e il materiale di pubblicità,
-come anche ogni materiale e attrezzatura utilizzati dall’impresa designata per
+i documenti necessari all’impresa designata da una Parte, ivi compresi i biglietti di passaggio, i titoli di trasporto aereo e il materiale di pubblicità, come anche ogni materiale e attrezzatura utilizzati dall’impresa designata per
 esigenze commerciali e operative.
 
 3. Le normali attrezzature di bordo nonché i prodotti e gli approvvigionamenti a
@@ -346,9 +341,8 @@ Traffico aereo di linea - Acc. con Brunei Darussalam
 
 2. Per l’attività commerciale, si applica il principio della reciprocità. Gli enti competenti di ciascuna Parte accordano l’appoggio necessario per il buon funzionamento delle rappresentanze dell’impresa designata dell’altra Parte.
 3. In particolare, ciascuna Parte accorda all’impresa designata dell’altra il diritto di
-vendere titoli di trasporto aereo sul suo territorio, direttamente e, all’arbitrio dell’impresa, per il tramite dei suoi agenti. Ciascuna impresa ha il diritto di vendere
-simili titoli di trasporto aereo e ognuno può acquistarli, in moneta di quel territorio
-o in valute liberamente convertibili di altri Stati.
+vendere titoli di trasporto aereo sul suo territorio, direttamente e, all’arbitrio dell’impresa, per il tramite dei suoi agenti. Ciascuna impresa ha il diritto di vendere simili titoli di trasporto aereo e ognuno può acquistarli, in moneta di quel territorio o
+in valute liberamente convertibili di altri Stati.
 Art. 12
 
 Conversione e trasferimento degli introiti
@@ -479,6 +473,7 @@ Aviazione
 
 In fede di che, i plenipotenziari delle due Parti hanno firmato il presente Accordo.
 Fatto a Berna, il 20 novembre 1992, in doppio esemplare, nelle lingue francese, inglese e malese, i tre testi facendo parimenti fede. In caso di divergenze nell’attuazione, nell’interpretazione o nell’applicazione, prevale il testo inglese.
+
 Per il
 Consiglio federale svizzero:
 
@@ -496,7 +491,8 @@ Traffico aereo di linea - Acc. con Brunei Darussalam
 
 0.748.127.192.00
 
-Allegato
+Allegato7
+Traduzione8
 
 Tavole delle linee
 Tavola I
@@ -517,7 +513,7 @@ Tre punti
 
 Un punto
 
-–
+Due punti
 
 Tavola II
 Linee sulle quali l’impresa designata dal Brunei Darussalam può esercitare servizi
@@ -535,17 +531,35 @@ Darussalam
 
 Tre punti
 
-Un punto
+Punti
 
-Un punto
+Due punti
 in Europa
 
 Note:
-1. Punti intermedi e punti oltre sulle linee specificate possono, secondo quanto conviene alle imprese designate, non essere serviti in occasione di tutti i voli o di taluni
-di essi.
-2. Ciascuna impresa designata può terminare qualsiasi servizio convenuto sul territorio dell’altra Parte.
-3. Ciascuna impresa designata può servire punti intermedi e punti oltre non menzionati nell’Allegato del presente Accordo, a condizione che non siano esercitati diritti
-di traffico fra detti punti e il territorio dell’altra Parte.
+
+7
+8
+
+1.
+
+Punti intermedi e punti oltre sulle linee specificate possono, secondo quanto
+conviene alle imprese designate, non essere serviti in occasione di tutti i voli
+o di taluni di essi.
+
+2.
+
+Ciascuna impresa designata può terminare ogni suo servizio convenuto sul
+territorio dell’altra Parte.
+
+3.
+
+Ciascuna impresa designata può servire punti intermedi e punti oltre non
+menzionati nell’Allegato del presente Accordo, a condizione che non siano
+esercitati diritti di traffico fra detti punti e il territorio dell’altra Parte.
+
+Nuovo testo giusta lo scambio di note del 2 lug. 2001 (RU 2002 3841).
+Dal testo originale inglese.
 
 11
 
