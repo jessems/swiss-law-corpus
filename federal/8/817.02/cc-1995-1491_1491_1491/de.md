@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491"
 title: "Lebensmittelverordnung vom 1. März 1995 (LMV)"
 short: "LMV"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040501-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Lebensmittelverordnung
 817.02
 
 (LMV)
-vom 1. März 1995 (Stand am 27. Januar 2004)
+vom 1. März 1995 (Stand am 29. Juni 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz (LMG) vom 9. Oktober 19921,
@@ -88,33 +88,29 @@ a.
 Lebensmittel, welche in dieser Verordnung unter einer Sachbezeichnung
 umschrieben sind und den entsprechenden Anforderungen genügen;
 
-b.
-
-Mischungen und Zubereitungen aus Lebensmitteln nach Buchstabe a, welche sich von den in dieser Verordnung unter einer Sachbezeichnung
-umschriebenen Lebensmitteln in sensorischer oder ernährungsphysiologischer Hinsicht deutlich unterscheiden.
-
+b.6 Mischungen und Zubereitungen aus Lebensmitteln nach Buchstabe a.
 2 Lebensmittel, welche nicht unter Absatz 1 fallen, bedürfen der Bewilligung durch
 
-das Bundesamt für Gesundheit6 (Bundesamt).
+das Bundesamt für Gesundheit7 (Bundesamt).
 3 Bei der Beurteilung prüft das Bundesamt die Zusammensetzung, den Verwen-
 
 dungszweck und die Kennzeichnung der Lebensmittel nach Absatz 2. Es berücksichtigt dabei internationale Normen und ausländische Gesetzgebungen.
 3bis Die Bewilligung wird nur an Personen mit Wohnsitz oder Geschäftsniederlassung in der Schweiz erteilt. Auswärtige Gesuchstellende müssen in der Schweiz eine
-Vertretung bestellen, welche um die Bewilligung nachzusuchen und die Verantwortung für die Einhaltung der Vorschriften zu übernehmen hat.7
+Vertretung bestellen, welche um die Bewilligung nachzusuchen und die Verantwortung für die Einhaltung der Vorschriften zu übernehmen hat.8
 4 Das Bundesamt kann die Bewilligung davon abhängig machen, dass die Gesuch-
 
 stellenden auf ihre Kosten ein Gutachten vorlegen, das dem aktuellen Stand der
 Wissenschaft entspricht und den Nachweis erbringt, dass das betreffende Produkt
 gesundheitlich unbedenklich und zweckmässig zusammengesetzt ist und die angegebenen Eigenschaften aufweist. Es kann nach Absprache mit den Gesuchstellenden
-auf deren Kosten externe Expertinnen oder Experten beiziehen und weitere Beurteilungsgrundlagen (z.B. einen Analysenbericht) verlangen.8
+auf deren Kosten externe Expertinnen oder Experten beiziehen und weitere Beurteilungsgrundlagen (z.B. einen Analysenbericht) verlangen.9
 5 Das Bundesamt setzt mit der Bewilligung die Sachbezeichnung fest und teilt dem
 
-Lebensmittel eine Bewilligungsnummer zu, die auf der Packung oder Etikette anzugeben ist.9
+Lebensmittel eine Bewilligungsnummer zu, die auf der Packung oder Etikette anzugeben ist.10
 6 Die Bewilligung ist auf maximal 10 Jahre zu befristen. Sie erlischt, wenn das
 
 Lebensmittel in dieser Verordnung unter einer Sachbezeichnung umschrieben wird
 oder nicht vor Ablauf der Bewilligungsfrist ein Gesuch auf Erneuerung eingereicht
-wird.10
+wird.11
 7 Das
 
 Bundesamt kann die Bewilligung widerrufen, wenn die Voraussetzungen,
@@ -123,13 +119,15 @@ der Fall, wenn auf Grund neuer wissenschaftlicher Erkenntnisse eine Gesundheits-
 
 6
 7
-
 8
+
 9
 10
+11
 
 2
 
+Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108). Fassung gemäss Ziff. I
 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 573). Siehe auch Abs. 7
@@ -145,12 +143,15 @@ Lebensmittelverordnung
 
 817.02
 
-gefährdung oder eine Täuschung der Konsumentinnen und Konsumenten nicht ausgeschlossen werden kann.11
+gefährdung oder eine Täuschung der Konsumentinnen und Konsumenten nicht ausgeschlossen werden kann.12
 8 Das
 
 Bundesamt veröffentlicht im Schweizerischen Handelsamtsblatt periodisch
-eine Liste der bewilligten Lebensmittel.12
+eine Liste der bewilligten Lebensmittel.13
 
+9 Ein nach Absatz 2 bewilligtes Lebensmittel darf als Zutat in einem zusammenge-
+
+setzten Lebensmittel nach Absatz 1 Buchstabe b eingesetzt werden. Die Bewilligungsauflagen gelten für das zusammengesetzte Lebensmittel sinngemäss.14
 Art. 4
 
 Markttests
@@ -185,8 +186,9 @@ Zur Erhaltung oder Verbesserung des Nährwertes sowie aus Gründen der Volksgesu
 Vitamine und Mineralstoffe zugesetzt werden. Das Eidgenössische Departement des
 Innern (EDI) regelt in einer Verordnung (Anhang 1):
 
-11
 12
+13
+14
 
 a.
 
@@ -204,6 +206,7 @@ Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
+Eingefügt durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
 
 3
 
@@ -261,9 +264,9 @@ durch Umwelteinflüsse hineingelangen oder durch chemische und biologische Vorg�
 und legt Höchstkonzentrationen fest. Es kann die Verwendung bestimmter Tierarzneimittel bei Tieren, die der Lebensmittelgewinnung dienen, verbieten, wenn nach
 den aktuellen Erkenntnissen der Wissenschaft nicht ausgeschlossen werden kann,
 dass die von diesen Tieren gewonnenen Lebensmittel die menschliche Gesundheit
-gefährden.13
+gefährden.15
 
-13
+15
 
 4
 
@@ -292,9 +295,9 @@ die Höchstwerte für Mikroorganismen bei Lebensmitteln;
 
 c.
 
-die Nachweisverfahren zur Bestimmung der Werte nach Buchstabe b.14
+die Nachweisverfahren zur Bestimmung der Werte nach Buchstabe b.16
 
-3 ...15
+3 ...17
 
 3. Kapitel:
 Verfahren zur Herstellung und Behandlung von Lebensmitteln
@@ -340,8 +343,8 @@ Kühlung
 nismen erwarten lassen (leichtverderbliche Lebensmittel), müssen nach der Gewinnung, Herstellung oder Zubereitung so schnell wie möglich auf 5 °C oder weniger
 abgekühlt und bis zur Abgabe an die Konsumentinnen oder Konsumenten bei dieser
 Temperatur gehalten werden.
-14
-15
+16
+17
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 Aufgehoben durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
@@ -365,16 +368,16 @@ für bestimmte Produkte.
 
 Art. 13
 
-Thermisation, Wärmebehandlung16
+Thermisation, Wärmebehandlung18
 
 1 Lebensmittel, die sich dazu eignen, können thermisiert, pasteurisiert, ultrahoch-
 
-erhitzt oder sterilisiert werden.17 Diese Verfahren sind so anzuwenden, dass die
+erhitzt oder sterilisiert werden.19 Diese Verfahren sind so anzuwenden, dass die
 stoffliche Zusammensetzung sowie die physikalischen, ernährungsphysiologischen
 und sensorischen Eigenschaften der Lebensmittel möglichst wenig verändert werden.
 2 Lebensmittel gelten als:
 
-a.18 thermisiert, wenn sie auf 57 bis 68 °C erwärmt und während mindestens
+a.20 thermisiert, wenn sie auf 57 bis 68 °C erwärmt und während mindestens
 15 Sekunden bei dieser Temperatur gehalten werden;
 b.
 
@@ -383,9 +386,9 @@ höheren Temperaturen so lange gehalten werden, bis alle vegetativen pathogenen 
 
 c.
 
-... 19
+... 21
 
-d.20
+d.22
 
 ultrahocherhitzt (UHT), wenn sie während einigen Sekunden auf Temperaturen von 135–155°C erhitzt werden und dadurch alle wachstumsfähigen Mikroorganismen und Sporen eliminiert werden;
 
@@ -399,14 +402,24 @@ weder mikrobiell noch enzymatisch verderben kann.
 
 bleiben die produktespezifischen Vorschriften in den besonderen
 Bestimmungen.
+Art. 14
 
-16
-17
+Andere physikalische Behandlungen
+
+1 Der Bewilligung durch das Bundesamt bedarf die Behandlung von Lebensmitteln
+
+mit:
+a.
+
 18
 19
 20
+21
+22
 
 6
+
+ionisierenden Strahlen;
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
@@ -420,20 +433,9 @@ Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelverordnung
 
-Art. 14
+b.
 
 817.02
-
-Andere physikalische Behandlungen
-
-1 Der Bewilligung durch das Bundesamt bedarf die Behandlung von Lebensmitteln
-
-mit:
-a.
-
-ionisierenden Strahlen;
-
-b.
 
 neuen physikalischen Verfahren, welche die physiologischen Eigenschaften
 oder die stoffliche Zusammensetzung der betreffenden Lebensmittel nachweisbar ändern.
@@ -453,10 +455,10 @@ b.
 
 c.
 
-5 MeV in den übrigen Fällen.21
+5 MeV in den übrigen Fällen.23
 
 2 Die Bewilligung wird erteilt, wenn eine Gesundheitsgefährdung nach dem aktuellen Stand der Wissenschaft ausgeschlossen werden kann. Sie ist auf maximal 10 Jahre zu befristen. Sie erlischt, wenn nicht vor Ablauf der Bewilligungsfrist ein Gesuch
-auf Erneuerung eingereicht wird.22
+auf Erneuerung eingereicht wird.24
 3 Die Bewilligungen werden vom Bundesamt im Schweizerischen Handelsamtsblatt
 
 periodisch publiziert.
@@ -474,13 +476,20 @@ Rekombination nicht möglich ist.
 
 Zusatzstoffe und Verarbeitungshilfsstoffe, die Organismen nach
 Absatz 1 sind, enthalten oder daraus gewonnen wurden und zur Abgabe an Konsumentinnen oder Konsumenten bestimmt sind, bedürfen der Bewilligung durch das
-Bundesamt. Es leitet und koordiniert das Bewilligungsverfahren unter Berücksichtigung der Freisetzungsverordnung vom 25. August 199923, wenn es sich um Lebensmittel, Zusatzstoffe und Verarbeitungshilfsstoffe handelt, die GVO sind oder solche
-enthalten.24
+Bundesamt. Es leitet und koordiniert das Bewilligungsverfahren unter Berücksichtigung der Freisetzungsverordnung vom 25. August 199925, wenn es sich um Lebensmittel, Zusatzstoffe und Verarbeitungshilfsstoffe handelt, die GVO sind oder solche
+enthalten.26
 
-21
-22
+3 Die Bewilligung wird erteilt, wenn:
+
+a.
+
 23
 24
+25
+26
+
+nach dem aktuellen Stand der Wissenschaft eine Gesundheitsgefährdung
+ausgeschlossen werden kann;
 
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
@@ -496,13 +505,6 @@ in Kraft seit 1. Nov. 1999 (SR 814.911).
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-3 Die Bewilligung wird erteilt, wenn:
-
-a.
-
-nach dem aktuellen Stand der Wissenschaft eine Gesundheitsgefährdung
-ausgeschlossen werden kann;
-
 b.
 
 bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen, die GVO
@@ -512,10 +514,10 @@ Verordnung diejenigen nach der Freisetzungsverordnung erfüllt sind;
 c.
 
 bei Erzeugnissen, die aus GVO gewonnen wurden, die Voraussetzungen
-nach dem Umweltschutzgesetz vom 7. Oktober 198325, dem Epidemiengesetz vom 18. Dezember 197026, dem Landwirtschaftsgesetz vom 29. April
-199827 sowie dem Tierseuchengesetz vom 1. Juli 196628 und dem Tierschutzgesetz vom 9. März 197829 erfüllt sind.30
+nach dem Umweltschutzgesetz vom 7. Oktober 198327, dem Epidemiengesetz vom 18. Dezember 197028, dem Landwirtschaftsgesetz vom 29. April
+199829 sowie dem Tierseuchengesetz vom 1. Juli 196630 und dem Tierschutzgesetz vom 9. März 197831 erfüllt sind.32
 
-4 Das EDI regelt in einer Verordnung das Bewilligungsverfahren.31
+4 Das EDI regelt in einer Verordnung das Bewilligungsverfahren.33
 
 Art. 16
 
@@ -543,14 +545,18 @@ Hygiene
 portieren und Abgeben sowie beim Umgang mit Lebensmitteln müssen alle nötigen
 Massnahmen getroffen werden, damit das Lebensmittel hygienisch einwandfrei
 bleibt und bezüglich Geruch, Geschmack oder sonstiger Beschaffenheit nicht nachteilig verändert wird.
+2 Die im Umgang mit Lebensmitteln verwendeten Gefässe, Apparate, Werkzeuge,
 
-25
-26
+Packmaterialien, Transportmittel usw. sowie die zur Lebensmittelherstellung, zur
+Aufbewahrung und zum Verkauf bestimmten Räume müssen hygienisch und in
+gutem Zustand gehalten werden.
 27
 28
 29
 30
 31
+32
+33
 
 8
 
@@ -568,11 +574,6 @@ Lebensmittelverordnung
 
 817.02
 
-2 Die im Umgang mit Lebensmitteln verwendeten Gefässe, Apparate, Werkzeuge,
-
-Packmaterialien, Transportmittel usw. sowie die zur Lebensmittelherstellung, zur
-Aufbewahrung und zum Verkauf bestimmten Räume müssen hygienisch und in
-gutem Zustand gehalten werden.
 3 Zur
 
 Sicherstellung der Lebensmittelhygiene sind die für die Sicherheit der
@@ -621,18 +622,20 @@ a.
 
 Angaben über Wirkungen oder Eigenschaften eines Lebensmittels, die dieses nach dem aktuellen Stand der Wissenschaft gar nicht besitzt oder die
 wissenschaftlich nicht hinreichend gesichert sind;
-9
 
-817.02
 b.
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Angaben, mit denen zu verstehen gegeben wird, dass ein Lebensmittel
 besondere Eigenschaften besitzt, obwohl alle vergleichbaren Lebensmittel
 dieselben Eigenschaften besitzen;
 
-c. 32 Hinweise irgendwelcher Art, die einem Lebensmittel Eigenschaften der
+9
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+c. 34 Hinweise irgendwelcher Art, die einem Lebensmittel Eigenschaften der
 Vorbeugung, Behandlung oder Heilung einer menschlichen Krankheit oder
 als Schlankheitsmittel zuschreiben oder die den Eindruck entstehen lassen,
 dass solche Eigenschaften vorhanden sind; erlaubt sind Hinweise auf die
@@ -654,11 +657,11 @@ bei alkoholischen Getränken: Angaben, die sich in irgendeiner Weise auf die
 Gesundheit beziehen, wie «stärkend», «kräftigend», «energiespendend»,
 «für Ihre Gesundheit» oder «tonisch»;
 
-g.33 Angaben oder Aufmachungen irgendwelcher Art, die zu Verwechslungen
+g.35 Angaben oder Aufmachungen irgendwelcher Art, die zu Verwechslungen
 mit Bezeichnungen führen können, die nach der GUB/GGA-Verordnung
-vom 28. Mai 199734, nach einer analogen kantonalen Gesetzgebung oder
+vom 28. Mai 199736, nach einer analogen kantonalen Gesetzgebung oder
 nach einem Staatsvertrag mit der Schweiz geschützt sind;
-h.35 bei bewilligungspflichtigen Produkten: werberische Hinweise auf die durch
+h.37 bei bewilligungspflichtigen Produkten: werberische Hinweise auf die durch
 das Bundesamt erteilte Bewilligung.
 2 Absatz 1 gilt auch für die Werbung.
 
@@ -674,15 +677,20 @@ Lebensmittels oder den für seine Herstellung verwendeten Rohstoffen zu entsprec
 in der Definition der einzelnen Lebensmittel verwendete Bezeichnung; dabei gilt:
 a.
 
-32
-33
-34
-35
-
-10
-
 Wenn nur eine Produktegattung (z. B. «Backwaren») definiert wird, kann
 die für das betreffende Produkt verkehrsübliche Bezeichnung (z. B. «Nussgipfel») verwendet werden.
+
+b.38 Wenn ein definiertes Lebensmittel ausschliesslich aus Zutaten einer
+bestimmten Art oder Sorte besteht, kann eine Bezeichnung verwendet werden, welche das Lebensmittel charakterisiert und aus der die verwendete Art
+oder Sorte erkennbar ist (z. B. «Traubensaft», «Williams»).
+
+34
+35
+36
+37
+38
+
+10
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
@@ -691,17 +699,15 @@ der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
 SR 910.12
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 
 Lebensmittelverordnung
 
-817.02
-
-b.36 Wenn ein definiertes Lebensmittel ausschliesslich aus Zutaten einer
-bestimmten Art oder Sorte besteht, kann eine Bezeichnung verwendet werden, welche das Lebensmittel charakterisiert und aus der die verwendete Art
-oder Sorte erkennbar ist (z. B. «Traubensaft», «Williams»).
 c.
 
-... 37
+817.02
+
+... 39
 
 3 Als
 
@@ -709,12 +715,12 @@ Sachbezeichnung bei Mischungen und Zubereitungen aus Lebensmitteln
 (Art. 3 Abs. 1 Bst. b) gilt die verkehrsübliche Bezeichnung oder eine Beschreibung
 des Lebensmittels und, falls erforderlich, seiner Verwendung.
 
-3bis Eine nach der GUB/GGA-Verordnung vom 28. Mai 199738 geschützte
+3bis Eine nach der GUB/GGA-Verordnung vom 28. Mai 199740 geschützte
 Ursprungsbezeichnung, eine geschützte geografische Angabe oder eine auf Grund
 eines Staatsvertrags mit der Schweiz geschützte analoge Bezeichnung oder Angabe
 kann die Sachbezeichnung ersetzen. Die Sachbezeichnungen von Fleisch und
 Fleischerzeugnissen richten sich nach Artikel 123, diejenigen von Wein nach den
-Artikeln 366 und 372. 39
+Artikeln 366 und 372. 41
 4 Eine
 
 Hersteller- oder Handelsmarke oder ein Phantasiename kann die Sachbezeichnung nicht ersetzen.
@@ -723,7 +729,7 @@ Hersteller- oder Handelsmarke oder ein Phantasiename kann die Sachbezeichnung ni
 
 wie «-Façon», «-Typ», «-Genre» im Zusammenhang mit der
 Sachbezeichnung sind verboten.
-Art. 20a40
+Art. 20a42
 
 Mengenmässige Angaben von Zutaten
 
@@ -744,11 +750,10 @@ auf der Etikette oder Packung durch Worte, Bilder oder grafische Darstellungen h
 
 2 Absatz 1 gilt nicht:
 
-36
-37
-38
 39
 40
+41
+42
 
 a.
 
@@ -758,7 +763,17 @@ b.
 
 für Zutaten, die in kleinen Mengen zur Geschmacksgebung verwendet werden (z. B. Gewürze oder deren Extrakte);
 
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+c.
+
+in den Fällen, in denen auf Grund anderer Vorschriften dieser Verordnung
+auf das Vorhandensein von Süssungsmitteln, Alkohol, Coffein, Chinin, Kohlensäure oder Zucker hingewiesen werden muss (z. B. «mit Zucker und Süssungsmitteln», «alkoholhaltig», «kohlensäurehaltig», «gezuckert»);
+
+d.
+
+für Zutaten, deren Mengen nach einer andern Vorschrift dieser Verordnung
+angegeben werden müssen (z. B. Fruchtsaftanteil in Tafelgetränken nach
+Art. 245);
+
 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
 SR 910.12
 Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Fassung gemäss Ziff. I
@@ -772,17 +787,6 @@ Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-c.
-
-in den Fällen, in denen auf Grund anderer Vorschriften dieser Verordnung
-auf das Vorhandensein von Süssungsmitteln, Alkohol, Coffein, Chinin, Kohlensäure oder Zucker hingewiesen werden muss (z. B. «mit Zucker und Süssungsmitteln», «alkoholhaltig», «kohlensäurehaltig», «gezuckert»);
-
-d.
-
-für Zutaten, deren Mengen nach einer andern Vorschrift dieser Verordnung
-angegeben werden müssen (z. B. Fruchtsaftanteil in Tafelgetränken nach
-Art. 245);
-
 e.
 
 für Zutaten, die, obwohl sie in der Sachbezeichnung genannt sind, für die
@@ -792,7 +796,7 @@ Lebensmittels nicht wesentlich sind oder es nicht von ähnlichen Lebensmitteln u
 
 f.
 
-für Vitamine, Mineralstoffe oder andere essenzielle oder physiologisch nützliche Stoffe in Fällen, in denen diese im Rahmen der Nährwertkennzeichnung (Art. 36) angegeben sind.41
+für Vitamine, Mineralstoffe oder andere essenzielle oder physiologisch nützliche Stoffe in Fällen, in denen diese im Rahmen der Nährwertkennzeichnung (Art. 36) angegeben sind.43
 
 3 Die Menge der Zutaten ist in Massenprozenten anzugeben. Massgebend ist der
 
@@ -803,7 +807,7 @@ Bei Lebensmitteln, denen durch Hitzebehandlung oder in anderer Weise
 Wasser entzogen wurde, ist die Menge der verarbeiteten Zutaten in Massenprozent, bezogen auf das Endprodukt, anzugeben. Übersteigt die Menge
 einer solchen Zutat oder die in der Kennzeichnung anzugebende Gesamtmenge aller Zutaten 100 Massenprozent, so ist stattdessen das Gewicht der
 für die Herstellung von 100 g des Endproduktes verwendeten Zutaten
-anzugeben.42
+anzugeben.44
 
 b.
 
@@ -823,22 +827,7 @@ ihrem Massenanteil am genussfertigen Lebensmittel angegeben werden.
 4 Die Angabe hat in der Sachbezeichnung, in ihrer unmittelbaren Nähe oder im Ver-
 
 zeichnis der Zutaten bei der betreffenden Zutat zu erfolgen.
-
-41
-42
-
-12
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit
-1. Mai 2004 (AS 2004 457).
-
-Lebensmittelverordnung
-
-Art. 20b43
-
-817.02
+Art. 20b45
 
 Aromatisierte Lebensmittel
 
@@ -849,7 +838,24 @@ Hinweis «mit X-Aroma» oder «mit X-Geschmack» lauten (z. B. «mit ErdbeerArom
 2 Bei Zusätzen nach Absatz 1 sind Abbildungen nicht erlaubt. Vorbehalten bleiben
 
 produktspezifische Vorschriften in den besonderen Bestimmungen dieser Verordnung.
+43
+44
+45
+
+12
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit
+1. Mai 2004 (AS 2004 457).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+Lebensmittelverordnung
+
 Art. 21
+
+817.02
 
 Kennzeichnung der Lebensmittel
 
@@ -874,13 +880,13 @@ Angaben bei vorverpackten Lebensmitteln
 
 solche Weise in Verkaufseinheiten abgemessen und abgepackt werden, dass der
 Packungsinhalt nicht verändert werden kann, ohne dass die Packung geöffnet oder
-abgeändert wird (vorverpackte Lebensmittel), müssen bei der Abgabe an die Konsumentinnen oder Konsumenten auf den Packungen oder Etiketten folgende Angaben aufweisen:44
+abgeändert wird (vorverpackte Lebensmittel), müssen bei der Abgabe an die Konsumentinnen oder Konsumenten auf den Packungen oder Etiketten folgende Angaben aufweisen:46
 a.
 
 die Sachbezeichnung (Art. 20); sie kann unterbleiben, wenn die Natur, Art,
 Sorte, Gattung und Beschaffenheit des betreffenden Lebensmittels ohne weiteres erkennbar ist;
 
-b.45 das Verzeichnis der Zutaten (Art. 28);
+b.47 das Verzeichnis der Zutaten (Art. 28);
 c.
 
 die Datierung (Art. 25 und 26);
@@ -890,45 +896,44 @@ d.
 den Namen oder die Firma sowie die Adresse derjenigen Person, welche
 Lebensmittel herstellt oder importiert oder abpackt bzw. abfüllt oder verkauft;
 
-e.46 das Produktionsland (Art. 22a), sofern dieses nicht aus der Sachbezeichnung
+e.48 das Produktionsland (Art. 22a), sofern dieses nicht aus der Sachbezeichnung
 oder aus der Adresse nach Buchstabe d ersichtlich ist;
-
-43
-44
-45
-46
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-
-13
-
-817.02
 f.
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 «alkoholhaltig» bei alkoholhaltigen Nahrungsmitteln mit einem Ethylalkoholgehalt von mehr als 0,5 Massenprozent;
 
-g.47 den Alkoholgehalt bei Getränken mit einem Ethylalkoholgehalt von mehr als
+g.49 den Alkoholgehalt bei Getränken mit einem Ethylalkoholgehalt von mehr als
 0,5 Volumenprozent, ergänzt durch das Symbol «% vol»; der tatsächliche
 Gehalt darf vom angegebenen Gehalt nach oben und nach unten höchstens
 um 0,5 Volumenprozent abweichen; vorbehalten bleibt Artikel 22c;
 h.
 
+46
+47
+48
+49
+
 einen Hinweis auf den physikalischen Zustand des Lebensmittels oder über
 die besondere Behandlung, die es erfahren hat (z. B. pulverförmig, gefriergetrocknet, konzentriert, geräuchert, pasteurisiert), sofern die Unterlassung
 einer solchen Angabe zu einer Täuschung führen könnte;
 
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+13
+
+817.02
 i.
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 «mit ionisierenden Strahlen behandelt» oder «bestrahlt» bei entsprechender
 Behandlung des Lebensmittels (Art. 14);
 
-k.48 einen Hinweis nach Artikel 22b bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen, die gentechnisch veränderte Organismen sind, solche
+k.50 einen Hinweis nach Artikel 22b bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen, die gentechnisch veränderte Organismen sind, solche
 enthalten oder daraus gewonnen wurden;
 l.
 
@@ -938,12 +943,12 @@ bestimmungsgemäss verwendet werden kann;
 m. das Warenlos (Art. 27);
 n.
 
-...49
+...51
 
 2 Rückverdünnte Lebensmittel müssen als solche gekennzeichnet werden.
 3 Lebensmittel, die nach Artikel 12 kühl gehalten werden müssen, sind mit einer
 
-Angabe über die Aufbewahrungstemperatur zu versehen.50
+Angabe über die Aufbewahrungstemperatur zu versehen.52
 4 Bei tiefgekühlten Lebensmitteln sind die in Absatz 1 vorgeschriebenen Angaben
 
 zu ergänzen durch:
@@ -971,24 +976,6 @@ m verzichtet werden.
 einer neuen Packung zusammengefasst sind) kann auf die nach dieser Verordnung
 geforderten Angaben auf der äusseren Packung verzichtet werden, wenn:
 
-47
-48
-49
-50
-
-14
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 14. Juni 1999 (AS 1999 1848).
-Aufgehoben durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
-
 a.
 
 die Angaben auf den darin enthaltenen Einzelpackungen angebracht sind;
@@ -997,20 +984,39 @@ und
 b.
 
 die Angaben von aussen für die Konsumentinnen und Konsumenten lesbar
-sind oder über sie am Verkaufspunkt auf andere Weise informiert wird.51
+sind oder über sie am Verkaufspunkt auf andere Weise informiert wird.53
 
 6 Bei Lebensmitteln, die an gemeinschaftliche Einrichtungen wie Gaststätten, Kran-
 
 kenhäuser oder Kantinen abgegeben werden, können die Angaben nach Absatz 1
 Buchstaben b, e–l und n auch auf einem Geschäftspapier, welches den Lieferschein,
 die Rechnung oder die Sendung begleitet, erfolgen.
+
+50
+51
+52
+53
+
+14
+
+Fassung gemäss Ziff. I der V vom 14. Juni 1999 (AS 1999 1848).
+Aufgehoben durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Fassung gemäss Ziff. I
+der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
+
+Lebensmittelverordnung
+
+817.02
+
 7 Bezüglich der Mengenangaben sind die Vorschriften der Deklarationsverordnung
 
-vom 15. Juli 197052 anwendbar.53
+vom 15. Juli 197054 anwendbar.55
 8 Vorbehalten bleiben produktespezifische Vorschriften in den besonderen Bestim-
 
-mungen.54
-Art. 22a55
+mungen.56
+Art. 22a57
 
 Produktionsland
 
@@ -1057,16 +1063,21 @@ Lebensmittel, die hier ausschliesslich aus Erzeugnissen nach den Buchstaben a–
 wenn es in einer Weise bearbeitet worden ist, dass es hier seine charakteristischen
 Eigenschaften oder eine neue Sachbezeichnung gemäss dieser Verordnung erhalten
 hat.
+4 Besteht die Gefahr, dass die Konsumentinnen oder Konsumenten aufgrund der
 
-51
-52
+Angabe des Produktionslandes des Lebensmittels getäuscht werden könnten über
+das Produktionsland wesentlicher Rohstoffe oder Zutaten des betreffenden Lebensmittels, so ist anzugeben, aus welchen Ländern diese Rohstoffe oder Zutaten stammen.
+5 Das EDI bezeichnet in einer Verordnung abschliessend diejenigen Lebensmittel,
 
-53
+bei denen Zusatzangaben nach Absatz 4 anzubringen sind. Es legt die Einzelheiten
+der Kennzeichnung fest. Es hört vor dem Erlass und vor der Änderung dieser Verordnung die betroffenen Bundesbehörden, die interessierten Kreise und die Konsumentenorganisationen an.
+
 54
-55
 
-Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Fassung gemäss Ziff. I
-der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
+55
+56
+57
+
 [AS 1970 937, 1972 1723 2742, 1978 2074, 1986 1924, 1995 1491 Art. 440 Ziff. 3.
 AS 1998 1614 Art. 32]. Siehe heute die Deklarationsverordnung vom 8. Juni 1998
 (SR 941.281).
@@ -1080,14 +1091,6 @@ Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-4 Besteht die Gefahr, dass die Konsumentinnen oder Konsumenten aufgrund der
-
-Angabe des Produktionslandes des Lebensmittels getäuscht werden könnten über
-das Produktionsland wesentlicher Rohstoffe oder Zutaten des betreffenden Lebensmittels, so ist anzugeben, aus welchen Ländern diese Rohstoffe oder Zutaten stammen.
-5 Das EDI bezeichnet in einer Verordnung abschliessend diejenigen Lebensmittel,
-
-bei denen Zusatzangaben nach Absatz 4 anzubringen sind. Es legt die Einzelheiten
-der Kennzeichnung fest. Es hört vor dem Erlass und vor der Änderung dieser Verordnung die betroffenen Bundesbehörden, die interessierten Kreise und die Konsumentenorganisationen an.
 6 Für Lebensmittel, die in anderen Ländern als der Schweiz produziert wurden, gel-
 
 ten die Absätze 1–5 sinngemäss.
@@ -1097,7 +1100,7 @@ einem Lebensmittel aufgrund der Absätze 1–3 kein bestimmtes Produktionsland z
 Zutaten stammen, nicht eindeutig bestimmen, ist der kleinste geographische Raum
 anzugeben, aus dem das Lebensmittel, die Rohstoffe oder die Zutaten stammen
 (z. B. Schnittsalat aus der Europäischen Union, Fisch aus der Ostsee).
-Art. 22b56
+Art. 22b58
 
 Gentechnisch veränderte Organismen und daraus gewonnene
 Erzeugnisse
@@ -1105,7 +1108,7 @@ Erzeugnisse
 1 Lebensmittel, Zusatzstoffe und Stoffe nach Artikel 6, die gentechnisch veränderte
 
 Organismen sind, solche enthalten oder daraus gewonnen wurden, sind mit dem
-Hinweis «aus gentechnisch verändertem X hergestellt»57 oder «aus genetisch verändertem X hergestellt» zu kennzeichnen.
+Hinweis «aus gentechnisch verändertem X hergestellt»59 oder «aus genetisch verändertem X hergestellt» zu kennzeichnen.
 2 Verarbeitungshilfsstoffe, die als solche abgegeben werden und gentechnisch ver-
 
 änderte Organismen sind, solche enthalten oder daraus gewonnen wurden, sind mit
@@ -1113,7 +1116,7 @@ dem Hinweis «aus gentechnisch verändertem X hergestellt» oder «aus genetisch
 3 Lebensmittel,
 
 die gentechnisch veränderte Mikroorganismen enthalten, die zu
-technologischen Zwecken eingesetzt werden, sind mit dem Hinweis «mit gentechnisch veränderten Y hergestellt»58 oder «mit genetisch veränderten Y hergestellt» zu
+technologischen Zwecken eingesetzt werden, sind mit dem Hinweis «mit gentechnisch veränderten Y hergestellt»60 oder «mit genetisch veränderten Y hergestellt» zu
 kennzeichnen. Werden die Mikroorganismen als solche abgegeben, so sind sie mit
 dem Hinweis «gentechnisch verändert» oder «genetisch verändert» zu kennzeichnen.
 4 Der Hinweis ist im Verzeichnis der Zutaten in Klammern direkt hinter der betref-
@@ -1121,22 +1124,6 @@ dem Hinweis «gentechnisch verändert» oder «genetisch verändert» zu kennzei
 fenden Zutat, dem betreffenden Stoff oder dem betreffenden Mikroorganismus
 anzubringen. Falls kein Verzeichnis der Zutaten vorhanden ist, ist der Hinweis bei
 der Sachbezeichnung aufzuführen.
-
-56
-57
-58
-
-16
-
-Eingefügt durch Ziff. I der V vom 14. Juni 1999 (AS 1999 1848). Siehe auch die SchlB
-dieser Änd. am Ende dieses Textes.
-X = Name des gentechnisch veränderten Organismus
-Y = Namen der gentechnisch veränderten Mikroorganismen
-
-Lebensmittelverordnung
-
-817.02
-
 5 Ist eine Zutat oder ein Stoff im Verzeichnis der Zutaten oder in der Sachbezeich-
 
 nung bereits als aus X hergestellt aufgeführt, kann der Hinweis zu «gentechnisch
@@ -1150,9 +1137,23 @@ gleicher Schriftgrösse angebracht werden wie das Verzeichnis der Zutaten.
 
 a.
 
+58
+59
+60
+
+16
+
 bei Lebensmitteln, wenn keine Zutat im Umfang von mehr als 1 Massenprozent aus gentechnisch veränderten Organismen (ausgenommen Mikroorganismen nach Abs. 3) besteht, zusammengesetzt oder hergestellt ist; oder
+Eingefügt durch Ziff. I der V vom 14. Juni 1999 (AS 1999 1848). Siehe auch die SchlB
+dieser Änd. am Ende dieses Textes.
+X = Name des gentechnisch veränderten Organismus
+Y = Namen der gentechnisch veränderten Mikroorganismen
+
+Lebensmittelverordnung
 
 b.
+
+817.02
 
 bei Lebensmitteln, Zusatzstoffen, Stoffen nach Absatz 1 und Verarbeitungshilfsstoffen nach Absatz 2, wenn sie vom Organismus abgetrennt, gereinigt
 und chemisch definierbar sind.
@@ -1167,32 +1168,47 @@ anhand einer lückenlosen Dokumentation belegt werden kann, dass:
 1. das Lebensmittel oder die für das Lebensmittel verwendeten Zutaten,
 Stoffe, Verarbeitungsshilfsstoffe oder Mikroorganismen nach den
 Absätzen 1–3 nicht aus gentechnisch veränderten Organismen stammen,
-2.59 bei der Produktion des Lebensmittels keine gentechnisch veränderten
+2.61 bei der Produktion des Lebensmittels keine gentechnisch veränderten
 Organismen verwendet wurden; davon ausgenommen sind Tierarzneimittel;
 
 b.
 
 eine der beiden Voraussetzungen nach Absatz 7 erfüllt ist; und
 
-c.60
-
-gleichartige Lebensmittel, Zusatzstoffe, Stoffe, Verarbeitungshilfsstoffe oder
+c.62 gleichartige Lebensmittel, Zusatzstoffe, Stoffe, Verarbeitungshilfsstoffe oder
 Mikroorganismen nach den Absätzen 1–3:
 1. nach Artikel 15 Absatz 2 bewilligt worden sind, oder
 2. nach schweizerischem Recht mit landwirtschaftlichen Hilfsstoffen oder
 Ausgangsprodukten produziert werden dürfen, die gentechnisch veränderte Organismen sind, solche enthalten oder daraus gewonnen wurden.
-
 9 Andere Hinweise als die Hinweise nach den Absätzen 1–3, 5, 6 oder 8 sind nicht
 
-zulässig.61
+zulässig.63
+Art. 22c64
 
-59
-60
+Süsse alkoholhaltige Getränke
+
+Auf den Packungen oder Etiketten süsser alkoholhaltiger Getränke mit beliebiger
+Zusammensetzung und einem Alkoholgehalt über 0,5 Volumenprozent, die organoleptisch mit alkoholfreien Süssgetränken wie Limonaden, Tafelgetränken, Nektaren,
+Fruchtsäften oder Eistee verwechselt werden können (z. B. «Alcopops»), sind folgende Hinweise anzubringen:
+
 61
+62
+63
+64
+
+a.
+
+«alkoholhaltiges Süssgetränk»;
+
+b.
+
+«enthält x % vol Alkohol».
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
@@ -1203,22 +1219,7 @@ Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Art. 22c62
-
-Süsse alkoholhaltige Getränke
-
-Auf den Packungen oder Etiketten süsser alkoholhaltiger Getränke mit beliebiger
-Zusammensetzung und einem Alkoholgehalt über 0,5 Volumenprozent, die organoleptisch mit alkoholfreien Süssgetränken wie Limonaden, Tafelgetränken, Nektaren,
-Fruchtsäften oder Eistee verwechselt werden können (z. B. «Alcopops»), sind folgende Hinweise anzubringen:
-a.
-
-«alkoholhaltiges Süssgetränk»;
-
-b.
-
-«enthält x % vol Alkohol».
-
-Art. 2363
+Art. 2365
 
 Angaben bei offen angebotenen Lebensmitteln
 
@@ -1251,28 +1252,8 @@ Buchstabe b die betroffenen Bundesbehörden, die interessierten Kreise und die
 Konsumentenorganisationen an.
 6 Bezüglich der Mengenangaben sind die Vorschriften der Deklarationsverordnung
 
-vom 15. Juli 197064 anwendbar.
-Art. 2465
-
-62
-63
-64
-
-65
-
-18
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-[AS 1970 937, 1972 1723 2742, 1978 2074, 1986 1924, 1995 1491 Art. 440 Ziff. 3.
-AS 1998 1614 Art. 32]. Siehe heute die Deklarationsverordnung vom 8. Juni 1998
-(SR 941.281).
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
+vom 15. Juli 197066 anwendbar.
+Art. 2467
 
 2. Abschnitt: Datierung
 Art. 25
@@ -1290,7 +1271,25 @@ Konsumentinnen oder Konsumenten abgegeben werden.
 3 Auf vorverpackten Lebensmitteln muss das Mindesthaltbarkeitsdatum angegeben
 
 werden. Bei vorverpackten Lebensmitteln, die nach Artikel 12 kühl gehalten werden
-müssen, ist an Stelle des Mindesthaltbarkeitsdatums das Verbrauchsdatum anzugeben.66
+
+65
+66
+
+67
+
+18
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+[AS 1970 937, 1972 1723 2742, 1978 2074, 1986 1924, 1995 1491 Art. 440 Ziff. 3.
+AS 1998 1614 Art. 32]. Siehe heute die Deklarationsverordnung vom 8. Juni 1998
+(SR 941.281).
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+
+Lebensmittelverordnung
+
+817.02
+
+müssen, ist an Stelle des Mindesthaltbarkeitsdatums das Verbrauchsdatum anzugeben.68
 4 Die Angabe des Mindesthaltbarkeitsdatums ist nicht erforderlich bei:
 
 a.
@@ -1311,8 +1310,8 @@ d.
 
 Speisesalz;
 
-e.67 Zuckerarten in fester Form;
-f.68 Zuckerwaren, die fast nur aus Zuckerarten mit Aromastoffen und Farbstoffen bestehen;
+e.69 Zuckerarten in fester Form;
+f.70 Zuckerwaren, die fast nur aus Zuckerarten mit Aromastoffen und Farbstoffen bestehen;
 g.
 
 Honig;
@@ -1333,12 +1332,30 @@ werden.
 4bis Bei leichtverderblichem frischem Obst und Gemüse, die nicht geschält,
 geschnitten oder in ähnlicher Weise behandelt worden sind, kann an Stelle des Verbrauchsdatums das Abpackdatum oder das Erntedatum angegeben werden. Diese
 Ausnahmeregelung gilt nicht für Keime von Samen und ähnliche Erzeugnisse
-(Sprossen von Hülsenfrüchten usw.).69
+(Sprossen von Hülsenfrüchten usw.).71
+5 Produktespezifische Vorschriften in den besonderen Bestimmungen bleiben vor-
 
-66
-67
+behalten.
+Art. 26
+
+Angabe der Datierung
+
+1 Die Datierung ist wie folgt anzugeben:
+
 68
 69
+70
+71
+
+a.
+
+für Lebensmittel, die nach Artikel 12 kühl gehalten werden müssen: mit dem
+Verbrauchsdatum, ausgedrückt mit den Worten: «verbrauchen bis ...»;
+
+b.
+
+für die übrigen Lebensmittel: mit dem Mindesthaltbarkeitsdatum, ausgedrückt mit den Worten:
+1. deutsch: «mindestens haltbar bis...», wenn der Tag genannt wird, «mindestens haltbar bis Ende...» in den übrigen Fällen;
 
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
 1. Mai 2002 (AS 2002 573).
@@ -1354,27 +1371,12 @@ Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-5 Produktespezifische Vorschriften in den besonderen Bestimmungen bleiben vor-
+2.
+3.
 
-behalten.
-Art. 26
-
-Angabe der Datierung
-
-1 Die Datierung ist wie folgt anzugeben:
-
-a.
-
-für Lebensmittel, die nach Artikel 12 kühl gehalten werden müssen: mit dem
-Verbrauchsdatum, ausgedrückt mit den Worten: «verbrauchen bis ...»;
-
-b.
-
-für die übrigen Lebensmittel: mit dem Mindesthaltbarkeitsdatum, ausgedrückt mit den Worten:
-1. deutsch: «mindestens haltbar bis...», wenn der Tag genannt wird, «mindestens haltbar bis Ende...» in den übrigen Fällen;
-2. französisch: «à consommer de préférence avant le...» oder «à consommer de préférence jusqu’au...», wenn der Tag genannt wird, «à consommer de préférence avant fin...» in den übrigen Fällen;
-3. italienisch: «da consumare preferibilmente entro il ...», wenn der Tag
-genannt wird, «da consumare preferibilmente entro fine...» in den übrigen Fällen.70
+französisch: «à consommer de préférence avant le...» oder «à consommer de préférence jusqu’au...», wenn der Tag genannt wird, «à consommer de préférence avant fin...» in den übrigen Fällen;
+italienisch: «da consumare preferibilmente entro il ...», wenn der Tag
+genannt wird, «da consumare preferibilmente entro fine...» in den übrigen Fällen.72
 
 2 In Verbindung mit dem Wortlaut von Absatz 1 ist das Datum selbst anzugeben
 
@@ -1408,20 +1410,13 @@ sie gehören, feststellen lässt.
 
 scheide sich deutlich von den anderen Kennzeichnungsangaben. Bei vorverpackten
 Lebensmitteln ist die Bezeichnung auf der Packung, bei nicht vorverpackten
-70
-
-20
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
-
 Lebensmitteln auf dem Behälter oder auf den entsprechenden Geschäftspapieren
 anzubringen.
 4 Die Warenlosbezeichnung ist nicht erforderlich:
+
+72
+
+20
 
 a.
 
@@ -1434,7 +1429,14 @@ b.
 wenn die Lebensmittel an der Verkaufsstelle auf Anfrage der Konsumentinnen oder Konsumenten verpackt oder im Hinblick auf ihre unmittelbare
 Abgabe vorverpackt werden;
 
-c.71 wenn das Mindesthaltbarkeits- oder das Verbrauchsdatum, bzw. das
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+817.02
+
+Lebensmittelverordnung
+
+c.73 wenn das Mindesthaltbarkeits- oder das Verbrauchsdatum, bzw. das
 Abpackdatum oder das Erntedatum in der Kennzeichnung angegeben ist und
 es aus der unverschlüsselten Angabe mindestens des Tages und des Monats
 besteht;
@@ -1445,41 +1447,22 @@ bei Speiseeis-Einzelpackungen; hier genügt die Angabe auf der Sammelpackung.
 4. Abschnitt: Deklaration der Zusammensetzung von Lebensmitteln
 Art. 28
 
-Verzeichnis der Zutaten72
+Verzeichnis der Zutaten74
 
 1 Sämtliche Zutaten müssen mit ihrer Bezeichnung in mengenmässig absteigender
 
 Reihenfolge auf den Packungen oder Etiketten der vorverpackten Lebensmittel
 angegeben werden; ausgenommen sind diejenigen Zusatzstoffe, für welche das EDI
-keine Deklaration vorsieht.73 Phantasie- oder Markennamen dürfen nicht verwendet
+keine Deklaration vorsieht.75 Phantasie- oder Markennamen dürfen nicht verwendet
 werden.
-1bis ...74
+1bis ...76
 2 Massgebend ist der Massenanteil im Zeitpunkt der Verarbeitung. Die Artikel 31
 
 und 32 bleiben vorbehalten.
 3 Bei Obst-, Gemüse- oder Gewürzmischungen und Gewürzzubereitungen können
 
 die Obst-, Gemüse- oder Gewürzarten, die sich in ihrem Massenanteil nicht wesentlich unterscheiden, in einer anderen Reihenfolge aufgezählt werden, wobei im Verzeichnis ein Hinweis wie: «in veränderlichen Massenanteilen...» anzubringen ist.
-
-71
-72
-73
-74
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Aufgehoben durch
-Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004 (AS 2004 457).
-Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-
-21
-
-817.02
 Art. 29
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Deklaration der Zutaten
 
@@ -1499,12 +1482,35 @@ raffinierte Fette
 – die Angabe der spezifischen pflanzlichen oder tierischen Herkunft; diese
 Angabe ist erforderlich, wenn das
 Öl bzw. Fett aus Lebensmitteln nach
+
+73
+74
+75
+76
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Aufgehoben durch
+Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004 (AS 2004 457).
+Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+21
+
+817.02
+
+Zutaten
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Vereinfachte Bezeichnung
+
 Art. 30 Abs. 3 hergestellt worden ist,
 wobei Art. 30 Abs. 4 vorbehalten
 bleibt;
 – «gehärtet», wenn das Öl bzw. Fett
 gehärtet ist.
-
 Mischungen von Mehl aus zwei oder
 mehreren Getreidearten
 
@@ -1552,16 +1558,6 @@ ausmachen
 ergänzt mit einem Hinweis auf Lebensmittel nach Art. 30 Abs. 3, wenn solche
 enthalten sind.
 
-22
-
-817.02
-
-Lebensmittelverordnung
-
-Zutaten
-
-Vereinfachte Bezeichnung
-
 Grundstoffe jeder Art, die für die Herstellung der Kaumasse von Kaugummi
 verwendet werden
 
@@ -1588,6 +1584,16 @@ ausmachen
 
 «kandierte Früchte»
 
+22
+
+817.02
+
+Lebensmittelverordnung
+
+Zutaten
+
+Vereinfachte Bezeichnung
+
 Weine jeder Art
 
 «Wein»
@@ -1610,9 +1616,13 @@ zum Färben
 
 «färbender Gemüsesaft» oder «Gemüsefärbesaft», ergänzt mit einem Hinweis
 auf Lebensmittel nach Art. 30 Abs. 3,
-wenn solche enthalten sind.75
+wenn solche enthalten sind.77
 
-Art. 3076
+3 Wird ein nach Artikel 3 Absatz 2 bewilligtes Lebensmittel als Zutat in einem
+
+zusammengesetzten Lebensmittel nach Artikel 3 Absatz 1 Buchstabe b eingesetzt, so
+ist in der Liste der Zutaten die Bewilligungsnummer nach Artikel 3 Absatz 5 unmittelbar nach der Zutat in Klammer anzugeben.78
+Art. 3079
 
 Deklaration der zusammengesetzten Zutaten
 
@@ -1625,24 +1635,14 @@ wenn unmittelbar danach die Zusammensetzung der Zutat angegeben wird.
 
 Endproduktes, so müssen abweichend von Absatz 1 nur die Zusatzstoffe angegeben
 werden, die im Endprodukt noch technologisch wirksam sind; Absatz 3 bleibt vorbehalten.
-
-75
-76
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-
-23
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 3 Immer
 
 anzugeben sind folgende Lebensmittel, einschliesslich der daraus hergestellten Produkte, und Sulfite:
+
+77
+78
+79
+
 a.
 
 glutenhaltiges Getreide wie Weizen, Roggen, Gerste, Hafer, Dinkel;
@@ -1666,6 +1666,17 @@ Krebstiere;
 f.
 
 Sojabohnen;
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+Eingefügt durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+
+23
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 g.
 
@@ -1705,7 +1716,7 @@ zu werden. In diesem Falle ist in unmittelbarer Nähe des Verzeichnisses der Zut
 darauf hinzuweisen, dass diese im betreffenden Lebensmittel sowohl als einfache
 Zutat wie auch als Zutat einer zusammengesetzten Zutat enthalten sind.
 
-Art. 30a77
+Art. 30a80
 
 Deklaration von unbeabsichtigten Vermischungen
 
@@ -1713,11 +1724,6 @@ Deklaration von unbeabsichtigten Vermischungen
 
 hingewiesen werden, wenn sie unbeabsichtigt in ein anderes Lebensmittel gelangt
 sind, sofern ihr Anteil, bezogen auf das genussfertige Lebensmittel:
-
-77
-
-24
-
 a.
 
 im Falle von Lebensmitteln 1 g pro Kilogramm oder Liter übersteigt oder
@@ -1727,13 +1733,6 @@ b.
 
 im Falle von Sulfiten 10 mg SO2 pro Kilogramm oder Liter übersteigt oder
 übersteigen könnte.
-
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-
-Lebensmittelverordnung
-
-817.02
 
 2 Es muss belegt werden können, dass alle im Rahmen der «Guten Herstellungspra-
 
@@ -1747,7 +1746,18 @@ unmittelbar nach dem Verzeichnis der Zutaten anzubringen.
 
 5 Artikel 30 Absatz 4 gilt sinngemäss.
 
+80
+
+24
+
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+Lebensmittelverordnung
+
 Art. 31
+
+817.02
 
 Deklaration von Wasser und flüchtigen Stoffen
 
@@ -1778,13 +1788,13 @@ können nach ihrem Massenanteil vor dem Eindicken oder vor dem Trocknen angegebe
 
 Wasser zugefügt werden muss, können Zutaten und Zusatzstoffe nach ihrem Massenanteil am genussfertigen Lebensmittel angegeben werden; in diesem Fall muss
 der Liste der Zutaten und Zusatzstoffe ein Hinweis vorausgehen wie: «Zusammensetzung der genussfertigen Zubereitung: ...».
-Art. 3378
+Art. 3381
 
 «vegetarisch», «vegetabil»
 
 Lebensmittel gelten als:
 
-78
+81
 
 a.
 
@@ -1797,15 +1807,6 @@ b.
 «ovo-vegetarisch» oder «ovo-vegetabil», wenn sie keine Zutaten tierischer
 Herkunft enthalten, mit Ausnahme von Eiern, Eibestandteilen oder Honig;
 
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-25
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 c.
 
 «lacto-vegetarisch» oder «lacto-vegetabil», wenn sie keine Zutaten tierischer
@@ -1816,7 +1817,16 @@ d.
 
 «vegan» oder «vegetabil», wenn sie keine Zutaten tierischer Herkunft enthalten.
 
-Art. 3479
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+25
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Art. 3482
 Art. 35
 
 Deklaration der Zwischenprodukte und Halbfabrikate
@@ -1841,7 +1851,7 @@ die in Vorschriften vorgeschrieben sind, wie «gezuckert» bei Fruchtsäften.
 
 3 Das EDI regelt in einer Verordnung (Anhang 1) die zulässigen Angaben.
 
-6. Kapitel:80 Gemeinsame Bestimmungen über alkoholische Getränke
+6. Kapitel:83 Gemeinsame Bestimmungen über alkoholische Getränke
 Art. 37
 
 Werbung für alkoholische Getränke
@@ -1849,8 +1859,8 @@ Werbung für alkoholische Getränke
 Jede Werbung für alkoholische Getränke, die sich speziell an Jugendliche unter
 18 Jahren (Jugendliche) richtet, ist untersagt. Verboten ist insbesondere die Werbung:
 
-79
-80
+82
+83
 
 26
 
@@ -1862,14 +1872,6 @@ b.
 
 in Zeitungen, Zeitschriften oder andern Publikationen, die hauptsächlich für
 Jugendliche bestimmt sind;
-
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
 
 c.
 
@@ -1887,12 +1889,20 @@ f.
 
 durch unentgeltliche Abgabe von alkoholischen Getränken an Jugendliche;
 
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+Lebensmittelverordnung
+
 g.
+
+817.02
 
 an Kultur-, Sport- oder andern Veranstaltungen, die hauptsächlich von
 Jugendlichen besucht werden.
 
-Art. 37a81
+Art. 37a84
 
 Abgabe alkoholischer Getränke
 
@@ -1912,14 +1922,9 @@ der Alkoholgesetzgebung geltenden Mindestabgabealter hinzuweisen.
 den, die sich speziell an Jugendliche unter 18 Jahren richten.
 5 Bezüglich der Aufmachung alkoholischer Getränke gilt Absatz 4 sinngemäss.
 
-7. Kapitel:82 Meldewesen
-Art. 37b83
+7. Kapitel:85 Meldewesen
+Art. 37b86
 Die kantonalen Vollzugsbehörden melden dem Bundesamt die festgestellten Grenzwertüberschreitungen im Sinne von Artikel 10 Absatz 2 LMG, wenn:
-
-81
-82
-83
-
 a.
 
 eine akute Gesundheitsgefährdung besteht; oder
@@ -1930,24 +1935,31 @@ die beanstandeten Lebensmittel oder Zusatzstoffe an eine unbestimmte Zahl
 von Konsumentinnen oder Konsumenten abgegeben worden sind und die
 Bevölkerung mehrerer Kantone gefährdet ist.
 
-Siehe auch Abs. 7 der SchlB Änd. 27.3. 2002 am Ende dieses Textes.
-Ursprünglich 6. Kapitel
-Ursprünglich Art. 37
-
-27
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 2. Titel: Besondere Bestimmungen
-1. Kapitel:84 Milch
+1. Kapitel:87 Milch
 1. Abschnitt: Definitionen
 Art. 38
 1 Milch
 
 ist das ganze Gemelk einer Kuh oder mehrerer Kühe, die regelmässig
 gemolken werden.
+
+84
+85
+86
+87
+
+Siehe auch Abs. 7 der SchlB Änd. 27.3. 2002 am Ende dieses Textes.
+Ursprünglich 6. Kapitel
+Ursprünglich Art. 37
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+27
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 2 Rohmilch ist eine Milch, die
 
@@ -1983,20 +1995,35 @@ zuständige Behörde für diese Milch eine Wärmebehandlung zur Abtötung der
 Krankheitserreger anordnen.
 Art. 40
 
-Genussfertige Milch, Behandlungen85
+Genussfertige Milch, Behandlungen88
 
 1 Milch gilt nur dann als genussfertig und darf nur dann als solche zum Konsum an
 
-Konsumentinnen und Konsumenten abgegeben werden, wenn sie einer ausreichenden Behandlung unterzogen worden ist.86
+Konsumentinnen und Konsumenten abgegeben werden, wenn sie einer ausreichenden Behandlung unterzogen worden ist.89
+2 Als ausreichende Wärmebehandlungen gelten:
 
-84
-85
-86
+a.90 Pasteurisation: Erhitzung auf mindestens 71,7 °C während 15 Sekunden oder
+Temperatur-Zeit-Relationen mit gleicher Wirkung, die zu einem negativen
+Phosphatase- und einem positiven Peroxidasetest führen, oder Erhitzung auf
+eine Temperatur zwischen 85 und 134 °C, die zusätzlich zu einem negativen
+Peroxidasetest führt (Hochpasteurisation);
+
+88
+89
+90
 
 28
 
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
+b.
+
+Ultrahocherhitzung nach Artikel 13 Absatz 2 Buchstabe d;
+
+c.
+
+Sterilisation nach Artikel 13 Absatz 2 Buchstabe e;
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
@@ -2006,26 +2033,8 @@ Lebensmittelverordnung
 
 817.02
 
-2 Als ausreichende Wärmebehandlungen gelten:
-
-a.87 Pasteurisation: Erhitzung auf mindestens 71,7 °C während 15 Sekunden oder
-Temperatur-Zeit-Relationen mit gleicher Wirkung, die zu einem negativen
-Phosphatase- und einem positiven Peroxidasetest führen, oder Erhitzung auf
-eine Temperatur zwischen 85 und 134 °C, die zusätzlich zu einem negativen
-Peroxidasetest führt (Hochpasteurisation);
-b.
-
-Ultrahocherhitzung nach Artikel 13 Absatz 2 Buchstabe d;
-
-c.
-
-Sterilisation nach Artikel 13 Absatz 2 Buchstabe e;
-
-d.88
-
-andere Verfahren, die zu einer mindestens gleichwertigen Haltbarkeit und
+d.91 andere Verfahren, die zu einer mindestens gleichwertigen Haltbarkeit und
 Hygienisierung wie die unter Buchstabe a genannten Verfahren führen; Artikel 14 bleibt vorbehalten.
-
 3 Milch darf vor der Ultrahocherhitzung oder Sterilisation einer einmaligen Pasteuri-
 
 sation unterzogen werden.
@@ -2036,7 +2045,7 @@ Nachbehandlung von wärmebehandelter Milch
 1 Pasteurisierte Milch muss unmittelbar nach der Wärmebehandlung auf 6 °C oder
 
 weniger abgekühlt und bei dieser Temperatur in geschlossenen Behältnissen unter
-geschützten Bedingungen bis zur Abgabe gelagert werden.89
+geschützten Bedingungen bis zur Abgabe gelagert werden.92
 2 Ultrahocherhitzte Milch und sterilisierte Milch müssen in geschlossene Behältnisse
 
 abgefüllt werden. Nach dem Abfüllen in die Verpackungen dürfen diese keiner
@@ -2058,28 +2067,14 @@ Milch darf direkt an Konsumentinnen oder Konsumenten offen
 abgegeben werden, wenn durch das Abgabesystem (Behälter, Zapfstelle usw.) die
 kontaminationsfreie Entnahme der Milch sichergestellt ist. Die Abgabestelle ist verpflichtet, die Konsumentinnen und Konsumenten über die Haltbarkeit und die Aufbewahrungsbedingungen der Milch sowie über die Reinigung des Abfüllbehälters zu
 informieren.
-
-87
-88
-89
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-
-29
-
-817.02
 Art. 43
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Zulässige Fettgehaltsstufen genussfertiger Milch
 
 1 Bezüglich des Fettgehalts genussfertiger Milch gilt:
+
+91
+92
 
 a.
 
@@ -2096,12 +2091,22 @@ c.
 
 Halbentrahmte Milch muss einen Fettgehalt von mindestens 15 und höchstens 18 g pro Kilogramm aufweisen.
 
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+
+29
+
+817.02
 d.
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Entrahmte Milch (Magermilch) darf einen Fettgehalt von höchstens 5 g pro
 Kilogramm aufweisen.
 
-e.90 Rahmangereicherte Milch (fettangereicherte Milch) muss einen Fettgehalt
+e.93 Rahmangereicherte Milch (fettangereicherte Milch) muss einen Fettgehalt
 von mindestens 50 g pro Kilogramm und weniger als 150 g pro Kilogramm
 aufweisen.
 2 Die Einstellung des Fettgehaltes darf nur über die Zugabe oder Wegnahme von
@@ -2142,7 +2147,11 @@ stabe a, darf nach Artikel 6 angereichert werden.
 
 mindestens 38 g pro Kilogramm aufweisen. Zur Anreicherung darf einzig Milcheiweiss verwendet werden. Ein vorgängiger Entzug von Milcheiweiss ist nicht zulässig.
 3 Eine Verminderung des Eiweissgehalts ist nicht zulässig.
-90
+4 Zur Verringerung des Laktosegehalts in der Milch ist die Umwandlung von Lak-
+
+tose in Glukose und Galaktose gestattet.
+
+93
 
 30
 
@@ -2153,12 +2162,8 @@ Lebensmittelverordnung
 
 817.02
 
-4 Zur Verringerung des Laktosegehalts in der Milch ist die Umwandlung von Lak-
-
-tose in Glukose und Galaktose gestattet.
-
-3. Abschnitt:91 Kennzeichnung
-Art. 4692
+3. Abschnitt:94 Kennzeichnung
+Art. 4695
 
 Sachbezeichnungen für Milch
 
@@ -2188,20 +2193,19 @@ die Abgabestelle verpflichtet, über die Haltbarkeit und Aufbewahrungsbedingunge
 von Rohmilch zu informieren.
 Art. 48
 
-Genussfertige Milch93
+Genussfertige Milch96
 
 Bei genussfertiger Milch sind zusätzlich zu den Angaben nach Artikel 22
-anzugeben:94
-a.95 die Art der Behandlung; Abkürzungen wie «Past», «UHT» oder «Steril»
+anzugeben:97
+a.98 die Art der Behandlung; Abkürzungen wie «Past», «UHT» oder «Steril»
 sind zulässig;
+b.
 
-91
-92
-93
 94
 95
-
-b.
+96
+97
+98
 
 der Fettgehalt als «Gramm pro Kilogramm» oder als Prozentangabe («%»);
 bei Vollmilch ist die Angabe des Mindestfettgehaltes zulässig;
@@ -2214,6 +2218,15 @@ d.
 
 bei pasteurisierter Milch der Hinweis «Bei höchstens 6 °C aufbewahren»;
 das Piktogramm nach Anhang 8 ist zulässig;
+
+e.
+
+der Hinweis «Vor Licht geschützt aufbewahren»;
+
+f.
+
+wenn die Milch einer Homogenisation unterzogen wurde, der Hinweis
+«Homogenisiert».
 
 Ursprünglich vor Art. 47.
 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Fassung gemäss
@@ -2231,18 +2244,9 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-e.
-
-der Hinweis «Vor Licht geschützt aufbewahren»;
-
-f.
-
-wenn die Milch einer Homogenisation unterzogen wurde, der Hinweis
-«Homogenisiert».
-
-2. Kapitel:96 Milchprodukte
+2. Kapitel:99 Milchprodukte
 1. Abschnitt: Allgemeine Anforderungen
-Art. 4997
+Art. 49100
 
 Definition
 
@@ -2251,7 +2255,7 @@ Definition
 prozess- und produktspezifische Zutaten und Zusatzstoffe enthalten können.
 2 Die produktspezifischen Bestimmungen bleiben vorbehalten.
 
-Art. 5098
+Art. 50101
 
 Wärmebehandlung
 
@@ -2276,37 +2280,38 @@ Kennzeichnung
 
 1 Für Milchprodukte sind zusätzlich zu den Angaben nach Artikel 22 anzugeben:
 
-a.
-
-der Fettgehalt als «Gramm pro Kilogramm»;
-
+a.102 der Fettgehalt als Gramm pro Kilogramm, Gramm pro 100 Gramm oder als
+Prozentangabe («%»);
 b.
 
 wenn sie kühl zu lagern sind: der Hinweis «Bei höchstens 6 °C aufbewahren» oder das Piktogramm nach Anhang 8;
 
 c.
 
-die Art der Wärmebehandlung.99
+die Art der Wärmebehandlung.103
 
-1bis Produktspezifische Kennzeichnungsvorschriften bleiben vorbehalten.100
+1bis Produktspezifische Kennzeichnungsvorschriften bleiben vorbehalten.104
 
-96
+99
+100
+101
+102
+103
+104
+
+32
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-97
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-98
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-99
+Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-100 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-
-32
 
 Lebensmittelverordnung
 
@@ -2314,12 +2319,12 @@ Lebensmittelverordnung
 
 2 Bei Erzeugnissen von höchstens 20 g je Einheit, welche in Mehrfachpackungen
 
-enthalten sind, können die Angaben nach Artikel 22 Absätze 1 und 8 auf der Umhüllung der Mehrfachpackung angebracht werden.101 Ausgenommen sind die Angaben
+enthalten sind, können die Angaben nach Artikel 22 Absätze 1 und 8 auf der Umhüllung der Mehrfachpackung angebracht werden.105 Ausgenommen sind die Angaben
 nach Artikel 22 Absatz 1 Buchstaben a, i und k.
 3 Rohmilchprodukte nach Artikel 50 Absatz 2 sind als solche zu deklarieren. Die
 
 produktspezifischen Bestimmungen bleiben vorbehalten.
-Art. 52102
+Art. 52106
 
 Milchprodukte mit milchfremden Zutaten
 
@@ -2339,33 +2344,15 @@ Definitionen
 rende Stoffe oder Verfahren von der Molke abgeschieden wird. Er kann je nach Art
 des Erzeugnisses weiterbehandelt oder gereift werden.
 1bis Bei der Herstellung von gereiftem Käse dürfen nebst den Stoffen nach Artikel 54
-lediglich Milchbestandteile zugegeben werden.103
+lediglich Milchbestandteile zugegeben werden.107
 2 Ungereifter Käse oder Frischkäse (z. B. Quark, Mozzarella, Hüttenkäse, Frisch-
 
-käsegallerte, Mascarpone) ist Käse, der unmittelbar nach der Herstellung genussfertig ist.104
+käsegallerte, Mascarpone) ist Käse, der unmittelbar nach der Herstellung genussfertig ist.108
 3 Gereifter Käse (z. B. mit schimmelgereifter Rinde, mit geschmierter Rinde, mit
 
 trockener Rinde oder auch rindenlos gereift) ist Käse, der erst genussfertig ist, wenn
 er während einer bestimmten Zeit und unter definierten Bedingungen gereift worden
 ist.
-
-101
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-102 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-103 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-104 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-
-33
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Art. 54
 
 Verarbeitungshilfsstoffe und Verfahren
@@ -2376,7 +2363,23 @@ a.
 
 Kulturen von gesundheitlich unbedenklichen Milchsäure und Aroma bildenden Bakterien (inkl. Spezialkulturen), Hefen und Schimmelpilzen;
 
+105
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+106 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+107 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+108 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+
+33
+
+817.02
 b.
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 die Verwendung von Verarbeitungshilfstoffen (Art. 16) und Speisesalz.
 
@@ -2482,20 +2485,19 @@ Kennzeichnung
 1 Käse darf an Stelle einer Sachbezeichnung eine Käsebezeichnung tragen. Als sol-
 
 che gelten Ursprungs-, Herkunfts- und Sortenbezeichnungen sowie Herkunftsangaben.
-
-34
-
-Lebensmittelverordnung
-
-817.02
-
 2 Für Schweizer Käse gelten folgende Vorschriften:
 
 a.
 
+34
+
 Eine Ursprungsbezeichnung darf verwendet werden, wenn der Käse im
 überlieferten, geografisch begrenzten Ursprungsgebiet nach lokalen und
 konstanten Verfahren hergestellt und gereift wird.
+
+Lebensmittelverordnung
+
+817.02
 
 b.
 
@@ -2529,12 +2531,12 @@ a.
 die Geschmacksgebung durch Gewürze, Kräuter, Behandlung mit Rauch,
 Spirituosen oder andere Zutaten;
 
-b.105 bei Verwendung von Buttermilch deren Anteil in Massenprozenten;
+b.109 bei Verwendung von Buttermilch deren Anteil in Massenprozenten;
 c.
 
-...106
+...110
 
-d.107 bei
+d.111 bei
 
 gereiftem Käse die Bezeichnung der Festigkeitsstufe (hart, halbhart,
 usw.) nach Artikel 55 Absatz 2;
@@ -2554,13 +2556,18 @@ unterzogen wurde und die Milch einen positiven Phosphatasetest aufweist;
 
 der auf die Verwendung von Rohmilch bei der Käsefabrikation schliessen lässt, ist
 nur zulässig, wenn die gesamte Milchmenge, welche für die Käsefabrikation verwendet wird, den Anforderungen an Rohmilch nach Artikel 38 Absatz 2 entspricht.
-105
+6 An Stelle des Fettgehalts nach Artikel 51 Absatz 1 Buchstabe a ist die Bezeich-
+
+nung der Fettgehaltsstufe nach Artikel 55 Absatz 1 anzugeben.112
+109
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-106 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
+110 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
 (AS 2004 457).
-107 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+111 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+112 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 
 35
@@ -2569,10 +2576,7 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-6 An Stelle des Fettgehalts nach Artikel 51 Absatz 1 Buchstabe a ist die Bezeich-
-
-nung der Fettgehaltsstufe nach Artikel 55 Absatz 1 anzugeben.108
-Art. 56a109
+Art. 56a113
 
 Übrige Bestimmungen
 
@@ -2607,38 +2611,14 @@ Käsezubereitungen
 mehr als 500 g pro Kilogramm betragen.
 2 An Stelle der Sachbezeichnung «Käsezubereitung» können Bezeichnungen ver-
 
-wendet werden, aus denen Zubereitung und Mischung der Zutaten unmissverständlich hervorgehen (z. B. «Quarkzubereitung» oder «Käsesalat»).110
+wendet werden, aus denen Zubereitung und Mischung der Zutaten unmissverständlich hervorgehen (z. B. «Quarkzubereitung» oder «Käsesalat»).114
 3 Zusätzlich zu den Angaben nach Artikel 51 Absatz 1 ist bezüglich des Käseanteils
 
-die Geschmacksgebung durch Gewürze, Kräuter, Behandlung mit Rauch, Spirituosen oder andere Zutaten anzugeben.111
+die Geschmacksgebung durch Gewürze, Kräuter, Behandlung mit Rauch, Spirituosen oder andere Zutaten anzugeben.115
 4 An Stelle des Fettgehalts nach Artikel 51 Absatz 1 Buchstabe a kann, bezogen auf
 
 den Käseanteil, die Bezeichnung der Fettgehaltsstufe nach Artikel 55 Absatz 1
-angegeben werden.112
-
-108
-109
-110
-111
-112
-
-36
-
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-
-817.02
-
-Lebensmittelverordnung
-
+angegeben werden.116
 Art. 59
 
 Fertig-Fondue, Käse-Chips
@@ -2649,9 +2629,26 @@ dung von Wärme und einem Emulsionsprozess hergestellt wird. Es muss folgende
 Zusammensetzungsmerkmale aufweisen:
 a.
 
+113
+
 Die Trockenmasse muss mindestens 300 g pro Kilogramm Endprodukt
 betragen und mindestens zu 700 g pro Kilogramm aus Käsetrockenmasse
 bestehen.
+
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+114 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+115 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+116 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+
+36
+
+817.02
+
+Lebensmittelverordnung
 
 b.
 
@@ -2662,7 +2659,7 @@ mindestens 500 g/kg,
 2. Fertig-Fondue Vollfettstufe
 400–499 g/kg,
 3. Fertig-Fondue Halbfettstufe
-200–399 g/kg.113
+200–399 g/kg.117
 
 c.
 
@@ -2672,7 +2669,7 @@ Fertig-Fondue darf höchstens 30 g Stärke pro Kilogramm enthalten.
 
 Die Trockenmasse muss mindestens 950 g pro Kilogramm betragen und mindestens
 zu 600 g pro Kilogramm aus Käsetrockenmasse bestehen.
-3 ...114
+3 ...118
 
 Art. 60
 
@@ -2720,24 +2717,40 @@ mind. T in g/kg
 Doppelrahm
 Rahm
 Vollfett
+Dreiviertelfett
+Halbfett
+Viertelfett
+Mager
 
 650
 550
 450
+350
+250
+150
+weniger als 150
 
 530
 500
 500
+450
+400
+400
+400
 
 450
 450
 400
+400
+300
+300
+300
 
-113
+117
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-114 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
+118 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
 (AS 2004 457).
 
 37
@@ -2745,37 +2758,6 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 817.02
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-Fettgehaltsstufe
-
-Mindestens
-Fett i.T. in g/kg
-
-Schmelzkäse
-mind. T in g/kg
-
-Streichschmelzkäse
-mind. T in g/kg
-
-Dreiviertelfett
-Halbfett
-Viertelfett
-Mager
-
-350
-250
-150
-weniger als 150
-
-450
-400
-400
-400
-
-400
-300
-300
-300
 
 4 Für
 
@@ -2827,9 +2809,6 @@ se pro Kilogramm bestehen.
 3 Entsprechend dem Fettgehalt in der Trockenmasse (Fett i. T.) muss das Endpro-
 
 dukt die folgende Trockenmasse aufweisen:
-
-38
-
 a.
 
 bei 450 g/kg (Fett i. T.) und mehr: mindestens 400 g pro Kilogramm Trockenmasse;
@@ -2838,11 +2817,7 @@ b.
 
 bei weniger als 450 g/kg (Fett i. T.): mindestens 200 g pro Kilogramm Trockenmasse.
 
-Lebensmittelverordnung
-
-Art. 62115
-
-817.02
+Art. 62119
 
 Kennzeichnung von Schmelzkäse, Streichschmelzkäse und
 Schmelzkäsezubereitungen
@@ -2850,13 +2825,25 @@ Schmelzkäsezubereitungen
 1 Zusätzlich zu den Angaben nach Artikel 51 Absatz 1 ist bezüglich des Käseanteils
 
 die Geschmacksgebung durch Gewürze, Kräuter, Behandlung mit Rauch, Spirituosen oder andere Zutaten anzugeben.
+
+119
+
+38
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+
+Lebensmittelverordnung
+
+817.02
+
 2 An Stelle des Fettgehalts nach Artikel 51 Absatz 1 Buchstabe a kann auch die
 
 Fettgehaltsstufe oder der Mindestfettgehalt in der Trockenmasse (Fett i.T.) nach
 Artikel 60 Absatz 3 angegeben werden.
 
 4. Abschnitt: Rahm
-Art. 63116
+Art. 63120
 1 Rahm ist der fettreiche Anteil der Milch, der durch physikalische Trennverfahren
 
 gewonnen wird. Die Trockenmasse des milchfettfreien Anteils muss mindestens
@@ -2896,11 +2883,9 @@ sinngemäss.
 Rahm ist ein Rahm, der durch Verdickungsmittel dickflüssig bis
 streichbar geworden ist. Für verdickten Rahm gelten die Absätze 1, 2 und 5–7 sinngemäss.
 
-115
+120
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-116 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 
 39
@@ -2918,11 +2903,11 @@ Definitionen
 1 Butter ist eine Emulsion von Wasser in Milchfett. Bei der Herstellung von Butter
 
 dürfen ausschliesslich die Stoffe nach Artikel 65 verwendet werden. Die Zugabe von
-Salz ist zulässig.117
+Salz ist zulässig.121
 1bis Milchstreichfette (einschliesslich Dreiviertelfettbutter und Halbfettbutter) sind
 Erzeugnisse in Form einer festen, plastischen Emulsion, überwiegend vom Typ
 Wasser in Öl, ausschliesslich bestehend aus Milch oder bestimmten Milcherzeugnissen mit Fett als wesentlichem Wertbestandteil; andere zu ihrer Herstellung notwendige Stoffe dürfen zugesetzt werden, sofern diese Stoffe nicht dazu bestimmt sind,
-einen Milchbestandteil ganz oder teilweise zu ersetzen.118
+einen Milchbestandteil ganz oder teilweise zu ersetzen.122
 2 Butterzubereitungen sind Mischungen von Butter mit Zutaten, die eine deutliche
 
 Veränderung der sensorischen Eigenschaften ergeben.
@@ -2953,7 +2938,7 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 
 1 Hinsichtlich des Milchfettgehalts gelten die folgenden Anforderungen:
 
-117
+121
 
 a.
 
@@ -2987,7 +2972,7 @@ mindestens 620 g pro Kilogramm;
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 457).
-118 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Febr. 2004
+122 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 457).
 
 40
@@ -3080,7 +3065,7 @@ Art. 68
 
 1 Zusätzlich zu den Angaben nach Artikel 51 Absatz 1 ist der Hinweis «vor Licht
 
-geschützt aufbewahren» anzubringen.119
+geschützt aufbewahren» anzubringen.123
 2 Werden in den Säuerungsmischkulturen Spezialkulturen verwendet, so sind ent-
 
 sprechende Hinweise nur gestattet, wenn diese in Mengen von mindestens 1 Million
@@ -3091,7 +3076,7 @@ ist im Verzeichnis der Zutaten der Salzgehalt in Prozenten anzugeben.
 4 Bei Butterfraktionen ist unmittelbar in Verbindung mit der Sachbezeichnung der
 
 eingestellte Klar-Schmelzpunkt in °C aufzuführen.
-Art. 68a120
+Art. 68a124
 
 Lagerung
 
@@ -3112,18 +3097,18 @@ ten Mikroorganismen hergestellt.
 regärung hinzuweisen. Ein Hinweis auf die verwendeten Mikroorganismen ist nur
 zulässig, wenn diese in einer Menge von mindestens 1 Million koloniebildenden
 Einheiten je Gramm vorliegen.
-4 Für die Angabe des Fettgehaltes im Milchanteil gilt die Bestimmung für Joghurt
+4 Für den Milchfettgehalt gelten die Bestimmungen für Joghurt (Art. 70 Abs. 3)
 
-(Art. 70 Abs. 3) sinngemäss.
-5 Sauermilch ist bei höchstens 6 °C kühl zu lagern.121
-
-119
+sinngemäss.125
+5 Sauermilch ist bei höchstens 6 °C kühl zu lagern.126
+123
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 457).
-120 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Febr. 2004
+124 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 457).
-121 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+125 Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+126 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 
 42
@@ -3170,7 +3155,7 @@ bezeichnung angegeben werden, wenn es die verwendeten Mikroorganismen in
 einer Menge von mindestens 1 Million koloniebildenden Einheiten je Gramm
 Lebensmittel enthält. Ist die Konzentration an Mikroorganismen geringer, so darf
 Joghurt nur im Verzeichnis der Zutaten aufgeführt werden.
-6 Joghurt ist bei höchstens 6 °C kühl zu lagern.122
+6 Joghurt ist bei höchstens 6 °C kühl zu lagern.127
 
 Art. 71
 
@@ -3185,13 +3170,13 @@ destens 10 000 lebensfähige Hefen je Gramm Fertigprodukt enthalten.
 3 Für den Milchfettgehalt gelten die Bestimmungen für Joghurt (Art. 70 Abs. 3)
 
 sinngemäss.
-4 Kefir ist bei höchstens 6 °C kühl zu lagern.123
+4 Kefir ist bei höchstens 6 °C kühl zu lagern.128
 
-122
+127
 
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-123 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+128 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 
 43
@@ -3213,7 +3198,7 @@ lende Flüssigkeit. Sie muss mindestens 80 g fettfreie Milchtrockenmasse pro Kil
 3 Der Gehalt an fettfreier Milchtrockenmasse darf durch Aufkonzentrieren von But-
 
 termilch und von saurer Buttermilch erhöht werden.
-4 Buttermilch ist bei höchstens 6 °C kühl zu lagern.124
+4 Buttermilch ist bei höchstens 6 °C kühl zu lagern.129
 
 7. Abschnitt: Molke, Milchserum
 Art. 73
@@ -3222,14 +3207,14 @@ Molke
 
 1 Molke (Süssmolke, Sirte) ist die Flüssigkeit, die nach der Gerinnung der Milch bei
 
-der Käse- oder Kaseinherstellung anfällt.125
+der Käse- oder Kaseinherstellung anfällt.130
 2 Sauermolke ist eine Molke, deren Lactose ganz oder teilweise durch geeignete
 
 Mikroorganismen zu Milchsäure vergoren ist.
 3 Gesäuerte Molke wird durch Zugabe von geeigneten Säuerungsmitteln zu Molke
 
 hergestellt.
-4 Molke ist bei höchstens 6 °C kühl zu lagern.126
+4 Molke ist bei höchstens 6 °C kühl zu lagern.131
 
 Art. 74
 
@@ -3247,13 +3232,13 @@ Ziger
 1 Ziger (Ricotta) ist ein Erzeugnis, das durch Säure-Hitze-Fällung aus Fett- oder
 
 Magersirte (Molke), allenfalls unter Zugabe von Mager- oder Buttermilch, gewonnen wird. Der Entzug von Flüssigkeit vor der Säurefällung der Milch ist gestattet.
-124
+129
 
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-125 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+130 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-126 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+131 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 
 44
@@ -3320,7 +3305,7 @@ b.
 
 konzentrierte Magermilch (Kondensmagermilch): mindestens 200 g Trokkenmasse pro Kilogramm; Maximalfettgehalt von 10 g pro Kilogramm;
 
-c.127 fettangereicherte, konzentrierte Milch: mindestens 265 g Trockenmasse pro
+c.132 fettangereicherte, konzentrierte Milch: mindestens 265 g Trockenmasse pro
 Kilogramm; Mindestfettgehalt von 150 g pro Kilogramm.
 2 Für gezuckerte konzentrierte Milch gelten die Werte nach Absatz 1 unter entspre-
 
@@ -3330,7 +3315,7 @@ chender Berücksichtigung des Zuckeranteils.
 destens 34 Prozent der fettfreien Milchtrockenmasse standardisiert werden. Zur
 Standardisierung des Milcheiweissgehaltes sind ausschliesslich Milchbestandteile
 
-127
+132
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
@@ -3342,7 +3327,7 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 Lebensmittelpolizei und Gebrauchsgegenstände
 
 zulässig. Das Verhältnis zwischen Molkenprotein und Casein darf nicht verändert
-werden.128
+werden.133
 Art. 77
 
 Milchpulver
@@ -3365,7 +3350,7 @@ muss einen Fettgehalt von mindestens 420 g pro Kilogramm aufweisen.
 6 Milchpulver darf im Milcheiweissgehalt auf einen Wert von mindestens 34 Prozent
 
 der fettfreien Milchtrockenmasse standardisiert werden. Zur Standardisierung des
-Milcheiweissgehaltes sind ausschliesslich Milchbestandteile zulässig. Das Verhältnis zwischen Molkenprotein und Casein darf nicht verändert werden.129
+Milcheiweissgehaltes sind ausschliesslich Milchbestandteile zulässig. Das Verhältnis zwischen Molkenprotein und Casein darf nicht verändert werden.134
 Art. 78
 
 Milchproduktepulver
@@ -3399,41 +3384,38 @@ bestimmt sind, ist an Stelle des Fettgehalts nach Artikel 51 Absatz 1 Buchstabe 
 anzugeben:
 a.
 
-128
+133
 
 der von der Milch stammende Gehalt an fettfreier Trockenmasse, ausgenommen bei Milchpulver;
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-129 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+134 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 
 46
 
 Lebensmittelverordnung
 
-b.
-
 817.02
 
-der Fettgehalt in Gramm pro Kilogramm, ausgenommen für konzentrierte
-Magermilch (gezuckert und ungezuckert) sowie Magermilchpulver.130
-
+b.135 der Fettgehalt in Gramm pro Kilogramm, Gramm pro 100 Gramm oder als
+Prozentangabe («%»), ausgenommen für konzentrierte Magermilch (gezuckert und ungezuckert) sowie Magermilchpulver.
 2 Die unter Absatz 1 Buchstaben b und c vorgesehenen Angaben müssen sich im
 
 gleichen Sichtfeld wie die Sachbezeichnung befinden.
 3 Bei Joghurtpulver ist in der Sachbezeichnung der Fettgehalt im Milchanteil in
 
 Gramm pro Kilogramm anzugeben (z. B. «Erdbeerjoghurtpulver mit 260 g Fett/kg
-Milchanteil»).131
+Milchanteil»).136
 4 Bei Milchpulver mit hohem Fettgehalt muss in der Sachbezeichnung der Fettgehalt
 
 angegeben werden.
 
 ...
-Art. 81132
+Art. 81137
 
-3. Kapitel:133 Milch und Milchprodukte anderer Säugetierarten
+3. Kapitel:138 Milch und Milchprodukte anderer Säugetierarten
 Art. 82
 1 Für Milch und Milchprodukte anderer Säugetierarten gelten die Bestimmungen des
 
@@ -3456,15 +3438,15 @@ a.
 bestimmte Milch mindestens aus 500 g pro Kilogramm Ziegenmilch oder
 Schafmilch besteht;
 
-130
+135
+136
 
+Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-131 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+137 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
 (AS 2004 457).
-132 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
-(AS 2004 457).
-133 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+138 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 47
@@ -3486,7 +3468,7 @@ gewährleistet sein.
 Art. 83–92
 Aufgehoben
 
-4. Kapitel:134 ...
+4. Kapitel:139 ...
 Art. 93–97
 
 5. Kapitel: Speiseöl, Speisefett
@@ -3499,7 +3481,7 @@ Speiseöl ist Öl tierischen oder pflanzlichen Ursprungs, dessen vorwiegende Bes
 flüssig.
 Art. 99
 
-Mindestanforderungen und Zusammensetzungsmerkmale135
+Mindestanforderungen und Zusammensetzungsmerkmale140
 
 1 Der Säuregrad darf je 100 g Öl nicht übersteigen:
 
@@ -3518,7 +3500,7 @@ bei als «extra vierge» bezeichnetem Olivenöl: 3,55 ml NaOH (1 mol/l).
 2 Speiseöl
 
 darf mit geschmacksgebenden Zutaten wie Gewürzen oder Kräutern
-sowie mit Aromen aromatisiert werden.136
+sowie mit Aromen aromatisiert werden.141
 Art. 100
 
 Sachbezeichnung
@@ -3526,13 +3508,13 @@ Sachbezeichnung
 1 Speiseölmischungen müssen als «Speiseöl» bezeichnet werden. Bei ausschliessli-
 
 cher Verwendung von pflanzlichen Ölen ist die Bezeichnung «Pflanzenöl» zulässig.
-134
-135
+139
+140
 
 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-136 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+141 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 48
@@ -3546,7 +3528,7 @@ Lebensmittelverordnung
 schiedenen verwendeten Rohstoffe erfolgen, wenn deren Gehalte mengenmässig
 angegeben werden, z. B. «Olivenöl mit 15 Prozent Sesamöl».
 3 Aromatisierte Speiseöle müssen in der Sachbezeichnung einen Hinweis auf die
-Aromatisierung enthalten (z. B. «mit Provence-Kräutern» oder «mit TrüffelAroma»).137
+Aromatisierung enthalten (z. B. «mit Provence-Kräutern» oder «mit TrüffelAroma»).142
 
 Art. 101
 
@@ -3594,7 +3576,7 @@ Definition
 Speisefett ist Fett tierischen oder pflanzlichen Ursprungs, dessen vorwiegende
 Bestandteile die Glycerinester der natürlichen Fettsäuren sind. Es ist bei Raumtemperatur fest.
 
-137
+142
 
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
@@ -3607,7 +3589,7 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 
 Art. 103
 
-Mindestanforderungen und Zusammensetzungsmerkmale138
+Mindestanforderungen und Zusammensetzungsmerkmale143
 
 1 Der Säuregrad darf je 100 g Fett nicht übersteigen:
 
@@ -3622,7 +3604,7 @@ in Kokosnussfett, Palmkernfett und in gehärteten Fetten:
 
 2 Speisefett darf mit geschmacksgebenden Zutaten wie Gewürzen oder Kräutern
 
-sowie mit Aromen aromatisiert werden.139
+sowie mit Aromen aromatisiert werden.144
 Art. 104
 
 Sachbezeichnung
@@ -3632,7 +3614,7 @@ Sachbezeichnung
 Bei ausschliesslicher Verwendung von pflanzlichen oder tierischen Fetten ist die
 Bezeichnung «Pflanzenfett» bzw. «tierisches Fett» zulässig.
 2 Für Speisefettmischungen gilt Artikel 100 Absatz 2 sinngemäss.
-3 Für aromatisierte Speisefette gilt Artikel 100 Absatz 3 sinngemäss.140
+3 Für aromatisierte Speisefette gilt Artikel 100 Absatz 3 sinngemäss.145
 
 Art. 105
 
@@ -3641,7 +3623,7 @@ Art. 105
 1 Ganz oder teilweise gehärtetes Fett muss als solches bezeichnet werden.
 2 Für Fett, das als Zutat verwendet wird, gilt Absatz 1 sinngemäss.
 
-6. Kapitel:141 Margarine, Minarine, Streichfett
+6. Kapitel:146 Margarine, Minarine, Streichfett
 Art. 106
 
 Definition
@@ -3657,17 +3639,17 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 
 a.
 
-138
+143
 
 in Margarine: mindestens 800 g pro Kilogramm;
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-139 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+144 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-140 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+145 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-141 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+146 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 50
@@ -3751,7 +3733,7 @@ Aufgehoben
 
 7. Kapitel: Mayonnaise, Salatsauce
 1. Abschnitt: Mayonnaise, Salatmayonnaise
-Art. 114142
+Art. 114147
 
 Definition
 
@@ -3792,7 +3774,7 @@ Fleisch
 
 lung unterzogen worden sind.
 
-142
+147
 
 52
 
@@ -3821,14 +3803,14 @@ d.
 
 die Anwendung von Verarbeitungshilfsstoffen bei der Gewinnung.
 
-Art. 119143
+Art. 119148
 
 Fleischerzeugnisse
 
 Fleischerzeugnisse sind Lebensmittel, die unter Verwendung von mehr als 20 Massenprozent Fleisch hergestellt sind, einer anderen Behandlung als den unter Artikel
 118 Absatz 2 genannten unterzogen wurden und in ihrer Eigenart vom Fleischanteil
 bestimmt sind.
-Art. 120144
+Art. 120149
 
 2. Abschnitt: Ausgangsprodukte
 Art. 121
@@ -3836,10 +3818,10 @@ Art. 121
 Zugelassene Tierarten
 
 Fleisch darf ausschliesslich gewonnen werden von:
-a.145 domestizierten Tieren der zoologischen Familien der Bovidae (Hornträger),
+a.150 domestizierten Tieren der zoologischen Familien der Bovidae (Hornträger),
 Cervidae (Hirsche), Camelidae (Kamele), Suidae (Schweine) und Equidae
 (Pferde);
-b.146 Hausgeflügel (Huhn, Truthuhn, Perlhuhn, Gans, Ente, Taube, Zuchtwachtel);
+b.151 Hausgeflügel (Huhn, Truthuhn, Perlhuhn, Gans, Ente, Taube, Zuchtwachtel);
 c.
 
 Hauskaninchen;
@@ -3865,13 +3847,13 @@ g.
 Fischen, ausser Fischen der Familien Tetraodontidae (Kugelfische), Molidae
 (Mondfische), Diodontidae (Igelfische) und Canthigasteridae (SpitzkopfKugelfische);
 
-143
+148
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-144 Augehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-145 Siehe auch die SchlB Änd. 19. 12. 1997 am Ende dieses Textes.
-146 Siehe auch die SchlB Änd. 19. 12. 1997 am Ende dieses Textes.
+149 Augehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+150 Siehe auch die SchlB Änd. 19. 12. 1997 am Ende dieses Textes.
+151 Siehe auch die SchlB Änd. 19. 12. 1997 am Ende dieses Textes.
 
 53
 
@@ -3891,7 +3873,7 @@ k.
 
 Stachelhäutern.
 
-Art. 122147
+Art. 122152
 
 Ungeeignete Tierkörperteile
 
@@ -3930,15 +3912,14 @@ g.
 beim Hausgeflügel: der Darm, die weiblichen Geschlechtsorgane und die
 Federn.
 
-2 Fleisch, das durch mechanisches Entbeinen von Wirbelsäulen von Tieren der Rin-
+2 Fleisch, das durch mechanisches Entbeinen von Knochen von Tieren der Rinder-,
 
-dergattung, Schafen oder Ziegen gewonnen wird (Separatorenfleisch), darf nicht zu
-Lebensmitteln verarbeitet oder als Lebensmittel an Konsumentinnen oder Konsumenten abgegeben werden.148
-3 Die Verwendung von Schlachttierkörperteilen nach den Artikeln 181 und 182 der
+Schaf- oder Ziegengattung gewonnen wird (Separatorenfleisch), darf nicht zu Lebensmitteln verarbeitet oder als Lebensmittel an Konsumentinnen oder Konsumenten abgegeben werden.153
+3 Die Verwendung von spezifiziertem Risikomaterial nach den Artikeln 179d Ab-
 
-Tierseuchenverordnung vom 27. Juni 1995149 zur Herstellung von Speisegelatine,
-Talg und Talgerzeugnissen sowie zur Gewinnung von Aminosäuren und Peptiden ist
-verboten.150
+satz 1 und 180c Absatz 1 der Tierseuchenverordnung vom 27. Juni 1995154 zur
+Herstellung von Speisegelatine, Talg und Talgerzeugnissen sowie zur Gewinnung
+von Aminosäuren und Peptiden ist verboten.155
 
 3. Abschnitt: Kennzeichnung von Fleisch und Fleischerzeugnissen
 Art. 123
@@ -3948,41 +3929,39 @@ Sachbezeichnung
 1 Die Sachbezeichnung für Fleisch und Fleischerzeugnisse muss sich zusammenset-
 
 zen aus:
+a.
 
-147
-148
-149
-150
+152
+153
+154
+155
 
 54
 
+einem Hinweis auf die Tierarten, von denen das Fleisch stammt;
+
 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Siehe auch die SchlB Änd. 19. 12. 1997 am Ende dieses Textes.
+Fassung gemäss Ziff. II 1 der V vom 23. Juni 2004 (AS 2004 3065).
 SR 916.401
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
+Fassung gemäss Ziff. II 1 der V vom 23. Juni 2004 (AS 2004 3065).
 
 Lebensmittelverordnung
 
-a.
-
 817.02
 
-einem Hinweis auf die Tierarten, von denen das Fleisch stammt;
-
-b.151 einer der folgenden Bezeichnungen, entsprechend der Eigenart des Produktes:
+b.156 einer der folgenden Bezeichnungen, entsprechend der Eigenart des Produktes:
 1. «Fleisch» oder branchenübliche Bezeichnung der Fleischstücke,
 2. «Fleischerzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) zum Gekochtessen» für Fleischerzeugnisse, die vor dem Verzehr erhitzt werden müssen (für rohe Hackfleischwaren, rohe Würste,
 rohe Kochpökelwaren usw.),
-3.152 «Fleischerzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) zum Rohessen» für Fleischerzeugnisse, die roh gegessen werden
+3.157 «Fleischerzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) zum Rohessen» für Fleischerzeugnisse, die roh gegessen werden
 können (Rohpökelwaren, Rohwurstwaren usw.),
 4. «Fleischerzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) gekocht» für alle gekochten Fleischerzeugnisse (für Kochpökelwaren, Brühwürste und Brühwurstwaren, Kochwürste und Kochwurstwaren, Pasteten, Terrinen, Mousse usw.),
-5.153 «(Tierart) oder branchenübliche Bezeichnung der Fleischstücke» für
+5.158 «(Tierart) oder branchenübliche Bezeichnung der Fleischstücke» für
 Fische, Krebs- und Weichtiere,
-6.154 «(Tierart)-Erzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) zum Gekochtessen» für Fisch-, Krebs- oder Weichtiererzeugnisse, die vor dem Verzehr erhitzt werden müssen,
-7.155 «(Tierart)-Erzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) zum Rohessen» für Fisch-, Krebs- und Weichtiererzeugnisse,
+6.159 «(Tierart)-Erzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) zum Gekochtessen» für Fisch-, Krebs- oder Weichtiererzeugnisse, die vor dem Verzehr erhitzt werden müssen,
+7.160 «(Tierart)-Erzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) zum Rohessen» für Fisch-, Krebs- und Weichtiererzeugnisse,
 die roh gegessen werden können,
-8.156 «(Tierart)-Erzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) gekocht» für alle gekochten Fisch-, Krebs- und Weichtiererzeugnisse.
+8.161 «(Tierart)-Erzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) gekocht» für alle gekochten Fisch-, Krebs- und Weichtiererzeugnisse.
 2 Kann das Produkt keiner der in Absatz 1 Buchstabe b genannten Produktegruppen
 
 zugeordnet werden, so muss statt dessen die Herstellungstechnologie oder die Art
@@ -3992,12 +3971,16 @@ der Behandlung angegeben werden.
 der Sachbezeichnung von Fleischerzeugnissen müssen fleischfremde, nicht
 übliche Zutaten zusätzlich angegeben werden.
 
-151
-152
-153
-154
-155
+4 An Stelle einer Sachbezeichnung nach den Absätzen 1 oder 2 darf nur bei folgen-
+
+den Fleischerzeugnissen die nachstehende allgemein übliche Bezeichnung als Sachbezeichnung verwendet werden:
+
 156
+157
+158
+159
+160
+161
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
@@ -4018,18 +4001,15 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-4 An Stelle einer Sachbezeichnung nach den Absätzen 1 oder 2 darf nur bei folgen-
-
-den Fleischerzeugnissen die nachstehende allgemein übliche Bezeichnung als Sachbezeichnung verwendet werden:
 (Rahm-)Blutwurst, Bündnerfleisch, Cervelas, (Bauern-, Deli-)Fleischkäse, Kalbsbratwurst, Landjäger, Leberwurst, Lyoner, Mortadella, Rohessspeck, Rohschinken,
 Salami (Milano, Nostrano, Varzi), (Bauern-, Hinter-, Koch-, Model-)Schinken,
 Schüblig, Schweinsbratwurst, Tessiner Trockenfleisch, Walliser Trockenfleisch,
-Wienerli.157
+Wienerli.162
 5 Ein Hinweis auf die Tierarten ist nicht erforderlich bei Fleischerzeugnissen, die
 
 ausschliesslich aus Fleisch von Tieren der Rinder- und Schweinegattung zusammengesetzt sind, sowie bei Verwendung einer traditionellen Bezeichnung nach
 Absatz 4. Wird in der Sachbezeichnung auf eine der beiden Tierarten hingewiesen,
-so muss deren Fleischanteil mehr als 50 Massenprozent des im Fleischerzeugnis verarbeiteten Fleisches betragen.158
+so muss deren Fleischanteil mehr als 50 Massenprozent des im Fleischerzeugnis verarbeiteten Fleisches betragen.163
 Art. 124
 
 Übrige Kennzeichnung
@@ -4040,34 +4020,24 @@ Zutaten aus Fleisch in Fleischerzeugnissen müssen im Verzeichnis der
 Zusammensetzung wie folgt angegeben werden:
 a.
 
-Muskelfleisch, inklusive Herz und Zunge: «...159 -Fleisch»;
+Muskelfleisch, inklusive Herz und Zunge: «...164 -Fleisch»;
 
 b.
 
-Innereien (Organe): «...160 ...(Angabe des Organs)»;
+Innereien (Organe): «...165 ...(Angabe des Organs)»;
 
 c.
 
-Fettgewebe: «...161 -Fett»;
+Fettgewebe: «...166 -Fett»;
 
 d.
 
 Speck, Schwarte, Blut und Plasma können ohne Angabe der Tierarten deklariert werden.
 
-1bis Absatz 1 gilt sinngemäss auch für Lebensmittel, die aus höchstens 20 Massenprozent Fleisch hergestellt sind.162
+1bis Absatz 1 gilt sinngemäss auch für Lebensmittel, die aus höchstens 20 Massenprozent Fleisch hergestellt sind.167
 2 Wursthüllen müssen im Verzeichnis der Zusammensetzung wie folgt angegeben
 
 werden:
-
-157
-158
-159
-160
-161
-162
-
-56
-
 a.
 
 nicht für den Verzehr geeignete Wursthüllen aus Natur- oder Kunstdarm:
@@ -4077,20 +4047,16 @@ b.
 
 gefärbte oder mit Tauchmasse behandelte Wursthüllen: «gefärbte Hülle».
 
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Tierart
-Tierart
-Tierart
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
-
 3 Mit dem Verbrauchsdatum (Art. 26 Abs. 1 Bst. a) zu versehen sind:
+
+162
+163
+164
+165
+166
+167
+
+56
 
 a.
 
@@ -4108,6 +4074,19 @@ d.
 
 erhitzte Brühwurstwaren (umgerötet und aufgeschnitten, nicht umgerötet)
 sowie deren Halbfabrikate (Brühwurstbrät usw.);
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Tierart
+Tierart
+Tierart
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+817.02
+
+Lebensmittelverordnung
 
 e.
 
@@ -4135,12 +4114,12 @@ gekochte Krebstiere, Weichtiere und Stachelhäuter;
 
 k.
 
-rohe Bratwürste.163
+rohe Bratwürste.168
 
 4 Die unter Absatz 3 genannten Lebensmittel können mit dem Mindesthaltbarkeits-
 
 datum (Art. 26 Abs. 1 Bst. b) versehen werden, wenn sie tiefgekühlt sind oder einem
-Verfahren unterzogen wurden, welches die Haltbarkeit deutlich verlängert.164
+Verfahren unterzogen wurden, welches die Haltbarkeit deutlich verlängert.169
 5 Verpackungen von Fleisch und Fleischerzeugnissen, die nicht für die Abgabe an
 
 Konsumentinnen und Konsumenten bestimmt sind, müssen nach den Artikeln 25
@@ -4151,44 +4130,28 @@ bei Fleisch: das Abpackdatum;
 
 b.
 
-bei Fleischerzeugnissen: das Herstellungsdatum.165
+bei Fleischerzeugnissen: das Herstellungsdatum.170
 
 6 Das Räuchern, Würzen, Marinieren oder Panieren von Fleisch und Fleischerzeug-
 
 nissen gilt nicht als genügende Bearbeitung oder Verarbeitung nach Artikel 22a
-Absatz 3.166
+Absatz 3.171
 
 4. Abschnitt: Verarbeitung, Behandlung und Aufbewahrung
 Art. 125
 
-... 167
+... 172
 
 1 Beim Transport, bei der Lagerung und beim Verkauf von Fleisch und Fleischer-
 
 zeugnissen müssen folgende Höchsttemperaturen eingehalten werden:
-163
-164
-165
-166
-167
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573). Siehe auch Abs. 7 der SchlB dieser Änd. am Ende dieses Textes.
-Augehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-
-57
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Transport
+
+168
+169
+170
+171
+172
 
 Lagerung
 
@@ -4219,15 +4182,37 @@ c.
 
 übrige Fleischerzeugnisse
 
-d.168 Fische, Krebstiere, Weichtiere,
-Stachelhäuter, ganz oder in Teilen,
-ausgenommen lebende
-
 7 °C
 
 5 °C
 
 5 °C
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573). Siehe auch Abs. 7 der SchlB dieser Änd. am Ende dieses Textes.
+Augehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+
+57
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+d.173 Fische, Krebstiere, Weichtiere,
+Stachelhäuter, ganz oder in Teilen,
+ausgenommen lebende
+
+Transport
+
+Lagerung
+
+Verkauf
 
 2 °C
 
@@ -4281,7 +4266,7 @@ Sterilprodukte, Rohwurstwaren mit abgebrochener Reifung, gereifte Rohwurst- und 
 
 9. Kapitel:
 Fleischextrakt, Fleischbouillon und -consommée, Sulze,
-Speisegelatine169
+Speisegelatine174
 Art. 126
 
 Definitionen
@@ -4292,11 +4277,16 @@ eingedickter wässriger Auszug aus möglichst fettfreiem Muskelfleisch, dem zur
 Konservierung Speisesalz zugegeben werden darf.
 2 Fleischbouillon (Fleischbrühe) und Fleischconsommée sind feste, halbfeste oder
 
-flüssige Zubereitungen, die Suppe ergeben und Fleisch oder Fleischextrakt enthal168
+flüssige Zubereitungen, die Suppe ergeben und Fleisch oder Fleischextrakt enthalten. Es dürfen Zutaten wie Knochenauszüge, tierische oder pflanzliche Fette, Würze,
+Hefeextrakte, Gemüse, Gemüseauszüge, Zuckerarten, Speisesalz, Stärke, Gewürze
+oder Kräuter oder deren Extrakte zugegeben werden.175
+173
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-169 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+174 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+175 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 58
@@ -4305,16 +4295,13 @@ Lebensmittelverordnung
 
 817.02
 
-ten. Es dürfen Zutaten wie Knochenauszüge, tierische oder pflanzliche Fette, Würze,
-Hefeextrakte, Gemüse, Gemüseauszüge, Zuckerarten, Speisesalz, Stärke, Gewürze
-oder Kräuter oder deren Extrakte zugegeben werden.170
 3 Sulze ist eine gallertige Masse, die durch Auskochen von Sehnen, Knorpeln, Kno-
 
 chen usw. unter Zugabe von Zutaten wie Würze, Gewürze, Speisesalz oder Zuckerarten hergestellt wird. Sie kann auch auf der Basis von Gelatine hergestellt werden.
 Sie muss, mit Wasser angerührt und erwärmt in Formen gegossen, beim Erkalten
-eine Gallerte geben.171
+eine Gallerte geben.176
 4 Speisegelatine ist ein Eiweiss, das durch partielle Hydrolyse aus dem Kollagen von
-Haut, Sehnen, Bändern, Knochen usw. von Tieren gewonnen wird. Für Speisegelatine gilt Artikel 122 sinngemäss.172
+Haut, Sehnen, Bändern, Knochen usw. von Tieren gewonnen wird. Für Speisegelatine gilt Artikel 122 sinngemäss.177
 
 Art. 127
 
@@ -4336,30 +4323,27 @@ gelfett enthalten, dass der Geruch und Geschmack nach Geflügel deutlich zur Gel
 4 Für Fischbouillon gilt Absatz 3 sinngemäss.
 5 Speisegelatine muss einen Eiweissgehalt von mindestens 84 Massenprozent auf-
 
-weisen.173
-Art. 128174
+weisen.178
+Art. 128179
 
 Kennzeichnung
 
 1 Fleischextrakt und Fleischbouillon, welche nicht aus Fleisch vom Rind stammen,
 
 müssen entsprechend bezeichnet werden (z. B. «Schweinefleischextrakt»).
+2 Speisegelatine, welche aus Rohmaterialien vom Schwein stammt, ist als «Speise-
 
-170
-171
-172
-173
-174
+gelatine» oder «Gelatine» zu deklarieren. Für Speisegelatine, welche nicht ausschliesslich aus Rohmaterialien vom Schwein stammt, müssen diese Tierarten angegeben werden (z. B. «Rinderspeisegelatine»).
+
+176
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+177 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+178 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+179 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 59
@@ -4367,10 +4351,6 @@ Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 817.02
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-2 Speisegelatine, welche aus Rohmaterialien vom Schwein stammt, ist als «Speise-
-
-gelatine» oder «Gelatine» zu deklarieren. Für Speisegelatine, welche nicht ausschliesslich aus Rohmaterialien vom Schwein stammt, müssen diese Tierarten angegeben werden (z. B. «Rinderspeisegelatine»).
 
 10. Kapitel: Würze, Bouillon, Suppe, Sauce
 Art. 129
@@ -4380,11 +4360,11 @@ Definitionen
 1 Würze ist das flüssige, halbfeste oder feste Abbauprodukt von Eiweissstoffen, das
 
 der Verbesserung oder Verstärkung des Geschmacks von Speisen dient. Zur Erzielung bestimmter Geschmacksrichtungen können ihr Zutaten wie Fleisch-, Hefe-,
-Pilz-, Gewürz- oder Gemüseextrakte sowie Zuckerarten zugegeben werden.175
+Pilz-, Gewürz- oder Gemüseextrakte sowie Zuckerarten zugegeben werden.180
 2 Streuwürze ist ein festes, mischfähiges, auf Basis von Speisesalz hergestelltes Er-
 
 zeugnis. Ihm können weitere Zutaten wie Hefe, Gemüse, Pilze, Gewürze und, zur
-Erzielung einer besseren Rieselfähigkeit, Stärke oder Fett zugegeben werden.176
+Erzielung einer besseren Rieselfähigkeit, Stärke oder Fett zugegeben werden.181
 3 Würzmischung
 
 ist Streuwürze mit mindestens 10 Massenprozent Gewürzen,
@@ -4394,15 +4374,15 @@ Küchenkräutern oder deren Mischungen.
 
 auch säurehydrolytischen Abbau überwiegend von Sojabohnen und entfettetem
 Sojamehl hergestellt wird. Zur Geschmacksbeeinflussung kann sie Zutaten wie
-Speisesalz oder Zuckerarten enthalten.177 178
+Speisesalz oder Zuckerarten enthalten.182 183
 5 Bouillon
 
 (klare Suppe) ist eine feste, halbfeste oder flüssige Zubereitung aus
-Zutaten wie Hefeextrakt, Würze, Fett, Zuckerarten, Gemüse, Gewürzen, Gewürzextrakt oder Speisesalz.179
+Zutaten wie Hefeextrakt, Würze, Fett, Zuckerarten, Gemüse, Gewürzen, Gewürzextrakt oder Speisesalz.184
 
 6 Suppe und Sauce sind Erzeugnisse aus Zutaten wie Bouillons, Getreide- oder
 
-Leguminosenmehlen, Stärkemehlen, Eiern oder Milch.180
+Leguminosenmehlen, Stärkemehlen, Eiern oder Milch.185
 Art. 130
 
 Mindestanforderungen und Zusammensetzungsmerkmale
@@ -4411,13 +4391,21 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 
 masse einen Gehalt an Aminosäure-Stickstoff von mindestens 2 Massenprozent und
 an Gesamtstickstoff von mindestens 4 Massenprozent aufweisen. Der Speisesalzgehalt darf höchstens 50 Massenprozent in der Trockenmasse betragen.
+2 Sojasauce muss mindestens 1 Massenprozent Gesamtstickstoff, 0,4 Massenprozent
 
-175
-176
-177
-178
-179
+Aminosäure-Stickstoff und 25 Massenprozent Trockensubstanz enthalten.
+3 Bouillon (klare Suppe) darf pro Liter des nach Vorschrift zubereiteten Endproduk-
+
+tes nicht weniger als 50 mg Gesamtstickstoff und nicht mehr als 12,5 g Speisesalz
+enthalten.186
+
 180
+181
+182
+183
+184
+185
+186
 
 60
 
@@ -4431,18 +4419,12 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
 
 Lebensmittelverordnung
 
 817.02
 
-2 Sojasauce muss mindestens 1 Massenprozent Gesamtstickstoff, 0,4 Massenprozent
-
-Aminosäure-Stickstoff und 25 Massenprozent Trockensubstanz enthalten.
-3 Bouillon (klare Suppe) darf pro Liter des nach Vorschrift zubereiteten Endproduk-
-
-tes nicht weniger als 120 mg Aminosäure-Stickstoff, 200 mg Gesamtstickstoff und
-nicht mehr als 12,5 g Speisesalz enthalten.
 4 Hefeextrakt, der als solcher an Konsumentinnen oder Konsumenten abgegeben
 
 wird, darf nicht mehr als 25 Massenprozent Wasser und nicht mehr als
@@ -4451,7 +4433,7 @@ mindestens 3 Massenprozent betragen.
 5 Bratensauce muss pro Liter des nach Vorschrift zubereiteten Endproduktes min-
 
 destens 140 mg Kreatinin aus dem zugegebenen Fleisch oder Fleischextrakt enthalten.
-Art. 131181
+Art. 131187
 
 Kennzeichnung
 
@@ -4488,18 +4470,9 @@ Müllereiprodukte
 1 Müllereiprodukte sind mechanisch zerkleinerte Getreidearten oder Hülsenfrüchte,
 
 die allenfalls zusätzlich behandelt werden.
-
-181
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-
-61
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 2 Je nach Herstellungsverfahren werden unterschieden:
+
+187
 
 a.
 
@@ -4514,6 +4487,14 @@ c.
 Flocken, Flöckli: das aus ganzem, geschältem Getreide, aus Nacktfrucht
 oder aus Grütze oder Graupen mit Dampf und anschliessendem Trocknen
 hergestellte Müllereiprodukt;
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+
+61
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 d.
 
@@ -4551,16 +4532,12 @@ l.
 
 Quellmehl: Mehl mit verkleistertem Stärkeanteil.
 
-Art. 135182
+Art. 135188
 
 Normalmehl
 
 1 Normalmehl (Mehl) ist das aus Weizen hergestellte Müllereiprodukt.
 2 Folgende Sorten werden unterschieden:
-
-182
-
-62
 
 a.
 
@@ -4579,13 +4556,6 @@ d.
 Vollkornmehl: aus dem ganzen Getreidekorn gewonnenes Mehl, mit oder
 ohne äusserste Schalenteile; die Gesamtausbeute muss mindestens 98 Massenprozent des gesamten Getreidekorns betragen.
 
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
-
 3 Zur Verbesserung der Backfähigkeit können dem Mehl bis insgesamt höchstens
 
 5 Massenprozent Dinkel, Roggen, Quellmehle, Gluten (Weizenkleber), enzymaktives Malzmehl sowie Acerolapulver oder andere geeignete Lebensmittel mit einem
@@ -4594,6 +4564,18 @@ hohen natürlichen Gehalt an Ascorbinsäure zugegeben werden.
 
 nach Absatz 3 darf als Trägerstoffe Zutaten wie Maniokstärke,
 Maltodextrin oder Weizenstärke bis zu 70 Massenprozent enthalten.
+
+188
+
+62
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+817.02
+
+Lebensmittelverordnung
+
 Art. 136
 
 Spezialmehl
@@ -4604,6 +4586,12 @@ Art. 137
 Stärke
 
 Stärke (Weizen-, Reis-, Kartoffelstärke, Sago oder Tapioka usw.) ist ein Reservepolysaccharid, das aus Pflanzen gewonnen wird.
+Art. 137a189
+
+Maltodextrin
+
+Maltodextrin ist ein wasserlösliches Kohlenhydrat, das durch teilweisen Abbau von
+Stärke gewonnen wird und ein Dextrose-Äquivalent von 3–20 Massenprozent aufweist.
 Art. 138
 
 Paniermehl
@@ -4620,7 +4608,7 @@ hergestellt.
 2 Malzextrakt kann auch aus einem Gemisch von Malz und Gerste unter Zusatz von
 
 im Malz natürlicherweise vorhandenen Enzymen gewonnen werden. Dabei muss der
-Malzanteil mindestens 25 Massenprozent betragen.183
+Malzanteil mindestens 25 Massenprozent betragen.190
 
 2. Abschnitt: Mindestanforderungen und Zusammensetzungsmerkmale
 Art. 140
@@ -4632,16 +4620,8 @@ Vorbehalten bleibt Absatz 3.
 müssen folgende Mineralstoffgehalte (Aschegehalt) aufweisen
 (bezogen auf die Trockensubstanz):
 
-183
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-63
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
+189
+190
 
 a.
 
@@ -4654,6 +4634,16 @@ b.
 Halbweissmehl
 
 0,64–0,90 Massenprozent
+
+Eingefügt durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+63
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 c.
 
@@ -4693,7 +4683,7 @@ Art. 142
 entsprechend gekennzeichnet werden.
 2 Zugaben nach Artikel 135 Absatz 3, einschliesslich die Trägerstoffe der natürli-
 
-chen Ascorbinsäurequelle, müssen im Verzeichnis der Zutaten aufgeführt werden.184
+chen Ascorbinsäurequelle, müssen im Verzeichnis der Zutaten aufgeführt werden.191
 
 12. Kapitel: Brot, Back- und Dauerbackwaren
 1. Abschnitt: Brot
@@ -4704,30 +4694,29 @@ Definitionen
 1 Normalbrot (Brot) ist der gebackene Teig, der ausschliesslich aus Normalmehl
 
 (Art. 135), Wasser, Speisesalz sowie Backhefe oder Sauerteig hergestellt worden ist.
+2 Spezialbrot ist:
 
-184
+a.
+
+191
 
 64
+
+Normalbrot mit Zutaten wie Milch, Fett oder Früchten;
 
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 Lebensmittelverordnung
 
-817.02
-
-2 Spezialbrot ist:
-
-a.
-
-Normalbrot mit Zutaten wie Milch, Fett oder Früchten;
-
 b.
+
+817.02
 
 der gebackene Teig aus Spezialmehl (Art. 136) mit oder ohne Zutaten wie
 Milch, Fett oder Früchten.
 
-Art. 144185
+Art. 144192
 
 Zusammensetzungsmerkmale
 
@@ -4739,10 +4728,10 @@ Sachbezeichnung
 
 1 Als «Weiss-», «Halbweiss-», «Ruch-» oder «Vollkornbrot» darf nur Normalbrot
 
-(Art. 143 Abs. 1) bezeichnet werden.186
+(Art. 143 Abs. 1) bezeichnet werden.193
 2 Spezialbrot muss entsprechend bezeichnet werden (z. B. als Roggenbrot, Dinkelbrot, Grahambrot, Fünfkornbrot, Milchbrot, Butterzopf, Toastbrot oder Früchtebrot).
 Dabei gelten folgende Anforderungen:
-a.187 Wird ein Spezialbrot nach einer Getreideart benannt, so muss der Anteil des
+a.194 Wird ein Spezialbrot nach einer Getreideart benannt, so muss der Anteil des
 entsprechenden Mehls bei Weizen-, Dinkel- und Roggenmehl mehr als
 50 Massenprozent, bei Mais, Reis, Gerste, Hafer, Sorghum, Hirse und Triticale mehr als 25 Massenprozent betragen.
 b.
@@ -4760,31 +4749,37 @@ d.
 In der Sachbezeichnung darf auf einen Buttergehalt hingewiesen werden
 (z. B. «Butterzopf»), wenn das Erzeugnis in der Trockenmasse einen Butterfettgehalt von mindestens 70 g pro Kilogramm aufweist. Die Zugabe von
 Speisefetten und -ölen sowie von Margarinen und Minarinen ist in diesem
-Fall nicht erlaubt.188
+Fall nicht erlaubt.195
 
-185
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-186 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-187 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-188 Zweiter Satz eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-
-65
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-Art. 145a189
+Art. 145a196
 
 Übrige Kennzeichnung
 
 Wird Normalbrot aus Normalmehl hergestellt, dem Zutaten nach Artikel 135
 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich die Trägerstoffe der
 natürlichen Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
+
+192
+193
+194
+195
+196
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Zweiter Satz eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+65
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 2. Abschnitt: Back- und Dauerbackwaren
 Art. 146
@@ -4793,7 +4788,7 @@ Definitionen
 
 1 Backwaren sind durch Backen oder ähnliche Verfahren (z. B. Extrusion) herge-
 
-stellte Lebensmittel aus Müllereiprodukten, Zuckerarten, Fetten, Eiern oder Eierbestandteilen, mit oder ohne Füllungen, Überzüge, Garnituren usw.190 Als weitere
+stellte Lebensmittel aus Müllereiprodukten, Zuckerarten, Fetten, Eiern oder Eierbestandteilen, mit oder ohne Füllungen, Überzüge, Garnituren usw.197 Als weitere
 Zutaten können Milch und Milchprodukte, Kakao, Schokolade, Couverture, Glasurmassen, Honig, Gewürze, Nüsse, Fruchtzubereitungen usw. verwendet werden.
 2 Feinbackwaren sind süsse oder salzige Backwaren wie Nussgipfel, Brioche, Berli-
 
@@ -4811,7 +4806,7 @@ a.
 Bei Milch: 1 kg des Gebäckanteils muss mindestens 100 g Milch oder die
 entsprechende Menge Vollmilchpulver enthalten.
 
-b.191 Bei Butter: 1 kg des Gebäckanteils muss mindestens 100 g Butter enthalten.
+b.198 Bei Butter: 1 kg des Gebäckanteils muss mindestens 100 g Butter enthalten.
 Die Zugabe von Speisefetten und -ölen sowie von Margarinen und Minarinen ist, ausser beim traditionellen Petit-Beurre, nicht erlaubt. Beim PetitBeurre muss der Buttergehalt mindestens 25 g auf 1 kg des Fertigproduktes
 und der Butterfettgehalt mindestens 20 Massenprozent des gesamten Fettanteils betragen.
 c.
@@ -4819,35 +4814,34 @@ c.
 Bei Eiern: 1 kg des Gebäckanteils muss mindestens 100 g Eierinhalt oder die
 entsprechende Menge Trockenvollei enthalten.
 
-d.192 Bei Honig: Der Gebäckanteil muss mindestens gleich viel Honig wie
+d.199 Bei Honig: Der Gebäckanteil muss mindestens gleich viel Honig wie
 Zuckerarten enthalten.
 e.
 
-189
-
 Bei Vollkorn: Der Mehlanteil muss mindestens 70 Massenprozent Vollkornmahlprodukt enthalten.
 
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-190 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-191 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-192 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-66
-
-Lebensmittelverordnung
-
-Art. 147a193
-
-817.02
+Art. 147a200
 
 Übrige Kennzeichnung
 
 Werden Back-, Feinback- oder Dauerbackwaren aus Normalmehl hergestellt, dem
 Zutaten nach Artikel 135 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich die Trägerstoffe der natürlichen Ascorbinsäurequelle, im Verzeichnis
 der Zutaten aufzuführen.
+197
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+198 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+199 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+200 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+66
+
+Lebensmittelverordnung
+
+817.02
 
 13. Kapitel: Backhefe
 Art. 148
@@ -4891,20 +4885,7 @@ Pudding und Crème
 
 1 Pudding und Crème sind halbfeste oder dickflüssige Zubereitungen aus Müllerei-
 
-produkten oder Stärke von Getreide, Leguminosen, Kartoffeln oder anderen Knollenfrüchten mit Milch, Fett, Eiern, Zuckerarten, Wasser oder anderen Zutaten.194
-193
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-194 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-67
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
+produkten oder Stärke von Getreide, Leguminosen, Kartoffeln oder anderen Knollenfrüchten mit Milch, Fett, Eiern, Zuckerarten, Wasser oder anderen Zutaten.201
 2 Sie können geschmackgebende Zutaten wie Fruchtsaft, Kakao, Mandelmehl, ver-
 
 mahlene Nüsse, getrocknete Früchte oder Fruchtbestandteile oder Gewürze enthalten.
@@ -4915,8 +4896,19 @@ Pudding- und Crèmepulver
 Pudding- und Crèmepulver muss bei Zubereitung nach Gebrauchsanweisung ein
 Lebensmittel nach Artikel 150 ergeben.
 
+201
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+67
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 15. Kapitel: Teigwaren
-Art. 152195
+Art. 152202
 
 Definition
 
@@ -4939,16 +4931,7 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 2 Die titrierbare Säure von Trockenteigwaren darf, ausser bei Eierteigwaren, nicht
 
 mehr als 10 ml NaOH (1 mol/l) pro 100 g betragen.
-3 Eierteigwaren müssen mindestens 135 g Eierinhalt von Schalen- oder Gefriereiern
-
-oder 36 g Trockenvollei auf 1 kg Müllereiprodukte enthalten. Bei der Verwendung
-von Eierkonserven muss das Verhältnis von Eiweiss und Eigelb demjenigen von
-Vollei entsprechen. Die Zugabe von Speisesalz ist gestattet.
-4 Milchteigwaren
-
-müssen mindestens 20 g Milchtrockenmasse pro Kilogramm
-Müllereiprodukte enthalten.
-
+3–4 ...203
 5 Die Zugabe von Hühnerei- und Klebereiweiss, Speisefett und Speiseöl sowie von
 
 Speisesalz ist gestattet.
@@ -4959,25 +4942,36 @@ Sachbezeichnung
 1 Als «Teigwaren» bezeichnete Produkte dürfen nur aus Weizenmahlprodukten her-
 
 gestellt sein.
+2 Werden Teigwaren mit anderen Müllereiprodukten (z. B. Mehl von Roggen, Ger-
 
-195
+ste, Hafer, Dinkel oder Soja) hergestellt, so ist dies in der Sachbezeichnung entsprechend anzugeben.
+3 Die Zugabe von Gemüse oder andern Zutaten muss in der Sachbezeichnung ange-
 
-68
+geben werden. Ausgenommen sind die Zutaten nach Artikel 153 Absatz 5 sowie
+Eier und Milch.204
+3bis In der Sachbezeichnung darf auf Eier hingewiesen werden («Eierteigwaren»),
+wenn das Erzeugnis mindestens 135 g Eierinhalt von Schalen- oder Gefriereiern
+oder 36 g Trockenvollei auf 1 kg Müllereiprodukte enthält. Bei Verwendung von
+Eierkonserven muss das Verhältnis von Eiweiss und Eigelb demjenigen von Vollei
+entsprechen.205
+
+202
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
+203 Aufgehoben durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+204 Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+205 Eingefügt durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+
+68
 
 Lebensmittelverordnung
 
 817.02
 
-2 Werden Teigwaren mit anderen Müllereiprodukten (z. B. Mehl von Roggen, Ger-
+3ter In der Sachbezeichnung darf auf Milch hingewiesen werden («Milchteigwaren»),
 
-ste, Hafer, Dinkel oder Soja) hergestellt, so ist dies in der Sachbezeichnung entsprechend anzugeben.
-3 Die Zugabe von Eiern, Milch, Gemüse oder andern Zutaten muss in der Sachbe-
-
-zeichnung angegeben werden. Ausgenommen sind die Zutaten nach Artikel 153
-Absatz 5.
+wenn das Erzeugnis mindestens 20 g Milchtrockenmasse pro Kilogramm Müllereiprodukte enthält.206
 4 Enthalten Eierteigwaren Eier, die nicht vom Huhn stammen, muss die zugegebene
 
 Eierart in der Sachbezeichnung angegeben werden.
@@ -5023,6 +5017,9 @@ Mindestanforderungen
 
 Eier, die zur Abgabe an Konsumentinnen oder Konsumenten bestimmt sind, müssen
 folgende Anforderungen erfüllen:
+
+206
+
 a.
 
 Luftkammerhöhe: höchstens 9 mm;
@@ -5039,15 +5036,17 @@ d.
 
 Eiweiss (Eiklar): klar, durchsichtig, frei von fremden Einlagerungen jeder
 Art;
+
+e.
+
+Dotter: frei von fremden Einschlüssen;
+Eingefügt durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+
 69
 
 817.02
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-e.
-
-Dotter: frei von fremden Einschlüssen;
 
 f.
 
@@ -5237,7 +5236,7 @@ l.
 
 Walnuss-Schale (Juglans regia);
 
-m.196 Kaliumaluminiumsilicat (E555).
+m.207 Kaliumaluminiumsilicat (E555).
 2 Zum Stempeln von Eiern dürfen verwendet werden:
 
 a.
@@ -5269,7 +5268,7 @@ dazu beitragen, bestimmte ernährungsphysiologische Wirkungen zu erzielen.
 
 2 Als Speziallebensmittel gelten:
 
-196
+207
 
 72
 
@@ -5312,17 +5311,17 @@ Lebensmittelverordnung
 
 817.02
 
-i.197 eiweissangereicherte Lebensmittel (Art. 179);
-j.198 nahrungsfaserreiche Lebensmittel (Art. 180);
-k.199 zur Gewichtskontrolle bestimmte Lebensmittel (Art. 181);
-l.200 Säuglingsanfangs- und Folgenahrungen (Art. 182);
-m.201 Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder
+i.208 eiweissangereicherte Lebensmittel (Art. 179);
+j.209 nahrungsfaserreiche Lebensmittel (Art. 180);
+k.210 zur Gewichtskontrolle bestimmte Lebensmittel (Art. 181);
+l.211 Säuglingsanfangs- und Folgenahrungen (Art. 182);
+m.212 Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder
 (Art. 183);
-n.202 Nahrungsmittel für Personen mit erhöhtem Energie- und Nährstoffbedarf
+n.213 Nahrungsmittel für Personen mit erhöhtem Energie- und Nährstoffbedarf
 (Art. 184);
-o.203 malzextrakthaltige Nahrungsmittel (Art. 184a);
-p.204 Nahrungsergänzungen (Art. 184b);
-q.205 coffeinhaltige Spezialgetränke (Art. 184c).
+o.214 malzextrakthaltige Nahrungsmittel (Art. 184a);
+p.215 Nahrungsergänzungen (Art. 184b);
+q.216 coffeinhaltige Spezialgetränke (Art. 184c).
 Art. 166
 
 Allgemeine Anforderungen
@@ -5332,7 +5331,7 @@ Allgemeine Anforderungen
 (Normalerzeugnisse) durch ihre Zusammensetzung oder ihr Herstellungsverfahren
 deutlich unterscheiden. Alkohol darf nur so weit enthalten sein, als dieser aus
 Eigengärung herrührt und die aufgenommene Alkoholmenge bei bestimmungsgemässem Konsum des betreffenden Lebensmittels 1 Gramm pro Tagesration nicht
-überschreitet.206
+überschreitet.217
 2 Die Anforderungen an Normalerzeugnisse gelten sinngemäss auch für Spezial-
 
 lebensmittel, ausser wenn sich Abweichungen aufgrund der besonderen Zweckbestimmung als notwendig erweisen.
@@ -5340,16 +5339,16 @@ lebensmittel, ausser wenn sich Abweichungen aufgrund der besonderen Zweckbestimm
 
 abgegeben werden, ausser wenn sie an Ort und Stelle konsumiert werden.
 
-197
-198
-199
-200
-201
-202
-203
-204
-205
-206
+208
+209
+210
+211
+212
+213
+214
+215
+216
+217
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
@@ -5384,7 +5383,7 @@ Anpreisungen
 
 Allgemeine Hinweise auf die besondere Zweckbestimmung und die besondere
 ernährungsphysiologische Wirkung eines Speziallebensmittels wie z. B. «zur besonderen Ernährung bei Diabetes mellitus im Rahmen eines Diätplanes» sind zulässig.
-Art. 168207
+Art. 168218
 Art. 169
 
 Kennzeichnung
@@ -5403,7 +5402,7 @@ die Nährwertkennzeichnung nach Artikel 36;
 
 c.
 
-... 208
+... 219
 
 2 Zusätzlich zu den Angaben nach Absatz 1 kann der Hinweis «10 g Kohlenhydrate
 
@@ -5411,25 +5410,24 @@ c.
 werden.
 3 Speziallebensmittel dürfen durch den Hinweis «diätetisch» gekennzeichnet wer-
 
-den. Ausgenommen sind Säuglingsanfangs- und Folgenahrungen sowie Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder.209
+den. Ausgenommen sind Säuglingsanfangs- und Folgenahrungen sowie Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder.220
 4 Speziallebensmittel, die Süssungsmittel enthalten, müssen in der Nähe der Sach-
 
-bezeichnung den Hinweis «mit Süssungsmittel(n)» tragen.210 Auf Produkten, denen
+bezeichnung den Hinweis «mit Süssungsmittel(n)» tragen.221 Auf Produkten, denen
 neben Süssungsmitteln auch Zuckerarten zugegeben wurden, muss ein Hinweis wie
-«mit Zucker und Süssungsmittel(n)» angebracht werden.211
-5-6 ... 212
-
+«mit Zucker und Süssungsmittel(n)» angebracht werden.222
+5-6 ... 223
 7 Produkte, die Aspartam enthalten, müssen einen Hinweis wie «enthält eine Phenyl-
 
-alaninquelle» tragen.213
+alaninquelle» tragen.224
 
-207
-208
-209
-210
-211
-212
-213
+218
+219
+220
+221
+222
+223
+224
 
 74
 
@@ -5475,7 +5473,7 @@ Würzen und Senf als streng natriumarm, wenn ihr Natriumgehalt nicht mehr als
 0,12 g pro 100 g beträgt.
 3 Speisesalzersatz oder Diätsalz sind Salzmischungen aus Kaliumsulfat, Kalium-,
 Magnesium-, Ammonium-, Calcium- und Cholinsalz von organischen und anorganischen Säuren wie Glutamin-, Adipin-, Kohlen-, Bernstein-, Milch-, Zitronen-,
-Apfel-, Wein-, Essig-, Salz- oder Orthophosphorsäure.214 Der Natriumgehalt darf
+Apfel-, Wein-, Essig-, Salz- oder Orthophosphorsäure.225 Der Natriumgehalt darf
 0,12 g pro 100 g nicht übersteigen.
 4 Der Natrium- und der Kaliumgehalt des genussfertigen Produktes sind in Gramm
 
@@ -5496,7 +5494,7 @@ Reis, Kartoffeln, Buchweizen, Soja usw.) oder durch einen glutenfrei gemachten
 Rohstoff ersetzt worden ist. Der Gehalt an Prolamin (Gliadin) darf 10 mg pro 100 g
 Trockenmasse nicht übersteigen.
 
-214
+225
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 
@@ -5512,7 +5510,7 @@ Energieverminderte und energiearme Lebensmittel
 
 1 Ein Lebensmittel gilt als energievermindert (kalorienvermindert), wenn der Ener-
 
-giewert im genussfertigen Produkt im Vergleich zum entsprechenden Normalerzeugnis um mindestens 30 Prozent herabgesetzt ist.215 Die Energiereduktion darf
+giewert im genussfertigen Produkt im Vergleich zum entsprechenden Normalerzeugnis um mindestens 30 Prozent herabgesetzt ist.226 Die Energiereduktion darf
 nicht über die Verminderung des Eiweissgehaltes erreicht werden.
 2 Ein
 
@@ -5535,7 +5533,7 @@ Zuckerfreie Lebensmittel
 
 sprechenden Normalerzeugnis weggelassen oder vollständig durch Süssungsmittel
 ersetzt worden sind und der Gehalt an Zuckerarten, die natürlicherweise enthalten
-sind, 1 g pro 100 g Trockenmasse nicht überschreitet.216
+sind, 1 g pro 100 g Trockenmasse nicht überschreitet.227
 2 Die Anpreisungen «zahnschonend» und «zahnfreundlich» in Packungs-, Etiketten-
 
 oder Werbetexten müssen durch ein zahnmedizinischen Gutachten nachgewiesen
@@ -5546,7 +5544,7 @@ Für Diabetiker verwendbare Lebensmittel
 
 Für Diabetiker verwendbare Lebensmittel müssen folgende Anforderungen erfüllen:
 
-215
+226
 
 a.
 
@@ -5562,7 +5560,7 @@ Verhältnis zu Zucker hat,
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-216 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+227 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 76
@@ -5577,9 +5575,9 @@ Maltodextrine, ausser wenn sie als Trägerstoff verwendet werden und
 der Anteil im genussfertigen Produkt höchstens 2 Massenprozent
 beträgt.
 
-c.217 An Stelle der Stoffe nach Buchstabe b dürfen nur Fructose, Süssungsmittel
+c.228 An Stelle der Stoffe nach Buchstabe b dürfen nur Fructose, Süssungsmittel
 sowie Polydextrose zugegeben werden.
-Art. 178218
+Art. 178229
 Art. 179
 
 Eiweissangereicherte Lebensmittel
@@ -5598,7 +5596,7 @@ Produkt mindestens 10 Massenprozent beträgt und in der Tagesration mindestens
 2 Bei nahrungsfaserreichen Getränken genügt ein Gehalt von 10 g in der Tages-
 
 ration.
-Art. 181219
+Art. 181230
 
 Lebensmittel für eine gewichtskontrollierende Ernährung
 
@@ -5629,12 +5627,12 @@ b.
 bei Erzeugnissen zum Ersatz einer oder mehrerer Mahlzeiten: «Mahlzeit für
 eine gewichtskontrollierende Ernährung».
 
-217
+228
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-218 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-219 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+229 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+230 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 
 77
 
@@ -5642,7 +5640,7 @@ Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-5 Abweichend von Artikel 8 der Nährwertverordnung vom 26. Juni 1995220 sind der
+5 Abweichend von Artikel 8 der Nährwertverordnung vom 26. Juni 1995231 sind der
 Energiewert, der Gehalt an Eiweiss, Kohlenhydraten, Fett und an allen in Anhang 7
 enthaltenen Vitaminen und Mineralstoffen je angegebene Menge des genussfertigen,
 zum Verbrauch angebotenen Erzeugnisses anzugeben. Im Falle der Erzeugnisse zum
@@ -5697,7 +5695,7 @@ nach und nach abwechslungsreichen Kost dieser Personengruppe darstellt.
 
 a.
 
-220
+231
 
 78
 
@@ -5709,7 +5707,7 @@ Lebensmittelverordnung
 
 817.02
 
-abis.221 Sie wird aus den in Anhang 2 definierten Proteinquellen und gegebenenfalls anderen Zutaten hergestellt, deren Eignung für die besondere Ernährung von Säuglingen von der Geburt an durch allgemein anerkannte wissenschaftliche Erkenntnisse nachgewiesen ist. Die in Anhang 2 festgelegten
+abis.232 Sie wird aus den in Anhang 2 definierten Proteinquellen und gegebenenfalls anderen Zutaten hergestellt, deren Eignung für die besondere Ernährung von Säuglingen von der Geburt an durch allgemein anerkannte wissenschaftliche Erkenntnisse nachgewiesen ist. Die in Anhang 2 festgelegten
 Verbote und Einschränkungen sind zu beachten.
 b.
 
@@ -5722,8 +5720,8 @@ werden.
 
 4 Für Folgenahrung gelten folgende Anforderungen:
 
-a.222 Die Zusammensetzung muss den in Anhang 4 aufgeführten Kriterien entsprechen.
-abis.223 Sie wird aus den in Anhang 4 definierten Proteinquellen und gegebenenfalls anderen Zutaten hergestellt, deren Eignung für die besondere Ernährung von über vier Monaten alten Säuglingen durch allgemein anerkannte
+a.233 Die Zusammensetzung muss den in Anhang 4 aufgeführten Kriterien entsprechen.
+abis.234 Sie wird aus den in Anhang 4 definierten Proteinquellen und gegebenenfalls anderen Zutaten hergestellt, deren Eignung für die besondere Ernährung von über vier Monaten alten Säuglingen durch allgemein anerkannte
 wissenschaftliche Erkenntnisse nachgewiesen ist. Die in Anhang 4 festgelegten Verbote und Einschränkungen sind zu beachten.
 b.
 
@@ -5759,13 +5757,13 @@ bei Folgenahrung: die Angabe, dass das Erzeugnis nur Teil einer Mischkost
 sein soll und dass es nicht als Ersatz für Muttermilch während der ersten vier
 Lebensmonate verwendet werden darf;
 
-221
+232
 
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-222 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+233 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-223 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+234 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 
 79
@@ -5774,7 +5772,7 @@ Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-d.224 die durchschnittliche Menge aller in den Anhängen 2 und 4 enthaltenen
+d.235 die durchschnittliche Menge aller in den Anhängen 2 und 4 enthaltenen
 Mineralstoffe und Vitamine und gegebenenfalls an Cholin, Inositol, Carnitin
 und Taurin je 100 ml der genussfertigen Zubereitung;
 e.
@@ -5783,7 +5781,7 @@ eine Anleitung zur richtigen Zubereitung sowie die Warnung, dass eine
 unangemessene Zubereitung gesundheitsschädlich sein kann.
 
 6bis Bei Folgenahrung kann zusätzlich zur Angabe der Menge der Vitamine und
-Mineralstoffe der prozentuale Anteil an den in Anhang 6 aufgeführten Referenzwerten angegeben werden, sofern dieser Anteil mindestens 15 Prozent beträgt.225
+Mineralstoffe der prozentuale Anteil an den in Anhang 6 aufgeführten Referenzwerten angegeben werden, sofern dieser Anteil mindestens 15 Prozent beträgt.236
 7 Auf
 
 der Packung, der Etikette oder den Beipackzetteln dürfen nur in den in
@@ -5796,21 +5794,21 @@ Säuglingsanfangsnahrung gemacht werden.
 der Verpackung von Säuglingsanfangsnahrung dürfen weder Bilder noch
 Texte stehen, die das Erzeugnis idealisieren, insbesondere dürfen keine Kinder
 abgebildet werden.
-Art. 183226
+Art. 183237
 
 Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder
 
 1 Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder sind Lebens-
 
 mittel, die den besonderen Ernährungsbedürfnissen von gesunden Säuglingen und
-Kleinkindern zwischen 4 Monaten und 3 Jahren entsprechen.227
+Kleinkindern zwischen 4 Monaten und 3 Jahren entsprechen.238
 1bis Nicht als andere Beikost gilt Milch, die für Säuglinge und Kleinkinder bestimmt
-ist.228
+ist.239
 2 Getreidebeikost darf angeboten werden als:
 
-224
-225
-226
+235
+236
+237
 
 a.
 
@@ -5824,7 +5822,7 @@ zubereitet werden muss;
 
 c.
 
-...229
+...240
 
 d.
 
@@ -5834,11 +5832,11 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-227 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+238 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-228 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+239 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-229 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
+240 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
 (AS 2004 457).
 
 80
@@ -5865,7 +5863,7 @@ c.
 Bei der Herstellung dürfen nur die Nährstoffe nach Anhang 11 verwendet
 werden.
 
-4 ...230
+4 ...241
 5 Die
 
 Angaben auf der Packung, der Etikette oder den Beipackzetteln müssen
@@ -5875,27 +5873,27 @@ a.
 einen Hinweis, ab welchem Alter das Erzeugnis unter Berücksichtigung seiner Zusammensetzung, Beschaffenheit oder anderer besonderer Merkmale
 verwendet werden darf;
 
-b.231 Informationen über Glutengehalt (z. B. «glutenhaltig») oder Glutenfreiheit,
+b.242 Informationen über Glutengehalt (z. B. «glutenhaltig») oder Glutenfreiheit,
 wenn das empfohlene Alter unter sechs Monaten liegt;
-c.232 die durchschnittliche Menge der einzelnen Mineralstoffe und Vitamine, für
+c.243 die durchschnittliche Menge der einzelnen Mineralstoffe und Vitamine, für
 die in Anhang 9 (für Getreidebeikost) und in Anhang 10 (für andere Beikost)
 spezifische Gehalte festgelegt sind, je 100 g oder 100 ml des im Handel
 erhältlichen Produkts und gegebenenfalls je Portion des Produkts;
-d.233 falls erforderlich eine Anleitung zur richtigen Zubereitung mit einem Hinweis auf die Wichtigkeit ihrer Befolgung.
+d.244 falls erforderlich eine Anleitung zur richtigen Zubereitung mit einem Hinweis auf die Wichtigkeit ihrer Befolgung.
 5bis Hinweise auf den durchschnittlichen Gehalt der in Anhang 11 aufgeführten
 Nährstoffe sind zulässig, je 100 g oder 100 ml des im Handel erhältlichen Produkts
-und gegebenenfalls je Portion des Produkts.234
+und gegebenenfalls je Portion des Produkts.245
 6 Hinweise auf die in Anhang 11 enthaltenen Vitamine und Mineralstoffe, aus-
 
 gedrückt als prozentualer Anteil der in Anhang 6 angegebenen Referenzwerte, je
-100 g oder 100 ml des im Handel erhältlichen Produkts und gegebenenfalls je Portion des Produkts, sind zulässig, sofern der Gehalt mehr als 15 Prozent der Referenzwerte beträgt.235
+100 g oder 100 ml des im Handel erhältlichen Produkts und gegebenenfalls je Portion des Produkts, sind zulässig, sofern der Gehalt mehr als 15 Prozent der Referenzwerte beträgt.246
 
-230
-231
-232
-233
-234
-235
+241
+242
+243
+244
+245
+246
 
 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
 (AS 2004 457).
@@ -5919,12 +5917,12 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 7 Werden
 
 Vitamine, Mineralstoffe und Spurenelemente der Getreidebeikost und
-anderer Beikost für Säuglinge und Kleinkinder zugesetzt, so gelten die Höchstmengen nach Anhang 12.236
+anderer Beikost für Säuglinge und Kleinkinder zugesetzt, so gelten die Höchstmengen nach Anhang 12.247
 
-Art. 184237
+Art. 184248
 
 Nahrungsmittel für Personen mit erhöhtem Energie- oder
-Nährstoffbedarf (Ergänzungsnahrung)238
+Nährstoffbedarf (Ergänzungsnahrung)249
 
 1 Ein Lebensmittel gilt als Nahrungsmittel für Personen mit erhöhtem Energie- und
 
@@ -5934,7 +5932,7 @@ a.
 
 Produkte zur Energiebereitstellung;
 
-b.239 Produkte mit einem definierten Gehalt an Vitaminen, Mineralstoffen (Mengen- oder Spurenelementen) oder anderen für Personen mit erhöhtem Energie- oder Nährstoffbedarf relevanten Stoffen;
+b.250 Produkte mit einem definierten Gehalt an Vitaminen, Mineralstoffen (Mengen- oder Spurenelementen) oder anderen für Personen mit erhöhtem Energie- oder Nährstoffbedarf relevanten Stoffen;
 c.
 
 Protein- und Aminosäurenpräparate;
@@ -5970,15 +5968,15 @@ anderen Stoffen, die für Personen mit erhöhtem Energie- oder Nährstoffbedarf
 relevant sind, müssen dem sportbedingten Verlust an Nährstoffen Rechnung tragen.
 Elektrolythaltige Getränke müssen die wichtigsten im Schweiss vorhandenen Mine-
 
-236
+247
 
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-237 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+248 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-238 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+249 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-239 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+250 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 
 82
@@ -5988,7 +5986,7 @@ Lebensmittelverordnung
 817.02
 
 ralstoffe wie Natrium, Kalium, Calcium oder Magnesium enthalten. Sie können bei
-einer Osmolarität von 250–340 mOsmol pro Liter als isoton bezeichnet werden.240
+einer Osmolarität von 250–340 mOsmol pro Liter als isoton bezeichnet werden.251
 4 In Protein- und Aminosäurepräparaten ist der Einsatz von biologisch hochwertigen
 
 tierischen oder pflanzlichen Proteinen zulässig. Wird Mischungen davon kollagenes
@@ -5999,7 +5997,7 @@ Tag nicht übersteigen.
 6 Die
 
 Zulässigkeit der Zusätze sowie deren Kennzeichnung, Höchstmengen und
-Anpreisungen richten sich nach den Anhängen 13 und 14.241
+Anpreisungen richten sich nach den Anhängen 13 und 14.252
 
 7 Das
 
@@ -6020,9 +6018,9 @@ eine Gebrauchsanleitung.
 
 9 Die Sachbezeichnung richtet sich nach Artikel 20 Absatz 2 Buchstabe a.
 10 Bei der Kennzeichnung ist auf den Vitamingehalt am Ende der Haltbarkeitsfrist
-hinzuweisen.242
+hinzuweisen.253
 
-Art. 184a243
+Art. 184a254
 
 Malzextrakthaltige Nahrungsmittel
 
@@ -6041,15 +6039,15 @@ auf die Trockenmasse ohne die Milchbestandteile.
 und Mineralstoffe in den dort aufgeführten Mengen enthalten.
 5 Die Tagesration ist auf der Verpackung oder der Etikette anzugeben.
 
-240
+251
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-241 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+252 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-242 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+253 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-243 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+254 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 83
@@ -6058,7 +6056,7 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Art. 184b244
+Art. 184b255
 
 Nahrungsergänzungen
 
@@ -6082,7 +6080,7 @@ zur Ergänzung der Nahrung mit diesen Stoffen dienen.
 ten.
 3 In der empfohlenen Tagesration müssen mindestens 30 Prozent der für Erwachsene
 
-zugelassenen Tagesdosis nach Anhang 14 enthalten sein.245 Dies gilt unabhängig
+zugelassenen Tagesdosis nach Anhang 14 enthalten sein.256 Dies gilt unabhängig
 davon, ob die Vitamine und Mineralstoffe direkt zugesetzt sind oder aus Zutaten mit
 einem natürlichen Gehalt stammen. Die empfohlene Tagesration muss auf der Verpackung oder Etikette angegeben werden.
 4 Um den spezifischen ernährungsphysiologischen Bedürfnissen bestimmter Bevöl-
@@ -6109,7 +6107,7 @@ bei selenhaltigen Nahrungsergänzungen: einen Hinweis, dass die empfohlene Tages
 6 Bei der Kennzeichnung ist auf den Vitamingehalt am Ende der Haltbarkeitsfrist
 
 hinzuweisen.
-Art. 184c246
+Art. 184c257
 
 Coffeinhaltige Spezialgetränke
 
@@ -6119,13 +6117,13 @@ Energiewert von mindestens 190 kJ oder 45 kcal, überwiegend aus Kohlenhydraten
 stammend, und einen Coffeingehalt von mehr als 25 mg pro 100 ml aufweisen. Die
 Zugabe von Taurin, Glucuronolacton, Inosit, Vitaminen, Mineralstoffen und Kohlendioxid ist zulässig.
 
-244
+255
 
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-245 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+256 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-246 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+257 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 84
@@ -6187,7 +6185,7 @@ Vitamin B12
 3 Coffeinhaltige Spezialgetränke müssen zusätzlich zu den Angaben nach Artikel
 
 169 Absatz 1 aufweisen:
-a.247 einen Hinweis, dass die Getränke wegen des erhöhten Coffeingehaltes nur in
+a.258 einen Hinweis, dass die Getränke wegen des erhöhten Coffeingehaltes nur in
 begrenzten Mengen konsumiert werden sollten und für Kinder, schwangere
 Frauen und coffeinempfindliche Personen ungeeignet sind;
 b.
@@ -6220,7 +6218,7 @@ Definitionen
 
 dienen. Es werden folgende Obstarten unterschieden:
 
-247
+258
 
 a.
 
@@ -6443,20 +6441,20 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 1 Nass-Konserven
 
 (schwach sauer oder sauer) dürfen als Zutaten zur Haltbarmachung Spirituosen, pflanzliche Öle, Gärungsessig, Speisesalz sowie Zuckerarten
-enthalten.248 Ebenfalls dürfen Zutaten wie Gewürze oder Kräuter zugegeben werden.
+enthalten.259 Ebenfalls dürfen Zutaten wie Gewürze oder Kräuter zugegeben werden.
 2 Der Gehalt an Mehl in als küchenfertig oder ähnlich bezeichneten Spinatkonserven
 
 darf, auf wasserfreie Stärke berechnet, 2 Massenprozent des Produktes nicht übersteigen.
 3 Dörrobst darf zur Konservierung nebst den zulässigen Zusatzstoffen auch Speise-
 
-salz oder Zuckerarten enthalten.249
+salz oder Zuckerarten enthalten.260
 4 Gedörrtem Gemüse darf Speisesalz zugegeben werden.
 
-248
+259
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-249 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+260 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 88
@@ -6465,7 +6463,7 @@ Lebensmittelverordnung
 
 817.02
 
-18a. Kapitel:250
+18a. Kapitel:261
 Tofu, Sojadrink, Tempeh und andere Produkte aus Pflanzenproteinen
 1. Abschnitt: Tofu, Sojadrink, Tempeh
 Art. 196a
@@ -6525,7 +6523,7 @@ Die Sachbezeichnung richtet sich nach Artikel 20. Fleischersatzprodukte können
 zusätzlich als «vegetarisches Schnitzel», «vegetarisches Plätzli», «vegetarisches
 Ragout» usw. bezeichnet werden.
 
-250
+261
 
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
@@ -6555,12 +6553,12 @@ Artikel 195 Absatz 1 haltbar gemacht worden sind. Ebenfalls zulässig ist das Ha
 Speisepilzen, welche zu Granulat, Pulver, Pasten, Garniermassen, Extrakten oder
 Konzentraten verarbeitet worden sind und als solche oder in küchenfertigen
 Lebensmitteln an Konsumentinnen oder Konsumenten abgegeben werden.
-Art. 198251
+Art. 198262
 Art. 199
 
 Sachbezeichnung
 
-Auf den Gebinden und Packungen von Speisepilzen ist die Pilzart anzugeben.252
+Auf den Gebinden und Packungen von Speisepilzen ist die Pilzart anzugeben.263
 Gibt es keine oder ist sie nicht eindeutig, so muss die lateinische Bezeichnung angegeben werden.
 Art. 200
 
@@ -6569,7 +6567,7 @@ Art. 200
 Zusätzlich zu den Angaben nach Artikel 22 sind anzugeben:
 a.
 
-...253
+...264
 
 b.
 
@@ -6587,9 +6585,9 @@ Ausführungsbestimmungen
 Das EDI legt in einer Verordnung (Anhang 1) die zulässigen Speisepilzarten fest
 und erlässt Vorschriften über:
 
-251
-252
-253
+262
+263
+264
 
 90
 
@@ -6622,9 +6620,9 @@ e.
 
 die Kontrolle wild gewachsener Speisepilze;
 
-f.254 die Ausbildung und die Prüfungsanforderungen für Personen, die in amtlicher Funktion Pilzarten bestimmen.
+f.265 die Ausbildung und die Prüfungsanforderungen für Personen, die in amtlicher Funktion Pilzarten bestimmen.
 
-20. Kapitel: Honig, Melasse, Gelée royale, Blütenpollen255
+20. Kapitel: Honig, Melasse, Gelée royale, Blütenpollen266
 1. Abschnitt: Honig
 Art. 202
 
@@ -6646,7 +6644,7 @@ honig (trifolium sp.) höchstens 23 Massenprozent Wasser aufweisen.
 2 Honig darf nicht übermässig erhitzt werden. Als Überhitzungskriterien gelten die
 
 Honigdiastase und der Hydroxymethylfurfural-Gehalt des Honigs. Die Anforderungen richten sich nach Kapitel 23A «Honig» (Ausgabe 1995) des Schweizerischen
-Lebensmittelbuches256.
+Lebensmittelbuches267.
 Art. 204
 
 Sachbezeichnung
@@ -6669,13 +6667,13 @@ Waben- oder Scheibenhonig: für Honig, den die Bienen in den gedeckelten,
 brutfreien Zellen frisch gebauter Waben aufspeichern und der in ganzen oder
 geteilten Waben gehandelt wird;
 
-254
+265
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-255 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+266 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-256 In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen, 3003 Bern.
+267 In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen, 3003 Bern.
 
 91
 
@@ -6721,8 +6719,8 @@ a.
 die Angabe der Herkunft aus bestimmten Blüten oder Pflanzen, wenn der
 Honig überwiegend aus diesen stammt und wenn er deren sensorische, physikalisch-chemische und mikroskopische Merkmale aufweist;
 
-b.257 einen regionalen, territorialen oder topographischen Namen, wenn der Honig
-aus der angegebenen Gegend stammt; die Bestimmungen der GUB/GGAVerordnung vom 28. Mai 1997258 bleiben vorbehalten.
+b.268 einen regionalen, territorialen oder topographischen Namen, wenn der Honig
+aus der angegebenen Gegend stammt; die Bestimmungen der GUB/GGAVerordnung vom 28. Mai 1997269 bleiben vorbehalten.
 
 2. Abschnitt: Melasse
 Art. 205
@@ -6738,11 +6736,11 @@ Sachbezeichnung
 Zur Bezeichnung von Mischungen von Melasse mit Honig darf das Wort «Honig»
 nicht verwendet werden.
 
-257
+268
 
 Fassung gemäss Art. 24 der GUB/GGA-Verordnung vom 28. Mai 1997, in Kraft seit
 1. Juli 1997 (SR 910.12).
-258 SR 910.12
+269 SR 910.12
 
 92
 
@@ -6750,7 +6748,7 @@ Lebensmittelverordnung
 
 817.02
 
-3. Abschnitt:259 Gelée royale
+3. Abschnitt:270 Gelée royale
 Art. 206a
 
 Definition
@@ -6770,7 +6768,7 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 
 gen.
 
-4. Abschnitt:260 Blütenpollen
+4. Abschnitt:271 Blütenpollen
 Art. 206d
 1 Blütenpollen sind die von Bienen gesammelten männlichen Keimzellen aus den
 
@@ -6780,11 +6778,11 @@ Staubbeuteln von Blütenpflanzen. Sie sind mit Nektar oder Honigtau aus dem Bien
 dass der Inhalt für den menschlichen Organismus besser verwertbar wird.
 3 Blütenpollen dürfen höchstens 8 Massenprozent Wasser enthalten.
 
-259
+270
 
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-260 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+271 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 93
@@ -6793,10 +6791,10 @@ Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-21. Kapitel: Zuckerarten261
+21. Kapitel: Zuckerarten272
 1. Abschnitt:
 Definitionen, Mindestanforderungen und Zusammensetzungsmerkmale
-Art. 206e262
+Art. 206e273
 
 Zuckerarten
 
@@ -6860,11 +6858,11 @@ Hydrolyse invertierter Saccharose, in welcher der Anteil an Invertzucker über
 50 Massenprozent bezogen auf die Trockenmasse beträgt. Im übrigen gelten die
 Anforderungen nach Absatz 1 Buchstaben a und c.
 
-261
+272
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-262 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+273 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 94
@@ -6875,12 +6873,14 @@ Art. 209
 
 817.02
 
-Glucosesirup (Stärkesirup) und getrockneter
-Glucosesirup (Stärkezucker)
+Glucosesirup, Glucose-Fructosesirup, Fructose-Glucosesirup
+und getrockneter Glucosesirup, getrockneter Glucose-Fructosesirup,
+getrockneter Fructose-Glucosesirup274
 
-1 Glucosesirup (Stärkesirup) ist die gereinigte und konzentrierte wässrige Lösung
+1 Glucosesirup ist die gereinigte und konzentrierte wässrige Lösung von zur Ernäh-
 
-von zur Ernährung geeigneten, aus Stärke gewonnenen Sacchariden. Er muss folgende Anforderungen erfüllen:
+rung geeigneten, aus Stärke oder Inulin gewonnen Sacchariden. Er muss folgende
+Anforderungen erfüllen:275
 a.
 
 Trockenmasse: mindestens 70 Massenprozent;
@@ -6891,12 +6891,19 @@ Dextroseäquivalent: mindestens 20 Massenprozent, bezogen auf die Trockenmasse, 
 
 c.
 
-Sulfatasche: höchstens 1 Massenprozent, bezogen auf die Trockenmasse.
+Sulfatasche: höchstens 1 Massenprozent, bezogen auf die Trockenmasse;
 
-2 Getrockneter Glucosesirup (Stärkezucker) ist Glucosesirup mit einer Trockenmas-
+d.276 Fructosegehalt: höchstens 5 Massenprozent, bezogen auf die Trockenmasse.
+1bis Wird Glucosesirup ausschliesslich aus Stärke gewonnen, so kann die Bezeichnung «Stärkesirup» verwendet werden.277
+2 Getrockneter Glucosesirup ist Glucosesirup mit einer Trockenmasse von mindes-
 
-se von mindestens 93 Massenprozent. Im übrigen gelten die Anforderungen von
-Absatz 1 Buchstaben b und c.
+tens 93 Massenprozent. Im Übrigen gelten die Anforderungen von Absatz 1 Buchstaben b, c und d. Wurde er ausschliesslich aus Stärke gewonnen, so kann die
+Bezeichnung «Stärkezucker» verwendet werden.278
+3 Enthalten die Lebensmittel nach Absatz 1 oder 2 mehr als 5 Massenprozent Fruc-
+
+tose, bezogen auf die Trockenmasse, so sind sie als Glucose-Fructosesirup oder als
+Fructose-Glucosesirup beziehungsweise als getrockneter Glucose-Fructosesirup oder
+als getrockneter Fructose-Glucosesirup zu bezeichnen, je nachdem, ob der Glucoseoder der Fructosebestandteil den grösseren Anteil ausmacht.279
 Art. 210
 
 Traubenzucker (Glucose oder Dextrose)
@@ -6919,6 +6926,14 @@ Sulfatasche: höchstens 0,25 Massenprozent, bezogen auf die Trockenmasse.
 2 Kristallwasserfreier Traubenzucker ist die gereinigte und kristallisierte D-Glucose.
 
 Er muss folgende Anforderungen erfüllen:
+
+274
+275
+276
+277
+278
+279
+
 a.
 
 Gehalt: mindestens 99,5 Massenprozent, bezogen auf die Trockenmasse;
@@ -6930,6 +6945,18 @@ Trockenmasse: mindestens 98 Massenprozent;
 c.
 
 Sulfatasche: wie Absatz 1 Buchstabe c.
+Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+Eingefügt durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+Eingefügt durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+Eingefügt durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+
+95
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Art. 211
 
@@ -6940,31 +6967,23 @@ Fruchtzucker (Fructose)
 Pflanzen durch Hydrolyse oder aus Invertzucker (Art. 208) oder isomerisiertem Glucosesirup (Art. 209) mittels physikalisch-chemischen Methoden gewonnen wird.
 2 Er muss folgende Anforderungen erfüllen:
 
-a.
-
-Gehalt: mindestens 99,5 Massenprozent, bezogen auf die Trockenmasse;
-
+a.280 Fructosegehalt: mindestens 98 Massenprozent, bezogen auf die Trockenmasse;
 b.
 
 Trockenmasse: mindestens 99,5 Massenprozent;
 
 c.
 
-Sulfatasche: höchstens 0,1 Massenprozent, bezogen auf die Trockenmasse.
+Sulfatasche: höchstens 0,1 Massenprozent, bezogen auf die Trockenmasse;
 
+d.281 Glucosegehalt: höchstens 0,5 Massenprozent.
 Art. 212
 
 Milchzucker (Lactose)
 
 Milchzucker (Lactose) ist die Zuckerart, die aus der vom Milchalbumin befreiten
 Labmolke gewonnen wird.
-
-95
-
-817.02
 Art. 213
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Malzzucker (Maltose)
 
@@ -6987,7 +7006,7 @@ Vanillin.
 3 Mischungen von Vanillezucker mit Vanillinzucker oder Vanillin sind als «Vanil-
 
 linzucker» zu bezeichnen.
-Art. 215a263
+Art. 215a282
 
 Karamelisierter Zucker (Caramelzucker)
 
@@ -6996,43 +7015,45 @@ kontrolliertes Erhitzen von Saccharose, allenfalls mit Zusatz anderer Zuckerarte
 ohne Zusatz von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen
 gewonnen wird.
 
-2. Abschnitt: Kennzeichnung
-Art. 216
-Bei Erzeugnissen nach den Artikeln 207–214, welche weniger als 50 g wiegen, kann
-auf die Angabe des Nettogewichtes verzichtet werden.
-
-3. Abschnitt:264 Zuckerarten in tablettierter Form
-Art. 217
-Zuckerarten, die in tablettierter Form angeboten werden, dürfen Kakaobutter und
-Stärke enthalten. Der Anteil dieser Zutaten darf, zusammen mit den zulässigen
-Zusatzstoffen, 5 Massenprozent nicht übersteigen.
-
-263
-
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-264 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
+280
+281
+282
 
 96
+
+Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+Eingefügt durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
 
 Lebensmittelverordnung
 
 817.02
 
+2. Abschnitt: Kennzeichnung
+Art. 216
+Bei Erzeugnissen nach den Artikeln 207–214, welche weniger als 50 g wiegen, kann
+auf die Angabe des Nettogewichtes verzichtet werden.
+
+3. Abschnitt:283 Zuckerarten in tablettierter Form
+Art. 217
+Zuckerarten, die in tablettierter Form angeboten werden, dürfen Kakaobutter und
+Stärke enthalten. Der Anteil dieser Zutaten darf, zusammen mit den zulässigen
+Zusatzstoffen, 5 Massenprozent nicht übersteigen.
+
 22. Kapitel: Konditorei- und Zuckerwaren
-Art. 218265
+Art. 218284
 
 Definition
 
 Konditorei- und Zuckerwaren sind süss schmeckende Lebensmittel, die zum wesentlichen Teil Zuckerarten enthalten.
-Art. 218a266
+Art. 218a285
 
 Mindestanforderungen und Zusammensetzungsmerkmale
 
 Konditorei- und Zuckerwaren darf Coffein zugesetzt werden, jedoch höchstens bis
 zu 250 mg pro Kilogramm, einschliesslich des natürlichen Coffeins.
-Art. 219267
+Art. 219286
 
 Sachbezeichnung
 
@@ -7047,9 +7068,27 @@ der Wassergehalt höchstens 12,5 Massenprozent des Fertigproduktes betragen;
 b.
 
 Persipan: für ein Gemisch aus entbitterten Aprikosen- oder Pfirsichkernen
-mit Zuckerarten; der Gehalt an Zuckerarten darf höchstens 74 Massenprozent, der Wassergehalt höchstens 8 Massenprozent des Fertigproduktes
-betragen; ein Stärkezusatz bis 0,2 Massenprozent ist zulässig;
+mit Zuckerarten; der Gehalt an Zuckerarten darf höchstens 74 Massenpro-
 
+283
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+284 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+285 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+286 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+97
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+zent, der Wassergehalt höchstens 8 Massenprozent des Fertigproduktes
+betragen; ein Stärkezusatz bis 0,2 Massenprozent ist zulässig;
 c.
 
 Trüffel oder Trüffelmasse: für ein Gemisch aus Milchbestandteilen, Kakao,
@@ -7075,22 +7114,7 @@ b.
 im gleichen Sichtfeld wie die Abbildung der Hinweis «mit X-Aroma» oder
 «mit X-Geschmack» (z. B. «mit Erdbeer-Aroma») angebracht wird.
 
-265
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-266 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-267 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-97
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-Art. 219a268
+Art. 219a287
 
 Übrige Kennzeichnung
 
@@ -7106,15 +7130,29 @@ Speiseeis
 
 1 Speiseeis ist eine gefrorene oder halbgefrorene Zubereitung aus Milch, Milchpro-
 
-dukten, Trinkwasser, Zuckerarten, Eiprodukten, Früchten, Fruchtsäften, Pflanzenfetten oder aus Mischungen nach Artikel 228.269 Zugaben wie Nüsse, Backwaren,
+dukten, Trinkwasser, Zuckerarten, Eiprodukten, Früchten, Fruchtsäften, Pflanzenfetten oder aus Mischungen nach Artikel 228.288 Zugaben wie Nüsse, Backwaren,
 Zuckerwaren, Obstkonserven, Honig oder alkoholische Getränke sind erlaubt.
 2 Die für die Herstellung von Speiseeis bestimmten Grundmischungen müssen vor
 
 dem Einfrieren pasteurisiert werden. Ausgenommen sind Erzeugnisse nach Artikel 228.
 3 Das Gewicht des Speiseeises darf 450 g je Liter Fertigprodukt nicht unterschrei-
 
-ten.270
+ten.289
+287
+
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+288 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+289 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+
+98
+
+Lebensmittelverordnung
+
 Art. 221
+
+817.02
 
 Rahmeis
 
@@ -7123,7 +7161,7 @@ Rahmeis
 Rahm, Milch und Zuckerarten. An Stelle von flüssigem Rahm oder Milch können
 auch Butter, Rahmpulver oder Milchpulver verwendet werden. Ergänzend können
 andere Milchprodukte zugegeben werden. Die Zugabe weiterer Zutaten wie Baumnüsse, Backwaren, Zuckerwaren, Schokolade, Früchte oder Fruchtsäfte ist
-erlaubt.271
+erlaubt.290
 2 Der Milchfettgehalt von Rahmeis nach Absatz 1 muss betragen:
 
 a.
@@ -7132,34 +7170,12 @@ bei Rahmeis, dem Zutaten zugegeben worden sind: mindestens 6 Massenprozent;
 
 b.
 
-bei Rahmeis, dem keine Zutaten zugegeben worden sind: mindestens 8 Massenprozent.272
+bei Rahmeis, dem keine Zutaten zugegeben worden sind: mindestens 8 Massenprozent.291
 
 3 Die Gesamttrockenmasse darf 30 Massenprozent nicht unterschreiten.
-268
-269
-270
-271
-272
-
-98
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
-
 4 In Rahmeis dürfen keine Fette enthalten sein, die nicht von Zutaten stammen, die
 
-nach Absatz 1 erlaubt sind.273
+nach Absatz 1 erlaubt sind.292
 Art. 222
 
 Doppelrahmeis
@@ -7187,7 +7203,21 @@ Wassereis
 
 Wassereis ist Speiseeis, das mindestens 15 Massenprozent Gesamttrockenmasse und
 höchstens 3 Massenprozent Fett enthält.
+290
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+291 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+292 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+99
+
+817.02
 Art. 226
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Glace
 
@@ -7209,20 +7239,9 @@ Speiseeis
 
 (Rahmeispulver, Milcheispulver, Sorbetpulver, Wassereispulver
 usw.) ist eine hitzebehandelte, haltbare Mischung, die nach Zugabe von Trinkwasser, pasteurisierter Milch oder pasteurisiertem Rahm, mit oder ohne Zusätze von
-
-273
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-99
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Aromen, Früchten, Fruchtsäften, Nüssen, Schokolade usw., in gefrorenem oder
 halbgefrorenem Zustand Speiseeis ergibt.
+
 2 Flüssige
 
 Zubereitungen zur Herstellung von gefrorenem oder halbgefrorenem
@@ -7237,15 +7256,29 @@ schriften für Speiseeis nach diesem Kapitel.
 2. Abschnitt: Kennzeichnung
 Art. 229
 
-...274
+...293
 
 1 Anstelle der Sachbezeichnung «Speiseeis» können auch die entsprechenden Sach-
 
 bezeichnungen nach den Artikeln 221–227 verwendet werden.
 2 Speiseeis, das nach Joghurt benannt wird (z. B. Joghurt-Speiseeis, Joghurt-Glace,
 
-Frozen-Joghurt), muss so viel Joghurt enthalten, dass die Anforderungen nach Artikel 57 Absatz 1275 erfüllt sind.
-Art. 230276
+Frozen-Joghurt), muss so viel Joghurt enthalten, dass die Anforderungen nach Artikel 57 Absatz 1294 erfüllt sind.
+Art. 230295
+
+293
+294
+295
+
+100
+
+Aufgehoben durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Heute: nach Art. 70 Abs. 5
+Aufgehoben durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+
+Lebensmittelverordnung
+
+817.02
 
 24. Kapitel: Fruchtsaft, Fruchtnektar
 1. Abschnitt: Fruchtsaft
@@ -7267,20 +7300,6 @@ entzogen worden ist.
 4 Getrockneter Fruchtsaft ist Fruchtsaft, dem auf physikalischem Wege nahezu das
 
 gesamte Wasser entzogen worden ist.
-274
-275
-276
-
-100
-
-Aufgehoben durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Heute: nach Art. 70 Abs. 5
-Aufgehoben durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-
-Lebensmittelverordnung
-
-817.02
-
 5 Verdünnter Fruchtsaft ist ein Getränk, das durch Verdünnen von Fruchtsaft, kon-
 
 zentriertem Fruchtsaft, Fruchtmark, konzentriertem Fruchtmark oder deren Gemisch
@@ -7314,12 +7333,26 @@ e.
 
 Der Ethylalkoholgehalt darf 0,5 Volumenprozent nicht überschreiten.
 
-f.277 Die Zugabe von Zucker, Glucose oder Fructose ist, ausser bei Apfel-, Birnen- und Traubensaft, unter folgenden Bedingungen zugelassen:
+f.296 Die Zugabe von Zucker, Glucose oder Fructose ist, ausser bei Apfel-, Birnen- und Traubensaft, unter folgenden Bedingungen zugelassen:
 1. zur Korrektur eines natürlichen Mangels an Zuckerarten: bis höchstens
 insgesamt 15 g pro Liter (ausgedrückt in Trockenmasse),
-2. zur Erzielung eines süssen Geschmackes: bis höchstens insgesamt
+296
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+101
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+2.
+
+zur Erzielung eines süssen Geschmackes: bis höchstens insgesamt
 100 g pro Liter (ausgedrückt in Trockenmasse); bei Saft von Zitronen,
 Limetten, Bergamotten sowie schwarzen, roten oder weissen Johannisbeeren: bis höchstens insgesamt 200 g pro Liter.
+
 g.
 
 Die Zuckerung und die Säuerung ein und desselben Fruchtsaftes schliessen
@@ -7335,9 +7368,6 @@ aufgefangen worden sind, wiederhergestellt werden.
 
 bare Abgabe an Konsumentinnen oder Konsumenten bestimmt ist, gelten folgende
 Anforderungen:
-
-277
-
 a.
 
 Konzentrierter Fruchtsaft muss mindestens auf die Hälfte des Volumens des
@@ -7347,15 +7377,6 @@ b.
 
 Die bei der Konzentrierung oder Trocknung aufgefangenen Aromastoffe
 müssen wieder zugesetzt werden.
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-101
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 c.
 
@@ -7376,11 +7397,11 @@ der einzelnen Fruchtsaftarten in mengenmässig absteigender Reihenfolge (z. B.
 «Saft aus Orangen und Aprikosen»).
 2 Apfel- und Birnensaft und deren Mischungen dürfen als «Kernobstsaft», «Obst-
 
-saft» oder «Süssmost» bezeichnet werden.278
+saft» oder «Süssmost» bezeichnet werden.297
 3 Bei
 
 Fruchtsäften, denen Zuckerarten zur Erzielung eines süssen Geschmackes
-zugegeben worden sind, muss die Sachbezeichnung durch eine Angabe wie «gezuckert» oder «mit Zuckerzusatz», gefolgt von der Angabe der Höchstmenge der zugegebenen Zuckerarten, ergänzt werden.279
+zugegeben worden sind, muss die Sachbezeichnung durch eine Angabe wie «gezuckert» oder «mit Zuckerzusatz», gefolgt von der Angabe der Höchstmenge der zugegebenen Zuckerarten, ergänzt werden.298
 
 4 Wird in der Sachbezeichnung auf eine Fruchtsorte hingewiesen (z. B. «Gravenstei-
 
@@ -7390,6 +7411,20 @@ betragen.
 
 durch die Angabe der angewandten Sonderbehandlung ergänzt oder ersetzt werden
 (z. B. «gefriergetrocknet»).
+
+297
+298
+
+102
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+817.02
+
+Lebensmittelverordnung
+
 Art. 234
 
 Übrige Kennzeichnung
@@ -7406,29 +7441,13 @@ der Mindestgehalt an Fruchtsaft, Fruchtmark oder einem Gemisch dieser
 Bestandteile in der Nähe der Sachbezeichnung bei verdünntem Fruchtsaft.
 
 2. Abschnitt: Fruchtnektar
-Art. 235280
+Art. 235299
 
 Definition
 
 Fruchtnektar ist ein unvergorenes, gärfähiges Getränk aus Fruchtsaft, konzentriertem
 Fruchtsaft, Fruchtmark, konzentriertem Fruchtmark oder deren Gemisch, das mit
 Trinkwasser verdünnt wurde und dem Zuckerarten zugegeben worden sind.
-
-278
-279
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-280 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-102
-
-817.02
-
-Lebensmittelverordnung
-
 Art. 236
 
 Mindestanforderungen und Zusammensetzungsmerkmale
@@ -7460,12 +7479,7 @@ Holunderbeeren
 Himbeeren
 Aprikosen
 Erdbeeren
-Brombeeren
-Preiselbeeren
-Quitten
-Zitronen und Limetten
-Andere Früchte dieser Kategorie
-b.
+299
 
 25
 25
@@ -7486,6 +7500,25 @@ b.
 40
 40
 40
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+103
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Massenprozent
+
+Brombeeren
+Preiselbeeren
+Quitten
+Zitronen und Limetten
+Andere Früchte dieser Kategorie
+b.
+
 40
 30
 50
@@ -7504,6 +7537,12 @@ Azarola
 Stachelannone (Annona Muricata)
 Netzannone (Annona Reticulata)
 Cherimoya
+Granatäpfel
+Kaschuäpfel
+Rote Mombinpflaumen (Spondias Purpurea)
+Umbu (Spondias Tuberosa Aroda)
+Andere Früchte dieser Kategorie
+c.
 
 35
 25
@@ -7514,21 +7553,6 @@ Cherimoya
 25
 25
 25
-103
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-Massenprozent
-
-Granatäpfel
-Kaschuäpfel
-Rote Mombinpflaumen (Spondias Purpurea)
-Umbu (Spondias Tuberosa Aroda)
-Andere Früchte dieser Kategorie
-c.
-
 25
 25
 25
@@ -7554,19 +7578,30 @@ Andere Früchte dieser Kategorie
 
 2 Zuckerarten sind bis insgesamt höchstens 20 Massenprozent des Endproduktes
 
-zulässig.281
+zulässig.300
 3 Das
 
 Mischen von Fruchtnektar einer oder mehrerer Fruchtarten untereinander,
 gegebenenfalls unter Zugabe von Fruchtsaft oder Fruchtmark, ist zulässig. In diesem
 Falle muss die Summe der einzelnen Quotienten (Fruchtsaft- und Fruchtmarkanteil
+
+300
+
+104
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+Lebensmittelverordnung
+
+817.02
+
 dividiert durch den angegebenen Mindestgehalt der entsprechenden Frucht nach
 Abs. 1) mindestens 1 sein.
-
 4 Zuckerarten
 
 dürfen vollständig durch Honig ersetzt werden; dabei darf die in
-Absatz 2 genannte Höchstmenge nicht überschritten werden.282
+Absatz 2 genannte Höchstmenge nicht überschritten werden.301
 
 5 Die Bestimmungen von Artikel 232 Absatz 1 Buchstaben d und e gelten sinn-
 
@@ -7590,23 +7625,10 @@ b.
 
 der Mindestgehalt an Fruchtbestandteilen in der Nähe der Sachbezeichnung.
 
-281
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-282 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-104
-
-Lebensmittelverordnung
-
-817.02
-
 25. Kapitel: Fruchtsirup, Sirup mit Aromen, Tafelgetränk, Limonade,
 Pulver und Konzentrat zur Herstellung alkoholfreier Getränke
 1. Abschnitt: Fruchtsirup, Sirup mit Aromen
-Art. 239283
+Art. 239302
 
 Definitionen
 
@@ -7628,8 +7650,23 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 
 1 Die lösliche Trockenmasse von Sirup muss mindestens 60 Massenprozent betra-
 
-gen. Fruchtsirup muss mindestens 30 Massenprozent Fruchtsaft enthalten.284
-2 ...285
+gen. Fruchtsirup muss mindestens 30 Massenprozent Fruchtsaft enthalten.303
+
+301
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+302 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+303 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+
+105
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+2 ...304
 3 Fruchtsirup aus Zitrusfrüchten darf aromagebende Bestandteile der Schale enthal-
 
 ten.
@@ -7647,23 +7684,7 @@ nung deutlich hervorgehen (z. B. «gemischter Fruchtsirup»). Ebenfalls zulässi
 die Angabe der einzelnen Fruchtsaftarten in mengenmässig absteigender Reihenfolge (z. B. «Orangen-Aprikosen-Sirup).
 2 Für Sirup mit Aromen gilt Absatz 1 sinngemäss. Sirup nach Artikel 239 Absatz 3
 
-darf als «Grenadinesirup» oder «Grenadine» bezeichnet werden.286
-
-283
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-284 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-285 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
-(AS 2004 457).
-286 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-105
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
+darf als «Grenadinesirup» oder «Grenadine» bezeichnet werden.305
 
 2. Abschnitt: Tafelgetränk mit Fruchtsaft
 Art. 242
@@ -7672,7 +7693,7 @@ Definition
 
 Tafelgetränk mit Fruchtsaft ist ein Getränk aus Fruchtsaft, konzentriertem Fruchtsaft
 oder Fruchtsirup, das mit Trinkwasser oder natürlichem Mineralwasser verdünnt
-wurde. Zuckerarten dürfen zugegeben werden.287
+wurde. Zuckerarten dürfen zugegeben werden.306
 Art. 243
 
 Mindestanforderungen und Zusammensetzungsmerkmale
@@ -7692,6 +7713,22 @@ Sachbezeichnung
 
 nung deutlich hervorgehen (z. B. «Tafelgetränk mit Fruchtsäften»). Ebenfalls zulässig ist die Angabe der verwendeten Fruchtsaftarten in mengenmässig absteigender
 Reihenfolge (z. B. «Tafelgetränk mit Orangen- und Aprikosensaft»).
+
+304
+
+Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
+(AS 2004 457).
+305 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+306 Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
+1. Mai 2002 (AS 2002 573).
+
+106
+
+Lebensmittelverordnung
+
+817.02
+
 2 Wird zur Herstellung des Erzeugnisses ein natürliches Mineralwasser verwendet,
 
 so darf in der Sachbezeichnung der Ursprung des betreffenden Mineralwassers
@@ -7711,32 +7748,19 @@ ein Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung bei
 Erzeugnissen, die mehr als 2 g pro Liter Kohlendioxid enthalten.
 
 3. Abschnitt: Limonade
-Art. 246288
+Art. 246307
 
 Definition
 
 Limonade ist ein Getränk mit oder ohne Kohlensäure aus Trinkwasser oder natürlichem Mineralwasser und Fruchtsaft oder Aromen mit oder ohne Zugabe von
 Zuckerarten, Coffein oder Chinin.
-287
-
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
-1. Mai 2002 (AS 2002 573).
-288 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-106
-
-Lebensmittelverordnung
-
 Art. 247
-
-817.02
 
 Mindestanforderungen und Zusammensetzungsmerkmale
 
 1 Kohlensäurehaltige Limonade muss mindestens 2 g Kohlendioxid pro Liter ent-
 
-halten.289
+halten.308
 2 Der Ethylalkoholgehalt darf 0,5 Volumenprozent nicht überschreiten.
 3 Coffeinhaltige Limonade darf nicht mehr als 150 mg Coffein pro Liter enthalten.
 4 Chininhaltige Limonade darf nicht mehr als 80 mg Chinin pro Liter, berechnet als
@@ -7758,7 +7782,20 @@ muss in gleich grossen Buchstaben gedruckt werden.
 
 3 Wurde zur Herstellung anstelle von Trinkwasser ein natürliches Mineralwasser
 
-verwendet, darf das Erzeugnis als «Tafelwasser» bezeichnet werden (z. B. «Tafelwasser mit Zitronensaft bzw. Zitronenaroma»), wobei der Ursprung des betreffenden
+verwendet, darf das Erzeugnis als «Tafelwasser» bezeichnet werden (z. B. «Tafel307
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+308 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+107
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+wasser mit Zitronensaft bzw. Zitronenaroma»), wobei der Ursprung des betreffenden
 Mineralwassers erwähnt werden darf. Die Angabe der detaillierten Mineralwasseranalyse ist verboten.
 4 Enthält das Erzeugnis mehrere Fruchtsaftarten oder Aromen, muss dies aus der
 
@@ -7767,7 +7804,7 @@ Sachbezeichnung deutlich hervorgehen (z. B. «Limonade mit Fruchtsäften» bzw.
 Fruchtsaftarten oder Aromen in mengenmässig absteigender Reihenfolge (z. B.
 «Limonade mit Orangen- und Zitronensaft» bzw. «Limonade mit Orangen- und
 Zitronenaroma»).
-5 Limonade ohne Kohlensäure muss als solche gekennzeichnet werden.290
+5 Limonade ohne Kohlensäure muss als solche gekennzeichnet werden.309
 
 Art. 249
 
@@ -7780,19 +7817,6 @@ ein Hinweis wie «coffeinhaltig» in der Nähe der Sachbezeichnung bei
 Erzeugnissen mit einem Coffeingehalt von über 30 mg pro Liter; beträgt der
 Coffeingehalt bei einem Getränk, das üblicherweise coffeinhaltig ist, weniger als 1 mg pro Liter, ist dies in der Nähe der Sachbezeichnung kenntlich zu
 machen (z. B. durch den Hinweis «coffeinfrei»);
-
-289
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-290 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-107
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 b.
 
@@ -7813,8 +7837,22 @@ Definition
 
 Tafelgetränke mit Milch, Molke, Milchserum oder anderen Milchprodukten sind
 Getränke, die durch Verdünnen von vergorener oder unvergorener Milch, teilentrahmter Milch, Magermilch, Buttermilch, Molke oder Milchserum mit Trinkwasser oder natürlichem Mineralwasser und eventuell Zugabe von anderen Zutaten wie
-Zuckerarten, Fruchtsaft oder Pflanzenextrakten hergestellt worden sind.291 Sie können klar oder trübe sein.
+Zuckerarten, Fruchtsaft oder Pflanzenextrakten hergestellt worden sind.310 Sie können klar oder trübe sein.
+
+309
+
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+310 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+108
+
+Lebensmittelverordnung
+
 Art. 251
+
+817.02
 
 Mindestanforderungen und Zusammensetzungsmerkmale
 
@@ -7844,21 +7882,10 @@ Art. 253
 Zusätzlich zu den Angaben nach Artikel 22 sind anzugeben:
 a.
 
-291
-
-108
-
 der Anteil des verwendeten Grundstoffes im Endprodukt in Massenprozent
 in der Nähe der Sachbezeichnung (z. B. «25 % Milchserum);
 
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
 b.
-
-817.02
 
 ein Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung,
 wenn dem Erzeugnis Kohlendioxid in einer Menge von mehr als 2 g pro
@@ -7888,6 +7915,13 @@ Getränk nach den Artikeln 231 Absatz 5, 235, 242, 246 oder 250 ergeben.
 2 Pulver darf Kalium- oder Natriumhydrogencarbonat zur Erzeugung von Kohlen-
 
 dioxid enthalten.
+
+109
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 Art. 256
 
 Sachbezeichnung
@@ -7913,12 +7947,6 @@ Abtrennung des Saftes gewonnen wird.
 3 Konzentrierter Gemüsesaft ist Gemüsesaft, dem auf physikalischem Weg Wasser
 
 entzogen worden ist.
-109
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 4 Getrockneter
 
 Gemüsesaft ist Gemüsesaft, dem das Wasser auf physikalischem
@@ -7947,12 +7975,18 @@ c.
 
 Als Zutaten sind erlaubt:
 1. Speisesalz,
-2.292 Zuckerarten oder Honig bis zu insgesamt 50 g pro Kilogramm,
+
+110
+
+Lebensmittelverordnung
+
+817.02
+
+2.311 Zuckerarten oder Honig bis zu insgesamt 50 g pro Kilogramm,
 3. Gewürze, Kräuter und daraus hergestellte Extrakte,
 4. Fruchtsäfte,
 5. milchsauer vergorene Molke oder milchsauer vergorenes Milchserum
 bis zu 100 g pro Kilogramm.
-
 2 Für konzentrierten Gemüsesaft und verdünnten Gemüsesaft, die für die unmittel-
 
 bare Abgabe an Konsumentinnen oder Konsumenten bestimmt sind, gelten folgende
@@ -7977,18 +8011,7 @@ d.
 
 Die Bestimmungen von Absatz 1 Buchstaben b und c gelten sinngemäss.
 
-292
-
-110
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
 Art. 259
-
-817.02
 
 Sachbezeichnung
 
@@ -8018,22 +8041,33 @@ Art. 260
 
 a.
 
+311
+
 bei Gemüsesaftkonzentrat: wie viele Teile Wasser dem Konzentrat zugemischt werden müssen, um die ursprüngliche Dichte des betreffenden
 Gemüsesaftes zu erhalten; bei Tomatensaftkonzentraten kann diese Angabe
 durch die Nennung des Mindestgehaltes der aus der Tomate stammenden
 Trockenmasse in Massenprozenten oder durch folgende Bezeichnungen
 ersetzt werden:
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+111
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 1. «einfach konzentriert»
+2. «zweifach konzentriert»
+3. «dreifach konzentriert»
+b.
+
 bei mindestens 12 Massenprozent
 Trockenmasse
-2. «zweifach konzentriert»
 bei mindestens 24 Massenprozent
 Trockenmasse
-3. «dreifach konzentriert»
 bei mindestens 36 Massenprozent
 Trockenmasse;
-
-b.
 
 bei verdünntem Gemüsesaft: der Gemüsesaftanteil im Endprodukt in Massenprozent in der Nähe der Sachbezeichnung.
 
@@ -8044,24 +8078,13 @@ bezeichnet werden.
 27. Kapitel:
 Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich
 1. Abschnitt: Definitionen
-Art. 261293
+Art. 261312
 
 Konfitüren und Gelées
 
 1 Konfitüre ist ein Lebensmittel aus Früchten oder anderen hierzu geeigneten Pflan-
 
 zenteilen, die mit Zuckerarten eingekocht worden sind.
-293
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-111
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 2 Gelée ist mit Zuckerarten eingekochter, bei gewöhnlicher Temperatur gelierender
 
 Fruchtsaft oder eine in gleicher Weise behandelte Auskochung von Früchten oder
@@ -8073,10 +8096,10 @@ Konfitüre einfach und Konfitüre extra
 
 1 Konfitüre einfach ist die auf die geeignete Konsistenz gebrachte Mischung von
 
-Zuckerarten und Pulpe oder Mark aus einer oder mehreren Fruchtsorten.294
+Zuckerarten und Pulpe oder Mark aus einer oder mehreren Fruchtsorten.313
 2 Konfitüre extra ist die auf die geeignete gelierte Konsistenz gebrachte Mischung
 
-von Zuckerarten und Pulpe aus einer oder mehreren Fruchtsorten.295 Äpfel, Birnen,
+von Zuckerarten und Pulpe aus einer oder mehreren Fruchtsorten.314 Äpfel, Birnen,
 nicht steinlösende Pflaumen, Melonen, Wassermelonen, Weintrauben, Kürbisse,
 Gurken und Tomaten dürfen nicht verwendet werden.
 Art. 263
@@ -8085,73 +8108,91 @@ Gelée einfach und Gelée extra
 
 1 Gelée einfach ist die hinreichend gelierte Mischung von Zuckerarten sowie von
 
-Saft oder von wässrigen Auszügen aus einer oder mehreren Fruchtsorten.296
+Saft oder von wässrigen Auszügen aus einer oder mehreren Fruchtsorten.315
+312
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+313 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+314 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+315 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+112
+
+Lebensmittelverordnung
+
+817.02
+
 2 Gelée extra ist die hinreichend gelierte Mischung von Zuckerarten sowie von Saft
 
-oder von wässrigen Auszügen aus einer oder mehreren Fruchtsorten.297 Äpfel, Birnen, nicht steinlösende Pflaumen, Melonen, Wassermelonen, Weintrauben, Kürbisse, Gurken und Tomaten dürfen nicht verwendet werden.
+oder von wässrigen Auszügen aus einer oder mehreren Fruchtsorten.316 Äpfel, Birnen, nicht steinlösende Pflaumen, Melonen, Wassermelonen, Weintrauben, Kürbisse, Gurken und Tomaten dürfen nicht verwendet werden.
 Art. 264
 
 Marmelade, Gelée-Marmelade
 
 1 Marmelade ist die auf die geeignete gelierte Konsistenz gebrachte Mischung von
 
-Zuckerarten mit Pulpe, Mark, Saft, wässrigen Auszügen oder Schalen von Zitrusfrüchten.298
+Zuckerarten mit Pulpe, Mark, Saft, wässrigen Auszügen oder Schalen von Zitrusfrüchten.317
 2 Gelée-Marmelade ist Marmelade, bei der sämtliche unlöslichen Bestandteile mit
 
 Ausnahme allfälliger kleiner Anteile feingeschnittener Schale entfernt worden sind.
-Art. 265299
+Art. 265318
 
 Maronencrème
 
 Maronencrème (Maronenpüree oder Kastanienpüree) ist die auf die geeignete Konsistenz gebrachte Mischung von Zuckerarten mit dem Mark der Edelkastanie.
-
-294
-295
-296
-297
-298
-299
-
-112
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-Art. 266300
-
-817.02
+Art. 266319
 
 Brotaufstrich
 
 Brotaufstrich ist ein Lebensmittel aus Zutaten wie Fruchtmus, Fruchtsaftkonzentrat
 oder Nusspaste, das sich auf Grund seiner Konsistenz zum Aufstrich auf Brot eignet.
 Nicht darunter fallen Lebensmittel, die in dieser Verordnung bereits unter einer
-Sachbezeichnung umschrieben sind.301
-Art. 266a302
+Sachbezeichnung umschrieben sind.320
+Art. 266a321
 
 Bäckereimarmelade, Backmarmelade
 
 Bäckereimarmelade (Backmarmelade) ist eine Fruchtmasse oder Fruchtzubereitung
 aus Früchten und weiteren Zutaten, die sich zur Füllung von Back- oder Konditoreiwaren eignet.
-Art. 266b303
+Art. 266b322
 
 Milchkonfitüre
 
 Milchkonfitüre (Confiture de lait) ist ein Erzeugnis mit karamelartigem Geschmack,
 das durch Eindicken von Milch und Zucker bis zu einer pastenartigen Konsistenz
 gewonnen wird.
+316
+317
+318
+319
+320
+321
+322
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit
+1. Mai 2004 (AS 2004 457).
+Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108). Fassung gemäss Ziff. I
+der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 573).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+113
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 2. Abschnitt: Mindestanforderungen und Zusammensetzungsmerkmale
 Art. 267
@@ -8182,24 +8223,6 @@ Passionsfrüchte: 60 g.
 
 Wassers abgezogen, das für die Zubereitung der wässerigen Lösung verwendet
 wurde.
-
-300
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-301 Fassung des zweiten Satzes gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit
-1. Mai 2004 (AS 2004 457).
-302 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108). Fassung gemäss Ziff. I
-der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 573).
-303 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-113
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Art. 268
 
 Konfitüre extra und Gelée extra
@@ -8245,9 +8268,14 @@ Erlaubte Zutaten
 
 1 Lebensmitteln
 
+werden:
+
+114
+
 nach den Artikeln 262–265 dürfen folgende Zutaten zugegeben
 
-werden:
+Lebensmittelverordnung
+
 a.
 
 Trinkwasser;
@@ -8260,7 +8288,9 @@ c.
 
 Honig, Zuckermelasse oder brauner Zucker;
 
-d.304 Spirituosen, Wein und Likörwein, Walnüsse, Haselnüsse, Mandeln, Kräuter,
+817.02
+
+d.323 Spirituosen, Wein und Likörwein, Walnüsse, Haselnüsse, Mandeln, Kräuter,
 Gewürze;
 e.
 
@@ -8270,28 +8300,14 @@ andere, sofern sie den Geschmack beeinflussen.
 
 a.
 
-304
-
-114
-
 Erzeugnisse, die Pektin enthalten und aus getrockneten Rückständen ausgepresster Äpfel oder aus getrockneten Schalen von Zitrusfrüchten oder aus
 einer Mischung von beiden durch Behandlung mit verdünnter Säure und
 anschliessender teilweiser Neutralisierung mit Natrium- oder Kaliumsalzen
 gewonnen wurden, zu allen in den Artikeln 262–264 umschriebenen
 Erzeugnissen;
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
 
-Lebensmittelverordnung
-
-817.02
-
-b.
-
-Vanille und Vanilleauszüge zu:
-1. Konfitüre extra, Konfitüre einfach, Konfitüre, Gelée extra, Gelée einfach und Gelée, sofern sie aus Äpfeln, Quitten oder Hagebutten hergestellt sind,
-2. Maronencrème;
-
+b.324 Vanille und Vanilleauszüge zu den in den Artikeln 261–265 umschriebenen
+Erzeugnissen;
 c.
 
 Schalen von Zitrusfrüchten und Blätter von Pelargonium odoratissimum zu
@@ -8332,7 +8348,18 @@ b.
 
 der Gefriertrocknung;
 
+323
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+324 Fassung gemäss Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+
+115
+
+817.02
 c.
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 der Konzentrierung, sofern sie sich technisch dafür eignen.
 
@@ -8350,12 +8377,6 @@ Sachbezeichnung
 Werden den in den Artikeln 262–265 definierten Erzeugnissen in Artikel 271
 Absatz 1 Buchstaben d und e sowie Absatz 2 Buchstaben b-d aufgeführte Zutaten in
 solchen Mengen zugegeben, dass sie den Geschmack beeinflussen, ist in der Sachbezeichnung auf diese Zutaten hinzuweisen.
-115
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Art. 274
 
 Übrige Kennzeichnung
@@ -8399,6 +8420,12 @@ Randensaft, der Gelée einfach oder Konfitüre einfach aus Erdbeeren, Himbeeren,
 als «Randensaft zur Verstärkung der Farbe» oder unter Verwendung einer
 ähnlichen Bezeichnung.
 
+116
+
+Lebensmittelverordnung
+
+817.02
+
 3 Bei Erzeugnissen, die aus drei oder mehr Früchten hergestellt werden, kann das
 
 Verzeichnis der Zusammensetzung entweder durch die Angabe «Mehrfrucht», die
@@ -8407,27 +8434,21 @@ Angabe der Zahl der verwendeten Früchte oder den Hinweis «Früchte» ersetzt w
 
 sprechend bezeichnet werden.
 
-116
-
-Lebensmittelverordnung
-
-817.02
-
 28. Kapitel:
 Trinkwasser, Quellwasser, natürliches und künstliches Mineralwasser,
-kohlensaures Wasser305
-1. Abschnitt: Trinkwasser306
-Art. 275307
+kohlensaures Wasser325
+1. Abschnitt: Trinkwasser326
+Art. 275327
 
 Definition
 
 1 Trinkwasser ist Wasser, das natürlich belassen oder nach Aufbereitung zum Trin-
 
-ken, zum Kochen, zur Zubereitung von Speisen sowie zur Reinigung von Gegenständen bestimmt ist, die mit Lebensmitteln in Berührung kommen.308
+ken, zum Kochen, zur Zubereitung von Speisen sowie zur Reinigung von Gegenständen bestimmt ist, die mit Lebensmitteln in Berührung kommen.328
 2 Wasser, das in einem Lebensmittelbetrieb zur Herstellung, Behandlung oder Kon-
 
 servierung von für den menschlichen Gebrauch bestimmten Erzeugnissen und Substanzen verwendet werden soll, muss Trinkwasser sein, falls die Qualität des Wassers die Genusstauglichkeit des Enderzeugnisses beeinträchtigen kann.
-Art. 275a309
+Art. 275a329
 
 Mindestanforderungen
 
@@ -8437,6 +8458,13 @@ genusstauglich sein.
 2 Genusstauglich ist Trinkwasser, wenn es an der Stelle, an der es zum Gebrauch zur
 
 Verfügung steht:
+
+325
+326
+327
+328
+329
+
 a.
 
 die vom EDI für Trinkwasser festgelegten hygienischen und mikrobiologischen Anforderungen erfüllt;
@@ -8450,20 +8478,6 @@ c.
 
 bezüglich Geschmack, Geruch und Aussehen einwandfrei ist.
 
-Art. 275b310
-
-Eis, Wasserdampf
-
-Eis und Wasserdampf, die für Zwecke nach Artikel 275 verwendet werden, müssen
-aus Trinkwasser hergestellt sein.
-
-305
-306
-307
-308
-309
-310
-
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
@@ -8474,8 +8488,6 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
 
 117
 
@@ -8483,7 +8495,13 @@ Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Art. 275c311
+Art. 275b330
+
+Eis, Wasserdampf
+
+Eis und Wasserdampf, die für Zwecke nach Artikel 275 verwendet werden, müssen
+aus Trinkwasser hergestellt sein.
+Art. 275c331
 
 Kennzeichnung
 
@@ -8499,7 +8517,7 @@ b.
 
 gesundheitsbezogene Anpreisungen.
 
-Art. 275d312
+Art. 275d332
 
 Information
 
@@ -8516,38 +8534,30 @@ Transport, zur Speicherung oder Verteilung von Trinkwasser, das an Dritte abgege
 
 Technik eingerichtet, betrieben, erweitert oder abgeändert werden. Die Inhaberin
 oder der Inhaber ist verpflichtet, sie durch entsprechend ausgebildete Personen
-regelmässig überwachen und unterhalten zu lassen.313
+regelmässig überwachen und unterhalten zu lassen.333
 3 Anlagen, Apparate, Einrichtungen und Verfahren zur Aufbereitung von Trinkwas-
 
 ser dürfen nur benutzt werden, wenn das behandelte Trinkwasser jederzeit den
-Anforderungen von Artikel 275a entspricht.314
+Anforderungen von Artikel 275a entspricht.334
 4 Der Bewilligung durch das Bundesamt bedürfen:
 
 a.
 
-Mittel und Verfahren zur Desinfektion von Trinkwasser;
-
-b.
-
-chemische Stoffe, die bei der Aufbereitung von Trinkwasser zugesetzt werden;
-
-c.
-
-Verfahren zur Aufbereitung von Trinkwasser.315
-
-311
-312
-313
-314
-315
+330
+331
+332
+333
+334
 
 118
 
+Mittel und Verfahren zur Desinfektion von Trinkwasser;
+
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
@@ -8558,14 +8568,22 @@ Lebensmittelverordnung
 
 817.02
 
-2. Abschnitt: Quellwasser316
-Art. 277317
+b.
+
+chemische Stoffe, die bei der Aufbereitung von Trinkwasser zugesetzt werden;
+
+c.
+
+Verfahren zur Aufbereitung von Trinkwasser.335
+
+2. Abschnitt: Quellwasser336
+Art. 277337
 
 Definition
 
 Quellwasser ist Trinkwasser, das an der Quelle abgefüllt und nicht oder nur mit den
 für natürliches Mineralwasser zulässigen Verfahren aufbereitet wird.
-Art. 278318
+Art. 278338
 
 Mindestanforderungen und Zusammensetzungsmerkmale
 
@@ -8578,7 +8596,7 @@ natürliches Mineralwasser gestellten hygienischen Anforderungen genügen.
 werden. Ausgenommen sind die Verfahren nach Artikel 281 Absatz 2.
 3 Für Quellwasser gelten die Artikel 285 und 286 sinngemäss.
 
-Art. 278a319
+Art. 278a339
 
 Kennzeichnung
 
@@ -8595,15 +8613,21 @@ Abbildungen, Fantasienamen, Firmennamen und Werbematerial. Verboten sind
 insbesondere die Bezeichnungen «Mineralwasser» oder ähnliche Bezeichnungen,
 die das Wort «Mineral» enthalten.
 
-316
+335
+336
+337
+338
+339
 
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-317 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-318 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-319 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 119
@@ -8612,8 +8636,8 @@ Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-3. Abschnitt:320 Natürliches Mineralwasser
-Art. 279321
+3. Abschnitt:340 Natürliches Mineralwasser
+Art. 279341
 
 Definition und Geltungsbereich
 
@@ -8678,8 +8702,8 @@ c.
 
 das Zugeben von Kohlendioxid;
 
-320
-321
+340
+341
 
 120
 
@@ -8806,7 +8830,7 @@ Art. 283
 1 Auf den Behältnissen ist zusätzlich zu den Angaben nach Artikel 22 Absatz 1 der
 
 Ort des Quellaustritts anzugeben.
-2 Das Verzeichnis der Zutaten (Art. 28) ist zu ersetzen durch:322
+2 Das Verzeichnis der Zutaten (Art. 28) ist zu ersetzen durch:342
 
 a.
 
@@ -8836,8 +8860,12 @@ auch für die Werbung.
 
 Bestimmungen über die Nährwertkennzeichnung (Art. 36) finden keine
 Anwendung.
+Art. 284
 
-322
+Besondere Anpreisungen
+
+Die Angabe «geeignet für die natriumarme Ernährung» ist erlaubt, wenn der Natriumgehalt weniger als 20 mg pro Liter beträgt. Weitere Hinweise dieser Art sind
+342
 
 122
 
@@ -8846,13 +8874,8 @@ Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelverordnung
 
-Art. 284
-
 817.02
 
-Besondere Anpreisungen
-
-Die Angabe «geeignet für die natriumarme Ernährung» ist erlaubt, wenn der Natriumgehalt weniger als 20 mg pro Liter beträgt. Weitere Hinweise dieser Art sind
 gestattet, wenn eine besondere physiologische Wirkung im Vergleich zu normalem
 Trinkwasser eindeutig nachgewiesen ist.
 Art. 285
@@ -8891,20 +8914,24 @@ Ausländische natürliche Mineralwässer dürfen in der Schweiz nur dann an Kons
 Herkunftslandes bescheinigt, dass die Wässer den Bestimmungen der Artikel 279–
 281, 285 Absätze 2–4 und 286 genügen.
 
-123
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-4. Abschnitt:323 Künstliches Mineralwasser
+4. Abschnitt:343 Künstliches Mineralwasser
 Art. 288
 
 Definition
 
 Künstliches Mineralwasser ist Trinkwasser, dem natürliches Mineralwasser, Sole,
 natürliche Quellsalze oder Nachahmungen solcher Salzmischungen zugegeben worden sind. Künstliches Mineralwasser ist auch natürliches Mineralwasser, dem Mineralsalze beigefügt worden sind.
+
+343
+
+Ursprünglich 3. Abschn.
+
+123
+
+817.02
 Art. 289
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Mindestanforderungen und Zusammensetzungsmerkmale
 
@@ -8933,7 +8960,7 @@ Art. 291
 
 pro Liter zugegeben worden, so muss in der Nähe der Sachbezeichnung ein Hinweis
 wie «kohlensäurehaltig» angebracht werden.
-2 Artikel 275c gilt sinngemäss.324
+2 Artikel 275c gilt sinngemäss.344
 
 Art. 292
 
@@ -8946,22 +8973,9 @@ schriftsgemässem Auflösen in Trinkwasser ein künstliches Mineralwasser ergibt
 
 carbonat und Zitronen- oder Weinsäure enthalten. Es muss im übrigen Artikel 289
 Absatz 2 genügen.
-3 Artikel 275c gilt sinngemäss.325
+3 Artikel 275c gilt sinngemäss.345
 
-323
-324
-
-124
-
-Ursprünglich 3. Abschn.
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
-
-5. Abschnitt:326 Kohlensaures Wasser
+5. Abschnitt:346 Kohlensaures Wasser
 Art. 293
 
 Kohlensaures Wasser
@@ -8969,13 +8983,27 @@ Kohlensaures Wasser
 1 Kohlensaures Wasser ist Trinkwasser, dem Kohlendioxid zugegeben worden ist.
 
 Der Gehalt an Kohlendioxid muss mindestens 4 g pro Liter betragen.
+344
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+345 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+346 Ursprünglich 4. Abschn.
+
+124
+
+Lebensmittelverordnung
+
+817.02
+
 2 Kohlensaures Wasser muss bei der Abgabe an Konsumentinnen oder Konsumenten
 
 die für Trinkwasser geltenden Reinheitsanforderungen erfüllen.
 3 Die Sachbezeichnung lautet: «Kohlensaures Wasser», «Kohlensaures Trinkwas-
 
 ser» oder «Siphon».
-4 Artikel 275c gilt sinngemäss.327
+4 Artikel 275c gilt sinngemäss.347
 
 Art. 294
 
@@ -8984,21 +9012,15 @@ Pulver zur Herstellung von kohlensaurem Wasser
 1 Pulver zur Herstellung von kohlensaurem Wasser ist Pulver aus Natrium- oder
 
 Kaliumhydrogencarbonat und Zitronen- oder Weinsäure, das nach vorschriftsgemässem Auflösen in Trinkwasser ein kohlensaures Wasser ergibt.
-2 Artikel 275c gilt sinngemäss.328
+2 Artikel 275c gilt sinngemäss.348
 
 29. Kapitel: Alkoholfreier Wermut, Bitter, Obstwein, alkoholfreies Bier
 1. Abschnitt: Alkoholfreier Wermut
 Art. 295
 1 Alkoholfreier Wermut ist ein Getränk aus Trinkwasser, Zuckerarten, Extrakt aus
 
-Wermutkraut und allenfalls zusätzlichen aromatischen Pflanzen oder Pflanzenteilen.329
+Wermutkraut und allenfalls zusätzlichen aromatischen Pflanzen oder Pflanzenteilen.349
 2 Er muss folgende Mindestanforderungen erfüllen:
-
-325
-326
-327
-328
-329
 
 a.
 
@@ -9007,22 +9029,6 @@ Der zuckerfreie Extrakt beträgt mindestens 10 g pro Liter.
 b.
 
 Der Ethylalkoholgehalt darf 0,5 Volumenprozent nicht überschreiten.
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Ursprünglich 4. Abschn.
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-125
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 2. Abschnitt: Verdünnter alkoholfreier Wermut
 Art. 296
@@ -9036,6 +9042,21 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 
 1 Der zuckerfreie Extrakt muss mindestens 2 g pro Liter betragen.
 2 Der Ethylalkoholgehalt darf 0,5 Volumenprozent nicht überschreiten.
+347
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+348 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+349 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+125
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 3 Verdünnter alkoholfreier Wermut darf mit Kohlendioxid versetzt werden.
 
 Art. 298
@@ -9061,7 +9082,7 @@ Wird verdünntem alkoholfreiem Wermut Kohlendioxid in einer Menge von mehr als
 Art. 300
 1 Alkoholfreier Bitter ist ein Getränk aus Trinkwasser und Extrakten aus bitteren und
 
-aromatischen Pflanzen oder Pflanzenteilen.330 Gewürze, ätherische Öle, natürliche
+aromatischen Pflanzen oder Pflanzenteilen.350 Gewürze, ätherische Öle, natürliche
 Aromen sowie Zuckerarten können zugegeben werden.
 2 Er muss folgende Mindestanforderungen erfüllen:
 
@@ -9072,17 +9093,6 @@ Der zuckerfreie Extrakt beträgt mindestens 10 g pro Liter.
 b.
 
 Der Ethylalkoholgehalt darf 0,5 Volumenprozent nicht überschreiten.
-
-330
-
-126
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
 
 4. Abschnitt: Verdünnter alkoholfreier Bitter
 Art. 301
@@ -9100,7 +9110,18 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 2 Der Ethylalkoholgehalt darf 0,5 Volumenprozent nicht überschreiten.
 3 Verdünnter alkoholfreier Bitter darf mit Kohlendioxid versetzt werden.
 
+350
+
+126
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+Lebensmittelverordnung
+
 Art. 303
+
+817.02
 
 Sachbezeichnung
 
@@ -9142,12 +9163,6 @@ ter Form zugegeben werden.
 4 Natürliche, flüchtige Bestandteile dürfen dem alkoholfreien Obstwein in derjeni-
 
 gen Menge wieder zugegeben werden, die ihm vorher entzogen worden ist.
-127
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Art. 307
 
 Sachbezeichnung
@@ -9161,10 +9176,16 @@ Art. 308
 Wird dem alkoholfreien Obstwein Kohlendioxid in einer Menge von mehr als 2 g
 pro Liter zugegeben, muss in der Nähe der Sachbezeichnung ein Hinweis wie «kohlensäurehaltig» angebracht werden.
 
+127
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 6. Abschnitt: Alkoholfreies Bier
 Art. 309
 1 Alkoholfreies Bier ist Bier (Art. 394), dem der Alkohol entzogen ist oder bei dem
-die Gärung der Würze so gelenkt wird, dass kein Alkohol entsteht. Es darf aus Konzentrat durch Rückverdünnen hergestellt werden.331
+die Gärung der Würze so gelenkt wird, dass kein Alkohol entsteht. Es darf aus Konzentrat durch Rückverdünnen hergestellt werden.351
 2 Es muss folgende Mindestanforderungen erfüllen:
 
 a.
@@ -9197,18 +9218,7 @@ Coffea).
 beschädigte Kaffeebohnen, Schalen oder Fremdkörper) enthalten.
 3 Das mechanische Glätten oder Polieren von Rohkaffee ist erlaubt.
 
-331
-
-128
-
-Zweiter Satz eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
 Art. 311
-
-817.02
 
 Röstkaffee
 
@@ -9227,6 +9237,17 @@ Entcoffeinierter Kaffee
 
 nach der Röstung einen Coffeingehalt von höchstens 0,1 Massenprozent bezogen auf
 die Trockensubstanz aufweist.
+351
+
+128
+
+Zweiter Satz eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+Lebensmittelverordnung
+
+817.02
+
 2 Dem Kaffee dürfen nur Stoffe zugegeben werden, die durch die Extraktion uner-
 
 wünschterweise entzogen worden sind. Die zugegebenen Mengen dürfen nicht grösser sein als die entzogenen Mengen.
@@ -9264,22 +9285,10 @@ Kaffee-Extrakt
 1 Kaffee-Extrakt (löslicher Kaffee-Extrakt, löslicher Kaffee, Instant-Kaffee) ist der
 
 mehr oder weniger konzentrierte Extrakt, der ausschliesslich durch wässerige
-Extraktion von Röstkaffee gewonnen wird.332 Er darf ausser fabrikationstechnisch
+Extraktion von Röstkaffee gewonnen wird.352 Er darf ausser fabrikationstechnisch
 nicht vermeidbaren unlöslichen Stoffen lediglich die löslichen und aromatischen
 Anteile des Kaffees enthalten. Hydrolyseverfahren unter Zusatz von Säuren oder
 Basen sind verboten.
-
-332
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-
-129
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 2 Der Gehalt an aus Kaffee stammender Trockenmasse muss betragen:
 
 a.
@@ -9298,11 +9307,24 @@ c.
 3 Kaffee-Extrakt in fester Form und in Pastenform darf keine anderen als die aus der
 
 Extraktion gewonnenen Bestandteile enthalten. Flüssiger Kaffee-Extrakt darf
-gebrannte oder ungebrannte Zuckerarten bis zu höchstens 12 Massenprozent enthalten.333
+gebrannte oder ungebrannte Zuckerarten bis zu höchstens 12 Massenprozent enthalten.353
 4 Coffeinfreier
 
 Kaffee-Extrakt darf, auf die Trockensubstanz bezogen, höchstens
 0,3 Massenprozent Coffein enthalten.
+
+352
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+353 Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
+1. Mai 2002 (AS 2002 573).
+
+129
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 5 Für Extrakte aus behandeltem Kaffee gilt Artikel 313 sinngemäss.
 
@@ -9314,7 +9336,7 @@ Kaffee-Ersatzmittel, Kaffee-Zusätze
 
 und Kaffee-Zusätze sind Pulver aus geeigneten gerösteten
 stärke- oder zuckerhaltigen Pflanzenteilen wie Zichorie, Getreide, Obst, Malz oder
-Eicheln oder aus Zuckerarten oder Melasse.334
+Eicheln oder aus Zuckerarten oder Melasse.354
 
 2 Kaffee-Ersatzmittel
 
@@ -9327,7 +9349,7 @@ Zichorien-Extrakt
 1 Zichorien-Extrakt (löslicher Zichorien-Extrakt, lösliche Zichorie, Instant-Zichorie)
 
 ist Extrakt, der ausschliesslich durch wässerige Extraktion aus gerösteter Zichorie
-gewonnen wird.335 Hydrolyseverfahren unter Zusatz von Säuren oder Basen sind
+gewonnen wird.355 Hydrolyseverfahren unter Zusatz von Säuren oder Basen sind
 verboten.
 2 Die aus Zichorie stammende Trockenmasse muss betragen:
 
@@ -9348,25 +9370,9 @@ c.
 
 aus der Extraktion gewonnenen Bestandteile enthalten. Der Gehalt an nicht aus
 Zichorie stammenden Stoffen darf 1 Massenprozent nicht überschreiten.
-
-333
-
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
-1. Mai 2002 (AS 2002 573).
-334 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-335 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-
-130
-
-Lebensmittelverordnung
-
-817.02
-
 4 Flüssiger Zichorien-Extrakt darf Zuckerarten bis zu einem Anteil von 35 Massen-
 
-prozent enthalten.336
+prozent enthalten.356
 Art. 317
 
 Extrakt aus andern Kaffee-Ersatzmitteln
@@ -9380,6 +9386,21 @@ Säuren und Basen sind verboten.
 2 Extrakt in fester Form muss mindestens 95 Massenprozent Trockenmasse enthal-
 
 ten.
+
+354
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+355 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+356 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+130
+
+Lebensmittelverordnung
+
+817.02
 
 2. Abschnitt: Kennzeichnung
 Art. 318
@@ -9413,24 +9434,10 @@ b.
 der Mindestgehalt an aus Kaffee oder Kaffee-Ersatzmitteln stammender Trockenmasse in Massenprozenten des fertigen Erzeugnisses bei flüssigem und
 pastenförmigem Extrakt;
 
-c.337 der Hinweis «mit Zucker geröstet» bei flüssigem Extrakt aus Kaffee und bei
+c.357 der Hinweis «mit Zucker geröstet» bei flüssigem Extrakt aus Kaffee und bei
 Zichorien-Extrakten, wenn der Extrakt aus mit Zucker gerösteten Ausgangsstoffen gewonnen wird; werden an Stelle von Zucker andere Zuckerarten
 verwendet, so müssen diese angegeben werden;
-
-336
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-337 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-131
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-d.338 der Hinweis «gezuckert» oder «mit Zucker haltbar gemacht» oder «mit
+d.358 der Hinweis «gezuckert» oder «mit Zucker haltbar gemacht» oder «mit
 Zuckerzusatz», wenn der Zucker dem Ausgangsstoff nach dem Rösten
 zugegeben worden ist; werden an Stelle von Zucker andere Zuckerarten
 verwendet, so müssen diese angegeben werden.
@@ -9438,6 +9445,19 @@ verwendet, so müssen diese angegeben werden.
 
 Extrakten aus Kaffee und Kaffee-Ersatzmitteln muss der Gehalt an Kaffee in der
 Ausgangsmischung auf der Packung und in Werbetexten in Massenprozenten angegeben werden.
+
+357
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+358 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+131
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 31. Kapitel: Tee, Mate, Kräuter- und Früchtetee
 1. Abschnitt:
@@ -9479,18 +9499,6 @@ Kräutertee, Früchtetee
 1 Kräutertee und Früchtetee sind Pflanzenteile bzw. Früchte oder deren Extrakte, die
 
 zusammen mit Wasser angebrüht ein aromatisches Getränk ergeben, das der Erfrischung oder dem Genuss dient.
-
-338
-
-132
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
-
 2 Zur Herstellung von Kräutertee sind neben Gemüse und Küchenkräutern (Art. 188)
 
 sowie Gewürzen (Art. 357) nur Kräuter zugelassen, die nicht giftig sind und keine
@@ -9502,6 +9510,12 @@ lassen. Anstelle der Vollfrucht dürfen auch Fruchtbestandteile (z. B. die Fruch
 
 Färbung mit Frucht- und Gemüsesäften oder deren Konzentraten ist zulässig.
 
+132
+
+Lebensmittelverordnung
+
+817.02
+
 2. Abschnitt: Kennzeichnung
 Art. 324
 1 Besteht Kräutertee oder Früchtetee aus einer Mischung von mehreren Pflanzen-
@@ -9511,12 +9525,12 @@ oder Fruchtarten, muss dies aus der Sachbezeichnung deutlich hervorgehen (z. B.
 mengenmässig absteigender Reihenfolge (z. B. «Tee aus Pfefferminze, Zitronenmelisse und Apfelschale»).
 2 Bei aromatisiertem Schwarz-, Kräuter- oder Früchtetee lautet die Sachbezeichnung
 
-«aromatisierter Tee (Kräutertee oder Früchtetee)» oder «Tee (Kräutertee oder Früchtetee) aromatisiert».339
+«aromatisierter Tee (Kräutertee oder Früchtetee)» oder «Tee (Kräutertee oder Früchtetee) aromatisiert».359
 3 Abweichend von Artikel 20b Absatz 2 sind bei aromatisiertem Schwarz-, Kräuter-
 
 oder Früchtetee Abbildungen von Zutaten auch dann erlaubt, wenn an Stelle dieser
 Zutaten vorwiegend Aromen zugesetzt werden, sofern im gleichen Sichtfeld wie die
-Abbildung der Hinweis «mit X-Aroma» oder «mit X-Geschmack» (z. B. «mit Erdbeer-Aroma») angebracht wird.340
+Abbildung der Hinweis «mit X-Aroma» oder «mit X-Geschmack» (z. B. «mit Erdbeer-Aroma») angebracht wird.360
 
 32. Kapitel: Guarana
 Art. 325
@@ -9528,12 +9542,15 @@ geröstet oder gemahlen sein.
 3 Neben der Sachbezeichnung ist ein Hinweis wie «coffeinhaltig» anzubringen und
 
 der Coffeingehalt in mg pro 100 g anzugeben.
+4 Bei Lebensmitteln, die Guarana als Zutat enthalten (z. B. Kaugummis, Zucker-
 
-339
+waren oder Riegel), ist ein Hinweis wie «coffeinhaltig» anzubringen, wenn der Coffeingehalt 30 mg pro Tagesportion überschreitet.
+
+359
 
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-340 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+360 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 133
@@ -9542,19 +9559,15 @@ Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-4 Bei Lebensmitteln, die Guarana als Zutat enthalten (z. B. Kaugummis, Zucker-
-
-waren oder Riegel), ist ein Hinweis wie «coffeinhaltig» anzubringen, wenn der Coffeingehalt 30 mg pro Tagesportion überschreitet.
-
 33. Kapitel:
 Instant- und Fertiggetränke auf Basis von Zutaten wie Kaffee,
-Kaffee-Ersatzmitteln, Tee, Kräutern, Früchten oder Guarana341
+Kaffee-Ersatzmitteln, Tee, Kräutern, Früchten oder Guarana361
 Art. 326
 
 Definition
 
-Instant- und Fertiggetränke (z. B. «Eistee») sind küchen- bzw. genussfertige Getränke auf Basis von Zutaten wie Kaffee, Kaffee-Ersatzmitteln, Tee und Guarana, Kräutern oder Früchten oder von deren Extrakten oder Konzentraten.342 Sie können
-Zutaten wie Zuckerarten, Maltodextrin, Milchpulver oder Kohlendioxid enthalten.343
+Instant- und Fertiggetränke (z. B. «Eistee») sind küchen- bzw. genussfertige Getränke auf Basis von Zutaten wie Kaffee, Kaffee-Ersatzmitteln, Tee und Guarana, Kräutern oder Früchten oder von deren Extrakten oder Konzentraten.362 Sie können
+Zutaten wie Zuckerarten, Maltodextrin, Milchpulver oder Kohlendioxid enthalten.363
 Art. 327
 
 Kennzeichnung
@@ -9569,7 +9582,7 @@ b.
 ein Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung,
 wenn das Erzeugnis mehr als 2 g pro Liter Kohlendioxid enthält;
 
-c.344 ein Hinweis wie «coffeinhaltig» in der Nähe der Sachbezeichnung, wenn das
+c.364 ein Hinweis wie «coffeinhaltig» in der Nähe der Sachbezeichnung, wenn das
 Erzeugnis mehr als 30 mg Coffein pro Liter enthält; ausgenommen sind
 Erzeugnisse, die in der Sachbezeichnung einen Hinweis auf Kaffee oder Tee
 enthalten.
@@ -9586,29 +9599,29 @@ Kakaobohnen, Kakaokerne, Kakaomasse, Kakaobutter
 broma cacao L.).
 2 Kakaokerne sind geröstete oder nicht geröstete, gereinigte und geschälte Kakao-
 
-bohnen.345
-341
-342
-343
+bohnen.365
+3 Kakaomasse ist die Masse, die durch ein mechanisches Verfahren aus verarbeiteten
+
+Kakaokernen gewonnen wird, denen keine natürlichen Fette entzogen worden sind.
+4 Kakaobutter ist das Fett, das aus Kakaobohnen oder deren Teilen gewonnen wird.
+
+361
+362
+363
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
 1. Mai 2002 (AS 2002 573).
-344 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-345 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+364 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+365 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
 134
 
-Lebensmittelverordnung
-
 817.02
 
-3 Kakaomasse ist die Masse, die durch ein mechanisches Verfahren aus verarbeiteten
-
-Kakaokernen gewonnen wird, denen keine natürlichen Fette entzogen worden sind.
-4 Kakaobutter ist das Fett, das aus Kakaobohnen oder deren Teilen gewonnen wird.
+Lebensmittelverordnung
 
 Art. 329
 
@@ -9628,14 +9641,14 @@ auf das Gewicht der Trockenmasse mindestens 8 Massenprozent Kakaobutter enthält
 3 Gezuckertes Kakaopulver (gezuckerter Kakao, Schokoladenpulver) ist ein durch
 
 Mischung von Kakaopulver und Zuckerarten gewonnenes Erzeugnis mit einem
-Mindestgehalt an Kakaopulver von 32 Massenprozent.346
+Mindestgehalt an Kakaopulver von 32 Massenprozent.366
 4 Fettarmes oder mageres, gezuckertes Kakaopulver (fettarmer oder magerer, gezu-
 
 ckerter Kakao, stark entöltes, gezuckertes Kakaopulver, stark entölter, gezuckerter
 Kakao) ist Kakaopulver, das durch Mischung von fettarmem Kakaopulver mit
 Zuckerarten gewonnen wird und einen Mindestgehalt an fettarmem Kakaopulver
-von 32 Massenprozent aufweist.347
-Art. 330348
+von 32 Massenprozent aufweist.367
+Art. 330368
 
 Gezuckertes Haushaltskakaopulver
 
@@ -9655,23 +9668,7 @@ Schokolade
 
 Schokolade ist ein Lebensmittel aus Kakaokernen, Kakaomasse, Kakaopulver oder
 fettarmem Kakaopulver und Zuckerarten mit oder ohne Zugabe von Kakaobutter,
-das folgende Zusammensetzungsmerkmale aufweist (Berechnung nach Art. 349):349
-
-346
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-347 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-348 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-135
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
+das folgende Zusammensetzungsmerkmale aufweist (Berechnung nach Art. 349):369
 a.
 
 Gesamtkakaotrockenmasse
@@ -9690,13 +9687,30 @@ Kakaobutter
 
 mindestens 18 Massenprozent
 
+366
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+367 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+368 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+369 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+135
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 Art. 332
 
 Haushaltsschokolade
 
 Haushaltsschokolade ist ein Lebensmittel aus Kakaokernen, Kakaomasse, Kakaopulver oder fettarmem Kakaopulver und Zuckerarten mit oder ohne Zugabe von
 Kakaobutter, das folgende Zusammensetzungsmerkmale aufweist (Berechnung nach
-Art. 349):350
+Art. 349):370
 a.
 
 Gesamtkakaotrockenmasse
@@ -9713,7 +9727,7 @@ Kakaobutter
 
 mindestens 18 Massenprozent
 
-Art. 333351
+Art. 333371
 
 mindestens 30 Massenprozent
 
@@ -9754,30 +9768,12 @@ e.
 Gesamtfettgehalt (aus Kakao- mindestens 25 Massenprozent
 butter und Milchfett)
 
-Art. 334352
+Art. 334372
 
 Haushaltsmilchschokolade
 
 Haushaltsmilchschokolade ist ein Erzeugnis aus den gleichen Zutaten wie Milchschokolade, das folgende Zusammensetzungsmerkmale aufweist (Berechnung nach
 Art. 349):
-
-349
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-350 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-351 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-352 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-136
-
-817.02
-
-Lebensmittelverordnung
-
 a.
 
 Gesamtkakaotrockenmasse
@@ -9799,11 +9795,24 @@ entölte Kakaotrockenmasse
 
 mindestens 2,5 Massenprozent
 
+370
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+371 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+372 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+136
+
+817.02
+
+Lebensmittelverordnung
+
 d.
 
 Milchfett
-
-mindestens 3,5 Massenprozent
 
 e.
 
@@ -9812,10 +9821,12 @@ butter und Milchfett)
 
 Art. 335
 
+mindestens 3,5 Massenprozent
+
 Magermilchschokolade
 
 Magermilchschokolade ist ein Lebensmittel aus Kakaokernen, Kakaomasse, Kakaopulver oder fettarmem Kakaopulver, Zuckerarten und Magermilch (flüssig oder
-getrocknet) mit oder ohne Zugabe von Kakaobutter, das folgende Zusammensetzungsmerkmale aufweist (Berechnung nach Art. 349):353
+getrocknet) mit oder ohne Zugabe von Kakaobutter, das folgende Zusammensetzungsmerkmale aufweist (Berechnung nach Art. 349):373
 a.
 
 Gesamtkakaotrockenmasse
@@ -9834,37 +9845,20 @@ mindestens 12,5 Massenprozent
 
 c.
 
-... 354
+... 374
 
-Art. 336355
+Art. 336375
 
 Rahmschokolade
 
 Rahmschokolade ist eine Milchschokolade, die mindestens 5,5 Massenprozent
 Milchfett enthält.
-Art. 337356
+Art. 337376
 
 Doppelrahmschokolade
 
 Doppelrahmschokolade ist eine Milchschokolade, die mindestens 10 Massenprozent
 Milchfett enthält.
-
-353
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-354 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-355 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-356 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-137
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Art. 338
 
 Schokoladestreusel, Schokoladeflocken
@@ -9878,6 +9872,22 @@ Milchschokoladestreusel, Milchschokoladeflocken
 
 Milchschokoladestreusel oder Milchschokoladeflocken sind Streusel oder Flocken
 aus Milchschokolade, deren Merkmale von den in Artikel 333 genannten Merkmalen wie folgt abweichen:
+373
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+374 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+375 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+376 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+137
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 a.
 
 Gesamtkakaotrockenmasse
@@ -9894,7 +9904,7 @@ mindestens 12 Massenprozent
 
 c.
 
-... 357
+... 377
 
 d.
 
@@ -9902,7 +9912,7 @@ Gesamtfett
 
 e.
 
-... 358
+... 378
 
 Art. 340
 
@@ -9938,28 +9948,13 @@ höchstens 40 Massenprozent
 
 2 Erlaubt ist die Zugabe von:
 
-a.359 Milch, teil- oder ganz entrahmter Milch oder von deren Bestandteilen; das
+a.379 Milch, teil- oder ganz entrahmter Milch oder von deren Bestandteilen; das
 Enderzeugnis darf nicht mehr als 5 Massenprozent Gesamtmilchtrockenmasse enthalten;
 b.
-
-357
-358
-359
-
-138
 
 Mandeln, Haselnüssen und anderen Nüssen, ganz oder in Stücken, wenn das
 Gewicht dieser Zutaten, einschliesslich der fein gemahlenen Haselnüsse,
 60 Massenprozent des Gewichtes des Erzeugnisses nicht übersteigt.
-
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-817.02
-
-Lebensmittelverordnung
 
 Art. 341
 
@@ -9984,6 +9979,21 @@ mindestens 15 und höchstens
 40 Massenprozent
 (bezogen auf das Endprodukt)
 
+377
+378
+379
+
+138
+
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+817.02
+
+Lebensmittelverordnung
+
 2 Die Zugabe von Mandeln, Haselnüssen und anderen Nüssen, ganz oder in Stücken,
 
 ist gestattet, wenn das Gewicht dieser Zutaten, einschliesslich der fein gemahlenen
@@ -9994,7 +10004,7 @@ Weisse Schokolade
 
 Weisse Schokolade ist ein Lebensmittel aus Kakaobutter, Zuckerarten, Milch und
 allenfalls teil- oder ganz entrahmter Milch oder deren Bestandteilen, das folgende
-Zusammensetzungsmerkmale aufweist (Berechnung nach Art. 349):360
+Zusammensetzungsmerkmale aufweist (Berechnung nach Art. 349):380
 a.
 
 Kakaobutter
@@ -10017,7 +10027,7 @@ mindestens 3,5 Massenprozent
 
 d.
 
-... 361
+... 381
 
 Art. 343
 
@@ -10032,19 +10042,6 @@ Milchschokoladeüberzugsmasse
 
 Milchschokoladeüberzugsmasse (Milchschokolade-Couverture) ist Milchschokolade
 mit einem Mindestfettgehalt an Fettstoffen von 31 Massenprozent.
-
-360
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-361 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-
-139
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Art. 345
 
 Weisse Schokoladeüberzugsmasse
@@ -10064,6 +10061,19 @@ Schokoladen nach den Artikeln 331–337 und 340–345 besteht. Sie muss mindeste
 2 Back- und Dauerbackwaren, welche eine Aussenschicht im Sinne von Absatz 1
 
 aufweisen, fallen nicht unter diese Bestimmung.
+
+380
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+381 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+
+139
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 Art. 347
 
 Pralinés, Pralinen
@@ -10079,7 +10089,7 @@ Schichten von Schokoladen nach den Artikeln 331–337 und 340–345 und
 Schichten aus anderen geniessbaren Stoffen; die Schichten der Schokoladen
 müssen zumindest teilweise klar sichtbar sein und mindestens 25 Massenprozent des fertigen Lebensmittels ausmachen; oder
 
-c.362 einem Gemisch aus Schokoladen nach den Artikeln 331–337 und 342–345
+c.382 einem Gemisch aus Schokoladen nach den Artikeln 331–337 und 342–345
 und anderen geniessbaren Stoffen; der Anteil der verwendeten Schokoladen
 muss mindestens 25 Massenprozent des fertigen Lebensmittels ausmachen.
 Art. 348
@@ -10107,31 +10117,32 @@ c.
 
 die zugesetzten Emulgatoren.
 
-362
-
-140
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
-
 2 Bei gefüllten Schokoladen (Art. 346) und Pralinés (Art. 347) errechnet sich der
 
 vorgeschriebene Schokoladeanteil nach dem Gesamtgewicht des Fertigerzeugnisses
 einschliesslich der Verzierung.
 
 2. Abschnitt: Zulässige Zutaten
-Art. 350363
+Art. 350383
 Art. 351
 
 Pflanzliche Fette
 
 Den Schokoladen nach den Artikeln 331–335 sowie 342–345 darf bis zu maximal 5
 Massenprozent des fertigen Erzeugnisses auch anderes Pflanzenfett oder -öl als
-Kakaobutter zugegeben werden.364 Der vorgeschriebene Mindestgehalt für Kakaobutter und für die Gesamtkakaotrockenmasse darf dabei nicht herabgesetzt werden.
+382
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+383 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+
+140
+
+Lebensmittelverordnung
+
+817.02
+
+Kakaobutter zugegeben werden.384 Der vorgeschriebene Mindestgehalt für Kakaobutter und für die Gesamtkakaotrockenmasse darf dabei nicht herabgesetzt werden.
 Art. 352
 
 Weitere Zutaten
@@ -10142,7 +10153,7 @@ Weitere Zutaten
 Gesamtgewichtes betragen.
 2 Nicht gestattet ist die Zugabe von Getreidemehl, Stärke sowie von tierischen Fet-
 
-ten und Ölen, mit Ausnahme von Milchfett.365
+ten und Ölen, mit Ausnahme von Milchfett.385
 
 3. Abschnitt: Kennzeichnung
 Art. 353
@@ -10162,10 +10173,6 @@ der Zutaten nach Artikel 352, wenn diese Schokoladen nach den Artikeln
 
 2 Ein Hinweis nach Absatz 1 Buchstabe b ist untersagt bei der Zugabe von:
 
-363
-364
-365
-
 a.
 
 Milch und Milcherzeugnissen zu Schokoladen nach den Artikeln 331, 332
@@ -10179,15 +10186,6 @@ c.
 
 anderen Zutaten, die in praktisch nicht erkennbarer Weise mitverarbeitet
 wurden, wenn die Menge der Zutat weniger als 5 Massenprozent des Fertigerzeugnisses ausmacht.
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-
-141
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Art. 354
 
@@ -10196,6 +10194,10 @@ Art. 354
 1 Zusätzlich zu den Angaben nach Artikel 22 ist der Mindestgehalt an Kakaotrok-
 
 kenmasse in Massenprozent anzugeben bei:
+
+384
+385
+
 a.
 
 gezuckertem Kakaopulver;
@@ -10220,6 +10222,15 @@ f.
 
 Haushaltsschokolade;
 
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+
+141
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 g.
 
 Milchschokolade;
@@ -10238,7 +10249,7 @@ Maikäfern usw., bei losen Pralinen und bei stückweise verkauften Schokolade-Ko
 Absatz 1 mindestens auf einem gut sichtbaren, in unmittelbarer Nähe der betreffenden Erzeugnisse angebrachten Schild aufzuführen.
 3 In Abweichung von Artikel 22a Absatz 3 gilt:
 
-a.366 Schokoladen nach den Artikeln 331–341, 343 und 344 gelten nur dann als in
+a.386 Schokoladen nach den Artikeln 331–341, 343 und 344 gelten nur dann als in
 der Schweiz produziert, wenn diese von der Kakaobohne beziehungsweise
 von der Kakaomasse an vollständig in der Schweiz hergestellt worden sind.
 Weisse Schokoladen nach den Artikeln 342 und 345 gelten nur dann als in
@@ -10248,29 +10259,15 @@ b.
 
 Bei Erzeugnissen nach den Artikeln 346–348, die nicht ausschliesslich mit
 Schokolade nach Buchstabe a hergestellt worden sind, muss zusätzlich das
-Land angegeben werden, aus dem diese Schokolade stammt.367
+Land angegeben werden, aus dem diese Schokolade stammt.387
 
 4 Schokoladeerzeugnisse, die neben Kakaobutter auch andere pflanzliche Fette ent-
 
 halten, müssen im selben Blickfeld wie das Verzeichnis der Zutaten den Hinweis
-«enthält neben Kakaobutter auch andere pflanzliche Fette» tragen.368
-
-366
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-367 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-368 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-142
-
-Lebensmittelverordnung
-
-817.02
+«enthält neben Kakaobutter auch andere pflanzliche Fette» tragen.388
 
 4. Abschnitt: Übrige Bestimmungen
-Art. 355369
+Art. 355389
 
 Produkte zur Herstellung von Kakaogetränken
 
@@ -10285,6 +10282,22 @@ Wasser- und Fettglasuren
 2 Fettglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Pflanzen-
 
 oder Milchfett.
+
+386
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+387 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+388 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+389 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+142
+
+Lebensmittelverordnung
+
+817.02
 
 35. Kapitel: Gewürze, Speisesalz, Senf
 1. Abschnitt: Gewürze
@@ -10305,32 +10318,18 @@ Destillation) aus Gewürzen gewonnen worden sind.
 3 Gewürzmischungen sind Mischungen, die ausschliesslich aus Gewürzen bestehen.
 4 Gewürzzubereitungen sind Mischungen von einem oder mehreren Gewürzen oder
 
-Küchenkräutern mit weiteren Zutaten wie Ölen, Fetten, Zuckerarten, Stärken, Hefeextrakt oder Speisesalz, die zum Zwecke der Geschmacksbeeinflussung beziehungsweise Aromatisierung zugegeben werden.370
+Küchenkräutern mit weiteren Zutaten wie Ölen, Fetten, Zuckerarten, Stärken, Hefeextrakt oder Speisesalz, die zum Zwecke der Geschmacksbeeinflussung beziehungsweise Aromatisierung zugegeben werden.390
 5 Curry oder Currypulver ist eine Mischung von Curcuma mit andern Gewürzen wie
 
 Pfeffer, Paprika, Ingwer, Koriander, Kardamom, Nelken. Es können auch andere
-aroma- und geschmacksverbessernde Zutaten wie Stärke, Zuckerarten oder Speisesalz zugegeben werden.371
+aroma- und geschmacksverbessernde Zutaten wie Stärke, Zuckerarten oder Speisesalz zugegeben werden.391
 Art. 358
 
 Mindestanforderungen und Zusammensetzungsmerkmale
 
 Curry darf höchstens 5 Massenprozent Speisesalz und höchstens 10 Massenprozent
 andere Zutaten enthalten.
-369
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-370 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-371 Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
-1. Mai 2002 (AS 2002 573).
-
-143
-
-817.02
 Art. 359
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Kennzeichnung
 
@@ -10350,6 +10349,19 @@ Soweit diese Verordnung nichts anderes bestimmt, ist die Verwendung von
 Gewürzextrakten anstelle von Gewürzen im Rahmen der guten Herstellungspraxis
 zulässig.
 
+390
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+391 Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
+1. Mai 2002 (AS 2002 573).
+
+143
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 2. Abschnitt: Speisesalz
 Art. 361
 
@@ -10363,7 +10375,7 @@ geeignet ist.
 
 wie Gewürzen (Gewürzsalz) oder Aromen (z. B. Salz mit Raucharomen). Es darf
 zusätzlich aroma- und geschmacksverbessernde Zutaten wie Hefe, Hefeextrakt,
-Malz, Zuckerarten oder stärkehaltige Mehle enthalten.372
+Malz, Zuckerarten oder stärkehaltige Mehle enthalten.392
 Art. 362
 
 Mindestanforderungen und Zusammensetzungsmerkmale
@@ -10389,17 +10401,6 @@ halt in der Nähe der Sachbezeichnung angegeben werden.
 2 Speisesalz aus Meerwasser darf als Meersalz bezeichnet werden. Wird es als sol-
 
 ches bezeichnet, muss in der Nähe der Sachbezeichnung der Gehalt an Natriumchlorid und an allfälligen Begleitsalzen (vorwiegend Kalium-, Calcium- und Magnesium-Chloride und -Sulfate) angegeben werden.
-372
-
-144
-
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
-1. Mai 2002 (AS 2002 573).
-
-Lebensmittelverordnung
-
-817.02
-
 3 Fein kristallisiertes oder fein gemahlenes Speisesalz darf als Tafelsalz bezeichnet
 
 werden.
@@ -10410,8 +10411,22 @@ Art. 364
 Definition
 
 Senf ist eine Mischung von Senfsamen (Senfkörner) mit Essig, Wein oder Wasser.
-Zutaten wie Speisesalz, Zuckerarten, Gewürze, Reis- oder Stärkemehl dürfen zugegeben werden.373
+Zutaten wie Speisesalz, Zuckerarten, Gewürze, Reis- oder Stärkemehl dürfen zugegeben werden.393
+
+392
+
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
+1. Mai 2002 (AS 2002 573).
+393 Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
+1. Mai 2002 (AS 2002 573).
+
+144
+
+Lebensmittelverordnung
+
 Art. 365
+
+817.02
 
 Mindestanforderungen und Zusammensetzungsmerkmale
 
@@ -10420,7 +10435,7 @@ Der Gehalt an Reis- und Stärkemehl darf, bezogen auf Trockensubstanz, 10 Massen
 36. Kapitel: Wein, Sauser, Traubensaft im Gärstadium pasteurisiert,
 weinhaltige Getränke
 1. Abschnitt: Wein
-Art. 366374
+Art. 366394
 
 Definitionen
 
@@ -10434,7 +10449,7 @@ b.
 
 Wein: das Getränk, das durch alkoholische Gärung der frischen, auch eingemaischten Weintrauben (Früchte der Vitis-Arten) oder des frischen Traubenmostes gewonnen wird;
 
-c.375 Roter Wein, Roséwein: Wein aus blauen Trauben, die mehr oder weniger
+c.395 Roter Wein, Roséwein: Wein aus blauen Trauben, die mehr oder weniger
 lang an der Maische vergoren und zur weiteren Gärung abgepresst werden;
 d.
 
@@ -10442,54 +10457,59 @@ Weisser Wein: Wein aus weissen Trauben oder aus vollständig süss gekelterten b
 
 e.
 
-... 376
+... 396
 
 f.
 
 Perlwein: Wein mit gelöstem Kohlendioxid, das einen Überdruck von mindestens 1 bis höchstens 2,5 bar bei 20 °C erzeugt;
 
-373
-
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
-1. Mai 2002 (AS 2002 573).
-374 Siehe auch die SchlB Änd. 19. 12. 1997 am Ende dieses Textes.
-375 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-376 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-
-145
-
-817.02
 g.
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schaumwein: Wein mit gelöstem Kohlendioxid, das einen Überdruck von
 mindestens 3 bar bei 20 °C erzeugt;
 
-h.377 Likörwein: Wein mit einem Alkoholgehalt von mindestens 15 und höchstens
+h.397 Likörwein: Wein mit einem Alkoholgehalt von mindestens 15 und höchstens
 22 Volumenprozent, hergestellt aus Traubenmost, in Gärung stehendem
 Traubenmost oder Wein, durch Zugabe von Wein oder Destillat aus
 getrockneten Weintrauben oder neutralem Weinalkohol;
-i.378 Schiller («Schillerwein»): Wein aus Trauben der 1. Kategorie, bestehend aus
+i.398 Schiller («Schillerwein»): Wein aus Trauben der 1. Kategorie, bestehend aus
 blauen und weissen Trauben, die aus derselben Parzelle stammen und
 gmeinsam verarbeitet wurden.
+
+394
+395
+
+Siehe auch die SchlB Änd. 19. 12. 1997 am Ende dieses Textes.
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+396 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+397 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+398 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108). Fassung gemäss Ziff. I
+der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
+
+145
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 Art. 367
 
 Weinkategorien
 
 1 Weine werden in drei Kategorien eingeteilt:
 
-a.379 Kategorie 1: Weine mit kontrollierter Ursprungsbezeichnung;
+a.399 Kategorie 1: Weine mit kontrollierter Ursprungsbezeichnung;
 b.
 
 Kategorie 2: Weine mit Herkunftsbezeichnung;
 
-c.380 Kategorie 3: Weine ohne kontrollierte Ursprungs- oder Herkunftsbezeichnung.
+c.400 Kategorie 3: Weine ohne kontrollierte Ursprungs- oder Herkunftsbezeichnung.
 2 Zur Herstellung von Schweizer Weinen müssen die der jeweiligen Kategorie ent-
 
 sprechenden Traubenmoste nach Artikel 64 Absatz 1 des Landwirtschaftsgesetzes
-vom 29. April 1998381 verwendet werden.382
+vom 29. April 1998401 verwendet werden.402
 Art. 368
 
 Mindestanforderungen und Zusammensetzungsmerkmale
@@ -10497,7 +10517,7 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 1 Wein muss einen Gesamtalkoholgehalt (vorhandener und potentieller) von minde-
 
 stens 7 Volumenprozent und einen vorhandenen Alkoholgehalt von mindestens
-5,5 Volumenprozent aufweisen.383
+5,5 Volumenprozent aufweisen.403
 2 Folgende Zutaten dürfen zugegeben werden:
 
 a.
@@ -10513,20 +10533,29 @@ c.
 
 Kohlendioxid zur Herstellung von Schaum- und Perlweinen mit zugegebener Kohlensäure nach Artikel 366 Buchstaben f und g.
 
-377
-378
-379
-380
-381
-382
-383
+3 Durch die Zugabe der Fülldosage zu Schaum- oder Perlwein darf dessen Alkohol-
+
+gehalt um höchstens 1,5 Volumenprozent und durch die Zugabe der Versanddosage
+um höchstens 0,5 Volumenprozent erhöht werden.
+4 Das EDI legt in einer Verordnung (Anhang 1) die zulässigen önologischen Verfah-
+
+ren und Behandlungen fest.404
+Art. 369405
+
+Entfärben
+
+Das Entfärben von Rotwein und Roséwein ist verboten.
+
+399
+400
+401
+402
+403
+404
+405
 
 146
 
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108). Fassung gemäss Ziff. I
-der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
 Fassung gemäss Ziff. II der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4915).
 Fassung gemäss Ziff. II der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -10534,30 +10563,22 @@ Fassung gemäss Ziff. II der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 SR 910.1
 Fassung gemäss Ziff. I 8 der V vom 7. Dez. 1998 (AS 1999 303).
 Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
 
 Lebensmittelverordnung
 
-817.02
-
-3 Durch die Zugabe der Fülldosage zu Schaum- oder Perlwein darf dessen Alkohol-
-
-gehalt um höchstens 1,5 Volumenprozent und durch die Zugabe der Versanddosage
-um höchstens 0,5 Volumenprozent erhöht werden.
-4 Das EDI legt in einer Verordnung (Anhang 1) die zulässigen önologischen Verfah-
-
-ren und Behandlungen fest.384
-Art. 369385
-
-Entfärben
-
-Das Entfärben von Rotwein und Roséwein ist verboten.
 Art. 370
+
+817.02
 
 Erhöhung des Alkoholgehaltes
 
 1 Zur Erhöhung des natürlichen Alkoholgehaltes darf den Weintrauben, dem Trau-
 
-benmost oder dem Wein im Gärstadium Zucker in trockener Form oder konzentrierter Traubenmost oder rektifiziertes Traubenmostkonzentrat zugegeben werden.386
+benmost oder dem Wein im Gärstadium Zucker in trockener Form oder konzentrierter Traubenmost oder rektifiziertes Traubenmostkonzentrat zugegeben werden.406
 2 Der natürliche Alkoholgehalt von Schweizer Wein darf durch die Zugaben nach
 
 Absatz 1 um höchstens 2,5 Volumenprozent erhöht werden.
@@ -10568,7 +10589,7 @@ gabe nach Absatz 1 bei Weisswein 12,0 Volumenprozent, bei Rot- und Roséwein
 4 Durch die Zugabe von konzentriertem Traubenmost oder rektifiziertem Trauben-
 
 mostkonzentrat darf das Ausgangsvolumen höchstens um 8 Prozent erhöht werden.
-5 Zugaben nach Absatz 1 gelten nicht als Verschnitt.387
+5 Zugaben nach Absatz 1 gelten nicht als Verschnitt.407
 
 Art. 371
 
@@ -10585,44 +10606,50 @@ der Verschnitt von Schweizer Wein der Kategorien 1 und 2 mit ausländischem Wein
 
 b.
 
-der Verschnitt von ausländischem Wein der Kategorien 1 und 2.388
+der Verschnitt von ausländischem Wein der Kategorien 1 und 2.408
 
 3 Für den Verschnitt von Schweizer Wein mit Schweizer Wein gilt:
 
 a.
-384
-385
-386
-387
-388
 
 Wein der Kategorie 1 darf insgesamt bis höchstens 10 Prozent mit Weinen
 gleicher Farbe verschnitten werden.
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
+
+b.
+
+Wein der Kategorie 2 darf insgesamt bis höchstens 15 Prozent mit Weinen
+gleicher Farbe verschnitten werden.409
+
+4 Wein der Kategorie 3 darf beliebig verschnitten werden.410
+5 Ausländischer Wein, der eine geschützte Ursprungsbezeichnung oder eine andere
+gemäss einer ausländischen Gesetzgebung geschützte Bezeichnung trägt, muss bei
+der Abgabe bezüglich Verschnitt und Sachbezeichnung dieser ausländischen
+Gesetzgebung entsprechen.411
+
+406
+407
+408
+409
+410
+411
+
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
 
 147
 
 817.02
-b.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-Wein der Kategorie 2 darf insgesamt bis höchstens 15 Prozent mit Weinen
-gleicher Farbe verschnitten werden.389
-
-4 Wein der Kategorie 3 darf beliebig verschnitten werden.390
-5 Ausländischer Wein, der eine geschützte Ursprungsbezeichnung oder eine andere
-gemäss einer ausländischen Gesetzgebung geschützte Bezeichnung trägt, muss bei
-der Abgabe bezüglich Verschnitt und Sachbezeichnung dieser ausländischen
-Gesetzgebung entsprechen.391
 
 Art. 372
 
@@ -10635,11 +10662,11 @@ phische Ursprung verwendet werden.
 
 durch die Angabe der geografischen Herkunft. Zusätzlich kann auf die Farbe des
 Weines hingewiesen werden. Als Sachbezeichnung zulässig ist ebenfalls «Landwein», ergänzt durch die Angabe der geografischen Herkunft, wenn die Traubenproduktion einer Mengenbeschränkung nach Artikel 14 Absatz 3 der Weinverordnung
-vom 7. Dezember 1998392 unterstellt ist.393
+vom 7. Dezember 1998412 unterstellt ist.413
 3 Wein der Kategorie 3 muss die Sachbezeichnung «Wein» tragen. Sie kann ergänzt
 
 werden durch die Angabe der Farbe des Weines. Zusätzliche Angaben, wie Angaben
-über Ursprung, Herkunft, Rebsorte oder Jahrgang, sind verboten.394
+über Ursprung, Herkunft, Rebsorte oder Jahrgang, sind verboten.414
 4 Wurde Perlwein oder Schaumwein Kohlendioxid zugegeben, so lautet die Sach-
 
 bezeichnung «Perlwein mit zugegebener Kohlensäure» bzw. «Schaumwein mit
@@ -10650,7 +10677,7 @@ Kennzeichnung
 
 1 In Abweichung von den allgemeinen Kennzeichnungsvorschriften müssen auf der
 
-Etikette folgende Angaben angebracht werden:395
+Etikette folgende Angaben angebracht werden:415
 a.
 
 die Sachbezeichnung nach den Artikeln 366 und 372;
@@ -10660,40 +10687,12 @@ b.
 der Name oder die Firma und die Adresse entweder der produzierenden, abfüllenden, importierenden oder verkaufenden Person, der Weinkellerei, der
 Händlerin oder des Händlers;
 
-389
-390
-391
-392
-393
-394
-395
-
-148
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-SR 916.140
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-817.02
-
-Lebensmittelverordnung
-
-c.396 das Produktionsland für Weine, sofern es nicht aus der Sachbezeichnung
+c.416 das Produktionsland für Weine, sofern es nicht aus der Sachbezeichnung
 oder dem Namen oder der Firma und der Adresse der Produzentin oder des
 Produzenten ersichtlich ist;
 d.
 
-... 397
+... 417
 
 e.
 
@@ -10702,15 +10701,40 @@ die Angaben nach Artikel 22 Absatz 1 Buchstaben g, i, k, m und n.
 2 Die Angabe nach Artikel 22 Absatz 1 Buchstabe m (Warenlos) kann anstatt auf der
 
 Etikette auch an einem anderen Ort auf der Flasche angebracht werden.
+
+412
+413
+414
+415
+416
+417
+
+148
+
+SR 916.140
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+
+817.02
+
+Lebensmittelverordnung
+
 3 Die Angabe des Jahrganges ist erlaubt, wenn der Wein zu mindestens 85 Prozent
 
 aus Trauben des angegebenen Jahrganges besteht. Zugaben nach Artikel 370
-Absatz 1 werden nicht mitberechnet.398
+Absatz 1 werden nicht mitberechnet.418
 4 Die Angabe von einer oder mehreren Traubensorten ist gestattet, wenn mindestens
 
 85 Prozent des Weines von den angegebenen Traubensorten stammen. Zugaben
 nach Artikel 370 Absatz 1 werden nicht mitberechnet. Werden mehrere Traubensorten erwähnt, muss die Angabe in mengenmässig absteigender Reihenfolge
-gemacht werden.399
+gemacht werden.419
 5 Bei Schaumwein sind die Angaben nach Artikel 22, entsprechend den Restzucker-
 
 gehalten im Liter, zu ergänzen durch die Hinweise:
@@ -10753,22 +10777,15 @@ bei mehr als 50 g
 6 Bei den übrigen Weinen dürfen, entsprechend den Restzuckergehalten im Liter, die
 
 folgenden Hinweise angebracht werden:
-
-396
-397
-398
-399
-400
-
 –
 
 «trocken»
 
-bei höchstens 4 g
-
 –
 
 «halbtrocken» oder «leicht süss» bei mehr als 4 bis 12 g
+
+bei höchstens 4 g
 
 –
 
@@ -10780,21 +10797,7 @@ bei mehr als 12 bis 45 g
 
 «süss»
 
-bei mehr als 45 g.400
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-Zweiter Satz eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-
-149
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
+bei mehr als 45 g.420
 
 2. Abschnitt:
 Sauser, Traubensaft und Traubenmost im Gärstadium pasteurisiert
@@ -10811,6 +10814,21 @@ werden.
 5 Die Angabe des Alkoholgehaltes ist für nicht pasteurisierten Sauser durch «alko-
 
 holhaltig» zu ersetzen.
+418
+419
+420
+
+Zweiter Satz eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+
+149
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 Art. 375
 
 Traubensaft und Traubenmost im Gärstadium pasteurisiert
@@ -10825,7 +10843,7 @@ Sachbezeichnung lautet «Traubensaft im Gärstadium pasteurisiert» bzw.
 «Traubenmost im Gärstadium pasteurisiert» oder «teilweise vergorener Traubensaft» bzw. «teilweise vergorener Traubenmost». Sie muss mit der Angabe der geographischen Herkunft ergänzt werden.
 
 3. Abschnitt: Weinhaltige Getränke
-Art. 376401
+Art. 376421
 
 Aromatisierte weinhaltige Getränke
 
@@ -10842,7 +10860,8 @@ nicht mit Alkohol jeglicher Art versetzt wurden, ausgenommen bei Zurra;
 c.
 
 mit natürlichen oder naturidentischen Aromastoffen, Aromaextrakten,
-Gewürzen, Kräutern oder anderen geschmacksgebenden Lebensmitteln aromatisiert wurden;
+Gewürzen, Kräutern oder anderen geschmacksgebenden Lebensmitteln
+aromatisiert wurden;
 
 d.
 
@@ -10856,17 +10875,6 @@ weitere Zutaten enthalten können.
 
 gen. Der Alkoholgehalt muss mindestens 7 und weniger als 14,5 Volumenprozent
 betragen.
-401
-
-150
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-
-Lebensmittelverordnung
-
-817.02
-
 3 Ergänzend
 
 zur Sachbezeichnung «aromatisiertes weinhaltiges Getränk» können
@@ -10883,9 +10891,21 @@ b.
 Clarea: Für ein aromatisiertes weinhaltiges Getränk aus Weisswein, das mit
 natürlichen Zitrusfruchtaromen oder -extrakten aromatisiert wurde und das
 Säfte von Zitrusfrüchten, Kohlendioxid oder Gewürze enthalten und gesüsst
-worden sein kann. Der Bezeichnung «Clarea» muss stets die Angabe «hergestellt in…», gefolgt vom Namen des Produktionslandes, beigefügt werden,
-ausser wenn das Getränk in Spanien hergestellt wurde.
+worden sein kann. Der Bezeichnung «Clarea» muss stets die Angabe «her-
 
+421
+
+150
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+Lebensmittelverordnung
+
+817.02
+
+gestellt in…», gefolgt vom Namen des Produktionslandes, beigefügt werden,
+ausser wenn das Getränk in Spanien hergestellt wurde.
 c.
 
 Zurra: Für ein aromatisiertes weinhaltiges Getränk, das durch Zusatz von
@@ -10926,17 +10946,13 @@ Weisswein, in den Waldmeister (asperula odorata) oder dessen Extrakte eingemisch
 höchstens 5 Prozent Zucker gewonnen wurde. Die Früchte können auch in
 Form von Saft, Konzentraten oder Extrakten zugegeben werden.
 
-151
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-Art. 376a402
+Art. 376a422
 
 Aromatisierte weinhaltige Cocktails
 
 1 Aromatisierte weinhaltige Cocktails sind Getränke, die:
+
+422
 
 a.
 
@@ -10949,7 +10965,8 @@ nicht mit Alkohol jeglicher Art versetzt wurden;
 c.
 
 mit natürlichen oder naturidentischen Aromastoffen, Aromaextrakten,
-Gewürzen, Kräutern oder anderen geschmacksgebenden Lebensmitteln aromatisiert wurden;
+Gewürzen, Kräutern oder anderen geschmacksgebenden Lebensmitteln
+aromatisiert wurden;
 
 d.
 
@@ -10958,6 +10975,15 @@ einer Süssung nach Artikel 400g unterzogen worden sein können; und
 e.
 
 weitere Zutaten enthalten können.
+
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+151
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 2 Der
 
@@ -10981,7 +11007,7 @@ aromatisierter Traubenperlmost: für einen aromatisierten weinhaltigen Cocktail,
 Alkoholgehalt weniger als 4 Volumenprozent beträgt und das Kohlendioxid
 ausschliesslich aus der Gärung der verwendeten Erzeugnisse herrührt.
 
-Art. 377403
+Art. 377423
 
 Aromatisierte Weine
 
@@ -11010,19 +11036,6 @@ e.
 
 weitere Zutaten enthalten können.
 
-402
-
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-403 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-
-152
-
-817.02
-
-Lebensmittelverordnung
-
 2 Der Gehalt an Wein oder an mit Alkohol versetztem (stummgemachtem) Trau-
 
 benmost im Enderzeugnis muss mindestens 75 Massenprozent betragen. Der Alkoholgehalt muss mindestens 14,5 und weniger als 22 Volumenprozent betragen.
@@ -11033,10 +11046,21 @@ Bezeichnungen können die Sachbezeichnung «aromatisierter Wein»
 ersetzen:
 a.
 
+423
+
+152
+
 Wermut oder Wermutwein: für einen aromatisierten Wein, dessen charakteristisches Aroma durch Verwendung geeigneter Stoffe erzielt wurde; dabei
 müssen immer auch Stoffe verwendet werden, die aus Artemisia-Arten
 gewonnen wurden; zur Süssung dürfen nur Zucker, karamelisierter Zucker,
 Traubenmost, konzentrierter Traubenmost oder rektifiziertes Traubenmostkonzentrat verwendet werden.
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+817.02
+
+Lebensmittelverordnung
 
 b.
 
@@ -11060,7 +11084,7 @@ Invertzucker, pro Liter Enderzeugnis.
 4 Die
 
 Bezeichnung «aromatisierter Wein» kann durch die Bezeichnung «WeinAperitif» ersetzt werden.
-Art. 377a404
+Art. 377a424
 
 Allgemeine Bestimmung
 
@@ -11071,9 +11095,6 @@ Enderzeugnis mindestens 95 Prozent ausmachen.
 2 Die in den Artikeln 376 und 377 genannten Bezeichnungen können entsprechend
 
 dem Restzuckergehalt pro Liter durch folgende Angaben ergänzt werden:
-
-404
-
 –
 
 «extratrocken»
@@ -11089,14 +11110,6 @@ bei weniger als 50 g/l
 –
 
 «halbtrocken» bei 50 bis 90 g/l
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-
-153
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 –
 
@@ -11118,8 +11131,19 @@ in Gramm pro Liter ersetzt werden.
 Liter zugegeben, so ist in der Nähe der Sachbezeichnung zusätzlich ein Hinweis wie
 «kohlensäurehaltig» anzugeben.
 
+424
+
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+
+153
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 37. Kapitel: Obst- und Fruchtwein, Kernobstsaft im Gärstadium,
-Getränke aus Obst- oder Fruchtwein, Honigwein405
+Getränke aus Obst- oder Fruchtwein, Honigwein425
 1. Abschnitt: Obstwein
 Art. 378
 
@@ -11137,7 +11161,7 @@ a.
 
 Apfel- oder Birnensaft;
 
-b.406 Zuckerarten für die Nachgärung zur Herstellung von Obstschaumwein;
+b.426 Zuckerarten für die Nachgärung zur Herstellung von Obstschaumwein;
 c.
 
 Kohlendioxid.
@@ -11157,20 +11181,6 @@ oxidgehalt 4 g pro Liter oder mehr, so lautet die Sachbezeichnung «Obstschaumwe
 3 Wird in der Sachbezeichnung auf eine Fruchtsorte hingewiesen (z. B. Sauergrau-
 
 ech-Apfelwein), so muss deren Saftanteil im Endprodukt mindestens 80 Massenprozent betragen.
-
-405
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-406 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-154
-
-817.02
-
-Lebensmittelverordnung
-
 Art. 381
 
 Übrige Kennzeichnung
@@ -11199,6 +11209,19 @@ bei einem Restzuckergehalt zwischen 8 und 20 g/l
 trocken
 
 bei einem Restzuckergehalt zwischen 17 und 40 g/l
+
+425
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+426 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+154
+
+817.02
+
+Lebensmittelverordnung
 
 –
 
@@ -11249,12 +11272,6 @@ Art. 385
 Verdünnter Obstwein mit einer relativen Dichte (20/20) von mehr als 1,005, entsprechend einem Invertzuckergehalt von 9–11 g pro Liter, muss in der Nähe der
 Sachbezeichnung als «teilvergoren» bezeichnet werden.
 
-155
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 3. Abschnitt: Kernobstsaft im Gärstadium
 Art. 386
 
@@ -11269,6 +11286,13 @@ Sachbezeichnung
 1 Bei pasteurisiertem Kernobstsaft im Gärstadium ist die Sachbezeichnung durch das
 
 Wort «pasteurisiert» zu ergänzen.
+
+155
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 2 Wurde
 
 Kernobstsaft im Gärstadium Kohlendioxid zugegeben und beträgt der
@@ -11281,7 +11305,7 @@ Art. 388
 Bei nicht pasteurisiertem Kernobstsaft im Gärstadium ist die Angabe des Alkoholgehaltes durch «alkoholhaltig» zu ersetzen.
 
 4. Abschnitt: Fruchtwein
-Art. 389407
+Art. 389427
 
 Definition
 
@@ -11295,25 +11319,11 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 
 1 Die Mischung, die der Vergärung unterworfen wird, muss mindestens 30 Massen-
 
-prozent Beeren- oder Fruchtsaft enthalten.408
+prozent Beeren- oder Fruchtsaft enthalten.428
 2 Der Alkoholgehalt muss mindestens 3 Volumenprozent betragen.
+3 Gestattet ist nach der Gärung die Zugabe von:429
 
-407
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-408 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-156
-
-Lebensmittelverordnung
-
-817.02
-
-3 Gestattet ist nach der Gärung die Zugabe von:409
-
-a.410 Beeren- oder Fruchtsaft sowie von Zuckerarten;
+a.430 Beeren- oder Fruchtsaft sowie von Zuckerarten;
 b.
 
 Kohlendioxid.
@@ -11329,9 +11339,31 @@ Sachbezeichnung
 Kohlendioxidgehalt mindestens 4 g pro Liter beträgt.
 2 Wurde Fruchtwein Kohlendioxid zugegeben und beträgt der gesamte Kohlendi-
 
-oxidgehalt 4 g pro Liter oder mehr, so lautet die Sachbezeichnung «411 -Schaumwein
+oxidgehalt 4 g pro Liter oder mehr, so lautet die Sachbezeichnung «431 -Schaumwein
 mit zugegebener Kohlensäure».
+427
+428
+429
+430
+431
+
+156
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+Frucht- oder Beerenart
+
+Lebensmittelverordnung
+
 Art. 392
+
+817.02
 
 Übrige Kennzeichnung
 
@@ -11339,7 +11371,7 @@ Art. 392
 
 der Fruchtwein aus verdünntem Beeren- oder Fruchtsaft hergestellt, so
 muss der Anteil des Saftes in Massenprozent unmittelbar bei der Sachbezeichnung
-wie folgt angegeben werden: «aus412 %413-saft».
+wie folgt angegeben werden: «aus432 %433-saft».
 
 2 Artikel 381 gilt sinngemäss.
 
@@ -11347,36 +11379,13 @@ wie folgt angegeben werden: «aus412 %413-saft».
 Art. 393
 1 Getränke aus Obst- oder Fruchtwein sind Getränke, die als Hauptbestandteil Obstoder Fruchtwein enthalten und denen Zutaten wie Trinkwasser, natürliches Mineralwasser, Fruchtsäfte, Spirituosen, Zuckerarten oder Honig sowie Auszüge von
 aromatischen Pflanzen oder Pflanzenteilen oder natürliche oder naturidentische
-Aromen zugegeben werden können.414
+Aromen zugegeben werden können.434
 2 Der Gehalt an Obst- oder Fruchtwein im Enderzeugnis muss mindestens 50 Mas-
 
 senprozent betragen. Für die Zutaten gelten die Bestimmungen dieser Verordnung.
 3 Die Bestimmungen von Artikel 376 Absätze 3 und 4 gelten sinngemäss.
 
-409
-410
-411
-412
-413
-414
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Frucht- oder Beerenart
-Mindestgehalt an Frucht- oder Beerensaft
-Frucht- oder Beerenart
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-157
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-6. Abschnitt:415 Honigwein
+6. Abschnitt:435 Honigwein
 Art 393a
 
 Definition
@@ -11391,6 +11400,23 @@ Mindestanforderungen und Zusammensetzungsmerkmale
 sen.
 2 Der Zusatz von Zuckerarten vor der Vergärung ist verboten.
 3 Die Aromatisierung mit Gewürzen und Kräutern ist zulässig.
+
+432
+433
+434
+
+Mindestgehalt an Frucht- oder Beerensaft
+Frucht- oder Beerenart
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+435 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+157
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 38. Kapitel: Bier
 Art. 394
@@ -11433,17 +11459,6 @@ werden.
 4 Der pH-Wert des Bieres darf bei der Abgabe an Konsumentinnen oder Konsumen-
 
 ten 5,0 nicht übersteigen.
-415
-
-158
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-817.02
-
-Lebensmittelverordnung
-
 5 Der Gehalt an Kohlendioxid muss mindestens 0,3 Massenprozent betragen.
 6 Bier muss aus einer Stammwürze von mindestens 10 Massenprozent hervorgegan-
 
@@ -11477,6 +11492,13 @@ bei mindestens 14 Massenprozent
 3 Bier darf bis zu einem Alkoholgehalt von 3,0 Volumenprozent als «Leichtbier»
 
 bezeichnet werden. Der Stammwürzegehalt von Leichtbier unterliegt keiner Begrenzung.
+
+158
+
+Lebensmittelverordnung
+
+817.02
+
 4 Bier mit einem Kohlenhydratgehalt von höchstens 7,5 g pro Liter und einem Alko-
 
 holgehalt von höchstens 4,5 Volumenprozent darf als «kohlenhydratarm» bezeichnet
@@ -11502,14 +11524,8 @@ Rückschlagventil versehen sein.
 schenkt werden.
 4 Tropfbier und Bierreste dürfen nicht ausgeschenkt werden.
 
-159
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-39. Kapitel: Spirituosen416
-1. Abschnitt:417 Allgemeine Bestimmungen
+39. Kapitel: Spirituosen436
+1. Abschnitt:437 Allgemeine Bestimmungen
 Art. 399
 
 Spirituosen
@@ -11527,7 +11543,7 @@ a.
 Destillation aus natürlichen vergorenen Erzeugnissen mit oder ohne Zusatz
 von natürlichen oder naturidentischen Aromastoffen;
 
-b.418 Einmaischen von pflanzlichen Stoffen in Ethylalkohol landwirtschaftlichen
+b.438 Einmaischen von pflanzlichen Stoffen in Ethylalkohol landwirtschaftlichen
 Ursprungs, in Destillaten landwirtschaftlichen Ursprungs oder in Brand nach
 den Artikeln 401–424, mit oder ohne anschliessende Destillation;
 c.
@@ -11535,7 +11551,21 @@ c.
 Zusatz von natürlichen oder naturidentischen Aromastoffen, Zuckerarten
 oder anderen Süssungsmitteln oder sonstigen landwirtschaftlichen Erzeugnissen zu Ethylalkohol landwirtschaftlichen Ursprungs;
 
+436
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+437 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+438 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+
+159
+
+817.02
 d.
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Mischen einer Spirituose nach den Buchstaben a und b mit:
 1. anderen Spirituosen,
@@ -11552,7 +11582,7 @@ Destillation aus landwirtschaftlichen Erzeugnissen nach alkoholischer Gärung he
 2 Ethylalkohol landwirtschaftlichen Ursprungs ist nicht für den direkten Konsum
 
 bestimmt.
-3 ...419
+3 ...439
 
 Art. 400a
 
@@ -11562,26 +11592,9 @@ Destillat landwirtschaftlichen Ursprungs
 
 Destillation aus landwirtschaftlichen Erzeugnissen nach alkoholischer Gärung
 hergestellt wird und weder die Merkmale von Ethylalkohol noch diejenigen einer
-416
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-417 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-418 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-419 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
-(AS 2004 457).
-
-160
-
-Lebensmittelverordnung
-
-817.02
-
 Spirituose aufweist, jedoch ein Aroma und einen Geschmack bewahrt hat, das von
 den verwendeten Ausgangsstoffen stammt.
-2 ...420
+2 ...440
 
 Art. 400b
 
@@ -11602,7 +11615,21 @@ Gehalt an flüchtigen Bestandteilen
 Der Gehalt an flüchtigen Bestandteilen einer ausschliesslich durch Destillation hergestellten Spirituose ist die Menge der aus der Destillation oder der erneuten
 Destillation der verwendeten Ausgangsstoffe stammenden flüchtigen Bestandteile.
 Nicht mitgerechnet werden der Ethylalkohol und das Methanol.
+
+439
+
+Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
+(AS 2004 457).
+440 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
+(AS 2004 457).
+
+160
+
+Lebensmittelverordnung
+
 Art. 400e
+
+817.02
 
 Zusammenstellung (Blend)
 
@@ -11629,7 +11656,7 @@ geografisches Erzeugungsgebiet.
 
 gewonnene Getränk gehört derselben Spirituosenkategorie an wie die
 ursprünglichen Spirituosen vor der Zusammenstellung.
-Art. 400f 421
+Art. 400f 441
 
 Verschnitt
 
@@ -11646,24 +11673,14 @@ c.
 
 eine oder mehrere Spirituosen.
 
-420
-
-Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
-(AS 2004 457).
-421 Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-
-161
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Art. 400g
 
 Süssung
 
 Süssung ist das Verfahren, in dem zur Produktion von Spirituosen eines oder mehrere der folgenden Erzeugnisse verwendet werden:
+
+441
+
 a.
 
 Zucker: fest, flüssig oder karamelisiert;
@@ -11704,7 +11721,16 @@ j.
 
 andere natürliche Zuckerstoffe, die eine ähnliche Wirkung wie die vorstehend genannten Erzeugnisse haben.
 
-Art. 400h422
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+
+161
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Art. 400h442
 Art. 400i
 
 Reifung oder Alterung
@@ -11719,19 +11745,8 @@ Reduktion
 Reduktion ist das Verfahren, in dem einer Spirituose Wasser zugegeben wird, um
 ihren Alkoholgehalt zu senken. Das Wasser muss den Anforderungen an Trinkwasser nach Artikel 275 genügen und kann gegebenenfalls destilliert oder demineralisiert worden sein.
 
-422
-
-162
-
-Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
-(AS 2004 457).
-
-Lebensmittelverordnung
-
-817.02
-
-1a. Abschnitt: Spirituosenkategorien423
-Art. 401424
+1a. Abschnitt: Spirituosenkategorien443
+Art. 401444
 
 Branntwein
 
@@ -11743,7 +11758,7 @@ erzeugten Weindestillates zu weniger als 86 Volumenprozent gewonnen wird.
 
 reinem Alkohol aufweisen; diese dürfen ausschliesslich aus dem entsprechenden
 Grundstoff stammen.
-Art. 402425
+Art. 402445
 
 Weinbrand (Brandy)
 
@@ -11761,14 +11776,31 @@ Grundstoff stammen.
 3 Er muss in Eichenholzbehältern während mindestens einem Jahr oder in Eichen-
 
 fässern von weniger als 1000 l Fassungsvermögen während mindestens sechs Monaten gereift sein.
-Art. 402a426
+442
+
+Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
+(AS 2004 457).
+443 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+444 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+445 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+162
+
+Lebensmittelverordnung
+
+Art. 402a446
+
+817.02
 
 Bierbrand
 
 Bierbrand ist eine Spirituose, die ausschliesslich durch unmittelbare Destillation von
 frischem Bier zu weniger als 86 Volumenprozent gewonnen wird. Das Destillat
 muss organoleptische Eigenschaften aufweisen, die aus dem Bier stammen.
-Art. 403427
+Art. 403447
 
 Tresterbrand, Trester, Marc, Grappa
 
@@ -11776,30 +11808,6 @@ Tresterbrand, Trester, Marc, Grappa
 
 nem Traubentrester entweder durch Wasserdampf oder durch Destillation mit möglichem Zusatz von Wasser oder Trub. Das Destillat muss zu weniger als 86 Volumenprozent destilliert sein. Eine erneute Destillation auf denselben Alkoholgehalt ist
 zulässig.
-
-423
-424
-425
-426
-427
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-163
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 2 Tresterbrand muss einen Gehalt an flüchtigen Bestandteilen von mindestens 1,4 g
 
 pro Liter reinem Alkohol aufweisen.
@@ -11810,7 +11818,7 @@ pro Liter reinem Alkohol aufweisen.
 4 Grappa ist Tresterbrand, der in Italien, im Kanton Tessin, Calancatal, Bergell, Val
 
 Mesolcina oder Puschlav aus Trauben der betreffenden Region hergestellt wurde.
-Art. 404428
+Art. 404448
 Art. 405
 
 Hefebrand, Drusenbrand
@@ -11818,7 +11826,7 @@ Hefebrand, Drusenbrand
 Hefe- oder Drusenbrand (Drusen, Lies) ist eine Spirituose, die durch Destillation aus
 Weindrusen oder aus einer Mischung von Weindrusen und Weinrückständen
 gewonnen wird.
-Art. 406429
+Art. 406449
 
 Getreidespirituose, Getreidebrand
 
@@ -11829,7 +11837,24 @@ demaische gewonnen wird und die die organoleptischen Merkmale der Ausgangsstoffe
 
 95 Volumenprozent aus vergorener Getreidemaische gewonnen wird und die die
 organoleptischen Merkmale der Ausgangsstoffe aufweist.
-Art. 407430
+
+446
+
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+447 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+448 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+449 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+163
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Art. 407450
 
 Whisky, Whiskey
 
@@ -11842,23 +11867,7 @@ aufweist.
 2 Whisky (Whiskey) muss während mindestens drei Jahren in Holzfässern mit einem
 
 Fassungsvermögen von höchstens 700 l gereift sein.
-
-428
-429
-
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-430 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-164
-
-Lebensmittelverordnung
-
-Art. 408431
-
-817.02
+Art. 408451
 
 Obstbrand
 
@@ -11877,7 +11886,7 @@ Aroma und den Geschmack der verwendeten Frucht behält.
 2 Er muss einen Gehalt an flüchtigen Bestandteilen von mindestens 2,0 g pro Liter
 
 reinem Alkohol aufweisen.
-Art. 408a432
+Art. 408a452
 
 Obstspirituose
 
@@ -11894,7 +11903,23 @@ Aromatisierung können natürliche oder naturidentische Aromen zugesetzt
 werden, die nicht von der verarbeiteten Frucht stammen. Der charakteristische
 Geschmack des Getränks sowie dessen Färbung muss jedoch ausschliesslich von der
 verarbeiteten Frucht stammen.
-Art. 409433
+
+450
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+451 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+452 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Juni 2005
+(AS 2004 457).
+
+164
+
+Lebensmittelverordnung
+
+Art. 409453
+
+817.02
 
 Brand aus Apfelwein, Brand aus Birnenwein
 
@@ -11913,22 +11938,7 @@ Aroma und den Geschmack der verwendeten Frucht behält.
 2 Er muss einen Gehalt an flüchtigen Bestandteilen von mindestens 2,0 g pro Liter
 
 reinem Alkohol aufweisen.
-
-431
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-432 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Juni 2005
-(AS 2004 457).
-433 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-165
-
-817.02
-Art. 410434
-
-Lebensmittelpolizei und Gebrauchsgegenstände
+Art. 410454
 
 Brand aus Obsttrester
 
@@ -11945,7 +11955,7 @@ Obstdrusenbrand
 
 Obstdrusenbrand ist eine Spirituose, die durch Destillation aus Obstweindrusen oder
 aus einer Mischung von Obstweindrusen und Obstweinrückständen gewonnen wird.
-Art. 412435
+Art. 412455
 
 Brand aus Beeren oder anderen Obstarten
 
@@ -11958,35 +11968,36 @@ in einen Brand nach diesem Kapitel und durch anschliessende Destillation gewonne
 2 Zum Einmaischen müssen mindestens 100 kg Früchte je 20 l reinem Alkohol ver-
 
 wendet werden.
-Art. 413436
+Art. 413456
 
 Rum
 
 1 Rum ist eine Spirituose, die ausschliesslich gewonnen wird durch alkoholische
 
-Gärung und Destillation von Melasse oder Sirup, die aus der Herstellung von Rohrzucker stammen oder vom Saft des Zuckerrohrs selbst. Rum muss auf weniger als
+Gärung und Destillation von Melasse oder Sirup, die aus der Herstellung von Rohr453
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+454 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+455 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+456 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+165
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+zucker stammen oder vom Saft des Zuckerrohrs selbst. Rum muss auf weniger als
 96 Volumenprozent destilliert worden sein und typische organoleptische Merkmale
 aufweisen.
 2 Rum, der aus Zuckerrohrsaft gewonnen wurde, muss einen Gehalt an flüchtigen
 
 Bestandteilen von mindestens 2,25 g pro Liter reinem Alkohol aufweisen.
-
-434
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-435 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-436 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-166
-
-Lebensmittelverordnung
-
-817.02
-
-Art. 414437
+Art. 414457
 Art. 415
 
 Kartoffelbrand
@@ -12004,11 +12015,11 @@ a.
 durch Rektifikation oder durch Filtrieren über Aktivkohle, gegebenenfalls
 mit anschliessender einfachen Destillation; oder
 
-b.438 durch eine gleichwertige Behandlung, welche die organoleptischen Merkmale der verwendeten Ausgangsstoffe selektiv abschwächt.
+b.458 durch eine gleichwertige Behandlung, welche die organoleptischen Merkmale der verwendeten Ausgangsstoffe selektiv abschwächt.
 2 Durch den Zusatz von Aromastoffen können dem Erzeugnis besondere organolep-
 
-tische Eigenschaften, insbesondere ein weicher Geschmack, verliehen werden.439
-Art. 417440
+tische Eigenschaften, insbesondere ein weicher Geschmack, verliehen werden.459
+Art. 417460
 
 Spirituose mit Wacholder
 
@@ -12026,6 +12037,24 @@ Wacholderbeeren müssen jedoch wahrnehmbar bleiben.
 
 landwirtschaftlichen Ursprungs, der die entsprechenden organoleptischen Merkmale
 aufweist, mit natürlichen oder naturidentischen Aromastoffen oder mit Aromaextrakten gewonnen wird, wobei der Wacholderbeerengeschmack vorherrschend bleiben muss.
+
+457
+458
+
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+459 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+460 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+166
+
+Lebensmittelverordnung
+
+817.02
+
 4 Destillierter Gin (z. B. «London Gin») ist eine Spirituose mit Wacholder, die aus-
 
 schliesslich durch die erneute Destillation von Ethylalkohol landwirtschaftlichen
@@ -12033,24 +12062,6 @@ Ursprungs von angemessener Qualität mit den gewünschten organoleptischen
 Merkmalen und unter Zusetzen von Wacholderbeeren und anderen natürlichen
 pflanzlichen Stoffen hergestellt wird. Er muss folgenden Mindestanforderungen
 genügen:
-
-437
-438
-
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-439 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-440 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-167
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 a.
 
 Das Ausgangsprodukt der erneuten Destillation muss einen ursprünglichen
@@ -12065,8 +12076,8 @@ c.
 
 Zur Aromatisierung können zusätzlich natürliche oder naturidentische Aromastoffe oder Aromaextrakte verwendet werden.
 
-Art. 418441
-Art. 419442
+Art. 418461
+Art. 419462
 
 Enzian
 
@@ -12087,12 +12098,12 @@ einem Brand nach diesem Kapitel eingemaischten Kräutern; oder
 b.
 
 Zugabe eines Kräuterextraktes zu Ethylalkohol landwirtschaftlichen
-Ursprungs oder einem Brand nach diesem Kapitel.443
+Ursprungs oder einem Brand nach diesem Kapitel.463
 
 2 Die Färbung mit pflanzlichen Extrakten sowie die Zugabe von ätherischen Ölen
 
 sind gestattet.
-Art. 421444
+Art. 421464
 
 Kümmel, Aquavit
 
@@ -12100,6 +12111,23 @@ Kümmel, Aquavit
 
 Ethylalkohol landwirtschaftlichen Ursprungs mit Kümmel (Carum carvi L.) gewonnen wird. Es dürfen andere natürliche oder naturidentische Aromastoffe oder Aromaextrakte zugesetzt werden. Der Kümmelgeschmack muss jedoch vorherrschend
 bleiben.
+461
+462
+
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+463 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+464 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+167
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 2 Aquavit (Akvavit) ist Kümmel, bei dem die Aromatisierung mit einem Kräuterde-
 
 stillat oder Gewürzdestillat vorgenommen wurde. Bezüglich der Zusammensetzung
@@ -12111,21 +12139,6 @@ Ein wesentlicher Teil des Aromas muss aus der Destillation von Kümmelsamen oder
 b.
 
 Es dürfen auch andere Aromastoffe verwendet werden.
-
-441
-442
-
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 573).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-443 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-444 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-168
-
-Lebensmittelverordnung
 
 c.
 
@@ -12139,16 +12152,14 @@ e.
 
 Der Extraktgehalt darf nicht mehr als 1,5 g pro 100 ml betragen.
 
-Art. 421a445
-
-817.02
+Art. 421a465
 
 Agavenspirituose
 
 Agavenspirituose ist eine Spirituose, die durch Destillation und Rektifikation aus
 mindestens 51 Prozent vergorener blauer Agave (Agave tequilana Weber) gewonnen
 wird.
-Art. 422446
+Art. 422466
 
 Likör
 
@@ -12183,7 +12194,7 @@ Spirituose stammen.
 pro Liter aufweisen. Davon abweichend gelten folgende Werte:
 a.
 
-...447
+...467
 
 b.
 
@@ -12197,30 +12208,28 @@ d.
 
 für Eierlikör und Likör mit Eizusatz: 150 g pro Liter;
 
+465
+
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+466 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+467 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
+(AS 2004 457).
+
+168
+
+Lebensmittelverordnung
+
 e.
 
-für «448- crème»: 250 g pro Liter
+für «468- crème»: 250 g pro Liter
 
 f.
 
 für Cassiscrème: 400 g pro Liter.
 
-445
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-446 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-447 Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
-(AS 2004 457).
-448 Bezeichnung der verwendeten Frucht oder des verwendeten Ausgangsstoffes,
-mit Ausnahme von Milcherzeugnissen
-
-169
-
 817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 5 Eierlikör (Advokat, Advocaat, Avocat) ist eine Spirituose, die aus Ethylalkohol
 
@@ -12232,7 +12241,7 @@ Eigelb, Eiweiss und Zucker oder Honig enthält. Das Enderzeugnis muss mindestens
 Ursprungs gewonnen wird und als Bestandteile hochwertiges Eigelb, Eiweiss und
 Zucker oder Honig enthält. Das Enderzeugnis muss mindestens 70 g Eigelb pro Liter
 enthalten.
-Art. 423449
+Art. 423469
 
 Aperitif, Spirituose mit bitterem Geschmack, Bitter
 
@@ -12245,7 +12254,7 @@ Bestimmungen von Kapitel 36.
 
 sieren von Ethylalkohol landwirtschaftlichen Ursprungs mit natürlichen oder naturidentischen Aromastoffen oder Aromaextrakten gewonnen wurde. Sie muss einen
 bitteren Geschmack aufweisen.
-Art. 424450
+Art. 424470
 
 Spirituose mit Anis
 
@@ -12270,25 +12279,27 @@ d.
 
 einer Kombination der Verfahren nach den Buchstaben a–c.
 
+468
+
+Bezeichnung der verwendeten Frucht oder des verwendeten Ausgangsstoffes,
+mit Ausnahme von Milcherzeugnissen
+469 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+470 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+169
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 2 Es können auch andere als die in Absatz 1 genannten natürlichen Pflanzenextrakte
 
 oder würzende Samen ergänzend verwendet werden. Dabei muss der Anisgeschmack vorherrschend bleiben.
 3 Pastis ist eine Spirituose mit Anis, wenn sie ausserdem natürliche Extrakte aus
 Süssholz (Glycyrrhiza glabra) und damit auch so genannte Chalkone (Farbstoffe)
 sowie Glycyrrhizinsäure enthält. Für die Zusammensetzung gilt:
-
-449
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-450 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-170
-
-Lebensmittelverordnung
-
-817.02
 
 a.
 
@@ -12313,7 +12324,7 @@ vulgare) herrührt.
 
 besteht, der unter Beigabe von Samen von Pflanzen nach Absatz 1 destilliert wurde.
 
-2. Abschnitt:451 Alkoholgehalt, Süssung, Verschnitt
+2. Abschnitt:471 Alkoholgehalt, Süssung, Verschnitt
 Art. 425
 
 Alkoholgehalt von Spirituosen
@@ -12348,8 +12359,22 @@ f.
 
 Kümmel (ausgenommen Aquavit): 30,0 Prozent;
 
-fbis.452 Obstspirituose: 25,0 Prozent;
+fbis.472 Obstspirituose: 25,0 Prozent;
+
+471
+
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+472 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Juni 2005
+(AS 2004 457).
+
+170
+
+Lebensmittelverordnung
+
 g.
+
+817.02
 
 Liköre, Spirituose mit Anis, Spirituose mit bitterem Geschmack sowie alle
 anderen Spirituosen, die nicht bezeichnet sind: 15,0 Prozent; ausgenommen
@@ -12358,20 +12383,6 @@ sind Eierlikör (14,0 Prozent), Pastis (Bst. a), Ouzo (Bst. c) und Anis (Bst. e)
 2 Spirituosen mit höherem Alkoholgehalt dürfen gemäss Artikel 400j reduziert wer-
 
 den.
-
-451
-
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-452 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Juni 2005
-(AS 2004 457).
-
-171
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 Art. 426
 
 Süssung, Zugabe von Bonificateuren
@@ -12387,19 +12398,14 @@ Bonificateure gelten Mischungen aus süssenden Erzeugnissen, Pflanzenextrakten, 
 4 Der Gesamtextrakt nach der Süssung oder der Zugabe von Bonificateuren darf
 höchstens 10 g pro Liter betragen. Bei Obstbrand darf er 3 g pro Liter nicht übersteigen.
 4bis Spezialitäten wie «Vieille Prune» dürfen zwischen 20 und 80 g Zucker pro Liter
-enthalten.453
+enthalten.473
 5 In der Kennzeichnung ist auf die Süssung oder die Zugabe von Bonificateuren
 
 hinzuweisen.
-Art. 426a
-
-Verschnitt
-
-Spirituosen, die zu einer Spirituosenkategorie nach dieser Verordnung gehören,
-dürfen nicht mit Ethylalkohol landwirtschaftlichen Ursprungs verschnitten werden.
+Art. 426a474
 
 3. Abschnitt: Kennzeichnung
-Art. 427454
+Art. 427475
 
 Sachbezeichnung
 
@@ -12424,6 +12430,20 @@ c.
 
 Tresterbrand, Trester, Marc, Grappa (Art. 403);
 
+473
+
+Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
+474 Aufgehoben durch Ziff. I der V vom 7. Juni 2004 (AS 2004 3035).
+475 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 573).
+
+171
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 d.
 
 Hefebrand, Drusenbrand (Art. 405);
@@ -12435,17 +12455,6 @@ Getreidespirituose, Getreidebrand (Art. 406);
 f.
 
 Whisky, Whiskey (Art. 407);
-
-453
-
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
-454 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 573).
-
-172
-
-Lebensmittelverordnung
 
 g.
 
@@ -12469,9 +12478,7 @@ Kartoffelbrand (Art. 415);
 
 l.
 
-Kräuterbrand (Art. 420).455
-
-817.02
+Kräuterbrand (Art. 420).476
 
 3 Obstbrand
 
@@ -12529,20 +12536,20 @@ Wird Trester unterschiedlicher Obstsorten verwendet, so lautet die Sachbezeichnu
 Sachbezeichnung «-brand» bei Brand aus Beeren und anderen Obstarten unter Voranstellung des Namens der verwendeten Frucht nur dann verwendet werden, wenn
 die zusätzliche Angabe «durch Einmaischen und Destillieren gewonnen» gemacht
 wird. Diese Regelung gilt für Brombeeren, Erdbeeren, Blaubeeren, Himbeeren,
-Johannisbeeren, Schlehen, Vogelbeeren, Eberesche, Stechpalme, Mehlbeerbaum,
-Holunder, Hagebutte und schwarze Johannisbeere.
 
-455
+476
+
+172
 
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
 
-173
+Lebensmittelverordnung
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
-
+Johannisbeeren, Schlehen, Vogelbeeren, Eberesche, Stechpalme, Mehlbeerbaum,
+Holunder, Hagebutte und schwarze Johannisbeere.
 8 Brand aus Beeren oder anderen Obstarten, der durch Einmaischen ganzer, nicht
 
 vergorener Früchte in Ethylalkohol landwirtschaftlichen Ursprungs und durch
@@ -12559,42 +12566,33 @@ sowie sich widersprechende oder sonst irreführende Altersangaben.
 
 Spirituose ihren endgültigen Charakter erhalten hat, im genannten geographischen
 Gebiet stattgefunden haben. Die Bestimmungen der GUB/GGA-Verordnung vom
-28. Mai 1997456 bleiben vorbehalten.457 Die Angabe des Produktionslandes richtet
-sich nach Artikel 22a.458
+28. Mai 1997477 bleiben vorbehalten.478 Die Angabe des Produktionslandes richtet
+sich nach Artikel 22a.479
 3 Bei Spirituosen mit Anis dürfen Fantasiebezeichnungen nicht den Eindruck erwe-
 
-cken, es könnte sich um Absinth oder Nachahmungen von Absinth handeln.459
+cken, es könnte sich um Absinth oder Nachahmungen von Absinth handeln.480
 4 In
 
 der Kennzeichnung von Ethylalkohol oder Destillat landwirtschaftlichen
 Ursprungs darf nur dann auf einen bestimmten Ausgangsstoff hingewiesen werden,
 wenn der Alkohol ausschliesslich aus diesem Ausgangsstoff gewonnen worden
-ist.460
+ist.481
 
 5 In Abweichung zu Artikel 22 Absatz 1 Buchstabe b muss bei Spirituosen nach den
 
-Artikeln 401–421a das Verzeichnis der Zutaten nicht angegeben werden.461
+Artikeln 401–421a das Verzeichnis der Zutaten nicht angegeben werden.482
 6 Auf der Etikette der in Artikel 427 Absatz 2bis erwähnten Verschnitte darf nur
 ausserhalb der Sachbezeichnung auf eine Spirituosenkategorie Bezug genommen
 werden. Nach der Bezeichnung «Spirituosengemisch» müssen in diesem Fall die
-jeweiligen alkoholischen Bestandteile, gefolgt vom jeweiligen Mischanteil in Volumenprozenten des gesamten Alkoholgehalts der Mischung in absteigender Reihenfolge der verwendeten Mengen angegeben werden.462
+jeweiligen alkoholischen Bestandteile, gefolgt vom jeweiligen Mischanteil in Volumenprozenten des gesamten Alkoholgehalts der Mischung in absteigender Reihenfolge der verwendeten Mengen angegeben werden.483
 
-Art. 429
-
-Beschriftung in Gaststätten
-
-1 Auf Getränkekarten in Gaststätten müssen für Spirituosen die Sachbezeichnung,
-
-der Alkoholgehalt in Volumenprozent und die Menge aufgeführt werden. Die Pflicht
-456
-457
-458
-459
-460
-461
-462
-
-174
+477
+478
+479
+480
+481
+482
+483
 
 SR 910.12
 Satz eingefügt durch Art. 24 der GUB/GGA-Verordnung vom 28. Mai 1997, in Kraft seit
@@ -12609,18 +12607,26 @@ Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
 
-Lebensmittelverordnung
+173
 
 817.02
+Art. 429
 
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Beschriftung in Gaststätten
+
+1 Auf Getränkekarten in Gaststätten müssen für Spirituosen die Sachbezeichnung,
+
+der Alkoholgehalt in Volumenprozent und die Menge aufgeführt werden. Die Pflicht
 zur Angabe der Menge und des Alkoholgehaltes auf Getränkekarten gilt nicht für
-Spirituosen oder Getränke auf Basis von Spirituosen, die im Gastlokal ad hoc zubereitet werden.463
+Spirituosen oder Getränke auf Basis von Spirituosen, die im Gastlokal ad hoc zubereitet werden.484
 2 Auf Behältern von Spirituosen, die in Gaststätten verkauft werden, muss deutlich
 
 sichtbar und lesbar die Sachbezeichnung, das Produktionsland sowie der Alkoholgehalt in Volumenprozent stehen.
 
 4. Abschnitt: Besondere Bestimmungen
-Art. 430464
+Art. 430485
 
 Ausländische Spirituosen
 
@@ -12635,29 +12641,26 @@ Art. 431
 
 Weiteres anwendbares Recht
 
-Die Bestimmungen des Alkoholgesetzes vom 21. Juni 1932465 und des darauf
+Die Bestimmungen des Alkoholgesetzes vom 21. Juni 1932486 und des darauf
 gestützten Ausführungsrechts bleiben vorbehalten.
 
 ...
-Art. 432466
+Art. 432487
 
-39a. Kapitel:467 Übrige alkoholhaltige Getränke
+39a. Kapitel:488 Übrige alkoholhaltige Getränke
 Art. 432a
 
 Definition
 
 Übrige alkoholhaltige Getränke sind alle alkoholhaltigen Getränke, die:
-a.
 
-einen Alkoholgehalt von mehr als 0,5 Volumenprozent aufweisen; und
+484
+485
+486
+487
+488
 
-b.468 nicht in den Artikeln 366–431 geregelt sind.
-463
-464
-465
-466
-467
-468
+174
 
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit
 1. Mai 2004 (AS 2004 457).
@@ -12668,15 +12671,16 @@ Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Mai 2004
 (AS 2004 457).
 Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 457).
 
-175
+Lebensmittelverordnung
+
+a.
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+einen Alkoholgehalt von mehr als 0,5 Volumenprozent aufweisen; und
 
+b.489 nicht in den Artikeln 366–431 geregelt sind.
 Art. 432b
 
 Mindestanforderungen und Zusammensetzungsmerkmale
@@ -12724,6 +12728,9 @@ Wasser ein trübes Getränk ergibt.
 3 Als Nachahmungen des Absinthes gelten alle mit Anis, Fenchel und dergleichen
 
 aromatisierten, alkoholhaltigen Getränke, die:
+
+489
+
 a.
 
 beim Verdünnen mit 14 Volumenteilen destilliertem Wasser von 20 °C eine
@@ -12733,11 +12740,14 @@ b.
 
 mehr als 45 Volumenprozent Ethylalkohol aufweisen.
 
-176
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 457).
 
-Lebensmittelverordnung
+175
 
 817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 41. Kapitel: Gärungsessig, Essigsäure zu Speisezwecken
 1. Abschnitt: Gärungsessig
@@ -12822,11 +12832,11 @@ b.
 
 Der Ethylalkoholgehalt darf 0,5 Volumenprozent, bei Weinessig 1 Volumenprozent, nicht überschreiten.
 
-177
+176
+
+Lebensmittelverordnung
 
 817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 c.
 
@@ -12897,11 +12907,11 @@ c.
 
 Die Absätze 1 und 2 gelten sinngemäss.
 
-178
-
-Lebensmittelverordnung
+177
 
 817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 4 «Aceto Balsamico» muss einem Säuregehalt von mindestens 6 Gramm pro 100 ml,
 
@@ -12945,11 +12955,11 @@ und mit Trinkwasser verdünnt worden ist.
 
 «Essig» ohne weitere Angaben oder «Essenzessig» sind nicht zulässig.
 
-179
+178
+
+Lebensmittelverordnung
 
 817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 3. Titel: Schlussbestimmungen
 Art. 439
@@ -12959,37 +12969,37 @@ Aufhebung bisherigen Rechts
 Aufgehoben werden:
 a.
 
-die Lebensmittelverordnung vom 26. Mai 1936469;
+die Lebensmittelverordnung vom 26. Mai 1936490;
 
 b.
 
-der Bundesratsbeschluss vom 26. November 1940470 betreffend Ermächtigung des Eidgenössischen Departements des Innern zur Abänderung der
+der Bundesratsbeschluss vom 26. November 1940491 betreffend Ermächtigung des Eidgenössischen Departements des Innern zur Abänderung der
 Verordnung über den Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 
 c.
 
-die Verordnung des EDI vom 28. Juni 1989471 über die Verkaufsfristen für
+die Verordnung des EDI vom 28. Juni 1989492 über die Verkaufsfristen für
 Fleisch und Fleischwaren;
 
 d.
 
-die Verordnung des EDI vom 9. April 1975472 über die Behandlung oder
+die Verordnung des EDI vom 9. April 1975493 über die Behandlung oder
 Aufbereitung von Trinkwasser;
 
 e.
 
-die Vollziehungsverordnung vom 12. Dezember 1912473 zum Bundesgesetz
+die Vollziehungsverordnung vom 12. Dezember 1912494 zum Bundesgesetz
 betreffend das Verbot von Kunstwein und Kunstmost;
 
 f.
 
-die Verordnung vom 20. August 1965474 über das Absinthverbot.
+die Verordnung vom 20. August 1965495 über das Absinthverbot.
 
 Art. 440
 
 Änderung bisherigen Rechts
 
-1. Die Eierverordnung vom 15. August 1990475 wird wie folgt geändert:
+1. Die Eierverordnung vom 15. August 1990496 wird wie folgt geändert:
 Art. 15 Abs. 3 zweiter Satz
 ...
 Art. 17 Abs. 1
@@ -12997,16 +13007,14 @@ Art. 17 Abs. 1
 Art. 20 Abs. 1 und 2
 ...
 
-469
+490
 
-470
-471
-472
-473
-474
-475
-
-180
+491
+492
+493
+494
+495
+496
 
 [BS 4 469; AS 1948 555, 1951 135, 1952 889, 1954 1354, 1957 919 Art.120 Abs. 2 971,
 1960 305, 1963 1149, 1964 925, 1965 411, 1966 509, 1967 1523, 1969 237, 1971 158,
@@ -13021,14 +13029,16 @@ Art. 20 Abs. 1 und 2
 [AS 1965 665, 1991 952]
 [AS 1990 1549, 1992 957, 1995 2093. AS 1996 838 Art. 20]
 
-Lebensmittelverordnung
+179
 
 817.02
 
-2. Die Stoffverordnung vom 9. Juni 1986476 wird wie folgt geändert:
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+2. Die Stoffverordnung vom 9. Juni 1986497 wird wie folgt geändert:
 Art. 20 Abs. 1 Bst. b
 ...
-3. Die Deklarationsverordnung vom 15. Juli 1970477 wird wie folgt geändert:
+3. Die Deklarationsverordnung vom 15. Juli 1970498 wird wie folgt geändert:
 Art. 11
 ...
 Art. 441
@@ -13038,14 +13048,14 @@ Art. 441
 1 Lebensmittel
 
 dürfen noch bis zum 31. Dezember 1997 nach altem Recht hergestellt, abgepackt, gekennzeichnet und importiert werden. Sie dürfen noch bis zum
-31. Dezember 1998 an Konsumentinnen und Konsumenten abgegeben werden.478
+31. Dezember 1998 an Konsumentinnen und Konsumenten abgegeben werden.499
 
 2 Abweichend von Absatz 1 gilt:
 
 a.
 
 Wein nach Artikel 366 sowie Spirituosen nach Artikel 399 dürfen noch bis
-zum 31. Dezember 1997 nach altem Recht hergestellt werden.479 Die bis zu
+zum 31. Dezember 1997 nach altem Recht hergestellt werden.500 Die bis zu
 diesem Datum hergestellten Erzeugnisse dürfen noch nach altem Recht an
 Konsumentinnen oder Konsumenten abgegeben werden.
 
@@ -13058,35 +13068,35 @@ c.
 Für die Artikel 15 Absatz 2 und 22 Absatz 1 Buchstabe k gilt keine Übergangsfrist. Hingegen darf der Hinweis «GVO-Erzeugnis» nach Artikel 22
 Absatz 1 Buchstabe k bis zum 31. Dezember 1997 statt auf den Packungen
 oder Etiketten auch an einem andern Ort angebracht werden (z. B. auf Plakaten bei den Verkaufsgestellen oder auf Tafeln). In jedem Fall ist sicherzustellen, dass der Hinweis für die Konsumentinnen und Konsumenten gut
-sichtbar und leicht lesbar ist.480
+sichtbar und leicht lesbar ist.501
 
-d.481 Bei der Abgabe von Fleisch von Tieren nach Artikel 121 Buchstaben a und b
+d.502 Bei der Abgabe von Fleisch von Tieren nach Artikel 121 Buchstaben a und b
 sowie von Fleischerzeugnissen mit Fleisch von Tieren nach Artikel 121
 Buchstaben a und b gilt bezüglich der Angabe des Produktionslandes
 (Art. 22 Abs. 1 Bst. e) eine Übergangsfrist bis zum 30. April 1996. Für die
 
-476
-477
-478
+497
+498
+499
 
 SR 814.013. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 [AS 1970 937, 1972 1723 2742, 1978 2074, 1986 1924. AS 1998 1614 Art. 32]
 Fassung gemäss Ziff. I der V vom 21. Mai 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1145).
-479 Fassung gemäss Ziff. I der V vom 21. Mai 1997, in Kraft seit 1. Juli 1997 (AS 1997
+500 Fassung gemäss Ziff. I der V vom 21. Mai 1997, in Kraft seit 1. Juli 1997 (AS 1997
 1145).
-480 Zweiter und dritter Satz eingefügt durch Ziff. I der V vom 15. Jan. 1997 (AS 1997 292).
-481 Eingefügt durch Ziff. I der V vom 3. April 1996 (AS 1996 1211).
+501 Zweiter und dritter Satz eingefügt durch Ziff. I der V vom 15. Jan. 1997 (AS 1997 292).
+502 Eingefügt durch Ziff. I der V vom 3. April 1996 (AS 1996 1211).
 
-181
+180
+
+Lebensmittelverordnung
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 übrigen Lebensmittel gilt eine Übergangsfrist bis zum 31. Dezember
-1999.482
-e.483 Für Artikel 17 gilt eine Übergangsfrist bis zum 30. Juni 1997.
+1999.503
+e.504 Für Artikel 17 gilt eine Übergangsfrist bis zum 30. Juni 1997.
 3 Bewilligungen, welche nach altem Recht unbefristet erteilt worden sind, müssen
 
 bis zum 30. Juni 1998 erneuert werden. Bis zu diesem Zeitpunkt nicht erneuerte
@@ -13097,33 +13107,31 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-Schlussbestimmungen der Änderung vom 19. Dezember 1997484
+Schlussbestimmungen der Änderung vom 19. Dezember 1997505
 1 Lebensmittel dürfen noch bis zum 31. Dezember 1999 nach bisherigem Recht
 
-(Fassung vom 1. März 1995485) an Konsumentinnen oder Konsumenten abgegeben
+(Fassung vom 1. März 1995506) an Konsumentinnen oder Konsumenten abgegeben
 werden.
 2 Die Angabe des Produktionslandes von Fleisch von Tieren nach Artikel 121 Buch-
 
 staben a und b sowie von Fleischerzeugnissen mit Fleisch solcher Tiere hat bis zum
-Ende der Übergangsfrist nach Absatz 1 weiterhin nach bisherigem Recht (einschliesslich der Revision vom 3. April 1996486) zu erfolgen.
+Ende der Übergangsfrist nach Absatz 1 weiterhin nach bisherigem Recht (einschliesslich der Revision vom 3. April 1996507) zu erfolgen.
 3 Wein nach Artikel 366 sowie Spirituosen nach Artikel 399 dürfen noch bis zum
 
 31. Dezember 1999 nach bisherigem Recht hergestellt werden. Die bis zu diesem
 Datum hergestellten Erzeugnisse dürfen auch über dieses Datum hinaus nach bisherigem Recht an Konsumentinnen oder Konsumenten abgegeben werden.
 4 Für Artikel 122 Absätze 2 und 3 gilt keine Übergangsfrist.
 
-Schlussbestimmung der Änderung vom 14. Juni 1999487
+Schlussbestimmung der Änderung vom 14. Juni 1999508
 Erzeugnisse nach Artikel 22b Absätze 1–3 dürfen noch bis zum 31. Dezember 1999
 nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
 
-482
-483
-484
-485
-486
-487
-
-182
+503
+504
+505
+506
+507
+508
 
 Zweiter Satz eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 108).
 Eingefügt durch Ziff. I der V vom 21. Mai 1997, in Kraft seit 1. Juli 1997
@@ -13133,11 +13141,13 @@ AS 1995 1491
 AS 1996 1211
 AS 1999 1848
 
-Lebensmittelverordnung
+181
 
 817.02
 
-Schlussbestimmungen der Änderung vom 27. März 2002488
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Schlussbestimmungen der Änderung vom 27. März 2002509
 1 Lebensmittel dürfen noch bis zum 30. April 2004 nach bisherigem Recht herge-
 
 stellt, importiert und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung
@@ -13155,11 +13165,11 @@ Zeitpunkt kein Antrag auf Erneuerung gestellt wird.
 4 Spirituosen und aromatisierte Weine, aromatisierte weinhaltige Getränke und aro-
 
 matisierte alkoholhaltige Cocktails, die nach Anhang 8 des Abkommens vom
-23. Juni 1999489 zwischen der Europäischen Gemeinschaft und der Schweizerischen
+23. Juni 1999510 zwischen der Europäischen Gemeinschaft und der Schweizerischen
 Eidgenossenschaft über den Handel mit landwirtschaftlichen Erzeugnissen geschützt
 sind und die bis zum 30. Juni 2002 hergestellt, gekennzeichnet und aufgemacht
 wurden, dürfen von Grosshändlern (Art. 39 Abs. 3 des Alkoholgesetzes vom 21.
-Juni 1932490) noch bis zum 30. Juni 2003 und von Kleinhändlern (Art. 39 Abs. 4 des
+Juni 1932511) noch bis zum 30. Juni 2003 und von Kleinhändlern (Art. 39 Abs. 4 des
 Alkoholgesetzes vom 21. Juni 1932) bis zur Erschöpfung der Bestände nach bisherigem Recht abgegeben werden.
 5 Schweizer Rotwein und Schweizer Roséwein der Kategorien 1 und 2 dürfen bis
 
@@ -13170,10 +13180,6 @@ nach bisherigem Recht mit ausländischem Wein verschnitten werden. Er darf noch
 bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben
 werden.
 7 Keine Übergangsfrist gilt für:
-
-488
-489
-490
 
 a.
 
@@ -13187,9 +13193,39 @@ c.
 
 Artikel 124 Absatz 6.
 
+509
+510
+511
+
+182
+
 AS 2002 573
 SR 0.916.026.81; BBl 1999 6633
 SR 680
+
+Lebensmittelverordnung
+
+817.02
+
+Schlussbestimmungen der Änderung vom 15. Dezember 2003512
+1 Weinhaltige Getränke nach den Artikeln 376–377 dürfen noch bis zum 31. Mai
+
+2005 nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben
+werden.
+2 Für die Artikel 28 Absatz 1bis 513, 29 Absatz 2, 30, 30a, 427 Absatz 2bis und 428
+Absatz 6 gilt eine Übergangsfrist bis zum 31. Mai 2005.
+
+Schlussbestimmung der Änderung vom 7. Juni 2004514
+Lebensmittel dürfen noch bis zum 31. Dezember 2005 nach bisherigem Recht an
+Konsumentinnen oder Konsumenten abgegeben werden.
+
+512
+513
+514
+
+AS 2004 457
+AS 2004 573
+AS 2004 3035
 
 183
 
@@ -13197,94 +13233,75 @@ SR 680
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Schlussbestimmungen der Änderung vom 15. Dezember 2003491
-1 Weinhaltige Getränke nach den Artikeln 376–377 dürfen noch bis zum 31. Mai
-
-2005 nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben
-werden.
-2 Für die Artikel 28 Absatz 1bis 492, 29 Absatz 2, 30, 30a, 427 Absatz 2bis und 428
-
-Absatz 6 gilt eine Übergangsfrist bis zum 31. Mai 2005.
-
-491
-492
-
-184
-
-AS 2004 457
-AS 2004 573
-
-Lebensmittelverordnung
-
-817.02
-Anhang 1493
+Anhang 1515
 
 Liste der Departementsverordnungen, die gestützt
 auf Delegationsbestimmungen in dieser Verordnung erlassen
 werden
-
-493
-494
-495
-496
-497
-498
-499
-500
-501
-502
-503
-
 a.
 
 Zu den Artikeln 6 und 36 Absatz 3:
-die Nährwertverordnung des EDI vom 26. Juni 1995494
+die Nährwertverordnung des EDI vom 26. Juni 1995516
 
 b.
 
 Zu den Artikeln 7, 9 Absatz 2 und 16 Absatz 3:
-die Fremd- und Inhaltsstoffverordnung vom 26. Juni 1995495
+die Fremd- und Inhaltsstoffverordnung vom 26. Juni 1995517
 
 c.
 
 Zu Artikel 8 Absatz 2:
-die Zusatzstoffverordnung vom 27. März 2002496
+die Zusatzstoffverordnung vom 27. März 2002518
 
 d.
 
 Zu den Artikeln 10 Absatz 2 und 17 Absatz 4:
-die Hygieneverordnung vom 26. Juni 1995497
+die Hygieneverordnung vom 26. Juni 1995519
 
 e.
 
 Zu Artikel 15 Absatz 4:
-die Verordnung vom 19. November 1996498 über das Bewilligungsverfahren
+die Verordnung vom 19. November 1996520 über das Bewilligungsverfahren
 für GVO-Lebensmittel, GVO-Zusatzstoffe und GVO-Verarbeitungshilfsstoffe
 
 f.
 
 Zu Artikel 22a Absatz 5:
-die Rohstoffdeklarationsverordnung vom 6. März 2000499
+die Rohstoffdeklarationsverordnung vom 6. März 2000521
 
 g.
 
 Zu Artikel 56 Absatz 2 Buchstabe e:
-die Verordnung des EDI vom 10. Dezember 1981500 über die Bezeichnungen von Schweizer Käse
+die Verordnung des EDI vom 10. Dezember 1981522 über die Bezeichnungen von Schweizer Käse
 
 h.
 
 Zu Artikel 201 Buchstaben a–e:
-die Pilzverordnung vom 26. Juni 1995501
+die Pilzverordnung vom 26. Juni 1995523
 
 i.
 
 Zu Artikel 201 Buchstabe f:
-die Pilzfachleute-Verordnung vom 26. Juni 1995502
+die Pilzfachleute-Verordnung vom 26. Juni 1995524
 
 j.
 
 Zu Artikel 280 Absatz 2:
-die Verordnung vom 12. Februar 1986503 über die Anerkennung von natürlichen Mineralwässern
+die Verordnung vom 12. Februar 1986525 über die Anerkennung von natürlichen Mineralwässern
+
+515
+516
+517
+518
+519
+520
+521
+522
+523
+524
+525
+
+184
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
@@ -13299,27 +13316,26 @@ SR 817.022.291
 SR 817.49
 SR 817.364
 
-185
+Lebensmittelverordnung
 
-817.02
 k.
 
-504
+526
 
-186
-
-Lebensmittelpolizei und Gebrauchsgegenstände
+817.02
 
 Zu Artikel 368 Absatz 4:
-die Verordnung des EDI vom 27. März 2002504 über die zulässigen önologischen Verfahren und Behandlungen
+die Verordnung des EDI vom 27. März 2002526 über die zulässigen önologischen Verfahren und Behandlungen
 
 SR 817.022.361
 
+185
+
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 2505
+Anhang 2527
 (Art. 182 Abs. 3 Bst. a und abis)
 
 Grundzusammensetzung von Säuglingsanfangsnahrung
@@ -13371,16 +13387,16 @@ Höchstens
 
 Bei gleichem Brennwert muss die Fertignahrung jede essentielle und halbessentielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein (Muttermilch nach Ziff. 26); bei dieser
 
-505
+527
+
+186
 
 Fassung gemäss Ziff. II der V vom 19. Dez. 1997 (AS 1998 108). Bereinigt durch Ziff. II
 Abs. 2 der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
 
-187
-
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Berechnung können jedoch der Methionin- und Cystingehalt zusammengerechnet werden.
 Der Proteinwirksamkeitskoeffizient (protein efficiency ratio, PER) und die
@@ -13414,7 +13430,7 @@ Nährwertes der Proteine in den hiefür notwendigen Mengen gestattet.
 
 25
 
-Für die Aminosäurezusammensetzung von Muttermilchprotein gelten folgende Werte (g/100 g Protein)506
+Für die Aminosäurezusammensetzung von Muttermilchprotein gelten folgende Werte (g/100 g Protein)528
 Arginin
 Cystin
 Histidin
@@ -13428,9 +13444,7 @@ Tryptophan
 Tyrosin
 Valin
 
-506
-
-188
+528
 
 3,8
 1,3
@@ -13448,11 +13462,12 @@ Valin
 Aminosäuregehalt von Nahrungsmitteln und biologische Daten über Protein. FAO
 ernährungswissenschaftliche Studien, Nr. 24, Rom 1970, Art. 375 und 383.
 
+187
+
 817.02
-
-Lebensmittelverordnung
-
 26
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Für die essentiellen und halbessentiellen Aminosäuren in Muttermilch gelten
 folgende Werte:
@@ -13571,11 +13586,11 @@ kJ
 Das Verhältnis Linolsäure/Alphalinolsäure muss mindestens 5 und darf
 höchstens 15 betragen.
 
-189
+188
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 36
 
@@ -13640,16 +13655,15 @@ Saccharose
 Mindestens
 –
 
-190
-
 Höchstens
 20 Massenprozent des Gesamtkohlenhydratgehalts
 
+189
+
 817.02
-
-Lebensmittelverordnung
-
 44
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Vorgekochte Stärke und/oder gelatinierte Stärke
 Mindestens
@@ -13673,11 +13687,11 @@ Chlor (mg)
 Calcium (mg)
 Phosphor (mg)
 Magnesium (mg)
-Eisen (mg)507
+Eisen (mg)529
 Zink (mg)
 Kupfer (µg)
 Jod (µg)
-Selen (µg)508
+Selen (µg)530
 
 je 100 kcal
 
@@ -13749,8 +13763,10 @@ je 100 kJ
 Eisen (mg)
 Zink (mg)
 
-507
-508
+529
+530
+
+190
 
 je 100 kcal
 
@@ -13777,24 +13793,22 @@ Höchstens
 Die Grenzwerte gelten für mit Eisen angereicherte Fertignahrungen.
 Grenzwerte gelten für Nahrung mit Selenzusatz.
 
-191
-
 817.02
 
-6
+Lebensmittelverordnung
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+6
 
 Vitamine
 je 100 kJ
 Mindestens
 
-Vitamin A (µg-RE)509
-Vitamin D (µg)510
+Vitamin A (µg-RE)531
+Vitamin D (µg)532
 
 Thiamin (µg)
 Riboflavin (µg)
-Niacin (mg-NE)511
+Niacin (mg-NE)533
 Pantothensäure (µg)
 Vitamin B6 (µg)
 Biotin (µg)
@@ -13802,10 +13816,11 @@ Folsäure (µg)
 Vitamin B12 (µg)
 Vitamin C (mg)
 Vitamin K (µg)
-Vitamin E (mg-α-TE)512
+Vitamin E (mg-α-TE)534
 
 7
 
+je 100 kcal
 Höchstens
 
 14
@@ -13895,17 +13910,9 @@ Adenosin-5’monophosphat
 Guanosin-5’monophosphat
 Inosin-5’monophosphat
 
-509
-510
-511
-512
-513
+Höchstwert535
 
-je 100 kcal
-
-Höchstwert513
-
-Höchstwert514
+Höchstwert536
 
 (mg/100 kJ)
 
@@ -13923,22 +13930,28 @@ Höchstwert514
 0,50
 1,00
 
+531
+532
+533
+534
+535
+
 RE = Retinoläquivalent, alle trans.
 In Form von Cholecalciferol oder Ergocalciferol, davon 10 µg = 400 IE Vitamin D.
 NE = Niacinäquivalent = mg Nikotinsäure + mg Tryptophan/60.
 α-TE = δ-α-Tocopheroläquivalent.
 Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 überschreiten.
-514 Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
+536 Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 überschreiten.
 
-192
+191
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 3515
+Anhang 3537
 (Art. 182 Abs. 3 Bst. c und Abs. 4 Bst. b)
 
 Nährstoffe
@@ -14018,15 +14031,15 @@ Vitamin K
 
 Phyllochinon (Phytomenadion)
 
-515
+537
+
+192
 
 Fassung gemäss Ziff. II der V vom 19. Dez. 1997 (AS 1998 108).
 
-193
-
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 2. Mineralstoffe
 Mineralstoffe
@@ -14094,14 +14107,13 @@ Mangan (Mn)
 Mangancarbonat
 Manganchlorid
 Mangancitrat
-
-194
+193
 
 817.02
 
-Lebensmittelverordnung
-
 Mineralstoffe
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Zulässige Salze
 
@@ -14149,11 +14161,11 @@ L-Tryptophan
 L-Tyrosin
 L-Valin
 L-Carnitin und sein Hydrochlorid
-195
+194
+
+Lebensmittelverordnung
 
 817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Taurin
 Cytidin-5’-monophosphat und sein Natriumsalz
@@ -14169,13 +14181,13 @@ Cholincitrate
 Cholintartrate
 Inositol
 
-196
+195
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 4516
+Anhang 4538
 (Art. 182 Abs. 4 Bst. a und abis)
 
 Grundzusammensetzung von Folgenahrung
@@ -14208,7 +14220,7 @@ Höchstens
 
 Der chemische Index der enthaltenen Proteine beträgt mindestens 80 Prozent
 desjenigen des Referenzproteins (Casein oder Muttermilch), für dessen
-Aminosäurezusammensetzung folgende Werte gelten (g/100 g Protein)517:
+Aminosäurezusammensetzung folgende Werte gelten (g/100 g Protein)539:
 
 Arginin
 Cystin
@@ -14222,6 +14234,8 @@ Threonin
 Tryptophan
 Tyrosin
 Valin
+
+538
 
 Casein
 
@@ -14253,18 +14267,16 @@ Muttermilch
 3,2
 4,5
 
-516
-
 Fassung gemäss Ziff. II Abs. 1 der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
-517 Aminosäuregehalt von Nahrungsmitteln und biologische Daten über Protein. FAO
+539 Aminosäuregehalt von Nahrungsmitteln und biologische Daten über Protein. FAO
 ernährungswissenschaftliche Studien, Nr. 24, Rom 1970, Art. 375 und 383.
 
-197
+196
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Der «chemische Index» ist das kleinste Verhältnis zwischen der Menge der
 einzelnen essenziellen Aminosäuren des Testproteins und der Menge der
@@ -14332,13 +14344,13 @@ Fettgehalts liegen.
 Der Erucasäure-Gehalt darf nicht über 1 Prozent des gesamten Fettgehalts
 liegen.
 
-198
+197
 
 817.02
 
-Lebensmittelverordnung
-
 4
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Kohlenhydrate
 Mindestens
@@ -14440,11 +14452,11 @@ Der Gehalt entspricht mindestens den normalerweise in Milch festgestellten
 Werten, gegebenenfalls in demselben Verhältnis vermindert wie der Proteingehalt der Folgenahrung im Vergleich zu dem Gehalt von Milch. Als
 Referenz gelten folgende Mineralstoffgehalte:
 
-199
+198
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Natrium (mg)
 Kalium (mg)
@@ -14485,16 +14497,14 @@ Vitamine
 je 100 kJ
 Mindestens
 
-Vitamin A (µg-RE)518
-Vitamin D (µg)519
+Vitamin A (µg-RE)540
+Vitamin D (µg)541
 Vitamin C (mg)
-Vitamin E (mg-α-TE)520
+Vitamin E (mg-α-TE)542
 
-518
-519
-520
-
-200
+540
+541
+542
 
 je 100 kcal
 Höchstens
@@ -14546,11 +14556,13 @@ RE = Retinoläquivalent, alle trans.
 In Form von Cholecalciferol oder Ergocalciferol, davon 10 µg = 400 IE Vitamin D.
 α-TE = δ-α-Tocopheroläquivalent.
 
+199
+
 817.02
 
-Lebensmittelverordnung
-
 7
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Folgende Nukleotide können verwendet werden:
 
@@ -14560,9 +14572,11 @@ Adenosin-5’monophosphat
 Guanosin-5’monophosphat
 Inosin-5’monophosphat
 
-Höchstwert521
+543
 
-Höchstwert522
+Höchstwert543
+
+Höchstwert544
 
 (mg/100 kJ)
 
@@ -14580,20 +14594,18 @@ Höchstwert522
 0,50
 1,00
 
-521
-
 Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 überschreiten.
-522 Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
+544 Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 überschreiten.
 
-201
+200
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
-Anhang 5523
+Anhang 5545
 (Art. 182 Abs. 7)
 
 Kriterien für die Zusammensetzung von
@@ -14634,7 +14646,7 @@ Lactose ist das einzige vorhandene Kohlenhydrat.
 
 Lactosefrei
 
-Lactose ist nicht enthalten524.
+Lactose ist nicht enthalten546.
 
 6.
 
@@ -14667,19 +14679,19 @@ mehr als 90 Prozent (Vertrauensbereich
 denen Säuglinge unter einer Überempfindlichkeit gegenüber den Proteinen leiden,
 aus denen das Hydrolysat hergestellt ist.
 
-523
-524
+545
+546
 
 Fassung gemäss Ziff. II der V vom 19. Dez. 1997 (AS 1998 108).
 Sofern mit einem Verfahren bestimmt, dessen Nachweisgrenze später festgelegt wird.
 
-202
+201
 
 817.02
 
-Lebensmittelverordnung
-
 Werbebehauptung
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Voraussetzung für die Werbebehauptung
 
@@ -14687,13 +14699,13 @@ c. Anfangsnahrung sollte bei Tieren keine
 Sensibilisierung gegen die intakten Proteine, aus denen die Anfangsnahrung hergestellt wird, hervorrufen.
 d. Zum Nachweis der behaupteten Eigenschaften müssen objektive und wissenschaftlich nachgewiesene Angaben vorliegen.
 
-203
+202
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
-Anhang 6525
+Anhang 6547
 (Art. 182 Abs. 6bis und 183 Abs. 6)
 
 Referenzwerte für die Nährwertkennzeichnung
@@ -14735,9 +14747,7 @@ Kupfer
 (µg)
 (mg)
 
-525
-
-204
+547
 
 400
 10
@@ -14758,11 +14768,13 @@ Kupfer
 Fassung gemäss Ziff. II Abs. 1 der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 457).
 
+203
+
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 7526
+Anhang 7548
 (Art. 181 Abs. 2 und 5)
 
 Kriterien für die Zusammensetzung von Lebensmitteln
@@ -14801,10 +14813,12 @@ Die obigen Vorschriften für Proteine beziehen sich auf ein Protein, dessen
 chemischer Index demjenigen des nachfolgend genannten Referenzproteins
 der FAO/WHO (1985) entspricht.
 
-526
-527
+548
+549
 
-Referenzprotein527
+204
+
+Referenzprotein549
 
 g/100 g Protein
 
@@ -14833,11 +14847,9 @@ Weltgesundheitsorganisation. Energy and protein requirements (Brennwert- und
 Proteinanforderungen). Bericht einer gemeinsamen FAO/WHO/UNU-Tagung. Genf:
 Weltgesundheitsorganisation, 1985 (WHO Technical Report Series: 724).
 
-205
-
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Liegt der chemische Index unter 100 Prozent des Indexes des Referenzproteins, ist der Mindestproteingehalt entsprechend zu erhöhen. Der chemische Index des Proteins muss in jedem Fall zumindest bei 80 Prozent des
 Indexes des Referenzproteins liegen.
@@ -14901,8 +14913,6 @@ Thiamin
 Riboflavin
 Niacin
 
-206
-
 (µg Retinol-Äquivalent)
 (µg)
 (mg Tocopherol-Äquivalent)
@@ -14918,10 +14928,11 @@ Niacin
 1,1
 1,6
 18
+205
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Vitamin B6
 Folate
@@ -14939,6 +14950,8 @@ Selen
 Natrium
 Magnesium
 Mangan
+
+206
 
 (mg)
 (µg)
@@ -14974,13 +14987,10 @@ Mangan
 150
 1
 
-207
+Lebensmittelverordnung
 
 817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-Anhang 8528
+Anhang 8550
 (Art. 47 Abs. 1 Bst. a und 48 Bst. d)
 
 Piktogramm zur Angabe der zulässigen Höchsttemperatur für
@@ -14988,18 +14998,18 @@ die Aufbewahrung
 
 6
 
-528
-
-208
+550
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
+207
+
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 9529
+Anhang 9551
 (Art. 183 Abs. 3 Bst. a und 5 Bst. c)
 
 Grundzusammensetzung von Getreidebeikost für Säuglinge
@@ -15045,17 +15055,18 @@ Eiweisswirkungsgrad (PER) des Proteins in der Mischung muss mindestens
 Aminosäuren nur zur Verbesserung des Nährwerts der Proteinmischung und
 nur in dem dafür notwendigen Verhältnis zulässig.
 
-529
+551
 
 Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Fassung gemäss Ziff. II
 Abs. 1 der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
 
-209
+208
 
 817.02
-25
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
+
+25
 
 Aminosäurenzusammensetzung von Kasein
 (g je 100 g Protein)
@@ -15125,12 +15136,11 @@ b. Der Myristinsäuregehalt darf höchstens 15 Prozent des Gesamtfettgehalts bet
 c. Der Linolsäuregehalt (in Form von Glyceriden = Linoleaten) muss
 einen Wert von mindestens 70 mg/100 kJ (300 mg/100 kcal) erreichen
 und darf 285 mg/100 kJ (1200 mg/100 kcal) nicht überschreiten.
-
-210
+209
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 5
 
@@ -15198,6 +15208,8 @@ Vitamin D (µg)2
 
 63
 
+210
+
 je 100 kcal
 
 min.
@@ -15207,13 +15219,11 @@ In Form von Cholecalciferol, davon 10 µg = 400 IE Vitamin D.
 
 Die Höchstwerte gelten auch, wenn Vitamin A und D anderer Getreidebeikost zugesetzt wird.
 
-211
-
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
-Anhang 10530
+Anhang 10552
 (Art. 183 Abs. 3 Bst. b und 5 Bst. c)
 
 Grundzusammensetzung von anderer Beikost für Säuglinge
@@ -15257,21 +15267,21 @@ Sind Fleisch, Geflügel, Fisch, Innereien oder sonstige herkömmliche Eiweissque
 genannt, jedoch nicht an erster Stelle, so muss, unabhängig davon, ob das
 Produkt als Mahlzeit aufgemacht ist oder nicht:
 
-530
+552
 
 Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Fassung gemäss Ziff. II
 Abs. 1 der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
 
-212
+211
 
-Lebensmittelverordnung
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 a.
 b.
 c.
 d.
-
-817.02
 
 der genannte Anteil an Fleisch, Geflügel, Fisch, Innereien oder sonstigen herkömmlichen Eiweissquellen mindestens 8 Massenprozent des
 Gesamtprodukts betragen;
@@ -15328,11 +15338,12 @@ Getränken: 15 g/100 ml;
 c. bei reinen Obstspeisen: 20 g/100 g;
 d. bei Desserts und Puddings: 25 g/100 g;
 e. bei sonstigen Getränken, die nicht aus Milch zubereitet sind: 5 g/100 g.
-213
+
+212
+
+Lebensmittelverordnung
 
 817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 3
 
@@ -15378,7 +15389,7 @@ des Fertigprodukts mindestens 6 mg/100 kJ (25 mg/100 kcal) bzw.
 52
 
 Vitamin A
-Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 µg RE/100 kJ (100 µg RE/100 kcal)531 betragen. Anderer Beikost
+Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 µg RE/100 kJ (100 µg RE/100 kcal)553 betragen. Anderer Beikost
 darf Vitamin A nicht zugesetzt werden.
 
 53
@@ -15386,16 +15397,17 @@ darf Vitamin A nicht zugesetzt werden.
 Vitamin D
 Vitamin D darf anderer Beikost nicht zugesetzt werden.
 
-531
-
-214
+553
 
 RE = Retinoläquivalent, alle trans.
 
-Lebensmittelverordnung
+213
 
 817.02
-Anhang 11532
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Anhang 11554
 (Art. 183 Abs. 3 Bst. c, 5bis und 6)
 
 Nährstoffe
@@ -15430,16 +15442,16 @@ Folsäure
 Vitamin B12
 Cyanocobalamin
 Hydroxocobalamin
-532
+554
+
+214
 
 Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Fassung gemäss Ziff. II
 Abs. 1 der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
 
-215
+Lebensmittelverordnung
 
 817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 Biotin
 D-Biotin
@@ -15481,11 +15493,11 @@ Inositol
 L-Carnitin
 L-Carnitinhydrochlorid
 
-216
-
-Lebensmittelverordnung
+215
 
 817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 4. Mineralstoffe (Mengenelemente und Spurenelemente)
 Calcium
@@ -15530,9 +15542,12 @@ Eisen-(II)-carbonat
 Kupfer
 Kupfer-Lysin-Komplex
 Kupfer-(II)-carbonat
-217
+216
+
+Lebensmittelverordnung
 
 817.02
+
 Kupfer-(II)-citrat
 Kupfer-(II)-gluconat
 Kupfer-(II)-sulfat
@@ -15557,15 +15572,13 @@ Kaliumiodid
 Kaliumiodat
 Natriumiodat
 
-218
-
-Lebensmittelpolizei und Gebrauchsgegenstände
+217
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 12533
+Anhang 12555
 (Art. 183 Abs. 7)
 
 Höchstmengen für Vitamine, Mineralstoffe und Spurenelemente,
@@ -15630,7 +15643,9 @@ Mangan (mg)
 5
 6
 
-533
+555
+
+218
 
 Im Einklang mit den Bestimmungen der Anhänge 9 und 10.
 Dieser Höchstwert gilt für mit Eisen angereicherte Erzeugnisse.
@@ -15644,16 +15659,14 @@ Erzeugnisse.
 Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Fassung gemäss Ziff. II
 Abs. 1 der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
 
-219
-
-Anhang 13534
+Anhang 13556
 (Art. 184 Abs. 6)
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+817.02
 
-220
+219
 
-534
+556
 
 Nicht für Kinder und Hinweis, dass eine
 Jugendliche im Wachs- Gewichtszunahme
@@ -15725,7 +15738,7 @@ Substanz
 Liste der zulässigen Substanzen in Nahrungsmitteln für Personen mit erhöhtem Energie- oder Nährstoffbedarf
 (Ergänzungsnahrung)
 
-817.02
+Lebensmittelverordnung
 
 in mg pro Tagesration
 
@@ -15737,7 +15750,7 @@ Bis zu 2 g/Tag
 
 1–1.5 mg/Tag
 
-221
+220
 
 minimaler Tagesbedarf
 (optimaler Bedarf liegt ca. 2
@@ -15810,7 +15823,7 @@ Mineralstoffe
 
 Substanz
 
-Lebensmittelverordnung
+817.02
 
 Anpreisung
 
@@ -15821,13 +15834,13 @@ Auflage
 
 Bemerkungen
 
-817.02
-
-817.02
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 14535
+817.02
+
+Anhang 14557
 (Art. 184 Abs. 6, 184a Abs. 4 und 184b Abs. 2–4)
 
 In Nahrungsergänzungen zugelassene Vitamine und
@@ -15894,18 +15907,18 @@ Chlor
 4000 mg
 3500 mg
 
-535
+557
 
-222
+221
 
 Eingefügt durch Ziff. I der V vom 27. März 2002 (AS 2002 573). Fassung gemäss Ziff. II
 Abs. 1 der V vom 15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 457).
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 15536
+Anhang 15558
 (Art. 400 Abs. 1)
 
 Eigenschaften von Ethylalkohol landwirtschaftlichen Ursprungs
@@ -15936,7 +15949,9 @@ Abdampfrückstand
 Flüchtige Stickstoffbasen, ausgedrückt als Stickstoff
 Furfural
 
-536
+558
+
+222
 
 0.015
 0.013
@@ -15950,11 +15965,9 @@ Nicht nachweisbar
 Eingefügt durch Ziff. II Abs. 3 der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 573).
 
-223
-
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Sachregister
 Schlagwort
@@ -16029,7 +16042,6 @@ Behandlung
 Behandlungen, physikalische
 Behandlungsverfahren
 Beikost für Säuglinge und Kleinkinder
-224
 
 143, 148, 149
 204
@@ -16044,10 +16056,11 @@ Beikost für Säuglinge und Kleinkinder
 14
 11–14, 141
 165, 169, 183
+223
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schlagwort
 
@@ -16066,7 +16079,7 @@ Bestandteile, flüchtige
 Bestrahlung
 14
 Bewilligung
-3, 4, 14, 15, 19, 276, 441
+3, 4, 14, 15, 19, 29, 276, 441
 Bezeichnungen, vereinfachte
 29
 Bier
@@ -16143,11 +16156,11 @@ Butterzopf
 145
 Butterzubereitungen
 64, 66
-225
+224
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Schlagwort
 
@@ -16209,7 +16222,6 @@ Eierlikör
 Eierteigwaren
 Einmachobst
 Eiprodukte
-226
 
 20a
 22, 25, 26
@@ -16241,10 +16253,11 @@ Eiprodukte
 153, 154
 185
 106, 156, 158, 161, 162, 220
+225
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schlagwort
 
@@ -16340,12 +16353,11 @@ Folgenahrung
 Fondue
 Fremdstoffe
 Frischkäse
-
-227
+226
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Schlagwort
 
@@ -16374,7 +16386,7 @@ Fruchtsaft
 272, 274, 323, 326, 357, 366, 376,
 408a, 412, 425, 427
 323, 324
-177, 211, 232, 400g
+177, 209, 211, 232, 400g
 
 Fruchtsaft, konzentrierter
 Fruchtsaft, verdünnter
@@ -16411,7 +16423,6 @@ Gemüsesaft, konzentriert
 Gemüsesaft, verdünnt
 Gentechnologische Erzeugnisse
 Gesundheitsanpreisungen
-228
 
 114, 116, 117, 196,197, 434, 435,
 436
@@ -16439,10 +16450,11 @@ Gesundheitsanpreisungen
 257, 258, 260
 15, 22, 22b, 441
 19, 275c
+227
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schlagwort
 
@@ -16538,11 +16550,12 @@ Halbrahm
 5, 35, 124
 107, 108
 63
-229
+
+228
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Schlagwort
 
@@ -16639,12 +16652,11 @@ Instant-Zichorie
 326
 314
 316
-
-230
+229
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schlagwort
 
@@ -16743,12 +16755,11 @@ Käsesalat
 Käsezubereitungen
 Karottensaft
 Kefir
-
-231
+230
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Schlagwort
 
@@ -16846,12 +16857,11 @@ Lebensmittel, aus Pflanzenproteinen
 372
 20b
 196c
-
-232
+231
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schlagwort
 
@@ -16897,6 +16907,7 @@ Magermilchpulver
 Magermilchschokolade
 Maitrank
 Maiwein
+Maltodextrin
 Maltose
 Malz
 Malzessig
@@ -16904,9 +16915,10 @@ Malzextrakt
 Malzmehl
 Malzzucker
 Mandeln
-Marc
 
 30
+
+232
 
 165, 177
 165, 181
@@ -16937,6 +16949,7 @@ Marc
 335
 376, 377a
 376, 377a
+137a
 213
 139, 142, 315, 361
 434
@@ -16944,17 +16957,16 @@ Marc
 135, 139, 142
 213
 30, 185
-403, 425, 427
-233
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Schlagwort
 
 Artikel
 
+Marc
 Margarine
 Markttest
 Marmelade
@@ -16966,6 +16978,7 @@ Mayonnaise
 Meersalz
 Mehl
 
+403, 425, 427
 67, 106–109, 145, 147
 4
 264, 269, 274
@@ -17011,7 +17024,6 @@ Mehl
 49, 50, 51, 52, 60, 78, 82, 106, 146,
 220, 221, 250, 422
 78
-29, 79, 182
 
 Mehrfachpackungen
 Melassen
@@ -17040,21 +17052,23 @@ Milchglace
 Milchkonfitüre
 Milchprodukte
 Milchproduktepulver
-Milchproteine
-234
+
+233
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schlagwort
 
 Artikel
 
+Milchproteine
 Milchpulver
 Milchrahmbutter
 Milchschokolade
 
+29, 79, 182
 77, 80, 221, 326
 67
 333, 334, 336, 337, 339, 341, 344,
@@ -17066,6 +17080,7 @@ Milchschokolade
 74, 250, 251, 253, 258, 434
 434, 435
 50, 64, 66–68a
+154
 212
 106, 107, 108, 109, 145, 147
 25, 26, 124
@@ -17081,6 +17096,7 @@ Milchschokoladeüberzugsmasse
 Milchserum
 Milchserumessig
 Milchstreichfett
+Milchteigwaren
 Milchzucker
 Minarine
 Mindesthaltbarkeitsdatum
@@ -17103,7 +17119,7 @@ Müllereiprodukte
 434
 78
 133, 134, 140, 141, 146, 150, 152,
-153, 154
+154
 
 Nacherhitzen
 Nahrungsergänzungen
@@ -17126,7 +17142,6 @@ Obstessig
 Obstkonserven
 Obstschaumwein
 Obstspirituose
-Obstwein
 
 25, 28, 185, 187, 194, 315, 427
 408, 425, 426, 427
@@ -17135,23 +17150,22 @@ Obstwein
 194, 195, 220
 379, 380, 381
 408a, 425
-54, 305, 306, 307, 308, 378, 380,
-381, 382, 384, 385, 386, 422, 434,
-435
-235
+
+234
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Schlagwort
 
 Artikel
 
-Obstwein, alkoholfreier
-Obstwein, verdünnter
-Oel
+Obstwein
 
+54, 305, 306, 307, 308, 378, 380,
+381, 382, 384, 385, 386, 422, 434,
+435
 305, 307, 308
 382, 385
 29, 98, 99, 100, 101, 109, 196, 197,
@@ -17165,6 +17179,9 @@ Oel
 15, 22, 22b
 424, 425
 
+Obstwein, alkoholfreier
+Obstwein, verdünnter
+Oel
 Oel, gehärtetes
 Oel, ätherisches
 Oel, kaltgepresstes
@@ -17202,10 +17219,6 @@ Proteine, Hülsenfrüchte
 Pudding
 Pulver zur Herstellung von alkoholfreien
 Getränken
-Pulver zur Herstellung von kohlensaurem
-Wasser
-
-236
 
 17
 138
@@ -17235,15 +17248,21 @@ Wasser
 196c
 150, 151
 254
-294
+
+235
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schlagwort
 
 Artikel
+
+Pulver zur Herstellung von kohlensaurem
+Wasser
+
+294
 
 Quark
 Quellmehl
@@ -17300,9 +17319,6 @@ Schiereier
 Schiller
 Schlagrahm
 Schleuderhonig
-Schmelzbutter
-Schmelzkäse
-Schmelzkäsezubereitungen
 
 3, 20, 20a, 22, 22a, 22b, 29, 30
 114, 115
@@ -17322,9 +17338,6 @@ Schmelzkäsezubereitungen
 366
 63
 204
-67
-60, 61, 62
-61, 62
 
 Rahm, verdickter
 Rahmbonbon
@@ -17339,18 +17352,24 @@ Rohkaffee
 Rohmilch
 Rohstoffe
 
-237
+236
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Schlagwort
 
 Artikel
 
+Schmelzbutter
+Schmelzkäse
+Schmelzkäsezubereitungen
 Schokolade
 
+67
+60, 61, 62
+61, 62
 146, 221, 228, 331, 338, 340, 342,
 343, 345, 346, 347, 348, 349, 351,
 352, 353, 354, 356
@@ -17394,9 +17413,6 @@ Schokolade
 100
 197, 199, 200, 201
 201
-25, 54, 60, 66, 75, 106, 107, 109,
-114, 126, 127, 129, 130, 143, 153,
-196, 258, 357-359, 361-364, 435
 
 Schokolade, gefüllte
 Schokolade, weisse
@@ -17436,51 +17452,22 @@ Speiseöl
 Speiseölmischungen
 Speisepilze
 Speisepilze, wild wachsende
-Speisesalz
 
-238
+237
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schlagwort
 
 Artikel
 
-Speisesalz mit besonderen Zusätzen
-Speisesalzersatz
-Spezialbier
-Spezialbrot
-Spezialgetränke, coffeinhaltig
-Speziallebensmittel
-Spezialmehl
-Spirituose mit Agaven
-Spirituose mit Anis
-Spirituose mit Wacholder
-Spirituosen
+Speisesalz
 
-Stärkemehl
-Stärkesirup
-Stärkezucker
-Steinobst
-Sterilisieren
-Stoffe, essentielle
-Stoffe, flüchtige
-Stoffe, physiologisch nützliche
-Strahlen, ionisierende
-Streichfett
-Streichschmelzkäse
-Streuwürze
-Sulfite
-Sulze
-Suppe
-Süssmost
-Süssrahmbutter
-Süssstoffe
-Süssung
-Süssungsmittel
-
+25, 54, 60, 66, 75, 106, 107, 109,
+114, 126, 127, 129, 130, 143, 153,
+196, 258, 357-359, 361-364, 435
 361, 362
 171
 396
@@ -17523,33 +17510,58 @@ Süssungsmittel
 376, 376a, 377, 400g, 422, 426
 20a, 169, 176, 177, 399
 
-Tafelessig
-Tafelgetränk mit Fruchtsaft
-Tafelgetränk mit Milch
-Tafelgetränk mit Milchprodukten
-
-436
-242
-250
-250
-
+Speisesalz mit besonderen Zusätzen
+Speisesalzersatz
+Spezialbier
+Spezialbrot
+Spezialgetränke, coffeinhaltig
+Speziallebensmittel
+Spezialmehl
+Spirituose mit Agaven
+Spirituose mit Anis
+Spirituose mit Wacholder
+Spirituosen
 Spirituosen, Alkoholgehalt
 Spirituosen, ausländische
 Spirituosenkategorie
 Staatsvertrag
 Starkbier
 Stärke
+Stärkemehl
+Stärkesirup
+Stärkezucker
+Steinobst
+Sterilisieren
+Stoffe, essentielle
+Stoffe, flüchtige
+Stoffe, physiologisch nützliche
+Strahlen, ionisierende
+Streichfett
+Streichschmelzkäse
+Streuwürze
+Sulfite
+Sulze
+Suppe
+Süssmost
+Süssrahmbutter
+Süssstoffe
+Süssung
+Süssungsmittel
 
-239
+238
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Schlagwort
 
 Artikel
 
+Tafelessig
+Tafelgetränk mit Fruchtsaft
+Tafelgetränk mit Milch
+Tafelgetränk mit Milchprodukten
 Tafelgetränk mit Molke
 Tafelgetränk mit Milchserum
 Tafelobst
@@ -17587,6 +17599,10 @@ Tropfbier
 Tropfhonig
 Trüffel(-masse)
 
+436
+242
+250
+250
 250
 250
 185
@@ -17632,26 +17648,21 @@ Ursprungsbezeichnung
 13, 40
 19, 20, 56, 60, 367, 371, 430
 
-Vanillezucker
-Vanillinzucker
-Vegan
-Vegetabil
-
-215
-215
-33
-33
-
-240
+239
 
 817.02
 
-Lebensmittelverordnung
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Schlagwort
 
 Artikel
 
+Vanille
+Vanillezucker
+Vanillinzucker
+Vegan
+Vegetabil
 Vegetarisch
 Verarbeitungshilfsstoffe
 Verbrauchsdatum
@@ -17669,6 +17680,11 @@ Vollrahm
 Vollzugsbehörde, kantonale
 Vorverpackte Lebensmittel
 
+20, 239, 271
+215
+215
+33
+33
 33, 196d
 15, 16, 22, 22b, 54, 75, 118
 25, 26, 27, 124
@@ -17715,11 +17731,6 @@ Wärmebehandlung
 134, 135
 19, 37, 283
 17
-377, 377a
-295
-296–299
-377, 377a
-407, 425, 427
 
 Wasser, kohlensaures
 Wassereis
@@ -17739,27 +17750,31 @@ Weissmehl
 Weizenkleber
 Werbung
 Werkzeuge
-Wermut
-Wermut, alkoholfreier
-Wermut, alkoholfreier, verdünnter
-Wermutwein
-Whisky
-
-241
+240
 
 817.02
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittelverordnung
 
 Schlagwort
 
 Artikel
 
+Wermut
+Wermut, alkoholfreier
+Wermut, alkoholfreier, verdünnter
+Wermutwein
+Whisky
 Wodka
 Wursthüllen
 Würze
 Würzmischung
 
+377, 377a
+295
+296–299
+377, 377a
+407, 425, 427
 416, 425
 124
 126, 129, 130, 131, 171, 309, 394,
@@ -17826,97 +17841,143 @@ Zutaten, zusammengesetzte
 Zwetschgenbrand
 Zwischenprodukte
 
+241
+
+817.02
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+Inhaltsverzeichnis
+1. Titel: Allgemeine Bestimmungen
+1. Kapitel: Geltungsbereich und Anforderungen an
+Lebensmittel
+Geltungsbereich ............................................................................. Art. 1
+Allgemeine Anforderungen ........................................................... Art. 2
+Zulässige Lebensmittel .................................................................. Art. 3
+Markttests ...................................................................................... Art. 4
+Rohstoffe, Zwischenprodukte und Halbfabrikate.......................... Art. 5
+Zusatz von essentiellen oder physiologisch nützlichen
+Stoffen zu Lebensmitteln............................................................... Art. 6
+
+2. Kapitel: Stoffe und Mikroorganismen
+Inhaltsstoffe ................................................................................... Art. 7
+Zusatzstoffe.................................................................................... Art. 8
+Fremdstoffe.................................................................................... Art. 9
+Mikroorganismen......................................................................... Art. 10
+
+3. Kapitel: Verfahren zur Herstellung und Behandlung
+von Lebensmitteln
+Tiefkühlung.................................................................................. Art. 11
+Kühlung ....................................................................................... Art. 12
+Thermisation, Wärmebehandlung................................................ Art. 13
+Andere physikalische Behandlungen........................................... Art. 14
+Gentechnisch veränderte Organismen und daraus gewonnene Erzeugnisse ......................................................................... Art. 15
+Verarbeitungshilfsstoffe .............................................................. Art. 16
+
+4. Kapitel: Hygienebestimmungen
+Hygiene........................................................................................ Art. 17
+Kranke Personen im Umgang mit Lebensmitteln........................ Art. 18
+
+5. Kapitel: Angaben über Lebensmittel (Kennzeichnung)
+1. Abschnitt: Allgemeine Bestimmungen
+Täuschungsverbot ........................................................................ Art. 19
+Sachbezeichnung ......................................................................... Art. 20
+Mengenmässige Angaben von Zutaten...................................... Art. 20a
+Aromatisierte Lebensmittel ....................................................... Art. 20b
+Kennzeichnung der Lebensmittel ................................................ Art. 21
+Angaben bei vorverpackten Lebensmitteln ................................. Art. 22
 242
 
 Lebensmittelverordnung
 
 817.02
 
-Inhaltsverzeichnis
-1. Titel: Allgemeine Bestimmungen
-1. Kapitel: Geltungsbereich und Anforderungen an
-Lebensmittel
-Geltungsbereich ..............................................................................Art. 1
-Allgemeine Anforderungen ............................................................Art. 2
-Zulässige Lebensmittel ...................................................................Art. 3
-Markttests .......................................................................................Art. 4
-Rohstoffe, Zwischenprodukte und Halbfabrikate...........................Art. 5
-Zusatz von essentiellen oder physiologisch nützlichen
-Stoffen zu Lebensmitteln................................................................Art. 6
+Produktionsland ..........................................................................Art. 22a
+Gentechnisch veränderte Organismen und daraus gewonnene Erzeugnisse ........................................................................Art. 22b
+Süsse alkoholhaltige Getränke ...................................................Art. 22c
+Angaben bei offen angebotenen Lebensmitteln ...........................Art. 23
+......................................................................................................Art. 24
 
-2. Kapitel: Stoffe und Mikroorganismen
-Inhaltsstoffe ....................................................................................Art. 7
-Zusatzstoffe ....................................................................................Art. 8
-Fremdstoffe.....................................................................................Art. 9
-Mikroorganismen .........................................................................Art. 10
+2. Abschnitt: Datierung
+Mindesthaltbarkeitsdatum, Verbrauchsdatum ..............................Art. 25
+Angabe der Datierung...................................................................Art. 26
 
-3. Kapitel: Verfahren zur Herstellung und Behandlung
-von Lebensmitteln
-Tiefkühlung ..................................................................................Art. 11
-Kühlung ........................................................................................Art. 12
-Thermisation, Wärmebehandlung ................................................Art. 13
-Andere physikalische Behandlungen ...........................................Art. 14
-Gentechnisch veränderte Organismen und daraus gewonnene Erzeugnisse ..........................................................................Art. 15
-Verarbeitungshilfsstoffe ...............................................................Art. 16
+3. Abschnitt: Warenlos
+......................................................................................................Art. 27
 
-4. Kapitel: Hygienebestimmungen
-Hygiene.........................................................................................Art. 17
-Kranke Personen im Umgang mit Lebensmitteln.........................Art. 18
+4. Abschnitt: Deklaration der Zusammensetzung von
+Lebensmitteln
+Verzeichnis der Zutaten................................................................Art. 28
+Deklaration der Zutaten ................................................................Art. 29
+Deklaration der zusammengesetzten Zutaten ...............................Art. 30
+Deklaration von unbeabsichtigten Vermischungen....................Art. 30a
+Deklaration von Wasser und flüchtigen Stoffen...........................Art. 31
+Deklaration von konzentrierten und getrockneten Zutaten ..........Art. 32
+«vegetarisch», «vegetabil» ...........................................................Art. 33
+......................................................................................................Art. 34
+Deklaration der Zwischenprodukte und Halbfabrikate ................Art. 35
 
-5. Kapitel: Angaben über Lebensmittel (Kennzeichnung)
-1. Abschnitt: Allgemeine Bestimmungen
-Täuschungsverbot.........................................................................Art. 19
-Sachbezeichnung ..........................................................................Art. 20
-Mengenmässige Angaben von Zutaten ......................................Art. 20a
-Aromatisierte Lebensmittel ........................................................Art. 20b
-Kennzeichnung der Lebensmittel .................................................Art. 21
-Angaben bei vorverpackten Lebensmitteln ..................................Art. 22
+5. Abschnitt: Nährwertkennzeichnung
+......................................................................................................Art. 36
+
+6. Kapitel: Gemeinsame Bestimmungen über alkoholische
+Getränke
+Werbung für alkoholische Getränke.............................................Art. 37
+Abgabe alkoholischer Getränke .................................................Art. 37a
+
+7. Kapitel: Meldewesen
+....................................................................................................Art. 37b
+
+2. Titel: Besondere Bestimmungen
+1. Kapitel: Milch
+1. Abschnitt: Definitionen
+......................................................................................................Art. 38
+
 243
 
 817.02
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Produktionsland ......................................................................... Art. 22a
-Gentechnisch veränderte Organismen und daraus gewonnene Erzeugnisse ....................................................................... Art. 22b
-Süsse alkoholhaltige Getränke....................................................Art. 22c
-Angaben bei offen angebotenen Lebensmitteln .......................... Art. 23
-..................................................................................................... Art. 24
+2. Abschnitt: Mindestanforderungen und Zusammensetzungsmerkmale
+Rohmilch...................................................................................... Art. 39
+Genussfertige Milch, Behandlungen ........................................... Art. 40
+Nachbehandlung von wärmebehandelter Milch .......................... Art. 41
+Abgabe genussfertiger Milch....................................................... Art. 42
+Zulässige Fettgehaltsstufen genussfertiger Milch ....................... Art. 43
+Mindestanforderungen an Vollmilch ........................................... Art. 44
+Zulässige Gehaltsveränderungen ................................................. Art. 45
 
-2. Abschnitt: Datierung
-Mindesthaltbarkeitsdatum, Verbrauchsdatum ............................. Art. 25
-Angabe der Datierung.................................................................. Art. 26
+3. Abschnitt: Kennzeichnung
+Sachbezeichnungen für Milch ..................................................... Art. 46
+Rohmilch...................................................................................... Art. 47
+Genussfertige Milch..................................................................... Art. 48
 
-3. Abschnitt: Warenlos
-..................................................................................................... Art. 27
+2. Kapitel: Milchprodukte
+1. Abschnitt: Allgemeine Anforderungen
+Definition..................................................................................... Art. 49
+Wärmebehandlung....................................................................... Art. 50
+Kennzeichnung ............................................................................ Art. 51
+Milchprodukte mit milchfremden Zutaten................................... Art. 52
 
-4. Abschnitt: Deklaration der Zusammensetzung von
-Lebensmitteln
-Verzeichnis der Zutaten ............................................................... Art. 28
-Deklaration der Zutaten ............................................................... Art. 29
-Deklaration der zusammengesetzten Zutaten .............................. Art. 30
-Deklaration von unbeabsichtigten Vermischungen ................... Art. 30a
-Deklaration von Wasser und flüchtigen Stoffen.......................... Art. 31
-Deklaration von konzentrierten und getrockneten Zutaten ......... Art. 32
-«vegetarisch», «vegetabil» .......................................................... Art. 33
-..................................................................................................... Art. 34
-Deklaration der Zwischenprodukte und Halbfabrikate................ Art. 35
+2. Abschnitt: Käse
+Definitionen ................................................................................. Art. 53
+Verarbeitungshilfsstoffe und Verfahren ...................................... Art. 54
+Fettgehalts- und Festigkeitsstufen ............................................... Art. 55
+Kennzeichnung ............................................................................ Art. 56
+Übrige Bestimmungen ............................................................... Art. 56a
 
-5. Abschnitt: Nährwertkennzeichnung
-..................................................................................................... Art. 36
+3. Abschnitt: Käseerzeugnisse
+Geriebener Käse und Käsemischungen ....................................... Art. 57
+Käsezubereitungen....................................................................... Art. 58
+Fertig-Fondue, Käse-Chips.......................................................... Art. 59
+Schmelzkäse und Streichschmelzkäse ......................................... Art. 60
+Schmelzkäsezubereitungen.......................................................... Art. 61
+Kennzeichnung von Schmelzkäse, Streichschmelzkäse und
+Schmelzkäsezubereitungen.......................................................... Art. 62
 
-6. Kapitel: Gemeinsame Bestimmungen über alkoholische
-Getränke
-Werbung für alkoholische Getränke ............................................ Art. 37
-Abgabe alkoholischer Getränke................................................. Art. 37a
-
-7. Kapitel: Meldewesen
-................................................................................................... Art. 37b
-
-2. Titel: Besondere Bestimmungen
-1. Kapitel: Milch
-1. Abschnitt: Definitionen
-..................................................................................................... Art. 38
+4. Abschnitt: Rahm
+..................................................................................................... Art. 63
 
 244
 
@@ -17924,45 +17985,45 @@ Lebensmittelverordnung
 
 817.02
 
-2. Abschnitt: Mindestanforderungen und Zusammensetzungsmerkmale
-Rohmilch ......................................................................................Art. 39
-Genussfertige Milch, Behandlungen ............................................Art. 40
-Nachbehandlung von wärmebehandelter Milch ...........................Art. 41
-Abgabe genussfertiger Milch .......................................................Art. 42
-Zulässige Fettgehaltsstufen genussfertiger Milch ........................Art. 43
-Mindestanforderungen an Vollmilch............................................Art. 44
-Zulässige Gehaltsveränderungen..................................................Art. 45
+5. Abschnitt: Butter, Butterprodukte, Butterzubereitungen, Milchstreichfette
+Definitionen ..................................................................................Art. 64
+Süssrahmbutter und gesäuerte Butter ...........................................Art. 65
+Mindestanforderungen und Zusammensetzungsmerkmale ..........Art. 66
+Sachbezeichnungen ......................................................................Art. 67
+Übrige Kennzeichnungen .............................................................Art. 68
+Lagerung.....................................................................................Art. 68a
 
-3. Abschnitt: Kennzeichnung
-Sachbezeichnungen für Milch ......................................................Art. 46
-Rohmilch ......................................................................................Art. 47
-Genussfertige Milch .....................................................................Art. 48
+6. Abschnitt: Sauermilch, gesäuerte Milch, Joghurt,
+Kefir, Buttermilch
+Sauermilch, gesäuerte Milch ........................................................Art. 69
+Joghurt ..........................................................................................Art. 70
+Kefir..............................................................................................Art. 71
+Buttermilch, saure Buttermilch ....................................................Art. 72
 
-2. Kapitel: Milchprodukte
-1. Abschnitt: Allgemeine Anforderungen
-Definition......................................................................................Art. 49
-Wärmebehandlung........................................................................Art. 50
-Kennzeichnung .............................................................................Art. 51
-Milchprodukte mit milchfremden Zutaten ...................................Art. 52
+7. Abschnitt: Molke, Milchserum
+Molke............................................................................................Art. 73
+Milchserum...................................................................................Art. 74
 
-2. Abschnitt: Käse
-Definitionen ..................................................................................Art. 53
-Verarbeitungshilfsstoffe und Verfahren .......................................Art. 54
-Fettgehalts- und Festigkeitsstufen ................................................Art. 55
-Kennzeichnung .............................................................................Art. 56
-Übrige Bestimmungen................................................................Art. 56a
+8. Abschnitt: Ziger
+Ziger .............................................................................................Art. 75
 
-3. Abschnitt: Käseerzeugnisse
-Geriebener Käse und Käsemischungen ........................................Art. 57
-Käsezubereitungen .......................................................................Art. 58
-Fertig-Fondue, Käse-Chips...........................................................Art. 59
-Schmelzkäse und Streichschmelzkäse..........................................Art. 60
-Schmelzkäsezubereitungen...........................................................Art. 61
-Kennzeichnung von Schmelzkäse, Streichschmelzkäse und
-Schmelzkäsezubereitungen...........................................................Art. 62
+9. Abschnitt: Konzentrierte Milch, Milchpulver,
+Milchproduktepulver, Milchprotein
+Konzentrierte Milch......................................................................Art. 76
+Milchpulver ..................................................................................Art. 77
+Milchproduktepulver ....................................................................Art. 78
+Milchprotein .................................................................................Art. 79
+Kennzeichnung .............................................................................Art. 80
 
-4. Abschnitt: Rahm
-......................................................................................................Art. 63
+...
+......................................................................................................Art. 81
+
+3. Kapitel: Milch und Milchprodukte anderer Säugetierarten
+......................................................................................................Art. 82
+................................................................................................Art. 83–92
+
+4. Kapitel: ...
+................................................................................................Art. 93–97
 
 245
 
@@ -17970,140 +18031,142 @@ Schmelzkäsezubereitungen.......................................................
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-5. Abschnitt: Butter, Butterprodukte, Butterzubereitungen, Milchstreichfette
-Definitionen ................................................................................. Art. 64
-Süssrahmbutter und gesäuerte Butter .......................................... Art. 65
-Mindestanforderungen und Zusammensetzungsmerkmale ......... Art. 66
-Sachbezeichnungen...................................................................... Art. 67
-Übrige Kennzeichnungen ............................................................ Art. 68
-Lagerung .................................................................................... Art. 68a
+5. Kapitel: Speiseöl, Speisefett
+1. Abschnitt: Speiseöl
+Definitionen ................................................................................. Art. 98
+Mindestanforderungen und Zusammensetzungsmerkmale ......... Art. 99
+Sachbezeichnung ....................................................................... Art. 100
+Übrige Kennzeichnung .............................................................. Art. 101
 
-6. Abschnitt: Sauermilch, gesäuerte Milch, Joghurt,
-Kefir, Buttermilch
-Sauermilch, gesäuerte Milch ....................................................... Art. 69
-Joghurt ......................................................................................... Art. 70
-Kefir............................................................................................. Art. 71
-Buttermilch, saure Buttermilch.................................................... Art. 72
+2. Abschnitt: Speisefett
+Definition................................................................................... Art. 102
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 103
+Sachbezeichnung ....................................................................... Art. 104
+Übrige Kennzeichnung .............................................................. Art. 105
 
-7. Abschnitt: Molke, Milchserum
-Molke........................................................................................... Art. 73
-Milchserum .................................................................................. Art. 74
+6. Kapitel: Margarine, Minarine, Streichfett
+Definition................................................................................... Art. 106
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 107
+Sachbezeichnung ....................................................................... Art. 108
+Übrige Kennzeichnung .............................................................. Art. 109
+........................................................................................... Art. 110–113
 
-8. Abschnitt: Ziger
-Ziger............................................................................................. Art. 75
+7. Kapitel: Mayonnaise, Salatsauce
+1. Abschnitt: Mayonnaise, Salatmayonnaise
+Definition................................................................................... Art. 114
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 115
 
-9. Abschnitt: Konzentrierte Milch, Milchpulver,
-Milchproduktepulver, Milchprotein
-Konzentrierte Milch..................................................................... Art. 76
-Milchpulver.................................................................................. Art. 77
-Milchproduktepulver ................................................................... Art. 78
-Milchprotein ................................................................................ Art. 79
-Kennzeichnung ............................................................................ Art. 80
+2. Abschnitt: Salatsauce
+Definition................................................................................... Art. 116
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 117
 
-...
-..................................................................................................... Art. 81
+8. Kapitel: Fleisch, Fleischerzeugnisse
+1. Abschnitt: Definitionen
+Fleisch........................................................................................ Art. 118
+Fleischerzeugnisse ..................................................................... Art. 119
+................................................................................................... Art. 120
 
-3. Kapitel: Milch und Milchprodukte anderer Säugetierarten
-..................................................................................................... Art. 82
-............................................................................................... Art. 83–92
+2. Abschnitt: Ausgangsprodukte
+Zugelassene Tierarten ................................................................ Art. 121
+Ungeeignete Tierkörperteile ...................................................... Art. 122
 
-4. Kapitel: ...
-............................................................................................... Art. 93–97
-
+3. Abschnitt: Kennzeichnung von Fleisch und Fleischerzeugnissen
+Sachbezeichnung ....................................................................... Art. 123
+Übrige Kennzeichnung .............................................................. Art. 124
 246
 
 Lebensmittelverordnung
 
 817.02
 
-5. Kapitel: Speiseöl, Speisefett
-1. Abschnitt: Speiseöl
-Definitionen ..................................................................................Art. 98
-Mindestanforderungen und Zusammensetzungsmerkmale ..........Art. 99
-Sachbezeichnung ........................................................................Art. 100
-Übrige Kennzeichnung ...............................................................Art. 101
+4. Abschnitt: Verarbeitung, Behandlung und
+Aufbewahrung
+... .................................................................................................Art. 125
 
-2. Abschnitt: Speisefett
-Definition....................................................................................Art. 102
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 103
-Sachbezeichnung ........................................................................Art. 104
-Übrige Kennzeichnung ...............................................................Art. 105
+9. Kapitel: Fleischextrakt, Fleischbouillon und consommée, Sulze, Speisegelatine
+Definitionen ................................................................................Art. 126
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 127
+Kennzeichnung ...........................................................................Art. 128
 
-6. Kapitel: Margarine, Minarine, Streichfett
-Definition....................................................................................Art. 106
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 107
-Sachbezeichnung ........................................................................Art. 108
-Übrige Kennzeichnung ...............................................................Art. 109
-............................................................................................Art. 110–113
+10. Kapitel: Würze, Bouillon, Suppe, Sauce
+Definitionen ................................................................................Art. 129
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 130
+Kennzeichnung ...........................................................................Art. 131
 
-7. Kapitel: Mayonnaise, Salatsauce
-1. Abschnitt: Mayonnaise, Salatmayonnaise
-Definition....................................................................................Art. 114
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 115
-
-2. Abschnitt: Salatsauce
-Definition....................................................................................Art. 116
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 117
-
-8. Kapitel: Fleisch, Fleischerzeugnisse
+11. Kapitel: Getreide, Hülsenfrüchte, Müllereiprodukte
 1. Abschnitt: Definitionen
-Fleisch.........................................................................................Art. 118
-Fleischerzeugnisse ......................................................................Art. 119
-....................................................................................................Art. 120
+Getreide (Cerealien) ...................................................................Art. 132
+Hülsenfrüchte .............................................................................Art. 133
+Müllereiprodukte ........................................................................Art. 134
+Normalmehl ................................................................................Art. 135
+Spezialmehl ................................................................................Art. 136
+Stärke ..........................................................................................Art. 137
+Maltodextrin .............................................................................Art. 137a
+Paniermehl ..................................................................................Art. 138
+Malz, Malzmehl, Malzextrakt ....................................................Art. 139
 
-2. Abschnitt: Ausgangsprodukte
-Zugelassene Tierarten.................................................................Art. 121
-Ungeeignete Tierkörperteile .......................................................Art. 122
+2. Abschnitt: Mindestanforderungen und Zusammensetzungsmerkmale
+....................................................................................................Art. 140
 
-3. Abschnitt: Kennzeichnung von Fleisch und Fleischerzeugnissen
-Sachbezeichnung ........................................................................Art. 123
-Übrige Kennzeichnung ...............................................................Art. 124
+3. Abschnitt: Behandlungsverfahren
+....................................................................................................Art. 141
+
+4. Abschnitt: Kennzeichnung
+....................................................................................................Art. 142
+
+12. Kapitel: Brot, Back- und Dauerbackwaren
+1. Abschnitt: Brot
+Definitionen ................................................................................Art. 143
+Zusammensetzungsmerkmale.....................................................Art. 144
+Sachbezeichnung ........................................................................Art. 145
+Übrige Kennzeichnung .............................................................Art. 145a
 247
 
 817.02
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-4. Abschnitt: Verarbeitung, Behandlung und
-Aufbewahrung
-... ................................................................................................ Art. 125
+2. Abschnitt: Back- und Dauerbackwaren
+Definitionen ............................................................................... Art. 146
+Sachbezeichnung ....................................................................... Art. 147
+Übrige Kennzeichnung ............................................................ Art. 147a
 
-9. Kapitel: Fleischextrakt, Fleischbouillon und consommée, Sulze, Speisegelatine
-Definitionen ............................................................................... Art. 126
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 127
-Kennzeichnung .......................................................................... Art. 128
+13. Kapitel: Backhefe
+Definitionen ............................................................................... Art. 148
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 149
 
-10. Kapitel: Würze, Bouillon, Suppe, Sauce
-Definitionen ............................................................................... Art. 129
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 130
-Kennzeichnung .......................................................................... Art. 131
+14. Kapitel: Pudding, Crème
+Pudding und Crème ................................................................... Art. 150
+Pudding- und Crèmepulver........................................................ Art. 151
 
-11. Kapitel: Getreide, Hülsenfrüchte, Müllereiprodukte
+15. Kapitel: Teigwaren
+Definition................................................................................... Art. 152
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 153
+Sachbezeichnung ....................................................................... Art. 154
+
+16. Kapitel: Eier, Eiprodukte
 1. Abschnitt: Definitionen
-Getreide (Cerealien)................................................................... Art. 132
-Hülsenfrüchte............................................................................. Art. 133
-Müllereiprodukte ....................................................................... Art. 134
-Normalmehl ............................................................................... Art. 135
-Spezialmehl................................................................................ Art. 136
-Stärke ......................................................................................... Art. 137
-Paniermehl ................................................................................. Art. 138
-Malz, Malzmehl, Malzextrakt.................................................... Art. 139
+Eier............................................................................................. Art. 155
+Eiprodukte.................................................................................. Art. 156
 
-2. Abschnitt: Mindestanforderungen und Zusammensetzungsmerkmale
-................................................................................................... Art. 140
+2. Abschnitt: Hühnereier
+Mindestanforderungen ............................................................... Art. 157
+Eier mit Mängeln ....................................................................... Art. 158
+Lagerung .................................................................................... Art. 159
+Kennzeichnung .......................................................................... Art. 160
 
-3. Abschnitt: Behandlungsverfahren
-................................................................................................... Art. 141
+3. Abschnitt: Eiprodukte
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 161
+Kennzeichnung .......................................................................... Art. 162
 
-4. Abschnitt: Kennzeichnung
-................................................................................................... Art. 142
+4. Abschnitt: Besondere Bestimmungen
+Eier, die nicht von Hühnern stammen ....................................... Art. 163
+Zulässige Farbstoffe................................................................... Art. 164
 
-12. Kapitel: Brot, Back- und Dauerbackwaren
-1. Abschnitt: Brot
-Definitionen ............................................................................... Art. 143
-Zusammensetzungsmerkmale.................................................... Art. 144
-Sachbezeichnung ....................................................................... Art. 145
-Übrige Kennzeichnung ............................................................ Art. 145a
+17. Kapitel: Speziallebensmittel
+1. Abschnitt: Allgemeine Bestimmungen
+Definition................................................................................... Art. 165
+Allgemeine Anforderungen ....................................................... Art. 166
 
 248
 
@@ -18111,47 +18174,46 @@ Lebensmittelverordnung
 
 817.02
 
-2. Abschnitt: Back- und Dauerbackwaren
-Definitionen ................................................................................Art. 146
-Sachbezeichnung ........................................................................Art. 147
-Übrige Kennzeichnung .............................................................Art. 147a
+Anpreisungen..............................................................................Art. 167
+....................................................................................................Art. 168
+Kennzeichnung ...........................................................................Art. 169
 
-13. Kapitel: Backhefe
-Definitionen ................................................................................Art. 148
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 149
+2. Abschnitt: Besondere Bestimmungen
+Lactosearme und lactosefreie Lebensmittel ...............................Art. 170
+Natriumarme und streng natriumarme Lebensmittel,
+Speisesalzersatz ..........................................................................Art. 171
+Eiweissarme Lebensmittel..........................................................Art. 172
+Glutenfreie Lebensmittel ............................................................Art. 173
+Energieverminderte und energiearme Lebensmittel...................Art. 174
+Kohlenhydratverminderte Lebensmittel .....................................Art. 175
+Zuckerfreie Lebensmittel............................................................Art. 176
+Für Diabetiker verwendbare Lebensmittel .................................Art. 177
+....................................................................................................Art. 178
+Eiweissangereicherte Lebensmittel ............................................Art. 179
+Nahrungsfaserreiche (ballaststoffreiche) Lebensmittel ..............Art. 180
+Lebensmittel für eine gewichtskontrollierende Ernährung ........Art. 181
+Säuglingsanfangsnahrung und Folgenahrung.............................Art. 182
+Getreidebeikost und andere Beikost für Säuglinge und
+Kleinkinder .................................................................................Art. 183
+Nahrungsmittel für Personen mit erhöhtem Energie- oder
+Nährstoffbedarf (Ergänzungsnahrung) .......................................Art. 184
+Malzextrakthaltige Nahrungsmittel ..........................................Art. 184a
+Nahrungsergänzungen ..............................................................Art. 184b
+Coffeinhaltige Spezialgetränke.................................................Art. 184c
 
-14. Kapitel: Pudding, Crème
-Pudding und Crème ....................................................................Art. 150
-Pudding- und Crèmepulver.........................................................Art. 151
+18. Kapitel: Obst, Gemüse
+1. Abschnitt: Obst
+Definitionen ................................................................................Art. 185
+Sachbezeichnung ........................................................................Art. 186
+Fehlertoleranzen .........................................................................Art. 187
 
-15. Kapitel: Teigwaren
-Definition....................................................................................Art. 152
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 153
-Sachbezeichnung ........................................................................Art. 154
-
-16. Kapitel: Eier, Eiprodukte
-1. Abschnitt: Definitionen
-Eier .............................................................................................Art. 155
-Eiprodukte ..................................................................................Art. 156
-
-2. Abschnitt: Hühnereier
-Mindestanforderungen................................................................Art. 157
-Eier mit Mängeln ........................................................................Art. 158
-Lagerung.....................................................................................Art. 159
-Kennzeichnung ...........................................................................Art. 160
-
-3. Abschnitt: Eiprodukte
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 161
-Kennzeichnung ...........................................................................Art. 162
-
-4. Abschnitt: Besondere Bestimmungen
-Eier, die nicht von Hühnern stammen ........................................Art. 163
-Zulässige Farbstoffe ...................................................................Art. 164
-
-17. Kapitel: Speziallebensmittel
-1. Abschnitt: Allgemeine Bestimmungen
-Definition....................................................................................Art. 165
-Allgemeine Anforderungen ........................................................Art. 166
+2. Abschnitt: Gemüse
+Definition....................................................................................Art. 188
+Mindestanforderungen................................................................Art. 189
+Sachbezeichnung ........................................................................Art. 190
+Lagerung, Transport, Abgabe.....................................................Art. 191
+Fehlertoleranzen .........................................................................Art. 192
+Beschweren mit Wasser .............................................................Art. 193
 
 249
 
@@ -18159,46 +18221,45 @@ Allgemeine Anforderungen .......................................................
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anpreisungen............................................................................. Art. 167
-................................................................................................... Art. 168
-Kennzeichnung .......................................................................... Art. 169
+3. Abschnitt: Obst- und Gemüsekonserven
+Definitionen ............................................................................... Art. 194
+Zulässige Verfahren, Aufbewahrung......................................... Art. 195
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 196
 
-2. Abschnitt: Besondere Bestimmungen
-Lactosearme und lactosefreie Lebensmittel............................... Art. 170
-Natriumarme und streng natriumarme Lebensmittel,
-Speisesalzersatz ......................................................................... Art. 171
-Eiweissarme Lebensmittel ......................................................... Art. 172
-Glutenfreie Lebensmittel ........................................................... Art. 173
-Energieverminderte und energiearme Lebensmittel .................. Art. 174
-Kohlenhydratverminderte Lebensmittel .................................... Art. 175
-Zuckerfreie Lebensmittel........................................................... Art. 176
-Für Diabetiker verwendbare Lebensmittel ................................ Art. 177
-................................................................................................... Art. 178
-Eiweissangereicherte Lebensmittel ........................................... Art. 179
-Nahrungsfaserreiche (ballaststoffreiche) Lebensmittel ............. Art. 180
-Lebensmittel für eine gewichtskontrollierende Ernährung........ Art. 181
-Säuglingsanfangsnahrung und Folgenahrung............................ Art. 182
-Getreidebeikost und andere Beikost für Säuglinge und
-Kleinkinder ................................................................................ Art. 183
-Nahrungsmittel für Personen mit erhöhtem Energie- oder
-Nährstoffbedarf (Ergänzungsnahrung) ...................................... Art. 184
-Malzextrakthaltige Nahrungsmittel ......................................... Art. 184a
-Nahrungsergänzungen ............................................................. Art. 184b
-Coffeinhaltige Spezialgetränke.................................................Art. 184c
+18a. Kapitel: Tofu, Sojadrink, Tempeh und andere
+Produkte aus Pflanzenproteinen
+1. Abschnitt: Tofu, Sojadrink, Tempeh
+Definitionen ............................................................................. Art. 196a
+Koagulierungsmittel ................................................................ Art. 196b
 
-18. Kapitel: Obst, Gemüse
-1. Abschnitt: Obst
-Definitionen ............................................................................... Art. 185
-Sachbezeichnung ....................................................................... Art. 186
-Fehlertoleranzen ........................................................................ Art. 187
+2. Abschnitt: Andere Produkte aus Pflanzenproteinen
+Definition..................................................................................Art. 196c
+Sachbezeichnung ..................................................................... Art. 196d
 
-2. Abschnitt: Gemüse
-Definition................................................................................... Art. 188
-Mindestanforderungen ............................................................... Art. 189
-Sachbezeichnung ....................................................................... Art. 190
-Lagerung, Transport, Abgabe .................................................... Art. 191
-Fehlertoleranzen ........................................................................ Art. 192
-Beschweren mit Wasser............................................................. Art. 193
+19. Kapitel: Speisepilze
+Definitionen ............................................................................... Art. 197
+................................................................................................... Art. 198
+Sachbezeichnung ....................................................................... Art. 199
+Übrige Kennzeichnung .............................................................. Art. 200
+Ausführungsbestimmungen ....................................................... Art. 201
+
+20. Kapitel: Honig, Melasse, Gelée royale, Blütenpollen
+1. Abschnitt: Honig
+Definition................................................................................... Art. 202
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 203
+Sachbezeichnung ....................................................................... Art. 204
+
+2. Abschnitt: Melasse
+Definition................................................................................... Art. 205
+Sachbezeichnung ....................................................................... Art. 206
+
+3. Abschnitt: Gelée royale
+Definition................................................................................. Art. 206a
+Sachbezeichnung ..................................................................... Art. 206b
+Mindestanforderungen und Zusammensetzungsmerkmale ......Art. 206c
+
+4. Abschnitt: Blütenpollen
+................................................................................................. Art. 206d
 
 250
 
@@ -18206,45 +18267,45 @@ Lebensmittelverordnung
 
 817.02
 
-3. Abschnitt: Obst- und Gemüsekonserven
-Definitionen ................................................................................Art. 194
-Zulässige Verfahren, Aufbewahrung..........................................Art. 195
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 196
+21. Kapitel: Zuckerarten
+1. Abschnitt: Definitionen, Mindestanforderungen und
+Zusammensetzungsmerkmale
+Zuckerarten...............................................................................Art. 206e
+Zucker.........................................................................................Art. 207
+Invertflüssigzucker und Invertzuckersirup .................................Art. 208
+Glucosesirup, Glucose-Fructosesirup, FructoseGlucosesirup und getrockneter Glucosesirup, getrockneter
+Glucose-Fructosesirup, getrockneter FructoseGlucosesirup ...............................................................................Art. 209
+Traubenzucker (Glucose oder Dextrose)....................................Art. 210
+Fruchtzucker (Fructose)..............................................................Art. 211
+Milchzucker (Lactose)................................................................Art. 212
+Malzzucker (Maltose).................................................................Art. 213
+Gelierzucker ...............................................................................Art. 214
+Vanillezucker, Vanillinzucker ....................................................Art. 215
+Karamelisierter Zucker (Caramelzucker) .................................Art. 215a
 
-18a. Kapitel: Tofu, Sojadrink, Tempeh und andere
-Produkte aus Pflanzenproteinen
-1. Abschnitt: Tofu, Sojadrink, Tempeh
-Definitionen ..............................................................................Art. 196a
-Koagulierungsmittel .................................................................Art. 196b
+2. Abschnitt: Kennzeichnung
+....................................................................................................Art. 216
 
-2. Abschnitt: Andere Produkte aus Pflanzenproteinen
-Definition..................................................................................Art. 196c
-Sachbezeichnung ......................................................................Art. 196d
+3. Abschnitt: Zuckerarten in tablettierter Form
+....................................................................................................Art. 217
 
-19. Kapitel: Speisepilze
-Definitionen ................................................................................Art. 197
-....................................................................................................Art. 198
-Sachbezeichnung ........................................................................Art. 199
-Übrige Kennzeichnung ...............................................................Art. 200
-Ausführungsbestimmungen ........................................................Art. 201
+22. Kapitel: Konditorei- und Zuckerwaren
+Definition....................................................................................Art. 218
+Mindestanforderungen und Zusammensetzungsmerkmale ......Art. 218a
+Sachbezeichnung ........................................................................Art. 219
+Übrige Kennzeichnung .............................................................Art. 219a
 
-20. Kapitel: Honig, Melasse, Gelée royale, Blütenpollen
-1. Abschnitt: Honig
-Definition....................................................................................Art. 202
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 203
-Sachbezeichnung ........................................................................Art. 204
-
-2. Abschnitt: Melasse
-Definition....................................................................................Art. 205
-Sachbezeichnung ........................................................................Art. 206
-
-3. Abschnitt: Gelée royale
-Definition..................................................................................Art. 206a
-Sachbezeichnung ......................................................................Art. 206b
-Mindestanforderungen und Zusammensetzungsmerkmale ......Art. 206c
-
-4. Abschnitt: Blütenpollen
-..................................................................................................Art. 206d
+23. Kapitel: Speiseeis
+1. Abschnitt: Definitionen, Mindestanforderungen und
+Zusammensetzungsmerkmale
+Speiseeis .....................................................................................Art. 220
+Rahmeis ......................................................................................Art. 221
+Doppelrahmeis............................................................................Art. 222
+Milcheis ......................................................................................Art. 223
+Sorbet..........................................................................................Art. 224
+Wassereis ....................................................................................Art. 225
+Glace...........................................................................................Art. 226
+Halbgefrorenes Speiseeis............................................................Art. 227
 
 251
 
@@ -18252,140 +18313,143 @@ Mindestanforderungen und Zusammensetzungsmerkmale ......Art. 206c
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-21. Kapitel: Zuckerarten
-1. Abschnitt: Definitionen, Mindestanforderungen und
-Zusammensetzungsmerkmale
-Zuckerarten ...............................................................................Art. 206e
-Zucker ........................................................................................ Art. 207
-Invertflüssigzucker und Invertzuckersirup ................................ Art. 208
-Glucosesirup (Stärkesirup) und getrockneter Glucosesirup
-(Stärkezucker)............................................................................ Art. 209
-Traubenzucker (Glucose oder Dextrose) ................................... Art. 210
-Fruchtzucker (Fructose)............................................................. Art. 211
-Milchzucker (Lactose) ............................................................... Art. 212
-Malzzucker (Maltose) ................................................................ Art. 213
-Gelierzucker............................................................................... Art. 214
-Vanillezucker, Vanillinzucker ................................................... Art. 215
-Karamelisierter Zucker (Caramelzucker) ................................ Art. 215a
-
-2. Abschnitt: Kennzeichnung
-................................................................................................... Art. 216
-
-3. Abschnitt: Zuckerarten in tablettierter Form
-................................................................................................... Art. 217
-
-22. Kapitel: Konditorei- und Zuckerwaren
-Definition................................................................................... Art. 218
-Mindestanforderungen und Zusammensetzungsmerkmale ..... Art. 218a
-Sachbezeichnung ....................................................................... Art. 219
-Übrige Kennzeichnung ............................................................ Art. 219a
-
-23. Kapitel: Speiseeis
-1. Abschnitt: Definitionen, Mindestanforderungen und
-Zusammensetzungsmerkmale
-Speiseeis .................................................................................... Art. 220
-Rahmeis ..................................................................................... Art. 221
-Doppelrahmeis ........................................................................... Art. 222
-Milcheis ..................................................................................... Art. 223
-Sorbet......................................................................................... Art. 224
-Wassereis ................................................................................... Art. 225
-Glace .......................................................................................... Art. 226
-Halbgefrorenes Speiseeis........................................................... Art. 227
 Speiseeispulver, flüssige Zubereitungen zur Herstellung
 von Speiseeis ............................................................................. Art. 228
+
+2. Abschnitt: Kennzeichnung
+... ................................................................................................ Art. 229
+................................................................................................... Art. 230
+
+24. Kapitel: Fruchtsaft, Fruchtnektar
+1. Abschnitt: Fruchtsaft
+Definitionen ............................................................................... Art. 231
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 232
+Sachbezeichnung ....................................................................... Art. 233
+Übrige Kennzeichnung .............................................................. Art. 234
+
+2. Abschnitt: Fruchtnektar
+Definition................................................................................... Art. 235
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 236
+Sachbezeichnung ....................................................................... Art. 237
+Übrige Kennzeichnung .............................................................. Art. 238
+
+25. Kapitel: Fruchtsirup, Sirup mit Aromen, Tafelgetränk, Limonade, Pulver und Konzentrat zur Herstellung alkoholfreier Getränke
+1. Abschnitt: Fruchtsirup, Sirup mit Aromen
+Definitionen ............................................................................... Art. 239
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 240
+Sachbezeichnung ....................................................................... Art. 241
+
+2. Abschnitt: Tafelgetränk mit Fruchtsaft
+Definition................................................................................... Art. 242
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 243
+Sachbezeichnung ....................................................................... Art. 244
+Übrige Kennzeichnung .............................................................. Art. 245
+
+3. Abschnitt: Limonade
+Definition................................................................................... Art. 246
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 247
+Sachbezeichnung ....................................................................... Art. 248
+Übrige Kennzeichnung .............................................................. Art. 249
+
+4. Abschnitt: Tafelgetränk mit Milch, Molke,
+Milchserum oder anderen Milchprodukten
+Definition................................................................................... Art. 250
+
 252
 
 Lebensmittelverordnung
 
 817.02
 
-2. Abschnitt: Kennzeichnung
-... .................................................................................................Art. 229
-....................................................................................................Art. 230
-
-24. Kapitel: Fruchtsaft, Fruchtnektar
-1. Abschnitt: Fruchtsaft
-Definitionen ................................................................................Art. 231
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 232
-Sachbezeichnung ........................................................................Art. 233
-Übrige Kennzeichnung ...............................................................Art. 234
-
-2. Abschnitt: Fruchtnektar
-Definition....................................................................................Art. 235
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 236
-Sachbezeichnung ........................................................................Art. 237
-Übrige Kennzeichnung ...............................................................Art. 238
-
-25. Kapitel: Fruchtsirup, Sirup mit Aromen, Tafelgetränk, Limonade, Pulver und Konzentrat zur Herstellung alkoholfreier Getränke
-1. Abschnitt: Fruchtsirup, Sirup mit Aromen
-Definitionen ................................................................................Art. 239
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 240
-Sachbezeichnung ........................................................................Art. 241
-
-2. Abschnitt: Tafelgetränk mit Fruchtsaft
-Definition....................................................................................Art. 242
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 243
-Sachbezeichnung ........................................................................Art. 244
-Übrige Kennzeichnung ...............................................................Art. 245
-
-3. Abschnitt: Limonade
-Definition....................................................................................Art. 246
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 247
-Sachbezeichnung ........................................................................Art. 248
-Übrige Kennzeichnung ...............................................................Art. 249
-
-4. Abschnitt: Tafelgetränk mit Milch, Molke,
-Milchserum oder anderen Milchprodukten
-Definition....................................................................................Art. 250
 Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 251
+Sachbezeichnung ........................................................................Art. 252
+Übrige Kennzeichnung ...............................................................Art. 253
 
+5. Abschnitt: Pulver und Konzentrat zur Herstellung
+von alkoholfreien Getränken
+Definition....................................................................................Art. 254
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 255
+Sachbezeichnung ........................................................................Art. 256
+
+26. Kapitel: Gemüsesaft
+Definitionen ................................................................................Art. 257
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 258
+Sachbezeichnung ........................................................................Art. 259
+Übrige Kennzeichnung ...............................................................Art. 260
+
+27. Kapitel: Konfitüre, Gelée, Marmelade,
+Maronencrème, Brotaufstrich
+1. Abschnitt: Definitionen
+Konfitüren und Gelées................................................................Art. 261
+Konfitüre einfach und Konfitüre extra .......................................Art. 262
+Gelée einfach und Gelée extra....................................................Art. 263
+Marmelade, Gelée-Marmelade ...................................................Art. 264
+Maronencrème ............................................................................Art. 265
+Brotaufstrich ...............................................................................Art. 266
+Bäckereimarmelade, Backmarmelade ......................................Art. 266a
+Milchkonfitüre ..........................................................................Art. 266b
+
+2. Abschnitt: Mindestanforderungen und Zusammensetzungsmerkmale
+Konfitüre einfach und Gelée einfach..........................................Art. 267
+Konfitüre extra und Gelée extra .................................................Art. 268
+Marmelade ..................................................................................Art. 269
+Maronencrème ............................................................................Art. 270
+Erlaubte Zutaten .........................................................................Art. 271
+
+3. Abschnitt: Behandlung und Aufbewahrung von
+Ausgangserzeugnissen
+....................................................................................................Art. 272
+
+4. Abschnitt: Kennzeichnung
+Sachbezeichnung ........................................................................Art. 273
+Übrige Kennzeichnung ...............................................................Art. 274
 253
 
 817.02
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Sachbezeichnung ....................................................................... Art. 252
-Übrige Kennzeichnung .............................................................. Art. 253
+28. Kapitel: Trinkwasser, Quellwasser, natürliches und
+künstliches Mineralwasser, kohlensaures Wasser
+1. Abschnitt: Trinkwasser
+Definition................................................................................... Art. 275
+Mindestanforderungen ............................................................. Art. 275a
+Eis, Wasserdampf .................................................................... Art. 275b
+Kennzeichnung .........................................................................Art. 275c
+Information .............................................................................. Art. 275d
+Anlagen, Mittel und Verfahren für Trinkwasser ....................... Art. 276
 
-5. Abschnitt: Pulver und Konzentrat zur Herstellung
-von alkoholfreien Getränken
-Definition................................................................................... Art. 254
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 255
-Sachbezeichnung ....................................................................... Art. 256
+2. Abschnitt:Quellwasser
+Definition................................................................................... Art. 277
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 278
+Kennzeichnung ........................................................................ Art. 278a
 
-26. Kapitel: Gemüsesaft
-Definitionen ............................................................................... Art. 257
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 258
-Sachbezeichnung ....................................................................... Art. 259
-Übrige Kennzeichnung .............................................................. Art. 260
+3. Abschnitt: Natürliches Mineralwasser
+Definition und Geltungsbereich................................................. Art. 279
+Mindestanforderungen ............................................................... Art. 280
+Zugelassene Behandlungen und Reinheitsanforderungen ......... Art. 281
+Sachbezeichnung ....................................................................... Art. 282
+Übrige Kennzeichnung .............................................................. Art. 283
+Besondere Anpreisungen ........................................................... Art. 284
+Erschliessung und Abfüllung..................................................... Art. 285
+Kontrolle .................................................................................... Art. 286
+Importe....................................................................................... Art. 287
 
-27. Kapitel: Konfitüre, Gelée, Marmelade,
-Maronencrème, Brotaufstrich
-1. Abschnitt: Definitionen
-Konfitüren und Gelées ............................................................... Art. 261
-Konfitüre einfach und Konfitüre extra ...................................... Art. 262
-Gelée einfach und Gelée extra ................................................... Art. 263
-Marmelade, Gelée-Marmelade .................................................. Art. 264
-Maronencrème ........................................................................... Art. 265
-Brotaufstrich .............................................................................. Art. 266
-Bäckereimarmelade, Backmarmelade ..................................... Art. 266a
-Milchkonfitüre ......................................................................... Art. 266b
+4. Abschnitt: Künstliches Mineralwasser
+Definition................................................................................... Art. 288
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 289
+Sachbezeichnung ....................................................................... Art. 290
+Übrige Kennzeichnung .............................................................. Art. 291
+Pulver zur Herstellung von künstlichen Mineralwässern .......... Art. 292
 
-2. Abschnitt: Mindestanforderungen und Zusammensetzungsmerkmale
-Konfitüre einfach und Gelée einfach ......................................... Art. 267
-Konfitüre extra und Gelée extra ................................................ Art. 268
-Marmelade ................................................................................. Art. 269
-Maronencrème ........................................................................... Art. 270
-Erlaubte Zutaten......................................................................... Art. 271
+5. Abschnitt: Kohlensaures Wasser
+Kohlensaures Wasser................................................................. Art. 293
+Pulver zur Herstellung von kohlensaurem Wasser .................... Art. 294
 
-3. Abschnitt: Behandlung und Aufbewahrung von
-Ausgangserzeugnissen
-................................................................................................... Art. 272
-
-4. Abschnitt: Kennzeichnung
-Sachbezeichnung ....................................................................... Art. 273
-Übrige Kennzeichnung .............................................................. Art. 274
+29. Kapitel: Alkoholfreier Wermut, Bitter, Obstwein,
+alkoholfreies Bier
+1. Abschnitt: Alkoholfreier Wermut
+................................................................................................... Art. 295
 
 254
 
@@ -18393,47 +18457,45 @@ Lebensmittelverordnung
 
 817.02
 
-28. Kapitel: Trinkwasser, Quellwasser, natürliches und
-künstliches Mineralwasser, kohlensaures Wasser
-1. Abschnitt: Trinkwasser
-Definition....................................................................................Art. 275
-Mindestanforderungen..............................................................Art. 275a
-Eis, Wasserdampf .....................................................................Art. 275b
-Kennzeichnung .........................................................................Art. 275c
-Information ...............................................................................Art. 275d
-Anlagen, Mittel und Verfahren für Trinkwasser ........................Art. 276
+2. Abschnitt: Verdünnter alkoholfreier Wermut
+Definition....................................................................................Art. 296
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 297
+Sachbezeichnung ........................................................................Art. 298
+Übrige Kennzeichnung ...............................................................Art. 299
 
-2. Abschnitt:Quellwasser
-Definition....................................................................................Art. 277
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 278
-Kennzeichnung .........................................................................Art. 278a
+3. Abschnitt: Alkoholfreier Bitter
+....................................................................................................Art. 300
 
-3. Abschnitt: Natürliches Mineralwasser
-Definition und Geltungsbereich .................................................Art. 279
-Mindestanforderungen................................................................Art. 280
-Zugelassene Behandlungen und Reinheitsanforderungen..........Art. 281
-Sachbezeichnung ........................................................................Art. 282
-Übrige Kennzeichnung ...............................................................Art. 283
-Besondere Anpreisungen............................................................Art. 284
-Erschliessung und Abfüllung .....................................................Art. 285
-Kontrolle.....................................................................................Art. 286
-Importe .......................................................................................Art. 287
+4. Abschnitt: Verdünnter alkoholfreier Bitter
+Definition....................................................................................Art. 301
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 302
+Sachbezeichnung ........................................................................Art. 303
+Übrige Kennzeichnung ...............................................................Art. 304
 
-4. Abschnitt: Künstliches Mineralwasser
-Definition....................................................................................Art. 288
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 289
-Sachbezeichnung ........................................................................Art. 290
-Übrige Kennzeichnung ...............................................................Art. 291
-Pulver zur Herstellung von künstlichen Mineralwässern ...........Art. 292
+5. Abschnitt: Alkoholfreier Obstwein
+Definition....................................................................................Art. 305
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 306
+Sachbezeichnung ........................................................................Art. 307
+Übrige Kennzeichnung ...............................................................Art. 308
 
-5. Abschnitt: Kohlensaures Wasser
-Kohlensaures Wasser..................................................................Art. 293
-Pulver zur Herstellung von kohlensaurem Wasser.....................Art. 294
+6. Abschnitt: Alkoholfreies Bier
+....................................................................................................Art. 309
 
-29. Kapitel: Alkoholfreier Wermut, Bitter, Obstwein,
-alkoholfreies Bier
-1. Abschnitt: Alkoholfreier Wermut
-....................................................................................................Art. 295
+30. Kapitel: Kaffee, Kaffee-Ersatzmittel
+1. Abschnitt: Definitionen, Mindestanforderungen und
+Zusammensetzungsmerkmale
+Rohkaffee ...................................................................................Art. 310
+Röstkaffee...................................................................................Art. 311
+Entcoffeinierter Kaffee ...............................................................Art. 312
+Behandelter Kaffee .....................................................................Art. 313
+Kaffee-Extrakt ............................................................................Art. 314
+Kaffee-Ersatzmittel, Kaffee-Zusätze ..........................................Art. 315
+Zichorien-Extrakt .......................................................................Art. 316
+Extrakt aus andern Kaffee-Ersatzmitteln....................................Art. 317
+
+2. Abschnitt: Kennzeichnung
+Sachbezeichnung ........................................................................Art. 318
+Übrige Kennzeichnung ...............................................................Art. 319
 
 255
 
@@ -18441,305 +18503,259 @@ alkoholfreies Bier
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-2. Abschnitt: Verdünnter alkoholfreier Wermut
-Definition................................................................................... Art. 296
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 297
-Sachbezeichnung ....................................................................... Art. 298
-Übrige Kennzeichnung .............................................................. Art. 299
-
-3. Abschnitt: Alkoholfreier Bitter
-................................................................................................... Art. 300
-
-4. Abschnitt: Verdünnter alkoholfreier Bitter
-Definition................................................................................... Art. 301
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 302
-Sachbezeichnung ....................................................................... Art. 303
-Übrige Kennzeichnung .............................................................. Art. 304
-
-5. Abschnitt: Alkoholfreier Obstwein
-Definition................................................................................... Art. 305
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 306
-Sachbezeichnung ....................................................................... Art. 307
-Übrige Kennzeichnung .............................................................. Art. 308
-
-6. Abschnitt: Alkoholfreies Bier
-................................................................................................... Art. 309
-
-30. Kapitel: Kaffee, Kaffee-Ersatzmittel
+31. Kapitel: Tee, Mate, Kräuter- und Früchtetee
 1. Abschnitt: Definitionen, Mindestanforderungen und
 Zusammensetzungsmerkmale
-Rohkaffee................................................................................... Art. 310
-Röstkaffee .................................................................................. Art. 311
-Entcoffeinierter Kaffee .............................................................. Art. 312
-Behandelter Kaffee .................................................................... Art. 313
-Kaffee-Extrakt ........................................................................... Art. 314
-Kaffee-Ersatzmittel, Kaffee-Zusätze ......................................... Art. 315
-Zichorien-Extrakt....................................................................... Art. 316
-Extrakt aus andern Kaffee-Ersatzmitteln................................... Art. 317
+Tee ............................................................................................. Art. 320
+Entcoffeinierter Tee ................................................................... Art. 321
+Mate ........................................................................................... Art. 322
+Kräutertee, Früchtetee................................................................ Art. 323
 
 2. Abschnitt: Kennzeichnung
-Sachbezeichnung ....................................................................... Art. 318
-Übrige Kennzeichnung .............................................................. Art. 319
+................................................................................................... Art. 324
 
+32. Kapitel: Guarana
+................................................................................................... Art. 325
+
+33. Kapitel: Instant- und Fertiggetränke auf Basis von
+Zutaten wie Kaffee, Kaffee-Ersatzmitteln, Tee, Kräutern,
+Früchten oder Guarana
+Definition................................................................................... Art. 326
+Kennzeichnung .......................................................................... Art. 327
+
+34. Kapitel: Kakao, Schokoladen, andere Kakaoerzeugnisse
+1. Abschnitt: Definitionen, Mindestanforderungen und
+Zusammensetzungsmerkmale
+Kakaobohnen, Kakaokerne, Kakaomasse, Kakaobutter............ Art. 328
+Kakaopulver............................................................................... Art. 329
+Gezuckertes Haushaltskakaopulver ........................................... Art. 330
+Schokolade................................................................................. Art. 331
+Haushaltsschokolade.................................................................. Art. 332
+Milchschokolade........................................................................ Art. 333
+Haushaltsmilchschokolade ........................................................ Art. 334
+Magermilchschokolade.............................................................. Art. 335
+Rahmschokolade........................................................................ Art. 336
+Doppelrahmschokolade ............................................................. Art. 337
+Schokoladestreusel, Schokoladeflocken.................................... Art. 338
+Milchschokoladestreusel, Milchschokoladeflocken .................. Art. 339
+Gianduja-Haselnussschokolade ................................................. Art. 340
+Gianduja-Haselnussmilchschokolade ........................................ Art. 341
+Weisse Schokolade .................................................................... Art. 342
+Schokoladeüberzugsmasse ........................................................ Art. 343
+Milchschokoladeüberzugsmasse................................................ Art. 344
 256
 
 Lebensmittelverordnung
 
 817.02
 
-31. Kapitel: Tee, Mate, Kräuter- und Früchtetee
-1. Abschnitt: Definitionen, Mindestanforderungen und
-Zusammensetzungsmerkmale
-Tee ..............................................................................................Art. 320
-Entcoffeinierter Tee....................................................................Art. 321
-Mate ............................................................................................Art. 322
-Kräutertee, Früchtetee ................................................................Art. 323
+Weisse Schokoladeüberzugsmasse.............................................Art. 345
+Gefüllte Schokolade ...................................................................Art. 346
+Pralinés, Pralinen ........................................................................Art. 347
+Schokolade-Konfiseriewaren .....................................................Art. 348
+Berechnung der Anteile ..............................................................Art. 349
 
-2. Abschnitt: Kennzeichnung
-....................................................................................................Art. 324
+2. Abschnitt: Zulässige Zutaten
+....................................................................................................Art. 350
+Pflanzliche Fette .........................................................................Art. 351
+Weitere Zutaten ..........................................................................Art. 352
 
-32. Kapitel: Guarana
-....................................................................................................Art. 325
+3. Abschnitt: Kennzeichnung
+Sachbezeichnung ........................................................................Art. 353
+Übrige Kennzeichnung ...............................................................Art. 354
 
-33. Kapitel: Instant- und Fertiggetränke auf Basis von
-Zutaten wie Kaffee, Kaffee-Ersatzmitteln, Tee, Kräutern,
-Früchten oder Guarana
-Definition....................................................................................Art. 326
-Kennzeichnung ...........................................................................Art. 327
+4. Abschnitt: Übrige Bestimmungen
+Produkte zur Herstellung von Kakaogetränken..........................Art. 355
+Wasser- und Fettglasuren ...........................................................Art. 356
 
-34. Kapitel: Kakao, Schokoladen, andere Kakaoerzeugnisse
-1. Abschnitt: Definitionen, Mindestanforderungen und
-Zusammensetzungsmerkmale
-Kakaobohnen, Kakaokerne, Kakaomasse, Kakaobutter.............Art. 328
-Kakaopulver ...............................................................................Art. 329
-Gezuckertes Haushaltskakaopulver............................................Art. 330
-Schokolade .................................................................................Art. 331
-Haushaltsschokolade ..................................................................Art. 332
-Milchschokolade.........................................................................Art. 333
-Haushaltsmilchschokolade .........................................................Art. 334
-Magermilchschokolade...............................................................Art. 335
-Rahmschokolade.........................................................................Art. 336
-Doppelrahmschokolade ..............................................................Art. 337
-Schokoladestreusel, Schokoladeflocken.....................................Art. 338
-Milchschokoladestreusel, Milchschokoladeflocken...................Art. 339
-Gianduja-Haselnussschokolade ..................................................Art. 340
-Gianduja-Haselnussmilchschokolade.........................................Art. 341
-Weisse Schokolade .....................................................................Art. 342
-Schokoladeüberzugsmasse .........................................................Art. 343
-Milchschokoladeüberzugsmasse ................................................Art. 344
+35. Kapitel: Gewürze, Speisesalz, Senf
+1. Abschnitt: Gewürze
+Definitionen ................................................................................Art. 357
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 358
+Kennzeichnung ...........................................................................Art. 359
+Verwendung von Gewürzextrakten anstelle von Gewürzen ......Art. 360
+
+2. Abschnitt: Speisesalz
+Definitionen ................................................................................Art. 361
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 362
+Kennzeichnung ...........................................................................Art. 363
+
+3. Abschnitt: Senf
+Definition....................................................................................Art. 364
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 365
+
+36. Kapitel: Wein, Sauser, Traubensaft im Gärstadium
+pasteurisiert, weinhaltige Getränke
+1. Abschnitt: Wein
+Definitionen ................................................................................Art. 366
+Weinkategorien...........................................................................Art. 367
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 368
+Entfärben ....................................................................................Art. 369
+Erhöhung des Alkoholgehaltes...................................................Art. 370
 257
 
 817.02
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Weisse Schokoladeüberzugsmasse ............................................ Art. 345
-Gefüllte Schokolade................................................................... Art. 346
-Pralinés, Pralinen ....................................................................... Art. 347
-Schokolade-Konfiseriewaren..................................................... Art. 348
-Berechnung der Anteile ............................................................. Art. 349
+Verschnitt................................................................................... Art. 371
+Sachbezeichnung ....................................................................... Art. 372
+Kennzeichnung .......................................................................... Art. 373
 
-2. Abschnitt: Zulässige Zutaten
-................................................................................................... Art. 350
-Pflanzliche Fette ........................................................................ Art. 351
-Weitere Zutaten ......................................................................... Art. 352
+2. Abschnitt: Sauser, Traubensaft und Traubenmost im
+Gärstadium pasteurisiert
+Sauser, pasteurisierter Sauser .................................................... Art. 374
+Traubensaft und Traubenmost im Gärstadium pasteurisiert...... Art. 375
 
-3. Abschnitt: Kennzeichnung
-Sachbezeichnung ....................................................................... Art. 353
-Übrige Kennzeichnung .............................................................. Art. 354
+3. Abschnitt: Weinhaltige Getränke
+Aromatisierte weinhaltige Getränke .......................................... Art. 376
+Aromatisierte weinhaltige Cocktails........................................ Art. 376a
+Aromatisierte Weine.................................................................. Art. 377
+Allgemeine Bestimmung ......................................................... Art. 377a
 
-4. Abschnitt: Übrige Bestimmungen
-Produkte zur Herstellung von Kakaogetränken ......................... Art. 355
-Wasser- und Fettglasuren .......................................................... Art. 356
+37. Kapitel: Obst- und Fruchtwein, Kernobstsaft im
+Gärstadium, Getränke aus Obst- oder Fruchtwein,
+Honigwein
+1. Abschnitt: Obstwein
+Definition................................................................................... Art. 378
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 379
+Sachbezeichnung ....................................................................... Art. 380
+Übrige Kennzeichnung .............................................................. Art. 381
 
-35. Kapitel: Gewürze, Speisesalz, Senf
-1. Abschnitt: Gewürze
-Definitionen ............................................................................... Art. 357
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 358
-Kennzeichnung .......................................................................... Art. 359
-Verwendung von Gewürzextrakten anstelle von Gewürzen ..... Art. 360
+2. Abschnitt: Verdünnter Obstwein
+Definition................................................................................... Art. 382
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 383
+Sachbezeichnung ....................................................................... Art. 384
+Übrige Kennzeichnung .............................................................. Art. 385
 
-2. Abschnitt: Speisesalz
-Definitionen ............................................................................... Art. 361
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 362
-Kennzeichnung .......................................................................... Art. 363
+3. Abschnitt: Kernobstsaft im Gärstadium
+Definition................................................................................... Art. 386
+Sachbezeichnung ....................................................................... Art. 387
+Übrige Kennzeichnung .............................................................. Art. 388
 
-3. Abschnitt: Senf
-Definition................................................................................... Art. 364
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 365
+4. Abschnitt: Fruchtwein
+Definition................................................................................... Art. 389
+Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 390
+Sachbezeichnung ....................................................................... Art. 391
+Übrige Kennzeichnung .............................................................. Art. 392
 
-36. Kapitel: Wein, Sauser, Traubensaft im Gärstadium
-pasteurisiert, weinhaltige Getränke
-1. Abschnitt: Wein
-Definitionen ............................................................................... Art. 366
-Weinkategorien.......................................................................... Art. 367
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 368
-Entfärben.................................................................................... Art. 369
-Erhöhung des Alkoholgehaltes .................................................. Art. 370
+5. Abschnitt: Getränke aus Obst- oder Fruchtwein
+................................................................................................... Art. 393
+
 258
 
 Lebensmittelverordnung
 
 817.02
 
-Verschnitt ...................................................................................Art. 371
-Sachbezeichnung ........................................................................Art. 372
-Kennzeichnung ...........................................................................Art. 373
+6. Abschnitt: Honigwein
+................................................................................. Art 393a Definition
+Mindestanforderungen und Zusammensetzungsmerkmale ......Art. 393b
 
-2. Abschnitt: Sauser, Traubensaft und Traubenmost im
-Gärstadium pasteurisiert
-Sauser, pasteurisierter Sauser .....................................................Art. 374
-Traubensaft und Traubenmost im Gärstadium pasteurisiert.......Art. 375
+38. Kapitel: Bier
+Definitionen ................................................................................Art. 394
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 395
+Sachbezeichnung ........................................................................Art. 396
+Übrige Kennzeichnung ...............................................................Art. 397
+Ausschank...................................................................................Art. 398
 
-3. Abschnitt: Weinhaltige Getränke
-Aromatisierte weinhaltige Getränke...........................................Art. 376
-Aromatisierte weinhaltige Cocktails ........................................Art. 376a
-Aromatisierte Weine...................................................................Art. 377
-Allgemeine Bestimmung ..........................................................Art. 377a
+39. Kapitel: Spirituosen
+1. Abschnitt: Allgemeine Bestimmungen
+Spirituosen ..................................................................................Art. 399
+Ethylalkohol landwirtschaftlichen Ursprungs (Trinksprit).........Art. 400
+Destillat landwirtschaftlichen Ursprungs .................................Art. 400a
+Spirituosenkategorie .................................................................Art. 400b
+Alkoholgehalt ...........................................................................Art. 400c
+Gehalt an flüchtigen Bestandteilen...........................................Art. 400d
+Zusammenstellung (Blend) ......................................................Art. 400e
+Verschnitt ................................................................................. Art. 400f
+Süssung.....................................................................................Art. 400g
+..................................................................................................Art. 400h
+Reifung oder Alterung .............................................................. Art. 400i
+Reduktion ................................................................................. Art. 400j
 
-37. Kapitel: Obst- und Fruchtwein, Kernobstsaft im
-Gärstadium, Getränke aus Obst- oder Fruchtwein,
-Honigwein
-1. Abschnitt: Obstwein
-Definition....................................................................................Art. 378
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 379
-Sachbezeichnung ........................................................................Art. 380
-Übrige Kennzeichnung ...............................................................Art. 381
-
-2. Abschnitt: Verdünnter Obstwein
-Definition....................................................................................Art. 382
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 383
-Sachbezeichnung ........................................................................Art. 384
-Übrige Kennzeichnung ...............................................................Art. 385
-
-3. Abschnitt: Kernobstsaft im Gärstadium
-Definition....................................................................................Art. 386
-Sachbezeichnung ........................................................................Art. 387
-Übrige Kennzeichnung ...............................................................Art. 388
-
-4. Abschnitt: Fruchtwein
-Definition....................................................................................Art. 389
-Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 390
-Sachbezeichnung ........................................................................Art. 391
-Übrige Kennzeichnung ...............................................................Art. 392
-
-5. Abschnitt: Getränke aus Obst- oder Fruchtwein
-....................................................................................................Art. 393
-
+1a. Abschnitt:Spirituosenkategorien
+Branntwein .................................................................................Art. 401
+Weinbrand (Brandy) ...................................................................Art. 402
+Bierbrand ..................................................................................Art. 402a
+Tresterbrand, Trester, Marc, Grappa ..........................................Art. 403
+....................................................................................................Art. 404
+Hefebrand, Drusenbrand.............................................................Art. 405
+Getreidespirituose, Getreidebrand ..............................................Art. 406
+Whisky, Whiskey .......................................................................Art. 407
+Obstbrand ...................................................................................Art. 408
+Obstspirituose ...........................................................................Art. 408a
+Brand aus Apfelwein, Brand aus Birnenwein ............................Art. 409
+Brand aus Obsttrester .................................................................Art. 410
+Obstdrusenbrand.........................................................................Art. 411
 259
 
 817.02
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-6. Abschnitt: Honigwein
-................................................................................. Art 393a Definition
-Mindestanforderungen und Zusammensetzungsmerkmale ..... Art. 393b
+Brand aus Beeren oder anderen Obstarten................................. Art. 412
+Rum............................................................................................ Art. 413
+................................................................................................... Art. 414
+Kartoffelbrand............................................................................ Art. 415
+Wodka........................................................................................ Art. 416
+Spirituose mit Wacholder .......................................................... Art. 417
+................................................................................................... Art. 418
+Enzian ........................................................................................ Art. 419
+Kräuterbrand .............................................................................. Art. 420
+Kümmel, Aquavit ...................................................................... Art. 421
+Agavenspirituose ..................................................................... Art. 421a
+Likör .......................................................................................... Art. 422
+Aperitif, Spirituose mit bitterem Geschmack, Bitter ................. Art. 423
+Spirituose mit Anis .................................................................... Art. 424
 
-38. Kapitel: Bier
-Definitionen ............................................................................... Art. 394
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 395
-Sachbezeichnung ....................................................................... Art. 396
-Übrige Kennzeichnung .............................................................. Art. 397
-Ausschank.................................................................................. Art. 398
+2. Abschnitt: Alkoholgehalt, Süssung, Verschnitt
+Alkoholgehalt von Spirituosen .................................................. Art. 425
+Süssung, Zugabe von Bonificateuren ........................................ Art. 426
+Aufgehoben .............................................................................. Art. 426a
 
-39. Kapitel: Spirituosen
-1. Abschnitt: Allgemeine Bestimmungen
-Spirituosen ................................................................................. Art. 399
-Ethylalkohol landwirtschaftlichen Ursprungs (Trinksprit)........ Art. 400
-Destillat landwirtschaftlichen Ursprungs ................................ Art. 400a
-Spirituosenkategorie ................................................................ Art. 400b
-Alkoholgehalt ...........................................................................Art. 400c
-Gehalt an flüchtigen Bestandteilen .......................................... Art. 400d
-Zusammenstellung (Blend).......................................................Art. 400e
-Verschnitt.................................................................................. Art. 400f
-Süssung .................................................................................... Art. 400g
-................................................................................................. Art. 400h
-Reifung oder Alterung .............................................................. Art. 400i
-Reduktion.................................................................................. Art. 400j
+3. Abschnitt: Kennzeichnung
+Sachbezeichnung ....................................................................... Art. 427
+Übrige Kennzeichnung .............................................................. Art. 428
+Beschriftung in Gaststätten........................................................ Art. 429
 
-1a. Abschnitt:Spirituosenkategorien
-Branntwein................................................................................. Art. 401
-Weinbrand (Brandy) .................................................................. Art. 402
-Bierbrand ................................................................................. Art. 402a
-Tresterbrand, Trester, Marc, Grappa ......................................... Art. 403
-................................................................................................... Art. 404
-Hefebrand, Drusenbrand............................................................ Art. 405
-Getreidespirituose, Getreidebrand ............................................. Art. 406
-Whisky, Whiskey....................................................................... Art. 407
-Obstbrand................................................................................... Art. 408
-Obstspirituose .......................................................................... Art. 408a
-Brand aus Apfelwein, Brand aus Birnenwein............................ Art. 409
-Brand aus Obsttrester................................................................. Art. 410
-Obstdrusenbrand ........................................................................ Art. 411
+4. Abschnitt: Besondere Bestimmungen
+Ausländische Spirituosen........................................................... Art. 430
+Weiteres anwendbares Recht ..................................................... Art. 431
+
+...
+................................................................................................... Art. 432
+
+39a. Kapitel: Übrige alkoholhaltige Getränke
+Definition................................................................................. Art. 432a
+Mindestanforderungen und Zusammensetzungsmerkmale ..... Art. 432b
+Sachbezeichnung ......................................................................Art. 432c
+Übrige Kennzeichnung ............................................................ Art. 432d
+
+40. Kapitel: Absinthverbot
+................................................................................................... Art. 433
+
 260
 
 Lebensmittelverordnung
 
 817.02
 
-Brand aus Beeren oder anderen Obstarten .................................Art. 412
-Rum ............................................................................................Art. 413
-....................................................................................................Art. 414
-Kartoffelbrand ............................................................................Art. 415
-Wodka.........................................................................................Art. 416
-Spirituose mit Wacholder ...........................................................Art. 417
-....................................................................................................Art. 418
-Enzian .........................................................................................Art. 419
-Kräuterbrand...............................................................................Art. 420
-Kümmel, Aquavit .......................................................................Art. 421
-Agavenspirituose ......................................................................Art. 421a
-Likör ...........................................................................................Art. 422
-Aperitif, Spirituose mit bitterem Geschmack, Bitter..................Art. 423
-Spirituose mit Anis .....................................................................Art. 424
-
-2. Abschnitt: Alkoholgehalt, Süssung, Verschnitt
-Alkoholgehalt von Spirituosen ...................................................Art. 425
-Süssung, Zugabe von Bonificateuren .........................................Art. 426
-Verschnitt .................................................................................Art. 426a
-
-3. Abschnitt: Kennzeichnung
-Sachbezeichnung ........................................................................Art. 427
-Übrige Kennzeichnung ...............................................................Art. 428
-Beschriftung in Gaststätten.........................................................Art. 429
-
-4. Abschnitt: Besondere Bestimmungen
-Ausländische Spirituosen ...........................................................Art. 430
-Weiteres anwendbares Recht......................................................Art. 431
-
-...
-....................................................................................................Art. 432
-
-39a. Kapitel: Übrige alkoholhaltige Getränke
-Definition..................................................................................Art. 432a
-Mindestanforderungen und Zusammensetzungsmerkmale ......Art. 432b
-Sachbezeichnung ......................................................................Art. 432c
-Übrige Kennzeichnung .............................................................Art. 432d
-
-40. Kapitel: Absinthverbot
-....................................................................................................Art. 433
-
-261
-
-817.02
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 41. Kapitel: Gärungsessig, Essigsäure zu Speisezwecken
 1. Abschnitt: Gärungsessig
-Definitionen ............................................................................... Art. 434
-Mindestanforderungen und Zusammensetzungsmerkmale ....... Art. 435
-Sachbezeichnung ....................................................................... Art. 436
-Übrige Kennzeichnung .............................................................. Art. 437
+Definitionen ................................................................................Art. 434
+Mindestanforderungen und Zusammensetzungsmerkmale ........Art. 435
+Sachbezeichnung ........................................................................Art. 436
+Übrige Kennzeichnung ...............................................................Art. 437
 
 2. Abschnitt: Essigsäure zu Speisezwecken
-................................................................................................... Art. 438
+....................................................................................................Art. 438
 
 3. Titel: Schlussbestimmungen
-Aufhebung bisherigen Rechts.................................................... Art. 439
-Änderung bisherigen Rechts...................................................... Art. 440
-Übergangsbestimmungen .......................................................... Art. 441
-Inkrafttreten ............................................................................... Art. 442
+Aufhebung bisherigen Rechts.....................................................Art. 439
+Änderung bisherigen Rechts.......................................................Art. 440
+Übergangsbestimmungen ...........................................................Art. 441
+Inkrafttreten ................................................................................Art. 442
 
 Schlussbestimmungen der Änderung vom
 19. Dezember 1997
@@ -18748,5 +18764,12 @@ Schlussbestimmungen der Änderung vom
 27. März 2002
 Schlussbestimmungen der Änderung vom
 15. Dezember 2003
+Schlussbestimmung der Änderung vom 7. Juni 2004
+
+261
+
+817.02
 
 262
+
+Lebensmittelpolizei und Gebrauchsgegenstände
