@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2297_2297_2297"
 title: "Ordinanza del 20 agosto 1998 sul registro dell'autorità di controllo per la lotta contro il riciclaggio di denaro (Oreg-LRD)"
 short: "Oreg-LRD"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2297_2297_2297/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2297_2297_2297-20000401-it-pdf-a.pdf"
+version: "2001-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2297_2297_2297/20010915/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2297_2297_2297-20010915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la lotta contro il riciclaggio di denaro
 955.18
 
 (Oreg-LRD)
-del 20 agosto 1998 (Stato 16 maggio 2000)
+del 20 agosto 1998 (Stato 4 settembre 2001)
 
 L’autorità di controllo per la lotta contro il riciclaggio di denaro
 (autorità di controllo),
@@ -95,8 +95,7 @@ che hanno abbandonato la loro attività o che sono stati esclusi);
 
 d.
 
-gestione degli intermediari finanziari conformemente all’articolo 2 capoverso 3 LRD che non sono affiliati a un organismo di autodisciplina né
-dispongono dell’autorizzazione.
+gestione degli intermediari finanziari conformemente all’articolo 2 capoverso 3 LRD che non sono affiliati a un organismo di autodisciplina né dispongono dell’autorizzazione.
 
 2 In un catalogo2 che è parte integrante della presente ordinanza l’autorità di controllo stabilisce:
 
@@ -167,7 +166,7 @@ comunicazioni di autorità straniere (art. 31 cpv. 1 LRD);
 l.
 
 comunicazioni di autorità federali, cantonali e comunali in virtù della LRD.
-Il catalogo può essere ottenuto presso l'EDMZ, 3003 Berna.
+Il catalogo può essere ottenuto presso l’EDMZ, 3003 Berna.
 RS 955.23
 
 Registro dell’autorità di controllo
@@ -266,12 +265,12 @@ Comunicazione di dati
 
 1 Su richiesta, l’autorità di controllo può comunicare a terzi se un intermediario fi-
 
-nanziario dispone di un’autorizzazione secondo l’articolo 14 LRD oppure se è affiliato a un organismo di autodisciplina.
+nanziario dispone di un’autorizzazione secondo l’articolo 14 LRD oppure se è affiliato a un organismo di autodisciplina. Mediante una procedura di richiamo elettronica (internet), essa può rendere accessibili il nome e l’indirizzo degli intermediari
+finanziari che dispongono di un’autorizzazione secondo l’articolo 14 LRD o che sono affiliati a un organismo di autodisciplina.4
 2 Può comunicare in ogni momento l’elenco degli organismi di autodisciplina riconosciuti.
 3 Può comunicare dati contenuti nel registro all’Ufficio di comunicazione e alle autorità di vigilanza designate da leggi specifiche.
 4 Può trasmettere dati alle autorità federali e cantonali di perseguimento penale, nel
-quadro dell’assistenza amministrativa e in osservanza dell’articolo 19 della legge
-federale del 19 giugno 1992 sulla protezione dei dati4. Non comunica dati segnatamente se l’autorità richiedente può ottenere le informazioni direttamente dalla persona interessata.
+quadro dell’assistenza amministrativa e in osservanza dell’articolo 19 della legge federale del 19 giugno 1992 sulla protezione dei dati5. Non comunica dati segnatamente se l’autorità richiedente può ottenere le informazioni direttamente dalla persona interessata.
 5 Inoltre, può comunicare dati contenuti nel registro ad autorità estere di vigilanza
 
 sui mercati finanziari, se sono adempite le condizioni previste nell’articolo 31 capoversi 2 e 3 LRD.
@@ -294,24 +293,31 @@ soltanto per lo scopo per il quale sono stati loro trasmessi. Devono essere info
 sulle restrizioni d’uso e avvertiti che l’autorità di controllo ha il diritto di informarsi
 in merito all’impiego dei dati.
 
-Art. 9
-
-Codificazione
-
-In caso di trasmissione elettronica di dati del registro, questi ultimi devono essere
-completamente codificati.
+4
+5
 
 4
 
-4
-
+Per. introdotto dal n. I dell’O dell’autorità di controllo del 22 lug. 2001, in vigore
+dal 15 set. 2001 (RU 2001 2144).
 RS 235.1
 
 Registro dell’autorità di controllo
 
-Art. 10
-
 955.18
+
+4 È fatta salva la trasmissione nella procedura di richiamo secondo l’articolo 7 capoverso 1.6
+
+Art. 9
+
+Codificazione
+
+1 In caso di trasmissione elettronica di dati del registro, questi ultimi devono essere
+
+completamente codificati.
+2 È fatta salva la trasmissione nella procedura di richiamo secondo l’articolo 7 capoverso 1.7
+
+Art. 10
 
 Diniego di comunicare dati
 
@@ -335,25 +341,26 @@ Cancellazione dei dati
 
 Un blocco di dati dev’essere completamente cancellato alla scadenza del termine di
 cui all’articolo 11.
-Art. 135
+Art. 138
 
 Sicurezza dei dati e verbalizzazione automatica
 
 La salvaguardia della sicurezza dei dati e la verbalizzazione automatica della loro
-elaborazione sono rette dall’ordinanza del 14 giugno 19936 relativa alla legge federale sulla protezione dei dati e dal capitolo 3 dell’ordinanza del 23 febbraio 20007
+elaborazione sono rette dall’ordinanza del 14 giugno 19939 relativa alla legge federale sulla protezione dei dati e dal capitolo 3 dell’ordinanza del 23 febbraio 200010
 sull’informatica nell’Amministrazione federale (OIAF).
-Art. 14
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° ottobre 1998.
-
-5
 6
 7
+8
+9
+10
 
+Introdotto dal n. I dell’O dell’autorità di controllo del 22 lug. 2001, in vigore
+dal 15 set. 2001 (RU 2001 2144).
+Introdotto dal n. I dell’O dell’autorità di controllo del 22 lug. 2001, in vigore
+dal 15 set. 2001 (RU 2001 2144).
 Nuovo testo giusta il n. II 17 dell’all. dell’O del 23 feb. 2000 sull’informatica
-nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
+nell’Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
 RS 235.11
 RS 172.010.58
 
@@ -361,6 +368,12 @@ RS 172.010.58
 
 955.18
 
-6
+Art. 14
 
 Riciclaggio di denaro
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° ottobre 1998.
+
+6
