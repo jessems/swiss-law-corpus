@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20001101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20001101-fr-pdf-a.pdf"
+version: "2001-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20010801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ des relevés statistiques fédéraux
 
 431.012.1
 
-du 30 juin 1993 (Etat le 14 novembre 2000)
+du 30 juin 1993 (Etat le 24 juillet 2001)
 
 Le Conseil fédéral suisse,
-vu les articles 5, 1er alinéa, et 6, 1er alinéa, de la loi fédérale du 9 octobre 19921
+vu les art. 5, al. 1, et 6, al. 1, de la loi fédérale du 9 octobre 19921
 sur la statistique fédérale (loi),
 arrête:
 
@@ -26,37 +26,37 @@ Art. 1
 
 But et champ d’application
 
-1 La présente ordonnance fixe les principes qu'il y a lieu d'observer lors de l'exécu-
+1 La présente ordonnance fixe les principes qu’il y a lieu d’observer lors de l’exécu-
 
 tion de relevés statistiques et arrête en annexe la liste des organes responsables de
 ces relevés en précisant les conditions de réalisation de ces derniers.
-2 Elle s'applique aux relevés exhaustifs, partiels ou par sondage de la Confédération,
+2 Elle s’applique aux relevés exhaustifs, partiels ou par sondage de la Confédération,
 
-qu'ils soient réalisés ou non à l'aide de questionnaires, ainsi qu'à l'exploitation de
+qu’ils soient réalisés ou non à l’aide de questionnaires, ainsi qu’à l’exploitation de
 données administratives.
 Art. 2
 
 Organes responsables des relevés
 
-Les organes responsables des relevés (organes responsables) sont l'Office fédéral de
+Les organes responsables des relevés (organes responsables) sont l’Office fédéral de
 la statistique en tant que service statistique central ainsi que les unités administratives de la Confédération et les institutions mentionnées en annexe.
 Art. 3
 
 Exécution
 
-1 Les organes responsables sont chargés de préparer et d'exécuter les relevés; ils éla-
+1 Les organes responsables sont chargés de préparer et d’exécuter les relevés; ils éla-
 
-borent les documents d'enquête après avoir consulté les milieux concernés, exploitent les résultats et les publient.
-2 Le département compétent règle si nécessaire, par voie d'instructions techniques, le
+borent les documents d’enquête après avoir consulté les milieux concernés, exploitent les résultats et les publient.
+2 Le département compétent règle si nécessaire, par voie d’instructions techniques,
 
-relevé des données et leur livraison.
-3 Les dérogations au 1er alinéa sont mentionnées en annexe.
+le relevé des données et leur livraison.
+3 Les dérogations à l’al. 1 sont mentionnées en annexe.
 
 Art. 4
 
 Relevés supplémentaires pour les cantons et les communes
 
-Les services cantonaux ou communaux intéressés peuvent élargir la portée des relevés ou leur adjoindre des relevés supplémentaires avec l'accord des organes responsables et selon leurs instructions.
+Les services cantonaux ou communaux intéressés peuvent élargir la portée des relevés ou leur adjoindre des relevés supplémentaires avec l’accord des organes responsables et selon leurs instructions.
 
 RO 1993 2110
 1
@@ -76,57 +76,55 @@ Recours à des organismes et à des instituts de sondage privés
 
 sondage privés pour exécuter des relevés.
 2 Les organes responsables règlent les droits et les obligations de ces organismes et
-
 de ces instituts dans des contrats particuliers. Pour ce qui est des données se référant
 à des personnes, ils les obligent notamment:
+
 a.
 
-à n'utiliser les données qui leur sont communiquées ou qu'ils collectent dans
+à n’utiliser les données qui leur sont communiquées ou qu’ils collectent dans
 le cadre de leur mandat que pour exécuter celui-ci;
 
 b.
 
-à ne pas lier à d'autres relevés le relevé qu'ils exécutent pour le compte de
-l'organe responsable;
+à ne pas lier à d’autres relevés le relevé qu’ils exécutent pour le compte de
+l’organe responsable;
 
 c.
 
-à rendre toutes les données à l'organe responsable, une fois le mandat exécuté, et à effacer celles qui sont enregistrées sur des supports électroniques.
+à rendre toutes les données à l’organe responsable, une fois le mandat exécuté, et à effacer celles qui sont enregistrées sur des supports électroniques.
 
 3 Les organes responsables vérifient que les organismes et les instituts de sondage
 
-privés ont pris toutes les mesures d'organisation nécessaires, pour traiter les données
-conformément à l'ordonnance du 14 juin 19932 relative à la loi fédérale sur la protection des données.
+privés ont pris toutes les mesures d’organisation nécessaires, pour traiter les données
+conformément à l’ordonnance du 14 juin 19932 relative à la loi fédérale sur la protection des données.
 Art. 6
 
 Participation des personnes interrogées
 
 1 Les personnes physiques et les personnes morales de droit public ou de droit privé
 
-qui ont été sélectionnées (personnes sélectionnées) sont invitées à participer au relevé. L'obligation de renseigner est réglée dans l'annexe.
-2 Les personnes sélectionnées sont informées du type et de l'objet du relevé, de son
+qui ont été sélectionnées (personnes sélectionnées) sont invitées à participer au relevé. L’obligation de renseigner est réglée dans l’annexe.
+2 Les personnes sélectionnées sont informées du type et de l’objet du relevé, de son
 
-déroulement, de sa base légale, de l'utilisation qui sera faite des données et des mesures prévues pour assurer la protection de ces données; elles obtiendront éventuellement des informations sur l'organisme qui a demandé l'exécution du relevé.
+déroulement, de sa base légale, de l’utilisation qui sera faite des données et des mesures prévues pour assurer la protection de ces données; elles obtiendront éventuellement des informations sur l’organisme qui a demandé l’exécution du relevé.
 3 Si une personne sélectionnée ne peut participer au relevé pour des raisons de santé,
 
 il est possible de demander à des personnes appropriées, qui sont tenues de sauvegarder ses intérêts, de répondre à sa place. Si une personne vit dans un établissement
-d'exécution des peines, dans un home ou dans tout autre ménage collectif et qu'elle
+d’exécution des peines, dans un home ou dans tout autre ménage collectif et qu’elle
 ne puisse pas répondre elle-même aux questions, un tel représentant est interrogé en
 accord avec la direction.
-4 Le nom et le prénom des personnes interrogées dans les conditions précisées au 3e
+4 Le nom et le prénom des personnes interrogées dans les conditions précisées à
 
-alinéa ne sont pas relevés.
+l’al. 3 ne sont pas relevés.
 Art. 7
 
 Obligation de garder le secret et devoir de vigilance
 
-1 Toutes les personnes et tous les services chargés d'exécuter les relevés sont tenus
+1 Toutes les personnes et tous les services chargés d’exécuter les relevés sont tenus
 
 de traiter les données collectées de manière confidentielle.
 2 Ils veillent à ce que les données soient conservées en lieu sûr.
-3 L'obligation de garder le secret et le devoir de vigilance des organismes et des ins-
-
-tituts de sondage privés sont réglés par contrat.
+3 L’obligation de garder le secret et le devoir de vigilance des organismes et des instituts de sondage privés sont réglés par contrat.
 2
 
 2
@@ -141,28 +139,28 @@ Art. 8
 
 Utilisation des données
 
-1 L'utilisation des données provenant de relevés n'est autorisée qu'à des fins statisti-
+1 L’utilisation des données provenant de relevés n’est autorisée qu’à des fins statisti-
 
 ques. Les exceptions sont mentionnées en annexe.
 2 Les données nécessaires à la mise à jour du Registre des entreprises et des établis-
 
-sements de l'Office fédéral de la statistique selon l'ordonnance du 30 juin 19933 sur
-le Registre des entreprises et des établissements peuvent être tirées des relevés effectués auprès d'entreprises et d'établissements à condition que ceux-ci en aient été informés au préalable.
+sements de l’Office fédéral de la statistique selon l’ordonnance du 30 juin 19933 sur
+le Registre des entreprises et des établissements peuvent être tirées des relevés effectués auprès d’entreprises et d’établissements à condition que ceux-ci en aient été informés au préalable.
 Art. 9
 
 Communication de données individuelles
 
 1 Les organes responsables peuvent mettre à la disposition de services publics ou
 
-privés et de services statistiques d'organisations internationales les données individuelles dont ceux-ci ont besoin pour effectuer des travaux statistiques, à condition:
+privés et de services statistiques d’organisations internationales les données individuelles dont ceux-ci ont besoin pour effectuer des travaux statistiques, à condition:
 a.
 
-qu'elles ne contiennent plus d'éléments d'identification des personnes;
+qu’elles ne contiennent plus d’éléments d’identification des personnes;
 
 b.
 
-que leur destinataire s'engage à ne pas les communiquer à des tiers et à les
-rendre à l'organe responsable ou à les détruire une fois ses travaux achevés;
+que leur destinataire s’engage à ne pas les communiquer à des tiers et à les
+rendre à l’organe responsable ou à les détruire une fois ses travaux achevés;
 
 c.
 
@@ -187,9 +185,9 @@ Art. 11
 
 Destruction des données
 
-1 Les organes responsables détruisent les éléments d'identification des personnes et
+1 Les organes responsables détruisent les éléments d’identification des personnes et
 
-les documents d'enquête dès qu'ils n'en ont plus besoin pour saisir, compléter et
+les documents d’enquête dès qu’ils n’en ont plus besoin pour saisir, compléter et
 contrôler les données et établir de longues séries chronologiques.
 2 Les exceptions sont mentionnées en annexe.
 
@@ -199,7 +197,7 @@ Répartition des frais
 
 1 La Confédération et, éventuellement, les services intéressés prennent à leur charge
 
-les frais résultant de la préparation et de l'exécution des relevés, ainsi que de l'ex-
+les frais résultant de la préparation et de l’exécution des relevés, ainsi que de l’ex-
 
 3
 
@@ -215,49 +213,35 @@ ploitation et de la publication des résultats. Les cantons et les communes pren
 leur charge les frais occasionnés par leur participation.
 2 Les cantons et les communes prennent à leur charge le surplus de frais occasionné
 
-par les relevés supplémentaires prévus à l'article 4. Les dérogations à cette disposition sont mentionnées en annexe.
+par les relevés supplémentaires prévus à l’art. 4. Les dérogations à cette disposition
+sont mentionnées en annexe.
 Art. 13
 
 Taxes postales pour les recensements fédéraux
 
-1 L'administration fédérale des finances prend à sa charge, à forfait, les taxes postales
+1 L’administration fédérale des finances prend à sa charge, à forfait, les taxes posta-
 
-dues pour les envois effectués lors des recensements fédéraux, à savoir:
+les dues pour les envois effectués lors des recensements fédéraux, à savoir:
 a.
 
-pour les envois jusqu'à concurrence de 20 kilos échangés entre les autorités
+pour les envois jusqu’à concurrence de 20 kilos échangés entre les autorités
 et les services de la Confédération, des cantons et des communes;
 
 b.
 
-pour les envois jusqu'à concurrence de cinq kilos échangés entre les autorités
-et les services communaux d'une part et les commissions de recensement et
-les agents recenseurs nommés par eux d'autre part.
+pour les envois jusqu’à concurrence de cinq kilos échangés entre les autorités et les services communaux d’une part et les commissions de recensement
+et les agents recenseurs nommés par eux d’autre part.
 
-2 Les envois doivent porter le nom et l'adresse de l'expéditeur, la mention «affranchi
-
-à forfait» et l'appellation du recensement.
+2 Les envois doivent porter le nom et l’adresse de l’expéditeur, la mention «affranchi
+à forfait» et l’appellation du recensement.
 3 Les taxes dues pour les envois échangés entre les autorités, les services, les agents
 
-recenseurs et les particuliers sont à la charge de l'expéditeur.
+recenseurs et les particuliers sont à la charge de l’expéditeur.
 Art. 14
 
 Abrogation du droit en vigueur
 
 Sont abrogés:
-1. l'ordonnance du 25 juin 19864 sur la statistique du mouvement naturel de la
-population;
-2. l'ordonnance du 5 novembre 19805 concernant la statistique fédérale sur
-l'état annuel de la population;
-3. l'ordonnance du 27 novembre 19856 sur des enquêtes par sondage auprès de
-la population;
-4. l'ordonnance du 12 mars 19907 concernant l'enquête suisse sur la population
-active;
-5. l'ordonnance du 18 avril 19848 sur le recensement fédéral des entreprises de
-1985;
-6. l'ordonnance no 3 du 21 novembre 18939 pour l'exécution de la loi fédérale
-sur la poursuite pour dettes et la faillite (ACF concernant la statistique des
-poursuites et des faillites);
 
 4
 5
@@ -267,6 +251,36 @@ poursuites et des faillites);
 9
 
 4
+
+1.
+
+l’ordonnance du 25 juin 19864 sur la statistique du mouvement naturel de la
+population;
+
+2.
+
+l’ordonnance du 5 novembre 19805 concernant la statistique fédérale sur
+l’état annuel de la population;
+
+3.
+
+l’ordonnance du 27 novembre 19856 sur des enquêtes par sondage auprès de
+la population;
+
+4.
+
+l’ordonnance du 12 mars 19907 concernant l’enquête suisse sur la population active;
+
+5.
+
+l’ordonnance du 18 avril 19848 sur le recensement fédéral des entreprises de
+1985;
+
+6.
+
+l’ordonnance no 3 du 21 novembre 18939 pour l’exécution de la loi fédérale
+sur la poursuite pour dettes et la faillite (ACF concernant la statistique des
+poursuites et des faillites);
 
 [RO 1986 1362]
 [RO 1980 1699]
@@ -279,28 +293,38 @@ Exécution des relevés statistiques fédéraux
 
 431.012.1
 
-7. les articles 5 à 12 et l'annexe de l'ordonnance du 25 août 198210 réglant l'observation de la conjoncture et l'exécution d'enquêtes sur la conjoncture;
-8. l'ordonnance du 28 juin 198911 concernant l'enquête de 1990 sur la consommation;
-9. l'ordonnance du 5 octobre 199212 sur le recensement fédéral du bétail en
+7.
+
+les articles 5 à 12 et l’annexe de l’ordonnance du 25 août 198210 réglant
+l’observation de la conjoncture et l’exécution d’enquêtes sur la conjoncture;
+
+8.
+
+l’ordonnance du 28 juin 198911 concernant l’enquête de 1990 sur la consommation;
+
+9.
+
+l’ordonnance du 5 octobre 199212 sur le recensement fédéral du bétail en
 1993;
-10. l'ordonnance du 7 septembre 198813 sur le recensement fédéral des porcs;
-11. l'ordonnance du 11 mars 199114 sur le recensement fédéral des arbres fruitiers;
-12. l'ordonnance du 17 octobre 193315 sur l'organisation d'une statistique suisse
-du tourisme;
-13. l'ordonnance du 16 novembre 197816 sur la statistique suisse du tourisme
+
+10. l’ordonnance du 7 septembre 198813 sur le recensement fédéral des porcs;
+11. l’ordonnance du 11 mars 199114 sur le recensement fédéral des arbres fruitiers;
+12. l’ordonnance du 17 octobre 193315 sur l’organisation d’une statistique
+suisse du tourisme;
+13. l’ordonnance du 16 novembre 197816 sur la statistique suisse du tourisme
 dans la parahôtellerie;
-14. l'ordonnance du 17 février 198817 sur la statistique des institutions de prévoyance professionnelle;
-15. l'ordonnance du 16 octobre 199118 concernant l'enquête suisse sur la santé;
-16. l'ordonnance du 9 juin 197519 sur l'exécution de relevés statistiques sur les
+14. l’ordonnance du 17 février 198817 sur la statistique des institutions de prévoyance professionnelle;
+15. l’ordonnance du 16 octobre 199118 concernant l’enquête suisse sur la santé;
+16. l’ordonnance du 9 juin 197519 sur l’exécution de relevés statistiques sur les
 écoles;
-17. l'ordonnance du 5 octobre 199220 concernant les relevés statistiques dans le
+17. l’ordonnance du 5 octobre 199220 concernant les relevés statistiques dans le
 domaine des hautes écoles et de la recherche scientifique;
-18. l'ordonnance du 25 mai 198821 sur la statistique pénitentiaire;
-19. l'ordonnance du 16 octobre 199022 sur le catalogue des établissements destinés à l'exécution des peines et des mesures et à la détention préventive;
-20. la décision du Département fédéral de l'intérieur sur la réalisation d'une
+18. l’ordonnance du 25 mai 198821 sur la statistique pénitentiaire;
+19. l’ordonnance du 16 octobre 199022 sur le catalogue des établissements destinés à l’exécution des peines et des mesures et à la détention préventive;
+20. la décision du Département fédéral de l’intérieur sur la réalisation d’une
 analyse sur la récidive23 (disponible en allemand seulement);
-21. l'ordonnance du 26 juin 199124 concernant l'enquête sur la transformation du
-bois en 1991;
+21. l’ordonnance du 26 juin 199124 concernant l’enquête sur la transformation
+du bois en 1991;
 
 10
 11
@@ -323,7 +347,7 @@ RS 951.951
 [RO 1992 1854]
 [RO 1988 1510]
 [RO 1991 631]
-[RS 4 297; RO 1951 970 let. A ch. 1 art. 1er, 1974 1947]
+[RS 4 297; RO 1951 970 let. A ch. 1 art. 1, 1974 1947]
 [RO 1978 1828]
 [RO 1988 498]
 [RO 1991 2285]
@@ -341,7 +365,7 @@ Non publiée au RO.
 Statistique
 
 22. l’ordonnance du DFI du 1er mars 198425 sur les statistiques de l’assuranceaccidents;
-23. l'ordonnance du 19 décembre 197926 sur l'étude des effets exercés par le
+23. l’ordonnance du 19 décembre 197926 sur l’étude des effets exercés par le
 tunnel routier du Saint-Gothard sur les transports de marchandises.
 Art. 15
 
@@ -357,144 +381,184 @@ La présente ordonnance entre en vigueur le 1er août 1993.
 [RO 1984 496, 1989 2418, 1992 211]
 [RO 1980 14]
 
-Exécution des relevés statistiques fédéraux
-
 431.012.1
 
-Annexe27
+Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
+Annexe27
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral de la statistique
-Statistique de l'état annuel de la
+Statistique de l’état annuel de la
 population (ESPOP)
-
-Objet de l'enquête:
-
 données choisies provenant des registres de
-personnes et concernant l'effectif et les mouvements (naissances, décès, changements de
-l'état civil, migrations, acquisitions de la nationalité suisse, modification du statut de séjour, etc.) de la population résidante permanente suisse et étrangère et de la population
-résidante non permanente étrangère (saisonniers, détenteurs d'un permis de séjour de
-courte durée, demandeurs d'asile et frontaliers).
-enquête exhaustive
-Office fédéral des étrangers, Office fédéral
-des réfugiés, Mission permanente de la
-Suisse auprès des organisations
-internationales à Genève.
-obligatoire
-––
-permanente
-cantons, villes
-aucune
+personnes et concernant l’effectif et les
+mouvements (naissances, décès, changements
+de l’état civil, migrations, acquisitions de la
+nationalité suisse, modification du statut de
+séjour, etc.) de la population résidante
+permanente suisse et étrangère et de la
+population résidante non permanente
+étrangère (saisonniers, détenteurs d’un permis de séjour de courte durée, demandeurs
+d’asile et frontaliers)
 
-Type et méthode d'enquête:
+Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
 
+Office fédéral des étrangers, Office fédéral
+des réfugiés, Mission permanente de la
+Suisse auprès des organisations internationales à Genève
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+permanente
+
+Milieux participant à l’enquête:
+
+cantons, villes
+
 Dispositions particulières:
+
+aucune
 
 27
 
 Mise à jour selon le ch. I des O du 29 juin 1994 (RO 1994 1580), du 27 juin 1995
-(RO 1995 3490) et du 26 juin 1996 (RO 1996 2258), le ch. 2 de l'annexe à l'O du 20 nov.
-1996 sur l'imposition des huiles minérales (RS 641.611), le ch. I de l'O du 16 juin 1997
-(RO 1997 1529), le ch. II 23 de l’O du 1er déc. 1997 (RO 1997 2779), le ch. I de l’O du
-8 juin 1998 (RO 1998 1750), le ch. II 12 de l'O du 25 nov. 1998 (RO 1999 704), le ch. I
-de l'O du 7 juin 1999 (RO 1999 2117), le ch. II 9 de l'annexe à l'O du 23 fév. 2000 sur
-l'informatique dans l'administration fédérale (RS 172.010.58), le ch. I des O du 13 juin
-2000 (RO 2000 1723) et du 18 oct. 2000 (RO 2000 2619).
+(RO 1995 3490) et du 26 juin 1996 (RO 1996 2258), le ch. 2 de l’annexe à l’O
+du 20 nov. 1996 sur l’imposition des huiles minérales (RS 641.611), le ch. I de l’O
+du 16 juin 1997 (RO 1997 1529), le ch. II 23 de l’O du 1er déc. 1997 (RO 1997 2779),
+le ch. I de l’O du 8 juin 1998 (RO 1998 1750), le ch. II 12 de l’O du 25 nov. 1998
+(RO 1999 704), le ch. I de l’O du 7 juin 1999 (RO 1999 2117), le ch. II 9 de l’annexe à
+l’O du 23 fév. 2000 sur l’informatique dans l’administration fédérale (RS 172.010.58),
+le ch. I des O du 13 juin 2000 (RO 2000 1723), du 18 oct. 2000 (RO 2000 2619) et
+du 15 juin 2001, en vigueur depuis le 1er août 2001 (RO 2001 1695).
 
 7
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-
-Dispositions particulières:
-
-8
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
 Statistique des naissances
+
+Objet de l’enquête:
+
 données choisies nécessaires à la tenue du
 registre, lieu et type de naissance, nom de la
-sage-femme, poids et taille de l'enfant, date
+sage-femme, poids et taille de l’enfant, date
 de naissance et date du mariage des parents,
 nombre des précédents enfants nés vivants et
 date de la dernière naissance vivante, état
-civil et religion de la mère. Dans le cas d'un
+civil et religion de la mère. Dans le cas d’un
 mort-né, on ajoute les indications suivantes:
 profession des parents, situation des parents
 dans la profession; causes de la mortinatalité;
 nom, adresse et signature du médecin ou de
-la sage-femme.
+la sage-femme
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-Offices de l’état civil, médecins/sagesfemmes, Office fédéral des étrangers,
-Office fédéral des réfugiés.
+
+Milieux interrogés:
+
+offices de l’état civil, médecins/sagesfemmes, Office fédéral des étrangers,
+Office fédéral des réfugiés
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
+
+Milieux participant à l’enquête:
+
 Office fédéral de l’état civil et autres services
 fédéraux, autorités cantonales de l’état civil,
-cantons, villes.
-L'Office peut adresser au médecin compétent
-les demandes de compléments d'information
+cantons, villes
+
+Dispositions particulières:
+
+l’Office peut adresser au médecin compétent
+les demandes de compléments d’information
 provenant des services de statistique, des
 chercheurs et des centres de recherche si ces
 derniers en font la demande. En dérogation à
-l'article 11, les documents servant au relevé
+l’article 11, les documents servant au relevé
 des mort-nés peuvent être conservés une fois
 leur traitement achevé, mais uniquement pour
-servir à la recherche médicale.
+servir à la recherche médicale
+
+8
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral de la statistique
 Etat de santé des enfants nés vivants
 durée de la grossesse, nombre des grossesses
 précédentes, déplacement de la mère ou de
-l'enfant avant ou après la naissance, malformations congénitales, lieu de naissance et
+l’enfant avant ou après la naissance, malformations congénitales, lieu de naissance et
 données pouvant être mises en relation avec
 celles de la statistique des naissances et la
 statistique médicale des hôpitaux
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 médecins et sages-femmes
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
-––
-L'Office peut adresser au médecin compétent
-les demandes de compléments d'information
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
+l’Office peut adresser au médecin compétent
+les demandes de compléments d’information
 provenant des services de statistique et des
 centres de recherche
 
@@ -502,18 +566,9 @@ centres de recherche
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-10
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
@@ -521,60 +576,87 @@ Office fédéral de la statistique
 Statistique des reconnaissances et des
 constatations de la paternité
 données choisies nécessaires à la tenue du
-registre.
+registre
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-offices de l'état civil
+
+Milieux interrogés:
+
+offices de l’état civil
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
+
+Milieux participant à l’enquête:
+
 Office fédéral de l’état civil, autorités
-cantonales de l’état civil, cantons, villes.
+cantonales de l’état civil, cantons, villes
+
+Dispositions particulières:
+
 aucune
+
+10
 
 431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral de la statistique
 Statistique des adoptions
 données choisies issues des décisions
-d'adoption des autorités compétentes
+d’adoption des autorités compétentes
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-Office fédéral de l'état civil
+
+Milieux interrogés:
+
+Office fédéral de l’état civil
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
+
+Milieux participant à l’enquête:
+
 Office fédéral des étrangers
+
+Dispositions particulières:
+
 aucune
 
 11
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-
-Dispositions particulières:
-
-12
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
@@ -582,709 +664,1093 @@ Office fédéral de la statistique
 Statistique des mariages
 données choisies nécessaires à la tenue du
 registre; religion des époux
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-Offices de l'état civil, Office fédéral des
+
+Milieux interrogés:
+
+offices de l’état civil, Office fédéral des
 étrangers, Office fédéral des réfugiés
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
+
+Milieux participant à l’enquête:
+
 Office fédéral de l’état civil et autres services
 fédéraux, autorités cantonales de l’état civil,
-cantons, villes.
+cantons, villes
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+12
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Statistique des divorces, des séparations de corps, des annulations de
-mariage et des rejets de jugement
+Statistique des divorces, des
+séparations de corps, des annulations
+de mariage et des rejets de jugement
+
+Objet de l’enquête:
+
 données choisies provenant des dossiers des
 tribunaux; lieu et date du mariage, domicile;
-pays d'origine de l'homme et de la femme
+pays d’origine de l’homme et de la femme
 avant le mariage et à la date du jugement;
-nombre d'enfants nés vivants, lieux et dates
+nombre d’enfants nés vivants, lieux et dates
 de naissance des enfants mineurs
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 tribunaux
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
+
+Milieux participant à l’enquête:
+
 Office fédéral des étrangers
+
+Dispositions particulières:
+
 aucune
 
 13
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-
-Dispositions particulières:
-
-14
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
 Statistique des décès et des causes de
 décès
+
+Objet de l’enquête:
+
 données choisies nécessaires à la tenue du
 registre, nom et adresse du médecin traitant
-ou de l'hôpital/du home où a eu lieu le décès,
+ou de l’hôpital/du home où a eu lieu le décès,
 heure de la naissance, religion, date du
-dernier changement de l'état civil, date de
-naissance et nationalité du conjoint survivant; profession et situation dans la profession de la personne décédée; cause(s) de
-décès et indications complémentaires
-relatives au diagnostic; date de l'accident
+dernier changement de l’état civil, date de
+naissance et nationalité du conjoint survivant; profession et situation dans la
+profession de la personne décédée; cause(s)
+de décès et indications complémentaires
+relatives au diagnostic; date de l’accident
 ayant causé le décès ou contribué au décès;
 nom, adresse et signature du médecin ayant
-établi la cause du décès.
+établi la cause du décès
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-Offices de l’état civil, médecins, Office
+
+Milieux interrogés:
+
+offices de l’état civil, médecins, Office
 fédéral des étrangers, Office fédéral des
 réfugiés, Direction politique du Département
-fédéral des affaires étrangères.
+fédéral des affaires étrangères
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
+
+Milieux participant à l’enquête:
+
 Office fédéral de l’état civil et autres services
 fédéraux, autorités cantonales de l’état civil,
-cantons, villes.
-1. Au cas où le décès est lié à une maladie
-transmissible à l'homme qui, conformément à
-l'ordonnance du 21 septembre 1987 sur la
-déclaration (RS 818.141.1), est soumise à
-l'obligation de déclarer, l'Office fédéral de la
-statistique communique à l'Office fédéral de
-la santé les données lui permettant de remplir
-sa tâche, en dérogation à l'article 8. L'Office
-fédéral de la santé n'a pas le droit de transmettre plus loin ces données personnelles. Il
-les détruit après les avoir utilisées.
+cantons, villes
+
+Dispositions particulières:
+
+1. au cas où le décès est lié à une maladie
+transmissible à l’homme qui, conformément à l’ordonnance du 13 janvier 1999
+sur la déclaration (RS 818.141.1), est
+soumise à l’obligation de déclarer, l’Office
+fédéral de la statistique communique à
+l’Office fédéral de la santé publique les
+données lui permettant de remplir sa tâche,
+en dérogation à l’art. 8. L’Office fédéral de
+la santé publique n’a pas le droit de transmettre plus loin ces données personnelles.
+Il les détruit après les avoir utilisées
+
+14
 
 Exécution des relevés statistiques fédéraux
 
 431.012.1
 
-2. Au terme de leur exploitation, les documents d'enquête peuvent être conservés
-pour être utilisés par la recherche médicale,
-en dérogation à l'article 11.
-3. L'office peut, à la requête des services de
-statistique, des chercheurs et des centres de
-recherche, adresser au médecin compétent les
-demandes de compléments d'information.
+2. au terme de leur exploitation, les documents d’enquête peuvent être conservés
+pour être utilisés par la recherche médicale, en dérogation à l’art. 11
+3. l’office peut, à la requête des services de
+statistique, des chercheurs et des centres
+de recherche, adresser au médecin compétent les demandes de compléments
+d’information
 
 15
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-16
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
 Liste officielle des arrondissements de
-l'état civil de la Suisse
-noms des arrondissements de l'état civil,
-noms des communes d'origine et des communes politiques de chaque arrondissement
+l’état civil de la Suisse
+noms des arrondissements de l’état civil,
+noms des communes d’origine et des
+communes politiques de chaque arrondissement
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-autorités de contrôle de l'état civil, offices
-cantonaux de l'état civil
+
+Milieux interrogés:
+
+autorités de contrôle de l’état civil, offices
+cantonaux de l’état civil
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+16
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Statistique des mouvements migratoires de la population résidante suisse
+Statistique des mouvements
+migratoires de la population résidante
+suisse
+
+Objet de l’enquête:
+
 Suisses ayant quitté le pays ou étant rentrés
 au pays en fonction du lieu ou du pays de
-provenance, du lieu ou du pays de destination ainsi que des caractéristiques démographiques et socio-économiques de ces personnes et des membres de leurs familles
+provenance, du lieu ou du pays de
+destination ainsi que des caractéristiques
+démographiques et socio-économiques de ces
+personnes et des membres de leurs familles
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 communes
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
+
+Milieux participant à l’enquête:
+
 cantons
-L'Office peut fixer des dispositions particulières transitoires en accord avec les cantons
-qui ne sont pas encore en mesure de communiquer certaines données
+
+Dispositions particulières:
+
+l’Office peut fixer des dispositions
+particulières transitoires en accord avec les
+cantons qui ne sont pas encore en mesure de
+communiquer certaines données
 
 17
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-18
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Liste officielle des communes de la
-Suisse
-noms des communes politiques (avec le numéro de la commune), appartenance par
-canton et district. Nouvelles communes politiques, communes politiques ayant disparu
+Liste officielle des communes
+de la Suisse
+
+Objet de l’enquête:
+
+noms des communes politiques
+(avec le numéro de la commune),
+appartenance par canton et district. Nouvelles
+communes politiques, communes politiques
+ayant disparu
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 Direction des mensurations cadastrales
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+18
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
 Codes des Etats et des territoires
-utilisés dans les statistiques de la
-Confédération
-noms des Etats et des territoires par continent, des territoires dépendants par continent
-et de la totalité des territoires par continent
+utilisés dans les statistiques
+de la Confédération
+
+Objet de l’enquête:
+
+noms des Etats et des territoires par
+continent, des territoires dépendants par
+continent et de la totalité des territoires par
+continent
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 Département fédéral des affaires étrangères
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 19
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-20
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique de la superficie de la Suisse
-1992–1997
-définition, hectare par hectare et pour l'ensemble du territoire suisse, du type d'utilisation du sol en fonction de quelque 70 catégories d'utilisation
-enquête par sondage; points d'échantillonnage représentatifs de l'utilisation de chaque
-hectare
-aucun
-––
-de 1993 à 1999
-tous les douze ans
-Office fédéral de topographie
-aucune
+Enquête suisse sur la population active
+(ESPA)
 
-Exécution des relevés statistiques fédéraux
+Objet de l’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
+statut sur le marché du travail, indicateurs de
+la population active, recherche d’emploi,
+formation continue, travail non rémunéré,
+migrations, autres caractéristiques sociodémographiques et économiques permettant
+de définir les conditions de vie d’une
+personne donnée et des membres de son
+ménage
 
-Type et méthode d'enquête:
+Type et méthode d’enquête:
+
+sondage représentatif effectué par téléphone
+auprès des ménages
+
 Milieux interrogés:
+
+personnes vivant dans un ménage privé
+
 Renseignement:
-Date de l'enquête:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+instituts de sondage
+
 Dispositions particulières:
+
+les personnes qui participent à l’enquête
+durant plusieurs années sont autorisées à
+réutiliser des éléments d’identification et des
+réponses fournis précédemment; elles
+bénéficient d’un dédommagement. L’ESPA
+de l’an 2001 tient lieu d’enquête de contrôle
+pour le recensement fédéral de la population
+de l’an 2000
+
+20
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Enquête suisse sur la population active
-(ESPA)
+Protection sociale et marché du travail
+(PROSOMAT)
+
+Objet de l’enquête:
+
 statut sur le marché du travail, indicateurs de
-la population active, recherche d'emploi,
+la population active, recherche d’un emploi,
 formation continue, travail non rémunéré,
-migrations, autres caractéristiques socio-démographiques et économiques permettant de
-définir les conditions de vie d'une personne
-donnée et des membres de son ménage
-sondage représentatif effectué par téléphone
-auprès de 15 000 ménages au moins
-personnes vivant dans un ménage privé
-facultatif
-––
+migrations et autres caractéristiques sociodémographiques et économiques permettant
+de définir les conditions de vie d’une
+personne donnée et des membres de son
+ménage, revenus, cotisations ainsi que rentes
+et prestations des assurances sociales
+
+Type et méthode d’enquête:
+
+synthèse de données provenant des sources
+suivantes: Enquête suisse sur la population
+active, registres des assurances sociales
+
+Milieux interrogés:
+
+–
+
+Renseignement:
+
+–
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-instituts de sondage
-Les personnes qui participent à l’enquête durant plusieurs années sont autorisées à réutiliser des éléments d’identification et des réponses fournis précédemment; elles bénéficient d’un dédommagement. L’ESPA de l’an
-2001 tient lieu d’enquête de contrôle pour le
-recensement fédéral de la population de l’an
-2000.
+
+Milieux participant à l’enquête:
+
+assurance-chômage (PLASTA/SIPAC),
+Office fédéral des assurances sociales,
+Centrale de compensation de l’AVS/AI
+
+Dispositions particulières:
+
+–
 
 21
 
 431.012.1
 
 Organe responsable de l’enquête:
-Définition de l'enquête:
-Objet de l’enquête:
-
-Type et méthode d’enquête:
-Milieux interrogés:
-Renseignement:
-Date de l’enquête:
-Périodicité:
-Milieux participant à l’enquête:
-Dispositions particulières:
-
-22
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
 Statistique des conventions collectives
 de travail (CCT)
+
+Objet de l’enquête:
+
 contenu des CCT, salaires conventionnels,
 salaires minimaux, résultats des négociations
 salariales
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 partenaires sociaux et entreprises
+
+Renseignement:
+
 obligatoire
+
+Date de l’enquête:
+
 –
+
+Périodicité:
+
 bisannuelle (annuelle pour les négociations
 salariales)
+
+Milieux participant à l’enquête:
+
 –
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+22
 
 431.012.1
 
-Office fédéral de la statistique
-Statistique de l'évolution des salaires
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Objet de l’enquête:
+
+Service de centralisation des
+statistiques de l’assurance-accidents
+Statistique de l’évolution des salaires
 réalisée sur la base des déclarations
-d'accidents
-salaires, durée du travail, informations sur les
-salariés et leur emploi
+d’accidents
+salaires selon toutes les composantes définies
+par le système suisse des statistiques des
+salaires (y compris les salaires effectifs
+supérieurs au gain maximum assuré), durée
+du travail (durée normale du travail dans
+l’entreprise, durée individuelle du travail
+selon le contrat et taux d’occupation de
+l’assuré), informations sur les salariés (sexe,
+date de naissance, état civil, nationalité,
+domicile, niveau de formation, nombre
+d’enfants à charge, date de l’accident,
+branche d’assurance) et leur emploi (lieu de
+travail, informations sur l’employeur
+nécessaires à l’identification de la branche
+économique, domaine d’activité, profession
+exercée, date d’entrée en service, nombre de
+semaines de congé, situation dans la
+profession, type de contrat)
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-assureurs de la branche des assurances-accidents
+
+Milieux interrogés:
+
+assureurs de la branche des assurancesaccidents
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 trimestrielle
-Service de centralisation des statistiques de
-l'assurance-accidents
+
+Milieux participant à l’enquête:
+
+Office fédéral de la statistique (responsable
+de l’élaboration de la statistique)
+
+Dispositions particulières:
+
 aucune
 
 23
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-24
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
 Enquête sur la structure des salaires
-salaires, durée du travail, différentes caractéristiques se rapportant aux personnes salariées et à leur place de travail
+salaires, durée du travail, différentes
+caractéristiques se rapportant aux personnes
+salariées et à leur place de travail
+
+Type et méthode d’enquête:
+
 sondage représentatif
-entreprises, établissements; administrations
-publiques, entreprises de droit public et autres corporations de droit public
-obligatoire
-––
-bisannuelle
--aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
 Milieux interrogés:
 
+entreprises, établissements; administrations
+publiques, entreprises de droit public et
+autres corporations de droit public
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+bisannuelle
+
+Milieux participant à l’enquête:
+
+–
+
 Dispositions particulières:
+
+aucune
+
+24
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
 Enquête sur les nouvelles entreprises
-branche, début de l'activité, employés en
+
+Objet de l’enquête:
+
+branche, début de l’activité, employés en
 fonction du lieu, de la durée hebdomadaire
 de travail et du sexe, forme de la création de
-l'entreprise
+l’entreprise
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 établissements et entreprises inscrits pour la
 première fois dans le Registre des entreprises
 et des établissements
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 trimestrielle
+
+Milieux participant à l’enquête:
+
 cantons; ces derniers récoltent les informations auprès des nouvelles entreprises
-En dérogation à l'article 8, on utilise les données nécessaires à la tenue du Registre des
-entreprises et des établissements.
+
+Dispositions particulières:
+
+en dérogation à l’art. 8, on utilise les données
+nécessaires à la tenue du Registre des entreprises et des établissements
 
 25
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-26
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
 Recensement fédéral des entreprises
 des secteurs secondaire et tertiaire
+
+Objet de l’enquête:
+
 nombre d’emplois, sexe et nationalité,
 apprentis, temps de travail; type d’activité
 économique; formes juridiques, interdépendance avec d’autres entreprises, année
-du début de l’activité.
+du début de l’activité
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-établissements et entreprises privées ou publiques travaillant dans les secteurs secondaire ou tertiaire
+
+Milieux interrogés:
+
+établissements et entreprises privées ou
+publiques travaillant dans les secteurs
+secondaire ou tertiaire
+
+Renseignement:
+
 obligatoire
+
+Date de l’enquête:
+
 28 septembre 2001
-tous les trois à quatre ans (un grand recensement est effectué tous les dix ans)
-cantons, communes (participation obligatoire)
-En dérogation à l'article 8, on utilise les données nécessaires à la tenue du Registre des
-entreprises et des établissements. En dérogation à l'article 10, il est possible de publier
-ou de rendre accessibles des données sur le
-nombre des entreprises, des emplacements
-et des effectifs selon les branches économiques, pour autant que ce classement ne contienne pas d'autres indications.
+
+Périodicité:
+
+tous les trois à quatre ans (un grand
+recensement est effectué tous les dix ans)
+
+Milieux participant à l’enquête:
+
+cantons, communes (participation
+obligatoire)
+
+Dispositions particulières:
+
+en dérogation à l’art. 8, on utilise les données
+nécessaires à la tenue du Registre des entreprises et des établissements (REE). En
+dérogation à l’art. 9, les numéros
+d’identification des entreprises et des
+établissements du REE (no REE), les
+branches économiques attribuées par l’OFS
+(code NOGA) et la mention disant s’il s’agit
+du siège de l’entreprise ou d’une succursale
+peuvent être divulgués si les entreprises ne
+s’y opposent pas expressément. En
+dérogation à l’art. 10, il est possible de
+publier ou de rendre accessibles des données
+sur le nombre des entreprises, des emplacements et des effectifs selon les branches
+économiques, pour autant que ce classement
+ne contienne pas d’autres indications
+
+26
 
 431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Office fédéral de la statistique
 Statistique de l’emploi
+
+Objet de l’enquête:
+
 nombre de personnes occupées en fonction
 du lieu, de la durée hebdomadaire de travail
-et du sexe; pénurie ou excédent de maind'œuvre en fonction de la qualification; perspectives d'occupation; nombre de places vacantes
+et du sexe; pénurie ou excédent de maind’œuvre en fonction de la qualification;
+perspectives d’occupation; nombre de places
+vacantes
+
+Type et méthode d’enquête:
+
 sondage représentatif
-établissements et entreprises des secteurs privé et public
+
+Milieux interrogés:
+
+établissements et entreprises des secteurs
+privé et public
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 trimestrielle
-organisations économiques, instituts de sondage
-aucune
+
+Milieux participant à l’enquête:
+
+organisations économiques, instituts de
+sondage
+
+Dispositions particulières:
+
+moyennant la participation financière des
+cantons, on peut élargir l’échantillon et ainsi
+obtenir des résultats pertinents pour les
+cantons concernés
 
 27
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-28
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
 Statistique des faillites
-nombre d'ouvertures et de liquidations de
-faillites; pertes en francs; nombre de commandements de payer, nombre de saisies et
-de réalisations
+
+Objet de l’enquête:
+
+nombre d’ouvertures et de liquidations de
+faillites; pertes en francs; nombre de
+commandements de payer, nombre de saisies
+et de réalisations
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-offices cantonaux des faillites
-obligatoire
-––
-annuelle
-––
-aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
 Milieux interrogés:
 
+offices cantonaux des faillites
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+–
+
 Dispositions particulières:
+
+aucune
+
+28
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Prix à la production et à l'importation
+Prix à la production et à l’importation
+
+Objet de l’enquête:
+
 prix départ-usine et départ-douane
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Milieux interrogés:
+
 entreprises et établissements privés et
 publics, organisations économiques, services
 administratifs.
-facultatif
-––
+
+Organe responsable de l’enquête:
+
+Renseignement:
+
+Obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
+
+Milieux participant à l’enquête:
+
 organisations économiques
+
+Dispositions particulières:
+
 aucune
 
 29
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-30
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Indice suisse des prix à la consommation
+Indice suisse des prix à la
+consommation
+
+Objet de l’enquête:
+
 évolution des prix à la consommation des
 biens et services qui ont un poids important
-dans le budget des ménages privés.
+dans le budget des ménages privés
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Milieux interrogés:
+
 entreprises et établissements privés et
 publics, services administratifs, organisations
 faîtières.
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
+
+Milieux participant à l’enquête:
+
 mandataires privés
+
+Dispositions particulières:
+
 aucune
+
+30
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral de la statistique
 Indice des loyers, enquête permanente
 indice des loyers et données structurelles
 concernant les logements
+
+Type et méthode d’enquête:
+
 sondage représentatif
+
+Milieux interrogés:
+
 propriétaires, locataires
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 trimestrielle
+
+Milieux participant à l’enquête:
+
 instituts de sondage
-réalisé dans le cadre de l'indice suisse des
-prix à la consommation.
+
+Dispositions particulières:
+
+réalisé dans le cadre de l’indice suisse des
+prix à la consommation
 
 31
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-32
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Enquêtes sur les prix pour la comparaison internationale du pouvoir
-d'achat
-relevés des prix en vue de comparaisons internationales des prix et du pouvoir d’achat.
+Enquêtes sur les prix pour la
+comparaison internationale du
+pouvoir d’achat
+relevés des prix en vue de comparaisons
+internationales des prix et du pouvoir
+d’achat.
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Milieux interrogés:
+
 entreprises et établissements privés et
 publics, organisations économiques, services
-administratifs.
-facultatif
-––
-annuelle
-––
-Ce relevé est effectué en collaboration avec
-l'OCDE, la CE et les pays participants
+administratifs
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
 Renseignement:
-Date de l'enquête:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+–
+
 Dispositions particulières:
+
+ce relevé est effectué en collaboration avec
+l’OCDE, la CE et les pays participants
+
+32
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
 Indice des loyers, enquête structurelle
+
+Objet de l’enquête:
+
 indice des loyers et données structurelles
 concernant les logements
-sondage représentatif permettant d'obtenir
+
+Type et méthode d’enquête:
+
+sondage représentatif permettant d’obtenir
 des résultats au niveau régional
+
+Milieux interrogés:
+
 propriétaires, locataires
+
+Renseignement:
+
 obligatoire
-à partir de 1995
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 tous les deux à trois ans
-cantons, communes (obligatoire)
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 33
@@ -1293,111 +1759,155 @@ aucune
 
 Organe responsable de l’enquête:
 Définition de l’enquête:
-Objet de l’enquête:
-
-Type et méthode d’enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l’enquête:
-Périodicité:
-Milieux participant à l’enquête:
-Dispositions particulières:
-
-34
 
 Statistique
 
 Office fédéral de la statistique
 Indice suisse des prix
 de la construction
-prix à la production des principales prestations pour les types de construction du bâtiment et du génie civil les plus importants; résultats aux niveaux de la Suisse et des régions
+
+Objet de l’enquête:
+
+prix à la production des principales
+prestations pour les types de construction du
+bâtiment et du génie civil les plus importants;
+résultats aux niveaux de la Suisse et des
+régions
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Milieux interrogés:
+
 entreprises, maîtres d’ouvrage des secteurs
-publics et privés, banques, assurances, services des administrations fédérales et cantonales, architectes et ingénieurs
-facultatif
+publics et privés, banques, assurances,
+services des administrations fédérales et
+cantonales, architectes et ingénieurs
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
 à partir de 1998
-trimestrielle (statistique des abattages mensuel)
+
+Périodicité:
+
+trimestrielle (statistique des abattages
+mensuel)
+
+Milieux participant à l’enquête:
+
 organisations du secteur de la construction
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+34
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Objet de l’enquête:
+
 Office fédéral de la statistique
-Statistique de la production, des commandes, des chiffres d’affaires et des
-stocks
+Statistique de la production,
+des commandes, des chiffres d’affaires
+et des stocks
 données sur la production, les commandes,
-les chiffres d'affaires et les stocks de produits
+les chiffres d’affaires et les stocks de produits
 finis
+
+Type et méthode d’enquête:
+
 sondage représentatif
+
+Milieux interrogés:
+
 entreprises, organisations économiques
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 trimestrielle
+
+Milieux participant à l’enquête:
+
 organisations économiques
+
+Dispositions particulières:
+
 aucune
 
 35
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-36
-
 Statistique
+
+Définition de l’enquête:
 
 Office fédéral de la statistique
 Statistique de la production et de la
 valeur ajoutée
+
+Objet de l’enquête:
+
 données comptables, personnes occupées
+
+Type et méthode d’enquête:
+
 enquête exhaustive pour les grandes entreprises et sondage représentatif pour les PME
+
+Milieux interrogés:
+
 entreprises
+
+Renseignement:
+
 facultatif
-––
+
+Date de l’enquête:
+
+–
+
+Organe responsable de l’enquête:
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 organisations économiques
+
+Dispositions particulières:
+
 aucune
+
+36
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral de la statistique
 Chiffres d’affaires du commerce de
@@ -1405,14 +1915,35 @@ détail, relevé conjoncturel
 chiffres d’affaires nominaux du commerce de
 détail et d’activités économiques apparentées
 selon les groupes de produits, le nombre de
-points de vente, la durée d’ouverture.
+points de vente, la durée d’ouverture
+
+Type et méthode d’enquête:
+
 sondage représentatif
+
+Milieux interrogés:
+
 entreprises et établissements du commerce de
 détail.
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
+
+Milieux participant à l’enquête:
+
 organisations économiques
+
+Dispositions particulières:
+
 aucune
 
 37
@@ -1421,133 +1952,198 @@ aucune
 
 Organe responsable de l’enquête:
 Définition de l’enquête:
-Objet de l’enquête:
-
-Type et méthode d’enquête:
-Milieux interrogés:
-Renseignement:
-Date de l’enquête:
-Périodicité:
-Milieux participant à l’enquête:
-Dispositions particulières:
-
-38
 
 Statistique
 
 Office fédéral de la statistique
 Chiffres d’affaires du commerce de
 détail, relevé structurel
+
+Objet de l’enquête:
+
 chiffres d’affaires nominaux du commerce de
 détail et d’activités économiques apparentées
 selon les groupes de produits, la surface de
-vente, le nombre d’emplois.
+vente, le nombre d’emplois
+
+Type et méthode d’enquête:
+
 sondage représentatif, enquête exhaustive
 auprès des grandes entreprises.
-entreprises et établissements du commerce
-de détail.
+
+Milieux interrogés:
+
+entreprises et établissements du commerce de
+détail.
+
+Renseignement:
+
 obligatoire
+
+Date de l’enquête:
+
 –
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 mandataires privés
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+38
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Enquête sur les revenus et la consommation
+Enquête sur les revenus et
+la consommation
+
+Objet de l’enquête:
+
 recettes et dépenses des ménages privés,
 consommation de biens choisis, données
 structurelles concernant les ménages et les
 personnes, consommation et épargne, thèmes
 spéciaux
+
+Type et méthode d’enquête:
+
 sondage représentatif
+
+Milieux interrogés:
+
 ménages privés
+
+Renseignement:
+
 facultatif
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 instituts de sondage
+
+Dispositions particulières:
+
 aucune
 
 39
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 Objet de l’enquête:
-Type et méthode d’enquête:
-Milieux interrogés:
-Renseignement:
-Période de l’enquête:
-Périodicité:
-Milieux participants à l’enquête:
-Dispositions particulières:
-
-40
 
 Statistique
 
 Office fédéral de la statistique
 Indice des primes d’assurance
 primes et données structurelles d’assurances
-sociales et privées.
+sociales et privées
+
+Type et méthode d’enquête:
+
 enquête partielle
-compagnies d’assurance, organisations
-faîtières, services administratifs.
-obligatoire
-dès 2000
-annuelle
-mandataires privés
-aucune
-
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
 
 Milieux interrogés:
+
+compagnies d’assurance, organisations
+faîtières, services administratifs
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participants à l’enquête:
+
+mandataires privés
+
 Dispositions particulières:
+
+aucune
+
+40
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
 Relevé des structures agricoles
-Surface de l'exploitation, effectif de bétail,
-main-d'œuvre et autres données tirées de relevés complémentaires sur la structure des
+
+Objet de l’enquête:
+
+surface de l’exploitation, effectif de bétail,
+main-d’œuvre et autres données tirées de
+relevés complémentaires sur la structure des
 exploitations
-Enquête exhaustive coordonnée avec les relevés servant à l'application des mesures de
-politique agricole et fondée sur l'ordonnance
-du 22 juin 1994 sur les données d'exploitations agricoles (RS 431.914)
-Exploitations agricoles telles que les définit
-l'OFS
-Obligatoire
-Mai
-Annuelle
-Cantons, communes (obligatoire)
-En dérogation à l'article 8, on utilise les données nécessaires à la tenue du Registre des
-entreprises et des établissements
+
+Type et méthode d’enquête:
+
+enquête exhaustive coordonnée avec les
+relevés servant à l’application des mesures de
+politique agricole et fondée sur l’ordonnance
+du 22 juin 1994 sur les données d’exploitations agricoles28 [RO 1994 1688, 1997 704]
+
+Milieux interrogés:
+
+exploitations agricoles telles que les définit
+l’OFS
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+mai
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+cantons, communes (obligatoire)
+
+Dispositions particulières:
+
+en dérogation à l’art. 8, on utilise les données
+nécessaires à la tenue du Registre des entreprises et des établissements
+
+28
+
+Voir actuellement l’O du 7 déc. 1998 sur les données agricoles (RS 919.117.71).
 
 41
 
@@ -1556,15 +2152,6 @@ entreprises et des établissements
 Organe responsable de l’enquête:
 Objet de l’enquête:
 Objet de l’enquête:
-Type et méthode d’enquête:
-Milieux interrogés:
-Renseignement:
-Date de l’enquête:
-Périodicité:
-Milieux participant à l’enquête:
-Dispositions particulières:
-
-42
 
 Statistique
 
@@ -1573,140 +2160,256 @@ Recensement fédéral des entreprises
 du secteur primaire
 entreprises, main-d’œuvre, équipement,
 coordonnées des bâtiments
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-exploitations agricoles, horticoles, forestières, exploitations de pêche et de chasse
+
+Milieux interrogés:
+
+exploitations agricoles, horticoles,
+forestières, exploitations de pêche et de
+chasse
+
+Renseignement:
+
 obligatoire
+
+Date de l’enquête:
+
 –
+
+Périodicité:
+
 tous les 5 ans
+
+Milieux participant à l’enquête:
+
 administrations cantonales et communales
-en dérogation à l’art. 8, les données du relevé sont utilisées pour la tenue du Registre
-des entreprises et des établissements
+
+Dispositions particulières:
+
+en dérogation à l’art. 8, les données du relevé
+sont utilisées pour la tenue du Registre des
+entreprises et des établissements
+
+42
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
 Organe responsable de l’enquête:
 Définition de l’enquête:
+
+Office fédéral de la statistique
+Bilan du marché de la viande et
+de la volaille
+
 Objet de l’enquête:
+
+statistique de synthèse sur la production, la
+consommation et le marché de la viande
+
 Type et méthode d’enquête:
+
+enquête directe sur les abattages, basée sur
+un échantillon d’entreprises
+
 Milieux interrogés:
+
+entreprises d’abattage,
+services vétérinaires des cantons
+
 Renseignement:
+
+obligatoire
+
 Date de l’enquête:
+
+–
+
 Périodicité:
+
+mensuelle (statistique des abattages),
+annuelle (bilan du marché de la viande)
+
 Milieux participant à l’enquête:
+
+Office fédéral de l’agriculture, Office
+vétérinaire fédéral, services vétérinaires des
+cantons
 
 Dispositions particulières:
 
-431.012.1
-
-Office fédéral de la statistique
-Bilan du marché de la viande et de la
-volaille
-statistique de synthèse sur la production, la
-consommation et le marché de la viande
-enquête directe sur les abattages, basée sur
-un échantillon d’entreprises
-entreprises d’abattage,
-services vétérinaires des cantons
-obligatoire
-–
-mensuelle (statistique des abattages),
-annuelle (bilan du marché de la viande)
-Office fédéral de l’agriculture, Office vétérinaire fédéral, services vétérinaires des cantons
 aucune
 
 43
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-
-Milieux interrogés:
-Renseignement
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-
-Dispositions particulières:
-
-44
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique forestière
-Surfaces boisées, volume du bois d'abattage,
-plantations, recettes, dépenses et investissements des entreprises
-enquête exhaustive par questionnaire. Dans
-le cas des entreprises qui tiennent un compte
-d'exploitation forestier, les informations nécessaires sont tirées de ce dernier
-entreprises forestières publiques et services
-forestiers
+Recensement fédéral des arbres
+fruitiers 2001
+
+Objet de l’enquête:
+
+arbres fruitiers sur prairies et champs (hautes
+tiges) selon les espèces et les nouvelles
+plantations
+
+Type et méthode d’enquête:
+
+relevé exhaustif
+
+Milieux interrogés:
+
+exploitations agricoles
+
+Renseignement:
+
 obligatoire
-De décembre à avril
-annuelle
-Office fédéral de l'environnement, des forêts
-et du paysage, forestiers cantonaux, forestiers
-d'arrondissement ou de triage
+
+Date de l’enquête:
+
+15 août–septembre 2001
+
+Périodicité:
+
+tous les 10 ans
+
+Milieux participant à l’enquête:
+
+Office fédéral de l’agriculture, centrales
+cantonales d’arboriculture
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+44
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Statistique annuelle des constructions
-et des logements
-nombre, coût et caractéristiques des constructions projetées, commencées et exécutées
-enquête exhaustive
-maîtres d'ouvrage, architectes, entreprises
+Statistique forestière
+
+Objet de l’enquête:
+
+surfaces boisées, volume du bois d’abattage,
+plantations, recettes, dépenses et investissements des entreprises
+
+Type et méthode d’enquête:
+
+enquête exhaustive par questionnaire. Dans
+le cas des entreprises qui tiennent un compte
+d’exploitation forestier, les informations
+nécessaires sont tirées de ce dernier
+
+Milieux interrogés:
+
+entreprises forestières publiques et services
+forestiers
+
+Renseignement
+
 obligatoire
-––
+
+Date de l’enquête:
+
+de décembre à avril
+
+Périodicité:
+
 annuelle
-cantons, communes
-Dans le cadre de la statistique de la construction et des logements, les cantons et les
-communes sont également tenus de fournir
-les données nécessaires à la tenue du Registre
-fédéral des bâtiments et des logements à
-l’Office fédéral de la statistique, pour autant
-que ce dernier n’en ait pas eu connaissance
-par d’autres sources (art. 7, al. 2 et 3 de
-l'O sur le Registre fédéral des bâtiments et
-des logements).
+
+Milieux participant à l’enquête:
+
+Office fédéral de l’environnement, des forêts
+et du paysage, forestiers cantonaux, forestiers
+d’arrondissement ou de triage
+
+Dispositions particulières:
+
+aucune
 
 45
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
-Type et méthode d'enquête:
+Statistique
+
+Office fédéral de la statistique
+Statistique annuelle des constructions
+et des logements
+nombre, coût et caractéristiques des
+constructions projetées, commencées et
+terminées; caractéristiques supplémentaires
+pour les constructions hors zone à bâtir
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+maîtres d’ouvrage, architectes, entreprises
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+cantons, communes
+
 Dispositions particulières:
+
+dans le cadre de la statistique de la
+construction et des logements, les cantons et
+les communes seront également tenus de
+fournir les données nécessaires à la tenue du
+Registre fédéral des bâtiments et des logements à l’Office fédéral de la statistique, pour
+autant que ce dernier n’en ait pas eu
+connaissance par d’autres sources (art. 7,
+al. 2 et 3 de l’O du 31 mai 2000 sur le
+Registre fédéral des bâtiments et des logements - RS 431.841). La statistique
+comprend également les informations
+nécessaires conformément à l’art. 45, al. 2 de
+O du 28 juin 2000 sur l’aménagement du
+territoire (OAT) (RS 700.1)
 
 46
 
-Statistique
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral de la statistique
 Statistique de la construction de
@@ -1715,741 +2418,1079 @@ nombre et caractéristiques des logements
 dont la construction est autorisée , de ceux
 qui sont en construction et de ceux dont la
 construction est achevée
+
+Type et méthode d’enquête:
+
 enquête partielle
-maîtres d'ouvrage
-obligatoire
-––
-trimestrielle
-cantons, communes
-aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
 Milieux interrogés:
+
+maîtres d’ouvrage
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+trimestrielle
+
+Milieux participant à l’enquête:
+
+cantons, communes
+
 Dispositions particulières:
 
-431.012.1
-
-Office fédéral de la statistique
-Recensement des logements vides ou
-vacants
-nombre et caractéristiques des logements,
-vides ou vacants
-enquête exhaustive
-propriétaires et gérances immobilières
-obligatoire
-––
-annuelle
-cantons, communes (obligatoire)
 aucune
 
 47
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Enquête mensuelle:
-
-Enquête annuelle:
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-48
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique de l'hôtellerie
-périodes d'ouverture et capacités d'hébergement; arrivées et nuitées selon le pays de domicile des hôtes; taux d'occupation des
-chambres
-chambres et lits selon l'équipement proposé
-et les prix
-enquête exhaustive auprès des établissements
-et des propriétaires ou des administrateurs
-propriétaires ou administrateurs des hôtels et
-des établissements de type hôtelier ainsi que
-des établissements de cure (sanatoriums, cliniques d'altitude, établissements thermaux,
-etc.)
-obligatoire
-––
-mensuelle/annuelle
-cantons, communes, associations du tourisme
-L'Office fédéral de la statistique est autorisé,
-si nécessaire, à contrôler sur place les informations communiquées par les personnes
-tenues de renseigner.
+Recensement des logements vides ou
+vacants
+nombre et caractéristiques des logements,
+vides ou vacants
 
-Exécution des relevés statistiques fédéraux
+Type et méthode d’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
+enquête exhaustive
 
 Milieux interrogés:
 
+propriétaires et gérances immobilières
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+cantons, communes (obligatoire)
+
 Dispositions particulières:
+
+aucune
+
+48
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
+- Enquête mensuelle:
+
+- Enquête annuelle:
+
 Office fédéral de la statistique
-Statistique de la parahôtellerie
-Périodes d'ouverture, capacité d'hébergement; nuitées selon le domicile des hôtes
-Maisons et appartements de vacances, chalets, bungalows et chambres privées; enquête
-exhaustive dans les cantons de BE, OW, GR,
-TI, VD, VS et dans certaines localités d'autres cantons. Autres modes d'hébergement
-(enquêtes exhaustives): terrains de camping
-et de caravaning; établissements d'hébergement collectif, dortoirs, foyers, maison appartenant à des associations ou à des clubs,
-relais et cabanes de montagne, établissements
-destinés à des groupes (colonies de vacances,
-cours de vacances, etc.), auberges de jeunesse
-Services cantonaux et communaux, organisations touristiques aux niveaux cantonal,
-régional et local; propriétaires et/ou administrateurs des établissements et des centres
-d'hébergement
-Obligatoire
+Statistique de l’hôtellerie
+périodes d’ouverture et capacités d’hébergement; arrivées et nuitées selon le pays de
+domicile des hôtes; taux d’occupation des
+chambres
+chambres et lits selon l’équipement proposé
+et les prix
+
+Type et méthode d’enquête:
+
+enquête exhaustive auprès des établissements
+et des propriétaires ou des administrateurs
+
+Milieux interrogés:
+
+propriétaires ou administrateurs des hôtels et
+des établissements de type hôtelier ainsi que
+des établissements de cure (sanatoriums,
+cliniques d’altitude, établissements thermaux,
+etc.)
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
 –
-Semestrielle
-Cantons, communes, organisations touristiques, autres associations
-Le financement se répartit par contrat entre la
-Confédération, les cantons et les organisations touristiques
+
+Périodicité:
+
+mensuelle/annuelle
+
+Milieux participant à l’enquête:
+
+cantons, communes, associations du tourisme
+
+Dispositions particulières:
+
+l’Office fédéral de la statistique est autorisé,
+si nécessaire, à contrôler sur place les
+informations communiquées par les
+personnes tenues de renseigner
 
 49
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-50
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Balance touristique
-recettes et dépenses touristiques de la Suisse
-avec l'étranger
-enquêtes partielles
-entreprises et organisations touristiques, organisations économiques et fournisseurs de
-biens et de services dans le domaine du tourisme, particuliers
-facultatif
-––
-annuelle
-Banque nationale suisse
-aucune
+Statistique de la parahôtellerie
 
-Exécution des relevés statistiques fédéraux
+Objet de l’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
+périodes d’ouverture, capacité d’hébergement; nuitées selon le domicile des hôtes
 
-Type et méthode d'enquête:
+Type et méthode d’enquête:
+
+maisons et appartements de vacances,
+chalets, bungalows et chambres privées;
+enquête exhaustive dans les cantons de BE,
+OW, GR, TI, VD, VS et dans certaines
+localités d’autres cantons. Autres modes
+d’hébergement (enquêtes exhaustives):
+terrains de camping et de caravaning;
+établissements d’hébergement collectif,
+dortoirs, foyers, maison appartenant à des
+associations ou à des clubs, relais et cabanes
+de montagne, établissements destinés à des
+groupes (colonies de vacances, cours de
+vacances, etc.), auberges de jeunesse
 
 Milieux interrogés:
+
+services cantonaux et communaux,
+organisations touristiques aux niveaux
+cantonal, régional et local; propriétaires et/ou
+administrateurs des établissements et des
+centres d’hébergement
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+semestrielle
+
+Milieux participant à l’enquête:
+
+cantons, communes, organisations touristiques, autres associations
+
 Dispositions particulières:
+
+le financement se répartit par contrat entre la
+Confédération, les cantons et les organisations touristiques
+
+50
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
+
 Office fédéral de la statistique
-Véhicules à moteur neufs mis en
-circulation
-véhicules neufs selon le genre, le pays d'origine, le canton, la marque, le modèle et les
-caractéristiques techniques
-exploitation statistique de la banque de données centrale du Contrôle fédéral des véhicules, enquête exhaustive
-offices cantonaux de la circulation routière
-obligatoire
-––
-mensuelle et annuelle
-Etat-major général/logistique, Contrôle fédéral des véhicules
+Balance touristique
+recettes et dépenses touristiques de la Suisse
+avec l’étranger
+
+Type et méthode d’enquête:
+
+enquêtes partielles
+
+Milieux interrogés:
+
+entreprises et organisations touristiques,
+organisations économiques et fournisseurs de
+biens et de services dans le domaine du
+tourisme, particuliers
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Banque nationale suisse
+
+Dispositions particulières:
+
 aucune
 
 51
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-52
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Parc des véhicules à moteur
-véhicules immatriculés en Suisse au 30 septembre, selon le genre, le pays d'origine, le
-canton, la marque, le modèle et les caractéristiques techniques
-exploitation statistique de la banque de données centrale du Contrôle fédéral des véhicules, enquête exhaustive
+Mise en circulation de véhicules neufs
+
+Objet de l’enquête:
+
+véhicules neufs selon le genre, le pays
+d’origine, le canton, la marque, le modèle et
+les caractéristiques techniques
+
+Type et méthode d’enquête:
+
+exploitation statistique de la banque de
+données centrale du Contrôle fédéral des
+véhicules, enquête exhaustive
+
+Milieux interrogés:
+
 offices cantonaux de la circulation routière
+
+Renseignement:
+
 obligatoire
-––
-annuelle
-Etat-major général/logistique, Contrôle fédéral des véhicules
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+mensuelle et annuelle
+
+Milieux participant à l’enquête:
+
+Etat-major général/logistique, Contrôle
+fédéral des véhicules
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+52
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Enquête sur les transports routiers de
-marchandises
-Prestations (kilomètres, tonnes, tonnes-kilomètres), selon les itinéraires, la nature des
-marchandises et le genre de trafic
-Enquête par correspondance, exploitation des
-disques de tachygraphes
-Détenteurs de véhicules utilitaires immatriculés en Suisse
-Obligatoire
-1998 (jours de référence répartis sur l'année)
-Tous les cinq ans
-Etat-major général/logistique, Contrôle fédéral des véhicules
-Enquête complémentaire: trafic marchandises
-routier international (responsable: Office fédéral du développement territorial)
+Parc des véhicules routiers
+
+Objet de l’enquête:
+
+véhicules routiers immatriculés en Suisse au
+30 septembre, selon le genre, le pays
+d’origine, le canton, la marque, le modèle et
+les caractéristiques techniques
+
+Type et méthode d’enquête:
+
+exploitation statistique de la banque de
+données centrale du Contrôle fédéral des
+véhicules, enquête exhaustive
+
+Milieux interrogés:
+
+offices cantonaux de la circulation routière
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Etat-major général/logistique, Contrôle
+fédéral des véhicules
+
+Dispositions particulières:
+
+aucune
 
 53
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-54
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Accidents de la circulation routière
-selon le canton, le nombre et le type d'accident, le genre d'objet impliqué, l'emplacement de l'accident et le genre de route, les
-conditions de la route, les conditions atmosphériques et autres éléments déterminants;
-personnes accidentées selon l'âge et le sexe,
-conséquences de l'accident
-enquête exhaustive
-services de police cantonaux et municipaux
+Enquête sur les transports routiers de
+marchandises
+
+Objet de l’enquête:
+
+prestations (kilomètres, tonnes, tonnes-kilomètres), selon les itinéraires, la nature des
+marchandises et le genre de trafic
+
+Type et méthode d’enquête:
+
+enquête par correspondance, exploitation des
+disques de tachygraphes
+
+Milieux interrogés:
+
+détenteurs de véhicules utilitaires immatriculés en Suisse
+
+Renseignement:
+
 obligatoire
-––
-permanente
-cantons, communes
-aucune
+
+Date de l’enquête:
+
+1998 (jours de référence répartis sur l’année)
+
+Périodicité:
+
+tous les cinq ans
+
+Milieux participant à l’enquête:
+
+Etat-major général/logistique, Contrôle
+fédéral des véhicules
+
+Dispositions particulières:
+
+enquête complémentaire: trafic marchandises
+routier international (responsable: Office
+fédéral du développement territorial)
+
+54
 
 431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral de la statistique
-Compte routier
-dépenses et revenus imputables à la construction, à l'entretien et à l'exploitation de
-l'infrastructure routière de la Confédération,
-des cantons et des communes et des corporations routières
-Confédération et cantons: enquête exhaustive; communes: enquête par sondage
-Office fédéral des routes, administrations
-cantonales et communales, corporations
-routières
+Accidents de la circulation routière
+selon le canton, le nombre et le type
+d’accident, le genre d’objet impliqué,
+l’emplacement de l’accident et le genre de
+route, les conditions de la route, les
+conditions atmosphériques et autres éléments
+déterminants; personnes accidentées selon
+l’âge et le sexe, conséquences de l’accident
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+services de police cantonaux et municipaux
+
+Renseignement:
+
 obligatoire
-––
-annuelle
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+permanente
+
+Milieux participant à l’enquête:
+
+Office fédéral des routes, cantons, communes
+
+Dispositions particulières:
+
 aucune
 
 55
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-56
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Entrées en Suisse de véhicules à
-moteur
-voitures de tourisme et motocycles étrangers
-passant la frontière, selon la provenance et
-la destination
-comptage
-––
-––
-––
-permanente
-Administration fédérale des douanes
+Compte routier
+
+Objet de l’enquête:
+
+dépenses et revenus imputables à la
+construction, à l’entretien et à l’exploitation
+de l’infrastructure routière de la Confédération, des cantons et des communes et des
+corporations routières
+
+Type et méthode d’enquête:
+
+Confédération et cantons: enquête
+exhaustive; communes: enquête par sondage
+
+Milieux interrogés:
+
+Office fédéral des routes, administrations
+cantonales et communales, corporations
+routières
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+56
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
+
 Office fédéral de la statistique
-Statistique des transports publics et
-compte ferroviaire
-données techniques, véhicules, prestations
-d'exploitation et prestations de transport, effectifs du personnel et finances des entreprises de transport public
-enquête exhaustive
-entreprises de transport public
-obligatoire
-––
-annuelle
-Office fédéral des transports
+Entrées en Suisse de véhicules à
+moteur
+voitures de tourisme passant la frontière,
+selon la provenance et la destination
+
+Type et méthode d’enquête:
+
+comptage
+
+Milieux interrogés:
+
+–
+
+Renseignement:
+
+–
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+permanente
+
+Milieux participant à l’enquête:
+
+Administration fédérale des douanes
+
+Dispositions particulières:
+
 aucune
 
 57
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-58
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique des caisses de pension
-forme juridique, caractéristiques, règlement
-(financement et prétentions juridiques) et assurés (actifs et retraités) des institutions de
-prévoyance; données techniques (propres à
-chaque sexe) et comptables en matière d'assurances
+Statistique des transports publics et
+compte ferroviaire
+
+Objet de l’enquête:
+
+données techniques, véhicules, prestations
+d’exploitation et prestations de transport,
+effectifs du personnel et finances des entreprises de transport public
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-institutions de prévoyance professionnelle
-de droit privé et de droit public; institutions
-qui assument des tâches spécifiques dans le
-cadre de la prévoyance professionnelle
+
+Milieux interrogés:
+
+entreprises de transport public
+
+Renseignement:
+
 obligatoire
-––
-bisannuelle
-Office fédéral des assurances sociales
-les modifications apportées au questionnaire
-sont communiquées l'année qui précède l'enquête
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Office fédéral des transports
+
+Dispositions particulières:
+
+aucune
+
+58
 
 431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Office fédéral de la statistique
-Statistique des établissements
-non hospitaliers
-établissements selon la forme juridique, le
-genre d'activités, l'aménagement et l'équipement. Nombre et données structurelles des
-employés et des patients. Compte d'exploitation.
+Statistique des caisses de pension
+
+Objet de l’enquête:
+
+forme juridique, caractéristiques, règlement
+(financement et prétentions juridiques) et
+assurés (actifs et retraités) des institutions de
+prévoyance; données techniques (propres à
+chaque sexe) et comptables en matière
+d’assurances
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-Maisons pour personnes âgées, institutions
-pour invalides, alcooliques et toxicomanes,
-établissements de convalescence et de traitements psycho-sociaux
+
+Milieux interrogés:
+
+institutions de prévoyance professionnelle de
+droit privé et de droit public; institutions qui
+assument des tâches spécifiques dans le cadre
+de la prévoyance professionnelle
+
+Renseignement:
+
 obligatoire
-––
-annuelle
-cantons
-Les cantons sont responsables de la réalisation de l'enquête sur leur territoire. Ils annoncent à l'Office la création de nouveaux et la
-disparition d'anciens établissements. Les
-données sont utilisées conformément aux articles 49 à 51, 53 à 56, 58 et 59 de la loi du
-18 mars 1994 sur l'assurance-maladie (RS
-832.10) et à l'article 30 de l'ordonnance du
-27 juin 1995 sur l'assurance-maladie (RS
-832.102), qui concerne les tâches de surveillance et de contrôle qu'assume l'Office
-fédéral des assurances sociales. A la demande
-des établissements, les cantons peuvent solliciter le Département fédéral de l'intérieur
-pour renvoyer l'introduction d'un à deux ans
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+bisannuelle
+
+Milieux participant à l’enquête:
+
+Office fédéral des assurances sociales
+
+Dispositions particulières:
+
+les modifications apportées au questionnaire
+sont communiquées l’année qui précède
+l’enquête
 
 59
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-60
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique des hôpitaux
-forme juridique, genre d'activité, infrastructure et équipement. Possibilités de formation,
-lits, jours d'hospitalisation et prestations. Effectif et structure du personnel et des patients. Compte d'exploitation et compte d'investissement
+Statistique des établissements
+non hospitaliers
+
+Objet de l’enquête:
+
+établissements selon la forme juridique, le
+genre d’activités, l’aménagement et l’équipement. Nombre et données structurelles des
+employés et des patients. Compte d’exploitation
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-hôpitaux
-obligatoire
-––
-annuelle
-cantons, communes, associations de santé
-publique
-Les cantons sont responsables de la réalisation de l'enquête sur leur territoire. Ils annoncent à l'Office la création de nouveaux et la
-disparition d'anciens établissements. Les
-données sont utilisées conformément aux articles 49 à 51, 53 à 56, 58 et 59 de la loi du
-18 mars 1994 sur l'assurance-maladie (RS
-832.10) et à l'article 30 de l'ordonnance du
-27 juin 1995 sur l'assurance-maladie (RS
-832.102), qui concerne les tâches de surveillance et de contrôle qu'assume l'Office
-fédéral des assurances sociales. A la demande
-des établissements, les cantons peuvent solliciter le Département fédéral de l'intérieur
-pour renvoyer l'introduction d'un à deux ans
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
 Milieux interrogés:
+
+Maisons pour personnes âgées, institutions
+pour invalides, alcooliques et toxicomanes,
+établissements de convalescence et de
+traitements psycho-sociaux
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+cantons
+
 Dispositions particulières:
+
+les cantons sont responsables de la réalisation
+de l’enquête sur leur territoire. Ils annoncent
+à l’Office la création de nouveaux et la
+disparition d’anciens établissements. Les
+données sont utilisées conformément aux
+art. 49 à 51, 53 à 56, 58 et 59 de la loi du
+18 mars 1994 sur l’assurance-maladie
+(RS 832.10) et à l’art. 30 de l’ordonnance du
+27 juin 1995 sur l’assurance-maladie
+(RS 832.102), qui concerne les tâches de surveillance et de contrôle qu’assume l’Office
+fédéral des assurances sociales. A la demande
+des établissements, les cantons peuvent
+solliciter le Département fédéral de
+l’intérieur pour renvoyer l’introduction d’un
+à deux ans
+
+60
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Statistique médicale des hôpitaux
-caractéristiques socio-démographiques, données concernant l'hospitalisation, codes des
-diagnostics, codes des opérations des patients
-qui subissent des soins intra-muros (durée
-d'hospitalisation de plus de 24 heures)
+Statistique des hôpitaux
+
+Objet de l’enquête:
+
+forme juridique, genre d’activité, infrastructure et équipement. Possibilités de formation,
+lits, jours d’hospitalisation et prestations.
+Effectif et structure du personnel et des
+patients. Compte d’exploitation et compte
+d’investissement
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 hôpitaux
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 cantons, communes, associations de santé
 publique
-Les diagnostics et les problèmes de santé s'y
-rapportant doivent être codés au moyen du
-code à quatre positions de la Classification
-internationale des maladies (CIM), 10e révision, et les interventions chirurgicales au
-moyen du code à quatre positions de l'édition
-suisse de la classification américaine des opérations, ICD-9-CM-Vol. 3.
+
+Dispositions particulières:
+
+les cantons sont responsables de la réalisation
+de l’enquête sur leur territoire. Ils annoncent
+à l’Office la création de nouveaux et la
+disparition d’anciens établissements. Les
+données sont utilisées conformément aux
+art. 49 à 51, 53 à 56, 58 et 59 de la loi du
+18 mars 1994 sur l’assurance-maladie
+(RS 832.10) et à l’article 30 de l’ordonnance
+du 27 juin 1995 sur l’assurance-maladie
+(RS 832.102), qui concerne les tâches de surveillance et de contrôle qu’assume l’Office
+fédéral des assurances sociales. A la demande
+des établissements, les cantons peuvent
+solliciter le Département fédéral de
+l’intérieur pour renvoyer l’introduction d’un
+à deux ans
 
 61
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-62
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Inventaire des données cantonales
-sur les professions de la santé
-lois et règlements cantonaux, nombre et caractéristiques des professions de la santé et
-des professions paramédicales
+Statistique médicale des hôpitaux
+caractéristiques socio-démographiques,
+données concernant l’hospitalisation, codes
+des diagnostics, codes des opérations des
+patients qui subissent des soins intra-muros
+(durée d’hospitalisation de plus de 24 heures)
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-directions cantonales de la santé publique et
-offices cantonaux de statistique
-facultatif
-1995
-tous les deux ans
-––
-aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-
-Type et méthode d'enquête:
 Milieux interrogés:
+
+hôpitaux
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+cantons, communes, associations de santé
+publique
 
 Dispositions particulières:
 
+les diagnostics et les problèmes de santé s’y
+rapportant doivent être codés au moyen du
+code à quatre positions de la Classification
+internationale des maladies (CIM),
+10e révision, et les interventions chirurgicales
+au moyen du code à quatre positions de
+l’édition suisse de la classification
+américaine des opérations, ICD-9-CM-Vol. 3
+
+62
+
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Statistique du traitement et de l’assistance ambulatoire dans le domaine de
-l’alcool et de la drogue
-entrées et sorties; état de santé et caractéristiques socio-démographiques des patients, mesures adoptées, problèmes liés à l'alcool et à
-la drogue
+Inventaire des données cantonales
+sur les professions de la santé
+
+Objet de l’enquête:
+
+lois et règlements cantonaux, nombre et
+caractéristiques des professions de la santé et
+des professions paramédicales
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-institutions d'assistance aux patients victimes
-de l'alcool et de la drogue
+
+Milieux interrogés:
+
+directions cantonales de la santé publique et
+offices cantonaux de statistique
+
+Renseignement:
+
 facultatif
-––
-mensuelle
-Office fédéral de la santé publique, Institut
-suisse de prophylaxie de l'alcoolisme et autres toxicomanies
+
+Date de l’enquête:
+
+1995
+
+Périodicité:
+
+tous les deux ans
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 63
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-64
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Enquête suisse sur la santé
-caractéristiques socio-démographiques et
-économiques, état de santé, attitudes et habitudes de vie, comportement en matière de
-santé, infirmités et éléments pouvant influencer négativement la santé, offre et utilisation
-des prestations des institutions sanitaires et
-sociales, comportement à l'égard des assurances et de la sécurité sociale
-enquête par sondage auprès de 16 000 personnes au moins, par voie téléphonique,
-orale ou écrite
-personnes vivant dans un ménage privé ou
-collectif
-facultatif
-––
-tous les cinq ans, la première en 1992/93
-instituts de sondage; communes et services
-régionaux de statistique
-Les communes dans lesquelles des personnes
-doivent être interrogées permettent l'accès à
-leur registre.
+Statistique du traitement et de
+l’assistance ambulatoire dans le
+domaine de l’alcool et de la drogue
 
-Exécution des relevés statistiques fédéraux
+Objet de l’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
+entrées et sorties; état de santé et caractéristiques socio-démographiques des patients,
+mesures adoptées, problèmes liés à l’alcool et
+à la drogue
 
-Type et méthode d'enquête:
+Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+institutions d’assistance aux patients victimes
+de l’alcool et de la drogue
+
 Renseignement:
-Date de l'enquête:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+mensuelle
+
+Milieux participant à l’enquête:
+
+Office fédéral de la santé publique, Institut
+suisse de prophylaxie de l’alcoolisme et
+autres toxicomanies
+
 Dispositions particulières:
+
+aucune
+
+64
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Statistique des données économiques
-par cas
-données socio-démographiques, données
-concernant l'hospitalisation, codes des diagnostics, codes des opérations, montant facturé et nombre de prestations par position
-GRAT/INFRA des patients traités (soins intra-muros, hospitalisations de jour, traitements ambulatoires)
-enquête exhaustive
-hôpitaux
+Enquête suisse sur la santé
+
+Objet de l’enquête:
+
+caractéristiques socio-démographiques et
+économiques, état de santé, attitudes et
+habitudes de vie, comportement en matière
+de santé, infirmités et éléments pouvant
+influencer négativement la santé, offre et
+utilisation des prestations des institutions
+sanitaires et sociales, comportement à l’égard
+des assurances et de la sécurité sociale
+
+Type et méthode d’enquête:
+
+enquête par sondage auprès de 16 000 personnes au moins, par voie téléphonique,
+orale ou écrite, enquête indirecte
+
+Milieux interrogés:
+
+personnes vivant dans un ménage privé ou
+collectif
+
+Renseignement:
+
 facultatif
-––
-annuelle
-cantons, communes, associations de santé
-publique
-Les diagnostics et les problèmes de santé s'y
-rapportant doivent être codés au moyen du
-code à quatre positions de la Classification
-internationale des maladies (CIM), 10e révision, et les interventions chirurgicales au
-moyen du code à quatre positions de l'édition
-suisse de la classification américaine des opérations, ICD-9-CM-Vol. 3.
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+tous les cinq ans, la première en 1992/93
+
+Milieux participant à l’enquête:
+
+instituts de sondage; communes, cantons et
+services régionaux de statistique
+
+Dispositions particulières:
+
+les communes et les cantons dans lesquels
+des personnes doivent être interrogées
+mettent à disposition leurs données
+administratives et leurs données figurant dans
+des registres
 
 65
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-66
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique des bénéficiaires de l'aide
-sociale
-Bénéficiaires de prestations liées aux besoins
-versées par les cantons ou les communes
-Enquête exhaustive réalisée pendant une année à partir d'un échantillon de communes
-Services communaux responsables en la matière
-Obligatoire
-A partir de 1999
-Annuelle
-Cantons, communes
-––
+Statistique des données économiques
+par cas
 
-Exécution des relevés statistiques fédéraux
+Objet de l’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
+données socio-démographiques, données
+concernant l’hospitalisation, codes des
+diagnostics, codes des opérations, montant
+facturé et nombre de prestations par position
+GRAT/INFRA des patients traités (soins
+intra-muros, hospitalisations de jour, traitements ambulatoires)
 
-Type et méthode d'enquête:
+Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+hôpitaux
+
 Renseignement:
-Date de l'enquête:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+cantons, communes, associations de santé
+publique
+
 Dispositions particulières:
+
+les diagnostics et les problèmes de santé s’y
+rapportant doivent être codés au moyen du
+code à quatre positions de la Classification
+internationale des maladies (CIM), 10e révision, et les interventions chirurgicales au
+moyen du code à quatre positions de l’édition
+suisse de la classification américaine des
+opérations, ICD-9-CM-Vol. 3
+
+66
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Personnes en cours de formation
-élèves, étudiants, classes, contrats d'apprentissage (seulement pour les professions réglementées par l'OFPT), certificats. Particularités socio-démographiques, caractéristiques
-de la formation scolaire.
-enquête exhaustive
-cantons, écoles, associations
+Statistique des bénéficiaires de l’aide
+sociale
+
+Objet de l’enquête:
+
+bénéficiaires de prestations liées aux besoins
+versées par les cantons ou les communes
+
+Type et méthode d’enquête:
+
+enquête exhaustive réalisée pendant une
+année à partir d’un échantillon de communes
+
+Milieux interrogés:
+
+services communaux responsables en la
+matière
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+à partir de 1999
+
+Périodicité:
+
 annuelle
-cantons, communes, associations
-aucune
+
+Milieux participant à l’enquête:
+
+cantons, communes, Centrale de compen.
+sation de l’AVS/AI, Office fédéral des
+assurances, Secrétariat d’Etat à l’économie
+
+Dispositions particulières:
+
+–
 
 67
 
@@ -2459,155 +3500,259 @@ Organe responsable de l’enquête:
 Définition de l’enquête:
 Objet de l’enquête:
 
+Statistique
+
+Office fédéral de la statistique
+Personnes en cours de formation
+élèves, étudiants, classes, contrats d’apprentissage (seulement pour les professions
+réglementées par l’OFPT), certificats.
+Particularités socio-démographiques,
+caractéristiques de la formation scolaire
+
 Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+cantons, écoles, associations
+
 Renseignement:
+
+obligatoire
+
 Date de l’enquête:
 
+–
+
 Périodicité:
+
+annuelle
+
 Milieux participant à l’enquête:
+
+cantons, communes, associations
 
 Dispositions particulières:
 
+aucune
+
 68
 
-Statistique
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral de la statistique
 Evaluation des compétences chez les
 jeunes de 15 ans
-Enquête principale: profils de performance
+enquête principale: profils de performance
 des élèves de 15 ans; compétences en lecture,
 en mathématique et en sciences ainsi que
-compétences transversales.
-Enquêtes complémentaires: passages de la
-formation à la vie active.
+compétences transversales
+enquêtes complémentaires: passages de la
+formation à la vie active
+
+Type et méthode d’enquête:
+
 sondage représentatif
-élèves et établissements scolaires
-facultatif
-Enquête principale: premier cycle en 2000.
-Enquêtes complémentaires: au terme de
-l’enquête principale.
-Enquête principale: tous les trois ans.
-CDIP, cantons, écoles, instituts de sondage
-(uniquement pour les enquêtes complémentaires).
-Les noms et adresses des personnes interrogées lors de l’enquête principale peuvent être
-conservés pour les enquêtes complémentaires.
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
 Milieux interrogés:
 
+élèves et établissements scolaires
+
 Renseignement:
-Date de l'enquête:
+
+facultatif
+
+Date de l’enquête:
+
+enquête principale: premier cycle en 2000
+enquêtes complémentaires: au terme de
+l’enquête principale.
+
 Périodicité:
-Milieux participant à l'enquête:
+
+enquête principale: tous les trois ans
+
+Milieux participant à l’enquête:
+
+CDIP, cantons, écoles, instituts de sondage
+(uniquement pour les enquêtes complémentaires)
+
 Dispositions particulières:
 
-431.012.1
-
-Office fédéral de la statistique
-Statistique des maturités et des
-brevets d'enseignants
-maturités délivrées en Suisse par les collèges,
-la Commission fédérale de maturité (CFM) et
-les écoles professionnelles, brevets
-d’enseignants délivrés par les écoles
-normales.
-enquête exhaustive
-collèges, Office fédéral de l’éducation et de la
-science pour la Commission fédérale de maturité, écoles normales et institutions de formation des maîtres, écoles professionnelles.
-obligatoire
-––
-annuelle
-––
-aucune
+les noms et adresses des personnes
+interrogées lors de l’enquête principale
+peuvent être conservés pour les enquêtes
+complémentaires
 
 69
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-70
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Personnel enseignant
-non universitaire
-personnel enseignant (caractéristiques démographiques, statut, formation) et prestations
-d'enseignement
-enquête exhaustive (statistique secondaire;
-questionnaire)
-cantons, écoles
+Statistique des maturités et des
+brevets d’enseignants
+
+Objet de l’enquête:
+
+maturités délivrées en Suisse par les collèges,
+la Commission fédérale de maturité (CFM) et
+les écoles professionnelles, brevets
+d’enseignants délivrés par les écoles
+normales.
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+collèges, Office fédéral de l’éducation et de la
+science pour la Commission fédérale de
+maturité, écoles normales et institutions de
+formation des maîtres, écoles professionnelles
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-cantons, écoles
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
+
+70
 
 431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
-Type et méthode d'enquête:
+Office fédéral de la statistique
+Personnel enseignant
+non universitaire
+
+Objet de l’enquête:
+
+personnel enseignant (caractéristiques démographiques, statut, formation) et prestations
+d’enseignement
+
+Type et méthode d’enquête:
+
+enquête exhaustive (statistique secondaire;
+questionnaire)
+
 Milieux interrogés:
 
+cantons, écoles
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+cantons, écoles
 
 Dispositions particulières:
 
+aucune
+
+71
+
+431.012.1
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Statistique
+
 Office fédéral de la statistique
 Fichier suisse des étudiants
+
+Objet de l’enquête:
+
 études et examens (environ 20 variables) des
 personnes immatriculées dans une haute
-école suisse (y compris les hautes écoles spécialisées) ou subissant un examen sanctionnant les études universitaires devant un organe extra-universitaire
+école suisse (y compris les hautes écoles
+spécialisées) ou subissant un examen
+sanctionnant les études universitaires devant
+un organe extra-universitaire
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 Hautes écoles (y compris les hautes écoles
-spécialisées), organes d'examen universitaires
-et extra-universitaires, Office fédéral de la
-santé publique, Conférence universitaire
-suisse
+spécialisées), organes d’examen universitaires et extra-universitaires, Office
+fédéral de la santé publique, Conférence universitaire suisse
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 semestrielle pour les étudiants, permanente
 pour les examens
+
+Milieux participant à l’enquête:
+
 Conférence des secrétaires généraux des universités suisses, Conférence des directeurs de
-l'instruction publique, OFPT
-Avec l’accord des intéressés, il est possible
+l’instruction publique, OFPT
+
+Dispositions particulières:
+
+avec l’accord des intéressés, il est possible
 d’utiliser certaines informations dans certains
 buts administratifs.
-En vertu de l’art. 10, al. 3ter, de la loi sur la
-statistique fédérale (RS 431.01), les cantons
-et les hautes écoles peuvent obtenir à partir
-du Fichier suisse des étudiants, pour chaque
-personne immatriculée, pour le semestre concerné, les informations suivantes:
+En vertu de l’art. 10, al. 3ter, de la loi du
+9 octobre 1992 sur la statistique fédérale
+(RS 431.01), les cantons et les hautes écoles
+peuvent obtenir à partir du Fichier suisse des
+étudiants, pour chaque personne immatriculée, pour le semestre concerné, les informations suivantes:
 le numéro matricule suisse; la haute école;
 le semestre d’étude; la catégorie, le niveau et
-la filière d’étude; la date, le niveau et la filière du dernier examen réussi; l’indication
+la filière d’étude; la date, le niveau et la
+filière du dernier examen réussi; l’indication
 s’il s’agit de la première ou de la deuxième
 voie d’étude; le nombre total de semestres
 d’études en Suisse dans la filière d’étude
@@ -2616,531 +3761,736 @@ l’obtention du titre donnant accès aux études
 universitaires;
 le titre, le lieu et la date d’obtention du titre
 donnant accès aux études universitaires;
-la date de naissance et le sexe de l’étudiant.
-
-71
-
-431.012.1
-
-Organe chargé de l’enquête:
-Définition de l’enquête:
-
-Objet de l’enquête:
-
-Type et méthode d’enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l’enquête:
-
-Périodicité:
-
-Milieux participant à l’enquête:
-Dispositions particulières:
+la date de naissance et le sexe de l’étudiant
 
 72
 
-Statistique
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe chargé de l’enquête:
+Définition de l’enquête:
 
 Office fédéral de la statistique
 Enquête auprès des diplômés
 universitaires portant sur le passage
 des études à la profession
-études, recherche d’emploi à la fin des études, parcours professionnel en considérant
+
+Objet de l’enquête:
+
+études, recherche d’emploi à la fin des
+études, parcours professionnel en considérant
 en particulier la situation une année et cinq
-ans après la fin des études, formation continue et engagement hors du cadre professionnel au cours des ans
+ans après la fin des études, formation
+continue et engagement hors du cadre
+professionnel au cours des ans
+
+Type et méthode d’enquête:
+
 enquête exhaustive, panel
+
+Milieux interrogés:
+
 diplômés des universités et des hautes écoles
 spécialisées (y compris les écoles supérieures
 actuelles)
+
+Renseignement:
+
 facultatif
-Première enquête: dans l’année suivant la fin
-des études.
-Deuxième enquête: quelques années après la
-fin des études.
+
+Date de l’enquête:
+
+première enquête: dans l’année suivant la fin
+des études
+deuxième enquête: quelques années après la
+fin des études
+
+Périodicité:
+
 première enquête: tous les deux ans depuis
 1977 (hautes écoles universitaires) et depuis
-1993 (hautes écoles spécialisées);
+1993 (hautes écoles spécialisées)
 deuxième enquête: tous les deux ans dès
 2001
+
+Milieux participant à l’enquête:
+
 instituts de sondage
-aucune
-
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
 
 Dispositions particulières:
 
-431.012.1
-
-Office fédéral de la statistique
-Fichier suisse du personnel des hautes
-écoles suisses
-prestations des personnes employées dans les
-hautes écoles suisses (hautes écoles spécialisées incluses).
-enquête exhaustive
-hautes écoles (y compris les hautes écoles
-spécialisées)
-obligatoire
-––
-annuelle
-Conférence des secrétaires des universités
-suisses, Conférence des directeurs de l'instruction publique, OFPT
 aucune
 
 73
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
-Objet de l'enquête:
+Statistique
 
-Type et méthode d'enquête:
+Office fédéral de la statistique
+Fichier suisse du personnel des hautes
+écoles suisses
+
+Objet de l’enquête:
+
+prestations des personnes employées dans les
+hautes écoles suisses (hautes écoles
+spécialisées incluses)
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
 
+hautes écoles (y compris les hautes écoles
+spécialisées)
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Conférence des secrétaires des universités
+suisses, Conférence des directeurs de
+l’instruction publique, OFPT
 
 Dispositions particulières:
 
+aucune
+
 74
 
-Statistique
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Objet de l’enquête:
 
 Office fédéral de la statistique
 Statistique des finances des hautes
 écoles (y compris les hautes écoles
 spécialisées)
-charges et revenus, recettes et dépenses, financement des hautes écoles (y compris les
+charges et revenus, recettes et dépenses,
+financement des hautes écoles (y compris les
 hautes écoles spécialisées)
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-hautes écoles (y compris les hautes écoles
-spécialisées), organes de contrôle, Conférence universitaire suisse, Fonds national
-suisse, administrations cantonales
-obligatoire
-––
-annuelle
-Conférence des secrétaires des universités
-suisses, Conférences des directeurs de l'instruction publique, OFPT
-aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-
-Type et méthode d'enquête:
 Milieux interrogés:
+
+hautes écoles (y compris les hautes écoles
+spécialisées), organes de contrôle,
+Conférence universitaire suisse, Fonds
+national suisse, administrations cantonales
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Conférence des secrétaires des universités
+suisses, Conférences des directeurs de
+l’instruction publique, OFPT
+
 Dispositions particulières:
 
-431.012.1
-
-Office fédéral de la statistique
-Relevé sur la recherche et le développement dans l'administration fédérale
-et dans les administrations cantonales
-moyens financiers et en personnel consacrés
-à la recherche et au développement par l'administration fédérale et les administrations
-cantonales
-enquête exhaustive (via ARAMIS)
-offices fédéraux et administrations cantonales
-obligatoire pour les office fédéraux
-––
-annuelle
-––
 aucune
 
 75
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-76
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Relevé sur la recherche et le développement dans les entreprises privées
+Relevé sur la recherche et le
+développement dans l’administration
+fédérale et dans les administrations
+cantonales
 moyens financiers et en personnel consacrés
-à la recherche et au développement par les
-entreprises privées
-enquête partielle
-entreprises privées
-facultatif
-––
-tous les quatre ans
-Union suisse du commerce et de l'industrie
+à la recherche et au développement par
+l’administration fédérale et les administrations cantonales
+
+Type et méthode d’enquête:
+
+enquête exhaustive (via ARAMIS)
+
+Milieux interrogés:
+
+offices fédéraux et administrations
+cantonales
+
+Renseignement:
+
+obligatoire pour les office fédéraux
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Participants à l'enquête:
-Dispositions particulières:
+76
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Relevé sur la recherche et le développement dans le secteur tertiaire
-moyens consacrés, sur les plans personnel et
-financier, à la recherche et au développement
-des institutions du secteur tertiaire
-enquête exhaustive
-hautes écoles, hautes écoles spécialisées,
-écoles techniques supérieures
-obligatoire
-––
-annuelle
-––
+Relevé sur la recherche et le
+développement dans les entreprises
+privées
+
+Objet de l’enquête:
+
+moyens financiers et en personnel consacrés
+à la recherche et au développement par les
+entreprises privées
+
+Type et méthode d’enquête:
+
+enquête partielle
+
+Milieux interrogés:
+
+entreprises privées
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+tous les quatre ans
+
+Milieux participant à l’enquête:
+
+Union suisse du commerce et de l’industrie
+
+Dispositions particulières:
+
 aucune
 
 77
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-
-Dispositions particulières:
-
-78
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Indicateurs des activités culturelles
-création, production, diffusion et consommation culturelles; auteurs, institutions, manifestations culturelles, spectacles, publics, finances, personnel, etc.
-enquêtes exhaustives et enquête par sondage
-bibliothèques, producteurs et distributeurs
-de films, cinémas, médias
-facultatif
-à partir de 1993
+Relevé sur la recherche et le
+développement dans le secteur
+tertiaire
+
+Objet de l’enquête:
+
+moyens consacrés, sur les plans personnel et
+financier, à la recherche et au développement
+des institutions du secteur tertiaire
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+hautes écoles, hautes écoles spécialisées,
+écoles techniques supérieures
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-Office fédéral de la culture, Association
-suisse des éditeurs de journaux et périodiques, Procinéma, Cinésuisse, Société suisse
-de radiodiffusion et télévision (SSR), Recherches et études des moyens publicitaires
-SA (REMP), Sussimage
+
+Participants à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+78
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Financement public de la culture
-dépenses des pouvoirs publics en faveur de la
-culture
-exploitation de la statistique des finances
-administrations publiques
-obligatoire
-––
+Indicateurs des activités culturelles
+
+Objet de l’enquête:
+
+création, production, diffusion et consommation culturelles; auteurs, institutions, manifestations culturelles, spectacles, publics,
+finances, personnel, etc.
+
+Type et méthode d’enquête:
+
+enquêtes exhaustives et enquête par sondage
+
+Milieux interrogés:
+
+bibliothèques, producteurs et distributeurs
+de films, cinémas, médias
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+à partir de 1993
+
+Périodicité:
+
 annuelle
-Administration fédérale des finances
+
+Milieux participant à l’enquête:
+
+Office fédéral de la culture, Association
+suisse des éditeurs de journaux et
+périodiques, Procinéma, Cinésuisse, Société
+suisse de radiodiffusion et télévision (SSR),
+Recherches et études des moyens publicitaires SA (REMP), Sussimage
+
+Dispositions particulières:
+
 aucune
 
 79
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-80
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Elections au Conseil national
-résultats électoraux des communes en fonction des listes et des candidats
-enquête exhaustive: procès-verbaux et formulaires communaux, bulletins de vote
-communes
+Financement public de la culture
+dépenses des pouvoirs publics en faveur de la
+culture
+
+Type et méthode d’enquête:
+
+exploitation de la statistique des finances
+
+Milieux interrogés:
+
+administrations publiques
+
+Renseignement:
+
 obligatoire
-les années d'élection
-tous les quatre ans
-Chancellerie fédérale, cantons, communes
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Administration fédérale des finances
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+80
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Office fédéral de la statistique
-Statistique des votations populaires
-fédérales
-résultats des votations à l'échelon des communes
-enquête exhaustive: procès-verbaux cantonaux
-cantons
+Elections au Conseil national
+
+Objet de l’enquête:
+
+résultats électoraux des communes en
+fonction des listes et des candidats
+
+Type et méthode d’enquête:
+
+enquête exhaustive: procès-verbaux et
+formulaires communaux, bulletins de vote
+
+Milieux interrogés:
+
+communes
+
+Renseignement:
+
 obligatoire
-––
-permanente
-Chancellerie fédérale, chancelleries cantonales
+
+Date de l’enquête:
+
+les années d’élection
+
+Périodicité:
+
+tous les quatre ans
+
+Milieux participant à l’enquête:
+
+Chancellerie fédérale, cantons, communes
+
+Dispositions particulières:
+
 aucune
 
 81
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-82
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique policière sur la criminalité
-violations importantes du code pénal, auteurs
-identifiés. Plaintes et circonstances des délits
-dans les cas de violation de la loi fédérale du
-3 octobre 1951 sur les stupéfiants (RS
-812.121)
-enquête exhaustive
-services de police
-facultatif
-––
-annuelle
-Office fédéral de la police, commandements
-de police cantonaux
+Statistique des votations populaires
+fédérales
+
+Objet de l’enquête:
+
+résultats des votations à l’échelon des
+communes
+
+Type et méthode d’enquête:
+
+enquête exhaustive: procès-verbaux
+cantonaux
+
+Milieux interrogés:
+
+cantons
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+permanente
+
+Milieux participant à l’enquête:
+
+Chancellerie fédérale, chancelleries
+cantonales
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+82
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
+
 Office fédéral de la statistique
-Statistique suisse sur les condamnations pénales
-personnes de plus de 18 ans condamnées
-avec force exécutoire et inscrites au Casier
-judiciaire central. Codes d'identification, caractéristiques socio-démographiques, délits et
-sanctions
+Statistique policière sur la criminalité
+violations importantes du code pénal
+(RS 311.0), auteurs identifiés. Plaintes et
+circonstances des délits dans les cas de violation de la loi fédérale du 3 octobre 1951 sur
+les stupéfiants (RS 812.121)
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-juges uniques et tribunaux pénaux
-obligatoire
-––
-permanente
-Office fédéral de la police
+
+Milieux interrogés:
+
+services de police
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Office fédéral de la police, commandements
+de police cantonaux
+
+Dispositions particulières:
+
 aucune
 
 83
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-84
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique suisse des jugements
-pénaux des mineurs
-jugements pénaux avec force exécutoire prononcés à l'encontre d'adolescents; codes
-d'identification, caractères socio-démographiques, délits et sanctions
+Statistique suisse sur les
+condamnations pénales
+
+Objet de l’enquête:
+
+personnes de plus de 18 ans condamnées
+avec force exécutoire et inscrites au Casier
+judiciaire central. Codes d’identification,
+caractéristiques socio-démographiques, délits
+et sanctions
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-autorités des tribunaux cantonaux des mineurs
+
+Milieux interrogés:
+
+juges uniques et tribunaux pénaux
+
+Renseignement:
+
 obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
-annuelle
-Institutions cantonales chargées de la procédure pénale applicable aux mineurs
+
+Milieux participant à l’enquête:
+
+Office fédéral de la police
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+84
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
+
 Office fédéral de la statistique
-Enquête sur la détention préventive
-effectif des personnes en détention préventive
-enquête partielle
-établissements pénitentiaires, prisons régionales, prisons de district, prisons préventives
-facultatif
-––
+Statistique suisse des jugements
+pénaux des mineurs
+jugements pénaux avec force exécutoire prononcés à l’encontre d’adolescents; codes
+d’identification, caractères sociodémographiques, délits et sanctions
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+autorités des tribunaux cantonaux des
+mineurs
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+permanente
+
+Périodicité:
+
 annuelle
-institutions impliquées dans l'exécution de la
-détention préventive
+
+Milieux participant à l’enquête:
+
+institutions cantonales chargées de la
+procédure pénale applicable aux mineurs
+
+Dispositions particulières:
+
 aucune
 
 85
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-86
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique pénitentiaire
-ensemble des personnes de plus de 18 ans
-détenues dans une institution destinée à l'exécution des peines et des mesures. Codes
-d'identification, caractéristiques socio-démographiques, dates d'incarcération et de remise
-en liberté
-enquête exhaustive
-établissements pénitentiaires, prisons régionales et prisons de district
-obligatoire
-––
-permanente
-institutions destinées à l'exécution des peines
-et des mesures
+Enquête sur la détention préventive
+effectif des personnes en détention préventive
+
+Type et méthode d’enquête:
+
+enquête partielle
+
+Milieux interrogés:
+
+établissements pénitentiaires, prisons
+régionales, prisons de district, prisons préventives
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+institutions impliquées dans l’exécution de la
+détention préventive
+
+Dispositions particulières:
+
 aucune
+
+86
 
 431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Office fédéral de la statistique
-Catalogue des établissements
-infrastructure et capacités, tâches et conceptions, personnel et offre dans les domaines du
-travail, des loisirs, de l'assistance et du traitement
+Statistique pénitentiaire
+
+Objet de l’enquête:
+
+ensemble des personnes de plus de 18 ans
+détenues dans une institution destinée à
+l’exécution des peines et des mesures. Codes
+d’identification, caractéristiques sociodémographiques, dates d’incarcération et de
+remise en liberté
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-cantons, prisons d'arrondissement, prisons de
-district, prisons régionales et maisons d'arrêt
+
+Milieux interrogés:
+
+établissements pénitentiaires, prisons
+régionales et prisons de district
+
+Renseignement:
+
 obligatoire
-à partir de 1993
-tous les trois ans
-institutions destinées à l'exécution des peines
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+permanente
+
+Milieux participant à l’enquête:
+
+institutions destinées à l’exécution des peines
 et des mesures
+
+Dispositions particulières:
+
 aucune
 
 87
@@ -3148,59 +4498,115 @@ aucune
 431.012.1
 
 Organe responsable de l’enquête:
-Définition de l'enquête
-Objet de l’enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l’enquête:
-
-Dispositions particulières:
-
-88
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
-Statistique du travail d'intérêt général
-Toutes les personnes exécutant une peine
-privative de liberté sans sursis sous la forme
-d’un travail d’intérêt général; codes
-d’identification, caractères socio-démographiques, délits et durée des peines, données
-sur la durée et le type de travail, et sur les
-secteurs d’activité
-Enquête exhaustive
-Services cantonaux chargés du travail d'intérêt général ou autorités cantonales en matière
-d'exécution des peines et des mesures
-Obligatoire
-Permanente
-Annuelle
-Office fédéral de la justice, autorités cantonales en matière d’exécution des peines et
-des mesures
-Article 5 de l'ordonnance 3 du 16 décembre
-1985 relative au code pénal suisse (RS
-311.03)
+Catalogue des établissements
+
+Objet de l’enquête:
+
+infrastructure et capacités, tâches et conceptions, personnel et offre dans les domaines du
+travail, des loisirs, de l’assistance et du
+traitement
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+cantons, prisons d’arrondissement, prisons de
+district, prisons régionales et maisons d’arrêt
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+à partir de 1993
+
+Périodicité:
+
+tous les trois ans
+
+Milieux participant à l’enquête:
+
+institutions destinées à l’exécution des peines
+et des mesures
+
+Dispositions particulières:
+
+aucune
+
+88
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête
+
+Office fédéral de la statistique
+Statistique du travail d’intérêt
+général
+
+Objet de l’enquête:
+
+toutes les personnes exécutant une peine
+privative de liberté sans sursis sous la forme
+d’un travail d’intérêt général; codes
+d’identification, caractères sociodémographiques, délits et durée des peines,
+données sur la durée et le type de travail, et
+sur les secteurs d’activité
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+services cantonaux chargés du travail
+d’intérêt général ou autorités cantonales en
+matière d’exécution des peines et des
+mesures
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+permanente
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Office fédéral de la justice, autorités
+cantonales en matière d’exécution des peines
+et des mesures
+
+Dispositions particulières:
+
+art. 5 de l’ordonnance 3 du 16 décembre
+1985 relative au code pénal suisse
+(RS 311.03)
+
+89
+
+431.012.1
 
 Organe responsable de l’enquête:
 Définition :
 Objet de l’enquête:
 
-Type et méthode d’enquête:
-Milieux interrogés:
-Renseignement:
-Date de l’enquête :
-Périodicité:
-Milieux participant à l’enquête:
-
-Dispositions particulières:
-
-431.012.1
+Statistique
 
 Office fédéral de la statistique
 Statistique de l’exécution des peines
@@ -3208,60 +4614,48 @@ sous surveillance électronique (EM)
 toutes les personnes condamnées à une peine
 privative de liberté sans sursis et purgeant
 cette peine ou une partie de celle-ci sous la
-forme d’arrêts domiciliaires sous surveillance électronique; codes
-d’identification, caractères sociodémographiques, délits et durée des peines,
-indications relatives au début, à la fin ou à
-l’éventuelle interruption de l’exécution de la
-peine sous surveillance électronique
+forme d’arrêts domiciliaires sous surveillance
+électronique; codes d’identification,
+caractères socio-démographiques, délits et
+durée des peines, indications relatives au
+début, à la fin ou à l’éventuelle interruption
+de l’exécution de la peine sous surveillance
+électronique
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 services cantonaux de probation ou offices
 cantonaux de patronage
+
+Renseignement:
+
 obligatoire
+
+Date de l’enquête :
+
 permanente
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 autorités cantonales en matière d’exécution
 des peines et des mesures, Office fédéral de
 la justice (autorités chargées du subventionnement des projets-pilote)
-autorisation accordée par le Conseil fédéral
-aux cantons de réaliser l’exécution des peines sous surveillance électronique
 
-89
-
-431.012.1
-
-Organe responsable de l’enquête:
-Définition de l’enquête:
-Objet de l’enquête:
-
-Type et méthode d’enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l’enquête:
-Périodicité:
-Milieux participant à l’enquête:
 Dispositions particulières:
 
+autorisation accordée par le Conseil fédéral
+aux cantons de réaliser l’exécution des peines
+sous surveillance électronique
+
 90
-
-Statistique
-
-Office fédéral de la statistique
-Statistique de l’aide aux victimes
-tous les contacts avec un service de consultation pour l’aide aux victimes en une année;
-toutes les personnes qui ont demandé une
-indemnisation ou une réparation morale auprès d’une autorité; caractères socio-démographiques des victimes et des auteurs, rapport victime-auteur, types de délit, type
-d’aide
-enquête exhaustive
-services d’aide aux victimes, autorités
-cantonales d’indemnisation et de réparation
-morale, services cantonaux de probation,
-offices cantonaux de patronage
-obligatoire
-fin de l’année
-annuelle
-–
-aucune
 
 431.012.1
 
@@ -3269,561 +4663,821 @@ Exécution des relevés statistiques fédéraux
 
 Organe responsable de l’enquête:
 Définition de l’enquête:
-Objet de l’enquête:
-Type et méthode d’enquête:
-Milieux interrogés:
-Renseignement:
-Date de l’enquête:
-Périodicité:
-Milieux participant à l’enquête:
-Dispositions particulières:
 
 Office fédéral de la statistique
-Enquête sur la probation
-évolution de l’effectif des clients; ressources
-humaines et financières.
-relevé exhaustif de données agrégées au niveau cantonal.
-services de la probation ou offices du
-patronage des cantons.
+Statistique de l’aide aux victimes
+
+Objet de l’enquête:
+
+tous les contacts avec un service de consultation pour l’aide aux victimes en une année;
+toutes les personnes qui ont demandé une
+indemnisation ou une réparation morale
+auprès d’une autorité; caractères socio-démographiques des victimes et des auteurs,
+rapport victime-auteur, types de délit, type
+d’aide
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+services d’aide aux victimes, autorités
+cantonales d’indemnisation et de réparation
+morale, services cantonaux de probation,
+offices cantonaux de patronage
+
+Renseignement:
+
 obligatoire
-février
+
+Date de l’enquête:
+
+fin de l’année
+
+Périodicité:
+
 annuelle
-Association suisse de la probation
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 91
 
 431.012.1
 
-Organe chargé de l'enquête:
-Définition de l'enquête:
-Objet de l’enquête:
-
-Type et méthode d’enquête:
-Milieux interrogés:
-Renseignement:
-Date de l’enquête:
-Périodicité:
-Milieux participant à l’enquête:
-Dispositions particulières:
-
-92
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la statistique
+Enquête sur la probation
+
+Objet de l’enquête:
+
+évolution de l’effectif des clients; ressources
+humaines et financières
+
+Type et méthode d’enquête:
+
+relevé exhaustif de données agrégées au
+niveau cantonal
+
+Milieux interrogés:
+
+services de la probation ou offices du
+patronage des cantons.
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+février
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Association suisse de la probation
+
+Dispositions particulières:
+
+aucune
+
+92
+
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe chargé de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
+
+Office fédéral de la statistique
 Statistique suisse des procédures
 judiciaires
-Les personnes faisant l’objet d’une enquête
+les personnes faisant l’objet d’une enquête
 pénale, dont l’ouverture ou la clôture est
 inscrite au casier judiciaire.
 Code d’identification, caractéristiques
 socio-démographiques, délits; issue des
-procédures.
+procédures
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-casier judiciaire
-obligatoire
-permanente
-annuelle
-Office fédéral de la police
-aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe chargé de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
 Milieux interrogés:
+
+casier judiciaire
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+permanente
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Office fédéral de la police
+
 Dispositions particulières:
 
-431.012.1
-
-Direction politique du Département
-fédéral des affaires étrangères
-Statistique des Suisses de l'étranger
-pays de résidence, double nationalité, sexe et
-autres données socio-démographiques sur les
-Suisses établis à l'étranger
-enquête exhaustive
-représentations consulaires
-obligatoire
-––
-permanente
-––
 aucune
 
 93
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
+Organe chargé de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
-Objet de l'enquête:
+Statistique
 
-Type et méthode d'enquête:
+Direction politique du Département
+fédéral des affaires étrangères
+Statistique des Suisses de l’étranger
+pays de résidence, double nationalité, sexe,
+droit de vote et autres données sociodémographiques sur les Suisses établis à
+l’étranger
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+représentations consulaires
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
 
-Milieux participant à l'enquête:
+une fois par année
+
+Milieux participant à l’enquête:
+
+–
+
 Dispositions particulières:
+
+aucune
 
 94
 
-Statistique
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Direction du développement et de la
 coopération
 Aide cantonale et communale aux
 pays en développement, aux pays
-d'Europe centrale et orientale et aux
+d’Europe centrale et orientale et aux
 pays de la CEI
-contributions de l'aide au développement
-(coopération au développement et aide humanitaire) apportées par les cantons et les
+
+Objet de l’enquête:
+
+contributions de l’aide au développement
+(coopération au développement et aide
+humanitaire) apportées par les cantons et les
 communes aux pays en développement, aux
-pays d'Europe centrale et orientale et aux
+pays d’Europe centrale et orientale et aux
 pays de la CEI, versées directement dans ces
-pays ou par l'entremise d'organisations suisses
+pays ou par l’entremise d’organisations
+suisses
+
+Type et méthode d’enquête:
+
 enquête exhaustive, par écrit
+
+Milieux interrogés:
+
 cantons et communes
+
+Renseignement:
+
 facultatif
-––
-enquête exhaustive tous les cinq ans; les autres années: enquête dans les cantons et les
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+enquête exhaustive tous les cinq ans; les
+autres années: enquête dans les cantons et les
 communes ayant effectivement versé des
 contributions
-Institut universitaire d'études du développement (IUED), Genève
--
 
-Exécution des relevés statistiques fédéraux
+Milieux participant à l’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
+Institut universitaire d’études du développement (IUED), Genève
 
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
 Dispositions particulières:
 
-431.012.1
-
-Direction du développement et de la
-coopération
-Contributions des institutions privées
-aux pays en développement, aux pays
-d'Europe centrale et orientale et aux
-pays de la CEI
-contributions de l'aide au développement
-(coopération au développement et aide humanitaire) apportées par les institutions privées d'entraide aux pays en développement,
-aux pays d'Europe centrale et orientale et aux
-pays de la CEI (relevé des dons privés sans
-les contributions publiques)
-enquête exhaustive, par écrit
-institutions privées d'entraide
-facultatif
-––
-annuelle
-Institut universitaire d'études du développement (IUED), Genève
-Les résultats de cette enquête sont publiés
-avec l'accord des milieux interrogés
+–
 
 95
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-96
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
-Office fédéral de la culture
-Distribution de films
-films importés en Suisse en vue de leur distribution
-enquête exhaustive
-entreprises de distribution
-obligatoire
-––
+Direction du développement et de la
+coopération
+Contributions des institutions privées
+aux pays en développement, aux pays
+d’Europe centrale et orientale et aux
+pays de la CEI
+
+Objet de l’enquête:
+
+contributions de l’aide au développement
+(coopération au développement et aide
+humanitaire) apportées par les institutions
+privées d’entraide aux pays en développement, aux pays d’Europe centrale et orientale
+et aux pays de la CEI (relevé des dons privés
+sans les contributions publiques)
+
+Type et méthode d’enquête:
+
+enquête exhaustive, par écrit
+
+Milieux interrogés:
+
+institutions privées d’entraide
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-Procinéma
-aucune
+
+Milieux participant à l’enquête:
+
+Institut universitaire d’études du développement (IUED), Genève
+
+Dispositions particulières:
+
+les résultats de cette enquête sont publiés
+avec l’accord des milieux interrogés
+
+96
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
 Organe responsable de l’enquête:
 Définition de l’enquête:
 Objet de l’enquête:
+
+Office fédéral de la culture
+Distribution de films
+films importés en Suisse en vue de leur
+distribution
+
 Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+entreprises de distribution
+
 Renseignement:
+
+obligatoire
+
 Date de l’enquête:
+
+–
+
 Périodicité:
+
+annuelle
+
 Milieux participant à l’enquête:
+
+Procinéma
+
 Dispositions particulières:
 
-431.012.1
-
-Office fédéral de l’environnement, des
-forêts et du paysage
-Enquête sur le bois d’industrie
-vente, consommation et stocks de bois
-d’industrie
-enquête exhaustive
-fabriques de papier, de cellulose, de panneaux de particules et de fibres
-facultatif
-juin et décembre
-semestrielle
-–
 aucune
 
 97
 
 431.012.1
 
-Organe responsable de l'enquête:
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
-Définition de l'enquête:
-
-Office fédéral de l'environnement,
+Office fédéral de l’environnement,
 des forêts et du paysage
-Statistique fédérale de la chasse
+Enquête sur le bois d’industrie
+vente, consommation et stocks de bois
+d’industrie
 
-Objet de l'enquête:
-Type et méthode d'enquête:
+Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+fabriques de papier, de cellulose, de
+panneaux de particules et de fibres
+
 Renseignement:
-Date de l'enquête:
+
+facultatif
+
+Date de l’enquête:
+
+juin et décembre
+
 Périodicité:
-Milieux participant à l'enquête:
+
+semestrielle
+
+Milieux participant à l’enquête:
+
+–
+
 Dispositions particulières:
 
-population, tirs, gibier péri
-dénombrements/estimations
-administrations cantonales de la chasse
-obligatoire
-––
-annuelle
-––
 aucune
 
 98
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
 431.012.1
 
-Office fédéral de l'environnement,
+Exécution des relevés statistiques fédéraux
+
+Définition de l’enquête:
+
+Office fédéral de l’environnement,
 des forêts et du paysage
-Statistique de la pêche
-effectifs, pêche et repeuplement de poissons
-et d’écrevisses.
-enquête exhaustive (pêche, repeuplement),
-enquête partielle (effectifs).
-administrations cantonales de la pêche
+Statistique fédérale de la chasse
+
+Objet de l’enquête:
+
+population, tirs, gibier péri
+
+Type et méthode d’enquête:
+
+dénombrements/estimations
+
+Milieux interrogés:
+
+administrations cantonales de la chasse
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-––
+
+Organe responsable de l’enquête:
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 99
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-100
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
-Office fédéral de l'environnement,
+Office fédéral de l’environnement,
+des forêts et du paysage
+Statistique de la pêche
+
+Objet de l’enquête:
+
+effectifs, pêche et repeuplement de poissons
+et d’écrevisses
+
+Type et méthode d’enquête:
+
+enquête exhaustive (pêche, repeuplement),
+enquête partielle (effectifs)
+
+Milieux interrogés:
+
+administrations cantonales de la pêche
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
+aucune
+
+100
+
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
+
+Office fédéral de l’environnement,
 des forêts et du paysage
 Enquête sur le marché du bois
 offre, demande et stocks de grumes, de bois
 industriel et de bois de chauffage
-enquête exhaustive
-offices forestiers d'arrondissement
-obligatoire
-––
-semestrielle
-offices forestiers cantonaux
-aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l’enquête:
 Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+offices forestiers d’arrondissement
+
 Renseignement:
+
+obligatoire
+
 Date de l’enquête:
+
+–
+
 Périodicité:
+
+semestrielle
+
 Milieux participant à l’enquête:
+
+offices forestiers cantonaux
+
 Dispositions particulières:
 
-431.012.1
-
-Office fédéral de l'environnement,
-des forêts et du paysage
-Statistique des déchets
-les déchets urbains et leur traitement
-enquête exhaustive
-cantons, usines d’incinération, décharges
-obligatoire
-–
-annuelle
-administrations cantonales de protection de
-l’environnement.
 aucune
 
 101
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
+Statistique
 
-Type et méthode d'enquête:
+Définition de l’enquête:
+
+Office fédéral de l’environnement,
+des forêts et du paysage
+Statistique des déchets
+
+Objet de l’enquête:
+
+les déchets urbains et leur traitement
+
+Organe responsable de l’enquête:
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+cantons, usines d’incinération, décharges
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+administrations cantonales de protection de
+l’environnement.
+
 Dispositions particulières:
+
+aucune
 
 102
 
-Statistique
-
-Office fédéral de la santé publique
-Maladies infectieuses
-saisie de maladies infectieuses (tuberculose,
-hépatite A, B etc,); données sur le patient, la
-clinique et sur le diagnostic et l'épidémiologie de la maladie
-enquête exhaustive
-médecins et laboratoires
-obligatoire
-permanente
-permanente
-médecins cantonaux
-loi fédérale du 18 décembre 1970 sur la lutte
-contre les maladies transmissibles de
-l'homme (loi sur les épidémies) (RS 818.101)
-ordonnance du 21 septembre 1987 sur la déclaration des maladies transmissibles de
-l'homme (RS 818.141.1)
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Office fédéral de la santé publique
-Statistique sur la dosimétrie des personnes professionnellement exposées
-aux radiations
-doses d'irradiation provenant d'un traitement
-médical externe ou d'une incorporation
+Maladies infectieuses
+
+Objet de l’enquête:
+
+saisie de maladies infectieuses (tuberculose,
+hépatite A, B etc.); données sur le patient, la
+clinique et sur le diagnostic et l’épidémiologie de la maladie
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-dix centres de dosimétrie (environ 60 000
-personnes)
+
+Milieux interrogés:
+
+médecins et laboratoires
+
+Renseignement:
+
 obligatoire
-––
-annuelle
-––
-aucune
+
+Date de l’enquête:
+
+permanente
+
+Périodicité:
+
+permanente
+
+Milieux participant à l’enquête:
+
+médecins cantonaux
+
+Dispositions particulières:
+
+loi fédérale du 18 décembre 1970 sur la lutte
+contre les maladies transmissibles de
+l’homme (loi sur les épidémies)
+(RS 818.101) ordonnance du 13 janvier 1999
+sur la déclaration des maladies transmissibles
+de l’homme (RS 818.141.1)
 
 103
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-104
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral de la santé publique
-Rapport des cantons en matière de
-drogue
-consultations de médecins praticiens en rapport avec certaines maladies (surtout infectieuses, telles que la grippe et la rougeole)
+Statistique sur la dosimétrie des
+personnes professionnellement
+exposées aux radiations
+
+Objet de l’enquête:
+
+doses d’irradiation provenant d’un traitement
+médical externe ou d’une incorporation
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-directions de la santé publique
+
+Milieux interrogés:
+
+dix centres de dosimétrie (environ 60 000
+personnes)
+
+Renseignement:
+
 obligatoire
-––
-tous les deux ans
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+104
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
+
 Office fédéral de la santé publique
-Sentinella
-consultations de médecins praticiens en rapport avec certaines maladies (surtout infectieuses, telles que la grippe et la rougeole)
-ainsi que des problèmes d'alcoolisme et de
-toxicomanie
-enquête anonyme par sondage
-cabinets de médecins
-volontaire
-permanente
-hebdomadaire
-Institut de médecine générale à la faculté de
-médecine de l'Université de Berne
-programme de relevé annuel susceptible
-d'être modifié
+Rapport des cantons en matière de
+drogue
+consultations de médecins praticiens en
+rapport avec certaines maladies (surtout
+infectieuses, telles que la grippe et la
+rougeole)
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+directions de la santé publique
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+tous les deux ans
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
+aucune
 
 105
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-Type et méthode d'enquête:
-
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-106
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la santé publique
-Mortalité due au cancer provoqué par
-une exposition professionnelle aux radiations
-doses d'irradiation et cause du décès
-enquête exhaustive (personnes qui, avant le
-31 décembre 1993, travaillaient dans une
-centrale nucléaire suisse en qualité de membres du personnel de la centrale)
-registre dosimétrique central suisse, exploitants de centrales nucléaires, registre de l'état
-civil, Office fédéral de la statistique
-facultatif
-de 1994 à 1998
-enquête unique
-mandataires
-Directives du Département fédéral de l'intérieur du 21 mars 1994 concernant le relevé et
-l'utilisation de données épidémiologiques sur
-la mortalité due au cancer provoqué par une
-exposition professionnelle aux radiations (FF
-1994 II 433)
+Sentinella
+consultations de médecins praticiens en
+rapport avec certaines maladies (surtout
+infectieuses, telles que la grippe et la
+rougeole) ainsi que des problèmes
+d’alcoolisme et de toxicomanie
 
-Exécution des relevés statistiques fédéraux
+Type et méthode d’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
+enquête anonyme par sondage
 
-Type et méthode d'enquête:
 Milieux interrogés:
+
+cabinets de médecins
+
 Renseignement:
-Date de l'enquête:
+
+volontaire
+
+Date de l’enquête:
+
+permanente
+
 Périodicité:
-Milieux participant à l'enquête:
+
+hebdomadaire
+
+Milieux participant à l’enquête:
+
+Institut de médecine générale à la faculté de
+médecine de l’Université de Berne
+
 Dispositions particulières:
+
+programme de relevé annuel susceptible
+d’être modifié
+
+106
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Définition de l’enquête:
+
 Office fédéral de la santé publique
-Swiss Paediatric Surveillance Unit
-(SPSU)
-Saisie de maladies rares affectant des enfants
-hospitalisés (rubéole congénitale, toxoplasmose congénitale, paralysie flasque aiguë,
-syndrome hémolytique et urémique, etc.)
-Enquête exhaustive
-Cliniques formant des spécialistes en pédiatrie
-Facultatif
-Permanente
-Annuelle
-Société Suisse de Pédiatrie
-Articles 1, 3 et 27 de la loi du 18 décembre
-1970 sur les épidémies (RS 818.101) et
-articles 10 et 16 de l'ordonnance
-du 21 septembre 1987 concernant la déclaration des maladies transmissibles de l'homme
-(RS 818.141.1)
+Mortalité due au cancer provoqué par
+une exposition professionnelle aux
+radiations
+
+Organe responsable de l’enquête:
+
+Objet de l’enquête:
+
+doses d’irradiation et cause du décès
+
+Type et méthode d’enquête:
+
+enquête exhaustive (personnes qui, avant le
+31 décembre 1993, travaillaient dans une
+centrale nucléaire suisse en qualité de
+membres du personnel de la centrale)
+
+Milieux interrogés:
+
+registre dosimétrique central suisse,
+exploitants de centrales nucléaires, registre
+de l’état civil, Office fédéral de la statistique
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+de 1994 à 1998
+
+Périodicité:
+
+enquête unique
+
+Milieux participant à l’enquête:
+
+mandataires
+
+Dispositions particulières:
+
+directives du Département fédéral de
+l’intérieur du 21 mars 1994 concernant le
+relevé et l’utilisation de données épidémiologiques sur la mortalité due au cancer provoqué par une exposition professionnelle aux
+radiations (FF 1994 II 433)
 
 107
 
@@ -3831,1309 +5485,1928 @@ du 21 septembre 1987 concernant la déclaration des maladies transmissibles de l
 
 Organe responsable de l’enquête:
 Définition de l’enquête:
-Objet de l’enquête:
-
-Type et méthode d’enquête:
-Milieux interrogés:
-Renseignement:
-Date de l’enquête:
-Périodicité:
-Milieux participant à l’enquête:
-Dispositions particulières:
-
-108
 
 Statistique
 
 Office fédéral de la santé publique
-Statistique nationale des traitements
-à la méthadone
-données personnelles (caractères socio-démographiques de base), données sur la substitution par la méthadone, sur les traitements précédents par substitution et sur la consommation actuelle de drogue.
+Swiss Paediatric Surveillance Unit
+(SPSU)
+
+Objet de l’enquête:
+
+saisie de maladies rares affectant des enfants
+hospitalisés (rubéole congénitale, toxoplasmose congénitale, paralysie flasque
+aiguë, syndrome hémolytique et urémique,
+etc.)
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-médecins cantonaux
-obligatoire
-permanente
-permanente
-–
-aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
 Milieux interrogés:
+
+cliniques formant des spécialistes en
+pédiatrie
+
 Renseignement:
-Date de l'enquête:
+
+facultatif
+
+Date de l’enquête:
+
+permanente
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Société Suisse de Pédiatrie
+
 Dispositions particulières:
+
+art. 1, 3 et 27 de la loi du 18 décembre 1970
+sur les épidémies (RS 818.101) et art. 10 et
+16 de l’ordonnance du 13 janvier 1999
+concernant la déclaration des maladies
+transmissibles de l’homme (RS 818.141.1)
+
+108
 
 431.012.1
 
-Office fédéral des assurances sociales
-Statistique de l’assurance-maladie
-effectifs des assurés, recettes et dépenses des
-caisses-maladie
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Office fédéral de la santé publique
+Statistique nationale des traitements
+à la méthadone
+
+Objet de l’enquête:
+
+données personnelles (caractères sociodémographiques de base), données sur la
+substitution par la méthadone, sur les traitements précédents par substitution et sur la
+consommation actuelle de drogue
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-caisses-maladie
+
+Milieux interrogés:
+
+médecins cantonaux
+
+Renseignement:
+
 obligatoire
-––
-annuelle
-––
+
+Date de l’enquête:
+
+permanente
+
+Périodicité:
+
+permanente
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 109
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-110
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral des assurances sociales
-Statistique du budget de l’assuranceaccidents obligatoire (comptes d’exploitation de l’assurance-accidents)
-comptes d'exploitation et autres données sur
-les assurés
+Statistique de l’assurance-maladie
+effectifs des assurés, recettes et dépenses des
+caisses-maladie
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-assurés
+
+Milieux interrogés:
+
+caisses-maladie
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+110
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Objet de l’enquête:
+
 Office fédéral des assurances sociales
-Statistique administrative et comptable des établissements hospitaliers
-lits, personnel, admissions, jours d'hospitalisation, dépenses, recettes, infrastructure des
-établissements
-enquête partielle
-hôpitaux
-facultatif
-––
+Statistique du budget de l’assuranceaccidents obligatoire (comptes
+d’exploitation de l’assuranceaccidents)
+comptes d’exploitation et autres données sur
+les assurés
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+assurés
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-Association suisse des établissements hospitaliers (VESKA)
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
+aucune
 
 111
 
 431.012.1
 
-Organe responsable de l'enquête
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-112
+Organe responsable de l’enquête
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral des assurances sociales
-Statistique de la prévoyance professionnelle
-indicateurs actuels sur la prévoyance professionnelle, que la statistique des caisses de
-pension ne permet pas d'obtenir, en relation
-avec des modifications de lois et d'ordonnances et des projets de révision
+Statistique de la prévoyance
+professionnelle
+
+Objet de l’enquête:
+
+indicateurs actuels sur la prévoyance
+professionnelle, que la statistique des caisses
+de pension ne permet pas d’obtenir, en
+relation avec des modifications de lois et
+d’ordonnances et des projets de révision
+
+Type et méthode d’enquête:
+
 sondage représentatif
+
+Milieux interrogés:
+
 institutions qui assument des tâches ayant
 trait à la prévoyance professionnelle
+
+Renseignement:
+
 obligatoire
+
+Date de l’enquête:
+
 en fonction des besoins
-––
+
+Périodicité:
+
+–
+
+Milieux participant à l’enquête:
+
 Office fédéral de la statistique
-L'enquête disparaîtra un an après
+
+Dispositions particulières:
+
+aucune
+
+112
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral du sport
 Statistique sur les examens d’aptitudes
 physiques des conscrits
 exploitation des examens des conscrits
 d’après les disciplines et les régions.
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 organes de recrutement
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 113
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-114
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Commission des examens
 pédagogiques des recrues
-Examens pédagogiques des recrues
+Enquêtes fédérales «ch-x» auprès de la
+jeunesse et des recrues
+
+Objet de l’enquête:
+
 questions touchant aux sciences sociales, en
 particulier à la recherche dans le domaine de
 la formation
-enquête exhaustive, effectuée auprès des recrues au moyen d'examens écrits et oraux
-recrues masculines et féminines
+
+Type et méthode d’enquête:
+
+recrues: enquête écrite faite en classe;
+Personnes n’effectuant pas de service
+militaire, choisies sur la base d’un tirage au
+sort représentatif: même enquête que pour les
+recrues
+
+Milieux interrogés:
+
+recrues dans les écoles, ainsi qu’environ
+2000 jeunes gens et jeunes filles de 20 ans
+ayant leur domicile en Suisse
+
+Renseignement:
+
 facultatif
-––
-annuelle
-écoles de recrues et responsables des examens
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+bisannuelle
+
+Milieux participant à l’enquête:
+
+env. 200 experts exerçant leur activité à titre
+accessoire
+
+Dispositions particulières:
+
 aucune
+
+114
 
 431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+Définition de l’enquête:
 
 Office fédéral de la justice
 Acquisitions d’immeubles
-par des personnes à l'étranger
+par des personnes à l’étranger
+
+Objet de l’enquête:
+
 appartements de vacances
+
+Organe responsable de l’enquête:
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 cantons, registres fonciers
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-autorités cantonales chargées d'octroyer les
+
+Milieux participant à l’enquête:
+
+autorités cantonales chargées d’octroyer les
 autorisations
+
+Dispositions particulières:
+
 aucune
 
 115
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-116
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la police
 Morts de la drogue
 morts de la drogue annoncés par les polices
-cantonales aux offices centraux, analyse épidémiologique
+cantonales aux offices centraux, analyse
+épidémiologique
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 cantons
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-Office fédéral de santé publique, Office fédéral de la statistique
-Les données sont mises à la disposition de
-l'Office fédéral de la statistique, qui réalise la
+
+Milieux participant à l’enquête:
+
+Office fédéral de santé publique, Office
+fédéral de la statistique
+
+Dispositions particulières:
+
+les données sont mises à la disposition de
+l’Office fédéral de la statistique, qui réalise la
 statistique des causes de décès
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+116
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Définition de l’enquête:
+
 Office fédéral des assurances privées
 Rapport des institutions d’assurance
-exerçant leurs activités en Suisse (institutions d'assurance)
-exercice annuel des institutions d'assurance
+exerçant leurs activités en Suisse
+(institutions d’assurance)
+
+Organe responsable de l’enquête:
+
+Objet de l’enquête:
+
+exercice annuel des institutions d’assurance
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-institutions d'assurance sous surveillance en
+
+Milieux interrogés:
+
+institutions d’assurance sous surveillance en
 Suisse
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 117
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-
-Dispositions particulières:
-
-118
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Administration fédérale des finances
-Statistique financière des administrations publiques
+Statistique financière des
+administrations publiques
 comptes, budgets et planification des flux
 financiers des administrations publiques
+
+Type et méthode d’enquête:
+
 enquêtes exhaustives et partielles
+
+Milieux interrogés:
+
 administrations de la Confédération, des
 cantons et des communes
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 administrations de la Confédération, des
 cantons et des communes, offices cantonaux
 de statistique
-aucune
-
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
 
 Dispositions particulières:
 
+aucune
+
+118
+
 431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Administration fédérale des finances
 Statistique des acquisitions
 de la Confédération, des cantons
 et des communes
+
+Objet de l’enquête:
+
 paiements opérés pour les biens meubles et
-les services.
+les services
+
+Type et méthode d’enquête:
+
 enquêtes exhaustives et partielles
+
+Milieux interrogés:
+
 administrations de la Confédération, la Poste,
-CFF.
+CFF
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-administrations de la Confédération; administrations des cantons et des communes ultérieurement
+
+Milieux participant à l’enquête:
+
+administrations de la Confédération;
+administrations des cantons et des communes
+ultérieurement
+
+Dispositions particulières:
+
 aucune
 
 119
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-120
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Administration fédérale des
 contributions
-Statistique de l'impôt fédéral direct
+Statistique de l’impôt fédéral direct
 personnes physiques et morales assujetties;
 revenu ou rendement et capital; selon les
-cantons, les classes de revenu net et les classes de rendement
+cantons, les classes de revenu net et les
+classes de rendement
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 administrations fiscales cantonales
+
+Renseignement:
+
 obligatoire
-––
-tous les deux ans
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+bisannuelle ou annuelle
+
+Milieux participant à l’enquête:
+
 administrations fiscales cantonales
-Les cantons fournissent les données au
-moyen de supports informatiques ou de listes.
+
+Dispositions particulières:
+
+les cantons fournissent les données au moyen
+de supports informatiques ou de listes.
+
+120
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Administration fédérale des
 contributions
 Impôt fédéral direct: recettes fiscales
-et quotité par habitant et par commune
-recettes fiscales et quotité par habitant (personnes physiques et morales) et par commune
+et quotité par habitant et par
+commune
+
+Objet de l’enquête:
+
+recettes fiscales et quotité par habitant
+(personnes physiques et morales) et par
+commune
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 administrations fiscales cantonales
+
+Renseignement:
+
 obligatoire
-––
-tous les deux ans
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+bisannuelle ou annuelle
+
+Milieux participant à l’enquête:
+
 administrations fiscales cantonales
-Les cantons communiquent leurs données au
+
+Dispositions particulières:
+
+les cantons communiquent leurs données au
 moyen de supports de données informatiques
-ou de listes.
+ou de listes
 
 121
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-122
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Administration fédérale des
 contributions
 Charge fiscale en Suisse
+
+Objet de l’enquête:
+
 droit fiscal en vigueur dans la Confédération,
 les cantons et les communes
+
+Type et méthode d’enquête:
+
 enquête partielle conformément aux lois
-cantonales et communales concernant les impôts
+cantonales et communales concernant
+les impôts
+
+Milieux interrogés:
+
 administrations fiscales cantonales
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 administrations fiscales cantonales
+
+Dispositions particulières:
+
 aucune
+
+122
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Administration fédérale des
 contributions
 Statistique de la fortune des personnes
 physiques pour l’ensemble de la Suisse
+
+Objet de l’enquête:
+
 fortune des personnes physiques par canton
 et par classe de fortune nette
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 administrations fiscales cantonales
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 tous les six ans
+
+Milieux participant à l’enquête:
+
 administrations fiscales cantonales
-Les cantons fournissent les données au
-moyen de supports informatiques ou de listes.
+
+Dispositions particulières:
+
+les cantons fournissent les données au moyen
+de supports informatiques ou de listes
 
 123
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-124
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Administration fédérale des
 contributions
 Taxe sur la valeur ajoutée: chiffres
-d'affaires et rendement de l'impôt
-Chiffres d'affaires imposables, chiffres d'affaires non imposables ou non soumis à l'impôt, impôt sur le chiffre d'affaires avant et
-après déduction de l'impôt préalable; selon
-les secteurs économiques, les formes juridiques et les catégories de chiffres d'affaires
-Enquête exhaustive
-Personnes soumises à la taxe sur la valeur
+d’affaires et rendement de l’impôt
+chiffres d’affaires imposables, chiffres
+d’affaires non imposables ou non soumis à
+l’impôt, impôt sur le chiffre d’affaires avant
+et après déduction de l’impôt préalable; selon
+les secteurs économiques, les formes juridiques, les catégories de chiffres d’affaires et
+les catégories du montant de l’impôt
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+personnes soumises à la taxe sur la valeur
 ajoutée
-Obligatoire
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
 –
-Annuelle
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
 –
-Aucune
+
+Dispositions particulières:
+
+aucune
+
+124
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Administration fédérale des douanes
 Statistique du commerce extérieur
 importations et exportations en quantité et en
-valeur d'après les positions du tarif des douanes suisses (RS 632.10 annexe), ventilées par
-pays producteur et par pays destinataire
+valeur d’après les positions du tarif des
+douanes suisses (RS 632.10 annexe),
+ventilées par pays producteur et par pays
+destinataire
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-importateurs, exportateurs, maisons d'expédition
+
+Milieux interrogés:
+
+importateurs, exportateurs, maisons
+d’expédition
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
-––
-En dérogation à l'article 10, les importations
-et les exportations sont publiées selon les positions du tarif douanier suisse. Ces positions
-peuvent être regroupées dans certains cas.
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
+en dérogation à l’art. 10, les importations et
+les exportations sont publiées selon les
+positions du tarif douanier suisse. Ces
+positions peuvent être regroupées dans
+certains cas
 
 125
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-126
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Administration fédérale des douanes
 Statistique du transit
+
+Objet de l’enquête:
+
 transit des marchandises en quantité, ventilé
 par groupe de produits, pays, mode de transport et zone de passage
+
+Type et méthode d’enquête:
+
 enquête exhaustive; exploitation de titres de
 transport ou de transit
-transit par rail: CFF; transit par route: personnes assujetties à la déclaration de douane
+
+Milieux interrogés:
+
+transit par rail: CFF; transit par route:
+personnes assujetties à la déclaration de
+douane
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+126
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Administration fédérale des douanes
-statistique de l'impôt sur les huiles
+Statistique de l’impôt sur les huiles
 minérales
-trafic des marchandises soumises à la loi sur
-l'imposition des huiles minérales, par genre et
-quantité
+
+Objet de l’enquête:
+
+trafic des marchandises soumises à la loi du
+21 juin 1996 sur l’imposition des huiles
+minérales (RS 641.61), par genre et quantité
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-personnes assujetties à l'impôt
+
+Milieux interrogés:
+
+personnes assujetties à l’impôt
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
-––
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
+–
 
 127
 
 431.012.1
 
-Organe responsable de l'enquête:
-
 Statistique
 
-Définition de l'enquête:
+Définition de l’enquête:
 
 Secrétariat d’Etat à l’économie
 Conflits collectifs du travail
 
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+Objet de l’enquête:
 
 grèves et lock-out en Suisse
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Organe responsable de l’enquête:
+
+Milieux interrogés:
+
 entreprises, organisations de travailleurs
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 128
 
+431.012.1
+
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Secrétariat d’Etat à l’économie
 Activités de placement et de location
 de services, bureaux publics et privés
 activités de placement en général, pour les
-personnes des professions artistiques ou apparentées ainsi qu'à l'étranger, conformément
-à la loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services
-(LSE) (RS 823.11).
+personnes des professions artistiques ou
+apparentées ainsi qu’à l’étranger, conformément à la loi fédérale du 6 octobre 1989 sur
+le service de l’emploi et la location de
+services (LSE) (RS 823.11)
+
+Type et méthode d’enquête:
+
 enquête partielle
-demandeurs d'emploi, employeurs
+
+Milieux interrogés:
+
+demandeurs d’emploi, employeurs
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
+
+Milieux participant à l’enquête:
+
 cantons, communes, bureaux de placement
 privés
+
+Dispositions particulières:
+
 aucune
 
 129
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-130
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Secrétariat d’Etat à l’économie
 Licenciements et fermetures d’entreprises
-résiliations du contrat de travail, licenciements et fermetures d'entreprises, entreprises
+
+Objet de l’enquête:
+
+résiliations du contrat de travail, licenciements et fermetures d’entreprises, entreprises
 et employeurs touchés
+
+Type et méthode d’enquête:
+
 enquête exhaustive pour les entreprises dont
 dix employés au moins sont concernés
-employeurs
-obligatoire
-––
-mensuelle
-offices cantonaux du travail
-conformément à l'article 10 de l'ordonnance
-du 27 septembre 1982 concernant les tests
-d'application d'un système d'information en
-matière de placement et de statistique du
-marché du travail (PLASTA) (RS 823.114).
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
 Milieux interrogés:
+
+employeurs
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+mensuelle
+
+Milieux participant à l’enquête:
+
+offices cantonaux du travail
+
 Dispositions particulières:
+
+conformément à l’art. 10 de l’ordonnance du
+14 décembre 1992 sur le système
+d’information en matière de placement et de
+statistique du marché du travail (O-PLASTA)
+(RS 823.114)
+
+130
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
 Secrétariat d’Etat à l’économie
-Statistique sur l'assurance-chômage
-et l'indemnité en cas d'insolvabilité
-finances et montants des prestations de l'assurance-chômage: cotisations, prestations,
-prêts, fonds de garantie, dépenses administratives; caractéristiques des bénéficiaires de
-prestations
+Statistique sur l’assurance-chômage
+et l’indemnité en cas d’insolvabilité
+
+Objet de l’enquête:
+
+finances et montants des prestations de
+l’assurance-chômage: cotisations,
+prestations, prêts, fonds de garantie, dépenses
+administratives; caractéristiques des
+bénéficiaires de prestations
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 assurés
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
-caisses de l'assurance-chômage
-conformément à l'article 6 de l'ordonnance du
-28 novembre 1983 sur le système d'information et de paiement de l'assurance-chômage
-(SIPAC) (RS 837.063.1).
+
+Milieux participant à l’enquête:
+
+caisses de l’assurance-chômage
+
+Dispositions particulières:
+
+conformément à l’article 6 de l’ordonnance
+du 28 novembre 1983 sur le système
+d’information et de paiement de l’assurancechômage (SIPAC) (RS 837.063.1)
 
 131
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-132
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Secrétariat d’Etat à l’économie
-Réduction de l'horaire de travail
-réduction de l'horaire de travail, conformément à la loi sur l'assurance-chômage (LACI)
-(RS 837.0).
-enquête exhaustive pour les entreprises occupant six personnes ou plus
-employeurs
-obligatoire
-––
-mensuelle
-offices cantonaux du travail
-conformément à l'article 10 de l'ordonnance
-du 27 septembre 1982 concernant les tests
-d'application d'un système d'information en
-matière de placement et de statistique du
-marché du travail (PLASTA) (RS 823.114).
+Réduction de l’horaire de travail
 
-Exécution des relevés statistiques fédéraux
+Objet de l’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
+réduction de l’horaire de travail, conformément à la loi du 25 juin 1982 sur l’assurancechômage (LACI) (RS 837.0)
+
+Type et méthode d’enquête:
+
+enquête exhaustive pour les entreprises
+occupant six personnes ou plus
+
 Milieux interrogés:
+
+employeurs
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+mensuelle
+
+Milieux participant à l’enquête:
+
+offices cantonaux du travail
+
 Dispositions particulières:
+
+conformément à l’art. 10 de l’ordonnance du
+14 décembre 1992 sur le système d’information en matière de placement et de
+statistique du marché du travail (O-PLASTA)
+(RS 823.114)
+
+132
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
+
 Secrétariat d’Etat à l’économie
 Places vacantes
-places vacantes annoncées aux offices du travail
+places vacantes annoncées aux offices du
+travail
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Milieux interrogés:
+
 employeurs
+
+Renseignement:
+
 facultatif
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
+
+Milieux participant à l’enquête:
+
 offices du travail cantonaux et communaux
-conformément à l'article 10 de l'ordonnance
-du 27 septembre 1982 concernant les tests
-d'application d'un système d'information en
-matière de placement et de statistique du
-marché du travail (PLASTA) (RS 823.114).
+
+Dispositions particulières:
+
+conformément à l’art. 10 de l’ordonnance du
+14 décembre 1992 sur le système d’information en matière de placement et de
+statistique du marché du travail (O-PLASTA)
+(RS 823.114)
 
 133
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-134
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Secrétariat d’Etat à l’économie
 Chômeurs inscrits et demandeurs
-d'emploi non chômeurs
-demandeurs d'emploi en fonction de critères
+d’emploi non chômeurs
+demandeurs d’emploi en fonction de critères
 socio-économiques
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-demandeurs d'emploi
-obligatoire pour les ayants droit aux prestations de l'assurance-chômage
-––
+
+Milieux interrogés:
+
+demandeurs d’emploi
+
+Renseignement:
+
+obligatoire pour les ayants droit aux
+prestations de l’assurance-chômage
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
+
+Milieux participant à l’enquête:
+
 offices du travail cantonaux et communaux
-conformément à l'article 10 de l'ordonnance
-du 27 septembre 1982 concernant les tests
-d'application d'un système d'information en
-matière de placement et de statistique du
-marché du travail (PLASTA) (RS 823.114).
+
+Dispositions particulières:
+
+conformément à l’art. 10 de l’ordonnance du
+14 décembre 1992 sur le système d’information en matière de placement et de
+statistique du marché du travail (O-PLASTA)
+(RS 823.114)
+
+134
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Secrétariat d’Etat à l’économie
 Mesures relatives au marché
 du travail (MMT)
-mesures relatives au marché du travail, conformément à la loi sur l'assurance-chômage
-(RS 837.0)
+
+Objet de l’enquête:
+
+mesures relatives au marché du travail,
+conformément à la loi du 25 juin 1982 sur
+l’assurance-chômage (RS 837.0)
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 assurés remplissant les conditions requises,
 institutions publiques et privées
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 cantons
-conformément à l'article 10 de l'ordonnance
-du 27 septembre 1982 concernant les tests
-d'application d'un système d'information en
-matière de placement et de statistique du
-marché du travail (PLASTA) (RS 823.114).
+
+Dispositions particulières:
+
+conformément à l’art. 10 de l’ordonnance du
+14 décembre 1992 sur le système d’information en matière de placement et de
+statistique du marché du travail (O-PLASTA)
+(RS 823.114)
 
 135
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-136
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Secrétariat d’Etat à l’économie
 Examens professionnels et examens
 professionnels supérieurs
+
+Objet de l’enquête:
+
 examens et candidats aux examens selon les
 caractéristiques socio-démographiques et le
 taux de réussite
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Milieux interrogés:
+
 associations professionnelles
-obligatoire pour l'ensemble des professions
-reconnues par l'OFDE
-––
+
+Renseignement:
+
+obligatoire pour l’ensemble des professions
+reconnues par l’OFDE
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 cantons
+
+Dispositions particulières:
+
 aucune
+
+136
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Secrétariat d’Etat à l’économie
 Indice du climat de consommation
 évaluation de la situation conjoncturelle et de
 son évolution
+
+Type et méthode d’enquête:
+
 sondage représentatif effectué par téléphone
+
+Milieux interrogés:
+
 ménages privés
+
+Renseignement:
+
 facultatif
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 trimestrielle
+
+Milieux participant à l’enquête:
+
 instituts de sondage
+
+Dispositions particulières:
+
 aucune
 
 137
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-138
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
 Office fédéral de la formation professionnelle et de la technologie
 Orientation professionnelle
-activités des conseillers en orientation professionnelle et caractéristiques socio-démographiques des personnes qui y recourent
+activités des conseillers en orientation
+professionnelle et caractéristiques sociodémographiques des personnes qui y
+recourent
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 conseillers en orientation professionnelle
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 cantons
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+138
 
 431.012.1
 
-Office fédéral de l'agriculture
-(Station fédérale de recherche d'économie d'entreprise et de génie rural)
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+
+Définition de l’enquête:
+
+Office fédéral de l’agriculture
+(Station fédérale de recherche en économie et technologie agricoles)
 Exploitation centralisée des données
 comptables
-résultats comptables d'exploitations agricoles
+
+Objet de l’enquête:
+
+résultats comptables d’exploitations agricoles
+
+Type et méthode d’enquête:
+
 enquête partielle
-services de dépouillement de comptabilité
+
+Milieux interrogés:
+
+Exploitations agricoles
+
+Renseignement:
+
 facultatif
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-cantons
-aucune
+
+Milieux participant à l’enquête:
+
+services comptables et fiduciaires agricoles,
+partenaires selon le contrat de collaboration
+
+Dispositions particulières:
+
+contrat de collaboration dans le cadre du
+dépouillement centralisé des données
+comptables agricoles (contrat de
+collaboration)
 
 139
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-140
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
-Office fédéral de l'agriculture
+Office fédéral de l’agriculture
 Cultures fruitières en Suisse
+
+Objet de l’enquête:
+
 les exploitants, l’emplacement, l’espèce et
 parfois la variété des arbres fruitiers, l’année
 de plantation, les surfaces dans les cultures
 fruitières, le nombre d’arbres et la distance
 de plantation.
+
+Type et méthode d’enquête:
+
 suivi des activités de plantation et
 d’arrachage des arbres fruitiers.
-cantons ou services cantonaux chargés des
-cultures fruitières (SCA)
-obligatoire
-début mars à fin août
-annuelle
-Office fédéral de la statistique
-Les stations cantonales d'arboriculture sont
-indemnisées pour leur travail
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-
-Objet de l'enquête:
-Type et méthode d'enquête:
 Milieux interrogés:
 
+cantons ou services cantonaux chargés des
+cultures fruitières (SCA)
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+début janvier à fin août
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Office fédéral de la statistique
+
 Dispositions particulières:
+
+les stations cantonales d’arboriculture sont
+indemnisées pour leur travail
+
+140
 
 431.012.1
 
-Office fédéral de l'agriculture
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Office fédéral de l’agriculture
 Rendement des cultures fruitières de
 pommiers et de poiriers de Suisse
 (enquêtes après récolte)
+
+Objet de l’enquête:
+
 rendement et utilisation des principales
-variétés.
-Enquête par sondage réalisée par voie postale
+variétés
+
+Type et méthode d’enquête:
+
+enquête par sondage réalisée par voie postale
+
+Milieux interrogés:
+
 les exploitants ayant des cultures fruitières
-(en Suisse, Valais exclus), la station cantonale d’arboriculture du VS.
-Facultatif
-Novembre
-Annuelle
+(en Suisse, Valais exclus), la station
+cantonale d’arboriculture du VS
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+novembre
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
 Office arboricole professionnel, Lausanne
-Aucune
+
+Dispositions particulières:
+
+aucune
 
 141
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l’enquête:
-
-Type et méthode d’enquête:
-Milieux interrogés:
-Renseignement:
-Date de l’enquête:
-Périodicité:
-Milieux participant à l’enquête:
-Dispositions particulières:
-
-142
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
-Office fédéral de l'agriculture
+Office fédéral de l’agriculture
 Statistique viticole
+
+Objet de l’enquête:
+
 surfaces viticoles selon les cépages et les
 communes, volumes récoltés de raisin ou de
-moût, qualité en Brix (ou en degrés
-Oechsle).
-cadastre viticole, déclaration des vendanges.
-cantons, viticulteurs, caves à vin.
-obligatoire
-septembre–novembre
-annuelle
-cantons
-La statistique viticole repose sur les données
-relevées par les cantons dans le cadre de
-l’ordonnance sur la viticulture et
-l’importation de vin.
+moût, qualité en Brix (ou en degrés Oechsle)
 
-Exécution des relevés statistiques fédéraux
+Type et méthode d’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
+cadastre viticole, déclaration des vendanges
 
 Milieux interrogés:
+
+cantons, viticulteurs, caves à vin
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+septembre–novembre
+
 Périodicité:
-Milieux participant à l'enquête:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+cantons
+
 Dispositions particulières:
+
+la statistique viticole repose sur les données
+relevées par les cantons dans le cadre de
+l’ordonnance du 7 décembre 1998 sur la
+viticulture et l’importation de vin
+(RS 916.140)
+
+142
 
 431.012.1
 
-Office fédéral de l'agriculture
+Exécution des relevés statistiques fédéraux
+
+Définition de l’enquête:
+
+Office fédéral de l’agriculture
 Estimation des récoltes des cultures de
 pommiers et de poiriers en Suisse
+
+Objet de l’enquête:
+
 les principales variétés
+
+Type et méthode d’enquête:
+
 enquête par échantillonnage au moyen
 d’observations sur le terrain, évaluation de la
 charge en fruits des arbres et définition de la
 taille des fruits, établissement de prévisions à
 l’aide de la statistique «Les cultures fruitières
-de la Suisse».
+de la Suisse»
+
+Milieux interrogés:
+
 stations cantonales d’arboriculture (SCA)
-Facultatif
-Juin/juillet
-Annuelle
-Les stations cantonales d'arboriculture sont
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+juin/juillet
+
+Organe responsable de l’enquête:
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
+les stations cantonales d’arboriculture sont
 indemnisées pour leur travail
 
 143
 
 431.012.1
 
-Organe responsable de l'enquête:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
-
-Définition de l'enquête:
 
 Office vétérinaire fédéral
 Statistique des épizooties
 
-Objet de l'enquête:
-Type et méthode d'enquête:
+Objet de l’enquête:
+
+apparition de cas d’épizooties
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
 Milieux interrogés:
+
+police des épizooties
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+hebdomadaire
+
+Milieux participant à l’enquête:
+
+offices vétérinaires cantonaux
+
 Dispositions particulières:
 
-apparition de cas d'épizooties
-enquête exhaustive
-police des épizooties
-obligatoire
-––
-hebdomadaire
-offices vétérinaires cantonaux
 aucune
 
 144
 
+431.012.1
+
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office vétérinaire fédéral
 Statistique du contrôle des viandes
-nombre d'animaux de boucherie contrôlés et
+nombre d’animaux de boucherie contrôlés et
 décisions des contrôleurs concernant leur
 comestibilité
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 contrôleurs des viandes
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 communes, offices vétérinaires cantonaux
+
+Dispositions particulières:
+
 aucune
 
 145
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-146
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office vétérinaire fédéral
 Statistique des expériences
 sur animaux
-nombre d'animaux utilisés en Suisse lors
-d'expériences selon les cantons, les espèces et
-quatre secteurs d'utilisation
+
+Objet de l’enquête:
+
+nombre d’animaux utilisés en Suisse lors
+d’expériences selon les cantons, les espèces
+et quatre secteurs d’utilisation
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 responsables des expériences
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
+
+Milieux participant à l’enquête:
+
 offices vétérinaires cantonaux
+
+Dispositions particulières:
+
 aucune
+
+146
 
 431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Office fédéral du logement
 Activité des commissions
-d'arbitrage paritaires
-requêtes des commissions d'arbitrage en matière de bail à loyer et de bail à ferme
+d’arbitrage paritaires
+requêtes auprès des commissions d’arbitrage
+en matière de bail à loyer et de bail à ferme
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-commissions d'arbitrage en matière de bail à
+
+Milieux interrogés:
+
+commissions d’arbitrage en matière de bail à
 loyer et de bail à ferme
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 semestrielle
+
+Milieux participant à l’enquête:
+
 directions cantonales de la justice, tribunaux
 cantonaux de dernière instance
+
+Dispositions particulières:
+
 aucune
 
 147
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-148
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
@@ -5141,70 +7414,106 @@ Office fédéral du développement
 territorial
 Installations de transport touristique
 en Suisse
-renseignements d'ordre technique sur les exploitations de transport à câbles à concession
-fédérale et sur les téléphériques, les funiculaires et les skilifts cantonaux
+
+Objet de l’enquête:
+
+renseignements d’ordre technique sur les
+exploitations de transport à câbles à
+concession fédérale et sur les téléphériques,
+les funiculaires et les skilifts cantonaux
+
+Type et méthode d’enquête:
+
 enquête exhaustive
-Concordat intercantonal sur les téléphériques
-et skilifts CITS à Thoune, entreprises de
-transport à câbles à concession fédérale.
-obligatoire
-à partir de 1978
-tous les trois à cinq ans
-Office fédéral des transports, Office fédéral
-de la statistique.
-aucune
-
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
 
 Milieux interrogés:
+
+concordat intercantonal sur les téléphériques
+et skilifts CITS à Thoune, entreprises de
+transport à câbles à concession fédérale
+
 Renseignement:
-Date de l'enquête:
+
+obligatoire
+
+Date de l’enquête:
+
+à partir de 1978
+
 Périodicité:
-Milieux participant à l'enquête:
+
+tous les trois à cinq ans
+
+Milieux participant à l’enquête:
+
+Office fédéral des transports, Office fédéral
+de la statistique
 
 Dispositions particulières:
 
+aucune
+
+148
+
 431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Office fédéral du développement
 territorial
 Transport de marchandises par route
 et par rail à travers les Alpes
-nombre de poids lourds marchandises et caractéristiques techniques; origine, destination, poids et catégorie des marchandises;
-transport par ferroutage
-comptage manuel durant 15 jours; échantillon représentatif de poids lourds marchandises durant environ 120 jours (enquête principale)
+
+Objet de l’enquête:
+
+nombre de poids lourds marchandises et
+caractéristiques techniques; origine,
+destination, poids et catégorie des
+marchandises; transport par ferroutage
+
+Type et méthode d’enquête:
+
+comptage manuel durant 15 jours;
+échantillon représentatif de poids lourds
+marchandises durant environ 120 jours
+(enquête principale)
+
+Milieux interrogés:
+
 chauffeurs de poids lourds marchandises
+
+Renseignement:
+
 facultatif
+
+Date de l’enquête:
+
 pour la première fois en 1979
+
+Périodicité:
+
 annuelle (comptage manuel); tous les cinq
 ans (enquête principale)
+
+Milieux participant à l’enquête:
+
 Office fédéral des routes, Office fédéral des
 transports, Chemins de fer fédéraux, cantons,
 mandataires privés
+
+Dispositions particulières:
+
 aucune
 
 149
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-150
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
@@ -5212,64 +7521,100 @@ Office fédéral du développement
 territorial
 Trafic de marchandises routier aux
 frontières de la Suisse
-Poids lourds marchandises immatriculés à
-l'étranger qui franchissent la frontière suisse
-Enquête par échantillonnage (pendant les
+
+Objet de l’enquête:
+
+poids lourds marchandises immatriculés à
+l’étranger qui franchissent la frontière suisse
+
+Type et méthode d’enquête:
+
+enquête par échantillonnage (pendant les
 jours ouvrables
-Chauffeurs de poids lourds marchandises
-Facultatif
-Pour la première fois en 1993
-Tous les cinq ans
-Office fédéral de la statistique, Administration fédérale des douanes, mandataires privés
-En complément à l'enquête de l'Office fédéral
-de la statistique sur le transport de marchandises par route
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
 Milieux interrogés:
+
+chauffeurs de poids lourds marchandises
+
 Renseignement:
-Date de l'enquête:
+
+facultatif
+
+Date de l’enquête:
+
+pour la première fois en 1993
+
 Périodicité:
-Milieux participant à l'enquête:
+
+tous les cinq ans
+
+Milieux participant à l’enquête:
+
+Office fédéral de la statistique, Administration fédérale des douanes, mandataires privés
 
 Dispositions particulières:
 
+en complément à l’enquête de l’Office
+fédéral de la statistique sur le transport de
+marchandises par route
+
+150
+
 431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Office fédéral du développement
 territorial
 Trafic voyageurs à travers les Alpes et
 trafic voyageurs international
-trafic voyageurs par le rail et la route à travers les Alpes suisses et trafic international
+
+Objet de l’enquête:
+
+trafic voyageurs par le rail et la route à
+travers les Alpes suisses et trafic international
+
+Type et méthode d’enquête:
+
 enquête par sondage
-conducteurs de voitures de tourisme et d'autocars, passagers de train
+
+Milieux interrogés:
+
+conducteurs de voitures de tourisme et
+d’autocars, passagers de train
+
+Renseignement:
+
 facultatif
+
+Date de l’enquête:
+
 pour la première fois en 1996
+
+Périodicité:
+
 tous les cinq ans
+
+Milieux participant à l’enquête:
+
 Office fédéral de la statistique, Office fédéral
-des routes, Administration fédérale des douanes, CFF, cantons, mandataires privés
+des routes, Administration fédérale des
+douanes, CFF, cantons, mandataires privés
+
+Dispositions particulières:
+
 aucune
 
 151
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-152
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
@@ -5277,449 +7622,661 @@ Office fédéral du développement
 territorial
 Microrecensement «Transports»
 moyens de transport utilisés et trajets parcourus par la population résidante
+
+Type et méthode d’enquête:
+
 sondage représentatif
+
+Milieux interrogés:
+
 ménages privés et particuliers
+
+Renseignement:
+
 facultatif
+
+Date de l’enquête:
+
 1974–1994, 2000
+
+Périodicité:
+
 tous les cinq ans
+
+Milieux participant à l’enquête:
+
 Office fédéral de la statistique, instituts de
 sondage
+
+Dispositions particulières:
+
 aucune
+
+152
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l’enquête:
-Milieux collaborant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Office fédéral du développement
 territorial
 Enquête périodique sur les distances
 parcourues
+
+Objet de l’enquête:
+
 données concernant les distances parcourues
 par le trafic routier privé
+
+Type et méthode d’enquête:
+
 enquête par sondage représentatif
-lecture des compteurs kilométriques des véhicules
+
+Milieux interrogés:
+
+lecture des compteurs kilométriques des
+véhicules
+
+Renseignement:
+
 facultatif
+
+Date de l’enquête:
+
 pour la première fois en 1995
+
+Périodicité:
+
 quinquennale
-Offices cantonaux du trafic, Office fédéral de
+
+Milieux participant à l’enquête:
+
+offices cantonaux du trafic, Office fédéral de
 la statistique.
+
+Milieux collaborant à l’enquête:
+
 offices cantonaux du trafic routier et garages
+
+Dispositions particulières:
+
 aucune
 
 153
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-154
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Statistique
 
-Office fédéral de l'aviation civile
+Office fédéral de l’aviation civile
 Statistique de la navigation aérienne
 mouvements aériens, passagers, transport de
 fret et transport postal selon la provenance et
 la destination
+
+Type et méthode d’enquête:
+
 enquête exhaustive
+
+Milieux interrogés:
+
 autorités aéroportuaires, aéroports et sociétés
 d’aviation.
+
+Renseignement:
+
 obligatoire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
+
+154
 
 431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Office fédéral des eaux
 et de la géologie
 Statistique des aménagements
 hydro-électriques de la Suisse
+
+Objet de l’enquête:
+
 centrales ayant une puissance aux bornes des
 alternateurs ou une puissance absorbée par
 les pompes de 300 kW au minimum
+
+Type et méthode d’enquête:
+
 enquête partielle effectuée par voie postale
 ou par téléphone
+
+Milieux interrogés:
+
 entreprises
+
+Renseignement:
+
 facultatif
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 permanente
-––
-Les données relevées servent, au sens large, à
-l'exercice de la haute surveillance sur l'utilisation des forces hydrauliques en Suisse et
-sont conservées en conséquence. Les noms
-des entreprises sont publiés, en dérogation à
-l'article 10.
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
+les données relevées servent, au sens large, à
+l’exercice de la haute surveillance sur
+l’utilisation des forces hydrauliques en
+Suisse et sont conservées en conséquence.
+Les noms des entreprises sont publiés,
+en dérogation à l’art. 10
 
 155
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-156
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
-Office fédéral de l'énergie
-Statistique de l'électricité
+Office fédéral de l’énergie
+Statistique de l’électricité
+
+Objet de l’enquête:
+
 production, consommation, importation et
-exportation, diagramme de charge et d'écoulement, couverture de la demande, données
-financières et économiques
+exportation, diagramme de charge et
+d’écoulement, couverture de la demande,
+données financières et économiques
+
+Type et méthode d’enquête:
+
 enquêtes exhaustives et enquêtes partielles
-entreprises électriques
-facultatif
-––
-hebdomadaire, mensuelle, annuelle
-––
-aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête
 Milieux interrogés:
 
+entreprises électriques
+
 Renseignement:
-Date de l'enquête:
+
+facultatif
+
+Date de l’enquête:
+
+–
+
 Périodicité:
-Milieux participant à l'enquête:
+
+hebdomadaire, mensuelle, annuelle
+
+Milieux participant à l’enquête:
+
+–
+
 Dispositions particulières:
+
+aucune
+
+156
 
 431.012.1
 
-Office fédéral de l'énergie
-Statistique globale de l'énergie
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Office fédéral de l’énergie
+Statistique globale de l’énergie
+
+Objet de l’enquête:
+
 production, consommation, importation et
-exportation de pétrole, d'électricité, de gaz
+exportation de pétrole, d’électricité, de gaz
 naturel, de charbon, de chaleur produite à
 distance et de déchets industriels. Production
-d'électricité et de chaleur à partir de sources
-renouvelables d'énergie; enquêtes dans le
-domaine de l'énergie produite à partir du
-bois, du soleil, du biogaz, du gaz d'épuration,
-du gaz de décharge, du vent, des pompes à
-chaleur, de l'incinération des ordures et des
-chaudières spéciales. Nombre, vente et puissance des installations de production d'énergie à partir de sources renouvelables. Prix de
-l'énergie; dépenses des consommateurs finaux, autres données économiques dans le
-domaine énergétique
+d’électricité et de chaleur à partir de sources
+renouvelables d’énergie; enquêtes dans le
+domaine de l’énergie produite à partir du
+bois, du soleil, du biogaz, du gaz
+d’épuration, du gaz de décharge, du vent, des
+pompes à chaleur, de l’incinération des
+ordures et des chaudières spéciales. Nombre,
+vente et puissance des installations de production d’énergie à partir de sources
+renouvelables. Prix de l’énergie; dépenses
+des consommateurs finaux, autres données
+économiques dans le domaine énergétique
+
+Type et méthode d’enquête
+
 enquêtes exhaustives et enquêtes partielles
+
+Milieux interrogés:
+
 installations de chauffage à distance, entreprises des secteurs secondaire et tertiaire,
-ménages, exploitants d'installations produisant de l'énergie à partir du bois, du soleil du
-biogaz, de l'incinération des ordures et des
-pompes à chaleur
+ménages, exploitants d’installations produisant de l’énergie à partir du bois, du soleil
+du biogaz, de l’incinération des ordures et
+des pompes à chaleur
+
+Renseignement:
+
 facultatif; obligatoire pour les entreprises des
 secteurs secondaire et tertiaire
-––
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 mensuelle, annuelle
+
+Milieux participant à l’enquête:
+
 instituts de sondage, associations spécialisées
+
+Dispositions particulières:
+
 aucune
 
 157
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-
-Dispositions particulières:
-
-158
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Office fédéral des routes
 Comptage automatique
 de la circulation routière
+
+Objet de l’enquête:
+
 nombre de véhicules, comptage effectué automatiquement à des stations permanentes;
 mesures complémentaires de la vitesse, de la
 longueur et du poids des véhicules
-comptage effectué au moyen de boucles d'induction et de capteurs piézoélectriques
-aucun
-––
-en 1995 (figure désormais dans l'ordonnance)
-permanente
-Office fédéral de la statistique,
-Office fédéral de l'informatique et de la télécommunication,
-offices cantonaux des ponts et chaussées
-aucune
 
-Exécution des relevés statistiques fédéraux
+Type et méthode d’enquête:
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
+comptage effectué au moyen de boucles
+d’induction et de capteurs piézoélectriques
 
 Milieux interrogés:
+
+aucun
+
 Renseignement:
-Date de l'enquête:
+
+–
+
+Date de l’enquête:
+
+en 1995 (figure désormais dans l’ordonnance)
+
 Périodicité:
-Milieux participant à l'enquête:
+
+permanente
+
+Milieux participant à l’enquête:
+
+Office fédéral de la statistique,
+Office fédéral de l’informatique et de la télécommunication,
+offices cantonaux des ponts et chaussées
 
 Dispositions particulières:
 
+aucune
+
+158
+
 431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Office fédéral des routes
 Comptage de la circulation routière
 en Suisse
-comptage des véhicules effectué hors des localités à des stations réparties le long du réseau routier suisse; comptages complémentaires en fonction de la provenance des véhicules et de leur catégorie
+
+Objet de l’enquête:
+
+comptage des véhicules effectué hors des
+localités à des stations réparties le long du
+réseau routier suisse; comptages complémentaires en fonction de la provenance des
+véhicules et de leur catégorie
+
+Type et méthode d’enquête:
+
 comptages journaliers de tous les véhicules à
 moteur, comptage par coches ou au moyen de
 compteurs mécaniques ou électroniques
+
+Milieux interrogés:
+
 aucun
-––
+
+Renseignement:
+
+–
+
+Date de l’enquête:
+
 2000
+
+Périodicité:
+
 tous les cinq ans
+
+Milieux participant à l’enquête:
+
 Office fédéral de la statistique, Office fédéral
 de l’informatique et de la télécommunication,
-Offices cantonaux des ponts et chaussées.
+offices cantonaux des ponts et chaussées
+
+Dispositions particulières:
+
 aucune
 
 159
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-160
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Banque nationale suisse
 Balance des revenus (balance
 des transactions courantes)
+
+Objet de l’enquête:
+
 commerce international des biens (sans le
-commerce extérieur, dont s'occupe l'administration fédérale des douanes) et des services,
-commerce de transit, revenus du travail et du
-capital traversant la frontière, transferts sans
-contrepartie, conformément aux directives du
-Fonds monétaire international. Ventilation
-par pays, type de transactions et branche économique
+commerce extérieur, dont s’occupe
+l’Administration fédérale des douanes) et des
+services, commerce de transit, revenus du
+travail et du capital traversant la frontière,
+transferts sans contrepartie, conformément
+aux directives du Fonds monétaire international. Ventilation par pays, type de transactions et branche économique
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Milieux interrogés:
+
 personnes physiques et morales
+
+Renseignement:
+
 obligatoire pour les personnes morales si le
 montant des transactions dépasse 100 000
-francs par objet durant le trimestre. L'obligation de renseigner est également remplie
-lorsque la banque qui prend part au trafic des
-paiements annonce la transaction.
-––
+francs par objet durant le trimestre.
+L’obligation de renseigner est également
+remplie lorsque la banque qui prend part au
+trafic des paiements annonce la transaction
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 trimestrielle
+
+Milieux participant à l’enquête:
+
 Office fédéral de la statistique
+
+Dispositions particulières:
+
 aucune
+
+160
+
+431.012.1
 
 Exécution des relevés statistiques fédéraux
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
+Organe responsable de l’enquête:
+Définition de l’enquête:
+Objet de l’enquête:
 
 Banque nationale suisse
 Balance des mouvements de capitaux
 enquête sur les mouvements de capitaux
-(flux) avec l'étranger, conformément aux directives du Fonds monétaire international,
+(flux) avec l’étranger, conformément aux
+directives du Fonds monétaire international,
 ventilés par pays, type de transactions et
 branche économique
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Milieux interrogés:
+
 personnes physiques et morales
+
+Renseignement:
+
 obligatoire pour les personnes physiques et
-morales au-delà d'un montant de transaction
-de 1 million de francs par objet durant le trimestre. L'obligation de renseigner est également remplie lorsque la banque qui prend
-part au trafic des paiements annonce la transaction
-––
+morales au-delà d’un montant de transaction
+de 1 million de francs par objet durant le
+trimestre. L’obligation de renseigner est
+également remplie lorsque la banque qui
+prend part au trafic des paiements annonce la
+transaction
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 trimestrielle
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
 161
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-162
+Objet de l’enquête:
 
 Statistique
 
 Banque nationale suisse
 Créances et engagements financiers
-avec l'étranger, investissements directs (avoirs à l'étranger)
+avec l’étranger, investissements directs (avoirs à l’étranger)
 enquête sur les créances et les engagements
-financiers avec l'étranger (totaux) et sur les
-investissements directs suisses à l'étranger et
-étrangers en Suisse, conformément aux directives du Fonds monétaire international.
+financiers avec l’étranger (totaux) et sur les
+investissements directs suisses à l’étranger et
+étrangers en Suisse, conformément aux
+directives du Fonds monétaire international.
 Ventilation par pays, catégorie de placements
-et branche économique. L'enquête sur les investissements directs comprend également
-des données sur l'activité des entreprises qui
+et branche économique. L’enquête sur les
+investissements directs comprend également
+des données sur l’activité des entreprises qui
 opèrent des investissements directs (effectifs
-du personnel à l'étranger et/ou en Suisse)
+du personnel à l’étranger et/ou en Suisse)
+
+Type et méthode d’enquête:
+
 enquête partielle
+
+Milieux interrogés:
+
 personnes physiques et morales
+
+Renseignement:
+
 obligatoire pour les personnes physiques et
 morales dont les avoirs, les engagements et
 les investissements directs dépassent
 10 millions de francs par objet au moment de
-l'enquête (qui a lieu en fin d'année)
-––
+l’enquête (qui a lieu en fin d’année)
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
 annuelle
-––
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
 aucune
 
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
+162
 
 431.012.1
 
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+
+Définition de l’enquête:
+
 Institut suisse de prévention
-de l'alcoolisme et autres toxicomanies
+de l’alcoolisme et autres toxicomanies
 (ISPA)
 Health Behaviour in School-Aged
 Children (HBSC)
-comportement en matière de santé et de consommation des enfants en âge scolaire
+
+Objet de l’enquête:
+
+comportement en matière de santé et de
+consommation des enfants en âge scolaire
+
+Type et méthode d’enquête:
+
 sondage représentatif (sur la base de classes
-d'élèves), effectué par écrit
+d’élèves), effectué par écrit
+
+Milieux interrogés:
+
 élèves suisses des classes de 5e à 9e années
+
+Renseignement:
+
 facultatif
+
+Date de l’enquête:
+
 pour la première fois en 1986
+
+Périodicité:
+
 quadriennale
-Office fédéral de la santé publique, l'OMSEurope (Copenhague)
--
+
+Milieux participant à l’enquête:
+
+Office fédéral de la santé publique, l’OMSEurope (Copenhague)
+
+Dispositions particulières:
+
+–
 
 163
 
 431.012.1
 
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-164
+Organe responsable de l’enquête:
+Définition de l’enquête:
 
 Statistique
 
 Centre de recherches conjoncturelles
 de l’EPF de Zurich
 Enquête conjoncturelle
-Indicateurs de l'industrie, de la construction
-et des services, de l'évolution de la marche
+
+Objet de l’enquête:
+
+indicateurs de l’industrie, de la construction
+et des services, de l’évolution de la marche
 des affaires dans le passé et dans le futur
-Enquêtes par panels
-Entreprises
-Facultatif
+
+Type et méthode d’enquête:
+
+enquêtes par panels
+
+Milieux interrogés:
+
+entreprises
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
 –
-Mensuelle, trimestrielle, annuelle, trisannuelle
-Associations professionnelles
-Aucune
+
+Périodicité:
+
+mensuelle, trimestrielle, annuelle,
+trisannuelle
+
+Milieux participant à l’enquête:
+
+associations professionnelles
+
+Dispositions particulières:
+
+aucune
+
+164
