@@ -1,0 +1,1047 @@
+---
+jurisdiction: "CH"
+sr: "0.812.31"
+eli: "https://fedlex.data.admin.ch/eli/cc/1966/823_849_839"
+title: "Europäisches Übereinkommen vom 14. Mai 1962 über den Austausch von Reagenzien zur Blutgruppenbestimmung"
+lang: "de"
+version: "2003-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/823_849_839/20030919/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-823_849_839-20030919-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung1
+
+0.812.31
+
+Europäisches Übereinkommen
+über den Austausch von Reagenzien
+zur Blutgruppenbestimmung
+Abgeschlossen in Strassburg am 14. Mai 1962
+Von der Bundesversammlung genehmigt am 20. September 19652
+Schweizerische Ratifikationsurkunde hinterlegt am 29. November 1965
+In Kraft getreten für die Schweiz am 30. Dezember 1965
+
+(Stand am 28. Oktober 2003)
+
+Die Unterzeichnerregierungen, Mitglieder des Europarates,
+in der Erwägung, dass Reagenzien zur Blutgruppenbestimmung nur in beschränkten
+Mengen verfügbar sind,
+in der Erwägung, dass es höchst erwünscht ist, wenn sich die Mitgliedstaaten im
+Bedarfsfall bei der Beschaffung von Reagenzien zur Blutgruppenbestimmung im
+Geist europäischer Solidarität gegenseitig unterstützen,
+in der Erwägung, dass diese gegenseitige Unterstützung nur dann möglich ist, wenn
+Beschaffenheit und Verwendung dieser Reagenzien zur Blutgruppenbestimmung
+von den Mitgliedstaaten gemeinsam aufgestellten Vorschriften unterworfen sind und
+die notwendigen Erleichterungen und Befreiungen für ihre Einfuhr gewährt werden,
+sind wie folgt übereingekommen:
+
+Art. 1
+Im Sinne dieses Übereinkommens bedeutet der Ausdruck «Reagenzien zur Blutgruppenbestimmung» Reagenzien menschlichen, tierischen, pflanzlichen und sonstigen Ursprungs zur Blutgruppenbestimmung und zur Feststellung von Blutunverträglichkeiten.
+Jede Vertragspartei kann bei der Unterzeichnung dieses Übereinkommens oder bei
+der Hinterlegung ihrer Ratifikations-, Genehmigungs- oder Beitrittsurkunde durch
+eine an den Generalsekretär des Europarates gerichtete Erklärung die Anwendung
+dieses Übereinkommens auf Reagenzien menschlichen Ursprungs zur Blutgruppenbestimmung beschränken. Die Erklärung kann jederzeit durch eine an den Generalsekretär des Europarates gerichtete Notifikation zurückgenommen werden.
+
+AS 1966 823; BBl 1965 I 437
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+2
+AS 1966 777
+
+1
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Art. 2
+Die Vertragsparteien verpflichten sich, Reagenzien zur Blutgruppenbestimmung
+gegen Erstattung der Kosten ihrer Gewinnung, Zubereitung und Beförderung sowie
+gegebenenfalls des Kaufpreises anderen Vertragsparteien zu überlassen, die ihrer
+dringend bedürfen, sofern sie selbst über ausreichende Vorräte für ihren eigenen
+Bedarf verfügen.
+Art. 3
+Reagenzien zur Blutgruppenbestimmung werden den anderen Vertragsparteien nur
+unter der Bedingung zur Verfügung gestellt, dass damit keinerlei Gewinn verbunden
+ist, dass sie nur für medizinische Zwecke verwendet und nur an von den beteiligten
+Regierungen bezeichnete Stellen geliefert werden dürfen.
+Art. 4
+Die Vertragsparteien gewährleisten die Einhaltung der im Protokoll zu diesem Übereinkommen festgelegten Bestimmungen.
+Sie beachten ferner die von ihnen angenommenen einschlägigen internationalen
+Standardbestimmungen.
+Jeder Sendung von Reagenzien zur Blutgruppenbestimmung ist eine Bescheinigung
+darüber beizufügen, dass sie gemäss den Vorschriften des Protokolls hergestellt wurden. Diese Bescheinigung entspricht dem in der Anlage zu dem Protokoll wiedergegebenen Muster.
+Das Protokoll und seine Anlage stellen eine Verwaltungsvereinbarung dar, die von
+den Regierungen der Vertragsparteien dieses Übereinkommens geändert oder ergänzt werden kann.
+Art. 5
+Die Vertragsparteien treffen alle notwendigen Massnahmen, um die ihnen von
+anderen Vertragsparteien zur Verfügung gestellten Reagenzien zur Blutgruppenbestimmung von allen Einfuhrabgaben zu befreien.
+Sie treffen ferner alle notwendigen Massnahmen, um sicherzustellen, dass diese
+Substanzen den in Artikel 3 bezeichneten Empfängern schnell und auf dem kürzesten Wege zugehen.
+Art. 6
+Die Vertragsparteien übermitteln sich gegenseitig über den Generalsekretär des
+Europarates eine Liste der Stellen, die zur Ausstellung der in Artikel 4 vorgesehenen
+Bescheinigungen befugt sind.
+Sie übermitteln ferner eine Liste der Stellen, die zur Verteilung der eingeführten
+Reagenzien zur Blutgruppenbestimmung befugt sind. Diese Stellen sollten nach
+Möglichkeit mit den in Artikel 6 des Europäischen Übereinkommens über den
+
+2
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+Austausch therapeutischer Substanzen menschlichen Ursprungs3 bezeichneten
+Stellen identisch sein.
+Art. 7
+Dieses Übereinkommen liegt für die Mitglieder des Europarates zur Unterzeichnung
+auf; sie können Vertragspartei werden,
+a.
+
+indem sie es ohne Vorbehalt der Ratifikation oder Genehmigung unterzeichnen,
+
+b.
+
+indem sie es unter dem Vorbehalt der Ratifikation oder Genehmigung unterzeichnen und später ratifizieren oder genehmigen.
+
+Die Ratifikations- oder Genehmigungsurkunden sind beim Generalsekretär des
+Europarates zu hinterlegen.
+Art. 8
+Dieses Übereinkommen tritt einen Monat nach dem Tag in Kraft, an dem drei Mitglieder des Rates es nach Artikel 7 ohne Vorbehalt der Ratifikation oder Genehmigung unterzeichnet oder es ratifiziert oder genehmigt haben.
+Für jedes Mitglied des Rates, welches das Übereinkommen später ohne Vorbehalt
+der Ratifikation oder Genehmigung unterzeichnet oder es ratifiziert oder genehmigt,
+tritt das Übereinkommen einen Monat nach der Unterzeichnung oder der Hinterlegung der Ratifikations- oder Genehmigungsurkunde in Kraft.
+Art. 9
+Nach dem Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des
+Europarates jeden Nichtmitgliedstaat einladen, dem Übereinkommen beizutreten.
+Der Beitritt wird einen Monat nach dem Tag der Hinterlegung der Beitrittsurkunde
+beim Generalsekretär des Europarates wirksam.
+Art. 10
+Der Generalsekretär des Europarates notifiziert den Mitgliedern des Rates und den
+beitretenden Staaten
+
+3
+
+a.
+
+den Zeitpunkt des Inkrafttretens des Übereinkommens und die Namen der
+Mitglieder, die es ohne Vorbehalt der Ratifikation oder Genehmigung unterzeichnet oder es ratifiziert oder genehmigt haben;
+
+b.
+
+die Hinterlegung jeder Beitrittsurkunde nach Artikel 9;
+
+c.
+
+den Eingang jeder Erklärung oder Notifikation nach Artikel l Absatz 2;
+
+d.
+
+den Eingang jeder Notifikation nach Artikel 11 und den Zeitpunkt, in dem
+sie wirksam wird;
+
+e.
+
+jede Änderung des Protokolls und seiner Anlage nach Artikel 4 Absatz 4.
+SR 0.812.161
+
+3
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Art. 11
+Dieses Übereinkommen bleibt auf unbegrenzte Zeit in Kraft.
+Jede Vertragspartei kann unter Einhaltung einer Frist von einem Jahr durch eine an
+den Generalsekretär des Europarates zu richtende Kündigungsanzeige von diesem
+Übereinkommen zurücktreten.
+Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig bevollmächtigten Unterzeichneten dieses Übereinkommen unterschrieben.
+Geschehen zu Strassburg am 14. Mai 1962 in englischer und französischer Sprache,
+wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
+Archiv des Europarates hinterlegt wird. Der Generalsekretär übermittelt allen Unterzeichnerregierungen und beitretenden Regierungen beglaubigte Abschriften.
+(Es folgen die Unterschriften.)
+
+4
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+Protokoll zu dem Übereinkommen
+Allgemeine Bestimmungen
+1. Spezifität
+Ein Reagens zur Blutgruppenbestimmung muss alle geprüften Blutproben agglutinieren, die das Agglutinogen enthalten, das dem Antikörper oder einer anderen auf
+der Etikette angegebenen agglutinierenden Substanz entspricht.
+Wird ein Reagens in der vom Hersteller empfohlenen Weise verwendet, so dürfen
+folgende Faktoren oder Erscheinungen nicht auftreten:
+a.
+
+hämolytische Eigenschaften,
+
+b.
+
+Antikörper oder sonstige agglutinierende Substanzen ausser denen, die auf
+der Etikette angegeben sind,
+
+c.
+
+bakterielle Produkte, die möglicherweise falsche positive oder falsche negative Reaktionen verursachen,
+
+d.
+
+Pseudoagglutination durch Geldrollenbildung,
+
+e.
+
+Zonenphänomen (Prozone).
+
+2. Wirksamkeit
+Der Titer wird durch immer erneute Verdünnung des zu untersuchenden Reagens
+auf das Doppelte in einem geeigneten Medium gemessen. Jeder Verdünnung wird
+die gleiche Menge einer Erythrozyten-Aufschwemmung zugefügt. Der Titer ist der
+reziproke Wert der Zahl der stärksten Serumverdünnung, in der eine mikroskopisch
+sichtbare Agglutination auftritt; die Verdünnung wird einschliesslich des Volumens
+der Blutkörperchenaufschwemmung in dem Gesamtvolumen berechnet.
+Bei Anti-A, Anti-B oder sonstigen Reagenzien, die auf Objektträgern verwendet
+werden sollen, wird die Avidität durch die Zeit ausgedrückt, die für eine Agglutination auf dem Objektträger erforderlich ist.
+3. Internationale Normen und Internationale Einheiten
+Die Weltgesundheitsorganisation hat für Anti-A- und Anti-B-Reagenzien zur Blutgruppenbestimmung internationale Normen festgelegt, und für Reagenzien anderer
+Spezifität werden zurzeit Normen ausgearbeitet. Ein internationales Standardpräparat enthält laut Definition eine bestimmte Anzahl internationaler Einheiten pro mg
+
+5
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+oder ml; diese Definition ist unabhängig von den Titern, die bei einzelnen Zubereitungen roter Blutkörperchen beobachtet werden4.
+4. Haltbarkeit und Verfallsdatum
+Wird ein Reagens unter den vorn Hersteller empfohlenen Bedingungen gelagert, so
+sollen seine erforderlichen Eigenschaften mindestens ein Jahr lang erhalten bleiben.
+Das Verfalldatum eines Reagens in flüssiger Form laut Etikette liegt höchstens ein
+Jahr nach der letzten zufriedenstellenden Wirksamkeitsprüfung. Durch Wiederholung der Wirksamkeitsprüfung kann das Verfalldatum um jeweils ein Jahr hinausgeschoben werden.
+Das auf der Etikette anzugebende Verfalldatum für Trockenreagenzien richtet sich
+nach den Ergebnissen der Haltbarkeitsversuche; es ist von den staatlichen Kontrollbehörden zu genehmigen.
+5. Konservierung
+Reagenzien zur Blutgruppenbestimmung können in flüssiger oder getrockneter Form
+konserviert werden. Trockenreagenzien sind unter einer Atmosphäre von Inertgas
+oder einem Vakuum in dem Glasbehälter aufzubewahren, in dem sie getrocknet
+worden sind und der so verschlossen wird, dass keine Feuchtigkeit eindringen kann.
+Ein Trockenreagens darf höchstens 0,5% seines Gewichts verlieren, wenn es durch
+
+4
+
+Die Wirksamkeit der Reagenzien zur Blutgruppenbestimmung der meisten Spezifitäten
+wird als Agglutinationstiter ausgedrückt, der in einer Serie von Verdünnungen bei einer
+Erythrozyten-Aufschwemmung beobachtet wird. Der Titer gibt die Verdünnung des Reagens in der letzten Mischung innerhalb einer Serie an, bei der eine mikroskopisch sichtbare Agglutination auftritt.
+Die Wirksamkeit der Reagenzien zur Blutgruppenbestimmung, für die internationale
+Standardpräparate vorhanden sind (zurzeit Anti-A und Anti-B), kann auf der Grundlage
+der Titration des unbekannten Reagens im Vergleich zum internationalen Standardpräparat oder einem staatlichen Normpräparat in internationalen Einheiten* ausgedrückt
+werden.
+Die Internationalen Standardpräparate von Seren zur Blutgruppenbestimmung werden in
+Ampullen mit menschlichem Trockenserum verteilt. Bringt man es wieder auf ein Volumen von 1 ml, so enthält das Serum laut Definition 256 Internationale Einheiten pro ml.
+Die Präparate sind kostenlos von dem Internationalen Laboratorium für Biologische Normen der Weltgesundheitsorganisation, Statens Seruminstitut, Kopenhagen, erhältlich.
+Die folgende Tabelle zeigt ein Beispiel für eine komparative Titration des internationalen
+Standardserums Anti-A (S) und eines «unbekannten» Anti-A-Reagens (U) bei roten Blutkörperchen A1 und roten Blutkörperchen A2B.
+Blutkörperchen A1
+Blutkörperchen A2B
+
+Serum S
+1:512
+1:32
+
+Reagens U
+1:128
+1:16
+
+Serum S
+256
+256
+
+Titer
+(beobachtet)
+
+Titer
+(beobachtet)
+
+Einheiten
+Einheiten
+(laut Definition) (laut Vergleich)
+
+* Siehe Bull. OMS 1954, 10; 937, 941
+Siehe Bull. OMS 1950, 3; 301.
+
+6
+
+Reagens U
+64
+128
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+weiteres Trocknen über Phosphorpentoxyd bei einem Druck von nicht mehr als
+0,02 mm Hg über 24 Stunden getestet wird.
+Reagenzien sind unter Beachtung der Asepsis herzustellen und von bakterieller
+Verunreinigung freizuhalten. Zur Vermeidung von Bakterienwachstum kann die
+zuständige staatliche Behörde bestimmen, dass dem Reagens (oder den für die
+Trockenreagenzien bestimmten Lösungsmitteln) ein Antiseptikum und/oder Antibiotikum zugefügt wird, sofern das Reagens auch mit der hinzugefügten Substanz
+weiterhin die Voraussetzungen an Spezifität und Wirksamkeit erfüllt.
+Seren menschlichen Ursprungs zur Blutgruppenbestimmung müssen mindestens
+2,5 mg Eiweiss-Stickstoff pro ml des flüssigen oder wiederhergestellten Serums
+enthalten.
+Die Reagenzien, gleichgültig, ob in flüssiger Form oder nach der Wiederherstellung,
+müssen transparent sein und dürfen weder Sedimente noch Gele oder sichtbare
+Teilchen enthalten.
+6. Färbung
+Die für den internationalen Austausch bestimmten Reagenzien zur Blutgruppenbestimmung sollen besser nicht künstlich gefärbt werden, zumindest so lange als nicht
+ein internationales Übereinkommen ein einheitliches System zulässt. Allfällige
+Farbstoffzusätze dürfen die Agglutinationseigenschaften nicht beeinträchtigen.
+7. Verteilung und Menge
+Reagenzien zur Blutgruppenbestimmung sind auf solche Weise und in solchen
+Mengen zu verteilen, dass das in einem Behälter befindliche Reagens nicht nur zur
+Durchführung von Prüfungen mit den unbekannten Blutkörperchen, sondern auch
+mit positiven und negativen Kontroll-Blutkörperchen ausreicht. Die in einem Behälter befindliche Menge muss so gross sein, dass der Inhalt gegebenenfalls zur
+Durchführung der in diesem Protokoll beschriebenen Wirksamkeitsprüfungen verwendet werden kann.
+8. Aufzeichnungen und Proben
+Das Herstellerlaboratorium hat über alle Produktionsstufen und Kontrollen der
+Reagenzien zur Blutgruppenbestimmung schriftliche Protokolle zu führen. Es hat
+angemessene Proben aller ausgegebenen Reagenzien aufzubewahren, bis mit hinreichender Wahrscheinlichkeit angenommen werden kann, dass der Herstellungssatz
+nicht mehr verwendet wird.
+9. Einteilung der Reagenzien
+Die zur Blutgruppenbestimmung verwendeten Reagenzien können Substanzen
+menschlichen, tierischen, pflanzlichen (oder mineralischen) Ursprungs enthalten, die
+einen als den wirksamen Anteil, die anderen als die notwendigen Hilfsmittel zur
+Verstärkung der Wirksamkeit und Erhaltung der Stabilität des Reagens.
+Aus technischen Gründen sind diese Reagenzien nach dem Ursprung ihres wirksamen Anteils in drei Gruppen eingeteilt. Das bedeutet nicht, dass die Reagenzien
+menschlichen Ursprungs ausschliesslich Substanzen menschlichen Ursprungs ent-
+
+7
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+halten oder dass tierische oder pflanzliche Reagenzien keine Substanzen menschlichen Ursprungs enthalten können.
+10. Etikette, Prospekte und Bescheinigungen
+Auf jedem definitiven Behälter ist eine schwarz auf weiss gedruckte Etikette mit
+folgenden Angaben in englischer und französischer Sprache anzubringen:
+1.
+
+Name und Anschrift des Herstellers
+
+2.
+
+Name des Reagens laut Überschrift in der entsprechenden Beschreibung
+
+3.
+
+Gegebenenfalls Name und Menge des Antiseptikums und/oder Antibiotikums, bzw. Angabe des Nichtvorhandenseins
+
+4.
+
+Volumen oder, bei getrockneten Reagenzien, Volumen und Zusammensetzung der zur Auflösung benötigten Flüssigkeit
+
+5.
+
+Verfalldatum
+
+6.
+
+Nummer des Herstellungssatzes.
+
+Ausserdem hat diese Etikette oder die Etikette auf der Packung, in der sich mehrere
+definitive Behälter befinden, oder der den Behältern beigefügte Prospekt folgende
+Angaben zu enthalten:
+1.
+
+Vollständiger Name und Anschrift des Herstellers
+
+2.
+
+Name des Reagens laut Überschrift in der entsprechenden Beschreibung
+
+3.
+
+Volumen oder, bei getrockneten Reagenzien, Volumen und Zusammensetzung der zur Auflösung benötigten Flüssigkeit
+
+4.
+
+Datum der letzten Wirksamkeitsprüfung
+
+5.
+
+(Gegebenenfalls) Verfalldatum
+
+6.
+
+Nummer des Herstellungssatzes
+
+7.
+
+Angemessene Beschreibung der vom Hersteller empfohlenen Verwendungsmethode
+
+8.
+
+Angaben über Aufbewahrungsbedingungen für ungeöffnete Ampullen und
+Vorsichtsmassnahmen nach dem Öffnen
+
+9.
+
+Genaue Angaben über die Zusammensetzung, gegebenenfalls auch über das
+Antiseptikum und/oder Antibiotikum
+
+10. Hinweis auf den Gehalt oder das Nichtvorhandensein von Stoffen menschlichen Ursprungs.
+Jeder Sendung ist eine Bescheinigung gemäss Artikel 4 des Übereinkommens und
+der Anlage zu diesem Protokoll beizugeben. Muster für die Etiketten und Prospekte
+sind diesem Protokoll beigefügt.
+
+8
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+Besondere Bestimmungen
+A. Reagenzien menschlichen Ursprungs zur Blutgruppenbestimmung
+a)
+
+Blutgruppenseren menschlichen Ursprungs für die ABO-Gruppe
+i) Anti-A Blutgruppenserum (menschlich)
+Anti-A Serum wird aus dem Blut ausgewählter Personen der Gruppe B
+gewonnen, die durch rote Blutkörperchen oder durch spezifische Substanzen der Gruppe A immunisiert sein können. Anti-A Serum agglutiniert menschliche rote Blutkörperchen, die A-Agglutinogene enthalten,
+d. h. diejenigen der Gruppen A und AB einschliesslich der Untergruppe
+A1, A2, A1B und A2B; es agglutiniert nicht die menschlichen roten
+Blutkörperchen, die keine A-Agglutinogene enthalten, d. h. diejenigen
+der Blutgruppen 0 und B.
+Wirksamkeit
+Titration
+Ein Anti-A Serum ist getrennt mit Aufschwemmungen von A1-, A2und A2B-Blutkörperchen parallel zu dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-A Blutgruppenserums
+oder einem entsprechenden Vergleichspräparat zu titrieren. Die Wirksamkeit des Serums darf in keinem Fall weniger als 64 Internationale
+Einheiten pro ml betragen.
+Bestimmung der Avidität
+Wird Anti-A Serum auf einem Objektträger mit einer gleichen Menge
+einer 5 bis 10prozentigen Aufschwemmung von A1-, A2- und
+A2B-Blutkörperchen gemischt, so muss die Agglutination bei jeder
+Aufschwemmung innerhalb der doppelten Zeit auftreten, die erforderlich ist, wenn der gleiche Versuch mit dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-A Blutgruppenserums oder einem Standardpräparat gleicher Avidität durchgeführt wird.
+ii)
+
+Anti-B Blutgruppenserum (menschlich)
+Anti-B Serum wird aus dem Blut ausgewählter Personen der Gruppe A
+gewonnen, die durch rote Blutkörperchen oder spezifische Substanzen
+der Gruppe B immunisiert sein können. Anti-B Serum agglutiniert
+menschliche rote Blutkörperchen, die B-Agglutinogen enthalten, d. h.
+diejenigen der Blutgruppen B und AB; es agglutiniert nicht die
+menschlichen roten Blutkörperchen, die kein B-Agglutinogen enthalten,
+d. h. diejenigen der Blutgruppen 0 und A.
+Wirksamkeit
+Titration
+Ein Anti-B Serum ist mit einer Aufschwemmung von B-Blutkörperchen
+parallel zu dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-B Blutgruppenserums oder einem entsprechenden Vergleichspräparat zu titrieren. Die Wirksamkeit des Serums darf
+nicht weniger als 64 Internationale Einheiten pro ml betragen.
+
+9
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Bestimmung der Avidität
+Wird Anti-B Serum auf einem Objektträger mit einer gleichen Menge
+einer 5- bis 10prozentigen Aufschwemmung von B-Blutkörperchen
+gemischt, so muss die Agglutination innerhalb der doppelten Zeit auftreten, die erforderlich ist, wenn der gleiche Versuch mit dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-BBlutgruppenserums oder mit einem Standardpräparat gleicher Avidität
+durchgeführt wird.
+iii) Anti-A plus Anti-B (Gruppe 0) Blutgruppenserum (menschlich)
+Anti-A plus Anti-B (Gruppe 0) Serum wird aus dem Blut ausgewählter
+Personen der Gruppe 0 gewonnen, die durch rote Blutkörperchen oder
+spezifische Substanzen der Gruppe A und der Gruppe B immunisiert
+sein können. Anti-A plus Anti-B (Gruppe 0) Serum agglutiniert
+menschliche rote Blutkörperchen, die A- und/oder B-Agglutinogene
+enthalten, d. h. diejenigen der Gruppe A einschliesslich der Untergruppen A1 und A2, der Gruppe B und der Gruppe AB einschliesslich der
+Untergruppen A1B und A2B; es agglutiniert nicht die menschlichen roten Blutkörperchen, die keine A- oder B-Agglutinogene enthalten, d. h.
+diejenigen der Gruppe 0. Es agglutiniert menschliche rote Blutkörperchen, die das Ax-Agglutinogen enthalten (die im allgemeinen durch
+Anti-A Serum von Blutspendern der Gruppe B nicht agglutiniert werden).
+Wirksamkeit
+Titration
+Ein Anti-A plus Anti-B (Gruppe 0) Serum ist getrennt mit Aufschwemmungen von A1-, A2- und A2B-Blutkörperchen parallel zu dem
+aufgelösten, aber unverdünnten internationalen Standardpräparat des
+Anti-A Blutgruppenserums oder einem entsprechenden Vergleichspräparat zu titrieren. Ferner ist es mit einer Aufschwemmung von
+B-Blutkörperchen parallel zu dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-B Blutgruppenserums oder einem entsprechenden Vergleichspräparat zu titrieren.
+Die Wirksamkeit des Serums darf in keinem Fall weniger als 64 Internationale Einheiten pro ml betragen.
+Unverdünnt verwendetes Anti-A plus Anti-B (Gruppe 0) Blutgruppenserum muss ebenfalls eine leicht erkennbare Agglutination der Blutkörperchen der Gruppe Ax hervorrufen.
+Bestimmung der Avidität
+Wird Anti-A plus Anti-B (Gruppe 0) Serum auf einem Objektträger mit
+gleichen Mengen von 5- bis 10prozentigen Aufschwemmungen von
+A1-, A2- und A2B-Blutkörperchen gemischt, so muss die Agglutination
+innerhalb der doppelten Zeit auftreten, die erforderlich ist, wenn der
+gleiche Versuch mit dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-A Blutgruppenserums oder mit einem
+Standardpräparat gleicher Avidität durchgeführt wird. Wird Anti-A plus
+10
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+Anti-B (Gruppe 0) Serum auf einem Objektträger mit einer gleichen
+Menge einer 5- bis l0prozentigen Aufschwemmung von
+B-Blutkörperchen gemischt, so muss die Agglutination innerhalb der
+doppelten Zeit auftreten, die erforderlich ist, wenn der gleiche Versuch
+mit dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-B Blutgruppenserums oder einem Standardpräparat gleicher Avidität durchgeführt wird. Wird ein Anti-A plus Anti-B (Gruppe
+0) Serum auf einem Objektträger mit einer gleichen Menge einer 5- bis
+10prozentigen Aufschwemmung von Ax-Blutkörperchen gemischt, so
+muss die Agglutination innerhalb von 5 Minuten bei einer Temperatur
+von 18–25 °C auftreten.
+b)
+
+Blutgruppenseren menschlichen Ursprungs für Rh-Gruppen
+Anti-Rh Blutgruppenseren jeder Spezifität können zu einer von zwei Arten
+gehören, die sich durch die Voraussetzungen unterscheiden, unter denen sie
+homologe Blutkörperchen agglutinieren. Bestimmte Seren, die als «komplett» bezeichnet werden, agglutinieren Blutkörperchen in einem Salzmedium. Andere, die als «inkomplett» bezeichnet werden, agglutinieren nur bei
+Vorhandensein bestimmter Kolloide wie Rindereiweiss oder mit Hilfe sonstiger besonderer Methoden.
+Die meisten «inkompletten» Seren agglutinieren auch homologe rote Blutkörperchen, die in ihrem eigenen Serum oder Plasma auf Objektträgern aufgeschwemmt sind.
+Die folgenden Voraussetzungen für die Wirksamkeit von Seren zur Bestimmung der Rh-Gruppe werden zu überprüfen sein, wenn internationale Standardpräparate zur Verfügung stehen werden.
+i) Anti-D (Anti-Rh°) Blutgruppenserum (menschlich)
+Anti-D Serum wird aus dem Blut einer oder mehrerer Personen gewonnen, die durch D-Agglutinogen des Rh-Systems immunisiert sind. Es
+agglutiniert Aufschwemmungen menschlicher roter Blutkörperchen, die
+D-Agglutinogen enthalten, jedoch nicht solche von menschlichen roten
+Blutkörperchen ohne einen Gehalt an D-Agglutinogen.
+Wirksamkeit
+Titration
+«Komplette» Anti-D Sera müssen einen Titer von mindestens 1:32 gegenüber CcDee-(R1r) Blutkörperchen in einer 0,9prozentigen Kochsalzlösung haben.
+«Inkomplette» Anti-D Sera müssen unter den vom Herstellungslaboratorium angegebenen Voraussetzungen einen Titer von mindestens 128
+gegenüber CcDee-(R1r) Blutkörperchen haben; neben der Agglutination
+aller Blutkörperchen, die D-Antigen enthalten, sollen sie nach Möglichkeit alle Blutkörperchen mit einem Gehalt an Du-Antigen agglutinieren.
+
+11
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Bestimmung der Avidität
+Anti-D Sera, die zur Verwendung auf Objektträgern bestimmt sind,
+müssen, nachdem sie auf einem Objektträger mit einer gleichen Menge
+einer 40- bis 50-prozentigen Aufschwemmung von CcDee-(R1r) Blutkörperchen bei etwa 40 °C gemischt sind, innerhalb von 30 Sekunden
+eine sichtbare Agglutination bewirken; die Agglutination muss innerhalb von 120 Sekunden abgeschlossen sein.
+ii)
+
+Anti-C (Anti-rh’) Blutgruppenserum (menschlich)
+Anti-C Serum wird aus dem Blut einer oder mehrerer Personen gewonnen, die durch C-Agglutinogen des Rh-Systems immunisiert sind. Es
+agglutiniert Aufschwemmungen menschlicher roter Blutkörperchen, die
+C-Agglutinogen enthalten, jedoch nicht die menschlichen roten Blutkörperchen ohne einen Gehalt an C-Agglutinogen. In diesem Zusammenhang gilt das C-Agglutinogen als Cw-Agglutinogen enthaltend.
+Die meisten diagnostischen Anti-C Seren enthalten sowohl «komplettes» Anti-C als auch «inkomplettes» Anti-D. Diese Seren sind deshalb
+für das C-Agglutinogen nur dann spezifisch, wenn die getesteten Blutkörperchen in einer 0,9prozentigen Kochsalzlösung aufgeschwemmt
+sind.
+Wirksamkeit
+Titration
+Der Titer der Anti-C Seren muss mindestens 8 gegenüber Ccddee-(r’r)
+Blutkörperchen betragen.
+Bestimmung der Avidität
+Anti-C Seren, die zur Verwendung auf Objektträgern bestimmt sind
+(und keine Form von Anti-D enthalten dürfen), müssen, wenn sie auf
+einem Objektträger mit einer gleichen Menge einer 40- bis
+50prozentigen Aufschwemmung von Ccddee-(r’r) Blutkörperchen bei
+etwa 40 °C gemischt sind, innerhalb von 30 Sekunden eine sichtbare
+Agglutination bewirken; die Agglutination muss innerhalb von 120 Sekunden abgeschlossen sein.
+
+iii) Anti-E (Anti-rh’’) Blutgruppenserum (menschlich)
+Anti-E Serum wird aus dem Blut einer oder mehrerer Personen gewonnen, die durch E-Agglutinogen des Rh-Systems immunisiert sind. Es
+agglutiniert Aufschwemmungen menschlicher roter Blutkörperchen, die
+E-Agglutinogen enthalten, jedoch nicht die menschlichen roten Blutkörperchen ohne einen Gehalt an E-Agglutinogen.
+Wirksamkeit
+Titration
+Anti-E Seren («komplette» oder «inkomplette») sollen einen Titer von
+mindestens 8 gegenüber ccddEe-(r’’r) Blutkörperchen haben.
+
+12
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+Bestimmung der Avidität
+Anti-E Seren, die zur Verwendung auf Objektträgern bestimmt sind
+(und kein Anti-D enthalten dürfen), sollen, wenn sie auf einem Objektträger mit einer gleichen Menge einer 40- bis 50prozentigen Aufschwemmung von ccddEe-(r’’r) Blutkörperchen bei etwa 40 °C gemischt sind, innerhalb von 30 Sekunden eine sichtbare Agglutination
+bewirken; die Agglutination muss innerhalb von 120 Sekunden abgeschlossen sein.
+iv) Anti-D plus C (Anti-Rh°rh’) Blutgruppenserum (menschlich)
+Anti-D plus E (Anti-Rh°rh’’) Blutgruppenserum (menschlich)
+Seren der Spezifität Anti-D plus C und der Spezifität Anti-D plus E
+können unmittelbar aus dem Blut immunisierter Personen gewonnen
+oder durch Mischen von Anti-D- mit Anti-C oder Anti-E Serum hergestellt werden. In einem gegebenen Serum müssen beide Antikörper unter den vom Hersteller festgelegten Reaktionsbedingungen gleichzeitig
+wirksam sein. Jedes Serum muss mit allen roten Blutkörperchen eine
+Reaktion hervorrufen, die mit einem der beiden Antikörper, aus denen
+sich das Serum zusammensetzt, eine Reaktion zeigen würden; mit roten
+Blutkörperchen, die weder C- noch D-Agglutinogen enthalten, darf jedoch keine Reaktion auftreten. Die Titer dürfen nicht niedriger sein als
+bei den beiden Antikörpern, aus denen sich das Serum zusammensetzt;
+im Falle von Anti-D plus C (eine häufige Kombination im Serum immunisierter Personen) soll der Anti-C Titer jedoch nach Möglichkeit
+nicht weniger als 32 betragen. Ist ein Serum für Proben auf Objektträgern bestimmt, so soll die Agglutinationszeit bei allen Arten roter Blutkörperchen, die eine Reaktion zeigen, nicht geringer sein als mit den
+enthaltenen einzelnen Antikörpern.
+B. Reagenzien nichtmenschlichen Ursprungs
+a)
+
+Seren tierischen Ursprungs
+i) Anti-A Blutgruppenserum (tierisch)
+Anti-A Serum wird aus dem Blut von Tieren gewonnen, die durch
+Blutkörperchen oder spezifische Substanzen der Gruppe A immunisiert
+sein können. Anti-A Serum agglutiniert menschliche rote Blutkörperchen, die A-Agglutinogene enthalten, d. h. diejenigen der Blutgruppen
+A und AB einschliesslich der Untergruppen A1, A2, A1B und A2B; es
+agglutiniert nicht die menschlichen roten Blutkörperchen, die keine
+A-Agglutinogene enthalten, d. h. diejenigen der Blutgruppen 0 und B.
+Wirksamkeit
+Titration
+Ein Anti-A Serum ist getrennt mit Aufschwemmungen von A1, A2 und
+A2B roten Blutkörperchen parallel zu dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-A Blutgruppense-
+
+13
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+rums einem entsprechenden Vergleichspräparat zu titrieren5. Die Wirksamkeit des Serums darf in keinem Fall weniger als 64 Internationale
+Einheiten pro ml betragen.
+Bestimmung der Avidität
+Wird Anti-A Serum auf einem Objektträger mit einer gleichen Menge
+einer 5- bis 10prozentigen Aufschwemmung von A1-, A2- und
+A2B-Blutkörperchen gemischt, so muss die Agglutination bei jeder
+Aufschwemmung innerhalb der doppelten Zeit auftreten, die erforderlich ist, wenn der gleiche Versuch mit dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-A Blutgruppenserums oder einem Standardpräparat gleicher Avidität durchgeführt wird.
+ii)
+
+Anti-B Blutgruppenserum (tierisch)
+Anti-B Serum wird aus dem Blut von Tieren gewonnen, die durch rote
+Blutkörperchen oder spezielle Substanzen der Blutgruppe B immunisiert sein können. Anti-B Serum agglutiniert menschliche rote Blutkörperchen, die B-Agglutinogen enthalten, d. h. diejenigen der Blutgruppen A und AB; es agglutiniert nicht die menschlichen roten
+Blutkörperchen, die kein B-Agglutinogen enthalten, d. h. diejenigen der
+Blutgruppen 0 und A.
+Wirksamkeit
+Titration
+Ein Anti-B Serum ist mit einer Aufschwemmung von Blutkörperchen
+der Gruppe B parallel zu dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-B Blutgruppenserums oder einem
+entsprechenden Vergleichspräparat zu titrieren6. Die Wirksamkeit des
+Serums darf nicht weniger als 64 Internationale Einheiten pro ml betragen.
+Bestimmung der Avidität
+Wird Anti-B Serum auf einem Objektträger mit einer gleichen Menge
+einer 5- bis 10prozentigen Aufschwemmung von B-Blutkörperchen
+gemischt, so muss die Agglutination innerhalb der doppelten Zeit auftreten, die erforderlich ist, wenn der gleiche Versuch mit dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-B
+Blutgruppenserums oder mit einem Standardpräparat gleicher Avidität
+durchgeführt wird.
+
+iii) Anti-Human-Globulin Serum (tierisch)7
+
+5
+
+6
+
+7
+
+14
+
+Das internationale Standardpräparat ist menschlichen Ursprungs; ein gegebenenfalls
+verwendetes entsprechendes Vergleichspräparat kann menschlichen oder nicht menschlichen Ursprungs sein.
+Das internationale Standardpräparat ist menschlichen Ursprungs; ein gegebenenfalls
+verwendetes entsprechendes Vergleichspräparat kann menschlichen oder nicht menschlichen Ursprungs sein.
+Coombs, R. R. A.; Mourant, A. E. und Race, R. R. (1945); Lancet, ii, 15,
+Coombs, R. R. A.; Mourant, A. E. und Race, R. R. (1945); Brit. J. exp. Path., 26, 255.
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+Angesichts der derzeit nur unsicher bekannten genauen Beschaffenheit
+der bei der Antiglobulin-Reaktion beteiligten Proteine und der unterschiedlichen Bestandteile der Antiglobulin-Seren verschiedenen Ursprungs kann die Spezifität der Antiglobulin-Seren zurzeit nur durch ihre Reaktionen mit den mit verschiedenen Antikörpern beladenen roten
+Blutkörperchen bestimmt werden.
+Definition
+Anti-Human-Globulin Serum wird aus dem Blut von Tieren gewonnen,
+die durch Einspritzung von Proteinen aus Menschenserum immunisiert:
+sind. Anti-Human- Globulin Serum agglutiniert alle mit menschlichen
+Globulinen entweder aktiv infolge der Antigen-Antikörperreaktion oder
+passiv nach einer Behandlung mit Gerbsäure (Tannin) gebundenen
+menschlichen roten Blutkörperchen. Wird es nach Vorschrift des Herstellers verwendet, so agglutiniert es keine menschlichen roten Blutkörperchen, gleichgültig, welcher Blutgruppe sie angehören.
+Wirksamkeit
+Titration
+Ein Anti-Human-Globulin Serum muss in der gelieferten Form oder in
+der auf der Etikette angegebenen Verdünnung eine starke Agglutination
+der roten Blutkörperchen bewirken, die an ein menschliches inkomplettes Anti-D Serum mit einem Titer von 1:4 (oder weniger) gebunden
+sind, wenn die Titration mit D-positiven Blutkörperchen nach der Albumin-Austausch-Methode durchgeführt wird. In derselben Verdünnung muss es die an ein ausgesucht schwaches Anti-Serum gebundenen
+K-positiven menschlichen Blutkörperchen agglutinieren.
+In derselben oder einer anderen auf der Etikette angegebenen Verdünnung muss es auch menschliche rote Blutkörperchen agglutinieren, die
+an einen inkompletten Antikörper wie beispielsweise Anti-Lea gebunden sind, für dessen Nachweis frisches Menschenserum erforderlich ist.
+In keiner dieser Verdünnungen darf es unbeladene menschliche rote
+Blutkörperchen agglutinieren.
+Für den normalen klinischen Gebrauch sollte die Bindung an alle Arten
+der oben genannten inkompletten Antikörper mit einer einzigen Verdünnung des Anti-Human-Globulin Serums nachweisbar sein.
+b)
+
+Blutgruppenreagenzien pflanzlichen Ursprungs
+i) Anti-A Blutgruppenreagens (pflanzlich)
+Anti-A Reagens wird durch Extraktion aus dem Samen oder anderen
+Teilen einer geeigneten Pflanze und gegebenenfalls anschliessender
+Reinigung gewonnen. Das Anti-A Reagens agglutiniert menschliche
+rote Blutkörperchen, die A-Agglutinogene enthalten, d. h. diejenigen
+der Blutgruppen A und AB, einschliesslich der Untergruppen A1, A2,
+A1B und A2B; es agglutiniert nicht die menschlichen roten Blutkörperchen, die keine A-Agglutinogene enthalten, d. h. diejenigen der Blutgruppen 0 und B.
+
+15
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Wirksamkeit
+Titration
+Ein Anti-A Reagens ist getrennt mit Aufschwemmungen von A1-, A2und A2B- Blutkörperchen parallel zu dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-A Blutgruppenserums oder einem entsprechenden Vergleichspräparat zu tritieren.8
+Die Wirksamkeit des Reagens darf in keinem Fall weniger als 64 Internationale Einheiten pro ml betragen.
+Bestimmung der Avidität
+Wird Anti-A Reagens auf einem Objektträger mit einer gleichen Menge
+einer 5- bis 10prozentigen Aufschwemmung von A1-, A2- und
+A2B-Blutkörperchen gemischt, so muss die Agglutination bei jeder
+Aufschwemmung innerhalb der doppelten Zeit auftreten, die erforderlich ist, wenn der gleiche Versuch mit dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-A Blutgruppenserums oder mit einem Standardpräparat gleicher Avidität durchgeführt
+wird.
+ii)
+
+8
+
+9
+
+16
+
+Anti-B Blutgruppenreagens (pflanzlich)
+Anti-B Reagens wird durch Extraktion aus dem entsprechenden Teil einer geeigneten Pflanze und gegebenenfalls anschliessende Reinigung
+gewonnen. Das Anti-B Reagens agglutiniert menschliche rote Blutkörperchen, die B-Agglutinogen enthalten, d. h. diejenigen der Blutgruppen B und AB; es agglutiniert nicht die menschlichen roten Blutkörperchen, die kein B-Agglutinogen enthalten, d. h. diejenigen der
+Blutgruppen 0 und A.
+Wirksamkeit
+Titration
+Ein Anti-B Reagens ist mit einer Aufschwemmung von
+B-Blutkörperchen parallel zu dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-B Blutgruppenserums oder einem entsprechenden Vergleichspräparat zu titrieren9. Die Wirksamkeit
+des Reagens muss mindestens 64 Internationale Einheiten pro ml betragen.
+Bestimmung der Avidität
+Wird Anti-B Reagens auf einem Objektträger mit einer gleichen Menge
+einer 5- bis 10prozentigen Aufschwemmung von B-Blutkörperchen
+gemischt, so muss die Agglutination innerhalb der doppelten Zeit auftreten, die erforderlich ist, wenn der gleiche Versuch mit dem aufgelösten, aber unverdünnten internationalen Standardpräparat des Anti-B
+
+Das internationale Standardpräparat ist menschlichen Ursprungs; ein gegebenenfalls
+verwendetes entsprechendes Vergleichspräparat kann menschlichen oder nichtmenschlichen Ursprungs sein.
+Das internationale Standardpräparat ist menschlichen Ursprungs; ein gegebenenfalls
+verwendetes entsprechendes Vergleichspräparat kann menschlichen oder nichtmenschlichen Ursprungs sein.
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+Blutgruppenserums oder einem Standardpräparat gleicher Avidität
+durchgeführt wird.
+
+17
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Anlage zum Protokoll
+Muster einer Etikette
+
+Europarat
+Europäisches Übereinkommen über den Austausch von Reagenzien
+zur Blutgruppenbestimmung
+a. Flüssigkeitsserum
+1.
+
+Laboratorium
+
+2
+
+Anti-A Serum (menschlich)
+
+3.
+
+Natriumazid 0,1%
+
+4.
+
+5 ml
+
+5.
+
+7. September 1965
+
+6.
+
+Nr. 1234
+
+, Amsterdam
+
+b. Trockenserum
+1.
+
+18
+
+Laboratorium
+
+, Amsterdam
+
+2
+
+Anti-B Serum (tierisch)
+
+3.
+
+Merthiolat 0,1%
+
+4.
+
+Aufschwemmung mit 5 ml destilliertem Wasser aufzulösen
+
+5.
+
+31. Dezember 1968
+
+6.
+
+Nr. 4321
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+Muster eines Prospektes
+
+Europarat
+Europäisches Übereinkommen über den Austausch von Reagenzien
+zur Blutgruppenbestimmung
+1. Zentrallaboratorium für Bluttransfusionen, 1 Main Street, Metropolis,
+Westland
+2. Anti-E (Anti-rh’’) Seerum (menschlich)
+3. 10 ml
+4. Datum der letzten Wirksamkeitsprüfung: 30. Mai 1961
+5. Verfallsdatum: 30. Mai 1962
+6. Nr. 5432
+7. Die zu untersuchenden roten Blutkörperchen werden einmal oder mehrmals
+in 0,9prozentiger Kochsalzlösung gewaschen. Durch Mischen von einem
+Teil oder Tropfen konzentrierter roter Blutkörperchen mit 30 Teilen oder
+Tropfen Kochsalzlösung wird eine etwa 3prozentige Aufschwemmung hergestellt. Mit einiger Erfahrung lässt sich die Konzentration der Aufschwemmung mit blossem Auge ausreichend beurteilen.
+Mit einer Pasteur-Pipette wird ein kleiner Tropfen Serum in ein HämolyseRöhrchen (6 mm × 30 mm) gegeben und ein ähnlicher Tropfen der Blutkörperchenaufschwemmung hinzugefügt. (Mit einiger Erfahrung können durch
+Benutzung von graduierenden Pipetten mit 0,01 ml Skala erhebliche Einsparungen bei der Verteilung des Serums und der Blutkörperchenaufschwemmung erreicht werden). Der Inhalt des Röhrchens wird gemischt und in einem Brutofen zwei Stunden lang bei 37° erhitzt. Darauf wird der Inhalt des
+Röhrchens vorsichtig auf einen Objektträger übertragen und darauf verteilt.
+Sofern eine Agglutination nicht mit blossem Auge klar zu erkennen ist, wird
+der Objektträger mikroskopisch untersucht, um festzustellen, ob eine Agglutination aufgetreten ist und bejahendenfalls, wie stark diese ist.
+8. Das Serum ist bei einer Temperatur von –20 °C oder darunter aufzubewahren. Wird es erst am Tag nach der Öffnung verwendet, so ist eine 10prozentige Natriumazidlösung hinzuzufügen.
+9. Menschliches Anti-E (Anti-rh’’) Serum 5 ml, 30prozentige Rindereiweisslösung: 5 ml.
+10. Dieses Präparat enthält Stoffe menschlichen Ursprungs.
+
+19
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Anlage zum Protokoll
+
+Europarat
+Europäisches Übereinkommen über den Austausch von Reagenzien
+zur Blutgruppenbestimmung
+Bescheinigung
+(Artikel 4)
+Nicht von der Sendung abtrennen
+19
+(Ort)
+
+(Datum)
+
+Anzahl der Stücke
+
+Der Unterzeichnete erklärt, dass die am Rand näher
+bezeichnete Sendung
+
+Bezeichnung
+
+für deren Herstellung
+
+Herstellungssatz
+Nr.
+
+im Sinne von Art. 6 des Übereinkommens Gewähr übernimmt, den Bestimmungen des Protokolls zu dem Übereinkommen entspricht und sofort an den Empfänger
+(Name und Ort)
+ausgeliefert werden kann.
+(Stempel)
+
+20
+
+(Unterschrift)
+
+(Amtsbezeichnung)
+
+Austausch von Reagenzien zur Blutgruppenbestimmung – Europ. Übereink.
+
+0.812.31
+
+Geltungsbereich des Übereinkommens am 19. September 2003
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Belgien
+Dänemark
+Deutschland
+Europäische Gemeinschaft
+(EG/EU/EWG)
+Finnlanda
+Frankreich*
+Griechenland
+Irland*
+Italien
+Liechtenstein
+Luxemburg
+Malta*
+Niederlande*
+Aruba
+Niederländische Antillen
+Norwegen
+Schweden
+Schweiz
+Sloweniena
+Spanien
+Türkei
+Vereinigtes Königreich*
+Zypern
+
+18. Oktober
+13. September
+1. Dezember
+
+1967
+1962 U
+1987
+
+19. November
+14. Oktober
+2. Januar
+
+1967
+1962
+1988
+
+30. März
+22. Dezember
+5. Februar
+29. November
+1. Juli
+24. März
+28. Oktober
+23. Januar
+28. Februar
+20. Mai
+24. Dezember
+20. Mai
+14. Mai
+14. Mai
+29. November
+4. Oktober
+7. März
+27. November
+8. Dezember
+23. September
+
+1987 U
+1994
+1964
+1988
+1970 U
+1966
+1969 B
+1968
+1967
+1965
+1985
+1965
+1962 U
+1962 U
+1965
+2000
+1975 B
+1964
+1964
+1969
+
+1. April
+23. Januar
+21. Januar
+30. Dezember
+2. August
+25. April
+29. November
+24. Februar
+29. März
+21. Juni
+1. Januar
+21. Juni
+14. Oktober
+14. Oktober
+30. Dezember
+5. November
+8. April
+28. Dezember
+9. Januar
+24. Oktober
+
+1987
+1995
+1964
+1988
+1970
+1966
+1969
+1968
+1967
+1965
+1986
+1965
+1962
+1962
+1965
+2000
+1975
+1964
+1965
+1969
+
+*
+a
+
+In-Kraft-Treten
+
+Vorbehalte und Erklärungen siehe hiernach.
+Unterzeichnung unter Ratifikationsvorbehalt.
+
+Vorbehalte und Erklärungen
+Frankreich
+Im Zeitpunkt der Unterzeichnung erklärt die Regierung von Frankreich, gemäss
+Artikel 1, die Anwendung des Übereinkommens auf Reagenzien menschlichen
+Ursprungs zur Blutgruppenbestimmung zu beschränken.
+
+21
+
+0.812.31
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Irland
+Bei der Unterzeichnung hat Irland gestützt auf Artikel 1 des Übereinkommens
+erklärt, dass die Anwendung des Übereinkommen auf Reagenzien menschlichen
+Ursprungs zur Bestimmung von Blutgruppen beschränkt ist.
+Malta
+Gleiche Erklärung wie Frankreich
+Niederlande
+Die Regierung des Königreichs der Niederlande behält sich das Recht vor, die
+Anwendung des Übereinkommens samt Protokoll und Anlagen auf Surinam auszudehnen, wenn die Regierung dieses Landes es wünscht.
+Vereinigtes Königreich
+Die Ratifikation des Übereinkommens gilt nur für das Vereinigte Königreich und
+findet keine Anwendung auf die anderen Gebiete, für welche die Regierung des
+Vereinigten Königreichs die internationalen Beziehungen wahrt.
+
+22
