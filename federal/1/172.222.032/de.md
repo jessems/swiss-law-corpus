@@ -4,8 +4,8 @@ sr: "172.222.032"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/455"
 title: "Verordnung vom 29. August 2001 über die Kassenkommission der Pensionskasse des Bundes PUBLICA (Kassenkommissionsverordnung PUBLICA)"
 lang: "de"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20011001-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
