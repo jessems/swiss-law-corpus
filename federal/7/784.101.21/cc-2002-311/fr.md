@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20020701-fr-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20030301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20030301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 30 juillet 2002)
+du 14 juin 2002 (Etat le 18 février 2003)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -236,9 +236,10 @@ RS 784.102.1
 
 Télécommunications
 
-3 La quittance doit comporter le nombre, la marque et le type des installations de télécommunication remises, ainsi que l’adresse et la signature de la personne à qui les
-installations ont été remises et, le cas échéant, le numéro de la concession présentée.
-Elle ne doit pas être signée lorsque les installations sont envoyées par la poste.
+3 La quittance doit comporter le nombre, la marque et le type des installations de
+télécommunication remises, ainsi que l’adresse et la signature de la personne à qui
+les installations ont été remises et, le cas échéant, le numéro de la concession présentée. Elle ne doit pas être signée lorsque les installations sont envoyées par la
+poste.
 4 Quiconque remet une installation de télécommunication mentionnée aux al. 1 et 2
 
 doit conserver la quittance pendant deux années.
@@ -254,7 +255,8 @@ procédure d’évaluation de la conformité dans le délai d’une année à co
 l’entrée en vigueur de la modification.
 2 Les installations qui sont basées sur les anciennes normes techniques et qui font
 l’objet d’une demande d’évaluation de la conformité pendante à l’échéance du délai
-prévu à l’al. 1 pourront encore être offertes et mises sur le marché si la demande déposée répond aux exigences légales et si l’installation satisfait aux normes appliquées.
+prévu à l’al. 1 pourront encore être offertes et mises sur le marché si la demande
+déposée répond aux exigences légales et si l’installation satisfait aux normes appliquées.
 
 Art. 8
 
@@ -300,18 +302,17 @@ ou catégories d’installations concernées/
 Exigence(s) essentielle(s) applicable(s)
 
 PTA 01 Prescriptions techniques et administratives
-Installations de radiocommunicaEd. 2 concernant les équipements de radiocommunition pour la navigation intérieure/
-cation soumis à l’arrangement régional relatif
-art. 6, al. 3, let. e, OIT
+Installations de radiocommuniEd. 2 concernant les équipements de radiocommunication pour la navigation intécation soumis à l’arrangement régional relatif
+rieure/art. 6, al. 3, let. e, OIT
 au service radiotéléphonique sur les voies de
 navigation intérieure.
 PTA 02 Prescriptions techniques et administratives
-Installations de radiocommunicaEd. 2 concernant les équipements de radiocommunica- tion pour la navigation en
-tion marins mis à bord des navires non soumis
-haute-mer/art. 6, al. 3, let. e, OIT
-à la SOLAS en vue de participer au système mondial de détresse et de sécurité en mer (SMDSM)
-et non visés par la directive 96/98/CE6 du Conseil
-relative aux équipements marins.
+Installations de radiocommuniEd. 2 concernant les équipements de radiocommunication pour la navigation en
+cation marins mis à bord des navires non soumis haute-mer/art. 6, al. 3, let. e, OIT
+à la SOLAS en vue de participer au système
+mondial de détresse et de sécurité en mer
+(SMDSM) et non visés par la directive 96/98/CE6
+du Conseil relative aux équipements marins.
 PTA 03 Prescriptions techniques et administratives
 Balises avalanche/
 Ed. 2 concernant les balises d’avalanche avec une
@@ -329,7 +330,7 @@ l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2
 
 Télécommunications
 
-Annexe 2
+Annexe 27
 (art. 1, al. 2)
 
 Interfaces prescrites selon l’art. 3, al. 1, OIT
@@ -388,7 +389,7 @@ R0003
 Ed. 3
 
 R0006
-Ed. 3
+Ed. 4
 
 R0007
 Ed. 2
@@ -404,7 +405,7 @@ Ed. 2
 R0018
 Ed. 2
 R0019
-Ed. 3
+Ed. 4
 
 Prescriptions techniques concernant l’interface des équipements
 de radiolocalisation des victimes d’avalanches.
@@ -418,6 +419,8 @@ collectives, dans la bande de 16 kHz à 150 kHz (installations
 inductives) ou dans la bande de 25 MHz à 470 MHz
 (installations HF).
 
+7
+
 6
 
 Mot clé
@@ -426,6 +429,8 @@ Avalanches
 SRD
 25–1000 MHz
 On-site pager
+
+Mise à jour selon le ch. I de l’O de l’OFCOM du 10 fév. 2003 (RO 2003 335).
 
 Installations de télécommunication - O de l'OFCOM
 
@@ -460,7 +465,7 @@ opérant dans la bande de 30 MHz à 1000 MHz, principalement
 destinées à la transmission analogique de la parole.
 R0030 Prescriptions techniques concernant l’interface des installations
 Audio à large
-Ed. 2 audio à large bande.
+Ed. 3 audio à large bande.
 bande
 R0031 Prescriptions techniques concernant l’interface des installations
 ILS, VOR
@@ -492,7 +497,7 @@ Ed. 2 radio-téléphones mobiles VHF maritimes.
 R0043 Prescriptions techniques concernant l’interface des installations
 Liaison dirigée
 Ed. 2 de radiocommunication à faisceaux hertziens opérant dans la
-à 6,8 / 11,2 GHz
+à 6,8/11,2 GHz
 bande des 6,8 / 11,2 GHz.
 R0044 Prescriptions techniques concernant l’interface des
 Maritime VHF
@@ -501,7 +506,7 @@ des équipements associés «Digital Selective Calling» classe «D».
 R0045 Prescriptions techniques concernant l’interface des installations
 Liaison dirigée à
 Ed. 2 de radiocommunication à faisceaux hertziens opérant dans la
-13 / 15 /18 GHz
+13/15/8 GHz
 bande des 13 / 15 / 18 GHz.
 R0046 Prescriptions techniques concernant l’interface des réémetteurs
 DAB
@@ -564,9 +569,9 @@ Ed. 2 radar avertisseur de distance opérant dans la bande de 76 GHz à
 de distance
 77 GHz.
 R0061 Prescriptions techniques concernant l’interface pour réseaux
-RLAN 5/17 GHz
-Ed. 3 locaux d’entreprise sans fils (RLANs) opérant à 5 et 17 GHz.
-HIPERLAN
+RLAN 5 GHz
+Ed. 4 locaux d’entreprise sans fils (RLANs) opérant à 5 GHz.
+WLAN 5 GHz
 R0063 Prescriptions techniques concernant l’interface des installations
 Radioamateur
 Ed. 3 pour radioamateurs disponibles dans le commerce.
@@ -579,7 +584,8 @@ MES
 Ed. 2 stations terriennes mobiles (MES) pour réseaux de communicaS-PCN
 tions personnelles par satellites (S-PCN) en orbite géostationnaire y
 compris les stations terriennes portatives pour S-PCN fonctionnant
-dans les bandes de fréquences de 1.5/1.6 GHz dans le cadre des services mobiles par satellite (MSS)
+dans les bandes de fréquences de 1.5/1.6 GHz dans le cadre des
+services mobiles par satellite (MSS)
 R0066 Prescriptions techniques concernant l’interface des installations
 SUT
 Ed. 2 terminales de transmission par satellite pour usager (satellite user
@@ -631,13 +637,13 @@ Ed. 2 à faisceaux hertziens dans la gamme de fréquences 58 GHz.
 R0726 Prescriptions techniques concernant l’interface des installations
 Maritime radio
 Ed. 2 de radiotéléphonie du service mobile maritime opérant sur les
-OM / OC
+OM/OC
 ondes moyennes et courtes.
 R0729 Prescriptions techniques concernant l’interface des stations
 Aéronautique
 Ed. 2 terrestres du service mobile aéronautique utilisées dans la bande
-NAV / COM
-VHF (118 MHz – 137 MHz) avec une modulation d’amplitude
+NAV/COM
+VHF (118 MHz–137 MHz) avec une modulation d’amplitude
 (AM)
 et un espacement entre canaux de 8,33 kHz.
 R1006 Prescriptions techniques concernant l’interface aérienne des
@@ -654,21 +660,21 @@ R1026 Prescriptions techniques concernant l’interface des stations
 LMES
 Ed. 2 terriennes mobiles de communications par satellite à faible débit
 de données (LMES) opérant dans les bandes de fréquences
-de 1,5 / 1,6 GHz.
+de 1,5/1,6 GHz.
 R1027 Prescriptions techniques concernant l’interface des stations
 LMES
 Ed. 2 terriennes mobiles de communications par satellite à faible débit
 de données (LMES) opérant dans les bandes de fréquences
-de 11 / 12 / 14 GHz.
+de 11/12/14 GHz.
 R1028 Prescriptions techniques concernant l’interface des terminaux
 VSAT
 Ed. 2 à très petite ouverture (VSAT) opérant dans les bandes de
-fréquences de 11 / 12 / 14 GHz.
+fréquences de 11/12/14 GHz.
 R1030 Prescriptions techniques concernant l’interface des stations
 SNG
 Ed. 2 terriennes transportables de retransmission d’informations par
 satellite (SNG TES) opérant dans les bandes de fréquences
-de 11-12 / 13-14 GHz.
+de 11–12/13–14 GHz.
 
 9
 
@@ -697,7 +703,7 @@ S-PCN
 Ed. 2 terriennes mobiles (MES) pour réseaux de communications
 personnelles par satellite (S-PCN), y compris les stations terriennes
 portatives pour S-PCN fonctionnant dans les bandes de fréquences
-de 1,6 / 2,4 GHz dans le cadre des services mobiles par satellite
+de 1,6/2,4 GHz dans le cadre des services mobiles par satellite
 (MSS).
 R1042 Prescriptions techniques concernant l’interface des stations
 S-PCN
@@ -708,13 +714,13 @@ de 2,0 GHz dans le cadre des services mobiles par satellite (MSS).
 R1043 Prescriptions techniques concernant l’interface des terminaux à
 VSAT
 Ed. 2 très petite ouverture (VSAT) opérant dans les bandes de fréquences
-de 4 / 6 GHz.
+de 4/6 GHz.
 R1044 Prescriptions techniques concernant l’interface des stations
 LMES
 Ed. 2 terriennes mobiles de communications par satellite (LMES)
-opérant dans les bandes de fréquences de 1,5 / 1,6 GHz.
+opérant dans les bandes de fréquences de 1,5/1,6 GHz.
 R1071 Prescriptions techniques concernant l’interface des équipements
-DECT / GSM
-Ed. 2 terminaux bi-mode DECT / GSM.
+DECT/GSM
+Ed. 2 terminaux bi-mode DECT/GSM.
 
 10

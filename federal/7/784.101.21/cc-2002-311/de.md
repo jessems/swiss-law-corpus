@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20020701-de-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20030301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20030301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 30. Juli 2002)
+vom 14. Juni 2002 (Stand am 18. Februar 2003)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
@@ -60,7 +60,8 @@ Marke, Typ und Name des Herstellers;
 
 c.
 
-angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung zuständigen Stelle (Art. 21 FAV);
+angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung
+zuständigen Stelle (Art. 21 FAV);
 
 d.
 
@@ -221,9 +222,7 @@ Abgabe von Fernmeldeanlagen
 
 gegen Quittung an militärische Stellen, Zivilschutzorganisationen oder andere in
 ausserordentlichen Lagen handelnde Organisationen (Art. 31 Abs. 5 FMG) abgegeben werden.
-2 Die im Handel erhältlichen, neuen oder gebrauchten Sendeanlagen für die Teilnah-
-
-me am Amateurfunk dürfen nur abgegeben werden an:
+2 Die im Handel erhältlichen, neuen oder gebrauchten Sendeanlagen für die Teilnahme am Amateurfunk dürfen nur abgegeben werden an:
 
 3
 
@@ -277,6 +276,11 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19975 über
 Fernmeldeanlagen wird aufgehoben.
+Art. 10
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
 4
 5
@@ -288,19 +292,7 @@ SR 784.102.1
 
 Fernmeldeanlagen - V des BAKOM
 
-Art. 10
-
 784.101.21
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 2002 in Kraft.
-
-5
-
-784.101.21
-
-Fernmeldeverkehr
 
 Anhang 1
 (Art. 1 Abs. 1)
@@ -312,41 +304,43 @@ Nr.
 
 Titel der technischen Anforderung
 
-Betroffene Fernmeldeanlagen oder
-Anlagenklassen/Anwendbare
-grundlegende Anforderung(en)
-
 PTA 01 Technische und administrative Anforderungen
-Funkanlagen für die BinnenEd. 2 betreffend die Funkanlagen, die der regionalen
-schifffahrt/Art. 6 Abs. 3 Bst. e
+Ed. 2 betreffend die Funkanlagen, die der regionalen
 Vereinbarung über den Binnenschifffahrtsfunk
-FAV
 unterliegen.
 PTA 02 Technische und administrative Anforderungen
-Funkanlagen für die HochseeED. 2 betreffend die Seefunkanlagen, die für die Ausrüs- schifffahrt/Art. 6 Abs. 3 Bst. e
-tung von nicht dem SOLAS-Übereinkommen
-FAV
+ED. 2 betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen
 unterliegenden Seeschiffen zwecks Teilnahme am
 weltweiten Seenot- und Sicherheitsfunksystem
 (GMDSS) bestimmt sind und nicht unter die
 Richtlinie 96/98/EG6 des Rates über Schiffsausrüstung fallen.
 PTA 03 Technische und administrative Anforderungen
-LawinenverschüttetensuchgeräEd. 2 betreffend Lawinenverschüttetensuchgeräte mit
-te/Art. 6 Abs. 3 Bst. e FAV
+Ed. 2 betreffend Lawinenverschüttetensuchgeräte mit
 einer Betriebsfrequenz von 457 kHz.
 
 6
 
-6
+Betroffene Fernmeldeanlagen oder
+Anlagenklassen/Anwendbare
+grundlegende Anforderung(en)
+
+Funkanlagen für die Binnenschifffahrt/Art. 6 Abs. 3 Bst. e
+FAV
+Funkanlagen für die Hochseeschifffahrt/Art. 6 Abs. 3 Bst. e
+FAV
+
+Lawinenverschüttetensuchgeräte/Art. 6 Abs. 3 Bst. e FAV
 
 Abl. Nr. L 46 vom 17. Februar 1997. Der Text der Richtlinie kann beim Bundesamt für
 Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
-Fernmeldeanlagen - V des BAKOM
+5
 
 784.101.21
 
-Anhang 2
+Fernmeldeverkehr
+
+Anhang 27
 (Art. 1 Abs. 2)
 
 Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV
@@ -373,7 +367,7 @@ des mobilen Landfunkdienstes im Frequenzbereich 30 MHz bis
 eingesetzt werden und die über einen internen oder externen HFAnschluss verfügen.
 R0006 Technische Schnittstellen-Anforderungen für Funkanlagen mit
 SRD 9kHz–25/
-Ed. 3 geringer Reichweite, die im Frequenzbereich 9 kHz bis 25 MHz
+Ed. 4 geringer Reichweite, die im Frequenzbereich 9 kHz bis 25 MHz
 30MHz
 (elektromagnetisch) und 9 kHz bis 30 MHz (induktiv) auf Sammelfrequenzen betrieben und für Daten- oder Sprachübertragung eingesetzt werden.
 R0007 Technische Schnittstellen-Anforderungen für Funkanlagen der
@@ -397,33 +391,33 @@ R0017 Technische Schnittstellen-Anforderungen für Richtfunkanlagen
 Richtfunk
 Ed. 2 im Frequenzbereich 23 GHz bis 38 GHz.
 23–38 GHz
-LawinensuchgeR0018 Technische Schnittstellen-Anforderungen für Funkanlagen zur
-Ed. 2 Ortung von Lawinenopfern.
-räte
+R0018 Technische Schnittstellen-Anforderungen für Funkanlagen zur
+LawinensuchEd. 2 Ortung von Lawinenopfern.
+geräte
 R0019 Technische Schnittstellen-Anforderungen für Funkanlagen mit
 SRD
-Ed. 3 geringer Reichweite, die im Frequenzbereich 25 MHz bis
+Ed. 4 geringer Reichweite, die im Frequenzbereich 25 MHz bis
 25–1000 MHz
 1000 MHz auf Sammelfrequenzen betrieben und für Daten- oder
 Sprachübertragung eingesetzt werden.
-R0020 Technische Schnittstellen-Anforderungen für Grundstück-PersoOn-Site-Pager
-Ed. 2 nensuchanlagen, die im Frequenzbereich 16 kHz bis 150 kHz
+R0020 Technische Schnittstellen-Anforderungen für GrundstückOn-Site-Pager
+Ed. 2 Personensuchanlagen, die im Frequenzbereich 16 kHz bis 150 kHz
 (induktive Personensuchanlagen) und 25 MHz bis 470 MHz
 (HF-Personensuchanlagen) auf Sammelfrequenzen betrieben
 werden.
 R0024 Technische Schnittstellen-Anforderungen für ERMES-BasisERMES
 Ed. 2 stationen, die im European Radio Message System betrieben
 werden.
-R0026 Technische Schnittstellen-Anforderungen für Richtfunkanlagen
-Richtfunk
-Ed. 2 im 10 GHz-Frequenzband.
-10 GHz
 
 7
 
+6
+
+Bereinigt gemäss Ziff. I der V des BAKOM vom 10. Febr. 2003 (AS 2003 335).
+
 784.101.21
 
-Fernmeldeverkehr
+Fernmeldeanlagen - V des BAKOM
 
 Nr.
 
@@ -431,6 +425,8 @@ Titel der technischen Anforderung
 
 Stichwort
 
+R0026
+Ed. 2
 R0027
 Ed. 3
 R0028
@@ -438,6 +434,8 @@ Ed. 3
 R0029
 Ed. 3
 
+Technische Schnittstellen-Anforderungen für Richtfunkanlagen
+im 10 GHz-Frequenzband.
 Technische Schnittstellen-Anforderungen für die Luftschnittstelle
 von schnurlosen CT1+-Telefonen.
 Technische Schnittstellen-Anforderungen für die Luftschnittstelle
@@ -481,12 +479,13 @@ Bitrate mittels LEO-Satelliten, welche auf Frequenzen kleiner
 1 GHz betrieben werden.
 Technische Schnittstellen-Anforderungen für Phase 2
 und 2+-GSM-Basisstationen.
-Technische Schnittstellen-Anforderungen für analoge Fernsehsender.
 
+Richtfunk
+10 GHz
 CT1+
 
 R0030
-Ed. 2
+Ed. 3
 R0031
 Ed. 2
 R0032
@@ -517,10 +516,6 @@ R0050
 Ed. 2
 R0051
 Ed. 2
-R0052
-Ed. 2
-
-8
 
 CT2
 PMR
@@ -551,22 +546,29 @@ Fernsehen
 Pager Satellit
 
 GSM
-Analoges
-Fernsehen
 
-Fernmeldeanlagen - V des BAKOM
+7
 
 784.101.21
+
+Fernmeldeverkehr
 
 Nr.
 
 Titel der technischen Anforderung
 
+Stichwort
+
+R0052
+Ed. 2
 R0053
 Ed. 2
 R0054
 Ed. 3
 
+Technische Schnittstellen-Anforderungen für analoge FernsehAnaloges
+sender.
+Fernsehen
 Technische Schnittstellen-Anforderungen für Sender des
 DAB
 terrestrischen digitalen Tonrundfunks (T-DAB).
@@ -584,34 +586,30 @@ Punkt-Richtfunkanlagen im Frequenzband 3,4 GHz.
 Technische Schnittstellen-Anforderungen für Radar-AbstandsAbstandsWarngeräte im Frequenzbereich 76-77 GHz.
 Warngerät
 Technische Schnittstellen-Anforderungen für drahtlose lokale
-RLAN
-Netzwerke (RLANs), die im Frequenzbereich 5 und 17 GHz mit
-5/17 GHz
-Spreizbandmodulation für breitbandige Datensysteme betrieben
-HIPERLAN
+RLAN 5 GHz
+Netzwerke (RLANs), die im Frequenzbereich 5 GHz betrieben
+WLAN 5 GHz
 werden.
 Technische Schnittstellen-Anforderungen für im Handel
 Amateur
 erhältliche Amateurfunkanlagen.
 Technische Schnittstellen-Anforderungen für Funkanlagen im
 RTTT
-Bereich Strassentransport, Verkehrstelematik und Fahrzeug-Identifikation.
+Bereich Strassentransport, Verkehrstelematik und FahrzeugIdentifikation.
 Technische Schnittstellen-Anforderungen für terrestrische Mobil- MES
 funkanlagen (MES), einschliesslich Handfunkgeräte, für private
 S-PCN
 Kommunikationsnetze über Satelliten (S-PCN) in geostationärer
 Umlaufbahn, die in den Frequenzbändern 1,5/1,6 GHz des mobilen
 Funkdienstes über Satellit (MSS) arbeiten.
-Technische Schnittstellen-Anforderungen für Satellitenendfunkge- SUT
-räte (satellite user terminals-SUT) für geostationäre Satellitensysteme im Frequenzbereich 19,7 GHz bis 20,2 GHz (Downlink)
+Technische Schnittstellen-Anforderungen für SatellitenendfunkSUT
+geräte (satellite user terminals-SUT) für geostationäre Satellitensysteme im Frequenzbereich 19,7 GHz bis 20,2 GHz (Downlink)
 und 29,5 GHz bis 30 GHz (Uplink).
-Technische Schnittstellen-Anforderungen für Satellitenendfunkge- SUT
-räte (satellite user terminals-SUT) für geostationäre Satellitensysteme im Frequenzbereich 27,5 GHz bis 29,5 GHz.
-Technische Schnittstellen-Anforderungen für SatellitenfunkSIT/SUT
-anlagen für interaktive Dienste (satellite interactive terminals-SIT)
-und für Satellitenendfunkgeräte (satellite user terminals-SUT) für
-geostationäre Satellitensysteme im Frequenzbereich 29,5 GHz bis
-30 GHz.
+Technische Schnittstellen-Anforderungen für SatellitenendfunkSUT
+geräte (satellite user terminals-SUT) für geostationäre Satellitensysteme im Frequenzbereich 27,5 GHz bis 29,5 GHz.
+Technische Schnittstellen-Anforderungen für Satellitenfunkanlagen SIT/SUT
+für interaktive Dienste (satellite interactive terminals-SIT) und für
+Satellitenendfunkgeräte (satellite user terminals-SUT) für geostationäre Satellitensysteme im Frequenzbereich 29,5 GHz bis 30 GHz.
 Technische Schnittstellen-Anforderungen für Funkanlagen der
 VDL-2
 Flugsicherung im Frequenzbereich 118 MHz bis 137 MHz mit
@@ -635,7 +633,7 @@ Ed. 2
 R0059
 Ed. 2
 R0061
-Ed. 3
+Ed. 4
 R0063
 Ed. 3
 R0064
@@ -649,7 +647,6 @@ R0067
 Ed. 2
 R0068
 Ed. 2
-
 R0069
 Ed. 2
 R0703
@@ -657,19 +654,17 @@ Ed. 3
 R0705
 Ed. 3
 
-Stichwort
+8
 
-9
-
-784.101.21
-
-Fernmeldeverkehr
+Fernmeldeanlagen - V des BAKOM
 
 Nr.
 
-Stichwort
-
 Titel der technischen Anforderung
+
+784.101.21
+
+Stichwort
 
 R0718 Technische Schnittstellen-Anforderungen für tragbare und mobile VideoübertraEd. 2 Video-Übertragungseinrichtungen, die für Reportageverbindungen gung
 eingesetzt werden.
@@ -725,4 +720,10 @@ Ed. 2 Satellitenfunkanlagen (LMES) zum Betrieb in den Frequenzbändern
 R1071 Technische Schnittstellen-Anforderungen für DECT-/GSM-Dual- DECT / GSM
 Ed. 2 mode-Endeinrichtungen.
 
+9
+
+784.101.21
+
 10
+
+Fernmeldeverkehr
