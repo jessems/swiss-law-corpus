@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/518"
 title: "Ordinanza del 26 settembre 2003 sui rapporti di lavoro del personale del Tribunale penale federale, del Tribunale amministrativo federale e del Tribunale federale dei brevetti (OPersT)"
 short: "OPersT"
 lang: "it"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20031101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20031101-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -32,10 +32,10 @@ Oggetto e campo d’applicazione
 penale federale e delle unità amministrative per cui il Tribunale penale federale è
 competente dal punto di vista amministrativo.
 2 Nella misura in cui la presente ordinanza non contenga disciplinamenti speciali,
-
 sono applicabili l’ordinanza del 3 luglio 20012 sul personale federale (OPers), il
 diritto esecutivo del Dipartimento federale delle finanze (DFF) relativo all’OPers e
 l’ordinanza del 3 luglio 20013 concernente la protezione dei dati personali nell’Amministrazione federale.
+
 Art. 2
 
 Politica del personale
@@ -65,7 +65,6 @@ RS 172.220.111.4
 1
 
 172.220.117
-
 Art. 4
 
 Personale federale
@@ -104,8 +103,9 @@ Valutazione della funzione
 classe di stipendio. Applica per analogia i criteri di valutazione giusta l’OPers5 e le
 direttive del DFF e assicura la coerenza della struttura salariale del Tribunale penale
 federale nel raffronto con le altre autorità giudiziarie della Confederazione e il personale dell’amministrazione federale.
-2 Se attribuisce una funzione alla classe di stipendio 28 o a una superiore, il Tribunale penale federale chiede dapprima l’approvazione della Delegazione delle finanze. Allega alla domanda una perizia del DFF.
+2 Se attribuisce una funzione alla classe di stipendio 28 o a una superiore, il Tribu-
 
+nale penale federale chiede dapprima l’approvazione della Delegazione delle finanze. Allega alla domanda una perizia del DFF.
 Art. 8
 
 Luogo di residenza
@@ -228,69 +228,37 @@ Art. 3 lett. c
 6. Ordinanza del 25 novembre 197412 sulle tasse e spese nella procedura
 penale amministrativa
 Art. 1 cpv. 3
-3 Per le spese della procedura dinanzi al Tribunale federale e al Tribunale penale
+...
 
-federale rimangono determinanti gli articoli 245 della legge federale del 15 giugno
-193413 sulla procedura penale (PP) e 146–161 della legge federale del 16 dicembre
-194314 sull’organizzazione giudiziaria.
-
-7. Ordinanza del 1° dicembre 199915 sul casellario giudiziale
+7. Ordinanza del 1° dicembre 199913 sul casellario giudiziale
 informatizzato
 Art. 2 lett. a
-Il casellario serve al sostegno delle autorità federali e cantonali nell’adempimento
-dei compiti seguenti:
-a.
-
-espletamento di procedimenti penali cantonali e federali, in particolare anche
-di procedimenti penali amministrativi, procedimenti della giustizia militare e
-procedimenti del Tribunale penale federale;
-
+...
 Art. 3 cpv. 2 lett. b
-1 Le seguenti autorità non collegate al casellario notificano all’Ufficio federale o al
-servizio di coordinamento cantonale competente condanne o decisioni successive
-per l’iscrizione nel casellario:
-
-b.
-
-il Tribunale penale federale;
+...
 
 Art. 20 cpv. 1
-1 Il
+...
 
-Tribunale penale federale e le autorità amministrative della Confederazione
-trasmettono le loro comunicazioni all’Ufficio federale per iscrizione nel casellario.
+8. Ordinanza del 24 febbraio 198214 sull’assistenza internazionale in
+materia penale
+Art. 4 cpv. 1
+...
 
 11
 12
 13
 14
-15
 
 RS 172.222.023. La modificazione qui appresso è stata inserita nell’O menzionata.
-RS 313.32
-RS 312.0
-RS 173.110
-RS 331
+RS 313.32. La modificazione qui appresso è stata inserita nell’O menzionata.
+RS 331. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+RS 351.11. La modificazione qui appresso è stata inserita nell’O menzionata.
 
 5
 
 172.220.117
 
-Personale federale
-
-8. Ordinanza del 24 febbraio 198216 sull’assistenza internazionale in
-materia penale
-Art. 4 cpv. 1
-1 Nelle cause penali di competenza del Tribunale penale federale e non delegate a
-un’autorità cantonale (art. 18 della legge federale17 del 15 giugno 1934 sulla procedura penale), la proposta di estradizione all’Ufficio federale (parte seconda della
-legge) e le domande d’«altra assistenza» a uno Stato estero (parte terza della legge)
-sono fatte dal procuratore generale della Confederazione o dal giudice istruttore
-federale.
-
-16
-17
-
 6
 
-RS 351.11
-RS 312.0
+Personale federale

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/518"
 title: "Ordonnance du 26 septembre 2003 relative aux conditions de travail du personnel du Tribunal pénal fédéral, du Tribunal administratif fédéral et du Tribunal fédéral des brevets (OPersT)"
 short: "OPersT"
 lang: "fr"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20031101-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,6 @@ du 26 septembre 2003 (Etat le 14 octobre 2003)
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)1,
 arrête:
-
 Art. 1
 
 Objet et champ d’application
@@ -47,8 +46,8 @@ ce dernier n’impose pas de régime différent. Dans certains cas, le Tribunal 
 fédéral peut se faire représenter à la Conférence des ressources humaines, avec
 l’accord de l’Office fédéral du personnel (OFPER).
 2 Le Tribunal pénal fédéral coordonne ses mesures de politique du personnel avec le
-Tribunal fédéral et le Tribunal fédéral des assurances.
 
+Tribunal fédéral et le Tribunal fédéral des assurances.
 Art. 3
 
 Compte rendu
@@ -72,7 +71,6 @@ RS 172.220.111.4
 1
 
 172.220.117
-
 Art. 5
 
 Personnel fédéral
@@ -84,6 +82,7 @@ Temps d’essai
 disposition contraire du contrat, les trois premiers mois sont considérés
 comme temps d’essai. Au besoin, le temps d’essai peut être prévu pour six mois au
 plus, ou prolongé jusqu’à six mois.
+
 2 Pour le secrétaire général, pour son suppléant, ainsi que pour les greffiers, le temps
 
 d’essai est de six mois.
@@ -232,70 +231,36 @@ Art. 3, let. c
 6. Ordonnance du 25 novembre 1974 sur les frais et indemnités
 en procédure pénale administrative12
 Art. 1, al. 3
-3 L’art. 245 de la loi fédérale du 15 juin 1934 sur la procédure pénale13 et les art. 146
-
-à 161 de la loi fédérale d’organisation judiciaire du 16 décembre 194314 s’appliquent
-aux frais de la procédure devant le Tribunal fédéral et devant le Tribunal pénal
-fédéral.
+...
 
 7. Ordonnance du 1er décembre 1999 sur le casier judiciaire
-informatisé15
+informatisé13
 Art. 2, let. a
-Le casier judiciaire sert les autorités fédérales et cantonales dans l’accomplissement
-des tâches suivantes:
-a.
-
-conduite de procédures pénales cantonales ou fédérales, notamment les
-procédures pénales administratives, les procédures pénales militaires et les
-procédures du Tribunal pénal fédéral;
-
+...
 Art. 3, al. 2, let. b
-Les autorités suivantes, non raccordées au casier judiciaire, communiquent leurs
-condamnations ou décisions ultérieures à l’office ou au service de coordination du
-canton compétent pour enregistrement dans le casier judiciaire:
-b.
-
-le Tribunal pénal fédéral;
-
+...
 Art. 20, al. 1
-1 Le
+...
 
-Tribunal pénal fédéral et les autorités administratives de la Confédération
-adressent leurs communications pour enregistrement directement à l’office.
+8. Ordonnance du 24 février 1982 sur l’entraide pénale internationale14
+Art. 4, al. 1
+...
 
 11
 12
 13
 14
-15
 
 RS 172.222.023. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
-RS 313.32
-RS 312.0
-RS 173.110
-RS 331
+RS 313.32. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 331. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 351.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 5
 
 172.220.117
 
-Personnel fédéral
-
-8. Ordonnance du 24 février 1982 sur l’entraide pénale internationale16
-Art. 4, al. 1
-1 Dans les affaires pénales qui sont de la compétence du Tribunal pénal fédéral et
-
-qui ne sont pas déléguées à une autorité cantonale (art. 18 de la LF du 15 juin 1934
-sur la procédure pénale17), le procureur général de la Confédération ou le juge
-d’instruction fédéral adresse à l’office fédéral la requête tendant à demander
-l’extradition (EIMP, deuxième partie) et envoie à l’autre Etat les demandes relatives
-aux «autres actes d’entraide» (EIMP, troisième partie).
-
-16
-17
-
 6
 
-RS 351.11
-RS 312.0
+Personnel fédéral
