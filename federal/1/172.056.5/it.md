@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Concordato intercantonale del 25 novembre 1994/15 marzo 2001 sugli appalti pubblici (CIAP)"
 short: "CIAP"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040601-it-pdf-a.pdf"
+version: "2004-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli appalti pubblici
 172.056.5
 
 (CIAP)
-dei 25 novembre 1994/15 marzo 2001 (Stato 1° giugno 2004)
+dei 25 novembre 1994/15 marzo 2001 (Stato 6 luglio 2004)
 Conformemente alla decisione dell’Organo intercantonale per gli appalti pubblici (OiAp)
 e con l’approvazione dei membri della Conferenza svizzera dei direttori delle pubbliche
 costruzioni, della pianificazione del territorio e della protezione dell’ambiente (DCPA) del
@@ -713,6 +713,7 @@ Basilea Città
 Sciaffusa
 Appenzello Esterno
 San Gallo
+Grigioni
 Turgovia
 Vallese
 Neuchâtel
@@ -726,6 +727,7 @@ Neuchâtel
 15 aprile
 13 novembre
 1 gennaio
+10 febbraio
 17 marzo
 10 luglio
 4 novembre
@@ -742,6 +744,7 @@ Entrata in vigore
 2003
 2003
 2004
+2004
 2003
 2003
 
@@ -754,6 +757,7 @@ Entrata in vigore
 6 maggio
 2 dicembre
 28 gennaio
+6 luglio
 1 giugno
 5 agosto
 1 giugno
@@ -768,10 +772,11 @@ Entrata in vigore
 200325
 2003
 200426
-200327
-200428
+200427
+200328
+200429
 
-Allegati29
+Allegati30
 
 21
 22
@@ -782,6 +787,7 @@ Allegati29
 27
 28
 29
+30
 
 10
 
@@ -798,10 +804,11 @@ RU 2004 919
 RU 2004 2613
 RU 2003 939
 RU 2003 4119
+RU 2004 3191
 RU 2004 2613
 RU 2003 2373
 RU 2004 2613
-Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la Dec. dell’OIAP del 15 mar. 2001.
 
 172.056.5
 
@@ -813,7 +820,7 @@ Valori soglia per il settore dei trattati internazionali
 a.
 
 Secondo il "Government Procurement Agreement" GPA (Accordo OMC
-relativo agli appalti pubblici)30
+relativo agli appalti pubblici)31
 
 Committente
 
@@ -853,7 +860,7 @@ di servizio
 (400 000)
 
 Secondo l’Accordo bilaterale tra la Comunità europea e la Confederazione
-svizzera31, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
+svizzera32, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
 
 Committente
 
@@ -918,8 +925,8 @@ esclusivo nel settore delle telecomunicazioni
 
 Comuni/Distretti
 
-30
 31
+32
 
 RS 0.632.231.422
 RS 0.172.052.68
