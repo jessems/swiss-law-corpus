@@ -1,0 +1,79 @@
+---
+jurisdiction: "AG"
+number: "713.115"
+title: "Kantonales Reglement über Ersatzabgaben für die Befreiung von der Parkplatzerstellungspflicht"
+lang: "de"
+version: "1994-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.115/versions/823/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/969"
+format: "lexwork"
+---
+
+713.115
+
+Kantonales Reglement über Ersatzabgaben für die Befreiung von der Parkplatzerstellungspflicht
+
+(EPR)
+
+Vom 23.02.1994 (Stand 01.04.1994)
+
+Der Regierungsrat des Kantons Aargau,
+
+gestützt auf § 169 Abs. 3 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1],
+
+beschliesst:
+
+###### § 1 Geltungsbereich (§ 169 BauG)
+
+<sup>1</sup> Dieses Reglement gilt in allen Gemeinden, soweit sie keine Vorschriften über Ersatzabgaben erlassen haben oder soweit deren Vorschriften dem Baugesetz widersprechen.
+
+###### § 2 Ersatzabgabe (§ 58 BauG)
+
+<sup>1</sup> Die Ersatzabgabe für jeden nicht erstellten Abstellplatz des reduzierten Bedarfs gemäss § 25 Abs. 1 ABauV[^2] beträgt einen Viertel der Kosten, die für die benötigte Fläche (25 m2, eingeschlossen Verkehrsflächenanteil) und den Bau aufzuwenden wären.
+
+<sup>2</sup> Der Gemeinderat legt die Höhe im Einzelfall fest.
+
+<sup>3</sup> Die Leistung einer Ersatzabgabe begründet keinen Anspruch auf die Benützung von öffentlichen Abstellplätzen.
+
+###### § 3 Zahlungspflicht (§ 58 BauG)
+
+<sup>1</sup> Die Ersatzabgabe wird mit dem Baubeginn fällig. Zahlungspflichtig sind die Personen, die zu diesem Zeitpunkt im Grundbuch als Eigentümer eingetragen sind.
+
+Die rechtskräftige Abgabeverfügung gilt als definitiver Rechtsöffnungstitel (Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^3], Art. 4 des Konkordates über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 1971[^4].
+
+<sup>2</sup> Erfolgt der Baubeginn, bevor die Abgabeverfügung rechtskräftig ist, kann Sicherstellung verlangt werden.
+
+###### § 4
+
+<sup>1</sup> Dieses Reglement ist in der Gesetzessammlung zu publizieren. Es tritt am 1. April 1994 in Kraft.
+
+Aarau, den 23. Februar 1994
+
+Regierungsrat Aargau
+
+Landammann
+
+Siegrist
+
+Staatsschreiber
+
+Gut
+
+Bd. 14 S. 603
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 23.02.1994 | 01.04.1994 | Erlass | Erstfassung | Bd. 14 S. 603 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.02.1994 | 01.04.1994 | Erstfassung | Bd. 14 S. 603 |
+
+[^1]: SAR 713.100
+[^2]: Allgemeine Verordnung zum Baugesetz (ABauV) vom 23. Februar 1994, in Kraft seit 1. April 1994 (SAR 713.111).
+[^3]: SR 281.1
+[^4]: SAR 230.100)
