@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Ordinanza del 31 ottobre 2001 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT)"
 short: "OSCPT"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040401-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e del traffico delle telecomunicazioni
 780.11
 
 (OSCPT)
-del 31 ottobre 2001 (Stato 23 marzo 2004)
+del 31 ottobre 2001 (Stato 20 aprile 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 17 della legge federale del 6 ottobre 20001 sulla sorveglianza della
@@ -1031,37 +1031,7 @@ Art. 30
 
 Emolumenti e indennità
 
-1 Gli emolumenti fatturati alle autorità che hanno ordinato la sorveglianza e la quota
-
-degli emolumenti versata quale indennità, a rimborso delle spese occasionate, agli
-offerenti di servizi postali o di prestazioni di telecomunicazione sono stabiliti nell’allegato.
-2 Gli emolumenti comprendono:
-
-a.
-
-gli emolumenti afferenti alle prestazioni amministrative fornite dal Servizio
-ai fini dell’esecuzione della sorveglianza (allestimento del fascicolo);
-
-b.
-
-gli emolumenti forfettari riscossi per talune prestazioni;
-
-c.
-
-gli emolumenti proporzionali al tempo di lavoro riscossi per le prestazioni
-fornite durante le ore di servizio;
-
-d.
-
-gli emolumenti supplementari riscossi per le prestazioni fornite al di fuori
-delle ore di servizio.
-
-15
-
-780.11
-
-Misure di sorveglianza
-
+1 e 2 ...6
 3 Le autorità che ordinano una sorveglianza possono chiedere al Servizio di comuni-
 
 care loro l’importo prevedibile degli emolumenti risultanti dalla sorveglianza in
@@ -1070,12 +1040,24 @@ Art. 31
 
 Fatturazione
 
-1 Dopo la fine della sorveglianza, il Servizio stila una fattura indicante tutte le pre-
+1 Dopo la fine della sorveglianza, il Servizio stila una fattura indicante tutte le
 
-stazioni fornite all’autorità che ha ordinato la sorveglianza.
+prestazioni fornite all’autorità che ha ordinato la sorveglianza.
 2 Gli offerenti di servizi postali o di prestazioni di telecomunicazione trasmettono al
 
 Servizio i loro conteggi al più tardi due mesi dopo la fine della sorveglianza.
+6
+
+Abrogati dall'art. 7 dell'O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
+sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+(RS 780.115.1).
+
+15
+
+780.11
+
+Misure di sorveglianza
+
 Art. 32
 
 Rimedi giuridici
@@ -1111,17 +1093,12 @@ capoverso 2;
 
 e.
 
-...6
+...7
 
 1bis Il Servizio disciplina per il tramite di direttive i dettagli tecnici e amministrativi
 
-dei singoli tipi di sorveglianza.7
+dei singoli tipi di sorveglianza.8
 2 Esso determina forma e contenuto dei moduli seguenti:
-
-6
-7
-
-16
 
 a.
 
@@ -1138,13 +1115,6 @@ c.
 il modulo che le autorità di cui all’articolo 14 capoverso 2 LSCPT utilizzano
 per richiedere al Servizio le informazioni di cui agli articoli 22 e 27.
 
-Abrogata dal n. I dell'O del 12 mar. 2004 (RU 2004 1431).
-Introdotto dal n. I dell'O del 12 mar. 2004 (RU 2004 1431).
-
-Corrispondenza postale e traffico delle telecomunicazioni - O
-
-780.11
-
 3 Se emana le istruzioni tecniche di cui al capoverso 1 lettera e, il Dipartimento
 
 impartisce agli offerenti di servizi postali o di telecomunicazione termini ragionevoli
@@ -1153,13 +1123,28 @@ Art. 34
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 1° dicembre 19978 sul servizio di sorveglianza della corrispondenza
+L’ordinanza del 1° dicembre 19979 sul servizio di sorveglianza della corrispondenza
 postale e del traffico delle telecomunicazioni è abrogata.
+
+7
+8
+9
+
+16
+
+Abrogata dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
+Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
+[RU 1997 3022]
+
+Corrispondenza postale e traffico delle telecomunicazioni - O
+
 Art. 35
+
+780.11
 
 Modifica del diritto vigente
 
-L’ordinanza del 6 ottobre 19979 sui servizi di telecomunicazione è modificata come
+L’ordinanza del 6 ottobre 199710 sui servizi di telecomunicazione è modificata come
 segue:
 Art. 50 cpv. 1
 ...
@@ -1188,150 +1173,46 @@ offerenti che già tra il 1° aprile 2003 e il 1° aprile 2004 trasmettono quest
 secondo le nuove esigenze; le spese supplementari non sono addossate alle autorità
 che hanno ordinato la sorveglianza. Il Dipartimento può convenire con gli offerenti
 un riporto dell’inizio della trasmissione dei dati. Tale riporto dipende dalle capacità
+tecniche degli offerenti e può essere fissato al più tardi al momento della soppressione dei centri regionali.11
+5 Dal 1° aprile 2003, gli offerenti Internet trasmettono al Servizio i dati raccolti nel
+corso di ogni sorveglianza. Anteriormente a tale data, forniscono le informazioni di
+cui all’articolo 14 LSCPT e trasmettono i dati sul traffico di cui sono in possesso.
+6 ...12
 
-8
-9
+10
+11
+12
 
-[RU 1997 3022]
 [RU 1997 2833, 2000 1044. RU 2001 2759 art. 83]
+Nuovo testo giusta il n. I dell’O del 12 mar. 2004 (RU 2004 1431).
+Abrogato dall'art. 7 dell'O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
+sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+(RS 780.115.1).
 
 17
 
 780.11
+Art. 37
 
 Misure di sorveglianza
-
-tecniche degli offerenti e può essere fissato al più tardi al momento della soppressione dei centri regionali.10
-5 Dal 1° aprile 2003, gli offerenti Internet trasmettono al Servizio i dati raccolti nel
-corso di ogni sorveglianza. Anteriormente a tale data, forniscono le informazioni di
-cui all’articolo 14 LSCPT e trasmettono i dati sul traffico di cui sono in possesso.
-6 L’ordinanza del DATEC del 21 giugno 200011 sulle tasse e sugli indennizzi nel-
-
-l’ambito della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni si applica alle sorveglianze di cui al capoverso 2.
-Art. 37
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-10
-11
-
 18
-
-Nuovo testo giusta il n. I dell'O del 12 mar. 2004 (RU 2004 1431).
-RS 780.115.1
 
 780.11
 
 Corrispondenza postale e traffico delle telecomunicazioni - O
 
-Allegato
-(art. 30 cpv. 1)
+Allegato13
 
-Sorveglianza dell’accesso a Internet: emolumenti e indennità
+13
 
-Compiti
-amministrativi
-
-Sorveglianza
-art. 24 lett. a
-
-art. 24 lett. d
-
-Parametri
-di comunicazione
-attuali
-art. 24 lett. b
-e 24 lett. e
-Sorveglianza
-retroattiva della
-corrispondenza via
-e-mail
-art. 24 lett. h
-Informazione
-retroattiva sui collegamenti con Internet (login)
-art. 24 lett. f
-e lett. g
-Informazioni
-sugli utenti
-di Internet
-art. 27
-
-Emolumenti in fr.
-
-Indennità in fr.
-
-200
-100
-50
-500
-
-350
-
-80
-
-60
-
-500
-
-350
-
-240
-
-200
-
-400
-
-300
-
-60
-
-40
-
-750
-
-750
-
-Da 1 giorno a 6 mesi
-
-250
-
-250
-
-Per ogni singola domanda
-
-60
-
-40
-
-L’allestimento di un fascicolo ad
-opera del Servizio è fatturato come
-segue:
-– sorveglianza in tempo reale
-– informazione retroattiva
-– informazioni sugli utenti di Internet
-Connessione e disattivazione del
-dispositivo di sorveglianza,
-per ciascun caso
-Esecuzione della sorveglianza
-a prescindere dalla quantità, forfait
-al giorno e per casella postale
-elettronica
-Connessione e disattivazione del
-dispositivo di sorveglianza,
-per ciascun caso
-Esecuzione della sorveglianza a
-prescindere dalla quantità, forfait al
-giorno e per casella postale elettronica
-Connessione e disattivazione del
-dispositivo di sorveglianza,
-per ciascun caso
-Messa a disposizione dei dati, per
-casella postale elettronica e al giorno
-(forfait indipendente dal numero di
-parametri richiesti)
-Da 1 giorno a 6 mesi
+Abrogato dall'art. 7 dell'O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
+sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+(RS 780.115.1).
 
 19
 

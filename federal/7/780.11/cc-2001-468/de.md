@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Verordnung vom 31. Oktober 2001 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040401-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Post- und Fernmeldeverkehrs
 780.11
 
 (VÜPF)
-vom 31. Oktober 2001 (Stand am 23. März 2004)
+vom 31. Oktober 2001 (Stand am 20. April 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 17 des Bundesgesetzes vom 6. Oktober 20001 betreffend die
@@ -118,13 +118,13 @@ i.
 
 Kommunikationsparameter: die Elemente zur Identifikation von Personen,
 Computerprozessen, Maschinen, Geräten oder Fernmeldeanlagen, die an
-enem fernmeldetechnischen Kommunikationsvorgang beteiligt sind (Art. 3
+einem fernmeldetechnischen Kommunikationsvorgang beteiligt sind (Art. 3
 Bst. g FMG);
 
 j.
 
 Umschlaginformationen: Adressierungselemente, die den Datagrammen
-enes E-mail angehängt werden;
+eines E-mail angehängt werden;
 
 k.
 
@@ -136,7 +136,7 @@ SMTP Protokoll: das Protokoll für die elektronische Post zur Übermittlung
 von Meldungen auf Internet (Simple Mail Transfer Protocol);
 
 m. SIM-Nummer: die Nummer des Moduls mit den Identitätsdaten der Teilnehmerin oder des Teilnehmers der Mobiltelefonie (Subscriber Identity
-Mdule);
+Module);
 n.
 
 2
@@ -1005,36 +1005,7 @@ Art. 30
 
 Gebühren und Entschädigungen
 
-1 Die Gebühren, die den anordnenden Behörden in Rechnung gestellt werden, und
-
-der Anteil der Gebühren, der den Anbieterinnen von Post- oder Fernmeldediensten
-als Entschädigung für die Kosten der einzelnen Überwachung ausbezahlt wird, sind
-im Anhang festgelegt.
-2 Die Gebühren enthalten:
-
-a.
-
-die Gebühren für die Dienstleistungen des Dienstes im Zusammenhang mit
-der Durchführung einer Überwachung (Erstellen eines Dossiers);
-
-b.
-
-die Pauschalgebühren für bestimmte Dienstleistungen;
-
-c.
-
-die Gebühren nach Aufwand für Dienstleistungen, die innerhalb der Dienstzeit erbracht werden;
-
-d.
-
-die zusätzlichen Gebühren für Dienstleistungen, die ausserhalb der Dienstzeit erbracht werden müssen.
-
-15
-
-780.11
-
-Überwachung
-
+1-2 ...6
 3 Die anordnende Behörde kann vom Dienst verlangen, dass er ihr die zu erwarten-
 
 den Kosten für eine bestimmte Überwachung mitteilt.
@@ -1048,6 +1019,17 @@ Rechnung für die gesamten erbrachten Dienstleistungen.
 2 Die Anbieterinnen von Post- oder Fernmeldediensten übermitteln dem Dienst ihre
 
 Abrechnungen spätestens zwei Monate nach Abschluss der Überwachung.
+
+6
+
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
+
+15
+
+780.11
+
+Überwachung
+
 Art. 32
 
 Rechtsschutz
@@ -1082,15 +1064,12 @@ Absatz 2 erwähnt sind;
 
 e.
 
-...6
+...7
 
-1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzelheiten der einzelnen Überwachungstypen.7
+1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzel-
+
+heiten der einzelnen Überwachungstypen.8
 2 Er legt Form und Inhalt folgender Formulare fest:
-
-6
-7
-
-16
 
 a.
 
@@ -1107,13 +1086,6 @@ c.
 die durch die Behörden nach Artikel 14 Absatz 2 BÜPF zu verwendenden
 Formulare, um vom Dienst die Auskünfte nach den Artikeln 22 und 27 einzuholen.
 
-Aufgehoben durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-
-Post- und Fernmeldeverkehr - V
-
-780.11
-
 3 Das Departement räumt den Anbieterinnen von Post- und Fernmeldediensten beim
 
 Erlass von technischen Vorschriften angemessene Übergangsfristen für die Umsetzung ein.
@@ -1121,13 +1093,29 @@ Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 19978 über den Dienst für die Überwachung des
+Die Verordnung vom 1. Dezember 19979 über den Dienst für die Überwachung des
 Post- und Fernmeldeverkehrs wird aufgehoben.
+
+7
+8
+9
+
+16
+
+Aufgehoben durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
+Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
+[AS 1997 3022]
+
+Post- und Fernmeldeverkehr - V
+
 Art. 35
+
+780.11
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 19979 über Fernmeldedienste wird wie folgt geändert:
+Die Verordnung vom 6. Oktober 199710 über Fernmeldedienste wird wie folgt
+geändert:
 Art. 50 Abs. 1
 ...
 Art. 36
@@ -1157,14 +1145,25 @@ von Anbieterinnen, die diese Daten schon zwischen dem 1. April 2003 und dem
 Mehrkosten werden nicht auf die anordnenden Behörden überwälzt. Es kann mit
 einer Anbieterin einen späteren Beginn der Datenübertragung vereinbaren. Dieser
 richtet sich nach den technischen Möglichkeiten der Anbieterin und kann spätestens
-auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.10
-8
-9
-10
+auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.11
+5 Die Internet-Anbieterinnen übertragen vom 1. April 2003 an die Daten aus jeder
 
-[AS 1997 3022]
+Überwachung dem Dienst. Vorher müssen sie die Auskünfte nach Artikel 14 BÜPF
+erteilen und vorhandene Verkehrsdaten des E-Mail-Verkehrs übermitteln.
+6 ...12
+
+Art. 37
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+10
+11
+12
+
 [AS 1997 2833, 2000 1044. AS 2001 2759 Art. 83]
 Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
 
 17
 
@@ -1172,121 +1171,10 @@ Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
 
 Überwachung
 
-5 Die Internet-Anbieterinnen übertragen vom 1. April 2003 an die Daten aus jeder
+Anhang13
 
-Überwachung dem Dienst. Vorher müssen sie die Auskünfte nach Artikel 14 BÜPF
-erteilen und vorhandene Verkehrsdaten des E-Mail-Verkehrs übermitteln.
-6 Die Verordnung des UVEK vom 21. Juni 200011 über die Gebühren und Entschä-
-
-digungen bei der Überwachung des Post- und Fernmeldeverkehrs bleibt für die
-Überwachungen nach Absatz 2 anwendbar.
-Art. 37
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-
-11
+13
 
 18
 
-SR 780.115.1
-
-780.11
-
-Post- und Fernmeldeverkehr - V
-
-Anhang
-(Art. 30 Abs. 1)
-
-E-Mail Überwachung: Gebühren und Entschädigung
-Gebühr
-in Fr.
-
-Administratives
-
-Überwachung
-Art. 24 Bst. a
-Art. 24 Bst. d
-
-Das Erstellen eines Dossiers durch
-den Dienst berechnet sich wie folgt:
-für die Echtzeit-Überwachung
-für rückwirkende Information
-für Auskünfte über Internet-Teilnehmerinnen und -Teilnehmer
-
-200
-100
-50
-
-Einrichten und Abbrechen der Massnahme, je
-500
-Durchführung unabhängig von der Menge,
-pro Tag und Mailbox (pauschal)
-80
-Einrichten und Abbrechen der Massnahme, je
-500
-Durchführung unabhängig von der Menge,
-pro Tag und Mailbox (pauschal)
-240
-
-Aktuelle Kommuni- Einrichten und Abbrechen der Masskationsparamter
-nahme, je
-Art. 24 Bst. b und e Bereitstellung der Daten, pro Mailbox
-und Tag (pauschal und unabhängig von
-der Anzahl verlangter Parameter)
-
-Entschädigung
-in Fr.
-
-400
-
-350
-60
-350
-200
-300
-
-60
-
-40
-
-1 Tag bis 6 Monaten
-
-750
-
-750
-
-Rückwirkende
-1 Tag bis 6 Monaten
-Information über die
-Internet-Verbindungen (Login)
-Art. 24 Bst. f und g
-
-250
-
-250
-
-60
-
-40
-
-Rückwirkende
-Überwachung des
-E-mail-Verkehrs
-Art. 24 Bst. h
-
-Auskünfte über
-Internet-Teilnehmerinnen und
-Teilnehmer
-Art. 27
-
-Für jede Anfrage
-
-19
-
-780.11
-
-20
-
-Überwachung
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
