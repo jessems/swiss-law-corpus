@@ -1,0 +1,42 @@
+---
+jurisdiction: "GL"
+number: "IV A/1/3"
+title: "Genehmigung der Verfassung der Evangelisch-Reformierten Landeskirche"
+lang: "de"
+version: "1990-06-27"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/1/3/versions/1054/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7232"
+format: "lexwork"
+---
+
+IV A/1/3
+
+Genehmigung der Verfassung der Evangelisch-Reformierten Landeskirche
+
+Vom 27.06.1990 (Stand 27.06.1990)
+
+Der Landrat,
+
+gestützt auf Artikel 136 Absatz 3 der Kantonsverfassung[^1],
+
+beschliesst:
+
+###### Art. 1
+
+<sup>1</sup> Die am 26. November 1989 von den Stimmberechtigten der Evangelisch- Reformierten Landeskirche angenommene Verfassung der Evangelisch- Reformierten Landeskirche des Kantons Glarus wird genehmigt.
+
+SBE IV/4 311
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 27.06.1990 | 27.06.1990 | Erlass | Erstfassung | SBE IV/4 311 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.06.1990 | 27.06.1990 | Erstfassung | SBE IV/4 311 |
+
+[^1]: GS I A/1/1
