@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Bundesgesetz vom 8. Oktober 1999 über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz, EntsG)"
 short: "EntsG"
 lang: "de"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20030601-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,6 @@ Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 110 Absatz 1 Buchstaben a und b der Bundesverfassung1,
 nach Einsicht in die Botschaft des Bundesrates vom 23. Juni 19992,
 beschliesst:
-
 Art. 1
 
 Gegenstand
@@ -47,6 +46,7 @@ in einer Niederlassung oder einem Betrieb arbeiten, der zur Unternehmensgruppe d
 
 Begriff der Arbeitnehmerin und des Arbeitnehmers bestimmt sich nach
 schweizerischem Recht (Art. 319 ff. Obligationenrecht, OR3).
+
 Art. 2
 
 Minimale Arbeits- und Lohnbedingungen
@@ -98,10 +98,11 @@ Nichtdiskriminierung, namentlich Gleichbehandlung von Frau und Mann.
 
 2 Sind im Zusammenhang mit der Gewährung von Ferienansprüchen und Kinder-
 
-zulagen Beiträge an Ausgleichskassen oder vergleichbare Einrichtungen durch allgemein verbindliche Gesamtarbeitsverträge vorgesehen, so gelten diese Bestimmungen auch für Arbeitgeber, welche Arbeitnehmer in die Schweiz entsenden, sofern
-das Land, in dem der Entsender seinen Sitz hat, eine gleiche Regelung kennt. Diese
-Bestimmung gilt nicht, wenn der Arbeitgeber nachweist, dass er Beiträge an eine
-solche Einrichtung im Staat seines Sitzes leistet.
+zulagen Beiträge an Ausgleichskassen oder vergleichbare Einrichtungen durch
+allgemein verbindliche Gesamtarbeitsverträge vorgesehen, so gelten diese Bestimmungen auch für Arbeitgeber, welche Arbeitnehmer in die Schweiz entsenden,
+sofern das Land, in dem der Entsender seinen Sitz hat, eine gleiche Regelung kennt.
+Diese Bestimmung gilt nicht, wenn der Arbeitgeber nachweist, dass er Beiträge an
+eine solche Einrichtung im Staat seines Sitzes leistet.
 3 Die im Zusammenhang mit der Entsendung gewährten Entschädigungen gelten als
 
 Lohnbestandteil, sofern sie keinen Ersatz für tatsächlich getätigte Aufwendungen
@@ -136,11 +137,12 @@ Montage oder erstmaligen Einbau, wenn die Arbeiten weniger als acht Tage
 dauern und Bestandteil eines Warenlieferungsvertrages bilden.
 
 2 Der Bundesrat legt die Kriterien zur Bestimmung der Arbeiten nach Absatz 1 fest.
+
 Der Umfang bemisst sich nach Art, Dauer und Häufigkeit der Einsätze sowie Zahl
 der betroffenen Arbeitnehmerinnen und Arbeitnehmer.
 3 Die Bereiche des Bauhaupt- und des Baunebengewerbes sowie des Hotel- und
-Gastgewerbes sind von Absatz 1 ausgenommen. Der Bundesrat kann weitere Branchen von Absatz 1 ausnehmen.
 
+Gastgewerbes sind von Absatz 1 ausgenommen. Der Bundesrat kann weitere Branchen von Absatz 1 ausnehmen.
 Art. 5
 
 Subunternehmer
@@ -148,7 +150,8 @@ Subunternehmer
 1 Werden die Arbeiten von Subunternehmern mit Wohnsitz oder Sitz im Ausland
 
 ausgeführt, so muss der Erstunternehmer, wie beispielsweise Total-, General- oder
-Hauptunternehmer, die Subunternehmer vertraglich verpflichten, dieses Gesetz einzuhalten.
+Hauptunternehmer, die Subunternehmer vertraglich verpflichten, dieses Gesetz
+einzuhalten.
 2
 
 In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
@@ -159,8 +162,8 @@ In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
 
 Subunternehmern gegen dieses Gesetz mit den Sanktionen nach Artikel 9 belegt
 werden; der Erstunternehmer haftet zudem zivilrechtlich für die Nichteinhaltung der
-Mindestbedingungen nach Artikel 2. Erstunternehmer und Subunternehmer haften
-in diesem Fall solidarisch.
+Mindestbedingungen nach Artikel 2. Erstunternehmer und Subunternehmer haften in
+diesem Fall solidarisch.
 Art. 6
 
 Meldung
@@ -189,8 +192,8 @@ den genauen Ort, an dem die Arbeiten ausgeführt werden.
 von den Bedingungen nach den Artikeln 2 und 3 Kenntnis genommen hat und sich
 verpflichtet, sie einzuhalten.
 3 Der Bundesrat bezeichnet die Fälle, in denen von der Meldung abgesehen werden
-kann.
 
+kann.
 Art. 7
 
 Kontrolle
@@ -209,8 +212,7 @@ Bund eingesetzten tripartiten Kommissionen (Art. 360b OR);
 
 c.
 
-bezüglich der Bestimmungen von Bundeserlassen: von den nach diesen
-Erlassen zuständigen Behörden;
+bezüglich der Bestimmungen von Bundeserlassen: von den nach diesen Erlassen zuständigen Behörden;
 
 d.
 
@@ -221,9 +223,9 @@ bezüglich der andern Bestimmungen: von den durch die Kantone bezeichneten Behö
 zustellen, welche die Einhaltung der Arbeits- und Lohnbedingungen der entsandten
 Arbeitnehmerinnen und Arbeitnehmer belegen. Die Dokumente müssen in einer
 Amtssprache vorgelegt werden.
-3 Sind die notwendigen Dokumente nicht oder nicht mehr vorhanden, so hat der Ar-
+3 Sind die notwendigen Dokumente nicht oder nicht mehr vorhanden, so hat der
 
-beitgeber das Einhalten der gesetzlichen Bestimmungen zu beweisen, sofern er nicht
+Arbeitgeber das Einhalten der gesetzlichen Bestimmungen zu beweisen, sofern er
 
 5
 
@@ -235,18 +237,23 @@ SR 220
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-den Nachweis zu erbringen vermag, dass ihn am Verlust der Unterlagen kein Verschulden trifft.
-4 Der Arbeitgeber muss den Kontrollorganen jederzeit freien Zutritt zum Arbeitsplatz und den Verwaltungsräumen gewähren.
-5 Bundesrat und Kantone regeln die Entschädigung der Organe, die mit der Kon-
+nicht den Nachweis zu erbringen vermag, dass ihn am Verlust der Unterlagen kein
+Verschulden trifft.
+4 Der Arbeitgeber muss den Kontrollorganen jederzeit freien Zutritt zum Arbeits-
 
-trolle der Gesetzesanwendung betraut sind.
+platz und den Verwaltungsräumen gewähren.
+5 Bundesrat und Kantone regeln die Entschädigung der Organe, die mit der Kontrol-
+
+le der Gesetzesanwendung betraut sind.
 Art. 8
 
 Zusammenarbeit
 
-1 Die Kontrollorgane nach Artikel 7 koordinieren ihre Tätigkeiten und arbeiten zu-
+1 Die
 
-sammen, soweit dies zur Erfüllung ihrer Aufgabe notwendig ist.
+Kontrollorgane nach Artikel 7 koordinieren ihre Tätigkeiten und arbeiten
+zusammen, soweit dies zur Erfüllung ihrer Aufgabe notwendig ist.
+
 2 Sie tauschen untereinander die erforderlichen Auskünfte und Unterlagen aus.
 3 Die zuständigen Behörden können mit den Behörden anderer Länder zusammen-
 
@@ -286,8 +293,8 @@ Art. 10
 Rechtsmittel
 
 Das Beschwerdeverfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom
-20. Dezember 19688 und nach dem Bundesrechtspflegegesetz vom 16. Dezember
-19439.
+20. Dezember 19688 und nach dem Bundesrechtspflegegesetz vom 15. Januar 19929.
+
 6
 7
 8
@@ -353,9 +360,9 @@ Art. 15
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes; es gilt so lange das Ab-
+2 Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes; es gilt so lange das
 
-kommen vom 21. Juni 199912 zwischen der Schweizerischen Eidgenossenschaft
+Abkommen vom 21. Juni 199912 zwischen der Schweizerischen Eidgenossenschaft
 einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft ist.
 
 10
@@ -370,8 +377,9 @@ SR 0.142.112.681
 
 823.20
 Datum des Inkrafttretens:13
-Anhang Ziff. 2: 1. Juni 2003
-alle übrigen Bestimmungen: 1. Juni 2004
+Anhang Ziff. 2 (Art. 360b und 360c OR): 1. Juni 2003
+alle übrigen Bestimmungen:
+1. Juni 2004
 
 13
 
@@ -384,23 +392,16 @@ Arbeitsmarkt und Arbeitsbeschaffung
 In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
 
 823.20
-
 Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
 1. Bundesgesetz vom 18. Dezember 198714 über das Internationale Privatrecht
 Ingress
-gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten15
-und auf Artikel 64 der Bundesverfassung16,
 ...
 Art. 115 Absatz 3
-3 Für Klagen bezüglich der auf die Arbeitsleistung anzuwendenden Arbeits- und
-
-Lohnbedingungen sind zudem die Schweizer Gerichte am Ort zuständig, an den der
-Arbeitnehmer für einen begrenzten Zeitraum und zur Verrichtung auch nur eines
-Teils seiner Arbeit aus dem Ausland entsandt worden ist.
-2. Obligationenrecht17
+...
+2. Obligationenrecht15
 Art. 360a
 ...
 Art. 360b
@@ -411,16 +412,13 @@ Art. 360d
 ...
 Art. 360e
 ...
+Art. 360f
+...
+
 14
 15
-16
-17
 
-SR 291
-Dieser Zuständigkeitsumschreibung entspricht Artikel 54 Absatz 1 der neuen
-Bundesverfassung vom 18. April 1999 (SR 101).
-Dieser Bestimmung entspricht Artikel 122 der neuen Bundesverfassung vom
-18. April 1999 (SR 101).
+SR 291. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 7
@@ -429,78 +427,23 @@ SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-Art. 360f
-...
-3. Bundesgesetz vom 28. September 195618
+3. Bundesgesetz vom 28. September 195616
 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 Ingress
-gestützt auf Artikel 34ter der Bundesverfassung19,
 ...
 Art. 1 Randtitel
-Allgemeinverbindlicherklärung
-1. Im Allgemeinen
-
+...
 Art. 1a
-2. Bei Missbräuchen
-
-Stellt die tripartite Kommission nach Artikel 360b OR20 fest, dass in
-einer Branche oder einem Beruf die orts-, berufs- oder branchenüblichen Löhne und Arbeitszeiten wiederholt in missbräuchlicher
-Weise unterboten werden, so kann sie mit Zustimmung der Vertragsparteien die Allgemeinverbindlicherklärung der Bestimmungen über
-die minimale Entlöhnung und die ihr entsprechende Arbeitszeit sowie
-die paritätischen Kontrollen des für die betreffende Branche geltenden
-Gesamtarbeitsvertrags beantragen.
+...
 Art. 2 Ziff. 3bis
-Die Allgemeinverbindlichkeit darf nur unter folgenden Voraussetzungen angeordnet werden:
-3bis. Im Fall eines Antrags auf Allgemeinverbindlicherklärung nach
-Artikel 1a müssen die beteiligten Arbeitgeber mindestens
-30 Prozent der Arbeitgeber ausmachen, die nach der Allgemeinverbindlicherklärung dem Gesamtarbeitsvertrag unterstehen sollen und mindestens 30 Prozent aller Arbeitnehmer
-beschäftigen.
+...
+Art. 6
+...
+Art. 20 Abs. 2
+...
 
-18
-19
-20
+16
 
 8
 
-SR 221.215.311
-Dieser Bestimmung entspricht Artikel 110 der Bundesverfassung vom 18. April 1999
-(SR 101).
-SR 220
-
-In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
-
-823.20
-
-Art. 6
-Besonderes
-Kontrollorgan
-
-1 Arbeitgeber und Arbeitnehmer, auf die der Geltungsbereich des Gesamtarbeitsvertrages ausgedehnt wird, können jederzeit bei der zuständigen Behörde die Einsetzung eines besonderen, von den Vertragsparteien unabhängigen Kontrollorgans an Stelle der im Vertrag
-vorgesehenen Kontrollorgane verlangen. Dieses Kontrollorgan kann
-auch auf Antrag der Vertragsparteien eingesetzt werden, wenn sich
-ein am Vertrag nicht beteiligter Arbeitgeber oder Arbeitnehmer weigert, sich einer Kontrolle des paritätischen Organs zu unterziehen.
-2 Die zuständige Behörde bestimmt Gegenstand und Umfang der Kontrolle nach Anhörung der Vertragsparteien und des Arbeitgebers oder
-Arbeitnehmers, der die Einsetzung eines besonderen Kontrollorgans
-verlangt oder der sich geweigert hat, sich der Kontrolle des paritätischen Organs zu unterziehen.
-3 Die Kontrollkosten gehen zu Lasten des Arbeitgebers oder Arbeitnehmers, der eine besondere Kontrolle verlangt oder der sich geweigert hat, sich der Kontrolle des paritätischen Organs zu unterziehen;
-sie können jedoch von der zuständigen Behörde ganz oder teilweise
-den Vertragsparteien auferlegt werden, wenn besondere Umstände
-dies rechtfertigen.
-
-Art. 20 Abs. 2
-2 Bei Anträgen, über die der Bundesrat entscheidet, führt die zustän-
-
-dige Behörde21 das Verfahren und trifft die Massnahmen nach den
-Artikeln 5 Absatz 2 und 6.
-
-21
-
-Gegenwärtig Staatssekretariat für Wirtschaft (seco)
-
-9
-
-823.20
-
-10
-
-Arbeitsmarkt und Arbeitsbeschaffung
+SR 221.215.311. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
