@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordonnance du 19 juin 1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (Ordonnance sur les chauffeurs, OTR 1)"
 short: "OTR 1"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20030401-fr-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20050301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,17 @@ professionnels de véhicules automobiles
 822.221
 
 (Ordonnance sur les chauffeurs; OTR 1)
-du 19 juin 1995 (Etat le 22 octobre 2002)
+du 19 juin 1995 (Etat le 8 mars 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 56 et 103 de la loi fédérale du 19 décembre 1958
 sur la circulation routière1,
 arrête:
 
-Section 1: Objet et définitions
+Section 1
+
+Objet et définitions
+
 Art. 1
 
 Objet
@@ -85,15 +88,18 @@ avec le transport;
 
 g.
 
-repos, toute période ininterrompue, d’au moins une heure pendant laquelle
-le conducteur peut disposer librement de son temps;
+repos, toute période ininterrompue, d’au moins une heure pendant laquelle le
+conducteur peut disposer librement de son temps;
 
 h.
 
 semaine, la période qui court du lundi à 00.00 heures au dimanche à 24.00
 heures.
 
-Section 2: Domaine d’application
+Section 2
+
+Domaine d’application
+
 Art. 3
 
 Domaine d’application
@@ -112,6 +118,7 @@ affectés au transport de personnes, qui sont immatriculés avec plus de huit
 places assises, siège du conducteur non compris.
 
 2 Lorsqu’un conducteur conduit à l’étranger un véhicule immatriculé en Suisse, la
+
 présente ordonnance s’applique dans la mesure où les accords internationaux que la
 Suisse a ratifiés ne prévoient pas des prescriptions plus sévères.
 3 Les conducteurs qui circulent en Suisse avec des véhicules immatriculés à l’étran-
@@ -119,8 +126,8 @@ Suisse a ratifiés ne prévoient pas des prescriptions plus sévères.
 ger ne doivent observer que les prescriptions énoncées aux art. 5, 8, al. 1 à 3 et 5,
 ainsi qu’aux art. 9 à 12, 14 et 18, al. 1.
 4 La présente ordonnance ne s’applique aux employeurs que pour autant qu’elle leur
-
 impose expressément des obligations.
+
 Art. 4
 
 Exceptions
@@ -183,22 +190,16 @@ l.
 utilisés pour la collecte du lait dans les fermes ou ramenant aux fermes des
 bidons à lait ou des produits laitiers destinés à l’alimentation du bétail;
 
-m. affectés uniquement au trafic interne d’une entreprise et ne pouvant
-emprunter la voie publique qu’avec une autorisation officielle (art. 33 de l’O
-du 20 nov. 19592 sur l’assurance des véhicules, et art. 72, al. 1, let. e, de l’O
-du 27 oct. 19763 réglant l’admission des personnes et des véhicules à la circulation routière, OAC).
+m. affectés uniquement au trafic interne d’une entreprise et ne pouvant emprunter la voie publique qu’avec une autorisation officielle (art. 33 de l’O du 20
+nov. 1959 sur l’assurance des véhicules2, et art. 72, al. 1, let. e, de l’O du 27
+oct. 1976 réglant l’admission des personnes et des véhicules à la circulation
+routière, OAC3).
 2 En trafic interne, la présente ordonnance ne s’applique pas aux conducteurs qui
+
 effectuent exclusivement des courses avec les véhicules ou ensembles de véhicules
 suivants:
-
 a.4 véhicules automobiles affectés au transport de personnes ne comptant pas
 plus de 16 places assises en plus du siège du conducteur;
-
-2
-3
-4
-5
-
 b.
 
 ensembles de véhicules affectés au transport de choses, pour autant que le
@@ -206,11 +207,15 @@ poids total du véhicule tracteur n’excède pas 3,5 t et, s’il s’agit de t
 sellette, que le poids total autorisé de l’ensemble inscrit dans le permis de
 circulation du tracteur à sellette n’excède pas 5 t;
 
-c.
+c.5 véhicules de l’administration de la Confédération (art. 2, al. 1, de l’O
+du 23 fév. 2005 concernant les véhicules automobiles de la Confédération et
+leurs conducteurs6);
 
-véhicules de l’administration fédérale (art. 1, al. 1, let. a, de l’O du 31 mars
-19715 concernant les véhicules automobiles de la Confédération et leurs
-conducteurs) pour les besoins de l’administration;
+2
+3
+4
+5
+6
 
 d.
 
@@ -219,12 +224,13 @@ véhicules utilisés pour des prêts de livres ou de jouets, des expositions iti
 e.
 
 véhicules des écoles de conduite.
-
 RS 741.31
 RS 741.51
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3324).
-RS 741.541
+Nouvelle teneur selon le ch. II 7 de l'annexe à l'O du 23 fév. 2005 concernant les
+véhicules automobiles de la Confédération et leurs conducteurs (RS 514.31).
+RS 514.31
 
 3
 
@@ -233,17 +239,21 @@ RS 741.541
 Protection des travailleurs
 
 2bis En trafic interne, les conducteurs qui utilisent des véhicules au sens de l’al. 2,
-
 let. a, pour le transport professionnel de personnes sont soumis à l’ordonnance du
 6 mai 1981 sur la durée du travail et du repos des conducteurs professionnels de
-véhicules légers affectés au transport de personnes6.7
+véhicules légers affectés au transport de personnes7.8
 3 En trafic interne, la présente ordonnance ne s’applique pas aux conducteurs soumis
-à la loi du 8 octobre 19718 sur la durée du travail et qui n’effectuent que des transports régis par ladite loi. Lorsque ces conducteurs effectuent en outre d’autres transports, ils sont tenus d’observer, pour toute leur activité professionnelle, les prescriptions des art. 5 à 12 sur la durée du travail, de la conduite et du repos et de tenir à
+
+à la loi du 8 octobre 1971 sur la durée du travail9 et qui n’effectuent que des transports régis par ladite loi. Lorsque ces conducteurs effectuent en outre d’autres transports, ils sont tenus d’observer, pour toute leur activité professionnelle, les prescriptions des art. 5 à 12 sur la durée du travail, de la conduite et du repos et de tenir à
 jour les moyens de contrôle indiqués aux art. 14 à 16.
 4 En trafic interne, la présente ordonnance ne s’applique pas aux conducteurs qui
-effectuent exclusivement des transports au moyen de tracteurs agricoles.9
 
-Section 3: Durée de la conduite, du travail, des pauses et du repos
+effectuent exclusivement des transports au moyen de tracteurs agricoles.10
+
+Section 3
+
+Durée de la conduite, du travail, des pauses et du repos
+
 Art. 5
 
 Durée de la conduite
@@ -253,21 +263,27 @@ Durée de la conduite
 un repos hebdomadaire (durée journalière de la conduite) ne doit pas excéder 9 heures. La durée journalière de la conduite peut être portée deux fois par semaine à
 10 heures.
 2 Le conducteur d’un véhicule affecté au transport de choses doit observer un repos
+
 hebdomadaire au sens de l’art. 11 après six périodes de conduite journalière au
 maximum. Cette période de repos hebdomadaire peut être reportée à la fin du
 sixième jour si la durée totale de la conduite au cours des six jours ne dépasse pas le
 maximum correspondant à six périodes de conduite journalière.
 3 Le conducteur d’un véhicule affecté au transport de personnes doit observer un
 
-repos hebdomadaire au sens de l’art. 11 après douze périodes de conduite journalière au maximum. Cette période de repos hebdomadaire peut être reportée à la fin
-du douzième jour si la durée totale de la conduite au cours des douze jours ne dépasse pas le maximum correspondant à douze périodes de conduite journalière. Les
-limites fixées à l’al. 2 s’appliquent aux conducteurs effectuant des transports de personnes en trafic international de ligne.
-4 La durée totale de la conduite en l’espace de deux semaines peut atteindre 90 heures au maximum.
+repos hebdomadaire au sens de l’art. 11 après douze périodes de conduite journalière
+au maximum. Cette période de repos hebdomadaire peut être reportée à la fin du
+douzième jour si la durée totale de la conduite au cours des douze jours ne dépasse
+pas le maximum correspondant à douze périodes de conduite journalière. Les limites
+fixées à l’al. 2 s’appliquent aux conducteurs effectuant des transports de personnes
+en trafic international de ligne.
+4 La durée totale de la conduite en l’espace de deux semaines peut atteindre 90 heu-
 
-6
+res au maximum.
+
 7
 8
 9
+10
 
 4
 
@@ -300,12 +316,14 @@ supplémentaires de travail. Cinq autres heures supplémentaires de travail sont
 intense activité de caractère extraordinaire (p. ex. fluctuations saisonnières). Toutefois, le total des heures supplémentaires de travail accomplies par année civile ne
 doit pas dépasser 208.
 2 Lorsqu’un salarié a accompli plus de 5 heures supplémentaires de travail en une
+
 semaine, son employeur est tenu d’en informer l’autorité d’exécution dans un rapport trimestriel à présenter dans les 14 jours qui suivent la fin du trimestre.
-3 Le travail supplémentaire peut être compensé, soit sous la forme d’une rémunération additionnelle selon le code des obligations10 soit par un congé de même durée
+3 Le travail supplémentaire peut être compensé, soit sous la forme d’une rémunéra-
+
+tion additionnelle selon le code des obligations11 soit par un congé de même durée
 au moins. Une telle compensation doit avoir lieu dans les trois mois, à moins que
 l’employeur et le salarié ne soient convenus par écrit d’un délai plus long; ce délai
 ne peut en aucun cas excéder douze mois.
-
 Art. 8
 
 Pauses
@@ -314,10 +332,11 @@ Pauses
 
 moins 45 minutes. Cette pause disparaît lorsqu’il entame, immédiatement après, une
 période de repos quotidien ou un repos hebdomadaire.
-2 La pause au sens de l’al. 1 peut être remplacée par des pauses d’au moins 15 minutes chacune, intercalées dans la période de conduite ou immédiatement après cette
+2 La pause au sens de l’al. 1 peut être remplacée par des pauses d’au moins 15 mi-
+
+nutes chacune, intercalées dans la période de conduite ou immédiatement après cette
 période, de manière à respecter les dispositions de l’al. 1.
 3 Pendant les pauses visées par les al. 1 et 2, le conducteur ne peut exercer aucune
-
 activité professionnelle; il lui est toutefois permis de prendre place comme passager
 dans un véhicule à équipage multiple et, lors de transports combinés, d’accompagner
 le véhicule sur un ferry-boat ou un train.
@@ -326,14 +345,13 @@ le véhicule sur un ferry-boat ou un train.
 au moins une heure d’affilée. Lorsque la pause débute avant que la période de 5 heures et demie ne soit écoulée, 30 minutes consécutives suffisent.
 5 Une pause observée au titre de l’al. 1 ne compte pas comme repos quotidien.
 
-10
+11
 
 RS 220
 
 5
 
 822.221
-
 Art. 9
 
 Protection des travailleurs
@@ -344,23 +362,27 @@ Repos quotidien
 
 quotidien d’au moins 11 heures consécutives.
 2 Le conducteur peut réduire à 9 heures consécutives le temps de repos selon l’al. 1
+
 trois fois au maximum par semaine, à condition qu’un temps de repos correspondant
 soit observé par compensation avant la fin de la semaine suivante.
 3 Lorsque le temps de repos n’est pas réduit conformément à l’al. 2, il peut être pris
+
 en deux ou trois périodes séparées au cours de la période de 24 heures, l’une de ces
 périodes devant être d’au moins 8 heures consécutives et la durée minimale du repos
 quotidien de 12 heures au total.
 4 Pendant chaque période de 30 heures au cours desquelles il y a au moins deux per-
 
 sonnes à bord du véhicule, qui se relaient comme passager et conducteur (équipage
-multiple), celles-ci doivent chacune observer un repos quotidien d’au moins 8 heures consécutives.
+multiple), celles-ci doivent chacune observer un repos quotidien d’au moins 8 heures
+consécutives.
 5 Le repos quotidien peut être pris dans le véhicule pour autant que celui-ci soit à
 
 l’arrêt et équipé d’une couchette.
 6 Tout temps de repos pris en compensation pour la réduction de la période de repos
 
-quotidien doit être rattaché à un autre repos d’au moins 8 heures. Il doit être accordé, à la demande de l’intéressé, au lieu de stationnement du véhicule ou au domicile
-du conducteur.
+quotidien doit être rattaché à un autre repos d’au moins 8 heures. Il doit être accordé,
+à la demande de l’intéressé, au lieu de stationnement du véhicule ou au domicile du
+conducteur.
 Art. 10
 
 Interruption du repos quotidien lors de transports combinés
@@ -402,14 +424,18 @@ Repos hebdomadaire
 
 des périodes de repos quotidien visées à l’art. 9, à titre de repos hebdomadaire.
 2 La période de repos hebdomadaire selon l’al. 1 peut être réduite à un minimum de
+
 36 heures consécutives si elle est prise au domicile du conducteur ou au lieu de stationnement du véhicule, ou à un minimum de 24 heures consécutives si elle est prise
 en dehors de ces lieux.
 3 Chaque raccourcissement au sens de l’al. 2 doit être compensé par un temps de
 
 repos équivalent pris en bloc avant la fin de la troisième semaine suivant la semaine
 concernée.
-4 Une période de repos hebdomadaire qui commence dans une semaine et se prolonge dans la suivante peut être rattachée à l’une ou l’autre de ces deux semaines.
+4 Une période de repos hebdomadaire qui commence dans une semaine et se pro-
+
+longe dans la suivante peut être rattachée à l’une ou l’autre de ces deux semaines.
 5 Le conducteur d’un véhicule affecté au transport de personnes peut, sauf en trafic
+
 international de ligne (art. 5, al. 3, troisième phrase), reporter la période de repos
 hebdomadaire à la semaine qui suit celle au titre de laquelle le repos est dû et la rattacher au repos hebdomadaire de cette deuxième semaine.
 6 Tout temps de repos pris en compensation pour la réduction de la période de repos
@@ -425,11 +451,13 @@ Dérogations dans les états d’urgence
 d’atteindre un point d’arrêt approprié, le conducteur peut déroger aux prescriptions
 sur la durée du travail, de la conduite et du repos dans la mesure nécessaire pour
 assurer la sécurité des passagers, du véhicule ou de son chargement.
-2 Le conducteur doit mentionner le genre et le motif de la dérogation aux prescrip-
+2 Le conducteur doit mentionner le genre et le motif de la dérogation aux prescriptions sur la durée du travail, de la conduite et du repos sur le disque d’enregistrement
+du tachygraphe.
 
-tions sur la durée du travail, de la conduite et du repos sur le disque d’enregistrement du tachygraphe.
+Section 4
 
-Section 4: Dispositions sur le contrôle
+Dispositions sur le contrôle
+
 Art. 13
 
 Moyens de contrôle
@@ -523,14 +551,14 @@ Ordonnance sur les chauffeurs - OTR 1
 822.221
 
 d’enregistrement qui ne sont plus utilisés seront remis à l’employeur en vue d’être
-conservés (art. 18, al. 3).11
+conservés (art. 18, al. 3).12
 7 Le conducteur emportera dans son véhicule suffisamment de disques d’enregistre-
 
 ment vierges, appropriés au tachygraphe. Il n’utilisera pas de disques d’enregistrement souillés ou endommagés; à cet effet, il doit les protéger de manière adéquate.
 En cas d’endommagement d’un disque qui contient des enregistrements, le conducteur doit joindre le disque endommagé au disque de réserve utilisé pour le remplacer.
 8 L’employeur délivrera les disques d’enregistrement gratuitement au salarié et lui
-remettra, sur demande, une copie des disques utilisés.
 
+remettra, sur demande, une copie des disques utilisés.
 Art. 15
 
 Livret de travail
@@ -566,7 +594,7 @@ Registre de la durée du travail, de la conduite et du repos
 que les dispositions sur la durée du travail, de la conduite et du repos ont été observées. A cet effet, il inscrira, pour chaque salarié, les indications suivantes dans un
 registre:
 
-11
+12
 
 a.
 
@@ -611,13 +639,15 @@ n’est pas nécessaire d’inscrire la durée de la conduite dans un registre.
 toutes les inscriptions relatives à l’avant-dernière semaine. Pour les conducteurs travaillant à l’étranger, le registre doit être établi dès que possible après leur retour en
 Suisse.
 5 L’employeur qui fait tenir le registre par des tiers reste responsable de l’exactitude
+
 des inscriptions.
-6 L’autorité d’exécution peut renoncer au registre de la durée du travail, de la conduite et du repos selon les al. 1 et 2, pour les conducteurs exerçant leur activité professionnelle selon un horaire quotidien invariable, horaire qui rend impossible toute
+6 L’autorité d’exécution peut renoncer au registre de la durée du travail, de la con-
+
+duite et du repos selon les al. 1 et 2, pour les conducteurs exerçant leur activité professionnelle selon un horaire quotidien invariable, horaire qui rend impossible toute
 infraction aux prescriptions sur la durée du travail, de la conduite et du repos. La
 décision de dispense indique l’horaire quotidien et le nom du conducteur et le cas
 échéant celui de l’employeur, sa validité étant limitée à un an; elle ne sera pas renouvelée si, durant la période de dispense, le conducteur a accompli plus de 20 courses
 en dehors de l’horaire. La durée d’un dépassement éventuel du temps de travail hebdomadaire maximal (art. 6, al. 1) sera consignée par écrit.
-
 Art. 17
 
 Autres obligations de l’employeur et du conducteur
@@ -627,11 +657,15 @@ Autres obligations de l’employeur et du conducteur
 respecter les dispositions sur la durée du travail, de la conduite et du repos. Le salarié doit avertir son employeur en temps opportun, si le travail qui lui a été confié
 devait l’amener à enfreindre les présentes dispositions.
 2 L’employeur doit veiller à ce que le salarié observe les dispositions sur la durée du
+
 travail, de la conduite et du repos, tienne correctement les moyens de contrôle et les
 lui remette en temps voulu.
 3 L’employeur établira une liste comprenant les noms des conducteurs, leur adresse
+
 et leur date de naissance ainsi que, le cas échéant, le numéro du livret de travail.
-4 Les salariés ne seront pas rémunérés en fonction des distances parcourues, du volume des marchandises transportées ou d’autres prestations qui sont de nature à
+4 Les salariés ne seront pas rémunérés en fonction des distances parcourues, du vo-
+
+lume des marchandises transportées ou d’autres prestations qui sont de nature à
 compromettre la sécurité routière.
 
 10
@@ -647,10 +681,12 @@ Obligation de renseigner
 1 L’employeur et les conducteurs fourniront aux autorités d’exécution tous les ren-
 
 seignements nécessaires à l’application de la présente ordonnance et aux contrôles.
-2 L’employeur et les conducteurs indépendants permettront aux autorités d’exécution d’accéder à l’entreprise et de faire les investigations nécessaires.
-3 L’employeur et tout conducteur indépendant conserveront pendant un an, au siège
-de l’entreprise:
+2 L’employeur et les conducteurs indépendants permettront aux autorités d’exécution
 
+d’accéder à l’entreprise et de faire les investigations nécessaires.
+3 L’employeur et tout conducteur indépendant conserveront pendant un an, au siège
+
+de l’entreprise:
 a.
 
 les disques d’enregistrement du tachygraphe (art. 14);
@@ -671,18 +707,23 @@ s’il y a lieu, les décisions de dispense (art. 16, al. 6).
 4 Les succursales qui disposent des véhicules d’une manière autonome doivent con-
 
 server ces documents à leur siège.
-5 Sur demande, les documents seront présentés ou envoyés aux autorités d’exécution.
+5 Sur demande, les documents seront présentés ou envoyés aux autorités d’exécu-
 
-Section 5: Dispositions spéciales
+tion.
+
+Section 5
+
+Dispositions spéciales
+
 Art. 19
 
 Apprentis conducteurs de camions
 
-1 La durée du travail de l’apprenti conducteur de camions (art. 5, al. 2, OAC12) ne
+1 La durée du travail de l’apprenti conducteur de camions (art. 5, al. 2, OAC13) ne
 
 dépassera pas 9 heures par jour; le temps consacré aux cours professionnels obligatoires est réputé temps de travail. Le temps de travail doit être compris entre
-05.00 heures et 22.00 heures. La durée du repos quotidien selon l’art. 9, al. 1, ne
-doit pas être raccourcie.
+05.00 heures et 22.00 heures. La durée du repos quotidien selon l’art. 9, al. 1, ne doit
+pas être raccourcie.
 2 L’apprenti et l’instructeur sont soumis aux prescriptions en matière de contrôle
 
 énoncées à l’art. 15.
@@ -690,17 +731,18 @@ doit pas être raccourcie.
 
 de l’apprenti sur le disque d’enregistrement du tachygraphe.
 4 La course d’apprentissage est comptée comme temps de conduite, aussi bien pour
-l’instructeur que pour l’apprenti.
 
+l’instructeur que pour l’apprenti.
 Art. 20
 
 Conducteurs à titre accessoire
 
 1 Les conducteurs dont l’activité professionnelle n’est que partiellement soumise à la
 
-présente ordonnance (conducteurs à titre accessoire) n’ont pas le droit, dans l’ensemble de leur activité professionnelle, de dépasser les limites fixées dans la présente ordonnance.
+présente ordonnance (conducteurs à titre accessoire) n’ont pas le droit, dans l’ensemble de leur activité professionnelle, de dépasser les limites fixées dans la présente
+ordonnance.
 
-12
+13
 
 RS 741.51
 
@@ -711,11 +753,17 @@ RS 741.51
 Protection des travailleurs
 
 2 L’employeur qui engage des conducteurs à titre accessoire doit s’assurer que le
+
 salarié ne dépasse pas ces limites.
-3 Pour les conducteurs engagés à titre accessoire et qui, en dehors de cette occupation, n’exercent pas une autre activité lucrative en qualité de salariés, tels les agriculteurs, les étudiants, les ménagères, l’autorité d’exécution fixe un nombre d’heures
+3 Pour les conducteurs engagés à titre accessoire et qui, en dehors de cette occupa-
+
+tion, n’exercent pas une autre activité lucrative en qualité de salariés, tels les agriculteurs, les étudiants, les ménagères, l’autorité d’exécution fixe un nombre d’heures
 comme base de la durée du travail dans la mesure où l’exige l’activité qu’ils exercent à titre principal.
 
-Section 6: Dispositions et poursuite pénales
+Section 6
+
+Dispositions et poursuite pénales
+
 Art. 21
 
 Dispositions pénales
@@ -762,27 +810,31 @@ Poursuite pénale
 
 a été commise, le canton qui la constate est aussi compétent.
 2 La poursuite pénale doit être portée à la connaissance de l’autorité d’exécution du
+
 canton dans lequel le véhicule est immatriculé.
 
 12
 
 Ordonnance sur les chauffeurs - OTR 1
 
-822.221
+Section 7
 
-Section 7: Exécution
+Exécution
+
 Art. 23
 
 Tâches des cantons
 
+822.221
+
 1 Les cantons appliquent la présente ordonnance. Ils désignent les autorités compé-
 
 tentes pour l’exécution et présentent tous les deux ans un rapport à l’Office fédéral
-des routes13.
+des routes14.
 2 Les autorités d’exécution feront des contrôles sur la route et dans les entreprises.
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication14 (DETEC) en fixe le nombre minimal.
+communication15 (DETEC) en fixe le nombre minimal.
 3 Les contrôles d’entreprises seront effectués au siège social de l’entreprise ou dans
 
 ses succursales (art. 18, al. 4). Si le siège social de l’entreprise ne se trouve pas dans
@@ -800,11 +852,13 @@ Tâches de la Confédération
 1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication peut édicter des instructions générales pour l’application de la présente ordonnance.
-2 L’Office fédéral des routes peut autoriser dans des cas individuels, pour des rai-
+2 L’Office fédéral des routes peut autoriser dans des cas individuels, pour des raisons
+impérieuses, des dérogations à certaines dispositions.
 
-sons impérieuses, des dérogations à certaines dispositions.
+Section 8
 
-Section 8: Dispositions transitoires
+Dispositions transitoires
+
 Art. 25
 
 Tachygraphes hebdomadaires
@@ -816,14 +870,14 @@ sée qu’en trafic interne et cela jusqu’au 30 septembre 1998.
 
 semaine, avant que le conducteur ne reprenne son véhicule; le premier disque doit
 porter, à l’exception du lieu (let. b), les inscriptions mentionnées à l’art. 14, al. 4.
-13
-
 14
 
-Nouvelle expression selon l’art. 1er ch. 21 de l’O du 22 juin 1998, en vigueur depuis le
+15
+
+Nouvelle expression selon l’art. 1 ch. 21 de l’O du 22 juin 1998, en vigueur depuis le
 1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
 présent texte.
-Nouvelle expression selon l’art. 1er ch. 21 de l’O du 22 juin 1998, en vigueur depuis le
+Nouvelle expression selon l’art. 1 ch. 21 de l’O du 22 juin 1998, en vigueur depuis le
 1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
 présent texte.
 
@@ -846,10 +900,9 @@ Tachygraphe à l’usage des équipages multiples
 
 conducteurs ne peuvent encore être utilisés que jusqu’au 30 septembre 1998, pour
 des courses effectuées avec des équipages multiples.
-2 Lorsque l’équipage comprend
+2 Lorsque l’équipage comprend plusieurs conducteurs, les indications prévues à l’art.
 
-plusieurs conducteurs, les indications prévues à
-l’art. 14, al. 4, seront inscrites individuellement pour chaque conducteur; les disques
+14, al. 4, seront inscrites individuellement pour chaque conducteur; les disques
 d’enregistrement seront classés par véhicules.
 Art. 27
 
@@ -862,14 +915,16 @@ Art. 28
 Tachygraphes UE
 
 Pour les conducteurs des véhicules qui, à partir du 1er juillet 1995, sont équipés d’un
-nouveau tachygraphe selon l’art. 100, al. 2 , de l’ordonnance du 19 juin 199515 concernant les exigences techniques requises pour les véhicules routiers, les dispositions
-de la section 4 sur le contrôle s’appliquent dès la date du montage.
+nouveau tachygraphe selon l’art. 100, al. 2, de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers16, les dispositions de la section 4 sur le contrôle s’appliquent dès la date du montage.
 
-Section 9: Entrée en vigueur
+Section 9
+
+Entrée en vigueur
+
 Art. 29
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-15
+16
 
 14
 

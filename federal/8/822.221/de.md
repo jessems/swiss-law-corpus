@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Verordnung vom 19. Juni 1995 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen (Chauffeurverordnung, ARV 1)"
 short: "ARV 1"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20030401-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Motorfahrzeugführer und -führerinnen
 822.221
 
 (Chauffeurverordnung, ARV 1)
-vom 19. Juni 1995 (Stand am 22. Oktober 2002)
+vom 19. Juni 1995 (Stand am 8. März 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 56 und 103 des Strassenverkehrsgesetzes
@@ -60,7 +60,6 @@ e.
 
 als Arbeitszeit gilt die Zeit, während der sich der Arbeitnehmer oder die
 Arbeitnehmerin zur Verfügung des Arbeitgebers zu halten hat; sie umfasst
-auch die blosse Präsenzzeit, die Arbeitspausen von weniger als 15 Minuten
 
 AS 1995 4031
 1
@@ -72,6 +71,7 @@ SR 741.01
 
 Arbeitnehmerschutz
 
+auch die blosse Präsenzzeit, die Arbeitspausen von weniger als 15 Minuten
 und bei Mehrfachbesatzung die Zeit des Mitfahrens; zur Arbeitszeit zählt
 ferner die Dauer jeder Erwerbstätigkeit bei einem anderen Arbeitgeber;
 f.
@@ -140,9 +140,8 @@ c.
 
 die von Müllabfuhr-, Kanalisations- und Hochwasserschutzdiensten, von
 Wasser-, Gas- und Elektrizitätswerken, von Strassenunterhaltsdiensten, von
-Telefon-, Telegraf- und Postsachenbeförderungsdiensten und von Radio
-oder Fernsehen eingesetzt werden, sowie Fahrzeugen, die zur Ortung von
-Radio- und Fernsehübertragungs- oder -empfangsanlagen verwendet werden;
+Telefon-, Telegraf- und Postsachenbeförderungsdiensten und von Radio oder
+Fernsehen eingesetzt werden, sowie Fahrzeugen, die zur Ortung von Radiound Fernsehübertragungs- oder -empfangsanlagen verwendet werden;
 
 Chauffeurverordnung
 
@@ -150,7 +149,7 @@ d.
 
 822.221
 
-die zum Personentransport im Linienverkehr dienen, sofern die Linienstrekke nicht mehr als 50 km beträgt;
+die zum Personentransport im Linienverkehr dienen, sofern die Linienstrecke nicht mehr als 50 km beträgt;
 
 e.
 
@@ -184,32 +183,27 @@ Rückgabe von Milchbehältern oder von Milcherzeugnissen für Futterzwecke
 an diese Betriebe verwendet werden;
 
 m. die bloss im werkinternen Verkehr eingesetzt werden und öffentliche Strassen nur mit behördlicher Bewilligung benützen dürfen (Art. 33 der Verkehrsversicherungsverordnung vom 20. Nov. 19592 und Art. 72 Abs. 1
-Bst. e der Verordnung vom 27. Okt. 19763 über die Zulassung von Personen
-und Fahrzeugen zum Strassenverkehr, VZV).
+Bst. e der V vom 27. Okt. 19763 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr, VZV).
 2 Im Binnenverkehr gilt diese Verordnung ferner nicht für Führer und Führerinnen,
+
 die ausschliesslich Fahrten mit folgenden Fahrzeugen oder Fahrzeugkombinationen
 ausführen:
-
 a.4 Motorwagen zum Personentransport mit nicht mehr als 16 Sitzplätzen ausser
 dem Führersitz;
+b.
+
+Fahrzeugkombinationen zum Sachentransport, sofern das Gesamtgewicht
+des Zugfahrzeugs 3,5 t und bei Sattelschleppern zudem das zulässige Gesamtgewicht des Zuges gemäss Fahrzeugausweis des Sattelschleppers 5 t
+nicht übersteigt;
+
+c.5 Verwaltungsfahrzeuge des Bundes (Art. 2 Abs. 1 der V vom 23. Febr. 20056
+über die Fahrzeuge des Bundes und ihre Führer und Führerinnen);
 
 2
 3
 4
 5
-
-b.
-
-Fahrzeugkombinationen zum Sachentransport, sofern das Gesamtgewicht
-des Zugfahrzeugs 3,5 t und bei Sattelschleppern zudem das zulässige
-Gesamtgewicht des Zuges gemäss Fahrzeugausweis des Sattelschleppers 5 t
-nicht übersteigt;
-
-c.
-
-Fahrzeuge der Bundesverwaltung (Art. 1 Abs. 1 Bst. a der Verordnung vom
-31. März 19715 über die Motorfahrzeuge des Bundes und ihrer Führer) im
-Verwaltungseinsatz;
+6
 
 d.
 
@@ -223,7 +217,9 @@ SR 741.31
 SR 741.51
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3324).
-SR 741.541
+Fassung gemäss Anhang Ziff. II 7 der V vom 23. Febr. 2005 über die Fahrzeuge des
+Bundes und ihre Führer und Führerinnen (SR 514.31).
+SR 514.31
 
 3
 
@@ -231,17 +227,17 @@ SR 741.541
 
 Arbeitnehmerschutz
 
-2bis Führer und Führerinnen, die Fahrzeuge nach Absatz 2 Buchstabe a für berufs-
-
-mässige Personentransporte einsetzen, unterstehen im Binnenverkehr der Verordnung vom 6. Mai 19816 über die Arbeits- und Ruhezeit der berufsmässigen Führer
-von leichten Personentransportfahrzeugen und schweren Personenwagen.7
+2bis Führer und Führerinnen, die Fahrzeuge nach Absatz 2 Buchstabe a für berufsmässige Personentransporte einsetzen, unterstehen im Binnenverkehr der Verordnung vom 6. Mai 19817 über die Arbeits- und Ruhezeit der berufsmässigen Führer
+von leichten Personentransportfahrzeugen und schweren Personenwagen.8
 3 Im Binnenverkehr gilt die Verordnung nicht für Führer und Führerinnen, die dem
 
-Arbeitszeitgesetz vom 8. Oktober 19718 unterstehen und nur Transporte ausführen,
+Arbeitszeitgesetz vom 8. Oktober 19719 unterstehen und nur Transporte ausführen,
 die von diesem Gesetz erfasst werden. Werden zusätzlich andere Transporte ausgeführt, müssen sie für ihre gesamte berufliche Tätigkeit die Arbeits-, Lenk- und
 Ruhezeitvorschriften der Artikel 5–12 beachten und die Kontrollmittel nach den
 Artikeln 14–16 führen.
-4 Im Binnenverkehr gilt die Verordnung nicht für Führer und Führerinnen, die ausschliesslich Transporte mit landwirtschaftlichen Traktoren ausführen.9
+4 Im Binnenverkehr gilt die Verordnung nicht für Führer und Führerinnen, die aus-
+
+schliesslich Transporte mit landwirtschaftlichen Traktoren ausführen.10
 
 3. Abschnitt: Lenkzeiten, Arbeitszeiten, Pausen, Ruhezeiten
 Art. 5
@@ -271,10 +267,10 @@ Wöchentliche Höchstarbeitszeit
 
 beträgt 46 Stunden.
 
-6
 7
 8
 9
+10
 
 4
 
@@ -290,8 +286,8 @@ Chauffeurverordnung
 
 2 Wird ein Fahrzeug von mehr als einer Person gelenkt, die sich an mindestens drei
 
-Tagen der Woche als Mitfahrer und Führer ablösen (Mehrfachbesatzung), so darf
-die wöchentliche Höchstarbeitszeit 53 Stunden betragen.
+Tagen der Woche als Mitfahrer und Führer ablösen (Mehrfachbesatzung), so darf die
+wöchentliche Höchstarbeitszeit 53 Stunden betragen.
 Art. 7
 
 Überzeitarbeit
@@ -307,19 +303,19 @@ wöchentliche Höchstarbeitszeit (Art. 6) darf durch Überzeitarbeit um
 
 Arbeitgeber dies der Vollzugsbehörde vierteljährlich, und zwar innerhalb 14 Tagen
 nach Quartalsende.
-3 Die Überzeitarbeit kann durch einen Lohnzuschlag nach Obligationenrecht10 oder
-
+3 Die Überzeitarbeit kann durch einen Lohnzuschlag nach Obligationenrecht11 oder
 durch Freizeit von gleicher Dauer ausgeglichen werden. Ein solcher Ausgleich ist
 innert dreier Monate vorzunehmen, sofern Arbeitgeber und Arbeitnehmer oder
 Arbeitnehmerin nicht einen längeren Zeitraum schriftlich vereinbaren; dieser Zeitraum darf in keinem Fall länger als zwölf Monate sein.
+
 Art. 8
 
 Pausen
 
 1 Der Führer oder die Führerin hat nach einer Lenkzeit von 41/2 Stunden eine Pause
 
-von mindestens 45 Minuten einzulegen. Diese Pause entfällt, sofern direkt
-anschliessend eine tägliche oder wöchentliche Ruhezeit begonnen wird.
+von mindestens 45 Minuten einzulegen. Diese Pause entfällt, sofern direkt anschliessend eine tägliche oder wöchentliche Ruhezeit begonnen wird.
+
 2 Die Pause nach Absatz 1 kann in Pausen von je mindestens 15 Minuten unterteilt
 
 werden, die in die Lenkzeit oder unmittelbar nach dieser so einzufügen sind, dass
@@ -328,9 +324,11 @@ Absatz 1 eingehalten ist.
 
 keine berufliche Tätigkeit ausüben; gestattet ist jedoch das Mitfahren bei Mehrfachbesatzung und das Begleiten des Fahrzeugs bei kombinierten Transporten auf der
 Fähre oder dem Zug.
-4 Arbeitnehmer und Arbeitnehmerinnen haben nach einer Arbeitszeit von 51/2 Stunden eine zusammenhängende Arbeitspause von mindestens 1 Stunde einzulegen.
-Wenn die Pause vor Ablauf von 51/2 Stunden begonnen wird, genügen 30
-zusammenhängende Minuten.
+4 Arbeitnehmer und Arbeitnehmerinnen haben nach einer Arbeitszeit von 51/2 Stun-
+
+den eine zusammenhängende Arbeitspause von mindestens 1 Stunde einzulegen.
+Wenn die Pause vor Ablauf von 51/2 Stunden begonnen wird, genügen 30 zusammenhängende Minuten.
+
 5 Eine nach Absatz 1 eingelegte Pause gilt nicht als tägliche Ruhezeit.
 
 Art. 9
@@ -341,7 +339,7 @@ Tägliche Ruhezeit
 
 eine tägliche Ruhezeit von mindestens 11 zusammenhängenden Stunden einhalten.
 
-10
+11
 
 SR 220
 
@@ -361,8 +359,10 @@ in zwei oder drei Zeitabschnitte unterteilt werden, sofern ein Abschnitt mindest
 zusammenhängende Stunden und die tägliche Ruhezeit insgesamt mindestens
 12 Stunden beträgt.
 4 Wird ein Fahrzeug von mehr als einer Person gelenkt, die sich als Mitfahrer und
+
 Führer ablösen (Mehrfachbesatzung), muss jede von ihnen innerhalb jeden Zeitraums von 30 Stunden eine tägliche Ruhezeit von mindestens 8 zusammenhängenden Stunden einhalten.
 5 Die tägliche Ruhezeit kann im Fahrzeug verbracht werden, sofern das Fahrzeug
+
 abgestellt und mit einer Schlafkabine ausgerüstet ist.
 6 Jede als Ausgleich für eine Verkürzung der täglichen Ruhezeit nachgeholte Ruhe-
 
@@ -422,12 +422,9 @@ Führerin oder am Standort des Fahrzeugs auf eine Mindestdauer von 36 zusammenh�
 
 zugleichen, die vor Ende der auf die betreffende Woche folgenden dritten Woche zu
 beziehen ist.
-4 Eine wöchentliche Ruhezeit,
+4 Eine wöchentliche Ruhezeit, die in einer Woche beginnt und in die folgende Wo-
 
-die in einer Woche beginnt und in die folgende
-Woche hineinreicht, kann der einen oder anderen der beiden Wochen zugerechnet
-werden.
-
+che hineinreicht, kann der einen oder anderen der beiden Wochen zugerechnet werden.
 5 Der Führer oder die Führerin eines Fahrzeugs zum Personentransport kann, ausge-
 
 nommen im internationalen Linienverkehr (Art. 5 Abs. 3 Satz 3), die wöchentliche
@@ -436,8 +433,9 @@ Ruhezeit beziehen müsste, und sie an die wöchentliche Ruhezeit dieser zweiten
 Woche hinzufügen.
 6 Jede als Ausgleich für eine Verkürzung der wöchentlichen Ruhezeit nachgeholte
 
-Ruhezeit muss mit einer anderen mindestens achtstündigen Ruhezeit verbunden
-sein. Sie ist dem Führer oder der Führerin auf dessen oder deren Antrag hin an seinem oder ihrem Wohnort oder am Standort des Fahrzeugs zu gewähren.
+Ruhezeit muss mit einer anderen mindestens achtstündigen Ruhezeit verbunden sein.
+Sie ist dem Führer oder der Führerin auf dessen oder deren Antrag hin an seinem
+oder ihrem Wohnort oder am Standort des Fahrzeugs zu gewähren.
 Art. 12
 
 Abweichungen in Notfällen
@@ -459,8 +457,7 @@ Zur Kontrolle der Einhaltung der Lenkzeiten, Arbeitszeiten, Pausen und Ruhezeite
 (Art. 5–11) dienen namentlich:
 a.
 
-die Aufzeichnungen des Fahrtschreibers und die Eintragungen auf den
-Fahrtschreiber-Einlageblättern;
+die Aufzeichnungen des Fahrtschreibers und die Eintragungen auf den Fahrtschreiber-Einlageblättern;
 
 b.
 
@@ -477,7 +474,6 @@ die Eintragungen in der Aufstellung über die Arbeits-, Lenk- und Ruhezeit.
 7
 
 822.221
-
 Art. 14
 
 Arbeitnehmerschutz
@@ -520,7 +516,8 @@ Kilometerstand und das Total der gefahrenen Kilometer;
 
 d.
 
-bei einem Fahrzeugwechsel während des Tages: den Kilometerstand des vorherigen und des neuen Fahrzeugs;
+bei einem Fahrzeugwechsel während des Tages: den Kilometerstand des
+vorherigen und des neuen Fahrzeugs;
 
 e.
 
@@ -528,8 +525,9 @@ gegebenenfalls die Zeit des Fahrzeugwechsels.
 
 5 Bei einer Betriebsstörung oder bei einem mangelhaften Funktionieren des Fahrt-
 
-schreibers hat der Führer oder die Führerin, sofern die entsprechenden Angaben
-über die Arbeits-, Lenk- und Ruhezeiten nicht mehr einwandfrei aufgezeichnet werden, diese auf dem Einlageblatt oder auf einem besonderen, dem Einlageblatt beizufügenden Blatt zu vermerken.
+schreibers hat der Führer oder die Führerin, sofern die entsprechenden Angaben über
+die Arbeits-, Lenk- und Ruhezeiten nicht mehr einwandfrei aufgezeichnet werden,
+diese auf dem Einlageblatt oder auf einem besonderen, dem Einlageblatt beizufügenden Blatt zu vermerken.
 6 Der Führer oder die Führerin muss der Vollzugsbehörde jederzeit die in der lau-
 
 fenden Woche benützten Einlageblätter sowie das Einlageblatt des letzten Tages der
@@ -537,9 +535,9 @@ vorangegangenen Woche, an dem er oder sie ein Fahrzeug geführt hat, vorweisen
 können; die nicht mehr gebrauchten Einlageblätter sind dem Arbeitgeber zur Aufbewahrung (Art. 18 Abs. 3) abzugeben.
 7 Der Führer oder die Führerin muss auf dem Fahrzeug genügend leere Einlage-
 
-blätter mitführen, die für das betreffende Gerät zugelassen sind. Er oder sie darf keine beschmutzten oder beschädigten Einlageblätter verwenden und muss sie sachgemäss schützen. Wird ein Einlageblatt, das bereits Aufzeichnungen aufweist,
+blätter mitführen, die für das betreffende Gerät zugelassen sind. Er oder sie darf
+keine beschmutzten oder beschädigten Einlageblätter verwenden und muss sie sachgemäss schützen. Wird ein Einlageblatt, das bereits Aufzeichnungen aufweist,
 beschädigt, ist dieses dem ersatzweise verwendeten Einlageblatt beizufügen.
-
 8
 
 Chauffeurverordnung
@@ -547,9 +545,9 @@ Chauffeurverordnung
 822.221
 
 8 Der Arbeitgeber hat dem Arbeitnehmer oder der Arbeitnehmerin die Einlageblätter
+
 unentgeltlich zur Verfügung zu stellen und ihnen auf Verlangen eine Kopie der
 benützten Blätter auszuhändigen.
-
 Art. 15
 
 Arbeitsbuch
@@ -572,8 +570,7 @@ Arbeitsbuch ist persönlich und nicht übertragbar.
 3 Der Arbeitgeber hat das Arbeitsbuch bei der Vollzugsbehörde zu beziehen und
 
 dem Arbeitnehmer oder der Arbeitnehmerin unentgeltlich abzugeben. Es ist dem
-Arbeitgeber zurückzugeben, wenn alle Blätter ausgefüllt sind oder wenn das
-Arbeitsverhältnis beendigt ist.
+Arbeitgeber zurückzugeben, wenn alle Blätter ausgefüllt sind oder wenn das Arbeitsverhältnis beendigt ist.
 4 Spätestens am ersten Arbeitstag der folgenden Woche, bei Fahrten im Ausland
 
 nach der Rückkehr in die Schweiz, muss der Arbeitnehmer oder die Arbeitnehmerin
@@ -655,8 +652,9 @@ rin die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit einhält, die Kontro
 3 Der Arbeitgeber führt ein Verzeichnis, in dem die Namen der Führer und Führe-
 
 rinnen, deren Adresse, Geburtsdatum und allfällige Arbeitsbuch-Nummer eingetragen sind.
-4 Der Lohn von Arbeitnehmern und Arbeitnehmerinnen darf nicht nach der zurückgelegten Fahrstrecke, der beförderten Gütermenge oder andern die Verkehrssicherheit beeinträchtigenden Leistungen berechnet werden.
+4 Der Lohn von Arbeitnehmern und Arbeitnehmerinnen darf nicht nach der zurück-
 
+gelegten Fahrstrecke, der beförderten Gütermenge oder andern die Verkehrssicherheit beeinträchtigenden Leistungen berechnet werden.
 Art. 18
 
 Auskunftspflicht
@@ -696,10 +694,9 @@ d.
 
 allfällige Befreiungsverfügungen (Art. 16 Abs. 6).
 
-4 Zweigniederlassungen,
+4 Zweigniederlassungen, die Fahrzeuge selbständig einsetzen, bewahren diese Do-
 
-die Fahrzeuge selbständig einsetzen, bewahren diese
-Dokumente an ihrem Sitz auf.
+kumente an ihrem Sitz auf.
 5 Die Dokumente sind der Vollzugsbehörde auf Verlangen vorzuweisen oder einzu-
 
 senden.
@@ -711,12 +708,13 @@ Lastwagenführer-Lehrlinge
 
 1 Die
 
-Arbeitszeit des Lastwagenführer-Lehrlings (Art. 5 Abs. 2 VZV11) darf
-9 Stunden je Tag nicht übersteigen; der obligatorische Schulunterricht gilt als
-Arbeitszeit. Die Arbeitszeit muss in die Zeit von 05.00 Uhr bis 22.00 Uhr fallen. Die
+Arbeitszeit des Lastwagenführer-Lehrlings (Art. 5 Abs. 2 VZV12) darf
+9 Stunden je Tag nicht übersteigen; der obligatorische Schulunterricht gilt als Arbeitszeit. Die Arbeitszeit muss in die Zeit von 05.00 Uhr bis 22.00 Uhr fallen. Die
 tägliche Ruhezeit nach Artikel 9 Absatz 1 darf nicht verkürzt werden.
 
-2 Lehrling, Ausbilder und Ausbilderin unterliegen den Kontrollvorschriften nach
+2 Lehrling,
+
+Ausbilder und Ausbilderin unterliegen den Kontrollvorschriften nach
 
 Artikel 15.
 3 Bei Lernfahrten trägt der Ausbilder oder die Ausbilderin auf dem Einlageblatt des
@@ -742,7 +740,7 @@ vergewissern, dass der Arbeitnehmer oder die Arbeitnehmerin diese Grenzen nicht
 ihrer Tätigkeit als Führer oder Führerin keine Erwerbstätigkeit als Arbeitnehmer
 oder Arbeitnehmerinnen ausüben, wie Landwirte, Studenten, Hausfrauen, eine
 
-11
+12
 
 SR 741.51
 
@@ -763,8 +761,8 @@ Strafbestimmungen
 
 (Art. 5–11) verletzt, wird mit Haft oder mit Busse bestraft.
 2 Mit Haft oder Busse wird bestraft, wer die Kontrollbestimmungen (Art. 14–18)
-verletzt, insbesondere wer:
 
+verletzt, insbesondere wer:
 a.
 
 die Kontrollmittel (Art. 13) nicht oder nicht vorschriftsgemäss führt;
@@ -780,8 +778,7 @@ oder in der Aufstellung über die Arbeits-, Lenk- und Ruhezeit, wahrheitswidrige
 
 d.
 
-die Vollzugsbehörde in ihrer Kontrolltätigkeit behindert, den Zutritt zum
-Betrieb, die Herausgabe der Kontrolldokumente oder die notwendigen Auskünfte verweigert oder ihr wahrheitswidrige Angaben erteilt.
+die Vollzugsbehörde in ihrer Kontrolltätigkeit behindert, den Zutritt zum Betrieb, die Herausgabe der Kontrolldokumente oder die notwendigen Auskünfte verweigert oder ihr wahrheitswidrige Angaben erteilt.
 
 3 Wer die nach den Sonderbestimmungen (Art. 19–20) bestehenden Pflichten oder
 
@@ -799,6 +796,7 @@ Strafverfolgung
 
 handlung begangen wurde, ist auch der Kanton zuständig, der sie feststellt.
 2 Die Vollzugsbehörde des Kantons, in dem das Fahrzeug immatrikuliert ist, wird
+
 über die Strafverfolgung unterrichtet.
 
 12
@@ -814,11 +812,11 @@ Aufgaben der Kantone
 
 1 Die Kantone vollziehen diese Verordnung. Sie bezeichnen die für den Vollzug
 
-zuständigen Behörden und erstatten dem Bundesamt für Strassen12 alle zwei Jahre
+zuständigen Behörden und erstatten dem Bundesamt für Strassen13 alle zwei Jahre
 Bericht.
 2 Die Vollzugsbehörde führt auf der Strasse und in den Betrieben Kontrollen durch.
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation13 bestimmt deren Mindestanzahl.
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation14 bestimmt deren Mindestanzahl.
 3 Die Betriebskontrollen werden am Geschäftssitz des Betriebs oder in deren Zweig-
 
 niederlassungen (Art. 18 Abs. 4) durchgeführt. Liegt der Geschäftssitz des Betriebs
@@ -827,8 +825,9 @@ nicht in dem Kanton, wo das Fahrzeug immatrikuliert ist, orientiert der Immatrik
 
 Geschäftssitz oder eine Zweigniederlassung haben. Sie führt eine Liste der jedem
 Betrieb abgegebenen Arbeitsbücher.
-5 Die Vollzugsbehörde ist verpflichtet, Anzeigen wegen Nichtbefolgung der Verordnung zu prüfen und, falls sie begründet sind, die notwendigen Massnahmen zu treffen.
+5 Die Vollzugsbehörde ist verpflichtet, Anzeigen wegen Nichtbefolgung der Verord-
 
+nung zu prüfen und, falls sie begründet sind, die notwendigen Massnahmen zu treffen.
 Art. 24
 
 Aufgaben des Bundes
@@ -849,13 +848,13 @@ Wochen-Fahrtschreiber
 
 Benützung von Wochenbündeln in Wochen-Fahrtschreibern ist bis zum
 30. September 1998 im Binnenverkehr gestattet.
+
 2 Das vollständige Bündel ist am ersten Tag der Woche vor der Übernahme des
 
-Fahrzeugs einzulegen; auf dem ersten Blatt sind die Angaben nach Artikel 14
-Absatz 4 mit Ausnahme des Ortes (Bst. b) einzutragen.
+Fahrzeugs einzulegen; auf dem ersten Blatt sind die Angaben nach Artikel 14 Absatz 4 mit Ausnahme des Ortes (Bst. b) einzutragen.
 
-12
 13
+14
 
 Ausdruck gemäss Art. 1 Ziff. 21 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
 (AS 1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -899,7 +898,7 @@ Art. 28
 EU-Fahrtschreiber
 
 Für Führer und Führerinnen von Fahrzeugen, die ab 1. Juli 1995 mit einem neuen
-Fahrtschreiber nach Artikel 100 Absatz 2 der Verordnung vom 19. Juni 199514 über
+Fahrtschreiber nach Artikel 100 Absatz 2 der Verordnung vom 19. Juni 199515 über
 die technischen Anforderungen an Strassenfahrzeuge ausgerüstet sind, gelten die
 Kontrollbestimmungen von Abschnitt 4 ab Einbaudatum.
 
@@ -907,7 +906,7 @@ Kontrollbestimmungen von Abschnitt 4 ab Einbaudatum.
 Art. 29
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-14
+15
 
 14
 
