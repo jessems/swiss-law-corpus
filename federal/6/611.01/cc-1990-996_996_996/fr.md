@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/996_996_996"
 title: "Ordonnance du 11 juin 1990 sur les finances de la Confédération (OFC)"
 short: "OFC"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20000401-fr-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20010201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,8 +16,7 @@ sur les finances de la Confédération
 611.01
 
 (OFC)
-
-du 11 juin 1990 (Etat le 16 mai 2000)
+du 11 juin 1990 (Etat le 13 février 2001)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 6 octobre 19891 sur les finances de la Confédération (LFC),
@@ -260,7 +259,7 @@ aucun rendement ou un rendement très faible, ainsi que les avances à rembourse
 
 4
 
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Phrase introduite par le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
 
 611.01
@@ -277,14 +276,22 @@ Art. 14
 legs ou donations) assorties de conditions strictes ou de lourdes charges.6
 2 Pour les libéralités qui ne ressortissent pas au Département fédéral des finances ou
 
-qui sont réglées par une autre loi, la décision appartient:7
-a.8 A l’Administration des finances, lorsqu’il s’agit d’espèces, de titres ou d’immeubles;
+qui sont réglées par une autre loi, la décision appartient:
+a.
+
+à l’Administration des finances, lorsqu’il s’agit d’espèces ou de titres;
+
 b.
 
-Dans les autres cas, au département dont relève la libéralité en vertu des tâches qui sont les siennes; le département peut déléguer cette compétence aux
-services qui lui sont subordonnés.
+à l’Office fédéral des constructions et de la logistique, lorsqu’il s’agit
+d’immeubles;
 
-3 ...9
+c.
+
+dans les autres cas, au département dont relève la libéralité en vertu des tâches qui sont les siennes; le département peut déléguer cette compétence aux
+services qui lui sont subordonnés.7
+
+3 ...8
 4 Lorsqu’il s’agit d’une libéralité pure et simple ou que l’affectation prévue ne peut
 plus être réalisée, l’organe compétent statue sur l’utilisation des fonds.
 
@@ -305,20 +312,13 @@ cable aux demandes budgétaires.
 6
 
 7
-
 8
 
-9
-
 Nouvelle teneur selon le ch. I 42 de l’O du 26 juin 1996 sur l’attribution de nouvelles
 compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août
 1996 (RO 1996 2243).
-Nouvelle teneur selon le ch. I 42 de l’O du 26 juin 1996 sur l’attribution de nouvelles
-compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août
-1996 (RO 1996 2243).
-Nouvelle teneur selon le ch. I 42 de l’O du 26 juin 1996 sur l’attribution de nouvelles
-compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août
-1996 (RO 1996 2243).
+Nouvelle teneur selon l'art. 33 ch. 2 de l'O du 11 déc. 2000 sur l'organisation du
+Département fédéral des finances, en vigueur depuis le 1er fév. 2001 (RS 172.215.1).
 Abrogé par le ch. I 42 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
 de décision dans l’administration fédérale (RO 1996 2243).
 
@@ -492,7 +492,7 @@ Crédits budgétaires et paiements de biens meubles
 
 1 Les crédits budgétaires destinés à l’acquisition de biens meubles dont le prix uni-
 
-taire dépasse 100 000 francs figurent en règle générale dans les dépenses d’investissements.10 L’Administration des finances peut, d’entente avec le Contrôle des finances, édicter des dérogations quant aux limites des investissements engages pour certaines dépenses.
+taire dépasse 100 000 francs figurent en règle générale dans les dépenses d’investissements.9 L’Administration des finances peut, d’entente avec le Contrôle des finances, édicter des dérogations quant aux limites des investissements engages pour certaines dépenses.
 2 Les paiements doivent être comptabilisés indépendamment du prix unitaire des
 biens, au débit de l’article pour lequel les fonds ont été accordés.
 
@@ -520,7 +520,7 @@ A l’établissement des perspectives budgétaires afférentes aux années subs�
 2 Les unités administratives évaluent les recettes et les dépenses consécutives à la
 
 planification des tâches qui sont les leurs.
-10
+9
 
 8
 
@@ -542,8 +542,8 @@ Coordination avec les Grandes lignes de la politique
 gouvernementale
 
 La Chancellerie fédérale et l’Administration des finances assurent conjointement la
-concordance et la synchronisation des Grandes lignes de la politique gouvernementale et du plan financier de la législature (art. 45bis, 3e al., de la loi sur les rapports
-entre les conseils11).
+concordance et la synchronisation des Grandes lignes de la politique gouvernementale et du plan financier de la législature (art. 45bis, 3e al., de la loi du 23 mars 1962
+sur les rapports entre les conseils10).
 
 Chapitre 5: Crédits d’engagement
 Art. 29
@@ -573,7 +573,7 @@ du crédit-cadre voté.
 d’accorder pendant l’exercice budgétaire certaines prestations financière jusqu’à
 concurrence du crédit voté.
 
-11
+10
 
 RS 171.11
 
@@ -591,9 +591,9 @@ Procédure et conditions requises
 
 d’un arrêté fédéral, soit dans le cadre du budget ou de ses suppléments. Les demandes de crédits d’ouvrage destinés à des immeubles ou à des constructions sont régies
 par l’arrêté fédéral du 6 octobre 1989 concernant les demandes de crédits d’ouvrage
-destinés à l’acquisition de biens-fonds ou à des constructions12, et par l’ordonnance
+destinés à l’acquisition de biens-fonds ou à des constructions11, et par l’ordonnance
 du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la
-Confédération13.14
+Confédération12.13
 2 A défaut de dispositions en la matière, l’Administration des finances détermine,
 après avoir entendu l’unité administrative concernée, si les conditions requises pour
 un crédit d’engagement sont réunies et elle décide de la procédure à suivre.
@@ -626,9 +626,9 @@ la dépense avant que le crédit additionnel ne soit ouvert. Il ne pourra se dis
 cet agrément qu’à titre exceptionnel et dans les cas d’extrême urgence, à savoir lorsque l’engagement de la dépense ne peut attendre la décision de la Délégation des finances. Le Conseil fédéral requerra ultérieurement, suivant la procédure ordinaire,
 l’approbation des Chambres fédérales.
 
+11
 12
 13
-14
 
 10
 
@@ -685,7 +685,7 @@ Service des paiements
 de la Confédération. L’Administration des finances peut accorder des dérogations.
 2 Les ordres de paiement, signés par l’Administration des finances, doivent être mu-
 
-nis d’une double signature. Ceux qui proviennent des offices au bénéfice d’une dérogation de l’Administration des finances seront également munis de deux signatures; toutefois, une seule suffit pour les ordres émanant des représentations étrangères.15
+nis d’une double signature. Ceux qui proviennent des offices au bénéfice d’une dérogation de l’Administration des finances seront également munis de deux signatures; toutefois, une seule suffit pour les ordres émanant des représentations étrangères.14
 Art. 36
 
 Comptabilité de la Confédération
@@ -697,7 +697,7 @@ la comptabilité en partie double.
 
 l’Administration des finances.
 
-15
+14
 
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
 
@@ -717,19 +717,19 @@ Comptabilité des unités administratives
 
 1 Les unités administratives regroupent au moins une fois par mois les pièces comp-
 
-tables pour chaque article et pour chaque compte séparément en vue d’établir les ordonnances qu’elles transmettent à l’Administration des finances.16
+tables pour chaque article et pour chaque compte séparément en vue d’établir les ordonnances qu’elles transmettent à l’Administration des finances.15
 2 Le Contrôle des finances vérifie les ordonnances par échantillonnage avant leur
 
 paiement et leur comptabilisation par l’Administration des finances. Il indique les
 articles de dépenses et les comptes du bilan, ainsi que les délais dans lesquels les
-unités administratives doivent lui retourner les pièces comptables.17
+unités administratives doivent lui retourner les pièces comptables.16
 3 Les unités administratives tiennent leur comptabilité sur la base des ordonnances
 de paiement ainsi que des avis et pièces comptables selon le système de l’enregistrement direct.
 4 Les unités administratives conservent en règle générale comptabilités et pièces
 comptables pendant cinq ans. Cette durée de conservation s’étend à six ans pour les
 unités administratives dont les prestations sont assujetties à la taxe sur la valeur
 ajoutée. Celles qui sont autorisées à donner directement des ordres de paiement à la
-poste et aux banques doivent conserver les documents y relatifs durant dix ans.18
+poste et aux banques doivent conserver les documents y relatifs durant dix ans.17
 
 Art. 38
 
@@ -744,24 +744,24 @@ de l’exactitude des pièces comptables.
 peut viser lui-même les pièces comptables relatives aux paiements qui doivent lui
 être faits.
 3 La signature électronique est valable. L’Administration des finances édicte, en accord avec l’Unité de stratégie informatique de la Confédération et le Contrôle des
-finances, des instructions sur les exigences techniques requises.19
+finances, des instructions sur les exigences techniques requises.18
 4 Les noms et signatures des fonctionnaires compétents au sens du présent article
 
-doivent être communiqués à l’administration des finances.20
+doivent être communiqués à l’administration des finances.19
 
+15
 16
 17
 18
 19
-20
 
 12
 
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
-Nouvelle teneur selon le ch. II 13 de l'annexe à l'O du 23 fév. 2000 sur l'informatique
-dans l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
+Nouvelle teneur selon le ch. II 13 de l’annexe à l’O du 23 fév. 2000 sur l’informatique
+dans l’administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
 
 611.01
@@ -854,7 +854,7 @@ Obligations cotées, libellées en francs, de débiteurs suisses, ainsi que d’
 5 L’Administration des finances édicte des instructions sur les exigences formelles
 afférentes à la constitution et à la gestion des sûretés.
 
-Art. 43a21
+Art. 43a20
 
 Prise en charge du risque et règlement du sinistre
 (art. 34, 1er al., LFC)
@@ -881,7 +881,7 @@ le règlement financier de dommages matériels et pécuniaires.
 
 3 Le Conseil des EPF édicte les instructions pertinentes pour le domaine des EPF et
 
-ses établissements.22
+ses établissements.21
 Art. 44
 
 Service central d’encaissement
@@ -892,13 +892,14 @@ biens.
 2 Lorsque la mise en demeure reste sans effet, l’unité administrative charge le Service central d’encaissement de recouvrer la créance en lui remettant à cet effet l’ensemble du dossier.
 3 L’Administration des finances édicte les instructions requises et décide de l’amortissement des créances irrécouvrables et des actes de défaut de biens.
 
+20
 21
-22
 
 14
 
 Introduit par le ch. I de l’O du 25 nov. 1996 (RO 1996 3043).
-Introduit par l'art. 32 ch. 1 de l'O du 6 déc. 1999 sur le domaine des EPF (RS 414.110.3).
+Introduit par l’art. 32 ch. 1 de l’O du 6 déc. 1999 sur le domaine des EPF (RS
+414.110.3).
 
 611.01
 
@@ -925,7 +926,7 @@ Collecte et rémunération des fonds
 
 cés auprès de la Confédération, à moins qu’ils ne soient fixés par voie législative,
 réglementaire ou contractuelle. Elle tient compte, ce faisant, de l’état du marché ainsi que de la nature et de la durée des avoirs.
-Art. 46a23
+Art. 46a22
 
 Prêts et avances à des entreprises et à des établissements de la Confédération
 (art. 35, 2e al., LFC)
@@ -957,7 +958,7 @@ trimoine financier. Les autres prêts et avances alloués à des entreprises et 
 pour l’octroi des prêts et avances à long terme sont encore remplies.
 4 Elle édicte les instructions ad hoc.
 
-23
+22
 
 Introduit par le ch. I de l’O du 25 nov. 1996 (RO 1996 3043).
 
@@ -1037,10 +1038,10 @@ Ordonnance
 
 4 Les fonds placés à l’étranger ne sauraient excéder en moyenne 30 pour cent de la
 totalité des placements. Cette limite peut être dépassée dans des cas particuliers en
-rapport avec des mesures visant à couvrir des risques de change.24
+rapport avec des mesures visant à couvrir des risques de change.23
 
 Chapitre 7: ...
-Art. 51 et 5225
+Art. 51 et 5224
 
 Chapitre 8: Dispositions finales
 Art. 53
@@ -1052,7 +1053,7 @@ Art. 54
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 15 janvier 198626 sur les finances de la Confédération est abrogée.
+L’ordonnance du 15 janvier 198625 sur les finances de la Confédération est abrogée.
 Art. 55
 
 Disposition transitoire et entrée en vigueur
@@ -1060,16 +1061,16 @@ Disposition transitoire et entrée en vigueur
 1 Le compte d’Etat 1990 sera établi selon l’ancien droit.
 2 La présente ordonnance entre en vigueur le 1er juillet 1990.
 
-Disposition finale de la modification du 27 juin 199527
+Disposition finale de la modification du 27 juin 199526
 La délimitation des dépenses d’investissement s’opérera, pour le budget 1996 et
 pour le compte d’Etat 1996, selon les dispositions actuelles de l’article 26,
-1er alinéa.28
+1er alinéa.27
 
+23
 24
 25
 26
 27
-28
 
 Phrase introduite par le ch. I de l’O du 25 nov. 1996 (RO 1996 3043).
 Abrogés par le ch. 4 de l’annexe à l’O du 13 janv. 1993 sur le domaine des EPF
