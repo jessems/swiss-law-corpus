@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20050101-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Aus-, Ein- und Durchfuhr zivil und militärisch
 verwendbarer Güter sowie besonderer militärischer Güter
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 21. Dezember 2004)
+vom 25. Juni 1997 (Stand am 1. Februar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -323,7 +323,6 @@ Verweigerung der Generalausfuhrbewilligung
 19
 20
 21
-22
 
 a.
 
@@ -334,12 +333,11 @@ b.
 die natürliche oder juristische Person oder deren Organe in den zwei Jahren
 vor der Einreichung des Gesuches rechtskräftig verurteilt worden sind
 wegen Widerhandlungen gegen:
-1. das Güterkontrollgesetz vom 13. Dezember 199618;
-2. Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes
+1. das Güterkontrollgesetz vom 13. Dezember 1996;
+2.18 Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes
 vom 13. Dezember 199619, des Bundesgesetzes vom 25. Juni 198220
-über aussenwirtschaftliche Massnahmen oder des Atomgesetzes vom
-23. Dezember 195921; oder
-3. ...22
+über aussenwirtschaftliche Massnahmen oder des Kernenergiegesetzes
+vom 21. März 200321; oder
 
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
@@ -349,17 +347,20 @@ Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
 (AS 1999 2471).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
-SR 946.202
+Fassung gemäss Anhang 7 Ziff. 4 der Kernenergieverordnung vom 10. Dez. 2004,
+in Kraft seit 1. Febr. 2005 (SR 732.11).
 SR 514.51
 SR 946.201
-SR 732.0
-Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 349).
+SR 732.1
 
 5
 
 946.202.1
+3.
 
 Aussenhandel
+
+...22
 
 2 Die OGB oder die AGB wird gegebenenfalls für eine Dauer von einem Jahr ver-
 
@@ -378,6 +379,7 @@ Ausnahmen von der Ausfuhrbewilligungspflicht
 
 1 Keine Ausfuhrbewilligung ist erforderlich für:
 
+22
 23
 24
 
@@ -424,12 +426,7 @@ Jagd- und Sportwaffen mit dazugehöriger Munition von Personen, die diese
 glaubhaft für die Jagd, den Schiess- oder Kampfsport im Ausland benötigen,
 falls dieselben Waffen anschliessend wieder in die Schweiz eingeführt werden;
 
-i.
-
-Jagd- und Sportwaffen mit dazugehöriger Munition von Personen, die diese
-glaubhaft für die Jagd, den Schiess- oder Kampfsport im Inland benötigt
-haben, wenn dieselben Waffen anschliessend wieder ausgeführt werden;
-
+Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 349).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
@@ -437,9 +434,15 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 
 Güterkontrollverordnung
 
-j.
-
 946.202.1
+
+i.
+
+Jagd- und Sportwaffen mit dazugehöriger Munition von Personen, die diese
+glaubhaft für die Jagd, den Schiess- oder Kampfsport im Inland benötigt
+haben, wenn dieselben Waffen anschliessend wieder ausgeführt werden;
+
+j.
 
 Güter der Anhänge 2, 3 und 5, die an den ursprünglichen Lieferanten
 zurückgeschickt werden, sofern sie keine technologische Aufwertung erfahren haben.
@@ -478,17 +481,11 @@ Gesuche um ausserordentliche Generalausfuhrbewilligungen entscheidet das seco im
 Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements für
 auswärtige Angelegenheiten, des Eidgenössischen Departementes für Verteidigung,
 Bevölkerungsschutz und Sport28 und des Eidgenössischen Departementes für
-Umwelt, Verkehr, Energie und Kommunikation29 sowie nach Anhörung des Eidgenössischen Justiz- und Polizeidepartementes.
-2 Kommt
-
-keine Einigung zustande, entscheidet auf Antrag des Eidgenössischen
-Volkswirtschaftsdepartementes der Bundesrat.
 
 25
 26
 27
 28
-29
 
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
@@ -497,14 +494,19 @@ Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 7
 
 946.202.1
-Art. 17
 
 Aussenhandel
+
+Umwelt, Verkehr, Energie und Kommunikation29 sowie nach Anhörung des Eidgenössischen Justiz- und Polizeidepartementes.
+2 Kommt
+
+keine Einigung zustande, entscheidet auf Antrag des Eidgenössischen
+Volkswirtschaftsdepartementes der Bundesrat.
+Art. 17
 
 Zuzug von Experten zur technischen Beratung
 
@@ -535,7 +537,23 @@ diese zusammen mit dem Abfertigungsantrag dem Abfertigungszollamt zur
 Löschung beziehungsweise dem Kontrollzollamt zur Begutachtung vorzulegen.
 Handelt es sich um eine Generalausfuhrbewilligung, so muss auf der Zolldeklaration
 die Nummer der Bewilligung (OGB Nr. bzw. AGB Nr.) angebracht werden:
+
+29
+30
+31
+
+8
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+SR 311.0
+
+Güterkontrollverordnung
+
 Art. 20
+
+946.202.1
 
 Nachweis der bewilligungsfreien Ausfuhr
 
@@ -547,25 +565,7 @@ mern 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (nur die Tarifnummer
 2 Auf Verlangen des seco muss mit entsprechenden Unterlagen jederzeit nachgewie-
 
 sen werden, dass der Export zu Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der zollamtlichen Abfertigung.
-30
-31
-32
-33
-
-8
-
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-SR 311.0
-SR 632.10 Anhang
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-
-Güterkontrollverordnung
-
 Art. 21
-
-946.202.1
 
 Aufbewahrung der Unterlagen
 
@@ -586,11 +586,8 @@ a.
 
 dies vom Lieferstaat der Güter ausdrücklich verlangt wird; und
 
-b.35
-
-der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
+b.35 der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
 niedergelassen ist.
-
 2 Es kann die Ausstellung von Einfuhrzertifikaten von der Vorlage von Nachweisen
 
 über die beabsichtigte Einfuhr (Bestellkopien, usw.) sowie über die Endverwendung
@@ -598,7 +595,26 @@ der Güter abhängig machen.
 3 Es überwacht die Einfuhr von Gütern, für die es ein Einfuhrzertifikat ausgestellt
 
 hat.
+
+32
+33
+34
+35
+
+SR 632.10 Anhang
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
+(AS 1999 2471).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+
+9
+
+946.202.1
 Art. 23
+
+Aussenhandel
 
 Auflagen
 
@@ -623,20 +639,6 @@ Schweiz eingeführt, ist das Einfuhrzertifikat dem seco zurückzugeben.
 wird nur ein Teil der gemeldeten Güter eingeführt, so muss dies der Importeur vor
 dem Ablauf der Frist zur Einfuhr der Güter dem seco schriftlich melden.
 
-34
-35
-
-Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
-(AS 1999 2471).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-
-9
-
-946.202.1
-
-Aussenhandel
-
 2. Abschnitt: Durchfuhr
 Art. 25
 
@@ -660,20 +662,10 @@ ist beim Eintritt der Güter in das schweizerische Zollgebiet zu erbringen. In b
 ten internationalen Kontrollmassnahmen widerspricht, so verbietet das seco die
 Durchfuhr.
 5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem Zollager.
-6 Die Absätze 1–3 finden keine Anwendung auf Flugreisende, die in der Schweiz
-
-zwischenlanden und die für den persönlichen Gebrauch im Reisegepäck Hand- und
-Faustfeuerwaffen, Bestandteile und Zubehör sowie Munition und Munitionsbestandteile dazu mitführen, sofern die mitgeführten Güter den Transitbereich des
-Flughafens nicht verlassen. Dies gilt sinngemäss auch für voraus- oder nachgesandtes Reisegepäck.39
-7 Die Absätze 1–3 finden keine Anwendung auf staatlich beauftragte Sicherheits-
-
-begleiter bei offiziellen, angemeldeten Durchreisen, wenn sie ihre Waffen mit dazugehöriger Munition durchführen.40
 
 36
 37
 38
-39
-40
 
 10
 
@@ -683,14 +675,19 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
 
 Güterkontrollverordnung
 
 946.202.1
+
+6 Die Absätze 1–3 finden keine Anwendung auf Flugreisende, die in der Schweiz
+
+zwischenlanden und die für den persönlichen Gebrauch im Reisegepäck Hand- und
+Faustfeuerwaffen, Bestandteile und Zubehör sowie Munition und Munitionsbestandteile dazu mitführen, sofern die mitgeführten Güter den Transitbereich des
+Flughafens nicht verlassen. Dies gilt sinngemäss auch für voraus- oder nachgesandtes Reisegepäck.39
+7 Die Absätze 1–3 finden keine Anwendung auf staatlich beauftragte Sicherheits-
+
+begleiter bei offiziellen, angemeldeten Durchreisen, wenn sie ihre Waffen mit dazugehöriger Munition durchführen.40
 
 4. Kapitel: Kontrolle und Verwaltungsmassnahmen
 Art. 26
@@ -711,10 +708,8 @@ so geändert haben, dass die Voraussetzung für die Verweigerung nach Artikel 6 
 11 erfüllt sind.
 2 Wer die an die Bewilligungen und Einfuhrzertifikate geknüpften Bedingungen und
 
-Auflagen oder die gestützt auf das Güterkontrollgesetz vom 13. Dezember 199642
-erlassenen Vorschriften oder Verfügungen nicht einhält, dem kann das seco die
-erteilten Ausfuhrbewilligungen und Einfuhrzertifikate entziehen, nicht verlängern
-beziehungsweise erneuern oder für eine bestimmte Zeit weitere Ausfuhrbewilligungen und Einfuhrzertifikate verweigern.
+Auflagen oder die gestützt auf das Güterkontrollgesetz vom 13. Dezember 1996 erlassenen Vorschriften oder Verfügungen nicht einhält, dem kann das seco die erteilten Ausfuhrbewilligungen und Einfuhrzertifikate entziehen, nicht verlängern beziehungsweise erneuern oder für eine bestimmte Zeit weitere Ausfuhrbewilligungen
+und Einfuhrzertifikate verweigern.
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
@@ -722,56 +717,51 @@ Art. 28
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-41
-42
-43
-44
-45
-46
-47
-
 a.
 
-die Verordnung vom 12. Februar 199243 über die Aus- und Durchfuhr von
+39
+40
+41
+42
+
+die Verordnung vom 12. Februar 199242 über die Aus- und Durchfuhr von
 Waren und Technologien im Bereich der ABC-Waffen und Raketen;
-
-b.
-
-die Verordnung vom 7. März 198344 über den Warenverkehr mit dem Ausland;
-
-c.
-
-die Verordnung vom 7. März 198345 über die Überwachung der Einfuhr;
-
-d.
-
-die Verordnung des EMD vom 20. November 199146 über die Bezeichnung
-bewilligungspflichtiger chemischer Substanzen; und
-
-e.
-
-die Verordnung des EMD vom 28. Juni 199347 über die bewilligungspflichtigen biologischen Agenzien.
-
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
-SR 946.202
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
 [AS 1992 409, 1994 1328 Art. 13 Ziff. 2, 1995 5654, 1997 506]
-[AS 1983 358, 1991 32]
-[AS 1983 361, 1994 1328 Art. 13 Ziff. 1, 1995 5650]
-[AS 1992 213, 1997 17 Art. 38 Ziff. 1]
-[AS 1993 2268]
 
 11
 
 946.202.1
-Art. 2948
 
 Aussenhandel
 
+b.
+
+die Verordnung vom 7. März 198343 über den Warenverkehr mit dem Ausland;
+
+c.
+
+die Verordnung vom 7. März 198344 über die Überwachung der Einfuhr;
+
+d.
+
+die Verordnung des EMD vom 20. November 199145 über die Bezeichnung
+bewilligungspflichtiger chemischer Substanzen; und
+
+e.
+
+die Verordnung des EMD vom 28. Juni 199346 über die bewilligungspflichtigen biologischen Agenzien.
+
+Art. 2947
+
 Änderung bisherigen Rechts
 
-Die Atomverordnung vom 18. Januar 198449 wird wie folgt geändert:
+Die Atomverordnung vom 18. Januar 198448 wird wie folgt geändert:
 Art. 12 und 15 Abs. 1 Bst. b
 Aufgehoben
 Art. 16 Abs. 1 Bst. c
@@ -784,22 +774,32 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1997 in Kraft.
 
+43
+44
+45
+46
+47
 48
-49
 
 12
 
+[AS 1983 358, 1991 32]
+[AS 1983 361, 1994 1328 Art. 13 Ziff. 1, 1995 5650]
+[AS 1992 213, 1997 17 Art. 38 Ziff. 1]
+[AS 1993 2268]
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
-SR 732.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+[AS 1984 209, 1987 546 1484, 1991 1450, 1993 901 Anhang Ziff. 10, 1994 140, 1995
+4959, 1996 2243 Ziff. I 65, 1997 2128, 2002 349 Ziff. I Art. 29. AS 2005 601 Art. 80
+Ziff. 3].
 
 Güterkontrollverordnung
 
 946.202.1
-Anhänge 1–350
+Anhänge 1–349
 (Art. 3 Abs. 1)
 
-50
+49
 
 Der Text der Anhänge 1–3 wird in der AS nicht veröffentlicht. Die Anhänge sind
 im Internet (www.seco.admin.ch [Aussenwirtschaft]) abrufbar. Ein Separatdruck der
@@ -814,7 +814,7 @@ AS 2004 5109).
 
 Aussenhandel
 
-Anhang 451
+Anhang 450
 (Art. 8 und 13)
 
 Liste der Länder nach den Artikeln 8 und 13
@@ -847,7 +847,7 @@ Türkei
 Ungarn
 Vereinigte Staaten von Amerika
 
-51
+50
 
 14
 
@@ -857,29 +857,29 @@ Fassung gemäss Ziff. I der V des EVD vom 1. Dez. 2004, in Kraft seit 1. Jan. 20
 Güterkontrollverordnung
 
 946.202.1
-Anhang 552
+Anhang 551
 (Art. 3 Abs. 1)
 
 Güter, die nicht international abgestimmten Ausfuhrkontrollen
 unterliegen
 
+51
 52
 53
-54
-55
 
 1.
 
 Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition oder
-Munitionsbestandteile nach dem Waffengesetz vom 20. Juni 199753, die
-nicht der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht
-erfasst werden. Ausgenommen sind im nichtgewerbsmässigen Verkehr Dolche und Messer nach Artikel 7 Absatz 2 der Waffenverordnung vom
-21. September 199854.
+Munitionsbestandteile nach dem Waffengesetz vom 20. Juni 1997, die nicht
+der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht erfasst
+werden. Ausgenommen sind im nichtgewerbsmässigen Verkehr Dolche und
+Messer nach Artikel 7 Absatz 2 der Waffenverordnung vom 21. September
+199852.
 
 2.
 
 Sprengmittel und Schiesspulver nach dem Sprengstoffgesetz vom 25. März
-197755, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
+197753, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
 den Anhängen 2 und 3 erfasst werden.
 
 3.
@@ -890,7 +890,6 @@ besonders konstruierte Bestandteile hierfür.
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
-SR 514.54
 SR 514.541
 SR 941.41
 
