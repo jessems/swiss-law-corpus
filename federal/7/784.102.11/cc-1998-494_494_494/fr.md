@@ -4,8 +4,8 @@ sr: "784.102.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/494_494_494"
 title: "Ordonnance de l'Office fédéral de la communication du 9 décembre 1997 sur la gestion des fréquences et les concessions de radiocommunication"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de radiocommunication
 
 784.102.11
 
-du 9 décembre 1997 (Etat le 30 décembre 2003)
+du 9 décembre 1997 (Etat le 14 décembre 2004)
 
 L’Office fédéral de la communication,
 vu les art. 3, al. 2, 8, al. 2, 11, 22, 25, 33, 36, al. 2, et 37, al. 1, de l’ordonnance
@@ -78,8 +78,10 @@ valeur de champ (valeur maximale)
 
 En principe jusqu’à 1 GHz:
 En principe au-delà de 1 GHz:
-6.765 – 6.795 MHz
-7.400 – 8.800 MHz
+6.765 –
+6.795 MHz
+7.400 –
+8.800 MHz
 13.553 – 13.567 MHz
 26.957 – 27.283 MHz
 40.660 – 40.700 MHz
@@ -120,7 +122,8 @@ c.
 
 les installations utilisées dans la gamme de fréquences prévue à cet effet
 avec les puissances correspondantes servant à l’identification des véhicules,
-des conteneurs et autres, à la surveillance des locaux, à la mesure de la vitesse ainsi qu’aux systèmes télématiques pour le transport et le trafic routiers;
+des conteneurs et autres, à la surveillance des locaux, à la mesure de la
+vitesse ainsi qu’aux systèmes télématiques pour le transport et le trafic routiers;
 
 d.
 
@@ -142,9 +145,9 @@ Gamme de fréquences
 Puissance maximale (valeur globale) ou
 valeur du champ (valeur maximale)
 
-2400 – 2483.5 MHz
-5150 – 5350 MHz
-17.1 – 17.3 GHz
+2400–2483.5 MHz
+5150–5350 MHz
+17.1–17.3 GHz
 
 100 mW EIRP
 200 mW EIRP
@@ -221,13 +224,11 @@ Art. 3
 
 Identification des émetteurs et des récepteurs
 
-1
+1 Le concessionnaire doit compléter au moyen d’un numéro ou d’un autre complé-
 
-Le concessionnaire doit compléter au moyen d’un numéro ou d’un autre complément le code d’identification ou d’appel déterminé dans la concession pour chaque
+ment le code d’identification ou d’appel déterminé dans la concession pour chaque
 émetteur ou récepteur participant aux radiocommunications.
-2
-
-Il doit émettre le code d’identification ou d’appel au moment où la liaison est établie, puis toutes les dix minutes.
+2 Il doit émettre le code d’identification ou d’appel au moment où la liaison est établie, puis toutes les dix minutes.
 
 8
 9
@@ -254,7 +255,8 @@ sur le Rhin ou d’un aéronef
 1 Toute personne qui veut utiliser, à bord d’un navire, une installation de radiocom-
 
 munication soumise aux dispositions de la Convention internationale du 1er novembre 1974 pour la sauvegarde de la vie humaine en mer11 (SOLAS; Safety of Life at
-Sea), doit être titulaire de l’un des certificats de capacité suivants, établi selon le règlement international des radiocommunications du 21 décembre 195912:
+Sea), doit être titulaire de l’un des certificats de capacité suivants, établi selon le
+règlement international des radiocommunications du 21 décembre 195912:
 a.
 
 le certificat d’électronicien en radiocommunications de 1re classe;
@@ -289,13 +291,14 @@ Certificate);
 c.
 
 le certificat restreint d’opérateur pour la navigation de plaisance (Short
-Range Certificate). 14
+Range Certificate).14
 
 3 Toute personne qui veut utiliser une installation de radiocommunication sur une
 
 embarcation destinée à la navigation de plaisance qui n’est pas équipée du système
 mondial de détresse et de sécurité en mer SMDSM (Global Maritime Distress and
-Safety System) doit être titulaire d’un des certificats de capacité suivants, établi selon le règlement international des radiocommunications du 21 décembre 1959:
+Safety System) doit être titulaire d’un des certificats de capacité suivants, établi
+selon le règlement international des radiocommunications du 21 décembre 1959:
 
 10
 11
@@ -332,9 +335,9 @@ d.
 
 le certificat restreint de radiotéléphoniste du service maritime mobile (valable à bord d’un yacht). 15
 
-4
+4 Toute personne qui veut utiliser une installation radiotéléphonique à bord d’un
+bateau naviguant sur le Rhin doit être titulaire de l’un des certificats de capacité suivants:
 
-Toute personne qui veut utiliser une installation radiotéléphonique à bord d’un bateau naviguant sur le Rhin doit être titulaire de l’un des certificats de capacité suivants:
 a.
 
 un des certificats mentionnés aux al. 1, 2 ou 3;
@@ -369,7 +372,8 @@ le règlement international des radiocommunications du 21 décembre 195921.
 sur le Rhin est régie par le règlement international des radiocommunications,
 l’arrangement régional relatif aux radiocommunications de la navigation intérieure22
 et le manuel des radiocommunications de la navigation intérieure23.
-3 L’utilisation d’installations de radiocommunication aériennes est régie par le règlement international des radiocommunications, les prescriptions de l’Organisation
+3 L’utilisation d’installations de radiocommunication aériennes est régie par le
+règlement international des radiocommunications, les prescriptions de l’Organisation
 de l’aviation civile internationale (OACI)24 et la Publication suisse d’information
 aéronautique (AIP)25.
 
@@ -393,7 +397,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 30
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 nov. 2001 (RO 2001 3392).
 RS 0.784.403
 Non publié au RO.
-Disponible auprès de l’éditeur Binnenschiffahrts-Verlag G.m.b.H., Dammstrasse 15-17,
+Disponible auprès de l’éditeur Binnenschiffahrts-Verlag G.m.b.H., Dammstrasse 15–17,
 D-47119 Duisburg 13.
 Disponibles auprès de l’Office fédéral de l’aviation civile, Maulbeerstrasse 9,
 3003 Berne.
@@ -408,15 +412,14 @@ Télécommunications
 
 Canal de coordination
 
-1
+1 Le canal de coordination (canal K) sert à transmettre des messages visant à coor-
 
-Le canal de coordination (canal K) sert à transmettre des messages visant à coordonner l’intervention des organismes d’assistance en cas de sinistres ou d’accidents.
-2
+donner l’intervention des organismes d’assistance en cas de sinistres ou d’accidents.
+2 Aucun de ces organismes n’a le droit d’utiliser le canal K pour échanger des mes-
 
-Aucun de ces organismes n’a le droit d’utiliser le canal K pour échanger des messages à usage interne.
-3
+sages à usage interne.
+3 Lors d’exercices sur le canal K, le terme «exercice» ou «contrôle de liaison» doit
 
-Lors d’exercices sur le canal K, le terme «exercice» ou «contrôle de liaison» doit
 accompagner chaque appel. Si, au cours d’un exercice, un organisme perturbe le trafic des radiocommunications d’un autre organisme d’assistance, il doit cesser immédiatement ses communications radio.
 
 Section 3
@@ -517,14 +520,14 @@ de radioamateur 1 ou 2:
 28,000 – 29,700 MHz
 144,000 – 146,000 MHz
 75,500 – 76,000 GHzd
-435,000 – 438,000 MHza
 76,000 – 77,500 GHza
+435,000 – 438,000 MHza
 1,260 – 1,270 GHza, c
 77,500 – 78,000 GHz
-78,000 – 81,000 GHza
 2,400 – 2,450 GHzb
-5,650 – 5,670 GHzb, c
+78,000 – 81,000 GHza
 134,000 – 136,000 GHz
+5,650 – 5,670 GHzb, c
 10,450 – 10,500 GHza
 136,000 – 141,000 GHza
 24,000 – 24,050 GHz
@@ -553,9 +556,8 @@ Attribution primaire jusqu’en 2006.
 
 Adjonctions à l’indicatif d’appel
 
-1
+1 Le concessionnaire qui exploite une installation de radiocommunication mobile à
 
-Le concessionnaire qui exploite une installation de radiocommunication mobile à
 bord d’un véhicule routier, d’un aéronef, d’un bateau servant à la navigation intérieure, d’un navire ou à un autre emplacement peut assortir son indicatif d’appel de
 l’une des adjonctions suivantes:
 
@@ -591,13 +593,11 @@ autre emplacement
 «/AM»
 «/P»
 
-2
-Le concessionnaire peut utiliser d’autres adjonctions, si elles sont nécessaires à
+2 Le concessionnaire peut utiliser d’autres adjonctions, si elles sont nécessaires à
 l’exploitation et séparées de l’indicatif d’appel par un trait d’union ou une barre
 oblique.
-3
+3 Le concessionnaire qui exploite son installation de radiocommunication dans la
 
-Le concessionnaire qui exploite son installation de radiocommunication dans la
 Principauté de Liechtenstein doit faire précéder son indicatif d’appel de l’adjonction
 «HB0/» (HB zéro barre oblique).27
 
@@ -608,14 +608,12 @@ Art. 9
 
 Conditions spéciales
 
-1
+1 Celui qui veut obtenir une concession d’essai d’installations de radiocommunica-
 
-Celui qui veut obtenir une concession d’essai d’installations de radiocommunication et qui n’est pas lui-même le chef technique est tenu d’engager un chef technique
+tion et qui n’est pas lui-même le chef technique est tenu d’engager un chef technique
 pour la surveillance des essais.
+2 Sont reconnus comme chefs techniques:
 
-2
-
-Sont reconnus comme chefs techniques:
 a.
 
 les ingénieurs EPF, HES ou ETS diplômés en électrotechnique;
@@ -629,9 +627,9 @@ c.
 
 les physiciens diplômés d’une université suisse.
 
-3
+3 L’Office
 
-L’Office fédéral de la communication (office) peut, selon les cas, reconnaître
+fédéral de la communication (office) peut, selon les cas, reconnaître
 comme chefs techniques des personnes ayant acquis une formation équivalente.
 
 27
@@ -655,34 +653,26 @@ Art. 10
 
 Bandes de fréquences
 
-1
+1 Les radiocommunications à usage général disposent des fréquences de la bande des
 
-Les radiocommunications à usage général disposent des fréquences de la bande des
 27 MHz.
-2
-
-...29
+2 ...29
 
 Art. 11
 
 Utilisation des installations de radiocommunication
 
-1
+1 Dans la bande des 27 MHz, le concessionnaire peut utiliser une installation de
 
-Dans la bande des 27 MHz, le concessionnaire peut utiliser une installation de radiocommunication dotée en série d’une prise pour une antenne externe, avec une
+radiocommunication dotée en série d’une prise pour une antenne externe, avec une
 antenne quelconque prévue pour la bande de fréquences en question.30
+2 ...31
+3 Il n’a pas le droit d’utiliser un appareil permettant d’augmenter la puissance de
 
-2
-
-...31
-
-3
-
-Il n’a pas le droit d’utiliser un appareil permettant d’augmenter la puissance de
 rayonnement de l’antenne.
-4
-Il n’a pas le droit d’utiliser une installation de radiocommunication pour transmettre de la musique ou des programmes radiophoniques.
+4 Il n’a pas le droit d’utiliser une installation de radiocommunication pour transmet-
 
+tre de la musique ou des programmes radiophoniques.
 5 Lorsqu’une installation de radiocommunication est mise en place ou exploitée, le
 
 concessionnaire et les tiers autorisés en vertu de l’art. 19 OGC doivent se munir de
@@ -742,42 +732,32 @@ Télécommunications
 
 Inscription à l’examen
 
-1
+1 Celui qui veut passer l’examen doit s’inscrire par écrit à l’office. Il joindra à
 
-Celui qui veut passer l’examen doit s’inscrire par écrit à l’office. Il joindra à
 l’inscription la copie d’une pièce d’identité officielle et, pour le certificat de capacité
-au sens de l’article 12, 1er alinéa, lettres a à d, une photo d’identité.
-2
+au sens de l’art. 12, al. 1, let. a à d, une photo d’identité.
+2 Les attestations nécessaires doivent être jointes à une demande de dispense par-
 
-Les attestations nécessaires doivent être jointes à une demande de dispense partielle
-des examens.
+tielle des examens.
 Art. 1434
 
 Conditions d’admission
 
 1 Sont admis à l’examen les candidats qui ont acquitté les taxes d’examen.
+2 L’âge minimum requis pour s’inscrire à l’examen en vue d’obtenir le certificat de
 
-L’âge minimum requis pour s’inscrire à l’examen en vue d’obtenir le certificat de
 radiotéléphoniste OUC de la navigation intérieure est fixé à quinze ans.
 Art. 15
 
 Organisation des examens
 
-1
-
-Les examens se déroulent dans la langue officielle choisie par le candidat.
-
-2
-
-L’instance examinatrice fixe le lieu et l’heure des examens.
-
+1 Les examens se déroulent dans la langue officielle choisie par le candidat.
+2 L’instance examinatrice fixe le lieu et l’heure des examens.
 3 Les appareils ou les simulateurs nécessaires au déroulement des examens pratiques
 
 du certificat de capacité au sens de l’art. 12, al. 1, let. b et c, sont fournis par le candidat. Le type des appareils ou des simulateurs est indiqué avec exactitude lors de
 l’inscription.35
-4
-
-Les examens ne sont pas publics.
+4 Les examens ne sont pas publics.
 
 Art. 16
 
@@ -789,27 +769,22 @@ Art. 17
 
 Condition requise pour réussir l’examen
 
-1
+1 Le candidat a réussi l’examen s’il a obtenu un résultat suffisant dans chaque disci-
 
-Le candidat a réussi l’examen s’il a obtenu un résultat suffisant dans chaque discipline.
-2
-
-Un résultat est suffisant lorsque le candidat atteint au moins 70 points sur 100.
+pline.
+2 Un résultat est suffisant lorsque le candidat atteint au moins 70 points sur 100.
 
 Art. 18
 
 Examen complémentaire
 
-1
+1 Celui qui n’a pas réussi l’examen peut passer un examen complémentaire dans le
 
-Celui qui n’a pas réussi l’examen peut passer un examen complémentaire dans le
 délai d’un an. Il sera réexaminé dans les disciplines où il n’a pas obtenu un résultat
 suffisant.
-2
+2 Celui qui n’a pas réussi l’examen complémentaire peut répéter l’examen. Il sera
 
-Celui qui n’a pas réussi l’examen complémentaire peut répéter l’examen. Il sera
 réexaminé dans toutes les disciplines.
-
 34
 35
 
@@ -837,14 +812,13 @@ Perception des émoluments
 examen. Les émoluments doivent être versés à l’office au plus tard 8 jours avant
 l’examen.
 2 Les candidats qui ne se présentent pas à l’examen doivent acquitter l’émolument de
+
 base, à moins qu’ils ne se désistent par écrit au plus tard 8 jours avant l’examen.
 3 Les candidats qui sont exclus de l’examen ou qui le quittent prématurément n’ont
+
 pas droit au remboursement des émoluments.37
 
-Section 238
-
-...
-
+Section 238 ...
 Art. 21
 
 Section 3
@@ -854,9 +828,8 @@ Art. 22
 
 Examen pratique
 
-1
+1 L’examen dure 30 minutes.40 Le candidat doit y faire la preuve de connaissances
 
-L’examen dure 30 minutes.40 Le candidat doit y faire la preuve de connaissances
 approfondies dans l’utilisation:
 
 36
@@ -896,9 +869,9 @@ Introduit par le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 2122).
 
 Télécommunications
 
-2
+2 A condition que l’examen ait lieu dans le cadre d’un cours de formation correspon-
 
-A condition que l’examen ait lieu dans le cadre d’un cours de formation correspondant, les instructeurs peuvent être invités à y assister. Ils ont la possibilité de faire
+dant, les instructeurs peuvent être invités à y assister. Ils ont la possibilité de faire
 connaître leur appréciation quant au candidat; s’il existe une divergence dans
 l’appréciation, seule celle de l’instance examinatrice est déterminante.
 Art. 23
@@ -964,7 +937,7 @@ Dispense de certaines disciplines d’examen
 
 Les titulaires du certificat restreint de radiotéléphoniste du service maritime mobile
 (valable à bord de yachts) ne sont pas tenus de passer l’examen dans la branche
-«Règlements et dispositions» au sens de l’article 23, lettre a.
+«Règlements et dispositions» au sens de l’art. 23, let. a.
 
 Section 4
 Certificat général d’opérateur pour la navigation de plaisance
@@ -973,9 +946,9 @@ Art. 2548
 
 Examen pratique
 
-1 L’examen dure 40 minutes. Le candidat doit y faire la preuve de connaissances ap-
+1 L’examen dure 40 minutes. Le candidat doit y faire la preuve de connaissances
 
-profondies dans les domaines suivants:
+approfondies dans les domaines suivants:
 a.
 
 l’utilisation d’un poste de radiotéléphonie OUC avec DSC;
@@ -995,10 +968,11 @@ d.
 la procédure d’utilisation relative aux installations de radiocommunication
 par satellite.
 
-2 A condition que l’examen ait lieu dans le cadre d’un cours de formation correspondant, les instructeurs peuvent être invités à assister à l’examen. Ils ont la possibilité
+2 A condition que l’examen ait lieu dans le cadre d’un cours de formation correspon-
+
+dant, les instructeurs peuvent être invités à assister à l’examen. Ils ont la possibilité
 de faire connaître leur appréciation quant au candidat; s’il existe une divergence
 dans l’appréciation, seule celle de l’instance examinatrice est déterminante.
-
 Art. 2649
 
 Examen théorique
@@ -1067,7 +1041,7 @@ Dispense de certaines disciplines d’examen
 
 Les titulaires du certificat restreint de radiotéléphoniste du service maritime mobile
 (valable à bord de yachts) ne sont pas tenus de passer l’examen dans la branche
-«Règlements et dispositions» au sens de l’article 26, lettre a.
+«Règlements et dispositions» au sens de l’art. 26, let. a.
 Art. 2852
 
 Examen complémentaire
@@ -1075,9 +1049,9 @@ Examen complémentaire
 1 Les titulaires du certificat restreint d’opérateur en radiocommunications (Restricted
 
 Operators Certificate) doivent seulement passer un examen complémentaire pratique.
-2 L’examen dure 40 minutes. Le candidat doit y faire la preuve de connaissances ap-
+2 L’examen dure 40 minutes. Le candidat doit y faire la preuve de connaissances
+approfondies dans les domaines suivants:
 
-profondies dans les domaines suivants:
 a.
 
 51
@@ -1113,7 +1087,9 @@ le service maritime mobile par satellite.
 
 (Short Range Certificate) doivent seulement passer l’examen complémentaire prévu
 à l’al. 2 et l’examen prévu à l’art. 26, let. b.53
-3 A condition que l’examen ait lieu dans le cadre d’un cours de formation correspondant, les instructeurs peuvent être invités à assister à l’examen. Ils ont la possibilité
+3 A condition que l’examen ait lieu dans le cadre d’un cours de formation correspon-
+
+dant, les instructeurs peuvent être invités à assister à l’examen. Ils ont la possibilité
 de faire connaître leur appréciation quant au candidat; s’il existe une divergence
 dans l’appréciation, seule celle de l’instance examinatrice est déterminante.
 
@@ -1251,7 +1227,8 @@ mesure,
 2 Pour le certificat de radioamateur novice, la discipline «Principes fondamentaux de
 
 l’électrotechnique et de la radiotechnique» est examinée au moyen d’une série de
-questions moins complexes tirées des domaines figurant à l’art. 31, let. b. Les questions doivent être posées de telle sorte que les candidats puissent y répondre par déduction logique et ainsi prouver qu’ils ont compris la matière en question. A cela
+questions moins complexes tirées des domaines figurant à l’art. 31, let. b. Les questions doivent être posées de telle sorte que les candidats puissent y répondre par
+déduction logique et ainsi prouver qu’ils ont compris la matière en question. A cela
 s’ajoutent des calculs simples à effectuer dans cette discipline (durée 75 minutes).
 3 Les titulaires du certificat de radioamateur novice qui souhaitent acquérir le certifi-
 
@@ -1269,10 +1246,10 @@ Art. 34
 
 Dispense partielle de l’examen
 
-1
+1 Sont
 
-Sont dispensés de l’examen dans la discipline «Principes fondamentaux de
-l’électrotechnique et de la radiotechnique» au sens de l’article 31, lettre b:
+dispensés de l’examen dans la discipline «Principes fondamentaux de
+l’électrotechnique et de la radiotechnique» au sens de l’art. 31, let. b:
 a.
 
 les ingénieurs EPF, HES ou ETS diplômés en électrotechnique;
@@ -1302,9 +1279,7 @@ supérieur;
 g.62 les titulaires du certificat général d’opérateur en radiocommunications du
 service mobile maritime;
 h.63 les titulaires du certificat de radiotélégraphiste du service aéronautique.
-2
-
-et 3 ...64
+2 et 3 ...64
 
 Chapitre 4
 
@@ -1343,9 +1318,9 @@ Plan national d’attribution des fréquences66
 
 N’étant pas publié au RO, le texte de cette annexe n’est pas reproduit dans le présent
 recueil. Il peut être obtenu auprès de l’Office fédéral de la communication,
-rue de l’Avenir 44, case postale, 2501 Bienne (voir RO 2003 1826).
-Approuvé par la Commission fédérale de la communication le 19 mai 2003 et en vigueur
-depuis le 1er juillet 2003.
+rue de l’Avenir 44, case postale, 2501 Bienne (voir RO 2004 4973).
+Approuvé par la Commission fédérale de la communication le 16 nov. 2004 et en vigueur
+depuis le 1er janv. 2005.
 
 19
 
