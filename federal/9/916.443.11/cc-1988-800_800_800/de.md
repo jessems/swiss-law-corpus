@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/800_800_800"
 title: "Verordnung vom 20. April 1988 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV)"
 short: "EDAV"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/800_800_800/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-800_800_800-20030701-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/800_800_800/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-800_800_800-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Tierprodukten
 916.443.11
 
 (EDAV)
-vom 20. April 1988 (Stand am 17. Juni 2003)
+vom 20. April 1988 (Stand am 29. Juni 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 10 des Tierschutzgesetzes vom 9. März 19781,
@@ -178,13 +178,14 @@ e.
 
 das Schliessen einzelner Grenzstrecken für den Personen-, Tier- und Warenverkehr bei akuter Gefahr der Einschleppung gefährlicher Tierseuchen.
 
-3 Das Bundesamt errichtet und betreibt ein Datenübermittlungssystem, welches die
+3 Das Bundesamt errichtet und betreibt ein Dateninformations- und Übermittlungs-
 
-Verbindung mit dem ANIMO-Netz der Europäischen Gemeinschaft und mit der
-Tierverkehrdatenbank von Norwegen herstellt. Zugriff zum Datenübermittlungssystem haben das Bundesamt, die Kantonstierärzte, die Grenztierärzte, die Exportkontrolltierärzte und die amtlichen Tierärzte. Das ANIMO-Netz der Europäischen
-Gemeinschaft und die Tierverkehrdatenbank von Norwegen geben Auskunft über
+system, welches die Verbindung mit dem informatisierten System zum Verbund der
+Veterinärbehörden der Europäischen Gemeinschaft und Norwegens herstellt. Zugriff
+zum System haben das Bundesamt, die Kantonstierärzte, die Grenztierärzte, die
+Exportkontrolltierärzte und die amtlichen Tierärzte. Das System gibt Auskunft über
 die Herkunft, den Bestimmungsort, die Identifikation und den Gesundheitsstatus von
-Tieren.18
+Tieren und tierischen Erzeugnissen.18
 Art. 4
 
 Grenztierärztlicher Dienst
@@ -214,8 +215,8 @@ die Grenztierarzt-Gehilfen.
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
 SR 817.190
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
+Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 1411). Fassung gemäss Ziff. I
+der V vom 23. Juni 2004 (AS 2004 3113).
 
 3
 
@@ -227,9 +228,12 @@ Landwirtschaft
 
 schriebenen Kontrollen durch.
 3 Die grenztierärztlichen Organe unterstützen die kantonalen Vollzugsbehörden in
+
 ihrer amtlichen Tätigkeit.
 4 Den grenztierärztlichen Organen ist es untersagt, Gebühren zu beziehen.
-5 Die grenztierärztlichen Organe sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet.
+5 Die grenztierärztlichen Organe sind zur Verschwiegenheit über dienstliche Angele-
+
+genheiten verpflichtet.
 6 Für die grenztierärztlichen Organe im Nebenamt geht die Erfüllung der Amts-
 
 pflicht jeder anderen Tätigkeit vor. Sie sind verpflichtet, an den vom Bundesamt angeordneten Instruktionskursen teilzunehmen.
@@ -260,6 +264,7 @@ die Ausfuhr von Tieren.
 tierärzte vom Bundesamt entschädigt. Das Bundesamt stellt den Ausfuhrbetrieben
 Rechnung.
 4 Für die Leistungen nach Absatz 2 Buchstabe c stellen die Exportkontrolltierärzte
+
 den Tierhaltern Rechnung nach den Ansätzen der Verordnung vom 30. Oktober
 198521 über die Gebühren des Bundesamtes für Veterinärwesen.
 5 Die amtlichen Tierärzte nach Artikel 302 der Tierseuchenverordnung vom 27. Juni
@@ -306,14 +311,16 @@ Anlagen zum Aus- und Einladen der grenztierärztlich zu untersuchenden Sendungen
 einzurichten. Wo es die Verhältnisse erfordern, haben sie ferner Einrichtungen zum
 Anbinden und zur Pflege sowie eingefriedete Plätze und Räume zur Aufnahme von
 Tieren und zur sachgerechten Lagerung von verderblichen Waren zu erstellen.
+
 4 Rampenanlagen, Untersuchungsplätze und die Unterlagen von Rampengeleisen,
+
 wo Nutztiere grenztierärztlich untersucht werden, müssen einen wasserdichten,
 leicht zu reinigenden und gut desinfizierbaren Belag aufweisen.
 5 Auf den von der Oberzolldirektion im Einvernehmen mit dem Bundesamt für
+
 Zivilluftfahrt als Zollflugplätze anerkannten internationalen Flughäfen müssen die
 zuständigen Flughafenverwaltungen die Räume, Anlagen und Einrichtungen nach
 den Absätzen 2–4 zur Verfügung stellen.
-
 Art. 7
 
 Auskunftspflicht der Zollverwaltung
@@ -362,9 +369,10 @@ Bewilligungsbehörde
 1 Das Bundesamt erteilt die Bewilligungen, die nach dieser Verordnung für die Ein-,
 
 Durch- und Ausfuhr von Tieren und Waren vorgeschrieben sind.
-2 Das Bundesamt bestimmt, welche Bedingungen und Auflagen an die Bewilligungen für die Ein-, Durch- und Ausfuhr von Tieren und Waren geknüpft werden. Es
-regelt dabei namentlich die Abfassung der Zeugnisse, den Transport, die grenztierärztliche Untersuchung und die Quarantäne.
+2 Das Bundesamt bestimmt, welche Bedingungen und Auflagen an die Bewilligun-
 
+gen für die Ein-, Durch- und Ausfuhr von Tieren und Waren geknüpft werden. Es
+regelt dabei namentlich die Abfassung der Zeugnisse, den Transport, die grenztierärztliche Untersuchung und die Quarantäne.
 Art. 11
 
 Bewilligung
@@ -460,8 +468,8 @@ Aufgaben des Zollmeldepflichtigen
 Sendungen auspacken, bereitstellen und für die grenztierärztliche Untersuchung vorlegen sowie die erforderlichen Begleitdokumente bereithalten. Er muss sodann dafür
 sorgen, dass die untersuchten Sendungen wieder verpackt und verladen werden.
 2 Auf Verlangen der grenztierärztlichen Organe muss der Zollmeldepflichtige die
-zur Untersuchung notwendigen Hilfskräfte unentgeltlich zur Verfügung stellen.
 
+zur Untersuchung notwendigen Hilfskräfte unentgeltlich zur Verfügung stellen.
 Art. 16
 
 Grenztierärztliche Untersuchung
@@ -487,7 +495,6 @@ Art, Herkunft, Menge und Seuchengefahr sowie Gesundheitsrisiko für den
 Konsumenten von unterschiedlicher Intensität sein kann.
 
 4 Das Bundesamt kann Sachverständige beiziehen, wenn dies für die Untersuchung
-
 nötig ist.
 
 23
@@ -497,7 +504,6 @@ SR 453
 7
 
 916.443.11
-
 Art. 17
 
 Landwirtschaft
@@ -508,7 +514,9 @@ Probenerhebungen
 
 entschädigungslos Proben entnehmen und diese selbst untersuchen oder an eine dafür spezialisierte Untersuchungsstelle weiterleiten. Sie können ihren Entscheid bis
 zum Vorliegen des Untersuchungsbefundes aussetzen.
-2 Soweit diese Verordnung nichts Abweichendes vorschreibt, richtet sich das Erheben von Proben nach der Probenerhebungsverordnung vom 4. Juni 198424.
+2 Soweit diese Verordnung nichts Abweichendes vorschreibt, richtet sich das Erhe-
+
+ben von Proben nach der Probenerhebungsverordnung vom 4. Juni 198424.
 3 Bei Übersichtsuntersuchungen können die grenztierärztlichen Organe einen verein-
 
 fachten Erhebungsrapport erstellen und auf die Versiegelung der Proben verzichten,
@@ -574,13 +582,14 @@ Art. 20
 
 Freigabe unter Vorbehalt
 
-1 Der Grenztierarzt gibt die Sendung unter Vorbehalt frei, wenn sie nur unwesent-
+1 Der Grenztierarzt gibt die Sendung unter Vorbehalt frei, wenn sie nur unwesentlich
 
-lich vom vorschriftsgemässen Zustand abweicht.
-2 Er kann Sendungen, die er auf dem Amtsplatz nach Artikel 33 des Zollgesetzes26
+vom vorschriftsgemässen Zustand abweicht.
+2 Er kann Sendungen, die er auf dem Amtsplatz nach Artikel 33 des Zollgesetzes
 
-(Amtsplatz) nicht abschliessend beurteilen kann, unter Vorbehalt freigeben und den
-am Bestimmungsort zuständigen kantonalen Behörden zur Nachuntersuchung überweisen.
+vom 1. Oktober 192526 (Amtsplatz) nicht abschliessend beurteilen kann, unter
+Vorbehalt freigeben und den am Bestimmungsort zuständigen kantonalen Behörden
+zur Nachuntersuchung überweisen.
 Art. 21
 
 Rückweisung
@@ -644,22 +653,22 @@ b.
 
 herrenloses Gut;
 
-c.
-
-Tiere oder Waren, deren Einfuhr verboten ist und die nicht an den Absender
-zurückgesandt werden können.
 SR 631.0
 
 9
 
 916.443.11
+c.
 
 Landwirtschaft
 
-2 Tierische Abfälle werden zur Entsorgung in die vom Kanton bestimmte Sammel-
+Tiere oder Waren, deren Einfuhr verboten ist und die nicht an den Absender
+zurückgesandt werden können.
 
-stelle geliefert. Der Bund vergütet dem Kanton die Kosten der Entsorgung und stellt
-sie, soweit möglich, dem Zollmeldepflichtigen in Rechnung.27
+2 Tierische Nebenprodukte werden zur Entsorgung in die vom Kanton bestimmte
+
+Sammelstelle geliefert. Der Bund vergütet dem Kanton die Kosten der Entsorgung
+und stellt sie dem Zollmeldepflichtigen in Rechnung.27
 Art. 24
 
 Unterbringung
@@ -671,6 +680,7 @@ Grenztierarzt sorgen.
 2 Die einstweilige Wartung und Aufbewahrung beanstandeter Tiere und Waren vor
 der Zollabfertigung sowie deren Rücktransport, Schlachtung oder Entsorgung erfolgen auf Kosten des Zollmeldepflichtigen.28
 3 Ein allfälliger Erlös aus der Schlachtung oder Entsorgung geht nach Abzug der
+
 Verfahrenskosten an den Zollmeldepflichtigen.29 Es besteht kein Anspruch auf eine
 Entschädigung nach dem Tierseuchengesetz vom 1. Juli 1966.
 
@@ -680,53 +690,61 @@ Art. 25
 
 Einfuhrbewilligung
 
-1 Tiere nach Artikel 1 dürfen nur mit einer Bewilligung des Bundesamtes eingeführt
+1 Tiere nach Artikel 1 Ziffer 1 dürfen nur mit einer Bewilligung des Bundesamtes
 
-werden. Keine Bewilligung ist erforderlich für:
-a. 30 vorschriftsgemäss gegen Tollwut geimpfte Haushunde und Hauskatzen;
-b.
-
-Meereskrebse, Weichtiere und Stachelhäuter zu Speisezwecken;
-
-c.31 Aquarienfische, die nicht in Anhang 3 der Verordnung vom 24. November
-199332 zum Bundesgesetz über die Fischerei aufgeführt sind;
-d.33 domestizierte Tiere der Pferdegattung aus der Europäischen Gemeinschaft
-und aus Norwegen;
+eingeführt werden. Keine Bewilligung ist erforderlich für:
 
 27
 28
 29
 30
-31
-32
-33
 
 10
 
+a.
+
+folgende Tiere aus der Europäischen Gemeinschaft und aus Norwegen:
+1. domestizierte Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung sowie Hauskaninchen und für den Handel vorgesehenes
+Nutzgeflügel (Hühner, Truthühner, Perlhühner, Enten, Gänse, Wachteln, Tauben), ausgenommen Tiere, die zu exotischen Arten gehören,
+2. Fasane, Rebhühner und Straussenvögel, die für die Zucht, die Erzeugung von Fleisch oder Konsumeiern aufgezogen oder gehalten werden;
+
+b.
+
+Tiere, die für nach Artikel 297 Absatz 1 Buchstabe a der Tierseuchenverordnung vom 27. Juni 199530 anerkannte Einrichtungen wie Zoos und Versuchstierhaltungen bestimmt sind und aus anerkannten Einrichtungen in der
+Europäischen Gemeinschaft und Norwegen stammen;
+
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
 Fassung gemäss Art. 29 Ziff. 5 der V vom 3. Febr. 1993 über die Entsorgung tierischer
 Abfälle (SR 916.441.22).
 Fassung gemäss Art. 29 Ziff. 5 der V vom 3. Febr. 1993 über die Entsorgung tierischer
 Abfälle (SR 916.441.22).
-Fassung gemäss Art. 29 Ziff. 5 der V vom 3. Febr. 1993 über die Entsorgung tierischer
-Abfälle (SR 916.441.22).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Eingefügt durch Anhang 4 Ziff. 6 der V vom 24. Nov. 1993 zum Bundesgesetz über die
-Fischerei, in Kraft seit 1. Jan. 1994 (SR 923.01).
-SR 923.01
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
+SR 916.401
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
 
-e.34 Hauskaninchen, sofern die Sendung nicht mehr als drei Tiere umfasst;
-f.35 Mäuse, Ratten, Meerschweinchen und Goldhamster.
+c.
+
+vorschriftsgemäss gegen Tollwut geimpfte Haushunde und Hauskatzen, soweit sie nicht aus Ländern stammen, in denen urbane Tollwut vorkommt;
+
+d.
+
+Meereskrebse, Weichtiere und Stachelhäuter zu Speisezwecken;
+
+e.
+
+Aquarienfische und Fische zum Halten in Gartenbiotopen, die nicht in Anhang 3 der Verordnung vom 24. November 199331 zum Bundesgesetz über
+die Fischerei aufgeführt sind;
+
+f.
+
+Hauskaninchen in Sendungen von höchstens vier Tieren aus anderen Ländern als aus denen der Europäischen Gemeinschaft und aus Norwegen.32
+
 2 Das Bundesamt legt das Einfuhrgesuch dem am Bestimmungsort zuständigen Kan-
 
 tonstierarzt zum Bericht und Antrag vor, sofern eine Quarantäne oder eine Haltebewilligung nach der Tierschutzgesetzgebung vorgeschrieben ist. In allen anderen
-Fällen wird die Bewilligung dem Kantonstierarzt zur Kenntnisnahme zugestellt.36
+Fällen wird die Bewilligung dem Kantonstierarzt zur Kenntnisnahme zugestellt.33
 3 Das Bundesamt erteilt die Bewilligung, wenn:
 
 a.
@@ -741,15 +759,40 @@ c.
 
 der Kantonstierarzt bestätigt hat, dass die Anforderungen der Tierschutzgesetzgebung für die Haltung der Tiere nach Abschluss der Quarantäne erfüllt sind;
 
-d.37 bei Wildtieren zum Aussetzen die Tierschutz-, Artenschutz- und Jagdgesetzgebung das Aussetzen nicht ausschliesst und die Bewilligung der zuständigen Behörde für das Aussetzen vorliegt;
-e.38 bei Fischen, Rundmäulern und Süsswasserkrebsen das Bundesamt für Umwelt, Wald und Landschaft festgestellt hat, dass die Anforderungen von Artikel 6 des Bundesgesetzes vom 21. Juni 199139 über die Fischerei erfüllt
+d.34 bei Wildtieren zum Aussetzen die Tierschutz-, Artenschutz- und Jagdgesetzgebung das Aussetzen nicht ausschliesst und die Bewilligung der zuständigen Behörde für das Aussetzen vorliegt;
+e.35 bei Fischen, Rundmäulern und Süsswasserkrebsen das Bundesamt für Umwelt, Wald und Landschaft festgestellt hat, dass die Anforderungen von Artikel 6 des Bundesgesetzes vom 21. Juni 199136 über die Fischerei erfüllt
 sind.
+3bis Für Fische, Rundmäuler und Süsswasserkrebse aus der Europäischen Gemeinschaft und aus Norwegen prüft das Bundesamt das Gesuch ausschliesslich im Hinblick auf die Anforderungen der Fischereigesetzgebung.37
 4 Das Bundesamt kann die Verhältnisse im Ursprungsland von Sachverständigen
+
 überprüfen lassen und die Kosten den beteiligten Importeuren belasten (Art. 82).
 Ferner kann es aus Gründen des Tier- und Artenschutzes weitere Bedingungen und
 Auflagen an die Einfuhrbewilligung knüpfen.
+31
+32
+33
+34
+35
+36
+37
 
+SR 923.01
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Fassung gemäss Anhang 4 Ziff. 6 der V vom 24. Nov. 1993 zum Bundesgesetz über die
+Fischerei, in Kraft seit 1. Jan. 1994 (SR 923.01).
+SR 923.0
+Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+
+11
+
+916.443.11
 Art. 26
+
+Landwirtschaft
 
 Gesundheitszeugnis
 
@@ -759,33 +802,8 @@ von einem Gesundheitszeugnis begleitet sein. Dieses Zeugnis muss bestätigen
 (Art. 13 Abs. 1 Bst. e), dass:
 a.
 
-34
-35
-36
-37
-38
-39
-
 das Herkunftsgebiet, der Herkunftsbestand und die betreffende Sendung
 seuchenfrei sind;
-
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Fassung gemäss Anhang 4 Ziff. 6 der V vom 24. Nov. 1993 zum Bundesgesetz über die
-Fischerei, in Kraft seit 1. Jan. 1994 (SR 923.01).
-SR 923.0
-
-11
-
-916.443.11
-
-Landwirtschaft
 
 b.
 
@@ -806,73 +824,87 @@ sind.
 3 Für die Einfuhr lebender Tiere aus der Europäischen Gemeinschaft und aus Nor-
 
 wegen gelten die Bestimmungen nach Anlage 2 des Anhangs 11 des Abkommens. In
-den «Mitteilungen des Bundesamtes für Veterinärwesen»40 wird bekannt gegeben,
-welche Angaben die Zeugnisse enthalten müssen.41
-Art. 26a42
+den «Mitteilungen des Bundesamtes für Veterinärwesen»38 wird bekannt gegeben,
+welche Angaben die Zeugnisse enthalten müssen.39
+Art. 26a40
 
 Abstammungs- und Zuchtbescheinigung
 
 Alle Zuchttiere der Rinder-, Equiden-, Schweine-, Schaf- und Ziegengattung müssen
 bei der definitiven Einfuhr von einer Abstammungs- und Zuchtbescheinigung nach
-Artikel 20 der Tierzuchtverordnung vom 7. Dezember 199843 begleitet sein.
-Art. 27
+Artikel 20 der Tierzuchtverordnung vom 7. Dezember 199841 begleitet sein.
+Art. 2742
 
 Grenztierärztliche Untersuchung
 
-1 Grenztierärztlich untersucht werden:
+1 Tiere nach Artikel 1 Ziffer 1 müssen grenztierärztlich untersucht werden. Keine
 
-a.
+grenztierärztliche Untersuchung ist erforderlich:
 
-Tiere, für die eine Einfuhrbewilligung erforderlich ist;
-
-b.
-
-Meereskrebse, Weichtiere und Stachelhäuter (Art. 25 Abs. 1 Bst. b und 33),
-die zum Inverkehrbringen bestimmt sind;
-
-c.44 Haushunde und Hauskatzen, sofern sie:
-1. unbegleitet sind,
-2. in einer Sendung von mehr als drei Tieren definitiv eingeführt werden,
-oder
-3. aus einem Land stammen, in dem die urbane Tollwut vorkommt;
-d.
-
-... 45.
-
-1bis Der grenztierärztliche Dienst ist ermächtigt, auch andere Einfuhrsendungen mit
-
-Tieren zu kontrollieren.46
-2 Die Tiere sind für die grenztierärztliche Untersuchung wenn möglich auszuladen.
-
+38
+39
 40
 41
 42
-43
-44
-45
-46
 
 12
+
+a.
+
+für domestizierte Tiere der Pferdegattung aus der Europäischen Gemeinschaft und aus Norwegen;
+
+b.
+
+für Haushunde und Hauskatzen, sofern sie:
+1. begleitet sind,
+2. in einer Sendung von nicht mehr als drei Tieren definitiv eingeführt
+werden,
+3. aus einem Land stammen, in dem die urbane Tollwut nicht vorkommt;
+
+c.
+
+für Hauskaninchen in Sendungen von höchstens vier Tieren;
 
 Bezugsquelle: Bundesamt für Veterinärwesen, 3003 Bern
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
 Eingefügt durch Ziff. I 19 der V vom 7. Dez. 1998 (AS 1999 303).
 SR 916.310
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Eingefügt durch Art. 314 Ziff. 2 der Tierseuchenverordnung vom 27. Juni 1995 (SR
-916.401). Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1411).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
 
-3 Die Tiere werden zur Zollabfertigung zugelassen, wenn die grenztierärztliche Un-
+d.
 
-tersuchung ergibt, dass die Tiere weder an einer Seuche erkrankt noch seuchenverdächtig sind und sich in transportfähigem Zustand befinden.
+für Meereskrebse, Weichtiere und Stachelhäuter zu Speisezwecken in Sendungen von höchstens 2,5 kg;
+
+e.
+
+für Aquarienfische und Fische zum Halten in Gartenbiotopen, mit Ausnahme
+jener Fische, die in Anhang 3 der Verordnung vom 24. November 199343
+zum Bundesgesetz über die Fischerei aufgeführt sind.
+
+2 Die grenztierärztliche Untersuchung besteht aus einer Kontrolle der Dokumente,
+
+der Übereinstimmung der Dokumente mit den Tieren sowie aus der Kontrolle der
+Tiere selbst oder auch nur aus Teilen dieser Massnahmen.
+3 Die
+
+Tiere werden zur Zollabfertigung zugelassen, wenn die grenztierärztliche
+Untersuchung ergibt, dass die Tiere weder an einer Seuche erkrankt noch seuchenverdächtig sind und sich in transportfähigem Zustand befinden.
+
+4 Bei Tieren aus der Europäischen Gemeinschaft und aus Norwegen, für die keine
+
+Bewilligung erforderlich ist, aber die grenztierärztlich untersucht werden müssen,
+sowie bei Fischen, Rundmäulern und Süsswasserkrebsen derselben Herkunft werden
+nur die Dokumente kontrolliert. Die Tiere werden zur Zollabfertigung zugelassen,
+wenn die Zeugnisse den Bestimmungen von Artikel 26 Absatz 3 entsprechen.
+5 Tiere
+
+aller Arten, für die keine grenztierärztliche Untersuchung oder nur eine
+Kontrolle der Dokumente erforderlich ist, werden stichprobenweise und bei Vorliegen eines Seuchenverdachtes oder einer Zuwiderhandlung gegen die Tierseuchenoder Tierschutzgesetzgebung untersucht.
 Art. 28
 
 Notmassnahmen
@@ -889,7 +921,7 @@ Verbindung, wenn er bei einem Tier einer Sendung eine Seuche feststellt oder ver
 4 Das Bundesamt ordnet je nach Sachlage die Rückweisung, die Schlachtung oder
 
 die Tötung und Beseitigung des seuchenverdächtigen Tieres oder der ganzen Sendung an.
-Art. 2947
+Art. 2944
 
 Quarantäne und amtstierärztliche Überwachung
 
@@ -897,6 +929,20 @@ Quarantäne und amtstierärztliche Überwachung
 
 Bestimmungsort zu transportieren. Es dürfen keine anderen Tiere zugeladen werden.
 Am Bestimmungsort werden die Tiere unter Quarantäne gestellt; Tiere aus der
+
+43
+44
+
+SR 923.01
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+
+13
+
+916.443.11
+
+Landwirtschaft
+
 Europäischen Gemeinschaft und aus Norwegen werden unter eine amtstierärztliche
 Überwachung gestellt.
 2 Ist eine Quarantäne oder eine amtstierärztliche Überwachung vorgeschrieben, so
@@ -924,25 +970,16 @@ domestizierte Tiere der Pferdegattung aus der Europäischen Gemeinschaft
 und aus Norwegen.
 
 4 Das Bundesamt kann, soweit es die Seuchenlage erlaubt, weitere Tierarten ohne
+
 Quarantäne und ohne amtstierärztliche Überwachung zur Einfuhr zulassen.
-
-47
-
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-
-13
-
-916.443.11
-
-Landwirtschaft
-
 5 Die
 
 Quarantäne richtet sich nach Artikel 68 der Tierseuchenverordnung vom
-27. Juni 199548 sowie nach den Bedingungen und Auflagen, die das Bundesamt in
+27. Juni 199545 sowie nach den Bedingungen und Auflagen, die das Bundesamt in
 der Einfuhrbewilligung festgelegt hat.
+
 6 Der Kantonstierarzt bestimmt in einer Quarantäneverfügung, wie die Quarantäne
+
 im Einzelnen durchzuführen ist. Das Bundesamt entscheidet auf Antrag des Kantonstierarztes über das weitere Vorgehen, wenn die Bedingungen und Auflagen der
 Quarantäneverfügung nicht erfüllt werden.
 7 Der Kantonstierarzt ordnet die amtstierärztliche Überwachung an.
@@ -956,9 +993,16 @@ Haushunde und Hauskatzen
 nis begleitet sein, das bestätigt, dass sie gegen Tollwut geimpft sind. Die Impfung
 muss mindestens 30 Tage vor der Einfuhr vorgenommen worden sein. Die letzte
 Impfung darf nicht länger als ein Jahr zurückliegen. Für Tiere, die innert eines Jahres nachgeimpft worden sind, gilt die Wartefrist von 30 Tagen nicht.
+1bis Haushunde müssen mit einem Mikrochip oder einer lesbaren Tätowierung gekennzeichnet sein.46
 2 Das Impfzeugnis muss in deutscher, französischer, italienischer oder englischer
 
 Sprache abgefasst sein und folgende Angaben enthalten:
+
+45
+46
+
+14
+
 a.
 
 den Namen und die Adresse des Tierhalters;
@@ -968,6 +1012,15 @@ b.
 das Signalement des Tieres (Rasse, Geschlecht, Farbe, Alter und allfällige
 Kennzeichnungen);
 
+SR 916.401
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006
+(AS 2004 3113).
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+
+916.443.11
+
+bbis.47 Nummer des Mikrochips;
 c.
 
 eine Bestätigung, dass das Tier vor der Impfung durch einen Tierarzt klinisch untersucht und als gesund befunden wurde;
@@ -994,46 +1047,67 @@ und Hauskatzen aus tollwutfreien Ländern, in denen ein Impfverbot gilt; die
 Kontrollorgane melden die Einfuhren dem am Bestimmungsort zuständigen
 Kantonstierarzt;
 
-b.49 Haushunde und Hauskatzen unter drei Monaten, die von einem tierärztlichen
+b.48 Haushunde und Hauskatzen unter drei Monaten, die von einem tierärztlichen
 Gesundheitszeugnis begleitet sind und aus einem Land stammen, in dem die
 urbane Tollwut nicht vorkommt.
 5 Haushunde und Hauskatzen aus Ländern mit urbaner Tollwut müssen:
 
 a.
-48
-49
-
-14
 
 grenztierärztlich untersucht werden; und
-SR 916.401
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 b.
 
-916.443.11
-
 unter eine Quarantäne oder eine amtstierärztliche Überwachung gestellt
-werden.50
+werden.49
 
-6 Das Bundesamt bezeichnet die Länder mit urbaner Tollwut.51
+6 Das Bundesamt bezeichnet die Länder mit urbaner Tollwut.50
+7 Der Importeur muss Haushunde innert zehn Tagen seit der Einfuhr der nach Arti-
 
-Art. 3152
+kel 16 Absatz 5 der Tierseuchenverordnung vom 27. Juni 199551 vom Wohnsitzkanton bestimmten Stelle melden.52
+Art. 3153
 
 Tiere zum Schlachten
 
-1 Das Bundesamt erteilt die Bewilligung zur Einfuhr von Tieren zum Schlachten. Es
+1 Das Bundesamt kann bei Tieren, die nicht aus der Europäischen Gemeinschaft oder
 
-kann die Schlachtanlagen bestimmen, in denen die eingeführten Tiere, die zu einer
-Sendung gehören, zu schlachten sind.
+aus Norwegen stammen, bestimmen, wo diese zu schlachten sind.54
+47
+48
+49
+50
+51
+52
+53
+54
+
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006
+(AS 2004 3113).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+SR 916.401; AS 2004 3065
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2006
+(AS 2004 3113).
+Fassung gemäss Art. 314 Ziff. 2 der Tierseuchenverordnung vom 27. Juni 1995, in Kraft
+seit 1. Sept. 1995 (SR 916.401).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+
+15
+
+916.443.11
+
+Landwirtschaft
+
 2 Eingeführte Tiere zum Schlachten dürfen nur in Grossbetrieben geschlachtet wer-
 
-den, die in jeder Hinsicht der Fleischhygieneverordnung vom 1. März
-199553 entsprechen. Deren Übergangsbestimmungen sind nicht anwendbar.
-3 Beim Auslad sind sämtliche Tiere vom tierärztlichen Fleischkontrolleur zu untersuchen.
+den, die in jeder Hinsicht der Fleischhygieneverordnung vom 1. März 199555 entsprechen. Deren Übergangsbestimmungen sind nicht anwendbar.
+3 Beim Auslad sind sämtliche Tiere vom tierärztlichen Fleischkontrolleur zu unter-
+
+suchen.
 4 Bei der Schlachtung sind folgende Auflagen zu beachten:
 
 a.
@@ -1041,12 +1115,9 @@ a.
 Die Rampen, Stallungen, Treibgänge und Schlachträume dürfen nicht
 gleichzeitig für ausländische und für inländische Tiere verwendet werden.
 
-b.
-
-Die beim Schlachten ausländischer Tiere anfallenden Fleischabfälle müssen
-in Betrieben entsorgt werden, welche die Voraussetzungen von Artikel 14
-Absatz 1 der Verordnung vom 3. Februar 199354 über die Entsorgung tierischer Abfälle erfüllen.
-
+b.56 Die beim Schlachten importierter Tiere anfallenden Nebenprodukte müssen
+gemäss Artikel 13 der Verordnung vom 23. Juni 200457 über die Entsorgung
+von tierischen Nebenprodukten (VTNP) entsorgt werden.
 Art. 32
 
 Frösche, Krebstiere, Weichtiere und Stachelhäuter zu Speisezwecken
@@ -1054,13 +1125,6 @@ Frösche, Krebstiere, Weichtiere und Stachelhäuter zu Speisezwecken
 1 Das
 
 Bundesamt erteilt die Bewilligung zur Einfuhr von Fröschen zu Speisezwecken, abweichend von Artikel 25 Absatz 3, wenn:
-
-50
-51
-52
-53
-54
-
 a.
 
 die zuständige Behörde des Ursprungslandes bestätigt, dass es sich um Tiere
@@ -1083,25 +1147,11 @@ die Tiere ein angemessenes Mindestgewicht aufweisen;
 e.
 
 die Tiere schonend und schnell in die Schweiz transportiert werden;
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Fassung gemäss Art. 314 Ziff. 2 der Tierseuchenverordnung vom 27. Juni 1995, in Kraft
-seit 1. Sept. 1995 (SR 916.401).
-SR 817.190
-SR 916.441.22
-
-15
-
-916.443.11
-
-Landwirtschaft
 
 f.
 
 die Transportkörbe oder -kisten dem Artikel 55 der Tierschutzverordnung
-vom 27. Mai 198155 entsprechen und nicht überbelegt werden;
+vom 27. Mai 198158 entsprechen und nicht überbelegt werden;
 
 g.
 
@@ -1114,7 +1164,24 @@ nis enthalten muss.
 3 Lebende Krebstiere, Weichtiere und Stachelhäuter zu Speisezwecken müssen unter
 
 Beachtung der Artikel 53–55 der Tierschutzverordnung vom 27. Mai 1981 so transportiert werden, dass sie keinen Schaden nehmen.
+
+55
+56
+57
+58
+
+16
+
+SR 817.190
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+SR 916.441.22
+SR 455.1
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+
 Art. 33
+
+916.443.11
 
 Gewerbsmässige Einfuhr von Krebstieren, Weichtieren
 und Stachelhäutern zu Speisezwecken
@@ -1125,43 +1192,23 @@ einführt, muss nach Artikel 38 als gewerbsmässiger Importeur anerkannt sein.
 2 Die Artikel 39–42 und 48 gelten auch für die gewerbsmässige Einfuhr von leben-
 
 den Krebstieren, Weichtieren oder Stachelhäutern zu Speisezwecken.
-Art. 34
+Art. 3459
 
 Sömmerung, Winterung, täglicher Weidegang
 
-1 Das Bundesamt erteilt die Bewilligung für die vorübergehende Einfuhr und die
-
-Wiedereinfuhr von Sömmerungs- und Winterungstieren sowie von Tieren, die täglich zum Weidegang über die Grenze gebracht werden, wenn keine seuchenpolizeilichen Gründe entgegenstehen.
-2 Das Bundesamt bestimmt, wie weit das Gesundheitszeugnis Bestätigungen nach
-
-Artikel 26 enthalten muss und ob eine Quarantäne nötig ist.
-3 Die grenztierärztliche Untersuchung für den täglichen Weidegang erfolgt beim er-
-
-sten Grenzübertritt.
-4 Zwischenstaatliche Vereinbarungen bleiben vorbehalten.
-
+Für die Sömmerung, die Winterung und den täglichen Weidegang gelten die Bestimmungen nach Anlage 5 des Anhangs 11 des Abkommens. In den «Mitteilungen
+des Bundesamtes für Veterinärwesen»60 wird bekannt gegeben, welche Angaben die
+Zeugnisse enthalten müssen.
 Art. 35
 
 Grenzverkehr
 
-1 Bewohner der Wirtschaftszone gemäss Zollgesetz56 dürfen die Grenze mit ihren
+1 Bewohner der Wirtschaftszone gemäss Zollgesetz vom 1. Oktober 192561 dürfen
 
-Tieren zur Verrichtung landwirtschaftlicher Arbeiten und zu anderen nicht dem
-Handel dienenden Zwecken ohne Bewilligung, ohne Zeugnisse und ohne grenztierärztliche Untersuchung jederzeit in beiden Richtungen überschreiten. Ausgenommen
-ist der Verkehr nach Artikel 34.
+die Grenze mit ihren Tieren zur Verrichtung landwirtschaftlicher Arbeiten und zu
+anderen nicht dem Handel dienenden Zwecken ohne Bewilligung, ohne Zeugnisse
+und ohne grenztierärztliche Untersuchung jederzeit in beiden Richtungen überschreiten. Ausgenommen ist der Verkehr nach Artikel 34.
 2 Zwischenstaatliche Vereinbarungen und Artikel 3 Absatz 2 bleiben vorbehalten.
-
-55
-56
-
-16
-
-SR 455.1
-SR 631.0
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
-916.443.11
 
 2. Abschnitt: Einfuhr von Fleisch und Fleischerzeugnisse
 Art. 36
@@ -1171,13 +1218,17 @@ Einfuhrbewilligung
 1 Fleisch und Fleischerzeugnisse dürfen nur mit einer Bewilligung des Bundesamtes
 
 eingeführt werden.
-2 Wenn die Waren zum Inverkehrbringen bestimmt sind und das
+2 Wenn die Waren zum Inverkehrbringen bestimmt sind und das Einfuhrgesuch
 
-Einfuhrgesuch
 nicht von einem anerkannten gewerbsmässigen Importeur gestellt wird, legt das
 Bundesamt das Gesuch den am Bestimmungsort zuständigen kantonalen Behörden
 zum Bericht und Antrag vor.
 3 Das Bundesamt erteilt die Bewilligung, wenn:
+
+59
+60
+61
+62
 
 a.
 
@@ -1190,7 +1241,18 @@ erfüllt sind;
 
 c.
 
-...57.
+...62.
+
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Bezugsquelle: Bundesamt für Veterinärwesen, 3003 Bern.
+SR 631.0
+Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1411).
+
+17
+
+916.443.11
+
+Landwirtschaft
 
 4 Die Einfuhrbewilligung berechtigt den anerkannten gewerbsmässigen Importeur
 
@@ -1215,47 +1277,58 @@ c.
 Fleisch und Fleischerzeugnisse von Fischen, Krebstieren, Weichtieren und
 Stachelhäutern, die von anerkannten gewerbsmässigen Importeuren eingeführt werden;
 
-d.58 Sendungen mit Fleisch und Fleischerzeugnissen, die nach den Artikeln 10,
-13, 14, 16, 19, 20, 21 und 27 der Verordnung vom 10. Juli 1926 zum Zollgesetz59 sowie nach Artikel 5 der Reisendenverkehrsverordnung vom
-30. Januar 200260 zollfrei eingeführt werden dürfen;
-e. 61 Wild in ganzen Tierkörpern, ausgenommen Wildschweine und Raubwild
+d.63 Sendungen mit Fleisch und Fleischerzeugnissen, die nach den Artikeln 10,
+13, 14, 16, 19, 20, 21 und 27 der Verordnung vom 10. Juli 1926 zum Zollgesetz vom 1. Oktober 192564 sowie nach Artikel 5 der Reisendenverkehrsverordnung vom 30. Januar 200265 zollfrei eingeführt werden dürfen;
+e. 66 Wild in ganzen Tierkörpern, ausgenommen Wildschweine und Raubwild
 (Carnivora), das von in der Schweiz wohnhaften Personen in Europa erlegt
 worden ist, und selbstgefangene, tote Fische; die Ware muss als persönliches
 Gepäck zur Verzollung vorgewiesen werden, und der Zollmeldepflichtige
 muss sich beim Zollamt darüber ausweisen, dass er im Gebiet, aus dem die
 Ware kommt, zur Jagd oder Fischerei berechtigt gewesen ist;
-57
-58
-59
-60
-61
+f.67 20 kg brutto Fleisch und Fleischerzeugnisse pro Person im Reisendenverkehr;
+g.68 andere Sendungen aus Europa mit höchstens 20 kg Fleisch und Fleischerzeugnisse.
+1bis Das Bundesamt kann die Einfuhr von Wildschweinen in ganzen Tierkörpern zu
+den Bedingungen von Absatz 1 Buchstabe e erlauben, wenn die Seuchenlage im
+Herkunftsgebiet günstig ist.69
+2 Das Bundesamt kann mit Zustimmung des Bundesamtes für Gesundheit70 aus
+sanitätspolizeilichen Gründen von Absatz 1 Buchstabe b abweichen.
 
-Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1411).
+63
+64
+65
+66
+67
+68
+69
+70
+
+18
+
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
 SR 631.01
 SR 631.251.1
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Fassung gemäss Ziff. III der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995 (AS 1995
+2050).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änderung ist
+im ganzen Erlass berücksichtigt.
 
-17
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
 
-Landwirtschaft
+3 Für die bewilligungsfreien Einfuhren, ausgenommen jene nach Absatz 1 Buchsta-
 
-f.62 20 kg brutto Fleisch und Fleischerzeugnisse pro Person im Reisendenverkehr;
-g.63 andere Sendungen aus Europa mit höchstens 20 kg Fleisch und Fleischerzeugnisse.
-1bis Das Bundesamt kann die Einfuhr von Wildschweinen in ganzen Tierkörpern zu
-
-den Bedingungen von Absatz 1 Buchstabe e erlauben, wenn die Seuchenlage im
-Herkunftsgebiet günstig ist.64
-2 Das Bundesamt kann mit Zustimmung des Bundesamtes für Gesundheit65 aus sanitätspolizeilichen Gründen von Absatz 1 Buchstabe b abweichen.
-3 Für die bewilligungsfreien Einfuhren, ausgenommen jene nach Absatz 1 Buchstabe
-c, gelten die Artikel 39–48 grundsätzlich nicht.
+be c, gelten die Artikel 39–48 nicht.71
 4 Vorbehalten bleiben zwischenstaatliche Vereinbarungen, Einfuhrbeschränkungen
 
-wirtschaftlicher Art sowie die Artikel 3 Absatz 2, 46 Absätze 4 und 5 und 48 Absatz 2.66
+wirtschaftlicher Art sowie die Artikel 3 Absatz 2, 46 Absätze 4 und 5 und 48 Absatz 2.72
 Art. 38
 
 Gewerbsmässige Einfuhr
@@ -1265,10 +1338,10 @@ Gewerbsmässige Einfuhr
 amt als gewerbsmässiger Importeur anerkannt sein.
 2 Die Anerkennung wird natürlichen Personen, Personengesellschaften oder juristi-
 
-schen Personen erteilt, die ihren Geschäftssitz in der Schweiz oder im schweizerischen Zollanschlussgebiet haben.67
+schen Personen erteilt, die ihren Geschäftssitz in der Schweiz oder im schweizerischen Zollanschlussgebiet haben.73
 3 Der gewerbsmässige Importeur muss die «Mitteilungen des Bundesamtes für Vete-
 
-rinärwesen»68 abonnieren.69
+rinärwesen»74 abonnieren.75
 4 Auch der anerkannte Importeur braucht eine Einfuhrbewilligung, wenn diese nach
 
 den Artikeln 25 oder 36 erforderlich ist.
@@ -1276,39 +1349,7 @@ den Artikeln 25 oder 36 erforderlich ist.
 
 Voraussetzungen (Abs. 2) noch erfüllt sind, und meldet allfällige Beanstandungen
 dem Bundesamt.
-
-62
-63
-64
-65
-66
-67
-68
-69
-
-18
-
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Fassung gemäss Ziff. III der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995 (AS 1995
-2050).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änderung ist
-im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Bezugsquelle: Bundesamt für Veterinärwesen, 3003 Bern
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
 Art. 39
-
-916.443.11
 
 Allgemeine Anforderungen
 
@@ -1319,6 +1360,12 @@ ohne Einschränkung zur menschlichen Ernährung geeignet sein sowie dieser Veror
 
 stimmt sind, gelten die Vorschriften dieser Verordnung so weit, als sie seuchenpolizeilich begründet sind.
 3 Die Einfuhr folgender Waren ist nur tiefgekühlt möglich:
+
+71
+72
+73
+74
+75
 
 a.
 
@@ -1333,6 +1380,21 @@ c.
 unverarbeitete, rohe Ochsenmäuler, Kutteln, Schweinemägen, Därme und
 Blasen;
 
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Bezugsquelle: Bundesamt für Veterinärwesen, 3003 Bern
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+
+19
+
+916.443.11
+
+Landwirtschaft
+
 d.
 
 leichtverderbliche Fleischerzeugnisse aus rohem Hackfleisch;
@@ -1344,6 +1406,7 @@ Blutplasma.
 4 Fleisch
 
 und Fleischerzeugnisse, ausgenommen Konserven und Dauerfleischerzeugnisse, müssen auf dem Transport gekühlt oder tiefgekühlt und verpackt sein.
+
 5 Versandgebinde müssen folgende Angaben tragen:
 
 a.
@@ -1357,7 +1420,7 @@ die Sachbezeichnung;
 
 c.
 
-das Ursprungsland.70
+das Ursprungsland.76
 
 Art. 40
 
@@ -1370,26 +1433,15 @@ Fleischerzeugnisse, die zur Einfuhr in die Schweiz bestimmt sind, nach den allge
 
 Schaf-, Ziegen- und Schweinegattung sowie von Kaninchen, Hausgeflügel und Wild
 müssen unter tierärztlicher Aufsicht stehen.
-3 Das Bundesamt anerkennt als mögliche Bezugsquellen für Fleisch und Fleisch-
+3 Das Bundesamt anerkennt als mögliche Bezugsquellen für Fleisch und Fleischer-
 
-erzeugnisse die Schlacht-, Zerlege- und Verarbeitungsbetriebe sowie die Kühlhäuser, die das Ursprungsland als Exportbetriebe zugelassen und gemeldet hat, sofern
-diese die Anforderungen der schweizerischen Gesetzgebung erfüllen. Es erstellt Listen der anerkannten Exportbetriebe und verweist in den «Mitteilungen des Bundes-
-
-70
-
-Siehe auch Art. 90 hiernach.
-
-19
-
-916.443.11
-
-Landwirtschaft
-
-amtes für Veterinärwesen»71 auf das Erscheinungsdatum und die Bezugsquelle dieser Listen.72
+zeugnisse die Schlacht-, Zerlege- und Verarbeitungsbetriebe sowie die Kühlhäuser,
+die von der Europäischen Gemeinschaft zugelassen sind. Das Bundesamt kann
+zusätzliche Betriebe zulassen, wenn diese den Anforderungen der schweizerischen
+Lebensmittel- und Tierseuchengesetzgebung entsprechen.77
 3bis Das Bundesamt anerkennt Exportbetriebe nur in Ländern, die ihm regelmässig
-
 über die Seuchenlage und die Seuchenausbrüche sowie über die Ergebnisse ihrer
-Untersuchungsprogramme betreffend Rückstände im Fleisch Bericht erstatten.73
+Untersuchungsprogramme betreffend Rückstände im Fleisch Bericht erstatten.78
 4 Das Bundesamt kann die Verhältnisse im Ursprungsland, namentlich in Schlacht-,
 
 Zerlege- und Verarbeitungsbetrieben sowie in Kühlhäusern, die Fleisch oder Fleischerzeugnisse in die Schweiz liefern, von Sachverständigen überprüfen lassen. Es
@@ -1402,15 +1454,30 @@ Fleisch und Fleischerzeugnisse, die nur mit Bewilligung eingeführt werden dürf
 und die bewilligungsfreien Einfuhren nach Artikel 37 Absatz 1 Buchstabe c werden
 bei der Einfuhr grenztierärztlich untersucht. Die Zollorgane fertigen die übrigen
 Einfuhren allein ab.
+
+76
+77
+78
+
+20
+
+Siehe auch Art. 90 hiernach.
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Eingefügt durch Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
+1357).
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+
 Art. 42
+
+916.443.11
 
 Erleichterungen
 
-1 Das Bundesamt kann mit Zustimmung des Bundesamtes für Gesundheitswesen und
+1 Das Bundesamt kann mit Zustimmung des Bundesamtes für Gesundheitswesen
 
-unter geeigneten sichernden Bedingungen und Auflagen ausnahmsweise die Einfuhr
-von Fleisch und Fleischerzeugnissen in einer Form und Aufmachung zulassen, die
-in dieser Verordnung nicht vorgesehen ist.
+und unter geeigneten sichernden Bedingungen und Auflagen ausnahmsweise die
+Einfuhr von Fleisch und Fleischerzeugnissen in einer Form und Aufmachung zulassen, die in dieser Verordnung nicht vorgesehen ist.
 2 Die am Bestimmungsort zuständigen kantonalen Behörden werden darüber unter-
 
 richtet, wenn die Ware zum Inverkehrbringen bestimmt ist.
@@ -1419,43 +1486,20 @@ Art. 43
 Besondere Anforderungen für die Einfuhr von Fleisch und
 Fleischerzeugnisse von Tieren der Pferde-, Rinder-, Schaf-, Ziegenund Schweinegattung
 
-1 Fleisch und Fleischerzeugnisse von Tieren der Pferde-, Rinder-, Schaf-, Ziegenund Schweinegattung müssen:74
+1 Fleisch und Fleischerzeugnisse von Tieren der Pferde-, Rinder-, Schaf-, Ziegen-
 
+und Schweinegattung müssen:79
 a.
 
-... 75
+... 80
 
 b.
 
 von Tieren stammen, die vor und nach der Schlachtung untersucht worden
 sind;
 
-c.76 von der Fleischkontrolle zur menschlichen Ernährung geeignet erklärt worden sein.
-71
-72
-73
-74
-75
-76
-
-20
-
-Bezugsquelle: Bundesamt für Veterinärwesen, 3003 Bern
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Eingefügt durch Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
-1357).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1411).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
+c.81 von der Fleischkontrolle zur menschlichen Ernährung geeignet erklärt worden sein.
 2 Ganze
-
-916.443.11
 
 Tierkörper, Hälften oder Viertel können auch unverpackt eingeführt
 
@@ -1485,21 +1529,37 @@ die Beschaffenheit und Behandlung der Ware, je nach Gegebenheiten hinsichtlich Z
 
 Bedarf oder zur Verwendung im eigenen Haushalt ein vereinfachtes Zeugnis genügt
 oder auf ein Zeugnis verzichtet wird.
+
+79
+80
+81
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1411).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+
+21
+
+916.443.11
 Art. 45
+
+Landwirtschaft
 
 Kennzeichnung von Fleisch und Fleischerzeugnissen
 
-1 Die einzelnen Stücke des einzuführenden Fleisches von Tieren der Pferde-, Rin-
+1 Die einzelnen Stücke des einzuführenden Fleisches von Tieren der Pferde-, Rinder-
 
-der-, Schaf-, Ziegen- und Schweinegattung sowie das zugehörige Genusstauglichkeitszeugnis müssen den amtlichen Stempel der Fleischkontrolle des Schlacht- oder
+, Schaf-, Ziegen- und Schweinegattung sowie das zugehörige Genusstauglichkeitszeugnis müssen den amtlichen Stempel der Fleischkontrolle des Schlacht- oder
 Zerlegebetriebes oder eine gleichwertige Markierung mit der Nummer des Betriebs
 tragen. Auf ausgebeintem Fleisch und auf Organen kann die Markierung fehlen,
-wenn sie auf oder in der Verpackung angebracht ist.77
+wenn sie auf oder in der Verpackung angebracht ist.82
 2 Versandgebinde müssen die Angaben nach Artikel 39 Absatz 5 und die Nummer
+
 des anerkannten Exportbetriebes tragen; Versandgebinde mit Fleisch überdies das
 Schlachtdatum.
-
-Art. 4678
+Art. 4683
 
 Besondere Anforderungen für die Einfuhr von Fleisch und
 Fleischerzeugnissen von Hauskaninchen, Hausgeflügel und Wild
@@ -1510,9 +1570,6 @@ gehaltenem Wild müssen von Tieren stammen, die nach der Schlachtung untersucht
 worden sind.
 2 Nicht eingeführt werden dürfen:
 
-77
-78
-
 a.
 
 Hauskaninchen im Fell, mit Pfoten, mit Augen, nicht ausgeweidet;
@@ -1521,17 +1578,6 @@ b.
 
 Hausgeflügel (Hühner, Trut- und Perlhühner, Enten, Gänse, Tauben) nicht
 gerupft, nicht ausgeweidet;
-
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-
-21
-
-916.443.11
-
-Landwirtschaft
 
 c.
 
@@ -1543,12 +1589,15 @@ Wildwiederkäuer mit Kopf, die aus anderen Ländern als der Europäischen
 Gemeinschaft und Norwegen stammen.
 
 3 Wild im Fell oder im Federkleid kann auch unverpackt eingeführt werden.
-4 Wildschweinfleisch und -fleischerzeugnisse, die nicht zum Eigengebrauch bestimmt sind, müssen von einem amtstierärztlichen Zeugnis begleitet sein, das sowohl
+4 Wildschweinfleisch
+
+und -fleischerzeugnisse, die nicht zum Eigengebrauch bestimmt sind, müssen von einem amtstierärztlichen Zeugnis begleitet sein, das sowohl
 eine Finnen- als auch eine Trichinellenuntersuchung mit negativem Ergebnis oder
 eine ausreichende Tiefkühlbehandlung bestätigt.
-5 Bärenfleisch und -fleischerzeugnisse, die nicht zum Eigengebrauch bestimmt sind,
-müssen von einem amtstierärztlichen Zeugnis begleitet sein, das ein Finnenuntersuchung mit negativem Ergebnis oder eine ausreichende Tiefkühlbehandlung bestätigt.
 
+5 Bärenfleisch und -fleischerzeugnisse, die nicht zum Eigengebrauch bestimmt sind,
+
+müssen von einem amtstierärztlichen Zeugnis begleitet sein, das ein Finnenuntersuchung mit negativem Ergebnis oder eine ausreichende Tiefkühlbehandlung bestätigt.
 Art. 47
 
 Besondere Anforderungen für die Einfuhr von Fischrogen sowie von
@@ -1556,8 +1605,22 @@ Fleisch und Fleischerzeugnissen von Fröschen
 
 1 Die Bestimmungen über die Einfuhr von Fleisch und Fleischerzeugnissen von
 
-Fischen (Art. 36, 37 Abs. 1 Bst. c, 38, 39, 41 und 48) gelten auch für die Einfuhr
-von Fischrogen (Kaviar) zu Speisezwecken.
+Fischen (Art. 36, 37 Abs. 1 Bst. c, 38, 39, 41 und 48) gelten auch für die Einfuhr von
+Fischrogen (Kaviar) zu Speisezwecken.
+82
+83
+
+22
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+
+916.443.11
+
 2 Fleisch und Fleischerzeugnisse von Fröschen müssen von Tieren stammen:
 
 a.
@@ -1595,9 +1658,6 @@ Gesundheits- und Genusstauglichkeitszeugnis
 von Fleisch und Fleischerzeugnissen von Hauskaninchen,
 Hausgeflügel, Wild, Fischen, Fröschen, Krebstieren, Weichtieren und Stachelhäutern müssen von einem Gesundheits- und Genusstauglichkeitszeugnis begleitet sein.
 Dieses Zeugnis muss Bestätigungen (Art. 13 Abs. 1 Bst. e) enthalten über:
-
-22
-
 a.
 
 die Seuchenlage im Herkunftsgebiet;
@@ -1606,33 +1666,41 @@ b.
 
 die Erfüllung der allgemeinen und besonderen Anforderungen für die Einfuhr (Art. 39, 46 und 47);
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
 c.
-
-916.443.11
 
 die Beschaffenheit und Behandlung der Ware, je nach Gegebenheiten hinsichtlich Zutaten, Zusatzstoffen, Inhaltsstoffen, Fremdstoffen, hygienischmikrobiologischem Zustand und physikalischen Behandlungsverfahren.
 
 2 Fleisch und Fleischerzeugnisse von Wildschweinen und Bären müssen überdies,
 
 auch wenn sie ohne Bewilligung eingeführt werden dürfen (Art. 37 Abs. 1 Bst. d, e
-und g) von einem Zeugnis nach Artikel 46 Absätze 4 und 5 begleitet sein. Für Sendungen mit Bewilligung kann auch ein Zeugnis vorgelegt werden, in dem eine ausreichende Tiefkühlbehandlung nachgewiesen wird.79
-3 Das Bundesamt kann bestimmen, dass für
+und g) von einem Zeugnis nach Artikel 46 Absätze 4 und 5 begleitet sein. Für Sendungen mit Bewilligung kann auch ein Zeugnis vorgelegt werden, in dem eine
+ausreichende Tiefkühlbehandlung nachgewiesen wird.84
+3 Das Bundesamt kann bestimmen, dass für Fleisch und Fleischerzeugnisse von
 
-Fleisch und Fleischerzeugnisse von
-Fischen, Krebstieren, Weichtieren und Stachelhäutern sowie für Einfuhren zum persönlichen Bedarf oder zur Verwendung im eigenen Haushalt ein vereinfachtes
+Fischen, Krebstieren, Weichtieren und Stachelhäutern sowie für Einfuhren zum
+persönlichen Bedarf oder zur Verwendung im eigenen Haushalt ein vereinfachtes
 Zeugnis genügt oder auf ein Zeugnis verzichtet wird.
 
-2a. Abschnitt:80 Einfuhr von Milch und Milchprodukten
+84
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+
+23
+
+916.443.11
+
+Landwirtschaft
+
+2a. Abschnitt:85 Einfuhr von Milch und Milchprodukten
 Art. 48a
 1 Sendungen von Milch und Milchprodukten des Kapitels 4 des Schweizerischen
 
-Zolltarifs81 mit einem Bruttogewicht von über 20 kg aus anderen Ländern als den
+Zolltarifs86 mit einem Bruttogewicht von über 20 kg aus anderen Ländern als den
 Mitgliedstaaten der EU und als Norwegen müssen bei der Einfuhr von einer Bewilligung des Bundesamtes und einem Gesundheits- und Genusstauglichkeitszeugnis
 begleitet sein. Diese Sendungen werden beim schweizerischen Eingangszollamt
 grenztierärztlich untersucht. Alle anderen Sendungen werden nach der Verordnung
-vom 1. März 199582 über die Einfuhr, Durchfuhr und Ausfuhr von Lebensmitteln
+vom 1. März 199587 über die Einfuhr, Durchfuhr und Ausfuhr von Lebensmitteln
 und Gebrauchsgegenständen kontrolliert.
 2 Die Bewilligung wird erteilt, wenn:
 
@@ -1645,15 +1713,10 @@ b.
 die Voraussetzungen im Ursprungsland nach Artikel 40 sinngemäss erfüllt
 sind.
 
-3 Das Gesundheits- und Genusstauglichkeitszeugnis muss von der zuständigen Be-
+3 Das
 
-hörde des Herkunftslandes ausgestellt sein und enthalten:
-
-79
-80
-81
-82
-
+Gesundheits- und Genusstauglichkeitszeugnis muss von der zuständigen
+Behörde des Herkunftslandes ausgestellt sein und enthalten:
 a.
 
 Angaben über die Seuchenlage im Herkunftsgebiet;
@@ -1667,19 +1730,6 @@ c.
 
 Angaben über die Hygiene der Milch und der Milchprodukte sowie über die
 Hygiene bei der Herstellung, der Lagerung und dem Transport.
-
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 1. Juli 2003 (AS 2003
-1598).
-SR 632.10, Anhang
-SR 817.41
-
-23
-
-916.443.11
-
-Landwirtschaft
 
 3. Abschnitt: Einfuhr von Samen, Embryonen und Eiern
 Art. 49
@@ -1699,7 +1749,21 @@ Herkunftsbestand, Samenspender und Sendung seuchenfrei (Art. 11 Abs. 3) sind.
 Abs. 1 Bst. e), dass:
 a.
 
+85
+86
+87
+
+24
+
 über die Herkunftsbestände der Elterntiere keine seuchenpolizeilichen Sperrmassnahmen verhängt sind;
+Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 1. Juli 2003 (AS 2003
+1598).
+SR 632.10, Anhang
+SR 817.41
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+
+916.443.11
 
 b.
 
@@ -1712,16 +1776,20 @@ die unbefruchteten Eizellen und Embryonen vorschriftsgemäss aufbereitet
 wurden.
 
 3bis Für die Einfuhr aus der Europäischen Gemeinschaft und aus Norwegen gelten
-die Bestimmungen nach Anlage 2 des Anhangs 11 des Abkommens. In den «Mitteilungen des Bundesamtes für Veterinärwesen»83 wird bekannt gegeben, welche
-Angaben die Zeugnisse enthalten müssen.84
+die Bestimmungen nach Anlage 2 des Anhangs 11 des Abkommens. Es sind keine
+Einfuhrbewilligungen erforderlich. In den «Mitteilungen des Bundesamtes für
+Veterinärwesen»88 wird bekannt gegeben, welche Angaben die Zeugnisse enthalten
+müssen.89
 4 Das Zeugnis ist 90 Tage gültig.
-5 Jede Einfuhrsendung wird grenztierärztlich untersucht.
+5 Jede Einfuhrsendung wird grenztierärztlich untersucht. Bei Sendungen aus der
 
-Art. 49a85
+Europäischen Gemeinschaft und aus Norwegen werden in der Regel nur die Dokumente kontrolliert.90
+Art. 49a91
 
 Abstammungs- und Zuchtbescheinigung
 
-Samen, unbefruchtete Eizellen und Embryonen von Zuchttieren der Rinder-, Equiden-, Schweine-, Schaf- und Ziegengattung müssen bei der Einfuhr von einer Abstammungs- und Zuchtbescheinigung nach Artikel 21 oder 22 der Tierzuchtverordnung vom 7. Dezember 199886 begleitet sein.
+Samen, unbefruchtete Eizellen und Embryonen von Zuchttieren der Rinder-, Equiden-, Schweine-, Schaf- und Ziegengattung müssen bei der Einfuhr von einer
+Abstammungs- und Zuchtbescheinigung nach Artikel 21 oder 22 der Tierzuchtverordnung vom 7. Dezember 199892 begleitet sein.
 Art. 50
 
 Bruteier und Fischeier
@@ -1730,24 +1798,6 @@ Bruteier und Fischeier
 
 Fischeier dürfen nur mit Bewilligung des Bundesamtes eingeführt werden. Das Bundesamt legt das Einfuhrgesuch dem am Bestimmungsort zuständigen Kantonstierarzt
 zum Bericht und Antrag vor.
-
-83
-84
-85
-86
-
-24
-
-Bezugsquelle: Bundesamt für Veterinärwesen, 3003 Bern
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-Eingefügt durch Ziff. I 19 der V vom 7. Dez. 1998 (AS 1999 303).
-SR 916.310
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
-916.443.11
-
 2 Das Bundesamt erteilt die Bewilligung, wenn:
 
 a.
@@ -1758,42 +1808,80 @@ b.
 
 der Kantonstierarzt bestätigt hat, dass geeignete Einrichtungen für die Quarantäne oder Absonderung vorhanden sind;
 
-c.87 bei Fischeiern überdies das Bundesamt für Umwelt, Wald und Landschaft
+c.93 bei Fischeiern überdies das Bundesamt für Umwelt, Wald und Landschaft
 festgestellt hat, dass die Anforderungen von Artikel 6 des Bundesgesetzes
-vom 21. Juni 199188 über die Fischerei erfüllt sind.
+vom 21. Juni 199194 über die Fischerei erfüllt sind.
 3 Einfuhrsendungen müssen von einem Gesundheitszeugnis begleitet sein. Dieses
 
 Zeugnis muss bestätigen (Art. 13 Abs. 1 Bst. e), dass die vom Bundesamt verlangten
-Untersuchungen durchgeführt worden sind und dass Herkunftsgebiet, Herkunftsbestand und Sendung seuchenfrei (Art. 11 Abs. 3) sind.
-4 Das Zeugnis ist zehn Tage gültig.
-5 Jede Einfuhrsendung wird grenztierärztlich untersucht.
-6 Die Ware wird am Bestimmungsort unter Quarantäne (Art. 29) gestellt oder abge-
-
-sondert.
-
-4. Abschnitt: Einfuhr von Tierfutter
-Art. 5189
-
-Tierische Abfälle
-
-1 Tierische Abfälle nach Artikel 3 der Verordnung vom 3. Februar 199390 über die
-
-Entsorgung tierischer Abfälle (VETA) dürfen nur mit Bewilligung des Bundesamtes
-eingeführt werden. Im Anschluss an die Einfuhr müssen sie nach den Vorschriften
-der VETA behandelt werden.
-2 Das Bundesamt legt das Einfuhrgesuch dem am Bestimmungsort zuständigen Kan-
-
-tonstierarzt zum Bericht und Antrag vor. Es erteilt die Einfuhrbewilligung, wenn:
-
-87
 88
 89
 90
+91
+92
+93
+94
+
+Bezugsquelle: Bundesamt für Veterinärwesen, 3003 Bern.
+Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 1411). Fassung gemäss Ziff. I
+der V vom 23. Juni 2004 (AS 2004 3113).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Eingefügt durch Ziff. I 19 der V vom 7. Dez. 1998 (AS 1999 303).
+SR 916.310
+Fassung gemäss Anhang 4 Ziff. 6 der V vom 24. Nov. 1993 zum Bundesgesetz über die
+Fischerei, in Kraft seit 1. Jan. 1994 (SR 923.01).
+SR 923.0
+
+25
+
+916.443.11
+
+Landwirtschaft
+
+Untersuchungen durchgeführt worden sind und dass Herkunftsgebiet, Herkunftsbestand und Sendung seuchenfrei (Art. 11 Abs. 3) sind.
+3bis Für die Einfuhr aus der Europäischen Gemeinschaft und aus Norwegen gelten
+die Bestimmungen nach Anlage 2 des Anhangs 11 des Abkommens. Für Bruteier ist
+keine Einfuhrbewilligung erforderlich. In den «Mitteilungen des Bundesamtes für
+Veterinärwesen»95 wird bekannt gegeben, welche Angaben die Zeugnisse enthalten
+müssen.96
+4 Das Zeugnis ist zehn Tage gültig.
+5 Jede Einfuhrsendung wird grenztierärztlich untersucht. Bei Sendungen aus der
+
+Europäischen Gemeinschaft und aus Norwegen werden in der Regel nur die Dokumente kontrolliert.97
+6 Die Ware wird am Bestimmungsort unter Quarantäne gestellt oder abgesondert.
+
+Bei Einfuhrsendungen aus der Europäischen Gemeinschaft und aus Norwegen wird
+eine amtstierärztliche Überwachung durchgeführt. Für die Quarantäne und die
+amtstierärztliche Überwachung gelten die Bestimmungen von Artikel 29.98
+
+4. Abschnitt: Einfuhr von Tierfutter
+Art. 5199
+
+Tierische Nebenprodukte
+
+1 Tierische Nebenprodukte nach Artikel 3 Absatz 1 VTNP100 dürfen nur mit Bewil-
+
+ligung des Bundesamtes eingeführt werden. Im Anschluss an die Einfuhr müssen sie
+nach den Vorschriften der VTNP entsorgt werden.
+2 Das
+
+Bundesamt legt das Einfuhrgesuch dem am Bestimmungsort zuständigen
+Kantonstierarzt zum Bericht und Antrag vor. Es erteilt die Einfuhrbewilligung,
+wenn:
+
+95
+96
+97
+98
+99
+100
+
+26
 
 a.
 
 der Kantonstierarzt bestätigt hat, dass der Gesuchsteller berechtigt ist, die
-eingeführten tierischen Abfälle zu entsorgen;
+eingeführten tierischen Nebenprodukte zu entsorgen;
 
 b.
 
@@ -1802,33 +1890,32 @@ Seucheneinschleppung ausgeschlossen ist;
 
 c.
 
-es bei wenig gefährlichen tierischen Abfällen festgestellt hat, dass:
-1. das Gebiet, aus dem die Tiere stammen, deren Abfall eingeführt werden soll, sowie gegebenenfalls der Herkunftsbestand, seuchenfrei sind;
+es bei tierischen Nebenprodukten der Kategorie 3 nach Artikel 6 VTNP festgestellt hat, dass:
+1. das Gebiet, aus dem die Tiere stammen, von welchen tierische Nebenprodukte eingeführt werden sollen, sowie gegebenenfalls der Herkunftsbestand, seuchenfrei sind,
 2. sie tierärztlich kontrolliert worden sind;
 
-Fassung gemäss Anhang 4 Ziff. 6 der V vom 24. Nov. 1993 zum Bundesgesetz über die
-Fischerei, in Kraft seit 1. Jan. 1994 (SR 923.01).
-SR 923.0
-Fassung gemäss Art. 29 Ziff. 5 der V vom 3. Febr. 1993 über die Entsorgung tierischer
-Abfälle (SR 916.441.22).
+Bezugsquelle: Bundesamt für Veterinärwesen, 3003 Bern.
+Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
 SR 916.441.22
 
-25
-
-916.443.11
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 d.
 
-Landwirtschaft
+916.443.11
 
-bei gefährlichen tierischen Abfällen die grenzüberschreitende Entsorgung
-mit dem Herkunftsland abgesprochen wurde.
+bei tierischen Nebenprodukten der Kategorien 1 und 2 nach den Artikeln 4
+und 5 VTNP die grenzüberschreitende Entsorgung mit dem Herkunftsland
+abgesprochen wurde.
 
 3 Das Bundesamt kann die Bewilligung verweigern oder entziehen, wenn:
 
 a.
 
-eine erhöhte Gefahr besteht, dass mit den tierischen Abfällen Seuchen eingeschleppt werden;
+eine erhöhte Gefahr besteht, dass mit den tierischen Nebenprodukten Seuchen eingeschleppt werden;
 
 b.
 
@@ -1836,13 +1923,10 @@ für die inländische Entsorgung die gesamte Kapazität der betreffenden Entsorg
 die grenzüberschreitende Entsorgung.
 
 4 Einfuhrsendungen müssen von einem Zeugnis nach Artikel 13 begleitet sein. Bei
-wenig gefährlichen Abfällen muss darin bestätigt sein, dass die Anforderungen nach
-Absatz 2 Buchstabe c erfüllt sind.
-5 Jede Einfuhrsendung wird grenztierärztlich untersucht.
-6 Der Grenztierarzt entscheidet darüber, ob Fleisch und Fleischerzeugnisse, die von
 
-ihm beanstandet wurden, und die nicht als Lebensmittel verwendet werden dürfen,
-als Futterkonserven oder als Futter für Fleischfresser verwertet werden dürfen.
+tierischen Nebenprodukten der Kategorie 3 muss darin bestätigt sein, dass die Anforderungen nach Absatz 2 Buchstabe c erfüllt sind.
+5 Jede Einfuhrsendung wird grenztierärztlich untersucht.
+
 Art. 52
 
 Hunde- und Katzenfutter
@@ -1852,14 +1936,14 @@ Hunde- und Katzenfutter
 und Katzenfutter mit Bestandteilen tierischer Herkunft, ausgenommen
 Milchbestandteile, darf nur mit Bewilligung des Bundesamtes eingeführt werden.
 Die Bewilligung wird erteilt, wenn im Herstellungsbetrieb die Anforderungen an die
-Entkeimung des Rohmaterials erfüllt werden.91
-2 Auf den Packungen oder Versandgebinden muss eindeutig darauf hingewiesen
-werden, dass es sich um Tierfutter handelt. Ferner sind Name und Adresse des ausländischen Herstellers oder Lieferanten der Ware offen oder verschlüsselt sowie das
-Ursprungsland anzugeben.
-2bis Auf Packungen und Versandgebinden aus der Europäischen Gemeinschaft kann
+Entkeimung des Rohmaterials erfüllt werden.101
 
-anstelle des Ursprungslandes die Europäische Gemeinschaft und in verschlüsselter
-Form das Herkunftsland angegeben werden.92
+2 Auf den Packungen muss eindeutig darauf hingewiesen werden, dass es sich um
+
+Tierfutter handelt. Ferner sind Name und Adresse des ausländischen Herstellers oder
+Lieferanten der Ware offen oder verschlüsselt sowie das Ursprungsland anzugeben.102
+2bis Auf Packungen aus der Europäischen Gemeinschaft kann anstelle des Ursprungslandes die Europäische Gemeinschaft angegeben werden. In diesem Fall ist
+das Ursprungsland in verschlüsselter Form anzugeben.103
 3 Jede Einfuhrsendung von mehr als 20 kg brutto muss von einem Zeugnis begleitet
 
 sein, in dem bestätigt wird, dass die Ware seuchenunbedenklich ist.
@@ -1873,49 +1957,51 @@ Futtermittel für landwirtschaftliche Nutztiere
 
 stimmten Erzeugnisse tierischer Herkunft, insbesondere Fleischmehl, Knochenmehl,
 Blutmehl, Fischmehl, Federmehl, Muschelschrot, Grieben und Fett von Säugetieren,
-sowie Mischfutter, das eines dieser Erzeugnisse enthält.93
+sowie Mischfutter, das eines dieser Erzeugnisse enthält.104
 
-91
-92
-93
-
-26
+101
+102
+103
 
 Fassung gemäss Anhang Ziff. 5 der V vom 28. März 2001 (AS 2001 1337).
-Eingefügt durch Ziff. III 2 der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-4065).
-Fassung gemäss Anhang Ziff. 3 der V vom 8. Juni 1998 (AS 1998 1575).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Eingefügt durch Ziff. III 2 der V vom 16. Okt. 2002 (AS 2002 4065). Fassung gemäss
+Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+104 Fassung gemäss Anhang Ziff. 3 der V vom 8. Juni 1998 (AS 1998 1575).
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+27
 
 916.443.11
+
+Landwirtschaft
 
 2 Futtermittel dürfen nur mit Bewilligung des Bundesamtes eingeführt werden. Die
 
 Bewilligung wird erteilt, wenn im Herstellungsbetrieb die Anforderungen an die
-Entkeimung des Rohmaterials erfüllt werden.94
+Entkeimung des Rohmaterials erfüllt werden.105
 3 Das Bundesamt bestimmt, welche Untersuchungen zum Nachweis der Sterilisation
-nach Artikel 5 Absatz 1 der Verordnung vom 3. Februar 199395 über die Entsorgung
-tierischer Abfälle und über die Zusammensetzung des Futtermittels im Herkunftsbetrieb durchgeführt werden müssen.96
+
+nach Anhang 4 VTNP106 und zur Bestimmung der Zusammensetzung des Futtermittels im Herkunftsbetrieb durchgeführt werden müssen.107
 4 Jede Einfuhrsendung muss von einem Zeugnis begleitet sein, in dem bestätigt wird,
 
-dass die Ware seuchenunbedenklich ist.97
-5 Jede Einfuhrsendung wird grenztierärztlich untersucht.98
+dass die Ware seuchenunbedenklich ist.108
+5 Jede Einfuhrsendung wird grenztierärztlich untersucht.109
 
-Art. 5499
+Art. 54110
 
 Tierfutter aus Abfällen
 
 1 Tierfutter
 
 nach den Artikeln 41–46 der Tierseuchenverordnung vom 27. Juni
-1995100 darf nur mit Bewilligung des Bundesamtes eingeführt werden. Im Anschluss
+1995111 darf nur mit Bewilligung des Bundesamtes eingeführt werden. Im Anschluss
 an die Einfuhr muss es nach den Vorschriften der Tierseuchenverordnung behandelt
-werden.101
-2 Das Bundesamt legt das Einfuhrgesuch dem am Bestimmungsort zuständigen
+werden.112
+2 Das
+
+Bundesamt legt das Einfuhrgesuch dem am Bestimmungsort zuständigen
 Kantonstierarzt zum Bericht und Antrag vor. Es erteilt die Einfuhrbewilligung,
 wenn:
-
 a.
 
 der Kantonstierarzt bestätigt hat, dass der Gesuchsteller berechtigt ist, die
@@ -1935,28 +2021,28 @@ Artikel 13 begleitet sein. Bei Fischen und Fischabfällen muss darin bestätigt 
 dass sie ohne Anzeichen einer für Tiere oder Menschen ansteckenden Krankheit
 sind.
 
-94
-95
-96
-97
-98
-99
+105
+106
+107
+108
+109
+110
 
 Fassung gemäss Anhang Ziff. 5 der V vom 28. März 2001 (AS 2001 1337).
 SR 916.441.22
-Fassung gemäss Anhang Ziff. 5 der V vom 28. März 2001 (AS 2001 1337).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
 Fassung gemäss Anhang Ziff. 5 der V vom 28. März 2001 (AS 2001 1337).
 Eingefügt durch Anhang Ziff. 5 der V vom 28. März 2001 (AS 2001 1337).
 Fassung gemäss Art. 29 Ziff. 5 der V vom 3. Febr. 1993 über die Entsorgung tierischer
 Abfälle (SR 916.441.22).
-100 SR 916.401
-101 Fassung gemäss Anhang Ziff. 5 der V vom 28. März 2001 (AS 2001 1337).
+111 SR 916.401
+112 Fassung gemäss Anhang Ziff. 5 der V vom 28. März 2001 (AS 2001 1337).
 
-27
+28
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
-
-Landwirtschaft
 
 5. Abschnitt:
 Einfuhr von verschiedenen Stoffen, die Träger von Seuchenerregern
@@ -1968,10 +2054,7 @@ Nicht zur Verfütterung bestimmte Waren tierischer Herkunft
 1 Die folgenden Waren dürfen nur mit Bewilligung des Bundesamtes eingeführt wer-
 
 den:
-a.
-
-tierische Abfälle;
-
+a.113 tierische Nebenprodukte nach Artikel 3 Absatz 1 VTNP114;
 b.
 
 Raubwild (Carnivora) zur Präparation als Trophäe;
@@ -1983,18 +2066,22 @@ Wolle;
 
 d.
 
-Rohmaterialien tierischer Herkunft zur Herstellung pharmazeutischer Produkte.102
+Rohmaterialien tierischer Herkunft zur Herstellung pharmazeutischer Produkte.115
 
-2 Das Bundesamt legt das Einfuhrgesuch dem am Bestimmungsort zuständigen Kantonstierarzt zum Bericht und Antrag vor.
-3 Das Bundesamt regelt in der Einfuhrbewilligung die Anforderungen an die Verpackung und die Transportfahrzeuge.
+2 Das Bundesamt legt das Einfuhrgesuch dem am Bestimmungsort zuständigen Kan-
+
+tonstierarzt zum Bericht und Antrag vor.
+3 Das Bundesamt regelt in der Einfuhrbewilligung die Anforderungen an die Verpac-
+
+kung und die Transportfahrzeuge.
 4 Jede Einfuhrsendung muss von einem Zeugnis begleitet sein. Dieses Zeugnis muss
+
 bestätigen (Art. 13 Abs. 1 Bst. e), dass die Ware seuchenunbedenklich ist.
 5 Jede Einfuhrsendung wird grenztierärztlich untersucht.
-6 Der Kopf von Schalenwild (Artiodactyla) darf zur Präparation als Trophäe im Rah-
-
-men der Einfuhren nach Artikel 37 Absatz 1 Buchstabe e ohne Bewilligung und
+6 Der Kopf von Schalenwild (Artiodactyla) darf zur Präparation als Trophäe im Rahmen der Einfuhren nach Artikel 37 Absatz 1 Buchstabe e ohne Bewilligung und
 grenztierärztliche Untersuchung eingeführt werden, wenn er abgetrennt und gesondert verpackt ist.
-Art. 56 103
+
+Art. 56 116
 Art. 57
 
 Infektiöses Material
@@ -2006,29 +2093,28 @@ Bundesamt legt das Gesuch dem am Bestimmungsort zuständigen Kantonstierarzt
 zum Bericht und Antrag vor.
 2 Das Bundesamt erteilt die Bewilligung, wenn der Kantonstierarzt bestätigt hat,
 
-dass der Gesuchsteller Sicherheitsmassnahmen getroffen hat, welche die Verbreitung
-von Krankheiten verhindern.
+dass der Gesuchsteller Sicherheitsmassnahmen getroffen hat, welche die Verbreitung von Krankheiten verhindern.
 3 Jede Einfuhrsendung wird grenztierärztlich untersucht.
+113
+114
+115
 
-102
-
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+SR 916.441.22
 Fassung gemäss Art. 29 Ziff. 5 der V vom 3. Febr. 1993 über die Entsorgung tierischer
 Abfälle (SR 916.441.22).
-103 Aufgehoben durch Ziff. II 16 der V vom 17. Okt. 2001 (AS 2001 3294).
+116 Aufgehoben durch Ziff. II 16 der V vom 17. Okt. 2001 (AS 2001 3294).
 
-28
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
-Art. 58
+29
 
 916.443.11
+Art. 58
+
+Landwirtschaft
 
 Tierischer Dünger und Stroh
 
-1 Die Zollorgane melden dem Bundesamt
-
-alle Einfuhrsendungen von tierischem
+1 Die Zollorgane melden dem Bundesamt alle Einfuhrsendungen von tierischem
 
 Dünger.
 2 Der Empfänger muss Stroh und ähnliche Erzeugnisse aus der Landwirtschaft, die
@@ -2044,13 +2130,13 @@ Durchfuhrbewilligung
 
 1 Tiere der in Artikel 1 Ziffer 1 Buchstaben a–k genannten Arten dürfen nur mit Be-
 
-willigung des Bundesamtes durchgeführt werden. Das Bundesamt erteilt die Bewilligung, wenn es festgestellt hat, dass keine seuchenpolizeilichen Gründe entgegenstehen. Es kann die Erteilung der Bewilligung davon abhängig machen, dass die Behörden des Bestimmungslandes die Übernahme der Tiere an der Grenze zugesichert
-haben.
-2 Durchfuhrsendungen nach Absatz 1 müssen von einem Zeugnis begleitet sein. Die-
+willigung des Bundesamtes durchgeführt werden. Das Bundesamt erteilt die Bewilligung, wenn es festgestellt hat, dass keine seuchenpolizeilichen Gründe entgegenstehen. Es kann die Erteilung der Bewilligung davon abhängig machen, dass die Behörden des Bestimmungslandes die Übernahme der Tiere an der Grenze zugesichert haben.
+2 Durchfuhrsendungen nach Absatz 1 müssen von einem Zeugnis begleitet sein.
 
-ses Zeugnis muss die Bestätigungen nach Artikel 26 enthalten.
+Dieses Zeugnis muss die Bestätigungen nach Artikel 26 enthalten.
 3 Das Zeugnis ist zehn Tage gültig.
 4 Tiere der Rinder-, Schaf-, Ziegen- und Schweinegattung dürfen nur im Bahn- und
+
 Luftverkehr durchgeführt werden.
 5 Ohne Bewilligung, Zeugnis und grenztierärztliche Untersuchung dürfen durchge-
 
@@ -2065,8 +2151,9 @@ Haushunde und Hauskatzen; es gilt Artikel 30.
 
 6 Für die Durchfuhr von Tieren aus der Europäischen Gemeinschaft und aus Nor-
 
-wegen ist keine Bewilligung erforderlich. Die grenztierärztliche Untersuchung umfasst eine Kontrolle der Zeugnisse und der Transportpläne. Vorbehalten bleiben
-Untersuchungen bei Seuchenverdacht und Kontrollen der Einhaltung der Tierschutzvorschriften.104
+wegen ist keine Bewilligung erforderlich. Die grenztierärztliche Untersuchung
+umfasst eine Kontrolle der Zeugnisse und der Transportpläne. Vorbehalten bleiben
+Untersuchungen bei Seuchenverdacht und Kontrollen der Einhaltung der Tierschutzvorschriften.117
 Art. 60
 
 Beförderung der Tiere
@@ -2076,26 +2163,27 @@ Beförderung der Tiere
 dern.
 2 Es dürfen keine inländischen Tiere zugeladen werden.
 
-104
+117
+
+30
 
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
 
-29
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
 
-Landwirtschaft
-
 2. Abschnitt: Durchfuhr von Waren
 Art. 61
-1 Die Durchfuhr von Fleisch und Fleischerzeugnissen sowie von andern Waren tierischer Herkunft, die Träger des Ansteckungsstoffes einer übertragbaren Krankheit
+1 Die Durchfuhr von Fleisch und Fleischerzeugnissen sowie von andern Waren tieri-
+
+scher Herkunft, die Träger des Ansteckungsstoffes einer übertragbaren Krankheit
 sein können, muss so erfolgen, dass eine Seuchenverschleppung ausgeschlossen ist.
 1bis Sendungen von Milch und Milchprodukten mit einem Bruttogewicht von über
-
 20 kg aus anderen Ländern als den Mitgliedstaaten der EU und als Norwegen müssen bei der Durchfuhr von einem Gesundheits- und Genusstauglichkeitszeugnis nach
 Artikel 48a Absatz 3 begleitet sein. Diese Sendungen werden beim schweizerischen
-Eingangszollamt grenztierärztlich untersucht, sofern sie nicht bereits in einem Mitgliedstaat der EU oder in Norwegen untersucht worden sind.105
+Eingangszollamt grenztierärztlich untersucht, sofern sie nicht bereits in einem Mitgliedstaat der EU oder in Norwegen untersucht worden sind.118
 2 Leere Viehtransportfahrzeuge müssen vor der Durchfuhr von Streu und Mistrück-
 
 ständen gereinigt und desinfiziert werden.
@@ -2118,7 +2206,9 @@ Zollager
 1 Waren, die bei der Einfuhr grenztierärztlich untersucht würden, werden vor der
 
 Einlagerung in ein Zollager untersucht.
-2 Die Vorschriften dieser Verordnung werden bei der Untersuchung so weit angewendet, als sie seuchenpolizeilich begründet sind.
+2 Die Vorschriften dieser Verordnung werden bei der Untersuchung so weit ange-
+
+wendet, als sie seuchenpolizeilich begründet sind.
 3 Waren, die bei der Einfuhr von einem Zeugnis begleitet sein müssen, müssen dies
 
 auch bei der Einlagerung in ein Zollager sein.
@@ -2128,25 +2218,25 @@ Bundesamtes.
 5 Waren oder ihre Verpackung dürfen nicht so zu verändert werden, dass ihr Ur-
 
 sprung oder die Angaben über die Fleischkontrolle nicht mehr festgestellt werden
-können.106
+können.119
 
-105
+118
 
 Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 1. Juli 2003 (AS 2003
 1598).
-106 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+119 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
 
-30
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+31
 
 916.443.11
+
+Landwirtschaft
 
 6 Eingelagertes Fleisch und eingelagerte Fleischerzeugnisse dürfen nur mit Geneh-
 
 migung und unter Aufsicht der grenztierärztlichen Organe verändert (zerlegt, umgepackt, anders bezeichnet usw.) werden. Im übrigen gelten die Artikel 96 und 97 der
-Verordnung vom 10. Juli 1926107 zum Zollgesetz.
+Verordnung vom 10. Juli 1926120 zum Zollgesetz.
 7 Sind
 
 Fleisch und Fleischerzeugnisse für Bordbuffetdienste auf internationalen
@@ -2187,16 +2277,6 @@ ein Zeugnis verzichtet.
 
 zu untersuchen.
 
-107
-
-SR 631.01
-
-31
-
-916.443.11
-
-Landwirtschaft
-
 4. Kapitel: Ausfuhr
 1. Abschnitt: Ausfuhr von Tieren
 Art. 64
@@ -2205,14 +2285,28 @@ Prüfung von Ausfuhrbedingungen und Zeugnistexten
 
 1 Die Einfuhrbedingungen des Bestimmungslandes und die allenfalls zwischen Ex-
 
-porteuren und ausländischen Käufern vereinbarten Bedingungen für die gewerbsmässige Ausfuhr von Tieren sowie die Texte der amtstierärztlichen Zeugnisse müssen dem Bundesamt zur Prüfung unterbreitet werden, bevor die Tiere für den Export
-vorbereitet werden.
+porteuren und ausländischen Käufern vereinbarten Bedingungen für die gewerbsmässige Ausfuhr von Tieren sowie die Texte der amtstierärztlichen Zeugnisse
+
+120
+
+32
+
+SR 631.01
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+
+916.443.11
+
+müssen dem Bundesamt zur Prüfung unterbreitet werden, bevor die Tiere für den
+Export vorbereitet werden.
 2 Das Bundesamt genehmigt die Anwendung der Bedingungen und die Zeugnistexte,
+
 wenn sie keine Bestimmungen enthalten, die mit der schweizerischen Tierschutzund Tierseuchengesetzgebung unvereinbar sind. Das Bundesamt kann bestimmen,
 dass amtliche Zeugnisformulare zu verwenden sind.
-3 Das Bundesamt kann auf Verlangen des Bestimmungslandes Bedingungen genehmigen, die im schweizerischen Recht nicht vorgesehen sind.
+3 Das Bundesamt kann auf Verlangen des Bestimmungslandes Bedingungen geneh-
 
-Art. 64a108
+migen, die im schweizerischen Recht nicht vorgesehen sind.
+Art. 64a121
 
 Anerkennung als Ausfuhrbetrieb
 
@@ -2222,36 +2316,22 @@ fahren durch, falls das Bestimmungsland der Tiere eine amtliche Zulassung als Au
 2 Die Anerkennung wird jeweils für die Dauer eines Kalenderjahres erteilt, wenn der
 
 Betrieb die Anforderungen der Tierseuchen- und Tierschutzgesetzgebung sowie
-allenfalls zusätzliche Anforderungen der Gesetzgebung des Bestimmungslandes erfüllt.109
+allenfalls zusätzliche Anforderungen der Gesetzgebung des Bestimmungslandes
+erfüllt.122
 Art. 65
 
 Überwachung der Tierausfuhren
 
-1 Die Exportkontrolltierärzte110 (Art. 5) überwachen die Einhaltung der vom Bun-
+1 Die Exportkontrolltierärzte123 (Art. 5) überwachen die Einhaltung der vom Bun-
 
 desamt genehmigten Bedingungen, führen die vorgeschriebenen Untersuchungen
 durch oder veranlassen sie und stellen die amtstierärztlichen Ausfuhrzeugnisse aus.
 2 Das Bundesamt kann auf Verlangen des Einfuhrlandes oder des schweizerischen
+
 Exporteurs die Aufgaben nach Absatz 1 auch selbst, allenfalls unter Beizug in- oder
 ausländischer Sachverständiger, ausführen. In diesem Fall benachrichtigt es zuvor
 den Kantonstierarzt und den Exporteur.
-
-108
-
-Eingefügt durch Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
-1357).
-109 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-110 Ausdruck gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411). Diese Änderung ist im ganzen Erlass berücksichtigt.
-
-32
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
 Art. 66
-
-916.443.11
 
 Beglaubigung von Zeugnissen
 
@@ -2265,14 +2345,28 @@ Grenztierärztliche Untersuchung
 Ausfuhrsendung von Tieren der Pferde-, Rinder-, Schaf-, Ziegen- und
 Schweinegattung wird beim Ausgangszollamt grenztierärztlich untersucht. Der
 Grenztierarzt kontrolliert namentlich den Gesundheitszustand und die Transportfähigkeit der Tiere sowie die Angaben in den Begleitzeugnissen.
-1bis Ausfuhrsendungen
 
-von Tieren der Pferde-, Rinder-, Schaf-, Ziegen- und
-Schweinegattung nach der Europäischen Gemeinschaft und nach Norwegen werden
-vom Grenztierarzt stichprobenweise untersucht.111
-2 Die grenztierärztlichen Organe sind ermächtigt, auch Ausfuhrsendungen von andern Tieren zu untersuchen.
+121
 
-Art. 68112
+Eingefügt durch Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
+1357).
+122 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+123 Ausdruck gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411). Diese Änderung ist im ganzen Erlass berücksichtigt.
+
+33
+
+916.443.11
+
+Landwirtschaft
+
+1bis Ausfuhrsendungen von Tieren der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung nach der Europäischen Gemeinschaft und nach Norwegen werden vom
+Grenztierarzt stichprobenweise untersucht.124
+2 Die grenztierärztlichen Organe sind ermächtigt, auch Ausfuhrsendungen von an-
+
+dern Tieren zu untersuchen.
+Art. 68125
 
 Kosten
 
@@ -2300,19 +2394,6 @@ a.
 
 andere Herstellungs-, Kontroll- und Kennzeichnungsverfahren;
 
-111
-
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-112 Fassung gemäss Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
-1357).
-
-33
-
-916.443.11
-
-Landwirtschaft
-
 b.
 
 andere Anforderungen an Räume und Einrichtungen von Schlacht-, Zerlegeund Verarbeitungsbetrieben sowie Kühlhäusern;
@@ -2322,7 +2403,10 @@ c.
 die tierärztliche Kontrolle von andern Waren als Fleisch und Fleischerzeugnissen.
 
 4 Das Bundesamt genehmigt die Bedingungen mit Zustimmung des Bundesamtes für
+
 Gesundheitswesen, wenn sie:
+
+124
 
 a.
 
@@ -2332,7 +2416,18 @@ b.
 
 tierärztliche Kontrollen von andern Waren als Fleisch und Fleischerzeugnissen verlangen;
 
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+125 Fassung gemäss Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
+1357).
+
+34
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+
 c.
+
+916.443.11
 
 Kontrollaufträge an andere Vollzugsorgane als Exportkontrolltierärzte für
 Ausfuhrbetriebe (Art. 5) bedingen.
@@ -2345,20 +2440,22 @@ Anerkennung als Ausfuhrbetrieb
 
 beitungsbetriebes oder Kühlhauses das Anerkennungsverfahren durch, falls das Bestimmungsland der Waren eine amtliche Zulassung als Ausfuhrbetrieb fordert.
 2 Das Bundesamt anerkennt den Ausfuhrbetrieb aufgrund von Betriebskontrollen,
+
 nach Anhören der zuständigen kantonalen Behörden, jeweils für die Dauer eines
 Kalenderjahres, wenn:
-
 a.
 
 der Betrieb die Anforderungen der Lebensmittel- und der Tierseuchengesetzgebung sowie die allenfalls abweichenden Anforderungen des Bestimmungslandes erfüllt;
 
-b.113 im Schlachtbetrieb die Fleischkontrolle von Tierärzten oder von nichttierärztlichen Fleischkontrolleuren, die unter ständiger Leitung von Tierärzten
+b.126 im Schlachtbetrieb die Fleischkontrolle von Tierärzten oder von nichttierärztlichen Fleischkontrolleuren, die unter ständiger Leitung von Tierärzten
 arbeiten, durchgeführt wird;
 c.
 
 der Betrieb sich über die allenfalls vom Bundesamt oder vom Bestimmungsland geforderten Laboruntersuchungen ausweist.
 
-3 Das Bundesamt verleiht dem anerkannten Ausfuhrbetrieb eine amtliche Kontrollnummer und teilt ihm die nötigen Exportkontrolltierärzte und Stellvertreter zu.
+3 Das Bundesamt verleiht dem anerkannten Ausfuhrbetrieb eine amtliche Kontroll-
+
+nummer und teilt ihm die nötigen Exportkontrolltierärzte und Stellvertreter zu.
 4 Das Verzeichnis der anerkannten Ausfuhrbetriebe wird periodisch in den «Mittei-
 
 lungen des Bundesamtes für Veterinärwesen» veröffentlicht.
@@ -2367,19 +2464,7 @@ lungen des Bundesamtes für Veterinärwesen» veröffentlicht.
 vorgenommen werden, müssen die Pläne dem Bundesamt zur Prüfung unterbreitet
 werden. Das Bundesamt prüft, ob die Voraussetzungen für die Anerkennung erfüllt
 bleiben.
-
-113
-
-34
-
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
 Art. 71
-
-916.443.11
 
 Erneuerung oder Entzug der Anerkennung
 
@@ -2391,7 +2476,18 @@ Behörden sowie allenfalls in- und ausländische Sachverständige bei.
 
 gen des Bestimmungslandes und die Voraussetzungen für die Anerkennung erfüllt.
 Andernfalls zieht das Bundesamt die Anerkennung vorübergehend oder auf unbestimmte Zeit zurück.
+
+126
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+
+35
+
+916.443.11
 Art. 72
+
+Landwirtschaft
 
 Überwachung der Ausfuhrbetriebe
 
@@ -2408,11 +2504,12 @@ die kantonalen Behörden.
 
 des schweizerischen Exporteurs nötigenfalls Übersichtsuntersuchungen durch oder
 veranlasst sie, wenn diese eine unabdingbare Voraussetzung für die Anerkennung
-von Ausfuhrbetrieben oder für die Ausfuhr bilden.114
+von Ausfuhrbetrieben oder für die Ausfuhr bilden.127
 4 Gebinde für die Beförderung von Fleisch und Fleischerzeugnissen ins Ausland
-müssen den Amtsstempel des Exportkontrolltierarztes des Ausfuhrbetriebes oder
-eine gleichwertige Markierung tragen. Vorbehalten bleiben zwischenstaatliche Vereinbarungen.
 
+müssen den Amtsstempel des Exportkontrolltierarztes des Ausfuhrbetriebes oder
+eine gleichwertige Markierung tragen. Vorbehalten bleiben zwischenstaatliche
+Vereinbarungen.
 Art. 73
 
 Beglaubigung von Zeugnissen
@@ -2426,33 +2523,38 @@ Grenztierärztliche Untersuchung
 
 der-, Schaf-, Ziegen- und Schweinegattung werden nach den Artikeln 15–24 und 81
 grenztierärztlich untersucht.
-1bis Ausfuhrsendungen von Fleisch von Tieren der Pferde-, Rinder-, Schaf-, Ziegen-
-
-und Schweinegattung nach der Europäischen Gemeinschaft und nach Norwegen
-werden vom Grenztierarzt stichprobenweise untersucht. 115
-
-114
-
-Fassung gemäss Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
-1357).
-115 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-
-35
-
-916.443.11
-
-Landwirtschaft
-
+1bis Ausfuhrsendungen von Fleisch von Tieren der Pferde-, Rinder-, Schaf-, Ziegenund Schweinegattung nach der Europäischen Gemeinschaft und nach Norwegen
+werden vom Grenztierarzt stichprobenweise untersucht. 128
 2 Die
 
 grenztierärztlichen Organe sind ermächtigt, auch Ausfuhrsendungen von
 Fleisch anderer Tierarten und von Fleischerzeugnissen zu untersuchen.
-Art. 75116
+Art. 75129
 
 Kosten
 
 Der Ausfuhrbetrieb trägt die Kosten im Zusammenhang mit der amtlichen Anerkennung. Die Kosten für die übrigen Verrichtungen nach den Artikeln 69–74 trägt derjenige, der sie veranlasst (Art. 82).
+
+127
+
+Fassung gemäss Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
+1357).
+128 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+129 Fassung gemäss Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
+1357).
+
+36
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+
+Art. 75a130
+
+916.443.11
+
+Knochen und Schwarten
+
+Die Ausfuhr von Knochen und Schwarten richtet sich nach Artikel 77.
 
 3. Abschnitt: Ausfuhr von andern Waren
 Art. 76
@@ -2472,61 +2574,67 @@ Heilmittelgesetzes vom 15. Dezember 2000: Artikel 69–75 dieser Verordnung;
 
 b.
 
-für andere Waren: Artikel 64–68.117
+für andere Waren: Artikel 64–68.131
 
-3 Die grenztierärztlichen Organe sind ermächtigt, Ausfuhrsendungen von Waren
+3 Die
+
+grenztierärztlichen Organe sind ermächtigt, Ausfuhrsendungen von Waren
 nach Absatz 1 zu kontrollieren.
-
-Art. 76a118
+Art. 76a132
 
 Bruteier
 
 Bruteier und Bruteierverpackungen zum Versand nach der Europäischen Gemeinschaft und nach Norwegen müssen einzeln mit der Herkunftsangabe CH-... (Nummer des Herkunftsbetriebes) gekennzeichnet sein.
-Art. 77119
+Art. 77133
 
-Tierische Abfälle
+Tierische Nebenprodukte
 
-1 Tierkörper und Fleischabfälle dürfen nur mit Bewilligung des Bundesamtes ausge-
+1 Tierische Nebenprodukte dürfen nur mit Bewilligung des Bundesamtes ausgeführt
 
-führt werden. Das Bundesamt legt das Ausfuhrgesuch dem am Herkunftsort zuständigen Kantonstierarzt zum Bericht und Antrag vor.
-
-116
-
-Fassung gemäss Ziff. I der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990 (AS 1990
-1357).
-117 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-118 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1411).
-119 Fassung gemäss Art. 29 Ziff. 5 der V vom 3. Febr. 1993 über die Entsorgung tierischer
-Abfälle (SR 916.441.22).
-
-36
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-
-916.443.11
-
+werden.
 2 Das Bundesamt erteilt die Bewilligung, wenn:
 
 a.
 
-es festgestellt hat, dass keine seuchenpolizeilichen Gründe entgegenstehen;
+es festgestellt hat, dass keine seuchenpolizeilichen Gründe entgegenstehen
+und Gewähr für die Beachtung der Einfuhrbedingungen des Bestimmungslandes besteht;
 
 b.
 
-der Kantonstierarzt bestätigt hat, dass Gewähr geboten ist für die Beachtung
-der Einfuhrbedingungen des Bestimmungslandes;
+der Gesuchsteller nachweist, dass er im Falle einer Einfuhrbeschränkung des
+Bestimmungslandes die Ware im Inland nach Artikel 39 VTNP134 entsorgen
+kann;
 
+130
+131
+
+Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+132 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1411).
+133 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
+134 SR 916.441.22
+
+37
+
+916.443.11
 c.
 
-der Gesuchsteller nachweist, dass er im Falle einer Einfuhrbeschränkung des
-Bestimmungslandes die Ware im Inland vorschriftsgemäss entsorgen kann;
+Landwirtschaft
 
-d.
+die grenzüberschreitende Entsorgung von tierischen Nebenprodukten der
+Kategorien 1 und 2 nach den Artikeln 4 und 5 VTNP mit dem Bestimmungsland abgesprochen wurde.
 
-die grenzüberschreitende Entsorgung gefährlicher tierischer Abfälle mit dem
-Bestimmungsland abgesprochen wurde.
+3 Das Bundesamt legt das Ausfuhrgesuch dem für den Entsorgungsbetrieb nach
+
+Absatz 2 Buchstabe b zuständigen Kantonstierarzt zum Bericht und zum Antrag vor.
+4 Die Bewilligung ist mit der Auflage zu verbinden, dass die Menge der exportierten
+
+tierischen Nebenprodukte dem Bundesamt monatlich gemeldet wird.
+5 Vorbehalten bleibt die abfallrechtliche Bewilligung des Bundesamtes für Umwelt-,
+
+Wald und Landschaft nach dem Umweltschutzgesetz vom 7. Oktober 1983135.
 
 5. Kapitel: Ein-, Durch- und Ausfuhrverbote
 1. Abschnitt: Verbote aus Gründen des Tier- und Artenschutzes
@@ -2535,46 +2643,53 @@ Art. 78
 
 tikeln 20 Absatz 1 und 22 Absatz 2 Buchstabe g des Tierschutzgesetzes vom 9. März
 1978 und Artikel 66 Absatz 1 Buchstaben d und h der Tierschutzverordnung vom
-27. Mai 1981120 (Schlachten ohne Betäubung, Amputieren der Krallen von Katzen
+27. Mai 1981136 (Schlachten ohne Betäubung, Amputieren der Krallen von Katzen
 und anderen Feliden, Coupieren von Hundeohren und -ruten, Zerstören der Stimmorgane, Kürzen der Schwanzrübe bei Pferden oder des Schwanzes bei Tieren der
-Rindergattung, Erzeugung von Kippohren bei Hunden) ist verboten.121
+Rindergattung, Erzeugung von Kippohren bei Hunden) ist verboten.137
 2 Tiere, an denen verbotene Handlungen nach Absatz 1 vorgenommen worden sind,
 
 dürfen nicht eingeführt werden, wenn sie eigens zur Vornahme dieser verbotenen
 Handlungen aus der Schweiz ausgeführt worden sind.
 3 Die Einfuhr von Hunden mit coupierten Ohren oder Ruten ist verboten. Vom Ein-
 
-fuhrverbot ausgenommen sind Hunde ausländischer Halter, die für Ferien oder andere Kurzaufenthalte vorübergehend in die Schweiz kommen, sowie die Einfuhr als
-Umzugsgut.122
-4 Die Einfuhr von Fleisch und Fleischerzeugnissen von Schildkröten sowie von Erzeugnissen mit geringem Schildkrötenfleischanteil und solchen, welche die Gewebestruktur des Fleisches nicht mehr aufweisen, ist verboten.123
+fuhrverbot ausgenommen sind Hunde ausländischer Halter, die für Ferien oder
+andere Kurzaufenthalte vorübergehend in die Schweiz kommen, sowie die Einfuhr
+als Umzugsgut.138
+4 Die
 
-120
-121
+Einfuhr von Fleisch und Fleischerzeugnissen von Schildkröten sowie von
+Erzeugnissen mit geringem Schildkrötenfleischanteil und solchen, welche die Gewebestruktur des Fleisches nicht mehr aufweisen, ist verboten.139
 
+135
+136
+137
+
+SR 814.01
 SR 455.1
 Fassung gemäss Ziff. III 2 der V vom 14. Mai 1997, in Kraft seit 1. Juli 1997 (AS 1997
 1121).
-122 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+138 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
-123 Siehe auch Art. 90 hiernach.
+139 Siehe auch Art. 90 hiernach.
 
-37
+38
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
 
-Landwirtschaft
-
 2. Abschnitt: Seuchenpolizeiliche Verbote
-Verbot der Ein- und Durchfuhr von Affen und Halbaffen124
-
 Art. 79
+
+Verbot der Ein- und Durchfuhr von Affen und Halbaffen140
 
 1 Die Ein- und Durchfuhr von Affen (Simiae) und Halbaffen (Prosimiae) ist ver-
 
 boten, ausgenommen die Durchfuhr im Luftverkehr, wenn die Tiere das Flugzeug
 nicht verlassen.
-2 Das Bundesamt erteilt ausnahmsweise eine Einfuhrbewilligung, wenn durch geeignete Vorsichtsmassnahmen die Übertragung von Krankheiten ausgeschlossen werden kann und die Tiere:
+2 Das Bundesamt erteilt ausnahmsweise eine Einfuhrbewilligung, wenn durch geeig-
 
+nete Vorsichtsmassnahmen die Übertragung von Krankheiten ausgeschlossen werden kann und die Tiere:
 a.
 
 für wissenschaftliche Institute und Betriebe bestimmt sind, die besondere
@@ -2592,7 +2707,7 @@ d.
 
 als Umzugsgut eingeführt werden.
 
-Art. 79a125
+Art. 79a141
 
 Andere Ein- und Durchfuhrverbote
 
@@ -2614,8 +2729,6 @@ die Seucheneinschleppung durch geeignete Vorsichtsmassnahmen ausgeschlossen wird
 Art. 80
 1 Tiertransporte müssen folgenden Vorschriften genügen:
 
-124
-
 a.
 
 dem Europäischen Übereinkommen vom 13. Dezember 1968 über den
@@ -2624,31 +2737,33 @@ Schutz von Tieren auf internationalen Transporten;
 b.
 
 dem Tierschutzgesetz vom 9. März 1978 und der Tierschutzverordnung vom
-27. Mai 1981126.
+27. Mai 1981142.
+
+140
 
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
-125 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+141 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
-126 SR 455.1
+142 SR 455.1
 
-38
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+39
 
 916.443.11
 
+Landwirtschaft
+
 2 Bei Bahn- und Strassentransporten müssen den Tieren mindestens die in Anhang 4
 
-der Tierschutzverordnung vom 27. Mai 1981 aufgeführten Ladeflächen zur Verfügung stehen.127
+der Tierschutzverordnung vom 27. Mai 1981 aufgeführten Ladeflächen zur Verfügung stehen.143
 3 Wer Tiere gewerbsmässig nach der Europäischen Gemeinschaft und nach Norwe-
 
-gen transportiert oder von dort holt, benötigt eine Genehmigung des Bundesamtes.128
+gen transportiert oder von dort holt, benötigt eine Genehmigung des Bundesamtes.144
 4 Für den gewerbsmässigen Transport von Haustieren der Pferde-, Rinder-, Schaf-,
 
 Ziegen- und Schweinegattung von und nach der Europäischen Gemeinschaft und
 Norwegen ist ein Transportplan zu erstellen, sofern der Transport länger als acht
-Sunden dauert.129
+Sunden dauert.145
 
 2. Abschnitt: Transportmittel, Anlagen und Einrichtungen
 Art. 81
@@ -2659,23 +2774,27 @@ mittel, Anlagen, Einrichtungen und Geräte sind sauber zu halten und, soweit erf
 
 mittel, Anlagen, Einrichtungen und Geräte den Anforderungen der Tierseuchen-,
 Lebensmittel- und Tierschutzgesetzgebung genügen. Sie ordnen die notwendigen
-Massnahmen an oder erstatten Meldung an die zuständige Behörde.130
-3 Der Grenztierarzt kann die Reinigung und Desinfektion von Transportmitteln, Anlagen, Einrichtungen und Geräten anordnen.
+Massnahmen an oder erstatten Meldung an die zuständige Behörde.146
+3 Der Grenztierarzt kann die Reinigung und Desinfektion von Transportmitteln, An-
+
+lagen, Einrichtungen und Geräten anordnen.
 
 7. Kapitel: Gebühren
 Art. 82
 1 Die Gebühren für Dienstleistungen des Bundesamtes richten sich nach der Verord-
 
-nung vom 30. Oktober 1985131 über Gebühren des Bundesamtes für Veterinärwesen.
+nung vom 30. Oktober 1985147 über Gebühren des Bundesamtes für Veterinärwesen.
 2 Die Kantone können für Dienstleistungen zum Vollzug dieser Verordnung Gebüh-
 
 ren nach kantonalem Recht erheben.
 
-127
-128
-129
-130
-131
+143
+144
+145
+146
+147
+
+40
 
 Fassung gemäss Ziff. III 2 der V vom 14. Mai 1997, in Kraft seit 1. Juli 1997 (AS 1997
 1121).
@@ -2687,11 +2806,9 @@ Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 
 1411).
 SR 916.472
 
-39
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
-
-Landwirtschaft
 
 8. Kapitel: Verfahrens- und Strafbestimmungen
 1. Abschnitt: Verfahrensbestimmungen
@@ -2699,7 +2816,8 @@ Art. 83
 
 Verfügungen
 
-Für Bewilligungen und andere Verfügungen gilt das Verwaltungsverfahrensgesetz132.
+Für Bewilligungen und andere Verfügungen gilt das Verwaltungsverfahrensgesetz
+vom 20. Dezember 1968148.
 Art. 84
 
 Beschwerdeverfahren
@@ -2707,12 +2825,14 @@ Beschwerdeverfahren
 1 Der Zollmeldepflichtige oder der Eigentümer beanstandeter Tiere und Waren kann
 
 gegen die Verfügung des Grenztierarztes spätestens an dem der Mitteilung der Verfügung folgenden Werktag, für Beanstandungen gestützt auf das Lebensmittelgesetz
-vom 9. Oktober 1992 innert fünf Tage beim Bundesamt schriftlich Einsprache erheben. Die Einsprache hat keine aufschiebende Wirkung; diese kann vom Bundesamt
-auf Gesuch hin gewährt werden.133
+vom 9. Oktober 1992 innert fünf Tage beim Bundesamt schriftlich Einsprache
+erheben. Die Einsprache hat keine aufschiebende Wirkung; diese kann vom Bundesamt auf Gesuch hin gewährt werden.149
 2 Gegen Verfügungen des Bundesamtes ist die Beschwerde an die Rekurskommis-
 
-sion EVD zulässig.134
-3 Das Einsprache- und Beschwerdeverfahren richtet sich nach dem Verwaltungsverfahrensgesetz135.
+sion EVD zulässig.150
+3 Das Einsprache- und Beschwerdeverfahren richtet sich nach dem Verwaltungs-
+
+verfahrensgesetz151.
 4 Gegen Verfügungen der Organe von Kantonen und Gemeinden ist die Beschwerde
 
 an die vom Kanton bezeichnete Stelle zulässig.
@@ -2729,27 +2849,28 @@ wenn sie beim oder unmittelbar nach dem Grenzübertritt entdeckt werden und nich
 bereits durch die Zollorgane beschlagnahmt worden sind. Die Vollzugsorgane an der
 Grenze weisen Tiere, deren Einfuhr nach Artikel 78 verboten ist, nach Möglichkeit
 zurück.
+
 2 Die Behörde, die eine Verwaltungsstrafuntersuchung durchführt, beschlagnahmt
 
 widerrechtlich eingeführte Tiere oder Waren, die im Inland entdeckt werden, und
 benachrichtigt die für den Vollzug der Lebensmittel- und der Tierseuchengesetzgebung zuständigen kantonalen Behörden. Diese treffen unverzüglich die unaufschiebbaren, zum Schutz der Gesundheit von Mensch und Tier erforderlichen Mass-
 
-132
-133
+148
+149
 
 SR 172.021
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
-134 Fassung gemäss Anhang 3 Ziff. 39 der V vom 3. Febr. 1993 über Organisation und
+150 Fassung gemäss Anhang 3 Ziff. 39 der V vom 3. Febr. 1993 über Organisation und
 Verfahren eidgenössischer Rekurs- und Schiedskommissionen, in Kraft seit 1. Jan. 1994
 (SR 173.31).
-135 SR 172.021
+151 SR 172.021
 
-40
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+41
 
 916.443.11
+
+Landwirtschaft
 
 nahmen wie Quarantänierung, Untersuchung, Schlachtung oder unschädliche Beseitigung.
 3 Entdecken die kantonalen Behörden widerrechtlich eingeführte Tiere oder Waren
@@ -2757,7 +2878,7 @@ nahmen wie Quarantänierung, Untersuchung, Schlachtung oder unschädliche Beseit
 im Inland, so beschlagnahmen sie die Tiere oder Waren, treffen unverzüglich die
 unaufschiebbaren, zum Schutz der Gesundheit von Mensch und Tier erforderlichen
 Massnahmen und erstatten dem Bundesamt Anzeige. Tiere, die den Bestimmungen
-der Artenschutzverordnung vom 19. August 1981136 unterstehen, können nach Absprache mit den kantonalen Behörden vom Bundesamt beschlagnahmt werden. Ist
+der Artenschutzverordnung vom 19. August 1981152 unterstehen, können nach Absprache mit den kantonalen Behörden vom Bundesamt beschlagnahmt werden. Ist
 bereits eine Verwaltungsstrafuntersuchung eröffnet worden, so beschlagnahmt nach
 Möglichkeit die Behörde, welche die Untersuchung leitet, die Tiere oder Waren und
 ordnet nach Absprache mit den kantonalen Behörden die zu treffenden Massnahmen
@@ -2796,27 +2917,31 @@ Mitwirkung des Bundesamtes, die Untersuchung durch.
 2 Die Zollverwaltung eröffnet und vollstreckt für Rechnung des Bundesamtes die
 
 Strafbescheide und -verfügungen wegen Widerhandlungen, die von der Zollverwaltung untersucht wurden.
-3 Massgebend sind die Straftatsbestände des Strafgesetzbuches137 sowie der Tierschutz-, Tierseuchen-, Lebensmittel-, Landwirtschafts- und Zollgesetzgebung.
+3 Massgebend sind die Straftatsbestände des Strafgesetzbuches153 sowie der Tier-
 
-136
-137
+schutz-, Tierseuchen-, Lebensmittel-, Landwirtschafts- und Zollgesetzgebung.
+
+152
+153
+
+42
 
 SR 453
 SR 311.0
 
-41
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
-
-Landwirtschaft
 
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 87
-1 Das Eidgenössische Volkswirtschaftsdepartement und das Eidgenössische Finanzdepartement, in technischer Hinsicht das Bundesamt und die Zollverwaltung, vollziehen diese Verordnung.
+1 Das Eidgenössische Volkswirtschaftsdepartement und das Eidgenössische Finanz-
+
+departement, in technischer Hinsicht das Bundesamt und die Zollverwaltung, vollziehen diese Verordnung.
 2 Das Bundesamt erlässt die zur Sicherung eines sachgemässen und einheitlichen
 
-Vollzugs erforderlichen Ausführungsvorschriften technischer Art.138
+Vollzugs erforderlichen Ausführungsvorschriften technischer Art.154
 
 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 88
@@ -2826,34 +2951,32 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 13. Juni 1977139 über die veterinärrechtliche Regelung
+die Verordnung vom 13. Juni 1977155 über die veterinärrechtliche Regelung
 der Ein-, Durch- und Ausfuhr von Tieren und Waren;
 
 b.
 
 die Verfügung Nr. 4/68 des Eidgenössischen Veterinäramtes vom 22. Januar
-1968140 über die Ein- und Durchfuhr von Affen;
+1968156 über die Ein- und Durchfuhr von Affen;
 
 c.
 
-die Verordnung (1/74) vom 13. Mai 1974141 über die Ein- und Durchfuhr
+die Verordnung (1/74) vom 13. Mai 1974157 über die Ein- und Durchfuhr
 von Papageien und Sittichen.
 
 Art. 89
 
 Änderung bisherigen Rechts
 
-1. Die Tierschutzverordnung vom 27. Mai 1981142 wird wie folgt geändert:
+1. Die Tierschutzverordnung vom 27. Mai 1981158 wird wie folgt geändert:
 Art. 66 Abs. 1 Bst. h
 ...
 
-138
-139
-140
-141
-142
-
-42
+154
+155
+156
+157
+158
 
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
 1411).
@@ -2862,14 +2985,16 @@ Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 
 [AS 1974 1001]
 SR 455.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+43
 
 916.443.11
 
-2. Die Lebensmittelverordnung vom 26. Mai 1936143 wird wie folgt geändert:
+Landwirtschaft
+
+2. Die Lebensmittelverordnung vom 26. Mai 1936159 wird wie folgt geändert:
 Art. 127 Abs. 5
 ...
-3. Die Eidgenössische Fleischschauverordnung vom 11. Oktober 1957144 wird wie
+3. Die Eidgenössische Fleischschauverordnung vom 11. Oktober 1957160 wird wie
 folgt geändert:
 Art. 1 Abs. 3
 ...
@@ -2887,27 +3012,27 @@ Gliederungstitel vor Art. 108
 ...
 Art. 108 Abs. 3
 ...
-143
 
-[BS 4 469; AS 1948 555, 1951 135, 1952 889, 1954 1354, 1957 919 Art. 120 Abs. 2
-971, 1960 305, 1963 1149, 1964 925, 1965 411, 1966 509, 1967 1523, 1969 237, 1971
-158, 1972 135 442 Art. 91 1772, 1973 962 Ziff. II, 1975 653 662, 1976 1718, 1978
-1585, 1979 1760, 1980 1155 1514, 1981 1364 2004, 1982 1966, 1984 427, 1985 633,
-1986 418 1924 Ziff. II 1, 1987 530 Art. 14 1727, 1988 1345, 1989 2365, 1990 1549,
-1991 370 Anhang Ziff. 7 1981 Ziff. II 2, 1996 838 Art. 37. AS 1995 1491 Art. 439
-Bst. a]
-144 [AS 1957 919, 1964 63, 1970 160, 1985 43, 1987 820, 1988 800 Art. 89 Ziff. 3, 1993
-920 Art. 29 Ziff. 2 3373, 1995 1666 Anhang 3 Ziff. 1 1698. AS 1997 1121 Ziff. III 1]
+159
 
-43
+[BS 4 469; AS 1948 555, 1951 135, 1952 889, 1954 1354, 1957 919 Art. 120 Abs. 2 971,
+1960 305, 1963 1149, 1964 925, 1965 411, 1966 509, 1967 1523, 1969 237, 1971 158,
+1972 135 442 Art. 91 1772, 1973 962 Ziff. II, 1975 653 662, 1976 1718, 1978 1585, 1979
+1760, 1980 1155 1514, 1981 1364 2004, 1982 1966, 1984 427, 1985 633, 1986 418 1924
+Ziff. II 1, 1987 530 Art. 14 1727, 1988 1345, 1989 2365, 1990 1549, 1991 370 Anhang
+Ziff. 7 1981 Ziff. II 2, 1996 838 Art. 37. AS 1995 1491 Art. 439 Bst. a]
+160 [AS 1957 919, 1964 63, 1970 160, 1985 43, 1987 820, 1988 800 Art. 89 Ziff. 3, 1993 920
+Art. 29 Ziff. 2 3373, 1995 1666 Anhang 3 Ziff. 1 1698. AS 1997 1121 Ziff. III 1]
+
+44
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
 
-Landwirtschaft
-
 Art. 111
 Aufgehoben
-4. Die Tierseuchenverordnung vom 15. Dezember 1967145 wird wie folgt geändert:
+4. Die Tierseuchenverordnung vom 15. Dezember 1967161 wird wie folgt geändert:
 Art. 2
 ...
 Art. 14 Ziff. 14.1
@@ -2916,32 +3041,32 @@ Art. 16 Ziff. 16.3
 ...
 Art. 61 Ziff. 61.3
 ...
-5. Die Verordnung vom 1. Mai 1974146 über die Herstellung, die Einfuhr, den Vertrieb und die Prüfung von immunbiologischen Erzeugnissen für den tierärztlichen
+5. Die Verordnung vom 1. Mai 1974162 über die Herstellung, die Einfuhr, den Vertrieb und die Prüfung von immunbiologischen Erzeugnissen für den tierärztlichen
 Gebrauch wird wie folgt geändert:
 Art. 3 Ziff. 3.2.2, 3.2.3 und 3.2.4
 Aufgehoben
-6. Die Verordnung vom 30. Oktober 1985147 über Gebühren des Bundesamtes für
+6. Die Verordnung vom 30. Oktober 1985163 über Gebühren des Bundesamtes für
 Veterinärwesen (GebVET) wird wie folgt geändert:
 Art. 15 Einleitungssatz sowie Tabelle Bst. a, e und f
 ...
 Art. 16
 ...
 
-145
+161
 
 [AS 1967 2042, 1971 371, 1974 840, 1976 1136, 1977 1194 Art. 84 Abs. 1, 1978 325,
 1980 1064, 1981 572 Art. 72 Ziff. 4, 1982 1300, 1984 1039, 1985 1346, 1988 206, 1990
-375, 1991 370 Anhang Ziff. 22 1333, 1993 920 Art. 29 Ziff. 4 3373. AS 1995 3716 Art.
-314 Ziff. 1]
-146 [AS 1974 914, 1988 800 Art. 89 Ziff. 5, 1993 879 Anhang 3 Ziff. 40. AS 1995 3805
+375, 1991 370 Anhang Ziff. 22 1333, 1993 920 Art. 29 Ziff. 4 3373. AS 1995 3716
+Art. 314 Ziff. 1]
+162 [AS 1974 914, 1988 800 Art. 89 Ziff. 5, 1993 879 Anhang 3 Ziff. 40. AS 1995 3805
 Art.32]
-147 SR 916.472. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+163 SR 916.472. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-44
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+45
 
 916.443.11
+
+Landwirtschaft
 
 Art. 17 Bst. a und b
 ...
@@ -2953,29 +3078,22 @@ Art. 21a
 ...
 
 3. Abschnitt: Übergangsbestimmung
-Art. 90
-Für die Artikel 5 Absatz 1 und 39 Absatz 5 sowie Artikel 73 der Eidgenössischen
-Fleischschauverordnung vom 11. Oktober 1957148 gilt bis 31. Dezember 1988 folgende Übergangsregelung:
-a.
+Art. 90164
 
-die bisherigen Exportkontrolltierärzte für Ausfuhrbetriebe üben ihre Tätigkeit bis zur Ernennung der Exportkontrolltierärzte durch das Bundesamt
-weiter aus;
+Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
-b.
-
-Versandgebinde dürfen noch wie bisher mit dem Namen des schweizerischen Empfängers, ohne Angabe des ausländischen Herstellers oder Lieferanten und ohne Sachbezeichnung eingeführt werden;
-
-c.
-
-Lebensmittel, die Schildkrötenfleisch enthalten, welche beim Inkrafttreten
-dieser Verordnung bereits eingeführt waren, dürfen noch in den Verkehr gebracht werden.
+Auf Einfuhrsendungen aus Estland, Lettland, Litauen, Malta, Polen, Slowenien,
+Ungarn, Zypern, der Slowakei und der Tschechischen Republik ist Artikel 49 Absatz 3bis in der neuen Form erst ab dem 1. Januar 2005 anwendbar. Bis zu diesem
+Zeitpunkt gilt Artikel 49 Absätze 1–3.
 
 4. Abschnitt: Inkrafttreten
 Art. 91
 1 Diese Verordnung tritt am 1. Juni 1988 in Kraft.
 2 Erst am 1. Januar 1989 treten in Kraft:
 
-148
+164
+
+46
 
 a.
 
@@ -2986,16 +3104,12 @@ b.
 
 Artikel 55 Absatz 1 Buchstaben b, c, e und f.
 
-[AS 1957 919, 1964 63, 1970 160, 1985 43, 1987 820, 1988 800 Art. 89 Ziff. 3, 1993
-920 Art. 29 Ziff. 2 3373, 1995 1666 Anhang 3 Ziff. 1 1698. AS 1997 1121 Ziff. III 1]
+Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3113).
 
-45
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
 
 916.443.11
-
-Landwirtschaft
-
-Anhang149
+Anhang165
 (Art. 79a)
 
 Ein- und Durchfuhrverbote im Reisendenverkehr
@@ -3025,13 +3139,27 @@ und Wildschweinen
 2.4 Europa: Moldavien, Russland, Türkei,
 Ukraine, Weissrussland
 
+3 Erzeugnisse von Hausgeflügel
+
+3.1 Afrika: alle Länder
+3.2 Asien: alle Länder
+3.3 Europa: Moldawien, Russland, Türkei,
+Ukraine, Weissrussland
+
 a
 
 Erzeugnisse, die im Handelswarenverkehr grenztierärztlich kontrolliert werden müssen.
 
-149
+165
 
 Aufgehoben durch Ziff. III 2 der V vom 14. Mai 1997 (AS 1997 1121). Fassung gemäss
-Ziff. III 2 der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4065).
+Ziff. III 2 der V vom 16. Okt. 2002 (AS 2002 4065). Bereinigt durch Ziff. II der V vom
+23. Juni 2004 (AS 2004 3113).
 
-46
+47
+
+916.443.11
+
+48
+
+Landwirtschaft
