@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordonnance du 23 novembre 1994 sur l'infrastructure aéronautique (OSIA)"
 short: "OSIA"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20000301-fr-pdf-a.pdf"
+version: "2000-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20000501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’infrastructure aéronautique
 748.131.1
 
 (OSIA)
-du 23 novembre 1994 (Etat le 28 mars 2000)
+du 23 novembre 1994 (Etat le 6 juin 2000)
 
 Le Conseil fédéral suisse,
 vu les articles 3, 6a, 8, 12, 36, 40, 41, 42 et 111 de la loi fédérale
@@ -198,9 +198,8 @@ d’approbation de plans, d’approbation de règlements d’exploitation, d’o
 concession ou d’octroi d’une autorisation d’exploitation:
 a.
 
-dix jours ouvrables, à compter de la réception de la demande complète,
-jusqu’à la transmission aux cantons et aux autorités fédérales concernées ou
-à la notification aux intéressés;
+dix jours ouvrables, à compter de la réception de la demande complète, jusqu’à la transmission aux cantons et aux autorités fédérales concernées ou à
+la notification aux intéressés;
 
 b.
 
@@ -297,10 +296,10 @@ e.
 
 comprendre un projet de règlement d’exploitation.
 
-2 L’autorité
+2 L’autorité concédante peut exiger des garanties détaillées sur le financement lors-
 
-concédante peut exiger des garanties détaillées sur le financement
-lorsqu’elle a de sérieux doutes sur la capacité du requérant à financer les installations et l’exploitation de l’aéroport.
+qu’elle a de sérieux doutes sur la capacité du requérant à financer les installations et
+l’exploitation de l’aéroport.
 
 5
 
@@ -1052,221 +1051,111 @@ coordination et la simplification des procédures de décision (RO 2000 703).
 Aviation
 
 Section 2: Réglementation applicable aux vols de nuit
-Art. 39
-
-Vols de nuit (de 22 heures à 6 heures)
-
-1 En
-
-autorisant les décollages et les atterrissages des aéronefs à moteur entre
-22 heures et 6 heures, il y a lieu de faire preuve de la plus grande réserve, quel que
-soit le nombre total des mouvements.
-
-2 Sont admis:
-
-a.
-
-sans autorisation spéciale:
-1. les vols du trafic de lignes qui sont effectués selon les horaires approuvés par l’office,
-2. les vols de recherche et de sauvetage,
-3. les vols d’aéronefs militaires suisses;
-
-b.
-
-avec l’autorisation de l’office:
-1. les vols commerciaux du trafic hors des lignes,
-2. les vols d’aéronefs d’Etat ou les vols prévus pour des tâches de police
-et de surveillance;
-
-c.
-
-avec l’autorisation du chef d’aérodrome:
-1. les vols privés à destination ou en provenance d’un autre aérodrome
-suisse, dans la mesure où le chef de ce dernier les a approuvés;
-2. les vols privés à destination ou en provenance de l’étranger,
-3. les vols de contrôle urgents,
-4. les vols d’entraînement, dans la mesure où ils ne sont pas interdits la
-nuit par le règlement d’exploitation de l’aérodrome.
-
-3 Sont réservées la réglementation des vols de nuit figurant dans les concessions des
-aéroports et les autres restrictions figurant dans les règlements officiellement approuvés, qui régissent l’exploitation des aérodromes.
-4 Le nombre des décollages et des atterrissages de nuit doit figurer dans la statistique
-
-des aérodromes.
-
-Section 3: Zones de bruit
-Art. 40
+Art. 3917
 
 Principes
 
-1 Pour chaque aéroport sis en Suisse, l’exploitant doit établir des zones de bruit.
+1 Les décollages et les atterrissages de vols non commerciaux sont interdits entre
 
-Pour l’aéroport de Bâle-Mulhouse, l’office établit, s’il le faut, des zones de bruit.
-2 Les gouvernements des cantons intéressés, l’office et l’Office fédéral de l’environnement, des forêts et du paysage (OFEFP) sont entendus.
-3 La mise des plans à l’enquête publique, la procédure d’opposition, l’approbation et
-la publication des plans de zone ainsi que l’indemnisation des propriétaires fonciers
-lésés sont réglées par les articles 43 et 44 LA.
+22 heures et 6 heures.
+2 Les
 
-16
+décollages et les atterrissages de vols commerciaux sont restreints entre
+22 heures et 6 heures selon les prescriptions des art. 39a et 39b.
 
-Infrastructure aéronautique
+3
 
-748.131.1
+L’exploitant de l’aérodrome peut accorder des dérogations aux prescriptions des
+al. 1 et 2 en cas d’événements exceptionnels imprévus. Il signale ces dérogations à
+l’office.
+4 Les atterrissages de détresse ainsi que les décollages et les atterrissages liés à des
+vols de recherche et de sauvetage, des vols d’ambulance et de police, des vols de
+secours en cas de catastrophe, des vols d’avions militaires suisses et des vols
+d’aéronefs d’Etat autorisés par l’office ne sont soumis à aucune restriction.
+5 Le nombre des décollages et des atterrissages effectués entre 22 heures et 6 heures
+ainsi que les types d’avions utilisés doivent figurer dans la statistique des aérodromes.
+6 Les entreprises de transport aérien planifient avec une grande retenue les vols entre
 
-4 Si la situation change considérablement, en particulier à la suite de modifications
+22 heures et 6 heures.
+Art. 39a18
 
-apportées à l’exploitation d’un aéroport ou grâce aux progrès techniques, le département ordonne d’établir à nouveau les zones de bruit et fixe les délais d’exécution.
-Art. 41
+Restrictions pour des vols commerciaux sur les aéroports nationaux
+de Genève et Zurich
 
-Exposition au bruit
+1 Les décollages sur les aéroports nationaux de Genève et Zurich sont:
 
-1 Les zones de bruit A, B et C sont établies selon l’exposition au bruit dans les envi-
-
-rons de chaque aéroport.
-2 En accord avec le Département fédéral de l’intérieur (DFI), le département édicte
-
-des prescriptions sur la manière de déterminer l’exposition au bruit et fixe les valeurs limites de bruit destinées à établir les zones.
-3 Pour déterminer l’exposition au bruit en vue d’établir les zones de bruit, il y a lieu
-de tenir compte du développement prévisible des constructions et de l’exploitation
-de l’aéroport.
-
-Art. 42
-
-Utilisation autorisée
-
-1 Les utilisations suivantes sont autorisées dans les zones de bruit:
-
-zone A:
-
-zone B:
-
-zone C:
-
-1.
-
-agriculture
-
-2.
-
-entrepôts
-
-3.
-
-constructions et installations militaires
-
-4.
-
-bâtiments aéroportuaires
-
-1.
-
-utilisations selon la zone A
-
-2.
-
-constructions industrielles et artisanales
-
-3.
-
-bâtiments commerciaux et bureaux insonorisés
-
-4.
-
-logements de concierge insonorisés
-
-1.
-
-utilisations selon les zones A et B
-
-2.
-
-bâtiments commerciaux et bureaux
-
-3.
-
-bâtiments d’habitation insonorisés
-
-4.
-
-bâtiments scolaires insonorisés.
-
-2 Dans les zones de bruit, la construction ou l’agrandissement notable d’hôpitaux et
-
-de homes ne sont pas autorisés.
-3 Dans les zones de bruit, les autorités compétentes en vertu du droit cantonal ne
-
-peuvent établir de nouvelles zones à bâtir réservées à la construction de bâtiments
-d’habitation.
-4 L’office peut autoriser, dans les cas d’espèce, des utilisations dérogeant aux 1er et
-
-2e alinéas, pour autant que des raisons importantes le justifient. Il doit auparavant
-obtenir l’accord de l’OFEFP.
-5 Tout bâtiment qui est situé dans une zone de bruit et qui a été construit avant la
-
-mise à l’enquête du plan de zone peut continuer à être utilisé de la même manière.
-
-17
-
-748.131.1
-
-Art. 43
-
-Aviation
-
-Limites des zones
-
-Dans l’intérêt d’un aménagement local adéquat, les limites des différentes zones suivent des lignes de terrain appropriées (routes, cours d’eau, lisières de forêts, limites
-de champs); il y a toutefois lieu de ne pas s’écarter sensiblement des courbes de valeur de bruit telles qu’elles ont été calculées.
-Art. 44
-
-Insonorisation
-
-En accord avec le DFI, le département fixe les exigences minimales auxquelles doivent répondre les bâtiments insonorisés.
-Art. 45
-
-Autorisation de construire
-
-L’autorité compétente de la police des constructions ne peut accorder une autorisation de construire un bâtiment sis dans une zone de bruit que si:
 a.
 
-le bâtiment est autorisé dans la zone de bruit concernée;
+autorisés entre 22 heures et 24 heures:
+1.19 pour les vols commerciaux d’une distance de plus de 5000 km sans escale avec des avions dont les émissions ne dépassent pas l’indice de
+bruit 98;
+2. pour les autres vols commerciaux avec des avions dont les émissions ne
+dépassent pas l’indice de bruit 96;
 
 b.
 
-les mesures d’insonorisation prescrites sont réalisées.
+interdits entre 24 heures et 6 heures.
 
-Art. 46
+2 Les atterrissages de vols commerciaux sur les aéroports nationaux de Genève et
 
-Transformation de bâtiments et changement d’affectation
+Zurich sont:
+a.
 
-1 Si, d’après le droit cantonal, une autorisation est nécessaire pour la transformation
+autorisés entre 22 heures et 24 heures et après 5 heures;
 
-de bâtiments, l’article 45 est applicable par analogie.
-2 Dans les zones de bruit, des bâtiments ou parties de bâtiments ne peuvent être af-
+b.
 
-fectés à un autre usage que si la nouvelle utilisation est autorisée.
-Art. 47
+interdits entre 24 heures et 5 heures.
 
-Mise à l’enquête publique
+3 Les avions qui ont un retard sur l’horaire sont autorisés à décoller ou à atterrir jus-
 
-Le plan de zone est mis à l’enquête publique dans les communes concernées. Pour
-les nouveaux aéroports, la mise à l’enquête a lieu avant le début des travaux de
-construction, sur la base d’une estimation du niveau probable d’exposition au bruit
-qui doit être approuvée par l’office et l’OFEFP.
-
-Titre troisième: 17 ...
-Art. 48 et 49
+qu’à 0 heure 30 au plus tard.
 
 17
-
 18
+19
 
-Abrogé par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination et
-la simplification des procédures de décision (RO 2000 703).
+16
+
+Nouvelle teneur selon le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
+Introduit par le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
+Voir aussi la disp. fin. de la modification du 12 avril 2000 à la fin du présent texte.
 
 Infrastructure aéronautique
 
+Art. 39b20
+
 748.131.1
+
+Restrictions pour les vols commerciaux sur les autres aérodromes
+
+1 Les décollages et les atterrissages de vols commerciaux sur les autres aéroports
+
+sont:
+a.
+
+autorisés entre 22 heures et 23 heures avec des avions dont les émissions ne
+dépassent pas l’indice de bruit 87;
+
+b.
+
+interdits entre 23 heures et 6 heures.
+
+2 Les décollages et les atterrissages de vols commerciaux sur les champs d’aviation
+
+sont interdits entre 22 heures et 6 heures.
+Art. 39c21
+
+Indice de bruit déterminant
+
+L’indice de bruit déterminant est la moyenne arithmétique des deux valeurs de certification acoustique d’un type d’avion, mesurées latéralement et au survol, calculée
+selon la norme de l’Organisation de l’aviation civile internationale, annexe 16, volume 1, chapitre 322.
+
+Section 323 ...
+Art. 40 à 47
+
+Titre troisième: 24 ...
+Art. 48 et 49
 
 Titre quatrième: Atterrissages en campagne
 Chapitre premier: Dispositions générales
@@ -1280,6 +1169,26 @@ tent une autorisation, qui est accordée dans chaque cas particulier ou pour une
 déterminée. L’autorisation est délivrée par l’office.
 2 L’autorisation d’atterrissage en campagne à des fins d’instruction n’est accordée
 que dans chaque cas particulier. Elle est délivrée par l’instructeur de vol.
+
+20
+21
+22
+23
+24
+
+Introduit par le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
+Introduit par le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
+Ce document peut être obtenu auprès de l'Office fédéral de l’aviation civile, 3003 Berne
+Abrogée par le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
+Abrogé par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination et
+la simplification des procédures de décision (RO 2000 703).
+
+17
+
+748.131.1
+
+Aviation
+
 3 L’office n’est pas tenu de s’assurer que les places prévues pour les atterrissages en
 campagne sont utilisables. L’autorisation de manifestations publiques d’aviation en
 dehors des aérodromes est réservée.
@@ -1313,18 +1222,7 @@ Prise en compte de la protection de la nature
 ploitation facultative applicables à certaines catégories d’aéronefs, afin de protéger
 la nature.
 2 Dans l’intérêt de la protection de la nature, le département peut décréter pour certaines catégories d’aéronefs des restrictions d’atterrissage, de décollage et de survol
-dans des zones déterminées avec précision.18
-
-18
-
-Nouvelle teneur selon le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-
-19
-
-748.131.1
-
-Aviation
+dans des zones déterminées avec précision.25
 
 Chapitre 2: Places d’atterrissage en montagne
 Art. 54
@@ -1334,9 +1232,24 @@ Désignation
 1 Les places d’atterrissage situées au-dessus de 1100 m d’altitude et utilisées à des
 
 fins d’instruction, d’exercice et de sport, ou pour le transport de personnes à des fins
-touristiques, sont désignées comme places d’atterrissage en montagne par le département, en accord avec le DDPS et les autorités cantonales compétentes.19
+touristiques, sont désignées comme places d’atterrissage en montagne par le département, en accord avec le DDPS et les autorités cantonales compétentes.26
 2 Avant de désigner les places, il y a lieu d’entendre la Commission fédérale pour la
 protection de la nature et du paysage, le Club alpin suisse et les sociétés de développement intéressées.
+
+25
+26
+
+18
+
+Nouvelle teneur selon le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
+coordination et la simplification des procédures de décision (RO 2000 703).
+Nouvelle teneur selon le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
+coordination et la simplification des procédures de décision (RO 2000 703).
+
+Infrastructure aéronautique
+
+748.131.1
+
 3 Le nombre maximal des places d’atterrissage en montagne est fixé à 48. Les futurs
 aérodromes autorisés au-dessus de 1100 m d’altitude après l’entrée en vigueur de la
 présente ordonnance sont compris dans ce chiffre pour autant qu’ils ne servent pas
@@ -1359,7 +1272,7 @@ b.
 
 2 De tels atterrissages ne peuvent être effectués que par les élèves-pilotes remplissant
 
-les conditions fixées par le département dans le règlement du 25 mars 197520 concernant les licences du personnel navigant de l’aéronautique (RPN). Il n’est pas
+les conditions fixées par le département dans le règlement du 25 mars 197527 concernant les licences du personnel navigant de l’aéronautique (RPN). Il n’est pas
 permis d’emmener des passagers contre rémunération.
 3 Pour perfectionner l’instruction des personnes au service d’organisations de sauvetage, l’office peut autoriser des atterrissages en dehors des places d’atterrissage en
 montagne pour une période déterminée. Lors de ces vols, seules peuvent être emmenées les personnes qui sont formées de manière à pouvoir collaborer à des opérations de secours.
@@ -1372,20 +1285,6 @@ Opérations de secours
 1 Les atterrissages en campagne pour des opérations de secours, notamment à des
 
 fins de recherches et de sauvetage, peuvent être effectués sans autorisation de l’office.
-
-19
-20
-
-20
-
-Nouvelle teneur selon le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-RS 748.222.1
-
-Infrastructure aéronautique
-
-748.131.1
-
 2 Les terrains d’atterrissage à proximité des hôpitaux sont considérés comme des
 places d’atterrissage en campagne destinées aux opérations de secours. Ils peuvent
 être aménagés et utilisés sans autorisation de l’office. Celui-ci peut édicter des directives sur la construction et l’utilisation de tels terrains.
@@ -1395,6 +1294,9 @@ Art. 57
 Exceptions pour certains aéronefs
 
 Ne sont pas soumis à autorisation:
+
+27
+
 a.
 
 les atterrissages de planeurs;
@@ -1403,12 +1305,19 @@ b.
 
 les ascensions et atterrissages de ballons libres et de dirigeables avec occupants;
 
-c.
+RS 748.222.1
 
-les décollages et atterrissages de planeurs de pente ainsi que les sauts en parachute.
+19
+
+748.131.1
+
+c.
 
 Art. 58
 
+Aviation
+
+les décollages et atterrissages de planeurs de pente ainsi que les sauts en parachute.
 Droits privés réservés
 
 Sont réservés les droits qu’ont les personnes qui ont des droits sur un bien-fonds de
@@ -1448,13 +1357,8 @@ dans la liste;
 c.
 
 des communications concernant les obstacles nouveaux ou enlevés.
-21
-
-748.131.1
 
 Art. 62
-
-Aviation
 
 Cadastre de limitation d’obstacles
 
@@ -1467,6 +1371,12 @@ et évaluer les obstacles.
 3 L’office transmet les cadastres aux cantons et aux communes. Ces derniers en tien-
 
 nent compte dans leur règlement d’affectation et désignent les installations qui doivent être annoncées.
+
+20
+
+Infrastructure aéronautique
+
+748.131.1
 
 Chapitre 2: Obligation d’annoncer
 Art. 63
@@ -1517,13 +1427,6 @@ Examen et décision
 1 L’office examine le projet. Dans les 30 jours suivant la réception de l’annonce, il
 
 fait savoir au service cantonal, en accord avec l’OFEAM:
-
-22
-
-Infrastructure aéronautique
-
-748.131.1
-
 a.
 
 si le bâtiment, l’installation ou la plantation constitue un obstacle et s’il peut
@@ -1541,7 +1444,14 @@ l’intention du propriétaire.
 3 Les travaux de mise en place d’obstacles ne doivent pas commencer avant que
 
 l’office ait rendu sa décision.
+
+21
+
+748.131.1
+
 Art. 67
+
+Aviation
 
 Adaptation d’installations
 
@@ -1588,12 +1498,6 @@ b.
 pour un aérodrome situé à l’étranger, une installation de navigation aérienne
 ou une trajectoire de vol, par l’office.
 
-23
-
-748.131.1
-
-Aviation
-
 3 Le cadastre de limitation d’obstacles est déterminant pour établir la zone de sécurité.
 
 Art. 72
@@ -1608,6 +1512,12 @@ Procédure
 1 Le plan de la zone de sécurité est mis à l’enquête dans les communes avec un délai
 
 d’opposition de 30 jours:
+22
+
+Infrastructure aéronautique
+
+748.131.1
+
 a.
 
 pour un aéroport, par son exploitant;
@@ -1633,10 +1543,10 @@ Art. 74
 
 Modification du droit en vigueur
 
-L’ordonnance du 19 octobre 198821 relative à l’étude de l’impact sur l’environnement (OEIE) est modifiée comme il suit:
+L’ordonnance du 19 octobre 198828 relative à l’étude de l’impact sur l’environnement (OEIE) est modifiée comme il suit:
 Annexe
 ...
-Art. 74a22
+Art. 74a29
 
 Dispositions transitoires
 
@@ -1644,20 +1554,6 @@ Dispositions transitoires
 
 lors de l’entrée en vigueur de la présente modification sont régies par le nouveau
 droit.
-
-21
-22
-
-24
-
-RS 814.011. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-Introduit par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-
-Infrastructure aéronautique
-
-748.131.1
-
 2 Le règlement d’exploitation devra être réexaminé intégralement lorsque les concessions d’exploitation des aéroports nationaux (Genève et Zurich) seront renouvelées
 pour la première fois en 2001. Un examen de l’impact sur l’environnement devra
 être effectué.
@@ -1668,10 +1564,26 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-25
+28
+29
+
+RS 814.011. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Introduit par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision (RO 2000 703).
+
+23
 
 748.131.1
 
-26
-
 Aviation
+
+Disposition finale de la modification du 12 avril 200030
+Jusqu’au 31 mars 2002, les décollages de vols commerciaux au sens de l’art. 39a,
+al. 1, let. a, ch. 1, sont aussi autorisés avec des avions dont les émissions dépassent
+l’indice de bruit 98.
+
+30
+
+24
+
+RO 2000 1388
