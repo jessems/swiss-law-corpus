@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20000701-fr-pdf-a.pdf"
+version: "2000-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20000715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20000715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 11 juillet 2000)
+du 7 décembre 1998 (Etat le 25 juillet 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 5, 24, al. 1, 177 et 185, al. 3, de la loi sur
@@ -2189,8 +2189,8 @@ pour
 7.00 29.4
 5.00 21.0
 1.20 85.7
-–
 0.00
+–
 5.00 96.2
 7.00 31.8
 5.00 25.5
@@ -5945,14 +5945,6 @@ Autres substances grasses dérivées de graisse de suint, y compris
 la lanoline
 
 77.00
-98.00
-
-Autres graisses et huiles animales ni fondues ni autrement
-extraites
-Autres graisses et huiles animales brutes
-
-48.00
-77.00
 
 1208.
 
@@ -5972,11 +5964,19 @@ Autres graisses et huiles animales brutes
 1504.
 
 1505.
+98.00
 
 1506.
 0011
 0012
 *
+
+Autres graisses et huiles animales ni fondues ni autrement
+extraites
+Autres graisses et huiles animales brutes
+
+48.00
+77.00
 
 simultanément prix-seuils
 
@@ -6555,15 +6555,14 @@ animaux d’élevage
 
 [1]
 
-16
-
 Les indications qui s’écartent du tarif général sont imprimées en caractères
 italiques gras
 
-Mise à jour selon le ch. II de l'O du 17 nov. 1999 (RO 1999 3628), le ch. I de l'O de
-l'OFAG du 17 déc. 1999 (RO 2000 180), le ch. I de l'O du DFE du 14 fév. 2000
-(RO 2000 620) et le ch. I de l'O du 31 mai 2000, en vigueur depuis le 1er juillet 2000
-(RO 2000 1488).
+16
+
+Mise à jour selon le ch. II de l'O du 17 nov. 1999 (RO 1999 3628), le ch. I de l'O du DFE
+du 14 fév. 2000 (RO 2000 620), le ch. I de l'O du 31 mai 2000 (RO 2000 1488) et le ch. I
+de l'O de l'OFAG du 6 juillet 2000 (RO 2000 1885).
 
 51
 
@@ -7128,16 +7127,20 @@ Divers produits laitiers
 0.7.4
 0.7.41
 
-Beurre
-frais non salé
-
 07.5
 
+Beurre
+frais, non salé
+autre beurre
+Augmentation temporaire du contingent
+tarifaire pour l’an 2000
 «Contingent fontal»
 
 07.6
 
 Autres produits laitiers
+
+07.41.1
 
 58
 
@@ -7165,7 +7168,8 @@ par jour)
 [6]
 0405 1011 1100
 1091
-9010
+1011 2000
+1091
 ex 0406.9051 2 624
 ex
 9059 [7]
@@ -7187,7 +7191,6 @@ ex
 0404.1000
 9011
 9019
-9099
 
 916.01
 
@@ -7212,6 +7215,7 @@ tarifaire
 (tonnes)
 [1]
 
+9099
 0406.1010
 1020
 1090
