@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "412.400"
 title: "Vereinbarung zur Übernahme der Kindergärten durch die Gemeinde Riehen"
 lang: "de"
-version: "2000-08-22"
-source: "https://www.lexfind.ch/tolv/185826/de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/185827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32434"
 format: "pdf"
 ---
@@ -41,21 +41,24 @@ Kurse)
 und audiovisuellen Materialien)
 – Pädagogische Dokumentationsstelle (Ausleihe von pädagogischer Literatur)
 – Sportamt Basel-Stadt (Ausleihe von Sportmaterial)
-Polizei- und Militärdepartement:
+Sicherheitsdepartement 4):
 – Verkehrsabteilung, Verkehrserziehung
 
 1)
 
 Änderung der §§ 4–11 des Schulgesetzes vom 4. 4. 1929 (SG 410.100).
-Ziff. 1.1: Jetzt Gesundheitsdienste, schulärztlicher Dienst. Gemäss RRB vom
-22. 8. 2000 wurde dieser Dienst vom Erziehungsdepartement ins Sanitätsdepartement transferiert.
+Ziff. 1.1: Jetzt Kinder- und Jugendgesundheitsdienst (KID). Gemäss RRB vom
+22. 8. 2000 wurde dieser Dienst vom Erziehungsdepartement ins Gesundheitsdepartement transferiert.
 3)
 Ziff. 1.1: Infolge Reorganisation des Erziehungsdepartements ist der Sozialpädagogische Dienst im Ressort Dienste aufgegangen (vgl. RRB vom 11. 2.
 1997).
+4)
+§ 1 Ziff. 1.1. Titel 2: Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
+RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
 2)
 
 1
-1. 10. 2001 59
+1. 5. 2006 73
 
 412.400
 
@@ -91,7 +94,9 @@ den in Riehen tätigen Kindergärtnerinnen eine detaillierte Lohnofferte unterbr
 
 Schlussbestimmungen
 
-3.1. Die Vereinbarung tritt sofort in Kraft.4)
+5)
+
+3.1. Die Vereinbarung tritt sofort in Kraft.5)
 3.2. Diese Vereinbarung gilt auf unbestimmte Dauer.
 2
 Sie kann, frühestens am 31. Dezember 2006, unter Einhaltung
@@ -100,7 +105,7 @@ einer Kündigungsfrist von einem Jahr auf das Ende eines Kalenderjahres schriftl
 Schriftliche Änderungen im gegenseitigen Einvernehmen sind
 jederzeit möglich.
 
-4)
+5)
 
 2
 
@@ -113,8 +118,6 @@ Kindergärten: Übernahmevertrag mit Riehen
 3.3. Die Vereinbarung tritt unter dem Vorbehalt in Kraft, dass der Einwohnerrat Riehen der vorgesehenen Art und Weise der Übertragung der Kindergärten zustimmt.
 3.4. Die Vereinbarung wird in fünf Originalen gefertigt und unterzeichnet. Der Kanton erhält drei Originale, die Gemeinde Riehen
 je deren zwei.
-4)
-
 Basel, den 16. April 1996
 Im Namen des Regierungsrates
 Der Präsident: Jörg Schild
@@ -126,4 +129,4 @@ Der Präsident: Gerhard Kaufmann
 Der Gemeindeverwalter: Dr. André Grotsch
 
 3
-1. 10. 2001 59
+1. 5. 2006 73
