@@ -1,0 +1,75 @@
+---
+jurisdiction: "OW"
+number: "410.31"
+title: "Kantonsratsbeschluss über den Beitritt zum Regionalen Schulabkommen Innerschweiz"
+lang: "de"
+version: "1993-10-15"
+source: "https://www.lexfind.ch/tolv/69451/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/13590"
+format: "pdf"
+---
+
+410.31
+Kantonsratsbeschluss
+über den Beitritt zum Regionalen Schulabkommen
+Innerschweiz
+vom 15. Oktober 19931
+
+Der Kantonsrat des Kantons Obwalden,
+gestützt auf Artikel 5, 43 und 49, Artikel 50 Absatz 1 und 3 sowie Artikel 51
+Absatz 1 und 2 des Schulgesetzes, Fassung vom 27. September 19922,
+beschliesst:
+1. Der Kanton Obwalden tritt dem Regionalen Schulabkommen
+Innerschweiz (Schulabkommen) vom 30. April 19933 bei.
+2. Der Regierungsrat wird ermächtigt, den Beitritt mit Wirkung ab 1. August
+1993 zu erklären sowie die anerkannten Vertragsschulen festzulegen,
+und
+beauftragt,
+die
+bisherigen
+Vereinbarungen
+anzupassen
+beziehungsweise zu kündigen.
+3. Für Obwaldner Schülerinnen und Schüler, die zur Zeit eine Schule
+besuchen, für die bisher Kantonsbeiträge geleistet worden sind, welche
+nun aber aufgrund des Schulabkommens entfallen, entrichtet der Kanton
+noch bis zum Abschluss der bereits begonnenen Ausbildung Kantonsbeiträge.
+4. Der Regierungsrat wird ermächtigt, das Schulabkommen veränderten
+Verhältnissen anzupassen und gegebenenfalls zu kündigen.
+5. Die Kantonsbeiträge nach Art. 4 des Schulabkommens werden gestützt
+auf das Schulgesetz wie folgt getragen:
+a. Mittelschulen und höhere Fachschulen:
+Kanton 100 Prozent (Art. 5 und 51 des Schulgesetzes);
+darunter fallen u.a.: Kantonsschulen, Diplommittelschulen, Maturitätskurse für Erwachsene, Handelsmittelschulen Luzern, Schule für
+Gestaltung (Höhere Fachklassen), Abendtechnikum der Innerschweiz
+(ATIS), Hauswirtschaftliche Fachschule Luzern, Höhere Wirtschaftsund Verwaltungsschule Luzern (HWV) (samt Wirtschaftsinformatikschule WIS und Höhere Fachschule für Tourismus HFT), Höhere
+Fachschulen für Sozialarbeit Luzern (FSL und ASL), Höhere
+Fachschule für sozio-kulturelle Animation Luzern (HFA), Akademie für
+Erwachsenenbildung Luzern, Höhere Fachschule für Sozialpädagogik
+Luzern (HSL), Höhere Schweizerische Hotelfachschule Luzern,
+Medienausbildungszentrum
+Luzern,
+Familienhelferinnenschule
+Hertenstein;
+b. Berufsschulen:
+Kanton 50 Prozent, Einwohnergemeinden 50 Prozent (Art. 44 des
+Schulgesetzes);
+darunter fallen u.a.: Verkehrsschule Luzern, Schule für Gestaltung
+Luzern (Berufsausbildung), Akademie für Schul- und Kirchenmusik
+Luzern, Konservatorium Luzern, Jazz Schule Luzern;
+c. Lehrerbildungsstätten:
+Kanton 40 Prozent, Einwohnergemeinden 60 Prozent (Art. 50 Abs. 2
+des Schulgesetzes);
+darunter fallen u.a.: Seminarien (Primarlehrer-, Handarbeits- und
+Hauswirtschaftslehrerinnen- und Kindergärtnerinnenseminarien),
+Zentralschweizerische Reallehrerausbildung Luzern, Kleinklassenund Sonderschullehrerausbildung Luzern.
+6. Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+KRB über den Beitritt zum Regionalen Schulabkommen Innerschweiz 410.31
+1
+2
+3
+
+LB XXII, 334
+LB XVI, 121, und XXII, 126
+LB XXII, 329, und XXIV, 10
