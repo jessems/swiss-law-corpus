@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3230_3230_3230"
 title: "Verordnung vom 29. November 1993 über die direkte Lebensversicherung (Lebensversicherungsverordnung, LeVV)"
 short: "LeVV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3230_3230_3230/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3230_3230_3230-20040101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3230_3230_3230/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3230_3230_3230-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,15 @@ Verordnung
 961.611
 
 (Lebensversicherungsverordnung, LeVV)
-vom 29. November 1993 (Stand am 22. Dezember 2003)
+vom 29. November 1993 (Stand am 30. März 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Bundesgesetz vom 18. Juni 19931
-über die direkte Lebensversicherung (Lebensversicherungsgesetz)
-und auf das Bundesgesetz vom 25. Juni 19302 über die Sicherstellung
-von Ansprüchen aus Lebensversicherungen (Sicherstellungsgesetz),
+gestützt auf die Artikel 6a Absätze 3 und 4 sowie 18 Absatz 1 des Bundesgesetzes
+vom 18. Juni 19931 über die direkte Lebensversicherung (Lebensversicherungsgesetz),
+auf Artikel 42 Absatz 1 des Bundesgesetzes vom 23. Juni 19782 betreffend die
+Aufsicht über die privaten Versicherungseinrichtungen (Versicherungsaufsichtsgesetz)
+und auf Artikel 42 des Bundesgesetzes vom 25. Juni 19303 über die Sicherstellung
+von Ansprüchen aus Lebensversicherungen (Sicherstellungsgesetz),4
 verordnet:
 
 1. Kapitel: Voraussetzungen des Geschäftsbetriebs
@@ -43,12 +45,15 @@ fest, je nach voraussichtlichem Geschäftsumfang und den betriebenen Versicherun
 
 Rahmen abweichen; das einbezahlte Kapital muss jedoch mindestens 1 Million
 Franken betragen.
-
 AS 1993 3230
 1
 SR 961.61
 2
+SR 961.01
+3
 SR 961.03
+4
+Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1615).
 
 1
 
@@ -58,14 +63,15 @@ Art. 3
 Privatversicherung
 
 Berechnung der geforderten Solvabilitätsspanne für die
-Versicherungszweige 1 und 2 ohne Zusatzversicherungen3
+Versicherungszweige 1 und 2 ohne Zusatzversicherungen5
 
 1 Die geforderte Solvabilitätsspanne entspricht der Summe aus dem ersten Ergebnis
 
-(Abs. 2) und dem zweiten Ergebnis (Abs. 3).4
+(Abs. 2) und dem zweiten Ergebnis (Abs. 3).6
 2 Das erste Ergebnis berechnet sich aus 4 Prozent der mathematischen Rückstellun-
 
-gen, multipliziert mit dem Quotienten aus den mathematischen Rückstellungen abzüglich des in Rückversicherung und Retrozession gegebenen Anteils und den gesamten mathematischen Rückstellungen. Dieser Quotient muss mindestens 0,85 betragen.
+gen, multipliziert mit dem Quotienten aus den mathematischen Rückstellungen
+abzüglich des in Rückversicherung und Retrozession gegebenen Anteils und den gesamten mathematischen Rückstellungen. Dieser Quotient muss mindestens 0,85 betragen.
 3 Das zweite Ergebnis berechnet sich wie folgt:
 
 a.
@@ -96,7 +102,7 @@ e.
 Die Summe der nach den Buchstaben b, c und d berechneten Beträge ergibt
 das zweite Ergebnis.
 
-Art. 45
+Art. 47
 
 Berechnung der geforderten Solvabilitätsspanne für die
 Zusatzversicherungen
@@ -104,9 +110,9 @@ Zusatzversicherungen
 Die geforderte Solvabilitätsspanne für die Zusatzversicherungen des Versicherungszweiges 1 wird anhand des jeweils höheren Betrags der verbuchten und der verdienten Bruttoprämien wie folgt errechnet:
 a.
 
-3
-4
 5
+6
+7
 
 2
 
@@ -135,7 +141,7 @@ c.
 Dieses Zwischenergebnis wird dann mit dem Quotienten der drei letzten Geschäftsjahre aus dem Betrag der Schäden aus den Zusatzversicherungen multipliziert, die nach Abzug der rückversicherten Schäden zu Lasten der Versicherungseinrichtung gehen, und dem Bruttoschadenbetrag. Dieser Quotient
 muss mindestens 0,5 betragen.
 
-Art. 56
+Art. 58
 
 Berechnung der geforderten Solvabilitätsspanne für den
 Versicherungszweig 3
@@ -173,7 +179,7 @@ dem Quotienten aus dem Risikokapital abzüglich des in Rückversicherung und
 Retrozession gegebenen Anteils und dem gesamten Risikokapital. Dieser Quotient
 muss mindestens 0,5 betragen.
 
-6
+8
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
 4991). Siehe auch die SchlB dieser Änd. am Ende dieses Erlasses.
@@ -181,7 +187,7 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 
 3
 
 961.611
-Art. 67
+Art. 69
 
 Privatversicherung
 
@@ -189,8 +195,8 @@ Berechnung der geforderten Solvabilitätsspanne für den
 Versicherungszweig 4
 
 Die geforderte Solvabilitätsspanne für die Krankenversicherung berechnet sich nach
-den Artikeln 3–6 der Schadenversicherungsverordnung vom 8. September 19938.
-Art. 79
+den Artikeln 3–6 der Schadenversicherungsverordnung vom 8. September 199310.
+Art. 711
 
 Berechnung der geforderten Solvabilitätsspanne für den gesamten
 Geschäftsbetrieb
@@ -198,7 +204,7 @@ Geschäftsbetrieb
 Die für den gesamten Geschäftsbetrieb der Versicherungseinrichtung erforderliche
 Solvabilitätsspanne ergibt sich durch Addition der geforderten Solvabilitätsspannen
 nach den Artikeln 3–6.
-Art. 810
+Art. 812
 
 Garantiefonds und Mindestgarantiefonds
 
@@ -207,7 +213,7 @@ Garantiefonds und Mindestgarantiefonds
 den gesamten Geschäftsbetrieb der Versicherungseinrichtung.
 2 Er muss mindestens 4,8 Millionen Franken erreichen.
 
-Art. 8a11
+Art. 8a13
 
 Anpassung der Beträge
 
@@ -220,7 +226,7 @@ beträgt.
 preise erhöht und jeweils auf die nächsten Hunderttausend aufgerundet.
 3 Die Aufsichtsbehörde veranlasst die Anpassung der Beträge.
 
-Art. 912
+Art. 914
 
 Verfügbare Solvabilitätsspanne; allgemeine Bestimmungen
 
@@ -229,12 +235,12 @@ Verfügbare Solvabilitätsspanne; allgemeine Bestimmungen
 bilitätsspanne bereitzuhalten, die entsprechend dem Umfang des Gesamtgeschäftes
 mindestens den Beträgen nach den Artikeln 3–7 entspricht.
 
-7
-8
 9
 10
 11
 12
+13
+14
 
 4
 
@@ -294,7 +300,7 @@ Solvabilitätsspanne und der geforderten Solvabilitätsspanne;
 
 b.
 
-die Differenz zwischen dem nicht oder teilweise gezillmerten Deckungskapital und dem mit dem Abschlusskostensatz der Prämie gezillmerten Deckungskapital; diese Differenz darf für alle Verträge, bei denen eine Zillmerung möglich ist, nicht mehr als 3,5 % des Unterschiedes zwischen
+die Differenz zwischen dem nicht oder teilweise gezillmerten Deckungskapital und dem mit dem Abschlusskostensatz der Prämie gezillmerten Dekkungskapital; diese Differenz darf für alle Verträge, bei denen eine Zillmerung möglich ist, nicht mehr als 3,5 % des Unterschiedes zwischen
 Versicherungssumme und ungezillmertem Deckungskapital betragen und
 muss um allfällige aktivierte und nicht amortisierte Abschlusskosten gekürzt
 werden;
@@ -358,7 +364,7 @@ Absatz 3 Buchstabe d berücksichtigt.
 
 chen denjenigen nach Absatz 2 und, mit Zustimmung der Aufsichtsbehörde, den
 Eigenmitteln nach Absatz 3 Buchstaben c–f.
-Art. 9a13
+Art. 9a15
 
 Verfügbare Solvabilitätsspanne; besondere Bestimmungen
 
@@ -387,7 +393,7 @@ legt die Versicherungseinrichtung spätestens ein Jahr vor Ende der Laufzeit der
 Aufsichtsbehörde einen Plan zur Genehmigung vor, aus dem hervorgeht, wie die
 verfügbare Solvabilitätsspanne erhalten oder auf das bei Ende der Laufzeit geforderte Niveau gebracht wird. Die Aufsichtsbehörde kann die vorzeitige Rückzahlung
 dieser Darlehen genehmigen, sofern der Antrag hierzu von der emittierenden
-13
+15
 
 6
 
@@ -441,7 +447,7 @@ e.
 
 wenn nur die tatsächlich gezahlten Beträge berücksichtigt werden.
 
-Art. 9b14
+Art. 9b16
 
 Kontrolle der verfügbaren Solvabilitätsspanne
 
@@ -454,7 +460,7 @@ von drei Monaten.
 Aktiven mit Angabe des Wertes erwähnen. Für den Bericht des ersten Halbjahres
 wird die am 31. Dezember des vorherigen Geschäftsjahres errechnete geforderte
 Solvabilitätsspanne zugrunde gelegt. Für den Bericht des zweiten Halbjahres wird
-14
+16
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
 4991).
@@ -466,7 +472,7 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS
 Privatversicherung
 
 die am 31. Dezember des laufenden Geschäftsjahres errechnete geforderte Solvabilitätsspanne zugrunde gelegt.
-Art. 9c15
+Art. 9c17
 
 Vorsorgliche Massnahmen
 
@@ -508,7 +514,7 @@ dem letzten Geschäftsjahr erheblich geändert hat,
 und hat sie von einer Versicherungseinrichtung einen Plan zur Verbesserung der
 finanziellen Situation eingefordert, so darf sie keine Bescheinigung über eine ausreichende Solvabilitätsspanne ausstellen.
 
-15
+17
 
 8
 
@@ -561,19 +567,30 @@ Grundsätze
 
 gesondert über jeden Versicherungsbestand Bericht erstatten, für den sie einen Sicherungsfonds errichtet hat oder für den sie im Ausland Sicherheit leisten muss oder
 für den sie Werte freiwillig im Ausland verwahrt.
-2 Beim Betrieb der anteilgebundenen Lebensversicherung ist für den anteilgebunde-
+2 Besondere Sicherungsfonds sind zwingend zu errichten für:
 
-nen Sparteil ein besonderer Sicherungsfonds zu errichten.
-3 Für Verträge des schweizerischen Versicherungsbestandes, die in fremden Wäh-
+18
 
-rungen ausgestellt sind, können separate Sicherungsfonds errichtet werden.
+a.
+
+den Sparteil der anteilgebundenen Lebensversicherung; und
+
+b.
+
+das Geschäft der beruflichen Vorsorge.18
+
+Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1615).
 
 9
 
 961.611
-Art. 1416
 
 Privatversicherung
+
+3 Für Verträge des schweizerischen Versicherungsbestandes, die in fremden Wäh-
+
+rungen ausgestellt sind, können besondere19 Sicherungsfonds errichtet werden.
+Art. 1420
 
 Verwahrung im Ausland
 
@@ -583,7 +600,7 @@ Versicherungsbestandes im Ausland entscheidet das BPV.
 2 Über die Art und Weise der Verwahrung dieser Werte muss die Versicherungsein-
 
 richtung dem BPV eine Erklärung abgeben, die Bestandteil ihres Geschäftsplans
-(Art. 8 Abs. 1 des Versicherungsaufsichtsgesetzes17) ist.
+(Art. 8 Abs. 1 des Versicherungsaufsichtsgesetzes vom 23. Juni 1978) ist.
 
 2. Abschnitt: Der Sollbetrag
 Art. 15
@@ -603,7 +620,7 @@ tragen. Versicherungseinrichtungen, die der vereinfachten Aufsicht unterstehen,
 müssen ihn mit mindestens 100 000 Franken ausstatten.
 2 Bestehen mehrere Fonds, so bestimmt das BPV den jeweils zu leistenden Mindest-
 
-betrag.18
+betrag.21
 Art. 17
 
 Berechnung des Sollbetrages
@@ -615,20 +632,18 @@ unterstehen, gilt eine Frist von sechs Monaten.
 2 Versicherungseinrichtungen, die der vereinfachten Aufsicht unterstehen, legen den
 
 Sollbetrag in den Jahren, in denen sie das Deckungskapital nicht genau berechnen,
-fest, indem sie das Deckungskapital des Vorjahres um einen angemessenen Prozentsatz des Einnahmenüberschusses des letzten Rechnungsjahres erhöhen. Dieser Prozentsatz richtet sich nach dem Verhältnis des Deckungskapitals zu den Gesamtaktiven im Zeitpunkt der letzten genauen Berechnung. Liegen besondere Verhältnisse
-vor, ergibt insbesondere die Jahresrechnung einen Ausgabenüberschuss, so legt die
-Versicherungseinrichtung das Deckungskapital mit Zustimmung des BPV fest.
+fest, indem sie das Deckungskapital des Vorjahres um einen angemessenen Prozentsatz des Einnahmenüberschusses des letzten Rechnungsjahres erhöhen. Dieser
+Prozentsatz richtet sich nach dem Verhältnis des Deckungskapitals zu den Gesamt19
+20
 
-16
-
-17
-18
+21
 
 10
 
+Ausdruck gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1615). Diese Änd. ist im
+ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I 39 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
-SR 961.01
 Fassung gemäss Ziff. I 39 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
 
@@ -636,9 +651,11 @@ Lebensversicherungsverordnung
 
 961.611
 
+aktiven im Zeitpunkt der letzten genauen Berechnung. Liegen besondere Verhältnisse vor, ergibt insbesondere die Jahresrechnung einen Ausgabenüberschuss, so legt
+die Versicherungseinrichtung das Deckungskapital mit Zustimmung des BPV fest.
 3 Das BPV kann aus besonderen Gründen verfügen, dass der Sollbetrag während des
 
-Rechnungsjahres auf einen von ihm zu bestimmenden Zeitpunkt festgestellt wird.19
+Rechnungsjahres auf einen von ihm zu bestimmenden Zeitpunkt festgestellt wird.22
 4 Die Versicherungseinrichtungen müssen den Sollbetrag zudem auf den Zeitpunkt
 
 des nächsten Rechnungsabschlusses schätzen. Diese Bestimmung ist nicht anwendbar für Versicherungseinrichtungen, die der vereinfachten Aufsicht unterstehen.
@@ -678,7 +695,7 @@ dass der Sicherungsfonds ergänzt werden muss, so muss ihm die Versicherungseinr
 der Schätzung nach Artikel 17 Absätze 4 und 5, dass der Fonds nicht voll gedeckt ist,
 so muss die Versicherungseinrichtung ihn sofort ergänzen. Liegen besondere Verhältnisse vor, so kann das BPV eine Frist einräumen.
 
-19
+22
 
 Fassung gemäss Ziff. I 39 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
@@ -741,20 +758,25 @@ Forderungen, die durch ein in der Schweiz gelegenes Grundstück pfandgesichert s
 
 f.
 
-im Ausland gelegene Grundstücke, die Eigentum der Versicherungseinrichtung sind, und ausländische Immobiliengesellschaften, an denen die Versicherungseinrichtung zu mehr als 50 Prozent beteiligt ist.
+im Ausland gelegene Grundstücke, die Eigentum der Versicherungseinrichtung sind, und ausländische Immobiliengesellschaften, an denen die Versicherungseinrichtung zu mehr als 50 Prozent beteiligt ist;
 
-2 Der Sicherungsfonds für anteilgebundene Lebensversicherungen darf nur mit An-
-
-teilscheinen bestehender Anlagefonds bestellt werden, die unter das Bundesgesetz
+g.23 Barmittel auf einem dem Sicherungsfonds zugeordneten Postcheck- oder
+Bankkonto.
+23
 
 12
+
+Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1615).
 
 Lebensversicherungsverordnung
 
 961.611
 
-vom 1. Juli 196620 über die Anlagefonds oder die Verordnung vom 13. Januar
-197121 über die ausländischen Anlagefonds fallen.
+2 Der Sicherungsfonds für anteilgebundene Lebensversicherungen darf nur mit An-
+
+teilscheinen bestehender Anlagefonds bestellt werden, die unter das Bundesgesetz
+vom 1. Juli 196624 über die Anlagefonds oder die Verordnung vom 13. Januar
+197125 über die ausländischen Anlagefonds fallen.
 Art. 25
 
 Begrenzung im Sicherungsfonds
@@ -807,30 +829,33 @@ c.
 
 Art. 26
 
-Begrenzungen für separate Sicherungsfonds
+Begrenzungen für besondere Sicherungsfonds
 
 1 Für den Sicherungsfonds für den Sparteil anteilgebundener Lebensversicherungen
 
 gilt nur die Begrenzung nach Artikel 25 Absatz 2.
-2 Für den separaten Sicherungsfonds zur Sicherstellung von Verträgen des schweize-
+2 Für den besonderen Sicherungsfonds zur Sicherstellung von Verträgen des schwei-
 
-rischen Versicherungsbestandes, die auf eine fremde Währung lauten, dürfen die
+zerischen Versicherungsbestandes, die auf eine fremde Währung lauten, dürfen die
 Forderungen je Schuldner und die Aktien je Unternehmung je 5 Prozent des Sollbetrages des entsprechenden Sicherungsfonds nicht übersteigen; zudem gelten nur die
 Begrenzungen nach Artikel 25 Absatz 2 und Absatz 3 Buchstabe b.
+24
+25
 
-20
-21
-
-[AS 1967 115, 1971 808 Ziff. III 3; SR 313.0 Anhang Ziff. 21. SR. 951.31 Art. 73 Bst. a].
-Heute: das BG vom 18. März 1994 (SR 951.31).
-[AS 1971 141. SR 951.31 Art. 73 Bst. b]
+[AS 1967 115, 1971 808 Ziff. III 3, 1974 1857 Anhang Ziff. 21. AS 1994 2523 Art. 73
+Bst. a].
+[AS 1971 141. AS 1994 2523 Art. 73 Bst. b]
 
 13
 
 961.611
-Art. 27
 
 Privatversicherung
+
+3 Im übrigen gelten die Begrenzungen nach Artikel 25 für jeden besonderen Siche-
+
+rungsfonds gesondert.26
+Art. 27
 
 Ausnahmen
 
@@ -881,24 +906,26 @@ Wandelrecht versehen sind, höchstens zum Verkehrswert an. Sie berücksichtigt d
 allfällige Gefährdung einer Forderung angemessen.
 3 Sie bewertet im eidgenössischen Schuldbuch eingetragene Forderungen nach dem
 
-Bundesgesetz vom 21. September 193922 über das eidgenössische Schuldbuch.
+Bundesgesetz vom 21. September 193927 über das eidgenössische Schuldbuch.
+
+26
+27
+
+14
+
+Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1615).
+SR 612.1
+
+Lebensversicherungsverordnung
+
+961.611
+
 4 Versicherungseinrichtungen,
 
 die der vereinfachten Aufsicht unterstehen, dürfen
 Wertpapiere nach Absatz 1 höchstens zum Nennwert anrechnen. Sind Kapital oder
 Zins gefährdet, so sind angemessene Abschreibungen vorzunehmen.
-
-22
-
-14
-
-SR 612.1
-
-Lebensversicherungsverordnung
-
 Art. 30
-
-961.611
 
 Beteiligungspapiere
 
@@ -952,7 +979,7 @@ Verpflichtungen.
 15
 
 961.611
-Art. 33a23
+Art. 33a28
 
 Privatversicherung
 
@@ -963,7 +990,7 @@ Werten abhängen, können auf einer vorsichtigen Basis für die Schätzung diese
 Werte herangezogen werden.
 Art. 34
 
-Separate Sicherungsfonds für den Sparteil von anteilgebundenen
+Besondere Sicherungsfonds für den Sparteil von anteilgebundenen
 Lebensversicherungen
 
 1 Werte, die der Sicherstellung des Sparteils von anteilgebundenen Lebensversiche-
@@ -971,7 +998,15 @@ Lebensversicherungen
 rungen dienen, sind zum Bilanzwert anzurechnen.
 2 Der Bilanzwert von Wertpapieren richtet sich nach Artikel 46a Absatz 4 der Auf-
 
-sichtsverordnung vom 11. September 193124.
+sichtsverordnung vom 11. September 193129.
+Art. 34a30
+
+Besonderer Sicherungsfonds für das Geschäft
+der beruflichen Vorsorge
+
+Die Beschränkung des Anrechnungswertes nach den Artikeln 30 Absatz 1 und 33
+Absatz 1 gilt nicht für Werte des Sicherungsfonds für das Geschäft der beruflichen
+Vorsorge.
 Art. 35
 
 Wahl der Bewertungsmethode
@@ -1002,15 +1037,10 @@ zugehen, die zum kleinsten mathematischen Wert führt.
 3 Der Bewertungszinssatz für die Ermittlung des Barwertes von Kapital und Zinsen
 
 muss um mindestens 1/2 Prozent über dem gewogenen arithmetischen Mittel der
-Zinssätze liegen, die im Vorjahr für die Berechnung des Deckungskapitals verwendet
-worden sind.
-4 Zur Ermittlung des mathematischen Wertes aller oder einzelner Forderungen kann
+28
 
-das BPV aus wichtigen Gründen einen höheren Zinssatz vorschreiben.
-
-23
-
-24
+29
+30
 
 16
 
@@ -1018,12 +1048,18 @@ Eingefügt durch Anhang Ziff. 2 der V vom 19. Nov. 1997 über den Einsatz von
 derivativen Finanzinstrumenten durch die Versicherungseinrichtungen, in Kraft seit
 1. Jan. 1998 (SR 961.015).
 SR 961.05
+Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1615).
 
 Lebensversicherungsverordnung
 
-Art. 37
-
 961.611
+
+Zinssätze liegen, die im Vorjahr für die Berechnung des Deckungskapitals verwendet
+worden sind.
+4 Zur Ermittlung des mathematischen Wertes aller oder einzelner Forderungen kann
+
+das BPV aus wichtigen Gründen einen höheren Zinssatz vorschreiben.
+Art. 37
 
 Kostenamortisations-Methode
 
@@ -1040,7 +1076,8 @@ Art. 38
 
 Zulassung von Grundstücken
 
-Grundstücke dürfen nur mit vorheriger Zustimmung des BPV zur Bestellung des Sicherungsfonds verwendet werden. Die Versicherungseinrichtung muss dem BPV
+Grundstücke dürfen nur mit vorheriger Zustimmung des BPV zur Bestellung des
+Sicherungsfonds verwendet werden. Die Versicherungseinrichtung muss dem BPV
 über den Schatzungswert amtliche Ausweise und Gutachten unabhängiger Sachverständiger vorlegen.
 Art. 39
 
@@ -1071,6 +1108,13 @@ Eintrag und Löschung
 
 Register überwiesen. Dieses ist als «Register des Sicherungsfonds» zu bezeichnen.
 2 Bestehen mehrere Fonds, so sind für sie getrennte Register zu führen.
+
+17
+
+961.611
+
+Privatversicherung
+
 3 Werte werden ausgeschieden, indem ihre Eintragung im Register gelöscht wird.
 
 Art. 42
@@ -1080,12 +1124,6 @@ Registerführung
 1 Die Einrichtung des Registers des Sicherungsfonds einschliesslich der Darstellung
 
 am Bildschirm ist vom BPV zu genehmigen.
-17
-
-961.611
-
-Privatversicherung
-
 2 Das BPV legt in Weisungen die Wertgattungen des Sicherungsfonds fest.
 3 Bestehen mehrere Fonds, so ist derjenige zu bezeichnen, dem der Wert zugehört.
 
@@ -1131,7 +1169,14 @@ das der Verwahrer erstellt hat.
 4 Es kann bei seiner Kontrolle auch die Ergebnisse einer Kontrolle durch interne Or-
 
 gane der Versicherungseinrichtung oder durch beauftragte Dritte berücksichtigen.
+
+18
+
+Lebensversicherungsverordnung
+
 Art. 45
+
+961.611
 
 Nachweis und Verwahrung der Werte
 
@@ -1143,13 +1188,7 @@ dass die Werte des Sicherungsfonds vorhanden sind.
 2 Sie muss die verwahrungsfähigen Werte an einem sicheren Ort getrennt von ihrem
 
 übrigen Vermögen verwahren (Eigenverwahrung) oder bei einem Dritten unter separater Kontoführung hinterlegen (Fremdverwahrung).
-18
-
-Lebensversicherungsverordnung
-
 Art. 46
-
-961.611
 
 Genehmigung des Verwahrungsortes
 
@@ -1199,25 +1238,319 @@ Die Versicherungseinrichtung kann Werte aus der Verwahrung des Sicherungsfonds
 ohne Anzeige an das BPV zurückziehen, wenn die Verwaltung des Fonds eine solche
 Massnahme erfordert. Der Rückzug aus der Verwahrung darf nur für die zur Vornahme der Verwaltungshandlung erforderliche Zeit erfolgen.
 
-3. Kapitel: Deckung für Personalversicherungseinrichtungen
-Art. 49
-In- oder ausländische Versicherungseinrichtungen ohne Bewilligung zum Betrieb der
-Lebensversicherung können die Risiken, welche von nicht der Aufsicht unterstehenden Personal- oder Verbandsversicherungseinrichtungen übernommen werden,
-rückdecken, wenn:
-
 19
 
 961.611
 
 Privatversicherung
 
+3. Kapitel:31
+Besondere Bestimmungen für das Geschäft der beruflichen Vorsorge
+1. Abschnitt:
+Jährliche Betriebsrechnung und Informationspflichten
+Art. 49
+
+Jährliche Betriebsrechnung
+
+1 Für das Geschäft der beruflichen Vorsorge ist eine gesonderte Betriebsrechnung
+
+nach den Vorschriften des Eidgenössischen Finanzdepartements (EFD) zu führen.
+Werte des Sicherungsfonds für das Geschäft der beruflichen Vorsorge sind auch
+Bestandteil der Betriebsrechnung für das Geschäft der beruflichen Vorsorge.
+2 Die Übertragung von Vermögenswerten von der Betriebsrechnung für die berufli-
+
+che Vorsorge zu derjenigen für das übrige Geschäft und umgekehrt erfolgt zum
+Buchwert. Die Differenz zum Marktwert wird in der Betriebsrechnung für die berufliche Vorsorge als Gewinn beziehungsweise als Verlust verbucht. Fehlt ein Marktwert, so bestimmt die Versicherungseinrichtung die marktnahe Bewertung. Das BPV
+muss die Bewertungsmethode genehmigen.
+Art. 49a
+
+Informationspflichten
+
+Die Versicherungseinrichtungen übergeben den Versicherungsnehmern innerhalb
+von fünf Monaten nach Bilanzstichtag die Betriebsrechnung für das Geschäft der
+beruflichen Vorsorge, die Angaben zur Ermittlung und Verteilung der Überschussbeteiligung und alle weiteren Informationen, welche die Versicherungsnehmer zur
+Erfüllung der gesetzlichen Informationspflichten benötigen.
+
+2. Abschnitt: Überschussbeteiligung
+Art. 49b
+
+Anspruch auf Überschussbeteiligung
+
+1 Die Versicherungsnehmer haben Anspruch auf Ausrichtung einer Überschussbetei-
+
+ligung gemäss diesem Abschnitt.
+2 Die Überschussbeteiligung ist unter Vorbehalt von Artikel 49m Absatz 3 erstmals
+
+nach Ablauf des ersten Versicherungsjahrs auszurichten.
+Art. 49c
+
+Allgemeine Grundsätze zur Ermittlung der Überschussbeteiligung
+
+1 Die Überschussbeteiligung ist auf der Grundlage der Betriebsrechnung zu ermit-
+
+teln. Dabei sind die Erfolgspositionen nach Spar-, Risiko- und Kostenprozess nach
+den Artikeln 49d–49f aufzuteilen.
+2 Die Überschussbeteiligung ist mindestens einmal jährlich zu ermitteln.
+
+31
+
+20
+
+Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1615).
+
+Lebensversicherungsverordnung
+
+Art. 49d
+
+961.611
+
+Sparprozess
+
+1 Der Sparprozess beinhaltet die Äufnung des Altersguthabens und die Umwandlung
+
+in Altersrenten sowie die Abwicklung laufender Altersrenten mit ihren Anwartschaften und den sich daraus ergebenden Hinterbliebenenrenten.
+2 Der Ertrag im Sparprozess (Sparkomponente) entspricht den Kapitalerträgen in der
+
+Betriebsrechnung abzüglich der Kapitalanlage-, Kapitalverwaltungs- und Rentenexkassokosten, zuzüglich des Abwicklungsgewinns aus laufenden Renten (Nettokapitalertrag).
+Art. 49e
+
+Risikoprozess
+
+1 Der Risikoprozess beinhaltet die Auszahlung von Todesfallleistungen und deren
+
+Abwicklung in Form von Kapitalleistungen, Witwen-, Witwer- und Waisenrenten
+sowie die Auszahlung von Invaliditätsleistungen und deren Abwicklung in Form von
+Invaliditätskapital, Invaliditätsrenten, Invalidenkinderrenten und Prämienbefreiung.
+2 Der
+
+Ertrag im Risikoprozess (Risikokomponente) entspricht den angefallenen
+Risikoprämien zuzüglich des Abwicklungsgewinns aus laufenden Hinterbliebenenund Invaliditätsrenten.
+Art. 49f
+
+Kostenprozess
+
+1 Der Kostenprozess beinhaltet die Aufwendungen für Verwaltung und Vertrieb von
+
+Versicherungslösungen der beruflichen Vorsorge. Die Abwicklung laufender Alters-,
+Hinterbliebenen- und Invaliditätsrenten wird nicht im Kostenprozess geführt.
+2 Der
+
+Ertrag im Kostenprozess (Kostenkomponente) entspricht den angefallenen
+Kostenprämien ohne Einbezug der Kapitalanlage-, Kapitalverwaltungs-, Rentenexkasso- und Abwicklungskosten für laufende Renten.
+Art. 49g
+
+Besondere Fälle
+
+1 Versicherungsverträge oder Teile davon, für welche gesonderte Einnahmen- und
+
+Ausgabenrechnungen vereinbart worden sind, werden auch in der Betriebsrechnung
+für die entsprechenden Prozesse gesondert erfasst; sie werden für die Ermittlung der
+Komponenten nach den Artikeln 49d–49f nicht berücksichtigt.
+2 Versicherungsverträge, für welche die Übertragung des Kapitalanlagerisikos auf
+
+den Versicherungsnehmer vereinbart worden ist («Separate Account» oder «Fonds
+cantonnés»), werden für die Ermittlung der Sparkomponente nach Artikel 49d nicht
+berücksichtigt.
+3 Reine Stop-Loss-Verträge werden für die Ermittlung der Risiko- und der Kosten-
+
+komponente nach den Artikeln 49e und 49f nicht berücksichtigt.
+Art. 49h
+
+Mindestquote
+
+1 Mindestens 90 Prozent der einzelnen Komponenten nach den Artikeln 49d–49f
+
+(Mindestquote) sind gemäss den Artikeln 49i–49k zu verwenden.
+
+21
+
+961.611
+
+Privatversicherung
+
+2 Entspricht der Nettokapitalertrag gemäss Artikel 49d Absatz 2 sechs Prozent oder
+
+mehr des Deckungskapitals und der BVG Mindestzins zwei Drittel oder weniger
+dieses Satzes in Prozenten, so sind die Überschüsse wie folgt zu verteilen.
+a.
+
+Der Nettokapitalertrag auf der Solvabilitätsspanne zu Gunsten der Versicherungseinrichtung;
+
+b.
+
+90 Prozent des Ergebnisses zu Gunsten der Versicherungsnehmer und
+10 Prozent zu Gunsten der Versicherungseinrichtung. Unter Ergebnis ist der
+positive Gesamtsaldo gemäss Artikel 49j Absatz 1 abzüglich der geschäftsplanmässig vorgesehenen Bildung von Rückstellungen gemäss Artikel 49j
+Absatz 1 Buchstabe a zu verstehen.
+
+3 Kommt eine Versicherungseinrichtung in eine besondere Situation, so hat sie dies
+
+dem BPV zu melden. Dieses kann auf Antrag oder von Amtes wegen eine von den
+Absätzen 1 und 2 abweichende Regelung verfügen. Eine besondere Situation liegt
+vor, wenn:
+a.
+
+die Versicherungseinrichtung zur Erfüllung der Solvenzanforderungen
+zusätzliche Eigenmittel benötigt;
+
+b.
+
+der Anteil der Eigenkapitalgeber in einem Missverhältnis zur Ausschüttung
+an die Versicherungsnehmer steht.
+
+4 Die Verwendung der über die Mindestquote hinaus verbliebenen Teile der einzel-
+
+nen Komponenten nach den Artikeln 49d–49f ist dem BPV zusammen mit einem
+allfälligen Antrag auf Gewinnausschüttung an die Eigenkapitalgeber zur Genehmigung zu unterbreiten.
+Art. 49i
+
+Verwendung der einzelnen Komponenten
+
+Die einzelnen Komponenten nach den Artikeln 49d–49f werden im Umfang der
+Mindestquote nach Artikel 49h wie folgt verwendet:
+a.
+
+Sparkomponente: zur technischen Verzinsung zum garantierten Zinssatz und
+zur Abwicklung laufender Altersrenten mit ihren Anwartschaften und den
+sich daraus ergebenden Hinterbliebenenleistungen;
+
+b.
+
+Risikokomponente: für Aufwendungen im Zusammenhang mit Versicherungsleistungen, insbesondere für die Bildung des Deckungskapitals von
+neuen Invaliden- und Hinterbliebenenrenten, für die Abwicklung laufender
+Invaliden- und Hinterbliebenenrenten sowie für die Schadenbearbeitung;
+
+c.
+
+Kostenkomponente: für Verwaltungs- und Vertriebskosten im Geschäft der
+beruflichen Vorsorge.
+
+Art. 49j
+
+Verfahren bei positivem Gesamtsaldo
+
+1 Der positive Gesamtsaldo nach Verwendung der Komponenten gemäss Artikel 49i
+
+wird nach Massgabe des Geschäftsplans der Versicherungseinrichtung herangezogen
+zur:
+a.
+
+22
+
+Bildung von Rückstellungen für:
+1. das Langlebigkeitsrisiko,
+
+Lebensversicherungsverordnung
+
+2.
+3.
+4.
+5.
+6.
+
+961.611
+
+künftige Deckungslücken bei Rentenumwandlung,
+gemeldete, aber noch nicht erledigte Versicherungsfälle einschliesslich Deckungskapitalverstärkungen für Invaliden- und Hinterbliebenenrenten,
+eingetretene, aber noch nicht gemeldete Versicherungsfälle,
+Schadenschwankungen,
+Wertschwankungen der Kapitalanlagen.
+
+b.
+
+Deckung der Kosten für zusätzliches, mit Zustimmung des BPV aufgenommenes Risikokapital; dieses kann einerseits zur Erfüllung aufsichtsrechtlicher
+Vorschriften oder andererseits im Interesse der Versicherten zur Verbesserung des Kapitalanlageertrags eingesetzt werden.
+
+c.
+
+Speisung des Überschussfonds.
+
+2 Nicht mehr benötigte Rückstellungen, die gemäss Absatz 1 Buchstabe a gebildet
+
+wurden, sind dem Überschussfonds zuzuweisen.
+Art. 49k
+
+Verfahren bei negativem Gesamtsaldo
+
+1 Ergibt sich nach Verwendung der Komponenten nach Artikel 49i ein negativer
+
+Gesamtsaldo, so sind zuerst nicht mehr benötigte Rückstellungen aufzulösen.
+2 Reicht die Massnahme nach Absatz 1 nicht aus, so werden die über die Mindest-
+
+quote gemäss Artikel 49h hinaus verbliebenen Teile der einzelnen Komponenten
+nach den Artikeln 49d–49f zur Deckung des Defizits herangezogen.
+3 Reicht die Massnahme nach Absatz 2 nicht aus, um das Defizit zu decken, so kann
+
+der Fehlbetrag, höchstens jedoch im Umfang des vorhandenen Überschussfonds,
+vorgetragen werden.
+4 Reicht auch die Massnahme nach Absatz 3 nicht aus, so wird das Defizit aus den
+
+freien Eigenmitteln gedeckt.
+Art. 49l
+
+Überschussfonds
+
+1 Der Überschussfonds ist eine versicherungstechnische Bilanzposition zur Bereit-
+
+stellung der den Versicherungsnehmern zustehenden Überschussanteile.
+2 Die dem Überschussfonds gutgeschriebenen Beträge dürfen unter Vorbehalt von
+
+Artikel 49k Absatz 3 ausschliesslich zur Ausrichtung von Überschussanteilen an die
+Versicherungsnehmer verwendet werden.
+Art. 49m
+
+Bedingungen für die Verteilung der Überschussbeteiligung
+
+1 Die Überschussbeteiligung für die Versicherungsnehmer ist ausschliesslich dem
+
+Überschussfonds zu entnehmen.
+2 Eine Zuführung zum Überschussfonds ist spätestens innert fünf Jahren auszuschüt-
+
+ten.
+3 Bei einem negativen Gesamtsaldo der Komponenten (Art. 49k Abs. 1) darf für das
+
+betreffende Jahr keine Überschussbeteiligung ausgeschüttet werden.
+23
+
+961.611
+Art. 49n
+
+Privatversicherung
+
+Grundsätze für die Verteilung der Überschussbeteiligung
+
+1 Der im Überschussfonds angesammelte Überschuss ist nach anerkannten versiche-
+
+rungstechnischen Methoden weiterzuleiten, jedoch pro Jahr im Umfang von höchstens zwei Dritteln des Überschussfonds.
+2 Die Verteilung der Überschussbeteiligung auf die Vorsorgeeinrichtungen erfolgt
+
+entsprechend dem anteiligen Deckungskapital, dem Schadenverlauf der versicherten
+Risiken und dem verursachten Verwaltungsaufwand sowie unter Berücksichtigung
+von Artikel 68a des Bundesgesetzes vom 25. Juni 198232 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge.
+3 Das EFD kann Vorschriften erlassen:
+
+a.
+
+zur Wahl der Kriterien und Methoden für die Verteilung der Überschussbeteiligung;
+
+b.
+
+über die Voraussetzungen, unter denen das BPV Abweichungen von der
+Zweidrittel-Regel in Absatz 1 verfügen kann.
+
+3. Abschnitt: Deckung für Personalversicherungseinrichtungen
+Art. 49o
+In- oder ausländische Versicherungseinrichtungen ohne Bewilligung zum Betrieb der
+Lebensversicherung können die Risiken, welche von nicht der Aufsicht unterstehenden Personal- oder Verbandsversicherungseinrichtungen übernommen werden,
+rückdecken, wenn:
 a.
 
 die Deckung auf kollektiver, nichtproportionaler Basis erfolgt;
 
 b.
 
-die Deckung nur das Todesfall- und Invaliditätsrisiko umfasst; und
+die Deckung nur das Todesfall- und Invaliditätsrisiko umfasst;
 
 c.
 
@@ -1227,6 +1560,16 @@ Grundsätzen zu erwarten sind.
 4. Kapitel: Prüfung der Abfindungswerte
 Art. 50
 Das BPV entscheidet über die Angemessenheit der Abfindungswerte bei Umwandlung und Rückkauf von Lebensversicherungspolicen.
+
+32
+
+24
+
+SR 831.40
+
+Lebensversicherungsverordnung
+
+961.611
 
 5. Kapitel: Schlussbestimmungen
 Art. 51
@@ -1243,24 +1586,74 @@ selbständigen Krankenversicherung oder Invaliditätsversicherung gelten für de
 
 zweiter Satz, 29 Absatz 4 und 31 Absatz 3 gelten bis zum Ablauf der Übergangsfrist
 für Versicherungseinrichtungen unter vereinfachter Aufsicht am 31. Dezember 2003
-(Art. 53 Abs. 3 des Versicherungsaufsichtsgesetzes vom 23. Juni 197825).
+(Art. 53 Abs. 3 des Versicherungsaufsichtsgesetzes vom 23. Juni 1978).
+Art. 51a33
+
+Übergangsbestimmungen zur Änderung vom 24. März 2004
+
+1 Die
+
+Versicherungseinrichtung, welche das Geschäft der beruflichen Vorsorge
+betreibt, hat dem BPV bis zum 30. Juni 2004 zur Genehmigung vorzulegen:
+a
+
+den Plan zur Aufteilung der Betriebsrechnung für das Gesamtgeschäft in die
+Betriebsrechnung für das Geschäft der beruflichen Vorsorge und die
+Betriebsrechnung für das übrige Geschäft;
+
+b
+
+den Plan zur Aufteilung des Sicherungsfonds in den Sicherungsfonds für die
+berufliche Vorsorge und den Sicherungsfonds für die übrigen Lebensversicherungen;
+
+c
+
+den Plan zur Alimentierung der Rückstellung für Wertschwankungen der
+Kapitalanlagen und von Rückstellungen, welche das Änderungsrisiko der
+biometrischen Grundlagen, des garantierten Zinssatzes oder des Rentenumwandlungssatzes abfangen.
+
+2 Die Mitteilung des definitiven Sollbetrages per 31. Dezember 2003 sowie der
+
+Sicherungsfondsbericht per 31. Mai 2004 sind getrennt für den besonderen Sicherungsfonds für die berufliche Vorsorge und für die Sicherungsfonds für die übrigen
+Lebensversicherungen einzureichen.
+3 Die Betriebsrechnung hat ab 1. Januar 2005 den Anforderungen nach Artikel 49
+
+Rechnung zu tragen.
+4 Informationen nach Artikel 49a sind erstmals im Jahre 2006 für das Betriebsjahr
+
+2005 mitzuteilen.
+5 Die Vorschriften des 3. Kapitels 2. Abschnitt zur Ermittlung, Weiterleitung und
+
+Verteilung der Überschussbeteiligung sind ab 1. Januar 2005 aufgrund des
+Geschäftsjahres 2004 anzuwenden. Das BPV kann Schätzungen zulassen.
+6 Der Plan für das Vorgehen zur Bildung des besonderen Überschussfonds für die
+
+berufliche Vorsorge und der Plan zur Ermittlung der Überschussbeteiligung für das
+Geschäftsjahr 2004 sind dem BPV zur Genehmigung einzureichen.
+33
+
+Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1615).
+
+25
+
+961.611
 Art. 52
+
+Privatversicherung
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-Schlussbestimmung der Änderung vom 26. November 200326
+Schlussbestimmung der Änderung vom 26. November 200334
 Die Aufsichtsbehörde kann den Versicherungseinrichtungen auf begründeten Antrag
 eine Frist von zwei Jahren ab dem Zeitpunkt des Inkrafttretens der Änderung vom
 26. November 2003 zur Anpassung an die neuen Anforderungen an die Solvabilitätsspanne und den Garantiefonds (Art. 4–9) gewähren.
 
-25
+34
+
 26
 
-20
-
-SR 961.01
 AS 2003 4991
 
 Lebensversicherungsverordnung
@@ -1289,10 +1682,10 @@ Anteilgebundene Lebensversicherung
 
 Krankenversicherung (einschliesslich Versicherung gegen Invalidität)
 
-21
+27
 
 961.611
 
-22
+28
 
 Privatversicherung
