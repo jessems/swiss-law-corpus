@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Legge federale del 29 aprile 1998 sull'agricoltura (Legge sull'agricoltura, LAgr)"
 short: "LAgr"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20010701-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agricoltura
 910.1
 
 (Legge sull’agricoltura, LAgr)
-del 29 aprile 1998 (Stato 26 giugno 2001)
+del 29 aprile 1998 (Stato 24 dicembre 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis, 31octies, 32 e 64bis della Costituzione federale1;2
@@ -131,8 +131,7 @@ Difficili condizioni di produzione e di vita
 
 produzione e di vita, in particolare nella regione di montagna e in quella collinare.
 2 L’Ufficio federale dell’agricoltura (Ufficio federale) suddivide in zone, secondo le
-difficoltà di sfruttamento, la superficie gestita a scopo agricolo e a tale proposito
-tiene un catasto della produzione.
+difficoltà di sfruttamento, la superficie gestita a scopo agricolo e a tale proposito tiene un catasto della produzione.
 3 Il Consiglio federale stabilisce i criteri di delimitazione delle zone.
 
 Art. 5
@@ -379,8 +378,7 @@ fungere da designazioni di categoria. Le designazioni di categoria non possono e
 4 Se il nome di un Cantone o di una località viene utilizzato in una denominazione
 
 d’origine o in un’indicazione geografica, occorre garantire che la registrazione concordi anche con un eventuale disciplinamento cantonale.
-5 Le denominazioni d’origine e le indicazioni geografiche registrate non possono
-essere registrate quali marchi per lo stesso tipo di prodotti se è adempiuta una fattispecie di cui al capoverso 7.
+5 Le denominazioni d’origine e le indicazioni geografiche registrate non possono essere registrate quali marchi per lo stesso tipo di prodotti se è adempiuta una fattispecie di cui al capoverso 7.
 6 Chi utilizza nomi di una denominazione d’origine o di un’indicazione geografica
 registrata per prodotti agricoli analoghi e per i relativi prodotti trasformati deve
 adempiere l’elenco degli obblighi di cui al capoverso 2 lettera b. Marchi pregiati e
@@ -665,6 +663,37 @@ Adeguamento del quantitativo globale
 
 All’inizio del periodo di contingentamento, il Consiglio federale può adeguare al
 mercato il quantitativo globale dei contingenti. Le riduzioni dei contingenti non sono indennizzate.
+2 Su richiesta di un’organizzazione di categoria, il Consiglio federale adegua, all’occorrenza anche durante il periodo di contingentamento, i contingenti dei produttori
+interessati se:
+
+10
+
+a.
+
+la decisione dell’organizzazione di categoria di chiedere tale adeguamento
+adempie le esigenze dell’articolo 9 e delle sue disposizioni d’esecuzione;
+
+b.
+
+è garantito che il quantitativo stabilito sarà valorizzato e commercializzato
+sotto la responsabilità dell’organizzazione di categoria;
+
+910.1
+
+Legge federale
+
+c.
+
+è garantito che le organizzazioni di categoria tengono conto delle condizioni
+esistenti sui mercati parziali quali il mercato dei prodotti biologici o i mercati regionali.9
+
+3 Il Consiglio federale può respingere del tutto o in parte la richiesta se l’entità dell’adeguamento richiesto pregiudicherebbe l’evoluzione auspicabile dell’economia
+lattiera o della categoria.10
+4 Su richiesta congiunta della Federazione dei produttori svizzeri di latte, dell’Associazione dell’industria lattiera svizzera e di Fromarte, il Consiglio federale adegua in
+misura corrispondente, all’occorrenza anche durante il periodo di contingentamento,
+il volume totale dei contingenti. Può respingere del tutto o in parte la richiesta se
+l’entità dell’adeguamento richiesto pregiudicherebbe l’evoluzione auspicabile dell’economia lattiera.11
+
 Art. 32
 
 Adeguamento di contingenti
@@ -674,28 +703,24 @@ Adeguamento di contingenti
 alle mutate condizioni aziendali.
 2 Può prevedere che i contingenti siano trasferibili fra i produttori. Determina le
 condizioni. Può escludere dal trasferimento contingenti inutilizzati e prevedere riduzioni per i contingenti trasferiti.
-3 In caso di trasferimento del contingente effettuato indipendentemente dalla superficie, si applicano le seguenti restrizioni:
+3 In caso di trasferimento del contingente effettuato indipendentemente dalla super-
 
+ficie, si applicano le seguenti restrizioni:
 a.
-
-10
 
 chi rileva un contingente deve fornire la prova che le esigenze ecologiche
 sono rispettate conformemente all’articolo 70 capoverso 2;
 
-910.1
-
-Legge federale
-
 b.
-
-Art. 33
 
 i contingenti non possono essere trasferiti dalla regione di montagna a quella
 di pianura. Il Consiglio federale può prevedere deroghe.
+
+Art. 33
+
 Contingenti speciali
 
-1 Se i mezzi previsti nella legge federale del 13 dicembre 19749 sull’importazione e
+1 Se i mezzi previsti nella legge federale del 13 dicembre 197412 sull’importazione e
 
 l’esportazione di prodotti agricoli trasformati non bastano per compensare lo svantaggio dovuto al prezzo della materia prima e sussiste un fabbisogno supplementare
 di latte per esportare i suddetti prodotti, il Consiglio federale stabilisce temporaneamente contingenti speciali che superano il quantitativo globale di cui all’articolo 30.
@@ -703,7 +728,26 @@ di latte per esportare i suddetti prodotti, il Consiglio federale stabilisce tem
 3 Il Consiglio federale stabilisce la durata, il quantitativo e le condizioni. Può incari-
 
 care un servizio di amministrare tale quantitativo e di ripartire i contingenti speciali.
+9
+10
+11
+12
+
+Introdotto dalla LF del 13 dic. 2002, con effetto sino al 31 dic. 2005
+(RU 2002 4290; FF 2002 4208 6458).
+Introdotto dalla LF del 13 dic. 2002, con effetto sino al 31 dic. 2005
+(RU 2002 4290; FF 2002 4208 6458).
+Introdotto dalla LF del 13 dic. 2002, con effetto sino al 31 dic. 2003
+(RU 2002 4290; FF 2002 4208 6458).
+RS 632.111.72
+
+11
+
+910.1
+
 Art. 34
+
+Agricoltura
 
 Contingenti supplementari
 
@@ -740,16 +784,6 @@ Art. 37
 Chiunque intende vendere direttamente latte o latticini prodotti nell’azienda deve
 notificarlo preventivamente al servizio designato dal Consiglio federale.
 
-9
-
-RS 632.111.72
-
-11
-
-910.1
-
-Agricoltura
-
 Sezione 4: Sostegno del mercato
 Art. 38
 
@@ -770,6 +804,12 @@ Supplemento per foraggiamento senza insilati
 zione di insilati e trasformato in formaggio.
 2 Il Consiglio federale stabilisce i formaggi che danno diritto a un supplemento, il
 supplemento e le condizioni.
+
+12
+
+910.1
+
+Legge federale
 
 Art. 40
 
@@ -807,12 +847,6 @@ aziende produttrici di formaggio fuso e alle aziende di trasformazione dell’in
 alimentare.
 3 L’Ufficio federale determina le condizioni.
 
-12
-
-910.1
-
-Legge federale
-
 Sezione 5: Provvedimenti particolari
 Art. 43
 
@@ -836,7 +870,14 @@ Art. 44
 Assicurazione della qualità
 
 Per assicurare la qualità, il Consiglio federale può sottoporre all’obbligo di autorizzazione la trasformazione del latte commerciale.
+
+13
+
+910.1
+
 Art. 45
+
+Agricoltura
 
 Indennizzo per la collaborazione
 
@@ -875,13 +916,6 @@ Tassa
 1 I gestori di aziende che superano l’effettivo massimo di cui all’articolo 46 devono
 
 versare una tassa annuale.
-
-13
-
-910.1
-
-Agricoltura
-
 2 Il Consiglio federale determina la tassa in modo che l’allevamento di animali in
 soprannumero non sia redditizio.
 3 Se più gestori detengono animali nella stessa azienda, la tassa è determinata in base
@@ -902,8 +936,13 @@ digeni macellati.
 2 Il Consiglio federale può prevedere eccezioni secondo i seguenti criteri:
 
 a.
+14
 
 il numero di acquisti liberi sui mercati pubblici;
+
+910.1
+
+Legge federale
 
 b.
 
@@ -957,13 +996,6 @@ la classificazione della qualità da parte di un servizio neutrale.
 2 Il fondo per la carne è alimentato mediante una parte dei dazi sulle importazioni di
 
 carne.
-
-14
-
-910.1
-
-Legge federale
-
 3 La parte degli introiti provenienti dai dazi sulla carne ammonta al massimo al 10
 
 per cento del valore di prodotti indigeni equivalenti.
@@ -993,6 +1025,12 @@ fondo per la carne.
 3 Il Consiglio federale designa un servizio che verifica se le organizzazioni private
 
 svolgono i loro compiti in modo economico.
+
+15
+
+910.1
+
+Agricoltura
 
 Sezione 3: Uova
 Art. 52
@@ -1033,13 +1071,6 @@ Zucchero
 
 Consiglio federale può fissare quantitativi minimi e massimi per la produzione di
 zucchero.
-
-15
-
-910.1
-
-Agricoltura
-
 2 Gli zuccherifici hanno i seguenti compiti:
 
 a.
@@ -1073,6 +1104,12 @@ prestazioni fornite in adempimento del mandato. Accordano la possibilità di con
 5 Il Consiglio federale designa il servizio incaricato di controllare l’esecuzione del
 mandato.
 
+16
+
+910.1
+
+Legge federale
+
 Art. 55
 
 Cereali
@@ -1087,7 +1124,7 @@ sgravio temporaneo del mercato.
 3 I costi dei provvedimenti di valorizzazione e sgravio del mercato sono a carico
 dell’organizzazione. Le disposizioni dell’articolo 9 capoverso 2 si applicano per
 analogia. Nei limiti dell’articolo 13, la Confederazione può partecipare ai costi dei
-provvedimenti volti allo sgravio del mercato.10
+provvedimenti volti allo sgravio del mercato.13
 
 Art. 56
 
@@ -1104,18 +1141,6 @@ Patate
 
 vigionamento del Paese, la Confederazione può promuovere la valorizzazione di
 patate indigene da semina, da tavola o destinate alla trasformazione.
-
-10
-
-16
-
-Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2001 (RU 2000
-2232 2233; FF 1999 5092).
-
-910.1
-
-Legge federale
-
 2 In particolare, può versare contributi per l’utilizzazione foraggiera di patate fresche
 
 e per la trasformazione delle patate in foraggi.
@@ -1133,6 +1158,9 @@ Art. 59
 Materie prime rinnovabili
 
 La Confederazione può versare contributi per:
+
+13
+
 a.
 
 la produzione di piante che possono essere utilizzate quali materie prime al
@@ -1142,6 +1170,15 @@ b.
 
 la trasformazione di materie prime, che possono servire anche come derrate
 alimentari, in impianti pilota e di dimostrazione.
+
+Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2001 (RU 2000
+2232 2233; FF 1999 5092).
+
+17
+
+910.1
+
+Agricoltura
 
 Capitolo 5: Economia vitivinicola
 Sezione 1: Viticoltura
@@ -1174,13 +1211,6 @@ Designazione
 1 Il Consiglio federale può definire i termini di “denominazione d’origine”, “deno-
 
 minazione d’origine controllata” e “denominazione di provenienza”.
-
-17
-
-910.1
-
-Agricoltura
-
 2 Il Consiglio federale può abilitare i Cantoni a disciplinare l’utilizzazione delle de-
 
 nominazioni. Definisce i principi a tal fine.
@@ -1210,6 +1240,13 @@ resa per unità di superficie.
 3 I Cantoni possono stabilire tenori minimi in zucchero superiori e rese per unità di
 
 superficie inferiori a quelli fissati dal Consiglio federale.
+
+18
+
+910.1
+
+Legge federale
+
 Art. 65
 
 Controllo della vendemmia
@@ -1238,12 +1275,6 @@ cento del valore di prodotti indigeni equivalenti.
 4 Previa consultazione dell’organizzazione di categoria del vino svizzero, il Diparti-
 
 mento stabilisce la quota dei dazi destinata al fondo viticolo.
-
-18
-
-910.1
-
-Legge federale
 
 Sezione 2: Controllo del commercio dei vini
 Art. 67
@@ -1286,6 +1317,12 @@ controlli.
 3 Qualora la protezione della denominazione non ne risulti pregiudicata, il Consiglio
 
 federale può prevedere agevolazioni e deroghe, in particolare per:
+19
+
+910.1
+
+Agricoltura
+
 a.
 
 i produttori che vendono esclusivamente i loro prodotti a rivenditori finali e
@@ -1318,12 +1355,6 @@ Principio e condizioni
 
 di aziende contadine che coltivano il suolo, a condizione che sia fornita la prova che
 le esigenze ecologiche sono rispettate.
-19
-
-910.1
-
-Agricoltura
-
 2 La prova che le esigenze ecologiche sono rispettate implica:
 
 a.
@@ -1360,6 +1391,9 @@ legislazione in materia di protezione delle acque, dell’ambiente e degli anima
 5 Il Consiglio federale determina, per il versamento di pagamenti diretti generali e di
 
 contributi ecologici:
+
+20
+
 a.
 
 la dimensione minima dell’azienda;
@@ -1371,6 +1405,10 @@ il volume minimo di lavoro nell’azienda gestita;
 c.
 
 un limite d’età;
+
+910.1
+
+Legge federale
 
 d.
 
@@ -1408,13 +1446,6 @@ particolarmente degne di protezione.
 2 L’obbligo sussiste per almeno tre anni. Chi alla scadenza di questo termine intende
 gestire il suo fondo direttamente o per il tramite di un affittuario, deve comunicarlo
 al gestore almeno sei mesi prima.
-
-20
-
-910.1
-
-Legge federale
-
 3 All’occorrenza, i Cantoni emanano prescrizioni d’esecuzione; decidono nel singolo caso se la gestione e la cura devono essere tollerate.
 
 Capitolo 2: Pagamenti diretti generali
@@ -1445,6 +1476,13 @@ la detenzione di bovini, equini, ovini e caprini.
 3 I contributi sono ridotti proporzionalmente qualora l’azienda non disponga di una
 base foraggiera propria e sufficiente per l’insieme dell’effettivo di animali ivi tenuto
 che consuma foraggio grezzo.
+
+21
+
+910.1
+
+Agricoltura
+
 4 Il Consiglio federale stabilisce il contributo per animale o per unità di bestiame
 grosso.
 
@@ -1473,16 +1511,7 @@ di produzione
 
 tributi per la detenzione di animali da reddito che consumano foraggio grezzo nella
 regione di montagna e nella zona prealpina collinare.
-2 Sono versati contributi per la detenzione di bestiame bovino, equino, ovino e ca-
-
-prino.
-
-21
-
-910.1
-
-Agricoltura
-
+2 Sono versati contributi per la detenzione di bestiame bovino, equino, ovino e caprino.
 3 I contributi sono proporzionalmente ridotti qualora l’azienda non disponga di una
 base foraggiera propria e sufficiente per l’insieme dell’effettivo di animali ivi tenuto
 che consuma foraggio grezzo.
@@ -1521,8 +1550,14 @@ Contributi ecologici
 
 fusione di forme di produzione particolarmente in sintonia con la natura, rispettose
 dell’ambiente e della vita animale.
+22
+
+910.1
+
+Legge federale
+
 2 Per incentivare la gestione ecologica sull’insieme del territorio, il Consiglio federale può prevedere il versamento di determinati contributi ecologici anche ad aziende non contadine.
-3 La Confederazione promuove la salvaguardia della diversità biologica, in complemento alla legge federale del 1° luglio 196611 sulla protezione della natura e del paesaggio. Accorda contributi per promuovere un adeguato equilibrio ecologico della
+3 La Confederazione promuove la salvaguardia della diversità biologica, in complemento alla legge federale del 1° luglio 196614 sulla protezione della natura e del paesaggio. Accorda contributi per promuovere un adeguato equilibrio ecologico della
 superficie agricola utile.
 4 Può promuovere mediante contributi la gestione estensiva di superfici agricole uti-
 
@@ -1535,19 +1570,9 @@ ecologica. A tale riguardo tiene conto del maggiore ricavo ottenibile sul mercat
 fornita sulla stessa superficie un contributo in virtù degli articoli 18a-18d della legge
 federale del 1° luglio 1966 sulla protezione della natura e del paesaggio, da tale
 contributo è dedotto il contributo versato secondo il presente articolo.
-11
-
-22
-
-RS 451
-
-910.1
-
-Legge federale
-
 7 I fondi necessari per finanziare le indennità giusta l’articolo 62a della legge del 24
 
-gennaio 199112 sulla protezione delle acque sono prelevati dai crediti che l’Assemblea federale stanzia per i contributi ecologici.
+gennaio 199115 sulla protezione delle acque sono prelevati dai crediti che l’Assemblea federale stanzia per i contributi ecologici.
 Art. 77
 
 Contributi d’estivazione
@@ -1583,9 +1608,20 @@ Principio
 1 La Confederazione può mettere a disposizione dei Cantoni mezzi per finanziare
 
 aiuti per la conduzione aziendale.
-2 I Cantoni possono accordare aiuti per la conduzione aziendale ai gestori di un’a-
 
-zienda contadina al fine di superare o prevenire difficoltà finanziarie non loro imputabili.
+14
+15
+
+RS 451
+RS 814.20
+
+23
+
+910.1
+
+Agricoltura
+
+2 I Cantoni possono accordare aiuti per la conduzione aziendale ai gestori di un’azienda contadina al fine di superare o prevenire difficoltà finanziarie non loro imputabili.
 3 L’erogazione di fondi federali presuppone un’adeguata partecipazione finanziaria
 del Cantone. Le prestazioni di terzi possono essere tenute in considerazione.
 
@@ -1607,18 +1643,7 @@ far fronte a oneri finanziari straordinari.
 2 I mutui sono accordati per 20 anni al massimo mediante decisione formale. Il Con-
 
 siglio federale disciplina i dettagli.
-
-12
-
-RS 814.20
-
-23
-
-910.1
-
 Art. 80
-
-Agricoltura
 
 Condizioni
 
@@ -1661,6 +1686,13 @@ Rimborso in caso di alienazione con utile
 Se l’azienda o parte dell’azienda è alienata con utile, la parte ancora scoperta del
 mutuo deve essere rimborsata immediatamente. Inoltre, sono dovuti gli interessi,
 calcolati retroattivamente.
+
+24
+
+910.1
+
+Legge federale
+
 Art. 83
 
 Revoca
@@ -1682,8 +1714,6 @@ Impiego dei rimborsi e degli interessi
 dale.
 2 Gli interessi sono utilizzati nell’ordine seguente per:
 
-24
-
 a.
 
 la copertura delle spese amministrative;
@@ -1691,10 +1721,6 @@ la copertura delle spese amministrative;
 b.
 
 la copertura delle perdite derivanti dalla concessione di mutui;
-
-910.1
-
-Legge federale
 
 c.
 
@@ -1737,6 +1763,12 @@ c.
 
 proteggere le terre coltive nonché gli edifici e gli impianti agricoli dalla devastazione o dalla distruzione causate da fenomeni naturali;
 
+25
+
+910.1
+
+Agricoltura
+
 d.
 
 contribuire alla realizzazione di obiettivi ecologici nonché di obiettivi relativi alla protezione degli animali e alla pianificazione del territorio.
@@ -1762,13 +1794,7 @@ b.
 
 promuovono la compensazione ecologica e l’interconnessione di biotopi.
 
-25
-
-910.1
-
 Art. 89
-
-Agricoltura
 
 Condizioni per provvedimenti individuali
 
@@ -1818,8 +1844,14 @@ Rimborso in caso di alienazione con utile
 cernenti gli aiuti agli investimenti per provvedimenti individuali sono i seguenti:
 a.
 
+26
+
 i contributi devono essere rimborsati a meno che siano trascorsi più di 20
 anni dall’ultimo versamento;
+
+910.1
+
+Legge federale
 
 b.
 
@@ -1834,12 +1866,6 @@ Vigilanza
 
 I miglioramenti strutturali sono soggetti alla vigilanza del Cantone durante e dopo la
 loro esecuzione.
-
-26
-
-910.1
-
-Legge federale
 
 Capitolo 2: Contributi
 Sezione 1: Assegnazione di contributi
@@ -1905,8 +1931,13 @@ al 50 per cento al massimo se le bonifiche:
 a.
 
 non possono essere finanziate in altro modo; o
+27
+
+910.1
 
 b.
+
+Agricoltura
 
 sono opere collettive d’ampia portata.
 
@@ -1915,14 +1946,7 @@ sono opere collettive d’ampia portata.
 diritto pubblico non è sufficiente per finanziare i lavori necessari, la Confederazione
 può accordare un contributo supplementare fino al 20 per cento per bonifiche fondiarie volte a rimediare a conseguenze particolarmente gravi di eventi naturali
 straordinari.
-
-27
-
-910.1
-
 Art. 96
-
-Agricoltura
 
 Edifici agricoli
 
@@ -1963,6 +1987,12 @@ L’Assemblea federale stabilisce di volta in volta nel preventivo l’importo m
 entro il quale i contributi secondo gli articoli 95 e 96 possono essere assegnati per
 l’anno in questione.
 
+28
+
+910.1
+
+Legge federale
+
 Sezione 2: Allacciamento di altre opere, ricomposizioni particellari
 Art. 99
 
@@ -1974,12 +2004,6 @@ permettere l’allacciamento di altre opere, se risulta opportuno date le condiz
 naturali e tecniche.
 2 Il Cantone decide sull’allacciamento e fissa, se giustificata, un’adeguata indennità
 per l’utilizzazione dell’opera esistente.
-
-28
-
-910.1
-
-Legge federale
 
 Art. 100
 
@@ -1995,7 +2019,7 @@ Ricomposizioni particellari per contratto
 lare. L’accordo deve indicare i fondi compresi nella ricomposizione nonché disciplinare l’epurazione degli oneri fondiari e la ripartizione delle spese.
 2 L’approvazione da parte del Cantone sostituisce l’atto pubblico concernente il trapasso di proprietà. Per ricomposizioni particellari di questo tipo il Cantone non può
 riscuotere né imposte di mutazione né altri tributi analoghi.
-3 Al trasferimento dei diritti di pegno è applicabile l’articolo 802 del Codice civile13
+3 Al trasferimento dei diritti di pegno è applicabile l’articolo 802 del Codice civile16
 
 e all’iscrizione nel registro fondiario l’articolo 954 capoverso 2 del medesimo.
 4 Il Cantone disciplina l’ulteriore procedura.
@@ -2017,24 +2041,8 @@ danni cagionati.
 
 frazionare i terreni se gravi motivi lo giustificano. Esso decide se i contributi versati
 devono essere rimborsati integralmente o in parte oppure se rinuncia al rimborso.
-Art. 103
 
-Manutenzione e gestione
-
-1 I Cantoni vigilano affinché dopo un miglioramento strutturale realizzato con con-
-
-tributi federali:
-
-13
-
-a.
-
-le superfici agricole siano gestite in modo ecologicamente sostenibile e le
-superfici di compensazione ecologica e i biotopi siano gestiti adeguatamente;
-
-b.
-
-le opere, gli impianti e gli edifici agricoli siano mantenuti in modo adeguato.
+16
 
 RS 210
 
@@ -2043,6 +2051,22 @@ RS 210
 910.1
 
 Agricoltura
+
+Art. 103
+
+Manutenzione e gestione
+
+1 I Cantoni vigilano affinché dopo un miglioramento strutturale realizzato con con-
+
+tributi federali:
+a.
+
+le superfici agricole siano gestite in modo ecologicamente sostenibile e le
+superfici di compensazione ecologica e i biotopi siano gestiti adeguatamente;
+
+b.
+
+le opere, gli impianti e gli edifici agricoli siano mantenuti in modo adeguato.
 
 2 In caso di negligenza grave nella gestione o nella manutenzione nonché di cura
 
@@ -2101,9 +2125,11 @@ edifici d’economia rurale.
 
 2 Gli affittuari ricevono crediti d’investimento:
 
-14
-
 30
+
+910.1
+
+Legge federale
 
 a.
 
@@ -2118,19 +2144,14 @@ c.
 per la costruzione, la trasformazione e le migliorie di edifici d’abitazione e
 edifici d’economia rurale se è costituito un diritto di superficie oppure se
 l’affitto è annotato nel registro fondiario, giusta l’articolo 290 del Codice
-delle obbligazioni14, per la durata del credito d’investimento e se il proprieRS 220
-
-910.1
-
-Legge federale
-
-tario garantisce il credito costituendo un pegno immobiliare sull’oggetto
+delle obbligazioni17, per la durata del credito d’investimento e se il proprietario garantisce il credito costituendo un pegno immobiliare sull’oggetto
 dell’affitto.
+
 3 I crediti d’investimento sono accordati forfettariamente.
 4 Per la costruzione di abitazioni, oltre ai crediti d’investimento possono essere im-
 
-piegati anche aiuti finanziari in base alla legge federale del 4 ottobre 197415 che
-promuove la costruzione di abitazioni e l’accesso alla loro proprietà e alla legge federale del 20 marzo 197016 per il miglioramento delle condizioni d’abitazione nelle
+piegati anche aiuti finanziari in base alla legge federale del 4 ottobre 197418 che
+promuove la costruzione di abitazioni e l’accesso alla loro proprietà e alla legge federale del 20 marzo 197019 per il miglioramento delle condizioni d’abitazione nelle
 regioni di montagna.
 5 Il Consiglio federale può stabilire condizioni e oneri nonché prevedere deroghe
 
@@ -2165,21 +2186,15 @@ mutui a titolo di aiuto per la conduzione aziendale, supera un determinato impor
 (importo limite), il Cantone sottopone la decisione all’Ufficio federale per approvazione. Il Consiglio federale stabilisce l’importo limite.
 2 L’Ufficio federale comunica al Cantone entro 30 giorni se approva la decisione o
 se decide esso stesso nel merito. Prima di decidere sente il parere del Cantone.
-3 Se i crediti d’investimento sono concessi sotto forma di crediti alla costruzione
-secondo l’articolo 107 capoverso 2, il saldo di precedenti crediti non è preso in considerazione.
+3 Se i crediti d’investimento sono concessi sotto forma di crediti alla costruzione se-
 
-Art. 109
+condo l’articolo 107 capoverso 2, il saldo di precedenti crediti non è preso in considerazione.
 
-Revoca
+17
+18
+19
 
-1 Per gravi motivi il Cantone può revocare il credito d’investimento.
-2 Nei casi di rigore, invece della revoca può essere richiesto il pagamento degli inte-
-
-ressi.
-
-15
-16
-
+RS 220
 RS 843
 RS 844
 
@@ -2189,6 +2204,14 @@ RS 844
 
 Agricoltura
 
+Art. 109
+
+Revoca
+
+1 Per gravi motivi il Cantone può revocare il credito d’investimento.
+2 Nei casi di rigore, invece della revoca può essere richiesto il pagamento degli inte-
+
+ressi.
 Art. 110
 
 Impiego dei rimborsi e degli interessi
@@ -2239,14 +2262,17 @@ Stazioni federali di ricerche e di esperimenti
 Paese.
 3 Esse sono subordinate all’Ufficio federale.
 
+32
+
+910.1
+
+Legge federale
+
 Art. 115
 
 Compiti delle stazioni di ricerche e di esperimenti
 
 Le stazioni di ricerche e di esperimenti hanno segnatamente i seguenti compiti:
-
-32
-
 a.
 
 elaborare le conoscenze scientifiche e le basi tecniche per la prassi, la formazione e la consulenza agricole;
@@ -2254,10 +2280,6 @@ elaborare le conoscenze scientifiche e le basi tecniche per la prassi, la formaz
 b.
 
 elaborare le basi scientifiche delle decisioni di politica agricola;
-
-910.1
-
-Legge federale
 
 c.
 
@@ -2319,19 +2341,18 @@ Compiti degli organi responsabili della formazione professionale
 1 I Cantoni e le organizzazioni professionali da essi incaricate (organi responsabili
 
 della formazione professionale) definiscono per ogni professione le prescrizioni e le
-direttive necessarie, in particolare i regolamenti di formazione e d’esame nonché i
-programmi di formazione e d’insegnamento.
-2 Le prescrizioni e le direttive degli organi responsabili della formazione professio-
 
-nale devono essere approvate dall’ufficio federale competente.
-3 Gli organi responsabili della formazione professionale istituiscono commissioni
-
-per la formazione professionale. Le commissioni sono in particolare competenti per:
 33
 
 910.1
 
 Agricoltura
+
+direttive necessarie, in particolare i regolamenti di formazione e d’esame nonché i
+programmi di formazione e d’insegnamento.
+2 Le prescrizioni e le direttive degli organi responsabili della formazione professionale devono essere approvate dall’ufficio federale competente.
+3 Gli organi responsabili della formazione professionale istituiscono commissioni
+per la formazione professionale. Le commissioni sono in particolare competenti per:
 
 a.
 
@@ -2356,9 +2377,8 @@ Compiti della Confederazione
 
 1 La Confederazione accorda aiuti finanziari alla formazione professionale agricola.
 2 Stabilisce requisiti minimi.
-3 Provvede al coordinamento dell’insegnamento e della consulenza tra gli organi
+3 Provvede al coordinamento dell’insegnamento e della consulenza tra gli organi responsabili della formazione professionale; a tal fine il Dipartimento e l’ufficio federale competente:
 
-responsabili della formazione professionale; a tal fine il Dipartimento e l’ufficio federale competente:
 a.
 
 emanano direttive, istruzioni e programmi quadro d’insegnamento;
@@ -2383,18 +2403,10 @@ Orientamento professionale e formazione in economia
 domestica rurale
 
 L’orientamento professionale, la formazione, il perfezionamento e la consulenza in
-economia domestica rurale sono retti dalla legge federale del 19 aprile 197817 sulla
+economia domestica rurale sono retti dalla legge federale del 19 aprile 197820 sulla
 formazione professionale.
 
-Sezione 2: Formazione di base
-Art. 122
-
-Durata e forma
-
-1 La formazione di base dura almeno tre anni.
-2 Per la professione d’agricoltore, essa comprende:
-
-17
+20
 
 34
 
@@ -2403,6 +2415,14 @@ RS 412.10
 910.1
 
 Legge federale
+
+Sezione 2: Formazione di base
+Art. 122
+
+Durata e forma
+
+1 La formazione di base dura almeno tre anni.
+2 Per la professione d’agricoltore, essa comprende:
 
 a.
 
@@ -2438,7 +2458,7 @@ Tirocinio professionale
 pacità pratiche.
 2 Il tirocinio dev’essere disciplinato in un contratto scritto, conformemente agli arti-
 
-coli 344 segg. del Codice delle obbligazioni18.
+coli 344 segg. del Codice delle obbligazioni21.
 3 Il maestro e l’azienda di tirocinio devono essere riconosciuti dalla competente
 commissione per la formazione professionale. Essi possono essere riconosciuti soltanto se garantiscono all’apprendista una formazione tecnica ineccepibile e offrono
 le condizioni necessarie per lo sviluppo della sua personalità.
@@ -2454,6 +2474,17 @@ Scuole professionali
 
 scuole professionali. Esse devono essere riconosciute dalla Confederazione.
 2 L’insegnamento della scuola professionale fa parte del tirocinio ed è obbligatorio.
+
+21
+
+RS 220
+
+35
+
+910.1
+
+Agricoltura
+
 3 Esso consente di acquisire una cultura generale e le conoscenze teoriche necessarie
 
 per l’esercizio della professione.
@@ -2464,17 +2495,6 @@ Scuole d’agricoltura
 1 Gli organi responsabili della formazione professionale istituiscono e gestiscono
 
 scuole d’agricoltura. Esse devono essere riconosciute dalla Confederazione.
-
-18
-
-RS 220
-
-35
-
-910.1
-
-Agricoltura
-
 2 La scuola d’agricoltura fornisce le conoscenze generali e tecniche nonché le capa-
 
 cità necessarie agli agricoltori.
@@ -2527,6 +2547,12 @@ cantonale.
 non agricole e delle formazioni acquisite all’estero.
 7 Per gli esami nell’ambito della formazione di base non sono prelevate tasse.
 
+36
+
+910.1
+
+Legge federale
+
 Art. 129
 
 Formazione empirica
@@ -2534,13 +2560,6 @@ Formazione empirica
 1 La formazione empirica impartisce ai giovani portati prevalentemente per le atti-
 
 vità pratiche le capacità e le conoscenze indispensabili per conoscere a fondo semplici processi lavorativi.
-
-36
-
-910.1
-
-Legge federale
-
 2 I giovani sono tenuti a frequentare, accanto alla formazione pratica, corsi comprendenti materie professionali e di cultura generale. I corsi possono essere impartiti
 in classi speciali.
 3 La formazione empirica dura almeno un anno e abilita i giovani a lavorare in
@@ -2548,7 +2567,7 @@ in classi speciali.
 un’altra azienda dello stesso genere.
 4 Il rapporto di formazione empirica dev’essere disciplinato in un contratto scritto,
 
-conformemente agli articoli 344 segg. del Codice delle obbligazioni19. È inoltre applicabile l’articolo 123 capoversi 3 e 4 della presente legge.
+conformemente agli articoli 344 segg. del Codice delle obbligazioni22. È inoltre applicabile l’articolo 123 capoversi 3 e 4 della presente legge.
 5 Chi ha assolto la formazione empirica ottiene un attestato ufficiale che indica la
 
 durata della formazione, la designazione della professione e conferma la frequentazione del corso d’insegnamento professionale.
@@ -2580,16 +2599,7 @@ impegnativa nel loro settore specifico o per svolgere una funzione dirigenziale 
 2 Inoltre, esse preparano i candidati agli esami professionali e agli esami di maestria.
 3 Le scuole speciali devono essere riconosciute dalla Confederazione.
 
-Art. 132
-
-Esami professionali
-
-1 Gli organi responsabili della formazione professionale possono organizzare esami
-
-professionali.
-2 Gli esami professionali consentono di accertare se il candidato possiede le conoscenze e le capacità necessarie per occupare un posto dirigenziale o esercitare un’attività professionale particolarmente qualificata.
-
-19
+22
 
 RS 220
 
@@ -2597,8 +2607,16 @@ RS 220
 
 910.1
 
+Art. 132
+
 Agricoltura
 
+Esami professionali
+
+1 Gli organi responsabili della formazione professionale possono organizzare esami
+
+professionali.
+2 Gli esami professionali consentono di accertare se il candidato possiede le conoscenze e le capacità necessarie per occupare un posto dirigenziale o esercitare un’attività professionale particolarmente qualificata.
 3 Il Consiglio federale disciplina l’ammissione agli esami e ne sorveglia l’organizzazione.
 4 Chi ha superato l’esame professionale può aggiungere alla designazione della professione la dicitura «titolare del certificato professionale federale».
 
@@ -2639,19 +2657,17 @@ in settori affini.
 3 Le scuole tecniche devono essere riconosciute dalla Confederazione. Il Dipartimento stabilisce le esigenze per il riconoscimento. Esso disciplina le materie d’insegnamento, la durata degli studi, il materiale didattico, le esigenze che devono
 adempiere gli insegnanti, le condizioni d’ammissione e di promozione nonché gli
 esami finali.
-4 Chi ha superato l’esame finale in una scuola tecnica è abilitato ad avvalersi del titolo corrispondente alla sua formazione.
-5 Per l’istituzione e lo sviluppo delle scuole universitarie professionali nel settore
-dell’agricoltura è applicabile la legge federale del 6 ottobre 199520 sulle scuole universitarie professionali.
-
-20
 
 38
-
-RS 414.71
 
 910.1
 
 Legge federale
+
+4 Chi ha superato l’esame finale in una scuola tecnica è abilitato ad avvalersi del titolo corrispondente alla sua formazione.
+5 Per l’istituzione e lo sviluppo delle scuole universitarie professionali nel settore
+
+dell’agricoltura è applicabile la legge federale del 6 ottobre 199523 sulle scuole universitarie professionali.
 
 Sezione 4: Consulenza
 Art. 136
@@ -2685,9 +2701,19 @@ Principio
 1 Nell’ambito dei crediti stanziati, la Confederazione promuove la formazione pro-
 
 fessionale versando aiuti finanziari.
-2 Il Consiglio federale fissa le quote di contribuzione, designa i beneficiari e deter-
 
-mina le spese computabili.
+23
+
+RS 414.71
+
+39
+
+910.1
+
+Agricoltura
+
+2 Il Consiglio federale fissa le quote di contribuzione, designa i beneficiari e determina le spese computabili.
+
 Art. 139
 
 Quote dei contributi
@@ -2703,12 +2729,6 @@ b.
 
 il perfezionamento giusta gli articoli 130-134;
 
-39
-
-910.1
-
-Agricoltura
-
 c.
 
 la consulenza fornita fuori della regione di montagna;
@@ -2718,8 +2738,8 @@ d.
 la formazione e il perfezionamento dei docenti.
 
 2 La Confederazione versa agli organi responsabili della formazione professionale
-contributi fino al 75 per cento delle spese computabili per:
 
+contributi fino al 75 per cento delle spese computabili per:
 a.
 
 la consulenza nella regione di montagna;
@@ -2770,7 +2790,13 @@ adatte alle condizioni regionali.
 professionali che forniscono prestazioni di interesse pubblico, in particolare per:
 a.
 
+40
+
 la coltivazione, la conservazione della purezza e il miglioramento delle varietà;
+
+910.1
+
+Legge federale
 
 b.
 
@@ -2781,12 +2807,6 @@ c.
 la conservazione di varietà indigene pregiate.
 
 3 Può sostenere mediante contributi la produzione di sementi e piante.
-
-40
-
-910.1
-
-Legge federale
 
 Sezione 2: Allevamento di animali
 Art. 141
@@ -2859,20 +2879,19 @@ Riconoscimento di organizzazioni
 toni.
 2 Il Consiglio federale disciplina le condizioni.
 
+41
+
+910.1
+
 Art. 145
+
+Agricoltura
 
 Inseminazione artificiale
 
 1 Il Consiglio federale può sottoporre all’obbligo dell’autorizzazione il prelievo e la
 
 distribuzione di sperma e embrioni di animali da reddito nonché il servizio d’inseminazione artificiale.
-
-41
-
-910.1
-
-Agricoltura
-
 2 Esso stabilisce le condizioni d’autorizzazione.
 3 Provvede in particolare affinché una parte adeguata dello sperma di animali impiegato provenga da programmi di allevamento condotti da organizzazioni di allevamento indigene riconosciute.
 
@@ -2913,13 +2932,6 @@ Cantoni
 
 I Cantoni gestiscono un servizio fitosanitario che garantisce in particolare la corretta
 esecuzione dei provvedimenti di lotta contro gli organismi nocivi.
-Art. 151
-
-Principi della protezione dei vegetali
-
-1 Chiunque produce, importa o mette in commercio materiale vegetale deve osser-
-
-vare i principi della protezione dei vegetali.
 
 42
 
@@ -2927,6 +2939,13 @@ vare i principi della protezione dei vegetali.
 
 Legge federale
 
+Art. 151
+
+Principi della protezione dei vegetali
+
+1 Chiunque produce, importa o mette in commercio materiale vegetale deve osser-
+
+vare i principi della protezione dei vegetali.
 2 Ha in particolare l’obbligo di notificare gli organismi nocivi particolarmente pericolosi.
 
 Sezione 2: Provvedimenti speciali
@@ -3152,9 +3171,9 @@ Cataloghi delle varietà
 sono essere importate, messe in commercio, certificate o utilizzate in Svizzera unicamente le varietà registrate in un catalogo delle varietà. Disciplina le condizioni per
 la registrazione nei cataloghi delle varietà.
 2 Può autorizzare l’Ufficio federale ad emanare cataloghi delle varietà.
-3 Può parificare la registrazione in un catalogo delle varietà di un altro Paese alla
+3 Può parificare la registrazione in un catalogo delle varietà di un altro Paese alla re-
 
-registrazione nel catalogo svizzero delle varietà.
+gistrazione nel catalogo svizzero delle varietà.
 Art. 163
 
 Prescrizioni d’isolamento
@@ -3409,9 +3428,9 @@ Art. 174
 Comunità di persone e persone giuridiche
 
 Se l’infrazione è commessa da una persona giuridica o da una comunità di persone,
-si applicano gli articoli 6 e 7 della legge federale sul diritto penale amministrativo21.
+si applicano gli articoli 6 e 7 della legge federale sul diritto penale amministrativo24.
 
-21
+24
 
 RS 313.0
 
@@ -3433,7 +3452,7 @@ Art. 176
 
 Esclusione degli articoli 37-39 della legge sui sussidi
 
-Gli articoli 37-39 della legge sui sussidi del 5 ottobre 199022 concernenti i delitti, il
+Gli articoli 37-39 della legge sui sussidi del 5 ottobre 199025 concernenti i delitti, il
 conseguimento fraudolento di un profitto e il perseguimento penale non sono applicabili.
 
 Titolo nono: Disposizioni finali
@@ -3475,7 +3494,7 @@ dei Cantoni.
 
 chevolmente la legge. Questo vale anche qualora il diritto di ricorso secondo l’articolo 166 capoverso 3 non sia stato esercitato.
 
-22
+25
 
 50
 
@@ -3504,9 +3523,9 @@ Art. 181
 
 Controllo
 
-1 Gli organi d’esecuzione della presente legge ordinano le misure di controllo e i
+1 Gli organi d’esecuzione della presente legge ordinano le misure di controllo e i ri-
 
-rilevamenti necessari all’esecuzione della presente legge, delle relative disposizioni
+levamenti necessari all’esecuzione della presente legge, delle relative disposizioni
 d’esecuzione o delle decisioni su di esse fondate.
 2 Le persone, ditte o organizzazioni il cui comportamento scorretto dà adito a con-
 
@@ -3529,8 +3548,8 @@ b.
 
 importazione, transito ed esportazione di prodotti agricoli.
 
-2 Esso coordina l’esecuzione della legge sulle derrate alimentari23, della legge sulle
-dogane24 e della presente legge; può obbligare l’Amministrazione federale delle
+2 Esso coordina l’esecuzione della legge sulle derrate alimentari26, della legge sulle
+dogane27 e della presente legge; può obbligare l’Amministrazione federale delle
 contribuzioni a fornire informazioni.
 
 Art. 183
@@ -3542,8 +3561,8 @@ dev’essere inoltre loro consentito l’accesso all’azienda, ai locali ammini
 magazzini, nonché permesso l’esame dei libri contabili e della corrispondenza e il
 prelievo di campioni.
 
-23
-24
+26
+27
 
 RS 817.0
 RS 631.0
@@ -3603,7 +3622,7 @@ Il Consiglio federale istituisce una commissione consultiva permanente di 15 mem
 Capitolo 2: Disposizioni transitorie
 Art. 187
 
-Disposizioni transitorie concernenti la legge sull’agricoltura25
+Disposizioni transitorie concernenti la legge sull’agricoltura28
 
 1 Le disposizioni abrogate nell’allegato alla presente legge rimangono applicabili a
 
@@ -3615,7 +3634,7 @@ modo ordinato e il processo di riforma coinvolga tutti i livelli del mercato. Du
 un periodo transitorio di cinque anni al massimo a decorrere dall’entrata in vigore
 della presente legge, esso disciplina in particolare:
 
-25
+28
 
 52
 
@@ -3650,26 +3669,26 @@ durata minima di tali contratti.
 
 rale può derogare mediante ordinanza alle disposizioni del titolo secondo se ragioni
 imperative lo richiedono.
-6 Nell’applicazione della legislazione sull’agricoltura, durante il periodo di transizione di cui all’articolo 1 lettera f dell’Accordo GATT del 15 aprile 199426 sull’agricoltura, i mezzi finanziari che devono essere distolti dal sostegno interno in virtù
+6 Nell’applicazione della legislazione sull’agricoltura, durante il periodo di transizione di cui all’articolo 1 lettera f dell’Accordo GATT del 15 aprile 199429 sull’agricoltura, i mezzi finanziari che devono essere distolti dal sostegno interno in virtù
 degli impegni GATT contratti dalla Svizzera sono devoluti a favore di provvedimenti per i quali la normativa GATT non prevede lo smantellamento. A questo proposito occorre tener conto della situazione economica generale e delle condizioni
 quadro sociali e finanziarie.
 7 Gli articoli 5 capoverso 2 lettera b, 10 capoverso 3, 10e, 15 capoverso 2 lettera c e
 
-112a della legge sull’agricoltura del 3 ottobre 195127 rimangono in vigore per le
+112a della legge sull’agricoltura del 3 ottobre 195130 rimangono in vigore per le
 scuole tecniche superiori sino al loro riconoscimento da parte della Confederazione
-come scuole universitarie professionali.28
+come scuole universitarie professionali.31
 8 La disposizione sui premi per la coltivazione di cereali da foraggio prevista dal-
 
-l’articolo 20 del decreto federale del 21 giugno 199129 concernente una modifica
+l’articolo 20 del decreto federale del 21 giugno 199132 concernente una modifica
 temporanea della legge sull’agricoltura rimane in vigore fino all’abrogazione della
-legge del 20 marzo 195930 sui cereali.
+legge del 20 marzo 195933 sui cereali.
 
-26
-27
-
-28
 29
 30
+
+31
+32
+33
 
 RS 0.632.20 all. 1A.3
 [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1971 1461 in fine, disp. fin. e
@@ -3688,10 +3707,10 @@ RS 916.111.0
 
 Agricoltura
 
-9 L’articolo 10 della legge del 15 giugno 196231 sulla vendita di bestiame, concer-
+9 L’articolo 10 della legge del 15 giugno 196234 sulla vendita di bestiame, concer-
 
 nente la vendita di lana di pecore indigene, rimane in vigore durante un periodo
-transitorio di cinque anni; i contributi sono smantellati gradualmente.32
+transitorio di cinque anni; i contributi sono smantellati gradualmente.35
 10 La prova che le esigenze ecologiche sono rispettate (art. 70 cpv. 2) è applicabile al
 più tardi cinque anni dopo l’entrata in vigore della presente legge.
 11 Per un periodo di dieci anni al massimo dopo l’entrata in vigore della presente
@@ -3701,14 +3720,14 @@ in cui le difficoltà finanziarie ai sensi dell’articolo 78 capoverso 2 siano 
 
 latte (art. 38–40), il settore del bestiame da macello e della carne (art. 50) e il settore
 della produzione vegetale (art. 54 e 56–59) dev’essere ridotta di un terzo rispetto
-alle spese per il 1998, entro cinque anni dall’entrata in vigore della presente legge.33
+alle spese per il 1998, entro cinque anni dall’entrata in vigore della presente legge.36
 13 Gli effetti dei provvedimenti adottati per promuovere lo smercio (art. 12), l’esportazione (art. 26), il settore del latte (art. 38–40), il settore del bestiame da macello e
 della carne (art. 50) e il settore della produzione vegetale (art. 54 e 56-59) devono
 essere valutati cinque anni dopo l’entrata in vigore della presente legge.
 14 Il Consiglio federale emana prescrizioni sul ritiro degli anticipi concessi all’orga-
 
 nismo comune secondo l’articolo 1 capoverso 2 della legge federale del 27 giugno
-196934 sulla commercializzazione del formaggio. I dipartimenti e gli uffici designati
+196937 sulla commercializzazione del formaggio. I dipartimenti e gli uffici designati
 a tal fine dal Consiglio federale sono abilitati a dare istruzioni all’organismo comune
 sulla realizzazione degli attivi e sull’adempimento degli obblighi; le prestazioni
 della Confederazione presuppongono il rispetto di tali istruzioni. La scelta dei liquidatori che l’organismo comune deve nominare è subordinata all’approvazione del
@@ -3716,22 +3735,13 @@ dipartimento designato a tale scopo dal Consiglio federale. La Confederazione co
 i costi di liquidazione dell’organismo comune. Il Consiglio federale vigila affinché i
 responsabili di quest’ultimo non traggano profitto dalla liquidazione; parimenti, decide in quale misura il capitale azionario debba essere rimborsato.
 15 L’articolo 55 entrerà in vigore soltanto dopo l’abrogazione della legge del
-20 marzo 195935 sui cereali.
+20 marzo 195938 sui cereali.
 
-Art. 187a36
-
-Disposizioni transitorie concernenti l’abrogazione della legge
-sui cereali
-
-1 I mulini commerciali ancora riconosciuti il 1° gennaio 2001 sono tenuti a ritirare,
-
-fino al 15 settembre 2001, tutti i cereali indigeni provenienti dalle scorte libere della
-Confederazione, proporzionalmente alla loro macinazione. L’obbligo di ritiro si ba31
-32
-33
 34
 35
 36
+37
+38
 
 54
 
@@ -3741,15 +3751,26 @@ Vedi il testo di dette disposizioni alla fine del presente testo.
 Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2001
 (RU 2000 2232 233; FF 1999 5092).
 [RU 1969 1067, 1991 857 all. n. 32, 1993 901 all. n. 28]
-RS 916.111.0
-Introdotto dal n. III della LF del 24 mar. 2000 concernente l'abrogazione della L sui
-cereali, in vigore dal 1° lug. 2001 (RU 2001 1539 1541; FF 1999 8173).
-
-Legge federale
+[RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1971 1461 in fine, disp. fin. e
+trans. tit. X art. 6 n. 7, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060,
+1982 1676 all n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 2611 857 all. n. 25,
+1992 1860 art. 75 n. 5 1986 art. 36 cpv. 1, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11,
+1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2588 all. n. 2, 1997 1187 1190,
+1998 1822 art. 15]
 
 910.1
 
-sa sulla quantità di cereali panificabili indigeni ed esteri (eccettuato il grano duro)
+Legge federale
+
+Art. 187a39
+
+Disposizioni transitorie concernenti l’abrogazione della legge
+sui cereali
+
+1 I mulini commerciali ancora riconosciuti il 1° gennaio 2001 sono tenuti a ritirare,
+
+fino al 15 settembre 2001, tutti i cereali indigeni provenienti dalle scorte libere della
+Confederazione, proporzionalmente alla loro macinazione. L’obbligo di ritiro si basa sulla quantità di cereali panificabili indigeni ed esteri (eccettuato il grano duro)
 trasformati nell’anno cerealicolo 2000/2001. Se non si trovano nel mulino, i cereali
 sono forniti franco stazione del mulino.
 2 I prezzi di vendita dei cereali indigeni da ritirare sono fissati dal Consiglio federale
@@ -3769,14 +3790,17 @@ Art. 188
 2 Il Consiglio federale ne determina l’entrata in vigore.
 3 Gli articoli 38-42 sono applicabili durante 10 anni dall’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 37 1° gennaio 1999
+Data dell’entrata in vigore: 40 1° gennaio 1999
 – il capitolo 2 del titolo secondo (art. 28 a 45) e l’allegato, lettere l-n, entrano in vigore il
 1° maggio 1999;
 – l’articolo 160 capoverso 7 e il numero 7 dell’allegato entrano in vigore il 1° agosto
 1999.
 
-37
+39
+40
 
+Introdotto dal n. III della LF del 24 mar. 2000 concernente l’abrogazione della L sui
+cereali, in vigore dal 1° lug. 2001 (RU 2001 1539 1541; FF 1999 8173).
 DCF del 7 dic. 1998 (RU 1998 3082).
 
 55
@@ -3791,65 +3815,65 @@ Abrogazione e modifica del diritto vigente
 Diritto previgente: abrogazione
 Sono abrogati:
 
-38
-39
-40
-
 41
 42
 43
+
 44
 45
 46
 47
+48
+49
+50
 
 56
 
 a.
 
-il decreto federale del 20 giugno 193938 che accorda un sussidio ai Cantoni
+il decreto federale del 20 giugno 193941 che accorda un sussidio ai Cantoni
 di Svitto e di Glarona per la costruzione della strada del Pragel tra Hintertal
 e Vorauen;
 
 b.
 
-il decreto federale del 25 settembre 194139 che accorda un sussidio al Cantone di San Gallo per la bonifica della pianura del Reno;
+il decreto federale del 25 settembre 194142 che accorda un sussidio al Cantone di San Gallo per la bonifica della pianura del Reno;
 
 c.
 
-la legge sull’agricoltura del 3 ottobre 195140; è fatto salvo l’articolo 187 capoverso 7 della presente legge;
+la legge sull’agricoltura del 3 ottobre 195143; è fatto salvo l’articolo 187 capoverso 7 della presente legge;
 
 d.
 
-la legge federale del 14 dicembre 197941 istituente contributi per la gestione
+la legge federale del 14 dicembre 197944 istituente contributi per la gestione
 del suolo agricolo in condizioni difficili;
 
 e.
 
-il decreto federale del 28 marzo 195242 che assegna sussidi per i lavori di
+il decreto federale del 28 marzo 195245 che assegna sussidi per i lavori di
 bonifica fondiaria resi necessari dalle devastazioni cagionate dalle forze
 della natura;
 
 f.
 
-la legge federale del 23 marzo 196243 sui crediti agricoli di investimento e
+la legge federale del 23 marzo 196246 sui crediti agricoli di investimento e
 gli aiuti per la conduzione aziendale agricola;
 
 g.
 
-il decreto sullo zucchero del 23 giugno 198944;
+il decreto sullo zucchero del 23 giugno 198947;
 
 h.
 
-il decreto federale del 19 giugno 199245 sulla viticoltura;
+il decreto federale del 19 giugno 199248 sulla viticoltura;
 
 i.
 
-la legge federale del 15 giugno 196246 sulla vendita di bestiame; è fatto salvo l’articolo 187 capoverso 9 della presente legge;
+la legge federale del 15 giugno 196249 sulla vendita di bestiame; è fatto salvo l’articolo 187 capoverso 9 della presente legge;
 
 k.
 
-la legge federale del 28 giugno 197447 sui contributi ai tenutari di bestiame
+la legge federale del 28 giugno 197450 sui contributi ai tenutari di bestiame
 nella regione di montagna e nella zona prealpina collinare;
 
 [CS 4 1068]
@@ -3875,43 +3899,43 @@ Legge federale
 
 910.1
 
-il decreto del 29 settembre 195348 sullo statuto del latte;
+il decreto del 29 settembre 195351 sullo statuto del latte;
 
 l.
 
-m. il decreto federale del 16 dicembre 198849 sull’economia lattiera;
+m. il decreto federale del 16 dicembre 198852 sull’economia lattiera;
 n.
 
-il disciplinamento del mercato caseario del 27 giugno 196950;
+il disciplinamento del mercato caseario del 27 giugno 196953;
 
 o.
 
-la legge federale del 21 dicembre 196051 sui prezzi delle merci protette e la
+la legge federale del 21 dicembre 196054 sui prezzi delle merci protette e la
 cassa di compensazione dei prezzi delle uova e dei prodotti di uova.
 
 Modifica del diritto vigente
-1. La legge federale sulla procedura amministrativa52 è modificata come segue:
+1. La legge federale sulla procedura amministrativa55 è modificata come segue:
 Art. 71 d lett. h
 ...
-2. La legge federale sull’organizzazione giudiziaria53 è modificata come segue:
+2. La legge federale sull’organizzazione giudiziaria56 è modificata come segue:
 Art. 100 cpv. 1 lett. m n. 2
 ...
-3. La legge sulla tariffa delle dogane54 è modificata come segue:
+3. La legge sulla tariffa delle dogane57 è modificata come segue:
 Art. 4 cpv. 3 lett. c
 ...
 Art. 10 cpv. 3 e 4
 ...
-4. La legge sull’alcool55 è modificata come segue:
+4. La legge sull’alcool58 è modificata come segue:
 Art. 24–24quater
 Abrogati
-48
-49
-50
 51
 52
 53
 54
 55
+56
+57
+58
 
 [RU 1953 1172, 1957 591 II 2, 1969 1074, 1971 1597, 1979 1414 1857 all. n. 29,
 1989 504 art. 33 lett. c, 1992 288 all. n. 54, 1994 1648, 1995 2075]
@@ -3930,24 +3954,24 @@ RS 680
 
 Agricoltura
 
-5. La legge sulle derrate alimentari56 è modificata come segue:
+5. La legge sulle derrate alimentari59 è modificata come segue:
 Art. 9 lett. a
 ...
-6. La legge federale del 24 gennaio 199157 sulla protezione delle acque è modificata
+6. La legge federale del 24 gennaio 199160 sulla protezione delle acque è modificata
 come segue:
 Art. 62a
 ...
 Art. 67 secondo periodo
 ...
-7. La legge federale del 21 marzo 196958 sul commercio dei veleni è modificata come segue:
+7. La legge federale del 21 marzo 196961 sul commercio dei veleni è modificata come segue:
 Art. 3a
 ...
 Art. 32 n. 1, nuovo comma tra il comma 2 e il comma 3
 ...
 
-56
-57
-58
+59
+60
+61
 
 58
 
@@ -3955,14 +3979,10 @@ RS 817.0. La modificazione qui appresso è stata inserita nel testo menzionato.
 RS 814.20. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 RS 813.0. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 
-910.1
-
-Legge federale
-
 Testo delle disposizioni della legge sull’agricoltura
 del 3 ottobre 1951 ancora in vigore giusta l’art. 187 cpv. 7
 qui avanti:
-Art. 559
+Art. 562
 A. In generale
 I. Principi
 
@@ -3972,49 +3992,52 @@ I. Principi
 ...
 b.
 
-il perfezionamento, compresa la formazione impartita nelle
-scuole tecniche e nelle scuole tecniche superiori (scuole
-d’ingegneria STS);
+il perfezionamento, compresa la formazione impartita nelle scuole tecniche e
+nelle scuole tecniche superiori (scuole d’ingegneria STS);
 
 ...
-Art. 1060
+Art. 1063
 C.
 ...
 Perfezionamento
-I. Scopo, forme e 3 Tali possibilità di perfezionamento vengono offerte in particolare
+I. Scopo, forme e 3 Tali possibilità di perfezionamento
 organizzazione
 
-dalle scuole professionali, dalle scuole agricole, dalle scuole speciali,
-dalle scuole tecniche e dalle scuole d’ingegneria STS, nonché dai centri e dai servizi di consulenza e dalle organizzazioni professionali.
-Art. 10e61
+vengono offerte in particolare dalle scuole
+professionali, dalle scuole agricole, dalle scuole speciali, dalle scuole tecniche e
+dalle scuole d’ingegneria STS, nonché dai centri e dai servizi di consulenza e dalle
+organizzazioni professionali.
+Art. 10e64
 
 VI. Scuole
 tecniche
 
-1 Gli organi responsabili della formazione professionale possono isti-
+1 Gli organi responsabili della formazione professionale possono istituire scuole tec-
 
-tuire scuole tecniche per la professione di agricoltore, per le professioni agricole speciali e per le professioni affini; essi ne assicurano il funzionamento.
-2 Le scuole tecniche conferiscono le conoscenze e le capacità neces-
+niche per la professione di agricoltore, per le professioni agricole speciali e per le
+professioni affini; essi ne assicurano il funzionamento.
+2 Le scuole tecniche conferiscono le conoscenze e le capacità necessarie per esercita-
 
-sarie per esercitare con perizia, in Svizzera e all’estero, professioni
-tecnico-agricole nonché professioni affini.
-3 Le scuole tecniche devono essere riconosciute dalla Confederazione.
+re con perizia, in Svizzera e all’estero, professioni tecnico-agricole nonché professioni affini.
+3 Le scuole tecniche devono essere riconosciute dalla Confederazione. Il diparti-
 
-Il dipartimento stabilisce le esigenze minime per il riconoscimento.
-Esso disciplina le materie di insegnamento, la durata degli studi, il
-materiale didattico, le esigenze che devono adempiere gli insegnanti,
-le condizioni di ammissione e di promozione, nonché gli esami finali.
+mento stabilisce le esigenze minime per il riconoscimento. Esso disciplina le materie
+di insegnamento, la durata degli studi, il materiale didattico, le esigenze che devono
+adempiere gli insegnanti, le condizioni di ammissione e di promozione, nonché gli
+esami finali.
+4 Chi ha superato l’esame finale in una scuola tecnica è autorizzato ad avvalersi del
+titolo stabilito dalla Confederazione.
 
-59
-60
-61
+62
+63
+64
 
 Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° gen. 1994
 (RU 1994 28 37; FF 1992 II 1).
 Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° gen. 1994
 (RU 1994 28 37; FF 1992 II 1).
-Introdotto dal n. I della LF del 18 dic. 1992 (RU 1994 28; FF 1992 II 1). Nuovo testo
-giusta il n. 2 dell’all. alla LF del 6 ott. 1995 sulle scuole universitarie professionali,
+Introdotto dal n. I della LF del 18 dic. 1992 (RU 1994 28; FF 1992 II 1). Nuovo testo giusta il n. 2
+dell’all. alla LF del 6 ott. 1995 sulle scuole universitarie professionali,
 in vigore dal 1° ottobre 1996 (RS 414.71).
 
 59
@@ -4023,71 +4046,55 @@ in vigore dal 1° ottobre 1996 (RS 414.71).
 
 Agricoltura
 
-4 Chi ha superato l’esame finale in una scuola tecnica è autorizzato ad
-
-avvalersi del titolo stabilito dalla Confederazione.
-Art. 1562
+Art. 1565
 II. Aliquote dei
 singoli contributi
 
 ...
-2 La Confederazione versa agli organi responsabili della formazione
+2 La Confederazione versa agli organi responsabili della formazione professionale
 
-professionale contributi del 75 per cento al massimo delle spese computabili per:
+contributi del 75 per cento al massimo delle spese computabili per:
 ...
 c.
 
 le scuole tecniche e le scuole d’ingegneria STS.
 
-Art. 112a63
+Art. 112a66
 2a. Usurpazione
 del titolo
 
-1 Chiunque si avvale intenzionalmente di un titolo a norma degli arti-
+1 Chiunque si avvale intenzionalmente di un titolo a norma degli articoli 9 capover-
 
-coli 9 capoverso 2 e 10c-10e, senza aver superato l’esame pertinente,
-è punito con l’arresto o con la multa.
-2 Gli
+so 2 e 10c-10e, senza aver superato l’esame pertinente, è punito con l’arresto o con
+la multa.
+2 Gli organi responsabili della formazione professionale sporgono querela qualora,
 
-organi responsabili della formazione professionale sporgono
-querela qualora, per motivi giustificati, dovessero sospettare l’esistenza di un’infrazione.
+per motivi giustificati, dovessero sospettare l’esistenza di un’infrazione.
 
-Testo dell’art. 10 della legge del 15 giugno 1962 sulla vendita del
-bestiame, in vigore giusta l’art. 189 cpv. 9 qui avanti :
+Testo dell’art. 10 della legge del 15 giugno 1962 sulla vendita del bestiame, in
+vigore giusta l’art. 189 cpv. 9 qui avanti :
 Art. 10
-Vendita della
-lana di pecore
-indigene
+Vendita della lana di pecore indigene
 
-62
-63
+1 Per mantenere la produzione indigena di lana, la Confederazione può promuovere
 
-64
+la vendita della lana di pecora. Le spese della Confederazione non devono superare
+1,8 milioni di franchi annui.67
+2 Nell’ambito delle forniture di drappi d’uniforme e di altri articoli di lana alle intendenze del materiale e agli stabilimenti in regìa della Confederazione, come anche
+agli arsenali cantonali, l’industria laniera può essere tenuta a ritirare lana indigena
+allo stesso prezzo di quella importata di uguale qualità.
+
+65
+66
+
+67
 
 60
 
-1 Per mantenere la produzione indigena di lana, la Confederazione
-
-può promuovere la vendita della lana di pecora. Le spese della Confederazione non devono superare 1,8 milioni di franchi annui.64
-
 Nuovo testo giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° gen. 1994
 (RU 1994 28 37; FF 1992 II 1).
-Introdotto dal n. I della LF del 14 dic. 1973 (RU 1974 763 ; FF 1973 I 1229). Nuovo testo
-giusta il n. I della LF del 18 dic. 1992, in vigore dal 1° gen. 1994 (RU 1994 28 37;
+Introdotto dal n. I della LF del 14 dic. 1973 (RU 1974 763 ; FF 1973 I 1229). Nuovo testo giusta il n. I
+della LF del 18 dic. 1992, in vigore dal 1° gen. 1994 (RU 1994 28 37;
 FF 1992 II 1).
 Nuovo testo giusta il n. 29 dell’all. alla L del 5 ott. 1990 sui sussidi, in vigore
 dal 1° apr. 1991 (RS 616.1).
-
-Legge federale
-
-910.1
-
-2 Nell’ambito delle forniture di drappi d’uniforme e di altri articoli di
-lana alle intendenze del materiale e agli stabilimenti in regìa della
-Confederazione, come anche agli arsenali cantonali, l’industria laniera
-può essere tenuta a ritirare lana indigena allo stesso prezzo di quella
-importata di uguale qualità.
-
-61
-
-62
