@@ -4,8 +4,8 @@ sr: "0.748.410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/665_664_685"
 title: "Protokoll vom 28. September 1955 zur Änderung des Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929"
 lang: "de"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/19960215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-19960215-de-pdf-a.pdf"
+version: "1998-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/19980614/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-19980614-de-pdf-a.pdf"
 format: "pdf"
 ---
 
