@@ -1,0 +1,1156 @@
+---
+jurisdiction: "CH"
+sr: "916.121.10"
+eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
+title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
+short: "OIEVFF"
+lang: "it"
+version: "2000-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20000301-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordinanza
+concernente l’importazione e l’esportazione
+di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
+(OIEVFF)
+del 7 dicembre 1998 (Stato 22 febbraio 2000)
+
+Il Consiglio federale svizzero,
+visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
+capoverso 3 della legge sull’agricoltura1;
+ordina:
+
+Capitolo 1
+
+Disposizioni generali
+
+Art. 1
+
+Campo d’applicazione
+
+La presente ordinanza disciplina l’importazione e l’esportazione di verdura e frutta
+fresche, verdure congelate, fiori recisi, frutta da sidro e prodotti derivanti dalla
+frutta, nonché di piantimi di alberi da frutta conformemente agli allegati 1 e 2.
+Art. 2
+
+Permesso generale d’importazione
+
+Un permesso generale d’importazione (PGI) è necessario soltanto per l’importazione
+delle merci enumerate nell’allegato 1.
+Art. 3
+
+Condizione particolare per l’attribuzione di una quota del conti ngente doganale
+
+È attribuita una quota del contingente doganale soltanto a persone che importano
+merci a titolo professionale nel settore considerato.
+
+Capitolo 2
+Sezione 1
+
+Organizzazione del mercato
+Frutta e verdura fresche
+
+Art. 4
+
+Scaglionamento temporale dei contingenti doganali
+
+1 La frutta e la verdura fresche possono essere importate all’aliquota di dazio del
+
+contingente (ADC), senza che l’Ufficio federale dell’agricoltura (Ufficio federale)
+abbia liberato parti del contingente doganale per l’importazione:
+
+RU 1998 3244
+1
+RS 910.1
+
+1
+
+916.121.10
+
+Agricoltura
+
+a. durante il periodo per il quale non è stata fissata un’aliquota di dazio fuori del
+contingente (ADFC) conformemente all’allegato 1 della tariffa doganale2;
+b. durante il periodo per il quale è stata fissata un’ADFC (periodo amministrato)
+conformemente all’allegato 1 della tariffa doganale, a partire dalle date stabilite
+dall’Ufficio federale e sino alle stesse. Queste ultime sono determinate in base
+all’offerta presunta di merce indigena dello stesso genere e di qualità commerciale. Sono considerate merci dello stesso genere, indipendentemente dal tipo
+d’imballaggio, i prodotti che figurano nello stesso numero di tariffa e,
+all’occorrenza, nella stessa chiave statistica.
+2 Al di fuori dei periodi di cui al capoverso 1 lettere a e b, la verdura e la frutta fre-
+
+sche possono essere importate all’ADC, sempre che l’Ufficio federale abbia liberato
+parti del contingente doganale per l’importazione.
+Art. 5
+
+Liberazione di parti del contingente doganale per l’importazione
+
+1 L’Ufficio federale libera parti del contingente doganale per l’importazione in fun-
+
+zione della domanda da soddisfare, se l’offerta di merce indigena dello stesso genere
+e di qualità commerciale non basta a coprire il fabbisogno settimanale presunto.
+2 Esso non libera parti del contingente doganale per l’importazione, se l’offerta di
+
+merce indigena dello stesso genere e di qualità commerciale basta a coprire il fabbisogno settimanale presunto. In questo periodo è applicata l’ADFC ridotta di cui
+nell’allegato 1 dell’ordinanza del 7 dicembre 19983 sulle importazioni agricole. Essa
+può essere modificata dal Dipartimento federale dell’economia (Dipartimento).
+3 In deroga al capoverso 2, l’Ufficio federale può liberare per l’importazione:
+
+a.
+
+parti del contingente doganale, se l’offerta di frutta o verdura indigene non è
+in grado di coprire il fabbisogno dell’industria di trasformazione in vista
+della fabbricazione dei prodotti delle voci di tariffa 0710/0713, 0811/0813,
+2001/2009 e 2202;
+
+b.
+
+dal 1° aprile al 14 giugno, parti del contingente doganale di mele delle voci
+di tariffa 0808.1022 e 0808.1032, nel limite di 2500 t, per ampliare la varietà
+dell’offerta.4
+
+Art. 6
+
+Ripartizione delle parti del contingente doganale
+
+1 L’Ufficio federale ripartisce le parti del contingente doganale, liberate per l’impor-
+
+tazione secondo l’articolo 5 capoverso 1, per:
+a.5 i pomodori, i cetrioli per insalata e le mele: in funzione delle quote di mercato degli aventi diritto. Per quota di mercato di un avente diritto s’intende
+la proporzione della merce importata da quest’ultimo all’ADC e all’ADFC
+2
+3
+4
+5
+
+2
+
+RS 632.10 allegato
+RS 916.01
+Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
+392).
+Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
+392).
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
+nell’anno precedente e della prestazione all’interno del Paese fornita l’anno
+precedente rispetto alle importazioni all’ADC e all’ADFC e alle prestazioni
+all’interno del Paese dell’insieme degli aventi diritto. L’avente diritto può
+annunciare la sua prestazione all’interno del Paese entro i termini stabiliti
+dall’Ufficio;
+b.
+
+merci non enumerate nelle lettere a e c: in funzione delle importazioni
+all’ADC e all’ADFC effettuate dagli aventi diritto nell’anno precedente;
+
+c.
+
+cipolline da semina, i cavoletti di Bruxelles, la cicoria Witloof, gli asparagi
+verdi e le melanzane: in funzione del criterio di cui alla lettera b, combinato
+con la prestazione all’interno del Paese. L’Ufficio federale fissa una chiave
+di riparto delle quote del contingente doganale in funzione della prestazione
+all’interno del Paese durante il periodo in cui la parte del contingente doganale è stata liberata per l’importazione.
+
+2 Le parti del contingente doganale liberate per l’importazione secondo l’articolo 5
+
+capoverso 3 sono assegnate proporzionalmente ai quantitativi richiesti. L’Ufficio
+federale può vincolare l’assegnazione delle quote a oneri intesi a garantire che le
+merci importate siano destinate alla trasformazione industriale. Le importazioni effettuate seguendo la suddivisione in funzione dei quantitativi richiesti non sono tenute in considerazione ai fini della ripartizione secondo i criteri di cui al capoverso
+1.
+Art. 76
+
+Oneri
+
+1 Il titolare di un PGI è tenuto ad organizzare le proprie importazioni al fine di evi-
+
+tare che partite di merce importata siano ancora disponibili:
+a.
+
+all’inizio del periodo amministrato;
+
+b.
+
+il giorno seguente la data stabilita giusta l’articolo 4 capoverso 1 lettera b,
+oppure
+
+c.
+
+il giorno seguente la fine del periodo, di durata limitata, durante il quale
+l’importazione del quantitativo parziale di contingente doganale è autorizzata senza attribuzioni (allegato 2 dell’O del 7 dic. 19987 sulla liberazione
+secondo l’OIEVFF).
+
+2 Per quantità di merce disponibile si intendono quelle in commercio al momento
+
+considerato; non sono considerate le quantità di merce situate nei locali di vendita
+per il consumo finale dei commerci al dettaglio e le scorte che coprono il fabbisogno
+di due giorni al massimo. Tali scorte devono tuttavia essere esaurite in due giorni. Il
+fabbisogno è calcolato in base alle importazioni effettuate nel periodo di un mese al
+massimo precedente il momento considerato.
+
+6
+7
+
+Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
+392).
+[RU 1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2720 3046 3667, 2000
+185. RU 2000 394 art. 6]. Vedi ora l'O del 12 gen. 2000 (RS 916.121.100).
+
+3
+
+916.121.10
+Art. 8
+
+Agricoltura
+
+Particolari margini di tolleranza all’importazione per gli invii
+
+Quantitativi di frutta e verdura fresche sino a 20 kg lordi possono essere importati
+senza PGI e all’ADC in tutti i tipi di traffico, se sono destinati al consumo personale.
+Art. 9
+
+Controllo della qualità per l’esportazione
+
+1 Le merci menzionate nell’allegato 2 sottostanno al controllo di conformità alle
+
+norme della Commissione economica delle Nazioni Unite per l’Europa (CEE/ONU),
+enumerate nello stesso allegato.
+2 L’Ufficio federale adegua le indicazioni dell’allegato 2 all’ultimo stato delle norme
+
+CEE/ONU.
+
+Sezione 2
+
+Verdure congelate
+
+Art. 10
+
+Aumento del contingente doganale
+
+L’Ufficio federale può aumentare temporaneamente il contingente doganale numero
+16 :
+a.
+
+per speciali varietà o qualità di piselli, fagioli, carote e spinaci in funzione
+del fabbisogno e dei quantitativi di verdure indigene fresche, trasformate o
+commercializzate;
+
+b.
+
+se è provato che i raccolti di verdure indigene destinate alla congelazione e
+alla conservazione hanno subito perdite;
+
+c.
+
+per garantire l’assegnazione di un quantitativo minimo a nuovi richiedenti.
+
+Art. 11
+
+Attribuzione di quote del contingente doganale
+
+L’Ufficio federale attribuisce le quote del contingente doganale in base ai seguenti
+criteri:
+a.
+
+35 per cento conformemente alle importazioni all’ADFC e all’ADC effettuate nei tre anni precedenti;
+
+b.
+
+65 per cento conformemente ai quantitativi di verdure indigene fresche destinate alla trasformazione, che sono stati ritirati nei tre anni precedenti
+conformemente a un giustificativo o in virtù di un mandato di trasformazione.
+
+Sezione 3
+
+Fiori recisi
+
+Art. 12
+
+Contingente doganale
+
+1 Il periodo di contingente va dal 1° maggio al 25 ottobre.
+2 I fiori freschi recisi possono essere importati all’ADC, sempre che l’Ufficio fede-
+
+rale liberi parti del contingente doganale per l’importazione.
+4
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
+3 A seconda del fabbisogno del mercato e dell’offerta indigena, l’Ufficio federale
+
+può aumentare il contingente doganale n. 13.
+Art. 13
+
+Scaglionamento temporale del contingente doganale
+
+L’Ufficio federale ripartisce il contingente doganale n. 13 su periodi di 7-14 giorni.
+Art. 14
+
+Ripartizione delle quote del contingente doganale
+
+1 L’Ufficio federale assegna le quote del contingente doganale n. 13 agli aventi di-
+
+ritto in base alle importazioni all’ADC e all’ADFC da essi effettuate durante i periodi dell’anno precedente fissati nell’articolo 13.
+2 Esso attribuisce le quote del contingente doganale n. 13 nel corso del mese di
+
+aprile. Se il peso totale delle quote di un avente diritto è inferiore a 3000 kg lordi,
+queste possono essere utilizzate liberamente nel periodo dal 1° maggio al 25 ottobre.
+3 L’Ufficio federale assegna una quota di 450 kg lordi all’avente diritto che, per la
+
+prima volta, intende importare merci durante il periodo dal 1° maggio al 25 ottobre.
+4 I quantitativi supplementari di cui all’articolo 12 capoverso 3 sono ripartiti in fun-
+
+zione della prestazione all’interno del Paese. L’Ufficio federale stabilisce una chiave
+di riparto delle quote del contingente doganale per il periodo in cui l’aumento del
+contingente doganale è stato liberato per l’importazione e per contratti di compravendita di merci svizzere. I contratti di compra-vendita devono pervenire all’Ufficio
+federale entro un termine fissato dallo stesso.
+
+Sezione 4
+
+Frutta da sidro e prodotti di frutta
+
+Art. 15
+
+Aumento del contingente doganale
+
+1 Il Dipartimento può aumentare provvisoriamente i contingenti doganali n. 20 e 21
+
+in caso di insufficiente approvvigionamento del mercato indigeno.
+2 L’Ufficio federale libera quantitativi supplementari in funzione dei bisogni del
+
+mercato.
+3 I quantitativi supplementari sono ripartiti secondo i criteri applicati per la riparti-
+
+zione dei contingenti doganali.
+Art. 16
+
+Attribuzione delle quote dei contingenti doganali n. 20 e 21
+
+1 L’Ufficio federale ripartisce i contingenti doganali n. 20 e 21 secondo la procedura
+
+d’asta.
+2 Esso attribuisce le quote del contingente doganale n. 20 nel corso del secondo se-
+
+mestre. Il contingente doganale n. 21 è suddiviso in parti uguali sui due semestri.
+
+5
+
+916.121.10
+Art. 17
+
+Agricoltura
+
+Attribuzione delle quote dei contingenti doganali n. 29 e 31
+
+1 L’Ufficio
+
+federale attribuisce quote del contingente doganale n. 29 secondo
+l’ordine di arrivo delle domande sino a un quantitativo di 5 tonnellate per avente
+diritto e domanda. Il titolare di una quota può presentare una seconda domanda, non
+appena ha importato la prima quota, e così di seguito. Le quote o il saldo delle quote
+non utilizzate nel termine impartito non sono più valide e possono essere riassegnate.
+2 Esso
+
+attribuisce quote del contingente doganale n. 31 secondo la prestazione
+all’interno del Paese fornita nell’ambito dell’esportazione.
+
+3 Le quote del contingente doganale n. 31 sono assegnate soltanto ai richiedenti, che
+
+hanno effettuato preliminarmente e per proprio conto le esportazioni compensatorie
+richieste.
+
+Sezione 5
+
+Piantimi di alberi da frutta
+
+Art. 18
+I piantimi di alberi da frutta a nocciolo e a granelli, che non sono prodotti in Svizzera, possono essere importati all’aliquota di dazio ridotta.
+
+Capitolo 3
+Sezione 1
+
+Disposizioni d’esecuzione
+Compiti e competenze
+
+Art. 19
+
+Ufficio federale dell’agricoltura
+
+L’Ufficio federale fissa in un’ordinanza le date previste negli articoli 4 capoverso 1
+lettera b, 6 capoverso 1 lettera a e 14 capoverso 4 e le parti dei contingenti doganali
+previsti nell’articolo 5 capoversi 1 e 3 lettera b.8 Pubblica il contenuto della presente
+ordinanza e le relative modifiche presso gli uffici doganali. Può inoltre diffonderle
+mediante mezzi elettronici. Le modifiche dell’ordinanza non sono pubblicate nella
+Raccolta ufficiale delle leggi federali, ma vi sono menzionate a scadenze mensili. Il
+testo completo delle modifiche può essere consultato o ottenuto presso l’Ufficio federale.
+Art. 20
+
+Servizio del controllo di conformità
+
+1 L’Ufficio federale affida a un’organizzazione privata l’esecuzione del controllo di
+
+conformità alle norme CEE/ONU.
+2 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
+
+simo di quattro anni. Non sussiste alcun diritto alla conclusione di un mandato di
+controllo della conformità.
+8
+
+6
+
+Nuovo testo del per. giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000
+(RU 2000 392).
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
+3 I costi del controllo di conformità sono assunti dall’Ufficio federale e dall’or-
+
+ganizzazione.
+4 Per coprire i costi del controllo di conformità, l’organizzazione è autorizzata a ri-
+
+scuotere tasse. Il loro importo dev’essere uguale per tutti gli assoggettati.
+5 L’Ufficio federale sorveglia l’organizzazione incaricata dell’esecuzione dei con-
+
+trolli.
+
+Sezione 2
+
+Dati necessari
+
+Art. 21
+
+Rilevazione dei dati
+
+I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 1998 9 sulle importazioni agricole.
+Art. 22
+
+Servizi di coordinazione
+
+1 L’Ufficio federale può incaricare determinati servizi di coordinare l’attività dei
+
+Cantoni conformemente all’articolo 21 e assegnare loro altri compiti.
+2 Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente
+
+all’articolo 28 dell’ordinanza del 7 dicembre 1998 10 sulle importazioni agricole.
+3 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
+
+simo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato
+di prestazione.
+4 L’Ufficio federale può versare a tale scopo indennità.
+5 Esso sorveglia i servizi di cui al capoverso 1.
+
+Sezione 3
+
+Provvedimenti amministrativi
+
+Art. 23
+Fatti salvi altri provvedimenti, il titolare di un PGI, che non osserva gli oneri di cui
+agli articoli 6 capoverso 2 e 7, può essere tenuto a:
+
+9
+10
+
+a.
+
+riprendere la merce importata in eccesso e ad allontanarla dal mercato mediante adeguati provvedimenti, o
+
+b.
+
+versare sulla merce importata in eccesso l’ADFC.
+
+RS 916.01
+RS 916.01
+
+7
+
+916.121.10
+
+Agricoltura
+
+Sezione 4
+
+Disposizioni finali
+
+Art. 24
+
+Esecuzione
+
+L’Ufficio federale è incaricato di eseguire la presente ordinanza.
+Art. 25
+
+Disposizioni transitorie
+
+Per il 1999 l’Ufficio federale:
+a. ripartisce le parti del contingente doganale per i pomodori e i cetrioli per insalata secondo il criterio esposto nell’articolo 6 capoverso 1 lettera c;
+b. ripartisce le parti del contingente doganale per le mele in funzione delle importazioni all’ADC e all’ADFC effettuate dagli aventi diritto nei tre anni
+precedenti;
+c. attribuisce le quote del contingente doganale n. 13 agli aventi diritto in base
+ai seguenti criteri:
+1.
+
+80 per cento in funzione delle importazioni dell’anno precedente;
+
+2.
+
+20 per cento in funzione della prestazione all’interno del Paese riferita
+all’anno precedente.
+
+Art. 26
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1999.
+
+8
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+Allegato 1
+(art. 1 e 2)
+
+Organizzazione del mercato Designazione della merce
+Voce di tariffa
+
+Piantimi di alberi da frutta
+0602.
+
+0602.2011
+0602.2019
+0602.2021
+0602.2029
+0602.2031
+0602.2039
+0602.2041
+0602.2049
+0602.2071
+0602.2072
+0602.2081
+0602.2082
+
+Altre piante vive (comprese le loro radici), talee e marze:
+– alberi, arbusti, arboscelli e cespugli, da frutta commestibile, anche
+innestati:
+– – piantimi (ottenuti da semi o da moltiplicazione vegetativa).
+– – – portinnesto di frutta a granella:
+– – – – innestati:
+– – – – – con radici nude
+– – – – – altri
+– – – – altri:
+– – – – – con radici nude
+– – – – – altri
+– – – portinnesto di frutta a nocciolo:
+– – – – innestati:
+– – – – – con radici nude
+– – – – – altri
+– – – – altri:
+– – – – – con radici nude
+– – – – – altri
+– – altri:
+– – – con radici nude:
+– – – – di frutta a granella
+– – – – di frutta a nocciolo
+– – – altri:
+– – – – di frutta a granella
+– – – – di frutta a nocciolo
+
+Fiori recisi
+0603
+
+0603.1031/1039
+0603.1041/1049
+0603.1051
+0603.1059
+0603.1061
+0603.1069
+
+Fiori e boccioli di fiori, recisi, per mazzi o per ornamento, freschi,
+essiccati, imbianchiti, tinti, impregnati o altrimenti preparati:
+– freschi:
+– – dal 1° maggio al 25 ottobre:
+– – – garofani
+– – – rose
+– – – altri:
+– – – – nei limiti del contingente doganale (n. cont. 13):
+– – – – – legnosi
+– – – – – altri
+– – – – altri:
+– – – – – legnosi
+– – – – – altri
+
+Ortaggi e legumi freschi e frutta fresche
+0702.
+Pomodori, freschi o refrigerati:
+0702.0010/0019
+– pomodori ciliegia (cherry)
+0702.0020/0029
+– pomodori peretti (di forma allungata)
+0702.0030/0039
+– altri pomodori, con diametro di 80 mm o più (pomodori carnosi)
+0702.0090/0099
+– altri pomodori
+
+9
+
+916.121.10
+
+Agricoltura
+
+Organizzazione del mercato Designazione della merce
+Voce di tariffa
+
+0703.
+0703.1011/1019
+0703.1020/1029
+0703.1030/1039
+0703.1040/1049
+0703.1050/1059
+0703.1060/1069
+0703.1070/1079
+0703.9010/9019
+0703.9020/9029
+0704.
+0704.1010/1019
+0704.1020/1029
+0704.1090/1099
+0704.2010/2019
+0704.9011/9019
+0704.9020/9029
+0704.9030/9039
+0704.9040/9049
+0704.9050/9059
+0704.9060/9062
+0704.9063/9069
+0704.9070/9079
+0704.9080/9089
+0705.
+
+0705.1111/1119
+0705.1120/1129
+0705.1191/1199
+0705.1910/1919
+0705.1920/1929
+0705.1930/1939
+0705.1940/1949
+0705.1950/1959
+0705.1990/1999
+0705.2110/2119
+
+10
+
+Cipolle, porri e altri ortaggi agliacei, freschi o refrigerati:
+– cipolle:
+– – cipolline da semina
+– – altre cipolle:
+– – – cipolle mangerecce, bianche con gambo verde (cipollotte
+e cipolle primavera)
+– – – cipolle mangerecce, bianche, piatte, con diametro non superiore
+a 35 mm
+– – – lampagioni
+– – – cipolle mangerecce con un diametro di 70 mm e più
+– – – cipolle mangerecce, con diametro inferiore a 70 mm, varietà
+rossa e bianca, diverse da quelle delle voci 0703.1030/1039
+– – – altre (esclusi gli scalogni della voce 0703.1080)
+– porri e altri ortaggi agliacei:
+– – porro allungato (parte verde, al massimo, 1/6 della lunghezza
+del gambo, se tagliato solo bianco), da imballare in vaschette
+per la vendita
+– – altri porri
+Cavoli, cavolfiori, cavoli ricci, cavoli rapa e prodotti commestibili
+simili del genere Brasicca, freschi o refrigerati:
+– cavolfiori e cavoli broccoli:
+– – cimone
+– – romanesco
+– – altri
+– cavoletti di Bruxelles
+– altri:
+– – cavoli rossi
+– – cavoli bianchi
+– – cavoli a punta
+– – cavoli di Milano
+– – broccoli
+– – cavoli cinesi
+– – Pak-Choi
+– – cavoli rapa
+– – cavoli ricci senza testa
+Lattughe (Lactuca sativa) e cicorie (Cichorium spp.), fresche o refr igerate:
+– lattughe:
+– – a cappuccio:
+– – – lattuga iceberg, senza corona
+– – – Batavia e altre lattughe iceberg
+– – – altre
+– – altre:
+– – – lattuga romana
+– – – lattughino:
+– – – – foglia di quercia
+– – – – lollo, rosso
+– – – – lollo, diverso da quello rosso
+– – – – altre
+– – – altre
+– cicorie:
+– – Witloof (Cichorium intybus var. foliosum)
+– – altre:
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
+Organizzazione del mercato Designazione della merce
+Voce di tariffa
+
+0705.2910/2919
+0705.2920/2929
+0705.2930/2939
+0705.2940/2949
+0705.2950/2959
+0705.2960/2969
+0705.2970/2979
+0706.
+
+0706.1010/1029
+0706.1030/1039
+0706.9011/9019
+0706.9021/9029
+0706.9030/9039
+0706.9040/9049
+0706.9050/9059
+0706.9060/9069
+0707.
+0707.0010/0019
+0707.0020/0029
+0707.0030/0039
+0707.0040/0049
+0708.
+0708.1010/1019
+0708.1020/1029
+0708.2021/2029
+0708.2031/2039
+0708.2041/2049
+0708.2091/2099
+0708.9080/9089
+0709.
+0709.1010/1019
+0709.2010/2019
+0709.3010/3019
+0709.4010/4019
+0709.4020/4029
+0709.4090/4099
+
+– – – indivia scarola
+– – – indivia riccia
+– – – cicorino rosso:
+– – – – trevisana
+– – – – altra
+– – – cicorino verde
+– – – cicoria da taglio
+– – – cicoria bianca di Milano
+Carote, navoni, barbabietole da insalata, scorzonera (salsefrica),
+sedani-rapa, rapanelli e simili radici commestibili, freschi o refrig erati:
+– carote e navoni:
+– – carote
+– – rape bianche
+– altri:
+– – barbabietole da insalata (bietole rosse)
+– – scorzonera
+– – sedano-rapa:
+– – – sedano da condimento (con foglia, con diametro della rapa
+inferiore a 7 cm)
+– – – altro
+– – ramolacci (escluso il rafano)
+– – rapanelli
+Cetrioli e cetriolini, freschi o refrigerati:
+– cetrioli:
+– – cetrioli per insalata
+– – cetrioli nostrani o cetrioli-slicer
+– – cetrioli per conserva, di una lunghezza superiore a 6 cm, ma non
+eccedente 12 cm
+– – altri cetrioli
+Legumi da granella, anche sgranati, freschi o refrigerati:
+– piselli (Pisum sativum):
+– – taccole
+– – altri
+– fagioli (Vigna spp., Phaseolus spp.):
+– – piattoni
+– – fagiolini “long beans”
+– – fagiolini extrafini (500 pezzi min. per kg)
+– – altri
+– altri legumi da granella:
+– – – per l’alimentazione umana
+Altri ortaggi, freschi o refrigerati:
+– carciofi
+– asparagi:
+– – asparagi verdi
+– melanzane
+– sedano, esclusi i sedani-rapa:
+– – sedano coste verde
+– – sedano coste bianco
+– – altro
+
+11
+
+916.121.10
+
+Agricoltura
+
+Organizzazione del mercato Designazione della merce
+Voce di tariffa
+
+0709.7010/7019
+0709.9011/9019
+0709.9020/9029
+0709.9030/9039
+0709.9040/9049
+0709.9050/9059
+0709.9060/9069
+0709.9070/9079
+0808.
+0808.1021/1029
+0808.1031/1039
+0808.2021/2029
+0808.2031/2039
+0809.
+
+0809.1011/1019
+0809.1091/1099
+0809.2010/2019
+0809.4012/4014
+0809.4092/4094
+0810.
+0810.1010/1019
+0810.2010/2019
+0810.2020/2029
+0810.3010/3019
+
+– spinaci, tetragonie (spinaci della Nuova Zelanda) e atreplici
+(bietoloni rossi o dei giardini)
+– altri:
+– – cardi mangerecci
+– – finocchi
+– – rabarbaro
+– – prezzemolo
+– – zucchine, incluse le zucchine con fiore: tuberoso
+– – coste
+– – valerianella
+Mele, pere e cotogne, fresche:
+– – altre mele:
+– – – alla rinfusa o in imballaggio aperto
+– – – in altro imballaggio
+– – altre pere e cotogne:
+– – – alla rinfusa o in imballaggio aperto
+– – – in altro imballaggio
+Albicocche, ciliegie, pesche (comprese le pesche noci), prugne e pr ugnole, fresche, escluse quelle che si sono deteriorate o che, durante il
+trasporto, hanno iniziato a fermentare o si sono schiacciate:
+– albicocche:
+– – alla rinfusa o in imballaggio aperto
+– – in altro imballaggio
+– ciliegie
+– prugne e prugnole:
+– – alla rinfusa o in imballaggio aperto:
+– – – susine (comprese le prugne)
+– – in altro imballaggio:
+– – – susine (comprese le prugne)
+Altre frutta fresche, escluse quelle che si sono deteriorate o che, d urante il trasporto, hanno iniziato a fermentare o si sono schiacciate:
+– fragole
+– lamponi
+– more di rovo o di gelso
+– ribes a grappoli, compreso il ribes nero (cassis)
+
+Legumi da granella, congelati
+0710.
+0710.2110/2190
+0710.2291/2299
+0710.3011/3019
+0710.8011/8019
+
+12
+
+Ortaggi o legumi, anche cotti in acqua o al vapore, congelati:
+– legumi da granella, anche sgranati:
+– – piselli (Pisum sativum)
+– – fagioli (Vigna spp., Phaseolus spp.)
+– – spinaci, tetragonie (spinaci della Nuova Zelanda)
+– altri ortaggi o legumi:
+– – carote, cavolfiori, cavoletti di Bruxelles, broccoli, cavoli rapa,
+scorzonera, coste, lattuga romana, porri, rabarbaro, sedano,
+cipolle mangerecce e zucchine
+– miscele di ortaggi o di legumi:
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
+Organizzazione del mercato
+Voce di tariffa
+
+Designazione della merce
+
+0710.9011/9019
+
+– – aventi tenore, in peso, di 10% o più di piselli, fagioli, spinaci,
+tetragonie (spinaci della Nuova Zelanda) e carote, cavolfiori,
+cavoletti di Bruxelles, broccoli, cavoli rapa, scorzonera, coste,
+lattuga romana, porri, rabarbaro, sedano, cipolle mangerecce
+o zucchine, anche contenenti patate
+
+Frutta da sidro e prodotti derivanti dalla frutta
+0808.
+0808.1011/1019
+ex 0808.2011/2019
+1302.
+
+1302.2019
+
+1302.2029
+2009.
+
+2009.7018/7019
+2009.7021/7029
+2009.7031/7039
+2009.8028/8029
+2009.8031/8039
+2009.8041/8049
+2009.9011/9019
+2009.9031/9039
+2009.9041/9049
+2009.9051/9059
+2009.9071/9079
+2009.9081/9089
+2202.
+
+Mele, pere e cotogne, fresche:
+– mele:
+– – da sidro e da distillazione
+– pere:
+– – da sidro e da distillazione
+Succhi e estratti vegetali; sostanze pectiche, pectinati e pectati; agaragar e altre mucillagini e ispessenti derivati da vegetali, anche m odificati:
+– sostanze pectiche, pectinati e pectati:
+– – pectina, solida:
+– – – per l’amidazione, l’idrolizzazione, la saponificazione,
+la strandardizzazione
+– – – altra
+– – pectina, liquida:
+– – – per l’amidazione, l’idrolizzazione, la saponificazione,
+la standardizzazione
+– – – altra
+Succhi di frutta (compresi i mosti di uva) o di ortaggi o legumi, non
+fermentati, senza aggiunta di alcole, con o senza aggiunta di zuc cheri o di altri dolcificanti:
+– succhi di mela
+– – non concentrati, in recipienti di capacità eccedente 3 l
+– – non concentrati, in recipienti di capacità non eccedente 3 l
+– – concentrati
+– succhi di pera:
+– – non concentrati, in recipienti di capacità eccedente 3 l
+– – non concentrati, in recipienti di capacità non eccedente 3 l
+– – concentrati
+– miscugli di succhi:
+– – succhi di ortaggi o legumi:
+– – – contenenti succhi di frutta a granella:
+– – altri:
+– – – a base di succhi di frutta a granella, concentrati
+– – – altri, senza aggiunta di zuccheri o di altri dolcificanti:
+– – – – contenenti succhi di frutta a granella, concentrati
+– – – – contenenti succhi di frutta a granella, non concentrati
+– – – altri, con aggiunta di zuccheri o di altri dolcificanti:
+– – – – contenenti succhi di frutta a granella, concentrati
+– – – – contenenti succhi di frutta a granella, non concentrati
+Acque, comprese le acque minerali e le acque gassate, con aggiunta
+di zuccheri o di altri dolcificanti o aromatizzate, e altre bevande non
+alcoliche, esclusi i succhi di frutta o di ortaggi o legumi della voce
+
+13
+
+916.121.10
+Organizzazione del mercato
+Voce di tariffa
+
+2202.9021/9029
+
+2202.9051/9059
+2202.9071/9079
+2206.
+2206.0011/0019
+
+14
+
+Agricoltura
+
+Designazione della merce
+
+2009:
+– altri:
+– – succhi di frutta o di ortaggi o legumi, diluiti con acqua o gassati:
+– – – succhi di frutta a granelli, in recipienti di capacità non ecc edente 2l
+– – – altri, esclusi i succhi di ortaggi o legumi:
+– – – – senza aggiunta di zuccheri o di altri dolcificanti:
+– – – – – succhi di frutta a granelli e miscugli contenenti succhi
+di frutta a granelli
+– – – succhi di ortaggi o legumi:
+– – – – miscugli contenenti succhi di frutta a granelli
+Altre bevande fermentate (p. es. sidro, sidro di pere, idromele);
+miscugli di bevande fermentate e miscugli di bevande fermentate
+e di bevande non alcoliche, non nominati né compresi altrove:
+– sidro di mele o di pere
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+Allegato 2
+(art. 1 e 9)
+
+Organizzazione del mercato
+N. di tariffa
+
+Norme CEE/ONU concernenti la frutta e la verdura fresche
+Merci
+
+N. della
+norma
+
+Ultima
+revisione
+
+pomodori
+cipolle
+porri
+cavolfiori
+cavoli di Bruxelles
+cavoli cappuccio
+broccoli
+cavoli cinesi
+
+FFV-36
+FFV-25
+FFV-21
+FFV-11
+FFV-08
+FFV-09
+FFV-48
+FFV-44
+
+1997
+1988
+1991
+1996
+1988
+1988
+1998
+1991
+
+lattuga, cicoria riccia e scarola
+witloof (Cichorium intybus var. foliosum)
+carote
+barba (scorzonera)
+ravanelli
+cetrioli
+piselli da sgranare
+fagioli
+asparagi
+melanzane
+sedano a coste
+spinaci
+finocchi
+rabarbaro
+zucchine
+
+FFV-22
+FFV-38
+FFV-10
+FFV-33
+FFV-43
+FFV-15
+FFV-27
+FFV-06
+FFV-04
+FFV-05
+FFV-12
+FFV-34
+FFV-16
+FFV-40
+FFV-41
+
+1991
+1992
+1998
+1996
+1988
+1989
+1998
+1998
+1996
+1993
+1995
+1988
+1988
+1996
+1988
+
+mele e pere
+albicocche
+ciliege
+prugne
+fragole
+lamponi
+
+FFV-01
+FFV-02
+FFV-13
+FFV-29
+FFV-35
+FFV-32
+
+1996
+1992
+1988
+1998
+1992
+1988
+
+Legumi freschi e frutti freschi
+0702.0010/0099
+0703.1020/1079
+0703.9010/9029
+0704.1010/1099
+0704.2010/2019
+0704.9011/9049
+0704.9050/9059
+0704.9060/9062
+0705.1111/1999 e
+0705.2910/2929
+0705.2110/2119
+0706.1010/1029
+0706.9021/9029
+0706.9050/9069
+0707.0010/0049
+0708.1010/1029
+0708.2021/2099
+0709.2010/2090
+0709.3010/3019
+0709.4010/4099
+0709.7010/7019
+0709.9020/9029
+0709.9030/9039
+0709.9050/9059
+0808.1021/1039 e
+0808.2021/2039
+0809.1011/1099
+0809.2010/2019
+0809.4012/4094
+0810.1010/1019
+0810.2010/2019
+
+15
+
+916.121.10
+
+16
+
+Agricoltura
