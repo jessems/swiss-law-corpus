@@ -1,0 +1,1862 @@
+---
+jurisdiction: "CH"
+sr: "172.220.114"
+eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
+title: "Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF)"
+short: "OPersTF"
+lang: "it"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20020101-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordinanza
+sul personale del Tribunale federale
+
+172.220.114
+
+(OPersTF)
+del 27 agosto 2001 (Stato 28 dicembre 2001)
+
+Il Tribunale federale svizzero,
+visto l’articolo 37 capoverso 2 della legge federale del 24 marzo 20001 sul personale
+federale (LPers),
+ordina:
+
+Sezione 1: Disposizioni generali
+Art. 1
+
+(art. 2 LPers)
+
+1 La presente ordinanza disciplina i rapporti di lavoro del personale2 del Tribunale
+
+federale e delle unità amministrative che gli sono attribuite. Circolari e direttive la
+completano.
+2 L’ordinanza del 3 luglio 2001 sul personale federale3 (ordinanza sul personale federale) è applicabile nella misura in cui la presente ordinanza vi si riferisce.
+3 La presente ordinanza non si applica:
+
+a.
+
+al personale assoggettato al codice delle obbligazioni (CO)4 (art. 6 cpv. 5 e 6
+LPers);
+
+b.
+
+agli apprendisti assoggettati alla legge federale del 19 aprile 19785 sulla
+formazione professionale.
+
+Sezione 2: Politica del personale
+Art. 2
+
+Sviluppo e formazione del personale
+(art. 4 cpv. 2 lett. b LPers)
+
+1 La politica del personale e dei quadri è intesa ad ampliare e rafforzare le compe-
+
+tenze di tutti gli impiegati e a garantire la mobilità professionale. Gli impiegati sono
+messi in grado di partecipare attivamente ai cambiamenti necessari e di condividerli.
+
+RU 2001 3258
+1
+RS 172.220.1
+2
+Le denominazioni di funzione utilizzate nella presente ordinanza sono valide indistintamente per il personale di entrambi i sessi.
+3
+RS 172.220.111.3
+4
+RS 220
+5
+RS 412.10
+
+1
+
+172.220.114
+
+Personale federale
+
+2 Gli impiegati sono tenuti ad acquisire una formazione conforme alle loro capacità e
+
+alle esigenze del proprio compito, come pure ad adeguarsi ai cambiamenti.
+3 Il datore di lavoro sopporta i costi per la formazione seguita dagli impiegati nel suo
+interesse e mette a disposizione il tempo necessario.
+4 Il datore di lavoro può imporre agli impiegati di sopportare, totalmente o in parte, i
+
+costi della formazione acquisita nel loro interesse e di prendere a loro carico, totalmente o in parte, il tempo necessario.
+5 Il datore di lavoro può chiedere agli impiegati di rimborsare i costi di formazione se la
+interrompono o sciolgono il rapporto di lavoro nei quattro anni successivi alla conclusione della formazione e se non rimangono alle dipendenze della Confederazione.
+6 Il segretariato generale propone corsi o stages di formazione. Ai cancellieri, con la
+loro partecipazione, è proposto un programma specifico di formazione continua.
+
+Art. 3
+
+Parità di trattamento fra uomo e donna; protezione della personalità
+(art. 4 cpv. 2 lett. d e g LPers)
+
+1 Gli impiegati non possono essere avvantaggiati né svantaggiati a causa del loro
+
+sesso o del loro modo di vita.
+2 I quadri tutelano la dignità della donna e dell’uomo sul posto di lavoro e prendono
+misure adeguate per prevenire ogni forma di molestia sessuale e di lesione della personalità.
+3 Il Servizio del personale provvede a un’informazione adeguata del personale in
+merito alla legge federale del 24 marzo 19956 sulla parità dei sessi. Le persone interessate si rivolgono al Servizio del personale in caso di problemi in quest’ambito.
+
+Art. 4
+
+Servizio medico
+(art. 4 cpv. 2 lett. g LPers)
+
+Il Tribunale federale designa un servizio medico responsabile degli accertamenti
+medici e delle misure di medicina del lavoro.
+Art. 5
+
+Responsabilità familiari e impegni sociali
+(art. 4 cpv. 2 lett. i LPers)
+
+1 Nella misura consentita dalle esigenze di servizio, le condizioni di lavoro sono di-
+
+sciplinate in modo da consentire agli impiegati di assumere le proprie responsabilità
+familiari e i propri impegni sociali.
+2 Il Tribunale federale offre posti di lavoro a tempo parziale.
+
+Art. 6
+
+Informazione
+(art. 4 cpv. 2 lett. k LPers)
+
+1 I superiori e i collaboratori si scambiano le informazioni sui loro rispettivi compiti
+
+in modo tempestivo e adatto ai bisogni.
+6
+
+2
+
+RS 151.1
+
+Personale del Tribunale federale
+
+172.220.114
+
+2 Il segretariato generale informa il personale in modo esaustivo e tempestivo sulle
+
+questioni di portata generale.
+
+Sezione 3: Colloquio con il collaboratore e valutazione del personale
+Art. 7
+
+Scopo
+(art. 4 cpv. 3 LPers)
+
+1 Il colloquio contribuisce allo sviluppo delle attitudini del collaboratore; esso con-
+
+sente di comunicargli il riconoscimento e la critica e di verificare la sua situazione
+lavorativa. Durante il colloquio il collaboratore fornisce al superiore riscontri sul
+suo modo di gestire.
+2 La valutazione del personale costituisce la base per l’evoluzione dello stipendio,
+
+attuata in funzione degli obiettivi convenuti in materia di prestazione e comportamento.
+Art. 8
+
+Principi
+(art. 4 cpv. 3 LPers)
+
+1 Ogni anno i superiori effettuano un colloquio con ogni collaboratore e una valuta-
+
+zione del personale.
+2 I collaboratori sono informati sui principi determinanti per il colloquio, la valuta-
+
+zione e lo stipendio.
+3 Il segretariato generale sviluppa gli strumenti appropriati.
+
+Art. 9
+
+Livelli di valutazione
+(art. 4 cpv. 3 LPers)
+
+La valutazione del personale comporta i quattro livelli di valutazione seguenti:
+A+: eccellente;
+A:
+
+buono;
+
+B:
+
+sufficiente;
+
+C:
+
+insufficiente.
+
+Sezione 4: Resoconto
+Art. 10
+
+(art. 5 LPers)
+
+Il Servizio del personale raccoglie periodicamente, all’intenzione degli organi superiori e dell’Assemblea federale, i dati specifici sull’adempimento degli obiettivi della
+legge sul personale federale e ne assicura il resoconto.
+
+3
+
+172.220.114
+
+Personale federale
+
+Sezione 5: Costituzione, modifica e risoluzione del rapporto di lavoro
+Art. 11
+
+Messa a concorso
+(art. 7 LPers)
+
+1 In generale, i posti vacanti sono messi a concorso. Come messa a pubblico con-
+
+corso vale la pubblicazione nel bollettino dei posti vacanti della Confederazione.
+2 Il datore di lavoro può rinunciare al pubblico concorso:
+
+a.
+
+per posti di durata determinata fino a un anno;
+
+b.
+
+per posti che saranno occupati internamente;
+
+c.
+
+per motivi importanti.
+
+3 In via eccezionale può essere previsto un altro tipo di messa a concorso.
+
+Art. 12
+
+Accesso ai posti
+(art. 8 cpv. 3 LPers)
+
+Le funzioni del segretario generale e del suo sostituto sono riservate alle persone di
+cittadinanza svizzera.
+Art. 13
+
+Contratto di lavoro
+(art. 8 LPers)
+
+1 Il rapporto di lavoro è costituito mediante contratto scritto.
+2 Il contratto contiene almeno:
+
+a.
+
+i nomi delle parti contraenti;
+
+b.
+
+l’inizio e la durata del rapporto di lavoro;
+
+c.
+
+la funzione o il settore d’attività;
+
+d.
+
+il luogo di lavoro e le condizioni di trasferimento;
+
+e.
+
+il periodo di prova;
+
+f.
+
+il tasso d’occupazione;
+
+g.
+
+lo stipendio;
+
+h.
+
+l’istituto e il piano di previdenza;
+
+i.
+
+eventuali obblighi di garantire regolarmente il lavoro nel fine settimana, di
+notte o un servizio di picchetto.
+
+3 Il datore di lavoro può modificare il settore di attività e il luogo di lavoro senza di-
+
+sdire il contratto di lavoro, se tali misure sono necessarie per ragioni di servizio e
+ragionevolmente esigibili. La disdetta non è necessaria neppure se, nel quadro di una
+riorganizzazione, l’impiegato è integrato in un’altra unità.
+
+4
+
+Personale del Tribunale federale
+
+Art. 14
+
+172.220.114
+
+Periodo di prova
+(art. 8 LPers)
+
+1 Se il contratto non dispone altrimenti, i primi tre mesi sono considerati periodo di
+
+prova. In casi giustificati esso può essere fissato o prolungato a sei mesi al massimo.
+2 Il periodo di prova è fissato a sei mesi per i cancellieri, gli altri collaboratori scientifici e i responsabili dei servizi.
+3 Per i rapporti di lavoro di durata determinata o in caso di mutazioni interne, il da-
+
+tore di lavoro può rinunciare, totalmente o in parte, al periodo di prova.
+Art. 15
+
+Rapporti di lavoro di durata determinata
+(art. 9 cpv. 1 e 2 LPers)
+
+1 Non possono essere costituiti rapporti di lavoro di durata determinata allo scopo di
+
+eludere la protezione dai licenziamenti ai sensi dell’articolo 12 LPers o l’obbligo di
+effettuare una messa a pubblico concorso.
+2 Per la loro prima entrata in funzione i cancellieri sono assunti per una durata di
+
+cinque anni al massimo.
+3 I rapporti di lavoro di durata determinata possono essere disdetti come quelli di
+
+durata indeterminata.
+Art. 16
+
+Passaggi all’amministrazione federale
+(art. 12 LPers)
+
+1 Gli impiegati che passano a un’unità amministrativa della Confederazione devono
+disdire il contratto di lavoro con il Tribunale federale.
+2 Le parti concordano il termine di trasferimento. In caso di disaccordo sono determinanti i termini di disdetta dell’articolo 12 capoversi 2 e 3 LPers.
+3 Se il nuovo contratto di lavoro succede ininterrottamente a quello precedente, le
+
+disposizioni di protezione dalla disdetta dell’articolo 336c CO7 sono applicabili anche durante il periodo di prova convenuto.
+4 Se il passaggio a un’unità amministrativa della Confederazione è temporaneo, il
+contratto di lavoro non deve essere disdetto. Le parti concordano le modalità del trasferimento temporaneo.
+
+Art. 17
+
+Modifica del contratto di lavoro
+(art. 8 cpv. 1 e art. 13 LPers)
+
+1 Ogni modifica del contratto richiede la forma scritta.
+2 In difetto di un accordo sulla modifica del contratto quest’ultimo deve essere disdetto secondo le disposizioni dell’articolo 12 LPers, fatto salvo l’articolo 13 capoverso 3 LPers.
+
+7
+
+RS 220
+
+5
+
+172.220.114
+
+Art. 18
+
+Personale federale
+
+Risoluzione del rapporto di lavoro per colpa
+(art. 19 cpv. 1 e 2 LPers)
+
+1 La risoluzione del rapporto di lavoro è considerata come dovuta a una colpa se:
+
+a.
+
+il contratto è sciolto dal datore di lavoro:
+1. per violazione di importanti obblighi legali o contrattuali,
+2. per continue o ripetute gravi mancanze nelle prestazioni o nel
+comportamento, nonostante un avvertimento scritto,
+3. per mancanza di disponibilità ad eseguire un altro lavoro ragionevolmente esigibile;
+
+b.
+
+l’impiegato rifiuta un lavoro equivalente e ragionevolmente esigibile presso
+un datore di lavoro ai sensi dell’articolo 3 LPers.
+
+2 La risoluzione del rapporto di lavoro è anche considerata come dovuta a una colpa
+
+se il contratto è sciolto dal datore di lavoro:
+a.
+
+per incapacità o mancanza di disponibilità nell’effettuare il lavoro convenuto nel contratto di lavoro;
+
+b.
+
+per circostanze, date le quali non si può pretendere in buona fede la
+continuazione del rapporto di lavoro.
+
+3 Per ragioni importanti il datore di lavoro può stabilire che, nei casi previsti al capoverso 2, la disdetta è considerata non dovuta a una colpa.
+
+Art. 19
+
+Nomina per la durata della funzione
+(art. 9 cpv. 4 LPers)
+
+1 Il segretario generale e il suo sostituto sono nominati per la durata della funzione.
+2 La durata della funzione è determinata in base a quella dei membri del Tribunale
+federale.
+3 Il rinnovo della nomina interviene al più tardi sei mesi prima della fine della durata
+
+della funzione. Il Tribunale federale decide liberamente sul rinnovo della nomina.
+4 Il segretario generale e il suo sostituto possono disdire il rapporto di lavoro conformemente all’articolo 12 capoverso 3 LPers.
+5 Entrambe le parti possono disdire il rapporto di lavoro in ogni tempo e senza preavviso conformemente all’articolo 12 capoverso 7 LPers.
+
+Art. 20
+
+Limite di età
+(art. 10 cpv. 3 LPers)
+
+In singoli casi e d’intesa con la persona interessata, il rapporto di lavoro può essere
+prolungato oltre l’età ordinaria di pensionamento:
+
+6
+
+a.
+
+nel caso di compiti per i quali è difficile trovare personale adeguato;
+
+b.
+
+per concludere progetti in corso;
+
+c.
+
+per motivi sociali importanti.
+
+Personale del Tribunale federale
+
+Art. 21
+
+172.220.114
+
+Carriera dei cancellieri
+
+Le condizioni d’assunzione e la carriera dei cancellieri sono disciplinate mediante
+direttiva.
+
+Sezione 6: Stipendio
+Art. 22
+
+Classi di stipendio
+(art. 15 LPers)
+
+Lo stipendio è fissato nell’ambito delle classi di stipendio ai sensi dell’articolo 36
+dell’ordinanza del 3 luglio 20018 sul personale federale (livello di valutazione A).
+Art. 23
+
+Stipendio iniziale
+(art. 15 LPers)
+
+1 Lo stipendio iniziale è stabilito in base alla formazione, all’esperienza e alla situa-
+
+zione sul mercato del lavoro.
+2 In caso di cambiamento di funzione sono applicabili per analogia le direttive del
+
+Dipartimento federale delle finanze concernenti la fissazione degli stipendi.
+Art. 24
+
+Stipendio in caso di occupazione a tempo parziale
+(art. 15 LPers)
+
+1 Lo stipendio, l’indennità di residenza e gli assegni degli impiegati a tempo parziale
+
+corrispondono al loro tasso d’occupazione.
+2 Se l’impiego è irregolare, si può convenire con gli impiegati un salario giornaliero,
+medio oppure orario.
+
+Art. 25
+
+Evoluzione dello stipendio
+(art. 15 LPers)
+
+1 L’importo massimo della classe di stipendio funge da base di calcolo per l’evo-
+
+luzione dello stipendio in funzione della prestazione e dell’esperienza.
+2 Se le prestazioni corrispondono al livello di valutazione A+, lo stipendio è au-
+
+mentato del 4-6 per cento ogni anno fino a raggiungere l’importo massimo della
+classe di stipendio.
+3 Se le prestazioni corrispondono al livello di valutazione A, lo stipendio è aumen-
+
+tato del 2-4 per cento ogni anno fino a raggiungere l’importo massimo della classe
+di stipendio.
+4 Se le prestazioni corrispondono al livello di valutazione B, lo stipendio è aumen-
+
+tato del 0-2 per cento ogni anno fino a raggiungere l’importo massimo della classe
+di stipendio.
+
+8
+
+RS 172.220.111.3
+
+7
+
+172.220.114
+
+Personale federale
+
+5 Se le prestazioni corrispondono al livello di valutazione C, non è accordato alcun
+
+aumento di stipendio.
+6 Se i crediti attribuiti al datore di lavoro non sono sufficienti, gli aumenti previsti
+sono ridotti in modo corrispondente.
+
+Art. 26
+
+Adeguamento straordinario dello stipendio in caso di nuovi compiti
+o di nuova valutazione della funzione
+(art. 15 LPers)
+
+1 Se lo stipendio eccede la classe alla quale la funzione è attribuita, può essere ri-
+
+dotto all’importo massimo di questa classe di stipendio dopo due anni.
+2 In vece di una riduzione dello stipendio e d’intesa con l’impiegato, la compensa-
+
+zione del rincaro può essere soppressa finché lo stipendio non eccede più l’importo
+massimo della classe di stipendio giustificata in base alla valutazione della funzione.
+3 Se lo stipendio è troppo basso rispetto agli altri stipendi, può essere adattato. L’importo massimo della classe di stipendio corrispondente non può essere superato.
+
+Art. 27
+
+Versamento
+(art. 15 LPers)
+
+Lo stipendio è versato in tredici parti.
+Art. 28
+
+Indennità di residenza
+(art. 15 LPers)
+
+È versata l’indennità di residenza corrispondente a quella stabilita dal Consiglio federale per il luogo di servizio di Losanna.
+Art. 29
+
+Compensazione del rincaro
+(art. 16 LPers)
+
+1 Il Tribunale federale versa la compensazione del rincaro corrispondente a quella
+
+stabilita dal Consiglio federale per il personale dell’amministrazione generale della
+Confederazione.
+2 In caso di versamento di una compensazione del rincaro, lo stipendio, l’indennità
+
+di residenza e gli assegni sono adattati in modo corrispondente.
+Art. 30
+
+Indennità
+(art. 15 LPers)
+
+Possono essere versate indennità per:
+
+8
+
+a.
+
+il lavoro domenicale e notturno ordinato;
+
+b.
+
+il servizio di picchetto.
+
+Personale del Tribunale federale
+
+Art. 31
+
+172.220.114
+
+Misure particolari
+(art. 15 LPers)
+
+1 Prestazioni corrispondenti ripetutamente al livello di valutazione C comportano
+
+misure di sviluppo delle attitudini, l’attribuzione a un posto meno esigente o altre
+misure appropriate. I casi sociali gravi sono tenuti adeguatamente in considerazione.
+2 Se nonostante le misure adottate le prestazioni non migliorano, il rapporto di la-
+
+voro è disdetto.
+
+Sezione 7: Retribuzioni speciali
+Art. 32
+
+Indennità di funzione
+(art. 15 LPers)
+
+1 Un’indennità di funzione può essere versata per compiti particolarmente esigenti
+
+ma che non giustificano un’attribuzione duratura a una classe di stipendio superiore.
+2 L’indennità di funzione non deve superare la differenza tra l’importo massimo
+
+previsto dal contratto di lavoro e l’importo massimo della classe di stipendio della
+funzione superiore.
+3 Le basi di calcolo del Dipartimento federale delle finanze sono applicate per ana-
+
+logia.
+Art. 33
+
+Premi per prestazioni
+(art. 15 LPers)
+
+1 Prestazioni particolari possono essere onorate con premi unici fino al 6 per cento
+
+dell’importo massimo della classe di stipendio.
+2 Premi per prestazioni possono essere assegnati anche a gruppi di impiegati.
+3 I principi del Dipartimento federale delle finanze sono applicati per analogia.
+
+Art. 34
+
+Premi di riconoscimento
+(art. 15 LPers)
+
+1 Se l’evoluzione dello stipendio ha raggiunto l’importo massimo della classe di stipendio, all’impiegato può essere versato, come supplemento, un premio di riconoscimento, se le prestazioni corrispondono al livello di valutazione A+.
+2 Il premio di riconoscimento ammonta al massimo al 6 per cento dell’importo massimo della classe di stipendio.
+3 Non sussiste alcun diritto al premio di riconoscimento. Ogni anno, esso è oggetto
+
+di una nuova decisione.
+4 I premi di riconoscimento possono essere assegnati, al massimo, al 18 per cento
+
+dei cancellieri e al 18 per cento degli altri impiegati.
+
+9
+
+172.220.114
+
+Art. 35
+
+Personale federale
+
+Indennità in funzione del mercato del lavoro
+(art. 15 LPers)
+
+Per acquisire e mantenere personale particolarmente qualificato e indurlo a rimanere, può essere versata un’indennità in funzione del mercato del lavoro fino al 20
+per cento dell’importo massimo della classe di stipendio.
+Art. 36
+
+Assegni di custodia
+(art. 31 cpv. 1 e 2 LPers)
+
+1 Un assegno di custodia è attribuito per ogni figlio di cui l’impiegato ha la custodia
+e con il quale esiste un rapporto di filiazione secondo l’articolo 252 del Codice civile9. Figliastri e affiliati che dipendono finanziariamente dall’impiegato sono equiparati ai figli di quest’ultimo.
+2 L’assegno è versato fino a che il figlio ha compiuto i 18 anni di età. Per i figli in
+formazione l’assegno è versato al massimo fino al compimento del 25° anno di età,
+anche se l’impiegato non ne ha la custodia.
+3 Un assegno è attribuito per un figlio di cui l’impiegato non ha la custodia se
+
+quest’ultimo, in base a un obbligo legale di mantenimento o di sostegno, versa contributi corrispondenti almeno al doppio dell’assegno di custodia secondo il capoverso 4.
+4 L’importo dell’assegno è stabilito secondo il disciplinamento dell’amministrazione
+generale della Confederazione. Esso dipende dal tasso d’occupazione dell’impiegato.
+5 La metà dell’assegno secondo il capoverso 4 può essere versata a impiegati:
+
+a. il cui coniuge è impedito durevolmente di esercitare un’attività lucrativa a
+causa di grave malattia;
+b. che provvedono al sostegno di parenti prossimi su ordine dell’autorità.
+6 L’impiegato a tempo parziale che non può pretendere presso un altro datore di la-
+
+voro assegni per figli, assegni familiari o assegni di custodia, riceve l’intero assegno
+a partire da un tasso d’occupazione del 50 per cento. In casi di rigore può essere versato l’intero assegno se il tasso d’occupazione è inferiore al 50 per cento.
+7 L’impiegato che non può pretendere presso un altro datore di lavoro assegni per
+
+figli, assegni familiari o assegni di custodia, riceve l’intero assegno solo se questo,
+sommato all’assegno esigibile altrove, non supera l’importo di cui al capoverso 4.
+
+Sezione 8: Valutazione
+Art. 37
+
+Valutazione della funzione
+(art. 15 LPers)
+
+1 Ogni funzione è valutata e attribuita a una classe di stipendio.
+
+9
+
+10
+
+RS 210
+
+Personale del Tribunale federale
+
+172.220.114
+
+2 I criteri determinanti per la valutazione sono la formazione preliminare chiesta,
+
+l’entità dei compiti e delle esigenze, come pure le responsabilità e i rischi inerenti
+alla funzione.
+3 Il capo del personale prepara la valutazione. Egli applica le direttive del Diparti-
+
+mento federale delle finanze per analogia e può chiedere il parere dell’Ufficio federale del personale.
+
+Sezione 9: Tempo di lavoro, vacanze, congedi
+Art. 38
+
+Tempo di lavoro
+(art. 17 LPers)
+
+1 Per gli impiegati a tempo pieno la durata settimanale del lavoro è, in media, di 42
+
+ore. Per gli impiegati a tempo parziale essa si riduce in funzione del tasso d’occupazione. Sono fatte salve le deroghe al disciplinamento applicabili ai quadri.
+2 Se l’esercizio lo permette, agli impiegati sottoposti alla registrazione del tempo di
+
+lavoro sono offerte differenti forme di durata del lavoro. Esse si basano di norma
+sull’orario di lavoro mobile.
+3 Agli impiegati sottoposti alla registrazione del tempo di lavoro, il datore di lavoro
+
+offre un tempo di lavoro tra le 40 e le 44 ore settimanali con compensazione delle
+ore in più o in meno mediante supplemento o riduzione di giorni di vacanza o di stipendio. Ai cancellieri sono offerti corrispondenti modelli di lavoro che prevedono
+giorni di vacanza supplementari contro riduzione dello stipendio.
+4 I cancellieri e gli altri collaboratori scientifici controllano di regola autonoma-
+
+mente il loro tempo di lavoro.
+Art. 39
+
+Lavoro aggiuntivo e lavoro supplementare
+(art. 17 LPers)
+
+1 Su proposta dei quadri e per un periodo limitato, possono essere ordinati un lavoro
+
+aggiuntivo e un lavoro supplementare in caso di sovraccarico eccezionale di lavoro
+o di lavoro urgente.
+2 In generale, il lavoro aggiuntivo e il lavoro supplementare devono essere compen-
+
+sati con un periodo di tempo libero della stessa durata.
+3 Se non è possibile effettuare la compensazione con un periodo di tempo libero, i
+giorni di compensazione possono essere riportati sul prossimo anno civile oppure, in
+casi giustificati, sostituiti mediante versamento di un’indennità in contanti.
+4 L’indennità ammonta:
+
+a.
+
+al 100 per cento dello stipendio convertito in salario orario, per lavoro aggiuntivo che non eccede la durata settimanale massima del lavoro di 45 ore;
+
+b.
+
+al 125 per cento dello stipendio convertito in salario orario, per lavoro supplementare che eccede la durata settimanale massima del lavoro di 45 ore.
+
+11
+
+172.220.114
+
+Personale federale
+
+5 Ogni anno civile possono essere sostituite mediante indennità in contanti comples-
+
+sivamente non più di 150 ore di lavoro aggiuntivo e supplementare.
+6 Sul prossimo anno civile possono essere riportate complessivamente non più di
+
+100 ore di lavoro aggiuntivo e supplementare.
+7 Per gli impiegati a tempo parziale i capoversi 4-6 si applicano proporzionalmente
+
+al tasso d’occupazione.
+Art. 40
+
+Giorni di libero
+(art. 17 LPers)
+
+1 Se l’anno civile comprende:
+
+a.
+
+meno di 63 domeniche e giorni festivi, i giorni di libero mancanti vengono
+compensati;
+
+b.
+
+più di 63 domeniche e giorni festivi, i giorni supplementari sono computati
+sulle vacanze.
+
+2 Sono considerati giorni festivi il Capodanno, il 2 gennaio, il Venerdì Santo, il Lunedì di Pasqua, l’Ascensione, il Lunedì di Pentecoste, il 1° agosto (giorno della Festa nazionale), il Lunedì della Festa federale di ringraziamento, il Natale e il giorno
+di santo Stefano. Il personale ha libero anche il pomeriggio della vigilia di Natale e
+il pomeriggio del giorno di san Silvestro.
+
+Art. 41
+
+Vacanze
+(art. 17 LPers)
+
+1 Ogni anno civile gli impiegati hanno diritto a:
+
+a.
+
+6 settimane di vacanza fino all’anno civile incluso in cui compiono il 20°
+anno d’età;
+
+b.
+
+5 settimane di vacanza a partire dall’anno civile in cui compiono il 21° anno
+d’età;
+
+c.
+
+6 settimane di vacanza a partire dall’anno civile in cui compiono il 50° anno
+d’età;
+
+d.
+
+7 settimane di vacanza a partire dall’anno civile in cui compiono il 60° anno
+d’età.
+
+2 Le vacanze devono essere stabilite in modo da non pregiudicare l’andamento del
+
+lavoro e da consentire all’impiegato di riposare.
+3 Di principio, le vacanze devono essere prese nel corso dell’anno civile in cui nasce
+il diritto. Se ciò non è possibile, esse devono essere prese l’anno successivo.
+
+Art. 42
+
+Congedi
+(art. 17 LPers)
+
+1 Gli impiegati che devono o vogliono sospendere in casi particolari il lavoro, de-
+
+vono presentare una domanda di congedo pagato, parzialmente pagato o non pagato.
+
+12
+
+Personale del Tribunale federale
+
+172.220.114
+
+2 Nell’esame della domanda vengono considerati in modo adeguato il motivo e la
+situazione sul mercato del lavoro. Anche le prestazioni e il comportamento possono
+essere presi in considerazione.
+3 Inoltre, le direttive del Dipartimento federale delle finanze sono applicabili per
+
+analogia.
+
+Sezione 10: Altre prestazioni del datore di lavoro
+Art. 43
+
+Apparecchi di lavoro, materiale
+(art. 18 cpv. 1 LPers)
+
+1 Gli impiegati ricevono gli apparecchi di lavoro e il materiale necessari.
+2 Può essere corrisposta un’indennità agli impiegati che, d’intesa con il datore di lavoro, utilizzano apparecchi di lavoro e materiale propri.
+
+Art. 44
+
+Indumenti da lavoro
+(art. 18 cpv. 1 e art. 21 cpv. 1 lett. c LPers)
+
+Gli uscieri e i collaboratori della soprintendenza dell’immobile portano un indumento da lavoro. Esso è fornito loro gratuitamente.
+Art. 45
+
+Spese
+(art. 18 cpv. 2 LPers)
+
+1 Agli
+
+impiegati sono rimborsate le spese supplementari sostenute nell’esercizio
+della loro professione.
+2 I tassi stabiliti dal Dipartimento federale delle finanze sono analogicamente appli-
+
+cabili per:
+a.
+
+i pasti, l’alloggio e i viaggi;
+
+b.
+
+i viaggi di servizio all’estero;
+
+c.
+
+la partecipazione a conferenze internazionali;
+
+d.
+
+il trasloco per motivi di servizio;
+
+e.
+
+le spese di rappresentanza.
+
+Art. 46
+
+Premi di fedeltà
+(art. 32 lett. b LPers)
+
+1 Un premio di fedeltà può essere attribuito dopo 5 anni d’impiego, per i cancellieri
+
+la prima volta dopo 10 anni, e in seguito dopo ogni 5° anno d’impiego.
+2 Il premio di fedeltà consiste in:
+
+a.
+
+due settimane di congedo pagato dopo il 5°, il 10° e il 15° anno d’impiego;
+
+b.
+
+un mese di congedo pagato dopo il 20° anno e in seguito dopo ogni 5° anno
+d’impiego.
+
+13
+
+172.220.114
+
+Personale federale
+
+3 Il premio di fedeltà può essere corrisposto in contanti al massimo per la metà. Per
+motivi particolari il premio può essere eccezionalmente corrisposto in contanti per
+più della metà.
+4 Il premio può essere rifiutato totalmente o in parte agli impiegati le cui prestazioni
+
+o il cui comportamento sono soltanto parzialmente soddisfacenti.
+5 Per determinare il numero degli anni d’impiego, sono presi in considerazione, in-
+
+dipendentemente dal tasso d’occupazione, i rapporti di lavoro presso unità amministrative della Confederazione. Il periodo di tirocinio secondo la legislazione sulla
+formazione professionale non è preso in considerazione.
+Art. 47
+
+Proposte di miglioramento
+(art. 32 lett. c LPers)
+
+1 Mediante misure appropriate, i quadri sostengono un comportamento innovativo e
+
+promuovono l’attuazione di proposte di miglioramento.
+2 Le proposte attuate possono essere ricompensate con un premio in contanti o con
+altre prestazioni di uguale controvalore.
+
+Art. 48
+
+Sostegno di infrastrutture a favore del personale
+(art. 32 lett. e ed f LPers)
+
+1 Per agevolare le condizioni o l’organizzazione individuale del lavoro, il datore di
+
+lavoro può sostenere infrastrutture a favore del personale, come:
+a.
+
+la custodia dei bambini, complementare alla custodia assicurata dalla famiglia;
+
+b.
+
+ristoranti per il personale, locali ricreativi e altre strutture intese a mantenere
+e migliorare le prestazioni degli impiegati.
+
+2 Per condizioni più favorevoli accordate ai capitali a risparmio depositati presso la
+
+Cassa di risparmio del personale federale, ai prestiti ipotecari, rispettivamente alle
+riduzioni dei tassi d’interesse per tali prestiti, sono applicabili le disposizioni dei
+relativi istituti.
+3 Il datore di lavoro può sostenere le iniziative destinate a promuovere i contatti tra
+
+gli impiegati attivi e pensionati.
+Art. 49
+
+Spese di procedura e ripetibili
+(art. 18 cpv. 2 LPers)
+
+1 Il datore di lavoro rimborsa le spese di procedura e le ripetibili agli impiegati coin-
+
+volti in un procedimento civile o penale in seguito all’esercizio della loro attività di
+servizio, se:
+
+14
+
+a.
+
+il procedimento è in relazione con l’attività di servizio;
+
+b.
+
+l’atto non è stato commesso né per negligenza grave né intenzionalmente; e
+
+c.
+
+la Confederazione ha un interesse allo svolgimento del processo.
+
+Personale del Tribunale federale
+
+172.220.114
+
+2 Fintanto che la decisione non sia cresciuta in giudicato, sono fornite unicamente
+
+garanzie di pagamento. Per motivi importanti le spese possono essere eccezionalmente rimborsate prima della crescita in giudicato della decisione.
+Art. 50
+
+Versamento di indennità
+(art. 19 LPers)
+
+1 Se il datore di lavoro disdice i rapporti di lavoro senza che agli impiegati sia im-
+
+putata una colpa, hanno diritto a un’indennità, fatto salvo il capoverso 4:
+a.
+
+gli impiegati che rivestono una funzione altamente specializzata, per la quale
+la domanda è inesistente o molto debole;
+
+b.
+
+gli impiegati il cui rapporto di lavoro presso un datore di lavoro ai sensi
+dell’articolo 3 LPers è durato ininterrottamente per 20 anni;
+
+c.
+
+gli impiegati con almeno 50 anni d’età.
+
+2 Se al segretario generale o al suo supplente non è rinnovata la nomina, senza che
+
+gli sia imputata una colpa, egli ha diritto a un’indennità conformemente all’articolo
+51 capoverso 1.
+3 Hanno diritto ad altre indennità ai sensi dell’articolo 19 capoverso 5 LPers in caso
+
+di risoluzione del rapporto di lavoro, fatto salvo il capoverso 4:
+a.
+
+in singoli casi i quadri superiori;
+
+b.
+
+gli impiegati ai quali si applica un piano sociale.
+
+4 Non è corrisposta alcuna indennità se:
+
+a.
+
+i rapporti di lavoro proseguono presso un datore di lavoro ai sensi dell’articolo 3 LPers;
+
+b.
+
+la persona interessata percepisce una rendita di invalidità o di vecchiaia della
+Cassa pensioni della Confederazione;
+
+c.
+
+il rapporto di lavoro è risolto per colpa della persona interessata (art. 18).
+
+5 Le persone assunte presso un datore di lavoro ai sensi dell’articolo 3 LPers entro
+
+due anni dalla risoluzione del rapporto di lavoro devono restituire totalmente o in
+parte l’indennità di cui ai capoversi 1 e 2.
+Art. 51
+
+Importo delle indennità
+(art. 19 cpv. 6 lett. a LPers)
+
+1 L’indennità di cui all’articolo 50 capoversi 1, 2 e 3 corrisponde almeno a uno stipendio mensile e al massimo a due stipendi annuali.
+2 Se la disdetta ai sensi dell’articolo 19 capoversi 3 e 4 LPers è annullata, l’indennità
+
+corrisponde:
+a.
+
+10
+
+allo stipendio dovuto durante la protezione dalla disdetta secondo l’articolo 336c CO10, in caso di disdetta in tempo inopportuno ai sensi dell’articolo 14 capoverso 1 lettera c LPers;
+RS 220
+
+15
+
+172.220.114
+
+Personale federale
+
+b.
+
+almeno a tre stipendi mensili e al massimo a due stipendi annuali negli altri
+casi.
+
+Art. 52
+
+Prestazioni in caso d’impegno in organizzazioni internazionali
+(art. 17 e 18 cpv. 2 Lpers)
+
+Per promuovere l’impegno degli impiegati presso organizzazioni internazionali,
+possono essere accordate, in particolare, le seguenti prestazioni:
+a.
+
+un congedo pagato, parzialmente pagato o non pagato della durata massima
+di cinque anni;
+
+b.
+
+l’assunzione di costi straordinari connessi all’impiego, nella misura in cui
+non sono sopportati, con prestazioni corrispondenti, dall’organizzazione internazionale.
+
+Sezione 11: Altri obblighi del personale
+Art. 53
+
+Luogo di residenza
+(art. 21 cpv. 1 lett. a e art. 24 cpv. 2 lett. a LPers)
+
+1 Gli impiegati devono poter raggiungere il Tribunale in un tempo ragionevole.
+2 Il responsabile della soprintendenza dell’immobile e il suo sostituto sono tenuti a
+risiedere nell’alloggio di servizio a loro attribuito.
+
+Art. 54
+
+Alloggio di servizio
+(art. 21 cpv. 1 lett. b LPers)
+
+I principi del Dipartimento federale delle finanze concernenti l’utilizzazione di alloggi di servizio e la relativa indennità sono applicabili per analogia.
+Art. 55
+
+Occupazioni accessorie
+(art. 23 LPers)
+
+1 Per esercitare cariche pubbliche e altre attività fuori del rapporto di lavoro con la
+
+Confederazione è necessaria un’autorizzazione se:
+a.
+
+l’attività è retribuita, oppure
+
+b.
+
+l’attività impegna gli impiegati in misura tale da diminuire le loro prestazioni nel quadro dei rispettivi rapporti di lavoro con la Confederazione, oppure
+
+c.
+
+il tipo di attività rischia di generare un conflitto con gli interessi di servizio.
+
+2 Per esercitare cariche pubbliche come pure attività nell’interesse del Tribunale fe-
+
+derale può essere accordato un congedo pagato fino a 15 giorni.
+3 Per gli impiegati a tempo parziale è necessaria un’autorizzazione solo per i motivi
+
+di cui al capoverso 1 lettere b e c.
+
+16
+
+Personale del Tribunale federale
+
+172.220.114
+
+4 Gli impiegati informano l’autorità competente sui fatti che possono far sorgere
+l’obbligo di autorizzazione.
+
+Art. 56
+
+Obbligo di fornire tutto o parte del reddito ricavato da attività
+a favore di terzi
+(art. 21 cpv. 2 LPers)
+
+1 L’autorizzazione di esercitare un’attività accessoria può essere gravata dell’obbligo
+
+di fornire al datore di lavoro una parte del reddito corrispondente.
+2 Se l’attività esercitata a favore di terzi riveste un notevole interesse per la Confede-
+
+razione, gli impiegati possono essere esentati totalmente o in parte dall’obbligo di
+fornire il reddito corrispondente.
+Art. 57
+
+Accettazione di vantaggi
+(art. 21 cpv. 3 LPers)
+
+1 Vantaggi esigui, conformi agli usi sociali, in particolare ricevuti nell’ambito di vi-
+
+site ufficiali, non sono considerati omaggi o altri vantaggi ai sensi dell’articolo 21
+capoverso 3 LPers.
+2 In caso di dubbio gli impiegati chiarificano con i propri superiori la liceità dell’accettazione di un vantaggio.
+
+Art. 58
+
+Segreto professionale e d’ufficio
+(art. 22 LPers)
+
+1 Gli impiegati sono tenuti a non divulgare le questioni professionali o giudiziarie
+
+che devono essere mantenute segrete per la loro natura o in virtù di disposizioni legali speciali.
+2 L’obbligo di mantenere il segreto professionale e d’ufficio continua a sussistere
+anche dopo la cessazione del rapporto di lavoro.
+3 Gli impiegati possono deporre in giudizio come parti, testimoni o periti giudiziari
+
+su fatti giunti a loro conoscenza nell’ambito dell’assolvimento dei propri compiti o
+dell’esercizio della propria funzione, attinenti ai loro compiti di servizio, solo previa
+autorizzazione scritta del datore di lavoro.
+4 È fatto salvo l’articolo 47bis della legge federale del 23 marzo 196211 sui rapporti
+
+fra i Consigli.
+Art. 59
+
+Soppressione del diritto di sciopero
+(art. 24 cpv. 1 LPers)
+
+L’esercizio del diritto di sciopero è vietato ai giudici istruttori federali e al loro personale.
+
+11
+
+RS 171.11
+
+17
+
+172.220.114
+
+Personale federale
+
+Sezione 12: Violazione degli obblighi professionali
+Art. 60
+
+Inchiesta amministrativa
+(art. 25 LPers)
+
+1 L’inchiesta amministrativa è intesa ad accertare se sussiste una situazione che richiede, nell’interesse pubblico, un intervento d’ufficio.
+2 L’inchiesta amministrativa non è diretta contro una determinata persona.
+3 L’inchiesta amministrativa è condotta da organi d’inchiesta non operanti nel settore in causa. Essa può essere affidata a persone esterne al Tribunale federale.
+4 La procedura è retta dalla legge federale del 20 dicembre 196812 sulla procedura
+
+amministrativa.
+Art. 61
+
+Inchiesta disciplinare
+(art. 25 LPers)
+
+1 Con l’apertura dell’inchiesta disciplinare è designata la persona incaricata di svolgerla. L’inchiesta può essere affidata a persone esterne al Tribunale federale.
+2 La procedura disciplinare di prima istanza è disciplinata dalla legge federale del
+
+20 dicembre 196813 sulla procedura amministrativa.
+3 L’inchiesta disciplinare termina con la cessazione del rapporto di lavoro.
+4 Se la violazione di obblighi professionali conduce simultaneamente a un’inchiesta
+disciplinare e a un procedimento penale, la decisione in merito a misure disciplinari
+è rinviata fino al termine del procedimento penale. Per motivi importanti la decisione in merito a misure disciplinari può essere emessa prima della fine del procedimento penale.
+
+Art. 62
+
+Misure disciplinari
+(art. 25 LPers)
+
+1 Le misure disciplinari possono essere pronunciate solo al termine di un’inchiesta.
+2 Contro gli impiegati che violano i loro obblighi professionali per colpa possono
+essere pronunciate le seguenti misure disciplinari:
+
+a.
+
+avvertimento;
+
+b.
+
+ammonimento;
+
+c.
+
+modifica dell’ambito di attività.
+
+3 Contro gli impiegati che violano i loro obblighi professionali intenzionalmente o
+
+per negligenza grave possono inoltre essere pronunciate le misure disciplinari seguenti:
+
+12
+13
+
+18
+
+RS 172.021
+RS 172.021
+
+Personale del Tribunale federale
+
+172.220.114
+
+a.
+
+riduzione dello stipendio fino al 10 per cento, per un anno al massimo;
+
+b.
+
+multa fino a 1/5 dello stipendio mensile lordo;
+
+c.
+
+cambiamento della durata del lavoro o del luogo di lavoro.
+
+Art. 63
+
+Prescrizione
+(art. 25 LPers)
+
+1 La responsabilità disciplinare degli impiegati si prescrive un anno dopo che la
+
+violazione degli obblighi professionali è stata scoperta e in ogni caso tre anni dopo
+l’ultima violazione.
+2 La prescrizione è sospesa finché è in corso un procedimento penale promosso per
+
+il medesimo fatto oppure finché sono pendenti ricorsi proposti in una procedura disciplinare.
+Art. 64
+
+Responsabilità civile
+(art. 25 LPers)
+
+La responsabilità degli impiegati per danni da loro causati alla Confederazione o a
+un terzo, come pure la procedura intesa alla riparazione di questo danno, sono determinate secondo la legge federale del 14 marzo 195814 sulla responsabilità.
+Art. 65
+
+Responsabilità penale
+(art. 25 LPers)
+
+1 Se una violazione degli obblighi professionali può entrare in considerazione anche
+
+in quanto infrazione punibile secondo il diritto penale federale o cantonale, gli atti,
+con i verbali d’interrogatorio, sono trasmessi al Ministero pubblico della Confederazione.
+2 L’apertura di un procedimento penale contro gli impiegati è disciplinata dall’articolo 7 dell’ordinanza del 30 dicembre 195815 concernente la legge sulla responsabilità.
+
+Art. 66
+
+Sospensione dal servizio
+(art. 26 LPers)
+
+1 In via cautelare, l’impiegato può essere immediatamente sospeso dalla sua attività
+o trasferito a un’altra funzione, segnatamente se:
+
+a.
+
+sono constatati o supposti fatti gravi di natura penale o disciplinare, oppure
+
+b.
+
+sono rilevate irregolarità ripetute, oppure
+
+c.
+
+è ostacolato un procedimento in corso.
+
+2 Simultaneamente, possono essere ridotti o soppressi lo stipendio e altre presta-
+
+zioni.
+
+14
+15
+
+RS 170.32
+RS 170.321
+
+19
+
+172.220.114
+
+Personale federale
+
+Sezione 13: Misure a favore del personale
+Art. 67
+
+Diritto allo stipendio in caso di malattia o infortunio
+(art. 29 LPers)
+
+1 In caso d’impedimento al lavoro per malattia o infortunio, il datore di lavoro versa
+il 100 per cento dello stipendio secondo gli articoli 15 e 16 LPers durante 12 mesi.
+2 Scaduto questo periodo il datore di lavoro paga il 90 per cento dello stipendio per
+la medesima durata. L’importo dello stipendio ridotto non deve essere inferiore alle
+prestazioni dell’assicurazione obbligatoria contro gli infortuni oppure alle prestazioni della Cassa pensioni della Confederazione, alle quali il dipendente avrebbe diritto in caso di invalidità.
+3 In casi eccezionali il pagamento continuato dello stipendio secondo il capoverso 2
+
+può essere prolungato fino al termine degli accertamenti medici o fino al versamento
+di una rendita, al massimo tuttavia durante ulteriori 12 mesi.
+4 Le prestazioni secondo i capoversi 1-3 sono concesse dietro presentazione di un
+certificato medico e a condizione che le prescrizioni del medico siano seguite. L’autorità competente può chiedere che l’impiegato sia esaminato da un medico di fiducia o dal servizio medico.
+5 Scaduti i periodi di cui ai capoversi 1-3 il diritto allo stipendio decade, indipendentemente se il rapporto di lavoro continua a sussistere. Una ripresa dell’attività
+almeno a metà tempo durante un minimo di tre mesi interrompe l’impedimento al
+lavoro.
+6 Le disposizioni del Dipartimento federale delle finanze sono applicabili per analogia alla continuazione del versamento dello stipendio in caso di rapporti di lavoro di
+durata determinata.
+
+Art. 68
+
+Riduzione del diritto allo stipendio
+(art. 29 LPers)
+
+1 Gli assegni sociali sono versati per intero anche durante il pagamento continuato
+
+dello stipendio secondo l’articolo 67 capoversi 2 e 3; in seguito, essi sono soppressi.
+2 La riduzione secondo l’articolo 67 non interviene se l’attività deve essere sospesa a
+causa di un infortunio professionale o di una malattia professionale equiparabile a
+un infortunio professionale.
+3 Il diritto allo stipendio è ridotto o soppresso se l’impiegato ha causato una malattia
+
+o un infortunio intenzionalmente o per negligenza grave oppure si è esposto consapevolmente a un rischio eccezionale o ha affrontato un’impresa temeraria.
+Art. 69
+
+Computo delle prestazioni delle assicurazioni sociali sullo stipendio
+(art. 29 cpv. 3 LPers)
+
+1 Le prestazioni dell’assicurazione militare, dell’Istituto nazionale svizzero di assicurazione contro gli infortuni (SUVA) o di un’altra assicurazione obbligatoria contro gli infortuni sono computate sullo stipendio al quale l’impiegato ha diritto in caso di malattia o infortunio. Le rendite e le indennità giornaliere dell’assicurazione
+
+20
+
+Personale del Tribunale federale
+
+172.220.114
+
+per l’invalidità sono computate nella misura in cui, aggiunte allo stipendio comprensivo delle prestazioni computate dell’assicurazione militare, della SUVA o di un’altra assicurazione obbligatoria contro gli infortuni, superano lo stipendio al quale
+l’impiegato aveva diritto prima della riduzione.
+2 Il diritto è ridotto secondo i principi dell’istituto assicurativo se la persona sog-
+
+giorna in uno stabilimento ospedaliero a spese dell’assicurazione militare, della
+SUVA o di un’altra assicurazione obbligatoria contro gli infortuni oppure dell’assicurazione per l’invalidità.
+Art. 70
+
+Servizio militare, servizio di protezione civile e servizio civile
+(art. 29 cpv. 1 LPers)
+
+1 In caso di interruzione del lavoro per servizio militare e servizio di protezione ci-
+
+vile svizzeri obbligatori come pure per la durata del servizio civile, è versato lo stipendio integrale. Le indennità per perdita di guadagno previste dalla legge spettano
+al datore di lavoro.
+2 Se durante il servizio è percepito un supplemento di soldo, lo stipendio è ridotto
+
+dell’importo corrispondente.
+3 Per la durata dell’istruzione di base può essere chiesta la restituzione dello stipen-
+
+dio, nella misura in cui eccede l’importo dell’indennità per perdita di guadagno, se il
+rapporto di lavoro è durato meno di 4 anni.
+4 In caso di servizio volontario lo stipendio può essere versato al massimo durante
+
+10 giorni lavorativi all’anno.
+5 Gli assegni sociali sono versati integralmente.
+
+Art. 71
+
+Pagamento continuato dello stipendio in caso di maternità
+(art. 29 cpv. 1 LPers)
+
+1 In caso di interruzione del lavoro per causa di maternità, lo stipendio è versato durante quattro mesi.
+2 Su domanda, il lavoro può essere interrotto al più presto un mese prima della data
+
+prevista per il parto.
+3 D’intesa con il servizio competente, l’impiegata può beneficiare della metà del
+
+congedo di maternità sotto forma di una riduzione del tasso d’occupazione. Se il padre del bambino è pure impiegato presso il Tribunale federale, i genitori possono ripartirsi la riduzione del tempo di lavoro.
+Art. 72
+
+Pagamento continuato dello stipendio in caso di adozione
+(art. 29 cpv. 1 LPers)
+
+1 In caso d’interruzione del lavoro per causa di accoglimento di bambini piccoli per
+
+la cura e l’educazione in vista di un’adozione futura, lo stipendio è versato durante
+due mesi.
+2 Se i rapporti di lavoro sono di durata determinata il pagamento continuato dello
+
+stipendio secondo il capoverso 1 termina con la scadenza del contratto.
+
+21
+
+172.220.114
+
+Personale federale
+
+3 Se entrambi i genitori adottivi lavorano presso il Tribunale federale, il diritto sussiste solo per un genitore. Essi possono ripartirsi liberamente i due mesi di interruzione del lavoro.
+
+Art. 73
+
+Pagamento continuato dello stipendio in caso di decesso
+(art. 29 cpv. 2 LPers)
+
+1 In caso di decesso dell’impiegato, i superstiti ricevono 1/6 dello stipendio annuale.
+2 Gli assegni sociali sono versati nella stessa misura.
+
+Art. 74
+
+Prestazioni in caso di infortunio professionale
+(art. 29 cpv. 1 LPers)
+
+Le prestazioni in caso di infortunio professionale sono determinate secondo l’articolo 63 dell’ordinanza del 3 luglio 200116 sul personale federale, applicabile per
+analogia.
+Art. 75
+
+Versamento di indennità
+(art. 18 cpv. 2 LPers)
+
+1 Un’indennità può essere versata al personale incaricato di partecipare a conferenze
+
+o altre manifestazioni all’estero, che, senza propria colpa, abbia subìto un danno patrimoniale.
+2 L’indennizzo è stabilito d’intesa con il Dipartimento federale delle finanze.
+
+Art. 76
+
+Prescrizione
+(art. 34 LPers)
+
+I termini di prescrizione per pretese derivanti dal rapporto di lavoro sono disciplinati
+dagli articoli 127 e 128 CO17.
+
+Sezione 14: Ristrutturazioni
+Art. 77
+
+Misure in caso di ristrutturazioni
+(art. 12, 19 e 31 LPers)
+
+1 Le ristrutturazioni sono attuate in modo socialmente sopportabile.
+2 Le seguenti misure sono prioritarie rispetto alla risoluzione del rapporto di lavoro:
+
+16
+17
+
+22
+
+a.
+
+l’occupazione degli impiegati in un altro posto presso un datore di lavoro ai
+sensi dell’articolo 3 LPers;
+
+b.
+
+il collocamento degli impiegati minacciati di licenziamento presso un datore
+di lavoro che non sia la Confederazione;
+
+c.
+
+la riconversione e il perfezionamento professionali;
+RS 172.220.111.3
+RS 220
+
+Personale del Tribunale federale
+
+d.
+
+172.220.114
+
+il pensionamento anticipato.
+
+3 Il personale e le parti sociali sono informati in modo aperto, esaustivo e tempestivo
+
+in merito alla ristrutturazione e alle misure di cui al capoverso 2.
+4 Gli impiegati sostengono gli sforzi del datore di lavoro. Collaborano attivamente
+
+alle misure intraprese e danno prova di spirito d’iniziativa, in particolare nella ricerca di un nuovo posto di lavoro.
+5 La Commissione amministrativa è competente per elaborare e sottoscrivere il piano
+
+sociale con la delegazione del personale.
+Art. 78
+
+Prestazioni in caso di pensionamento anticipato
+(art. 19 cpv. 8 e art. 31 cpv. 5 LPers)
+
+1 Nell’ambito di ristrutturazioni gli impiegati possono essere pensionati anticipatamente al più presto a partire dai 55 anni compiuti in quanto non abbiano rifiutato
+un’altra occupazione adeguata:
+
+a.
+
+se il loro posto è soppresso, oppure
+
+b.
+
+se il loro campo d’attività subisce profonde modifiche, oppure
+
+c.
+
+se la misura interviene nel quadro di un’azione di solidarietà con impiegati
+più giovani, i cui posti sono soppressi.
+
+2 Una rendita della Cassa pensioni della Confederazione e una rendita transitoria
+
+non rimborsabile sono versate all’impiegato. Le prestazioni sono calcolate in base
+alla durata dell’assicurazione che l’impiegato avrebbe raggiunto a 65 anni compiuti.
+3 Il Tribunale federale rimborsa alla Cassa pensioni della Confederazione la parte
+
+non finanziata, al momento del pensionamento anticipato, delle prestazioni secondo
+il capoverso 2.
+4 Altre prestazioni possono essere elargite nei casi di rigore.
+
+Sezione 15: Partecipazione e collaborazione con le parti sociali
+Art. 79
+
+Parti sociali
+(art. 33 LPers)
+
+La partecipazione e la collaborazione con le parti sociali in merito a questioni concernenti il personale, in particolare nel quadro di ristrutturazioni, sono garantite
+principalmente mediante un’informazione tempestiva ed esauriente, mediante la
+possibilità per la delegazione del personale di prendere posizione e, in quanto necessario, mediante l’intavolazione di trattative.
+
+23
+
+172.220.114
+
+Art. 80
+
+Personale federale
+
+Delegazione del personale
+(art. 33 cpv. 4 LPers)
+
+1 Per assicurare la collaborazione è istituita una delegazione del personale.
+2 L’attività della delegazione del personale è di principio di natura consultiva. Essa
+si indirizza agli organi amministrativi competenti. La delegazione del personale si
+esprime:
+
+a.
+
+sulle questioni concernenti il personale in generale o determinate categorie
+di impiegati;
+
+b.
+
+sulle semplificazioni o sui miglioramenti dei metodi di lavoro come pure sugli interventi edilizi;
+
+c.
+
+sulle questioni relative alla salute e alla formazione.
+
+Sezione 16: Protezione giuridica
+Art. 81
+
+Ricorso interno
+(art. 35 cpv. 1 LPers)
+
+1 Le decisioni della Commissione amministrativa e del segretario generale possono
+
+essere impugnate con ricorso innanzi alla Commissione di ricorso del Tribunale federale.
+2 Contro i trasferimenti non disciplinari o altre istruzioni di servizio non è ammesso
+
+il ricorso.
+3 La procedura è retta dalla legge federale del 20 dicembre 196818 sulla procedura
+
+amministrativa.
+
+Sezione 17: Competenze
+Art. 82
+
+Corte plenaria
+
+La Corte plenaria è competente per la costituzione, la modifica e la risoluzione dei
+rapporti di lavoro:
+a.
+
+del segretario generale e del suo sostituto;
+
+b.
+
+dei giudici istruttori federali.
+
+Art. 83
+
+Conferenza dei presidenti e Commissione amministrativa
+
+La Conferenza dei presidenti decide insieme con la Commissione amministrativa
+sulle promozioni alla funzione di cancelliere III (consigliere scientifico).
+
+18
+
+24
+
+RS 172.021
+
+Personale del Tribunale federale
+
+Art. 84
+
+172.220.114
+
+Commissione amministrativa
+
+1 La Commissione amministrativa è competente per le questioni concernenti i can-
+
+cellieri e i responsabili dei servizi. Decide in particolare in materia di:
+a.
+
+assunzione (art. 13);
+
+b.
+
+modifica o risoluzione dei rapporti di lavoro (art. 17 e 18);
+
+c.
+
+aumenti salariali, indennità di funzione, premi per prestazioni, premi di riconoscimento e indennità in funzione del mercato del lavoro (art. 25, 26, 32,
+33, 34 e 35);
+
+d.
+
+valutazione della funzione (art. 37);
+
+e.
+
+domande di congedo (art. 42);
+
+f.
+
+rifiuti di premi di fedeltà (art. 46);
+
+g.
+
+versamento di indennità (art. 50, 51 e 52);
+
+h.
+
+autorizzazione per esercitare occupazioni accessorie (art. 55);
+
+i.
+
+liberazione dal segreto professionale e d’ufficio (art. 58);
+
+j.
+
+apertura di inchieste amministrative e disciplinari e misure disciplinari (art.
+60, 61 e 62);
+
+k.
+
+trasmissione di atti al Ministero pubblico della Confederazione (art. 65).
+
+2 La Commissione amministrativa può delegare competenze al segretario generale.
+
+Art. 85
+
+Segretario generale
+
+Il segretario generale è competente per le questioni concernenti gli altri impiegati.
+Art. 86
+
+Diritto di proposta
+
+1 Nelle questioni concernenti il personale dispongono di un diritto di proposta:
+
+a.
+
+la Commissione amministrativa per la nomina del segretario generale e del
+suo sostituto;
+
+b.
+
+la Camera d’accusa per la nomina dei giudici istruttori federali;
+
+c.
+
+le Corti per i cambiamenti di funzione dei cancellieri alle funzioni di cancelliere II e III come pure per i premi per prestazioni, i premi di riconoscimento
+e le ulteriori misure salariali concernenti i cancellieri;
+
+d.
+
+i presidenti delle Corti per i propri collaboratori;
+
+e.
+
+i membri del Tribunale per l’assunzione e l’attribuzione dei collaboratori
+personali;
+
+f.
+
+i responsabili dei servizi per i propri collaboratori.
+
+2 Le proposte sono vincolanti, nella misura in cui possono essere solo accettate o ri-
+
+fiutate, non però sostituite.
+
+25
+
+172.220.114
+
+Art. 87
+
+Personale federale
+
+Disposizioni d’esecuzione
+
+1 La Corte plenaria emana le direttive concernenti le condizioni d’assunzione, lo sti-
+
+pendio iniziale e la carriera dei cancellieri (art. 21 e 23).
+2 La Commissione amministrativa e il segretario generale emanano, nei rispettivi
+settori di competenza, le circolari e le direttive in applicazione della presente ordinanza, concernenti segnatamente:
+
+a.
+
+la formazione continua dei cancellieri (art. 2 cpv. 6);
+
+b.
+
+i premi per prestazioni e i premi di riconoscimento (art. 33 e 34);
+
+c.
+
+le differenti forme di durata del lavoro e l’orario di lavoro mobile (art. 38);
+
+d.
+
+il riporto delle vacanze all’anno successivo (art. 41 cpv. 3);
+
+e.
+
+i congedi (art. 42);
+
+f.
+
+gli indumenti da lavoro (art. 44);
+
+g.
+
+le occupazioni accessorie (art. 55);
+
+h.
+
+l’obbligo di fornire tutto o parte del reddito ricavato da attività a favore di
+terzi (art. 56);
+
+i.
+
+il versamento di indennità in relazione con impieghi all’estero (art. 75);
+
+j.
+
+la delegazione del personale (art. 80).
+
+Sezione 18: Disposizioni finali
+Art. 88
+
+Modifica del diritto previgente
+
+I seguenti atti legislativi sono modificati come segue:
+1. Regolamento del 14 dicembre 1978 19 del Tribunale federale
+Art. 3 cifra 1, secondo comma
+...
+Art. 10
+...
+Art. 19 cpv. 1 n. 5
+abrogato
+Art. 19 cpv. 1 n. 7
+...
+
+19
+
+26
+
+RS 173.111.1. Le modificazioni qui appresso sono inserite nel R menzionato.
+
+Personale del Tribunale federale
+
+172.220.114
+
+Art. 28 n. 2
+abrogato
+Art. 29 cpv. 2 n. 3-8
+...
+Titolo prima dell’art. 32
+...
+Art. 32
+abrogato
+Art. 33
+...
+Art. 34
+...
+Art. 35
+...
+2. Direttive del 24 agosto 1994 20 concernenti la cronaca giudiziaria
+presso il Tribunale federale
+Art. 19
+...
+Art. 89
+
+Disposizioni introduttive e transitorie
+
+1 I rapporti di servizio vigenti sono convertiti in rapporti di lavoro sottoposti al nuo-
+
+vo diritto dal 1° gennaio 2002, conformemente all’ordinanza di conversione
+OF-LPers del 3 luglio 200121, applicabile per analogia.
+2 È fatto salvo il periodo amministrativo del segretario generale e dei cancellieri nominati funzionari. Queste persone rimangono sottoposte fino al termine dell’anno
+2002 alle disposizioni precedenti concernenti la cessazione del rapporto di servizio.
+La conversione di questi rapporti di servizio interverrà il 1° gennaio 2003, si sensi
+dell’articolo 2 capoversi 2 e 3 dell’ordinanza di conversione OF-LPers.
+3 I cambiamenti di funzione e le misure salariali per il 1° gennaio 2002 sono retti dal
+
+nuovo diritto.
+
+20
+21
+
+RS 173.111.18. La modificazione qui appresso è inserita nelle D menzionate.
+RS 172.220.111.1
+
+27
+
+172.220.114
+
+Personale federale
+
+4 Se la classe di stipendio è modificata unicamente in seguito al passaggio dal vec-
+
+chio al nuovo sistema salariale, è garantito lo stipendio attuale aumentato della compensazione del rincaro.
+Art. 90
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2002.
+
+28
