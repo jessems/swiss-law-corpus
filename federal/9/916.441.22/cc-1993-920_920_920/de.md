@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/920_920_920"
 title: "Verordnung vom 3. Februar 1993 über die Entsorgung tierischer Abfälle (VETA)"
 short: "VETA"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/920_920_920/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-920_920_920-20010101-de-pdf-a.pdf"
+version: "2001-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/920_920_920/20010415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-920_920_920-20010415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.441.22
 
 (VETA)
-vom 3. Februar 1993 (Stand am 6. Februar 2001)
+vom 3. Februar 1993 (Stand am 15. Mai 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 1, 10a, 22 und 53 des Tierseuchengesetzes vom
@@ -176,12 +176,12 @@ Entsorgung von Fleischabfällen
 
 1 Fleischabfälle müssen verbrannt oder durch ein vom Bundesamt für Veterinär-
 
-wesen (Bundesamt) zugelassenes Verfahren unschädlich gemacht werden. Vorbehalten bleiben Artikel 6 dieser Verordnung sowie Artikel 183 Absätze 2 und 3 der
-Tierseuchenverordnung vom 27. Juni 19955.
+wesen (Bundesamt) zugelassenes Verfahren unschädlich gemacht werden. Vorbehalten bleiben Artikel 6 dieser Verordnung sowie Artikel 183 Absätze 2, 3 und 3bis
+der Tierseuchenverordnung vom 27. Juni 19955.6
 2 Fleischabfälle und daraus hergestellte Zwischenprodukte, insbesondere Mehle und
-
 Extraktionsfette, dürfen weder importiert noch exportiert werden. Das Bundesamt
 kann Ausnahmen genehmigen.
+
 Art. 5
 
 Behandlung und Verwertung gefährlicher tierischer Abfälle
@@ -203,24 +203,51 @@ tote Fische;
 
 b.
 
-Tierkörper, die ohne Hitzebehandlung als Futter für Fleischfresser wie Hunde, Katzen, Zootiere, Pelztiere und Mastfische verwertet werden.6
+Tierkörper, die ohne Hitzebehandlung als Futter für Fleischfresser wie Hunde, Katzen, Zootiere, Pelztiere und Mastfische verwertet werden.7
 
-3 Tierkörper von Kühen sind in jedem Fall zu verbrennen oder gestützt auf Artikel 8
+3 In jedem Fall müssen verbrannt werden:
 
-zu vergraben.7
+4
+5
+6
+7
+8
+9
+
+a.
+
+Tierkörper von Kühen;
+
+b.
+
+die in Artikel 181 der Tierseuchenverordnung vom 27. Juni 19958 erwähnten Teile des Schlachttierkörpers von Rindern, Schafen und Ziegen;
+
+c.
+
+tierische Abfälle, sofern sie mit Tierkörpern nach Buchstabe a oder Teilen
+des Schlachttierkörpers nach Buchstabe b vermischt sind und nicht zweifelsfrei getrennt werden können.9
+
+Eingefügt durch Ziff. II der V vom 20. Dez. 2000 (AS 2001 259).
+SR 916.401
+Fassung des Satzes gemäss Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+Fassung gemäss Ziff. II der V vom 17. April 1996 (AS 1996 1215).
+SR 916.401
+Eingefügt durch Ziff. II der V vom 17. April 1996 (AS 1996 1215). Fassung gemäss
+Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+
+3
+
+916.441.22
+
 Art. 6
+
+Landwirtschaft
 
 Behandlung und Verwertung wenig gefährlicher tierischer Abfälle
 
 1 Fleischabfälle, Schlachtnebenprodukte und Stoffwechselprodukte, die als Tierfut-
 
 ter verwertet werden, müssen nach Artikel 5 Absatz 1 behandelt werden. Abweichend davon gelten folgende Behandlungsvorschriften:
-
-4
-5
-6
-7
-
 a.
 
 Fett von Säugetieren ist während 20 Minuten auf 133° C zu erhitzen.
@@ -230,21 +257,10 @@ b.
 Fett von anderen Tieren ist einer Hitzebehandlung zu unterziehen, aufgrund
 welcher die daraus hergestellten Erzeugnisse die Anforderungen nach Anhang 3 Ziffer 2.1 erfüllen.
 
-Eingefügt durch Ziff. II der V vom 20. Dez. 2000 (AS 2001 259).
-SR 916.401
-Fassung gemäss Ziff. II der V vom 17. April 1996 (AS 1996 1215).
-Eingefügt durch Ziff. II der V vom 17. April 1996 (AS 1996 1215).
-
-3
-
-916.441.22
-
 c.
 
-Landwirtschaft
-
 Blut und Stoffwechselprodukte aus Schlachtanlagen sind einer Hitzebehandlung mit der Wirkung der Pasteurisation nach Artikel 13 Absatz 2 Buchstabe
-b der Lebensmittelverordnung vom 1. März 19958 zu unterziehen.9
+b der Lebensmittelverordnung vom 1. März 199510 zu unterziehen.11
 
 2 Im übrigen können wenig gefährliche tierische Abfälle namentlich wie folgt
 behandelt und verwertet werden:
@@ -259,10 +275,10 @@ b.
 Fleischabfälle dürfen roh als Futter für Fleischfresser wie Hunde, Katzen,
 Zootiere, Pelztiere und Mastfische verwertet werden;
 
-c. 10 Schlachtnebenprodukte dürfen als Rohmaterial für chemische, technische
+c. 12 Schlachtnebenprodukte dürfen als Rohmaterial für chemische, technische
 und ähnliche Erzeugnisse verwertet werden; sie müssen im Rahmen des
 Verwertungsverfahrens so behandelt werden, dass allfällige Krankheitserreger vernichtet werden;
-cbis.11 Fleischabfälle als Rohmaterial für chemische, technische und ähnliche Erzeugnisse dürfen nur mit Bewilligung des Bundesamtes für Veterinärwesen
+cbis.13 Fleischabfälle als Rohmaterial für chemische, technische und ähnliche Erzeugnisse dürfen nur mit Bewilligung des Bundesamtes für Veterinärwesen
 verwertet werden; diese wird erteilt, wenn sichergestellt ist, dass keine Bestandteile in Tierfutter gelangen können, und sie so behandelt werden, dass
 allfällige Krankheitserreger vernichtet werden;
 d.
@@ -275,31 +291,17 @@ e.
 Stoffwechselprodukte dürfen ohne Hitzebehandlung entsorgt werden, wenn
 sie nicht als Futter verwertet werden;
 
-f.12 Tote Fische ohne Anzeichen einer für Tiere oder Menschen ansteckenden
-Krankheit und Fischabfälle dürfen als Tierfutter nach Artikel 46 der Tierseuchenverordnung vom 27. Juni 199513 verwertet werden.
-Art. 7
+f.14 Tote Fische ohne Anzeichen einer für Tiere oder Menschen ansteckenden
+Krankheit und Fischabfälle dürfen als Tierfutter nach Artikel 46 der Tierseuchenverordnung vom 27. Juni 199515 verwertet werden.
 
-Entsorgung ohne Verwertung
-
-1 Ist eine Verwertung nicht möglich, können tierische Abfälle:
-
-8
-9
 10
 11
 12
 13
 14
+15
 
 4
-
-a.
-
-mit einem genehmigten Sterilisationsverfahren behandelt und nach den Vorschriften der Technischen Verordnung vom 10. Dezember 199014 über Abfälle entsorgt werden oder
-
-b.
-
-verbrannt oder vergraben werden.
 
 SR 817.02
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Juni 1998 (AS 1998 1575). Bst. a trat erst
@@ -309,11 +311,24 @@ Eingefügt durch Ziff. II der V vom 20. Dez. 2000 (AS 2001 259).
 Fassung gemäss Anhang Ziff. 2 der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS
 1999 1523).
 SR 916.401
-SR 814.600
 
 Entsorgung tierischer Abfälle
 
+Art. 7
+
 916.441.22
+
+Entsorgung ohne Verwertung
+
+1 Ist eine Verwertung nicht möglich, können tierische Abfälle:
+
+a.
+
+mit einem genehmigten Sterilisationsverfahren behandelt und nach den Vorschriften der Technischen Verordnung vom 10. Dezember 199016 über Abfälle entsorgt werden oder
+
+b.
+
+verbrannt oder vergraben werden.
 
 2 Tierische Abfälle mit Krankheitserregern, die mit keinem gebräuchlichen Verfah-
 
@@ -321,7 +336,7 @@ ren vernichtet werden können, müssen verbrannt oder vergraben werden.
 3 Tierische Abfälle, die verbrannt werden müssen, können vorgängig in einem Ent-
 
 sorgungsbetrieb (Art. 14 Abs. 1) vorbehandelt werden, wenn dieser Betrieb keine
-tierischen Abfälle behandelt, die als Tierfutter verwertet werden.15
+tierischen Abfälle behandelt, die als Tierfutter verwertet werden.17
 Art. 8
 
 Vergraben
@@ -348,18 +363,38 @@ der Aufbruch von Wild;
 
 e.
 
-einzelne kleine Tiere bis zu einem Gewicht von zehn Kilogramm auf Privatgrund.
+einzelne kleine Tiere bis zu einem Gewicht von zehn Kilogramm auf Privatgrund;
 
+f.18 Heimtiere auf Tierfriedhöfen.
 2 Die Anforderungen an Plätze, die zum Vergraben von Tierkörpern nach Absatz 1
+Buchstaben b, c und f vorgesehen sind, richten sich nach Anhang 2.19
 
-Buchstaben b und c vorgesehen sind, richten sich nach Anhang 2.
 Art. 9
 
 Chemisch verunreinigte und radioaktiv belastete tierische Abfälle
 
 Für chemisch verunreinigte tierische Abfälle bleibt die Verordnung vom
-12. November 198616 über den Verkehr mit Sonderabfällen vorbehalten. Für radioaktiv belastete tierische Abfälle gilt die Strahlenschutzgesetzgebung.
+12. November 198620 über den Verkehr mit Sonderabfällen vorbehalten. Für radioaktiv belastete tierische Abfälle gilt die Strahlenschutzgesetzgebung.
+
+16
+17
+18
+19
+20
+
+SR 814.600
+Eingefügt durch Ziff. II der V vom 17. April 1996 (AS 1996 1215).
+Eingefügt durch Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+Fassung gemäss Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+SR 814.610
+
+5
+
+916.441.22
+
 Art. 10
+
+Landwirtschaft
 
 Besondere Anordnungen der Behörden
 
@@ -369,7 +404,7 @@ sowie Bruteier, die Erreger einer für Tiere oder Menschen ansteckenden Krankhei
 enthalten, wie tierische Abfälle behandelt werden müssen.
 2 Der Fleischkontrolleur entscheidet darüber, ob Fleischabfälle, die bei der Fleisch-
 
-untersuchung beanstandet wurden, als Futterkonserven oder als Futter für Fleischfresser verwertet werden dürfen.17 Bewilligt er die Verwertung, so stellt er ein
+untersuchung beanstandet wurden, als Futterkonserven oder als Futter für Fleischfresser verwertet werden dürfen.21 Bewilligt er die Verwertung, so stellt er ein
 Zeugnis nach Anhang 4 aus und informiert die Lebensmittelkontrolle sowie den
 Kantonstierarzt am Bestimmungsort mit einer Kopie.
 Art. 11
@@ -377,21 +412,6 @@ Art. 11
 Entsorgungsbewilligung
 
 1 Wer tierische Abfälle entsorgt, bedarf einer Bewilligung.
-
-15
-16
-17
-
-Eingefügt durch Ziff. II der V vom 17. April 1996 (AS 1996 1215).
-SR 814.610
-Fassung gemäss Anhang Ziff. 2 der V vom 8. Juni 1998 (AS 1998 1575).
-
-5
-
-916.441.22
-
-Landwirtschaft
-
 2 Keine Bewilligung braucht:
 
 a.
@@ -425,15 +445,38 @@ Art. 13
 
 Überwachung der Hitzebehandlung
 
-1 Entsorgungsbetriebe müssen sich vergewissern, dass die Hitzebehandlung der tieri-
+1 Die Entsorgungsbetriebe müssen eine einwandfreie Hitzebehandlung der tierischen
 
-schen Abfälle einwandfrei ist und den Anforderungen nach Anhang 3 genügt.
-2 Genügt die Hitzebehandlung den Anforderungen nicht, muss der Mangel unver-
+Abfälle sicherstellen durch:
+a.
 
-züglich behoben und die Vollzugsbehörde benachrichtigt werden.
+die Aufzeichnung der Prozesstemperaturen mit einem Thermographen;
+
+b.
+
+vierteljährliche Probenerhebungen und Untersuchung der Proben nach den
+Vorschriften technischer Art des Bundesamtes.22
+
+2 Zeigt sich, dass die Hitzebehandlung nicht einwandfrei ist, müssen die Mängel un-
+
+verzüglich behoben, die betroffenen Abfälle nochmals behandelt oder verbrannt und
+die Vollzugsbehörde benachrichtigt werden.23
 3 Die Aufzeichnungen und Untersuchungsbefunde sind während zweier Jahre aufzu-
 
 bewahren und der Vollzugsbehörde auf Verlangen zuzustellen.
+21
+22
+23
+
+6
+
+Fassung gemäss Anhang Ziff. 2 der V vom 8. Juni 1998 (AS 1998 1575).
+Fassung gemäss Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+Fassung gemäss Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+
+Entsorgung tierischer Abfälle
+
+916.441.22
 
 3. Abschnitt: Anforderungen an Entsorgungsbetriebe
 Art. 14
@@ -451,12 +494,7 @@ b.
 baulich, technisch und betrieblich in einen «reinen» und einen «unreinen»
 Teil unterteilt sein;
 
-c.
-
-baulich so angelegt sein, dass das Abwasser aufgefangen und sterilisiert
-werden kann, wenn im Zusammenhang mit einer hochansteckenden Seuche
-Tierkörper behandelt werden;
-
+c.24 das Abwasser auffangen und sterilisieren;
 d.
 
 nach Anhang 1 ausgestattet sein.
@@ -464,13 +502,6 @@ nach Anhang 1 ausgestattet sein.
 2 Für Entsorgungsbetriebe zur Futteraufbereitung, die weder Tierkörper noch tieri-
 
 sche Abfälle im Zusammenhang mit einer hochansteckenden Seuche behandeln, gelten die Anforderungen nach Absatz 1 mit folgenden Abweichungen:
-
-6
-
-Entsorgung tierischer Abfälle
-
-916.441.22
-
 a.
 
 Es genügt, wenn die Anlagen zur Hitzebehandlung in einem vom Nutztierbestand getrennten Gebäudeteil untergebracht sind.
@@ -486,7 +517,7 @@ Verbrennungsanlagen
 Anlagen zum Verbrennen tierischer Abfälle müssen:
 a.
 
-die tierischen Abfälle so verbrennen, dass die Überreste nach der Technischen Verordnung vom 10. Dezember 199018 über Abfälle entsorgt werden
+die tierischen Abfälle so verbrennen, dass die Überreste nach der Technischen Verordnung vom 10. Dezember 199025 über Abfälle entsorgt werden
 können;
 
 b.
@@ -502,6 +533,19 @@ Entsorgung durch den Inhaber
 1 Wer gewerbsmässig Tiere schlachtet oder Fleisch verarbeitet, muss die tierischen
 
 Abfälle, die bei ihm anfallen, nach dieser Verordnung und den kantonalen Vorschriften entsorgen oder entsorgen lassen.
+
+24
+25
+
+Fassung gemäss Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+SR 814.600
+
+7
+
+916.441.22
+
+Landwirtschaft
+
 2 Er
 
 muss gegenüber dem Kanton durch Vorlegen schriftlicher Vereinbarungen
@@ -529,17 +573,7 @@ Entsorgung der tierischen Abfälle aus dem Betrieb wieder möglich ist.
 
 rischen Abfälle, für die sie verantwortlich sind, durch eine Vereinbarung mit einem
 Entsorgungsbetrieb sicher.
-18
-
-SR 814.600
-
-7
-
-916.441.22
-
 Art. 18
-
-Landwirtschaft
 
 Infrastruktur im Kanton
 
@@ -558,6 +592,11 @@ Art. 19
 Regionale Infrastruktur
 
 Die Kantone arbeiten zusammen und sorgen dafür, dass ihnen in ihrer Region mindestens zur Verfügung stehen:
+
+26
+
+8
+
 a.
 
 ein Entsorgungsbetrieb, um die gefährlichen tierischen Abfälle zu entsorgen,
@@ -566,27 +605,20 @@ für welche sie verantwortlich sind;
 b.
 
 eine Anlage, um tierische Abfälle entsprechend ihren Bedürfnissen verbrennen oder mit einem genehmigten Sterilisationsverfahren behandeln und nach
-der Technischen Verordnung vom 10. Dezember 199019 über Abfälle entsorgen zu können;
+der Technischen Verordnung vom 10. Dezember 199026 über Abfälle entsorgen zu können;
 
 c.
 
 die nötigen Standard-Grossbehälter (Container) für den Transport von verseuchten Tierkörpern und Transportfahrzeuge; je 8000 Grossvieheinheiten
 (GVE) ist eine Kapazität von einer Tonne erforderlich.
 
-Art. 20
+SR 814.600
 
-Sachplan für die Entsorgungsregionen
+Entsorgung tierischer Abfälle
 
-1 Der Bundesrat legt nach Anhören der Kantone die Regionen für die Entsorgung
+916.441.22
 
-tierischer Abfälle durch die Kantone in einem Sachplan fest.
-2 Das Eidgenössische Volkswirtschaftsdepartement kann auf Antrag eines Kantons
-
-und nach Anhören der Betroffenen kleinere Änderungen des Sachplans vornehmen.
-Es kann ferner mit Zustimmung der betroffenen Kantone den Einbezug von Grenzgebieten der Nachbarstaaten in die Entsorgungsregionen festlegen.
-3 Der Sachplan für Entsorgungsregionen wird als Anhang 5 zu dieser Verordnung
-
-veröffentlicht.
+Art. 2027
 Art. 21
 
 Ausfuhr von tierischen Abfällen
@@ -596,22 +628,10 @@ Ausfuhr von tierischen Abfällen
 land zu entsorgen, falls das Bestimmungsland die Einfuhr beschränkt oder verbietet.
 Vorbehalten bleiben Vereinbarungen über die grenzüberschreitende Entsorgung.
 2 Im übrigen richten sich Einfuhr, Durchfuhr oder Ausfuhr von tierischen Abfällen
-nach den Artikeln 51, 55, 61 und 77 der Verordnung vom 20. April 198820 über die
+nach den Artikeln 51, 55, 61 und 77 der Verordnung vom 20. April 198828 über die
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten.
 
-19
-20
-
-8
-
-SR 814.600
-SR 916.443.11
-
-Entsorgung tierischer Abfälle
-
 Art. 22
-
-916.441.22
 
 Kostentragung
 
@@ -627,13 +647,18 @@ administrativer Aufwand entsteht.
 5 Vorbehalten bleiben abweichende Regelungen auf kantonaler gesetzlicher Grund-
 
 lage.
-Art. 22a21
+Art. 22a29
 
 Abgeltung der Entsorgungskosten für Fleischabfälle
 
-An die Kosten, die sich aus der Pflicht zum Verbrennen nach Artikel 4a Absatz 1
+1 An die Kosten, die sich aus der Pflicht zum Verbrennen nach Artikel 4a Absatz 1
+
 ergeben, leistet der Bund im Rahmen der bewilligten Kredite eine Abgeltung von
 höchstens 75 Prozent der ausgewiesenen Kosten.
+2 Diese Kosten bestehen aus dem Ertragsausfall, der dadurch entsteht, dass die Pro-
+
+dukte, die in den Entsorgungsbetrieben aus den Fleischabfällen hergestellt werden,
+nicht mehr verkauft werden können, und aus den Kosten der Verbrennung.30
 Art. 23
 
 Entschädigung der Entsorgungsbetriebe durch die Kantone
@@ -645,6 +670,23 @@ nommenen tierischen Abfälle die effektiven, durch den Verwertungserlös nicht g
 
 tung eines Betriebs notwendig sind, dessen Bestand für die Entsorgungsaufgaben
 des Kantons unabdingbar ist. Die so begünstigten Entsorgungsbetriebe dürfen
+
+27
+28
+29
+30
+
+Aufgehoben durch Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+SR 916.443.11
+Eingefügt durch Ziff. II der V vom 20. Dez. 2000 (AS 2001 259).
+Eingefügt durch Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+
+9
+
+916.441.22
+
+Landwirtschaft
+
 Schlacht- und Lebensmittelbetriebe nicht günstiger entsorgen als Betriebe, die keine
 staatliche Unterstützung erhalten.
 3 Der Entsorgungsbetrieb muss dem Kanton:
@@ -671,16 +713,6 @@ Anordnungen
 
 Wird eine Seuche festgestellt, so bestimmt die Vollzugsbehörde des Kantons, wie
 die tierischen Abfälle entsorgt werden müssen, insbesondere:
-21
-
-Eingefügt durch Ziff. II der V vom 20. Dez. 2000 (AS 2001 259).
-
-9
-
-916.441.22
-
-Landwirtschaft
-
 a.
 
 in welchem Entsorgungsbetrieb die Tierkörper behandelt werden, falls mehrere Betriebe in Frage kommen;
@@ -693,7 +725,7 @@ Art. 25
 
 Koordination
 
-Wird eine Seuche festgestellt, kann das Bundesamt für Veterinärwesen (Bundesamt):
+Wird eine Seuche festgestellt, kann das Bundesamt:31
 a.
 
 anordnen, dass sämtliche tierischen Abfälle innerhalb der betreffenden Region behandelt werden müssen;
@@ -716,7 +748,18 @@ Art. 26
 Vollzug
 
 Die Kantone vollziehen diese Verordnung, soweit sie nichts anderes bestimmt.
+
+31
+
+10
+
+Fassung gemäss Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+
+Entsorgung tierischer Abfälle
+
 Art. 27
+
+916.441.22
 
 Bewilligungen und Aufsicht
 
@@ -738,21 +781,14 @@ Anlagen ab. Es hält dabei fest:
 2 Der Kanton erteilt die Betriebsbewilligung für Entsorgungsbetriebe und die übri-
 
 gen durch diese Verordnung vorgeschriebenen Bewilligungen.
-3 Der Kanton beaufsichtigt die Entsorgung tierischer Abfälle. Dabei kontrolliert er
+3 Der Kanton beaufsichtigt die Entsorgung tierischer Abfälle. Dabei überprüft er ins-
 
-jährlich die Betriebe, welche gefährliche tierische Abfälle behandeln oder verbrennen und überprüft die Wirkung der Hitzebehandlung nach Anhang 3.
+besondere die Betriebe, welche tierische Abfälle sammeln, befördern, zwischenlagern, behandeln oder verbrennen, nach den Vorschriften technischer Art des Bundesamtes.32
 4 Vorbehalten
 
 bleiben weitere, nicht die Tierseuchengesetzgebung betreffende,
 durch Bundesrecht oder kantonales Recht vorgeschriebene Bewilligungen.
-
-10
-
-Entsorgung tierischer Abfälle
-
 Art. 28
-
-916.441.22
 
 Mitwirkung des Bundesamtes
 
@@ -761,7 +797,7 @@ Art. 29
 
 Änderung und Aufhebung bisherigen Rechts
 
-1. Die Technische Verordnung vom 10. Dezember 199022 über Abfälle wird wie
+1. Die Technische Verordnung vom 10. Dezember 199033 über Abfälle wird wie
 folgt geändert:
 Art. 16 Abs. 2 Bst. g
 ...
@@ -769,24 +805,12 @@ Art. 30 zweiter Satz
 ...
 Art. 32 Abs. 2 Bst. d
 ...
-2. Die Eidgenössische Fleischschauverordnung vom 11. Oktober 195723 wird wie
-folgt geändert:
-Art. 113–116
-Aufgehoben
-3. Die Verordnung vom 13. April 198824 über die Höchstbestände in der Fleischund Eierproduktion wird wie folgt geändert:
-Art. 9
-...
 
-22
-23
+32
+33
 
-24
-
+Fassung gemäss Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
 SR 814.600. Die hiernach aufgeführte Änd. sind eingefügt in der genannten V.
-[AS 1957 919, 1964 63, 1970 160, 1985 43, 1987 820 Ziff. II 2, 1988 800 Art. 89
-Ziff. 3, 1989 1442, 1991 370 Anhang Ziff. 8, 1993 3373 Ziff. II 2, 1995 1666 Anhang 3
-Ziff. 1. AS 1997 1121 Ziff. III 1]
-[AS 1988 670, 1993 1598 Anhang 2 Ziff. 4]
 
 11
 
@@ -794,7 +818,14 @@ Ziff. 1. AS 1997 1121 Ziff. III 1]
 
 Landwirtschaft
 
-4. Die Tierseuchenverordnung vom 15. Dezember 196725 wird wie folgt geändert:
+2. Die Eidgenössische Fleischschauverordnung vom 11. Oktober 195734 wird wie
+folgt geändert:
+Art. 113–116
+Aufgehoben
+3. Die Verordnung vom 13. April 198835 über die Höchstbestände in der Fleischund Eierproduktion wird wie folgt geändert:
+Art. 9
+...
+4. Die Tierseuchenverordnung vom 15. Dezember 196736 wird wie folgt geändert:
 Art. 7 Ziff. 7.4
 ...
 Art. 21
@@ -803,10 +834,33 @@ Art. 22
 ...
 Art. 23
 Aufgehoben
-5. Die Verordnung vom 20. April 198826 über die Ein-, Durch- und Ausfuhr von
+5. Die Verordnung vom 20. April 198837 über die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten wird wie folgt geändert:
 Art. 23 Abs. 2
 ...
+
+34
+
+35
+36
+
+37
+
+12
+
+[AS 1957 919, 1964 63, 1970 160, 1985 43, 1987 820 Ziff. II 2, 1988 800 Art. 89
+Ziff. 3, 1989 1442, 1991 370 Anhang Ziff. 8, 1993 3373 Ziff. II 2, 1995 1666 Anhang 3
+Ziff. 1. AS 1997 1121 Ziff. III 1]
+[AS 1988 670, 1993 1598 Anhang 2 Ziff. 4]
+[AS 1967 2042, 1971 371, 1974 840, 1976 1136, 1977 1194 Art. 84 Abs. 1, 1978 325,
+1980 1064, 1982 1300, 1984 1039, 1985 1346, 1988 206 800 Art. 89 Ziff. 4, 1990 375,
+1991 370 Anhang Ziff. 22 1333, 1993 3373. AS 1995 3716 Art. 314 Ziff. 1]
+SR 916.443.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+Entsorgung tierischer Abfälle
+
+916.441.22
+
 Art. 24 Abs. 2 und 3 erster Satz
 ...
 Art. 51
@@ -817,23 +871,7 @@ Art. 55 Abs. 1
 ...
 Art. 77
 ...
-
-25
-
-26
-
-12
-
-[AS 1967 2042, 1971 371, 1974 840, 1976 1136, 1977 1194 Art. 84 Abs. 1, 1978 325,
-1980 1064, 1982 1300, 1984 1039, 1985 1346, 1988 206 800 Art. 89 Ziff. 4, 1990 375,
-1991 370 Anhang Ziff. 22 1333, 1993 3373. AS 1995 3716 Art. 314 Ziff. 1]
-SR 916.443.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Entsorgung tierischer Abfälle
-
-916.441.22
-
-6. Die Verordnung des Bundesamtes für Veterinärwesen vom 19. Mai 197627 über
+6. Die Verordnung des Bundesamtes für Veterinärwesen vom 19. Mai 197638 über
 Tierkörperbeseitigungs- und Sterilisationsanlagen (Technische Vorschriften) wird
 aufgehoben.
 Art. 30
@@ -863,7 +901,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 1993 in Kraft.
 
-27
+38
 
 [AS 1976 1454]
 
@@ -965,7 +1003,7 @@ und regelmässig desinfiziert werden.
 
 Landwirtschaft
 
-Anhang 2
+Anhang 239
 (Art. 8)
 
 Anforderungen an Plätze zum Vergraben von Tierkörpern
@@ -979,8 +1017,8 @@ Plätze zum Vergraben von Tierkörpern dürfen nicht in Grundwasserschutzzonen (
 
 1.2
 
-Sie dürfen nicht in Gebieten liegen, die überschwemmungs-, steinschlag-,
-rutsch- oder besonders erosionsgefährdet sind.
+Sie dürfen nicht in Gebieten mit vernässtem Boden liegen oder in Gebieten,
+die überschwemmungs-, steinschlag-, rutsch-, oder besonders erosionsgefährdet sind.
 
 1.3
 
@@ -992,82 +1030,32 @@ Schutzmassnahmen
 
 2.1
 
-Die Tierkörper müssen mit einer Erdschicht von mindestens 1,2 m Dicke
+Die vergrabenen Tierkörper müssen mindestens 2 m über dem Grundwasserspiegel liegen und mit einer Erdschicht von mindestens 1,2 m Dicke
 überdeckt werden.
 
 2.2
 
-Wenn grosse Mengen von Tierkörpern vergraben werden, muss der Platz
-während zweier Jahre eingezäunt werden und er darf nicht genutzt werden.
+Wenn grosse Mengen von Tierkörpern vergraben werden, muss der Standort
+in den übrigen vom Kanton nach Artikel 29 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 199840 bezeichneten Bereichen gewählt werden. Der Platz muss während zweier Jahre eingezäunt werden und darf nicht
+genutzt werden.
+
+39
+40
 
 16
+
+Bereinigt gemäss Anhang Ziff. 4 der V vom 28. März 2001 (AS 2001 1337).
+SR 814.201
 
 Entsorgung tierischer Abfälle
 
 916.441.22
 
-Anhang 328
-(Art. 5 und 13)
+Anhang 341
 
-Überwachung der Hitzebehandlung
-1
+41
 
-Kontrollen
-
-1.1
-
-Entsorgungsbetriebe, die gefährliche tierische Abfälle behandeln, müssen
-die Prozesstemperaturen bei der Hitzebehandlung mit einem Thermographen aufzeichnen.
-
-1.2
-
-Entsorgungsbetriebe, die gefährliche tierische Abfälle behandeln, müssen
-alle drei Monate selbst untersuchen, ob ihre Erzeugnisse den mikrobiologischen Anforderungen entsprechen.
-
-1.3
-
-Sofern tierische Abfälle zur Herstellung von Tierfutter bestimmt sind und
-eine Behandlung nach Artikel 5 Ziffer 1 vorgeschrieben ist, muss zudem alle
-drei Monate die Denaturierung des Proteins überprüft werden.
-
-1.4
-
-Der Kanton lässt überdies in regelmässigen Abständen mindestens viermal
-pro Jahr Stichproben amtlich erheben und untersuchen.
-
-1.5
-
-Das Bundesamt für Veterinärwesen erlässt Vorschriften technischer Art über
-die Entnahme und Untersuchung der Proben.
-
-2
-
-Anforderungen
-
-2.1
-
-Erzeugnisse aus tierischen Abfällen, die mit Hitze behandelt wurden, müssen vor der Abgabe aus dem Entsorgungsbetrieb folgende Anforderungen
-erfüllen:
-a. Salmonellen dürfen in fünf Probeeinheiten à je 25 g nicht nachweisbar
-sein;
-b. Enterobacteriaceen dürfen in fünf Probeeinheiten wie folgt vorkommen:
-aa. in höchstens zwei von ihnen zwischen 10 und 300 je g; und
-bb. in den übrigen weniger als 10 je g.
-
-2.2
-
-Erzeugnisse aus gefährlichen Abfällen müssen überdies unmittelbar nach
-Abschluss der Hitzebehandlung frei von krankheitserregenden, hitzebeständigen Bakteriensporen sein (1 g frei von Clostridium perfringens).
-
-2.3
-
-Der Nachweis, dass das Protein vollständig denaturiert ist (Ziffer 1.3), muss
-nach dem ELISA-Verfahren erbracht werden.
-
-28
-
-Fassung gemäss Anhang Ziff. 2 der V vom 15. März 1999, in Kraft seit 1. Juli 1999 (AS
-1999 1523).
+Aufgehoben durch Anhang Ziff. 4 der V vom 28 März 2001 (AS 2001 1337).
 
 17
 
@@ -1075,7 +1063,7 @@ Fassung gemäss Anhang Ziff. 2 der V vom 15. März 1999, in Kraft seit 1. Juli 1
 
 Landwirtschaft
 
-Anhang 429
+Anhang 442
 (Art. 10 Abs. 2)
 (Papierfarbe: violett)
 
@@ -1121,7 +1109,7 @@ Lebensmittelkontrolle (Bestimmungsort)
 Diese Bewilligung ist vom Empfänger während der Dauer eines Jahres
 aufzubewahren.
 
-29
+42
 
 18
 
