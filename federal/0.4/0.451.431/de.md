@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2003-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20030911/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20030911-de-pdf-a.pdf"
+version: "2003-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20031209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20031209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
 In Kraft getreten für die Schweiz am 11. September 2003
 
-(Stand am 27. Januar 2004)
+(Stand am 17. August 2004)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens vom 5. Juni 19923 über die biologische
@@ -1361,7 +1361,7 @@ Angaben über die biologische Vielfalt und die Ursprungszentren der voraussichtl
 
 Biologische Sicherheit - Prot.
 
-Geltungsbereich des Protokolls am 11. September 2003
+Geltungsbereich des Übereinkommens am 24. Mai 2004
 Vertragsstaaten
 
 Ratifikation
@@ -1369,216 +1369,216 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Ägypten
+Antigua und Barbuda
+Armenien
+Äthiopien
+Bahamas
+Bangladesch
 Barbados
 Belarus
+Belgien
+Belize
 Bhutan
 Bolivien
 Botsuana
+Brasilien
 Bulgarien
 Burkina Faso
 Dänemarka
+Deutschland
 Dschibuti
 Ecuador
+El Salvador
+Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
 Fidschi
 Frankreich
 Ghana
+Grenada
 Indien
+Iran
+Irland
+Italien
+Japan
+Jordanien
+Kambodscha
 Kamerun
 Kenia
+Kiribati
 Kolumbien
+Korea (Nord-)
 Kroatien
 Kuba
-Lesotho
-Liberia
-Luxemburg
-Malaysia
-Malediven
-Mali
-Marshallinseln
-Mauritius
-Mexiko
-Moldau
-Mongolei
-Mosambik
-Nauru
-Nicaragua
-Niederlande
-Nigeria
-Niue
-Nordkorea
-Norwegen
-Oman
-Österreich
 
+23. Dezember
+10. September
+30. April
+9. Oktober
+15. Januar
+5. Februar
 6. September
 26. August
+15. April
+12. Februar
 26. August
 22. April
 11. Juni
+24. November
 13. Oktober
 4. August
 27. August
+20. November
 8. April
 30. Januar
+26. September
+24. März
 
+2003
+2003
+2004 B
+2003
+2004
+2004
 2002 B
 2002 B
+2004
+2004 B
 2002 B
 2002
 2002
+2003 B
 2000
 2003
 2002
+2003
 2002 B
 2003
+2003
+2004
 
+22. März
+9. Dezember
+29. Juli
+7. Januar
+14. April
+5. Mai
+11. September
+11. September
+14. Juli
+12. Mai
 11. September
 11. September
 11. September
-11. September
-11. September
+22. Februar
 11. September
 2. November
 11. September
+18. Februar
 11. September
 11. September
+25. Dezember
+22. Juni
 
+2004
+2003
+2004
+2004
+2004
+2004
+2003
+2003
+2004
+2004
 2003
 2003
 2003
+2004
 2003
 2003
 2003
+2004
 2003
 2003
 2003
-2003
+2004
 
 27. August
 5. Juni
 7. April
 30. Mai
+5. Februar
 17. Januar
+20. November
+14. November
+24. März
+21. November
+11. November
+17. September
 20. Februar
 24. Januar
+20. April
 20. Mai
+29. Juli
 29. August
 17. September
-20. September
-15. Februar
-28. August
-9. September
-3. September
-28. August
-27. Januar
-11. April
-27. August
-4. März
-22. Juli
-21. Oktober
-12. November
-28. August
-8. Januar
-15. Juli
-8. Juli
-29. Juli
-10. Mai
-11. April
-27. August
 
 2002
 2001
 2003
 2003 B
+2004
 2003
 2003
-2002
 2003
-2002
-2002
-2001 B
-2002 B
-2002
-2003
-2002 B
-2002
+2004
 2003 B
-2002 B
-2002
 2003
-2003 A
-2002
-2001 B
-2002
-2002
-2003
-2002 B
-2003
-2001
 2003 B
+2003
+2002
+2004
+2003
+2003
+2002
 2002
 
 11. September
 11. September
 11. September
 11. September
+5. Mai
+11. September
+18. Februar
+12. Februar
+22. Juni
+19. Februar
+9. Februar
+16. Dezember
 11. September
 11. September
-11. September
-11. September
-11. September
-11. September
-11. September
-11. September
-11. September
-2. Dezember
-11. September
-11. September
-11. September
-11. September
-11. September
-11. September
-20. Oktober
-11. September
-11. September
-11. September
-11. September
-13. Oktober
+19. Juli
 11. September
 27. Oktober
 11. September
 11. September
-11. September
 
 2003
 2003
 2003
 2003
+2004
+2003
+2004
+2004
+2004
+2004
+2004
 2003
 2003
 2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
+2004
 2003
 2003
 2003
@@ -1595,102 +1595,320 @@ Natur- und Heimatschutz
 Ratifikation
 Beitritt (B)
 
+Lesotho
+20. September
+Lettland
+13. Februar
+Liberia
+15. Februar
+Litauen
+7. November
+Luxemburg
+28. August
+Madagaskar
+24. November
+Malaysia
+9. September
+Malediven
+3. September
+Mali
+28. August
+Marshallinseln
+27. Januar
+Mauritius
+11. April
+Mexiko
+27. August
+Moldau
+4. März
+Mongolei
+22. Juli
+Mosambik
+21. Oktober
+Nauru
+12. November
+Nicaragua
+28. August
+Niederlande
+8. Januar
+Nigeria
+15. Juli
+Niue
+8. Juli
+Norwegen
+10. Mai
+Oman
+11. April
+Österreich
+27. August
 Palau
 13. Juni
 Panama
 1. Mai
+Paraguay
+10. März
+Peru
+14. April
+Polen
+10. Dezember
 Rumänien
 30. Juni
+Sambia
+27. April
 Samoa
 30. Mai
 Schweden
 8. August
 Schweiz
 26. März
+Senegal
+8. Oktober
+Seychellen
+13. Mai
+Slowakei
+24. November
 Slowenien
 20. November
 Spanien
 16. Januar
-St. Vincent und die Grenadinen 27. August
+Sri Lanka
+28. April
 St. Kitts und Nevis
 23. Mai
+St. Vincent und die Grenadinen 27. August
+Syrien*
+1. April
+Tadschikistan
+12. Februar
 Tansania
 24. April
-Trinidad und Tobago
-5. Oktober
-Tschechische Republik
-8. Oktober
-Tunesien
-22. Januar
-Uganda
-30. November
-Ukraine
-6. Dezember
-Venezuela
-13. Mai
-*
-
-a
-
+Tonga
+18. September
 30
 
 In-Kraft-Treten
 
+2001 B
+2004 B
+2002 B
 2003
 2002
 2003
+2003
+2002 B
+2002
+2003 B
+2002 B
+2002
+2003
+2003 B
+2002
+2001 B
+2002
+2002
+2003
+2002 B
+2001
+2003 B
+2002
+2003
+2002
+2004
+2004
+2003
+2003
+2004 B
 2002
 2002
 2002
+2003
+2004
+2003
 2002
 2002
-2003 A
+2004
 2001 B
 2003 B
+2004 B
+2004 B
+2003 B
+2003 B
+
+11. September
+13. Mai
+11. September
+5. Februar
+11. September
+22. Februar
+2. Dezember
+11. September
+11. September
+11. September
+11. September
+11. September
+11. September
+20. Oktober
+11. September
+11. September
+11. September
+11. September
+13. Oktober
+11. September
+11. September
+11. September
+11. September
+11. September
+11. September
+8. Juni
+13. Juli
+9. März
+28. September
+25. Juli
+11. September
+11. September
+11. September
+6. Januar
+11. August
+22. Februar
+11. September
+11. September
+26. Juli
+11. September
+25. November
+30. Juni
+12. Mai
+11. September
+17. Dezember
+
+2003
+2004
+2003
+2004
+2003
+2004
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2003
+2004
+2004
+2004
+2003
+2004
+2003
+2003
+2003
+2004
+2004
+2004
+2003
+2003
+2004
+2003
+2003
+2004
+2004
+2003
+2003
+
+0.451.431
+
+Biologische Sicherheit - Prot.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Uganda
+Ukraine
+Ungarn
+Venezuela
+Vereinigtes Königreich
+Vietnam
+Zypern
+
+5. Oktober
+8. Oktober
+22. Januar
+24. Oktober
+30. November
+6. Dezember
+13. Januar
+13. Mai
+19. November
+21. Januar
+5. Dezember
+
+In-Kraft-Treten
+
 2000 B
 2001
 2003
+2003
 2001
 2002 B
+2004
 2002
+2003
+2004 B
+2003 B
 
 11. September
 11. September
-28. September
+11. September
+24. Januar
 11. September
 11. September
+12. April
 11. September
-11. September
-11. September
-25. November
-11. September
-11. September
-11. September
-11. September
-11. September
-11. September
-11. September
-11. September
+17. Februar
+20. April
+4. März
 
 2003
 2003
 2003
+2004
 2003
 2003
+2004
 2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
-2003
+2004
+2004
+2004
 
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Protokoll gilt nicht für die Färöer- Inseln und Grönland.
+*
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
+der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Protokoll gilt nicht für die Färöer-Inseln und Grönland.
+
+31
+
+0.451.431
+
+32
+
+Natur- und Heimatschutz
