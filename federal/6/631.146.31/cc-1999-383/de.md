@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030701-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 22. Juli 2003)
+vom 20. September 1999 (Stand am 19. August 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -220,7 +220,8 @@ Ziff. I der V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 200
 13. Sept. 2002 (AS 2002 3000), vom 30. Sept. 2002 (AS 2002 3173), vom 30. Okt. 2002
 (AS 2002 3479), vom 31. Dez. 2002 (AS 2003 135), vom 28. Febr. 2003 (AS 2003 467),
 vom 9. Mai 2003 (AS 2003 1194), vom 30. Mai 2003 (AS 2003 1559), vom 5. Juni 2003
-(AS 2003 1636) und vom 30. Juni 2003 (AS 2003 2178).
+(AS 2003 1636), vom 30. Juni 2003 (AS 2003 2178) und vom 29. Juli 2003 (AS 2003
+2573).
 
 3
 
@@ -572,7 +573,7 @@ brutto
 6.—
 1.50
 8.—
-13.50
+12.00
 12.50
 —.60
 40.—
@@ -1790,24 +1791,6 @@ zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
 
-70.—
-
-zur Herstellung von Verpackungsfolien
-zur Herstellung von
-Faserzement
-
-–.10
-
-zur Herstellung von
-fotografischen Filmen,
-auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten
-oder beschichteten Folien zum Bedrucken oder
-Beschriften
-zum Gerben
-
-10.—
-
 30 10
 30 10 Weizenmalzkleie, aromatisiert
 2309.
@@ -1855,6 +1838,8 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+70.—
+
 frei
 
 1.50
@@ -1862,6 +1847,22 @@ frei
 1.—
 
 —.03
+
+zur Herstellung von Verpackungsfolien
+zur Herstellung von
+Faserzement
+
+–.10
+
+zur Herstellung von
+fotografischen Filmen,
+auch lediglich Auftragen einer Haftschicht
+für die lichtempfindliche Emulsion; Herstellung von antistatisierten
+oder beschichteten Folien zum Bedrucken oder
+Beschriften
+zum Gerben
+
+10.—
 
 3.80
 
