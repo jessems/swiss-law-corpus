@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20021001-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.121.10
 Verordnung
 über die Ein- und Ausfuhr von Gemüse,
 Obst und Gartenbauerzeugnissen
-
-916.121.10
-
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 6. August 2002)
+vom 7. Dezember 1998 (Stand am 21. Januar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -1063,64 +1061,68 @@ EG-Normen im Bereich frisches Gemüse und frisches Obst
 
 Frisches Gemüse und frisches Obst
 0702.0010/0099
+
 Verordnung (EG) Nr. 790/2000 der Kommission vom
 14. April 2000 zur Festlegung der Vermarktungsnorm für
-Tomaten/Paradeiser (ABl. L 95 15.04.00 S. 24)
+Tomaten/Paradeiser (ABl. L 95 15.04.00 S. 24).
 Zuletzt geändert durch die Verordnung Nr. 717/2001
-(ABl. L 100 11.04.2001 S. 11)
+(ABl. L 100 11.04.01 S. 11)
+
 0703.1020/1079
+
 Verordnung (EG) Nr. 1508/2001 der Kommission vom
-24. Juli 2001 zur Festlegung der Vermarktungsnorm für Zwiebeln und
-zur Änderung der Verordnung (EWG)
+24. Juli 2001 zur Festlegung der Vermarktungsnorm für
+Zwiebeln und zur Änderung der Verordnung (EWG)
 Nr. 2213/83 (ABl. L 200 25.07.01 S. 14)
+
 0703.2000
+
 Verordnung (EG) Nr. 2288/97 der Kommission vom
-18. November 1997 zur Festsetzung der Vermarktungsnorm für
-Knoblauch (ABl. L 315 19.11.97 S. 3)
+18. November 1997 zur Festsetzung der Vermarktungsnorm
+für Knoblauch (ABl. L 315 19.11.97 S. 3)
+
 0703.9010/9029
+
 Verordnung (EG) Nr. 2396/2001 der Kommission vom
-7. Dezember 2001 zur Festlegung der Vermarktungsnorm für
-Porree/Lauch (ABl. L 325 08.12.01 S. 11)
-0704.1010/1099 und Verordnung (EG) Nr. 963/98 der Kommission vom
+7. Dezember 2001 zur Festlegung der Vermarktungsnorm
+für Porree/Lauch (ABl. L 325 08.12.01 S. 11)
+
+0704.1010/1099 und
 0709.1010/1019
-7. Mai 1998 zur Festlegung der Vermarktungsnormen für Blumenkohl/Karfiol und Artischocken
-(ABl. L 135 08.05.98 S. 18)
+
+Verordnung (EG) Nr. 963/98 der Kommission vom
+7. Mai 1998 zur Festlegung der Vermarktungsnormen für
+Blumenkohl/Karfiol und Artischocken
+(ABl. L 135 08.05.98 S. 18).
 Zuletzt geändert durch die Verordnung Nr. 1135/2001
 (ABl. L 154 09.06.01 S. 9)
-0704.9011/9049 und Verordnung (EWG) Nr. 1591/87 der Kommission vom
-0704.2010/2019 und 5. Juni 1987 zur Festsetzung von Qualitätsnormen für Kopfkohl,
-0709.4010/4099 und Rosenkohl, Bleichsellerie, Spinat und Pflaumen
+
+0704.9011/9049 und
+0704.2010/2019 und
+0709.4010/4099 und
 0709.7010/7019
-(ABl. L 146 06.06.87 S. 36)
+
+Verordnung (EWG) Nr. 1591/87 der Kommission vom
+5. Juni 1987 zur Festsetzung von Qualitätsnormen für
+Kopfkohl, Rosenkohl, Bleichsellerie und Spinat
+(ABl. L 146 06.06.87 S. 36).
 Zuletzt geändert durch die Verordnung Nr. 1135/2001
 (ABl. L 154 09.06.01 S. 9)
-0705.1111/1999 und Verordnung (EG) Nr. 1543/2001 der Kommission vom
+
+0705.1111/1999 und
 0705.2910/2929
+
+Verordnung (EG) Nr. 1543/2001 der Kommission vom
 27. Juli 2001 zur Festlegung der Vermarktungsnorm für
 Salate, krause Endivie und Eskariol
 (ABl. L 203 28.07.01 S. 9)
-0705.2110/2119
-Verordnung (EWG) Nr. 2213/83 der Kommission vom
-28. Juli 1983 zur Festsetzung von Qualitätsnormen für Zwiebeln und
-Chicorée (ABl. L 213 04.08.83 S. 13)
-Zuletzt geändert durch die Verordnung Nr. 1508/2001
-(ABl. L 200 25.07.01 S. 14)
-0706.1010/1029
-Verordnung (EG) Nr. 730/1999 der Kommission vom
-7. April 1999 zur Festsetzung der Vermarktungsnorm für
-Möhren/Karotten (ABl. L 93 08.04.99 S. 14)
-0707.0010/0049
-Verordnung (EWG) Nr. 1677/88 der Kommission vom
-15. Juni 1988 zur Festsetzung von Qualitätsnormen für
-Gurken (ABl. L 150 16.06.88 S. 21)
-Zuletzt geändert durch die Verordnung Nr. 888/97
-(ABl. L 126 17.05.97 S. 11)
+
 28
 
 16
 
-Fassung gemäss Ziff. II der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
+Fassung gemäss Ziff. I der V des BLW vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 147).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
@@ -1131,80 +1133,77 @@ Tarifnummer
 
 EG-Normen im Bereich frisches Gemüse und frisches Obst
 
+0705.2110/2119
+
+Verordnung (EWG) Nr. 2213/83 der Kommission vom
+28. Juli 1983 zur Festsetzung von Qualitätsnormen für
+Chicorée (ABl. L 213 04.08.83 S. 13).
+Zuletzt geändert durch die Verordnung Nr. 1508/2001
+(ABl. L 200 25.07.01 S. 14)
+
+0706.1010/1029
+
+Verordnung (EG) Nr. 730/1999 der Kommission vom
+7. April 1999 zur Festsetzung der Vermarktungsnorm für
+Möhren/Karotten (ABl. L 93 08.04.99 S. 14)
+
+0707.0010/0049
+
+Verordnung (EWG) Nr. 1677/88 der Kommission vom
+15. Juni 1988 zur Festsetzung von Qualitätsnormen für
+Gurken (ABl. L 150 16.06.88 S. 21).
+Zuletzt geändert durch die Verordnung Nr. 888/97
+(ABl. L 126 17.05.97 S. 11)
+
 0708.1010/1029
 
 Verordnung (EG) Nr. 2561/1999 der Kommission vom
-3. Dezember 1999 zur Festlegung der Vermarktungsnorm für Erbsen
-(ABl. L 310 04.12.99 S. 7)
+3. Dezember 1999 zur Festlegung der Vermarktungsnorm
+für Erbsen (ABl. L 310 04.12.99 S. 7).
 Zuletzt geändert durch die Verordnung Nr. 532/2001
 (ABl. L 79 17.03.01 S. 21)
+
+0708.2021/2099
+
 Verordnung (EG) Nr. 912/2001 der Kommission vom
 10. Mai 2001 zur Festlegung der Vermarktungsnorm für
 Bohnen/Fisolen (ABl. L 129 11.05.01 S. 4)
-Verordnung (EG) Nr. 2377/1999 der Kommission vom
-9. November 1999 zur Festsetzung der Vermarktungsnorm für
-Spargel (ABl. L 287 10.11.99 S. 6)
-Verordnung (EWG) Nr. 1292/81 der Kommission vom
-12. Mai 1981 zur Festsetzung von Qualitätsnormen für Lauch,
-Auberginen und Zucchini
-(ABl. L 129 15.05.81 S. 38)
-Zuletzt geändert durch die Verordnung Nr. 1135/2001
-(ABl. L 154 09.06.01 S. 9)
-Verordnung (EG) Nr. 1455/1999 der Kommission vom
-1. Juli 1999 zur Festsetzung der Vermarktungsnorm für
-Gemüsepaprika (ABl. L 167 02.07.99 S. 22)
-Zuletzt geändert durch die Verordnung Nr. 2706/2000
-(ABl. L 311 12.12.00 S. 35)
-Verordnung (EG) Nr. 175/2001 der Kommission vom
-26. Januar 2001 zur Festlegung der Vermarktungsnorm für Walnüsse
-in der Schale (ABl. L 26 27.01.01 S. 24)
-Verordnung (EG) Nr. 831/97 der Kommission vom
-7. Mai 1997 zur Festsetzung der Vermarktungsnormen für Avocados
-(ABl. L 119 08.05.97 S. 13)
-Zuletzt geändert durch die Verordnung Nr. 1167/99
-(ABl. L 141 04.06.99 S. 4)
-Verordnung (EG) Nr. 2789/1999 der Kommission vom
-22. Dezember 1999 zur Festsetzung der Vermarktungsnorm für
-Tafeltrauben (ABl. L 336 29.12.99 S. 13)
-Zuletzt geändert durch die Verordnung Nr. 716/2001
-(ABl. L 100 11.04.01 S. 9)
-Verordnung (EG) Nr. 1093/97 der Kommission vom
-16. Juni 1997 zur Festsetzung der Vermarktungsnormen für Melonen
-und Wassermelonen (ABl. L 158 17.06.97 S. 21)
-Zuletzt geändert durch die Verordnung Nr. 1615/2001
-(ABl. L 214 08.08.01 S. 21)
-Verordnung (EG) Nr. 1615/2001 der Kommission vom
-7. August 2001 zur Festlegung der Vermarktungsnorm für Melonen
-und zur Änderung der Verordnung (EG)
-Nr. 1093/97 (ABl. L 214 08.08.01 S. 21)
-Verordnung (EG) Nr. 1619/2001 der Kommission vom
-6. August 2001 zur Festlegung der Vermarktungsnorm für Äpfel und
-Birnen und zur Änderung der Verordnung (EWG) Nr. 920/89
-(ABl. L 215 09.08.01 S. 3)
-Verordnung (EG) Nr. 851/2000 der Kommission vom
-27. April 2000 zur Festlegung der Vermarktungsnorm für
-Aprikosen/Marillen (ABl. L 103 28.04.00 S. 22)
 
-0708.2021/2099
 0709.2010/2090
+
+Verordnung (EG) Nr. 2377/1999 der Kommission vom
+9. November 1999 zur Festsetzung der Vermarktungsnorm
+für Spargel (ABl. L 287 10.11.99 S. 6)
+
 0709.3010/3019 und
 0709.9050/9059
 
+Verordnung (EWG) Nr. 1292/81 der Kommission vom
+12. Mai 1981 zur Festsetzung von Qualitätsnormen für
+Lauch, Auberginen und Zucchini
+(ABl. L 129 15.05.81 S. 38).
+Zuletzt geändert durch die Verordnung Nr. 1135/2001
+(ABl. L 154 09.06.01 S. 9)
+
+0709.5100
+
+Verordnung (EG) Nr. 982/2002 der Kommission vom
+7. Juni 2002 zur Festlegung der Vermarktungsnorm für
+Kulturchampignons (ABl. L 150 08.06.02 S. 45)
+
 0709.6011/6012
 
-0802.3190
-0804.4000
+Verordnung (EG) Nr. 1455/1999 der Kommission vom
+1. Juli 1999 zur Festsetzung der Vermarktungsnorm für
+Gemüsepaprika (ABl. L 167 02.07.99 S. 22).
+Zuletzt geändert durch die Verordnung Nr. 2706/2000
+(ABl. L 311 12.12.00 S. 35)
 
-0806.1011/1012
+0802.2190
 
-0807.1100
-
-0807.1900
-
-0808.1021/1039 und
-0808.2021/2039
-0809.1011/1099
-
+Verordnung (EG) Nr. 1284/2002 der Kommission vom
+15. Juli 2002 zur Festlegung der Vermarktungsnorm für
+Haselnüsse in der Schale (ABl. L 187 16.07.02 S. 14)
 17
 
 916.121.10
@@ -1216,31 +1215,109 @@ Tarifnummer
 
 EG-Normen im Bereich frisches Gemüse und frisches Obst
 
-0809.2010/2019 und
-0810.1010/1019
+0802.3190
+
+Verordnung (EG) Nr. 175/2001 der Kommission vom
+26. Januar 2001 zur Festlegung der Vermarktungsnorm für
+Walnüsse in der Schale (ABl. L 26 27.01.01 S. 24)
+
+0804.4000
+
+Verordnung (EG) Nr. 831/97 der Kommission vom
+7. Mai 1997 zur Festsetzung der Vermarktungsnormen für
+Avocados (ABl. L 119 08.05.97 S. 13).
+Zuletzt geändert durch die Verordnung Nr. 1167/99
+(ABl. L 141 04.06.99 S. 4)
+
+0806.1011/1012
+
+Verordnung (EG) Nr. 2789/1999 der Kommission vom
+22. Dezember 1999 zur Festsetzung der Vermarktungsnorm
+für Tafeltrauben (ABl. L 336 29.12.99 S. 13).
+Zuletzt geändert durch die Verordnung Nr. 716/2001
+(ABl. L 100 11.04.01 S. 9)
+
+0807.1100
+
+Verordnung (EG) Nr. 1093/97 der Kommission vom
+16. Juni 1997 zur Festsetzung der Vermarktungsnormen für
+Wassermelonen (ABl. L 158 17.06.97 S. 21).
+Zuletzt geändert durch die Verordnung Nr. 1615/2001
+(ABl. L 214 08.08.01 S. 21)
+
+0807.1900
+
+Verordnung (EG) Nr. 1615/2001 der Kommission vom
+7. August 2001 zur Festlegung der Vermarktungsnorm für
+Melonen und zur Änderung der Verordnung (EG)
+Nr. 1093/97 (ABl. L 214 08.08.01 S. 21)
+
+0808.1021/1039 und
+0808.2021/2039
+
+Verordnung (EG) Nr. 1619/2001 der Kommission vom
+6. August 2001 zur Festlegung der Vermarktungsnorm für
+Äpfel und Birnen und zur Änderung der Verordnung (EWG)
+Nr. 920/89 (ABl. L 215 09.08.01 S. 3)
+
+0809.1011/1099
+
+Verordnung (EG) Nr. 851/2000 der Kommission vom
+27. April 2000 zur Festlegung der Vermarktungsnorm für
+Aprikosen/Marillen (ABl. L 103 28.04.00 S. 22)
+
+0809.2010/2019
 
 Verordnung (EWG) Nr. 899/87 der Kommission vom
-30. März 1987 zur Festsetzung von Qualitätsnormen für
-Kirschen und Erdbeeren (ABl. L 88 31.03.87 S. 17)
-Zuletzt geändert durch die Verordnung Nr. 888/97
-(ABl. L 126 17.05.97 S. 11)
-Verordnung (EG) Nr. 2335/1999 der Kommission vom
-3. November 1999 zur Festsetzung der Vermarktungsnorm für
-Pfirsiche und Nektarinen (ABl. L 281 04.11.99 S. 11)
-Verordnung (EG) Nr. 1168/1999 der Kommission vom
-3. Juni 1999 zur Festsetzung der Vermarktungsnorm für Pflaumen
-(ABl. L 141 04.06.99 S. 5)
-Zuletzt geändert durch die Verordnung Nr. 848/2000
-(ABl. L 103 28.04.00 S. 9)
-Verordnung (EWG) Nr. 410/90 der Kommission vom
-16. Februar 1990 zur Festsetzung der Qualitätsnormen für Kiwis
-(ABl. L 43 17.02.90 S. 22)
-Zuletzt geändert durch die Verordnung Nr. 888/97
-(ABl. L 126 17.05.97 S. 11)
+30. März 1987 zur Festlegung der Qualitätsnorm für
+Kirschen (ABl. L 88 31.03.87 S. 17).
+Zuletzt geändert durch die Verordnung Nr. 843/2002
+(ABl. L 134 22.05.02 S. 24)
 
 0809.3010/3020
+
+Verordnung (EG) Nr. 2335/1999 der Kommission vom
+3. November 1999 zur Festsetzung der Vermarktungsnorm
+für Pfirsiche und Nektarinen (ABl. L 281 04.11.99 S. 11)
+
+18
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+916.121.10
+
+Marktordnung
+Tarifnummer
+
+EG-Normen im Bereich frisches Gemüse und frisches Obst
+
 0809.4012/4094
+
+Verordnung (EG) Nr. 1168/1999 der Kommission vom
+3. Juni 1999 zur Festsetzung der Vermarktungsnorm für
+Pflaumen (ABl. L 141 04.06.99 S. 5).
+Zuletzt geändert durch die Verordnung Nr. 848/2000
+(ABl. L 103 28.04.00 S. 9)
+
+0810.1010/1019
+
+Verordnung (EG) Nr. 843/2002 der Kommission vom
+21. Mai 2002 zur Festlegung der Vermarktungsnorm für
+Erdbeeren und zur Änderung der Verordnung (EWG)
+Nr. 899/87 (ABl. L 134 22.05.02 S. 24)
 
 0810.5000
 
-18
+Verordnung (EWG) Nr. 410/90 der Kommission vom
+16. Februar 1990 zur Festsetzung der Qualitätsnormen für
+Kiwis (ABl. L 43 17.02.90 S. 22).
+Zuletzt geändert durch die Verordnung Nr. 888/97
+(ABl. L 126 17.05.97 S. 11)
+
+19
+
+916.121.10
+
+20
+
+Landwirtschaft
