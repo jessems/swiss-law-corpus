@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Verordnung vom 8. März 2002 über die Ein- und Ausfuhr von Käse zwischen der Schweiz und der Europäischen Gemeinschaft (Verordnung über den Käsehandel mit der EG)"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20020601-de-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20030601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Ein- und Ausfuhr von Käse
 zwischen der Schweiz und der Europäischen Gemeinschaft
 (Verordnung über den Käsehandel mit der EG)
-vom 8. März 2002 (Stand am 14. Mai 2002)
+vom 8. März 2002 (Stand am 13. Mai 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -320,7 +320,7 @@ Caciotta Casalpiano
 
 Schweizerischer Zolltarif
 
-Anhang 2
+Anhang 211
 (Art. 2 Abs. 1, Art. 3 Abs. 1)
 
 Verzeichnis der Käse mit Zollansatz Null,
@@ -339,7 +339,7 @@ Zollansatz
 
 ex 0406. 10 90 Mozzarella
 
-500 t
+700 t
 
 frei
 
@@ -352,7 +352,7 @@ weder gerieben noch in Pulverform
 ex 0406. 90 19 Weichkäse
 (anderer als in Anhang 1 erwähnt)
 
-1000 t
+3300 t
 
 frei
 
@@ -363,7 +363,7 @@ frei
 ex 0406. 90 91 Käse zum Schmelzen
 gemäss Beschreibung in Anhang 5
 
-5000 t11 frei
+5000 t12 frei
 
 122
 
@@ -385,7 +385,9 @@ in Anhang 5 und als Provolone)
 frei
 
 11
+12
 
+Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2003 (AS 2003 1020).
 inkl. Fontalkontingent gemäss Agrareinfuhrverordnung vom 7. Dez. 1998, Anhang 4,
 Marktordnung Milchprodukte, Zollkontingent Nr. 07.5 (SR 916.01)
 
@@ -1048,11 +1050,8 @@ Zolltarifnummer
 
 ex 0406.10 20
 
-Für diesen Käse gilt der vereinbarte Zollansatz nur dann, wenn die Laibe oder
-Stücke in einer wässrigen Flüssigkeit haltbar gemacht und vakuumverpackt sind.
-Der Anteil der Konservierungsflüssigkeit am Gesamtgewicht, einschliesslich der
-Käselaibe oder -stücke, der Flüssigkeit und der unmittelbaren Verpackung, muss
-mindestens 25 % betragen.
+Für diesen Käse gilt der vereinbarte Zollansatz nur dann, wenn die Laibe oder Stükke in einer wässrigen Flüssigkeit haltbar gemacht und vakuumverpackt sind. Der
+Anteil der Konservierungsflüssigkeit am Gesamtgewicht, einschliesslich der Käselaibe oder -stücke, der Flüssigkeit und der unmittelbaren Verpackung, muss mindestens 25 % betragen.
 
 13
 
