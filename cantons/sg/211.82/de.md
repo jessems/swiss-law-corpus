@@ -1,0 +1,176 @@
+---
+jurisdiction: "SG"
+number: "211.82"
+title: "Interkantonale Fachschulvereinbarung"
+lang: "de"
+version: "2002-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/211.82/versions/1437/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/14255"
+format: "lexwork"
+---
+
+211.82
+
+Interkantonale Fachschulvereinbarung
+
+(FSV)
+
+vom 27.08.1998 (Stand 01.08.2002)
+
+[^1]
+
+# (1.) I. Allgemeine Bestimmungen
+
+###### Art. 1 Zweck, Geltungsbereich
+
+<sup>1</sup> Die Vereinbarung regelt für den Bereich der tertiären Fachschulen (exkl. Universitäten und Fachhochschulen):
+
+- a) den interkantonalen Zugang,
+- b) die Stellung der Studierenden und
+- c) die Abgeltung, welche die Wohnsitzkantone der Studierenden den Trägern der Fachschulen leisten.
+
+<sup>2</sup> Interkantonale Vereinbarungen, welche die Mitträgerschaft oder Mitfinanzierung von Fachschulen oder höhere als die in dieser Vereinbarung vorgesehenen Abgeltungen für den Fachschulbesuch regeln, gehen dieser Vereinbarung vor.
+
+###### Art. 2 Liste der Schulen und der zahlenden Kantone
+
+<sup>1</sup> Die Vereinbarungskantone halten in einer Liste fest:
+
+- a) welche Schulen und Studiengänge sie als Standortkanton für den interkantonalen Zugang anbieten,
+- b) welche Beiträge für den Studienbesuch vom Wohnsitzkanton der ausserkantonalen Studierenden zu entrichten sind und
+- c) von welchen Angeboten sie als Wohnsitzkanton von Studierenden Gebrauch machen.
+
+<sup>2</sup> Die Liste wird als Anhang[^2] zu dieser Vereinbarung geführt.
+
+###### Art. 3 Wohnsitzkanton
+
+<sup>1</sup> Als Wohnsitzkanton von Studierenden gilt:
+
+- a) der Heimatkanton für Schweizerinnen und Schweizer, deren Eltern im Ausland wohnen oder die elternlos im Ausland wohnen; bei mehreren Heimatkantonen gilt das zuletzt erworbene Bürgerrecht,
+- b) der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt Buchstabe d,
+- c) der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen und Ausländer, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt Buchstabe d, und
+- d) der Kanton, in dem mündige Studierende mindestens zwei Jahre ununterbrochen gewohnt haben und, ohne gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten auch die Führung eines Familienhaushaltes und das Leisten von Militärdienst,
+- e) in allen übrigen Fällen der Kanton, in dem sich bei Studienbeginn der zivilrechtliche Wohnsitz der Eltern befindet bzw. der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
+
+# (2.) II. Beiträge
+
+###### Art. 4 Festsetzung der Beiträge
+
+<sup>1</sup> Die Abgeltungen werden als Beiträge pro Studierende und pro Semester festgelegt. Sie beziehen sich auf Vollzeitausbildungen (mindestens 18 Jahreswochenstunden) oder auf Teilzeitausbildungen.
+
+<sup>2</sup> Die Standortkantone legen die Beiträge für die von ihnen angebotenen Schulen und Studiengänge fest.
+
+<sup>3</sup> Dabei gelten folgende Grundsätze:
+
+- a) Für die Ermittlung der Beitragshöhe ist von den durchschnittlichen Ausbildungskosten auszugehen. Massgeblich sind dabei die Betriebskosten, abzüglich der individuellen Studiengebühren, der Infrastrukturkosten und allfälliger Bundesbeiträge;
+- b) die Beitragshöhe soll höchstens drei Viertel der durchschnittlichen Ausbildungskosten abdecken;
+- c) die Beitragshöhe für ausserkantonale Studierende darf nicht höher sein als für Studierende mit Wohnsitz im Kanton.
+
+<sup>4</sup> Eine vom Vorstand der EDK eingesetzte Arbeitsgruppe von fünf Mitgliedern überprüft auf Verlangen eines Vereinbarungspartners die Beitragshöhe und gibt eine Empfehlung ab. Die Standortkantone sind gehalten, auf Verlangen der Arbeitsgruppe die Beitragshöhe zu belegen und zu begründen. Die Kosten dieser Abklärungen werden auf die Parteien aufgeteilt.
+
+###### Art. 5 Modalitäten
+
+<sup>1</sup> Die Beiträge werden in die Liste nach Artikel 2 eingetragen.
+
+<sup>2</sup> Sie gelten jeweils für eine Periode von zwei Jahren bzw. für den Rest der Beitragsperiode (Artikel 16 Absatz 2).
+
+# (3.) III. Studierende
+
+###### Art. 6 Behandlung von Studierenden aus Vereinbarungskantonen
+
+<sup>1</sup> Die Standortkantone bzw. die von ihnen angebotenen Schulen gewähren den Studierenden, deren Schulbesuch dieser Vereinbarung untersteht, die gleiche Rechtsstellung wie den eigenen Studierenden.
+
+###### Art. 7 Behandlung von Studierenden aus Nichtvereinbarungskantonen
+
+<sup>1</sup> Studierende sowie Studienanwärterinnen und -anwärter aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind, haben keinen Anspruch auf Gleichbehandlung. Sie können zu einem Studiengang zugelassen werden, wenn die Studierenden aus den Vereinbarungskantonen Aufnahme gefunden haben.
+
+<sup>2</sup> Studierenden aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind, wird nebst den Studiengebühren eine Gebühr auferlegt, welche mindestens der Abgeltung nach Artikel 4 entspricht.
+
+###### Art. 8 Studiengebühren
+
+<sup>1</sup> Die Schulen können von den Studierenden angemessene Studiengebühren erheben.
+
+<sup>2</sup> Die Studiengebühren pro Studiengang müssen für alle Studierenden, deren Schulbesuch unter diese Vereinbarung fällt, eingeschlossen diejenigen des Standortkantons, gleich sein.
+
+# (4.) IV. Vollzug
+
+###### Art. 9 Beitragsverfahren
+
+<sup>1</sup> Der Standortkanton bezeichnet für jede Schule die Zahlstelle.
+
+###### Art. 10 Geschäftsstelle und Arbeitsgruppe
+
+<sup>1</sup> Das Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) ist Geschäftsstelle dieser Vereinbarung. Ihr obliegen insbesondere folgende Aufgaben:
+
+- a) Information der Vereinbarungskantone,
+- b) Koordination und
+- c) Regelung von Verfahrensfragen.
+
+<sup>2</sup> Für die Beratung der Geschäftsstelle sowie für die Erarbeitung von Empfehlungen gemäss Artikel 4 Absatz 4 setzt der Vorstand der EDK eine Arbeitsgruppe von fünf Mitgliedern ein. Diese setzt sich zusammen aus je einer Vertreterin oder einem Vertreter der vier EDK-Regionen sowie einer Vertreterin oder einem Vertreter der Finanzdirektorenkonferenz (FDK).
+
+###### Art. 11 Ermittlung der Studierendenzahl
+
+<sup>1</sup> Jede Schule erstellt zu Beginn eines Semesters eine Namensliste der Studierenden je Studiengang zuhanden des zahlungspflichtigen Kantons. Diese enthält den Wohnsitzkanton gemäss Artikel 3 und führt die Studierenden des Vollzeit- bzw. berufsbegleitenden Studiums getrennt auf.
+
+###### Art. 12 Vollzugskosten
+
+<sup>1</sup> Die Kosten der Geschäftsstelle für den Vollzug dieser Vereinbarung sind durch die Vereinbarungskantone nach Massgabe der Bevölkerungszahl zu tragen. Sie werden ihnen jährlich in Rechnung gestellt. Für besondere Abklärungen, die sich nur auf einzelne Kantone und Schulen beziehen, können die Kosten auf die betroffenen Kantone abgewälzt werden.
+
+# (5.) V. Rechtspflege
+
+###### Art. 13 Schiedsinstanz
+
+<sup>1</sup> Für allfällige, sich aus der Anwendung oder Auslegung dieser Vereinbarung ergebende Streitigkeiten zwischen den Vereinbarungskantonen wird ein Schiedsgericht eingesetzt.
+
+<sup>2</sup> Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die Parteien bestimmt werden. Können sich die Parteien nicht einigen, so wird das Schiedsgericht durch den Vorstand der EDK bestimmt.
+
+<sup>3</sup> Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969 (SR 279) finden Anwendung.
+
+<sup>4</sup> Das Schiedsgericht entscheidet endgültig.
+
+# (6.) VI. Übergangs- und Schlussbestimmungen
+
+###### Art. 14 Beitritt
+
+<sup>1</sup> Der Beitritt zu dieser Vereinbarung ist dem Generalsekretariat der EDK mitzuteilen. Mit dem Beitritt verpflichten sich die Kantone, die für den Vollzug dieser Vereinbarung notwendigen Daten in vorgeschriebener Weise zur Verfügung zu stellen.
+
+###### Art. 15 In-Kraft-Treten
+
+<sup>1</sup> Diese Vereinbarung tritt in Kraft, wenn mindestens fünfzehn Kantone den Beitritt erklärt haben, frühestens aber auf den Beginn des Studienjahres 1999/2000.[^3]
+
+<sup>2</sup> Auf den Zeitpunkt des In-Kraft-Tretens wird die Interregionale Vereinbarung über Beiträge an Fachschulen im tertiären Bereich vom 17. September 1992 durch Beschluss der an dieser Vereinbarung beteiligten Kantone aufgehoben.
+
+###### Art. 16 Revision
+
+<sup>1</sup> Die Vereinbarung kann mit Zustimmung einer Zweidrittelmehrheit der beteiligten Kantone revidiert werden.
+
+<sup>2</sup> Eine Änderung der Anhänge ist alle zwei Jahre auf Beginn des Studienjahres möglich, erstmals frühestens per 1. August 2001. Änderungen des Anhanges werden aufgenommen, soweit sie vor Ende des dem Änderungstermin vorangehenden Kalenderjahres bei der Geschäftsstelle eintreffen. Alle Änderungen treten auf einen gleichen Zeitpunkt in Kraft.
+
+###### Art. 17 Kündigung
+
+<sup>1</sup> Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren jeweils auf den 30. September durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf Beitrittsjahren.
+
+###### Art. 18 Weiterdauer der Verpflichtungen
+
+<sup>1</sup> Kündigt ein Kanton die Vereinbarung oder streicht er einen Studiengang eines Kantons aus dem Anhang, bleiben seine Verpflichtungen aus dieser Vereinbarung für die zum Zeitpunkt des Austritts eingeschriebenen Studierenden weiter bestehen. In gleicher Weise bleibt der Anspruch auf Gleichstellung (Artikel 6) erhalten.
+
+###### Art. 19 Fürstentum Liechtenstein
+
+<sup>1</sup> Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflichten der anderen Vereinbarungspartner zu.
+
+nGS 38–32
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 38–32 | 27.08.1998 | 01.08.2002 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 27.08.1998 | 01.08.2002 | Erlass | Grunderlass | 38–32 |
+
+[^1]: Abgekürzt FSV. Von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren erlassen am 27. August 1998; Beitritt des Kantons St.Gallen am 28. März 2000 (RRB 2000/198; in der Gesetzessammlung nicht veröffentlicht); in Vollzug ab 1. August 2000.
+[^2]: In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim Amt für Berufsbildung, Davidstrasse 31, 9001 St.Gallen.
+[^3]: Die Vereinbarung ist am 1. August 2002 in Kraft getreten.
