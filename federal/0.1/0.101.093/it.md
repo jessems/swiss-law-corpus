@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocollo n. 13 del 3 maggio 2002 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle liberta fondamentali, relativo all'abolizione della pena di morte in qualsiasi circostanza"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20030701-it-pdf-a.pdf"
+version: "2004-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20040326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20040326-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Vilnius il 3 maggio 2002
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 3 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2003
 
-(Stato 19 agosto 2003)
+(Stato 3 agosto 2004)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 convinti che il diritto di qualsiasi persona alla vita è un valore fondamentale in una
@@ -35,7 +35,6 @@ pena di morte, firmato a Strasburgo il 28 aprile 19833, non esclude la pena di m
 per atti commessi in tempo di guerra o di pericolo imminente di guerra;
 determinati a compiere il passo definitivo al fine di abolire la pena di morte in qualsiasi circostanza,
 hanno convenuto quanto segue:
-
 Art. 1
 
 Abolizione della pena di morte
@@ -45,8 +44,8 @@ Art. 2
 
 Divieto di deroghe
 
-Nessuna deroga è autorizzata alle norme del presente Protocollo ai sensi
-dell’articolo 15 della Convenzione.
+Nessuna deroga è autorizzata alle norme del presente Protocollo ai sensi dell’articolo
+15 della Convenzione.
 
 RU 2003 2577
 1
@@ -60,7 +59,6 @@ RS 0.101.06
 1
 
 0.101.093
-
 Art. 3
 
 Diritti dell'uomo e libertà fondamentali
@@ -72,17 +70,18 @@ Art. 4
 
 Applicazione territoriale
 
-1. Ogni Stato può, al momento della firma o al momento del deposito del suo strumento di ratifica, di accettazione o di approvazione, designare il territorio o i territori ai quali il presente Protocollo si applicherà.
+1. Ogni Stato può, al momento della firma o al momento del deposito del suo strumento di ratifica, di accettazione o di approvazione, designare il territorio o i territori
+ai quali il presente Protocollo si applicherà.
 2. Ogni Stato può, in qualsiasi successivo momento, per mezzo di una dichiarazione
 indirizzata al Segretario Generale del Consiglio d’Europa, estendere l’applicazione
 del presente Protocollo ad ogni altro territorio designato nella dichiarazione. Il
-Protocollo entrerà in vigore nei confronti di questo territorio il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dopo la data di ricezione della
-dichiarazione da parte del Segretario Generale.
+Protocollo entrerà in vigore nei confronti di questo territorio il primo giorno del
+mese successivo alla scadenza di un periodo di tre mesi dopo la data di ricezione
+della dichiarazione da parte del Segretario Generale.
 3. Ogni dichiarazione fatta in forza dei due paragrafi precedenti potrà essere ritirata
 o modificata, per quanto riguarda ogni territorio specificato in tale dichiarazione,
-mediante una notifica indirizzata al Segretario Generale. Il ritiro o la modifica
-avranno effetto il primo giorno del mese successivo alla scadenza di un periodo di
-tre mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
+mediante una notifica indirizzata al Segretario Generale. Il ritiro o la modifica avranno effetto il primo giorno del mese successivo alla scadenza di un periodo di tre
+mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
 Art. 5
 
 Relazioni con la Convenzione
@@ -145,7 +144,6 @@ presente Protocollo .
 Fatto a Vilnius, il 3 maggio 2002, in francese ed in inglese, entrambi i testi facenti
 ugualmente fede, in un unico esemplare che sarà depositato nell’archivio del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne comunicherà copia
 certificata conforme a ciascuno degli Stati Membri del Consiglio d’Europa.
-
 (Seguono le firme)
 
 3
@@ -154,99 +152,160 @@ certificata conforme a ciascuno degli Stati Membri del Consiglio d’Europa.
 
 Diritti dell'uomo e libertà fondamentali
 
-Campo di applicazione il 10 luglio 2003
+Campo d'applicazione del protocollo il 13 luglio 2004
 Stati partecipanti
 
 Ratifica
 
 Andorra
+Austria
 Belgio
+Bosnia e Erzegovina
 Bulgaria
 Cipro
 Croazia
-Danimarca a
-Georgia b
+Danimarca
+Groenlandia
+Isole Färöer
+Estonia
+Georgia*
 Irlanda
 Liechtenstein
+Lituania
+Macedonia
 Malta
+Portogallo
+Regno Unito* a
 Romania
 San Marino
+Serbia e Montenegro
+Slovenia
 Svezia
 Svizzera
 Ucraina
+Ungheria
 
 26 marzo
+12 gennaio
 23 giugno
+29 luglio
 13 febbraio
 12 marzo
 3 febbraio
 28 novembre
+1° maggio
+1° novembre
+25 febbraio
 22 maggio
 3 maggio
 5 dicembre
+29 gennaio
+13 luglio
 3 maggio
+3 ottobre
+10 ottobre
 7 aprile
 25 aprile
+3 marzo
+4 dicembre
 22 aprile
 3 maggio
 11 marzo
+16 luglio
 
-a
-b
-
-4
+*
 
 Entrata in vigore
 
 2003
+2004
 2003
 2003
-2003
-2003
-2002
-2003
-2002
-2002
-2002
 2003
 2003
 2003
 2002
+2004
+2003
+2004
+2003
+2002
+2002
+2004
+2004
+2002
+2003
+2003
+2003
+2003
+2004
+2003
+2003
+2002
+2003
 2003
 
 1° luglio
+1° maggio
 1° ottobre
+1° novembre
 1° luglio
 1° luglio
 1° luglio
 1° luglio
+1° maggio
+1° novembre
+1° giugno
 1° settembre
 1° luglio
 1° luglio
+1° maggio
+13 luglio
 1° luglio
+1° febbraio
+1° febbraio
 1° agosto
 1° agosto
+1° luglio
+1° aprile
 1° agosto
 1° luglio
 1° luglio
+1° novembre
 
 2003
+2004
 2003
 2003
 2003
 2003
 2003
 2003
+2004
+2003
+2004
 2003
 2003
 2003
+2004
+2004
 2003
+2004
+2004
+2003
+2003
+2004
+2004
 2003
 2003
 2003
 2003
 
-Il Protocollo non è applicabile alle Isole Färöer e alla Groenlandia.
-Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal oppure ottenere presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni, vedi qui appresso.
+Le riserve e le dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul Sito Internet del Consiglio d'Europa:
+http://conventions.coe.int/treaty/FR/cadreprincipal od ottenere alla Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+a Il prot. s'applica alla zona metropolitana della Gran Bretagna e del'Irlanda del Nord.
+
+4
