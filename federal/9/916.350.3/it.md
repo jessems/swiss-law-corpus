@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Ordinanza del 7 dicembre 1998 concernente la transizione al nuovo disciplinamento del mercato lattiero (Ordinanza di transizione nel settore del latte)"
 lang: "it"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021001-it-pdf-a.pdf"
+version: "2002-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente la transizione al nuovo disciplinamento
 del mercato lattiero
 (Ordinanza di transizione nel settore del latte)
-del 7 dicembre 1998 (Stato 19 novembre 2002)
+del 7 dicembre 1998 (Stato 21 gennaio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 177 e 187 capoversi 2, 3, 5 e 14 della legge sull’agricoltura1,
@@ -103,8 +103,7 @@ Scioglimento della BUTYRA
 
 1 La società cooperativa BUTYRA dev’essere sciolta.
 2 Il DFE assume l’insieme dei diritti sui marchi elaborati e protetti dalla BUTYRA.
-Esso può cederli a terzi per utilizzazione e amministrazione mediante contratto di
-licenza.
+Esso può cederli a terzi per utilizzazione e amministrazione mediante contratto di licenza.
 
 Art. 4
 
@@ -508,8 +507,7 @@ Agricoltura
 
 Domande
 
-Le domande di aiuti per il latte intero in polvere e per il latte condensato devono
-essere presentate mensilmente al servizio d’amministrazione.
+Le domande di aiuti per il latte intero in polvere e per il latte condensato devono essere presentate mensilmente al servizio d’amministrazione.
 Art. 17a19
 
 Conteggio e perenzione del diritto agli aiuti
@@ -621,8 +619,7 @@ per lo Sbrinz:
 
 3 Le domande devono essere indirizzate all’Amministrazione federale delle finanze,
 
-Tesoreria federale. Esse devono contenere segnatamente una garanzia bancaria o
-altre garanzie equivalenti commisurate al mutuo richiesto.
+Tesoreria federale. Esse devono contenere segnatamente una garanzia bancaria o altre garanzie equivalenti commisurate al mutuo richiesto.
 4 Le ditte associate dell’USF devono adempire i loro obblighi finanziari derivanti
 
 dagli acquisti di formaggio presso l’USF fino al 31 ottobre 1999.
@@ -651,8 +648,7 @@ prezzi del burro nonché dei termini di pagamento da estendere sin dall’inizio
 si basa sui dati dell’Ufficio federale.
 3 Le domande devono essere indirizzate all’Amministrazione federale delle finanze,
 
-Tesoreria federale. Esse devono contenere segnatamente una garanzia bancaria o
-altre garanzie equivalenti commisurate al mutuo richiesto.
+Tesoreria federale. Esse devono contenere segnatamente una garanzia bancaria o altre garanzie equivalenti commisurate al mutuo richiesto.
 
 Capitolo 5: Determinazione del prezzo medio del latte
 Art. 23
@@ -708,12 +704,11 @@ Transizione nel settore del latte
 
 Capitolo 6a:25 Provvedimento in relazione a Swiss Dairy Food AG
 Art. 25a
-1 Ai fornitori contrattuali di latte, panna e formaggio fresco con rapporto obbligato-
+1 Ai fornitori contrattuali con rapporto obbligatorio di durata indeterminata (pro-
 
-rio di durata indeterminata (produttori, centri di raccolta, casari e commercianti) che
-cedono i crediti nei confronti di Swiss Dairy Food AG inerenti alla retribuzione effettiva per il latte dal 1° agosto 2002 al 22 settembre 2002 è pagato l’85 per cento
-dell’ammontare del credito. Il versamento è effettuato soltanto se l’intero credito nei
-confronti di Swiss Dairy Food AG viene ceduto alla Confederazione.
+duttori, centri di raccolta, casari e commercianti) di latte, panna e formaggio che cedono i crediti nei confronti di Swiss Dairy Food AG inerenti alla retribuzione effettiva per il latte dal 1° agosto 2002 al 22 settembre 2002 è pagato l’85 per cento
+dell’ammontare del credito.26 Il versamento è effettuato soltanto se l’intero credito
+nei confronti di Swiss Dairy Food AG viene ceduto alla Confederazione.
 2 L’Ufficio federale verifica la cessione dei crediti e versa gli importi entro il 31 dicembre 2002. In casi eccezionali il versamento ha luogo dopo tale data.
 3 Swiss Dairy Food AG mette a disposizione dell’Ufficio federale i documenti necessari.
 
@@ -729,7 +724,7 @@ Amministrazione degli aiuti, dei supplementi e dei
 contributi alle spese
 
 Salvo osservazione contraria, l’amministrazione degli aiuti, dei supplementi e dei
-contributi alle spese è retta dalla Sezione 5 OSL26.
+contributi alle spese è retta dalla Sezione 5 OSL27.
 Art. 28
 
 Entrata in vigore e durata di validità
@@ -739,8 +734,10 @@ Entrata in vigore e durata di validità
 
 25
 26
+27
 
 Introdotto dal n. I dell’O del 30 set. 2002 (RU 2002 3575).
+Nuovo testo giusta il n. I dell’O del 18 dic. 2002 (RU 2003 155).
 RS 916.350.2
 
 11
@@ -871,10 +868,9 @@ leggeri scarti
 Difettoso
 impuro, sapore di vecchio,
 sapore di cotto, odore e/o
-sapore di muffa e lievito,
-odore e/o sapore strano,
-troppo maturo, soffocato,
-sapore di muffa, leggermente
+sapore di muffa e lievito, odore e/o sapore strano, troppo
+maturo, soffocato, sapore di
+muffa, leggermente
 rancido, ossidato
 Molto difettoso
 impuro, leggermente rancido,
