@@ -1,0 +1,427 @@
+---
+jurisdiction: "UR"
+number: "2.3323"
+title: "REGLEMENT über die Koordination im Verwaltungsverfahren"
+lang: "de"
+version: "1996-10-01"
+source: "https://www.lexfind.ch/tolv/88733/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17951"
+format: "pdf"
+---
+
+2.3323
+REGLEMENT
+über die Koordination im Verwaltungsverfahren
+(vom 7. März 1994; Stand am 1. Januar 2007)
+
+Der Regierungsrat des Kantons Uri,
+gestützt auf Artikel 66b Absatz 2 der Organisationsverordnung 1 und auf Artikel 94 der Kantonsverfassung 2 ,
+beschliesst:
+Artikel 1
+
+Geltungsbereich
+
+1 Dieses Reglement gilt für alle bewilligungspflichtigen Bauten und Anlagen.
+2 Für Vorhaben, die zwar keiner Baubewilligung bedürfen, die aber nach der
+
+Organisationsverordnung 3 koordiniert werden müssen, gelten die Bestimmungen dieses Reglements sinngemäss.
+3 Verfügungen, die für die Verwirklichung der Bauten und Anlagen nicht notwendig sind, die aber damit eng zusammenhängen, wie Subventionsverfügungen und dergleichen, sollen erst getroffen werden, wenn feststeht, dass
+das Vorhaben rechtskräftig bewilligt ist. Werden sie vorher erlassen, sollen
+sie jedenfalls mit dem entsprechenden Vorbehalt verbunden werden.
+Artikel 2
+
+Zweck
+
+Dieses Reglement bestimmt das Leitverfahren, in dem verschiedene
+behördliche Verfügungen für ein Vorhaben nach Artikel 1 Absatz 1 und 2 inhaltlich und verfahrensmässig koordiniert werden.
+Artikel 3
+
+Begriffe
+
+1 Bauten und Anlagen sind jene Vorhaben, die nach eidgenössischem oder
+
+kantonalem Recht nur mit behördlicher Bewilligung errichtet oder geändert
+werden dürfen.
+2 Als Behörde gelten alle Instanzen, die zur Verwirklichung einer Baute oder
+Anlage eine Verfügung (Bewilligung, Zustimmung, Genehmigung) treffen
+müssen.
+3 Leitbehörde ist die Behörde, die das Leitverfahren durchführt.
+___________
+1
+2
+3
+
+RB 2.3321
+RB 1.1101
+RB 2.3321
+
+1
+
+2.3323
+Artikel 4
+
+Bestimmung des Leitverfahrens
+
+1 Ist für ein Vorhaben eine Umweltverträglichkeitsprüfung im Sinne der Ver-
+
+ordnung über die Umweltverträglichkeitsprüfung 4 nötig, gilt das massgebliche Verfahren im Sinne dieser bundesrätlichen Verordnung als Leitverfahren.
+2 Das für ein Vorhaben geltende Leitverfahren wird im Anhang bestimmt.
+Der Anhang ist Bestandteil des Reglements.
+3 Die Behörde, bei der ein Gesuch zuerst eingereicht wird, bestimmt das
+Leitverfahren nach den Regeln der Absätze 1 und 2. Sie teilt ihren Entscheid den Behörden mit, die ebenfalls Verfügungen treffen müssen, damit
+das Vorhaben verwirklicht werden kann. Bei Meinungsverschiedenheiten
+über das zu wählende Leitverfahren versuchen die betroffenen Behörden,
+sich zu einigen. Gelingt das nicht, entscheidet der Regierungsrat.
+4 Steht fest, welches Verfahren als Leitverfahren gilt, hat die Leitbehörde
+das dem Gesuchsteller mitzuteilen.
+Artikel 5
+
+Koordinationsverfahren
+a) im allgemeinen
+
+1 Sobald das Gesuch eingereicht ist und das Leitverfahren feststeht, prüft
+
+die Leitbehörde, welche Verfügungen erforderlich sind, damit das Vorhaben
+verwirklicht werden kann.
+2 Stellt die Leitbehörde fest, dass Rechtsvorschriften, die sie eigenständig
+anzuwenden hat, dem Vorhaben entgegenstehen, weist sie das Gesuch
+ohne weiteres ab.
+3 Trifft das nicht zu und ergibt sich, dass Verfügungen nötig sind, für die die
+Leitbehörde nicht zuständig ist, leitet sie das Gesuch den zuständigen Behörden weiter.
+4 Die zuständigen Behörden treffen die notwendigen Verfügungen und
+schicken sie der Leitbehörde. Allenfalls können sie eine verbindliche Stellungnahme abgeben, wenn die Voraussetzungen nach Artikel 66a Absatz 3
+der Organisationsverordnung 5 erfüllt sind.
+5 Die Leitbehörde sichtet sämtliche Verfügungen und Stellungnahmen und
+vergleicht sie mit jenen, die sie selbständig treffen kann. Zeigen sich Widersprüche, nimmt sie mit den betroffenen Behörden Verbindung auf, um die
+Widersprüche möglichst zu beseitigen. Die gesetzliche Zuständigkeitsordnung bleibt dadurch unberührt.
+6 Sind die erforderlichen Verfügungen und Stellungnahmen inhaltlich koordiniert, eröffnet die Leitbehörde diese der gesuchstellenden Person gleichzeitig und mit einer einheitlichen Rechtsmittelbelehrung.
+
+___________
+4
+5
+
+SR 814.011
+RB 2.3321
+
+2
+
+2.3323
+Artikel 6
+
+b) gemeindliche Leitbehörde
+
+1 Ist die Leitbehörde eine Behörde der Gemeinde und zeigt sich, dass zur
+
+Verwirklichung des Vorhabens kantonale oder Verfügungen des Bundes erforderlich sind, hat die Leitbehörde das Gesuch der Koordinationsstelle des
+Kantons (Artikel 7c des kant. Baugesetzes 6 ) weiterzuleiten.
+2 Die Koordinationsstelle übernimmt das Koordinationsverfahren für die Verfügungen und Stellungnahmen des Kantons und des Bundes. Ist dieses
+Verfahren abgeschlossen, schickt sie diese Verfügungen und Stellungnahmen der Leitbehörde.
+3 Die Leitbehörde sichtet diese Verfügungen und Stellungnahmen und vergleicht sie mit jenen, die sie selbständig treffen kann. Zeigen sich Widersprüche, nimmt sie mit der Koordinationsstelle des Kantons Verbindung auf,
+um die Widersprüche zu beseitigen.
+4 Im übrigen gilt Artikel 5.
+Artikel 7
+
+Erledigungsfristen
+
+1 Kantonale Amtsstellen haben die Geschäfte, welche die Leitbehörde oder
+
+die Koordinationsstelle des Kantons ihnen unterbreiten, innert zweier Monate zu erledigen.
+2 Können sie diese Fristen nicht einhalten, haben sie das vor dem Ablauf
+der Frist schriftlich zu begründen und eine neue Erledigungsfrist anzugeben.
+3 Die Leitbehörde oder die Koordinationsstelle des Kantons sorgt dafür,
+dass der Gesuchsteller über die verlängerte Erledigungsfrist orientiert wird.
+4 Verfügungen über die Erledigungsfristen sind nicht anfechtbar.
+Artikel 8
+
+Inkrafttreten
+
+Dieses Reglement tritt am 1. März 1994 in Kraft.
+
+Im Namen des Regierungsrates
+Der Landammann: Dr. Hansruedi Stadler
+Der Kanzleidirektor: Dr. Peter Huber
+
+Anhang nach Artikel 4
+
+___________
+6
+
+RB 40.1111
+
+3
+
+2.3323
+Anhang
+nach Artikel 4 Absatz 2
+Art der Baute oder Anlage 7
+1. Strassen
+Kantonsstrassen,
+Gemeindestrassen,
+Korporationsstrassen
+
+Leitverfahren
+Genehmigungsverfahren nach
+Artikel 15 des Strassenbaugesetzes (RB 50.1111) in Verbindung mit Artikel 20 des Enteignungsgesetzes (RB 3.3211)
+1a 8
+übrige Strassen und
+Baubewilligungsverfahren
+Wege
+nach Artikel 12 ff. des
+Baugesetzes (RB 40.1111)
+2. Bauten und Anlagen im Wasser
+2.1 WasserbaumassGenehmigungsverfahren nach
+nahmen an öffentArtikel 12 des Wasserbaugelichen Gewässern
+setzes (RB 40.1211)
+2.2 WasserbaumassBewilligungsverfahren nach
+nahmen an privaten Artikel 19 des WasserbaugeGewässern
+setzes (RB 40.1211)
+3. Gewässernutzung
+Konzessions- bzw. Bewilligungsverfahren nach Gewässernutzungsgesetz
+(RB 40.4101)
+4. Deponien
+Nutzungsplanverfahren nach
+Artikel 30 des
+Baugesetzes(RB 40.1111)
+oder, falls ein geeigneter
+Nutzungsplan bereits besteht,
+das Bewilligungsverfahren
+nach Artikel 30 des Bundesgesetzes über den Umweltschutz
+(SR 814.01)
+5. GewässerschutzBaubewilligungsverfahren
+anlagen
+nach Artikel 12 ff. des
+Baugesetzes (RB 40.1111)
+oder, falls das Enteignungsverfahren durchgeführt wird, das
+Genehmigungsverfahren nach
+Artikel 20 des Enteignungsgesetzes (RB 3.3211)
+
+Leitbehörde
+Regierungsrat
+
+zuständige
+Gemeindebehörde
+Regierungsrat
+
+Baudirektion
+
+Regierungsrat
+
+zuständige
+Gemeindebehörde
+Amt für
+Umweltschutz
+
+zuständige
+Gemeindebehörde
+Regierungsrat
+
+___________
+7
+
+Nicht aufgenommen sind jene Bauten und Anlagen, die gemäss Anhang zur Verordnung
+über die Umweltverträglichkeitsprüfung (SR 814.011) der Umweltverträglichkeitsprüfung
+unterliegen.
+8
+Fassung gemäss RRB vom 23. September 1996, in Kraft seit 1. Oktober 1996
+
+4
+
+2.3323
+6.
+
+Meliorationswerke
+
+7.
+
+Trinkwasserversorgungsanlagen (ohne
+Grundwassernutzung)
+
+8.
+
+Luftseilbahnen
+8.1 mit Bundeskonzession
+
+8.2 ohne Bundeskonzession
+9.
+
+Skilifte
+
+10.
+
+Schulhausbauten
+
+11.
+
+Terrainveränderungen
+
+12.
+
+Schlachtlokale
+
+13.
+
+Alters-, Pflege- und
+Invalidenheime
+
+14.
+
+Industrielle Betriebe
+
+15.
+
+Reklamen
+
+Baubewilligungsverfahren
+nach Artikel 12 ff. des
+Baugesetzes (RB 40.1111)
+oder, falls Enteignungsverfahren durchgeführt wird, das
+Genehmigungsverfahren nach
+Artikel 20 des Enteignungsgesetzes (RB 3.3211)
+Baubewilligungsverfahren
+nach Artikel 12 ff. des
+Baugesetzes (RB 40.1111)
+oder, falls das Enteignungsverfahren durchgeführt wird,
+das Genehmigungsverfahren
+nach Artikel 20 des Enteignungsgesetzes (RB 3.3211)
+
+zuständige
+Gemeindebehörde
+Regierungsrat
+
+Konzessionsverfahren nach
+Artikel 10 der Luftseilbahnkonzessionsverordnung (SR
+743.11)
+Betriebsbewilligungsverfahren
+nach Artikel 5 ff. des Seilbahnreglements (RB 50.3215)
+Betriebsbewilligungsverfahren
+nach Artikel 5 ff. des Seilbahnreglements (RB 50.3215)
+Baubewilligungsverfahren
+nach Artikel 12 ff. des Baugesetzes (RB 40.1111)
+Baubewilligungsverfahren
+nach Artikel 12 ff. des Baugesetzes (RB 40.1111)
+Baubewilligungsverfahren
+nach Artikel 12 ff. des Baugesetzes (RB 40.1111)
+Baubewilligungsverfahren
+nach Artikel 12 ff. des Baugesetzes (RB 40.1111)
+Plangenehmigungsverfahren
+nach Artikel 7 des Arbeitsgesetzes (SR 822.11)
+Bewilligungsverfahren nach
+Artikel 2 der Verordnung über
+
+Bundesamt
+für Verkehr
+
+zuständige
+Gemeindebehörde
+Regierungsrat
+
+Regierungsrat
+
+Regierungsrat
+
+zuständige
+Gemeindebehörde
+zuständige
+Gemeindebehörde
+zuständige
+Gemeindebehörde
+zuständige
+Gemeindebehörde
+Volkswirtschaftsdirektion
+zuständige
+Gemeinde-
+
+5
+
+2.3323
+
+16.
+
+17.
+
+Feuerungsanlagen
+
+Lawinenverbauungen
+
+18.
+
+Waldbauprojekte
+
+19.
+
+Rodungen
+
+___________
+9
+
+SR 822.11
+
+6
+
+das Reklamewesen
+(RB 70.1411)
+Baubewilligungsverfahren
+nach Artikel 12 ff. des Baugesetzes (RB 40.1111)
+oder, falls es sich um eine
+Anlage im Sinne des Arbeitsgesetzes 9 handelt, das
+Genehmigungsverfahren nach
+Artikel 3 der kantonalen
+Vollziehungsverordnung (RB
+20.1111)
+oder, falls keines dieser
+Bewilligungsverfahren durchzuführen ist, das Bewilligungsverfahren nach Artikel 12 des
+Gesetzes über die Feuerpolizei und das Feuerlöschwesen
+(RB 30.3111)
+Projektgenehmigung und
+Zusicherung von Kantonsbeiträgen durch den Regierungsrat nach Artikel 33 der
+Forstpolizeiverordnung
+(RB 40.2111)
+oder, falls keine Projektgenehmigung des Regierungsrates
+gemäss der Forstpolizeiverordnung (RB 40.2111) erfolgen
+muss, das Baubewilligungsverfahren nach Artikel 12 ff. des
+Baugesetzes (RB 40.1111)
+Verfahren zur Projektgenehmigung nach der kantonalen
+Forstpolizeiverordnung
+(RB 40.2111)
+Rodungsbewilligung nach
+Artikel 27 der Forstpolizeiverordnung (RB 40.2111)
+oder, falls die Rodung für die
+Verwirklichung einer Baute
+oder Anlage nötig ist, das für
+dieses Vorhaben geltende
+Leitverfahren
+
+behörde
+zuständige
+Gemeindebehörde
+Volkswirtschaftsdirektion
+
+zuständige
+Gemeindebehörde
+
+Regierungsrat
+
+zuständige
+Gemeindebehörde
+
+Regierungsrat
+
+Regierungsrat
+
+2.3323
+20.
+
+andere, nicht speziell
+erwähnte Bauten und
+Anlagen
+
+Baubewilligungsverfahren
+nach Artikel 12 ff. des Baugesetzes (RB 40.1111)
+oder, falls kein Baubewilligungsverfahren durchzuführen
+ist, das für dieses Vorhaben
+geltende Leitverfahren
+
+zuständige
+Gemeindebehörde
+
+7
