@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/28_28_28"
 title: "Legge federale del 7 ottobre 1983 sulla promozione della ricerca e dell'innovazione (LPRI)"
 short: "LPRI"
 lang: "it"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20000801-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla ricerca
 420.1
 
 (Legge sulla ricerca [LR])
-del 7 ottobre 1983 (Stato 25 luglio 2000)
+del 7 ottobre 1983 (Stato 9 dicembre 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27 e 27sexies della Costituzione federale1;
@@ -32,8 +32,7 @@ Scopo
 Con la presente legge la Confederazione si prefigge di:
 a.
 
-promuovere la ricerca scientifica e sostenere la valorizzazione dei suoi
-risultati;
+promuovere la ricerca scientifica e sostenere la valorizzazione dei suoi risultati;
 
 b.
 
@@ -48,8 +47,9 @@ Art. 2
 
 Principi
 
-Nella pianificazione della loro attività e nell'impiego dei mezzi finanziari della Confederazione, gli organi della ricerca fissano le priorità e determinano i punti nodali.
-Badano in particolare:
+Nella pianificazione della loro attività e nell’impiego dei mezzi finanziari della
+Confederazione, gli organi della ricerca fissano le priorità e determinano i punti
+nodali. Badano in particolare:
 a.
 
 alla qualità scientifica della ricerca;
@@ -74,8 +74,8 @@ RU 1984 28
 2
 FF 1981 III 969
 3
-Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000
-1858 1860; FF 1999 243).
+Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243).
 
 1
 
@@ -94,14 +94,14 @@ alla cooperazione scientifica internazionale.
 
 Art. 3
 
-Libertà dell'insegnamento e della ricerca
+Libertà dell’insegnamento e della ricerca
 
-È salvaguardata la libertà dell'insegnamento e della ricerca.
+È salvaguardata la libertà dell’insegnamento e della ricerca.
 
 Sezione 2: Campo d’applicazione e organi della ricerca
 Art. 4
 
-Campo d'applicazione
+Campo d’applicazione
 
 La presente legge si applica agli organi della ricerca in quanto essi impieghino, per
 questa, mezzi finanziari della Confederazione.
@@ -119,9 +119,8 @@ a.
 
 le istituzioni di promovimento della ricerca:
 1. il Fondo nazionale svizzero per le ricerche scientifiche,
-2. la Società elvetica delle scienze naturali, la Società svizzera delle
-scienze umane, l'Accademia svizzera delle scienze mediche e
-l'Accademia svizzera delle scienze tecniche,
+2. la Società elvetica delle scienze naturali, la Società svizzera delle scienze umane, l’Accademia svizzera delle scienze mediche e l’Accademia
+svizzera delle scienze tecniche,
 3. altre istituzioni scientifiche riconosciute dal Consiglio federale;
 
 b.
@@ -129,12 +128,12 @@ b.
 gli organi incaricati della ricerca universitaria:
 1. i Politecnici federali e gli istituti annessi;
 2. i beneficiari di sussidi giusta la legge federale del 28 giugno 19684
-sull'aiuto alle università;
+sull’aiuto alle università;
 
 c.
 
-l'amministrazione federale in quanto:
-1. esegua ricerche per l'adempimento dei propri compiti;
+l’amministrazione federale in quanto:
+1. esegua ricerche per l’adempimento dei propri compiti;
 2. commissioni ricerche oppure le sostenga direttamente o attui altri provvedimenti di ricerca.
 
 [RU 1968 1553, 1972 711, 1985 660 n. I 24, 1991 857 all. n. 5. RU 1992 1027 art. 20].
@@ -151,18 +150,19 @@ Art. 5a
 Consiglio federale per tutti i problemi riguardanti la politica della scienza, della
 ricerca e della tecnologia.
 2 Esso raccoglie gli elementi che servono a orientare la politica nazionale della
-scienza, della ricerca e della tecnologia e li riesamina periodicamente, delinea
-concezioni globali a destinazione del Consiglio federale e gli propone i
-provvedimenti necessari per attuarle.
+
+scienza, della ricerca e della tecnologia e li riesamina periodicamente, delinea concezioni globali a destinazione del Consiglio federale e gli propone i provvedimenti
+necessari per attuarle.
 3 Di sua iniziativa o su mandato del Consiglio federale, del Dipartimento federale
+
 dell’interno o del Dipartimento federale dell’economia, si esprime su progetti o
-problemi specifici riguardanti la politica della scienza, della ricerca e della
-tecnologia.
+problemi specifici riguardanti la politica della scienza, della ricerca e della tecnologia.
 4 Effettua inoltre studi per valutare le ripercussioni della tecnologia.
-5 Il Consiglio federale nomina i membri del Consiglio della scienza e della
-tecnologia e ne designa il presidente. Il Consiglio della scienza e della tecnologia
-adotta un regolamento organizzativo e di gestione e lo sottopone per approvazione al
-Consiglio federale.
+5 Il Consiglio federale nomina i membri del Consiglio della scienza e della tecnolo-
+
+gia e ne designa il presidente. Il Consiglio della scienza e della tecnologia adotta un
+regolamento organizzativo e di gestione e lo sottopone per approvazione al Consiglio
+federale.
 
 Capitolo 2: Promovimento della ricerca
 Sezione 1: Ripartizione dei compiti
@@ -170,9 +170,10 @@ Art. 6
 
 Compiti della Confederazione
 
-1 La Confederazione promuove la ricerca secondo la presente legge come pure se-
+1 La
 
-condo le leggi speciali, mediante:
+Confederazione promuove la ricerca secondo la presente legge come pure
+secondo le leggi speciali, mediante:
 
 5
 
@@ -181,12 +182,11 @@ condo le leggi speciali, mediante:
 
 a.
 
-l'esercizio dei Politecnici federali e istituti annessi,
+l’esercizio dei Politecnici federali e istituti annessi,
 
 b.
 
-sussidi secondo la legge federale del 28 giugno 19687 sull'aiuto alle
-università,
+sussidi secondo la legge federale del 28 giugno 19687 sull’aiuto alle università,
 
 c.
 
@@ -194,15 +194,15 @@ contributi alle istituzioni di promovimento della ricerca,
 
 d.
 
-contributi diretti e altri provvedimenti dell'amministrazione federale.
+contributi diretti e altri provvedimenti dell’amministrazione federale.
 
-Introdotta dall'art. 19 della LF del 22 mar. 1991 sull'aiuto alle università [RU 1992 1027].
-Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000
-1858 1860; FF 1999 243).
-Nuovo testo del tit. giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000
+Introdotta dall’art. 19 della LF del 22 mar. 1991 sull’aiuto alle università [RU 1992 1027].
+Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243).
+Nuovo testo del tit. giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
 (RU 2000 1858 1860; FF 1999 243).
 [RU 1968 1553, 1972 711, 1985 660 n. I 24, 1991 857 all. n. 5. RU 1992 1027 art. 20].
-Ora: giusta la LF dell'8 ott. 1999 (RS 414.20).
+Ora: giusta la LF dell’8 ott. 1999 (RS 414.20).
 
 3
 
@@ -217,17 +217,16 @@ programmi di ricerca d’importanza nazionale (programmi nazionali di ricerca) e
 sostegno di poli di ricerca nazionali.8
 
 3 Il Consiglio federale può promuovere il dibattito pubblico sul ruolo e le finalità
+
 della scienza e della tecnologia nella società mediante contributi a istituzioni idonee.
 Stabilisce i criteri di calcolo dei contributi e disciplina la procedura.9
-
 Art. 7
 
 Compiti delle istituzioni di promovimento della ricerca
 
-1 Le istituzioni
+1 Le istituzioni di promovimento della ricerca adempiono compiti che funzional-
 
-di promovimento della ricerca adempiono compiti che funzionalmente spettano agli scienziati, sotto la loro responsabilità, e che non servono direttamente a fini commerciali.
-
+mente spettano agli scienziati, sotto la loro responsabilità, e che non servono direttamente a fini commerciali.
 2 Esse promuovono la ricerca conformemente ai loro statuti e regolamenti, i quali, in
 
 quanto disciplinino compiti per cui sono impiegati mezzi finanziari della Confederazione, devono essere approvati dal Consiglio federale.
@@ -254,8 +253,7 @@ promuovere la preparazione delle nuove leve scientifiche;
 
 d.
 
-garantire alle università e agli istituti di ricerca la collaborazione di
-ricercatori qualificati;
+garantire alle università e agli istituti di ricerca la collaborazione di ricercatori qualificati;
 
 e.
 
@@ -278,12 +276,12 @@ h.10 sostenere poli di ricerca nazionali.
 
 4
 
-Nuovo testo giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000
-1858 1860; FF 1999 243).
-Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858
-1860; FF 1999 243).
-Introdotta dal n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858
-1860; FF 1999 243).
+Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243).
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243).
+Introdotta dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243).
 
 420.1
 
@@ -301,8 +299,7 @@ migliorare la comprensione del pubblico per i problemi scientifici;
 
 b.
 
-promuovere la collaborazione e lo scambio di idee tra i ricercatori, in
-particolare mediante l’organizzazione e il sostegno di riunioni scientifiche;
+promuovere la collaborazione e lo scambio di idee tra i ricercatori, in particolare mediante l’organizzazione e il sostegno di riunioni scientifiche;
 
 c.
 
@@ -340,7 +337,8 @@ Restituzione
 
 1 Le istituzioni di promovimento della ricerca ripetono il pagamento delle somme
 
-versate a torto od il cui destinatario, nonostante diffida, disattenda gli obblighi imposti.
+versate a torto od il cui destinatario, nonostante diffida, disattenda gli obblighi
+imposti.
 2 Il diritto alla restituzione si prescrive in un anno dal momento in cui il finanziatore
 
 ne ha avuto conoscenza, in ogni caso però in cinque anni dal momento in cui tale
@@ -354,13 +352,12 @@ Rimborso
 1 Se i risultati di ricerche finanziate in tutto o in parte dalla Confederazione sono
 
 sfruttati commercialmente, le istituzioni di promovimento della ricerca possono esigere il rimborso delle somme versate, proporzionato agli introiti realizzati, nonché
-un'adeguata partecipazione all'utile.
+un’adeguata partecipazione all’utile.
 
 11
 
-Abrogato dal n. 4 dell'all. dell'O del 3 feb. 1993 sulle autorità le cui decisioni possono
-essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni (RS
-173.51).
+Abrogato dal n. 4 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
+essere deferite al TF e al TFA (RS 173.51).
 
 5
 
@@ -368,9 +365,8 @@ essere deferite al Tribunale federale e al Tribunale federale delle assicurazion
 
 Scienza e ricerca
 
-2 Le istituzioni destinano le somme rimborsate ai compiti loro assegnati dalla Con-
-
-federazione. Ne riferiscono nel rapporto annuo.
+2 Le istituzioni destinano le somme rimborsate ai compiti loro assegnati dalla
+Confederazione. Ne riferiscono nel rapporto annuo.
 3 ...12
 
 Art. 13
@@ -388,18 +384,19 @@ gnate dai richiedenti innanzi alla Commissione di ricorso in materia di promovim
 
 a.
 
-la violazione del diritto federale, compresi l'eccesso o l'abuso del potere d'apprezzamento;
+la violazione del diritto federale, compresi l’eccesso o l’abuso del potere
+d’apprezzamento;
 
 b.
 
-l'accertamento inesatto o incompleto di fatti giuridicamente rilevanti.
+l’accertamento inesatto o incompleto di fatti giuridicamente rilevanti.
 
 4 I nomi dei relatori e dei periti scientifici possono essere comunicati al ricorrente
 
 soltanto con il loro consenso.
 5 Per il resto, la procedura di ricorso è retta dalla legge federale sulla procedura
 
-amministrativa e da quella sull'organizzazione giudiziaria15.
+amministrativa e da quella sull’organizzazione giudiziaria15.
 Art. 14
 
 Commissione di ricorso in materia di promovimento della ricerca
@@ -408,30 +405,26 @@ Commissione di ricorso in materia di promovimento della ricerca
 
 mento della ricerca. Questa consta di un presidente e un vicepresidente che devono
 avere esperienza di giudice, nonché di tredici periti.
-2 Il Consiglio federale disciplina l'organizzazione della Commissione di ricorso e,
+2 Il Consiglio federale disciplina l’organizzazione della Commissione di ricorso e,
 
 udite le istituzioni di promovimento della ricerca, nomina il presidente, il vicepresidente e gli altri commissari per un periodo amministrativo di quattro anni.
 3 ...16
 
 12
-
 13
-
 14
 15
 16
 
 6
 
-Abrogato dal n. 4 dell'all. dell'O del 3 feb. 1993 sulle autorità le cui decisioni possono
-essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni (RS
-173.51).
-Nuovo testo giusta il n. 4 dell'all. dell'O del 3 feb. 1993 sulle autorità le cui decisioni
-possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in
-vigore dal 1° gen. 1994 (RS 173.51).
+Abrogato dal n. 4 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
+essere deferite al TF e al TFA (RS 173.51).
+Nuovo testo giusta il n. 4 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
+possono essere deferite al TF e al TFA, in vigore dal 1° gen. 1994 (RS 173.51).
 RS 172.021
 RS 173.110
-Abrogato dal n. 9 dell'all. n. 3 dell'O del 3 feb. 1993 concernente l'organizzazione e la
+Abrogato dal n. 9 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione e la
 procedura delle comissioni federali di ricorso e di arbitrato (RS 173.31).
 
 420.1
@@ -444,25 +437,30 @@ Art. 15
 
 Principio
 
-1 L’amministrazione federale, in quanto esegua o promuova ricerche, si conforma alla
+1 L’amministrazione federale, in quanto esegua o promuova ricerche, si conforma
 
-presente legge come pure alle leggi speciali della cui esecuzione è responsabile (art.
-6 cpv. 1 lett. d).
-2 Essa in questo contesto, tiene conto delle università e dei rispettivi istituti di ri-
+alla presente legge come pure alle leggi speciali della cui esecuzione è responsabile
+(art. 6 cpv. 1 lett. d).
+2 Essa
 
-cerca.
+in questo contesto, tiene conto delle università e dei rispettivi istituti di
+ricerca.
 Art. 16
 
 Competenze
 
-1 La Confederazione può, mediante decreto federale di obbligatorietà generale non
+1 Mediante
 
-sottostante a referendum, istituire centri di ricerca oppure assumerne, parzialmente o
-completamente. Li sopprime se non ve ne è più il bisogno.
-2 Il Consiglio federale provvede affinché i centri di ricerca siano raggruppati am-
+ordinanza dell’Assemblea federale possono essere istituiti, o assunti
+completamente o parzialmente, centri di ricerca. Tali centri devono essere soppressi
+quando non ve ne è più il bisogno.17
 
-ministrativamente e organizzati razionalmente e la sfera dei loro compiti adeguata
+2 Il
+
+Consiglio federale provvede affinché i centri di ricerca siano raggruppati
+amministrativamente e organizzati razionalmente e la sfera dei loro compiti adeguata
 alle circostanze.
+
 3 Il Consiglio federale può, nel quadro dei crediti stanziati:
 
 a.
@@ -473,7 +471,7 @@ internazionale;
 b.
 
 decidere su contributi e altri provvedimenti per istituire e promuovere servizi
-scientifici ausiliari, segnatamente nel campo dell'informazione e della documentazione tecnica e scientifica;
+scientifici ausiliari, segnatamente nel campo dell’informazione e della documentazione tecnica e scientifica;
 
 c.
 
@@ -484,20 +482,23 @@ esigendone, in compenso, il raggruppamento e la riorganizzazione.
 
 ricerca o della Conferenza universitaria svizzera, questi enti devono previamente
 venir consultati.
-5 I dipartimenti possono, per compiti d'interesse pubblico, assegnare mandati di ri-
+5 I dipartimenti possono, per compiti d’interesse pubblico, assegnare mandati di
 
-cerca o partecipare ai costi di progetti di ricerca.
+ricerca o partecipare ai costi di progetti di ricerca.
 6 Sono fatte salve le norme sulla competenza contenute nelle leggi speciali.
+7 Il Consiglio federale può delegare a un dipartimento le competenze di cui ai capo-
 
-7 Il
-
-Consiglio federale può delegare a un dipartimento le competenze di cui ai
-capoversi 2 e 3 lettere b-c.17
+versi 2 e 3 lettere b-c.18
 
 17
 
-Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858
-1860; FF 1999 243).
+18
+
+Nuovo testo giusta l'art. 40 cpv. 2 n. 2 della LF del 4 ott. 1991 sui PF (RS 414.110), nel
+testo della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265 4276; FF 2002
+3125).
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243).
 
 7
 
@@ -511,35 +512,34 @@ Art. 17
 
 Coordinamento negli organi della ricerca
 
-Ciascun organo della ricerca coordina le attività di ricerca eseguite sotto la sua responsabilità o con il suo sostegno.
+Ciascun organo della ricerca coordina le attività di ricerca eseguite sotto la sua
+responsabilità o con il suo sostegno.
 Art. 18
 
 Coordinamento tra gli organi della ricerca
 
-1 Gli
+1 Gli organi della ricerca coordinano le proprie attività mediante informazione e
 
-organi della ricerca coordinano le proprie attività mediante informazione e
 collaborazione tempestive.
+2 All’uopo, tengono conto delle esigenze dell’insegnamento, della ricerca attuata
 
-2 All'uopo,
-
-tengono conto delle esigenze dell'insegnamento, della ricerca attuata
-senza l'aiuto della Confederazione, della ricerca all'estero nonché del coordinamento
-giusta la legge federale del 28 giugno 196818 sull'aiuto alle università.
+senza l’aiuto della Confederazione, della ricerca all’estero nonché del coordinamento
+giusta la legge federale del 28 giugno 196819 sull’aiuto alle università.
 
 Sezione 2: Coordinamento da parte del Consiglio federale
 Art. 19
 1 Il Consiglio federale vigila su un impiego efficace e coordinato dei mezzi finanziari
 
 che assegna alla ricerca.
-2 Esso prende i provvedimenti necessari ove l'autocoordinamento non basti per ga-
+2 Esso
 
-rantire la cooperazione tra gli organi della ricerca. Esso può, segnatamente, affidare
-taluni compiti di coordinamento a commissioni esistenti o appositamente istituite.
+prende i provvedimenti necessari ove l’autocoordinamento non basti per
+garantire la cooperazione tra gli organi della ricerca. Esso può, segnatamente, affidare taluni compiti di coordinamento a commissioni esistenti o appositamente istituite.
+
 3 La Confederazione garantisce l’informazione sui progetti di ricerca e di sviluppo
 
-dell’amministrazione federale e del settore dei PF secondo l’articolo 1 della legge
-del 4 ottobre 199119 sui PF. Gestisce a tal fine una banca dati.20
+dell’amministrazione federale e del settore dei PF secondo l’articolo 1 della legge del
+4 ottobre 199120 sui PF. Gestisce a tal fine una banca dati.21
 
 Sezione 3: Politica di ricerca, pianificazione
 Art. 20
@@ -548,9 +548,9 @@ Elementi pianificatori
 
 Sono elementi pianificatori:
 
-18
 19
 20
+21
 
 8
 
@@ -562,19 +562,19 @@ b.
 
 i programmi pluriennali;
 
-c.
-
-le linee direttive della politica di governo e la pianificazione finanziaria della
-Confederazione;
-
-Ora: giusta la LF dell'8 ott. 1999 sull'aiuto alle università (RS 414.20).
+Ora: giusta la LF dell’8 ott. 1999 sull’aiuto alle università (RS 414.20).
 RS 414.110
-Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858
-1860; FF 1999 243).
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243).
 
 420.1
 
 L sulla ricerca
+
+c.
+
+le linee direttive della politica di governo e la pianificazione finanziaria della
+Confederazione;
 
 d.
 
@@ -595,7 +595,7 @@ Art. 22
 
 Elaborazione delle finalità
 
-1 Il Consiglio svizzero della scienza e della tecnologia21 elabora, di concerto con le
+1 Il Consiglio svizzero della scienza e della tecnologia22 elabora, di concerto con le
 
 cerchie interessate, le proposte per il Consiglio federale riguardanti le finalità.
 2 Il Consiglio federale, uditi la Conferenza universitaria svizzera, gli organi della
@@ -612,11 +612,11 @@ Programmi pluriennali
 ricerca nonché in merito alle priorità a medio termine e ai punti nodali.
 2 Essi servono al coordinamento e alla collaborazione fra gli organi della ricerca e
 
-recano le informazioni necessarie all'allestimento del messaggio sul decreto di cui in
-articolo 10 capoverso 1, all'elaborazione delle linee direttive della politica di governo e alla pianificazione finanziaria della Confederazione.
+recano le informazioni necessarie all’allestimento del messaggio sul decreto di cui in
+articolo 10 capoverso 1, all’elaborazione delle linee direttive della politica di governo e alla pianificazione finanziaria della Confederazione.
 Art. 24
 
-Obbligo d'allestimento dei programmi pluriennali
+Obbligo d’allestimento dei programmi pluriennali
 
 1 Devono allestire programmi pluriennali:
 
@@ -630,41 +630,42 @@ i Politecnici federali e gli istituti annessi;
 
 c.
 
-gli organi dell'amministrazione federale, designati dal Consiglio federale.
+gli organi dell’amministrazione federale, designati dal Consiglio federale.
 
-2 I beneficiari dei sussidi disposti dalla legge federale del 28 giugno 196822 sull'aiuto
+2 I beneficiari dei sussidi disposti dalla legge federale del 28 giugno 196823 sull’aiuto
 
 alle università forniscono le necessarie informazioni riguardanti le loro ricerche,
-nell'ambito della pianificazione prevista da detta legge.
-
-21
+nell’ambito della pianificazione prevista da detta legge.
 
 22
 
-Nuova espressione giusta il n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000
-(RU 2000 1858 1860; FF 1999 243). Di detta modificazione è stato tenuto conto in tutto
-il presente testo.
-Ora: LF dell'8 ott. 1999 sull'aiuto alle università (RS 414.20).
+23
+
+Nuova espressione giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243). Di detta modificazione è stato tenuto conto in tutto il
+presente testo.
+Ora: LF dell’8 ott. 1999 sull’aiuto alle università (RS 414.20).
 
 9
 
 420.1
-
 Art. 25
 
 Scienza e ricerca
 
 Procedura
 
-1 I programmi pluriennali devono essere sottoposti al Consiglio federale e, se con-
+1I
 
-cernono la ricerca universitaria, alla Conferenza universitaria svizzera.
+programmi pluriennali devono essere sottoposti al Consiglio federale e, se
+concernono la ricerca universitaria, alla Conferenza universitaria svizzera.
+
 2 Il Consiglio federale può esigerne il riesame ove non rispondano alle finalità, non
 
 siano sintonizzati o domandino crediti superanti le risorse presumibilmente disponibili.
-3 Il Consiglio federale presenta all'Assemblea federale, insieme al decreto secondo
+3 Il Consiglio federale presenta all’Assemblea federale, insieme al decreto secondo
 
-l'articolo 10, un rapporto sui programmi pluriennali di cui all'articolo 24.
+l’articolo 10, un rapporto sui programmi pluriennali di cui all’articolo 24.
 4 Esso stabilisce le esigenze formali cui devono rispondere i programmi pluriennali.
 5 I programmi pluriennali devono essere adeguati alle circostanze.
 
@@ -694,7 +695,7 @@ delle finalità;
 b.
 
 dei provvedimenti previsti dalla Confederazione e dai Cantoni riguardo
-all'insegnamento e alla ricerca nell'ambito universitario;
+all’insegnamento e alla ricerca nell’ambito universitario;
 
 c.
 
@@ -708,21 +709,20 @@ Art. 27
 
 Pianificazione annua
 
-1 L'amministrazione federale, i Politecnici e gli istituti annessi indicano, nelle loro
+1 L’amministrazione federale, i Politecnici e gli istituti annessi indicano, nelle loro
 
-domande di crediti, come intendano impiegare, nell'anno successivo, i mezzi finanziari previsti dai programmi pluriennali.
-2 Le istituzioni di promovimento della ricerca elaborano
+domande di crediti, come intendano impiegare, nell’anno successivo, i mezzi finanziari previsti dai programmi pluriennali.
+2 Le istituzioni di promovimento della ricerca elaborano un piano di ripartizione
 
-un piano di ripartizione
-annuale e lo sottopongono all'approvazione del Dipartimento federale dell'interno. Il
-Dipartimento può delegarne l'approvazione ad un ufficio federale.23
+annuale e lo sottopongono all’approvazione del Dipartimento federale dell’interno. Il
+Dipartimento può delegarne l’approvazione ad un ufficio federale.24
 
-23
+24
 
 10
 
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1996
-99 100; FF 1995 I 673).
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1996 99 100; FF 1995 I 673).
 
 420.1
 
@@ -739,7 +739,7 @@ al pubblico, in quanto la tutela del segreto od obblighi contrattuali non ostino
 divulgazione.
 2 Essi promuovono inoltre la valorizzazione dei risultati delle ricerche.
 
-Art. 28a24
+Art. 28a25
 
 Valorizzazione dei risultati della ricerca
 
@@ -748,9 +748,8 @@ Valorizzazione dei risultati della ricerca
 che:
 a.
 
-la proprietà intellettuale o i diritti di godimento sui risultati di ricerche
-finanziate con questi aiuti siano trasferiti all’istituto per il quale il
-beneficiario lavora;
+la proprietà intellettuale o i diritti di godimento sui risultati di ricerche finanziate con questi aiuti siano trasferiti all’istituto per il quale il beneficiario
+lavora;
 
 b.
 
@@ -759,44 +758,41 @@ questi risultati, in particolare per promuoverne l’utilizzazione commerciale, 
 faccia partecipare in modo equo gli inventori ai redditi che ne derivano.
 
 2 Se l’istituto interessato omette di prendere i provvedimenti di cui al capoverso 1
+
 lettera b, gli inventori possono chiedere il ritrasferimento della proprietà intellettuale
 o dei diritti di utilizzazione.
-
 Art. 29
 
 Controllo
 
-Gli organi della ricerca controllano l'esecuzione e i risultati delle ricerche che hanno
-finanziato o promosso e ne valutano l'importanza scientifica e generale. Per progetti
+Gli organi della ricerca controllano l’esecuzione e i risultati delle ricerche che hanno
+finanziato o promosso e ne valutano l’importanza scientifica e generale. Per progetti
 di ricerca di una certa importanza, fanno capo a periti esterni.
 Art. 30
 
 Statistica
 
-1 Il Consiglio federale ordina i rilevamenti statistici necessari all'applicazione della
+1 Il Consiglio federale ordina i rilevamenti statistici necessari all’applicazione della
 
 presente legge.
-2 Esso sente dapprima gli organi della ricerca interessati e, per quanto tali rileva-
+2 Esso sente dapprima gli organi della ricerca interessati e, per quanto tali rilevamenti
 
-menti concernano i beneficiari di sussidi alle università, la Conferenza universitaria
-svizzera.
-3 ...25
+concernano i beneficiari di sussidi alle università, la Conferenza universitaria svizzera.
+3 ...26
 
 Art. 31
 
 Rapporti
 
-1 Gli organi
+1 Gli organi della ricerca fanno periodicamente rapporto al Consiglio federale in
 
-della ricerca fanno periodicamente rapporto al Consiglio federale in
-merito alla loro attività e all'esecuzione dei programmi pluriennali; i beneficiari di
-
-24
+merito alla loro attività e all’esecuzione dei programmi pluriennali; i beneficiari di
 25
+26
 
-Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858
-1860; FF 1999 243).
-Abrogato dal n. 9 dell'all. alla LF del 9 ott. 1992 sulla statistica federale (RS 431.01).
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243).
+Abrogato dal n. 9 dell’all. alla LF del 9 ott. 1992 sulla statistica federale (RS 431.01).
 
 11
 
@@ -804,11 +800,11 @@ Abrogato dal n. 9 dell'all. alla LF del 9 ott. 1992 sulla statistica federale (R
 
 Scienza e ricerca
 
-sussidi alle università fanno rapporto, in merito alle ricerche sussidiate, giusta l'articolo 20 della legge federale del 28 giugno 196826 sull'aiuto alle università.
+sussidi alle università fanno rapporto, in merito alle ricerche sussidiate, giusta l’articolo 20 della legge federale del 28 giugno 196827 sull’aiuto alle università.
 2 Il Consiglio federale definisce la modalità e la tematica dei rapporti, nonché il
 
-momento della presentazione, e ne informa l'Assemblea federale.
-Art. 31a27
+momento della presentazione, e ne informa l’Assemblea federale.
+Art. 31a28
 
 Esecuzione
 
@@ -823,12 +819,10 @@ Esecuzione
 
 1 Il Consiglio federale, uditi gli organi della ricerca interessati, emana le disposizioni
 
-d'esecuzione.
-2 Il
+d’esecuzione.
+2 Il Consiglio svizzero della scienza e della tecnologia è l’organo consultivo del
 
-Consiglio svizzero della scienza e della tecnologia è l'organo consultivo del
-Consiglio federale per l'esecuzione della presente legge.28
-
+Consiglio federale per l’esecuzione della presente legge.29
 Art. 33
 
 Referendum ed entrata in vigore
@@ -836,14 +830,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Essa entra in vigore il 1° gennaio 1984.
 
-26
 27
 28
+29
 
 12
 
-Ora: giusta l'art. 16 della LF dell'8 ott. 1999 sull'aiuto alle università (RS 414.20).
-Introdotto dal n. I della LF dell'8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858
-1860; FF 1999 243).
-Nuovo testo giusta l'art. 19 della LF del 22 mar. 1991 sull'aiuto alle università, in vigore
+Ora: giusta l’art. 16 della LF dell’8 ott. 1999 sull’aiuto alle università (RS 414.20).
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858 1860; FF 1999 243).
+Nuovo testo giusta l’art. 19 della LF del 22 mar. 1991 sull’aiuto alle università, in vigore
 dal 1° gen. 1992 [RU 1992 1027].
