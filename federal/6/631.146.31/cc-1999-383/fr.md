@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2001-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011101-fr-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 6 novembre 2001)
+du 20 septembre 1999 (Etat le 11 décembre 2001)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -236,8 +236,8 @@ du 29 juin 2000 (RO 2000 1752), du 12 sept. 2000 (RO 2000 2483), du 29 sept. 200
 (RO 2000 2533), le ch. II de l’O du DFF du 5 déc. 2000 (RO 2001 129), le ch. I des O
 du DFF du 8 janv. 2001 (RO 2001 321), du 29 mars 2001 (RO 2001 984 1070), du
 25 mai 2001 (RO 2001 1487), du 29 juin 2001 (RO 2001 1651), du 31 juillet 2001 (RO
-2001 1974), du 28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448) et du
-29 oct. 2001 (RO 2001 2556).
+2001 1974), du 28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448), du 29
+oct. 2001 (RO 2001 2556) et du 29 nov. 2001 (RO 2001 2980).
 
 3
 
@@ -723,7 +723,7 @@ kg brut
 14.40
 
 10.—
-10.80
+9.—
 15.60
 
 7
