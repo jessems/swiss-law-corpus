@@ -1,0 +1,316 @@
+---
+jurisdiction: "GR"
+number: "420.575"
+title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
+lang: "rm"
+version: "1995-07-04"
+source: "https://www.lexfind.ch/tolv/47825/rm"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9006"
+format: "pdf"
+---
+
+420.575 Cunvegna interchantunala davart la renconuschientscha da certificats da scolaziun dals 18 da favrer
+1993
+Conferenza svizra dals directurs chantunals da l'educaziun publica (conferenza dals directurs da l'educaziun publica)
+Conferenza svizra dals directurs da sanitad (conferenza dals directurs da sanitad)
+Conferenza svizra dals directurs chantunals da provediment (conferenza dals directurs da provediment)
+Art.
+
+1
+
+Intent
+
+1 La cunvegna regla la renconuschientscha da certificats chantunals da scolaziun en Svizra.
+2 Ultra da quai regla ella, resguardond il dretg internaziunal, la renconuschientscha da certificats da scolaziun da l'ester.
+3 Ella promova l'access liber a scolas che mainan vinavant ed a l'execuziun da la professiun. Ella gida a garantir la
+
+qualitad da las scolaziuns per l'entira Svizra.
+Art.
+
+2
+
+Champ d'applicaziun
+
+1 La cunvegna vala per tut las scolaziuns e professiuns, las qualas vegnan regladas sut la cumpetenza dals chantuns.
+2 Ella vala spezialmain per ils sequents certificats:
+
+a)
+
+da las scolas medias da diplom e dals gimnasis;
+
+b)
+
+dals emprendissadis chantunals;
+
+c)
+
+da la furmaziun da las persunas d'instrucziun da tut ils stgalims;
+
+d)
+
+da la scolaziun en musica, furmaziun creativa ed autras arts;
+
+e)
+
+da la scolaziun per professiuns en il sectur social;
+
+f)
+
+da la scolaziun per professiuns en il sectur da la sanadad publica;
+
+g)
+
+da las scolaziuns per il persunal spezialisà da las bibliotecas e da la documentaziun;
+
+h)
+
+da la furmaziun da creschids.
+
+Art.
+
+3
+
+Collavuraziun cun la confederaziun
+
+1 Per ils secturs, per ils quals tant la confederaziun sco er ils chantuns èn cumpetents, ston ins prender en mira
+
+soluziuns cuminaivlas.
+2 La collavuraziun cun la confederaziun succeda spezialmain en ils sequents secturs:
+
+a)
+
+renconuschientscha da la maturitad (maturitad generala per la scol'auta);
+
+b)
+
+renconuschientscha da la maturitad per las scolas autas professiunalas;
+
+c)
+
+renconuschientscha dals diploms d'instrucziun per scolas professiunalas;
+
+d)
+
+cogestiun e collavuraziun dals chantuns tar dumondas internaziunalas.
+
+Art.
+
+4
+
+Autoritad da renconuschientscha
+
+1 L'autoritad da renconuschientscha è la conferenza dals directurs da l'educaziun publica.
+2 L'autoritad da renconuschientscha per ils certificats da scolaziun en il sectur da la sanadad publica è la conferenza dals
+
+directurs da sanitad.
+3 Mintga chantun che sa participescha a la cunvegna ha ina vuschs. Ils ulteriurs chantuns han vuschs consultativas.
+
+Art.
+
+5
+
+Execuziun da la cunvegna
+
+1 La conferenza dals directurs da l'educaziun publica exequescha la cunvegna.
+2 Latiers collavurescha ella cunzunt
+
+a)
+
+cun la conferenza dals directurs da provediment tar tut las dumondas dals certificats da scolaziun en il sectur
+social;
+
+b)
+
+cun la confederaziun e la conferenza universitara svizra tar tut las dumondas dals certificats da scolaziun
+universitars.
+
+3 La conferenza dals directurs da sanitad exequescha la cunvegna en il sectur da la sanadad publica. Ella po surdar
+
+l'execuziun a terzas persunas, en mintga cas ha ella l'incumbensa da la surveglianza superiura.
+Art.
+
+6
+
+Reglament da renconuschientscha
+
+1 Ils reglaments da renconuschientscha fixeschan per singuls certificats u per gruppas da certificats da scolaziun
+
+parentads spezialmain:
+a)
+
+las premissas da la renconuschientscha (art. 7);
+
+b)
+
+la procedura da renconuschientscha;
+
+c)
+
+las premissas da la renconuschientscha da certificats da scolaziun da l'ester.
+
+2 L'autoritad da renconuschientscha relascha il reglament da ren-conuschientscha suenter avair consultà las
+
+organisaziuns e las uniuns professiunalas ch'èn participadas directamain. En cas da la delegaziun da l'execuziun tenor
+l'art. 5 al. 3 ha ella l'incumbensa d'approvar il reglament da renconuschientscha.
+3 Il reglament da renconuschientscha resp. l'approvaziun da tal basegna il consentiment da dus terzs dals commembers
+
+cun dretg da votar da l'autoritad da renconuschientscha cumpetenta.
+Art.
+
+7
+
+Premissas da la renconuschientscha
+
+1 Las premissas da renconuschientscha numnan las pretensiuns minimalas, a las qualas in certificat da scolaziun sto
+
+satisfar. Standards svizzers da scolaziun e da professiun sco er eventualmain las pretensiuns internaziunalas ston latiers
+vegnir resguardads a moda adequata.
+2 Las sequentas pretensiuns ston vegnir fixadas obligantamain:
+
+a)
+
+la qualificaziun che vegn documentada cun il certificat e
+
+b)
+
+la procedura d'examinaziun per questa qualificaziun.
+
+3 Ulteriuras pretensiuns pon vegnir fixadas, sco
+
+a)
+
+la durada da la scolaziun,
+
+b)
+
+las premissas d'admissiun per la scolaziun,
+
+c)
+
+las materias d'instrucziun e
+
+d)
+
+la qualificaziun dal persunal d'instrucziun.
+
+Art.
+
+8
+
+Effects da la renconuschientscha
+
+1 La renconuschientscha documentescha ch'il certificat da scolaziun correspunda a las premissas fixadas en questa
+
+cunvegna ed en il reglament da renconuschientscha correspundent.
+2 Ils chantuns da cunvegna concedan a las titularas ed als titulars d'in certificat da scolaziun renconuschì il medem
+
+access a las professiuns reglamentadas chantunalmain sco als commembers diplomads cor-respundentamain da l'agen
+chantun.
+3 Ils chantuns da cunvegna laschan entrar las titularas ed ils titulars d'in certificat da scolaziun renconuschì sut las
+
+medemas premissas en las scolas che mainan vinavant sco ils commembers diplomads corres-pundentamain da l'agen
+chantun. Resalvadas restan la capacitad da recep-ziun da las scolas e las cumpensaziuns finanzialas commensuradas.
+4 Titularas e titulars d'in certificat da scolaziun renconuschì èn autorisads da purtar in titel correspundent protegì,
+
+premess ch'il reglament da ren-conuschientscha prevesa quai expressivamain.
+Art.
+
+9
+
+Documentaziun, publicaziun
+
+1 La conferenza dals directurs da l'educaziun publica maina ina docu-mentaziun davart ils certificats da scolaziun
+
+renconuschids.
+2 Ils chantuns da cunvegna s'obligan da publitgar ils reglaments da renconuschientscha en ils organs uffizials da
+
+publicaziun. 1
+Art.
+
+10
+
+Protecziun giuridica
+
+1 Ils reglaments e las decisiuns da las autoritads da renconuschientscha pon vegnir contestads dals privats pertutgads
+
+tenor l'art. 84 al. 1 lit. a e b da la lescha federala davart l'organisaziun giudiziala federala dals 16 da december 1943 tar il
+tribunal federal cun in recurs da dretg public.
+2 Davart la contestaziun dals reglaments e da las decisiuns da las autoritads da renconuschientscha tras in chantun e
+
+davart autras dispitas tranter ils chantuns decida sin fundament dal plant da dretg public il tribunal federal tenor l'art. 83
+lit. b da la lescha federala davart l'organisaziun giudiziala federala dals 16 da december 1943.
+Art.
+
+11
+
+Disposiziun penala
+
+Tgi che porta in titel protegì en il sen da l'art 8 al. 4 senza disponer d'in certificat da scolaziun renconuschì u tgi che fa
+diever d'in titel che dat l'impressiun ch'el haja acquistà in certificat da scolaziun renconuschì, vegn chastià cun arrest u
+cun multa. Tgi che agescha per negligientscha vegn chastià. Ils chantuns han la cumpetenza da la persecuziun penala.
+Art.
+
+12
+
+Purtar ils custs
+
+Ils custs che resultan da questa cunvegna vegnan purtads dals chantuns da cunvegna tenor il dumber dals abitants.
+Art.
+
+13
+
+Participaziun/desditga
+
+1 La participaziun a questa cunvegna vegn declerada a la suprastanza da la conferenza svizra dals directurs chantunals
+
+da l'educaziun publica. Questa communitgescha la decleraziun da participaziun al cussegl federal.
+2 La cunvegna po vegnir desditga mintgamai cun la fin d'in onn chalendar, resguardond in termin da trais onns.
+
+Art.
+
+14
+
+Entrada en vigur
+
+1 La suprastanza da la conferenza dals directurs da l'educaziun publica metta en vigur la cunvegna, sche almain 17
+
+chantuns èn sa participads 2 e sch'ella è vegnida approvada 3 da la confederaziun.
+2 Concludì da la conferenza svizra dals directurs chantunals da l'educaziun publica en cunvegnientscha cun la
+
+conferenza svizra dals directurs da sanitad e la conferenza svizra dals directurs chantunals da provediment.
+Berna, ils 18 da favrer 1993
+Il president
+
+Il secretari
+
+Jean Cavadini
+
+Moritz Arnet
+
+annotaziun finala
+1
+
+reglaments: per la renconuschientscha dals diploms en art figurativa, CUL 1996, 3694; davart la renconuschientscha
+dals diploms per la furmaziun superiura en musica, CUL 1997, 3963; davart la renconuschientscha dals diploms per
+magistras e magisters per creschids, CUL 1998, 4150; davart la renconuschientscha dals diploms d'instrucziun per
+pedagogia curativa en scola, CUL AGS 1998, 4467; davart la renconuschientscha dals diploms d'instrucziun per
+scolas da maturitad, CUL 1998, 4473; davart la renconuschientscha da certificats da maturitad gimnasials, CUL 2000,
+4912; davart la renconuschientscha dals diploms da las scolas spezialisadas superiuras per lavur sociala, CUL 2000,
+4921; davart la renconuschientscha dals diploms chantunals da scolas autas professiunalas, CUL 2000, 4927; davart
+la renconuschientscha dals diploms da scolas autas per persunas d'instrucziun dal stgalim prescolar e primar, CUL
+2000, 4932; davart la renconuschientscha dals diploms da scolas autas per persunas d'instrucziun dal stgalim
+secundar I, 2000, 4938; da la CCS davart la renconuschientscha da certificats da scolaziun da l'exteriur, FUC 2001, 416;
+da la CCS davart la renconuschientscha da certificats da scolaziun chantunals, FUC 2001, 420; da la CDS davart la
+renconuschientscha da certificats da scolaziun da l'exteriur, FUC 2001, 423; da la CDS davart la renconuschientscha
+da certificats da scolaziun chantunals dal sectur da sanadad en Svizra, FUC 2001, 426; da la CDS davart la
+renconuschientscha dals diploms chantunals da scolas autas professiunalas dal sectur da sanadad, FUC 2002, 2068;
+statut da la CDS davart l'examen standardisà da chiropratica en Svizra, FUC 2004, 1897 e reglament davart l'examen
+interchantunal da chiropratica FUC 2004, 1901
+
+2
+
+messa en vigur da la CDE ils 27 d'october 1994 per il 1. da schaner 1995
+
+3
+
+approvada dal DFI ils 24 da november 1994
