@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "955.211"
 title: "Verordnung zum Gesetz vom 25. April 1976 über die Förderung des Tourismus"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/6473/de"
+version: "2004-01-01"
+source: "https://www.lexfind.ch/tolv/187137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1741"
 format: "pdf"
 ---
 
-418
+850
 
 Ausserrhodische Gesetzessammlung
 
@@ -17,138 +17,66 @@ Ausserrhodische Gesetzessammlung
 
 Verordnung
 zum Gesetz vom 25. April 1976
-über die Förderung des Tourismus1)
+über die Förderung des Tourismus
 (Tourismusverordnung)
-vom 7. Dezember 1992
+Änderung vom 1. Dezember 2003
+Der Kantonsrat des Kantons Appenzell A.Rh.
+beschliesst:
+I.
+Die Verordnung vom 7. Dezember 1992 zum Gesetz vom 25. April 1976 über
+die Förderung des Tourismus (Tourismusgesetz) wird wie folgt geändert:
+Art. 1a
 
-Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 26 des Tourismusgesetzes1),
-verordnet:
+Bagatellprojekte
 
-I. Allgerneines
-Art. 1
+Bagatellprojekte sind Vorhaben, welche die folgenden Kostensummen nicht
+erreichen:
+a) 20 000 Franken für die Planung, den Bau und die Erneuerung von Anlagen
+und Einrichtungen gemäss Art. 1 Abs. 3 lit. a Tourismusgesetz,
+b) 20 000 Franken für die Planung von Neubauten oder Erneuerungen von
+Gastgewerbebetrieben gemäss Art. 1 Abs. 3 lit. b Tourismusgesetz,
+c) 100 000 Franken für Neubauten oder Erneuerungen von Gastgewerbebetrieben gemäss Art. 1 Abs. 3 lit. b Tourismusgesetz.
 
-Kommission zur Förderung des Tourismus; Zusammensetzung
-
-In der Kommission zur Förderung des Tourismus sind der Kanton, die Gemeinden sowie die interessierten Verbände und Organisationen vertreten.
-
-II. Kantonsbeiträge
-Art. 2
-
-Beiträge an Anlagen und Einrichtungen
-a) Höhe
-
-Der Kantonsbeitrag beträgt bis zu 20 %.
 Art. 3
-
-b) Anrechenbare Kosten
-
 1
 
-Kantonsbeiträge werden geleistet an den Landerwerb, die Projektierung
-sowie den Bau von Anlagen und Einrichtungen im Sinne von Art. 1 Abs. 2
-lit. a des Tourismusgesetzes1).
-2
-
-An den Betrieb und Unterhalt werden keine Beiträge ausgerichtet.
-
-————————————
-1)
-
-bGS 955.21
-
-1
+Kantonsbeiträge werden geleistet an den Landerwerb, die Planung sowie
+den Bau oder die Erneuerung von Anlagen und Einrichtungen im Sinne von
+Art. 1 Abs. 3 lit. a Tourismusgesetz.
+(Abs. 2 unverändert)
 
 955.211
-Art. 4
+Art. 4a
 
 Tourismusverordnung
 
-418
+850
 
-c) Beitragsberechtigte
+Beiträge an die Planung von Gastgewerbebetrieben
 
-1
+Der Kantonsbeitrag beträgt bis zu 25 %.
 
-Beiträge werden Gemeinden sowie anderen juristischen Personen des
-öffentlichen und privaten Rechts ausgerichtet.
-2
-
-In besonderen Fällen können auch natürlichen Personen Beiträge gewährt werden.
 Art. 5
-
-Beiträge an die Verzinsung von Darlehen
-
 Der Kanton übernimmt während längstens fünf Jahren bis zu 50 % der
-Fremdkapitalkosten, die beim Bau oder der Erneuerung von Beherbergungsbetrieben entstehen. Die Kantonsbeiträge werden in Form von Pauschalen ausgerichtet.
-Art.6
-
-Gesuchsunterlagen
-
-Die Kommission zur Förderung des Tourismus legt fest, welche Unterlagen
-(Pläne, Kostenvoranschlag, Baubeschrieb, Finanzierungsnachweis, Marketingkonzept, Wirtschaftlichkeitsrechnung usw.) zur Behandlung der Beitragsgesuche eingereicht werden müssen.
-III. Beherbergungstaxe
-Art. 7
-
-Meldeformular
-
-Als Grundlage für die Veranlagungen dienen die vom Kanton zu den Selbstkosten abgegebenen Meldeformulare.
-Art. 8
-
-Meldepflicht, Meldetermine
-
-Die Taxpflichtigen haben die Meldeformulare vollständig und wahrheitsgetreu ausgefüllt bei der Gemeinde oder bei dem von ihr beauftragten Verkehrs- oder Kurverein einzureichen. Die Volkswirtschaftsdirektion kann Weisungen erlassen.
-Art. 9
-
-Rechnungstellung
-
-Aufgrund der eingereichten Meldeformulare stellt die Gemeinde oder der
-von ihr beauftragte Verkehrs- oder Kurverein Rechnung.
-Art. 10
-
-Inkasso und Ablieferung an die Landesbuchhaltung
+Fremdkapitalkosten, welche bei Neubauten oder Erneuerungen von Gastgewerbebetrieben entstehen.
 
 1
 
-Das Inkasso der Beherbergungstaxe obliegt der Gemeinde oder dem von
-ihr beauftragten Verkehrs- oder Kurverein.
 2
 
-Die eingegangenen Beherbergungstaxen sind halbjährlich (Juni und
-Dezember) der Landesbuchhaltung zu überweisen.
+Die Kantonsbeiträge werden in Form von Pauschalen ausgerichtet.
 
-2
-
-418
-Art. 11
-
-Tourismusverordnung
-
-955.211
-
-Jahrespauschale
-
-Eigentümer und Eigentümerinnen von Ferienhäusern und Ferienwohnungen
-können die Beherbergungstaxe in Form einer Jahrespauschale entrichten,
-deren Höhe vom Regierungsrat festgelegt wird.
-
-IV. Schluss- und Übergangsbestimmung
-Art. 12
-1
-
-Inkrafttreten; aufgehobenes Recht
-
-Diese Verordnung tritt am 1. Januar 1993 in Kraft.
-
-2
-
-Die Verordung vom 8. November 1976 zum Gesetz vom 25. April 1976
-über die Förderung des Fremdenverkehrs (Fremdenverkehrsgesetz)1) wird
-aufgehoben.
-
-————————————
-1)
-
-bGS 955.211
+Die Beitragsgewährung setzt neben der Erreichung des Schwellenwertes
+gemäss Art. 1a lit. c voraus, dass das touristische Angebot verbessert und die
+Attraktivität für die Gäste gesteigert wird.
 
 3
+
+II.
+1)
+
+Der Regierungsrat bestimmt das Inkrafttreten.
+
+1)
+
+1. Januar 2004 (RRB vom 2. Dezember 2003)
