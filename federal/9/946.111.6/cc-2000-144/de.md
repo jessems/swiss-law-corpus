@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Verordnung des EVD vom 15. Februar 2000 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien"
 lang: "de"
-version: "2001-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010508-de-pdf-a.pdf"
+version: "2001-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010720-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Zuteilung von Importländern
 zu den Länderkategorien für Exportrisikogarantien
-vom 15. Februar 2000 (Stand am 19. Juni 2001)
+vom 15. Februar 2000 (Stand am 28. August 2001)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 16 Absatz 5 der Verordnung vom 15. Juni 19981 über die
@@ -76,7 +76,7 @@ Bolivien
 Bosnien-Herzegowina
 Botswana
 Brasilien
-Bruneia
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
@@ -177,7 +177,7 @@ DJ
 
 Bereinigt gemäss Ziff. I der V des EVD vom 5. Juli 2000 (AS 2000 1887), vom 30. Aug.
 2000 (AS 2000 2313), vom 30. Nov. 2000 (AS 2001 22), vom 6. März 2001 (AS 2001
-963) und vom 15. Mai 2001 (AS 2001 1522).
+963), vom 15. Mai 2001 (AS 2001 1522) und vom 3. Aug. 2001 (AS 2001 1976).
 
 946.111.6
 
@@ -296,7 +296,7 @@ KG
 6
 7
 7
-6
+7
 6
 1
 1
@@ -311,14 +311,14 @@ KG
 3
 6
 7
-5
+4
 1
 1
 3
 1
 5
 1
-7
+6
 6
 7
 7
@@ -326,7 +326,7 @@ KG
 1
 6
 6
-4
+3
 6
 7
 3
@@ -351,7 +351,7 @@ Kroatien
 Kuba
 Kuwait
 Laos
-Lesothoa
+Lesotho
 Lettland
 Libanon
 Liberia
@@ -361,7 +361,7 @@ Luxemburg
 Macao
 Madagaskar
 Malawi
-Malaysiaa
+Malaysia
 Malediven
 Mali
 Malta
@@ -443,11 +443,11 @@ PA
 2
 4
 7
-3
+2
 7
 6
 4
-5
+6
 7
 7
 5
@@ -470,14 +470,14 @@ PA
 7
 7
 6
-6
-1
 7
 1
 7
+1
+7
 7
 1
-4
+3
 1
 7
 4
@@ -522,7 +522,7 @@ Spanien
 Sri Lanka
 St. Kitts und Nevis
 St. Vincent und Grenadinen
-Südafrikaa
+Südafrika
 Sudan
 Surinam
 Swasiland
@@ -530,7 +530,7 @@ Syrien
 Tadschikistan
 Taiwan
 Tansania
-Thailanda
+Thailand
 Togo
 Trinidad und Tobago
 Tschad
@@ -656,7 +656,7 @@ Venezuela
 Vietnam
 Weissrussland
 Zentralafrikanische Republik
-Zimbabwea
+Zimbabwe
 Zypern
 
 UA
@@ -685,9 +685,4 @@ CY
 7
 3
 
-a
-
 6
-
-Im Vergleich zur Ländereinteilung vom 2. August 1999 wurde die
-Klassifizierung dieser Länder geändert.
