@@ -1,0 +1,200 @@
+---
+jurisdiction: "GE"
+number: "J 7 10"
+title: "Loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
+lang: "fr"
+version: "2005-04-01"
+source: "https://www.lexfind.ch/tolv/177076/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31567"
+format: "pdf"
+---
+
+Loi sur les prestations fédérales
+complémentaires à l'assurance-vieillesse et
+survivants et à l'assurance-invalidité(14)
+
+J 7 10
+
+Tableau historique
+du 14 octobre 1965 (14)
+(Entrée en vigueur : 1 er janvier 1966)
+
+Le GRAND CONSEIL de la République et canton de Genève
+décrète ce qui suit :
+
+Chapitre I Conditions personnelles
+Art. 1 (15) Principe
+Ont droit aux prestations complémentaires fédérales les personnes :
+a) qui ont leur domicile sur le territoire de la République et canton de Genève; (17)
+b) qui répondent aux conditions de la législation fédérale et de la législation cantonale relatives aux prestations fédérales complémentaires à l'assurance-vieillesse et survivants
+et à l'assurance-invalidité.
+Art. 2 (15) Réglementation cantonale
+1 Les réglementations qui, aux termes de la législation fédérale, relèvent de la compétence des cantons sont édictées par le Conseil d'Etat.
+2 Ces dispositions concernent :
+a) le montant destiné à la couverture des besoins vitaux;
+b) le montant des frais de loyer;
+c) le montant laissé à la disposition des personnes séjournant dans un home ou dans un établissement médico-social pour les dépenses personnelles;
+d) le montant de la franchise pour les immeubles.
+
+Chapitre II Organisation
+Art. 3 Organe d'exécution
+1 L'office cantonal des personnes âgées (ci-après : l'office) est l'organe d'exécution de la présente loi. (17)
+2 Il reçoit et examine les demandes, fixe et verse les prestations.
+3 L'office procède à l'information la plus large possible auprès des intéressés.
+4 Le règlement fixe les modalités de cette information.
+Art. 4 Décisions
+1 Les décisions de l'office sont écrites et motivées. Elles mentionnent expressément dans quels délais, sous quelle forme et auprès de quelle autorité il peut être formé opposition. (17)
+2 Les décisions de l'office sont rendues dans un délai d'un mois au maximum à partir du dépôt de la requête, dûment remplie et documentée. Si, en raison des difficultés de l'enquête
+ou pour toute autre cause, l'office n'est pas en mesure de rendre sa décision dans le délai, il peut accorder, sur demande écrite de l'intéressé, des avances sur prestations,
+remboursables en cas de décision négative.
+3 Le droit aux prestations mensuelles et le droit au remboursement des frais de maladie font l'objet de décisions séparées.
+Art. 5 (17) Assistance administrative
+Conformément à l'article 32 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, les autorités administratives et judiciaires ainsi que les organes
+d'assurances sociales fournissent gratuitement, dans des cas particuliers et sur demande écrite et motivée, les données et pièces nécessaires à l'exécution de la loi fédérale sur les
+prestations complémentaires à l'assurance-vieillesse, survivants et invalidité, du 19 mars 1965 (ci-après loi fédérale) et de la présente loi.
+Art. 5A (17) Collaboration lors de la mise en œuvre
+1 La personne intéressée et les employeurs doivent collaborer gratuitement à l'exécution de la présente loi.
+2 Celui qui fait valoir son droit à des prestations doit fournir gratuitement tous les renseignements nécessaires pour établir ce droit et fixer les prestations dues.
+3 Le requérant est tenu d'autoriser dans des cas particuliers toutes les personnes et institutions, notamment les employeurs, les médecins, les assurances et les organes officiels à
+fournir des renseignements, pour autant que ceux-ci soient nécessaires pour établir le droit aux prestations. Ces personnes et institutions sont tenues de donner les renseignements
+requis.
+Art. 5B (17) Défaut de collaboration ou de renseignement
+1 Si l'intéressé refuse de manière inexcusable de se conformer à son obligation de renseigner ou de collaborer à l'instruction de son dossier, l'office peut se prononcer en l'état du
+dossier ou clore l'instruction et décider de ne pas entrer en matière.
+2 Le refus de collaborer ou de fournir les renseignements nécessaires peut entraîner la suspension du versement des prestations.
+3 Préalablement, l'office adresse à l'intéressé une mise en demeure écrite, l'avertissant des conséquences juridiques et lui impartissant un délai de réflexion convenable.
+4 En cas de suspension du versement des prestations, l'office notifie une décision formelle.
+Art. 5C (17) Restitution des prestations indues et remise
+1 Les prestations indûment touchées doivent être restituées. La restitution ne peut être exigée lorsque l'intéressé était de bonne foi et qu'elle le mettrait dans une situation difficile.
+2 Le règlement fixe la procédure de la demande de remise ainsi que les conditions de la situation difficile.
+Art. 6 (17) Obligation de garder le secret
+Les collaborateurs de l'office sont assermentés par le Conseil d'Etat. Ils sont tenus de garder le secret à l'égard des tiers. L'article 13 de la loi fédérale est réservé.
+Art. 7 Couverture des dépenses
+Après déduction des subventions fédérales, la somme nécessaire au paiement des prestations complémentaires et des frais d'administration est prélevée sur les ressources de l'office.
+
+Chapitre III(17) Voies de droit, suspension des délais et assistance juridique gratuite
+Art. 8 (16) Opposition
+1 Les décisions prises par l'office peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à l'exception des
+décisions d'ordonnancement de la procédure.
+2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (17)
+3 La procédure d'opposition est gratuite. (17)
+4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut
+être formé recours.(17)
+Art. 9 (16) Recours
+Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales,
+dans un délai de 30 jours à partir de leur notification.
+Art. 10(17) Révision et reconsidération
+1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si le bénéficiaire ou l'office découvre subséquemment des faits nouveaux
+importants ou trouve des nouveaux moyens de preuve qui ne pouvaient être produits avant.
+2 L'office peut revenir sur les décisions ou les décisions sur opposition formellement passées en force lorsqu'elles sont manifestement erronées et que leur rectification revêt une
+importance notable.
+
+3 Jusqu'à l'envoi de son préavis à l'autorité de recours, l'office peut reconsidérer une décision ou une décision sur opposition contre laquelle un recours a été formé.
+Art. 11(17) Suspension des délais
+Les délais en jours ou en mois fixés par la loi ou par l'office ne courent pas :
+a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
+b) du 15 juillet au 15 août inclusivement;
+c) du 18 décembre au 1 er janvier inclusivement.
+Art. 12(17) Assistance juridique gratuite
+1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant l'office.
+2 Les modalités d'octroi de cette assistance sont définies par le règlement.
+3 En cas de recours au sens de l'article 9 de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation
+judiciaire, du 22 novembre 1941.
+
+Chapitre IV Dispositions pénales
+Art. 13(17) Infractions
+Les infractions à la présente loi sont passibles des peines prévues à l'article 16 de la loi fédérale.
+Art. 14(17) Tribunal compétent
+Le Tribunal de police est compétent pour connaître des infractions prévues à l'article 16 de la loi fédérale.
+
+Chapitre V Dispositions finales
+Art. 15(17) Règlement d'application
+Le Conseil d'Etat édicte le règlement d'application.
+
+RSG
+
+Intitulé
+
+Date d'adoption Entrée en vigueur
+
+J 7 10
+
+L sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à
+l’assurance-invalidité
+
+14.10.1965
+
+01.01.1966
+
+15.03.1968
+
+01.01.1966
+01.04.1968
+
+15.11.1968
+06.12.1968
+27.11.1970
+
+01.01.1969
+01.03.1969
+01.01.1971
+
+16.06.1972
+10.11.1972
+14.11.1974
+21.11.1975
+06.02.1976
+14.12.1978
+09.11.1984
+04.10.1985
+14.11.1986
+04.12.1992
+17.12.1998
+14.11.2002
+24.06.2004
+
+01.09.1972
+01.01.1973
+01.01.1975
+01.01.1976
+27.03.1976
+01.01.1979
+01.01.1985
+30.11.1985
+01.01.1987
+01.01.1993
+01.01.1999
+01.08.2003
+01.04.2005
+
+Modifications :
+
+1. n. : (d. : 9/2
+9/3) 9/2;
+n. : 8/f, 22A;
+n.t. : 6/1b-c, 7/e, 8/d, 19, chap. V, 22;
+d.t. : 29
+2. n.t. : 1/2, 4, 7/d, 8/e, 14/3, 18-19, 22/1, 26
+3. n.t. : 22A/1 in fine
+4. n. : 5/1 phr. 3, 6/1g, 8/g;
+n.t. : 4, 6/1b, 6/2, 8/d-f, 22A/1-2, 27;
+a. : 14-15, 22A/3
+5. n. : 28
+6. n.t. : 3-4, 8/f; a. : 9/3, 28
+7. n.t. : 4, 8/f; a. : 29
+8. n. : 1/3
+9. n.t. : 18
+10. n.t. : 4, 8/d-f; a. : 13/1
+11. n.t. : 19/2, 22/1, 22/3, 22A/1
+12. n.t. : intitulé de la loi, 8/d
+13. n.t. : 4, 5/1, 6, 8
+14. Refonte et nouvel intitulé de la loi à l’occasion de l’abrogation des chap. II, III et VII et de modifications de plusieurs articles d’autres chapitres
+15. n.t. : 1-2
+16. n.t. : 8-9; a. : 10
+17. n. : 5A-C, ( d. : 8/2
+8/4) 8/2, 8/3, 10,
+(d. : 11-13
+13-15) 11, 12;
+n.t. : 1/a, 3/1, 4/1, 5, 6, chap. III
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
