@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordinanza del 3 febbraio 1993 concernente l'organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20000101-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ delle commissioni federali di ricorso e di arbitrato
 
 173.31
 
-del 3 febbraio 1993 (Stato 28 dicembre 1999)
+del 3 febbraio 1993 (Stato 19 dicembre 2000)
 
 Il Consiglio federale svizzero,
-visti gli articoli 71a-71c della legge federale sulla procedura amministrativa1 (PA);
+visti gli articoli 71a–71c della legge federale sulla procedura amministrativa1 (PA);
 visti il numero 1 capoverso 3 lettera a e il numero 2 capoverso 3 delle disposizioni
 finali relative alla modifica del 4 ottobre 1991 della legge federale sull’organizzazione giudiziaria2 (OG),
 ordina:
@@ -112,19 +112,20 @@ sidente o vicepresidente.
 
 le commissioni aventi un
 campo d’attività affine, in particolare in materia di assicurazioni sociali e di contribuzioni.
+
+2
+
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+
 Art. 7
+
+173.31
 
 Nomina
 
 1 Il Consiglio federale nomina i giudici e tra questi il presidente e il vicepresidente
 
 delle commissioni e delle loro camere, su proposta del dipartimento competente secondo l’allegato 1.
-2
-
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
-
-173.31
-
 2 Il Consiglio federale provvede a una composizione equilibrata delle commissioni,
 
 in modo che siano equamente rappresentate le cerchie competenti nel campo di attività della commissione, le diversità linguistiche e regionali del Paese, come pure i
@@ -146,30 +147,19 @@ Statuto
 1 Può essere nominato giudice a tempo pieno chi si occupa durevolmente di una o
 
 più commissioni, dedicandovi in media almeno la metà del tempo di lavoro settimanale.
-2 Il rapporto di servizio dei giudici a tempo pieno è retto dall’ordinamento dei fun-
-
-zionari e dalla legislazione complementare. La disposizione relativa alla qualificazione periodica delle prestazioni (art. 51 cpv. 3 dell’ordinamento dei funzionari del
-30 giu. 1927 3) non è applicabile.
+2 Il rapporto di servizio dei giudici a tempo pieno è retto dall’ordinamento dei funzionari e dalla legislazione complementare. La disposizione relativa alla qualificazione periodica delle prestazioni (art. 51 cpv. 3 dell’ordinamento dei funzionari del
+30 giu. 19273) non è applicabile.
 3 La durata del periodo amministrativo dei giudici a tempo parziale è determinato,
 
 fatto salvo l’articolo 2 capoverso 4, in base all’ordinanza del 2 marzo 19774 regolante le funzioni delle commissioni extraparlamentari, d’autorità e di delegazioni
 della Confederazione; le loro indennità sono calcolate secondo l’ordinanza del 1°
-ottobre 1973 5 sulle indennità ai membri delle commissioni, ai periti e agli incaricati.
+ottobre 19735 sulle indennità ai membri delle commissioni, ai periti e agli incaricati.
 4 Se un giudice a tempo pieno si dimette e viene nominato giudice a tempo parziale,
 
 la durata della carica a tempo pieno non è computata sul nuovo periodo amministrativo.
 5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni con-
 
 cernenti il rapporto di servizio dei giudici.
-Art. 9
-
-Camere
-
-1 Le commissioni che constano di oltre dieci giudici si suddividono, per gli affari che
-
-esse sbrigano nella composizione di tre o cinque giudici, in camere con membri fissi,
-specializzate, secondo la natura e il carico di lavoro, in un campo di attività.
-2 Il Consiglio federale decide la composizione delle commissioni.
 
 3
 4
@@ -177,9 +167,9 @@ specializzate, secondo la natura e il carico di lavoro, in un campo di attività
 5
 
 RS 172.221.10
-[RU 1977 549, 1983 842. RS 172.31 art. 21 lett. a]. Vedi ora l’O del 3 giu. 1996 sulle
-commissioni extraparlamentari, nonchè gli organi di direzione e i rappresentanti della
-Confederazione (RS 172.31).
+[RU 1977 549, 1983 842. RU 1996 1651 art. 21 lett. a]. Vedi ora l’O del 3 giu. 1996
+sulle commissioni extraparlamentari, nonchè gli organi di direzione e i rappresentanti
+della Confederazione (RS 172.31).
 [RU 1952 78, 1957 875, 1970 1 932. RU 1973 1559 art. 12 cpv. 1]. Ora: sono stabilite
 secondo l’O del 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni,
 extraparlamentari (RS 172.311).
@@ -188,8 +178,17 @@ extraparlamentari (RS 172.311).
 
 173.31
 
+Art. 9
+
 Autorità giudiziarie federali
 
+Camere
+
+1 Le commissioni che constano di oltre dieci giudici si suddividono, per gli affari che
+
+esse sbrigano nella composizione di tre o cinque giudici, in camere con membri fissi,
+specializzate, secondo la natura e il carico di lavoro, in un campo di attività.
+2 Il Consiglio federale decide la composizione delle commissioni.
 3 Il presidente della commissione può, di volta in volta, obbligare un giudice a fun-
 
 gere in seno a una camera della quale non fa parte.
@@ -236,19 +235,29 @@ quella di un’altra commissione.6
 4 Il rapporto di servizio del personale delle segreterie è retto dall’ordinamento dei
 
 funzionari7 e dalla legislazione complementare.
-Art. 12
-
-Segretari giuristi
-
-1 I segretari giuristi adempiono essenzialmente i seguenti compiti:
-
-a.
 
 6
 
 7
 
 4
+
+Per. 2 introdotto dal n. I dell’O del 25 ago. 1993, in vigore dal 1° gen. 1994, giusta il n. II
+per la Commissione federale della protezione dei dati e per la Commissione di ricorso dei
+PF retroattivamente il 1° lug. 1993 (RU 1993 2736).
+RS 172.221.10
+
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+
+Art. 12
+
+173.31
+
+Segretari giuristi
+
+1 I segretari giuristi adempiono essenzialmente i seguenti compiti:
+
+a.
 
 redazione di decisioni, osservazioni e comunicazioni alle parti e alle autorità;
 
@@ -259,15 +268,6 @@ tenuta dei processi verbali;
 c.
 
 gestione della documentazione, informazione dei giudici e trascrizione redazionale delle decisioni destinate alla pubblicazione.
-
-Per. 2 introdotto dal n. I dell’O del 25 ago. 1993, in vigore dal 1° gen. 1994, giusta il n. II
-per la Commissione federale della protezione dei dati e per la Commissione di ricorso dei
-PF retroattivamente il 1° lug. 1993 (RU 1993 2736).
-RS 172.221.10
-
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
-
-173.31
 
 2 Nella fase istruttoria i giudici istruttori possono far capo ai segretari giuristi.
 3 I segretari giuristi hanno voto consultivo nelle deliberazioni di cui tengono il pro-
@@ -311,7 +311,13 @@ partimento.
 nale delle segreterie. Di regola, essa è anche luogo di seduta.
 3 La sede è indicata nell’Annuario federale.
 
+5
+
+173.31
+
 Art. 16
+
+Autorità giudiziarie federali
 
 Contabilità
 
@@ -326,12 +332,6 @@ Segreto d’ufficio
 
 d’ufficio sui fatti di cui vengono a conoscenza nel corso della loro attività al servizio
 delle commissioni e che per loro natura sono confidenziali.
-5
-
-173.31
-
-Autorità giudiziarie federali
-
 2 La commissione o la camera interessata è considerata autorità superiore, autorizzata
 
 ad esonerare dal segreto d’ufficio le persone tenute all’obbligo d’edizione e di testimonianza davanti ad altre autorità giudiziarie (art. 320 n. 2 del Codice penale svizzero8).
@@ -341,10 +341,8 @@ Direzione e sorveglianza amministrativa
 
 1 La direzione amministrativa delle commissioni incombe ai loro presidenti. Il presi-
 
-dente sottostà alla sorveglianza del Consiglio federale e all’alta sorveglianza dell’Assemblea federale (art. 71c cpv. 6 PA, art. 85 n. 11 della Costituzione federale 9).
-2 L’abrogazione o la modificazione di decisioni giudiziarie è inammissibile nel qua-
-
-dro della sorveglianza amministrativa sulle commissioni.
+dente sottostà alla sorveglianza del Consiglio federale e all’alta sorveglianza dell’Assemblea federale (art. 71c cpv. 6 PA, art. 85 n. 11 della Costituzione federale9).
+2 L’abrogazione o la modificazione di decisioni giudiziarie è inammissibile nel quadro della sorveglianza amministrativa sulle commissioni.
 3 Il dipartimento sottopone al Consiglio federale proposte per le nomine e gli affari
 
 amministrativi di competenza di quest’ultimo.
@@ -358,7 +356,6 @@ Prescrizioni particolari per le commissioni di arbitrato
 
 ricorso è sostituito dall’azione, il ricorrente dall’attore e l’istanza inferiore dal convenuto.
 2 Nella procedura davanti alle commissioni di arbitrato sono ammessi l’intervento
-
 accessorio, il cumulo di azioni, il litisconsorzio e la domanda riconvenzionale; in
 questo caso le commissioni procedono conformemente agli articoli 15, 24, 26 e 31
 della legge di procedura civile federale10.
@@ -369,19 +366,6 @@ missione e ogni controparte.
 
 per le commissioni di arbitrato (art. 7–43 PA); le disposizioni relative alla procedura
 di ricorso, che possono essere applicate per analogia in un procedimento giudiziario
-in prima istanza, valgono anche per le commissioni di arbitrato, in particolare gli
-articoli 51 capoversi 2 e 3, 52, 56, 57, 60 e 63–71 PA.
-Art. 20
-
-Apertura della procedura
-
-1 Il presidente della commissione apre la procedura, confermando per scritto il rice-
-
-vimento del ricorso e, qualora la commissione sia suddivisa in camere, designando la
-camera competente.
-2 Se il presidente della commissione o della camera reputa che il ricorso non sia di
-
-primo acchito inammissibile, invita l’istanza inferiore e le controparti a presentare le
 8
 9
 10
@@ -396,12 +380,24 @@ Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
+in prima istanza, valgono anche per le commissioni di arbitrato, in particolare gli
+articoli 51 capoversi 2 e 3, 52, 56, 57, 60 e 63–71 PA.
+Art. 20
+
+Apertura della procedura
+
+1 Il presidente della commissione apre la procedura, confermando per scritto il rice-
+
+vimento del ricorso e, qualora la commissione sia suddivisa in camere, designando la
+camera competente.
+2 Se il presidente della commissione o della camera reputa che il ricorso non sia di
+
+primo acchito inammissibile, invita l’istanza inferiore e le controparti a presentare le
 loro osservazioni (art. 57 cpv. 1 PA). Se l’istanza inferiore ha eseguito una procedura di appianamento delle divergenze in base all’articolo 62b della legge del 21
 marzo 199711 sull’organizzazione del Governo e dell’Amministrazione, il presidente
 invita le autorità specializzate che hanno partecipato alla procedura a presentare le
 loro osservazioni.12
 3 Se egli reputa che la commissione sia incompetente, trasmette la causa all’autorità
-
 competente (art. 8 cpv. 1 PA).
 4 Se la competenza della commissione è contestata, la decisione in merito spetta alla
 
@@ -427,7 +423,21 @@ designa i giudici che partecipano alla decisione e tra questi il giudice incaric
 3 Il presidente comunica la composizione alle parti. Impartisce loro un breve termine,
 
 entro il quale presentare un’eventuale domanda di ricusazione. La decisione in merito spetta alla commissione nella composizione di tre giudici, senza il giudice ricusato (art. 10 cpv. 2 PA).
+
+11
+12
+
+RS 172.010
+Per. introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999
+3497).
+
+7
+
+173.31
+
 Art. 22
+
+Autorità giudiziarie federali
 
 Istruzione
 
@@ -442,20 +452,6 @@ decisione.
 3 Egli sottopone agli altri giudici, che partecipano alla decisione, un proposta scritta
 
 di liquidazione del ricorso.
-
-11
-12
-
-RS 172.010
-Per. introdotto dal n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999
-3497).
-
-7
-
-173.31
-
-Autorità giudiziarie federali
-
 4 Il giudice unico istruisce gli affari a lui affidati conformemente al capoverso 1.
 
 Art. 23
@@ -494,7 +490,17 @@ giurista competente; il segretario giurista firma la decisione con il presidente
 commissione o della camera oppure con il giudice unico.
 3 Il termine di ricorso decorre dalla notificazione scritta.
 
+13
+
+8
+
+RS 0.101
+
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+
 Art. 26
+
+173.31
 
 Spese processuali
 
@@ -507,19 +513,7 @@ Carattere definitivo
 In quanto non sia ammissibile il ricorso di diritto amministrativo al Tribunale federale o al Tribunale federale delle assicurazioni (art. 99–101 e 129 OG), le decisioni
 delle commissioni sono definitive; esse acquistano forza di cosa giudicata il giorno
 in cui sono state pronunciate.
-13
-14
-
-8
-
-RS 0.101
-RS 172.041.0
-
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
-
 Art. 28
-
-173.31
 
 Ricorso di diritto amministrativo da parte di autorità
 
@@ -534,17 +528,18 @@ diritto di impugnare le decisioni delle commissioni mediante ricorso di diritto 
 Sezione 4: Entrata in vigore
 Art. 29
 1 Le disposizioni concernenti l’organizzazione contenute nella presente ordinanza
-
 entrano in vigore il 1° marzo 1993, in quanto la loro esecuzione incomba al Consiglio federale e ai dipartimenti. Il Consiglio federale e i dipartimenti eseguono queste
 disposizioni con effetto dal 1° gennaio 1994; per la Commissione federale di ricorso
-dei PF e per la Commissione federale della protezione dei dati, con effetto dal 1° luglio 1993. 15
+dei PF e per la Commissione federale della protezione dei dati, con effetto dal 1° luglio 1993.15
 2 Le altre disposizioni concernenti l’organizzazione e la procedura entrano in vigore
 
-il 1° gennaio 1994; esse sono tuttavia applicabili dal 1° luglio 1993 per la Commissione di ricorso dei PF e per la Commissione federale della protezione dei dati. 16
+il 1° gennaio 1994; esse sono tuttavia applicabili dal 1° luglio 1993 per la Commissione di ricorso dei PF e per la Commissione federale della protezione dei dati.16
 
+14
 15
 16
 
+RS 172.041.0
 Nuovo testo del per. 2 giusta il n. I dell’O del 30 giu. 1993, in vigore al 1° lug. 1993
 (RU 1993 2079).
 Nuovo testo giusta il n. I dell’O del 30 giu. 1993, in vigore dal 1° lug. 1993
@@ -556,15 +551,14 @@ Nuovo testo giusta il n. I dell’O del 30 giu. 1993, in vigore dal 1° lug. 199
 
 Autorità giudiziarie federali
 
-Allegato 1 17
+Allegato 117
 (art. 1)
 
 Commissioni di ricorso e di arbitrato la cui organizzazione e
 procedura sono determinate dalla presente ordinanza e relative
 unità amministrative competenti
 Dipartimento federale degli affari esteri
-Commissione di ricorso concernente le domande d’indennità nei confronti
-dell’estero
+Commissione di ricorso concernente le domande d’indennità nei confronti dell’estero
 Dipartimento federale dell’interno
 Commissione di ricorso SPF
 Commissione di ricorso in materia di promovimento della ricerca
@@ -583,7 +577,9 @@ Commissione di ricorso DDPS
 Commissione di ricorso in materia di protezione civile
 Dipartimento federale delle finanze
 Commissione di ricorso in materia di personale federale
-
+Commissione di ricorso in materia di contribuzioni
+Commissione di ricorso in materia doganale
+Commissione di ricorso dell’alcool
 17
 
 10
@@ -592,17 +588,16 @@ Aggiornato giusta l’art. 72 n. 1 dell’O dell’11 dic. 1995 sugli acquisti p
 (RS 172.056.11), giusta il n. I dell’O del 17 giu. 1996 (RU 1996 1799), giusta il n. I
 dell’O del 6 ott. 1997 (RU 1997 2823), giusta il n. I dell’O del 19 dic. 1997
 (RU 1998 665), giusta l’art. 28 n. 2 dell’O del 25 nov. 1998 concernente l’accesso alla
-rete ferroviaria (RS 742.122) e giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen.
-2000 (RU 1999 3497).
+rete ferroviaria (RS 742.122), giusta il n. I dell’O del 31 mag. 1999 (RU 1999 3497) e
+giusta il n. II dell’O del 22 nov. 2000 concernente la legge sulla responsabilità, in vigore
+dal 1° gen. 2001 (RU 2000 2847).
 
 Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
 Commissione di ricorso in materia di acquisti pubblici
-Commissione di ricorso in materia di contribuzioni
-Commissione di ricorso in materia doganale
-Commissione di ricorso dell’alcool
+Commissione di ricorso in materia di responsabilità dello Stato
 Dipartimento federale dell’economia
 Commissione di ricorso DFE
 Commissione di ricorso per le questioni di concorrenza
@@ -690,8 +685,7 @@ materia di contingentamento lattiero
 [RU 1980 1788]
 [RU 1983 970]
 [RU 1955 51]
-[RU 1975 1642, 1976 991, 1978 447 2053 n. II, 1992 2351, 1993 208; RS 172.010.19
-art. 13]
+[RU 1975 1642, 1976 991, 1978 447 2053 n. II, 1992 2351, 1993 208 1055 art. 13]
 [RU 1984 1444, 1990 604]
 [RU 1982 1729, 1991 1116 art. 12 n. 2]
 [RU 1980 263]
@@ -706,7 +700,7 @@ Modificazione di altri atti legislativi
 1. Legge federale sulla procedura amministrativa29
 Art. 1 cpv. 2 lett. b
 ...
-2. Ordinanza del 10 settembre 1969 30 sulle tasse e spese nella procedura
+2. Ordinanza del 10 settembre 196930 sulle tasse e spese nella procedura
 amministrativa
 Art. 4b
 ...
@@ -716,15 +710,16 @@ Titolo
 ...
 Art. 3
 Abrogato
-4. Ordinanza del 19 ottobre 1977 32 relativa ai brevetti d’invenzione
+4. Ordinanza del 19 ottobre 197732 relativa ai brevetti d’invenzione
 Art. 82
 ...
 Art. 83, 84 e 86 a 88
 Abrogati
-5. Ordinanza dell’11 maggio 1977 33 sulla protezione delle varietà
+5. Ordinanza dell’11 maggio 197733 sulla protezione delle varietà
 Art. 47 cpv. 1
 ...
-
+Art. 48
+Abrogato
 29
 30
 31
@@ -743,15 +738,13 @@ RS 232.161. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Autorità giudiziarie federali
 
-Art. 48
-Abrogato
-6. Ordinanza del 7 settembre 1983 34 concernente l’Istituto pedagogico svizzero di
+6. Ordinanza del 7 settembre 198334 concernente l’Istituto pedagogico svizzero di
 formazione professionale
 Art. 18 cpv. 2
 ...
 Art. 19 cpv. 2
 ...
-7. Ordinanza del 5 maggio 1987 35 concernente gli esami esterni per economisti
+7. Ordinanza del 5 maggio 198735 concernente gli esami esterni per economisti
 aziendali
 Art. 26 cpv. 1
 ...
@@ -764,12 +757,16 @@ Abrogato
 10. Legge federale del 17 dicembre 196538 concernente la «Fondazione Pro Helvetia»
 Art. 11 a cpv. 4
 Abrogato
+11. Ordinanza del 19 agosto 198139 sulla conservazione delle specie (OCS)
+Art. 22 cpv. 1
+...
 
 34
 35
 36
 37
 38
+39
 
 14
 
@@ -778,14 +775,12 @@ RS 412.105.7. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 414.110
 RS 420.1
 RS 447.1
+RS 453. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
-11. Ordinanza del 19 agosto 1981 39 sulla conservazione delle specie (OCS)
-Art. 22 cpv. 1
-...
 12. Decreto federale del 30 marzo 194940 concernente l’amministrazione
 dell’esercito (DAE)
 Art. 96 cpv. 1
@@ -794,28 +789,35 @@ Art 106 secondo periodo
 ...
 Art. 124
 ...
-13. Ordinanza del 3 dicembre 1973 41 concernente le tasse di bollo (OTB)
+13. Ordinanza del 3 dicembre 197341 concernente le tasse di bollo (OTB)
 Art. 6 cpv. 3
 Abrogato
-14. Ordinanza d’esecuzione del 19 dicembre 1966 42 della legge federale su l’imposta
+14. Ordinanza d’esecuzione del 19 dicembre 196642 della legge federale su l’imposta
 preventiva
 Art. 10 cpv. 3
 Abrogato
-15. Ordinanza dell’11 settembre 1968 43 sugli impianti di trasporto in condotta
+15. Ordinanza dell’11 settembre 196843 sugli impianti di trasporto in condotta
 Art. 70
 ...
+16. Ordinanza del 9 agosto 198844 sulla costituzione di riserve di crisi beneficianti di
+sgravi fiscali (OCRC)
+Sezione 5 art. 14 e 15
+Abrogati
 
-39
 40
 41
 42
 43
 
-RS 453. Le modificazioni qui appresso sono inserite nell’O menzionata.
+44
+
 RS 510.30
 RS 641.101
 RS 642.211
-RS 746.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1968 1079, 1970 969, 1972 532, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24
+n. 2, 1993 879 all. 3 n. 15, 2609, 1996 2418. RU 2000 746 art. 37]. Vedi ora l’O del 2
+feb. 2000 (RS 746.11).
+RS 823.331
 
 15
 
@@ -823,25 +825,21 @@ RS 746.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Autorità giudiziarie federali
 
-16. Ordinanza del 9 agosto 1988 44 sulla costituzione di riserve di crisi beneficianti di
-sgravi fiscali (OCRC)
-Sezione 5 art. 14 e 15
-Abrogati
-17. Ordinanza del 20 dicembre 1982 45 sull’assicurazione contro gli infortuni
+17. Ordinanza del 20 dicembre 198245 sull’assicurazione contro gli infortuni
 (OAINF)
 Art. 133
 Abrogato
-18. Ordinanza del 2 dicembre 1991 46 concernente l’orientamento della produzione
+18. Ordinanza del 2 dicembre 199146 concernente l’orientamento della produzione
 vegetale e lo sfruttamento estensivo
 Art. 34 cpv. 2 secondo periodo
 ...
-19. Ordinanza del 20 dicembre 1989 47 sui contributi per la gestione agricola
+19. Ordinanza del 20 dicembre 198947 sui contributi per la gestione agricola
 Art. 33 cpv. 2 primo periodo
 ...
-20. Ordinanza del 1° novembre 1989 48 sulla terminologia agricola
+20. Ordinanza del 1° novembre 198948 sulla terminologia agricola
 Art. 10 cpv. 2
 ...
-21. Ordinanza del 17 aprile 1991 49 concernente il catasto della produzione agricola e
+21. Ordinanza del 17 aprile 199149 concernente il catasto della produzione agricola e
 la delimitazione di zone
 Art. 9 cpv. 1 e 2
 ...
@@ -849,40 +847,43 @@ Art. 9 cpv. 1 e 2
 
 Abrogato
 
-44
+22. Ordinanza del 14 giugno 197150 sulle bonifiche fondiarie
+Art. 68 cpv. 2
+...
+
 45
 46
 47
 48
 49
+50
 
 16
 
-RS 823.331
 RS 832.202
 [RU 1991 2614, 1993 1591, 1994 682 1688 all. 2 n. 5, 1995 920 5518 art. 1 n. 2,
 1996 770. RU 1999 295 art. 4 lett. a]
 [RU 1990 24, 1991 1063, 1992 478, 1993 1598 all. 2 n. 1. RU 1994 772 art. 25]
 [RU 1989 2240. RU 1993 1598 art. 29]
 [RU 1991 1116. RU 1999 295 art. 1 lett. c]
+[RU 1971 996, 1974 146 art. 5 n. 13, 1975 1089, 1977 338 n. I 21 2273 n. I 13.1,
+1985 685, 1987 916, 1993 879 all. 3 n. 22 , 1994 10 n. I 2, 1997 2779 n. II 60.
+RU 1999 295 art. 7 lett. b]
 
 Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
-22. Ordinanza del 14 giugno 1971 50 sulle bonifiche fondiarie
-Art. 68 cpv. 2
-...
-23. Decreto del Consiglio federale del 28 dicembre 1956 51 concernente
+23. Decreto del Consiglio federale del 28 dicembre 195651 concernente
 la produzione e l’importazione di patate da semina
 Art. 17
 ...
 Art. 18
 Abrogato
-24. Ordinanza del 2 maggio 1973 52 concernente l’importazione di fiori recisi
+24. Ordinanza del 2 maggio 197352 concernente l’importazione di fiori recisi
 Art. 8 primo periodo
 ...
-25. Decreto del Consiglio federale del 17 maggio 1957 53 concernente l’importazione
+25. Decreto del Consiglio federale del 17 maggio 195753 concernente l’importazione
 di mele e di pere da tavola
 Art. 1 cpv. 2
 ...
@@ -890,20 +891,27 @@ Art. 13
 ...
 Art. 14
 Abrogato
-
-50
+26. Statuto del vino del 23 dicembre 197154
+Art. 44 cpv. 1
+...
+27. Ordinanza del 18 giugno 197955 sulla vendita di bestiame
+Art. 33 cpv. 2
+...
 
 51
 52
 53
+54
+55
 
-[RU 1971 996, 1975 1089, 1977 338 n. I 21 2273 n. I 13.1, 1985 685, 1987 916,
-1993 879 all. 3 n. 22 , 1994 10 n. I 2, 1997 2779 n. II 60; RS 613.12 art. 5 n. 13.
-RU 1999 295 art. 7 lett. b]
 [RU 1956 1778, 1968 1453 n. II cpv. 2 n. 3, 1980 355 n. I 1, 1993 323 n. I 2 879
 all. 3 n. 23, 1995 1978, 1996 2556, 1997 430 779. RU 1999 295 art. 4 lett. d]
 [RU 1973 895, 1987 2495. RU 1995 2017 art. 20 lett. b]
 [RU 1957 465, 1972 517, 1983 765, 1987 2495. RU 1995 2017 art. 20 lett. c]
+[RU 1972 56 220, 1976 2042, 1980 355 n. i 2, 1981 362, 1987 2497, 1993 1462,
+1995 2002, 1996 3087, 1997 1182 art. 15. RU 1999 295 art. 5 lett. a]
+[RU 1979 861, 1983 738, 1984 759, 1987 741 883, 1992 1547, 1993 879 all. 3 n. 27
+2950, 1995 139. RU 1999 295 art. 3 lett. a]
 
 17
 
@@ -911,43 +919,40 @@ all. 3 n. 23, 1995 1978, 1996 2556, 1997 430 779. RU 1999 295 art. 4 lett. d]
 
 Autorità giudiziarie federali
 
-26. Statuto del vino del 23 dicembre 1971 54
-Art. 44 cpv. 1
-...
-27. Ordinanza del 18 giugno 1979 55 sulla vendita di bestiame
-Art. 33 cpv. 2
-...
-28. Ordinanza del 14 marzo 1988 56 sui contributi ai detentori di bestiame
+28. Ordinanza del 14 marzo 198856 sui contributi ai detentori di bestiame
 Art. 15 cpv. 2 secondo periodo
 ...
-29. Ordinanza del 20 aprile 1983 57 concernente il versamento di contributi alle spese
+29. Ordinanza del 20 aprile 198357 concernente il versamento di contributi alle spese
 dei tenutari di bestiame nella regione di montagna e nella zona prealpina collinare
 Art. 20 cpv. 2 secondo periodo
 ...
-30. Ordinanza del 12 novembre 1980 58 concernente l’allevamento equino
+30. Ordinanza del 12 novembre 198058 concernente l’allevamento equino
 Art. 48 cpv. 2 e 3
 ...
 3
 
 Abrogato
 
-31. Ordinanza del 16 novembre 1962 59 sulla pollicoltura
+31. Ordinanza del 16 novembre 196259 sulla pollicoltura
 Art. 31
 ...
+32. Ordinanza del 22 marzo 198960 sul pollame
+Art. 6 cpv. 1
+...
+33. Ordinanza del 20 dicembre 198961 sul contingentamento lattiero nella regione di
+pianura (OCLP)
+Art. 41 cpv. 1 secondo periodo, cpv. 3, 4 e 5 primo periodo
+...
 
-54
-55
 56
 57
 58
 59
+60
+61
 
 18
 
-[RU 1972 56 220, 1976 2042, 1980 355 n. i 2, 1981 362, 1987 2497, 1993 1462,
-1995 2002, 1996 3087, 1997 1182 art. 15. RU 1999 295 art. 5 lett. a]
-[RU 1979 861, 1983 738, 1984 759, 1987 741 883, 1992 1547, 1993 879 all. 3 n. 27
-2950, 1995 139. RU 1999 295 art. 3 lett. a]
 [RU 1988 662, 1989 2240 art. 16, 1991 429 n. I, II, 1992 483]
 [RU 1983 490, 1987 637, 1991 1067, 1993 879 all. 3 n. 29 1598 all. 2 n. 2, 1994 379
 1688 all. 2 n. 3. RU 1999 295 art. 6 lett. e]
@@ -955,47 +960,50 @@ Art. 31
 RS 172.068 all. n. 21. RU 1996 3472 art. 30]
 [RU 1962 1474, 1974 146 art. 5 n. 12, 1980 1998, 1985 685 n. I 5, 1991 297, 1993 879
 all. 3 n. 31. RU 1999 295 art. 3 lett. i]
+[RU 1989 461, 1990 799, 1995 2047 4926 5639. RU 1995 5246 art. 16]
+[RU 1990 286 1059, 1991 1125, 1992 946 2049. RU 1993 1631 art. 47]
 
 Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
-32. Ordinanza del 22 marzo 1989 60 sul pollame
-Art. 6 cpv. 1
-...
-33. Ordinanza del 20 dicembre 1989 61 sul contingentamento lattiero nella regione di
-pianura (OCLP)
-Art. 41 cpv. 1 secondo periodo, cpv. 3, 4 e 5 primo periodo
-...
-34. Ordinanza del 20 dicembre 1989 62 sul contingentamento lattiero nella regione di
+34. Ordinanza del 20 dicembre 198962 sul contingentamento lattiero nella regione di
 montagna (OCLM)
 Art. 43 cpv. 1 secondo periodo, cpv. 3, 4 e 5 primo periodo
 ...
-35. Ordinanza del 20 dicembre 1989 63 sui contributi ai detentori di vacche
+35. Ordinanza del 20 dicembre 198963 sui contributi ai detentori di vacche
 Art. 15 cpv. 2
 ...
-36. Ordinanza del 25 aprile 1979 64 concernente l’assegnazione di contributi per miglioramenti strutturali nell’economia casearia
+36. Ordinanza del 25 aprile 197964 concernente l’assegnazione di contributi per miglioramenti strutturali nell’economia casearia
 Art. 17 cpv.
 ...
-37. Ordinanza del 22 novembre 1972 65 concernente il servizio di controllo e consulenza per l’economia lattiera
+37. Ordinanza del 22 novembre 197265 concernente il servizio di controllo e consulenza per l’economia lattiera
 Art. 29 cpv. 2 secondo periodo
 Abrogato
 Art. 29 cpv. 3 primo periodo
 ...
-60
-61
+38. Ordinanza del 20 aprile 198866 sul formaggio alpestre
+Art. 7 primo periodo
+...
+39. Ordinanza del 20 aprile 198867 concernente l’importazione, il transito e
+l’esportazione di animali e prodotti animali (OITE)
+Art. 84 cpv. 2
+...
+
 62
 63
 64
 65
+66
+67
 
-[RU 1989 461, 1990 799, 1995 2047 4926 5639. RU 1995 5246 art. 16]
-[RU 1990 286 1059, 1991 1125, 1992 946 2049. RU 1993 1631 art. 47]
 [RU 1990 303 1061, 1991 1128, 1992 949 2051. RU 1993 1649 art. 44]
 [RU 1990 46, 1991 434, 1993 879 all. 3 n. 35 1667, 1994 2064, 1996 777, 1998 6.
 RU 1999 295 art. 6 lett. d]
 [RU 1979 590, 1980 850. RU 1995 681]
 [RU 1972 2837. RU 1995 4656 art. 24 cpv. 2]
+[RU 1988 734, 1993 879 all. 3 n. 38. RU 1999 295 art. 2 lett. o]
+RS 916.443.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 19
 
@@ -1003,60 +1011,52 @@ RU 1999 295 art. 6 lett. d]
 
 Autorità giudiziarie federali
 
-38. Ordinanza del 20 aprile 1988 66 sul formaggio alpestre
-Art. 7 primo periodo
-...
-39. Ordinanza del 20 aprile 1988 67 concernente l’importazione, il transito e
-l’esportazione di animali e prodotti animali (OITE)
-Art. 84 cpv. 2
-...
 40. Ordinanza del 1° maggio 197468 concernente la preparazione, l’importazione, il
 commercio e il controllo di prodotti immunobiologici per uso veterinario
 Art. 9 n. 9.1.1
 ...
-41. Ordinanza del 30 ottobre 1985 69 sulle tasse dell’Ufficio federale di veterinaria
+41. Ordinanza del 30 ottobre 198569 sulle tasse dell’Ufficio federale di veterinaria
 (OTUFV)
 Art. 10 cpv. 1 primo periodo
 ...
-42. Ordinanza del 15 gennaio 1969 70 sulla garanzia dei rischi delle esportazioni
+42. Ordinanza del 15 gennaio 196970 sulla garanzia dei rischi delle esportazioni
 Art. 24 titolo intermedio e cpv. 2
 ...
 3 Abrogato
 
-43. Ordinanza del 19 settembre 1983 71 concernente l’esecuzione dell’Accordo internazionale sul caffè del 1983
+43. Ordinanza del 19 settembre 198371 concernente l’esecuzione dell’Accordo internazionale sul caffè del 1983
 Art. 9 cpv. 2
 ...
-
-66
-67
-68
-69
-70
-71
-
-20
-
-[RU 1988 734, 1993 879 all. 3 n. 38. RU 1999 295 art. 2 lett. o]
-RS 916.443.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
-[RU 1974 915; RS 916.443.11 art. 89 n. 5. RS 916.445.2 art. 32]
-RS 916.472. Le modificazioni qui appresso sono inserite nell’O menzionata.
-[RU 1969 68, 1973 1024, 1981 59, 1985 356 586, 1989 628, 1991 2645, 1993 879
-all. 3 n. 42, 1994 1509, 1996 1743 2446. RS 946.111 art. 34]
-[RU 1983 2763, 1987 2542, 1989 1922, 1992 1312. RU 1993 2763 art. 5 cpv. 1]
-
-Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
-
-173.31
-
-44. Ordinanza del 15 dicembre 1986 72 concernente l’esecuzione dell’Accordo internazionale del 1986 sul cacao
+44. Ordinanza del 15 dicembre 198672 concernente l’esecuzione dell’Accordo internazionale del 1986 sul cacao
 Art. 9 cpv. 2
 ...
-45. Ordinanza del 1° dicembre 1980 73 sulle domande d’indennità nei confronti
+45. Ordinanza del 1° dicembre 198073 sulle domande d’indennità nei confronti
 dell’estero
 Capitolo 2 (art. 13-15)
 Abrogati
 Titolo che precede l’art. 16
 ...
+68
+69
+70
+71
+72
+73
+
+20
+
+[RU 1974 915, 1988 800 art. 89 n. 5. RU 1995 3805 art. 32]
+RS 916.472. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1969 68, 1973 1024, 1981 59, 1985 356 586, 1989 628, 1991 2645, 1993 879
+all. 3 n. 42, 1994 1509, 1996 1743 2446. RU 1998 1624 art. 34]
+[RU 1983 2763, 1987 2542, 1989 1922, 1992 1312. RU 1993 2763 art. 5 cpv. 1]
+[RU 1987 270 2551, 1990 1169. RU 1994 424 art. 5 cpv. 1]
+RS 981.1. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
+Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
+
+173.31
+
 Art. 16
 ...
 Art. 17 cpv. 1
@@ -1069,12 +1069,6 @@ Art. 21 Regolamento interno
 ...
 Art. 22 Rapporto
 ...
-
-72
-73
-
-[RU 1987 270 2551, 1990 1169. RS 946.217 art. 5 cpv. 1]
-RS 981.1. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 21
 
