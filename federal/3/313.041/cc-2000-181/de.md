@@ -4,8 +4,8 @@ sr: "313.041"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/181"
 title: "Verordnung vom 6. März 2000 über das Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20000401-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverwaltung für Strafsachen
 
 313.041
 
-vom 6. März 2000 (Stand am 2. Mai 2000)
+vom 6. März 2000 (Stand am 24. Juni 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 107 des Bundesgesetzes vom 22. März 19741 über das
@@ -83,9 +83,8 @@ Inhalt des Informationssystems
 
 a.
 
-Personalien von natürlichen Personen (Name, Vorname[n], Adresse, Wohnort, Staat, Ledigname, Aliasname, Geburtsdatum, Geburtsort, Heimatort,
-Geschlecht, Zivilstand, Beruf, Sprache, Name und Vorname[n] des Vaters
-und der Mutter, Nummern von Telefon, Mobiltelefon und Telefax, E-MailAdresse, Bankverbindung);
+Personalien von natürlichen Personen (Name, Vorname[n], Adresse, Wohnort, Staat, Ledigname, Aliasname, Geburtsdatum, Geburtsort, Heimatort, Geschlecht, Zivilstand, Beruf, Sprache, Name und Vorname[n] des Vaters und
+der Mutter, Nummern von Telefon, Mobiltelefon und Telefax, E-MailAdresse, Bankverbindung);
 
 b.
 
@@ -188,7 +187,8 @@ Artikel 2 Buchstabe a in Verbindung mit Artikel 3:
 a.
 
 höchstens während zwei Jahren seit der letzten Eintragung abfragen, wenn
-das Strafverfahren mit der Verurteilung zu einer Busse bis 500 Franken endete;
+das Strafverfahren mit der Verurteilung zu einer Busse bis 500 Franken
+endete;
 
 b.
 
@@ -255,12 +255,10 @@ Datenbekanntgabe an andere Behörden
 1 Die EZV gibt im Einzelfall Daten aus dem Informationssystem an andere Behör-
 
 den in der Schweiz bekannt, wenn eine Informationspflicht hiefür gesetzlich vorgesehen ist. Die OZD entscheidet über die Datenbekanntgabe.
-2
+2 Daten aus dem Informationssystem dürfen im Rahmen internationaler Vereinba-
 
-Daten aus dem Informationssystem dürfen im Rahmen internationaler
-Vereinbarungen an ausländische und internationale Behörden bekannt gegeben
-werden. Die OZD regelt die Zuständigkeit zur Datenbekanntgabe.
-
+rungen an ausländische und internationale Behörden bekannt gegeben werden. Die
+OZD regelt die Zuständigkeit zur Datenbekanntgabe.
 Art. 10
 
 Berichtigung der Daten
@@ -272,14 +270,12 @@ Rechte der betroffenen Personen
 
 1 Die Rechte der betroffenen Personen, insbesondere das Auskunfts-, Berichtigungs-,
 
-und Löschungsrecht, richten sich bei nicht hängigen Strafverfahren nach den
-Bestimmungen des Bundesgesetzes vom 19. Juni 19924 über den Datenschutz und
-seiner Ausführungsvorschriften sowie des VStrR.
+und Löschungsrecht, richten sich bei nicht hängigen Strafverfahren nach den Bestimmungen des Bundesgesetzes vom 19. Juni 19924 über den Datenschutz und seiner Ausführungsvorschriften sowie des VStrR.
 2 Bei hängigen Strafverfahren richten sich diese Rechte nach Artikel 36 des VStrR
 betreffend das Akteneinsichtsrecht.
 3 Bei Amtshilfeersuchen richten sich diese Rechte nach den Bestimmungen des
 Verwaltungsverfahrensgesetzes vom 20. Dezember 19685, bei Rechtshilfeersuchen
-nach denjenigen des Rechtshilfegesetzes vom 20. März 19816.
+nach denjenigen des Rechtshilfegesetzes vom 20. März 1981.
 
 Art. 12
 
@@ -288,13 +284,14 @@ Aufbewahrung und Löschung der Daten
 1 Daten aus Strafverfahren, die mit einer Verurteilung zu einer Busse bis 500 Fran-
 
 ken endeten, sowie Daten betreffend Amts- oder Rechtshilfeersuchen werden während fünf Jahren seit der letzten Eintragung aufbewahrt.
-2 Verdachtsmeldungen sowie Daten aus Strafverfahren, die ohne Verurteilung endeten, werden höchstens während eines Jahres seit der letzten Eintragung aufbewahrt.
+2 Verdachtsmeldungen sowie Daten aus Strafverfahren, die ohne Verurteilung endeten, werden höchstens während zweier Jahre seit der letzten Eintragung aufbewahrt.6
 3 Die übrigen im Informationssystem enthaltenen Daten werden während zehn Jah-
 
 ren seit der letzten Eintragung aufbewahrt.
 4 Bei besonderen Gründen, insbesondere bei erhöhter Wiederholungsgefahr, kann
 
 die Aufbewahrungsfrist nach den Absätzen 1–3 um die jeweils gleiche Dauer verlängert werden.
+
 4
 5
 6
@@ -303,7 +300,8 @@ die Aufbewahrungsfrist nach den Absätzen 1–3 um die jeweils gleiche Dauer ver
 
 SR 235.1
 SR 172.021
-SR 351.1
+Fassung gemäss Art. 13 der Datenbearbeitungsverordnung EZV vom 9. Mai 2003 ,
+in Kraft seit 1. Juli 2003 (SR 631.64).
 
 Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen
 
@@ -359,22 +357,26 @@ Statistik
 
 terne Geschäftsplanung bearbeitet werden. Die Ergebnisse dieser Bearbeitung sind
 nach Gebrauch zu vernichten.
-2 Daten, die zu statistischen Zwecken benötigt oder veröffentlicht werden, dürfen
 
-keine Rückschlüsse auf die betroffenen Personen enthalten.
 7
 8
 9
 
 SR 152.1
 SR 235.11
-SR 172.010.59
+[AS 1991 1288, 1993 1962 Art. 36 Ziff. 2, 1999 704 Ziff. II 1. AS 2000 1227 Anhang
+Ziff. I 2]. Siehe heute die V vom 23. Febr. 2000 über die Informatik und
+Telekommunikation in der Bundesverwaltung (SR 172.010.58).
 
 5
 
 313.041
 
 Verwaltungsstrafrecht
+
+2 Daten, die zu statistischen Zwecken benötigt oder veröffentlicht werden, dürfen
+
+keine Rückschlüsse auf die betroffenen Personen enthalten.
 
 3. Abschnitt: Schlussbestimmungen
 Art. 17

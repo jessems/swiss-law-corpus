@@ -4,8 +4,8 @@ sr: "313.041"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/181"
 title: "Ordonnance du 6 mars 2000 relative au système d'information de l'Administration fédérale des douanes en matière d'affaires pénales"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20000401-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,13 @@ format: "pdf"
 Ordonnance
 relative au système d’information de l’Administration
 fédérale des douanes en matière d’affaires pénales
-du 6 mars 2000 (Etat le 2 mai 2000)
+du 6 mars 2000 (Etat le 24 juin 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 107 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif
 (DPA)1,
 vu l’art. 111 de la loi du 20 mars 1981 sur l’entraide pénale internationale2,
-vu les art. 27, 128 et 142 de la loi du 1er octobre 1925 sur les douanes 3,
+vu les art. 27, 128 et 142 de la loi fédérale du 1er octobre 1925 sur les douanes 3,
 arrête:
 
 Section 1
@@ -57,9 +57,9 @@ des mesures;
 
 d.
 
-de fournir aux offices de douane (bureaux de douane, postes de gardesfrontière) les avis de suspicion concernant les personnes, les marchandises et
-les véhicules impliqués dans des infractions pour lesquelles l’AFD est
-l’autorité de poursuite pénale;
+de fournir aux offices de douane (bureaux de douane, postes de gardes-frontière) les avis de suspicion concernant les personnes, les marchandises et les
+véhicules impliqués dans des infractions pour lesquelles l’AFD est l’autorité
+de poursuite pénale;
 
 RO 2000 1127
 1
@@ -287,17 +287,15 @@ sur la protection des données4 et ses dispositions d’exécution ainsi que par
 2 Pour les procédures pénales en suspens, ces droits sont réglés par l’art. 36 DPA.
 3 Pour les demandes d’assistance administrative, ces droits sont réglés par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative5, pour
 les demandes d’entraide judiciaire par celles de la loi du 20 mars 1981 sur l’entraide
-pénale internationale6.
+pénale internationale.
 
 4
 5
-6
 
 4
 
 RS 235.1
 RS 172.021
-RS 351.1
 
 Système d'information de l'Administration fédérale des douanes
 en matière d'affaires pénales
@@ -314,11 +312,11 @@ nation à une amende jusqu’à 500 francs de même que les données concernant 
 demande d’assistance administrative ou d’entraide judiciaire doivent être conservées
 durant cinq ans à compter de la dernière annotation.
 2 Les avis de suspicion ainsi que les données provenant de procédures pénales qui se
-sont terminées sans condamnation doivent être conservées durant un an au maximum à compter de la dernière annotation.
+sont terminées sans condamnation doivent être conservées durant deux ans au
+maximum à compter de la dernière annotation.6
 3 Les autres données contenues dans le système d’information doivent être conservées durant dix ans à compter de la dernière annotation.
-4 Lorsque des raisons particulières le commandent, notamment en cas de risque éle-
-
-vé de récidive, le délai de conservation visé aux al. 1 à 3 peut être prolongé de la
+4 Lorsque des raisons particulières le commandent, notamment en cas de risque
+élevé de récidive, le délai de conservation visé aux al. 1 à 3 peut être prolongé de la
 même durée.
 5 Après l’échéance du délai de conservation, les données contenues dans le système
 d’information doivent être effacées, pour autant qu’elles ne soient pas archivées.
@@ -333,11 +331,10 @@ Art. 14
 
 Organisation
 
-1
+1 Le système d’information est placé sous la responsabilité de la DGD. Sur mandat
 
-Le système d’information est placé sous la responsabilité de la DGD. Sur
-mandat de l’AFD, l’Office fédéral de l’informatique et des télécommunications
-(OFIT) est responsable de l’exploitation.
+de l’AFD, l’Office fédéral de l’informatique et des télécommunications (OFIT) est
+responsable de l’exploitation.
 2 Le système d’information est utilisé exclusivement par l’AFD. Aucune mise en
 réseau avec d’autres systèmes d’information n’est admise.
 3 Les données du système d’information sont mémorisées dans une banque de données centralisée.
@@ -350,14 +347,18 @@ Sécurité des données
 
 l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données8
 et les dispositions de l’ordonnance du 10 juin 1991 concernant la protection des applications et des systèmes informatiques dans l’administration fédérale9.
-
+6
 7
 8
 9
 
+Nouvelle teneur selon l'art. 13 de l'O du 9 mai 2003 sur le traitement des données AFD,
+en vigueur depuis le 1er juillet 2003 (RS 631.64).
 RS 152.1
 RS 235.11
-RS 172.010.59
+[RO 1991 1288, 1993 1962 art. 36 ch. 2, 1999 704 ch. II 1. RO 2000 1227 annexe
+ch. I 2]. Voir actuellement l'O du 23 fév. 2000 sur l'informatique dans l'administration
+fédérale (RS 172.010.58).
 
 5
 

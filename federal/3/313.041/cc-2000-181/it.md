@@ -4,8 +4,8 @@ sr: "313.041"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/181"
 title: "Ordinanza del 6 marzo 2000 sul sistema informatico dell'Amministrazione federale delle dogane in materia penale"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20000401-it-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/181/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-181-20030701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sul sistema informatico dell’Amministrazione federale
 delle dogane in materia penale
-del 6 marzo 2000 (Stato 2 maggio 2000)
+del 6 marzo 2000 (Stato 24 giugno 2003)
 
 Il Consiglio federale svizzero,
 visti l’articolo 107 della legge federale del 22 marzo 19741 sul diritto penale
@@ -28,7 +28,8 @@ Art. 1
 
 Oggetto
 
-La presente ordinanza disciplina l’esercizio e l’impiego del sistema informatico dell’Amministrazione federale delle dogane (AFD) in materia penale (Sistema Informatico per il Servizio Inquirente, SISI).
+La presente ordinanza disciplina l’esercizio e l’impiego del sistema informatico
+dell’Amministrazione federale delle dogane (AFD) in materia penale (Sistema Informatico per il Servizio Inquirente, SISI).
 Art. 2
 
 Compiti del sistema informatico
@@ -37,7 +38,8 @@ Il sistema informatico persegue i seguenti obiettivi:
 a.
 
 rilevare ed elaborare i dati di persone sospettate di aver commesso
-un’infrazione nel campo del traffico transfrontaliero delle merci nonché negli altri campi in cui l’AFD è l’autorità preposta al perseguimento penale
+un’infrazione nel campo del traffico transfrontaliero delle merci nonché
+negli altri campi in cui l’AFD è l’autorità preposta al perseguimento penale
 oppure che sono state perseguite o giudicate per una tale infrazione;
 
 b.
@@ -83,7 +85,8 @@ a.
 i dati personali di persone fisiche (cognome, nome[i], indirizzo, domicilio,
 Paese, cognome da nubile, appellativo, data di nascita, luogo di nascita,
 luogo d’origine, sesso, stato civile, professione, lingua, cognome e nome[i]
-del padre e della madre, numeri di telefono, cellulare e telefax, indirizzo email, riferimento bancario);
+del padre e della madre, numeri di telefono, cellulare e telefax, indirizzo
+e-mail, riferimento bancario);
 
 b.
 
@@ -106,7 +109,9 @@ i numeri delle pratiche;
 f.
 
 il genere delle infrazioni, le fattispecie penali applicabili, la procedura di
-sdoganamento, i generi di traffico, il luogo, la data e l’ora dei reati commessi, i nascondigli, i mezzi di trasporto impiegati nonché il Paese di provenienza o di origine o il luogo di destinazione delle merci;
+sdoganamento, i generi di traffico, il luogo, la data e l’ora dei reati
+commessi, i nascondigli, i mezzi di trasporto impiegati nonché il Paese di
+provenienza o di origine o il luogo di destinazione delle merci;
 
 g.
 
@@ -136,8 +141,9 @@ data, l’oggetto della richiesta e il genere dei provvedimenti;
 
 m. le indicazioni concernenti la riscossione e l’esecuzione di tributi, spese,
 multe e relative garanzie.
-2 I numeri delle pratiche informano circa il genere di affare (ricerca, inchiesta, assistenza amministrativa, assistenza giudiziaria), l’ufficio di servizio che ha aperto la
-pratica e contengono il numero progressivo e l’anno dell’affare.
+2 I numeri delle pratiche informano circa il genere di affare (ricerca, inchiesta,
+assistenza amministrativa, assistenza giudiziaria), l’ufficio di servizio che ha aperto
+la pratica e contengono il numero progressivo e l’anno dell’affare.
 
 Sezione 2: Trattamento dei dati
 Art. 4
@@ -158,9 +164,10 @@ Art. 5
 
 Trattamento da parte dei servizi doganali
 
-1 I collaboratori di un servizio doganale (ufficio doganale o posto guardie di con-
+1I
 
-fine) possono:
+collaboratori di un servizio doganale (ufficio doganale o posto guardie di
+confine) possono:
 a.
 
 trattare i dati di una pratica aperta dallo stesso servizio doganale, fintantoché
@@ -168,7 +175,8 @@ esso ne è competente;
 
 b.
 
-consultare i dati di una tale pratica unicamente se la competenza per il trattamento di quest’ultima è passata a un’altra autorità;
+consultare i dati di una tale pratica unicamente se la competenza per il
+trattamento di quest’ultima è passata a un’altra autorità;
 
 c.
 
@@ -199,8 +207,8 @@ doganale
 I collaboratori del servizio inquirente di un circondario doganale possono:
 a.
 
-trattare i dati di una pratica aperta dallo stesso servizio inquirente o dai servizi doganali di tale circondario, fintantoché il servizio inquirente di siffatto
-circondario ne è competente;
+trattare i dati di una pratica aperta dallo stesso servizio inquirente o dai
+servizi doganali di tale circondario, fintantoché il servizio inquirente di siffatto circondario ne è competente;
 
 b.
 
@@ -220,10 +228,11 @@ Art. 7
 
 Trattamento da parte degli altri servizi dell’AFD
 
-1 In base ai dati personali, i collaboratori degli altri servizi dell’AFD possono trat-
+1 In
 
-tare tutti i dati giusta l’articolo 3 capoverso 1 lettere a, b, d, e, f ed l nella misura in
-cui ciò sia necessario per l’adempimento dei loro compiti.
+base ai dati personali, i collaboratori degli altri servizi dell’AFD possono
+trattare tutti i dati giusta l’articolo 3 capoverso 1 lettere a, b, d, e, f ed l nella misura
+in cui ciò sia necessario per l’adempimento dei loro compiti.
 2 I collaboratori della divisione Cause penali della Direzione generale delle dogane
 
 (DGD) possono trattare tutti i dati del sistema informatico.
@@ -268,13 +277,15 @@ Diritti delle persone interessate
 
 1 Per le procedure penali sbrigate, i diritti delle persone interessate, segnatamente il
 
-diritto di informazione, di rettificazione e di cancellazione, sono retti dalle disposizioni concernenti la legge del 19 giugno 19924 sulla protezione dei dati e dalle relative prescrizioni esecutive, nonché dalla DPA.
-2 Per le procedure penali pendenti, tali diritti sono retti dall’articolo 36 DPA con-
+diritto di informazione, di rettificazione e di cancellazione, sono retti dalle disposizioni concernenti la legge del 19 giugno 19924 sulla protezione dei dati e dalle
+relative prescrizioni esecutive, nonché dalla DPA.
+2 Per
 
-cernente il diritto di esame degli atti.
+le procedure penali pendenti, tali diritti sono retti dall’articolo 36 DPA
+concernente il diritto di esame degli atti.
 3 Per le domande di assistenza amministrativa tali diritti sono retti dalle disposizioni
 della legge federale del 20 dicembre 19685 sulla procedura amministrativa e, per le
-domande di assistenza giudiziaria, da quelle dell'AIMP.
+domande di assistenza giudiziaria, da quelle dell’AIMP.
 
 Art. 12
 
@@ -284,23 +295,27 @@ Conservazione e cancellazione dei dati
 
 500 franchi nonché i dati concernenti le domande di assistenza amministrativa o
 giudiziaria sono conservati per cinque anni a decorrere dall’ultima registrazione.
-2 Gli avvisi di sospetto nonché i dati relativi alle procedure penali conclusesi senza
-condanna sono conservati al massimo per un anno a decorrere dall’ultima registrazione.
-3 Gli altri dati contenuti nel sistema informatico sono conservati per dieci anni a decorrere dall’ultima registrazione.
+2 Gli avvisi di sospetto e i dati desunti da procedure penali conclusesi senza condanna devono essere conservati durante due anni al massimo a contare dall’ultima registrazione.6
 
 4
 5
+6
 
 4
 
 RS 235.1
 RS 172.021
+Nuovo testo giusta l’art. 13 dell’O del 9 mag. 2003 sull’elaborazione dei dati AFD, in
+vigore dal 1° lug. 2003 (RS 631.64).
 
 Sistema informatico dell’Amministrazione federale
 delle dogane in materia penale
 
 313.041
 
+3 Gli altri dati contenuti nel sistema informatico sono conservati per dieci anni a
+
+decorrere dall’ultima registrazione.
 4 Per motivi particolari, segnatamente nei casi di maggiore rischio di recidiva, il
 
 termine di conservazione secondo i capoversi 1-3 può essere prorogato della medesima durata.
@@ -312,7 +327,7 @@ Art. 13
 Archiviazione dei dati
 
 La trasmissione all’Archivio federale di dati contenuti nel sistema informatico è retta
-dalle disposizioni della legge federale del 26 giugno 19986 sull’archiviazione (legge
+dalle disposizioni della legge federale del 26 giugno 19987 sull’archiviazione (legge
 sull’archiviazione) e dalle relative prescrizioni esecutive.
 Art. 14
 
@@ -333,8 +348,9 @@ Sicurezza dei dati
 
 1 Per garantire la sicurezza dei dati sono applicabili gli articoli 20 e 21 dell’ordi-
 
-nanza del 14 giugno 19937 sulla protezione dei dati e le disposizioni dell’ordinanza
-del 10 giugno 19918 concernente la protezione delle applicazioni e dei sistemi informatici nell’Amministrazione federale.
+nanza del 14 giugno 19938 sulla protezione dei dati e le disposizioni dell’ordinanza
+del 10 giugno 19919 concernente la protezione delle applicazioni e dei sistemi
+informatici nell’Amministrazione federale.
 2 I dati, i programmi e le relative documentazioni devono essere protetti contro il
 
 trattamento non autorizzato nonché contro la distruzione e il furto. Essi devono poter
@@ -342,18 +358,22 @@ essere ricostituiti.
 3 La trasmissione dei dati deve avvenire in forma cifrata durante tutto il processo.
 4 La DGD stabilisce per ogni utente l’accesso al sistema informatico mediante profili
 
-d’utente e parole chiave individuali, in modo che una persona possa utilizzare il sistema soltanto nei limiti delle sue competenze.
-5 La DGD emana le prescrizioni concernenti i relativi provvedimenti tecnici e orga-
+d’utente e parole chiave individuali, in modo che una persona possa utilizzare il
+sistema soltanto nei limiti delle sue competenze.
+5 La
 
-nizzativi e provvede a una verbalizzazione automatica del trattamento dei dati.
+DGD emana le prescrizioni concernenti i relativi provvedimenti tecnici e
+organizzativi e provvede a una verbalizzazione automatica del trattamento dei dati.
 
-6
 7
 8
+9
 
 RS 152.1
 RS 235.11
-RS 172.010.59
+[RU 1991 1288, 1993 1962 art. 36 n. 2, 1999 704 n. II 1. RU 2000 1227 allegato
+n. I 2]. Attualmente l’O del 23 feb. 2000 sull’informatica nell’Amministrazione federale
+(RS 172.010.58).
 
 5
 
@@ -365,9 +385,9 @@ Diritto penale amministrativo
 
 Statistica
 
-1 I dati personali non anonimizzati possono essere elaborati ai fini di controlli e pia-
+1 I dati personali non anonimizzati possono essere elaborati ai fini di controlli e
 
-nificazioni di gestione interni. I risultati di tale trattamento devono essere distrutti
+pianificazioni di gestione interni. I risultati di tale trattamento devono essere distrutti
 una volta usati.
 2 I dati utilizzati e pubblicati per scopi statistici non possono contenere indicazioni
 che consentano di risalire alle persone interessate.
