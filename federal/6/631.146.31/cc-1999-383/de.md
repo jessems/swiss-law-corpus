@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 27. Januar 2004)
+vom 20. September 1999 (Stand am 13. April 2004)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -179,17 +179,11 @@ Fleisch und geniessbare Schlachtneben14 99 produkte von Geflügel der Nr. 0105,
 
 0208.
 
-0404.
-
 7
 
 Fleisch und geniessbare Schlachtneben10 00 produkte von Kaninchen oder Hasen
 90 10 oder von Wild
 
-10 00
-
-Molke in Pulverform, demineralisiert
-
 zur Herstellung von
 Tierfutter für andere
 als landwirtschaftliche
@@ -212,10 +206,6 @@ Schweine-, Schaf- und
 Ziegengattung sowie
 Kaninchen und das
 Hausgeflügel)
-zur Herstellung von
-Nahrungsmitteln oder
-als Ergänzungsfutter
-für Jungtiere
 
 Zollansatz
 Fr. je 100 kg
@@ -226,10 +216,9 @@ brutto
 
 —.10
 
-50.—
-
-Fassung gemäss Ziff. I der V des EFD vom 22. Dez. 2003 (AS 2004 81). Bereinigt durch
-Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453).
+Fassung gemäss Ziff. I der V des EFD vom 22. Dez. 2003 (AS 2004 81). Bereinigt
+durch Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453) und vom 31. März 2004
+(AS 2004 1841).
 
 3
 
@@ -243,10 +232,14 @@ Warenbezeichnung
 
 Verwendung
 
-0405
+0404.
 
-Ziegenbutter
+Molke in Pulverform, demineralisiert
 
+zur Herstellung von
+Nahrungsmitteln oder
+als Ergänzungsfutter
+für Jungtiere
 zur Herstellung von
 pharmazeutischen
 Produkten
@@ -277,6 +270,7 @@ zur Herstellung von
 Konfitüre
 zur Weiterverarbeitung
 
+0405
 0407.
 0407.
 
@@ -285,6 +279,8 @@ zur Weiterverarbeitung
 
 0804.
 0805.
+
+10 00
 
 10 19
 00 10
@@ -296,6 +292,7 @@ zur Weiterverarbeitung
 
 20 20
 
+Ziegenbutter
 Vogeleier in der Schale, frisch
 Vogeleier in der Schale, frisch
 
@@ -329,6 +326,8 @@ Zwecken
 Zollansatz
 Fr. je 100 kg
 brutto
+
+50.—
 
 20.––
 35.—
@@ -673,10 +672,6 @@ Ernährung ohne
 Futtermittelanfall
 20 99 – – von anderem Getreide
 zu technischen Zwecken
-1104.
-Getreidekörner, anders bearbeitet (z. B.
-geschält, gequetscht, in Flocken, gerollt,
-geschnitten oder geschrotet), aus-
 
 Zollansatz
 Fr. je 100 kg
@@ -710,11 +705,15 @@ brutto
 
 Tarifnummer
 
+1104.
+
 Zollordnung im allgemeinen
 
 Warenbezeichnung
 
-genommen Reis der Nr. 1006; Getreidekeime, ganz, gequetscht, in Flocken oder
+Getreidekörner, anders bearbeitet (z. B.
+geschält, gequetscht, in Flocken, gerollt,
+geschnitten oder geschrotet), ausgenommen Reis der Nr. 1006; Getreidekeime, ganz, gequetscht, in Flocken oder
 gemahlen
 – Körner, gequetscht oder in Flocken
 12 90 – – von Hafer
@@ -738,7 +737,6 @@ und geschliffen
 29 19 – – – Dinkel entspelzt (gerollt)
 29 19 – – – Weizen, Roggen, Mengkorn oder
 Triticale, geschält oder gerollt
-29 22 – – – von Hirse
 29 22 – – – von Hirse
 
 8
@@ -798,9 +796,6 @@ zu technischen Zwecken
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
 
 16.20
 —.60
@@ -810,7 +805,6 @@ Futtermittelanfall
 
 40.—
 4.—
-10.—
 
 631.146.31
 
@@ -820,6 +814,7 @@ Tarifnummer
 
 Warenbezeichnung
 
+29 22 – – – von Hirse
 29 32 – – – von Gerste
 29 32 – – – von Gerste
 29 99 – – – von anderem Getreide
@@ -853,10 +848,12 @@ Malz, auch geröstet
 
 Stärke
 11 90 – Weizenstärke
-11 90 – Weizenstärke
 
 Verwendung
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
@@ -898,13 +895,12 @@ Malzextrakten für
 Nahrungsmittel
 zur Herstellung von
 Dextrin und Glukose
-zu anderen technischen
-Zwecken
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
+10.—
 14.40
 10.—
 10.—
@@ -918,12 +914,11 @@ brutto
 
 1.50
 10.—
-5.05
-6.10
+4.25
+5.30
 1.85
 
 1.—
-1.70
 
 9
 
@@ -935,6 +930,7 @@ Zollordnung im allgemeinen
 
 Warenbezeichnung
 
+11 90 – Weizenstärke
 12 90 – Maisstärke
 12 90 – Maisstärke
 13 90 – Kartoffelstärke
@@ -986,14 +982,13 @@ Schmalzstearin, Schmalzöl, Oleostearin,
 00 91 Oleomargarin und Talgöl, weder
 00 99 emulgiert, vermischt noch in anderer
 Weise zubereitet
-1504.
-Fette und Öle und ihre Fraktionen, von
-10 98 Fischen oder Meeressäugetieren, auch
 
 10
 
 Verwendung
 
+zu anderen technischen
+Zwecken
 zur Herstellung von
 Dextrin und Glukose
 zu anderen technischen
@@ -1024,6 +1019,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+1.70
 1.—
 1.50
 1.—
@@ -1060,11 +1056,6 @@ Zwecken
 
 1.—
 
-zu technischen
-Zwecken
-
-1.—
-
 1.—
 
 631.146.31
@@ -1075,6 +1066,10 @@ Tarifnummer
 
 Warenbezeichnung
 
+1504.
+
+Fette und Öle und ihre Fraktionen, von
+10 98 Fischen oder Meeressäugetieren, auch
 10 99 raffiniert, aber nicht chemisch
 20 91 modifiziert
 20 99
@@ -1119,6 +1114,11 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+zu technischen
+Zwecken
+
+1.—
+
 zu Futterzwecken
 
 1.—
@@ -1161,10 +1161,6 @@ Speiseölen und -fetten
 148.—
 
 Bemerkung:
-
-1507/
-1515
-
 Die Zollbegünstigung wird nur gewährt,
 wenn die Fraktionen durch Vermischen
 mit andern Rohstoffen und Materialien
@@ -1172,23 +1168,29 @@ einen Fabrikationsprozess durchmachen.
 Das blosse Umschmelzen in kleinere
 Behältnisse oder in bestimmte Formen
 für den Einzelverkauf genügt nicht.
-Pflanzliche Fette und Öle
-
-zur Herstellung von
-Produkten der
-Tarifnummer 2103.9000
-
-1.—
 
 11
 
 631.146.31
 
-Tarifnummer
-
 Zollordnung im allgemeinen
 
+Tarifnummer
+
 Warenbezeichnung
+
+Verwendung
+
+1507/
+1515
+
+Pflanzliche Fette und Öle
+
+zur Herstellung von
+Produkten der
+Tarifnummer 2103.9000
+zu technischen
+Zwecken
 
 1508.
 
@@ -1239,11 +1241,6 @@ Fraktionen der Nr. 1509
 
 12
 
-Verwendung
-
-zu technischen
-Zwecken
-
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen und
 –fetten
@@ -1269,6 +1266,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+1.—
 1.—
 
 139.70
@@ -2005,7 +2003,7 @@ Tierfutterzubereitungen ohne Futterwert
 90 89 In der Einfuhrdeklaration ist der
 Produktename gemäss Bewilligung der
 Eidg. Forschungsanstalt für Nutztiere
-anzugeben.
+und Milchwirtschaft9 anzugeben.
 
 2903.
 
@@ -2029,15 +2027,14 @@ Acrylnitril-Methacrylat-Pfropfcopolymer
 Fasermasse aus Polyethylenfibrillen,
 10 00 in Form von rechteckigen, mit Wasser
 getränkten Platten
-3920.
-Andere Platten, Blätter und Folien aus
-10 00/ kompakten Kunststoffen, andere als aus
-71 90 Vulkanfiber, weder verstärkt,
-73 00/ geschichtet noch auf ähnliche Weise
-99 00 mit anderen Stoffen vereinigt, ohne
-Unterlage
+
+9
 
 Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 direkt an alcosuisse
 Profitcenter der Eidg.
@@ -2069,10 +2066,10 @@ Textilhilfsmitteln und
 zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
-
-Zollansatz
-Fr. je 100 kg
-brutto
+zur Herstellung von
+Verpackungsfolien
+zur Herstellung von
+Faserzement
 
 18.—
 
@@ -2089,25 +2086,10 @@ frei
 1.—
 
 —.03
-
-zur Herstellung von
-Verpackungsfolien
-zur Herstellung von
-Faserzement
-
 ––.10
-
-zur Herstellung von
-fotografischen Filmen,
-auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten oder
-beschichteten Folien
-zum Bedrucken oder
-Beschriften
-
-10.—
-
 3.80
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 
 19
 
@@ -2115,38 +2097,45 @@ Beschriften
 
 Tarifnummer
 
-4104.
-4105.
-4106.
-
 Zollordnung im allgemeinen
 
 Warenbezeichnung
+
+3920.
+
+Andere Platten, Blätter und Folien aus
+10 00/ kompakten Kunststoffen, andere als aus
+71 90 Vulkanfiber, weder verstärkt,
+73 00/ geschichtet noch auf ähnliche Weise
+99 00 mit anderen Stoffen vereinigt, ohne
+Unterlage
+
+4104.
 
 Nasse an- oder vorgegerbte Leder, mit
 11 00 mehr als 50 Gewichtsprozent Wasser
 19 00
 
+4105.
+4106.
+
 Verwendung
 
+zur Herstellung von
+fotografischen Filmen,
+auch lediglich Auftragen einer Haftschicht
+für die lichtempfindliche Emulsion; Herstellung von antistatisierten
+oder beschichteten
+Folien zum Bedrucken
+oder Beschriften
 zum Gerben
 
-21 00
-31 00
-40 00
-91 00
 Sulfat-Holzzellstoff, anderer als solcher
 zum Auflösen
 
 zur Herstellung von
 Papier und Pappe oder
 Windeln und dgl.
-
-11 00
-19 00
-29 00
-21 00
-
 —.35
 
 4705.
@@ -2159,8 +2148,35 @@ Karton aus Zellulose, in Rollen,
 13 10 mit einem Quadratmetergewicht
 von mehr als 150 g
 
-4810.
 5007.
+
+20
+
+—.30
+
+21 00
+31 00
+40 00
+91 00
+
+11 00
+19 00
+29 00
+21 00
+
+4810.
+
+10.—
+
+10 00
+
+4703.
+
+4810.
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 Papier, glatt, unbedruckt, gebleicht,
 13 10 ohne mechanisch aufbereitete Fasern,
@@ -2177,28 +2193,6 @@ Gewebe aus Seide oder aus Abfällen
 20 20
 90 10
 90 20
-5007.
-Honan- und andere ähnliche ostasiatische
-20 10 Gewebe, ganz aus Wildseide, roh, abgekocht oder gebleicht
-5111.
-Streichgarngewebe aus Wolle oder aus
-11 00 feinen Tierhaaren
-19 00
-90 00
-
-20
-
-—.30
-
-10 00
-
-4703.
-
-4810.
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 zur Herstellung von
 Papier und Pappe oder
@@ -2228,26 +2222,24 @@ Stickerei
 frei
 150.—
 
-zum Färben oder
-Bedrucken
-
-200.—
-
-Ausbrennstoff für die
-Stickerei
-
-25.—
-
 631.146.31
 
 Zollbegünstigungsverordnung
 
 Tarifnummer
 
+5007.
+
 Warenbezeichnung
 
+Honan- und andere ähnliche ostasiatische
+20 10 Gewebe, ganz aus Wildseide, roh, abgekocht oder gebleicht
+5111.
+Streichgarngewebe aus Wolle oder aus
+11 00 feinen Tierhaaren
+19 00
+90 00
 5112.
-
 Kammgarngewebe aus Wolle oder aus
 11 10 feinen Tierhaaren
 11 90
@@ -2289,23 +2281,22 @@ Gewebe aus Baumwolle, roh oder
 5212.
 11 00
 21 00
-5402.
-Multifilament-Garne, rohweiss, im
-10 00 Titerbereich von 940 bis 1880 dtex
-5402.
-
-Synthetische Filamentgarne (andere als
-10 00 Nähgarne) aus Polyamid, roh, gebleicht
-41 00 oder weiss mattiert, nicht texturiert,
-51 00 ungezwirnt, von 16,7 Dezitex oder
-weniger, nicht in Aufmachung für den
-Einzelverkauf
 
 Verwendung
 
 Zollansatz
 Fr. je 100 kg
 brutto
+
+zum Färben oder
+Bedrucken
+
+200.—
+
+Ausbrennstoff für die
+Stickerei
+
+25.—
 
 Ausbrennstoff für die
 Stickerei
@@ -2327,27 +2318,30 @@ Stickerei
 
 20.—
 
-zur Herstellung von
-Seilen, Kordeln,
-Bändern und Gurten
-zum Umspinnen oder
-Umzwirnen
-
-40.—
-10.—
-
 21
 
 631.146.31
 
 Tarifnummer
 
+5402.
+
 Zollordnung im allgemeinen
 
 Warenbezeichnung
 
+Multifilament-Garne, rohweiss, im
+10 00 Titerbereich von 940 bis 1880 dtex
+
 5402.
 
+Synthetische Filamentgarne (andere als
+10 00 Nähgarne) aus Polyamid, roh, gebleicht
+41 00 oder weiss mattiert, nicht texturiert,
+51 00 ungezwirnt, von 16,7 Dezitex oder
+weniger, nicht in Aufmachung für den
+Einzelverkauf
+5402.
 Multifilament-Garne, rohweiss oder
 20 00 düsengefärbt, im Titerbereich von
 1100 bis 5500 dtex
@@ -2394,15 +2388,22 @@ Gewebe aus Filamentgarnen aus
 82 00
 91 00
 92 00
-5408.
-Gewebe aus künstlichen Filamentgarnen,
-21 00 einschliesslich Gewebe aus Erzeugnissen
-31 00 der Nr. 5405, roh, gebleicht oder weiss
-mattiert
 
 22
 
 Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zur Herstellung von
+Seilen, Kordeln,
+Bändern und Gurten
+zum Umspinnen oder
+Umzwirnen
+
+40.—
 
 zur Herstellung von
 Seilen, Kordeln,
@@ -2410,11 +2411,10 @@ Bänder und Gurten
 zum Zwirnen oder
 Weben
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 8.—
+
+10.—
+
 55.—
 
 zum Zwirnen oder
@@ -2435,21 +2435,16 @@ Stickerei
 
 10.—
 
+Ausbrennstoff für die
+Stickerei
+
 10.—
 
 30.—
 
 100.—
 
-Ausbrennstoff für die
-Stickerei
-
 30.—
-
-gewerbsmässige
-Stickerei
-
-70.—
 
 631.146.31
 
@@ -2457,10 +2452,15 @@ Zollbegünstigungsverordnung
 
 Tarifnummer
 
-5512.
+5408.
 
 Warenbezeichnung
 
+Gewebe aus künstlichen Filamentgarnen,
+21 00 einschliesslich Gewebe aus Erzeugnissen
+31 00 der Nr. 5405, roh, gebleicht oder weiss
+mattiert
+5512.
 Gewebe aus synthetischen Kurzfasern,
 11 00 roh, gebleicht oder gefärbt
 19 10
@@ -2512,22 +2512,20 @@ Gewebe aus künstlichen Kurzfasern, roh
 Gewirke aus Jute, im Eintauchverfahren
 91 00 mit Naturkautschuk imprägniert, am
 Stück
-5911.
-Kardentücher, mit Kautschuk oder
-10 00 ähnlichen Massen als Zwischenlage
-oder Auflage
-6210.
-Bekleidung aus Vliesstoff aus
-10 00 Polypropylen, für den Einmalgebrauch
 
 Verwendung
-
-gewerbsmässige
-Stickerei
 
 Zollansatz
 Fr. je 100 kg
 brutto
+
+gewerbsmässige
+Stickerei
+
+70.—
+
+gewerbsmässige
+Stickerei
 
 50.—
 
@@ -2550,16 +2548,6 @@ Teppichunterlagen
 
 38.—
 
-zur Herstellung von
-Kratzengarnituren
-
-5. —
-
-zur Verwendung in
-Spitälern und Kliniken
-
-40.––
-
 23
 
 631.146.31
@@ -2570,7 +2558,51 @@ Zollordnung im allgemeinen
 
 Warenbezeichnung
 
+5911.
+
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+Kardentücher, mit Kautschuk oder
+10 00 ähnlichen Massen als Zwischenlage
+oder Auflage
+6210.
+Bekleidung aus Vliesstoff aus
+10 00 Polypropylen, für den Einmalgebrauch
+
+zur Herstellung von
+Kratzengarnituren
+
+5. —
+
+zur Verwendung in
+Spitälern und Kliniken
+
+40.––
+
 6307.
+
+zur Verwendung in
+Spitälern und Kliniken
+
+40.––
+
+zum Reissen oder
+zur Herstellung
+von Putzlappen
+
+—.03
+
+zur Herstellung von
+Schlittschuhen oder
+Rollschuhen
+zur Herstellung von
+Filtern
+
+48.—
 
 Andere konfektionierte Waren aus
 90 99 Vliesstoff aus Polypropylen, für den
@@ -2602,31 +2634,6 @@ Gebrauchte Automobile aus Eisen
 Elektrobleche aus Siliciumstahl, in
 11 11/ Tafeln oder Bändern, ohne Rücksicht
 19 90 auf die Breite
-
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-zur Verwendung in
-Spitälern und Kliniken
-
-40.––
-
-zum Reissen oder
-zur Herstellung
-von Putzlappen
-
-—.03
-
-zur Herstellung von
-Schlittschuhen oder
-Rollschuhen
-zur Herstellung von
-Filtern
-
-48.—
 
 zum Shreddern
 
