@@ -1,0 +1,51 @@
+---
+jurisdiction: "CH"
+sr: "832.208"
+eli: "https://fedlex.data.admin.ch/eli/cc/1983/1070_1070_1070"
+title: "Verordnung vom 6. Juli 1983 über die Festsetzung der Prämienzuschläge für die Unfallverhütung"
+lang: "de"
+version: "1994-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1070_1070_1070/19940101/de/xml/fedlex-data-admin-ch-eli-cc-1983-1070_1070_1070-19940101-de-xml-6.xml"
+format: "akn"
+---
+
+832.208
+
+Verordnung <br>über die Festsetzung der Prämienzuschläge für die Unfallverhütung
+
+vom 6. Juli 1983 (Stand am 1. Januar 1994)
+
+Der Schweizerische Bundesrat,
+
+gestützt auf die Artikel 87 Absatz 1 und 88 Absatz 2<br>des Unfallversicherungsgesetzes[^1],
+
+verordnet:
+
+###### Art. 1
+
+<sup>1</sup> Der Prämienzuschlag für die Verhütung von Berufsunfällen und Berufskrankheiten beträgt 6<sup>1</sup>/2 Prozent der Nettoprämien der Berufsunfallversicherung.
+
+<sup>2</sup> Für die Betriebe, die nach Artikel 2 Absätze 2 und 3 der Verordnung vom 19. Dezember 1983[^2] über die Verhütung von Unfällen und Berufskrankheiten den Vorschriften über die Arbeitssicherheit nur teilweise unterstellt sind, wird der Prämienzuschlag nach folgender Tabelle festgesetzt:
+
+| Anteil der prämienpflichtigen Lohnsumme <br>der nicht unterstellten Arbeiten <br>an der gesamten prämienpflichtigen Lohnsumme | Ansatz <br>des Prämienzuschlages <br>in Prozent |
+|---|---|
+| weniger als 10 Prozent | 6,5 |
+| ab 10 Prozent | 6,0 |
+| ab 26 Prozent | 5,5 |
+| ab 42 Prozent | 5,0 |
+| ab 58 Prozent | 4,5 |
+| ab 74 Prozent | 4,0 |
+| ab 90 Prozent | 3,5[^3] |
+
+###### Art. 2[^4]
+
+Der Prämienzuschlag für die Verhütung von Nichtberufsunfällen beträgt <sup>¾</sup> Prozent der Nettoprämien der Nichtberufsunfallversicherung.
+
+###### Art. 3
+
+Diese Verordnung tritt am 1. Januar 1984 in Kraft.
+
+[^1]: SR 832.20
+[^2]: SR 832.30
+[^3]: Eingefügt durch Ziff. I der V vom 15. Juni 1987, in Kraft seit 1. Januar 1984 (AS 1987 832).
+[^4]: Fassung gemäss Ziff. I der V vom 30. Juni 1993, in Kraft seit 1. Januar 1994 (AS 1993 2071).
