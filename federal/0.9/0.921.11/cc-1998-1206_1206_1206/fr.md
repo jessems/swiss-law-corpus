@@ -4,24 +4,23 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206"
 title: "Accord international de 1994 sur les bois tropicaux, du 26 janvier 1994 (avec annexes)"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20010101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Accord international de 1994
-sur les bois tropicaux
-
 0.921.11
 
+Accord international de 1994
+sur les bois tropicaux
 Conclu à Genève le 26 janvier 1994
 Approuvé par l’Assemblée fédérale le 14 mars 19961
 Instrument de ratification déposé par la Suisse le 10 juin 1996
 Entré en vigueur à titre provisoire pour la Suisse le 1er janvier 1997
 
-(Etat le 5 août 2003)
+(Etat le 6 juillet 2004)
 
 Préambule
 Les Parties au présent Accord,
@@ -39,7 +38,8 @@ pour un consensus mondial sur la gestion, la conservation et l’exploitation é
 et le développement tenue en juin 1992 à Rio de Janeiro; la Convention-cadre des
 Nations Unies sur les changements climatiques3; et la Convention sur la diversité
 biologique4,
-Reconnaissant l’importance du bois d’œuvre pour l’économie des pays ayant des forêts productrices de bois d’œuvre,
+Reconnaissant l’importance du bois d’œuvre pour l’économie des pays ayant des
+forêts productrices de bois d’œuvre,
 Reconnaissant en outre le besoin de promouvoir et d’appliquer des principes directeurs et des critères comparables et appropriés pour la gestion, la conservation et
 l’exploitation écologiquement viable de tous les types de forêts productrices de bois
 d’œuvre,
@@ -134,8 +134,8 @@ g)
 
 Développer et contribuer à des mécanismes visant à apporter des ressources
 financières nouvelles et additionnelles et des compétences techniques dont il
-est besoin pour renforcer la capacité des membres producteurs d’atteindre
-les objectifs du présent Accord;
+est besoin pour renforcer la capacité des membres producteurs d’atteindre les
+objectifs du présent Accord;
 
 h)
 
@@ -196,17 +196,18 @@ dans la présente définition;
 et finis composés entièrement ou presque entièrement de bois tropicaux;
 3. Par «membre» il faut entendre un gouvernement ou une organisation intergouvernementale visée à l’article 5, qui a accepté d’être lié par le présent
 Accord, que celui-ci soit en vigueur à titre provisoire ou à titre définitif;
-4. Par «membre producteur» il faut entendre tout pays doté de ressources forestières tropicales et/ou exportateur net de bois tropicaux en termes de volume, qui est mentionné à l’annexe A et qui devient partie au présent Accord, ou tout pays non mentionné à l’annexe A, doté de ressources forestières tropicales et/ou exportateur net de bois tropicaux en termes de volume,
-qui devient partie à l’Accord et que le Conseil, avec l’assentiment dudit
-pays, déclare membre producteur;
+4. Par «membre producteur» il faut entendre tout pays doté de ressources forestières tropicales et/ou exportateur net de bois tropicaux en termes de volume,
+qui est mentionné à l’annexe A et qui devient partie au présent Accord, ou
+tout pays non mentionné à l’annexe A, doté de ressources forestières tropicales et/ou exportateur net de bois tropicaux en termes de volume, qui devient
+partie à l’Accord et que le Conseil, avec l’assentiment dudit pays, déclare
+membre producteur;
 5. Par «membre consommateur» il faut entendre tout pays mentionné à
 l’annexe B qui devient partie au présent Accord, ou tout pays non mentionné
 à l’annexe B qui devient partie à l’Accord et que le Conseil, avec
 l’assentiment dudit pays, déclare membre consommateur;
 6. Par «Organisation» il faut entendre l’Organisation internationale des bois
 tropicaux instituée conformément à l’article 3;
-7. Par «Conseil» il faut entendre le Conseil international des bois tropicaux
-institué conformément à l’article 6;
+7. Par «Conseil» il faut entendre le Conseil international des bois tropicaux institué conformément à l’article 6;
 8. Par «vote spécial» il faut entendre un vote requérant les deux tiers au moins
 des suffrages exprimés par les membres producteurs présents et votants et
 60% au moins des suffrages exprimés par les membres consommateurs présents et votants, comptés séparément, à condition que ces suffrages soient
@@ -214,13 +215,14 @@ exprimés par au moins la moitié des membres producteurs présents et votants e
 9. Par «vote à la majorité simple répartie» il faut entendre un vote requérant
 plus de la moitié des suffrages exprimés par les membres producteurs présents et votants et plus de la moitié des suffrages exprimés par les membres
 consommateurs présents et votants, comptés séparément;
-10. Par «exercice» il faut entendre la période allant du 1er janvier au 31 décembre inclus;
+
 4
 
 0.921.11
 
 Bois tropicaux
 
+10. Par «exercice» il faut entendre la période allant du 1er janvier au 31 décembre inclus;
 11. Par «monnaies librement utilisables» il faut entendre le deutsche mark, le
 dollar des Etats-Unis, le franc français, la livre sterling, le yen et toute autre
 monnaie éventuellement désignée par une organisation monétaire internationale compétente comme étant en fait couramment utilisée pour effectuer des
@@ -266,7 +268,6 @@ ratification, de l’acceptation ou de l’approbation, ou de la notification d�
 à titre provisoire, ou de l’adhésion est, dans le cas desdites organisations intergouvernementales, réputée valoir aussi pour la signature, la ratification, l’acceptation ou
 l’approbation, ou pour la notification d’application à titre provisoire, ou pour
 l’adhésion, par ces organisations intergouvernementales.
-
 5
 
 [RO 1991 1827]
@@ -299,11 +300,12 @@ Pouvoirs et fonctions du Conseil
 1. Le Conseil exerce tous les pouvoirs et s’acquitte, ou veille à l’accomplissement,
 de toutes les fonctions qui sont nécessaires à l’application des dispositions du présent Accord.
 2. Le Conseil, par un vote spécial, adopte les règlements qui sont nécessaires à
-l’application des dispositions du présent Accord, notamment son règlement intérieur, les règles de gestion financière et le statut du personnel de l’Organisation. Les
-règles de gestion financières régissent notamment les entrées et les sorties de fonds
-du compte administratif, du compte spécial et du Fonds pour le partenariat de Bali.
-Le Conseil peut, dans son règlement intérieur, prévoir une procédure lui permettant
-de prendre, sans se réunir, des décisions sur des questions spécifiques.
+l’application des dispositions du présent Accord, notamment son règlement intérieur,
+les règles de gestion financière et le statut du personnel de l’Organisation. Les règles
+de gestion financières régissent notamment les entrées et les sorties de fonds du
+compte administratif, du compte spécial et du Fonds pour le partenariat de Bali. Le
+Conseil peut, dans son règlement intérieur, prévoir une procédure lui permettant de
+prendre, sans se réunir, des décisions sur des questions spécifiques.
 3. Le Conseil tient les archives dont il a besoin pour s’acquitter des fonctions que le
 présent Accord lui confère.
 Art. 8
@@ -395,8 +397,7 @@ aient été réparties.
 4. Aux fins du calcul de la répartition des voix conformément au paragraphe 2 b) du
 présent article, il faut entendre par «ressources forestières tropicales» les formations
 forestières feuillues denses productives telles qu’elles sont définies par l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO).
-5. Les voix des membres consommateurs sont réparties comme suit: chaque membre
-consommateur dispose de 10 voix de base; le reste des voix est réparti entre les
+5. Les voix des membres consommateurs sont réparties comme suit: chaque membre consommateur dispose de 10 voix de base; le reste des voix est réparti entre les
 membres consommateurs proportionnellement au volume moyen de leurs importations nettes de bois tropicaux pendant la période triennale commençant quatre années civiles avant la répartition des voix.
 6. Le Conseil répartit les voix pour chaque exercice au début de sa première session
 de l’exercice conformément aux dispositions du présent article. Cette répartition
@@ -474,7 +475,6 @@ RS 0.453
 9
 
 0.921.11
-
 Art. 15
 
 Forêts
@@ -483,8 +483,8 @@ Admission d’observateurs
 
 Le Conseil peut inviter tout gouvernement non membre, ou l’une quelconque des
 organisations visées aux articles 14, 20 et 29, que concernent les activités de
-l’Organisation à assister en qualité d’observateur à l’une quelconque des réunions
-du Conseil.
+l’Organisation à assister en qualité d’observateur à l’une quelconque des réunions du
+Conseil.
 Art. 16
 
 Le Directeur exécutif et le personnel
@@ -501,10 +501,10 @@ catégorie des administrateurs est décidée par le Conseil par un vote spécial
 financier dans l’industrie ou le commerce des bois, ni dans des activités commerciales connexes.
 6. Dans l’exercice de leurs fonctions, le Directeur exécutif et les autres membres du
 personnel ne sollicitent ni n’acceptent d’instructions d’aucun membre ni d’aucune
-autorité extérieure à l’Organisation. Ils s’abstiennent de tout acte susceptible
-d’avoir des incidences défavorables sur leur situation de fonctionnaires internationaux responsables en dernier ressort devant le Conseil. Chaque membre de
-l’Organisation doit respecter le caractère exclusivement international des responsabilités du Directeur exécutif et des autres membres du personnel et ne pas chercher à
-les influencer dans l’exercice de leurs responsabilités.
+autorité extérieure à l’Organisation. Ils s’abstiennent de tout acte susceptible d’avoir
+des incidences défavorables sur leur situation de fonctionnaires internationaux responsables en dernier ressort devant le Conseil. Chaque membre de l’Organisation
+doit respecter le caractère exclusivement international des responsabilités du Directeur exécutif et des autres membres du personnel et ne pas chercher à les influencer
+dans l’exercice de leurs responsabilités.
 
 Chapitre V:
 Privilèges et immunités
@@ -591,10 +591,10 @@ est proportionnelle au rapport qui existe, au moment de l’adoption du budget a
 voix de l’ensemble des membres. Pour la fixation des contributions, les voix de chaque membre se comptent sans prendre en considération la suspension des droits de
 vote d’un membre ni la nouvelle répartition des voix qui en résulte.
 5. Le Conseil fixe la contribution initiale de tout membre qui adhère à
-l’Organisation après l’entrée en vigueur du présent Accord en fonction du nombre
-de voix que ce membre doit détenir et de la fraction non écoulée de l’exercice en
-cours, mais les contributions demandées aux autres membres pour l’exercice en
-cours ne s’en trouvent pas changées.
+l’Organisation après l’entrée en vigueur du présent Accord en fonction du nombre de
+voix que ce membre doit détenir et de la fraction non écoulée de l’exercice en cours,
+mais les contributions demandées aux autres membres pour l’exercice en cours ne
+s’en trouvent pas changées.
 6. Les contributions aux budgets administratifs sont exigibles le premier jour de
 chaque exercice. Les contributions des membres pour l’exercice au cours duquel ils
 deviennent membres de l’Organisation sont exigibles à la date à laquelle ils deviennent membres.
@@ -604,8 +604,7 @@ deux mois qui suivent cette demande, il est prié d’indiquer les raisons pour 
 sept mois après la date à laquelle elle est exigible, ses droits de vote sont suspendus
 jusqu’au versement intégral de sa contribution, à moins que le Conseil, par un vote
 spécial, n’en décide autrement. Si, au contraire, un membre a versé intégralement sa
-contribution au budget administratif dans les quatre mois qui suivent la date à
-laquelle elle est exigible en vertu du paragraphe 6 du présent article, ce membre bénéficie d’une remise de contribution selon les modalités fixées par le Conseil dans
+contribution au budget administratif dans les quatre mois qui suivent la date à laquelle elle est exigible en vertu du paragraphe 6 du présent article, ce membre bénéficie d’une remise de contribution selon les modalités fixées par le Conseil dans
 les règles de gestion financière de l’Organisation.
 8. Un membre dont les droits ont été suspendus en application du paragraphe 7 du
 présent article reste tenu de verser sa contribution.
@@ -655,10 +654,10 @@ au moment opportun et dans les cas appropriés, il parrainerait des projets en v
 leur financement au moyen de prêts, lorsqu’un ou plusieurs membres ont volontairement assumé toutes obligations et responsabilités concernant ces prêts. L’Organisation n’assume aucune obligation pour ces prêts.
 7. Le Conseil peut désigner et parrainer toute entité, avec l’agrément de celle-ci, y
 compris un membre ou groupe de membres, qui recevra des prêts pour le financement de projets approuvés et assumera toutes les obligations qui en découlent, étant
-entendu que l’Organisation se réserve le droit de surveiller l’emploi des ressources
-et de suivre l’exécution des projets ainsi financés. Toutefois, l’Organisation n’est
-pas responsable des garanties données volontairement par un membre quelconque
-ou par d’autres entités.
+entendu que l’Organisation se réserve le droit de surveiller l’emploi des ressources et
+de suivre l’exécution des projets ainsi financés. Toutefois, l’Organisation n’est pas
+responsable des garanties données volontairement par un membre quelconque ou par
+d’autres entités.
 8. L’appartenance à l’Organisation n’entraîne, pour aucun membre, de responsabilité quelconque à raison des emprunts contractés ou des prêts consentis pour des
 projets par tout autre membre ou toute autre entité.
 9. Si des contributions volontaires sans affectation déterminée sont offertes à
@@ -675,7 +674,6 @@ convienne autrement.
 13
 
 0.921.11
-
 Art. 21
 
 Forêts
@@ -717,7 +715,8 @@ bois d’œuvre.
 5. Le Conseil examine chaque année le caractère adéquat des ressources dont dispose le Fonds et s’efforce d’obtenir les ressources supplémentaires dont ont besoin
 les membres producteurs pour répondre à la finalité du Fonds. La capacité des membres d’exécuter la stratégie mentionnée à l’alinéa a) du paragraphe 4 du présent article est influencée par la disponibilité des ressources.
 6. Le Conseil définit les politiques et les règles de gestion financière relatives au
-fonctionnement du Fonds, y compris les règles concernant la liquidation des comptes à la fin ou à l’expiration du présent Accord.
+fonctionnement du Fonds, y compris les règles concernant la liquidation des comptes
+à la fin ou à l’expiration du présent Accord.
 Art. 22
 
 Modes de paiement
@@ -798,14 +797,14 @@ g)
 
 De la nécessité d’éviter les chevauchements d’efforts.
 
-15
+3. Le Conseil met en place un programme et des procédures pour la soumission,
+l’étude et le classement par ordre de priorité des avant-projets et des projets sollici15
 
 0.921.11
 
 Forêts
 
-3. Le Conseil met en place un programme et des procédures pour la soumission,
-l’étude et le classement par ordre de priorité des avant-projets et des projets sollicitant un financement de l’Organisation, ainsi que pour leur exécution, leur suivi et
+tant un financement de l’Organisation, ainsi que pour leur exécution, leur suivi et
 leur évaluation. Le Conseil se prononce sur l’approbation des avant-projets et des
 projets destinés à être financés ou parrainés conformément aux articles 20 et 21.
 4. Le Directeur exécutif peut suspendre le déboursement des fonds de l’Organisation pour un avant-projet ou un projet si ces fonds ne sont pas utilisés conformément au descriptif du projet, ou en cas d’abus de confiance, de gaspillage, de négligence ou de mauvaise gestion. Le Directeur exécutif présente un rapport au Conseil
@@ -837,8 +836,7 @@ Comité financier et administratif.
 3. Chaque comité est ouvert à la participation de tous les membres. Le règlement
 intérieur des comités est arrêté par le Conseil.
 4. Les comités et organes subsidiaires visés aux paragraphes 1 et 2 du présent article
-sont responsables devant le Conseil et travaillent sous sa direction générale. Les
-réunions des comités et organes subsidiaires sont convoquées par le Conseil.
+sont responsables devant le Conseil et travaillent sous sa direction générale. Les réunions des comités et organes subsidiaires sont convoquées par le Conseil.
 Art. 27
 
 Fonctions des comités
@@ -863,17 +861,18 @@ Suivre de manière continue le marché international des bois, sa situation
 courante et les perspectives à court terme sur la base des données visées à
 l’alinéa b) ci-dessus et d’autres informations pertinentes, y compris des informations sur les échanges hors statistiques;
 
-Bois tropicaux
-
-0.921.11
-
 d)
 
 Adresser des recommandations au Conseil sur le besoin et la nature d’études
 appropriées sur les bois tropicaux, y compris les prix, l’élasticité du marché,
 les produits de substitution, la commercialisation de nouveaux produits et les
-perspectives à long terme du marché international des bois d’œuvre tropicaux, suivre l’exécution des études demandées par le Conseil et les examiner;
+perspectives à long terme du marché international des bois d’œuvre tropi-
 
+Bois tropicaux
+
+0.921.11
+
+caux, suivre l’exécution des études demandées par le Conseil et les examiner;
 e)
 
 S’acquitter de toutes autres tâches qui lui sont confiées par le Conseil au sujet des aspects économiques, techniques et statistiques des bois;
@@ -883,57 +882,76 @@ f)
 Faciliter la coopération technique en faveur des pays membres en développement pour l’amélioration de leurs services statistiques pertinents.
 
 2. Les fonctions du Comité du reboisement et de la gestion forestière sont les suivantes:
-a) Promouvoir la coopération entre les membres en tant que partenaires dans le
+a)
+
+Promouvoir la coopération entre les membres en tant que partenaires dans le
 développement des activités forestières dans les pays membres, notamment
 dans les domaines suivants:
 i) Reboisement;
 ii) Réhabilitation;
 iii) Gestion forestière;
-b) Encourager l’accroissement de l’assistance technique et du transfert de technologie vers les pays en développement dans les domaines du reboisement et
+
+b)
+
+Encourager l’accroissement de l’assistance technique et du transfert de technologie vers les pays en développement dans les domaines du reboisement et
 de la gestion forestière;
-c) Suivre les activités en cours dans ces domaines; déterminer et examiner les
+
+c)
+
+Suivre les activités en cours dans ces domaines; déterminer et examiner les
 problèmes et les solutions possibles en coopération avec les organisations
 compétentes;
-d) Examiner régulièrement les besoins futurs du commerce international des
+
+d)
+
+Examiner régulièrement les besoins futurs du commerce international des
 bois d’œuvre tropicaux et, sur cette base, déterminer et examiner les plans et
 les mesures possibles et appropriés dans les domaines du reboisement, de la
 réhabilitation et de la gestion forestière;
-e) Faciliter le transfert de connaissances en matière de reboisement et de gestion forestière, avec l’aide des organisations compétentes;
-f) Coordonner et harmoniser ces activités en vue d’une coopération dans le domaine du reboisement et de la gestion forestière, avec les activités pertinentes menées ailleurs, notamment sous l’égide de l’Organisation des Nations
+
+e)
+
+Faciliter le transfert de connaissances en matière de reboisement et de gestion forestière, avec l’aide des organisations compétentes;
+
+f)
+
+Coordonner et harmoniser ces activités en vue d’une coopération dans le domaine du reboisement et de la gestion forestière, avec les activités pertinentes menées ailleurs, notamment sous l’égide de l’Organisation des Nations
 Unies pour l’alimentation et l’agriculture (FAO), du Programme des Nations
 Unies pour l’environnement (PNUE), de la Banque mondiale, du Programme des Nations Unies pour le développement (PNUD), des banques régionales de développement et d’autres organisations compétentes.
+
 3. Les fonctions du Comité de l’industrie forestière sont les suivantes:
-a) Promouvoir la coopération entre pays membres en tant que partenaires dans
+a)
+
+Promouvoir la coopération entre pays membres en tant que partenaires dans
 le développement des activités de transformation assurées par les pays membres producteurs, notamment dans les domaines suivants:
 i) Développement de produits grâce au transfert de technologie;
 ii) Mise en valeur des ressources humaines et formation;
+iii) Normalisation de la nomenclature des bois tropicaux;
+iv) Harmonisation des spécifications concernant les produits transformés;
+
 17
 
 0.921.11
 
 Forêts
 
-iii)
-iv)
-v)
-vi)
-
+v) Encouragement à l’investissement et aux coentreprises;
+vi) Commercialisation, y compris la promotion des essences moins
+connues et moins employées;
 b)
 
-c)
-
-d)
-
-Normalisation de la nomenclature des bois tropicaux;
-Harmonisation des spécifications concernant les produits transformés;
-Encouragement à l’investissement et aux coentreprises;
-Commercialisation, y compris la promotion des essences moins connues et moins employées;
 Favoriser l’échange d’informations pour faciliter les changements structurels
 qu’implique la transformation accrue et plus poussée, dans l’intérêt de tous
 les pays membres, en particulier des pays membres en développement;
+
+c)
+
 Suivre les activités en cours dans ce domaine, et déterminer et examiner les
 problèmes et leurs solutions possibles en coopération avec les organisations
 compétentes;
+
+d)
+
 Encourager l’accroissement de la coopération technique pour la transformation des bois d’œuvre tropicaux au profit des pays membres producteurs.
 
 4. Afin de promouvoir la conduite équilibrée des activités de l’Organisation concernant la politique générale et les projets, le Comité de l’information économique et de
@@ -981,16 +999,16 @@ qui leur sont confiées par le Conseil.
 5. La recherche-développement est une fonction commune des comités visés aux
 paragraphes 1, 2 et 3 du présent article.
 6. Les fonctions du Comité financier et administratif sont les suivantes:
+a)
 
 18
+
+Examiner les propositions concernant le budget administratif et les opérations de gestion de l’Organisation et adresser des recommandations au
+Conseil quant à leur approbation;
 
 0.921.11
 
 Bois tropicaux
-
-a)
-
-Examiner les propositions concernant le budget administratif et les opérations de gestion de l’Organisation et adresser des recommandations au Conseil quant à leur approbation;
 
 b)
 
@@ -1033,11 +1051,17 @@ Art. 29
 Statistiques, études et information
 
 1. Le Conseil établit des relations étroites avec les organisations intergouvernementales, gouvernementales et non gouvernementales compétentes pour faciliter
-l’obtention de données et d’informations récentes et fiables sur le commerce des
-bois tropicaux ainsi que de données pertinentes sur les bois non tropicaux et sur la
-gestion durable des forêts productrices de bois d’œuvre. Selon qu’elle le juge nécessaire pour le fonctionnement du présent Accord, l’Organisation, en coopération avec
-ces organisations, rassemble, collige et, s’il y a lieu, publie des renseignements statistiques sur la production, l’offre, le commerce, les stocks, la consommation et les
-prix du marché des bois, sur l’étendue des ressources en bois d’œuvre et sur la gestion des forêts productrices de bois d’œuvre.
+l’obtention de données et d’informations récentes et fiables sur le commerce des bois
+tropicaux ainsi que de données pertinentes sur les bois non tropicaux et sur la gestion
+durable des forêts productrices de bois d’œuvre. Selon qu’elle le juge nécessaire
+pour le fonctionnement du présent Accord, l’Organisation, en coopération avec ces
+organisations, rassemble, collige et, s’il y a lieu, publie des renseignements statistiques sur la production, l’offre, le commerce, les stocks, la consommation et les prix
+du marché des bois, sur l’étendue des ressources en bois d’œuvre et sur la gestion
+des forêts productrices de bois d’œuvre.
+2. Les membres communiquent, dans toute la mesure où leur législation nationale le
+permet et dans un délai raisonnable, des statistiques et des informations sur les bois,
+leur commerce et les activités visant à assurer une gestion durable des forêts productrices de bois d’œuvre, ainsi que d’autres renseignements demandés par le Conseil. Le Conseil décide du type d’informations à fournir en application du présent
+paragraphe et de la manière dont ces informations doivent être présentées.
 
 19
 
@@ -1045,10 +1069,6 @@ prix du marché des bois, sur l’étendue des ressources en bois d’œuvre et 
 
 Forêts
 
-2. Les membres communiquent, dans toute la mesure où leur législation nationale le
-permet et dans un délai raisonnable, des statistiques et des informations sur les bois,
-leur commerce et les activités visant à assurer une gestion durable des forêts productrices de bois d’œuvre, ainsi que d’autres renseignements demandés par le Conseil. Le Conseil décide du type d’informations à fournir en application du présent
-paragraphe et de la manière dont ces informations doivent être présentées.
 3. Le Conseil fait périodiquement établir les études nécessaires sur les tendances et
 sur les problèmes à court terme et à long terme des marchés internationaux des bois
 ainsi que sur les progrès accomplis dans la voie d’une gestion durable des forêts
@@ -1099,14 +1119,13 @@ bois d’œuvre et des questions connexes dans les pays membres;
 
 b)
 
-Les flux de ressources et les besoins en ce qui concerne les objectifs, les
-critères et les principes directeurs fixés par l’Organisation.
+Les flux de ressources et les besoins en ce qui concerne les objectifs, les critères et les principes directeurs fixés par l’Organisation.
 
 5. Sur demande, le Conseil s’attache à renforcer la capacité technique des pays
 membres, en particulier des pays membres en développement, de se procurer les
 données nécessaires à un partage de l’information adéquat, notamment en fournissant aux membres des ressources pour la formation et des facilités.
-6. Les résultats de l’examen sont consignés dans les rapports sur les délibérations
-du Conseil.
+6. Les résultats de l’examen sont consignés dans les rapports sur les délibérations du
+Conseil.
 
 20
 
@@ -1154,20 +1173,19 @@ mesures appropriées conformément aux paragraphes 3 et 4 de la section III de l
 2. Les membres appartenant à la catégorie des pays les moins avancés telle qu’elle
 est définie par l’Organisation des Nations Unies peuvent demander au Conseil à bénéficier de mesures spéciales, conformément au paragraphe 4 de la section III de la
 résolution 93 (IV) et aux paragraphes 56 et 57 de la Déclaration de Paris et du Programme d’action pour les années 90 en faveur des pays les moins avancés.
+
+21
+
+0.921.11
 Art. 35
+
+Forêts
 
 Réexamen
 
 Le Conseil réexaminera le champ d’application du présent Accord quatre ans après
 l’entrée en vigueur de celui-ci.
-
-21
-
-0.921.11
-
 Art. 36
-
-Forêts
 
 Non-discrimination
 
@@ -1209,14 +1227,6 @@ Adhésion
 
 1. Les gouvernements de tous les Etats peuvent adhérer au présent Accord aux conditions déterminées par le Conseil, qui comprennent un délai pour le dépôt des instruments d’adhésion. Le Conseil peut toutefois accorder une prorogation aux gouvernements qui ne sont pas en mesure d’adhérer dans le délai fixé.
 2. L’adhésion se fait par le dépôt d’un instrument d’adhésion auprès du dépositaire.
-Art. 40
-
-Notification d’application à titre provisoire
-
-Un gouvernement signataire qui a l’intention de ratifier, d’accepter ou d’approuver
-le présent Accord, ou un gouvernement pour lequel le Conseil a fixé des conditions
-d’adhésion mais qui n’a pas encore pu déposer son instrument, peut à tout moment
-notifier au dépositaire qu’il appliquera l’Accord à titre provisoire, soit quand celui-
 
 8
 
@@ -1228,7 +1238,15 @@ notifier au dépositaire qu’il appliquera l’Accord à titre provisoire, soit
 
 Bois tropicaux
 
-ci entrera en vigueur conformément à l’article 41 soit, s’il est déjà en vigueur, à une
+Art. 40
+
+Notification d’application à titre provisoire
+
+Un gouvernement signataire qui a l’intention de ratifier, d’accepter ou d’approuver
+le présent Accord, ou un gouvernement pour lequel le Conseil a fixé des conditions
+d’adhésion mais qui n’a pas encore pu déposer son instrument, peut à tout moment
+notifier au dépositaire qu’il appliquera l’Accord à titre provisoire, soit quand celui-ci
+entrera en vigueur conformément à l’article 41 soit, s’il est déjà en vigueur, à une
 date spécifiée.
 Art. 41
 
@@ -1259,7 +1277,13 @@ l’article 40, qu’il appliquera le présent Accord à titre provisoire et qui
 instrument de ratification, d’acceptation, d’approbation ou d’adhésion après l’entrée
 en vigueur de l’Accord, celui-ci entrera en vigueur à la date de ce dépôt.
 5. Le Directeur exécutif de l’Organisation convoquera le Conseil aussitôt que possible après l’entrée en vigueur du présent Accord.
+
+23
+
+0.921.11
 Art. 42
+
+Forêts
 
 Amendements
 
@@ -1269,12 +1293,6 @@ au présent Accord.
 qu’ils acceptent l’amendement.
 3. Un amendement entre en vigueur 90 jours après que le dépositaire a reçu des
 notifications d’acceptation de membres constituant au moins les deux tiers des
-23
-
-0.921.11
-
-Forêts
-
 membres producteurs et totalisant au moins 75% des voix des membres producteurs,
 et de membres constituant au moins les deux tiers des membres consommateurs et
 totalisant au moins 75% des voix des membres consommateurs.
@@ -1308,6 +1326,13 @@ Si le Conseil conclut qu’un membre a manqué aux obligations que le présent A
 lui impose et s’il décide en outre que ce manquement entrave sérieusement le fonctionnement de l’Accord, il peut, par un vote spécial, exclure ce membre de l’Accord.
 Le Conseil en donne immédiatement notification au dépositaire. Ledit membre cesse
 d’être partie au présent Accord six mois après la date de la décision du Conseil.
+
+24
+
+0.921.11
+
+Bois tropicaux
+
 Art. 45
 
 Liquidation des comptes des membres qui se retirent ou sont
@@ -1316,9 +1341,6 @@ amendement
 
 1. Le Conseil procède à la liquidation des comptes d’un membre qui cesse d’être
 partie au présent Accord en raison:
-
-24
-
 a)
 
 De la non-acceptation d’un amendement à l’Accord en application de
@@ -1327,10 +1349,6 @@ l’article 42;
 b)
 
 Du retrait de l’Accord en application de l’article 43; ou
-
-0.921.11
-
-Bois tropicaux
 
 c)
 
@@ -1361,6 +1379,19 @@ est en cours de prorogation en vertu du paragraphe 2 ou du paragraphe 3 du prés
 article, le présent Accord, tel qu’il a été prorogé, prend fin au moment de l’entrée en
 vigueur du nouvel accord.
 5. Le Conseil peut à tout moment, par un vote spécial, décider de mettre fin au présent Accord avec effet à la date de son choix.
+
+9
+
+Le présent accord a été prorogé jusqu’au 31 déc. 2003 par la D 4 du Conseil du
+30 mai 2000 (RO 2003 1452) et jusqu'au 31 déc. 2006 par la D 9 du Conseil du
+4 nov. 2003 (RO 2004 3297).
+
+25
+
+0.921.11
+
+Forêts
+
 6. Nonobstant la fin du présent Accord, le Conseil continue d’exister pendant une
 période ne dépassant pas 18 mois pour procéder à la liquidation de l’Organisation, y
 compris la liquidation des comptes et, sous réserve des décisions pertinentes à prendre par un vote spécial, il a pendant ladite période les pouvoirs et fonctions qui peuvent lui être nécessaires à ces fins.
@@ -1371,19 +1402,7 @@ Art. 47
 Réserves
 
 Aucune réserve ne peut être faite en ce qui concerne l’une quelconque des dispositions du présent Accord.
-
-9
-
-Le présent accord a été prorogé jusqu'au 31 déc. 2003 par la D 4 du Conseil du
-30 mai 2000 (RO 2003 1452).
-
-25
-
-0.921.11
-
 Art. 48
-
-Forêts
 
 Dispositions supplémentaires et dispositions transitoires
 
@@ -1481,7 +1500,6 @@ Zaïre
 9
 10
 23
--
 
 Total
 
@@ -1576,22 +1594,22 @@ Total
 
 Bois tropicaux
 
-Champ d’application de l’accord le 1er janvier 199811
+Champ d’application de l’accord le 17 mars 200411
 Lors d’une réunion convoquée le 13 septembre 1996 à Genève par le Secrétaire général de l’Organisation des Nations Unies, l’organisation intergouvernementale et
 les Gouvernements suivants ont décidé de mettre l’accord en vigueur à titre provisoire entre eux et en totalité, à compter du 1er janvier 1997:
 Allemagne
 Australie
-Autriche12
+Autriche14
 Belgique
-Brésil14
+Brésil15
 Cambodge
 Cameroun
 Canada
-République centrafricaine15
+République centrafricaine17
 Chine
 Colombie
 Congo
-République démocratique du Congo17
+République démocratique du Congo20
 Corée (Sud)
 Côte d’Ivoire
 Danemark
@@ -1602,6 +1620,8 @@ Etats-Unis
 Fidji
 Finlande
 France
+Gabon
+Ghana
 
 11
 12
@@ -1610,18 +1630,25 @@ France
 15
 16
 17
+18
+19
+20
+21
+22
 
-Gabon
-Ghana
-Grèce13
+Grèce12
+Guatemala13
 Honduras
 Inde
 Malaisie
 Indonésie
+Irlande16
 Japon
 Luxembourg
+Mexique18
 Myanmar
-Népal16
+Népal19
+Nigéria21
 Norvège
 Nouvelle-Zélande
 Panama
@@ -1633,16 +1660,22 @@ Royaume-Uni
 Suède
 Suisse
 Thaïlande
+Vanuatu22
 Communauté européenne
 
 Le champ d’application détaillé sera publié au moment de l’entrée en vigueur à titre
 définitif de l’accord.
+Entré en vigueur à titre provisoire à compter du 13 oct. 1997.
+Entré en vigueur à titre provisoire à compter du 3 mai 2001.
 Entré en vigueur à titre provisoire à compter du 16 mai 1997.
-Entré en vigueur à titre provisoire à compter du 13 octobre 1997.
-Entré en vigueur à titre provisoire à compter du 28 novembre 1997.
+Entré en vigueur à titre provisoire à compter du 28 nov. 1997.
+Entré en vigueur à titre provisoire à compter du 18 août 2000.
 Entré en vigueur à titre provisoire à compter du 23 mai 1997.
+Entré en vigueur à titre provisoire à compter du 11 mars 2004.
 Entré en vigueur à titre provisoire à compter du 23 mai 1997.
 Entré en vigueur à titre provisoire à compter du 27 mars 1997.
+Entré en vigueur à titre provisoire à compter du 28 fév. 2002.
+Entré en vigueur à titre provisoire à compter du 19 mai 2000.
 
 29
 
