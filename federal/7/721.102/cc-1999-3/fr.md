@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/3"
 title: "Ordonnance du 7 décembre 1998 concernant la sécurité des ouvrages d'accumulation (Ordonnance sur les ouvrages d'accumulation, OSOA)"
 short: "OSOA"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/3/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-3-19990101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/3/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-3-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,17 @@ sur la sécurité des ouvrages d’accumulation
 
 721.102
 
-(OSOA)
-du 7 décembre 1998 (Etat le 12 janvier 1999)
+(Ordonnance sur les ouvrages d’accumulation, OSOA)
+du 7 décembre 1998 (Etat le 30 décembre 2003)
 
 Le Conseil fédéral suisse,
-vu l’art. 3bis de la loi fédérale du 22 juin 1877 sur la police des eaux 1,
+vu l’art. 3bis de la loi fédérale du 22 juin 1877 sur la police des eaux1,
 arrête:
 
-Chapitre 1: Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 Champ d’application
@@ -35,24 +38,38 @@ retenue est supérieure à 50 000 m3.
 2 Elle s’applique également aux ouvrages d’accumulation de moindres dimensions
 
 lorsqu’ils représentent un danger particulier pour les personnes ou les biens.
-3 Elle ne s’applique pas aux ouvrages d’accumulation dont il est établi qu’ils ne re-
+3 Elle ne s’applique pas aux ouvrages d’accumulation dont il est établi qu’ils ne
 
-présentent pas un danger particulier pour les personnes ou les biens.
+représentent pas un danger particulier pour les personnes ou les biens.
 Art. 2
 
 Définitions
 
-1 Sont considérés comme ouvrages d’accumulation les aménagements destinés à re-
+1 Sont considérés comme ouvrages d’accumulation les aménagements destinés à
 
-lever un plan d’eau ou à accumuler de l’eau ou des boues. Les ouvrages destinés à
+relever un plan d’eau ou à accumuler de l’eau ou des boues. Les ouvrages destinés à
 retenir les matériaux charriés, la glace ou la neige sont également des ouvrages
 d’accumulation s’ils sont susceptibles de retenir les eaux (bassin de rétention).
 2 Par exploitant d’un ouvrage d’accumulation, on entend la personne qui le construit,
 
 le détient ou l’exploite.
 
-Chapitre 2: Sécurité structurale
-Section 1: Construction
+RO 1999 4
+1
+RS 721.10
+
+1
+
+721.102
+
+Travaux publics
+
+Chapitre 2
+Section 1
+
+Sécurité structurale
+Construction
+
 Art. 3
 
 Principe
@@ -61,29 +78,16 @@ Principe
 
 l’état des connaissances scientifiques et techniques de manière que leur sécurité reste
 assurée dans tous les cas de charge et d’exploitation prévisibles.
-
-RO 1999 4
-RS 721.10
-
-1
-
-1
-
-721.102
-
-Travaux publics
-
 2 L’autorité de surveillance peut ordonner des mesures constructives particulières, si
-
 cela s’avère nécessaire à la prévention contre des actes de sabotage.
+
 Art. 4
 
 Organes de décharge
 
-Le niveau de la retenue d’un ouvrage d’accumulation doit pouvoir être abaissé en cas
-de danger imminent; la retenue doit pouvoir être vidée pour des travaux de contrôle et
-d’entretien. A cet effet, elle doit être équipée au moins d’une vidange de fond ou d’une
-vanne de fond, chacune de capacité suffisante.
+Le niveau de la retenue d’un ouvrage d’accumulation doit pouvoir être abaissé en
+cas de danger imminent; la retenue doit pouvoir être vidée pour des travaux de contrôle et d’entretien. A cet effet, elle doit être équipée au moins d’une vidange de
+fond ou d’une vanne de fond, chacune de capacité suffisante.
 Art. 5
 
 Approbation des projets
@@ -92,14 +96,14 @@ Approbation des projets
 
 compris les ouvrages annexes importants du point de vue de la sécurité, doit être
 approuvé par l’autorité de surveillance avant le commencement des travaux.
-2 Les modifications du projet en cours de travaux de construction ou de transformation
+2 Les modifications du projet en cours de travaux de construction ou de transforma-
 
-doivent être portées à la connaissance de l’autorité de surveillance et approuvées par
-celle-ci.
+tion doivent être portées à la connaissance de l’autorité de surveillance et approuvées
+par celle-ci.
 3 Lorsqu’une autorisation de construire doit être délivrée par la Confédération ou le
 
-canton, l’approbation du projet est intégrée à cette autorisation. Dans ce cas, elle n’est
-pas attaquable indépendamment de cette autorisation.
+canton, l’approbation du projet est intégrée à cette autorisation. Dans ce cas, elle
+n’est pas attaquable indépendamment de cette autorisation.
 Art. 6
 
 Exécution des travaux
@@ -126,28 +130,30 @@ les résultats de toutes les mesures effectuées;
 
 e.
 
-les plans conformes à l’exécution les plus importants et un rapport sur le déroulement des travaux.
+les plans conformes à l’exécution les plus importants et un rapport sur le
+déroulement des travaux.
 
 2 L’autorité de surveillance contrôle que les travaux ont été exécutés conformément
 
 aux plans approuvés; le résultat du contrôle doit être consigné dans un procès-verbal
 de réception.
-
-Section 2: Exploitation
-Art. 7
-
-Première mise en eau
-
-1 La première mise en eau d’un ouvrage d’accumulation ou sa première mise en ser-
-
-vice doit être autorisée par l’autorité de surveillance.
-
 2
 
 Sécurité des ouvrages d'accumulation
 
+Section 2
+
+Exploitation
+
+Art. 7
+
+Première mise en eau
+
 721.102
 
+1 La première mise en eau d’un ouvrage d’accumulation ou sa première mise en ser-
+
+vice doit être autorisée par l’autorité de surveillance.
 2 Le relèvement du niveau normal de retenue d’un ouvrage d’accumulation ou sa
 
 remise en eau après une réfection dictée par des considérations de sécurité requièrent
@@ -184,6 +190,7 @@ en tout temps la sécurité de celui-ci.
 
 élabore des consignes de service et de surveillance de l’ouvrage
 d’accumulation pour l’exploitation normale et pour les cas d’événements extraordinaires et les transmet à l’autorité de surveillance pour approbation.
+
 3 L’autorité de surveillance peut autoriser des exceptions si les circonstances le jus-
 
 tifient.
@@ -196,9 +203,8 @@ Entretien
 Il remédie immédiatement à tout défaut de sécurité et en informe l’autorité de surveillance.
 2 Si l’exploitant de l’ouvrage d’accumulation est en demeure dans l’exécution des
 
-travaux d’entretien ou de réhabilitation, l’autorité de surveillance ordonne l’exécution
-des mesures nécessaires ou, s’il ne donne pas suite aux sommations, exige le vidage
-de la retenue.
+travaux d’entretien ou de réhabilitation, l’autorité de surveillance ordonne l’exécution des mesures nécessaires ou, s’il ne donne pas suite aux sommations, exige le
+vidage de la retenue.
 Art. 11
 
 Impact d’autres constructions sur la sécurité
@@ -207,17 +213,20 @@ Impact d’autres constructions sur la sécurité
 
 ceptible de porter atteinte à la sécurité d’un ouvrage d’accumulation existant,
 l’autorité compétente est tenue de consulter l’autorité de surveillance.
-2 L’autorité de surveillance peut faire étudier les impacts de la réalisation ou de la
-
-modification de la construction et ordonner que soient prises des mesures de conservation des preuves. Les frais sont à la charge du maître de l’ouvrage.
-
 3
 
 721.102
 
 Travaux publics
 
-Chapitre 3: Surveillance
+2 L’autorité de surveillance peut faire étudier les impacts de la réalisation ou de la
+
+modification de la construction et ordonner que soient prises des mesures de conservation des preuves. Les frais sont à la charge du maître de l’ouvrage.
+
+Chapitre 3
+
+Surveillance
+
 Art. 12
 
 Contrôle de l’état et du comportement
@@ -229,8 +238,7 @@ mesures effectuées automatiquement doivent être contrôlés si possible une fo
 mois à l’aide de mesures manuelles.
 2 L’exploitant contrôle chaque année le bon fonctionnement des organes de décharge
 
-équipés de vannes; l’essai doit être effectué à niveau de retenue élevé et avec passage
-d’eau (essai avec lâchure).
+équipés de vannes; l’essai doit être effectué à niveau de retenue élevé et avec passage d’eau (essai avec lâchure).
 Art. 13
 
 Contrôle technique
@@ -263,23 +271,24 @@ Obligation d’informer
 1 L’exploitant de l’ouvrage d’accumulation indique à l’autorité de surveillance le
 
 professionnel expérimenté et les experts qu’il a choisis pour effectuer les contrôles.
-En cas de doute fondé sur leurs qualifications, l’autorité de surveillance peut les refuser.
+En cas de doute fondé sur leurs qualifications, l’autorité de surveillance peut les
+refuser.
 2 L’exploitant communique à temps à l’autorité de surveillance les dates des essais
 
 avec lâchure et des visites de l’ouvrage d’accumulation effectuées dans le cadre des
 contrôles techniques et des examens de la sécurité; il lui annonce les vidages prévus
 de la retenue.
-3 Les résultats des contrôles de l’état et du comportement, des contrôles techniques et
-
-des examens de la sécurité doivent être portés dans les plus brefs délais à la connaissance de l’autorité de surveillance.
 
 4
 
 Sécurité des ouvrages d'accumulation
 
-Art. 16
-
 721.102
+
+3 Les résultats des contrôles de l’état et du comportement, des contrôles techniques
+
+et des examens de la sécurité doivent être portés dans les plus brefs délais à la connaissance de l’autorité de surveillance.
+Art. 16
 
 Dossier
 
@@ -327,15 +336,18 @@ les rapports sur les incidents et sur les anomalies d’exploitation.
 
 tifient.
 
-Chapitre 4: Plan en cas d’urgence
+Chapitre 4
+
+Plan en cas d’urgence
+
 Art. 17
 
 Dispositions en cas d’urgence
 
 1 L’exploitant prend des dispositions pour le cas où l’exploitation sûre de l’ouvrage
 
-d’accumulation ne serait plus garantie du fait d’un comportement anormal ou à la suite
-d’événements naturels, d’actes de sabotage ou d’autres événements semblables.
+d’accumulation ne serait plus garantie du fait d’un comportement anormal ou à la
+suite d’événements naturels, d’actes de sabotage ou d’autres événements semblables.
 2 En cas d’urgence, il doit prendre toutes les mesures nécessaires afin d’éviter toute
 
 mise en danger des personnes et des biens. Il prévient immédiatement l’autorité de
@@ -349,78 +361,47 @@ Protection de la population
 
 1 Les dispositions pour les cas d’urgence comprennent un plan pour avertir les auto-
 
-rités et pour alerter la population. L’autorité de surveillance peut alléger ces exigences
-pour les bassins de rétention.
-2 La Confédération, les cantons et les communes veillent, grâce aux moyens ordinaires
-
-et aux structures de la protection de la population, à la diffusion des consignes sur le
-comportement à adopter par la population et à son éventuelle évacuation.
+rités et pour alerter la population. L’autorité de surveillance peut alléger ces exigences pour les bassins de rétention.
 
 5
 
 721.102
-Art. 19
 
 Travaux publics
 
+2 La Confédération, les cantons et les communes veillent, grâce aux moyens ordinai-
+
+res et aux structures de la protection de la population, à la diffusion des consignes
+sur le comportement à adopter par la population et à son éventuelle évacuation.
+Art. 19
+
 Dispositif d’alarme-eau
 
-1 L’exploitant d’un ouvrage d’accumulation ayant une capacité supérieure à 2 millions
+1 L’exploitant d’un ouvrage d’accumulation ayant une capacité supérieure à 2 mil-
 
-de m3 doit mettre en place, desservir et entretenir un dispositif d’alarme-eau dans la
-zone rapprochée. La zone rapprochée est déterminée par l’autorité de surveillance
-après consultation du Département fédéral de la défense, de la protection de la
-population et des sports (DDPS); elle correspond, en règle générale, à la région
-submergée en deux heures au plus en cas de rupture totale et instantanée de l’ouvrage.
-2 Font
+lions de m3 doit mettre en place, desservir et entretenir un dispositif d’alarme-eau
+dans la zone rapprochée. La zone rapprochée est déterminée par l’autorité de surveillance après consultation du Département fédéral de la défense, de la protection
+de la population et des sports (DDPS); elle correspond, en règle générale, à la région
+submergée en deux heures au plus en cas de rupture totale et instantanée de
+l’ouvrage.
+2 à 4...2
 
-partie d’un dispositif d’alarme-eau des installations telles que centrales
-d’alarme-eau, postes d’observation, logements situés à proximité, sirènes d’alarmeeau et au minimum deux liaisons indépendantes avec le service de permanence et
-d’alarme du ou des cantons sur le territoire desquels est situé l’ouvrage. Le DDPS fixe
-les exigences auxquelles doivent satisfaire les installations du dispositif d’alarme-eau.
-3 La conception technique et les installations du dispositif d’alarme-eau doivent être
+Art. 203
 
-approuvées par le DDPS. Ces dernières sont mises gratuitement à la disposition de la
-troupe pour des cours d’instruction et des engagements.
-4 Les propriétaires de parcelles et de bâtiments sont tenus d’autoriser la pose et
+Chapitre 5
 
-l’utilisation des installations du dispositif d’alarme-eau et de donner libre accès aux
-organes de contrôle. Les dommages et autres inconvénients qui en résulteraient seront
-indemnisés par l’exploitant.
-Art. 20
+Exécution
 
-Déclenchement de l’alarme-eau
-
-1 Les ordres de mise en état d’alerte et de déclenchement de l’alarme sont donnés au
-
-moyen de messages normalisés et incombent:
-a.
-
-à l’exploitant de l’ouvrage d’accumulation en cas de comportement anormal,
-d’événements naturels ou d’actes de sabotage;
-
-b.
-
-au commandement de l’armée ou à la troupe en cas de menace militaire.
-
-2 Lorsque la mise en état d’alerte a été ordonnée, l’autorité de surveillance peut de-
-
-mander la mise sur pied de formations de la troupe.
-
-Chapitre 5: Exécution
 Art. 21
 
 Surveillance exercée par la Confédération
 
-1 L’Office fédéral de l’économie des eaux (office) surveille l’exécution de la présente
+1 L’Office fédéral des eaux et de la géologie4 (office) surveille l’exécution de la pré-
 
-ordonnance et exécute les tâches directement confiées à la Confédération.
+sente ordonnance et exécute les tâches directement confiées à la Confédération.
 2 Sont soumis à la surveillance directe de la Confédération les ouvrages d’accumu-
 
 lation:
-
-6
-
 a.
 
 d’une hauteur de retenue de 25 m au moins;
@@ -429,10 +410,6 @@ b.
 
 d’une hauteur de retenue de plus de 15 m lorsque la capacité de la retenue est
 de 50 000 m3 au moins;
-
-Sécurité des ouvrages d'accumulation
-
-721.102
 
 c.
 
@@ -447,19 +424,34 @@ Art. 22
 
 Surveillance exercée par les cantons
 
-1 Les cantons exercent la surveillance sur les ouvrages d’accumulation qui ne sont pas
+1 Les cantons exercent la surveillance sur les ouvrages d’accumulation qui ne sont
 
-placés sous surveillance fédérale.
-2 Ils contrôlent périodiquement si les dispositifs et les organes d’alarme sont prêts pour
+pas placés sous surveillance fédérale.
+2 ...5
 
-une intervention.
+2
+3
+4
+5
+
+6
+
+Abrogés par l’art. 22 al. 2 ch. 1 de l’O du 5 déc. 2003 sur l’alarme (RS 520.12).
+Abrogé par l’art. 22 al. 2 ch. 1 de l’O du 5 déc. 2003 sur l’alarme (RS 520.12).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Abrogé par l’art. 22 al. 2 ch. 1 de l’O du 5 déc. 2003 sur l’alarme (RS 520.12).
+
+Sécurité des ouvrages d'accumulation
+
 Art. 23
+
+721.102
 
 Circonstances particulières
 
-1 S’il existe des circonstances particulières, l’office peut convenir avec le canton d’un
+1 S’il existe des circonstances particulières, l’office peut convenir avec le canton
 
-règlement de compétences dérogeant aux art. 21 et 22.
+d’un règlement de compétences dérogeant aux art. 21 et 22.
 2 Lorsque plusieurs ouvrages d’accumulation forment une unité d’exploitation et que
 
 l’un des ouvrages est soumis à la surveillance de la Confédération, cette dernière
@@ -475,7 +467,7 @@ Art. 25
 
 Collaboration de tiers
 
-L’autorité de surveillance peut mandater des spécialistes pour collaborer à l’exé-cution de ses tâches. Les frais sont supportés par l’exploitant de l’ouvrage d’accu-mulation.
+L’autorité de surveillance peut mandater des spécialistes pour collaborer à l’exécution de ses tâches. Les frais sont supportés par l’exploitant de l’ouvrage d’accumulation.
 Art. 26
 
 Directives
@@ -483,42 +475,51 @@ Directives
 L’office peut élaborer des directives pour l’application de la présente ordonnance.
 Pour ce faire, il collabore avec des représentants des autorités cantonales de surveillance, des milieux scientifiques, des organisations professionnelles et de l’économie.
 
-Chapitre 6: Dispositions finales
+Chapitre 6
+
+Dispositions finales
+
 Art. 27
 
 Abrogation du droit en vigueur
 
-Le règlement du 9 juillet 1957 concernant les barrages2 est abrogé.
-2
+Le règlement du 9 juillet 1957 concernant les barrages6 est abrogé.
+Art. 28
 
-[RO 1957 589, 1971 251, 1978 1860 annexe ch. 11, 1985 1880, 1997 2779 ch. II 41; RS
-172.010.211.3 appendice ch. 3, 173.51 annexe ch. 7].
+Modification du droit en vigueur
+
+1 L’ordonnance du 19 octobre 1994 sur la protection civile7 est modifiée comme
+
+suit:
+Art. 4, al. 2, let. a
+...
+
+6
+7
+
+[RO 1957 589, 1971 251, 1978 1860 annexe ch. 11, 1979 3 appendice ch. 3, 1985 1880,
+1993 901 annexe ch. 7, 1997 2779 ch. II 41].
+[RO 1994 2646, 1997 2779 ch. II 33 2833 art. 67, 1998 2677, 2002 723 appendice 2 ch. 6.
+RO 2003 5147 art. 42 let. a]
 
 7
 
 721.102
-Art. 28
 
 Travaux publics
 
-Modification du droit en vigueur
-
-1 L’ordonnance du 19 octobre 1994 sur la protection civile3 est modifiée comme suit:
-
-Art. 4, al. 2, let. a
-...
-2 L’ordonnance du 3 décembre 1990 sur la Centrale nationale d’alarme4 est modifiée
-
+2 L’ordonnance du 3 décembre 1990 sur la Centrale nationale d’alarme8 est modifiée
 comme suit:
+
 Art. 2, al. 2, let. c
 ...
 Art. 29
 
 Dispositions transitoires
 
-1 Les cantons doivent commencer d’assumer les tâches de surveillance qui leur in-
+1 Les cantons doivent commencer d’assumer les tâches de surveillance qui leur
 
-combent dans les cinq ans suivant l’entrée en vigueur de la présente ordonnance.
+incombent dans les sept ans suivant l’entrée en vigueur de la présente ordonnance.9
 2 Les ouvrages d’accumulation qui, d’après l’ancien droit, étaient soumis à la sur-
 
 veillance de la Confédération, restent soumis à la surveillance exercée par l’office.
@@ -528,10 +529,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-3
-4
+8
+9
 
 8
 
-RS 520.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 732.34. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Nouvelle teneur selon le ch. I de l’O du 20 août 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3311).
