@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20031201-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 2 décembre 2003)
+du 25 novembre 1998 (Etat le 20 janvier 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -193,7 +193,7 @@ ont les mêmes fonctions.
 4
 5
 
-Introduit par le ch. I de l'O du 19 nov. 2003 (RO 2003 4117).
+Introduit par le ch. I de l’O du 19 nov. 2003 (RO 2003 4117).
 RS 171.10
 RS 172.021
 RS 173.31
@@ -305,7 +305,8 @@ elle adapte à temps les procédures et l’organisation aux nouveaux besoins;
 d.
 
 elle utilise la marge d’appréciation dont elle dispose, exerce ses compétences
-décisionnelles et permet à ses collaborateurs d’en faire autant dans leur domaine;
+décisionnelles et permet à ses collaborateurs d’en faire autant dans leur
+domaine;
 
 e.
 
@@ -316,9 +317,10 @@ f.
 elle veille à ce que l’activité soit orientée sur les résultats et tienne compte de
 la dimension interdisciplinaire des affaires.
 
-2 Au surplus, la législation relative au personnel et les principes directeurs en ma-
+2 Au
 
-tière de politique du personnel, édictés par le Conseil fédéral, sont applicables.
+surplus, la législation relative au personnel et les principes directeurs en
+matière de politique du personnel, édictés par le Conseil fédéral, sont applicables.
 Art. 13
 
 Attribution des compétences décisionnelles dans l’administration
@@ -389,8 +391,14 @@ Elle s’assure de la participation de tiers ou d’autres organes.
 
 Conseil fédéral, ainsi qu’à l’élimination des divergences.
 
+6
+
+Organisation du gouvernement et de l'administration. Ordonnance
+
 Section 3
 Art. 17
+
+172.010.1
 
 Planification et controlling
 Planification
@@ -400,17 +408,12 @@ Planification
 moyens à utiliser.
 2 Les planifications gouvernementales comprennent:
 
-6
-
-Organisation du gouvernement et de l'administration. Ordonnance
-
-172.010.1
-
 a.
 
 des planifications générales portant sur l’ensemble des domaines de la politique fédérale, telles que les grandes lignes de la politique gouvernementale
 selon l’art. 18 et les objectifs annuels du Conseil fédéral selon l’art. 19
-(plans matériels généraux) ainsi que les plans financiers prévus par la loi fédérale du 6 octobre 1989 sur les finances de la Confédération8 et par
+(plans matériels généraux) ainsi que les plans financiers prévus par la loi
+fédérale du 6 octobre 1989 sur les finances de la Confédération8 et par
 l’ordonnance du 11 juin 1990 sur les finances de la Confédération9;
 
 b.
@@ -444,16 +447,6 @@ Grandes lignes de la politique gouvernementale
 
 res, ainsi que les domaines dans lesquels l’offre de prestations de l’Etat doit faire
 l’objet d’un réexamen ou être réduite.
-Art. 19
-
-Objectifs annuels du Conseil fédéral
-(Art. 51 LOGA)
-
-1 Les
-
-objectifs annuels du Conseil fédéral précisent les grandes orientations de
-l’activité gouvernementale pour l’année suivante, déterminent les objectifs à atteindre ainsi que les mesures à prendre et indiquent les objets à soumettre aux Chambres
-fédérales.
 
 8
 9
@@ -472,8 +465,18 @@ Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
 7
 
 172.010.1
+Art. 19
 
 Organisation de l'administration fédérale
+
+Objectifs annuels du Conseil fédéral
+(Art. 51 LOGA)
+
+1 Les
+
+objectifs annuels du Conseil fédéral précisent les grandes orientations de
+l’activité gouvernementale pour l’année suivante, déterminent les objectifs à atteindre ainsi que les mesures à prendre et indiquent les objets à soumettre aux Chambres
+fédérales.
 
 2 Les objectifs annuels constituent la base de la planification des affaires du Conseil
 
@@ -530,7 +533,7 @@ matière de bureautique, et apporte son assistance à cet effet.
 
 Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
 Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 Organisation du gouvernement et de l'administration. Ordonnance
 
@@ -578,7 +581,18 @@ exercée conformément aux principes fixés aux art. 11 et 12.
 organisations et sur les personnes selon l’art. 2, al. 4, LOGA, est régie en ce qui
 concerne l’objet, l’étendue et les principes, par la législation spéciale et dépend du
 degré d’autonomie de l’organe considéré.
+
+14
+
+Nouvelle teneur de la référence selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
+1er oct. 2002 (RO 2002 2827).
+
+9
+
+172.010.1
 Art. 25
+
+Organisation de l'administration fédérale
 
 Contrôle
 (Art. 8, al. 3 et 4, LOGA)
@@ -587,19 +601,10 @@ Contrôle
 
 a.
 
-14
-
 à examiner de manière approfondie des questions particulières que l’actualité
 ou des carences ont mises en évidence;
-Nouvelle teneur de la référence selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
-1er oct. 2002 (RO 2002 2827).
 
-9
-
-172.010.1
 b.
-
-Organisation de l'administration fédérale
 
 à procéder à un examen périodique de secteurs déterminés.
 
@@ -656,12 +661,6 @@ b.
 les objectifs, les tâches et les compétences décisionnelles des groupements et
 des offices;
 
-c.
-
-l’attribution des unités administratives décentralisées et, pour autant qu’ils
-ne soient pas définis dans d’autres dispositions, leurs objectifs, leurs tâches
-et leurs compétences décisionnelles.
-
 Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 2827).
 Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
@@ -669,9 +668,15 @@ Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1
 
 Organisation du gouvernement et de l'administration. Ordonnance
 
-Art. 29
+c.
 
 172.010.1
+
+l’attribution des unités administratives décentralisées et, pour autant qu’ils
+ne soient pas définis dans d’autres dispositions, leurs objectifs, leurs tâches
+et leurs compétences décisionnelles.
+
+Art. 29
 
 Règlements d’organisation des départements et de la Chancellerie
 fédérale
@@ -748,15 +753,6 @@ g.
 l’utilisation des ressources, notamment dans les domaines du personnel, des
 finances, de l’informatique et de la logistique;
 
-h.
-
-la composition, la nomination, les mandats et les procédures des organes
-d’état-major, de planification et de coordination, ainsi que leurs rapports
-avec le reste de l’administration;
-
-i.
-
-les relations de l’administration fédérale avec l’étranger;
 Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 2827).
 Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
@@ -767,6 +763,16 @@ RS 172.062
 172.010.1
 
 Organisation de l'administration fédérale
+
+h.
+
+la composition, la nomination, les mandats et les procédures des organes
+d’état-major, de planification et de coordination, ainsi que leurs rapports
+avec le reste de l’administration;
+
+i.
+
+les relations de l’administration fédérale avec l’étranger;
 
 j.
 
@@ -808,6 +814,7 @@ Art. 33
 1 Les conditions-cadres minimales suivantes sont applicables aux unités GMEB vi-
 
 sées à l’art. 7, al. 3:
+a.
 
 20
 21
@@ -815,28 +822,25 @@ sées à l’art. 7, al. 3:
 
 12
 
-a.
-
 se fondant sur le mandat de prestations du Conseil fédéral, le département
 responsable conclut avec les unités GMEB une convention annuelle sur les
 prestations. Si une partie seulement d’un office est régie conformément aux
-principes GMEB, la conclusion de la convention peut être déléguée à
-l’office; l’approbation par le département de la convention sur les prestations
-est alors réservée;
-
-b.
-
-les unités GMEB présentent un rapport chaque année;
-
 RS 311.0
 RS 311.0
 Abrogé par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
 
 Organisation du gouvernement et de l'administration. Ordonnance
 
-c.
-
 172.010.1
+
+principes GMEB, la conclusion de la convention peut être déléguée à
+l’office; l’approbation par le département de la convention sur les prestations
+est alors réservée;
+b.
+
+les unités GMEB présentent un rapport chaque année;
+
+c.
 
 les unités GMEB tiennent un compte des charges et des prestations, définissent les produits et les groupes de produits, ainsi que les indicateurs de performance.
 
@@ -888,7 +892,7 @@ Annexe25
 (art. 6, al. 3)
 
 Liste des unités de l’administration fédérale
-L’administration fédérale se compose des unités suivantes:
+L’administration fédéral se compose des unités suivantes:
 A. Chancellerie fédérale:
 Die Bundeskanzlei:
 Cancelleria federale:
@@ -905,23 +909,21 @@ Incumbensà federal per la protecziun da datas
 
 14
 
-Mise à jour selon l’art. 17 al. 4 de l’O du 14 juin 1999 sur l’organisation du Département
-fédéral de l’économie (RS 172.216.1), le ch. 2 de l’annexe à l’O du 6 déc. 1999 sur
-l’organisation du Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication (RS 172.217.1), le ch. II 5 de l’annexe à l’O du 17 nov. 1999 sur
-l’organisation du Département fédéral de justice et police (RS 172.213.1), l’art. 18 al. 3 de
-l’O du 13 déc. 1999 sur l’organisation du Département fédéral de la défense, de la
-protection de la population et des sports (RS 172.214.1), l’art. 19 de l’O du 23 fév. 2000
-sur la météorologie et la climatologie (RS 429.11), le ch. II de l’O du 28 juin 2000
-(RO 2000 1849), l’art. 19 ch. 3 de l’O du 28 juin 2000 sur l’organisation du Département
-fédéral de l’intérieur (RS 172.212.1), l’art. 13 de l’O du 25 oct. 2000 sur la promotion de
-l’image de la Suisse à l’étranger (RS 194.11), l’art. 12 al. 2 de l’O du 4 déc. 2000 sur le
-renseignement (RS 510.291), le ch. II de l’O du 4 déc. 2000 (RO 2001 265), l’art. 33
-ch. 1 de l’O du 11 déc. 2000 sur l’organisation du Département fédéral des finances
-(RS 172.215.1), l’art. 13 ch. 1 de l’O du 28 sept. 2001 sur l’organisation de l’Institut
+Mise à jour selon l’art. 17 al. 4 de l’O du 14 juin 1999 sur l’organisation du DFE
+(RS 172.216.1), le ch. 2 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du DETEC
+(RS 172.217.1), le ch. II 5 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du DFJP
+(RS 172.213.1), l’art. 19 de l’O du 23 fév. 2000 sur la météorologie et la climatologie
+(RS 429.11), le ch. II de l’O du 28 juin 2000 (RO 2000 1849), l’art. 19 ch. 3 de l’O du
+28 juin 2000 sur l’organisation du DFI (RS 172.212.1), l’art. 13 de l’O du 25 oct. 2000
+sur la promotion de l’image de la Suisse à l’étranger (RS 194.11), le ch. II de l’O du
+4 déc. 2000 (RO 2001 265), l’art. 33 ch. 1 de l’O du 11 déc. 2000 sur l’organisation du
+DFF (RS 172.215.1), l’art. 13 ch. 1 de l’O du 28 sept. 2001 sur l’organisation de l’Institut
 suisse des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 2002
-(RO 2002 1155), du 1er mai 2002 (RO 2002 1453), du 21 août 2002 (RO 2002 2827) et le
-ch. II 1 de l’O du 25 juin 2003 (RO 2003 2122).
+(RO 2002 1155), du 21 août 2002 (RO 2002 2827), le ch. II 1 de l’O du 25 juin 2003
+(RO 2003 2122), l’annexe à l’O du 7 mars 2003 sur l’organisation du DDPS
+(RS 172.214.1), l'art. 2 de l'O du 19 déc. 2003 (RO 2004 301) et le ch. II 1 de l'annexe
+à l'O du 19 nov. 2003 sur le domaine des EPF, en vigueur depuis le 1er janv. 2004
+( RS 414.110.3).
 
 Organisation du gouvernement et de l'administration. Ordonnance
 
@@ -1013,10 +1015,7 @@ Uffizi federal d’assicuranzas socialas
 Office fédéral de l’assurance militaire
 Bundesamt für Militärversicherung
 Ufficio federale dell’assicurazione militare
-Groupement de la science et de la recherche
-Gruppe für Wissenschaft und Forschung
-Aggruppamento per la scienza e la ricerca
-Gruppa per scienza e perscrutaziun
+Uffizi federal d’assicuranza militara
 
 16
 
@@ -1024,6 +1023,10 @@ Organisation du gouvernement et de l'administration. Ordonnance
 
 172.010.1
 
+Groupement de la science et de la recherche
+Gruppe für Wissenschaft und Forschung
+Aggruppamento per la scienza e la ricerca
+Gruppa per scienza e perscrutaziun
 Secrétariat d’Etat
 Staatssekretariat
 Segreteria di Stato
@@ -1034,43 +1037,49 @@ Ufficio federale dell’educazione e della scienza
 Uffizi federal per furmaziun e scienza
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
-Ecoles polytechniques fédérales
-Eidgenössische Technische Hochschulen
-Politecnici federali
-Scolas politecnicas federalas
-Conseil des écoles polytechniques fédérales
-Rat der Eidgenössischen Technischen Hochschulen
-Consiglio dei politecnici federali
-Cussegl da las scolas politecnicas federalas
-Institut Paul Scherrer
-Paul Scherrer Institut
+Domaine des écoles polytechniques fédérales
+Bereich der Eidgenössischen Technischen Hochschulen
+Settore dei politecnici federali
+Sectur da las scolas politecnicas federalas
+Ecole polytechnique fédérale de Zurich (EPFZ)
+Eidgenössische Technische Hochschule Zürich
+Politecnico federale di Zurigo
+Scola politecnica federala da Turitg
+Ecole polytechnique fédérale de Lausanne (EPFL)
+Eidgenössische Technische Hochschule Lausanne
+Politecnico federale di Losanna
+Scola politecnica federala da Losanna
+Institut Paul Scherrer (IPS)
+Paul-Scherrer-Institut
 Istituto Paul Scherrer
 Institut Paul Scherrer
-Institut fédéral de recherches sur la forêt, la neige et le paysage
+Institut fédéral de recherches sur la forêt, la neige et le paysage (FNP)
 Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft
 Istituto federale di ricerca per la foresta, la neve e il paesaggio
 Institut federal per la perscrutaziun da guaud, naiv e cuntrada
-Laboratoire fédéral d’essai des matériaux et de recherches
-Eidgenössische Materialprüfungs- und Forschungsanstalt
+Laboratoire fédéral d’essai des matériaux et de recherches (LFEM)
+Eidgenössische Materialprüfunga- und Forschungsanstalt
 Laboratorio federale di prova dei materiali e di ricerca
 Institut federal da controlla da material e da perscrutaziun
-Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
-Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
-Gewässerschutz
-Istituto federale per l’approvvigionamento, la depurazione e la protezione delle
-acque
-Institut federal per provediment, serenaziun e protecziun da las auas
-Swissmedic, Institut suisse des produits thérapeutiques
-Swissmedic, Schweizerisches Heilmittelinstitut
-Swissmedic, Istituto svizzero per gli agenti terapeutici
-Swissmedic, Institut svizzer per products terapeutics
-Swissmedic, Swiss Agency for Therapeutic Products
 
 17
 
 172.010.1
 
 Organisation de l'administration fédérale
+
+Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
+(IFAEPE)
+Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
+Gewässerschutz
+Istituto federale per l’approvvigionamento, la depurazione e la protezione
+delle acque
+Institut federal per provediment, serenaziun e protecziun da las auas
+Swissmedic, Institut suisse des produits thérapeutiques
+Swissmedic, Schweizerisches Heilmittelinstitut
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+Swissmedic, Institut svizzer per products terapeutics
+Swissmedic, Swiss Agency for Therapeutic Products
 
 Département fédéral de justice et police
 Eidgenössisches Justiz-und Polizeidepartement
@@ -1097,6 +1106,18 @@ Office fédéral de métrologie et d’accréditation
 Bundesamt für Metrologie und Akkreditierung
 Ufficio federale di metrologia e di accreditamento
 Uffizi federal da metrologia e d’accreditaziun
+
+26
+
+18
+
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1).
+
+Organisation du gouvernement et de l'administration. Ordonnance
+
+172.010.1
+
 Office fédéral des réfugiés
 Bundesamt für Flüchtlinge
 Ufficio federale dei rifugiati
@@ -1111,18 +1132,6 @@ Institut Fédéral de la Propriété Intellectuelle
 Eidgenössisches Institut für Geistiges Eigentum
 Istituto Federale della Proprietà Intellettuale
 Institut Federal da Proprietad Intellectuala
-
-26
-
-18
-
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1).
-
-Organisation du gouvernement et de l'administration. Ordonnance
-
-172.010.1
-
 Ministère public de la Confédération
 Bundesanwaltschaft
 Ministero pubblico della Confederazione
@@ -1139,30 +1148,20 @@ Secrétariat général
 Generalsekretariat
 Segreteria generale
 Secretariat general
-Direction de la politique de sécurité
+Direction de la politique de sécurité27
 Direktion für Sicherheitspolitik
 Direzione della politica di sicurezza
 Direcziun da la politica da securezza
-Office de l’auditeur en chef
-Oberauditorat
-Ufficio dell’uditore in capo
-Auditorat superiur
-Office fédéral du sport
-Bundesamt für Sport
-Ufficio federale dello sport
-Uffizi federal da sport
-Office fédéral de la protection civile
-Bundesamt für Zivilschutz
-Ufficio federale della protezione civile
-Uffizi federal da protecziun civila
-Etat-major général
-Generalstab
-Stato maggiore generale
-Stab general
-Groupe du personnel de l’armée de l’état-major général
-Untergruppe Personelles der Armee des Generalstabes
-Gruppo del personale dell’esercito di stato maggiore generale
-Gruppa dal persunal da l’armada dal stab general
+Direction du Renseignement stratégique28
+Direktion für Strategischen Nachrichtendienst
+Direzione del Servizio informazioni strategico
+Direcziun dal servetsch d’infurmaziuns strategic
+
+27
+28
+
+état-major
+état-major
 
 19
 
@@ -1170,49 +1169,46 @@ Gruppa dal persunal da l’armada dal stab general
 
 Organisation de l'administration fédérale
 
-Renseignement militaire de l’état-major général
-Militärischer Nachrichtendienst des Generalstabes
-Servizio informazioni di Stato maggiore generale
-Servetsch d’infurmaziun militar dal stab general
-Groupe des opérations de l’état-major général
-Untergruppe Operationen des Generalstabes
-Gruppo operazioni di Stato maggiore generale
-Gruppa d’operaziuns dal stab general
-Groupe de la logistique de l’état-major général
-Untergruppe Logistik des Generalstabes
-Gruppo della logistica di Stato maggiore generale
-Gruppa da logistica dal stab general
-Groupe de la planification de l’état-major général
-Untergruppe Planung des Generalstabes
-Gruppo della pianificazione di Stato maggiore generale
-Gruppa da planisaziun dal stab general
-Groupe de l’aide au commandement de l’état-major général
-Untergruppe Führungsunterstützung des Generalstabes
-Gruppo dell’aiuto alla condotta di Stato maggiore generale
-Gruppa d’agid al commando dal stab general
-Groupe des affaires sanitaires de l’état-major général
-Untergruppe Sanität des Generalstabes
-Gruppo della sanità di Stato maggiore generale
-Gruppa da sanitad dal stab general
-Groupe de la doctrine et de l’instruction opérative
-Untergruppe Doktrin und Operative Schulung
-Gruppo della dottrina e dell’istruzione operativa
-Gruppa da doctrina e d’instrucziun operativa
-Groupe de la promotion de la paix et de la coopération en matière
-de sécurité
-Untergruppe Friedensförderung und Sicherheitskooperation
-des Generalstabes
-Gruppo promovimento della pace e cooperazione per la sicurezza
-Gruppa da promoziun da la pasch e cooperaziun da segirezza dal stab
-general
+Office de l’auditeur en chef
+Oberauditorat
+Ufficio dell’uditore in capo
+Auditorat superiur
+Groupement Défense
+Gruppe Verteidigung
+Aggruppamento Difesa
+Gruppa da defensiun
+Etat-major de planification de l’armée
+Planungsstab der Armee
+Stato maggiore di pianificazione dell’esercito
+Stab da planisaziun da l’armada
+Etat-major de conduite de l’armée
+Führungsstab der Armee
+Stato maggiore di condotta dell’esercito
+Stab directiv da l’armada
+Instruction supérieure des cadres de l’armée
+Höhere Kaderausbildung der Armee
+Istruzione superiore dei quadri dell’esercito
+Instrucziun superiura dal cader da l’armada
 Forces terrestres
 Heer
 Forze terrestri
 Truppas terrestras
-Groupe de la direction de l’instruction des Forces terrestres
-Untergruppe Ausbildungsführung des Heeres
-Gruppo della condotta dell’istruzione delle Forze terrestri
-Gruppa da direcziun da l’instrucziun da truppas terrestras
+Forces aériennes
+Luftwaffe
+Forze aeree
+Aviatica militara
+Base logistique de l’armée
+Logistikbasis der Armee
+Base logistica dell’esercito
+Basa da logistica da l’armada
+Groupement armasuisse
+Gruppe armasuisse
+Aggruppamento armasuisse
+Gruppa armasuisse
+Office fédéral des sytèmes de conduite, télématiques et d’instruction
+Bundesamt für Führungs-, Telematik- und Ausbildungssysteme
+Ufficio federale dei sistemi di condotta, telematici e d’istruzione
+Uffizi federal per sistems da cumond, da telematica e d’instrucziun
 
 20
 
@@ -1220,82 +1216,22 @@ Organisation du gouvernement et de l'administration. Ordonnance
 
 172.010.1
 
-Office fédéral des exploitations des Forces terrestres
-Bundesamt für Betriebe des Heeres
-Ufficio federale delle intendenze delle Forze terrestri
-Uffizi federal per manaschis da truppas terrestras
-Commandement du Corps des gardes-fortifications
-Kommando Festungswachtkorps
-Comando del Corpo della guardia delle fortificazioni
-Commando dal corp da guardiafortezzas
-Groupe du personnel enseignant des Forces terrestres
-Untergruppe Lehrpersonal des Heeres
-Gruppo del personale insegnante delle Forze terrestri
-Gruppa dal persunal d’instrucziun da truppas terrestras
-Commandement du Centre d’instruction de l’armée à Lucerne
-Kommando Armee-Ausbildungszentrum Luzern
-Comando del Centro d’istruzione dell’esercito di Lucerna
-Commando dal center d’instrucziun da l’armada a Lucerna
-Office fédéral des armes de combat
-Bundesamt für Kampftruppen
-Ufficio federale delle truppe da combattimento
-Uffizi federal da las truppas da cumbat
-Office fédéral des armes et des services d’appui
-Bundesamt für Unterstützungstruppen
-Ufficio federale delle truppe di supporto
-Uffizi federal da truppas da sustegn
-Office fédéral des armes et des services de la logistique
-Bundesamt für Logistiktruppen
-Ufficio federale delle truppe della logistica
-Uffizi federal da truppas da logistica
-Forces aériennes
-Luftwaffe
-Forze aeree
-Aviatica militara
-Groupe des opérations des Forces aériennes
-Untergruppe Operationen der Luftwaffe
-Gruppo operazioni delle Forze aeree
-Gruppa d’operaziuns d’aviatica militara
-Office fédéral de l’instruction des Forces aériennes
-Bundesamt für Ausbildung der Luftwaffe
-Ufficio federale dell’istruzione delle Forze aeree
-Uffizi federal per l’instrucziun d’aviatica militara
-Office fédéral des exploitations des Forces aériennes
-Bundesamt für Betriebe der Luftwaffe
-Ufficio federale degli esercizi delle Forze aeree
-Uffizi federal per manaschis d’aviatica militara
-
-21
-
-172.010.1
-
-Organisation de l'administration fédérale
-
-Groupement de l’armement
-Gruppe Rüstung
-Aggruppamento dell’armamento
-Gruppa d’armament
-Administration centrale du groupement de l’armement
-Zentralverwaltung der Gruppe Rüstung
-Amministrazione centrale dell’aggruppamento dell’armamento
-Administraziun centrala da la gruppa d’armament
-Office fédéral des systèmes d’armes des Forces aériennes et des systèmes
-de commandement
-Bundesamt für Luftwaffen- und Führungssysteme
-Ufficio federale dell’aeronautica militare e dei sistemi di condotta
-Uffizi federal per sistems d’aviatica militara e da commando
-Office fédéral des systèmes d’armes et des munitions
-Bundesamt für Waffensysteme und Munition
-Ufficio federale dei sistemi d’arma e delle munizioni
-Uffizi federal per sistems d’armas e muniziun
-Office fédéral du matériel d’armée et des constructions
-Bundesamt für Armeematerial und Bauten
-Ufficio federale del materiale dell’esercito e delle costruzioni
-Uffizi federal per material d’armada ed edifizis
-Office fédéral de la topographie
-Bundesamt für Landestopographie
-Ufficio federale di topografia
-Uffizi federal da topografia
+Office fédéral des systèmes d’armes, des véhicules et du matériel
+Bundesamt für Waffensysteme, Fahrzeuge und Material
+Ufficio federale dei sistemi d’arma, dei veicoli e del materiale
+Uffizi federal per sistems d’armas, vehichels e material
+Office fédéral de topographie (swisstopo)
+Bundesamt für Landestopografie (swisstopo)
+Ufficio federale di topografia (swisstopo)
+Uffizi federal da topografia (swisstopo)
+Office fédéral de la protection de la population
+Bundesamt für Bevölkerungsschutz
+Ufficio federale della protezione della popolazione
+Uffizi federal da protecziun da la populaziun
+Office fédéral du sport
+Bundesamt für Sport
+Ufficio federale dello sport
+Uffizi federal da sport
 2. Unités de l’administration fédérale décentralisée:
 Aucune
 
@@ -1312,25 +1248,21 @@ Administration fédérale des finances
 Eidgenössische Finanzverwaltung
 Amministrazione federale delle finanze
 Administraziun federala da finanzas
-
-22
-
-Organisation du gouvernement et de l'administration. Ordonnance
-
-172.010.1
-
 Office fédéral du personnel
 Eidgenössisches Personalamt
 Ufficio federale del personale
 Uffizi federal dal persunal
-Caisse fédérale d’assurance
-Eidgenössische Versicherungskasse
-Cassa federale d’assicurazione
-Cassa federala d’assicuranza
 Administration fédérale des contributions
 Eidgenössische Steuerverwaltung
 Amministrazione federale delle contribuzioni
 Administraziun federala da taglia
+
+21
+
+172.010.1
+
+Organisation de l'administration fédérale
+
 Administration fédérale des douanes
 Eidgenössische Zollverwaltung
 Amministrazione federale delle dogane
@@ -1361,17 +1293,16 @@ Commission fédérale des banques
 Eidgenössische Bankenkommission
 Commissione federale delle banche
 Cumissiun federala da bancas
-
-23
-
-172.010.1
-
-Organisation de l'administration fédérale
-
 Caisse fédérale de pensions PUBLICA
 Pensionskasse des Bundes PUBLICA
 Cassa pensioni della Confederazione PUBLICA
 Cassa federala da pensiun PUBLICA
+
+22
+
+Organisation du gouvernement et de l'administration. Ordonnance
+
+172.010.1
 
 Département fédéral de l’économie
 Eidgenössisches Volkswirtschaftsdepartement
@@ -1410,19 +1341,18 @@ Office fédéral du logement
 Bundesamt für Wohnungswesen
 Ufficio federale delle abitazioni
 Uffizi federal d’abitaziuns
-
-24
-
-Organisation du gouvernement et de l'administration. Ordonnance
-
-172.010.1
-
 2. Unités de l’administration fédérale décentralisée:
 En fait notamment partie l’unité suivante:
 Commission de la concurrence
 Wettbewerbskommission
 Commissione della concorrenza
 Cummissiun da concurrenza
+
+23
+
+172.010.1
+
+Organisation de l'administration fédérale
 
 Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication
@@ -1460,12 +1390,6 @@ Office fédéral de la communication
 Bundesamt für Kommunikation
 Ufficio federale delle comunicazioni
 Uffizi federal da communicaziun
-25
-
-172.010.1
-
-Organisation de l'administration fédérale
-
 Office fédéral de l’environnement, des forêts et du paysage
 Bundesamt für Umwelt, Wald und Landschaft
 Ufficio federale dell’ambiente, delle foreste e del paesaggio
@@ -1474,6 +1398,13 @@ Office fédéral du développement territorial
 Bundesamt für Raumentwicklung
 Ufficio federale dello sviluppo territoriale
 Uffizi federal da svilup dal territori
+
+24
+
+Organisation du gouvernement et de l'administration. Ordonnance
+
+172.010.1
+
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Bureau d’enquête sur les accidents d’aviation et Bureau d’enquête sur les
@@ -1504,4 +1435,10 @@ Dienst für die Überwachung des Post- und Fernmeldeverkehrs
 Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
 Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
 
+25
+
+172.010.1
+
 26
+
+Organisation de l'administration fédérale
