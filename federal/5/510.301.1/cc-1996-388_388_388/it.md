@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS)"
 short: "OAE-DDPS"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20030101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,63 +16,17 @@ concernente l’amministrazione dell’esercito
 510.301.1
 
 (OAE-DDPS)
-del 12 dicembre 1995 (Stato 24 dicembre 2002)
+del 12 dicembre 1995 (Stato 27 luglio 2004)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
-visto l’articolo 171 dell’ordinanza del 29 novembre 19952concernente
+visto l’articolo 171 dell’ordinanza del 29 novembre 19952 concernente
 l’amministrazione dell’esercito (OAE);
 con l’approvazione del Dipartimento federale delle finanze,
 ordina:
 
-Capitolo 1: Casse
-Art. 1
-
-Contributo alla cassa dell’unità
-(art. 20 lett. a OAE)
-
-Per ogni giorno di soldo può essere addebitato alla cassa di servizio il seguente importo a favore della cassa dell’unità:
-a.3 15 centesimi per le formazioni in servizio di perfezionamento della truppa;
-b. e c. ...4
-Art. 2
-
-Indennità per il materiale d’ufficio
-(art. 20 lett. b OAE)
-
-La cassa di servizio può versare le seguenti indennità alla cassa dell’unità per il materiale d’ufficio acquistato a spese di quest’ultima:
-Fr.
-
-a.
-
-stati maggiori di battaglione, di gruppo, di gruppo d’esercizio,
-del corpo dei piloti di puntamento, del servizio valanghe
-dell’esercito: per ogni unità subordinata durante il servizio
-
-100.—
-
-b.
-
-unità e distaccamenti di tutte le armi
-
-75.—
-
-RU 1996 388
-1
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Di detta modificazione è stato tenuto conto in tutto il presente testo.
-2
-RS 510.301
-3
-Nuovo testo giusta il n. I dell’O del DDPS del 2 ott. 1996, in vigore dal 1° gen. 1997
-(RU 1996 2756).
-4
-Abrogata dal n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
-
-1
-
-510.301.1
-
-Organizzazione e amministrazione
+Capitolo 1: ...
+Art. 1 e 23
 
 Capitolo 2: Condizioni particolari
 Art. 3
@@ -80,9 +34,9 @@ Art. 3
 Spese funerarie
 (art. 58 OAE)
 
-1 Per il funerale dei militari morti in servizio, le seguenti spese funerarie possono es-
+1 Per il funerale dei militari morti in servizio, le seguenti spese funerarie possono
 
-sere addebitate alla cassa di servizio:
+essere addebitate alla cassa di servizio:
 a.
 
 la corona o i fiori;
@@ -95,11 +49,28 @@ fino a sei annunci al massimo;
 
 c.
 
-la truppa comandata ai funerali.5
+la truppa comandata ai funerali.4
 
 2 Il comandante certifica l’esattezza dei giustificativi.
 
+RU 1996 388
+1
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Di detta modificazione è stato tenuto conto in tutto il presente testo.
+2
+RS 510.301
+3
+Abrogati dal n. I dell’O del DDPS del 28 ott. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4059).
+4
+Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
+
+1
+
+510.301.1
 Art. 4
+
+Organizzazione e amministrazione
 
 Collaboratori ecclesiastici
 (art. 59 e 103 OAE)
@@ -107,36 +78,95 @@ Collaboratori ecclesiastici
 In occasione di servizi divini militari straordinari, le spese per i collaboratori ecclesiastici che non sono cappellani militari, nonché per gli organisti e i sagrestani vengono pagate secondo le tariffe locali e addebitate alla cassa di servizio. Essi hanno
 inoltre diritto al rimborso delle spese di trasporto (biglietto di 1a classe).
 
-Capitolo 3: Sussistenza in natura
-Art. 56
+Capitolo 2a:5 Supplementi di soldo
+(art. 40 OAE)
 
-Indennità per il servizio
-(art. 70 OAE)
+Art. 4a
+1 Per tutti i militari che assolvono i seguenti servizi d’istruzione di base per i quadri,
 
-Per la sussistenza fornita dall’ordinario della truppa e servita dal cantiniere, l’indennità per il servizio (servizio, coperto, biancheria da tavola e ingredienti usuali),
-compresa l’imposta sul valore aggiunto all’aliquota normale, è di al massimo 8 franchi al giorno per ufficiale o sottufficiale superiore.
-Art. 6
+indipendentemente dal grado, il supplemento di soldo giornaliero ammonta a:
+a.
 
-Sussistenza al personale della Confederazione
-(art. 71 cpv. 1 lett. b OAE)
+5 franchi nelle scuole per aspiranti, nelle scuole sottufficiali per caporali, nei
+corsi di formazione per capicucina e nei corsi di formazione per sottufficiali
+superiori;
 
-Il personale della Confederazione in civile o in uniforme che ritira la sussistenza
-dalla truppa deve pagare 30 franchi per razione giornaliera (colazione fr. 6, pranzo o
-cena fr. 12). Per ogni sussistenza intermedia fornita dalla truppa paga 6 franchi.
+b.
+
+10 franchi nelle scuole sottufficiali per sergenti capigruppo, nei corsi di
+formazione tecnica per sergenti maggiori tecnici, nelle scuole per aspiranti
+ufficiali, nei corsi di formazione per ufficiali e nei corsi preparatori dei quadri preliminari agli stage pratici e negli stage pratici come sottufficiali;
+
+c.
+
+20 franchi nei corsi preparatori dei quadri preliminari agli stage pratici e
+negli stage pratici come sottufficiali superiori;
+
+d.
+
+25 franchi nelle scuole ufficiali, compreso il relativo stage pratico;
+
+e.
+
+40 franchi nei corsi preparatori dei quadri preliminari ai servizi pratici e nei
+servizi pratici come caporali, sergenti, sergenti maggiori, furieri e sergenti
+maggiori capi;
+
+f.
+
+50 franchi nei corsi preparatori dei quadri preliminari ai servizi pratici e nei
+servizi pratici come tenenti;
+
+g.
+
+80 franchi nei servizi d’istruzione di base ai gradi di sottufficiale superiore o,
+per gli ufficiali subalterni, alla funzione di comandante d’unità o di aiuto di
+comando a livello di corpo di truppa.
+
+2 I fine settimana tra due servizi d’istruzione di base conformemente all’articolo
+
+13 capoverso 1 dell’ordinanza del 19 novembre 20036 concernente l’obbligo di
+prestare servizio militare (OOPSM) danno diritto al supplemento di soldo del servizio d’istruzione di base successivo.
+3 Durante i congedi generali di lunga durata di cui all’articolo 40 OOPSM non
+
+sussiste alcun diritto al supplemento di soldo.
 
 5
 6
 
 2
 
-Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
-Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
+Introdotto dal n. I dell’O del DDPS del 25 giu. 2004, in vigore dal 1° gen. 2004
+(RU 2004 3515).
+RS 512.21
 
-Amministrazione dell’esercito − O del DMF
-
-Art. 7
+Amministrazione dell'esercito − O del DDPS
 
 510.301.1
+
+Capitolo 3: Sussistenza in natura
+Art. 57
+
+Indennità per il servizio
+(art. 70 OAE)
+
+Per la sussistenza fornita dall’ordinario della truppa e servita dal cantiniere, l’indennità per il servizio (servizio, coperto, biancheria da tavola e ingredienti usuali),
+compresa l’imposta sul valore aggiunto all’aliquota normale, è di al massimo 8 franchi al giorno per ufficiale o sottufficiale superiore.
+Art. 68
+
+Sussistenza agli impiegati dell’Amministrazione federale
+(art. 71 cpv. 1 lett. b OAE)
+
+1 Gli impiegati dell’Amministrazione federale e i militari di professione, eccettuati i
+
+militari a contratto temporaneo, che ritirano la sussistenza dalla truppa devono
+pagare 50 franchi per razione giornaliera (colazione fr. 10, pranzo o cena fr. 20). Per
+ogni sussistenza intermedia fornita dalla truppa pagano 10 franchi.
+2 Per i militari a contratto temporaneo il contributo ammonta al 60 per cento al
+massimo dell’importo di cui al capoverso 1. La Base logistica dell’esercito stabilisce
+il contributo per i singoli casi.
+
+Art. 7
 
 Preparazione delle vivande
 (art. 73 lett. a n. 1 OAE)
@@ -144,10 +174,10 @@ Preparazione delle vivande
 1 Per la preparazione delle vivande da parte di ristoranti o privati è pagata la seguen-
 
 te indennità, compreso l’uso della cucina e il combustibile:
-Fr.
-
 a.
 b.
+
+Fr.
 
 per persona e giorno di sussistenza (fino a 20 persone):
 (colazione fr. 1.20, pranzo o cena fr. 2.40)
@@ -157,18 +187,35 @@ per persona e giorno di sussistenza (fino a 20 persone):
 tuttavia, a partire da 21 persone, per giorno al massimo:
 (colazione fr. 24.–, pranzo o cena fr. 48.–)
 
-120.–.7
+120.–.9
 
 2 In casi speciali, l’Ufficio federale delle intendenze delle forze terrestri può aumen-
 
 tare adeguatamente questi importi.
+
+7
+8
+9
+
+Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4059).
+Nuovo testo giusta il n.. I dell’O del DDPS del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2978).
+
+3
+
+510.301.1
+
+Organizzazione e amministrazione
 
 Capitolo 4: Alloggio
 Sezione 1: Accantonamenti
 Art. 8
 
 Diritto alla paglia
-(art. 42 cpv. 2 DAE8)
+
+(art. 42 cpv. 2 dell’AF del 30 mar. 1949 sull’amministrazione dell’esercito - DAE10)
 
 1 La truppa ha diritto al seguente quantitativo di paglia:
 
@@ -187,36 +234,23 @@ La paglia può essere rinnovata il più presto dopo 20 notti, a meno che non sia
 previsti cambiamenti di stazionamento. Il diritto iniziale è in tal caso nuovamente di
 8 kg.
 3 Il diritto secondo i capoversi 1 e 2 vale anche per l’uso di pagliericci. Se la truppa
+
 soggiorna allo stesso luogo sino a un mese, il diritto citato è aumentato al massimo a
 12 kg.
-
 Art. 9
 
 Conteggio della paglia
 (art. 42 cpv. 2 DAE)
 
 La paglia dev’essere conteggiata come segue:
-
-7
-8
-
 a.
 
 in alloggi militari: la paglia è interamente a carico della Confederazione;
 
 b.
 
-in accantonamenti: la paglia è addebitata per il 50 per cento alla Confederazione e per il 50 per cento al Comune. Dopo l’uso la paglia rimane di proprietà del Comune.
-
-Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2978).
-RS 510.30
-
-3
-
-510.301.1
-
-Organizzazione e amministrazione
+in accantonamenti: la paglia è addebitata per il 50 per cento alla Confederazione e per il 50 per cento al Comune. Dopo l’uso la paglia rimane di
+proprietà del Comune.
 
 Sezione 2: Bivacco
 Art. 10
@@ -232,6 +266,16 @@ negli accantonamenti.
 duta dalla truppa alle migliori condizioni possibili. Il ricavo della vendita è versato
 alla cassa di servizio.
 
+10
+
+4
+
+RS 510.30. Ora: O dell’AF (OAE-AF).
+
+Amministrazione dell'esercito − O del DDPS
+
+510.301.1
+
 Sezione 3: Casi speciali
 Art. 11
 
@@ -240,7 +284,8 @@ Presenza del proprietario di capanne e piazze
 
 Al proprietario o al suo mandatario che partecipa alla ricognizione, presa in consegna e restituzione di capanne alpine e rifugi di montagna isolati, nonché di piazze di
 tiro e d’esercitazione, la truppa paga le spese effettive di trasporto in 2a classe per la
-tratta percorsa con mezzi di trasporto pubblici. Su tutti gli altri percorsi la truppa deve organizzare il trasporto.
+tratta percorsa con mezzi di trasporto pubblici. Su tutti gli altri percorsi la truppa
+deve organizzare il trasporto.
 Art. 12
 
 Impianti di tiro
@@ -257,14 +302,14 @@ viene richiesta un’indennità oraria secondo la lettera b
 
 Fr.
 
-50.—
+50. –
 
-b.9 Indennità oraria
+b.11 Indennità oraria
 Per la sorveglianza durante il tiro in impianti elettrici con bersagli
 scorrevoli o di duello come pure in impianti elettrici, per ora
 c.
 
-25.—
+25. –
 
 Indennità per colpo
 Per l’uso degli impianti di tiro, dei bersagli e del materiale per il
@@ -280,21 +325,24 @@ per colpo
 –.25
 
 2 La marcatura e il servizio di sicurezza sono assicurati dalla truppa stessa.
-9
 
-4
+Sezione 4:12...
+Art. 13
+
+11
+12
 
 Nuovo testo giusta il n. I dell’O del DDPS del 21 ott. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2623).
+Abrogata dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
 
-Amministrazione dell’esercito − O del DMF
+5
 
 510.301.1
 
-Sezione 4:10...
-Art. 13
+Organizzazione e amministrazione
 
-Capitolo 5:11...
+Capitolo 5:13...
 Art. 14
 
 Capitolo 6: Servizio sanitario
@@ -306,43 +354,26 @@ Indennità per le inconvenienze
 1 Per le inconvenienze arrecate dai militari delle truppe sanitarie che prestano servi-
 
 zio negli ospedali civili è pagata, per persona e giorno, un’indennità globale di:
-a.
-
-franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
-corpo di truppa è ordinato dal Gruppo di sanità;
-
+a.14 franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
+corpo di truppa è ordinato o autorizzato dallo stato maggiore di condotta
+dell’esercito;
 b.
 
 franchi 3 se si tratta d’istruzione tecnica di specialisti delle truppe sanitarie o
 di pratica ospedaliera compiuta durante la scuola reclute sanitaria (prestazioni di servizio singole).
 
 2 Nell’indennità globale sono comprese le spese per la messa a disposizione degli
+
 uffici, la pulizia dei locali di lavoro, la fornitura, la pulizia e la riparazione della
 biancheria d’ospedale e le altre spese accessorie, come pure, di regola, le spese per
 l’assicurazione di responsabilità civile.
-
-Art. 1612
+Art. 1615
 
 Contributo degli ospiti
 (art. 128 OAE)
 
 Il contributo da versare alla Confederazione per la sussistenza e l’alloggio nel campo
 dell’esercito per handicappati è di 18 franchi per persona e giorno.
-
-10
-11
-12
-
-Abrogata dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
-Abrogato dal n. I dell’O del DDPS del 21 nov. 2002 (RU 2002 4203).
-Nuovo testo giusta il n. I dell’O del DDPS del 29 ott. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2708).
-
-5
-
-510.301.1
-
-Organizzazione e amministrazione
 
 Capitolo 7: Animali dell’esercito
 Sezione 1: Cavalli e muli
@@ -355,9 +386,25 @@ Paglia da lettiera
 
 per ogni animale da macello.
 2 Per il giorno del licenziamento o della macellazione il diritto alla razione di paglia
+
 da lettiera cade.
+13
+14
+15
+
+6
+
+Abrogato dal n. I dell’O del DDPS del 21 nov. 2002 (RU 2002 4203).
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ott. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4059).
+Nuovo testo giusta il n. I dell’O del DDPS del 29 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2708).
+
+Amministrazione dell'esercito − O del DDPS
 
 Art. 18
+
+510.301.1
 
 Conteggio
 (art. 42 cpv. 2 DAE)
@@ -392,23 +439,19 @@ Art. 22
 Attività fuori del servizio con cani militari
 (art. 138 OAE)
 
-Per l’attività fuori del servizio con i cani militari, il Gruppo della logistica dello
-stato maggiore generale paga al conducente del cane un’indennità annua di 200
-franchi.
-
-6
-
-Amministrazione dell’esercito − O del DMF
-
-510.301.1
+Per l’attività fuori del servizio con i cani militari, il Gruppo della logistica dello stato
+maggiore generale paga al conducente del cane un’indennità annua di 200 franchi.
 
 Capitolo 8: Veicoli
-Art. 2313
+Art. 2316
 
 Indennità chilometrica
 (art. 145 OAE)
 
 Per l’uso di veicoli civili in servizio, per ogni chilometro percorso, indipendentemente dalla cilindrata del veicolo, le indennità sono di:
+
+16
+
 a.
 
 60 centesimi per le autovetture;
@@ -417,29 +460,36 @@ b.
 
 25 centesimi per le motociclette e le motorette (compresi le motociclette leggere e i ciclomotori).
 
+Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4203).
+
+7
+
+510.301.1
 Art. 24
+
+Organizzazione e amministrazione
 
 Impianti delle autorimesse
 
 1 Per l’utilizzazione degli impianti delle autorimesse private è pagato:
+
+a.
+
+Utilizzazione, una sola volta, del piazzale,
+tubo e acqua compresi
+Supplemento per:
+– uso dell’elevatore (ascensore)
+– utilizzazione della pompa dell’acqua ad
+alta pressione
+
+b.
 
 Moto e
 rimorchi delle
 autovetture
 fuoristrada
 Fr.
-
-a.
-
-Utilizzazione, una sola volta, del piazzale, 2.—
-tubo e acqua compresi
-Supplemento per:
-– uso dell’elevatore (ascensore)
-–
-– utilizzazione della pompa dell’acqua ad –
-alta pressione
-
-b.
 
 Veicoli a
 motore
@@ -453,27 +503,32 @@ di più di 3,5 t
 di peso totale
 Fr.
 
-4.—
+2. –
 
-5.—
+4. –
+
+5. –
+
+–
+–
 
 2.50
 2.50
 
-3.—
-3.—
+3. –
+3. –
 
 2 La truppa non indennizza l’uso di installazioni per lubrificare ad alta pressione e di
-apparecchi d’evaporizzazione.
 
-Art. 2514
+apparecchi d’evaporizzazione.
+Art. 2517
 
 Capitolo 9: Disposizioni finali
 Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 15 agosto 198615 concernente l’amministrazione
+L’ordinanza del DDPS del 15 agosto 198618 concernente l’amministrazione
 dell’esercito è abrogata.
 Art. 27
 
@@ -481,19 +536,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio l996.
 
-13
-14
-15
-
-Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4203).
-Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2978).
-[RU 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
-
-7
-
-510.301.1
+17
+18
 
 8
 
-Organizzazione e amministrazione
+Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2978).
+[RU 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
