@@ -1,0 +1,127 @@
+---
+jurisdiction: "GE"
+number: "C 1 20.08"
+title: "Règlement concernant le remboursement partiel des écolages aux élèves des écoles de musique"
+lang: "fr"
+version: "2002-09-01"
+source: "https://www.lexfind.ch/tolv/175520/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31432"
+format: "pdf"
+---
+
+Règlement concernant le remboursement partiel
+des écolages aux élèves des écoles de musique
+
+C 1 20.08
+
+Tableau historique
+du 22 juillet 1981
+(Entrée en vigueur : 1 er septembre 1981)
+
+Le CONSEIL D'ETAT de la République et canton de Genève
+arrête :
+Art. 1 Principe
+Les élèves des divisions préparatoires, élémentaires, secondaires et post-secondaires des écoles de musique de Genève, à savoir le Conservatoire de musique de Genève, le
+Conservatoire populaire de musique de Genève et l'Institut Jaques-Dalcroze, ont droit, aux conditions définies à l'article 3, au remboursement partiel des écolages.
+Art. 2 Elèves
+Par élève, il faut entendre au sens du présent règlement :
+a) les enfants mineurs;
+b) les personnes majeures, âgées au plus de 25 ans, qui ont commencé leurs études musicales dans l'un des établissements mentionnés à l'article 1, avant d'avoir atteint leur
+majorité.
+Art. 3 Bénéficiaires
+1 Ont droit à un remboursement partiel des écolages :
+a) les élèves genevois;
+b) les élèves confédérés dont les parents ou les répondants légaux sont domiciliés et contribuables dans le canton;
+c) les élèves étrangers dont le répondant est domicilié et contribuable dans le canton.
+2 Les ayants droit ne peuvent bénéficier d'un remboursement partiel des écolages que pour autant qu'ils suivent normalement leurs études, que le revenu du groupe familial ne dépasse
+pas les limites du barème des revenus et que leurs parents ou les autres personnes pour lesquelles ils constituent une charge de famille au sens de l'article 31 de la loi générale sur les
+contributions publiques, du 9 novembre 1887, ne soient pas exemptés des impôts sur le revenu et la fortune en vertu des immunités fiscales en matière internationale prévues à l'article
+7 de ladite loi.
+Art. 4 Remboursement partiel
+Le remboursement partiel est égal à 90% du montant des écolages.
+Art. 5 Barème des revenus
+1 La limite du barème du revenu du groupe familial est fixée à 46 655 F, montant auquel s'ajoutent 7 780 F : (12)
+a) pour le père ou le répondant au sens de la loi sur l'encouragement aux études, du 4 octobre 1989 (ci-après : loi); (11)
+b) pour son conjoint;
+c) pour chaque enfant mineur;
+d) pour chaque élève majeur (dans les limites de l'art. 2, lettre b, du présent règlement);
+e) pour chaque enfant majeur, reconnu comme charge par l'administration des contributions publiques dans la déclaration fiscale du répondant. (2)
+2 La limite du barème du revenu familial fixée dans le présent règlement est indexée sur l'indice genevois des prix à la consommation calculés au 1 er mai, pour autant que l'indice ait
+varié de plus de 1,5% depuis la précédente indexation. L'indexation prend effet au 1 er septembre. (10)
+Art. 6 Revenu du groupe familial
+1 Le revenu du groupe familial est la somme des montants suivants :
+a) les revenus bruts du répondant et de son conjoint tels qu'ils ressortent du chiffre 10 de la déclaration fiscale, après déduction du total des allocations familiales reçues, jusqu'à
+concurrence du montant fixé par la législation genevoise sur les allocations familiales;(11)
+b) des gains annuels bruts provenant de l'activité des enfants mineurs;
+c) des revenus bruts de l'élève majeur tels qu'ils ressortent du chiffre 10 de sa déclaration fiscale. (11)
+2 Cette somme des revenus est augmentée du quinzième de la fortune, après déduction d'une franchise de 25 000 F par membre du groupe familial.
+Art. 7 Non-promotion
+1 Un élève non promu perd son droit au remboursement partiel des écolages.
+2 Néanmoins, il peut présenter une demande au service des allocations d'études, qui tranche selon les critères adoptés par la commission des allocations spéciales prévue à l'article 41
+de la loi.(11)
+Art. 8 Exécution
+1 Le service des allocations d'études est chargé d'appliquer, en collaboration avec le conseil mixte des écoles de musique, le présent règlement.
+2 Le service des allocations d'études effectue les remboursements à fin janvier et à fin juin, soit respectivement à la fin du premier et du second semestre de l'année scolaire.
+3 Les cas non prévus par le présent règlement sont traités par analogie avec les dispositions de la loi.
+Art. 9 Clause abrogatoire
+Le règlement concernant le remboursement partiel des écolages aux élèves des écoles de musique, du 22 juin 1971, est abrogé.
+Art. 10 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er septembre 1981.
+
+RSG
+
+Intitulé
+
+C 1 20.08
+
+R concernant le remboursement partiel des écolages aux élèves des écoles de musique
+
+Date d'adoption
+
+Entrée en vigueur
+
+22.07.1981
+
+01.09.1981
+
+23.06.1982
+22.06.1983
+18.07.1984
+03.07.1985
+02.07.1986
+24.06.1987
+29.06.1988
+28.06.1989
+11.07.1990
+30.07.1991
+12.08.1992
+28.08.2002
+
+01.09.1982
+01.09.1983
+01.09.1984
+01.09.1985
+01.09.1985
+01.09.1987
+01.09.1988
+01.09.1989
+01.09.1990
+01.09.1991
+01.09.1992
+01.09.2002
+
+Modifications :
+1. n.t. : 5/1
+2. n.t. : 5/1
+3. n.t. : 5/1 phr. 1
+4. n.t. : 5/1 phr. 1
+5. n.t. : 5/1 phr. 1
+6. n.t. : 5/1 phr. 1
+7. n.t. : 5/1 phr. 1
+8. n.t. : 5/1 phr. 1
+9. n.t. : 5/1 phr. 1
+10. n.t. : 5/1 phr. 1, 5/2
+11. n.t. : 5/1 phr. 1, 5/1a, 6/1a, 6/1c, 7/2
+12. n.t. : 5/1 phr. 1
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
