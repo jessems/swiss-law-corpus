@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2004-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20041018/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20041018-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -261,11 +261,11 @@ campo di studio del PFL.
 internet: http://daawww.epfl.ch/daa/sac/textleg.htm).
 4
 
-414.132.3
-
 O sulla formazione al PFL
 
 Art. 14
+
+414.132.3
 
 Modifica del diritto vigente
 
@@ -283,6 +283,12 @@ Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 18 ottobre 2004.
 2 L’allegato II entra in vigore il 1° gennaio 2005.
+
+5
+
+414.132.3
+
+Scuola universitaria
 
 Allegato I
 (art. 3 cpv. 5)
@@ -364,6 +370,7 @@ Chimico (chim. dipl. PF)
 Chimica molecolare e
 biologica
 Molecular and Biological
+Chemistry
 
 Master of Science MSc
 
@@ -371,25 +378,12 @@ Fisico (fis. dipl. PF) o a scelta
 del titolare ingegnere fisico
 (ing. fis. dipl. PF)
 
-5
-
-414.132.3
-
-Scuola universitaria
-
-Bachelor e master
-
-Sezione / specializzazione
-
-Designazione professionale
-del titolare del master
-
 Master of Science MSc
 
 Ingegnere chimico (ing. chim.
 Ingegneria chimica e
-dipl. PF)
 biochimica
+dipl. PF)
 Chemical and
 Biochemical Engineering
 
@@ -412,6 +406,19 @@ Mathematical Sciences
 
 Ingegnere matematico (ing.
 mat. dipl. PF)
+
+6
+
+414.132.3
+
+O sulla formazione al PFL
+
+Bachelor e master
+
+Sezione / specializzazione
+
+Designazione professionale
+del titolare del master
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -436,8 +443,6 @@ Architecture
 
 Architetto
 (arch. dipl. PF)
-
-Chemistry
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -467,14 +472,15 @@ tecnologia e imprenditoria
 *
 **
 
-6
-
 dal 2006
 studio riservato esclusivamente ai titolari di un MSc o di un MA in architettura
 
-O sulla formazione al PFL
+7
 
 414.132.3
+
+Scuola universitaria
+
 Allegato II
 (art. 14)
 
@@ -485,46 +491,35 @@ Le ordinanze qui appresso sono modificate come segue:
 federale di Losanna
 Sostituzione di un’espressione
 Negli articoli 9 capoversi 1, 3 e 4, 10 capoverso 2, 16 capoverso 2 e 26 capoverso 1
-l’espressione «vicepresidente della formazione» è sostituita con «vicepresidente per
-gli affari accademici».
+l’espressione «vicepresidente della formazione» è sostituita con «...».
 
 2. Ordinanza del 26 gennaio 19986 sul dottorato conferito
 dal Politecnico federale di Losanna
 Sostituzione di espressioni
-Nell’articolo 4 capoverso 1 lettera a l’espressione «diploma» è sostituita con «diploma o master».
+Nell’articolo 4 capoverso 1 lettera a l’espressione «diploma» è sostituita con «...».
 Nell’articolo 4 capoverso 1 lettera c l’espressione «diploma PFL» è sostituita con
-«master PF».
-Nell’articolo 6 capoverso 1 l’espressione «diploma PF» è sostituita con «diploma o
-master PF».
+«...».
+Nell’articolo 6 capoverso 1 l’espressione «diploma PF» è sostituita con «...».
 Negli articoli 1 capoverso 2, 5 capoverso 2, 6 capoversi 2, 3 e 4, 8 capoverso 2, 10
 capoversi 1 e 2, 12 capoverso 1, 13 capoverso 2, 15 capoverso 4, 16 capoverso 1, 17
 e 18 capoverso 3 l’espressione «vicepresidente dell’insegnamento» è sostituito con
-«vicepresidente per gli affari accademici».
+«...».
 Nell’articolo 14 il termine «vicepresidente e direttore della formazione» è sostituito
-con «vicepresidente per gli affari accademici».
-
-5
-6
-
-RS 414.110.422.3
-RS 414.133.2
-
-7
-
-414.132.3
-
-Scuola universitaria
+con «...».
 
 3. Ordinanza del 13 dicembre 19997 sulla postformazione
 presso il Politecnico federale di Losanna
 Sostituzione di un’espressione
 Nell’articolo 4 capoversi 1 e 2 l’espressione «vicepresidente dell’insegnamento» è
-sostituita con «vicepresidente per gli affari accademici».
-Nell’articolo 7 capoverso 1 l’espressione «diploma PF» è sostituita con «diploma o
-master PF».
+sostituita con «...».
+Nell’articolo 7 capoverso 1 l’espressione «diploma PF» è sostituita con «...».
 
+5
+6
 7
 
 8
 
-RS 414.134.2
+RS 414.110.422.3. La modificazione qui appresso é stata inserita nell’O menzionata.
+RS 414.133.2. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+RS 414.134.2. Le modificazioni qui appresso sono state inserite nell’O menzionata.
