@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886"
 title: "Kernenergiehaftpflichtgesetz vom 18. März 1983 (KHG)"
 short: "KHG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20010101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiehaftpflichtgesetz
 732.44
 
 (KHG)
-vom 18. März 1983 (Stand am 3. Oktober 2000)
+vom 18. März 1983 (Stand am 5. November 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 24quinquies der Bundesverfassung1,2
@@ -30,14 +30,15 @@ Geltungsbereich
 1 Dieses Gesetz regelt die Haftung für Nuklearschäden, die durch Kernanlagen oder
 
 durch den Transport von Kernmaterialien verursacht werden, sowie deren Deckung.
-2 Es gilt nicht für Schäden, die durch Radioisotope verursacht werden, die für in-
+2 Es
 
-dustrielle, gewerbliche, landwirtschaftliche, medizinische oder wissenschaftliche
-Zwecke ausserhalb einer Kernanlage verwendet werden oder verwendet werden
-sollen.
-3 Der
+gilt nicht für Schäden, die durch Radioisotope verursacht werden, die für
+industrielle, gewerbliche, landwirtschaftliche, medizinische oder wissenschaftliche
+Zwecke ausserhalb einer Kernanlage verwendet werden oder verwendet werden sollen.
+3 Der Bundesrat kann Kernmaterialien mit geringer Strahlenwirkung von
 
-Bundesrat kann Kernmaterialien mit geringer Strahlenwirkung von diesem
+diesem
+
 Gesetz ausnehmen.
 Art. 2
 
@@ -57,11 +58,11 @@ nuklearen Gefährdung eintritt, mit Ausnahme von entgangenem Gewinn.
 
 AS 1983 1886
 1
-[BS 1 3]. Der genannten Bestimmung entspricht heute Art. 90 der BV vom 18. April
-1999 (SR 101).
+Diesen Bestimmungen entsprechen die Artikel 90 und 118 Absatz 2 Buchstabe c der
+Bundesverfassung vom 18. April 1999 (SR 101).
 2
-Fassung gemäss Anhang Ziff. 16 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan.2001 (SR 272).
+Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 3
 BBl 1980 I 164
 4
@@ -77,16 +78,14 @@ Ursprünglich Bst. b
 Energie
 
 3 Kernbrennstoffe sind spaltbare Materialien in Form von Uran oder Plutonium als
-
-Metall, Legierung oder chemische Verbindung sowie andere vom Bundesrat bezeichnete spaltbare Materialien.
+Metall, Legierung oder chemische Verbindung sowie andere vom Bundesrat
+bezeichnete spaltbare Materialien.
 4 Radioaktive Erzeugnisse und Abfälle sind hergestellte radioaktive Materialien oder
 
 Materialien, die durch Bestrahlung bei der Herstellung, Verwendung, Lagerung,
 Wiederaufarbeitung oder dem Transport von Kernbrennstoffen radioaktiv geworden
 sind.
-5 Kernanlagen sind Einrichtungen zur Erzeugung von Kernenergie oder zur Herstel-
-
-lung, Verwendung, Lagerung oder Wiederaufarbeitung von Kernmaterialien.
+5 Kernanlagen sind Einrichtungen zur Erzeugung von Kernenergie oder zur Herstellung, Verwendung, Lagerung oder Wiederaufarbeitung von Kernmaterialien.
 6 Kernenergie ist jede Form von Energie, die bei Kernumwandlungsvorgängen frei
 
 wird.
@@ -99,9 +98,11 @@ Art. 3
 
 Grundsatz
 
-1 Der Inhaber einer Kernanlage haftet ohne betragsmässige Begrenzung für die Nu-
+1 Der
 
-klearschäden, die durch Kernmaterialien in seiner Anlage verursacht werden.
+Inhaber einer Kernanlage haftet ohne betragsmässige Begrenzung für die
+Nuklearschäden, die durch Kernmaterialien in seiner Anlage verursacht werden.
+
 2 Er haftet ebenfalls für Nuklearschäden, die durch Kernmaterialien verursacht wer-
 
 den, die aus seiner Anlage stammen und zur Zeit der Schadensverursachung noch
@@ -109,18 +110,13 @@ nicht vom Inhaber einer andern Kernanlage übernommen waren. Das Kernmaterial
 gilt zu jenem Zeitpunkt als übernommen, da es die Grenze des Areals der andern
 Kernanlage oder eine vertraglich vereinbarte Stelle ausserhalb der Schweiz überschreitet.
 3 Bezieht der Inhaber einer Kernanlage Kernmaterialien aus dem Ausland, so haftet
-
 er für Nuklearschäden in der Schweiz, die durch diese Materialien auf dem Transport
 zu seiner Anlage verursacht werden. Vorbehalten bleibt ihm ein Rückgriff auf den
 ausländischen Absender.
-4 Ist der Inhaber nicht gleichzeitig Eigentümer der Anlage, so haften beide solida-
-
-risch.
+4 Ist der Inhaber nicht gleichzeitig Eigentümer der Anlage, so haften beide solidarisch.
 5 Verursachen Kernmaterialien im Transit durch die Schweiz einen Nuklearschaden,
-
-so haftet der Inhaber der Transportbewilligung. Hat er in der Schweiz keinen
-Wohnsitz, muss er sich durch schriftliche Erklärung der schweizerischen Gerichtsbarkeit unterstellen und ein Domizil in der Schweiz bezeichnen, wo er für Klagen
-nach diesem Gesetz belangt werden kann.
+so haftet der Inhaber der Transportbewilligung. Hat er in der Schweiz keinen Wohnsitz, muss er sich durch schriftliche Erklärung der schweizerischen Gerichtsbarkeit
+unterstellen und ein Domizil in der Schweiz bezeichnen, wo er für Klagen nach diesem Gesetz belangt werden kann.
 6 Andere als die in den Absätzen 1–5 genannten Personen haften dem Geschädigten
 
 nicht für Nuklearschäden. Wer aufgrund von internationalen Abkommen haftet, hat
@@ -165,8 +161,7 @@ oder verhehlt haben;
 
 c.
 
-die ihm ein solches vertraglich eingeräumt haben; hierauf kann sich der Haftpflichtige gegenüber dem Arbeitnehmer nur berufen, wenn dieser den
-Schaden absichtlich herbeigeführt hat.
+die ihm ein solches vertraglich eingeräumt haben; hierauf kann sich der Haftpflichtige gegenüber dem Arbeitnehmer nur berufen, wenn dieser den Schaden absichtlich herbeigeführt hat.
 
 Art. 7
 
@@ -182,9 +177,9 @@ Art. 8
 
 Vereinbarungen
 
-1 Vereinbarungen, welche die Haftpflicht nach diesem Gesetz wegbedingen oder be-
+1 Vereinbarungen, welche die Haftpflicht nach diesem Gesetz wegbedingen oder
 
-schränken, sind nichtig.
+beschränken, sind nichtig.
 2 Vereinbarungen, die offensichtlich unzulängliche Entschädigungen festsetzen, sind
 
 innert dreier Jahre nach ihrem Abschluss anfechtbar.
@@ -192,9 +187,9 @@ Art. 9
 
 Unfallversicherung
 
-1 Die Ansprüche aus diesem Gesetz bleiben Geschädigten, die nach dem Bundesge-
+1 Die Ansprüche aus diesem Gesetz bleiben Geschädigten, die nach dem Bundes-
 
-setz vom 20. März 19817 über die Unfallversicherung (Unfallversicherungsgesetz)
+gesetz vom 20. März 19817 über die Unfallversicherung (Unfallversicherungsgesetz)
 6
 7
 
@@ -207,13 +202,12 @@ SR 832.20
 
 Energie
 
-versichert sind, unter Vorbehalt von Artikel 44 des Unfallversicherungsgesetzes
-gewahrt. Den Versicherern steht der Rückgriff nach den Artikeln 41–44 des Unfallversicherungsgesetzes zu.
-2 Leistungen an den Geschädigten aus einer nicht obligatorischen Unfallversiche-
-
-rung, deren Prämien ganz oder teilweise vom Inhaber der Kernanlage oder der
+versichert sind, gewahrt. Den Versicherern steht der Rückgriff nach den Artikeln 72–
+75 des Bundesgesetzes vom 6. Oktober 20008 über den Allgemeinen Teil des Sozialversicherungsrechts zu.9
+2 Leistungen an den Geschädigten aus einer nicht obligatorischen Unfallversicherung, deren Prämien ganz oder teilweise vom Inhaber der Kernanlage oder der
 Transportbewilligung bezahlt wurden, sind im Verhältnis seines Prämienanteils auf
 seine Ersatzpflicht anzurechnen, wenn der Versicherungsvertrag nichts anderes vorsieht.
+
 Art. 10
 
 Verjährung und Verwirkung
@@ -247,18 +241,25 @@ sicherbaren Risiken bei einem zum Geschäftsbetrieb in der Schweiz ermächtigten
 Versicherer für mindestens 300 Millionen Franken je Kernanlage, zuzüglich mindestens 30 Millionen Franken für die anteilsmässig auf die Versicherungsleistung
 entfallenden Zinsen und Verfahrenskosten, eine Versicherung abzuschliessen. Für
 die Beförderung von Kernmaterialien im Transit durch die Schweiz ist je Transport
-ein Betrag von mindestens 50 Millionen Franken, zuzüglich mindestens 5 Millionen
-Franken für die anteilsmässigen Zinsen und Verfahrenskosten, zu versichern.
-2 Können auf dem Versicherungsmarkt höhere Beträge zu zumutbaren Bedingungen
 
-versichert werden, hat der Bundesrat diese Mindestbeträge zu erhöhen.
+8
+9
 
 4
+
+SR 830.1
+Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 Kernenergiehaftpflichtgesetz
 
 732.44
 
+ein Betrag von mindestens 50 Millionen Franken, zuzüglich mindestens 5 Millionen
+Franken für die anteilsmässigen Zinsen und Verfahrenskosten, zu versichern.
+2 Können auf dem Versicherungsmarkt höhere Beträge zu zumutbaren Bedingungen
+
+versichert werden, hat der Bundesrat diese Mindestbeträge zu erhöhen.
 3 Der Bundesrat bezeichnet die Risiken, die der private Versicherer gegenüber dem
 
 Geschädigten von der Deckung ausschliessen darf.
@@ -276,7 +277,8 @@ Art. 13
 
 Spätschäden
 
-Der Bund deckt bis zu dem in Artikel 12 genannten Betrag Nuklearschäden, die wegen Ablaufs der 30jährigen Frist (Art. 10 Abs. 1) gegen den Haftpflichtigen nicht
+Der Bund deckt bis zu dem in Artikel 12 genannten Betrag Nuklearschäden, die
+wegen Ablaufs der 30jährigen Frist (Art. 10 Abs. 1) gegen den Haftpflichtigen nicht
 mehr geltend gemacht werden können.
 Art. 14
 
@@ -288,8 +290,9 @@ den Inhabern von Kernanlagen und Transportbewilligungen Beiträge. Diese sind
 bestmöglich nach dem Kostendeckungsprinzip zu bemessen.
 2 Der Bundesrat setzt die Höhe der Beiträge fest.
 3 Die vom Bundesrat bezeichnete Behörde veranlagt und erhebt die Beiträge. Gegen
-ihre Verfügung ist die Verwaltungsgerichtsbeschwerde an das Bundesgericht zulässig.
 
+ihre Verfügung ist die Verwaltungsgerichtsbeschwerde an das Bundesgericht
+zulässig.
 Art. 15
 
 Nuklearschadenfonds
@@ -303,6 +306,13 @@ Besondere Fälle
 
 hat, aus allgemeinen Mitteln bis zu dem in Artikel 12 genannten Betrag ausserdem
 Nuklearschäden:
+
+5
+
+732.44
+
+Energie
+
 a.
 
 wenn der Haftpflichtige nicht ermittelt werden kann;
@@ -317,13 +327,7 @@ c.
 wenn der Versicherer den Schaden wegen Zahlungsunfähigkeit nicht decken
 kann und auch der Haftpflichtige hierzu nicht in der Lage ist;
 
-5
-
-732.44
-
 d.
-
-Energie
 
 soweit eine Person, die durch ein im Ausland eingetretenes Ereignis in der
 Schweiz einen Nuklearschaden erlitten hat, in jenem Staat keine diesem
@@ -332,11 +336,9 @@ Gesetz entsprechende Entschädigung erlangen kann.
 2 Der Bund kann seine Leistungen herabsetzen oder verweigern, wenn der Geschä-
 
 digte den Schaden grobfahrlässig verursacht hat.
-3 Hat
+3 Hat der Bund Leistungen nach Absatz 1 erbracht, so kann er hiefür auf den Haft-
 
-der Bund Leistungen nach Absatz 1 erbracht, so kann er hiefür auf den
-Haftpflichtigen Rückgriff nehmen. Er tritt ausserdem in seine Rückgriffsrechte
-ein.
+pflichtigen Rückgriff nehmen. Er tritt ausserdem in seine Rückgriffsrechte ein.
 
 3. Abschnitt: Weitere Bestimmungen für die Versicherung
 Art. 17
@@ -354,18 +356,20 @@ Wiederherstellung der vollen Deckung
 
 1 Hat der private Versicherer oder der Bund Leistungen erbracht oder Rückstellun-
 
-gen für ein eingetretenes Schadenereignis gemacht, so vermindert sich die Dekkungssumme entsprechend. Erreichen die Leistungen oder Rückstellungen einen
+gen für ein eingetretenes Schadenereignis gemacht, so vermindert sich die
+Deckungssumme entsprechend. Erreichen die Leistungen oder Rückstellungen einen
 Zehntel der Deckungssumme, so hat der Versicherer den Versicherungsnehmer und
 die zuständige Bundesbehörde zu benachrichtigen.
-2 Der Versicherungsnehmer hat sich in diesen Fällen zusätzlich bis zur vollen ur-
+2 Der
 
-sprünglichen Deckungssumme zu versichern. Die zusätzliche Versicherung deckt
+Versicherungsnehmer hat sich in diesen Fällen zusätzlich bis zur vollen
+ursprünglichen Deckungssumme zu versichern. Die zusätzliche Versicherung deckt
 jedoch nur Schäden, die nach ihrem Inkrafttreten verursacht werden. In Zweifelsfällen entscheidet die zuständige Behörde über die Pflicht des Ver-sicherungsnehmers
 zur Erhöhung der Deckungssumme unter Würdigung der Höhe der Rückstellungen.
-3 Ein für die Erledigung von Schäden aus der Zeit vor dem Inkrafttreten der zusätzli-
 
-chen Versicherung reservierter, aber nicht beanspruchter Betrag kann nicht für
+3 Ein für die Erledigung von Schäden aus der Zeit vor dem Inkrafttreten der zusätzlichen Versicherung reservierter, aber nicht beanspruchter Betrag kann nicht für
 Schäden in Anspruch genommen werden, die nach dem Inkrafttreten der zusätzlichen Versicherung verursacht wurden.
+
 Art. 19
 
 Unmittelbarer Anspruch. Einreden
@@ -373,28 +377,24 @@ Unmittelbarer Anspruch. Einreden
 1 Der Geschädigte hat im Rahmen der Versicherungsdeckung ein Forderungsrecht
 
 unmittelbar gegen den Versicherer und den Bund.
-2 Einreden
-
-aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz8 können dem Geschädigten nicht entgegengehalten werden.
-
-8
 
 6
 
-SR 221.229.1
-
 Kernenergiehaftpflichtgesetz
 
-Art. 20
-
 732.44
+
+2 Einreden
+
+aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz10 können dem Geschädigten nicht entgegengehalten werden.
+Art. 20
 
 Rückgriff der Versicherer
 
 1 Der private Versicherer und der Bund haben ein Rückgriffsrecht gegen den Versi-
 
 cherungsnehmer und den Versicherten, soweit sie nach dem Versicherungsvertrag
-oder nach dem Bundesgesetz über den Versicherungsvertrag9 zur Ablehnung oder
+oder nach dem Bundesgesetz über den Versicherungsvertrag11 zur Ablehnung oder
 Kürzung ihrer Leistung befugt wären. Sie können ihre Rückgriffsrechte nur soweit
 geltend machen, als dadurch die Geschädigten nicht benachteiligt werden.
 2 Der private Versicherer und der Bund treten soweit in die Rückgriffsrechte des
@@ -427,30 +427,26 @@ Einzige kantonale Instanz
 
 Die Kantone bezeichnen ein Gericht, welches für das ganze Kantonsgebiet als einzige kantonale Instanz über Klagen entscheidet, die wegen eines Nuklearschadens
 erhoben werden.
-Art. 2410
-Art. 25
 
-Weiterzug des Entscheides
-
-Der Entscheid des kantonalen Gerichts kann nach den Bestimmungen des
-Bundesrechtspflegegesetzes11 an das Bundesgericht weitergezogen werden.
-
-9
 10
 11
 
 SR 221.229.1
-Aufgehoben durch Anhang Ziff.16 des Gerichtsstandsgesetzes vom 24. März 2000 (SR
-272).
-SR 173.110
+SR 221.229.1
 
 7
 
 732.44
 
-Art. 26
-
 Energie
+
+Art. 2412
+Art. 25
+
+Weiterzug des Entscheides
+
+Der Entscheid des kantonalen Gerichts kann nach den Bestimmungen des Bundesrechtspflegegesetzes13 an das Bundesgericht weitergezogen werden.
+Art. 26
 
 Verfahrensgrundsätze
 
@@ -458,12 +454,11 @@ Verfahrensgrundsätze
 
 Tatsachen fest. Es erhebt die notwendigen Beweise und ist in der Beweiswürdigung
 frei. Es ist an die Begehren der Parteien nicht gebunden. Beabsichtigt es, über das
-Klagebegehren hinauszugehen, so gibt es den Parteien vorher Gelegenheit, sich
-hierzu zu äussern.
-2 Ist
+Klagebegehren hinauszugehen, so gibt es den Parteien vorher Gelegenheit, sich hierzu zu äussern.
+2 Ist die Klage gegen einen Haftpflichtigen, einen privaten Versicherer oder den
+Bund gerichtet, so gibt das Gericht auch den beiden andern Parteien Gelegenheit,
+ihre Interessen im Verfahren zu wahren.
 
-die Klage gegen einen Haftpflichtigen, einen privaten Versicherer oder den
-Bund gerichtet, so gibt das Gericht auch den beiden andern Parteien Gelegenheit, ihre Interessen im Verfahren zu wahren.
 Art. 27
 
 Festsetzung der Gerichts- und Parteikosten
@@ -484,25 +479,36 @@ Grundsätze
 
 1 Ist damit zu rechnen, dass die für die Deckung der Schäden zur Verfügung ste-
 
-henden Mittel des Haftpflichtigen, des privaten Versicherers und des Bundes zur Befriedigung aller Ansprüche nicht ausreichen (Grossschaden), so stellt die Bundesversammlung in einem allgemeinverbindlichen, dem Referendum nicht unterstehenden Bundesbeschluss eine Entschädigungsordnung auf. Diese kann das Rückgriffsrecht aller öffentlichen und privaten Versicherungseinrichtungen sowie der
+henden Mittel des Haftpflichtigen, des privaten Versicherers und des Bundes zur
+Befriedigung aller Ansprüche nicht ausreichen (Grossschaden), so stellt die Bundesversammlung in einem allgemeinverbindlichen, dem Referendum nicht unterstehenden Bundesbeschluss eine Entschädigungsordnung auf. Diese kann das Rückgriffsrecht aller öffentlichen und privaten Versicherungseinrichtungen sowie der
 Krankenkassen auf den Haftpflichtigen, unter Vorbehalt von Artikel 20, aufheben.
 Nötigenfalls kann der Bund an den nichtgedeckten Schaden zusätzliche Beiträge
 leisten.
+
+12
+13
+
+8
+
+Aufgehoben durch Anhang Ziff.16 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+SR 173.110
+
+Kernenergiehaftpflichtgesetz
+
+732.44
+
 2 Die Entschädigungsordnung legt zur gerechten Verteilung aller zur Verfügung ste-
 
 henden Mittel die allgemeinen Grundsätze über die Befriedigung der Geschädigten
 fest. Sie kann dabei von den Bestimmungen dieses Gesetzes abweichen.
-3 Die Bundesversammlung kann eine besondere unabhängige Instanz zur Durchführung der Entschädigungsordnung einsetzen. Die Entscheide dieser Instanz müssen an
+3 Die Bundesversammlung kann eine besondere unabhängige Instanz zur Durchfüh-
+
+rung der Entschädigungsordnung einsetzen. Die Entscheide dieser Instanz müssen an
 das Bundesgericht weitergezogen werden können.
 4 Der Bundesrat trifft vorsorgliche Massnahmen.
 
-8
-
-Kernenergiehaftpflichtgesetz
-
 Art. 30
-
-732.44
 
 Änderung der Leistungspflicht. Umlagebeiträge
 
@@ -525,8 +531,7 @@ den Abzug solcher Umlagebeiträge von den Versicherungsleistungen.
 2 Diese Ermächtigung erstreckt sich nicht auf die nach den Artikeln 11, 12 und 18
 
 abzuschliessenden Haftpflichtversicherungen. Der Bundesrat kann entsprechende
-Anordnungen auch auf dem Gebiet der Sozialversicherung und der öffentlichen
-Versicherung treffen.
+Anordnungen auch auf dem Gebiet der Sozialversicherung und der öffentlichen Versicherung treffen.
 
 6. Kapitel: Strafbestimmungen
 Art. 31
@@ -543,23 +548,18 @@ Art. 32
 
 Übertretungen
 
-Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer dazu erlassenen Verordnung oder einer aufgrund einer solchen Vorschrift getroffenen amtlichen Verfügung nicht nachkommt, wird mit Haft oder mit Busse bis zu 20 000
+Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer dazu
+erlassenen Verordnung oder einer aufgrund einer solchen Vorschrift getroffenen
+amtlichen Verfügung nicht nachkommt, wird mit Haft oder mit Busse bis zu 20 000
 Franken bestraft.
 Art. 33
 
 Zuständigkeit
 
-Das Verwaltungsstrafrechtsgesetz12 findet Anwendung. Verfolgende und urteilende
+Das Verwaltungsstrafrechtsgesetz14 findet Anwendung. Verfolgende und urteilende
 Verwaltungsbehörde ist das Bundesamt für Energiewirtschaft.
 
-7. Kapitel: Gegenrecht
-Art. 34
-Für Nuklearschäden im Ausland, die Personen mit Wohnsitz im Ausland erleiden
-und für die der Inhaber einer Kernanlage in der Schweiz oder der Inhaber einer von
-der Schweiz erteilten Transportbewilligung verantwortlich ist, sind Entschädigungen
-aufgrund dieses Gesetzes insoweit geschuldet, als der betreffende ausländische Staat
-der Schweiz gegenüber eine mindestens gleichwertige Regelung vorsieht. Der
-12
+14
 
 SR 313.0
 
@@ -569,6 +569,13 @@ SR 313.0
 
 Energie
 
+7. Kapitel: Gegenrecht
+Art. 34
+Für Nuklearschäden im Ausland, die Personen mit Wohnsitz im Ausland erleiden
+und für die der Inhaber einer Kernanlage in der Schweiz oder der Inhaber einer von
+der Schweiz erteilten Transportbewilligung verantwortlich ist, sind Entschädigungen
+aufgrund dieses Gesetzes insoweit geschuldet, als der betreffende ausländische Staat
+der Schweiz gegenüber eine mindestens gleichwertige Regelung vorsieht. Der
 Höchstbetrag der Haftung beträgt indessen auch dann nicht weniger als 50 Millionen
 Franken, wenn der betreffende ausländische Staat eine niedrigere Haftungshöchstgrenze vorsieht.
 
@@ -582,31 +589,21 @@ Art. 36
 
 Änderung und Aufhebung bisherigen Rechts
 
-1. Das Bundesrechtspflegegesetz13 wird wie folgt geändert:
-Art. 41 Bst. b14
+1. Das Bundesrechtspflegegesetz15 wird wie folgt geändert:
+Art. 41 Bst. b16
 ...
 Art. 45 Bst. c
 ...
 Art. 117 Bst. abis
 ...
-2. Das Bundesgesetz vom 23. Dezember 195915 über die friedliche Verwendung der
+2. Das Bundesgesetz vom 23. Dezember 195917 über die friedliche Verwendung der
 Atomenergie und den Strahlenschutz wird wie folgt geändert:
 Art. 12–28
 Aufgehoben
-Art. 35 Abs. 1
-...
-Art. 37
 
-Übergangsbestimmungen
-
-1 Für Nuklearschäden, die vor Inkrafttreten dieses Gesetzes verursacht und erst nach
-
-dem Inkrafttreten erkannt werden, tritt der Bund dem Geschädigten gegenüber insoweit nach neuem Recht anstelle des Haftpflichtigen ein, als dieser nach bisherigem
-Recht nicht haftbar war.
-
-13
-14
 15
+16
+17
 
 10
 
@@ -618,11 +615,20 @@ Kernenergiehaftpflichtgesetz
 
 732.44
 
+Art. 35 Abs. 1
+...
+Art. 37
+
+Übergangsbestimmungen
+
+1 Für Nuklearschäden, die vor Inkrafttreten dieses Gesetzes verursacht und erst nach
+
+dem Inkrafttreten erkannt werden, tritt der Bund dem Geschädigten gegenüber
+insoweit nach neuem Recht anstelle des Haftpflichtigen ein, als dieser nach bisherigem Recht nicht haftbar war.
 2 Das Vermögen des Fonds für Atomspätschäden (Art. 19 des BG vom 23. Dez.
 
-195916 über die friedliche Verwendung der Atomenergie und den Strahlenschutz)
-wird auf den nach Artikel 15 dieses Gesetzes errichteten Nuklearschadenfonds
-übertragen.
+195918 über die friedliche Verwendung der Atomenergie und den Strahlenschutz)
+wird auf den nach Artikel 15 dieses Gesetzes errichteten Nuklearschadenfonds übertragen.
 Art. 38
 
 Referendum und Inkrafttreten
@@ -630,10 +636,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198417
+Datum des Inkrafttretens: 1. Januar 198419
 
-16
-17
+18
+19
 
 SR 732.0
 BRB vom 5. Dez. 1983 (AS 1983 1897)
