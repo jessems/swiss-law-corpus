@@ -4,8 +4,8 @@ sr: "0.142.114.182"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1855_1855_1855"
 title: "Échange de notes du 7 août 1990 entre la Suisse et la Hongrie concernant la suppression réciproque du visa"
 lang: "fr"
-version: "1997-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1855_1855_1855/19970619/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1855_1855_1855-19970619-fr-xml-4.xml"
+version: "2000-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1855_1855_1855/20000408/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1855_1855_1855-20000408-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ RO **1990** 1855
 
 Entré en vigueur le 22 août 1990
 
-(État le 19 juin 1997)
+(État le 8 avril 2000)
 
 *Traduction*[^1]
 
@@ -27,7 +27,7 @@ Entré en vigueur le 22 août 1990
 L’Ambassade de Suisse présente ses compliments au Ministère des affaires étrangères de la République de Hongrie et a l’honneur d’accuser réception de sa note du 7 août 1990 dont la teneur est la suivante:
 
 - «1.[^2] Les ressortissants suisses titulaires d’un passeport suisse valable ou d’une carte d’identité suisse valable sont autorisés à entrer en Hongrie sans visa et à y séjourner dans la mesure où leur séjour ne dépasse pas 90 jours et qu’ils n’entendent pas y exercer d’activité lucrative.
-- 2. Les ressortissants hongrois titulaires d’un passeport national valable seront autorisés à entrer et à séjourner en Suisse sans visa dans la mesure où leur séjour ne dépasse pas 3 mois et qu’ils n’entendent pas y exercer d’activité lucrative.
+- 2.[^3] Les ressortissants hongrois titulaires d’un passeport hongrois valable ou d’une carte d’identité hongroise valable sont autorisés à entrer en Suisse sans visa et à y séjourner dans la mesure où leur séjour ne dépasse pas 90 jours et qu’ils n’entendent pas y exercer d’activité lucrative.
 - 3. Les ressortissants suisses qui ont l’intention de séjourner durant plus de 3 mois en Hongrie ou d’y exercer une activité lucrative sont tenus de se procurer un visa d’entrée avant leur départ auprès de la représentation diplomatique ou consulaire de Hongrie compétente. Les personnes titulaires d’un passeport diplomatique, de service ou spécial ne seront pas soumises à cette exigence.
 - 4. Les ressortissants hongrois qui ont l’intention de séjourner durant plus de 3 mois en Suisse ou d’y exercer une activité lucrative sont tenus de se procurer un visa d’entrée avant leur départ auprès de la représentation diplomatique ou consulaire de Suisse compétente. Les personnes titulaires d’un passeport diplomatique, de service ou spécial ne seront pas soumises à cette exigence.
 - 5. Les ressortissants suisses et hongrois domiciliés dans l’autre État contractant pourront y retourner sans visa dans la mesure où ils sont titulaires d’une autorisation de résidence valable.
@@ -47,3 +47,4 @@ L’Ambassade de Suisse saisit cette occasion pour renouveler au Ministère des 
 
 [^1]: Texte original allemand.
 [^2]: Nouvelle teneur selon l’ar. du 4 juin 1997, en vigueur depuis le 19 juin 1997 (RO 2003 626).
+[^3]: Nouvelle teneur selon l’ar. du 4 juin 1997, en vigueur depuis le 8 avril 2000 (RO 2003 626).

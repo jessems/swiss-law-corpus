@@ -4,8 +4,8 @@ sr: "0.142.114.182"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1855_1855_1855"
 title: "Notenaustausch vom 7. August 1990 zwischen der Schweiz und Ungarn über die gegenseitige Aufhebungen der Visumpflicht"
 lang: "de"
-version: "1997-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1855_1855_1855/19970619/de/xml/fedlex-data-admin-ch-eli-cc-1990-1855_1855_1855-19970619-de-xml-4.xml"
+version: "2000-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1855_1855_1855/20000408/de/xml/fedlex-data-admin-ch-eli-cc-1990-1855_1855_1855-20000408-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Notenaustausch vom 7. August 1990<br>zwischen der Schweiz und Ungarn<br>über di
 
 In Kraft getreten am 22. August 1990
 
-(Stand am 19. Juni 1997)
+(Stand am 8. April 2000)
 
 *Originaltext*
 
@@ -27,7 +27,7 @@ In Kraft getreten am 22. August 1990
 Die Schweizer Botschaft beehrt sich, dem Aussenministerium der Republik Ungarn den Empfang der Note vom 7. August 1990 anzuzeigen, die folgenden Wortlaut hat:
 
 - «1.[^1] Schweizerische Staatsangehörige, die einen gültigen schweizerischen Pass oder eine gültige schweizerische Identitätskarte besitzen und nicht beabsichtigen, sich länger als 90 Tage in Ungarn aufzuhalten oder dort eine Erwerbstätigkeit auszuüben, können ohne Visum in Ungarn einreisen und sich dort aufhalten.
-- 2. Ungarische Staatsangehörige, die einen gültigen ungarischen Pass besitzen und nicht beabsichtigen, sich länger als drei Monate in der Schweiz aufzuhalten oder dort eine Erwerbstätigkeit auszuüben, können ohne Visum in die Schweiz einreisen und sich dort aufhalten.
+- 2.[^2] Ungarische Staatsangehörige, die einen gültigen ungarischen Pass oder eine gültige ungarische Identitätskarte besitzen und nicht beabsichtigen, sich länger als 90 Tage in der Schweiz aufzuhalten oder dort eine Erwerbstätigkeit auszuüben, können ohne Visum in die Schweiz einreisen und sich dort aufhalten.
 - 3. Schweizerische Staatsangehörige, die beabsichtigen, sich länger als drei Monate in Ungarn aufzuhalten oder dort eine Stelle anzutreten, haben vor ihrer Abreise bei der zuständigen diplomatischen oder konsularischen Vertretung Ungarns ein Einreisevisum einzuholen. Diese Verpflichtung bezieht sich nicht auf Personen, die über einen Diplomaten‑, Dienst- oder Sonderpass verfügen.
 - 4. Ungarische Staatsangehörige, die beabsichtigen, sich länger als drei Monate in der Schweiz aufzuhalten oder dort eine Stelle anzutreten, haben vor ihrer Abreise bei der zuständigen diplomatischen oder konsularischen Vertretung der Schweiz ein Einreisevisum einzuholen. Diese Verpflichtung bezieht sich nicht auf Personen, die über einen Diplomaten‑, Dienst- oder Sonderpass verfügen.
 - 5. Schweizerische und ungarische Staatsangehörige mit Wohnsitz im anderen Vertragsstaat können ohne Visum dorthin zurückkehren, wenn sie über eine gültige ordentliche Anwesenheitsbewilligung verfügen.
@@ -46,3 +46,4 @@ Diese Vereinbarung tritt am 15. Tag nach Erhalt der Antwortnote in Kraft. Sie ka
 Die Schweizerische Botschaft benützt auch diesen Anlass, das Aussenministerium der Republik Ungarn erneut ihrer ausgezeichneten Hochachtung zu versichern.
 
 [^1]: Fassung gemäss der Vereinb. vom 4. Juni 1997, in Kraft seit 19. Juni 1997 (AS 2003 626).
+[^2]: Fassung gemäss der Vereinb. vom 4. Juni 1997, in Kraft seit 8. April 2000 (AS 2003 626).

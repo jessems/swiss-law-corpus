@@ -4,8 +4,8 @@ sr: "0.142.114.182"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1855_1855_1855"
 title: "Scambio di note del 7 agosto 1990 tra la Svizzera e l'Ungheria concernente la soppressione reciproca del visto"
 lang: "it"
-version: "1997-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1855_1855_1855/19970619/it/xml/fedlex-data-admin-ch-eli-cc-1990-1855_1855_1855-19970619-it-xml-4.xml"
+version: "2000-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1855_1855_1855/20000408/it/xml/fedlex-data-admin-ch-eli-cc-1990-1855_1855_1855-20000408-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Scambio di note del 7 agosto 1990<br>tra la Svizzera e l’Ungheria<br>concernen
 
 Entrato in vigore il 22 agosto 1990
 
-(Stato 19 giugno 1997)
+(Stato 8 aprile 2000)
 
 *Traduzion**e*[^1]
 
@@ -27,7 +27,7 @@ Entrato in vigore il 22 agosto 1990
 L’Ambasciata di Svizzera complimenta il Ministero degli Affari Esteri della Repubblica di Ungheria e si pregia di dichiarare ricevuta la sua nota del 7 agosto 1990 del seguente tenore:
 
 - «1.[^2] I cittadini svizzeri titolari di un passaporto nazionale valido o di una carta d’identità nazionale valida sono autorizzati a entrare in Ungheria senza visto e a soggiornarvi sempreché la durata del soggiorno non superi 90 giorni e non vi svolgano un’attività lucrativa.
-- 2. I cittadini ungheresi titolari di un passaporto nazionale valido sono autorizzati ad entrare in Svizzera senza visto e a soggiornarvi sempreché la durata del soggiorno non superi tre mesi e non vi svolgano un’attività lucrativa.
+- 2.[^3] I cittadini ungheresi titolari di un passaporto nazionale valido o di una carta d’identità nazionale valida sono autorizzati a entrare in Svizzera senza visto e a soggiornarvi sempreché la durata del soggiorno non superi 90 giorni e non vi svolgano un’attività lucrativa.
 - 3. I cittadini svizzeri che desiderano soggiornare in Ungheria per un periodo superiore a tre mesi o svolgervi un’attività lucrativa devono procurarsi, prima di entrare in Ungheria, un visto di entrata presso la competente rappresentanza diplomatica o consolare ungherese. I titolari di un passaporto diplomatico, di servizio o speciale non soggiacciono a detta esigenza.
 - 4. I cittadini ungheresi che desiderano soggiornare in Svizzera per un periodo superiore a tre mesi o svolgervi un’attività lucrativa devono procurarsi, prima di entrare in Svizzera, un visto di entrata presso la competente rappresentanza diplomatica o consolare svizzera. I titolari di un passaporto diplomatico, di servizio o speciale non soggiacciono a detta esigenza.
 - 5. I cittadini svizzeri e ungheresi domiciliati nell’altro Stato contraente possono ritornarvi senza visto alcuno sempreché siano in possesso di un’autorizzazione di residenza valida.
@@ -47,3 +47,4 @@ L’Ambasciata di Svizzera coglie l’occasione per rinnovare al Ministero degli
 
 [^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
 [^2]: Nuovo testo giusta l’Acc. del 4 giu. 1997, in vigore dal 19 giu. 1997 (RU 2003 626).
+[^3]: Nuovo testo giusta l’Acc. del 4 giu. 1997, in vigore dall’8 apr. 2000 (RU 2003 626).
