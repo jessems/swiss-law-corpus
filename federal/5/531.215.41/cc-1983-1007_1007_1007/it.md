@@ -1,0 +1,415 @@
+---
+jurisdiction: "CH"
+sr: "531.215.41"
+eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
+title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi"
+lang: "it"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20020101-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordinanza
+concernente la costituzione di scorte
+obbligatorie di carburanti e combustibili liquidi
+
+531.215.41
+
+del 6 luglio 1983 (Stato 4 settembre 2001)
+
+Il Consiglio federale svizzero,
+visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
+sull’approvvigionamento del Paese (LAP);
+visti gli articoli 42 capoverso 3 e 71 capoverso 1 della legge federale sulle dogane2 (LD),
+ordina:
+
+Art. 1
+
+Principio
+
+1 Al fine di assicurare la costituzione di scorte obbligatorie, le merci menzionate qui
+
+appresso possono essere importate soltanto con un permesso speciale.
+Voce di tariffa3
+
+2707.
+
+1010
+2010
+3010
+4010
+5010
+6010
+9110
+9910
+ex
+ex
+
+4090
+5090
+
+ex
+ex
+ex
+
+6090
+9190
+9990
+2709.
+0010
+0090
+
+Designazione della merce
+
+Oli ed altri prodotti provenienti dalla distillazione dei catrami di
+carbon fossile ottenuti ad alta temperatura; prodotti analoghi nei
+quali i costituenti aromatici predominano in peso rispetto ai costituenti non aromatici:
+– destinati a essere utilizzati come carburante
+– – benzolo
+– – toluolo
+– – xilolo
+– – naftalene
+– – altre miscele d’idrocarburi aromatici nei quali 65 per cento
+o più del loro volume (comprese le perdite) distilla a 250° C,
+secondo il metodo ASTM D 86
+– – fenoli
+– – oli di creosoto
+– – altri
+– per il riscaldamento:
+– – naftalene
+– – altre miscele d’idrocarburi aromatici nei quali 65 per cento
+o più del loro volume (comprese le perdite) distilla a 250° C,
+secondo il metodo ASTM D 86
+– – fenoli
+– – oli di creosoto
+– – altri
+Oli greggi di petrolio o di minerali bituminosi:
+– destinati a essere utilizzati come carburante
+– altri
+
+RU 1983 1007
+1
+RS 531
+2
+RS 631.0
+3
+RS 632.10 allegato
+
+1
+
+531.215.41
+
+2710.
+
+1111
+1112
+1119
+1191
+1192
+1911
+1912
+1919
+1991
+1992
+ex
+1199, 1999
+2901. 2902.
+2901.
+1091
+2421
+2991
+2902.
+1110
+1910
+2010
+3010
+4110
+4210
+4310
+4410
+6010
+7010
+9010
+2905.
+1110
+1210
+1410
+
+2
+
+Difesa economica
+
+Oli di petroli o di minerali bituminosi, diversi dagli oli greggi;
+preparazioni non nominate né comprese altrove, contenenti in peso
+70 % o più di oli di petrolio o di minerali bituminosi e delle quali
+questi oli costituiscono l’elemento base; residui di oli:
+– oli di petrolio o di minerali bituminosi, diversi dagli oli greggi;
+preparazioni non nominate né comprese altrove, contenenti
+in peso 70 % o più di oli di petrolio o di minerali bituminosi e
+delle quali questi oli costituiscono l’elemento base, diversi dai
+residui di oli:
+– – oli leggeri e preparazioni:
+– – – destinati a essere utilizzati come carburante:
+– – – – benzina e sue frazioni
+– – – – white spirit
+– – – – altri
+– – – destinati ad altri usi:
+– – – – benzina e sue frazioni, per la produzione di gas e per la
+trasformazione petrochimica nonché per il riscaldamento
+industriale
+– – – – white spirit
+– – altri:
+– – – destinati a essere utilizzati come carburante:
+– – – – petrolio
+– – – – olio Diesel
+– – – – altri
+– – – destinati ad altri usi:
+– – – – petrolio
+– – – – oli per il riscaldamento
+– – – – gasolio per la lavatura di gas greggi; «spikes» di gasolio
+Idrocarburi e loro derivati alogenati, solfonati, nitrati o nitrosi
+Idrocarburi aciclici
+– destinati ad essere utilizzati come carburante:
+– – saturi
+– – – diversi da quelli gassosi
+– – non saturi
+– – – isoprene
+– – – diversi da quelli gassosi
+Idrocarburi ciclici:
+– destinati a essere utilizzati come carburante:
+– – cicloesano, cicloparaffinico, cicloolefinico o cicloterpenico
+– – altri idrocarburi, cicloparaffinici, cicloolefinici o cicloparaffinici
+– – benzolo
+– – toluolo
+– – o-xilene
+– – m-xilene
+– – p-xilene
+– – miscele di isomeri dello xilene
+– – etilbenzene
+– – cumene
+– – altri
+Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi:
+– destinati a essere utilizzati come carburante
+– – monoalcoli saturi
+– – – metanolo (alcole metilico)
+– – – propan-1-olo (alcole propilico) e propan-2-olo (alcole
+isopropilico)
+– – – altri butanoli
+
+Scorte obbligatorie di carburanti e combustibili liquidi
+
+1510
+1610
+1910
+2110
+2210
+2910
+2909.
+
+1910
+2010
+3010
+4210
+4310
+4410
+4910
+5010
+6010
+3807.
+ex
+
+0000
+3811.
+
+9010
+3814.
+0010
+3817.
+0010
+3824.
+
+9030
+
+531.215.41
+
+– – – pentanolo (alcole amilico) e suoi isomeri
+– – – ottanolo (alcole ottilico) e suoi isomeri
+– – – altri
+– – monoalcoli non saturi:
+– – – alcole allilico
+– – – alcoli terpenici aciclici
+– – – altri
+Eteri, eteri-alcoli, eteri-fenoli, eteri-alcoli-fenoli, perossidi di alcoli,
+perossidi di eteri, perossidi di chetoni (di costituzione chimica
+definita o no) e loro derivati alogenati, solfonati, nitrati o nitrosi:
+– destinati ad essere utilizzati come carburante:
+– – eteri aciclici e loro derivati alogenati, solfonati, nitrati e nitrosi,
+diversi dall’etere dietilico
+– – eteri cicloparaffinici, cicloolefinici, cicloterpenici e loro
+derivati
+alogenati, solfonati, nitrati o nitrosi
+– – eteri aromatici e loro derivati alogenati, solfonati, nitrati o
+nitrosi
+– – eteri monometilici dell’etilenglicole o del dietilenglicole
+– – eteri monobulitici dell’etilenglicole o del dietilenglicole
+– – altri eteri monoalchilici dell’etilenglicole o del dietilenglicole
+– – altri
+– – eteri-fenoli, eteri-alcoli-fenoli e loro derivati alogenati,
+solfonati, nitrati o nitrosi
+– – perossidi di alcoli, perossidi di eteri, perossidi di chetoni,
+e loro derivati alogenati, solfonati, nitrati o nitrosi
+Catrami di legno, oli di catrame di legno
+– per il riscaldamento
+Preparazioni antidetonanti, inibitori di ossidazione, additivi
+peptizzanti, preparazioni per migliorare la viscosità, additivi contro
+la corrosione ed altri additivi preparati, per oli minerali (compresa la
+benzina) o per altri liquidi adoperati per gli stessi scopi degli oli
+minerali:
+– destinati a essere utilizzati come carburante
+Solventi e diluenti organici compositi, non nominati né compresi
+altrove: preparazioni per togliere pitture e vernici:
+– destinati a essere utilizzati come carburante
+Alchilbenzeni in miscele e alchilnaftaleni in miscele, diversi da
+quelli delle voci 2707 o 2902:
+– destinati a essere utilizzati come carburante
+Leganti preparati per forme o per anime da fonderia; prodotti
+chimici e preparazioni delle industrie chimiche o delle industrie
+connesse (comprese quelle costituite da miscele di prodotti
+naturali), non nominati né compresi altrove:
+4
+– prodotti destinati a essere utilizzati come carburante.
+
+2 La Centrale svizzera per l’importazione di carburanti
+
+e di combustibili liquidi
+(CARBURA) è competente per il rilascio del permesso. Esso decide su mandato
+dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio federale).
+
+4
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 1987 (RU 1987 2338). Aggiornato giusta
+l’art. 3 n. 5 dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 4932) e il n. 6
+dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002 (RU 2001 2091).
+
+3
+
+531.215.41
+
+Difesa economica
+
+3 ...5
+4 I quantitativi di merci sino a 20 kg lordi possono essere importati senza permesso.
+
+Art. 2
+
+Procedura
+
+1 Sono rilasciati permessi individuali.
+2 Udito il Dipartimento federale delle finanze (DFF), il Dipartimento federale del-
+
+l’economia (DFE)6 può disporre che i permessi siano rilasciati giusta la procedura
+della licenza generale.
+Art. 3
+
+Condizioni per il rilascio del permesso
+
+1 Il rilascio dei permessi individuali o della licenza generale è subordinato alla con-
+
+clusione e all’adempimento di un contratto in cui l’importatore si impegni a tenere,
+all’interno del territorio doganale svizzero e per la durata del contratto, una scorta
+obbligatoria di carburanti e combustibili liquidi.
+2 Trattandosi di merci per le quali non è richiesta la costituzione di scorte obbligato-
+
+rie (art. 5), possono essere rilasciati permessi individuali o licenze generali qualora
+l’importatore s’impegni per scritto ad assumere gli stessi oneri finanziari di quelli
+che gli deriverebbero dal contratto per scorte obbligatorie.
+Art. 4
+
+Revoca e rifiuto di permessi individuali o di licenze generali
+
+L’Ufficio federale può, di moto proprio o su proposta della CARBURA, revocare o
+rifiutare permessi individuali o licenze generali qualora l’importatore violi o non
+adempia le condizioni connesse concernenti la costituzione di scorte obbligatorie o
+gli impegni assunti in connessione con l’esenzione dall’obbligo di costituire le scorte.
+Art. 5
+
+Volume e qualità delle scorte obbligatorie
+
+Udite le cerchie economiche interessate, il DFE determina:
+a.
+
+le merci che devono essere immagazzinate;
+
+b.
+
+il volume e la qualità delle scorte obbligatorie per la difesa nazionale economica e per le situazioni di grave penuria, come anche i criteri per determinare
+il volume delle scorte obbligatorie dei singoli depositari.
+
+Art. 6
+
+Contratti per scorte obbligatorie
+
+I particolari circa la costituzione delle scorte obbligatorie sono regolati mediante
+contratti uniformi tra l’Ufficio federale e i depositari delle scorte.
+
+5
+6
+
+4
+
+Abrogato dal n. I dell’O del 30 nov. 1987 (RU 1987 2338).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
+modificazione è stato tenuto conto in tutto il presente testo.
+
+Scorte obbligatorie di carburanti e combustibili liquidi
+
+Art. 7
+
+531.215.41
+
+Annuncio obbligatorio
+
+1 Il depositario della scorta obbligatoria deve indicare periodicamente la quantità
+
+complessiva delle sue scorte (sia volontarie sia obbligatorie) di merci menzionate
+nell’articolo 1, conformemente alle istruzioni del DFE.
+2 Le raffinerie notificano mensilmente le quantità di merci per acquirente, secondo le
+
+istruzioni della CARBURA.7
+Art. 88
+Art. 9
+
+Disposizioni finali
+
+1 Il DFE e il DFF sono incaricati dell’esecuzione.
+2 Sono abrogati:
+
+1.
+
+il decreto del Consiglio federale del 7 luglio 19619 concernente la costituzione di scorte di carburanti e combustibili liquidi;
+
+2.
+
+il decreto del Consiglio federale dell’8 febbraio 195710 concernente il deposito privato, esente da interessi, di scorte di carburante obbligatorie.
+
+3 La presente ordinanza entra in vigore il 1° settembre 1983.
+
+7
+8
+9
+10
+
+Introdotto dal n. 3 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli oli
+minerali, in vigore dal 1° gen. 1997 (RS 641.611).
+Abrogato dal n. 3 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli oli
+minerali (RS 641.611).
+[RU 1961 564, 1974 2011]
+[RU 1957 146]
+
+5
+
+531.215.41
+
+6
+
+Difesa economica
