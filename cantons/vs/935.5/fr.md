@@ -1,0 +1,163 @@
+---
+jurisdiction: "VS"
+number: "935.5"
+title: "Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten"
+lang: "fr"
+version: "2001-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.5/versions/2239/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19063"
+format: "lexwork"
+---
+
+935.5
+
+Loi<br>concernant l'exécution de la loi fédérale sur les loteries et les paris professionnels
+
+du 11.11.1926 (état 01.07.2001)
+
+Le Grand Conseil du canton du Valais
+
+vu la loi fédérale du 8 juin 1923 et l'ordonnance d'exécution du 27 mai 1924 sur les loteries et les paris professionnels et en exécution de celles-ci;
+
+sur la proposition du Conseil d'Etat,
+
+ordonne:
+
+###### Art. 1
+
+<sup>1</sup> Aucune loterie ne peut être exploitée dans le canton sans autorisation.
+
+###### Art. 2
+
+<sup>1</sup> Peuvent seules être autorisées:
+
+- a) les loteries visant un but d'utilité publique ou de bienfaisance (art. 2 ss de la loi fédérale);
+- b) les loteries qualifiées, tombolas à teneur de l'article 2 de la loi fédérale du 8 juin 1923, soit celles organisées à l'occasion d'une réunion récréative, lorsque les lots ne consistent pas en espèces et que l'émission et le tirage des billets, ainsi que la délivrance des lots, sont en corrélation directe avec la réunion récréative.
+
+###### Art. 3
+
+<sup>1</sup> L'autorité compétente pour accorder les autorisations de loteries qualifiées "jeux de lotos et autres jeux semblables" est le conseil communal.
+
+<sup>2</sup> L'octroi de l'autorisation peut être subordonné au paiement d'une taxe.
+
+<sup>3</sup> Les décisions du conseil communal sont susceptibles de recours selon les dispositions de la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA). \*
+
+###### Art. 4
+
+<sup>1</sup> L'autorisation d'organiser des tombolas est délivrée par le Département désigné par le Conseil d'Etat. \*
+
+<sup>2</sup> L'autorisation est soumise au paiement d'une taxe unique maximale de cinq pour cent de la valeur d'émission des billets, mais au minimum de 50 francs. \*
+
+<sup>3</sup> Pour les sociétés à but non lucratif, l'autorisation est soumise au paiement d'une taxe unique de 150 francs au maximum. \*
+
+###### Art. 5
+
+<sup>1</sup> Les loteries visant un but d'utilité publique ou de bienfaisance doivent être autorisées par le Conseil d'Etat.
+
+<sup>2</sup> Les conditions et les modalités de l'autorisation sont déterminées par les articles 5 à 16 de la loi fédérale.
+
+###### Art. 6
+
+<sup>1</sup> Ces autorisations sont communiquées aux autorités communales intéressées.
+
+###### Art. 6a \*
+
+<sup>1</sup> Le Conseil d'Etat peut conclure avec les gouvernements des cantons romands, éventuellement avec d'autres cantons, une ou plusieurs conventions ayant notamment pour but:
+
+- a) de coordonner la politique des cantons en matière d'autorisations de grandes loteries;
+- b) de définir comme grandes loteries celles dont la valeur d'émission dépasse 100'000 francs;
+- c) d'organiser une péréquation des bénéfices d'exploitation des grandes loteries entre les cantons signataires;
+- d) de prévoir un programme intercantonal de prévention et de traitement du jeu pathologique et le financement y relatif;
+- e) de prévoir que les autorisations de grandes loteries seront accordées à une seule entité, à qui les cantons signataires auront confié la mission exclusive de les exploiter, moyennant l'obligation de celle-ci de remettre l'entier des bénéfices d'exploitation à des organes indépendants d'elle, dûment habilités par les cantons signataires à les répartir entre les institutions d'utilité publique ou de bienfaisance.
+
+<sup>2</sup> Il est également habilité à modifier ou dénoncer de telles conventions.
+
+###### Art. 6b \*
+
+<sup>1</sup> Le Conseil d'Etat charge un organe de répartition de redistribuer les bénéfices tirés de l'exploitation des grandes loteries en faveur de l'intérêt général ou de l'utilité publique.
+
+<sup>2</sup> Le statut de l'organe de répartition de même que les principes et critères de répartition des bénéfices revenant au canton sont fixés dans une ordonnance du Conseil d'Etat.
+
+###### Art. 7
+
+<sup>1</sup> L'autorisation d'organiser une loterie, tombola, loto, etc., n'est au surplus accordée que pour autant que des raisons d'intérêt public ne s'y opposent pas (abus du nombre, simultanéité, absence de nécessité, etc.)
+
+<sup>2</sup> L'autorisation peut en outre prévoir la limitation ou l'interdiction de toute publication (avis et annonces).
+
+###### Art. 8
+
+<sup>1</sup> L'exploitation d'une loterie, tombola, loto, etc., comprend les actes visant à atteindre le but de la loterie, tels que les avis et annonces, la propagande, l'émission des billets, la mise en vente, le placement et la vente des billets, coupons et titres de tirage, le tirage, la délivrance des lots, l'emploi du produit (art. 4 de la loi fédérale).
+
+###### Art. 9
+
+<sup>1</sup> Les établissements et les particuliers qui veulent exercer le commerce professionnel des valeurs à lot doivent y être autorisés par le Conseil d'Etat.
+
+<sup>2</sup> Le requérant doit accompagner sa demande d'autorisation de la preuve qu'il est inscrit au registre du commerce et qu'il a un domicile légal dans le canton.
+
+###### Art. 10
+
+<sup>1</sup> Le Conseil d'Etat prononce après s'être renseigné sur la moralité et la solvabilité du requérant.
+
+###### Art. 11
+
+<sup>1</sup> Ne peuvent obtenir une telle autorisation:
+
+- a) les personnes privées de leurs droits civiques;
+- b) les personnes qui ont été condamnées depuis moins de vingt ans, en Suisse ou à l'étranger, à une peine privative de liberté;
+- c) les personnes d'inconduite notoire ou n'offrant pas de garanties d'honorabilité suffisantes.
+
+###### Art. 12
+
+<sup>1</sup> L'autorisation est valable pour une période de un à cinq ans; elle est personnelle et non transmissible.
+
+###### Art. 13
+
+<sup>1</sup> Les aides et agents du titulaire doivent être eux-mêmes au bénéfice d'une autorisation spéciale et les dispositions de la présente loi leur sont applicables à l'exclusion de l'inscription au registre du commerce.
+
+###### Art. 14
+
+<sup>1</sup> La négociation et la conclusion professionnelle de paris au totalisateur sont interdites sur tout le territoire du canton.
+
+###### Art. 15
+
+<sup>1</sup> Les infractions aux dispositions de la présente loi et à celles du règlement d'exécution sont réprimées par le Département compétent selon les règles applicables pour les prononcés pénaux de l'administration. \*
+
+###### Art. 16
+
+<sup>1</sup> Le Conseil d'Etat est chargé de prendre toute autre disposition nécessaire pour assurer l'exécution de la loi fédérale et de la présente loi.
+
+###### Art. 17
+
+<sup>1</sup> Sont abrogées, sous réserve des dispositions transitoires prévues aux articles 53 et 54 de la loi fédérale, toutes les dispositions contraires à la présente loi.
+
+###### Art. 18
+
+<sup>1</sup> Vu l'article 30 alinéa 3 de la Constitution de 1907, la présente loi ne sera pas soumise à la votation populaire et entre immédiatement en vigueur.
+
+RCV RO/AGS 1926 f 164 | d 156
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 11.11.1926 | 26.12.1926 | Acte législatif | première version | RO/AGS 1926 f 164 \| d 156 |
+| 06.02.2001 | 01.07.2001 | Art. 3 al. 3 | modifié | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| 06.02.2001 | 01.07.2001 | Art. 4 al. 1 | modifié | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| 06.02.2001 | 01.07.2001 | Art. 4 al. 2 | introduit | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| 06.02.2001 | 01.07.2001 | Art. 4 al. 3 | introduit | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| 06.02.2001 | 01.07.2001 | Art. 6a | introduit | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| 06.02.2001 | 01.07.2001 | Art. 6b | introduit | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| 06.02.2001 | 01.07.2001 | Art. 15 al. 1 | modifié | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 11.11.1926 | 26.12.1926 | première version | RO/AGS 1926 f 164 \| d 156 |
+| Art. 3 al. 3 | 06.02.2001 | 01.07.2001 | modifié | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| Art. 4 al. 1 | 06.02.2001 | 01.07.2001 | modifié | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| Art. 4 al. 2 | 06.02.2001 | 01.07.2001 | introduit | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| Art. 4 al. 3 | 06.02.2001 | 01.07.2001 | introduit | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| Art. 6a | 06.02.2001 | 01.07.2001 | introduit | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| Art. 6b | 06.02.2001 | 01.07.2001 | introduit | RO/AGS 2001 f 64, 363 \| d 66, 369 |
+| Art. 15 al. 1 | 06.02.2001 | 01.07.2001 | modifié | RO/AGS 2001 f 64, 363 \| d 66, 369 |
