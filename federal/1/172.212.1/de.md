@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20020101-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 11. Dezember 2001)
+vom 28. Juni 2000 (Stand am 8. Juli 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -32,7 +32,8 @@ Ziele
 1 Das Eidgenössische Departement des Innern (Departement) fördert die sozialen,
 
 gesundheitlichen und kulturellen Rahmenbedingungen für das Wohlbefinden der
-Einwohnerinnen und Einwohner der Schweiz. Es leistet damit seinen Beitrag für eine gerechte, tolerante und weltoffene Schweiz und deren nachhaltige Prosperität.
+Einwohnerinnen und Einwohner der Schweiz. Es leistet damit seinen Beitrag für
+eine gerechte, tolerante und weltoffene Schweiz und deren nachhaltige Prosperität.
 2 Es verfolgt dabei folgende Ziele:
 
 a.
@@ -421,7 +422,8 @@ Konsumentenschutzes.
 
 a.
 
-die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und sozialen Wohlbefindens schützen und fördern;
+die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und
+sozialen Wohlbefindens schützen und fördern;
 
 b.
 
@@ -627,7 +629,7 @@ analysiert deren Auswirkungen regelmässig.
 
 c.
 
-Es führt die Eidgenössische Rehabilitationsklinik Novaggio.
+...5
 
 4. Abschnitt: Gruppe für Wissenschaft und Forschung
 Art. 13
@@ -639,12 +641,13 @@ Ziele der Gruppe für Wissenschaft und Forschung
 tariat (Art. 14) und dem Bundesamt für Bildung und Wissenschaft (BBW, Art. 15);
 der Rat der Eidgenössischen Technischen Hochschulen (ETH-Rat, Art. 16) ist der
 Gruppe zugeordnet.
-
 4
+5
 
 8
 
 SR 833.1
+Aufgehoben durch Ziff. I der V vom 25. Juni 2003 (AS 2003 1879).
 
 Organisationsverordnung für das Eidgenössische Departement des Innern
 
@@ -804,8 +807,8 @@ Organisationsverordnung für das Eidgenössische Departement des Innern
 Hochschul-, Forschungs- und Technologiepolitik des Bundes und setzt sie im ETHBereich um.
 4 Die Zusammensetzung, die Aufgaben und die Zuständigkeiten des ETH-Rates sind
 
-im Einzelnen im ETH-Gesetz vom 4. Oktober 19915 geregelt.
-Art. 16a6
+im Einzelnen im ETH-Gesetz vom 4. Oktober 19916 geregelt.
+Art. 16a7
 
 Swissmedic, Schweizerisches Heilmittelinstitut
 
@@ -814,7 +817,8 @@ Swissmedic, Schweizerisches Heilmittelinstitut
 für die Zulassung, für die Herstellungs- und Qualitätskontrolle sowie für die
 Marktüberwachung der Heilmittel. Das Institut ist dem Departement unterstellt.
 2 Aufgaben, Leistungsauftrag und -vereinbarung, Organisation und Zuständigkeiten
-des Instituts sind im Heilmittelgesetz vom 15. Dezember 20007 und in der Organisationsverordnung vom 28. September 20018 für das Schweizerische Heilmittelinstitut geregelt.
+
+des Instituts sind im Heilmittelgesetz vom 15. Dezember 20008 und in der Organisationsverordnung vom 28. September 20019 für das Schweizerische Heilmittelinstitut geregelt.
 
 4. Kapitel: Schlussbestimmungen
 Art. 17
@@ -826,24 +830,24 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 19889 über das Büro für die Gleichstellung von
+Die Verordnung vom 24. Februar 198810 über das Büro für die Gleichstellung von
 Frau und Mann wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Verordnung vom 9. Mai 197910 über die Aufgaben der Departemente, Gruppen
+1. Verordnung vom 9. Mai 197911 über die Aufgaben der Departemente, Gruppen
 und Ämter
 3. Abschnitt (Art. 4 und 5)
 Aufgehoben
 
-5
 6
 7
 8
 9
 10
+11
 
 SR 414.110
 Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische
@@ -861,11 +865,11 @@ Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 11837 Art. 19 Ziff. 1]
 
 Bundeskanzlei und eidgenössische Departemente
 
-2. Delegationsverordnung vom 28. März 199011
+2. Delegationsverordnung vom 28. März 199012
 2. Abschnitt (Art. 5–8)
 Aufgehoben
 3. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 199812
+vom 25. November 199813
 Anhang
 ...
 Art. 20
@@ -874,8 +878,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-11
 12
+13
 
 12
 
