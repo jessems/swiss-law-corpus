@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/421"
 title: "Ordonnance du 31 octobre 2001 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/421/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-421-20030401-fr-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/421/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-421-20031201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -63,9 +63,9 @@ la Commission CE 98/80 du 7 janvier 1998 (JO no L 14 du 20.1.1998, p. 27). Les t
 de ces directives peuvent être obtenus auprès de l’Office fédéral de la communication,
 Rue de l’Avenir 44, Case postale, 2501 Bienne.
 3
-Introduite par le ch. I de l'O du 7 mars 2003 (RO 2003 544).
+Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
 4
-Introduite par le ch. I de l'O du 7 mars 2003 (RO 2003 544).
+Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
 
 1
 
@@ -73,10 +73,12 @@ Introduite par le ch. I de l'O du 7 mars 2003 (RO 2003 544).
 
 Télécommunication
 
-fournisseur soumis à l’obligation d’interconnexion pour offrir le service téléphonique;
+fournisseur soumis à l’obligation d’interconnexion pour offrir le service
+téléphonique;
 e.5 accès totalement dégroupé au raccordement d’abonné (Full Access): la mise
 à disposition de l’accès au raccordement d’abonné du fournisseur soumis
-à l’obligation d’interconnexion en faveur de l’ayant droit pour son usage exclusif.
+à l’obligation d’interconnexion en faveur de l’ayant droit pour son usage
+exclusif.
 
 Section 2
 
@@ -109,12 +111,13 @@ Exceptions au régime de la concession et à l’obligation d’annoncer
 
 1 Ne sont soumis ni au régime de la concession ni à l’obligation d’annoncer les four-
 
-nisseurs de services de télécommunication internationaux qui confient la terminaison de leurs liaisons en Suisse à d’autres fournisseurs titulaires d’une concession ou
+nisseurs de services de télécommunication internationaux qui confient la terminaison
+de leurs liaisons en Suisse à d’autres fournisseurs titulaires d’une concession ou
 ayant annoncé leurs services.
 2 L’autorité concédante peut, après vérification, excepter du régime de la concession
+
 ou de l’obligation d’annoncer les fournisseurs de services de télécommunication de
 faible importance économique et technique destinés exclusivement à des applications scientifiques.
-
 Art. 4
 
 Droit de raccorder une installation terminale de télécommunication
@@ -124,10 +127,10 @@ Droit de raccorder une installation terminale de télécommunication
 d’une installation terminale de télécommunication aux interfaces appropriées pour
 des raisons techniques lorsqu’elle est conforme aux exigences figurant à l’art. 7 de
 l’ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT)6.7
-2 L’Office fédéral de la communication (office) peut autoriser un fournisseur de services de télécommunication à refuser ou à supprimer le raccordement d’une installation terminale de télécommunication pourtant conforme aux exigences de l’art. 7
-OIT, ou à cesser la fourniture du service pour cette installation, si cette dernière ris-
+2 L’Office fédéral de la communication (office) peut autoriser un fournisseur de ser-
 
-5
+vices de télécommunication à refuser ou à supprimer le raccordement d’une installation terminale de télécommunication pourtant conforme aux exigences de l’art. 7
+OIT, ou à cesser la fourniture du service pour cette installation, si cette dernière ris5
 6
 7
 
@@ -144,10 +147,12 @@ Services de télécommunication
 que d’occasionner un dommage grave à un réseau, des perturbations radioélectriques
 ou une atteinte au réseau ou à son fonctionnement. L’office peut également prendre
 d’autres mesures appropriées.8
-3 En cas d’urgence, le fournisseur de services de télécommunication peut immédiatement déconnecter une installation du réseau si la protection de ce dernier l’exige et
-si une solution de rechange peut être offerte gratuitement et sans délai à l’utilisateur.
-Le fournisseur de services de télécommunication en informe immédiatement l’office.
+3 En cas d’urgence, le fournisseur de services de télécommunication peut immédia-
 
+tement déconnecter une installation du réseau si la protection de ce dernier l’exige et
+si une solution de rechange peut être offerte gratuitement et sans délai à l’utilisateur.
+Le fournisseur de services de télécommunication en informe immédiatement
+l’office.
 Art. 5
 
 Interfaces de réseaux de télécommunication
@@ -159,7 +164,9 @@ l’office les types d’interfaces qu’il offre pour l’accès aux réseaux d
 
 avant de rendre accessibles au public les services fournis par l’intermédiaire de ces
 interfaces. Il doit publier immédiatement les spécifications actualisées.
-3 Les spécifications doivent être suffisamment détaillées pour permettre la fabrication d’installations terminales de télécommunication capables d’utiliser tous les services fournis par l’intermédiaire de l’interface correspondante.
+3 Les spécifications doivent être suffisamment détaillées pour permettre la fabrica-
+
+tion d’installations terminales de télécommunication capables d’utiliser tous les services fournis par l’intermédiaire de l’interface correspondante.
 4 L’office édicte les prescriptions techniques et administratives nécessaires.
 
 Art. 6
@@ -185,10 +192,10 @@ Traitement de données personnelles
 traiter des données personnelles pour accomplir les tâches qui leur incombent du fait
 de la législation en matière de télécommunications.
 2 L’office fournit sur demande ou publie les données personnelles relatives à des
+
 concessionnaires et à d’autres fournisseurs de services de télécommunication. Les
 données qui peuvent être fournies ou publiées sont fixées selon les règles prévues
 par l’art. 13 LTC.
-
 8
 9
 
@@ -215,7 +222,9 @@ Art. 8
 
 Demande
 
-Quiconque veut obtenir une concession doit déposer une demande à l’office. Le requérant fournit toutes les données nécessaires à l’examen de sa demande et des conditions d’octroi de la concession et à la définition du contenu de cette dernière.
+Quiconque veut obtenir une concession doit déposer une demande à l’office. Le
+requérant fournit toutes les données nécessaires à l’examen de sa demande et des
+conditions d’octroi de la concession et à la définition du contenu de cette dernière.
 Art. 9
 
 Conditions d’octroi
@@ -223,9 +232,9 @@ Conditions d’octroi
 1 Tout requérant doit remettre le projet de ses services et de sa planification techni-
 
 que à l’office.
-2 La planification technique doit contenir des indications sur le respect des exigences légales telles que la portabilité des numéros, le libre choix du fournisseur des
-liaisons nationales et internationales, les appels d’urgence, l’accès aux annuaires, la
-surveillance des télécommunications et la capacité de communiquer de bout en bout
+2 La planification technique doit contenir des indications sur le respect des exigences
+
+légales telles que la portabilité des numéros, le libre choix du fournisseur des liaisons nationales et internationales, les appels d’urgence, l’accès aux annuaires, la surveillance des télécommunications et la capacité de communiquer de bout en bout
 (art. 48).
 3 Le requérant désigne un responsable technique.
 4 Le projet des services doit décrire les services envisagés.
@@ -234,13 +243,11 @@ Art. 10
 
 Appel d’offres
 
-1 Tout appel d’offres effectué conformément
+1 Tout appel d’offres effectué conformément à la LTC doit être publié dans la
 
-à la LTC doit être publié dans la
 Feuille fédérale et indiquer le délai de dépôt des offres. Les documents relatifs à
 l’appel d’offres peuvent être demandés à l’office. Ils doivent indiquer les critères
 d’adjudication ainsi que leur pondération.
-
 2 Si l’offre est incomplète ou lacunaire, l’office peut fixer un délai pour la rectifier.
 
 Art. 11
@@ -281,11 +288,12 @@ l’art. 41, al. 2, LTC.10
 3 Lors d’une adjudication au plus offrant, la concession est octroyée au candidat qui
 
 propose le meilleur prix. L’autorité concédante peut exiger des candidats qu’ils
-fournissent des sûretés en vue de garantir le paiement du montant proposé. Le montant de l’adjudication est payable en une fois, aussitôt après l’octroi de la concession. Il ne peut faire l’objet d’un remboursement si la concession est restreinte, suspendue, révoquée, retirée ou restituée avant son échéance.11
+fournissent des sûretés en vue de garantir le paiement du montant proposé. Le montant de l’adjudication est payable en une fois, aussitôt après l’octroi de la concession.
+Il ne peut faire l’objet d’un remboursement si la concession est restreinte, suspendue, révoquée, retirée ou restituée avant son échéance.11
 4 En vue de l’octroi d’une concession, l’autorité concédante peut demander à des
+
 experts indépendants de participer à la préparation et au déroulement de la procédure, ainsi qu’à l’évaluation des offres. Elle perçoit des émoluments couvrant les
 frais de la procédure d’évaluation.12
-
 Art. 12a13
 
 Modification, suspension et interruption de la procédure d’appel
@@ -303,6 +311,7 @@ Durée
 ponde à la durée d’amortissement moyenne usuelle des investissements découlant de
 la concession.
 2 Le concessionnaire doit demander le renouvellement de sa concession par écrit à
+
 l’autorité concédante, six mois avant son expiration.
 
 10
@@ -341,11 +350,13 @@ rétroactivement cette obligation dans la concession. Ce faisant, elle tient com
 l’infrastructure déjà présente dans la zone en question et soumet à l’obligation le
 concessionnaire le plus approprié.
 2 La fourniture de lignes louées doit assurer des liaisons point à point.
-3 Lorsqu’une zone donnée n’est couverte par aucune concession, l’autorité concédante soumet à l’obligation le concessionnaire le plus approprié dont l’infrastructure
+3 Lorsqu’une zone donnée n’est couverte par aucune concession, l’autorité concé-
+
+dante soumet à l’obligation le concessionnaire le plus approprié dont l’infrastructure
 est la plus proche.
 4 L’office édicte les prescriptions techniques relatives aux interfaces et à la qualité
-des services.
 
+des services.
 Art. 15
 
 Présentation des comptes et tarifs
@@ -354,7 +365,9 @@ Présentation des comptes et tarifs
 
 nières une comptabilité séparée. Les tarifs doivent être fixés en fonction des coûts
 (art. 12 LTC). Le système de calcul de ces derniers se base par analogie sur les principes relatifs à l’interconnexion.
-2 Les tarifs et les conditions de livraison doivent être communiqués à l’autorité concédante. L’office peut les publier conformément à l’art. 13 LTC.
+2 Les tarifs et les conditions de livraison doivent être communiqués à l’autorité con-
+
+cédante. L’office peut les publier conformément à l’art. 13 LTC.
 
 Chapitre 2
 Section 1
@@ -368,6 +381,7 @@ Octroi de la concession
 
 1 Les concessions de service universel sont toujours octroyées selon certains critères.
 2 Tout fournisseur requérant une concession de service universel doit ajouter à son
+
 projet la planification commerciale prévue pour toute la durée de la concession ainsi
 que les prix et les investissements envisagés.
 3 La concession de service universel est octroyée au candidat qui ne demande pas de
@@ -379,9 +393,9 @@ contribution à l’investissement et qui satisfait le mieux aux critères.
 
 JO no L 165 du 19.6.1992, p. 27, modifiée par la décision CE 94/439 de la Commission
 (JO no L 181 du 15.7.1994), modifiée par la directive CE 97/51 du Parlement européen et
-du Conseil du 6.10.1997 (JO no L 295 du 29.10.97), p 23, et modifiée par la décision de
-la Commission CE 98/80 du 7 janvier 1998 (JO no L 14 du 20.1.1998, p 27). Les textes
-de ces directives peuvent être obtenus auprès de l’Office fédéral de la communication,
+du Conseil du 6.10.1997 (JO no L 295 du 29.10.97), p 23, et modifiée par la décision de la
+Commission CE 98/80 du 7 janvier 1998 (JO no L 14 du 20.1.1998, p 27). Les textes de
+ces directives peuvent être obtenus auprès de l’Office fédéral de la communication,
 Rue de l’Avenir 44, Case postale, 2501 Bienne.
 
 Services de télécommunication
@@ -389,10 +403,9 @@ Services de télécommunication
 784.101.1
 
 4 Lorsque tous les candidats demandent une contribution à l’investissement, celui
-qui propose le meilleur rapport entre les prestations offertes et le montant de la contribution requise reçoit la concession.
-5 Si aucun candidat ne satisfait aux critères d’adjudication indiqués dans les docu-
 
-ments relatifs à l’appel d’offres ou s’il apparaît que l’appel d’offres s’est déroulé
+qui propose le meilleur rapport entre les prestations offertes et le montant de la contribution requise reçoit la concession.
+5 Si aucun candidat ne satisfait aux critères d’adjudication indiqués dans les documents relatifs à l’appel d’offres ou s’il apparaît que l’appel d’offres s’est déroulé
 dans des conditions non concurrentielles, notamment s’il n’y a eu qu’une seule candidature, l’autorité concédante désigne un concessionnaire pour assurer le service
 universel et fixe le montant de la contribution au financement des frais non couverts
 du service universel auquel il a droit.
@@ -407,8 +420,8 @@ Contribution à l’investissement
 
 couverts du service universel.
 2 Les frais non couverts correspondent au coût total net du service universel. Le coût
-total net équivaut à la différence entre le coût net supporté par l’entreprise qui fournit le service universel et celui qu’elle devrait supporter si elle ne le fournissait pas.
 
+total net équivaut à la différence entre le coût net supporté par l’entreprise qui fournit le service universel et celui qu’elle devrait supporter si elle ne le fournissait pas.
 Art. 18
 
 Calcul du coût total net
@@ -513,6 +526,7 @@ relevant du service universel en Suisse et la mise à disposition d’un service
 de commutation pour les malvoyants.
 
 2 L’office fixe les spécifications applicables au point de terminaison du réseau. Ces
+
 dernières se basent sur les normes internationales harmonisées.
 
 8
@@ -564,24 +578,25 @@ entraîne des coûts particulièrement élevés ou que la fourniture du service 
 est particulièrement onéreuse, la personne qui demande le raccordement peut être
 obligée d’assumer une partie des coûts ou l’étendue des prestations peut être réduite.
 2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication (département) règle les détails.
 
+communication (département) règle les détails.
 Art. 23
 
 Blocage des communications sortantes
 
-1 Le concessionnaire du service universel doit offrir la possibilité de bloquer de ma-
+1 Le concessionnaire du service universel doit offrir la possibilité de bloquer de
 
-nière permanente toutes les communications sortantes, moyennant le paiement d’un
-montant unique raisonnable et destiné à couvrir le seul coût causé par l’activation du
-blocage. Ce montant n’est pas exigible si le blocage est demandé à la conclusion du
-contrat.
-2 En cas de rétablissement de toutes les communications sortantes, le concessionnaire du service universel peut demander le paiement d’un montant unique raisonnable et destiné à couvrir le seul coût causé par la désactivation du blocage.
+manière permanente toutes les communications sortantes, moyennant le paiement
+d’un montant unique raisonnable et destiné à couvrir le seul coût causé par
+l’activation du blocage. Ce montant n’est pas exigible si le blocage est demandé à la
+conclusion du contrat.
+2 En cas de rétablissement de toutes les communications sortantes, le concession-
+
+naire du service universel peut demander le paiement d’un montant unique raisonnable et destiné à couvrir le seul coût causé par la désactivation du blocage.
 
 9
 
 784.101.1
-
 Art. 24
 
 Télécommunication
@@ -596,11 +611,12 @@ chaque commune politique. Pour déterminer le nombre d’emplacements obligatoir
 par commune, elle tient compte notamment de la population, de la surface et des
 spécificités des communes politiques.
 2 L’autorité concédante désigne, sur proposition conjointe du concessionnaire du
+
 service universel et de l’autorité communale, le ou les emplacements exacts auxquels la commune a droit.
 3 Lorsque l’autorité communale et le concessionnaire du service universel n’arrivent
+
 pas à s’entendre sur le ou les emplacements, l’autorité concédante décide en dernier
 ressort.
-
 Art. 25
 
 Qualité du service universel
@@ -649,10 +665,12 @@ Services de télécommunication
 784.101.1
 
 2 L’office règle les détails techniques et fixe les valeurs à atteindre concernant les
+
 différents critères de qualité. Il tient compte de l’évolution de la qualité et des progrès technologiques.
 3 Le concessionnaire du service universel est tenu de garantir à l’autorité concédante
 
-l’accès aux installations de manière à ce qu’elle puisse contrôler le respect des valeurs à atteindre concernant les critères de qualité.
+l’accès aux installations de manière à ce qu’elle puisse contrôler le respect des
+valeurs à atteindre concernant les critères de qualité.
 4 L’autorité concédante peut mandater un expert indépendant afin de contrôler le
 
 respect des valeurs à atteindre concernant les critères de qualité. Les résultats de
@@ -684,10 +702,8 @@ la seconde et arrondies aux 10 centimes supérieurs, selon les tarifs suivants:
 
 c.
 
-supplément pour l’utilisation d’un poste téléphonique payant public: 19
-centimes par tranche d’une minute entamée, à l’exception des appels aux
-numéros 143 et 147 ainsi qu’au service de transcription (art. 19, al. 1, let. f),
-pour lesquels un supplément unique de 50 centimes est exigible;
+supplément pour l’utilisation d’un poste téléphonique payant public: 19 centimes par tranche d’une minute entamée, à l’exception des appels aux numéros 143 et 147 ainsi qu’au service de transcription (art. 19, al. 1, let. f), pour
+lesquels un supplément unique de 50 centimes est exigible;
 
 d.
 
@@ -701,6 +717,7 @@ Pâques, l’Ascension, le lundi de Pentecôte, le 1er août ainsi que les 25 et
 
 le même que pour tous les autres abonnés du service téléphonique public.
 3bis Si l’application, pour l’utilisation d’un poste téléphonique payant public, d’un
+
 supplément proportionnel à la durée de la communication n’est pas techniquement
 
 11
@@ -727,6 +744,7 @@ s’expose.
 des prestations fournies dans le cadre de la concession de service universel, le concessionnaire du service universel n’a pas le droit de bloquer le raccordement ou de
 résilier le contrat avant la résolution du litige.
 3 Le concessionnaire du service universel peut exiger des sûretés, rémunérées au
+
 taux d’intérêt appliqué aux comptes d’épargne, si la solvabilité de l’abonné est douteuse. Le montant de ces sûretés ne peut cependant excéder la couverture du risque
 vraisemblable couru par le concessionnaire du service universel.
 
@@ -744,6 +762,7 @@ partir des postes téléphoniques payants publics. L’accès aux numéros 112, 
 et 144 doit être gratuit et possible sans utilisation d’un moyen de paiement quelconque (pièces ou cartes). Une taxe forfaitaire de 20 centimes et le supplément selon
 l’art. 26, al. 1, let. c, peuvent être prélevés pour les numéros 143 et 147.
 2 Les fournisseurs de services de télécommunication mobiles par satellite relevant du
+
 service universel auxquels des ressources d’adressage ont été attribuées par l’Union
 internationale des télécommunications doivent uniquement garantir, gratuitement,
 l’accès au numéro 112.
@@ -752,7 +771,8 @@ l’accès au numéro 112.
 être garantie en ligne pour les numéros 112, 117, 118 et 144. Elle doit également
 être garantie pour les abonnés qui ont choisi de ne pas s’inscrire dans un annuaire
 public (art. 21, al. 3, LTC). Sur demande, l’office peut désigner d’autres numéros
-destinés exclusivement à des services d’urgence (police, pompiers, services sanitaires et de sauvetage), pour lesquels la localisation des appels doit être garantie. Il publie la liste de ces numéros.
+destinés exclusivement à des services d’urgence (police, pompiers, services sanitaires et de sauvetage), pour lesquels la localisation des appels doit être garantie. Il
+publie la liste de ces numéros.
 15
 
 12
@@ -767,15 +787,16 @@ Services de télécommunication
 
 fournisseurs de prestations relevant du service universel et en faveur des centrales
 d’alarme, un service permettant de localiser tous les usagers des prestations relevant
-du service universel. Ce service, fourni contre rémunération, doit également être accessible aux centrales d’alarme qui ne sont pas raccordées au concessionnaire du
+du service universel. Ce service, fourni contre rémunération, doit également être
+accessible aux centrales d’alarme qui ne sont pas raccordées au concessionnaire du
 service universel. La collaboration entre ce dernier et les autres fournisseurs des
 prestations relevant du service universel est régie par les principes de l’alignement
 sur les coûts au sens de l’art. 45. S’il existe plusieurs concessionnaires du service
 universel, l’autorité concédante peut obliger l’un d’entre eux à fournir le service de
 localisation.
 5 L’office peut édicter des prescriptions sur l’acheminement des appels d’urgence et
-sur leur localisation.
 
+sur leur localisation.
 Art. 29
 
 Annuaires
@@ -787,17 +808,21 @@ l’obligation de tenir un annuaire de ses abonnés au service téléphonique pu
 autant que ces derniers aient donné leur accord de figurer dans cet annuaire (art. 21,
 al. 3, LTC).
 2 Toute inscription dans l’annuaire des abonnés au service téléphonique public est
+
 composée au minimum du nom et du prénom ou de la raison sociale de l’abonné, de
 son adresse complète, de la rubrique sous laquelle il a décidé d’apparaître, de son
 numéro E.164 ainsi que du signe distinctif lui permettant de signaler qu’il ne souhaite pas recevoir de messages publicitaires et que les données le concernant ne
 peuvent être communiquées à des fins de prospection publicitaire directe (art. 65,
 al. 1);
 3 L’abonné peut exiger, sans encourir de frais, que son prénom ou son adresse figure
+
 sous forme abrégée, pour autant que cela n’engendre pas de risque de confusion
 avec d’autres abonnés figurant dans l’annuaire.
 4 Les fournisseurs de services de télécommunication visés à l’al. 1 sont responsables
+
 de la collecte des données d’annuaire auprès de leurs abonnés respectifs et sont les
-seuls à pouvoir les modifier sur demande de l’abonné. Ils ne sont pas tenus d’en vérifier l’exactitude mais doivent garantir qu’elles sont conformes aux indications
+seuls à pouvoir les modifier sur demande de l’abonné. Ils ne sont pas tenus d’en
+vérifier l’exactitude mais doivent garantir qu’elles sont conformes aux indications
 fournies par leurs abonnés. Ils peuvent refuser d’inscrire dans l’annuaire ou supprimer de l’annuaire toute inscription manifestement inexacte ou servant à des fins illicites.
 5 Les fournisseurs de services de télécommunication visés à l’al. 1 sont tenus de
 
@@ -818,8 +843,9 @@ Télécommunication
 
 des données fournies par les fournisseurs de services de télécommunication; il ne
 peut en aucun cas en modifier le contenu.
-8 L’office édicte les prescriptions techniques et administratives nécessaires s’appliquant aux annuaires.
+8 L’office édicte les prescriptions techniques et administratives nécessaires s’appli-
 
+quant aux annuaires.
 Art. 30
 
 Services pour malentendants et malvoyants
@@ -829,20 +855,41 @@ Services pour malentendants et malvoyants
 fournisseurs de prestations relevant du service universel les offrent eux-mêmes aux
 malentendants et malvoyants ou donnent à ces derniers l’accès à des services de
 tiers.
-2 Les prix des communications facturés aux malentendants et malvoyants dans le cadre de ces services ne doivent pas être discriminatoires par rapport aux tarifs applicables aux autres usagers.
+2 Les prix des communications facturés aux malentendants et malvoyants dans le
+cadre de ces services ne doivent pas être discriminatoires par rapport aux tarifs
+applicables aux autres usagers.
 
-Art. 31
+Art. 3116
 
-Blocage des communications sortantes vers des services
-à caractère érotique ou pornographique
+Blocage des communications sortantes vers des services à valeur
+ajoutée payants
 
-Les fournisseurs de prestations relevant du service universel doivent offrir gratuitement la possibilité de bloquer les communications sortantes vers des services à caractère érotique ou pornographique.
+1 Les fournisseurs de prestations relevant du service universel doivent offrir à leurs
+abonnés la possibilité de bloquer gratuitement les communications sortantes vers
+l’ensemble des services à valeur ajoutée payants (numéros 090x) ou seulement vers
+des services à valeur ajoutée payants à caractère érotique ou pornographique (numéros 0906).
+2 Une fois instaurés, les blocages doivent pouvoir être activés et désactivés gratuite-
+
+ment par les abonnés eux-mêmes au moyen de procédures appropriées.
+3 Les fournisseurs de services de télécommunication signalent ces possibilités de
+
+blocage à leurs abonnés lors de la conclusion du contrat, puis au moins une fois par
+année.
 Art. 32
 
 Justificatif des taxes
 
 L’office peut édicter des prescriptions techniques et administratives sur la transmission entre fournisseurs de prestations relevant du service universel des informations
 nécessaires à l’indication des taxes à l’usager (justificatif des taxes).
+
+16
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er déc. 2003
+(RO 2003 544).
+
+Services de télécommunication
 
 Section 4
 
@@ -851,6 +898,8 @@ Financement du service universel
 Art. 33
 
 Détermination de la contribution à l’investissement
+
+784.101.1
 
 1 Le coût total net est calculé annuellement sur la base des principes mentionnés à
 
@@ -867,12 +916,6 @@ l’autorité concédante toutes les données nécessaires au contrôle du coût
 
 différences entre le coût prévisionnel et le coût effectif doivent être justifiées par des
 motifs valables pour faire l’objet d’une compensation.
-14
-
-Services de télécommunication
-
-784.101.1
-
 5 Le concessionnaire avance le montant de la contribution annuelle. L’avance est
 
 rémunérée au taux du marché.
@@ -890,11 +933,13 @@ des services faisant l’objet de la concession. L’office édicte des prescrip
 
 indications relatives au chiffre d’affaires de l’année précédente au plus tard le
 31 janvier, la première fois en 2004.
-3 Si un concessionnaire ne fournit pas les données nécessaires au calcul de la redevance, l’office fixe le montant en se basant sur le chiffre d’affaires total soumis à la
+3 Si un concessionnaire ne fournit pas les données nécessaires au calcul de la rede-
+
+vance, l’office fixe le montant en se basant sur le chiffre d’affaires total soumis à la
 taxe sur la valeur ajoutée.
 4 L’office peut prévoir un système de contrôle externe afin de vérifier l’exactitude
-des données fournies par les concessionnaires.
 
+des données fournies par les concessionnaires.
 Art. 35
 
 Gestion du mécanisme de financement
@@ -906,6 +951,12 @@ niques et administratives à cet effet.
 3 Les frais imputables à la gestion du mécanisme de financement sont couverts par
 
 les redevances de concession de services de télécommunication.
+
+15
+
+784.101.1
+
+Télécommunication
 
 Chapitre 3
 
@@ -922,30 +973,27 @@ l’autorisation d’utiliser ce dernier d’une obligation contraignant le conc
 coordonner son projet avec un autre projet, à condition que le premier puisse être
 réalisé dans un délai de trois mois et que cette coordination temporaire n’entrave pas
 outre mesure l’affectation prévue du terrain en question.
+
 2 Il peut exiger du concessionnaire qu’il s’informe auprès d’autres entreprises des
+
 projets qu’elles entendent réaliser sur un terrain qui fait partie du domaine public. Il
 lui indique les entreprises auxquelles il doit demander ces informations. Le concessionnaire peut également demander de telles informations à d’autres entreprises. Ces
 dernières sont tenues de répondre dans un délai de quatre semaines.
-
-15
-
-784.101.1
-
 Art. 37
-
-Télécommunication
 
 Déplacement de lignes et de postes téléphoniques payants publics
 
 1 Le propriétaire d’un terrain qui fait partie du domaine public annonce par écrit au
 
-concessionnaire le déplacement de lignes ou de postes téléphoniques payants publics, en indiquant les motifs. Le concessionnaire est tenu de se prononcer sur les
+concessionnaire le déplacement de lignes ou de postes téléphoniques payants
+publics, en indiquant les motifs. Le concessionnaire est tenu de se prononcer sur les
 modalités du déplacement, sur les coûts et sur la prise en charge de ces derniers. Si
-aucun accord n’intervient au sujet du déplacement et de ses modalités, le propriétaire ordonne le déplacement en tenant compte des indications du concessionnaire.
-2 Les coûts du déplacement sont généralement supportés par le concessionnaire. Ce-
+aucun accord n’intervient au sujet du déplacement et de ses modalités, le propriétaire
+ordonne le déplacement en tenant compte des indications du concessionnaire.
+2 Les coûts du déplacement sont généralement supportés par le concessionnaire.
 
-pendant, le propriétaire d’un terrain qui fait partie du domaine public y participe de
-manière appropriée pour autant:
+Cependant, le propriétaire d’un terrain qui fait partie du domaine public y participe
+de manière appropriée pour autant:
 a.
 
 que la situation de la ligne ou du poste téléphonique payant public à ce moment-là corresponde à son souhait explicite;
@@ -965,8 +1013,8 @@ que les coûts découlant d’autres mesures supportables soient plus bas que
 ceux résultant du déplacement.
 
 3 Si le déplacement est effectué pour le compte de tiers, ceux-ci doivent être partie
-prenante à la procédure et participer de manière appropriée aux coûts de l’opération.
 
+prenante à la procédure et participer de manière appropriée aux coûts de l’opération.
 Art. 38
 
 Terrains appartenant aux chemins de fer
@@ -977,35 +1025,32 @@ aux chemins de fer de la manière la plus directe possible.
 2 Le concessionnaire prend en charge les dommages causés à la société de chemin de
 
 fer par la construction ou l’entretien des lignes.
-Art. 38a16
+
+16
+
+Services de télécommunication
+
+Art. 38a17
+
+784.101.1
 
 Utilisation des routes
 
 1 Les propriétaires de routes, à l’exception des routes d’accès, déterminent l’endroit
 
 où les concessionnaires posent leurs lignes dans le périmètre de la route.
-2 Pour autant que cela soit acceptable pour les concessionnaires, les propriétaires vi-
+2 Pour autant que cela soit acceptable pour les concessionnaires, les propriétaires
 
-sés à l’al. 1 peuvent exiger que leurs infrastructures libres soient utilisées contre un
+visés à l’al. 1 peuvent exiger que leurs infrastructures libres soient utilisées contre un
 dédommagement équitable. Le dédommagement ne doit pas excéder les coûts
 qu’aurait assumés le concessionnaire pour la pose de ses propres lignes.
 3 Les accords contraires conclus entre les parties au sujet de l’utilisation de terrains
 
 du domaine public sont réservés.
 4 L’art. 37, al. 2, let. a, n’est pas applicable aux routes, à l’exception des routes
+
 d’accès.
-
-16
-
-16
-
-Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
-
-Services de télécommunication
-
 Art. 39
-
-784.101.1
 
 Droit de co-utilisation
 
@@ -1025,8 +1070,9 @@ Non-discrimination
 fournisseurs un accès aux équipements, services et informations nécessaires à
 l’interconnexion, de manière non discriminatoire (art. 11, al. 1, LTC).
 2 En particulier, tout requérant doit bénéficier des mêmes conditions que les autres
+services commerciaux, les filiales ou les partenaires du fournisseur occupant une
+position dominante sur le marché.
 
-services commerciaux, les filiales ou les partenaires du fournisseur occupant une position dominante sur le marché.
 Art. 41
 
 Utilisation commune d’installations et accès équivalent
@@ -1035,7 +1081,17 @@ Tout fournisseur occupant une position dominante sur le marché est tenu de gara
 l’interconnexion aux autres fournisseurs de services de télécommunication (art. 11,
 al. 1, LTC). L’interconnexion est notamment garantie par l’utilisation commune
 d’installations de télécommunication, de bâtiments et de terrains.
+
+17
+
+Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
+
+17
+
+784.101.1
 Art. 42
+
+Télécommunication
 
 Ayants droit
 
@@ -1054,23 +1110,10 @@ l’établissement, la terminaison et le transit des communications pour les
 prestations relevant du service universel (originating, terminating access and
 tandem service);
 
-abis.17 des lignes louées;
-ater.18 l’accès à haut débit (Bitstream Access);
-
-17
-18
-
-Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
-Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
-
-17
-
-784.101.1
-
-Télécommunication
-
-aquater.19 l’accès partagé au raccordement d’abonné (Shared Line Access);
-aquinquies.20 l’accès totalement dégroupé au raccordement d’abonné (Full Access);
+abis.18 des lignes louées;
+ater.19 l’accès à haut débit (Bitstream Access);
+aquater.20 l’accès partagé au raccordement d’abonné (Shared Line Access);
+aquinquies.21 l’accès totalement dégroupé au raccordement d’abonné (Full Access);
 b.
 
 l’accès à d’autres services dont le fournisseur occupe une position dominante sur le marché;
@@ -1090,16 +1133,33 @@ la liaison physique entre les installations de télécommunication de différent
 fournisseurs, nécessaire à la liaison des services.
 
 2 L’office peut édicter des prescriptions techniques relatives à l’identification de la
-ligne appelante et de la ligne connectée.
 
+ligne appelante et de la ligne connectée.
 Art. 44
 
 Transparence
 
 1 Les conditions techniques et commerciales relatives à l’interconnexion doivent être
 
-communiquées sur demande. Les bases de calcul des offres sont présentées de manière compréhensible et décomposée. Les informations suivantes au moins doivent
-être publiées chaque année:
+communiquées sur demande. Les bases de calcul des offres sont présentées de
+manière compréhensible et décomposée. Les informations suivantes au moins doivent être publiées chaque année:
+
+18
+19
+20
+21
+
+18
+
+Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
+Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
+Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
+Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
+
+Services de télécommunication
+
+784.101.1
+
 a.
 
 l’offre de base;
@@ -1123,11 +1183,6 @@ Alignement des prix sur les coûts
 
 1 Les prix sont fixés sur la base des éléments suivants:
 
-19
-20
-
-18
-
 a.
 
 les coûts causés par le service d’interconnexion (coûts pertinents);
@@ -1147,17 +1202,13 @@ d.
 la rémunération, conforme aux usages en vigueur dans le secteur, du capital
 utilisé pour les investissements.
 
-Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
-Introduite par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
-
-Services de télécommunication
-
-784.101.1
-
 2 Les coûts correspondent aux dépenses et aux investissements consentis par un
-fournisseur rentable. Leur estimation repose sur les bases actuelles (forward looking). Les coûts du réseau sont évalués en tenant compte des investissements de renouvellement (modern equivalent assets).
-3 Les services d’interconnexion sont calculés et facturés séparément des autres services.
 
+fournisseur rentable. Leur estimation repose sur les bases actuelles (forward looking). Les coûts du réseau sont évalués en tenant compte des investissements de
+renouvellement (modern equivalent assets).
+3 Les services d’interconnexion sont calculés et facturés séparément des autres ser-
+
+vices.
 Art. 46
 
 Interfaces d’interconnexion
@@ -1166,6 +1217,7 @@ Interfaces d’interconnexion
 
 leurs spécifications techniques.
 2 Le fournisseur requérant peut exiger la mise en œuvre d’une interface ne figurant
+
 pas au catalogue pour autant qu’elle respecte les normes harmonisées au plan international, qu’elle soit techniquement réalisable et qu’elle présente des avantages économiques non négligeables pour la mise en œuvre des services prévus.
 3 Les interfaces harmonisées à l’échelle internationale doivent être privilégiées.
 
@@ -1177,6 +1229,13 @@ Exigences relatives à la présentation des comptes
 
 relatives à l’interconnexion, une comptabilité qui respecte les principes de l’alignement sur les coûts, de la non-discrimination et de la transparence; ils appliquent les
 recommandations relatives à la présentation des comptes (RPC), les «International
+
+19
+
+784.101.1
+
+Télécommunication
+
 Accounting Standards» (IAS) ou des prescriptions similaires reconnues sur le plan
 international.
 2 Ils établissent une comptabilité séparée pour les services d’interconnexion, laquelle
@@ -1192,18 +1251,7 @@ Art. 48
 Quiconque offre une prestation relevant du service universel au sens de l’art. 16
 LTC doit assurer la capacité de communication entre les utilisateurs de cette prestation (art. 11, al. 2, LTC). A cet effet, le fournisseur doit garantir l’interconnexion
 soit directement, soit indirectement. Il doit respecter les principes relatifs:
-a.21 à l’offre de base (art. 43, sauf al. 1, let. abis, ater, aquater, aquinquies et b);
-
-21
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 544).
-
-19
-
-784.101.1
-
-Télécommunication
-
+a.22 à l’offre de base (art. 43, sauf al. 1, let. abis, ater, aquater, aquinquies et b);
 b.
 
 à l’indication des conditions techniques et commerciales à l’égard des fournisseurs demandant l’interconnexion;
@@ -1244,10 +1292,21 @@ Confidentialité des informations
 
 1 Les informations relatives aux négociations en matière d’interconnexion sont con-
 
-fidentielles. Elles ne peuvent être remises à d’autres services commerciaux, à des filiales, à des partenaires ou à des tiers.
+fidentielles. Elles ne peuvent être remises à d’autres services commerciaux, à des
+filiales, à des partenaires ou à des tiers.
 2 Toute information sur les abonnés ne peut être utilisée que dans le cadre de l’inter-
 
 connexion.
+22
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 544).
+
+Services de télécommunication
+
+784.101.1
+
 3 Le devoir de confidentialité prévu à l’al. 1 ne s’applique pas vis-à-vis de la com-
 
 mission ou de l’office.
@@ -1265,17 +1324,12 @@ Obligation de notifier
 
 après sa signature. La même règle s’applique en cas de modification ou de dénonciation de l’accord.
 2 Toute clause contenant des secrets d’affaires peut être cachée, à condition qu’elle
+
 soit résumée. Si le résumé est incomplet, l’office peut exiger de plus amples renseignements.
 3 Toute partie ayant son domicile ou son siège à l’étranger doit indiquer une adresse
+
 de notification en Suisse.
-
-20
-
-Services de télécommunication
-
 Art. 53
-
-784.101.1
 
 Droit de consulter
 
@@ -1317,8 +1371,16 @@ Art. 55
 
 Mesures provisionnelles
 
-Après avoir reçu la demande d’interconnexion, la commission peut prendre des mesures provisionnelles, d’office ou sur la demande d’une partie, afin de garantir l’interconnexion pendant la procédure.
+Après avoir reçu la demande d’interconnexion, la commission peut prendre des
+mesures provisionnelles, d’office ou sur la demande d’une partie, afin de garantir
+l’interconnexion pendant la procédure.
+
+21
+
+784.101.1
 Art. 56
+
+Télécommunication
 
 Commission de la concurrence
 
@@ -1342,14 +1404,7 @@ les capacités sont insuffisantes, elle fixe les dispositions nécessaires dans 
 3 Lorsque le fournisseur ne peut prouver qu’il respecte le principe de l’alignement
 
 sur les coûts prévu par l’art. 45, la commission décide sur la base de valeurs comparables conformes aux usages du marché et du secteur en question.
-
-21
-
-784.101.1
-
 Art. 59
-
-Télécommunication
 
 Examen périodique
 
@@ -1366,15 +1421,27 @@ Données relatives au trafic et à la facturation
 
 1 Les fournisseurs de services de télécommunication traitent les données personnel-
 
-les concernant leurs abonnés dans la mesure où et aussi longtemps que cela est nécessaire à l’établissement des communications, à l’octroi de renseignements sur la
+les concernant leurs abonnés dans la mesure où et aussi longtemps que cela est
+nécessaire à l’établissement des communications, à l’octroi de renseignements sur la
 correspondance par poste ou télécommunication en vertu de l’art. 5, al. 2, de la loi
-fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)22, et à l’obtention du paiement dû pour leurs prestations.23
+fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et
+télécommunication (LSCPT)23, et à l’obtention du paiement dû pour leurs prestations.24
 2 Aussi longtemps qu’ils peuvent contester la facture, les abonnés peuvent exiger de
-leur fournisseur de services de télécommunication qu’il leur communique les données suivantes, à condition qu’elles soient utilisées pour la facturation:
 
+leur fournisseur de services de télécommunication qu’il leur communique les données suivantes, à condition qu’elles soient utilisées pour la facturation:
 a.
 
-les ressources d’adressage complètes des raccordements appelés ou les numéros d’appel des raccordements appelants sans les quatre derniers chiffres;
+23
+24
+
+22
+
+les ressources d’adressage complètes des raccordements appelés ou les
+numéros d’appel des raccordements appelants sans les quatre derniers chiffres;
+RS 780.1
+RO 2002 158
+
+Services de télécommunication
 
 b.
 
@@ -1384,27 +1451,21 @@ c.
 
 la rémunération due pour chaque communication.
 
+784.101.1
+
 2bis Les données mentionnées à l’al. 2 ne doivent pas être communiquées en cas
 
-d’appels au numéro 147.24
+d’appels au numéro 147.25
 2ter Lors de la facturation, les fournisseurs de services de télécommunication doivent
 
 indiquer de manière appropriée à leurs abonnés que les informations sur les titulaires
 de numéros attribués individuellement, soumises au principe de la publicité conformément à l’art. 9 de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage
-dans le domaine des télécommunications (ORAT)25, figurent sur le site Internet de
-l’office.26
+dans le domaine des télécommunications (ORAT)26, figurent sur le site Internet de
+l’office.27
 3 Lorsqu’un abonné établit de manière vraisemblable, par écrit, qu’il est victime de
+
 communications abusives, le fournisseur de services de télécommunication doit lui
 communiquer les données suivantes, pour autant qu’il en dispose:
-
-22
-23
-24
-25
-26
-
-22
-
 a.
 
 la date, l’heure et la durée des communications;
@@ -1413,20 +1474,11 @@ b.
 
 les ressources d’adressage, le nom et l’adresse des titulaires des raccordements ayant servi à établir les communications.
 
-RS 780.1
-RO 2002 158
-Introduit par le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avril 2004
-(RO 2003 544).
-RS 784.104
-Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
+4 Lorsque les communications abusives proviennent d’un abonné d’un autre fournis-
 
-Services de télécommunication
-
-784.101.1
-
-4 Lorsque les communications abusives proviennent d’un abonné d’un autre fournisseur de services de télécommunication, ce dernier doit livrer au fournisseur de services de télécommunication de l’abonné ayant émis la requête les données mentionnées à l’al. 3.
-5 Les fournisseurs de services de télécommunication ne peuvent poser des conditions prohibitives à l’exercice, par leurs abonnés, des droits mentionnés aux al. 2
-et 3.
+seur de services de télécommunication, ce dernier doit livrer au fournisseur de services de télécommunication de l’abonné ayant émis la requête les données mentionnées à l’al. 3.
+5 Les fournisseurs de services de télécommunication ne peuvent poser des conditions
+prohibitives à l’exercice, par leurs abonnés, des droits mentionnés aux al. 2 et 3.
 
 Art. 61
 
@@ -1435,10 +1487,12 @@ Identification de la ligne appelante
 1 Lorsque cela est techniquement réalisable à des conditions raisonnables, les four-
 
 nisseurs de services de télécommunication doivent offrir à leurs abonnés, par un
-moyen simple et gratuit, la possibilité de supprimer, appel par appel ou en permanence, l’affichage de l’identification de leur ligne sur l’installation de l’abonné appelé.
-2 Aux mêmes conditions, ils doivent offrir aux abonnés appelés la possibilité de re-
+moyen simple et gratuit, la possibilité de supprimer, appel par appel ou en permanence, l’affichage de l’identification de leur ligne sur l’installation de l’abonné
+appelé.
+2 Aux mêmes conditions, ils doivent offrir aux abonnés appelés la possibilité de
 
-fuser les appels entrants pour lesquels l’affichage de l’identification de la ligne appelante a été supprimé.
+refuser les appels entrants pour lesquels l’affichage de l’identification de la ligne
+appelante a été supprimé.
 3 Les fournisseurs de services de télécommunication doivent indiquer expressément
 
 à leurs abonnés les possibilités mentionnées aux al. 1 et 2 lors de la souscription
@@ -1446,8 +1500,23 @@ d’un abonnement.
 4 Dans tous les cas, ils doivent assurer l’affichage du numéro de l’appelant pour les
 
 appels dont la localisation doit être garantie conformément à l’art. 28, al. 3, et, pour
-ceux destinés au service de transcription pour malentendants selon l’art. 19, al. 1,
-let. f. Sauf pour les appels destinés à leur propre service d’enregistrement des dérangements, ils ne peuvent offrir à aucun autre abonné l’affichage du numéro des appelants ayant opté pour le service de suppression de l’affichage du numéro selon
+ceux destinés au service de transcription pour malentendants selon l’art. 19, al. 1, let.
+25
+26
+27
+
+Introduit par le ch. I de l’O du 7 mars 2003, en vigueur depuis le 1er avril 2004
+(RO 2003 544).
+RS 784.104
+Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 544).
+
+23
+
+784.101.1
+
+Télécommunication
+
+f. Sauf pour les appels destinés à leur propre service d’enregistrement des dérangements, ils ne peuvent offrir à aucun autre abonné l’affichage du numéro des appelants ayant opté pour le service de suppression de l’affichage du numéro selon
 l’al. 1.
 Art. 62
 
@@ -1458,8 +1527,9 @@ Identification de la ligne connectée
 nisseurs de services de télécommunication doivent offrir à leurs abonnés, par un
 moyen simple et gratuit, la possibilité de supprimer l’affichage de l’identification de
 leur ligne sur l’installation de l’abonné appelant.
-2 Ils doivent indiquer expressément à leurs abonnés cette possibilité lors de la souscription d’un abonnement.
+2 Ils doivent indiquer expressément à leurs abonnés cette possibilité lors de la sous-
 
+cription d’un abonnement.
 Art. 63
 
 Déviation automatique des appels
@@ -1467,14 +1537,7 @@ Déviation automatique des appels
 Lorsque cela est techniquement réalisable à des conditions raisonnables, les fournisseurs de services de télécommunication doivent offrir à leurs abonnés, par un moyen
 simple et gratuit, la possibilité de mettre fin à la déviation automatique des appels
 d’un tiers sur leur installation.
-
-23
-
-784.101.1
-
 Art. 64
-
-Télécommunication
 
 Sécurité des services de télécommunication
 
@@ -1490,7 +1553,8 @@ Annuaires
 
 1 Les abonnés figurant dans un annuaire ont le droit d’y faire mentionner clairement
 
-qu’ils ne souhaitent pas recevoir des messages publicitaires de tiers et que les données les concernant ne peuvent pas être communiquées à des fins de prospection publicitaire directe.
+qu’ils ne souhaitent pas recevoir des messages publicitaires de tiers et que les données les concernant ne peuvent pas être communiquées à des fins de prospection
+publicitaire directe.
 2 Le fournisseur d’un service d’annuaire électronique peut:
 
 a.
@@ -1503,9 +1567,19 @@ laisser l’abonné parcourir l’annuaire à la recherche d’informations.
 
 3 Les copies d’annuaires électroniques en ligne doivent être conformes aux normes
 
-internationales et aux prescriptions fixées par l’office; le fournisseur d’un tel annuaire doit prendre les mesures nécessaires pour qu’aucune copie ne parvienne dans
-des pays qui n’offrent pas un niveau de protection des données personnelles équivalent à celui de la Suisse.
-4 Le fournisseur d’un annuaire électronique en ligne doit prendre les mesures techniques et organisationnelles appropriées pour empêcher que le contenu d’un enregistrement ou d’une partie de l’annuaire ne soit ni modifié ni effacé.
+internationales et aux prescriptions fixées par l’office; le fournisseur d’un tel annuaire doit prendre les mesures nécessaires pour qu’aucune copie ne parvienne dans des
+pays qui n’offrent pas un niveau de protection des données personnelles équivalent à
+celui de la Suisse.
+
+24
+
+Services de télécommunication
+
+784.101.1
+
+4 Le fournisseur d’un annuaire électronique en ligne doit prendre les mesures techni-
+
+ques et organisationnelles appropriées pour empêcher que le contenu d’un enregistrement ou d’une partie de l’annuaire ne soit ni modifié ni effacé.
 
 Chapitre 6
 Section 1
@@ -1520,9 +1594,6 @@ Prestations
 1 Les fournisseurs de services de télécommunication peuvent être amenés à assurer
 
 les prestations suivantes en faveur des organismes chargés de faire face à des situations extraordinaires, visés à l’art. 67:
-
-24
-
 a.
 
 fournir des prestations relevant du service universel;
@@ -1535,13 +1606,13 @@ c.
 
 mettre à disposition des lignes louées.
 
-Services de télécommunication
+2 Les
 
-784.101.1
+fournisseurs de services de télécommunication soumis aux conditions de
+l’art. 68 doivent à cet effet prendre les mesures préparatoires qui s’imposent et
+garantir que l’infrastructure nécessaire pourra être exploitée à l’intérieur du pays et
+de manière indépendante.28
 
-2 Les fournisseurs de services de télécommunication soumis aux conditions de
-l’art. 68 doivent à cet effet prendre les mesures préparatoires qui s’imposent et garantir que l’infrastructure nécessaire pourra être exploitée à l’intérieur du pays et de
-manière indépendante.27
 3 Au besoin, ils doivent permettre la co-utilisation de leurs locaux et installations et
 
 le déroulement d’exercices dans la mesure où l’exploitation normale de leurs services n’en est pas entravée.
@@ -1564,7 +1635,7 @@ c.
 
 les organes engagés pour fournir une aide aux autorités civiles au sens de
 l’art. 67 de la loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire28.
+militaire29.
 
 Art. 68
 
@@ -1574,7 +1645,21 @@ Fournisseurs
 
 tions extraordinaires commandent, sur une base contractuelle, les prestations dont ils
 ont besoin auprès des fournisseurs de services de télécommunication de leur choix.
+
+28
+29
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 544).
+RS 510.10
+
+25
+
+784.101.1
+
+Télécommunication
+
 2 Après avoir procédé à un appel d’offres public infructueux, l’organisme chargé des
+
 transmissions dans des situations extraordinaires peut demander à l’office d’obliger
 un concessionnaire de services de télécommunication à fournir les prestations nécessaires.
 3 Lorsque le fournisseur de services de télécommunication tient sa concession de la
@@ -1586,26 +1671,12 @@ Réquisition de personnel
 
 Le Conseil fédéral peut obliger les fournisseurs de services de télécommunication
 dont les installations ou les services sont essentiels dans des situations extraordinaires à s’organiser en prévision de telles situations. Le cas échéant, il peut réquisitionner le personnel nécessaire.
-
-27
-28
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 544).
-RS 510.10
-
-25
-
-784.101.1
-
 Art. 70
-
-Télécommunication
 
 Indemnisation
 
-1 L’indemnisation des fournisseurs
+1 L’indemnisation des fournisseurs de services de télécommunication pour leurs
 
-de services de télécommunication pour leurs
 prestations est réglée par contrat avec les organismes chargés de préparer les transmissions dans des situations extraordinaires. Elle se base sur les éléments de coûts
 suivants:
 a.
@@ -1624,7 +1695,8 @@ des locaux;
 
 d.
 
-les frais encourus pour les réseaux exploités en permanence; lorsque ces réseaux sont utilisés à d’autres fins, les prix usuels s’appliquent;
+les frais encourus pour les réseaux exploités en permanence; lorsque ces
+réseaux sont utilisés à d’autres fins, les prix usuels s’appliquent;
 
 e.
 
@@ -1649,25 +1721,28 @@ Mesures
 1 Le département peut ordonner que les télécommunications civiles soient limitées
 
 aux seuls abonnés ayant des tâches importantes à remplir dans des situations extraordinaires.
+26
+
+Services de télécommunication
+
+784.101.1
+
 2 Lors de situations extraordinaires, la Centrale nationale d’alarme peut faire limiter
 
 les télécommunications selon l’al. 1 pendant 36 heures au maximum. Elle en informe immédiatement l’office.
-3 Les fournisseurs de services de télécommunication sont habilités à limiter partiellement les télécommunications pendant 36 heures au plus lorsqu’ils constatent une
-surcharge de leur réseau.
+3 Les fournisseurs de services de télécommunication sont habilités à limiter partiel-
 
+lement les télécommunications pendant 36 heures au plus lorsqu’ils constatent une
+surcharge de leur réseau.
 Art. 72
 
 Mesures préparatoires
 
-1 Le mandataire pour la coordination des transmissions dans le domaine de la dé-
+1 Le mandataire pour la coordination des transmissions dans le domaine de la défen-
 
-fense générale prend les mesures prévues à l’art. 71, al. 1, en collaboration avec les
+se générale prend les mesures prévues à l’art. 71, al. 1, en collaboration avec les
 fournisseurs de services de télécommunication.
 2 La Confédération prend en charge les frais des mesures préparatoires.
-
-26
-
-Services de télécommunication
 
 Chapitre 7
 
@@ -1676,8 +1751,6 @@ Statistique officielle sur les télécommunications
 Art. 73
 
 Compétences de l’office
-
-784.101.1
 
 1 L’office établit la statistique officielle sur les télécommunications, afin notamment
 
@@ -1689,23 +1762,34 @@ statistiques dans le cadre de l’al. 1.
 3 Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statis-
 
 tique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la
-statistique fédérale29.
+statistique fédérale30.
 Art. 74
 
 Données collectées par l’office
 
 1 L’office collecte auprès des fournisseurs de services de télécommunication les
 
-données nécessaires à l’établissement de la statistique officielle sur les télécommunications. Il peut également recourir aux données acquises en application de la législation sur les télécommunications et à celles acquises par d’autres autorités en
+données nécessaires à l’établissement de la statistique officielle sur les télécommunications. Il peut également recourir aux données acquises en application de la
+législation sur les télécommunications et à celles acquises par d’autres autorités en
 application du droit fédéral.
 2 Il collecte, au moyen d’un questionnaire annuel sur les réseaux et les services des
+
 fournisseurs de services de télécommunication, des données portant en particulier
 sur:
-
 a.
+
+30
 
 les entreprises elles-mêmes (notamment leur nom ou raison sociale, leur
 adresse et autres coordonnées, leur champ d’activité);
+
+RS 431.011
+
+27
+
+784.101.1
+
+Télécommunication
 
 b.
 
@@ -1728,17 +1812,8 @@ particulier sur:
 
 a.
 
-29
-
 les entreprises elles-mêmes (notamment leur nom ou raison sociale, leur
 adresse et autres coordonnées, leur champ d’activité);
-RS 431.011
-
-27
-
-784.101.1
-
-Télécommunication
 
 b.
 
@@ -1786,14 +1861,18 @@ Utilisation des données
 
 utilisées à d’autres fins, à moins qu’une loi fédérale n’autorise expressément une
 autre utilisation, que la personne concernée n’y ait consenti par écrit ou qu’il ne
-s’agisse de procéder à l’évaluation de la législation en matière de télécommunications.
-2 Les données personnelles collectées peuvent être mises à la disposition de services
-
-publics ou privés et de services statistiques d’organisations internationales qui en
-ont besoin pour effectuer des travaux statistiques, à condition:
 
 28
 
+Services de télécommunication
+
+784.101.1
+
+s’agisse de procéder à l’évaluation de la législation en matière de télécommunications.
+2 Les données personnelles collectées peuvent être mises à la disposition de services
+
+publics ou privés et de services statistiques d’organisations internationales qui en ont
+besoin pour effectuer des travaux statistiques, à condition:
 a.
 
 qu’elles soient rendues anonymes dès que le but du traitement le permet;
@@ -1817,11 +1896,7 @@ e.
 
 qu’aucun intérêt public ou privé prépondérant ne s’oppose à la mise à disposition.
 
-Services de télécommunication
-
 Art. 77
-
-784.101.1
 
 Mesures au sein de l’office
 
@@ -1841,8 +1916,11 @@ Diffusion des résultats statistiques
 1 L’office publie ou rend accessible par procédure d’appel les résultats statistiques
 
 s’ils présentent un intérêt public. Il peut fournir, sur demande et contre paiement, les
-résultats non publiés ou non accessibles par procédure d’appel si aucun intérêt public ou privé ne s’y oppose.
-2 Les résultats visés à l’al. 1 doivent être présentés sous une forme qui rend impossible toute déduction sur la situation d’une personne physique ou morale, sauf si les
+résultats non publiés ou non accessibles par procédure d’appel si aucun intérêt
+public ou privé ne s’y oppose.
+2 Les résultats visés à l’al. 1 doivent être présentés sous une forme qui rend impossi-
+
+ble toute déduction sur la situation d’une personne physique ou morale, sauf si les
 données traitées ont été rendues publiques par la personne concernée ou si elle y
 consent.
 3 L’utilisation ou la reproduction de résultats visés à l’al. 1 est libre moyennant
@@ -1854,6 +1932,11 @@ Législation sur la protection des données
 
 Le traitement des données collectées et l’ensemble des travaux statistiques sont au
 surplus soumis à la législation fédérale en matière de protection des données.
+29
+
+784.101.1
+
+Télécommunication
 
 Chapitre 8 Dispositions finales
 Section 1
@@ -1867,22 +1950,16 @@ Exécution
 2 Il est habilité à conclure des accords internationaux portant sur des questions tech-
 
 niques ou administratives relatives à la présente ordonnance.
-
-29
-
-784.101.1
-
 Art. 82
-
-Télécommunication
 
 Participation aux activités de l’UIT
 
 1 Les fournisseurs de services de télécommunication internationaux ou les fournis-
 
 seurs dont les services sont susceptibles de causer des brouillages préjudiciables ont
-le statut «d’exploitation reconnue» au sens de l’Union internationale des télécommunications (art. 19 de la Conv. du 22 déc. 1992 de l’UIT30).
+le statut «d’exploitation reconnue» au sens de l’Union internationale des télécommunications (art. 19 de la Conv. du 22 déc. 1992 de l’UIT31).
 2 L’office peut reconnaître comme «membre des Secteurs» (art. 19 de la Conv. de
+
 l’UIT) tout autre fournisseur de services de télécommunication ainsi que toute autre
 organisation ou institution ayant son siège ou son activité commerciale en Suisse,
 s’ils garantissent qu’ils satisfont aux exigences de l’Union internationale des télécommunications.
@@ -1895,14 +1972,26 @@ Art. 83
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 6 octobre 1997 sur les services de télécommunication31 est abrogée.
+L’ordonnance du 6 octobre 1997 sur les services de télécommunication32 est abrogée.
 Art. 84
 
 Modification du droit en vigueur
 
-L’ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications (ORDT)32 est modifiée comme suit:
+L’ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications (ORDT)33 est modifiée comme suit:
 Art. 1, al. 2
 ...
+
+31
+32
+33
+
+30
+
+RS 0.784.02
+[RO 1997 2833, 2000 1044]
+RS 784.106. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+
+Services de télécommunication
 
 Section 3
 
@@ -1912,17 +2001,11 @@ Art. 85
 
 Prix plafonds
 
-1 Du 15 novembre 2001 au 28 mars 2002, les prix plafonds suivants (taxe sur la va-
+784.101.1
 
-leur ajoutée comprise) sont applicables:
+1 Du 15 novembre 2001 au 28 mars 2002, les prix plafonds suivants (taxe sur la
 
-30
-31
-32
-33
-
-30
-
+valeur ajoutée comprise) sont applicables:
 a.
 
 raccordement (art. 19, al. 1, let. a): 25 fr. 25 par mois;
@@ -1930,26 +2013,14 @@ raccordement (art. 19, al. 1, let. a): 25 fr. 25 par mois;
 b.
 
 communications à l’intérieur du même indicatif interurbain selon le plan de
-numérotation E.164/199833 (zone locale): 10 centimes pour les périodes entières ou entamées suivantes:
+numérotation E.164/199834 (zone locale): 10 centimes pour les périodes
+entières ou entamées suivantes:
 1. du lundi au vendredi, de 8 heures à 17 heures (tarif normal): 90 secondes,
-
-RS 0.784.02
-[RO 1997 2833, 2000 1044]
-RS 784.106. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 784.101.113, annexe 2, ch. 1
-
-Services de télécommunication
-
-2.
-
-3.
-c.
-
-784.101.1
-
-du lundi au vendredi, de 6 heures à 8 heures et de 17 heures à 22 heures, ainsi que le samedi, le dimanche et les jours fériés généraux, de
+2. du lundi au vendredi, de 6 heures à 8 heures et de 17 heures à 22 heures, ainsi que le samedi, le dimanche et les jours fériés généraux, de
 6 heures à 22 heures (tarif réduit): 180 secondes,
-du lundi au dimanche, de 22 heures à 6 heures (tarif de nuit): 360 secondes;
+3. du lundi au dimanche, de 22 heures à 6 heures (tarif de nuit): 360 secondes;
+
+c.
 
 communications vers d’autres indicatifs interurbains selon le plan de numérotation E.164/1998 (zone nationale): 10 centimes pour les périodes entières
 ou entamées suivantes:
@@ -1967,7 +2038,11 @@ e.
 utilisation du service de transcription (art. 19, al. 1, let. f): au tarif de la zone
 tarifaire la moins chère.
 
-2 Du 29 mars 2002 au 31 décembre 2002, les prix plafonds suivants (taxe sur la valeur ajoutée comprise) sont applicables:
+2 Du 29 mars 2002 au 31 décembre 2002, les prix plafonds suivants (taxe sur la
+
+valeur ajoutée comprise) sont applicables:
+
+34
 
 a.
 
@@ -1979,7 +2054,18 @@ communications nationales en direction des raccordements fixes: 10 centimes pour
 1. du lundi au vendredi, de 8 heures à 17 heures (tarif normal): 24 secondes,
 2. du lundi au vendredi, de 6 heures à 8 heures et de 17 heures à 22 heures, ainsi que le samedi, le dimanche et les jours fériés généraux, de
 6 heures à 22 heures (tarif réduit): 48 secondes,
-3. du lundi au dimanche, de 22 heures à 6 heures (tarif de nuit): 96 secondes;
+
+RS 784.101.113, annexe 2, ch. 1
+
+31
+
+784.101.1
+
+Télécommunication
+
+3.
+
+du lundi au dimanche, de 22 heures à 6 heures (tarif de nuit): 96 secondes;
 
 c.
 
@@ -1994,18 +2080,13 @@ les périodes entières ou entamées suivantes:
 6 heures à 22 heures (tarif réduit): 180 secondes,
 3. du lundi au dimanche, de 22 heures à 6 heures (tarif de nuit): 360 secondes.
 
-31
-
-784.101.1
-
 Art. 86
-
-Télécommunication
 
 Mise à jour des données d’annuaire
 
-Les fournisseurs de services de télécommunication mentionnés à l’art. 29, al. 1, doivent offrir l’option de mise à jour au minimum quotidienne des données d’annuaire
-visées à l’art. 29, al. 5, d’ici au 1er octobre 2002.
+Les fournisseurs de services de télécommunication mentionnés à l’art. 29, al. 1,
+doivent offrir l’option de mise à jour au minimum quotidienne des données
+d’annuaire visées à l’art. 29, al. 5, d’ici au 1er octobre 2002.
 Art. 87
 
 Concession de service universel
