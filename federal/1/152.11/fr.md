@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordonnance du 8 septembre 1999 relative à la loi fédérale sur l'archivage (Ordonnance sur l'archivage, OLAr)"
 short: "OLAr"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur l’archivage
 152.11
 
 (Ordonnance sur l’archivage, OLAr)
-du 8 septembre 1999 (Etat le 28 décembre 2001)
+du 8 septembre 1999 (Etat le 14 janvier 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 24 de la loi fédérale du 26 juin 19981 sur l’archivage (loi, LAr),
@@ -43,9 +43,8 @@ Champ d’application
 
 1 Entrent dans le champ d’application de la présente ordonnance l’Assemblée fédé-
 
-rale, le Conseil fédéral, les Services du Parlement et la Banque nationale suisse,
-ainsi que les organes fédéraux mentionnés à l’annexe 1, visés à l’art. 1, al. 1, let. b à
-d et g, de la loi.
+rale, le Conseil fédéral, les Services du Parlement et la Banque nationale suisse, ainsi que les organes fédéraux mentionnés à l’annexe 1, visés à l’art. 1, al. 1, let. b à d
+et g, de la loi.
 2 Les établissements fédéraux autonomes et les institutions fédérales similaires visés
 
 à l’art. 1, al. 1, let. e, de la loi, auxquels s’applique la présente ordonnance, sont
@@ -165,8 +164,9 @@ institutions fédérales similaires mentionnés à l’annexe 2, archivent eux-m
 documents.
 2 Les autres personnes de droit public ou de droit privé, visées à l’art. 1, al. 1, let. h,
 de la loi et à l’art. 2, al. 3, de la présente ordonnance, pour autant qu’elles effectuent
-des tâches d’exécution que la Confédération leur a déléguées, et les commissions
-fédérales de recours et d’arbitrage visées à l’art. 1, al. 1, let. d, de la loi et mentionnées à l’annexe 1, indiquent aux Archives fédérales si elles veulent archiver ellesmêmes leurs documents.
+des tâches d’exécution que la Confédération leur a déléguées, et les commissions fédérales de recours et d’arbitrage visées à l’art. 1, al. 1, let. d, de la loi et mentionnées
+à l’annexe 1, indiquent aux Archives fédérales si elles veulent archiver elles-mêmes
+leurs documents.
 3 Les Archives fédérales leur accordent l’archivage autonome au sens de l’al. 2 si les
 conditions requises à l’art. 8, al. 1 sont réunies.
 4 Les services mentionnés à l’al. 2 qui n’archivent pas eux-mêmes leurs documents
@@ -251,7 +251,6 @@ Emoluments
 (Art. 24, al. 1, LAr)
 
 1 Les prestations de base des Archives fédérales, telles que l’aide à l’identification et
-
 à la consultation des documents, sont gratuites pour autant qu’elles soient compatibles avec une gestion administrative rationnelle.
 2 Les prestations supplémentaires, p. ex. la reproduction de documents, sont facturées selon le temps et le matériel qu’elles ont requis.
 3 Le département édicte une ordonnance sur les émoluments.
@@ -390,8 +389,7 @@ Art. 17
 
 Droit de décision
 
-L’autorité compétente décide, dans le cadre des dispositions de la loi et de la présente ordonnance, de l’accès à tous les documents qu’elle a produits ou qu’elle a
-reçus.
+L’autorité compétente décide, dans le cadre des dispositions de la loi et de la présente ordonnance, de l’accès à tous les documents qu’elle a produits ou qu’elle a reçus.
 Art. 18
 
 Autorisation de consulter pendant les délais de protection
@@ -467,8 +465,7 @@ Contestation
 
 1 Si une personne concernée apprend que des données qu’elle considère comme in-
 
-exactes se trouvent dans des documents archivés, elle peut en faire mentionner le
-caractère inexact, mais ne peut en exiger la rectification.
+exactes se trouvent dans des documents archivés, elle peut en faire mentionner le caractère inexact, mais ne peut en exiger la rectification.
 2 La contestation est déposée par écrit auprès du service où la consultation a eu lieu.
 
 Elle indiquera explicitement qu’il s’agit d’une contestation et elle mentionnera le
@@ -610,87 +607,83 @@ RS 510.411. La modification mentionnée ci-dessous est insérée dans ladite ord
 
 O sur l’archivage
 
-Annexe 1
+Annexe 110
 (Art. 2, al. 1)
 
 Liste des organes fédéraux
 (Art. 1, al. 1, let. b à d, LAr)
 a. Unités administratives de l’administration fédérale centrale:
-Selon l’annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration10.
+Selon l’annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration11.
 b. Unités administratives de l’administration fédérale décentralisée:
-−
-
-Régie fédérale des alcools
-
-−
-
-Contrôle fédéral des finances
-
-−
+Chancellerie fédérale
+–
 
 Préposé fédéral à la protection des données
 
-−
+Département fédéral des affaires étrangères
+–
+
+Présence Suisse
+
+Département fédéral de justice et police
+–
+
+Ministère public de la Confédération
+
+–
 
 Institut suisse de droit comparé
 
-−
+Département fédéral des finances
+–
 
-Secrétariat des Commissions des finances et de la délégation des finances des
-Chambres fédérales
+Régie fédérale des alcools
 
-−
+–
+
+Contrôle fédéral des finances
+
+–
+
+Secrétariat des Commissions des finances et de la délégation des finances
+des Chambres fédérales
+
+–
 
 Commission fédérale des banques
 
-−
-
-Commission fédérale de la communication
-
-−
+Département fédéral de l’économie
+–
 
 Commission de la concurrence
 
-c. Formations de l’armée
-−
-
-Etat-major de l’armée
-
-−
-
-Grandes Unités
-
-−
-
-Corps de troupe
-
-−
-
-Unités de troupe
-
-d. Représentations diplomatiques et consulaires suisses
-e. Commissions fédérales de recours et d’arbitrage
-Département fédéral des affaires étrangères
-−
-
-Commission de recours concernant les demandes d’indemnisation envers
-l’étranger
-
-Département fédéral de l’intérieur
-−
+Département fédéral de l’environnement, des transports, de l’énergie
+et de la communication
 
 10
+11
 
-Commission de recours EPF
+–
 
-−
+Bureau d’enquête sur les accidents d’aviation
 
-Commission de recours en matière d’encouragement de la recherche
+–
 
-−
+Service d’enquête sur les accidents des transports publics
 
-Commission de recours concernant la Fondation Pro Helvetia
+–
 
+Service chargé de la surveillance de la correspondance par poste et télécommunication
+
+–
+
+Commission fédérale sur les accidents d’aviation
+
+–
+
+Commission fédérale de la communication
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2003 2).
 RS 172.010.1
 
 11
@@ -699,115 +692,180 @@ RS 172.010.1
 
 Droits fondamentaux
 
-−
+c. Formations de l’armée
+–
 
-Commission de recours en matière d’assurance-vieillesse, survivants et invalidité pour les personnes résidant à l’étranger
+Etat-major de l’armée
 
-−
+–
+
+Grandes Unités
+
+–
+
+Corps de troupe
+
+–
+
+Unités de troupe
+
+d. Représentations diplomatiques et consulaires suisses
+e. Commissions fédérales de recours et d’arbitrage
+Chancellerie fédérale
+–
+
+Commission fédérale de la protection des données
+
+Département fédéral des affaires étrangères
+–
+
+Commission de recours concernant les demandes d’indemnisation envers
+l’étranger
+
+Département fédéral de l’intérieur
+–
+
+Commission de recours EPF
+
+–
+
+Commission de recours en matière d’encouragement de la recherche
+
+–
+
+Commission de recours concernant la Fondation Pro Helvetia
+
+–
+
+Commission de recours en matière d’assurance-vieillesse, survivants et
+invalidité pour les personnes résidant à l’étranger
+
+–
 
 Commission de recours en matière de prévoyance professionnelle vieillesse,
 survivants et invalidité
 
-−
+–
 
-Commission de recours en matière de liste des spécialités de l’assurance-maladie
+Commission fédérale de recours en matière de prestation collectives de
+l’assurance-viellesse et invalidité
 
-−
+–
+
+Commission de recours en matière de liste des spécialités de l’assurancemaladie
+
+–
 
 Commission de recours en matière d’assurance-accidents
 
+–
+
+Commission fédérale de recours en matière de produits thérapeutiques
+
+–
+
+Commission fédérale de recours en matière de formation et de perfectionnement médical
+
 Département fédéral de justice et police
-−
+
+12
+
+12
+
+–
 
 Commission de recours en matière de propriété intellectuelle
 
-−
+–
 
 Commission de recours en matière de surveillance des assurances privées
 
-−
+–
 
-Commission suisse de recours en matière d’asile11
+Commission suisse de recours en matière d’asile12
 
-−
-
-Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits
-voisins
-
-Département fédéral de la défense, de la protection de la population et des sports
-−
-
-Commission de recours DDPS
-
-−
-
-Commission de recours en matière de protection civile
-
-Département fédéral des finances
-−
-
-Commission de recours en matière de personnel fédéral
-
-−
-
-Commission de recours en matière de contributions
-
-−
-
-Commission de recours en matière de douanes
-
-−
-
-Commission de recours en matière d’alcool
-
-−
-
-Commission de recours en matière de marchés publics
-
-−
-
-Instance de recours paritaire
-
-Département fédéral de l’économie
-−
-
-Commission de recours DFE
-
-−
-
-Commission de recours pour les questions de concurrence
-
-Département fédéral de l’environnement, des transports, de l’énergie et de la communication
-
-11
-12
-
-12
-
-−
-
-Commission fédérale de recours en matière d’économie des eaux, de télécommunications et de poste12
-
-−
-
-Commission d’arbitrage en rapport avec la loi sur les chemins de fer
-
-−
-
-Autorité indépendante d’examen des plaintes en matière de radio-télévision
-(AIEP)
-L’art. 21 de l’O du 11 août 1999 concernant la Commission suisse de recours en matière
+L’art. 22 de l'O du 18 déc. 1991 concernant la Commission suisse de recours en matière
 d’asile est réservé (RS 142.317).
-A compter du 1er janv. 2000: Commission de recours DETEC.
 
 O sur l’archivage
 
 152.11
 
-Chancellerie fédérale
-−
+–
 
-Commission fédérale de la protection des données
+Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits
+voisins
+
+–
+
+Commission fédérale de recours en matière de maisons de jeu
+
+–
+
+Commission fédérale de recours en matière d’intermédiaires en vue de
+l’adoption
+
+Département fédéral de la défense, de la protection de la population et des sports
+–
+
+Commission de recours DDPS
+
+–
+
+Commission de recours en matière de protection civile
+
+Département fédéral des finances
+–
+
+Commission de recours en matière de personnel fédéral
+
+–
+
+Commission de recours en matière de contributions
+
+–
+
+Commission de recours en matière de douanes
+
+–
+
+Commission de recours en matière d’alcool
+
+–
+
+Commission de recours en matière de marchés publics
+
+–
+
+Commission fédérale de recours en matière de produits de construction
+
+–
+
+Commission de recours en matière de responsabilité de l’Etat
+
+Département fédéral de l’économie
+–
+
+Commission de recours DFE
+
+–
+
+Commission de recours pour les questions de concurrence
+
+Département fédéral de l’environnement, des transports, de l’énergie
+et de la communication
+–
+
+Commission de recours DETEC
+
+–
+
+Commission d’arbitrage dans le domaine des chemins de fer
+
+–
+
+Autorité indépendante d’examen des plaintes en matière de radio-télévision
+(AIEP)
 
 13
 
@@ -815,75 +873,89 @@ Commission fédérale de la protection des données
 
 Droits fondamentaux
 
-Annexe 2
-(Art. 2, al. 2)
+Annexe 213
+(art. 2, al. 2)
 
 Liste des établissements fédéraux autonomes et des institutions
 fédérales similaires
-(Art. 1, al. 1, let. e, LAr)
+(art. 1, al. 1, let. e, LAr)
 a. Archivent eux-mêmes leurs documents:
-−
+–
 
 La Poste
 
-−
+–
 
 l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
 
-−
+–
 
 l’Institut fédéral de recherches sur la forêt, la neige et le paysage
 
-−
+–
 
 le Laboratoire fédéral d’essai des matériaux et de recherches
 
-−
+–
 
 les Ecoles polytechniques fédérales (de Lausanne et de Zurich)
 
-−
+–
 
 l’Institut Paul Scherrer
 
-−
+–
 
 le Conseil des écoles polytechniques fédérales
 
-−
+–
 
 les Chemins de fer fédéraux (CFF)
 
-−
+–
 
 la Caisse nationale d’assurance-accidents (SUVA)
 
-b. Est soumis à l’obligation de proposer ses documents aux Archives fédérales:
-−
+–
+
+Swissmedic, Institut suisse des produits thérapeutiques
+
+b. Sont soumis à l’obligation de proposer leurs documents aux Archives
+fédérales:
+
+13
 
 14
 
+–
+
 l’Institut fédéral de la Propriété Intellectuelle
+
+–
+
+la Caisse fédérale de pensions PUBLICA
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2003 2).
 
 152.11
 
 O sur l’archivage
 
-Annexe 313
-(Art. 14, al. 5)
+Annexe 314
+(art. 14, al. 5)
 
 Liste des archives soumises à un délai de protection prolongé
-(Art. 12, al. 1, LAr)
+(art. 12, al. 1, LAr)
 ⇒
 
 Archives soumises à un délai de protection de 50 ans selon l’art. 12, al. 1, LAr
-et l’art. 14, al. 5, OLAr.
+et 14, al. 5, OLAr.
 
 ⇒
 
-Le département peut modifier ou compléter cette liste. La dernière version de la
-liste est conservée aux Archives fédérales et peut être librement consultée.
-L’annexe mise à jour est publiée chaque année dans le Recueil officiel.
+Le Département fédéral de l’intérieur peut modifier ou compléter cette liste. La
+dernière version de la liste est conservée aux Archives fédérales et peut être librement consultée. L’annexe mise à jour est publiée chaque année dans le Recueil officiel.
 
 Cote du fonds
 
@@ -915,7 +987,7 @@ E 1050.8
 
 Geschäftsprüfungskommissionen der
 Eidg. Räte
-Militärkommissionen der Eidg. Räte16
+Militärkommissionen der Eidg. Räte17
 
 E 1060.1
 1993/119
@@ -925,19 +997,19 @@ Parlamentarische Untersuchungskommission EJPD
 E 1003 (–)
 E 1005 (–)
 
-13
 14
 15
 16
+17
 
 Remarques
 
 Délai de protection illimité;
 ne vaut que pour les listes de
-signature14.
+signatures15.
 Délai de protection illimité;
 ne vaut que pour les listes de
-signature 15.
+signatures 16.
 
 50 ans; vaut pour autant que
 les documents correspondants
@@ -945,14 +1017,14 @@ contenus dans les fonds du
 DDPS soient soumis au délai
 de protection prolongé.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 29 nov. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3187).
-Selon art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1)
-Selon art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1)
-Sous réserve de l’art. 27 al. 2 du R du Conseil national du 22 juin 1990 (RS 171.13) et de
-l’art. 20 al. 2 du R du Conseil des Etats du 24 sept. 1986 (RS 171.14), qui prévoient que
-les procès-verbaux des commissions relatifs à des actes législatifs sont disponibles,
-après le vote final, s’il y a lieu après l’expiration du délai référendaire ou une votation
+Nouvelle teneur selon le ch. I de l'O du DFI du 30 nov. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2003 2).
+Selon les art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1).
+Selon les art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1).
+Sous réserve de l’art. 27, al. 2, du R du Conseil national du 22 juin 1990 (RS 171.13) et
+de l’art. 20, al. 2, du R du Conseil des Etats du 24 sept. 1986 (RS 171.14), qui prévoient
+que les procès-verbaux des commissions relatifs à des actes législatifs sont disponibles
+après le vote final, et s’il y a lieu après l’expiration du délai référendaire ou une votation
 populaire, à des fins de recherches scientifiques ou d’application du droit.
 
 15
@@ -1094,11 +1166,12 @@ documents de la Confédération
 établis pour assurer la
 protection de l’Etat.
 
-E 4001 de (C) à (E) Departementssekretariat des Eidg.
+E 4001 de (D) à (E) Departementssekretariat des Eidg.
 Justiz- und Polizeidepartements
 E 4010 (A)
 
-Generalsekretariat des Eidg. Polizeiund Justizdepartementes
+Generalsekretariat des Eidg. Justiz- und
+Polizeidepartements
 
 E 4113 (A)
 1982/54
@@ -1135,11 +1208,6 @@ E 4324 (A)
 E 4326 (A)
 E 4327 (A)
 
-E 4380 (B)
-1990/96
-
-Bundesamt für Geistiges Eigentum
-
 50 ans; ne vaut que pour les
 documents de la Confédération
 établis pour assurer la
@@ -1153,11 +1221,9 @@ documents de la Confédération
 établis pour assurer la
 protection de l’Etat.
 
-50 ans; s’applique seulement
-aux documents de la Confédération établis pour assurer la
-protection de l’Etat.
 50 ans; ne vaut que pour les
-requêtes de réintégration.
+documents de la Confédération
+établis pour assurer la protection de l’Etat.
 
 17
 
@@ -1171,7 +1237,58 @@ Désignation officielle du fonds
 
 Remarques
 
+E 4380 (B)
+1990/96
 E 4800.3
+
+Bundesamt für Geistiges Eigentum
+
+50 ans; ne vaut que pour les
+requêtes de réintégration.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires18.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
 
 Handakten Bundesanwalt
 Rudolf Gerber
@@ -1208,60 +1325,7 @@ E 5461 (B)
 Kommando der Flieger- und Fliegerabwehrtruppen:
 Führung und Einsatz
 
-E 5462 (A)
-1995/94
-
-Flieger- und Fliegerabwehrnachrichtendienst
-
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15
-al. 2 de l'O du 1er mai 1990
-concernant la protection des
-informations militaires17.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15
-al. 2 de l’O du 1er mai 1990
-concernant la protection des
-informations militaires.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15
-al. 2 de l'O du 1er mai 1990
-concernant la protection des
-informations militaires.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15
-al. 2 de l'O du 1er mai 1990
-concernant la protection des
-informations militaires.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15
-al. 2 de l'O du 1er mai 1990
-concernant la protection des
-informations militaires.
-
-17
+18
 
 18
 
@@ -1276,6 +1340,11 @@ Cote du fonds
 Désignation officielle du fonds
 
 Remarques
+
+E 5462 (A)
+1995/94
+
+Flieger- und Fliegerabwehrnachrichtendienst
 
 E 5465 (B) et (C)
 
@@ -1298,7 +1367,7 @@ E 5480 (C)
 
 Bundesamt für Genie und Festungen
 
-E 5481(-)
+E 5481 (–)
 
 Büro für Befestigungsbauten
 
@@ -1313,17 +1382,27 @@ Baubüro Sargans
 50 ans; ne vaut que pour les
 documents classifiés et
 spécialement désignés comme
-tels, conformément à l’art. 15
-al. 2 de l'O du 1er mai 1990
-concernant la protection des
-informations militaires.
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
 50 ans; ne vaut que pour les
 documents classifiés et
 spécialement désignés comme
-tels, conformément à l’art. 15
-al. 2 de l'O du 1er mai 1990
-concernant la protection des
-informations militaires.
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
 50 ans; selon la durée
 d’utilisation de l’installation,
 un délai de protection prolongé
@@ -1353,26 +1432,8 @@ E 5562
 E 5563
 
 Militärische Sicherheitsdienste
-Stab der Gruppe für
-Generalstabsdienste:
+Stab der Gruppe für Generalstabsdienste:
 Projekt 26
-Untergruppe Nachrichtendienst und
-Abwehr im Generalstab
-Zentralstelle für Organisationsfragen
-der Bundesverwaltung:
-Betrieblich-organisatorische Baufragen
-
-E 5564
-E 6501 (–)
-1988/160
-
-50 ans; ne vaut que pour les
-documents concernant des
-installations classifiées. Selon
-la durée d’utilisation de
-l’installation, un délai de
-protection prolongé supérieur
-à 50 ans sera fixé.
 
 19
 
@@ -1384,7 +1445,16 @@ Cote du fonds
 
 Désignation officielle du fonds
 
-Remarques
+E 5564
+
+Untergruppe Nachrichtendienst und
+Abwehr im Generalstab
+Zentralstelle für Organisationsfragen
+der Bundesverwaltung:
+Betrieblich-organisatorische Baufragen
+
+E 6501 (–)
+1988/160
 
 E 8170 (D)
 
@@ -1406,6 +1476,17 @@ E 9500.222
 Aktenkommission Kinder der Landstrasse
 Aktenkommission Kinder der Landstrasse
 
+20
+
+Remarques
+
+50 ans; ne vaut que pour les
+documents concernant des
+installations classifiées. Selon
+la durée d’utilisation de
+l’installation, un délai de
+protection prolongé supérieur
+à 50 ans sera fixé.
 50 ans; ne vaut que pour la
 référence 33 barrages et
 mesures d’économie de guerre
@@ -1415,7 +1496,4 @@ calculs d’ondes de submersion.
 dossiers de cas particuliers des
 personnes concernées.
 100 ans
-
-20
-
 100 ans
