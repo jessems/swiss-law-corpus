@@ -4,18 +4,17 @@ sr: "0.784.405"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877"
 title: "Convention européenne du 5 mai 1989 sur la télévision transfrontière (avec annexe)"
 lang: "fr"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20020301-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Convention européenne
-sur la télévision transfrontière1
-
 0.784.405
 
+Convention européenne
+sur la télévision transfrontière1
 Conclue à Strasbourg le 5 mai 1989
 Signée par la Suisse le 5 mai 1989
 Appliquée provisoirement par la Suisse depuis le 5 mai 1989
@@ -23,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19912
 Instrument de ratification déposé par la Suisse le 9 octobre 1991
 Entrée en vigueur pour la Suisse le 1er mai 1993
 
-(Etat le 8 octobre 2002)
+(Etat le 11 mai 2004)
 
 Préambule
 Les Etats membres du Conseil de l’Europe et les autres Etats parties à la Convention
@@ -34,8 +33,8 @@ qui sont leur patrimoine commun;
 Considérant que la dignité et la valeur égale de chaque être humain constituent des
 éléments fondamentaux de ces principes;
 Considérant que la liberté d’expression et d’information, telle que garantie à l’article
-10 de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales4, constitue l’un des principes essentiels d’une société démocratique et
-l’une des conditions de base pour son développement et celui de tout être humain;
+10 de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales4, constitue l’un des principes essentiels d’une société démocratique et l’une
+des conditions de base pour son développement et celui de tout être humain;
 Réaffirmant leur attachement aux principes de la libre circulation de l’information et
 des idées et de l’indépendance des radiodiffuseurs, qui constituent une base indispensable de leur politique en matière de radiodiffusion;
 Affirmant l’importance de la radiodiffusion pour le développement de la culture et
@@ -46,13 +45,10 @@ Persuadés que le développement continu de la technologie de l’information et
 communication devrait servir à promouvoir le droit, sans considération de frontières,
 d’exprimer, de rechercher, de recevoir et de communiquer des informations et des
 idées, quelle que soit leur source;
-Désireux d’offrir au public un plus grand choix de services de programmes permettant de valoriser le patrimoine et de développer la création audiovisuelle de l’Europe, et décidés à atteindre cet objectif culturel grâce à des efforts pour accroître la
-production et la circulation de programmes de haute qualité, répondant ainsi aux
-attentes du public dans les domaines de la politique, de l’éducation et de la culture;
+
 RO 1989 1877; FF 1990 III 881
 1
-Modifié par le Prot. du 1er oct. 1998, approuvé par l'Ass. féd. le 23 juin 2000 et en
-vigueur depuis le 1er mars 2002 (RS 0.784.405.1).
+Modifié par le Prot. du 1er oct. 1998, approuvé par l’Ass. féd. le 23 juin 2000 et en vigueur depuis le 1er mars 2002 (RS 0.784.405.1).
 2
 RO 1993 1076
 3
@@ -66,6 +62,8 @@ RS 0.101
 
 Télécommunications
 
+Désireux d’offrir au public un plus grand choix de services de programmes permettant de valoriser le patrimoine et de développer la création audiovisuelle de l’Europe, et décidés à atteindre cet objectif culturel grâce à des efforts pour accroître la
+production et la circulation de programmes de haute qualité, répondant ainsi aux attentes du public dans les domaines de la politique, de l’éducation et de la culture;
 Reconnaissant la nécessité de consolider le cadre général de règles communes;
 Ayant à l’esprit la Résolution no 2 et la Déclaration de la 1re Conférence ministérielle européenne sur la politique des communications de masse;
 Désireux de développer les principes reconnus dans les Recommandations existant
@@ -93,8 +91,7 @@ Aux fins de la présente Convention:
 
 a.
 
-«Transmission» désigne l’émission primaire, par émetteur terrestre, par câble
-ou par tout type de satellite, codée ou non, de services de programmes de
+«Transmission» désigne l’émission primaire, par émetteur terrestre, par câble ou par tout type de satellite, codée ou non, de services de programmes de
 télévision destinés à être reçus par le public en général. Ne sont pas visés les
 services de communication opérant sur appel individuel;
 
@@ -116,6 +113,10 @@ d.
 «Service de programmes» désigne l’ensemble des éléments d’un service
 donné, fourni par un radiodiffuseur au sens du paragraphe précédent;
 
+Télévision transfrontière – Conv. européenne
+
+0.784.405
+
 e.
 
 «Oeuvres audiovisuelles européennes» désigne des œuvres de création dont
@@ -125,14 +126,10 @@ ou morales européennes;
 f.
 
 «Publicité» désigne toute annonce publique effectuée en vue de stimuler la
-vente, l’achat ou la location d’un produit ou d’un service, de promouvoir
-
-Télévision transfrontière – Conv. européenne
-
-0.784.405
-
-une cause ou une idée, ou de produire quelque autre effet souhaité par
+vente, l’achat ou la location d’un produit ou d’un service, de promouvoir une
+cause ou une idée, ou de produire quelque autre effet souhaité par
 l’annonceur, pour laquelle un temps de transmission a été cédé à l’annonceur, moyennant rémunération ou toute contrepartie similaire;
+
 g.
 
 «Parrainage» désigne la participation d’une personne physique ou morale –
@@ -151,7 +148,10 @@ Art. 4
 
 Liberté de réception et de retransmission
 
-Les Parties assurent la liberté d’expression et d’information, conformément à l’article 10 de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales5 et elles garantissent la liberté de réception et ne s’opposent pas à la retransmission sur leur territoire de services de programmes qui sont conformes aux
+Les Parties assurent la liberté d’expression et d’information, conformément à
+l’article 10 de la Convention de sauvegarde des Droits de l’Homme et des Libertés
+fondamentales et elles garantissent la liberté de réception et ne s’opposent pas à la
+retransmission sur leur territoire de services de programmes qui sont conformes aux
 dispositions de la présente Convention.
 Art. 5
 
@@ -162,9 +162,6 @@ compétentes, à ce que tous les services de programmes transmis par des organis
 ou à l’aide de moyens techniques relevant de sa juridiction au sens de l’article 3,
 soient conformes aux dispositions de la présente Convention.
 2. Aux fins de la présente Convention, est Partie de transmission:
-
-5
-
 a.
 
 dans le cas de transmissions terrestres, la Partie dans laquelle l’émission primaire est effectuée;
@@ -177,9 +174,6 @@ satellite;
 ii. la Partie qui accorde le droit d’utiliser une fréquence ou une capacité de
 satellite lorsque l’origine de la liaison montante est située dans un Etat
 qui n’est pas Partie à la présente Convention;
-iii. la Partie dans laquelle le radiodiffuseur a son siège, lorsque la responsabilité n’est pas établie en vertu des alinéas i et ii.
-
-RS 0.101
 
 3
 
@@ -187,6 +181,7 @@ RS 0.101
 
 Télécommunications
 
+iii. la Partie dans laquelle le radiodiffuseur a son siège, lorsque la responsabilité n’est pas établie en vertu des alinéas i et ii.
 3. Lorsque des services de programmes transmis depuis des Etats qui ne sont pas
 Parties à la Convention sont retransmis par des organismes ou à l’aide de moyens
 techniques relevant de la juridiction d’une Partie au sens de l’article 3, cette Partie,
@@ -226,7 +221,14 @@ ne doivent pas être transmis lorsque ces derniers sont susceptibles, en raison 
 l’horaire de transmission et de réception, de les regarder.
 3. Le radiodiffuseur veille à ce que les journaux télévisés présentent loyalement les
 faits et les événements et favorisent la libre formation des opinions.
+
+4
+
+Télévision transfrontière – Conv. européenne
+
 Art. 8
+
+0.784.405
 
 Droit de réponse
 
@@ -234,12 +236,6 @@ Droit de réponse
 quelle que soit sa nationalité ou son lieu de résidence, puisse exercer un droit de réponse ou avoir accès à un autre recours juridique ou administratif comparable à
 l’égard des émissions transmises ou retransmises par des organismes ou à l’aide de
 moyens techniques relevant de sa juridiction, au sens de l’article 3. Elle veille notamment à ce que le délai et les autres modalités prévues pour l’exercice du droit de
-4
-
-Télévision transfrontière – Conv. européenne
-
-0.784.405
-
 réponse soient suffisants pour permettre l’exercice effectif de ce droit. L’exercice
 effectif de ce droit ou d’autres recours juridiques ou administratifs comparables doit
 être assuré tant du point de vue des délais que pour ce qui est des modalités d’application.
@@ -259,11 +255,13 @@ Art. 10
 
 Objectifs culturels
 
-1. Chaque Partie de transmission veille, chaque fois que cela est réalisable et par
-des moyens appropriés, à ce que les radiodiffuseurs réservent à des œuvres européennes une proportion majoritaire de leur temps de transmission, à l’exclusion du
-temps consacré aux informations, à des manifestations sportives, à des jeux, à la publicité ou aux services de télétexte. Cette proportion, compte tenu des responsabilités du radiodiffuseur à l’égard de son public en matière d’information, d’éducation,
-de culture et de divertissement, devra être obtenue progressivement sur la base de
-critères appropriés.
+1. Chaque Partie de transmission veille, chaque fois que cela est réalisable et par des
+moyens appropriés, à ce que les radiodiffuseurs réservent à des œuvres européennes
+une proportion majoritaire de leur temps de transmission, à l’exclusion du temps
+consacré aux informations, à des manifestations sportives, à des jeux, à la publicité
+ou aux services de télétexte. Cette proportion, compte tenu des responsabilités du
+radiodiffuseur à l’égard de son public en matière d’information, d’éducation, de
+culture et de divertissement, devra être obtenue progressivement sur la base de critères appropriés.
 2. En cas de désaccord entre une Partie de réception et une Partie de transmission
 sur l’application du paragraphe précédent, il peut être fait appel, à la demande d’une
 seule des Parties, au Comité permanent pour qu’il formule un avis consultatif à ce
@@ -271,6 +269,13 @@ sujet. Un tel désaccord ne peut être soumis à la procédure d’arbitrage pr�
 3. Les Parties s’engagent à rechercher ensemble les instruments et procédures les
 plus adéquats pour soutenir, sans discrimination entre les radiodiffuseurs, l’activité
 et le développement de la production européenne, notamment dans les Parties à faible capacité de production audiovisuelle ou à aire linguistique restreinte.
+
+5
+
+0.784.405
+
+Télécommunications
+
 4. Dans l’esprit de coopération et d’entraide qui sous-tend la présente Convention,
 les Parties s’efforceront d’éviter que les services de programmes transmis ou retransmis par des organismes ou à l’aide de moyens techniques relevant de leur juridiction, au sens de l’article 3, ne mettent en danger le pluralisme de la presse écrite
 et le développement des industries du cinéma. A cet effet, aucune transmission
@@ -278,12 +283,6 @@ d’œuvres cinématographiques par ces services ne doit intervenir, sauf accord
 après le début de l’exploitation de cette œuvre dans les salles de cinéma; dans le cas
 d’œuvres cinématographiques coproduites par le radiodiffuseur, ce délai sera d’un
 an.
-
-5
-
-0.784.405
-
-Télécommunications
 
 Chapitre III
 Publicité
@@ -293,8 +292,7 @@ Normes générales
 
 1. Toute publicité doit être loyale et honnête.
 2. La publicité ne doit pas être trompeuse ni porter atteinte aux intérêts des consommateurs.
-3. La publicité destinée aux enfants ou faisant appel à des enfants doit éviter de
-porter préjudice aux intérêts de ces derniers et tenir compte de leur sensibilité particulière.
+3. La publicité destinée aux enfants ou faisant appel à des enfants doit éviter de porter préjudice aux intérêts de ces derniers et tenir compte de leur sensibilité particulière.
 4. L’annonceur ne doit exercer aucune influence éditoriale sur le contenu des émissions.
 Art. 12
 
@@ -315,6 +313,13 @@ Forme et présentation
 
 1. La publicité doit être clairement identifiable en tant que telle et clairement séparée des autres éléments du service de programmes par des moyens optiques ou
 acoustiques. En principe, elle doit être groupée en écrans.
+
+6
+
+Télévision transfrontière – Conv. européenne
+
+0.784.405
+
 2. La publicité subliminale est interdite.
 3. La publicité clandestine est interdite, en particulier la présentation de produits ou
 de services dans les émissions, lorsque celle-ci est faite dans un but publicitaire.
@@ -326,28 +331,20 @@ Insertion de publicité
 
 1. La publicité doit être insérée entre les émissions. Sous réserve des conditions
 fixées aux paragraphes 2 à 5 du présent article, la publicité peut également être insérée pendant les émissions, de façon à ne pas porter atteinte à l’intégrité et à la valeur
-
-6
-
-Télévision transfrontière – Conv. européenne
-
-0.784.405
-
 des émissions et de manière qu’il ne soit pas porté préjudice aux droits des ayants
 droit.
 2. Dans les émissions composées de parties autonomes ou dans les émissions sportives et les événements et spectacles de structure similaire comprenant des intervalles, la publicité ne peut être insérée qu’entre les parties autonomes ou dans les intervalles.
-3. La transmission d’œuvres audiovisuelles telles que les longs métrages cinématographiques et les films conçus pour la télévision (à l’exclusion des séries, des
-feuilletons, des émissions de divertissement et des documentaires), à condition que
-leur durée soit supérieure à quarante-cinq minutes, peut être interrompue une fois
-par tranche complète de quarante-cinq minutes. Une autre interruption est autorisée
-si leur durée est supérieure d’au moins vingt minutes à deux ou plusieurs tranches
+3. La transmission d’œuvres audiovisuelles telles que les longs métrages cinématographiques et les films conçus pour la télévision (à l’exclusion des séries, des feuilletons, des émissions de divertissement et des documentaires), à condition que leur
+durée soit supérieure à quarante-cinq minutes, peut être interrompue une fois par
+tranche complète de quarante-cinq minutes. Une autre interruption est autorisée si
+leur durée est supérieure d’au moins vingt minutes à deux ou plusieurs tranches
 complètes de quarante-cinq minutes.
 4. Lorsque des émissions autres que celles couvertes par le paragraphe 2 sont interrompues par la publicité, une période d’au moins vingt minutes devrait s’écouler
 entre chaque interruption successive à l’intérieur des émissions.
 5. La publicité ne peut être insérée dans les diffusions de services religieux. Les
-journaux télévisés, les magazines d’actualités, les documentaires, les émissions religieuses et les émissions pour enfants dont la durée est inférieure à trente minutes
-ne peuvent être interrompus par la publicité. Lorsqu’ils ont une durée d’au moins
-trente minutes, les dispositions des paragraphes précédents s’appliquent.
+journaux télévisés, les magazines d’actualités, les documentaires, les émissions religieuses et les émissions pour enfants dont la durée est inférieure à trente minutes ne
+peuvent être interrompus par la publicité. Lorsqu’ils ont une durée d’au moins trente
+minutes, les dispositions des paragraphes précédents s’appliquent.
 Art. 15
 
 Publicité pour certains produits
@@ -365,6 +362,12 @@ b.
 elle ne doit pas associer la consommation de l’alcool à des performances
 physiques ou à la conduite automobile;
 
+7
+
+0.784.405
+
+Télécommunications
+
 c.
 
 elle ne doit pas suggérer que les boissons alcoolisées sont dotées de propriétés thérapeutiques ou qu’elles ont un effet stimulant, sédatif, ou qu’elles
@@ -381,13 +384,7 @@ elle ne doit pas souligner indûment la teneur en alcool des boissons.
 3. La publicité pour les médicaments et les traitements médicaux qui sont seulement
 disponibles sur prescription médicale dans la Partie de transmission est interdite.
 4. La publicité pour les autres médicaments et traitements médicaux doit être clairement identifiable en tant que telle, loyale, véridique et contrôlable, et doit se conformer à l’exigence d’absence d’effet dangereux pour l’individu.
-7
-
-0.784.405
-
 Art. 16
-
-Télécommunications
 
 Publicité s’adressant spécifiquement à une seule Partie
 
@@ -417,12 +414,18 @@ cas, être influencés par le parrain de manière à porter atteinte à la respo
 l’indépendance éditoriale du radiodiffuseur à l’égard des émissions.
 3. Les émissions parrainées ne doivent pas inciter à la vente, à l’achat ou à la location des produits ou services du parrain ou d’un tiers, en particulier en faisant des
 références promotionnelles spécifiques à ces produits ou services dans ces émissions.
+
+8
+
+Télévision transfrontière – Conv. européenne
+
 Art. 18
+
+0.784.405
 
 Parrainages interdits
 
-1. Les émissions ne peuvent pas être parrainées par des personnes physiques ou morales qui ont pour activité principale la fabrication ou la vente de produits ou la
-fourniture de services dont la publicité est interdite en vertu de l’article 15.
+1. Les émissions ne peuvent pas être parrainées par des personnes physiques ou morales qui ont pour activité principale la fabrication ou la vente de produits ou la fourniture de services dont la publicité est interdite en vertu de l’article 15.
 2. Le parrainage des journaux télévisés et des magazines d’actualités est interdit.
 
 Chapitre V
@@ -432,12 +435,6 @@ Art. 19
 Coopération entre les Parties
 
 1. Les Parties s’engagent à s’accorder mutuellement assistance pour la mise en œuvre de la présente Convention.
-8
-
-Télévision transfrontière – Conv. européenne
-
-0.784.405
-
 2. A cette fin:
 a.
 
@@ -470,6 +467,12 @@ d.
 
 examinera toute difficulté soulevée dans l’application de la présente Convention qui lui sera notifiée par une autorité désignée par une autre Partie.
 
+9
+
+0.784.405
+
+Télécommunications
+
 Chapitre VI
 Comité permanent
 Art. 20
@@ -488,13 +491,6 @@ experts. Il peut, de sa propre initiative ou à la demande de l’organisme conc
 inviter tout organisme national ou international, gouvernemental ou non gouvernemental, techniquement qualifié dans les domaines couverts par la présente Convention, à être représenté par un observateur à tout ou partie d’une de ses réunions. La
 décision d’inviter de tels experts ou organismes est prise à la majorité des trois
 quarts des membres du Comité permanent.
-
-9
-
-0.784.405
-
-Télécommunications
-
 5. Le Comité permanent est convoqué par le Secrétaire Général du Conseil de
 l’Europe. Il tient sa première réunion dans les six mois qui suivent la date d’entrée
 en vigueur de la Convention. Il se réunit par la suite lorsqu’un tiers des Parties ou le
@@ -516,12 +512,19 @@ Le Comité permanent est chargé de suivre l’application de la présente Conve
 peut:
 a.
 
+10
+
 faire des recommandations aux Parties concernant l’application de la Convention;
+
+Télévision transfrontière – Conv. européenne
+
+0.784.405
 
 b.
 
 suggérer les modifications à la Convention qui pourraient être nécessaires et
-examiner celles qui sont proposées conformément aux dispositions de l’article 23;
+examiner celles qui sont proposées conformément aux dispositions de
+l’article 23;
 
 c.
 
@@ -545,12 +548,6 @@ Rapports du Comité permanent
 Après chacune de ses réunions, le Comité permanent transmet aux Parties et au Comité des Ministres du Conseil de l’Europe un rapport sur ses discussions et sur toute
 décision prise.
 
-10
-
-Télévision transfrontière – Conv. européenne
-
-0.784.405
-
 Chapitre VII
 Amendements
 Art. 23
@@ -560,7 +557,7 @@ Amendements
 1. Toute Partie peut proposer des amendements à la présente Convention.
 2. Toute proposition d’amendement est notifiée au Secrétaire Général du Conseil de
 l’Europe qui la communique aux Etats membres du Conseil de l’Europe, aux autres
-Etats parties à la Convention culturelle européenne6, à la Communauté économique
+Etats parties à la Convention culturelle européenne, à la Communauté économique
 européenne et à chaque Etat non membre qui a adhéré ou a été invité à adhéré à la
 présente Convention conformément aux dispositions de l’article 30. Le Secrétaire
 Général du Conseil de l’Europe convoque une réunion du Comité permanent au plus
@@ -571,33 +568,29 @@ transmis aux Parties pour acceptation.
 4. Tout amendement entre en vigueur le trentième jour après que toutes les Parties
 ont informé le Secrétaire Général qu’elles l’ont accepté.
 
+11
+
+0.784.405
+
+Télécommunications
+
 Chapitre VIII
 Violations alléguées de la présente Convention
 Art. 24
 
 Violations alléguées de la présente Convention
 
-1. Lorsqu’une Partie constate une violation de la présente Convention, elle communique à la Partie de transmission la violation alléguée, les deux Parties s’efforçant
-de résoudre la difficulté sur la base des dispositions des articles 19, 25 et 26.
+1. Lorsqu’une Partie constate une violation de la présente Convention, elle communique à la Partie de transmission la violation alléguée, les deux Parties s’efforçant de
+résoudre la difficulté sur la base des dispositions des articles 19, 25 et 26.
 2. Si la violation alléguée présente un caractère manifeste, sérieux et grave, tel
 qu’elle soulève d’importants problèmes d’intérêt public et concerne les articles 7,
 paragraphes 1 ou 2, 12, 13, paragraphe 1, première phrase, 14 ou 15, paragraphes 1
 ou 3, et si elle continue deux semaines après la communication, la Partie de réception peut suspendre, à titre provisoire, la retransmission du service de programmes
 mis en cause.
-3. Dans tous les autres cas de violation alléguée, à l’exception de ceux prévus au
-paragraphe 4, la Partie de réception peut suspendre, à titre provisoire, la retransmission du service de programmes mis en cause après huit mois à dater de la communication, lorsque la violation alléguée continue.
+3. Dans tous les autres cas de violation alléguée, à l’exception de ceux prévus au paragraphe 4, la Partie de réception peut suspendre, à titre provisoire, la retransmission
+du service de programmes mis en cause après huit mois à dater de la communication, lorsque la violation alléguée continue.
 4. La suspension provisoire de la retransmission n’est pas admise lors de violations
 alléguées des articles 7, paragraphe 3, 8, 9 ou 10.
-
-6
-
-RS 0.440.1
-
-11
-
-0.784.405
-
-Télécommunications
 
 Chapitre IX
 Règlement des différends
@@ -609,8 +602,8 @@ Conciliation
 2. Sauf si l’une des parties concernées s’y oppose, le Comité permanent peut examiner la question, en se tenant à la disposition des parties concernées, afin de parvenir
 dans les plus brefs délais à une solution satisfaisante et, le cas échéant, formuler un
 avis consultatif à ce sujet.
-3. Chaque partie concernée s’engage à fournir au Comité permanent, dans les
-meilleurs délais, toutes les informations et facilités nécessaires pour l’accomplissement de ses fonctions en vertu du paragraphe précédent.
+3. Chaque partie concernée s’engage à fournir au Comité permanent, dans les meilleurs délais, toutes les informations et facilités nécessaires pour l’accomplissement
+de ses fonctions en vertu du paragraphe précédent.
 Art. 26
 
 Arbitrage
@@ -619,6 +612,13 @@ Arbitrage
 selon la procédure prévue à l’annexe à la présente Convention. En l’absence d’un tel
 accord dans un délai de six mois à partir de la première demande tendant à l’ouverture de la procédure de conciliation, le différend peut être soumis à l’arbitrage à la
 requête de l’une des parties.
+
+12
+
+Télévision transfrontière – Conv. européenne
+
+0.784.405
+
 2. Toute Partie peut, à tout moment, déclarer reconnaître comme obligatoire de
 plein droit et sans convention spéciale à l’égard de toute autre Partie acceptant la
 même obligation, l’application de la procédure d’arbitrage prévue à l’annexe à la
@@ -640,14 +640,7 @@ conclure des accords internationaux complétant ou développant ses dispositions
 3. En cas d’accords bilatéraux, la présente Convention ne modifie en rien les droits
 et obligations des Parties qui découlent de ces accords et qui ne portent atteinte ni à
 la jouissance par les autres Parties des droits qu’elles tiennent de la présente Convention, ni à l’exécution de leurs obligations découlant de celle-ci.
-
-12
-
-Télévision transfrontière – Conv. européenne
-
 Art. 28
-
-0.784.405
 
 Relations entre la Convention et le droit interne des Parties
 
@@ -662,13 +655,20 @@ Art. 29
 Signature et entrée en vigueur
 
 1. La présente Convention est ouverte à la signature des Etats membres du Conseil
-de l’Europe et des autres Etats parties à la Convention culturelle européenne7, ainsi
+de l’Europe et des autres Etats parties à la Convention culturelle européenne, ainsi
 qu’à celle de la Communauté économique européenne. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou
 d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
 2. La Convention entrera en vigueur le premier jour du mois qui suit l’expiration
 d’une période de trois mois après la date à laquelle sept Etats, dont au moins cinq
 Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés
 par la Convention conformément aux dispositions du paragraphe précédent.
+
+13
+
+0.784.405
+
+Télécommunications
+
 3. Un Etat peut, lors de la signature ou à une date ultérieure précédant l’entrée en
 vigueur de la présente Convention à son égard, déclarer qu’il appliquera la Convention à titre provisoire.
 4. La Convention entrera en vigueur à l’égard de tout Etat visé au paragraphe 1, ou
@@ -682,24 +682,11 @@ Adhésion d’Etats non membres
 1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe pourra, après consultation des Etats contractants, inviter tout
 autre Etat à adhérer à la Convention par une décision prise à la majorité prévue à
-l’article 20d du Statut du Conseil de l’Europe8 et à l’unanimité des représentants des
+l’article 20d du Statut du Conseil de l’Europe5 et à l’unanimité des représentants des
 Etats contractants ayant le droit de siéger au Comité.
 2. Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois
 qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
-
-7
-8
-
-RS 0.440.1
-RS 0.192.030
-
-13
-
-0.784.405
-
 Art. 31
-
-Télécommunications
 
 Application territoriale
 
@@ -720,10 +707,19 @@ Réserves
 1. Au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion:
 a.
 
+5
+
+14
+
 tout Etat peut déclarer qu’il se réserve le droit de s’opposer à la retransmission sur son territoire, dans la seule mesure où elle n’est pas conforme à sa
 législation nationale, de services de programmes contenant de la publicité
-pour les boissons alcoolisées selon les règles prévues à l’article 15, paragraphe 2, de la présente Convention;
+RS 0.192.030
 
+Télévision transfrontière – Conv. européenne
+
+0.784.405
+
+pour les boissons alcoolisées selon les règles prévues à l’article 15, paragraphe 2, de la présente Convention;
 b.
 
 le Royaume-Uni peut déclarer qu’il se réserve le droit de ne pas satisfaire à
@@ -741,14 +737,7 @@ le Secrétaire Général.
 4. La Partie qui a formulé une réserve au sujet d’une disposition de la présente
 Convention ne peut prétendre à l’application de cette disposition par une autre Partie; toutefois, elle peut, si la réserve est partielle ou conditionnelle, prétendre à
 l’application de cette disposition dans la mesure où elle-même l’a acceptée.
-
-14
-
-Télévision transfrontière – Conv. européenne
-
 Art. 33
-
-0.784.405
 
 Dénonciation
 
@@ -760,7 +749,7 @@ Art. 34
 
 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil, aux autres Etats parties à la Convention culturelle européenne9, à la Communauté économique européenne et à tout Etat ayant adhéré ou ayant été invité à adhérer à la présente Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil, aux autres Etats parties à la Convention culturelle européenne, à la Communauté économique européenne et à tout Etat ayant adhéré ou ayant été invité à adhérer à la présente Convention:
 a.
 
 toute signature;
@@ -784,25 +773,25 @@ e.
 tout autre acte, déclaration, notification ou communication ayant trait à la
 présente Convention.
 
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
-Convention.
-Fait à Strasbourg, le 5 mai 1989, en français et en anglais, les deux textes faisant
-également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
-certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux autres
-Etats parties à la Convention culturelle européenne, à la Communauté économique
-européenne et à tout Etat invité à adhérer à la présente Convention.
-(Suivent les signatures)
-
-9
-
-RS 0.440.1
-
 15
 
 0.784.405
 
 Télécommunications
+
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
+Convention.
+Fait à Strasbourg, le 5 mai 1989, en français et en anglais, les deux textes faisant
+également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
+l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux autres Etats
+parties à la Convention culturelle européenne, à la Communauté économique européenne et à tout Etat invité à adhérer à la présente Convention.
+(Suivent les signatures)
+
+16
+
+Télévision transfrontière – Conv. européenne
+
+0.784.405
 
 Annexe
 
@@ -827,135 +816,252 @@ s’être déjà occupé de l’affaire à un autre titre.
 4. Si, dans un délai d’un mois à compter de la communication de la requête par le
 Secrétaire Général du Conseil de l’Europe, l’une des parties n’a pas nommé un arbitre, le Président de la Cour européenne des Droits de l’Homme procède, à la demande de l’autre partie, à sa nomination dans un nouveau délai d’un mois. Si le Président de la Cour est empêché ou est ressortissant de l’une des parties au différend,
 cette nomination incombe au Vice-Président de la Cour ou au membre le plus ancien
-de la Cour qui est disponible et qui n’est pas ressortissant de l’une des parties au
-différend. La même procédure s’applique si, dans un délai d’un mois après la nomination du deuxième arbitre, le président du tribunal arbitral n’est pas désigné.
+de la Cour qui est disponible et qui n’est pas ressortissant de l’une des parties au différend. La même procédure s’applique si, dans un délai d’un mois après la nomination du deuxième arbitre, le président du tribunal arbitral n’est pas désigné.
 5. Les dispositions des paragraphes 3 et 4 s’appliquent, selon le cas, pour pourvoir à
 tout siège vacant.
 6. Lorsque deux parties ou plus s’entendent pour faire cause commune, elles nomment conjointement un arbitre.
 7. Les parties au différend et le Comité permanent fournissent au tribunal arbitral
 toutes les facilités nécessaires pour la conduite efficace de la procédure.
-8. Le tribunal arbitral établit ses propres règles de procédure. Ses décisions sont
-prises à la majorité de ses membres. Sa sentence est définitive et obligatoire.
+8. Le tribunal arbitral établit ses propres règles de procédure. Ses décisions sont prises à la majorité de ses membres. Sa sentence est définitive et obligatoire.
 9. La sentence du tribunal arbitral est notifiée au Secrétaire Général du Conseil de
 l’Europe qui la communique à toutes les Parties à la Convention.
-
-16
-
-Télévision transfrontière – Conv. européenne
-
-0.784.405
-
-10. Chaque partie au différend supporte les frais de l’arbitre qu’elle a nommé; ces
-parties supportent, à parts égales, les frais de l’autre arbitre, ainsi que les autres dépenses entraînées par l’arbitrage.
-
 17
 
 0.784.405
 
 Télécommunications
 
-Champ d’application de la convention le 1er juillet 1995
+10. Chaque partie au différend supporte les frais de l’arbitre qu’elle a nommé; ces
+parties supportent, à parts égales, les frais de l’autre arbitre, ainsi que les autres dépenses entraînées par l’arbitrage.
+
+Champ d’application de la convention le 1er mai 2004
 Etats parties
 
 Ratification
-Adhésion (A)
 
+Allemagne
+Autriche
+Bulgarie
 Chypre
+Croatie
+Espagne
+Estonie
 Finlande*
 France
-Grande-Bretagne
-Jersey
-Guernesey
+Hongrie*
 Italie
+Lettonie*
+Liechtenstein*
+Lituanie
+Macédoine*
 Malte
+Moldova*
 Norvège*
 Pologne
+Portugal
+République tchèque
+Royaume-Uni
+Guernesey
+Jersey
 Saint-Marin
 Saint-Siège
+Slovaquie*
+Slovénie*
 Suisse*
 Turquie
 
+22 juillet
+7 août
+3 mars
 10 octobre
+12 décembre
+19 février
+24 janvier
 18 août
 21 octobre
-09 octobre
-02 septembre
-02 septembre
+2 septembre
 12 février
-21 janvier21
+26 juin
+12 juillet
+27 septembre
+18 novembre
+21 janvier
+26 mars
 30 juillet
-07 septembre
-31 janvier21
-07 janvier
-09 octobre
+7 septembre
+30 mai
+17 novembre
+9 octobre
+2 septembre
+2 septembre
+31 janvier
+7 janvier
+20 janvier
+29 juillet
+9 octobre
 21 janvier
 
 *
 
+18
+
+Réserves et déclarations, voir ci-après.
+
 Entrée en vigueur
 
+1994
+1998
+1999
 1991
+2001
+1998
+2000
 1994
 1994
-1991
-1994
-1994
+1996
 1992
+1998
+1999
+2000
+2003
 1993
+2003
 1993
 1990
+2002
+2002
+1991
+1994
+1994
 1990
 1993
+1997
+1999
 1991
 1994
 
+1er novembre
+1er décembre
+1er juillet
+1er mai
+1er avril
+1er juin
 1er mai
 1er décembre
 1er février
+1er janvier
+1er mai
+1er octobre
+1er novembre
+1er janvier
+1er mars
+1er mai
+1er juillet
+1er novembre
+1er mai
+1er septembre
+1er mars
 1er mai
 1er janvier
 1er janvier
+1er mai
 1er mai
 1er mai
 1er novembre
 1er mai
 1er mai
-1er mai
-1er mai
-1er mai
 
+1994
+1998
+1999
 1993
+2002
+1998
+2000
 1994
 1995
+1997
+1993
+1998
+1999
+2001
+2004
+1993
+2003
+1993
+1993
+2002
+2004
 1993
 1995
 1995
 1993
 1993
-1993
-1993
-1993
-1993
+1997
+1999
 1993
 1994
 
-Réserves et déclarations, voir ci-après.
+Télévision transfrontière – Conv. européenne
 
-Réserves
+0.784.405
+
+Réserves et déclarations
 Finlande
 Conformément à l’article 32, paragraphe 1, de la convention, la Finlande déclare
 qu’elle se réserve le droit de s’opposer à la retransmission sur son territoire, dans la
 seule mesure où elle n’est pas conforme à sa législation nationale, de services de
 programmes contenant de la publicité pour les boissons alcoolisées selon les règles
 prévues à l’article 15, paragraphe 2, de la présente convention.
+Hongrie
+La République de Hongrie déclare que, conformément à l’art. 26, par. 2, de la
+convention, elle reconnaît comme obligatoire de plein droit et sans convention spéciale à l’égard de toute autre Partie acceptant la même obligation l’application de la
+procédure d’arbitrage prévue à l’annexe à la convention.
+La République de Hongrie déclare que, conformément à l’art. 32, par. 1, de la convention, elle se réserve le droit de s’opposer à la retransmission sur son territoire,
+dans la seule mesure où elle n’est pas conforme à sa législation nationale, de services de programmes contenant de la publicité pour les boissons alcoolisées selon les
+règles prévues à l’art. 15, par. 2, de la convention.
+Lettonie
+Conformément à l’art. 31 de la convention, la République de Lettonie se réserve le
+droit de restreindre la retransmission sur le territoire de la République de Lettonie de
+programmes contenant de la publicité pour des boissons alcoolisées.
+Liechtenstein
+La Principauté de Liechtenstein se réserve le droit de s’opposer à la retransmission
+sur son territoire, dans la seule mesure ou elle n’est pas conforme à sa législation
+nationale, de services de programmes contenant de la publicité pour les boissons alcoolisées selon les règles prévues à l’art. 15, par. 2, de la présente convention.
+Macédoine
+Le Gouvernement de la République de Macédoine, conformément à l’art. 32, par. 1,
+al. a, de la convention se réserve le droit de s’opposer à la retransmission sur le territoire de la République de Macédoine de services de programmes comprenant de la
+publicité pour les boissons alcoolisées qui ne sont pas conformes à la législation nationale.
+Moldova
+La République de Moldova déclare qu’elle n’appliquera les dispositions de la
+convention qu’au seul territoire contrôlé par le Gouvernement de la République de
+Moldova jusqu’au complet rétablissement de l’intégrité territoriale de la République
+de Moldova.
+
+19
+
+0.784.405
+
+Télécommunications
+
+Conformément à l’art. 32 de la convention, la République de Moldova se réserve le
+droit de limiter sur son territoire la retransmission de services de programmes contenant de la publicité pour les boissons alcoolisées.
 Norvège
 Conformément à l’article 32, paragraphe 1.a, le Gouvernement de la Norvège se réserve le droit de s’opposer à la retransmission de services de programmes contenant
 de la publicité pour les boissons alcoolisées non conforme à la législation interne
 norvégienne.
+Slovaquie
+Conformément à l’art. 32, par. 1, let. a, de la convention, la République slovaque
+déclare qu’elle se réserve le droit de s’opposer à la retransmission sur son territoire,
+dans la seule mesure où elle n’est pas conforme à sa législation nationale, de services de programmes contenant de la publicité pour les boissons alcoolisées selon les
+règles prévues à l’art. 15, par. 2 de la convention.
+Slovénie
+La République de Slovénie déclare qu’elle se réserve le droit de s’opposer à la retransmission sur son territoire de services de programmes contenant de la publicité
+pour des boissons alcoolisées selon les règles prévues à art. 15, par. 2, de la convention.
 Suisse
 La Suisse se réserve le droit de s’opposer à la retransmission sur son territoire, dans
 la seule mesure où elle n’est pas conforme à sa législation nationale, de services de
 programmes contenant de la publicité pour les boissons alcoolisées selon les règles
 prévues à l’article 15, paragraphe 2, de la présente convention.
 
-18
+20

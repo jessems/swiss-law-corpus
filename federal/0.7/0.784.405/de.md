@@ -4,18 +4,17 @@ sr: "0.784.405"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877"
 title: "Europäisches Übereinkommen vom 5. Mai 1989 über das grenzüberschreitende Fernsehen (mit Anhang)"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20020301-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
-Europäisches Übereinkommen
-über das grenzüberschreitende Fernsehen2
-
 0.784.405
 
+Europäisches Übereinkommen
+über das grenzüberschreitende Fernsehen2
 Abgeschlossen in Strassburg am 5. Mai 1989
 Unterzeichnet von der Schweiz am 5. Mai 1989
 Vorläufig anwendbar für die Schweiz ab 5. Mai 1989
@@ -23,11 +22,12 @@ Von der Bundesversammlung genehmigt am 21. Juni 19913
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1991
 Inkrafttreten für die Schweiz 1. Mai 1993
 
-(Stand am 8. Oktober 2002)
+(Stand am 11. Mai 2004)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Vertragsstaaten des Europäischen Kulturabkommens4, die dieses Übereinkommen unterzeichnen –
-in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, um die Ideale und Grundsätze, die ihr gemeinsames Erbe sind, zu wahren und zu fördern;
+in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, um die Ideale und Grundsätze, die ihr
+gemeinsames Erbe sind, zu wahren und zu fördern;
 in der Erwägung, dass die Würde und der gleiche Wert jedes Menschen Grundbestandteile dieser Grundsätze darstellen;
 in der Erwägung, dass die Freiheit der Meinungsäusserung und Information, wie sie
 in Artikel 10 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten5 verankert ist, einer der wesentlichen Grundsätze einer demokratischen Gesellschaft und eine der Grundvoraussetzungen für ihren Fortschritt und für die Entwicklung jedes Menschen ist;
@@ -38,9 +38,7 @@ freie Meinungsbildung unter Bedingungen, die Pluralismus und Chancengleichheit
 für alle demokratischen Gruppen und politischen Parteien gewährleisten;
 überzeugt, dass die ständige Entwicklung der Informations- und Kommunikationstechnologie dazu beitragen sollte, das Recht zu fördern, ohne Rücksicht auf Staatsgrenzen Informationen und Ideen, aus welcher Quelle sie auch stammen mögen, zu
 äussern, zu beschaffen, zu empfangen und zu übermitteln;
-in dem Wunsch, der Öffentlichkeit eine immer grössere Auswahl an Programmen
-zur Verfügung zu stellen und dabei das europäische Erbe zu mehren und das
-audiovisuelle Schaffen in Europa zu entwickeln, sowie in dem Entschluss, dieses
+
 AS 1989 1877; BBl 1990 III 925
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -60,10 +58,15 @@ SR 0.101
 
 Fernmeldeverkehr
 
-kulturelle Ziel durch das Bemühen um die Steigerung der Produktion und der Verbreitung qualitativ hochwertiger Sendungen zu erreichen und dadurch den Erwartungen der Öffentlichkeit auf dem Gebiet der Politik, der Bildung und der Kultur
+in dem Wunsch, der Öffentlichkeit eine immer grössere Auswahl an Programmen
+zur Verfügung zu stellen und dabei das europäische Erbe zu mehren und das
+audiovisuelle Schaffen in Europa zu entwickeln, sowie in dem Entschluss, dieses
+kulturelle Ziel durch das Bemühen um die Steigerung der Produktion und der
+Verbreitung qualitativ hochwertiger Sendungen zu erreichen und dadurch den Erwartungen der Öffentlichkeit auf dem Gebiet der Politik, der Bildung und der Kultur
 Rechnung zu tragen;
 in der Erkenntnis, dass es notwendig ist, die gemeinsame allgemeine Rahmenregelung zu festigen;
-eingedenk der Entschliessung Nr. 2 und der Erklärung der Ersten Europäischen Ministerkonferenz über Massenmedienpolitik;
+eingedenk der Entschliessung Nr. 2 und der Erklärung der Ersten Europäischen
+Ministerkonferenz über Massenmedienpolitik;
 in dem Wunsch, die in den bestehenden Europaratsempfehlungen über die Grundsätze der Fernsehwerbung, über die Gleichstellung von Frau und Mann in den Medien, über die Nutzung von Satellitenkapazität für Fernsehen und Hörfunk sowie
 über die Förderung der audiovisuellen Produktion in Europa verankerten Grundsätze
 weiter zu entwickeln –
@@ -94,7 +97,8 @@ geleistet werden, nicht ein;
 
 b.
 
-«Weiterverbreitung» den Empfang und – ungeachtet der eingesetzten technischen Mittel – die gleichzeitige, vollständige und unveränderte Weiterverbreitung von Fernsehprogrammen oder wichtigen Teilen solcher Programme, die von Rundfunkveranstaltern für den Empfang durch die Allgemeinheit verbreitet werden;
+«Weiterverbreitung» den Empfang und – ungeachtet der eingesetzten technischen Mittel – die gleichzeitige, vollständige und unveränderte Weiterverbreitung von Fernsehprogrammen oder wichtigen Teilen solcher Programme, die von Rundfunkveranstaltern für den Empfang durch die
+Allgemeinheit verbreitet werden;
 
 c.
 
@@ -124,25 +128,22 @@ Verfügung gestellt wird;
 
 g.
 
-«Sponsern» die Beteiligung einer natürlichen oder juristischen Person, die
-an Rundfunktätigkeiten oder an der Produktion audiovisueller Werke nicht
-beteiligt ist, an der direkten oder indirekten Finanzierung einer Sendung, um
+«Sponsern» die Beteiligung einer natürlichen oder juristischen Person, die an
+Rundfunktätigkeiten oder an der Produktion audiovisueller Werke nicht beteiligt ist, an der direkten oder indirekten Finanzierung einer Sendung, um
 den Namen, die Marke oder das Erscheinungsbild der Person zu fördern.
 
 Art. 3
 
 Geltungsbereich
 
-Dieses Übereinkommen gilt für jedes Programm, das durch Rechtsträger oder mittels
-technischer Einrichtungen im Hoheitsbereich einer Vertragspartei über Kabel, über
-terrestrische Sender oder über Satelliten verbreitet oder weiterverbreitet wird und
-das direkt oder indirekt in einer oder mehreren anderen Vertragsparteien empfangen
-werden kann.
+Dieses Übereinkommen gilt für jedes Programm, das durch Rechtsträger oder mittels technischer Einrichtungen im Hoheitsbereich einer Vertragspartei über Kabel,
+über terrestrische Sender oder über Satelliten verbreitet oder weiterverbreitet wird
+und das direkt oder indirekt in einer oder mehreren anderen Vertragsparteien empfangen werden kann.
 Art. 4
 
 Freiheit des Empfangs und der Weiterverbreitung
 
-Die Vertragsparteien sichern die freie Meinungsäusserung und die Informationsfreiheit in Übereinstimmung mit Artikel 10 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten6: sie gewährleisten die Freiheit des Empfangs und
+Die Vertragsparteien sichern die freie Meinungsäusserung und die Informationsfreiheit in Übereinstimmung mit Artikel 10 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten: sie gewährleisten die Freiheit des Empfangs und
 schränken die Weiterverbreitung von Programmen, die den Bestimmungen dieses
 Übereinkommens entsprechen, in ihrem Hoheitsgebiet nicht ein.
 Art. 5
@@ -152,9 +153,6 @@ Pflichten der sendenden Vertragsparteien
 1. Jede sendende Vertragspartei sorgt durch geeignete Mittel und durch ihre zuständigen Stellen dafür, dass alle Programme, die durch Rechtsträger oder mittels
 technischer Einrichtungen in ihrem Hoheitsbereich im Sinne des Artikels 3 verbreitet werden, den Bestimmungen dieses Übereinkommens entsprechen.
 2. Für die Zwecke dieses Übereinkommens ist die sendende Vertragspartei:
-
-6
-
 a.
 
 im Fall einer terrestrischen Verbreitung die Vertragspartei, in der die Erstausstrahlung durchgeführt wird;
@@ -162,8 +160,8 @@ im Fall einer terrestrischen Verbreitung die Vertragspartei, in der die Erstauss
 b.
 
 im Fall der Verbreitung über Satelliten
-
-SR 0.101
+i. die Vertragspartei, in der sich die Aufwärtsverbindung zum Satelliten
+befindet;
 
 3
 
@@ -171,16 +169,13 @@ SR 0.101
 
 Fernmeldeverkehr
 
-i.
+ii.
 
-die Vertragspartei, in der sich die Aufwärtsverbindung zum Satelliten
-befindet;
-ii. die Vertragspartei, die das Recht auf Nutzung einer Frequenz oder einer
+die Vertragspartei, die das Recht auf Nutzung einer Frequenz oder einer
 Satellitenkapazität gewährt, wenn sich die Aufwärtsverbindung in einem Staat befindet, der nicht Vertragspartei dieses Übereinkommens
 ist;
 iii. die Vertragspartei, in welcher der Rundfunkveranstalter seinen Sitz hat,
 wenn die Zuständigkeit nach den Ziffern i und ii nicht festgelegt ist.
-
 3. Wenn Programme, die aus Staaten verbreitet werden, die nicht Vertragsparteien
 dieses Übereinkommens sind, durch Rechtsträger oder mittels technischer Einrichtungen im Hoheitsbereich einer Vertragspartei im Sinne des Artikels 3 weiterverbreitet werden, stellt diese Vertragspartei, indem sie als sendende Vertragspartei
 handelt, durch geeignete Mittel und durch ihre zuständigen Stellen sicher, dass den
@@ -212,18 +207,18 @@ b.
 
 Gewalt nicht unangemessen herausstellen und nicht geeignet sein, zum Rassenhass aufzustacheln.
 
-2. Alle Sendungen eines Programms, die geeignet erscheinen, die körperliche, geistig-seelische oder sittliche Entwicklung von Kindern oder Jugendlichen zu beeinträchtigen, dürfen nicht verbreitet werden, wenn anzunehmen ist, dass sie aufgrund
-der Sende- und Empfangszeit von Kindern oder Jugendlichen gesehen werden.
-
+2. Alle Sendungen eines Programms, die geeignet erscheinen, die körperliche,
+geistig-seelische oder sittliche Entwicklung von Kindern oder Jugendlichen zu
+beeinträchtigen, dürfen nicht verbreitet werden, wenn anzunehmen ist, dass sie aufgrund der Sende- und Empfangszeit von Kindern oder Jugendlichen gesehen werden.
+3. Der Rundfunkveranstalter sorgt dafür, dass Nachrichtensendungen die Tatsachen
+und Ereignisse sachgerecht darstellen und die freie Meinungsbildung fördern.
 4
 
 Grenzüberschreitendes Fernsehen
 
-0.784.405
-
-3. Der Rundfunkveranstalter sorgt dafür, dass Nachrichtensendungen die Tatsachen
-und Ereignisse sachgerecht darstellen und die freie Meinungsbildung fördern.
 Art. 8
+
+0.784.405
 
 Recht auf Gegendarstellung
 
@@ -233,9 +228,12 @@ Sitzes die Möglichkeit hat, im Hinblick auf Sendungen, die durch Rechtsträger 
 mittels technischer Einrichtungen in ihrem Hoheitsbereich im Sinne des Artikels 3
 verbreitet oder weiterverbreitet werden, ein Recht auf Gegendarstellung auszuüben
 oder andere vergleichbare gerichtliche oder verwaltungsrechtliche Mittel in Anspruch zu nehmen. Sie sorgt insbesondere dafür, dass die für die Ausübung des
-Rechts auf Gegendarstellung vorgesehenen Fristen und anderen Modalitäten so gestaltet sind, dass dieses Recht wirksam ausgeübt werden kann. Die wirksame Inanspruchnahme dieses Rechts oder anderer vergleichbarer gerichtlicher oder verwaltungsrechtlicher Mittel wird sowohl hinsichtlich der Fristen als auch hinsichtlich der
-Anwendungsmodalitäten gewährleistet.
-2. Zu diesem Zweck wird der Name des Rundfunkveranstalters, der für das Programm verantwortlich ist, darin in regelmässigen Abständen in geeigneter Weise angegeben.
+Rechts auf Gegendarstellung vorgesehenen Fristen und anderen Modalitäten so
+gestaltet sind, dass dieses Recht wirksam ausgeübt werden kann. Die wirksame
+Inanspruchnahme dieses Rechts oder anderer vergleichbarer gerichtlicher oder
+verwaltungsrechtlicher Mittel wird sowohl hinsichtlich der Fristen als auch hinsichtlich der Anwendungsmodalitäten gewährleistet.
+2. Zu diesem Zweck wird der Name des Rundfunkveranstalters, der für das Programm verantwortlich ist, darin in regelmässigen Abständen in geeigneter Weise
+angegeben.
 Art. 9
 
 Zugang der Öffentlichkeit zu bedeutenden Ereignissen
@@ -244,8 +242,8 @@ Jede Vertragspartei prüft die rechtlichen Massnahmen, mit denen vermieden werde
 soll, das Recht der Öffentlichkeit auf Information dadurch in Frage zu stellen, dass
 ein Rundfunkveranstalter Exklusivrechte zur Verbreitung oder Weiterverbreitung im
 Sinne des Artikels 3 bei Ereignissen von grossem Interesse für die Öffentlichkeit so
-ausübt, dass einem wesentlichen Teil der Öffentlichkeit in einer oder mehreren anderen Vertragsparteien die Möglichkeit genommen wird, dieses Ereignis im Fernsehen
-zu verfolgen.
+ausübt, dass einem wesentlichen Teil der Öffentlichkeit in einer oder mehreren
+anderen Vertragsparteien die Möglichkeit genommen wird, dieses Ereignis im Fernsehen zu verfolgen.
 Art. 10
 
 Kulturelle Ziele
@@ -257,6 +255,9 @@ Sendezeit. Dieser Anteil soll unter Berücksichtigung der Verantwortung des Rund
 erreicht werden.
 2. Können sich eine empfangende und eine sendende Vertragspartei über die Anwendung des Absatzes 1 nicht einigen, so kann auf Verlangen einer der beiden Parteien der Ständige Ausschuss ersucht werden, ein Gutachten zu der Angelegenheit
 abzugeben. Eine solche Meinungsverschiedenheit kann nicht dem in Artikel 26 vorgesehenen Schiedsverfahren unterworfen werden.
+3. Die Vertragsparteien verpflichten sich, gemeinsam nach den geeignetsten Mitteln
+und Verfahren zu suchen, um ohne Benachteiligung einzelner Rundfunkveranstalter
+die Tätigkeit und die Entwicklung der europäischen Produktion zu unterstützen,
 
 5
 
@@ -264,9 +265,7 @@ abzugeben. Eine solche Meinungsverschiedenheit kann nicht dem in Artikel 26 vorg
 
 Fernmeldeverkehr
 
-3. Die Vertragsparteien verpflichten sich, gemeinsam nach den geeignetsten Mitteln
-und Verfahren zu suchen, um ohne Benachteiligung einzelner Rundfunkveranstalter
-die Tätigkeit und die Entwicklung der europäischen Produktion zu unterstützen, insbesondere in Vertragsparteien mit geringer Produktionskapazität für audiovisuelle
+insbesondere in Vertragsparteien mit geringer Produktionskapazität für audiovisuelle
 Werke oder begrenztem Sprachraum.
 4. Die Vertragsparteien bemühen sich im Geist der Zusammenarbeit und der gegenseitigen Unterstützung, der diesem Übereinkommen zugrunde liegt, zu vermeiden,
 dass Programme, die durch Rechtsträger oder mittels technischer Einrichtungen in
@@ -300,20 +299,19 @@ Miete oder Pacht von Erzeugnissen oder die Erbringung von Dienstleistungen einge
 20 Prozent nicht überschreiten.
 3. Werbeformen wie direkte Angebote an die Öffentlichkeit für den Verkauf, den
 Kauf oder die Miete oder Pacht von Erzeugnissen oder die Erbringung von Dienstleistungen dürfen eine Stunde am Tag nicht überschreiten.
-
-6
-
-Grenzüberschreitendes Fernsehen
-
 Art. 13
-
-0.784.405
 
 Form und Aufmachung
 
 1. Werbung muss klar als solche erkennbar und durch optische oder akustische
 Mittel eindeutig von anderen Programmteilen getrennt sein. Grundsätzlich wird sie
 in Blöcken gesendet.
+6
+
+Grenzüberschreitendes Fernsehen
+
+0.784.405
+
 2. Unterschwellige Werbung ist verboten.
 3. Schleichwerbung, insbesondere die Darstellung von Erzeugnissen oder Dienstleistungen in Sendungen zu Werbezwecken, ist verboten.
 4. In der Werbung dürfen weder im Bild noch im Ton Personen auftreten, die
@@ -351,13 +349,6 @@ Werbung für bestimmte Erzeugnisse
 1. Werbung für Tabakerzeugnisse ist verboten.
 2. Werbung für alle Arten von alkoholischen Getränken muss folgenden Regeln
 entsprechen:
-
-7
-
-0.784.405
-
-Fernmeldeverkehr
-
 a.
 
 sie darf sich nicht eigens an Minderjährige richten; niemand, der wie ein
@@ -367,6 +358,12 @@ b.
 
 sie darf den Konsum von Alkohol nicht mit körperlicher Leistung oder mit
 Autofahren in Verbindung bringen;
+
+7
+
+0.784.405
+
+Fernmeldeverkehr
 
 c.
 
@@ -391,8 +388,8 @@ Werbung, die sich eigens an eine einzelne Vertragspartei richtet
 
 1. Um Wettbewerbsverzerrungen und die Gefährdung des Fernsehsystems einer
 Vertragspartei zu vermeiden, darf Werbung, die sich eigens und häufig an Zuschauer
-in einer einzelnen Vertragspartei ausserhalb der sendenden Vertragspartei richtet,
-die für die Fernsehwerbung geltenden Vorschriften dieser Vertragspartei nicht umgehen.
+in einer einzelnen Vertragspartei ausserhalb der sendenden Vertragspartei richtet, die
+für die Fernsehwerbung geltenden Vorschriften dieser Vertragspartei nicht umgehen.
 2. Absatz 1 gilt nicht,
 a.
 
@@ -413,19 +410,20 @@ Allgemeine Normen
 
 1. Eine Sendung oder eine Folge von Sendungen, die insgesamt oder teilweise gesponsert werden, müssen durch entsprechende Kennzeichnungen zu Beginn und/
 oder am Ende der Sendung eindeutig als solche bezeichnet werden.
+2. Inhalt und Zeitplanung gesponserter Sendungen dürfen unter keinen Umständen
+durch den Sponsor so beeinflusst werden, dass die Verantwortung und die redaktionelle Unabhängigkeit des Rundfunkveranstalters im Hinblick auf die Sendungen
+beeinträchtigt werden.
+3. Gesponserte Sendungen dürfen nicht zum Verkauf, zum Kauf oder zur Miete
+oder Pacht von Erzeugnissen oder Dienstleistungen des Sponsors oder eines Dritten
+ermutigen, namentlich nicht durch besondere verkaufsfördernde Hinweise auf derartige Erzeugnisse oder Dienstleistungen in diesen Sendungen.
 
 8
 
 Grenzüberschreitendes Fernsehen
 
-0.784.405
-
-2. Inhalt und Zeitplanung gesponserter Sendungen dürfen unter keinen Umständen
-durch den Sponsor so beeinflusst werden, dass die Verantwortung und die redaktionelle Unabhängigkeit des Rundfunkveranstalters im Hinblick auf die Sendungen beeinträchtigt werden.
-3. Gesponserte Sendungen dürfen nicht zum Verkauf, zum Kauf oder zur Miete
-oder Pacht von Erzeugnissen oder Dienstleistungen des Sponsors oder eines Dritten
-ermutigen, namentlich nicht durch besondere verkaufsfördernde Hinweise auf derartige Erzeugnisse oder Dienstleistungen in diesen Sendungen.
 Art. 18
+
+0.784.405
 
 Verbotenes Sponsern
 
@@ -468,17 +466,12 @@ Gepflogenheiten in den von diesem Übereinkommen erfassten Bereichen;
 c.
 
 arbeitet mit den von den anderen Vertragsparteien benannten Behörden zusammen, soweit dies nützlich ist und namentlich, wenn dies die Wirksamkeit
-der zur Durchführung dieses Übereinkommens getroffenen Massnahmen fördern kann;
+der zur Durchführung dieses Übereinkommens getroffenen Massnahmen
+fördern kann;
 
 d.
 
 prüft jede Schwierigkeit, die sich aus der Anwendung dieses Übereinkommens ergibt und auf die sie durch eine von einer anderen Vertragspartei benannte Behörde hingewiesen wird.
-
-9
-
-0.784.405
-
-Fernmeldeverkehr
 
 Kapitel VI
 Ständiger Ausschuss
@@ -487,13 +480,23 @@ Art. 20
 Ständiger Ausschuss
 
 1. Für die Zwecke dieses Übereinkommens wird ein Ständiger Ausschuss eingesetzt.
-2. Jede Vertragspartei kann im Ständigen Ausschuss durch einen oder mehrere Delegierte vertreten sein. Jede Delegation hat eine Stimme. Innerhalb ihres Zuständigkeitsbereichs übt die Europäische Wirtschaftsgemeinschaft ihr Stimmrecht mit einer
-Anzahl von Stimmen aus, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses Übereinkommens sind; die Europäische Wirtschaftsgemeinschaft übt ihr Stimmrecht in den Fällen nicht aus, in denen die betreffenden Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt.
+
+9
+
+0.784.405
+
+Fernmeldeverkehr
+
+2. Jede Vertragspartei kann im Ständigen Ausschuss durch einen oder mehrere
+Delegierte vertreten sein. Jede Delegation hat eine Stimme. Innerhalb ihres Zuständigkeitsbereichs übt die Europäische Wirtschaftsgemeinschaft ihr Stimmrecht mit
+einer Anzahl von Stimmen aus, die der Anzahl ihrer Mitgliedstaaten entspricht, die
+Vertragsparteien dieses Übereinkommens sind; die Europäische Wirtschaftsgemeinschaft übt ihr Stimmrecht in den Fällen nicht aus, in denen die betreffenden Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt.
 3. Jeder in Artikel 29 Absatz 1 bezeichnete Staat, der nicht Vertragspartei dieses
 Übereinkommens ist, kann im Ständigen Ausschuss als Beobachter vertreten sein.
 4. Der Ständige Ausschuss kann den Rat von Sachverständigen einholen, um seine
 Aufgaben zu erfüllen. Er kann aus eigenem Antrieb oder auf Ersuchen des betreffenden Gremiums jedes internationale oder nationale staatliche oder nichtstaatliche
-Gremium, das in den von diesem Übereinkommen erfassten Bereichen fachlich qualifiziert ist, einladen, sich durch einen Beobachter auf einer oder einem Teil einer
+Gremium, das in den von diesem Übereinkommen erfassten Bereichen fachlich
+qualifiziert ist, einladen, sich durch einen Beobachter auf einer oder einem Teil einer
 seiner Sitzungen vertreten zu lassen. Der Beschluss, solche Sachverständigen oder
 solche Gremien einzuladen, wird mit Dreiviertelmehrheit der Mitglieder des Ständigen Ausschusses gefasst.
 5. Der Ständige Ausschuss wird vom Generalsekretär des Europarats einberufen.
@@ -511,16 +514,13 @@ Aufgaben des Ständigen Ausschusses
 
 Der Ständige Ausschuss hat die Aufgabe, die Anwendung dieses Übereinkommens
 zu überwachen. Er kann
-a.
 
 10
 
+a.
+
 gegenüber den Vertragsparteien Empfehlungen in bezug auf die Anwendung
 des Übereinkommens abgeben;
-
-Grenzüberschreitendes Fernsehen
-
-0.784.405
 
 b.
 
@@ -535,7 +535,11 @@ d.
 
 alle Anstrengungen unternehmen, um eine gütliche Beilegung jeder Schwierigkeit zu gewährleisten, die nach Artikel 25 an ihn verwiesen wird;
 
+Grenzüberschreitendes Fernsehen
+
 e.
+
+0.784.405
 
 gegenüber dem Ministerkomitee Empfehlungen abgeben, damit andere als
 die in Artikel 29 Absatz 1 bezeichneten Staaten zum Beitritt zu dem Übereinkommen eingeladen werden.
@@ -556,7 +560,7 @@ Art. 23
 
 1. Jede Vertragspartei kann Änderungen dieses Übereinkommens vorschlagen.
 2. Jeder Änderungsvorschlag wird dem Generalsekretär des Europarats notifiziert,
-der ihn den Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens7, der Europäischen Wirtschaftsgemeinschaft und allen
+der ihn den Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens, der Europäischen Wirtschaftsgemeinschaft und allen
 Nichtmitgliedstaaten, die nach Artikel 30 diesem Übereinkommen beigetreten sind
 oder zum Beitritt eingeladen wurden, übermittelt. Der Generalsekretär des Europarats beruft frühestens zwei Monate nach Übermittlung des Vorschlags eine Sitzung
 des Ständigen Ausschusses ein.
@@ -565,16 +569,6 @@ Dreiviertelmehrheit seiner Mitglieder beschlossenen Wortlaut dem Ministerkomitee
 zur Genehmigung vor. Nach der Genehmigung wird der Wortlaut den Vertragsparteien zur Annahme zugeleitet.
 4. Jede Änderung tritt am dreissigsten Tag nach dem Zeitpunkt in Kraft, zu dem alle
 Vertragsparteien dem Generalsekretär die Annahme der Änderung angezeigt haben.
-
-7
-
-SR 0.440.1
-
-11
-
-0.784.405
-
-Fernmeldeverkehr
 
 Kapitel VIII
 Behauptete Verletzungen dieses Übereinkommens
@@ -589,6 +583,12 @@ dass wichtige Fragen von öffentlichem Interesse berührt und Artikel 7 Absatz 1
 2, Artikel 12, Artikel 13 Absatz 1 Satz 1, Artikel 14 oder Artikel 15 Absatz 1 oder 3
 betroffen sind, und dauert sie zwei Wochen nach der Unterrichtung noch an, so kann
 die empfangende Vertragspartei die Weiterverbreitung des beanstandeten Programms vorläufig aussetzen.
+11
+
+0.784.405
+
+Fernmeldeverkehr
+
 3. In allen anderen Fällen behaupteter Verletzung mit Ausnahme der in Absatz 4
 vorgesehenen kann die empfangende Vertragspartei die Weiterverbreitung des beanstandeten Programms acht Monate nach der Unterrichtung vorläufig aussetzen,
 wenn die behauptete Verletzung weiterhin andauert.
@@ -603,7 +603,8 @@ Vergleich
 1. Bei einer Schwierigkeit, die sich aus der Anwendung dieses Übereinkommens
 ergibt, bemühen sich die betroffenen Parteien um eine gütliche Beilegung.
 2. Sofern nicht eine der betroffenen Parteien Einspruch erhebt, kann der Ständige
-Ausschuss sich den betroffenen Parteien zur Verfügung stellen und die Frage prüfen, um so bald wie möglich eine zufriedenstellende Lösung zu erzielen und gegebenenfalls ein Gutachten zu der Angelegenheit abzugeben.
+Ausschuss sich den betroffenen Parteien zur Verfügung stellen und die Frage prüfen,
+um so bald wie möglich eine zufriedenstellende Lösung zu erzielen und gegebenenfalls ein Gutachten zu der Angelegenheit abzugeben.
 3. Jede betroffene Partei verpflichtet sich, dem Ständigen Ausschuss unverzüglich
 alle zur Wahrnehmung seiner Aufgaben nach Absatz 2 erforderlichen Informationen
 und Mittel zur Verfügung zu stellen.
@@ -616,13 +617,6 @@ so können sie diese einvernehmlich einem Schiedsverfahren unterwerfen, dessen
 Verfahrensbestimmungen im Anhang zu diesem Übereinkommen enthalten sind.
 Falls ein solches Einvernehmen nicht innerhalb von sechs Monaten nach dem ersten
 Antrag auf Eröffnung des Vergleichsverfahrens zustandekommt, kann die Streitigkeit auf Ersuchen einer der Parteien einem Schiedsverfahren unterworfen werden.
-
-12
-
-Grenzüberschreitendes Fernsehen
-
-0.784.405
-
 2. Jede Vertragspartei kann jederzeit erklären, dass sie die Anwendung des im Anhang zu diesem Übereinkommen vorgesehenen Schiedsverfahrens von Rechtswegen
 ohne besondere Übereinkunft gegenüber jeder anderen Vertragspartei, welche dieselbe Verpflichtung übernimmt, als obligatorisch anerkennt.
 
@@ -636,6 +630,13 @@ Andere internationale Übereinkünfte oder Absprachen
 1. In ihren gegenseitigen Beziehungen wenden die Vertragsparteien, die Mitglieder
 der Europäischen Wirtschaftsgemeinschaft sind, Gemeinschaftsvorschriften an und
 wenden daher die sich aus diesem Übereinkommen ergebenden Bestimmungen nur
+
+12
+
+Grenzüberschreitendes Fernsehen
+
+0.784.405
+
 insoweit an, als es zu einem bestimmten Regelungsgegenstand keine Gemeinschaftsvorschrift gibt.
 2. Dieses Übereinkommen hindert die Vertragsparteien nicht, internationale Übereinkünfte zu schliessen, die seine Bestimmungen vervollständigen oder weiter entwickeln oder ihren Anwendungsbereich ausdehnen.
 3. Im Fall zweiseitiger Übereinkünfte ändert dieses Übereinkommen nicht die
@@ -656,19 +657,8 @@ Art. 29
 
 Unterzeichnung und Inkrafttreten
 
-1. Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats und die anderen Vertragsstaaten des Europäischen Kulturabkommens8 sowie die Europäische
+1. Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats und die anderen Vertragsstaaten des Europäischen Kulturabkommens sowie die Europäische
 Wirtschaftsgemeinschaft zur Unterzeichnung auf. Es bedarf der Ratifikation, Annahme oder Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
-
-8
-
-SR 0.440.1
-
-13
-
-0.784.405
-
-Fernmeldeverkehr
-
 2. Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen
 Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem sieben Staaten, davon
 mindestens fünf Mitgliedstaaten des Europarats, nach Absatz 1 ihre Zustimmung
@@ -681,8 +671,15 @@ Art. 30
 Beitritt von Nichtmitgliedstaaten
 
 1. Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats nach Konsultation der Vertragsstaaten durch einen mit der in Artikel 20
-Buchstabe d der Satzung des Europarats9 vorgesehenen Mehrheit und mit einhelliger
-Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben, gefassten Beschluss jeden anderen Staat einladen, dem Übereinkommen beizutreten.
+13
+
+0.784.405
+
+Fernmeldeverkehr
+
+Buchstabe d der Satzung des Europarats6 vorgesehenen Mehrheit und mit einhelliger
+Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im
+Komitee haben, gefassten Beschluss jeden anderen Staat einladen, dem Übereinkommen beizutreten.
 2. Für jeden beitretenden Staat tritt dieses Übereinkommen am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der
 Beitrittsurkunde beim Generalsekretär des Europarats folgt.
 Art. 31
@@ -698,18 +695,7 @@ von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
 3. Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
 wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
-
-9
-
-14
-
-SR 0.192.030
-
-Grenzüberschreitendes Fernsehen
-
 Art. 32
-
-0.784.405
 
 Vorbehalte
 
@@ -731,9 +717,20 @@ Weitere Vorbehalte sind nicht zulässig.
 2. Gegen einen nach Absatz 1 angebrachten Vorbehalt sind Einsprüche nicht zulässig.
 3. Jeder Vertragsstaat, der einen Vorbehalt nach Absatz 1 angebracht hat, kann ihn
 durch eine an den Generalsekretär des Europarats gerichtete Notifikation ganz oder
+6
+
+14
+
+SR 0.192.030
+
+Grenzüberschreitendes Fernsehen
+
+0.784.405
+
 teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation
 beim Generalsekretär wirksam.
-4. Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung dieses Übereinkommens angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt
+4. Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung dieses Übereinkommens angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei
+diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt
 oder einen bedingten Vorbehalt handelt, die Anwendung der betreffenden Bestimmung insoweit verlangen, als sie selbst sie angenommen hat.
 Art. 33
 
@@ -747,22 +744,12 @@ Art. 34
 Notifikationen
 
 Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates, den
-anderen Vertragsstaaten des Europäischen Kulturabkommens10, der Europäischen
+anderen Vertragsstaaten des Europäischen Kulturabkommens, der Europäischen
 Wirtschaftsgemeinschaft und jedem Staat, der diesem Übereinkommen beigetreten
 ist oder zum Beitritt eingeladen wurde,
 a.
 
-10
-
 jede Unterzeichnung;
-
-SR 0.440.1
-
-15
-
-0.784.405
-
-Fernmeldeverkehr
 
 b.
 
@@ -783,16 +770,17 @@ jede andere Handlung, Erklärung, Notifikation oder Mitteilung im Zusammenhang m
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Strassburg am 5. Mai 1989 in englischer und französischer Sprache,
-wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt
-allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen
-Kulturabkommens, der Europäischen Wirtschaftsgemeinschaft und allen zum Beitritt zu diesem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
+wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
+Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens, der Europäischen Wirtschaftsgemeinschaft und allen zum
+Beitritt zu diesem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-16
-
-Grenzüberschreitendes Fernsehen
+15
 
 0.784.405
+
+Fernmeldeverkehr
+
 Anhang
 
 Schiedsverfahren
@@ -804,12 +792,9 @@ ihnen Mitgliedstaat der Europäischen Wirtschaftsgemeinschaft und diese selbst
 Vertragspartei ist, der Antrag auf ein Schiedsverfahren sowohl an diesen Mitgliedstaat als auch an die Gemeinschaft gerichtet; diese notifizieren gemeinsam innerhalb
 eines Monats nach Eingang des Antrags dem Generalsekretär, ob der Mitgliedstaat
 oder die Gemeinschaft oder aber der Mitgliedstaat und die Gemeinschaft gemeinsam
-eine Streitpartei bilden. Erfolgt innerhalb der genannten Frist keine solche Notifikation, so gelten der Mitgliedstaat und die Gemeinschaft als ein und dieselbe
-Streitpartei hinsichtlich der Anwendung der die Bildung und das Verfahren des
-Schiedsgerichts bestimmenden Vorschriften. Dasselbe gilt, wenn der Mitgliedstaat
-und die Gemeinschaft gemeinsam als Streitpartei auftreten. In dem in diesem Absatz
-vorgesehenen Fall wird die in Absatz 4 Satz 1 gesetzte Frist von einem Monat auf
-zwei Monate verlängert.
+eine Streitpartei bilden. Erfolgt innerhalb der genannten Frist keine solche Notifikation, so gelten der Mitgliedstaat und die Gemeinschaft als ein und dieselbe Streitpartei hinsichtlich der Anwendung der die Bildung und das Verfahren des Schiedsgerichts bestimmenden Vorschriften. Dasselbe gilt, wenn der Mitgliedstaat und die
+Gemeinschaft gemeinsam als Streitpartei auftreten. In dem in diesem Absatz vorgesehenen Fall wird die in Absatz 4 Satz 1 gesetzte Frist von einem Monat auf zwei
+Monate verlängert.
 3. Das Schiedsgericht besteht aus drei Mitgliedern; jede der Streitparteien ernennt
 einen Schiedsrichter; die beiden so ernannten Schiedsrichter benennen einvernehmlich den dritten Schiedsrichter, der Vorsitzender des Schiedsgerichts ist. Der Vorsitzende darf nicht Staatsangehöriger einer der beiden Streitparteien sein; er darf nicht
 seinen gewöhnlichen Aufenthalt im Hoheitsgebiet einer der beiden Parteien haben
@@ -817,18 +802,30 @@ oder von einer von ihnen beschäftigt sein oder mit dem Fall in einer anderen Ei
 4. Hat eine der Parteien innerhalb eines Monats nach Mitteilung des Antrags durch
 den Generalsekretär des Europarats keinen Schiedsrichter ernannt, so wird dieser auf
 Antrag der anderen Partei durch den Präsidenten des Europäischen Gerichtshofs für
-Menschenrechte innerhalb eines weiteren Monats ernannt. Ist der Präsident des Gerichtshofs verhindert oder ist er Staatsangehöriger einer der Streitparteien, so nimmt
-der Vizepräsident oder der rangälteste Richter des Gerichtshofs, der zur Verfügung
-steht und nicht Staatsangehöriger einer der Streitparteien ist, die Ernennung vor.
-Dasselbe Verfahren wird angewendet, wenn innerhalb einer Frist von einem Monat
-nach Ernennung des zweiten Schiedsrichters der Vorsitzende des Schiedsgerichts
-nicht benannt ist.
+Menschenrechte innerhalb eines weiteren Monats ernannt. Ist der Präsident des
+Gerichtshofs verhindert oder ist er Staatsangehöriger einer der Streitparteien, so
+nimmt der Vizepräsident oder der rangälteste Richter des Gerichtshofs, der zur Verfügung steht und nicht Staatsangehöriger einer der Streitparteien ist, die Ernennung
+vor. Dasselbe Verfahren wird angewendet, wenn innerhalb einer Frist von einem
+Monat nach Ernennung des zweiten Schiedsrichters der Vorsitzende des Schiedsgerichts nicht benannt ist.
 5. Die Absätze 3 und 4 finden sinngemäss Anwendung, um einen freiwerdenden
 Sitz zu besetzen.
 6. Zwei oder mehr Parteien, die einvernehmlich feststellen, dass sie dieselben Interessen verfolgen, ernennen gemeinsam einen Schiedsrichter.
 7. Die Streitparteien und der Ständige Ausschuss stellen dem Schiedsgericht alle
 Mittel zur Verfügung, die zur wirksamen Durchführung des Verfahrens erforderlich
 sind.
+16
+
+Grenzüberschreitendes Fernsehen
+
+0.784.405
+
+8. Das Schiedsgericht gibt sich eine Verfahrensordnung. Es entscheidet mit der
+Mehrheit seiner Mitglieder. Sein Schiedsspruch ist endgültig und bindend.
+9. Der Schiedsspruch des Schiedsgerichts wird dem Generalsekretär des Europarats
+notifiziert, der ihn allen Vertragsparteien dieses Übereinkommens übermittelt.
+10. Jede Streitpartei trägt die Kosten des von ihr ernannten Schiedsrichters; die
+Kosten des anderen Schiedsrichters sowie alle sonstigen durch das Schiedsverfahren
+verursachten Kosten werden von den Parteien zu gleichen Teilen getragen.
 
 17
 
@@ -836,97 +833,168 @@ sind.
 
 Fernmeldeverkehr
 
-8. Das Schiedsgericht gibt sich eine Verfahrensordnung. Es entscheidet mit der
-Mehrheit seiner Mitglieder. Sein Schiedsspruch ist endgültig und bindend.
-9. Der Schiedsspruch des Schiedsgerichts wird dem Generalsekretär des Europarats
-notifiziert, der ihn allen Vertragsparteien dieses Übereinkommens übermittelt.
-10. Jede Streitpartei trägt die Kosten des von ihr ernannten Schiedsrichters; die Kosten des anderen Schiedsrichters sowie alle sonstigen durch das Schiedsverfahren
-verursachten Kosten werden von den Parteien zu gleichen Teilen getragen.
-
-18
-
-0.784.405
-
-Grenzüberschreitendes Fernsehen
-
-Geltungsbereich des Übereinkommens am 1. Juli 1995
+Geltungsbereich des Übereinkommens am 1. Mai 2004
 Vertragsstaaten
 
 Ratifikation
 
-Inkrafttreten
-
+Bulgarien
+Deutschland
+Estland
 Finnland*
 Frankreich
-Grossbritannien
-Jersey
-Guernsey
 Heiliger Stuhl
 Italien
+Kroatien
+Lettland*
+Liechtenstein*
+Litauen
 Malta
+Mazedonien*
+Moldau*
 Norwegen*
+Österreich
 Polen
+Portugal
 San Marino
 Schweiz*
+Slowakei*
+Slowenien*
+Spanien
+Tschechische Republik
 Türkei
+Ungarn*
+Vereinigtes Königreich
+Guernsey
+Jersey
 Zypern
 
+3. März
+22. Juli
+24. Januar
 18. August
-1994
 21. Oktober
-1994
-9. Oktober
-1991
-02. September 1994
-02. September 1994
-07. Januar
-1993
+7. Januar
 12. Februar
-1992
+12. Dezember
+26. Juni
+12. Juli
+27. September
 21. Januar
-1993
+18. November
+26. März
 30. Juli
-1993
-07. September 1990
+7. August
+7. September
+30. Mai
 31. Januar
-1990
 9. Oktober
-1991
+20. Januar
+29. Juli
+19. Februar
+17. November
 21. Januar
-1994
+2. September
+9. Oktober
+2. September
+2. September
 10. Oktober
+
+*
+
+In-Kraft-Treten
+
+1999
+1994
+2000
+1994
+1994
+1993
+1992
+2001
+1998
+1999
+2000
+1993
+2003
+2003
+1993
+1998
+1990
+2002
+1990
+1991
+1997
+1999
+1998
+2003
+1994
+1996
+1991
+1994
+1994
 1991
 
+1. Juli
+1. November
+1. Mai
 1. Dezember
 1. Februar
 1. Mai
+1. Mai
+1. April
+1. Oktober
+1. November
 1. Januar
-1. Januar
+1. Mai
+1. März
+1. Juli
+1. November
+1. Dezember
+1. Mai
+1. September
 1. Mai
 1. Mai
 1. Mai
 1. November
+1. Juni
+1. März
 1. Mai
+1. Januar
 1. Mai
-1. Mai
-1. Mai
+1. Januar
+1. Januar
 1. Mai
 
-*
-
+1999
+1994
+2000
 1994
 1995
 1993
-1995
-1995
+1993
+2002
+1998
+1999
+2001
+1993
+2004
+2003
+1993
+1998
+1993
+2002
 1993
 1993
-1993
-1993
-1993
-1993
-1993
+1997
+1999
+1998
+2004
 1994
+1997
+1993
+1995
+1995
 1993
 
 Vorbehalte und Erklärungen siehe hiernach.
@@ -937,6 +1005,31 @@ Gemäss Artikel 32 Absatz 1 des Übereinkommens erklärt Finnland, dass es sich 
 Recht vorbehält, sich einer Weiterverbreitung von Programmen auf seinem Territorium zu widersetzen, sollten diese gegen die nationale Gesetzgebung verstossen und
 Werbung für alkoholische Getränke nach Massgabe von Artikel 15 Absatz 2 des
 vorliegenden Übereinkommens beinhalten.
+18
+
+Grenzüberschreitendes Fernsehen
+
+0.784.405
+
+Lettland
+Gemäss Artikel 32 des Übereinkommens behält sich die Republik Lettland das
+Recht vor, die Weiterverbreitung von Programmen, welche Werbung für alkoholische Getränke enthalten, auf dem Hoheitsgebiet der Republik Lettland zu beschränken.
+Liechtenstein
+Das Fürstentum Liechtenstein behält sich das Recht vor, sich in seinem Hoheitsgebiet der Weiterverbreitung von Programmen zu widersetzen, die Werbung für
+alkoholische Getränke in Übereinstimmung mit Artikel 15 Absatz 2 dieses Übereinkommens enthalten, auch wenn diese Weiterverbreitung lediglich die innerstaatliche
+Gesetzgebung verletzt.
+Mazedonien
+Gemäss Artikel 32 Absatz 1 Buchstabe a des Übereinkommens behält sich die
+Regierung der Republik Mazedonien das Recht vor, sich der Weiterverbreitung von
+Programmen zu widersetzen, die Werbung für alkoholische Getränke enthalten, die
+der innerstaatlichen Gesetzgebung nicht entspricht.
+Moldau
+Die Republik Moldova erklärt, dass sie, bis zur Wiederherstellung der territorialen
+Integrität der Republik Moldau, die Bestimmungen des Übereinkommens lediglich
+auf dem durch die Regierung der Republik Moldau kontrollierten Hoheitsgebiet
+anwendet.
+Gemäss Artikel 32 des Übereinkommens behält sich die Republik Moldau das Recht
+vor, auf ihrem Hoheitsgebiet die Weiterverbreitung von Programmen zu beschränken, welche Werbung für alkoholische Getränke enthalten.
 Norwegen
 Gemäss Artikel 32 Absatz 1.a behält sich die Regierung Norwegens das Recht vor,
 die Weiterverbreitung von Programmen, welche dem norwegischen Landesrecht
@@ -945,11 +1038,29 @@ Schweiz
 Die Schweiz behält sich das Recht vor, sich in ihrem Hoheitsgebiet der Weiterverbreitung von Programmen zu widersetzen, die Werbung für alkoholische Getränke
 in Übereinstimmung mit Artikel 15 Absatz 2 dieses Übereinkommens enthalten,
 auch wenn diese Weiterverbreitung lediglich schweizerische Gesetze verletzt.
+Slowakei
+Gemäss Artikel 32 Absatz 1 Buchstabe a des Übereinkommens erklärt die slowakische Republik, dass sie sich das Recht vorbehält, sich in ihrem Hoheitsgebiet der
+Weiterverbreitung von Programmen zu widersetzen, die Werbung für alkoholische
+Getränke in Übereinstimmung mit Artikel 15 Absatz 2 dieses Übereinkommens
 
 19
 
 0.784.405
 
-20
-
 Fernmeldeverkehr
+
+enthalten, auch wenn diese Weiterverbreitung lediglich die innerstaatliche Gesetzgebung verletzt.
+Slowenien
+Die Republik Slowenien erklärt, dass sie sich das Recht vorbehält, sich der Weiterverbreitung von Programmen auf ihrem Hoheitsgebiet zu widersetzen, die in Übereinstimmung mit Artikel 15 Absatz 2 des Übereinkommens Werbung für alkoholische Getränke enthält.
+Ungarn
+Die Republik Ungarn erklärt, gemäss Artikel 26 Absatz 2 des Übereinkommens,
+dass sie die Anwendung des im Anhang zu diesem Übereinkommen vorgesehenen
+Schiedsverfahrens von Rechts wegen ohne besondere Übereinkunft gegenüber jeder
+anderen Vertragspartei, welche dieselbe Verpflichtung übernimmt, anerkennt.
+Gemäss Artikel 32 Absatz 1 des Übereinkommens erklärt die Republik Ungarn, dass
+sie sich das Recht vorbehält, sich einer Weiterverbreitung von Programmen auf
+ihrem Hoheitsgebiet zu widersetzen, sollten diese gegen die nationale Gesetzgebung
+verstossen und Werbung für alkoholische Getränke nach Massgabe von Artikel 15
+Absatz 2 des Übereinkommens enthalten.
+
+20
