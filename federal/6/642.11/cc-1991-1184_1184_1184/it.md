@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Legge federale del 14 dicembre 1990 sull'imposta federale diretta (LIFD)"
 short: "LIFD"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20020601-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposta federale diretta
 642.11
 
 (LIFD)
-del 14 dicembre 1990 (Stato 21 maggio 2002)
+del 14 dicembre 1990 (Stato 1° giugno 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 41ter e 42quinquies della Costituzione federale1;2
@@ -33,16 +33,11 @@ a.
 
 un’imposta sul reddito delle persone fisiche;
 
-b.4
-
-un’imposta sull’utile delle persone giuridiche;
-
+b.4 un’imposta sull’utile delle persone giuridiche;
 c.
-
-un’imposta alla fonte sul reddito di determinate persone fisiche e giuridiche.
-
 Art. 2
 
+un’imposta alla fonte sul reddito di determinate persone fisiche e giuridiche.
 Riscossione dell’imposta
 
 La tassazione e la riscossione dell’imposta federale diretta spettano ai Cantoni sotto
@@ -51,7 +46,7 @@ la vigilanza della Confederazione.
 RU 1991 1184
 1
 A queste disposizioni corrispondono gli art. 128 e 129 della Cost. federale del
-18 aprile 1999 (RS 101).
+18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
 (RU 2000 324; FF 1999 4949).
@@ -76,6 +71,7 @@ Art. 3
 
 personale quando hanno domicilio o dimora fiscale in Svizzera.
 2 Una persona ha il domicilio fiscale in Svizzera quando vi risiede con l’intenzione
+
 di stabilirsi durevolmente o quando il diritto federale ivi le conferisce uno speciale
 domicilio legale.
 3 La dimora fiscale in Svizzera è data quando una persona vi soggiorna senza inter-
@@ -93,8 +89,10 @@ almeno 90 giorni senza esercitare un’attività lucrativa.
 
 unicamente per frequentare una scuola o per farsi curare in un istituto.
 5 Le persone fisiche domiciliate all’estero ed ivi esonerate totalmente o parzialmente
-dalle imposte sul reddito in ragione della loro attività per conto della Confederazione o di altre corporazioni o stabilimenti svizzeri di diritto pubblico sottostanno, in
-virtù dell’appartenenza personale, all’imposta nel proprio Comune d’origine. Il contribuente attinente di più Comuni è assoggettato all’imposta nel Comune di cui ha
+
+dalle imposte sul reddito in ragione della loro attività per conto della Confederazione
+o di altre corporazioni o stabilimenti svizzeri di diritto pubblico sottostanno, in virtù
+dell’appartenenza personale, all’imposta nel proprio Comune d’origine. Il contribuente attinente di più Comuni è assoggettato all’imposta nel Comune di cui ha
 acquisito l’ultimo diritto di cittadinanza. Se non ha la cittadinanza svizzera, il contribuente è assoggettato all’imposta presso il domicilio o la sede del datore di lavoro.
 L’obbligo fiscale si estende anche al coniuge e ai figli ai sensi dell’articolo 9.
 
@@ -189,11 +187,11 @@ estende tuttavia alle imprese, agli stabilimenti d’impresa e ai fondi siti all
 reddito per cui sussiste un obbligo fiscale in Svizzera secondo gli articoli 4 e 5.
 Dev’essere almeno imposto il reddito conseguito in Svizzera.
 3 Nelle relazioni internazionali, l’assoggettamento delle imprese, degli stabilimenti
+
 d’impresa e dei fondi è delimitato secondo i principi del diritto federale concernente
 il divieto di doppia imposizione intercantonale. Se un’impresa svizzera compensa
 sulla base del diritto interno le perdite subìte da uno stabilimento d’impresa situato
 all’estero con degli utili realizzati in Svizzera e lo stabilimento d’impresa registra
-
 3
 
 642.11
@@ -208,25 +206,31 @@ sono prese in considerazione esclusivamente per determinare l’aliquota d’imp
 Sono salve le disposizioni previste nelle convenzioni intese ad evitare la doppia
 imposizione.
 4 Le persone imponibili giusta l’articolo 3 capoverso 5 devono l’imposta sui redditi
+
 esonerati all’estero dall’imposta sul reddito in virtù di convenzioni internazionali o
 dell’usanza.
 
 Sezione 4: Calcolo dell’imposta in caso d’assoggettamento parziale
 Art. 7
 1 Le persone fisiche parzialmente assoggettate all’imposta sul reddito in Svizzera
+
 devono l’imposta sugli elementi imponibili in Svizzera al tasso corrispondente alla
 totalità dei loro redditi.
 2 I contribuenti domiciliati all’estero devono le imposte per imprese, stabilimenti
-d’impresa e fondi in Svizzera almeno al tasso corrispondente al reddito conseguito
-in Svizzera.
+
+d’impresa e fondi in Svizzera almeno al tasso corrispondente al reddito conseguito in
+Svizzera.
 
 Capitolo 2: Inizio e fine dell’assoggettamento
 Art. 8
 1 L’assoggettamento comincia il giorno in cui è dato il domicilio o la dimora fiscale
 in Svizzera o vi sono acquisiti elementi imponibili.
 2 L’assoggettamento cessa con la morte o la partenza del contribuente dalla Svizzera
+
 o con l’estinzione degli elementi imponibili in Svizzera.
-3 L’assoggettamento non cessa in caso di trasferimento temporaneo della sede
+3 L’assoggettamento
+
+non cessa in caso di trasferimento temporaneo della sede
 all’estero nonché in seguito ad ogni altro provvedimento in virtù della legislazione
 federale sull’approvvigionamento economico del Paese.
 
@@ -238,15 +242,17 @@ Coniugi; figli sotto l’autorità parentale
 1 Il reddito di coniugi non separati legalmente o di fatto è cumulato, qualunque sia il
 
 regime dei beni.
-2 Il reddito dei figli soggetti all’autorità parentale, ad eccezione dei proventi da attività lucrativa, è cumulato con quello del detentore dell’autorità parentale.
 
 4
 
 Imposta federale diretta – LF
 
-Art. 10
-
 642.11
+
+2 Il reddito dei figli soggetti all’autorità parentale, ad eccezione dei proventi da atti-
+
+vità lucrativa, è cumulato con quello del detentore dell’autorità parentale.
+Art. 10
 
 Comunioni ereditarie e società
 
@@ -300,24 +306,23 @@ i compratori e i venditori di immobili siti in Svizzera, fino a concorrenza del
 o da un mediatore per tale attività, quando quest’ultimi non hanno domicilio
 fiscale in Svizzera;
 
+5
+
+642.11
 d.
+
+Imposte
 
 le persone incaricate della liquidazione d’imprese o stabilimenti d’impresa
 siti in Svizzera, dell’alienazione o della realizzazione di fondi siti in Svizzera, nonché di crediti garantiti con tali fondi, fino a concorrenza del ricavo
 netto ove il contribuente non abbia domicilio fiscale in Svizzera.
 
-5
-
-642.11
-
-Imposte
-
 4 L’amministratore dell’eredità e l’esecutore testamentario rispondono solidalmente
+
 con i successori fiscali per le imposte dovute dal defunto sino a concorrenza della
 somma destinata al pagamento dell’imposta secondo lo stato della successione nel
 giorno del decesso. Non si dà responsabilità quando il responsabile prova di aver
 usato la diligenza imposta dalle circostanze.
-
 Art. 14
 
 Imposizione secondo il dispendio
@@ -327,12 +332,13 @@ Imposizione secondo il dispendio
 acquisiscono domicilio o dimora fiscale in Svizzera senza esercitarvi attività lucrativa, hanno il diritto di pagare, invece dell’imposta sul reddito, un’imposta calcolata
 sul dispendio fino alla scadenza del periodo fiscale in corso.
 2 Se tali persone non sono cittadini svizzeri, il diritto di pagare l’imposta secondo il
+
 dispendio spetta loro anche oltre tale limite.
 3 L’imposta è calcolata in base al dispendio del contribuente e della sua famiglia e
+
 riscossa secondo la tariffa fiscale ordinaria (art. 36). Deve tuttavia corrispondere
 almeno all’imposta calcolata secondo la tariffa ordinaria sull’insieme degli elementi
 lordi seguenti:
-
 a.
 
 proventi da sostanza immobiliare sita in Svizzera;
@@ -359,10 +365,18 @@ f.
 proventi per i quali il contribuente pretende uno sgravio parziale o totale da
 imposte estere in virtù di una convenzione conclusa dalla Svizzera per evitare la doppia imposizione.
 
-4 Il Consiglio federale emana le disposizioni necessarie per la riscossione dell’imposta secondo il dispendio. Esso può prevedere basi d’imposizione e modi di calcolo
+4 Il Consiglio federale emana le disposizioni necessarie per la riscossione dell’impo-
+
+sta secondo il dispendio. Esso può prevedere basi d’imposizione e modi di calcolo
 dell’imposta in deroga al capoverso 3 ove siano necessari per consentire ai contribuenti menzionati ai capoversi 1 e 2 l’ottenimento dello sgravio dalle imposte di uno
 Stato estero con cui la Svizzera ha concluso una convenzione intesa a evitare la
 doppia imposizione.
+
+6
+
+Imposta federale diretta – LF
+
+642.11
 
 Capitolo 4: Esenzione
 Art. 15
@@ -371,12 +385,6 @@ la Confederazione come anche i membri di organizzazioni internazionali stabilite
 Svizzera e di missioni rappresentate presso quest’ultime sono esentati dall’imposta
 nella misura prevista dal diritto federale.
 2 In caso d’assoggettamento parziale si applica l’articolo 7 capoverso 1.
-
-6
-
-Imposta federale diretta – LF
-
-642.11
 
 Titolo secondo: Imposta sul reddito
 Capitolo 1: Proventi imponibili
@@ -388,7 +396,6 @@ Art. 16
 il vitto e l’alloggio, come anche i prodotti e le merci prelevati dal contribuente nella
 propria azienda e destinati al consumo personale; essi sono valutati al valore di mercato.
 3 Gli utili in capitale conseguiti nella realizzazione di sostanza privata sono esenti da
-
 imposta.
 
 Sezione 2: Attività lucrativa dipendente
@@ -401,6 +408,12 @@ provvigioni, assegni, premi d’anzianità, gratificazioni, mance, tantièmes e 
 l’attività dipendente come anche analoghe indennità in capitale del datore di lavoro
 sono imponibili secondo le disposizioni dell’articolo 38.
 
+7
+
+642.11
+
+Imposte
+
 Sezione 3: Attività lucrativa indipendente
 Art. 18
 
@@ -410,85 +423,96 @@ Principio
 
 striale, artigianale, agricola o forestale, da una libera professione e da ogni altra attività lucrativa indipendente.
 2 Fanno parte dei proventi da attività indipendente anche tutti gli utili in capitale
+
 conseguiti mediante alienazione, realizzazione o rivalutazione contabile di elementi
 della sostanza commerciale. Il trasferimento di questi elementi nella sostanza privata
 o in imprese o stabilimenti d’impresa siti all’estero è equiparato all’alienazione. La
 sostanza commerciale comprende tutti i valori patrimoniali che servono integralmente o in modo preponderante all’attività lucrativa indipendente; lo stesso dicasi
 delle partecipazioni di almeno il 20 per cento al capitale azionario o al capitale
-
-7
-
-642.11
-
-Imposte
-
 sociale di una società di capitali o di una società cooperativa, purché il proprietario
 le dichiari come sostanza commerciale al momento del loro acquisto.5
 3 L’articolo 58 s’applica per analogia ai contribuenti che tengono una contabilità in
-buona e debita forma.
-4 Gli utili conseguiti con l’alienazione di fondi agricoli e silvicoli rientrano nel reddito imponibile sino a concorrenza delle spese d’investimento.
 
+buona e debita forma.
+4 Gli utili conseguiti con l’alienazione di fondi agricoli e silvicoli rientrano nel reddi-
+
+to imponibile sino a concorrenza delle spese d’investimento.
 Art. 19
 
-Trasformazioni, concentrazioni, scissioni
+Ristrutturazioni6
 
 1 Le riserve occulte di un’impresa di persone (ditta individuale, società di persone)
 
-non sono imponibili, a condizione che l’impresa rimanga assoggettata all’imposta in
-Svizzera e che gli elementi fino allora determinanti per l’imposta sul reddito vengano ripresi, nel caso di:
+non sono imponibili nell’ambito di ristrutturazioni, in particolare in caso di fusione,
+di scissione o di trasformazione, se l’impresa rimane assoggettata all’imposta in
+Svizzera e gli elementi fino ad allora determinanti per l’imposta sul reddito vengono
+ripresi:
 a.
 
-trasformazione in un’altra impresa di persone o in una persona giuridica, se
-l’esercizio continua immutato e, fondamentalmente, le partecipazioni rimangono proporzionalmente inalterate;
+in caso di trasferimento di beni a un’altra impresa di persone;
 
 b.
 
-concentrazione di imprese mediante il trasferimento di tutti gli attivi e i passivi a un’altra impresa di persone o a una persona giuridica;
+in caso di trasferimento di un esercizio o di un ramo di attività a una persona
+giuridica;
 
 c.
 
-scissione di un’impresa di persone mediante trasferimento di parti distinte di
-quest’ultima ad altre imprese di persona o a persone giuridiche, se l’esercizio di queste parti continua immutato.
+in caso di scambio di diritti di partecipazione o societari a seguito di ristrutturazioni ai sensi dell’articolo 61 capoverso 1 o di concentrazioni aventi
+carattere di fusione.7
 
-2 Rimane salva l’imposizione delle rivalutazioni contabili e delle prestazioni compensative.
+2 Nell’ambito di una ristrutturazione ai sensi del capoverso 1 lettera b, le riserve
+
+occulte trasferite sono imposte a posteriori secondo la procedura di cui agli articoli 151–153 se nei cinque anni seguenti la ristrutturazione i diritti di partecipazione o
+societari sono alienati a un prezzo superiore al valore fiscalmente determinante del
+
+5
+6
+7
+
+8
+
+Nuovo testo del per. giusta il n. I 5 della LF del 19 mar. 1999 sul programma di
+stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+Nuovo testo giusta il n. 7 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
+1° lug. 2004 (RS 221.301).
+Nuovo testo giusta il n. 7 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
+1° lug. 2004 (RS 221.301).
+
+Imposta federale diretta – LF
+
+642.11
+
+capitale proprio trasferito; la persona giuridica può in tal caso far valere corrispondenti riserve occulte già tassate come utili.8
 3 I capoversi 1 e 2 s’applicano per analogia alle imprese in mano comune.
 
 Sezione 4: Sostanza mobiliare
 Art. 20
 1 Sono imponibili i redditi da sostanza mobiliare, segnatamente:
 
-a.6 gli interessi su averi, compresi quelli versati da assicurazioni riscattabili di
+a.9 gli interessi su averi, compresi quelli versati da assicurazioni riscattabili di
 capitali con premio unico in caso di sopravvivenza o di riscatto, a meno che
-queste assicurazioni di capitali servano alla previdenza. Si considera che
-serva alla previdenza il pagamento della prestazione assicurativa a partire dal
+queste assicurazioni di capitali servano alla previdenza. Si considera che serva alla previdenza il pagamento della prestazione assicurativa a partire dal
 momento in cui l’assicurato ha compiuto i 60 anni sulla base di un rapporto
 contrattuale che è durato almeno cinque anni ed è stato istituito prima del
 compimento dei 66 anni. In questo caso la prestazione è esente da imposte;
-
-5
-6
-
-8
-
-Nuovo testo del per. giusta il n. I 5 della LF del 19 marzo 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-Nuovo testo giusta il n. I 5 della LF del 19 marzo 1999 sul programma di stabilizzazione
-1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-
-Imposta federale diretta – LF
-
 b.
-
-642.11
 
 il reddito proveniente dall’alienazione o dal rimborso di obbligazioni preponderantemente a interesse unico (obbligazioni a interesse globale, obbligazioni a cedola zero), versato al portatore;
 
-c.7 i dividendi, le quote di utili, le eccedenze di liquidazione come pure le prestazioni valutabili in denaro provenienti da partecipazioni di qualsiasi genere
+c.10 i dividendi, le quote di utili, le eccedenze di liquidazione come pure le prestazioni valutabili in denaro provenienti da partecipazioni di qualsiasi genere
 (comprese le azioni gratuite, gli aumenti gratuiti del valore nominale ecc.).
 In caso di vendita di diritti di partecipazione alla società di capitali o alla
 società cooperativa che li ha emessi, conformemente all’articolo 4a della
-legge federale del 13 ottobre 19658 sull’imposta preventiva, l’eccedenza di
+legge federale del 13 ottobre 196511 sull’imposta preventiva, l’eccedenza di
 liquidazione è considerata realizzata nell’anno in cui sorge il credito fiscale
 dell’imposta preventiva (art. 12 cpv. 1 e 1bis della legge federale del 13 ottobre 1965 sull’imposta preventiva);
+
+8
+9
+10
+11
+
 d.
 
 i proventi dalla locazione, dall’affitto, dall’usufrutto o da altro godimento di
@@ -503,6 +527,20 @@ possesso fondiario diretto;
 f.
 
 i proventi da beni immateriali.
+
+Nuovo testo giusta il n. 7 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
+1° lug. 2004 (RS 221.301).
+Nuovo testo giusta il n. I 5 della LF del 19 mar. 1999 sul programma di stabilizzazione
+1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
+delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+RS 642.21
+
+9
+
+642.11
+
+Imposte
 
 2 Il ricavo dall’alienazione di diritti di opzione non rientra nel reddito della sostanza,
 
@@ -527,37 +565,37 @@ i proventi da contratti di superficie;
 
 d.
 
-i proventi dall’estrazione di ghiaia, sabbia o altri elementi costitutivi del
-suolo.
+i proventi dall’estrazione di ghiaia, sabbia o altri elementi costitutivi del suolo.
 
 2 Il valore locativo viene stabilito tenendo conto delle condizioni locali usuali e del-
 
 l’utilizzazione effettiva dell’abitazione al domicilio del contribuente.
 
-7
-8
-
-Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
-delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-RS 642.21
-
-9
-
-642.11
-
-Imposte
-
 Sezione 6: Proventi da fonti previdenziali
 Art. 22
 1 Sono imponibili tutti i proventi dall’assicurazione vecchiaia, superstiti e invalidità,
+
 nonché da istituzioni di previdenza professionale o da forme riconosciute di previdenza individuale vincolata, comprese le liquidazioni in capitale e il rimborso dei
 versamenti, premi e contributi.
 2 I proventi dalla previdenza professionale comprendono segnatamente le prestazioni
+
 delle casse previdenziali, delle assicurazioni di risparmio e di gruppo, come anche le
 polizze di libero passaggio.
 3 Le rendite vitalizie e i proventi da vitalizi sono imponibili nella misura del 40 per
-cento.9
+
+cento.12
 4 Rimane salvo l’articolo 24 lettera b.
+
+12
+
+10
+
+Nuovo testo giusta il n. I 5 della LF del 19 mar. 1999 sul programma di stabilizzazione
+1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+
+Imposta federale diretta – LF
+
+642.11
 
 Sezione 7: Altri proventi
 Art. 23
@@ -585,29 +623,15 @@ i proventi da lotterie e da manifestazioni analoghe;
 
 f.
 
-gli alimenti percepiti dal contribuente in caso di divorzio o separazione
-legale o di fatto, nonché gli alimenti percepiti da un genitore per i figli sotto
-la sua autorità parentale.
+gli alimenti percepiti dal contribuente in caso di divorzio o separazione legale o di fatto, nonché gli alimenti percepiti da un genitore per i figli sotto la
+sua autorità parentale.
 
 Capitolo 2: Proventi esenti
 Art. 24
-Non sottostanno all’imposta sul reddito:10
+Non sottostanno all’imposta sul reddito:13
 a.
 
-9
-10
-
-10
-
 l’incremento patrimoniale derivante da eredità, legato, donazione o liquidazione del regime matrimoniale;
-Nuovo testo giusta il n. I 5 della LF del 19 marzo 1999 sul programma di stabilizzazione
-1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-Nuovo testo giusta il n. 7 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° ott. 1996 (RS 824.0).
-
-Imposta federale diretta – LF
-
-642.11
 
 b.
 
@@ -628,31 +652,40 @@ e.
 le prestazioni versate in adempimento di un obbligo fondato sul diritto di
 famiglia, eccettuati gli alimenti di cui all’articolo 23 lettera f;
 
-f.11 il soldo del servizio militare e civile, nonché l’importo giornaliero per le piccole spese versato nel servizio civile;
+f.14 il soldo del servizio militare e civile, nonché l’importo giornaliero per le piccole spese versato nel servizio civile;
 g.
+
+13
+14
 
 i versamenti a titolo di riparazione morale;
 
+Nuovo testo giusta il n. 7 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° ott. 1996 (RS 824.0).
+Nuovo testo giusta il n. 7 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° ott. 1996 (RS 824.0).
+
+11
+
+642.11
 h.
+
+Imposte
 
 i proventi ricevuti in virtù della legislazione federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
 
-i.12 i guadagni dei giochi d’azzardo nelle case da gioco ai sensi della legge del
-18 dicembre 199813 sulle case da gioco.
+i.15 i guadagni dei giochi d’azzardo nelle case da gioco ai sensi della legge del
+18 dicembre 199816 sulle case da gioco.
 
 Capitolo 3: Determinazione del reddito netto
 Sezione 1: Norma generale
 Art. 25
-Il reddito netto corrisponde ai proventi lordi imponibili meno le spese
-d’acquisizione e le deduzioni generali di cui agli articoli 26–33.
+Il reddito netto corrisponde ai proventi lordi imponibili meno le spese d’acquisizione
+e le deduzioni generali di cui agli articoli 26–33.
 
 Sezione 2: Attività lucrativa dipendente
 Art. 26
 1 Le spese professionali deducibili sono:
-
-11
-12
-13
 
 a.
 
@@ -660,30 +693,20 @@ le spese di trasporto necessarie dal domicilio al luogo di lavoro;
 
 b.
 
-le spese supplementari necessarie per pasti fuori domicilio o in caso di
-lavoro a turni;
+le spese supplementari necessarie per pasti fuori domicilio o in caso di lavoro a turni;
 
 c.
 
 le altre spese necessarie per l’esercizio della professione;
-Nuovo testo giusta il n. 7 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° ott. 1996 (RS 824.0).
-Introdotta dal n. 2 dell’all. della LF del 18 dic. 1998 sulle case da gioco, in vigore dal
-1° apr. 2000 (RS 935.52).
-RS 935.52
-
-11
-
-642.11
 
 d.
-
-Imposte
 
 le spese inerenti al perfezionamento e alla riqualificazione connessi con
 l’esercizio dell’attività professionale.
 
-2 Per le spese professionali secondo il capoverso 1 lettere a–c sono stabilite deduzioni complessive; per le spese di cui al capoverso 1 lettere a e c il contribuente può
+2 Per le spese professionali secondo il capoverso 1 lettere a–c sono stabilite dedu-
+
+zioni complessive; per le spese di cui al capoverso 1 lettere a e c il contribuente può
 giustificare spese più elevate.
 
 Sezione 3: Attività lucrativa indipendente
@@ -696,6 +719,11 @@ In generale
 fessionali giustificate.
 2 Sono tali segnatamente:
 
+15
+16
+
+12
+
 a.
 
 gli ammortamenti e gli accantonamenti secondo gli articoli 28 e 29;
@@ -704,15 +732,23 @@ b.
 
 le perdite effettive sul patrimonio aziendale, se sono state allibrate;
 
+Introdotta dal n. 2 dell’all. della LF del 18 dic. 1998 sulle case da gioco, in vigore dal
+1° apr. 2000 (RS 935.52).
+RS 935.52
+
+Imposta federale diretta – LF
+
 c.
+
+642.11
 
 i versamenti a istituzioni previdenziali in favore del personale, a condizione
 che sia esclusa qualsiasi utilizzazione contraria allo scopo.
 
-d.14 gli interessi su debiti commerciali come pure gli interessi versati sulle partecipazioni i sensi dell’articolo 18 capoverso 2.
+d.17 gli interessi su debiti commerciali come pure gli interessi versati sulle partecipazioni i sensi dell’articolo 18 capoverso 2.
 3 Non sono deducibili i versamenti di retribuzioni corruttive ai sensi del diritto
-penale svizzero fatti a pubblici ufficiali svizzeri o stranieri.15
 
+penale svizzero fatti a pubblici ufficiali svizzeri o stranieri.18
 Art. 28
 
 Ammortamenti
@@ -721,26 +757,13 @@ Ammortamenti
 
 nella misura in cui sono stati contabilizzati o, in mancanza di contabilità commerciale, figurano in speciali tabelle di ammortamento.
 2 In generale gli ammortamenti sono calcolati in funzione del valore effettivo dei
+
 singoli elementi patrimoniali oppure sono ripartiti in funzione della durata probabile
 d’utilizzazione dei singoli elementi.
-3 Gli ammortamenti su attivi rivalutati per compensare perdite sono ammessi unicamente se le rivalutazioni erano autorizzate dal diritto commerciale e le perdite
-potevano essere dedotte al momento dell’ammortamento giusta l’articolo 31 capoverso 1.
+3 Gli ammortamenti su attivi rivalutati per compensare perdite sono ammessi unica-
 
-14
-15
-
-12
-
-Introdotto dal n. I 5 della LF del 19 marzo 1999 sul programma di stabilizzazione 1998,
-in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-Introdotto dal n. I della LF del 22 dic. 1999 sulla deducibilità fiscale delle retribuzioni
-corruttive, in vigore dal 1° gen. 2001 (RU 2000 2147 2148; FF 1997 II 852, IV 1072).
-
-Imposta federale diretta – LF
-
+mente se le rivalutazioni erano autorizzate dal diritto commerciale e le perdite potevano essere dedotte al momento dell’ammortamento giusta l’articolo 31 capoverso 1.
 Art. 29
-
-642.11
 
 Accantonamenti
 
@@ -753,8 +776,7 @@ indeterminato;
 
 b.
 
-i rischi di perdite su attivi del patrimonio circolante, segnatamente sulle
-merci e sui debitori;
+i rischi di perdite su attivi del patrimonio circolante, segnatamente sulle merci e sui debitori;
 
 c.
 
@@ -765,9 +787,8 @@ d.
 futuri mandati di ricerca e di sviluppo conferiti a terzi, fino al 10 per cento
 del reddito aziendale imponibile, ma non oltre 1 milione di franchi.
 
-2 Gli accantonamenti ammessi negli anni precedenti sono aggiunti al reddito azien-
+2 Gli accantonamenti ammessi negli anni precedenti sono aggiunti al reddito aziendale imponibile nella misura in cui non sono più giustificati.
 
-dale imponibile nella misura in cui non sono più giustificati.
 Art. 30
 
 Sostituzione di beni
@@ -775,29 +796,13 @@ Sostituzione di beni
 1 In caso di sostituzione di immobilizzi necessari all’azienda, le riserve occulte pos-
 
 sono essere trasferite su beni sostitutivi con ugual funzione; è escluso il trasferimento su elementi patrimoniali fuori della Svizzera.
-2 Se la sostituzione non avviene nel corso dello stesso esercizio, è ammessa la costi-
+17
+18
 
-tuzione di un accantonamento pari all’ammontare delle riserve occulte. Tale accantonamento deve essere utilizzato entro un termine ragionevole per l’ammortamento
-del nuovo immobilizzo oppure sciolto mediante accreditamento nel conto profitti e
-perdite.
-3 Sono considerati necessari all’azienda gli immobilizzi che servono direttamente
-all’esercizio; sono in particolare esclusi gli elementi patrimoniali utilizzati unicamente per il loro valore di collocamento o il loro reddito.
-
-Art. 31
-
-Perdite
-
-1 Dal reddito medio del periodo di computo (art. 43) possono essere dedotte le per-
-
-dite dei tre precedenti periodi di computo che non hanno potuto essere considerate
-nel calcolo del reddito imponibile degli anni precedenti.
-2 Le perdite di esercizi precedenti che non hanno ancora potuto essere dedotte dal
-reddito possono essere imputate sulle prestazioni di terzi destinate ad equilibrare un
-bilancio deficitario nell’ambito di un risanamento.
-
-Sezione 4: Deduzioni sulla sostanza
-Art. 32
-1 Il contribuente che possiede beni mobili privati può dedurre i costi d’amministrazione da parte di terzi e le imposte alla fonte estere che non possono essere né rimborsate né computate.
+Introdotto dal n. I 5 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
+in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+Introdotto dal n. I della LF del 22 dic. 1999 sulla deducibilità fiscale delle retribuzioni
+corruttive, in vigore dal 1° gen. 2001 (RU 2000 2147 2148; FF 1997 II 852, IV 1072).
 
 13
 
@@ -805,35 +810,62 @@ Art. 32
 
 Imposte
 
+2 Se la sostituzione non avviene nel corso dello stesso esercizio, è ammessa la costi-
+
+tuzione di un accantonamento pari all’ammontare delle riserve occulte. Tale accantonamento deve essere utilizzato entro un termine ragionevole per l’ammortamento
+del nuovo immobilizzo oppure sciolto mediante accreditamento nel conto profitti e
+perdite.
+3 Sono considerati necessari all’azienda gli immobilizzi che servono direttamente
+
+all’esercizio; sono in particolare esclusi gli elementi patrimoniali utilizzati unicamente per il loro valore di collocamento o il loro reddito.
+Art. 31
+
+Perdite
+
+1 Dal reddito medio del periodo di computo (art. 43) possono essere dedotte le perdi-
+
+te dei tre precedenti periodi di computo che non hanno potuto essere considerate nel
+calcolo del reddito imponibile degli anni precedenti.
+2 Le perdite di esercizi precedenti che non hanno ancora potuto essere dedotte dal
+
+reddito possono essere imputate sulle prestazioni di terzi destinate ad equilibrare un
+bilancio deficitario nell’ambito di un risanamento.
+
+Sezione 4: Deduzioni sulla sostanza
+Art. 32
+1 Il contribuente che possiede beni mobili privati può dedurre i costi d’amministra-
+
+zione da parte di terzi e le imposte alla fonte estere che non possono essere né rimborsate né computate.
 2 Il contribuente che possiede immobili privati può dedurre le spese di manuten-
 
 zione, i premi d’assicurazione e le spese d’amministrazione da parte di terzi. Il
 Dipartimento federale delle finanze stabilisce in quale misura gli investimenti destinati al risparmio di energia e alla protezione dell’ambiente possono essere assimilati
 alle spese di manutenzione.
-3 Sono inoltre deducibili le spese per lavori di cura di monumenti storici che il contribuente ha intrapreso in virtù di disposizioni legali, d’intesa con le autorità o su
+3 Sono inoltre deducibili le spese per lavori di cura di monumenti storici che il con-
+
+tribuente ha intrapreso in virtù di disposizioni legali, d’intesa con le autorità o su
 loro ordine, a condizione che tali lavori non siano sussidiati.
 4 Invece della somma effettiva delle spese e dei premi concernenti i beni immobili
+
 privati, il contribuente può avvalersi di una deduzione complessiva. Il Consiglio
 federale stabilisce questa deduzione complessiva.
 
+14
+
+Imposta federale diretta – LF
+
+642.11
+
 Sezione 5: Deduzioni generali
-Art. 3316
+Art. 3319
 1 Sono dedotti dai proventi:
 
-a.17 gli interessi maturati su debiti privati, fino a concorrenza dei redditi da
+a.20 gli interessi maturati su debiti privati, fino a concorrenza dei redditi da
 sostanza imponibili in virtù degli articoli 20 e 21 e di ulteriori 50 000 franchi. Non sono deducibili gli interessi sui mutui che una società di capitali
 concede a una persona fisica che detiene una partecipazione determinante al
 suo capitale o ad altre persone fisiche che le sono altrimenti prossime a condizioni che si scostano notevolmente da quelle usuali nelle relazioni d’affari
 con terzi;
-b.18 il 40 per cento delle rendite vitalizie versate, nonché gli oneri permanenti;
-
-16
-
-17
-18
-
-14
-
+b.21 il 40 per cento delle rendite vitalizie versate, nonché gli oneri permanenti;
 c.
 
 gli alimenti versati al coniuge divorziato o separato legalmente o di fatto
@@ -853,18 +885,6 @@ i versamenti, premi e contributi per acquisire diritti contrattuali in forme
 riconosciute della previdenza individuale vincolata; il Consiglio federale,
 con la collaborazione dei Cantoni, stabilisce le forme previdenziali riconosciute e decide in qual misura i contributi possono essere dedotti;
 
-Per i cpv. 1, lett. d, e e g e per il cpv. 2, vedi anche l’art. 3 dell’O del 4 mar. 1996 sulla
-compensazione degli effetti della progressione a freddo per le persone fisiche in materia
-di imposta federale diretta (RS 642.119.2).
-Nuovo testo giusta il n. I 5 della LF del 19 marzo 1999 sul programma di stabilizzazione
-1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-Nuovo testo giusta il n. I 5 della LF del 19 marzo 1999 sul programma di stabilizzazione
-1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-
-Imposta federale diretta – LF
-
-642.11
-
 f.
 
 i premi e i contributi versati per le indennità per la perdita di guadagno, per
@@ -880,8 +900,27 @@ sostentamento egli provvede, fino a concorrenza di una somma globale di:
 – 1200 franchi per gli altri contribuenti;
 queste somme sono aumentate della metà per i contribuenti che non versano
 contributi ai sensi della lettera d ed e.
-Tali deduzioni sono aumentate di 500 franchi per ogni figlio o persona bisognosa per cui il contribuente può far valere la deduzione prevista dall’articolo 35 capoverso 1 lettere a o b.
 
+19
+
+20
+21
+
+Per i cpv. 1, lett. d, e e g e per il cpv. 2, vedi anche l’art. 3 dell’O del 4 mar. 1996 sulla
+compensazione degli effetti della progressione a freddo per le persone fisiche in materia
+di imposta federale diretta (RS 642.119.2).
+Nuovo testo giusta il n. I 5 della LF del 19 mar. 1999 sul programma di stabilizzazione
+1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+Nuovo testo giusta il n. I 5 della LF del 19 mar. 1999 sul programma di stabilizzazione
+1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+
+15
+
+642.11
+
+Imposte
+
+Tali deduzioni sono aumentate di 500 franchi per ogni figlio o persona bisognosa per cui il contribuente può far valere la deduzione prevista dall’articolo 35 capoverso 1 lettere a o b.
 h.
 
 le spese per malattia, infortunio o invalidità del contribuente o delle persone
@@ -898,7 +937,6 @@ il 10 per cento dei proventi imponibili, dopo le deduzioni di cui agli articoli
 26–33.
 
 2 Se i coniugi vivono in comunione domestica, sono dedotti 5400 franchi dal reddito
-
 lavorativo che uno dei coniugi consegue indipendentemente dalla professione, dal
 commercio o dall’impresa dell’altro; una deduzione analoga è concessa quando uno
 dei coniugi collabora in modo determinante alla professione, al commercio o all’impresa dell’altro.
@@ -927,15 +965,12 @@ e.
 
 le imposte federali, cantonali e comunali sul reddito, sugli utili da sostanza
 immobiliare e sulla sostanza, come anche le imposte estere analoghe.
-15
-
-642.11
-
-Imposte
 
 Capitolo 4: Deduzioni sociali
 Art. 35
 1 Sono dedotti dal reddito netto:
+
+16
 
 a.
 
@@ -947,9 +982,14 @@ b.
 per ogni persona totalmente o parzialmente incapace d’esercitare attività
 lucrativa, al cui sostentamento il contribuente provvede, sempre che l’aiuto
 uguagli almeno l’importo della deduzione, 4300 franchi; questa deduzione
-non è ammessa per il coniuge e per i figli per i quali è già accordata la deduzione giusta la lettera a.19
 
+642.11
+
+Imposta federale diretta – LF
+
+non è ammessa per il coniuge e per i figli per i quali è già accordata la deduzione giusta la lettera a.22
 2 Le deduzioni sociali sono stabilite secondo la situazione all’inizio del periodo
+
 fiscale (art. 40) o dell’assoggettamento.
 3 In caso d’assoggettamento parziale, le deduzioni sociali sono accordate proporzio-
 
@@ -957,7 +997,7 @@ nalmente.
 
 Capitolo 5: Calcolo dell’imposta
 Sezione 1: Tariffe
-Art. 3620
+Art. 3623
 1 L’imposta per anno fiscale è:
 
 –
@@ -967,12 +1007,14 @@ Art. 3620
 –
 –
 –
+–
+–
+–
+–
 
-19
+22
 
-20
-
-16
+23
 
 fino a
 e, per
@@ -1019,20 +1061,6 @@ e, per
 2 064,50 franchi
 8,80 franchi in più
 
-Vedi anche l’art. 4 dell’O del 4 mar. 1996 sulla compensazione degli effetti della
-progressione a freddo per le persone fisiche in materia di imposta federale diretta
-(RS 642.119.2).
-Vedi anche l’art. 2 dell’O del 4 mar. 1996 sulla compensazione degli effetti della
-progressione a freddo per le persone fisiche in materia di imposta federale diretta
-(RS 642.119.2).
-
-Imposta federale diretta – LF
-
-–
-–
-–
-–
-
 fino a
 e, per
 fino a
@@ -1049,8 +1077,6 @@ e, per
 501 700 franchi di reddito,
 100 franchi di reddito, in più
 
-642.11
-
 3 877,30 franchi
 11,00 franchi in più
 6 902,30 franchi
@@ -1058,6 +1084,19 @@ e, per
 57 682,70 franchi
 57 695,50 franchi
 11,50 franchi
+
+Vedi anche l’art. 4 dell’O del 4 mar. 1996 sulla compensazione degli effetti della
+progressione a freddo per le persone fisiche in materia di imposta federale diretta
+(RS 642.119.2).
+Vedi anche l’art. 2 dell’O del 4 mar. 1996 sulla compensazione degli effetti della
+progressione a freddo per le persone fisiche in materia di imposta federale diretta
+(RS 642.119.2).
+
+17
+
+642.11
+
+Imposte
 
 2 Per i coniugi viventi in comunione domestica, nonché per i contribuenti vedovi,
 
@@ -1168,12 +1207,6 @@ e, per
 
 3 L’imposta annua inferiore a 25 franchi non è riscossa.
 
-17
-
-642.11
-
-Imposte
-
 Sezione 2: Casi speciali
 Art. 37
 
@@ -1183,7 +1216,14 @@ Se il reddito comprende liquidazioni in capitale per prestazioni ricorrenti, l�
 sul reddito è calcolata, tenuto conto degli altri proventi e delle deduzioni autorizzate,
 all’aliquota che sarebbe applicabile se fosse corrisposta una prestazione annua
 invece della prestazione unica.
+
+18
+
+Imposta federale diretta – LF
+
 Art. 38
+
+642.11
 
 Prestazioni in capitale provenienti dalla previdenza
 
@@ -1198,10 +1238,12 @@ intera.
 Capitolo 6: Compensazione degli effetti della progressione a freddo
 Art. 39
 1 Gli effetti della progressione a freddo sull’imposta gravante il reddito delle persone
+
 fisiche sono compensati integralmente mediante pari adeguamento delle tariffe e
-delle deduzioni in franchi attuate sul reddito. Le somme devono essere arrotondate
-ai 100 franchi superiori o inferiori.
+delle deduzioni in franchi attuate sul reddito. Le somme devono essere arrotondate ai
+100 franchi superiori o inferiori.
 2 Il Consiglio federale decide l’adeguamento quando l’indice nazionale dei prezzi al
+
 consumo è aumentato del 7 per cento dall’entrata in vigore della presente legge o
 dall’ultimo adeguamento. È determinante lo stato dell’indice un anno prima dell’inizio del periodo fiscale, la prima volta il 31 dicembre dell’anno d’entrata in vigore.
 3 Il Consiglio federale informa l’Assemblea federale dell’adeguamento deciso.
@@ -1216,17 +1258,11 @@ Periodo fiscale biennale
 
 (anno civile).
 2 Il periodo fiscale comprende due anni civili consecutivi. Inizia il primo giorno
+
 degli anni dispari.
-
-18
-
-Imposta federale diretta – LF
-
-642.11
-
 3 L’anno fiscale coincide con quello civile. Ove le condizioni d’assoggettamento
-siano realizzate unicamente per parte dell’anno fiscale, l’imposta è riscossa sui proventi conseguiti durante questa parte.
 
+siano realizzate unicamente per parte dell’anno fiscale, l’imposta è riscossa sui proventi conseguiti durante questa parte.
 Art. 41
 
 Periodo fiscale annuo facoltativo
@@ -1235,6 +1271,12 @@ I Cantoni sono liberi, in deroga all’articolo 40, di fissare per le basi tempo
 periodo fiscale corrispondente all’anno civile, considerando lo stesso anno civile
 come periodo di calcolo. In questo caso si applicano le prescrizioni del capitolo 3
 (art. 208–220) delle disposizioni transitorie.
+
+19
+
+642.11
+
+Imposte
 
 Capitolo 2: Tassazione ordinaria
 Art. 42
@@ -1258,10 +1300,11 @@ Calcolo del reddito. Regola generale
 
 dente il periodo fiscale.
 2 Il reddito dell’attività lucrativa indipendente è determinato secondo il risultato
+
 medio dell’esercizio commerciale chiuso nel periodo di computo.
 3 Se l’esercizio commerciale comprende più o meno di dodici mesi, il risultato è
-convertito in reddito annuo.
 
+convertito in reddito annuo.
 Art. 44
 
 All’inizio dell’assoggettamento
@@ -1274,21 +1317,15 @@ per il periodo fiscale in corso, in base al reddito conseguito dall’inizio del
 
 b.
 
-per il periodo fiscale successivo, in base al reddito conseguito dall’inizio
-dell’assoggettamento e durante un anno almeno, calcolato su dodici mesi.
+per il periodo fiscale successivo, in base al reddito conseguito dall’inizio dell’assoggettamento e durante un anno almeno, calcolato su dodici mesi.
 
 2 Proventi e spese straordinari sono considerati soltanto per il periodo fiscale che
 
 segue quello in cui inizia l’assoggettamento.
 3 Le disposizioni relative al calcolo del reddito all’inizio dell’assoggettamento si
+
 applicano anche al figlio che per la prima volta deve essere assoggettato all’imposta
 sul reddito da attività lucrativa.
-
-19
-
-642.11
-
-Imposte
 
 Capitolo 3: Tassazione intermedia
 Art. 45
@@ -1296,6 +1333,9 @@ Art. 45
 Condizioni oggettive
 
 Si procede a una tassazione intermedia in caso di:
+
+20
+
 a.
 
 divorzio o separazione duratura, legale o di fatto, dei coniugi;
@@ -1309,16 +1349,26 @@ c.
 
 devoluzione per causa di morte.
 
+Imposta federale diretta – LF
+
 Art. 46
+
+642.11
 
 Effetti
 
 1 La tassazione intermedia si fa al momento del cambiamento.
 2 La tassazione intermedia si fonda su quella ordinaria, aumentata o diminuita degli
+
 elementi di reddito mutati.
-3 Gli elementi di reddito aggiuntivi sono calcolati secondo le regole applicabili
+3 Gli
+
+elementi di reddito aggiuntivi sono calcolati secondo le regole applicabili
 all’inizio dell’assoggettamento.
-4 Nella tassazione ordinaria successiva, gli elementi di reddito esclusi dalla tassazione intermedia non vengono più considerati; gli elementi aggiuntivi sono calcolati
+
+4 Nella tassazione ordinaria successiva, gli elementi di reddito esclusi dalla tassa-
+
+zione intermedia non vengono più considerati; gli elementi aggiuntivi sono calcolati
 secondo le regole applicabili all’inizio dell’assoggettamento.
 
 Capitolo 4: Tassazione speciale
@@ -1330,28 +1380,28 @@ Alla fine dell’assoggettamento o in caso di tassazione intermedia
 
 le secondo l’articolo 18 capoverso 2, le liquidazioni in capitale in sostituzione di
 prestazioni periodiche, i proventi da lotterie o da manifestazioni analoghe, le indennità per cessazione o mancato esercizio di un’attività o per mancato esercizio di un
-diritto, che non sono ancora stati imposti come reddito o che non lo sono ancora
-stati per un intero periodo fiscale, sottostanno complessivamente, per l’anno fiscale
-in cui sono stati conseguiti, a un’imposta annua intera calcolata secondo l’aliquota
-corrispondente a questi soli proventi.
+diritto, che non sono ancora stati imposti come reddito o che non lo sono ancora stati
+per un intero periodo fiscale, sottostanno complessivamente, per l’anno fiscale in cui
+sono stati conseguiti, a un’imposta annua intera calcolata secondo l’aliquota corrispondente a questi soli proventi.
 2 Le deduzioni sociali di cui all’articolo 35 non sono concesse.
 3 I proventi imposti secondo il capoverso 1 non sono considerati nella tassazione
+
 ordinaria. Le tassazioni ordinarie già effettuate vanno rivedute.
 4 L’imposta annua prevista al capoverso 1 è fissata per l’anno fiscale durante il quale
+
 sono stati conseguiti i proventi corrispondenti. Questi sono cumulati al fine della
 determinazione dell’aliquota dell’imposta.
-
-20
-
-Imposta federale diretta – LF
-
 Art. 48
-
-642.11
 
 Per proventi tassati separatamente
 
 Le imposte sulle prestazioni di capitale provenienti dalla previdenza e sugli altri versamenti di cui all’articolo 38 sono fissate per l’anno fiscale durante il quale i proventi corrispondenti sono stati conseguiti.
+
+21
+
+642.11
+
+Imposte
 
 Parte terza: Imposizione delle persone giuridiche
 Titolo primo: Assoggettamento
@@ -1370,8 +1420,8 @@ le associazioni, le fondazioni e le altre persone giuridiche.
 
 2 I fondi d’investimento con possesso fondiario diretto giusta l’articolo 36 capo-
 
-verso 2 lettera a della legge federale del 18 marzo 199421 sui fondi di investimento
-sono assimilati alle altre persone giuridiche.22
+verso 2 lettera a della legge federale del 18 marzo 199424 sui fondi di investimento
+sono assimilati alle altre persone giuridiche.25
 3 Le persone giuridiche straniere, nonché le società commerciali e le altre comunità
 
 di persone straniere senza personalità giuridica imponibili giusta l’articolo 11, sono
@@ -1392,7 +1442,9 @@ Appartenenza economica
 
 zera sono assoggettate all’imposta in virtù della loro appartenenza economica se:
 
-21
+24
+25
+
 22
 
 a.
@@ -1403,16 +1455,6 @@ b.
 
 tengono uno stabilimento di impresa in Svizzera;
 
-RS 951.31
-Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 324; FF 1999 4949).
-
-21
-
-642.11
-
-Imposte
-
 c.
 
 sono proprietarie di fondi in Svizzera o sono titolari su di essi di diritti di
@@ -1421,12 +1463,21 @@ assimilabili;
 
 d.
 
-sono titolari o usufruttuarie di crediti garantiti da pegni immobiliari o manuali su fondi in Svizzera;
+sono titolari o usufruttuarie di crediti garantiti da pegni immobiliari o
+manuali su fondi in Svizzera;
 
 e.
 
 fanno commercio di immobili siti in Svizzera o fungono da intermediari in
 queste operazioni immobiliari.
+
+RS 951.31
+Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
+(RU 2000 324; FF 1999 4949).
+
+Imposta federale diretta – LF
+
+642.11
 
 2 Per stabilimento d’impresa s’intende una sede fissa di affari o di lavoro dove si
 
@@ -1442,25 +1493,29 @@ Estensione dell’assoggettamento
 estende tuttavia alle imprese, agli stabilimenti d’impresa e ai fondi siti all’estero.
 2 L’assoggettamento in virtù dell’appartenenza economica è limitato all’utile per cui
 
-sussiste un obbligo fiscale in Svizzera secondo l’articolo 51.23
+sussiste un obbligo fiscale in Svizzera secondo l’articolo 51.26
 3 Nelle relazioni internazionali l’assoggettamento delle imprese, degli stabilimenti
+
 d’impresa e dei fondi è delimitato secondo i principi del diritto federale concernente
 il divieto della doppia imposizione intercantonale. Un’impresa svizzera può compensare le perdite subite da uno stabilimento d’impresa situato all’estero con utili
 realizzati in Svizzera se lo Stato dello stabilimento d’impresa non ne ha già tenuto
 conto. Se detto stabilimento d’impresa realizza utili nel corso dei sette anni successivi, un’ulteriore imposizione verrà effettuata in questi esercizi nella misura in cui i
 riporti di perdite sono compensati nello Stato dello stabilimento d’impresa. Le perdite su immobili all’estero sono prese in considerazione soltanto se nello Stato interessato è tenuto uno stabilimento d’impresa. Sono fatte salve le disposizioni previste
-dalle convenzioni di doppia imposizione.24
+dalle convenzioni di doppia imposizione.27
 4 I contribuenti aventi sede e amministrazione effettiva all’estero devono pagare
 
-l’imposta sull’utile realizzato in Svizzera.25
-Art. 5326
+l’imposta sull’utile realizzato in Svizzera.28
+Art. 5329
 
-23
-24
-25
+Capitolo 3: Inizio e fine dell’assoggettamento
+Art. 54
+1 L’assoggettamento comincia il giorno della costituzione della persona giuridica,
+del trasferimento della sede o dell’amministrazione effettiva in Svizzera o dell’acquisizione di un elemento imponibile in Svizzera.
+
 26
-
-22
+27
+28
+29
 
 Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
 delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
@@ -1471,25 +1526,27 @@ delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
 Abrogato dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
 imprese (RU 1998 669; FF 1997 II 963).
 
-Imposta federale diretta – LF
+23
 
 642.11
 
-Capitolo 3: Inizio e fine dell’assoggettamento
-Art. 54
-1 L’assoggettamento comincia il giorno della costituzione della persona giuridica,
-del trasferimento della sede o dell’amministrazione effettiva in Svizzera o dell’acquisizione di un elemento imponibile in Svizzera.
+Imposte
+
 2 L’assoggettamento cessa il giorno della chiusura della liquidazione della persona
+
 giuridica, del trasferimento della sede o dell’amministrazione effettiva all’estero
 oppure con l’estinzione dell’elemento imponibile in Svizzera.
 3 Nel caso di trasferimento di attivi e passivi da una persona giuridica a un’altra, le
+
 imposte dovute dalla prima devono essere pagate dalla seconda.
 4 L’assoggettamento non cessa con il trasferimento temporaneo della sede all’estero
+
 né in seguito ad ogni altro provvedimento in virtù della legislazione federale sull’approvvigionamento economico del Paese.
 
 Capitolo 4: Responsabilità solidale
 Art. 55
 1 In caso di cessazione dell’assoggettamento di una persona giuridica, le persone
+
 incaricate della sua amministrazione e liquidazione rispondono solidalmente per le
 imposte dovute da detta persona giuridica fino a concorrenza del ricavo della liquidazione oppure, nel caso in cui la persona giuridica trasferisce all’estero la sede o
 l’amministrazione effettiva, fino a concorrenza della sostanza netta della persona
@@ -1517,11 +1574,11 @@ dalla persona giuridica di cui si tratta per la sua attività mediatrice.
 sonalità giuridica rispondono solidalmente per le imposte dovute da dette società e
 comunità.
 
-23
+24
+
+Imposta federale diretta – LF
 
 642.11
-
-Imposte
 
 Capitolo 5: Esenzioni
 Art. 56
@@ -1549,8 +1606,9 @@ distribuito nessun dividendo né analoga partecipazione agli utili;
 e.
 
 le istituzioni di previdenza professionale di imprese con domicilio, sede o
-stabilimento d’impresa in Svizzera o di imprese loro vicine, a condizione
-che le risorse di tali istituzioni siano durevolmente ed esclusivamente devolute alla previdenza del personale;
+stabilimento d’impresa in Svizzera o di imprese loro vicine, a condizione che
+le risorse di tali istituzioni siano durevolmente ed esclusivamente devolute
+alla previdenza del personale;
 
 f.
 
@@ -1560,18 +1618,16 @@ vecchiaia, invalidità e superstiti, eccettuate le società d’assicurazione co
 
 g.
 
-le persone giuridiche, che perseguono uno scopo pubblico o di utilità pubblica, per quanto concerne l’utile esclusivamente e irrevocabilmente destinato a tali fini.27 Scopi imprenditoriali non sono di norma considerati d’interesse pubblico. L’acquisizione e l’amministrazione di partecipazioni in capitale importanti a imprese sono di utilità pubblica quando l’interesse al mantenimento dell’impresa occupa una posizione subalterna rispetto allo scopo
+le persone giuridiche, che perseguono uno scopo pubblico o di utilità pubblica, per quanto concerne l’utile esclusivamente e irrevocabilmente destinato a tali fini.30 Scopi imprenditoriali non sono di norma considerati d’interesse pubblico. L’acquisizione e l’amministrazione di partecipazioni in capitale importanti a imprese sono di utilità pubblica quando l’interesse al mantenimento dell’impresa occupa una posizione subalterna rispetto allo scopo
 di utilità pubblica e quando non sono esercitate attività dirigenziali;
 
-h.28 le persone giuridiche che perseguono, sul piano nazionale, fini di culto, per
+h.31 le persone giuridiche che perseguono, sul piano nazionale, fini di culto, per
 quanto riguarda l’utile esclusivamente e irrevocabilmente destinato a tali
 fini;
 i.
 
-27
-28
-
-24
+30
+31
 
 gli Stati esteri per quanto concerne i loro immobili situati in Svizzera e destinati esclusivamente all’uso diretto da parte delle loro rappresentanze diplomatiche e consolari, con riserva di reciprocità.
 
@@ -1580,9 +1636,11 @@ delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
 Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
 delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
 
-Imposta federale diretta – LF
+25
 
 642.11
+
+Imposte
 
 Titolo secondo: Imposta sull’utile
 Capitolo 1: Oggetto dell’imposta
@@ -1610,12 +1668,12 @@ tutti i prelevamenti fatti prima del calcolo del saldo del conto profitti e perd
 – i versamenti sul capitale proprio mediante risorse della persona giuridica, sempre che non provengano da riserve imposte come utile;
 – le distribuzioni palesi o dissimulate di utili e le prestazioni a terzi non
 giustificate dall’uso commerciale;
-i ricavi non accreditati al conto profitti e perdite, compresi gli utili in capitale, di liquidazione e di rivalutazione, fatto salvo l’articolo 64. Il trasferimento all’estero della sede, dell’amministrazione, di un’impresa o di uno
-stabilimento d’impresa è parificato alla liquidazione.
+i ricavi non accreditati al conto profitti e perdite, compresi gli utili in capitale, di liquidazione e di rivalutazione, fatto salvo l’articolo 64. Il trasferimento all’estero della sede, dell’amministrazione, di un’impresa o di uno stabilimento d’impresa è parificato alla liquidazione.
 
 c.
 
 2 L’utile netto imponibile delle persone giuridiche che non tengono un conto profitti
+
 e perdite è determinato applicando per analogia il capoverso 1.
 3 Le prestazioni che imprese miste di interesse pubblico procurano in modo prepon-
 
@@ -1624,13 +1682,13 @@ prezzo di costo aumentato di un margine adeguato o al loro prezzo di vendita fin
 diminuito di un margine di utile adeguato; il risultato di ciascuna impresa è adattato
 di conseguenza.
 
-25
+26
 
-642.11
+Imposta federale diretta – LF
 
 Art. 59
 
-Imposte
+642.11
 
 Oneri giustificati dall’uso commerciale
 
@@ -1652,13 +1710,14 @@ le liberalità a persone giuridiche con sede in Svizzera che sono esentate dall�
 
 d.
 
-i ribassi, gli sconti, gli abbuoni e i rimborsi sulla rimunerazione di forniture
-e prestazioni, nonché le eccedenze che le società d’assicurazione destinano
+i ribassi, gli sconti, gli abbuoni e i rimborsi sulla rimunerazione di forniture e
+prestazioni, nonché le eccedenze che le società d’assicurazione destinano
 alla distribuzione agli assicurati.
 
-2 Gli oneri giustificati dall’uso commerciale non comprendono i versamenti di retribuzioni corruttive ai sensi del diritto penale svizzero fatti a pubblici ufficiali svizzeri
-o stranieri.29
+2 Gli oneri giustificati dall’uso commerciale non comprendono i versamenti di retri-
 
+buzioni corruttive ai sensi del diritto penale svizzero fatti a pubblici ufficiali svizzeri
+o stranieri.32
 Art. 60
 
 Operazioni senza influenza sul risultato
@@ -1678,51 +1737,69 @@ c.
 
 l’aumento di capitale derivante da eredità, legato o donazione.
 
-Art. 61
+Art. 6133
 
-Trasformazioni, concentrazioni, scissioni
+Ristrutturazioni
 
-1 Le riserve occulte di una società di capitali o di una società cooperativa non sono
+1 Le riserve occulte di una persona giuridica non sono imponibili nell’ambito di
 
-imponibili se la società rimane assoggettata all’imposta in Svizzera e gli elementi
-fino allora determinanti per l’imposta sull’utile sono ripresi nel caso di:
+ristrutturazioni, in particolare in caso di fusione, di scissione o di trasformazione, in
+quanto la persona giuridica rimanga assoggettata all’imposta in Svizzera e gli elementi fino ad allora determinanti per l’imposta sull’utile vengano ripresi:
 
-29
-30
-
-26
+32
+33
 
 a.
 
-trasformazione in un’altra società di capitali o società cooperativa, se l’esercizio continua immutato e, fondamentalmente, le partecipazioni rimangono
-proporzionalmente inalterate;
+in caso di trasformazione in un’impresa di persone o in un’altra persona giuridica;
 
 b.
 
-concentrazione di imprese mediante trasferimento di tutti gli attivi e i passivi
-a un’altra società di capitali o società cooperativa (fusione, giusta gli articoli
-748–750 CO30, o assunzione d’azienda, secondo l’articolo 181 CO);
+in caso di divisione o di separazione di una persona giuridica, in quanto vengano trasferiti uno o più esercizi o rami d’attività e nella misura in cui le persone giuridiche che sussistono dopo la scissione continuino un esercizio o un
+ramo d’attività;
 
 c.
 
-scissione di un’impresa mediante il trasferimento di parti aziendali distinte
-ad altre società di capitali o società cooperative, se l’esercizio di queste parti
-continua immutato.
-
+in caso di scambio di diritti di partecipazione o societari a seguito di ristrutturazioni o di concentrazioni aventi carattere di fusione;
 Introdotto dal n. I della LF del 22 dic. 1999 sulla deducibilità fiscale delle retribuzioni
 corruttive, in vigore dal 1° gen. 2001 (RU 2000 2147 2148; FF 1997 II 852, IV 1072).
-RS 220
+Nuovo testo giusta il n. 7 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
+1° lug. 2004 (RS 221.301).
 
-Imposta federale diretta – LF
+27
 
 642.11
+d.
 
-2 È fatta salva l’imposizione delle rivalutazioni contabili e delle prestazioni compensative.
-3 La società che subisce una perdita contabile sulla partecipazione a una società di
-capitali o a una società cooperativa a seguito della ripresa degli attivi e dei passivi di
-detta società, non può dedurre fiscalmente tale perdita; un eventuale utile contabile
-sulla partecipazione è imponibile.
+Imposte
 
+in caso di trasferimento di esercizi o rami d’attività, nonché di immobilizzi
+aziendali, a una filiale svizzera. È considerata filiale una società di capitali o
+cooperativa al cui capitale azionario o sociale la società di capitali o cooperativa che procede al trasferimento partecipa nella misura di almeno il 20 per
+cento.
+
+2 In caso di trasferimento a una filiale secondo il capoverso 1 lettera d, le riserve
+
+occulte trasferite vengono tassate a posteriori secondo la procedura di cui agli articoli 151–153, nella misura in cui, nei cinque anni dopo la ristrutturazione, i beni trasferiti o i diritti di partecipazione o societari nella filiale vengano alienati; in tal caso la
+filiale può far valere corrispondenti riserve occulte già tassate come utili.
+3 Partecipazioni dirette o indirette di almeno il 20 per cento al capitale azionario o
+
+sociale di un’altra società di capitali o società cooperativa, esercizi o rami di attività
+e immobilizzi aziendali possono essere trasferiti, al valore fino ad allora determinante per l’imposta sull’utile, tra società di capitali o cooperative svizzere che, nel
+contesto delle circostanze concrete, grazie alla detenzione della maggioranza dei voti
+o in altro modo sono riunite sotto la direzione unica di una società di capitali o
+cooperativa. Rimane salvo il trasferimento a una filiale secondo l’articolo 61 capoverso 1 lettera d.
+4 Se nei cinque anni seguenti un trasferimento ai sensi del capoverso 3 i beni trasferiti sono alienati o la direzione unica è abbandonata, le riserve occulte trasferite sono
+tassate a posteriori secondo la procedura di cui agli articoli 151–153. La persona
+giuridica beneficiaria può in tal caso far valere corrispondenti riserve occulte già
+tassate come utili. Le società di capitali o cooperative svizzere riunite sotto direzione
+unica al momento della violazione del termine di blocco rispondono solidalmente
+del pagamento dell’imposta riscossa a posteriori.
+5 La società di capitali o società cooperativa che subisce una perdita contabile sulla
+
+partecipazione a un’altra società di capitali o cooperativa a seguito della ripresa degli
+attivi e dei passivi di quest’ultima non può dedurre fiscalmente tale perdita; un
+eventuale utile contabile sulla partecipazione è imponibile.
 Art. 62
 
 Ammortamenti
@@ -1737,12 +1814,18 @@ goli elementi patrimoniali oppure sono ripartiti in funzione della durata probab
 d’utilizzazione dei singoli elementi.
 3 Gli ammortamenti su attivi rivalutati per compensare perdite sono ammessi unica-
 
-mente se le rivalutazioni erano autorizzate dal diritto commerciale e le perdite
-potevano essere dedotte al momento dell’ammortamento giusta l’articolo 67 capoverso 1.
+mente se le rivalutazioni erano autorizzate dal diritto commerciale e le perdite potevano essere dedotte al momento dell’ammortamento giusta l’articolo 67 capoverso 1.
+
+28
+
+Imposta federale diretta – LF
+
+642.11
+
 4 Le rettifiche di valore e gli ammortamenti sul costo d’investimento relativo alle
 
-partecipazioni del 20 per cento almeno sono aggiunti agli utili imponibili, per
-quanto non siano più giustificati.31
+partecipazioni del 20 per cento almeno sono aggiunti agli utili imponibili, per quanto
+non siano più giustificati.34
 Art. 63
 
 Accantonamenti
@@ -1756,8 +1839,7 @@ indeterminato;
 
 b.
 
-i rischi di perdite su attivi del patrimonio circolante, segnatamente sulle
-merci e sui debitori;
+i rischi di perdite su attivi del patrimonio circolante, segnatamente sulle merci e sui debitori;
 
 c.
 
@@ -1777,44 +1859,53 @@ Sostituzione di beni
 1 In caso di sostituzione di immobilizzi necessari all’azienda, le riserve occulte pos-
 
 sono essere trasferite su beni sostitutivi con ugual funzione; è escluso il trasferimento su elementi patrimoniali fuori della Svizzera.
-
-31
-
-Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-
-27
-
-642.11
-
-Imposte
-
+1bis In caso di sostituzione di partecipazioni, le riserve occulte possono essere trasferite su una nuova partecipazione se la partecipazione alienata è pari almeno al 20 per
+cento del capitale azionario o sociale dell’altra società e la società di capitali o la
+società cooperativa l’ha detenuta come tale per almeno un anno.35
 2 Se la sostituzione non avviene nel corso dello stesso esercizio, è ammessa la costi-
 
 tuzione di un accantonamento pari all’ammontare delle riserve occulte. Tale accantonamento dev’essere utilizzato entro un termine ragionevole per l’ammortamento del
 nuovo immobilizzo oppure sciolto mediante accreditamento nel conto profitti e perdite.
 3 Sono considerati necessari all’azienda gli immobilizzi che servono direttamente
-all’esercizio; sono in particolare esclusi gli elementi patrimoniali utilizzati unicamente per il loro valore di collocamento o il loro reddito.
 
-Art. 6532
+all’esercizio; sono in particolare esclusi gli elementi patrimoniali utilizzati unicamente per il loro valore di collocamento o il loro reddito.
+Art. 6536
 
 Interessi sul capitale proprio occulto
 
 Gli interessi passivi concernenti la parte del capitale di terzi economicamente equiparabile al capitale proprio rientrano nell’utile imponibile delle società di capitali e
 delle società cooperative.
+34
+35
+36
+
+Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+Introdotto dal n. 7 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
+1° lug. 2004 (RS 221.301).
+Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
+delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+
+29
+
+642.11
 Art. 66
+
+Imposte
 
 Norme speciali per le associazioni, le fondazioni
 e i fondi d’investimento
 
 1 I contributi alle associazioni versati dai membri e gli apporti al patrimonio delle
+
 fondazioni non costituiscono utile imponibile.
 2 Dai proventi imponibili delle associazioni possono essere dedotte integralmente le
+
 spese necessarie per conseguirli; le altre spese possono essere dedotte solo nella
 misura in cui superano i contributi dei membri.
-3 I fondi d’investimento (art. 49 cpv. 2) soggiacciono all’imposta sull’utile per il
+3 I fondi d’investimento (art. 49 cpv. 2) soggiacciono all’imposta sull’utile per il red-
 
-reddito da possesso fondiario diretto.
+dito da possesso fondiario diretto.
 Art. 67
 
 Deduzione delle perdite
@@ -1824,24 +1915,14 @@ Deduzione delle perdite
 zi precedenti il periodo fiscale (art. 79), in quanto non se ne sia potuto tenere conto
 per il calcolo dell’utile netto imponibile di quegli anni.
 2 Le perdite degli esercizi anteriori che non abbiano ancora potuto essere dedotte
+
 dagli utili possono essere compensate con le prestazioni destinate a equilibrare un
 bilancio deficitario nell’ambito di un risanamento e che non costituiscono apporti ai
 sensi dell’articolo 60 lettera a.
 
-32
-
-28
-
-Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
-delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-
-Imposta federale diretta – LF
-
-642.11
-
 Capitolo 2: Calcolo dell’imposta
 Sezione 1: Società di capitali e società cooperative
-Art. 6833
+Art. 6837
 L’imposta sull’utile delle società di capitali e delle società cooperative è dell’8,5 per
 cento dell’utile netto.
 
@@ -1853,7 +1934,19 @@ Riduzione
 Per le società di capitali e le società cooperative che possiedono almeno il 20 per
 cento del capitale azionario o del capitale sociale di un’altra società oppure una partecipazione il cui valore venale è di almeno 2 milioni di franchi, l’imposta sull’utile
 è ridotta nella proporzione esistente fra il ricavo netto realizzato con questa partecipazione e l’utile netto complessivo.
+
+37
+
+30
+
+Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
+delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+
+Imposta federale diretta – LF
+
 Art. 70
+
+642.11
 
 Ricavo netto da partecipazioni
 
@@ -1861,46 +1954,24 @@ Ricavo netto da partecipazioni
 
 medesime dedotti i costi di finanziamento e un contributo del 5 per cento per la
 copertura delle spese amministrative; è fatta salva la prova delle spese amministrative effettive. Si considerano costi di finanziamento gli interessi passivi nonché gli
-altri costi economicamente equiparabili agli interessi passivi. Il ricavo da partecipazioni comprende inoltre gli utili in capitale delle partecipazioni, come pure il ricavo dalla vendita dei relativi diritti di opzione. È fatto salvo l’articolo 207a.34
+altri costi economicamente equiparabili agli interessi passivi. Il ricavo da partecipazioni comprende inoltre gli utili in capitale delle partecipazioni, come pure il
+ricavo dalla vendita dei relativi diritti di opzione. È fatto salvo l’articolo 207a.38
 2 Non sono ricavo da partecipazioni:
 
 a.
 
-... 35
+... 39
 
 b.
 
 i proventi che rappresentano spese giustificate dall’uso commerciale presso
 la società di capitali o la società cooperativa che li versa;
 
-c.36 gli utili derivanti dalla rivalutazione di partecipazioni.
+c.40 gli utili derivanti dalla rivalutazione di partecipazioni.
 3 Il ricavo da una partecipazione è considerato nel calcolo della riduzione soltanto
 
 nella misura in cui nessun ammortamento, connesso a tale ricavo, sia effettuato su
-questa partecipazione a carico dell’utile netto imponibile (art. 58 e segg.).37
-33
-34
-35
-36
-37
-
-Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
-delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
-delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-Abrogata dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese (RU 1998 669; FF 1997 II 963).
-Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
-delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
-delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-
-29
-
-642.11
-
-Imposte
-
+questa partecipazione a carico dell’utile netto imponibile (art. 58 e segg.).41
 4 Gli utili in capitale sono considerati nel calcolo della riduzione soltanto:
 
 a.
@@ -1911,62 +1982,65 @@ d’investimento;
 b.
 
 sempreché la partecipazione alienata fosse pari almeno al 20 per cento del
-capitale azionario o del capitale sociale dell’altra società e la società di
-capitali o la società cooperativa l’ha detenuta come tale per almeno un
-anno.38
+capitale azionario o del capitale sociale dell’altra società e la società di capitali o la società cooperativa l’ha detenuta come tale per almeno un anno.42
 
 5 Le operazioni che portano a un risparmio fiscale ingiustificato in seno al gruppo
+
 implicano una rettifica degli utili imponibili o una diminuzione della riduzione. Vi è
-risparmio fiscale ingiustificato se c’è un nesso causale tra utili e perdite o ammortamenti su partecipazioni ai sensi degli articoli 62, 69 e 70.39
-
-Sezione 3: Associazioni, fondazioni e altre persone giuridiche
-Art. 71
-1 L’imposta sull’utile delle associazioni, fondazioni e altre persone giuridiche è del
-4,25 per cento dell’utile netto.40
-2 L’utile inferiore a 5000 franchi non è imponibile.
-
-Sezione 4: Fondi d’investimento
-Art. 7241
-L’imposta sull’utile dei fondi di investimento (art. 49 cpv. 2) è del 4,25 per cento
-dell’utile netto.
-
-Titolo terzo: 42 ...
-Art. 73 a 78
+risparmio fiscale ingiustificato se c’è un nesso causale tra utili e perdite o ammortamenti su partecipazioni ai sensi degli articoli 62, 69 e 70.43
 
 38
 39
 40
 41
 42
+43
 
-30
-
-Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
 Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
 delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 324; FF 1999 4949).
-Abrogato dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+Abrogata dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
 imprese (RU 1998 669; FF 1997 II 963).
+Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
+delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
+delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
 
-Imposta federale diretta – LF
+31
 
 642.11
+
+Imposte
+
+Sezione 3: Associazioni, fondazioni e altre persone giuridiche
+Art. 71
+1 L’imposta sull’utile delle associazioni, fondazioni e altre persone giuridiche è del
+
+4,25 per cento dell’utile netto.44
+2 L’utile inferiore a 5000 franchi non è imponibile.
+
+Sezione 4: Fondi d’investimento
+Art. 7245
+L’imposta sull’utile dei fondi di investimento (art. 49 cpv. 2) è del 4,25 per cento
+dell’utile netto.
+
+Titolo terzo:46 ...
+Art. 73 a 78
 
 Titolo quarto: Basi temporali
 Art. 79
 
 Periodo fiscale
 
-1 L’imposta sull’utile netto è fissata e riscossa per ogni periodo fiscale.43
+1 L’imposta sull’utile netto è fissata e riscossa per ogni periodo fiscale.47
 2 Il periodo fiscale corrisponde all’esercizio commerciale.
 3 Ogni anno civile, eccettuato l’anno di fondazione, i conti devono essere chiusi con
-un bilancio e un conto dei profitti e delle perdite. I conti devono pure essere chiusi
-in caso di trasferimento della sede, dell’amministrazione, di un’impresa o di uno stabilimento d’impresa come anche alla fine della liquidazione.
 
+un bilancio e un conto dei profitti e delle perdite. I conti devono pure essere chiusi in
+caso di trasferimento della sede, dell’amministrazione, di un’impresa o di uno stabilimento d’impresa come anche alla fine della liquidazione.
 Art. 80
 
 Calcolo dell’utile netto
@@ -1974,12 +2048,31 @@ Calcolo dell’utile netto
 1 L’utile netto imponibile è calcolato in funzione del risultato realizzato durante il
 
 periodo fiscale.
+
+44
+45
+46
+47
+
+32
+
+Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
+delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
+(RU 2000 324; FF 1999 4949).
+Abrogato dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese (RU 1998 669; FF 1997 II 963).
+Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
+delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+
+Imposta federale diretta – LF
+
+642.11
+
 2 In caso di scioglimento di una persona giuridica o di trasferimento all’estero della
 
-sua sede o amministrazione, di un’impresa o di uno stabilimento d’impresa, le
-riserve occulte costituite mediante utili non assoggettati all’imposta sono imposte
-unitamente all’utile netto dell’ultimo esercizio.
-Art. 81 44
+sua sede o amministrazione, di un’impresa o di uno stabilimento d’impresa, le riserve occulte costituite mediante utili non assoggettati all’imposta sono imposte unitamente all’utile netto dell’ultimo esercizio.
+Art. 8148
 Art. 82
 
 Aliquota d’imposta
@@ -2000,21 +2093,7 @@ hanno domicilio o dimora fiscale in Svizzera, sono assoggettati a una ritenuta d
 dura ordinaria se uno di essi ha la cittadinanza svizzera o possiede il permesso di
 domicilio.
 
-43
-44
-
-Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
-delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-Abrogato dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese (RU 1998 669; FF 1997 II 963).
-
-31
-
-642.11
-
 Art. 84
-
-Imposte
 
 Prestazioni imponibili
 
@@ -2025,8 +2104,9 @@ accessori come indennità per prestazioni speciali, provvigioni, assegni, premi 
 anzianità di servizio, gratificazioni, mance, tantièmes e altre prestazioni valutabili in
 denaro come anche i proventi compensativi come le indennità giornaliere versate da
 assicurazioni contro le malattie, da assicurazioni contro gli infortuni o dall’assicurazione contro la disoccupazione.
-3 Le prestazioni in natura e le mance sono, di regola, valutate secondo le norme dell’assicurazione federale per la vecchiaia e i superstiti.
+3 Le prestazioni in natura e le mance sono, di regola, valutate secondo le norme del-
 
+l’assicurazione federale per la vecchiaia e i superstiti.
 Art. 85
 
 Basi della tariffa
@@ -2034,6 +2114,18 @@ Basi della tariffa
 1 L’Amministrazione federale delle contribuzioni allestisce la tariffa delle trattenute
 
 secondo le aliquote d’imposta sul reddito delle persone fisiche.
+
+48
+
+Abrogato dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese (RU 1998 669; FF 1997 II 963).
+
+33
+
+642.11
+
+Imposte
+
 2 Essa stabilisce inoltre, d’intesa con l’autorità cantonale, le aliquote che devono
 
 essere inglobate nella tariffa cantonale, a titolo d’imposta federale diretta.
@@ -2045,11 +2137,11 @@ Struttura della tariffa
 
 premi d’assicurazioni (art. 33 cpv. 1 lett. d, f e g) nonché delle deduzioni degli oneri
 familiari (art. 35 e 36).
-2 Le trattenute concernenti i coniugi che vivono in comunione domestica ed esercitanti entrambi un’attività lucrativa sono calcolate secondo tariffe che tengono conto
-del cumulo dei redditi dei coniugi (art. 9 cpv. 1), degli importi forfettari e delle
-deduzioni previsti al capoverso 1 e della deduzione concessa in caso d’attività
-lucrativa dei due coniugi (art. 33 cpv. 2).
+2 Le trattenute concernenti i coniugi che vivono in comunione domestica ed eserci-
 
+tanti entrambi un’attività lucrativa sono calcolate secondo tariffe che tengono conto
+del cumulo dei redditi dei coniugi (art. 9 cpv. 1), degli importi forfettari e delle
+deduzioni previsti al capoverso 1 e della deduzione concessa in caso d’attività lucrativa dei due coniugi (art. 33 cpv. 2).
 Art. 87
 
 Imposta considerata
@@ -2063,8 +2155,6 @@ Collaborazione del debitore della prestazione imponibile
 
 1 Il debitore della prestazione imponibile ha l’obbligo di:
 
-32
-
 a.
 
 trattenere l’imposta dovuta alla scadenza delle prestazioni pecuniarie e di
@@ -2076,19 +2166,17 @@ b.
 specificare al contribuente una distinta o un’attestazione relativa alla ritenuta
 d’imposta;
 
-Imposta federale diretta – LF
-
 c.
-
-642.11
 
 versare periodicamente le imposte all’autorità fiscale competente, allestire,
 all’intenzione di quest’ultima, i conteggi corrispondenti e consentire alla
 medesima la consultazione di tutti i documenti utili al controllo della riscossione dell’imposta.
 
 2 L’imposta deve essere parimenti trattenuta se il lavoratore ha domicilio o dimora in
+
 un altro Cantone.
 3 Il debitore della prestazione imponibile è responsabile del pagamento dell’imposta
+
 alla fonte.
 4 Il debitore della prestazione imponibile riceve una provvigione di riscossione, la
 
@@ -2099,7 +2187,14 @@ Conteggio con la Confederazione
 
 L’autorità fiscale cantonale effettua un conteggio annuo dell’imposta federale diretta
 trattenuta alla fonte.
+
+34
+
+Imposta federale diretta – LF
+
 Art. 90
+
+642.11
 
 Procedura ordinaria
 
@@ -2125,18 +2220,12 @@ Art. 92
 
 Artisti, sportivi e conferenzieri
 
-1 I professionisti dello spettacolo come gli artisti di teatro, di varietà, di cinema, del-
+1 I professionisti dello spettacolo come gli artisti di teatro, di varietà, di cinema, della
 
-la radio o della televisione come pure i musicisti, gli altri artisti, gli sportivi e i conferenzieri, domiciliati all’estero, devono pagare l’imposta sui proventi della loro attività personale in Svizzera, comprese le rispettive indennità. La stessa cosa vale per i
+radio o della televisione come pure i musicisti, gli altri artisti, gli sportivi e i conferenzieri, domiciliati all’estero, devono pagare l’imposta sui proventi della loro attività personale in Svizzera, comprese le rispettive indennità. La stessa cosa vale per i
 proventi e le indennità che non sono pagati all’artista, allo sportivo o al conferenziere medesimo, ma a un terzo che ha organizzato la loro attività.
-
-33
-
-642.11
-
-Imposte
-
 2 L’aliquota dell’imposta è di:
+
 0,8 per cento per introiti giornalieri fino a 200 franchi;
 2,4 per cento per introiti giornalieri di 201 franchi fino a 1000 franchi;
 5 per cento per introiti giornalieri di 1001 franchi fino a 3000 franchi;
@@ -2145,6 +2234,7 @@ Imposte
 
 sori e indennità, fatta deduzione dei costi di conseguimento.
 4 L’organizzatore della manifestazione in Svizzera è solidalmente responsabile del
+
 pagamento dell’imposta.
 5 Il Dipartimento federale delle finanze è autorizzato a stabilire ammontari minimi di
 
@@ -2156,9 +2246,17 @@ Amministratori
 1 Le persone, domiciliate all’estero, membri dell’amministrazione o della direzione
 
 di persone giuridiche aventi sede o amministrazione effettiva in Svizzera, devono
+
+35
+
+642.11
+
+Imposte
+
 l’imposta sui tantièmes, gettoni di presenza, indennità fisse ed altre rimunerazioni
 loro versate.
 2 Le persone, domiciliate all’estero, membri dell’amministrazione o della direzione
+
 di imprese estere aventi uno stabilimento d’impresa in Svizzera, devono l’imposta
 sui tantièmes, gettoni di presenza, indennità fisse e altre rimunerazioni loro versate e
 addebitate allo stabilimento d’impresa.
@@ -2173,9 +2271,10 @@ Creditori ipotecari
 persone, domiciliate all’estero, titolari o usufruttuarie di crediti garantiti
 mediante pegno immobiliare o manuale su fondi in Svizzera, devono l’imposta sugli
 interessi loro versati.
+
 2 L’aliquota dell’imposta è stabilita al 3 per cento dei proventi lordi.
 
-Art. 9545
+Art. 9549
 
 Beneficiari di prestazioni previdenziali dell’impiego pubblico
 
@@ -2188,26 +2287,17 @@ l’imposta su tali prestazioni.
 pensioni; nel caso delle prestazioni in capitale, è calcolata secondo l’articolo 38
 capoverso 2.
 
-45
-
-34
-
-Nuovo testo giusta il n. I 5 della LF del 19 marzo 1999 sul programma di stabilizzazione
-1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-
-Imposta federale diretta – LF
-
 Art. 96
-
-642.11
 
 Beneficiari di prestazioni previdenziali di diritto privato
 
-1 I beneficiari domiciliati all’estero di prestazioni di istituzioni di diritto privato
+1 I beneficiari domiciliati all’estero di prestazioni di istituzioni di diritto privato sviz-
 
-svizzere di previdenza professionale o di forme riconosciute di previdenza individuale vincolata devono l’imposta su queste prestazioni.
-2 L’aliquota di imposta è stabilita all’1 per cento dei proventi lordi; per le prestazioni in capitale essa viene calcolata giusta l’articolo 38 capoverso 2.
+zere di previdenza professionale o di forme riconosciute di previdenza individuale
+vincolata devono l’imposta su queste prestazioni.
+2 L’aliquota di imposta è stabilita all’1 per cento dei proventi lordi; per le prestazioni
 
+in capitale essa viene calcolata giusta l’articolo 38 capoverso 2.
 Art. 97
 
 Lavoratori in un’impresa di trasporto internazionale
@@ -2216,7 +2306,19 @@ Le persone domiciliate all’estero che lavorano, nel traffico internazionale, a
 una nave o di un battello, di un aeromobile o di un veicolo di trasporto stradale, e
 che ricevono un salario o altre rimunerazioni da un datore di lavoro avente sede o
 stabilimento d’impresa in Svizzera, devono l’imposta su tali prestazioni conformemente agli articoli 83–86.
+
+49
+
+36
+
+Nuovo testo giusta il n. I 5 della LF del 19 mar. 1999 sul programma di stabilizzazione
+1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+
+Imposta federale diretta – LF
+
 Art. 98
+
+642.11
 
 Definizione
 
@@ -2255,13 +2357,6 @@ alla fonte.
 3 Esso riceve una provvigione di riscossione la cui aliquota è stabilita dal Diparti-
 
 mento federale delle finanze.
-
-35
-
-642.11
-
-Imposte
-
 Art. 101
 L’autorità fiscale cantonale effettua un conteggio annuo dell’imposta federale diretta
 trattenuta alla fonte.
@@ -2276,16 +2371,28 @@ Organizzazione
 1 Il Dipartimento federale delle finanze esercita la vigilanza della Confederazione
 
 (art. 2).
-2 L’Amministrazione federale delle contribuzioni provvede all’applicazione uniforme della presente legge. Emana le prescrizioni per la tassazione e la riscossione
+
+37
+
+642.11
+
+Imposte
+
+2 L’Amministrazione federale delle contribuzioni provvede all’applicazione unifor-
+
+me della presente legge. Emana le prescrizioni per la tassazione e la riscossione
 esatta e uniforme dell’imposta federale diretta. Può prescrivere l’uso di determinati
 moduli.
 3 Il Tribunale federale è l’autorità federale di ricorso.
-4 Una Commissione federale di condono dell’imposta federale diretta decide le
+4 Una
+
+Commissione federale di condono dell’imposta federale diretta decide le
 domande di condono d’imposta che non sono di competenza dell’autorità cantonale.
 È composta di un presidente e di un vicepresidente designati dal Tribunale federale,
-di un rappresentante dell’Amministrazione federale delle contribuzioni e di un rappresentante dell’amministrazione dell’imposta federale diretta del Cantone nel quale
-il richiedente è stato tassato. Il Dipartimento federale delle finanze ne emana il regolamento.
-
+di un rappresentante dell’Amministrazione federale delle contribuzioni e di un
+rappresentante dell’amministrazione dell’imposta federale diretta del Cantone nel
+quale il richiedente è stato tassato. Il Dipartimento federale delle finanze ne emana il
+regolamento.
 Art. 103
 
 Vigilanza
@@ -2318,44 +2425,48 @@ Cantone le operazioni di tassazione sono eseguite in modo insufficiente o inadeg
 avverte simultaneamente il Cantone che provvisoriamente le tassazioni non possono
 più essere notificate.
 
-36
+Capitolo 2: Autorità cantonali
+Sezione 1: Organizzazione
+Art. 104
+1 L’amministrazione
+
+cantonale dell’imposta federale diretta dirige e sorveglia
+l’applicazione e l’esecuzione uniforme della presente legge. L’articolo 103 capoverso 1 è applicabile per analogia.
+
+2 Per la tassazione delle persone giuridiche, ciascun Cantone designa un solo ufficio.
+3 Ogni Cantone istituisce una commissione cantonale di ricorso in materia di impo-
+
+ste.
+
+38
 
 Imposta federale diretta – LF
 
 642.11
 
-Capitolo 2: Autorità cantonali
-Sezione 1: Organizzazione
-Art. 104
-1 L’amministrazione cantonale dell’imposta federale diretta dirige e sorveglia
-l’applicazione e l’esecuzione uniforme della presente legge. L’articolo 103 capoverso 1 è applicabile per analogia.
-2 Per la tassazione delle persone giuridiche, ciascun Cantone designa un solo ufficio.
-3 Ogni Cantone istituisce una commissione cantonale di ricorso in materia di impo-
-
-ste.
 4 L’organizzazione delle autorità cantonali d’esecuzione è retta dal diritto cantonale,
 
-nella misura in cui il diritto federale non disponga altrimenti. Se un Cantone non
-può prendere tempestivamente i provvedimenti necessari, il Consiglio federale emana provvisoriamente le disposizioni del caso.
+nella misura in cui il diritto federale non disponga altrimenti. Se un Cantone non può
+prendere tempestivamente i provvedimenti necessari, il Consiglio federale emana
+provvisoriamente le disposizioni del caso.
 
 Sezione 2: Competenza territoriale
 Art. 105
 
 Appartenenza personale
 
-1 Le autorità cantonali riscuotono l’imposta federale diretta dalle persone fisiche
+1 Le autorità cantonali riscuotono l’imposta federale diretta dalle persone fisiche che,
 
-che, all’inizio del periodo fiscale o dell’assoggettamento, hanno il domicilio fiscale
-oppure, se non hanno un tale domicilio in Svizzera, la dimora fiscale nel Cantone.
-Sono salvi gli articoli 3 capoverso 5 e 107.
+all’inizio del periodo fiscale o dell’assoggettamento, hanno il domicilio fiscale oppure, se non hanno un tale domicilio in Svizzera, la dimora fiscale nel Cantone. Sono
+salvi gli articoli 3 capoverso 5 e 107.
 2 I figli sottoposti all’autorità parentale sono tassati sul reddito da attività lucrativa
 
 (art. 9 cpv. 2) nel Cantone in cui tale reddito secondo le norme del diritto federale
 concernenti il divieto della doppia imposizione intercantonale è imponibile all’inizio
 del periodo fiscale o dell’assoggettamento.
 3 Le autorità cantonali riscuotono l’imposta federale diretta dalle persone giuridiche
-che, alla fine del periodo fiscale o dell’assoggettamento, hanno la sede o l’amministrazione effettiva nel Cantone.
 
+che, alla fine del periodo fiscale o dell’assoggettamento, hanno la sede o l’amministrazione effettiva nel Cantone.
 Art. 106
 
 Appartenenza economica
@@ -2374,16 +2485,10 @@ per le persone giuridiche, il Cantone nel quale alla fine del periodo fiscale o
 dell’assoggettamento si verificano le condizioni di cui all’articolo 51.
 Rimane salvo l’articolo 107.
 
-37
+2 Se le condizioni d’assoggettamento giusta gli articoli 4 e 5150 si verificano in più
 
-642.11
-
-Imposte
-
-2 Se le condizioni d’assoggettamento giusta gli articoli 4 e 5146 si verificano in più
 Cantoni, la competenza spetta al Cantone in cui si trova la maggior parte dei valori
 imponibili.
-
 Art. 107
 
 Imposta alla fonte
@@ -2393,12 +2498,22 @@ Imposta alla fonte
 in cui:
 a.
 
+50
+
 i lavoratori stranieri (art. 83) hanno il domicilio o la dimora fiscali all’atto
 della scadenza della prestazione imponibile. Se il luogo di lavoro è situato in
 un altro Cantone, l’autorità competente del luogo di lavoro trasmette gli
+
+RU 1991 2106
+
+39
+
+642.11
+
+Imposte
+
 importi trattenuti alla fonte al Cantone nel quale il lavoratore ha il domicilio
 o la dimora fiscali;
-
 b.
 
 gli artisti e gli sportivi o i conferenzieri esercitano la loro attività.
@@ -2427,16 +2542,6 @@ sazione, dall’amministrazione cantonale dell’imposta federale diretta e dai 
 3 L’autorità che ha trattato un caso esulante dalla sua competenza territoriale tra-
 
 smette l’incarto all’autorità competente.
-
-46
-
-38
-
-RU 1991 2106
-
-Imposta federale diretta – LF
-
-642.11
 
 Titolo secondo: Principi di procedura generali
 Capitolo 1: Doveri delle autorità
@@ -2467,6 +2572,13 @@ può avere per altri motivi una prevenzione nella causa.
 2 Il motivo della ricusazione può essere invocato da ogni persona partecipante alla
 
 procedura.
+
+40
+
+Imposta federale diretta – LF
+
+642.11
+
 3 Se la ricusazione è contestata, decide l’autorità designata dal diritto cantonale se si
 
 tratta di un funzionario cantonale o il Dipartimento federale delle finanze se si tratta
@@ -2480,8 +2592,8 @@ Obbligo del segreto
 rarvi è tenuto al segreto sui fatti di cui viene a conoscenza nell’esercizio della sua
 funzione e sulle deliberazioni dell’autorità e a negare a terzi l’esame degli atti ufficiali.
 2 L’informazione è ammessa nella misura in cui esista un fondamento legale nel
-diritto federale.
 
+diritto federale.
 Art. 111
 
 Assistenza tra autorità fiscali
@@ -2489,10 +2601,13 @@ Assistenza tra autorità fiscali
 1 Le autorità incaricate dell’esecuzione della presente legge si assistono vicendevol-
 
 mente nell’adempimento del loro compito; comunicano gratuitamente le informazioni necessarie alle autorità fiscali della Confederazione, dei Cantoni, dei distretti,
-dei circoli e dei Comuni e permettono loro, a domanda, di consultare gli atti ufficiali. I fatti annunciati o accertati in applicazione della presente prescrizione soggiacciono all’obbligo del segreto secondo l’articolo 110.
-2 Se, per la tassazione, la quota cantonale dev’essere ripartita fra più Cantoni, l’autorità fiscale competente ne informa le amministrazioni cantonali dell’imposta federale
-diretta interessate.
+dei circoli e dei Comuni e permettono loro, a domanda, di consultare gli atti ufficiali.
+I fatti annunciati o accertati in applicazione della presente prescrizione soggiacciono
+all’obbligo del segreto secondo l’articolo 110.
+2 Se, per la tassazione, la quota cantonale dev’essere ripartita fra più Cantoni, l’auto-
 
+rità fiscale competente ne informa le amministrazioni cantonali dell’imposta federale
+diretta interessate.
 Art. 112
 
 Assistenza di altre autorità
@@ -2502,18 +2617,26 @@ Assistenza di altre autorità
 ni comunicano, su richiesta alle autorità incaricate dell’esecuzione della presente
 legge, ogni informazione necessaria per la sua applicazione. Esse possono avvertire
 di moto proprio tali autorità se presumono che una tassazione sia incompleta.
-39
+2 Gli organi di corporazioni e stabilimenti, nella misura in cui provvedono a compiti
+
+dell’amministrazione pubblica, soggiacciono allo stesso obbligo d’assistenza.
+3 Sono esonerati dall’obbligo d’informare e di comunicare gli organi dell’ammini-
+
+strazione della Posta svizzera e degli istituti pubblici di credito, per fatti vincolati a
+un segreto speciale imposto dalla legge.51
+
+51
+
+Nuovo testo giusta il n. 14 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
+poste, in vigore dal 1° gen. 1998 (RS 783.1).
+
+41
 
 642.11
 
 Imposte
 
-2 Gli organi di corporazioni e stabilimenti, nella misura in cui provvedono a compiti
-dell’amministrazione pubblica, soggiacciono allo stesso obbligo d’assistenza.
-3 Sono esonerati dall’obbligo d’informare e di comunicare gli organi dell’amministrazione della Posta svizzera e degli istituti pubblici di credito, per fatti vincolati a
-un segreto speciale imposto dalla legge.47
-
-Art. 112a48
+Art. 112a52
 
 Trattamento dei dati
 
@@ -2522,13 +2645,16 @@ Trattamento dei dati
 compiti in virtù della presente legge, un sistema d’informazione. Quest’ultimo può
 contenere dati personali degni di particolare protezione riguardanti sanzioni amministrative e penali rilevanti in materia fiscale.
 2 L’Amministrazione federale delle contribuzioni e le autorità di cui all’articolo 111
+
 si trasmettono i dati che possono essere utili per l’adempimento dei loro compiti. Le
 autorità di cui all’articolo 112 trasmettono alle autorità incaricate dell’esecuzione
 della presente legge i dati che possono essere importanti per l’esecuzione della presente legge.
 3 I dati sono trasmessi singolarmente, mediante liste o su supporti elettronici di dati.
-Possono essere resi accessibili anche mediante una procedura di richiamo. L’assistenza amministrativa è gratuita.
-4 Devono essere trasmessi tutti i dati dei contribuenti che possono servire alla tassazione e alla riscossione delle imposte, segnatamente:
 
+Possono essere resi accessibili anche mediante una procedura di richiamo. L’assistenza amministrativa è gratuita.
+4 Devono essere trasmessi tutti i dati dei contribuenti che possono servire alla tassa-
+
+zione e alla riscossione delle imposte, segnatamente:
 a.
 
 l’identità;
@@ -2547,27 +2673,31 @@ d.
 le prestazioni di un ente pubblico.
 
 5 I dati personali e i dispositivi utilizzati per il loro trattamento, quali i supporti di
-
 dati, i programmi informatici e la relativa documentazione devono essere protetti da
 qualsiasi manipolazione, modifica o distruzione non autorizzata nonché dal furto.
-6 Il Consiglio federale può emanare disposizioni d’esecuzione, concernenti in particolare l’organizzazione e la gestione del sistema d’informazione, le categorie dei
+6 Il Consiglio federale può emanare disposizioni d’esecuzione, concernenti in parti-
+
+colare l’organizzazione e la gestione del sistema d’informazione, le categorie dei
 dati da rilevare, il diritto d’accesso e di trattamento, la durata di conservazione,
 l’archiviazione e la distruzione dei dati.
 7 Se gli uffici federali non si accordano in merito alla comunicazione dei dati, il
 
 Consiglio federale decide definitivamente. In tutti gli altri casi decide il Tribunale
-federale conformemente agli articoli 116 segg. dell’organizzazione giudiziaria49.
-47
-48
+federale conformemente agli articoli 116 segg. dell’organizzazione giudiziaria53.
 
-49
+Capitolo 2: Situazione procedurale dei coniugi
+Art. 113
+1 I coniugi non separati legalmente o di fatto esercitano in comune i diritti e i doveri
 
-40
+procedurali spettanti al contribuente secondo la presente legge.
+52
 
-Nuovo testo giusta il n. 14 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
-poste, in vigore dal 1° gen. 1998 (RS 783.1).
-Introdotto dal n. VI 3 della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+53
+
+42
+
+Introdotto dal n. VI 3 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento
+di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
 (RU 2000 1891 1913; FF 1999 7979).
 RS 173.110
 
@@ -2575,19 +2705,15 @@ Imposta federale diretta – LF
 
 642.11
 
-Capitolo 2: Situazione procedurale dei coniugi
-Art. 113
-1 I coniugi non separati legalmente o di fatto esercitano in comune i diritti e i doveri
-
-procedurali spettanti al contribuente secondo la presente legge.
 2 Entrambi firmano la dichiarazione d’imposta. Ove la dichiarazione d’imposta sia
 
 firmata da uno solo dei coniugi, all’altro coniuge viene assegnato un termine, allo
 spirare infruttuoso del quale è ammessa la rappresentanza contrattuale tra coniugi.
-3 I rimedi giuridici e le altre notificazioni sono considerati tempestivi se uno dei co-
+3 I rimedi giuridici e le altre notificazioni sono considerati tempestivi se uno dei
 
-niugi ha agito in tempo utile.
+coniugi ha agito in tempo utile.
 4 Ogni comunicazione delle autorità fiscali a contribuenti coniugati che vivono in
+
 comunione domestica è indirizzata congiuntamente ai due coniugi.
 
 Capitolo 3: Diritti procedurali del contribuente
@@ -2595,9 +2721,9 @@ Art. 114
 
 Esame degli atti
 
-1 I contribuenti hanno facoltà di esaminare gli atti da loro prodotti o firmati. I
+1 I contribuenti hanno facoltà di esaminare gli atti da loro prodotti o firmati. I coniu-
 
-coniugi tassati congiuntamente hanno un diritto reciproco di esaminare gli atti.
+gi tassati congiuntamente hanno un diritto reciproco di esaminare gli atti.
 2 Egli può esaminare gli altri atti dopo l’accertamento dei fatti, sempreché un inte-
 
 resse pubblico o privato non vi si opponga.
@@ -2606,8 +2732,8 @@ resse pubblico o privato non vi si opponga.
 soltanto qualora l’autorità gliene abbia comunicato oralmente o per scritto il contenuto essenziale e, inoltre, gli abbia dato la possibilità di pronunciarsi e di indicare
 prove contrarie.
 4 A domanda del contribuente, l’autorità che nega il diritto d’esame gli conferma il
-diniego mediante decisione impugnabile con ricorso.
 
+diniego mediante decisione impugnabile con ricorso.
 Art. 115
 
 Ammissione delle prove
@@ -2621,14 +2747,9 @@ Notificazione
 1 Le decisioni sono notificate al contribuente per scritto e devono indicare i rimedi
 
 giuridici.
-2 Se il contribuente è d’ignota dimora o se egli dimora all’estero e non ha un rappresentante in Svizzera, la decisione può essergli notificata validamente mediante pubblicazione nel Foglio ufficiale del Cantone.
+2 Se il contribuente è d’ignota dimora o se egli dimora all’estero e non ha un rappre-
 
-41
-
-642.11
-
-Imposte
-
+sentante in Svizzera, la decisione può essergli notificata validamente mediante pubblicazione nel Foglio ufficiale del Cantone.
 Art. 117
 
 Rappresentanza contrattuale
@@ -2638,14 +2759,21 @@ Rappresentanza contrattuale
 ricate dell’esecuzione della presente legge, nella misura in cui la sua collaborazione
 personale non sia necessaria.
 2 È ammesso come rappresentante chiunque ha l’esercizio dei diritti civili e gode dei
+
 diritti civici. L’autorità può chiedere al rappresentante di legittimarsi mediante procura scritta.
+43
+
+642.11
+
+Imposte
+
 3 Se coniugi non separati né legalmente né di fatto non hanno designato un rappre-
 
 sentante o una persona autorizzata a ricevere le notificazioni, tutte le notificazioni
 vanno indirizzate ai due coniugi congiuntamente.
 4 Se i coniugi sono separati legalmente o di fatto, le notificazioni vanno indirizzate
-separatamente a ciascuno di loro.
 
+separatamente a ciascuno di loro.
 Art. 118
 
 Rappresentanza obbligatoria
@@ -2687,16 +2815,9 @@ domicilio o dimora fiscale in Svizzera.
 
 a.
 
-42
-
-ogni atto ufficiale inteso all’accertamento o alla riscossione del credito
-fiscale, comunicato al contribuente o al corresponsabile dell’imposta;
-
-Imposta federale diretta – LF
+ogni atto ufficiale inteso all’accertamento o alla riscossione del credito fiscale, comunicato al contribuente o al corresponsabile dell’imposta;
 
 b.
-
-642.11
 
 ogni riconoscimento esplicito del debito fiscale da parte del contribuente o
 del corresponsabile dell’imposta;
@@ -2713,7 +2834,13 @@ per delitto fiscale.
 4 Il diritto di tassare si prescrive, in ogni caso, in quindici anni dalla fine del periodo
 
 fiscale.
+44
+
+Imposta federale diretta – LF
+
 Art. 121
+
+642.11
 
 Prescrizione del diritto di riscossione
 
@@ -2724,14 +2851,15 @@ zione.
 
 120 capoversi 2 e 3.
 3 Il diritto di riscossione si prescrive, in ogni caso, in dieci anni dalla fine dell’anno
+
 in cui la tassazione è cresciuta in giudicato.
 
 Titolo terzo: Procedura ordinaria di tassazione
 Capitolo 1: Operazioni preliminari
 Art. 122
-1 Le autorità di tassazione compilano un ruolo dei probabili contribuenti e lo ten-
+1 Le autorità di tassazione compilano un ruolo dei probabili contribuenti e lo tengono
 
-gono a giorno.
+a giorno.
 2 Le autorità competenti dei Cantoni e dei Comuni comunicano alle autorità incari-
 
 cate dell’esecuzione della presente legge i dati necessari, desunti dai loro registri di
@@ -2749,12 +2877,8 @@ di diritto per una imposizione completa ed esatta.
 2 Possono in particolare far capo a periti, svolgere ispezioni ed esaminare sul posto i
 
 libri contabili e i giustificativi. Le spese che ne risultano possono essere addossate in
-tutto o in parte al contribuente o ad un’altra persona obbligata a fornire informazioni, se essi le hanno rese necessarie violando colpevolmente i loro obblighi procedurali.
-43
-
-642.11
-
-Imposte
+tutto o in parte al contribuente o ad un’altra persona obbligata a fornire informazioni,
+se essi le hanno rese necessarie violando colpevolmente i loro obblighi procedurali.
 
 Sezione 2: Obblighi del contribuente
 Art. 124
@@ -2765,7 +2889,15 @@ Dichiarazione d’imposta
 
 presentare la dichiarazione d’imposta. Coloro che non hanno ricevuto il modulo
 devono chiederlo all’autorità competente.
+
+45
+
+642.11
+
+Imposte
+
 2 Il contribuente deve compilare il modulo in modo completo e veritiero, firmarlo
+
 personalmente e inviarlo, con gli allegati prescritti, all’autorità competente entro il
 termine stabilito.
 3 Il contribuente, che omette d’inviare la dichiarazione d’imposta o che presenta un
@@ -2774,8 +2906,9 @@ modulo incompleto, è diffidato a rimediarvi entro un congruo termine.
 4 Nel caso d’invio tardivo e, se la dichiarazione è stata restituita al contribuente per
 
 completamento, di rinvio tardivo, l’inosservanza del termine dev’essere scusata qualora il contribuente provi che, per servizio militare o servizio civile, assenza dal
-Paese, malattia o altri motivi rilevanti, è stato impedito di presentarla o di rinviarla
-in tempo e di avervi provvisto entro trenta giorni o al momento in cui gli impedimenti sono cessati.50
+Paese, malattia o altri motivi rilevanti, è stato impedito di presentarla o di rinviarla in
+tempo e di avervi provvisto entro trenta giorni o al momento in cui gli impedimenti
+sono cessati.54
 Art. 125
 
 Allegati
@@ -2805,23 +2938,9 @@ anche degli apporti e dei prelevamenti privati.
 cooperative indicano inoltre il loro capitale proprio al termine del periodo fiscale o
 dell’assoggettamento. Il capitale proprio comprende il capitale azionario o il capitale
 sociale liberato, le riserve palesi e le riserve latenti costituite per il tramite di utili
-imposti, nonché la parte del capitale di terzi economicamente equiparabile al capitale proprio.51
-
-50
-51
-
-44
-
-Nuovo testo giusta il n. 7 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
-1° ott. 1996 (RS 824.0).
-Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-
-Imposta federale diretta – LF
-
+imposti, nonché la parte del capitale di terzi economicamente equiparabile al capitale
+proprio.55
 Art. 126
-
-642.11
 
 Altra collaborazione
 
@@ -2832,13 +2951,28 @@ ed esatta.
 
 orali e scritte e presentare libri contabili, giustificativi e altri attestati, come anche
 documenti concernenti le relazioni d’affari.
+
+54
+55
+
+46
+
+Nuovo testo giusta il n. 7 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
+1° ott. 1996 (RS 824.0).
+Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+
+Imposta federale diretta – LF
+
+642.11
+
 3 Le persone fisiche con reddito da attività lucrativa indipendente e le persone giuri-
 
 diche devono conservare per dieci anni i libri di commercio e le distinte di cui
-all’articolo 125 capoverso 2 nonché gli altri giustificativi relativi alla loro attività.
-Le modalità secondo cui devono essere tenuti, conservati e prodotti tali documenti
-sono disciplinate dalle disposizioni del Codice delle obbligazioni52 (art. 957 e 963
-cpv. 2).53
+all’articolo 125 capoverso 2 nonché gli altri giustificativi relativi alla loro attività. Le
+modalità secondo cui devono essere tenuti, conservati e prodotti tali documenti sono
+disciplinate dalle disposizioni del Codice delle obbligazioni56 (art. 957 e 963
+cpv. 2).57
 
 Sezione 3: Obbligo dei terzi di rilasciare attestazioni
 Art. 127
@@ -2855,7 +2989,7 @@ di crediti;
 
 c.
 
-gli assicuratori54, su il valore di riscatto di assicurazioni e le prestazioni
+gli assicuratori58, su il valore di riscatto di assicurazioni e le prestazioni
 pagate o dovute in virtù di rapporti assicurativi;
 
 d.
@@ -2877,16 +3011,17 @@ Sezione 4: Obbligo dei terzi d’informare
 Art. 128
 I soci, i comproprietari e i proprietari in comune devono, a richiesta, fornire alle
 autorità fiscali informazioni sul loro rapporto di diritto con il contribuente, in particolare sulla sua quota, i suoi diritti e i suoi redditi.
-52
-53
-54
+
+56
+57
+58
 
 RS 220; RU 2002 949
 Nuovo testo giusta il n. II 1 delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002
 (RU 2002 949 952; FF 1999 4457).
 RU 1992 1818
 
-45
+47
 
 642.11
 
@@ -2894,11 +3029,8 @@ Imposte
 
 Sezione 5: Obbligo dei terzi di comunicare
 Art. 129
-1 Devono
+1 Devono presentare un’attestazione all’autorità di tassazione, per ogni periodo fiscale:
 
-presentare un’attestazione all’autorità di tassazione, per ogni periodo
-
-fiscale:
 a.
 
 le persone giuridiche, sulle prestazioni pagate ai membri dell’amministrazione o di altri organi; le fondazioni, inoltre, sulle prestazioni fornite ai loro
@@ -2916,6 +3048,7 @@ tassazione dei loro soci, segnatamente sulla loro quota al reddito e al patrimon
 
 2 Un doppio dell’attestazione dev’essere inviato al contribuente.
 3 I fondi d’investimento (art. 49 cpv. 2) devono presentare all’autorità di tassazione,
+
 per ogni periodo fiscale, un’attestazione concernente tutti i rapporti determinanti per
 la tassazione del possesso fondiario diretto e dei suoi redditi.
 
@@ -2924,9 +3057,9 @@ Art. 130
 
 Esecuzione
 
-1 L’autorità di tassazione controlla la dichiarazione d’imposta e procede alle indagi-
+1 L’autorità di tassazione controlla la dichiarazione d’imposta e procede alle indagini
 
-ni necessarie.
+necessarie.
 2 Esegue la tassazione d’ufficio, in base a una valutazione coscienziosa, se il contri-
 
 buente, nonostante diffida, non soddisfa i suoi obblighi procedurali oppure se gli
@@ -2941,12 +3074,14 @@ Notificazione
 
 (reddito imponibile, utile netto imponibile), l’aliquota e l’importo di imposta. Inoltre
 essa indica alle società di capitali e alle società cooperative l’importo del capitale
-proprio dopo la tassazione dell’imposta sull’utile e considerato il riparto dell’utile.55
-2 Le modificazioni rispetto alla dichiarazione d’imposta sono comunicate al contribuente al momento della notificazione della decisione di tassazione.
+proprio dopo la tassazione dell’imposta sull’utile e considerato il riparto dell’utile.59
+2 Le modificazioni rispetto alla dichiarazione d’imposta sono comunicate al contri-
 
-55
+buente al momento della notificazione della decisione di tassazione.
 
-46
+59
+
+48
 
 Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
 delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
@@ -2955,7 +3090,9 @@ Imposta federale diretta – LF
 
 642.11
 
-3 La decisione di tassazione è notificata anche all’amministrazione cantonale
+3 La
+
+decisione di tassazione è notificata anche all’amministrazione cantonale
 dell’imposta federale diretta e all’Amministrazione federale delle contribuzioni, se
 hanno cooperato nella procedura di tassazione o hanno chiesto la notificazione
 (art. 103 cpv. 1 lett. d e 104 cpv. 1).
@@ -2968,14 +3105,11 @@ Presupposti
 1 Contro la decisione di tassazione il contribuente può reclamare per scritto all’auto-
 
 rità di tassazione, entro trenta giorni dalla notificazione.
-2 Il reclamo presentato contro una decisione di tassazione già esaustivamente moti-
-
-vata può essere trasmessa come ricorso, con il consenso del reclamante e degli altri
+2 Il reclamo presentato contro una decisione di tassazione già esaustivamente motivata può essere trasmessa come ricorso, con il consenso del reclamante e degli altri
 proponenti (art. 103 cpv. 1 lett. b e 104 cpv. 1), alla commissione cantonale di ricorso in materia di imposte.
-3 Il contribuente può impugnare la tassazione operata d’ufficio soltanto con il moti-
+3 Il contribuente può impugnare la tassazione operata d’ufficio soltanto con il motivo
 
-vo che essa è manifestamente inesatta. Il reclamo dev’essere motivato e indicare
-eventuali mezzi di prova.
+che essa è manifestamente inesatta. Il reclamo dev’essere motivato e indicare eventuali mezzi di prova.
 Art. 133
 
 Termini
@@ -2987,13 +3121,14 @@ svizzero ovvero a una rappresentanza diplomatica o consolare svizzera all’este
 giorno della scadenza. Se questo giorno è un sabato, una domenica o un giorno
 riconosciuto festivo dallo Stato, il termine scade il primo giorno feriale seguente.
 2 Il reclamo presentato a un ufficio incompetente dev’essere trasmesso senza indugio
+
 all’autorità di tassazione competente. Il termine di presentazione del reclamo è reputato osservato se quest’ultimo è giunto all’ufficio incompetente o è consegnato a un
 ufficio postale svizzero il giorno della scadenza.
 3 L’autorità entra nel merito di opposizioni tardive soltanto se il contribuente prova
 
 che, per servizio militare o servizio civile, malattia, assenza dal Paese o altri motivi
 rilevanti, è stato impedito di presentarle in tempo o di averle inoltrate entro trenta
-giorni dal momento in cui gli impedimenti sono cessati.56
+giorni dal momento in cui gli impedimenti sono cessati.60
 Art. 134
 
 Attribuzioni delle autorità fiscali
@@ -3002,20 +3137,21 @@ Attribuzioni delle autorità fiscali
 
 l’imposta federale diretta e l’Amministrazione federale delle contribuzioni hanno le
 medesime attribuzioni loro spettanti nella procedura di tassazione.
-2 Non è dato corso al ritiro del reclamo se a norma delle circostanze debba ritenersi
 
-che la tassazione era inesatta. La procedura di reclamo può inoltre essere sospesa
-56
+60
 
 Nuovo testo giusta il n. 7 dell’all. alla L del 6 ott. 1995 sul servizio civile, in vigore dal
 1° ott. 1996 (RS 824.0).
 
-47
+49
 
 642.11
 
 Imposte
 
+2 Non è dato corso al ritiro del reclamo se a norma delle circostanze debba ritenersi
+
+che la tassazione era inesatta. La procedura di reclamo può inoltre essere sospesa
 unicamente con il consenso di tutte le autorità fiscali che hanno partecipato alla procedura di tassazione.
 Art. 135
 
@@ -3027,9 +3163,10 @@ sta. Può determinare nuovamente tutti gli elementi imponibili e, sentito il con
 2 La decisione dev’essere motivata e notificata al contribuente e all’amministrazione
 
 cantonale dell’imposta federale diretta. È parimenti comunicata all’Amministrazione
-federale delle contribuzioni, se essa ha cooperato alla procedura di tassazione o se
-ha chiesto la notificazione della decisione su reclamo (art. 103 cpv. 1).
+federale delle contribuzioni, se essa ha cooperato alla procedura di tassazione o se ha
+chiesto la notificazione della decisione su reclamo (art. 103 cpv. 1).
 3 La procedura di reclamo è gratuita. L’articolo 123 capoverso 2 ultimo periodo è
+
 applicabile per analogia.
 
 Titolo quarto: Procedura di riscossione dell’imposta alla fonte
@@ -3063,20 +3200,19 @@ non trattenuta. Rimane salvo il regresso del debitore nei confronti del contribu
 2 Se ha operato una trattenuta troppo elevata, il debitore della prestazione imponibile
 deve restituire la differenza al contribuente.
 
+50
+
+Imposta federale diretta – LF
+
 Art. 139
+
+642.11
 
 Rimedi giuridici
 
 1 Contro una decisione in materia d’imposta alla fonte, l’interessato può presentare
 
 reclamo secondo l’articolo 132.
-
-48
-
-Imposta federale diretta – LF
-
-642.11
-
 2 Se la ritenuta alla fonte su cui verte il litigio è fondata sul diritto federale e su quel-
 
 lo cantonale, il diritto cantonale può prevedere nelle sue disposizioni d’esecuzione
@@ -3092,12 +3228,12 @@ Art. 140
 
 Ricorso del contribuente: condizioni
 
-1 Il
+1 Il contribuente può impugnare con ricorso scritto la decisione su reclamo dell’auto-
 
-contribuente può impugnare con ricorso scritto la decisione su reclamo
-dell’autorità di tassazione, entro trenta giorni dalla notificazione, davanti a una
-commissione di ricorso indipendente dall’autorità fiscale. È salvo l’articolo 132 capoverso 2.
+rità di tassazione, entro trenta giorni dalla notificazione, davanti a una commissione
+di ricorso indipendente dall’autorità fiscale. È salvo l’articolo 132 capoverso 2.
 2 Il ricorrente deve indicare, nell’atto di ricorso, le conclusioni, i fatti sui quali esse
+
 sono fondate e i mezzi di prova; i documenti probatori devono essere allegati o
 designati esattamente. Se il ricorso non soddisfa questi requisiti, al ricorrente è assegnato un congruo termine per rimediarvi, con la comminatoria che non si entrerà nel
 merito.
@@ -3116,18 +3252,23 @@ cantonale dell’imposta federale diretta e l’Amministrazione
 federale delle contribuzioni possono ricorrere alla commissione cantonale di ricorso
 in materia d’imposta contro ogni decisione di tassazione e ogni decisione su reclamo
 dell’autorità di tassazione.
+
 2 Il termine di ricorso è di:
 
 a.
 
-30 giorni dalla notificazione, per le decisioni di tassazione e quelle su
-reclamo, notificate all’amministrazione ricorrente;
+30 giorni dalla notificazione, per le decisioni di tassazione e quelle su reclamo, notificate all’amministrazione ricorrente;
 
 b.
 
 60 giorni dalla notificazione al contribuente, negli altri casi.
 
+51
+
+642.11
 Art. 142
+
+Imposte
 
 Procedura
 
@@ -3135,23 +3276,19 @@ Procedura
 
 ciarsi e di trasmetterle gli atti. Essa invita a pronunciarsi anche l’amministrazione
 cantonale dell’imposta federale diretta e l’Amministrazione federale delle contribuzioni.
-
-49
-
-642.11
-
-Imposte
-
 2 La commissione cantonale di ricorso invita il contribuente a pronunciarsi, se il
+
 ricorso è presentato dall’amministrazione cantonale dell’imposta federale diretta o
 dall’Amministrazione federale delle contribuzioni.
 3 Se il parere di un’autorità sul ricorso del contribuente contiene nuovi fatti o nuovi
 
 aspetti, la commissione invita il contribuente a pronunciarsi anche a tale riguardo.
-4 Nell’esame del ricorso, la commissione cantonale di ricorso ha le medesime attribuzioni dell’autorità di tassazione nella procedura di tassazione.
-5 Il diritto del contribuente all’esame degli atti è disciplinato secondo le disposizioni
-dell’articolo 114.
+4 Nell’esame del ricorso, la commissione cantonale di ricorso ha le medesime attri-
 
+buzioni dell’autorità di tassazione nella procedura di tassazione.
+5 Il diritto del contribuente all’esame degli atti è disciplinato secondo le disposizioni
+
+dell’articolo 114.
 Art. 143
 
 Decisione
@@ -3171,34 +3308,36 @@ Spese
 carico della parte soccombente; se il ricorso è ammesso parzialmente, le spese sono
 ripartite proporzionalmente.
 2 Le spese sono poste totalmente o parzialmente a carico del ricorrente vincente se
+
 questi, conformandosi agli obblighi che gli incombevano, avrebbe potuto ottenere
 soddisfazione già nella procedura di tassazione o di reclamo oppure ha ostacolato
 con raggiri l’inchiesta della commissione cantonale di ricorso.
 3 La commissione cantonale di ricorso può rinunciare all’addossamento delle spese
 
 se circostanze particolari lo giustificano.
-4 L’articolo 64 capoversi 1 a 3 della legge federale sulla procedura amministrativa57
+4 L’articolo 64 capoversi 1 a 3 della legge federale sulla procedura amministrativa61
 
 si applica per analogia all’assegnazione di ripetibili.
 5 L’importo delle spese procedurali davanti alla commissione cantonale di ricorso è
 
 stabilito dal diritto cantonale.
 
-Capitolo 2: Ricorso a un’altra autorità cantonale
-Art. 145
-1 La decisione su ricorso può essere impugnata davanti a un’altra autorità cantonale,
-indipendente dall’amministrazione, qualora il diritto cantonale lo preveda.
-2 Gli articoli 140–144 si applicano per analogia.
+61
 
-57
-
-50
+52
 
 RS 172.021
 
 Imposta federale diretta – LF
 
 642.11
+
+Capitolo 2: Ricorso a un’altra autorità cantonale
+Art. 145
+1 La decisione su ricorso può essere impugnata davanti a un’altra autorità cantonale,
+
+indipendente dall’amministrazione, qualora il diritto cantonale lo preveda.
+2 Gli articoli 140–144 si applicano per analogia.
 
 Capitolo 3: Ricorso al Tribunale federale
 Art. 146
@@ -3224,8 +3363,7 @@ se vengono scoperti fatti rilevanti o mezzi di prova decisivi;
 b.
 
 se l’autorità giudicante non ha tenuto conto di fatti rilevanti o di mezzi di
-prova decisivi, che conosceva o doveva conoscere, oppure ha altrimenti
-violato principi essenziali della procedura;
+prova decisivi, che conosceva o doveva conoscere, oppure ha altrimenti violato principi essenziali della procedura;
 
 c.
 
@@ -3236,44 +3374,44 @@ se un crimine o un delitto ha influito sulla decisione o sulla sentenza.
 essere ragionevolmente pretesa, avrebbe potuto far valere già nel corso della procedura ordinaria il motivo di revisione invocato.
 3 La revisione delle sentenze del Tribunale federale è disciplinata dalla legge federa-
 
-le sull’organizzazione giudiziaria58.
+le sull’organizzazione giudiziaria62.
 Art. 148
 
 Termine
 
 La domanda di revisione dev’essere presentata entro 90 giorni dalla scoperta del
 motivo di revisione, ma al più tardi entro dieci anni dalla notificazione della decisione o della sentenza.
+62
+
+RS 173.110
+
+53
+
+642.11
 Art. 149
+
+Imposte
 
 Procedura e decisione
 
 1 La revisione compete all’autorità che ha emanato la decisione o sentenza.
-2 Se esiste un motivo di revisione, l’autorità annulla la decisione o la sentenza prece-
-
-dente e pronuncia di nuovo.
-
-58
-
-RS 173.110
-
-51
-
-642.11
-
-Imposte
-
+2 Se esiste un motivo di revisione, l’autorità annulla la decisione o la sentenza precedente e pronuncia di nuovo.
 3 La reiezione della domanda di revisione e la nuova decisione o sentenza possono
+
 essere impugnate con gli stessi rimedi giuridici ammessi contro la decisione o sentenza anteriore.
 4 Per il resto, sono applicabili le prescrizioni della procedura vigenti per la decisione
+
 o sentenza anteriore.
 
 Capitolo 2: Rettificazione degli errori di calcolo e di scrittura
 Art. 150
-1 Gli errori di calcolo e di scrittura contenuti in decisioni e sentenze cresciute in giudicato possono essere rettificati, su richiesta o d’ufficio, dall’autorità a cui sono
-sfuggiti, entro cinque anni dalla notificazione.
-2 La rettificazione di errori o la sua reiezione possono essere impugnate con gli stes-
+1 Gli errori di calcolo e di scrittura contenuti in decisioni e sentenze cresciute in giu-
 
-si rimedi giuridici ammessi contro la decisione o sentenza.
+dicato possono essere rettificati, su richiesta o d’ufficio, dall’autorità a cui sono
+sfuggiti, entro cinque anni dalla notificazione.
+2 La rettificazione di errori o la sua reiezione possono essere impugnate con gli stessi
+
+rimedi giuridici ammessi contro la decisione o sentenza.
 
 Capitolo 3: Ricupero d’imposta
 Art. 151
@@ -3289,7 +3427,7 @@ crimine o a un delitto contro l’autorità fiscale.
 
 insufficiente, se il contribuente ha presentato una dichiarazione completa e precisa
 del reddito, della sostanza e dell’utile netto e ha giustificato in modo adeguato il
-capitale proprio, e se l’autorità fiscale ha accettato la valutazione.59
+capitale proprio, e se l’autorità fiscale ha accettato la valutazione.63
 Art. 152
 
 Perenzione
@@ -3298,23 +3436,25 @@ Perenzione
 
 fine del periodo fiscale per il quale la tassazione è stata indebitamente omessa o per
 il quale la tassazione cresciuta in giudicato era incompleta.
-2 L’apertura del procedimento penale per sottrazione d’imposta o per delitto fiscale
-vale contemporaneamente come avvio della procedura di ricupero d’imposta.
-3 Il diritto di procedere al ricupero d’imposta decade dopo quindici anni dalla fine
-del periodo fiscale al quale si riferisce.
 
-59
+63
 
-52
+54
 
 Nuovo testo giusta il n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
 delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
 
 Imposta federale diretta – LF
 
-Art. 153
-
 642.11
+
+2 L’apertura del procedimento penale per sottrazione d’imposta o per delitto fiscale
+
+vale contemporaneamente come avvio della procedura di ricupero d’imposta.
+3 Il diritto di procedere al ricupero d’imposta decade dopo quindici anni dalla fine
+
+del periodo fiscale al quale si riferisce.
+Art. 153
 
 Procedura
 
@@ -3330,12 +3470,14 @@ Titolo settimo: Inventario
 Capitolo 1: Obbligo di allestire l’inventario
 Art. 154
 1 Entro due settimane dalla morte del contribuente dev’essere allestito un inventario
+
 ufficiale.
 2 L’inventario non è allestito se è presumibile che non esista alcuna sostanza.
 
 Capitolo 2: Oggetto
 Art. 155
 1 L’inventario comprende la sostanza del defunto, del coniuge non separato e dei
+
 figli minorenni che erano sottoposti alla sua autorità parentale, esistente il giorno del
 decesso.
 2 I fatti rilevanti per la tassazione sono accertati e annotati nell’inventario.
@@ -3349,7 +3491,14 @@ Provvedimenti conservativi
 
 possono disporne, prima dell’inventario, soltanto con il consenso dell’autorità incaricata dello stesso.
 2 Per garantire la sicurezza dell’inventario, l’autorità incaricata del medesimo può
+
 ordinare l’apposizione immediata dei sigilli.
+
+55
+
+642.11
+
+Imposte
 
 Art. 157
 
@@ -3361,12 +3510,6 @@ cutori testamentari devono:
 a.
 
 fornire informazioni veritiere su tutte le circostanze che possono essere rilevanti per l’accertamento degli elementi imponibili del defunto;
-
-53
-
-642.11
-
-Imposte
 
 b.
 
@@ -3381,11 +3524,13 @@ permettere l’accesso a tutti i locali e mobili di cui disponeva il defunto.
 
 defunto ovvero custodivano o amministravano suoi beni, devono parimenti permettere l’accesso ai loro locali e mobili.
 3 Gli eredi e i loro rappresentanti legali, gli amministratori della successione o gli
+
 esecutori testamentari che, dopo l’allestimento dell’inventario, apprendono l’esistenza di beni della successione non compresi in quest’ultimo, devono avvertirne entro
 dieci giorni l’autorità incaricata dell’inventario.
-4 All’allestimento dell’inventario devono assistere almeno un erede avente
-l’esercizio dei diritti civili e il rappresentante legale di eredi minorenni o interdetti.
+4 All’allestimento
 
+dell’inventario devono assistere almeno un erede avente
+l’esercizio dei diritti civili e il rappresentante legale di eredi minorenni o interdetti.
 Art. 158
 
 Obbligo d’informare e di rilasciare attestazioni
@@ -3403,30 +3548,34 @@ importanti.
 Capitolo 4: Autorità
 Art. 159
 1 Per l’allestimento dell’inventario e l’apposizione dei sigilli è competente l’autorità
-
 cantonale del luogo in cui il defunto aveva l’ultimo domicilio o l’ultima dimora
 fiscali o possedeva valori imponibili.
 2 Se l’allestimento dell’inventario è ordinato dall’autorità tutoria o dal giudice, una
+
 copia dev’essere trasmessa all’autorità incaricata dell’inventario. Questa autorità può
 riprendere l’inventario immutato o, se necessario, completarlo.
 3 Gli uffici di stato civile comunicano senza indugio ogni decesso all’autorità fiscale
 
 competente nell’ultimo luogo di domicilio o di dimora fiscali (art. 3) del defunto.
 
-Titolo ottavo: Riscossione e garanzia dell’imposta
-Capitolo 1: Cantone di riscossione
-Art. 160
-L’imposta è riscossa nel Cantone in cui è stata operata la tassazione.
-54
+56
 
 Imposta federale diretta – LF
 
 642.11
 
+Titolo ottavo: Riscossione e garanzia dell’imposta
+Capitolo 1: Cantone di riscossione
+Art. 160
+L’imposta è riscossa nel Cantone in cui è stata operata la tassazione.
+
 Capitolo 2: Scadenza
 Art. 161
-1 L’imposta scade, di regola, al termine fissato dal Dipartimento federale delle
+1 L’imposta
+
+scade, di regola, al termine fissato dal Dipartimento federale delle
 finanze (termine generale di scadenza). Può essere riscossa in singole rate.
+
 2 L’autorità fiscale può stabilire termini particolari di scadenza dell’imposta di contribuenti per i quali l’anno fiscale non coincide con l’anno civile (art. 79 cpv. 2).
 3 Con la notificazione della decisione di tassazione scadono:
 
@@ -3471,6 +3620,12 @@ alla morte del contribuente.
 calcolo provvisorio dell’imposta oppure se ha presentato un reclamo o un ricorso
 contro la tassazione.
 
+57
+
+642.11
+
+Imposte
+
 Capitolo 3: Riscossione dell’imposta
 Art. 162
 
@@ -3485,23 +3640,19 @@ memente alla tassazione definitiva.
 3 Se l’importo riscosso è insufficiente, è chiesta la differenza; le somme eccedenti
 
 sono restituite. Il Dipartimento federale delle finanze stabilisce in quale misura questi importi fruttano interessi.
-55
-
-642.11
-
 Art. 163
-
-Imposte
 
 Pagamento
 
 1 Le imposte devono essere pagate entro trenta giorni dalla scadenza. È fatta salva la
 
 riscossione rateale delle imposte (art. 161 cpv. 1).
-2 Il Dipartimento federale delle finanze fissa un interesse rimunerativo per i pagamenti eseguiti dal contribuente prima della scadenza.
-3 I Cantoni pubblicano ufficialmente i termini generali di scadenza e di pagamento,
-come anche gli uffici cantonali d’esazione.
+2 Il Dipartimento federale delle finanze fissa un interesse rimunerativo per i paga-
 
+menti eseguiti dal contribuente prima della scadenza.
+3 I Cantoni pubblicano ufficialmente i termini generali di scadenza e di pagamento,
+
+come anche gli uffici cantonali d’esazione.
 Art. 164
 
 Interesse di mora
@@ -3509,9 +3660,10 @@ Interesse di mora
 1 Il debitore dell’imposta deve pagare, per gli importi che non ha versato entro il
 
 termine stabilito, un interesse di mora fissato dal Dipartimento federale delle finanze.
-2 L’interesse decorre dopo trenta giorni dalla notificazione se il debitore dell’imposta, per motivi di cui non deve rispondere, non ha ancora ricevuto il conteggio al
-momento della scadenza.
+2 L’interesse decorre dopo trenta giorni dalla notificazione se il debitore dell’impo-
 
+sta, per motivi di cui non deve rispondere, non ha ancora ricevuto il conteggio al
+momento della scadenza.
 Art. 165
 
 Esecuzione forzata
@@ -3529,7 +3681,14 @@ una sentenza giudiziaria esecutiva.
 4 Non è necessario indicare i crediti d’imposta negli inventari pubblici, né insinuarli
 
 in caso di diffida pubblica ai creditori.
+
+58
+
+Imposta federale diretta – LF
+
 Art. 166
+
+642.11
 
 Facilitazioni di pagamento
 
@@ -3544,12 +3703,6 @@ di garanzie.
 3 Le facilitazioni di pagamento sono revocate se vengono a mancare i loro presup-
 
 posti o se non sono adempiute le condizioni cui sono vincolate.
-
-56
-
-Imposta federale diretta – LF
-
-642.11
 
 Capitolo 4: Condono dell’imposta
 Art. 167
@@ -3570,30 +3723,33 @@ Commissione federale di condono per l’imposta federale diretta (art. 102
 cpv. 4) statuisce definitivamente sulla domanda. Nel caso di somme non superiori
 all’importo stabilito dal Dipartimento federale delle finanze, decide definitivamente
 l’ufficio cantonale competente.
+
 4 La procedura di condono è gratuita. Al richiedente possono però essere addossate
+
 interamente o parzialmente le spese, se ha presentato una domanda manifestamente
 infondata.
 
 Capitolo 5: Restituzione dell’imposta
 Art. 168
-1 Il contribuente può chiedere la restituzione di un’imposta non dovuta o dovuta
+1 Il contribuente può chiedere la restituzione di un’imposta non dovuta o dovuta solo
 
-solo in parte, che egli ha pagato per errore.
-2 Gli importi restituiti più di trenta giorni dopo il loro versamento fruttano, dalla
+in parte, che egli ha pagato per errore.
+2 Gli importi restituiti più di trenta giorni dopo il loro versamento fruttano, dalla data
 
-data di versamento, un interesse al tasso stabilito dal Dipartimento federale delle
-finanze.
-3 La domanda di restituzione dev’essere presentata all’amministrazione cantonale
-dell’imposta federale diretta, entro cinque anni dalla fine dell’anno civile in cui è
-stato eseguito il versamento. Se l’amministrazione respinge la domanda, l’interessato può avvalersi dei rimedi giuridici ammessi contro una decisione di tassazione
-(art. 132). Il diritto alla restituzione si estingue dieci anni dopo la fine dell’anno del
-versamento.
+di versamento, un interesse al tasso stabilito dal Dipartimento federale delle finanze.
 
-57
+59
 
 642.11
 
 Imposte
+
+3 La domanda di restituzione dev’essere presentata all’amministrazione cantonale
+
+dell’imposta federale diretta, entro cinque anni dalla fine dell’anno civile in cui è
+stato eseguito il versamento. Se l’amministrazione respinge la domanda, l’interessato può avvalersi dei rimedi giuridici ammessi contro una decisione di tassazione
+(art. 132). Il diritto alla restituzione si estingue dieci anni dopo la fine dell’anno del
+versamento.
 
 Capitolo 6: Garanzie
 Art. 169
@@ -3607,6 +3763,7 @@ diretta può esigere in ogni momento, anche prima che l’imposta sia accertata 
 indicare l’importo da garantire ed è immediatamente esecutiva. Nella procedura
 d’esecuzione, esplica gli stessi effetti di una sentenza giudiziaria esecutiva.
 2 Le garanzie devono essere costituite in denaro, attraverso il deposito di titoli sicuri
+
 e negoziabili o mediante fideiussione bancaria.
 3 Il contribuente può impugnare la decisione di richiesta di garanzie con ricorso di
 
@@ -3619,10 +3776,10 @@ Sequestro
 
 1 La decisione di richiesta di garanzie è parificata al decreto di sequestro giusta l’ar-
 
-ticolo 274 della legge federale sull’esecuzione e sul fallimento60. Il sequestro è eseguito dal competente ufficio d’esecuzione.
+ticolo 274 della legge federale sull’esecuzione e sul fallimento64. Il sequestro è eseguito dal competente ufficio d’esecuzione.
 2 Non è ammessa l’opposizione al decreto di sequestro previsto nell’articolo 278
-della legge federale sulla esecuzione e sul fallimento.61
 
+della legge federale sulla esecuzione e sul fallimento.65
 Art. 171
 
 Cancellazione dal registro di commercio
@@ -3638,18 +3795,10 @@ Iscrizione nel registro fondiario
 1 Se una persona fisica o giuridica, assoggettata all’imposta unicamente a motivo di
 
 possesso fondiario (art. 4 cpv. 1 lett. c e 51 cpv. 1 lett. c), aliena un fondo situato in
-Svizzera, l’acquirente può essere iscritto come proprietario nel registro fondiario
-soltanto con il consenso scritto dell’amministrazione cantonale dell’imposta federale
-diretta.
-2 L’amministrazione cantonale dell’imposta federale diretta attesta all’alienante, per
-l’ufficiale del registro fondiario, il suo consenso all’iscrizione, se l’imposta relativa
-al possesso e all’alienazione del fondo è stata pagata o coperta da garanzia oppure se
-è stabilito che non è dovuta alcuna imposta o se l’alienante offre sufficiente garanzia
-che soddisferà i suoi obblighi fiscali.
-60
-61
+64
+65
 
-58
+60
 
 RS 281.1
 Nuovo testo giusta il n. 11 dell’all. alla LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -3659,9 +3808,17 @@ Imposta federale diretta – LF
 
 642.11
 
-3 Se l’amministrazione cantonale nega l’attestazione, può essere interposto ricorso
-alla commissione cantonale di ricorso in materia d’imposta.
+Svizzera, l’acquirente può essere iscritto come proprietario nel registro fondiario soltanto con il consenso scritto dell’amministrazione cantonale dell’imposta federale
+diretta.
+2 L’amministrazione cantonale dell’imposta federale diretta attesta all’alienante, per
 
+l’ufficiale del registro fondiario, il suo consenso all’iscrizione, se l’imposta relativa
+al possesso e all’alienazione del fondo è stata pagata o coperta da garanzia oppure se
+è stabilito che non è dovuta alcuna imposta o se l’alienante offre sufficiente garanzia
+che soddisferà i suoi obblighi fiscali.
+3 Se l’amministrazione cantonale nega l’attestazione, può essere interposto ricorso
+
+alla commissione cantonale di ricorso in materia d’imposta.
 Art. 173
 
 Costituzione di garanzie per l’imposta dovuta in caso
@@ -3698,6 +3855,12 @@ d’inventario,
 
 chi al massimo.
 
+61
+
+642.11
+
+Imposte
+
 Capitolo 2: Sottrazione d’imposta
 Art. 175
 
@@ -3711,26 +3874,21 @@ chiunque, se obbligato a trattenere un’imposta alla fonte, intenzionalmente o 
 negligenza non la trattiene o la trattiene in misura insufficiente,
 chiunque, intenzionalmente o per negligenza, ottiene una restituzione illecita d’imposta o un condono ingiustificato,
 è punito con la multa.
+2 La multa equivale di regola all’importo dell’imposta sottratta. In caso di colpa
 
-59
-
-642.11
-
-Imposte
-
-2 La multa equivale di regola all’importo dell’imposta sottratta. In caso di colpa lieve, può essere ridotta a un terzo e, in caso di colpa grave, aumentata sino al triplo
+lieve, può essere ridotta a un terzo e, in caso di colpa grave, aumentata sino al triplo
 dell’imposta sottratta.
 3 Se il contribuente denuncia spontaneamente la sottrazione prima che essa sia nota
-all’autorità fiscale, la multa è ridotta a un quinto dell’imposta sottratta.
 
+all’autorità fiscale, la multa è ridotta a un quinto dell’imposta sottratta.
 Art. 176
 
 Tentativo di sottrazione
 
 1 Chiunque tenta di sottrarre un’imposta è punito con la multa.
 2 La multa è pari a due terzi della multa inflitta nel caso di sottrazione intenzionale e
-
 consumata d’imposta.
+
 Art. 177
 
 Istigazione, complicità, concorso
@@ -3741,8 +3899,8 @@ oppure, come rappresentante del contribuente, la attua o vi partecipa, è punito
 multa indipendentemente dalla punibilità del contribuente e risponde solidalmente
 per il pagamento dell’imposta sottratta.
 2 La multa è di 10 000 franchi al massimo e, in casi gravi o di recidiva, di 50 000
-
 franchi al massimo.
+
 Art. 178
 
 Dissimulazione o distrazione di valori successori nella procedura
@@ -3755,11 +3913,18 @@ procedura d’inventario, nell’intento di sottrarli all’inventario,
 chiunque istiga a un tale atto o vi presta aiuto,
 è punito con la multa.
 2 La multa è di 10 000 franchi al massimo e, in casi gravi o di recidiva, di 50 000
-
 franchi al massimo.
-3 È parimenti punibile il tentativo di dissimulazione o di distrazione di beni successori. La pena può essere più mite che in caso di infrazione consumata.
+3 È parimenti punibile il tentativo di dissimulazione o di distrazione di beni succes-
+
+sori. La pena può essere più mite che in caso di infrazione consumata.
+
+62
+
+Imposta federale diretta – LF
 
 Art. 179
+
+642.11
 
 Responsabilità degli eredi
 
@@ -3769,17 +3934,11 @@ solidalmente e indipendentemente dalla loro colpa del pagamento delle multe infl
 con decisione passata in giudicato fino a concorrenza della loro quota ereditaria,
 anticipi compresi.
 2 Se, alla morte del contribuente, il procedimento per sottrazione d’imposta non è
+
 ancora stato concluso con decisione passata in giudicato od è stato avviato soltanto
 dopo, la multa non è riscossa in quanto gli eredi non abbiano colpa della tassazione
 inesatta ed abbiano fatto quanto ragionevolmente possibile per accertare la sottrazione.
-
-60
-
-Imposta federale diretta – LF
-
 Art. 180
-
-642.11
 
 Responsabilità dei coniugi in caso di sottrazione
 
@@ -3798,6 +3957,7 @@ Art. 181
 
 zione d’imposta sono stati commessi a favore di una persona giuridica, è punita quest’ultima.
 2 L’articolo 177 è applicabile per analogia alla persona giuridica che, nell’esercizio
+
 della sua attività, ha istigato, prestato aiuto o partecipato alla sottrazione commessa
 da un terzo.
 3 Sono salve le pene inflitte agli organi o ai rappresentanti della persona giuridica
@@ -3815,14 +3975,22 @@ In generale
 1 L’autorità, terminata l’istruttoria, emana una decisione penale o un decreto d’ab-
 
 bandono, che sono notificati per scritto all’interessato.
+
+63
+
+642.11
+
+Imposte
+
 2 Le decisioni penali della commissione cantonale di ricorso possono essere impu-
 
 gnate solo con ricorso di diritto amministrativo al Tribunale federale.
 3 Sono applicabili per analogia le prescrizioni sui principi procedurali, sulla proce-
 
 dura di tassazione e sulla procedura di ricorso.
-4 Il Cantone designa i servizi incaricati del procedimento in caso di sottrazione d’imposta e di violazioni degli obblighi procedurali.
+4 Il Cantone designa i servizi incaricati del procedimento in caso di sottrazione d’im-
 
+posta e di violazioni degli obblighi procedurali.
 Art. 183
 
 In caso di sottrazione d’imposta
@@ -3831,24 +3999,26 @@ In caso di sottrazione d’imposta
 
 scritto all’interessato. A quest’ultimo è offerta la possibilità di esprimersi riguardo
 alle imputazioni.
+2 L’Amministrazione
 
-61
+federale delle contribuzioni può chiedere il perseguimento
+della sottrazione d’imposta. L’articolo 258 della legge federale sulla procedura penale66 è applicabile per analogia.
 
-642.11
+3 La decisione penale o il decreto d’abbandono dell’autorità cantonale sono notificati
 
-Imposte
-
-2 L’Amministrazione federale delle contribuzioni può chiedere il perseguimento
-della sottrazione d’imposta. L’articolo 258 della legge federale sulla procedura
-penale62 è applicabile per analogia.
-3 La decisione penale o il decreto d’abbandono dell’autorità cantonale sono notificati anche all’Amministrazione federale delle contribuzioni se essa ha chiesto il procedimento o vi ha partecipato.
+anche all’Amministrazione federale delle contribuzioni se essa ha chiesto il procedimento o vi ha partecipato.
 4 Le spese di provvedimenti speciali d’inchiesta (esame di libri, perizie ecc.) sono di
+
 regola addossate alla persona punita per sottrazione d’imposta; possono esserle
 addossate anche nel caso di sospensione dell’inchiesta, se essa ha cagionato il procedimento penale con un comportamento colpevole oppure se ha reso difficile o rallentato lo svolgimento dell’inchiesta.
 
 Capitolo 5: Prescrizione dell’azione penale
 Art. 184
 1 L’azione penale si prescrive:
+
+66
+
+64
 
 a.
 
@@ -3859,9 +4029,17 @@ oppure è stato commesso il tentativo di sottrazione;
 b.
 
 nel caso di sottrazione consumata d’imposta, in dieci anni dalla fine del
-periodo fiscale per il quale il contribuente non è stato tassato o è stato tassato insufficientemente oppure per il quale la ritenuta d’imposta alla fonte
-non è stata effettuata conformemente alla legge, ovvero in dieci anni a contare dalla fine dell’anno civile nel corso del quale sono stati ottenuti una
-restituzione indebita d’imposta o un condono ingiustificato d’imposta oppure sono stati dissimulati o distratti beni nella procedura d’inventario.
+periodo fiscale per il quale il contribuente non è stato tassato o è stato tassato
+insufficientemente oppure per il quale la ritenuta d’imposta alla fonte non è
+stata effettuata conformemente alla legge, ovvero in dieci anni a contare dalla fine dell’anno civile nel corso del quale sono stati ottenuti una restituzione
+indebita d’imposta o un condono ingiustificato d’imposta oppure sono stati
+dissimulati o distratti beni nella procedura d’inventario.
+
+RS 312.0
+
+Imposta federale diretta – LF
+
+642.11
 
 2 La prescrizione è interrotta da ogni atto del procedimento penale nei confronti del
 
@@ -3873,18 +4051,9 @@ della metà della sua durata iniziale.
 Capitolo 6: Riscossione e prescrizione delle multe e delle spese
 Art. 185
 1 Le multe e le spese stabilite nella procedura fiscale penale sono riscosse secondo
+
 gli articoli 160 e 163–172.
 2 La prescrizione è retta dall’articolo 121.
-
-62
-
-62
-
-RS 312.0
-
-Imposta federale diretta – LF
-
-642.11
 
 Titolo secondo: Delitti fiscali
 Art. 186
@@ -3893,9 +4062,7 @@ Frode fiscale
 
 1 Chiunque, per commettere una sottrazione d’imposta a’ sensi degli articoli 175–
 
-177, fa uso, a scopo d’inganno, di documenti falsi, alterati o contenutisticamente
-inesatti, quali libri contabili, bilanci, conti economici o certificati di salario e altre
-attestazioni di terzi, è punito con la detenzione o con la multa sino a 30 000 franchi.
+177, fa uso, a scopo d’inganno, di documenti falsi, alterati o contenutisticamente inesatti, quali libri contabili, bilanci, conti economici o certificati di salario e altre attestazioni di terzi, è punito con la detenzione o con la multa sino a 30 000 franchi.
 2 È salva la pena per sottrazione d’imposta.
 
 Art. 187
@@ -3916,12 +4083,24 @@ competente per il perseguimento del delitto fiscale cantonale. Questa autorità 
 2 La procedura è retta dalle norme del diritto processuale cantonale.
 3 Se l’autore è condannato a una pena privativa della libertà per il reato fiscale can-
 
-tonale, il reato commesso in materia d’imposta federale diretta è punito con una
-pena complementare privativa della libertà; la sentenza cantonale di ultima istanza
-può essere oggetto di ricorso per cassazione secondo l’articolo 268 della legge federale sulla procedura penale.63
-4 L’Amministrazione federale delle contribuzioni può chiedere l’apertura di un procedimento penale. È applicabile l’articolo 258 della legge federale sulla procedura
-penale.
+tonale, il reato commesso in materia d’imposta federale diretta è punito con una pena
+complementare privativa della libertà; la sentenza cantonale di ultima istanza può
+essere oggetto di ricorso per cassazione secondo l’articolo 268 della legge federale
+sulla procedura penale.67
+67
 
+RS 312.0
+
+65
+
+642.11
+
+Imposte
+
+4 L’Amministrazione federale delle contribuzioni può chiedere l’apertura di un pro-
+
+cedimento penale. È applicabile l’articolo 258 della legge federale sulla procedura
+penale.
 Art. 189
 
 Prescrizione dell’azione penale
@@ -3934,16 +4113,6 @@ tuosa.
 l’autore, dell’istigatore o del complice. L’interruzione è opponibile a ciascuna di
 queste persone. Un nuovo termine decorre a contare da ogni interruzione, ma la prescrizione non può protrarsi complessivamente per più di cinque anni.
 
-63
-
-RS 312.0
-
-63
-
-642.11
-
-Imposte
-
 Titolo terzo:
 Provvedimenti speciali d’inchiesta dell’Amministrazione federale
 delle contribuzioni
@@ -3955,15 +4124,15 @@ Presupposti
 
 federale delle contribuzioni a svolgere un’inchiesta in collaborazione con le amministrazioni cantonali delle contribuzioni, se esistono sospetti giustificati di gravi infrazioni fiscali, d’assistenza o d’istigazione a tali atti.
 2 Sono considerate gravi infrazioni fiscali in particolare la sottrazione continuata di
-importanti somme d’imposta (art. 175 e 176) e i delitti fiscali (art. 186 e 187).
 
+importanti somme d’imposta (art. 175 e 176) e i delitti fiscali (art. 186 e 187).
 Art. 191
 
 Procedura contro gli autori, i complici e gli istigatori
 
 1 La procedura contro gli autori, i complici e gli istigatori è retta dagli articoli 19–50
 
-della legge federale sul diritto penale amministrativo64. È escluso il fermo dell’autore secondo l’articolo 19 capoverso 3 della legge federale sul diritto penale amministrativo.
+della legge federale sul diritto penale amministrativo68. È escluso il fermo dell’autore secondo l’articolo 19 capoverso 3 della legge federale sul diritto penale amministrativo.
 2 All’obbligo d’informare si applica per analogia l’articolo 126 capoverso 2.
 
 Art. 192
@@ -3972,37 +4141,35 @@ Provvedimenti d’inchiesta contro i terzi non implicati
 nella procedura
 
 1 I provvedimenti di inchiesta contro i terzi non implicati nella procedura sono retti
-dagli articoli 19–50 della legge federale sul diritto penale amministrativo65. È escluso il fermo dell’autore secondo l’articolo 19 capoverso 3 della legge federale sul
+
+dagli articoli 19–50 della legge federale sul diritto penale amministrativo69. È escluso il fermo dell’autore secondo l’articolo 19 capoverso 3 della legge federale sul
 diritto penale amministrativo.
+
+68
+69
+
+66
+
+RS 313.0
+RS 313.0
+
+Imposta federale diretta – LF
+
+642.11
+
 2 Sono salvi gli articoli 127–129 concernenti l’obbligo dei terzi di rilasciare attesta-
 
 zioni, informazioni e comunicazioni. L’Amministrazione federale delle contribuzioni può punire la violazione di questi obblighi con una multa secondo l’articolo 174.
 La multa dev’essere comminata.
 3 Le persone interrogate come testimoni secondo gli articoli 41 e 42 della legge
+
 federale sul diritto penale amministrativo possono essere invitate a produrre documenti e altri oggetti in loro possesso, atti a chiarire i fatti. Se un testimone ne rifiuta
 la consegna, pur non esistendo uno dei motivi giustificanti il rifiuto di deporre di cui
-agli articoli 75, 77 e 79 della legge federale sulla procedura penale66, l’autorità
+agli articoli 75, 77 e 79 della legge federale sulla procedura penale70, l’autorità
 fiscale lo avverte della comminatoria della pena prevista nell’articolo 292 del Codice
-penale svizzero67 e se del caso può deferirlo al giudice penale per disobbedienza a
+penale svizzero71 e se del caso può deferirlo al giudice penale per disobbedienza a
 una decisione dell’autorità.
-
-64
-65
-66
-67
-
-64
-
-RS 313.0
-RS 313.0
-RS 312.0
-RS 311.0
-
-Imposta federale diretta – LF
-
 Art. 193
-
-642.11
 
 Chiusura dell’inchiesta
 
@@ -4035,9 +4202,23 @@ Domanda di proseguire il procedimento
 una sottrazione d’imposta (art. 175 e 176), chiede all’Amministrazione cantonale
 competente per l’imposta federale diretta di avviare un procedimento per sottrazione
 d’imposta.
+
+70
+71
+
+RS 312.0
+RS 311.0
+
+67
+
+642.11
+
+Imposte
+
 2 L’Amministrazione federale delle contribuzioni, se conclude che è stato commesso
+
 un delitto fiscale, sporge denuncia all’autorità cantonale competente per il procedimento penale.
-3 Nei due casi, si applica l’articolo 258 della legge federale sulla procedura penale68
+3 Nei due casi, si applica l’articolo 258 della legge federale sulla procedura penale72
 
 Art. 195
 
@@ -4049,23 +4230,14 @@ Altre prescrizioni procedurali
 vedimenti speciali d’inchiesta, sottostanno all’obbligo della ricusazione secondo
 l’articolo 109.
 3 Le spese dei provvedimenti speciali d’inchiesta sono addossate secondo l’articolo
+
 183 capoverso 4.
 4 Eventuali indennità all’imputato o a terzi sono pagate secondo gli articoli 99 e 100
-della legge federale sul diritto penale amministrativo69.
+
+della legge federale sul diritto penale amministrativo73.
 5 Per le decisioni su reclamo secondo l’articolo 27 della legge federale sul diritto
 
 penale amministrativo è riscossa una tassa di 10 a 500 franchi.
-68
-69
-
-RS 312.0
-RS 313.0
-
-65
-
-642.11
-
-Imposte
 
 Parte settima: Ripartizione tra la Confederazione e i Cantoni
 Art. 196
@@ -4076,6 +4248,7 @@ Quota della Confederazione
 
 multe inflitte e incassate per sottrazione d’imposta o violazione di obblighi procedurali, come anche degli interessi riscossi.
 2 Versano la quota federale delle somme riscosse nel corso di un mese entro la fine
+
 del mese successivo.
 3 Compilano un conteggio annua delle imposte federale dirette riscosse alla fonte.
 
@@ -4087,11 +4260,25 @@ Ripartizione tra i Cantoni
 
 divieto della doppia imposizione, le imposte, le multe inflitte per sottrazione
 d’imposta o violazione di obblighi procedurali e gli interessi dovuti dai contribuente
-che hanno elementi imponibili in più Cantoni. Sono salve le disposizioni concernenti la perequazione finanziaria tra i Cantoni.
+che hanno elementi imponibili in più Cantoni. Sono salve le disposizioni concernenti
+la perequazione finanziaria tra i Cantoni.
 2 Se i Cantoni non possono accordarsi, decide il Tribunale federale come istanza
 
 unica, secondo la procedura di diritto amministrativo.
+
+72
+73
+
+68
+
+RS 312.0
+RS 313.0
+
+Imposta federale diretta – LF
+
 Art. 198
+
+642.11
 
 Spese dei Cantoni
 
@@ -4108,32 +4295,44 @@ Art. 200
 Per l’uso di documenti in un procedimento secondo la presente legge non è riscossa
 alcuna tassa di bollo cantonale.
 
-66
-
-Imposta federale diretta – LF
-
-642.11
-
 Titolo terzo: Diritto previgente: abrogazione e modificazione
 Art. 201
 
 Abrogazione del DIFD
 
-È abrogato il decreto del Consiglio federale del 9 dicembre 194070 concernente la
+È abrogato il decreto del Consiglio federale del 9 dicembre 194074 concernente la
 riscossione di un’imposta federale diretta.
 Art. 202
 
 Modificazione della LAM
 
-L’articolo 47 capoverso 2 della legge federale del 20 settembre 194971 sull’assicurazione militare non è applicabile alle rendite e alle prestazioni in capitale che hanno
+L’articolo 47 capoverso 2 della legge federale del 20 settembre 194975 sull’assicurazione militare non è applicabile alle rendite e alle prestazioni in capitale che hanno
 iniziato a decorrere o sono divenute esigibili dopo l’entrata in vigore della presente
 legge.
 Art. 203
 
 Modificazione della LAVS
 
-La legge federale del 30 dicembre 194672 sull’assicurazione per la vecchiaia e per i
+La legge federale del 30 dicembre 194676 sull’assicurazione per la vecchiaia e per i
 superstiti è modificata come segue:
+
+74
+
+75
+76
+
+[CS 6 358; RU 1950 1477 art. 1, 1951 40, 1954 1376 art. 1, 1958 412, 1971 946,
+1975 1213, 1977 2103, 1978 2066, 1982 144, 1984 584, 1985 1222, 1988 878,
+1992 1072].
+RS 833.1
+RS 831.10. Le modificazioni qui appresso sono inserite nella LF menzionata
+
+69
+
+642.11
+
+Imposte
+
 Art. 50 cpv. 1bis
 ...
 
@@ -4148,12 +4347,6 @@ professionale
 
 decorrenti o esigibili prima del 1° gennaio 1987 ovvero decorrenti o esigibili prima
 del 1° gennaio 2002 e fondate su un rapporto previdenziale già esistente il 31 dicembre 1986 sono imponibili come segue:
-
-70
-
-71
-72
-
 a.
 
 per i tre quinti, se le prestazioni (come conferimenti, contributi, premi) su
@@ -4170,28 +4363,16 @@ c.
 
 interamente, negli altri casi.
 
-[CS 6 358; RU 1950 1477 art. 1, 1951 40, 1954 1376 art. 1, 1958 412, 1971 946,
-1975 1213, 1977 2103, 1978 2066, 1982 144, 1984 584, 1985 1222, 1988 878,
-1992 1072].
-RS 833.1
-RS 831.10. Le modificazioni qui appresso sono inserite nella LF menzionata
+2 Alle prestazioni del contribuente ai sensi del capoverso 1 lettere a e b sono equipa-
 
-67
-
-642.11
-
-Imposte
-
-2 Alle prestazioni del contribuente ai sensi del capoverso 1 lettere a e b sono equiparate le prestazioni dei congiunti; lo stesso vale per le prestazioni di terzi se il contribuente ha acquisito la pretesa assicurativa per devoluzione ereditaria, legato o donazione.
-
+rate le prestazioni dei congiunti; lo stesso vale per le prestazioni di terzi se il contribuente ha acquisito la pretesa assicurativa per devoluzione ereditaria, legato o donazione.
 Art. 205
 
 Acquisto d’anni d’assicurazione
 
 I contributi dell’assicurato per l’acquisto di anni d’assicurazione sono deducibili se
-le prestazioni di vecchiaia decorrono o diventano esigibili dopo il 31 dicembre
-2001.
-Art. 205a73
+le prestazioni di vecchiaia decorrono o diventano esigibili dopo il 31 dicembre 2001.
+Art. 205a77
 
 Assicurazioni di capitali sciolte tramite premio unico concluse entro
 la fine del 1993
@@ -4201,69 +4382,79 @@ la fine del 1993
 concluse prima del 1° gennaio 1994 sono esenti da imposta per quanto, al momento
 del versamento, il rapporto contrattuale sia durato almeno cinque anni o l’assicurato
 abbia compiuto i 60 anni.
+
+77
+
+70
+
+Introdotto dal n. I del DF del 7 ott. 1994, in vigore dal 1° gen. 1995
+(RU 1995 1445; FF 1993 I 948).
+
+Imposta federale diretta – LF
+
+642.11
+
 2 Nel caso di assicurazioni di capitali secondo l’articolo 20 capoverso 1 lettera a
 
 concluse nel periodo tra il 1° gennaio 1994 e il 31 dicembre 1998, i proventi sono
 esenti d’imposta se al momento del pagamento il rapporto contrattuale dura da
-almeno cinque anni e se l’assicurato ha compiuto il 60° anno di età.74
+almeno cinque anni e se l’assicurato ha compiuto il 60° anno di età.78
 
 Capitolo 2: Persone giuridiche
 Art. 206
 
 Modificazione delle basi temporali
 
-1 L’imposta sull’utile netto delle persone giuridiche per il primo periodo fiscale
+1 L’imposta sull’utile netto delle persone giuridiche per il primo periodo fiscale dopo
 
-dopo l’entrata in vigore della presente legge è calcolata provvisoriamente giusta il
-vecchio e il nuovo diritto. Se l’importo secondo il nuovo diritto è maggiore, è
-dovuta l’imposta calcolata secondo questo diritto, altrimenti quella determinata
-secondo il vecchio diritto.
+l’entrata in vigore della presente legge è calcolata provvisoriamente giusta il vecchio
+e il nuovo diritto. Se l’importo secondo il nuovo diritto è maggiore, è dovuta l’imposta calcolata secondo questo diritto, altrimenti quella determinata secondo il vecchio diritto.
 2 I redditi straordinari realizzati nel corso degli esercizi chiusi durante gli anni civili
+
 n-2 e n-1 sono sottoposti a un’imposta speciale calcolata giusta l’articolo 68, purché
 non siano utilizzati per la copertura delle perdite di cui è autorizzata la deduzione.
 3 Per redditi straordinari s’intendono gli utili da capitali, le rivalutazioni contabili
 
 d’elementi patrimoniali, lo scioglimento di accantonamenti e l’omissione di ammortamenti e di accantonamenti giustificati dall’uso commerciale.
-
-73
-74
-
-68
-
-Introdotto dal n. I del DF del 7 ott. 1994, in vigore dal 1° gen. 1995 (RU 1995 1445;
-FF 1993 I 948).
-Nuovo testo giusta il n. I 5 della LF del 19 marzo 1999 sul programma di stabilizzazione
-1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-
-Imposta federale diretta – LF
-
-642.11
-
 4 Se l’esercizio commerciale si estende sugli anni civili n-1 e n, l’imposta per il
+
 periodo in n-1 viene calcolata secondo il vecchio diritto e computata sull’imposta
 corrispondente allo stesso periodo, determinata secondo la presente legge;
 l’eccedenza non è restituita.
-
 Art. 207
 
 Riduzione dell’imposta in caso di liquidazione di società
 immobiliare
 
 1 L’imposta sull’utile in capitale ottenuto da una società immobiliare costituita
-innanzi l’entrata in vigore della presente legge, all’atto del trasferimento di un
-immobile all’azionista, è ridotta del 75 per cento se la società viene sciolta.
-2 L’imposta sull’eccedenza di liquidazione ottenuta dall’azionista è ridotta nella
-stessa proporzione.
+innanzi l’entrata in vigore della presente legge, all’atto del trasferimento di un immobile all’azionista, è ridotta del 75 per cento se la società viene sciolta.
+2 L’imposta sull’eccedenza di liquidazione ottenuta dall’azionista è ridotta nella stes-
+
+sa proporzione.
 3 La liquidazione e la cancellazione della società immobiliare devono avvenire il più
 
-tardi il 31 dicembre 2003.75
+tardi il 31 dicembre 2003.79
 4 Se l’azionista acquisisce da una società immobiliare di azionisti inquilini, in pro-
 
 prietà per piani e contro cessione dei suoi diritti di partecipazione, la parte dell’immobile il cui uso è legato ai diritti ceduti, l’imposta sull’utile di capitale della società
 è ridotta del 75 per cento, qualora la società sia stata fondata prima del 1° gennaio
 1995. Inoltre, il trasferimento del fondo all’azionista deve essere iscritto nel registro
-fondiario il 31 dicembre 2003 al più tardi. A queste condizioni, l’imposta sul ricavato della liquidazione ottenuto dall’azionista è ridotta nella stessa proporzione.76
-Art. 207a77
+78
+79
+
+Nuovo testo giusta il n. I 5 della LF del 19 mar. 1999 sul programma di stabilizzazione
+1998, in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
+(RU 2000 324; FF 1999 4949).
+
+71
+
+642.11
+
+Imposte
+
+fondiario il 31 dicembre 2003 al più tardi. A queste condizioni, l’imposta sul ricavato della liquidazione ottenuto dall’azionista è ridotta nella stessa proporzione.80
+Art. 207a81
 
 Disposizione transitoria della modifica del 10 ottobre 1997
 
@@ -4283,23 +4474,6 @@ del medesimo gruppo una partecipazione che deteneva già prima del 1° gennaio
 1997 e la cui quota è pari almeno al 20 per cento del capitale azionario o del capitale
 sociale di un’altra società, la differenza tra il valore determinante per l’imposta
 sull’utile e il valore venale di tale partecipazione è aggiunta all’utile netto imponibile. In questo caso, le partecipazioni in causa sono considerate come acquisite
-75
-76
-77
-
-Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 324; FF 1999 4949).
-Introdotto dal n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000 (RU 2000 324;
-FF 1999 4949).
-Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-
-69
-
-642.11
-
-Imposte
-
 prima del 1° gennaio 1997. Simultaneamente, la società di capitali o la società
 cooperativa può costituire una riserva non imposta pari a questa differenza. Questa
 riserva è sciolta con incidenza fiscale se la partecipazione è alienata a un terzo estraneo al gruppo o se la società i cui diritti di partecipazione sono stati trasferiti aliena
@@ -4308,6 +4482,7 @@ la società cooperativa è tenuta ad allegare alla sua dichiarazione d’imposta
 delle partecipazioni oggetto di una riserva non imposta ai sensi del presente articolo.
 La riserva non imposta è sciolta senza incidenze fiscali il 31 dicembre 2006.
 4 Se l’esercizio commerciale termina dopo l’entrata in vigore della modifica della
+
 presente legge del 10 ottobre 1997, l’imposta sull’utile è calcolata secondo il nuovo
 diritto per detto esercizio commerciale.
 
@@ -4318,7 +4493,22 @@ Campo d’applicazione
 
 Le disposizioni del presente capitolo sono applicabili nei Cantoni che prelevano
 l’imposta dovuta dalle persone fisiche secondo l’articolo 41.
+
+80
+81
+
+72
+
+Introdotto dal n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
+(RU 2000 324; FF 1999 4949).
+Introdotto dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+
+Imposta federale diretta – LF
+
 Art. 209
+
+642.11
 
 Periodo fiscale, anno fiscale
 
@@ -4327,7 +4517,9 @@ Periodo fiscale, anno fiscale
 3 Se le condizioni d’assoggettamento sono realizzate unicamente per una parte del
 
 periodo fiscale, l’imposta è riscossa sui proventi conseguiti durante questa parte. Per
-i proventi periodici l’aliquota di imposta si determina in funzione del reddito calcolato su 12 mesi. I proventi non periodici sono assoggettati a un’imposta annua intera, ma non sono convertiti in un reddito annuo per la fissazione dell’aliquota. Rimane salvo l’articolo 38.
+i proventi periodici l’aliquota di imposta si determina in funzione del reddito calcolato su 12 mesi. I proventi non periodici sono assoggettati a un’imposta annua intera,
+ma non sono convertiti in un reddito annuo per la fissazione dell’aliquota. Rimane
+salvo l’articolo 38.
 Art. 210
 
 Determinazione del reddito
@@ -4335,10 +4527,12 @@ Determinazione del reddito
 1 Il reddito imponibile è determinato in base ai proventi percepiti durante il periodo
 
 fiscale.
-2 Il reddito da attività lucrativa indipendente è determinato in base al risultato dell’esercizio commerciale chiuso durante il periodo fiscale.
-3 I contribuenti che esercitano un’attività lucrativa indipendente devono procedere
-alla chiusura dei conti per ogni periodo fiscale.
+2 Il reddito da attività lucrativa indipendente è determinato in base al risultato del-
 
+l’esercizio commerciale chiuso durante il periodo fiscale.
+3 I contribuenti che esercitano un’attività lucrativa indipendente devono procedere
+
+alla chiusura dei conti per ogni periodo fiscale.
 Art. 211
 
 Deduzione delle perdite
@@ -4346,14 +4540,7 @@ Deduzione delle perdite
 Le perdite dei sette esercizi precedenti il periodo fiscale (art. 209) possono essere
 dedotte, a condizione che non se ne sia potuto tener conto al momento del calcolo
 del reddito imponibile di tali anni.
-
-70
-
-Imposta federale diretta – LF
-
-Art. 21278
-
-642.11
+Art. 21282
 
 Deduzioni generali
 
@@ -4375,6 +4562,19 @@ Queste somme sono aumentate della metà per i contribuenti che non versano contr
 Tali somme sono aumentate di 600 franchi per ogni figlio o persona bisognosa per
 cui il contribuente può far valere la deduzione prevista dall’articolo 213 capoverso 1
 lettere a o b.
+
+82
+
+Per i cpv. 1 e 2, vedi anche l’art. 6 dell’O del 4 mar. 1996 sulla compensazione degli
+effetti della progressione a freddo per le persone fisiche in materia di imposta federale
+diretta(RS 642.119.2).
+
+73
+
+642.11
+
+Imposte
+
 2 Se i coniugi vivono in comunione domestica vengono dedotti 5900 franchi dal
 
 reddito lavorativo che uno dei coniugi consegue indipendentemente dalla professione, dal commercio o dall’impresa dell’altro; la stessa deduzione è concessa quando uno dei due coniugi collabora in modo determinante alla professione, al commercio o all’impresa dell’altro.
@@ -4393,34 +4593,17 @@ contribuente provvede, 4700 franchi;
 
 b.
 
-per ogni persona totalmente o parzialmente incapace d’esercitare attività
-lucrativa, al cui sostentamento il contribuente provvede, sempre che l’aiuto
+per ogni persona totalmente o parzialmente incapace d’esercitare attività lucrativa, al cui sostentamento il contribuente provvede, sempre che l’aiuto
 uguagli almeno l’importo della deduzione, 4700 franchi; questa deduzione
-non è accordata per la moglie e per i figli per i quali è già accordata la deduzione giusta la lettera a.79
+non è accordata per la moglie e per i figli per i quali è già accordata la deduzione giusta la lettera a.83
 
-2 Le deduzioni sociali sono stabilite secondo la situazione alla fine del periodo fiscale (art. 209) o dell’assoggettamento.
+2 Le deduzioni sociali sono stabilite secondo la situazione alla fine del periodo fisca-
+
+le (art. 209) o dell’assoggettamento.
 3 In caso d’assoggettamento parziale, le deduzioni sociali sono accordate proporzio-
 
 nalmente.
-
-78
-
-79
-
-Per i cpv. 1 e 2, vedi anche l’art. 6 dell’O del 4 mar. 1996 sulla compensazione degli
-effetti della progressione a freddo per le persone fisiche in materia di imposta federale
-diretta(RS 642.119.2).
-Vedi anche l’art. 7 dell’O del 4 mar. 1996 sulla compensazione degli effetti della
-progressione a freddo per le persone fisiche in materia di imposta federale diretta
-(RS 642.119.2).
-
-71
-
-642.11
-
-Imposte
-
-Art. 214 80
+Art. 214 84
 
 Tariffe
 
@@ -4432,11 +4615,12 @@ L’imposta per un anno fiscale è:
 –
 –
 –
-–
-–
-–
-–
-–
+
+83
+
+84
+
+74
 
 fino a
 e, per
@@ -4450,15 +4634,6 @@ fino a
 e, per
 fino a
 e, per
-fino a
-e, per
-fino a
-e, per
-fino a
-e, per
-fino a
-e, per
-fino a
 fino a
 e, per
 
@@ -4476,15 +4651,6 @@ e, per
 100 franchi di reddito, in più
 57 200 franchi di reddito,
 100 franchi di reddito, in più
-75 800 franchi di reddito,
-100 franchi di reddito, in più
-98 500 franchi di reddito,
-100 franchi di reddito, in più
-128 800 franchi di reddito,
-100 franchi di reddito, in più
-552 700 franchi di reddito,
-552 800 franchi di reddito,
-100 franchi di reddito, in più
 
 0 franchi
 0,77 franchi
@@ -4500,6 +4666,43 @@ e, per
 6,60 franchi in più
 2 274,45 franchi
 8,80 franchi in più
+
+Vedi anche l’art. 7 dell’O del 4 mar. 1996 sulla compensazione degli effetti della
+progressione a freddo per le persone fisiche in materia di imposta federale diretta
+(RS 642.119.2).
+Vedi anche l’art. 5 dell’O del 4 mar. 1996 sulla compensazione degli effetti della
+progressione a freddo per le persone fisiche in materia di imposta federale diretta
+(RS 642.119.2).
+
+Imposta federale diretta – LF
+
+–
+–
+–
+–
+–
+
+fino a
+e, per
+fino a
+e, per
+fino a
+e, per
+fino a
+fino a
+e, per
+
+75 800 franchi di reddito,
+100 franchi di reddito, in più
+98 500 franchi di reddito,
+100 franchi di reddito, in più
+128 800 franchi di reddito,
+100 franchi di reddito, in più
+552 700 franchi di reddito,
+552 800 franchi di reddito,
+100 franchi di reddito, in più
+
+642.11
 4 272,05 franchi
 11,00 franchi in più
 7 605,05 franchi
@@ -4520,10 +4723,15 @@ essenziale, l’imposta annua ammonta:
 –
 –
 –
-
-80
-
-72
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 fino a
 e, per
@@ -4563,24 +4771,6 @@ e, per
 5,–– franchi in più
 1 564,–– franchi
 6,–– franchi in più
-
-Vedi anche l’art. 5 dell’O del 4 mar. 1996 sulla compensazione degli effetti della
-progressione a freddo per le persone fisiche in materia di imposta federale diretta
-(RS 642.119.2).
-
-642.11
-
-Imposta federale diretta – LF
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
 fino a
 e, per
@@ -4638,19 +4828,25 @@ e, per
 
 3 L’imposta annua inferiore a 25 franchi non è riscossa.
 
+75
+
+642.11
 Art. 215
+
+Imposte
 
 Compensazione degli effetti della progressione a freddo
 
 1 Gli effetti della progressione a freddo sull’imposta gravante il reddito delle persone
 
 fisiche sono compensati integralmente mediante pari adeguamento delle tariffe e
-delle deduzioni in franchi attuate sul reddito. Le somme devono essere arrotondate
-ai 100 franchi superiori o inferiori.
+delle deduzioni in franchi attuate sul reddito. Le somme devono essere arrotondate ai
+100 franchi superiori o inferiori.
 2 Il Consiglio federale decide l’adeguamento quando l’indice nazionale dei prezzi al
+
 consumo è aumentato del 7 per cento dall’entrata in vigore della presente legge o
 dall’ultimo adeguamento. È determinante l’indice stabilito un anno prima dell’inizio
-del periodo fiscale.81
+del periodo fiscale.85
 3 Il Consiglio federale informa l’Assemblea federale dell’adeguamento deciso.
 
 Art. 216
@@ -4663,25 +4859,14 @@ che, alla fine del periodo fiscale o dell’assoggettamento fiscale, hanno domic
 fiscale in Svizzera o, in mancanza del medesimo, hanno dimora fiscale nel Cantone.
 Rimangono salvi gli articoli 3 capoverso 5 e 107.
 2 I figli soggetti all’autorità parentale sono assoggettati all’imposta sul reddito da
+
 attività lucrativa (art. 9 cpv. 2) nel Cantone nel quale, alla fine del periodo fiscale o
 dell’assoggettamento fiscale, sono assoggettati per tale reddito sulla base del diritto
 federale relativo al divieto della doppia imposizione intercantonale.
+3 Le autorità cantonali riscuotono l’imposta federale diretta presso le persone giuri-
 
-81
-
-Nuovo testo del per. giusta il n. I 1 della LF del 15 dic. 2000 sul coordinamento e la
-semplificazione delle procedure di imposizione delle imposte dirette nei rapporti
-intercantonali (RU 2001 1050; FF 2000 3390).
-
-73
-
-642.11
-
-Imposte
-
-3 Le autorità cantonali riscuotono l’imposta federale diretta presso le persone giuridiche che, alla fine del periodo fiscale o dell’assoggettamento fiscale, hanno sede o
+diche che, alla fine del periodo fiscale o dell’assoggettamento fiscale, hanno sede o
 amministrazione effettiva nel Cantone.
-
 Art. 217
 
 Appartenenza territoriale in caso di appartenenza economica
@@ -4690,10 +4875,10 @@ Appartenenza territoriale in caso di appartenenza economica
 
 Cantone nel quale le condizioni di cui all’articolo 4 sono rispettate alla fine del
 periodo fiscale (art. 209) o dell’assoggettamento fiscale. Rimane salvo l’articolo 107.
-2 Se le condizioni di cui all’articolo 4 si verificano in più Cantoni, l’imposta è
-riscossa dal Cantone in cui si trovano gli elementi imponibili più importanti.
+2 Se le condizioni di cui all’articolo 4 si verificano in più Cantoni, l’imposta è riscos-
 
-Art. 21882
+sa dal Cantone in cui si trovano gli elementi imponibili più importanti.
+Art. 21886
 
 Cambiamento delle basi temporali
 
@@ -4701,15 +4886,34 @@ Cambiamento delle basi temporali
 
 cambiamento delle basi temporali secondo l’articolo 41 viene assoggettato secondo
 il nuovo diritto.
+
+85
+
+86
+
+76
+
+Nuovo testo del per. giusta il n. I 1 della LF del 15 dic. 2000 sul coordinamento e la
+semplificazione delle procedure di imposizione delle imposte dirette nei rapporti intercantonali (RU 2001 1050; FF 2000 3390).
+Nuovo testo giusta la LF del 9 ott. 1998, in vigore dal 1° gen. 1999
+(RU 1999 1308; FF 1998 3901 3923).
+
+Imposta federale diretta – LF
+
+642.11
+
 2 I proventi straordinari conseguiti negli anni n-1 e n-2 o in un esercizio che si è
 
 concluso in uno di questi anni soggiacciono per l’anno fiscale in cui sono stati realizzati a un’imposta annua intera all’aliquota applicabile unicamente per questi proventi; sono fatti salvi gli articoli 37 e 38. Le deduzioni sociali secondo l’articolo 35
 non sono accordate. Le spese in relazione diretta con il conseguimento dei proventi
 straordinari possono essere dedotte.
-3 Per proventi straordinari s’intendono segnatamente le prestazioni in capitale, i redditi aperiodici della sostanza, i proventi da lotterie nonché, in applicazione analogica
-dell’articolo 206 capoverso 3, i proventi straordinari di un’attività lucrativa indipendente.
-4 Le spese straordinarie sostenute mediamente negli anni n-1 e n-2 sono pure deducibili. Il Cantone cui compete la tassazione decide se la deduzione è ammessa:
+3 Per proventi straordinari s’intendono segnatamente le prestazioni in capitale, i red-
 
+diti aperiodici della sostanza, i proventi da lotterie nonché, in applicazione analogica
+dell’articolo 206 capoverso 3, i proventi straordinari di un’attività lucrativa indipendente.
+4 Le spese straordinarie sostenute mediamente negli anni n-1 e n-2 sono pure dedu-
+
+cibili. Il Cantone cui compete la tassazione decide se la deduzione è ammessa:
 a.
 
 dal reddito imponibile su cui si basa il periodo fiscale n-1/n-2; le tassazioni
@@ -4720,10 +4924,6 @@ b.
 dal reddito imponibile su cui si basano i periodi fiscali n e n+1.
 
 5 Per spese straordinarie s’intendono:
-
-82
-
-74
 
 a.
 
@@ -4738,20 +4938,13 @@ c.
 
 le spese per malattia, infortunio, invalidità, perfezionamento e riqualificazione professionale, sempre che queste superino le spese già considerate.
 
-Nuovo testo giusta la LF del 9 ott. 1998, in vigore dal 1° gen. 1999 (RU 1999 1308;
-FF 1998 3901 3923).
-
-Imposta federale diretta – LF
-
-642.11
-
 6 Le autorità fiscali cantonali determinano il reddito proveniente da attività lucrativa
 
 indipendente per gli anni n-1 e n-2 conformemente all’articolo 9 capoverso 2
-LAVS83 e annunciano tale reddito alle casse di compensazione.
-7 In caso di cambiamento secondo l’articolo 41, i capoversi 1-6 si applicano la prima
-volta il 1° gennaio 1999.
+LAVS87 e annunciano tale reddito alle casse di compensazione.
+7 In caso di cambiamento secondo l’articolo 41, i capoversi 1–6 si applicano la prima
 
+volta il 1° gennaio 1999.
 Art. 219
 
 Unificazione delle basi temporali
@@ -4769,6 +4962,17 @@ previste agli articoli 209–218. Regola in particolare i problemi che si pongon
 relazioni fra i Cantoni che calcolano le basi temporali secondo regolamenti diversi
 (cambiamento di domicilio, lavoratori indipendenti con stabilimenti d’impresa in più
 Cantoni e altri casi simili).
+
+87
+
+RS 831.10
+
+77
+
+642.11
+
+Imposte
+
 2 Il Consiglio federale provvede affinché, indipendentemente dal sistema di calcolo
 
 delle basi temporali, l’imposizione fiscale sia equilibrata fra i Cantoni. A questo
@@ -4778,27 +4982,17 @@ Titolo quinto: Referendum e entrata in vigore
 Art. 221
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
-3 La presente legge decade contestualmente all’abrogazione del
-
-suo fondamento
+3 La presente legge decade contestualmente all’abrogazione del suo fondamento
 
 costituzionale.
-Art. 22284
-Data dell’entrata in vigore: 1° gennaio 199585
+Art. 22288
+Data dell’entrata in vigore: 1° gennaio 199589
 
-83
-84
-85
+88
+89
 
-RS 831.10
+78
+
 Abrogato dal n. I 1 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
 imprese (RU 1998 669; FF 1997 II 963).
 DCF del 3 giu. 1991 (RU 1991 1253).
-
-75
-
-642.11
-
-76
-
-Imposte
