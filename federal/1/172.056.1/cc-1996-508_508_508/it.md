@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20030101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli acquisti pubblici
 
 172.056.1
 
-del 16 dicembre 1994 (Stato 24 dicembre 2002)
+del 16 dicembre 1994 (Stato 11 gennaio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -61,9 +61,6 @@ c.
 
 i Politecnici federali ed i loro istituti di ricerca;
 
-d.4 i servizi postali e automobilistici della Posta svizzera, sempre che non esercitino attività in concorrenza con terzi non soggetti all’Accordo GATT. I
-servizi automobilistici della Posta svizzera sottostanno alla presente legge
-
 RU 1996 508
 1
 [CS 1 3]. Vedi ora l’art. 164 cpv. 1 lett. g della Cost. federale del 18 apr. 1999 (RS 101).
@@ -71,16 +68,15 @@ RU 1996 508
 RS 0.632.231.422
 3
 FF 1994 IV 923
-4
-Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del 30 apr.
-1997, in vigore dal 1° gen. 1998 (RS 783.1).
 
 1
 
 172.056.1
 
-Regolamenti per l’amministrazione
+Regolamenti per l'amministrazione
 
+d.4 i servizi postali e automobilistici della Posta svizzera, sempre che non esercitino attività in concorrenza con terzi non soggetti all’Accordo GATT. I
+servizi automobilistici della Posta svizzera sottostanno alla presente legge
 solo per commesse da essi appaltate per esercitare in Svizzera la loro attività
 nel settore del trasporto passeggeri.
 2 Il Consiglio federale designa le organizzazioni di diritto pubblico e privato che
@@ -121,9 +117,16 @@ speciale procedura;
 e.
 
 all’acquisto di armi, munizioni o materiale bellico nonché alla costruzione di
-infrastrutture belliche e di comando nell’ambito della difesa integrata e dell’esercito.
+infrastrutture belliche e di comando nell’ambito della difesa integrata e
+dell’esercito.
 
-2 Nell’assegnazione delle commesse, il committente non è tenuto a seguire le disposizioni della presente legge se:
+2 Nell’assegnazione delle commesse, il committente non è tenuto a seguire le dispo-
+
+sizioni della presente legge se:
+
+4
+
+2
 
 a.
 
@@ -138,14 +141,18 @@ c.
 
 sono lesi preesistenti diritti di protezione in materia di proprietà intellettuale.
 
+Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del
+30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+
+172.056.1
+
+Acquisti pubblici
+
 Art. 4
 
 Offerenti esteri
 
 La presente legge è applicabile alle offerte di persone di:
-
-2
-
 a.
 
 Stati Parte all’Accordo GATT, sempre che questi Stati garantiscano la reciprocità;
@@ -155,10 +162,6 @@ b.
 altri Stati, sempre che la Svizzera abbia contratto con tali Stati impegni in
 questo ambito o il Consiglio federale abbia constatato che gli offerenti
 svizzeri vi beneficiano di parità di trattamento.
-
-172.056.1
-
-Acquisti pubblici
 
 Art. 5
 
@@ -180,12 +183,13 @@ fornitura di prestazioni di servizio conformemente all’allegato 1, appendice
 
 c.
 
-commessa edile: il contratto tra il committente e un offerente riguardo l’esecuzione di lavori edilizi o del genio civile conformemente al numero 51
-della classificazione centrale dei prodotti (elenco CPC) che figura nell’allegato 1, appendice 5 dell’Accordo GATT.
+commessa edile: il contratto tra il committente e un offerente riguardo l’esecuzione di lavori edilizi o del genio civile conformemente al numero 51 della
+classificazione centrale dei prodotti (elenco CPC) che figura nell’allegato 1,
+appendice 5 dell’Accordo GATT.
 
 2 Un’opera edile è il risultato del complesso di lavori edilizi o del genio civile di cui
-al capoverso 1 lettera c.
 
+al capoverso 1 lettera c.
 Art. 6
 
 Entità della commessa
@@ -194,6 +198,10 @@ Entità della commessa
 
 blica da appaltare raggiunge il seguente valore soglia, esclusa l’imposta sul valore
 aggiunto:
+
+5
+6
+
 a.
 
 263 000 franchi per forniture;
@@ -206,13 +214,28 @@ c.
 
 10,07 milioni di franchi per opere edili;
 
-d.5 806i000 franchi per forniture e servizi su incarico di un committente giusta
+d.5
+
+806i000 franchi per forniture e servizi su incarico di un committente giusta
 l’articolo 2 capoverso 2 o per commesse che i servizi automobilistici della
 Posta svizzera appaltano in esecuzione delle loro attività di trasporto passeggeri in Svizzera.6
+
+Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del
+30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+Per l'anno 2005 questi valori soglia ammontano rispettivamente a 248 950 fr. per
+forniture e servizi, 9,575 milioni e 766 000 fr. (art. 1 dell'O del 2 nov. 2004 –
+RS 172.056.12).
+
+3
+
+172.056.1
+
+Regolamenti per l'amministrazione
+
 2 D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento federale
+
 dell’economia (DFE)7 adegua periodicamente i valori soglia ai dati dell’Accordo
 GATT.
-
 Art. 7
 
 Valore della commessa
@@ -220,31 +243,18 @@ Valore della commessa
 1 Una commessa non può essere suddivisa con l’intento di eludere l’applicazione
 
 della presente legge.
+2 Se,
 
-5
-6
+per la realizzazione di un’opera edile, il committente aggiudica diverse
+commesse edili, è determinante il loro valore complessivo. Il Consiglio federale
+stabilisce l’ammontare delle singole commesse edili che in ogni caso sottostanno
+alla presente legge, nonché la loro parte percentuale nel valore globale (clausola
+bagattellare).
 
-7
-
-Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del 30 apr.
-1997, in vigore dal 1° gen. 1998 (RS 783.1).
-Per l’anno 2003, questi valori soglia ammontano rispettivamente a 248 950 fr. per
-forniture e servizi, 9,575 milioni e 766 000 fr. (art. 1 dell’O del 28 ott. 2002 –
-RS 172.056.12).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-
-3
-
-172.056.1
-
-Regolamenti per l’amministrazione
-
-2 Se, per la realizzazione di un’opera edile, il committente aggiudica diverse
-commesse edili, è determinante il loro valore complessivo. Il Consiglio federale stabilisce l’ammontare delle singole commesse edili che in ogni caso sottostanno alla
-presente legge, nonché la loro parte percentuale nel valore globale (clausola bagattellare).
 3 Se il committente aggiudica diverse commesse di forniture o di servizi, simili fra di
+loro, o suddivide una commessa di forniture o di servizi in diverse commesse singole
+(lotti), simili fra di loro, il valore della commessa è calcolato in base:
 
-loro, o suddivide una commessa di forniture o di servizi in diverse commesse singole (lotti), simili fra di loro, il valore della commessa è calcolato in base:
 a.
 
 al valore effettivo delle commesse periodiche aggiudicate nel corso degli
@@ -264,11 +274,14 @@ Art. 8
 
 Principi procedurali
 
-1 Nell’aggiudicazione
-
-di commesse pubbliche devono essere osservati i seguenti
+1 Nell’aggiudicazione di commesse pubbliche devono essere osservati i seguenti
 
 principi:
+
+7
+
+4
+
 a.
 
 il committente assicura in tutte le fasi della procedura la parità di trattamento
@@ -284,11 +297,20 @@ determinanti le disposizioni vigenti nel luogo della prestazione;
 c.
 
 il committente aggiudica la commessa solo ad offerenti che garantiscono la
-parità tra uomo e donna, in ambito salariale, ai lavoratori che forniscono prestazioni in Svizzera;
+parità tra uomo e donna, in ambito salariale, ai lavoratori che forniscono
+prestazioni in Svizzera;
+
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+
+172.056.1
+
+Acquisti pubblici
 
 d.
 
-il committente tutela la natura confidenziale di tutti i dati comunicatigli dall’offerente. Sono salve le comunicazioni che saranno pubblicate dopo l’aggiudicazione e le informazioni previste dall’articolo 23 capoversi 2 e 3.
+il committente tutela la natura confidenziale di tutti i dati comunicatigli
+dall’offerente. Sono salve le comunicazioni che saranno pubblicate dopo
+l’aggiudicazione e le informazioni previste dall’articolo 23 capoversi 2 e 3.
 
 2 Il committente ha il diritto di controllare o far controllare il rispetto delle disposi-
 
@@ -301,14 +323,9 @@ Criteri di idoneità
 1 Il committente può esigere dall’offerente la prova dell’idoneità finanziaria, econo-
 
 mica e tecnica. A tal fine, precisa i criteri di idoneità.
-2 I criteri e le prove d’idoneità sono resi noti nel bando o nella relativa documentazione.
+2 I criteri e le prove d’idoneità sono resi noti nel bando o nella relativa documenta-
 
-4
-
-172.056.1
-
-Acquisti pubblici
-
+zione.
 Art. 10
 
 Sistema di verifica
@@ -362,6 +379,17 @@ del bando, dell’aggiudicazione e del contratto.
 
 nazionali che traspongono norme internazionali.
 
+8
+
+Tremine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974
+1051].
+
+5
+
+172.056.1
+
+Regolamenti per l'amministrazione
+
 Sezione 4: Procedura di aggiudicazione
 Art. 13
 
@@ -371,22 +399,13 @@ Tipi e scelta della procedura
 
 libera o selettiva o, a determinate condizioni, mediante trattativa privata.
 2 Il Consiglio federale fissa conformemente all’Accordo GATT le condizioni che
+
 consentono la scelta dell’aggiudicazione mediante trattativa privata.
 3 Il Consiglio federale emana norme di concorrenza in materia di progettazione e di
 
 prestazione globale.
 
-8
-
-Termine rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
-
-5
-
-172.056.1
-
 Art. 14
-
-Regolamenti per l’amministrazione
 
 Procedura libera
 
@@ -401,9 +420,8 @@ Procedura selettiva
 2 Tutti i candidati possono presentare una domanda di partecipazione.
 3 Il committente determina, in base all’idoneità giusta l’articolo 9 o 10, i candidati
 che possono presentare un’offerta.
-4 Esso può limitarne il numero, se l’aggiudicazione non può essere realizzata effica-
+4 Esso può limitarne il numero, se l’aggiudicazione non può essere realizzata efficacemente. Una concorrenza efficace dev’essere tuttavia garantita.
 
-cemente. Una concorrenza efficace dev’essere tuttavia garantita.
 Art. 16
 
 Aggiudicazione mediante trattativa privata
@@ -426,7 +444,16 @@ Bando
 tiva deve essere messa a pubblico concorso singolarmente.
 2 I committenti di cui all’articolo 2 capoverso 2 e i servizi automobilistici della Posta
 
-svizzera, per quanto l’aggiudicazione avvenga in esecuzione delle loro attività di trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
+svizzera, per quanto l’aggiudicazione avvenga in esecuzione delle loro attività di
+trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un
+
+6
+
+172.056.1
+
+Acquisti pubblici
+
+determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
 queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.9
 Art. 19
 
@@ -440,18 +467,6 @@ procedura possono anche essere inoltrate per telegramma, telex o telefax.
 3 Il committente esclude dalla procedura ulteriore le offerte e le domande di parteci-
 
 pazione con lacune formali rilevanti.
-
-9
-
-6
-
-Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del 30 apr.
-1997, in vigore dal 1° gen. 1998 (RS 783.1).
-
-172.056.1
-
-Acquisti pubblici
-
 Art. 20
 
 Trattative
@@ -495,16 +510,26 @@ caso in cui la Commissione di ricorso per gli acquisti pubblici (Commissione di 
 2 Se una procedura di ricorso è pendente, il committente comunica senza indugio la
 
 conclusione del contratto alla Commissione di ricorso.
+
+9
+
+Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del
+30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+
+7
+
+172.056.1
 Art. 23
+
+Regolamenti per l'amministrazione
 
 Notificazione di decisioni
 
 1 Il committente notifica le decisioni, motivate sommariamente, di cui all’articolo 29
 
 secondo i dettami dell’articolo 24 capoverso 1 o mediante recapito.
-2 Su
+2 Su richiesta, il committente deve comunicare senza indugio agli offerenti non
 
-richiesta, il committente deve comunicare senza indugio agli offerenti non
 considerati le seguenti informazioni:
 a.
 
@@ -527,12 +552,6 @@ e.
 
 le caratteristiche essenziali e i vantaggi dell’offerta scelta.
 
-7
-
-172.056.1
-
-Regolamenti per l’amministrazione
-
 3 Il committente non deve comunicare le informazioni di cui al capoverso 2 qualora:
 
 a.
@@ -541,8 +560,7 @@ fossero contrarie al diritto federale o lesive di interessi pubblici;
 
 b.
 
-fossero lesi interessi economici legittimi degli offerenti o la concorrenza
-leale tra gli stessi.
+fossero lesi interessi economici legittimi degli offerenti o la concorrenza leale tra gli stessi.
 
 Art. 24
 
@@ -550,12 +568,14 @@ Pubblicazioni
 
 1 Le pubblicazioni avvengono in un organo designato dal Consiglio federale.
 2 I bandi di concorso e le aggiudicazioni devono sempre essere pubblicati.
-3 Per commesse edili e relative forniture nonché servizi nell’ambito di progetti di costruzione, il bando di concorso e l’aggiudicazione avvengono almeno nella lingua
+3 Per commesse edili e relative forniture nonché servizi nell’ambito di progetti di
+
+costruzione, il bando di concorso e l’aggiudicazione avvengono almeno nella lingua
 ufficiale del luogo della costruzione, mentre per altre forniture e servizi in almeno
 due lingue ufficiali.
 4 Se una commessa prevista non è pubblicata in lingua francese, al bando dev’essere
-allegato un riassunto in lingua francese, inglese o spagnola.
 
+allegato un riassunto in lingua francese, inglese o spagnola.
 Art. 25
 
 Statistica
@@ -571,9 +591,17 @@ Diritto applicabile
 1 La procedura è retta dalle disposizioni generali in materia di procedura ammini-
 
 strativa federale, sempre che la presente legge non disponga altrimenti.
-2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale sulla procedura ammi-
 
-nistrativa10 non si applicano alla procedura decisionale prevista nella sezione 4.
+8
+
+172.056.1
+
+Acquisti pubblici
+
+2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196810
+sulla procedura amministrativa non si applicano alla procedura decisionale prevista
+nella sezione 4.
+
 Art. 27
 
 Ricorso
@@ -590,16 +618,6 @@ Effetto sospensivo
 
 1 Il ricorso non ha effetto sospensivo.
 2 La Commissione di ricorso può accordare, su richiesta, l’effetto sospensivo.
-
-10
-
-8
-
-RS 172.021
-
-172.056.1
-
-Acquisti pubblici
 
 Art. 29
 
@@ -647,7 +665,16 @@ committente con istruzioni vincolanti.
 2 Se il ricorso si rivela giustificato e il contratto con l’offerente è già stato concluso,
 
 la Commissione di ricorso constata unicamente in quale misura la decisione impugnata violi il diritto federale.
+10
+
+RS 172.021
+
+9
+
+172.056.1
 Art. 33
+
+Regolamenti per l'amministrazione
 
 Revisione
 
@@ -659,23 +686,15 @@ Risarcimento dei danni
 
 1 La Confederazione o il committente estraneo all’amministrazione ordinaria della
 
-Confederazione rispondono dei danni da loro occasionati con una decisione, accertata che ne sia l’illiceità secondo la procedura prevista dagli articoli 32 capoverso 2
-o 33.
+Confederazione rispondono dei danni da loro occasionati con una decisione, accertata che ne sia l’illiceità secondo la procedura prevista dagli articoli 32 capoverso 2 o
+33.
 2 La responsabilità di cui al capoverso 1 si limita alle spese indispensabili a carico
+
 dell’offerente, in relazione con la procedura di aggiudicazione e di ricorso.
-3 Per il rimanente, si applica la legge federale sulla responsabilità11.
+3 Per il rimanente, si applica la legge federale del 14 marzo 195811 sulla responsabi-
 
-11
-
-RS 170.32
-
-9
-
-172.056.1
-
+lità.
 Art. 35
-
-Regolamenti per l’amministrazione
 
 Domanda di risarcimento dei danni e termine
 
@@ -705,6 +724,19 @@ La presente legge si applica a tutte le commesse previste che sono state messe a
 prima della sua entrata in vigore non è ancora stato concluso il relativo contratto. Gli
 altri casi sottostanno al diritto previgente e non sono determinanti ai fini del calcolo
 del valore soglia.
+
+11
+12
+
+10
+
+RS 170.32
+RS 173.110. La modificazione qui appresso è inserita nella L menzionata.
+
+172.056.1
+
+Acquisti pubblici
+
 Art. 38
 
 Referendum ed entrata in vigore
@@ -714,10 +746,14 @@ Referendum ed entrata in vigore
 
 Data dell’entrata in vigore: 1° gennaio 199613
 
-12
 13
 
-10
-
-RS 173.110. La La modificazione qui appresso è inserita nella L menzionata.
 DCF dell’11 dic. 1995 (RU 1996 517)
+
+11
+
+172.056.1
+
+12
+
+Regolamenti per l'amministrazione

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20030101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 172.056.1
 
-vom 16. Dezember 1994 (Stand am 24. Dezember 2002)
+vom 16. Dezember 1994 (Stand am 11. Januar 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -66,8 +66,8 @@ die Eidgenössischen Technischen Hochschulen und ihre Forschungsanstalten;
 
 AS 1996 508
 1
-[BS 1 3]. Der erwähnten Bestimmung entspricht heute Art. 164 Abs. 1 Bst. g der BV
-vom 18. April 1999 (SR 101).
+[BS 1 3]. Der erwähnten Bestimmung entspricht heute Art. 164 Abs. 1 Bst. g der BV vom
+18. April 1999 (SR 101).
 2
 SR 0.632.231.422
 3
@@ -84,7 +84,9 @@ Tätigkeiten in Konkurrenz zu Dritten ausüben, welche dem GATT-Übereinkommen n
 unterstehen dem Gesetz zudem nur für Aufträge, die sie zur Durchführung
 ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports
 vergeben.
-2 Der Bundesrat bezeichnet die öffentlich-rechtlichen und die privatrechtlichen Organisationen, die in der Schweiz Tätigkeiten in den Bereichen der Wasser-, der
+2 Der Bundesrat bezeichnet die öffentlich-rechtlichen und die privatrechtlichen Or-
+
+ganisationen, die in der Schweiz Tätigkeiten in den Bereichen der Wasser-, der
 Energie- und der Verkehrsversorgung sowie der Telekommunikation ausüben und
 für diese Tätigkeiten nach dem GATT-Übereinkommen und andern völkerrechtlichen Verträgen auch unter dieses Gesetz fallen.
 3 Er kann dieses Gesetz oder einzelne Bestimmungen auf weitere öffentliche Auf-
@@ -139,17 +141,18 @@ b.
 der Schutz von Gesundheit und Leben von Mensch, Tier und Pflanzen dies
 erfordert; oder
 
-c.
-
-dadurch bestehende Schutzrechte des geistigen Eigentums verletzt würden.
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997, in
 Kraft seit 1. Jan. 1998 (SR 783.1).
 
 Öffentliches Beschaffungswesen - BG
 
-Art. 4
+c.
 
 172.056.1
+
+dadurch bestehende Schutzrechte des geistigen Eigentums verletzt würden.
+
+Art. 4
 
 Ausländische Anbieter und Anbieterinnen
 
@@ -171,9 +174,9 @@ Begriffe
 
 a.
 
-Lieferauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter oder
-einer Anbieterin über die Beschaffung beweglicher Güter, namentlich durch
-Kauf, Leasing, Miete, Pacht oder Mietkauf;
+Lieferauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter
+oder einer Anbieterin über die Beschaffung beweglicher Güter, namentlich
+durch Kauf, Leasing, Miete, Pacht oder Mietkauf;
 
 b.
 
@@ -197,6 +200,10 @@ Umfang des Auftrags
 1 Dieses Gesetz ist nur anwendbar, wenn der geschätzte Wert des zu vergebenden
 
 öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:
+
+5
+6
+
 a.
 
 263 000 Franken bei Lieferungen;
@@ -209,18 +216,16 @@ c.
 
 10,07 Millionen Franken bei Bauwerken;
 
-d.5 806 000 Franken bei Lieferungen und Dienstleistungen im Auftrag einer
+d.5
+
+806 000 Franken bei Lieferungen und Dienstleistungen im Auftrag einer
 Auftraggeberin nach Artikel 2 Absatz 2 oder für Aufträge, welche die Automobildienste der Schweizerischen Post zur Durchführung ihrer in der
 Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben.6
 
-5
-6
-
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997, in
 Kraft seit 1. Jan. 1998 (SR 783.1).
-Für das Jahr 2003 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und
-Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei
-Organisationen nach Art. 2 Abs. 2 (Art. 1 der V vom 28. Okt. 2002 – SR 172.056.12).
+Für das Jahr 2005 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei Organisationen nach
+Art. 2 Abs. 2 (Art. 1 der V vom 2. Nov. 2004 – SR 172.056.12).
 
 3
 
@@ -254,7 +259,9 @@ b.
 
 des geschätzten Wertes der wiederkehrenden Aufträge, die in den zwölf Monaten nach der Vergabe des ersten Auftrages vergeben werden.
 
-4 Enthält ein Auftrag die Option auf Folgeaufträge, so ist der Gesamtwert massgebend.
+4 Enthält ein Auftrag die Option auf Folgeaufträge, so ist der Gesamtwert massge-
+
+bend.
 
 3. Abschnitt: Grundsätze und Teilnahmebedingungen
 Art. 8
@@ -373,9 +380,11 @@ Verfahrensarten und Wahl des Verfahrens
 1 Die Auftraggeberin kann einen öffentlichen Auftrag im offenen oder im selektiven
 
 Verfahren oder, unter bestimmten Voraussetzungen, freihändig vergeben.
-2 Der Bundesrat regelt die Voraussetzungen nach GATT-Übereinkommen, unter de-
+2 Der
 
-nen das freihändige Verfahren gewählt werden darf.
+Bundesrat regelt die Voraussetzungen nach GATT-Übereinkommen, unter
+denen das freihändige Verfahren gewählt werden darf.
+
 3 Er regelt den Planungs- und Gesamtleistungswettbewerb.
 
 Art. 14
@@ -391,12 +400,12 @@ Selektives Verfahren
 
 1 Die Auftraggeberin schreibt den geplanten Auftrag öffentlich aus.
 2 Alle Anbieter und Anbieterinnen können einen Antrag auf Teilnahme einreichen.
-3 Die Auftraggeberin bezeichnet aufgrund der Eignung nach Artikel 9 oder Artikel 10 die Anbieter und Anbieterinnen, die ein Angebot einreichen dürfen.
-4 Sie
+3 Die Auftraggeberin bezeichnet aufgrund der Eignung nach Artikel 9 oder Arti-
 
-kann die Zahl der zur Angebotsabgabe Einzuladenden beschränken, wenn
-sonst die Auftragsvergabe nicht effizient abgewickelt werden kann. Dabei muss ein
-wirksamer Wettbewerb gewährleistet sein.
+kel 10 die Anbieter und Anbieterinnen, die ein Angebot einreichen dürfen.
+4 Sie kann die Zahl der zur Angebotsabgabe Einzuladenden beschränken, wenn sonst
+
+die Auftragsvergabe nicht effizient abgewickelt werden kann. Dabei muss ein wirksamer Wettbewerb gewährleistet sein.
 Art. 16
 
 Freihändiges Verfahren
@@ -412,11 +421,9 @@ Art. 18
 
 Ausschreibung
 
-1 Jeder
+1 Jeder geplante Auftrag, der im offenen oder im selektiven Verfahren vergeben
 
-geplante Auftrag, der im offenen oder im selektiven Verfahren vergeben
 wird, muss einzeln ausgeschrieben werden.
-
 2
 
 Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schweizerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
@@ -457,8 +464,8 @@ b.
 kein Angebot erscheint als das wirtschaftlich günstigste nach Artikel 21 Absatz 1.
 
 2 Der Bundesrat regelt das Verfahren nach den Grundsätzen der Vertraulichkeit, der
-Schriftlichkeit und der Gleichbehandlung.
 
+Schriftlichkeit und der Gleichbehandlung.
 Art. 21
 
 Zuschlagskriterien
@@ -481,6 +488,7 @@ Vertragsschluss
 
 schlossen werden, es sei denn, die Rekurskommission für das öffentliche Beschaffungswesen (Rekurskommission) habe einer Beschwerde die aufschiebende Wirkung nach Artikel 28 Absatz 2 erteilt.
 2 Ist ein Beschwerdeverfahren gegen die Zuschlagsverfügung hängig, so teilt die
+
 Auftraggeberin den Vertragsschluss umgehend der Rekurskommission mit.
 
 7
@@ -491,7 +499,6 @@ Kraft seit 1. Jan. 1998 (SR 783.1).
 7
 
 172.056.1
-
 Art. 23
 
 Weisungen an die Verwaltung
@@ -525,9 +532,9 @@ e.
 
 die ausschlaggebenden Merkmale und Vorteile des berücksichtigten Angebotes.
 
-3 Die
+3 Die Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn da-
 
-Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn dadurch:
+durch:
 a.
 
 gegen Bundesrecht verstossen oder öffentliche Interessen verletzt würden;
@@ -638,7 +645,6 @@ SR 172.021
 9
 
 172.056.1
-
 Art. 32
 
 Weisungen an die Verwaltung
@@ -665,6 +671,7 @@ Schadenersatz
 
 tung haften für einen Schaden, den sie durch eine Verfügung verursacht haben, deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 festgestellt worden ist.
 2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die dem Anbieter
+
 oder der Anbieterin im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
 3 Im übrigen ist das Verantwortlichkeitsgesetz vom 14. März 19589 anwendbar.
 
@@ -692,7 +699,6 @@ Art. 36
 Das Bundesrechtspflegegesetz vom 16. Dezember 194310 wird wie folgt geändert:
 Art. 100 Bst. x
 ...
-
 9
 10
 
