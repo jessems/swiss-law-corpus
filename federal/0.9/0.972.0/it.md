@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accordo del 13 giugno 1976 per l'istituzione di un Fondo internazionale di sviluppo agricolo (con All.)"
 lang: "it"
-version: "2001-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20010221/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20010221-it-xml-2.xml"
+version: "2004-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20041012/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20041012-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>per l’istituzione di un Fondo internazionale<br>di sviluppo agricol
 
 Conchiuso a Roma il 13 giugno 1976<br>Approvato dall’Assemblea federale il 24 giugno 1977[^1]<br>Ratificato con strumento depositato dalla Svizzera il 21 ottobre 1977<br>Entrato in vigore per la Svizzera il 30 novembre 1977
 
-(Stato 21 febbraio 2001)
+(Stato 12 ottobre 2004)
 
 *Preambolo*
 
@@ -244,7 +244,7 @@ Il Fondo pubblica una relazione annuale contenente il proprio bilancio di chiusu
 ## Sezione 2 – Modalità e condizioni di finanziamento
 
 - a)[^16] Il Fondo concede mezzi finanziari sotto forma di doni e di prestiti, secondo le modalità e le condizioni che esso giudica opportune, tenuto conto della situazione e delle prospettive economiche del Membro, nonché della natura e delle esigenze dell’attività prospettata. Il Fondo può anche concedere, previa decisione del Consiglio di amministrazione, mezzi finanziari supplementari per l’ideazione e l’esecuzione di progetti e programmi finanziati tramite i suoi prestiti, i suoi doni, i meccanismi di sostenibilità del debito, gli apporti di mezzi propri o altri mezzi.
-- b) Il Consiglio di amministrazione stabilisce, a intervalli, la proporzione delle risorse del Fondo da impegnare nel corso dell’intero esercizio, per finanziare operazioni in ciascuna delle forme indicate nel paragrafo a), tenuto debito conto delle possibilità di vita del Fondo, a lunga scadenza, e della necessità di garantire la continuità delle sue operazioni. L’ammontare dei doni non deve normalmente oltrepassare l’ottava parte delle risorse impegnate nell’intera durata dell’esercizio. Una elevata proporzione dei prestiti è consentita a condizioni particolarmente favorevoli.
+- b) Il Consiglio di amministrazione stabilisce, a intervalli, la proporzione delle risorse del Fondo da impegnare nel corso dell’intero esercizio, per finanziare operazioni in ciascuna delle forme indicate nel paragrafo a), tenuto debito conto delle possibilità di vita del Fondo, a lunga scadenza, e della necessità di garantire la continuità delle sue operazioni. L’ammontare dei doni non deve normalmente oltrepassare l’ottava parte delle risorse impegnate nell’intera durata dell’esercizio. Una elevata proporzione dei prestiti è <br> consentita a condizioni particolarmente favorevoli.
 - c) Il Presidente sottopone progetti e programmi al Consiglio di amministrazione, per esame ed approvazione.
 - d) Il Consiglio di amministrazione adotta le decisioni relative alla selezione ed all’approvazione dei progetti e programmi in base alle politiche generali, ai criteri e regolamenti adottati dal Consiglio dei Governatori.
 - e) Per quanto riguarda l’esame dei progetti e programmi che gli vengono sottoposti ai fini del finanziamento, il Fondo ricorre, come regola generale, ai servizi di istituzioni internazionali e può, se del caso, rivolgersi ai servizi di altri enti specializzati competenti. Tali istituzioni ed enti sono scelti dal Consiglio d’amministrazione previa consultazione del beneficiario, e fanno direttamente capo al Fondo durante la loro «missione di esame».
@@ -470,7 +470,7 @@ Osservazioni
 
 Allegato II
 
-# Ripartizione dei voti ed elezione dei membri <br>del Consiglio di amministrazione
+# Ripartizione dei voti ed elezione dei membri del Consiglio di amministrazione
 
 1. A opportuni intervalli, e osservando le procedure definite al paragrafo 29 del presente allegato, il Consiglio dei Governatori stabilisce la ripartizione tra i Membri del Fondo dei seggi di membro e di supplente in seno al Consiglio di amministrazione tenendo conto: i) della necessità di rafforzare e salvaguardare la mobilizzazione di risorse per il Fondo; ii) della necessità di garantire una ripartizione geografica equa dei seggi in questione; e iii) del ruolo dei Paesi Membri in sviluppo nella conduzione del Fondo.
 
@@ -485,7 +485,63 @@ Allegato II
 
 4. *Procedure**per l’elezione dei membri del Consiglio di amministrazione*. Per l’elezione o la nomina dei membri e dei supplenti ai seggi vacanti nel Consiglio di amministrazione, si applicano le procedure definite in appresso per i Membri rispettivi di ciascuna lista di Paesi Membri.
 
-A. Elezione dei membri del Consiglio di amministrazione e dei loro supplenti
+## A. Elezione dei membri del Consiglio di amministrazione e dei loro supplenti
+
+### Parte prima Paesi Membri iscritti sulla lista A
+
+5. Tutti i membri e i supplenti del Consiglio di amministrazione compresi nella lista A dei Paesi Membri rimangono in carica per tre anni.
+
+6. I Membri figuranti sulla lista A si organizzano in collegi elettorali e, sulla base delle procedure concordate tra detti Membri e dei loro collegi elettorali, nominano otto (8) membri in Consiglio di amministrazione e al massimo otto (8) supplenti.
+
+7. *Modifiche.* I Governatori rappresentanti di Paesi Membri della lista A possono modificare all’unanimità le disposizioni della Parte prima del presente allegato (paragrafi 5 e 6). Salvo diversa decisione, la modifica entra in vigore con effetto immediato. Il Presidente (del Fondo) viene informato di ogni modifica apportata alla Parte prima del presente allegato.
+
+### Parte seconda Paesi Membri iscritti sulla lista B
+
+8. Tutti i membri e i supplenti del Consiglio di amministrazione compresi nella lista B dei Paesi Membri rimangono in carica per tre anni.
+
+9. I Membri figuranti sulla lista B si organizzano in un numero di collegi elettorali uguale al numero di seggi attribuiti alla lista; ogni collegio è rappresentato da un membro del Consiglio di amministrazione e da un supplente. Il Presidente del Fondo viene informato in merito alla composizione di ogni collegio elettorale e a ogni cambiamento talora addotto dai Membri della lista B.
+
+10. I Membri della lista B definiscono le procedure applicabili all’elezione o alla nomina dei membri e dei supplenti ai seggi vacanti del Consiglio di amministrazione e consegnano un esemplare del documento al Presidente del Fondo.
+
+11. *Modifiche*. Le disposizioni della Parte seconda del presente allegato (paragrafi 8 a 10) possono essere modificate per voto di Governatori rappresentanti i due terzi dei Paesi Membri iscritti sulla lista B e aventi fornito contributi (versati rispettando le disposizioni della sezione 5 c) dell’articolo 4) corrispondenti al settanta per cento (70%) di tutti i contributi versati da tutti i Paesi Membri iscritti sulla lista B. Il Presidente (del Fondo) viene informato di ogni modifica apportata alla Parte seconda del presente allegato.
+
+### Parte terza Paesi Membri iscritti sulla lista C
+
+12. Tutti i membri e i supplenti del Consiglio di amministrazione compresi nella lista C dei Paesi Membri rimangono in carica per tre anni.
+
+13. Salvo diversa decisione da parte dei Membri iscritti sulla lista C, due (2) membri e due (2) supplenti tra i sei (6) membri e sei (6) supplenti eletti o nominati in Consiglio di amministrazione dai Paesi Membri di detta lista provengono da ciascuna delle regioni elencate in appresso, quali sono indicate in ciascuno dei vari sottoelenchi di Paesi Membri della lista C:
+
+- [tab] Africa (sottoelenco C1);
+- [tab] Europa, Asia e Pacifico (sottoelenco C2);
+- [tab] America latina e Caraibi (sottoelenco C3).
+- 14. a) Conformemente a quanto disposto ai paragrafi 1 e 27 del presente allegato, i Paesi Membri della lista C eleggono tra i Paesi di ogni sottoelenco due (2) membri e due (2) supplenti che rappresentino gli interessi dei Paesi del loro sottoelenco, tra cui almeno un membro o un supplente dei Paesi del sottoelenco che forniscono i contributi più consistenti alle risorse del Fondo.
+- b) Fino alla Sesta ricostituzione delle risorse del Fondo (FISA), i Paesi Membri iscritti sulla lista C possono rivedere in qualsiasi momento le disposizioni di cui sopra alla lettera a) alla luce dell’esperienza acquisita da ciascun sottoelenco riguardo alla loro applicazione e, se del caso, emendare la lettera a) senza tuttavia perdere di vista i pertinenti principi contemplati dalla Risoluzione 86/XVIII del Consiglio dei Governatori.
+
+15. Si procede dapprima all’elezione di tutti i membri di ogni sottoelenco in cui è vacante un mandato per il quale i Paesi di ogni sottoelenco presentano dei candidati. Per ogni seggio, l’elezione si svolge tra i Membri della lista C.
+
+16. Eletti tutti i membri, si procede all’elezione dei supplenti nell’ordine già specificato al paragrafo 15.
+
+17. L’elezione avviene alla maggioranza semplice dei voti validi espressi, senza considerare le astensioni.
+
+18. Se al primo scrutinio nessuno dei candidati ottiene la maggioranza indicata al paragrafo 17, si organizzano successivi scrutini eliminando ogni volta il candidato che al turno precedente ha riportato il minor numero di voti.
+
+19. A parità di voti si procede, se del caso, a una seconda votazione, e se anche questa e la successiva si concludono a parità di voti, l’elezione avviene per sorteggio.
+
+20. Se in qualsiasi momento vi fosse un solo candidato per un mandato vacante, detto candidato può essere eletto senza votazione, purché nessun Governatore vi si opponga.
+
+21. Per l’elezione o la nomina di membri e supplenti in seno al Consiglio di amministrazione, i Paesi Membri della lista C si riuniscono a porte chiuse. I Paesi Membri iscritti sulla lista C nominano per consenso un presidente incaricato di presiedere dette riunioni.
+
+22. I Membri di ogni sottoelenco nominano per consenso il presidente della riunione del rispettivo sottoelenco.
+
+23. I nominativi dei membri e dei supplenti eletti, i loro rispettivi mandati e l’elenco dei titolari e dei supplenti vengono comunicati al Presidente del Fondo.
+
+Votazione in seno al Consiglio di amministrazione
+
+24. Per il conteggio dei voti in seno al Consiglio di amministrazione, il totale dei voti dei Paesi di ogni sottoelenco è ripartito in egual misura tra i Membri del sottoelenco interessato.
+
+Modifiche
+
+25. La Parte terza del presente allegato (paragrafi 12 a 24) può essere talora modificata con la maggioranza dei due terzi dei Paesi Membri della lista C. Il Presidente del Fondo è informato di ogni modifica apportata alla Parte terza del presente allegato.
 
 ## B. Disposizioni generali applicabili alle liste A, B e C
 
@@ -497,21 +553,20 @@ A. Elezione dei membri del Consiglio di amministrazione e dei loro supplenti
 
 29. *Modifica dei paragrafi 1–4, 7, 11 e 25–29.* Le procedure definite nei paragrafi 1–4, 7, 11 e 25–29 del presente allegato possono talora essere modificate con la maggioranza dei due terzi del totale dei voti del Consiglio dei Governatori. Salvo diversa decisione, tutte le modifiche relative ai paragrafi 1–4, 7, 11 e 25–29 entrano in vigore con effetto immediato al momento stesso dell’adozione.
 
-Campo d’applicazione dell’Accordo il 1
-
-°
-
-febbraio 1991
+Campo d’applicazione dell’Accordo il 12 ottobre 2004
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 13 dicembre | 1978 A | 13 dicembre | 1978 |
+| Albania | 3 novembre | 1992 A | 3 novembre | 1992 |
 | Algeria | 26 maggio | 1978 | 26 maggio | 1978 |
 | Angola | 24 aprile | 1985 A | 24 aprile | 1985 |
 | Antigua e Barbuda | 21 gennaio | 1986 A | 21 gennaio | 1986 |
 | Arabia Saudita | 15 luglio | 1977 | 30 novembre | 1977 |
 | Argentina | 11 settembre | 1978 | 11 settembre | 1978 |
+| Armenia | 23 marzo | 1993 A | 23 marzo | 1993 |
 | Austria | 12 dicembre | 1977 | 12 dicembre | 1977 |
+| Azerbaigian | 11 aprile | 1994 A | 11 aprile | 1994 |
 | Bangladesh | 9 maggio | 1977 | 30 novembre | 1977 |
 | Barbados | 13 dicembre | 1978 A | 13 dicembre | 1978 |
 | Belgio | 9 dicembre | 1977 | 9 dicembre | 1977 |
@@ -519,10 +574,12 @@ febbraio 1991
 | Benin | 28 dicembre | 1977 A | 28 dicembre | 1977 |
 | Bhutan | 13 dicembre | 1978 A | 13 dicembre | 1978 |
 | Bolivia | 30 dicembre | 1977 | 30 dicembre | 1977 |
+| Bosnia e Erzegovina | 18 marzo | 1994 A | 18 marzo | 1994 |
 | Botswana | 21 luglio | 1977 A | 30 novembre | 1977 |
 | Brasile | 2 novembre | 1978 | 2 novembre | 1978 |
 | Burkina Faso | 14 dicembre | 1977 A | 14 dicembre | 1977 |
 | Burundi | 13 dicembre | 1978 A | 13 dicembre | 1978 |
+| Cambogia | 25 agosto | 1992 A | 25 agosto | 1992 |
 | Camerun | 20 giugno | 1977 A | 30 novembre | 1977 |
 | Canada | 28 novembre | 1977 | 30 novembre | 1977 |
 | Capo Verde | 12 ottobre | 1977 A | 30 novembre | 1977 |
@@ -537,21 +594,24 @@ febbraio 1991
 | Corea (Nord) | 23 febbraio | 1987 A | 23 febbraio | 1987 |
 | Corea (Sud) | 26 gennaio | 1978 | 26 gennaio | 1978 |
 | Costa Rica | 16 novembre | 1978 | 16 novembre | 1978 |
-| Cuba<sup>*</sup> | 15 novembre | 1977 | 30 novembre | 1977 |
 | Côte d’Ivoire | 19 gennaio | 1982 A | 19 gennaio | 1982 |
+| Croazia | 24 marzo | 1997 A | 24 marzo | 1997 |
+| Cuba* | 15 novembre | 1977 | 30 novembre | 1977 |
 | Danimarca | 28 giugno | 1977 | 30 novembre | 1977 |
 | Dominica | 29 gennaio | 1980 A | 29 gennaio | 1980 |
 | Ecuador | 19 luglio | 1977 | 30 novembre | 1977 |
 | Egitto | 11 ottobre | 1977 | 30 novembre | 1977 |
 | El Salvador | 31 ottobre | 1977 | 30 novembre | 1977 |
 | Emirati Arabi Uniti | 28 dicembre | 1977 | 28 dicembre | 1977 |
+| Eritrea | 31 marzo | 1994 A | 31 marzo | 1994 |
 | Etiopia | 7 settembre | 1977 | 30 novembre | 1977 |
 | Figi | 28 marzo | 1978 A | 28 marzo | 1978 |
 | Filippine | 4 aprile | 1977 | 30 novembre | 1977 |
 | Finlandia | 30 novembre | 1977 | 30 novembre | 1977 |
-| Francia<sup>*</sup> | 12 dicembre | 1977 | 12 dicembre | 1977 |
+| Francia* | 12 dicembre | 1977 | 12 dicembre | 1977 |
 | Gabon | 5 giugno | 1978 A | 5 giugno | 1978 |
 | Gambia | 13 dicembre | 1977 A | 13 dicembre | 1977 |
+| Georgia | 1° febbraio | 1995 A | 1° febbraio | 1995 |
 | Germania | 14 ottobre | 1977 | 30 novembre | 1977 |
 | Ghana | 5 dicembre | 1977 | 5 dicembre | 1977 |
 | Giamaica | 13 aprile | 1977 | 30 novembre | 1977 |
@@ -572,10 +632,14 @@ febbraio 1991
 | Iran | 12 dicembre | 1977 A | 12 dicembre | 1977 |
 | Iraq | 13 dicembre | 1977 | 13 dicembre | 1977 |
 | Irlanda | 14 ottobre | 1977 A | 30 novembre | 1977 |
+| Islanda | 8 agosto | 2001 A | 8 agosto | 2001 |
+| Isole Cook | 25 marzo | 1993 A | 25 marzo | 1993 |
 | Israele | 10 gennaio | 1978 A | 10 gennaio | 1978 |
 | Italia | 10 dicembre | 1977 | 10 dicembre | 1977 |
+| Kazakstan | 25 settembre | 1998 A | 25 settembre | 1998 |
 | Kenya | 10 novembre | 1977 | 30 novembre | 1977 |
 | Kirghizistan | 10 settembre | 1993 A | 10 settembre | 1993 |
+| Kiribati | 23 febbraio | 2005 A | 23 febbraio | 2005 |
 | Kuwait | 29 luglio | 1977 | 30 novembre | 1977 |
 | Laos | 13 dicembre | 1978 A | 13 dicembre | 1978 |
 | Lesotho | 13 dicembre | 1977 A | 13 dicembre | 1977 |
@@ -583,6 +647,7 @@ febbraio 1991
 | Liberia | 11 aprile | 1978 A | 11 aprile | 1978 |
 | Libia | 15 aprile | 1977 A | 30 novembre | 1977 |
 | Lussemburgo | 9 dicembre | 1977 | 9 dicembre | 1977 |
+| Macedonia | 26 gennaio | 1994 A | 26 gennaio | 1994 |
 | Madagascar | 12 gennaio | 1979 A | 12 gennaio | 1979 |
 | Malawi | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Malaysia | 23 gennaio | 1990 A | 23 gennaio | 1990 |
@@ -593,17 +658,21 @@ febbraio 1991
 | Mauritania | 26 giugno | 1979 A | 26 giugno | 1979 |
 | Maurizio | 29 gennaio | 1979 A | 29 gennaio | 1979 |
 | Messico | 31 ottobre | 1977 | 30 novembre | 1977 |
+| Moldova | 17 gennaio | 1996 A | 17 gennaio | 1996 |
+| Mongolia | 9 febbraio | 1994 A | 9 febbraio | 1994 |
 | Mozambico | 16 ottobre | 1978 A | 16 ottobre | 1978 |
 | Myanmar | 23 gennaio | 1990 A | 23 gennaio | 1990 |
+| Namibia | 16 ottobre | 1992 A | 16 ottobre | 1992 |
 | Nepal | 5 maggio | 1978 A | 5 maggio | 1978 |
 | Nicaragua | 28 ottobre | 1977 | 30 novembre | 1977 |
 | Niger | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Nigeria | 25 ottobre | 1977 | 30 novembre | 1977 |
+| Niue | 20 luglio | 2006 A | 20 luglio | 2006 |
 | Norvegia | 8 luglio | 1977 | 30 novembre | 1977 |
 | Nuova Zelanda | 10 ottobre | 1977 | 30 novembre | 1977 |
 | Oman | 19 aprile | 1983 A | 19 aprile | 1983 |
 | Paesi Bassi <sup>a</sup> | 29 luglio | 1977 | 30 novembre | 1977 |
-| [tab]Aruba | 1° gennaio | 1986 | 1° gennaio | 1986 |
+| Aruba | 1° gennaio | 1986 | 1° gennaio | 1986 |
 | Pakistan | 9 marzo | 1977 | 30 novembre | 1977 |
 | Panama | 13 aprile | 1977 | 30 novembre | 1977 |
 | Papua Nuova Guinea | 11 maggio | 1978 | 11 maggio | 1978 |
@@ -611,10 +680,10 @@ febbraio 1991
 | Perù | 6 dicembre | 1977 | 6 dicembre | 1977 |
 | Portogallo | 30 novembre | 1978 | 30 novembre | 1978 |
 | Qatar | 13 dicembre | 1977 A | 13 dicembre | 1977 |
-| Regno Unito<sup>*</sup> | 9 settembre | 1977 | 30 novembre | 1977 |
+| Regno Unito* | 9 settembre | 1977 | 30 novembre | 1977 |
 | Rep. Centrafricana | 11 dicembre | 1978 A | 11 dicembre | 1978 |
 | Repubblica Dominicana | 29 dicembre | 1977 A | 29 dicembre | 1977 |
-| Romania<sup>*</sup> | 25 novembre | 1977 | 30 novembre | 1977 |
+| Romania* | 25 novembre | 1977 | 30 novembre | 1977 |
 | Ruanda | 29 novembre | 1977 | 30 novembre | 1977 |
 | Saint Kitts e Nevis | 21 gennaio | 1986 A | 21 gennaio | 1986 |
 | Saint Lucia | 9 ottobre | 1980 A | 9 ottobre | 1980 |
@@ -630,13 +699,16 @@ febbraio 1991
 | Spagna | 27 novembre | 1978 | 27 novembre | 1978 |
 | Sri Lanka | 23 marzo | 1977 | 30 novembre | 1977 |
 | Stati Uniti | 4 ottobre | 1977 | 30 novembre | 1977 |
+| Sudafrica | 14 febbraio | 1997 A | 14 febbraio | 1997 |
 | Sudan | 12 dicembre | 1977 | 12 dicembre | 1977 |
 | Suriname | 15 febbraio | 1983 A | 15 febbraio | 1983 |
 | Svezia | 17 giugno | 1977 | 30 novembre | 1977 |
 | Svizzera | 21 ottobre | 1977 | 30 novembre | 1977 |
 | Swaziland | 18 novembre | 1977 | 30 novembre | 1977 |
+| Tagikistan | 26 gennaio | 1994 A | 26 gennaio | 1994 |
 | Tanzania | 25 novembre | 1977 | 30 novembre | 1977 |
 | Thailandia | 30 novembre | 1977 | 30 novembre | 1977 |
+| Timor-Leste | 4 marzo | 2003 A | 4 marzo | 2003 |
 | Togo | 26 aprile | 1979 A | 26 aprile | 1979 |
 | Tonga | 12 aprile | 1982 A | 12 aprile | 1982 |
 | Trinad e Tobago | 24 marzo | 1988 A | 24 marzo | 1988 |
@@ -644,14 +716,14 @@ febbraio 1991
 | Turchia | 14 dicembre | 1977 | 14 dicembre | 1977 |
 | Uganda | 31 agosto | 1977 | 30 novembre | 1977 |
 | Uruguay | 16 dicembre | 1977 | 16 dicembre | 1977 |
-| Venezuela<sup>*</sup> | 13 ottobre | 1977 | 30 novembre | 1977 |
+| Venezuela* | 13 ottobre | 1977 | 30 novembre | 1977 |
 | Vietnam | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Yemen | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Zambia | 16 dicembre | 1977 A | 16 dicembre | 1977 |
 | Zimbabwe | 22 gennaio | 1981 A | 22 gennaio | 1981 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
-[^1]: RU 1978 838
+[^1]: RS 972.0
 [^2]: Abrogata dalla Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, con effetto dal 20 feb. 1997 (RU 2008 3765).
 [^3]: Originaria Sez. 3. Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^4]: Nuovo testo giusta la Risoluzione 100/XX del Consiglio dei Governatori del 21 feb. 1997, in vigore dal 21 feb. 1997 (RU 2008 3765).

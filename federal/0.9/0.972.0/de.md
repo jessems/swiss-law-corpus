@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Vereinbarung vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung (mit Anlagen)"
 lang: "de"
-version: "2001-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20010221/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20010221-de-xml-2.xml"
+version: "2004-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20041012/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20041012-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vereinbarung<br>über die Errichtung des Internationalen Fonds<br>für landwirts
 
 Abgeschlossen in Rom am 13. Juni 1976<br>Von der Bundesversammlung genehmigt am 24. Juni 1977[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Oktober 1977<br>In Kraft getreten für die Schweiz am 30. November 1977
 
-(Stand am 21. Februar 2001)
+(Stand am 12. Oktober 2004)
 
 *Präambel*
 
@@ -558,17 +558,20 @@ Abstimmung im Verwaltungsrat
 
 29. *Änderung der Absätze 1 bis 4, 7, 11 und 25 bis 29**.* Die Verfahren nach den Absätzen 1 bis 4, 7, 11 und 25 bis 29 dieser Anlage können von Zeit zu Zeit mit einer Zweidrittelmehrheit der Gesamtstimmenzahl des Gouverneursrates abgeändert werden. Sofern nicht anders vereinbart, wird jegliche Änderung der Absätze 1 bis 4, 7, 11 und 25 bis 29 mit ihrer Annahme wirksam.
 
-Geltungsbereich der Vereinbarung am 1. Februar 1991
+Geltungsbereich am 12. Oktober 2004
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 13. Dezember | 1978 B | 13. Dezember | 1978 |
 | Ägypten | 11. Oktober | 1977 | 30. November | 1977 |
+| Albanien | 3. November | 1992 B | 3. November | 1992 |
 | Algerien | 26. Mai | 1978 | 26. Mai | 1978 |
 | Angola | 24. April | 1985 B | 24. April | 1985 |
 | Antigua und Barbuda | 21. Januar | 1986 B | 21. Januar | 1986 |
-| Äquatorial-Guinea | 29. Juli | 1981 B | 29. Juli | 1981 |
+| Äquatorialguinea | 29. Juli | 1981 B | 29. Juli | 1981 |
 | Argentinien | 11. September | 1978 | 11. September | 1978 |
+| Armenien | 23. März | 1993 B | 23. März | 1993 |
+| Aserbaidschan | 11. April | 1994 B | 11. April | 1994 |
 | Äthiopien | 7. September | 1977 | 30. November | 1977 |
 | Australien | 21. Oktober | 1977 | 30. November | 1977 |
 | Bangladesch | 9. Mai | 1977 | 30. November | 1977 |
@@ -578,30 +581,33 @@ Geltungsbereich der Vereinbarung am 1. Februar 1991
 | Benin | 28. Dezember | 1977 B | 28. Dezember | 1977 |
 | Bhutan | 13. Dezember | 1978 B | 13. Dezember | 1978 |
 | Bolivien | 30. Dezember | 1977 | 30. Dezember | 1977 |
-| Botswana | 21. Juli | 1977 B | 30. November | 1977 |
+| Bosnien und Herzegowina | 18. März | 1994 B | 18. März | 1994 |
+| Botsuana | 21. Juli | 1977 B | 30. November | 1977 |
 | Brasilien | 2. November | 1978 | 2. November | 1978 |
 | Burkina Faso | 14. Dezember | 1977 B | 14. Dezember | 1977 |
 | Burundi | 13. Dezember | 1978 B | 13. Dezember | 1978 |
 | Chile | 2. Juni | 1978 | 2. Juni | 1978 |
 | China | 15. Januar | 1980 B | 15. Januar | 1980 |
+| Cook-Inseln | 25. März | 1993 B | 25. März | 1993 |
 | Costa Rica | 16. November | 1978 | 16. November | 1978 |
-| Côte d’Ivoire | 12. April | 1982 B | 12. April | 1982 |
+| Côte d’Ivoire | 19. Januar | 1982 B | 19. Januar | 1982 |
 | Dänemark | 28. Juni | 1977 | 30. November | 1977 |
-| Deutschland | 14. Oktober | 1977 | 30. November | 1977 |
+| Deutschland* | 14. Oktober | 1977 | 30. November | 1977 |
 | Dominica | 29. Januar | 1980 B | 29. Januar | 1980 |
 | Dominikanische Republik | 29. Dezember | 1977 B | 29. Dezember | 1977 |
 | Dschibuti | 14. Dezember | 1977 B | 14. Dezember | 1977 |
-| Ekuador | 19. Juli | 1977 | 30. November | 1977 |
+| Ecuador | 19. Juli | 1977 | 30. November | 1977 |
 | El Salvador | 31. Oktober | 1977 | 30. November | 1977 |
+| Eritrea | 31. März | 1994 B | 31. März | 1994 |
 | Fidschi | 28. März | 1978 B | 28. März | 1978 |
 | Finnland | 30. November | 1977 | 30. November | 1977 |
 | Frankreich* | 12. Dezember | 1977 | 12. Dezember | 1977 |
 | Gabun | 5. Juni | 1978 B | 5. Juni | 1978 |
 | Gambia | 13. Dezember | 1977 B | 13. Dezember | 1977 |
+| Georgien | 1. Februar | 1995 B | 1. Februar | 1995 |
 | Ghana | 5. Dezember | 1977 | 5. Dezember | 1977 |
 | Grenada | 25. Juli | 1980 B | 25. Juli | 1980 |
 | Griechenland | 30. November | 1978 | 30. November | 1978 |
-| Grossbritannien* | 9. September | 1977 | 30. November | 1977 |
 | Guatemala | 30. November | 1978 B | 30. November | 1978 |
 | Guinea | 12. Juli | 1977 | 30. November | 1977 |
 | Guinea-Bissau | 25. Januar | 1978 B | 25. Januar | 1978 |
@@ -613,24 +619,28 @@ Geltungsbereich der Vereinbarung am 1. Februar 1991
 | Irak | 13. Dezember | 1977 | 13. Dezember | 1977 |
 | Iran | 12. Dezember | 1977 B | 12. Dezember | 1977 |
 | Irland | 14. Oktober | 1977 B | 30. November | 1977 |
+| Island | 8. August | 2001 B | 8. August | 2001 |
 | Israel | 10. Januar | 1978 B | 10. Januar | 1978 |
 | Italien | 10. Dezember | 1977 | 10. Dezember | 1977 |
 | Jamaika | 13. April | 1977 | 30. November | 1977 |
 | Japan | 25. Oktober | 1977 | 30. November | 1977 |
-| Jemen (Aden) | 13. Dezember | 1977 B | 13. Dezember | 1977 |
-| Jemen (Sanaa) | 6. Februar | 1979 B | 6. Februar | 1979 |
+| Jemen | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Jordanien | 15. Februar | 1979 B | 15. Februar | 1979 |
-| Jugoslawien | 12. Dezember | 1977 | 12. Dezember | 1977 |
+| Kambodscha | 25. August | 1992 B | 25. August | 1992 |
 | Kamerun | 20. Juni | 1977 B | 30. November | 1977 |
 | Kanada | 28. November | 1977 | 30. November | 1977 |
-| Kapverden | 12. Oktober | 1977 B | 30. November | 1977 |
+| Kap Verde | 12. Oktober | 1977 B | 30. November | 1977 |
+| Kasachstan | 25. September | 1998 B | 25. September | 1998 |
 | Katar | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Kenia | 10. November | 1977 | 30. November | 1977 |
+| Kirgisistan | 10. September | 1993 B | 10. September | 1993 |
 | Kolumbien | 16. Juli | 1979 B | 16. Juli | 1979 |
 | Komoren | 13. Dezember | 1977 B | 13. Dezember | 1977 |
-| Kongo | 27. Juli | 1978 | 27. Juli | 1978 |
-| Korea (Nord) | 23. Februar | 1987 B | 23. Februar | 1987 |
-| Korea (Süd) | 26. Januar | 1978 | 26. Januar | 1978 |
+| Kongo (Brazzaville) | 27. Juli | 1978 | 27. Juli | 1978 |
+| Kongo (Kinshasa) | 12. Oktober | 1977 | 30. November | 1977 |
+| Korea (Nord-) | 23. Februar | 1987 B | 23. Februar | 1987 |
+| Korea (Süd-) | 26. Januar | 1978 | 26. Januar | 1978 |
+| Kroatien | 24. März | 1997 B | 24. März | 1997 |
 | Kuba* | 15. November | 1977 | 30. November | 1977 |
 | Kuwait | 29. Juli | 1977 | 30. November | 1977 |
 | Laos | 13. Dezember | 1978 B | 13. Dezember | 1978 |
@@ -648,13 +658,18 @@ Geltungsbereich der Vereinbarung am 1. Februar 1991
 | Marokko | 16. Dezember | 1977 | 16. Dezember | 1977 |
 | Mauretanien | 26. Juni | 1979 B | 26. Juni | 1979 |
 | Mauritius | 29. Januar | 1979 B | 29. Januar | 1979 |
+| Mazedonien | 26. Januar | 1994 B | 26. Januar | 1994 |
 | Mexiko | 31. Oktober | 1977 | 30. November | 1977 |
+| Moldau | 17. Januar | 1996 B | 17. Januar | 1996 |
+| Mongolei | 9. Februar | 1994 B | 9. Februar | 1994 |
 | Mosambik | 16. Oktober | 1978 B | 16. Oktober | 1978 |
 | Myanmar | 23. Januar | 1990 B | 23. Januar | 1990 |
+| Namibia | 16. Oktober | 1992 B | 16. Oktober | 1992 |
 | Nepal | 5. Mai | 1978 B | 5. Mai | 1978 |
 | Neuseeland | 10. Oktober | 1977 | 30. November | 1977 |
 | Nicaragua | 28. Oktober | 1977 | 30. November | 1977 |
 | Niederlande* | 29. Juli | 1977 | 30. November | 1977 |
+| [tab]Aruba | 1. Januar | 1986 | 1. Januar | 1986 |
 | Niger | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Nigeria | 25. Oktober | 1977 | 30. November | 1977 |
 | Norwegen | 8. Juli | 1977 | 30. November | 1977 |
@@ -667,31 +682,34 @@ Geltungsbereich der Vereinbarung am 1. Februar 1991
 | Peru | 6. Dezember | 1977 | 6. Dezember | 1977 |
 | Philippinen | 4. April | 1977 | 30. November | 1977 |
 | Portugal | 30. November | 1978 | 30. November | 1978 |
+| Ruanda | 29. November | 1977 | 30. November | 1977 |
 | Rumänien* | 25. November | 1977 | 30. November | 1977 |
-| Rwanda | 29. November | 1977 | 30. November | 1977 |
-| Salomon-Inseln | 13. März | 1981 B | 13. März | 1981 |
+| St. Kitts und Nevis | 21. Januar | 1986 B | 21. Januar | 1986 |
+| St. Lucia | 9. Oktober | 1980 B | 9. Oktober | 1980 |
+| St. Vincent und die Grenadinen | 8. März | 1990 B | 8. März | 1990 |
+| Salomoninseln | 13. März | 1981 B | 13. März | 1981 |
 | Sambia | 16. Dezember | 1977 B | 16. Dezember | 1977 |
 | Samoa | 13. Dezember | 1977 B | 13. Dezember | 1977 |
-| St. Christopher und Nevis | 21. Januar | 1986 B | 21. Januar | 1986 |
-| St. Lucia | 9. Oktober | 1980 B | 9. Oktober | 1980 |
-| St. Vincent und Grenadinen | 8. März | 1990 B | 8. März | 1990 |
-| Sao Tomé und Principe | 22. April | 1978 B | 22. April | 1978 |
+| São Tomé und Príncipe | 22. April | 1978 B | 22. April | 1978 |
 | Saudi-Arabien | 15. Juli | 1977 | 30. November | 1977 |
 | Schweden | 17. Juni | 1977 | 30. November | 1977 |
 | Schweiz | 21. Oktober | 1977 | 30. November | 1977 |
 | Senegal | 13. Dezember | 1977 | 13. Dezember | 1977 |
-| Seschellen | 13. Dezember | 1978 B | 13. Dezember | 1978 |
+| Seychellen | 13. Dezember | 1978 B | 13. Dezember | 1978 |
 | Sierra Leone | 14. Oktober | 1977 | 30. November | 1977 |
 | Simbabwe | 22. Januar | 1981 B | 22. Januar | 1981 |
 | Somalia | 8. September | 1977 | 30. November | 1977 |
 | Spanien | 27. November | 1978 | 27. November | 1978 |
 | Sri Lanka | 23. März | 1977 | 30. November | 1977 |
+| Südafrika | 14. Februar | 1997 B | 14. Februar | 1997 |
 | Sudan | 12. Dezember | 1977 | 12. Dezember | 1977 |
-| Surinam | 15. Februar | 1983 B | 15. Februar | 1983 |
-| Thailand | 30. November | 1977 | 30. November | 1977 |
+| Suriname | 15. Februar | 1983 B | 15. Februar | 1983 |
 | Swasiland | 18. November | 1977 | 30. November | 1977 |
 | Syrien | 29. November | 1978 | 29. November | 1978 |
+| Tadschikistan | 26. Januar | 1994 B | 26. Januar | 1994 |
 | Tansania | 25. November | 1977 | 30. November | 1977 |
+| Thailand | 30. November | 1977 | 30. November | 1977 |
+| Timor-Leste | 4. März | 2003 B | 4. März | 2003 |
 | Togo | 26. April | 1979 B | 26. April | 1979 |
 | Tonga | 12. April | 1982 B | 12. April | 1982 |
 | Trinidad und Tobago | 24. März | 1988 B | 24. März | 1988 |
@@ -702,12 +720,12 @@ Geltungsbereich der Vereinbarung am 1. Februar 1991
 | Uruguay | 16. Dezember | 1977 | 16. Dezember | 1977 |
 | Venezuela* | 13. Oktober | 1977 | 30. November | 1977 |
 | Vereinigte Arabische Emirate | 28. Dezember | 1977 | 28. Dezember | 1977 |
-| Vereinigte Staaten von Amerika | 4. Oktober | 1977 | 30. November | 1977 |
+| Vereinigte Staaten | 4. Oktober | 1977 | 30. November | 1977 |
+| Vereinigtes Königreich* | 9. September | 1977 | 30. November | 1977 |
 | Vietnam | 13. Dezember | 1977 B | 13. Dezember | 1977 |
-| Zaire | 12. Oktober | 1977 | 30. November | 1977 |
 | Zentralafrikanische Republik | 11. Dezember | 1978 B | 11. Dezember | 1978 |
 | Zypern | 20. Dezember | 1977 B | 20. Dezember | 1977 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org > Enregistrement et <br>Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * | [tab]Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org > Enregistrement et <br>Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
 
 [^1]: SR 972.0
 [^2]: Aufgehoben durch die Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, mit Wirkung seit 20. Febr. 1997 (AS 2008 3765).
