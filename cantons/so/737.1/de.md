@@ -1,0 +1,78 @@
+---
+jurisdiction: "SO"
+number: "737.1"
+title: "Verordnung über die Einführung des Bundesgesetzes vom 21. Dezember 1948 über die Luftfahrt"
+lang: "de"
+version: "1979-12-13"
+source: "https://bgs.so.ch/api/de/texts_of_law/737.1/versions/3472/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15906"
+format: "lexwork"
+---
+
+737.1
+
+Verordnung über die Einführung des Bundesgesetzes über die Luftfahrt (Luftfahrtsgesetz)
+
+Vom 30.01.1951 (Stand 13.12.1979)
+
+Der Regierungsrat des Kantons Solothurn
+
+in Ausführung des Bundesgesetzes vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtsgesetz)[^1]
+
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Wo in dieser Verordnung auf das Gesetz oder auf die Vollziehungs-Verordnung hingewiesen wird, sind das Bundesgesetz über die Luftfahrt (Luftfahrtsgesetz) vom 21. Dezember 1948 und die dazugehörige bundesrätliche Vollziehungs-Verordnung vom 5. Juni 1950[^2] zu verstehen.
+
+###### § 2
+
+<sup>1</sup> Für die Mitwirkung bei der administrativen Untersuchung der Flugunfälle ist der Kommandant der Kantonspolizei zuständig (Art. 24 des Gesetzes[^3]).
+
+###### § 3
+
+<sup>1</sup> Als Vertreter des Kantons in der eidgenössischen Untersuchungskommission für Flugunfälle (Art. 25 des Gesetzes) und in der Rekurskommission (Art. 82 Abs. 3 der Vollziehungs-Verordnung) wird der Obergerichtspräsident bezeichnet. Ersatzmann ist der Vizepräsident des Obergerichtes.[^4]
+
+###### § 4
+
+<sup>1</sup> Zur Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen nach Artikel 80 ff. des Gesetzes ist der Amtsgerichtspräsident zuständig.
+
+<sup>2</sup> Der Amtsgerichtspräsident entscheidet im summarischen Verfahren.
+
+<sup>3</sup> Die Vorschriften der Zivilprozessordnung sind ergänzend anwendbar.
+
+###### § 5\* …
+
+###### § 6
+
+<sup>1</sup> Die strafbaren Handlungen, die zu administrativen Massnahmen im Sinne von Artikel 92 des Gesetzes Anlass geben könnten und zu deren Meldung die Polizei- und Gerichtsstellen gemäss Artikel 100 des Gesetzes verpflichtet sind, sind dem Polizei-Departement zur Weiterleitung an das Eidgenössische Luftamt[^5] mitzuteilen.
+
+###### § 7
+
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bundesrat mit der Veröffentlichung im Amtsblatt in Kraft.
+
+Genehmigt vom Bundesrat am 7. Mai 1951.
+
+Inkrafttreten am 25. Mai 1951.
+
+GS 78, 156
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.01.1951 | 25.05.1951 | Erlass | Erstfassung | GS 78, 156 |
+| 24.10.1979 | 13.12.1979 | § 5 | aufgehoben | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.01.1951 | 25.05.1951 | Erstfassung | GS 78, 156 |
+| § 5 | 24.10.1979 | 13.12.1979 | aufgehoben | - |
+
+[^1]: SR 748.
+[^2]: Heute Luftfahrtverordnung (LFV) vom 14. November 1973; SR 748.01.
+[^3]: Fassung vom 1. Mai 1960.
+[^4]: Vgl. V über Flugunfalluntersuchungen vom 20. August 1980; SR 748.126.3.
+[^5]: Heute Bundesamt für Zivilluftfahrt.
