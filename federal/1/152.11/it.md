@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinanza dell' 8 settembre 1999 relativa alla legge federale sull'archiviazione (Ordinanza sull'archiviazione, OLAr)"
 short: "OLAr"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20030101-it-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20031101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20031101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sull’archiviazione
 152.11
 
 (Ordinanza sull’archiviazione, OLAr)
-dell’8 settembre 1999 (Stato 14 gennaio 2003)
+dell’8 settembre 1999 (Stato 14 ottobre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 26 giugno 19981 sull’archiviazione (legge, LAr),
@@ -39,10 +39,10 @@ Art. 2
 Campo d’applicazione
 (art. 1 LAr)
 
-1 Nel campo d’applicazione della presente ordinanza sono compresi l’Assemblea fe-
+1 Nel campo d’applicazione della presente ordinanza sono compresi l’Assemblea
 
-derale, il Consiglio federale, i Servizi del Parlamento, la Banca nazionale svizzera
-nonché gli organi federali di cui all’articolo 1 capoverso 1 lettere b-d e g della legge
+federale, il Consiglio federale, i Servizi del Parlamento, la Banca nazionale svizzera
+nonché gli organi federali di cui all’articolo 1 capoverso 1 lettere b–d e g della legge
 elencati nell’Allegato 1.
 2 Gli istituti federali autonomi e le istituzioni simili della Confederazione soggetti
 
@@ -57,9 +57,8 @@ compiti d’esecuzione sono soggette alla vigilanza diretta e completa della Con
 dopo aver consultato i servizi interessati.
 
 RU 1999 2424
-RS 152.1
-
 1
+RS 152.1
 
 1
 
@@ -79,7 +78,8 @@ provvedimenti organizzativi, amministrativi e tecnici necessari per la produzion
 la gestione di documenti atti all’archiviazione.
 2 Ai servizi della Confederazione di cui all’articolo 1 capoverso 1 lettere b, c ed e
 
-della legge si applicano inoltre le Istruzioni del 13 luglio 19992 del Dipartimento federale dell’interno sulla gestione degli atti nell’amministrazione federale.
+della legge si applicano inoltre le Istruzioni del 13 luglio 19992 del Dipartimento
+federale dell’interno sulla gestione degli atti nell’amministrazione federale.
 
 Capitolo 2: Tutela dei documenti
 Art. 4
@@ -96,8 +96,9 @@ l’ultima aggiunta di documenti.
 
 il servizio tenuto ad offrire i suoi documenti possa dimostrare di avere ancora bisogno di essi.
 3 Categorie particolari di documenti vengono offerte rispettivamente versate subito
+dopo la stesura o la firma, gli accordi internazionali attraverso la Direzione del
+diritto internazionale pubblico. I dettagli sono disciplinati nelle corrispondenti istruzioni dell’Archivio federale.
 
-dopo la stesura o la firma, gli accordi internazionali attraverso la Direzione del diritto internazionale pubblico. I dettagli sono disciplinati nelle corrispondenti istruzioni dell’Archivio federale.
 Art. 5
 
 Modalità dell’obbligo di offerta e del versamento per i servizi
@@ -109,11 +110,10 @@ tenuti ad offrire i loro documenti
 preparati in modo tale da poter essere valutati ai fini della determinazione del loro
 valore archivistico e se del caso archiviati senza ulteriori oneri.
 2 Il servizio tenuto ad offrire i suoi documenti propone i documenti che hanno un
-
 valore archivistico dal profilo giuridico e amministrativo.
-3 Le esigenze di termini di protezione particolari giusta l’articolo 12 della legge de-
+3 Le esigenze di termini di protezione particolari giusta l’articolo 12 della legge
 
-vono essere indicate già al momento dell’offerta dei documenti.
+devono essere indicate già al momento dell’offerta dei documenti.
 4 I dettagli relativi all’obbligo di offerta e al versamento sono disciplinati per mezzo
 di istruzioni emanate dall’Archivio federale.
 
@@ -133,16 +133,19 @@ Determinazione del valore archivistico
 (art. 7 e 8 LAr)
 
 1 L’Archivio federale decide, tenuto conto delle proposte fatte dal servizio tenuto ad
+
 offrire i suoi documenti, in merito all’archiviazione permanente dei documenti. Giudica i documenti offerti dal profilo storico e dei principi dell’archiviazione.
 2 Se l’Archivio federale e il servizio tenuto ad offrire i suoi documenti non giungono
 
 ad un’intesa sul valore archivistico di determinati documenti, questi vengono archiviati.
-3 L’Archivio federale stabilisce in collaborazione con i servizi che archiviano in maniera autonoma i loro documenti il valore archivistico di questi ultimi.
+3 L’Archivio federale stabilisce in collaborazione con i servizi che archiviano in
+
+maniera autonoma i loro documenti il valore archivistico di questi ultimi.
 4 L’Archivio federale giudica il valore archivistico dei documenti offerti entro un
+
 anno. Se non esprime un parere, l’obbligo di archiviazione viene a cadere. Il termine
 può essere prorogato se l’Archivio federale può dimostrare che una valutazione non
 può essere effettuata entro il termine previsto.
-
 Art. 7
 
 Archiviazione autonoma
@@ -152,16 +155,20 @@ Archiviazione autonoma
 
 della Confederazione elencati nell’Allegato 2 archiviano in maniera autonoma i loro
 documenti.
-2 Le altre persone di diritto pubblico o privato di cui all’articolo 1 capoverso 1 let-
+2 Le altre persone di diritto pubblico o privato di cui all’articolo 1 capoverso 1 lettera
 
-tera h della legge e all’articolo 2 capoverso 3 della presente ordinanza, per quanto
-esse adempiano compiti federali d’esecuzione a loro affidati, e le commissioni federali di ricorso e di arbitrato di cui all’articolo 1 capoverso 1 lettera d della legge
-(Allegato 1), comunicano all’Archivio federale se intendono archiviare in maniera
-autonoma i loro documenti.
-3 L’Archivio federale acconsente all’archiviazione autonoma ai sensi del capoverso 2 se sono date le condizioni previste all’articolo 8 capoverso 1.
-4 I servizi di cui al capoverso 2 che non archiviano in maniera autonoma i loro do-
+h della legge e all’articolo 2 capoverso 3 della presente ordinanza, per quanto esse
+adempiano compiti federali d’esecuzione a loro affidati, e il Tribunale penale federale e le commissioni federali di ricorso e di arbitrato di cui all’articolo 1 capoverso
+1 lettera d della legge (Allegato 1) comunicano all’Archivio federale se intendono
+archiviare in maniera autonoma i loro documenti.3
+3 L’Archivio
 
-cumenti, sono soggetti all’obbligo di offerta. L’Archivio federale può fatturare i costi dell’archiviazione.
+federale acconsente all’archiviazione autonoma ai sensi del capoverso 2 se sono date le condizioni previste all’articolo 8 capoverso 1.
+
+4 I servizi di cui al capoverso 2 che non archiviano in maniera autonoma i loro
+
+documenti, sono soggetti all’obbligo di offerta. L’Archivio federale può fatturare i
+costi dell’archiviazione.
 5 Come i servizi federali, i servizi che archiviano in maniera autonoma i loro docu-
 
 menti si adoperano, nel loro settore di competenza, affinché le loro attività possano
@@ -173,9 +180,12 @@ Garanzia di una prassi uniforme di archiviazione
 
 1 I servizi che archiviano in maniera autonoma i loro documenti, di cui all’articolo 1
 
-capoverso 1 lettere d, e e h della legge, concludono con l’Archivio federale un accordo sulla produzione, la presa in consegna, la conservazione e la comunicazione
-dei documenti. Mettono a disposizione le necessarie risorse finanziarie, nonché il
-personale e i locali necessari.
+capoverso 1 lettere d, e e h della legge, concludono con l’Archivio federale un
+3
+
+Nuovo testo giusta il n. 1 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
+personale del Tribunale penale federale, in vigore dal 1° nov. 2003
+(RS 172.220.117).
 
 3
 
@@ -183,14 +193,21 @@ personale e i locali necessari.
 
 Diritti fondamentali
 
-2 L’Archivio federale ha il diritto di visitare i servizi di registratura o quelli incaricati della gestione delle informazioni di detti servizi che archiviano in maniera autonoma i loro documenti nonché di fare rilevamenti in merito allo stato dei documenti
-da essi conservati.
+accordo sulla produzione, la presa in consegna, la conservazione e la comunicazione
+dei documenti. Mettono a disposizione le necessarie risorse finanziarie, nonché il
+personale e i locali necessari.
+2 L’Archivio federale ha il diritto di visitare i servizi di registratura o quelli incaricati
+della gestione delle informazioni di detti servizi che archiviano in maniera autonoma
+i loro documenti nonché di fare rilevamenti in merito allo stato dei documenti da essi
+conservati.
 3 L’Archivio federale può revocare il consenso all’archiviazione autonoma o chie-
 
 dere la revoca se l’obbligo di archiviazione non è rispettato o non è rispettato in
 modo conforme ai principi della legge.
-4 In caso di revoca i costi necessari per la ripresa dei documenti, l’ulteriore archiviazione e la riparazione di eventuali danni sono a carico del servizio che produce i documenti.
+4 In caso di revoca i costi necessari per la ripresa dei documenti, l’ulteriore archivia-
 
+zione e la riparazione di eventuali danni sono a carico del servizio che produce i
+documenti.
 Art. 9
 
 Obbligo contrattuale in caso di mandati di diritto privato
@@ -222,8 +239,7 @@ la consultazione dei documenti;
 
 c.
 
-la riproduzione fotografica, fotomeccanica o numerica, fatte salve limitazioni
-attinenti alla conservazione;
+la riproduzione fotografica, fotomeccanica o numerica, fatte salve limitazioni attinenti alla conservazione;
 
 d.
 
@@ -237,9 +253,9 @@ Emolumenti
 (art. 24 cpv. 1 LAr)
 
 1 I servizi di base dell’Archivio federale quali il sostegno nell’identificazione e nella
-consultazione dei documenti sono gratuiti, sempre che essi siano compatibili con
-una gestione amministrativa razionale.
 
+consultazione dei documenti sono gratuiti, sempre che essi siano compatibili con una
+gestione amministrativa razionale.
 4
 
 Ordinanza sull’archiviazione
@@ -260,6 +276,7 @@ Mezzi di ricerca
 
 possono essere elaborati e pubblicati dall’Archivio federale a tale scopo.
 2 Mezzi di ricerca sono gli inventari, gli elenchi, gli indici, gli schedari tradizionali e
+
 gli schedari numerici, nonché altri mezzi ausiliari che rendono possibile l’accesso
 agli archivi enumerandoli o descrivendoli.
 3 I mezzi di ricerca contenenti come tali dati personali degni di particolare prote-
@@ -281,8 +298,8 @@ pratica.
 recente. I documenti allegati in seguito, che non contengono informazioni rilevanti
 per l’avanzamento della pratica, non vengono presi in considerazione ai fini del calcolo del termine.
 3 L’autorità competente può autorizzare a consultare fascicoli o pratiche per i quali il
-
 termine di protezione non è ancora scaduto:
+
 a.
 
 se la ricerca si concentra su documenti che non sono più soggetti al termine
@@ -297,11 +314,11 @@ Art. 14
 Proroga del termine di protezione
 (art. 11 e 12 LAr)
 
-1 Per gli archivi classificati in base a nomi di persona e contenenti dati personali de-
+1 Per gli archivi classificati in base a nomi di persona e contenenti dati personali
 
-gni di particolare protezione o profili della personalità si applica il termine di protezione prorogato a 50 anni di cui all’articolo 11 della legge, che nel caso particolare
-può essere raccorciato conformemente agli articoli 11 e 13 della legge o prorogato
-conformemente all’articolo 12 capoverso 2 della legge.
+degni di particolare protezione o profili della personalità si applica il termine di
+protezione prorogato a 50 anni di cui all’articolo 11 della legge, che nel caso particolare può essere raccorciato conformemente agli articoli 11 e 13 della legge o
+prorogato conformemente all’articolo 12 capoverso 2 della legge.
 
 5
 
@@ -310,13 +327,11 @@ conformemente all’articolo 12 capoverso 2 della legge.
 Diritti fondamentali
 
 2 Se un interesse pubblico o privato preponderante degno di protezione si oppone
-
 alla consultazione da parte di terzi, il termine di protezione ordinario di cui all’articolo 9 della legge può essere prorogato per determinate categorie di archivi o nel
 caso particolare. Per le categorie, il termine di protezione prorogato è, di principio,
 complessivamente di 50 anni.
-3 Un interesse pubblico preponderante degno di protezione si oppone alla consulta-
+3 Un interesse pubblico preponderante degno di protezione si oppone alla consultazione se quest’ultima è suscettibile di:
 
-zione se quest’ultima è suscettibile di:
 a.
 
 mettere in pericolo la sicurezza interna o esterna della Confederazione;
@@ -346,13 +361,11 @@ Richieste di consultazione in generale
 (art. 9, 11, 12 e 13 LAr)
 
 1 La consultazione degli archivi può essere richiesta oralmente o per scritto.
-2 Le richieste di consultazione durante il termine di protezione devono essere moti-
-
-vate per scritto.
+2 Le richieste di consultazione durante il termine di protezione devono essere motivate per scritto.
 3 Nel caso di richieste di consultazione di documenti soggetti ancora al termine di
-
 protezione occorre se del caso provare che essi erano già accessibili al pubblico,
 sempre che l’accesso al pubblico non sia disciplinato per legge.
+
 Art. 16
 
 Richieste di consultazione durante il termine di protezione prorogato
@@ -371,7 +384,6 @@ b.
 la persona interessata è deceduta da almeno tre anni.
 
 2 Qualora si tratti di una ricerca che non si riferisce espressamente a persone, basta
-
 una corrispondente dichiarazione scritta del richiedente.
 
 6
@@ -392,17 +404,16 @@ Art. 18
 Autorizzazione di consultazione durante i termini di protezione
 (art. 9, 11, 12 e 13 LAr)
 
-1 L’autorità competente autorizza la consultazione durante il termine di protezione
+1 L’autorità competente autorizza la consultazione durante il termine di protezione se
 
-se i pertinenti documenti relativi a fatti o persone erano accessibili al pubblico già
+i pertinenti documenti relativi a fatti o persone erano accessibili al pubblico già
 prima della scadenza del termine di protezione. Sono fatti salvi nuovi interessi pubblici o privati preponderanti degni di protezione contrari alla consultazione.
 2 L’autorità competente autorizza la consultazione durante il termine di protezione
 
 prorogato di cui all’articolo 11 capoversi 1 e 2 della legge se sono adempiute le
 condizioni di cui all’articolo 16 capoverso 1.
-3 L’autorità competente può, su richiesta dell’Archivio federale, autorizzare la con-
+3 L’autorità competente può, su richiesta dell’Archivio federale, autorizzare la consultazione durante il termine di protezione se:
 
-sultazione durante il termine di protezione se:
 a.
 
 prescrizioni legali non vi si oppongono; e
@@ -426,10 +437,9 @@ Oneri e condizioni
 (art. 13 cpv. 2 e 3 LAr)
 
 1 L’autorità che decide può subordinare l’autorizzazione di consultazione durante i
-termini di protezione a oneri e condizioni quali il divieto di sfruttamento di determinate parti di fascicoli o l’obbligo di rendere anonimi i dati.
-2 L’Archivio federale può richiedere alla persona che consulta gli archivi una dichia-
 
-razione scritta in cui essa afferma di aver preso conoscenza degli oneri e delle condizioni.
+termini di protezione a oneri e condizioni quali il divieto di sfruttamento di determinate parti di fascicoli o l’obbligo di rendere anonimi i dati.
+2 L’Archivio federale può richiedere alla persona che consulta gli archivi una dichiarazione scritta in cui essa afferma di aver preso conoscenza degli oneri e delle condizioni.
 3 In casi particolari l’autorità può esigere che il testo le venga presentato prima della
 pubblicazione.
 
@@ -448,12 +458,10 @@ Diritto all’informazione
 1 Chiunque può chiedere informazioni in merito a dati che lo concernono e che sono
 
 archiviati presso l’Archivio federale o presso servizi che archiviano in maniera autonoma i loro documenti.
-2 Prima di fornire le informazioni il servizio competente verifica l’identità del ri-
-
-chiedente e decide se è data la legittimazione di cui al capoverso 1.
+2 Prima di fornire le informazioni il servizio competente verifica l’identità del richiedente e decide se è data la legittimazione di cui al capoverso 1.
 3 Siffatta richiesta di informazioni non è accolta se i dati non sono più classificati in
-
-base al nome della persona interessata o se la comunicazione di informazioni è incompatibile con una gestione amministrativa razionale.
+base al nome della persona interessata o se la comunicazione di informazioni è
+incompatibile con una gestione amministrativa razionale.
 4 Per il resto il diritto all’informazione è disciplinato dalla legislazione sulla protezione dei dati.
 
 Art. 21
@@ -479,11 +487,12 @@ Procedura in caso di rifiuto di concedere la consultazione e le informazioni
 1 Prima di una decisione negativa o parzialmente positiva, al richiedente dev’essere
 
 concesso il diritto di essere udito. Su richiesta viene emanata una decisione impugnabile con ricorso.
-2 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19683
+2 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19684
 
-sulla procedura amministrativa. È fatta salva la procedura secondo l’articolo 15 capoverso 1 della legge.
+sulla procedura amministrativa. È fatta salva la procedura secondo l’articolo 15
+capoverso 1 della legge.
 
-3
+4
 
 8
 
@@ -530,10 +539,10 @@ i diritti di utilizzazione degli altri utenti non vengono limitati.
 
 scono a scopo di lucro, l’Archivio federale può rinunciare all’indennizzo.
 4 L’autorizzazione può essere subordinata a oneri e condizioni.
-5 Per l’utilizzazione a fini commerciali di archivi di servizi che archiviano in ma-
+5 Per l’utilizzazione a fini commerciali di archivi di servizi che archiviano in manie-
 
-niera autonoma i loro documenti, è necessario il consenso dell’Archivio federale.
-6 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19684
+ra autonoma i loro documenti, è necessario il consenso dell’Archivio federale.
+6 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19685
 
 sulla procedura amministrativa.
 Art. 25
@@ -544,7 +553,7 @@ Eccezioni all’inalienabilità degli archivi
 Gli archivi non possono essere alienati, salvo se essi sono disponibili in due o più
 esemplari identici e le copie non sono più necessarie.
 
-4
+5
 
 RS 172.021
 
@@ -559,22 +568,24 @@ Art. 26
 
 Diritto vigente: abrogazione
 
-1 Il regolamento del 15 luglio 19665 per l’Archivio federale è abrogato.
-2 L’articolo 15 dell’ordinanza del 14 giugno 19936 relativa alla legge federale sulla
+1 Il regolamento del 15 luglio 19666 per l’Archivio federale è abrogato.
+2 L’articolo 15 dell’ordinanza del 14 giugno 19937 relativa alla legge federale sulla
 
 protezione dei dati è abrogato.
 Art. 27
 
 Diritto vigente: modifica
 
-1. L’ordinanza del 10 dicembre 19907 sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione è modificata come segue:
+1. L’ordinanza del 10 dicembre 19908 sulla classificazione e il trattamento delle
+informazioni nel settore civile dell’amministrazione è modificata come segue:
 Art. 20
 ...
-2. L’ordinanza del 14 giugno 19938 relativa alla legge federale sulla protezione dei
+2. L’ordinanza del 14 giugno 19939 relativa alla legge federale sulla protezione dei
 dati è modificata come segue:
 Art. 27
 ...
-3. L’ordinanza del DDPS del 1° maggio 19909 sulla protezione d’informazioni militari è modificata come segue:
+3. L’ordinanza del DDPS del 1° maggio 199010 sulla protezione d’informazioni
+militari è modificata come segue:
 Art. 15
 ...
 Art. 28
@@ -583,11 +594,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-5
 6
 7
 8
 9
+10
 
 10
 
@@ -601,13 +612,13 @@ RS 510.411. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Ordinanza sull’archiviazione
 
-Allegato 110
+Allegato 111
 (art. 2 cpv. 1)
 
 Elenco degli organi federali
 (art. 1 cpv. 1 lett. b–d LAr)
 a. Unità amministrative dell’Amministrazione federale centrale:
-Conformemente all’allegato dell’ordinanza del 25 novembre 199811 sull’organizzazione del Governo e dell’Amministrazione.
+Conformemente all’allegato dell’ordinanza del 25 novembre 199812 sull’organizzazione del Governo e dell’Amministrazione.
 b. Unità amministrative dell’Amministrazione federale decentralizzata:
 Cancelleria federale
 –
@@ -653,11 +664,10 @@ Commissione della concorrenza
 
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni
-
-10
-11
-
 –
+
+11
+12
 
 Ufficio d’inchiesta sugli infortuni aeronautici
 
@@ -667,11 +677,8 @@ Ufficio d’inchiesta sugli infortuni di ferrovie, funivie e battelli
 
 –
 
-Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-
-–
-
-Commissione federale sugli infortuni aeronautici
+Servizio di sorveglianza della corrispondenza postale e del traffico delle
+telecomunicazioni
 
 Nuovo testo giusta il n. I dell’O del DFI del 30 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2003 2).
@@ -681,9 +688,13 @@ RS 172.010.1
 
 152.11
 
+Diritti fondamentali
+
 –
 
-Diritti fondamentali
+Commissione federale sugli infortuni aeronautici
+
+–
 
 Commissione federale delle comunicazioni
 
@@ -752,7 +763,8 @@ dell’assicurazione malattia
 
 –
 
-Commissione federale di ricorso in materia di assicurazione contro gli infortuni
+Commissione federale di ricorso in materia di assicurazione contro gli
+infortuni
 
 –
 
@@ -780,7 +792,7 @@ Ordinanza sull’archiviazione
 
 –
 
-Commissione svizzera di ricorso in materia d’asilo12
+Commissione svizzera di ricorso in materia d’asilo13
 
 –
 
@@ -846,7 +858,7 @@ Commissione federale di ricorso della concorrenza
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni
 
-12
+13
 
 –
 
@@ -860,8 +872,8 @@ Commissione di arbitrato in materia ferroviaria
 
 Autorità indipendente di ricorso in materia radiotelevisiva (AIRR)
 
-È fatto salvo l’art. 22 dell’O del DFI 18 dic. 1991 concernente la Commissione svizzera
-di ricorso in materia d’asilo (RS 142.317).
+È fatto salvo l’art. 21 dell’O dell’11 ago. 1999 concernente la Commissione svizzera di
+ricorso in materia d’asilo (RS 142.317).
 
 13
 
@@ -869,7 +881,7 @@ di ricorso in materia d’asilo (RS 142.317).
 
 Diritti fondamentali
 
-Allegato 213
+Allegato 214
 (art. 2 cpv. 2)
 
 Elenco degli istituti federali autonomi e delle istituzioni
@@ -919,7 +931,7 @@ Swissmedic, Istituto svizzero per gli agenti terapeutici
 
 b. Istituti tenuti ad offrire i loro documenti:
 
-13
+14
 
 14
 
@@ -938,13 +950,14 @@ Nuovo testo giusta il n. I dell’O del 30 nov. 2002, in vigore dal 1° gen. 200
 
 Ordinanza sull’archiviazione
 
-Allegato 314
+Allegato 315
 (art. 14 cpv. 5)
 
 Elenco degli archivi con termine di protezione prorogato
 (art. 12 cpv. 1 LAr)
 ➾ Archivi soggetti a un termine di protezione di 50 anni, conformemente all’articolo 12 capoverso 1 LAr e all’articolo 14 capoverso 5 OLAr
-➾ L’elenco può essere modificato o completato dal Dipartimento federale dell’interno. L’elenco più attuale viene conservato presso l’Archivio federale ed è accessibile al pubblico. L’Allegato attualizzato è pubblicato annualmente nella
+➾ L’elenco può essere modificato o completato dal Dipartimento federale dell’interno. L’elenco più attuale viene conservato presso l’Archivio federale ed è
+accessibile al pubblico. L’Allegato attualizzato è pubblicato annualmente nella
 Raccolta ufficiale.
 
 Segnatura del fondo
@@ -977,7 +990,7 @@ E 1050.8
 
 Geschäftsprüfungskommissionen
 der Eidg. Räte
-Militärkommissionen der Eidg. Räte17
+Militärkommissionen der Eidg. Räte18
 
 E 1060.1
 1993/119
@@ -987,21 +1000,22 @@ Parlamentarische Untersuchungskommission EJPD
 E 1003 (–)
 E 1005 (–)
 
-14
 15
 16
 17
+18
 
 Osservazioni
 
 Termine di protezione illimitato; vale solo per le liste di
-firme15.
-Termine di protezione illimitato; vale solo per le liste di
 firme16.
+Termine di protezione illimitato; vale solo per le liste di
+firme17.
 
 50 anni; vale solo se i relativi
 documenti contenuti nei fondi
-del DDPS sono soggetti al termine di protezione prorogato.
+del DDPS sono soggetti al
+termine di protezione prorogato.
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2003 2).
@@ -1009,12 +1023,13 @@ Conformemente agli art. 64 e 72 della LF del 17 dic. 1976 relativa ai diritti po
 (RS 161.1).
 Conformemente agli art. 64 e 72 della lF del 17 dic. 1976 relativa ai diritti politici
 (RS 161.1).
-Fatti salvi l’art. 27 cpv. 2 del R del 22 giu. 1990 del Consiglio nazionale (RS 171.13) e
-l’art. 20 cpv. 2 del R del 24 sett. 1986 del Consiglio degli Stati (RS 171.14), ossia a
-condizione che i verbali delle deliberazioni in merito a testi di legge normativi siano
+Fatti salvi l’art. 27 cpv. 2 del R del 22 giu. 1990 del Consiglio nazionale [RU 1990 954] e
+l’art. 20 cpv. 2 del R del 24 sett. 1986 del Consiglio degli Stati [RU 1987 2], che
+prevedevano che i verbali delle deliberazioni in merito a testi di legge normativi siano
 disponibili per inchieste scientifiche e per l’applicazione del diritto dopo la votazione
 finale, se del caso dopo la scadenza del termine di referendum o dopo la votazione
-popolare.
+popolare. Vedi ora l’art. 7 dell’O del 3 ott. 2003 sull’amministrazione parlamentare
+(RS 171.115).
 
 15
 
@@ -1062,10 +1077,11 @@ Amt für Bundesbauten
 50 anni; vale solo per i documenti relativi a mandati di
 rappresentanza di interessi
 esteri (posizione B.24), fatti
-salvi accordi internazionali,
-per es. con la Gran Bretagna,
-gli Stati Uniti e il Giappone, i
-quali sono soggetti a un termine di protezione superiore
+salvi accordi internazionali, per
+es. con la Gran Bretagna, gli
+Stati Uniti e il Giappone, i
+quali sono soggetti a un
+termine di protezione superiore
 a 50 anni.
 50 anni; fatti salvi accordi
 internazionali, per es. con la
@@ -1092,13 +1108,15 @@ a un termine di protezione
 superiore a 50 anni.
 50 anni; vale solo per i documenti concernenti impianti
 classificati. A seconda della
-durata di utilizzazione dell’impianto, viene deciso un termine
-di protezione superiore
+durata di utilizzazione
+dell’impianto, viene deciso un
+termine di protezione superiore
 a 50 anni.
 50 anni; vale solo per i documenti concernenti impianti
 classificati. A seconda della
-durata di utilizzazione dell’impianto, viene deciso un termine
-di protezione superiore
+durata di utilizzazione
+dell’impianto, viene deciso un
+termine di protezione superiore
 a 50 anni.
 
 16
@@ -1136,17 +1154,21 @@ Generalsekretariat des Eidg. Justizund Polizeidepartements
 50 anni; vale solo per i documenti concernenti costruzioni
 classificate e allegati relativi
 agli accordi. A seconda della
-durata di utilizzazione dell’impianto, viene deciso un termine
-di protezione superiore
+durata di utilizzazione
+dell’impianto, viene deciso un
+termine di protezione superiore
 a 50 anni.
 50 anni; vale solo per i documenti concernenti costruzioni
 classificate e allegati relativi
 agli accordi. A seconda della
-durata di utilizzazione dell’impianto, viene deciso un termine
-di protezione superiore
+durata di utilizzazione
+dell’impianto, viene deciso un
+termine di protezione superiore
 a 50 anni.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione
+dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione
+dello Stato.
 
 E 4113 (A)
 1982/54
@@ -1190,13 +1212,19 @@ Bundesamt für Geistiges Eigentum
 Handakten Bundesanwalt
 Rudolf Gerber
 
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione
+dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione
+dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione
+dello Stato.
 
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
-50 anni; vale solo per le richieste di reintegrazione.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione
+dello Stato.
+50 anni; vale solo per le
+richieste di reintegrazione.
+50 anni; vale solo per i documenti concernenti la protezione
+dello Stato.
 
 17
 
@@ -1251,40 +1279,42 @@ E 5465 (B) e (C)
 
 Direktion für Militärflugplätze
 
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
-50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione
+dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione
+dello Stato.
 50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2
-dell’ordinanza del 1° maggio
-1990 sulla protezione
-d’informazioni militari18.
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla
+protezione d’informazioni
+militari19.
 50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2
-dell’ordinanza del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla
+protezione d’informazioni
+militari.
 50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2
-dell’ordinanza del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla
+protezione d’informazioni
+militari.
 50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2
-dell’ordinanza del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla
+protezione d’informazioni
+militari.
 50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2
-dell’ordinanza del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla
+protezione d’informazioni
+militari.
 50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2
-dell’ordinanza del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla
+protezione d’informazioni
+militari.
 
-18
+19
 
 18
 
@@ -1330,10 +1360,10 @@ E 5486 (A)
 Baubüro Sargans
 
 50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2
-dell’ordinanza del 1° maggio
-1990 sulla protezione
-d’informazioni militari.
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla
+protezione d’informazioni
+militari.
 50 anni; a seconda della durata
 di utilizzazione dell’impianto,
 viene deciso un termine di
@@ -1386,11 +1416,13 @@ Flussbau und Talsperren
 
 50 anni; vale solo per i documenti concernenti impianti
 classificati. A seconda della
-durata di utilizzazione dell’impianto, viene deciso un termine
-di protezione superiore
+durata di utilizzazione
+dell’impianto, viene deciso un
+termine di protezione superiore
 a 50 anni.
-50 anni; vale solo per la posizione 33 sbarramenti e misure
-d’economia di guerra.
+50 anni; vale solo per la
+posizione 33 sbarramenti e
+misure d’economia di guerra.
 50 anni; vale solo per i calcoli
 delle piene repentine.
 
