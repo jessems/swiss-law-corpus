@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868"
 title: "Verordnung vom 6. Oktober 1997 über Frequenzmanagement und Funkkonzessionen (FKV)"
 short: "FKV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20010101-de-pdf-a.pdf"
+version: "2001-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20011115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20011115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Frequenzmanagement und Funkkonzessionen
 (FKV)
-vom 6. Oktober 1997 (Stand am 28. Dezember 2000)
+vom 6. Oktober 1997 (Stand am 20. November 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 22, 24, 26, 62 und 64 des Fernmeldegesetzes vom
@@ -35,15 +35,15 @@ Diese Verordnung regelt die Nutzung des Funkfrequenzspektrums und die Konzession
 2
 
 Werden mittels der Frequenznutzung konzessionierte Fernmeldedienste erbracht,
-so bleiben abweichende Bestimmungen der Verordnung vom 6. Oktober 19973 über
-Fernmeldedienste vorbehalten.
+so sind abweichende Bestimmungen der Verordnung vom 31. Oktober 20013 über
+Fernmeldedienste vorbehalten.4
 
 3
 
 Werden mittels der Frequenznutzung Rundfunkprogramme drahtlos verbreitet oder
 weiterverbreitet, so bleiben abweichende Bestimmungen des Bundesgesetzes vom
-21. Juni 19914 über Radio und Fernsehen und der Radio- und Fernsehverordnung
-vom 6. Oktober 19975 vorbehalten.
+21. Juni 19915 über Radio und Fernsehen und der Radio- und Fernsehverordnung
+vom 6. Oktober 19976 vorbehalten.
 
 4
 
@@ -62,10 +62,6 @@ c.
 
 Funkanlagen auf Wasser- oder Luftfahrzeugen ausserhalb des schweizerischen Territoriums oder Luftraums, die in amtlichen schweizerischen Registern eingetragen sind;
 
-d.
-
-Funkanlagen auf Satelliten mit schweizerischen Nutzungsrechten.
-
 AS 1997 2868
 1
 SR 784.10
@@ -74,18 +70,22 @@ SR 784.40
 3
 SR 784.101.1
 4
-SR 784.40
+Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2725).
 5
+SR 784.40
+6
 SR 784.401
 
 1
 
 784.102.1
 
+d.
 Art. 2
 
 Fernmeldeverkehr
 
+Funkanlagen auf Satelliten mit schweizerischen Nutzungsrechten.
 Begriffe
 
 In dieser Verordnung bedeutet:
@@ -118,7 +118,7 @@ Das Bundesamt für Kommunikation (Bundesamt) erstellt den nationalen Frequenzzuw
 
 3
 
-Der Frequenzzuweisungsplan basiert auf dem Internationalen Radioreglement6 sowie auf anderen internationalen Vereinbarungen. Militärische Bedürfnisse werden
+Der Frequenzzuweisungsplan basiert auf dem Internationalen Radioreglement7 sowie auf anderen internationalen Vereinbarungen. Militärische Bedürfnisse werden
 angemessen berücksichtigt.
 4
 
@@ -138,7 +138,7 @@ Vereinbarung angenommenen Plan zwecks Nutzung durch einen oder mehrere Frequenzn
 
 Das Bundesamt erstellt im Rahmen internationaler Vereinbarungen nationale Frequenzverteilungspläne.
 
-6
+7
 
 2
 
@@ -213,9 +213,9 @@ Art. 8
 Ausnahmen von der Konzessionspflicht
 
 Von der Konzessionspflicht ausgenommen sind Frequenznutzungen mit:
-a.7 Funkanlagen, die auf bestimmten Sammelfrequenzen benützt werden;
+a.8 Funkanlagen, die auf bestimmten Sammelfrequenzen benützt werden;
 
-7
+8
 
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999
 376).
@@ -233,10 +233,10 @@ Schweiz nicht länger als drei Monate benützt werden, wenn das Bundesamt
 mit der zuständigen ausländischen Fernmeldeverwaltung eine entsprechende
 Vereinbarung abgeschlossen hat;
 
-c.8 Anlagen, die als Funktelefonanlagen ausschliesslich in Verbindung mit einem leitungsgebundenen Fernmeldenetz als drahtlose Verlängerung des
+c.9 Anlagen, die als Funktelefonanlagen ausschliesslich in Verbindung mit einem leitungsgebundenen Fernmeldenetz als drahtlose Verlängerung des
 drahtgebundenen Anschlusses auf den entsprechenden Frequenzen benützt
 werden;
-d.9 Funkempfangsanlagen, die ausschliesslich für den Empfang von öffentlichen
+d.10 Funkempfangsanlagen, die ausschliesslich für den Empfang von öffentlichen
 Frequenzen wie zum Beispiel Flugfunk, Amateurfunk oder Jedermannsfunk
 benützt werden;
 e.
@@ -245,7 +245,7 @@ Funkanlagen, die ausschliesslich für Notrufe auf der ihnen dafür zugeteilten
 Frequenz benützt werden.
 
 2 Das Bundesamt bestimmt die Sammelfrequenzen nach Absatz 1 Buchstabe a und
-die Frequenzen nach Absatz 1 Buchstaben c und d dieses Artikels.10
+die Frequenzen nach Absatz 1 Buchstaben c und d dieses Artikels.11
 
 Art. 9
 
@@ -283,9 +283,9 @@ im Einzelfall, wie die Identifikation erfolgen muss.
 Ist die Identifikation nicht anders oder nur mit unverhältnismässigem Aufwand
 möglich, kann die Konzessionsbehörde verlangen, dass ihr der Inhalt des Funkverkehrs zugänglich gemacht wird.
 
-8
 9
 10
+11
 
 4
 
@@ -334,7 +334,7 @@ Art. 14
 Benützung der Funkanlage in Luftfahrzeugen
 
 Funkanlagen, die nicht ausschliesslich für die Teilnahme am Flugfunk oder am mobilen öffentlichen Informationsaustausch aus oder zu Luftfahrzeugen im Sinne des
-Internationalen Radioreglements11 bestimmt sind, dürfen in Luftfahrzeugen
+Internationalen Radioreglements12 bestimmt sind, dürfen in Luftfahrzeugen
 nur mit Bewilligung der Konzessionsbehörde und nur bis zu einer Flughöhe von 300
 m über Boden benützt werden. Vorbehalten bleiben die Bestimmungen über die
 Amateurfunkkonzession.
@@ -363,7 +363,7 @@ Entsprechen die Anlagen dem Stand der Technik, so entscheidet das Bundesamt
 über die zu treffenden Massnahmen. Entspricht die gestörte Anlage nicht dem Stand
 der Technik, so ist die Inhaberin der gestörten Anlage für die Beseitigung der Störung selber besorgt.
 
-11
+12
 
 SR 0.784.403
 
@@ -381,7 +381,7 @@ Wird eine Funkkonzession zum Erbringen von Fernmeldediensten beantragt, finden d
 
 2
 
-Wird eine Funkkonzession zur Verbreitung oder Weiterverbreitung von Rundfunkprogrammen beantragt, finden die Verfahrensbestimmungen des Bundesgesetzes vom 21. Juni 199112 über Radio und Fernsehen und der Radio- und Fernsehverordnung vom 6. Oktober 199713 Anwendung.
+Wird eine Funkkonzession zur Verbreitung oder Weiterverbreitung von Rundfunkprogrammen beantragt, finden die Verfahrensbestimmungen des Bundesgesetzes vom 21. Juni 199113 über Radio und Fernsehen und der Radio- und Fernsehverordnung vom 6. Oktober 199714 Anwendung.
 3
 
 Jede Person, die eine Konzession erwerben will, muss bei der Konzessionsbehörde
@@ -422,8 +422,8 @@ Art. 19
 Die Funkanlage der Konzessionärin darf auch benützt werden von:
 a.
 
-12
 13
+14
 
 6
 
@@ -453,20 +453,21 @@ Frequenzmanagement und Funkkonzessionen
 
 Ist für die Benützung einer Funkanlage ein Fähigkeitsausweis erforderlich, dürfen
 die in Absatz 1 genannten Personen die Funkanlage der Konzessionärin nur benützen, wenn sie einen solchen Ausweis besitzen.
-Art. 19a14
+Art. 19a15
 
 Entzug der Konzession
 
 Die Konzessionsbehörde kann die Konzession entziehen, wenn wesentliche Voraussetzungen zu ihrer Erteilung dahingefallen sind, insbesondere wenn sich die Konzessionärin einer notwendig gewordenen Änderung der Funkanlage oder des Funkbetriebs widersetzt oder die Gebühren nicht bezahlt.
 
 2. Abschnitt: Betriebsfunkkonzession
-Art. 20
+Art. 2016
 
 Inhalt
 
-Die Betriebsfunkkonzession berechtigt die Konzessionärin, eine Funkanlage zu dem
-in der Konzession umschriebenen betrieblichen Zweck zu benützen. Die Funkanlage
-wird in der Konzession bezeichnet.
+Die Betriebsfunkkonzession berechtigt die Konzessionärin, eine den Vorschriften
+entsprechende Funkanlage zu dem in der Konzession umschriebenen betrieblichen
+Zweck und unter den in Letzterer festgelegten Bedingungen, namentlich denjenigen
+im funktechnischen Netzbeschrieb, zu benützen.
 Art. 21
 
 Widerruf wegen Nichtausübung
@@ -499,11 +500,11 @@ Inhalt
 Die Amateurfunkkonzession 1 berechtigt die Konzessionärin, eine Funkanlage auf
 den Frequenzbändern des Amateurfunks in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio, Radiotelefonie, Faksimile und Fernsehen zu benützen.
 
-2 Die Amateurfunkkonzession 2 berechtigt die Konzessionärin, eine Funkanlage auf
-
-den Frequenzbändern des Amateurfunks über 30 MHz in den Betriebsarten Morse14
+15
+16
 
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2725).
 
 7
 
@@ -511,17 +512,19 @@ Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
 
 Fernmeldeverkehr
 
-telegrafie, Fernschreiben, Packet Radio, Radiotelefonie, Faksimile und Fernsehen zu
-benützen.15
+2 Die Amateurfunkkonzession 2 berechtigt die Konzessionärin, eine Funkanlage auf
+
+den Frequenzbändern des Amateurfunks über 30 MHz in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio, Radiotelefonie, Faksimile und Fernsehen zu
+benützen.17
 3
 
 Die Amateurfunkkonzession 3 berechtigt die Konzessionärin, eine Funkanlage auf
-den Frequenzbändern 144–146 MHz und 430–440 MHz in den Betriebsarten Fernschreiben, Packet Radio, Radiotelefonie und Faksimile zu benützen.16
+den Frequenzbändern 144–146 MHz und 430–440 MHz in den Betriebsarten Fernschreiben, Packet Radio, Radiotelefonie und Faksimile zu benützen.18
 
 4 Die Spitzenleistung beim Senderausgang darf für die Amateurfunkkonzessionen 1
 
 und 2 höchstens 1000 Watt und für die Amateurfunkkonzession 3 höchstens 25 Watt
-betragen.17
+betragen.19
 Art. 24
 1
 
@@ -545,7 +548,7 @@ b.
 
 für die Amateurfunkkonzession 2 den Radiotelegrafisten- oder den Radiotelefonistenausweis für Funkamateure;
 
-c.18 für die Amateurfunkkonzession 3 den Radiotelegrafistenausweis, den Radiotelefonistenausweis oder den Einsteigerausweis für Funkamateure.
+c.20 für die Amateurfunkkonzession 3 den Radiotelegrafistenausweis, den Radiotelefonistenausweis oder den Einsteigerausweis für Funkamateure.
 4
 
 Das Bundesamt regelt den Erwerb der Fähigkeitsausweise und die Anerkennung
@@ -562,19 +565,11 @@ Spitzenleistung beim Senderausgang
 
 Die Spitzenleistung beim Senderausgang ist die Durchschnittsleistung, die ein Sender während einer Periode der Hochfrequenzschwingung bei der höchsten Spitze der
 Modulationshüllkurve maximal abgeben darf.
-Art. 27
 
-Benützung der Funkanlage
-
-1
-
-Die Konzessionärin darf ihre Funkanlage nur zur Übertragung technischer Informationen über Sende- und Empfangsversuche sowie für persönliche Mitteilungen
-und Mitteilungen in Notfällen verwenden.
-
-15
-16
 17
 18
+19
+20
 
 8
 
@@ -585,9 +580,18 @@ Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
 
 Frequenzmanagement und Funkkonzessionen
 
-2
+Art. 27
 
 784.102.1
+
+Benützung der Funkanlage
+
+1
+
+Die Konzessionärin darf ihre Funkanlage nur zur Übertragung technischer Informationen über Sende- und Empfangsversuche sowie für persönliche Mitteilungen
+und Mitteilungen in Notfällen verwenden.
+
+2
 
 Nicht zulässig sind:
 a.
@@ -615,12 +619,12 @@ allen Höhen erlaubt.
 5
 
 Die Funkanlage der Inhaberin oder des Inhabers einer Amateurfunkkonzession 1
-oder 2 darf ohne Zustimmung der Konzessionsbehörde geändert werden.19
+oder 2 darf ohne Zustimmung der Konzessionsbehörde geändert werden.21
 
 6 Inhaberinnen und Inhaber einer Amateurfunkkonzession 3 dürfen nur im Handel
 
 erhältliche Funkanlagen betreiben. Anpassungen an diesen Geräten sind zulässig,
-sofern sie nicht den Senderteil betreffen.20
+sofern sie nicht den Senderteil betreffen.22
 Art. 28
 
 Dokumentation über die Funkanlage
@@ -647,7 +651,20 @@ Art. 30
 Funkanlage eines Amateurfunkvereins
 
 Wer Funkanlagen eines Amateurfunkvereins benützen will, muss den entsprechenden Fähigkeitsausweis besitzen.
+
+21
+22
+
+Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1088).
+Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
+
+9
+
+784.102.1
+
 Art. 31
+
+Fernmeldeverkehr
 
 Amateurfunkverzeichnis
 
@@ -658,18 +675,6 @@ Das Bundesamt kann ein Verzeichnis der Amateurfunker erstellen. Das Verzeichnis 
 2
 
 Der Eintrag in das Verzeichnis ist freiwillig.
-
-19
-20
-
-Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1088).
-Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
-
-9
-
-784.102.1
-
-Fernmeldeverkehr
 
 4. Abschnitt: Funkversuchskonzession
 Art. 32
@@ -722,6 +727,12 @@ räumlich und zeitlich begrenzten Rahmen Funkanlagen zu benützen, um ihre Funkt
 Wer Funkanlagen, zu deren Benützung ein Fähigkeitsausweis erforderlich ist, nach
 Absatz 1 benützen will, muss den entsprechenden Fähigkeitsausweis besitzen.
 
+10
+
+Frequenzmanagement und Funkkonzessionen
+
+784.102.1
+
 6. Abschnitt: Jedermannsfunkkonzession
 Art. 36
 1
@@ -733,12 +744,6 @@ Jedermannsfunkanlagen am Kurzstreckensprech- und Kurzstreckendatenfunk teilzuneh
 
 Das Bundesamt bestimmt die Frequenzbänder und die weiteren funktechnischen
 Einzelheiten.
-
-10
-
-Frequenzmanagement und Funkkonzessionen
-
-784.102.1
 
 5. Kapitel: Schlussbestimmungen
 Art. 37
@@ -775,35 +780,26 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Fernmelde-Konzessionsverordnung vom 25. März 199221;
+die Fernmelde-Konzessionsverordnung vom 25. März 199223;
 
 b.
 
-die Verordnung des EVED vom 31. März 199222 zur Fernmelde-Konzessionsverordnung;
+die Verordnung des EVED vom 31. März 199224 zur Fernmelde-Konzessionsverordnung;
 
 c.
 
-die Fernmelde- und Rundfunk-Prüfungsverordnung vom 25. März 199223.
+die Fernmelde- und Rundfunk-Prüfungsverordnung vom 25. März 199225.
 
 Art. 40
 
 Änderung geltenden Rechts
 
-Die Binnenschifffahrtsverordnung vom 8. November 197824 wird wie folgt geändert:
-Art. 133 Abs. 1
-Aufgehoben
-Art. 41
+Die Binnenschifffahrtsverordnung vom 8. November 197826 wird wie folgt geändert:
 
-Hängige Konzessionsgesuche
-
-Vor dem Inkrafttreten dieser Verordnung eingereichte Konzessionsgesuche, die bei
-Inkrafttreten dieser Verordnung hängig sind, werden von der Konzessionsbehörde
-nach neuem Recht geprüft und beurteilt.
-
-21
-22
 23
 24
+25
+26
 
 [AS 1992 873, 1993 2548, 1995 747 5239]
 [AS 1992 1093, 1993 2795, 1994 1764 1932, 1995 1212 3546 5500]
@@ -814,9 +810,18 @@ SR 747.201.1
 
 784.102.1
 
-Art. 42
-
 Fernmeldeverkehr
+
+Art. 133 Abs. 1
+Aufgehoben
+Art. 41
+
+Hängige Konzessionsgesuche
+
+Vor dem Inkrafttreten dieser Verordnung eingereichte Konzessionsgesuche, die bei
+Inkrafttreten dieser Verordnung hängig sind, werden von der Konzessionsbehörde
+nach neuem Recht geprüft und beurteilt.
+Art. 42
 
 Konzessionen nach bisherigem Recht
 
@@ -824,16 +829,16 @@ Die Rechte und Pflichten der Inhaberinnen und Inhaber von Konzessionen nach bish
 folgenden Regelungen:
 a.
 
-Die bisherige Leitungskonzession nach Artikel 51 der Fernmelde-Konzessionsverordnung vom 25. März 199225 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
+Die bisherige Leitungskonzession nach Artikel 51 der Fernmelde-Konzessionsverordnung vom 25. März 199227 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
 
 b.
 
-Die bisherige Funk-Installationskonzession nach Artikel 49 der FernmeldeKonzessionsverordnung vom 25. März 199226 wird mit Inkrafttreten der
+Die bisherige Funk-Installationskonzession nach Artikel 49 der FernmeldeKonzessionsverordnung vom 25. März 199228 wird mit Inkrafttreten der
 vorliegenden Verordnung ersetzt durch die Funkkonzession für Vorführungen.
 
 c.
 
-Die Konzession für Hausinstallationen nach Artikel 22 der Fernmelde-Konzessionsverordnung vom 25. März 199227 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
+Die Konzession für Hausinstallationen nach Artikel 22 der Fernmelde-Konzessionsverordnung vom 25. März 199229 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
 
 Art. 43
 
@@ -841,9 +846,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-25
-26
 27
+28
+29
 
 12
 
