@@ -4,8 +4,8 @@ sr: "916.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/51"
 title: "Ordonnance du 7 décembre 1998 sur la production et la mise en circulation du matériel végétal de multiplication (Ordonnance sur le matériel de multiplication)"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20020601-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ du matériel végétal de multiplication
 916.151
 
 (Ordonnance sur les semences)
-du 7 décembre 1998 (Etat le 14 mai 2002)
+du 7 décembre 1998 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
-vu les art. 158, al. 2, 160, al. 1 à 5, 161, 162, 164 et 177 de la loi du 29 avril 1998
-sur l’agriculture1,2
+vu les art. 148a, al. 3, 159a, 160, al. 1 à 5, 161, 162, 164 et 177 de la loi du 29 avril
+1998 sur l’agriculture (LAgr)1,
+vu l’art. 17 de la loi du 21 mars 2003 sur le génie génétique (LGG)2,3
 arrête:
 
 Section 1
@@ -44,7 +45,7 @@ de plantes fourragères destinées à un usage non agricole;
 
 c.
 
-de plantes ornementales.3
+de plantes ornementales.4
 
 2 Elle ne s’applique pas au matériel destiné exclusivement à l’exportation vers les
 
@@ -62,18 +63,16 @@ porte-greffes et toutes autres parties de plante, y compris le matériel obtenu
 par production in vitro, qui sont destinés à être multipliés, semés, plantés ou
 replantés;
 
-b.
-
-mise en circulation: toute cession à titre onéreux ou gratuit ainsi que
-l’importation;
-
 RO 1999 420
 1
 RS 910.1
 2
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 943).
+RS 814.91
 3
+Nouvelle teneur selon le ch. I 5 de l’O du 19 nov. 2003 sur les modifications
+d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004
+(RO 2003 4793).
+4
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 943).
 
@@ -82,6 +81,11 @@ Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er
 916.151
 
 Agriculture
+
+b.
+
+mise en circulation: toute cession à titre onéreux ou gratuit ainsi que
+l’importation;
 
 c.
 
@@ -147,17 +151,16 @@ variété connue: une variété qui:
 1. est enregistrée dans le catalogue des variétés ou qui fait l’objet d’une
 procédure d’enregistrement,
 2. est enregistrée dans un catalogue national d’un autre pays ou dans un
-catalogue international ou qui fait l’objet d’une procédure
-d’enregistrement, pour autant qu’il existe avec ce pays ou l’organisation
-internationale un accord de reconnaissance réciproque des dispositions
-relatives à l’enregistrement des variétés en vue de leur mise en circulation ou des dispositions relatives à la protection des obtentions végétales,
-
-Semences
+catalogue international ou qui fait l’objet d’une procédure d’enregistrement, pour autant qu’il existe avec ce pays ou l’organisation internationale un accord de reconnaissance réciproque des dispositions re-
 
 916.151
 
+Semences
+
 3.
 
+latives à l’enregistrement des variétés en vue de leur mise en circulation
+ou des dispositions relatives à la protection des obtentions végétales,
 a figuré dans le catalogue des variétés ou dans un catalogue étranger ou
 international selon le ch. 2.
 
@@ -202,11 +205,11 @@ qu’elle peut en tout temps être contrôlée par l’office;
 d.
 
 la dénomination de la variété satisfait aux exigences fixées à l’art. 6 de la loi
-fédérale du 20 mars 1975 sur la protection des obtentions végétales4.
+fédérale du 20 mars 1975 sur la protection des obtentions végétales5.
 
 2 Le département peut prévoir des dérogations aux conditions d’enregistrement en
-particulier pour:
 
+particulier pour:
 a.
 
 les variétés destinées exclusivement à la mise en circulation à l’étranger sous
@@ -224,13 +227,11 @@ d.
 
 les variétés composantes et les mélanges de lignées;
 
-e.5 les variétés de graminées de plantes fourragères destinées exclusivement à
+e.6 les variétés de graminées de plantes fourragères destinées exclusivement à
 un usage non agricole.
-3 Il peut fixer des exigences spécifiques déterminant la valeur culturale et d’utilisation; il peut, pour certaines espèces, fixer d’autres conditions en sus de celles fixées
-à l’al. 1.
 
-4
 5
+6
 
 RS 232.16
 Introduite par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
@@ -242,8 +243,13 @@ Introduite par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2
 
 Agriculture
 
-4 A titre exceptionnel, l’office peut enregistrer une variété qui ne remplit pas les exigences mentionnées à l’al. 3, si elle présente des caractéristiques positives compensant largement certaines insuffisances.
+3 Il peut fixer des exigences spécifiques déterminant la valeur culturale et d’utilisa-
 
+tion; il peut, pour certaines espèces, fixer d’autres conditions en sus de celles fixées
+à l’al. 1.
+4 A titre exceptionnel, l’office peut enregistrer une variété qui ne remplit pas les exi-
+
+gences mentionnées à l’al. 3, si elle présente des caractéristiques positives compensant largement certaines insuffisances.
 Art. 6
 
 Sélection conservatrice
@@ -260,10 +266,12 @@ Durée de l’enregistrement
 
 1 La durée d’enregistrement d’une variété est de dix ans.
 2 L’enregistrement d’une variété peut être renouvelé par périodes de dix ans, pour
+
 autant que les conditions requises quant à la distinction, la stabilité et l’homogénéité
 soient toujours remplies.
-3 La demande de prolongation doit être présentée à l’office deux ans avant l’expiration de l’enregistrement.
+3 La demande de prolongation doit être présentée à l’office deux ans avant l’expira-
 
+tion de l’enregistrement.
 Art. 8
 
 Retrait du catalogue
@@ -282,7 +290,26 @@ d’enregistrement ou de la procédure d’enregistrement;
 c.
 
 à la demande de l’obtenteur ou de son représentant, sauf si une sélection
-conservatrice reste assurée.
+conservatrice reste assurée;
+
+d.7 si la variété produit des effets secondaires intolérables sur l’être humain, les
+animaux ou l’environnement;
+e.8 si les conditions de la mise en œuvre des mesures de précaution visées à
+l’art. 148a, al. 1, LAgr sont remplies.
+
+7
+8
+
+4
+
+Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4921).
+Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4921).
+
+916.151
+
+Semences
 
 Art. 9
 
@@ -292,31 +319,28 @@ Liste des variétés
 
 blie; il fixe les conditions d’enregistrement et de retrait.
 2 Il règle la procédure d’examen des variétés et d’enregistrement dans la liste ainsi
+
 que le droit d’accès aux documents.
 3 L’office est habilité à édicter les listes des variétés.
 
-4
-
-916.151
-
-Semences
-
-Art. 9a6
+Art. 9a9
 
 Variétés génétiquement modifiées
 
 1 Le matériel d’une variété génétiquement modifiée ne peut être mis en circulation
 
-que si la variété est autorisée.7
+que si la variété est autorisée.10
 2 Lorsqu’une variété génétiquement modifiée est utilisée pour la sélection, les varié-
 
 tés qui en descendent sont également considérées comme génétiquement modifiées,
 sauf s’il est démontré qu’elles ne contiennent plus la modification génétique.
-3 Une variété figurant déjà dans le catalogue des variétés, mais qui a ensuite été génétiquement modifiée, doit faire l’objet d’une nouvelle homologation.
-4 Le matériel de plantes génétiquement modifiées qui n’est pas mis en circulation en
-tant que variété doit également faire l’objet d’une autorisation.8
+3 Une variété figurant déjà dans le catalogue des variétés, mais qui a ensuite été gé-
 
-Art. 9b9
+nétiquement modifiée, doit faire l’objet d’une nouvelle homologation.
+4 Le matériel de plantes génétiquement modifiées qui n’est pas mis en circulation en
+
+tant que variété doit également faire l’objet d’une autorisation.11
+Art. 9b12
 
 Procédure d’homologation des variétés génétiquement modifiées
 
@@ -326,19 +350,22 @@ déposées auprès de l’office.
 2 Le dossier de demande doit satisfaire aux exigences de la présente ordonnance
 
 ainsi qu’à celles de l’art. 14 de l’ordonnance du 25 août 1999 sur la dissémination
-dans l’environnement10.
-3 L’office dirige et coordonne la procédure d’homologation conformément à
+dans l’environnement13.
+3 L’office
+
+dirige et coordonne la procédure d’homologation conformément à
 l’ordonnance sur la dissémination dans l’environnement. Il procède aux essais sur le
 terrain nécessaires, le cas échéant, à l’octroi de l’autorisation si ceux-ci ne présentent
 pas de danger pour l’homme et l’environnement; à cet effet, il consulte au préalable
 l’Office fédéral de l’environnement, des forêts et du paysage (OFEFP).
+
 4 L’office octroie l’autorisation de mise dans le commerce seulement si:
 
-6
-7
-8
 9
 10
+11
+12
+13
 
 a.
 
@@ -363,10 +390,13 @@ RS 814.911
 
 Agriculture
 
+5 Si les conditions définies à l’art. 148a LAgr sont remplies, l’office peut refuser
+d’octroyer une autorisation, assortir cette autorisation de charges ou de conditions,
+ou retirer l’autorisation d’une variété génétiquement modifiée déjà dans le commerce. 14
+
 Section 3
-
-Certification, production et mise en circulation
-
+Certification, production, mise en circulation et interdiction
+d’utilisation15
 Art. 10
 
 Catégories de matériel
@@ -406,13 +436,19 @@ circulation à certaines catégories.
 4 Il peut autoriser l’usage de synonymes pour le matériel de pré-base de certaines
 
 espèces.
-5 Il fixe les exigences spécifiques auxquelles doivent satisfaire les différentes catégories.
+5 Il fixe les exigences spécifiques auxquelles doivent satisfaire les différentes catégo-
 
+ries.
 Art. 11
 
 Certification du matériel
 
 1 Seul peut être certifié (s.l.):
+
+14
+15
+
+6
 
 a.
 
@@ -431,6 +467,15 @@ d.
 
 le matériel provenant de parcelles répondant aux exigences de production;
 
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4921).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4921).
+
+916.151
+
+Semences
+
 e.
 
 le matériel remplissant les exigences applicables à sa catégorie.
@@ -440,22 +485,19 @@ le matériel remplissant les exigences applicables à sa catégorie.
 doivent satisfaire les parcelles et les lots de matériel.
 3 Il règle la procédure applicable à la certification des lots de matériel.
 
-6
-
-916.151
-
-Semences
-
 Art. 12
 
 Production de matériel certifié (s.l.)
 
 1 Quiconque entend produire du matériel certifié (s.l.) doit requérir un agrément au
 
-sens de l’art. 160, al. 2 de la loi du 29 avril 1998 sur l’agriculture11.
-2 Peut produire du matériel certifié (s.l.) quiconque dispose du personnel et de
+sens de l’art. 160, al. 2, LAgr.
+2 Peut
+
+produire du matériel certifié (s.l.) quiconque dispose du personnel et de
 l’équipement garantissant une qualité de travail satisfaisante à toutes les étapes de la
 production.
+
 3 Le département fixe les exigences auxquelles doivent satisfaire les entreprises de
 
 production et règle la procédure d’agrément.
@@ -470,9 +512,9 @@ Production de matériel non certifié (s.l.)
 commercial, de matériel standard ou de matériel CAC ou pour les mélanges et les
 lots de matériel de ces catégories.
 2 Il peut soumettre les entreprises produisant certaines espèces à l’agrément et fixer
+
 les exigences auxquelles doivent satisfaire les parcelles de production. Il règle la
 procédure.
-
 Art. 14
 
 Conditions requises pour la mise en circulation
@@ -495,81 +537,75 @@ est établie, elle figure dans ladite liste lorsqu’il s’agit d’un matérie
 (s.l.) produit en Suisse.
 
 2 Le département peut prévoir des exceptions, pour la conservation et l’utilisation
+
 des ressources phytogénétiques pour l’alimentation et l’agriculture, pour les variétés
 expérimentales, pour la recherche ou pour certaines utilisations d’importance mineure.
 3 En cas de difficultés passagères d’approvisionnement général, l’office peut autori-
 
 ser la mise en circulation de matériel de secours qui ne correspond pas entièrement
 aux exigences.
-4 Le matériel ne peut être mis en circulation que s’il est emballé et étiqueté conformément aux exigences fixées à l’art. 17.
-5 Le département fixe les règles applicables durant la période pendant laquelle le
-matériel d’une variété peut être mis en circulation après l’expiration de la durée de
-son enregistrement dans le catalogue.
-
-11
-
-RS 910.1
 
 7
 
 916.151
 
-Art. 14a12
-
 Agriculture
+
+4 Le matériel ne peut être mis en circulation que s’il est emballé et étiqueté confor-
+
+mément aux exigences fixées à l’art. 17.
+5 Le département fixe les règles applicables durant la période pendant laquelle le
+
+matériel d’une variété peut être mis en circulation après l’expiration de la durée de
+son enregistrement dans le catalogue.
+Art. 14a16
 
 Présence d’impuretés constituées d’organismes génétiquement
 modifiés
 
 1 Quiconque met en circulation du matériel non génétiquement modifié prend toutes
 
-les dispositions possibles pour empêcher la présence d’impuretés constituées d'organismes génétiquement modifiés. Quiconque importe un tel matériel et le vend à des
+les dispositions possibles pour empêcher la présence d’impuretés constituées d’organismes génétiquement modifiés. Quiconque importe un tel matériel et le vend à des
 tiers doit disposer à cette fin d’un système d’assurance qualité adéquat. L’office doit
 pouvoir, à sa demande, examiner toutes les mesures prises en matière d’assurance
 qualité.
 2 Quiconque veut mettre en circulation du matériel génétiquement modifié autorisé
-
 prend toutes les mesures prévues à l’al. 1 pour empêcher la présence d’impuretés
 constituées d’organismes génétiquement modifiés non autorisés.
 3 Un lot de matériel qui contient moins de 0,5 % de matériel provenant d’une variété
 
 génétiquement modifiée non autorisée et dont la compatibilité avec l’environnement
 a été constatée selon l’ordonnance du 25 août 1999 sur la dissémination dans
-l’environnement13 ou par une procédure étrangère équivalente effectuée dans des
+l’environnement17 ou par une procédure étrangère équivalente effectuée dans des
 conditions comparables peut être mis en circulation sans autorisation, conformément
 à l’art. 9a, si:
+
+16
+17
+18
+19
+
+8
+
 a.
 
 les organismes génétiquement modifiés sont autorisés en vertu de l’art. 15,
-al. 2, de l’ordonnance du 1er mars 1995 sur les denrées alimentaires14 lorsque la variété en question est destinée à la fabrication de denrées alimentaires, d’additifs ou d’auxiliaires technologiques au sens de ladite ordonnance
-ou de produits qui servent à en fabriquer, ou
+al. 2, de l’ordonnance du 1er mars 1995 sur les denrées alimentaires18 lorsque
+la variété en question est destinée à la fabrication de denrées alimentaires,
+d’additifs ou d’auxiliaires technologiques au sens de ladite ordonnance ou de
+produits qui servent à en fabriquer, ou
 
 b.
 
 les organismes génétiquement modifiés figurent sur la liste des aliments pour
 animaux OGM, prévue à l’art. 6, al. 1, de l’ordonnance du 26 mai 1999 sur
-les aliments pour animaux15 lorsque la variété en question est destinée à la
+les aliments pour animaux19 lorsque la variété en question est destinée à la
 fabrication de matières premières ou d’aliments simples au sens de ladite ordonnance, ou
 
 c.
 
 la variété en question n’est destinée qu’à la fabrication de matière première
 renouvelable ou n’est utilisée que dans l’horticulture productrice.
-
-4 Après consultation de l’OFEFP et de l’Office fédéral de la santé publique, l’office
-publie une liste des organismes génétiquement modifiés qui satisfont aux exigences
-figurant à l’al. 3.
-5 Lorsque, pour une espèce donnée, la norme de pureté variétale minimale est supérieure à 99,5 %, la tolérance est abaissée en conséquence.
-6 L’office peut définir les méthodes d’analyse visant à contrôler le pourcentage du
-
-matériel génétiquement modifié.
-
-12
-13
-14
-15
-
-8
 
 Introduit par le ch. I de l’O du 5 juin 2000 (RO 2000 1646).
 RS 814.911
@@ -580,6 +616,14 @@ RS 916.307
 
 Semences
 
+4 En accord avec l’OFEFP et l’Office fédéral de la santé publique, l’office publie
+une liste des organismes génétiquement modifiés qui satisfont aux exigences figurant à l’al. 3.20
+5 Lorsque, pour une espèce donnée, la norme de pureté variétale minimale est supé-
+
+rieure à 99,5 %, la tolérance est abaissée en conséquence.
+6 L’office peut définir les méthodes d’analyse visant à contrôler le pourcentage du
+
+matériel génétiquement modifié.
 7 S’il y a des raisons de penser qu’un organisme génétiquement modifié au sens de
 
 l’al. 3 présente un risque pour l’environnement et, partant, pour l’être humain,
@@ -604,10 +648,10 @@ reconnues équivalentes.
 3 Le département peut autoriser pour certaines espèces la mise en circulation de ma-
 
 tériels de variétés admises dans un catalogue étranger ou international si les dispositions régissant l’enregistrement des variétés dans un tel catalogue sont équivalentes
-aux dispositions de la présente ordonnance.16
+aux dispositions de la présente ordonnance.21
 4 Lorsque les exigences du pays d’origine ne satisfont pas aux conditions de l’al. 1,
-let. a, le département peut soumettre à autorisation l’importation de certaines catégories de matériel. L’office autorise l’importation du matériel s’il satisfait aux exigences de la présente ordonnance et aux dispositions qui en découlent.
 
+let. a, le département peut soumettre à autorisation l’importation de certaines catégories de matériel. L’office autorise l’importation du matériel s’il satisfait aux exigences de la présente ordonnance et aux dispositions qui en découlent.
 Art. 16
 
 Obligation de s’annoncer et agrément
@@ -618,7 +662,23 @@ l’office.
 2 Le département peut soumettre à l’agrément les entreprises qui mettent en circula-
 
 tion du matériel d’espèces d’une importance particulière.
+
+20
+
+21
+
+Nouvelle teneur selon le ch. I 5 de l’O du 19 nov. 2003 sur les modifications
+d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004
+(RO 2003 4793).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 943).
+
+9
+
+916.151
 Art. 17
+
+Agriculture
 
 Etiquetage et emballage
 
@@ -627,59 +687,68 @@ Etiquetage et emballage
 culation. Les indications figurant sur l’étiquette sont indélébiles et rédigées dans une
 langue officielle.
 2 Le département peut exiger que le matériel non certifié (s.l.) soit accompagné
-
 d’une étiquette officielle ou d’un document du fournisseur lors de sa mise en circulation.
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 943).
-
-9
-
-916.151
-
-Agriculture
-
 3 Tout traitement chimique ou autre du matériel doit être mentionné sur l’étiquette
 officielle, sur une étiquette du fournisseur ou sur l’emballage, conformément aux
-prescriptions de l’ordonnance du 23 juin 1999 sur les produits phytosanitaires17.18
+prescriptions de l’ordonnance du 23 juin 1999 sur les produits phytosanitaires22.23
 4 Les étiquettes des emballages contenant du matériel de secours doivent indiquer
+
 qu’il s’agit d’un matériel soumis à des exigences réduites.
 4bis Les étiquettes destinées aux emballages contenant du matériel génétiquement
 
-modifié doivent comporter l’indication «X OGM»19 ou «X génétiquement modifié».
-Si le pourcentage de ce matériel ne dépasse pas 0,5 %, on peut renoncer à apposer
-cette indication.20
-5 L’emballage d’un matériel certifié (s.l.) est conçu de façon que le système de fermeture ou l’étiquette officielle soit détérioré lors de l’ouverture de l’emballage.
+modifié doivent comporter la mention «X génétiquement modifié». On peut renoncer à apposer cette mention sur des emballages de matériel contenant, indépendamment de la volonté du fabricant ou de l’importateur, des traces d’organismes génétiquement modifiés autorisés ou agréés en vertu de l’art. 14a, al. 3, si leur pourcentage
+ne dépasse pas 0,5 %.24
+5 L’emballage d’un matériel certifié (s.l.) est conçu de façon que le système de fer-
+
+meture ou l’étiquette officielle soit détérioré lors de l’ouverture de l’emballage.
 6 Le département peut fixer des exigences supplémentaires relatives à l’étiquetage, à
 
 l’emballage et à leur fermeture. Il peut prévoir des exceptions relatives à l’emballage
 et à sa fermeture pour certaines espèces.
+Art. 17a25
+
+Interdiction d’utilisation
+
+Lorsque qu’une variété est retirée du catalogue des variétés en vertu de l’art. 8, let. d
+ou e ou que l’autorisation accordée pour une variété génétiquement modifiée est refusée ou retirée, l’office peut interdire avec effet immédiat l’utilisation de la variété
+concernée s’il y a lieu de s’attendre à des effets secondaires aux conséquences graves.
+
+22
+23
+24
+
+25
+
+10
+
+RS 916.161
+Nouvelle teneur selon le ch. 7 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161).
+Introduit par le ch. 3 de l’annexe 5 à l’O du 25 août 1999 sur la dissémination dans
+l’environnement (RS 814.911). Nouvelle teneur selon le ch. I 5 de l’O du 19 nov. 2003
+sur les modifications d’ordonnances dues à la loi sur le génie génétique, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4793).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4921).
+
+916.151
+
+Semences
 
 Section 4
 
-Aides financières pour la production de semences21
+Aides financières pour la production de semences26
 
 Art. 18
+
+Aides financières pour le maïs et les plantes fourragères27
+
 1 Afin de garantir une production indigène adéquate de semences de maïs et de
 
 plantes fourragères, l’office accorde des aides financières à des organisations aptes à
-promouvoir cet objectif.22
+promouvoir cet objectif.28
 2 Il décide sur requête de la répartition des aides financières entre les organisations
 intéressées et conclut avec celles-ci un contrat portant sur les prestations, les conditions et les charges liées à l’aide financière.
 3 Le plafond annuel des aides financières s’élève à:
-
-17
-18
-19
-20
-
-21
-22
-23
-
-10
 
 a.
 
@@ -687,25 +756,19 @@ a.
 
 b.
 
-300 000 francs pour les plantes fourragères.23
+300 000 francs pour les plantes fourragères.29
 
-RS 916.161
-Nouvelle teneur selon le ch. 7 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
-phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161).
-X = nom de l’organisme génétiquement modifié
-Introduit par le ch. 3 de l’annexe 5 à l’O du 25 août 1999 sur la dissémination dans
-l’environnement (RS 814.911). Nouvelle teneur selon le ch. I de l’O du 5 juin 2000
-(RO 2000 1646).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
-(RO 2001 333).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
-(RO 2001 333).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
-(RO 2001 333).
+Art. 18a30
 
-916.151
+Aide financière pour les semences de soja
 
-Semences
+1 En vue de garantir une production de semences de soja appropriée dans le pays,
+
+des aides financières peuvent être octroyées à des organisations qualifiées.
+2 L’office décide sur requête de la répartition des aides financières entre les organi-
+
+sations intéressées et conclut avec celles-ci un contrat portant sur les prestations, les
+conditions et les charges liées à l’aide financière.
 
 Section 5
 
@@ -723,6 +786,28 @@ Procédure d’opposition
 
 Le département peut établir une procédure d’opposition contre les décisions de première instance prises lors des contrôles prévus par la présente ordonnance et par les
 dispositions qui en découlent.
+26
+27
+28
+29
+30
+
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
+(RO 2001 333).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4921).
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
+(RO 2001 333).
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
+(RO 2001 333).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4921).
+
+11
+
+916.151
+
+Agriculture
 
 Section 6
 
@@ -751,18 +836,14 @@ tonales d’exécution.
 
 téressés qui le conseillent dans l’exécution de la présente ordonnance et des dispositions qui en découlent.
 4 Il peut prélever, faire prélever ou réclamer des échantillons et les analyser ou les
+
 faire analyser aux frais des entreprises qui font certifier, produisent ou mettent en
 circulation du matériel.
-5 Il peut charger des organisations de contrôles indépendantes de l’exécution de certaines tâches qui lui incombent. Les organisations de contrôle peuvent percevoir des
+5 Il peut charger des organisations de contrôles indépendantes de l’exécution de cer-
+
+taines tâches qui lui incombent. Les organisations de contrôle peuvent percevoir des
 émoluments équitables pour couvrir leurs frais.
-
-11
-
-916.151
-
 Art. 23
-
-Agriculture
 
 Dispositions transitoires
 
@@ -772,10 +853,38 @@ en circulation de matériel produit conformément à l’ancien droit est autori
 2 Il peut prévoir des dispositions transitoires pour les variétés mises en circulation
 
 avant l’entrée en vigueur de la présente ordonnance et qui ne satisfont pas aux exigences fixées pour l’enregistrement dans le catalogue des variétés.
+Art. 23a31
+
+Disposition transitoire concernant la modification
+du 19 novembre 2003
+
+Jusqu’au 31 décembre 2005, les services fédéraux concernés vérifient si les organismes génétiquement modifiés figurant sur la liste mentionnée à l’art. 14a, al. 4,
+remplissent aussi les exigences de la LGG, et décident si ces organismes peuvent
+continuer à figurer sur la liste. Les organismes génétiquement modifiés qui ne remplissent pas les exigences de la loi sur le génie génétique peuvent être semés pendant
+
+31
+
+12
+
+Introduit par le ch. I 5 de l’O du 19 nov. 2003 sur les modifications d’ordonnances dues à
+la loi sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4793).
+
+916.151
+
+Semences
+
+un an après la décision des services fédéraux concernés, et jusqu’au 31 décembre
+2006 au plus tard.
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-12
+13
+
+916.151
+
+14
+
+Agriculture
