@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088"
 title: "Ordonnance du 30 novembre 1981 relative à la loi fédérale encourageant la construction et l'accession à la propriété de logements (OLCAP)"
 short: "OLCAP"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20010101-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2088_2088_2088-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,16 +17,16 @@ et l’accession à la propriété de logements
 843.1
 
 (OLCAP)1
-du 30 novembre 1981 (Etat le 19 décembre 2000)
+du 30 novembre 1981 (Etat le 30 mars 2004)
 
 Le Conseil fédéral suisse,
-vu l’article 67 de la loi fédérale du 4 octobre 19742 encourageant la construction
-et l’accession à la propriété de logements (loi),
+vu l’art. 67 de la loi fédérale du 4 octobre 1974 encourageant la construction
+et l’accession à la propriété de logements2 (loi),
 arrête:
 
-Titre premier:
+Titre 1
 Encouragement de la construction de logements en général
-Chapitre premier:3 Equipement
+Chapitre 13 Equipement
 Art. 14
 
 Contributions d’équipement des propriétaires fonciers
@@ -45,7 +45,9 @@ b.
 
 part des frais à la charge des propriétaires se calcule, pour chacune des catégories
 d’équipement, selon la proportion qu’elle représente dans l’ensemble des installations.
-3 Les cantons peuvent assimiler aux contributions d’équipement les taxes de raccordement aux installations d’équipement général, à condition que ces taxes soient versées dans les trois ans à compter de l’achèvement des installations d’équipement.
+3 Les cantons peuvent assimiler aux contributions d’équipement les taxes de raccor-
+
+dement aux installations d’équipement général, à condition que ces taxes soient versées dans les trois ans à compter de l’achèvement des installations d’équipement.
 4 Les cantons peuvent renoncer à exiger tout ou partie des contributions d’équipe-
 
 ment pour des installations d’alimentation en énergie et en eau, à condition que le
@@ -54,7 +56,7 @@ coûts d’exploitation et les frais d’équipement.
 
 RO 1981 2088
 1
-Abréviation introduite par le ch. I de l'O du 22 nov. 2000, en vigueur depuis le 1er janv.
+Abréviation introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv.
 2001 (RO 2000 2924).
 2
 RS 843
@@ -82,7 +84,7 @@ Immeubles agricoles
 Les cantons peuvent reporter pour un temps déterminé l’échéance de contributions
 relatives à des terrains non construits qui font partie d’un domaine agricole exploité.
 
-Chapitre 2:7 Aide en matière d’équipement
+Chapitre 27 Aide en matière d’équipement
 Art. 28
 
 Nature et but de l’aide
@@ -96,9 +98,10 @@ Bénéficiaires de l’aide
 
 blic et les entreprises juridiquement indépendantes qui, en vertu d’obligations de
 droit public, équipent des terrains en vue de la construction de logements.
-2 L’aide peut être accordée à des maîtres de l’ouvrage et à des organisations s’occupant de la construction de logements s’ils se sont engagés contractuellement à équiper des terrains en vertu de prescriptions de droit public ou avec l’approbation des
-autorités compétentes.
+2 L’aide peut être accordée à des maîtres de l’ouvrage et à des organisations s’occu-
 
+pant de la construction de logements s’ils se sont engagés contractuellement à équiper des terrains en vertu de prescriptions de droit public ou avec l’approbation des
+autorités compétentes.
 Art. 410
 
 Installations entrant en ligne de compte
@@ -128,8 +131,8 @@ que pour l’évacuation des eaux usées.
 
 Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
 Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Anciennement chap. 1er.
-Anciennement art. 1er.
+Anciennement chap. 1.
+Anciennement art. 1.
 Anciennement art. 2.
 Anciennement art. 3.
 
@@ -139,12 +142,15 @@ Art. 4a11
 
 843.1
 
-Participation au service des intérêts et amortissement des prêts garantis par cautionnement
+Participation au service des intérêts et amortissement des prêts
+garantis par cautionnement
 
 1 Après approbation du décompte final, la Confédération effectue un versement uni-
 
-que au titre de sa participation au service des intérêts. Lorsque le prêt porte un intérêt de 5 pour cent, celle-ci s’élève à 12,5 pour cent du montant du décompte final
-relatif aux installations d’équipement donnant droit à la subvention. A chaque modification de 0,5 pour cent du taux d’intérêt, la participation est adaptée en proportion.
+que au titre de sa participation au service des intérêts. Lorsque le prêt porte un intérêt
+de 5 pour cent, celle-ci s’élève à 12,5 pour cent du montant du décompte final relatif
+aux installations d’équipement donnant droit à la subvention. A chaque modification
+de 0,5 pour cent du taux d’intérêt, la participation est adaptée en proportion.
 2 Les prêts garantis par cautionnement sont accordés en règle générale pour vingt ans
 
 à compter du moment où a somme a été intégralement versée. Pour des motifs importants, l’Office fédéral du logement (l’office) peut prolonger de cinq ans la durée
@@ -157,7 +163,7 @@ ciers) doivent être utilisées pour le remboursement partiel des prêts.
 Après ce délai, il sera remboursé jusqu’à la fin de la durée du prêt par acomptes d’un
 montant égal.
 
-Chapitre 3:12 Acquisition de réserves de terrain
+Chapitre 312 Acquisition de réserves de terrain
 Art. 5
 
 Conditions
@@ -181,10 +187,13 @@ Art. 7
 
 Observation des objectifs fixés
 
-1 L’office veille à ce que les mesures de sûreté arrêtées à l’article 24 de la loi soient
+1 L’office veille à ce que les mesures de sûreté arrêtées à l’art. 24 de la loi soient ob-
 
-observées. Il règle notamment l’exercice des droits d’emption et de préemption prévus par la loi et la cession de ces droits.
+servées. Il règle notamment l’exercice des droits d’emption et de préemption prévus
+par la loi et la cession de ces droits.
+2 L’office peut, après avoir entendu les autorités cantonales, renoncer à exercer le
 
+droit d’emption si des raisons importantes le justifient.
 11
 12
 
@@ -197,10 +206,7 @@ Anciennement chap. 2.
 
 Habitat
 
-2 L’office peut, après avoir entendu les autorités cantonales, renoncer à exercer le
-droit d’emption si des raisons importantes le justifient.
-
-Chapitre 4:13
+Chapitre 413
 Etude du marché du logement et de la construction, recherche
 et rationalisation en matière de construction
 Art. 8
@@ -211,9 +217,10 @@ Coordination
 
 construction ainsi que la construction, l’office la coordonne, compte tenu des besoins d’autres services de la Confédération, des cantons, des communes, des universités, des hautes écoles, des établissements d’enseignement technique supérieur et de
 l’industrie de la construction.
-2 L’office peut encourager les mesures destinées à coordonner et à centraliser les informations résultant de l’étude du marché du logement et de la construction, ainsi
-que de la recherche en matière de construction; cette documentation doit être accessible au public.
+2 L’office peut encourager les mesures destinées à coordonner et à centraliser les in-
 
+formations résultant de l’étude du marché du logement et de la construction, ainsi
+que de la recherche en matière de construction; cette documentation doit être accessible au public.
 Art. 9
 
 Programme de recherche
@@ -230,6 +237,7 @@ quelle mesure ils permettent d’atteindre les objectifs visés par la loi.
 priorité doit être accordée aux projets de recherches dont la réalisation permet le
 mieux d’atteindre les objectifs visés par la loi au cours de la durée du programme.
 3 Les programmes de recherche sont soumis au Département fédéral de l’économie
+
 (département) pour approbation.14
 4 ...15
 
@@ -243,7 +251,10 @@ ou de la subvention ne dépasse pas 300 000 francs; dans les autres cas, il tran
 ceux-ci avec sa proposition au département pour décision.
 2 Les requêtes seront accompagnées de tous les documents utiles, notamment du
 
-plan de travail et du calendrier, d’un devis et d’une description de la méthode de tra13
+plan de travail et du calendrier, d’un devis et d’une description de la méthode de travail. En outre, la preuve devra être apportée, par des personnes qualifiées, que les
+travaux sont exécutés aux conditions usuelles.
+
+13
 14
 15
 
@@ -252,21 +263,18 @@ plan de travail et du calendrier, d’un devis et d’une description de la mét
 Anciennement chap. 3.
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2924).
-Abrogé par le ch. I de l'O du 22 nov. 2000 (RO 2000 2924).
+Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2924).
 
 Construction et accession à la propriété de logements – O 1981
 
-843.1
-
-vail. En outre, la preuve devra être apportée, par des personnes qualifiées, que les
-travaux sont exécutés aux conditions usuelles.
 Art. 11
+
+843.1
 
 Contrôle et obligation de renseigner
 
-1 Les
+1 Les bénéficiaires des subventions et les mandataires doivent permettre en tout
 
-bénéficiaires des subventions et les mandataires doivent permettre en tout
 temps à l’office de consulter leurs livres dans la mesure où la comptabilité est en
 rapport avec les subventions ou les mandats de recherche. L’office peut exiger des
 rapports intermédiaires sur l’état des travaux.
@@ -290,20 +298,27 @@ résultats des recherches exécutées sur mandat.
 les frais de publication de travaux de recherche particulièrement importants faits par
 des tiers.
 
-Titre deuxième:
+Titre 2
 Encouragement de la construction de logements en particulier
-Chapitre premier: Mesures destinées à abaisser les loyers
-Section 1: Dispositions générales
+Chapitre 1 Mesures destinées à abaisser les loyers
+Section 1
+Dispositions générales
 Art. 13
 
 Principe
 
-1 L’aide au financement selon l’article 36, et les avances selon l’article 37 de la loi
+1 L’aide au financement selon l’art. 36, et les avances selon l’art. 37 de la loi consti-
 
-constituent l’abaissement de base; les avances à fonds perdu, selon l’article 42 de la
-loi, les abaissements supplémentaires.
+tuent l’abaissement de base; les avances à fonds perdu, selon l’art. 42 de la loi, les
+abaissements supplémentaires.
 2 Dans le cas de rénovations de constructions anciennes, l’aide au financement, les
 avances et les avances à fonds perdu peuvent être accordées séparément ou conjointement. Le loyer ne doit pas être inférieur à ce qu’il était avant la rénovation.17
+
+Art. 14
+
+Bénéficiaires de l’aide
+
+Les bénéficiaires de l’aide sont les propriétaires des immeubles locatifs ou les personnes ayant le droit de faire des travaux de construction.
 
 16
 17
@@ -315,26 +330,20 @@ Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
 5
 
 843.1
-
-Art. 14
+Art. 15
 
 Habitat
 
-Bénéficiaires de l’aide
-
-Les bénéficiaires de l’aide sont les propriétaires des immeubles locatifs ou les personnes ayant le droit de faire des travaux de construction.
-Art. 15
-
 Définition du changement d’affectation
 
-1 Il y a changement d’affectation au sens de l’article 46 de la loi lorsqu’un logement
+1 Il y a changement d’affectation au sens de l’art. 46 de la loi lorsqu’un logement est
 
-est utilisé à d’autres fins qu’à l’habitation ou lorsqu’il sert de résidence secondaire.
+utilisé à d’autres fins qu’à l’habitation ou lorsqu’il sert de résidence secondaire.
 2 Les locataires ou les personnes vivant avec eux en ménage commun ont le droit
+
 d’utiliser exceptionnellement des parties du logement pour y exercer une activité
 professionnelle, à la condition que les locaux servant à ces fins ne couvrent pas plus
 du tiers de la surface nette habitable.
-
 Art. 16
 
 Exercice du droit légal d’emption et de préemption
@@ -343,15 +352,15 @@ Exercice du droit légal d’emption et de préemption
 
 tion lorsque les logements changent d’affectation.
 2 L’office peut, après avoir entendu les autorités cantonales, renoncer à exercer le
-droit d’emption si des raisons importantes le justifient.
 
+droit d’emption si des raisons importantes le justifient.
 Art. 17
 
 Surveillance des loyers
 
-1 En vertu de l’article 45 de la loi, l’office exerce, si possible avec le concours des
+1 En vertu de l’art. 45 de la loi, l’office exerce, si possible avec le concours des can-
 
-cantons, la surveillance des loyers qui ont bénéficié d’un abaissement.
+tons, la surveillance des loyers qui ont bénéficié d’un abaissement.
 2 Le propriétaire est tenu de communiquer par écrit au locataire les loyers approuvés
 
 par l’office selon le plan de financement.
@@ -376,6 +385,11 @@ Mutations
 
 Tout transfert de la propriété d’un logement financé au moyen de l’aide fédérale
 nécessite l’approbation de l’office. Celui-ci la donne si le nouveau propriétaire
+s’engage par écrit à reprendre le contrat de droit public prévu par la loi, et la dette
+relative aux avances courues au titre de l’abaissement de base et à respecter le plan
+des loyers et le plan de financement. L’approbation obligatoire et la reprise de la
+dette peuvent être mentionnées au registre foncier.
+
 18
 19
 
@@ -390,18 +404,13 @@ Construction et accession à la propriété de logements – O 1981
 
 843.1
 
-s’engage par écrit à reprendre le contrat de droit public prévu par la loi, et la dette
-relative aux avances courues au titre de l’abaissement de base et à respecter le plan
-des loyers et le plan de financement. L’approbation obligatoire et la reprise de la
-dette peuvent être mentionnées au registre foncier.
 2
 
 Est un transfert de propriété tout changement de propriétaire, dû notamment à
 l’achat, à l’acquisition aux enchères, à l’échange, à la donation, au partage successoral et à l’attribution judiciaire.
-
 3
 
-En cas d’attribution judiciaire, le 1er alinéa s’applique par analogie.
+En cas d’attribution judiciaire, l’al. 1 s’applique par analogie.
 
 4
 
@@ -421,11 +430,11 @@ prévu par la loi.
 2
 
 Dans des cas dûment motivés, l’office peut, dans le délai de 30 jours, refuser de
-donner l’approbation visée à l’article 18 et ordonner à l’autorité de poursuite de procéder à une nouvelle mise aux enchères.
+donner l’approbation visée à l’art. 18 et ordonner à l’autorité de poursuite de procéder à une nouvelle mise aux enchères.
 3
 
-En cas de vente de gré à gré réalisée dans le cadre d’une réalisation forcée, les 1er et
-2e alinéas sont applicables par analogie.
+En cas de vente de gré à gré réalisée dans le cadre d’une réalisation forcée, les al. 1
+et 2 sont applicables par analogie.
 Art. 19
 
 Recours partiel à l’aide fédérale
@@ -455,16 +464,15 @@ Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
 7
 
 843.1
-
 Art. 19b22
 
 Habitat
 
 Rénovation en cas de non-demande de l’abaissement de base
 
-L’office peut, lorsqu’il s’agit de fixer les loyers après une rénovation, déclarer applicables l’article 14 de l’ordonnance du 9 mai 199023 sur le bail à loyer et le bail à
-ferme d’habitations et de locaux commerciaux, et les critères de l’article 269a, lettres b, d, e et f, du code des obligations24 lorsqu’il s’agit d’opérer les adaptations de
-loyer subséquentes.
+L’office peut, lorsqu’il s’agit de fixer les loyers après une rénovation, déclarer applicables l’art. 14 de l’ordonnance du 9 mai 1990 sur le bail à loyer et le bail à ferme
+d’habitations et de locaux commerciaux23, et les critères de l’art. 269a, let. b, d, e et
+f, du code des obligations24 lorsqu’il s’agit d’opérer les adaptations de loyer subséquentes.
 Art. 19c25
 
 Limites des coûts lors de rénovations
@@ -472,13 +480,16 @@ Limites des coûts lors de rénovations
 L’aide fédérale n’est pas accordée si les coûts de rénovation n’excèdent pas 50 000
 francs par logement. La moitié au moins des coûts doit correspondre à des améliorations entraînant une plus-value.
 
-Section 2: Abaissement de base
+Section 2
+
+Abaissement de base
+
 Art. 20
 
 Crédits à la construction
 
 Les crédits de construction nécessaires pendant la durée des travaux sont également
-considérés comme des prêts au sens de l’article 36 de la loi.
+considérés comme des prêts au sens de l’art. 36 de la loi.
 Art. 21
 
 Plan des loyers et plan de financement
@@ -488,10 +499,9 @@ Plan des loyers et plan de financement
 telle façon que, durant cette période, toutes les charges du propriétaire puissent être
 couvertes, les avances remboursées, intérêt compris, et 30 pour cent au plus des frais
 d’investissement amortis.
-2 Le loyer initial abaissé doit être fixé de manière que les conditions prévues au 1er
+2 Le loyer initial abaissé doit être fixé de manière que les conditions prévues à l’al. 1
 
-alinéa puissent, en règle générale, être remplies en vingt-cinq ans, compte tenu
-d’une augmentation annuelle des loyers.
+puissent, en règle générale, être remplies en vingt-cinq ans, compte tenu d’une augmentation annuelle des loyers.
 3
 
 Les augmentations prévues dans le cadre du plan des loyers et du plan de financement peuvent être adaptées aux conditions du marché par l’office.26
@@ -516,8 +526,8 @@ RS 221.213.11
 RS 220
 Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
 (RO 1998 1420).
-Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851). Nouvelle teneur selon le
-ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998 (RO 1998 1420).
+Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851). Nouvelle teneur selon le ch.
+I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998 (RO 1998 1420).
 Anciennement al. 3. Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur
 depuis le 1er juillet 1998 (RO 1998 1420).
 
@@ -525,12 +535,33 @@ Construction et accession à la propriété de logements – O 1981
 
 843.1
 
+4bis La Confédération peut, avant l’expiration de la période de 30 ans, remettre tout
+ou partie des avances et des intérêts encore dus dans les cas suivants:
+
+a.
+
+si, en raison des conditions du marché, le bénéficiaire de l’aide fédérale n’est
+manifestement pas en mesure de remplir ses obligations financières dans les
+30 ans et que, dans l’ensemble, une remise est financièrement avantageuse
+pour la Confédération. A cet égard, il faut notamment tenir compte:
+1. des loyers perçus par rapport au plan des loyers,
+2. du temps restant pour la dette au titre de l’abaissement de base,
+3. du nombre de logements vacants dans la commune où est situé le logement,
+4. du besoin de rénovation,
+5. des loyers comparatifs,
+6. des éventuelles remises consenties par les partenaires de financement
+dans le cadre d’accords d’assainissement;
+
+b.
+
+dans le cadre d’une réalisation forcée, à condition que d’autres créanciers
+parties prenantes prennent des mesures pour réduire les pertes.28
+
 5
 
 Les prestations des cantons, des communes et d’autres tiers peuvent contribuer à un
-abaissement supplémentaire sans entraîner une réduction de l’aide fédérale.28
-
-Art. 21a29
+abaissement supplémentaire sans entraîner une réduction de l’aide fédérale.29
+Art. 21a30
 
 Réduction des loyers
 
@@ -550,8 +581,27 @@ S’il est prouvé qu’un logement demeure vacant sans qu’il y ait faute du p
 septième mois. Ces avances portent intérêt au même taux que les avances versées au
 titre de l’abaissement de base et doivent être remboursées au plus tard à l’échéance
 du plan des loyers et du plan de financement. Pour fixer le montant et la durée des
-avances, on tiendra compte de la situation particulière du bailleur.30
+avances, on tiendra compte de la situation particulière du bailleur.31
+
+28
+29
+30
+31
+
+Introduit par le ch. I de l'O du 12 mars 2004 (RO 2004 1597).
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
+1998 (RO 1998 1420).
+
+9
+
+843.1
 Art. 23
+
+Habitat
 
 Intérêts
 
@@ -559,8 +609,8 @@ Intérêts
 
 pratiqués sur le marché.
 2 L’intérêt servi sur le capital propre investi peut correspondre au plus à celui des
-hypothèques de premier rang.31
 
+hypothèques de premier rang.32
 Art. 24
 
 Frais d’entretien et d’administration
@@ -570,31 +620,8 @@ Frais d’entretien et d’administration
 frais d’investissement pour couvrir les frais d’entretien et d’administration.
 2
 
-Dans la mesure où ils ne servent pas à alimenter le fonds de rénovation ni les réserves volontaires, les moyens destinés à l’entretien doivent servir à opérer des amortissements supplémentaires.32
-
-28
-29
-30
-31
-32
-
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-
-9
-
-843.1
-
+Dans la mesure où ils ne servent pas à alimenter le fonds de rénovation ni les réserves volontaires, les moyens destinés à l’entretien doivent servir à opérer des amortissements supplémentaires.33
 Art. 25
-
-Habitat
 
 Frais accessoires
 
@@ -602,9 +629,9 @@ Frais accessoires
 
 faites. Il s’agit de tous les frais qui découlent de l’utilisation de l’immeuble loué, y
 compris les contributions publiques.
-2 Sont en particulier réputés frais accessoires, outre ceux que mentionne l’article 38
-de la loi, les frais pour:
+2 Sont en particulier réputés frais accessoires, outre ceux que mentionne l’art. 38 de
 
+la loi, les frais pour:
 a.
 
 Le nettoyage des escaliers;
@@ -641,55 +668,58 @@ Habitants
 Le propriétaire peut louer à n’importe qui les logements dont le loyer bénéficie d’un
 abaissement de base.
 
-Section 3: Abaissements supplémentaires
+32
+33
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+
+Construction et accession à la propriété de logements – O 1981
+
+Section 3
+
+Abaissements supplémentaires
+
 Art. 27
 
 Ampleur des abaissements supplémentaires I et II
+
+843.1
 
 1 Le versement à fonds perdu s’élève annuellement à 0,6 pour cent des frais d’inves-
 
 tissement pour l’abaissement supplémentaire I et à 1,2 pour cent pour l’abaissement
 supplémentaire II.
-2
+2 En règle générale, l’abaissement supplémentaire I est accordé pendant les quinze
 
-En règle générale, l’abaissement supplémentaire I est accordé pendant les quinze
-premières années que dure l’aide fédérale.33
-
+premières années que dure l’aide fédérale. La durée de l’octroi de l’abaissement
+supplémentaire I peut être prolongée de six ans au plus.34
 3 En règle générale, l’abaissement supplémentaire II est accordé pendant les 25 an-
 
-nées que dure l’aide fédérale.34
-
-33
-34
-
-10
-
-Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88). Nouvelle teneur selon le ch. I
-de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998 (RO 1998 1420).
-Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-
-Construction et accession à la propriété de logements – O 1981
-
-843.1
-
+nées que dure l’aide fédérale.35
 4
+
 Le relèvement annuel de 0,6 pour cent au maximum du coût de revient peut être
 effectué durant onze ans pour l’abaissement supplémentaire I et durant 25 ans pour
 l’abaissement supplémentaire II si le canton ou la commune procède à un versement
-à fonds perdu au moins égal ou fournit une contribution équivalente.35
+à fonds perdu au moins égal ou fournit une contribution équivalente.36
 5 En lieu et place du canton ou de la commune, d’autres collectivités de droit public,
+des fondations et des organisations d’utilité publique peuvent effectuer des versements à fonds perdu ou fournir des contributions.37
 
-des fondations et des organisations d’utilité publique peuvent effectuer des versements à fonds perdu ou fournir des contributions.36
-Art. 27a37 Bénéficiaires des abaissements supplémentaires I et II
+Art. 27a38 Bénéficiaires des abaissements supplémentaires I et II
 1
+
 L’abaissement supplémentaire I est accordé aux personnes seules, aux familles et
-aux communautés d’habitation qui ne relèvent pas du 2e alinéa.
+aux communautés d’habitation qui ne relèvent pas de l’al. 2.
 2
+
 L’abaissement supplémentaire II est accordé aux personnes âgées, aux invalides,
 aux personnes exigeant des soins, au personnel soignant et aux personnes suivant
 une formation.
-
-Art. 27b38
+Art. 27b39
 
 Occupation des logements
 
@@ -697,42 +727,30 @@ Occupation des logements
 
 supplémentaire I est versé pour des logements comprenant au
 maximum deux pièces de plus que le nombre d’occupants.
-2 L’abaissement supplémentaire II est versé pour des logements comprenant au
+
+2 L’abaissement
+
+supplémentaire II est versé pour des logements comprenant au
 maximum une pièce de plus que le nombre d’occupants. Les ménages ayant un enfant mineur peuvent occuper un logement qui comprend au maximum deux pièces
 de plus que le nombre d’occupants.
-3 Les logements de trois pièces ou moins ne sont pas soumis aux prescriptions
-d’occupation.
 
-Art. 2839 Limites de revenu
-1
-
-Les abaissements supplémentaires sont accordés pour des logements occupés par
-des personnes dont le revenu imposable total selon la loi fédérale du 14 décembre
-199040 sur l’impôt fédéral direct ne dépasse pas 50 000 francs.41
-2 Le montant déterminant s’établit d’après une attestation fiscale produite par le bénéficiaire de l’abaissement supplémentaire. Si le revenu s’est modifié sensiblement
-depuis la dernière taxation, le bénéficiaire doit en apporter la preuve.
-
+34
 35
 36
 37
 38
-
 39
-40
-41
 
-Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851). Nouvelle teneur selon le
-ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998 (RO 1998 1420).
+Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88). Nouvelle teneur selon le ch. I
+de l'O du 12 mars 2004 (RO 2004 1597).
+Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851). Nouvelle teneur selon le ch.
+I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998 (RO 1998 1420).
 Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
 Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88). Nouvelle teneur selon le ch. I
 de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998 (RO 1998 1420).
-Introduit par le ch. I de l’O du 25 mars 1998 (RO 1998 1420 1643). Nouvelle teneur
-selon le ch. I de l'O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000
-2924).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
-RS 642.11
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420).
+Introduit par le ch. I de l’O du 25 mars 1998 (RO 1998 1420 1643). Nouvelle teneur selon
+le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2924).
 
 11
 
@@ -740,25 +758,40 @@ Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1e
 
 Habitat
 
+3 Les logements de trois pièces ou moins ne sont pas soumis aux prescriptions
+
+d’occupation.
+Art. 2840 Limites de revenu
+1
+
+Les abaissements supplémentaires sont accordés pour des logements occupés par
+des personnes dont le revenu imposable total selon la loi fédérale du 14 décembre
+1990 sur l’impôt fédéral direct41 ne dépasse pas 50 000 francs.42
+2 Le montant déterminant s’établit d’après une attestation fiscale produite par le bé-
+
+néficiaire de l’abaissement supplémentaire. Si le revenu s’est modifié sensiblement
+depuis la dernière taxation, le bénéficiaire doit en apporter la preuve.
 3
 
 Pour chaque enfant mineur ou qui suit une formation et qui est à la charge de la
-famille ou d’une personne seule, la limite est relevée de 2500 francs.42
+famille ou d’une personne seule, la limite est relevée de 2500 francs.43
+3bis Pour les locataires en cours de bail, la limite de revenu est majorée de 10 %.44
+3ter Le revenu imposable des personnes en formation faisant partie du ménage n’est
 
-3bis Le revenu imposable des personnes en formation faisant partie du ménage n’est
-pas pris en compte jusqu’à l’âge de 25 ans.43
+pas pris en compte jusqu’à l’âge de 25 ans. 45
 4
+
 Le département peut adapter périodiquement la limite de revenu et le supplément
 par enfant en fonction du marché du logement, des taux de l’intérêt hypothécaire, de
 l’indice du coût des loyers ou de l’indice du coût de la construction. L’office peut
 adapter les bases de calcul en fonction des modifications de la loi fédérale sur
-l’impôt fédéral direct.44
-5
-Lorsque le revenu imposable au titre de l’impôt fédéral direct est plus élevé que la
-limite fixée aux 1er et 3e alinéas, les abaissements supplémentaires peuvent être accordés sur la base des prescriptions cantonales ou communales sur le revenu si le
-canton ou la commune fournit des contributions comparables.45
+l’impôt fédéral direct.46
+5 Lorsque le revenu imposable au titre de l’impôt fédéral direct dépasse la limite
 
-Art. 2946
+fixée aux al. 1, 3 et 3bis, les abaissements supplémentaires peuvent être accordés sur
+la base des prescriptions cantonales ou communales sur le revenu si le canton ou la
+commune fournit une contribution comparable. 47
+Art. 2948
 
 Limites de fortune
 
@@ -766,23 +799,10 @@ Limites de fortune
 
 Les abaissements supplémentaires sont accordés pour des logements occupés par
 des personnes dont la fortune totale après déduction des dettes dont l’existence est
-prouvée ne dépasse pas 144 000 francs.47
-2
+prouvée ne dépasse pas 144 000 francs.49
 
-Pour chaque enfant mineur ou qui suit une formation et qui est à la charge de la
-famille ou d’une personne seule, la limite est relevée de 16 900 francs.48
-
-3
-
-Si la fortune de personnes âgées, d’invalides ou de personnes exigeant des soins
-dépasse la limite de fortune, 1/10e de l’excédent est considéré comme revenu.49
-4 Le département adapte la limite de fortune et le supplément par enfant dans la
-
-même proportion que pour la limite de revenu.
-5
-
-Lorsque la fortune est plus élevée que la limite fixée aux 1er et 2e alinéas, les abaissements supplémentaires peuvent être accordés sur la base des prescriptions cantonales ou communales sur la fortune si le canton ou la commune fournit des contributions comparables.50
-
+40
+41
 42
 43
 44
@@ -792,42 +812,55 @@ Lorsque la fortune est plus élevée que la limite fixée aux 1er et 2e alinéas
 48
 49
 
-50
-
 12
 
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420).
-Introduit par le ch. I de l'O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2924).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420 1643).
+RS 642.11
 Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
 1998 (RO 1998 1420).
 Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420). Voir aussi les disp. fin. de cette modification à la fin du présent
-texte.
+1998 (RO 1998 1420).
+Introduit par le ch. I de l’O du 22 nov. 2000 (RO 2000 2924). Nouvelle teneur selon le ch.
+I de l'O du 12 mars 2004 (RO 2004 1597).
+Introduit par le ch. I de l'O du 12 mars 2004 (RO 2004 1597).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
+1998 (RO 1998 1420).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2004 (RO 2004 1597).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
 Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
 1998 (RO 1998 1420 1643).
 
 Construction et accession à la propriété de logements – O 1981
 
-Art. 30
-
 843.1
+
+2
+
+Pour chaque enfant mineur ou qui suit une formation et qui est à la charge de la
+famille ou d’une personne seule, la limite est relevée de 16 900 francs.50
+2bis Pour les locataires en cours de bail, la limite de fortune est majorée de 10 %.51
+3
+
+Si la fortune de personnes âgées, d’invalides ou de personnes exigeant des soins
+dépasse la limite de fortune, 1/10e de l’excédent est considéré comme revenu.52
+4 Le département adapte la limite de fortune et le supplément par enfant dans la
+
+même proportion que pour la limite de revenu.
+5 Lorsque la fortune dépasse la limite fixée aux al. 1, 2 et 2bis, les abaissements sup-
+
+plémentaires peuvent être accordés sur la base des prescriptions cantonales ou communales sur la fortune si le canton ou la commune fournit une contribution comparable. 53
+Art. 30
 
 Conditions personnelles
 
 1 Sont réputées personnes âgées celles qui ont droit à une rente de vieillesse selon la
 
-loi fédérale sur l’assurance-vieillesse et survivants51.
-2 Sont réputées invalides les personnes qui en vertu de la loi fédérale sur l’assurance-invalidité52, de la loi fédérale sur l’assurance en cas de maladie et d’accidents53, ou de la loi fédérale du 20 septembre 194954 sur l’assurance militaire ont
-droit à une rente d’invalidité d’au moins 50 pour cent.
+loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants54.
+2 Sont réputées invalides les personnes qui en vertu de la loi fédérale du 19 juin 1959
+
+sur l’assurance-invalidité55, de la loi fédérale du 13 juin 1911 sur l’assurance en cas
+de maladie et d’accidents56, ou de la loi fédérale du 20 septembre 1949 sur
+l’assurance militaire57 ont droit à une rente d’invalidité d’au moins 50 pour cent.
 3 Sont réputées personnes qui exigent des soins celles qui ont constamment besoin
 
 de l’aide de tiers et doivent disposer de logements spécialement aménagés.
@@ -835,47 +868,35 @@ de l’aide de tiers et doivent disposer de logements spécialement aménagés.
 
 personne âgée, invalide ou à soigner, ou vivent dans un logement mis à disposition
 par cette personne, aux fins de lui donner des soins réguliers à domicile.
-5 Sont réputées personnes recevant une formation celles qui prouvent qu’elles font
-un apprentissage, fréquentent une école de perfectionnement professionnel, une
-école moyenne supérieure, une haute école ou une université et que les frais de la
-formation ne peuvent être assumés ni par elles-mêmes ni par leurs parents.
-6 Est assimilée aux enfants, à l’exception du conjoint, toute autre personne dont l’entretien est assuré par la famille ou la personne seule.55
 
-Art. 3156 Contrôles
-1 Après chaque nouvelle taxation relative à l’impôt fédéral direct, les bénéficiaires
-
-d’un abaissement supplémentaire veillent à ce que l’Administration des contributions avise le service compétent du canton de leurs nouvelles conditions de revenu et
-de fortune.57
-2 L’office contrôle, avec l’aide des cantons et des communes, s’il se justifie d’accorder un abaissement supplémentaire....58.59
-
+50
 51
 52
+
 53
-
 54
-
 55
 56
-57
-58
-59
 
+57
+
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
+1998 (RO 1998 1420).
+Introduit par le ch. I de l'O du 12 mars 2004 (RO 2004 1597).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
+1998 (RO 1998 1420). Voir aussi les disp. fin. de cette modification à la fin du présent
+texte.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2004 (RO 2004 1597).
 RS 831.10
 RS 831.20
 [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2 disp. fin. et
 trans. tit. X, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1
 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511.
-RO 1985 1328 annexe ch. 1]. Actuellement «LF sur l’assurance-maladie». Voir aussi la
-LF du 20 mars 1981 sur l’assurance-accidents (RS 832.20).
+RO 1985 1328 annexe ch. 1]. Actuellement «LF du 18 mars 1994 sur l’assurancemaladie». Voir aussi la LF du 20 mars 1981 sur l’assurance-accidents (RS 832.20).
 [RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1972 art. 15 ch. 1,
 1978 1836 annexe ch. 4, 1982 2184 art. 114, 1990 1882 appendice ch. 9, 1991 362 ch. II
 414. RO 1993 3043 annexe ch. 1]. Voir actuellement la LF du 19 juin 1992 sur
 l’assurance militaire (RS 833.1).
-Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-RO 1987 436 520
-Phrase abrogée par le ch. I de l’O du 25 mars 1998 (RO 1998 1420).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
 
 13
 
@@ -883,7 +904,23 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
 
 Habitat
 
-Art. 31a60
+5 Sont réputées personnes recevant une formation celles qui prouvent qu’elles font
+
+un apprentissage, fréquentent une école de perfectionnement professionnel, une
+école moyenne supérieure, une haute école ou une université et que les frais de la
+formation ne peuvent être assumés ni par elles-mêmes ni par leurs parents.
+6 Est assimilée aux enfants, à l’exception du conjoint, toute autre personne dont l’en-
+
+tretien est assuré par la famille ou la personne seule.58
+Art. 3159 Contrôles
+1 Après chaque nouvelle taxation relative à l’impôt fédéral direct, les bénéficiaires
+
+d’un abaissement supplémentaire veillent à ce que l’Administration des contributions avise le service compétent du canton de leurs nouvelles conditions de revenu et
+de fortune.60
+2 L’office contrôle, avec l’aide des cantons et des communes, s’il se justifie d’accor-
+
+der un abaissement supplémentaire....61.62
+Art. 31a63
 
 Versement des abaissements supplémentaires
 
@@ -893,9 +930,9 @@ L’abaissement supplémentaire est, en règle générale, versé à partir de l
 d’entrée dans le logement, mais au plus tôt au début du semestre durant lequel il a
 été demandé.
 2
+
 Le premier versement de l’abaissement supplémentaire intervient, en règle générale, avec effet rétroactif sur une période d’au maximum deux ans à compter de la
 date de la présentation du décompte de construction.
-
 Art. 32
 
 Suppression de l’abaissement supplémentaire
@@ -910,23 +947,48 @@ d’aviser le canton de ses conditions de revenu et de fortune;
 b.
 
 Un logement est utilisé par des personnes qui ne remplissent pas ou plus les
-conditions d’ordre personnel ou financier.61
+conditions d’ordre personnel ou financier.64
 
 2 L’abaissement de base subsiste lorsque l’abaissement supplémentaire est supprimé.
 
-Art. 3362
+58
+59
+60
+61
+62
+63
+64
+
+14
+
+Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+RO 1987 436 520
+Phrase abrogée par le ch. I de l’O du 25 mars 1998 (RO 1998 1420).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+
+Construction et accession à la propriété de logements – O 1981
+
+Art. 3365
+
+843.1
 
 Application aux communautés d’habitation
 
-Les communautés d’habitation de trois personnes au moins comprenant des personnes âgées, des invalides, des personnes exigeant des soins, du personnel soignant ou
-des personnes suivant une formation reçoivent l’abaissement supplémentaire si la
-moyenne du revenu et la fortune de leurs occupants ne dépassent pas les limites
-fixées aux articles 28, 1er et 3e alinéas, et 29, 1er et 2e alinéas.
+Les communautés d’habitation d’au moins trois personnes comptant des personnes
+âgées, handicapées ou exigeant des soins, du personnel soignant ou des personnes en
+formation reçoivent l’abaissement supplémentaire si le revenu moyen et la fortune
+moyenne des habitants ne dépassent pas les limites fixées aux art. 28, al. 1, 3 et 3bis,
+et 29, al. 1, 2 et 2bis.
 
-Chapitre 2:
+Chapitre 2
 Encouragement de l’accession à la propriété d’appartements
 et de maisons familiales
-Section 1: Dispositions générales
+Section 1
+Dispositions générales
 Art. 34
 
 Nature de l’aide
@@ -939,26 +1001,8 @@ Champ d’application
 1 L’aide est accordée pour la construction d’un logement, ou pour l’acquisition d’un
 
 logement en construction ou déjà construit.
+2 Dans un cas de rigueur, l’aide fédérale peut aussi être accordée ou complétée
 
-60
-61
-62
-
-14
-
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420 1643).
-
-Construction et accession à la propriété de logements – O 1981
-
-843.1
-
-2 Dans un
-
-cas de rigueur, l’aide fédérale peut aussi être accordée ou complétée
 quand le propriétaire est menacé de perdre un logement.
 Art. 36
 
@@ -967,22 +1011,42 @@ Formes de l’aide
 1 Le cautionnement de prêts peut consister en une aide directe à l’acquéreur ou en
 
 une aide indirecte au maître de l’ouvrage.
-2 L’aide indirecte doit être résiliée si le logement passe à un acquéreur qui ne demande pas l’aide fédérale. L’aide indirecte doit être remplacée par l’aide directe si le
-logement est repris par un acquéreur qui demande l’aide fédérale.
+2 L’aide indirecte doit être résiliée si le logement passe à un acquéreur qui ne de-
 
-Art. 3763
+mande pas l’aide fédérale. L’aide indirecte doit être remplacée par l’aide directe si le
+logement est repris par un acquéreur qui demande l’aide fédérale.
+Art. 3766
 
 Conditions subjectives
 
-1
+1 L’aide fédérale directe n’est accordée qu’à des citoyens suisses majeurs, à des res-
 
-L’aide fédérale directe n’est accordée qu’à des citoyens suisses majeurs ou à des
-étrangers majeurs titulaires d’un permis d’établissement.64
+sortissants majeurs d’un des Etats membres de l’Union européenne ou à des étrangers majeurs titulaires d’un permis d’établissement.67
+
+65
+66
+67
+
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2004 (RO 2004 1597).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
+1998 (RO 1998 1420).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er juin 2002
+(RO 2000 2924). Cette disposition est entrée en vigueur en même temps que l’Accord
+du 21 juin 1999 entre la Communauté européenne et ses Etats membres, d’une part,
+et la Confédération suisse, d’autre part, sur la libre circulation des personnes
+(RS 0.142.112.681).
+
+15
+
+843.1
+
+Habitat
+
 2
+
 L’aide fédérale directe est aussi accordée aux étrangers titulaires d’une autorisation
 de séjour dont le pays d’origine accorde des droits similaires aux résidents suisses.
 La preuve doit être fournie par le demandeur.
-
 Art. 38
 
 Autorisation d’aliéner librement ou de changer d’affectation
@@ -992,15 +1056,14 @@ garanti par cautionnement et d’éventuelles avances de la Confédération, int
 compris. Les versements à fonds perdu éventuels de la Confédération ne doivent être
 remboursés que dans la mesure où le prix de vente, déduction faite des taxes, droits
 de mutation et avances dues à la Confédération, dépasse le prix d’achat initial ou les
-frais d’investissement augmentés de la plus-value du capital propre selon l’article
-67.
+frais d’investissement augmentés de la plus-value du capital propre selon l’art. 67.
 Art. 39
 
 Location
 
-1 Il existe notamment d’importants motifs au sens de l’article 49, 2e alinéa, de la loi,
+1 Il existe notamment d’importants motifs au sens de l’art. 49, al. 2, de la loi, lors-
 
-lorsqu’un logement est loué à des parents en ligne ascendante ou descendante, à des
+qu’un logement est loué à des parents en ligne ascendante ou descendante, à des
 frères et soeurs, lorsqu’il reste temporairement inutilisé ou qu’il s’agit d’acquérir un
 logement en prévision de la vieillesse.
 2
@@ -1008,25 +1071,8 @@ logement en prévision de la vieillesse.
 Une location peut également être autorisée si le logement ne peut plus être habité
 par le propriétaire en raison de changements survenus dans sa situation financière,
 professionnelle ou personnelle, ou qu’une vente n’est pas possible sans une perte
-considérable.65
-
-63
-64
-65
-
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420).
-Voir la teneur de la disposition pas encore en vigueur, à la fin du présent texte.
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-
-15
-
-843.1
-
+considérable.68
 Art. 40
-
-Habitat
 
 Conversion de logements locatifs en logements en propriété
 
@@ -1038,46 +1084,66 @@ Application des dispositions sur l’abaissement des loyers
 En tant que le présent chapitre ne s’y oppose pas, les dispositions sur l’abaissement
 des loyers sont applicables par analogie.
 
-Section 2: Abaissement de base
-Art. 4266 Charges admises
+Section 2
+
+Abaissement de base
+
+Art. 4269 Charges admises
 Les charges du propriétaire, à l’exclusion de l’intérêt du capital propre, doivent être
 dans un rapport raisonnable avec le revenu.
+
+68
+69
+
+16
+
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+
+Construction et accession à la propriété de logements – O 1981
+
 Art. 43
+
+843.1
 
 Limites de fortune
 
 En règle générale, la fortune ne doit pas dépasser 50 pour cent des frais d’investissement, après déduction des dettes dont l’existence est prouvée. Pour déterminer la
-fortune, on appliquera les principes de l’article 29, 2e à 4e alinéas.
-Art. 4467 Dispositions applicables
-Les articles 27 à 33 sont applicables.
+fortune, on appliquera les principes de l’art. 29, al. 2 à 4.
+Art. 43a70
 
-Section 3: Abaissements supplémentaires
-Art. 44a68 Personnes dont la formation n’est pas achevée
+Remise d’avances et d’intérêts
+
+La Confédération peut remettre tout ou partie des avances et des intérêts encore dus.
+Les dispositions de l’art. 21, al. 4bis, s’appliquent par analogie.
+Art. 4471 Dispositions applicables
+Les art. 27 à 33 sont applicables.
+
+Section 3
+
+Abaissements supplémentaires
+
+Art. 44a72 Personnes dont la formation n’est pas achevée
 Les personnes dont la formation n’est pas achevée ne peuvent obtenir l’abaissement
 supplémentaire II en vue de l’acquisition d’un logement ou d’une maison familiale.
 
-66
-67
-68
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Anciennement art. 44.
-
-Construction et accession à la propriété de logements – O 1981
-
-843.1
-
-Chapitre 3:
+Chapitre 3
 Exigences relatives aux projets de construction de logements
-Section 1: Exigences en matière de construction
-Art. 4569 Principe
+Section 1
+Exigences en matière de construction
+Art. 4573 Principe
 1 Les projets de construction doivent tenir compte des exigences de l’aménagement
+
 du territoire, de la protection de la nature, du paysage et de l’environnement, ainsi
-que d’une utilisation économique et rationnelle de l’énergie.70
+que d’une utilisation économique et rationnelle de l’énergie.74
 2 L’aide est accordée pour:
+
+70
+71
+72
+73
+74
 
 a.
 
@@ -1088,25 +1154,38 @@ b.
 
 Des projets de construction qui s’attachent à promouvoir des formes nouvelles d’habitat et d’urbanisation.
 
+Introduit par le ch. I de l'O du 12 mars 2004 (RO 2004 1597).
+Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+Anciennement art. 44.
+Anciennement avant chap. 3 et section 1. Nouvelle teneur selon le ch. I de l’O du 22 déc.
+1986 (RO 1987 88).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
+
+17
+
+843.1
 Art. 46
+
+Habitat
 
 Catégories particulières de logements
 
-S’il s’agit de grands ensembles, il peut être exigé qu’un certain nombre de logements soient réservés à des personnes âgées, des invalides, des familles nombreuses,
-ou à des personnes à revenu modeste.
+S’il s’agit de grands ensembles, il peut être exigé qu’un certain nombre de logements
+soient réservés à des personnes âgées, des invalides, des familles nombreuses, ou à
+des personnes à revenu modeste.
 Art. 47
 
 Police des constructions
 
 1 Les prescriptions cantonales et communales sur la police des constructions seront
 
-respectées pour autant que la présente ordonnance ne soumette pas la construction
-de logements à des exigences plus sévères et que des prescriptions sur la rationalisation de la construction n’aient pas été édictées.
+respectées pour autant que la présente ordonnance ne soumette pas la construction de
+logements à des exigences plus sévères et que des prescriptions sur la rationalisation
+de la construction n’aient pas été édictées.
 2 Les constructions doivent satisfaire aux exigences de la protection civile.
-3 Sont déterminantes les instructions du Conseil fédéral du 15 octobre 197571 con-
-
-cernant les mesures à prendre en faveur des infirmes moteurs dans le domaine de la
+3 Sont déterminantes les instructions du Conseil fédéral du 15 octobre 197575 concernant les mesures à prendre en faveur des infirmes moteurs dans le domaine de la
 construction.
+
 Art. 48
 
 Surface nette habitable et programme
@@ -1115,23 +1194,7 @@ Le département édicte des prescriptions sur les exigences minimales relatives 
 surface nette habitable et au nombre et à la dimension des pièces, compte tenu de
 l’importance du ménage, ainsi qu’à l’équipement de la cuisine, de la salle de bains et
 des toilettes.
-
-69
-70
-71
-
-Anciennement avant chap. 3 et section 1. Nouvelle teneur selon le ch. I de l’O du 22 déc.
-1986 (RO 1987 88).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
-FF 1975 II 1808
-
-17
-
-843.1
-
 Art. 49
-
-Habitat
 
 Logements pour personnes âgées et pour invalides
 
@@ -1140,9 +1203,10 @@ Logements pour personnes âgées et pour invalides
 Sont réputés logements pour personnes âgées les petits logements de trois pièces au
 plus. Les petits logements à construire doivent répondre aux besoins des personnes
 âgées. Le département édicte des prescriptions concernant les exigences minimales
-ainsi que des recommandations.72
-2 Sont réputés logements pour invalides les logements de toute grandeur qui répondent aux besoins spéciaux des invalides.
+ainsi que des recommandations.76
+2 Sont réputés logements pour invalides les logements de toute grandeur qui répon-
 
+dent aux besoins spéciaux des invalides.
 Art. 50
 
 Isolation acoustique et thermique; nuisances
@@ -1152,14 +1216,33 @@ Isolation acoustique et thermique; nuisances
 sances; les dalles et les murs de séparation entre les logements notamment, ainsi que
 les installations sanitaires, doivent être construits de façon à éviter dans la mesure du
 possible que le bruit ne se transmette d’un logement à l’autre.
-2 Le département édicte des prescriptions sur les valeurs minimales d’isolation
+2 Le
+
+département édicte des prescriptions sur les valeurs minimales d’isolation
 acoustique et thermique.
+
+75
+76
+
+18
+
+FF 1975 II 1808
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
+1998 (RO 1998 1420).
+
+Construction et accession à la propriété de logements – O 1981
+
+843.1
+
 3 L’aide fédérale peut être refusée à la construction de logements qui seraient expo-
 
 sés à des nuisances excessives, dues en particulier au bruit et aux gaz d’échappement
 de véhicules à moteur.
 
-Section 2: Coûts
+Section 2
+
+Coûts
+
 Art. 51
 
 Coût de la construction
@@ -1173,9 +1256,8 @@ ainsi que des frais accessoires.
 sidération les exigences particulières auxquelles doivent répondre les logements
 pour personnes âgées et pour invalides, ainsi que les logements et maisons familiales
 en propriété.
-3 Lorsque des circonstances particulières le justifient, la limite de coût
+3 Lorsque des circonstances particulières le justifient, la limite de coût peut être
 
-peut être
 abaissée ou relevée par l’office dans des cas particuliers et par le département pour
 des régions entières. Cela vaut notamment pour les agglomérations urbaines si les
 coûts sont raisonnables compte tenu de toutes les circonstances et s’ils permettent,
@@ -1187,22 +1269,9 @@ Coûts admissibles
 1 L’aide de la Confédération n’est accordée que si les coûts de construction restent
 
 dans les limites admissibles.
-
-72
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420).
-
-Construction et accession à la propriété de logements – O 1981
-
-843.1
-
 2 En déterminant si les coûts de construction sont admissibles, il faut tenir compte,
 
-en sus de la construction, de la valeur d’habitabilité, notamment quant à l’espace
-disponible, l’équipement intérieur, la conception du bâtiment et la situation des logements.
+en sus de la construction, de la valeur d’habitabilité, notamment quant à l’espace disponible, l’équipement intérieur, la conception du bâtiment et la situation des logements.
 3 L’office établit des directives pour l’appréciation de la valeur d’habitabilité.
 
 Art. 53
@@ -1218,21 +1287,31 @@ compris les contributions d’équipement versées aux commune aux collectivité
 Pour déterminer si ce coût reste dans des limites admissibles, il faut tenir compte de
 la valeur vénale, du degré d’équipement, de la nature du sol, des nuisances éventuelles et des possibilités d’utilisation.
 3
-Pour déterminer si la rente du droit de superficie est équitable, il y a lieu d’appliquer le 2e alinéa par analogie. Il faut en outre tenir compte de la durée du droit de
-superficie, de l’indemnisation du superficiaire liée au retour au propriétaire (indemnité de retour) et de l’indemnisation du droit de superficie (rente du droit de superficie).73
+
+Pour déterminer si la rente du droit de superficie est équitable, il y a lieu d’appliquer l’al. 2 par analogie. Il faut en outre tenir compte de la durée du droit de super-
+
+19
+
+843.1
+
+Habitat
+
+ficie, de l’indemnisation du superficiaire liée au retour au propriétaire (indemnité de
+retour) et de l’indemnisation du droit de superficie (rente du droit de superficie).77
 4
 
 L’indemnisation de retour et la rente du droit de superficie peuvent être adaptées à
 certaines données économiques. Pour la rente du droit de superficie, ces données
 sont notamment l’évolution des taux d’intérêt appliqués aux anciennes hypothèques;
 pour la valeur foncière, il s’agit de l’indice suisse des prix à la consommation ainsi
-que des coûts de construction et des coûts d’investissement créant une plus-value. 74
+que des coûts de construction et des coûts d’investissement créant une plus-value. 78
 5
+
 S’il a été convenu d’indexer la rente du droit de superficie, l’adaptation annuelle ne
 peut, en règle générale, excéder la moitié de la hausse de l’indice suisse des prix à la
-consommation.75
+consommation.79
 
-Titre troisième:
+Titre 3
 Mesures d’encouragement en faveur des maîtres d’ouvrage
 et des organisations s’occupant de la construction
 de logements d’utilité publique
@@ -1242,43 +1321,50 @@ Nature de l’aide
 
 1 La Confédération soutient les activités des maîtres d’ouvrage et des organisations
 
-qui s’occupent de la construction de logements d’utilité publique en prenant des par73
-74
-75
+qui s’occupent de la construction de logements d’utilité publique en prenant des participations à leur capital, ainsi qu’en leur accordant des prêts, des cautionnements et
+des versements à fonds perdus.80
+2 Elle encourage la formation et le perfectionnement professionnel, l’échange d’in-
 
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
-1998 (RO 1998 1420).
-Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851). Nouvelle teneur selon le
-ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998 (RO 1998 1420).
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-
-19
-
-843.1
-
-Habitat
-
-ticipations à leur capital, ainsi qu’en leur accordant des prêts, des cautionnements et
-des versements à fonds perdus.76
-2 Elle encourage la formation et le perfectionnement professionnel, l’échange d’informations et la coordination entre les maîtres d’ouvrage et les organisations qui
+formations et la coordination entre les maîtres d’ouvrage et les organisations qui
 s’occupent de la construction de logements d’utilité publique.
-
 Art. 55
 
 Utilité publique
 
-1 Est réputée activité d’utilité publique celle qui répond aux exigences de l’article 6,
+1 Est réputée activité d’utilité publique celle qui répond aux exigences de l’art. 6, al.
 
-1er alinéa, lettre a, de la loi fédérale du 27 juin 197377 sur les droits de timbre, et qui
-tend à couvrir à des conditions favorables les besoins en appartements et en maisons
-familiales conformes aux exigences en matière de confort.
+1, let. a, de la loi fédérale du 27 juin 1973 sur les droits de timbre81, et qui tend à
+couvrir à des conditions favorables les besoins en appartements et en maisons familiales conformes aux exigences en matière de confort.
 2 Le principe de l’utilité publique doit figurer dans les statuts des maîtres d’ouvrage
-et des organisations.
-3 Les collectivités de droit public qui fournissent des logements conformément au 1er
 
-alinéa sont réputées d’utilité publique.78
+et des organisations.
+3 Les collectivités de droit public qui fournissent des logements conformément à l’al.
+
+1 sont réputées d’utilité publique.82
+77
+78
+79
+80
+81
+82
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet
+1998 (RO 1998 1420).
+Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851). Nouvelle teneur selon le ch.
+I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998 (RO 1998 1420).
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
+RS 641.10
+Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
+
+Construction et accession à la propriété de logements – O 1981
+
 Art. 56
+
+843.1
 
 Bénéficiaires de l’aide
 
@@ -1290,28 +1376,18 @@ Art. 57
 
 Participation au capital
 
-1 La Confédération peut
+1 La Confédération peut participer au capital d’organisations centrales, ainsi que
 
-participer au capital d’organisations centrales, ainsi que
 d’organisations et d’entreprises s’occupant de la construction de logements d’utilité
 publique dont les activités intéressent plusieurs régions.
-
 2 L’office fixe dans chaque cas le montant des capitaux engagés à titre de participation. En règle générale, la participation des pouvoirs publics ne doit pas être supérieure à 50 pour cent du capital de la société.
 
-Art. 5879
+Art. 5883
 
 Prêts à des organisations centrales et à des sociétés construisant
 des logements d’utilité publique
 
 La Confédération peut accorder des prêts à taux favorables ou sans intérêts:
-
-76
-77
-78
-79
-
-20
-
 a.
 
 A des organisations centrales s’occupant de la construction de logements
@@ -1321,16 +1397,7 @@ b.
 
 A des sociétés construisant des logements d’utilité publique, en vue de tâches particulières.
 
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
-RS 641.10
-Introduit par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-
-Construction et accession à la propriété de logements – O 1981
-
-Art. 58a80
-
-843.1
+Art. 58a84
 
 Coopération avec des organisations faîtières
 
@@ -1349,22 +1416,37 @@ construction.
 3 Les prêts doivent être remboursés au plus tard dans un délai de trente ans au taux
 
 des hypothèques de deuxième rang.
+
+83
+84
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420 1643).
+
+21
+
+843.1
 Art. 60
+
+Habitat
 
 Garanties touchant l’affectation
 
 1 Le rapport de gestion, les comptes annuels et le rapport de revision des organisa-
 
-tions centrales ou des maîtres d’ouvrage et des organisations s’occupant de la construction de logements d’utilité publique d’importance suprarégionale seront soumis
-à l’office.
-2 Les organisations centrales ou les maîtres d’ouvrage et les organisations qui s’occupent de la construction de logements d’utilité publique d’importance suprarégionale et bénéficient de l’aide de la Confédération doivent veiller à ce que les statuts
+tions centrales ou des maîtres d’ouvrage et des organisations s’occupant de la construction de logements d’utilité publique d’importance suprarégionale seront soumis à
+l’office.
+2 Les organisations centrales ou les maîtres d’ouvrage et les organisations qui s’oc-
+
+cupent de la construction de logements d’utilité publique d’importance suprarégionale et bénéficient de l’aide de la Confédération doivent veiller à ce que les statuts
 des maîtres de l’ouvrage et des organisations qui leur sont affiliées soient conformes
 aux prescriptions de la présente ordonnance.
 3 Afin d’assurer le maintien de l’affectation, la Confédération peut, selon les cas,
+
 subordonner l’octroi de prêts et de cautionnement à des conditions et à des charges
 spéciales.
-
-Art. 60a81
+Art. 60a85
 
 Compensation de loyer en cas d’acquisition ou de rénovation
 
@@ -1372,21 +1454,10 @@ Si l’acquisition ou la rénovation d’un immeuble locatif est financée avec 
 propriétaires à compenser les loyers entre les logements après l’acquisition ou la rénovation. Il ne doit en résulter aucun rendement supplémentaire pour l’ensemble de
 l’immeuble.
 
-80
-81
+Titre 4
 
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420 1643).
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
+Dispositions communes
 
-21
-
-843.1
-
-Habitat
-
-Titre quatrième: Dispositions communes
 Art. 61
 
 Besoin
@@ -1396,13 +1467,30 @@ Besoin
 loyers prévues, et que l’autorisation de construire sera délivrée. Pour accéder à la
 propriété de logements ou de maisons familiales, il faut prouver qu’on en a soimême besoin.
 2 L’office examine avec les cantons et les communes si la construction répond à un
+
 besoin. Il peut exiger les preuves nécessaires du requérant.
 3 Dans les régions de montagne, on tiendra compte des programmes de développe-
 
-ment au sens de la loi fédérale du 28 juin 197482 sur l’aide en matière d’investissements dans les régions de montagne.
-Art. 6283 Priorités
-1 Si les moyens financiers ne suffisent pas, les mesures d’encouragement sont appliquées en priorité et à rang égal:
+ment au sens de la loi fédérale du 28 juin 197486 sur l’aide en matière d’investissements dans les régions de montagne.
 
+85
+86
+
+22
+
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+[RO 1975 392, 1980 1798, 1985 387, 1991 857 appendice ch. 24, 1992 288 annexe ch.
+43. RO 1997 2995 art. 25]. Voir actuellement la LF du 21 mars 1997 sur l’aide aux investissements dans les régions de montagne (RS 901.1).
+
+Construction et accession à la propriété de logements – O 1981
+
+843.1
+
+Art. 6287 Priorités
+1 Si les moyens financiers ne suffisent pas, les mesures d’encouragement sont appli-
+
+quées en priorité et à rang égal:
 a.
 
 Aux maîtres d’ouvrage et aux organisations s’occupant de la construction de
@@ -1432,35 +1520,16 @@ Forme des cautionnements accordés par la Confédération
 
 1 La Confédération accorde sa caution sous forme de cautionnement simple selon
 
-l’article 495 du code des obligations84.
+l’art. 495 du code des obligations88.
 2 Le cautionnement de la Confédération peut être un arrière-cautionnement.
 
 Art. 64
 
 Bailleurs de fonds
 
-Sont réputés bailleurs de fonds les établissements soumis à la loi fédérale sur les
-banques et les caisses d’épargne85 ainsi que, le cas échéant, d’autres prêteurs rem82
-
-83
-84
-85
-
-22
-
-[RO 1975 392, 1980 1798, 1985 387, 1991 857 appendice ch. 24, 1992 288 annexe ch.
-43. RO 1997 2995 art. 25]. Voir actuellement la LF du 21 mars 1997 sur l’aide aux
-investissements dans les régions de montagne (RS 901.1).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-RS 220
-RS 952.0
-
-Construction et accession à la propriété de logements – O 1981
-
-843.1
-
-plissant les conditions voulues, telles que les sociétés d’assurance et les caisses de
-retraite.
+Sont réputés bailleurs de fonds les établissements soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne89 ainsi que, le cas échéant,
+d’autres prêteurs remplissant les conditions voulues, telles que les sociétés
+d’assurance et les caisses de retraite.
 Art. 65
 
 Calcul des coûts
@@ -1474,7 +1543,21 @@ sur les prix en vigueur au moment où les demandes sont présentées.
 3 Les frais supplémentaires résultant des modifications indispensables apportées au
 
 projet durant la construction ou de travaux imprévus seront également pris en considération.
+
+87
+88
+89
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+RS 220
+RS 952.0
+
+23
+
+843.1
 Art. 66
+
+Habitat
 
 Adjudication des travaux
 
@@ -1482,16 +1565,17 @@ Adjudication des travaux
 
 vent être approuvés par l’office. L’approbation ne sera donnée que s’il ressort de
 l’examen des pièces que le coût de construction ne sera pas plus élevé pour autant.
-2 L’aide fédérale n’est accordée que si la soumission est libre, sans restriction en matière de prix, et si le maître de l’ouvrage n’est obligé ni directement, ni indirectement
+2 L’aide fédérale n’est accordée que si la soumission est libre, sans restriction en ma-
+
+tière de prix, et si le maître de l’ouvrage n’est obligé ni directement, ni indirectement
 de faire appel exclusivement, pour l’adjudication de travaux ou les livraisons, à des
 architectes, des maîtres d’état, des entrepreneurs et des fournisseurs de l’endroit ou
 du canton.
-
 Art. 67
 
 Plus-value du capital propre
 
-La plus-value du capital propre (art. 24, 3e al., 41 et 50, 2e al., de la loi) se compose
+La plus-value du capital propre (art. 24, al. 3, 41 et 50, al. 2, de la loi) se compose
 des valeurs indexées du capital propre investi et des dépenses qui augmentent la valeur de l’immeuble. L’indice des prix à la consommation est déterminant.
 Art. 68
 
@@ -1499,39 +1583,46 @@ Contrôles
 
 L’office, si possible avec l’aide des cantons, charge des experts d’examiner les projets, les devis et les décomptes, ainsi que les bâtiments et les installations construits.
 
-Titre cinquième:
+Titre 5
 Fonds supplémentaires provenant de logements dont les prix
 ont été précédemment abaissés
 Art. 69
-Les fonds supplémentaires visés par l’article 64, 2e alinéa, de la loi sont versés sur
-un compte bloqué dont il n’est possible de disposer qu’avec l’accord de l’office.
+Les fonds supplémentaires visés par l’art. 64, al. 2, de la loi sont versés sur un
+compte bloqué dont il n’est possible de disposer qu’avec l’accord de l’office.
 
-23
+Titre 6
+
+Procédure
+
+Art. 7090 Examen préliminaire de projets d’équipement et de construction
+Sur demande, l’office peut procéder à un examen préliminaire des projets d’équipement et de construction, afin d’établir si l’aide de la Confédération peut en principe
+être accordée.
+
+90
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+
+Construction et accession à la propriété de logements – O 1981
+
+Art. 71
 
 843.1
 
-Habitat
-
-Titre sixième: Procédure
-Art. 7086 Examen préliminaire de projets d’équipement et de construction
-Sur demande, l’office peut procéder à un examen préliminaire des projets d’équipement et de construction, afin d’établir si l’aide de la Confédération peut en principe
-être accordée.
-Art. 71
-
-Refus et octroi de l’aide87
+Refus et octroi de l’aide91
 
 1 L’office notifie par écrit au requérant la décision lui assurant l’aide de la Confédé-
 
 ration.
 2 Le requérant fera savoir, dans un délai d’un mois à compter de la notification, s’il
-accepte les conditions liées à l’assurance donnée. Les articles 56 et 57 de la loi sont
-en outre applicables.
-3 Les autorités cantonales compétentes doivent être renseignées sur l’aide al-
 
-louée.
+accepte les conditions liées à l’assurance donnée. Les art. 56 et 57 de la loi sont en
+outre applicables.
+3 Les autorités cantonales compétentes doivent être renseignées sur l’aide allouée.
 4 L’office rejette par décision les demandes d’aide fédérale qui, du fait des priorités,
+ne peuvent être retenues dans un délai raisonnable.92
 
-ne peuvent être retenues dans un délai raisonnable.88
 Art. 72
 
 Début et poursuite des travaux
@@ -1541,46 +1632,45 @@ Début et poursuite des travaux
 voie d’exécution, si la mise en chantier anticipée n’a pas été autorisée par écrit. Est
 réservée l’acquisition d’un logement en construction (art. 35).
 2 Lorsqu’il s’agit de demandes relatives à des recherches, les travaux préparatoires
+
 servant à préciser le mandat ou le programme de travail ne sont pas considérés
 comme travaux exécutés de façon anticipée.
 3 L’aide fédérale n’est en règle générale accordée que si les travaux sont entrepris
+
 dans un délai de six mois à compter de l’octroi de l’aide, et qu’ils soient exécutés si
 possible sans interruption.
 4 Lorsque les conditions concernant le début et la poursuite ininterrompue des tra-
 
 vaux ne sont pas remplies, l’octroi de l’aide devient caduc. Les prolongations de délais ne doivent être autorisées qu’exceptionnellement.
-Art. 72a89
+Art. 72a93
 
 Inscription au registre foncier
 
 Si une demande d’aide fédérale est déposée pour l’acquisition d’un logement,
 l’inscription au registre foncier ne doit être effectuée que si l’office a promis l’aide
 fédérale ou s’il a autorisé par écrit l’inscription anticipée audit registre.
-
-86
-87
-88
-89
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
-Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
-(RO 1998 1420).
-
-Construction et accession à la propriété de logements – O 1981
-
 Art. 73
-
-843.1
 
 Modification des projets et des constructions terminées
 
 Pour apporter ultérieurement des modifications aux projets et aux constructions terminées pour lesquels l’aide fédérale a été accordée, il est nécessaire d’avoir l’approbation écrite de l’office. Celle-ci ne peut être accordée que si les conditions liées à
 l’octroi de l’aide fédérale sont encore remplies.
+
+91
+92
+93
+
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+Introduit par le ch. I de l’O du 22 déc. 1986 (RO 1987 88).
+Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1420).
+
+25
+
+843.1
 Art. 74
+
+Habitat
 
 Décompte
 
@@ -1588,8 +1678,8 @@ Décompte
 
 présenter à l’office un décompte détaillé, établi selon les règles, signé par lui, et accompagné des pièces originales.
 2 L’office vérifie le décompte et fixe en conséquence, si possible avec l’aide des
-cantons, le montant définitif de l’aide fédérale.
 
+cantons, le montant définitif de l’aide fédérale.
 Art. 75
 
 Décomptes établis pour plusieurs constructions indépendantes
@@ -1598,14 +1688,15 @@ Lorsque l’aide fédérale est accordée pour plusieurs constructions indépend
 décompte final distinct peut être établi pour chaque maison d’habitation, même si
 elle n’est pas inscrite au registre foncier comme immeuble indépendant. Si le décompte final est établi globalement, il y sera joint un relevé indiquant séparément le
 décompte de chaque maison d’habitation.
-Art. 75a90
+Art. 75a94
 
 Voies de droit
 
-La Commission de recours DFE91 statue comme commission d’arbitrage sur les contestations relatives aux contrats de droit public au sens des articles 56, 2e alinéa, et
-57, 3e alinéa, de la loi. Est réservée l’action de droit administratif prévue à l’article
-116, lettre a, de la loi fédérale d’organisation judiciaire92 pour les contestations opposant la Confédération et des cantons.
-Art. 75b93
+La Commission de recours DFE95 statue comme commission d’arbitrage sur les contestations relatives aux contrats de droit public au sens des art. 56, al. 2, et 57, al. 3,
+de la loi. Est réservée l’action de droit administratif prévue à l’art. 116, let. a, de la
+loi fédérale d’organisation judiciaire du 16 décembre 194396 pour les contestations
+opposant la Confédération et des cantons.
+Art. 75b97
 1
 
 Protection des données
@@ -1613,66 +1704,65 @@ Protection des données
 Les données recueillies dans le cadre de l’exécution de la loi sont confidentielles.
 
 2
+
 Dans des cas dûment motivés, l’office peut transmettre des données à des tiers pour
 autant qu’elles soient nécessaires à l’exécution de la loi ou qu’elles servent à des
 enquêtes statistiques. Les données personnelles ne peuvent pas être transmises.
 
-90
+94
 
-91
-92
-93
+95
+96
+97
+
+26
 
 Introduit par le ch. 22 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances, en
-vigueur depuis le 1er janv. 1994 (RS 173.51).
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié)
+peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances, en vigueur depuis le 1er janv. 1994 (RS 173.51).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié)
 RS 173.110
 Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er juillet 1998
 (RO 1998 1420).
 
-25
+Construction et accession à la propriété de logements – O 1981
 
-843.1
+Titre 7
 
-Habitat
+Dispositions finales
 
-Titre septième: Dispositions finales
 Art. 76
 
 Abrogation de dispositions antérieures
 
-L’ordonnance du 20 août 197594 relative à la loi fédérale encourageant la construction et l’accession à la propriété de logements est abrogée.
-Art. 7795
+843.1
+
+L’ordonnance du 20 août 1975 relative à la loi fédérale encourageant la construction
+et l’accession à la propriété de logements98 est abrogée.
+Art. 7799
 Art. 78
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1982.
 
-Dispositions finales de la modification du 25 mars 199896
-Les nouveaux articles 27b97 et 29, 3e alinéa, s’appliquent aux promesses d’aide fédérale dont la décision est ultérieure à l’entrée en vigueur à la présente modification.
+Dispositions finales de la modification du 25 mars 1998100
+Les nouveaux art. 27b101 et 29, al. 3, s’appliquent aux promesses d’aide fédérale
+dont la décision est ultérieure à l’entrée en vigueur à la présente modification.
 
-Teneur de l’art. 37 al. 1 pas encore en vigueur98
-1 L’aide fédérale directe n’est accordée qu’à des citoyens suisses majeurs, à des res-
-
-sortissants majeurs d’un des Etats membres de l’Union européenne ou à des étrangers majeurs titulaires d’un permis d’établissement.99
-
-94
-95
-96
-97
 98
-
 99
-
-26
+100
+101
 
 [RO 1975 1507, 1978 181]
 Abrogé par le ch. I de l’O du 21 nov. 1990 (RO 1990 1851).
 RO 1998 1420
 Cette disposition a actuellement une nouvelle teneur.
-Cette disposition entre en vigueur en même temps que l’Accord du 21 juin 1999 entre la
-Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse,
-d’autre part, sur la libre circulation des personnes (FF 1999 6319).
-Nouvelle teneur selon le ch. I de l'O du 22 nov. 2000 (RO 2000 2924).
+
+27
+
+843.1
+
+28
+
+Habitat
