@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2001-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011101-it-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 6 novembre 2001)
+del 20 settembre 1999 (Stato 11 dicembre 2001)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -220,7 +220,8 @@ peso lordo
 
 a
 
-Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e caprina nonché i conigli e il pollame domestico
+Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e
+caprina nonché i conigli e il pollame domestico
 
 6
 
@@ -232,8 +233,8 @@ O del DFF del 19 gen. 2000 (RU 2000 321), del 30 mar. 2000 (RU 2000 1016), del 7
 dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF dell’8 gen. 2001
 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del 25 mag. 2001 (RU 2001
 1487), del 29 giu. 2001 (RU 2001 1651), del 31 lug. 2001 (RU 2001 1974), del 28 ago.
-2001 (RU 2001 2268), del 28 set. 2001 (RU 2001 2448) e del 29 ott. 2001 (RU 2001
-2556).
+2001 (RU 2001 2268), del 28 set. 2001 (RU 2001 2448), del 29 ott. 2001 (RU 2001
+2556) e del 29 nov. 2001 (RU 2001 2980).
 
 3
 
@@ -318,6 +319,8 @@ a
 3.—
 10.—
 
+per usi tecnici
+
 3.—
 
 Osservazioni
@@ -328,13 +331,12 @@ Osservazioni
 
 1.—
 
-Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e caprina nonché i conigli e il pollame domestico
+Sono considerati animali da reddito quelli delle specie equina, bovina, suina, ovina e
+caprina nonché i conigli e il pollame domestico
 
 *
 
 7
-
-per usi tecnici
 
 Dazio di
 favore
@@ -565,7 +567,8 @@ per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la produzione di alcol o per usi tecnici
+per la produzione di
+alcol o per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -726,7 +729,7 @@ residui per il foraggiamento
 10.—
 
 10.—
-10.80
+9.00
 15.60
 
 7
@@ -907,7 +910,8 @@ Semi di girasole
 
 1213.
 
-Paglia e lolla di cereali, non per usi tec00 99 nici e non lavorata come paglia
+Paglia e lolla di cereali, non per usi
+00 99 tecnici e non lavorata come paglia
 
 1404.
 
@@ -1490,7 +1494,9 @@ per usi tecnici
 1.—
 
 per la fabbricazione di
-mannite, sorbite, dei loro esteri e di acido gluconico
+mannite, sorbite, dei
+loro esteri e di acido
+gluconico
 per la raffinazione
 
 20.58
@@ -1607,7 +1613,8 @@ salse pronte per il
 consumo
 per la produzione di
 minestre e salse pronte
-per la cottura o il consumo
+per la cottura o il
+consumo
 per la fabbricazione
 di confettura, marmellata o elementi di frutta
 per ulteriore lavorazione
@@ -1742,7 +1749,8 @@ per scorte obbligatorie
 per la denaturazione da
 parte dell’alcosuisse,
 centro di profitto della
-Regia federale degli alcool
+Regia federale degli
+alcool
 all’alcosuisse, centro di
 profitti della Regia
 federale degli alcool,
@@ -1750,8 +1758,7 @@ per scorte obbligatorie
 per usi dietetici per
 l’alimentazione umana
 per usi come prodotto
-ausiliario per la prepa
-razione del pane
+ausiliario per la preparazione del pane
 per usi come ausiliare
 tecnologico per alimenti
 per animali della specie
@@ -1813,7 +1820,8 @@ Designazione della merce
 Altre lastre, altri fogli e pellicole di
 10 00/ materie plastiche non alveolari, diversi
 71 90 da quelli di fibra vulcanizzata, non
-73 00/ rinforzati né stratificati, né parimenti as99 00 sociati a altre materie, senza supporto
+73 00/ rinforzati né stratificati, né parimenti
+99 00 associati a altre materie, senza supporto
 
 4104.
 
@@ -1978,7 +1986,8 @@ meno, non condizionati per la vendita al
 minuto
 5402.
 Filati da multifilamenti, di colore bianco
-20 00 greggio o tinti nella massa, aventi un titolo variante da 1100 a 5500 decitex
+20 00 greggio o tinti nella massa, aventi un
+titolo variante da 1100 a 5500 decitex
 
 18
 
@@ -2252,7 +2261,8 @@ guarniture di carde
 38.—
 
 per la sfilacciatura o per
-la fabbricazione di strofinacci
+la fabbricazione di
+strofinacci
 
 —.03
 
