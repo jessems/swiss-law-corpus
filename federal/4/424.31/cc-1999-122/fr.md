@@ -4,8 +4,8 @@ sr: "424.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/122"
 title: "Ordonnance du 17 septembre 1998 concernant l'organisation de l'Institut Paul-Scherrer (Ordonnance sur l'organisation de l'IPS)"
 lang: "fr"
-version: "1998-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/122/19981001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-122-19981001-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/122/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-122-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,18 @@ concernant l’organisation de l’Institut Paul-Scherrer
 424.31
 
 (Ordonnance sur l’organisation de l’IPS)
-du 17 septembre 1998 (Etat le 2 mars 1999)
+du 17 septembre 1998 (Etat le 7 août 2001)
 
 Le Conseil des écoles polytechniques fédérales,
 vu les art. 8, al. 2, et 9, al. 3, de l’ordonnance du 13 janvier 1993 concernant l’IPS1,
 arrête:
+
 Art. 1
 
 Objet
 
-La présente ordonnance règle l’organisation de l’Institut Paul-Scherrer (IPS) ainsi que
-les tâches et les compétences de la direction et de ses membres.
+La présente ordonnance règle l’organisation de l’Institut Paul-Scherrer (IPS) ainsi
+que les tâches et les compétences de la direction et de ses membres.
 Art. 2
 
 Organisation
@@ -84,10 +85,6 @@ c.
 
 du chef d’état-major de la direction.
 
-2 Le directeur désigne son suppléant parmi les membres de la direction.
-3 La direction nomme les fonctionnaires et engage les employés des classes de trai-
-
-tement 1 à 31.
 RO 1999 863
 1
 RS 414.163.1
@@ -95,19 +92,23 @@ RS 414.163.1
 1
 
 424.31
-Art. 4
 
 Science et recherche
 
+2 Le directeur désigne son suppléant parmi les membres de la direction.
+3 La direction prend les décisions relevant de l’employeur pour le personnel de
+
+l’IPS.2
+Art. 4
+
 Directeur
 
-1 Le directeur assume la responsabilité globale de la conduite de l’ISP. Il:
+1 Le directeur assume la responsabilité globale de la conduite de l’IPS. Il:
 
 a.
 
-prend les décisions concernant la planification, la recherche, les prestations de
-services, l’allocation des ressources et l’utilisation des grandes installations de
-recherche;
+prend les décisions concernant la planification, la recherche, les prestations
+de services, l’allocation des ressources et l’utilisation des grandes installations de recherche;
 
 b.
 
@@ -117,14 +118,11 @@ c.
 
 édicte des directives d’organisation.
 
-2 Le directeur est autorisé à prendre toutes mesures disciplinaires à l’encontre des
-
-agents de l’IPS, sous réserve l’art. 8, al. 3, de l’ordonnance du 13 janvier 1993 sur le
-domaine des EPF2.
+2 ...3
 3 Dans les affaires importantes mentionnées aux art. 2, al. 2 et 4, al. 1, le directeur
-
 prend les décisions après discussion au sein de la direction et après avoir entendu les
 personnes concernées.
+
 Art. 5
 
 Chefs des départements de recherche
@@ -150,37 +148,42 @@ et la pratique;
 
 d.
 
-d’assurer les prestations de services dont l’IPS s’est chargé pour le compte de
-tiers.
+d’assurer les prestations de services dont l’IPS s’est chargé pour le compte
+de tiers.
 
 Art. 6
 
 Chefs du département «grandes installations de recherche» et du
 projet «SLS»
 
-1 Les chefs du secteur «grandes installations de recherche» et du projet «SLS» dirigent
+1 Les chefs du secteur «grandes installations de recherche» et du projet «SLS» diri-
 
-leur département ou projet, et répondent de son organisation et de ses activités envers
-le directeur.
+gent leur département ou projet, et répondent de son organisation et de ses activités
+envers le directeur.
 2 Ils décident de l’allocation des ressources attribuées à leur département ou projet.
-3 Le chef du département «grandes installations de recherche» a notamment pour
 
-tâches d’assurer l’exploitation fiable, sûre et rationnelle des installations de recherche
+2
+3
+
+2
+
+Nouvelle teneur selon l’art. 65 ch. 6 de l’O du 15 mars 2001 sur le personnel du domaine
+des EPF, en vigueur depuis le 1er janv. 2002 (RS 172.220.113).
+Abrogé par l’art. 65 ch. 6 de l’O du 15 mars 2001 sur le personnel du domaine des EPF
+(RS 172.220.113).
+
+Organisation de l’Institut Paul-Scherrer
+
+424.31
+
+3 Le chef du département «grandes installations de recherche» a notamment pour tâ-
+
+ches d’assurer l’exploitation fiable, sûre et rationnelle des installations de recherche
 de son département, ainsi que leur développement.
 4 Le chef du projet «SLS» répond de la réalisation de ce dernier conformément aux
 
 objectifs fixés et dans le respect des délais et des coûts planifiés.
-2
-
-2
-
-RS 414.110.3
-
-Organisation de l’Institut Paul-Scherrer
-
 Art. 7
-
-424.31
 
 Chef du département «logistique et marketing»
 
@@ -192,7 +195,8 @@ décide de l’allocation des ressources attribuées à ce département;
 
 b.
 
-assure en particulier la disponibilité du matériel et des infrastructures de l’IPS;
+assure en particulier la disponibilité du matériel et des infrastructures de
+l’IPS;
 
 c.
 
@@ -202,14 +206,14 @@ Art. 8
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 24 novembre 1988 concernant l’organisation de l’Institut PaulScherrer3 est abrogée.
+L’ordonnance du 24 novembre 1988 concernant l’organisation de l’Institut PaulScherrer4 est abrogée.
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1998.
 
-3
+4
 
 [RO 1988 2040, 1989 558]
 
