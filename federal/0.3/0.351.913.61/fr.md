@@ -4,8 +4,8 @@ sr: "0.351.913.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/97_97_97"
 title: "Accord du 13 novembre 1969 entre la Confédération suisse et la République fédérale d'Allemagne en vue de compléter la Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959 et de faciliter son application (avec observations et liste)"
 lang: "fr"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/97_97_97/20010901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-97_97_97-20010901-fr-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/97_97_97/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-97_97_97-20020301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 11 mars 19712
 Instruments de ratification échangés le 22 mars 1976
 Entré en vigueur le 1er janvier 1977
 
-(Etat le 13 novembre 2001)
+(Etat le 13 mai 2003)
 
 Le Conseil fédéral suisse
 et
@@ -65,7 +65,8 @@ est possible, même si aucune ordonnance de séquestre de
 l’autorité compétente de l’Etat requérant n’est produite, lorsqu’il appert de la requête d’un juge de cet Etat que les conditions prescrites selon son droit pour un séquestre seraient réalisées.
 RO 1977 97; FF 1970 II 241
 1
-Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
+Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
+recueil.
 2
 Al. 1 ch. 2 de l’AF du 11 mars 1971 (RO 1977 85)
 3
@@ -111,6 +112,41 @@ Les personnes qui concourent à la procédure reçoivent l’autorisation d’as
 l’exécution des actes d’entraide judiciaire dans l’Etat requis, même si la loi de cet
 Etat ne prévoit pas la présence de ces personnes lors de l’administration d’actes
 d’instruction, pourvu toutefois que la législation interne de l’Etat requérant le permette.
+Art. IIIA5
+a)
+
+5
+
+2
+
+(Ad art. 7 de la Convention)
+
+Les autorités compétentes de l’un des Etats contractants peuvent, dans le cadre de la poursuite d’infractions et de contraventions pour lesquelles
+l’entraide judiciaire peut être accordée par l’autre Etat contractant, adresser
+directement par voie postale des actes judiciaires et d’autres documents administratifs aux personnes qui se trouvent sur le territoire sur lequel s’exerce
+la souveraineté de l’autre Etat contractant. Les Etats contractants se communiquent réciproquement la liste des documents administratifs qui peuvent
+être acheminés par cette voie.
+
+Introduit par l’art. 1 ch. 1 de l'Ac. du 8 juillet 1999, approuvé par l'Ass. féd. le 26 sept.
+2000 et en vigueur depuis le 1er mars 2002 (RO 2003 1022, 2002 2730 art. 1 al. 1 let. b;
+FF 2000 806).
+
+Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
+
+0.351.913.61
+
+b)
+
+Les documents ou, du moins, leurs passages essentiels seront rédigés dans la
+langue officielle parlée au lieu du destinataire ou dans la langue officielle
+des Etats contractants parlée par le destinataire ou traduits dans l’une de ces
+langues officielles.
+
+c)
+
+Les art. 8, 9 et 12 de la Convention sont également applicables lorsque la
+citation à comparaître a été transmise par voie postale.
+
 Art. IV
 
 (Ad article 10 de la Convention)
@@ -126,13 +162,7 @@ requérant assiste à l’exécution d’une demande d’entraide judiciaire, il
 en détention pendant la durée du séjour sur son territoire et, une fois la mesure
 d’entraide judiciaire exécutée, la renvoie immédiatement à l’Etat requérant, à moins
 que celui-ci ne demande de la libérer. La même règle vaut en pareil cas pour le passage en transit d’un détenu sur le territoire de l’un des deux Etats.
-2
-
-Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
-
 Art. VI
-
-0.351.913.61
 
 (Ad article 12 de la Convention)
 
@@ -143,47 +173,16 @@ Art. VII
 (Ad article 14 de la Convention)
 
 1 Les demandes téléphoniques ou télégraphiques doivent être confirmées par écrit.
-2 Lorsque, sur instruction d’une autorité judiciaire, l’Office fédéral de la police5 ou
+2 Lorsque, sur instruction d’une autorité judiciaire, l’Office fédéral de la police6 ou
 le Bundeskriminalamt de la République fédérale d’Allemagne présente, en cas
 d’urgence, une demande d’entraide judiciaire, il indique, en sus des précisions exigées par la Convention, qu’il agit au nom de cette autorité judiciaire et ajoute la référence du dossier de celle-ci.
 3 Les demandes de notification indiquent, en sus de l’objet et du motif de la de-
 
 mande, le genre d’acte à notifier et précisent en quelle qualité le destinataire figure
 dans la procédure.
-Art. VIII
-
-(Ad article 15 de la Convention)
-
-1 Sauf disposition contraire du présent Accord, les autorités judiciaires des deux
-
-Etats peuvent correspondre directement entre elles.6 Par la même voie et conjointement avec une demande d’entraide, il est loisible de requérir, pour les personnes qui
-concourent à la procédure, l’autorisation d’assister à l’exécution des actes d’entraide
-Judiciaire.
-2 Les demandes ayant pour objet une mesure de perquisition ou de séquestre, la re-
-
-mise d’objets, le transfert ou le passage en transit de détenus, ainsi que les actes
-d’exécution, sont transmis d’une part par l’Office fédéral de la justice7 et d’autre
-part par les Ministères de la justice des Länder (Landesjustizverwaltungen) de la
-République fédérale d’Allemagne. En cas d’urgence, il est loisible d’envoyer en
-même temps un double de la requête par la voie prévue à l’alinéa 1.
-3 Les autorités administratives chargées de la répression de contraventions ou habi-
-
-litées à prononcer le retrait des permis de conduire à raison d’une violation des prescriptions sur la circulation routière ont qualité pour former des demandes d’entraide
-
-5
 
 6
 
-7
-
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
-L'autorité judiciaire allemande territorialement compétente peut être trouvée par le biais
-du programme "Banque de données électroniques des localités et des tribunaux de la
-République fédérale d'Allemagne". Les autorités judiciaires suisses peuvent obtenir la
-disquette avec le programme auprès de l'Office fédéral de la justice, Section de l'entraide
-judiciaire, 3003 Berne.
 La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
 modification dans tout le présent texte.
@@ -192,14 +191,29 @@ modification dans tout le présent texte.
 
 0.351.913.61
 
+Art. VIII
+
 Entraide judiciaire
 
+(Ad article 15 de la Convention)
+
+1 Sauf disposition contraire du présent Accord, les autorités judiciaires des deux
+
+Etats peuvent correspondre directement entre elles.7 Par la même voie et conjointement avec une demande d’entraide, il est loisible de requérir, pour les personnes qui
+concourent à la procédure, l’autorisation d’assister à l’exécution des actes d’entraide
+Judiciaire.
+2 Les demandes ayant pour objet le transfèrement ou le transit de détenus sont
+
+transmises, d’une part, par les Ministères de la justice des Länder (Landesjustizverwaltungen) de la République fédérale d’Allemagne et, d’autre part, par l’Office
+fédéral de la justice8 de la Confédération suisse. En cas d’urgence, des doubles de la
+demande peuvent être simultanément transmis par la voie prévue au par. 1.9
+3 Les autorités administratives chargées de la répression de contraventions ou habilitées à prononcer le retrait des permis de conduire à raison d’une violation des prescriptions sur la circulation routière ont qualité pour former des demandes d’entraide
 judiciaire. Ces demandes sont adressées à l’autorité de poursuite pénale de l’autre
-Etat dans le ressort de laquelle la mesure d’entraide judiciaire doit être exécutée.8
+Etat dans le ressort de laquelle la mesure d’entraide judiciaire doit être exécutée.10
 4 Les demandes ayant pour objet la communication de renseignements ou d’extraits
 
 du casier judiciaire à des fins pénales, y compris la radiation d’inscriptions figurant
-au casier, sont adressées d’une part à l’Office fédéral de la justice9 et d’autre part,
+au casier, sont adressées d’une part à l’Office fédéral de la justice11 et d’autre part,
 aux services du casier judiciaire de la République fédérale d’Allemagne; cependant,
 l’Office fédéral de la police et le Kraftfahrt-Bundesamt de la République fédérale
 d’Allemagne à Flensbourg correspondent directement pour l’échange de renseignements portant sur les violations de prescriptions sur la circulation routière.
@@ -207,6 +221,43 @@ d’Allemagne à Flensbourg correspondent directement pour l’échange de rense
 
 d’Allemagne correspondent directement pour l’échange de renseignements tirés du
 casier judiciaire à des fins non pénales, sauf en matière de police des étrangers.
+
+7
+
+8
+
+9
+
+10
+
+11
+
+4
+
+L’autorité judiciaire allemande territorialement compétente peut être trouvée par le biais
+du programme "Banque de données électroniques des localités et des tribunaux de la
+République fédérale d’Allemagne". Les autorités judiciaires suisses peuvent obtenir la
+disquette avec le programme auprès de l’Office fédéral de la justice, Section de l’entraide
+judiciaire, 3003 Berne.
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
+1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+modification dans tout le présent texte.
+Nouvelle teneur selon l'art. 1 ch. 2 de l'Ac. du 8 juillet 1999, approuvé par l'Ass. féd. le
+26 sept. 2000 et en vigueur depuis le 1er mars 2002 (RO 2003 1022, 2002 2730 art. 1
+al. 1 let. b; FF 2000 806).
+L’autorité judiciaire allemande territorialement compétente peut être trouvée par le biais
+du programme "Banque de données électroniques des localités et des tribunaux de la
+République fédérale d’Allemagne". Les autorités judiciaires suisses peuvent obtenir la
+disquette avec le programme auprès de l’Office fédéral de la justice, Section de l’entraide
+judiciaire, 3003 Berne.
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
+1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+modification dans tout le présent texte.
+
+Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
+
+0.351.913.61
+
 Art. IX
 L’Office fédéral de la police et le Bundeskriminalamt de la République fédérale
 d’Allemagne peuvent correspondre directement dans les affaires pénales traitées par
@@ -236,26 +287,6 @@ que les faits ont été commis à l’étranger.
 
 ritoire de l’Etat requérant est aussi admise lorsque le droit de l’un ou des deux Etats
 qualifie cette infraction de contravention ou de violation de règlements d’ordre.
-
-8
-
-9
-
-4
-
-L'autorité judiciaire allemande territorialement compétente peut être trouvée par le biais
-du programme "Banque de données électroniques des localités et des tribunaux de la
-République fédérale d'Allemagne". Les autorités judiciaires suisses peuvent obtenir la
-disquette avec le programme auprès de l'Office fédéral de la justice, Section de l'entraide
-judiciaire, 3003 Berne.
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
-
-Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
-
-0.351.913.61
-
 Doivent alors être prises en considération les règles de la circulation en vigueur au
 lieu de l’infraction.
 3 Lorsque le droit des deux Etats exige le dépôt d’une plainte, celle que le lésé a déposée en temps utile auprès de l’autorité compétente de l’Etat requérant a également
@@ -280,6 +311,13 @@ et en outre, dans les cas visés à l’alinéa 2, d’une copie des règles de 
 poursuite; il reçoit, en temps voulu, une expédition ou une copie certifiée conforme
 de la décision qui termine le procès. Sauf renonciation, les objets et actes livrés sont
 restitués sans frais, une fois le procès terminé.
+
+5
+
+0.351.913.61
+
+Entraide judiciaire
+
 6 Lorsqu’une poursuite pénale a été ouverte, les autorités de l’Etat requérant ne peuvent ni poursuivre le prévenu ni exécuter une décision rendue contre lui à raison des
 mêmes faits délictueux:
 
@@ -308,19 +346,9 @@ motifs venus à leur connaissance postérieurement à la demande, elles ont reti
 demande de poursuite soit avant le prononcé judiciaire d’une ordonnance de condamnation ou d’un mandat de répression, soit avant l’ouverture des débats de première instance ou avant le prononcé d’une décision administrative de l’Etat requis.
 8 Les frais résultant de l’application de cet article ne sont pas remboursés.
 9 Cet article s’applique également aux procédures régies par l’article 6, paragraphe 2
-de la Convention européenne d’extradition du 13 décembre 195710.
-
-10
-
-RS 0.353.1
-
-5
-
-0.351.913.61
+de la Convention européenne d’extradition du 13 décembre 195712.
 
 Art. XIII
-
-Entraide judiciaire
 
 (Ad article 22 de la Convention)
 
@@ -341,6 +369,17 @@ tout d’abord en vigueur entre ces deux Parties pour une durée de deux ans. Ce
 commencera à courir de la date à laquelle la dénonciation prendra effet à l’égard des
 autres Parties à la Convention. Il sera tacitement prolongé d’année en année, à moins
 que l’une des Parties ne notifie par écrit à l’autre, six mois avant l’expiration du délai, qu’elle ne consent pas à une nouvelle prolongation.
+
+12
+
+6
+
+RS 0.353.1
+
+0.351.913.61
+
+Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
+
 Art. XV
 Le présent Accord s’applique au «Land Berlin», sauf déclaration contraire faite par
 le Gouvernement de la République fédérale d’Allemagne au Conseil fédéral suisse
@@ -360,12 +399,6 @@ présent Accord.
 En foi de quoi, les plénipotentiaires ont signé le présent Accord et y ont apposé leurs
 sceaux.
 Fait à Bonn, le 13 novembre 1969, en deux originaux en langue allemande.
-
-6
-
-0.351.913.61
-
-Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
 
 Pour la
 Confédération suisse:
@@ -498,7 +531,7 @@ Ad article VIII de l’Accord
 a)
 
 Les deux Etats se remettront une liste de leurs autorités judiciaires et administratives autorisées à correspondre directement entre elles en vertu de
-l’article VIII de l’accord.11
+l’article VIII de l’accord.13
 
 b)
 
@@ -532,7 +565,7 @@ des frais résultant de la remise d’un objet à seule fin de restitution.
 Ad article XII de l’Accord
 a)
 
-11
+13
 
 10
 
@@ -542,11 +575,11 @@ charge de la poursuite d’infractions en matière de circulation routière doit
 être réglée dans l’Accord. Admettre la poursuite de ces infractions dans
 l’autre Etat est d’autant plus nécessaire que leur nombre augmente constamment. La réglementation du 2e alinéa devrait faire apparaître qu’il est
 
-L'autorité judiciaire allemande territorialement compétente peut être actuellement
+L’autorité judiciaire allemande territorialement compétente peut être actuellement
 trouvée par le biais du programme "Banque de données électroniques des localités
-et des tribunaux de la République fédérale d'Allemagne". Les autorités judiciaires suisses
-peuvent obtenir la disquette avec le programme auprès de l'Office fédéral de la justice,
-Section de l'entraide judiciaire, 3003 Berne.
+et des tribunaux de la République fédérale d’Allemagne". Les autorités judiciaires suisses
+peuvent obtenir la disquette avec le programme auprès de l’Office fédéral de la justice,
+Section de l’entraide judiciaire, 3003 Berne.
 
 Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
 
@@ -619,15 +652,14 @@ O. Schürch
 D. Grützner
 
 Liste
-des autorités judiciaires de la République fédérale d’Allemagne
-habilités à correspondre directement avec les autorités
-judiciaires suisses12
+des autorités judiciaires de la République fédérale d’Allemagne habilités à correspondre directement avec les autorités
+judiciaires suisses14
+
+14
 
 12
 
-12
-
-Voir la note à l'art. 8 al. 1.
+Voir la note à l’art. 8 al. 1.
 
 Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
 
@@ -636,8 +668,9 @@ Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
 Liste des autorités suisses
 qui ont la compétence de correspondre directement
 pour les affaires d’entraide judiciaire avec les autorités
-étrangères13
+étrangères15
 (Ordre alphabétique)
+
 Catégories
 A.
 B.
@@ -677,7 +710,7 @@ A. Autorités fédérales
 16.
 17.
 
-13
+15
 
 Tribunal fédéral, 1014 Lausanne*
 Tribunal fédéral des assurances, 6000 Lucerne*
@@ -702,6 +735,7 @@ Office fédéral de la formation professionnelle et de la technologie (OFFT),
 Administration fédérale des finances (AFF), 3003 Berne
 Administration fédérale des contributions, 3003 Berne (concerne uniquement
 l’escroquerie en matière de contributions)
+
 RO 2001 2611
 
 13
@@ -1077,8 +1111,6 @@ Procureur général/Suppléant(e)s du parquet général, à Berne
 
 IIb. –
 
-–
-
 18
 
 Prokuratoren für das ganze
@@ -1136,6 +1168,8 @@ XII Frutigen-Niedersimmental,
 in Wimmis
 XIII Obersimmental-Saanen, in Saanen
 
+–
+
 Regionale Haftgerichte/
 Juges de l’arrestation régionaux
 
@@ -1147,10 +1181,8 @@ II Emmental-Oberaargau,
 in Burgdorf
 III Bern Mittelland, in Bern
 IV Berner Oberland, in Thun
-
-0.351.913.61
-
-Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
+– Seeland, in Biel/à Bienne
+Jura bernois, à Moutier
 
 –
 
@@ -1160,17 +1192,22 @@ Tribunaux des mineurs
 –
 –
 –
-–
-–
 
+Oberland, in Spiez
+Bern-Mittelland, in Bern
+Bern Stadt, in Bern
+
+0.351.913.61
+
+Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
+
+–
+–
 III. –
 
 Regionalprokuratoren/
 Procureur(e)s régionaux
 
-Oberland, in Spiez
-Bern-Mittelland, in Bern
-Bern Stadt, in Bern
 Emmental Oberaargau,
 in Burgdorf
 Seeland, in Biel/à Bienne
@@ -1242,21 +1279,13 @@ Tribunaux d’arrondissement*/
 Bezirksgerichte*
 
 de la Broye
-de la Glâne
-de la Gruyère
-du Lac/des Seebezirks
-
 à Estavayer-le-Lac
+de la Glâne
 à Romont
+de la Gruyère
 à Bulle
+du Lac/des Seebezirks
 à Morat/in Murten
-
-19
-
-0.351.913.61
-
-Entraide judiciaire
-
 de la Sarine
 à Fribourg
 de la Singine/des
@@ -1264,6 +1293,10 @@ Sensebezirks
 à Tavel/in Tafers
 à Châtel-Saint-Denis
 de la Veveyse
+19
+
+0.351.913.61
+
 III. –
 
 Préfets/Oberamtmänner*
@@ -1274,6 +1307,8 @@ Offices des poursuites*/
 Betreibungsämter*
 
 –
+
+Entraide judiciaire
 
 de la Broye
 à Estavayer-le-Lac
@@ -1583,15 +1618,14 @@ Juge pénal
 Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
 
 –
+–
+–
+–
+–
+–
+–
 
 Juge administratif
-
-–
-–
-–
-–
-–
-
 Conseil de prud’hommes*
 Tribunal des baux à loyer et à ferme*
 Tribunal des mineurs, à Delémont
@@ -1600,7 +1634,6 @@ Autorité inférieure de surveillance en matière de LP est le juge civil, à Po
 Autorité supérieure de surveillance en matière de LP est une section du
 tribunal cantonal, à Porrentruy*
 
-–
 III. –
 
 Juge d’instruction cantonal et Office des juges d’instruction, à Porrentruy
@@ -1766,24 +1799,26 @@ II.
 –
 –
 
-III. –
 24
 
 Obergericht, in Stans*
 Kantonsgericht, in Stans*
 Staatsanwaltschaft, in Stans
 Einzelrichter in Schuldbetreibung und Konkurs, in Stans*
-Verhöramt Nidwalden, in Stans
 
 0.351.913.61
 
 Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
 
+III. –
 –
+
+Verhöramt Nidwalden, in Stans
+Verhöramt für Wirtschaftsdelikte, in Stans
+
 IV. –
 –
 
-Verhöramt für Wirtschaftsdelikte, in Stans
 Konkursamt, in Stans*
 Betreibungsamt, in Stans*
 
@@ -1864,16 +1899,17 @@ in Altstätten
 Untertoggenburg in Flawil
 Werdenberg
 in Mels
-Wil
-in Wil
 25
 
 0.351.913.61
 
+Entraide judiciaire
+
+Wil
 IV. –
 –
 
-Entraide judiciaire
+in Wil
 
 Konkursamt, in St. Gallen*
 Betreibungsämter (in allen Gemeinden)*
@@ -1982,13 +2018,11 @@ Einsiedeln
 Gersau
 Höfe
 Küssnacht
-March
 
 in Einsiedeln
 in Gersau
 in Wollerau
 in Küssnacht (SZ)
-in Lachen
 
 26
 
@@ -1996,6 +2030,7 @@ in Lachen
 
 Entraide judiciaire en matière pénale Ac. complémentaire avec l’Allemagne
 
+March
 Schwyz
 –
 
@@ -2012,6 +2047,7 @@ Konkursämter*
 
 Betreibungsämter*
 
+in Lachen
 in Schwyz
 
 Schwyz, Gersau,
