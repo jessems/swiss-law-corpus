@@ -1,0 +1,39 @@
+---
+jurisdiction: "TI"
+number: "8.3.1.4.1"
+title: "Decreto legislativo concernente l’adesione del Cantone Ticino alla Convenzione intercantonale del 13 settembre 1943 sul commercio del bestiame"
+lang: "it"
+version: "1944-03-10"
+source: "https://www.lexfind.ch/tolv/125995/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22551"
+format: "pdf"
+---
+
+8.3.1.4.1
+Decreto legislativo
+concernente l’adesione del Cantone Ticino
+alla Convenzione intercantonale del 13 settembre 1943
+sul commercio del bestiame
+(del 6 marzo 1944)
+IL GRAN CONSIGLIO
+DELLA REPUBBLICA E CANTONE TICINO
+visto il messaggio governativo 24 dicembre 1943, n. 93;
+su proposta del Consiglio di Stato,
+decreta:
+Art. 1
+L’adesione data dal Consiglio di Stato alla Convenzione intercantonale del 13 settembre
+1943 sul commercio del bestiame applicabile a tutto il territorio del Cantone, è ratificata.
+Art. 2
+Il Consiglio di Stato emanerà il regolamento di esecuzione e fisserà l’importo delle
+tasse.
+L’ufficio veterinario cantonale è incaricato della sua applicazione.
+Art. 3
+Gli articoli dall’8 al 16 del decreto legislativo cantonale 27 dicembre 1920 di
+applicazione alla legge e al regolamento federale sulle epizoozie sono abrogati.
+Art. 4
+Il presente decreto entra in vigore con la pubblicazione nel Bollettino ufficiale delle leggi
+ed atti esecutivi.
+
+Pubblicato nel BU il 10 marzo 1944.
+
+1
