@@ -1,0 +1,66 @@
+---
+jurisdiction: "SO"
+number: "614.159.04"
+title: "Steuerverordnung Nr. 4: Organisation des kantonalen Steuerwesens für die Veranlagung der Nebensteuern (Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer)"
+lang: "de"
+version: "1998-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.04/versions/3404/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15114"
+format: "lexwork"
+---
+
+614.159.04
+
+Steuerverordnung Nr. 4: Organisation des kantonalen Steuerwesens für die Veranlagung der Nebensteuern (Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer)
+
+Vom 23.12.1986 (Stand 01.01.1998)
+
+Der Regierungsrat des Kantons Solothurn
+
+gestützt auf §§ 118 Absatz 2, 119 Absatz 2, 213 Absatz 1, 241 Absätze 1 und 3 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^1]
+
+beschliesst:
+
+###### § 1 1. Meldungen
+
+<sup>1</sup> Die Amtschreibereien melden nach Anordnung der kantonalen Steuerverwaltung fortlaufend die ihnen zur Kenntnis gelangten Rechtsgeschäfte, die Nebensteuern begründen.
+
+<sup>2</sup> Die Veranlagungsbehörden erstellen entsprechende Meldungen nach Weisung der kantonalen Steuerverwaltung.
+
+###### § 2 2. Veranlagungsverfahren a) Amtschreibereien
+
+<sup>1</sup> Die Amtschreibereien bereiten die Veranlagungen der Handänderungssteuer, der Nachlasstaxe und der Erbschaftssteuer vor. Sie wirken bei der Vorbereitung der Veranlagungen der Schenkungssteuer mit.
+
+<sup>2</sup> Die Amtschreibereien eröffnen die Veranlagungen der Nebensteuern, mit Ausnahme der Schenkungssteuer.
+
+###### § 3\* b) Kantonale Steuerverwaltung
+
+<sup>1</sup> Die Kantonale Steuerverwaltung veranlagt die Nebensteuern und eröffnet die Veranlagungen der Schenkungssteuer.
+
+<sup>2</sup> Sie entscheidet über Einsprachen und veranlagt die Nachsteuern, Strafsteuern und Bussen.
+
+###### § 4\* …
+
+###### § 5 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1987 in Kraft.
+
+GS 90, 724
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 23.12.1986 | 01.01.1987 | Erlass | Erstfassung | GS 90, 724 |
+| 16.09.1997 | 01.01.1998 | § 3 | totalrevidiert | - |
+| 16.09.1997 | 01.01.1998 | § 4 | aufgehoben | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.12.1986 | 01.01.1987 | Erstfassung | GS 90, 724 |
+| § 3 | 16.09.1997 | 01.01.1998 | totalrevidiert | - |
+| § 4 | 16.09.1997 | 01.01.1998 | aufgehoben | - |
+
+[^1]: BGS 614.11.
