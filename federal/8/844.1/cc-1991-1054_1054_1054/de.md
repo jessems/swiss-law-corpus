@@ -4,8 +4,8 @@ sr: "844.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054"
 title: "Verordnung vom 17. April 1991 über die Verbesserung der Wohnverhältnisse in Berggebieten"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20010801-de-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20021101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ in Berggebieten
 
 844.1
 
-vom 17. April 1991 (Stand am 17. Juli 2001)
+vom 17. April 1991 (Stand am 12. November 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22 Absatz 1 des Bundesgesetzes vom 20. März 19701
@@ -198,7 +198,8 @@ Grenze um 2100 Franken.
 sprechend den Bestimmungen über den Ausgleich der Folgen der kalten Progression
 von Artikel 45 Absatz 2 des Bundesratsbeschlusses vom 9. Dezember 1940 über die
 Erhebung einer direkten Bundessteuer8 an. Änderungen des Bundesratsbeschlusses
-kann das Departement durch Anpassung der Bemessungsgrundlagen Rechnung tragen.
+kann das Departement durch Anpassung der Bemessungsgrundlagen Rechnung
+tragen.
 5 Die Einkommen von volljährigen Kindern bis zu 25 Jahren, die in Gemeinschaft
 
 mit ihren Eltern leben, bleiben unberücksichtigt.
@@ -294,6 +295,9 @@ mittleren Hypothekarzinssatz zurückzuerstatten.
 kel 13 Absatz 2 des Bundesgesetzes und Artikel 14 Buchstabe d liegt dann vor,
 wenn das Einkommen die zulässige Höhe um mehr als 20 Prozent überschreitet. In
 bezug auf das Vermögen ist das Verhältnis des tatsächlichen zum zulässigen Einkommen zu würdigen. In beiden Fällen kann eine ganze oder teilweise Rückerstattung der Finanzhilfe gemäss Absatz 2 verlangt werden.
+4 Bei Zweckentfremdung gemäss Artikel 14 Buchstabe e ist dem Eigentümer eine
+Frist von drei Monaten zur Berichtigung des Mietvertrages und zur Rückzahlung der
+zuviel bezogenen Beträge an den Mieter zu setzen. Kommt der Eigentümer bis dahin
 
 5
 
@@ -301,12 +305,13 @@ bezug auf das Vermögen ist das Verhältnis des tatsächlichen zum zulässigen E
 
 Wohnverhältnisse
 
-4 Bei Zweckentfremdung gemäss Artikel 14 Buchstabe e ist dem Eigentümer eine
-Frist von drei Monaten zur Berichtigung des Mietvertrages und zur Rückzahlung der
-zuviel bezogenen Beträge an den Mieter zu setzen. Kommt der Eigentümer bis dahin
 dieser Forderung nicht nach, so ist die Finanzhilfe mit Zins zum mittleren Hypothekarzinssatz zurückzuerstatten.
 5 Das Bundesamt setzt den anwendbaren mittleren Hypothekarzinssatz fest.
+6 Massgebend für die Höhe der Rückerstattung ist das Verhältnis zwischen der tat-
 
+sächlichen und der bestimmungsgemässen Verwendungsdauer (Art. 29 Abs. 1 des
+Subventionsgesetzes vom 5. Okt. 19909). Die bestimmungsgemässe Verwendungsdauer beträgt 30 Jahre. In Härtefällen kann die Rückforderung ermässigt oder auf sie
+verzichtet werden.10
 Art. 16
 
 Überwachung der Zweckerhaltung durch die Kantone
@@ -326,7 +331,7 @@ Ein Gewinn im Sinne von Artikel 13 Absatz 2 des Bundesgesetzes liegt vor, wenn
 das Grundstück, auf welchem sich der verbesserte oder neu erstellte Wohnbau befindet, zu einem Preis die Hand ändert, der die Nettoanlagekosten (Bruttoanlagekosten abzüglich der Beiträge und Naturalleistungen der Gemeinwesen und Dritter)
 zuzüglich genehmigter wertvermehrender Aufwendungen und die marktüblichen
 Wohnrechte bzw. die Selbstkosten des Eigentümers übersteigt.
-Art. 17a9
+Art. 17a11
 
 Verfügungen über die Rückerstattung
 
@@ -341,6 +346,8 @@ Gesuche
 Die Gesuche sind dem Kanton mit folgenden Beilagen einzureichen:
 
 9
+10
+11
 
 6
 
@@ -352,14 +359,8 @@ b.
 
 den Plänen im Massstab 1:100 (Keller- und Geschossgrundrisse, bei Neubauten mit eingezeichneter Möblierungsmöglichkeit; Schnitte und Fassaden);
 
-c.
-
-einem baubeschreibenden detaillierten Kostenvoranschlag;
-
-d.
-
-bei Beanspruchung einer erhöhten Finanzhilfe nach Artikel 6 des Bundesgesetzes einen Ausweis über die Sicherstellung der gesamten Finanzierung
-
+SR 616.1
+Eingefügt durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 3485).
 Eingefügt durch Anhang Ziff. 24 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft
 seit 1. Jan. 1994 (SR 173.51).
@@ -368,13 +369,23 @@ Verbesserung in Berggebieten – V
 
 844.1
 
+c.
+
+einem baubeschreibenden detaillierten Kostenvoranschlag;
+
+d.
+
+bei Beanspruchung einer erhöhten Finanzhilfe nach Artikel 6 des Bundesgesetzes einen Ausweis über die Sicherstellung der gesamten Finanzierung
 (zugesicherte Konsolidierung mit Darlehensgebern, ferner Rang, Umfang
 und Zinssatz der Hypotheken, allfällige periodische Kommissionen wie auch
 Art und Ausmass der Amortisationspflicht);
+
 e.
-Art. 19
 
 allen übrigen für die Beurteilung des Gesuches zweckdienlichen Unterlagen.
+
+Art. 19
+
 Auskunft über Einkommen und Vermögen
 
 In Kantonen, in denen die zuständige Amtsstelle von den Steuerbehörden ohne besondere Ermächtigung keine Auskünfte über die Einkommens- und Vermögensverhältnisse der Gesuchsteller oder Bewohner erhält, ist den Gesuchen eine entsprechende Ermächtigung beizulegen.
@@ -385,10 +396,9 @@ Prüfung durch den Kanton
 1 Der Kanton prüft, ob die für die Gewährung der Finanzhilfe erforderlichen Bedin-
 
 gungen erfüllt sind.
-2 Nach
+2 Nach erfolgter Prüfung stellt der Kanton beim Bundesamt einen Antrag auf Fi-
 
-erfolgter Prüfung stellt der Kanton beim Bundesamt einen Antrag auf
-Finanzhilfe.
+nanzhilfe.
 3 Bei Anträgen auf erhöhte Finanzhilfe nach Artikel 6 des Bundesgesetzes ist eine
 
 detaillierte Aufstellung der Einkommens- und Vermögensbestandteile sowie der
@@ -419,16 +429,15 @@ dass der Bauherr seine Versicherungspflicht gemäss Artikel 5 erfüllt hat.
 3 Die Anmerkung der öffentlich-rechtlichen Eigentumsbeschränkung im Grundbuch
 
 ist durch den Kanton erst unmittelbar vor der Einreichung der Abrechnung zu veranlassen; im Falle von Abschlagszahlungen ist jedoch bereits dem Zahlungsgesuch eine Bestätigung über die erfolgte Anmeldung dieser Anmerkung beizulegen.
-4 Der Kanton prüft die Bauabrechnung und kontrolliert die beendigten Arbeiten und
-
-Gebäude. Er unterbreitet dem Bundesamt seinen Antrag auf Genehmigung.
-
 7
 
 844.1
 
 Wohnverhältnisse
 
+4 Der Kanton prüft die Bauabrechnung und kontrolliert die beendigten Arbeiten und
+
+Gebäude. Er unterbreitet dem Bundesamt seinen Antrag auf Genehmigung.
 5 Das Bundesamt setzt den endgültigen Umfang der Finanzhilfe anhand dieses An-
 
 trages fest.
@@ -448,8 +457,7 @@ Art. 24
 
 Auszahlung von Gemeinde- und Drittleistungen
 
-Barleistungen von Gemeinden und soweit sie eine gesetzliche Gegenleistung zur
-Finanzhilfe bilden, auch solche von Dritten, sind in der Regel dem Kanton zuzuweisen, der sie zusammen mit seiner eigenen Barleistung und dem Beitrag des Bundes
+Barleistungen von Gemeinden und soweit sie eine gesetzliche Gegenleistung zur Finanzhilfe bilden, auch solche von Dritten, sind in der Regel dem Kanton zuzuweisen, der sie zusammen mit seiner eigenen Barleistung und dem Beitrag des Bundes
 an den Berechtigten ausrichtet.
 Art. 25
 
@@ -471,6 +479,7 @@ Kanton schriftlich anzumelden und glaubhaft zu machen, dass die Forderung gefäh
 
 Forderung.
 3 Erachtet der Kanton den Anspruch als berechtigt, so sperrt er die Auszahlung der
+
 zugesicherten Beiträge und fordert durch eingeschriebenen Brief den Bauherrn auf,
 die Forderung innert einer festgesetzten Frist zu begleichen. Mit dieser Aufforderung ist die Androhung zu verbinden, dass im Falle der Nichteinhaltung, unter Vorbehalt von Artikel 27, sämtliche Handwerker, Unternehmer, Lieferanten und Architekten auf Kosten des Bauherrn öffentlich aufgefordert werden, ihre Forderungen
 binnen 20 Tagen beim Kanton anzumelden.
@@ -538,12 +547,12 @@ Wohnverhältnisse
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 13. Januar 197110 über die Verbesserung der Wohnverhältnisse in Berggebieten wird aufgehoben.
+Die Verordnung vom 13. Januar 197112 über die Verbesserung der Wohnverhältnisse in Berggebieten wird aufgehoben.
 Art. 32
 
 Übergangsbestimmung
 
-Gesuche, die nach Inkrafttreten der Änderung vom 5. Oktober 199011 des Bundesgesetzes eingereicht werden, werden nach den Bestimmungen dieser Verordnung
+Gesuche, die nach Inkrafttreten der Änderung vom 5. Oktober 199013 des Bundesgesetzes eingereicht werden, werden nach den Bestimmungen dieser Verordnung
 behandelt.
 Art. 33
 
@@ -551,8 +560,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1991 in Kraft.
 
-10
-11
+12
+13
 
 10
 
