@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Legge federale del 19 dicembre 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni (Legge sul traffico pesante, LTTP)"
 short: "LTTP"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20000401-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ commisurata alle prestazioni
 641.81
 
 (Legge sul traffico pesante, LTTP)
-del 19 dicembre 1997 (Stato 9 maggio 2000)
+del 19 dicembre 1997 (Stato 19 dicembre 2000)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 24septies, 36quater e 36sexies della Costituzione federale e l’articolo 23
-delle disposizioni transitorie della Costituzione federale1;
-visto il messaggio del Consiglio federale dell’11 settembre 19962,
+visti gli articoli 24septies, 36quater e 36sexies della Costituzione federale
+nonché l’articolo 23 delle disposizioni transitorie della Costituzione federale1;2
+visto il messaggio del Consiglio federale dell’11 settembre 19963,
 decreta:
 
 Sezione 1: Scopo e campo d’applicazione
@@ -60,9 +60,12 @@ La tassa è riscossa sui veicoli pesanti a motore e i rimorchi immatricolati in 
 e all’estero (svizzeri ed esteri), destinati al trasporto di beni o di persone.
 
 RU 2000 98
-[CS 1 3; RU 1971 905, 1994 1096 1101, 1999 742]. Vedi ora gli art. 74, 84, 85 e 196 n.
-3 della Cost. federale del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1971 905, 1994 1096 1101, 1999 742]. A queste disposizioni corrispondono
+ora gli art. 74, 84, 85 e 196 n. 12 della Cost. federale del 18 apr. 1999 (RS 101).
 2
+Nuovo testo giusta l’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico,
+in vigore dal 1° gen. 2001 (RS 740.1).
+3
 FF 1996 V 407
 1
 
@@ -83,6 +86,7 @@ adottare un disciplinamento speciale. Ciò facendo deve tuttavia osservare il pr
 svizzeri ed esteri devono essere parificati.
 2 I veicoli adibiti al trasporto di persone sono sottoposti a tassa forfettaria. La tassa
 annua non supera 5000 franchi. Il Consiglio federale può graduarla secondo le categorie di veicoli.
+3 I tragitti effettuati in traffico combinato non accompagnato danno diritto a una restituzione forfettaria. Il Consiglio federale disciplina i dettagli.4
 
 Art. 5
 
@@ -117,13 +121,23 @@ di prestazioni del traffico pesante in favore dell’economia generale.
 3 Il calcolo dei costi e degli utili esterni del traffico pesante è periodicamente ag-
 
 giornato. Deve corrispondere al livello attuale delle conoscenze scientifiche.
+
+4
+
+2
+
+Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore
+dal 1° gen. 2001 (RS 740.1).
+
+Tassa sul traffico pesante
+
 Art. 8
+
+641.81
 
 Tariffa
 
 1 Il Consiglio federale fissa la tariffa della tassa come segue:
-
-2
 
 a.
 
@@ -135,11 +149,7 @@ in caso di aumento del peso totale massimo autorizzato a 40 tonnellate, la tarif
 quinto al massimo la tariffa applicabile ai veicoli di peso totale autorizzato
 superiore a 28 tonnellate;
 
-Tassa sul traffico pesante
-
 c.
-
-641.81
 
 se la tassa è riscossa in funzione delle emissioni nel senso dell’articolo 6 capoverso 3, la tariffa va intesa quale valore medio; trattandosi di veicoli con
 emissioni superiori o inferiori alla media, la tariffa può essere aumentata o
@@ -194,6 +204,15 @@ Esecuzione
 1 Il Consiglio federale disciplina l’esecuzione.
 2 Esso può avvalersi della collaborazione dei Cantoni e di organizzazioni private.
 
+3
+
+641.81
+
+Imposte
+
+3 La Confederazione versa contributi ai Cantoni per finanziare i controlli sul traffico
+pesante.5
+
 Art. 11
 
 Determinazione della prestazione chilometrica assoggettata alla tassa
@@ -205,13 +224,6 @@ stazione chilometrica.
 
 mezzi ausiliari, a prova di manipolazione, per la rilevazione della prestazione chilometrica. Per quanto possibile, tali dispositivi devono essere intercambiabili con i
 dispositivi prescritti nell’UE.
-
-3
-
-641.81
-
-Imposte
-
 3 In mancanza di indicazioni idonee o di documenti, la tassa può essere imposta
 
 d’ufficio.
@@ -239,10 +251,10 @@ Disposizioni procedurali particolari
 1 Il Consiglio federale può prevedere pagamenti anticipati, prestazioni di garanzia,
 
 provvedimenti cautelativi e procedure semplificate.
-2 Gli articoli 123 e 124 della legge del 1° ottobre 19253sulle dogane concernenti le
+2 Gli articoli 123 e 124 della legge del 1° ottobre 19256sulle dogane concernenti le
 
 misure di sicurezza sono applicabili per analogia.
-3 Le decisioni passate in giudicato relative al credito fiscale sono parificate alle sentenze esecutive di cui agli articoli 80 segg. della legge federale dell'11 aprile 18894
+3 Le decisioni passate in giudicato relative al credito fiscale sono parificate alle sentenze esecutive di cui agli articoli 80 segg. della legge federale dell’11 aprile 18897
 sull’esecuzione e sul fallimento.
 
 Art. 15
@@ -252,6 +264,21 @@ Prescrizione
 1 Il credito fiscale si prescrive in cinque anni a decorrere dalla fine dell’anno civile
 
 in cui è diventato esigibile. Sono fatti salvi i periodi di prescrizione più lunghi previsti dal diritto penale.
+5
+6
+7
+
+4
+
+Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore
+dal 1° gen. 2001 (RS 740.1).
+RS 631.0
+RS 281.1
+
+Tassa sul traffico pesante
+
+641.81
+
 2 Il rimborso si prescrive in cinque anni dal pagamento dell’indebito.
 3 La
 
@@ -266,26 +293,13 @@ Assistenza amministrativa e obbligo di denuncia
 1 Le autorità incaricate dell’esecuzione della presente legge collaborano nell’adem-
 
 pimento dei rispettivi compiti; si trasmettono reciprocamente le necessarie informazioni e si accordano, su richiesta, l’accesso reciproco ai documenti ufficiali.
-
-3
-4
-
-4
-
-RS 631.0
-RS 281.1
-
-Tassa sul traffico pesante
-
-641.81
-
 2 Le autorità di polizia e le autorità fiscali della Confederazione, dei Cantoni e dei
 
 Comuni trasmettono, su richiesta, tutte le informazioni necessarie alle autorità incaricate dell’esecuzione della presente legge.
 3 Gli
 
 organi amministrativi della Confederazione e dei Cantoni che nell’adempimento della loro attività di servizio constatano un’infrazione o ne vengono a conoscenza, sono tenuti a denunciarla all’autorità competente per la tassazione.
-4 L’assistenza in materia penale tra le autorità federali e cantonali si fonda sull’articolo 30 della legge federale del 22 marzo 19745 sul diritto penale amministrativo.
+4 L’assistenza in materia penale tra le autorità federali e cantonali si fonda sull’articolo 30 della legge federale del 22 marzo 19748 sul diritto penale amministrativo.
 
 Art. 17
 
@@ -308,21 +322,25 @@ Sezione 5: Impiego della tassa
 Art. 19
 1 Un terzo dei proventi netti è assegnato ai Cantoni come spesa vincolata e due terzi
 restano alla Confederazione.
-2 La Confederazione impiega la sua quota innanzitutto per finanziare i grandi pro-
 
-getti ferroviari di cui all’articolo 23 delle disposizioni transitorie della Costituzione
-federale6 e per compensare i costi non coperti del traffico stradale da essa sopportati.
-3 I Cantoni impiegano la loro quota innanzitutto per compensare i costi non coperti
+8
 
-del traffico stradale da essi sopportati.
-4 La ripartizione della quota dei Cantoni secondo il capoverso 1 considera le riper-
-
-cussioni particolari della tassa nelle regioni di montagna e nelle regioni periferiche.
-Per il rimanente, la ripartizione dei contributi ai Cantoni è calcolata in base a:
-a.
+RS 313.0
 
 5
-6
+
+641.81
+
+Imposte
+
+2 La Confederazione impiega la sua quota innanzitutto per finanziare i grandi progetti ferroviari di cui all’articolo 23 delle disposizioni transitorie della Costituzione
+federale9 e per compensare i costi non coperti del traffico stradale da essa sopportati.
+3 I Cantoni impiegano la loro quota innanzitutto per compensare i costi non coperti
+del traffico stradale da essi sopportati.
+4 La ripartizione della quota dei Cantoni secondo il capoverso 1 considera le ripercussioni particolari della tassa nelle regioni di montagna e nelle regioni periferiche.
+Per il rimanente, la ripartizione dei contributi ai Cantoni è calcolata in base a:
+
+a.
 
 la lunghezza della rete stradale aperta ai veicoli a motore;
 
@@ -333,17 +351,8 @@ l’onere stradale dei Cantoni;
 c.
 
 la popolazione cantonale;
-RS 313.0
-[CS 1 3; RU 1999 742]. Vedi ora l’art. 196 n. 3 della Cost. federale del 18 apr. 1999 (RS
-101).
-
-5
-
-641.81
 
 d.
-
-Imposte
 
 l’imposizione fiscale dei veicoli a motore.
 
@@ -357,7 +366,7 @@ Messa in pericolo o sottrazione della tassa
 altri un indebito profitto o compromette la procedura di tassazione legale, ottiene
 indebitamente una riduzione o un rimborso oppure fornisce dati inesatti in una domanda di rimborso, è punito con la multa fino al quintuplo della tassa sottratta o
 messa in pericolo o dell’indebito profitto. In caso di negligenza, la multa può raggiungere il triplo della tassa sottratta o messa in pericolo o dell’indebito profitto.
-Sono fatti salvi gli articoli 14-16 della legge federale del 22 marzo 19747 sul diritto
+Sono fatti salvi gli articoli 14-16 della legge federale del 22 marzo 197410 sul diritto
 penale amministrativo. La multa minima ammonta a 100 franchi.
 2 Se non può essere calcolato esattamente, l’importo della tassa messa in pericolo o
 
@@ -373,16 +382,31 @@ Art. 21
 
 Altri reati
 
-Gli articoli 14-17 della legge federale del 22 marzo 19748 sul diritto penale amministrativo sono applicabili anche nelle procedure cantonali.
+Gli articoli 14-17 della legge federale del 22 marzo 197411 sul diritto penale amministrativo sono applicabili anche nelle procedure cantonali.
+
+9
+10
+11
+
+6
+
+[CS 1 3; RU 1999 742]. Vedi ora l’art. 196 n. 3 della Cost. federale del 18 apr. 1999
+(RS 101).
+RS 313.0
+RS 313.0
+
+Tassa sul traffico pesante
+
 Art. 22
+
+641.81
 
 Perseguimento penale
 
 1 Il perseguimento penale e il giudizio delle infrazioni che concernono veicoli sviz-
 
 zeri spettano ai Cantoni.
-2 L’Amministrazione federale delle dogane persegue e giudica le infrazioni concernenti veicoli esteri conformemente alla legge federale del 22 marzo 19749 sul diritto
-penale amministrativo.
+2 L’Amministrazione federale delle dogane persegue e giudica le infrazioni concernenti veicoli esteri conformemente alla legge federale del 22 marzo 197412 sul diritto penale amministrativo.
 
 Art. 23
 
@@ -391,21 +415,6 @@ Rimedi giuridici
 1 Per quanto l’esecuzione spetti ai Cantoni, le decisioni della prima istanza cantonale
 
 possono essere impugnate entro 30 giorni dinanzi alla Direzione generale delle dogane.
-
-7
-8
-9
-
-6
-
-RS 313.0
-RS 313.0
-RS 313.0
-
-Tassa sul traffico pesante
-
-641.81
-
 2 Per quanto l’esecuzione spetti alle autorità doganali, le decisioni dell’ufficio doga-
 
 nale possono essere impugnate entro 30 giorni dinanzi alla Direzione generale delle
@@ -416,7 +425,7 @@ ricorso alla Commissione federale di ricorso doganale.
 4 Per il resto, la procedura di ricorso si fonda sulle disposizioni relative all’orga-
 
 nizzazione giudiziaria della Confederazione, in particolare sulla legge federale del
-20 dicembre 196810 sulla procedura amministrativa e sulla legge federale 16 dicembre 194311 sull’organizzazione giudiziaria.
+20 dicembre 196813 sulla procedura amministrativa e sulla legge federale 16 dicembre 194314 sull’organizzazione giudiziaria.
 
 Sezione 7: Disposizioni finali
 Art. 24
@@ -425,8 +434,8 @@ Diritto previgente: abrogazione
 
 1 La tassa di cui all’articolo 21 delle disposizioni transitorie della Costituzione fede-
 
-rale12 è abrogata in base al capoverso 8 di tale articolo.
-2 Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 199413
+rale15 è abrogata in base al capoverso 8 di tale articolo.
+2 Con l’entrata in vigore della legge è abrogata l’ordinanza del 26 ottobre 199416
 
 concernente la tassa sul traffico pesante.
 Art. 25
@@ -435,20 +444,8 @@ Disposizione transitoria
 
 Fino all’entrata in vigore di una base costituzionale per l’impiego della tassa ai sensi
 dell’articolo 19 capoverso 2, l’impiego dei proventi della tassa sul traffico pesante
-avviene in base all’articolo 36quater della Costituzione federale14.
-Art. 26
+avviene in base all’articolo 36quater della Costituzione federale17.
 
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell'entrata in vigore: 1° gennaio 200115
-art. 11 cpv. 2: 1° febbraio 200016
-art. 23: 1° aprile 200017
-
-10
-11
 12
 13
 14
@@ -456,21 +453,38 @@ art. 23: 1° aprile 200017
 16
 17
 
+RS 313.0
 RS 172.021
 RS 173.110
-[CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l'art. 196 n. 2 della Cost. federale del 18
-apr. 1999 (RS 101).
+[CS 1 3; RU 1994 1101, 1999 742]. Vedi ora l’art. 196 n. 2 della Cost. federale del
+18 apr. 1999 (RS 101).
 [RU 1994 2509, 1995 4425 all. 1 n. II 12, 1998 1796 art. 1 n. 19, 1999 1750 3385]
-[CS 1 3; RU 1994 1096]. Vedi ora l'art. 85 della Cost. federale del 18 apr. 1999 (RS
-101).
-O del 6 mar. 2000 (RU 2000 1169).
-DCF del 23 dic. 1999 (RU 2000 105).
-O del 6 mar. 2000 (RU 2000 1169).
+[CS 1 3; RU 1994 1096]. Vedi ora l’art. 85 della Cost. federale del 18 apr. 1999
+(RS 101).
 
 7
 
 641.81
 
-8
+Art. 26
 
 Imposte
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 200118
+art. 11 cpv. 2: 1° febbraio 200019
+art. 23: 1° aprile 200020
+
+18
+19
+20
+
+8
+
+O del 6 mar. 2000 (RU 2000 1169).
+DCF del 23 dic. 1999 (RU 2000 105).
+O del 6 mar. 2000 (RU 2000 1169).

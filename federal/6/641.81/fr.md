@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids lourds liée aux prestations (Loi relative à une redevance sur le trafic des poids lourds, LRPL)"
 short: "LRPL"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20000401-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ des poids lourds liée aux prestations
 641.81
 
 (Loi relative à une redevance sur le trafic des poids lourds, LRPL)
-du 19 décembre 1997 (Etat le 9 mai 2000)
+du 19 décembre 1997 (Etat le 19 décembre 2000)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 24septies, 36quater et 36sexies ainsi que l’art. 23 des dispositions transitoires
-de la constitution fédérale1;
-vu le message du Conseil fédéral du 11 septembre 19962,
+vu les art. 24septies, 36quater et 36sexies de la constitution fédérale, ainsi que l’art. 23
+des dispositions transitoires de la constitution fédérale1;2
+vu le message du Conseil fédéral du 11 septembre 19963,
 arrête:
 
 Section 1
@@ -33,11 +33,11 @@ Art. 1
 
 But
 
-1 La redevance sur le trafic des poids lourds liée aux prestations (redevance) doit
+1 La redevance sur le trafic des poids lourds liée aux prestations (redevance) doit as-
 
-assurer la couverture à long terme des coûts d’infrastructure et des coûts occasionnés
-à la collectivité par ce trafic, dans la mesure où celui-ci ne compense pas ces coûts
-par d’autres prestations ou redevances.
+surer la couverture à long terme des coûts d’infrastructure et des coûts occasionnés à
+la collectivité par ce trafic, dans la mesure où celui-ci ne compense pas ces coûts par
+d’autres prestations ou redevances.
 2 L’introduction de cette redevance doit par ailleurs contribuer à:
 
 a.
@@ -68,9 +68,12 @@ au transport de personnes ou de marchandises.
 
 RO 2000 98
 [RS 1 3; RO 1971 905, 1994 1096 1102, 1999 742]. Aux dispositions mentionnées
-correspondent actuellement les art. 74, 84, 85 et 196 ch. 3 de la cst. du 18 avril 1999 (RS
-101).
+correspondent actuellement les art. 74, 84, 85 et 196 ch. 12 de la cst. du 18 avril 1999
+(RS 101).
 2
+Nouvelle teneur selon l'art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en
+vigueur depuis le 1er janv. 2001 (RS 740.1).
+3
 FF 1996 V 505
 1
 
@@ -78,22 +81,21 @@ FF 1996 V 505
 
 641.81
 
-Impôts
-
 Art. 4
+
+Impôts
 
 Dérogations et exonérations
 
-1 Le Conseil fédéral peut exonérer partiellement ou totalement certains types de
+1 Le Conseil fédéral peut exonérer partiellement ou totalement certains types de vé-
 
-véhicules ou certains véhicules à usage particulier ou édicter des dispositions
-spéciales à leur égard. Ces dispositions ne doivent toutefois pas déroger au principe
-selon lequel les coûts non couverts doivent être mis à la charge de ceux qui les
-occasionnent. Les véhicules suisses et les véhicules étrangers seront traités de
-manière égale.
+hicules ou certains véhicules à usage particulier ou édicter des dispositions spéciales
+à leur égard. Ces dispositions ne doivent toutefois pas déroger au principe selon lequel les coûts non couverts doivent être mis à la charge de ceux qui les occasionnent. Les véhicules suisses et les véhicules étrangers seront traités de manière égale.
 2 Pour le transport des personnes par véhicules lourds, la redevance est forfaitaire.
 Elle se monte à 5000 francs par année au plus. Le Conseil fédéral peut l’échelonner
 en fonction des différentes catégories de véhicules.
+3 Les trajets effectués dans le trafic combiné non accompagné donnent droit à un
+remboursement forfaitaire. Le Conseil fédéral règle les modalités.4
 
 Art. 5
 
@@ -112,11 +114,10 @@ Art. 6
 
 Principe
 
-1 La redevance est calculée sur la base du poids total autorisé du véhicule et du
+1 La redevance est calculée sur la base du poids total autorisé du véhicule et du ki-
 
-kilométrage.
-2 Dans le cas des ensembles de véhicules, le poids de l’ensemble autorisé pour le
-véhicule tracteur peut servir de référence.
+lométrage.
+2 Dans le cas des ensembles de véhicules, le poids de l’ensemble autorisé pour le véhicule tracteur peut servir de référence.
 3 La redevance peut en outre être perçue en fonction des émissions produites ou de
 
 la consommation.
@@ -124,17 +125,27 @@ Art. 7
 
 Couverture des coûts
 
-1 Le produit de la redevance ne doit pas excéder les coûts d’infrastructure non
+1 Le produit de la redevance ne doit pas excéder les coûts d’infrastructure non cou-
 
-couverts et les coûts supportés par la collectivité.
+verts et les coûts supportés par la collectivité.
 2 Les coûts supportés par la collectivité correspondent au solde des coûts et des
-
 avantages externes de prestations de service public du trafic des poids lourds.
-3 Les coûts et avantages externes du trafic des poids lourds seront tenus à jour
-régulièrement. Ces comptes seront établis en fonction de l’état des connaissances
-scientifiques.
+3 Les coûts et avantages externes du trafic des poids lourds seront tenus à jour régu-
+
+lièrement. Ces comptes seront établis en fonction de l’état des connaissances scientifiques.
+
+4
+
+2
+
+Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur
+depuis le 1er janv. 2001 (RS 740.1).
+
+Redevance sur le trafic des poids lourds - LF
 
 Art. 8
+
+641.81
 
 Tarifs
 
@@ -142,14 +153,8 @@ Tarifs
 
 a.
 
-2
-
 le taux doit être d’au moins 0,6 centime et ne doit pas dépasser 2,5 centimes
 par kilomètre parcouru et par tonne de poids total autorisé;
-
-Redevance sur le trafic des poids lourds - LF
-
-641.81
 
 b.
 
@@ -162,9 +167,8 @@ c.
 
 dans le cas d’une application en fonction des caractéristiques d’émissions au
 sens de l’art. 6, al. 3, le taux applicable peut être considéré comme une
-moyenne: il sera relevé pour les véhicules produisant des émissions
-supérieures à la moyenne et réduit pour les véhicules produisant des
-émissions inférieures à la moyenne.
+moyenne: il sera relevé pour les véhicules produisant des émissions supérieures à la moyenne et réduit pour les véhicules produisant des émissions
+inférieures à la moyenne.
 
 2 Le Conseil fédéral peut introduire les tarifs de manière échelonnée et les moduler
 
@@ -205,9 +209,14 @@ Taxation forfaitaire à titre exceptionnel
 1 Lorsque le calcul de la redevance sur la base des prestations s’avère impossible ou
 
 lorsqu’il entraînerait des frais disproportionnés, il est possible de percevoir, à titre
-exceptionnel, des redevances forfaitaires. Il ne doit en résulter ni diminution du
-produit de la redevance, ni distorsions de la concurrence.
+exceptionnel, des redevances forfaitaires. Il ne doit en résulter ni diminution du produit de la redevance, ni distorsions de la concurrence.
 2 Le Conseil fédéral règle les critères et les modalités de la taxation forfaitaire.
+
+3
+
+641.81
+
+Impôts
 
 Section 4
 
@@ -219,23 +228,17 @@ Exécution
 
 1 Le Conseil fédéral règle l’exécution.
 2 Il peut requérir l’aide des cantons et d’organismes privés.
+3 La Confédération verse des contributions aux cantons pour les contrôles du trafic
+des poids lourds.5
 
 Art. 11
 
 Etablissement du kilométrage
 
 1 L’assujetti est tenu de collaborer à l’établissement du kilométrage.
-
-3
-
-641.81
-
-Impôts
-
 2 Le Conseil fédéral peut prescrire le montage d’appareils ou le recours à d’autres
-instruments permettant une saisie infaillible du kilométrage. Dans la mesure du
-possible, les appareils installés doivent être compatibles avec les équipements
-prescrits par l’UE.
+instruments permettant une saisie infaillible du kilométrage. Dans la mesure du possible, les appareils installés doivent être compatibles avec les équipements prescrits
+par l’UE.
 3 En l’absence d’indications fiables ou de pièces comptables, les assujettis peuvent
 être taxés d’office.
 
@@ -263,15 +266,30 @@ Dispositions particulières relatives à la procédure
 1 Le Conseil fédéral peut prévoir le paiement anticipé, la fourniture de sûretés ou de
 
 garanties ainsi que des procédures simplifiées.
-2 Les
+2 Les art. 123 et 124 de la loi fédérale du 1er octobre 1925 sur les douanes6 concer-
 
-art. 123 et 124 de la loi fédérale du 1er octobre 1925 sur les douanes3
-concernant le dépôt de sûretés sont applicables par analogie.
+nant le dépôt de sûretés sont applicables par analogie.
 3 Les décisions entrées en force concernant la créance fiscale sont assimilées à des
 
-jugements exécutoires au sens des art. 80 ss de la loi fédérale sur la poursuite pour
-dettes et la faillite4.
+jugements exécutoires au sens des art. 80 ss de la loi fédérale du 11 avril 1889 sur la
+poursuite pour dettes et la faillite7.
+
+5
+6
+7
+
+4
+
+Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur
+depuis le 1er janv. 2001 (RS 740.1).
+RS 631.0
+RS 281.1
+
+Redevance sur le trafic des poids lourds - LF
+
 Art. 15
+
+641.81
 
 Prescription
 
@@ -288,19 +306,7 @@ de l’autorité compétente; elle est suspendue tant que l’assujetti ne peut 
 poursuivi en Suisse.
 4 Dans tous les cas, la créance fiscale s’éteint après quinze ans.
 
-3
-4
-
-4
-
-RS 631.0
-RS 281.1
-
-Redevance sur le trafic des poids lourds - LF
-
 Art. 16
-
-641.81
 
 Entraide judiciaire et obligation de notifier
 
@@ -308,26 +314,24 @@ Entraide judiciaire et obligation de notifier
 
 l’accomplissement de leur tâche; elles se communiquent les informations requises et
 s’accordent mutuellement, sur demande, l’accès aux documents officiels.
-2 Les autorités de police et de taxation de la Confédération, des cantons et des
+2 Les autorités de police et de taxation de la Confédération, des cantons et des com-
 
-communes communiquent sur demande toutes les informations nécessaires aux
-autorités chargées d’exécuter la présente loi.
+munes communiquent sur demande toutes les informations nécessaires aux autorités
+chargées d’exécuter la présente loi.
 3 Les organes administratifs de la Confédération et des cantons qui, au cours de leurs
 
-activités usuelles, constatent une infraction ou en sont informés sont tenus de la
-dénoncer à l’autorité de taxation.
+activités usuelles, constatent une infraction ou en sont informés sont tenus de la dénoncer à l’autorité de taxation.
 4 L’assistance judiciaire entre les autorités fédérales et cantonales se fonde sur
-l’art. 30 de la loi fédérale sur le droit pénal administratif5.
+l’art. 30 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif8.
 
 Art. 17
 
 Remise de la redevance
 
-1 L’autorité de taxation peut dispenser totalement ou
+1 L’autorité de taxation peut dispenser totalement ou partiellement l’assujetti en si-
 
-partiellement l’assujetti en
-situation de détresse du paiement des montants dus lorsque le paiement de l’impôt
-ou de l’intérêt entraînerait une rigueur excessive.
+tuation de détresse du paiement des montants dus lorsque le paiement de l’impôt ou
+de l’intérêt entraînerait une rigueur excessive.
 2 La demande de remise, dûment motivée, doit parvenir à l’autorité compétente un
 
 an au plus à compter de la décision de taxation. La décision de cette autorité peut
@@ -339,6 +343,16 @@ Statistique
 Les données relatives au kilométrage peuvent être utilisées à des fins statistiques
 dans le respect de la protection des données.
 
+8
+
+RS 313.0
+
+5
+
+641.81
+
+Impôts
+
 Section 5
 
 Utilisation du produit de la redevance
@@ -347,31 +361,18 @@ Art. 19
 1 Un tiers du produit net est destiné aux cantons au titre d’une dépense liée, tandis
 
 que les deux autres tiers restent acquis à la Confédération.
-2 La
+2 La part de la Confédération au produit net est destinée en premier lieu au finance-
 
-part de la Confédération au produit net est destinée en premier lieu au
-financement des grands projets ferroviaires, au sens de l’art. 23 des dispositions
-transitoires de la constitution fédérale6, ainsi qu’à la couverture des coûts non
-couverts du trafic routier qu’elle supporte.
+ment des grands projets ferroviaires, au sens de l’art. 23 des dispositions transitoires
+de la constitution fédérale9, ainsi qu’à la couverture des coûts non couverts du trafic
+routier qu’elle supporte.
 3 Les cantons utilisent en priorité leur part au produit net pour couvrir leurs dépenses
 dans le domaine des coûts non couverts du trafic routier.
 4 Lors de la répartition des contributions entre les cantons conformément à l’al. 1, il
 sera tenu compte des répercussions les plus lourdes de la redevance sur les régions
-5
-6
-
-RS 313.0
-[RS 1 3; RO 1999 742]. Actuellement "l’art. 196 ch. 3 de la cst. du 18 avril 1999" (RS
-101).
-
-5
-
-641.81
-
-Impôts
-
 de montagnes et les régions périphériques. La répartition s’opère pour le reste en
 fonction des critères suivants:
+
 a.
 
 la longueur du réseau des routes ouvertes au trafic motorisé;
@@ -399,54 +400,48 @@ Fraude ou mise en péril de la redevance
 1 Celui qui, intentionnellement, soustrait ou met en péril la redevance, se procure ou
 
 procure à un tiers un avantage illicite, compromet la procédure de taxation légale,
-obtient indûment un avantage ou un remboursement ou communique des
-informations erronées lors d’une demande de remboursement sera puni d’une
-amende allant jusqu’à cinq fois le montant de la redevance soustraite ou mise en
-péril ou de l’avantage illicitement obtenu. En cas de négligence, l’amende va jusqu’à
-trois fois le montant de la redevance soustraite ou mise en péril ou de l’avantage
-illicite. Les art. 14 à 16 du droit pénal administratif7 sont réservés. L’amende se
-monte à 100 francs au moins.
+obtient indûment un avantage ou un remboursement ou communique des informations erronées lors d’une demande de remboursement sera puni d’une amende allant
+jusqu’à cinq fois le montant de la redevance soustraite ou mise en péril ou de
+l’avantage illicitement obtenu. En cas de négligence, l’amende va jusqu’à trois fois
+le montant de la redevance soustraite ou mise en péril ou de l’avantage illicite. Les
+art. 14 à 16 du droit pénal administratif du 22 mars 197410 sont réservés. L’amende
+se monte à 100 francs au moins.
 2 Si le montant soustrait ou mis en péril ne peut pas être établi avec certitude, il sera
 procédé à une estimation d’office.
 3 La tentative et la complicité sont punissables.
 4 Si un acte constitue à la fois une mise en péril ou une soustraction de la redevance
 
-et une infraction à d’autres dispositions fédérales régissant des redevances
-poursuivies par l’Administration des douanes ou une infraction douanière, c’est la
-peine applicable à l’infraction la plus grave qui est prononcée; celle-ci sera aggravée
-proportionnellement.
-Art. 21
-
-Autres infractions
-
-Les art. 14 à 17 du droit pénal administratif8 sont également applicables dans le cas
-de la procédure cantonale.
-Art. 22
-
-Poursuite pénale
-
-1 La
-
-poursuite et le jugement d’infractions impliquant des véhicules suisses
-incombent aux autorités cantonales.
-2 L’Administration fédérale des douanes poursuit et juge les infractions impliquant
-des véhicules étrangers conformément à la loi fédérale sur le droit pénal
-administratif9.
-7
-8
-9
+et une infraction à d’autres dispositions fédérales régissant des redevances poursuivies par l’Administration des douanes ou une infraction douanière, c’est la peine ap9
+10
 
 6
 
-RS 313.0
-RS 313.0
+[RS 1 3; RO 1999 742]. Actuellement "l’art. 196 ch. 12 de la cst. du 18 avril 1999" (RS
+101).
 RS 313.0
 
 Redevance sur le trafic des poids lourds - LF
 
-Art. 23
-
 641.81
+
+plicable à l’infraction la plus grave qui est prononcée; celle-ci sera aggravée proportionnellement.
+Art. 21
+
+Autres infractions
+
+Les art. 14 à 17 du droit pénal administratif du 22 mars 197411 sont également applicables dans le cas de la procédure cantonale.
+Art. 22
+
+Poursuite pénale
+
+1 La poursuite et le jugement d’infractions impliquant des véhicules suisses incom-
+
+bent aux autorités cantonales.
+2 L’Administration fédérale des douanes poursuit et juge les infractions impliquant
+des véhicules étrangers conformément à la loi fédérale du 22 mars 1974 sur le droit
+pénal administratif12.
+
+Art. 23
 
 Voies de droit
 
@@ -459,10 +454,10 @@ Bureau des douanes peut faire l’objet d’un recours auprès de la Direction g
 des douanes dans un délai de 30 jours.
 3 La décision de la Direction générale des douanes peut faire l’objet d’un recours
 auprès de la Commission fédérale de recours en matière de douanes.
-4 Au demeurant, la procédure de recours se fonde sur les dispositions générales
+4 Au demeurant, la procédure de recours se fonde sur les dispositions générales ré-
 
-régissant l’organisation judiciaire fédérale, en particulier sur la loi fédérale relative à
-la procédure administrative10 et sur la loi fédérale d’organisation judiciaire11.
+gissant l’organisation judiciaire fédérale, en particulier sur la loi fédérale du 20 décembre 1968 sur la procédure administrative13 et sur la loi fédérale d’organisation
+judiciaire du 16 décembre 194314.
 
 Section 7
 
@@ -472,19 +467,39 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-1 La redevance prévue à l’art. 21 des dispositions transitoires de la constitution
+1 La redevance prévue à l’art. 21 des dispositions transitoires de la constitution fédé-
 
-fédérale12 est supprimée conformément à l’al. 8 de cette disposition.
+rale15 est supprimée conformément à l’al. 8 de cette disposition.
 2 L’entrée en vigueur de la loi entraîne l’abrogation de l’ordonnance du 26 octobre
-199413 réglant la redevance sur le trafic des poids lourds.
+199416 réglant la redevance sur le trafic des poids lourds.
+
+11
+12
+13
+14
+15
+16
+
+RS 313.0
+RS 313.0
+RS 172.021
+RS 173.110
+[RS 1 3; RO 1994 1100, 1999 742]. Actuellement "l’art. 196 ch. 2 de la cst. du 18 avril
+1999" (RS 101).
+RS 741.71
+
+7
+
+641.81
 
 Art. 25
 
+Impôts
+
 Disposition transitoire
 
-Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l’utilisation
-prévue à l’art. 19, al. 2, du produit de la redevance, cette utilisation est régie par
-l’art. 36quater de la constitution fédérale14.
+Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l’utilisation prévue à l’art. 19, al. 2, du produit de la redevance, cette utilisation est régie par l’art.
+36quater de la constitution fédérale17.
 Art. 26
 
 Référendum et entrée en vigueur
@@ -492,32 +507,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur: 1er janvier 200115
-Art. 11 al. 2: 1er février 200016
-Art. 23: 1er avril 200017
-10
-11
-12
-13
-14
-15
-16
+Entrée en vigueur: 1er janvier 200118
+Art. 11 al. 2: 1er février 200019
+Art. 23: 1er avril 200020
+
 17
-
-RS 172.021
-RS 173.110
-[RS 1 3; RO 1994 1100, 1999 742]. Actuellement "l'art. 196 ch. 2 de la cst. du 18 avril
-1999" (RS 101).
-RS 741.71
-[RS 1 3; RO 1994 1096]. Actuellement "l'art. 85 de la cst. du 18 avril 1999" (RS 101).
-O du 6 mars 2000 (RO 2000 1169).
-ACF du 23 déc. 1999 (RO 2000 105)
-O du 6 mars 2000 (RO 2000 1169).
-
-7
-
-641.81
+18
+19
+20
 
 8
 
-Impôts
+[RS 1 3; RO 1994 1096]. Actuellement "l’art. 85 de la cst. du 18 avril 1999" (RS 101).
+O du 6 mars 2000 (RO 2000 1169).
+ACF du 23 déc. 1999 (RO 2000 105)
+O du 6 mars 2000 (RO 2000 1169).
