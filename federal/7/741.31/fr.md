@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordonnance du 20 novembre 1959 sur l'assurance des véhicules (OAV)"
 short: "OAV"
 lang: "fr"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20040301-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sur l’assurance des véhicules
 741.31
 
 (OAV)1
-du 20 novembre 1959 (Etat le 3 février 2004)
+du 20 novembre 1959 (Etat le 30 mars 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 25, 64, 67, al. 3, 70, al. 3, 72, al. 1, 74, al. 3, 76, al. 3 et 5, 76a, al. 5, 76b,
-al. 5, 79a, al. 2 et 3, 89, al. 1 et 2, 106, al. 1, et 108, de la loi fédérale du 19 décembre
-1958 sur la circulation routière (LCR)2 (dénommée ci-après «la loi»),3
+al. 5, 79a, al. 2 et 3, 89, al. 1 et 2, 106, al. 1, et 108, de la loi fédérale du
+19 décembre 1958 sur la circulation routière (LCR)2 (dénommée ci-après «la loi»),3
 arrête:
 
 Première partie: Dispositions générales
@@ -60,7 +60,7 @@ dans tout le présent texte par des articles a.
 2
 RS 741.01
 3
-Nouvelle teneur selon le ch. I de l'O du 14 janv. 2004, en vigueur depuis le 1er mars 2004
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 649).
 4
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
@@ -95,11 +95,12 @@ minimale
 
 1 L’assurance couvrira les droits des lésés au moins jusqu’à concur-
 
-rence du montant de 3 millions de francs par événement, pour l’ensemble des dommages corporels et matériels.
+rence du montant de 5 millions de francs par événement, pour
+l’ensemble des dommages corporels et matériels.
 2 Pour les voitures automobiles et les trains routiers transportant des
 
-personnes, la couverture minimale prévue par événement sera portée à
-4 millions de francs si le véhicule est aménagé pour plus de 40 personnes.
+personnes, la couverture minimale prévue par événement est portée à
+10 millions de francs si le véhicule est aménagé pour 10 à 50 personnes et à 20 millions de francs s’il l’est pour plus de 50 personnes.
 Art. 3a8
 Exigibilité
 
@@ -126,19 +127,19 @@ b.
 
 Après transfert du lieu de stationnement dans un autre canton;
 
-c.
-
-Après restitution des plaques de contrôle à l’autorité compétente (art. 68, al. 3 de la loi);
-
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1975 1857).
-Nouvelle teneur selon le ch. I de l’O du 17 sept. 1986, en vigueur depuis le
-1er janv. 1987(RO 1986 1832).
+Introduit par le ch. I de l’O du 15 oct. 1975 (RO 1975 1857). Nouvelle teneur selon le ch. I
+de l’O du 14 janv. 2004, en vigueur depuis le 1er janv. 2005(RO 2004 649).
 Anciennement art. 3.
 
 741.31
 
 Assurance des véhicules
+
+c.
+
+Après restitution des plaques de contrôle à l’autorité compétente (art. 68, al. 3 de la loi);
 
 d.
 
@@ -147,8 +148,7 @@ de l’assurance (art. 68, al. 2 de la loi);
 
 e.
 
-Après substitution de la plaque par une autre portant un
-numéro diffèrent.9
+Après substitution de la plaque par une autre portant un numéro diffèrent.9
 
 3 Dans les cas prévus à l’al. 2, let. a et b, l’assureur ne peut pas oppo-
 
@@ -200,7 +200,6 @@ surveillance des entreprises en matière d’assurance;
 b.11 Par La Poste Suisse pour les véhicules de la Confédération qui,
 sans être assurés auprès d’une compagnie d’assurances, sont au
 bénéfice d’un permis cantonal de circulation et munis de plaques cantonales.
-
 9
 10
 11
@@ -415,7 +414,7 @@ f.
 
 Pour une voiture de tourisme lourde, une autre voiture de tourisme;
 
-Nouvelle teneur selon le ch. I de l'O du 14 janv. 2004, en vigueur depuis le 1er mars 2004
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 649).
 Nouvelle teneur selon le ch. I de l’ACF du 5 sept. 1967, en vigueur depuis le
 1er janv. 1968 (RO 1967 1336 1532).
@@ -446,8 +445,8 @@ Pour un véhicule automobile agricole, un autre véhicule automobile agricole;
 
 l.
 
-Pour une machine de travail lourde ou légère, une autre
-machine de travail, et pour un chariot de travail, un autre chariot de travail;
+Pour une machine de travail lourde ou légère, une autre machine de travail, et pour un chariot de travail, un autre chariot
+de travail;
 
 m. Pour une remorque, une autre remorque du même genre ou
 d’un genre semblable; pour les remorques affectées au transport de personnes, la let. h s’applique par analogie.26
@@ -512,11 +511,10 @@ de remplacement
 
 peut délivrer des autorisations générales d’utiliser des
 véhicules de remplacement à des entreprises qui disposent de leurs
-propres véhicules de remplacement. Une autorisation générale
-d’utiliser un véhicule de remplacement doit être délivrée lorsque
-plusieurs détenteurs individuels disposent d’un véhicule de remplacement commun et appartiennent à une organisation qu’ils utilisent
-conjointement, par exemple à un centre d’appel de taxis. L’autorisation doit être limitée à une année et peut être chaque fois prolongée
-d’un an.
+propres véhicules de remplacement. Une autorisation générale d’utiliser un véhicule de remplacement doit être délivrée lorsque plusieurs
+détenteurs individuels disposent d’un véhicule de remplacement commun et appartiennent à une organisation qu’ils utilisent conjointement,
+par exemple à un centre d’appel de taxis. L’autorisation doit être
+limitée à une année et peut être chaque fois prolongée d’un an.
 
 2 L’autorisation est délivrée:
 
@@ -528,9 +526,8 @@ sécurité, et
 b.
 
 si le dernier contrôle officiel du véhicule de remplacement
-effectué en cas de délivrance ou de prolongation de
-l’autorisation n’est pas antérieur au dernier contrôle officiel
-effectué pour l’immatriculation ordinaire.
+effectué en cas de délivrance ou de prolongation de l’autorisation n’est pas antérieur au dernier contrôle officiel effectué
+pour l’immatriculation ordinaire.
 
 3 Les numéros des plaques de contrôle et la marque du ou des véhicu-
 
@@ -579,8 +576,8 @@ que les documents visés à l’article 74, al. 1, let. a et b, ch. 1, de
 l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière (OAC)33 et que le permis de circulation du
 véhicule appelé à être retiré de la circulation aient été remis en
 main propre ou par la poste à l’autorité d’immatriculation et,
-qu’en outre, le cas échéant, les documents visés à l’art. 81,
-al. 3, OAC et aux art. 16, al. 2 ou 15, al. 5, de l’ordonnance du
+qu’en outre, le cas échéant, les documents visés à l’art. 81, al.
+3, OAC et aux art. 16, al. 2 ou 15, al. 5, de l’ordonnance du
 6 mars 2000 relative à une redevance sur le trafic des poids
 lourds (ORPL)34 y aient été joints; et
 
@@ -615,9 +612,9 @@ de risques
 
 1 Une autorisation officielle, qui sera annotée dans le permis de circu-
 
-lation, est nécessaire pour effectuer, au moyen d’un véhicule automobile ou d’une remorque, des transports de marchandises dangereuses,
+lation, est nécessaire pour effectuer, au moyen d’un véhicule automobile ou d’une remorque, des transports de marchandises dangereu-
 
-Introduit par le ch. I de l'O du 14 janv. 2004, en vigueur depuis le 1er mars 2004
+Introduit par le ch. I de l’O du 14 janv. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 649).
 RS 741.51
 RS 641.811
@@ -628,9 +625,9 @@ RS 641.811
 
 Circulation routière
 
-qui nécessitent une garantie d’assurance plus élevée, selon l’art. 12 de
-la présente ordonnance. L’autorisation n’est délivrée que si le risque
-spécial est annoté dans l’attestation d’assurance.35
+ses, qui nécessitent une garantie d’assurance plus élevée, selon
+l’art. 12 de la présente ordonnance. L’autorisation n’est délivrée que si
+le risque spécial est annoté dans l’attestation d’assurance.35
 2 Les voitures automobiles comprenant plus de neuf places, siège du
 
 conducteur inclus, ne seront admises à circuler que si l’attestation
@@ -647,9 +644,9 @@ dangereuses
 1 Pour les véhicules automobiles et les trains routiers transportant des
 
 marchandises dangereuses, la garantie d’assurance sera d’au moins
-6 millions de francs par événement, pour l’ensemble des dommages
-corporels et matériels. Les dommages corporels seront couverts par
-priorité. Lorsque des marchandises dangereuses sont transportées uniquement dans une remorque, il convient de contracter, pour cette dernière, une assurance complémentaire.37
+15 millions de francs par événement, pour l’ensemble des dommages
+corporels et matériels.37 Les dommages corporels seront couverts par
+priorité. Lorsque des marchandises dangereuses sont transportées uniquement dans une remorque, il convient de contracter, pour cette dernière, une assurance complémentaire.38
 2 Sauf disposition contraire du contrat d’assurance, la garantie spéciale
 
 prévue à l’al. 1 n’est accordée que si le dommage a été effectivement
@@ -675,12 +672,15 @@ interdit d’utiliser, pour un véhicule, plus d’une plaque interchangeable
 35
 36
 37
+38
 
 10
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 25 mars 1998, en vigueur depuis le
 1er mai 1998 (RO 1998 1188).
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1138).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2004, en vigueur depuis le
+1er janv. 2005(RO 2004 649).
 Nouvelle teneur selon l’art. 29 al. 2 ch. 4 de l’O du 29 nov. 2002 relative au transport des
 marchandises dangereuses par route (SDR), en vigueur depuis le 1er janv. 2003
 (RS 741.621).
@@ -690,12 +690,12 @@ Assurance des véhicules
 741.31
 
 ou plus d’un jeu de telles plaques; ces restrictions ne s’appliquent pas
-aux voitures automobiles de travail et aux remorques.38
+aux voitures automobiles de travail et aux remorques.39
 3 Une plaque interchangeable ou un jeu de plaques interchangeables ne
 
 peut être attribué qu’à des véhicules automobiles d’une part, ou à des
 remorques d’autre part, si ces véhicules peuvent en outre circuler avec
-des plaques du même genre.39
+des plaques du même genre.40
 4 Un permis de circulation distinct doit être délivré pour chaque véhi-
 
 cule auquel sont attribuées des plaques interchangeables.
@@ -729,9 +729,9 @@ d’assurance sera présentée.
 véhicules automobiles auxquels est attribué un jeu de plaques interchangeables; il a toutefois la possibilité, dans les cas de ce genre, de
 recourir contre le détenteur.
 
-38
-
 39
+
+40
 
 Nouvelle teneur selon l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des
 personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
@@ -753,7 +753,7 @@ d’application
 1 Seront immatriculés provisoirement les véhicules automobiles dont
 
 le lieu de stationnement ne se trouve en Suisse que pour une durée
-limitée ou qui n’y séjournent plus que pour peu de temps.40
+limitée ou qui n’y séjournent plus que pour peu de temps.41
 2 Les véhicules non dédouanés, dont le détenteur n’est pas au bénéfice
 
 des privilèges et immunités diplomatiques, ne peuvent être immatriculés qu’à titre provisoire et seulement avec l’accord des autorités
@@ -784,23 +784,22 @@ durée de validité d’une immatriculation provisoire expire pendant un
 séjour à l’étranger, les autorités douanières peuvent, en cas de retour
 au pays, autoriser l’utilisation du véhicule pendant 48 heures au
 maximum, à la condition que soit conclue une assurance-frontière au
-sens de l’art. 45 de la présente ordonnance.41
+sens de l’art. 45 de la présente ordonnance.42
 4 Pendant
 
 la durée de l’immatriculation provisoire, le véhicule est
 réputé avoir son lieu de stationnement sur le territoire du canton qui
 était compétent pour délivrer le permis. Toutefois, la compétence de
-prolonger l’immatriculation provisoire appartient au canton sur le territoire duquel le véhicule serait nouvellement stationné.42
-
-40
+prolonger l’immatriculation provisoire appartient au canton sur le territoire duquel le véhicule serait nouvellement stationné.43
 
 41
+
 42
+43
 
 12
 
-Nouvelle teneur selon l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des
-personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
+Nouvelle teneur selon l’art. 152 ch. I de l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
 (RS 741.51).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1975 1857).
@@ -823,7 +822,7 @@ de contrôle
 1 Pour les véhicules automobiles immatriculés provisoirement, l’auto-
 
 rité délivrera des plaques spéciales, conformes à l’annexe 2, let. A, de
-la présente ordonnance.43 La validité des plaques de contrôle échoit en
+la présente ordonnance.44 La validité des plaques de contrôle échoit en
 même temps que celle du permis de circulation. Il n’est pas nécessaire
 de les restituer à l’autorité qui les a délivrées, lorsque la durée de
 l’immatriculation provisoire, indiquée dans le permis de circulation,
@@ -832,7 +831,7 @@ est échue; toutefois, elles seront saisies d’office en cas d’usage abusif.
 
 plaque est munie d’une vignette de contrôle conforme à
 l’annexe 2, let. B, de la présente ordonnance; la vignette de contrôle
-indique l’année et le mois à la fin desquels expire la validité de l’immatriculation provisoire.44
+indique l’année et le mois à la fin desquels expire la validité de l’immatriculation provisoire.45
 
 Art. 19
 1 Pour obtenir l’immatriculation provisoire, le détenteur doit remettre à
@@ -851,11 +850,11 @@ des lésés le quinzième jour après l’échéance de la durée de l’immatri
 permis de circulation, l’assureur annonce la suspension ou la cessation
 de l’assurance, l’autorité prend les mesures appropriées pour saisir le
 permis et les plaques.
-5 ...45
+5 ...46
 
-43
 44
 45
+46
 
 Nouvelle teneur selon le ch. II de l’O du 15 avril 1987 (RO 1987 628).
 Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
@@ -868,7 +867,7 @@ Abrogé par le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
 Circulation routière
 
 IV. Permis à court terme
-Art. 2046
+Art. 2047
 Délivrance
 
 1 Sur la demande de personnes domiciliées en Suisse, il est délivré des
@@ -895,7 +894,7 @@ plus tard à l’expiration de la validité du permis.
 6 Les détenteurs qui n’observent pas les conditions liées à l’usage du
 
 permis à court terme peuvent se voir refuser ultérieurement la délivrance de tels permis.
-Art. 20a47
+Art. 20a48
 
 Usage
 
@@ -906,8 +905,8 @@ location; huit personnes au plus outre le conducteur peuvent y prendre
 place.
 2 Les permis à court terme ne peuvent être utilisés pour:
 
-46
 47
+48
 
 14
 
@@ -942,11 +941,11 @@ cantons. L’al. 5 est réservé.
 2 Le détenteur paiera sa quote-part de la prime avant de recevoir le
 
 permis. S’il ne restitue pas à temps à l’autorité les plaques de contrôle
-après l’échéance de leur validité, il est tenu de verser une prime additionnelle pour chaque jour supplémentaire.48
+après l’échéance de leur validité, il est tenu de verser une prime additionnelle pour chaque jour supplémentaire.49
 3 Lorsque, après l’échéance de leur validité, les plaques de contrôle
 
 n’ont pas été remises à temps à l’autorité, cette dernière les fait saisir
-par la police.49
+par la police.50
 4 La garantie d’assurance ainsi que l’obligation de payer des primes
 
 prennent fin en tout cas soixante jours après l’échéance de la validité
@@ -957,26 +956,26 @@ un véhicule automobile au contrôle officiel en vue de son immatriculation, ce 
 décernée pour le véhicule.
 
 V. Permis de circulation collectifs
-Art. 2250
+Art. 2251
 Catégories
 et nature
 des permis
 
 1 Conjointement avec des plaques professionnelles, il peut être délivré
 
-des permis de circulation collectifs pour:51
+des permis de circulation collectifs pour:52
 a.
 
 Des voitures automobiles;
 
-b.52 Des motocycles;
+b.53 Des motocycles;
 
-48
 49
 50
 51
-
 52
+
+53
 
 c.
 
@@ -1011,43 +1010,43 @@ Nouvelle teneur selon le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
 
 Circulation routière
 
-2 Outre aux véhicules visés à l’al. 1, il est permis de fixer:53
+2 Outre aux véhicules visés à l’al. 1, il est permis de fixer:54
 
-a.54 Des plaques professionnelles pour voitures automobiles à tous
+a.55 Des plaques professionnelles pour voitures automobiles à tous
 les véhicules automobiles à voies multiples qui ne sont pas des
 motocycles;
-b.55 Une plaque professionnelle pour motocycles à tous les véhicules automobiles qui ne sont pas des voitures automobiles;
-c.56 Une plaque professionnelle pour motocycles légers aux quadricycles légers à moteur et aux cyclomoteurs;
+b.56 Une plaque professionnelle pour motocycles à tous les véhicules automobiles qui ne sont pas des voitures automobiles;
+c.57 Une plaque professionnelle pour motocycles légers aux quadricycles légers à moteur et aux cyclomoteurs;
 d.
 
 Toutes les plaques professionnelles à des véhicules spéciaux
 de la catégorie correspondante;
 
-e.57 la plaque professionnelle pour véhicules automobiles agricoles
-à des remorques et trains routiers agricoles.58
+e.58 la plaque professionnelle pour véhicules automobiles agricoles
+à des remorques et trains routiers agricoles.59
 2bis Lorsqu’une remorque est attelée à une voiture automobile, il est
 possible d’utiliser la plaque de contrôle arrière du véhicule tracteur
-comme plaque de la remorque.59
+comme plaque de la remorque.60
 3 L’utilisation de plaques professionnelles ne lève ni l’obligation de
 
-respecter les restrictions relatives à l’usage et à la circulation des véhicules de travail et des véhicules agricoles, ni celle d’obtenir l’autorisation exigée pour les véhicules spéciaux.60
-Art. 2361
+respecter les restrictions relatives à l’usage et à la circulation des véhicules de travail et des véhicules agricoles, ni celle d’obtenir l’autorisation exigée pour les véhicules spéciaux.61
+Art. 2362
 Conditions
 de la délivrance
 
-53
 54
-
 55
 
 56
 
 57
+
 58
 59
-
 60
+
 61
+62
 
 16
 
@@ -1096,8 +1095,8 @@ pour autant qu’il s’agisse d’entreprises de la branche automobile.
 
 énoncées à l’annexe 4 en faveur du requérant ou du titulaire si
 l’évaluation générale de l’entreprise révèle qu’il est possible de délivrer les plaques professionnelles sans risques pour la sécurité routière
-et pour l’environnement.62
-Art. 23a63
+et pour l’environnement.63
+Art. 23a64
 Retrait
 
 1 Le permis de circulation collectif sera retiré lorsque les conditions de
@@ -1109,8 +1108,8 @@ tif n’est plus assurée notamment lorsque le titulaire du permis en a fait
 ou a toléré un usage abusif, par exemple en négligeant d’exercer la
 surveillance nécessaire ou en mettant en circulation un véhicule qui ne
 présente pas toutes les garanties de sécurité. Dans les cas de peu de
-gravité, le titulaire du permis peut être menacé d’un retrait.64
-Art. 2465
+gravité, le titulaire du permis peut être menacé d’un retrait.65
+Art. 2466
 Usage
 des plaques
 
@@ -1126,10 +1125,10 @@ un défaut ou de contrôler une réparation.
 même titre qu’un détenteur, du parfait état de fonctionnement du véhicule et de sa conformité aux prescriptions (art. 93, ch. 2, de la loi).
 3 Il est permis d’utiliser des plaques professionnelles:
 
-62
 63
 64
 65
+66
 
 a.
 
@@ -1197,10 +1196,10 @@ l’accident ou de la panne à l’atelier de réparation le plus proche ou à l
 
 plaques professionnelles ne peuvent être fixées qu’à des véhicules
 dédouanés et dont l’impôt prélevé conformément à la loi du 21 juin
-199666 sur l’imposition des véhicules automobiles a été acquitté. Dans
+199667 sur l’imposition des véhicules automobiles a été acquitté. Dans
 le cas de à l’al. 4, let. a, les plaques professionnelles peuvent être
 fixées à des véhicules non dédouanés ou non imposés dans la mesure
-où les pièces transportées sont destinées à des travaux sur le véhicule.67
+où les pièces transportées sont destinées à des travaux sur le véhicule.68
 6 Lorsque
 
 des plaques professionnelles sont fixées à des véhicules
@@ -1210,13 +1209,13 @@ du permis de circulation collectif, d’un document indiquant le poids
 total autorisé (p. ex. la réception, la garantie du fabricant ou le permis
 de circulation établi lors d’une immatriculation antérieure) et, en outre,
 lorsque des plaques professionnelles sont fixées à des trains routiers,
-d’un certificat relatif à la charge remorquable autorisée.68 Le transport
+d’un certificat relatif à la charge remorquable autorisée.69 Le transport
 de marchandises dangereuses requiert une autorisation officielle et
 l’assurance complémentaire exigée par l’art. 12.
 
-66
 67
 68
+69
 
 18
 
@@ -1231,7 +1230,7 @@ exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 
 Assurance des véhicules
 
-Art. 2569
+Art. 2570
 Personnes autorisées
 à faire usage
 de telles plaques
@@ -1240,7 +1239,7 @@ de telles plaques
 
 une remorque munie d’une telle plaque ne peut circuler, sous réserve
 des al. 2 et 3, qu’à condition qu’une des personnes désignées ci-après
-conduise le véhicule ou accompagne le conducteur:70
+conduise le véhicule ou accompagne le conducteur:71
 a.
 
 L’exploitant ou un des employés de l’entreprise;
@@ -1249,18 +1248,18 @@ b.
 
 Le parent proche de l’exploitant ou du chef de l’entreprise
 (directeur, gérant, chef d’exploitation ou de vente) s’il vit en
-ménage commun avec celui-ci.71
+ménage commun avec celui-ci.72
 
 2 Lorsque le transfert d’un véhicule est effectué dans l’intérêt de l’en-
 
 treprise, l’exploitant ou le chef de l’entreprise peut autoriser une autre
 personne à se servir de plaques professionnelles, à condition toutefois
-que cette personne conduise le véhicule.72
+que cette personne conduise le véhicule.73
 3 Des acheteurs éventuels peuvent conduire, sans être accompagnés,
 
 des véhicules munis de plaques professionnelles, si ces derniers présentent toutes les garanties de sécurité et sont conformes aux prescriptions. Le titulaire du permis de circulation collectif doit tenir un registre de ces courses et le conserver pendant deux ans. Sur demande, il
-doit autoriser les organes de contrôle à le consulter.73
-4 ...74
+doit autoriser les organes de contrôle à le consulter.74
+4 ...75
 
 Art. 26
 Procédure
@@ -1271,19 +1270,19 @@ véhicules automobiles doit remettre à l’autorité une attestation d’assura
 2 L’assurance couvrira, conformément à la loi, les dommages causés
 
 par le véhicule qui est muni de la plaque professionnelle délivrée sur le
-vu de l’attestation d’assurance.75
+vu de l’attestation d’assurance.76
 3 L’usage abusif des plaques, notamment l’usage fait par une personne
 
 qui n’avait pas le droit de s’en servir, ne peut être opposé au lésé. Sont
 toutefois réservées les dispositions relatives à la réparation des dommages causés par des véhicules utilisés sans droit (art. 75 de la loi).
-69
-
 70
+
 71
 72
 73
 74
 75
+76
 
 Nouvelle teneur selon l’art. 152 ch. 1 de l’O du 27 oct. 1976 réglant l’admission des
 personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977
@@ -1317,7 +1316,7 @@ d’assurance
 
 civile des exploitants d’entreprises de la branche automobile pour leurs
 propres véhicules automobiles non couverts par l’assurance du détenteur et pour les véhicules qui leur sont remis. Sont tenus de conclure
-une telle assurance:76
+une telle assurance:77
 a.
 
 Les exploitants d’entreprises qui fabriquent ou montent des
@@ -1346,8 +1345,7 @@ sans être toutefois au bénéfice d’un permis de circulation.
 3 Seront libérés de cette obligation, sur leur demande et après décision
 
 de l’autorité cantonale, les exploitants qui fournissent la preuve qu’il
-n’y a dans leur entreprise que leurs propres véhicules automobiles
-immatriculés à titre individuel ou des véhicules complètement inutilisables.77
+n’y a dans leur entreprise que leurs propres véhicules automobiles immatriculés à titre individuel ou des véhicules complètement inutilisables.78
 Art. 28
 Procédure
 
@@ -1359,8 +1357,8 @@ l’autorité cantonale compétente.
 
 qu’un entrepreneur
 
-76
 77
+78
 
 20
 
@@ -1391,7 +1389,7 @@ Demande à être libéré de l’obligation de s’assurer.
 donner son avis. La décision lui sera communiquée par écrit, avec les
 motifs, et lui indiquera la possibilité de recourir prévue à l’art. 89,
 al. 3, de la loi.
-Art. 2978
+Art. 2979
 Attestation
 d’assurance
 
@@ -1410,7 +1408,7 @@ du moment où l’autorité aura reçu cet avis.
 cielle et que celle-ci n’a pas été attaquée par voie de recours, l’entrepreneur qui ne produit pas l’attestation d’assurance requise selon
 l’art. 71, al. 2, de la loi se verra fixer par l’autorité un délai de trente
 jours sous menace de la peine prévue à l’art. 292 du code pénal
-suisse79. La même règle est applicable lorsque l’assureur annonce la
+suisse80. La même règle est applicable lorsque l’assureur annonce la
 suspension ou la cessation de l’assurance selon à l’al. 2.
 
 II. Courses de vitesse
@@ -1418,8 +1416,8 @@ Art. 30
 Cas
 d’application
 
-78
 79
+80
 
 1 L’art. 72 de la loi est applicable:
 
@@ -1474,8 +1472,8 @@ toire doit remettre à l’autorité de chaque canton intéressé une attestatio
 attestation de durée limitée, l’assureur n’a pas le droit de la révoquer.
 2 Celui qui organise régulièrement des manifestations sur des empla-
 
-cements aménagés à cet effet doit remettre à l’autorité cantonale compétente une attestation d’assurance de durée illimitée. L’assureur annoncera à l’autorité la suspension ou la cessation de l’assurance. L’art.
-29, al. 3, de la présente ordonnance, est applicable par analogie.80
+cements aménagés à cet effet doit remettre à l’autorité cantonale compétente une attestation d’assurance de durée illimitée. L’assureur annoncera à l’autorité la suspension ou la cessation de l’assurance.
+L’art. 29, al. 3, de la présente ordonnance, est applicable par analogie.81
 
 III. Cas spéciaux
 Art. 32
@@ -1492,7 +1490,7 @@ loi.
 
 2 L’art. 29 de la présente ordonnance est applicable par analogie.
 
-80
+81
 
 22
 
@@ -1523,7 +1521,7 @@ Troisième partie:
 Assurance-responsabilité civile des cycles et des véhicules
 qui leur sont assimilés
 Chapitre 1 Cycles
-Art. 3481
+Art. 3482
 Signes distinctifs 1 Pour la durée de sa validité, le signe distinctif apposé sur le cycle
 pour cycles
 
@@ -1556,13 +1554,13 @@ L’année de validité.
 qui y est imprimée jusqu’au 31 mai de l’année suivante. Les vignettes
 dont le millésime ou le numéro d’assurance est illisible ne sont pas
 valables.
-4 La vignette peut être transférée sur un autre cycle.82
+4 La vignette peut être transférée sur un autre cycle.83
 5 Les cycles des cantons (art. 73, al. 2, de la loi) sont également pour-
 
 vus de vignettes.
 
-81
 82
+83
 
 Nouvelle teneur selon le ch. I de l’O du 24 mai 1989, en vigueur depuis le 1er janv. 1990
 (RO 1989 1189).
@@ -1584,17 +1582,18 @@ Assurance
 
 1 L’assurance couvrira les droits des lésés au moins jusqu’à concur-
 
-rence du montant de 500 000 francs par événement, pour l’ensemble
-des dommages corporels et matériels.83
-1bis Les cantons concluent une assurance collective couvrant la responsabilité civile des cyclistes. Les associations de cyclistes peuvent conclure pour leurs membres une telle assurance. Il est permis aux cyclistes de s’assurer individuellement.84
-2 L’assurance-responsabilité civile pour cyclistes doit être conclue au-
+rence du montant de 2 millions de francs par événement, pour l’ensemble des dommages corporels et matériels.84
+1bis Les cantons concluent une assurance collective couvrant la responsabilité civile des cyclistes. Les associations de cyclistes peuvent conclure pour leurs membres une telle assurance. Il est permis aux cyclistes de s’assurer individuellement.85
+2 L’assurance-responsabilité
 
-près d’entreprises d’assurance autorisées à pratiquer en Suisse l’assurance-responsabilité civile, conformément à la législation fédérale
+civile pour cyclistes doit être conclue
+auprès d’entreprises d’assurance autorisées à pratiquer en Suisse l’assurance-responsabilité civile, conformément à la législation fédérale
 concernant la surveillance des entreprises privées en matière d’assurance. L’Office fédéral des assurances privées communique aux autorités cantonales la liste de ces entreprises et porte à leur connaissance
-toutes modifications éventuelles.85
-3 ...86
+toutes modifications éventuelles.86
 
-Art. 3687
+3 ...87
+
+Art. 3688
 Acquisition
 et remise
 des vignettes
@@ -1617,16 +1616,16 @@ nière, un talon sur lequel figure le nom et l’adresse de la compagnie
 d’assurances compétente. D’autres indications peuvent figurer sur ce
 talon.
 
-83
 84
 85
 86
 87
+88
 
 24
 
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1975 1857).
+Introduit par le ch. I de l’O du 15 oct. 1975 (RO 1975 1857). Nouvelle teneur selon le ch. I
+de l’O du 14 janv. 2004, en vigueur depuis le 1er janv. 2005(RO 2004 649).
 Anciennement al. 1.
 Nouvelle teneur de la phrase selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le
 1er janv. 1996 (RO 1995 5465).
@@ -1647,11 +1646,11 @@ Chapitre 2
 
 Véhicules assimilés aux cycles
 
-Art. 3788
+Art. 3789
 Voitures à bras,
 monoaxes et
 cyclomoteurs
-légers89
+légers90
 
 1 Les
 
@@ -1666,8 +1665,8 @@ b.
 Les monoaxes, qui sont conduits uniquement par une personne
 à pied et qui ne servent pas à tirer des remorques;
 
-c.90 les cyclomoteurs légers;
-d.91 les chaises d’invalide à propulsion électrique dont la vitesse
+c.91 les cyclomoteurs légers;
+d.92 les chaises d’invalide à propulsion électrique dont la vitesse
 maximale n’excède pas 10 km/h.
 2 Ces véhicules doivent être munis de la vignette pour cycles (annexe
 
@@ -1675,8 +1674,8 @@ maximale n’excède pas 10 km/h.
 3, let. B).
 3 La vignette peut être transférée librement entre ces véhicules et les
 
-cycles.92
-Art. 3893
+cycles.93
+Art. 3894
 Cyclomoteurs
 
 1 Sous réserve des dispositions qui suivent, les cyclomoteurs sont assi-
@@ -1684,16 +1683,16 @@ Cyclomoteurs
 milés à des cycles en ce qui concerne la responsabilité civile et l’assurance.
 2 Les cyclomoteurs doivent porter une plaque de contrôle (art. 175,
 
-al. 5, OETV94).95 Celle-ci est délivrée lorsque le détenteur présente
-88
+al. 5, OETV95).96 Celle-ci est délivrée lorsque le détenteur présente
 89
 90
 91
 92
-
 93
+
 94
 95
+96
 
 Nouvelle teneur selon le ch. I de l’O du 24 mai 1989, en vigueur depuis le
 1er janv. 1990(RO 1989 1189).
@@ -1719,10 +1718,10 @@ exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 
 Circulation routière
 
-l’attestation d’assurance (art. 94 OAC96). En outre, il doit remettre à
+l’attestation d’assurance (art. 94 OAC97). En outre, il doit remettre à
 l’autorité cantonale l’un des documents mentionnés ci-après, rempli en
 bonne et due forme, dont la présentation est fixée par l’Office fédéral
-des routes:97
+des routes:98
 a.
 
 La demande d’adhésion au contrat collectif d’assurance-responsabilité civile conclu par le canton;
@@ -1745,22 +1744,21 @@ validité de la plaque.
 
 reçoit, avec la plaque, le texte des dispositions importantes du contrat.
 
-Quatrième partie:98
-Bureau national d’assurance et Fonds national de garantie99
-Chapitre 1 Bureau national d’assurance100
-I. Véhicules automobiles et remorques étrangers101
+Quatrième partie:99
+Bureau national d’assurance et Fonds national de
+garantie100
+Chapitre 1 Bureau national d’assurance101
+I. Véhicules automobiles et remorques étrangers102
 Art. 39
-Champ d’application102
+Champ d’application103
 
 1 Les art. 39 à 49 s’appliquent à la réparation des dommages causés sur
 
-territoire suisse par des véhicules automobiles étrangers.103
+territoire suisse par des véhicules automobiles étrangers.104
 2 Elles s’appliquent par analogie lorsque le détenteur d’un véhicule
 
 automobile étranger ou d’une remorque étrangère répond, selon
 l’art. 69 de la loi et l’art. 2 de la présente ordonnance, des dommages
-
-96
 97
 98
 99
@@ -1768,6 +1766,7 @@ l’art. 69 de la loi et l’art. 2 de la présente ordonnance, des dommages
 101
 102
 103
+104
 
 26
 
@@ -1796,9 +1795,9 @@ remorqué.
 3 Les véhicules sont considérés comme étrangers lorsqu’ils circulent
 
 sous le couvert d’un permis de circulation étranger et de plaques
-étrangères.104
+étrangères.105
 
-...105
+...106
 Art. 40
 Prétentions des
 lésés
@@ -1822,12 +1821,12 @@ b.
 
 lorsque la police d’assurance prévoit une couverture supérieure
 pour le véhicule ayant causé un dommage et qu’un engagement correspondant de l’étranger existe pour la réparation des
-dommages.106
+dommages.107
 
 4 Les droits du lésé sont soumis aux mêmes règles que l’action directe
 
 contre l’assureur au sens de l’art. 65, al. 1, de la loi.
-Art. 41107
+Art. 41108
 Obligations de
 réparer les
 dommages
@@ -1845,14 +1844,14 @@ compte des conventions internationales de coopération.
 3 La collaboration entre le Bureau national d’assurance et le délégué
 
 doit être réglée contractuellement.
-104
+105
 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
-105 Abrogé par le ch. I de l’O du 9 déc. 2002 (RO 2003 136).
-106 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 136).
+106 Abrogé par le ch. I de l’O du 9 déc. 2002 (RO 2003 136).
 107 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 136).
+108 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 
 27
@@ -1888,7 +1887,7 @@ lésés
 1 Lorsqu’un lésé veut obtenir, en vertu de l’art. 74, al. 2, let. a, de la
 
 loi, la réparation du dommage, il doit annoncer sans délai le sinistre au
-Bureau national d’assurance et lui fournir les indications suivantes:108
+Bureau national d’assurance et lui fournir les indications suivantes:109
 a.
 
 Accident (lieu, date, heure, circonstances de l’accident, personnes impliquées, témoins et procès-verbal de l’accident);
@@ -1910,11 +1909,11 @@ Indication relative à l’existence d’un rapport de police.
 
 ses que subit ainsi le Bureau national d’assurance étranger pourra être
 déduit des prestations.
-Art. 43109
+Art. 43110
 Obligations du
 délégué
 
-108
+109
 
 1 Le délégué doit annoncer au Bureau national d’assurance les sinistres
 
@@ -1931,7 +1930,7 @@ les Bureaux nationaux d’assurance;
 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
-109 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
+110 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 
 28
@@ -1966,7 +1965,7 @@ cela s’avère nécessaire pour régler correctement le sinistre.
 
 gué selon l’al. 2, si celui-ci ne le restitue pas de lui-même.
 
-...110
+...111
 Art. 44
 Assurancefrontière
 
@@ -2000,7 +1999,7 @@ d’une assurance-frontière lorsque la réparation du dommage est garantie en S
 suisse et le Bureau national d’assurance étranger pour tous les véhicules automobiles:
 a.
 
-110
+111
 
 Munis des plaques de contrôle réglementaires de l’Etat concerné, ou
 
@@ -2037,7 +2036,7 @@ véhicule la carte internationale d’assurance (carte verte) ou la police
 d’assurance-frontière; sur demande, il présentera l’un ou l’autre de ces
 documents aux organes chargés des contrôles, si tant est que la plaque
 de contrôle ne sert pas d’attestation d’assurance.
-Art. 47111
+Art. 47112
 Manifestations
 sportives de
 véhicules automobiles
@@ -2048,7 +2047,7 @@ par le canton concerné que lorsqu’un assureur autorisé à pratiquer en
 Suisse l’assurance-responsabilité civile pour les véhicules automobiles
 apporte au Bureau national suisse d’assurance la preuve d’une couverture suffisante des dommages éventuels.
 
-...112
+...113
 Art. 48
 Tâches de la
 police
@@ -2062,13 +2061,13 @@ nécessaires à l’identification de la personne responsable et de son assureur
 national d’assurance ou au délégué ainsi que le double ou une copie de
 la carte verte ou de l’attestation d’assurance-frontière. S’il n’est pas
 possible d’établir une copie des deux derniers documents mentionnés,
-leur contenu sera indiqué dans le rapport de police.113
-111
+leur contenu sera indiqué dans le rapport de police.114
+112
 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
-112 Abrogé par le ch. I de l’O du 9 déc. 2002 (RO 2003 136).
-113 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
+113 Abrogé par le ch. I de l’O du 9 déc. 2002 (RO 2003 136).
+114 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 
 30
@@ -2083,7 +2082,7 @@ de présenter le document exigé (art. 44 et 45), cette circonstance ainsi
 que les raisons fournies par ledit conducteur doivent figurer au rapport,
 qui précisera également si une assurance-responsabilité civile existe
 pour le véhicule et, le cas échéant, auprès de quel assureur.
-Art. 49114
+Art. 49115
 Exclusion du
 séquestre
 
@@ -2093,7 +2092,7 @@ séquestrer le véhicule ou encore confisquer d’autres objets transportés
 par le responsable étranger que sur proposition du Bureau national
 d’assurance.
 
-II.115 Organisme d’information
+II.116 Organisme d’information
 Art. 49a
 Registres
 
@@ -2124,8 +2123,8 @@ Art. 49c
 Conservation
 des données
 
-114
 115
+116
 
 Les informations dans le registre mentionné à l’art. 49a, al. 2, doivent
 rester accessibles en ligne pendant les sept ans qui suivent le retrait de
@@ -2182,10 +2181,10 @@ culés en Suisse sont donnés à condition que l’accident ne remonte pas
 l’étranger, les renseignements le concernant sont donnés dans la
 mesure où ils sont accessibles auprès de l’organisme d’information de
 l’Etat concerné.
-3 Les renseignements sont fournis en application de l’art. 126 OAC116.
+3 Les renseignements sont fournis en application de l’art. 126 OAC117.
 
-Chapitre 2 Fonds national de garantie117
-I. Cycles étrangers118
+Chapitre 2 Fonds national de garantie118
+I. Cycles étrangers119
 Art. 50
 1 Les
 
@@ -2193,13 +2192,13 @@ cycles étrangers employés régulièrement pour se rendre en
 Suisse seront pourvus d’une vignette (art. 34, al. 2). S’agissant de l’assurance des motocyclistes étrangers, les prescriptions relatives aux
 véhicules automobiles étrangers (art. 39 et s.) s’appliquent par analogie.
 
-116
 117
+118
 
 RS 741.51
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
-118 Introduit par le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
+119 Introduit par le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 
 32
@@ -2231,18 +2230,18 @@ assimilés à des cycles selon l’art. 37.
 
 sport cycliste qui empruntent le territoire suisse.
 
-...119
-Art. 51120
+...120
+Art. 51121
 
-II. Véhicules inconnus ou non assurés121
+II. Véhicules inconnus ou non assurés122
 Art. 52
 Obligations du
 lésé; franchise
 
 1 Lorsqu’un lésé veut obtenir, en vertu de l’art. 76, al. 2, let. a, de la
 
-loi, la réparation du dommage, il doit:122
-a.123 annoncer sans délai le sinistre au Fonds national de garantie et
+loi, la réparation du dommage, il doit:123
+a.124 annoncer sans délai le sinistre au Fonds national de garantie et
 lui donner toutes les indications permettant d’identifier l’auteur
 du dommage et les personnes responsables;
 b.
@@ -2255,20 +2254,20 @@ demnité de réparation peut être réduite en conséquence.
 3 Lorsque des véhicules automobiles, des remorques ou des cycles
 
 inconnus causent des dégâts matériels, la franchise s’élève à 1000
-francs par personne lésée.124
-119
+francs par personne lésée.125
 120
 121
+122
 
 Abrogé par le ch. I de l’O du 9 déc. 2002 (RO 2003 136).
 Abrogé par le ch. I de l’O du 9 déc. 2002 (RO 2003 136).
 Introduit par le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
-122 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 136).
 123 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 124 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 136).
+125 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 
 33
@@ -2280,8 +2279,8 @@ Circulation routière
 4 Lorsque
 
 l’absence d’un assureur en responsabilité civile tenu à
-indemnisation est contestée, le Fonds national de garantie doit indemniser le lésé de façon anticipée.125
-Art. 53126
+indemnisation est contestée, le Fonds national de garantie doit indemniser le lésé de façon anticipée.126
+Art. 53127
 
 Obligation de
 réparer les
@@ -2323,7 +2322,7 @@ contrôler la bonne gestion et le décompte correct du sinistre.
 6 Le Fonds national de garantie retire le règlement d’un cas au délégué
 
 selon l’al. 4, si celui-ci ne le restitue pas de lui-même.
-Art. 54127
+Art. 54128
 Lésés étrangers
 
 1 Les lésés qui ne sont pas citoyens suisses et qui n’avaient pas leur
@@ -2333,7 +2332,7 @@ réparation du dommage prévue à l’art. 76. al. 2, let. a, de la loi ainsi
 qu’aux art. 50 à 53 de la présente ordonnance.
 2 Sont réservés:
 
-125
+126
 
 a.
 
@@ -2351,9 +2350,9 @@ d’autres cas où la réciprocité a été accordée.
 
 Introduit par le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
-126 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 136).
 127 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 136).
+128 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 
 34
@@ -2362,7 +2361,7 @@ Introduit par le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 
 
 Assurance des véhicules
 
-III.128 Organisme d’indemnisation
+III.129 Organisme d’indemnisation
 Art. 54a
 1 Lorsqu’il reçoit des demandes d’indemnisation (art. 79d de la loi),
 l’organisme d’indemnisation examine si les conditions de traitement
@@ -2417,7 +2416,7 @@ l’organisme d’indemnisation qu’une demande d’indemnisation lui est
 parvenue concernant une police établie en Suisse, celui-ci en informe
 l’Office fédéral des assurances privées.
 
-128
+129
 
 Introduit par le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
@@ -2428,7 +2427,7 @@ Introduit par le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 
 
 Circulation routière
 
-IV.129 Insolvabilité de l’assureur
+IV.130 Insolvabilité de l’assureur
 Art. 54b
 1 Lorsqu’une institution d’assurance suisse autorisée à exercer l’assu-
 
@@ -2446,8 +2445,8 @@ action récursoire contre le Fonds national de garantie.
 
 Troisième 3
 Dispositions communes au bureau national d’assurance et
-au Fonds national de garantie130
-Art. 55131
+au Fonds national de garantie131
+Art. 55132
 Statuts, litiges
 
 1 Les statuts du Bureau national d’assurance et du Fonds national de
@@ -2470,13 +2469,13 @@ appartient au Fonds national de garantie de gérer le sinistre. Dans tous
 les cas, la franchise mentionnée à l’art. 52, al. 3, est bloquée jusqu’au
 règlement définitif du sinistre.
 
-129
+130
 
 Introduit par le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
-130 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 136).
 131 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 136).
+132 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 
 36
@@ -2501,16 +2500,16 @@ parvenu de l’étranger.
 
 l’obligation de se communiquer tous les faits justifiant une action
 récursoire au sens des al. 2 et 3.
-Art. 57132
+Art. 57133
 
-...133
+...134
 Art. 58
 1 Le Bureau national d’assurance et le Fonds national de garantie calCalcul des
 contributions des
 culent le montant des contributions des détenteurs de véhicules autodétenteurs de
 véhicules automobiles en se fondant sur la couverture intégrale des dommages et des
-mobiles134
-autres dépenses par année civile.135 Ils prennent en considération les
+mobiles135
+autres dépenses par année civile.136 Ils prennent en considération les
 
 paiements effectués et les réserves nécessaires pour les sinistres qui ne
 sont pas encore réglés et tiennent compte de l’évolution probable des
@@ -2521,23 +2520,23 @@ calculé selon l’al. 1 est divisé par le nombre des véhicules automobiles
 en circulation au 30 septembre de l’année précédente.
 Art. 59
 Versements des
-contributions136
+contributions137
 
 1 Les détenteurs de véhicules automobiles, à l’exception de la Confé-
 
 dération et des cantons, versent annuellement:
 
-132
 133
 134
+135
 
 Abrogé par le ch. I de l’O du 9 déc. 2002 (RO 2003 136).
 Abrogé par le ch. I de l’O du 9 déc. 2002 (RO 2003 136).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
-135 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 136).
 136 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 136).
+137 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 
 37
@@ -2560,7 +2559,7 @@ collectif, excepté ceux pour les motocycles et les remorques;
 
 c.
 
-le double de la contribution de base pour chaque véhicule automobile lourd.137
+le double de la contribution de base pour chaque véhicule automobile lourd.138
 
 2 La contribution est due par année ou, si le véhicule est assuré pour
 
@@ -2572,16 +2571,17 @@ surance, au Fonds national de garantie et aux assureurs, comme marge
 de sécurité.
 4 L’art. 46 de la loi du 23 juin 1978 sur la surveillance des assuran-
 
-ces138 s’applique par analogie à la décision d’approbation.
+ces139 s’applique par analogie à la décision d’approbation.
 Art. 59a
-1 Le Contrôle fédéral des véhicules annonce chaque année, jusqu’à fin
 Obligations du
 Contrôle fédéral
-des véhicules139 mars, au Bureau national d’assurance et au Fonds national de garantie
+des véhicules140
 
+1 Le Contrôle fédéral des véhicules annonce chaque année, jusqu’à fin
+
+mars, au Bureau national d’assurance et au Fonds national de garantie
 le nombre des véhicules assurés par assureur, la catégorie des véhicules et le nombre de jours pendant lesquels les véhicules individuels
-étaient assurés au cours de l’année précédente.140
-
+étaient assurés au cours de l’année précédente.141
 2 Les véhicules utilisés dans la circulation, avec des plaques de con-
 
 trôle provisoires, journalières ou professionnelles, ne sont pas visés par
@@ -2596,7 +2596,7 @@ lité civile pour les véhicules automobiles annonce chaque année, jusqu’à f
 garantie:
 a.
 
-137
+138
 
 Le nombre des véhicules assurés qui sont immatriculés avec
 des plaques journalières ou provisoires, par catégorie de véhicule (motocycles sans les cyclomoteurs, véhicules automobiles
@@ -2604,10 +2604,10 @@ légers sans les motocycles, véhicules automobiles lourds) et le
 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
-138 RS 961.01
-139 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
-(RO 2003 136).
+139 RS 961.01
 140 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 136).
+141 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 
 38
@@ -2629,22 +2629,23 @@ prime.
 3 Ils versent ces contributions au Bureau national d’assurance et au
 
 Fonds national de garantie 30 jours après l’établissement par ceux-ci
-de la facture correspondante.141
-Art. 59c142
+de la facture correspondante.142
+Art. 59c143
 Coordination
 des prestations
 
 Pour la coordination des prestations des assurances sociales avec celles
-du Bureau national d’assurance, les règles des art. 72 à 75 de la loi
-fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales143 s’appliquent par analogie.
+du Bureau national d’assurance ou du Fonds national de garantie, les
+règles des art. 72 à 75 de la loi fédérale du 6 octobre 2000 sur la partie
+générale du droit des assurances sociales144 s’appliquent par analogie.145
 
-Cinquième partie:144 Dispositions pénales
+Cinquième partie:146 Dispositions pénales
 Art. 60
 1. Celui qui ne se sera pas procuré une autorisation exigée par la présente ordonnance,
 celui qui n’aura pas restitué à temps à l’autorité les plaques de contrôle
 correspondant à un permis à court terme ou une autorisation d’utiliser
 un véhicule de remplacement,
-sera puni des arrêts ou de l’amende.145
+sera puni des arrêts ou de l’amende.147
 2. Celui qui n’aura pas observé des restrictions, des conditions ou des
 délais liés, en vertu de la présente ordonnance, a une autorisation ou à
 un permis spécial de circulation, en particulier
@@ -2652,17 +2653,19 @@ celui qui aura violé la disposition de l’art. 14, al. 1, de la présente
 ordonnance, qui règle l’usage des véhicules auxquels sont attribuées
 des plaques interchangeables,
 
-141
 142
 143
 144
 145
+146
+147
 
 Introduit par le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 136).
 RS 830.1
+RO 2004 1631
 Anciennement 7e partie.
 Nouvelle teneur du par. selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le
 1er juin 2001 (RO 2001 1383).
@@ -2674,7 +2677,7 @@ Nouvelle teneur du par. selon le ch. I de l’O du 11 avril 2001, en vigueur dep
 Circulation routière
 
 3. Celui qui aura conduit, sans l’avoir muni d’un signe distinctif valable, un véhicule assimilé aux cycles ordinaires selon l’art. 37, al. 1,
-let. a et b,146
+let. a et b,148
 celui qui aura effectué régulièrement des courses en Suisse avec un
 cycle étranger non pourvu d’un signe distinctif valable,
 sera puni des arrêts ou de l’amende.
@@ -2684,29 +2687,29 @@ les autorités douanières supposent que des plaques pourraient servir à
 un usage abusif, elles peuvent les saisir et les transmettre à l’autorité
 cantonale compétente, afin qu’elle élucide le cas; celle-ci confisque les
 plaques définitivement lorsque l’intention de commettre un abus ne
-fait plus de doute.147 148
+fait plus de doute.149 150
 5. Le détenteur du véhicule ou le titulaire d’un permis collectif de circulation, ainsi que les personnes qui disposent, à leur place, du véhicule ou du permis, encourront les mêmes peines que l’auteur de
 l’infraction lorsqu’elles en ont eu connaissance ou auraient pu la connaître en prêtant toute l’attention commandée par les circonstances.
 6. Les dispositions pénales qui précèdent ne sont pas applicables lorsque la contravention est punissable en vertu de la loi.
 
-Sixième partie:149
-Dispositions introductives et transitoires150
+Sixième partie:151
+Dispositions introductives et transitoires152
 Chapitre 1 Généralités
 Art. 61
 Entrée
 en vigueur
 
-146
-
-147
 148
+
 149
 150
 151
+152
+153
 
 40
 
-1 Les art. 58 à 89151 (responsabilité civile et assurance) de la loi, ainsi
+1 Les art. 58 à 89153 (responsabilité civile et assurance) de la loi, ainsi
 
 que la présente ordonnance, entrent en vigueur le 1er janvier 1960; de
 même les art. 96, 97 et 99, ch. 4 (dispositions pénales) de la loi précitée. Sont réservées toutefois les exceptions prévues par l’al. 2 et par les
@@ -2748,7 +2751,7 @@ l’empire de l’ancien droit pour satisfaire à l’obligation légale d’ass
 a.
 
 Les nouvelles conditions générales d’assurance approuvées par
-l’Office fédéral des assurances privées152;
+l’Office fédéral des assurances privées154;
 
 b.
 
@@ -2785,7 +2788,7 @@ dernier jour du délai à un bureau de poste suisse.
 2 Si, sans faute de sa part, le preneur d’assurance omet de résilier le
 contrat, il peut encore le faire aussitôt l’empêchement disparu.
 
-152
+154
 
 Nouvelle dénomination selon l’art 1er de l’ACF du 23 avril 1980 concernant l’adaptation
 des dispositions du droit fédéral aux nouvelles dénominations des départements et des
@@ -2869,7 +2872,9 @@ Le preneur d’assurance est tenu de payer la nouvelle prime
 indiquée par l’assureur.
 
 Art. 65
-Avis tardif donné par l’assureur
+Avis tardif
+donné par
+l’assureur
 
 1 Si le preneur d’assurance ne reçoit pas avant le 16 mars 1960 l’avis
 
@@ -2919,10 +2924,6 @@ l’art. 65, al. 1, d’obliger le preneur d’assurance.
 3 La suspension ou la cessation du contrat d’assurance est opposable
 
 aux lésés:
-a.
-
-Quatorze jours après que l’autorité a reçu l’avis de l’assureur,
-dans les cas où l’attestation d’assurance était valable avant le
 
 43
 
@@ -2930,7 +2931,12 @@ dans les cas où l’attestation d’assurance était valable avant le
 
 Circulation routière
 
+a.
+
+Quatorze jours après que l’autorité a reçu l’avis de l’assureur,
+dans les cas où l’attestation d’assurance était valable avant le
 1er janvier 1960 et lorsque l’avis en question a été remis jusqu’au 31 mars 1960;
+
 b.
 
 Soixante jours après que l’autorité a reçu l’avis de l’assureur,
@@ -2972,6 +2978,8 @@ travail, voitures
 à bras équipées
 d’un moteur
 
+44
+
 1 Les
 
 dispositions concernant la responsabilité civile et l’assurance
@@ -2991,17 +2999,14 @@ c.
 
 Aux voitures à bras équipées d’un moteur.
 
-2 Les permis de circulation, les plaques de contrôle ou les signes dis-
-
-tinctifs exigés pour ces véhicules seront délivrés par les autorités cantonales dès le 1er octobre 1960, à la condition que l’assurance prescrite
-ait été conclue avec effet dès le 1er janvier 1961 au plus tard.
-
-44
-
 Assurance des véhicules
 
 741.31
 
+2 Les permis de circulation, les plaques de contrôle ou les signes dis-
+
+tinctifs exigés pour ces véhicules seront délivrés par les autorités cantonales dès le 1er octobre 1960, à la condition que l’assurance prescrite
+ait été conclue avec effet dès le 1er janvier 1961 au plus tard.
 Art. 69
 Risques spéciaux 1 L’art. 11 de la présente ordonnance entrera en vigueur le 1er janvier
 
@@ -3045,12 +3050,6 @@ de personnes
 
 personnes ne pourront être délivrés depuis le 1er décembre 1959 que si
 une attestation d’assurance, valable depuis le 1er janvier 1960 au plus
-tard, a été présentée aux autorités, conformément à l’art. 69, al. 3, de la
-loi.
-2 Les permis de circulation qui ont été délivrés pour de telles remor-
-
-ques avant le 1er décembre 1959 ne seront plus valables après le
-31 janvier 1960 et devront être remplacés par de nouveaux permis.
 
 45
 
@@ -3058,6 +3057,12 @@ ques avant le 1er décembre 1959 ne seront plus valables après le
 
 Circulation routière
 
+tard, a été présentée aux autorités, conformément à l’art. 69, al. 3, de la
+loi.
+2 Les permis de circulation qui ont été délivrés pour de telles remor-
+
+ques avant le 1er décembre 1959 ne seront plus valables après le
+31 janvier 1960 et devront être remplacés par de nouveaux permis.
 Art. 71
 Assurance
 de l’exploitant
@@ -3066,13 +3071,14 @@ de la branche
 automobile
 
 1 Les dispositions obligeant l’exploitant d’une entreprise de la branche
+
 automobile de s’assurer (art. 71, al. 2, de la loi et art. 27 à 29 de la présente O) entreront en vigueur le 1er juillet 1960.
 2 Le
 
 Département fédéral de l’environnement, des transports, de
 l’énergie et de la communication fera parvenir aux autorités cantonales
 les directives nécessaires à l’application de ces dispositions.
-Art. 72153
+Art. 72155
 
 Art. 73
 Cycles
@@ -3101,17 +3107,10 @@ cycles étrangers (art. 51 de la présente O) entreront en vigueur le
 véhicules étrangers qui sont assimilés à des cycles ordinaires, elles
 seront valables à partir du jour où la présente ordonnance entre en
 vigueur pour les véhicules suisses du même genre.
-Art. 74
-Cyclomoteurs
 
-153
+155
 
 46
-
-Les dispositions relatives aux cyclomoteurs, qui sont contenues dans
-les art. 37 et 38 de la présente ordonnance, entreront en vigueur le
-même jour que les prescriptions d’ordre technique et administratif qui
-seront encore édictées au sujet de ces véhicules.
 
 Abrogé par le ch. I de l’O du 19 oct. 1983 (RO 1983 1655).
 
@@ -3119,7 +3118,15 @@ Abrogé par le ch. I de l’O du 19 oct. 1983 (RO 1983 1655).
 
 Assurance des véhicules
 
+Art. 74
+Cyclomoteurs
+
+Les dispositions relatives aux cyclomoteurs, qui sont contenues dans
+les art. 37 et 38 de la présente ordonnance, entreront en vigueur le
+même jour que les prescriptions d’ordre technique et administratif qui
+seront encore édictées au sujet de ces véhicules.
 Art. 75
+
 Véhicules
 utilisés sans
 droit, responsables inconnus
@@ -3127,7 +3134,7 @@ ou non assurés
 
 Les dispositions obligeant la Confédération à réparer les dommages
 causés par des véhicules utilisés sans droit et par des auteurs inconnus
-ou non assurés (art. 75, al. 3 et 4,154 art. 76 de la loi et art. 52 à 54 de la
+ou non assurés (art. 75, al. 3 et 4,156 art. 76 de la loi et art. 52 à 54 de la
 présente O) ne s’appliqueront pas aux dommages qui ont été causés
 avant que les dispositions relatives à l’assurance soient entrées en
 vigueur pour les véhicules de la catégorie à laquelle appartient celui
@@ -3145,29 +3152,26 @@ antérieures
 Dès leur entrée en vigueur, les dispositions de la présente ordonnance
 abrogent les anciennes prescriptions correspondantes, notamment
 l’art. 28 du règlement d’exécution de la loi fédérale du 15 mars 1932
-sur la circulation des véhicules automobiles et des cycles, du 25 novembre 1932155, de même que l’arrêté du Conseil fédéral du 29 janvier
-1957156 concernant la réparation des dommages causés par des véhicules automobiles étrangers et l’arrêté du Conseil fédéral du 6 juin
-1958157 concernant les permis de circulation collectifs pour véhicules
+sur la circulation des véhicules automobiles et des cycles, du 25 novembre 1932157, de même que l’arrêté du Conseil fédéral du 29 janvier
+1957158 concernant la réparation des dommages causés par des véhicules automobiles étrangers et l’arrêté du Conseil fédéral du 6 juin
+1958159 concernant les permis de circulation collectifs pour véhicules
 automobiles et remorques.
-Art. 76a158
+Art. 76a160
 
 Exceptions,
 instructions
 
-1 L’Office fédéral des routes159 peut établir des instructions en exécu-
-
-tion de la présente ordonnance. Dans des cas particuliers, il peut autoriser des dérogations à des dispositions de la présente ordonnance si la
-réparation des dommages n’en est pas affectée.
-2 Il prend des décisions d’ordre général, en principe après avoir con-
-
-sulté les cantons et les milieux intéressés.
-
-154
-155
 156
 157
 158
 159
+160
+161
+
+1 L’Office fédéral des routes161 peut établir des instructions en exécu-
+
+tion de la présente ordonnance. Dans des cas particuliers, il peut autoriser des dérogations à des dispositions de la présente ordonnance si la
+réparation des dommages n’en est pas affectée.
 
 L’art. 75 a une nouvelle teneur. Actuellement, la Confédération ne répare plus les
 dommages causés par des véhicules utilisés sans droit.
@@ -3187,7 +3191,10 @@ présent texte.
 
 Circulation routière
 
-Art. 76b160
+2 Il prend des décisions d’ordre général, en principe après avoir con-
+
+sulté les cantons et les milieux intéressés.
+Art. 76b162
 Disposition
 transitoire
 de la revision
@@ -3200,7 +3207,7 @@ de 1980
 
 la contribution de 1981 selon les art. 54a et 76b, al. 1 au plus tard à la
 fin du mois d’octobre 1980.
-Art. 77161
+Art. 77163
 Dispositions
 transitoires
 concernant la
@@ -3229,11 +3236,11 @@ véhicules assurés par assureur et catégorie de véhicules et le nombre
 de jours pendant lesquels chaque véhicule était assuré au cours de
 l’année précédente.
 
-160
+162
 
 Introduit par le ch. I de l’O du 6 oct. 1980, en vigueur depuis le 1er janv. 1981
 (RO 1980 1511).
-161 Introduit par le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
+163 Introduit par le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5465).
 
 48
@@ -3242,7 +3249,7 @@ Assurance des véhicules
 
 741.31
 
-Dispositions finales de la modification du 15 octobre 1975162
+Dispositions finales de la modification du 15 octobre 1975164
 1 Les contrats d’assurance devront être adaptés, sous réserve de l’al. 3, aux nouvelles
 
 dispositions jusqu’au 1er janvier 1976. En ce qui concerne les contrats en vigueur,
@@ -3292,7 +3299,7 @@ au sens de l’al. 1.
 devront être adaptés aux nouvelles dispositions avant que les signes distinctifs de
 l’année 1976 soient délivrés.
 
-162
+164
 
 RO 1975 1857
 
@@ -3311,12 +3318,12 @@ que le signe distinctif de 1975 est valable, les dispositions de l’ancien cont
 en tant qu’elles ne sont pas contraires à la loi sur la circulation routière, à la présente
 ordonnance ou aux nouvelles conditions générales d’assurance.
 
-Disposition finale de la modification du 24 mai 1989163
+Disposition finale de la modification du 24 mai 1989165
 Les autorités cantonales conservent les documents pour cycles qui ont été remplis
 jusqu’à présent (ancien art. 38) encore deux ans après l’échéance de la validité du
 signe distinctif.
 
-Dispositions finales de la modification du 1er juillet 1992164
+Dispositions finales de la modification du 1er juillet 1992166
 1 Les titulaires de permis de circulation collectifs délivrés selon l’ancien droit doi-
 
 vent satisfaire aux nouvelles conditions dans un délai de deux ans à partir de l’entrée
@@ -3330,10 +3337,10 @@ nouveau droit.
 
 droit pendant les trois ans qui suivent l’introduction des nouvelles attestations. Le
 canton peut communiquer à l’assureur les mises en circulation et les retraits de la
-circulation, conformément au nouveau droit ou au moyen des talons 2 et 5165 prévus
+circulation, conformément au nouveau droit ou au moyen des talons 2 et 5167 prévus
 par l’ancien droit.
 
-Dispositions finales de la modification du 14 janvier 2004166
+Dispositions finales de la modification du 14 janvier 2004168
 1 Les nouveaux montants minimaux d’assurance sont valables pour tous les sinistres
 
 qui se produisent à partir du 1er janvier 2005.
@@ -3342,10 +3349,10 @@ qui se produisent à partir du 1er janvier 2005.
 fournir une prestation supplémentaire.
 3 Les augmentations de primes visés à l’al. 2 doivent être notifiées par écrit à l’assuré
 
-30 jours au plus tard avant leur entrée en vigueur. L’assuré a ensuite le droit de résilier le contrat. L’assureur est tenu de mentionner ce droit de résiliation dans la notifi163
-164
-165
+30 jours au plus tard avant leur entrée en vigueur. L’assuré a ensuite le droit de résilier le contrat. L’assureur est tenu de mentionner ce droit de résiliation dans la notifi165
 166
+167
+168
 
 50
 
@@ -3367,7 +3374,7 @@ l’assureur au plus tard la veille de l’entrée en vigueur de l’augmentatio
 
 Circulation routière
 
-Annexe 1167
+Annexe 1169
 
 Attestations d’assurance
 A. Attestations d’assurance pour véhicules automobiles
@@ -3419,7 +3426,7 @@ Retrait de la circulation (RC)
 Date
 Motif de la mutation
 
-167
+169
 
 52
 
@@ -3654,7 +3661,7 @@ Le motif de la mutation (différenciation minimale: dépôt des plaques de contr
 
 Circulation routière
 
-Annexe 2168
+Annexe 2170
 
 Immatriculation provisoire
 A. Plaques de contrôle
@@ -3664,10 +3671,10 @@ numérotées indépendamment des autres plaques. Cette numérotation peut être 
 2. Les plaques pour l’immatriculation provisoire des véhicules automobiles seront
 faites de tôle mince et seront conformes, en ce qui concerne la couleur, l’exécution et
 les caractères, aux prescriptions en vigueur pour les autres plaques de contrôle
-(art. 83 et 85 OAC169). L’Office fédéral des routes peut autoriser l’utilisation
+(art. 83 et 85 OAC171). L’Office fédéral des routes peut autoriser l’utilisation
 d’autres matériaux.
 3. Les plaques pour l’immatriculation provisoire des véhicules automobiles sont
-munies, après le numéro de contrôle, d’une bande verticale rouge en relief. Les plaques des véhicules non dédouanés sont en outre munis de la lettre «Z».170 Sur la plaque avant pour voitures automobiles et sur la plaque pour motocycles et motocycles
+munies, après le numéro de contrôle, d’une bande verticale rouge en relief. Les plaques des véhicules non dédouanés sont en outre munis de la lettre «Z».172 Sur la plaque avant pour voitures automobiles et sur la plaque pour motocycles et motocycles
 légers, la bande rouge a une largeur de 33 mm et une hauteur de 67 mm, sur la
 plaque arrière des voitures automobiles, une largeur de 36 mm et une hauteur
 de 75 mm.
@@ -3683,12 +3690,12 @@ modèle figurant ci-après. Quant au numéro du mois d’échéance, il figure a
 la vignette, en caractères noirs d’une hauteur de 3,3 cm, la largeur des traits étant de
 0,45 cm.
 
-168
+170
 
 Nouvelle teneur selon le ch. II de l’O du 15 avril 1987 (RO 1987 628). Mise à jour selon
 le ch. I des O du 1er juillet 1992 (RO 1992 1338) et du 22 nov. 1995 (RO 1995 5465).
-169 RS 741.51
-170 RO 1987 1350
+171 RS 741.51
+172 RO 1987 1350
 
 56
 
@@ -3704,9 +3711,9 @@ Assurance des véhicules
 
 Circulation routière
 
-Annexe 3171
+Annexe 3173
 
-A. Vignettes pour cycles172
+A. Vignettes pour cycles174
 1. Les vignettes délivrées en tant que signes distinctifs pour cycles ont 2 cm de hauteur et 4 cm de largeur. L’arrondi des angles mesure 0,2 cm de rayon.
 2. Les vignettes ont un fond blanc. Sur leur partie gauche, trois groupes de chiffres
 noirs sont imprimés les uns sous les autres et à droite, les deux derniers chiffres du
@@ -3736,8 +3743,7 @@ Les deux premiers chiffres contiennent le code permettant d’identifier la
 compagnie d’assurance-responsabilité civile compétente.
 Le Département fédéral de l’environnement, des transports, de l’énergie et de
 la communication attribue aux compagnies d’assurances en question le
-numéro de code. Pour les cycles des cantons (art. 73, al. 2, de la loi), ce
-numéro est «00».
+numéro de code. Pour les cycles des cantons (art. 73, al. 2, de la loi), ce numéro est «00».
 
 b.
 
@@ -3745,13 +3751,13 @@ Le troisième chiffre désigne le genre d’assurance.
 Ainsi, le chiffre «1» signifie qu’il s’agit du contrat collectif d’assurance-responsabilité civile conclu par le canton, «2», «3», «4» ou «5» du contrat
 d’assurance conclu par une association, «6», du contrat individuel d’assurance et «0» de cycles des cantons (art. 73, al. 2, de la loi).
 
-171
+173
 
 Mise à jour selon le ch. I de l’O du 24 mai 1989 (RO 1989 1189), le ch. II 6 de l’annexe 1
 à l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules
 routiers (RS 741.41), le ch. II 46 de l’O du 1er déc. 1997 (RO 1997 2779) et le ch. 2 de
 l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
-172 RO 1997 112
+174 RO 1997 112
 
 58
 
@@ -3859,9 +3865,9 @@ c.
 Direction générale des douanes:
 pour les cycles de l’administration des douanes (lettres ZD).
 
-173
+175
 
-173
+175
 
 60
 
@@ -3871,7 +3877,7 @@ Actuellement «P».
 
 Assurance des véhicules
 
-Annexe 4174
+Annexe 4176
 
 Exigences minimales de l’attribution de permis
 de circulation collectifs
@@ -3925,7 +3931,7 @@ Installations de l’entreprise:
 montage de véhicules,
 – chargeur de batteries, cric, appareil optique de réglage des phares.
 
-174
+176
 
 Abrogée par le ch. I de l’O du 24 mai 1989 (RO 1989 1189). Nouvelle teneur selon le
 ch. II de l’O du 1er juillet 1992 (RO 1992 1338). Mise à jour selon le ch. II 6 de l’annexe 1
@@ -4913,7 +4919,7 @@ exigences fixées pour chaque genre d’activité.
 
 Circulation routière
 
-Annexe 5175
+Annexe 5177
 
 Autorisation provisoire de circuler en Suisse
 1.
@@ -4921,16 +4927,16 @@ Autorisation provisoire de circuler en Suisse
 Détenteur/trice
 Nom/entreprise:
 Prénom:
-Rue/no:
+Rue/n°:
 NPA/lieu:
 
 2.
 
 Véhicule à immatriculer
-No de la plaque:
+N° de la plaque:
 Marque/type:
-No du châssis:
-No matricule:
+N° du châssis:
+N° matricule:
 
 3.
 
@@ -4944,7 +4950,7 @@ dès le:
 
 Date:
 
-175
+177
 
 76
 
@@ -4981,7 +4987,7 @@ Signature
 (détenteur/trice):
 
 Abrogée par le ch. II de l’ACF du 5 sept. 1967 (RO 1967 1336). Nouvelle teneur selon le
-ch. II de l'O du 14 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 649).
+ch. II de l’O du 14 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 649).
 
 Assurance des véhicules
 
