@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Ordinanza del DATEC del 9 ottobre 1997 concernente la pesca nel Lago Superiore di Costanza"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20020101-it-pdf-a.pdf"
+version: "2002-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20020901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20020901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nel Lago Superiore di Costanza
 
 923.31
 
-del 9 ottobre 1997 (Stato 28 dicembre 2001)
+del 9 ottobre 1997 (Stato 10 dicembre 2002)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni1,
@@ -159,9 +159,9 @@ d.
 
 per la cattura di riproduttori nell’interesse di un allevamento piscicolo artificiale.4
 
-Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1 gen. 2002
+Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3581).
-Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1 gen. 2002
+Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3581).
 
 Nel lago superiore di Costanza
@@ -229,9 +229,9 @@ in alto lago, con:
 1. complessi di reti flottanti libere (art. 10),
 2. complessi di reti flottanti ancorate (art. 11),
 
-Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1 gen. 2002
+Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3581).
-Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1 gen. 2002
+Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3581).
 
 3
@@ -378,8 +378,9 @@ Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2000, in vigore dal 1�
 
 Pesca
 
-3 L’impiego di complessi di reti flottanti libere è autorizzato dalle ore 12.00 del 31
-marzo alle ore 12.00 del 15 ottobre.
+3 L’impiego di complessi di reti flottanti libere è autorizzato dalle ore 12.00 del
+31 marzo alle ore 12.00 del 15 ottobre, nonché nelle sei notti precedenti il Venerdì
+santo nelle quali è autorizzata la pesca. L’articolo 25 è sospeso nelle sei notti precedenti il Venerdì santo nelle quali è autorizzata la pesca.9
 4 Dalle ore 12.00 del 1° luglio alle ore 12.00 del 15 settembre la lunghezza delle
 corde deve essere di almeno 5 m.
 5 I complessi di reti flottanti libere possono essere posati dal lunedì al giovedì; pos-
@@ -387,17 +388,16 @@ corde deve essere di almeno 5 m.
 sono essere lasciate soltanto per una notte.
 6 Prima del 1° giugno e dal 1° al 15 ottobre le reti non possono essere posate prima
 
-delle ore 15.00, e dal 1° giugno al 30 settembre non prima delle ore 17.00.9
-7 Nel periodo che va dalle ore 12.00 del 31 marzo alle ore 12.00 del 24 settembre
+delle ore 15.00, e dal 1° giugno al 30 settembre non prima delle ore 17.00.10
+7 Per ogni patente si possono impiegare simultaneamente non più di tre reti che de-
 
-non possono essere posate simultaneamente più di tre reti per ogni patente e nel periodo che va dalle ore 12.00 del 25 settembre alle ore 12.00 del 15 ottobre non più
-di due reti simultaneamente. Le reti devono essere riunite in un complesso.10
-8 Dalle ore 12.00 del 31 marzo alle ore 12.00 del 20 luglio si possono impiegare due
+vono essere riunite in un complesso.11
+8 Dalle ore 12.00 del 31 marzo alle ore 12.00 del 15 ottobre, nonché nelle sei notti
 
-reti con una magliatura di almeno 44 mm e, in deroga al capoverso 1, una rete con
-una magliatura di almeno 40 mm.11
-9 In deroga ai capoversi 1, 3 e 8 si possono impiegare due reti con una magliatura di
-almeno 40 mm e una rete con una magliatura di almeno 44 mm nelle sei notti di pesca precedenti il Venerdì Santo.12
+precedenti il Venerdì santo nelle quali è autorizzata la pesca, si possono impiegare
+una rete con una magliatura di almeno 44 mm e, in deroga al capoverso 1, due reti
+con una magliatura di almeno 40 mm.12
+9 ...13
 
 Art. 11
 
@@ -422,40 +422,43 @@ d.
 altezza della rete di 7 m al massimo.
 
 2 Non sono ammesse le ralinghe superiori natanti.
-3 I complessi di reti flottanti ancorate possono essere posati dalle ore 12.00 del 10 gennaio alle ore 12.00 del 31 marzo; tale disposizione è sospesa nel periodo in cui possono
-essere impiegati complessi di reti flottanti libere giusta l’articolo 10 capoverso 9.13
+3 I complessi di reti flottanti ancorate possono essere posati dalle ore 12.00 del
+10 gennaio alle ore 12.00 del 31 marzo; tale disposizione è sospesa nel periodo prima del 31 marzo in cui possono essere impiegati complessi di reti flottanti libere
+giusta l’articolo 10 capoverso 3.14
 4 La loro levata di domenica e nei giorni festivi è vietata.
+5 Essi devono essere ancorati ad ambo le estremità; la distanza dagli altri complessi
+
+di reti flottanti ancorate e dai complessi di reti tese e dai complessi di reti per le trote
+deve essere di almeno 200 m.
 
 9
 10
 11
 12
 13
+14
 
 6
 
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 2002 (RU 2002 3952).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2675).
-Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2675).
-Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2675).
-Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2675).
-Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2675).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 2002 (RU 2002 3952).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 2002 (RU 2002 3952).
+Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dal n. I
+dell’O del 30 ago. 2002 (RU 2002 3952).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 2002 (RU 2002 3952).
 
 Nel lago superiore di Costanza
 
 923.31
 
-5 Essi devono essere ancorati ad ambo le estremità; la distanza dagli altri complessi
+6 Per ogni patente si possono impiegare simultaneamente due reti al massimo, con
 
-di reti flottanti ancorate e dai complessi di reti tese e dai complessi di reti per le trote
-deve essere di almeno 200 m.
-6 Per ogni patente si possono impiegare simultaneamente quattro reti al massimo,
-
-che devono essere riunite in un complesso.
-7 ...14
+una magliatura di almeno 44 mm, di cui una, a partire dal 10 febbraio, può essere
+sostituita, in deroga al capoverso 1, da una rete con una magliatura di almeno
+40 mm. Le reti devono essere riunite in un complesso.15
+7 ...16
 
 Art. 12
 
@@ -511,7 +514,8 @@ Complessi di reti per le trote
 
 1 Per le reti utilizzate valgono le seguenti misure massime e minime:
 
-14
+15
+16
 
 a.
 
@@ -521,9 +525,7 @@ b.
 
 spessore del filo di almeno 0,20 mm;
 
-c.
-
-lunghezza della rete di 100 m al massimo;
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 2002 (RU 2002 3952).
 Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dal n. I
 dell’O del DATEC del 16 ott. 2000 (RU 2000 2675).
 
@@ -531,9 +533,13 @@ dell’O del DATEC del 16 ott. 2000 (RU 2000 2675).
 
 923.31
 
-d.
-
 Pesca
+
+c.
+
+lunghezza della rete di 100 m al massimo;
+
+d.
 
 altezza della rete di 5 m al massimo.
 
@@ -579,7 +585,7 @@ a.
 
 reti per il pesce persico:
 
-b.15 reti per i coregoni:
+b.17 reti per i coregoni:
 c.
 
 dal 10 gennaio al 1° maggio, ore 12.00, e
@@ -589,18 +595,26 @@ dal 20 maggio al 15 ottobre, ore 12.00;
 
 reti per i lucci e i luccioperca: dal 10 gennaio al 1° aprile, ore 12.00,
 dal 31 maggio, ore 12.00, al 15 luglio, e
-dal 15 settembre al 14 novembre.16
+dal 15 settembre al 14 novembre.18
 
 3 Nell’impiego delle reti di fondo conformemente ai capoversi 1 e 2 valgono le seguenti limitazioni:
 
-15
-16
+a.
+
+17
+18
 
 8
 
-a.
-
 dal 21 maggio al 30 settembre devono essere levate ogni giorno;
+
+Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3581).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221).
+
+Nel lago superiore di Costanza
+
+923.31
 
 b.
 
@@ -608,27 +622,19 @@ dal 21 maggio al 30 settembre devono essere levate di sabato non più tardi
 delle ore 12.00 e nei giorni feriali precedenti i giorni festivi non più tardi
 delle ore 18.00;
 
-Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1 gen. 2002
-(RU 2001 3581).
-Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221).
-
-Nel lago superiore di Costanza
-
 c.
-
-923.31
 
 dal 1° ottobre al 30 aprile non possono essere levate di domenica e nei giorni
 festivi; è esclusa la cattura di riproduttori del Coregonus oxyrhynchus (Gangfisch);
 
-d.17 dal 21 maggio al 30 settembre possono essere posate di domenica e nei giorni festivi soltanto a partire dalle ore 17.00.
+d.19 dal 21 maggio al 30 settembre possono essere posate di domenica e nei giorni festivi soltanto a partire dalle ore 17.00.
 4 Per ogni patente possono essere impiegate simultaneamente al massimo:
 
 a.
 
 sei reti per il pesce persico o per i coregoni;
 
-b.18 due reti per i lucci e luccioperca, nonché, dal 10 gennaio al 1° aprile, ore
+b.20 due reti per i lucci e luccioperca, nonché, dal 10 gennaio al 1° aprile, ore
 12.00, altre due reti per i lucci e luccioperca.
 5 In deroga al capoverso 2, quattro reti per i coregoni possono essere posate durante
 
@@ -682,14 +688,11 @@ un’altezza massima di 2 m. Le reti monofilo non sono ammesse. Lungo il cordone
 guida, nelle ali e nell’elemento centrale, la magliatura deve essere di almeno 32 mm.
 La gabbia deve essere a forma di parallelepipedo rettangolare e avere una sezione
 costante su tutta la lunghezza di almeno 1×1 m.
-2 L’impiego di grandi bertovelli con ali è autorizzato tutto l’anno; bisogna vuotarli
-almeno ogni due giorni.
-
-17
-18
+19
+20
 
 Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221).
-Nuovo testo giusta il n. I dell'O del DATEC del 15 ott. 2001, in vigore dal 1 gen. 2002
+Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3581).
 
 9
@@ -698,6 +701,8 @@ Nuovo testo giusta il n. I dell'O del DATEC del 15 ott. 2001, in vigore dal 1 ge
 
 Pesca
 
+2 L’impiego di grandi bertovelli con ali è autorizzato tutto l’anno; bisogna vuotarli
+almeno ogni due giorni.
 3 I grandi bertovelli con ali possono essere impiegati soltanto dove la profondità non
 è superiore all’altezza della rete.
 4 Per ogni patente si può impiegare un solo grande bertovello con ali.
@@ -736,7 +741,7 @@ rante la cattura, devono essere muniti di esche naturali o artificiali. Per la m
 mente alla moschetta non si possono impiegare altre lenze.
 3 Per la pesca con la tirlindana sono autorizzati al massimo otto ami per patente e per
 
-imbarcazione.19 Sono ammessi o gli ami semplici con o senza ardiglione o gli ami a
+imbarcazione.21 Sono ammessi o gli ami semplici con o senza ardiglione o gli ami a
 due o tre punte (ancorette) senza ardiglione. Dalle ore 12.00 del 1° novembre alle
 ore 12.00 del 10 gennaio nonché da un’imbarcazione a vela in movimento la pesca
 con la tirlindana è vietata.
@@ -755,9 +760,7 @@ Bilancini («Hamen»)
 
 del bilancino è permesso per la cattura di pesci da esca ai sensi
 dell’articolo 29 per il proprio fabbisogno.
-2 La lunghezza di un lato del bilancino può essere di 1 m al massimo; la magliatura
-di 14 mm al massimo.
-19
+21
 
 10
 
@@ -767,6 +770,8 @@ Nel lago superiore di Costanza
 
 923.31
 
+2 La lunghezza di un lato del bilancino può essere di 1 m al massimo; la magliatura
+di 14 mm al massimo.
 3 L’impiego del bilancino da un’imbarcazione in movimento non è permesso.
 
 Art. 20
@@ -834,7 +839,7 @@ Pesca
 3 La rete da coregone (Sandfelchen) deve essere ancorata ad ambo le estremità, in
 
 modo che l’estremità in direzione della riva si trovi ad una profondità di 10 m al
-massimo. Non è ammesso l’uso di corde flottanti e di reti in multifilo.20
+massimo. Non è ammesso l’uso di corde flottanti e di reti in multifilo.22
 Art. 24
 
 Cattura di riproduttori della trota di lago
@@ -869,11 +874,8 @@ c.
 
 a una definizione della lunghezza delle corde;
 
-d.
-
-alla sostituzione della rete flottante di 40 mm con due reti con una magliatura di almeno 44 mm (misura prioritaria nel complesso di reti flottanti ai
-sensi dell’art. 10 cpv. 8).
-
+d.23 alla sostituzione delle reti flottanti di 40 mm ai sensi dell’articolo 10 capoverso 8 e dell’articolo 11 capoverso 6 con reti con una magliatura di almeno
+44 mm.
 4 Le misure devono avere una durata di validità; vanno abrogate non appena il peso
 
 delle catture è sceso a 5 kg per rete e per giorno.
@@ -882,12 +884,14 @@ individuale i detentori delle patenti di pesca professionale da essi rilasciate.
 salve ulteriori restrizioni per i Cantoni di San Gallo e di Turgovia.
 6 I Cantoni di San Gallo e di Turgovia informano immediatamente sulle misure ordinate il plenipotenziario della Confederazione per la pesca nel Lago di Costanza.
 
-20
+22
+23
 
 12
 
 Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2675).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 2002 (RU 2002 3952).
 
 923.31
 
@@ -916,12 +920,12 @@ c.
 
 altre misure opportune.
 
-3 Per la valutazione della cattura accessoria dei coregoni nelle reti per il pesce per-
+3 Per la valutazione della cattura accessoria dei coregoni nelle reti per il pesce persi-
 
-sico tra il 10 gennaio e la fine di febbraio si applica per analogia la procedura di valutazione delle catture di massa del comitato speciale (art. 25 cpv. 2). Se il numero
-delle catture accessorie supera in media 50 coregoni per patente e per giorno, le reti
-per il pesce persico devono essere sostituite con reti per i coregoni (art. 14 cpv. 1);
-devono nuovamente essere autorizzate non appena la situazione delle catture accessorie lo permette.
+co tra il 10 gennaio e il 30 aprile si applica per analogia la procedura di valutazione
+delle catture di massa del comitato speciale (art. 25 cpv. 2). Se il numero delle catture accessorie supera in media 50 coregoni per patente e per giorno, le reti per il pesce persico devono essere sostituite con reti per i coregoni (art. 14 cpv. 1); devono
+nuovamente essere autorizzate non appena la situazione delle catture accessorie lo
+permette.24
 
 Capitolo 3: Disposizioni di protezione
 Art. 27
@@ -933,34 +937,6 @@ di protezione
 
 seguenti lunghezze minime:
 Specie
-
-a.
-b.
-c.
-d.
-
-Coregonus lavaretus (Blaufelchen)
-altri coregoni
-temolo
-trota
-
-e.
-f.
-g.
-h.
-i.
-k.
-l.
-m.
-
-trota iridea
-salmerino alpino (Rötel)
-luccio
-luccioperca
-pesce persico
-carpa
-tinca
-anguilla
 
 Periodo di divieto
 
@@ -995,7 +971,37 @@ e 1° novembre–10 gennaio
 20 cm
 40 cm
 
-2 I periodi di divieto iniziano e finiscono sempre alle ore 12.00 dei giorni indicati.
+a.
+b.
+c.
+d.
+
+Coregonus lavaretus (Blaufelchen)
+altri coregoni
+temolo
+trota
+
+e.
+f.
+g.
+h.
+i.
+k.
+l.
+m.
+
+trota iridea
+salmerino alpino (Rötel)
+luccio
+luccioperca
+pesce persico
+carpa
+tinca
+anguilla
+
+24
+
+Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 2002 (RU 2002 3952).
 
 13
 
@@ -1003,6 +1009,7 @@ e 1° novembre–10 gennaio
 
 Pesca
 
+2 I periodi di divieto iniziano e finiscono sempre alle ore 12.00 dei giorni indicati.
 3 Per lunghezza minima si intende la distanza tra l’estremità anteriore della testa e
 
 l’estremità posteriore della pinna caudale raccolta a fascio.
@@ -1018,7 +1025,7 @@ determinare la lunghezza minima.
 8 Un pescatore che si serve di lenze non può catturare più di cinquanta pesci persici
 
 al giorno. Nel periodo dal 20 maggio al 15 ottobre vanno tirati fuori dall’acqua i pesci persici catturati di lunghezza superiore ai 13 cm e negli altri periodi tutti i pesci
-persici catturati.21
+persici catturati.25
 Art. 28
 
 Zone di protezione
@@ -1027,7 +1034,7 @@ Zone di protezione
 
 di delimitare zone in cui gli effettivi dei pesci devono essere protetti per motivi ittiobiologici. A tale scopo la pesca in dette zone può essere limitata o vietata del tutto
 per un certo periodo o per tutto l’anno.
-2 I Cantoni di San Gallo e di Turgovia, con il consenso della conferenza internazionale dei plenipotenziari, possono delimitare zone di protezione anche in alto lago.22
+2 I Cantoni di San Gallo e di Turgovia, con il consenso della conferenza internazionale dei plenipotenziari, possono delimitare zone di protezione anche in alto lago.26
 
 Art. 29
 
@@ -1039,8 +1046,8 @@ pesci bianchi che provengono dal Lago di Costanza e per i quali non sono stabili
 né periodi di divieto né lunghezze minime.
 2 I pesci da esca vivi possono essere fissati sull’amo soltanto per la bocca.
 
-21
-22
+25
+26
 
 14
 
@@ -1104,9 +1111,6 @@ pescatori di professione assoggettati al loro circondario e ogni trimestre, entr
 giorno 10 del mese che segue, li trasmettono, servendosi dell’apposito formulario,
 all’autorità cantonale competente. Quest’ultima, a sua volta, invia la statistica trimestrale delle catture all’Ufficio federale dell’ambiente, delle foreste e del paesaggio,
 entro il giorno 15 del mese successivo.
-3 I pescatori sportivi compilano una statistica delle catture secondo le disposizioni
-
-dell’autorità cantonale competente in materia. Questa ne trasmette una ricapitola-
 
 15
 
@@ -1114,7 +1118,8 @@ dell’autorità cantonale competente in materia. Questa ne trasmette una ricapi
 
 Pesca
 
-zione all’Ufficio federale dell’ambiente, delle foreste e del paesaggio, entro il 31
+3 I pescatori sportivi compilano una statistica delle catture secondo le disposizioni
+dell’autorità cantonale competente in materia. Questa ne trasmette una ricapitolazione all’Ufficio federale dell’ambiente, delle foreste e del paesaggio, entro il 31
 gennaio.
 4 Ogni anno, l’Ufficio federale dell’ambiente, delle foreste e del paesaggio redige un
 
@@ -1141,13 +1146,13 @@ Disposizione transitoria
 Le reti di fondo con un’altezza massima della rete di 2 m, una magliatura di 42 mm e
 un numero delle maglie di 28 (cfr. allegato) possono essere ancora impiegate se sono
 state piombate prima del 26 giugno 1996.
-Art. 33a23
+Art. 33a27
 
 Misure particolari per la cattura dei lucci
 
 Sino al 31 dicembre 2003, per la cattura dei lucci valgono le seguenti misure particolari:
 
-23
+27
 
 16
 
@@ -1193,7 +1198,7 @@ La presente ordinanza entra in vigore il 15 novembre 1997.
 
 Pesca
 
-Allegato24
+Allegato28
 
 Tavola per il calcolo dell’altezza delle reti in base al numero
 delle maglie
@@ -1207,7 +1212,7 @@ Altezza massima delle reti
 
 7m
 
-24
+28
 
 18
 
