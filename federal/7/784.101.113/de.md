@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20000501-de-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20000701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,15 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 25. April 2000)
+vom 9. Dezember 1997 (Stand am 20. Juni 2000)
 
 Das Bundesamt für Kommunikation,
-gestützt auf die Artikel 11 Absatz 2 und 28 des Fernmeldegesetzes
-vom 30. April 19971,
-auf die Artikel 19 Absatz 4, 21 Absatz 2, 35 Absatz 1 und 63 Absatz 1
+gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
+auf die Artikel 3b Absatz 4, 18 Absatz 3, 19 Absatz 4, 21 Absatz 2 und 63 Absatz 1
 der Verordnung vom 6. Oktober 19972 über Fernmeldedienste
-sowie auf die Artikel 2 Absatz 1, 18 Absatz 1, 32 und 52 Absatz 1 der Verordnung
-vom 6. Oktober 19973 über die Adressierungselemente im Fernmeldebereich,
+sowie auf die Artikel 2 Absatz 1, 18 Absatz 1, 24a Absatz 1, 32 und 52 Absatz 1 der
+Verordnung vom 6. Oktober 19973 über die Adressierungselemente im
+Fernmeldebereich,4
 verordnet:
 
 Art. 1
@@ -38,6 +38,9 @@ SR 784.10
 SR 784.101.1
 3
 SR 784.104
+4
+Fassung gemäss Ziff. I der V des BAKOM vom 22. Mai 2000, in Kraft seit 1. Juli 2000
+(AS 2000 1486).
 
 1
 
@@ -45,11 +48,11 @@ SR 784.104
 
 Fernmeldeverkehr
 
-Anhang 14
+Anhang 15
 (Art. 1)
 
 Technische und administrative Vorschriften zu den
-Fernmeldediensten5
+Fernmeldediensten6
 1.
 
 Technische Vorschriften für Zugang zu und Interkonnektion von elektronischen Verzeichnissen
@@ -61,46 +64,47 @@ Technische und administrative Vorschriften zur Dienstqualität der Grundversorgu
 3.
 
 Technische und administrative Vorschriften für die Leitweglenkung und die
-Standortidentifikation der Notrufe
+Standordidentifikation der Notrufe (Ausgabe 2)
 Technische und administrative Vorschriften betreffend die Schnittstellen von
 Fernmeldenetzen
 
 4.
 
-4
 5
+
+6
 
 2
 
-Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600) und vom
-17. April 2000 (AS 2000 1056).
-Der Text der technischen und administrativen Vorschriften wird in der AS nicht publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44,
-Postfach, 2501 Biel.
+Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600), vom 17.
+April 2000 (AS 2000 1056) und Ziff. II der V des BAKOM vom 22. Mai 2000, in Kraft
+seit 1. Juli 2000 (AS 2000 1486).
+Der Text der technischen und administrativen Vorschriften wird in der AS nicht publiziert. Er kann bezogen werden beim BAKOM, Zukunftstrasse 44, Postfach, 2501 Biel.
 
 Fernmeldedienste und Adressierungselemente
 
 784.101.113
 
-Anhang 26
+Anhang 27
 (Art. 2)
 
 Nationale Nummerierungspläne und technische und
-administrative Vorschriften zu den Adressierungselementen7
+administrative Vorschriften zu den Adressierungselementen8
 1.
 
-Nummerierungsplan E.164/1998 (Ausgabe 3)8
+Nummerierungsplan E.164/1998 (Ausgabe 3)9
 
 2.
 
-Nummerierungsplan E.164/2002 (Ausgabe 3)9
+Nummerierungsplan E.164/2002 (Ausgabe 3)10
 
 3.
 
-Nummerierungsplan F.6910
+Nummerierungsplan F.6911
 
 4.
 
-Nummerierungsplan X.12111
+Nummerierungsplan X.12112
 
 5.
 
@@ -125,20 +129,20 @@ Rufnummern ohne formelle Zuteilung
 
 9.
 
-6
-
 7
 
 8
+
 9
 10
 11
+12
 
 Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600), vom 1.
 Sept. 1999 (AS 1999 2470), vom 5. Nov. 1999 (AS 1999 3589) und vom 17. April 2000
 (AS 2000 1056).
-Der Text der nationalen Numerierungspläne, der technischen und administrativen Vorschriften wird in der AS nicht publiziert. Er kann bezogen werden beim Bundesamt für
-Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel.
+Der Text der nationalen Numerierungspläne, der technischen und administrativen Vorschriften wird in der AS nicht publiziert. Er kann bezogen werden beim BAKOM,
+Zukunftstrasse 44, Postfach, 2501 Biel.
 Von der Eidgenössischen Kommunikationskommission genehmigt am 25. Oktober 1999
 Von der Eidgenössischen Kommunikationskommission genehmigt am 25. Oktober 1999
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
