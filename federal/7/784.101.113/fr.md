@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20030301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20030301-fr-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20031001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,10 @@ Ordonnance
 de l’Office fédéral de la communication
 sur les services de télécommunication
 et les ressources d’adressage
-du 9 décembre 1997 (Etat le 25
 
 784.101.113
 
-février 2003)
+du 9 décembre 1997 (Etat le 9 septembre 2003)
 
 L’Office fédéral de la communication,
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1;
@@ -66,7 +65,7 @@ de télécommunication5
 1.
 
 Prescriptions techniques et administratives concernant les annuaires des
-abonnés au service téléphonique public (1re édition)
+abonnés au service téléphonique public (2e édition)
 
 2.
 
@@ -100,7 +99,7 @@ ligne appelante (1re édition)
 
 Le texte des prescriptions techniques et administratives n’est publié ni au RO ni au RS.
 Il peut être obtenu auprès de l’OFCOM, rue de l’Avenir 44, case postale, 2501 Bienne
-(voir RO 2001 3130, 2002 2673 4226).
+(voir RO 2001 3130, 2002 2673 4226, 2003 3246).
 
 Services de télécommunication et ressources d’adressage
 
@@ -113,19 +112,19 @@ Plans nationaux de numérotation et prescriptions techniques
 et administratives relatives aux ressources d’adressage6
 1.
 
-Plan de numérotation E.164/1998 (3e édition)7
+...
 
 2.
 
-Plan de numérotation E.164/2002 (4e édition)8
+Plan de numérotation E.164/2002 (5e édition)7
 
 3.
 
-Plan de numérotation F.699
+Plan de numérotation F.698
 
 4.
 
-Plan de numérotation X.12110
+Plan de numérotation X.1219
 
 5.
 
@@ -133,7 +132,7 @@ Prescriptions techniques et administratives concernant l’utilisation d’indic
 
 6.
 
-Prescriptions techniques et administratives concernant l’utilisation de numéros courts sans attribution formelle (3e édition)
+Prescriptions techniques et administratives concernant l’utilisation de numéros courts sans attribution formelle (4e édition)
 
 7.
 
@@ -142,7 +141,7 @@ Prescriptions techniques et administratives concernant la gestion des paramètre
 8.
 
 Prescriptions techniques et administratives concernant la répartition des
-numéros E.164 (7e édition)
+numéros E.164 (8e édition)
 
 9
 
@@ -150,8 +149,8 @@ Prescriptions techniques et administratives concernant l’utilisation de numér
 
 10. Prescriptions techniques et administratives pour l’attribution individuelle de
 numéros (3e édition)
-11. Prescriptions techniques et administratives concernant l’introduction du plan
-de numérotation E.164/2002 (3e édition)
+11. Prescriptions techniques et administratives concernant la migration des
+numéros 01 vers 044 (4e édition)
 12. Prescriptions techniques et administratives concernant les numéros courts
 des services de renseignements sur les annuaires (2e édition)
 13. Prescriptions techniques et administratives concernant l’attribution et la
@@ -163,16 +162,14 @@ domaine «.ch»
 7
 8
 9
-10
 
 Le texte des plans nationaux de numérotation et des prescriptions techniques et
 administratives n’est publié ni au RO ni au RS. Il peut être obtenu auprès de l’OFCOM,
 rue de l’Avenir 44, case postale, 2501 Bienne (voir RO 1999 600 2470 3589,
-2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368).
-Approuvé par la Commission fédérale de la communication le 25 oct. 1999
-Approuvé par la Commission fédérale de la communication le 20 juin 2000
-Approuvé par la Commission fédérale de la communication le 9 déc. 1997
-Approuvé par la Commission fédérale de la communication le 9 déc. 1997
+2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368 3246).
+Approuvé par la Commission fédérale de la communication le 20 août 2003.
+Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
+Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
 
 3
 
