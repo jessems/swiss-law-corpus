@@ -1,0 +1,107 @@
+---
+jurisdiction: "OW"
+number: "851.714"
+title: "Regierungsratsbeschluss über den Tarif der ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt"
+lang: "de"
+version: "1982-10-01"
+source: "https://www.lexfind.ch/tolv/65708/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12725"
+format: "pdf"
+---
+
+851.714
+Regierungsratsbeschluss
+über den Tarif der ärztlichen Leistungen für die
+Schweizerische Unfallversicherungsanstalt
+vom 27. Dezember 1973 1
+Der Regierungsrat des Kantons Obwalden,
+gestützt auf Artikel 73bis Absatz 2 des Bundesgesetzes über die
+Kranken- und Unfallversicherung, Fassung gemäss Bundesgesetz
+betreffend die Änderung des ersten Titels des Bundesgesetzes über die
+Kranken- und Unfallversicherung vom 13. März 1964 2,
+beschliesst:
+1. Als kantonaler Tarif der ärztlichen Leistungen für die Schweizerische
+Unfallversicherungsanstalt gilt der den Kantonsregierungen von der
+Schweizerischen Unfallversicherungsanstalt und der Verbindung
+Schweizer Ärzte mit gemeinsamer Eingabe vom 11. Februar
+1969/1 Juli 1972 vorgeschlagene Tarif.
+2. Es werden folgende Vereinbarungen, die zwischen der Verbindung
+der
+Schweizer
+Ärzte
+und
+der
+Schweizerischen
+Unfallversicherungsanstalt abgeschlossen wurden, genehmigt: 3
+a. der Vertrag vom 23. Januar 1969 samt dem dazugehörenden
+Tarif; 4
+b. die Tarifänderungen vom 21. Juli 1978 betreffend die Kapitel
+«Radiologie
+und
+Nuklearmedizin»
+sowie
+«Pathologische
+Anatomie»; 5
+
+1
+
+2
+3
+4
+5
+
+OGS 1974, 94; geändert durch Nachtrag vom 16. Juli 1974, in Kraft ab 1. Juli 1974
+(OGS 1976, 13), II. Nachtrag vom 1. Juli 1975, in Kraft ab 1. Juli 1975 (OGS 1976,
+55), III. Nachtrag vom 7. Dezember 1976, in Kraft ab 1. Januar 1977 (OGS 1976,
+97), IV. Nachtrag vom 19. September 1978, in Kraft ab 1. September 1978 (OGS
+1978, 50), V. Nachtrag vom 13. März 1979, in Kraft ab 1. April 1979 (OGS 1980,
+14), VI. Nachtrag vom 8. Januar 1980, in Kraft ab 1. Januar 1980 (OGS 1980, 37),
+VII. Nachtrag vom 23. Dezember 1980, in Kraft ab 1. Januar 1981 (OGS 1980, 69),
+VIII. Nachtrag vom 15. Dezember 1981, in Kraft ab 1. Januar 1982 (OGS 1983, 30),
+und IX. Nachtrag vom 14. September 1982, in Kraft seit 1. Oktober 1982 (OGS
+1983, 56)
+AS 1964, 965
+Geändert durch Nachtrag vom 23. Dezember 1980
+Fassung gemäss Nachtrag vom 13. März 1979
+Fassung gemäss Nachtrag vom 13. März 1979
+
+OGS 1974, 94
+
+851.714
+c. die Änderungen vom 12. Februar 1979 betreffend das Kapitel
+«Physikalische Therapie» sowie die Taxe für das SUVA-Unfallmeldeformular; 6
+d. Vereinbarung vom 14. November 1980 über die Erhöhung
+verschiedener Grundleistungstaxen sowie des RadiologenHonorars; 7
+e. Vereinbarung vom 14. November 1980 über die Änderung beim
+Kapitel II./10. «Radiologie und Nuklearmedizin» sowie die Neufassung des Kapitels IV. «Berufskrankheiten-Prophylaxe». 8
+3. Die Vereinbarung zwischen der Verbindung der Schweizer Ärzte und
+der
+Schweizerischen
+Unfallversicherungsanstalt
+über
+den
+Taxpunktwert vom 30. August 1982, welche den Taxpunktwert mit
+Wirkung ab 1. Oktober 1982 auf Fr. 3.75 festsetzt, wird genehmigt. 9
+4. Der Tarif und die Verträge können bei der Schweizerischen Unfallversicherungsanstalt in Luzern bezogen werden.
+5. Die diesem Beschluss widersprechenden Vorschriften werden aufgehoben, insbesondere:
+a. der Regierungsratsbeschluss über die Abänderung des Tarifes der
+ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt vom 10. Oktober 1967 10;
+b. der Regierungsratsbeschluss über die Abänderung des Tarifes der
+ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt vom 9. Februar 1973 11.
+6. Dieser Beschluss tritt auf den 1. Januar 1974 in Kraft.
+
+6
+7
+8
+9
+10
+11
+
+2
+
+Fassung gemäss Nachtrag vom 13. März 1979
+Eingefügt durch Nachtrag vom 23. Dezember 1980
+Eingefügt durch Nachtrag vom 23. Dezember 1980
+Fassung gemäss Nachtrag vom 14. September 1982
+OGS 1971, 21
+Nicht veröffentlicht
