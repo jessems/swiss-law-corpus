@@ -4,8 +4,8 @@ sr: "744.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/671_669_691"
 title: "Ordinanza d'esecuzione del 6 luglio 1951 della legge federale sulle imprese filoviarie (Ordinanza sulle filovie)"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20000301-it-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20050301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della legge federale sulle imprese filoviarie
 744.211
 
 (Ordinanza sulle filovie)
-del 6 luglio 1951 (Stato 28 marzo 2000)
+del 6 luglio 1951 (Stato 8 marzo 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 20 della legge federale del 29 marzo 19501 sulle imprese filoviarie,
@@ -37,25 +37,23 @@ Disposizioni
 applicabili
 
 Le disposizioni della legislazione sulle ferrovie e quelle della legislazione sugli impianti elettrici, in particolare l’ordinanza del 5 dicembre
-19946 sulle installazioni elettriche delle ferrovie (OIEF), si applicano
 
 RU 1951 691
 1
 RS 744.21
 2
-Abrogati dall’art. 52 n. 2 dell’O del 25 nov. 1998 sulla concessione per il trasporto di viaggiatori (RS 744.11).
+Abrogati dall’art. 52 n. 2 dell’O del 25 nov. 1998 sulla concessione per il trasporto
+di viaggiatori (RS 744.11).
 3
 Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 4
 RS 744.21
 5
-Nuovo testo giusta il n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
-6
-RS 734.42
+Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 
 1
 
@@ -63,6 +61,7 @@ RS 734.42
 
 Imprese filoviarie
 
+19946 sulle installazioni elettriche delle ferrovie (OIEF), si applicano
 per analogia all’edificazione e alla manutenzione degli impianti fissi
 delle imprese filoviarie.
 Art. 57
@@ -78,17 +77,24 @@ Art. 6 e 710
 
 b. Filobus e loro rimorchi
 Art. 8
-Veicolo stradale11
+Veicolo
+stradale11
 
 1 La costruzione dei veicoli deve rispondere alle esigenze della circo-
 
 lazione stradale e a quelle dell’esercizio della linea al cui servizio i
 veicoli stessi sono adibiti.
-2 L’equipaggiamento tecnico dei veicoli deve essere conforme alle disposizioni della legislazione sulla circolazione degli autoveicoli, applicata per analogia.
+2 L’equipaggiamento
+
+tecnico dei veicoli deve essere conforme alle
+disposizioni della legislazione sulla circolazione degli autoveicoli,
+applicata per analogia.
+
 3 I veicoli devono essere provvisti almeno di impianto per il riscalda-
 
 mento, illuminazione elettrica e ventilazione.12
 
+6
 7
 
 8
@@ -100,19 +106,20 @@ mento, illuminazione elettrica e ventilazione.12
 
 2
 
+RS 734.42
 Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 RS 742.101
 RS 742.142.1
-Abrogati dal n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
+Abrogati dal n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Nuovo testo giusta il n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
-Nuovo testo giusta il n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
+Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 
 744.211
 
@@ -136,10 +143,7 @@ dei piani
 sottoposti all’Ufficio federale, come pure tutte le modificazioni o trasformazioni importanti apportate successivamente ai veicoli. I progetti
 devono essere sottoposti in tempo utile perché si possa tener conto
 delle osservazioni dell’autorità di vigilanza. L’Ufficio federale esamina se le prescrizioni della legislazione determinante sono ottemperate.15
-2 Devono essere consegnati
-
-i seguenti documenti relativi al veicolo
-
+2 Devono essere consegnati i seguenti documenti relativi al veicolo
 stradale:16
 
 13
@@ -160,8 +164,7 @@ il rivestimento delle ruote;
 l’altezza del pavimento;
 l’altezza dei predellini;
 la larghezza delle porte;
-lo spazio minimo libero tra il suolo e il punto più basso del
-veicolo carico;
+lo spazio minimo libero tra il suolo e il punto più basso del veicolo carico;
 
 b.
 
@@ -180,15 +183,15 @@ e.
 uno schema delle possibilità di sterzo;
 
 Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 RS 734.42
-Nuovo testo giusta il n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
-Nuovo testo giusta il n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
+Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 
 3
 
@@ -210,7 +213,8 @@ disegni e calcoli delle molle di sospensione;
 
 i.
 
-uno schema delle condotte d’aria con indicazione delle pressioni e del volume dei serbatoi, come pure del tipo e della potenza dei compressori;
+uno schema delle condotte d’aria con indicazione delle pressioni e del volume dei serbatoi, come pure del tipo e della
+potenza dei compressori;
 
 k.
 
@@ -240,13 +244,19 @@ c.
 
 indicazioni sull’isolazione elettrica dei circuiti elettrici alimentati dalla linea di contatto e loro controllo.18
 
-4 Per i rimorchi devono essere presentati i documenti previsti nel ca-
+4 Per
 
-poverso 2 lettere a, b, c, d, e, h, i e m nonché nel capoverso 3 lettere b
-e c, come pure i piani del dispositivo d’agganciamento.19
+i rimorchi devono essere presentati i documenti previsti nel
+capoverso 2 lettere a, b, c, d, e, h, i e m nonché nel capoverso 3 lettere
+b e c, come pure i piani del dispositivo d’agganciamento.19
 Art. 11
+
 2. Procedura
 
+1 Per ogni nuovo tipo di veicolo (filobus e rimorchio), l’Ufficio fede-
+
+rale20 sottopone per preavviso all’autorità cantonale preposta alla circolazione degli autoveicoli un esemplare dei documenti indicati
+nell’articolo 10 capoverso 2 lettere a a e.
 17
 18
 
@@ -256,52 +266,46 @@ Art. 11
 
 4
 
-1 Per ogni nuovo tipo di veicolo (filobus e rimorchio), l’Ufficio federale20 sottopone per preavviso all’autorità cantonale preposta alla cir-
-
 Abrogata dal n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Nuovo testo giusta il n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
-Nuovo testo giusta il n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
-Nuova espressione giusta il n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Nuova espressione giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 744.211
 
 Ordinanza d’esecuzione
 
-colazione degli autoveicoli un esemplare dei documenti indicati
-nell’articolo 10 capoverso 2 lettere a a e.
 2 Se le dimensioni e il peso dei veicoli sono superiori a quelli indicati
 
-nelle norme applicabili agli automobili, i progetti dovranno in ogni caso essere sottoposti all’autorità cantonale preposta alla circolazione
+nelle norme applicabili agli automobili, i progetti dovranno in ogni
+caso essere sottoposti all’autorità cantonale preposta alla circolazione
 degli autoveicoli e l’Ufficio federale li approverà soltanto con il consenso di tale autorità cantonale.
 3 I progetti sono approvati per una determinata rete o per linee filovia-
 
 rie nominativamente designate. L’approvazione è comunicata all’impresa e all’autorità cantonale competente, insieme con i piani che
 entrano in considerazione.
-4 Nella procedura d’approvazione non è tenuto conto alcuno dei contratti di costruzione o di consegna conchiusi anteriormente.
+4 Nella procedura d’approvazione non è tenuto conto alcuno dei con-
 
+tratti di costruzione o di consegna conchiusi anteriormente.
 Art. 12
-Segno distintivo
+Segno distintivo 1 I veicoli devono portare sulle due pareti laterali la designazione
 dell’impresa.
-Numerazione dei
-veicoli e designazione delle
+Numerazione dei dell’impresa esercente in forma d’iscrizione completa, abbreviata o
+veicoli e desisimbolica.
+gnazione delle
 linee
-
-1I
-
-veicoli devono portare sulle due pareti laterali la designazione
-dell’impresa esercente in forma d’iscrizione completa, abbreviata o
-simbolica.
-
 2 Tutti i veicoli ammessi alla circolazione devono portare all’esterno
+
 un numero d’ordine ben visibile, alto almeno 10 cm. Per i filobus, tale
-numero deve essere apposto sulla parte anteriore e su quella posteriore; per i rimorchi, soltanto sulla parte posteriore.21
+numero deve essere apposto sulla parte anteriore e su quella posteriore;
+per i rimorchi, soltanto sulla parte posteriore.21
 3 Tutti i filobus per il trasporto dei viaggiatori devono portare un’indi-
 
 cazione che informi gli utenti sulle corse a cui sono adibiti.
@@ -311,28 +315,33 @@ d’esercizio,
 manutenzione
 
 L’impresa deve disporre di veicoli di riserva o delle parti di ricambio
-necessari per garantire il regolare svolgimento dell’esercizio. Essi devono essere ispezionati periodicamente a fondo e sottoposti a manutenzione. Per quanto concerne la parte elettrica, lo stato dell’isolazione
+necessari per garantire il regolare svolgimento dell’esercizio. Essi
+devono essere ispezionati periodicamente a fondo e sottoposti a manutenzione. Per quanto concerne la parte elettrica, lo stato dell’isolazione
 deve essere costantemente verificato (cfr. art. 44 e 54 OIEF23).
 Art. 14
 
 Controllo dei
 veicoli
 
-Per ogni filobus o rimorchio, l’impresa deve tenere un controllo in cui
-sono indicati:
-a.
-
 21
 22
 
 23
 
+Per ogni filobus o rimorchio, l’impresa deve tenere un controllo in cui
+sono indicati:
+a.
+
 il numero e la serie del veicolo;
+
+b.
+
+il nome dei costruttori e la data della messa in servizio del veicolo e delle sue parti principali, come telaio, carrozzeria, equipaggiamento elettrico;
 
 Nuovo testo giusta il n. I del DCF del 15 ott. 1957 (RU 1957 865).
 Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 RS 734.42
 
 5
@@ -340,10 +349,6 @@ RS 734.42
 744.211
 
 Imprese filoviarie
-
-b.
-
-il nome dei costruttori e la data della messa in servizio del veicolo e delle sue parti principali, come telaio, carrozzeria, equipaggiamento elettrico;
 
 c.
 
@@ -368,7 +373,9 @@ g.
 gl’incidenti importanti.
 
 Art. 15
-Messa in circolazione e verificazione dei
+Messa in
+circolazione e
+verificazione dei
 veicoli
 
 1 I veicoli nuovi, trasformati o rilevati da altre imprese possono essere
@@ -376,11 +383,12 @@ veicoli
 messi in circolazione soltanto dopo autorizzazione dell’Ufficio federale.
 2I
 
-veicoli devono essere annunciati in tempo all’Ufficio federale .
+veicoli devono essere annunciati in tempo all’Ufficio federale.
 Questo fissa la data dell’esame ufficiale al quale è convocata l’autorità
 cantonale preposta alla circolazione degli autoveicoli.
 
 3 Se l’autorizzazione è limitata a corse di prova, il veicolo deve essere
+
 annunciato come vettura di prova e non può essere adibito al trasporto
 di viaggiatori.
 4 I veicoli sono verificati periodicamente dall’Ufficio federale il quale
@@ -388,18 +396,29 @@ di viaggiatori.
 può, in ogni tempo, procedere a nuovi controlli. La verificazione dei
 veicoli in seguito ad infortuni è eseguita in comune dal perito
 dell’Ufficio federale e da quello dell’autorità cantonale competente.
+5 Per le filovie, l’Ufficio federale può affidare le verifiche prescritte a
+
+istituzioni, aziende e organizzazioni che garantiscono un’esecuzione
+conforme alle prescrizioni. Dette istituzioni, aziende e organizzazioni
+rendono conto delle verifiche all’Ufficio federale.24
 Art. 16
 Norme sulla
 circolazione
 
-1 La circolazione filoviaria sulla strada pubblica è disciplinata dalle di-
+1 La circolazione filoviaria sulla strada pubblica è disciplinata dalle
 
-sposizioni della legislazione sulla circolazione degli autoveicoli.
+disposizioni della legislazione sulla circolazione degli autoveicoli.
 2 L’Ufficio federale può fissare, nei limiti prescritti dalla legislazione
+
 sulla circolazione degli autoveicoli, velocità massime in rapporto col
 tipo di costruzione dei veicoli o giustificate da altre condizioni speciali.
 
+24
+
 6
+
+Introdotto dal n. II 6 dell'all. all'O del 23 feb. 2005 concernente i veicoli
+della Confederazione e i loro conducenti (RS 514.31).
 
 Ordinanza d’esecuzione
 
@@ -407,21 +426,24 @@ Ordinanza d’esecuzione
 
 c. Conducenti di filobus
 Art. 17
-Licenza di condurre
+Licenza di
+condurre
 
 1 Con riserva delle disposizioni della presente ordinanza, sono appli-
 
 cabili le disposizioni della legislazione sulla circolazione degli autoveicoli concernenti la licenza di condurre.
 2 La licenza d’allievo conducente di filobus è rilasciata per le corse di
+
 tirocinio previste nell’articolo 18.
 3 La licenza di condurre per filobus costituisce una categoria partico-
 
 lare di licenza di condurre. Può essere rilasciata soltanto a conducenti
-che hanno compiuto l’età di 21 anni, che adempiono le condizioni mediche minime richieste per la guida degli autoveicoli pesanti adibiti al
-trasporto di persone.24 Il richiedente deve presentare l’attestato di un
+che hanno compiuto l’età di 21 anni, che adempiono le condizioni
+mediche minime richieste per la guida degli autoveicoli pesanti adibiti
+al trasporto di persone.25 Il richiedente deve presentare l’attestato di un
 medico riconosciuto dalle autorità cantonali, come pure un certificato
 di buona condotta e un estratto del casellario giudiziale.
-Art. 1825
+Art. 1826
 Formazione dei
 conducenti
 
@@ -433,10 +455,11 @@ sesso della concessione.
 della circolazione, il meccanismo dei veicoli, la disposizione e il funzionamento degli impianti elettrici, come pure sulle caratteristiche tecniche dell’esercizio.
 3 La formazione pratica dei candidati che non sono in possesso di una
 
-licenza di condurre automobili pesanti s’inizia con la guida di un autocarro pesante. In seguito, sotto il controllo del perito cantonale delle
-automobili, il candidato sosterrà la prima parte del suo esame di guida
-(art. 19 cpv. 4). I candidati riconosciuti idonei proseguono il tirocinio
-di guida su fiIobus.
+licenza di condurre automobili pesanti s’inizia con la guida di un
+autocarro pesante. In seguito, sotto il controllo del perito cantonale
+delle automobili, il candidato sosterrà la prima parte del suo esame di
+guida (art. 19 cpv. 4). I candidati riconosciuti idonei proseguono il
+tirocinio di guida su fiIobus.
 4 I titolari di licenze di condurre automobili pesanti possono iniziare
 
 direttamente su un filobus il tirocinio di guida.
@@ -450,11 +473,13 @@ filobus.
 
 dall’Ufficio federale, d’intesa con l’autorità cantonale competente in
 materia di circolazione stradale. I candidati alla licenza di condurre
-sono ammessi all’esame finale soltanto se, tenuto conto del tirocinio,
-24
 25
 
-Nuovo testo dei due primi per. giusta l’art. 152 n. 2 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RS 741.51).
+26
+
+Nuovo testo dei due primi per. giusta l’art. 152 n. 2 dell’O del 27 ott. 1976
+sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977
+(RS 741.51).
 Nuovo testo giusta il n. I del DCF del 15 ott. 1957 (RU 1957 865).
 
 7
@@ -463,18 +488,20 @@ Nuovo testo giusta il n. I del DCF del 15 ott. 1957 (RU 1957 865).
 
 Imprese filoviarie
 
+sono ammessi all’esame finale soltanto se, tenuto conto del tirocinio,
 abbiano condotto un filobus o una automobile pesante e un filobus
 durante almeno 60 ore.
 7 Le corse di tirocinio su filobus sono permesse soltanto se l’allievo è
-accompagnato da una persona in possesso di licenza di condurre siffatti veicoli.
 
+accompagnato da una persona in possesso di licenza di condurre siffatti veicoli.
 Art. 19
-Esame dei conducenti
+Esame dei
+conducenti
 
 1 Per l’ammissione all’esame di guida dopo il tirocinio menzionato
+
 nell’articolo 18 capoversi 4 e 5, o per la seconda parte dell’esame
 menzionato nell’articolo 18 capoverso 3, l’impresa deve presentare:
-
 a.
 
 un attestato comprovante che il candidato ha compiuto il tirocinio prescritto dall’articolo 18;
@@ -484,37 +511,40 @@ b.
 un rapporto d’esame comprovante che il candidato possiede
 profonde conoscenze sul meccanismo dei veicoli e che è sufficientemente familiarizzato con i particolari degli impianti elettrici.
 
-2 L’esame dei conducenti è eseguito dai periti cantonali degli autoveicoli conformemente alle prescrizioni della presente ordinanza.
-3 Il
+2 L’esame dei conducenti è eseguito dai periti cantonali degli autovei-
 
-candidato deve dimostrare di conoscere le norme sulla circolazione, come pure il funzionamento dei dispositivi di guida e di frenatura dei filobus. Esso deve fornire la prova di possedere la padronanza
+coli conformemente alle prescrizioni della presente ordinanza.
+3 Il candidato deve dimostrare di conoscere le norme sulla circola-
+
+zione, come pure il funzionamento dei dispositivi di guida e di frenatura dei filobus. Esso deve fornire la prova di possedere la padronanza
 del veicolo in qualsiasi situazione e di saper condurre senza intralciare
 o mettere in pericolo la sicurezza della circolazione.
-
 4 Se l’esame di guida è eseguito in due riprese, la prima parte concerne
+
 la conoscenza delle norme sulla circolazione e l’idoneità a condurre un
 autocarro pesante; la seconda parte concerne la guida di un filobus
 nelle condizioni previste nel capoverso 3.
-
-Art. 2026
+Art. 2027
 
 d. Esercizio
-Art. 2127
+Art. 2128
 Disposizioni
 applicabili
 
-26
 27
+28
 
 8
 
-Le imprese filoviarie devono essere esercitate conformemente alle disposizioni della concessione e alle prescrizioni della legislazione ferroviaria e della legislazione sugli impianti elettrici.
+Le imprese filoviarie devono essere esercitate conformemente alle
+disposizioni della concessione e alle prescrizioni della legislazione
+ferroviaria e della legislazione sugli impianti elettrici.
 
 Abrogato dall’art. 153 lett. m dell’O del 27 ott. 1976 sull’ammissione alla circolazione di
 persone e veicoli (RS 741.51).
-Nuovo testo giusta il n. II 4 dell'O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
-703).
+Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 
 Ordinanza d’esecuzione
 
@@ -530,14 +560,18 @@ all’Ufficio federale per approvazione. Lo stesso dicasi delle istruzioni
 concernenti il servizio e la manutenzione degli impianti elettrici.
 Art. 23
 
-Apertura dell’esercizio
+Apertura
+dell’esercizio
 
 1 L’apertura dell’esercizio può aver luogo solo con l’autorizzazione
-dell’Ufficio federale . Essa sarà sempre subordinata alla prova
+
+dell’Ufficio federale. Essa sarà sempre subordinata alla prova
 dell’esistenza dell’assicurazione di responsabilità civile prescritta
-dall’articolo 16 della legge federale del 29 marzo 195028 sulle imprese
+dall’articolo 16 della legge federale del 29 marzo 1950 sulle imprese
 filoviarie.
-2 Prima di autorizzare l’apertura dell’esercizio, l’Ufficio federale procede a un’ispezione delle costruzioni, degli impianti e dei veicoli, alla
+2 Prima di autorizzare l’apertura dell’esercizio, l’Ufficio federale pro-
+
+cede a un’ispezione delle costruzioni, degli impianti e dei veicoli, alla
 quale sono convocate le autorità federali e cantonali interessate.
 
 D.29 ...
@@ -553,22 +587,21 @@ Art. 26
 Disposizioni
 transitorie
 
-28
 29
 30
 31
 32
 
 1 La presente ordinanza è applicabile anche alle imprese filoviarie la
+
 cui concessione è anteriore alla data della sua entrata in vigore.
 
-RS 744.21
 Abrogata dal n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 Introdotto dall’art. 52 lett. c dell’O del 1° lug. 1987 sugli emolumenti all’UFT
 [RU 1987 1052].
-Nuovo testo giusta il n. 6 dell'all. dell'O del 25 nov. 1998 sugli emolumenti all'UFT, in
-vigore dal 1° gen. 1999 (RS 742.102).
+Nuovo testo giusta il n. 6 dell’all. dell’O del 25 nov. 1998 sugli emolumenti all’UFT,
+in vigore dal 1° gen. 1999 (RS 742.102).
 RS 742.102
 
 9
@@ -577,11 +610,16 @@ RS 742.102
 
 Imprese filoviarie
 
-2 Entro un anno dall’entrata in vigore della presente ordinanza, le imprese in possesso della concessione devono comunicare i numeri dei
+2 Entro
+
+un anno dall’entrata in vigore della presente ordinanza, le
+imprese in possesso della concessione devono comunicare i numeri dei
 loro veicoli all’Ufficio federale.
+
 3 Le autorizzazioni di messa in circolazione dei veicoli e le licenze di
 
-condurre per vetture filoviarie anteriori all’entrata in vigore della presente ordinanza continuano a essere valide. Le licenze di condurre devono essere uniformate alle nuove prescrizioni il più presto possibile.
+condurre per vetture filoviarie anteriori all’entrata in vigore della presente ordinanza continuano a essere valide. Le licenze di condurre
+devono essere uniformate alle nuove prescrizioni il più presto possibile.
 Art. 27
 Entrata in vigore
 
