@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/66"
 title: "Organisationsverordnung vom 13. Dezember 1999 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20010101-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verteidigung, Bevölkerungsschutz und Sport
 172.214.1
 
 (OV-VBS)
-vom 13. Dezember 1999 (Stand am 23. Januar 2001)
+vom 13. Dezember 1999 (Stand am 7. Mai 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 41 Absatz 1, 43 Absätze 2 und 4 und 47 Absatz 2 des
@@ -89,8 +89,7 @@ Fragen mit ausländischen Staaten und internationalen Organisationen.
 
 c.
 
-Es kooperiert, in Zusammenarbeit mit dem Eidgenössischen Justiz- und
-Polizeidepartement und dem Eidgenössischen Finanzdepartement, in Fragen
+Es kooperiert, in Zusammenarbeit mit dem Eidgenössischen Justiz- und Polizeidepartement und dem Eidgenössischen Finanzdepartement, in Fragen
 der inneren Sicherheit mit den Kantonen und Gemeinden.
 
 Art. 3
@@ -144,8 +143,7 @@ Organisationsverordnung - VBS
 
 f.
 
-Es koordiniert das Bibliotheks-, Dokumentations- und Archivwesen im
-Departement und in der Armee.
+Es koordiniert das Bibliotheks-, Dokumentations- und Archivwesen im Departement und in der Armee.
 
 g.
 
@@ -229,8 +227,7 @@ Er stellt die Glaubwürdigkeit der Armee gegen innen und aussen sicher.
 
 c.
 
-Er stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige
-Anforderungen sicher.
+Er stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige Anforderungen sicher.
 
 2 Zur Verfolgung dieser Ziele nimmt der Generalstab folgende Funktionen wahr:
 
@@ -264,24 +261,24 @@ Dem Generalsstab sind mit folgenden Funktionen und Zuständigkeiten unterstellt:
 a.
 
 die Untergruppe Personelles der Armee:
-1. Sie bewirtschaftet die personellen Ressourcen der Armee und ist verantwortlich für die Führung des Gesamtprozesses von der Aushebung
-der einzelnen Militärdienstpflichtigen bis zu ihrer Entlassung aus der
-Armee.
+1.6 Sie bewirtschaftet die personellen Ressourcen der Armee und ist verantwortlich für die Führung des Gesamtprozesses von der Rekrutierung
+der Stellungspflichtigen und der Personen, die sich freiwillig zum Militärdienst melden, bis zu ihrer Entlassung aus der Armee.
 2. Sie ist zuständig für Entscheide über Ausschlüsse von der Militärdienstleistung und Wiederzulassungen nach den Artikeln 21–23 MG.
 3. Sie ist zuständig für die Ausübung der Disziplinarstrafgewalt bei eidgenössischen Truppen nach Artikel 195 Absatz 2 MStG.
 
-b.6 Der Militärische Nachrichtendienst:
+b.7 Der Militärische Nachrichtendienst:
 Er stellt den Nachrichtendienst auf operativer und taktischer Stufe sicher.
 c.
 
 6
+7
 
 4
 
 die Untergruppe Operationen:
-Sie plant die Einsätze der Armee, stellt die operative Führung und die
-Bereitschaft der Armee sicher.
-
+Sie plant die Einsätze der Armee, stellt die operative Führung und die Bereitschaft der Armee sicher.
+Fassung gemäss Anhang 2 Ziff. 1 der V vom 10. April 2002 über die Rekrutierung
+(SR 511.11).
 Fassung gemäss Art. 12 Abs. 1 der Nachrichtendienstverordnung vom 4. Dez.
 (SR 510.291).
 
@@ -332,8 +329,7 @@ Ziele und Funktionen
 
 a.
 
-Es sorgt zusammen mit den Armeekorps und der Luftwaffe für eine einheitliche und auftragsbezogene Ausbildung in der Gruppe Heer und in der
-Armee.
+Es sorgt zusammen mit den Armeekorps und der Luftwaffe für eine einheitliche und auftragsbezogene Ausbildung in der Gruppe Heer und in der Armee.
 
 b.
 
@@ -441,7 +437,7 @@ Art. 11
 Unterstellte Verwaltungseinheiten und ihre Funktionen
 
 Der Luftwaffe sind mit folgenden Funktionen unterstellt:
-a.7 Die Untergruppe Operationen der Luftwaffe:
+a.8 Die Untergruppe Operationen der Luftwaffe:
 Sie gewährleistet die Bereitschaft und den Einsatz der Luftwaffe und stellt
 hierzu den Nachrichtendienst sicher.
 b.
@@ -467,13 +463,11 @@ lichen Grundsätzen orientierte, zeitgerechte Versorgung der Armee mit Armeemate
 
 a.
 
-Sie beschafft das Armeematerial und die militärischen Verteidigungs-,
-Betriebs- und Ausbildungsbauten.
+Sie beschafft das Armeematerial und die militärischen Verteidigungs-, Betriebs- und Ausbildungsbauten.
 
 b.
 
-Sie erlässt technische und betriebswirtschaftliche Vorgaben für die Bewirtschaftung des Armeematerials und der militärischen Verteidigungs-,
-Betriebs- und Ausbildungsbauten.
+Sie erlässt technische und betriebswirtschaftliche Vorgaben für die Bewirtschaftung des Armeematerials und der militärischen Verteidigungs-, Betriebs- und Ausbildungsbauten.
 
 c.
 
@@ -486,7 +480,7 @@ Unterstellte Verwaltungseinheiten und ihre Funktionen
 
 Der Gruppe Rüstung sind mit folgenden Funktionen unterstellt:
 
-7
+8
 
 Fassung gemäss Art. 12 Abs. 1 der Nachrichtendienstverordnung vom 4. Dez. 2000
 (SR 510.291).
@@ -630,16 +624,16 @@ Aufhebung und Änderung bisherigen Rechts
 
 1 Es werden aufgehoben:
 
-8
 9
+10
 
 a.
 
-die Militärorganisationsverordnung vom 18. Oktober 19958 (MOV);
+die Militärorganisationsverordnung vom 18. Oktober 19959 (MOV);
 
 b.
 
-die Militärorganisationsverordnung-VBS vom 27. Oktober 19959 (MOVVBS);
+die Militärorganisationsverordnung-VBS vom 27. Oktober 199510 (MOVVBS);
 
 [AS 1995 5275, 1999 1167 Anhang Ziff. 4]
 [AS 1995 5293]
@@ -652,44 +646,30 @@ Bundeskanzlei und eidgenössische Departemente
 
 c.
 
-die Verordnung vom 24. Oktober 199010 über das Bundesamt für Rüstungsbetriebe;
+die Verordnung vom 24. Oktober 199011 über das Bundesamt für Rüstungsbetriebe;
 
 d.
 
-der Bundesratsbeschluss
-Militäramtsblatt;
+der Bundesratsbeschluss vom 3. März 195012 betreffend das Militäramtsblatt;
 
 e.
 
-die Verordnung vom 25. November 199112 über die Umbenennung der
-«Direktion der Eidgenössischen Militärverwaltung» in «Generalsekretariat»
-des EMD;
+die Verordnung vom 25. November 199113 über die Umbenennung der «Direktion der Eidgenössischen Militärverwaltung» in «Generalsekretariat» des
+EMD;
 
 f.
 
-die Verordnung vom 10. Mai 197213 über die Obliegenheiten der Eidgenössischen Landestopographie;
+die Verordnung vom 10. Mai 197214 über die Obliegenheiten der Eidgenössischen Landestopographie;
 
 g.
 
-die Verordnung des EDI vom 11. Januar 198914 über Organisation und Aufgaben der Eidgenössischen Sportschule Magglingen;
+die Verordnung des EDI vom 11. Januar 198915 über Organisation und Aufgaben der Eidgenössischen Sportschule Magglingen;
 
 h.
 
-die Verordnung vom 19. Dezember 199715 über die Unterstellung der Zentralstelle für Gesamtverteidigung und der Nationalen Alarmzentrale.
+die Verordnung vom 19. Dezember 199716 über die Unterstellung der Zentralstelle für Gesamtverteidigung und der Nationalen Alarmzentrale.
 
-vom
-
-3.
-
-März
-
-195011
-
-betreffend
-
-das
-
-2 Die Aufgabenverordnung vom 9. Mai 197916 wird wie folgt geändert:
+2 Die Aufgabenverordnung vom 9. Mai 197917 wird wie folgt geändert:
 
 Art. 8 und 9
 Aufgehoben
@@ -702,13 +682,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-10
 11
 12
 13
 14
 15
 16
+17
 
 10
 
@@ -718,16 +698,19 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 [AS 1972 789, 1991 920 Art. 3]
 [AS 1989 196, 1996 3116, 1998 1503]
 [AS 1998 668]
-SR 172.010.15.
+[AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
+Art. 31 Abs. 2, 1994 1080, 1995 2770 Art. 16, 1998 650, 1999 909 2179 Art. 17 Abs. 2,
+2000 243 Anhang Ziff. 3 291 Anhang Ziff. II 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1.
+AS 2001 267 Art. 32 Bst. a]
 
 Organisationsverordnung - VBS
 
 172.214.1
 
 Beilage
-...17
+...18
 
-17
+18
 
 Text eingefügt in der RVOV.
 
