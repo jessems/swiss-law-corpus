@@ -4,8 +4,8 @@ sr: "142.315"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425"
 title: "Ordinanza del 18 novembre 1992 concernente il sistema AUPER automatizzato di registrazione delle persone (Ordinanza AUPER)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2425_2425_2425-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2425_2425_2425-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di registrazione delle persone
 142.315
 
 (Ordinanza AUPER)
-del 18 novembre 1992 (Stato 16 dicembre 2003)
+del 18 novembre 1992 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 54 capoverso 1 della legge federale del 29 settembre 19521
@@ -78,23 +78,18 @@ b.
 
 l’Ufficio federale di polizia;
 
-c.
-
-l’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione7;
-
+c.7 l’Ufficio federale della migrazione;
 d.
-
-il Servizio dei ricorsi del Dipartimento federale di giustizia e polizia (DFGP).
-
 Art. 4
 
+il Servizio dei ricorsi del Dipartimento federale di giustizia e polizia (DFGP).
 Responsabilità
 
 1 Il Dipartimento federale di giustizia e polizia (Dipartimento) assume la responsa-
 
 bilità del sistema AUPER. Esso coordina le proprie attività con quelle delle autorità
-partecipanti dell’AUPER. Rilascia all’utente le necessarie autorizzazioni per l’uso del
-sistema e controlla il rispetto della presente ordinanza. Dopo aver udito i servizi
+partecipanti dell’AUPER. Rilascia all’utente le necessarie autorizzazioni per l’uso
+del sistema e controlla il rispetto della presente ordinanza. Dopo aver udito i servizi
 partecipanti rilascia le direttive necessarie.
 2 Le autorità partecipanti assumono nel loro ambito la responsabilità del trattamento
 
@@ -118,7 +113,6 @@ Contenuto della banca dei dati personali AUPER10
 
 6
 7
-
 8
 9
 10
@@ -137,10 +131,10 @@ nomi delle ditte e organizzazioni;
 c.
 
 designazione dei fascicoli, designazione della pratica, numero personale;
+
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2937).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. 6 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
 Abrogato dal n. I dell’O del 23 nov. 1994 (RU 1994 2880).
 Nuovo testo giusta l’all. 3 dell’O 3 dell’11 ago. 1999 sull’asilo, in vigore dal 1° ott. 1999
 (RS 142.314).
@@ -217,7 +211,8 @@ documenti di viaggio e d’identità nonché documenti di polizia degli stranier
 
 u.13
 
-rinvii standardizzati ad altre persone, ditte, organizzazioni e fascicoli con relazioni rilevanti per materia, che figurano nell’AUPER.
+rinvii standardizzati ad altre persone, ditte, organizzazioni e fascicoli con
+relazioni rilevanti per materia, che figurano nell’AUPER.
 
 2 Nei limiti del diritto d’accesso (art. 8), l’utente dispone dei campi di dati necessari
 
@@ -340,33 +335,33 @@ Diritto al trattamento
 
 1 Non è permesso trattare dati memorizzati nell’AUPER per uno scopo diverso da
 
-quello che giustifica il diritto all’accesso. Sono fatte salve le disposizioni dell’articolo
-9 capoverso 1.
+quello che giustifica il diritto all’accesso. Sono fatte salve le disposizioni dell’articolo 9 capoverso 1.
 2 L’Ufficio federale di giustizia e il Servizio dei ricorsi del DFGP hanno accesso ai
 
 dati risultanti dagli ambiti delle pratiche sull’assistenza degli Svizzeri all’estero e
 sull’assistenza giudiziaria internazionale.
-3 L’Ufficio federale di polizia e il Servizio dei ricorsi del DFGP hanno accesso ai dati
+3 L’Ufficio federale di polizia e il Servizio dei ricorsi del DFGP hanno accesso ai
 
-risultanti dall’ambito delle pratiche di polizia.
-4 L’Ufficio
+dati risultanti dall’ambito delle pratiche di polizia.
+4 L’Ufficio federale della migrazione e il Servizio dei ricorsi del DFGP hanno acces-
 
-federale dell’immigrazione, dell’integrazione e dell’emigrazione e il
-Servizio dei ricorsi del DFGP hanno accesso ai dati risultanti dall’ambito delle pratiche sulla cittadinanza.
+so ai dati risultanti dall’ambito delle pratiche sulla cittadinanza.19
+5 Le disposizioni del capoverso 1 secondo periodo si applicano per analogia alle
 
-5 Le disposizioni del capoverso 1 secondo periodo si applicano per analogia alle unità
-
-organizzative dell’Ufficio federale di giustizia e dell’Ufficio federale di polizia.
+unità organizzative dell’Ufficio federale di giustizia e dell’Ufficio federale di polizia.
 6 Nell’allegato 1 è fissata in dettaglio la portata dell’accesso e del diritto a trattare i
 
 dati (interrogare e trattare).
 
 17
 18
+19
 
 Abrogata dall’all. 3 dell’O 3 dell’11 ago. 1999 (RS 142.314). Nuovo testo giusta il n. I
 dell’O del 4 dic. 2000 (RU 2000 2937).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2937).
+Nuovo testo giusta il n.6 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
 
 5
 
@@ -383,9 +378,9 @@ Comunicazione dei dati nel caso singolo
 
 dall’AUPER a altre autorità della Confederazione, dei Cantoni e dei Comuni, ove tali
 dati siano indispensabili per l’adempimento dei compiti legali dei destinatari.
-2 ...19
+2 ...20
 
-Art. 1020
+Art. 1021
 
 Sezione 4: Protezione e sicurezza dei dati
 Art. 11
@@ -394,11 +389,10 @@ Diritti degli interessati
 
 1 I diritti degli interessati, segnatamente il diritto all’informazione, alla rettifica e alla
 
-cancellazione sono retti dalle disposizioni della legge sulla protezione dei dati21 e
-dalla legge del 20 dicembre 196822 sulla procedura amministrativa.
+cancellazione sono retti dalle disposizioni della legge sulla protezione dei dati22 e
+dalla legge del 20 dicembre 196823 sulla procedura amministrativa.
 2 I dati inesatti devono essere cancellati d’ufficio.
 3 Se una persona interessata intende far valere diritti, deve comprovare la propria
-
 identità e presentare istanza scritta alla competente autorità partecipante.
 4 Se l’istanza è diretta a una o più autorità partecipanti, è competente il Dipartimento.
 
@@ -411,28 +405,28 @@ Sicurezza dei dati
 
 d’ordine organizzativo e tecnico contro la perdita, la falsificazione, la distruzione e il
 trattamento non autorizzato dei dati. Il Dipartimento emana, in collaborazione con
-l’Organo strategia informatica della Confederazione, le istruzioni concernenti le
-esigenze poste alla sicurezza dei dati e ne cura il coordinamento.23
-2 L’accesso all’AUPER è assicurato con profili individuali d’utente e parole chiave.24
+l’Organo strategia informatica della Confederazione, le istruzioni concernenti le esigenze poste alla sicurezza dei dati e ne cura il coordinamento.24
+2 L’accesso all’AUPER è assicurato con profili individuali d’utente e parole chia-
+
+ve.25
 3 In caso di trasporto o di trasmissione di dati personali occorre assicurarsi che questi
 
 non siano letti, copiati, modificati o cancellati in modo non autorizzato.
-
-19
 20
 21
-
 22
+
 23
 24
+25
 
 6
 
 Abrogato dall’all. 3 dell’O 3 dell’11 ago. 1999 sull’asilo (RS 142.314).
 Abrogato dall’all. 3 dell’O 3 dell’11 ago. 1999 sull’asilo (RS 142.314).
 Fino al 1° lug. 1993 le direttive del 16 mar. 1981 concernenti l’elaborazione dei dati
-personali nell’Amministrazione federale, FF 1981 I 1229, in seguito la LF del 19 giu. 1992
-sulla protezione dei dati, RS 235.1.
+personali nell’Amministrazione federale, FF 1981 I 1229, in seguito la LF del
+19 giu. 1992 sulla protezione dei dati, RS 235.1.
 RS 172.021
 Nuovo testo del per. giusta il n. II 2 dell’all. dell’O del 23 feb. 2000 sull’informatica
 nell’Amministrazione federale, in vigore dal 1° apr. 2000 [RU 2000 1227].
@@ -447,9 +441,9 @@ Sistema AUPER automatizzato di registrazione delle persone
 
 stazioni dei dati e si assicurano che persone non autorizzate non abbiano accesso ai
 locali di lavoro.
-5 I dati e programmi dell’AUPER devono poter essere ristabiliti dopo la distruzione, il
+5 I dati e programmi dell’AUPER devono poter essere ristabiliti dopo la distruzione,
 
-furto o la perdita.
+il furto o la perdita.
 Art. 13
 
 Archiviazione e cancellazione
@@ -468,29 +462,30 @@ Principio
 
 1 Il trattamento dei dati personali memorizzati nell’AUPER per scopi statistici o di
 
-pianificazione è retto dalle disposizioni sulla protezione dei dati25.
+pianificazione è retto dalle disposizioni sulla protezione dei dati26.
 2 Per il controllo interno e la pianificazione delle pratiche è permesso trattare dati
+
 personali non resi anonimi. Questi devono essere distrutti dopo l’uso.
 3 I dati necessari per scopi statistici e che sono pubblicati devono essere trattati in
 
 modo che non sia possibile risalire alle persone interessate.
-Art. 15 a 1726
-Art. 1827
+Art. 15 a 1727
+Art. 1828
 
 Entrata in vigore
 
-1 La presente ordinanza entra in vigore il 1° gennaio 1993 ed è valida fino al 31
+1 La presente ordinanza entra in vigore il 1° gennaio 1993 ed è valida fino al 31 di-
 
-dicembre 2000.
-2 La sua validità è prorogata fino al 31 dicembre 2003.28
-3 La sua validità è prorogata fino al 31 dicembre 2005.29
-
-25
+cembre 2000.
+2 La sua validità è prorogata fino al 31 dicembre 2003.29
+3 La sua validità è prorogata fino al 31 dicembre 2005.30
 
 26
+
 27
 28
 29
+30
 
 Fino al 1° lug. 1993 le direttive del 16 mar. 1981 concernenti l’elaborazione dei dati
 personali nell’Amministrazione federale, FF 1981 I 1229, in seguito la LF del
@@ -507,7 +502,7 @@ Introdotto dal n. I dell’O del 12 nov. 2003, in vigore dal 1° gen. 2004 (RU 2
 
 Cittadinanza. Domicilio. Dimora
 
-Allegato 130
+Allegato 131
 
 Legenda
 Livelli d’accesso
@@ -541,7 +536,7 @@ Assistenza giudiziaria internazionale, estradizioni
 
 Assistenza agli Svizzeri all’estero
 
-Bundesamt für Polizei:
+Ufficio federale di polizia:
 – I
 
 Servizio d’identificazione, Interpol, Polizia criminale federale
@@ -551,20 +546,23 @@ Servizio d’identificazione, Interpol, Polizia criminale federale
 Documenti e ricerche di persone scomparse, gestione dei
 fascicoli nonché ricerche/RIPOL
 
+UFM (Cit)
+
+Ufficio federale della migrazione (Sezione della cittadinanza)32
+
 SR
 
 Servizio dei ricorsi DFGP
 
-IMES (Cit)
-
-Ufficio federale dell’immigrazione, dell’integrazione e
-dell’emigrazione (Sezione della cittadinanza)
-
-30
+31
+32
 
 8
 
 Nuovo testo giusta il n. II dell’O del 4 dic. 2000 (RU 2000 2937).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
+tenuto conto in tutto il presente testo.
 
 142.315
 
@@ -595,7 +593,7 @@ II
 
 SR
 
-IMES
+UFM
 /
 Cit
 
@@ -827,6 +825,10 @@ Data di entrata e di uscita
 Indirizzo in Svizzera e all’estero
 Rinvii standardizzati
 
+Art. 7 lett. c
+Stato attuale delle singole pratiche
+Ordini/Provvedimenti presi
+
 B
 B
 B
@@ -837,6 +839,12 @@ B
 A
 A
 A
+
+A
+A
+
+B
+B
 
 9
 
@@ -861,17 +869,13 @@ I
 
 SR
 
-IMES
+UFM
 /
 Cit
 
 A
 A
-A
-A
 
-B
-B
 B
 B
 
@@ -883,9 +887,6 @@ IV
 
 II
 
-Art. 7 lett. c
-Stato attuale delle singole pratiche
-Ordini/Provvedimenti presi
 Nome e indirizzo degli interessati
 Controllo del disbrigo
 Art. 7 lett. d
@@ -962,6 +963,8 @@ Controllo del disbrigo
 Controllo dei termini
 Date d’esecuzione
 Regioni di ricerca
+Autorità e persone interessate
+richiedenti assistenza giudiziaria
 
 10
 
@@ -999,58 +1002,25 @@ A
 A
 A
 
-142.315
-
-Sistema AUPER automatizzato di registrazione delle persone
-
-Campo dei dati AUPER
-
-Autorità e persone interessate
-richiedenti assistenza giudiziaria
-
-Ufficio federale di giustizia
-
-Ufficio
-federale
-di polizia
-
-Autorità
-partecipanti
-
-I
-
-I
-
-II
-
-SR
+B
 
 B
 
 A
 
-II
+Sistema AUPER automatizzato di registrazione delle persone
 
-B
+142.315
+Allegato 233
 
-III
+33
 
-IV
-
-IMES
-/
-Cit
+Abrogato dall’all. 3 dell’O 3 dell’11 ago. 1999 sull’asilo (RS 142.314).
 
 11
 
 142.315
 
-Cittadinanza. Domicilio. Dimora
-
-Allegato 231
-
-31
-
 12
 
-Abrogato dall’all. 3 dell’O 3 dell’11 ago. 1999 sull’asilo (RS 142.314).
+Cittadinanza. Domicilio. Dimora
