@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer)"
 short: "LATer"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20020101-it-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20040201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti e i dispositivi medici
 812.21
 
 (Legge sugli agenti terapeutici, LATer)
-del 15 dicembre 2000 (Stato 27 novembre 2001)
+del 15 dicembre 2000 (Stato 20 gennaio 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 118 capoverso 2 della Costituzione federale1;
@@ -49,8 +49,8 @@ contribuire a offrire in tutto il Paese un approvvigionamento sicuro e ordinato 
 specializzata.
 
 3 Nell’esecuzione della presente legge, in particolare nell’emanazione di ordinanze e
-
 nell’applicazione nei singoli casi, si bada che:
+
 a.
 
 siano garantite l’efficienza e l’indipendenza del controllo svizzero degli
@@ -75,7 +75,6 @@ FF 1999 2959
 1
 
 812.21
-
 Art. 2
 
 Sostanze terapeutiche
@@ -91,12 +90,14 @@ particolare alla loro fabbricazione e immissione in commercio;
 
 b.
 
-agli stupefacenti ai sensi della legge federale del 3 ottobre 19513 sugli stupefacenti, per quanto siano utilizzati come agenti terapeutici;
+agli stupefacenti ai sensi della legge federale del 3 ottobre 19513 sugli
+stupefacenti (LStup), per quanto siano utilizzati come agenti terapeutici;
 
 c.
 
 ai metodi terapeutici quali la terapia genica, per quanto in relazione diretta
-con agenti terapeutici. Il Consiglio federale può emanare disposizioni speciali in merito.
+con agenti terapeutici. Il Consiglio federale può emanare disposizioni
+speciali in merito.
 
 2 Il Consiglio federale può escludere del tutto o in parte dal campo d’applicazione
 
@@ -115,7 +116,7 @@ Definizioni
 1 Ai sensi della presente legge si intende per:
 
 3
-*
+4
 
 2
 
@@ -139,7 +140,7 @@ controlli di qualità e la liberazione di partite;
 
 d.
 
-immissione in commercio: lo smercio e la dispensazione* di agenti terapeutici;
+immissione in commercio: lo smercio e la dispensazione4 di agenti terapeutici;
 
 e.
 
@@ -147,9 +148,7 @@ smercio: la consegna o la cessione, a titolo oneroso o gratuito, di un agente
 terapeutico, ad eccezione della dispensazione;
 
 RS 812.121
-In tutta la legge il termine «somministrazione», risp. il verbo «somministrare» sono stati
-rettificati in «dispensazione», risp. «dispensare» dalla Commissione di redazione
-dell’Assemblea federale (art. 33 LRC - RS 171.11).
+Rettificato dalla Commissione di redazione dell’AF [art. 33 LREC – RU 1974 1051].
 
 Medicamenti e dispositivi medici
 
@@ -187,9 +186,10 @@ b.
 
 aggiunge medicamenti ai foraggi.
 
-2 Il Consiglio federale regola le eccezioni all’obbligo di autorizzazione. Può in par-
+2 Il
 
-ticolare:
+Consiglio federale regola le eccezioni all’obbligo di autorizzazione. Può in
+particolare:
 a.
 
 sottoporre a un’autorizzazione cantonale o all’obbligo di notifica la fabbricazione di medicamenti secondo la formula magistralis, la formula officinalis, una formula propria, la Farmacopea o un altro libro dei medicamenti o
@@ -222,7 +222,6 @@ adempiute.
 3
 
 812.21
-
 Art. 7
 
 Sostanze terapeutiche
@@ -232,7 +231,10 @@ Requisiti in materia di fabbricazione
 1 I medicamenti devono essere fabbricati nel rispetto delle norme riconosciute della
 
 Buona prassi di fabbricazione.
-2 Il Consiglio federale precisa le norme riconosciute della Buona prassi di fabbricazione. A tal fine tiene conto delle direttive e delle norme riconosciute sul piano internazionale.
+2 Il Consiglio federale precisa le norme riconosciute della Buona prassi di fabbrica-
+
+zione. A tal fine tiene conto delle direttive e delle norme riconosciute sul piano
+internazionale.
 
 Sezione 2:
 Principio dell’immissione in commercio e procedura di omologazione
@@ -258,13 +260,15 @@ accordi internazionali relativi al riconoscimento delle omologazioni.
 a.
 
 i medicamenti fabbricati per una determinata persona o un determinato
-gruppo di persone o un determinato animale o un effettivo di animali su prescrizione medica in una farmacia pubblica, in una farmacia ospedaliera o, su
-loro incarico, in un’altra azienda titolare di un’autorizzazione di fabbricazione (formula magistralis);
+gruppo di persone o un determinato animale o un effettivo di animali su
+prescrizione medica in una farmacia pubblica, in una farmacia ospedaliera o,
+su loro incarico, in un’altra azienda titolare di un’autorizzazione di fabbricazione (formula magistralis);
 
 b.
 
 i medicamenti preparati in piccola quantità secondo una monografia speciale
-della Farmacopea, un altro libro dei medicamenti o un altro Formularium riconosciuto dall’Istituto in una farmacia pubblica, in una farmacia ospedaliera, in una drogheria o in un’altra azienda titolare di un’autorizzazione di
+della Farmacopea, un altro libro dei medicamenti o un altro Formularium
+riconosciuto dall’Istituto in una farmacia pubblica, in una farmacia ospedaliera, in una drogheria o in un’altra azienda titolare di un’autorizzazione di
 fabbricazione, e destinati ad essere dispensati alla propria clientela (formula
 officinalis);
 
@@ -275,6 +279,8 @@ una farmacia pubblica, in una farmacia ospedaliera, in una drogheria o in
 un’altra azienda titolare di un’autorizzazione di fabbricazione, nell’ambito
 della competenza di dispensazione della persona responsabile della fabbricazione conformemente all’articolo 25 e destinati ad essere dispensati alla propria clientela. Il detentore della formula può incaricare un’altra azienda titolare di un’autorizzazione di fabbricazione di fabbricare i medicamenti destinati ad essere dispensati alla propria clientela;
 
+Medicamenti e dispositivi medici
+
 d.
 
 i medicamenti per sperimentazioni cliniche;
@@ -282,8 +288,6 @@ i medicamenti per sperimentazioni cliniche;
 e.
 
 i medicamenti non standardizzabili.
-
-Medicamenti e dispositivi medici
 
 812.21
 
@@ -372,17 +376,16 @@ lettera g e emana prescrizioni in merito alla procedura di controllo;
 b.
 
 determina le lingue per la caratterizzazione e l’informazione.
-
-3 L’Istituto precisa i dati e i documenti di cui al capoverso 1. Può prevedere altri dati
-
-e documenti.
 5
 
 812.21
 
-Art. 12
-
 Sostanze terapeutiche
+
+3 L’Istituto precisa i dati e i documenti di cui al capoverso 1. Può prevedere altri dati
+
+e documenti.
+Art. 12
 
 Domanda presentata da un secondo richiedente
 
@@ -429,7 +432,8 @@ i medicamenti della medicina complementare;
 
 c.
 
-i medicamenti fabbricati per le scorte in una farmacia pubblica, una drogheria o in un’altra azienda titolare di un’autorizzazione di fabbricazione, secondo una ricetta di propria formulazione (preparati farmaceutici speciali),
+i medicamenti fabbricati per le scorte in una farmacia pubblica, una drogheria o in un’altra azienda titolare di un’autorizzazione di fabbricazione,
+secondo una ricetta di propria formulazione (preparati farmaceutici speciali),
 conformemente alla Farmacopea, a un altro libro dei medicamenti o un altro
 Formularium riconosciuto dall’Istituto, e dispensati alla propria clientela;
 
@@ -452,15 +456,15 @@ i medicamenti per uso veterinario destinati esclusivamente ad animali non
 allevati ai fini della produzione alimentare.
 
 2 L’Istituto prevede una procedura semplificata d’omologazione per le richieste di
-ulteriore immissione in commercio per un medicamento già omologato in Svizzera e
-importato in parallelo da un Paese che prevede un controllo dei medicamenti equivalente, se:
 
+ulteriore immissione in commercio per un medicamento già omologato in Svizzera e
 6
 
 Medicamenti e dispositivi medici
 
 812.21
 
+importato in parallelo da un Paese che prevede un controllo dei medicamenti equivalente, se:
 a.
 
 detto medicamento corrisponde alle medesime esigenze poste ai medicamenti già omologati in Svizzera, in particolare a quelle in materia di caratterizzazione del prodotto e di informazione sul medicamento di cui all’articolo 11;
@@ -473,8 +477,10 @@ medesime esigenze di sicurezza e di qualità poste al primo richiedente.
 
 3 Il medicamento non può essere omologato secondo il capoverso 2 finché il medi-
 
-camento oggetto di un’omologazione a favore del primo richiedente (preparato originale) è protetto mediante brevetto. Il Consiglio federale disciplina la procedura per
-far valere la protezione mediante brevetto. Sono inoltre fatte salve le norme della legislazione sulla proprietà intellettuale.
+camento oggetto di un’omologazione a favore del primo richiedente (preparato
+originale) è protetto mediante brevetto. Il Consiglio federale disciplina la procedura
+per far valere la protezione mediante brevetto. Sono inoltre fatte salve le norme della
+legislazione sulla proprietà intellettuale.
 Art. 15
 
 Obbligo di notifica
@@ -488,11 +494,16 @@ Decisione d’omologazione
 1 L’Istituto decide l’omologazione se le condizioni d’omologazione sono adempiute.
 
 Può vincolare l’omologazione all’adempimento di oneri e condizioni.
-2 L’omologazione è valida 5 anni. L’Istituto può, durante il periodo di validità, ade-
+2 L’omologazione è valida 5 anni. L’Istituto può, durante il periodo di validità,
 
-guare alle mutate circostanze la decisione d’omologazione o revocarla di propria
+adeguare alle mutate circostanze la decisione d’omologazione o revocarla di propria
 iniziativa o su richiesta.
-3 L’Istituto può, indipendentemente dalla durata di validità dell’omologazione, riesaminare periodicamente e per gruppi i medicamenti omologati, adeguando o revocando all’occorrenza la decisione d’omologazione.
+3 L’Istituto
+
+può, indipendentemente dalla durata di validità dell’omologazione,
+riesaminare periodicamente e per gruppi i medicamenti omologati, adeguando o
+revocando all’occorrenza la decisione d’omologazione.
+
 4 L’omologazione è rinnovata su richiesta se le condizioni permangono adempiute.
 
 Art. 17
@@ -502,8 +513,11 @@ Liberazione ufficiale delle partite
 1 Se la fabbricazione di un medicamento richiede misure speciali, volte in particolare
 
 a garantirne la sicurezza, è necessario ottenere dall’Istituto la liberazione di ogni
-partita, prima dello smercio. Sono fatti salvi gli accordi internazionali relativi al riconoscimento della liberazione delle partite.
-2 L’Istituto determina le categorie di medicamenti sottostanti alla liberazione ufficiale delle partite nonché i requisiti e la procedura.
+partita, prima dello smercio. Sono fatti salvi gli accordi internazionali relativi al
+riconoscimento della liberazione delle partite.
+2 L’Istituto determina le categorie di medicamenti sottostanti alla liberazione uffi-
+
+ciale delle partite nonché i requisiti e la procedura.
 3 Pubblica un elenco dei medicamenti per il cui smercio è richiesta una liberazione
 
 delle partite.
@@ -531,7 +545,8 @@ esporta medicamenti pronti per l’uso allo scopo di smerciarli o di dispensarli
 
 c.
 
-commercia in medicamenti dalla Svizzera, senza che questi tocchino il territorio svizzero.
+commercia in medicamenti dalla Svizzera, senza che questi tocchino il
+territorio svizzero.
 
 2 Il Consiglio federale può prevedere l’obbligo d’autorizzazione anche per l’im-
 
@@ -568,11 +583,12 @@ esiste un adeguato sistema di garanzia della qualità.
 
 2 L’autorizzazione è rilasciata anche se il richiedente è già in possesso di un’auto-
 
-rizzazione di fabbricazione. L’autorizzazione di cui all’articolo 18 capoverso 1 lettere b e c è rilasciata inoltre se il richiedente è già in possesso di un’autorizzazione
+rizzazione di fabbricazione. L’autorizzazione di cui all’articolo 18 capoverso 1
+lettere b e c è rilasciata inoltre se il richiedente è già in possesso di un’autorizzazione
 di importazione o di commercio all’ingrosso.
 3 L’autorità competente verifica, per mezzo di un’ispezione, se le condizioni per il
-
 rilascio dell’autorizzazione sono adempiute.
+
 Art. 20
 
 Disposizioni speciali relative all’importazione
@@ -586,6 +602,8 @@ camenti non omologati, pronti per l’uso, da parte di:
 
 8
 
+Medicamenti e dispositivi medici
+
 a.
 
 persone singole per il consumo proprio;
@@ -593,8 +611,6 @@ persone singole per il consumo proprio;
 b.
 
 operatori sanitari.
-
-Medicamenti e dispositivi medici
 
 812.21
 
@@ -610,8 +626,8 @@ limitare o vietare l’importazione di determinati medicamenti se risulta dalle
 circostanze che essi possono essere destinati a scopi illegali o a un uso abusivo.
 
 4 L’Istituto allestisce un elenco dei medicamenti soggetti a una limitazione o a un
-divieto di importazione.
 
+divieto di importazione.
 Art. 21
 
 Restrizioni all’esportazione e al commercio all’estero
@@ -627,13 +643,16 @@ b.
 dalle circostanze risulta chiaro che essi potrebbero essere destinati a scopi
 illeciti.
 
-2 Il Consiglio federale può prescrivere che l’importazione di medicamenti la cui im-
+2 Il Consiglio federale può prescrivere che l’importazione di medicamenti la cui
 
-missione in commercio non è autorizzata in Svizzera o nel Paese di destinazione sia
-singolarmente vietata dall’Istituto o sottoposta a restrizioni.
-3 L’Istituto allestisce un elenco dei medicamenti soggetti a una restrizione o a un divieto di esportazione.
-4 Può, nel singolo caso, autorizzare deroghe alla restrizione o al divieto di esportazione, segnatamente se l’autorità del Paese destinatario acconsente all’importazione.
+immissione in commercio non è autorizzata in Svizzera o nel Paese di destinazione
+sia singolarmente vietata dall’Istituto o sottoposta a restrizioni.
+3 L’Istituto allestisce un elenco dei medicamenti soggetti a una restrizione o a un
 
+divieto di esportazione.
+4 Può, nel singolo caso, autorizzare deroghe alla restrizione o al divieto di esporta-
+
+zione, segnatamente se l’autorità del Paese destinatario acconsente all’importazione.
 Art. 22
 
 Obblighi di diligenza in occasione dell’esportazione
@@ -642,9 +661,10 @@ Obblighi di diligenza in occasione dell’esportazione
 
 propria iniziativa al destinatario un’adeguata informazione medica e farmaceutica di
 base.
-2 Chi esporta medicamenti da utilizzarsi per sperimentazioni cliniche deve farsi do-
+2 Chi esporta medicamenti da utilizzarsi per sperimentazioni cliniche deve farsi
 
-cumentare che le norme della Buona prassi delle sperimentazioni cliniche sono rispettate.
+documentare che le norme della Buona prassi delle sperimentazioni cliniche sono
+rispettate.
 
 Sezione 4: Smercio, prescrizione e dispensazione
 Art. 23
@@ -654,18 +674,20 @@ Categorie di medicamenti
 1 I medicamenti sono suddivisi in categorie, quelli soggetti a prescrizione medica e
 
 quelli non soggetti a prescrizione medica.
-2 È costituita una categoria di medicamenti in vendita libera. Per questi gli articoli
-24-27 e 30 non sono applicabili.
-3 Il Consiglio federale stabilisce i criteri di classificazione. L’Istituto assegna ogni
-medicamento da esso omologato ad una determinata categoria.
 
 9
 
 812.21
 
-Art. 24
-
 Sostanze terapeutiche
+
+2 È costituita una categoria di medicamenti in vendita libera. Per questi gli articoli
+
+24–27 e 30 non sono applicabili.
+3 Il Consiglio federale stabilisce i criteri di classificazione. L’Istituto assegna ogni
+
+medicamento da esso omologato ad una determinata categoria.
+Art. 24
 
 Dispensazione di medicamenti soggetti a prescrizione medica
 
@@ -687,8 +709,8 @@ di cui alle lettere a e b.
 
 2 I foraggi medicinali soggetti a prescrizione possono, su prescrizione di un veterinario, essere dispensati anche da persone in possesso di un’autorizzazione di fabbricazione per l’aggiunta di medicamenti ai foraggi.
 3 I Cantoni possono autorizzare le persone di cui all’articolo 25 capoverso 1 lettera c
-a utilizzare determinati medicamenti soggetti a prescrizione medica.
 
+a utilizzare determinati medicamenti soggetti a prescrizione medica.
 Art. 25
 
 Dispensazione di medicamenti non soggetti a prescrizione
@@ -716,31 +738,34 @@ specialisti con una formazione corrispondente, sotto il controllo di persone
 di cui alle lettere a e b.
 
 2 Il Consiglio federale determina le categorie professionali che dispongono di una
+
 formazione adeguata ai sensi del capoverso 1 lettera c.
 3 L’Istituto definisce le categorie di medicamenti che possono essere dispensati dalle
+
 persone di cui al capoverso 1 lettere b e c.
 4 I Cantoni possono autorizzare i droghieri titolari del diploma federale a dispensare
 
 tutti i medicamenti non soggetti a prescrizione medica se l’approvvigionamento in
 medicamenti di questo genere non è garantito sull’insieme del territorio cantonale. Il
 Consiglio federale fissa le condizioni.
-5 Fatti salvi i capoversi 2 e 3, i Cantoni possono autorizzare le persone con una for-
+5 Fatti salvi i capoversi 2 e 3, i Cantoni possono autorizzare le persone con una
 
-mazione riconosciuta a livello cantonale a dispensare determinati gruppi di medicamenti, quali i medicamenti della medicina complementare. L’Istituto viene informato al riguardo.
-
-10
+formazione riconosciuta a livello cantonale a dispensare determinati gruppi di medi10
 
 Medicamenti e dispositivi medici
 
-Art. 26
-
 812.21
+
+camenti, quali i medicamenti della medicina complementare. L’Istituto viene informato al riguardo.
+Art. 26
 
 Principio della prescrizione e della dispensazione
 
-1 In occasione della prescrizione e della dispensazione di medicamenti devono es-
+1 In
 
-sere rispettate le norme riconosciute delle scienze mediche e farmaceutiche.
+occasione della prescrizione e della dispensazione di medicamenti devono
+essere rispettate le norme riconosciute delle scienze mediche e farmaceutiche.
+
 2 Un medicamento può essere prescritto soltanto se lo stato di salute del consuma-
 
 tore o del paziente è noto.
@@ -818,7 +843,9 @@ Autorizzazione del commercio al dettaglio di medicamenti
 1 Chi dispensa medicamenti in una farmacia, una drogheria o in un altro negozio di
 
 commercio al dettaglio, necessita di un’autorizzazione cantonale.
-2 I Cantoni disciplinano le condizioni e la procedura per il rilascio dell’autorizzazione per il commercio al dettaglio. Effettuano controlli periodici presso le aziende.
+2 I Cantoni disciplinano le condizioni e la procedura per il rilascio dell’autoriz-
+
+zazione per il commercio al dettaglio. Effettuano controlli periodici presso le aziende.
 
 Sezione 5: Pubblicità e confronti di prezzi
 Art. 31
@@ -837,6 +864,7 @@ b.
 la pubblicità destinata al pubblico per i medicamenti non soggetti a prescrizione medica.
 
 2 Il Consiglio federale disciplina le condizioni alle quali possono essere resi noti i
+
 confronti di prezzi di medicamenti soggetti a prescrizione.
 3 Può, per proteggere la salute e impedire l’inganno, limitare o vietare la pubblicità
 
@@ -862,7 +890,7 @@ per medicamenti che non possono essere immessi in commercio in Svizzera.
 
 2 Non è ammessa la pubblicità destinata al pubblico per medicamenti che:
 
-4
+5
 
 12
 
@@ -873,12 +901,11 @@ possono essere dispensati solo su prescrizione medica;
 b.
 
 contengono stupefacenti o sostanze psicotrope ai sensi della legge federale
-del 3 ottobre 19514 sugli stupefacenti;
+del 3 ottobre 19515 Lstup;
 
 c.
 
-in ragione della propria composizione e indicazione, non possono essere
-utilizzati senza l’intervento di un medico per la diagnosi, la prescrizione o il
+in ragione della propria composizione e indicazione, non possono essere utilizzati senza l’intervento di un medico per la diagnosi, la prescrizione o il
 relativo trattamento;
 
 d.
@@ -899,7 +926,9 @@ Promessa e accettazione di vantaggi pecuniari
 
 dispensazione di medicamenti a persone che prescrivono o dispensano medicamenti
 o a organizzazioni che impiegano tali persone.
-2 Le persone che prescrivono o dispensano medicamenti o le organizzazioni che impiegano tali persone non possono chiedere né accettare vantaggi pecuniari per la
+2 Le persone che prescrivono o dispensano medicamenti o le organizzazioni che
+
+impiegano tali persone non possono chiedere né accettare vantaggi pecuniari per la
 prescrizione o la dispensazione di medicamenti.
 3 Sono ammessi:
 
@@ -910,7 +939,8 @@ farmacia;
 
 b.
 
-gli sconti usuali nel commercio e giustificati economicamente che hanno ripercussioni dirette sul prezzo.
+gli sconti usuali nel commercio e giustificati economicamente che hanno
+ripercussioni dirette sul prezzo.
 
 Sezione 6: Disposizioni speciali per il sangue e i suoi derivati
 Art. 34
@@ -931,13 +961,14 @@ b.
 
 esiste un adeguato sistema di garanzia della qualità.
 
-3 L’Istituto verifica, per mezzo di un’ispezione, se le condizioni per il rilascio del-
+3 L’Istituto
 
-l’autorizzazione sono adempiute.
-4 Le aziende, quali gli ospedali, che si limitano a immagazzinare sangue e suoi deri-
+verifica, per mezzo di un’ispezione, se le condizioni per il rilascio
+dell’autorizzazione sono adempiute.
 
-vati necessitano di un’autorizzazione cantonale d’esercizio. I Cantoni disciplinano le
+4 Le aziende, quali gli ospedali, che si limitano a immagazzinare sangue e suoi derivati necessitano di un’autorizzazione cantonale d’esercizio. I Cantoni disciplinano le
 condizioni e la procedura per il rilascio dell’autorizzazione. Effettuano controlli periodici presso le aziende.
+
 Art. 35
 
 Autorizzazione per l’importazione singola
@@ -952,7 +983,6 @@ persone.
 13
 
 812.21
-
 Art. 36
 
 Sostanze terapeutiche
@@ -973,8 +1003,8 @@ b.
 il cui sangue può trasmettere agenti patogeni.
 
 3 Il Consiglio federale disciplina i requisiti di idoneità alla donazione, la competenza
-
 per stabilire se essi sono adempiuti e i dati da rilevare.
+
 Art. 37
 
 Norme della Buona prassi di fabbricazione nel trattamento
@@ -1000,7 +1030,8 @@ agenti patogeni o di loro indicatori nonché a esami volti a garantire la toller
 
 a.
 
-i test ai quali sottoporre il sangue al fine di rilevare la presenza di agenti patogeni o indicatori di agenti patogeni;
+i test ai quali sottoporre il sangue al fine di rilevare la presenza di agenti
+patogeni o indicatori di agenti patogeni;
 
 b.
 
@@ -1030,7 +1061,8 @@ registrare tutte le operazioni rilevanti per la sicurezza;
 
 b.
 
-tenere dette registrazioni in modo tale da garantire l’identificazione del donatore e del destinatario del sangue.
+tenere dette registrazioni in modo tale da garantire l’identificazione del
+donatore e del destinatario del sangue.
 
 Medicamenti e dispositivi medici
 
@@ -1112,9 +1144,9 @@ Prescrizione e dispensazione
 1 Un medicamento per uso veterinario può essere prescritto o dispensato soltanto se
 
 la persona che lo prescrive conosce l’animale o l’effettivo.
-2 Se il medicamento è destinato a animali da reddito, la persona che lo prescrive de-
+2 Se il medicamento è destinato a animali da reddito, la persona che lo prescrive
 
-ve conoscere anche il loro stato di salute.
+deve conoscere anche il loro stato di salute.
 
 15
 
@@ -1130,7 +1162,7 @@ Art. 43
 
 Obbligo di tenere un registro
 
-Chi importa, esporta, smercia, dispensa o somministra o fa somministrare* a animali
+Chi importa, esporta, smercia, dispensa o somministra o fa somministrare6 a animali
 medicamenti per uso veterinario deve tenere un registro sulle loro entrate e uscite e
 conservare le pezze giustificative.
 Art. 44
@@ -1151,8 +1183,8 @@ colo la salute degli utilizzatori, dei consumatori, dei pazienti o di terzi. Le 
 2 Chi immette in commercio un dispositivo medico deve poter provare che questo
 adempie i requisiti fondamentali.
 3 Il Consiglio federale definisce i requisiti per i dispositivi medici. Determina in
-particolare:
 
+particolare:
 a.
 b.
 c.
@@ -1162,10 +1194,12 @@ le norme per la loro classificazione;
 le lingue per l’informazione relativa al prodotto.
 
 4 L’Istituto indica le norme tecniche atte a concretare i requisiti fondamentali. Per
-quanto possibile indica norme armonizzate sul piano internazionale. Le deroghe devono essere approvate dall’autorità competente5.
-5 Il Consiglio federale disciplina i requisiti applicabili ai dispositivi medici destinati
-a sperimentazioni.
 
+quanto possibile indica norme armonizzate sul piano internazionale. Le deroghe
+devono essere approvate dall’autorità competente7.
+5 Il Consiglio federale disciplina i requisiti applicabili ai dispositivi medici destinati
+
+a sperimentazioni.
 Art. 46
 
 Procedura di valutazione della conformità
@@ -1173,26 +1207,26 @@ Procedura di valutazione della conformità
 1 Chi immette in commercio un dispositivo medico deve poter provare che esso è
 
 stato sottoposto alle necessarie procedure di valutazione della conformità.
+2 Il
 
-*
-5
+Consiglio federale disciplina le procedure di valutazione della conformità.
+Determina segnatamente:
+
+6
+7
 
 16
 
-Rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC –
-RS 171.11).
-Attualmente il Segretariato di Stato dell’economia.
+Rettificato dalla Commissione di redazione dell’AF [art. 33 LREC – RU 1974 1051].
+Attualmente: Segretariato di Stato dell’economia.
 
 Medicamenti e dispositivi medici
 
-812.21
-
-2 Il Consiglio federale disciplina le procedure di valutazione della conformità. De-
-
-termina segnatamente:
 a.
 b.
 c.
+
+812.21
 
 i tipi di procedura;
 i dispositivi medici per i quali è necessario ricorrere a un organo di valutazione della conformità;
@@ -1202,7 +1236,8 @@ i documenti richiesti e la durata della loro conservazione.
 
 a.
 
-una prova o un attestato di conformità per i dispositivi medici fabbricati o rielaborati, utilizzati nell’azienda;
+una prova o un attestato di conformità per i dispositivi medici fabbricati o
+rielaborati, utilizzati nell’azienda;
 
 b.
 
@@ -1240,7 +1275,8 @@ prevedere che essi possano essere dispensati soltanto su prescrizione medica;
 
 b.
 
-definire, per la dispensazione e l’utilizzazione, condizioni relative alle qualifiche professionali e all’azienda, o un obbligo di notifica;
+definire, per la dispensazione e l’utilizzazione, condizioni relative alle
+qualifiche professionali e all’azienda, o un obbligo di notifica;
 
 c.
 
@@ -1261,18 +1297,18 @@ a.
 
 definire, per determinati dispositivi medici o classi di dispositivi medici, le
 modalità della loro manutenzione;
-17
-
-812.21
-
-Sostanze terapeutiche
 
 b.
 
 definire la procedura probatoria relativa all’adempimento dell’obbligo di
 manutenzione e dei requisiti concernenti la manutenzione;
 
+17
+
+812.21
 c.
+
+Sostanze terapeutiche
 
 far dipendere la manutenzione da condizioni concernenti le qualifiche professionali.
 
@@ -1284,8 +1320,8 @@ Importazione e esportazione
 
 e divieti all’importazione e all’esportazione di determinati dispositivi medici.
 2 Se un altro Stato richiede certificati d’esportazione e attestati per dispositivi medici
-da importare, l’Istituto può rilasciare detti documenti agli esportatori.
 
+da importare, l’Istituto può rilasciare detti documenti agli esportatori.
 Art. 51
 
 Pubblicità
@@ -1302,9 +1338,13 @@ Art. 52
 2 Rende partecipi gli ambienti interessati all’elaborazione della Farmacopea, ricor-
 
 rendo in particolare alla consulenza di specialisti nonché gruppi di lavoro.
-3 Partecipa, conformemente agli accordi internazionali, all’elaborazione della Far-
+3 Partecipa,
 
-macopea europea (Pharmacopoea Europaea) e la riprende nell’ordinamento svizzero. Può emanare ulteriori prescrizioni valide per la Svizzera (Pharmacopoea Helvetica).
+conformemente agli accordi internazionali, all’elaborazione della
+Farmacopea europea (Pharmacopoea Europaea) e la riprende nell’ordinamento
+svizzero. Può emanare ulteriori prescrizioni valide per la Svizzera (Pharmacopoea
+Helvetica).
+
 4 La Farmacopea è pubblicata al di fuori della Raccolta ufficiale del diritto federale.
 
 Il Consiglio federale disciplina i dettagli e determina in particolare le lingue per la
@@ -1318,7 +1358,10 @@ Principio
 1 Qualsiasi sperimentazione clinica con agenti terapeutici su persone deve essere
 
 eseguita nel rispetto delle norme della Buona prassi delle sperimentazioni cliniche.
-2 Il Consiglio federale precisa le norme riconosciute della Buona prassi delle sperimentazioni cliniche. Definisce in particolare gli obblighi dello sperimentatore e del
+2 Il Consiglio federale precisa le norme riconosciute della Buona prassi delle speri-
+
+mentazioni cliniche. Definisce in particolare gli obblighi dello sperimentatore e del
+promotore ed emana prescrizioni concernenti la procedura di controllo. In questo
 
 18
 
@@ -1326,7 +1369,6 @@ Medicamenti e dispositivi medici
 
 812.21
 
-promotore ed emana prescrizioni concernenti la procedura di controllo. In questo
 ambito, esso tiene conto delle direttive e delle norme riconosciute sul piano internazionale.
 Art. 54
 
@@ -1337,14 +1379,15 @@ Condizioni e obbligo di notifica
 mente le seguenti condizioni:
 a.
 
-le persone sottoposte alle sperimentazioni hanno dato il loro consenso libero, esplicito e informato, per scritto o mediante una conferma scritta, dopo
-essere state informate in particolare su:
+le persone sottoposte alle sperimentazioni hanno dato il loro consenso libero,
+esplicito e informato, per scritto o mediante una conferma scritta, dopo essere state informate in particolare su:
 1. il tipo e lo scopo della sperimentazione,
 2. tutte le azioni e analisi connesse con la sperimentazione,
 3. l’esistenza di trattamenti alternativi,
 4. i rischi, gli svantaggi e i benefici previsti,
 5. il loro diritto a un indennizzo in caso di danni causati dalla sperimentazione,
-6. il loro diritto a revocare il loro consenso in qualsiasi momento senza alcun pregiudizio sul loro trattamento medico;
+6. il loro diritto a revocare il loro consenso in qualsiasi momento senza
+alcun pregiudizio sul loro trattamento medico;
 
 b.
 
@@ -1379,7 +1422,11 @@ clinica per mezzo di un’ispezione.
 bligo di notifica per determinate sperimentazioni quali le sperimentazioni di terapia
 genica o le sperimentazioni secondo l’articolo 55 che non apportano alcun beneficio
 diretto alle persone ad esse sottoposte.
-6 L’interruzione o la fine di una sperimentazione clinica deve essere notificata all’Istituto.
+6 L’interruzione
+
+o la fine di una sperimentazione clinica deve essere notificata
+
+all’Istituto.
 
 19
 
@@ -1387,14 +1434,16 @@ diretto alle persone ad esse sottoposte.
 
 Sostanze terapeutiche
 
-7 Il Consiglio federale può emanare disposizioni sulla pubblicazione delle sperimentazioni cliniche notificate e autorizzate e sulla loro interruzione o fine.
+7 Il Consiglio federale può emanare disposizioni sulla pubblicazione delle speri-
 
+mentazioni cliniche notificate e autorizzate e sulla loro interruzione o fine.
 Art. 55
 
 Sperimentazioni cliniche effettuate su persone minorenni, interdette
 o incapaci di discernimento
 
-1 Le sperimentazioni cliniche con agenti terapeutici possono essere effettuate su persone minorenni, interdette o incapaci di discernimento soltanto se:
+1 Le sperimentazioni cliniche con agenti terapeutici possono essere effettuate su
+persone minorenni, interdette o incapaci di discernimento soltanto se:
 
 a.
 
@@ -1413,11 +1462,12 @@ loro consenso;
 
 d.
 
-non vi sono indizi in base ai quali le persone incapaci di discernimento sarebbero state contrarie a sottoporsi a una sperimentazione.
+non vi sono indizi in base ai quali le persone incapaci di discernimento
+sarebbero state contrarie a sottoporsi a una sperimentazione.
 
 2 Le sperimentazioni cliniche che non apportano alcun beneficio diretto alle persone
-ad esse sottoposte possono inoltre essere effettuate eccezionalmente su persone minorenni, interdette o incapaci di discernimento se:
 
+ad esse sottoposte possono inoltre essere effettuate eccezionalmente su persone minorenni, interdette o incapaci di discernimento se:
 a.
 
 le sperimentazioni permettono di trarre importanti conoscenze sullo stato, la
@@ -1426,7 +1476,8 @@ stessa malattia o le stesse caratteristiche;
 
 b.
 
-i rischi e i fastidi che le persone sottoposte alle sperimentazioni devono subire sono minimi.
+i rischi e i fastidi che le persone sottoposte alle sperimentazioni devono
+subire sono minimi.
 
 Art. 56
 
@@ -1442,7 +1493,8 @@ a.
 che permette, entro un termine utile, di:
 1. ottenere il consenso del rappresentante legale di persone minorenni o
 interdette,
-2. definire la volontà delle persone sottoposte alle sperimentazioni, segnatamente consultando i familiari;
+2. definire la volontà delle persone sottoposte alle sperimentazioni,
+segnatamente consultando i familiari;
 
 b.
 
@@ -1452,24 +1504,24 @@ avrebbero rifiutato di prendervi parte;
 c.
 
 la sperimentazione permette di acquisire importanti conoscenze sullo stato,
-la malattia o i disturbi delle persone ad esse sottoposte, conoscenze che apportano a lunga scadenza un beneficio alle stesse persone sottoposte alle
-sperimentazioni o a persone che hanno la stessa malattia o le stesse caratteristiche;
+la malattia o i disturbi delle persone ad esse sottoposte, conoscenze che
+apportano a lunga scadenza un beneficio alle stesse persone sottoposte alle
 
 Medicamenti e dispositivi medici
 
+812.21
+
+sperimentazioni o a persone che hanno la stessa malattia o le stesse caratteristiche;
 d.
 
 Art. 57
-
-812.21
 
 un medico che non partecipa alla sperimentazione garantisce l’assistenza
 medica delle persone ad essa sottoposte salvaguardandone gli interessi.
 Commissioni d’etica per le sperimentazioni cliniche
 
-1 Le Commissioni
+1 Le Commissioni d’etica per le sperimentazioni cliniche (Commissioni d’etica)
 
-d’etica per le sperimentazioni cliniche (Commissioni d’etica)
 sono tenute a garantire la protezione delle persone sottoposte alle sperimentazioni
 conformemente alle norme riconosciute della Buona prassi delle sperimentazioni
 cliniche. In particolare giudicano le sperimentazioni cliniche dal profilo etico e
@@ -1492,19 +1544,22 @@ Sorveglianza del mercato da parte delle autorità
 
 1 L’Istituto e i Cantoni sorvegliano, nei limiti delle loro competenze, la legalità della
 
-fabbricazione, dello smercio*, della dispensazione e della pubblicità di agenti terapeutici. Verificano, per mezzo di ispezioni periodiche, se i requisiti per le autorizzazioni sono ancora adempiti.
-2 L’Istituto verifica gli agenti terapeutici immessi in commercio. Verifica se i medicamenti sono conformi all’omologazione e se i dispositivi medici sono conformi ai
+fabbricazione, dello smercio8, della dispensazione e della pubblicità di agenti terapeutici. Verificano, per mezzo di ispezioni periodiche, se i requisiti per le autorizzazioni sono ancora adempiti.
+2 L’Istituto verifica gli agenti terapeutici immessi in commercio. Verifica se i medi-
+
+camenti sono conformi all’omologazione e se i dispositivi medici sono conformi ai
 requisiti legali previsti.
 3 L’Istituto è competente per sorvegliare la sicurezza degli agenti terapeutici. A tale
 scopo raccoglie segnatamente le notifiche di cui all’articolo 59, le valuta e prende i
 necessari provvedimenti amministrativi.
 4 L’Istituto e i Cantoni possono prelevare gratuitamente i campioni necessari a tal
+
 fine nonché richiedere le informazioni o i documenti indispensabili e qualsiasi altro
 sostegno.
 
-*
+8
 
-Rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC RS 171.11).
+Rettificato dalla Commissione di redazione dell’AF [art. 33 LREC – RU 1974 1051].
 
 21
 
@@ -1514,8 +1569,9 @@ Sostanze terapeutiche
 
 5 I Cantoni notificano all’Istituto tutti gli avvenimenti, le conoscenze e le contesta-
 
-zioni constatati nell’ambito della loro attività di sorveglianza secondo il capoverso 1. L’Istituto prende i necessari provvedimenti amministrativi. In caso di pericolo grave e immediato della salute anche i Cantoni possono prendere i necessari
-provvedimenti amministrativi.
+zioni constatati nell’ambito della loro attività di sorveglianza secondo il capoverso 1.
+L’Istituto prende i necessari provvedimenti amministrativi. In caso di pericolo grave
+e immediato della salute anche i Cantoni possono prendere i necessari provvedimenti amministrativi.
 Art. 59
 
 Notifiche
@@ -1532,14 +1588,15 @@ b.
 potrebbero mettere in pericolo o pregiudicare la salute dei consumatori, dei
 pazienti, nonché di terzi o di animali trattati.
 
-2 Chi fabbrica o smercia* agenti terapeutici deve inoltre notificare all’Istituto eventuali vizi di qualità nonché ulteriori conoscenze e valutazioni in grado di influenzare
+2 Chi fabbrica o smercia9 agenti terapeutici deve inoltre notificare all’Istituto eventuali vizi di qualità nonché ulteriori conoscenze e valutazioni in grado di influenzare
 i criteri di giudizio.
 3 Chi, a titolo professionale, utilizza agenti terapeutici su persone o animali o li
+
 dispensa deve notificare all’Istituto i fenomeni o gli effetti indesiderati gravi o fino
 allora non conosciuti e parimenti segnalarne i vizi di qualità.
 4 I consumatori, i pazienti e le loro organizzazioni nonché terzi interessati possono
-
 notificare all’Istituto i fenomeni o gli effetti indesiderati degli agenti terapeutici.
+
 Art. 60
 
 Competenza in materia di ispezioni
@@ -1562,20 +1619,21 @@ c.
 procedimenti raramente utilizzati, che esigono conoscenze altamente specifiche.
 
 3 Delega ai servizi cantonali le ispezioni negli altri ambiti di cui agli articoli 6, 19 e
+
 28, purché esse ottemperino alle esigenze della legislazione federale e del diritto
 internazionale applicabile in Svizzera.
 4 Può associare alle ispezioni che rientrano nel suo ambito di competenza i servizi
+
 cantonali di ispezione oppure incaricarli delle medesime.
 5 I Cantoni possono associare alle ispezioni i servizi regionali di ispezione o l’Isti-
 
 tuto alle ispezioni di cui al capoverso 3 oppure incaricarli delle medesime.
 
-*
+9
 
 22
 
-Rettificato dalla Commissione di redazione dell’Assemblea federale (art. 33 LRC –
-RS 171.11).
+Rettificato dalla Commissione di redazione dell’AF [art. 33 LREC – RU 1974 1051].
 
 Medicamenti e dispositivi medici
 
@@ -1596,26 +1654,29 @@ Confidenzialità dei dati
 
 virtù della presente legge e a favore della cui segretezza vi è un interesse preponderante degno di protezione.
 2 Il Consiglio federale può definire i dati che possono essere pubblicati dall’autorità
-
 competente.
+
 Art. 63
 
 Comunicazione di dati tra autorità d’esecuzione in Svizzera
 
-1 I servizi della Confederazione e dei Cantoni competenti per l’esecuzione della pre-
+1 I servizi della Confederazione e dei Cantoni competenti per l’esecuzione della
 
-sente legge provvedono allo scambio di dati sempre che l’esecuzione della presente
-legge lo esiga.
+presente legge provvedono allo scambio di dati sempre che l’esecuzione della
+presente legge lo esiga.
 2 Il Consiglio federale può prevedere la comunicazione di dati a altre autorità o
-organizzazioni qualora l’esecuzione della presente legge lo esiga.
 
+organizzazioni qualora l’esecuzione della presente legge lo esiga.
 Art. 64
 
 Assistenza amministrativa internazionale
 
-1 I servizi della Confederazione incaricati dell’esecuzione della presente legge pos-
+1I
 
-sono chiedere informazioni alle competenti autorità estere o a organizzazioni internazionali.
+servizi della Confederazione incaricati dell’esecuzione della presente legge
+possono chiedere informazioni alle competenti autorità estere o a organizzazioni
+internazionali.
+
 2 Possono comunicare alle competenti autorità estere o a organizzazioni internazio-
 
 nali dati non confidenziali rilevati in virtù della presente legge.
@@ -1624,6 +1685,7 @@ nali dati non confidenziali rilevati in virtù della presente legge.
 inoltre comunicare alle competenti autorità estere o a organizzazioni
 internazionali dati confidenziali rilevati in virtù della presente legge se questo permette di prevenire rischi gravi per la salute o di scoprire un traffico illegale o altre
 infrazioni gravi alla presente legge.
+
 4 Possono comunicare alle competenti autorità estere, su loro richiesta, dati confi-
 
 denziali raccolti in virtù della presente legge, se:
@@ -1644,17 +1706,14 @@ vengono comunicati esclusivamente dati necessari per l’esecuzione di prescrizi
 23
 
 812.21
-
 d.
 
 Sostanze terapeutiche
 
 non vengono divulgati segreti di fabbricazione né segreti commerciali, salvo
-che la comunicazione di dati sia indispensabile per evitare pericoli che
-minacciano direttamente la salute.
+che la comunicazione di dati sia indispensabile per evitare pericoli che minacciano direttamente la salute.
 
 5 Il Consiglio federale può concludere accordi internazionali sulla comunicazione di
-
 dati confidenziali a autorità estere o a organizzazioni internazionali sempre che
 l’esecuzione della presente legge lo esiga.
 6 Sono fatte salve le disposizioni relative all’assistenza giudiziaria in materia penale.
@@ -1664,6 +1723,7 @@ Art. 65
 1 L’Istituto e le altre autorità incaricate dell’esecuzione della presente legge riscuotono emolumenti per le loro autorizzazioni, i loro controlli e le loro prestazioni di
 servizi. L’Istituto può inoltre riscuotere emolumenti per la ricezione delle notifiche.
 2 L’Istituto può riscuotere un emolumento sui medicamenti pronti per l’uso venduti
+
 in Svizzera ai fini della sorveglianza del commercio di medicamenti.
 3 Il Consiglio federale può autorizzare l’Istituto a riscuotere un emolumento annuo
 
@@ -1674,10 +1734,10 @@ anche i costi risultantigli dall’elaborazione di norme di qualità, dalla sorv
 del mercato, dall’informazione della popolazione e dai provvedimenti presi contro il
 loro abuso e il loro uso scorretto.
 5 Fissa i suoi emolumenti in modo tale da poter adempire le condizioni del mandato
-di prestazioni per quanto concerne la copertura dei costi.
-6 Il Consiglio federale può esigere, nell’ambito
 
-del mandato di prestazioni, che
+di prestazioni per quanto concerne la copertura dei costi.
+6 Il Consiglio federale può esigere, nell’ambito del mandato di prestazioni, che
+
 l’Istituto rinunci del tutto o in parte a riscuotere gli emolumenti per determinate
 autorizzazioni, controlli o prestazioni di servizi.
 
@@ -1727,12 +1787,12 @@ responsabili;
 
 g.
 
-vietare a titolo provvisorio o a tempo indeterminato la pubblicità di un determinato agente terapeutico in caso di grave o ripetuta infrazione alle disposizioni della legge in materia di pubblicità e pubblicare tale divieto a spese
-dei responsabili.
+vietare a titolo provvisorio o a tempo indeterminato la pubblicità di un
+determinato agente terapeutico in caso di grave o ripetuta infrazione alle
+disposizioni della legge in materia di pubblicità e pubblicare tale divieto a
+spese dei responsabili.
 
-3 I Cantoni prendono, nei limiti delle loro competenze, i provvedimenti amministra-
-
-tivi secondo il capoverso 2, necessari per l’esecuzione della presente legge.
+3 I Cantoni prendono, nei limiti delle loro competenze, i provvedimenti amministrativi secondo il capoverso 2, necessari per l’esecuzione della presente legge.
 4 In caso di sospetta contravvenzione alle disposizioni della presente legge, le auto-
 
 rità doganali sono autorizzate a trattenere le spedizioni di agenti terapeutici alla
@@ -1748,7 +1808,9 @@ in relazione con gli agenti terapeutici che presentano un pericolo per la salute
 riceva raccomandazioni concernenti il comportamento da assumere. Esso pubblica
 informazioni di interesse generale in materia di agenti terapeutici, in particolare su
 decisioni di omologazione e di revoca e sulle modifiche di informazioni specializzate e informazioni destinate ai pazienti.
-2 I servizi competenti della Confederazione possono informare il pubblico sull’utilizzazione corretta degli agenti terapeutici al fine di proteggere la salute e di lottare
+2 I servizi competenti della Confederazione possono informare il pubblico sull’uti-
+
+lizzazione corretta degli agenti terapeutici al fine di proteggere la salute e di lottare
 contro il loro abuso.
 
 Capitolo 5: Istituto svizzero per gli agenti terapeutici
@@ -1757,6 +1819,7 @@ Art. 68
 1 La Confederazione gestisce l’Istituto con la collaborazione dei Cantoni.
 2 L’Istituto è un ente di diritto pubblico dotato di personalità giuridica.
 3 Esso è autonomo nell’ambito della sua organizzazione e della sua gestione; si
+
 autofinanzia e tiene una contabilità propria.
 
 25
@@ -1785,16 +1848,16 @@ assegnatigli dal Consiglio federale nell’ambito del mandato di prestazioni.
 
 2 Esso può fornire servizi a titolo oneroso ad autorità o a privati.
 3 Il Consiglio federale può incaricare l’Istituto di collaborare nell’elaborazione degli
-atti legislativi in materia di agenti terapeutici.
 
+atti legislativi in materia di agenti terapeutici.
 Art. 70
 
 Mandato di prestazioni e accordo di prestazione
 
 1 Il Consiglio federale affida all’Istituto un mandato di prestazioni.
-2 Il Dipartimento competente conclude annualmente con l’Istituto un accordo di pre-
+2 Il Dipartimento competente conclude annualmente con l’Istituto un accordo di
 
-stazione nell’ambito del mandato di prestazioni.
+prestazione nell’ambito del mandato di prestazioni.
 
 Sezione 3: Organi e competenze
 Art. 71
@@ -1817,25 +1880,37 @@ l’Ufficio di revisione.
 
 2 Il Consiglio federale nomina i membri del Consiglio d’Istituto e designa il Presi-
 
-dente. I Cantoni hanno un diritto di proposta per la nomina di al massimo tre membri.
-3 Il Consiglio federale nomina il Direttore dell’Istituto dopo avere sentito il Consiglio d’Istituto e designa l’Ufficio di revisione.
+dente. I Cantoni hanno un diritto di proposta per la nomina di al massimo tre membri. L’articolo 6a capoversi 1–5 della legge del 24 marzo 200010 sul personale
+federale (LPers) si applica per analogia all’onorario dei membri del Consiglio
+d’Istituto e alle altre condizioni contrattuali convenute con queste persone.11
+3 Il Consiglio federale nomina il Direttore dell’Istituto dopo avere sentito il Consi-
+
+glio d’Istituto e designa l’Ufficio di revisione.
+
+10
+11
+
+26
+
+RS 172.220.1
+Per. introdotto dal n. I 4 della LF del 20 giu. 2003 sulla rimunerazione e su altre condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli organi
+dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal 1° feb. 2004
+(RU 2004 297 300; FF 2002 6688 6705).
+
+Medicamenti e dispositivi medici
 
 Art. 72
+
+812.21
 
 Consiglio d’Istituto
 
 Il Consiglio d’Istituto:
 a.
 
-26
-
 difende, davanti al Consiglio federale e al Dipartimento, gli interessi
 dell’Istituto nell’elaborazione del mandato di prestazioni e dell’accordo di
 prestazione;
-
-Medicamenti e dispositivi medici
-
-812.21
 
 b.
 
@@ -1844,7 +1919,8 @@ prestazioni e dell’accordo di prestazione;
 
 c.
 
-sorveglia l’adempimento del mandato di prestazioni e dell’accordo di prestazione;
+sorveglia l’adempimento del mandato di prestazioni e dell’accordo di
+prestazione;
 
 d.
 
@@ -1886,8 +1962,8 @@ presiede la Direzione;
 
 b.
 
-unitamente alla Direzione, gestisce l’Istituto secondo i principi della delega
-e dell’accordo sugli obiettivi;
+unitamente alla Direzione, gestisce l’Istituto secondo i principi della delega e
+dell’accordo sugli obiettivi;
 
 c.
 
@@ -1909,7 +1985,8 @@ la tenuta dei conti;
 
 b.
 
-il rapporto sull’osservanza del mandato di prestazioni e dell’accordo di prestazione;
+il rapporto sull’osservanza del mandato di prestazioni e dell’accordo di
+prestazione;
 
 c.
 
@@ -1929,17 +2006,18 @@ Condizioni d’impiego
 
 1 L’Istituto assume il suo personale secondo il diritto pubblico. Nei casi motivati
 
-possono essere conclusi contratti secondo il Codice delle obbligazioni6.
+possono essere conclusi contratti secondo il Codice delle obbligazioni12.
 2 Il Consiglio federale emana le necessarie disposizioni. Esso tiene conto dell’auto-
 
-nomia di cui l’Istituto necessita per adempire i suoi compiti.
+nomia di cui l’Istituto necessita per adempire i suoi compiti. L’articolo 6a capoversi
+1–5 della LPers13 sul personale federale si applica per analogia allo stipendio dei
+quadri dirigenti dell’Istituto e del personale retribuito in modo analogo e alle altre
+condizioni contrattuali convenute con queste persone. 14
 Art. 76
 
 Cassa pensioni
 
-1 Il personale dell’Istituto è assicurato presso la cassa pensioni della Confedera-
-
-zione.
+1 Il personale dell’Istituto è assicurato presso la cassa pensioni della Confederazione.
 2 L’Istituto può, con il consenso del Consiglio federale, gestire una propria cassa
 
 pensioni o affiliarsi ad altri istituti di previdenza.
@@ -1953,6 +2031,7 @@ Mezzi finanziari
 
 Confederazione e i Cantoni possono conferire un capitale di dotazione
 all’Istituto.
+
 2 Il Consiglio d’Istituto può decidere che il capitale di dotazione sia produttivo
 d’interessi.
 3 L’Istituto finanzia le sue uscite segnatamente mediante:
@@ -1977,13 +2056,20 @@ Art. 78
 
 Contabilità
 
-Il preventivo e il conto dell’Istituto devono essere allestiti separatamente dal preventivo e dal conto della Confederazione.
+Il preventivo e il conto dell’Istituto devono essere allestiti separatamente dal
+preventivo e dal conto della Confederazione.
 
-6
+12
+13
+14
 
 28
 
 RS 220
+RS 172.220.1
+Per. introdotto dal n. I 4 della LF del 20 giu. 2003 sulla rimunerazione e su altre condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli organi
+dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal 1° feb. 2004
+(RU 2004 297 300; FF 2002 6688 6705).
 
 Medicamenti e dispositivi medici
 
@@ -1993,21 +2079,22 @@ Art. 79
 
 Utili e perdite
 
-1 Qualora l’Istituto realizzi un utile, lo stesso è utilizzato per la costituzione di ri-
+1 Qualora l’Istituto realizzi un utile, lo stesso è utilizzato per la costituzione di
 
-serve appropriate.
-2 Le riserve servono all’Istituto per finanziare futuri investimenti e per coprire
-eventuali perdite successive. Gli emolumenti devono essere ridotti qualora le riserve
+riserve appropriate.
+2 Le riserve servono all’Istituto per finanziare futuri investimenti e per coprire even-
+
+tuali perdite successive. Gli emolumenti devono essere ridotti qualora le riserve
 superino un importo adeguato.
 3 Una perdita è riportata all’anno successivo. Se del caso, l’Istituto aumenta gli
-emolumenti.
 
+emolumenti.
 Art. 80
 
 Responsabilità
 
-L’Istituto risponde dei suoi impegni. Per il resto si applica per analogia l’articolo 19
-della legge del 14 marzo 19587 sulla responsabilità.
+L’Istituto risponde dei suoi impegni. Per il resto si applica per analogia l’articolo
+19 della legge del 14 marzo 195815 sulla responsabilità.
 Art. 81
 
 Esenzione fiscale
@@ -2049,11 +2136,9 @@ b.
 
 non espressamente affidati alla Confederazione.
 
-2 I Cantoni comunicano all’Istituto i loro atti legislativi in materia di agenti terapeu-
+2 I Cantoni comunicano all’Istituto i loro atti legislativi in materia di agenti terapeutici.
 
-tici.
-
-7
+15
 
 RS 170.32
 
@@ -2070,20 +2155,23 @@ Procedura federale
 
 1 Per quanto la presente legge non preveda disposizioni derogatorie, la procedura
 
-amministrativa e la protezione giuridica sono rette dalla legge federale del 20 dicembre 19688 sulla procedura amministrativa e dalla legge federale del 16 dicembre
-19439 sull’organizzazione giudiziaria.
+amministrativa e la protezione giuridica sono rette dalla legge federale del
+20 dicembre 196816 sulla procedura amministrativa e dalla legge federale del
+16 dicembre 194317 sull’organizzazione giudiziaria.
 2 L’Istituto è autorizzato a impugnare la legislazione d’esecuzione delle autorità
+
 cantonali e le decisioni delle stesse in applicazione della presente legge, mediante i
 rimedi giuridici del diritto cantonale o del diritto federale.
-
 Art. 85
 
 Commissione di ricorso in materia di agenti terapeutici
 
 1 Le decisioni prese dall’Istituto e da altre autorità federali in virtù della presente
 
-legge e della sua legislazione d’esecuzione sono impugnabili mediante ricorso presso la commissione di ricorso in materia degli agenti terapeutici.
+legge e della sua legislazione d’esecuzione sono impugnabili mediante ricorso
+presso la commissione di ricorso in materia degli agenti terapeutici.
 2 Il Consiglio federale elegge i membri della commissione di ricorso in materia degli
+
 agenti terapeutici. Esso provvede affinché detta commissione sia composta in modo
 appropriato dai profili giuridico e tecnico.
 
@@ -2094,13 +2182,12 @@ Delitti
 
 1 È punito con la detenzione o con la multa fino a 200 000 franchi, sempreché non si
 
-tratti d’un reato più grave secondo il Codice penale10 o la legge del 3 ottobre 195111
-sugli stupefacenti, chi intenzionalmente, mettendo in pericolo la salute di persone:
+tratti d’un reato più grave secondo il Codice penale18 o la LStup19, chi intenzionalmente, mettendo in pericolo la salute di persone:
 
-8
-9
-10
-11
+16
+17
+18
+19
 
 30
 
@@ -2111,8 +2198,7 @@ viola obblighi di diligenza trattando agenti terapeutici;
 b.
 
 fabbrica, immette in commercio, prescrive, importa, esporta medicamenti o
-ne fa commercio all’estero senza omologazione, senza autorizzazione o
-contravvenendo ad altre disposizioni della presente legge;
+ne fa commercio all’estero senza omologazione, senza autorizzazione o contravvenendo ad altre disposizioni della presente legge;
 
 c.
 
@@ -2121,8 +2207,8 @@ dispensa agenti terapeutici senza esserne autorizzato;
 d.
 
 utilizza sangue e derivati del sangue violando le disposizioni concernenti
-l’idoneità del donatore, l’esame obbligatorio o l’obbligo di designazione o
-di conservazione;
+l’idoneità del donatore, l’esame obbligatorio o l’obbligo di designazione o di
+conservazione;
 
 e.
 
@@ -2159,8 +2245,7 @@ Contravvenzioni
 
 a.
 
-fabbrica, immette in commercio, importa, esporta agenti terapeutici o sostanze ausiliarie farmaceutiche che non corrispondono ai requisiti fissati
-nella farmacopea, o ne fa commercio all’estero;
+fabbrica, immette in commercio, importa, esporta agenti terapeutici o sostanze ausiliarie farmaceutiche che non corrispondono ai requisiti fissati nella farmacopea, o ne fa commercio all’estero;
 
 b.
 
@@ -2177,7 +2262,7 @@ viola obblighi di caratterizzazione, contabilità, conservazione e collaborazion
 e.
 
 viola l’obbligo del segreto, per quanto non siano violati gli articoli 162, 320
-o 321 del Codice penale12;
+o 321 del Codice penale20;
 
 f.
 
@@ -2191,6 +2276,7 @@ punibile, o una decisione presa nei suoi confronti su indicazione della pena
 prevista in virtù del presente articolo.
 
 2 Se nei casi di cui al capoverso 1 lettere a, b, e oppure f l’autore agisce per mestiere,
+
 la pena è la detenzione sino a un massimo di sei mesi e la multa sino a un massimo
 di 100 000 franchi.
 3 Se l’autore agisce per negligenza, la pena è della multa fino a 10 000 franchi.
@@ -2205,9 +2291,10 @@ Applicabilità di altre sanzioni penali
 
 Per falsificazioni, false attestazioni, conseguimento fraudolento di false attestazioni,
 uso di attestazioni false o non veritiere, rilascio non autorizzato di dichiarazioni di
-conformità, applicazione e uso non autorizzato di marchi di conformità e per vantaggi patrimoniali illeciti ai sensi degli articoli 23-29 della legge federale del 6 otto-
+conformità, applicazione e uso non autorizzato di marchi di conformità e per
+vantaggi patrimoniali illeciti ai sensi degli articoli 23–29 della legge federale del
 
-12
+20
 
 RS 311.0
 
@@ -2217,22 +2304,22 @@ RS 311.0
 
 Sostanze terapeutiche
 
-bre 199513 sugli ostacoli tecnici al commercio, si applicano le pene comminate in
-quegli articoli.
+6 ottobre 199521 sugli ostacoli tecnici al commercio, si applicano le pene comminate
+in quegli articoli.
 Art. 89
 
 Diritto penale amministrativo
 
 Gli articoli 6 e 7 (Infrazioni commesse nell’azienda) della legge federale del
-22 marzo 197414 sul diritto penale amministrativo si applicano anche in caso di procedimento penale da parte di autorità cantonali.
+22 marzo 197422 sul diritto penale amministrativo (DPA) si applicano anche in caso
+di procedimento penale da parte di autorità cantonali.
 Art. 90
 
 Perseguimento penale
 
 1 Il perseguimento penale nell’ambito di competenza della Confederazione è con-
 
-dotto dall’Istituto in virtù delle disposizioni della legge federale del 22 marzo
-197415 sul diritto penale amministrativo.
+dotto dall’Istituto in virtù delle disposizioni della DPA23.
 2 Il perseguimento penale nell’ambito di esecuzione dei Cantoni spetta ai Cantoni.
 
 Capitolo 9: Disposizioni finali
@@ -2258,15 +2345,17 @@ Diritto transitorio in materia di personale
 
 timento federale dell’Interno.
 2 Il Dipartimento federale dell’interno procede alla prima nomina degli altri membri
+
 della Direzione. Il Consiglio d’Istituto conferma detta nomina conformemente all’articolo 72 lettera h, al più tardi entro un termine di 18 mesi dall’inizio dell’attività
 dell’Istituto.
 3 I rapporti di servizio del personale dell’Ufficio federale della sanità pubblica e
 
-dell’Ufficio intercantonale di controllo dei medicamenti trasferito all’Istituto sottostanno allo statuto del personale dell’Istituto a contare dall’inizio dell’attività dell’Istituto.
+dell’Ufficio intercantonale di controllo dei medicamenti trasferito all’Istituto sottostanno allo statuto del personale dell’Istituto a contare dall’inizio dell’attività
+dell’Istituto.
 
-13
-14
-15
+21
+22
+23
 
 32
 
@@ -2296,8 +2385,9 @@ dell’Unione intercantonale di controllo nonché dinanzi alle autorità amminis
 cantonali di prima istanza all’entrata in vigore della presente legge sono concluse
 conformemente alle disposizioni della presente legge e da parte delle autorità competenti da essa designate.
 2 Gli atti di procedura delle autorità competenti prima dell’entrata in vigore della
-presente legge rimangono validi purché non siano contrari alle sue disposizioni materiali.
 
+presente legge rimangono validi purché non siano contrari alle sue disposizioni
+materiali.
 Art. 95
 
 Disposizioni transitorie
@@ -2327,8 +2417,7 @@ vigore della presente legge. Tali medicamenti possono rimanere in commercio fino
 alla decisione dell’Istituto concernente l’omologazione.
 4 Le diagnosi in vitro possono essere immesse in commercio conformemente al
 
-diritto previgente sino al 7 dicembre 2003. Le autorizzazioni e le registrazioni di
-diagnosi in vitro secondo il diritto previgente permangono valide fino alla scadenza
+diritto previgente sino al 7 dicembre 2003. Le autorizzazioni e le registrazioni di diagnosi in vitro secondo il diritto previgente permangono valide fino alla scadenza
 della durata di autorizzazione o al più tardi fino a tre anni dopo l’entrata in vigore
 della presente legge.
 5 Le autorizzazioni rilasciate dalla Confederazione e dai Cantoni secondo il diritto
@@ -2352,10 +2441,10 @@ Art. 96
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:16 1° gennaio 2002
+Data dell’entrata in vigore:24 1° gennaio 2002
 art. 71 e 72: 1° ottobre 2001
 
-16
+24
 
 34
 
@@ -2364,15 +2453,14 @@ DCF del 28 set. 2001 (RU 2001 2823).
 Medicamenti e dispositivi medici
 
 812.21
-
 Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge del 6 ottobre 198917 sulla farmacopea è abrogata.
+La legge del 6 ottobre 198925 sulla farmacopea è abrogata.
 II
 I seguenti testi di legge sono modificati come segue:
-1. Legge federale del 17 marzo 197218 che promuove la ginnastica e lo sport
+1. Legge federale del 17 marzo 197226 che promuove la ginnastica e lo sport
 Ingresso
 ...
 Art. 1 lett. h
@@ -2389,8 +2477,8 @@ Art. 11e
 Art. 11f
 ...
 
-17
-18
+25
+26
 
 [RU 1990 570]
 RS 415.0. Le modificazioni qui appresso sono inserite nella L menzionata.
@@ -2401,12 +2489,12 @@ RS 415.0. Le modificazioni qui appresso sono inserite nella L menzionata.
 
 Sostanze terapeutiche
 
-2. Legge federale del 21 giugno 199119 sulla radiotelevisione
+2. Legge federale del 21 giugno 199127 sulla radiotelevisione
 Ingresso
 ...
 Art. 18 cpv. 5 e 6
 ...
-3. Legge federale del 3 ottobre 195120 sugli stupefacenti
+3. Legge federale del 3 ottobre 195128 sugli stupefacenti
 Ingresso
 ...
 Sostituzione di termini:
@@ -2421,13 +2509,12 @@ Art. 17 cpv. 2
 ...
 Art. 31 cpv. 1
 ...
-4. Legge federale del 7 ottobre 198321 sulla protezione dell’ambiente
+4. Legge federale del 7 ottobre 198329 sulla protezione dell’ambiente
 Ingresso
 ...
-
-19
-20
-21
+27
+28
+29
 
 36
 
@@ -2441,7 +2528,7 @@ Medicamenti e dispositivi medici
 
 Art. 44 cpv. 3
 ...
-5. Legge federale del 9 ottobre 199222 sulle derrate alimentari e gli oggetti d’uso
+5. Legge federale del 9 ottobre 199230 sulle derrate alimentari e gli oggetti d’uso
 Ingresso
 ...
 Art. 5, frase introduttiva
@@ -2450,7 +2537,7 @@ Art. 8 cpv. 6
 ...
 Art. 36 cpv. 5
 ...
-6. Legge federale del 18 dicembre 197023 per la lotta contro le malattie
+6. Legge federale del 18 dicembre 197031 per la lotta contro le malattie
 trasmissibili all’uomo
 Ingresso
 ...
@@ -2467,9 +2554,8 @@ Abrogata
 
 Art. 38a
 Abrogato
-
-22
-23
+30
+31
 
 RS 817.0. Le modificazioni qui appresso sono inserite nella L menzionata.
 RS 818.101. Le modificazioni qui appresso sono inserite nella L menzionata.
@@ -2480,7 +2566,7 @@ RS 818.101. Le modificazioni qui appresso sono inserite nella L menzionata.
 
 Sostanze terapeutiche
 
-7. Decreto federale del 22 marzo 199624 concernente il controllo del sangue,
+7. Decreto federale del 22 marzo 199632 concernente il controllo del sangue,
 dei suoi derivati e degli espianti
 Titolo
 ...
@@ -2505,7 +2591,7 @@ Art. 21 cpv. 2
 Art. 22 cpv. 1 primo periodo
 ...
 
-24
+32
 
 38
 
@@ -2548,29 +2634,29 @@ Abrogato
 
 Sostanze terapeutiche
 
-8. Legge federale del 18 marzo 199425 sull’assicurazione malattie
+8. Legge federale del 18 marzo 199433 sull’assicurazione malattie
 Ingresso
 ...
 Art. 83 cpv. 2
 ...
 Art. 92 lett. d
 ...
-9. Legge federale del 1° luglio 196626 sulle epizoozie
+9. Legge federale del 1° luglio 196634 sulle epizoozie
 Ingresso
 ...
 Art. 27 cpv. 1 e 3
 1 Abrogato
 3 ...
 
-10. Legge federale del 5 ottobre 199027 sull’informazione dei consumatori
+10. Legge federale del 5 ottobre 199035 sull’informazione dei consumatori
 Ingresso
 ...
 Art. 2 cpv. 5
 ...
 
-25
-26
-27
+33
+34
+35
 
 40
 
