@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Loi fédérale du 4 décembre 1947 de procédure civile fédérale"
 short: "PCF"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20010101-fr-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20010201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,45 +15,43 @@ de procédure civile fédérale
 
 273
 
-du 4 décembre 1947 (Etat le 5 décembre 2000)
+du 4 décembre 1947 (Etat le 23 janvier 2001)
 
-L'Assemblée fédérale de la Confédération suisse,
-vu les articles 106 à 114 de la constitution fédérale1;2
+L’Assemblée fédérale de la Confédération suisse,
+vu les articles 106 à 114 de la constitution1;2
 vu le message du Conseil fédéral du 14 mars 19473,
 arrête:
 
 Titre premier: Champ d’application de la loi
 et compétence
 Art. 1
-Champ d’application
+Champ
+d’application
 
 1 La présente loi règle la procédure à suivre dans les causes dont le
 Tribunal fédéral connaît comme juridiction unique et qui sont visées à
-l' article 41 de la loi fédérale d'organisation judiciaire du 16 décembre
+l’ article 41 de la loi fédérale d’organisation judiciaire du 16 décembre
 19434.5
 2 Elle est complétée par les prescriptions des titres premier, neuvième
-et dixième de la loi fédérale d'organisation judiciaire du 16 décembre
-19436, s'il n'y est pas dérogé par les dispositions suivantes.
+et dixième de la loi fédérale d’organisation judiciaire du 16 décembre
+19436, s’il n’y est pas dérogé par les dispositions suivantes.
 
 Art. 2
 Compétence
 
-1 L'action devant le Tribunal fédéral n'est recevable que si, d'après le
-
+1 L’action devant le Tribunal fédéral n’est recevable que si, d’après le
 droit fédéral ou le droit cantonal, un tribunal suisse est compétent à
 raison du lieu.
-2 La prorogation de for en faveur d'un tribunal suisse ne lie pas le Tri-
-
-bunal fédéral, qui peut d'office éconduire le demandeur. Le Tribunal
-fédéral doit cependant se saisir de la cause lorsqu'une des parties a son
+2 La prorogation de for en faveur d’un tribunal suisse ne lie pas le Tribunal fédéral, qui peut d’office éconduire le demandeur. Le Tribunal
+fédéral doit cependant se saisir de la cause lorsqu’une des parties a son
 domicile, sa résidence habituelle ou un établissement en Suisse, ou
 
 RO 1948 473
 1
 [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 143 à 145,
-168, al. 1, et 188 à 191 (après l'entrée en vigueur de l'AF du 8 oct. 1999 sur la réforme de
-la justice [FF 1999 7831]: les art. 188 à 191c de la Constitution du 18 avril 1999 ( RS
-101)
+168, al. 1, et 188 à 191 (après l’entrée en vigueur de l’AF du 8 oct. 1999 sur la réforme de
+la justice [FF 1999 7831]: les art. 188 à 191c de la Constitution du 18 avril 1999
+(RS 101).
 2
 Nouvelle teneur selon le ch. II 2 de la LF du 23 juin 2000, en vigueur depuis le 1er janv.
 2001 (RO 2000 2719 2723; FF 1999 8857 8940).
@@ -74,48 +72,47 @@ correspondent actuellement les tit. septième et huitième, dans la teneur du 20
 
 Procédure civile
 
-lorsqu'en vertu de la loi fédérale du 18 décembre 19877 sur le droit
+lorsqu’en vertu de la loi fédérale du 18 décembre 19877 sur le droit
 international privé, le droit suisse est applicable au litige.8
 
 Titre deuxième: Principes généraux de procédure
 Art. 3
 Office du juge
 
-1 Le juge examine d'office la recevabilité de l'action et de tous actes de
-procédure.
+1 Le juge examine d’office la recevabilité de l’action et de tous actes
+
+de procédure.
 2 Le juge ne peut aller au-delà des conclusions des parties, ni fonder
-son jugement sur d'autres faits que ceux qui ont été allégués dans
-l'instance. Toutefois il doit attirer l'attention des parties sur les lacunes
+
+son jugement sur d’autres faits que ceux qui ont été allégués dans
+l’instance. Toutefois il doit attirer l’attention des parties sur les lacunes
 de leurs conclusions et les engager à articuler complètement les faits et
 les preuves nécessaires à la manifestation de la vérité. A cet effet, il
 peut en tout état de cause interpeller les parties personnellement.
-
 Art. 4
 Langue du
 procès
 
-1 Le juge et les parties doivent se servir de l'une des langues nationales
+1 Le juge et les parties doivent se servir de l’une des langues nationales
 
 de la Confédération.
 2 Au besoin, le juge ordonne la traduction.
 
 Art. 5
 Juge délégué
-à l'instruction
+à l’instruction
 
-1 Un juge délégué dirige l'échange des écritures et prépare le procès en
+1 Un juge délégué dirige l’échange des écritures et prépare le procès en
 
 vue des débats principaux.
-2 Il fixe les sûretés à fournir par les parties en garantie des frais judi-
-
-ciaires et des dépens conformément aux articles 150 et 151 de la loi
-fédérale d'organisation judiciaire du 16 décembre 19439. Il statue sur
+2 Il fixe les sûretés à fournir par les parties en garantie des frais judiciaires et des dépens conformément aux articles 150 et 151 de la loi
+fédérale d’organisation judiciaire du 16 décembre 19439. Il statue sur
 les frais judiciaires lorsque le litige prend fin avant les débats par
 transaction judiciaire ou désistement et arrête le montant des dépens en
 cas de désistement.
-3 Un second juge participe à l'audition des témoins, à l'inspection ocu-
+3 Un second juge participe à l’audition des témoins, à l’inspection ocu-
 
-laire et à l'interrogatoire des parties.
+laire et à l’interrogatoire des parties.
 Art. 6
 Suspension
 du procès
@@ -126,13 +123,12 @@ du procès
 
 2
 
-1 Le juge peut ordonner la suspension pour des raisons d'opportunité,
-
-notamment lorsque le jugement d'un autre litige peut influencer l'issue
+1 Le juge peut ordonner la suspension pour des raisons d’opportunité,
+notamment lorsque le jugement d’un autre litige peut influencer l’issue
 du procès.
 
 RS 291
-Nouvelle teneur selon le ch. II 3 de l'annexe à la LF du 18 déc. 1987 sur le droit
+Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 18 déc. 1987 sur le droit
 international privé, en vigueur depuis le 1er janv. 1989 (RS 291).
 RS 173.110
 
@@ -140,24 +136,24 @@ Procédure civile fédérale - LF
 
 273
 
-2 Le procès est suspendu de plein droit dans les cas spécialement prévus par la loi, ainsi que lors du décès d'une partie.
+2 Le procès est suspendu de plein droit dans les cas spécialement prévus par la loi, ainsi que lors du décès d’une partie.
 3 Dans ce dernier cas, le juge ordonne la reprise du procès dès que la
 
 succession ne peut plus être répudiée ou que la liquidation officielle a
 été instituée. La reprise anticipée de procès urgents par le représentant
 de la succession est réservée.
-4 Si le juge n'obtient ni de la communauté héréditaire ni de l'autre partie les renseignements nécessaires pour continuer le procès, l'affaire est
-rayée du rôle.
+4 Si le juge n’obtient ni de la communauté héréditaire ni de l’autre partie les renseignements nécessaires pour continuer le procès, l’affaire
+est rayée du rôle.
 
 Art. 7
 Procès-verbal
 
-1 Le procès-verbal est dressé séance tenante. Il mentionne les réquisitions des parties et les ordonnances du juge. Sont consignés, pour l'essentiel, les allégations de fait qui ne sont pas contenues dans les écritures des parties, les résultats de l'inspection oculaire et de l'interrogatoire des parties, de même que les déclarations des témoins et des experts.
-2 Le greffier lit aux parties, témoins et experts les déclarations qu'ils
+1 Le procès-verbal est dressé séance tenante. Il mentionne les réquisitions des parties et les ordonnances du juge. Sont consignés, pour l’essentiel, les allégations de fait qui ne sont pas contenues dans les écritures des parties, les résultats de l’inspection oculaire et de l’interrogatoire des parties, de même que les déclarations des témoins et des experts.
+2 Le greffier lit aux parties, témoins et experts les déclarations qu’ils
 
 ont faites ou les leur donne à lire; les déclarations sont contresignées
 par leurs auteurs. A la fin de la séance, si les parties le demandent, le
-greffier leur lit le reste du procès-verbal pour qu'elles puissent y faire
+greffier leur lit le reste du procès-verbal pour qu’elles puissent y faire
 éventuellement apporter des modifications; mention est faite de cette
 lecture.
 3 Des transcriptions certifiées conformes par le greffier sont jointes aux
@@ -173,7 +169,7 @@ aux personnes qui les ont produits.
 2 Le dossier judiciaire est déposé aux archives; il contient les écritures
 
 des parties, les procurations de leurs mandataires, les ordonnances et
-les avis du juge, les procès-verbaux et l'expédition du jugement.
+les avis du juge, les procès-verbaux et l’expédition du jugement.
 
 Titre troisième: Délais, citations et communications,
 défaut et restitution
@@ -197,51 +193,49 @@ notification
 1 Les communications judiciaires sont notifiées à la partie elle-même;
 
 si la partie a un mandataire, elles sont notifiées à celui-ci. Si une partie
-est tenue de se présenter personnellement, la citation doit l'indiquer.
+est tenue de se présenter personnellement, la citation doit l’indiquer.
 2 En règle générale, les ordonnances et les jugements sont notifiés par
 
 la poste selon le mode prévu pour la remise des actes judiciaires; ils
-peuvent aussi être notifiés d'une autre manière, mais contre récépissé.
-3 Pour les notifications à faire à l'étranger, la procédure est celle qui est
+peuvent aussi être notifiés d’une autre manière, mais contre récépissé.
+3 Pour les notifications à faire à l’étranger, la procédure est celle qui
+est prévue par les conventions internationales; en l’absence de conventions, la notification est faite par l’intermédiaire du Département fédéral de justice et police.
 
-prévue par les conventions internationales; en l'absence de conventions, la notification est faite par l'intermédiaire du Département fédéral de justice et police.
 Art. 11
 Notification par
 publication
 
-1 Lorsque l'adresse du destinataire est inconnue, la notification a lieu
+1 Lorsque l’adresse du destinataire est inconnue, la notification a lieu
+par publication. La demande n’est notifiée par cette voie que si le demandeur a fait les démarches qu’on pouvait exiger de lui pour découvrir l’adresse du défendeur.
+2 La notification qui doit être faite à l’étranger peut aussi avoir lieu par
 
-par publication. La demande n'est notifiée par cette voie que si le demandeur a fait les démarches qu'on pouvait exiger de lui pour découvrir l'adresse du défendeur.
-2 La notification qui doit être faite à l'étranger peut aussi avoir lieu par
-publication si l'on doit admettre qu'il serait impossible de l'obtenir.
+publication si l’on doit admettre qu’il serait impossible de l’obtenir.
 3 La publication se fait par insertion dans la Feuille fédérale et, si le
-juge l'estime utile, dans d'autres journaux. La notification est réputée
-faite le jour où paraît la Feuille fédérale.
 
+juge l’estime utile, dans d’autres journaux. La notification est réputée
+faite le jour où paraît la Feuille fédérale.
 Art. 12
 Conséquences
-de l'omission
+de l’omission
 et du défaut
 
 1 A moins que la loi n’y attache d’autres effets, l’omission d’un acte de
-procédure a pour seule conséquence que l'instance suit son cours sans
-l'acte omis.
-2 Lorsqu'une partie fait défaut à une audience, celle-ci a néanmoins
-
-lieu. Les conclusions et moyens présentés jusqu'alors par la partie défaillante restent acquis.
-3 Lorsque, par suite de l'omission d'une écriture ou du défaut d'une
-
-partie, des faits avancés par la partie adverse n'ont pas été contestés, la
-preuve doit être néanmoins ordonnée s'il y a des raisons de douter de
+procédure a pour seule conséquence que l’instance suit son cours sans
+l’acte omis.
+2 Lorsqu’une partie fait défaut à une audience, celle-ci a néanmoins
+lieu. Les conclusions et moyens présentés jusqu’alors par la partie défaillante restent acquis.
+3 Lorsque, par suite de l’omission d’une écriture ou du défaut d’une
+partie, des faits avancés par la partie adverse n’ont pas été contestés, la
+preuve doit être néanmoins ordonnée s’il y a des raisons de douter de
 leur exactitude.
-4 Une copie du procès-verbal de l'audience est notifiée à la partie dé-
+4 Une copie du procès-verbal de l’audience est notifiée à la partie dé-
 
-faillante. La notification n'a pas lieu lorsque, d'après l'article 11, elle
+faillante. La notification n’a pas lieu lorsque, d’après l’article 11, elle
 devrait se faire par publication.
 5 Lorsque les deux parties font défaut à une audience, le juge les invite
 
-à donner leurs raisons. S'il constate que leur défaillance est injustifiée,
-il peut rayer l'affaire du rôle et mettre les frais à leur charge par parts
+à donner leurs raisons. S’il constate que leur défaillance est injustifiée,
+il peut rayer l’affaire du rôle et mettre les frais à leur charge par parts
 égales.
 
 4
@@ -253,55 +247,52 @@ Procédure civile fédérale - LF
 Art. 13
 Restitution
 
-1 La restitution pour inobservation d'un délai ou pour défaut de com-
+1 La restitution pour inobservation d’un délai ou pour défaut de com-
 
 parution est accordée à condition que le requérant ou son mandataire
-ait été empêché, sans sa faute, d'agir ou de comparaître. La restitution
-doit être demandée dans les dix jours à compter de celui où l'empêchement a cessé. En cas d'inobservation d'un délai, l'acte omis doit être
-accompli dans ces dix jours. Le requérant doit rendre l'empêchement
-plausible.
-2 La restitution est refusée si elle n'influence manifestement pas l'issue
-
+ait été empêché, sans sa faute, d’agir ou de comparaître. La restitution
+doit être demandée dans les dix jours à compter de celui où l’empêchement a cessé. En cas d’inobservation d’un délai, l’acte omis doit
+être accompli dans ces dix jours. Le requérant doit rendre l’empêchement plausible.
+2 La restitution est refusée si elle n’influence manifestement pas l’issue
 du procès.
-3 Le juge délégué statue sur la requête lorsque c'est lui qui a ordonné
+3 Le juge délégué statue sur la requête lorsque c’est lui qui a ordonné
 
-l'acte de procédure omis; dans les autres cas, le tribunal est compétent.
+l’acte de procédure omis; dans les autres cas, le tribunal est compétent.
 
 Titre quatrième: Parties et participation de tiers au procès
 Art. 14
-Capacité d'ester
+Capacité d’ester
 en justice
 
-Toute personne est capable d'ester en justice dans la mesure où elle a
-l'exercice des droits civils.
+Toute personne est capable d’ester en justice dans la mesure où elle a
+l’exercice des droits civils.
+Art. 15
 
 Intervention
 
-1 Celui qui rend plausible l'intérêt juridique qu'il a à ce qu'un litige
-
-Art. 15
-pendant entre d'autres personnes soit tranché en faveur de l'une des
-parties peut intervenir pour se joindre à celle-ci. Jusqu'aux débats, c'est
-le juge délégué qui décide de la recevabilité de l'intervention; aux débats, c'est le tribunal. La décision du juge délégué peut, dans les dix
-jours, être déférée au tribunal par les intéressés.
-2 En tant que l'état de la procédure le permet, l'intervenant peut articu-
-
-ler tous moyens et accomplir tous actes de procédure qui ne sont pas
+1 Celui qui rend plausible l’intérêt juridique qu’il a à ce qu’un litige
+pendant entre d’autres personnes soit tranché en faveur de l’une des
+parties peut intervenir pour se joindre à celle-ci. Jusqu’aux débats,
+c’est le juge délégué qui décide de la recevabilité de l’intervention;
+aux débats, c’est le tribunal. La décision du juge délégué peut, dans les
+dix jours, être déférée au tribunal par les intéressés.
+2 En tant que l’état de la procédure le permet, l’intervenant peut articuler tous moyens et accomplir tous actes de procédure qui ne sont pas
 incompatibles avec ceux de la partie dont il soutient la cause.
-3 Toutefois, l'intervenant peut procéder indépendamment de la partie
-dont il soutient la cause lorsqu'en vertu du droit applicable au fond le
+3 Toutefois, l’intervenant peut procéder indépendamment de la partie
+dont il soutient la cause lorsqu’en vertu du droit applicable au fond le
 jugement aura effet directement sur les rapports juridiques entre lui et
 la partie adverse.
-4 Le juge communique aussi ses ordonnances à l'intervenant; lorsque
+4 Le juge communique aussi ses ordonnances à l’intervenant; lorsque
+
 celui-ci procède de façon indépendante, toutes les notifications lui sont
 faites comme à la partie dont il soutient la cause.
-
 Art. 16
 Dénonciation
 du litige
 
-1 Lorsqu'une partie dénonce le litige à un tiers contre lequel elle estime
-avoir, si elle succombe, une action en garantie ou en dommages-inté-
+1 Lorsqu’une partie dénonce le litige à un tiers contre lequel elle es-
+
+time avoir, si elle succombe, une action en garantie ou en dommages-
 
 5
 
@@ -309,43 +300,39 @@ avoir, si elle succombe, une action en garantie ou en dommages-inté-
 
 Procédure civile
 
-rêts, ou envers lequel elle pourrait être appelée à répondre de l'issue du
-procès, ce tiers peut se joindre au dénonçant en qualité d'intervenant
-sans devoir rendre plausible un intérêt juridique.
+intérêts, ou envers lequel elle pourrait être appelée à répondre de l’issue du procès, ce tiers peut se joindre au dénonçant en qualité d’intervenant sans devoir rendre plausible un intérêt juridique.
 2 Ce droit appartient aussi aux tiers auxquels le dénoncé a de son côté,
 
 aux mêmes conditions, dénoncé le litige.
 3 Lorsque la dénonciation du litige est notifiée par le juge, il en indi-
 
-que les causes et l'état où se trouve le procès.
+que les causes et l’état où se trouve le procès.
 Art. 17
 Substitution
 de parties
 
-1 Une personne ne peut se substituer à l'une des parties qu'avec le con-
+1 Une personne ne peut se substituer à l’une des parties qu’avec le con-
 
-sentement de l'autre.
+sentement de l’autre.
 2 Le substitué et le substituant répondent solidairement des frais judi-
 
-ciaires faits jusqu'à la substitution.
-3 Le changement des personnes n'entraîne pas substitution de parties
+ciaires faits jusqu’à la substitution.
+3 Le changement des personnes n’entraîne pas substitution de parties
 
-lorsqu'il s'opère par succession universelle ou en vertu de dispositions
+lorsqu’il s’opère par succession universelle ou en vertu de dispositions
 légales spéciales.
 Art. 18
 Représentation
 des parties
 
-1 Sous réserve de l'article 29, 5e alinéa, de la loi fédérale d'organisation
+1 Sous réserve de l’article 29, 5e alinéa, de la loi fédérale d’organisation judiciaire du 16 décembre 194310, les parties peuvent procéder
+elles-mêmes ou se faire représenter par un mandataire muni d’une procuration.
+2 Les dispositions du code des obligations11 sur l’étendue et l’extinction des pouvoirs régissent aussi les effets de la procuration à l’égard
+du tribunal.
+3 Le juge annule d’office les actes de procédure faits pas un mandataire
 
-judiciaire du 16 décembre 194310, les parties peuvent procéder ellesmêmes ou se faire représenter par un mandataire muni d'une procuration.
-2 Les dispositions du code des obligations11 sur l'étendue et l'extinction
-
-des pouvoirs régissent aussi les effets de la procuration à l'égard du
-tribunal.
-3 Le juge annule d'office les actes de procédure faits pas un mandataire
-sans pouvoirs et qui n'ont pas été ratifiés par le représenté. Les frais de
-l'instance sont mis à la charge du mandataire.
+sans pouvoirs et qui n’ont pas été ratifiés par le représenté. Les frais de
+l’instance sont mis à la charge du mandataire.
 
 Titre cinquième: Echange des écritures
 Art. 19
@@ -354,15 +341,17 @@ des moyens
 de demande
 et de défense
 
-1 Les parties articulent à la fois tous leurs moyens de demande ou de
-défense. L'article 30, 1er alinéa, est réservé.
-2 L'état de fait et les moyens de preuve peuvent encore être complétés
-
-au cours de l'échange ultérieur d'écritures, s'il a lieu, et oralement pendant les débats préparatoires jusqu'au début de l'administration des
-preuves. Ils ne peuvent l'être subséquemment que si le retard est excu10
+10
 11
 
 6
+
+1 Les parties articulent à la fois tous leurs moyens de demande ou de
+défense. L’article 30, 1er alinéa, est réservé.
+2 L’état de fait et les moyens de preuve peuvent encore être complétés
+au cours de l’échange ultérieur d’écritures, s’il a lieu, et oralement
+pendant les débats préparatoires jusqu’au début de l’administration des
+preuves. Ils ne peuvent l’être subséquemment que si le retard est excu-
 
 RS 173.110
 RS 220
@@ -371,7 +360,7 @@ Procédure civile fédérale - LF
 
 273
 
-sable ou si de nouveaux moyens peuvent être pris d'office en considération conformément à l'article 3, 2e alinéa, 2e phrase. Ces mêmes conditions s'appliquent à la partie qui n'a pas produit un mémoire dans le
+sable ou si de nouveaux moyens peuvent être pris d’office en considération conformément à l’article 3, 2e alinéa, 2e phrase. Ces mêmes conditions s’appliquent à la partie qui n’a pas produit un mémoire dans le
 délai fixé.
 3 Les frais occasionnés par le retard sont à la charge de la partie qui
 
@@ -384,29 +373,28 @@ mémoires
 
 chaque partie adverse. Lorsque plusieurs demandeurs ou plusieurs défendeurs ont constitué un mandataire commun, il suffit de leur notifier
 un seul exemplaire.
-2 Lorsqu'il manque des exemplaires ou la procuration écrite du mandataire, il est procédé selon l'article 30, 2e alinéa, de la loi fédérale d'organisation judiciaire du 16 décembre 194312 et lorsque le mémoire est
+2 Lorsqu’il manque des exemplaires ou la procuration écrite du mandataire, il est procédé selon l’article 30, 2e alinéa, de la loi fédérale d’organisation judiciaire du 16 décembre 194312 et lorsque le mémoire est
 insuffisant dans la forme ou inconvenant, selon le 3e alinéa.
 
 Art. 21
 Litispendance
 
-1 L'instance est introduite par le dépôt de la demande écrite au Tribu-
+1 L’instance est introduite par le dépôt de la demande écrite au Tribu-
 
 nal fédéral.
 2 Le tribunal reste compétent même si les faits constitutifs de sa com-
 
-pétence sont modifiés subséquemment. L'aliénation en cours d'instance
-de l'objet en litige ou la cession du droit litigieux n'influence pas la
-qualité pour agir ou défendre.
-3 Pour le surplus, la litispendance n'a pas pour effet de fixer l'état de
+pétence sont modifiés subséquemment. L’aliénation en cours d’instance de l’objet en litige ou la cession du droit litigieux n’influence
+pas la qualité pour agir ou défendre.
+3 Pour le surplus, la litispendance n’a pas pour effet de fixer l’état de
+fait à l’époque du dépôt de la demande.
 
-fait à l'époque du dépôt de la demande.
 Art. 22
 Causes
 d’irrecevabilité
 
-La demande est irrecevable lorsque l'action est déjà pendante ou a déjà
-été l'objet d'un jugement passé en force.
+La demande est irrecevable lorsque l’action est déjà pendante ou a déjà
+été l’objet d’un jugement passé en force.
 Art. 23
 
 Demande
@@ -429,7 +417,7 @@ Tribunal fédéral;
 
 d.
 
-L'exposé clair des faits motivant les conclusions (art. 19);
+L’exposé clair des faits motivant les conclusions (art. 19);
 
 RS 173.110
 
@@ -441,7 +429,7 @@ Procédure civile
 
 e.
 
-L'indication précise, pour chaque fait, des preuves offertes,
+L’indication précise, pour chaque fait, des preuves offertes,
 avec mention des numéros du bordereau des annexes (let. f);
 
 f.
@@ -450,7 +438,7 @@ Le bordereau numéroté des annexes;
 
 g.
 
-La date de l'acte et la signature de l'auteur.
+La date de l’acte et la signature de l’auteur.
 
 Art. 24
 Cumul d’actions
@@ -459,31 +447,30 @@ Cumul d’actions
 
 1 Le demandeur qui entend exercer plusieurs actions contre le même
 
-défendeur peut les joindre dans une seule demande si le Tribunal fédéral est compétent pour connaître de chacune d'elles. Cette condition
-n'est pas exigée pour des prétentions accessoires.
+défendeur peut les joindre dans une seule demande si le Tribunal fédéral est compétent pour connaître de chacune d’elles. Cette condition
+n’est pas exigée pour des prétentions accessoires.
 2 Plusieurs personnes peuvent agir comme demandeurs ou être action-
 
 nées comme défendeurs par la même demande:
 a.
 
-S'il existe entre elles, en raison de l'objet litigieux, une communauté de droit ou si leurs droits ou leurs obligations dérivent de la même cause matérielle et juridique. Le juge peut appeler en cause un tiers qui fait partie de la communauté de
-droit. L'appelé en cause devient partie au procès;
+S’il existe entre elles, en raison de l’objet litigieux, une communauté de droit ou si leurs droits ou leurs obligations dérivent de la même cause matérielle et juridique. Le juge peut appeler en cause un tiers qui fait partie de la communauté de
+droit. L’appelé en cause devient partie au procès;
 
 b.
 
 Si des prétentions de même nature et reposant sur une cause
 matérielle et juridique essentiellement de même nature forment
-l'objet du litige et que la compétence du Tribunal fédéral soit
-donnée à l'égard de chacune d'elles.
+l’objet du litige et que la compétence du Tribunal fédéral soit
+donnée à l’égard de chacune d’elles.
 
-3 Le juge peut en tout état de cause ordonner la disjonction, s'il l'estime
-opportun.
+3 Le juge peut en tout état de cause ordonner la disjonction, s’il l’estime opportun.
 
 Art. 25
 Action en constatation de droit
 
-Une action peut être intentée à l'effet de faire constater l'existence ou
-l'inexistence d'un rapport de droit lorsque le demandeur a un intérêt
+Une action peut être intentée à l’effet de faire constater l’existence ou
+l’inexistence d’un rapport de droit lorsque le demandeur a un intérêt
 juridique à une constatation immédiate.
 Art. 26
 
@@ -492,44 +479,43 @@ de la demande
 
 1 Le demandeur peut modifier ses conclusions ou en prendre de plus
 
-amples, pourvu qu'elles soient en connexité avec la demande primitive.
-2 L'allégation de faits nouveaux à l'appui des conclusions modifiées
+amples, pourvu qu’elles soient en connexité avec la demande primitive.
+2 L’allégation de faits nouveaux à l’appui des conclusions modifiées
+n’est possible que dans les limites de l’article 19, 2e et 3e alinéas.
 
-n'est possible que dans les limites de l'article 19, 2e et 3e alinéas.
 Art. 27
 Retrait
 de la demande
 
-1 Le demandeur peut retirer sa demande avant qu'elle soit notifiée au
+8
+
+1 Le demandeur peut retirer sa demande avant qu’elle soit notifiée au
 
 défendeur. Le juge délégué le rend attentif à cette faculté lorsque la
 demande est irrecevable pour vice de forme.
-2 Si dans les vingt jours, l'instance est réintroduite et le vice réparé, le
-début de la litispendance est reporté au jour du dépôt de la première
-
-8
 
 Procédure civile fédérale - LF
 
 273
 
-demande. Il en va de même dans le cas où le tribunal a éconduit le demandeur pour vice de forme.
-3 Après que la demande a été notifiée, elle ne peut être retirée qu'avec
-le consentement du défendeur; à ce défaut, le retrait vaut désistement.
-L'article 73, 3e alinéa, est réservé.
+2 Si dans les vingt jours, l’instance est réintroduite et le vice réparé, le
 
+début de la litispendance est reporté au jour du dépôt de la première
+demande. Il en va de même dans le cas où le tribunal a éconduit le demandeur pour vice de forme.
+3 Après que la demande a été notifiée, elle ne peut être retirée qu’avec
+
+le consentement du défendeur; à ce défaut, le retrait vaut désistement.
+L’article 73, 3e alinéa, est réservé.
 Art. 28
 Notification
 de la demande
 
-1 La demande est notifiée au défendeur avec fixation d'un délai pour y
-
+1 La demande est notifiée au défendeur avec fixation d’un délai pour y
 répondre.
-2 Si le défendeur requiert des sûretés en garantie des dépens confor-
-
-mément à l'article 150, 2e alinéa, de la loi fédérale d'organisation judiciaire du 16 décembre 194313, le cours du délai pour la réponse est
-suspendu. Le juge fixe un nouveau délai pour la réponse dès qu'il a
+2 Si le défendeur requiert des sûretés en garantie des dépens conformément à l’article 150, 2e alinéa, de la loi fédérale d’organisation judiciaire du 16 décembre 194313, le cours du délai pour la réponse est
+suspendu. Le juge fixe un nouveau délai pour la réponse dès qu’il a
 rejeté la requête ou que les sûretés ont été fournies.
+
 Art. 29
 Réponse
 à la demande
@@ -538,7 +524,7 @@ La réponse à la demande doit contenir:
 a.
 
 Toutes les exceptions contre la recevabilité de la demande,
-avec motifs à l'appui;
+avec motifs à l’appui;
 
 b.
 
@@ -551,14 +537,14 @@ Le cas échéant, la demande reconventionnelle du défendeur
 
 d.
 
-La réponse aux moyens de la demande et l'exposé clair des
-faits motivant les conclusions (art. 19). Les motifs à l'appui de
+La réponse aux moyens de la demande et l’exposé clair des
+faits motivant les conclusions (art. 19). Les motifs à l’appui de
 la demande reconventionnelle peuvent être joints à la réponse
 ou être présentés séparément;
 
 e.
 
-L'indication précise, pour chaque fait, des preuves et contrepreuves, avec mention des numéros du bordereau des annexes
+L’indication précise, pour chaque fait, des preuves et contrepreuves, avec mention des numéros du bordereau des annexes
 (let. f), ainsi que les oppositions contre les preuves invoquées
 par le demandeur;
 
@@ -568,7 +554,7 @@ Le bordereau numéroté des annexes;
 
 g.
 
-La date de l'acte et la signature de l'auteur.
+La date de l’acte et la signature de l’auteur.
 
 Art. 30
 Limitation
@@ -578,7 +564,7 @@ de la réponse
 
 1 Le juge délégué peut ordonner que la réponse soit limitée à la ques-
 
-tion de la recevabilité de la demande s'il a des doutes sérieux à ce sujet
+tion de la recevabilité de la demande s’il a des doutes sérieux à ce sujet
 ou si le défendeur émet de tels doutes sitôt après la notification de la
 demande.
 
@@ -590,28 +576,28 @@ RS 173.110
 
 Procédure civile
 
-2 Si cette limitation n'avait pas sa raison d'être, l'échange d'écritures est
+2 Si cette limitation n’avait pas sa raison d’être, l’échange d’écritures
+est complété.
 
-complété.
 Art. 31
 Demande reconventionnelle
 
 1 Le défendeur peut former une demande reconventionnelle pour les
 
-prétentions visées à l'article 41 de la loi fédérale d'organisation judiciaire du 16 décembre 194314.15 Sa prétention doit avoir une connexité
+prétentions visées à l’article 41 de la loi fédérale d’organisation judiciaire du 16 décembre 194314.15 Sa prétention doit avoir une connexité
 juridique avec la demande principale ou les deux prétentions doivent
 être compensables.
 2 La demande reconventionnelle demeure pendante même lorsque la
 demande principale devient caduque.
 
 Art. 32
-Echange ultérieur d'écritures
+Echange ultérieur d’écritures
 
 1 La réponse est notifiée au demandeur, le cas échéant avec fixation
 
-d'un délai pour répondre à la demande reconventionnelle. Les articles
-28 et 29, lettres a, b, d à g, s'appliquent par analogie.
-2 Le juge délégué ordonne une réplique s'il est indiqué que le demandeur se détermine par écrit sur les allégations de la réponse. Dans les
+d’un délai pour répondre à la demande reconventionnelle. Les articles
+28 et 29, lettres a, b, d à g, s’appliquent par analogie.
+2 Le juge délégué ordonne une réplique s’il est indiqué que le demandeur se détermine par écrit sur les allégations de la réponse. Dans les
 mêmes conditions, un délai peut être imparti au défendeur pour présenter une duplique.
 
 Art. 33
@@ -621,23 +607,19 @@ de moyens
 de preuve
 
 1 Chaque partie doit joindre à son mémoire un dossier avec bordereau
-
-numéroté, comprenant les pièces qu'elle invoque à titre de preuves et,
-en cas d'inscription dans des registres publics, des extraits vidimés de
-ces registres. Réserve est faite de la dispense de produire selon l'article
+numéroté, comprenant les pièces qu’elle invoque à titre de preuves et,
+en cas d’inscription dans des registres publics, des extraits vidimés de
+ces registres. Réserve est faite de la dispense de produire selon l’article
 53. Si les annexes sont volumineuses, les parties signalent les passages
-qu'elles invoquent.
-2 Lorsqu'une partie n'a pas en sa possession les pièces dont elle entend
-
+qu’elles invoquent.
+2 Lorsqu’une partie n’a pas en sa possession les pièces dont elle entend
 se servir, elle indique les nom et adresse du détenteur. Les témoins invoqués sont désignés de la même manière.
 
 Titre sixième: Procédure préparatoire
 Art. 34
 Ouverture
 
-1 Après l'échange des écritures,
-
-le juge délégué ouvre la procédure
+1 Après l’échange des écritures, le juge délégué ouvre la procédure
 
 préparatoire.
 
@@ -654,10 +636,10 @@ Procédure civile fédérale - LF
 
 273
 
-2 Le juge délégué restreint la procédure en tant qu'une limitation de la
+2 Le juge délégué restreint la procédure en tant qu’une limitation de la
 
-réponse a été ordonnée en vertu de l'article 30 ou qu'une telle mesure
-se révèle désormais opportune. Il peut aussi décider que l'instruction
+réponse a été ordonnée en vertu de l’article 30 ou qu’une telle mesure
+se révèle désormais opportune. Il peut aussi décider que l’instruction
 ne portera que sur une question de fond dont la solution est de nature à
 mettre fin au litige.
 Art. 35
@@ -665,15 +647,12 @@ Débats préparatoires
 
 1 Au cours des débats préparatoires, le juge délégué discute avec les
 
-parties l'objet du litige et les engage, s'il y a lieu, à préciser, rectifier,
+parties l’objet du litige et les engage, s’il y a lieu, à préciser, rectifier,
 simplifier ou compléter leurs moyens. Les parties sont en principe
 convoquées personnellement à ces débats.
-2 Le juge délégué procède ensuite à l'administration des preuves.
-3 L'administration
-
-des preuves est renvoyée aux débats principaux
-lorsqu'il y a des raisons particulières pour que le tribunal prenne directement connaissance des faits de la cause.
-
+2 Le juge délégué procède ensuite à l’administration des preuves.
+3 L’administration des preuves est renvoyée aux débats principaux
+lorsqu’il y a des raisons particulières pour que le tribunal prenne directement connaissance des faits de la cause.
 4 Le juge délégué peut faire abstraction des débats préparatoires si les
 
 parties y consentent.
@@ -684,25 +663,24 @@ Art. 36
 Faits à prouver;
 aveu
 
-1 La preuve n'est admise que pour établir des faits pertinents; elle ne
-porte que sur des faits contestés, sauf le cas où le juge doit d'office
-faire la lumière et sous réserve de l'article 12, 3e alinéa.
-2 Le juge décide, en tenant compte de l'ensemble des allégations d'une
-
-partie et de son attitude au cours du procès, si, en l'absence d'un aveu
+1 La preuve n’est admise que pour établir des faits pertinents; elle ne
+porte que sur des faits contestés, sauf le cas où le juge doit d’office
+faire la lumière et sous réserve de l’article 12, 3e alinéa.
+2 Le juge décide, en tenant compte de l’ensemble des allégations d’une
+partie et de son attitude au cours du procès, si, en l’absence d’un aveu
 formel de sa part, un fait doit être tenu pour contesté par elle.
-3 Le juge apprécie librement jusqu'à quel point la révocation de l'aveu
+3 Le juge apprécie librement jusqu’à quel point la révocation de l’aveu
 ou les additions ou restrictions qui lui sont apportées lui font perdre sa
 valeur.
-4 Il décide de même jusqu'à quel point un aveu extrajudiciaire rend la
+4 Il décide de même jusqu’à quel point un aveu extrajudiciaire rend la
 preuve superflue.
 
 Art. 37
 Décision sur
 les preuves
 
-Le juge n'est pas lié par les offres de preuves des parties; il ne retient
-que les preuves nécessaires. Il peut ordonner des preuves que les parties n'ont pas offertes.
+Le juge n’est pas lié par les offres de preuves des parties; il ne retient
+que les preuves nécessaires. Il peut ordonner des preuves que les parties n’ont pas offertes.
 
 11
 
@@ -718,31 +696,30 @@ des parties et
 consultation
 des pièces
 
-Les parties ont le droit d'assister à l'administration des preuves et de
+Les parties ont le droit d’assister à l’administration des preuves et de
 prendre connaissance des pièces produites. Lorsque la sauvegarde de
-secrets d'affaires d'une partie ou d'un tiers l'exige, le juge doit prendre
-connaissance d'une preuve hors de la présence de la partie adverse ou
-des deux parties.
+secrets d’affaires d’une partie ou d’un tiers l’exige, le juge doit prendre connaissance d’une preuve hors de la présence de la partie adverse
+ou des deux parties.
 Art. 39
 
 Preuves à faire
-à l'étranger
+à l’étranger
 
-Si des preuves doivent être faites à l'étranger, il y est procédé par la
+Si des preuves doivent être faites à l’étranger, il y est procédé par la
 voie de commission rogatoire. Dans le cas où la preuve peut être recueillie par un agent diplomatique ou consulaire suisse, la requête lui
 est adressée.
 Art. 40
 
 Libre appréciation des preuves
 
-Le juge apprécie les preuves selon sa libre conviction. Il prend en considération l'attitude des parties au cours du procès, par exemple le défaut d'obtempérer à une convocation personnelle, le refus de répondre
+Le juge apprécie les preuves selon sa libre conviction. Il prend en considération l’attitude des parties au cours du procès, par exemple le défaut d’obtempérer à une convocation personnelle, le refus de répondre
 à une question du juge ou de produire des moyens de preuve requis.
 Art. 41
 
 Conservation
 de la preuve
 
-Le juge délégué prend les mesures nécessaires pour s'assurer les preuves qui risquent de disparaître. Avant le dépôt de la demande, ce soin
+Le juge délégué prend les mesures nécessaires pour s’assurer les preuves qui risquent de disparaître. Avant le dépôt de la demande, ce soin
 incombe à la juridiction cantonale.
 
 2. Moyens de preuve
@@ -750,12 +727,6 @@ a. Témoins
 Art. 42
 Droit de refuser
 de témoigner
-
-16
-
-12
-
-RS 311.0
 
 1 Peuvent refuser de déposer:
 
@@ -767,46 +738,55 @@ exposerait à des poursuites pénales, à un grave déshonneur ou
 degré en ligne collatérale, leurs parents adoptifs ou leur enfant
 adoptif;
 
-b.
+abis.16 Les personnes qui, en vertu de l’art. 27bis du code pénal17,
+n’encourront aucune peine et ne feront l’objet d’aucune me16
 
-Les personnes visées par l'article 321, chiffre 1, du code pénal
-suisse16, lorsqu'elles sont interrogées sur des faits qui, d'après
-cette disposition, rentrent dans le secret professionnel, à moins
-que l'intéressé n'ait consenti à la révélation du secret.
+17
+
+12
+
+Introduite par le ch. I 2 de la LF du 23 juin 2000 sur l'adaptation de la législation fédérale
+à la garantie du secret de rédaction, en vigueur depuis le 1er fév. 2001 (RO 2001 118 120;
+FF 1999 7145).
+RS 311.0
 
 Procédure civile fédérale - LF
 
 273
 
-2 Le juge peut dispenser le témoin de révéler d'autres secrets professionnels, ainsi qu'un secret d'affaires, lorsque, malgré les mesures de
-précaution de l'article 38, l'intérêt du témoin à garder le secret l'emporte sur l'intérêt d'une partie à le révéler.
+sure de coercition fondée sur le droit de procédure si elles refusent de témoigner;
+b.
+
+Les personnes visées par l’article 321, chiffre 1, du code pénal
+suisse18, lorsqu’elles sont interrogées sur des faits qui, d’après
+cette disposition, rentrent dans le secret professionnel, à moins
+que l’intéressé n’ait consenti à la révélation du secret.
+
+2 Le juge peut dispenser le témoin de révéler d’autres secrets professionnels, ainsi qu’un secret d’affaires, lorsque, malgré les mesures de
+précaution de l’article 38, l’intérêt du témoin à garder le secret l’emporte sur l’intérêt d’une partie à le révéler.
 3 Les fonctionnaires ne sont tenus de témoigner sur des faits dont ils
 
-ont eu connaissance dans l'exercice de leurs fonctions que dans les limites du droit administratif fédéral ou cantonal.
+ont eu connaissance dans l’exercice de leurs fonctions que dans les limites du droit administratif fédéral ou cantonal.
 Art. 43
 Citation
 du témoin
 
 La citation énonce sommairement les faits sur lesquels le témoin sera
 entendu. Mention est faite du droit du témoin à être indemnisé et des
-conséquences d'une absence injustifiée.
+conséquences d’une absence injustifiée.
+Art. 44
 
 Défaut
 du témoin
 
-1 Le témoin qui se prévaut du droit de refuser de déposer n'est pas dis-
-
-Art. 44
-pensé d'obtempérer à la citation, à moins qu'elle n'ait été expressément
-révoquée.
+1 Le témoin qui se prévaut du droit de refuser de déposer n’est pas dispensé d’obtempérer à la citation, à moins qu’elle n’ait été expressément révoquée.
 2 Le témoin qui, sans excuse suffisante, ne comparaît pas est condamné
 
 aux frais occasionnés par son absence. Il peut être amené de force à
-l'audience.
-3 Le témoin qui, sans excuse suffisante, n'obtempère pas à la seconde
-
-citation ou qui, malgré la menace de sanctions pénales, refuse sans raison légitime de déposer est passible des arrêts jusqu'à dix jours ou
-d'une amende de 300 francs au plus.
+l’audience.
+3 Le témoin qui, sans excuse suffisante, n’obtempère pas à la seconde
+citation ou qui, malgré la menace de sanctions pénales, refuse sans raison légitime de déposer est passible des arrêts jusqu’à dix jours ou
+d’une amende de 300 francs au plus.
 4 Le juge délégué statue sur le droit de refuser de témoigner et pro-
 
 nonce la peine pour insoumission; aux débats, ces pouvoirs appartiennent au tribunal.
@@ -816,18 +796,9 @@ Audition
 1 Chaque témoin est entendu hors de la présence des témoins qui res-
 
 tent à entendre. Si ses déclarations sont en contradiction avec celles
-d'autres témoins, il peut être confronté avec eux.
-2 Le témoin est avisé, le cas échéant, de son droit de refuser de dépo-
+d’autres témoins, il peut être confronté avec eux.
 
-ser; il est invité à dire la vérité et rendu attentif aux sanctions pénales
-que l'article 307 du code pénal suisse17 attache au faux témoignage.
-Art. 46
-Droit d'interroger
-
-17
-
-Le juge procède lui-même à l'audition du témoin. Il donne aux parties
-l'occasion de demander que le témoin précise et complète sa déposition; le juge prononce sur l'admissibilité des questions proposées.
+18
 
 RS 311.0
 
@@ -837,13 +808,24 @@ RS 311.0
 
 Procédure civile
 
+2 Le témoin est avisé, le cas échéant, de son droit de refuser de dépo-
+
+ser; il est invité à dire la vérité et rendu attentif aux sanctions pénales
+que l’article 307 du code pénal suisse19 attache au faux témoignage.
+Art. 46
+Droit
+d’interroger
+
+Le juge procède lui-même à l’audition du témoin. Il donne aux parties
+l’occasion de demander que le témoin précise et complète sa déposition; le juge prononce sur l’admissibilité des questions proposées.
 Art. 47
+
 Audition par
 commission
 rogatoire
 
-Afin d'éviter des frais disproportionnés, le juge du domicile du témoin
-peut être requis de l'entendre. L'audition a lieu dans les formes prescrites par le droit cantonal.
+Afin d’éviter des frais disproportionnés, le juge du domicile du témoin
+peut être requis de l’entendre. L’audition a lieu dans les formes prescrites par le droit cantonal.
 Art. 48
 
 Indemnité
@@ -851,230 +833,219 @@ au témoin
 
 Le témoin a droit au remboursement de ses frais de déplacement. Si
 son absence lui a causé une perte de gain, il en est aussi indemnisé; il
-l'est pleinement s'il a besoin de ce gain pour vivre, sinon le juge lui
+l’est pleinement s’il a besoin de ce gain pour vivre, sinon le juge lui
 alloue une indemnité équitable.
 Art. 49
 
 Renseignements
 écrits
 
-Le juge peut recueillir des renseignements écrits auprès d'autorités et,
+Le juge peut recueillir des renseignements écrits auprès d’autorités et,
 exceptionnellement, auprès de particuliers. Il décide librement si ces
-renseignements ont la valeur d'une preuve ou s'ils doivent être confirmés par témoignage en justice.
+renseignements ont la valeur d’une preuve ou s’ils doivent être confirmés par témoignage en justice.
 
 b. Titres
 Art. 50
 Obligation des
 parties de produire des titres
 
-1 Chaque partie est tenue de produire en justice les titres qu'elle détient. Si elle conteste être en possession d'un titre, elle peut être invitée, sous les peines de droit, conformément à l'article 64, à indiquer le
+1 Chaque partie est tenue de produire en justice les titres qu’elle détient. Si elle conteste être en possession d’un titre, elle peut être invitée, sous les peines de droit, conformément à l’article 64, à indiquer le
 lieu où il se trouve.
-2 Le juge apprécie, conformément à l'article 40, l'attitude d'une partie
-qui refuse de produire un titre ou d'indiquer où il se trouve, ou qui intentionnellement fait disparaître le titre ou le rend inutilisable.
+2 Le juge apprécie, conformément à l’article 40, l’attitude d’une partie
+qui refuse de produire un titre ou d’indiquer où il se trouve, ou qui intentionnellement fait disparaître le titre ou le rend inutilisable.
+
+19
+
+14
+
+RS 311.0
+
+Procédure civile fédérale - LF
+
+273
 
 Art. 51
 Obligation des
 tiers de produire
 des titres
 
-1 Les tiers sont tenus de produire en justice les titres qu'ils détiennent.
+1 Les tiers sont tenus de produire en justice les titres qu’ils détiennent.
 Ils sont dispensés de cette obligation lorsque les titres se rapportent à
 des faits sur lesquels ils pourraient refuser de témoigner en vertu de
-l'article 42. Si le refus n'est fondé que pour certains passages pouvant
-être soustraits aux regards par l'apposition de scellés ou d'une autre
+l’article 42. Si le refus n’est fondé que pour certains passages pouvant
+être soustraits aux regards par l’apposition de scellés ou d’une autre
 manière, le détenteur doit produire le titre sous cette précaution.
-2 Le tiers qui conteste être en possession d'un titre peut être entendu
-
+2 Le tiers qui conteste être en possession d’un titre peut être entendu
 comme témoin pour fournir tous renseignements sur le lieu où il se
 trouve.
-3 Le juge applique par analogie l'article 44, 3e et 4e alinéas, au tiers qui
-
-n'obtempère pas à la sommation de produire un titre ou qui refuse de le
-faire.
-
-14
-
-Procédure civile fédérale - LF
-
-273
-
+3 Le juge applique par analogie l’article 44, 3e et 4e alinéas, au tiers qui
+n’obtempère pas à la sommation de produire un titre ou qui refuse de
+le faire.
 4 Les dispositions particulières qui régissent la production des titres
-d'administrations publiques de la Confédération et des cantons sont réservées.
+d’administrations publiques de la Confédération et des cantons sont réservées.
 
 Art. 52
 Mode de
 procéder
 
-1 Le titre est produit en original, en copie vidimée ou en copie photographique. Le juge peut ordonner la production de l'original.
-2 Avec
+1 Le titre est produit en original, en copie vidimée ou en copie photographique. Le juge peut ordonner la production de l’original.
+2 Avec l’autorisation du juge, les passages qui ne servent pas à la
+preuve peuvent être, par l’apposition de scellés ou d’une autre manière, soustraits à la vue du juge et des parties.
 
-l'autorisation du juge, les passages qui ne servent pas à la
-preuve peuvent être, par l'apposition de scellés ou d'une autre manière,
-soustraits à la vue du juge et des parties.
 Art. 53
-
 Consultation
 sur place
 
-Les titres dont la production en justice n'est pas possible en raison de
+Les titres dont la production en justice n’est pas possible en raison de
 leur nature ou léserait des intérêts légitimes peuvent être consultés sur
 place.
+Art. 54
 
 Contestation
 de l’authenticité
 
-1 Lorsqu'un titre est argué de faux et que son authenticité prête à des
+1 Lorsqu’un titre est argué de faux et que son authenticité prête à des
 
-Art. 54
 doutes, le juge ordonne les preuves nécessaires.
-2 Si la falsification d'un titre est l'objet d'une poursuite pénale, le juge
+2 Si la falsification d’un titre est l’objet d’une poursuite pénale, le juge
 
-peut suspendre le procès jusqu'à droit connu.
+peut suspendre le procès jusqu’à droit connu.
 
 c. Inspection oculaire
 Art. 55
 Obligation de
 se prêter
-à l'inspection
+à l’inspection
 
-1 Chaque partie est tenue de se prêter à l'inspection de sa personne et
+1 Chaque partie est tenue de se prêter à l’inspection de sa personne et
 
-des choses qui sont en sa possession. Le juge apprécie conformément à
-l'article 40 le refus d'une partie.
-2 Les tiers sont tenus de se prêter à l'inspection des choses en leur pos-
-
-session, en tant qu'ils ne sont pas fondés à s'y opposer en vertu de l'article 42, appliqué par analogie. Un refus injustifié entraîne les sanctions prévues à l'article 44, 3e et 4e alinéas. Le juge peut en outre requérir l'aide de la police pour avoir accès aux immeubles.
-3 Si la chose à inspecter peut être apportée au tribunal, elle est produite
-de la même manière qu'un titre.
-
-Art. 56
-Mode de
-procéder
-
-1 Au besoin, le juge convoque les témoins et les experts à l'inspection.
-2 S'il n'est pas nécessaire ou opportun que le juge ait une connaissance
-
+des choses qui sont en sa possession. Le juge apprécie conformément
+à l’article 40 le refus d’une partie.
 15
 
 273
 
 Procédure civile
 
-directe du fait, il peut ordonner que l'expert procède seul à l'inspection.
-3 Les parties ne participent pas à l'inspection lorsque la sauvegarde
+2 Les tiers sont tenus de se prêter à l’inspection des choses en leur pos-
 
-d'un secret, conformément à l'article 38, 2e phrase, ou la nature de la
-visite l'exige.
+session, en tant qu’ils ne sont pas fondés à s’y opposer en vertu de
+l’article 42, appliqué par analogie. Un refus injustifié entraîne les sanctions prévues à l’article 44, 3e et 4e alinéas. Le juge peut en outre requérir l’aide de la police pour avoir accès aux immeubles.
+3 Si la chose à inspecter peut être apportée au tribunal, elle est produite
+de la même manière qu’un titre.
+
+Art. 56
+Mode de
+procéder
+
+1 Au besoin, le juge convoque les témoins et les experts à l’inspection.
+2 S’il n’est pas nécessaire ou opportun que le juge ait une connaissance
+directe du fait, il peut ordonner que l’expert procède seul à l’inspection.
+3 Les parties ne participent pas à l’inspection lorsque la sauvegarde
+d’un secret, conformément à l’article 38, 2e phrase, ou la nature de la
+visite l’exige.
 
 d. Experts
 Art. 57
 Mission
 
 1 Lorsque le juge doit être éclairé sur des circonstances de la cause qui
-exigent des connaissances spéciales, il se fait assister par un ou plusieurs experts. Ceux-ci participent à l'instruction de la cause dans la
-mesure fixée par le juge et donnent leur avis sur les questions qu'il leur
-soumet.
-2 Le juge donne aux parties l'occasion de s'exprimer sur le libellé des
-
+exigent des connaissances spéciales, il se fait assister par un ou plusieurs experts. Ceux-ci participent à l’instruction de la cause dans la
+mesure fixée par le juge et donnent leur avis sur les questions qu’il
+leur soumet.
+2 Le juge donne aux parties l’occasion de s’exprimer sur le libellé des
 questions à poser aux experts et de proposer des modifications et des
 adjonctions.
+
 Art. 58
 Nomination
 
 1 Pour les experts, les causes de récusation sont celles que prévoient
 
-pour les juges les articles 22 et 23 de la loi fédérale d'organisation judiciaire du 16 décembre 194318.
-2 Le juge donne aux parties l'occasion de faire leurs objections contre
-les personnes qu'il se propose de désigner comme experts.
+pour les juges les articles 22 et 23 de la loi fédérale d’organisation judiciaire du 16 décembre 194320.
+2 Le juge donne aux parties l’occasion de faire leurs objections contre
+les personnes qu’il se propose de désigner comme experts.
 
-Art. 59
-Obligations
-
-1 L'expert doit exécuter son mandat en toute conscience et garder une
-
-parfaite impartialité. Il est rendu attentif à ce devoir au moment de sa
-nomination.
-2 L'expert qui s'acquitte négligemment de sa mission encourt une
-amende disciplinaire conformément à l'article 31, 1er alinéa, de la loi
-fédérale d'organisation judiciaire du 16 décembre 194319 .
-
-Art. 60
-Rapport
-
-1 L'expert fournit son rapport motivé, soit par écrit dans le délai qui lui
-
-a été imparti, soit de vive voix à l'audience; dans ce cas, il en est dressé
-procès-verbal. S'il y a plusieurs experts, ils rédigent un rapport commun quand leurs avis concordent; sinon, ils présentent des rapports
-distincts. Si le rapport répond aux exigences, les parties en reçoivent
-
-18
-19
+20
 
 16
 
-RS 173.110
 RS 173.110
 
 Procédure civile fédérale - LF
 
 273
 
-copie. Il leur est loisible de requérir des éclaircissements et des compléments ou une nouvelle expertise.
+Art. 59
+Obligations
+
+1 L’expert doit exécuter son mandat en toute conscience et garder une
+parfaite impartialité. Il est rendu attentif à ce devoir au moment de sa
+nomination.
+2 L’expert qui s’acquitte négligemment de sa mission encourt une
+amende disciplinaire conformément à l’article 31, 1er alinéa, de la loi
+fédérale d’organisation judiciaire du 16 décembre 194321 .
+
+Art. 60
+Rapport
+
+1 L’expert fournit son rapport motivé, soit par écrit dans le délai qui lui
+a été imparti, soit de vive voix à l’audience; dans ce cas, il en est dressé procès-verbal. S’il y a plusieurs experts, ils rédigent un rapport
+commun quand leurs avis concordent; sinon, ils présentent des rapports distincts. Si le rapport répond aux exigences, les parties en reçoivent copie. Il leur est loisible de requérir des éclaircissements et des
+compléments ou une nouvelle expertise.
 2 Le juge pose de vive voix ou par écrit les questions qui lui paraissent
 
 nécessaires pour élucider et compléter le rapport. Il peut faire appel à
-d'autres experts lorsqu'il tient le rapport pour insuffisant. L'article 58
+d’autres experts lorsqu’il tient le rapport pour insuffisant. L’article 58
 est applicable.
 Art. 61
 Indemnité
 
-L'expert a droit au remboursement de ses débours, ainsi qu'à des honoraires arbitrés par le juge.
+L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraires arbitrés par le juge.
 
 e. Interrogatoire des parties
 Art. 62
 Mode de
 procéder
 
-1 Le juge peut procéder à l'interrogatoire d'une partie afin d'établir un
-fait. S'il s'agit d'un fait dont les deux parties peuvent avoir connaissance, il les interroge toutes les deux.
-2 Avant d'interroger les parties, le juge les exhorte à dire la vérité et les
-informe qu'elles pourront être obligées à renouveler leurs déclarations
-sous les peines de droit. L'article 46 est applicable par analogie.
+1 Le juge peut procéder à l’interrogatoire d’une partie afin d’établir un
+fait. S’il s’agit d’un fait dont les deux parties peuvent avoir connaissance, il les interroge toutes les deux.
+2 Avant d’interroger les parties, le juge les exhorte à dire la vérité et les
+informe qu’elles pourront être obligées à renouveler leurs déclarations
+sous les peines de droit. L’article 46 est applicable par analogie.
 
 Art. 63
-Personnes soumises à l'interrogatoire
+Personnes soumises à
+l’interrogatoire
 
-1 La partie qui procède par l'organe d'un représentant légal est interro-
+21
 
-gée personnellement si elle est capable de discernement et si elle a
+1 La partie qui procède par l’organe d’un représentant légal est interrogée personnellement si elle est capable de discernement et si elle a
 elle-même constaté le fait; sinon, le juge entend le représentant.
-2 Si la partie est une personne morale, le juge désigne parmi les mem-
 
-bres ayant qualité d'organe celui qui est interrogé; s'il s'agit d'une société en nom collectif ou en commandite, le juge désigne l'associé qui
-est interrogé.
-3 Dans le procès d'une masse en faillite, le juge peut interroger comme
-partie aussi bien l'administrateur que le failli.
-
-Art. 64
-Affirmation
-renouvelée
-
-1 Lorsque le juge l'estime nécessaire d'après le résultat de l'interroga-
-
-toire des parties, il peut inviter l'une d'elles, sous les peines de droit, à
-renouveler ses déclarations sur des faits déterminés.
-2 Avant de l'entendre, le juge l'exhorte derechef à dire la vérité et l'informe des sanctions pénales que l'article 306 du code pénal suisse20
-attache à la fausse déclaration d'une partie en justice.
-
-20
-
-RS 311.0
+RS 173.110
 
 17
 
 273
 
 Procédure civile
+
+2 Si la partie est une personne morale, le juge désigne parmi les mem-
+
+bres ayant qualité d’organe celui qui est interrogé; s’il s’agit d’une société en nom collectif ou en commandite, le juge désigne l’associé qui
+est interrogé.
+3 Dans le procès d’une masse en faillite, le juge peut interroger comme
+
+partie aussi bien l’administrateur que le failli.
+Art. 64
+Affirmation
+renouvelée
+
+1 Lorsque le juge l’estime nécessaire d’après le résultat de l’interrogatoire des parties, il peut inviter l’une d’elles, sous les peines de droit, à
+renouveler ses déclarations sur des faits déterminés.
+2 Avant de l’entendre, le juge l’exhorte derechef à dire la vérité et l’informe des sanctions pénales que l’article 306 du code pénal suisse22
+attache à la fausse déclaration d’une partie en justice.
 
 Art. 65
 Appréciation
@@ -1084,10 +1055,9 @@ Appréciation
 la force probante des déclarations des
 
 parties.
-2 Si une partie fait défaut sans excuse suffisante bien qu'elle ait été per-
-
-sonnellement citée, ou si elle refuse de répondre, le juge apprécie cette
-attitude, conformément à l'article 40.
+2 Si une partie fait défaut sans excuse suffisante bien qu’elle ait été
+personnellement citée, ou si elle refuse de répondre, le juge apprécie
+cette attitude, conformément à l’article 40.
 
 Titre huitième: Débats principaux
 Art. 66
@@ -1095,21 +1065,32 @@ Assignation
 
 1 Les parties sont avisées de la clôture de la procédure préparatoire.
 2 Le président de la section procède aux citations pour les débats devant le tribunal.
-3 L'article 34, 2e alinéa, est applicable par analogie.
+3 L’article 34, 2e alinéa, est applicable par analogie.
 
 Art. 67
 Mesures
 d’instruction
 
-1 Le tribunal recueille les preuves dont l'administration a été renvoyée
+1 Le tribunal recueille les preuves dont l’administration a été renvoyée
 
-aux débats principaux en vertu de l'article 35, 3e alinéa.
+aux débats principaux en vertu de l’article 35, 3e alinéa.
 2 Sur requête présentée dans les dix jours dès la clôture de la procédure
-préparatoire ou d'office jusqu'à la clôture des débats, le tribunal peut
-compléter les preuves administrées devant le juge délégué. Il peut aussi, lorsqu'il l'estime nécessaire, faire administrer des preuves à nouveau, notamment lorsqu'il a des raisons particulières de prendre directement connaissance d'un fait.
-3 Le tribunal peut, sur requête ou d'office, renvoyer la cause au juge
-délégué pour complément d'instruction.
 
+préparatoire ou d’office jusqu’à la clôture des débats, le tribunal peut
+compléter les preuves administrées devant le juge délégué. Il peut aussi, lorsqu’il l’estime nécessaire, faire administrer des preuves à nouveau, notamment lorsqu’il a des raisons particulières de prendre directement connaissance d’un fait.
+22
+
+18
+
+RS 311.0
+
+Procédure civile fédérale - LF
+
+273
+
+3 Le tribunal peut, sur requête ou d’office, renvoyer la cause au juge
+
+délégué pour complément d’instruction.
 Art. 68
 Plaidoiries.
 Jugement
@@ -1117,38 +1098,28 @@ Jugement
 1 Lorsque le tribunal estime que les preuves sont administrées, la pa-
 
 role est donnée aux parties pour motiver leurs conclusions et pour répliquer ou dupliquer.
-2 Si un complément d'instruction est ordonné par la suite, le tribunal
-
+2 Si un complément d’instruction est ordonné par la suite, le tribunal
 peut autoriser de nouvelles plaidoiries.
 3 Les débats sont suivis, autant que possible, de la délibération et de la
 
 votation.
-
-18
-
-Procédure civile fédérale - LF
-
-273
-
 Art. 69
 Frais du procès
 
-1 Le tribunal statue d'office sur les frais du procès, en conforment aux
+1 Le tribunal statue d’office sur les frais du procès, en conforment aux
 
-articles 153, 153a, 156 et 159 de la loi fédérale d'organisation judiciaire21.22
-2 Lorsqu'il y a plusieurs demandeurs ou plusieurs défendeurs, le tribu-
-
-nal décide selon sa libre appréciation si c'est solidairement qu'ils supportent les frais ou peuvent se les faire rembourser et dans quelle proportion entre eux, ou si c'est par tête ou proportionnelle ment à leur
-participation au procès. Il décide de même dans quelle mesure l'intervenant contribue aux frais judiciaires et aux dépens de l'adversaire de
-la partie qu'il soutient, ou peut se faire rembourser par lui ses propres
+articles 153, 153a, 156 et 159 de la loi fédérale d’organisation judiciaire23.24
+2 Lorsqu’il y a plusieurs demandeurs ou plusieurs défendeurs, le tribunal décide selon sa libre appréciation si c’est solidairement qu’ils supportent les frais ou peuvent se les faire rembourser et dans quelle proportion entre eux, ou si c’est par tête ou proportionnelle ment à leur
+participation au procès. Il décide de même dans quelle mesure l’intervenant contribue aux frais judiciaires et aux dépens de l’adversaire de
+la partie qu’il soutient, ou peut se faire rembourser par lui ses propres
 frais.
-3 Les parties produisent avant le jugement l'état détaillé de leurs frais.
+3 Les parties produisent avant le jugement l’état détaillé de leurs frais.
 
 Art. 70
 Prononcé
 du jugement
 
-1 Le jugement est prononcé séance tenante. Avec l'accord des parties,
+1 Le jugement est prononcé séance tenante. Avec l’accord des parties,
 
 il peut leur être communiqué par écrit.
 2 Une expédition contenant les motifs complets est remise à chaque
@@ -1156,31 +1127,16 @@ il peut leur être communiqué par écrit.
 partie.
 3 Le greffe communique immédiatement à la partie absente une copie
 
-du dispositif du jugement. Il n'y a pas lieu de lui notifier une expédition complète lorsque, suivant l'article 11, la notification devrait se
-faire par publication. En ce cas, au lieu d'être notifiée, l'expédition
+du dispositif du jugement. Il n’y a pas lieu de lui notifier une expédition complète lorsque, suivant l’article 11, la notification devrait se
+faire par publication. En ce cas, au lieu d’être notifiée, l’expédition
 complète est classée au dossier judiciaire; mention est faite de la date
 du classement.
-Art. 71
-Force de chose
-jugée
 
-1 Le jugement acquiert force de chose jugée dès qu'il est prononcé.
-2 L'autorité de la chose jugée s'étend à la décision portant sur l'existence ou l'inexistence de la créance qui est opposée par voie d'exception à la demande, jusqu'à concurrence du montant avec lequel la
-compensation devrait avoir lieu.
-
-Titre neuvième: Fin du procès sans jugement
-Art. 72
-Procès devenu
-sans objet
-
-21
-22
-
-Lorsqu'un procès devient sans objet ou que les parties cessent d'y avoir
-un intérêt juridique, le tribunal, après avoir entendu les parties mais
+23
+24
 
 RS 173.110
-Nouvelle teneur selon le ch. 13 de l'annexe à la LF du 4 oct. 1991, en vigueur depuis le
+Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 15 fév. 1992 (RO 1992 288; RS 173.110.0 art. 2 al. 1 let. f; FF 1991 II 461).
 
 19
@@ -1189,109 +1145,111 @@ Nouvelle teneur selon le ch. 13 de l'annexe à la LF du 4 oct. 1991, en vigueur 
 
 Procédure civile
 
-sans autres débats, déclare l'affaire terminée et statue sur les frais du
-procès par une décision sommairement motivée, en tenant compte de
-l'état de choses existant avant le fait qui met fin au litige.
+Art. 71
+Force de chose
+jugée
+
+1 Le jugement acquiert force de chose jugée dès qu’il est prononcé.
+2 L’autorité de la chose jugée s’étend à la décision portant sur l’existence ou l’inexistence de la créance qui est opposée par voie d’exception à la demande, jusqu’à concurrence du montant avec lequel la
+compensation devrait avoir lieu.
+
+Titre neuvième: Fin du procès sans jugement
+Art. 72
+Procès devenu
+sans objet
+
+Lorsqu’un procès devient sans objet ou que les parties cessent d’y
+avoir un intérêt juridique, le tribunal, après avoir entendu les parties
+mais sans autres débats, déclare l’affaire terminée et statue sur les frais
+du procès par une décision sommairement motivée, en tenant compte
+de l’état de choses existant avant le fait qui met fin au litige.
 Art. 73
+
 Transaction judiciaire et désistement
 
 1 La transaction passée entre les parties devant le juge ou remise au
 juge pour être consignée au procès-verbal, de même que le désistement
-d'une partie, mettent fin au procès.
+d’une partie, mettent fin au procès.
 2 La transaction judiciaire peut aussi porter sur des points qui, bien
 
-qu'étrangers au procès, sont litigieux entre les parties ou entre une partie et un tiers, en tant que cela favorise la fin du procès.
-3 Lorsque le défendeur allègue par voie d'exception que la prétention
+qu’étrangers au procès, sont litigieux entre les parties ou entre une partie et un tiers, en tant que cela favorise la fin du procès.
+3 Lorsque le défendeur allègue par voie d’exception que la prétention
 
 est inexigible ou subordonnée à une condition ou oppose un vice de
-forme, le demandeur peut retirer son action en se réservant de l'introduire à nouveau dès que la prétention sera exigible, la condition accomplie ou le vice de forme réparé.
-4 La transaction judiciaire et le désistement ont la force exécutoire d'un
+forme, le demandeur peut retirer son action en se réservant de l’introduire à nouveau dès que la prétention sera exigible, la condition accomplie ou le vice de forme réparé.
+4 La
 
-jugement.
+transaction judiciaire et le désistement ont la force exécutoire
+d’un jugement.
 
 Titre dixième: Exécution
 Art. 74
 Force exécutoire
 
 1 Le jugement est exécutoire immédiatement.
-2 Si le jugement subordonne la condamnation d'une partie à une condition ou à une contre-prestation, il est exécutoire dès que le Tribunal
-fédéral a constaté que la condition est accomplie ou la contre-prestation fournie. Le tribunal fait cette constatation à la requête de l'ayant
-droit après avoir entendu l'obligé et procédé d'office aux enquêtes nécessaires, sans débats.
+2 Si le jugement subordonne la condamnation d’une partie à une con-
 
-Art. 75
-Condamnation
-à une prestation
-pécuniaire
-
-Le jugement qui condamne une partie au paiement d'une somme d'argent ou à la prestation d'une sûreté pécuniaire est exécuté d'après les
-règles de la loi fédérale du 11 avril 188923 sur la poursuite pour dettes
-et la faillite.
-
-Condamnation
-à faire ou
-à s'abstenir
-
-1 Le jugement qui condamne des personnes relevant du droit privé à
-
-Art. 76
-
-23
+dition ou à une contre-prestation, il est exécutoire dès que le Tribunal
+fédéral a constaté que la condition est accomplie ou la contre-prestation fournie. Le tribunal fait cette constatation à la requête de l’ayant
 
 20
-
-RS 281.1
-
-accomplir un acte contient d'office l'avis qu'en cas d'inaccomplissement dans le délai fixé, l'obligé encourt les peines prévues pour l'in-
 
 Procédure civile fédérale - LF
 
 273
 
-soumission par l'article 292 du code pénal suisse24. Le jugement prescrivant à une partie de s'abstenir d'un acte porte menace des mêmes
+droit après avoir entendu l’obligé et procédé d’office aux enquêtes nécessaires, sans débats.
+Art. 75
+Condamnation
+à une prestation
+pécuniaire
+
+Le jugement qui condamne une partie au paiement d’une somme d’argent ou à la prestation d’une sûreté pécuniaire est exécuté d’après les
+règles de la loi fédérale du 11 avril 188925 sur la poursuite pour dettes
+et la faillite.
+
+Condamnation
+à faire ou
+à s’abstenir
+
+1 Le jugement qui condamne des personnes relevant du droit privé à
+
+Art. 76
+accomplir un acte contient d’office l’avis qu’en cas d’inaccomplissement dans le délai fixé, l’obligé encourt les peines prévues pour l’insoumission par l’article 292 du code pénal suisse26. Le jugement prescrivant à une partie de s’abstenir d’un acte porte menace des mêmes
 peines pour chaque contravention à la défense.
-2 La poursuite pénale a lieu sur plainte de l'ayant droit conformément
+2 La poursuite pénale a lieu sur plainte de l’ayant droit conformément
 
 aux articles 28 à 31 du code pénal suisse. Elle laisse intact le droit
-d'obtenir l'exécution du jugement.
-3 Au lieu de poursuivre de force l'exécution ou après y avoir échoué,
-l'ayant droit peut réclamer des dommages-intérêts pour inexécution.
+d’obtenir l’exécution du jugement.
+3 Au lieu de poursuivre de force l’exécution ou après y avoir échoué,
+l’ayant droit peut réclamer des dommages-intérêts pour inexécution.
 
 Art. 77
 Exécution
 effective
 
-1 L'exécution des jugements incombe au Conseil fédéral.
-2 A la requête de l'ayant droit, le Conseil fédéral prend par l'intermé-
+1 L’exécution des jugements incombe au Conseil fédéral.
+2 A la requête de l’ayant droit, le Conseil fédéral prend par l’intermé-
 
-diaire de l'autorité cantonale ou directement toutes les mesures à cet
+diaire de l’autorité cantonale ou directement toutes les mesures à cet
 effet; il peut notamment faire enlever par la police la chose à restituer,
-faire accomplir par un tiers des actes qui ne requièrent pas l'intervention personnelle de l'obligé et supprimer, au besoin avec l'assistance de
-la police, l'état de choses contraire à une interdiction de faire, et ordonner le concours de la police pour contraindre l'obligé à souffrir un
+faire accomplir par un tiers des actes qui ne requièrent pas l’intervention personnelle de l’obligé et supprimer, au besoin avec l’assistance
+de la police, l’état de choses contraire à une interdiction de faire, et ordonner le concours de la police pour contraindre l’obligé à souffrir un
 acte.
-3 L'ayant droit avance les frais nécessaires à ces mesures; après l'exécution, le Conseil fédéral condamne l'obligé au remboursement de ces
+3 L’ayant droit avance les frais nécessaires à ces mesures; après l’exécution, le Conseil fédéral condamne l’obligé au remboursement de ces
 frais.
 
 Art. 78
 Déclaration
 de volonté
 
-1 Lorsque le défendeur est condamné à faire une déclaration de volonté, le jugement tient lieu de la déclaration. Si celle-ci dépend d'une
-condition ou d'une contre-prestation, le jugement produit effet dès que
-le tribunal a fait la constatation prévue par l'article 74, 2e alinéa.
-2 Lorsque la déclaration de volonté concerne un droit qui doit être ins-
-
-crit au registre foncier, le juge délivre dans le jugement l'autorisation
-d'opérer l'inscription, conformément aux articles 18 et 19 de l'ordonnance du 22 février 191025 sur le registre foncier.
-
-Titre onzième: Mesures provisionnelles
-Art. 79
-1 Le juge peut ordonner des mesures provisionnelles:
-
-24
 25
+26
 
+1 Lorsque le défendeur est condamné à faire une déclaration de volonté, le jugement tient lieu de la déclaration. Si celle-ci dépend d’une
+
+RS 281.1
 RS 311.0
-RS.211.432.1
 
 21
 
@@ -1299,32 +1257,42 @@ RS.211.432.1
 
 Procédure civile
 
+condition ou d’une contre-prestation, le jugement produit effet dès que
+le tribunal a fait la constatation prévue par l’article 74, 2e alinéa.
+2 Lorsque la déclaration de volonté concerne un droit qui doit être ins-
+
+crit au registre foncier, le juge délivre dans le jugement l’autorisation
+d’opérer l’inscription, conformément aux articles 18 et 19 de l’ordonnance du 22 février 191027 sur le registre foncier.
+
+Titre onzième: Mesures provisionnelles
+Art. 79
+1 Le juge peut ordonner des mesures provisionnelles:
+
 a.
 
-Pour protéger le possesseur contre tout acte d'usurpation ou de
-trouble et faire rentrer une partie en possession d'une chose indûment retenue;
+Pour protéger le possesseur contre tout acte d’usurpation ou de
+trouble et faire rentrer une partie en possession d’une chose indûment retenue;
 
 b.
 
-Pour écarter la menace d'un dommage difficile à réparer, notamment le dommage résultant de la modification, avant l'introduction de la demande ou en cours d'instance, de l'état de
+Pour écarter la menace d’un dommage difficile à réparer, notamment le dommage résultant de la modification, avant l’introduction de la demande ou en cours d’instance, de l’état de
 choses existant.
 
 2 Il
 
 ne peut être pris de mesures provisionnelles pour la sûreté de
-créances soumises à la loi fédérale du 11 avril 188926 sur la poursuite
+créances soumises à la loi fédérale du 11 avril 188928 sur la poursuite
 pour dettes et la faillite.
 Art. 80
 Compétence
 
-1 Avant l'introduction de la demande, les mesures provisionnelles sont
-
+1 Avant l’introduction de la demande, les mesures provisionnelles sont
 ordonnées par le président de la section; le procès engagé, elles le sont
 par le juge délégué et aux débats par le tribunal.
-2 La décision peut être l'objet d'un recours au tribunal dans le délai de
-
-dix jours. Le recours n'a pas d'effet suspensif, à moins que cet effet ne
+2 La décision peut être l’objet d’un recours au tribunal dans le délai de
+dix jours. Le recours n’a pas d’effet suspensif, à moins que cet effet ne
 lui soit attribué expressément.
+
 Art. 81
 Requête
 
@@ -1335,89 +1303,67 @@ requête peut être présentée de vive voix.
 2 Le requérant doit rendre plausibles les faits propres à justifier les me-
 
 sures sollicitées.
-3 Le juge donne à la partie adverse l'occasion d'être entendue. S'il y a
 
+27
+28
+
+22
+
+RS.211.432.1
+RS 281.1
+
+Procédure civile fédérale - LF
+
+273
+
+3 Le juge donne à la partie adverse l’occasion d’être entendue. S’il y a
 péril en la demeure, il peut dès présentation de la requête prendre des
-mesures d'urgence.
+mesures d’urgence.
+
 Art. 82
-Délai pour ouvrir 1 Si les mesures provisionnelles sont ordonnées avant l'introduction de
+Délai pour ouvrir 1 Si les mesures provisionnelles sont ordonnées avant l’introduction de
 une action et
 sûretés à fournir la demande, un délai peut être imparti au requérant pour intenter ac-
 
 tion.
 2 Le juge astreint le requérant à fournir des sûretés si les mesures pro-
 
-visionnelles ou les mesures d'urgence sont de nature à causer un préjudice à la partie adverse.
+visionnelles ou les mesures d’urgence sont de nature à causer un préjudice à la partie adverse.
 Art. 83
 Exécution,
 modification, révocation
 
-26
-
-22
-
-RS 281.1
-
-1 Les mesures provisionnelles et les mesures d'urgence sont exécutées
+1 Les mesures provisionnelles et les mesures d’urgence sont exécutées
 
 comme des jugements.
-
-Procédure civile fédérale - LF
-
-273
-
 2 Le juge peut, de son chef ou sur réquisition des parties, revenir sur sa
 
 décision lorsque les conditions ont changé.
-3 Il révoque les mesures provisionnelles lorsqu'elles se révèlent après
+3 Il révoque les mesures provisionnelles lorsqu’elles se révèlent après
 
-coup injustifiées ou lorsque le requérant n'a pas utilisé le délai imparti
+coup injustifiées ou lorsque le requérant n’a pas utilisé le délai imparti
 pour intenter action.
-4 L'article 80, 2e alinéa, est applicable par analogie aux décisions en
-matière de modification ou d'annulation d'une mesure provisionnelle.
+4 L’article 80, 2e alinéa, est applicable par analogie aux décisions en
+matière de modification ou d’annulation d’une mesure provisionnelle.
 
 Art. 84
 Dommagesintérêts
 
 1 Le requérant est tenu de réparer le dommage causé par les mesures
 
-provisionnelles ou les mesures d'urgence si la prétention en raison de
-laquelle elles ont été ordonnées n'était pas fondée ou pas exigible.
-2 Le Tribunal fédéral est compétent pour connaître de l'action en
+provisionnelles ou les mesures d’urgence si la prétention en raison de
+laquelle elles ont été ordonnées n’était pas fondée ou pas exigible.
+2 Le Tribunal fédéral est compétent pour connaître de l’action en
 dommages-intérêts.
-3 Si le requérant a fourni une sûreté, elle ne lui est rendue qu'une fois
-la certitude acquise qu'une action en dommages-intérêts ne sera pas
-intentée. En cas d'incertitude, le juge peut assigner à l'intéressé un délai pour agir en justice.
+3 Si le requérant a fourni une sûreté, elle ne lui est rendue qu’une fois
+la certitude acquise qu’une action en dommages-intérêts ne sera pas
+intentée. En cas d’incertitude, le juge peut assigner à l’intéressé un délai pour agir en justice.
 
 Art. 85
 Réserve des
 dispositions spéciales
 
-Sont réservées les dispositions spéciales d'autres lois fédérales en matière de mesures provisionnelles.
-
-Titre douzième: Dispositions finales et transitoires
-Art. 86
-Revision
-
-L'article 139 de la loi fédérale d'organisation judiciaire du 16 décembre 194327 est abrogé dans la mesure où il concerne la revision des arrêts du Tribunal fédéral statuant comme juridiction unique en matière
-civile.
-Art. 87
-
-Entrée en
-vigueur
-
-1 Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente
-
-loi.
-2 Est abrogée dès cette date la loi fédérale provisoire du 22 novembre
-
-185028 sur la procédure à suivre par-devant le Tribunal fédéral en matière civile.
-
-27
-28
-
-RS 173.110
-[RO II 73, III 182 art. 2 ch. 10, 28 113 art. 227 al. 1 ch. 5; RS 3 521 art. 165]
+Sont réservées les dispositions spéciales d’autres lois fédérales en matière de mesures provisionnelles.
 
 23
 
@@ -1425,14 +1371,34 @@ RS 173.110
 
 Procédure civile
 
+Titre douzième: Dispositions finales et transitoires
+Art. 86
+Revision
+
+L’article 139 de la loi fédérale d’organisation judiciaire du 16 décembre 194329 est abrogé dans la mesure où il concerne la revision des arrêts du Tribunal fédéral statuant comme juridiction unique en matière
+civile.
+Art. 87
+
+Entrée en
+vigueur
+
+1 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
+loi.
+2 Est abrogée dès cette date la loi fédérale provisoire du 22 novembre
+
+185030 sur la procédure à suivre par-devant le Tribunal fédéral en matière civile.
 3 Les procès en cours seront terminés dans les formes de la loi an-
 
-cienne. Les articles 3, 19 et 26 de la nouvelle loi s'appliquent toutefois
+cienne. Les articles 3, 19 et 26 de la nouvelle loi s’appliquent toutefois
 par analogie.
-Date de l'entrée en vigueur: 1er juillet 194829
+Date de l’entrée en vigueur: 1er juillet 194831
 
 29
+30
+31
 
 24
 
+RS 173.110
+[RO II 73, III 182 art. 2 ch. 10, 28 113 art. 227 al. 1 ch. 5; RS 3 521 art. 165]
 ACF du 1er mai 1948 (RO 1948 494)
