@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Verordnung vom 7. September 1994 über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung)"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20010801-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bedeutung
 451.33
 
 (Flachmoorverordnung)
-vom 7. September 1994 (Stand am 14. August 2001)
+vom 7. September 1994 (Stand am 4. Februar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -36,10 +36,10 @@ Umschreibung der Objekte
 1 Die Umschreibung der Objekte ist Gegenstand einer gesonderten Publikation. Sie
 
 bildet als Anhang 2 Bestandteil dieser Verordnung.
-2 Die Publikation kann jederzeit bei der Bundeskanzlei, beim Bundesamt für Um-
+2 Die Publikation kann jederzeit beim Bundesamt für Umwelt, Wald und Landschaft
 
-welt, Wald und Landschaft (Bundesamt) und bei den Kantonen eingesehen werden.
-Die Kantone bezeichnen die entsprechenden Stellen.
+(Bundesamt) und bei den Kantonen eingesehen werden.3 Die Kantone bezeichnen
+die entsprechenden Stellen.
 Art. 3
 
 Abgrenzung der Objekte
@@ -61,7 +61,9 @@ AS 1994 2092
 1
 SR 451
 2
-[BS 1 3, AS 1988 352]
+[AS 1988 352]
+3
+Fassung gemäss Ziff. I 3 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG (AS 2003 249).
 
 1
 
@@ -84,8 +86,8 @@ Schutz- und Unterhaltsmassnahmen
 ungeschmälerten Erhaltung der Objekte geeigneten Schutz- und Unterhaltsmassnahmen. Dabei kommt der Erhaltung und Förderung der angepassten landwirtschaftlichen Nutzung eine besondere Bedeutung zu.
 2 Die Kantone sorgen insbesondere dafür, dass:
 
-3
 4
+5
 
 2
 
@@ -97,7 +99,7 @@ der Raumplanungsgesetzgebung regeln, mit dieser Verordnung übereinstimmen;
 b.
 
 keine Bauten, Anlagen und Bodenveränderungen, insbesondere Entwässerungen, das Pflügen sowie das Ausbringen von Stoffen oder Erzeugnissen
-im Sinne der Stoffverordnung vom 9. Juni 19863, errichtet bzw. vorgenommen werden; ausgenommen sind, unter Vorbehalt der Buchstaben d und e,
+im Sinne der Stoffverordnung vom 9. Juni 19864, errichtet bzw. vorgenommen werden; ausgenommen sind, unter Vorbehalt der Buchstaben d und e,
 einzig solche Bauten, Anlagen und Bodenveränderungen, die der Aufrechterhaltung des Schutzziels dienen;
 
 c.
@@ -121,7 +123,9 @@ f.
 
 die nach dem 1. Juni 1983 erstellten Bauten und Anlagen zu Lasten der Ersteller abgebrochen und die nach diesem Datum vorgenommenen Bodenveränderungen zu Lasten derjenigen, die sie ausgeführt oder verursacht haben,
 rückgängig gemacht werden, sofern sie dem Schutzziel widersprechen und
-nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz4 entsprechen, rechtskräftig bewilligt worden sind; ist eine Wiederherstellung des Zustands vom 1. Juni 1983 nicht möglich oder für die Erreichung des Schutz-
+nicht gestützt auf Nutzungszonen, die dem Raumplanungsgesetz vom
+22. Juni 19795 entsprechen, rechtskräftig bewilligt worden sind; ist eine
+Wiederherstellung des Zustands vom 1. Juni 1983 nicht möglich oder für die
 
 SR 814.013
 SR 700
@@ -130,8 +134,7 @@ Flachmoorverordnung
 
 451.33
 
-ziels unverhältnismässig, so ist für angemessenen Ersatz oder Ausgleich zu
-sorgen;
+Erreichung des Schutzziels unverhältnismässig, so ist für angemessenen Ersatz oder Ausgleich zu sorgen;
 g.
 
 der Gebietswasserhaushalt erhalten und, soweit es der Moorregeneration
@@ -168,8 +171,8 @@ getroffen werden.
 2 Für die finanzschwachen und mittelstarken Kantone, die durch den Flachmoor-
 
 schutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung
-nicht gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement des
-Innern bezeichnet diese Kantone.
+nicht gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement für
+Umwelt, Verkehr, Energie und Kommunikation6 bezeichnet diese Kantone.
 Art. 7
 
 Vorsorglicher Schutz
@@ -188,17 +191,21 @@ Pflichten des Bundes
 1 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
 
 sind bei ihrer Tätigkeit zur ungeschmälerten Erhaltung der Objekte verpflichtet.
-2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in de-
 
-nen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
+6
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 
 3
 
 451.33
 
-Art. 10
-
 Natur- und Heimatschutz
+
+2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in de-
+
+nen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
+Art. 10
 
 Berichterstattung
 
@@ -214,7 +221,7 @@ dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
 dieser Verordnung richten sich nach den Artikeln 17 und 19 der Verordnung vom
-16. Januar 19915 über den Natur- und Heimatschutz (NHV).6
+16. Januar 19917 über den Natur- und Heimatschutz (NHV).8
 Art. 12
 
 Übergangsbestimmung
@@ -222,11 +229,11 @@ Art. 12
 1
 
 Der Schutz des Objektes Nr. 245 Mederlouwenen richtet sich bis zu seiner definitiven Bereinigung nach Artikel 29 Absatz 1 Buchstabe a NHV sowie nach Artikel 9
-dieser Verordnung.7
+dieser Verordnung.9
 
 2
 
-Das Objekt ist im Anhang 3 umschrieben.8
+Das Objekt ist im Anhang 3 umschrieben.10
 
 3 Die Leistungen des Bundes richten sich nach Artikel 11.
 
@@ -239,16 +246,14 @@ Inkrafttreten
 Verordnung tritt mit Ausnahme von Artikel 5 Absatz 2 Buchstabe f am
 1. Oktober 1994 in Kraft.
 
-2 Artikel 5 Absatz 2 Buchstabe f tritt auf den Zeitpunkt des Inkrafttretens der Ände-
+2 Artikel 5 Absatz 2 Buchstabe f tritt auf den Zeitpunkt des Inkrafttretens der Änderung des NHG11 (gemäss Botschaft vom 26. Juni 199112) in Kraft.
 
-rung des NHG9 (gemäss Botschaft vom 26. Juni 199110) in Kraft.
-
-5
-6
 7
 8
 9
 10
+11
+12
 
 4
 
@@ -266,7 +271,7 @@ BBl 1991 III 1121
 
 Flachmoorverordnung
 
-Anhang 111
+Anhang 113
 (Art. 1)
 
 Liste der Flachmoore von nationaler Bedeutung
@@ -420,7 +425,7 @@ Riet/Schwändi/Hiwiler Riet
 65 Freecht
 68 Auen
 
-11
+13
 
 1996
 
@@ -587,7 +592,7 @@ Hombrechtikon
 Fischenthal
 Rüti
 Rüti, Wald
-Turbenthal12
+Turbenthal14
 Gossau
 Bäretswil
 Bäretswil
@@ -613,7 +618,7 @@ Weiningen
 Dietikon
 Wallisellen
 
-12
+14
 
 6
 
@@ -777,13 +782,13 @@ Schönenberg, Wädenswil
 Schönenberg
 Schönenberg
 Schönenberg
-Hütten13
+Hütten15
 Höri, Neerach, Niederglatt
 Kleinandelfingen
 Ossingen
 Ossingen
 Truttikon
-Waltalingen14
+Waltalingen16
 Hettlingen
 Hettlingen
 Dägerlen, Dinhard
@@ -812,8 +817,8 @@ Bäretswil
 Bäretswil
 Hittnau
 
-13
-14
+15
+16
 
 1996
 
@@ -859,11 +864,11 @@ Seegräben, Pfäffikon
 2212 Robenhauserriet/Pfäffikersee Seegräben, Wetzikon,
 Pfäffikon
 2334 Weberzopf
-Richterswil15
+Richterswil17
 2616 Gubelried
 Schönenberg
 2779 Rüss-Spitz/Wannhüseren
-Maschwanden16
+Maschwanden18
 3848 Hagenholz
 Kappel am Albis
 3849 Chrutzelen
@@ -915,8 +920,8 @@ Stäckewäld
 1599
 1620
 1735
-15
-16
+17
+18
 
 8
 
@@ -950,7 +955,7 @@ Am vordere Parwenge
 St. Stephan
 Albristmeder
 St. Stephan
-Tourbières de la Chaux d'Abel Saint-Imier
+Tourbières de la Chaux d’Abel Saint-Imier
 Les Pontins
 Saint-Imier
 Chuchifang
@@ -1176,11 +1181,11 @@ Lenk
 Lenk
 Lenk
 Lauenen
-Gampelen, Ins17
+Gampelen, Ins19
 Mörigen, Täuffelen
 Täuffelen
 Erlach, Twann
-Kallnach18
+Kallnach20
 Wengi
 Lauterbrunnen
 Golaten
@@ -1198,8 +1203,8 @@ Saanen
 Thierachern
 Rüti bei Riggisberg
 
-17
-18
+19
+20
 
 1994
 1998
@@ -1358,7 +1363,7 @@ Rüschegg
 3474
 3476
 3479
-19
+21
 
 10
 
@@ -1372,7 +1377,7 @@ Guggisberg
 Stierenmoos/Im lätzen Hengst Rüschegg
 Schönisei/Harzisboden
 Habkern, Oberried
-am Brienzersee19
+am Brienzersee21
 Schöriz
 Horrenbach-Buchen,
 Sigriswil
@@ -1920,7 +1925,7 @@ Aesch, Mosen
 Schwarzenberg
 1994
 1994
-Kriens, Schwarzenberg20
+Kriens, Schwarzenberg22
 Schwarzenberg
 1994
 Schwarzenberg
@@ -1930,9 +1935,9 @@ Kriens
 Horw
 1994
 1994
-Entlebuch21
+Entlebuch23
 1996
-Udligenswil22
+Udligenswil24
 Escholzmatt, Flühli
 1996
 Flühli
@@ -1948,31 +1953,31 @@ Flühli
 Flühli
 1996
 1996
-Entlebuch23
+Entlebuch25
 1996
-Entlebuch24
-Flühli
-1996
+Entlebuch26
 Flühli
 1996
 Flühli
 1996
-Flühli
-1994
-Flühli
-1994
 Flühli
 1996
 Flühli
 1994
 Flühli
 1994
+Flühli
+1996
+Flühli
 1994
-Flühli25
+Flühli
+1994
+1994
+Flühli27
 Flühli
 1996
 1996
-Flühli26
+Flühli28
 
 3324
 3328
@@ -1980,13 +1985,13 @@ Flühli26
 3353
 3354
 3357
-20
-21
 22
 23
 24
 25
 26
+27
+28
 
 Flühli
 Flühli
@@ -2077,7 +2082,7 @@ Oberer Fischerenboden
 Hinter Rohren
 
 Flühli
-Flühli27
+Flühli29
 Marbach
 Entlebuch
 
@@ -2116,7 +2121,7 @@ Entlebuch
 Entlebuch
 Entlebuch
 Hasle
-Entlebuch28
+Entlebuch30
 Marbach
 Marbach
 Marbach
@@ -2154,7 +2159,7 @@ Schwarzenberg
 1994
 1994
 
-Andermatt29
+Andermatt31
 Spiringen
 
 1998
@@ -2198,9 +2203,9 @@ Spiringen
 Kanton Uri
 1643 Oberalppass
 1860 Mättenwang Urnerboden
-27
-28
 29
+30
+31
 
 14
 
@@ -2284,13 +2289,13 @@ Einsiedeln
 Einsiedeln
 Einsiedeln
 Einsiedeln
-Wollerau30
+Wollerau32
 Arth
 Gersau
 Vorderthal
 Vorderthal
 Vorderthal
-Schübelbach, Reichenburg31
+Schübelbach, Reichenburg33
 Schübelbach
 Innerthal
 
@@ -2317,9 +2322,9 @@ Innerthal
 Innerthal
 Muotathal
 Tuggen
-Innerthal32
+Innerthal34
 Wangen
-Rothenthurm33
+Rothenthurm35
 
 1996
 1996
@@ -2356,10 +2361,10 @@ Kanton Schwyz
 1838
 1844
 1951
-30
-31
 32
 33
+34
+35
 
 Bätzimatt
 Roblosen
@@ -2452,7 +2457,7 @@ Lokalität
 Obermoos
 Feusisberg
 Weberzopf
-Wollerau34
+Wollerau36
 Itlimoosweiher/Schöni
 Feusisberg, Wollerau
 Schwantenau
@@ -2508,7 +2513,7 @@ Ingenbohl
 Schlittenried
 Küssnacht am Rigi
 Weiherried
-Küssnacht am Rigi35
+Küssnacht am Rigi37
 Langerli/Riedhütte/Rohrboden Lauerz
 Schornen
 Schwyz
@@ -2535,8 +2540,8 @@ Einsiedeln
 Rütiwijer
 Einsiedeln
 
-34
-35
+36
+37
 
 16
 
@@ -2883,11 +2888,11 @@ Sattelpass
 3330 Heustettli/Bösen-Ritzenmatt
 3333 Glatt-Allmend
 
-36
-37
 38
 39
 40
+41
+42
 
 18
 
@@ -2901,7 +2906,7 @@ Sachseln
 Engelberg
 Alpnach
 Alpnach
-Alpnach36
+Alpnach38
 Alpnach
 Alpnach
 Alpnach
@@ -2924,15 +2929,15 @@ Giswil
 Sarnen
 Sarnen
 Sarnen
-Sarnen37
-Sarnen38
+Sarnen39
+Sarnen40
 Giswil, Sarnen
 Giswil, Sarnen
 Giswil
-Giswil39
+Giswil41
 Giswil
 Giswil
-Giswil40
+Giswil42
 
 1996
 1996
@@ -3038,7 +3043,7 @@ Sarnen
 Sarnen
 Sarnen
 Sarnen
-Alpnach41
+Alpnach43
 
 1996
 1996
@@ -3097,7 +3102,7 @@ Emmetten
 Emmetten
 Wolfenschiessen
 Wolfenschiessen
-Hergiswil42
+Hergiswil44
 Hergiswil
 Stansstad
 Dallenwil
@@ -3122,9 +3127,9 @@ Dallenwil
 1994
 
 Mollis
-Bilten43
+Bilten45
 Bilten
-Oberurnen44
+Oberurnen46
 Oberurnen
 Näfels, Oberurnen
 Näfels
@@ -3155,10 +3160,10 @@ Kanton Glarus
 1846
 1858
 1868
-41
-42
 43
 44
+45
+46
 
 Meur bei Britteren
 Lachen
@@ -3237,8 +3242,8 @@ Walchwil
 Unterägeri
 Unterägeri
 Oberägeri
-Oberägeri45
-Cham, Hünenberg46
+Oberägeri47
+Cham, Hünenberg48
 Baar
 Baar, Steinhausen
 Menzingen, Neuheim
@@ -3330,8 +3335,8 @@ Kanton Zug
 2862
 2866
 2868
-45
-46
+47
+48
 
 20
 
@@ -3433,10 +3438,10 @@ Oberägeri
 1994
 1994
 
-Delley47
-Gletterens, Portalban48
+Delley49
+Gletterens, Portalban50
 Autavaux
-Forel49
+Forel51
 Châbles, Cheyres, Font
 Estavayer-le-Lac
 Galmiz, Muntelier
@@ -3444,7 +3449,7 @@ Maules
 Villaraboud
 Le Crêt
 Fiaugères, Porsel
-Cheyres50
+Cheyres52
 Corjolens, Noréaz
 Düdingen
 Schmitten
@@ -3473,7 +3478,7 @@ Jaun
 Charmey
 Echarlens
 Châtel-Saint-Denis
-Saint-Martin51
+Saint-Martin53
 Semsales
 Châtel-Saint-Denis
 Enney
@@ -3516,11 +3521,11 @@ Kanton Freiburg
 1405
 1422
 1423
-47
-48
 49
 50
 51
+52
+53
 
 Grèves du lac
 Grèves du lac
@@ -3531,7 +3536,7 @@ La Grève
 Grèves du lac de Morat
 Les Gurles
 L’Ochère
-La Mosse d'en Bas
+La Mosse d’en Bas
 Les Tourbières
 Grèves du lac
 Lac de Seedorf
@@ -3542,7 +3547,7 @@ La Spielmannda/
 Untertierliberg
 Im Roten Herd
 Grattavache
-La Tourbière d'Echarlens
+La Tourbière d’Echarlens
 Lac de Lussy
 Les Mosses de la Rogivue
 Les Alpettes
@@ -3591,18 +3596,18 @@ Aufnahme Revision
 
 Fessu Derrière
 Le Penny
-Torry d'Arau
+Torry d’Arau
 Moore am Schwyberg
 Wilermoos/Fräschelsweiher
 Chablais-Nord
 Niremont, arête nord
 Gros Niremont
 
-Charmey52
+Charmey54
 Gruyères
 Cerniat
 Plaffeien
-Fräschels53
+Fräschels55
 Galmiz
 Semsales
 Semsales
@@ -3624,12 +3629,12 @@ Ramsen
 1994
 1994
 
-Gais54
+Gais56
 Gais
 Gais
 Gais
 Urnäsch
-Hundwil55
+Hundwil57
 Urnäsch
 Urnäsch
 
@@ -3683,10 +3688,10 @@ Kanton Appenzell A.-Rh.
 892
 894
 
-52
-53
 54
 55
+56
+57
 
 22
 
@@ -3733,14 +3738,14 @@ Gemeinde(n)
 Aufnahme Revision
 
 Urnäsch
-Hundwil, Urnäsch56
+Hundwil, Urnäsch58
 Hundwil, Urnäsch
 
 1994
 1994
 1994
 
-Appenzell, Rüte57
+Appenzell, Rüte59
 Gonten
 Gonten
 Gonten
@@ -3751,7 +3756,7 @@ Schwende
 Gonten
 Gonten
 Schwende
-Schwende58
+Schwende60
 Schwende
 
 1996
@@ -3851,9 +3856,9 @@ Wurmsbach
 Chlosterwald
 südlich Rüeggenschlee
 
-56
-57
 58
+59
+60
 
 Jona, Rapperswil
 1996
@@ -3958,7 +3963,7 @@ Nr.
 584
 585
 593
-59
+61
 
 24
 
@@ -4025,7 +4030,7 @@ Benken, Kaltbrunn, Uznach
 1994
 
 Gommiswald
-Bronschhofen59
+Bronschhofen61
 Muolen
 Niederhelfenschwil
 Zuzwil
@@ -4169,7 +4174,7 @@ Lokalität
 1926
 1934
 1935
-60
+62
 
 Bodmen
 Goldach
@@ -4217,7 +4222,7 @@ Ebnat-Kappel, Hemberg
 ChlosterwaldKrummenau
 Moore/Ampferenbödeli
 Moore im Trämelloch
-Krummenau60
+Krummenau62
 Tanzboden-Guetental
 Ebnat-Kappel
 nordöstlich Chüeboden
@@ -4800,7 +4805,7 @@ Mesocco
 Bosch de San Remo
 Mesocco
 Oberalppass
-Tujetsch61
+Tujetsch63
 Tgatlems
 Tujetsch
 Plaun Pardatsch/Crest Darvun Tujetsch
@@ -4826,7 +4831,7 @@ Obersaxen
 Stavels Veders
 Medel (Lucmagn)
 Crap la Crusch
-Vrin62
+Vrin64
 Alp Sura
 Innerferrera
 Gletti/Hubelboda
@@ -4852,8 +4857,8 @@ Safien
 Chilchalp
 Hinterrhein
 
-61
-62
+63
+64
 
 28
 
@@ -5194,9 +5199,9 @@ Boniswil, Seengen
 Alterswilen
 Kreuzlingen
 Sulgen, Hessenreuti
-Wuppenau63
+Wuppenau65
 Aadorf
-Bichelsee64
+Bichelsee66
 Fischingen
 Fischingen, Wiezikon
 Wilen bei Wil, Busswil
@@ -5255,8 +5260,8 @@ Kanton Thurgau
 406
 421
 
-63
-64
+65
+66
 
 30
 
@@ -5309,7 +5314,7 @@ Luxburger Bucht
 Eschenz
 Tägerwilen
 Ermatingen, Gottlieben
-Oberneunforn65
+Oberneunforn67
 Egnach, Salmsach
 
 1996
@@ -5366,7 +5371,7 @@ Alpe Zaria
 Crap la Crusch
 Bograsso/Bolette
 Malcantone
-Lanca Sant'Antonio
+Lanca Sant’Antonio
 Isoletta
 Lanche al Pizzante
 Vigna Lunga-Trebbione
@@ -5400,14 +5405,14 @@ Quinto
 Dalpe
 Chironico
 Fusio
-Aquila66
+Aquila68
 Locarno
 Gudo
 Sementina
 Cugnasco, Locarno
 Locarno
 Gudo
-Gudo, Sant'Antonio
+Gudo, Sant’Antonio
 Cugnasco, Locarno
 Locarno, Magadino
 Locarno, Magadino
@@ -5470,8 +5475,8 @@ Vezia
 
 Kanton Tessin
 
-65
-66
+67
+68
 
 1996
 
@@ -5518,14 +5523,14 @@ Lanche di Iragna sud
 Alpe Corte Nuovo
 Pian Segno
 Cassinal
-Vall'Ambròsa est
-Vall'Ambròsa ovest
+Vall’Ambròsa est
+Vall’Ambròsa ovest
 Campra di là
 Alpe di Vignone
 Addi
 Carà-Foppa
 Cò
-Passo dell'Uomo
+Passo dell’Uomo
 Cadagno di dentro
 Cadagno di fuori
 Pinett (Ritom)
@@ -5589,7 +5594,7 @@ sud-ouest
 Tourbière de Derrière la Côte, Le Chenit
 sud-est
 Chez le Poisson
-L'Abbaye, Le Chenit
+L’Abbaye, Le Chenit
 Le Brassus
 Le Chenit
 La Burtignière
@@ -5598,11 +5603,11 @@ Le Paudex
 Ballens, Yens
 Grèves du lac
 Chabrey, Champmartin,
-Cudrefin67
+Cudrefin69
 Grèves du lac
-Chevroux68
+Chevroux70
 Grèves du lac
-Chevroux69
+Chevroux71
 Les Grèves
 Cudrefin
 Pré Bernard
@@ -5613,7 +5618,7 @@ Yverdon-les-Bains
 Grèves du lac
 Yvonand
 Grèves du lac
-Yvonand70
+Yvonand72
 
 1996
 1996
@@ -5768,13 +5773,13 @@ Noville
 Noville
 Noville
 Noville
-La Rogivue71
+La Rogivue73
 Blonay, Saint-LégierLa Chiésaz
 Rougemont
-Rougemont72
+Rougemont74
 Rougemont
 Rougemont
-Château-d'Oex, Rougemont
+Château-d’Oex, Rougemont
 Rougemont
 Rougemont
 La Rippe
@@ -5786,30 +5791,30 @@ Arzier
 Burtigny
 Burtigny
 Ormont-Dessous, Châteaud’Oex
-Château-d'Oex
+Château-d’Oex
 
-1563 Tourbière à l'ouest
+1563 Tourbière à l’ouest
 de la Lécherette
 1566 Communs des Mosses,
 est de la route
 1567 La Mossette
 1569 Corne du Soere
 1570 Grandes Charbonnières
-1571 Anteinettes d'en Haut
+1571 Anteinettes d’en Haut
 1573 Sonna
-1574 Fonds de l'Hongrin
-67
-68
+1574 Fonds de l’Hongrin
 69
 70
 71
 72
+73
+74
 
 Château-d’Oex, OrmontDessous
 Château-d’Oex
-Château-d'Oex
+Château-d’Oex
 Ormont-Dessous
-Château-d'Oex
+Château-d’Oex
 Ormont-Dessous
 Ormont-Dessous
 
@@ -5897,13 +5902,13 @@ Vers le Marais
 Mouille de la Vraconnaz
 Mouille des Creux
 
-Château-d'Oex
-Château-d'Oex
+Château-d’Oex
+Château-d’Oex
 Ormont-Dessous
 Ormont-Dessous, Leysin
 Ormont-Dessus
-Château-d'Oex
-Château-d'Oex
+Château-d’Oex
+Château-d’Oex
 
 1994
 1994
@@ -5990,7 +5995,7 @@ Les Verrières
 
 Kanton Wallis
 1363 Poutafontana
-1364 Marais d'Ardon
+1364 Marais d’Ardon
 et de Chamoson
 1453 Ar du Tsan
 1783 Triest
@@ -6047,7 +6052,7 @@ Gemeinde(n)
 Aufnahme Revision
 
 Les Ponts-de-Martel
-Marin-Epagnier73
+Marin-Epagnier75
 
 1996
 1994
@@ -6094,7 +6099,7 @@ Kanton Jura
 1309
 1310
 
-73
+75
 
 Tourbières de Chanteraine
 Neuf Etang
@@ -6115,12 +6120,12 @@ Das Objekt liegt in den Gemeinden Marin-Epagnier NE/Gampelen, Ins BE.
 
 Natur- und Heimatschutz
 
-Anhang 274
+Anhang 276
 (Art. 2)
 
 Umschreibung der Flachmoore von nationaler Bedeutung
 
-74
+76
 
 36
 
@@ -6133,7 +6138,7 @@ Umwelt, Wald und Landschaft und bei den Kantonen eingesehen werden.
 
 Flachmoorverordnung
 
-Anhang 375
+Anhang 377
 (Art. 12)
 
 Liste der nicht definitiv bereinigten Flachmoore
@@ -6151,19 +6156,8 @@ Mederlouwenen
 
 Guttannen
 
-75
-
-Fassung gemäss Ziff. II der V vom 14. Jan.1998, in Kraft seit 1. April 1998 (AS 1998
-922).
-
-37
-
-451.33
-
-Natur- und Heimatschutz
-
 Umschreibung des nicht definitiv bereinigten Objektes
-Nr. 24576 Mederlouwenen (Gemeinde Guttannen BE)
+Nr. 24578 Mederlouwenen (Gemeinde Guttannen BE)
 Zentrum (Kartenblatt 1 : 25 000)
 Gesamtfläche
 Höhe ü. M.
@@ -6191,8 +6185,17 @@ Gewässer, Quellfluren
 Naturraum
 Nordalpen
 
-76
+77
+78
+
+Fassung gemäss Ziff. II der V vom 14. Jan.1998, in Kraft seit 1. April 1998 (AS 1998
+922).
+Dieser Plan wird in der SR nicht veröffentlicht. Siehe AS 1998 958.
+
+37
+
+451.33
 
 38
 
-Dieser Plan wird in der SR nicht veröffentlicht. Siehe AS 1998 958.
+Natur- und Heimatschutz
