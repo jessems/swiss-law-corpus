@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20030601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20030601-fr-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20040601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -437,8 +437,7 @@ force obligatoire coopèrent entre elles. En particulier, elles échangent à ti
 les informations et documents nécessaires à leur activité.
 2 La Confédération favorise ces échanges par des moyens appropriés, notamment en
 
-fournissant le matériel nécessaire et en créant les plates-formes d’échanges
-adéquates.
+fournissant le matériel nécessaire et en créant les plates-formes d’échanges adéquates.
 3 La Confédération assure la formation initiale et la formation continue des membres
 
 des commissions tripartites et des commissions paritaires concernées.
@@ -519,19 +518,14 @@ Art. 18
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 1. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers8
 Art. 2, al. 1, let. e
-1 Le RCE permet:
-
-e.
+...
 
 7
 8
-9
 
-le contrôle de la procédure d’annonce selon l’art. 6 de l’ordonnance du
-21 mai 2003 sur les travailleurs détachés en Suisse9,
 RS 220
-RS 142.215
-RS 823.201
+RS 142.215. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 
 7
 
@@ -540,32 +534,15 @@ RS 823.201
 Marché du travail et possibilité de travail
 
 Art. 4, al. 1, let. m
-1 Les cantons et les communes annoncent sans tarder au RCE:
-
-m. les travailleurs détachés au sens de l’art. 1 de la loi fédérale du 8 octobre
-1999 sur les travailleurs détachés10;
+...
 Art. 7, al. 2, let. h
-2 A d’autres fins, l’office fédéral communique des données personnelles par procé-
-
-dure d’appel:
-h.
-
-aux commissions tripartites prévues comme organe de contrôle des annonces
-des travailleurs détachés visées à l’art. 7, al. 1, let. b, de la loi fédérale du
-8 octobre 1999 sur les travailleurs détachés11.
-
+...
 2. Ordonnance du 20 mai 1987 sur les taxes perçues en application de la loi
-fédérale sur le séjour et l’établissement des étrangers (Tarif des taxes LSEE)12
+fédérale sur le séjour et l’établissement des étrangers (Tarif des taxes LSEE)9
 Art. 12, al. 1, let. n
-Fr.
-
-1 Les taux maximums des taxes cantonales dues par l’étranger s’élèvent à:
-
-n. pour les confirmations d’annonce des travailleurs détachés
+...
 
 Section 2
-
-25
 
 Entrée en vigueur
 
@@ -573,15 +550,11 @@ Art. 19
 1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er juin 2003.
 2 Les art. 1 à 9, 17 et 18 entrent en vigueur le 1er juin 2004.
 
-10
-11
-12
+9
 
 8
 
-RS 823.20
-RS 823.20
-RS 142.241
+RS 142.241. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 Travailleurs détachés - O
 
@@ -4731,8 +4704,7 @@ Numéro de référence de la
 commune
 Emplacement du dossier
 (lieu/date/du . . . au . . .)
-Collaborateur spécialisé
-chargé du dossier
+Collaborateur spécialisé chargé du dossier
 Catégorie du document
 **
 Désignation du dossier
