@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (Loi sur la chasse, LChP)"
 short: "LChP"
 lang: "fr"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20030201-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,10 @@ et oiseaux sauvages
 922.0
 
 (Loi sur la chasse, LChP)
-du 20 juin 1986 (Etat le 28
-
-janvier 2003)
+du 20 juin 1986 (Etat le 22 décembre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 24sexies, al. 4, 24septies, 25 et 25bis de la constitution fédérale1;2
+vu les art. 24sexies, al. 4, 24septies, 25 et 25bis de la constitution1;2
 vu le message du Conseil fédéral du 27 avril 19833,
 arrête:
 
@@ -46,8 +44,7 @@ La préservation des espèces animales menacées;
 
 c.
 
-La réduction à une proportion supportable des dégâts causés par la faune
-sauvage aux forêts et aux cultures;
+La réduction à une proportion supportable des dégâts causés par la faune sauvage aux forêts et aux cultures;
 
 d.
 
@@ -82,9 +79,8 @@ Le castor, la marmotte et l’écureuil.
 
 RO 1988 506
 1
-[RS 1 3; RO 1962 783, 1971 905, 1974 721]. Aux dispositions mentionnées
-correspondent actuellement les art. 74, 78, al. 4, 79 et 80 de la cst. du 18 avril 1999
-(RS 101).
+[RS 1 3; RO 1962 783, 1971 905, 1974 721]. Aux dispositions mentionnées correspondent
+actuellement les art. 74, 78, al. 4, 79 et 80 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. VIII 1 de la LF du 24 mars 2000 sur la création et
 l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur
@@ -110,9 +106,10 @@ Principes
 
 des conditions locales ainsi que des exigences de l’agriculture et de la protection de
 la nature. Le traitement soutenu des forêts et la régénération naturelle par des essences en station doivent être assurés.
-2 Ils fixent les conditions de l’autorisation de chasser, déterminent le régime et le
 
-territoire de chasse, et pourvoient à une surveillance efficace.
+2 Ils fixent les conditions de l’autorisation de chasser, déterminent le régime et le ter-
+
+ritoire de chasse, et pourvoient à une surveillance efficace.
 3 Ils établissent, conformément aux prescriptions du Conseil fédéral, une statistique
 
 du nombre des animaux tirés et de la population des espèces les plus importantes.
@@ -125,10 +122,12 @@ Autorisation de chasser
 
 1 Celui qui désire chasser a besoin d’une autorisation du canton.
 2 L’autorisation est accordée à celui qui prouve, lors d’un examen dont les modalités
-sont fixées par le canton, qu’il possède les connaissances nécessaires.
-3 Les cantons peuvent octroyer à des personnes qui se préparent à passer l’examen de
-chasseur ainsi qu’à des hôtes une autorisation de chasser limitée à quelques jours.
 
+sont fixées par le canton, qu’il possède les connaissances nécessaires.
+
+3 Les cantons peuvent octroyer à des personnes qui se préparent à passer l’examen de
+
+chasseur ainsi qu’à des hôtes une autorisation de chasser limitée à quelques jours.
 Art. 5
 
 Espèces pouvant être chassées et périodes de protection
@@ -230,11 +229,11 @@ b.
 La corneille noire, la pie, le geai des chênes et le pigeon domestique retourné
 à l’état sauvage.
 
-4 Les cantons peuvent prolonger les périodes de protection ou réduire la liste des es-
-
-pèces pouvant être chassées. Ils sont tenus de le faire lorsque la protection d’espèces
+4 Les cantons peuvent prolonger les périodes de protection ou réduire la liste des espèces pouvant être chassées. Ils sont tenus de le faire lorsque la protection d’espèces
 localement menacées l’exige.
-5 Ils peuvent, avec l’assentiment préalable du Département fédéral de l’environnement, des transports, de l’énergie et de la communication (Département)4, écourter
+5 Ils peuvent, avec l’assentiment préalable du Département fédéral de l’environne-
+
+ment, des transports, de l’énergie et de la communication (Département)4, écourter
 temporairement les périodes de protection, dans le but de réduire des populations
 trop importantes ou de conserver la diversité des espèces.
 
@@ -249,12 +248,11 @@ La désignation de l’unité administrative a été adaptée selon l’art. 4a 
 
 Chasse
 
-6 Le Conseil fédéral peut, après avoir entendu les cantons, réduire la liste des ani-
-
-maux dont la chasse est autorisée dans l’ensemble de la Suisse lorsque cela s’impose
+6 Le Conseil fédéral peut, après avoir entendu les cantons, réduire la liste des animaux dont la chasse est autorisée dans l’ensemble de la Suisse lorsque cela s’impose
 pour protéger des espèces menacées, ou la compléter en indiquant les périodes de
 protection, dès lors que les populations des espèces protégées permettent qu’on les
 chasse à nouveau.
+
 Art. 6
 
 Lâcher d’animaux pouvant être chassés
@@ -262,7 +260,10 @@ Lâcher d’animaux pouvant être chassés
 1 Les cantons peuvent lâcher des animaux pouvant être chassés à condition qu’exis-
 
 tent des biotopes appropriés et la garantie d’une protection suffisante.
-2 Le lâcher d’animaux qui peuvent causer d’importants dégâts ou menacer la diversité des espèces indigènes est interdit. Le Conseil fédéral désigne ces animaux.
+
+2 Le lâcher d’animaux qui peuvent causer d’importants dégâts ou menacer la diver-
+
+sité des espèces indigènes est interdit. Le Conseil fédéral désigne ces animaux.
 
 Chapitre 3
 
@@ -275,23 +276,30 @@ Protection des espèces
 1 Tous les animaux visés à l’art. 2 qui n’appartiennent pas à une espèce pouvant être
 
 chassée, sont protégés (espèces protégées).
-2 Les cantons peuvent, avec l’assentiment préalable de l’Office fédéral de l’environnement, des forêts et du paysage (Office fédéral)5, prévoir le tir d’animaux protégés
+
+2 Les cantons peuvent, avec l’assentiment préalable de l’Office fédéral de l’environ-
+
+nement, des forêts et du paysage (Office fédéral)5, prévoir le tir d’animaux protégés
 si la sauvegarde des biotopes ou le maintien de la diversité des espèces l’exige. Le
 Conseil fédéral désigne les animaux visés par cette disposition.
+
 3 La chasse des bouquetins peut être autorisée du 1er septembre au 30 novembre,
+
 lorsqu’elle vise à une régulation des populations. A cette fin, les cantons soumettent
 chaque année à l’approbation du Département une planification des tirs. Le Conseil
 fédéral arrête les prescriptions nécessaires.
 4 Les cantons assurent une protection suffisante des mammifères et des oiseaux sau-
 
 vages contre les dérangements.
+
 5 Ils règlent en particulier la protection des jeunes animaux et de leurs mères en pé-
 
 riode de chasse, ainsi que celle des oiseaux adultes pendant la couvaison.
+
 6 Lors de l’élaboration et de la réalisation de projets qui peuvent compromettre la
+
 protection des mammifères et des oiseaux sauvages, la Confédération prend l’avis
 des cantons. Lorsque les projets affectent des zones protégées d’importance internationale et nationale, il y a lieu de demander le préavis de l’Office fédéral.
-
 Art. 8
 
 Tir d’animaux blessés et malades
@@ -343,8 +351,8 @@ Détention d’animaux protégés
 
 1 Une autorisation cantonale est nécessaire pour détenir des animaux protégés.
 2 Le Conseil fédéral fixe les conditions auxquelles les animaux protégés peuvent être
-détenus.
 
+détenus.
 Art. 11
 
 Zones protégées
@@ -352,20 +360,21 @@ Zones protégées
 1 Le Conseil fédéral, après avoir consulté les cantons, délimite des réserves de sau-
 
 vagine et d’oiseaux migrateurs, d’importance internationale.
-2 D’entente avec les cantons, il délimite des districts francs fédéraux ainsi que des
 
+2 D’entente avec les cantons, il délimite des districts francs fédéraux ainsi que des
 réserves de sauvagine et d’oiseaux migrateurs, d’importance nationale.
 3 Les districts francs fédéraux ne peuvent être supprimés ou remplacés par un district
 
 franc équivalent qu’avec l’accord du Conseil fédéral.
+
 4 Les cantons peuvent délimiter d’autres districts francs et réserves d’oiseaux.
 5 La chasse est interdite dans les districts francs et les réserves d’oiseaux. Les orga-
 
 nes cantonaux d’exécution peuvent cependant y autoriser le tir d’animaux non protégés lorsque l’exigent la sauvegarde des biotopes, la conservation de la diversité des
-espèces, des raisons cynégétiques ou la prévention de dommages excessifs causés par
-le gibier.
-6 Le Conseil fédéral édicte les dispositions concernant la protection dans les réserves
+espèces, des raisons cynégétiques ou la prévention de dommages excessifs causés
+par le gibier.
 
+6 Le Conseil fédéral édicte les dispositions concernant la protection dans les réserves
 de sauvagine et d’oiseaux migrateurs, d’importance internationale et nationale, ainsi
 que dans les districts francs fédéraux. La Confédération prend à sa charge 30 à 50
 pour cent des frais de surveillance.
@@ -387,11 +396,14 @@ Prévention des dommages causés par la faune sauvage
 1 Les cantons prennent des mesures pour prévenir les dommages dus à la faune sau-
 
 vage.
+
 2 Les cantons peuvent ordonner ou autoriser en tout temps des mesures contre cer-
 
 tains animaux protégés ou pouvant être chassés, lorsqu’ils causent des dégâts importants. Seuls des personnes titulaires d’une autorisation de chasser ou des organes
 de surveillance peuvent être chargés de l’exécution de ces mesures.6
-2bis Le Conseil fédéral peut désigner des espèces protégées pour lesquelles la compétence d’ordonner les mesures prévues à l’al. 2 appartient à l’Office fédéral.7
+2bis Le Conseil fédéral peut désigner des espèces protégées pour lesquelles la com-
+
+pétence d’ordonner les mesures prévues à l’al. 2 appartient à l’Office fédéral.7
 3 Les cantons déterminent les mesures qui peuvent légalement être prises à titre individuel en vue de protéger du gibier les animaux domestiques, les biens-fonds et les
 cultures.8 Le Conseil fédéral désigne les espèces protégées contre lesquelles il est
 permis de prendre de telles mesures.
@@ -411,11 +423,12 @@ seront indemnisés de façon appropriée. Sont exceptés les dégâts causés pa
 
 autant qu’il ne s’agisse pas de dommages insignifiants et que des mesures de prévention raisonnables aient été prises. Les dépenses pour des mesures de prévention
 peuvent être prises en compte lors de l’indemnisation des dégâts causés par le gibier.
+
 3 La Confédération prend à sa charge 30 à 50 pour cent des indemnités pour les
 
 dommages causés par le gibier dans les districts francs fédéraux.
-4 La Confédération et les cantons participent à l’indemnisation des dommages causés
 
+4 La Confédération et les cantons participent à l’indemnisation des dommages causés
 par certains animaux protégés. Le Conseil fédéral, après avoir consulté les cantons,
 détermine ces espèces protégées et fixe les conditions d’indemnisation.
 
@@ -427,13 +440,13 @@ détermine ces espèces protégées et fixe les conditions d’indemnisation.
 
 6
 
-Nouvelle teneur selon le ch. II 11 de l'annexe à la LF du 22 mars 2002 sur l’adaptation de
+Nouvelle teneur selon le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
 (RO 2003 187 188; FF 2001 3657).
-Introduit par le ch. II 11 de l'annexe à la LF du 22 mars 2002 sur l’adaptation de
+Introduit par le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
 (RO 2003 187 188; FF 2001 3657).
-Nouvelle teneur selon le ch. II 11 de l'annexe à la LF du 22 mars 2002 sur l’adaptation de
+Nouvelle teneur selon le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
 (RO 2003 187 188; FF 2001 3657).
 
@@ -447,7 +460,6 @@ Information, formation et recherche
 
 Art. 14
 1 Les cantons veillent à ce que la population soit suffisamment informée sur le mode
-
 de vie, les besoins et la protection de la faune sauvage.
 2 Ils règlent la formation et le perfectionnement des surveillants de la faune sauvage
 
@@ -456,11 +468,12 @@ et des chasseurs. La Confédération organise des cours pour la formation compl�
 
 leurs biotopes. A cet effet, l’Office fédéral peut déroger aux dispositions de la présente loi concernant les animaux protégés. Les dérogations qui ont trait aux animaux
 pouvant être chassés sont du ressort des cantons.
-4 La Confédération gère le Centre suisse de documentation sur la recherche concernant la faune sauvage. Elle encourage l’information du public et peut allouer des
+4 La Confédération gère le Centre suisse de documentation sur la recherche concer-
+
+nant la faune sauvage. Elle encourage l’information du public et peut allouer des
 subventions à des centres de recherche et à d’autres institutions de formation et de
 recherche d’importance nationale.
 5 Le Conseil fédéral édicte des prescriptions sur le marquage des mammifères et des
-
 oiseaux sauvages.
 
 Chapitre 6
@@ -482,6 +495,7 @@ Assurances
 1 Tous les titulaires d’une autorisation de chasser sont tenus de conclure une assu-
 
 rance-responsabilité civile. Le Conseil fédéral fixe le montant minimum de la couverture.
+
 2 Dans les limites du montant de la couverture prévu par le contrat d’assurance, le
 
 lésé peut intenter une action directe contre l’assureur.
@@ -502,9 +516,10 @@ RS 221.229.1
 Chasse
 
 4 L’assureur dispose d’un droit de recours contre le preneur d’assurance ou l’assuré
-pour autant qu’il soit habilité, en vertu du contrat d’assurance ou de la loi fédérale
-du 2 avril 1908 sur le contrat d’assurance, à refuser le versement de prestations ou à
-en réduire le montant.
+
+pour autant qu’il soit habilité, en vertu du contrat d’assurance ou de la loi fédérale du
+2 avril 1908 sur le contrat d’assurance, à refuser le versement de prestations ou à en
+réduire le montant.
 
 Chapitre 7
 
@@ -529,9 +544,8 @@ les oiseaux pendant la couvaison;
 
 c.
 
-Aura importé, fait transiter, exporté, mis en vente ou aliéné des animaux
-protégés vivants ou morts, des parties ou produits de ces animaux, ainsi que
-des œufs;
+Aura importé, fait transiter, exporté, mis en vente ou aliéné des animaux protégés vivants ou morts, des parties ou produits de ces animaux, ainsi que des
+œufs;
 
 d.
 
@@ -614,15 +628,17 @@ h.
 Aura entravé l’exercice de la chasse.
 
 2 La tentative et la complicité sont punissables.
-3 Si le délinquant a agi par négligence dans les cas visés à l'al. 1, let. a à g, il sera
+3 Si le délinquant a agi par négligence dans les cas visés à l’al. 1, let. a à g, il sera
+
 puni de l’amende.
+
 4 Celui qui se sera livré à la chasse sans avoir sur lui les pièces de légitimation pres-
 
 crites ou aura refusé de les montrer aux organes de surveillance compétents sera puni
 de l’amende.
-5 Les cantons peuvent réprimer en tant que contravention d’autres infractions au
-droit cantonal.
+5 Les cantons peuvent réprimer en tant que contravention d’autres infractions au droit
 
+cantonal.
 Art. 19
 
 Application aux personnes morales et aux sociétés commerciales
@@ -673,10 +689,11 @@ Poursuite pénale
 
 portation, le transit ou l’exportation. S’il y a simultanément infraction à la loi fédérale du 1er octobre 1925 sur les douanes12 l’enquête est menée par l’Administration
 fédérale des douanes, qui décerne aussi le mandat de répression.
-3 Si un acte constitue à la fois une infraction selon l'al. 2 et une infraction à la loi fé-
+3 Si un acte constitue à la fois une infraction selon l’al. 2 et une infraction à la loi fé-
 
-dérale du 9 mars 197813 sur la protection des animaux, à la loi fédérale du 1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 190514 sur le commerce
-des denrées alimentaires et de divers objets usuels ou à la loi fédérale du 1er juillet
+dérale du 9 mars 197813 sur la protection des animaux, à la loi fédérale du 1er octobre
+1925 sur les douanes, à la loi fédérale du 8 décembre 190514 sur le commerce des
+denrées alimentaires et de divers objets usuels ou à la loi fédérale du 1er juillet
 196615 sur les épizooties, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
 cette peine peut être augmentée de façon appropriée.
 Art. 2216
@@ -686,8 +703,12 @@ Communication obligatoire
 1 Tout retrait de l’autorisation de chasser prononcé par le juge doit être communiqué
 
 à l’Office fédéral.
-2 L’Office fédéral communique aux cantons la liste des personnes auxquelles l’autorisation a été retirée pour qu’ils puissent assurer le retrait de l’autorisation sur leur
+
+2 L’Office fédéral communique aux cantons la liste des personnes auxquelles l’auto-
+
+risation a été retirée pour qu’ils puissent assurer le retrait de l’autorisation sur leur
 territoire.
+
 3 Il peut conserver ces données dans un fichier électronique. A l’échéance du retrait
 de l’autorisation, il efface les inscriptions électroniques et détruit les décisions cantonales correspondantes. Il peut conserver celles-ci sous une forme anonyme à des
 fins scientifiques ou statistiques.
@@ -717,8 +738,8 @@ RS 455
 let. a]. Voir actuellement la loi du 9 oct. 1992 sur les denrées alimentaires (RS 817.0).
 RS 916.40
 Nouvelle teneur selon le ch.VIII 1 de la LF du 24 mars 2000 sur la création et l’adaptation
-de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
+de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er
+sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
 RS 220
 
 922.0
@@ -727,29 +748,44 @@ Loi fédérale
 
 Chapitre 9
 
-Exécution
+Exécution et procédure18
 
 Art. 24
 
-Confédération
+Exécution par la Confédération19
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 Art. 25
 
-Cantons
+Exécution par les cantons20
 
 1 Les cantons exécutent la présente loi, sous la surveillance de la Confédération. Ils
 
 délivrent toutes autorisations qui ne ressortissent pas à une autorité fédérale en vertu
 de la loi.
-2 Les dispositions cantonales d’exécution concernant la prolongation de la période
-de protection, la réduction de la liste des espèces pouvant être chassées (art. 5, al. 4),
-la protection des animaux contre les dérangements (art. 7, al. 4), la protection des
-jeunes animaux, de leurs mères et des oiseaux adultes (art. 7, al. 5), ainsi que les mesures individuelles de protection (art. 12, al. 3) ne produisent effet qu’après avoir été
-approuvées par la Confédération18.
+2 Les dispositions cantonales d’exécution concernant la prolongation de la période de
+
+protection, la réduction de la liste des espèces pouvant être chassées (art. 5, al. 4), la
+protection des animaux contre les dérangements (art. 7, al. 4), la protection des jeunes animaux, de leurs mères et des oiseaux adultes (art. 7, al. 5), ainsi que les mesures individuelles de protection (art. 12, al. 3) ne produisent effet qu’après avoir été
+approuvées par la Confédération21.
 3 Toutes les prescriptions légales des cantons relatives à la chasse seront communi-
 
 quées à l’Office fédéral avant leur entrée en vigueur.
+Art. 25a22
+
+Voies de droit
+
+1 La procédure de recours est régie par la loi fédérale du 20 décembre 1968 sur la
+
+procédure administrative23 et l’organisation judiciaire du 16 décembre 194324.
+
+2 Un recours peut être formé devant la commission de recours DETEC contre les dé-
+
+cisions prises par l’Office fédéral en application de la présente loi.
+
+3 Les autorités de recours de première instance consultent l’Office fédéral avant de
+
+rendre leur décision.
 Art. 26
 
 Droit de perquisition et confiscation
@@ -758,30 +794,28 @@ Les cantons règlent le droit de perquisitionner dans les locaux et installation
 confisquer les véhicules et objets, afin d’assurer l’exécution de la présente loi. Ils
 confèrent aux personnes chargées de l’exécution la qualité de fonctionnaires de la
 police judiciaire.
-
-Chapitre 10 Dispositions finales
-Art. 27
-
-Abrogation et modification de lois fédérales
-
-1. La loi fédérale du 10 juin 192519 sur la chasse et la protection des oiseaux est
-abrogée.
-2. La loi fédérale du 1er juillet 196620 sur la protection de la nature et du paysage est
-modifiée comme il suit:
-Art. 23
-...
-
 18
-
 19
 20
+21
 
+22
+23
+24
+
+Nouvelle teneur selon le ch. 10 de l'annexe à la loi du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RS 814.91).
+Nouvelle teneur selon le ch. 10 de l'annexe à la loi du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RS 814.91).
+Nouvelle teneur selon le ch. 10 de l'annexe à la loi du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RS 814.91).
 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
 FF 1988 II 1293).
-[RS 9 535; RO 1954 573 ch. I 7, 1959 961 art. 11 let. c, 1962 832, 1971 854, 1977 1907
-art. 1er, 2, 1981 497 art. 1er]
-RS 451. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Introduit par le ch. 10 de l'annexe à la loi du 21 mars 2003 sur le génie génétique, en
+vigueur depuis le 1er janv. 2004 (RS 814.91).
+RS 172.021
+RS 173.110
 
 11
 
@@ -789,7 +823,18 @@ RS 451. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Chasse
 
-3. Le code des obligations21 est modifié comme il suit:
+Chapitre 10 Dispositions finales
+Art. 27
+
+Abrogation et modification de lois fédérales
+
+1. La loi fédérale du 10 juin 192525 sur la chasse et la protection des oiseaux est
+abrogée.
+2. La loi fédérale du 1er juillet 196626 sur la protection de la nature et du paysage est
+modifiée comme il suit:
+Art. 23
+...
+3. Le code des obligations27 est modifié comme il suit:
 Art. 56, 3e al.
 Abrogé
 Art. 28
@@ -800,8 +845,8 @@ Dispositions transitoires
 
 duction des examens de chasse.
 2 Sous réserve de l’art. 5, al. 4 à 6, la perdrix ne pourra être chassée qu’après un délai
-
 de dix ans à dater de l’entrée en vigueur de la présente loi.
+
 Art. 29
 
 Référendum et entrée en vigueur
@@ -809,12 +854,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 198822
+Date de l’entrée en vigueur: 1er avril 198828
 
-21
-22
+25
+26
+27
+28
 
 12
 
+[RS 9 535; RO 1954 573 ch. I 7, 1959 961 art. 11 let. c, 1962 832, 1971 854, 1977 1907
+art. 1er, 2, 1981 497 art. 1er]
+RS 451. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 220
 ACF du 29 fév. 1988 (RO 1988 516)
