@@ -4,8 +4,8 @@ sr: "0.632.401.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/177"
 title: "Abkommen in Form eines Briefwechsels vom 17. März 2000 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft anderseits betreffend das Protokoll Nr. 2 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit vereinbarter Niederschrift)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,15 @@ Abkommen
 
 in Form eines Briefwechsels zwischen der
 Schweizerischen Eidgenossenschaft einerseits und
-der Europäischen Gemeinschaft anderseits betreffend das Protokoll Nr.
-2 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft
+der Europäischen Gemeinschaft anderseits betreffend das Protokoll
+Nr. 2 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Wirtschaftsgemeinschaft
 Abgeschlossen in Brüssel am 17. März 2000
 Von der Bundesversammlung genehmigt am 15. Dezember 20001
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 2000
 In Kraft getreten für die Schweiz am 20. Dezember 2000
 
-(Stand am 17. August 2004)
+(Stand am 15. Februar 2005)
 
 Originaltext
 Schweizerischen Mission bei den
@@ -73,8 +73,10 @@ in die Europäische Gemeinschaft fanden mehrere Treffen zwischen Beamten der
 Kommission der Europäischen Gemeinschaften und der Schweizerischen Eidgenossenschaft statt.
 Im Anschluss an diese Treffen wurde vereinbart, den jeweils zuständigen Stellen
 eine Reihe von Änderungen der von der Gemeinschaft beziehungsweise von der
-Schweizerischen Eidgenossenschaft angewandten Einfuhrregelungen für landwirtschaftliche Verarbeitungserzeugnisse zur Genehmigung vorzulegen, von denen einige unter das Protokoll Nr. 24 zum Freihandelsabkommen von 19725 fallen.
-Diese Anpassungen treten am 1. April 2000 in Kraft. Was die Schweizerische Eidgenossenschaft betrifft, so wird das Abkommen bis zum Abschluss der internen Ratifizierungsverfahren provisorisch ab dem 1. April 2000 angewendet.
+Schweizerischen Eidgenossenschaft angewandten Einfuhrregelungen für landwirtschaftliche Verarbeitungserzeugnisse zur Genehmigung vorzulegen, von denen
+einige unter das Protokoll Nr. 24 zum Freihandelsabkommen von 19725 fallen.
+Diese Anpassungen treten am 1. April 2000 in Kraft. Was die Schweizerische Eidgenossenschaft betrifft, so wird das Abkommen bis zum Abschluss der internen
+Ratifizierungsverfahren provisorisch ab dem 1. April 2000 angewendet.
 Hinsichtlich der Erfrischungsgetränke können beide Parteien vor Ablauf des zweiten
 Jahres nach Inkrafttreten dieses Abkommens beschliessen, die darin vorgesehenen
 Massnahmen auf Grundlage der Bestimmungen des Freihandelsabkommens zu verlängern.6
@@ -89,47 +91,40 @@ Schweiz
 
 Warenbezeichnung
 
-Umfang der
-Kontingente
-
-Geltender Zollsatz
-
 0505.1090
 
-Federn der zu Füllzwecken verwendeten
-Art und Daunen, andere als roh,
-gewaschen
+Federn der zu Füllzwecken verwendeten Art 12 Tonnen
+und Daunen, andere als roh, gewaschen
 Wasser, einschliesslich Mineralwasser
-und kohlensäureversetztes Wasser mit
-Zusatz von Zucker oder anderen Süssstoffen oder aromatisiert
-Andere nichtalkoholhaltige Getränke
-Zigaretten, Tabak enthaltend, im Stückgewicht von nicht mehr als 1,35 g
-Rauchtabak, auch mit beliebigem Gehalt
-an Tabakersatzstoffen
-
-12 Tonnen
-
-keiner
-
 35 Mio. Liter
-
-keiner
-
+und kohlensäureversetztes Wasser mit
+Zusatz von Zucker oder anderen Süssstoffen
+oder aromatisiert
+Andere nichtalkoholhaltige Getränke
 13 Mio. Liter
-242 Tonnen
-
-keiner
-keiner
-
+Zigaretten, Tabak enthaltend, im Stückge- 242 Tonnen
+wicht von nicht mehr als 1,35 g
+Rauchtabak, auch mit beliebigem Gehalt
 99 Tonnen
-
-keiner
+an Tabakersatzstoffen
 
 2202.1000
 
 2202.9090
 2402.2020
 2403.1000
+
+Umfang der
+Kontingente
+
+Geltender Zollsatz
+
+keiner
+keiner
+
+keiner
+keiner
+keiner
 
 2. Im folgenden Jahr werden die Kontingente um 10 % erhöht.
 4
@@ -141,8 +136,9 @@ keiner
 SR 0.632.401.2
 SR 0.632.401
 Diese Massnahmen wurden verlängert durch Beschlüsse des Gemischten Ausschusses
-vom 27. Nov. 2002 (bis zum 31. Dez. 2003 - AS 2003 3793) und vom 11. Dez. 2003
-(bis zum 31. Dez. 2004 - AS 2004 3787).
+vom 27. Nov. 2002 (bis zum 31. Dez. 2003 - AS 2003 3793), vom 11. Dez. 2003
+(bis zum 31. Dez. 2004 - AS 2004 3787) und vom 10. Nov. 2004 (bis zum 31. Dez. 2005
+- AS 2005 1005).
 
 0.632.401.22
 

@@ -4,8 +4,8 @@ sr: "0.632.401.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/177"
 title: "Accord sous forme d'échange de lettres du 17 mars 2000 entre la Confédération suisse d'une part, et la Communauté européenne, d'autre part, concernant le Protocole n<sup>o</sup> 2 de l'Accord entre la Confédération suisse et la Communauté économique européenne (avec procès-verbal agréé)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 20001
 Instrument de ratification déposé le 20 décembre 2000
 Entré en vigueur pour la Suisse le 20 décembre 2000
 
-(Etat le 17 août 2004)
+(Etat le 15 février 2005)
 
 Texte original
 Mission suisse auprès des
@@ -144,8 +144,9 @@ succédanés de tabac en toute proportion
 RS 0.632.401.2
 RS 0.632.401
 Ces mesures sont prolongées jusqu'au 31 déc. 2003 par la D du Comité mixte
-du 27 nov. 2002 (RO 2003 3793) et jusqu'au 31 déc. 2004 par la D du Comité mixte
-du 11 déc. 2003 (RO 2004 3787).
+du 27 nov. 2002 (RO 2003 3793), jusqu'au 31 déc. 2004 par la D du Comité mixte
+du 11 déc. 2003 (RO 2004 3787) et jusqu'au 31 déc. 2005 par la D du Comité mixte
+du 10 nov. 2004 (RO 2005 1005).
 
 0.632.401.22
 
