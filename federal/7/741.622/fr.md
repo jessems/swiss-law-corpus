@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Ordonnance du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable (Ordonnance sur les conseillers à la sécurité, OCS)"
 short: "OCS"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20010701-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ par voie navigable
 741.622
 
 (Ordonnance sur les conseillers à la sécurité, OCS)
-du 15 juin 2001 (Etat le 24 juillet 2001)
+du 15 juin 2001 (Etat le 24 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 30, al. 4, 103, al. 1, et 106, al. 1, de la loi fédérale du 19 décembre 1958
@@ -68,13 +68,12 @@ RS 742.40
 
 741.622
 
-b.
-
 Circulation routière
 
-marchandises dangereuses, les matières ou objets désignés comme tels dans
-l’ordonnance du 17 avril 1985 relative au transport des marchandises dangereuses par route3 et dans celle du 3 décembre 1996 relative au transport des
-marchandises dangereuses par chemin de fer4.
+b.3 marchandises dangereuses, les matières ou objets désignés comme tels dans
+l’ordonnance du 29 novembre 2002 relative au transport des marchandises
+dangereuses par route4 et dans l’ordonnance du 3 décembre 1996 relative au
+transport des marchandises dangereuse par chemin de fer5.
 
 Section 2
 
@@ -100,8 +99,7 @@ Exemptions
 
 en deçà desquelles les entreprises qui transportent des marchandises dangereuses en
 colis et effectuent des opérations d’emballage, de remplissage, d’expédition, de
-chargement et de déchargement afférentes à ces transports, ne sont pas tenues de
-désigner des conseillers à la sécurité.
+chargement et de déchargement afférentes à ces transports, ne sont pas tenues de désigner des conseillers à la sécurité.
 2 Les corps de troupe et les unités militaires subordonnées ne sont pas tenus de désigner des conseillers à la sécurité dans les situations particulières ou extraordinaires.
 
 Art. 6
@@ -121,27 +119,32 @@ Communication aux autorités
 Les entreprises communiquent spontanément à l’autorité d’exécution les noms des
 conseillers à la sécurité et les champs d’activité indiqués dans leurs certificats de
 formation, dans les 30 jours à compter de leur désignation.
-Art. 8
-
-Statut des conseillers à la sécurité dans l’entreprise
-
-1 Les entreprises créent les conditions nécessaires pour que les conseillers à la sécu-
-
-rité puissent accomplir leurs tâches.
 
 3
+
 4
+5
 
 2
 
+Nouvelle teneur selon l’art. 29 al. 2 ch. 6 de l’O du 29 nov. 2002 relative au transport des
+marchandises dangereuses par route (SDR), en vigueur depuis le 1er janv. 2003
+(RS 741.621).
 RS 741.621
 RS 742.401.6
 
 Marchandises dangereuses par route, par rail ou par voie navigable.
 Conseillers à la sécurité
 
+Art. 8
+
 741.622
 
+Statut des conseillers à la sécurité dans l’entreprise
+
+1 Les entreprises créent les conditions nécessaires pour que les conseillers à la sécu-
+
+rité puissent accomplir leurs tâches.
 2 Elles doivent garantir aux conseillers à la sécurité l’indépendance nécessaire à
 l’accomplissement de leurs tâches et veiller à ce qu’ils ne subissent aucun préjudice
 en les accomplissant.
@@ -202,17 +205,16 @@ b.
 
 la pratique de l’entreprise concernant la prise en compte, dans l’achat des
 moyens de transport, des besoins particuliers relatifs aux marchandises dangereuses transportées;
-
-c.
-
-les procédés permettant de vérifier le matériel utilisé pour le transport des
-marchandises dangereuses ou pour les opérations de chargement ou de déchargement;
-
 3
 
 741.622
 
 Circulation routière
+
+c.
+
+les procédés permettant de vérifier le matériel utilisé pour le transport des
+marchandises dangereuses ou pour les opérations de chargement ou de déchargement;
 
 d.
 
@@ -247,7 +249,7 @@ i.
 
 le fait que le personnel chargé du transport de marchandises dangereuses ou
 des opérations d’emballage, de remplissage, d’expédition, de chargement et
-de déchargement afférentes à ce transport dispose de consignes et d'instructions détaillées;
+de déchargement afférentes à ce transport dispose de consignes et d’instructions détaillées;
 
 j.
 
@@ -281,17 +283,17 @@ dépassant les limites en deçà desquelles il n’est pas nécessaire de désig
 des conseillers à la sécurité, ou
 sont
 
-b.
-
 4
-
-cause de décès ou de blessures graves; sont considérées comme blessures
-graves, celles qui nécessitent une hospitalisation de plus de 24 heures.
 
 Marchandises dangereuses par route, par rail ou par voie navigable.
 Conseillers à la sécurité
 
+b.
+
 741.622
+
+cause de décès ou de blessures graves; sont considérées comme blessures
+graves, celles qui nécessitent une hospitalisation de plus de 24 heures.
 
 2 Le rapport décrit les circonstances, le déroulement, les conséquences de l’accident
 
@@ -320,8 +322,8 @@ transport de marchandises dangereuses et aux activités connexes, des dispositio
 pertinentes et des tâches définies aux art. 11 et 12.
 2 Elle peut se limiter à un ou deux modes de transport et à une ou plusieurs des matières d’enseignement (classes) suivantes, définies par l’accord européen du
 30 septembre 1957 relatif au transport international des marchandises dangereuses
-par route (ADR)5 et le règlement concernant le transport international ferroviaire des
-marchandises dangereuses (RID)6:
+par route (ADR)6 et le règlement concernant le transport international ferroviaire des
+marchandises dangereuses (RID)7:
 
 a.
 
@@ -352,12 +354,12 @@ Organisation de la formation
 aux autorités d’exécution au début de chaque année.
 3 La participation doit être limitée à 25 personnes par cours.
 
-5
 6
+7
 
 RS 0.741.621
 Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés
-à part peuvent être obtenus auprès de l’EDMZ, 3003 Berne.
+à part peuvent être obtenus auprès de l’OFCL, Diffusion publications, 3003 Berne.
 
 5
 
@@ -417,9 +419,9 @@ Conditions d’admission à l’examen
 
 1 Le titulaire d’une attestation de cours peut se présenter à un examen.
 2 Un permis au sens des art. 51 et 52 de l’ordonnance du 27 novembre 2000 sur les
-explosifs7 a valeur d’attestation de cours pour la classe 1 (art. 14, al. 2).
+explosifs8 a valeur d’attestation de cours pour la classe 1 (art. 14, al. 2).
 3 Un certificat émis pour les professions du ch. 11.2 du tableau 3B de l’annexe 3 de
-l’ordonnance du 15 septembre 1998 sur la formation en radioprotection8 a valeur
+l’ordonnance du 15 septembre 1998 sur la formation en radioprotection9 a valeur
 d’attestation de cours pour la classe 7 (art. 14, al. 2).
 4 La personne qui se présente à l’examen pour prolonger son certificat de formation
 n’a pas besoin d’attestation de cours.
@@ -433,8 +435,8 @@ Examen
 cours.
 2 A l’examen, les candidats doivent prouver qu’ils possèdent les connaissances nécessaires sur les mesures générales destinées à prévenir les risques et sur les mesures
 
-7
 8
+9
 
 6
 
@@ -450,7 +452,7 @@ de sécurité ainsi que sur les dispositions spécifiques aux modes de transport
 textes législatifs nationaux et internationaux.
 3 Les matières de l’examen sont définies conformément aux sous-sections 1.8.3.11
 
-ADR9 et 1.8.3.11 RID10.
+ADR10 et 1.8.3.11 RID11.
 4 Les organes chargés des examens doivent communiquer les dates de ces derniers
 
 aux autorités d’exécution au début de chaque année.
@@ -499,23 +501,21 @@ qui ont réussi l’examen.
 cours de l’année précédant son échéance.
 4 Le contenu et la présentation du certificat de formation doivent être conformes au
 
-modèle des sous-sections 1.8.3.18 ADR11 et 1.8.3.18 RID12. Ledit certificat doit en
+modèle des sous-sections 1.8.3.18 ADR12 et 1.8.3.18 RID13. Ledit certificat doit en
 outre indiquer l’étendue de la formation au sens de l’art. 14, al. 2.
-5 Les organes chargés des examens tiennent une liste des certificats de formation
+5 Les organes chargés des examens tiennent une liste des certificats de formation délivrés et prolongés. Elle peut être consultée par tout un chacun.
 
-délivrés et prolongés. Elle peut être consultée par tout un chacun.
-
-9
 10
 11
 12
+13
 
 RS 0.741.621
 Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés
-à part peuvent être obtenus auprès de l’EDMZ, 3003 Berne.
+à part peuvent être obtenus auprès de l’OFCL, Diffusion publications, 3003 Berne.
 RS 0.741.621
 Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés
-à part peuvent être obtenus auprès de l’EDMZ, 3003 Berne.
+à part peuvent être obtenus auprès de l’OFCL, Diffusion publications, 3003 Berne.
 
 7
 
@@ -528,10 +528,10 @@ Circulation routière
 Certificats de formation étrangers
 
 Les autorités compétentes reconnaissent les certificats de formation étrangers établis
-selon la directive 96/35/CE du Conseil, du 3 juin 199613, concernant la désignation
+selon la directive 96/35/CE du Conseil, du 3 juin 199614, concernant la désignation
 ainsi que la qualification professionnelle de conseillers à la sécurité pour le transport
 par route, par rail ou par voie navigable de marchandises dangereuses, la section
-1.8.3 ADR14 ou la section 1.8.3 RID15.
+1.8.3 ADR15 ou la section 1.8.3 RID16.
 
 Section 5
 
@@ -593,16 +593,16 @@ ci prennent les mesures nécessaires et désignent les autorités compétentes.
 les transports publics, l’exécution de la présente ordonnance incombe à
 l’Office fédéral des transports.
 
-13
 14
 15
+16
 
 8
 
 JO No L 145 du 19.6.1996, p. 10
 RS 0.741.621
 Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés
-à part peuvent être obtenus auprès de l’EDMZ, 3003 Berne.
+à part peuvent être obtenus auprès de l’OFCL, Diffusion publications, 3003 Berne.
 
 Marchandises dangereuses par route, par rail ou par voie navigable.
 Conseillers à la sécurité
@@ -645,7 +645,7 @@ Annexe
 Quantités maximales totales par unité de transport,
 voiture ou bateau
 Catégorie Matières ou objets figurant dans les classes
-de transport du RID16 et de l’ADR17
+de transport du RID17 et de l’ADR18
 
 Quantité maximale
 totale par unité de
@@ -673,15 +673,13 @@ nos ONU 2912 à 2919, 2977, 2978, 3321 à 3333
 Classe 9:
 nos ONU 2315, 3151 et 3152 ainsi que les appareils
 contenant de telles matières ou mélanges
-ainsi que les emballages vides non nettoyés ayant contenu des
-matières figurant dans cette catégorie de transport
+ainsi que les emballages vides non nettoyés ayant contenu des matières figurant dans cette catégorie de transport
 
 0
 
 1
 
-Matières et objets appartenant au groupe d’emballage I et ne
-figurant pas dans la catégorie de transport 0 ainsi que les matières et
+Matières et objets appartenant au groupe d’emballage I et ne figurant pas dans la catégorie de transport 0 ainsi que les matières et
 objets des classes suivantes:
 Classe 1:
 1.1B à 1.1J*, 1.2B à 1.2J, 1.3C, 1.3G, 1.3H, 1.3J et
@@ -695,9 +693,7 @@ Classe 5.2: nos ONU 3101 à 3104 et 3111 à 3120
 
 2
 
-Matières et objets appartenant au groupe d’emballage II et ne
-figurant pas dans les catégories de transport 0, 1 ou 4 ainsi que les
-matières et objets des classes suivantes:
+Matières et objets appartenant au groupe d’emballage II et ne figurant pas dans les catégories de transport 0, 1 ou 4 ainsi que les matières et objets des classes suivantes:
 Classe 1:
 1.4B à 1.4G et 1.6N
 Classe 2:
@@ -714,10 +710,8 @@ no ONU 3245
 
 3
 
-Matières et objets appartenant au groupe d’emballage III et ne
-1000
-figurant pas dans les catégories de transport 0, 2 ou 4 ainsi que les
-matières et objets des classes suivantes:
+Matières et objets appartenant au groupe d’emballage III et ne figu- 1000
+rant pas dans les catégories de transport 0, 2 ou 4 ainsi que les matières et objets des classes suivantes:
 Classe 2:
 groupes A et O
 Classe 8:
@@ -725,11 +719,11 @@ nos ONU 2794, 2795, 2800 et 3028
 Classe 9:
 nos ONU 2990 et 3072
 
-16
+17
 
 Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à
-part peuvent être obtenus auprès de l’EDMZ, 3003 Berne.
-17 RS 0.741.621
+part peuvent être obtenus auprès de l’OFCL, Diffusion publications, 3003 Berne.
+18 RS 0.741.621
 
 10
 
@@ -739,28 +733,27 @@ Marchandises dangereuses par route, par rail ou par voie navigable.
 Conseillers à la sécurité
 
 Catégorie Matières ou objets figurant dans les classes
-de transport du RID16 et de l’ADR17
+de transport du RID17 et de l’ADR18
+
+4
 
 Quantité maximale
 totale par unité de
 transport, voiture
 ou bateau
 
-4
-
-1000
-
 Classe 1:
 1.4S
+1000
 Classe 4.1: nos ONU 1331, 1345, 1944, 1945, 2254 et 2623
-Classe 4.2: nos ONU 1361 et 1362 groupe d’emballage III
+os
+Classe 4.2: n ONU 1361 et 1362 groupe d’emballage III
 Classe 7:
 nos ONU 2908 à 2911
 Classe 9:
 no ONU 3268
-ainsi que les emballages vides non nettoyés ayant contenu des
-matières dangereuses, sauf ceux figurant sous la catégorie de
-transport 0
+ainsi que les emballages vides non nettoyés ayant contenu des matières dangereuses, sauf ceux figurant sous la catégorie de transport
+0
 
 * Pour les nos ONU 0081, 0082, 0084, 0241, 0331, 0332, 0482, 1005 et 1017, la quantité
 maximale totale par unité de transport, voiture ou bateau sera de 50 kg.

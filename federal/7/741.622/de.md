@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Verordnung vom 15. Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)"
 short: "GGBV"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20010701-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über Gefahrgutbeauftragte für die Beförderung
 gefährlicher Güter auf Strasse, Schiene und Gewässern
 (Gefahrgutbeauftragtenverordnung, GGBV)
-vom 15. Juni 2001 (Stand am 24. Juli 2001)
+vom 15. Juni 2001 (Stand am 24. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 4, 103 Absatz 1 und 106 Absatz 1 des
@@ -50,18 +50,11 @@ a.
 
 Unternehmung: jede natürliche oder juristische Person, jeder Zusammenschluss von Personen ohne Rechtspersönlichkeit sowie jede staatliche Einrichtung mit oder ohne eigene Rechtspersönlichkeit;
 
-b.
-
-Gefährliche Güter: Stoffe oder Gegenstände, die in der Verordnung vom
-17. April 19853 über die Beförderung gefährlicher Güter auf der Strasse und
-
 AS 2001 1712
 1
 SR 741.01
 2
 SR 742.40
-3
-SR 741.621
 
 1
 
@@ -69,7 +62,9 @@ SR 741.621
 
 Strassenverkehr
 
-in der Verordnung vom 3. Dezember 19964 über die Beförderung gefährlicher Güter mit der Eisenbahn als solche bezeichnet sind.
+b.3 Gefährliche Güter: Stoffe oder Gegenstände, die in der Verordnung vom
+29. November 20024 über die Beförderung gefährlicher Güter auf der Strasse
+und in der Verordnung vom 3. Dezember 19965 über die Beförderung gefährlicher Güter mit der Eisenbahn als solche bezeichnet sind.
 
 2. Abschnitt: Pflichten der Unternehmungen
 Art. 4
@@ -112,24 +107,29 @@ Meldung an die Behörden
 
 Die Unternehmungen müssen der Vollzugsbehörde unaufgefordert innert 30 Tagen
 nach der Ernennung die Namen der Gefahrgutbeauftragten und die in deren Schulungsnachweis aufgeführten Bereiche bekannt geben.
+
+3
+4
+5
+
+2
+
+Fassung gemäss Art. 29 Abs. 2 Ziff. 6 der V vom 29. Nov. 2002 über die Beförderung
+gefährlicher Güter auf der Strasse, in Kraft seit 1. Jan. 2003 (SR 741.621).
+SR 741.621
+SR 742.401.6
+
+Gefahrgutbeauftragtenverordnung
+
 Art. 8
+
+741.622
 
 Stellung der Gefahrgutbeauftragten im Betrieb
 
 1 Die Unternehmungen müssen die Voraussetzungen dafür schaffen, dass die Ge-
 
 fahrgutbeauftragten ihre Aufgaben erfüllen können.
-
-4
-
-2
-
-SR 742.401.6
-
-Gefahrgutbeauftragtenverordnung
-
-741.622
-
 2 Sie müssen den Gefahrgutbeauftragten die nötige Unabhängigkeit einräumen und
 
 sicherstellen, dass ihnen aus der Erfüllung ihrer Aufgaben keine Nachteile erwachsen.
@@ -187,16 +187,15 @@ b.
 
 das Vorgehen der Unternehmung, mit welchem diese beim Kauf von Beförderungsmitteln den besonderen Erfordernissen bezüglich der beförderten
 gefährlichen Güter Rechnung tragen soll;
-
-c.
-
-die Verfahren, mit denen das für die Gefahrgutbeförderung oder für das Verladen oder das Entladen verwendete Material überprüft wird;
-
 3
 
 741.622
 
 Strassenverkehr
+
+c.
+
+die Verfahren, mit denen das für die Gefahrgutbeförderung oder für das Verladen oder das Entladen verwendete Material überprüft wird;
 
 d.
 
@@ -248,6 +247,9 @@ Unfallbericht
 
 der Unternehmensleitung ein Unfallbericht erstellt wird, wenn beim Verpacken,
 Einfüllen, Versenden, Laden, Befördern oder Entladen gefährlicher Güter:
+
+4
+
 a.
 
 Mengen freigesetzt werden, welche höher sind als jene Mengen, für welche
@@ -259,16 +261,14 @@ Personen getötet oder schwer verletzt werden; als schwere Verletzung gilt
 die Verletzung einer Person, deren Behandlung einen Spitalaufenthalt von
 mehr als 24 Stunden erfordert.
 
+Gefahrgutbeauftragtenverordnung
+
+741.622
+
 2 Der Bericht beschreibt die Umstände, den Verlauf, die Folgen des Unfalls und die
 
 Massnahmen, die getroffen wurden, um weitere Unfälle der gleichen Art zu verhindern.
 3 Die Unternehmungen müssen den Bericht den Vollzugsbehörden zustellen.
-
-4
-
-Gefahrgutbeauftragtenverordnung
-
-741.622
 
 4. Abschnitt: Ausbildung und Prüfung der Gefahrgutbeauftragten
 Art. 13
@@ -287,8 +287,8 @@ rung gefährlicher Güter und den damit zusammenhängenden Tätigkeiten, die daf
 geltenden Vorschriften sowie die Aufgaben nach den Artikeln 11 und 12 zu vermitteln.
 2 Sie kann sich auf einen oder zwei Verkehrsträger sowie auf eines oder mehrere der
 
-folgenden Gebiete beschränken, die wie folgt aus Klassen des Europäischen Übereinkommens vom 30. September 19575 über die Beförderung gefährlicher Güter auf
-der Strasse (ADR) und der Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID)6 bestehen:
+folgenden Gebiete beschränken, die wie folgt aus Klassen des Europäischen Übereinkommens vom 30. September 19576 über die Beförderung gefährlicher Güter auf
+der Strasse (ADR) und der Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID)7 bestehen:
 a.
 
 Klasse 1;
@@ -318,7 +318,20 @@ Durchführung der Ausbildung
 jeweils zu Beginn des Jahres mitzuteilen.
 3 Die Teilnehmerzahl für eine Ausbildungsveranstaltung ist auf 25 zu beschränken.
 
+6
+7
+
+SR 0.741.621
+Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR
+veröffentlicht. Separatdrucke können bei der EDMZ, 3003 Bern, bezogen werden.
+
+5
+
+741.622
+
 Art. 16
+
+Strassenverkehr
 
 Dauer der Ausbildung
 
@@ -329,20 +342,7 @@ einen Verkehrsträger umfasst 24 Unterrichtseinheiten.
 2 Für jeden weiteren Verkehrsträger umfasst sie vier Unterrichtseinheiten.
 3 Eine Unterrichtseinheit dauert mindestens 45 Minuten.
 
-5
-6
-
-SR 0.741.621
-Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR
-veröffentlicht. Separatdrucke können bei der EDMZ, 3003 Bern, bezogen werden.
-
-5
-
-741.622
-
 Art. 17
-
-Strassenverkehr
 
 Ausbildungsbescheinigung
 
@@ -387,8 +387,8 @@ Prüfungsvoraussetzung
 gen.
 2 Ein Ausweis nach den Artikeln 51 und 52 der Sprengstoffverordnung vom 27. No-
 
-vember 20007 gilt für die Klasse 1 (Art. 14 Abs. 2) als Ausbildungsbescheinigung.
-3 Ein Ausweis der Berufsgruppe 11.2 der Tabelle 3B nach Anhang 3 der Strahlenschutz-Ausbildungsverordnung vom 15. September 19988 gilt für die Klasse 7
+vember 20008 gilt für die Klasse 1 (Art. 14 Abs. 2) als Ausbildungsbescheinigung.
+3 Ein Ausweis der Berufsgruppe 11.2 der Tabelle 3B nach Anhang 3 der Strahlenschutz-Ausbildungsverordnung vom 15. September 19989 gilt für die Klasse 7
 (Art. 14 Abs. 2) als Ausbildungsbescheinigung.
 4 Für die Ablegung der Prüfung zur Verlängerung des Schulungsnachweises bedarf
 
@@ -400,29 +400,25 @@ Prüfung
 1 Die Prüfung kann nur über die in der Ausbildungsbescheinigung genannten Berei-
 
 che abgelegt werden.
-2 An der Prüfung haben die Kandidaten und Kandidatinnen nachzuweisen, dass sie
 
-die erforderlichen Kenntnisse über die allgemeinen Massnahmen zur Verhütung von
-Risiken und die Sicherheitsmassnahmen sowie die verkehrsträgerbezogenen Bestimmungen in den nationalen und internationalen Erlassen besitzen.
-3 Die Sachgebiete der Prüfung richten sich nach Unterabschnitt 1.8.3.11 ADR9 und
-Unterabschnitt 1.8.3.11 RID10.
-
-7
 8
 9
-10
 
 6
 
 SR 941.411
 SR 814.501.261
-SR 0.741.621
-Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können bei der EDMZ, 3003 Bern, bezogen werden.
 
 Gefahrgutbeauftragtenverordnung
 
 741.622
 
+2 An der Prüfung haben die Kandidaten und Kandidatinnen nachzuweisen, dass sie
+
+die erforderlichen Kenntnisse über die allgemeinen Massnahmen zur Verhütung von
+Risiken und die Sicherheitsmassnahmen sowie die verkehrsträgerbezogenen Bestimmungen in den nationalen und internationalen Erlassen besitzen.
+3 Die Sachgebiete der Prüfung richten sich nach Unterabschnitt 1.8.3.11 ADR10 und
+Unterabschnitt 1.8.3.11 RID11.
 4 Die Prüfungsstellen haben die Prüfungsdaten den Vollzugsbehörden jeweils zu Be-
 
 ginn des Jahres mitzuteilen.
@@ -469,35 +465,37 @@ Prüfung den Schulungsnachweis.
 2 Der Schulungsnachweis ist fünf Jahre gültig.
 3 Er wird jeweils um fünf Jahre verlängert, wenn der Inhaber oder die Inhaberin im
 letzten Jahr vor seinem Ablauf die Prüfung erneut bestanden hat.
-4 Inhalt und Form des Schulungsnachweises müssen dem Muster nach Unterabschnitt 1.8.3.18 ADR11 oder nach Unterabschnitt 1.8.3.18 RID12 entsprechen; im
+4 Inhalt und Form des Schulungsnachweises müssen dem Muster nach Unterabschnitt 1.8.3.18 ADR12 oder nach Unterabschnitt 1.8.3.18 RID13 entsprechen; im
 Schulungsnachweis ist zudem der Gültigkeitsbereich nach Artikel 14 Absatz 2 anzugeben.
 5 Die Prüfungsstellen führen eine Liste der erteilten und verlängerten Schulungs-
 
 nachweise. Die Liste kann von jedermann eingesehen werden.
-Art. 22
 
-Ausländische Schulungsnachweise
-
-Ausländische Schulungsnachweise, die in Anwendung der Richtlinie Nr. 96/35/EG
-des Rates vom 3. Juni 199613 über die Bestellung und die berufliche Befähigung
-von Sicherheitsberatern für die Beförderung gefährlicher Güter auf Strasse, Schiene
-
+10
 11
 12
 13
 
 SR 0.741.621
 Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können bei der EDMZ, 3003 Bern, bezogen werden.
-ABl Nr. L 145 vom 19.6.1996 S. 10
+SR 0.741.621
+Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können bei der EDMZ, 3003 Bern, bezogen werden.
 
 7
 
 741.622
 
+Art. 22
+
 Strassenverkehr
 
-oder Binnenwasserstrassen, des Abschnittes 1.8.3 ADR14 oder des Abschnittes 1.8.3
-RID15 ausgestellt worden sind, sind als gleichwertig anerkannt.
+Ausländische Schulungsnachweise
+
+Ausländische Schulungsnachweise, die in Anwendung der Richtlinie Nr. 96/35/EG
+des Rates vom 3. Juni 199614 über die Bestellung und die berufliche Befähigung
+von Sicherheitsberatern für die Beförderung gefährlicher Güter auf Strasse, Schiene
+oder Binnenwasserstrassen, des Abschnittes 1.8.3 ADR15 oder des Abschnittes 1.8.3
+RID16 ausgestellt worden sind, sind als gleichwertig anerkannt.
 
 5. Abschnitt: Strafbestimmungen für den Bereich der Strasse
 Art. 23
@@ -551,18 +549,13 @@ notwendigen Massnahmen und bezeichnen die zuständigen Behörden.
 2 Im Bereich des öffentlichen Verkehrs vollzieht das Bundesamt für Verkehr diese
 
 Verordnung.
-3 Im Bereich der militärischen Transporte vollzieht das Eidgenössische Departement
-
-für Verteidigung, Bevölkerungsschutz und Sport diese Verordnung.
-4 In Betrieben, wo teils die Bundesbehörden und teils die Kantone für den Vollzug
-
-zuständig sind, koordinieren diese Vollzugsbehörden ihre Tätigkeiten.
-
 14
 15
+16
 
 8
 
+ABl Nr. L 145 vom 19.6.1996 S. 10
 SR 0.741.621
 Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke können bei der EDMZ, 3003 Bern, bezogen werden.
 
@@ -570,7 +563,14 @@ Gefahrgutbeauftragtenverordnung
 
 741.622
 
+3 Im Bereich der militärischen Transporte vollzieht das Eidgenössische Departement
+
+für Verteidigung, Bevölkerungsschutz und Sport diese Verordnung.
+4 In Betrieben, wo teils die Bundesbehörden und teils die Kantone für den Vollzug
+
+zuständig sind, koordinieren diese Vollzugsbehörden ihre Tätigkeiten.
 5 Die Vollzugsbehörden führen die Kontrollen in den Betrieben durch und können
+
 Einsicht in die Unterlagen verlangen, welche die Aufgaben der Gefahrgutbeauftragten betreffen.
 6 Sie können
 
@@ -602,8 +602,8 @@ Anhang
 
 Höchstzulässige Mengen je Beförderungseinheit,
 Wagen oder Schiff
-Beförde- Stoffe oder Gegenstände in den einzelnen Klassen des RID16
-und des ADR17
+Beförde- Stoffe oder Gegenstände in den einzelnen Klassen des RID17
+und des ADR18
 rungskategorie
 
 Höchstzulässige Gesamtmenge je
@@ -668,8 +668,8 @@ Stoffe der Risikogruppe 2 der UN 2814 und 2900
 Klasse 9:
 UN 3245
 
-16
 17
+18
 
 10
 
@@ -687,9 +687,9 @@ Gefahrgutbeauftragtenverordnung
 
 741.622
 
-Beförde- Stoffe oder Gegenstände in den einzelnen Klassen des RID16
-und des ADR17
-rungskategorie
+Beförde- Stoffe oder Gegenstände in den einzelnen Klassen des RID
+rungsund des ADR
+kategorie
 
 Höchstzulässige Gesamtmenge je
 Beförderungseinheit, Wagen
