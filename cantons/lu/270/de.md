@@ -1,0 +1,65 @@
+---
+jurisdiction: "LU"
+number: "270"
+title: "Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Escholzmatt und Marbach zu einem Friedensrichterkreis"
+lang: "de"
+version: "2000-07-01"
+source: "https://www.lexfind.ch/tolv/55403/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10431"
+format: "pdf"
+---
+
+SRL-Nummer
+
+270
+
+Titel
+
+Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Escholzmatt und
+Marbach zu einem Friedensrichterkreis
+
+Abkürzung
+Datum
+
+22. November 1999
+
+Inkrafttreten
+
+1. Juli 2000
+
+Fundstelle
+
+K 1999 3008 und G 2000 141
+
+Änderungen
+Rechtstext
+
+HTML
+
+PDF (62KB)
+
+SRL Nr. 270
+Grossratsbeschluss
+über die Vereinigung der Friedensrichterkreise
+Escholzmatt und Marbach zu einem
+Friedensrichterkreis
+vom 22. November 1999*
+
+Der Grosse Rat des Kantons Luzern,
+gestützt auf § 30 Absatz 2 des Gesetzes über die Gerichtsorganisation vom 28. Januar
+19131,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. September 19992,
+beschliesst:
+1. Die Friedensrichterkreise Escholzmatt und Marbach werden zu einem einzigen Friedensrichterkreis Escholzmatt-Marbach vereinigt.
+2. Der Grossratsbeschluss tritt am 1. Juli 2000 in Kraft. Er ist zu veröffentlichen.
+
+Luzern, 22. November 1999
+Im Namen des Grossen Rates
+Der Präsident: Ruedi Lustenberger
+Der Staatsschreiber: Viktor Baumeler
+
+* K 1999 3008 und G 2000 141
+1
+SRL Nr. 260
+2
+Erscheint in den Verhandlungen des Grossen Rates 1999.
