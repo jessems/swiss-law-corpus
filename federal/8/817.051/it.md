@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445"
 title: "Ordinanza del DFI del 26 giugno 1995 sui requisiti igienici-microbiologici delle derrate alimentari, degli oggetti d'uso, dei locali, degli impianti e del personale (Ordinanza sui requisiti igienici, ORI)"
 short: "ORI"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20000301-it-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20000701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui requisiti igienici e microbiologici delle derrate
 alimentari, degli oggetti d’uso, dei locali, degli impianti e
 del personale1
 (Ordinanza sui requisiti igienici, ORI)
-del 26 giugno 1995 (Stato 22 febbraio 2000)
+del 26 giugno 1995 (Stato 11 luglio 2000)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 10 capoverso 2 e 17 capoverso 4 dell'ordinanza del 1° marzo 19952
@@ -116,18 +116,19 @@ Metodi di analisi
 
 Il controllo ufficiale dei campioni viene eseguito in base alla metodologia riportata
 nel capitolo 56, «microbiologia», del Manuale svizzero delle derrate alimentari8
-(metodi di riferimento) (edizione 1985 con aggiornamento 1988). Sono ammessi
-altri metodi di controllo purché sia provato che essi giungano alle medesime valutazioni dei metodi di riferimento.9
+(metodi di riferimento) (edizione 2000).9 Sono ammessi altri metodi di controllo
+purché sia provato che essi giungano alle medesime valutazioni dei metodi di riferimento.10
 
 7
 8
 9
+10
 
 2
 
 Abrogato dal n. I dell’O del DFI del 31 gen. 2000 (RU 2000 368).
-Non pubblicato nella RU; ottenibile presso l’Ufficio centrale federale degli stampati e del
-materiale, 3000 Berna.
+Non pubblicato nella RU; ottenibile presso l’EDMZ, 3003 Berna.
+Nuovo testo del per. giusta il n. I dell'O del DFI del 22 giu. 2000 (RU 2000 1764).
 Nuovo testo del per. giusta il n. I dell'O del DFI del 31 gen. 2000, in vigore dal 1° mar.
 2000 (RU 2000 368).
 
@@ -144,8 +145,8 @@ Locali e impianti
 I locali e gli impianti destinati alla fabbricazione, alla lavorazione, alla conservazione o alla consegna di derrate alimentari nonché i veicoli utilizzati per il trasporto
 delle stesse devono essere mantenuti puliti e in buono stato. Devono essere concepiti
 e costruiti in modo che:
-a.10 sia possibile pulire o, se necessario, disinfettare convenientemente;
-b.11 siano garantite condizioni di termiche appropriate e verificabili;
+a.11 sia possibile pulire o, se necessario, disinfettare convenientemente;
+b.12 siano garantite condizioni di termiche appropriate e verificabili;
 c.
 
 vi sia una ventilazione naturale o meccanica sufficiente, ma evitando nel
@@ -189,13 +190,13 @@ Bancarelle per alimentari
 
 Le bancarelle di mercato e altre installazioni mobili destinate alla presentazione di
 derrate alimentari, devono rispondere ai requisiti seguenti:
-a.12 devono essere provviste di mezzi ed equipaggiamenti idonei al servizio e, se
+a.13 devono essere provviste di mezzi ed equipaggiamenti idonei al servizio e, se
 necessario, di un impianto di lavaggio e di un dispositivo per la raccolta dei rifiuti;
 b.
 
-10
 11
 12
+13
 
 i banchi di lavoro e di vendita devono:
 1. essere di un materiale liscio e facile da pulire,
@@ -221,14 +222,14 @@ c.
 devono essere provviste di un apparecchio frigorifero per la conservazione
 della merce deperibile o soggetta a refrigerazione.
 
-Art. 713
+Art. 714
 
 Celle frigorifere
 
 La conservazione a freddo delle derrate alimentari deve essere assicurata in ogni
 momento mediante termometri adeguati e impianti di raffreddamento e congelazione
 e controllata nell’ambito del controllo autonomo (art. 23 della legge sulle derrate
-alimentari14).
+alimentari15).
 Art. 8
 
 Presenza di animali
@@ -276,8 +277,8 @@ possedere gli stessi requisiti dell'acqua potabile.
 3 L'acqua non potabile, utilizzata per la produzione di vapore, la refrigerazione, lo
 
 spegnimento di incendi o altri scopi non connessi alle derrate alimentari, deve affluire e defluire entro sistemi separati. Tali sistemi devono essere facilmente identificabili e non devono in nessun caso avere raccordi con la condotta dell'acqua potabile né permettere il riflusso in tale condotta.
-13
 14
+15
 
 4
 
@@ -343,9 +344,7 @@ Igiene delle materie prime e igiene di produzione
 in condizioni tali da ridurre o da impedire la moltiplicazione di microrganismi patogeni o di altri fattori di deperimento.
 2 Gli alimenti crudi non pronti al consumo devono essere conservati separatamente
 
-dalle derrate pronte al consumo. Durante la trasformazione o la lavorazione
-(lavaggio, preparazione, ecc.) è opportuno adottare adeguati provvedimenti in tal
-senso.
+dalle derrate pronte al consumo. Durante la trasformazione o la lavorazione (lavaggio, preparazione, ecc.) è opportuno adottare adeguati provvedimenti in tal senso.
 3 Le materie prime alterate a causa di microrganismi o che contengono tossine mi-
 
 crobiche non possono più essere trasformate in alimenti. Devono essere dichiarate
@@ -355,7 +354,7 @@ non commestibili ed essere eliminate in recipienti sicuri e separati.
 
 817.051
 
-Art. 1315
+Art. 1316
 
 Polizia degli alimenti e degli oggetti d’uso e consumo
 
@@ -385,7 +384,7 @@ e.
 le conserve hanno caratteristiche organolettiche atipiche (ad es. odore, gusto,
 colore).
 
-Art. 1416
+Art. 1417
 
 Temperatura delle derrate alimentari
 
@@ -403,7 +402,7 @@ Art. 15
 Immagazzinaggio e trasporto
 
 Le derrate alimentari devono essere immagazzinate e trasportate in modo da evitare
-per quanto possibile ogni contaminazione.17 Possono essere immagazzinate o trasportate in contenitori utilizzati anche per altre merci solo se è esclusa ogni forma di
+per quanto possibile ogni contaminazione.18 Possono essere immagazzinate o trasportate in contenitori utilizzati anche per altre merci solo se è esclusa ogni forma di
 sporcizia o alterazione.
 Art. 16
 
@@ -413,9 +412,9 @@ Le derrate alimentari non imballate, offerte al consumatore in self-service, in 
 di vendita o di ristorazione oppure altrimenti accessibili, non devono subire deteriorazione alcuna. Per il self-service devono essere messi a disposizione dell'utente accessori e imballaggi adeguati. Le aree adibite a questo tipo di servizio devono essere
 sorvegliate dal personale di vendita.
 
-15
 16
 17
+18
 
 6
 
@@ -475,10 +474,10 @@ Art. 20
 
 Diritto previgente: abrogazione
 
-L'ordinanza del 1° luglio 198718 sui requisiti igienici-microbiologici delle derrate
+L'ordinanza del 1° luglio 198719 sui requisiti igienici-microbiologici delle derrate
 alimentari, degli oggetti d'uso e degli articoli di consumo è abrogata.
 
-18
+19
 
 [RU 1987 903, 1988 386]
 
@@ -505,15 +504,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-Disposizioni finali della modificazione del 30 gennaio 199819
+Disposizioni finali della modificazione del 30 gennaio 199820
 1 Le derrate alimentari possono essere prodotte, importate e consegnate ai consu-
 
-matori secondo il diritto anteriore (versione del 26 giugno 199520) fino al 31 dicembre 1999.
+matori secondo il diritto anteriore (versione del 26 giugno 199521) fino al 31 dicembre 1999.
 2 In deroga alle disposizioni del capoverso 1, i nuovi valori limite e di tolleranza
 elencati negli allegati 1 e 2 della presente ordinanza vanno rispettati immediatamente, a partire dalla sua entrata in vigore.
 
-19
 20
+21
 
 8
 
@@ -524,7 +523,7 @@ RU 1995 3445
 
 Requisiti igienico-microbiologici
 
-Allegato 121
+Allegato 122
 (art. 3 cpv. 1)
 
 Valori limite per microrganismi
@@ -540,7 +539,7 @@ Valore Qw = valore d’attività dell’acqua
 =
 = minore-uguale
 Capitolo 56, «Microbiologia», del Manuale svizzero delle derrate
-alimentari22
+alimentari23
 
 Microrganismi
 
@@ -560,8 +559,8 @@ Listeria monocytogenes
 Pseudomonas aeruginosa
 Salmonella spp.
 
-21
 22
+23
 
 – derrate alimentari non pronte
 per il consumo
@@ -579,7 +578,8 @@ pronti o meno per il consumo
 – prodotti di carne con un valore aw ≤ 0,92
 – prodotti congelati da consumarsi come tali
 – pesce affumicato a freddo
-– cosmetici per bimbi e cosmetici da applicarsi in prossimità degli occhi
+– cosmetici per bimbi e cosmetici da
+applicarsi in prossimità degli occhi
 – acqua potabile
 – alimenti per lattanti e alimenti di proseguimento pronti o meno per il consumo
 – derrate alimentari pronte per il consumo
@@ -639,7 +639,7 @@ per il consumo
 
 Requisiti igienico-microbiologici
 
-Allegato 223
+Allegato 224
 (art. 3 cpv. 2)
 
 A. Valori di tolleranza per prodotti
@@ -650,7 +650,7 @@ nr
 =nnon reperibile
 UFC =nunità formanti colonia
 Capitolo 56, «Microbiologia», del Manuale svizzero delle derrate
-alimentari24
+alimentari25
 
 Prodotto
 
@@ -717,21 +717,18 @@ Enterobacteriaceae
 
 72
 
-23
 24
+25
 
 Panna
 – fluida (pastorizzata Germi aerobi, mesofili
 o a base di latte
 Enterobacteriaceae
 speciale)
-– montata
-Germi aerobi, mesofili
-(pastorizzata o a
-Escherichia coli
-base di latte
-Stafilococchi a coagulasi
+– montata (pastoriz- Germi aerobi, mesofili
+zata o a base di latte Escherichia coli
 speciale)
+Stafilococchi a coagulasi
 positiva
 
 100 000/g
