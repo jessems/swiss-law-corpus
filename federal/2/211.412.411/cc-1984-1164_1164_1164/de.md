@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV)"
 short: "BewV"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20020601-de-pdf-a.pdf"
+version: "2002-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20020901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch Personen im Ausland
 211.412.411
 
 (BewV)
-vom 1. Oktober 1984 (Stand am 28. Mai 2002)
+vom 1. Oktober 1984 (Stand am 6. August 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes vom 16. Dezember 19831
@@ -33,7 +33,8 @@ Erwerb von Grundstücken
 
 a.2 die Beteiligung an der Gründung und, sofern der Erwerber damit seine Stellung verstärkt, an der Kapitalerhöhung von juristischen Personen, deren tatsächlicher Zweck der Erwerb von Grundstücken ist (Art. 4 Abs. 1 Bst. e
 BewG), die nicht nach Artikel 2 Absatz 2 Buchstabe a BewG ohne Bewilligung erworben werden können;
-b.3 die Übernahme eines Grundstückes, das nicht nach Artikel 2 Absatz 2 Buchstabe a BewG ohne Bewilligung erworben werden kann, zusammen mit einem Vermögen oder Geschäft (Art. 181 OR4) oder durch Fusion
+b.3 die Übernahme eines Grundstückes, das nicht nach Artikel 2 Absatz 2 Buchstabe a BewG ohne Bewilligung erworben werden kann, zusammen mit
+einem Vermögen oder Geschäft (Art. 181 OR4) oder durch Fusion
 (Art. 748 ff. und 914 OR), Umwandlung oder Aufspaltung von Gesellschaften, sofern sich dadurch die Rechte des Erwerbers an diesem Grundstück
 vermehren;
 c.
@@ -98,7 +99,8 @@ VEP) zur Wohnsitznahme voraus.
 Aufenthalt und Niederlassung der Ausländer; ANAG).
 4 Ausländer, die für ihren rechtmässigen Aufenthalt keiner Bewilligung der Frem-
 
-denpolizei bedürfen (Art. 5 Abs. 3), unterliegen der Bewilligungspflicht für den Erwerb von Grundstücken wie Ausländer, die einer Bewilligung der Fremdenpolizei
+denpolizei bedürfen (Art. 5 Abs. 3), unterliegen der Bewilligungspflicht für den
+Erwerb von Grundstücken wie Ausländer, die einer Bewilligung der Fremdenpolizei
 bedürfen.
 
 2. Kapitel: Bewilligungs- und Verweigerungsgründe
@@ -112,9 +114,9 @@ Art. 4
 
 Härtefall
 
-1 Der Veräusserer, der einen Härtefall geltend macht (Art. 8 Abs. 3 BewG), muss
+1 Der Veräusserer, der einen Härtefall geltend macht (Art. 8 Abs. 3 BewG), muss au-
 
-ausser seiner Notlage nachweisen, dass er die Wohnung erfolglos zu den Geste5
+sser seiner Notlage nachweisen, dass er die Wohnung erfolglos zu den Geste5
 6
 7
 8
@@ -122,10 +124,10 @@ ausser seiner Notlage nachweisen, dass er die Wohnung erfolglos zu den Geste5
 
 2
 
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
 SR 210
-SR 142.203
+[AS 2002 1729]. Heute: der V vom 22. Mai 2002 (SR 142.203).
 SR 142.20
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 
@@ -181,8 +183,8 @@ Apparthotels
 14
 
 SR 210
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
 SR 142.20
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
@@ -204,7 +206,8 @@ Art. 816
 Erwerb einer Wohnung durch eine natürliche Person
 
 Als Erwerb einer Wohnung durch eine natürliche Person (Art. 2 Abs. 2 Bst. b,
-7 Bst. j, 8 Abs. 3 sowie 9 Abs. 1 Bst. c und Abs. 2 BewG) gilt der unmittelbare Erwerb auf deren persönlichen Namen und bei Mieteraktiengesellschaften, deren
+7 Bst. j, 8 Abs. 3 sowie 9 Abs. 1 Bst. c und Abs. 2 BewG) gilt der unmittelbare
+Erwerb auf deren persönlichen Namen und bei Mieteraktiengesellschaften, deren
 Gründung vor dem 1. Februar 1974 erfolgte, der Erwerb von Anteilen im entsprechenden Umfang.
 Art. 9
 
@@ -240,16 +243,16 @@ erfolgt die Verteilung im Verhältnis der Jahreskontingente der ersuchenden Kant
 4
 
 SR 210
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
-Fassung gemäss Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2117).
-Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2117).
-Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2117).
-Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2117).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
+Fassung gemäss Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2117).
+Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2117).
+Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2117).
+Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2117).
 
 Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
@@ -270,13 +273,14 @@ darf 100 m2 in der Regel nicht übersteigen; sie bestimmt sich in diesem Rahmen
 nach dem Bedarf des Erwerbers und, soweit sie die Wohnung regelmässig mitbenutzen, seiner engsten Angehörigen.23
 3 Ausserdem darf für Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c
 
-BewG und für Ferienwohnungen, die nicht im Stockwerkeigentum stehen, die Gesamtfläche des Grundstückes 1000 m2 in der Regel nicht übersteigen.24
+BewG und für Ferienwohnungen, die nicht im Stockwerkeigentum stehen, die
+Gesamtfläche des Grundstückes 1000 m2 in der Regel nicht übersteigen.24
 4 Ein nachträglicher Mehrerwerb darf nur im Rahmen der zulässigen Fläche erfolgen.
 5 Führt ein Tausch von Wohnungen oder eine Grenzbereinigung dazu, dass die zu-
 
 lässige Fläche überschritten wird, so entfällt die für diesen Erwerb vorgesehene
-Ausnahme von der Bewilligungspflicht (Art. 7 Bst. d und g BewG); der Grundbuchverwalter verweist in diesem Falle den Erwerber an die Bewilligungsbehörde (Art.
-18 Abs. 1 BewG).
+Ausnahme von der Bewilligungspflicht (Art. 7 Bst. d und g BewG); der Grundbuchverwalter verweist in diesem Falle den Erwerber an die Bewilligungsbehörde
+(Art. 18 Abs. 1 BewG).
 Art. 11
 
 Bedingungen und Auflagen
@@ -300,15 +304,15 @@ a.
 die Verpflichtung, das Grundstück dauernd zu dem Zwecke zu verwenden,
 für den der Erwerb bewilligt wird, und für jede Änderung des Verwendungszweckes die Einwilligung der Bewilligungsbehörde einzuholen;
 
-Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996
-2117).
+Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996
+(AS 1996 2117).
 Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
 
 5
 
@@ -319,7 +323,8 @@ b.
 Ergänzungs- und Ausführungserlasse zum ZGB
 
 bei Bauland die Verpflichtung, den Bau innert bestimmter Frist zu beginnen
-und für alle erheblichen Änderungen der Baupläne die Einwilligung der Bewilligungsbehörde einzuholen;
+und für alle erheblichen Änderungen der Baupläne die Einwilligung der
+Bewilligungsbehörde einzuholen;
 
 c.26 bei Grundstücken, die als Kapitalanlage ausländischer Versicherer, der Personalvorsorge, gemeinnützigen Zwecken oder dem sozialen Wohnungsbau
 dienen, eine vom Erwerb an gerechnete zehnjährige Sperrfrist für die Wiederveräusserung;
@@ -343,8 +348,10 @@ und dem Verwaltungs- und Nutzungsreglement (Art. 7) zu überlassen;
 
 h.
 
-beim Erwerb von Anteilen an Immobiliengesellschaften das Verbot, die Anteile während der Sperrfrist (Bst. c) zu veräussern oder zu verpfänden, und
-die Verpflichtung, die Titel auf den Namen des Erwerbers bei einer Depositenstelle, die der Kanton bestimmt, unwiderruflich zu hinterlegen.
+beim Erwerb von Anteilen an Immobiliengesellschaften das Verbot, die
+Anteile während der Sperrfrist (Bst. c) zu veräussern oder zu verpfänden,
+und die Verpflichtung, die Titel auf den Namen des Erwerbers bei einer
+Depositenstelle, die der Kanton bestimmt, unwiderruflich zu hinterlegen.
 
 3 Die Bewilligungsbehörde kann weitergehende Auflagen verfügen, um die Verwen-
 
@@ -380,8 +387,8 @@ serer (Grundsatzbewilligungen).
 6
 
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
 Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 
 am
@@ -397,11 +404,13 @@ Art. 15
 
 Feststellung der Bewilligungspflicht
 
-1 Der Erwerber ersucht die Bewilligungsbehörde um ihren Entscheid über die Be-
+1 Der
 
-willigungspflicht (Art. 2 und 4–7 BewG), wenn diese sich nicht ohne weiteres ausschliessen lässt (Art. 17 Abs. 1 BewG).30
+Erwerber ersucht die Bewilligungsbehörde um ihren Entscheid über die
+Bewilligungspflicht (Art. 2 und 4–7 BewG), wenn diese sich nicht ohne weiteres
+ausschliessen lässt (Art. 17 Abs. 1 BewG).30
+
 2 Steht der Entscheid einer Bundesbehörde zu (Art. 7 Bst. h, 16 Abs. 1 Bst. a und
-
 Abs. 2 BewG), so richtet der Erwerber sein Gesuch an die kantonale Bewilligungsbehörde zuhanden der Bundesbehörde.
 3 Im
 
@@ -414,7 +423,8 @@ BewG);
 
 b.
 
-eine beschwerdeberechtigte kantonale Behörde oder das Bundesamt für Justiz darum ersucht (Art. 22 Abs. 2 BewG);
+eine beschwerdeberechtigte kantonale Behörde oder das Bundesamt für
+Justiz darum ersucht (Art. 22 Abs. 2 BewG);
 
 c.
 
@@ -470,16 +480,19 @@ Wahrnehmung vergewissert zu haben, und wenn keine Anhaltspunkte dafür bestehen,
 bestreiten oder Voraussetzungen der Bewilligung behaupten, erbringen in keinem
 Falle Beweis; vorbehalten bleiben Erklärungen über die beabsichtigte Nutzung des
 Grundstücks (Art. 18a).33
-4 Als
+4 Als Geschäftsbücher (Art. 22 Abs. 3 BewG) gelten auch das Aktienbuch (Art. 685
 
-Geschäftsbücher (Art. 22 Abs. 3 BewG) gelten auch das Aktienbuch
-(Art. 685 OR34), das Anteilbuch (Art. 790 OR) und das Genossenschafterverzeichnis
-(Art. 835 OR).
-Art. 18a35 Prüfung durch Grundbuchamt und Steigerungsbehörde
+OR34), das Anteilbuch (Art. 790 OR) und das Genossenschafterverzeichnis (Art. 835
+OR).
+Art. 18a35
+
+Prüfung durch Grundbuchamt und Steigerungsbehörde
+
 1 Für einen Erwerb nach Artikel 2 Absatz 2 Buchstabe a BewG (Betriebsstätte) ver-
 
-zichten das Grundbuchamt und die Steigerungsbehörde auf die Verweisung des Erwerbers an die Bewilligungsbehörde zur Abklärung der Bewilligungspflicht (Art. 18
-Abs. 1), wenn:
+zichten das Grundbuchamt und die Steigerungsbehörde auf die Verweisung des
+Erwerbers an die Bewilligungsbehörde zur Abklärung der Bewilligungspflicht
+(Art. 18 Abs. 1), wenn:
 a.
 
 der Erwerber nachweist, dass das Grundstück für die Ausübung einer wirtschaftlichen Tätigkeit eines Unternehmens dient;
@@ -490,7 +503,8 @@ er bei einem Grundstück, das nicht überbaut ist, schriftlich erklärt, es zu d
 
 c.
 
-die Landreserven für einen Ausbau des Unternehmens einen Drittel der gesamten Fläche nicht übersteigen.
+die Landreserven für einen Ausbau des Unternehmens einen Drittel der
+gesamten Fläche nicht übersteigen.
 
 2 Für einen Erwerb nach Artikel 2 Absatz 2 Buchstabe b BewG (Hauptwohnung) ist
 auf die Verweisung zu verzichten, wenn:
@@ -498,7 +512,8 @@ auf die Verweisung zu verzichten, wenn:
 a.
 
 der Erwerber eine gültige Aufenthaltsbewilligung zur Wohnsitznahme
-(Ausländerausweis B, Art. 5 Abs. 2) oder eine andere entsprechende Berechtigung (Art. 5 Abs. 3) vorlegt;
+(Ausländerausweis B, Art. 5 Abs. 2) oder eine andere entsprechende
+Berechtigung (Art. 5 Abs. 3) vorlegt;
 
 b.
 
@@ -529,7 +544,7 @@ SR 210
 Zweiter Satzteil eingefügt durch Ziff. I der V vom 10. Sept. 19977 (AS 1997 2122).
 SR 220. Siehe heute Art. 686.
 Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-SR 142.203
+[AS 2002 1729]. Heute: der V vom 22. Mai 2002 (SR 142.203).
 
 Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
@@ -543,7 +558,10 @@ c.
 
 die Fläche des Grundstücks 1000 m2 nicht übersteigt.37
 
-Art. 18b38 Prüfung durch das Handelsregisteramt
+Art. 18b38
+
+Prüfung durch das Handelsregisteramt
+
 Das Handelsregisteramt verweist die anmeldende Person in der Regel nur dann an
 die Bewilligungsbehörde (Art. 18 Abs. 1), wenn die Eintragung in das Handelsregister im Zusammenhang mit einer Beteiligung einer Person im Ausland an einer
 vermögensfähigen Gesellschaft ohne juristische Persönlichkeit oder an einer juristischen Person steht, deren tatsächlicher Zweck der Erwerb von Grundstücken ist
@@ -588,11 +606,11 @@ Abs. 1 BewG).
 38
 39
 
-Eingefügt durch Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
+Eingefügt durch Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
 Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
 
 9
 
@@ -604,9 +622,10 @@ Ergänzungs- und Ausführungserlasse zum ZGB
 
 Statistik
 
-1 Die Statistik über den Erwerb von Grundstücken durch Personen im Ausland (Art.
+1 Die Statistik über
 
-24 Abs. 3 BewG) erfasst:
+den Erwerb von Grundstücken durch Personen im Ausland
+(Art. 24 Abs. 3 BewG) erfasst:
 a.40 die Anzahl der Bewilligungen für den Erwerb von Ferienwohnungen und
 Wohneinheiten in Apparthotels, Ort, Art und Fläche des Grundstückes,
 Staatsangehörigkeit des Erwerbers und die entsprechenden Handänderungen;
@@ -641,7 +660,8 @@ die Verordnung vom 21. Dezember 197343 über den Erwerb von Grundstücken durch 
 
 b.
 
-die Verfügung vom 25. März 196444 des Eidgenössischen Militärdepartementes betreffend den Erwerb von Grundstücken in der Nähe wichtiger militärischer Anlagen durch Personen im Ausland.
+die Verfügung vom 25. März 196444 des Eidgenössischen Militärdepartementes betreffend den Erwerb von Grundstücken in der Nähe wichtiger
+militärischer Anlagen durch Personen im Ausland.
 
 2 Auflagen aufgrund von Bewilligungen, die nach dem früheren Recht (BB vom
 
@@ -662,8 +682,8 @@ Aufgehoben durch Ziff. I der V vom 23. Nov. 1988 (AS 1988 1998).
 Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
 [AS 1974 94 1010, 1976 607]
 [AS 1964 322]
-[AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914. AS 1984
-1148 Art. 37 Abs. 1]
+[AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914.
+AS 1984 1148 Art. 37 Abs. 1]
 [AS 1972 1062. AS 1974 94 Art. 26]
 
 Erwerb von Grundstücken durch Personen im Ausland – Verordnung
@@ -692,8 +712,8 @@ AS 1997 2086
 AS 2002 701
 AS 2002 685
 Zweiter Satzteil eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1115).
+Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1115).
 
 11
 
@@ -705,13 +725,8 @@ Anhang 152
 (Art. 9 Abs. 1 und 5)
 
 Bewilligungskontingente
-1
-
-Die jährliche gesamtschweizerische Höchstzahl an Bewilligungen für Ferienwohnungen und Wohneinheiten in Apparthotels wird für die Jahre 2001 und 2002
-auf 1420 festgesetzt.
-
-2 Die jährlichen kantonalen Bewilligungskontingente werden für diese Periode wie
-folgt festgesetzt:
+1 Die jährliche gesamtschweizerische Höchstzahl an Bewilligungen für Ferienwohnungen und Wohneinheiten in Apparthotels wird auf 1400 festgesetzt.
+2 Die jährlichen kantonalen Bewilligungskontingente werden wie folgt festgesetzt:
 
 Bern
 Luzern
@@ -720,55 +735,41 @@ Schwyz
 Obwalden
 Nidwalden
 Glarus
-Zug
 Freiburg
-Solothurn
-Basel-Landschaft
-Schaffhausen
 
 52
 
 12
 
-125
+130
 50
 20
 50
 20
 20
 20
-5
 50
-5
-5
-10
 
-Appenzell A.Rh.
-Appenzell I.Rh.
+Schaffhausen
 St.Gallen
 Graubünden
-Aargau
-Thurgau
 Tessin
 Waadt
 Wallis
 Neuenburg
 Jura
 
-5
-5
+20
 45
 270
-5
-5
 180
 160
 310
 35
 20
 
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2853).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Sept. 2002 (AS 2002
+2469).
 
 Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 
@@ -801,8 +802,8 @@ Staatsangehörigkeit (für natürliche Personen)
 
 15
 
-gegebenenfalls Bewilligung der Fremdenpolizei (für natürliche Personen): Art, Zeitpunkt der Ausstellung, Zeitpunkt der Einreise
-zur Übersiedlung
+gegebenenfalls Bewilligung der Fremdenpolizei (für natürliche Personen):
+Art, Zeitpunkt der Ausstellung, Zeitpunkt der Einreise zur Übersiedlung
 
 16
 
@@ -823,7 +824,8 @@ Gewöhnlicher Aufenthalt oder Sitz (genaue Adresse und Staat)
 
 23
 
-Geburtsdatum (für natürliche Personen, wenn sie das Grundstück seinerzeit mit Bewilligung erworben haben)
+Geburtsdatum (für natürliche Personen, wenn sie das Grundstück
+seinerzeit mit Bewilligung erworben haben)
 
 24
 
@@ -847,8 +849,11 @@ Miteigentumsanteil oder Zahl der Gesamteigentümer
 
 34
 
-Wohnfläche und Fläche der Parzelle in Quadratmetern (bei Stockwerkeigentum: Fläche der Stammparzelle und Wohnungsfläche; bei der Beteiligung an juristischen Personen oder an vermögensfähigen Gesellschaften
-ohne juristische Persönlichkeit: Fläche aller Grundstücke der Gesellschaft)
+Wohnfläche und Fläche der Parzelle in Quadratmetern
+(bei Stockwerkeigentum: Fläche der Stammparzelle und Wohnungsfläche;
+bei der Beteiligung an juristischen Personen oder an vermögensfähigen
+Gesellschaften ohne juristische Persönlichkeit: Fläche aller Grundstücke
+der Gesellschaft)
 
 4
 
@@ -890,5 +895,4 @@ Entscheidungsformel mit Bedingungen und Auflagen
 
 14
 
-Mitteilung mit Zeitpunkt, Verteiler und
-Rechtsmittelbelehrung
+Mitteilung mit Zeitpunkt, Verteiler und Rechtsmittelbelehrung
