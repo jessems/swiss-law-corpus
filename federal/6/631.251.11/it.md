@@ -4,15 +4,15 @@ sr: "631.251.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/73"
 title: "Ordinanza del DFF del 1° febbraio 2002 concernente la tariffa doganale per il traffico viaggiatori"
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20030801-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 631.251.11
 Ordinanza del DFF
 concernente la tariffa doganale per il traffico viaggiatori
-del 1° febbraio 2002 (Stato 22 dicembre 2003)
+del 1° febbraio 2002 (Stato 9 gennaio 2007)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 5 capoverso 2 e 7 capoverso 3 dell’ordinanza del 30 gennaio 20021
@@ -36,17 +36,15 @@ Aliquote forfetarie
 
 i dazi, l’imposta sulla birra e sul tabacco, l’imposta sugli oli minerali nonché la tassa
 di monopolio.
-
 2 Le aliquote forfetarie non comprendono l’imposta sul valore aggiunto né tutte le
-altre imposte e tasse.
 
+altre imposte e tasse.
 Art. 3
 
 Modifica del diritto vigente
 
 L’ordinanza del DFF del 20 giugno 20002 concernente l’importazione esente
-dall’imposta di beni in piccole quantità, di valore minimo o il cui ammontare
-d’imposta è irrilevante è modificata come segue:
+dall’imposta di beni in piccole quantità, di valore minimo o il cui ammontare d’imposta è irrilevante è modificata come segue:
 Art. 1 cpv. 2
 ...
 Art. 4
@@ -59,7 +57,7 @@ RU 2002 335
 1
 RS 631.251.1
 2
-RS 641.201.31. La modificazione qui appresso è inserita nell’O menzionata.
+RS 641.201.31. La modifica qui appresso è inserita nell’O menzionata.
 
 1
 
@@ -79,7 +77,8 @@ Designazione della merce
 1
 
 Carni e frattaglie commestibili di animali delle specie
-bovina, suina, ovina, caprina, equina, asinina o mulesca, fresche, refrigerate o congelate:
+bovina, suina, ovina, caprina, equina, asinina o
+mulesca, fresche, refrigerate o congelate:
 – sino a 0,5 kg per persona
 – quantità eccedente 0,5 kg
 
@@ -93,7 +92,8 @@ generi, fresche, refrigerate, congelate, salate, secche o
 affumicate;
 salsicce e prodotti simili, di carne, frattaglie commestibili o sangue di animali del gruppo tariffale 1 e di
 pollame;
-preparazioni e conserve di carne di animali del gruppo tariffale 1 e di pollame:
+preparazioni e conserve di carne di animali del
+gruppo tariffale 1 e di pollame:
 – sino a 3,5 kg per persona
 – quantità eccedente 3,5 kg
 
@@ -122,16 +122,12 @@ Uova di volatili, in guscio:
 esente
 3.70 il kg
 
-6
-
 Fiori recisi:
 – sino a 20 kg per persona
 – quantità eccedente 20 kg
 
 esente
 35.–– il kg
-
-7
 
 Ortaggi, freschi o congelati:
 – per sorta, sino a 20 kg per persona
@@ -148,14 +144,19 @@ esente
 
 5
 
+6
+
+7
+
 3
 
 2
 
-Aggiornato dal n. I dell'O del DFF del 22 lug. 2003(RU 2003 4743).
-
 Aliquota forfettaria
 Franchi
+
+Aggiornato dai n. I delle O del DFF del 22 lug. 2003(RU 2003 4743) e dall’8 dic. 2004
+(RU 2007 35).
 
 Tariffa doganale per il traffico viaggiatori
 
@@ -168,7 +169,8 @@ Designazione della merce
 
 8
 
-Mele, pere, cotogne, prugne, prugnole, reginaclaudie, mirabelle, albicocche, ciliege, fragole, lamponi, ribes a grappoli, more e cassis, freschi:
+Mele, pere, cotogne, prugne, prugnole, reginaclaudie, mirabelle, albicocche, ciliege, fragole,
+lamponi, ribes a grappoli, more e cassis, freschi:
 – per sorta, sino a 20 kg per persona
 – quantità eccedente 20 kg
 
@@ -183,14 +185,13 @@ di patate, patatine chips, patate fritte:
 esente
 7.50 il kg
 
-Cereali, ad eccezione del riso; prodotti della macinazione:
+Cereali, ad eccezione del riso; prodotti della
+macinazione:
 – per sorta, sino a 20 kg per persona
 – quantità eccedente 20 kg
 
 esente
 1.50 il kg
-
-11
 
 Oli, grassi e margarina per l’alimentazione:
 – sino a 4 kg/l per persona
@@ -199,10 +200,8 @@ Oli, grassi e margarina per l’alimentazione:
 esente
 2.10 il kg/l
 
-12
-
-Succhi di mele, di pere e d’uva, non fermentati, senza
-aggiunta di alcole; sidro di mele o di pere:
+Succhi di mele, di pere e d’uva, non fermentati,
+senza aggiunta di alcole; sidro di mele o di pere:
 – sino a 3 l per persona
 – quantità eccedente 3 l
 
@@ -212,6 +211,10 @@ esente
 9
 
 10
+
+11
+
+12
 
 13
 
@@ -228,10 +231,14 @@ Altre bevande fermentate:
 15
 
 Vini dolci e vermut nonché altri vini di uve fresche
-aromatizzati con piante o con sostanze aromatiche, ad
-eccezione della sangria:
+aromatizzati con piante o con sostanze aromatiche,
+ad eccezione della sangria:
 – sino a 22 % vol.
 – oltre 22 % vol.
+
+16
+
+17
 
 Aliquota forfettaria
 Franchi
@@ -245,8 +252,6 @@ Franchi
 secondo il gruppo
 tariffale 16
 
-16
-
 Acquaviti, liquori e altre bevande spiritose:
 – sino a 20 % vol.
 – da 20 % vol. sino a 40 % vol.
@@ -258,16 +263,11 @@ Acquaviti, liquori e altre bevande spiritose:
 18.–– il l
 23.–– il l
 
-17
-
 Manufatti di tabacco:
 – sigari
-– sigarette
-– tabacco trinciato
 
 15.55 il kg
-106.20 il kg
-9.90 il kg
+
 3
 
 631.251.11
@@ -282,17 +282,24 @@ Designazione della merce
 Aliquota forfettaria
 Franchi
 
+– sigarette
+– tabacco trinciato
+– carta da sigarette
+
+124.05 il kg
+11.70 il kg
+1.50 ct. il pezzo
+
 18
 
 Benzina, olio diesel, destinati ad essere utilizzati
 come carburante:
 
-–.75 il l
-
 19
 
 Altre merci:
 
-esente
-
 4
+
+–.75 il l
+esente
