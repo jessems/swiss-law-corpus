@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020301-fr-pdf-a.pdf"
+version: "2002-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 12 mars 2002)
+du 20 septembre 1999 (Etat le 23 avril 2002)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -169,9 +169,6 @@ denrées alimentaires ou
 comme aliment de
 complément pour les
 jeunes animaux
-œufs de transformation
-destinés à l’industrie
-alimentaire
 
 —.10
 
@@ -204,11 +201,6 @@ Viandes et abats comestibles de lapins
 Lactosérum en poudre, déminéralisé
 10 00
 
-0407.
-
-Oeufs d’oiseaux, en coquilles, frais
-00 10
-
 Taux du droit
 Fr. par 100
 kg brut
@@ -218,8 +210,6 @@ kg brut
 —.10
 
 50.—
-
-35.—
 
 a
 
@@ -238,7 +228,8 @@ du DFF du 8 janv. 2001 (RO 2001 321), du 29 mars 2001 (RO 2001 984 1070), du
 25 mai 2001 (RO 2001 1487), du 29 juin 2001 (RO 2001 1651), du 31 juillet 2001 (RO
 2001 1974), du 28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448), du 29
 oct. 2001 (RO 2001 2556), du 29 nov. 2001 (RO 2001 2980), du 23 nov. 2001
-(RO 2001 3077), du 20 déc. 2001 (RO 2002 206) et du 28 fév. 2002 (RO 2002 327).
+(RO 2001 3077), du 20 déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327) et du
+27 mars 2002 (RO 2002 568).
 
 3
 
@@ -256,6 +247,9 @@ Emploi
 
 Oeufs d’oiseaux, en coquilles, frais
 
+œufs de transformation
+destinés à l’industrie
+alimentaire
 œufs de transformation
 destinés à l’industrie
 alimentaire, pour la production de jaunes
@@ -281,6 +275,10 @@ pour la fabrication de
 confitures
 pour la mise en œuvre
 
+00 10
+0407.
+
+Oeufs d’oiseaux, en coquilles, frais
 00 10
 
 0408.
@@ -316,6 +314,8 @@ a
 
 1.—
 
+1.—
+
 —.10
 2.—
 3.—
@@ -329,7 +329,7 @@ Remarques
 
 4
 
-1.—
+35.—
 
 Sont considérés comme animaux de rente : les animaux des espèces chevaline, bovine,
 porcine, ovine et caprine, ainsi que les lapins et les volailles domestiques
@@ -666,8 +666,8 @@ pour usages techniques
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-20 99 – – – von anderem Getreide
 pour usages techniques
+20 99 – – – von anderem Getreide
 1104.
 Grains de céréales autrement travaillés
 (mondés, aplatis, en flocons, perlés,
@@ -733,7 +733,7 @@ pour usages techniques
 10.—
 10.—
 
-7.80
+9.00
 15.60
 
 —.60
@@ -1501,6 +1501,8 @@ pour le raffinage
 
 20.58
 
+35.05
+
 pour usages techniques
 
 7.—
@@ -1540,9 +1542,6 @@ prêtes à la cuisson ou à
 la consommation
 
 6.—
-
-35.05
-
 3.—
 3.—
 exempt
@@ -1593,7 +1592,37 @@ substance pharmaceutique de base «Sadenosil-L-metionina
 (SAMe)»
 pour la mise en œuvre
 
+20 00
+30 10
+70 10
+70 90
+80 00
+2009.
+
+Jus de raisin, non concentré, non fer61 11 menté, sans addition d’alcool, en récipients d’une contenance excédant 3 l
+2102.
+Suspensions de levures «Metiozim»
+10 99
+
+2103.
+
+Sauce de soja
+
+Taux du droit
+Fr. par 100
+kg brut
+
 10.—
+
+15.—
+1.—
+
+10.—
+
+10 00
+2103.
+
+Sauces
 
 pour la fabrication de
 mayonnaise, sauces à
@@ -1637,36 +1666,6 @@ profits de la Régie fédérale des alcools, pour
 réserves obligatoires
 
 10.—
-
-20 00
-30 10
-70 10
-70 90
-80 00
-2009.
-
-Jus de raisin, non concentré, non fer61 11 menté, sans addition d’alcool, en récipients d’une contenance excédant 3 l
-2102.
-Suspensions de levures «Metiozim»
-10 99
-
-2103.
-
-Sauce de soja
-
-Taux du droit
-Fr. par 100
-kg brut
-
-15.—
-1.—
-
-10.—
-
-10 00
-2103.
-
-Sauces
 
 90 00
 
@@ -2025,6 +2024,7 @@ cordes, cordelettes, rubans et sangles
 pour le guipage
 
 40.—
+10.—
 
 pour la fabrication de
 cordes, cordelettes,
@@ -2041,11 +2041,6 @@ pour le guipage
 
 10.—
 
-55.—
-40.—
-70.—
-10.—
-
 pour le guipage
 
 10.—
@@ -2056,6 +2051,10 @@ pinceaux, balais et
 plumeaux
 
 30.—
+
+55.—
+40.—
+70.—
 
 631.146.31
 

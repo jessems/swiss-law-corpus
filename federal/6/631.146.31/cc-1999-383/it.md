@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020301-it-pdf-a.pdf"
+version: "2002-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 12 marzo 2002)
+del 20 settembre 1999 (Stato 23 aprile 2002)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -218,15 +218,16 @@ Sono considerati animali da reddito quelli delle specie equina, bovina, suina, o
 
 Aggiornato dal n. I delle O del DFF del 29 set. 1999 (RU 1999 2706), del 30 nov. 1999
 (RU 1999 3550 ), dal n. II dell’O del DFF del 10 dic. 1999 (RU 2000 209), dal n. I delle
-O del DFF del 19 gen. 2000 (RU 2000 321), del 30 mar. 2000 (RU 2000 1016), del 7 apr.
-2000 (RU 2000 1133), del 24 mag. 2000 (RU 2000 1432), del 29 giu. 2000 (RU 2000
-1752), del 12 set. 2000 (RU 2000 2483), del 29 set. 2000 (RU 2000 2533), dal n. II
-dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF dell’8 gen. 2001
-(RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del 25 mag. 2001 (RU 2001
-1487), del 29 giu. 2001 (RU 2001 1651), del 31 lug. 2001 (RU 2001 1974), del 28 ago.
-2001 (RU 2001 2268), del 28 set. 2001 (RU 2001 2448), del 29 ott. 2001 (RU 2001
-2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 2001 (RU 2001 3077), del 20 dic.
-2001 (RU 2002 206) e del 28 feb. 2002 (RU 2002 327).
+O del DFF del 19 gen. 2000 (RU 2000 321), del 30 mar. 2000 (RU 2000 1016), del
+7 apr. 2000 (RU 2000 1133), del 24 mag. 2000 (RU 2000 1432), del 29 giu. 2000
+(RU 2000 1752), del 12 set. 2000 (RU 2000 2483), del 29 set. 2000 (RU 2000 2533),
+dal n. II dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF
+dell’8 gen. 2001 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del
+25 mag. 2001 (RU 2001 1487), del 29 giu. 2001 (RU 2001 1651), del 31 lug. 2001
+(RU 2001 1974), del 28 ago. 2001 (RU 2001 2268), del 28 set. 2001 (RU 2001 2448),
+del 29 ott. 2001 (RU 2001 2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 2001
+(RU 2001 3077), del 20 dic. 2001 (RU 2002 206), del 28 feb. 2002 (RU 2002 327) e del
+27 mar. 2002 (RU 2002 568).
 
 3
 
@@ -498,26 +499,6 @@ per la fabbricazione
 di amido
 per usi tecnici
 
-10. —
-
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
-10.—
-40.—
-20.—
-
 90 29
 1008.
 
@@ -563,6 +544,20 @@ o di triticale
 
 6
 
+per usi tecnici
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+
 Dazio di
 favore
 Fr. / 100 kg
@@ -570,9 +565,13 @@ peso lordo
 
 10. —
 
+10. —
+
 —.60
 40.—
-
+10.—
+40.—
+20.—
 20.—
 40.—
 20.—
@@ -719,7 +718,7 @@ prodotti finiti di avena
 per l’alimentazione
 umana
 
-7.80
+9.00
 
 10.—
 
@@ -1089,7 +1088,6 @@ commestibili
 soia
 – semiraffinati
 – raffinati
-
 *
 
 1507.
@@ -1123,6 +1121,8 @@ Impiego
 
 Grassi e oli vegetali, greggi
 
+1.—
+
 1507/
 1515
 
@@ -1152,6 +1152,15 @@ ai sensi degli art. 114–
 derrate alimentari
 per usi tecnici
 
+per la fabbricazione
+di grassi o di oli
+commestibili
+per la fabbricazione di
+grassi o di oli
+commestibili
+
+139.70
+
 1508.
 
 Frazioni dell’olio di arachide, non
@@ -1177,14 +1186,6 @@ Olio di palma e sue frazioni, semiraffi90 98 nati, ma non modificati chimicament
 *
 
 1508.
-.
-
-per la fabbricazione
-di grassi o di oli
-commestibili
-per la fabbricazione di
-grassi o di oli
-commestibili
 
 Dazio di
 favore
@@ -1194,10 +1195,6 @@ peso lordo
 1.—
 
 1.—
-
-1.—
-
-139.70
 
 per usi tecnici
 
