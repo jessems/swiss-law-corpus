@@ -1,0 +1,195 @@
+---
+jurisdiction: "BE"
+number: "931.11"
+title: "Verordnung über die kantonale Bergwerkkommission"
+lang: "fr"
+version: "1993-01-01"
+source: "https://www.lexfind.ch/tolv/99964/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19528"
+format: "pdf"
+---
+
+1
+
+931.11
+
+Ordonnance
+concernant la commission cantonale des mines
+du 25.04.1973 (état au 01.01.1993)
+
+Le Conseil-exécutif du canton de Berne,
+vu l'article 2 de la loi du 4 novembre 1962 sur l'exploitation des matières
+premières minérales (loi sur les mines)1) et l'article 15 du décret du 7
+septembre 1967 sur l'organisation de la Direction des forêts 2),
+sur proposition de la Direction des travaux publics, des transports et de
+l'énergie, *
+arrête:
+Art. 1
+Composition
+1
+La commission technique d'experts (commission cantonale des mines)
+prévue à l'article 2 de la loi sur les mines 3) se compose de cinq à sept
+membres; pour leur choix, il sera équitablement tenu compte des milieux
+scientifiques et techniques.
+Art. 2
+Nomination
+1
+Le Conseil-exécutif nomme les membres de la commission pour une période
+de quatre ans; il désigne également le président de la commission.
+Art. 3
+Mandat
+1
+La commission conseille la Direction des travaux publics, des transports et de
+l'énergie dans toutes les questions relevant de la régale des mines. *
+Art. 4
+Séances
+1
+La commission se réunit sur convocation du président ou à la demande de la
+Direction des travaux publics, des transports et de l'énergie. *
+
+1)
+
+Abrogée par L du 18. 6. 2003 sur la régale des mines (LRéMi); RSB 931.1
+Abrogé; actuellement L du 20. 6. 1995 sur l'organisation du Conseil-exécutif et de
+l'administration; RSB 152.01
+3)
+Abrogée par L du 18. 6. 2003 sur la régale des mines (LRéMi); RSB 931.1
+* Tableaux des modifications à la fin du document
+1973 d 139 | f 160
+2)
+
+931.11
+
+2
+
+Art. 5
+Secrétariat
+1
+Le secrétariat de la Direction des travaux publics, des transports et de
+l'énergie assure l'expédition des affaires de la commission. *
+Art. 6
+Secret professionnel
+1
+Les membres de la commission et les autres personnes participant aux
+séances doivent garder le secret sur les délibérations et les décisions.
+Art. 7
+Indemnités
+1
+Les membres de la commission sont indemnisés d'après les dispositions
+réglant les indemnités journalières et de déplacement des membres de
+commissions cantonales1).
+Art. 8
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur avec effet rétroactif au 1 er janvier
+1973.
+
+Berne, le 25 avril 1973
+
+1)
+
+Au nom du Conseil-exécutif,
+le vice-président: Jaberg
+le chancelier: Josi
+
+Abrogées par O du 2. 7. 1980 concernant les indemnités journalières et de déplacement des
+membres de commissions cantonales; RSB 152.256
+
+3
+
+931.11
+
+Tableau des modifications par date de décision
+Décision
+25.04.1973
+24.03.1993
+24.03.1993
+24.03.1993
+24.03.1993
+24.03.1993
+
+Entrée en
+vigueur
+01.01.1973
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Préambule
+Art. 1 al. 2
+Art. 3 al. 1
+Art. 4 al. 1
+Art. 5 al. 1
+
+première version
+modifié
+modifié
+modifié
+modifié
+modifié
+
+1973 d 139 | f 160
+1993 d 254 | f 268
+1993 d 254 | f 268
+1993 d 254 | f 268
+1993 d 254 | f 268
+1993 d 254 | f 268
+
+931.11
+
+4
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Préambule
+Art. 1 al. 2
+Art. 3 al. 1
+Art. 4 al. 1
+Art. 5 al. 1
+
+25.04.1973
+24.03.1993
+24.03.1993
+24.03.1993
+24.03.1993
+24.03.1993
+
+Entrée en
+vigueur
+01.01.1973
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+modifié
+modifié
+modifié
+
+1973 d 139 | f 160
+1993 d 254 | f 268
+1993 d 254 | f 268
+1993 d 254 | f 268
+1993 d 254 | f 268
+1993 d 254 | f 268
