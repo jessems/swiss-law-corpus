@@ -1,0 +1,90 @@
+---
+jurisdiction: "NE"
+number: "832.141"
+title: "Arrêté approuvant la convention collective neuchâteloise de travail pour le personnel éducatif et socio-professionnel et ses avenants Nos 2, 3, 4 et 5"
+lang: "fr"
+version: "1992-12-07"
+source: "https://www.lexfind.ch/tolv/57067/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10802"
+format: "pdf"
+---
+
+832.141
+7
+décembre
+1992
+
+Arrêté
+approuvant la convention collective neuchâteloise
+de travail pour le personnel éducatif et
+socio-professionnel et ses avenants Nos 2, 3, 4 et 5
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi sur l'aide financière aux établissements spécialisés, du 22
+novembre 19671), et sa modification du 22 juin 1987;
+vu son règlement d'exécution, du 29 mars 19892);
+3)
+
+vu la loi sur les mesures en faveur des invalides, du 11 décembre 1972 ;
+vu le règlement d'exécution, du 29 mars 19894);
+sur la proposition du conseiller d'Etat, chef des départements de Justice et
+de l'Economie publique,
+arrête:
+
+Article premier La convention collective neuchâteloise de travail pour le
+personnel éducatif et socio-professionnel, entrée en vigueur le 1er juillet
+os
+1978 et ses avenants N 2, 3, 4 et 5, passés, d'une part, entre
+l'Association neuchâteloise des maisons pour enfants, adolescents et
+adultes (A.N.M.E.A.) et, d'autre part, l'Association neuchâteloise des
+travailleurs de l'éducation spécialisée (A.N.T.E.S.), l'Association romande
+des maîtres socio-professionnels (A.R.M.A.S.P.) et le Syndicat suisse des
+services publics (S.S.P.-V.P.O.D.), continuent d'être approuvés.
+
+Art. 2 L'application de cette convention collective continue de faire partie
+des conditions à observer par les institutions pour obtenir ou conserver leur
+reconnaissance au sens des articles 1er et 2 du règlement d'exécution de
+la loi sur l'aide financière aux établissements spécialisés pour enfants et
+adolescents, du 29 mars 1989, à l'exclusion des dispositions prévues par
+les articles 8, alinéa 1, 8bis, 1er tiret et 16, alinéa 5, lettres A et D, dont les
+
+RLN XVI 632
+1)
+RSN 832.10
+2)
+RSN 832.101
+3)
+RSN 820.22
+4)
+RSN 820.221
+
+1
+
+832.141
+conséquences financières ne seront plus prises en charge dans le cadre
+er
+du subventionnement dès le 1 juillet 1993.
+
+Art. 3 Les institutions acquises au 30 juin 1993 le demeurent.
+
+Art. 4 Le présent arrêté annule et remplace ceux portant approbation de
+la convention collective de travail neuchâteloise pour le personnel éducatif
+et socio-professionnel passée entre l'Association neuchâteloise des
+maisons pour enfants et adolescents et l'Association neuchâteloise des
+travailleurs de l'éducation spécialisée, des 4 juillet 19785), 2 juillet 19866) et
+11 janvier 19847), qui sont abrogés.
+
+Art. 5 Les départements de Justice et de l'Economie publique sont
+chargés de l'application du présent arrêté qui entre en vigueur
+immédiatement, sera publié dans la Feuille officielle et inséré au Recueil
+de la législation neuchâteloise.
+
+5)
+6)
+7)
+
+2
+
+RLN VII 62
+RLN XII 3
+RLN X 106
