@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Verordnung vom 29. März 2000 zum Bundesgesetz über die Mehrwertsteuer (MWSTGV)"
 short: "MWSTGV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20020101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Mehrwertsteuer
 641.201
 
 (MWSTGV)
-vom 29. März 2000 (Stand am 28. Dezember 2001)
+vom 29. März 2000 (Stand am 16. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 2. September 19991 über die Mehrwertsteuer
@@ -42,30 +42,19 @@ c.
 
 die Verschaffung von Zugangsberechtigungen, namentlich zu den Festnetzen, den Mobilfunknetzen, der Satellitenkommunikation, dem Kabelfernsehen, dem Internet und anderen Informationsnetzen.
 
-2
-
 Nicht als Telekommunikationsdienstleistungen gelten alle anderen Leistungen,
 namentlich:
+2
+
 a.
 
-die blosse Gebrauchsüberlassung von genau bezeichneten Anlagen oder
-Anlageteilen für die alleinige Verfügung des Mieters zwecks Übertragung
-von Daten;
+die blosse Gebrauchsüberlassung von genau bezeichneten Anlagen oder Anlageteilen für die alleinige Verfügung des Mieters zwecks Übertragung von
+Daten;
 
 b.
 
 die Verschaffung des Rechts, den übertragenen Inhalt zu empfangen.
 
-2. Abschnitt: Von der Steuer ausgenommene Heilbehandlungen
-(Art. 18 Ziff. 3 MWSTG)
-
-Art. 2
-
-Begriff der Heilbehandlung
-
-1 Als Heilbehandlungen gelten die Feststellung und Behandlung von Krankheiten,
-
-Verletzungen und anderen Störungen der körperlichen und seelischen Gesundheit
 AS 2000 1347
 SR 641.20
 
@@ -77,7 +66,18 @@ SR 641.20
 
 Steuern
 
+2. Abschnitt: Von der Steuer ausgenommene Heilbehandlungen
+(Art. 18 Ziff. 3 MWSTG)
+
+Art. 2
+
+Begriff der Heilbehandlung
+
+1 Als Heilbehandlungen gelten die Feststellung und Behandlung von Krankheiten,
+
+Verletzungen und anderen Störungen der körperlichen und seelischen Gesundheit
 des Menschen sowie Tätigkeiten, die der Vorbeugung von Krankheiten und Gesundheitsstörungen des Menschen dienen.
+
 2 Den Heilbehandlungen gleichgestellt sind:
 
 a.
@@ -114,9 +114,8 @@ denn, diese werden von der behandelnden Person im Rahmen einer Heilbehandlung ve
 
 d.
 
-die Abgabe von selbst hergestellten oder zugekauften Prothesen und orthopädischen Apparaten, auch wenn diese im Rahmen einer Heilbehandlung
-erfolgt. Als Prothese gilt ein Körper-Ersatz, der ohne operativen Eingriff
-vom Körper entfernt und wieder eingesetzt oder angebracht werden kann;
+die Abgabe von selbst hergestellten oder zugekauften Prothesen und orthopädischen Apparaten, auch wenn diese im Rahmen einer Heilbehandlung erfolgt. Als Prothese gilt ein Körper-Ersatz, der ohne operativen Eingriff vom
+Körper entfernt und wieder eingesetzt oder angebracht werden kann;
 
 e.
 
@@ -128,10 +127,15 @@ Voraussetzung für die Anerkennung als Erbringer
 einer Heilbehandlung
 
 1 Heilbehandlungen sind nur dann von der Steuer ausgenommen, wenn der Leistungserbringer im Besitze der nach kantonalem Recht erforderlichen Bewilligung
-zur selbstständigen Berufsausübung ist oder wenn er zur Ausübung der Heilbehandlung nach der kantonalen Gesetzgebung zugelassen ist.
-2 Als Heil- und Pflegeberufe im Sinne dieser Bestimmung gelten namentlich:
 
 2
+
+Mehrwertsteuer - V
+
+641.201
+
+zur selbstständigen Berufsausübung ist oder wenn er zur Ausübung der Heilbehandlung nach der kantonalen Gesetzgebung zugelassen ist.
+2 Als Heil- und Pflegeberufe im Sinne dieser Bestimmung gelten namentlich:
 
 a.
 
@@ -140,8 +144,6 @@ a.
 b.
 
 Zahnärzte und Zahnärztinnen;
-
-Mehrwertsteuer - V
 
 c.
 
@@ -158,8 +160,6 @@ Chiropraktoren und Chiropraktorinnen;
 f.
 
 Physiotherapeuten und Physiotherapeutinnen;
-
-641.201
 
 g.
 
@@ -198,11 +198,9 @@ Rechnungsstellung
 
 Pauschalen, die erbrachten Teilleistungen einzeln aufgeführt werden.
 2 Aus der Umschreibung der erbrachten Teilleistungen muss schlüssig hervorgehen,
-
 ob die Voraussetzungen für eine Heilbehandlung gegeben sind oder nicht.
-3 Sind die in den Absätzen 1 und 2 genannten Voraussetzungen nicht erfüllt, sind
-
-die steuerbaren Teilleistungen nach pflichtgemässem Ermessen zu schätzen.
+3 Sind die in den Absätzen 1 und 2 genannten Voraussetzungen nicht erfüllt, sind die
+steuerbaren Teilleistungen nach pflichtgemässem Ermessen zu schätzen.
 
 3. Abschnitt: Kulturelle Dienstleistungen und Lieferungen
 (Art. 18 Ziff. 14 und 16 MWSTG)
@@ -214,11 +212,6 @@ Buchstabe b des Gesetzes gelten die natürlichen Personen nach Artikel 33 Absatz
 des Bundesgesetzes vom 9. Oktober 19922 über das Urheberrecht und verwandte
 Schutzrechte, soweit deren kulturelle Dienstleistungen dem Publikum unmittelbar
 erbracht oder von diesem unmittelbar wahrgenommen werden.
-2 Als Urheberinnen und Urheber im Sinne von Artikel 18 Ziffer 16 des Gesetzes
-
-gelten Urheberinnen und Urheber von Werken im Sinne von Artikel 2 des Bundesgesetzes vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte,
-soweit sie kulturelle Dienstleistungen und Lieferungen erbringen.
-
 2
 
 SR 231.1
@@ -228,6 +221,11 @@ SR 231.1
 641.201
 
 Steuern
+
+2 Als Urheberinnen und Urheber im Sinne von Artikel 18 Ziffer 16 des Gesetzes
+
+gelten Urheberinnen und Urheber von Werken im Sinne von Artikel 2 des Bundesgesetzes vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte,
+soweit sie kulturelle Dienstleistungen und Lieferungen erbringen.
 
 4. Abschnitt: Von der Steuer befreite Beförderungsleistungen
 (Art. 19 Abs. 3 MWSTG)
@@ -248,9 +246,9 @@ Beförderungen im Luftverkehr von einem ausländischen Flughafen zu einem
 anderen ausländischen Flughafen über inländisches Gebiet.
 
 2 Inlandstrecken im internationalen Luftverkehr sind auch von der Steuer befreit,
+
 wenn der Flug im Inland lediglich durch eine technische Zwischenlandung oder zum
 Umsteigen auf den nächstmöglichen Anschlussflug unterbrochen wird.
-
 Art. 7
 
 Steuerbefreiung des internationalen Eisenbahnverkehrs
@@ -267,20 +265,18 @@ b.
 
 Beförderungen auf inländischen Strecken, welche im Transit benutzt werden, um die im Ausland liegenden Abgangs- und Ankunftsbahnhöfe zu verbinden.
 
-2 Für eine Steuerbefreiung muss der Fahrpreisanteil der ausländischen Strecke grös-
-
-ser sein als die wegen der Steuerbefreiung entfallende Mehrwertsteuer.
+2 Für eine Steuerbefreiung muss der Fahrpreisanteil der ausländischen Strecke grösser sein als die wegen der Steuerbefreiung entfallende Mehrwertsteuer.
 3 Für den Verkauf von Pauschalfahrausweisen, namentlich Generalabonnementen
+
 und Halbtax-Abonnementen, welche ganz oder teilweise für steuerbefreite Beförderungen verwendet werden, wird keine Steuerbefreiung gewährt.
 
 5. Abschnitt: Nicht zum Entgelt gehörende Beiträge
 (Art. 33 Abs. 6 Bst. b und c MWSTG)
 
 Art. 8
-1 Beiträge im Sinne von Artikel 33 Absatz 6 Buchstaben b oder c des Gesetzes zählen nicht zum Entgelt, wenn sie nicht im Rahmen eines Leistungsaustausches ausgerichtet werden.
-2 Kein Leistungsaustausch liegt vor, wenn der Beitragszahler vom Beitragsempfänger keine bestimmte Gegenleistung fordert, sondern die Beiträge lediglich zum
-Zwecke ausrichtet, den Beitragsempfänger zu einem bestimmten Verhalten zu veranlassen, das den wirtschafts-, wissenschafts- und sozialpolitischen oder ähnlichen
-Zielen des Beitragszahlers dient. Die Beitragsgewährung kann im Rahmen von Leistungsaufträgen mit Auflagen und Zielen verbunden sein und für den Beitragsemp-
+1 Beiträge im Sinne von Artikel 33 Absatz 6 Buchstaben b oder c des Gesetzes zäh-
+
+len nicht zum Entgelt, wenn sie nicht im Rahmen eines Leistungsaustausches ausgerichtet werden.
 
 4
 
@@ -288,7 +284,11 @@ Mehrwertsteuer - V
 
 641.201
 
-fänger die Verpflichtung enthalten, über seine Tätigkeit Rechenschaft abzulegen.
+2 Kein Leistungsaustausch liegt vor, wenn der Beitragszahler vom Beitragsempfän-
+
+ger keine bestimmte Gegenleistung fordert, sondern die Beiträge lediglich zum
+Zwecke ausrichtet, den Beitragsempfänger zu einem bestimmten Verhalten zu veranlassen, das den wirtschafts-, wissenschafts- und sozialpolitischen oder ähnlichen
+Zielen des Beitragszahlers dient. Die Beitragsgewährung kann im Rahmen von Leistungsaufträgen mit Auflagen und Zielen verbunden sein und für den Beitragsempfänger die Verpflichtung enthalten, über seine Tätigkeit Rechenschaft abzulegen.
 Kein Leistungsaustausch liegt namentlich vor, wenn:
 a.
 
@@ -328,6 +328,12 @@ ges in Prozenten fest, der für die einzelnen angeschlossenen Entsorgungsanstalt
 und Wasserwerke gilt.
 3 Für die von solchen Fonds ausgerichteten Beiträge gilt die Bestimmung für Subventionen in Artikel 38 Absatz 8 des Gesetzes.
 
+5
+
+641.201
+
+Steuern
+
 7. Abschnitt: Margenbesteuerung
 (Art. 35 MWSTG)
 
@@ -339,20 +345,18 @@ Gebrauchtgegenstand
 
 stand) gilt ein Gegenstand, der nicht in Einzelteile zerlegt wird und in seinem derzeitigen Zustand oder nach seiner Instandsetzung erneut verwendbar ist.
 
-5
-
-641.201
-
-Steuern
-
 2 Nicht als Gebrauchtgegenstände gelten Edelmetalle der Zolltarifnummern3 7106
-bis 7112 und Edelsteine der Zolltarifnummern 7102 bis 7105.
 
+bis 7112 und Edelsteine der Zolltarifnummern 7102 bis 7105.
 Art. 11
 
 Kunstgegenstände, Sammlungsstücke und Antiquitäten
 
 1 Als Kunstgegenstände gelten:
+
+3
+
+6
 
 a.
 
@@ -395,11 +399,13 @@ vom Künstler aufgenommene Fotografien, die von ihm oder unter seiner
 Überwachung abgezogen wurden und signiert sowie nummeriert sind; die
 Gesamtzahl der Abzüge darf, alle Formate und Trägermaterialien zusammengenommen, 30 nicht überschreiten.
 
+SR 632.10 Anhang
+
+Mehrwertsteuer - V
+
+641.201
+
 2 Als Sammlungsstücke gelten:
-
-3
-
-6
 
 a.
 
@@ -409,13 +415,8 @@ vorgesehen;
 
 b.
 
-zoologische, botanische, mineralogische oder anatomische Sammlungsstücke und Sammlungen; Sammlungsstücke von geschichtlichem, archäologischem, paläontologischem, völkerkundlichem oder münzkundlichem Wert.
-
-SR 632.10 Anhang
-
-Mehrwertsteuer - V
-
-641.201
+zoologische, botanische, mineralogische oder anatomische Sammlungsstücke und Sammlungen; Sammlungsstücke von geschichtlichem, archäologischem, paläontologischem, völkerkundlichem oder münzkundlichem
+Wert.
 
 3 Als Antiquitäten gelten andere Gegenstände als Kunstgegenstände und Samm-
 
@@ -430,28 +431,30 @@ Differenz zwischen dem Ankaufs- und dem Verkaufspreis erhoben. Übersteigt der
 Ankaufspreis den Verkaufspreis, so ist weder eine Steuer geschuldet noch wird eine
 Steuer angerechnet.
 2 Als Verkaufspreis im Sinne von Absatz 1 gilt das Entgelt nach Artikel 33 Absatz 2
-
 des Gesetzes.
-3 Für den Ankaufspreis gilt Artikel 33 Absatz 2 des Gesetzes sinngemäss. Werden
 
+3 Für den Ankaufspreis gilt Artikel 33 Absatz 2 des Gesetzes sinngemäss. Werden
 Gebrauchtgegenstände, Kunstgegenstände, Sammlungsstücke oder Antiquitäten
 durch den Wiederverkäufer eingeführt, so gilt als Ankaufspreis jener Wert, auf dem
 die Einfuhrsteuer erhoben wurde (Art. 76 des Gesetzes) zuzüglich der Einfuhrsteuer.
+
 Art. 13
 
 Margenbesteuerung bei zu einem Gesamtpreis erworbenen
 Gegenständen
 
+Die Margenbesteuerung ist auch anwendbar, wenn der Wiederverkäufer Gebrauchtgegenstände, Kunstgegenstände, Sammlungsstücke oder Antiquitäten zu
+einem Gesamtpreis erwirbt. In diesem Fall hat er für den Verkauf sämtlicher zu diesem Gesamtpreis erworbener Gegenstände die Margenbesteuerung anzuwenden.
 1
 
-Die Margenbesteuerung ist auch anwendbar, wenn der Wiederverkäufer Gebrauchtgegenstände, Kunstgegenstände, Sammlungsstücke oder Antiquitäten zu einem Gesamtpreis erwirbt. In diesem Fall hat er für den Verkauf sämtlicher zu diesem Gesamtpreis erworbener Gegenstände die Margenbesteuerung anzuwenden.
 2 Die Entgelte aus dem Wiederverkauf von Gegenständen, die zu einem Gesamtpreis
 
-erworben wurden, sind in der Abrechnungsperiode, in der sie erzielt werden, zu deklarieren, aber soweit nicht zu versteuern, als sie diesen Gesamtpreis nicht übersteigen; den Gesamtpreis übersteigende Entgelte aus dem Wiederverkauf solcher Gegenstände unterliegen der Steuer.
-3 Die Eidgenössische Steuerverwaltung kann Vereinfachungen vorsehen für steuer-
-
-pflichtige Personen, deren steuerbarer Umsatz jährlich 500 000 Franken nicht übersteigt und die hauptsächlich Umsätze tätigen, wofür die Margenbesteuerung zulässig
+erworben wurden, sind in der Abrechnungsperiode, in der sie erzielt werden, zu
+deklarieren, aber soweit nicht zu versteuern, als sie diesen Gesamtpreis nicht übersteigen; den Gesamtpreis übersteigende Entgelte aus dem Wiederverkauf solcher
+Gegenstände unterliegen der Steuer.
+3 Die Eidgenössische Steuerverwaltung kann Vereinfachungen vorsehen für steuerpflichtige Personen, deren steuerbarer Umsatz jährlich 500 000 Franken nicht übersteigt und die hauptsächlich Umsätze tätigen, wofür die Margenbesteuerung zulässig
 ist.
+
 Art. 14
 
 Ausschluss der Margenbesteuerung
@@ -461,6 +464,11 @@ Ausschluss der Margenbesteuerung
 a.
 
 Name und Adresse des Verkäufers;
+7
+
+641.201
+
+Steuern
 
 b.
 
@@ -479,16 +487,8 @@ e.
 Ankaufspreis.
 
 2 Sind die Angaben nach Absatz 1 nicht vollständig vorhanden oder wurde entgegen
+Artikel 37 Absatz 4 des Gesetzes in Verträgen, Rechnungen, Quittungen, Gutschriften und dergleichen auf die Steuer hingewiesen, ist das volle Entgelt zu versteuern.
 
-Artikel 37 Absatz 4 des Gesetzes in Verträgen, Rechnungen, Quittungen, Gut-
-
-7
-
-641.201
-
-Steuern
-
-schriften und dergleichen auf die Steuer hingewiesen, ist das volle Entgelt zu versteuern.
 Art. 15
 
 Buchführung
@@ -497,7 +497,9 @@ Buchführung
 
 detaillierte Einkaufs-, Lager- und Verkaufskontrolle zu führen. Bei zu einem Gesamtpreis erworbenen Gegenständen sind pro Gesamtheit separate Aufzeichnungen
 zu führen. Die Eidgenössische Steuerverwaltung kann hierüber nähere Bestimmungen erlassen.
-2 Wird neben der Margenbesteuerung die Besteuerung nach den allgemeinen Vorschriften angewendet, so sind getrennte Aufzeichnungen zu führen.
+2 Wird neben der Margenbesteuerung die Besteuerung nach den allgemeinen Vor-
+
+schriften angewendet, so sind getrennte Aufzeichnungen zu führen.
 3 Die in diesem Abschnitt erwähnten Belege und Aufzeichnungen sind nach Artikel
 
 58 Absatz 2 des Gesetzes aufzubewahren. Handelt es sich um Gegenstände, die zu
@@ -529,6 +531,10 @@ die steuerbaren Umsätze festzustellen sowie die darauf geschuldete Steuer
 und die abziehbaren Vorsteuern zu erheben und zu überprüfen (Daten und
 Informationen aus Geschäftsbüchern, Belegen, Geschäftspapieren und sonstigen Aufzeichnungen, Steuerabrechnungen und Korrespondenzen);
 
+Mehrwertsteuer - V
+
+641.201
+
 c.
 
 die als von der Steuer ausgenommen geltend gemachten Umsätze zu überprüfen (Daten und Informationen aus Geschäftsbüchern, Belegen, Geschäftspapieren und sonstigen Aufzeichnungen, Steuerabrechnungen und Korrespondenzen);
@@ -539,14 +545,9 @@ die Steuerbefreiung von Umsätzen, die von Gesetzes wegen der Steuer unterliegen
 
 e.
 
-den Bezug der geschuldeten Steuern bei den steuerpflichtigen und mithaftenden Personen sicherzustellen (Daten und Informationen über Betrei-
-
-Mehrwertsteuer - V
-
-641.201
-
-bungs-, Konkurs- und Arrestverfahren, über Vermögensverhältnisse wie namentlich Barschaft, Post- und Bankkonten, Wertpapiere, Liegenschaften und
+den Bezug der geschuldeten Steuern bei den steuerpflichtigen und mithaftenden Personen sicherzustellen (Daten und Informationen über Betreibungs-, Konkurs- und Arrestverfahren, über Vermögensverhältnisse wie namentlich Barschaft, Post- und Bankkonten, Wertpapiere, Liegenschaften und
 sonstige bewegliche Wertsachen sowie unverteilte Erbschaften);
+
 f.
 
 bei Widerhandlungen administrative oder strafrechtliche Sanktionen zu verhängen und zu vollstrecken (Daten und Informationen über die in Administrativ- und Strafverfahren festgestellten Widerhandlungen sowie über die
@@ -563,15 +564,30 @@ aber von Verfahrensbeteiligten, Drittpersonen oder Behörden erhält, in elektro
 
 Weise aufbewahrte Daten und Informationen nach Absatz 1 haben die gleiche Beweiskraft wie Aufzeichnungen, die ohne Hilfsmittel lesbar sind.
 4 Besondere gesetzliche Regelungen, welche die Einreichung oder Aufbewahrung
-
 von Daten und Informationen in einer besonderen Form verlangen, bleiben vorbehalten.
 5 Die Bearbeitung von Daten und Informationen richtet sich nach dem Bundesgesetz
 
 vom 19. Juni 19924 über den Datenschutz und der Verordnung vom 14. Juni 19935
-zum Bundesgesetz über den Datenschutz. Abweichende Bestimmungen des Bundesgesetzes vom 2. September 19996 über die Mehrwertsteuer, des Bundesgesetzes vom
-20. Dezember 19687 über das Verwaltungsverfahren und des Bundesgesetzes vom
-22. März 19748 über das Verwaltungsstrafrecht insbesondere betreffend das Beschaffen der Daten gehen vor.
+zum Bundesgesetz über den Datenschutz. Abweichende Bestimmungen des Bundesgesetzes vom 2. September 1999 über die Mehrwertsteuer, des Bundesgesetzes vom
+20. Dezember 19686 über das Verwaltungsverfahren und des Bundesgesetzes vom
+22. März 19747 über das Verwaltungsstrafrecht insbesondere betreffend das Beschaffen der Daten gehen vor.
+
+4
+5
+6
+7
+
+SR 235.1
+SR 235.11
+SR 172.021
+SR 313.0
+
+9
+
+641.201
 Art. 17
+
+Steuern
 
 Organisation und Betrieb
 
@@ -587,27 +603,10 @@ Zugriff, Bearbeitungsberechtigung und Datensicherheit
 men der Erfüllung der gesetzlich vorgeschriebenen Aufgaben ausschliesslich durch
 Mitarbeiter der Eidgenössischen Steuerverwaltung oder durch von ihr kontrolliertes
 Fachpersonal.
-4
-5
-6
-7
-8
-
-SR 235.1
-SR 235.11
-SR 641.20
-SR 172.021
-SR 313.0
-
-9
-
-641.201
-
-Steuern
 
 2 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 10. Juni
 
-19919 über den Schutz der Informatiksysteme und -anwendungen in der Bundesverwaltung, die darauf gestützten Informatiksicherheitsanweisungen des Bundesamtes für Informatik und Telekommunikation und die Verordnung vom 14. Juni 199310
+19918 über den Schutz der Informatiksysteme und -anwendungen in der Bundesverwaltung, die darauf gestützten Informatiksicherheitsanweisungen des Bundesamtes für Informatik und Telekommunikation und die Verordnung vom 14. Juni 19939
 zum Bundesgesetz über den Datenschutz.
 Art. 19
 
@@ -616,12 +615,14 @@ Aufbewahrungsdauer, Löschung und Archivierung der Daten
 1 Die Daten und Informationen sind, unter Vorbehalt der Absätze 2 und 3, höchstens
 
 bis zum Ablauf der in Artikel 58 Absatz 2 des Gesetzes festgesetzten Fristen aufzubewahren.
+
 2 Daten und Informationen, die im Zusammenhang mit der Einleitung oder der Füh-
 
 rung hängiger Verfahren stehen, sind immer bis zur rechtskräftigen Erledigung dieser Verfahren mit Einschluss des Steuerbezuges und der Vollstreckung von Sanktionen aufzubewahren.
+
 3 Bei der Löschung von Daten und Informationen ist die Anbietepflicht gegenüber
 
-dem Bundesarchiv nach Artikel 6 des Archivierungsgesetzes vom 26. Juni 199811 zu
+dem Bundesarchiv nach Artikel 6 des Archivierungsgesetzes vom 26. Juni 199810 zu
 beachten.
 
 9. Abschnitt:
@@ -636,6 +637,23 @@ Anspruchsberechtigung für die Steuerentlastung
 
 1 Anspruch auf Steuerentlastung haben:
 
+8
+
+9
+10
+
+10
+
+[AS 1991 1288, 1993 1962 Art. 36 Ziff. 2, 1999 Ziff. II 1. AS 2000 1227 Anhang
+Ziff. I 2]. Siehe heute die Bundesinformatikverordnung vom 23 Febr. 2000
+(SR 172.010.58).
+SR 235.11
+SR 152.1
+
+Mehrwertsteuer - V
+
+641.201
+
 a.
 
 diplomatische Missionen, ständige Missionen, konsularische Posten und internationale Organisationen (begünstigte Einrichtungen);
@@ -649,27 +667,10 @@ der genannten Personen, sofern sie denselben diplomatischen Status wie diese gen
 
 2 Keinen Anspruch auf Steuerentlastung haben Personen mit Schweizer Bürgerrecht.
 3 Die Entlastung von der Mehrwertsteuer wird durch die Steuerbefreiung nach den
+
 Artikeln 22 und 23 (Steuerbefreiung an der Quelle) und ausnahmsweise durch die
 Rückerstattung nach Artikel 24 bewirkt.
-
-9
-
-10
-11
-
-10
-
-[AS 1991 1288, 1993 1962 Art. 36 Ziff. 2, 1999 Ziff. II 1. AS 2000 1227 Anhang
-Ziff. I 2]. Siehe heute die Bundesinformatikverordnung vom 23 Febr. 2000
-(SR 172.010.58).
-SR 235.11
-SR 152.1
-
-Mehrwertsteuer - V
-
 Art. 21
-
-641.201
 
 Begriffe
 
@@ -682,8 +683,7 @@ ein Sitzabkommen oder ein Steuerabkommen, das die Befreiung von indirekten Steue
 
 b.
 
-durch den Errichtungsakt, ein Protokoll über die Privilegien oder Immunitäten oder sonstige internationale Abkommen von den indirekten Steuern
-befreite internationale Organisationen.
+durch den Errichtungsakt, ein Protokoll über die Privilegien oder Immunitäten oder sonstige internationale Abkommen von den indirekten Steuern befreite internationale Organisationen.
 
 2 Als ständige Missionen gelten:
 
@@ -722,13 +722,19 @@ Steuerbefreiung
 
 a.
 
-die Lieferungen von Gegenständen und die Dienstleistungen im Inland
-durch steuerpflichtige Personen an begünstigte Einrichtungen und begünstigte Personen;
+die Lieferungen von Gegenständen und die Dienstleistungen im Inland durch
+steuerpflichtige Personen an begünstigte Einrichtungen und begünstigte Personen;
 
 b.
 
 der Bezug von Dienstleistungen von Unternehmen mit Sitz im Ausland
 durch begünstigte Einrichtungen und begünstigte Personen.
+
+11
+
+641.201
+
+Steuern
 
 2 Die Steuerbefreiung gilt nur für Lieferungen und Dienstleistungen:
 
@@ -748,41 +754,41 @@ Voraussetzungen für die Steuerbefreiung
 
 vor jedem Bezug von Gegenständen und Dienstleistungen auf dem amtlichen Formular bescheinigen, dass die bezogenen Leistungen zum amtlichen Gebrauch bestimmt sind.
 
-11
-
-641.201
-
-Steuern
-
 2 Eine begünstigte Person, welche die Steuerbefreiung beanspruchen will, muss sich
 vor jedem Bezug von Gegenständen und Dienstleistungen auf dem amtlichen Formular durch die Einrichtung, der sie angehört, bescheinigen lassen, dass sie den
 Status nach Artikel 20 Absatz 1 Buchstabe b geniesst, der sie zum steuerfreien Bezug berechtigt. Die begünstigte Person hat das eigenhändig unterzeichnete amtliche
 Formular dem Leistungserbringer zu übergeben und sich bei jedem Bezug von Gegenständen und Dienstleistungen mittels der von der zuständigen eidgenössischen
 Behörde ausgestellten Legitimationskarte auszuweisen.
 3 Die Steuerbefreiung nach Artikel 22 Absatz 1 Buchstabe a kann nur in Anspruch
+
 genommen werden, wenn der effektive Bezugspreis der in der Rechnung oder einem
 gleichwertigen Dokument ausgewiesenen Lieferungen von Gegenständen und
 Dienstleistungen insgesamt mindestens 100 Franken (inkl. Steuer) beträgt. Dieser
 Mindestbetrag gilt nicht für Telekommunikationsdienstleistungen nach Artikel 1
 sowie für Lieferungen von Wasser in Leitungen, Gas und Elektrizität durch Versorgungsbetriebe.
-
 Art. 24
 
 Steuerrückerstattung
-
-1
 
 In begründeten Einzelfällen kann die Eidgenössische Steuerverwaltung ausnahmsweise auf Antrag bereits bezahlte Steuerbeträge, für die ein Anspruch auf
 Steuerbefreiung besteht, zurückerstatten; sie kann hiefür, im Einvernehmen mit dem
 Eidgenössischen Departement für auswärtige Angelegenheiten, eine Bearbeitungsgebühr erheben.
 
+1
+
 2 Für die Steuerrückerstattung gilt Artikel 23 Absatz 3 sinngemäss.
 3 Eine begünstigte Einrichtung kann pro Kalenderjahr höchstens zwei Anträge auf
 
 Steuerrückerstattung auf dem amtlichen Formular der Eidgenössischen Steuerverwaltung stellen.
-4 Begünstigte Personen können pro Kalenderjahr höchstens einen Antrag auf Steuer-
 
-rückerstattung stellen. Die Anträge der begünstigten Personen sind durch die Einrichtung, der sie angehören, zur einmaligen jährlichen Einreichung zusammenzustellen.
+4 Begünstigte Personen können pro Kalenderjahr höchstens einen Antrag auf Steuerrückerstattung stellen. Die Anträge der begünstigten Personen sind durch die Einrichtung, der sie angehören, zur einmaligen jährlichen Einreichung zusammenzustellen.
+
+12
+
+Mehrwertsteuer - V
+
+641.201
+
 5 Die Eidgenössische Steuerverwaltung kann, im Einvernehmen mit dem Eidgenös-
 
 sischen Departement für auswärtige Angelegenheiten, einen Mindestrückerstattungsbetrag pro Antrag festsetzen. Auf Rückerstattungsbeträgen wird kein Vergütungszins ausgerichtet.
@@ -791,16 +797,8 @@ Art. 25
 Aufbewahrungspflicht
 
 Die steuerpflichtige Person hat die verwendeten amtlichen Formulare im Original
-zusammen mit den übrigen Belegen vollständig nach Artikel 58 Absatz 2 des Gesetzes aufzubewahren. Bezüglich elektronisch übermittelter und aufbewahrter amtlicher
-Formulare finden die Bestimmungen der Artikel 43 - 45 sinngemäss Anwendung.
-
-12
-
-Mehrwertsteuer - V
-
+zusammen mit den übrigen Belegen vollständig nach Artikel 58 Absatz 2 des Gesetzes aufzubewahren. Bezüglich elektronisch übermittelter und aufbewahrter amtlicher Formulare finden die Bestimmungen der Artikel 43 - 45 sinngemäss Anwendung.
 Art. 26
-
-641.201
 
 Vorsteuerabzug
 
@@ -815,12 +813,40 @@ Steuernachbezug und Widerhandlungen
 
 gegeben oder entfallen sie nachträglich, ist in Fällen der Steuerbefreiung nach Artikel 22 Absatz 1 Buchstabe a die begünstigte Einrichtung oder Person verpflichtet,
 der steuerpflichtigen Person den auf die Steuer entfallenden Betrag zu bezahlen. Ist
-dieser Betrag nicht einbringlich, wird er von der steuerpflichtigen Person geschuldet, sofern diese ein Verschulden trifft. Beim Bezug von Dienstleistungen von Unternehmen mit Sitz im Ausland sind die begünstigten Einrichtungen und Personen
+dieser Betrag nicht einbringlich, wird er von der steuerpflichtigen Person geschuldet,
+sofern diese ein Verschulden trifft. Beim Bezug von Dienstleistungen von Unternehmen mit Sitz im Ausland sind die begünstigten Einrichtungen und Personen
 verpflichtet, die Steuer nachzuentrichten.
-2 Die Bestimmungen der Wiener Übereinkommen vom 18. April 196112 über diplo-
+2 Die Bestimmungen der Wiener Übereinkommen vom 18. April 196111 über diplo-
 
-matische Beziehungen und vom 24. April 196313 über konsularische Beziehungen
+matische Beziehungen und vom 24. April 196312 über konsularische Beziehungen
 sowie der Sitzabkommen bleiben vorbehalten.
+Art. 27a13
+
+Option für die Versteuerung von ausgenommenen Umsätzen
+
+Die Eidgenössische Steuerverwaltung kann die Option für die Versteuerung der in
+Artikel 18 Ziffern 20 und 21 des Gesetzes genannten Umsätze (ohne den Wert des
+Bodens) bewilligen, sofern diese gegenüber begünstigten Einrichtungen nach Artikel 20 Absatz 1 Buchstabe a und Artikel 21 Absätze 1 und 2 erbracht werden,
+gleichgültig, ob die begünstigte Einrichtung im Inland steuerpflichtig ist oder nicht.
+Diese Option ist beschränkt auf Grundstücke und Grundstücksteile, die administrativen Zwecken dienen, namentlich für Büros, Konferenzsäle, Lager, Parkplätze, oder
+11
+12
+13
+
+SR 0.191.01
+SR 0.191.02
+Eingefügt durch Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4353).
+
+13
+
+641.201
+
+Steuern
+
+die ausschliesslich für die Residenz des Chefs einer diplomatischen Mission, einer
+ständigen Mission oder eines konsularischen Postens bestimmt sind. Im Übrigen gilt
+Artikel 26 des Gesetzes.
 
 10. Abschnitt:
 Vergütung der Mehrwertsteuer an Abnehmer mit Wohn- oder
@@ -852,9 +878,6 @@ nachweist.
 
 2 Der Anspruch auf Steuervergütung bleibt gewahrt, wenn der Gesuchsteller nur:
 
-12
-13
-
 a.
 
 Beförderungen besorgt, die nach Artikel 19 Absatz 2 Ziffern 5 und 6 des
@@ -862,17 +885,7 @@ Gesetzes von der Steuer befreit sind; oder
 
 b.
 
-Dienstleistungen erbringt, für die der Empfänger nach den Artikeln 10
-Buchstabe a und 24 des Gesetzes die Steuer zu entrichten hat.
-
-SR 0.191.01
-SR 0.191.02
-
-13
-
-641.201
-
-Steuern
+Dienstleistungen erbringt, für die der Empfänger nach den Artikeln 10 Buchstabe a und 24 des Gesetzes die Steuer zu entrichten hat.
 
 3 Die Steuervergütung setzt überdies voraus, dass der Staat des Wohn- oder Ge-
 
@@ -885,15 +898,26 @@ Umfang der Steuervergütung
 
 von Umsätzen dienen, die in der Schweiz von Gesetzes wegen der Mehrwertsteuer
 unterliegen würden oder für welche eine Steuerbefreiung nach Artikel 19 des Gesetzes zur Anwendung käme.
+
 2 Dienen die bezogenen Gegenstände und Dienstleistungen sowohl der Erzielung
 
 steuerbarer Umsätze als auch anderen Zwecken, so ist die Vergütung nach dem Verhältnis der Verwendung zu kürzen.
+
 3 Für Leistungen, die nicht für einen geschäftlich begründeten Zweck im Sinne des
 
 Artikels 38 Absatz 2 des Gesetzes verwendet werden, besteht kein Vergütungsanspruch. Für Leistungen, die nach Artikel 38 Absatz 5 des Gesetzes zu 50 Prozent
 zum Vorsteuerabzug zugelassen sind, ist die Vergütung der bezahlten Steuern auch
 nur in diesem Umfang zulässig.
-4 Reisebüros mit Sitz im Ausland haben keinen Anspruch auf Vergütung der Steuern, die ihnen im Inland beim Bezug von Lieferungen und Dienstleistungen, welche
+
+14
+
+Mehrwertsteuer - V
+
+641.201
+
+4 Reisebüros mit Sitz im Ausland haben keinen Anspruch auf Vergütung der Steu-
+
+ern, die ihnen im Inland beim Bezug von Lieferungen und Dienstleistungen, welche
 sie als solche den Kunden weiterfakturieren, in Rechnung gestellt worden sind.
 5 Rückzahlbare Steuern werden nur vergütet, wenn deren Betrag in einem Kalen-
 
@@ -911,6 +935,7 @@ Verfahren
 1 Die Anträge auf Steuervergütung sind mit den notwendigen Unterlagen nach Arti-
 
 kel 37 des Gesetzes an die Eidgenössische Steuerverwaltung zu richten.
+
 2 Der Gesuchsteller hat einen Vertreter mit Wohn- oder Geschäftssitz in der Schweiz
 
 zu bestellen.
@@ -925,13 +950,7 @@ Bücher
 Als Bücher gelten Druckerzeugnisse, die folgende Voraussetzungen erfüllen:
 a.
 
-14
-
 Sie weisen einen Inhalt religiöser, literarischer, künstlerischer, unterhaltender, erzieherischer, belehrender, informierender, technischer oder wissenschaftlicher Art auf; sie dürfen jedoch nicht Werbezwecken dienen.
-
-Mehrwertsteuer - V
-
-641.201
 
 b.
 
@@ -953,7 +972,13 @@ dienen.
 2 Nicht als Zeitungen und Zeitschriften gelten Druckerzeugnisse, die Werbezwecken
 
 dienen.
+
+15
+
+641.201
 Art. 34
+
+Steuern
 
 Werbezwecke
 
@@ -970,12 +995,6 @@ in die Abgabekategorien A bis D eingeteilt sind;
 abis.15 verwendungsfertige Arzneimittel im Sinne von Artikel 9 Absatz 2 Buchstaben b und c des Heilmittelgesetzes vom 15. Dezember 200016;
 b.17 verwendungsfertige homöopathische und anthroposophische Arzneimittel,
 soweit sie der Heilmittelgesetzgebung entsprechen;
-
-14
-15
-16
-17
-
 c.
 
 Magistralrezepturen klassischer oder komplementärmedizinischer Art im engeren Sinn, die zur Verhütung, Erkennung (in vivo) oder Behandlung der
@@ -985,20 +1004,6 @@ d.
 
 Blutprodukte (Blutderivate und Blutkomponenten), die aus menschlichem
 oder tierischem Vollblut gewonnen werden und für die unmittelbare Anwendung am Menschen oder Tier bestimmt sind;
-
-Fassung gemäss Ziff. II 4 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-Eingefügt durch Ziff. II 4 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-SR 812.21
-Fassung gemäss Ziff. II 4 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-
-15
-
-641.201
-
-Steuern
 
 e.
 
@@ -1025,8 +1030,28 @@ Steuerbefreiung
 
 a.
 
+14
+15
+16
+17
+18
+
+16
+
 staatlich geprägten Goldmünzen der Zolltarifnummern19 7118.9010 und
 9705.0000;
+Fassung gemäss Ziff. II 4 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294).
+Eingefügt durch Ziff. II 4 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294).
+SR 812.21
+Fassung gemäss Ziff. II 4 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294).
+Aufgehoben durch Ziff. II 4 der V vom 17. Okt. 2001 (AS 2001 3294).
+
+Mehrwertsteuer - V
+
+641.201
 
 b.
 
@@ -1064,28 +1089,17 @@ Verlagerung der Entrichtung der Steuer auf der Einfuhr
 
 1 Die steuerpflichtige Person, welche die auf der Einfuhr von Gegenständen ge-
 
-schuldete Steuer nicht der Eidgenössischen Zollverwaltung entrichten, sondern sie
-in der periodischen Steuerabrechnung mit der Eidgenössischen Steuerverwaltung
+schuldete Steuer nicht der Eidgenössischen Zollverwaltung entrichten, sondern sie in
+der periodischen Steuerabrechnung mit der Eidgenössischen Steuerverwaltung
 deklarieren und als Vorsteuer abziehen will, bedarf hierzu einer Bewilligung.
-18
-19
-
-16
-
-Aufgehoben durch Ziff. II 4 der V vom 17. Okt. 2001 (AS 2001 3294).
-SR 632.10 Anhang
-
-Mehrwertsteuer - V
-
-641.201
-
 2 Die Bewilligung wird von der Eidgenössischen Steuerverwaltung erteilt.
 3 Bestehen Zweifel darüber, ob die Voraussetzungen für die Verlagerung der Ein-
 
 fuhrsteuer erfüllt sind, erhebt die Eidgenössische Zollverwaltung die Steuer.
-4 Die Eidgenössische Steuerverwaltung regelt den Vollzug im Einvernehmen mit der
 
+4 Die Eidgenössische Steuerverwaltung regelt den Vollzug im Einvernehmen mit der
 Eidgenössischen Zollverwaltung.
+
 Art. 39
 
 Bewilligungsvoraussetzungen
@@ -1093,6 +1107,9 @@ Bewilligungsvoraussetzungen
 1 Die Bewilligung wird erteilt, wenn die steuerpflichtige Person nebeneinander fol-
 
 gende Voraussetzungen erfüllt:
+
+19
+
 a.
 
 Sie rechnet die Mehrwertsteuer nach der effektiven Methode ab.
@@ -1103,8 +1120,14 @@ Sie importiert und exportiert im Rahmen ihrer steuerbaren Tätigkeit regelmässi
 
 c.
 
-Sie führt über diese Gegenstände eine detaillierte Einfuhr-, Lager- und
-Ausfuhrkontrolle.
+Sie führt über diese Gegenstände eine detaillierte Einfuhr-, Lager- und Ausfuhrkontrolle.
+SR 632.10 Anhang
+
+17
+
+641.201
+
+Steuern
 
 d.
 
@@ -1129,15 +1152,17 @@ Art. 41
 
 Entzug der Bewilligung
 
-1
-
 Die Bewilligung wird entzogen, wenn die steuerpflichtige Person nicht mehr
 Gewähr für einen ordnungsgemässen Ablauf des Verfahrens bietet oder wenn sie
 Widerhandlungen gegen die Steuervorschriften begangen hat. In leichten Fällen
 kann der Fortbestand der Bewilligung von der Sicherstellung der mutmasslichen
 Ansprüche abhängig gemacht werden.
-2 Innerhalb von fünf Jahren nach Ablauf des Jahres, in dem ein Entzug in Rechtskraft erwachsen ist, kann keine neue Bewilligung erteilt werden.
 
+1
+
+2 Innerhalb von fünf Jahren nach Ablauf des Jahres, in dem ein Entzug in Rechts-
+
+kraft erwachsen ist, kann keine neue Bewilligung erteilt werden.
 Art. 42
 
 Nichterhebung der Inlandumsatzsteuer
@@ -1145,12 +1170,6 @@ Nichterhebung der Inlandumsatzsteuer
 1 Soweit Gegenstände im Sinne von Artikel 39 Absatz 1 Buchstabe b nach der Ein-
 
 fuhr im Inland noch bearbeitet oder verarbeitet werden, kann der steuerpflichtigen
-17
-
-641.201
-
-Steuern
-
 Person bewilligt werden, die bearbeiteten oder verarbeiteten Gegenstände ohne Berechnung der Steuer an andere steuerpflichtige Personen zu liefern.
 2 Die Artikel 39, 40 und 41 sind sinngemäss anwendbar.
 
@@ -1167,6 +1186,11 @@ Beweiskraft
 
 Informationen, die für den Vorsteuerabzug, die Steuererhebung oder den Steuerbezug relevant sind, haben die gleiche Beweiskraft wie Daten und Informationen, die
 ohne Hilfsmittel lesbar sind, sofern folgende Voraussetzungen erfüllt sind:
+
+18
+
+Mehrwertsteuer - V
+
 a.
 
 Nachweis des Ursprungs;
@@ -1178,6 +1202,8 @@ Nachweis der Integrität;
 c.
 
 Nichtabstreitbarkeit von Versand und Empfang.
+
+641.201
 
 2 Besondere gesetzliche Bestimmungen, welche die Übermittlung oder Aufbewah-
 
@@ -1203,15 +1229,6 @@ Ausführungsbestimmungen
 Das Eidgenössische Finanzdepartement ist zuständig, Bestimmungen technischer,
 organisatorischer und verfahrenstechnischer Natur zu erlassen, um die Sicherheit
 und Kontrolle elektronisch oder in vergleichbarer Weise übermittelter und aufbewahrter Daten und Informationen nach den Bestimmungen dieses Abschnitts angemessen zu gewährleisten.
-20
-
-18
-
-SR 220
-
-Mehrwertsteuer - V
-
-641.201
 
 15. Abschnitt: Schlussbestimmungen
 Art. 46
@@ -1219,6 +1236,11 @@ Art. 46
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
+
+20
+21
+22
+
 a.
 
 die Verordnung vom 26. Juni 199521 über die Entlastung von der Mehrwertsteuer für diplomatische Missionen, ständige Missionen, konsularische Posten und internationale Organisationen sowie bestimmte Kategorien von Personen;
@@ -1226,6 +1248,16 @@ die Verordnung vom 26. Juni 199521 über die Entlastung von der Mehrwertsteuer f
 b.
 
 die Verordnung vom 14. Dezember 199422 über die Erstattung der Mehrwertsteuer an Abnehmer mit Wohn- oder Geschäftssitz im Ausland;
+
+SR 220
+[AS 1995 2888]
+[AS 1994 3162]
+
+19
+
+641.201
+
+Steuern
 
 c.
 
@@ -1255,22 +1287,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-21
-22
 23
 24
 25
 
-[AS 1995 2888]
-[AS 1994 3162]
+20
+
 [AS 1994 3164]
 [AS 1994 3166]
 [AS 1994 3168]
-
-19
-
-641.201
-
-20
-
-Steuern
