@@ -1,0 +1,157 @@
+---
+jurisdiction: "VS"
+number: "620.3"
+title: "Interkantonales Konkordat über Massnahmen zu Bekämpfung von Missbräuchen im Zinswesen"
+lang: "de"
+version: "1961-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/620.3/versions/1560/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/18786"
+format: "lexwork"
+---
+
+620.3
+
+Interkantonales Konkordat über Massnahmen zu Bekämpfung von Missbräuchen im Zinswesen[^1]
+
+vom 08.10.1957 (Stand 01.01.1961)
+
+Zur wirksamen Bekämpfung von Missbräuchen im Zinswesen wird gestützt auf Art. 7 Abs. 2 und Art. 31 Abs. 2 der schweizerischen Bundesverfassung und die Bestimmungen des Obligationenrechtes folgendes Konkordat abgeschlossen:
+
+###### Art. 1
+
+<sup>1</sup> Wer auf dem Gebiet der Konkordatskantone in irgendeiner Form Gelddarlehen oder Kredite gewährt darf als Gesamtentschädigung auf keinen Fall mehr als 1,5% der zu Beginn jedes Monats tatsächlich geschuldeten Summe fordern, (d.h. monatlich höchstens 1% für Zinsen, Provisionen, Kommission und Gebühren, und höchstens 0,5% für die ausgewiesenen Auslagen und Kosten).
+
+###### Art. 2
+
+<sup>1</sup> Wer Darlehen oder Kredite vermittelt, darf weder vom Kredit noch vom Darlehensnehmer eine Entschädigung oder eine Kostenrückerstattung fordern.
+
+###### Art. 3
+
+<sup>1</sup> Auch Darlehens- und Kreditgebern mit Sitz ausserhalb der Konkordatskantone ist es verboten, im Konkordatsgebiet Darlehen zu gewähren oder Kredite zu eröffnen, die irgendwie die im Konkordat bestimmten Leistungen eines Schuldners übersteigen.
+
+###### Art. 4
+
+<sup>1</sup> Weder der Darlehens- oder Kreditnehmer noch der Geld- oder Kreditgeber darf eine Schuldanerkennung ausstellen oder entgegennehmen, die auf einen höhern Betrag als die wirklich gewährte Darlehens- oder Kreditsumme lautet. Bereits getätigte Auslagen und nachgewiesene Kosten sowie Zinsen und Skonti dürfen immerhin für höchstens drei Monate zum voraus bezogen werden.
+
+<sup>2</sup>
+
+###### Art. 5
+
+<sup>1</sup> Der Gläubiger kann die gänzliche oder teilweise Rückerstattung der Schuldsumme vor dem Verfall nicht verweigern.
+
+###### Art. 6
+
+<sup>1</sup> Das "Schneeballen"-System in irgendeiner Form ist bei Kredit- oder Darlehensgeschäften verboten.
+
+###### Art. 7
+
+<sup>1</sup> Den Darlehens- und Kreditgebern ist untersagt, sofern ein Darlehens- oder Kreditgeschäft nicht zustande kam, irgendeine Entschädigung zu fordern.
+
+###### Art. 8
+
+<sup>1</sup> Der Darlehens- oder Kreditnehmer darf zu keinen andern persönlichen finanziellen Leistungen zum direkten oder indirekten Vorteil des Darlehens- oder Kreditgebers verpflichtet werden als den in Art. 1 dieses Konkordates vorgesehenen (beispielsweise Bedingung zur Zeichnung von Aktien, Obligationen oder Genossenschaftsanteilen oder Abschluss eines Versicherungsvertrages).
+
+<sup>2</sup> Bei Darlehen oder Krediten von mehr als Fr. 2'000 ist dem Darlehens- oder Kreditgeber erlaubt, vom Schuldner den Abschluss einer Versicherung auf das Ableben zu verlangen. Verboten bleibt aber eine Spar- oder gemischte Versicherung. Die Höhe der Versicherungssumme und die Dauer des Vertrages müssen aber mit dem Darlehens- oder Kreditvertrag übereinstimmen. Eine allfällige Verlängerung beider Verträge bleibt vorbehalten. Der Darlehens- oder Kreditgeber darf dem Schuldner unter keinen Umständen mehr als die Netto-Prämie belasten.
+
+###### Art. 9
+
+<sup>1</sup> Wer Darlehen oder Kredite gibt oder vermittelt, ist verpflichtet, bei jeder Art der Werbung oder Ankündigung folgende Angaben zu machen:
+
+- a) seinen Namen und Vornamen oder die Bezeichnung der Firma;
+- b) seinen Beruf (Darlehens- oder Kreditgeber oder Vermittler);
+- c) seinen Geschäftssitz.
+
+Weitere Angaben sind verboten.
+
+<sup>2</sup> Auf dem Gebiet der Konkordatskantone ist jede Art der Verbreitung oder Veröffentlichung von Anzeigen, die mit den Vorschriften dieses Konkordates nicht im Einklang stehen, verboten.
+
+###### Art. 10
+
+<sup>1</sup> Die Werbung von Kunden in Gastwirtschaftsbetrieben oder am Arbeitsort und dessen Umgebung ist verboten.
+
+###### Art. 11
+
+<sup>1</sup> Vor jedem Vertragsabschluss sind dem Kunden die Darlehens- und Kreditbedingungen schriftlich bekanntzugeben. Sie sind so abzufassen, dass sie auch Personen die in Kredit- und Darlehensgeschäften keine Erfahrung haben, leicht verständlich sind.
+
+###### Art. 12
+
+<sup>1</sup> Der Darlehens- oder Kreditvertrag ist zweifach auszufertigen und von beiden Parteien zu unterzeichnen. Dem Darlehens- oder Kreditnehmer ist unmittelbar nach der Unterzeichnung eine Ausfertigung zu übergeben.
+
+<sup>2</sup> Der Vertrag hat zu enthalten:
+
+- a) Bei Gewährung eines Gelddarlehens:
+  -  den dem Darlehensnehmer wirklich übergebenen Geldbetrag;
+  -  den Zinssatz und eine ausschliessliche Aufzählung der vom Darlehensnehmer geforderten weitern Leistungen;
+  -  die Höhe und die Fälligkeit jeder vom Darlehensnehmer geforderten Zahlung;
+  -  den Hinweis auf die Möglichkeit der vorzeitigen Rückzahlung.
+- b) Bei Eröffnung eines Kredites:
+  -  den Höchstbetrag der Kreditsumme;
+  -  den Zinssatz und eine ausschliessliche Aufzählung der vom Kreditnehmer geforderten weitern Leistungen;
+  -  die Bezugsbedingungen;
+  -  die Höhe und Fälligkeit jeder vom Kreditnehmer geforderten Zahlung;
+  -  den Hinweis auf die Möglichkeit der vorzeitigen Rückzahlung.
+
+###### Art. 13
+
+<sup>1</sup> Widerhandlungen gegen die Vorschriften dieses Konkordates werden mit Haft oder mit Busse bis zu Fr. 10'000 bestraft.
+
+<sup>2</sup> Strafbar sind ebenfalls der Versuch und die Gehilfenschaft.
+
+<sup>3</sup> Vorbehalten bleibt Art. 157 StGB.
+
+###### Art. 14
+
+<sup>1</sup> In schweren Fällen sowie im Rückfall kann der Richter Haft- und Gefängnisstrafe miteinander verbinden und die Veröffentlichung des Urteils auf Kosten des Verurteilten anordnen.
+
+<sup>2</sup> In schweren Fällen sowie im Rückfall kann der Richter dem Verurteilten die Ausübung der Berufes eines Darlehens- oder Kreditgebers für die Dauer von sechs Monaten bis zu fünf Jahren verbieten. Die Wirkung dieses Verbotes beginnt mit dem Eintritt der Rechtskraft des Urteils. Es gilt für das Gebiet aller Konkordatskantone.
+
+<sup>3</sup> Rückfällig ist, wer innerhalb eines Jahres nach rechtskräftiger Verurteilung wegen Widerhandlung gegen die Vorschriften dieses Konkordats erneut gegen dessen Bestimmungen verstösst.
+
+###### Art. 15
+
+<sup>1</sup> Die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches über die Übertretung bleiben ausdrücklich vorbehalten.
+
+###### Art. 16
+
+<sup>1</sup> Wird die Widerhandlung im Geschäftsbetriebe einer juristischen Person begangen, so werden die Direktoren die Prokuristen und Handlungsbevollmächtigten, die Mitglieder der Verwaltungsrates, der Kontrollstelle oder die Liquidatoren, die sich schuldig gemacht haben bestraft.
+
+<sup>2</sup> Wird die Widerhandlung im Geschäftsbetrieb einer Kollektivgesellschaft, einer Kommanditgesellschaft oder einer Gesellschaft mit beschränkter Haftung begangen, so werden die Gesellschafter, die Direktoren, Prokuristen und Handlungsbevollmächtigten oder die Liquidatoren, die sich schuldig machten, bestraft.
+
+<sup>3</sup> Die Kollektivgesellschaft, die Kommanditgesellschaft oder die juristische Person haftet immer solidarisch für Busse und Kosten.
+
+###### Art. 17
+
+<sup>1</sup> Für die nachfolgend genannten Unternehmen sind die Vorschriften dieses Konkordates nur anwendbar, soweit es sich um die Gewährung von Kleinkrediten handelt:
+
+- a) Unternehmen, die dem Bundesgesetz vom 8. November 1934 über die Banken, und Sparkassen unterstellt sind sowie alle in Art. 1, Abs. 5, dieses Gesetzes erwähnten Unternehmen.
+- b) Vom Bundesrat konzessionierte Versicherungsgesellschaften.
+- c) Kreditkassen auf Wartezeit.
+- d) Öffentlich- und privatrechtliche Personalversicherungskassen.
+- e) Kreditkassen auf Gegenseitigkeit.
+- f) Bürgschaftsgenossenschaften.
+
+<sup>2</sup> Art. 8 Abs. 1 dieses Konkordates ist auf Kreditkassen auf Gegenseitigkeit nicht anwendbar, soweit diese für die Darlehens- oder Kreditgewährung den Erwerb eines Anteilscheines oder eine andere gleichartige und gleichwertige Leistung vorsehen.
+
+###### Art. 18
+
+<sup>1</sup> Allfällige in den Konkordatskantonen geltende strengere Vorschriften sowie die kantonalen Bestimmungen über das Faustpfand bleiben vorbehalten.
+
+###### Art. 19
+
+<sup>1</sup> Das Konkordat tritt in Kraft, sobald ihm mindestens drei Kantone beigetreten sind. Jeder beigetretene Kanton kann sechs Monate zum voraus auf das Ende eines Kalenderjahres beim schweizerischen Bundesrat seine Mitgliedschaft künden.
+
+CSW RO/AGS 1960 f 190, 249 | d 193, 246
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 08.10.1957 | 01.01.1961 | Erlass | Erstfassung | RO/AGS 1960 f 190, 249 \| d 193, 246 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 08.10.1957 | 01.01.1961 | Erstfassung | RO/AGS 1960 f 190, 249 \| d 193, 246 |
+
+[^1]: Beitritt des Kantons Wallis am 12.05.1960. Inkrafttreten am 01.01.1961.
