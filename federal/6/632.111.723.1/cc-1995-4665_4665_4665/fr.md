@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000701-fr-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20001001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 13 juin 2000)
+du 26 octobre 1995 (Etat le 19 septembre 2000)
 
 Le Département fédéral des finances,
 vu l’article 3 de l’ordonnance du 18 octobre 19951 réglant les contributions
@@ -40,9 +40,9 @@ ex
 2010/2090
 3020
 
-016.—
-027.30b
-239.—b
+015.60
+028.70b
+252.10b
 
 ex 0402.1000
 ex
@@ -56,12 +56,12 @@ ex
 ex
 9110/9910
 
-286.60
-369.40
-352.30c
-644.70
-127.90
-122.—c
+275.10
+371.70
+347.50c
+590.20
+128.70
+120.30c
 
 ex 0405.1011/1019
 ex
@@ -95,17 +95,17 @@ Fr.
 
 1101.0029
 
-112.70
+111.70d
 
 1102.1029
 
-112.70
+111.70d
 
 1103.1199
 1919
 
-112.70
-112.70
+111.70d
+111.70d
 
 ex 1104.1919
 ex
@@ -115,10 +115,10 @@ ex
 ex
 3089
 
-112.70
-112.70
-96.60d
-065.80e
+111.70d
+111.70d
+95.40e
+065.30f
 
 1701.1100
 1200
@@ -133,7 +133,7 @@ ex
 2010
 
 014.65
-15.95f
+15.95g
 18.89
 
 ex
@@ -142,8 +142,7 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l'O du DFF du 24 mai 2000, en vigueur depuis le 1er
-juillet 2000 (RO 2000 1433).
+Nouvelle teneur selon le ch. I de l'O du DFF du 8 sept. 2000 (RO 2000 2227).
 
 1
 
@@ -153,9 +152,9 @@ Numéro du tarif
 des douanesa
 
 1702.2020
+3029
 3032
 3038
-3029
 3042
 3048
 4019
@@ -170,6 +169,7 @@ c
 d
 e
 f
+g
 
 Tarif douanier suisse
 
@@ -179,9 +179,9 @@ Fr.
 
 —.—
 
+15.40
 40.40
 18.89
-15.40
 27.01
 11.—
 40.40
@@ -198,16 +198,16 @@ poids effectif
 Fr.
 
 1702.6028
+9019
 9029
 9031
-9019
 9032
 9039
 
 11.—
+40.40
 18.89
 53.55
-40.40
 27.01
 11.—
 
@@ -231,6 +231,8 @@ ex 0401.3020
 0
 –.—
 L’intéressé renonce à son droit d’importer
+er
+Taux valable à partir du 1 novembre 2000: Fr. 100.70
 Pour les marchandises du no 1904.10 du tarif
 Pour les autres marchandises relevant des chapitres 15 à 22
 A l'état de sirop
