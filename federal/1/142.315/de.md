@@ -4,8 +4,8 @@ sr: "142.315"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425"
 title: "Verordnung vom 18. November 1992 über das automatisierte Personenregistratursystem AUPER (AUPER-Verordnung)"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2425_2425_2425-20000401-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2425_2425_2425/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2425_2425_2425-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ AUPER
 142.315
 
 (AUPER-Verordnung)
-vom 18. November 1992 (Stand am 16. Mai 2000)
+vom 18. November 1992 (Stand am 28. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 54 Absatz 1 des Bürgerrechtsgesetzes vom 29. September 19521
@@ -49,9 +49,13 @@ Beteiligte Behörden
 Am AUPER sind beteiligt:
 a.
 
-das Bundesamt für Polizeiwesen;
+das Bundesamt für Justiz;
 
 b.
+
+das Bundesamt für Polizei;
+
+c.
 
 das Bundesamt für Ausländerfragen;
 
@@ -69,22 +73,20 @@ Fassung gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft seit 1
 Fassung gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft seit 1. Okt.
 1999 (SR 142.314).
 6
-Fassung gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft seit 1. Okt.
-1999 (SR 142.314).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2937).
 
 1
 
 142.315
 
-c.
+d.
+
+Art. 4
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
 der Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartementes
 (EJPD).
-
-Art. 4
-
 Verantwortung
 
 1 Das Eidgenössische Justiz- und Polizeidepartement (Departement) trägt die Ver-
@@ -266,7 +268,7 @@ insbesondere kantonale Behörden und schweizerische Auslandvertretungen,
 
 d.
 
-Internationale Rechtshilfe und Polizeiwesen:
+internationale Rechtshilfe (internationale Rechtshilfe und Auslieferung):15
 1. aktueller Stand der einzelnen Geschäfte,
 2. getroffene Anordnungen/Massnahmen,
 3. beteiligte Personen und Stellen, die wieder kontaktiert werden können,
@@ -291,41 +293,59 @@ insbesondere Rechtsvertreter,
 sowie deren fristgerechten Bezahlung/Rückzahlung,
 7. Soll-Termine für die Geschäftserledigung;
 
-f.
-
-...15
-
-Art. 8
-
-Bearbeitungsberechtigung
-
-1 Die im AUPER gespeicherten Daten dürfen nur im Rahmen
-
-des Beschaffungszweckes bearbeitet werden. Vorbehalten bleibt die Bestimmung von Artikel 9 Absatz
-1.16
-
+f. 16 f.Polizeiwesen (Ausweisschriften und Nachforschungen sowie Fahndungen/
+RIPOL):
+1. aktueller Stand der einzelnen Geschäfte,
+2. getroffene Anordnungen/Massnahmen,
+3. beteiligte Personen und Stellen, die wieder kontaktiert werden können,
+insbesondere Rechtsvertreter,
 15
 16
 
 4
 
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2937).
 Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
-Fassung des Satzes gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft
-seit 1. Okt. 1999 (SR 142.314).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2937).
 
 AUPER-Verordnung
 
+4.
+5.
+6.
+7.
+8.
+9.
+Art. 817
+
 142.315
 
-2 Auf Daten betreffend Schweizer Bürger aus dem Aufgabenbereich Auslandschwei-
+Personalien von Zeugen,
+Erledigungskontrolle,
+Fristenkontrolle,
+Vollzugsdaten,
+Fahndungsregionen,
+um Rechtshilfe ersuchende Behörden und Beteiligte.
+Bearbeitungsberechtigung
 
-zer-Fürsorge und internationale Rechtshilfe haben nur das Bundesamt für Polizeiwesen und der Beschwerdedienst des EJPD Zugriff.17 Für die verschiedenen Organisationseinheiten des Bundesamtes für Polizeiwesen gelten die Bestimmungen von Absatz 1 zweiter Satz hievor sinngemäss.
-3 Das Bundesamt für Ausländerfragen und der Beschwerdedienst des EJPD haben
-Zugriff auf die Daten aus dem Geschäftsbereich Bürgerrecht.18
-4 ...19
-5 Im Anhang 1 wird der Umfang des Zugriffs und der Berechtigung zur Datenbear-
+1 Die im AUPER gespeicherten Daten dürfen nur im Rahmen des Beschaffungs-
 
-beitung (sichten und bearbeiten) im einzelnen festgelegt.
+zweckes bearbeitet werden. Vorbehalten bleibt die Bestimmung von Artikel 9 Absatz 1.
+2 Das Bundesamt für Justiz und der Beschwerdedienst des EJPD haben Zugriff auf
+
+Daten aus den Geschäftsbereichen Auslandschweizer-Fürsorge und internationale
+Rechtshilfe.
+3 Das Bundesamt für Polizei und der Beschwerdedienst des EJPD haben Zugriff auf
+
+Daten aus dem Geschäftsbereich Polizeiwesen.
+4 Das Bundesamt für Ausländerfragen und der Beschwerdedienst des EJPD haben
+Zugriff auf die Daten aus dem Geschäftsbereich Bürgerrecht.
+5 Für die Organisationseinheiten des Bundesamtes für Justiz und des Bundesamtes
+
+für Polizei gelten die Bestimmungen von Absatz 1 zweiter Satz sinngemäss.
+6 Der Umfang des Zugriffs und der Berechtigung zur Datenbearbeitung (abfragen
+
+und bearbeiten) wird in Anhang 1 im Einzelnen festgelegt.
 
 3. Abschnitt: Bekanntgabe der Daten
 Art. 9
@@ -336,9 +356,23 @@ Datenbekanntgaben im Einzelfall
 
 des, der Kantone und der Gemeinden Daten aus dem AUPER bekanntgeben, wenn
 für den Empfänger die Daten für die Erfüllung ihrer gesetzlichen Aufgaben unentbehrlich sind.
-2 ...20
+2 ...18
 
-Art. 10 21
+Art. 10 19
+
+17
+18
+19
+
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2937).
+Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
+Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
+
+5
+
+142.315
+
+Bürgerrecht. Niederlassung und Aufenthalt
 
 4. Abschnitt: Schutz und Sicherheit der Daten
 Art. 11
@@ -347,37 +381,9 @@ Rechte der Betroffenen
 
 1 Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Lö-
 
-schungsrecht, richten sich nach den Bestimmungen über den Datenschutz22 und des
-Verwaltungsverfahrensgesetzes23.
+schungsrecht, richten sich nach den Bestimmungen über den Datenschutz20 und des
+Verwaltungsverfahrensgesetzes21.
 2 Unrichtige Daten sind von Amtes wegen zu löschen.
-
-17
-18
-19
-20
-21
-22
-
-23
-
-Fassung gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft seit 1. Okt.
-1999 (SR 142.314).
-Fassung gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft seit 1. Okt.
-1999 (SR 142.314).
-Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
-Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
-Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
-Bis 1. Juli 1993 Richtlinien vom 16. März 1981 für die Bearbeitung von Personendaten
-in der Bundesverwaltung, BBl 1981 I 413, danach Bundesgesetz vom 19. Juni 1992 über
-den Datenschutz (SR 235.1).
-SR 172.021
-
-5
-
-142.315
-
-Bürgerrecht. Niederlassung und Aufenthalt
-
 3 Will eine betroffene Person Rechte geltend machen, hat sie sich über ihre Identität
 
 auszuweisen und ein schriftliches Gesuch bei der betreffenden beteiligten Behörde
@@ -393,10 +399,10 @@ Datensicherheit
 
 rechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen gegen Verlust, Verfälschung, Zerstörung und unbefugtes Bearbeiten der
 Daten. Das Departement erlässt in Zusammenarbeit mit dem Informatikstrategieorgan Bund Weisungen über die Anforderungen an die Datensicherheit und sorgt für
-deren Koordination.24
+deren Koordination.22
 2 Der Zugriff zum AUPER wird mit individuellen Benutzerprofilen und Passwörtern
 
-gesichert.25
+gesichert.23
 3 Beim Transport oder der Weitergabe von Personendaten ist sicherzustellen, dass
 
 diese nicht unbefugt gelesen, kopiert, verändert oder gelöscht werden können.
@@ -414,6 +420,26 @@ Daten, die nicht mehr benötigt werden, müssen gelöscht werden, sofern sie nic
 das Bundesarchiv abzuliefern sind.
 Das Departement regelt Art und Dauer der Aufbewahrung bis zur Löschung oder
 Ablieferung an das Bundesarchiv.
+20
+
+21
+22
+23
+
+6
+
+Bis 1. Juli 1993 Richtlinien vom 16. März 1981 für die Bearbeitung von Personendaten
+in der Bundesverwaltung, BBl 1981 I 413, danach Bundesgesetz vom 19. Juni 1992 über
+den Datenschutz (SR 235.1).
+SR 172.021
+Fassung des zweiten Satzes gemäss Anhang Ziff. II 2 der Bundesinformatikverordnung
+vom 23. Febr. 2000, in Kraft seit 1. April 2000 (SR 172.010.58).
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+2880).
+
+AUPER-Verordnung
+
+142.315
 
 5. Abschnitt: Statistik und Planung
 Art. 14
@@ -422,51 +448,43 @@ Grundsatz
 
 1 Die Bearbeitung von im AUPER erfassten Personendaten zu statistischen oder Pla-
 
-nungszwecken richtet sich nach den Bestimmungen über den Datenschutz26.
-
-24
-25
-26
-
-6
-
-Fassung des zweiten Satzes gemäss Anhang Ziff. II 2 der Bundesinformatikverordnung
-vom 23. Febr. 2000, in Kraft seit 1. April 2000 (SR 172.010.58).
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994
-2880).
-Bis 1. Juli 1993 Richtlinien vom 16. März 1981 für die Bearbeitung von Personendaten
-in der Bundesverwaltung, BBl 1981 I 413, danach Bundesgesetz vom 19. Juni 1992 über
-den Datenschutz (SR 235.1).
-
-AUPER-Verordnung
-
-142.315
-
+nungszwecken richtet sich nach den Bestimmungen über den Datenschutz24.
 2 Für interne Geschäftskontrollen und -planung dürfen nicht anonymisierte Perso-
 
 nendaten bearbeitet werden. Diese sind nach dem Gebrauch zu vernichten.
 3 Daten, die zu statistischen Zwecken benötigt und veröffentlicht werden, müssen in
 
 einer Weise bearbeitet werden, dass keine Rückschlüsse auf die betreffenden Personen möglich sind.
-Art. 15 27
+Art. 15 25
 
 6. Abschnitt: Schlussbestimmungen
-Art. 16 - 17 28
-Art. 1829
+Art. 16 - 17 26
+Art. 1827
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 1993 in Kraft und gilt bis zum 31. Dezember
-2000.
+1 Diese Verordnung tritt am 1. Januar 1993 in Kraft und gilt bis zum 31. Dezember
 
+2000.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2003 verlän-
+
+gert.28
+
+24
+
+25
+26
 27
 28
-29
 
+Bis 1. Juli 1993 Richtlinien vom 16. März 1981 für die Bearbeitung von Personendaten
+in der Bundesverwaltung, BBl 1981 I 413, danach Bundesgesetz vom 19. Juni 1992 über
+den Datenschutz (SR 235.1).
 Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
 Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
 Fassung gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft seit 1. Okt.
 1999 (SR 142.314).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2937).
 
 7
 
@@ -474,27 +492,24 @@ Fassung gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft seit 1
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Anhang 130
+Anhang 129
 
 Zeichenerklärung
-Zugriffsstufen
+Zugriffstufen
 A:
 
-Abfragen, sichten
+abfragen
 
 B:
 
-Bearbeiten
+bearbeiten
 
-Leer:
+leer:
 
 kein Zugriff
 
 Organisationseinheiten:
-BAP:
-
-Bundesamt für Polizeiwesen
-
+Bundesamt für Justiz:
 –I
 
 Systemadministrator
@@ -505,16 +520,21 @@ Registratur
 
 – III
 
-Auslandschweizerfürsorge
+Internationale Rechtshilfe, Auslieferung
 
 – IV
 
-Erkennungsdienst, Strafregister, Interpol und Zentralstellendienste
+Auslandschweizerfürsorge
 
-–V
+Bundesamt für Polizei:
+–I
 
-Internationale Rechtshilfe, Auslieferung, Ausweisschriften und
-Nachforschungen sowie Fahndungen/RIPOL
+Erkennungsdienst, Interpol, Bundeskriminalpolizei
+
+– II
+
+Ausweisschriften/Nachforschungen und Dossierverwaltung sowie
+Fahndungen/RIPOL
 
 BFA (BR)
 
@@ -524,21 +544,17 @@ BD
 
 Beschwerdedienst EJPD
 
-30
+29
 
 8
 
-Fassung gemäss Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999, in Kraft seit 1. Okt.
-1999 (SR 142.314).
+Fassung gemäss Ziff. II der V vom 4. Dez. 2000 (AS 2000 2937).
 
 142.315
 
 AUPER-Verordnung
 
 AUPER Datenfelder
-
-Bundesamt für Polizeiwesen
-*
 
 Art. 6
 Name, Vorname
@@ -551,7 +567,8 @@ Geschlecht
 Geb. Datum und Ort, Todesdatum
 Zivilstand
 Name und Vorname der Eltern
-Schweiz. Staatsangehörigkeit des Ehegatten und der Mutter oder des Vaters
+Schweiz. Staatsangehörigkeit des Ehegatten
+und der Mutter oder des Vaters
 Art und Dauer der Aufenthaltsbewilligung
 Staatsangehörigkeit
 Heimatort
@@ -568,10 +585,16 @@ Ersuchen der Stellen/Behörden
 Übermittlungsstelle
 Heimschaffungskanton
 Dauer der Unterstützungszusage
-Gewährte Unterstützungen und
-Rückzahlungen
-Sperrung von Fürsorgeleistungen und
-Aufhebungen
+Gewährte Unterstützungen und Rückzahlungen
+Sperrung von Fürsorgeleistungen und Aufhebungen
+Art. 7 Bst. c
+Aktueller Stand der einzelnen Geschäfte
+Getroffene Anordnungen/Massnahmen
+
+Bundesamt für Justiz
+
+Bundesamt
+für Polizei
 
 Beteiligte
 Behörden
@@ -584,12 +607,14 @@ III
 
 IV
 
-V
+I
+
+II
 
 BD
 
-BFA/
-BR
+BFA
+/BR
 
 B
 B
@@ -613,6 +638,17 @@ B
 B
 B
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 B
 B
 
@@ -634,12 +670,6 @@ B
 B
 
 A
-
-A
-A
-A
-A
-A
 A
 A
 A
@@ -653,84 +683,14 @@ A
 A
 A
 A
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-B
-
-A
-B
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-
-B
-B
-
-A
-A
-A
 A
 A
 A
 
 A
-B
-B
-A
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
 A
 A
 A
-A
-A
-A
-B
 A
 A
 A
@@ -742,31 +702,25 @@ B
 B
 B
 B
+
+B
+A
 B
 B
 B
 B
+B
 
+B
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
+B
+B
+B
+B
 B
 
 A
-
-B
-
 A
-
 A
 A
 A
@@ -783,18 +737,101 @@ A
 A
 A
 A
+A
+A
+A
+A
+
+A
+A
+A
+
+B
+A
+B
+B
+A
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+A
+A
+A
+A
+A
+A
+B
+A
+A
+A
+A
+
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+B
+B
 
 9
 
 142.315
 
-Bürgerrecht. Niederlassung und Aufenthalt
-
 AUPER Datenfelder
 
-Bundesamt für Polizeiwesen
-*
+Bürgerrecht. Niederlassung und Aufenthalt
 
+Bundesamt für Justiz
 I
 
 II
@@ -803,13 +840,27 @@ III
 
 IV
 
+Bundesamt
+für Polizei
+
 Beteiligte
 Behörden
-V
 
-Art. 7 Bst. c
-Aktueller Stand der einzelnen Geschäfte
-Getroffene Anordnungen/Massnahmen
+I
+
+BD
+
+BFA
+/BR
+
+A
+A
+
+B
+B
+
+II
+
 Name und Adresse von Beteiligten
 Erledigungskontrolle
 Art. 7 Bst. d
@@ -821,8 +872,49 @@ Erledigungskontrolle
 Fristenkontrolle
 Vollzugsdaten
 Fahndungsregionen
-Um Rechtshilfe ersuchende Behörden
-und Beteiligte
+Um Rechtshilfe ersuchende Behörden und
+Beteiligte
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+A
+A
+A
+A
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 Art. 7 Bst. e
 Aktueller Stand der einzelnen Geschäfte
 Getroffene Anordnungen/Massnahmen
@@ -831,42 +923,39 @@ Erledigungskontrolle
 Geschäftsbehandlungs-Priorität
 Kostenvorschuss und Verfahrenskosten
 Solltermine für die Geschäftserledigung
+Art. 7 Bst. f
+Aktueller Stand der einzelnen Geschäfte
+Getroffene Anordnungen/Massnahmen
+Name und Adresse von Beteiligten
+Personalien von Zeugen
+Erledigungskontrolle
+Fristenkontrolle
+Vollzugsdaten
+Fahndungsregionen
+Um Rechtshilfe ersuchende Behörden und
+Beteiligte
 
 10
 
-BD
+B
+B
+B
+B
+B
+B
+B
 
-BFA/
-BR
-
+B
+B
+B
+B
 A
 A
 A
 A
-
-B
-B
-B
 B
 
 B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-
 B
 B
 B
@@ -884,31 +973,16 @@ A
 A
 A
 A
-
-B
-
-B
-
-B
-
 A
-
-B
-B
-B
-B
-B
-B
-B
 
 AUPER-Verordnung
 
 142.315
 
-Anhang 231
+Anhang 230
 (Art. 10 Abs. 4)
 
-31
+30
 
 Aufgehoben durch Anhang 3 der Asylverordnung 3 vom 11. Aug. 1999 (SR 142.314).
 
