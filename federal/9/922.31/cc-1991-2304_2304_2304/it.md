@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordinanza del 30 settembre 1991 sulle bandite federali (OBAF)"
 short: "OBAF"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20030101-it-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20030501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20030501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle bandite federali
 922.31
 
 (OBAF)1
-del 30 settembre 1991 (Stato 24 dicembre 2002)
+del 30 settembre 1991 (Stato 29 aprile 2003)
 
 Il Consiglio federale svizzero,
 visti l’articolo 11 della legge federale del 20 giugno 19862 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia);
@@ -29,9 +29,9 @@ Art. 1
 
 Scopo
 
-Le bandite federali servono alla protezione ed alla conservazione di specie rare e minacciate di mammiferi e di uccelli selvatici, nonché dei loro biotopi; servono inoltre
-alla conservazione di effettivi sani, in numero adeguato alle circostanze locali, di
-specie cacciabili.
+Le bandite federali servono alla protezione ed alla conservazione di specie rare e
+minacciate di mammiferi e di uccelli selvatici, nonché dei loro biotopi; servono
+inoltre alla conservazione di effettivi sani, in numero adeguato alle circostanze locali, di specie cacciabili.
 Art. 2
 
 Designazione
@@ -73,15 +73,18 @@ RS 451
 
 Caccia
 
-3 L’inventario (Appendice 2), parte integrante della presente ordinanza, non è pubblicato nella Raccolta ufficiale delle leggi federali (RU), bensì come tiratura a parte
-(art. 4 della L del 21 mar. 19864 sulle pubblicazioni ufficiali).
+3 L’inventario (Appendice 2), parte integrante della presente ordinanza, non è
+pubblicato nella Raccolta ufficiale delle leggi federali (RU), bensì come tiratura a
+parte (art. 4 della L del 21 mar. 19864 sulle pubblicazioni ufficiali).
 
 Art. 3
 
 Modificazione
 
 D’intesa con i Cantoni, il Dipartimento federale dell’ambiente, dei trasporti,
-dell’energia e delle comunicazioni (Dipartimento)5 ha facoltà di arrecare lievi modificazioni sia ai limiti perimetrici sia alle altre disposizioni dell’inventario conformemente all’articolo 2 capoverso 2.
+dell’energia e delle comunicazioni (Dipartimento)5 ha facoltà di arrecare lievi
+modificazioni sia ai limiti perimetrici sia alle altre disposizioni dell’inventario
+conformemente all’articolo 2 capoverso 2.
 Art. 4
 
 Provvedimenti particolari nel caso di soppressione o
@@ -112,15 +115,15 @@ gli animali non vanno disturbati, braccati o adescati fuori della bandita;
 
 c.
 
-in foresta i cani vanno condotti al guinzaglio; sono salve le disposizioni speciali di cui agli articoli 2 capoverso 2 e 9;
+in foresta i cani vanno condotti al guinzaglio; sono salve le disposizioni
+speciali di cui agli articoli 2 capoverso 2 e 9;
 
 d.
 
-è vietato portar seco, conservare o adoperare armi e trappole. I Cantoni possono consentire eccezioni per persone che abitano all’interno della bandita e
-per zone parzialmente protette. Le persone legittimate alla caccia o i militari
-hanno il diritto, rispettivamente nei periodi venatorio o di servizio (servizio,
-tiro e ispezione obbligatori), di traversare la bandita con armi scariche. I
-guardiacaccia sono legittimati ad adoperare armi e trappole;
+è vietato portar seco, conservare o adoperare armi e trappole. I Cantoni
+possono consentire eccezioni per persone che abitano all’interno della bandita e per zone parzialmente protette. Le persone legittimate alla caccia o i
+militari hanno il diritto, rispettivamente nei periodi venatorio o di servizio
+(servizio, tiro e ispezione obbligatori), di traversare la bandita con armi scariche. I guardiacaccia sono legittimati ad adoperare armi e trappole;
 
 e.
 
@@ -133,7 +136,8 @@ può vietare l’entrata nella bandita di deltaplani e parapendii;
 
 g.
 
-è vietata l’attività sciatoria fuori delle strade, delle piste e degli itinerari segnalati;
+è vietata l’attività sciatoria fuori delle strade, delle piste e degli itinerari
+segnalati;
 
 RS 170.512
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
@@ -147,13 +151,16 @@ h.
 
 è vietato circolare su strade alpestri e forestali nonché impiegare veicoli fuori
 delle strade e dei percorsi agricoli o forestali, fatta eccezione per il loro uso
-da parte dei guardiacaccia oppure per lavori agricoli o selvocolturali. I Cantoni possono accordare altre eccezioni;
+da parte dei guardiacaccia oppure per lavori agricoli o selvocolturali. I
+Cantoni possono accordare altre eccezioni;
 
 i.
 
 sono vietati gli esercizi militari con munizioni di guerra o d’esercizio. È fatto
-salvo l’uso, contrattualmente regolato, di balipedi e d’impianti militari speciali. Sono eccettuati dal divieto il servizio di guardia delle truppe, con armi
-cariche, nonché il porto d’armi per compiti di controllo del corpo delle guardie delle fortificazioni e del corpo delle guardie di frontiera.
+salvo l’uso, contrattualmente regolato, di balipedi e d’impianti militari
+speciali. Sono eccettuati dal divieto il servizio di guardia delle truppe, con
+armi cariche, nonché il porto d’armi per compiti di controllo del corpo delle
+guardie delle fortificazioni e del corpo delle guardie di frontiera.
 
 2 Le competizioni sportive o altre manifestazioni collettive sono ammesse soltanto se
 
@@ -167,8 +174,9 @@ Protezione dei biotopi
 
 1 Nell’adempimento dei loro compiti Confederazione e Cantoni provvedono affinché
 
-gli scopi protettivi delle bandite non siano compromessi da sfruttamenti ad essi contrari. Se, nel singolo caso, vi sono altri interessi, si deciderà soppesando gli interessi
-in presenza.
+gli scopi protettivi delle bandite non siano compromessi da sfruttamenti ad essi
+contrari. Se, nel singolo caso, vi sono altri interessi, si deciderà soppesando gli
+interessi in presenza.
 1bis Se sono competenti per l’esecuzione autorità federali diverse dall’Ufficio fede-
 
 rale dell’ambiente, delle foreste e del paesaggio (Ufficio federale), la collaborazione
@@ -176,9 +184,9 @@ di quest’ultimo è retta dagli articoli 62a e 62b della legge federale del 21 
 19976 sull’organizzazione del Governo e dell’Amministrazione.7
 2 Nell’allestimento dei piani direttori e d’utilizzazione si terrà conto delle esigenze
 delle bandite.
-3 Nelle bandite va rivolta particolare attenzione alla conservazione dei biotopi a te-
+3 Nelle bandite va rivolta particolare attenzione alla conservazione dei biotopi a
 
-nore dell’articolo 18 capoverso 1bis LPNP, segnatamente come spazi vitali dei
+tenore dell’articolo 18 capoverso 1bis LPNP, segnatamente come spazi vitali dei
 mammiferi e degli uccelli selvatici indigeni e migratori. I Cantoni provvedono in
 particolare affinché tali biotopi:
 a.
@@ -197,7 +205,9 @@ dispongano di un’offerta di pastura sufficiente per la selvaggina.
 
 protezione delle specie nel senso dell’articolo 2 capoverso 2 della presente ordinanza
 e degli articoli 18 e seguenti LPNP.
-5 La promozione di provvedimenti intesi alla protezione dei biotopi è retta dagli articoli 18 e seguenti LPNP.
+5 La promozione di provvedimenti intesi alla protezione dei biotopi è retta dagli
+
+articoli 18 e seguenti LPNP.
 
 6
 7
@@ -221,7 +231,6 @@ Segnaletica e informazione
 una patente di caccia.
 2 Essi provvedono a segnalare in loco le bandite.
 3 Alle entrate principali delle bandite e nel caso di biotopi particolarmente degni di
-
 protezione, all’interno di tali zone, si debbono collocare cartelli che forniscano indicazioni in merito alla zona protetta, allo scopo protettivo ed ai principali provvedimenti protettivi.
 
 Sezione 3: Prevenzione dei danni arrecati dalla selvaggina
@@ -234,7 +243,6 @@ rabili. Il ringiovanimento naturale delle foreste dev’essere assicurato.
 tente, adottare in ogni tempo provvedimenti contro determinati animali cacciabili che
 causino danni notevoli.
 3 Nelle bandite non si possono insediare o gestire depositi permanenti di foraggio e
-
 di sale per la selvaggina. Sono eccettuati i depositi di foraggio intesi a prevenire
 l’esodo di cinghiali.
 4 Per il resto sono valide le disposizioni cantonali sulla prevenzione di danni arrecati
@@ -272,9 +280,10 @@ Bandite federali
 3 Prima di prendere provvedimenti di regolazione nelle zone integralmente protette
 
 dev’essere chiesto il parere dell’Ufficio federale8.
-4 Per le zone parzialmente protette i Cantoni allestiscono piani d’abbattimento con-
+4 Per
 
-cernenti le singole specie di selvaggina e li comunicano all’Ufficio federale. Se le
+le zone parzialmente protette i Cantoni allestiscono piani d’abbattimento
+concernenti le singole specie di selvaggina e li comunicano all’Ufficio federale. Se le
 bandite di Cantoni diversi sono confinanti, i piani anzidetti vanno concordati reciprocamente.
 5 Nella regolazione degli effettivi è proibito l’impiego di cani, sempre che non si
 
@@ -321,11 +330,13 @@ esecuzione dei compiti di polizia della caccia secondo la legge sulla caccia;
 
 b.
 
-censimento e sorveglianza delle popolazioni d’animali selvatici nelle bandite;
+censimento e sorveglianza delle popolazioni d’animali selvatici nelle
+bandite;
 
 c.
 
-partecipazione alla pianificazione, cura e manutenzione di particolari biotopi;
+partecipazione alla pianificazione, cura e manutenzione di particolari
+biotopi;
 
 d.
 
@@ -347,8 +358,9 @@ informazione e sorveglianza dei visitatori delle bandite;
 
 f.
 
-partecipazione alla pianificazione di provvedimenti preventivi dei danni causati dalla selvaggina e alla regolazione degli effettivi d’ungulati, come pure
-esecuzione di queste misure;
+partecipazione alla pianificazione di provvedimenti preventivi dei danni
+causati dalla selvaggina e alla regolazione degli effettivi d’ungulati, come
+pure esecuzione di queste misure;
 
 g.
 
@@ -356,8 +368,9 @@ organizzazione ed esecuzione della ricerca di animali feriti nelle bandite;
 
 h.
 
-contatti, informazione e collaborazione con rappresentanti dei Comuni, dell’agricoltura e della selvicoltura, nonché della protezione della natura e del
-paesaggio e della caccia;
+contatti, informazione e collaborazione con rappresentanti dei Comuni,
+dell’agricoltura e della selvicoltura, nonché della protezione della natura e
+del paesaggio e della caccia;
 
 i.
 
@@ -368,7 +381,8 @@ le bandite;
 k.
 
 contatti con i servizi regionali di coordinamento e con i comandi delle piazze
-di tiro circa l’occupazione delle piazze d’armi e di tiro, in quanto le loro attività tocchino le bandite, e consulenza a comandanti di truppe in loco;
+di tiro circa l’occupazione delle piazze d’armi e di tiro, in quanto le loro
+attività tocchino le bandite, e consulenza a comandanti di truppe in loco;
 
 l.
 
@@ -428,7 +442,7 @@ menti seguenti mediante sussidi del 30–50 per cento secondo la capacità finan
 dei Cantoni:
 a.
 
-formazione di base ed equipaggiamento nonchè rinforzo temporaneo oppure
+formazione di base ed equipaggiamento nonché rinforzo temporaneo oppure
 personale ausiliario per i compiti di sorveglianza;
 
 b.
@@ -443,10 +457,9 @@ Art. 15
 
 Danni arrecati dalla selvaggina
 
-1 La Confederazione risarcisce ai Cantoni, secondo la loro capacità finanziaria, il 30–
+1 La Confederazione risarcisce ai Cantoni, secondo la loro capacità finanziaria, il
 
-50 per cento dei costi per danni arrecati dalla selvaggina in una bandita o all’interno
-di un perimetro designato secondo l’articolo 2 capoverso 2 lettera d.
+30–50 per cento dei costi per danni arrecati dalla selvaggina in una bandita o all’interno di un perimetro designato secondo l’articolo 2 capoverso 2 lettera d.
 2 La Confederazione può assumersi il 30–50 per cento dei costi per provvedimenti
 
 preventivi dei danni arrecati dalla selvaggina.
@@ -557,4 +570,4 @@ Inventario federale delle bandite10
 
 Questo inventario e le sue modificazioni, editi in forma di tiratura speciale, non sono
 pubblicati nella RU, né nella RS. Possono essere ottenuti presso l’UFCL, Distribuzione
-pubblicazioni, 3003 Berna (vedi RU 1994 1902, 2000 2119, 2002 4340 4341).
+pubblicazioni, 3003 Berna (vedi RU 1994 1902, 2000 2119, 2002 4340 4341, 2003 863).
