@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,14 @@ de l’impôt fédéral direct
 642.118.2
 
 (Ordonnance sur l’imposition à la source, OIS)
-du 19 octobre 1993 (Etat le 24 avril 2001)
+du 19 octobre 1993 (Etat le 4 septembre 2001)
 
 Le Département fédéral des finances,
-vu les articles 88, 4e alinéa, 90, 2e alinéa, 92, 5e alinéa, 100, 3e alinéa, et 161, 1er
-alinéa, de la loi fédérale du 14 décembre 19901 sur l’impôt fédéral direct (LIFD);
-vu l’article premier, lettre b, de l’ordonnance du 18 décembre 19912 sur la délégation d’attributions au Département des finances en matière d’impôt fédéral direct,
+vu les art. 88, al. 4, 90, al. 2, 92, al. 5, 100, al. 3, et 161, al. 1,
+de la loi fédérale du 14 décembre 19901 sur l’impôt fédéral direct (LIFD);
+vu l’art. 1, let. b, de l’ordonnance du 18 décembre 19912
+sur la délégation d’attributions au Département des finances en matière
+d’impôt fédéral direct,
 arrête:
 
 Section 1:
@@ -41,12 +43,12 @@ les personnes seules;
 b.
 
 les personnes mariées et les contribuables traités de la même manière selon
-l’article 214, 2e alinéa, LIFD;
+l’art. 214, al. 2, LIFD;
 
 c.
 
-les époux exerçant tous deux une activité lucrative principale en Suisse (art.
-86, 2e al., LIFD);
+les époux exerçant tous deux une activité lucrative principale en Suisse
+(art. 86, al. 2, LIFD);
 
 d.
 
@@ -55,9 +57,9 @@ les contribuables exerçant une activité accessoire.
 2 Est déterminante pour la retenue d’impôt la situation au moment du paiement, du
 
 virement, de l’inscription au crédit ou de l’imputation de la prestation imposable.
-3 L’Administration fédérale des contributions établit les barèmes prévus au 1er alinéa
+3 L’Administration fédérale des contributions établit les barèmes prévus à l’al. cor-
 
-correspondant aux barèmes et aux déductions applicables pour la taxation annuelle
+respondant aux barèmes et aux déductions applicables pour la taxation annuelle
 (art. 212 à 214 LIFD). Pour déterminer le taux, les revenus périodiques réguliers
 sont convertis sur une année.
 4 ...3
@@ -68,7 +70,7 @@ RS 642.11
 2
 RS 642.118
 3
-Abrogé par le ch. I de l'O du DFF du 23 mars 2001 (RO 2001 1055).
+Abrogé par le ch. I de l’O du DFF du 23 mars 2001 (RO 2001 1055).
 
 1
 
@@ -89,36 +91,35 @@ la structure et l’étendue des barèmes ainsi que leur intégration dans les b
 b.
 
 le montant des déductions forfaitaires dont il doit être tenu compte dans les
-barèmes (art. 86, 1er al., LIFD);
+barèmes (art. 86, al. 1, LIFD);
 
 c.
 
-la fixation du revenu global pour les époux (art. 86, 2e al., LIFD);
+la fixation du revenu global pour les époux (art. 86, al. 2, LIFD);
 
 d.
 
 le procédé pour le 13e mois de salaire, les gratifications, le revenu d’une activité à temps partiel ou accessoire, le travail à domicile, etc., situations dans
 lesquelles des taux proportionnels peuvent être appliqués en dérogation à
-l’article premier, 3e alinéa;
+l’art. 1, al. 3;
 
 e.
 
 l’octroi individuel de déductions qui ne sont pas contenues dans le barème,
-mais prévues à l’article 33 LIFD pour les cas sans procédure de taxation ordinaire ultérieure (art. 4, 1er al.).
+mais prévues à l’art. 33 LIFD pour les cas sans procédure de taxation ordinaire ultérieure (art. 4, al. 1).
 
 Art. 3
 
 Revenus acquis en compensation
 
-1 Sont soumis à l’impôt à la source selon l’article 84, 2e alinéa, LIFD, tous les reve-
+1 Sont soumis à l’impôt à la source selon l’art. 84, al. 2, LIFD, tous les revenus ac-
 
-nus acquis en compensation du revenu de l’activité lucrative résultant du rapport de
-travail, ainsi que ceux provenant de l’assurance-maladie, de l’assurance-accidents,
-de l’assurance-invalidité et de l’assurance-chômage. En font partie notamment les
-allocations journalières, les indemnités, les rentes partielles et les prestations en capital en tenant lieu.
+quis en compensation du revenu de l’activité lucrative résultant du rapport de travail, ainsi que ceux provenant de l’assurance-maladie, de l’assurance-accidents, de
+l’assurance-invalidité et de l’assurance-chômage. En font partie notamment les allocations journalières, les indemnités, les rentes partielles et les prestations en capital
+en tenant lieu.
 2 Sont ainsi imposés à la source sur la base du barème correspondant en vertu de
-l’article premier, 1er alinéa:
 
+l’art. 1, al. 1:
 a.
 
 les indemnités en capital remplaçant des prestations périodiques, compte tenu des revenus de l’activité lucrative, au taux qui serait applicable si une
@@ -130,29 +131,30 @@ les allocations journalières et les autres revenus acquis en compensation vers�
 
 c.
 
-les allocations journalières et les autres revenus acquis en compensation versés directement par l’assureur à l’assuré, sous réserve du 3e alinéa.
+les allocations journalières et les autres revenus acquis en compensation versés directement par l’assureur à l’assuré, sous réserve de l’al. 3.
 
 3 Les allocations journalières et les autres revenus acquis en compensation qui sont
 
 versés par l’assureur et ne sont pas calculés sur la base du salaire assuré ou qui peuvent être attribués en supplément d’un éventuel revenu de l’activité lucrative sont
-imposés à la source au taux établi selon le chiffre 1 de l’appendice.
+imposés à la source au taux établi selon le ch. 1 de l’appendice.
 Art. 4
 
 Taxation ordinaire ultérieure
 
 1 Si le revenu brut soumis à l’impôt à la source excède par année civile le montant
 
-figurant au chiffre 2 de l’appendice, une taxation ordinaire selon l’article 90, 2e alinéa, LIFD est faite ultérieurement pour cette année et les années suivantes jusqu’à la
+figurant au ch. 2 de l’appendice, une taxation ordinaire selon l’art. 90, al. 2, LIFD
+est faite ultérieurement pour cette année et les années suivantes jusqu’à la fin de
 2
 
 Imposition à la source
 
 642.118.2
 
-fin de l’assujettissement à l’impôt à la source, avec imputation sans intérêt des impôts perçus à la source. Cette règle reste applicable même lorsque la limite précitée
-n’est plus atteinte temporairement ou durablement.
+l’assujettissement à l’impôt à la source, avec imputation sans intérêt des impôts perçus à la source. Cette règle reste applicable même lorsque la limite précitée n’est
+plus atteinte temporairement ou durablement.
 2 La taxation ordinaire ultérieure est réglée selon le système d’imposition en vigueur
-dans le canton de domicile. L’article 218 LIFD n’est pas applicable à la taxation ordinaire ultérieure.
+dans le canton de domicile. L’art. 218 LIFD n’est pas applicable à la taxation ordinaire ultérieure.
 
 Art. 54
 
@@ -190,18 +192,18 @@ Art. 7
 
 Artistes, sportifs et conférenciers
 
-1 Les recettes journalières (art. 92, 2e et 3e al., LIFD) sont égales aux revenus bruts,
+1 Les recettes journalières (art. 92, al. 2 et 3, LIFD) sont égales aux revenus bruts,
 
 déduction faite des frais d’acquisition du revenu directement liés à la manifestation
-(3e al.), divisés par le nombre de jours de représentations et de répétitions.
+(al. 3), divisés par le nombre de jours de représentations et de répétitions.
 2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer
 
 le taux de l’impôt si la part de chaque membre n’est pas connue ou difficile à déterminer.
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis le 1er
-janv. 2001 (RO 2001 1055).
+Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis
+le 1er janv. 2001 (RO 2001 1055).
 
 3
 
@@ -209,9 +211,8 @@ janv. 2001 (RO 2001 1055).
 
 Impôts
 
-3 Pour
+3 Pour la déduction des frais d’acquisition du revenu, un montant forfaitaire de
 
-la déduction des frais d’acquisition du revenu, un montant forfaitaire de
 20 pour cent des revenus bruts est admis. La justification de frais plus élevés demeure réservée.
 4 Les prestations en nature sont généralement évaluées selon les normes en vigueur
 
@@ -221,34 +222,34 @@ Art. 8
 Administrateurs
 
 Les revenus imposables sont les revenus bruts, y compris toutes les allocations et revenus accessoires. En font également partie les indemnités qui ne sont pas versées
-directement au contribuable, mais qui reviennent à des tiers (art. 5, 2e al., LIFD).
+directement au contribuable, mais qui reviennent à des tiers (art. 5, al. 2, LIFD).
 Art. 9
 
 Créanciers hypothécaires
 
 Les revenus imposables sont les revenus bruts. En font également partie les intérêts
 qui ne sont pas versés directement au contribuable, mais qui reviennent à des tiers
-(art. 5, 2e al., LIFD).
+(art. 5, al. 2, LIFD).
 Art. 10
 
 Bénéficiaires de rentes domiciliés à l’étranger
 
-1 Selon les articles 95 et 96 LIFD, les rentes sont soumises à l’impôt à la source sous
+1 Selon les art. 95 et 96 LIFD, les rentes sont soumises à l’impôt à la source sous ré-
 
-réserve des dispositions contraires des conventions de double imposition.
+serve des dispositions contraires des conventions de double imposition.
 2 Si la retenue à la source n’a pas lieu parce que la compétence d’imposer appartient
-
 à l’autre Etat, le débiteur de la prestation imposable se fera confirmer par écrit que le
 domicile du bénéficiaire est à l’étranger et le vérifiera périodiquement.
+
 Art. 11
 
 Bénéficiaires de prestations en capital domiciliés à l’étranger
 
-1 Nonobstant les règles du droit international, les prestations en capital visées à l’ar-
+1 Nonobstant les règles du droit international, les prestations en capital visées à
 
-ticle 96 LIFD de même que les prestations en capital découlant d’une activité régie
-par le droit public au sens de l’article 95 LIFD sont toujours soumises à l’impôt à la
-source, conformément au chiffre 3 de l’appendice.
+l’art. 96 LIFD de même que les prestations en capital découlant d’une activité régie
+par le droit public au sens de l’art. 95 LIFD sont toujours soumises à l’impôt à la
+source, conformément au ch. 3 de l’appendice.
 2 L’impôt à la source prélevé sera remboursé sans intérêt lorsque le bénéficiaire de la
 prestation en capital:
 
@@ -267,7 +268,7 @@ Art. 12
 Perception minimale
 
 L’impôt à la source n’est pas prélevé lorsque les revenus bruts soumis à l’impôt
-n’atteignent pas les montants fixés au chiffre 4 de l’appendice.
+n’atteignent pas les montants fixés au ch. 4 de l’appendice.
 
 4
 
@@ -280,18 +281,20 @@ Art. 13
 Commission de perception
 
 Pour sa collaboration, le débiteur de la prestation imposable reçoit une commission
-de perception (art. 88, 4e al., et 100, 3e al., LIFD) dont le taux et les modalités sont
-fixés par les cantons, mais qui ne peut toutefois être inférieure à 2 pour cent ni excéder 4 pour cent du montant de l’impôt à la source perçu; son taux peut être échelonné en fonction de la nature et du montant des recettes imposables.
+de perception (art. 88, al. 4, et 100, al. 3, LIFD) dont le taux et les modalités sont
+fixés par les cantons, mais qui ne peut toutefois être inférieure à 2 % ni excéder 4 %
+du montant de l’impôt à la source perçu; son taux peut être échelonné en fonction de
+la nature et du montant des recettes imposables.
 Art. 14
 
 Compétence territoriale
 
-1 Sous réserve du 2e alinéa, le débiteur de la prestation imposable doit prélever l’im-
+1 Sous réserve du al. 2, le débiteur de la prestation imposable doit prélever l’impôt à
 
-pôt à la source conformément aux barèmes et aux instructions en vigueur dans le
-canton où il a son domicile, son siège ou son établissement stable et doit le verser à
-ce même canton. Si l’impôt ne lui revient pas selon l’article 107 LIFD, le canton qui
-l’a encaissé le rétrocède au canton concerné.
+la source conformément aux barèmes et aux instructions en vigueur dans le canton
+où il a son domicile, son siège ou son établissement stable et doit le verser à ce
+même canton. Si l’impôt ne lui revient pas selon l’art. 107 LIFD, le canton qui l’a
+encaissé le rétrocède au canton concerné.
 2 En accord avec les cantons concernés, le débiteur de la prestation imposable peut
 
 dans les cas se rapportant à l’alinéa premier, deuxième phrase, retenir l’impôt à la
@@ -310,7 +313,7 @@ Art. 16
 Restitution
 
 Si le débiteur de la prestation imposable a procédé à une retenue d’impôt trop élevée
-(art. 138, 2e al., LIFD) et a déjà effectué le décompte avec l’autorité fiscale compétente, celle-ci peut restituer le surplus directement au contribuable.
+(art. 138, al. 2, LIFD) et a déjà effectué le décompte avec l’autorité fiscale compétente, celle-ci peut restituer le surplus directement au contribuable.
 Art. 17
 
 Décompte entre la Confédération et les cantons
@@ -319,8 +322,9 @@ Décompte entre la Confédération et les cantons
 
 nécessite des travaux disproportionnés, le décompte se fait sur une base forfaitaire.
 2 L’Administration fédérale des contributions fixe cette part forfaitaire d’entente
+
 avec le canton et sur la base de critères de calcul uniformes.
-3 Conformément à l’article 196 LIFD, les cantons ont jusqu’à la fin du mois suivant
+3 Conformément à l’art. 196 LIFD, les cantons ont jusqu’à la fin du mois suivant
 pour verser à la Confédération la part qui lui revient des montants qu’ils ont encaissés dans le courant d’un mois.
 
 5
@@ -334,7 +338,9 @@ Art. 18
 
 Dispositions d’exécution
 
-Se fondant sur l’article 102, 2e alinéa, LIFD, l’Administration fédérale des contributions arrête les prescriptions nécessaires au prélèvement à la source correct et uniforme de l’impôt fédéral direct et fixe la procédure de la taxation ordinaire ultérieure. Elle définit, en collaboration avec les cantons, les formules qui seront utilisées à cet effet et les délais à respecter.
+Se fondant sur l’art. 102, al. 2, LIFD, l’Administration fédérale des contributions arrête les prescriptions nécessaires au prélèvement à la source correct et uniforme de
+l’impôt fédéral direct et fixe la procédure de la taxation ordinaire ultérieure. Elle définit, en collaboration avec les cantons, les formules qui seront utilisées à cet effet et
+les délais à respecter.
 Art. 19
 
 Entrée en vigueur
@@ -351,66 +357,54 @@ Appendice5
 
 1.
 
-L’impôt à la source sur les revenus acquis en compensation selon l’article 3,
-3e alinéa, OIS, est égal à 1 pour cent des prestations brutes.
+L’impôt à la source sur les revenus acquis en compensation selon l’art. 3,
+al. 3, OIS, est égal à 1 pour cent des prestations brutes.
 
 2.
 
-La taxation ordinaire ultérieure a lieu conformément à l’article 4, 1er alinéa,
-OIS, lorsque le revenu brut dépasse 120 000 francs au cours d’une année civile.
+La taxation ordinaire ultérieure a lieu conformément à l’art. 4, al. 1, OIS,
+lorsque le revenu brut dépasse 120 000 francs au cours d’une année civile.
 
 3.
 
-L’impôt à la source sur le montant brut des prestations en capital selon l’article 11, 1er alinéa, OIS, est calculé selon le barème suivant compte tenu des
-articles 36, 38 et 204 LIFD:
+L’impôt à la source sur le montant brut des prestations en capital selon
+l’art. 11, al. 1, OIS, est calculé selon le barème suivant compte tenu des
+art. 36, 38 et 204 LIFD:
 – sur les premiers
-
-25 000 francs
-
-0,00 %;
-
+– sur les
+– sur les
+– sur les
+– sur les
 – sur les
 
-25 000 francs suivants
+25 000 Franken
+25 000 Franken
+25 000 Franken
+25 000 Franken
+25 000 Franken
+600 000 Franken
 
-0,15 %;
+0,00 %
+0,25 %
+0,75 %
+1,20 %
+2,15 %
+2,60 %.
 
-– sur les
-
-25 000 francs suivants
-
-0,45 %;
-
-– sur les
-
-25 000 francs suivants
-
-0,75 %;
-
-– sur les
-
-25 000 francs suivants
-
-1,15 %;
-
-– sur les
-
-700 000 francs suivants
-
-2,08 %.
-
-L’impôt à la source sur les prestations en capital supérieures à 825 000
-francs s’élève uniformément à 1,84 pour cent du montant brut.
+L’impôt à la source sur les prestations en capital supérieures à 725 000
+francs s’élève uniformément à 2,30 % du montant brut.
 4.
 
 5
 
-L’impôt à la source n’est pas prélevé conformément à l’article 12 OIS, lorsque les revenus bruts imposables sont inférieurs à:
+L’impôt à la source n’est pas prélevé conformément à l’art. 12 OIS, lorsque
+les revenus bruts imposables sont inférieurs à:
 – pour les artistes, sportifs et
 conférenciers (art. 92 LIFD)
 
-300 fr. au total par débiteur
-de la prestation imposable;
+300 fr.
+au total par débiteur de la
+prestation imposable;
 
 – pour les administrateurs
 (art. 93 LIFD)
@@ -429,8 +423,9 @@ par année civile;
 1000 fr.
 par année civile.
 
-Introduit par le ch. I du l’O du DFF du 2 aoùt 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 1788).
+Introduit par le ch. I du l’O du DFF du 2 aoùt 1994 (RO 1994 1788). Mis à jour selon le
+ch. I de l’O du DFF du 6 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001
+2132).
 
 7
 
