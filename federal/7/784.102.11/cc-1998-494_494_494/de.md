@@ -4,8 +4,8 @@ sr: "784.102.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/494_494_494"
 title: "Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 1997 über Frequenzmanagement und Funkkonzessionen"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20020701-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Frequenzmanagement und Funkkonzessionen
-vom 9. Dezember 1997 (Stand am 30. Juli 2002)
+vom 9. Dezember 1997 (Stand am 1. Juli 2003)
 
 Das Bundesamt für Kommunikation,
 gestützt auf die Artikel 3 Absatz 2, 8 Absatz 2, 11, 22, 25, 33, 36 Absatz 2 und 37
@@ -142,9 +142,7 @@ Feldstärke (Höchstwert)
 
 Funkanlagen mit DECT (Digital European Cordless Telecommunication)Technologie im 1.88–1.9 GHz-Frequenzbereich.
 
-2 Frequenznutzungen nach Artikel 8 Absatz 1 Buchstabe d FKV sind Frequenznut-
-
-zungen mit:7
+2 Frequenznutzungen nach Artikel 8 Absatz 1 Buchstabe d FKV sind Frequenznutzungen mit:7
 
 5
 6
@@ -1029,9 +1027,9 @@ Fassung gemäss Ziff. I der V des BAKOM vom 6. Dez. 2000 (AS 2000 3021).
 Fernmeldeverkehr
 
 2 Sofern die Prüfung im Rahmen eines entsprechenden Ausbildungskurses erfolgt,
-
 können die Ausbildnerinnen und Ausbildner zur Prüfung beigezogen werden. Sie
 können eine Beurteilung der Kandidatin oder des Kandidaten abgeben; bei unterschiedlicher Beurteilung ist ausschliesslich diejenige der Prüfungsinstanz massgeblich.
+
 Art. 2657
 
 Theoretische Prüfung
@@ -1413,5 +1411,6 @@ Nationaler Frequenzzuweisungsplan73
 
 Der nationale Frequenzzuweisungsplan (Anhang) ist in der AS nicht veröffentlicht.
 Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel,
-bezogen werden (siehe AS 2002 2126).
-Von der Eidgenösischen Kommunikationskommission genehmigt am 25. Juni 2002.
+bezogen werden (siehe AS 2003 1826).
+Von der Eidgenössischen Kommunikationskommission genehmigt am 19. Mai 2003 und
+in Kraft seit 1. Juli 2003.

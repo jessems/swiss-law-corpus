@@ -4,8 +4,8 @@ sr: "784.102.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/494_494_494"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 9 dicembre 1997 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione"
 lang: "it"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20020701-it-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20030701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di radiocomunicazione
 
 784.102.11
 
-del 9 dicembre 1997 (Stato 30 luglio 2002)
+del 9 dicembre 1997 (Stato 1° luglio 2003)
 
 L’Ufficio federale delle comunicazioni,
 visti gli articoli 3 capoverso 2, 8 capoverso 2, 11, 22, 25, 33, 36 capoverso 2 e 37
@@ -248,9 +248,9 @@ di radiocomunicazione a bordo di navi, battelli sul Reno
 o aeromobili
 
 1 Chi vuole utilizzare un impianto di radiocomunicazione a bordo di una nave che
-
 sottostà alle disposizioni della Convenzione internazionale del 1° novembre 197411
 per la salvaguardia della vita umana in mare (SOLAS; Safety of Life at Sea) deve essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento internazionale delle radiocomunicazioni del 21 dicembre 195912:
+
 a.
 
 il certificato di 1a classe per elettronici delle radiocomunicazioni;
@@ -305,7 +305,8 @@ uno dei certificati di cui ai capoversi 1 o 2;
 
 b.
 
-il certificato generale di operatore delle radiocomunicazioni del servizio mobile marittimo;
+il certificato generale di operatore delle radiocomunicazioni del servizio
+mobile marittimo;
 
 c.
 
@@ -323,27 +324,29 @@ d.
 
 784.102.11
 
-il certificato limitato per radiotelefonisti del servizio mobile marittimo (valido a bordo di pantili).15
+il certificato limitato per radiotelefonisti del servizio mobile marittimo
+(valido a bordo di panfili).15
 
 4 Chi vuole utilizzare un impianto radiotelefonico a bordo di un battello sul Reno
-
 deve essere titolare di uno dei seguenti certificati di capacità:
+
 a.
 
 uno dei certificati di cui ai capoversi 1, 2 o 3;
 
 b.
 
-il certificato di radiotelefonista OUC rilasciato secondo la Convenzione regionale sulle radiocomunicazioni della navigazione interna16;
+il certificato di radiotelefonista OUC rilasciato secondo la Convenzione
+regionale sulle radiocomunicazioni della navigazione interna16;
 
 c.
 
 il certificato di radiotelefonista rilasciato secondo l’ex Accordo regionale sul
 servizio radiotelefonico renano17.
 
-5 Le condizioni per l’ottenimento dei certificati di capacità di cui ai capoversi 2 let-
+5 Le condizioni per l’ottenimento dei certificati di capacità di cui ai capoversi 2
 
-tere b e c, 3 lettera d e 4 lettera b sono disciplinate nel capitolo 3.18
+lettere b e c, 3 lettera d e 4 lettera b sono disciplinate nel capitolo 3.18
 6 L’Ufficio federale dell’aviazione civile (UFAC) stabilisce quali certificati di capacità sono necessari per l’utilizzazione degli impianti di radiocomunicazioni aeronautiche. Esso è inoltre responsabile del riconoscimento dei certificati di radiocomunicazione aeronautica.
 
 Art. 519
@@ -353,10 +356,12 @@ aeronautiche, marittime o renane20
 
 1 L’utilizzazione di impianti di radiocomunicazione a bordo di navi è disciplinata
 dal Regolamento delle radiocomunicazioni del 21 dicembre 195921.
-2 L’utilizzazione di impianti di radiocomunicazione a bordo di battelli sul Reno è disciplinata dal Regolamento delle radiocomunicazioni, dalla Convenzione regionale
-sulle radiocomunicazioni della navigazione interna22 e dal Manuale sulle radiocomunicazioni della navigazione interna23.
+2 L’utilizzazione di impianti di radiocomunicazione a bordo di battelli sul Reno è
+
+disciplinata dal Regolamento delle radiocomunicazioni, dalla Convenzione regionale sulle radiocomunicazioni della navigazione interna22 e dal Manuale sulle radiocomunicazioni della navigazione interna23.
 3 L’utilizzazione di impianti di radiocomunicazioni aeronautiche è disciplinata dal
-Regolamento delle radiocomunicazioni, dalle prescrizioni dell’Organizzazione dell’aviazione civile internazionale (OACI)24 e dal Manuale d’informazione aeronautica della Svizzera (AIP)25.
+Regolamento delle radiocomunicazioni, dalle prescrizioni dell’Organizzazione
+dell’aviazione civile internazionale (OACI)24 e dal Manuale d’informazione aeronautica della Svizzera (AIP)25.
 
 15
 16
@@ -393,16 +398,18 @@ Telecomunicazioni
 
 Canale di coordinamento
 
-1 Il canale di coordinamento (canale K) serve alla trasmissione di messaggi per co-
+1 Il canale di coordinamento (canale K) serve alla trasmissione di messaggi per
 
-ordinare l’intervento di organizzazioni che prestano soccorso in caso di sinistri o di
-incidenti.
+coordinare l’intervento di organizzazioni che prestano soccorso in caso di sinistri o
+di incidenti.
 2 Una singola organizzazione non può svolgere il proprio traffico di radiocomuni-
 
 cazione interno sul canale K.
-3 Durante le esercitazioni sul canale K bisogna aggiungere ad ogni chiamata il ter-
+3 Durante le esercitazioni
 
-mine «esercitazione» o «controllo del collegamento». Le organizzazioni che nel corso di un’esercitazione disturbano le radiocomunicazioni di un’organizzazione che
+sul canale K bisogna aggiungere ad ogni chiamata il
+termine «esercitazione» o «controllo del collegamento». Le organizzazioni che nel
+corso di un’esercitazione disturbano le radiocomunicazioni di un’organizzazione che
 sta prestando soccorso devono sospendere immediatamente il traffico di radiocomunicazione.
 
 Sezione 3: Concessione per radioamatori
@@ -642,7 +649,8 @@ gli ingegneri SPF, SUP o STS diplomati in elettrotecnica;
 
 b.
 
-gli ingegneri elettrotecnici iscritti nei registri A o B della Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici31;
+gli ingegneri elettrotecnici iscritti nei registri A o B della Fondazione dei
+registri svizzeri degli ingegneri, degli architetti e dei tecnici31;
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3021).
 Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici,
@@ -741,9 +749,9 @@ vuole sostenere l’esame deve annunciarsi per iscritto presso l’Ufficio.
 All’iscrizione devono essere allegate la copia di un documento personale ufficiale e
 una fotografia formato passaporto per i certificati di capacità di cui all’articolo 12
 capoverso 1 lettere a, b, c e d.
-2 La domanda di esonero parziale dagli esami deve essere corredata dei certificati ri-
+2 La domanda di esonero parziale dagli esami deve essere corredata dei certificati
+richiesti.
 
-chiesti.
 Art. 1439
 
 Condizioni di ammissione
@@ -790,7 +798,8 @@ Art. 16
 
 Mezzi ausiliari
 
-I mezzi ausiliari ammessi sono comunicati ai candidati per iscritto prima degli esami. Chi utilizza mezzi ausiliari non ammessi è escluso dall’esame.
+I mezzi ausiliari ammessi sono comunicati ai candidati per iscritto prima degli
+esami. Chi utilizza mezzi ausiliari non ammessi è escluso dall’esame.
 Art. 17
 
 Condizione per superare l’esame
@@ -817,9 +826,9 @@ Art. 2041
 
 Riscossione delle tasse
 
-1 Per ogni esame sono riscosse una tassa di base e una tassa per materia. Le tasse de-
+1 Per ogni esame sono riscosse una tassa di base e una tassa per materia. Le tasse
 
-vono essere versate all’Ufficio al più tardi 8 giorni prima dell’esame.
+devono essere versate all’Ufficio al più tardi 8 giorni prima dell’esame.
 2 I candidati che non si presentano all’esame devono pagare la tassa di base se non
 comunicano per iscritto di ritirarsi al più tardi 8 giorni prima dell’esame.
 3 I candidati esclusi dall’esame o che si ritirano durante lo stesso non hanno diritto
@@ -910,11 +919,14 @@ c.
 dei seguenti sottosistemi GMDSS:
 1. NAVTEX;
 2. radiofaro di localizzazione delle zone di emergenza EPIRBs (Emergency Position Identification Radio Beacons);
-3. trasponditore radar di ricerca e di salvataggio SART (Search and Rescue Transponder);
+3. trasponditore radar di ricerca e di salvataggio SART (Search and
+Rescue Transponder);
 4.51 impianti di radiocomunicazione via satellite.
 
-2 Se l’esame avviene nel quadro di un corso di formazione, gli istruttori possono essere chiamati ad assistere all’esame. Essi hanno la possibilità di esprimere un giudizio sul candidato; in caso di divergenze è determinante soltanto la valutazione degli
-esaminatori.
+2 Se l’esame avviene nel quadro di un corso di formazione, gli istruttori possono
+essere chiamati ad assistere all’esame. Essi hanno la possibilità di esprimere un
+giudizio sul candidato; in caso di divergenze è determinante soltanto la valutazione
+degli esaminatori.
 
 Art. 23
 
@@ -943,7 +955,8 @@ b.
 
 Procedura GMDSS, stabilimento della comunicazione e svolgimento del
 traffico in radiotelefonia (durata 30 minuti):
-1. procedura da seguire in casi di emergenza, di urgenza e di sicurezza secondo le attuali disposizioni e la procedura GMDSS;
+1. procedura da seguire in casi di emergenza, di urgenza e di sicurezza
+secondo le attuali disposizioni e la procedura GMDSS;
 2. operazioni di ricerca e di salvataggio SAR (Search and Rescue);
 3. procedura di chiamata e svolgimento del traffico in radiotelefonia su
 OUC con controller DSC;
@@ -1002,16 +1015,18 @@ di un posto di radiotelefonia a onde ettometriche/corte con DSC;
 
 c.
 
-del sistema GMDSS e dei sottosistemi GMDSS (NAVTEX, radiofaro di localizzazione delle zone di emergenza EPIRBs nonché trasponditore radar di
-ricerca e di salvataggio SART);
+del sistema GMDSS e dei sottosistemi GMDSS (NAVTEX, radiofaro di
+localizzazione delle zone di emergenza EPIRBs nonché trasponditore radar
+di ricerca e di salvataggio SART);
 
 d.
 
 di impianti di radiocomunicazione via satellite.
 
-2 Se l’esame avviene nel quadro di un corso di formazione, gli istruttori possono es-
+2 Se l’esame avviene nel quadro di un corso di formazione, gli istruttori possono
 
-sere chiamati ad assistere all’esame. Essi hanno la possibilità di esprimere un giudizio sul candidato; in caso di divergenze è determinante soltanto la valutazione degli esaminatori.
+essere chiamati ad assistere all’esame. Essi hanno la possibilità di esprimere un giudizio sul candidato; in caso di divergenze è determinante soltanto la valutazione
+degli esaminatori.
 Art. 2661
 
 Esame teorico
@@ -1054,7 +1069,8 @@ b.
 
 Procedura GMDSS, stabilimento della comunicazione e svolgimento del
 traffico (durata 30 minuti):
-1. procedura da seguire in casi di emergenza, di urgenza e di sicurezza secondo le attuali disposizioni e la procedura GMDSS;
+1. procedura da seguire in casi di emergenza, di urgenza e di sicurezza
+secondo le attuali disposizioni e la procedura GMDSS;
 2. operazioni di ricerca e di salvataggio SAR (Search and Rescue);
 3. procedura di chiamata e svolgimento del traffico in radiotelefonia su
 OUC con controller DSC;
@@ -1123,7 +1139,9 @@ sul servizio mobile marittimo via satellite.
 
 tificate) devono sostenere soltanto un esame complementare giusta il capoverso 2 e
 un esame giusta l’articolo 26 lettera b.65
-3 Se l’esame avviene nel quadro di un corso di formazione, gli istruttori possono essere chiamati ad assistere all’esame. Essi hanno la possibilità di esprimere un giudizio sul candidato; in caso di divergenze è determinante soltanto la valutazione degli esaminatori.
+3 Se l’esame avviene nel quadro di un corso di formazione, gli istruttori possono
+essere chiamati ad assistere all’esame. Essi hanno la possibilità di esprimere un giudizio sul candidato; in caso di divergenze è determinante soltanto la valutazione
+degli esaminatori.
 
 Sezione 5:
 Certificato di radiotelefonista OUC per le radiocomunicazioni
@@ -1296,13 +1314,14 @@ Gestione delle frequenze e concessioni di radiocomunicazione O dell’UFCOM
 2 I candidati possono farsi esaminare due volte.
 3 I titolari di un certificato per radioamatori principianti che desiderano ottenere il
 
-certificato di radiotelefonista per radioamatori devono sostenere un esame nella materia „Basi dell’elettrotecnica e della radiotecnica“, conformemente all’articolo 31
-lettera b.77
+certificato di radiotelefonista per radioamatori devono sostenere un esame nella
+materia „Basi dell’elettrotecnica e della radiotecnica“, conformemente all’articolo
+31 lettera b.77
 4 I titolari di un certificato per radioamatori principianti che desiderano ottenere il
-
 certificato di radiotelegrafista per radioamatori devono sostenere un esame nella
 materia „Basi dell’elettrotecnica e della radiotecnica“, conformemente ai capoversi
 1, 2 e 3 del presente articolo.78
+
 Art. 33
 
 Condizioni per superare l’esame complementare
@@ -1310,7 +1329,8 @@ Condizioni per superare l’esame complementare
 Il candidato supera l’esame di cui all’articolo 32 se:
 a.
 
-nella materia «Trasmissione di segnali morse» non commette durante la trasmissione più di un errore non corretto e più di quattro errori corretti;
+nella materia «Trasmissione di segnali morse» non commette durante la
+trasmissione più di un errore non corretto e più di quattro errori corretti;
 
 b.
 
@@ -1334,7 +1354,8 @@ i fisici diplomati di un’università svizzera;
 
 c.
 
-gli ingegneri elettrotecnici iscritti nei registri A o B della Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici79;
+gli ingegneri elettrotecnici iscritti nei registri A o B della Fondazione dei
+registri svizzeri degli ingegneri, degli architetti e dei tecnici79;
 
 d.
 
@@ -1379,9 +1400,12 @@ c.
 
 Telecomunicazioni
 
-i telegrafisti professionisti che possono dimostrare di avere superato un esame morse conformemente alle disposizioni della presente ordinanza, in particolare i telegrafisti professionisti dell’ex Radio Svizzera SA.
+i telegrafisti professionisti che possono dimostrare di avere superato un
+esame morse conformemente alle disposizioni della presente ordinanza, in
+particolare i telegrafisti professionisti dell’ex Radio Svizzera SA.
 
-3 Sono esonerati dall’esame nella materia «Basi dell’elettrotecnica e della radiotecnica» di cui all’articolo 31 lettera b e dall’esame nelle materie «Trasmissione di segnali morse» e «Ricezione auditiva di segnali morse» di cui all’articolo 32:
+3 Sono esonerati dall’esame nella materia «Basi dell’elettrotecnica e della radiotecnica» di cui all’articolo 31 lettera b e dall’esame nelle materie «Trasmissione di
+segnali morse» e «Ricezione auditiva di segnali morse» di cui all’articolo 32:
 
 a.
 
@@ -1413,8 +1437,9 @@ Piano nazionale di attribuzione delle frequenze81
 
 Il piano nazionale di attribuzione delle frequenze (allegato) non è pubblicato nella RU.
 È ottenibile presso l’Ufficio federale delle comunicazioni, Zukunftstrasse 44,
-casella postale, 2501 Bienne (vedi RU 2002 2126).
-Approvato il 25 giugno 2002 dalla Commissione federale delle comunicazioni.
+casella postale, 2501 Bienne (vedi RU 2003 1826).
+Approvato il 19 maggio 2003 dalla Commissione federale delle comunicazioni, in vigore
+dal 1° lug. 2003.
 
 21
 
