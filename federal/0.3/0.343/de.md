@@ -1,0 +1,998 @@
+---
+jurisdiction: "CH"
+sr: "0.343"
+eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
+title: "Übereinkommen vom 21. März 1983 über die Überstellung verurteilter Personen"
+lang: "de"
+version: "2004-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20040806/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20040806-de-pdf-a.pdf"
+format: "pdf"
+---
+
+0.343
+
+Übersetzung1
+
+Übereinkommen
+über die Überstellung verurteilter Personen
+Abgeschlossen in Strassburg am 21. März 1983
+Von der Bundesversammlung genehmigt am 18. Juni 19872
+Schweizerische Ratifikationsurkunde hinterlegt am 15. Januar 1988
+In Kraft getreten für die Schweiz am 1. Mai 1988
+
+(Stand am 5. Oktober 2004)
+
+Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses
+Übereinkommen unterzeichnen,
+von der Erwägung geleitet, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
+in dem Wunsch, die internationale Zusammenarbeit in strafrechtlichen Angelegenheiten weiterzuentwickeln;
+in der Erwägung, dass diese Zusammenarbeit den Interessen der Rechtspflege dienen und die soziale Wiedereingliederung verurteilter Personen fördern sollte;
+in der Erwägung, dass es diese Ziele erfordern, Ausländern, denen wegen der Begehung einer Straftat ihre Freiheit entzogen ist, Gelegenheit zu geben, die gegen sie
+verhängte Sanktion in ihrer Heimat zu verbüssen;
+in der Erwägung, dass dieses Ziel am besten dadurch erreicht werden kann, dass sie
+in ihr eigenes Land überstellt werden,
+sind wie folgt übereingekommen:
+Art. 1
+
+Begriffsbestimmungen
+
+Im Sinne dieses Übereinkommens bezeichnet der Ausdruck
+a.
+
+«Sanktion» jede freiheitsentziehende Strafe oder Massnahme, die von einem
+Gericht wegen einer Straftat für eine bestimmte Zeit oder auf unbestimmte
+Zeit verhängt worden ist;
+
+b.
+
+«Urteil» eine Entscheidung eines Gerichts, durch die eine Sanktion verhängt
+wird;
+
+c.
+
+«Urteilsstaat» den Staat, in dem die Sanktion gegen die Person, die überstellt
+werden kann oder überstellt worden ist, verhängt worden ist;
+
+d.
+
+«Vollstreckungsstaat» den Staat, in den die verurteilte Person zum Vollzug
+der gegen sie verhängten Sanktion überstellt werden kann oder überstellt
+worden ist.
+
+AS 1988 761; BBl 1986 III 769
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
+Ausgabe dieser Sammlung.
+2
+AS 1988 759
+
+1
+
+0.343
+Art. 2
+
+Strafvollzug
+
+Allgemeine Grundsätze
+
+1. Die Vertragsparteien verpflichten sich, nach diesem Übereinkommen im Hinblick
+auf die Überstellung verurteilter Personen weitestgehend zusammenzuarbeiten.
+2. Eine im Hoheitsgebiet einer Vertragspartei verurteilte Person kann nach diesem
+Übereinkommen zum Vollzug der gegen sie verhängten Sanktion in das Hoheitsgebiet einer anderen Vertragspartei überstellt werden. Zu diesem Zweck kann sie dem
+Urteils- oder dem Vollstreckungsstaat gegenüber den Wunsch äussern, nach diesem
+Übereinkommen überstellt zu werden.
+3. Das Ersuchen um Überstellung kann entweder vom Urteils- oder vom Vollstreckungsstaat gestellt werden.
+Art. 3
+
+Voraussetzungen für die Überstellung
+
+1. Eine verurteilte Person kann nach diesem Übereinkommen nur unter den folgenden Voraussetzungen überstellt werden:
+a.
+
+dass sie Staatsangehöriger des Vollstreckungsstaats ist;
+
+b.
+
+dass das Urteil rechtskräftig ist;
+
+c.
+
+dass zum Zeitpunkt des Eingangs des Ersuchens um Überstellung noch mindestens sechs Monate der gegen die verurteilte Person verhängten Sanktion
+zu vollziehen sind oder dass die Sanktion von unbestimmter Dauer ist;
+
+d.
+
+dass die verurteilte Person oder, sofern einer der beiden Staaten es in Anbetracht ihres Alters oder ihres körperlichen oder geistigen Zustands für erforderlich erachtet, ihr gesetzlicher Vertreter ihrer Überstellung zustimmt;
+
+e.
+
+dass die Handlungen oder Unterlassungen, derentwegen die Sanktion verhängt worden ist, nach dem Recht des Vollstreckungsstaats eine Straftat darstellen oder, wenn sie in seinem Hoheitsgebiet begangen worden wären, darstellen würden;
+
+f.
+
+dass sich der Urteils- und der Vollstreckungsstaat auf die Überstellung geeinigt haben.
+
+2. In Ausnahmefällen können sich die Vertragsparteien auch dann auf eine Überstellung einigen, wenn die Dauer der an der verurteilten Person noch zu vollziehenden Sanktion kürzer ist als die in Absatz 1 Buchstabe c vorgesehene.
+3. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung seine Absicht bekanntgeben, in seinen Beziehungen zu anderen Vertragsparteien die Anwendung eines der in Artikel 9
+Absatz 1 Buchstaben a und b vorgesehenen Verfahren auszuschliessen.
+4. Jeder Staat kann jederzeit durch eine an den Generalsekretär des Europarats gerichtete Erklärung für seinen Bereich den Begriff «Staatsangehöriger» im Sinne dieses Übereinkommens bestimmen.
+
+2
+
+Überstellung verurteilter Personen - Übereink.
+
+Art. 4
+
+0.343
+
+Informationspflicht
+
+1. Jede verurteilte Person, auf die dieses Übereinkommen Anwendung finden kann,
+wird durch den Urteilsstaat vom wesentlichen Inhalt dieses Übereinkommens unterrichtet.
+2. Hat die verurteilte Person dem Urteilsstaat gegenüber den Wunsch geäussert, nach
+diesem Übereinkommen überstellt zu werden, so teilt der Urteilsstaat dies dem
+Vollstreckungsstaat so bald wie möglich nach Eintritt der Rechtskraft des Urteils
+mit.
+3. Die Mitteilung enthält
+a.
+
+Namen, Geburtstag und Geburtsort der verurteilten Person;
+
+b.
+
+gegebenenfalls ihre Anschrift im Vollstreckungsstaat;
+
+c.
+
+eine Darstellung des Sachverhalts, welcher der Sanktion zugrunde liegt;
+
+d.
+
+Art und Dauer der Sanktion sowie Beginn ihres Vollzuges.
+
+4. Hat die verurteilte Person dem Vollstreckungsstaat gegenüber ihren Wunsch geäussert, überstellt zu werden, so übermittelt der Urteilsstaat dem Vollstreckungsstaat
+auf dessen Ersuchen die in Absatz 3 bezeichnete Mitteilung.
+5. Die verurteilte Person wird schriftlich von dem durch den Urteils- oder den Vollstreckungsstaat aufgrund der vorstehenden Absätze Veranlassten sowie von jeder
+Entscheidung, die einer der beiden Staaten aufgrund eines Ersuchens um Überstellung getroffen hat, unterrichtet.
+Art. 5
+
+Ersuchen und Antworten
+
+1. Die Ersuchen um Überstellung und die Antworten bedürfen der Schriftform.
+2. Die Ersuchen werden vom Justizministerium des ersuchenden Staates an das
+Justizministerium des ersuchten Staates gerichtet. Die Antworten werden auf dem
+selben Weg übermittelt.
+3. Jede Vertragspartei kann durch eine an den Generalsekretär des Europarats gerichtete Erklärung bekanntgeben, dass sie für die Übermittlung einen anderen Weg
+benutzen wird.
+4. Der ersuchte Staat unterrichtet den ersuchenden Staat umgehend von seiner Entscheidung, ob er dem Ersuchen um Überstellung stattgibt oder es ablehnt.
+Art. 6
+
+Unterlagen
+
+1. Auf Ersuchen des Urteilsstaats stellt ihm der Vollstreckungsstaat folgende Unterlagen zur Verfügung:
+a.
+
+ein Schriftstück oder eine Erklärung, woraus hervorgeht, dass die verurteilte
+Person Staatsangehöriger des Vollstreckungsstaats ist;
+
+3
+
+0.343
+
+Strafvollzug
+
+b.
+
+eine Abschrift der Rechtsvorschriften des Vollstreckungsstaats, aus denen
+hervorgeht, dass die Handlungen oder Unterlassungen, derentwegen die
+Sanktion im Urteilsstaat verhängt worden ist, nach dem Recht des Vollstreckungsstaats eine Straftat darstellen oder, wenn sie in seinem Hoheitsgebiet
+begangen worden wären, darstellen würden;
+
+c.
+
+eine Erklärung, welche die in Artikel 9 Absatz 2 bezeichnete Mitteilung enthält.
+
+2. Wird um Überstellung ersucht, so stellt der Urteilsstaat dem Vollstreckungsstaat
+folgende Unterlagen zur Verfügung, sofern nicht einer der beiden Staaten bereits
+bekanntgegeben hat, dass er dem Ersuchen nicht stattgeben wird:
+a.
+
+eine beglaubigte Abschrift des Urteils und der angewendeten Rechtsvorschriften;
+
+b.
+
+eine Erklärung, aus der hervorgeht, welcher Teil der Sanktion bereits vollzogen wurde, einschliesslich einer Mitteilung über Untersuchungshaft, Strafermässigung und alle weiteren für den Vollzug der Sanktion wesentlichen
+Umstände;
+
+c.
+
+eine Erklärung, welche die in Artikel 3 Absatz 1 Buchstabe d bezeichnete
+Zustimmung zur Überstellung enthält;
+
+d.
+
+gegebenenfalls Berichte von Ärzten oder Sozialarbeitern über die verurteilte
+Person, Mitteilungen über ihre Behandlung im Urteilsstaat und Empfehlungen für ihre weitere Behandlung im Vollstreckungsstaat.
+
+3. Jeder der beiden Staaten kann um Übermittlung der in Absatz 1 oder 2 bezeichneten Unterlagen oder Erklärungen ersuchen, bevor er um Überstellung ersucht oder
+eine Entscheidung darüber trifft, ob er dem Ersuchen um Überstellung stattgibt oder
+es ablehnt.
+Art. 7
+
+Zustimmung und Nachprüfung
+
+1. Der Urteilsstaat gewährleistet, dass diejenige Person, die nach Artikel 3 Absatz 1
+Buchstabe d der Überstellung zuzustimmen hat, ihre Zustimmung freiwillig und im
+vollen Bewusstsein der rechtlichen Folgen gibt. Das Verfahren für diese Zustimmung richtet sich nach dem Recht des Urteilsstaats.
+2. Der Urteilsstaat gibt dem Vollstreckungsstaat Gelegenheit, sich durch einen Konsul oder einen anderen im Einvernehmen mit dem Vollstreckungsstaat bezeichneten
+Beamten zu vergewissern, dass die Zustimmung entsprechend den in Absatz 1 dargelegten Bedingungen gegeben worden ist.
+Art. 8
+
+Wirkungen der Überstellung für den Urteilsstaat
+
+1. Durch die Übernahme der verurteilten Person durch die Behörden des Vollstreckungsstaats wird der Vollzug der Sanktion im Urteilsstaat ausgesetzt.
+2. Der Urteilsstaat darf die Sanktion nicht weiter vollziehen, wenn der Vollstreckungsstaat den Vollzug der Sanktion für abgeschlossen erachtet.
+
+4
+
+Überstellung verurteilter Personen - Übereink.
+
+Art. 9
+
+0.343
+
+Wirkungen der Überstellung für den Vollstreckungsstaat
+
+1. Die zuständigen Behörden des Vollstreckungsstaats
+a.
+
+setzen den Vollzug der Sanktion unmittelbar oder aufgrund einer Gerichtsoder Verwaltungsentscheidung unter den in Artikel 10 enthaltenen Bedingungen fort oder
+
+b.
+
+wandeln die Entscheidung, durch welche die Sanktion verhängt wurde, unter
+den in Artikel 11 enthaltenen Bedingungen in einem Gerichts- oder Verwaltungsverfahren in eine Entscheidung dieses Staates um, wobei sie die im
+Urteilsstaat verhängte Sanktion durch eine nach dem Recht des Vollstreckungsstaats für dieselbe Straftat vorgesehene Sanktion ersetzen.
+
+2. Der Vollstreckungsstaat setzt den Urteilsstaat auf dessen Ersuchen vor Überstellung der verurteilten Person davon in Kenntnis, welches dieser Verfahren er anwenden wird.
+3. Der Vollzug der Sanktion richtet sich nach dem Recht des Vollstreckungsstaats,
+und dieser Staat allein ist zuständig, alle erforderlichen Entscheidungen zu treffen.
+4. Jeder Staat, der nach seinem innerstaatlichen Recht sich nicht eines der in Absatz
+1 bezeichneten Verfahren bedienen kann, um Massnahmen zu vollziehen, die im
+Hoheitsgebiet einer anderen Vertragspartei gegen Personen verhängt worden sind,
+die aufgrund ihres geistigen Zustands hinsichtlich der Begehung der Tat für strafrechtlich nicht zurechnungsfähig erkannt worden sind, und der bereit ist, solche Personen zur weiteren Behandlung zu übernehmen, kann in einer an den Generalsekretär des Europarats gerichteten Erklärung die Verfahren bezeichnen, die er in solchen
+Fällen anwenden wird.
+Art. 10
+
+Fortsetzung des Vollzugs
+
+1. Im Falle einer Fortsetzung des Vollzugs ist der Vollstreckungsstaat an die rechtliche Art und die Dauer der Sanktion, wie sie vom Urteilsstaat festgelegt worden sind,
+gebunden.
+2. Ist diese Sanktion jedoch nach Art oder Dauer mit dem Recht des Vollstreckungsstaats nicht vereinbar oder schreibt dessen Recht dies vor, so kann dieser Staat die
+Sanktion durch eine Gerichts- oder Verwaltungsentscheidung an die nach seinem
+eigenen Recht für eine Straftat derselben Art vorgesehene Strafe oder Massnahme
+anpassen. Diese Strafe oder Massnahme muss ihrer Art nach soweit wie möglich der
+Sanktion entsprechen, die durch die zu vollstreckende Entscheidung verhängt worden ist. Sie darf nach Art oder Dauer die im Urteilsstaat verhängte Sanktion nicht
+verschärfen und das nach dem Recht des Vollstreckungsstaats vorgesehene Höchstmass nicht überschreiten.
+
+5
+
+0.343
+Art. 11
+
+Strafvollzug
+
+Umwandlung der Sanktion
+
+1. Im Fall einer Umwandlung der Sanktion ist das nach dem Recht des Vollstreckungsstaats vorgesehene Verfahren anzuwenden. Bei der Umwandlung
+a.
+
+ist die zuständige Behörde an die tatsächlichen Feststellungen gebunden,
+soweit sie sich ausdrücklich oder stillschweigend aus dem im Urteilsstaat ergangenen Urteil ergeben;
+
+b.
+
+darf die zuständige Behörde eine freiheitsentziehende Sanktion nicht in eine
+Geldstrafe oder Geldbusse umwandeln;
+
+c.
+
+hat die zuständige Behörde die Gesamtzeit des an der verurteilten Person bereits vollzogenen Freiheitsentzugs anzurechnen;
+
+d.
+
+darf die zuständige Behörde die strafrechtliche Lage der verurteilten Person
+nicht erschweren und ist sie an ein Mindestmass, das nach dem Recht des
+Vollstreckungsstaats für die begangene Straftat oder die begangenen Straftaten gegebenenfalls vorgesehen ist, nicht gebunden.
+
+2. Findet das Umwandlungsverfahren nach der Überstellung der verurteilten Person
+statt, so hält der Vollstreckungsstaat diese in Haft oder gewährleistet auf andere
+Weise ihre Anwesenheit im Vollstreckungsstaat bis zum Abschluss dieses Verfahrens.
+Art. 12
+
+Begnadigung, Amnestie, Abänderung der Sanktion
+
+Jede Vertragspartei kann im Einklang mit ihrer Verfassung oder anderen Gesetzen
+eine Begnadigung, eine Amnestie oder eine gnadenweise Abänderung der Sanktion
+gewähren.
+Art. 13
+
+Wiederaufnahme
+
+Der Urteilsstaat allein hat das Recht, über einen gegen das Urteil gerichteten Wiederaufnahmeantrag zu entscheiden.
+Art. 14
+
+Beendigung des Vollzugs
+
+Der Vollstreckungsstaat beendet den Vollzug der Sanktion, sobald ihn der Urteilsstaat von einer Entscheidung oder Massnahme in Kenntnis gesetzt hat, aufgrund deren ihre Vollstreckbarkeit erlischt.
+Art. 15
+
+Unterrichtung über den Vollzug
+
+Der Vollstreckungsstaat unterrichtet den Urteilsstaat über den Vollzug der Sanktion,
+
+6
+
+a.
+
+wenn er den Vollzug dieser Sanktion für abgeschlossen erachtet;
+
+b.
+
+wenn die verurteilte Person vor Abschluss des Vollzugs dieser Sanktion aus
+der Haft flieht oder
+
+c.
+
+wenn der Urteilsstaat um einen besonderen Bericht ersucht.
+
+Überstellung verurteilter Personen - Übereink.
+
+Art. 16
+
+0.343
+
+Durchlieferung
+
+1. Eine Vertragspartei gibt einem Ersuchen um Durchlieferung einer verurteilten
+Person durch ihr Hoheitsgebiet entsprechend ihrem Recht statt, wenn ein solches Ersuchen von einer anderen Vertragspartei ausgeht, die selbst mit einer anderen Vertragspartei oder mit einem dritten Staat die Überstellung dieser Person nach oder aus
+ihrem Hoheitsgebiet vereinbart hat.
+2. Eine Vertragspartei kann die Durchlieferung verweigern,
+a.
+
+wenn es sich bei der verurteilten Person um einen ihrer Staatsangehörigen
+handelt oder
+
+b.
+
+wenn die Tat, derentwegen die Sanktion verhängt worden ist, nach ihrem
+Recht keine Straftat darstellt.
+
+3. Die Ersuchen um Durchlieferung und die Antworten werden auf den in Artikel 5
+Absätze 2 und 3 bezeichneten Wegen übermittelt.
+4. Eine Vertragspartei kann einem Ersuchen eines dritten Staates um Durchlieferung
+einer verurteilten Person durch ihr Hoheitsgebiet stattgeben, wenn dieser Staat mit
+einer anderen Vertragspartei die Überstellung nach oder aus seinem Hoheitsgebiet
+vereinbart hat.
+5. Die um Bewilligung der Durchlieferung ersuchte Vertragspartei darf die verurteilte Person nur so lange in Haft halten, wie dies für die Durchlieferung durch ihr
+Hoheitsgebiet erforderlich ist.
+6. Die um Bewilligung der Durchlieferung ersuchte Vertragspartei kann ersucht
+werden, eine Zusicherung abzugeben, dass die verurteilte Person im Hoheitsgebiet
+des Durchlieferungsstaates wegen einer vor Verlassen des Urteilsstaats begangenen
+Handlung oder wegen einer vor diesem Zeitpunkt verhängten Sanktion weder verfolgt noch – vorbehaltlich des Absatzes 5 – in Haft gehalten oder einer sonstigen
+Beschränkung ihrer persönlichen Freiheit unterworfen wird.
+7. Ein Ersuchen um Durchlieferung ist nicht erforderlich, wenn die Überstellung auf
+dem Luftweg über das Hoheitsgebiet einer Vertragspartei erfolgt und dort keine
+Zwischenlandung vorgesehen ist. Jeder Staat kann jedoch bei der Unterzeichnung
+oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder
+Beitrittsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung verlangen, dass ihm eine solche Durchlieferung über sein Hoheitsgebiet notifiziert wird.
+Art. 17
+
+Sprache und Kosten
+
+1. Mitteilungen nach Artikel 4 Absätze 2-4 erfolgen in der Sprache der Vertragspartei, an die sie gerichtet sind, oder in einer der Amtssprachen des Europarats.
+2. Vorbehaltlich des Absatzes 3 wird eine Übersetzung der Ersuchen um Überstellung und der Unterlagen nicht verlangt.
+3. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung verlangen, dass ihm die Ersuchen um
+7
+
+0.343
+
+Strafvollzug
+
+Überstellung und die Unterlagen mit einer Übersetzung in seine eigene Sprache oder
+in eine der Amtssprachen des Europarats oder in die von ihm bezeichnete Amtssprache übermittelt werden. Er kann dabei seine Bereitschaft erklären, Übersetzungen in
+jede weitere Sprache neben der Amtssprache oder den Amtssprachen des Europarats
+anzunehmen.
+4. Vorbehaltlich des Artikels 6 Absatz 2 Buchstabe a bedürfen Schriftstücke, die
+aufgrund dieses Übereinkommens übermittelt werden, keiner Beglaubigung.
+5. Kosten, die bei der Anwendung dieses Übereinkommens entstehen, werden vom
+Vollstreckungsstaat getragen, ausgenommen die Kosten, die ausschliesslich im Hoheitsgebiet des Urteilsstaats entstehen.
+Art. 18
+
+Unterzeichnung und Inkrafttreten
+
+1. Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats und für
+Nichtmitgliedstaaten, die sich an der Ausarbeitung des Übereinkommens beteiligt
+haben, zur Unterzeichnung auf. Es bedarf der Ratifikation, Annahme oder Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
+2. Das Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem drei Mitgliedstaaten des Europarats nach Absatz 1 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
+3. Für jeden Unterzeichnerstaat, der später seine Zustimmung ausdrückt, durch das
+Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
+auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
+Art. 19
+
+Beitritt durch Nichtmitgliedstaaten
+
+1. Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats nach Konsultation der Vertragsstaaten durch einen mit der in Artikel 20
+Buchstabe d der Satzung des Europarats3 vorgesehenen Mehrheit und mit einhelliger
+Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben, gefassten Beschluss jeden Staat, der nicht Mitglied des Rates und nicht
+in Artikel 18 Absatz 1 erwähnt ist, einladen, dem Übereinkommen beizutreten.
+2. Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
+in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
+Art. 20
+
+Räumlicher Geltungsbereich
+
+1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
+Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
+3
+
+8
+
+SR 0.192.030
+
+Überstellung verurteilter Personen - Übereink.
+
+0.343
+
+2. Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Übereinkommens auf jedes weitere
+in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Übereinkommen tritt für
+dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
+von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
+3. Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
+darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
+wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
+Art. 21
+
+Zeitlicher Geltungsbereich
+
+Dieses Übereinkommen gilt für den Vollzug von Sanktionen, die vor oder nach seinem Inkrafttreten verhängt worden sind.
+Art. 22
+
+Verhältnis zu anderen Übereinkommen und Vereinbarungen
+
+1. Dieses Übereinkommen berührt nicht die Rechte und Pflichten aus Auslieferungsverträgen und aus anderen Verträgen über die internationale Zusammenarbeit
+in Strafsachen, welche die Überstellung verhafteter Personen zum Zweck der Gegenüberstellung oder der Zeugenaussage vorsehen.
+2. Wenn jedoch zwei oder mehr Vertragsparteien eine Vereinbarung oder einen
+Vertrag über die Überstellung verurteilter Personen bereits geschlossen haben oder
+schliessen oder ihre Beziehungen auf diesem Gebiet anderweitig geregelt haben oder
+regeln, sind sie berechtigt, anstelle dieses Übereinkommens die Vereinbarung, den
+Vertrag oder die Regelung anzuwenden.
+3. Dieses Übereinkommen berührt nicht das Recht von Vertragsstaaten des Europäischen Übereinkommens über die internationale Geltung von Strafurteilen, untereinander zwei- oder mehrseitige Übereinkünfte über Fragen, die in jenem Übereinkommen geregelt sind, zu dessen Ergänzung oder zur Erleichterung der Anwendung
+der darin enthaltenen Grundsätze zu schliessen.
+4. Ist für ein Ersuchen um Überstellung sowohl dieses Übereinkommen als auch das
+Europäische Übereinkommen über die internationale Geltung von Strafurteilen oder
+eine andere Vereinbarung oder ein anderer Vertrag über die Überstellung verurteilter
+Personen anwendbar, so bezeichnet der ersuchende Staat bei Stellung des Ersuchens
+die Übereinkunft, auf die sich das Ersuchen gründet.
+Art. 23
+
+Gütliche Einigung
+
+Der Europäische Ausschuss für Strafrechtsfragen des Europarats wird die Durchführung dieses Übereinkommens verfolgen; soweit erforderlich, erleichtert er die gütliche Behebung aller Schwierigkeiten, die sich aus der Durchführung des Übereinkommens ergeben könnten.
+
+9
+
+0.343
+Art. 24
+
+Strafvollzug
+
+Kündigung
+
+1. Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den Generalsekretär des Europarats gerichtete Notifikation kündigen.
+2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
+3. Dieses Übereinkommen bleibt jedoch für den Vollzug von Sanktionen gegen Personen, die in Übereinstimmung mit dem Übereinkommen vor dem Tag, an dem die
+Kündigung wirksam wird, überstellt worden sind, weiterhin anwendbar.
+Art. 25
+
+Notifikationen
+
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats,
+den Nichtmitgliedstaaten, die sich an der Ausarbeitung dieses Übereinkommens beteiligt haben, und jedem Staat, der diesem Übereinkommen beigetreten ist,
+a.
+
+jede Unterzeichnung;
+
+b.
+
+jede Hinterlegung einer Ratifikations-, Annahme, Genehmigungs- oder Beitrittsurkunde;
+
+c.
+
+jeden Zeitpunkt des Inkrafttretens dieses Übereinkommens nach Artikel 18
+Absätze 2 und 3, Artikel 19 Absatz 2 und Artikel 20 Absätze 2 und 3;
+
+d.
+
+jede andere Handlung, Erklärung, Notifikation oder Mitteilung im Zusammenhang mit diesem Übereinkommen.
+
+Zu Urkund dessen haben die hiezu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+Geschehen zu Strassburg am 21. März 1983 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
+Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, allen Staaten, die sich an der Ausarbeitung
+dieses Übereinkommens beteiligt haben, sowie allen zum Beitritt zu diesem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
+(Es folgen die Unterschriften)
+
+10
+
+0.343
+
+Überstellung verurteilter Personen - Übereink.
+
+Geltungsbereich des Übereinkommens am 6. August 2004
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Albanien*
+Andorra*
+Armenien*
+Aserbaidschan*
+Australien
+Bahamas*
+Belgien*
+Bolivien*
+Bulgarien*
+Chile
+Costa Rica
+Dänemark*
+Färöer
+Deutschland* **
+Estland*
+Finnland*
+Frankreich*
+Georgien*
+Griechenland*
+Irland*
+Island*
+Israel*
+Italien*
+Japan*
+Kanada
+Kroatien*
+Lettland*
+Liechtenstein*
+Litauen*
+Luxemburg*
+Malta*
+Mauritius*
+Mazedonien
+Moldau*
+Niederlande*
+Aruba*
+Niederländische Antillen*
+Norwegen*
+Österreich*
+Panama*
+Polen*
+Portugal*
+Rumänien*
+
+4. April
+13. Juli
+11. Mai
+25. Januar
+5. September
+12. November
+6. August
+26. Februar
+17. Juni
+30. Juli
+14. April
+16. Januar
+1. Mai
+31. Oktober
+28. April
+29. Januar
+11. Februar
+21. Oktober
+17. Dezember
+31. Juli
+6. August
+24. September
+30. Juni
+17. Februar
+13. Mai
+25. Januar
+2. Mai
+14. Januar
+24. Mai
+9. Oktober
+26. März
+18. Juni
+28. Juli
+12. Mai
+30. September
+28. Februar
+28. Februar
+9. Dezember
+9. September
+5. Juli
+8. November
+28. Juni
+23. August
+
+In-Kraft-Treten
+
+2000
+2000
+2001 B
+2001
+2002 B
+1991 B
+1990
+2004 B
+1994
+1998 B
+1998 B
+1987
+1988
+1991
+1997
+1987 B
+1985
+1997 B
+1987
+1995
+1993
+1997 B
+1989
+2003 B
+1985
+1995 B
+1997
+1998
+1996
+1987
+1991
+2004 B
+1999
+2004
+1987
+1996
+1996
+1992
+1986
+1999 B
+1994
+1993
+1996
+
+1. August
+1. November
+1. September
+1. Mai
+1. Januar
+1. März
+1. Dezember
+1. Juni
+1. Oktober
+1. November
+1. August
+1. Mai
+1. Mai
+1. Februar
+1. August
+1. Mai
+1. Juli
+1. Februar
+1. April
+1. November
+1. Dezember
+1. Januar
+1. Oktober
+1. Juni
+1. September
+1. Mai
+1. September
+1. Mai
+1. September
+1. Februar
+1. Juli
+1. Oktober
+1. November
+1. September
+1. Januar
+1. Juni
+1. Juni
+1. April
+1. Januar
+1. November
+1. März
+1. Oktober
+1. Dezember
+
+2000
+2000
+2001
+2001
+2003
+1992
+1990
+2004
+1994
+1998
+1998
+1987
+1988
+1992
+1997
+1987
+1985
+1998
+1988
+1995
+1993
+1998
+1989
+2003
+1985
+1995
+1997
+1998
+1996
+1988
+1991
+2004
+1999
+2004
+1988
+1996
+1996
+1993
+1987
+1999
+1995
+1993
+1996
+11
+
+0.343
+
+Vertragsstaaten
+
+Strafvollzug
+
+Ratifikation
+Beitritt (B)
+
+Schweden* **
+9. Januar
+Schweiz*
+15. Januar
+Serbien und Montenegro
+11. April
+Slowakei* a
+15. April
+Slowenien
+16. September
+Spanien*
+11. März
+Tonga
+3. Juli
+Trinidad und Tobago
+22. März
+Tschechische Republika
+15. April
+Türkei*
+3. September
+Ukraine
+28. September
+Ungarn*
+13. Juli
+Venezuela
+11. Juni
+Vereinigte Staaten*
+11. März
+30. April
+Vereinigtes Königreich*
+Akrotiri und Dhekelia*
+23. Januar
+Anguilla*
+23. Januar
+Bermudas
+10. September
+Britische Jungferninseln*
+2. September
+Britisches Territorium im
+Indischen Ozean*
+23. Januar
+23. Januar
+Falklandinseln*
+Gibraltar*
+23. Januar
+19. August
+Insel Man*
+Kaimaninseln*
+23. Januar
+Montserrat*
+23. Januar
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)* 23. Januar
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+23. Januar
+Cunha)*
+Zypern
+18. April
+*
+**
+
+a
+
+12
+
+In-Kraft-Treten
+
+1985
+1988
+2002 B
+1992
+1993
+1985
+2000 B
+1994 B
+1992
+1987
+1995 B
+1993
+2003 B
+1985
+1985
+1987
+1987
+2002
+1988
+
+1. Juli
+1. Mai
+1. August
+1. Januar
+1. Januar
+1. Juli
+1. November
+1. Juli
+1. Januar
+1. Januar
+1. Januar
+1. November
+1. Oktober
+1. Juli
+1. August
+1. Mai
+1. Mai
+1. Januar
+1. Januar
+
+1985
+1988
+2002
+1993
+1994
+1985
+2000
+1994
+1993
+1988
+1996
+1993
+2003
+1985
+1985
+1987
+1987
+2003
+1989
+
+1987
+1987
+1987
+1986
+1987
+1987
+
+1. Mai
+1. Mai
+1. Mai
+1. Dezember
+1. Mai
+1. Mai
+
+1987
+1987
+1987
+1986
+1987
+1987
+
+1987
+
+1. Mai
+
+1987
+
+1987
+1986
+
+1. Mai
+1. August
+
+1987
+1986
+
+Vorbehalte und Erklärungen siehe hiernach.
+Einwendungen siehe hiernach.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internet-Seite des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
+Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechoslowakei.
+
+Überstellung verurteilter Personen - Übereink.
+
+0.343
+
+Vorbehalte und Erklärungen
+Schweiz4
+a. Artikel 3 Absatz 3
+Die Schweiz schliesst, sofern sie Vollstreckungsstaat ist, die Anwendung des in
+Artikel 9 Absatz 1 Buchstabe b vorgesehenen Verfahrens aus;
+b. Artikel 5 Absatz 3
+Die Schweiz erklärt, dass das Bundesamt für Justiz5 des Eidgenössischen Justiz- und
+Polizeidepartementes die im Sinne von Artikel 5 Absatz 3 zuständige Übermittlungs- und Empfangsbehörde ist für:
+–
+
+Mitteilungen gemäss Artikel 4 Absätze 2-4;
+
+–
+
+Überstellungsersuchen und Antworten gemäss Artikel 2 Absatz 3 und Artikel 5 Absatz 4;
+
+–
+
+Unterlagen gemäss Artikel 6;
+
+–
+
+Mitteilungen gemäss Artikel 14 und 15;
+
+–
+
+Durchlieferungsersuchen und Antworten gemäss Artikel 16;
+
+c. Artikel 6 Absatz 2 Buchstabe a
+Die Schweiz legt Artikel 6 Absatz 2 Buchstabe a dahingehend aus, dass der beglaubigten Abschrift des Urteils eine Vollstreckbarkeitsbestätigung beigefügt werden
+muss;
+d. Artikel 7 Absatz 1
+Die Schweiz betrachtet die Einwilligung zur Überstellung von dem Zeitpunkt an als
+unwiderrufbar, an dem die Überstellung, gestützt auf die Vereinbarung der betroffenen Staaten, vom Bundesamt für Justiz beschlossen worden ist;
+e. Artikel 17 Absatz 3
+Die Schweiz verlangt, dass an sie gerichtete Überstellungsersuchen und Unterlagen,
+soweit sie nicht in deutscher, französischer oder italienischer Sprache abgefasst sind,
+mit einer Übersetzung in eine dieser Sprachen vorgelegt werden.
+
+4
+5
+
+Art. 1 Abs. 2 des BB vom 18. Juni 1987 (AS 1988 759)
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Text
+vorgenommen.
+
+13
+
+0.343
+
+14
+
+Strafvollzug
