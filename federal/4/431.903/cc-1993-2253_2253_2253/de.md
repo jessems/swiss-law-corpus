@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20030801-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 
 431.903
 
-vom 30. Juni 1993 (Stand am 15. Juli 2003)
+vom 30. Juni 1993 (Stand am 21. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19921,
@@ -69,17 +69,19 @@ b.
 
 Gemeindenummer des Standorts gemäss dem «Amtlichen Gemeindeverzeichnis der Schweiz»;
 
-c.
-
-nichtsprechende Identifikationsnummer (BUR-Nummer);
-
 AS 1993 2253
 1
 SR 431.01
 
+1
+
 431.903
 
 Statistik
+
+c.
+
+nichtsprechende Identifikationsnummer (BUR-Nummer);
 
 d.
 
@@ -169,6 +171,7 @@ Art. 4
 Quellen
 
 Die im BUR gespeicherten Daten stammen aus folgenden Quellen:
+a.
 
 2
 3
@@ -176,15 +179,9 @@ Die im BUR gespeicherten Daten stammen aus folgenden Quellen:
 
 2
 
-a.
-
 Befragung neu entstandener Unternehmen nach der Verordnung vom
 30. Juni 19934 über die Durchführung von statistischen Erhebungen des
 Bundes;
-
-b.
-
-weitere statistische Erhebungen bei Unternehmen und Betrieben;
 
 Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 1989).
@@ -193,6 +190,10 @@ Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
 SR 431.012.1
 
 Betriebs- und Unternehmensregister
+
+b.
+
+weitere statistische Erhebungen bei Unternehmen und Betrieben;
 
 c.
 
@@ -260,8 +261,6 @@ Bundesarchiv übergeben werden müssen. Die anonymisierten Daten, die zu statist
 10
 11
 
-3
-
 Fassung gemäss Ziff. II 25 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2779).
 Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
@@ -275,6 +274,8 @@ Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
 Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1735).
 Aufgehoben durch Ziff. I der V vom 29. Juni 1994 (AS 1994 1585).
+
+3
 
 431.903
 
@@ -370,7 +371,10 @@ a.
 
 das Bundesamt;
 
-b.15 Staatssekretariat für Wirtschaft (seco);
+b.15
+
+Staatssekretariat für Wirtschaft (seco);
+
 c.
 
 Bundesamt für Zuwanderung, Integration und Auswanderung (IMES)16;
@@ -387,10 +391,7 @@ f.
 
 kantonale und kommunale statistische Ämter (KAS);
 
-g.18
-
-kantonale Wirtschafts- und Arbeitsämter (KWAA);
-
+g.18 kantonale Wirtschafts- und Arbeitsämter (KWAA);
 h.19 regionale und kommunale Wirtschafts- und Arbeitsämter (WAA);
 i.20 Eidgenössische Steuerverwaltung (ESTV);
 k.
@@ -399,6 +400,9 @@ k.
 
 1.21 kantonale Landwirtschaftsämter (KLA);
 m.22 Eidgenössische Alkoholverwaltung (EAV).
+2 Folgende Amtsstellen sind für andere Zwecke an das System angeschlossen:
+
+a.23 seco;
 
 14
 15
@@ -410,8 +414,7 @@ m.22 Eidgenössische Alkoholverwaltung (EAV).
 20
 21
 22
-
-5
+23
 
 SR 235.1
 Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
@@ -429,12 +432,13 @@ Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2274).
 Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2274).
+Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+
+5
 
 431.903
 
-2 Folgende Amtsstellen sind für andere Zwecke an das System angeschlossen:
-
-a.23 seco;
 b.
 
 IMES;
@@ -455,6 +459,8 @@ f.
 
 Geschäftsstelle des Ernährungsamtes (EA);
 
+Statistik
+
 g.24 KWAA;
 h.25 WAA;
 i.26 Bundesamt für Veterinärwesen (BVET);
@@ -465,8 +471,11 @@ n.30 EAV;
 o.31 Eidgenössische Zollverwaltung (EZV);
 p.32 Kantonale Ausgleichskassen (KAK);
 q.33 Verbandsausgleichskassen (VAK);
+r.34 Schweizerische Nationalbank (SNB);
+s.35 Eidgenössisches Büro für die Gleichstellung von Frau und Mann (EBG).
+3 Der Umfang des Zugriffs und der Berechtigung zur Datenbearbeitung im einzelnen
+wird im Anhang festgelegt.
 
-23
 24
 25
 26
@@ -477,11 +486,11 @@ q.33 Verbandsausgleichskassen (VAK);
 31
 32
 33
+34
+35
 
 6
 
-Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1735).
 Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 1989).
 Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
@@ -502,19 +511,16 @@ Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1735).
 Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1735).
-
-Statistik
+Eingefügt durch Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1703).
+Eingefügt durch Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
+(AS 2003 1989).
 
 Betriebs- und Unternehmensregister
 
-431.903
-
-r.34 Schweizerische Nationalbank (SNB);
-s.35 Eidgenössisches Büro für die Gleichstellung von Frau und Mann (EBG).
-3 Der Umfang des Zugriffs und der Berechtigung zur Datenbearbeitung im einzelnen
-
-wird im Anhang festgelegt.
 Art. 1236
+
+431.903
 
 Veröffentlichung der Daten
 
@@ -532,10 +538,8 @@ eine Gebühr.
 
 Kantone und Gemeinden sowie an übrige Stellen, die Bundesaufgaben durchführen,
 ist kostenlos.
-3 Die Berechnung der Gebühr erfolgt nach der Verordnung vom 30. Juni 199337
-
-über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des
-Bundes.
+3 Die Berechnung der Gebühr erfolgt nach der Verordnung vom 30. Juni 199337 über
+die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
 4. Abschnitt: Datenschutz und -sicherheit, Strafbestimmungen
 Art. 14
@@ -549,39 +553,43 @@ Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
 19. Juni 199238 über den Datenschutz.
 2 Unrichtige Daten sind zu berichtigen.
 
-34
-35
-36
-37
-38
-
-7
-
-Eingefügt durch Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
-(AS 2001 1703).
-Eingefügt durch Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
-(AS 2003 1989).
-Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1735).
-SR 431.09
-SR 235.1
-
-431.903
-
 Art. 1539
-
-Statistik
 
 Datensicherheit
 
 Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
-199340 zum Bundesgesetz über den Datenschutz und des Abschnitts über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200041.
+199340 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200341.
 Art. 16
 
 Strafbestimmungen
 
 Die Verletzung der Auskunftspflicht, des Datenschutzes und die Strafverfolgung
 sind im Bundesstatistikgesetz vom 9. Oktober 1992 geregelt.
+
+36
+37
+
+38
+39
+40
+41
+
+Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1735).
+[AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667 1555 Art. 18. AS 2003 2197 Art.
+23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen für
+statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
+SR 235.1
+Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 26. Sept. 2003
+(SR 172.010.58).
+SR 235.11
+SR 172.010.58
+
+7
+
+431.903
+
+Statistik
 
 5. Abschnitt: Schlussbestimmungen
 Art. 17
@@ -596,17 +604,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1993 in Kraft.
 
-39
-40
-41
 42
 
 8
 
-Fassung gemäss Anhang Ziff. II 11 der Bundesinformatikverordnung vom 23. Febr. 2000,
-in Kraft seit 1. April 2000 (SR 172.010.58).
-SR 235.11
-SR 172.010.58
 [AS 1988 2187, 1990 521]
 
 431.903
@@ -654,8 +655,6 @@ WAA
 
 43
 
-9
-
 Anerkannte Arbeitslosenkassen
 Bundesamt für Energie
 Bundesamt für Statistik
@@ -686,6 +685,8 @@ Krisenzeiten (EA)
 
 Fassung gemäss Ziff. II der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 1989).
+
+9
 
 431.903
 
