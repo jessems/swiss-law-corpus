@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/66"
 title: "Ordonnance du 13 décembre 1999 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org DDPS)"
 short: "OORG DDPS"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20020501-fr-pdf-a.pdf"
+version: "2002-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20020515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20020515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’organisation du Département fédéral de la défense,
 de la protection de la population et des sports
 (Org DDPS)
-du 13 décembre 1999 (Etat le 7 mai 2002)
+du 13 décembre 1999 (Etat le 25 juin 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 41, al. 1, 43, al. 2 et 4, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur
@@ -55,6 +55,10 @@ c.
 il crée les conditions nécessaires à la promotion du sport dans l’intérêt du
 développement de la jeunesse et de la santé publique en général;
 
+d.
+
+il veille, avec les cantons, les communes et les services extérieurs à l’administration, à mener une politique de sécurité de la Confédération systématique et souple.
+
 RO 2000 330
 RS 172.010
 RS 510.10
@@ -70,13 +74,10 @@ RS 172.010.1
 
 172.214.1
 
-d.
-
 Art. 2
 
 Chancellerie fédérale et départements fédéraux
 
-il veille, avec les cantons, les communes et les services extérieurs à l’administration, à mener une politique de sécurité de la Confédération systématique et souple.
 Principes régissant les activités du département
 
 Le département poursuit ses objectifs et exerce ses activités tout en respectant les
@@ -119,6 +120,8 @@ Objectifs et fonctions
 Le Secrétariat général exerce les fonctions prévues à l’art. 42 LOGA et, à l’échelon
 départemental, les fonctions suivantes:
 
+5
+
 2
 
 a.
@@ -136,21 +139,21 @@ il met en oeuvre les objectifs stratégiques du Conseil fédéral et du chef du
 département, formule les objectifs politiques correspondants et veille à leur
 application par les groupements et les offices du département;
 
-Organisation du Département fédéral de la défense, de la protection
-de la population et des sports
-
-172.214.1
-
 d.
 
-il crée les conditions nécessaires à la coordination de la préparation et de
-l’exécution de toutes les mesures civiles et militaires en faveur de la sécurité
-du pays et de la protection de la population;
+...5;
 
 e.
 
 il est chargé de recueillir les informations et la documentation, de planifier
 l’information et d’assurer la communication;
+
+Abrogée par le ch. I de l'O du 1er mai 2002 (RO 2002 1453).
+
+Organisation du Département fédéral de la défense, de la protection
+de la population et des sports
+
+172.214.1
 
 f.
 
@@ -172,14 +175,8 @@ Les unités administratives subordonnées et leurs fonctions
 1
 
 Sont subordonnés au Secrétariat général et exercent les fonctions suivantes:
-a.
-
-l’Office fédéral de la topographie:
-il gère la mensuration nationale géodésique et topographique, établit les
-cartes nationales, assume la direction générale et la haute surveillance de la
-mensuration officielle; il fournit des prestations commerciales dans son domaine spécialisé et coordonne les besoins de l’administration fédérale en
-matière de données dans le secteur des systèmes d’information géographiques, en gérant un centre de compétences habilité à donner des directives;
-
+a.6 la Direction de l'informatique du DDPS:
+elle fournit des prestations informatiques;
 b.
 
 l’Office du commissaire de campagne en chef:
@@ -202,12 +199,20 @@ lorsque les médias civils ne sont plus à même d’accomplir leur mission. En
 outre, il conseille, s’ils en font la demande, le Conseil fédéral et ses étatsmajors en matière de politique de l’information et les assiste dans la collecte
 d’informations;
 
-e.5 la Direction du Renseignement stratégique:
+e.7 la Direction du Renseignement stratégique:
 elle gère les activités de renseignement permanentes en rapport avec
 l’étranger.
+2
+Le coordonnateur des renseignements et le bureau d’appréciation de la situation et
+de détection précoce sont subordonnés administrativement au Secrétariat général et
+techniquement à l’organe de direction compétent du Conseil fédéral. Ils veillent à la
+collaboration des services de renseignement et optimisent l’appui fourni au Conseil
+fédéral dans son activité de direction au sein du domaine de la sécurité.
 
-5
+6
+7
 
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2002 (RO 2002 1453).
 Introduite par l’art. 12 al. 1 de l’O du 4 déc. 2000 sur le renseignement (RS 510.291).
 
 3
@@ -216,12 +221,31 @@ Introduite par l’art. 12 al. 1 de l’O du 4 déc. 2000 sur le renseignement (
 
 Chancellerie fédérale et départements fédéraux
 
-2
-Le coordonnateur des renseignements et le bureau d’appréciation de la situation et
-de détection précoce sont subordonnés administrativement au Secrétariat général et
-techniquement à l’organe de direction compétent du Conseil fédéral. Ils veillent à la
-collaboration des services de renseignement et optimisent l’appui fourni au Conseil
-fédéral dans son activité de direction au sein du domaine de la sécurité.
+Section 1a8 La Direction de la politique de sécurité
+Art. 5a
+1 La Direction de la politique de sécurité est à la disposition du chef du département
+
+pour diriger les affaires essentielles dans les domaines de la défense, de la protection
+de la population et de l’armement.
+2 Pour atteindre cet objectif, la Direction de la politique de sécurité assume pour ces
+
+affaires les fonctions suivantes:
+a.
+
+elle établit les directives politiques à partir des objectifs stratégiques du
+Conseil fédéral et du chef du département à l’intention de la direction du département et gère leur mise en oeuvre par les groupements et les offices du
+département ;
+
+b.
+
+elle crée les conditions politiques de la coordination et de l’application des
+mesures civiles et militaires pour la sécurité du pays et la protection de la
+population qui relèvent de la compétence du département.
+
+3 Par ailleurs, la Direction de la politique de sécurité appuie le chef du département
+
+en tant que membre du Conseil fédéral dans les affaires importantes de la politique
+de sécurité relevant d’autres départements.
 
 Section 2
 
@@ -251,6 +275,10 @@ il assure le développement de l’armée dans la perspective des exigences futu
 
 2 Dans ce cadre, l’Etat-major général assume les fonctions suivantes:
 
+8
+
+4
+
 a.
 
 il apprécie la situation politico-militaire;
@@ -267,6 +295,13 @@ d.
 
 il gère la planification militaire globale;
 
+Introduite par le ch. I de l’O du 1er mai 2002 (RO 2002 1453).
+
+Organisation du Département fédéral de la défense, de la protection
+de la population et des sports
+
+172.214.1
+
 e.
 
 il élabore des directives militaires à l’intention des Forces terrestres, des
@@ -281,37 +316,20 @@ Sont subordonnés à l’Etat-major général et exercent les fonctions et comp�
 suivantes:
 a.
 
-6
-
-4
-
 le Groupe du personnel de l’armée:
-1.6 il exploite les ressources en personnel de l’armée et répond de
+1.9 il exploite les ressources en personnel de l’armée et répond de
 l’ensemble des processus de gestion, du recrutement à la libération des
 conscrits et des personnes qui s'annoncent volontairement pour accomplir du service militaire;
-
-Nouvelle teneur selon le ch. 1 de l'appendice 2 à l'O du 10 avril 2002 sur le recrutement
-(RS 511.11).
-
-Organisation du Département fédéral de la défense, de la protection
-de la population et des sports
-
-172.214.1
-
-2.
-
-il a la compétence de prendre les décisions concernant l’exclusion du
+2. il a la compétence de prendre les décisions concernant l’exclusion du
 service militaire et la réintégration prévues aux art. 21 à 23 LAAM;
-
-3.
-
-il a la compétence d’exercer le pouvoir disciplinaire auprès des troupes
+3. il a la compétence d’exercer le pouvoir disciplinaire auprès des troupes
 fédérales, en vertu de l’art. 195, al. 2, CPM;
 
-b.7 le Renseignement militaire:
+b.10 le Renseignement militaire:
 il gère les activités de renseignement aux plans opératif et tactique;
 
-7
+9
+10
 
 c.
 
@@ -346,15 +364,10 @@ de l’armée; il gère, assure et coordonne ces domaines avec les organes civil
 h.
 
 le Groupe de la doctrine et de l’instruction opérative:
-il définit la doctrine d’engagement de l’armée, établit les bases de l’instruction opérative des officiers généraux et des états-majors à l’échelon opératif
-et en assure la direction;
+il définit la doctrine d’engagement de l’armée, établit les bases de l’instruc-
 
-i.
-
-le Groupe de la promotion de la paix et de la coopération en matière de sécurité:
-il assure la mise en oeuvre opérationnelle du mandat de l’armée dans le domaine de la promotion de la paix, ainsi que la coopération en matière de sécurité dans les domaines du soutien à la paix, de la maîtrise des armements
-et du désarmement.
-
+Nouvelle teneur selon le ch. 1 de l'appendice 2 à l'O du 10 avril 2002 sur le recrutement
+(RS 511.11).
 Nouvelle teneur selon l’art. 12 al. 1 de l’O du 4 déc. 2000 sur le renseignement
 (RS 510.291).
 
@@ -363,6 +376,14 @@ Nouvelle teneur selon l’art. 12 al. 1 de l’O du 4 déc. 2000 sur le renseign
 172.214.1
 
 Chancellerie fédérale et départements fédéraux
+
+tion opérative des officiers généraux et des états-majors à l’échelon opératif
+et en assure la direction;
+i.
+
+le Groupe de la promotion de la paix et de la coopération en matière de sécurité:
+il assure la mise en oeuvre opérationnelle du mandat de l’armée dans le domaine de la promotion de la paix, ainsi que la coopération en matière de sécurité dans les domaines du soutien à la paix, de la maîtrise des armements
+et du désarmement.
 
 Section 3
 
@@ -410,6 +431,9 @@ Art. 9
 Les unités administratives subordonnées et leurs fonctions
 
 Sont subordonnés aux Forces terrestres et exercent les fonctions suivantes:
+
+6
+
 a.
 
 le Groupe de la direction de l’instruction:
@@ -425,6 +449,11 @@ moyens matériels destinés à l’instruction et à l’engagement de l’armé
 2. il assure la maintenance rapprochée de la troupe du matériel d’armée;
 3. il fournit un appui à la troupe lors de l’instruction;
 
+Organisation du Département fédéral de la défense, de la protection
+de la population et des sports
+
+172.214.1
+
 c.
 
 le Commandement du Corps des gardes-fortifications:
@@ -433,23 +462,13 @@ gouvernement et de l’armée, ainsi que d’autres infrastructures de conduite 
 2. il remplit des engagements de sécurité et d’aide en cas de catastrophe
 en Suisse et à l’étranger, ainsi que des engagements de police et des
 services de promotion de la paix,
+3. il fournit un appui à la troupe lors de l’instruction;
 
 d.
 
 le Groupe du personnel enseignant:
 il assure le recrutement, l’instruction, l’engagement, le développement et
 l’assistance du personnel enseignant de l’armée;
-
-3.
-
-6
-
-il fournit un appui à la troupe lors de l’instruction;
-
-Organisation du Département fédéral de la défense, de la protection
-de la population et des sports
-
-172.214.1
 
 e.
 
@@ -489,10 +508,18 @@ Art. 11
 Les unités administratives subordonnées et leurs fonctions
 
 Sont subordonnés aux Forces aériennes et exercent les fonctions suivantes:
-a.8 le Groupe des opérations des Forces aériennes:
+a.11 le Groupe des opérations des Forces aériennes:
 il assure la préparation et l’engagement des Forces aériennes et gère les activités de renseignement;
+11
 
-8
+Nouvelle teneur selon l’art. 12 al. 1 de l’O du 4 déc. 2000 sur le renseignement
+(RS 510.291).
+
+7
+
+172.214.1
+
+Chancellerie fédérale et départements fédéraux
 
 b.
 
@@ -507,15 +534,6 @@ l’Office fédéral des exploitations des Forces aériennes:
 il assure l’exploitation et la maintenance rapprochée de la troupe des flottes
 aériennes, des installations de conduite aérienne et de transmission, et de
 l’infrastructure nécessaire à l’engagement et à l’instruction.
-
-Nouvelle teneur selon l’art. 12 al. 1 de l’O du 4 déc. 2000 sur le renseignement
-(RS 510.291).
-
-7
-
-172.214.1
-
-Chancellerie fédérale et départements fédéraux
 
 Section 5
 
@@ -541,13 +559,19 @@ destinées à la défense, à l’exploitation et à l’instruction;
 
 c.
 
-il fournit les instruments nécessaires à la gestion du matériel et les entretient.
+il fournit les instruments nécessaires à la gestion du matériel et les entretient;
 
+d.12 en tant que centre spécialisé dans le domaine topographique de la Confédération, il offre des données de référence géographiques.
 Art. 13
 
 Les unités administratives subordonnées et leurs fonctions
 
 Sont subordonnés au Groupement de l’armement et exercent les fonctions suivantes:
+
+12
+
+8
+
 a.
 
 l’Administration centrale:
@@ -563,8 +587,19 @@ de commandement, l’Office fédéral des systèmes d’armes et des munitions,
 et l’Office fédéral du matériel d’armée et des constructions:
 ils assurent, en tant que services d’achat dans les domaines qui leur sont attribués, la gestion des systèmes pendant tout le cycle de durée du matériel
 d’armée et des infrastructures destinées à la défense, à l’exploitation et à
+
+Introduite par le ch. I de l’O du 1er mai 2002 (RO 2002 1453).
+
+Organisation du Département fédéral de la défense, de la protection
+de la population et des sports
+
+172.214.1
+
 l’instruction; ils garantissent une gestion de la phase d’utilisation satisfaisant
-aux critères de l’économie d’entreprise.
+aux critères de l’économie d’entreprise;
+c.13 l’Office fédéral de la topographie: il gère la mensuration nationale géodésique et topographique, établit les cartes nationales, assume la direction générale et la haute surveillance de la mensuration officielle; il fournit des prestations commerciales dans son domaine spécialisé et coordonne les besoins
+de l’administration fédérale en matière de données dans le secteur des systèmes d’information géographique, en gérant un centre d’expertise habilité à
+donner des directives.
 
 Section 6
 
@@ -583,13 +618,6 @@ il crée les conditions générales nécessaires à une jurisprudence de qualit�
 des tribunaux militaires.
 
 2 Dans ce cadre, l’Office de l’auditeur en chef exerce les fonctions suivantes:
-
-8
-
-Organisation du Département fédéral de la défense, de la protection
-de la population et des sports
-
-172.214.1
 
 a.
 
@@ -618,11 +646,21 @@ Art. 15
 
 a.
 
+13
+
 il veille, en collaboration avec les cantons et les communes, à la protection
 globale de la population et des biens culturels contre les conséquences de
 catastrophes, de situations d’urgence et de conflits armés;
 
+Introduite par le ch. I de l’O du 1er mai 2002 (RO 2002 1453).
+
+9
+
+172.214.1
+
 b.
+
+Chancellerie fédérale et départements fédéraux
 
 avec le concours de ses partenaires, il contribue à faire face à de tels événements.
 
@@ -658,12 +696,6 @@ Art. 16
 loppement diversifié et durable du sport pour la jeunesse, les adultes et les aînés.
 2 Dans ce cadre, il exerce les fonctions suivantes:
 
-9
-
-172.214.1
-
-Chancellerie fédérale et départements fédéraux
-
 a.
 
 il développe des objectifs et des stratégies en faveur de la promotion du
@@ -692,76 +724,59 @@ Art. 17
 Règlement d’organisation
 
 Le département édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
+
+10
+
+Organisation du Département fédéral de la défense, de la protection
+de la population et des sports
+
 Art. 18
+
+172.214.1
 
 Abrogation et modification du droit en vigueur
 
 1 Sont abrogés:
 
-9
-10
-11
-12
-13
-14
-15
-16
-
-10
-
 a.
 
-l’ordonnance du 18 octobre 1995 sur l’organisation militaire9;
+l’ordonnance du 18 octobre 1995 sur l’organisation militaire14;
 
 b.
 
-l’ordonnance du DDPS du 27 octobre 1995 sur l’organisation militaire10;
+l’ordonnance du DDPS du 27 octobre 1995 sur l’organisation militaire15;
 
 c.
 
-l’ordonnance du 24 octobre 1990 concernant l’Office fédéral de la production d’armements11;
+l’ordonnance du 24 octobre 1990 concernant l’Office fédéral de la production d’armements16;
 
 d.
 
 l’arrêté du Conseil fédéral du 3 mars 1950 concernant la Feuille officielle
-militaire12;
+militaire17;
 
 e.
 
 l’ordonnance du 25 novembre 1991 sur le changement de dénomination
 “ Direction de l’administration militaire fédérale “ en “ Secrétariat général “
-du DMF13;
+du DMF18;
 
 f.
 
 l’ordonnance du 10 mai 1972 sur les attributions du Service topographique
-fédéral14;
+fédéral19;
 
 g.
 
-l’ordonnance du DFI du 11 janvier 1989 concernant l’organisation et les tâches de l’Ecole fédérale de sport de Macolin15;
+l’ordonnance du DFI du 11 janvier 1989 concernant l’organisation et les tâches de l’Ecole fédérale de sport de Macolin20;
 
 h.
 
 l’ordonnance du 19 décembre 1997 concernant la subordination de l’Office
-central de la défense et de la Centrale nationale d’alarme16.
-
-[RO 1995 5275, 1999 1167 annexe ch. 4]
-[RO 1995 5293]
-[RO 1990 1842, 1996 157, 1997 2016]
-[RO 1950 259]
-[RO 1992 2]
-[RO 1972 797, 1991 920 art. 3]
-[RO 1989 196, 1996 3116, 1998 1503]
-[RO 1998 668]
-
-Organisation du Département fédéral de la défense, de la protection
-de la population et des sports
-
-172.214.1
+central de la défense et de la Centrale nationale d’alarme21.
 
 2 L’ordonnance du 9 mai 1979 réglant les tâches des départements, groupements et
-offices17 est modifiée comme suit:
+offices22 est modifiée comme suit:
 
 Art. 8 et 9
 Abrogés
@@ -774,8 +789,24 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
+14
+15
+16
 17
+18
+19
+20
+21
+22
 
+[RO 1995 5275, 1999 1167 annexe ch. 4]
+[RO 1995 5293]
+[RO 1990 1842, 1996 157, 1997 2016]
+[RO 1950 259]
+[RO 1992 2]
+[RO 1972 797, 1991 920 art. 3]
+[RO 1989 196, 1996 3116, 1998 1503]
+[RO 1998 668]
 [RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366 art.
 31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3 291
 annexe ch. II 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267 art. 32 let. a]
@@ -787,9 +818,9 @@ annexe ch. II 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267 art. 32 let. 
 Chancellerie fédérale et départements fédéraux
 
 Annexe
-...18
+...23
 
-18
+23
 
 12
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/66"
 title: "Organisationsverordnung vom 13. Dezember 1999 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20020501-de-pdf-a.pdf"
+version: "2002-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20020515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20020515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verteidigung, Bevölkerungsschutz und Sport
 172.214.1
 
 (OV-VBS)
-vom 13. Dezember 1999 (Stand am 7. Mai 2002)
+vom 13. Dezember 1999 (Stand am 25. Juni 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 41 Absatz 1, 43 Absätze 2 und 4 und 47 Absatz 2 des
@@ -25,7 +25,8 @@ Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG),
 auf die Artikel 21 Absatz 3, 22 Absatz 3, 23 Absatz 4 des
 Militärgesetzes vom 3. Februar 19952 (MG)
 und auf Artikel 195 Absatz 3 des Militärstrafgesetzes3 (MStG)
-sowie in Ausführung von Artikel 28 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19984 (RVOV),
+sowie in Ausführung von Artikel 28 der Regierungs- und
+Verwaltungsorganisationsverordnung vom 25. November 19984 (RVOV),
 verordnet:
 
 1. Kapitel: Das Departement
@@ -110,6 +111,8 @@ Ziele und Funktionen
 Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt
 auf Departementsstufe folgende Funktionen wahr:
 
+5
+
 2
 
 a.
@@ -129,13 +132,13 @@ Departements.
 
 d.
 
-Es schafft die Voraussetzungen für die Koordination der Vorbereitung und
-Durchführung aller zivilen und militärischen Massnahmen für die Sicherheit
-des Landes und den Schutz der Bevölkerung.
+...5
 
 e.
 
 Ihm obliegen die Informations- und Dokumentationsbeschaffung, die Informationsplanung und die Kommunikation.
+
+Aufgehoben durch Ziff. I der V vom 1. Mai 2002 (AS 2002 1453).
 
 Organisationsverordnung - VBS
 
@@ -159,14 +162,8 @@ Unterstellte Verwaltungseinheiten und ihre Funktionen
 
 1 Dem Generalsekretariat sind mit folgenden Funktionen unterstellt:
 
-a.
-
-das Bundesamt für Landestopographie:
-Es führt die geodätische und die topografische Landesvermessung, erstellt
-das Landeskartenwerk, übt die Oberleitung und Oberaufsicht für die Amtliche Vermessung aus, erbringt kommerzielle Dienstleistungen in seinem
-Fachgebiet und koordiniert die Datenbedürfnisse der Bundesverwaltung im
-Bereich der geografischen Informationssysteme, indem es ein Kompetenzzentrum führt, das weisungsberechtigt ist.
-
+a.6 die Direktion für Informatik VBS:
+Sie erbringt Informatikdienstleistungen.
 b.
 
 das Oberfeldkommissariat:
@@ -187,7 +184,7 @@ Er ist das Organ des Bundesrates für die Sicherstellung der Information der
 Informationsauftrag zu erfüllen. Ausserdem berät er auf Anfrage den Bundesrat und seine Stäbe in informationspolitischen Fragen und unterstützt sie
 bei der Informationsbeschaffung;
 
-e.5 Die Direktion Strategischer Nachrichtendienst:
+e.7 Die Direktion Strategischer Nachrichtendienst:
 Sie stellt den ständigen Auslandnachrichtendienst sicher.
 2 Der Nachrichtenkoordinator und das Lage- und Früherkennungsbüro sind admini-
 
@@ -196,16 +193,46 @@ Bundesrates unterstellt. Sie sorgen für die Zusammenarbeit der Nachrichtendiens
 und optimieren die Unterstützung des Bundesrates in seiner Führungsarbeit im
 Sicherheitsbereich.
 
-5
+1a. Abschnitt:8 Direktion für Sicherheitspolitik
+Art. 5a
+1 Die Direktion für Sicherheitspolitik dient dem Departementschef oder der Departe-
 
+mentschefin zur Führung der Kerngeschäfte in den Bereichen Verteidigung, Bevölkerungsschutz und Rüstung.
+6
+7
+8
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1453).
 Eingefügt durch Art. 12 Abs. 1 der Nachrichtendienstverordnung vom 4. Dez. 2000
 (SR 510.291).
+Eingefügt durch Ziff. I der V vom 1. Mai 2002 (AS 2002 1453).
 
 3
 
 172.214.1
 
 Bundeskanzlei und eidgenössische Departemente
+
+2 Zur Verfolgung dieses Ziels nimmt die Direktion für Sicherheitspolitik für diese
+
+Geschäfte folgende Funktionen wahr:
+a.
+
+Sie leitet aus den strategischen Zielen des Bundesrates und des Departementschefs oder der Departementschefin die entsprechenden politischen
+Vorgaben zuhanden der Departementsführung ab und steuert deren inhaltliche Umsetzung durch die Gruppen und Ämter des Departements.
+
+b.
+
+Sie schafft die politischen Voraussetzungen für die Koordination und die
+Durchführung der in die Kompetenz des Departements fallenden zivilen und
+militärischen Massnahmen für die Sicherheit des Landes und den Schutz der
+Bevölkerung.
+
+3 Die
+
+Direktion für Sicherheitspolitik unterstützt überdies den Departementschef
+oder die Departementschefin als Mitglied des Bundesrates in sicherheitspolitisch
+relevanten Geschäften anderer Departemente.
 
 2. Abschnitt: Generalstab
 Art. 6
@@ -260,31 +287,28 @@ Zuständigkeiten
 Dem Generalsstab sind mit folgenden Funktionen und Zuständigkeiten unterstellt:
 a.
 
-die Untergruppe Personelles der Armee:
-1.6 Sie bewirtschaftet die personellen Ressourcen der Armee und ist verantwortlich für die Führung des Gesamtprozesses von der Rekrutierung
-der Stellungspflichtigen und der Personen, die sich freiwillig zum Militärdienst melden, bis zu ihrer Entlassung aus der Armee.
-2. Sie ist zuständig für Entscheide über Ausschlüsse von der Militärdienstleistung und Wiederzulassungen nach den Artikeln 21–23 MG.
-3. Sie ist zuständig für die Ausübung der Disziplinarstrafgewalt bei eidgenössischen Truppen nach Artikel 195 Absatz 2 MStG.
-
-b.7 Der Militärische Nachrichtendienst:
-Er stellt den Nachrichtendienst auf operativer und taktischer Stufe sicher.
-c.
-
-6
-7
-
 4
 
-die Untergruppe Operationen:
-Sie plant die Einsätze der Armee, stellt die operative Führung und die Bereitschaft der Armee sicher.
-Fassung gemäss Anhang 2 Ziff. 1 der V vom 10. April 2002 über die Rekrutierung
-(SR 511.11).
-Fassung gemäss Art. 12 Abs. 1 der Nachrichtendienstverordnung vom 4. Dez.
-(SR 510.291).
+die Untergruppe Personelles der Armee:
 
 Organisationsverordnung - VBS
 
 172.214.1
+
+1.9 Sie bewirtschaftet die personellen Ressourcen der Armee und ist verantwortlich für die Führung des Gesamtprozesses von der Rekrutierung
+der Stellungspflichtigen und der Personen, die sich freiwillig zum Militärdienst melden, bis zu ihrer Entlassung aus der Armee.
+2. Sie ist zuständig für Entscheide über Ausschlüsse von der Militärdienstleistung und Wiederzulassungen nach den Artikeln 21–23 MG.
+3. Sie ist zuständig für die Ausübung der Disziplinarstrafgewalt bei eidgenössischen Truppen nach Artikel 195 Absatz 2 MStG.
+b.10 Der Militärische Nachrichtendienst:
+Er stellt den Nachrichtendienst auf operativer und taktischer Stufe sicher.
+
+9
+10
+
+c.
+
+die Untergruppe Operationen:
+Sie plant die Einsätze der Armee, stellt die operative Führung und die Bereitschaft der Armee sicher.
 
 d.
 
@@ -320,6 +344,17 @@ i.
 die Untergruppe Friedensförderung und Sicherheitskooperation:
 Sie stellt die operationelle Umsetzung des Armeeauftrages Friedensförderung sowie die Sicherheitskooperation in den Bereichen Friedensunterstützung und Rüstungskontrolle/Abrüstung sicher.
 
+Fassung gemäss Anhang 2 Ziff. 1 der V vom 10. April 2002 über die Rekrutierung
+(SR 511.11).
+Fassung gemäss Art. 12 Abs. 1 der Nachrichtendienstverordnung vom 4. Dez.
+(SR 510.291).
+
+5
+
+172.214.1
+
+Bundeskanzlei und eidgenössische Departemente
+
 3. Abschnitt: Heer
 Art. 8
 
@@ -354,13 +389,7 @@ d.
 
 Es formuliert Ausbildungsvorgaben für die Fortbildungsdienste der Truppe.
 
-5
-
-172.214.1
-
 Art. 9
-
-Bundeskanzlei und eidgenössische Departemente
 
 Unterstellte Verwaltungseinheiten und ihre Funktionen
 
@@ -399,8 +428,12 @@ e.
 
 das Kommando Armee-Ausbildungszentrum Luzern:
 Es leitet die Grundausbildung der höheren Kader der Armee und steuert die
-Ausbildung der Einheitskommandanten und die Fachausbildung der Kommandanten und Führungsgehilfen.
 
+Organisationsverordnung - VBS
+
+172.214.1
+
+Ausbildung der Einheitskommandanten und die Fachausbildung der Kommandanten und Führungsgehilfen.
 f.
 
 das Bundesamt für Kampftruppen:
@@ -420,10 +453,6 @@ das Bundesamt für Logistiktruppen:
 Es stellt die Grundausbildung der Sanitäts-, Veterinär-, Versorgungs-, Rettungs-, Material- und Transporttruppen sowie die Logistik aller Truppen und
 die Ausbildungsunterstützung bei der Truppe sicher.
 
-Organisationsverordnung - VBS
-
-172.214.1
-
 4. Abschnitt: Luftwaffe
 Art. 10
 
@@ -437,9 +466,12 @@ Art. 11
 Unterstellte Verwaltungseinheiten und ihre Funktionen
 
 Der Luftwaffe sind mit folgenden Funktionen unterstellt:
-a.8 Die Untergruppe Operationen der Luftwaffe:
+a.11 Die Untergruppe Operationen der Luftwaffe:
 Sie gewährleistet die Bereitschaft und den Einsatz der Luftwaffe und stellt
 hierzu den Nachrichtendienst sicher.
+
+11
+
 b.
 
 das Bundesamt für Ausbildung der Luftwaffe:
@@ -450,6 +482,15 @@ c.
 das Bundesamt für Betriebe der Luftwaffe:
 Es gewährleistet den Betrieb und die truppennahe Instandhaltung der Flugzeugflotten, der Fliegerführungs- und Übermittlungseinrichtungen sowie der
 für den Einsatz und die Ausbildung notwendigen Infrastruktur.
+
+Fassung gemäss Art. 12 Abs. 1 der Nachrichtendienstverordnung vom 4. Dez. 2000
+(SR 510.291).
+
+7
+
+172.214.1
+
+Bundeskanzlei und eidgenössische Departemente
 
 5. Abschnitt: Gruppe Rüstung
 Art. 12
@@ -474,23 +515,12 @@ c.
 Sie stellt die Instrumente für die materialwirtschaftliche Steuerung bereit
 und pflegt sie.
 
+d.12 Sie bietet als Kompetenzzentrum für landestopografische Belange des Bundes räumliche Referenzdaten an.
 Art. 13
 
 Unterstellte Verwaltungseinheiten und ihre Funktionen
 
 Der Gruppe Rüstung sind mit folgenden Funktionen unterstellt:
-
-8
-
-Fassung gemäss Art. 12 Abs. 1 der Nachrichtendienstverordnung vom 4. Dez. 2000
-(SR 510.291).
-
-7
-
-172.214.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 a.
 
 die Zentralverwaltung:
@@ -505,6 +535,24 @@ Bauten:
 Sie nehmen als Beschaffungsstellen in den zugewiesenen Bereichen die
 Systemführung über den gesamten Lebensweg des Armeematerials sowie der
 Verteidigungs-, Betriebs- und Ausbildungsbauten wahr und stellen die betriebswirtschaftliche Steuerung der Nutzungsphase sicher.
+
+c.13 das Bundesamt für Landestopographie:
+Es führt die geodätische und die topografische Landesvermessung, erstellt
+das Landeskartenwerk, übt die Oberleitung und Oberaufsicht für die amtliche Vermessung aus und erbringt kommerzielle Dienstleistungen in seinem
+Fachgebiet. Es koordiniert die Datenbedürfnisse der Bundesverwaltung im
+Bereich der geografischen Informationssysteme, indem es ein Kompetenzzentrum führt; dieses ist weisungsberechtigt.
+
+12
+13
+
+8
+
+Eingefügt durch Ziff. I der V vom 1. Mai 2002 (AS 2002 1453).
+Eingefügt durch Ziff. I der V vom 1. Mai 2002 (AS 2002 1453).
+
+Organisationsverordnung - VBS
+
+172.214.1
 
 6. Abschnitt: Oberauditorat
 Art. 14
@@ -544,9 +592,6 @@ Art. 15
 1 Das Bundesamt für Zivilschutz verfolgt entsprechend den politischen Vorgaben
 
 folgende Ziele:
-
-8
-
 a.
 
 Es sorgt in Zusammenarbeit mit den Kantonen und Gemeinden für einen
@@ -556,10 +601,6 @@ b.
 
 Es trägt im Verbund mit seinen Partnern zur Bewältigung solcher Ereignisse
 bei.
-
-Organisationsverordnung - VBS
-
-172.214.1
 
 2
 
@@ -582,6 +623,12 @@ d.
 
 Es überwacht den Vollzug der Bundesvorschriften über den Zivilschutz
 durch die Kantone und Gemeinden.
+
+9
+
+172.214.1
+
+Bundeskanzlei und eidgenössische Departemente
 
 8. Abschnitt: Bundesamt für Sport
 Art. 16
@@ -624,78 +671,76 @@ Aufhebung und Änderung bisherigen Rechts
 
 1 Es werden aufgehoben:
 
-9
+14
+15
+16
+17
+18
+19
+
 10
 
 a.
 
-die Militärorganisationsverordnung vom 18. Oktober 19959 (MOV);
+die Militärorganisationsverordnung vom 18. Oktober 199514 (MOV);
 
 b.
 
-die Militärorganisationsverordnung-VBS vom 27. Oktober 199510 (MOVVBS);
-
-[AS 1995 5275, 1999 1167 Anhang Ziff. 4]
-[AS 1995 5293]
-
-9
-
-172.214.1
-
-Bundeskanzlei und eidgenössische Departemente
+die Militärorganisationsverordnung-VBS vom 27. Oktober 199515 (MOVVBS);
 
 c.
 
-die Verordnung vom 24. Oktober 199011 über das Bundesamt für Rüstungsbetriebe;
+die Verordnung vom 24. Oktober 199016 über das Bundesamt für Rüstungsbetriebe;
 
 d.
 
-der Bundesratsbeschluss vom 3. März 195012 betreffend das Militäramtsblatt;
+der Bundesratsbeschluss vom 3. März 195017 betreffend das Militäramtsblatt;
 
 e.
 
-die Verordnung vom 25. November 199113 über die Umbenennung der «Direktion der Eidgenössischen Militärverwaltung» in «Generalsekretariat» des
+die Verordnung vom 25. November 199118 über die Umbenennung der «Direktion der Eidgenössischen Militärverwaltung» in «Generalsekretariat» des
 EMD;
 
 f.
 
-die Verordnung vom 10. Mai 197214 über die Obliegenheiten der Eidgenössischen Landestopographie;
+die Verordnung vom 10. Mai 197219 über die Obliegenheiten der Eidgenössischen Landestopographie;
+
+[AS 1995 5275, 1999 1167 Anhang Ziff. 4]
+[AS 1995 5293]
+[AS 1990 1842, 1996 157, 1997 2016]
+[AS 1950 252]
+[AS 1992 2]
+[AS 1972 789, 1991 920 Art. 3]
+
+Organisationsverordnung - VBS
+
+172.214.1
 
 g.
 
-die Verordnung des EDI vom 11. Januar 198915 über Organisation und Aufgaben der Eidgenössischen Sportschule Magglingen;
+die Verordnung des EDI vom 11. Januar 198920 über Organisation und Aufgaben der Eidgenössischen Sportschule Magglingen;
 
 h.
 
-die Verordnung vom 19. Dezember 199716 über die Unterstellung der Zentralstelle für Gesamtverteidigung und der Nationalen Alarmzentrale.
+die Verordnung vom 19. Dezember 199721 über die Unterstellung der Zentralstelle für Gesamtverteidigung und der Nationalen Alarmzentrale.
 
-2 Die Aufgabenverordnung vom 9. Mai 197917 wird wie folgt geändert:
+2 Die Aufgabenverordnung vom 9. Mai 197922 wird wie folgt geändert:
 
 Art. 8 und 9
 Aufgehoben
 3 Der Anhang zur RVOV (Liste der Verwaltungseinheiten der Bundesverwaltung)
-erhält die Änderung gemäss Beilage.
 
+erhält die Änderung gemäss Beilage.
 Art. 19
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-11
-12
-13
-14
-15
-16
-17
+20
+21
+22
 
-10
-
-[AS 1990 1842, 1996 157, 1997 2016]
-[AS 1950 252]
-[AS 1992 2]
-[AS 1972 789, 1991 920 Art. 3]
 [AS 1989 196, 1996 3116, 1998 1503]
 [AS 1998 668]
 [AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
@@ -703,21 +748,17 @@ Art. 31 Abs. 2, 1994 1080, 1995 2770 Art. 16, 1998 650, 1999 909 2179 Art. 17 Ab
 2000 243 Anhang Ziff. 3 291 Anhang Ziff. II 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1.
 AS 2001 267 Art. 32 Bst. a]
 
-Organisationsverordnung - VBS
-
-172.214.1
-
-Beilage
-...18
-
-18
-
-Text eingefügt in der RVOV.
-
 11
 
 172.214.1
 
+Bundeskanzlei und eidgenössische Departemente
+
+Beilage
+...23
+
+23
+
 12
 
-Bundeskanzlei und eidgenössische Departemente
+Text eingefügt in der RVOV.
