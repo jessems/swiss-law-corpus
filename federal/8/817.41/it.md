@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1751_1751_1751"
 title: "Ordinanza del 1° marzo 1995 su l'importazione, il transito e l'esportazione di derrate alimentari e oggetti d'uso (OITEDerr)"
 short: "OITEDerr"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1751_1751_1751/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1751_1751_1751-20020501-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1751_1751_1751/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1751_1751_1751-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di derrate alimentari e oggetti d’uso
 817.41
 
 (OITEDerr)
-del 1° marzo 1995 (Stato 30 aprile 2002)
+del 1° marzo 1995 (Stato 29 giugno 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6 cpv. 2, 32 e 37 della legge federale del 9 ottobre 19921 sulle
@@ -34,8 +34,7 @@ Campo d’applicazione
 a.
 
 lo sdoganamento di merci all’importazione, in transito e all’esportazione
-presso gli uffici doganali o al domicilio dello speditore o del destinatario
-autorizzato dalla Direzione generale delle dogane;
+presso gli uffici doganali o al domicilio dello speditore o del destinatario autorizzato dalla Direzione generale delle dogane;
 
 b.
 
@@ -50,8 +49,8 @@ d.
 le esigenze poste alle merci destinate al transito e all’esportazione.
 
 2 L’immagazzinamento in un deposito doganale e l’asportazione da un tale deposito
-
 sono equiparate allo sdoganamento in transito.
+
 Art. 2
 
 Definizioni
@@ -80,16 +79,16 @@ RS 817.0
 1
 
 817.41
-
 Art. 3
 
-Polizia delle derrate alimentari e degli oggetti d’uso e consumo
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Competenze
 
 1 Gli organi di controllo sono gli uffici doganali. Per l’esercizio di tale attività essi
 
 possono chiedere l’intervento degli organi del Controllo cantonale delle derrate alimentari.
+
 2 Gli organi del Controllo cantonale delle derrate alimentari sorvegliano le aziende
 
 che effettuano esportazioni.
@@ -109,6 +108,7 @@ Campionatura
 
 nerale delle dogane l’Ufficio federale della sanità pubblica (Ufficio federale) può
 esigere il prelevamento di campioni di determinate merci.
+
 2 La campionatura è retta dall’ordinanza del 4 giugno 19842 sul prelevamento di
 campioni di derrate alimentari e di oggetti d’uso e consumo (OPCDA).
 3 All’atto di ogni campionatura l’ufficio doganale stende il modulo «Rapporto di
@@ -142,7 +142,7 @@ dall’articolo 45 capoverso 2 lettera c LDerr.
 
 RS 817.94
 
-Importazione, transito ed esportazione di derrate alimentari e oggetti d’uso
+Importazione, transito ed esportazione di derrate alimentari e oggetti d'uso
 
 Art. 7
 
@@ -177,7 +177,7 @@ dall’ufficio doganale.
 cantonale delle derrate alimentari, quest’ultimo decide su:
 a.
 
-ulteriori provvedimenti da adottare secondo gli articoli 28-31 LDerr;
+ulteriori provvedimenti da adottare secondo gli articoli 28–31 LDerr;
 
 b.
 
@@ -194,7 +194,9 @@ Certificato di sanità e salubrità
 
 1 Gli invii d’importazione di derrate alimentari che contengono una parte di carne di
 
-animali della specie bovina, ovina e caprina fino al 20 per cento in massa devono essere accompagnati da un certificato di sanità e salubrità di un’autorità o di un’organizzazione accreditata. Il certificato deve contenere:
+animali della specie bovina, ovina e caprina fino al 20 per cento in massa devono
+essere accompagnati da un certificato di sanità e salubrità di un’autorità o di
+un’organizzazione accreditata. Il certificato deve contenere:
 
 3
 
@@ -216,21 +218,17 @@ d.
 indicazioni di polizia sanitaria;
 
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 675). Le
-derrate alimentari di cui all’art. 8a cpv. 1 possono essere ancora importate senza certificato di sanità e salubrità fino al 31 luglio 2002 (n. II della detta modifica).
+derrate alimentari di cui all’art. 8a cpv. 1 possono essere ancora importate senza certificato di sanità e salubrità fino al 31 lug. 2002 (n. II della detta modifica).
 
 3
 
 817.41
 
-e.
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
-Polizia delle derrate alimentari e degli oggetti d’uso e consumo
-
-la conferma che la carne aggiunta alla derrata alimentare non contiene materiale a rischio ai sensi degli articoli 181 capoverso 1 e 182 capoverso 1 dell’ordinanza del 27 giugno 19954 sulle epizoozie.
-
-2 Gli invii d’importazione di cui al capoverso 1 per i quali non è presentato un certi-
-
-ficato di sanità e salubrità sono respinti alla frontiera.
+e.4 la conferma che la carne aggiunta alla derrata alimentare non contiene materiale a rischio specificato ai sensi degli articoli 179d capoverso 1 e 180c
+capoverso 1 dell’ordinanza del 27 giugno 19955 sulle epizoozie.
+2 Gli invii d’importazione di cui al capoverso 1 per i quali non è presentato un certificato di sanità e salubrità sono respinti alla frontiera.
 
 Capitolo 3: Transito
 Art. 9
@@ -246,6 +244,7 @@ Principio
 
 slazione svizzera sulle derrate alimentari, sempre che ciò sia richiesto o ammesso
 dalle prescrizioni del Paese di destinazione.
+
 2 Tali merci devono essere esplicitamente contrassegnate.
 
 Art. 11
@@ -282,12 +281,14 @@ l’idoneità al consumo delle derrate destinate all’esportazione.
 zioni legali del Paese di destinazione applicabili alle merci in questione.
 
 4
+5
 
 4
 
+Nuovo testo giusta il n. II 2 dell'O del 23 giu. 2004 (RU 2004 3065).
 RS 916.401
 
-Importazione, transito ed esportazione di derrate alimentari e oggetti d’uso
+Importazione, transito ed esportazione di derrate alimentari e oggetti d'uso
 
 Art. 13
 
@@ -301,19 +302,17 @@ assegnazione di un numero di controllo d’esportazione vanno indirizzate all’
 federale. Alla domanda devono essere allegate:
 a.
 
-le prescrizioni legali del Paese di destinazione determinanti per le derrate
-alimentari destinate all’esportazione;
+le prescrizioni legali del Paese di destinazione determinanti per le derrate alimentari destinate all’esportazione;
 
 b.
 
-l’attestazione del Controllo cantonale delle derrate alimentari in cui si certifica che le derrate alimentari soddisfano alle esigenze poste dal Paese di
-destinazione.
+l’attestazione del Controllo cantonale delle derrate alimentari in cui si certifica che le derrate alimentari soddisfano alle esigenze poste dal Paese di destinazione.
 
 2 Inoltrando la domanda l’azienda che effettua esportazioni si dichiara disposta ad
+
 autorizzare l’accesso alla sua azienda ai rappresentanti del Paese di destinazione
 nell’ambito dell’ispezione operata dal Controllo cantonale delle derrate alimentari.
 Sottostanno all’obbligo del segreto secondo l’articolo 42 LDerr.
-
 Art. 14
 
 Controllo all’esportazione
@@ -343,13 +342,14 @@ d’istruzione e di perfezionamento per i funzionari doganali.
 
 817.41
 
-Polizia delle derrate alimentari e degli oggetti d’uso e consumo
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Capitolo 7: Rimedi giuridici
 Art. 18
 1 Contro le decisioni degli uffici doganali adottate in correlazione con la presente
 
 ordinanza può essere interposto ricorso presso l’Ufficio federale.
+
 2 Il termine di ricorso è retto dall’articolo 55 capoverso 2 LDerr.
 
 Capitolo 8: Disposizioni finali
@@ -360,12 +360,12 @@ Diritto previgente: abrogazione
 Sono abrogati:
 a.
 
-l’ordinanza del 28 ottobre 19325 che regola il controllo alla frontiera delle
+l’ordinanza del 28 ottobre 19326 che regola il controllo alla frontiera delle
 derrate alimentari e degli oggetti di uso e consumo importati;
 
 b.
 
-il regolamento del 30 dicembre 19256 concernente l’assunzione, l’istruzione
+il regolamento del 30 dicembre 19257 concernente l’assunzione, l’istruzione
 e le attribuzioni dei funzionari doganali incaricati del controllo, alla frontiera, delle derrate alimentari e degli oggetti d’uso e consumo.
 
 Art. 20
@@ -374,10 +374,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-5
 6
+7
 
 6
 
-[CS 4 730; RU 1984 679 art. 17 cpv. 1]
+[CS 4 730; RU 1984 679 art. 17 cpv. 1].
 [CS 4 723]
