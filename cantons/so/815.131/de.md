@@ -1,0 +1,283 @@
+---
+jurisdiction: "SO"
+number: "815.131"
+title: "Gesetz über die Schulzahnpflege"
+lang: "de"
+version: "1995-01-01"
+source: "https://www.lexfind.ch/tolv/78359/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15717"
+format: "pdf"
+---
+
+815.131
+Gesetz über die Schulzahnpflege
+Vom 29. Oktober 1944 (Stand 1. Januar 1995)
+
+Der Kantonsrat von Solothurn
+gestützt auf Artikel 70 der Kantonsverfassung vom 23. Oktober 18871)
+beschliesst:
+
+1. Allgemeines
+§ 1*
+1
+Die Schulzahnpflege hat den Zweck, die Zahnschäden und ihre Folgen
+durch vorbeugende Massnahmen und Behandlung zu bekämpfen.
+2
+Die Schulzahnpflege hat die gesamte schulpflichtige Jugend und die Kinder im Kindergarten zu umfassen. Die Einwohnergemeinden sind zu ihrer
+Durchführung verpflichtet.
+§ 2*
+1
+Jede Einwohnergemeinde bestimmt oder wählt einen oder mehrere
+Schulzahnärzte oder eine oder mehrere Schulzahnärztinnen, die im Hauptoder Nebenamt tätig sind. Die Schulzahnärzte oder Schulzahnärztinnen
+benötigen die Berufsausübungsbewilligung eines Kantons.
+2
+Mehrere Gemeinden können sich zur Durchführung der Schulzahnpflege
+zusammenschliessen.
+
+2. Vorbeugende Zahnpflege
+§ 3*
+1
+Die vorbeugende Zahnpflege ist Aufgabe der Eltern, des Schulzahnarztes
+oder der Schulzahnärztin, der Lehrkräfte und der Schulbehörden. Die Gemeinden können die Aufgaben gemäss den §§ 4 und 5 an anderes, besonders geschultes Personal übertragen.
+§ 4*
+1
+Der Schulzahnarzt oder die Schulzahnärztin macht die Kinder mit der
+theoretischen und praktischen Zahnpflege bekannt. Er oder sie hat die Eltern und die Lehrkräfte in geeigneter Weise auf die bestehenden Zahnmängel und ihre Ursachen und Folgen aufmerksam zu machen und an Elternabenden und anderen Veranstaltungen für die vorbeugende Zahnpflege zu wirken.
+
+1)
+
+Es gilt die KV vom 8. Juni 1986.
+
+GS 76, 238
+
+1
+
+815.131
+§ 5*
+1
+Die Lehrkräfte haben in besonderen Unterrichtsstunden und bei passenden Gelegenheiten die Kinder mit der Kenntnis der Zähne, ihrer Krankheiten und ihrer Pflege vertraut zu machen.
+
+3. Untersuchung und Behandlung
+§ 6*
+1
+Der Schulzahnarzt oder die Schulzahnärztin untersucht alljährlich die Kinder auf den Zustand der Zähne und stellt die Zahnmängel fest.
+§ 7
+1
+Nach der Untersuchung werden die behandlungsbedürftigen Kinder vom
+Schulzahnarzt oder von der Schulzahnärztin zur Behandlung der Zähne
+aufgeboten. Eltern, die ihre Kinder auf eigene Kosten durch einen privaten
+Zahnarzt oder eine private Zahnärztin behandeln zu lassen wünschen, haben dies dem Schulzahnarzt oder der Schulzahnärztin mitzuteilen.*
+2
+Die Behandlung besteht in der systematischen Sanierung der Gebisse.
+
+4. Finanzielles
+§ 8*
+1
+Die Kosten der vorbeugenden Zahnpflege (§§ 3-5) und der Reihenuntersuchungen (§ 6) werden von der Gemeinde getragen.
+2
+Die Kosten der Behandlung sind von den Eltern entsprechend ihrer finanziellen Leistungsfähigkeit und ihrer Kinderzahl teilweise oder ganz zu
+übernehmen. Die Höhe der Beitragsleistung der Eltern wird von den Gemeinden in ihren Ausführungsbestimmungen festgelegt.
+3
+Die Gemeinden können in ihren Ausführungsbestimmungen Gemeindebeiträge an überwiegend oder ausschliesslich kosmetische kieferorthopädische Behandlungen aufgrund einer Schweregradliste ausschliessen.
+4
+Für Kinder, die eine auswärtige Schule besuchen, hat die Wohnsitzgemeinde den Kostenanteil zu übernehmen.
+§ 9*
+
+…
+
+§ 10*
+
+…
+
+§ 11*
+
+…
+
+2
+
+5. Aufsicht*
+
+815.131
+
+§ 12*
+1
+Der Kantonszahnarzt oder die Kantonszahnärztin beaufsichtigt den
+Schulzahnpflegedienst in Verbindung mit dem Sanitäts- und dem Erziehungs-Departement.
+
+6. Straf- und Schlussbestimmungen
+§ 13*
+1
+Eltern, die ihre Kinder der durch dieses Gesetz vorgesehenen vorbeugenden Zahnpflege oder den Reihenuntersuchungen entziehen, können durch
+die zuständige Gemeindebehörde nach erfolgloser Mahnung von der Beitragsberechtigung ausgeschlossen werden. Die Beitragsberechtigung kann
+wieder aufleben, sofern das Gebiss des Kindes vollständig saniert ist.
+§ 14*
+
+…
+
+§ 15
+1
+Dieses Gesetz tritt nach Annahme durch das Volk mit der Publikation des
+Abstimmungsergebnisses im Amtsblatt in Kraft.
+2
+…*
+Inkrafttreten am 3. November 1944.
+
+3
+
+815.131
+Änderungstabelle - Nach Beschluss
+Beschluss
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+
+4
+
+Inkrafttreten
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+
+Element
+§1
+§2
+§3
+§4
+§5
+§6
+§ 7 Abs. 1
+§8
+§9
+§ 10
+§ 11
+Titel 5.
+§ 12
+§ 13
+§ 14
+§ 15 Abs. 2
+
+Änderung
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+-
+
+815.131
+Änderungstabelle - Nach Artikel
+Element
+§1
+§2
+§3
+§4
+§5
+§6
+§ 7 Abs. 1
+§8
+§9
+§ 10
+§ 11
+Titel 5.
+§ 12
+§ 13
+§ 14
+§ 15 Abs. 2
+
+Beschluss
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+25.06.1995
+
+Inkrafttreten
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+
+Änderung
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+-
+
+5
