@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Loi fédérale du 21 décembre 1948 sur l'aviation (LA)"
 short: "LA"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20030101-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aviation
 748.0
 
 (LA)1 2
-du 21 décembre 1948 (Etat le 5 novembre 2002)
+du 21 décembre 1948 (Etat le 28 janvier 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 36 et 37ter de la constitution3;4
@@ -2136,9 +2136,7 @@ aéronautiques
 
 que l’émission de bruit et de substances nocives des aéronefs à moteur
 doivent être contrôlées.135
-2 Le département édicte des prescriptions sur les exigences de navigabilité. En accord avec le Département fédéral de l’intérieur, il arrête les
-normes de certification acoustique et d’émission de substances nocives
-des aéronefs à moteur.136
+2 Le département édicte des prescriptions sur les exigences de navigabilité et sur la limitation des émissions sonores et polluantes des aéronefs à moteur.136
 3 L’office édicte un règlement concernant l’examen des aéronefs. Il
 désigne les appareils autres que des aéronefs qui sont soumis à un examen.
 4 Le requérant supporte les frais du contrôle.
@@ -2161,8 +2159,9 @@ Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 1er janv. 1974 (RO 1973 1738 1750; FF 1971 I 287).
 135 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-136 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
+136 Nouvelle teneur selon le ch. II 8 de l'annexe à la LF du 22 mars 2002 sur l'adaptation des
+dispositions du droit fédéral en matière d'organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657)..
 133
 
 31
@@ -2848,7 +2847,6 @@ II. Juridiction
 
 relèvent de la juridiction pénale fédérale.165
 2 L’office est l’autorité administrative compétente pour poursuivre et
-
 juger, selon la procédure prévue par la loi fédérale sur le droit pénal
 administratif166, les contraventions réprimées par l’art. 91.167
 3 L’autorité suisse compétente pourra s’abstenir de poursuivre lorsqu’une infraction aura été commise à bord d’un aéronef étranger dans
