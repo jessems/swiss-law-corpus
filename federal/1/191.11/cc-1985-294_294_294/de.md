@@ -4,8 +4,8 @@ sr: "191.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/294_294_294"
 title: "Verordnung vom 30. Januar 1985 über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/294_294_294/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-294_294_294-20000701-de-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/294_294_294/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-294_294_294-20010301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und konsularischen Vertretungen der Schweiz
 
 191.11
 
-vom 30. Januar 1985 (Stand am 20. Juni 2000)
+vom 30. Januar 1985 (Stand am 22. Mai 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19741
@@ -56,9 +56,9 @@ Stiftung Pro Helvetia, das Auslandschweizersekretariat der Neuen Helvetischen Ge
 bezahlen, ausser wenn sie für die Dienstleistung von Dritten ein Entgelt verlangen
 können.
 
-3 Die Schweizerische Zentrale für Handelsförderung muss für Dienstleistungen im
+3 Die Schweizerische Zentrale für Handelsförderung (OSEC) muss für Dienstleistun-
 
-Rahmen allgemeiner Aufgaben und Aktionen der Exportförderung keine Gebühren
+gen im Rahmen allgemeiner Aufgaben und Aktionen der Exportförderung keine Ge-
 
 AS 1985 294
 1
@@ -73,9 +73,8 @@ Fassung gemäss Ziff. I der V vom 26. Okt. 1988, in Kraft seit 1. Jan. 1989 (AS 
 
 Diplomatische und konsularische Beziehungen
 
-bezahlen. Dienstleistungen, für die sie von Dritten ein Entgelt verlangen kann, sind
-gebührenpflichtig. Das Eidgenössische Departement für auswärtige Angelegenheiten
-regelt bei Bedarf die Einzelheiten.
+bühren bezahlen. Dienstleistungen, für die sie von Dritten ein Entgelt verlangen
+kann, sind gebührenpflichtig. Das Eidgenössische Departement für auswärtige Angelegenheiten regelt bei Bedarf die Einzelheiten.
 4 Liegen Dienstleistungen an Private in einem wesentlichen öffentlichen Interesse, so
 
 bestimmt das Eidgenössische Departement für auswärtige Angelegenheiten, wieweit
@@ -179,19 +178,38 @@ werden.
 2 Im Ausland sind die Gebühren in der entsprechenden Landeswährung zu bezahlen.
 
 Den Umrechnungskurs bestimmen die Vertretungen nach Weisungen des Eidgenössischen Departementes für auswärtige Angelegenheiten.
-Art. 124
+3 Die OSEC besorgt Rechnungsstellung und Inkasso von Gebühren für jene Dienst-
+
+leistungen, die von den diplomatischen und konsularischen Vertretungen erbracht
+werden, welche mit besonderen Exportförderungsaufgaben betraut sind (Exportstützpunkte).4
+Art. 125
 
 Herabsetzung oder Erlass der Gebühren und Auslagen
 
 1 Die Vertretungen können die Gebühr wegen Bedürftigkeit des Gebührenpflichtigen
 
-oder nach Weisungen des Eidgenössischen Departementes für auswärtige
-Angelegenheiten aus anderen wichtigen Gründen herabsetzen oder erlassen.
+oder nach Weisungen des Eidgenössischen Departementes für auswärtige Angelegenheiten aus anderen wichtigen Gründen herabsetzen oder erlassen.
 2 Das Eidgenössische Departement für auswärtige Angelegenheiten kann in Fällen
 
 von Entführungen, Nötigungen, Bedürftigkeit der Begünstigten oder in Fällen, wo
-die Kostenübernahme durch Dritte nicht in Betracht fällt, ausnahmsweise die
-Gebühren und die Auslagen herabsetzen oder erlassen.
+die Kostenübernahme durch Dritte nicht in Betracht fällt, ausnahmsweise die Gebühren und die Auslagen herabsetzen oder erlassen.
+
+3
+4
+5
+
+Fassung gemäss Ziff. I der V vom 26. Okt. 1988, in Kraft seit 1. Jan. 1989 (AS 1988
+1910).
+Eingefügt durch Ziff. I der V vom 4. April 2001, in Kraft seit 1. März 2001 (AS 2001
+1370).
+Fassung gemäss Ziff. I der V vom 5. Juni 2000 (AS 2000 1480).
+
+3
+
+191.11
+
+Diplomatische und konsularische Beziehungen
+
 Art. 13
 
 Verjährung
@@ -201,21 +219,8 @@ Verjährung
 
 Gebührenforderung beim Pflichtigen geltend gemacht wird.
 
-3
-4
-
-Fassung gemäss Ziff. I der V vom 26. Okt. 1988, in Kraft seit 1. Jan. 1989 (AS 1988
-1910).
-Fassung gemäss Ziff. I der V vom 5. Juni 2000 (AS 2000 1480).
-
-3
-
-191.11
-
-Diplomatische und konsularische Beziehungen
-
 2. Abschnitt: Gebühren
-Art. 145
+Art. 146
 
 Passgebühren
 
@@ -257,7 +262,7 @@ Zusätzlich zur Gebühr nach Absatz 1 Buchstaben a und b wird der Zeitaufwand na
 2 Für die Gebührenbemessung nach Absatz 1 Buchstaben a und b zählen angebro-
 
 chene Jahre als volle Jahre.
-Art. 156
+Art. 157
 
 Gebührenansätze für andere Dienstleistungen
 
@@ -267,9 +272,8 @@ Fr.
 a.
 
 b.
-
-5
 6
+7
 
 4
 
@@ -279,14 +283,10 @@ und privaten Urkunden, für jedes Dokument
 2. Für Beglaubigungen von Zivilstandsakten,
 die zur Eintragung in die heimatlichen Zivilstandsregister
 bestimmt sind, werden keine Gebühren erhoben.
+
+30.–
+
 Bestätigungen und Bescheinigungen
-1. Bestätigungen, wie Immatrikulations- und Nationalitätsbescheinigungen, Lebensbescheinigungen usw.
-2. Leichenpässe und Bescheinigungen für Urnentransporte
-
-30.–
-
-30.–
-30.–
 
 Fassung gemäss Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Dez. 1996 (AS 1996
 2976).
@@ -298,7 +298,12 @@ Gebühren der Vertretungen der Schweiz
 191.11
 Fr.
 
-3.
+1.
+
+Bestätigungen, wie Immatrikulations- und Nationalitätsbescheinigungen, Lebensbescheinigungen usw.
+Leichenpässe und Bescheinigungen für Urnentransporte
+
+30.–
 
 Bescheinigungen über gesetzliche Vorschriften
 Für Bestätigungen und Bescheinigungen, die mehr als
@@ -311,8 +316,7 @@ c.
 
 Empfehlungsschreiben
 Für Empfehlungsschreiben, die mehr als eine halbe Stunde
-beanspruchen, wird die Gebühr nach Zeitaufwand nach Artikel 16
-berechnet.
+beanspruchen, wird die Gebühr nach Zeitaufwand nach Artikel 16berechnet.
 
 30.–
 
@@ -324,11 +328,14 @@ und anderen Vermögenswerten, wie Wertpapiere, Sparhefte,
 Schmuck usw. je nach Kalenderjahr oder Bruchteil davon
 2. von amtlichen oder privaten Dokumenten,
 je Kalenderjahr oder Bruchteil davon
-3. Für die kurzfristige Aufbewahrung von Ausweisen,
-Dokumenten, Flugscheinen, Reisechecks und Kreditkarten
-durchreisender Schweizer Staatsangehöriger
+3. Für die kurzfristige Aufbewahrung von Ausweisen, Dokumenten, Flugscheinen, Reisechecks und Kreditkarten durchreisender Schweizer Staatsangehöriger
+
+2.
+3.
 
 Art. 16
+
+30.–
 
 125.–
 
@@ -377,20 +384,15 @@ Handelsauskünfte.
 Für Auskünfte, die nicht mehr als eine Stunde in Anspruch nehmen, werden
 keine Gebühren erhoben, ebenso für Auskünfte an im Konsularkreis domizilierte Firmen, die an der Einfuhr schweizerischer Produkte interessiert sind.
 
-2 Die Gebühr beträgt je halbe Stunde Arbeitsaufwand oder Bruchteil davon 60 Fran-
-
-ken.7
-7
-
-Fassung gemäss Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Dez. 1996 (AS 1996
-2976).
-
 5
 
 191.11
 
 Diplomatische und konsularische Beziehungen
 
+2 Die Gebühr beträgt je halbe Stunde Arbeitsaufwand oder Bruchteil davon 60 Fran-
+
+ken.8
 3 Für einfache mündliche Auskünfte sowie kleinere Verrichtungen werden keine Ge-
 
 bühren erhoben.
@@ -406,14 +408,14 @@ Anwendung anderer Gebührenverordnungen
 
 1 Für Amtshandlungen in Schiffssachen erheben die Vertretungen Gebühren nach
 
-der Verordnung vom 30. Oktober 19858 über die Seeschiffahrtsgebühren.9
+der Verordnung vom 30. Oktober 19859 über die Seeschiffahrtsgebühren.10
 2 Für die Erteilung von Visa erheben die Vertretungen Gebühren nach der Verord-
 
-nung vom 20. April 198310 über die Gebühren zum Bundesgesetz über Aufenthalt
+nung vom 20. April 198311 über die Gebühren zum Bundesgesetz über Aufenthalt
 und Niederlassung der Ausländer.
 3 Für zivilstandsamtliche Dienstleistungen erheben die Vertretungen Gebühren nach
 
-der Verordnung vom 27. Oktober 199911 über die Gebühren im Zivilstandswesen.12
+der Verordnung vom 27. Oktober 199912 über die Gebühren im Zivilstandswesen.13
 
 3. Abschnitt: Schlussbestimmungen
 Art. 19
@@ -426,7 +428,7 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Der Gebührentarif vom 5. September 197313 für die schweizerischen Botschaften
+Der Gebührentarif vom 5. September 197314 für die schweizerischen Botschaften
 und Konsulate wird aufgehoben.
 Art. 21
 
@@ -434,26 +436,41 @@ Art. 21
 
 Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden
 sind, gilt der bisherige Gebührentarif.
-Art. 22
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. April 1985 in Kraft
 8
 9
 10
 11
 12
 13
+14
 
 6
 
+Fassung gemäss Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Dez. 1996 (AS 1996
+2976).
 SR 747.312.4
 Fassung gemäss Ziff. II der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989
 220).
 [AS 1983 537, 1986 1791 Art. 57 Abs. 3. AS 1987 784 Art. 17]. Heute: nach der V vom
 20. Mai 1987 (SR 142.241).
 SR 172.042.110
-Eingefügt durch Art. 17 Ziff. 2 der V vom 27. Okt. 1999 über die Gebühren im
-Zivilstandswesen, in Kraft seit 1. Jan. 2000 (SR 172.042.110).
+Eingefügt durch Art. 17 Ziff. 2 der V vom 27. Okt. 1999 über die Gebühren im Zivilstandswesen, in Kraft seit 1. Jan. 2000 (SR 172.042.110).
 [AS 1973 1513]
+
+Gebühren der Vertretungen der Schweiz
+
+Art. 22
+
+191.11
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. April 1985 in Kraft
+
+7
+
+191.11
+
+8
+
+Diplomatische und konsularische Beziehungen
