@@ -1,0 +1,124 @@
+---
+jurisdiction: "GE"
+number: "F 1 05.21"
+title: "Règlement relatif à la police de la sécurité internationale"
+lang: "fr"
+version: "2005-02-01"
+source: "https://www.lexfind.ch/tolv/171716/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31062"
+format: "pdf"
+---
+
+Règlement relatif à la police de la sécurité
+internationale
+
+F 1 05.21
+
+Tableau historique
+du 16 février 2005
+(Entrée en vigueur : 1 er février 2005)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu l'article 43A de la loi sur la police du 26 octobre 1957,
+arrête :
+
+Chapitre I Missions
+Art. 1 Mission de la police de la sécurité internationale
+La police de la sécurité internationale est chargée de la sécurité de l'aéroport et de la sécurité du milieu diplomatique.
+Art. 2 Missions dans le cadre de la sécurité de l'aéroport
+Les agents assurent à l'intérieur du périmètre de l'aéroport et à sa périphérie immédiate les missions suivantes :
+a) la sécurité des installations aéroportuaires, des bâtiments officiels, du tarmac, des pistes, des avions au sol et du territoire de l'aéroport;
+b) le contrôle des passagers à l'entrée et à la sortie de Suisse comprenant la vérification des documents de voyage et pièces d'identité et la délivrance des passeports d'urgence;
+c) l'octroi de visa selon les instructions de la hiérarchie ou de l'office fédéral des migrations (ODM);
+d) le refoulement des personnes faisant l'objet d'une mesure d'éloignement ou ne remplissant pas les conditions d'admission en Suisse;
+e) le contrôle des personnes et des véhicules se déplaçant dans les bâtiments et sur le territoire de l'aéroport, en application des règlements et des ordres de service internes;
+f) les services spéciaux de sécurité;
+g) la gestion du service asile et rapatriement aéroport (SARA);
+h) le contrôle des personnes lors du franchissement de la frontière ferroviaire (immigration gare Cornavin);
+i) la collaboration avec les autres forces de police en cas d'intervention dans le secteur aéroportuaire;
+j) le contrôle des usagers, des tiers et des véhicules aux abords du périmètre de l'aéroport.
+Art. 3 Missions dans le cadre de la sécurité diplomatique
+Les agents assurent les tâches suivantes :
+a) la surveillance des infrastructures, bâtiments, personnes et événements relevant du domaine diplomatique;
+b) la protection du personnel diplomatique et officiel avec les moyens adaptés aux circonstances;
+c) en première urgence, les mesures de sécurité aux abords des bâtiments diplomatiques et consulaires, des organisations internationales et des représentations d'intérêts
+économiques ou culturels étrangers;
+d) la collaboration avec les autres forces de police en cas d'engagement en relation avec des événements relevant du domaine diplomatique.
+Art. 4 Missions générales
+Les agents peuvent être appelés à exercer d'autres tâches de sécurité et de surveillance sur l'ensemble du territoire cantonal.
+Art. 5 Attributions pénales
+1 Dans le cadre de leurs missions, les agents sont chargés de veiller à l'observation des dispositions suivantes :
+a) règlement de la circulation et du parcage sur l'aéroport (art. 8, al. 2, lettre a, art. 9, lettre a, point 6, art. 12, lettres c et d, du règlement d'exploitation de l'Aéroport international
+de Genève, du 6 avril 2001);
+b) les ordres de service;
+c) les dispositions de la loi fédérale sur les amendes d'ordre, du 24 juin 1970;
+d) les dispositions de la loi fédérale sur la circulation routière (LCR), du 19 décembre 1958.
+2 Ils dressent procès-verbal en cas d'infraction.
+3 Ils dénoncent les infractions qu'ils ne sont pas habilités à poursuivre.
+
+Chapitre II Organisation
+Art. 6 Organisation interne
+1 La police de la sécurité internationale est organisée militairement.
+2 Elle comprend :
+a) un chef de la police de la sécurité internationale;
+b) un chef de la police de la sécurité internationale remplaçant;
+c) des officiers;
+d) des adjudants;
+e) des sergents-majors;
+f) des sergents;
+g) des caporaux et des appointés;
+h) des agents.
+Art. 7 Uniforme et armement
+1 Les agents de la police de la sécurité internationale portent un uniforme et sont armés pour leur service.
+2 L'uniforme et l'armement sont fournis aux frais de l'Etat.
+3 Le département des institutions fixe les modalités d'exécution.
+4 Ils peuvent être appelés à effectuer des missions en civil.
+Art. 8 Horaire
+1 L'horaire est fixé par le chef de la police de la sécurité internationale.
+2 Les ordres de services règlent les modalités d'exécution.
+
+Chapitre III Conditions d'engagement et promotions
+Art. 9 Conditions d'engagement
+1 Les conditions d'engagement sont les suivantes :
+a) être de nationalité suisse ou remplir les conditions de la naturalisation;
+b) être en possession d'un certificat fédéral de capacité ou présenter une formation équivalente;
+c) être âgé au maximum de 35 ans au moment de l'engagement;
+d) avoir une bonne instruction générale;
+e) jouir d'une bonne réputation;
+f) être en bonne condition physique et mesurer pour les hommes au minimum 165 cm, pour les femmes au minimum 160 cm;
+g) être au bénéfice d'un permis de conduire, catégorie B.
+2 Les candidats sont soumis à une visite médicale complète et à des examens destinés à contrôler leurs connaissances et leurs aptitudes.
+Art. 10 Promotions
+1 Les agents qui possèdent les aptitudes et obtiennent les qualifications requises sont promus :
+a) dès la sixième année : appointé;
+b) dès la douzième année : caporal;
+c) pour tous les grades supérieurs, le Conseil d'Etat statue en dernier ressort, compte tenu des compétences, qualités, états de service, ancienneté des candidats et en tenant
+compte des besoins du service.
+2 Les sous-officiers supérieurs et les officiers sont choisis parmi le personnel de la police de la sécurité internationale ayant suivi une formation adéquate, à partir du grade de caporal.
+
+Chapitre IV Dispositions finales et transitoires
+Art. 11 Clause abrogatoire
+
+Le règlement concernant la police de la sécurité internationale, du 13 juin 2001, est abrogé.
+Art. 12 Entrée en vigueur
+Le présent règlement entre en vigueur avec effet au 1 er février 2005.
+Art. 13 Dispositions transitoires
+1 Les contrôleurs de frontière et les chefs de groupe affectés auprès du service de la police frontière sont intégrés à la police de la sécurité internationale.
+2 Ils conservent leur statut antérieur.
+3 Ils n'assurent que les tâches visées à l'article 2, lettres b et c, du présent règlement.
+
+RSG
+
+Intitulé
+
+F 1 05.21
+
+R relatif à la police de la sécurité internationale
+
+Modification : néant
+
+Date d'adoption
+16.02.2005
+
+Entrée en vigueur
+01.02.2005
