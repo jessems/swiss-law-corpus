@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordinanza del DFF del 19 ottobre 1993 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,15 @@ dell’imposta federale diretta
 642.118.2
 
 (Ordinanza sull’imposta alla fonte, OIFo1)
-del 19 ottobre 1993 (Stato 24 aprile 2001)
+del 19 ottobre 1993 (Stato 4 settembre 2001)
 
 Il Dipartimento federale delle finanze,
-visti gli articoli 88 capoverso 4, 90 capoverso 2, 92 capoverso 5, 100 capoverso 3e
-161 capoverso 1 della legge federale del 14 dicembre 19902 sull’imposta federale
-diretta (LIFD) nonché l’articolo 1 lettera b dell’ordinanza del 18 dicembre 19913
-su deleghe di competenza al Dipartimento delle finanze per quanto concerne l’imposta federale diretta,
+visti gli articoli 88 capoverso 4, 90 capoverso 2, 92 capoverso 5,
+100 capoverso 3e 161 capoverso 1 della legge federale del 14 dicembre 19902
+sull’imposta federale diretta (LIFD) nonché l’articolo 1 lettera b dell’ordinanza del
+18 dicembre 19913
+su deleghe di competenza al Dipartimento delle finanze per quanto concerne
+l’imposta federale diretta,
 ordina:
 
 Sezione 1: Persone fisiche con domicilio o dimora fiscale in Svizzera
@@ -43,8 +45,8 @@ contribuenti coniugati e persone ad essi parificate secondo l’articolo 214 cap
 
 c.
 
-coniugi esercitanti entrambi un’attività lucrativa principale in Svizzera (art.
-86 cpv. 2 LIFD);
+coniugi esercitanti entrambi un’attività lucrativa principale in Svizzera
+(art. 86 cpv. 2 LIFD);
 
 d.
 
@@ -83,8 +85,7 @@ L’Amministrazione federale delle contribuzioni stabilisce d’intesa con i Can
 dettagli del calcolo e dell’applicazione delle tariffe nonché della riscossione dell’imposta alla fonte in casi speciali. Essa disciplina in particolare:
 a.
 
-la struttura e l’estensione delle tariffe nonché la loro integrazione nelle
-tariffe cantonali;
+la struttura e l’estensione delle tariffe nonché la loro integrazione nelle tariffe cantonali;
 
 b.
 
@@ -137,9 +138,9 @@ c.
 le indennità giornaliere e gli altri proventi compensativi versati dall’assicuratore direttamente all’assicurato, fatto salvo il capoverso 3.
 
 3 Le indennità giornaliere e gli altri proventi compensativi versati dall’assicuratore
+
 che non sono proporzionali al salario assicurato o possono aggiungersi ad un eventuale reddito da attività lucrativa, sono assoggettati all’imposta alla fonte all’aliquota
 stabilita secondo il numero 1 dell’appendice.
-
 Art. 4
 
 Tassazione ordinaria ulteriore
@@ -214,6 +215,7 @@ Nuovo testo giusta il n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° 
 Imposte
 
 2 Per i gruppi dove la quota di ogni membro non è nota o è difficile da stabilire, ai
+
 fini della determinazione dell’aliquota d’imposta è calcolato il reddito medio pro capite giornaliero.
 3 Per la deduzione dei costi di conseguimento è ammesso un importo forfettario del
 
@@ -238,15 +240,13 @@ Art. 10
 
 Beneficiari di rendite domiciliati all’estero
 
-1 Salve disposizioni contrarie di accordi internazionali, le rendite di cui agli articoli
+1 Salve disposizioni contrarie di accordi internazionali, le rendite di cui agli artico-
 
-95 e 96 LIFD soggiacciono all’imposta alla fonte.
-2 Se l’imposta alla fonte non
+li 95 e 96 LIFD soggiacciono all’imposta alla fonte.
+2 Se l’imposta alla fonte non viene riscossa perché l’imposizione spetta all’altro
 
-viene riscossa perché l’imposizione spetta all’altro
 Stato contraente, il debitore della prestazione imponibile deve farsi confermare per
-scritto che il domicilio del beneficiario è all’estero e verificare periodicamente
-questa situazione.
+scritto che il domicilio del beneficiario è all’estero e verificare periodicamente questa situazione.
 Art. 11
 
 Beneficiari di prestazioni in capitale domiciliati all’estero
@@ -255,6 +255,7 @@ Beneficiari di prestazioni in capitale domiciliati all’estero
 
 all’articolo 96 LIFD, nonché le prestazioni in capitale fondate su un’attività dipendente di diritto pubblico ai sensi dell’articolo 95 LIFD, soggiacciono sempre all’imposta alla fonte conformemente al numero 3 dell’appendice.
 2 L’imposta alla fonte trattenuta è rimborsata senza interessi, se il beneficiario della
+
 prestazione in capitale:
 
 4
@@ -353,7 +354,6 @@ La presente ordinanza entra in vigore il 1° gennaio 1995.
 Imposta alla fonte
 
 Appendice6
-
 1.
 
 L’imposta alla fonte sui proventi sostitutivi di cui all’articolo 3 capoverso 3
@@ -365,45 +365,31 @@ La tassazione ordinaria ulteriore di cui all’articolo 4 capoverso 1 OIFo è ef
 
 3.
 
-L’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 11 capoverso 1 OIFo è fissata, tenuto conto degli articoli 36, 38 e 204 LIFD, come segue:
+L’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 11 capoverso 1 OIFo è fissata, tenuto conto degli
+articoli 36, 38 e 204 LIFD, come segue:
 – sui primi
-
-25 000 franchi
-
-0,00%;
-
+– sui seguenti
+– sui seguenti
+– sui seguenti
+– sui seguenti
 – sui seguenti
 
 25 000 franchi
-
-0,15%;
-
-– sui seguenti
-
 25 000 franchi
-
-0,45%;
-
-– sui seguenti
-
 25 000 franchi
-
-0,75%;
-
-– sui seguenti
-
 25 000 franchi
+25 000 franchi
+600 000 franchi
 
-1,15%;
+0,00 %
+0,25 %
+0,75 %
+1,20 %
+2,15 %
+2,60 %.
 
-– sui seguenti
-
-700 000 franchi
-
-2,08%.
-
-Sulle prestazioni in capitale superiori a 825 000 franchi l’imposta alla fonte
-ammonta uniformemente all’1,84 per cento dell’ammontare lordo.
+Sulle prestazioni in capitale superiori a 725 000 franchi l’imposta alla fonte
+ammonta uniformemente al 2,30 per cento dell’ammontare lordo.
 4.
 
 6
@@ -431,8 +417,9 @@ per anno civile;
 fr. 1000.—
 per anno civile.
 
-Introdotta dal n. I dell’O del DFF del 2 ago. 1994, in vigore dal 1° gen. 1995 (RU 1994
-1788).
+Introdotta dal n. I dell’O del DFF del 2 ago. 1994, in vigore dal 1° gen. 1995
+(RU 1994 1788). Aggiornato giusta il n. I dell’O del DFF del 6 lug. 2001, in vigore
+dal 1° gen. 2002 (RU 2001 2132).
 
 7
 

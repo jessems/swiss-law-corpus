@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Verordnung des EFD vom 19. Oktober 1993 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)"
 short: "QStV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,14 @@ bei der direkten Bundessteuer
 642.118.2
 
 (Quellensteuerverordnung, QStV)
-vom 19. Oktober 1993 (Stand am 24. April 2001)
+vom 19. Oktober 1993 (Stand am 4. September 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 88 Absatz 4, 90 Absatz 2, 92 Absatz 5, 100 Absatz 3
-und 161 Absatz 1 des Bundesgesetzes vom 14. Dezember 19901 über die direkte
-Bundessteuer (DBG)
-sowie auf Artikel 1 Buchstabe b der Verordnung vom 18. Dezember 19912 über
-Kompetenzzuweisungen bei der direkten Bundessteuer an das Finanzdepartement,
+und 161 Absatz 1 des Bundesgesetzes vom 14. Dezember 19901
+über die direkte Bundessteuer (DBG)
+sowie auf Artikel 1 Buchstabe b der Verordnung vom 18. Dezember 19912
+über Kompetenzzuweisungen bei der direkten Bundessteuer an das Finanzdepartement,
 verordnet:
 
 1. Abschnitt:
@@ -42,7 +42,8 @@ alleinstehende Steuerpflichtige;
 
 b.
 
-verheiratete und ihnen nach Artikel 214 Absatz 2 DBG gleichgestellte Steuerpflichtige;
+verheiratete und ihnen nach Artikel 214 Absatz 2 DBG gleichgestellte
+Steuerpflichtige;
 
 c.
 
@@ -98,8 +99,7 @@ Abs. 2 DBG);
 
 d.
 
-das Vorgehen bei 13. Monatslohn, Gratifikation, Teilzeit- oder Nebenerwerb, Heimarbeit usw., wobei in Abweichung von Artikel 1 Absatz 3
-proportionale Steuersätze festgelegt werden können;
+das Vorgehen bei 13. Monatslohn, Gratifikation, Teilzeit- oder Nebenerwerb, Heimarbeit usw., wobei in Abweichung von Artikel 1 Absatz 3 proportionale Steuersätze festgelegt werden können;
 
 e.
 
@@ -110,22 +110,19 @@ Art. 3
 
 Ersatzeinkünfte
 
-1 Der Quellensteuer
+1 Der Quellensteuer unterworfen sind nach Artikel 84 Absatz 2 DBG alle an die
 
-unterworfen sind nach Artikel 84 Absatz 2 DBG alle an die
 Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere
 gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende
 Kapitalleistungen.
-
 2 Nach dem entsprechenden Tarif gemäss Artikel 1 Absatz 1 werden an der Quelle
-besteuert:
 
+besteuert:
 a.
 
 Kapitalabfindungen für wiederkehrende Leistungen unter Berücksichtigung
 der Erwerbseinkünfte zu dem Steuersatz, der sich ergäbe, wenn anstelle der
-einmaligen Leistung eine entsprechende jährliche Leistung ausbezahlt
-würde;
+einmaligen Leistung eine entsprechende jährliche Leistung ausbezahlt würde;
 
 b.
 
@@ -137,10 +134,9 @@ c.
 Taggelder und übrige Ersatzeinkünfte, welche der Versicherer direkt dem
 Versicherten ausrichtet, unter Vorbehalt von Absatz 3.
 
-3 Zum Satz gemäss Ziffer 1 des Anhangs werden Taggelder und übrige Ersatzein-
-
-künfte an der Quelle besteuert, welche der Versicherer nicht nach Massgabe des versicherten Verdienstes ausrichtet oder die neben ein allfälliges Erwerbseinkommen
+3 Zum Satz gemäss Ziffer 1 des Anhangs werden Taggelder und übrige Ersatzeinkünfte an der Quelle besteuert, welche der Versicherer nicht nach Massgabe des versicherten Verdienstes ausrichtet oder die neben ein allfälliges Erwerbseinkommen
 treten können.
+
 Art. 4
 
 Nachträgliche ordentliche Veranlagung
@@ -156,10 +152,8 @@ Quellensteuerverordnung
 
 ren gemäss Artikel 90 Absatz 2 DBG durchgeführt. Die an der Quelle abgezogenen
 Steuern werden zinslos angerechnet. Die ordentliche Veranlagung wird auch beibehalten, wenn die vorerwähnte Limite vorübergehend oder dauernd wieder unterschritten wird.
-2 Die nachträgliche ordentliche Veranlagung richtet sich nach dem im Wohnsitzkan-
+2 Die nachträgliche ordentliche Veranlagung richtet sich nach dem im Wohnsitzkanton herrschenden Bemessungssystem. Artikel 218 DBG ist bei der nachträglichen ordentlichen Veranlagung nicht anwendbar.
 
-ton herrschenden Bemessungssystem. Artikel 218 DBG ist bei der nachträglichen
-ordentlichen Veranlagung nicht anwendbar.
 Art. 54
 
 Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
@@ -220,9 +214,9 @@ ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tages
 3 Für den Abzug der Gewinnungskosten ist eine Pauschale von 20 Prozent der Brut-
 
 toeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
-4 Naturalleistungen werden in der Regel nach den für die eidgenössische Alters-
+4 Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und
 
-und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+Hinterlassenenversicherung geltenden Ansätzen bewertet.
 Art. 8
 
 Verwaltungsrätinnen und Verwaltungsräte
@@ -256,9 +250,7 @@ Art. 11
 Im Ausland wohnhafte Empfängerinnen und Empfänger
 von Kapitalleistungen
 
-1 Kapitalleistungen gemäss Artikel 96 DBG sowie Kapitalleistungen aus öffentlich-
-
-rechtlichem Arbeitsverhältnis im Sinne von Artikel 95 DBG unterliegen ungeachtet
+1 Kapitalleistungen gemäss Artikel 96 DBG sowie Kapitalleistungen aus öffentlichrechtlichem Arbeitsverhältnis im Sinne von Artikel 95 DBG unterliegen ungeachtet
 der staatsvertraglichen Regelung immer der Quellensteuer gemäss Ziffer 3 des Anhangs.
 
 4
@@ -297,11 +289,9 @@ Art. 14
 
 Örtliche Zuständigkeit
 
-1 Unter
+1 Unter Vorbehalt von Absatz 2 hat der Schuldner der steuerbaren Leistung alle
 
-Vorbehalt von Absatz 2 hat der Schuldner der steuerbaren Leistung alle
 Steuerabzüge nach den Tarifen und Weisungen seines Wohnsitz-, Sitz- oder Betriebsstättekantons vorzunehmen und diesem gleichen Kanton abzuliefern. Steht diesem Kanton nach Artikel 107 DBG die Steuer nicht zu, so leitet er sie an den berechtigten Kanton weiter.
-
 2 Im Einvernehmen mit den beteiligten Kantonen kann der Schuldner der steuerba-
 
 ren Leistung in den Fällen nach Absatz 1, zweiter Satz, die Steuer nach dem Tarif
@@ -362,6 +352,7 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 Quellensteuerverordnung
 
 Anhang5
+
 1.
 
 Die Quellensteuer auf Ersatzeinkünften nach Artikel 3 Absatz 3 QStV beträgt 1 Prozent der Bruttoleistungen.
@@ -374,78 +365,64 @@ erfolgt, wenn die Bruttoeinkünfte in einem Kalenderjahr 120 000 Franken
 
 3.
 
-Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel 11 Absatz 1 QStV beträgt in Berücksichtigung der Artikel 36, 38 und
-204 DBG:
+Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel
+11 Absatz 1 QStV beträgt in Berücksichtigung der Artikel 36, 38 und 204
+DBG:
 – auf den ersten
-25 000 Franken
-0,00 %;
-–
-
-auf den weiteren
-
-25 000 Franken
-
-0,15 %;
-
-–
-
-auf den weiteren
+– auf den weiteren
+– auf den weiteren
+– auf den weiteren
+– auf den weiteren
+– auf den weiteren
 
 25 000 Franken
-
-0,45 %;
-
-–
-
-auf den weiteren
-
 25 000 Franken
-
-0,75 %;
-
-–
-
-auf den weiteren
-
 25 000 Franken
+25 000 Franken
+25 000 Franken
+600 000 Franken
 
-1,15 %;
+0,00 %
+0,25 %
+0,75 %
+1,20 %
+2,15 %
+2,60 %.
 
-–
-
-auf den weiteren
-
-700 000 Franken
-
-2,08 %.
-
-Auf Kapitalleistungen über 825 000 Franken beträgt die Quellensteuer einheitlich 1,84 Prozent des Bruttobetrages.
+Auf Kapitalleistungen über 725 000 Franken beträgt die Quellensteuer einheitlich 2,30 Prozent des Bruttobetrages.
 4.
 
 5
 
 Die Quellensteuer wird nach Artikel 12 QStV nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger betragen als:
-– bei Künstlerinnen, Künstlern,
-Fr. 300.– insgesamt
-Sportlerinnen, Sportlern, Referentinnen
-pro Schuldner der
-und Referenten
+– bei Künstlerinnen, Künstlern, Sportlerinnen, Sportlern, Referentinnen und
+Referenten (Art. 92 DBG)
+
+Fr. 300.–
+insgesamt pro Schuldner der
 steuerbaren Leistung;
-(Art. 92 DBG)
+
 – bei Verwaltungsrätinnen und
-Fr. 300.–
 Verwaltungsräten (Art. 93 DBG)
-im Kalenderjahr;
-– bei Hypothekargläubigerinnen und
+
 Fr. 300.–
+insgesamt pro Schuldner der
+steuerbaren Leistung;
+
+– bei Hypothekargläubigerinnen und
 Hypothekargläubigern (Art. 94 DBG)
+
+Fr. 300.–
 im Kalenderjahr;
+
 – bei Renten (Art. 95 und 96 DBG)
+
 Fr. 1000.–
 im Kalenderjahr.
 
-Eingefügt durch Ziff. I der V des EFD vom 2. Aug. 1994, in Kraft seit 1. Jan. 1995 (AS
-1994 1788).
+Eingefügt durch Ziff. I der V des EFD vom 2. Aug. 1994 (AS 1994 1788).
+Bereinigt gemäss Ziff. I der V des EFD vom 6. Juli 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2132).
 
 7
 
