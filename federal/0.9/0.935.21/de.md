@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuten vom 27. September 1970 der Weltorganisation für Tourismus (WTO) (mit Anhang)"
 short: "WTO"
 lang: "de"
-version: "1997-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/19971024/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-19971024-de-pdf-a.pdf"
+version: "2001-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20010929/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20010929-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -543,7 +543,7 @@ Robert C. Lonati
 Weltorganisation für Tourismus. Statuten
 
 0.935.21
-Anhang
+Anhang5
 
 Finanzordnung
 1. Die Finanzperiode der Organisation beträgt zwei Jahre.
@@ -551,9 +551,11 @@ Finanzordnung
 3. Das Budget wird aus Beiträgen der Mitglieder nach einem Schlüssel, der von der
 Versammlung beschlossen wird und auf dem Stand der wirtschaftlichen Entwicklung sowie der Bedeutung des Fremdenverkehrs in jedem Land beruht, und aus
 anderen Einkünften der Organisation finanziert.
-4. Das Budget wird in US-Dollar erstellt. Die Beitragszahlungen müssen in dieser
-Währung erfolgen. Dies soll aber nicht ausschliessen, dass der Generalsekretär,
-insoweit als er durch die Versammlung dazu ermächtigt wird, auch andere Währungen zur Zahlung von Mitgliedsbeiträgen annehmen kann.
+4. Das Budget wird in Euro erstellt. Die Beitragszahlungen der Mitglieder erfolgen
+in Euro oder in jeder anderen von der Versammlung festgelegten Währung oder
+Währungskombination. Allerdings kann der Generalsekretär bis zu einem von der
+Versammlung festgelegten Betrages auch andere Währungen zur Zahlung von
+Mitgliedsbeiträgen annehmen.
 5. Ein allgemeiner Fonds wird eingerichtet. Alle Mitgliedsbeiträge, die aufgrund
 von Ziffer 3 erfolgen, anderweitige Einkünfte sowie Vorauszahlungen aus dem
 Betriebsmittelfonds werden dem allgemeinen Fonds gutgeschrieben. Die Verwaltungsausgaben und jene Ausgaben, die für das allgemeine Programm bestimmt sind,
@@ -574,9 +576,10 @@ entsprechenden Sitzung der Versammlung zu übermitteln.
 10. Die Versammlung genehmigt die einzelnen Jahresbudgets für den Zeitraum von
 zwei Jahren, ebenso seine jährliche Aufteilung und die Betriebsrechnung für jedes
 Jahr.
-11. Die Abrechnung der Organisation für das vergangene Finanzjahr wird durch den
-Generalsekretär an die Rechnungsprüfer und an das zuständige Organ des Rates
-weitergeleitet. Die Prüfer haben dem Rat und der Versammlung Bericht zu legen.
+5
+
+Bereinigt gemäss Beschluss der Generalversammlung vom 29. Sept. 2001, provisorisch
+angewendet seit 29. Sept. 2001 (AS 2017 3803).
 
 13
 
@@ -584,6 +587,9 @@ weitergeleitet. Die Prüfer haben dem Rat und der Versammlung Bericht zu legen.
 
 Dienstleistungsgewerbe
 
+11. Die Abrechnung der Organisation für das vergangene Finanzjahr wird durch den
+Generalsekretär an die Rechnungsprüfer und an das zuständige Organ des Rates
+weitergeleitet. Die Prüfer haben dem Rat und der Versammlung Bericht zu legen.
 12. Die Mitglieder der Organisation haben ihren Beitrag im ersten Monat des Finanzjahres, für den er fällig ist, zu bezahlen. Die Mitglieder sind von der Höhe ihres
 Beitrages, wie dieser von der Versammlung festgelegt wurde, sechs Monate vor
 Beginn des Finanzjahres, auf welches er sich bezieht, zu informieren. Der Rat kann
@@ -621,7 +627,7 @@ Robert C. Lonati
 
 Weltorganisation für Tourismus. Statuten
 
-Geltungsbereich am 18. Dezember 20155
+Geltungsbereich am 18. Dezember 20156
 Vertragsstaaten
 
 Ratifikation
@@ -668,7 +674,7 @@ Côte d’Ivoire
 Deutschland
 Dominikanische Republik
 Dschibuti
-5
+6
 
 8. Mai
 1973

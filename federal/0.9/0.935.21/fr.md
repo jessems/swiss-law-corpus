@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuts du 27 septembre 1970 de l'Organisation mondiale du tourisme (OMT) (avec annexe)"
 short: "OMT"
 lang: "fr"
-version: "1997-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/19971024/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-19971024-fr-pdf-a.pdf"
+version: "2001-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20010929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20010929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -549,7 +549,7 @@ Robert C. Lonati
 Organisation mondiale du tourisme. Statuts
 
 0.935.21
-Annexe
+Annexe4
 
 Règles de financement
 1. La période financière de l’Organisation est de deux ans.
@@ -558,10 +558,11 @@ Règles de financement
 3. Le budget est financé au moyen des contributions des Membres selon une
 méthode de répartition à déterminer par l’Assemblée et basée sur le niveau de développement économique ainsi que sur l’importance du tourisme international de
 chaque pays, et au moyen d’autres recettes de l’Organisation.
-4. Le budget sera formulé en dollars des Etats-Unis. La monnaie de paiement des
-contributions des Membres est le dollar des Etats-Unis. Toutefois, le Secrétaire
-général peut accepter d’autres monnaies pour le paiement des contributions des
-Membres, jusqu’à concurrence du montant autorisé par l’Assemblée.
+4. Le budget est formulé en euros. La monnaie de paiement des contributions des
+Membres est l’euro ou toute autre monnaie ou combinaison de monnaies stipulée par
+l’Assemblée. Toutefois, le Secrétaire général peut accepter d’autres monnaies pour
+le paiement des contributions des Membres jusqu’à concurrence du montant autorisé
+par l’Assemblée.
 5. Un Fonds général est établi. Toutes les contributions effectuées en qualité de
 Membre conformément au par. 3, les ressources diverses et toute avance sur le
 Fonds de roulement seront créditées au Fonds général. Les dépenses d’administration et les dépenses relatives au programme général seront effectuées par le débit
@@ -583,9 +584,10 @@ l’Assemblée. Les prévisions du Conseil sont communiquées au moins trois moi
 avant la date de la réunion correspondante de l’Assemblée.
 10. L’Assemblée approuve le budget par année pour la période de deux ans et sa
 répartition pour chaque année ainsi que les comptes de gestion pour chaque année.
-11. Les comptes de l’Organisation pour l’exercice financier écoulé sont communiqués par le Secrétaire général aux Commissaires aux comptes ainsi qu’à l’organe
-compétent du Conseil.
-Les Commissaires aux comptes font rapport au Conseil et à l’Assemblée.
+
+4
+
+Mise à jour selon la mod. de l’Assemblée générale du 29 sept. 2001, appliquée provisoirement depuis le 29 sept. 2001 (RO 2017 3803).
 
 13
 
@@ -593,6 +595,9 @@ Les Commissaires aux comptes font rapport au Conseil et à l’Assemblée.
 
 Services
 
+11. Les comptes de l’Organisation pour l’exercice financier écoulé sont communiqués par le Secrétaire général aux Commissaires aux comptes ainsi qu’à l’organe
+compétent du Conseil.
+Les Commissaires aux comptes font rapport au Conseil et à l’Assemblée.
 12. Les Membres de l’Organisation effectuent le versement de leur contribution
 dans le premier mois de l’exercice financier pour lequel elle est due. Le montant de
 cette contribution, décidé par l’Assemblée, sera communiqué aux Membres six mois
@@ -632,7 +637,7 @@ Robert C. Lonati
 
 Organisation mondiale du tourisme. Statuts
 
-Champ d’application le 18 décembre 20154
+Champ d’application le 18 décembre 20155
 Etats parties
 
 Ratification
@@ -834,7 +839,7 @@ Chypre
 1981
 1975
 
-4
+5
 
 Entrée en vigueur
 
@@ -1133,11 +1138,11 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Arubaa
-Curaçaoa
+Aruba a
+Curaçao a
 Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)a
-Sint Maartena
+Sint Eustatius et Saba) a
+Sint Maarten a
 Pérou
 Philippines
 
