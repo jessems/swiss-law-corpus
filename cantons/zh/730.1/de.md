@@ -1,0 +1,246 @@
+---
+jurisdiction: "ZH"
+number: "730.1"
+title: "Energiegesetz"
+lang: "de"
+version: "2005-04-01"
+source: "https://www.lexfind.ch/tolv/126951/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
+format: "pdf"
+---
+
+Energiegesetz
+
+730.1
+
+Energiegesetz
+(vom 19. Juni 1983)1
+I. Allgemeines
+§ 1. Dieses Gesetz bezweckt,
+Zweck
+eine ausreichende, wirtschaftliche und umweltschonende Energieversorgung zu fördern;
+b)12 die Effizienz der Energieanwendung zu fördern;
+c) die einseitige Abhängigkeit von einzelnen Energieträgern zu verhüten oder zu mindern;
+d) die Anwendung erneuerbarer Energien zu fördern.
+a)
+
+§ 2. Staat und Gemeinden können in Körperschaften und Anstal- Energieten des öffentlichen und des privaten Rechts an der Versorgung mit versorgung
+durch Staat
+Elektrizität, Gas und Wärme mitwirken.13
+und Gemeinden
+Diese Unternehmen werden nach kaufmännischen Grundsätzen
+geführt.
+§ 3. Unternehmen gemäss § 2 Abs. 1 geben Energie grundsätzlich Tarifgestaltung
+gestützt auf allgemein verbindliche Gebühren für Anschluss und Lieferung ab. Der Verkauf zu Tagespreisen ist zulässig, um überschüssige
+Energiemengen bestmöglich zu nutzen.
+Bei der Festsetzung der Gebühren werden nach Möglichkeit die
+tatsächlichen Kosten und die Art des Energiebezugs berücksichtigt.
+
+II. Energieplanung
+§ 4. Die Energieplanung des Staates ist Sache des Regierungs- 1. Energieplanung des
+rates, der dem Kantonsrat darüber Bericht erstattet.
+Staates
+Sie ist im Bereich der Energieversorgung und -nutzung Entschei- a) Zuständigkeit
+dungsgrundlage für Massnahmen der Raumplanung, Projektierung
+von Anlagen und Förderungsmassnahmen.
+Sie dient den Gemeinden als Grundlage für ihre Energieplanung.
+§ 5. Die Gemeinden und die in der Energieversorgung tätigen b) Mitwirkung
+Unternehmen sind zur Mitwirkung an der Energieplanung verpflichtet. Sie sind rechtzeitig anzuhören und liefern, wie die Verbraucher,
+dem Staat die für die Energieplanung erforderlichen Auskünfte.
+
+1. 4. 05 - 48
+
+1
+
+730.1
+
+Energiegesetz
+
+c) Inhalt
+
+§ 6. Die Energieplanung des Staates enthält eine Beurteilung des
+künftigen Bedarfs und Angebots an Energie im Kanton. Sie legt die
+anzustrebende Entwicklung der Energieversorgung und -nutzung fest
+und bezeichnet die dazu notwendigen staatlichen Mittel und Massnahmen. Sie bestimmt, welcher Anteil der Abwärme insbesondere aus
+Kehrichtverbrennungs- und Abwasserreinigungsanlagen zu nutzen
+ist.7
+Die Energieplanung berücksichtigt Energiekonzepte und Sachpläne des Bundes, der Nachbarkantone und der Gemeinden.
+Die Energieplanung wird periodisch überprüft und nötigenfalls
+den veränderten Verhältnissen angepasst.
+
+2. Energieplanung der
+Gemeinden
+
+§ 7. Die Gemeinden können für ihr Gebiet eine eigene Energieplanung durchführen. Der Regierungsrat kann einzelne Gemeinden
+oder die Gemeinden eines zusammenhängenden Energieversorgungsgebiets zur Durchführung einer Energieplanung verpflichten.
+Die Energieplanung kann für das Angebot der Wärmeversorgung
+mit leitungsgebundenen Energieträgern Gebietsausscheidungen enthalten, die insbesondere bei Massnahmen der Raumplanung als Entscheidungsgrundlage dienen.
+Die kommunale Energieplanung unterliegt der Genehmigung des
+Regierungsrates.
+
+Effiziente
+Energieanwendung;
+Richtlinien
+
+§ 8.12 Die staatliche und die kommunale Energieplanung enthalten Richtlinien für eine effiziente Energieanwendung, die für Unternehmen gemäss § 2 Abs. 1 verbindlich sind.
+
+III. Besondere Massnahmen
+1. Energiesparmassnahmen
+Installationspflicht
+
+§ 9.10 Neue, zentral beheizte Gebäude mit mindestens fünf
+Wärmebezügern sind mit Geräten zur Erfassung und Regulierung des
+individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+§ 10.8
+
+Höchstanteil
+an nichterneuerbaren Energien
+
+§ 10 a.9 Neubauten müssen so ausgerüstet werden, dass höchstens 80% des zulässigen Energiebedarfs für Heizung und Warmwasser
+mit nichterneuerbaren Energien gedeckt werden.
+
+2
+
+Energiegesetz
+
+730.1
+
+§ 10 b.6 Der Regierungsrat kann für ortsfeste Elektroheizungen Ergänzung
+mit Wasserverteilsystemen vorschreiben, dass sie innert angemessener von Elektroheizungen
+Frist mit einer Wärmepumpe ergänzt werden.
+§ 11. Der Einbau von Klimaanlagen bedarf einer Bewilligung der Klimaanlagen
+Gemeinde.
+Die Bewilligung ist zu erteilen, wenn ein Gebäude nach Verwendungszweck oder Standort auf eine solche Anlage angewiesen ist.
+Anlagen mit geringer Leistung können von der Bewilligungspflicht
+befreit werden.
+§ 12. Die Installation und der Ersatz von Heizungen von Freiluft- Beheizte
+Schwimmbäder
+und von Hallenbädern bedarf einer Bewilligung der Gemeinde.
+und Heizungen
+Freiluftbäder und Heizungen im Freien sind mit erneuerbaren im Freien
+Energien oder nicht anders nutzbarer Abwärme zu betreiben. Abweichungen sind möglich für Aussensitzplätze sowie bei Heizungen im
+Freien, wenn Gefahren nicht anders abwendbar sind. Bei Freiluftbädern dürfen vom 1. Mai bis zum 30. September elektrische Wärmepumpen eingesetzt werden.7
+§ 12 a.6 Kompostierbare Abfälle, die nicht dezentral kompostiert Kompostierwerden können, sind unter Ausschöpfung des Energiepotentials in bare Abfälle
+zentralen Anlagen zu marktfähigen Produkten zu verwerten, soweit
+dies technisch möglich und wirtschaftlich ist.
+§ 13. Die Bewilligung von Heizanlagen mit einer geeigneten Dezentrale
+Leistungsgrösse kann mit der Auflage zur Erstellung einer Wärme- Wärmekraftkopplungskraftkopplungsanlage verbunden werden.
+anlagen
+Die Elektrizitätswerke der Gemeinden sind verpflichtet, Elektrizität aus dezentralen Wärmekraftkopplungsanlagen auf ihrem Gebiet in
+einer für das Netz geeigneten Form abzunehmen. Der Preis richtet sich
+nach den Gestehungskosten für gleichwertige elektrische Energie, die
+das Werk zusätzlich anderweitig beschaffen müsste. Für Werke im Versorgungsgebiet der Elektrizitätswerke des Kantons Zürich und ihrer
+Wiederverkäufer gelten die mengenmässigen Einschränkungen aus
+den Verpflichtungen des Staates gegenüber den Nordostschweizerischen Kraftwerken.
+§ 13 a.9 Grossverbraucher mit einem jährlichen Wärmever- Grossbrauch von mehr als fünf Gigawattstunden oder einem jährlichen verbraucher
+Elektrizitätsverbrauch von mehr als einer halben Gigawattstunde können durch die Direktion der öffentlichen Bauten oder auf ihrem Gebiet durch die Städte Zürich und Winterthur verpflichtet werden, ihren
+Energieverbrauch zu analysieren und zumutbare Massnahmen zur
+Verbrauchsreduktion zu realisieren.
+1. 4. 05 - 48
+
+3
+
+730.1
+
+Energiegesetz
+
+Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe vom Regierungsrat vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten.
+Überdies kann sie der Regierungsrat von der Einhaltung näher zu bezeichnender energietechnischer Vorschriften entbinden.
+Rechtsschutz
+
+§ 14. Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13
+werden gemäss § 329 des Planungs- und Baugesetzes2 in erster Instanz
+durch die Baurekurskommission, in zweiter Instanz durch das Verwaltungsgericht entschieden.
+
+2. Förderung6
+Gemeinden8
+
+§ 15. Die Gemeinden fördern die Information und die Beratung
+in Energiefragen.
+
+Staat
+
+§ 16.12 Der Staat kann die Energieplanung, Massnahmen zur
+rationellen Energienutzung und zur Nutzung von Abwärme und erneuerbaren Energien, die Ausarbeitung von Unterlagen für die Energieversorgung sowie die Information und die berufliche Weiterbildung
+auf den Gebieten der Energieversorgung und -nutzung fördern.
+Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat Subventionen gewähren kann
+1. bis zur Hälfte der beitragsberechtigten Ausgaben
+a) an die Energieplanung der Gemeinden nach ihrer finanziellen
+Leistungsfähigkeit;
+b) an Projekte und Anlagen zur Erprobung der Rückgewinnung
+von Energie, energiesparender Systeme oder erneuerbarer
+Energien;
+2. bis 80% der beitragsberechtigten Ausgaben von privaten Vereinigungen, soweit diese im Auftrag des Staates wesentliche öffentliche
+Aufgaben der Information, der Beratung und der beruflichen Weiterbildung auf dem Gebiet der Energieversorgung und -nutzung
+erfüllen;
+3. bis höchstens 400 Franken pro einsparbare oder nutzbare Jahresmegawattstunde an Massnahmen zur rationellen Energienutzung
+sowie zur Nutzung von Abwärme und erneuerbaren Energien.
+
+4
+
+Energiegesetz
+
+730.1
+
+IV. Schlussbestimmungen
+§ 17. Der Regierungsrat regelt durch Verordnung die Durchfüh- Vollzug
+rung der staatlichen Energieplanung sowie Rechte und Pflichten der
+Beteiligten im Sinne von § 5. Ebenso regelt er die Einzelheiten und
+Übergangsbestimmungen zu den besondern Massnahmen gemäss Abschnitt III.
+Die Verordnung bedarf der Genehmigung durch den Kantonsrat.
+§ 18. Wer den Bestimmungen der §§ 10, 11, 12 und 13 sowie aus- Strafführenden Erlassen zu § 9 zuwiderhandelt, wird mit Haft oder Busse bestimmung
+bestraft.
+§ 19. Das Gesetz über die Raumplanung und das öffentliche Bau- Änderung
+recht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt bisherigen
+Rechts
+geändert: . . .4
+§ 20. Dieses Gesetz untersteht der Volksabstimmung.
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens5.
+
+Inkrafttreten
+
+Übergangsbestimmungen10
+1.11
+2.7 Während der Geltungsdauer des Energienutzungsbeschlusses vom
+14. Dezember 19903 finden die §§ 12 Abs. 2 und 13 Abs. 2 des
+Energiegesetzes keine Anwendung.
+3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre
+nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall
+wirtschaftlich ist.
+
+1
+
+OS 48, 757.
+700.1.
+3 SR 730.0.
+4 Text siehe OS 48, 757.
+5 In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
+2
+
+1. 4. 05 - 48
+
+5
+
+730.1
+6
+
+Energiegesetz
+
+Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
+(OS 53, 302).
+7 Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
+(OS 53, 302).
+8 Aufgehoben durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober
+1997 (OS 54, 120).
+9 Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober
+1997 (OS 54, 120).
+10 Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober
+1997 (OS 54, 120).
+11 Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002
+(OS 57, 157).
+12 Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003
+(OS 58, 115).
+13 Fassung gemäss G über selbstständige Gemeindeanstalten vom 25. Oktober
+2004 (OS 60, 71). In Kraft seit 1. April 2005 (OS 60, 73).
+
+6
