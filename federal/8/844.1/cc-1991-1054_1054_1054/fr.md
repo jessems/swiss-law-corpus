@@ -4,8 +4,8 @@ sr: "844.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054"
 title: "Ordonnance du 17 avril 1991 concernant l'amélioration du logement dans les régions de montagne"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20010801-fr-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20021101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20021101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,17 @@ dans les régions de montagne
 
 844.1
 
-du 17 avril 1991 (Etat le 17 juillet 2001)
+du 17 avril 1991 (Etat le 12 novembre 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 22, al. 1, de la loi fédérale du 20 mars 19701 concernant l’amélioration
 du logement dans les régions de montagne (dénommée ci-après «loi»),
 arrête:
 
-Section I: Dispositions générales
+Section I
+
+Dispositions générales
+
 Art. 1
 
 Principe
@@ -78,8 +81,8 @@ terminés autant que possible d’une seule traite.
 
 le début des travaux ou accorder des prolongations de délai.
 4 La promesse d’une aide financière devient caduque si les conditions liées au début
-et à la continuation ininterrompue des travaux ne sont pas remplies.
 
+et à la continuation ininterrompue des travaux ne sont pas remplies.
 Art. 4
 
 Adjudication des travaux
@@ -115,9 +118,12 @@ L’aide financière n’est accordée qu’après l’octroi d’un permis de c
 
 Amélioration du logement dans les régions de montagne – O
 
+Section 2
+
 844.1
 
-Section 2: Exigences en matière de construction
+Exigences en matière de construction
+
 Art. 8
 1 L’amélioration du logement doit tenir compte des besoins des occupants.
 2 Les améliorations importantes s’opèrent selon l’ordonnance du 12 mai 19894 con-
@@ -125,7 +131,10 @@ Art. 8
 cernant la surface nette habitable, le nombre et la dimension des pièces (programme), l’aménagement de la cuisine et l’équipement sanitaire.
 3 Les nouvelles constructions doivent remplir les exigences prescrites à l’al. 2.
 
-Section 3: Frais de construction
+Section 3
+
+Frais de construction
+
 Art. 9
 1 En règle générale, aucune aide financière n’est accordée pour des améliorations si
 
@@ -139,7 +148,10 @@ pas être dépassées.
 30 novembre 19817 relative à la loi fédérale encourageant la construction et
 l’accession à la propriété de logements.
 
-Section 4: Situation personnelle et financière
+Section 4
+
+Situation personnelle et financière
+
 Art. 10
 
 Situation personnelle
@@ -220,9 +232,12 @@ du 14 décembre 1990 sur l’impôt fédéral direct (RS 642.11).
 
 Amélioration du logement dans les régions de montagne – O
 
+Section 5
+
 844.1
 
-Section 5: Loyers
+Loyers
+
 Art. 13
 1 Les loyers fixés pour les logements doivent être approuvés par les autorités canto-
 
@@ -231,7 +246,10 @@ nales.
 
 prises en matière de loyers.
 
-Section 6: Maintien de la destination et remboursement
+Section 6
+
+Maintien de la destination et remboursement
+
 Art. 14
 
 Détournement de la destination première
@@ -292,6 +310,10 @@ compris l’intérêt calculé au taux hypothécaire moyen.
 Habitat
 
 5 L’office fédéral fixe le taux hypothécaire moyen applicable.
+6 Le rapport entre la durée pendant laquelle l’objet a été effectivement utilisé conformément à l’affectation prévue et la durée d’affectation (art. 29, al. 1, de la loi du
+5 octobre 1990 sur les subventions9), est déterminant pour le calcul du montant du
+remboursement. La durée d’affection est arrêtée à 30 ans. En cas de rigueur excessive, il est possible de réduire le montant du remboursement, voire de renoncer à
+tout remboursement.10
 
 Art. 16
 
@@ -313,14 +335,17 @@ le coût de revient net (coût brut moins les contributions et les prestations e
 des collectivités et des tiers), plus les dépenses autorisées qui augmentent la valeur
 de l’immeuble, et les droits d’habitation usuels sur le marché, c’est-à-dire les frais
 occasionnés au propriétaire.
-Art. 17a9
+Art. 17a11
 
 Décisions sur la restitution de subventions
 
 L’office fédéral statue sur la restitution de subventions fédérales (art. 13, al. 6, de la
 loi).
 
-Section 7: Procédure
+Section 7
+
+Procédure
+
 Art. 18
 
 Demandes
@@ -328,6 +353,8 @@ Demandes
 Les demandes doivent être adressées au canton, accompagnées des annexes suivantes:
 
 9
+10
+11
 
 6
 
@@ -343,6 +370,15 @@ des meubles s’il s’agit d’un nouveau bâtiment; coupes et façades);
 c.
 
 Un devis détaillé décrivant les travaux à exécuter;
+RS 616.1
+Introduit par le ch. I de l’O du 16 oct. 2002 (RO 2002 3485).
+Introduit par le ch. 24 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
+peuvent étre déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+en vigueur depuis le 1er janv. 1994 (RS 173.51).
+
+Amélioration du logement dans les régions de montagne – O
+
+844.1
 
 d.
 
@@ -356,15 +392,7 @@ e.
 
 Tous autres documents permettant de porter un jugement sur la demande.
 
-Introduit par le ch. 24 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent étre déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
-
-Amélioration du logement dans les régions de montagne – O
-
 Art. 19
-
-844.1
 
 Renseignements sur le revenu et la fortune
 
@@ -412,20 +440,20 @@ joints au décompte.
 qu’immédiatement avant la remise du décompte; cependant, en cas de paiement par
 acomptes, l’attestation prouvant que la mention a été faite sera jointe à la demande
 de paiement.
+
+7
+
+844.1
+
+Habitat
+
 4 Le canton vérifie le décompte et contrôle les travaux et les bâtiments une fois
 
 achevés. Il soumet à l’office fédéral sa proposition d’approbation.
 5 L’office fédéral fixe le montant définitif de l’aide financière sur la base de cette
 
 proposition.
-
-7
-
-844.1
-
 Art. 23
-
-Habitat
 
 Versement
 
@@ -448,7 +476,10 @@ Examen par l’office fédéral
 L’office fédéral se réserve le droit de demander et d’examiner tous les documents
 utiles au traitement de la demande et du décompte par le canton.
 
-Section 8: Droit de gage des artisans
+Section 8
+
+Droit de gage des artisans
+
 Art. 26
 
 Exercice
@@ -456,7 +487,8 @@ Exercice
 1 Les artisans,
 
 entrepreneurs, fournisseurs ou architectes désireux d’exercer leur
-droit de gage conformément à l’art. 15 de la loi doivent l’annoncer par écrit au canton et rendre vraisemblable que leur créance est compromise. La déclaration sera accompagnée des pièces prouvant l’existence de la créance et indiquant son importance.
+droit de gage conformément à l’art. 15 de la loi doivent l’annoncer par écrit au canton et rendre vraisemblable que leur créance est compromise. La déclaration sera
+accompagnée des pièces prouvant l’existence de la créance et indiquant son importance.
 2 Le canton fixe au maître d’ouvrage un délai pour se prononcer au sujet de la
 
 créance annoncée.
@@ -465,7 +497,14 @@ créance annoncée.
 ment des subventions promises et invitera par lettre recommandée le maître d’ouvrage à régler la créance dans un délai à déterminer. Cette injonction sera faite sous
 menace d’inviter publiquement, aux frais du maître d’ouvrage, tous les artisans, entrepreneurs, fournisseurs et architectes à annoncer leurs créances au canton dans les
 20 jours, si satisfaction n’est pas donnée au requérant et sous réserve de l’art. 27.
+
+8
+
+Amélioration du logement dans les régions de montagne – O
+
 Art. 27
+
+844.1
 
 Constatation et contestation de la créance
 
@@ -476,12 +515,6 @@ faire valoir son droit en justice. Le droit de gage s’éteint si le délai n�
 
 une créance par un jugement passé en force et que celle-ci ne soit pas réglée dans les
 20 jours, la publication a lieu selon l’art. 26, al. 3. Cette publication sera faite dans
-8
-
-Amélioration du logement dans les régions de montagne – O
-
-844.1
-
 la Feuille officielle suisse du commerce, dans la feuille officielle cantonale et, à la
 discrétion du canton, dans d’autres journaux. Il convient de relever à ce propos que
 les créances qui n’ont pas été annoncées dans le délai fixé ne seront pas prises en
@@ -498,7 +531,10 @@ lui propose de verser la part de la Confédération correspondant à la prestati
 
 fédéral, le canton répartit le montant total disponible des prestations fédérales en espèces entre les ayants droit proportionnellement au montant de leurs créances.
 
-Section 9: Dispositions finales
+Section 9
+
+Dispositions finales
+
 Art. 29
 
 Exécution par la Confédération
@@ -522,30 +558,34 @@ Art. 31
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 13 janvier 197110 concernant l’amélioration du logement dans les
+L’ordonnance du 13 janvier 197112 concernant l’amélioration du logement dans les
 régions de montagne est abrogée.
-Art. 32
 
-Disposition transitoire
-
-Les demandes déposées après l’entrée en vigueur de la modification du 5 octobre
-199011 de la loi seront traitées selon les dispositions de la présente ordonnance.
-Art. 33
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er mai 1991.
-10
-11
+12
 
 [RO 1971 186, 1975 1458, 1976 1534 1962, 1979 152 676, 1981 99, 1989 233,
 1991 370 annexe ch. 19]
-RO 1991 202
 
 9
 
 844.1
 
-10
+Art. 32
 
 Habitat
+
+Disposition transitoire
+
+Les demandes déposées après l’entrée en vigueur de la modification du 5 octobre
+199013 de la loi seront traitées selon les dispositions de la présente ordonnance.
+Art. 33
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er mai 1991.
+
+13
+
+10
+
+RO 1991 202
