@@ -1,0 +1,58 @@
+---
+jurisdiction: "FR"
+number: "821.17.42"
+title: "Beschluss betreffend Anerkennung der schweizerischen Podologen-Fachschulen"
+lang: "de"
+version: "2003-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.17.42/versions/5486/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/5560"
+format: "lexwork"
+---
+
+821.17.42
+
+Beschluss betreffend Anerkennung der schweizerischen Podologen-Fachschulen
+
+vom 11.06.1985 (Fassung in Kraft getreten am 01.01.2003)
+
+Der Staatsrat des Kantons Freiburg
+
+gestützt auf das Sanitätsgesetz vom 6. Mai 1943;
+
+gestützt auf Artikel 92 Abs. 3 der Ausführungsverordnung vom 16. März 1948 zum Sanitätsgesetz vom 3. Mai 1943;
+
+auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
+
+beschliesst:
+
+###### Art. 1
+
+<sup>1</sup> Die folgenden schweizerischen Podologen-Fachschulen werden als öffentliche Schulen anerkannt:
+
+- a) die Ecole de pédicures in Genf;
+- b) die Ecole de pédicures in Lausanne;
+- c) die Podologen-Fachschule des Schweizerischen Podologen-Verbandes in Olten.
+
+###### Art. 2
+
+<sup>1</sup> Der Beschluss vom 2. April 1948 ist aufgehoben.
+
+###### Art. 3
+
+<sup>1</sup> Die Direktion für Gesundheit und Soziales wird mit dem Vollzug dieses Beschlusses beauftragt. Dieser tritt sofort in Kraft. Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+BL/AGS 1985 f 146 / d 148
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 11.06.1985 | Erlass | Grunderlass | 11.06.1985 | BL/AGS 1985 f 146 / d 148 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 11.06.1985 | 11.06.1985 | BL/AGS 1985 f 146 / d 148 |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
