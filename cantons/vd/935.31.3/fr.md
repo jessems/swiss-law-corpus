@@ -1,0 +1,168 @@
+---
+jurisdiction: "VD"
+number: "935.31.3"
+title: "RÈGLEMENT sur la délégation des compétences aux communes en matière d'auberges et de débits de boissons et sur le registre des licences"
+lang: "fr"
+version: "2003-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d0c3de14-cfb2-4ec9-8c5e-5f4d3422ea23/html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/18654"
+format: "portal-html"
+---
+
+RÈGLEMENT
+
+sur la délégation des compétences aux communes en matière d'auberges et de débits de boissons et sur le registre des licences
+
+(RCADB)
+
+du 8 janvier 2003
+
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+
+vu les articles 6 et 8 de la loi du 26 mars 2002 sur les auberges et les débits de boissons[^1]
+
+vu le préavis du Département de l'économie
+
+arrête
+
+# Titre I Dispositions générales
+
+###### Art. 1 Objet
+
+<sup>1</sup> Le présent règlement vise à déterminer les conditions d'octroi et d'exercice d'une délégation des compétences aux communes, en matière d'auberges et de débits de boissons, conformément à l'article 6 de la loi sur les auberges et les débits de boissons (ci-après : la loi)[^1] .
+
+<sup>2</sup> Les modalités de la délégation des compétences font l'objet de conventions entre le canton et les communes qui ont demandé ladite délégation.
+
+###### Art. 2 Exceptions (art. 10 de la loi)
+
+<sup>1</sup> Le règlement ne s'applique pas au contrôle de la formation professionnelle et à la reconnaissance des diplômes et autres certificats, qui restent de la seule compétence du Département de l'économie (ci-après : le département) .
+
+# Titre II Délégation des compétences (art. 6 de la loi)
+
+###### Art. 3 Réserve[^2]
+
+<sup>1</sup> Les compétences en matière d'autorisations spéciales (article 21 de la loi[^1] ) ne sont en principe pas déléguées aux communes.
+
+<sup>2</sup> Le département définit par directive les catégories d'autorisations spéciales qui peuvent être déléguées aux communes. Les autres autorisations spéciales restent de la compétence du département.
+
+###### Art. 4 Collaboration intercommunale
+
+<sup>1</sup> Plusieurs communes peuvent, dans le cadre d'une collaboration intercommunale, exercer les compétences déléguées en application de l'article 6 de la loi[^1] .
+
+<sup>2</sup> Elles établissent un dossier de coordination et déposent une demande unique au département.
+
+<sup>3</sup> Le dossier de coordination établit clairement la part du travail et des dépenses échéant à chaque commune.
+
+###### Art. 5 Demande[^3]
+
+<sup>1</sup> Les municipalités qui entendent faire usage de la délégation des compétences en matière d'auberges et de débits de boissons en font la demande écrite auprès du département, sous la forme d'un dossier de soumission.
+
+<sup>2</sup> Le dossier de soumission doit mentionner clairement s'il s'agit d'une demande de délégation totale des compétences, ou limitée à certaines catégories de licences d'établissements ou d'autorisations simples au sens de l'article 4 de la loi[^1] .
+
+###### Art. 6 Conditions d'octroi[^4]
+
+<sup>1</sup> L'octroi de la délégation des compétences est soumis aux conditions suivantes :
+
+- a. les communes doivent disposer des infrastructures suffisantes, notamment en matière informatique (connexion à Internet, logiciels ad hoc, etc.) ;
+- b. les communes doivent disposer d'une dotation suffisante en personnel formé aux tâches résultant de la délégation des compétences, conformément à la lettre c) ci-dessous ;
+- c. le personnel en charge des compétences en matière de loi sur les auberges et les débits de boissons[^1] doit avoir suivi les cours d'introduction et suivre régulièrement les cours de perfectionnement organisés par la police cantonale du commerce ;
+- d. les communes doivent être en mesure de veiller au maintien de la sécurité, de l'ordre et du repos public conformément à l'article 43 de la loi sur les communes[^5] , et de faire face aux débordements engendrés par les établissements soumis à la loi, comme par exemple les bagarres, les nuisances sonores, le dépassement des heures de fermeture. En particulier, la délégation de compétence ne peut être accordée que si les communes possèdent du personnel qualifié capable d'effectuer les contrôles imposés par l'ordonnance fédérale sur la protection contre les nuisances sonores et les rayons laser[^6] , lors de manifestations (Ordonnance son et laser) et par le règlement sur le contrôle obligatoire des installations d'amplification du son et à rayon laser, ainsi que les contrôles liés aux problèmes de nuisances sonores pour le voisinage.
+
+###### Art. 7 Examen et transmission
+
+<sup>1</sup> Le département communique la demande au Conseil d'Etat, avec son préavis.
+
+###### Art. 8 Renonciation à la délégation
+
+<sup>1</sup> Les communes qui entendent renoncer à la délégation des compétences en font la demande écrite au département au moins six mois à l'avance.
+
+###### Art. 9 Retrait de la délégation de compétence
+
+<sup>1</sup> La délégation des compétences peut être retirée aux communes par le Conseil d'Etat :
+
+- a. lorsque les conditions de la délégation ne sont durablement plus remplies ;
+- b. lorsque des fautes graves ont été commises dans l'administration des auberges et débits de boissons ;
+- c. lorsqu'une commune se trouve mise en régie au sens des articles 150 et suivants de la loi sur les communes ;
+- d. lorsqu'une commune est mise en gérance au sens des articles 28 et suivants de la loi fédérale réglant la poursuite pour dettes contre les communes et autres collectivités de droit public cantonal[^7] .
+
+# Titre III Haute surveillance de la délégation (art. 7 de la loi)
+
+## Section I Liste des délégations
+
+###### Art. 10 Liste
+
+<sup>1</sup> Le département tient une liste des communes ayant obtenu une délégation des compétences ou renoncé à celle-ci.
+
+<sup>2</sup> Cette liste, annuellement mise à jour, comporte la mention des catégories de licences pour lesquelles les compétences sont déléguées aux différentes communes.
+
+<sup>3</sup> La liste est publiée chaque année dans la Feuille des avis officiels et est consultable en tout temps sur le site Internet du département.
+
+## Section II Contrôles (art. 7, al. 1, de la loi)
+
+###### Art. 11 Contrôles
+
+<sup>1</sup> Le département procède annuellement à des contrôles.
+
+<sup>2</sup> Il vérifie, lors de ses contrôles, que les communes accomplissent leur travail dans le respect de la loi et de ses règlements.
+
+<sup>3</sup> Il établit un rapport à l'attention du Conseil d'Etat.
+
+###### Art. 12 Infraction et sanction
+
+<sup>1</sup> Si une commune est en infraction avec la loi[^1] et ses règlements d'exécution, le département en avise le Conseil d'Etat.
+
+<sup>2</sup> Celui-ci statue sur les sanctions à prendre, comme par exemple un avertissement, une modification de l'étendue de la délégation ou un éventuel retrait de la délégation, conformément à l'article 9.
+
+## Section III Recours (art. 7, al. 2, de la loi)
+
+###### Art. 13 Recours[^8]
+
+<sup>1</sup> Le département reçoit et enregistre les recours qui lui sont adressés à l'encontre d'une décision communale, conformément à l'article 7, alinéa 2, de la loi[^1] .
+
+<sup>2</sup> Les recours sont adressés au département dans un délai de 20 jours à compter de la décision communale.
+
+<sup>3</sup> Si un recours contre une décision touche un ou des établissements relevant à la fois de la compétence du département et de la municipalité, ce recours est adressé directement au Tribunal administratif, dans un délai de 20 jours.
+
+###### Art. 14 Dossier
+
+<sup>1</sup> A l'occasion d'un recours contre une de ses décisions, la commune transmet au département le dossier physique ainsi que copie du dossier informatique.
+
+###### Art. 15 Décision sur recours[^9]
+
+<sup>1</sup> Les décisions sur recours du département peuvent faire l'objet d'un recours au Tribunal administratif.
+
+<sup>2</sup> La loi sur la juridiction et la procédure administratives est applicable.
+
+# Titre IV Registre des licences et autorisations (art. 8 de la loi)[^10]
+
+###### Art. 16 Registre central[^11]
+
+<sup>1</sup> Le département tient un registre informatique central de toutes les licences d'établissements et d'autorisations simples au sens de l'article 4 de la loi[^1] .
+
+<sup>2</sup> Les informations contenues par ce registre informatique central y sont versées aussi bien par le département lorsqu'il est compétent que par les communes lorsque celles-ci ont obtenu la délégation des compétences en matière d'auberges et débits de boissons.
+
+###### Art. 17 Registre public
+
+<sup>1</sup> Le département veille à ce qu'une copie du registre central prévu à l'article 16 soit accessible périodiquement au public sur support informatique et périodiquement actualisé. Cette copie du registre central constitue le registre public.
+
+<sup>2</sup> En cas de divergence entre le registre public et le registre central, c'est ce dernier qui fait foi.
+
+# Titre V Dispositions transitoires et finales
+
+###### Art. 18
+
+<sup>1</sup> Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2003.
+
+[^1]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+[^2]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1,2; entrée en vigueur au 01.01.2016)
+[^3]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016)
+[^4]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1 d; entrée en vigueur au 01.01.2016)
+[^5]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^6]: Ordonnance du 24.01.1996 sur la protection contre les nuisances sonores et les rayons laser, lors de manifestations (RS 814.49)
+[^7]: Loi fédérale du 04.12.1947 réglant la poursuite pour dettes contre les communes et autres collectivités de droit public cantonal (RS 282.11)
+[^8]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 2,3; entrée en vigueur au 01.01.2016)
+[^9]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1,2; entrée en vigueur au 01.01.2016)
+[^10]: Historique: Modif. 1 du 16.12.2015 (Modification ; entrée en vigueur au 01.01.2016)
+[^11]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^12]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^13]: Voir l'organigramme de l'Etat de Vaud
