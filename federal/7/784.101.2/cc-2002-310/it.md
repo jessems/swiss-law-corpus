@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/310"
 title: "Ordinanza del 14 giugno 2002 sugli impianti di telecomunicazione (OIT)"
 short: "OIT"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20040101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.2
 
 (OIT)
-del 14 giugno 2002 (Stato 22 dicembre 2003)
+del 14 giugno 2002 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 11 capoverso 2, 31 capoverso 1, 33 capoverso 2, 62 e 64 capoverso 2 della legge del 30 aprile 19971 sulle telecomunicazioni (LTC);
@@ -58,12 +58,8 @@ un determinato luogo;
 b.
 
 impianto collegato per filo: qualsiasi impianto di telecomunicazione oppure
-componente essenziale (modulo) mediante il quale le informazioni sono trasmesse per filo o utilizzate per tale scopo;
-
-c.
-
-impianto terminale di telecomunicazione: qualsiasi impianto o componente
-essenziale (modulo), destinato ad essere connesso in qualsiasi modo, direttamente o indirettamente, ad interfacce di reti di telecomunicazione utiliz-
+componente essenziale (modulo) mediante il quale le informazioni sono
+trasmesse per filo o utilizzate per tale scopo;
 
 RU 2002 2086
 1
@@ -77,13 +73,18 @@ RS 946.51
 
 Telecomunicazioni
 
-zate, interamente o parzialmente, per fornire servizi di telecomunicazione
+c.
+
+impianto terminale di telecomunicazione: qualsiasi impianto o componente
+essenziale (modulo), destinato ad essere connesso in qualsiasi modo, direttamente o indirettamente, ad interfacce di reti di telecomunicazione utilizzate, interamente o parzialmente, per fornire servizi di telecomunicazione
 (art. 3 lett. b LTC);
+
 d.
 
 interfaccia:
 1. un punto terminale di una rete di telecomunicazione utilizzato interamente o parzialmente per fornire servizi di telecomunicazione, ossia un
-punto di collegamento materiale tramite il quale 1’utente può avere accesso alla rete di telecomunicazione (interfaccia di reti di telecomunicazione utilizzata interamente o parzialmente per fornire sevizi di telecomunicazione), come pure le sue specificazioni tecniche, o
+punto di collegamento materiale tramite il quale 1’utente può avere
+accesso alla rete di telecomunicazione (interfaccia di reti di telecomunicazione utilizzata interamente o parzialmente per fornire sevizi di telecomunicazione), come pure le sue specificazioni tecniche, o
 2. un’interfaccia che specifica il cammino radioelettrico tra gli impianti di
 radiocomunicazione (interfaccia radio), come pure le sue specificazioni
 tecniche;
@@ -102,11 +103,13 @@ g.
 
 messa in servizio: la prima installazione e il primo esercizio di un impianto
 di telecomunicazione, indipendentemente dal fatto che la trasmissione o la
-ricezione delle informazioni siano operate con o senza successo da parte degli utenti;
+ricezione delle informazioni siano operate con o senza successo da parte
+degli utenti;
 
 h.
 
-installazione: il fatto di mettere impianti di telecomunicazione in stato di esercizio, in particolare ripararli;
+installazione: il fatto di mettere impianti di telecomunicazione in stato di
+esercizio, in particolare ripararli;
 
 i.
 
@@ -116,14 +119,28 @@ operate con o senza successo.
 2 La messa in servizio di impianti di telecomunicazione è equiparata a un’immis-
 
 sione in commercio se quest’ultima non è già avvenuta conformemente al capoverso 1 lettera f.
-3 Un componente o sottounità destinato ad essere incorporato dall’utente in un im-
+3 Un
 
-pianto di telecomunicazione e suscettibile di incidere sulla conformità del suddetto
-impianto alle esigenze fondamentali è equiparato ad un impianto di telecomunicazione.
+componente, una sottounità o un software destinato ad essere incorporato
+dall’utente in un impianto di telecomunicazione e suscettibile di incidere sulla
+conformità del suddetto impianto alle esigenze fondamentali è equiparato ad un
+impianto di telecomunicazione.3
+
 4 Un kit di montaggio di un impianto di telecomunicazione contenente materiale e
 
 istruzioni necessari al suo montaggio è equiparato ad un impianto di telecomunicazione.
+
+3
+
+2
+
+Nuovo testo giusta il n. I dell'O del 19 gen. 2005 (RU 2005 677).
+
+Impianti di telecomunicazione - O
+
 Art. 3
+
+784.101.2
 
 Interfacce
 
@@ -132,13 +149,7 @@ Interfacce
 tecniche applicabili alle interfacce e ne pubblica la lista sotto forma di ordinanza.
 2 Stabilisce l’ubicazione delle interfacce tenendo conto della prassi internazionale.
 
-2
-
-Impianti di telecomunicazione - O
-
 Art. 4
-
-784.101.2
 
 Norme tecniche
 
@@ -147,14 +158,14 @@ Norme tecniche
 elaborare norme tecniche.
 2 Le norme tecniche definite giusta l’articolo 31 capoverso 2 lettera a LTC sono
 
-pubblicate nel Foglio federale con i titoli e le referenze3.
+pubblicate nel Foglio federale con i titoli e le referenze4.
 Art. 5
 
 Categorie d’impianti
 
 1 L’Ufficio federale determina, tenendo conto della prassi internazionale, le catego-
 
-rie d’impianti e gli impianti che le compongono, e ne compila un elenco4.
+rie d’impianti e gli impianti che le compongono, e ne compila un elenco5.
 2 Una categoria comprende tipi d’impianti considerati simili e le interfacce alle quali
 
 gli impianti sono adibiti. Un impianto può appartenere a più categorie d’impianti.
@@ -178,22 +189,12 @@ e 14.
 
 di valutazione della conformità secondo la presente ordinanza, soggiacciono alle
 disposizioni in materia di offerta e immissione in commercio dell’ordinanza del
-9 aprile 19975 sui prodotti elettrici a bassa tensione e dell’ordinanza del 9 aprile
-19976 sulla compatibilità elettromagnetica. Sono fatti salvi gli articoli 4 e 22–25
-della presente ordinanza.
-4 Devono soddisfare soltanto le esigenze fondamentali dell’articolo 7 capoverso 1
-
-lettera a:
-a.
-
-3
+9 aprile 19976 sui prodotti elettrici a bassa tensione e dell’ordinanza del
 
 4
+
 5
 6
-
-gli impianti di telecomunicazione che provocano interferenze, impiegati
-nell’interesse della sicurezza pubblica o del perseguimento penale da autori-
 
 L’elenco dei titoli delle norme e i rispettivi testi sono ottenibili presso il Centro svizzero
 d’informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo,
@@ -201,7 +202,6 @@ o presso la Protelecom, Laupenstrasse 18a, 3001 Berna.
 Questo elenco è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
 l’Avenir 44, casella postale, 2501 Bienne.
 RS 734.26
-RS 734.5
 
 3
 
@@ -209,12 +209,21 @@ RS 734.5
 
 Telecomunicazioni
 
-tà preposte al perseguimento penale, da autorità competenti per l’esecuzione
+9 aprile 19977 sulla compatibilità elettromagnetica. Sono fatti salvi gli articoli 4 e
+22–25 della presente ordinanza.
+4 Devono soddisfare soltanto le esigenze fondamentali dell’articolo 7 capoverso 1
+
+lettera a:
+a.
+
+gli impianti di telecomunicazione che provocano interferenze, impiegati
+nell’interesse della sicurezza pubblica o del perseguimento penale da autorità preposte al perseguimento penale, da autorità competenti per l’esecuzione
 delle pene e delle misure o da autorità di polizia;
+
 b.
 
 i sistemi di localizzazione e di controllo, impiegati nell’interesse della sicurezza pubblica o del perseguimento penale da autorità preposte al perseguimento penale, da autorità competenti per l’esecuzione delle pene e delle
-misure o da autorità di polizia.7
+misure o da autorità di polizia.8
 
 Art. 7
 
@@ -223,18 +232,16 @@ Esigenze fondamentali
 1 Gli impianti di telecomunicazione devono soddisfare le seguenti esigenze fonda-
 
 mentali:
-a.
-
-la protezione della salute e la sicurezza dell’utente e di ogni altra persona,
+a.9 la protezione della salute e la sicurezza dell’utente e di ogni altra persona,
 comprese le esigenze di sicurezza di cui all’articolo 2 e all’allegato 1 della
-Direttiva 73/23/CEE del 19 febbraio 19738 per il ravvicinamento delle legislazioni degli Stati membri relative al materiale elettrico destinato ad essere
-adoperato entro taluni limiti di tensione (Direttiva 73/23/CEE), ma senza limite inferiore di tensione;
-
+Direttiva 73/23/CEE del Consiglio del 19 febbraio 197310 per il ravvicinamento delle legislazioni degli Stati membri relative al materiale elettrico
+destinato ad essere adoperato entro taluni limiti di tensione, ma senza limite
+di tensione;
 b.
 
 le esigenze in materia di protezione, per quanto concerne la compatibilità
 elettromagnetica, di cui all’articolo 4 e all’allegato 3 della Direttiva 89/336/
-CEE del 3 maggio 19899 per il ravvicinamento delle legislazioni degli Stati
+CEE del 3 maggio 198911 per il ravvicinamento delle legislazioni degli Stati
 membri relative alla compatibilità elettromagnetica (Direttiva 89/336/CEE).
 
 2 Le esigenze sancite nel capoverso 1 lettera b non sono applicabili ai trasmettitori
@@ -246,16 +253,33 @@ lizzare efficacemente lo spettro attribuito alle radiocomunicazioni terrestri o 
 come pure le risorse orbitali al fine di evitare interferenze dannose.
 4 L’Ufficio federale stabilisce, tenendo conto della prassi internazionale, le esigenze
 
-supplementari applicabili, come pure gli impianti di telecomunicazione o le categorie d’impianti ai quali esse si riferiscono. Gli impianti sono sottoposti alle seguenti
-esigenze supplementari:
-
-7
+supplementari applicabili, come pure gli impianti di telecomunicazione o le catego7
 8
-
 9
+10
+
+11
 
 4
 
+RS 734.5
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 4771).
+Nuovo testo giusta il n. I dell'O del 19 gen. 2005 (RU 2005 677).
+GU L 77 del 26.3.1973, pag. 29, modificata dalla direttiva 93/68/CEE del 22 lug. 1993
+(GU L 220 del 30.8.1993, pag. 1). Il testo di siffatta direttiva è ottenibile presso l’Ufficio
+federale dell’energia, Monbijoustrasse 74, 3003 Berna.
+GU n. L 139/19 del 23 mag. 1989, modificata dalla Direttiva 91/263 del 29 apr. 1991 (GU
+n. 128/1 del 23 mag. 1991), la Direttiva 92/31 del 28 apr. 1992 (GU n. L 126/11 del 12
+mag. 1992) e la Direttiva 93/68 del 14 giu. 1993 (GU n. L 220/1 del 30 ago. 1993). Il
+testo di questa direttiva è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
+l’Avenir 44, casella postale, 2501 Bienne.
+
+Impianti di telecomunicazione - O
+
+784.101.2
+
+rie d’impianti ai quali esse si riferiscono. Gli impianti sono sottoposti alle seguenti
+esigenze supplementari:
 a.
 
 devono potere interagire tramite reti con altri impianti ed essere collegati ad
@@ -263,21 +287,9 @@ interfacce di tipo appropriato nell’intera Svizzera;
 
 b.
 
-non devono danneggiare la rete o il suo funzionamento né abusare delle risorse della stessa arrecando quindi un deterioramento inaccettabile del servizio;
-
-Introdotto dal n. I dell'O del 5 dic. 2003 (RU 2003 4771).
-GU n. L 77/29 del 26.3.1973, modificata dalla Direttiva 93/68 del 14 giugno 1993
-(GU n. L 220/1 del 30 agosto 1993). Il testo di questa direttiva è ottenibile presso
-l’Ufficio federale dell’energia, Monbijoustrasse 74, 3003 Berna.
-GU n. L 139/19 del 23 maggio 1989, modificata dalla Direttiva 91/263 del 29 aprile 1991
-(GU n. 128/1 del 23 maggio 1991), la Direttiva 92/31 del 28 aprile 1992
-(GU n. L 126/11 del 12 maggio 1992) e la Direttiva 93/68 del 14 giugno 1993 (GU n. L
-220/1 del 30 agosto 1993). Il testo di questa direttiva è ottenibile presso l’Ufficio federale
-delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne.
-
-Impianti di telecomunicazione - O
-
-784.101.2
+non devono danneggiare la rete o il suo funzionamento né abusare delle
+risorse della stessa arrecando quindi un deterioramento inaccettabile del
+servizio;
 
 c.
 
@@ -307,8 +319,8 @@ Rispetto delle esigenze
 tecniche di cui all’articolo 31 capoverso 2 lettera a LTC soddisfino le esigenze fondamentali per quanto riguarda gli aspetti sottoposti alla disposizione citata.
 2 Chi offre o mette in commercio impianti di telecomunicazione che corrispondono
 
-solo in parte o non corrispondono affatto alle norme tecniche di cui all’articolo 31
-capoverso 2 lettera a LTC deve poter provare che gli impianti soddisfano in altro
+solo in parte o non corrispondono affatto alle norme tecniche di cui all’articolo
+31 capoverso 2 lettera a LTC deve poter provare che gli impianti soddisfano in altro
 modo le esigenze fondamentali per quanto riguarda gli aspetti sottoposti alla disposizione citata.
 Art. 9
 
@@ -316,7 +328,7 @@ Notifica degli impianti di radiocomunicazione
 
 1 Chi desidera offrire o immettere in commercio impianti di radiocomunicazione che
 
-utilizzano bande di frequenza il cui impiego non è armonizzato a livello internazionale deve notificare all’Ufficio federale la sua intenzione. L’Ufficio federale compila l’elenco degli impianti di radiocomunicazione che non devono essere notificati10.
+utilizzano bande di frequenza il cui impiego non è armonizzato a livello internazionale deve notificare all’Ufficio federale la sua intenzione. L’Ufficio federale compila l’elenco degli impianti di radiocomunicazione che non devono essere notificati12.
 2 La notifica fornisce segnatamente informazioni circa le caratteristiche radio degli
 
 impianti e indica, se del caso, il numero d’identificazione dell’organismo di valutazione della conformità (art. 21 OIT). La notifica deve avvenire almeno 4 settimane
@@ -327,8 +339,17 @@ in questione.
 del capoverso 2, che l’impianto di radiocomunicazione non soddisfa le prescrizioni,
 può adottare le misure previste all’articolo 33 capoverso 3 LTC.
 4 L’Ufficio federale emana le necessarie prescrizioni amministrative.
+12
 
+Questo elenco è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
+l’Avenir 44, casella postale, 2501 Bienne.
+
+5
+
+784.101.2
 Art. 10
+
+Telecomunicazioni
 
 Dichiarazione di conformità
 
@@ -338,18 +359,6 @@ una dichiarazione di conformità alle esigenze fondamentali.
 2 La dichiarazione di conformità deve essere redatta dal fabbricante o dal suo man-
 
 datario con sede in Svizzera.
-
-10
-
-Questo elenco è ottenibile presso l’Ufficio federale delle comunicazioni,
-rue de l’Avenir 44, casella postale, 2501 Bienne.
-
-5
-
-784.101.2
-
-Telecomunicazioni
-
 3 Se l’impianto di telecomunicazione è soggetto a più normative che richiedono una
 
 dichiarazione di conformità, è sufficiente una sola dichiarazione.
@@ -372,9 +381,10 @@ d.
 l’identità della persona che firma la dichiarazione di conformità per il fabbricante o per il suo mandatario con sede in Svizzera.
 
 5 Dev’essere redatta in una delle lingue ufficiali della Svizzera o in inglese.
-6 Il fabbricante, il suo mandatario, o se nessuno dei due ha sede in Svizzera, le per-
+6 Il fabbricante, il suo mandatario, o se nessuno dei due ha sede in Svizzera, le
 
-sone responsabili dell’offerta e dell’immissione in commercio, devono poter presentare una copia della dichiarazione di conformità per dieci anni a decorrere dal
+persone responsabili dell’offerta e dell’immissione in commercio, devono poter
+presentare una copia della dichiarazione di conformità per dieci anni a decorrere dal
 giorno di fabbricazione dell’impianto di telecomunicazione. In caso di fabbricazione
 in serie, il termine decorre dalla data di fabbricazione dell’ultimo esemplare.
 Art. 11
@@ -394,15 +404,21 @@ Documentazione tecnica
 
 1 Senza pregiudizio delle disposizioni previste dalle procedure di valutazione della
 
-conformità (allegati II-V), la persona responsabile dell’immissione in commercio
-degli impianti di telecomunicazione che sono stati oggetto di una procedura di valutazione della conformità diversa dall’omologazione deve poter presentare la documentazione tecnica che provi la loro conformità alle esigenze fondamentali.
+conformità (allegati II–V), la persona responsabile dell’immissione in commercio
+degli impianti di telecomunicazione che sono stati oggetto di una procedura di
+valutazione della conformità diversa dall’omologazione deve poter presentare la
+documentazione tecnica che provi la loro conformità alle esigenze fondamentali.
 2 La documentazione tecnica deve contenere almeno quanto segue:
-
-6
 
 a.
 
+6
+
 una descrizione generale dell’impianto di telecomunicazione, preferibilmente corredata di fotografie, che permetta di identificarlo;
+
+Impianti di telecomunicazione - O
+
+784.101.2
 
 b.
 
@@ -410,20 +426,17 @@ disegni di progettazione e fabbricazione nonché elenchi di componenti, sottouni
 
 c.
 
-le descrizioni e spiegazioni necessarie alla comprensione di tali disegni e elenchi e del funzionamento dell’impianto di telecomunicazione;
+le descrizioni e spiegazioni necessarie alla comprensione di tali disegni e
+elenchi e del funzionamento dell’impianto di telecomunicazione;
 
 d.
 
 un elenco delle norme tecniche secondo l’articolo 31 capoverso 2 lettera a
 LTC, applicate interamente o solo in parte, come pure una descrizione e una
-
-Impianti di telecomunicazione - O
-
-784.101.2
-
 spiegazione delle soluzioni adottate per soddisfare le esigenze fondamentali
 di cui all’articolo 7 qualora le norme definite giusta l’articolo 31 capoverso 2
 lettera a LTC non siano state applicate o non esistano;
+
 e.
 
 i risultati dei calcoli di concezione, delle prove effettuate, ecc.;
@@ -489,22 +502,20 @@ procedura della garanzia qualità totale (allegato V).
 
 ticolo 7 capoverso 1 lettera a, gli impianti di radiocomunicazione possono essere
 sottoposti anche alla procedura del controllo di fabbricazione interno (allegato II).
-5 Al fine di provare la loro conformità alle esigenze fondamentali in virtù dell’ar-
-
-ticolo 7 capoverso 1 lettera b, gli impianti di radiocomunicazione possono essere
-sottoposti anche alla procedura prevista agli articoli 6-8 dell’ordinanza del 9 aprile
-199711 sulla compatibilità elettromagnetica. È fatto salvo l’articolo 10 capoverso 1
-della presente ordinanza.
-11
-
-RS 734.5
 
 7
 
 784.101.2
-Art. 14
 
 Telecomunicazioni
+
+5 Al fine di provare la loro conformità alle esigenze fondamentali in virtù dell’ar-
+
+ticolo 7 capoverso 1 lettera b, gli impianti di radiocomunicazione possono essere
+sottoposti anche alla procedura prevista agli articoli 6–8 dell’ordinanza del 9 aprile
+199713 sulla compatibilità elettromagnetica. È fatto salvo l’articolo 10 capoverso 1
+della presente ordinanza.
+Art. 14
 
 Impianti terminali di telecomunicazione collegati per filo
 
@@ -531,7 +542,7 @@ interno (allegato II).
 3 Al fine di provare la loro conformità alle esigenze fondamentali in virtù dell’ar-
 
 ticolo 7 capoverso 1 lettera b, gli impianti terminali di telecomunicazione collegati
-per filo possono essere sottoposti alla procedura prevista negli articoli 6–8 dell’ordinanza del 9 aprile 199712 sulla compatibilità elettromagnetica. È fatto salvo l’articolo 10 capoverso 1 della presente ordinanza.
+per filo possono essere sottoposti alla procedura prevista negli articoli 6–8 dell’ordinanza del 9 aprile 199714 sulla compatibilità elettromagnetica. È fatto salvo l’articolo 10 capoverso 1 della presente ordinanza.
 
 Sezione 3:
 Laboratori di prova e organismi di valutazione della conformità
@@ -541,7 +552,7 @@ Art. 15
 rapporti o rilasciano attestazioni devono essere:
 a.
 
-accreditati conformemente all’ordinanza del 17 giugno 199613 sull’accreditamento e sulla designazione;
+accreditati conformemente all’ordinanza del 17 giugno 199615 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -557,11 +568,13 @@ deve provare con verosimiglianza che le procedure di prova o di valutazione e le
 qualificazioni di detto servizio soddisfano le esigenze svizzere (art. 18 cpv. 2
 LOTC).
 
-12
 13
+14
+15
 
 8
 
+RS 734.5
 RS 734.5
 RS 946.512
 
@@ -577,7 +590,8 @@ Non sono soggetti alla valutazione della conformità e al contrassegno:
 a.
 
 gli impianti di telecomunicazione installati ed esercitati esclusivamente per
-scopi militari o di protezione civile o per altri scopi legati a situazioni straordinarie, sempre che non siano installati ed esercitati su una rete di radiocomunicazione comune ad altri organismi;
+scopi militari o di protezione civile o per altri scopi legati a situazioni straordinarie, sempre che non siano installati ed esercitati su una rete di
+radiocomunicazione comune ad altri organismi;
 
 b.
 
@@ -586,7 +600,8 @@ scopi di sperimentazione tecnica, sulla base di una concessione di radiocomunica
 
 c.
 
-gli impianti di radiocomunicazione che sono oggetto di dimostrazione in virtù di una concessione di radiocomunicazione temporanea rilasciata esclusivamente per tale scopo;
+gli impianti di radiocomunicazione che sono oggetto di dimostrazione in
+virtù di una concessione di radiocomunicazione temporanea rilasciata esclusivamente per tale scopo;
 
 d.
 
@@ -600,7 +615,8 @@ cpv. 4) salvo che si tratti d’impianti acquistabili nei negozi;
 f.
 
 gli impianti di radiocomunicazione che persone aventi domicilio o sede
-all’estero installano temporaneamente ed esercitano per un periodo non superiore a tre mesi, se:
+all’estero installano temporaneamente ed esercitano per un periodo non
+superiore a tre mesi, se:
 1. l’installazione e l’esercizio di tali impianti sono ammessi nel relativo
 Stato e
 2. la potenza e le frequenze degli impianti sono conformi alle prescrizioni
@@ -613,7 +629,7 @@ e a garantire un pilotaggio sicuro degli aeromobili, e che sono riconosciuti a
 tale scopo dall’Ufficio federale dell’aviazione civile; quest’ultimo comunica
 all’Ufficio federale gli impianti riconosciuti;
 
-gbis.14 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per
+gbis.16 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per
 la ricezione dei segnali emessi dalle stazioni di radiofaro e dai satelliti di
 radionavigazione;
 h.
@@ -621,13 +637,13 @@ h.
 gli impianti che servono unicamente alla ricezione di programmi radiofonici
 e televisivi;
 
-hbis. 15 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per
+hbis. 17 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per
 la ricezione della frequenza campione e del segnale orario;
-14
-15
+16
+17
 
-Introdotta dal n. I dell'O del 5 dic. 2003 (RU 2003 4771).
-Introdotta dal n. I dell'O del 5 dic. 2003 (RU 2003 4771).
+Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 4771).
+Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 4771).
 
 9
 
@@ -637,24 +653,20 @@ Telecomunicazioni
 
 i.
 
-gli impianti terminali di telecomunicazione collegati per filo installati ed esercitati esclusivamente per scopi di sperimentazione tecnica, sulla base di
+gli impianti terminali di telecomunicazione collegati per filo installati ed
+esercitati esclusivamente per scopi di sperimentazione tecnica, sulla base di
 un’autorizzazione rilasciata appositamente;
 
 j.
 
-gli impianti terminali di telecomunicazione collegati per filo installati ed esercitati esclusivamente da rappresentanze diplomatiche, missioni permanenti, sedi consolari e organizzazioni governative internazionali nei propri
+gli impianti terminali di telecomunicazione collegati per filo installati ed
+esercitati esclusivamente da rappresentanze diplomatiche, missioni permanenti, sedi consolari e organizzazioni governative internazionali nei propri
 edifici o parti di edificio o in un’area contigua;
 
-k.
-
-gli impianti terminali di telecomunicazione collegati per filo per misurazioni
-e per prove, ossia quelli utilizzati per individuare e diagnosticare i problemi
-al momento della messa in servizio, dell’installazione e dell’esercizio degli
-impianti di telecomunicazione oppure per determinare le loro caratteristiche
-e verificare il loro corretto funzionamento e che sono installati ed esercitati
-da persone specializzate nel settore delle telecomunicazioni;
-
-l.16 gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4.
+k.18 gli impianti di telecomunicazione per misurazioni e per prove, ossia quelli
+installati ed esercitati da persone specializzate nel settore delle telecomunicazioni per individuare e diagnosticare i problemi al momento della messa in
+servizio, dell’installazione e dell’esercizio degli impianti di telecomunicazione oppure per determinare le loro caratteristiche e verificare il loro corretto funzionamento;
+l.19 gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4.
 
 Sezione 5: Disposizioni particolari
 Art. 17
@@ -667,7 +679,7 @@ e j non possono essere né offerti né messi in commercio.
 2 Gli impianti riceventi di radiocomunicazione utilizzati per l’ascolto di emissioni di
 
 radiocomunicazione pubbliche conformemente all’articolo 8 capoverso 1 lettera d
-dell’ordinanza del 6 ottobre 199717 sulla gestione delle frequenze e sulle concessioni
+dell’ordinanza del 6 ottobre 199720 sulla gestione delle frequenze e sulle concessioni
 di radiocomunicazione possono essere offerti unicamente a tale scopo.
 3 Gli impianti trasmittenti per radioamatori disponibili in negozi possono essere
 
@@ -685,23 +697,26 @@ non sono conformi alle prescrizioni e che non possono essere messi in commercio.
 
 comunicazione che non soddisfa le condizioni richieste per l’immissione in commercio, allacciandolo alle rete di un fornitore di servizi di telecomunicazione, deve
 ottenere il consenso di quest’ultimo.
-3 Chi vuole installare ed esercitare per dimostrazione un impianto di radiocomunica-
 
-zione che non soddisfa le condizioni richieste per la sua immissione in commercio
-16
-17
+18
+19
+20
 
 10
 
-Introdotta dal n. I dell'O del 5 dic. 2003 (RU 2003 4771).
+Nuovo testo giusta il n. I dell'O del 19 gen. 2005 (RU 2005 677).
+Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 4771).
 RS 784.102.1
 
 Impianti di telecomunicazione - O
 
 784.101.2
 
-deve ottenere la necessaria concessione (art. 35 dell’O del 6 ott. 199718 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione).
-4 Rimane salvo l’articolo 18 dell’ordinanza del 9 aprile 199719 sui prodotti elettrici a
+3 Chi vuole installare ed esercitare per dimostrazione un impianto di radiocomunica-
+
+zione che non soddisfa le condizioni richieste per la sua immissione in commercio
+deve ottenere la necessaria concessione (art. 35 dell’O del 6 ott. 199721 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione).
+4 Rimane salvo l’articolo 18 dell’ordinanza del 9 aprile 199722 sui prodotti elettrici a
 bassa tensione.
 
 Art. 19
@@ -711,8 +726,10 @@ collegati per filo
 
 1 Chi vuole installare ed esercitare per delle prove tecniche un impianto terminale di
 
-telecomunicazione collegato per filo di cui all’articolo 16 capoverso 1 lettera i, allacciandolo alla rete di un fornitore di servizi di telecomunicazione, deve ottenere il
-consenso di quest’ultimo ed essere in possesso di un’autorizzazione dell’Ufficio federale.
+telecomunicazione collegato per filo di cui all’articolo 16 capoverso 1 lettera i,
+allacciandolo alla rete di un fornitore di servizi di telecomunicazione, deve ottenere
+il consenso di quest’ultimo ed essere in possesso di un’autorizzazione dell’Ufficio
+federale.
 2 Su consenso del fornitore di servizi di telecomunicazione, l’Ufficio federale rila-
 
 scia l’autorizzazione se vi è da presumere che le disposizioni dell’articolo 7 siano
@@ -734,8 +751,8 @@ momento in cui erano stati offerti o messi in commercio per la prima volta.
 2 Gli impianti di telecomunicazione usati, i cui componenti importanti per il funzionamento sono stati modificati, sono soggetti alle stesse disposizioni applicabili agli
 impianti nuovi.
 
-18
-19
+21
+22
 
 RS 784.102.1
 RS 734.26
@@ -788,7 +805,8 @@ definiscano le serie di prove radio essenziali.
 sere ben visibile, facilmente leggibile e indelebile.
 4 L’Ufficio federale può riconoscere numeri d’identificazione esteri o altre indica-
 
-zioni attinenti all’organo responsabile della valutazione della conformità. Tali numeri e indicazioni sostituiscono i numeri d’identificazione di cui al capoverso 2.
+zioni attinenti all’organo responsabile della valutazione della conformità. Tali
+numeri e indicazioni sostituiscono i numeri d’identificazione di cui al capoverso 2.
 5 Le indicazioni di cui ai capoversi 1 e 2 devono essere apposte dal fabbricante, dal
 
 suo mandatario oppure dalla persona responsabile dell’offerta o dell’immissione in
@@ -818,13 +836,14 @@ Impianti di telecomunicazione - O
 2 A tale scopo procede a controlli per campioni. Effettua un controllo qualora vi sia
 
 motivo di credere che un impianto di telecomunicazione non corrisponda alle disposizioni della presente ordinanza e alle prescrizioni definite dall’Ufficio federale. È
-pure autorizzato a controllare impianti di radiocomunicazione nell’ambito dell’esame di una domanda di concessione, a patto che, nell’ambito di una domanda di concessione di servizi, il richiedente e colui che eserciterà gli impianti siano effettivamente la stessa persona.
+pure autorizzato a controllare impianti di radiocomunicazione nell’ambito dell’esame di una domanda di concessione, a patto che, nell’ambito di una domanda di
+concessione di servizi, il richiedente e colui che eserciterà gli impianti siano effettivamente la stessa persona.
 3 Può esigere che l’Amministrazione federale delle dogane gli fornisca informazioni
 
 in merito agli impianti di telecomunicazione importati su un arco di tempo determinato.
 4 Per quanto attiene agli impianti di telecomunicazione militari, rimane salva l’or-
 
-dinanza del 2 maggio 199020 concernente la protezione delle opere militari.
+dinanza del 2 maggio 199023 concernente la protezione delle opere militari.
 Art. 23
 
 Mezzi di controllo
@@ -841,8 +860,9 @@ agli impianti di telecomunicazione, come pure le informazioni che permettono
 d’identificare la persona responsabile dell’offerta e dell’immissione in commercio.
 3 Se la persona responsabile dell’offerta o dell’immissione in commercio non forni-
 
-sce entro il termine stabilito dall’Ufficio federale le informazioni e i documenti richiesti, o ne fornisce solo una parte, oppure se vi è da supporre che gli impianti non
-siano conformi alle prescrizioni, l’Ufficio può ordinare l’esecuzione di prove.
+sce entro il termine stabilito dall’Ufficio federale le informazioni e i documenti
+richiesti, o ne fornisce solo una parte, oppure se vi è da supporre che gli impianti
+non siano conformi alle prescrizioni, l’Ufficio può ordinare l’esecuzione di prove.
 4 Può altresì ordinare l’esecuzione di prove:
 
 a.
@@ -854,12 +874,14 @@ b.
 se dalla dichiarazione di conformità non è inequivocabilmente desumibile
 che l’impianto soddisfi le esigenze.
 
-5 I costi legati alle prove sono assunti dalla persona responsabile dell’offerta o del-
+5 I costi legati alle prove sono assunti dalla persona responsabile dell’offerta o
 
-l’immissione in commercio:
+dell’immissione in commercio:
 a.
 
-se non ha potuto fornire entro il termine stabilito dall’Ufficio federale le informazioni e i documenti richiesti, o ne ha potuto fornire solo una parte; oppure
+se non ha potuto fornire entro il termine stabilito dall’Ufficio federale le
+informazioni e i documenti richiesti, o ne ha potuto fornire solo una parte;
+oppure
 
 b.
 
@@ -868,7 +890,7 @@ se dalle prove risulta che gli impianti non soddisfano le esigenze.
 6 Prima di ordinare l’esecuzione delle prove, l’Ufficio federale sente la persona
 
 responsabile dell’offerta o dell’immissione in commercio.
-20
+23
 
 RS 510.518.1
 
@@ -901,35 +923,52 @@ può adottare le misure previste dall’articolo 34 LTC.
 Capitolo 6: Disposizioni transitorie
 Sezione 1: Impianti di telecomunicazione
 Art. 26
-1 I seguenti impianti soddisfano le disposizioni della presente ordinanza:
+1 Gli impianti di telecomunicazione seguenti possono ancora essere offerti e messi in
 
+commercio fino al 30 dicembre 2005 senza essere sottoposti a una nuova procedura
+di valutazione della conformità:
 a.
 
 gli impianti di telecomunicazione omologati secondo l’ordinanza del
-25 marzo 199221 sugli impianti d’utente;
+25 marzo 199224 sugli impianti d’utente;
 
 b.
 
-gli impianti di diffusione e di ridiffusione approvati dall’Azienda delle PTT
-22secondo l’ordinanza del 16 marzo 199223 sulla radiotelevisione;
+gli impianti di diffusione e di ridiffusione approvati dall’Azienda delle
+PTT25 secondo l’ordinanza del 16 marzo 199226 sulla radiotelevisione;
 
 c.
 
-gli impianti di telecomunicazione omologati secondo l’ordinanza del 6 ottobre 199724 sugli impianti di telecomunicazione.
+gli impianti di telecomunicazione omologati secondo l’ordinanza del 6 ottobre 199727 sugli impianti di telecomunicazione.28
 
+1bis Gli impianti di telecomunicazione usati di cui al capoverso 1 lettere a–c, possono
+ancora essere offerti e messi in commercio, con riserva di modifiche sostanziali delle
+norme tecniche applicabili.29
 2 Gli impianti di telecomunicazione che soddisfano le condizioni seguenti possono
 ancora essere installati ed esercitati senza essere sottoposti a una procedura di valutazione della conformità se:
 
-21
-22
-23
+a.
 24
+25
+26
+27
+28
+29
 
 14
 
-a.
-
 non erano soggetti all’ordinanza del 25 marzo 1992 sugli impianti d’utente;
+[RU 1992 901, 1993 2551, 1995 5241. RU 1997 2853 art. 34 cpv. 1]
+Attualmente «la Posta svizzera».
+[RU 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 n. I 67, 1997 152.
+RU 1997 2903 art. 57]
+[RU 1997 2853, 1999 370, 2000 1058 3012]
+Nuovo testo giusta il n. I dell'O del 19 gen. 2005 (RU 2005 677).
+Introdotto dal n. I dell'O del 19 gen. 2005 (RU 2005 677).
+
+Impianti di telecomunicazione - O
+
+784.101.2
 
 b.
 
@@ -941,43 +980,35 @@ c.
 sono stati installati ed esercitati prima del 1° gennaio 1998, oppure corrispondono in tutti i punti a un campione di una serie installato ed esercitato
 prima del 1° gennaio 1998.
 
-[RU 1992 901, 1993 2551, 1995 5241. RU 1997 2853 art. 34 cpv. 1]
-Ora: La Posta Svizzera
-[RU 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 n. I 67, 1997 152. RU
-1997 2903 art. 57]
-[RU 1997 2853, 1999 370, 2000 1058 3012]
-
-Impianti di telecomunicazione - O
-
-784.101.2
-
 3 Gli impianti di cui al capoverso 2 non possono essere offerti né messi in commer-
 
 cio senza essere oggetto di una procedura di valutazione della conformità.
-4 Se motivi economici importanti lo esigono, l’Ufficio federale può autorizzare la
+4 La sostituzione degli impianti di cui ai capoversi 1 e 2 con impianti identici non
 
-sostituzione degli impianti menzionati nel capoverso 2 con impianti identici.
+sottoposti a una nuova procedura di valutazione della conformità può essere autorizzata dall’Ufficio qualora motivi economici importanti lo esigano.30
 5 Gli
 
 impianti di telecomunicazione conformi alle esigenze fondamentali di cui
 all’articolo 5 della Direttiva 98/13/CE del Parlamento europeo e del Consiglio, del
-12 febbraio 1998, relativa alle apparecchiature terminali di telecomunicazione e alle
-apparecchiature di stazioni terrestri di comunicazione via satellite, incluso il reciproco riconoscimento della loro conformità (Direttiva 98/13/CE25) e che prima del
-1° maggio 2000 sono stati oggetto di una procedura di valutazione della conformità
-possono, su riserva di modifiche sostanziali delle norme tecniche applicabili:
+12 febbraio 199831, relativa alle apparecchiature terminali di telecomunicazione e
+alle apparecchiature di stazioni terrestri di comunicazione via satellite, incluso il
+reciproco riconoscimento della loro conformità e che sono stati oggetto di una
+procedura di valutazione della conformità prima del 1° maggio 2000 possono, su
+riserva di modifiche sostanziali delle norme tecniche applicabili:
 a.
 
 continuare ad essere installati ed esercitati senza essere sottoposti a una nuova procedura di valutazione della conformità;
 
 b.
 
-ancora essere offerti e messi in commercio senza essere sottoposti a una
-nuova procedura di valutazione della conformità.
+ancora essere offerti e messi in commercio fino al 30 dicembre 2005 senza
+essere sottoposti a una nuova procedura di valutazione della conformità.32
 
 6 In
 
 caso di modifiche sostanziali delle norme tecniche applicabili, se occorre,
-l’Ufficio federale adotta le misure necessarie per quanto riguarda gli impianti di telecomunicazione già offerti, messi in commercio, installati o esercitati.
+l’Ufficio federale adotta le misure necessarie per quanto riguarda gli impianti di
+telecomunicazione già offerti, messi in commercio, installati o esercitati.
 
 7 Ogni impianto di cui al capoverso 5 può essere offerto e messo in commercio uni-
 
@@ -991,29 +1022,30 @@ sottoposti a una procedura di valutazione della conformità. Essi non possono es
 offerti né messi in commercio senza essere oggetto di una procedura di valutazione
 della conformità.
 
+30
+31
+32
+
+Nuovo testo giusta il n. I dell'O del 19 gen. 2005 (RU 2005 677).
+GU L 74 del 12.3.1998, pag. 1. Il testo di siffatta direttiva è ottenibile presso l’Ufficio
+federale della comunicazione, 44, Rue de l’Avenir, casella postale, 2501 Bienne.
+Nuovo testo giusta il n. I dell'O del 19 gen. 2005 (RU 2005 677).
+
+15
+
+784.101.2
+
+Telecomunicazioni
+
 Sezione 2: Impianti di telecomunicazione omologati
 Art. 27
 
 Dichiarazione di conformità e documentazione tecnica
 
-Chi offre o mette in commercio impianti di telecomunicazione in virtù dell’ordinanza del 25 marzo 199226 sugli impianti d’utente oppure dell’ordinanza del
-6 ottobre 199727 sugli impianti di telecomunicazione non deve allegare una dichiarazione di conformità ai sensi dell’articolo 10, né presentare la documentazione tecnica menzionata all’articolo 12.
-
-25
-26
-27
-
-GUCE N. L 74/1 del 12.3.1998. Il testo di questa direttiva è ottenibile presso l’Ufficio
-federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne.
-[RU 1992 901, 1993 2551, 1995 5241. RU 1997 2853 art. 34 cpv. 1]
-[RU 1997 2853, 1999 370, 2000 1058 3012]
-
-15
-
-784.101.2
+Chi offre o mette in commercio impianti di telecomunicazione in virtù dell’ordinanza del 25 marzo 199233 sugli impianti d’utente oppure dell’ordinanza del
+6 ottobre 199734 sugli impianti di telecomunicazione non deve allegare una dichiarazione di conformità ai sensi dell’articolo 10, né presentare la documentazione
+tecnica menzionata all’articolo 12.
 Art. 28
-
-Telecomunicazioni
 
 Modifica dell’impianto, del contrassegno o della ragione sociale
 
@@ -1022,7 +1054,8 @@ Modifica dell’impianto, del contrassegno o della ragione sociale
 essere sottoposti ad una nuova procedura di valutazione della conformità.
 2 Il titolare dell’omologazione deve notificare tempestivamente all’Ufficio federale
 
-la sua intenzione di modificare il contrassegno (art. 21) o di cambiare la ragione sociale o l’indirizzo.
+la sua intenzione di modificare il contrassegno (art. 21) o di cambiare la ragione
+sociale o l’indirizzo.
 Art. 29
 
 Fine dell’omologazione
@@ -1062,14 +1095,24 @@ Art. 30
 1 In assenza dell’organismo di valutazione della conformità ai sensi dell’articolo 15
 
 capoverso 1 lettere a e c, l’Ufficio federale ne assume i compiti per quanto riguarda
-le procedure del controllo di fabbricazione interno, più prove specifiche (allegato III), del dossier tecnico di fabbricazione (allegato IV) e della garanzia qualità
-totale (allegato V). Esso regola le modalità transitorie in collaborazione con il Segretariato di stato dell’economia.
-2 L’Ufficio federale rilascia un certificato di garanzia qualità totale (allegato V) se il
-
-richiedente prova che:
+le procedure del controllo di fabbricazione interno, più prove specifiche (alle33
+34
 
 16
 
+[RU 1992 901, 1993 2551, 1995 5241. RU 1997 2853 art. 34 cpv. 1]
+[RU 1997 2853, 1999 370, 2000 1058 3012]
+
+Impianti di telecomunicazione - O
+
+784.101.2
+
+gato III), del dossier tecnico di fabbricazione (allegato IV) e della garanzia qualità
+totale (allegato V). Esso regola le modalità transitorie in collaborazione con il
+Segretariato di stato dell’economia.
+2 L’Ufficio federale rilascia un certificato di garanzia qualità totale (allegato V) se il
+
+richiedente prova che:
 a.
 
 possiede un certificato di garanzia della qualità ISO 9001 di un organismo di
@@ -1078,10 +1121,6 @@ valutazione della conformità riconosciuto in Svizzera;
 b.
 
 soddisfa le condizioni previste da detta procedura (allegato V).
-
-Impianti di telecomunicazione - O
-
-784.101.2
 
 Capitolo 7: Disposizioni finali
 Art. 31
@@ -1096,14 +1135,14 @@ Art. 32
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 ottobre 199728 sugli impianti di telecomunicazione è abrogata.
+L’ordinanza del 6 ottobre 199735 sugli impianti di telecomunicazione è abrogata.
 Art. 33
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o luglio 2002.
 
-28
+35
 
 [RU 1997 2853, 1999 370, 2000 1058 3012]
 
@@ -1147,7 +1186,8 @@ Procedura del controllo di fabbricazione interno
 Il controllo di fabbricazione interno è la procedura con cui il fabbricante o il
 suo mandatario con sede in Svizzera, che soddisfa gli obblighi di cui al punto 2, si accerta e dichiara che gli impianti di telecomunicazione in questione
 soddisfano le esigenze dell’ordinanza ad essi applicabili. II fabbricante o il
-suo mandatario con sede in Svizzera redige una dichiarazione scritta di conformità.
+suo mandatario con sede in Svizzera redige una dichiarazione scritta di
+conformità.
 
 2
 
@@ -1171,7 +1211,7 @@ dell’ordinanza ad essi applicabili.
 
 Telecomunicazioni
 
-Allegato III29
+Allegato III36
 (art. 13, 21 e 30)
 
 Procedura del controllo di fabbricazione interno,
@@ -1185,10 +1225,11 @@ esigenze supplementari.
 2
 
 Per ciascun tipo di apparecchio vengono effettuate, ad opera del fabbricante
-o per suo conto, tutte le serie di prove radio essenziali. L’individuazione delle serie di prove considerate essenziali compete a un organismo di valutazione della conformità scelto dal fabbricante, salvo che le serie di prove siano
-definite dalle norme tecniche. L’organismo di valutazione della conformità
-tiene in debita considerazione le decisioni precedenti prese dagli organismi
-di valutazione della conformità.
+o per suo conto, tutte le serie di prove radio essenziali. L’individuazione
+delle serie di prove considerate essenziali compete a un organismo di valutazione della conformità scelto dal fabbricante, salvo che le serie di prove
+siano definite dalle norme tecniche. L’organismo di valutazione della
+conformità tiene in debita considerazione le decisioni precedenti prese dagli
+organismi di valutazione della conformità.
 
 3
 
@@ -1196,11 +1237,11 @@ Il fabbricante o il suo mandatario con sede in Svizzera o la persona responsabil
 dichiara che le prove sono state effettuate e che l’impianto di telecomunicazione soddisfa le esigenze fondamentali; nel corso del processo di fabbricazione egli appone il numero di identificazione dell’organismo di valutazione
 della conformità.
 
-29
+36
 
 20
 
-Aggiornato dal n. II dell'O del 5 dic. 2003 (RU 2003 4771).
+Aggiornato dal n. II dell’O del 5 dic. 2003 (RU 2003 4771).
 
 Impianti di telecomunicazione - O
 
@@ -1213,7 +1254,8 @@ Procedura del dossier tecnico di fabbricazione
 
 La procedura del dossier tecnico di fabbricazione comprende:
 – per gli impianti di radiocomunicazione la procedura descritta nell’allegato III, completata dalle seguenti esigenze supplementari;
-– per gli impianti terminali di telecomunicazione collegati per filo la procedura descritta nell’allegato II, completata dalle seguenti esigenze.
+– per gli impianti terminali di telecomunicazione collegati per filo la
+procedura descritta nell’allegato II, completata dalle seguenti esigenze.
 
 2
 
@@ -1240,8 +1282,10 @@ LTC.
 
 5
 
-Il fabbricante, il suo mandatario con sede in Svizzera o la persona responsabile per 1’immissione in commercio dell’impianto di telecomunicazione tiene il dossier a disposizione delle autorità nazionali competenti, a fini ispettivi, per almeno dieci anni dalla data di fabbricazione dell’ultimo impianto di
-telecomunicazione.
+Il fabbricante, il suo mandatario con sede in Svizzera o la persona responsabile per 1’immissione in commercio dell’impianto di telecomunicazione
+tiene il dossier a disposizione delle autorità nazionali competenti, a fini
+ispettivi, per almeno dieci anni dalla data di fabbricazione dell’ultimo
+impianto di telecomunicazione.
 
 21
 
@@ -1249,7 +1293,7 @@ telecomunicazione.
 
 Telecomunicazioni
 
-Allegato V30
+Allegato V37
 (art. 13, 14 e 30)
 
 Procedura della garanzia qualità totale
@@ -1257,11 +1301,13 @@ Procedura della garanzia qualità totale
 
 La garanzia qualità totale è la procedura con cui il fabbricante che soddisfa
 gli obblighi di cui al punto 2 si accerta e dichiara che gli impianti di telecomunicazione in questione soddisfano le esigenze della presente ordinanza ad
-essi applicabili. Il fabbricante o il suo mandatario con sede in Svizzera redige una dichiarazione di conformità.
+essi applicabili. Il fabbricante o il suo mandatario con sede in Svizzera
+redige una dichiarazione di conformità.
 
 2
 
-Il fabbricante applica un sistema garanzia qualità approvato per la progettazione, la fabbricazione, l’ispezione finale e il collaudo degli impianti di telecomunicazione secondo quanto specificato al punto 3 ed è soggetto alla sorveglianza di cui al punto 4.
+Il fabbricante applica un sistema garanzia qualità approvato per la progettazione, la fabbricazione, l’ispezione finale e il collaudo degli impianti di telecomunicazione secondo quanto specificato al punto 3 ed è soggetto alla
+sorveglianza di cui al punto 4.
 
 3
 
@@ -1276,10 +1322,12 @@ qualità ad un organismo di valutazione della conformità di sua scelta.
 
 3.2
 
-II sistema garanzia qualità deve garantire la conformità degli impianti di telecomunicazione alle esigenze della presente ordinanza ad essi applicabili.
+II sistema garanzia qualità deve garantire la conformità degli impianti di
+telecomunicazione alle esigenze della presente ordinanza ad essi applicabili.
 Tutti i criteri, le esigenze e le disposizioni adottati dal fabbricante devono
 essere documentati in modo sistematico e ordinato sotto forma di misure,
-procedure e istruzioni scritte. Questa documentazione relativa al sistema garanzia qualità deve permettere un’interpretazione uniforme delle misure e
+procedure e istruzioni scritte. Questa documentazione relativa al sistema
+garanzia qualità deve permettere un’interpretazione uniforme delle misure e
 delle procedure nonché dei programmi, schemi, manuali e rapporti riguardanti la qualità.
 Detta documentazione deve includere in particolare un’adeguata descrizione:
 – degli obiettivi di qualità, della struttura organizzativa, delle responsabilità di gestione in materia di progettazione e di qualità degli impianti di
@@ -1289,14 +1337,15 @@ agli impianti di telecomunicazione e, qualora le norme di cui all’articolo 31 
 una descrizione dei mezzi che saranno utilizzati affinché le esigenze
 fondamentali siano rispettate,
 – delle tecniche di controllo e verifica della progettazione, dei processi e
-degli interventi sistematici che verranno applicati alla progettazione degli impianti di telecomunicazione appartenenti alla categoria d’impianti
-in questione,
+degli interventi sistematici che verranno applicati alla progettazione
+degli impianti di telecomunicazione appartenenti alla categoria
+d’impianti in questione,
 
-30
+37
 
 22
 
-Aggiornato dal n. II dell'O del 5 dic. 2003 (RU 2003 4771).
+Aggiornato dal n. II dell’O del 5 dic. 2003 (RU 2003 4771).
 
 Impianti di telecomunicazione - O
 
@@ -1325,10 +1374,12 @@ del sistema qualità.
 
 L’organismo di valutazione della conformità valuta il sistema garanzia qualità per determinare se soddisfa le esigenze di cui al punto 3.2. Esso presume
 la conformità a tali esigenze dei sistemi garanzia qualità che soddisfano la
-norma corrispondente31.
+norma corrispondente38.
 L’organismo di valutazione della conformità esamina in particolare se il
 sistema controllo garanzia qualità garantisce la conformità degli impianti di
-telecomunicazione alle esigenze dell’ordinanza alla luce della pertinente documentazione fornita a norma dei punti 3.1 e 3.2, inclusi, se del caso, i risultati delle prove fornite dal fabbricante.
+telecomunicazione alle esigenze dell’ordinanza alla luce della pertinente
+documentazione fornita a norma dei punti 3.1 e 3.2, inclusi, se del caso, i
+risultati delle prove fornite dal fabbricante.
 Nel gruppo incaricato della valutazione deve essere presente almeno un
 esperto nella tecnologia degli impianti di telecomunicazione oggetto della
 valutazione. La procedura di valutazione deve comprendere una visita agli
@@ -1338,15 +1389,18 @@ conclusioni dell’esame e la motivazione circostanziata della decisione.
 
 3.4
 
-II fabbricante si impegna a soddisfare gli obblighi derivanti dal sistema garanzia qualità approvato ed a fare in modo che esso rimanga adeguato ed efficace.
+II fabbricante si impegna a soddisfare gli obblighi derivanti dal sistema
+garanzia qualità approvato ed a fare in modo che esso rimanga adeguato ed
+efficace.
 II fabbricante o il suo mandatario con sede in Svizzera tengono informato
-l’organismo di valutazione della conformità che ha approvato il sistema garanzia qualità di qualsiasi modifica prevista del sistema.
+l’organismo di valutazione della conformità che ha approvato il sistema
+garanzia qualità di qualsiasi modifica prevista del sistema.
 L’organismo di valutazione della conformità valuta le modifiche proposte e
 decide se il sistema garanzia qualità modificato continua a soddisfare le esigenze di cui al punto 3.2 o se è necessaria una seconda valutazione.
 L’organismo di valutazione della conformità comunica la sua decisione al
 fabbricante. La notifica deve contenere le conclusioni dell’esame e la motivazione circostanziata della decisione.
 
-31
+38
 
 Questa norma (EN ISO 9001) sarà completata in modo da tener conto della specificità
 degli impianti di telecomunicazione.
@@ -1379,13 +1433,16 @@ sulle prove, le tarature, le qualifiche del personale, ecc.
 
 4.3
 
-L’organismo di valutazione della conformità svolge a intervalli regolari verifiche ispettive per assicurarsi che il fabbricante mantenga ed utilizzi il sistema garanzia qualità e fornisce al fabbricante un rapporto sulle verifiche
+L’organismo di valutazione della conformità svolge a intervalli regolari
+verifiche ispettive per assicurarsi che il fabbricante mantenga ed utilizzi il
+sistema garanzia qualità e fornisce al fabbricante un rapporto sulle verifiche
 effettuate.
 
 4.4
 
 L’organismo di valutazione della conformità può anche effettuare visite
-senza preavviso presso il fabbricante, procedendo o facendo procedere in tale occasione, se necessario, a prove atte a verificare il corretto funzionamento del sistema garanzia qualità. Esso fornisce al fabbricante un rapporto
+senza preavviso presso il fabbricante, procedendo o facendo procedere in
+tale occasione, se necessario, a prove atte a verificare il corretto funzionamento del sistema garanzia qualità. Esso fornisce al fabbricante un rapporto
 sulla visita e, se vi è stata prova, un rapporto sulla prova stessa.
 
 5
@@ -1404,7 +1461,8 @@ impianti di telecomunicazione.
 6
 
 Ogni organismo di valutazione della conformità comunicherà agli altri organismi di valutazione della conformità le opportune informazioni riguardanti
-le approvazioni di sistemi garanzia qualità rilasciate o ritirate, compresi i riferimenti agli impianti di telecomunicazione in questione.
+le approvazioni di sistemi garanzia qualità rilasciate o ritirate, compresi i
+riferimenti agli impianti di telecomunicazione in questione.
 
 7
 
