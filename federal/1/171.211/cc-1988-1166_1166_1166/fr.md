@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Ordonnance de l'Assemblée fédérale du 18 mars 1988 relative à la loi sur les moyens alloués aux parlementaires (OMAP)"
 short: "OMAP"
 lang: "fr"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20031201-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,20 +14,20 @@ format: "pdf"
 Ordonnance de l’Assemblée fédérale
 relative à la loi sur les moyens alloués aux parlementaires
 (OMAP)1
-du 18 mars 1988 (Etat le 14 octobre 2003)
+du 18 mars 1988 (Etat le 8 février 2005)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 14, al. 1 de la loi du 18 mars 19882 sur les indemnités
-parlementaires,
+vu l’art. 14 de la loi du 18 mars 1988 sur les moyens alloués aux parlementaires
+(LMAP)2,3
 arrête:
-Art. 1 et 23
-Art. 34
+Art. 1 et 24
+Art. 35
 
 Défraiement pour repas et nuitées
 
-1 Le montant du défraiement pour repas est fixé à 85 francs par jour, celui pour nui-
+1 Le montant du défraiement pour repas est fixé à 110 francs par jour, celui pour
 
-tées, à 160 francs.
+nuitées à 170 francs.6
 2 Le défraiement pour nuitées est alloué pour chaque nuit séparant deux journées de
 
 séance consécutives. Il n’est pas versé aux députés dont le domicile est situé dans un
@@ -35,7 +35,7 @@ rayon de 25 km autour du lieu où se déroule la séance (distance parcourue par
 transports publics).
 3 Pour les activités à l’étranger, le montant du défraiement pour repas et celui pour
 
-nuitées s’élève au total à 350 francs par jour. La Délégation administrative de
+nuitées s’élève au total à 370 francs par jour.7 La Délégation administrative de
 l’Assemblée fédérale peut relever ce montant:
 a.
 
@@ -45,7 +45,34 @@ b.
 
 dans des cas particuliers, sur présentation de pièces justificatives.
 
-Art. 45
+RO 1988 1166
+1
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
+2
+RS 171.21
+3
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
+4
+Abrogés par le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3632;
+FF 2002 3715 3737).
+5
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
+6
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
+7
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
+
+1
+
+171.211
+Art. 48
+
+Assemblée fédérale
 
 Frais de déplacement
 
@@ -57,28 +84,7 @@ a.
 soit un abonnement général de première classe des entreprises suisses de
 transport;
 
-RO 1988 1166
-1
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
-2
-RS 171.21. Actuellement «loi sur les moyens alloués aux parlementaires».
-3
-Abrogés par le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3632;
-FF 2002 3715 3737).
-4
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
-5
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
-
-1
-
-171.211
 b.
-
-Assemblée fédérale
 
 soit une somme équivalant au prix payé par la Confédération pour un tel
 abonnement.
@@ -104,7 +110,7 @@ b.
 concernant les autres déplacements: le prix d’un billet de train pour un
 voyage en première classe, à partir de la frontière suisse.
 
-Art. 56
+Art. 59
 
 Dispositions communes applicables aux indemnités journalières et
 aux défraiements
@@ -118,23 +124,9 @@ voyages et longue distance, mais non à l’indemnité journalière.
 que la Confédération met à disposition les moyens de transport, assure la subsistance
 et procure le logement. Les repas offerts occasionnellement par la Confédération ne
 sont pas pris en compte.
-Art. 67
 
-Défraiement longue distance
-
-1 Le défraiement longue distance se compose pour deux tiers d’une indemnité de
-
-débours et pour un tiers d’une indemnité pour perte de gain. Il est versé sous la
-forme d’un montant forfaitaire par voyage.
-2 Ce montant est calculé en règle générale une fois par législature sur la base de la
-
-durée du voyage effectué au moyen de transports publics.
-3 Le défraiement longue distance s’élève à 20 francs par quart d’heure de voyage
-
-entre le domicile et Berne à compter d’une durée de voyage d’une heure et demie.
-
-6
-7
+8
+9
 
 2
 
@@ -145,84 +137,98 @@ Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vi
 
 O de l'Ass. féd. relative à la loi sur les moyens alloués aux parlementaires
 
+Art. 610
+
 171.211
 
+Défraiement longue distance
+
+1 Le défraiement longue distance se compose pour deux tiers d’une indemnité de
+
+débours et pour un tiers d’une indemnité pour perte de gain. Il est versé sous la
+forme d’un montant forfaitaire par voyage.
+2 Ce montant est calculé en règle générale une fois par législature sur la base de la
+
+durée du voyage effectué au moyen de transports publics.
+3 Le défraiement longue distance s’élève à 21 francs par quart d’heure de voyage
+
+entre le domicile et Berne à compter d’une durée de voyage d’une heure et demie.11
 4 Une fois calculés par les Services du Parlement, les défraiements longue distance
 
 sont soumis à l’approbation de la Délégation administrative de l’Assemblée fédérale,
 qui tranche dans des cas particuliers.
-Prévoyance vieillesse
+Art. 712
 
-Art. 78
+Contribution au titre de la prévoyance
 
-1 La contribution au titre de la prévoyance équivaut au double du versement maxi-
+1 La contribution au titre de la prévoyance équivaut chaque année à 16 % du montant
 
-mum autorisé à des formes reconnues de la prévoyance individuelle liée (pilier 3a)
-pour les assurés affiliés à une institution de prévoyance professionnelle. Le député
-finance lui-même un quart de cette contribution.
-2 La contribution est versée par la Confédération:
+limite supérieur prévu à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)13. Le député finance lui-même un quart de cette contribution.
+2 La prestation de la caisse de pensions affiliée, au sens de l’art. 7, al. 3, LMAP, est
+versée comme suit:
 
 a.
 
-soit à une institution de prévoyance professionnelle choisie par le député et
-reconnue par la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)9;
+si un député quitte le conseil avant l’âge de 60 ans, son avoir est transféré à
+l’institution de libre passage de son choix;
 
 b.
 
-soit à une institution de prévoyance individuelle liée (pilier 3a).
+si un député quitte le conseil entre 60 et 65 ans, son avoir est payable et il est
+versé à titre de capital-vieillesse. Si le député continue à exercer une activité
+lucrative, son avoir peut être transféré à titre de prestation de sortie à
+l’institution de prévoyance auprès de laquelle il est assuré;
 
-3 Si la contribution d’un député au titre de la prévoyance ne peut pas ou pas com-
+c.
 
-plètement être déposée auprès d’une institution au sens de l’al. 2, la part correspondante de cette contribution est versée sur un compte bloqué désigné par le député,
-auprès d’une banque ou d’une assurance.
-4 Le montant déposé sur ce compte conformément à l’al. 3 est versé au député à titre
+l’avoir est versé au député à titre de capital-vieillesse à l’âge de 65 ans;
 
-de capital-vieillesse dès l’âge de 65 ans. Tout député quittant ses fonctions parlementaires peut demander le versement de ce montant dès l’âge de 60 ans. En cas de
-décès, ce montant est versé aux ayants droit du député à titre de capital-décès, conformément à l’art. 7b, al. 4.
-5 Le compte bloqué au sens de l’al. 3 équivaut à une forme reconnue de prévoyance
+d.
 
-au sens de l’art. 1 de l’ordonnance du 13 novembre 1985 sur les déductions admises
-fiscalement pour les cotisations versées à des formes reconnues de prévoyance10.
-6 S’agissant des revenus liés à l’exercice d’un mandat parlementaire, la Confédéra-
+en cas de décès, le montant est versé aux ayants droit du député à titre de
+capital-décès conformément à l’art. 7b, al. 4, de la présente ordonnance.
 
-tion et les députés s’acquittent avec le versement de cette contribution de toutes les
+3 Les cotisations versées par les députés à la caisse de pensions affiliée, au sens de
+l’art. 7, al. 3, LMAP, peuvent être déduites du revenu, en matière d’impôts directs de
+la Confédération, des cantons et des communes. Les prestations versées par la caisse
+de pensions affiliée constituent des revenus imposables de la prévoyance.
+4 S’agissant des revenus liés à l’exercice d’un mandat parlementaire, la Confédéra-
+
+tion et les députés s’acquittent, par le versement de cette contribution, de toutes les
 obligations prévues par la LPP en matière de cotisations.
-Art. 7a11
+10
+11
+12
+13
+
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
+RS 831.40
+
+3
+
+171.211
+Art. 7a14
+
+Assemblée fédérale
 
 Prévoyance invalidité
 
 1 Tout député perçoit une rente en cas d’invalidité.
 2 Le degré d’invalidité et la date d’ouverture du droit aux prestations sont déterminés
 
-en fonction des art. 28 et 29 de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité12 et des dispositions d’exécution pertinentes.
-
-8
-9
-10
-11
-12
-
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le
-1er déc. 2003 (RO 2003 3665 3668; FF 2002 6597 6617).
-RS 831.40
-RS 831.461.3
-Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le
-1er déc. 2003 (RO 2003 3665 3668; FF 2002 6597 6617).
-RS 831.20
-
-3
-
-171.211
-
-Assemblée fédérale
-
+en fonction des art. 28 et 29 de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité15 et des dispositions d’exécution pertinentes.
 3 La rente invalidité complète s’élève annuellement à 250 % du montant maximum
 de la rente annuelle de vieillesse prévue à l’art. 34 de la loi fédérale du 20 décembre
-1946 sur l’assurance vieillesse et survivants (LAVS)13. Les éventuelles prestations
+1946 sur l’assurance vieillesse et survivants (LAVS)16. Les éventuelles prestations
 d’invalidité versées par des institutions de prévoyance professionnelle ou, dans le cas
 des personnes exerçant une profession indépendante, de formes reconnues de prévoyance individuelle liée (pilier 3a), sont décomptées.
 
-Art. 7b14
+Art. 7b17
 
 Prévoyance décès
 
@@ -231,7 +237,7 @@ Prévoyance décès
 tion en capital.
 2 Le capital-décès équivaut au montant maximum de la rente annuelle de vieillesse
 
-prévue à l’art. 34 LAVS15, multipliée par le nombre d’années correspondant à la
+prévue à l’art. 34 LAVS18, multipliée par le nombre d’années correspondant à la
 différence entre 65 ans et l’âge atteint le jour du décès. L’âge atteint le jour du décès
 équivaut à la différence entre l’année civile en cours et l’année de naissance.
 3 Les prestations versées par des institutions de prévoyance professionnelle ou, dans
@@ -242,58 +248,61 @@ sont prises en considération à leur valeur après capitalisation.
 4 L’ordre des bénéficiaires est réglé à l’art. 15, al. 1, let. b, et al. 2, de l’ordonnance
 
 du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse,
-survivants et invalidité16.
-Art. 817
+survivants et invalidité19.
+Art. 820
 
-Maladie et accidents
+Maladie et accidents à l’étranger
 
-1 En cas de maladie ou d’accident à l’étranger, la Confédération fournit au député les
+1 La Confédération conclut une assurance qui, en cas de maladie ou d’accident
 
-prestations maximales suivantes:
+survenant à l’étranger dans le cadre d’une activité parlementaire, fournit au député
+les prestations minimales suivantes:
 a.
 
-30 000 francs pour les frais de rapatriement en Suisse;
-
-b.
-
-100 000 francs pour les frais de traitement médical et d’hospitalisation;
-
-c.
-
-une avance de 30 000 francs pour les frais d’hospitalisation; cette somme est
-déduite des frais effectifs que la Confédération prend à sa charge.
-
-2 Le montant des prestations de la Confédération prévues à l’al. 1 diminue en pro-
-
-portion du montant des prestations versées par l’assurance-maladie et accidents personnelle du député.
-3 Dans des cas particuliers, la Délégation administrative peut rembourser d’autres
-
-dépenses jusqu’à un montant de 10 000 francs.
-
-13
 14
 15
 16
 17
+18
+19
+20
 
 4
 
+30 000 francs au minimum pour les frais de rapatriement en Suisse;
+
+Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le
+1er déc. 2003 (RO 2003 3665 3668; FF 2002 6597 6617).
+RS 831.20
 RS 831.10
 Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le
 1er déc. 2003 (RO 2003 3665 3668; FF 2002 6597 6617).
 RS 831.10
 RS 831.425
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le
-1er déc. 2003 (RO 2003 3665 3668; FF 2002 6597 6617).
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
 
 O de l'Ass. féd. relative à la loi sur les moyens alloués aux parlementaires
 
 171.211
 
-4 Les factures doivent être présentées à la Délégation administrative de l’Assemblée
+b.
 
-fédérale.
-Art. 8a18
+100 000 francs au minimum pour les frais de traitement médical et
+d’hospitalisation;
+
+c.
+
+30 000 francs au minimum d’avance pour les frais d’hospitalisation.
+
+2 Le montant des prestations prévues à l’al. 1 diminue en proportion du montant des
+
+prestations versées par l’assurance-maladie et accidents personnelle du député.
+3 Le
+
+droit du député à des prestations doit être exercé directement auprès de
+l’assurance.
+Art. 8a21
 
 Compensation de l’indemnité journalière
 
@@ -311,41 +320,34 @@ lière.
 4 Tout député absent pour raison de maladie ou d’accident qui fait valoir un droit au
 
 versement de plus de cinq indemnités journalières doit produire un certificat médical.
-Art. 8b19
+Art. 8b22
 
 Aide transitoire
 
 1 L’aide transitoire s’élève au plus au montant maximum de la rente annuelle de
 
-vieillesse prévue à l’art. 34 LAVS20.
+vieillesse prévue à l’art. 34 LAVS23.
 2 Le revenu d’un député visé à l’art. 8a, al. 1, let. a, de la loi du 18 mars 1988 sur les
-
 moyens alloués aux parlementaires est calculé d’après l’indemnité annuelle et la
 somme moyenne des indemnités journalières versées aux députés au cours de l’année
 civile précédente.
+
 Art. 9
 
 Suppléments pour les présidents et les vice-présidents des conseils
 
 1 Le supplément s’élève à 40 000 francs pour les présidents et à 10 000 francs pour
 
-les vice-présidents.21
+les vice-présidents.24
 2 Le supplément est réputé couvrir les dépenses et les frais qu’ils assument dans
 
 l’exercice de leur mandat. Ils reçoivent une indemnité spéciale lorsqu’ils participent
 à des séances à l’étranger ou qu’ils accompagnent des délégations parlementaires
 étrangères en Suisse.
-Art. 1022
-
-Contributions aux groupes
-
-Le montant de base s’élève à 90 000 francs, celui par député à 16 500 francs.
-
-18
-19
-20
 21
 22
+23
+24
 
 Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le
 1er déc. 2003 (RO 2003 3665 3668; FF 2002 6597 6617).
@@ -354,15 +356,18 @@ Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur d
 RS 831.10
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 oct. 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2481; FF 2000 5162 5167).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 oct. 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2481; FF 2000 5162 5167).
 
 5
 
 171.211
-Art. 11
+Art. 1025
 
 Assemblée fédérale
+
+Contributions aux groupes
+
+Le montant de base s’élève à 92 000 francs, celui par député à 17 000 francs.
+Art. 11
 
 Frais de représentation; experts
 
@@ -374,7 +379,7 @@ tion.
 générale les mêmes indemnités que les députés, à moins qu’ils ne donnent des renseignements dans leur propre intérêt. Les honoraires versés pour des expertises et des
 consultations régulières sont fixés par contrat écrit; il est tenu compte en l’occurrence du travail effectif, des difficultés rencontrées et de l’importance du mandat
 donné. Les tarifs comparables des associations professionnelles sont pris en considération. Le Bureau peut fixer d’autres indemnités, notamment pour les experts étrangers, ainsi que dans des cas spéciaux.
-Art. 1223
+Art. 1226
 
 Restrictions
 
@@ -388,25 +393,28 @@ adaptées en conséquence.
 façon équitable lorsque le député, pour un motif autre que la maladie ou l’accident,
 n’a pas participé aux travaux du conseil ou des commissions durant un trimestre au
 moins.
-Art. 1324
+Art. 1327
 
 Référendum; entrée en vigueur
 
-1 Le présent arrêté est de portée générale25; toutefois, en vertu de l’art. 14, al. 1, de la
+1 Le présent arrêté est de portée générale28; toutefois, en vertu de l’art. 14, al. 1, de la
 
-loi du 18 mars 1988 sur les indemnités parlementaires26, il n’est pas sujet au référendum.
+loi du 18 mars 1988 sur les indemnités parlementaires29, il n’est pas sujet au référendum.
 2 Il entre en vigueur en même temps que la loi du 18 mars 1988 sur les indemnités
 
-parlementaires27.
+parlementaires30.
 
-23
-24
 25
 26
 27
+28
+29
+30
 
 6
 
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
