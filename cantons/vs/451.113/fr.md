@@ -1,0 +1,68 @@
+---
+jurisdiction: "VS"
+number: "451.113"
+title: "Entscheid betreffend den Schutz der Hügel von Gerunden, Plantzette, Alt-Siders und Rawyre"
+lang: "fr"
+version: "1959-04-07"
+source: "https://lex.vs.ch/api/fr/texts_of_law/451.113/versions/1795/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19243"
+format: "lexwork"
+---
+
+451.113
+
+Décision concernant la protection de Géronde, de Plantzette, de l'Ancien-Sierre et de Rawyre
+
+du 07.04.1959 (état 07.04.1959)
+
+Le Conseil d'Etat du canton du Valais
+
+considérant que les collines de Géronde, de Plantzette, de l'Ancien-Sierre et de Rawyre sont menacées de déboisement ou de nivellement par l'utilisation des graviers dont elles sont formées;
+
+dans le but d'éviter qu'une atteinte irrémédiable soit ainsi portée au charme du paysage sierrois;
+
+vu l'article 186 alinéa 1 de la loi valaisanne d'application du CC;
+
+vu l'ordonnance concernant la protection des sites et des localités du 28 avril 1944;
+
+sur la proposition des Départements de l'Instruction publique et des Travaux publics,
+
+décide:
+
+###### Art. 1
+
+<sup>1</sup> Tout déboisement, tout prélèvement de graviers et en général tous travaux de nature à porter atteinte à la configuration des collines de Géronde, de Plantzette, de l'Ancien-Sierre et de Rawyre sont strictement interdits, sauf autorisation préalable de la Commission cantonale des constructions (CCC).
+
+###### Art. 2
+
+<sup>1</sup> Les contraventions à la présente décision sont passibles d'une amende de 10 à 3'000 francs à prononcer par le Département des travaux publics sur préavis de la Commission cantonale des constructions.
+
+<sup>2</sup> Le recours au Conseil d'Etat dans les dix jours dès la notification de l'amende est réservé.
+
+###### Art. 3
+
+<sup>1</sup> En cas d'infraction, le département précité a le droit de faire arrêter les travaux et d'ordonner que les parcelles déboisées soient reconstituées aux frais des contrevenants.
+
+<sup>2</sup> Le recours au Conseil d'Etat dans les dix jours dès la notification de la décision est réservé. Il n'a pas d'effet suspensif.
+
+###### Art. 4
+
+<sup>1</sup> L'arrêté du Conseil d'Etat concernant la protection des collines de Géronde, de Plantzette et de l'Ancien-Sierre du 12 juin 1945 est abrogé.
+
+###### Art. 5
+
+<sup>1</sup> La présente décision entre immédiatement en vigueur.
+
+RCV RO/AGS 1959 f 53 | d 55
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 07.04.1959 | 07.04.1959 | Acte législatif | première version | RO/AGS 1959 f 53 \| d 55 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 07.04.1959 | 07.04.1959 | première version | RO/AGS 1959 f 53 \| d 55 |
