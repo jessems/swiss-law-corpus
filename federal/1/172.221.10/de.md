@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/439_459_453"
 title: "Bundesgesetz vom 30. Juni 1927 über das Dienstverhältnis der Bundesbeamten (Beamtengesetz, BtG)"
 short: "BtG"
 lang: "de"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/439_459_453/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-439_459_453-20010201-de-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/439_459_453/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-439_459_453-20010301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Beamtengesetz
 172.221.10
 
 (BtG)1
-vom 30. Juni 1927 (Stand am 23. Januar 2001)
+vom 30. Juni 1927 (Stand am 13. März 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 nachdem sie von der Botschaft des Bundesrates vom 18. Juli 19242
@@ -1344,12 +1344,7 @@ ständigen Amtsstellen und umschreibt den Kreis der Hinterbliebenen im Sinne der
 Absätze 1 und 2. Die eidgenössischen Gerichte sind zuständig für die Bewilligung
 des Besoldungsnachgenusses im Todes- und Invaliditätsfalle ihrer Beamten.
 
-13.101 Fürsorge bei Invalidität, Alter und Tod sowie Krankheit
-und Unfall
-Art. 48
-1 Der Bund führt eine eigene Pensionskasse. Die Beamten sind bei ihr gegen die
-
-wirtschaftlichen Folgen von Invalidität, Alter und Tod versichert. Weiter kann vor95
+95
 96
 
 Ursprünglich Ziff. 11.
@@ -1366,8 +1361,6 @@ Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1
 (AS 1995 1227 1307; BBl 1991 III 1).
 100 Fassung gemäss Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Juli 1991 (AS 1991
 1372; BBl 1990 II 1425).
-101 Fassung gemäss Ziff. I des BG vom 28. Juni 1968, in Kraft seit 1. Jan. 1969 (AS 1968
-1221; BBl 1968 I 277).
 
 22
 
@@ -1375,33 +1368,31 @@ Beamtengesetz
 
 172.221.10
 
-gesehen werden, dass auch Arbeitnehmer, die nicht Beamte sind, bei ihr oder einer
-anderen102 Vorsorgeeinrichtung des Bundes gegen die gleichen Risiken versichert
-werden können.103
-1bis Die Grundsätze über den Kreis der Versicherten, die Versicherungsform, über
-
-Art und Umfang der Versicherungsleistungen sowie über die Finanzierung werden
-in einem allgemeinverbindlichen Bundesbeschluss geregelt, der nicht dem Referendum untersteht.104
-2 Im Rahmen dieses allgemeinverbindlichen Bundesbeschlusses erlässt der Bundesrat die Statuten der Pensionskasse des Bundes. Er kann bestimmte Rechtsetzungskompetenzen an das Eidgenössische Finanzdepartement delegieren. Mit dem Vollzug der Statuten und ihrer Ausführungsbestimmungen wird das Bundesamt Eidgenössische Versicherungskasse betraut.105
-2bis Der Bundesrat regelt den Datenschutz, der beim Datenaustausch zwischen der
-Pensionskasse des Bundes und den ihr angeschlossenen Dienststellen, Rechenzentren und Arbeitgebern zu beachten ist.106
-3 Jede Abtretung oder Verpfändung von Ansprüchen auf Leistungen einer Pensions-
-
-kasse ist ungültig. Leistungen an Witwen und Waisen dürfen mit keiner Erbschaftssteuer belegt werden.
+13.101 Fürsorge bei Invalidität, Alter und Tod sowie Krankheit
+und Unfall
+Art. 48
+1 ... 102
+1bis ...103
+2 ... 104
+2bis ...105
+3 ...106
 4 ...107
-5 Gegenüber einem Dritten, der für ein Ereignis haftet, das Kassenleistungen auslöst,
-
-treten die Kassen bis auf die Höhe ihrer Leistungen in die Rechte des Kassenmitgliedes und seiner Hinterlassenen ein.
-5bis Hat ein Dritter die Krankheit oder den Unfall verursacht, tritt der Bund bis zur
-Höhe seiner Leistungen bei Krankheit und Unfall in die Ansprüche des Beamten
-und seiner Hinterlassenen ein.108
-5ter Bezieht ein Versicherter der Pensionskasse des Bundes eine Invalidenleistung
-
-nach deren Statuten und den festen Zuschlag, so wird bei einer allfälligen Nachzahlung einer Invalidenrente nach dem Bundesgesetz über die Invalidenversicherung109
-der feste Zuschlag mit der nachzubezahlenden Invalidenrente verrechnet.110
+5 ...108
+5bis ...109
+5ter ...110
 6 Der Bundesrat erlässt Vorschriften über die Leistungen des Bundes bei Krankheit
 
 und Unfall des Beamten. Er kann eigene Krankenkassen errichten oder den Beamten
+verpflichten, einer vom Bund anerkannten Krankenkasse beizutreten. Er kann diese
+Befugnisse auf nachgeordnete Amtsstellen übertragen.
+
+14.111 Dienstaltersgeschenk
+Art. 49112
+1 Dem Beamten kann nach Vollendung des 20. Dienstjahres beim Bund und sodann
+
+nach je fünf weitern Dienstjahren nach dem Ermessen der Wahlbehörde ein Geschenk im Wert von einem Zwölftel der Jahresbesoldung ausgerichtet werden.
+
+101
 102
 103
 104
@@ -1411,22 +1402,27 @@ und Unfall des Beamten. Er kann eigene Krankenkassen errichten oder den Beamten
 108
 109
 110
+111
+112
 
-Berichtigt von der Redaktionskommission der BVers. (Art. 33 GVG - SR 171.11).
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5061 5066; BBl 1993 IV 512).
-Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5061 5066; BBl 1993 IV 512).
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5061 5066; BBl 1993 IV 512).
-Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5061 5066; BBl 1993 IV 512).
+Fassung gemäss Ziff. I des BG vom 28. Juni 1968, in Kraft seit 1. Jan. 1969 (AS 1968
+1221; BBl 1968 I 277).
+Aufgehoben durch Art. 31 Ziff. 1 des PKB-Gesetzes vom 23. Juni 2000 (SR 172.222.0).
+Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1995 5061; BBl 1993 IV 512).
+Aufgehoben durch Art. 31 Ziff. 1 des PKB-Gesetzes vom 23. Juni 2000 (SR 172.222.0).
+Aufgehoben durch Art. 31 Ziff. 1 des PKB-Gesetzes vom 23. Juni 2000 (SR 172.222.0).
+Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1995 5061; BBl 1993 IV 512).
+Aufgehoben durch Art. 31 Ziff. 1 des PKB-Gesetzes vom 23. Juni 2000 (SR 172.222.0).
+Aufgehoben durch Art. 31 Ziff. 1 des PKB-Gesetzes vom 23. Juni 2000 (SR 172.222.0).
 Aufgehoben durch Ziff. I des BG vom 19. Dez. 1986 (AS 1987 932; BBl 1986 II 313).
-Eingefügt durch Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987 (AS 1987
-932 939; BBl 1986 II 313).
-SR 831.20
-Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5061 5066; BBl 1993 IV 512).
+Aufgehoben durch Art. 31 Ziff. 1 des PKB-Gesetzes vom 23. Juni 2000 (SR 172.222.0).
+Eingefügt durch Ziff. I des BG vom 19. Dez. 1986 (AS 1987 932; BBl 1986 II 313).
+Aufgehoben durch Art. 31 Ziff. 1 des PKB-Gesetzes vom 23. Juni 2000 (SR 172.222.0).
+Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1995 5061; BBl 1993 IV 512).
+Aufgehoben durch Art. 31 Ziff. 1 des PKB-Gesetzes vom 23. Juni 2000 (SR 172.222.0).
+Ursprünglich Ziff. 13.
+Fassung gemäss Ziff. I des BG vom 28. Juni 1972, in Kraft seit 1. Jan. 1973 (AS 1972
+2435; BBl 1971 II 1914).
 
 23
 
@@ -1434,14 +1430,6 @@ Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (
 
 Bundespersonal
 
-verpflichten, einer vom Bund anerkannten Krankenkasse beizutreten. Er kann diese
-Befugnisse auf nachgeordnete Amtsstellen übertragen.
-
-14.111 Dienstaltersgeschenk
-Art. 49112
-1 Dem Beamten kann nach Vollendung des 20. Dienstjahres beim Bund und sodann
-
-nach je fünf weitern Dienstjahren nach dem Ermessen der Wahlbehörde ein Geschenk im Wert von einem Zwölftel der Jahresbesoldung ausgerichtet werden.
 2 Scheidet der Beamte wegen Invalidität, Alter oder Tod aus dem Bundesdienst aus,
 so kann ihm oder seinen Hinterlassenen für jeden vollen Monat nach der Vollendung des 15. Dienstjahres oder nach der Fälligkeit des letzten Dienstaltersgeschenkes ein Sechzigstel des Geschenkes gewährt werden.113
 
@@ -1455,37 +1443,13 @@ a.
 die Dauer der Ferien;
 
 b.115 die Anrechnung von Dienstaussetzungen wegen Krankheit, Unfall, Militäroder Zivildienstes, Urlaubs oder anderer Gründe auf die Ferien;
-c.
-
 die Bedingungen für die Gewährung von Urlaub.116
+
+c.
 
 3 Die eidgenössischen Gerichte ordnen die in Absatz 2 genannten Verhältnisse für
 
 ihre Beamten.
-
-111
-112
-113
-114
-115
-116
-
-24
-
-Ursprünglich Ziff. 13.
-Fassung gemäss Ziff. I des BG vom 28. Juni 1972, in Kraft seit 1. Jan. 1973 (AS 1972
-2435; BBl 1971 II 1914).
-Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987 (AS 1987
-932 939; BBl 1986 II 313).
-Ursprünglich Ziff. 14.
-Fassung gemäss Anhang Ziff. 1 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
-1. Okt. 1996 (SR 824.0).
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1966, in Kraft seit 1. Jan. 1967 (AS 1967 23;
-BBl 1966 I 374).
-
-Beamtengesetz
-
-172.221.10
 
 16. Dienstzeugnis und Beurteilung117
 Art. 51
@@ -1499,6 +1463,31 @@ stungen und sein Verhalten auszusprechen.
 3 Der Beamte ist in regelmässigen Abständen zu beurteilen. Der Bundesrat regelt das
 
 Nähere.118
+
+113
+114
+115
+116
+117
+118
+
+24
+
+Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987 (AS 1987
+932 939; BBl 1986 II 313).
+Ursprünglich Ziff. 14.
+Fassung gemäss Anhang Ziff. 1 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
+1. Okt. 1996 (SR 824.0).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 1966, in Kraft seit 1. Jan. 1967 (AS 1967 23;
+BBl 1966 I 374).
+Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987 (AS 1987
+932 939; BBl 1986 II 313).
+Eingefügt durch Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987 (AS 1987
+932 939; BBl 1986 II 313).
+
+Beamtengesetz
+
+172.221.10
 
 VI. Abschnitt: Umgestaltung und Auflösung des Dienstverhältnisses
 1. Vorläufige Dienstenthebung
@@ -1518,13 +1507,22 @@ Kündigung folgenden Monats zu bewilligen, wenn dadurch nicht wesentliche Intere
 
 bot zum aktiven Militärdienst bevorsteht, verfügen, dass das Dienstverhältnis in den
 von ihm zu bezeichnenden Verwaltungen nur mit ausdrücklicher Bewilligung der
-zuständigen Amtsstelle aufgelöst werde. Dies gilt besonders für die Militärverwal117
+zuständigen Amtsstelle aufgelöst werde. Dies gilt besonders für die Militärverwaltung, mit Einschluss der Militäranstalten und Militärwerkstätten, sowie für die öffentlichen Verkehrsanstalten.
+3 Vorbehalten bleiben die Bestimmungen der Militärorganisation120, besonders Arti-
 
-Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987 (AS 1987
-932 939; BBl 1986 II 313).
-118 Eingefügt durch Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987 (AS 1987
-932 939; BBl 1986 II 313).
-119 Fassung gemäss Ziff. I des BG vom 28. Juni 1972, in Kraft seit 1. Jan. 1973 (AS 1972
+kel 201, sowie die Ausführungserlasse dazu.121
+
+119
+
+Fassung gemäss Ziff. I des BG vom 28. Juni 1972, in Kraft seit 1. Jan. 1973 (AS 1972
+2435; BBl 1971 II 1914).
+120 [BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
+Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 897 Art. 15 Ziff. 3,
+1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10
+1412, 1992 288 Anhang Ziff. 20 2392 Ziff. I 2 2521 Art. 55 Ziff. 3, 1993 901 Anhang
+Ziff. 5 3043 Anhang Ziff. 2, 1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7].
+Siehe heute das Militärgesetz vom 3. Febr. 1995 (SR 510.10).
+121 Fassung gemäss Ziff. I des BG vom 28. Juni 1972, in Kraft seit 1. Jan. 1973 (AS 1972
 2435; BBl 1971 II 1914).
 
 25
@@ -1532,9 +1530,6 @@ Fassung gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987 (AS
 172.221.10
 
 Bundespersonal
-
-tung, mit Einschluss der Militäranstalten und Militärwerkstätten, sowie für die öffentlichen Verkehrsanstalten.
-3 Vorbehalten bleiben die Bestimmungen der Militärorganisation120, besonders Artikel 201, sowie die Ausführungserlasse dazu.121
 
 3. Auflösung des Dienstverhältnisses infolge Aufhebung des Amtes
 Art. 54
@@ -1563,31 +1558,10 @@ Umgestaltung oder Auflösung des Dienstverhältnisses
 gelten Dienstuntauglichkeit, Konkurs, fruchtlose Pfändung, Verlust der in Artikel 2
 umschriebenen Wahlfähigkeit und der Eintritt von Ausschlussverhältnissen nach
 Artikel 7 sowie jeder andere Umstand, bei dessen Vorhandensein der Wahlbehörde
-
-120
-
-[BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
-Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 897 Art. 15 Ziff. 3,
-1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10
-1412, 1992 288 Anhang Ziff. 20 2392 Ziff. I 2 2521 Art. 55 Ziff. 3, 1993 901 Anhang
-Ziff. 5 3043 Anhang Ziff. 2, 1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7].
-Siehe heute das Militärgesetz vom 3. Febr. 1995 (SR 510.10).
-121 Fassung gemäss Ziff. I des BG vom 28. Juni 1972, in Kraft seit 1. Jan. 1973 (AS 1972
-2435; BBl 1971 II 1914).
-122 Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5061 5066; BBl 1993 IV 512).
-123 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5061 5066; BBl 1993 IV 512).
-
-26
-
-Beamtengesetz
-
-172.221.10
-
 nach Treu und Glauben die Fortsetzung des Dienstverhältnisses nicht zugemutet
 werden kann. Als wichtiger Grund gilt auch die Heirat, wenn der Beamte nicht mehr
 den Erfordernissen seines Amtes entsprechend beschäftigt werden kann.124
+
 3 Die Umgestaltung oder Auflösung des Dienstverhältnisses aus wichtigen Gründen
 
 kann nur nach vorausgegangener Untersuchung und Anhörung des Beamten erfolgen. Der Entscheid der Wahlbehörde ist dem Beamten unter Angabe der Gründe
@@ -1596,6 +1570,21 @@ schriftlich mitzuteilen.
 
 tung oder Auflösung des Dienstverhältnisses bleibt vorbehalten. Bei Bestimmung
 der Entschädigung können allfällige Leistungen der Pensionskassen des Bundes berücksichtigt werden.
+122
+
+Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5061 5066; BBl 1993 IV 512).
+123 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5061 5066; BBl 1993 IV 512).
+124 Fassung von Satz 2 gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987
+(AS 1987 932 939; BBl 1986 II 313).
+
+26
+
+Beamtengesetz
+
+172.221.10
+
 5 Ist das Dienstverhältnis wegen Invalidität umgestaltet oder aufgelöst worden, so
 
 hat der Beamte keinen Anspruch auf Entschädigung.
@@ -1624,21 +1613,6 @@ Leistungen, wobei er die Umstände, die zur Nichtwiederwahl oder Entlassung gef�
 5 Die freiwilligen Leistungen fallen zu Lasten derjenigen Pensionskasse, der der Be-
 
 amte angehört hat.
-124
-
-Fassung von Satz 2 gemäss Ziff. I des BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987
-(AS 1987 932 939; BBl 1986 II 313).
-125 Fassung gemäss Ziff. III des BG vom 3. Okt. 1958, in Kraft seit 1. Jan. 1959 (AS 1959 29
-40; BBl 1958 I 817).
-126 Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-
-27
-
-172.221.10
-
-Bundespersonal
-
 6 Der
 
 Bundesrat kann die ihm in Absatz 4 verliehene Befugnis nachgeordneten
@@ -1649,6 +1623,20 @@ Art. 57
 1 Mit dem Ablaufe der Amtsdauer erlischt das Dienstverhältnis. Die Wahlbehörde
 
 entscheidet nach freiem Ermessen über dessen Erneuerung.
+
+125
+
+Fassung gemäss Ziff. III des BG vom 3. Okt. 1958, in Kraft seit 1. Jan. 1959 (AS 1959 29
+40; BBl 1958 I 817).
+126 Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+27
+
+172.221.10
+
+Bundespersonal
+
 1bis Das Dienstverhältnis endet spätestens bei Vollendung des 65. Altersjahres. Der
 
 Bundesrat kann für die Angehörigen der Flugdienste, der Flugsicherung und des Instruktionskorps des Militärdepartements sowie für das Grenzwachtkorps das Rücktrittsalter bis auf das 58. Altersjahr herabsetzen. Er regelt die Ausgestaltung im einzelnen und bestimmt die finanziellen Leistungen, die der Bund an die vorzeitig Ausgeschiedenen und an die Pensionskasse zahlt.127
@@ -1672,27 +1660,21 @@ tikel 73 des Bundesgesetzes vom 25. Juni 1982130 über die berufliche Alters-, H
 
 verhältnis, für nicht vermögensrechtliche Ansprüche und für Disziplinarmassnahmen
 sind:
-a.
 
 127
-
-die Departemente, die Bundeskanzlei, die Oberzolldirektion und letzte Instanzen autonomer eidgenössischer Anstalten oder Betriebe für erstinstanzliche Verfügungen nachgeordneter Behörden;
-
-Eingefügt durch Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Juli 1991 (AS 1991
-1372; BBl 1990 II 1425). Siehe jedoch die SchlB dieser Änd. am Ende dieses Textes.
-128 Fassung gemäss Anhang Ziff. 4 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-129 Fassung gemäss Anhang Ziff. 4 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-130 SR 831.40
+128
+129
+130
+131
+132
 
 28
 
-Beamtengesetz
+a.
+
+die Departemente, die Bundeskanzlei, die Oberzolldirektion und letzte Instanzen autonomer eidgenössischer Anstalten oder Betriebe für erstinstanzliche Verfügungen nachgeordneter Behörden;
 
 b.
-
-172.221.10
 
 soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht zulässig
 ist:
@@ -1700,9 +1682,24 @@ ist:
 und der Verwaltungsdelegation der Bundesversammlung sowie für Verfügungen des Eidgenössischen Versicherungsgerichts in Angelegenheiten des Personals;
 2.132das Eidgenössische Versicherungsgericht für Verfügungen des Bundesgerichts und Beschwerdeentscheide seiner Personalrekurskommission
 in Angelegenheiten des Personals;
+
+Eingefügt durch Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Juli 1991 (AS 1991
+1372; BBl 1990 II 1425). Siehe jedoch die SchlB dieser Änd. am Ende dieses Textes.
+Fassung gemäss Anhang Ziff. 4 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
+(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+Fassung gemäss Anhang Ziff. 4 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
+(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+SR 831.40
+Fassung gemäss Anhang Ziff. 5 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 273 277; BBl 1999 4809 5979).
+Bereits am 15. Febr. 1992 in Kraft getreten (siehe SR 173.110.0 Art. 2 Abs. 1 Bst. e).
+
+Beamtengesetz
+
+172.221.10
+
 3.133 die Personalrekurskommission für Beschwerdeentscheide und erstinstanzliche Verfügungen der Departemente, der Bundeskanzlei, des Generalsekretärs der Bundesversammlung, der Oberzolldirektion und
 letzter Instanzen autonomer eidgenössischer Anstalten oder Betriebe;
-
 c.134 soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht unzulässig
 ist:
 1. das zuständige Departement für Beschwerdeentscheide und erstinstanzliche Verfügungen der Oberzolldirektion und letzter Instanzen autonomer eidgenössischer Anstalten oder Betriebe, unter Vorbehalt von Ziffer 3;
@@ -1716,18 +1713,21 @@ Art. 59137
 1 Ist die Verwaltungsgerichtsbeschwerde an das Bundesgericht unzulässig, so sind
 
 die Beschwerdeentscheide der Departemente und der Bundeskanzlei endgültig.
+2 Erstinstanzliche Verfügungen und
 
-131
-132
+Beschwerdeentscheide letzter Instanzen autonomer eidgenössischer Anstalten oder Betriebe in nicht vermögensrechtlichen Angelegenheiten sind endgültig, soweit es der Bundesrat in den Beamtenordnungen138
+und in der Angestelltenordnung vom 10. Nov. 1959139 bestimmt; erklärt er Beschwerdeentscheide als endgültig, so kann er zwei Beschwerdeinstanzen innerhalb
+der Anstalten oder Betriebe vorsehen.140
+
 133
 134
 135
 136
 137
+138
+139
+140
 
-Fassung gemäss Anhang Ziff. 5 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 273 277; BBl 1999 4809 5979).
-Bereits am 15. Febr. 1992 in Kraft getreten (siehe SR 173.110.0 Art. 2 Abs. 1 Bst. e).
 Fassung gemäss Anhang Ziff. 5 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 273 277; BBl 1999 4809 5979).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
@@ -1738,18 +1738,16 @@ Fassung gemäss Anhang Ziff. 5 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 20
 (AS 2000 273 277; BBl 1999 4809 5979).
 Fassung gemäss Anhang Ziff. 4 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
 (AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+SR 172.221.101/.102.1/.102.2/.103
+SR 172.221.104
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5061 5066; BBl 1993 IV 512).
 
 29
 
 172.221.10
 
 Bundespersonal
-
-2 Erstinstanzliche Verfügungen und
-
-Beschwerdeentscheide letzter Instanzen autonomer eidgenössischer Anstalten oder Betriebe in nicht vermögensrechtlichen Angelegenheiten sind endgültig, soweit es der Bundesrat in den Beamtenordnungen138
-und in der Angestelltenordnung vom 10. Nov. 1959139 bestimmt; erklärt er Beschwerdeentscheide als endgültig, so kann er zwei Beschwerdeinstanzen innerhalb
-der Anstalten oder Betriebe vorsehen.140
 
 2. …
 Art. 60141
@@ -1767,21 +1765,6 @@ Art. 61145
 
 stanzliche Verfügungen der Departemente, der Bundeskanzlei, der zuständigen Organe der Bundesversammlung, der Oberzolldirektion sowie letzter Instanzen autonomer eidgenössischer Anstalten und Betriebe oder ihnen nachgeordneter Behörden
 über:146
-
-138
-139
-140
-141
-142
-143
-144
-
-145
-
-146
-
-30
-
 a.
 
 leistungsbezogene Besoldungserhöhungen nach Artikel 36 Absätze 3 und 4;
@@ -1793,10 +1776,24 @@ Auszeichnungen nach Artikel 44 Absatz 1bis;
 c.
 
 Prämien, Vergütungen und Belohnungen nach Artikel 44 Absatz 2;
-SR 172.221.101/.102.1/.102.2/.103
-SR 172.221.104
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5061 5066; BBl 1993 IV 512).
+
+d.
+
+die Nichtgewährung realer, ordentlicher und ausserordentlicher Besoldungserhöhungen nach Artikel 45 Absatz 2bis.
+
+2 Der Bundesrat regelt die Einzelheiten.
+
+141
+142
+143
+144
+
+145
+
+146
+
+30
+
 Fassung gemäss Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Juli 1991 (AS 1991
 1372; BBl 1990 II 1425).
 Fassung gemäss Anhang Ziff. 4 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
@@ -1814,13 +1811,7 @@ Fassung gemäss Anhang Ziff. 5 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 20
 
 Beamtengesetz
 
-d.
-
 172.221.10
-
-die Nichtgewährung realer, ordentlicher und ausserordentlicher Besoldungserhöhungen nach Artikel 45 Absatz 2bis.
-
-2 Der Bundesrat regelt die Einzelheiten.
 
 Zweiter Teil: Besondere Dienstverhältnisse147
 I. Abschnitt: Personal ohne Beamtenstatus148
@@ -2054,42 +2045,38 @@ Beamtengesetz
 
 172.221.10
 
-Datum des Inkrafttretens: 1. Januar 1928166
-
-Schlussbestimmung der Änderung vom 28. Juni 1968167
+Schlussbestimmung der Änderung vom 28. Juni 1968166
 1 Dieses Gesetz tritt
 
 unter Vorbehalt von Absatz 2 am 1. Januar 1969 in Kraft.
-Gleichzeitig wird das Bundesgesetz vom 30. September 1919168 über die Versicherungskasse für die eidgenössischen Beamten, Angestellten und Arbeiter aufgehoben
-und Artikel 10 Absatz 2 Buchstabe m des Bundesgesetzes vom 23. Juni 1944169
+Gleichzeitig wird das Bundesgesetz vom 30. September 1919167 über die Versicherungskasse für die eidgenössischen Beamten, Angestellten und Arbeiter aufgehoben
+und Artikel 10 Absatz 2 Buchstabe m des Bundesgesetzes vom 23. Juni 1944168
 über die Schweizerischen Bundesbahnen wie folgt geändert:
-...170
-2–4 ...171
+...169
+2–4 ...170
 
-Schlussbestimmung der Änderung vom 19. Dezember 1986172
+Schlussbestimmung der Änderung vom 19. Dezember 1986171
 Die Wahlbehörden entscheiden bis Ende 1988, ob ein Teil des Einkommens aus einer Nebenbeschäftigung, die sie vor Inkrafttreten dieses Gesetzes bewilligt haben,
 dem Bund abzuliefern ist. Ist der Bundesrat Wahlbehörde, so entscheiden die Departemente, die Bundeskanzlei oder der Schulrat. Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-Schlussbestimmung der Änderung vom 23. Juni 1988173
-Für die reale Erhöhung der Besoldungen auf den 1. Januar 1989 wird Artikel 45 Absatz 2bis nicht angewendet, sondern erst auf Beschluss des Bundesrates174.
+Schlussbestimmung der Änderung vom 23. Juni 1988172
+Für die reale Erhöhung der Besoldungen auf den 1. Januar 1989 wird Artikel 45 Absatz 2bis nicht angewendet, sondern erst auf Beschluss des Bundesrates173.
 
-Schlussbestimmung der Änderung vom 22. März 1991175
+Schlussbestimmung der Änderung vom 22. März 1991174
 Das Rücktrittsalter, das nach bisherigem Recht tiefer festgelegt ist als in Artikel 57
 Absatz 1bis, wird beibehalten.
+
 166
 167
 168
-169
 
+169
 170
 171
 172
 173
 174
-175
 
-Aufgehoben durch Ziff. III des BG vom 24. Juni 1949 (AS 1949 II 1719). Art. 81 dieser
-Bestimmungen bestimmte das Inkrafttreten des Gesetzes auf 1. Jan. 1928.
 AS 1968 1221; BBl 1968 I 277
 [BS 1 857; AS 1950 I 57 Art. 30]
 [BS 7 195; AS 1962 359, 1968 1221 Ziff. II Abs. 1, 1977 2249 Ziff. I 813, 1979 114 Art.
@@ -2108,11 +2095,11 @@ AS 1991 1372; BBl 1990 II 1425
 
 Bundespersonal
 
-Schlussbestimmungen der Änderung vom 24. März 1995176
+Schlussbestimmungen der Änderung vom 24. März 1995175
 1 Bis zur Fusion der Pensions- und Hilfskasse der Schweizerischen Bundesbahnen
 
-mit der Pensionskasse des Bundes bleiben der Bundesrat für Änderungen der Verordnung vom 24. August 1994177 über die Pensionskasse des Bundes (PKB-Statuten) und die Schweizerischen Bundesbahnen für Änderungen der Statuten vom
-18. August 1994178 der Pensions- und Hilfskasse der Schweizerischen Bundesbahnen zuständig; vorbehalten bleibt die Genehmigung durch die Bundesversammlung.
+mit der Pensionskasse des Bundes bleiben der Bundesrat für Änderungen der Verordnung vom 24. August 1994176 über die Pensionskasse des Bundes (PKB-Statuten) und die Schweizerischen Bundesbahnen für Änderungen der Statuten vom
+18. August 1994177 der Pensions- und Hilfskasse der Schweizerischen Bundesbahnen zuständig; vorbehalten bleibt die Genehmigung durch die Bundesversammlung.
 2 Das Eidgenössische Finanzdepartement legt im Einvernehmen mit den Schweizeri-
 
 schen Bundesbahnen den Zeitpunkt der Fusion fest.
@@ -2121,9 +2108,9 @@ schen Bundesbahnen den Zeitpunkt der Fusion fest.
 der beim Datenaustausch zwischen der Pensions- und Hilfskasse der Schweizerischen Bundesbahnen und den ihnen angeschlossenen Dienststellen, Rechenzentren
 und Arbeitgebern zu beachten ist.
 
+175
 176
 177
-178
 
 36
 
