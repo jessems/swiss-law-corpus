@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Accordo europeo del 5 marzo 1996 concernente le persone partecipanti alle procedure davanti alla Corte europea dei diritti dell'uomo"
 lang: "it"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/19990101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-19990101-it-pdf-a.pdf"
+version: "2002-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20020722/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20020722-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Strasburgo il 5 marzo 1996
 Firmato dalla Svizzera il 27 agosto 1998 2
 Entrato in vigore per la Svizzera il 1° gennaio 1999
 
-(Stato 4 luglio 2000)
+(Stato 29 luglio 2003)
 
 Gli Stati membri del Consiglio d’Europa,
 firmatari del presente Accordo,
@@ -44,7 +44,7 @@ parte, sia come rappresentante o consulente di una parte;
 2. Per l’applicazione del presente Accordo, la parola «Corte» designa i comitati, le
 camere, il collegio della Grande Camera, la Grande Camera e i giudici. L’espresRU 2000 1664
 1
-Il testo originale è pubblicato sotto lo stesso numero nell'ediz. franc. della presente
+Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
 Senza riserva di ratifica.
@@ -86,8 +86,8 @@ relazione a una comunicazione trasmessa alla Corte per le vie appropriate;
 (c) queste persone hanno il diritto, in merito a un’istanza alla Corte e a ogni
 procedura che ne risulti, di corrispondere con un consulente ammesso a patrocinare davanti ai tribunali del Paese dove esse sono detenute e di intrattenersi con lo stesso senza essere ascoltate da qualsiasi altra persona.
 3. Nell’applicazione dei precedenti paragrafi non vi deve essere ingerenza di
-un’autorità pubblica, salvo che si tratti di un’ingerenza prevista dalla legge e che
-costituisce una misura necessaria, in una società democratica, alla sicurezza nazionale, alla ricerca e all’incriminazione di un delitto o alla protezione della salute.
+un’autorità pubblica, salvo che si tratti di un’ingerenza prevista dalla legge e che costituisce una misura necessaria, in una società democratica, alla sicurezza nazionale,
+alla ricerca e all’incriminazione di un delitto o alla protezione della salute.
 Art. 4
 1. (a)
 
@@ -211,153 +211,247 @@ Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa comunicher
 
 Diritto dell'uomo e libertà fondamentali
 
-Campo d’applicazione dell’accordo il 1° maggio 2000
+Campo di applicazione dell’accordo il 17 luglio 2003
 Stati partecipanti
 
 Ratifica
 Firma senza riserva
-di ratificazione (F)
+di ratifica (F)
 
+Albania
 Andorra
+Austria
+Belgio
+Bulgaria*
 Cipro
-Croazia6
+Croazia*
 Danimarca
 Finlandia
-Francia6
+Francia*
+Georgia*
+Germania
 Irlanda
 Islanda
-Italia6
-Liechtenstein6
+Italia*
+Liechtenstein*
+Lituania
 Lussemburgo
-Paesi Bassi7
-Repubblica Ceca6
+Moldova*
+Norvegia
+Paesi Bassi*
+Aruba
+Antille olandesi
+Regno Unito
+Repubblica Ceca*
 Romania
+Slovacchia*
+Slovenia
+Spagna*
 Svezia
-Svizzera6
-Ungheria6
+Svizzera*
+Ungheria*
 
+26 febbraio
 24 novembre
+10 gennaio
+29 giugno
+31 maggio
 9 febbraio
 2 dicembre
 28 agosto
 23 dicembre
 17 novembre
+10 maggio
+11 settembre
 7 maggio
 4 novembre
 6 marzo
 21 gennaio
+18 febbraio
 12 marzo
+9 novembre
+12 dicembre
 21 gennaio
+21 gennaio
+21 gennaio
+9 novembre
 24 giugno
 9 aprile
+21 maggio
+29 novembre
+19 gennaio
 30 settembre
 27 agosto
 1° aprile
 
+*
+
+6
+
+Riserve e dichiarazioni: vedi qui appresso
+
 Entrata in vigore
 
+2003
 1998
+2001
+2000
+2001
 2000
 1999
 1998
 1998
 1998
+2001 F
+2001
 1999
 1998
 1998
 1999 F
+2003
 1999
+2001
+2001 F
 1997
+1997
+1997
+2001
 1998
 1999
+2003
+2001
+2001
 1998
 1998 F
 1998
 
+1° aprile
 1° gennaio
+1° marzo
+1° agosto
+1° luglio
 1° aprile
 1° febbraio
 1° gennaio
 1° febbraio
 1° gennaio
 1° luglio
+1° novembre
+1° luglio
 1° gennaio
 1° gennaio
 1° marzo
+1° aprile
 1° maggio
 1° gennaio
+1° febbraio
 1° gennaio
 1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° giugno
+1° luglio
+1° gennaio
+1° marzo
 1° gennaio
 1° gennaio
 1° gennaio
 
+2003
 1999
+2001
+2000
+2001
 2000
 2000
 1999
 1999
 1999
+2001
+2001
 1999
 1999
 1999
 1999
+2003
+1999
+2002
+2002
 1999
 1999
 1999
+2002
+1999
+1999
+2003
+2002
+2001
 1999
 1999
 1999
-1999
-
-Riserve e dichiarazioni
-Croazia
-Conformemente all'articolo 4 paragrafo 2b dell'Accordo, la Croazia dichiara che le
-disposizioni dell'articolo 4 paragrafo 2a non si applicano ai cittadini croati.
-Francia
-La Francia dichiara che il paragrafo 1a dell’articolo 4, secondo la sua interpretazione, non è applicabile ai detenuti.
-Per l’applicazione del paragrafo 1 dell’articolo 4, i cittadini esteri di cui nel paragrafo 1 dell’articolo 1 dell’Accordo devono essere muniti dei documenti di transito
-richiesti per l’entrata in Francia e ottenere eventualmente il visto necessario. Un visto detto «visto speciale» deve inoltre essere ottenuto dagli stranieri espulsi dal territorio francese. Questi visti sono rilasciati entro i termini più brevi dai rappresentanti consolari francesi competenti, fatte salve le disposizioni del paragrafo 1b
-dell’articolo 4 dell’Accordo.
-
-6
-7
-
-6
-
-Riserve e dichiarazioni, vedi qui di seguito.
-L’accordo si applica al Regno in Europa, alle Antille olandesi e ad Aruba.
 
 Persone partecipanti alle procedure davanti alla Corte europea
 dei diritti dell’uomo - Acc. europeo
 
 0.101.3
 
-La Francia dichiara che, tenuto conto del tenore del paragrafo 4 dell’articolo 4, il
-paragrafo 2a di questo articolo, secondo la sua interpretazione, non è applicabile sul
-territorio francese alle persone dimoranti abitualmente in Francia.
-Ungheria
-L’Ungheria dichiara con la presente, conformemente all’articolo 4 paragrafo 2b
-dell’Accordo, che si riserva il diritto di non applicare le disposizioni del paragrafo
-2a di questo articolo ai propri cittadini.
+Riserve e dichiarazioni
+Bulgaria
+La Repubblica di Bulgaria dichiara che le disposizioni dell’articolo 4 paragrafo 2
+lettera a non si applicano nei confronti dei propri cittadini.
+Croazia
+Conformemente all’articolo 4 paragrafo 2 lettera b dell’Accordo, la Croazia dichiara
+che le disposizioni dell’articolo 4 paragrafo 2 lettera a non si applicano nei confronti
+dei cittadini croati.
+Francia
+Al momento della ratifica dell’Accordo, la Francia dichiara che il paragrafo 1 lettera
+a dell’articolo 4, secondo la sua interpretazione, non è applicabile ai detenuti.
+Per l’applicazione del paragrafo 1 dell’articolo 4, i cittadini esteri di cui nel paragrafo 1 dell’articolo 1 dell’Accordo devono essere muniti dei documenti di transito
+richiesti per l’entrata in Francia e ottenere eventualmente il visto necessario. Un visto detto «visto speciale» deve inoltre essere ottenuto dagli stranieri espulsi dal territorio francese. Questi visti sono rilasciati entro i termini più brevi dai rappresentanti consolari francesi competenti, fatte salve le disposizioni del paragrafo 1 lettera
+b dell’articolo 4 dell’Accordo.
+La Francia dichiara che, tenuto conto del tenore del paragrafo 4 dell’articolo 4, il paragrafo 2 lettera a di tale articolo, secondo la sua interpretazione, non è applicabile
+sul territorio francese alle persone dimoranti abitualmente in Francia.
+Georgia
+Conformemente all’articolo 4 paragrafo 2 lettera b dell’Accordo europeo, il Governo della Georgia dichiara che le disposizioni dell’articolo 4 paragrafo 2 lettera a
+non si applicano nei confronti dei cittadini della Georgia.
 Italia
-Secondo l’articolo 4 paragrafo 2b dell’Accordo, l’Italia dichiara che le disposizioni
-del paragrafo 2 non si applicano ai propri cittadini.
+Secondo l’articolo 4 paragrafo 2 lettera b dell’Accordo, l’Italia dichiara che le disposizioni del paragrafo 2 non si applicano nei confronti dei propri cittadini.
 Liechtenstein
-Il Liechtenstein dichiara che le disposizioni dell’articolo 4 paragrafo 2a dell’Accordo non si applicano ai propri cittadini.
-Repubblica Ceca
-La Repubblica Ceca dichiara che le disposizioni dell’articolo 4 paragrafo 2b
-dell’Accordo non si applicano nei confronti dei propri cittadini.
-Svizzera
-Le disposizioni del paragrafo 2a dell’articolo 4 dell’Accordo non si applicano ai
-cittadini svizzeri sottoposti a un procedimento penale o condannati in Svizzera per
-un crimine grave contro lo Stato, la difesa nazionale o il potenziale militare del
-Paese.
+Il Principato del Liechtenstein dichiara che le disposizioni dell’articolo 4 paragrafo
+2 lettera a dell’Accordo non si applicano nei confronti dei propri cittadini.
+Moldova
+Conformemente all’articolo 4 paragrafo 2 lettera b, la Repubblica di Moldova dichiara che le disposizioni dell’articolo 4 paragrafo 2 lettera a non si applicano nei
+confronti dei propri cittadini.
 
 7
 
 0.101.3
 
-8
-
 Diritto dell'uomo e libertà fondamentali
+
+La Repubblica di Moldova dichiara che l’Accordo non si applica al territorio attualmente controllato dalle autorità dell’autoproclamata Repubblica di Transnistria
+fino al regolamento finale del conflitto in tale regione.
+La Repubblica di Moldova si riserva il diritto di non applicare le disposizioni
+dell’articolo 4 paragrafo 1 lettera a ai detenuti.
+Paesi Bassi
+Il Regno dei Paesi Bassi accetta l’Accordo per quanto concerne il Regno in Europa,
+le Antille olandesi e Aruba.
+Repubblica Ceca
+Il Governo della Repubblica Ceca dichiara che le disposizioni dell’articolo 4 paragrafo 2 lettera b dell’Accordo non si applicano nei confronti dei cittadini della Repubblica Ceca.
+Slovacchia
+La Repubblica Slovacca dichiara che le disposizioni dell’articolo 4 paragrafo 2 lettera b dell’Accordo non si applicano nei confronti dei cittadini della Repubblica
+Slovacca.
+Spagna
+Conformemente all’articolo 4 paragrafo 2 lettera b dell’Accordo, il Regno di Spagna
+dichiara che le disposizioni dell’articolo 4 paragrafo 2 lettera a non si applicano nei
+confronti dei propri cittadini.
+Svizzera
+A causa di un errore di trasmissione, la firma dell’Accordo non ha potuto essere corredata della dichiarazione seguente del Consiglio federale svizzero, di cui si sarebbe
+dovuto tenere conto nel processo verbale di firma:
+«Le disposizioni del paragrafo 2 lettera a dell’articolo 4 dell’Accordo non si applicano ai cittadini svizzeri sottoposti a un procedimento penale o condannati in Svizzera per un crimine grave contro lo Stato, la difesa nazionale o il potenziale militare
+del Paese.»
+Ungheria
+L’Ungheria dichiara con la presente, conformemente all’articolo 4 paragrafo 2 lettera b dell’Accordo, che si riserva il diritto di non applicare le disposizioni del paragrafo 2 lettera a di tale articolo ai propri cittadini.
+
+8
