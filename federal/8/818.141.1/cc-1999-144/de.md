@@ -4,8 +4,8 @@ sr: "818.141.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/144"
 title: "Verordnung vom 13. Januar 1999 über die Meldung übertragbarer Krankheiten des Menschen (Melde-Verordnung)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/144/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-144-20020101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/144/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-144-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Menschen
 818.141.1
 
 (Melde-Verordnung)
-vom 13. Januar 1999 (Stand am 28. Dezember 2001)
+vom 13. Januar 1999 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 27 des Epidemiengesetzes vom 18. Dezember 19701 (Gesetz),
@@ -85,9 +85,11 @@ Meldepflicht
 
 1 Zur Meldung verpflichtet sind Ärztinnen und Ärzte sowie Leiterinnen und Leiter
 
-von privaten und öffentlichen Laboratorien, die in Ausübung ihrer beruflichen Tätigkeit Beobachtungen nach Absatz 2 machen. Für Zusatzuntersuchungen wie Typisierung oder Resistenzprüfung liegt die Meldepflicht beim beauftragten Laboratorium, bei Aufträgen ins Ausland beim beauftragenden Laboratorium.
-2 Zu melden sind Beobachtungen übertragbarer Krankheiten bei Kranken, Angesteckten und Exponierten und zwar
+von privaten und öffentlichen Laboratorien, die in Ausübung ihrer beruflichen Tätigkeit Beobachtungen nach Absatz 2 machen. Für Zusatzuntersuchungen wie Typisierung oder Resistenzprüfung liegt die Meldepflicht beim beauftragten Laboratorium,
+bei Aufträgen ins Ausland beim beauftragenden Laboratorium.
+2 Zu melden sind Beobachtungen übertragbarer Krankheiten bei Kranken, Ange-
 
+steckten und Exponierten und zwar
 a.
 
 gegen deren Auswirkungen anerkannte vorbeugende Massnahmen existieren;
@@ -112,12 +114,16 @@ die neuartig oder unerwartet sind.
 
 Eidgenössische Departement des Innern (Departement) legt die einzelnen
 meldepflichtigen Beobachtungen sowie die Meldekriterien und Meldefristen fest. Es
-bestimmt ferner, zu welchen meldepflichtigen Beobachtungen Ergänzungsmeldungen erhoben werden und welche Meldungen wegen personenbezogener Massnahmen nach Epidemiengesetzgebung personenidentifizierend sein müssen.
+kann bestimmen, dass sowohl positive als auch negative Untersuchungsergebnisse
+zu melden sind. Es bestimmt ferner, zu welchen meldepflichtigen Beobachtungen
+Ergänzungsmeldungen erhoben werden und welche Meldungen im Hinblick auf
+personenbezogene Massnahmen nach Epidemiengesetzgebung personenidentifizierend sein müssen.2
+
 4 Beobachtungen sind zu melden, sobald die Meldekriterien erstmals erfüllt sind.
+
 Liegt zwischen zwei Beobachtungen zur gleichen Person ein Abstand von mehr als
 einem Jahr, so wird die zweite Beobachtung erneut gemeldet, ausser wenn es sich
 um HIV, AIDS, Hepatitis B oder Hepatitis C handelt.
-
 Art. 4
 
 Meldewege
@@ -127,16 +133,22 @@ Meldewege
 Kantonsarzt des Kantons, in dem die untersuchte Person Wohnsitz hat oder sich
 aufhält. Fehlen Angaben zu Wohnsitz oder Aufenthaltsort, so ist die Kantonsärztin
 oder der Kantonsarzt des Kantons zuständig, in dem die Beobachtung gemacht wird.
-2 Leiterinnen oder Leiter von Laboratorien melden Beobachtungen an das Bundesamt für Gesundheit (Bundesamt) und gleichzeitig an die Kantonsärztin oder den
-Kantonsarzt des Kantons, in dem die untersuchte Person Wohnsitz hat oder sich
-aufhält.
 
 2
+
+2
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003 (AS 2003 4841).
 
 Melde-Verordnung
 
 818.141.1
 
+2 Leiterinnen oder Leiter von Laboratorien melden Beobachtungen an das Bundes-
+
+amt für Gesundheit (Bundesamt) und gleichzeitig an die Kantonsärztin oder den
+Kantonsarzt des Kantons, in dem die untersuchte Person Wohnsitz hat oder sich
+aufhält.
 3 Elektronische Meldungen werden ausschliesslich an das Bundesamt gerichtet; die-
 
 ses leitet sie innerhalb der Meldefrist an die Kantonsärztinnen und Kantonsärzte
@@ -161,6 +173,9 @@ Art. 6
 Erstmeldung von Ärztinnen und Ärzten
 
 Die Erstmeldung muss folgende Angaben enthalten:
+
+3
+
 a.
 
 die meldepflichtige Beobachtung;
@@ -176,7 +191,7 @@ zur betroffenen Person:
 2. das Geburtsdatum,
 3. den Wohnort,
 4. den Namen sowie die Adresse und die Telefonnummer, wenn dies die
-Verordnung vom 13. Januar 19992 über Arzt- und Labormeldungen
+Verordnung vom 13. Januar 19993 über Arzt- und Labormeldungen
 wegen personenbezogener Massnahmen verlangt, sonst nur die Initialen;
 
 d.
@@ -186,7 +201,14 @@ betreffend die Ärztin oder den Arzt:
 2. die Telefon- und Faxnummer,
 3. die Adresse.
 
+SR 818.141.11
+
+3
+
+818.141.1
 Art. 7
+
+Krankheitsbekämpfung
 
 Ergänzungsmeldung von Ärztinnen und Ärzten
 
@@ -194,16 +216,6 @@ Ergänzungsmeldung von Ärztinnen und Ärzten
 
 gaben, insbesondere zur Diagnostik, zum Impfschutz, zu Risikofaktoren und zu
 Übertragungswegen, haben die meldenden oder nachbehandelnden Ärztinnen und
-2
-
-SR 818.141.11
-
-3
-
-818.141.1
-
-Krankheitsbekämpfung
-
 Ärzte der Kantonsärztin oder dem Kantonsarzt auf Anfrage innerhalb der Meldefrist
 eine Ergänzungsmeldung zumachen.
 2 Die Ergänzungsmeldung muss folgende Angaben enthalten:
@@ -232,7 +244,7 @@ d.
 
 zur betroffenen Person:
 1. den Namen sowie die Adresse und die Telefonnummer, wenn dies die
-Verordnung vom 13. Januar 19993 über Arzt- und Labormeldungen
+Verordnung vom 13. Januar 19994 über Arzt- und Labormeldungen
 wegen personenbezogener Massnahmen verlangt, sonst nur die Initialen;
 2. das Geschlecht,
 3. das Geburtsdatum,
@@ -251,15 +263,20 @@ Art. 8
 Labormeldung
 
 Die Labormeldung muss folgende Angaben enthalten:
-
-3
+a.
 
 4
 
-a.
+4
 
 die Labordiagnose mit dem Testresultat und einer allfälligen Interpretation,
 in der gleichen Art, wie dies der auftraggebenden Ärztin oder dem auftraggebenden Arzt mitgeteilt wird;
+
+SR 818.141.11
+
+Melde-Verordnung
+
+818.141.1
 
 b.
 
@@ -271,18 +288,9 @@ c.
 betreffend die untersuchte Person:
 1. das Geschlecht,
 2. das Geburtsdatum,
-SR 818.141.11
-
-Melde-Verordnung
-
-3.
-4.
-
-818.141.1
-
-den Wohnort,
-den Namen sowie die Adresse und die Telefonnummer, wenn dies die
-Verordnung vom 13. Januar 19994 über Arzt- und Labormeldungen
+3. den Wohnort,
+4. den Namen sowie die Adresse und die Telefonnummer, wenn dies die
+Verordnung vom 13. Januar 19995 über Arzt- und Labormeldungen
 wegen personenbezogener Massnahmen verlangt, sonst nur die Initialen;
 
 d.
@@ -309,7 +317,8 @@ oder Ärzte sowie Laboratorien müssen der Kantonsärztin oder dem
 Kantonsarzt sowie dem Bundesamt auf Anfrage alle Auskünfte geben, die im Rahmen der epidemiologischen Abklärungen notwendig sind.
 
 2 Stellen sie bei ihrer Tätigkeit Krankheitsausbrüche oder unerwartete Häufungen
-von Beobachtungen fest, so melden sie diese innerhalb der Meldefrist der Kantonsärztin oder dem Kantonsarzt, auch dann, wenn Verordnung vom 13. Januar 19995
+
+von Beobachtungen fest, so melden sie diese innerhalb der Meldefrist der Kantonsärztin oder dem Kantonsarzt, auch dann, wenn Verordnung vom 13. Januar 19996
 über Arzt- und Labormeldungen keine Meldung der einzelnen Beobachtung vorschreibt.
 3 Zur genaueren Erfassung einzelner Beobachtungen kann das Bundesamt die Labo-
 
@@ -324,13 +333,9 @@ Koordination und Weiterleitung der Meldungen
 1 Die Kantonsärztinnen oder Kantonsärzte sind zuständig für die Entgegennahme
 
 und die erste Bearbeitung von Meldungen nach den Artikeln 6, 7 und 8.
-2 Sie leiten die Meldungen innerhalb der Meldefrist an das Bundesamt weiter und
 
-informieren die Kantonsärztin oder den Kantonsarzt eines anderen Kantons oder die
-regionale Gesundheitsbehörde eines Nachbarlandes, wenn dies zur Bekämpfung einer Krankheit notwendig ist.
-
-4
 5
+6
 
 SR 818.141.11
 SR 818.141.11
@@ -341,10 +346,15 @@ SR 818.141.11
 
 Krankheitsbekämpfung
 
+2 Sie leiten die Meldungen innerhalb der Meldefrist an das Bundesamt weiter und
+
+informieren die Kantonsärztin oder den Kantonsarzt eines anderen Kantons oder die
+regionale Gesundheitsbehörde eines Nachbarlandes, wenn dies zur Bekämpfung
+einer Krankheit notwendig ist.
 3 Sie sorgen in ihrem Kanton für den gegenseitigen Austausch von Informationen
+
 mit der Kantonschemikerin oder dem Kantonschemiker, der Kantonstierärztin oder
 dem Kantonstierarzt sowie der Kantonsapothekerin oder dem Kantonsapotheker.
-
 Art. 11
 
 Rückfragen und Abklärungen bei Krankheitsausbrüchen
@@ -376,13 +386,14 @@ Meldeinhalte, Koordination und Information
 
 und Fachgesellschaften, die Meldungen einmal pro Jahr auf Notwendigkeit und
 Zweckmässigkeit. Es veröffentlicht die angepassten Anhänge der Verordnung vom
-13. Januar 19996 über Arzt- und Labormeldungen in seinem Bulletin.
+13. Januar 19997 über Arzt- und Labormeldungen in seinem Bulletin.
 2 Es koordiniert die Überwachung von Infektionen, die von Tieren oder Lebensmit-
 
 teln tierischer Herkunft stammen, mit dem Bundesamt für Veterinärwesen.
-3 Es bearbeitet die Meldedaten, stellt anonymisierte Statistiken elektronisch zur
-Verfügung, veröffentlicht wöchentlich eine anonymisierte Statistik in seinem Bulletin und kommentiert wichtige Ereignisse.
+3 Es
 
+bearbeitet die Meldedaten, stellt anonymisierte Statistiken elektronisch zur
+Verfügung, veröffentlicht wöchentlich eine anonymisierte Statistik in seinem Bulletin und kommentiert wichtige Ereignisse.
 Art. 14
 
 Weitergabe von Meldungen an Behörden
@@ -390,8 +401,7 @@ Weitergabe von Meldungen an Behörden
 Das Bundesamt gibt Meldungen an andere Bundesämter und Institutionen des Gesundheitswesens im In- und Ausland weiter, wenn dies zur Bekämpfung einer
 Krankheit notwendig ist oder eine gesetzliche oder völkerrechtliche Vorschrift dies
 vorsieht.
-
-6
+7
 
 6
 
@@ -410,7 +420,7 @@ Kantonsarztes nichtpersonenidentifizierende Angaben über übertragbare Krankhei
 a.
 
 vom Bundesamt für Statistik: Angaben zur Demographie, zu Todesursachen
-(Statistik der Todesfälle und Todesursachen nach der V vom 30. Juni 19937
+(Statistik der Todesfälle und Todesursachen nach der V vom 30. Juni 19938
 über die Durchführung von statistischen Erhebungen des Bundes) und zu
 Hospitalisationen (medizinische Statistik der Krankenhäuser) durch übertragbare Krankheiten;
 
@@ -433,7 +443,7 @@ e.
 vom Schweizerischen Roten Kreuz: Angaben zu übertragbaren Krankheiten
 durch Blut, Blutprodukte und Organe; oder
 
-f.8
+f.9
 
 vom Schweizerischen Heilmittelinstitut: Angaben zu Nebenwirkungen von
 Impfstoffen und Immunglobulinen.
@@ -456,12 +466,13 @@ Verfügungen des Bundesamtes
 
 Das Bundesamt kann verfügen, dass:
 
-7
 8
+9
+10
 
 a.
 
-Beobachtungen ohne Befund (negative Untersuchungsergebnisse) meldepflichtig sind, wenn dies zur Bekämpfung einer Krankheit notwendig ist;
+...10
 
 b.
 
@@ -474,11 +485,11 @@ bezeichnet wird.
 SR 431.012.1
 Fassung gemäss Ziff. II 12 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3294).
+Aufgehoben durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 4841).
 
 7
 
 818.141.1
-
 Art. 18
 
 Krankheitsbekämpfung
@@ -488,6 +499,7 @@ Aufbewahrung von Dokumenten und Daten
 1 Das
 
 Bundesamt muss personenidentifizierende Daten anonymisieren oder vernichten, wenn sie nicht mehr für personenbezogene Massnahmen benötigt werden.
+
 2 Meldeformulare werden nach der elektronischen Erfassung vernichtet.
 
 Art. 19
@@ -522,8 +534,8 @@ sitätskliniken oder andern Institutionen freiwillige Meldungen vereinbaren.
 auftragen. Es publiziert die Resultate in seinem Bulletin und stellt die Resultate den
 teilnehmenden Personen sowie den Kantonsärztinnen oder Kantonsärzten zur Verfügung.
 3 Es legt das Erfassungsprogramm schriftlich fest. Zu diesem Zweck kann es eine
-Programmkommission einsetzen.
 
+Programmkommission einsetzen.
 Art. 22
 
 Verfahren und Inhalt der Meldungen
@@ -546,14 +558,14 @@ Art. 23
 
 Aufhebung bisherigen Rechts
 
-Die Melde-Verordnung vom 21. September 19879 wird aufgehoben.
+Die Melde-Verordnung vom 21. September 198711 wird aufgehoben.
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 1999 in Kraft.
 
-9
+11
 
 [AS 1987 1297, 1993 967 Art. 20 Ziff. 2, 1994 2265]
 
