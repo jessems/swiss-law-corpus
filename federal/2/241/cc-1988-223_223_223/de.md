@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20010101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ gegen den unlauteren Wettbewerb
 241
 
 (UWG)
-vom 19. Dezember 1986 (Stand am 3. Oktober 2000)
+vom 19. Dezember 1986 (Stand am 10. Dezember 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 31sexies, 64 und 64bis der Bundesverfassung1,2
@@ -99,36 +99,41 @@ i.
 die Beschaffenheit, die Menge, den Verwendungszweck, den Nutzen oder
 die Gefährlichkeit von Waren, Werken oder Leistungen verschleiert und dadurch den Kunden täuscht;
 
-k.5 es bei öffentlichen Auskündigungen über einen Abzahlungskauf oder ein
-diesem gleichgestelltes Rechtsgeschäft unterlässt, seine Firma eindeutig zu
-bezeichnen, klare Angaben über den Bar- und den Gesamtkaufpreis zu machen oder den Teilzahlungszuschlag in Franken und Jahresprozenten genau
-zu beziffern;
+k.5 es bei öffentlichen Auskündigungen über einen Konsumkredit unterlässt,
+seine Firma eindeutig zu bezeichnen oder den Nettobetrag des Kredits, die
+Gesamtkosten des Kredits und den effektiven Jahreszins deutlich anzugeben;
 l.6
 
-4
+es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben;
+
+m.7 im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag oder
+einen Vorauszahlungskauf anbietet oder abschliesst und dabei Vertragsfor4
 5
 6
+7
 
 2
 
-es bei öffentlichen Auskündigungen über einen Konsumkredit unterlässt,
-seine Firma eindeutig zu bezeichnen oder klare Angaben über den Nettobetrag des Kredits, die Gesamtkosten des Kredits und den effektiven Jahreszins
-zu machen;
-
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Nov. 1995 (AS 1995
 4086 4087; BBl 1994 III 442).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994
-375 376; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994
-375 376; BBl 1993 I 805).
+Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in
+Kraft seit 1. Jan. 2003 (SR 221.214.1).
+Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in
+Kraft seit 1. Jan. 2003 (SR 221.214.1).
+Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in
+Kraft seit 1. Jan. 2003 (SR 221.214.1).
 
 241
 
 UWG
 
-m.7 im Rahmen einer geschäftlichen Tätigkeit einen Abzahlungskauf, einen Vorauszahlungskauf oder einen Konsumkreditvertrag anbietet oder abschliesst
-und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige
-Angaben über den Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der Restschuld enthalten.
+mulare verwendet, die unvollständige oder unrichtige Angaben über den
+Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein
+Recht zu vorzeitiger Bezahlung der Restschuld enthalten;
+n.8 es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder
+über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen (Bst. l) unterlässt, darauf hinzuweisen, dass die Kreditvergabe verboten
+ist, falls sie zur Überschuldung der Konsumentin oder des Konsumenten
+führt.
 Art. 4
 
 Verleitung zu Vertragsverletzung oder -auflösung
@@ -148,17 +153,18 @@ c.
 Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur
 Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
 
-d.8 einen Käufer oder Kreditnehmer, der einen Abzahlungskauf, einen Vorauszahlungskauf oder einen Konsumkreditvertrag abgeschlossen hat, veranlasst,
-den Vertrag zu widerrufen, oder wer einen Käufer, der einen Vorauszahlungskauf abgeschlossen hat, veranlasst, diesen zu kündigen, um selber mit
-ihm einen solchen Vertrag abzuschliessen.
+d.9 einen Käufer oder Kreditnehmer, der einen Vorauszahlungskauf oder einen
+Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, oder wer einen Käufer, der einen Vorauszahlungskauf abgeschlossen
+hat, veranlasst, diesen zu kündigen, um selber mit ihm einen solchen Vertrag
+abzuschliessen.
 Art. 5
 
 Verwertung fremder Leistung
 
 Unlauter handelt insbesondere, wer:
 
-7
 8
+9
 
 a.
 
@@ -176,11 +182,10 @@ c.
 das marktreife Arbeitsergebnis eines andern ohne angemessenen eigenen
 Aufwand durch technische Reproduktionsverfahren als solches übernimmt
 und verwertet.
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994
-375 376; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994
-375 376; BBl 1993 I 805).
+Eingefügt durch Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in
+Kraft seit 1. Jan. 2003 (SR 221.214.1).
+Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in
+Kraft seit 1. Jan. 2003 (SR 221.214.1).
 
 3
 
@@ -239,11 +244,11 @@ die Widerrechtlichkeit einer Verletzung festzustellen, wenn sich diese weiterhin
 2 Er kann insbesondere verlangen, dass eine Berichtigung oder das Urteil Dritten
 
 mitgeteilt oder veröffentlicht wird.
-3 Er kann ausserdem nach Massgabe des Obligationenrechts9 auf Schadenersatz und
+3 Er kann ausserdem nach Massgabe des Obligationenrechts10 auf Schadenersatz und
 
 Genugtuung sowie auf Herausgabe eines Gewinnes entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag klagen.
 
-9
+10
 
 4
 
@@ -255,7 +260,7 @@ UWG
 
 Art. 10
 
-Klagen von Kunden und Organisationen sowie des Bundes10
+Klagen von Kunden und Organisationen sowie des Bundes11
 
 1 Die Klagen gemäss Artikel 9 stehen ebenso den Kunden zu, die durch unlauteren
 
@@ -272,7 +277,7 @@ b.
 Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die
 sich statutengemäss dem Konsumentenschutz widmen;
 
-c.11 der Bund, wenn er es zum Schutz des Ansehens der Schweiz im Ausland als
+c.12 der Bund, wenn er es zum Schutz des Ansehens der Schweiz im Ausland als
 nötig erachtet und die klageberechtigten Personen im Ausland ansässig sind.
 Art. 11
 
@@ -284,9 +289,9 @@ dienstlichen oder geschäftlichen Verrichtungen begangen worden, so kann auch ge
 3. Abschnitt: Prozessrechtliche Bestimmungen
 Art. 12
 
-Sachzusammenhang12
+Sachzusammenhang13
 
-1 ...13
+1 ...14
 2 Steht ein zivilrechtlicher Anspruch wegen unlauteren Wettbewerbs im Zusammen-
 
 hang mit einer zivilrechtlichen Streitigkeit, für die das entsprechende Bundesgesetz
@@ -299,10 +304,10 @@ Schlichtungsverfahren oder einfaches und rasches Prozessverfahren
 Die Kantone sehen für Streitigkeiten wegen unlauteren Wettbewerbs bis zu einem
 vom Bundesrat zu bestimmenden Streitwert ein Schlichtungsverfahren oder ein einfaches und rasches Prozessverfahren vor. Dieses Verfahren ist auch auf Streitigkeiten ohne Streitwert anwendbar.
 
-10
 11
 12
 13
+14
 
 Fassung gemäss Ziff. I des BG vom 20. März 1992, in Kraft seit 1. Aug. 1992 (AS 1992
 1514 1515; BBl 1992 I 355).
@@ -319,7 +324,7 @@ Aufgehoben durch Anhang Ziff. 14 des Gerichtsstandsgesetzes vom 24. März 2000 (
 
 Unlauterer Wettbewerb
 
-Art. 13a14 Beweislastumkehr
+Art. 13a15 Beweislastumkehr
 1 Der Richter kann vom Werbenden den Beweis für die Richtigkeit von in der Wer-
 
 bung enthaltenen Tatsachenbehauptungen verlangen, wenn dies unter Berücksichtigung der berechtigten Interessen des Werbenden und anderer am Verfahren beteiligter Personen im Einzelfall angemessen erscheint.
@@ -330,7 +335,7 @@ Art. 14
 
 Vorsorgliche Massnahmen
 
-Auf vorsorgliche Massnahmen sind die Artikel 28c–28f des Zivilgesetzbuches15
+Auf vorsorgliche Massnahmen sind die Artikel 28c–28f des Zivilgesetzbuches16
 sinngemäss anwendbar.
 Art. 15
 
@@ -338,7 +343,7 @@ Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
 1 In Streitigkeiten gemäss Artikel 3 Buchstabe f und im Falle von Artikel 13a sind
 
-die Fabrikations- und Geschäftsgeheimnisse der Parteien zu wahren.16
+die Fabrikations- und Geschäftsgeheimnisse der Parteien zu wahren.17
 2 Beweismittel, durch die solche Geheimnisse offenbart werden können, dürfen der
 
 Gegenpartei nur soweit zugänglich gemacht werden, als dies mit der Wahrung der
@@ -358,16 +363,16 @@ zulässig. Dieselbe Pflicht besteht für die vom Bundesrat bezeichneten Dienstle
 2 Der Bundesrat regelt die Bekanntgabe von Preisen und Trinkgeldern.
 3 Für messbare Güter und Leistungen gelten zudem die Bestimmungen von Artikel
 
-11 des Bundesgesetzes vom 9. Juni 197717 über das Messwesen.
+11 des Bundesgesetzes vom 9. Juni 197718 über das Messwesen.
 Art. 17
 
 Preisbekanntgabe in der Werbung
 
 Werden Preise oder Preisreduktionen in der Werbung angezeigt, so richtet sich deren Bekanntgabe nach den vom Bundesrat zu erlassenden Bestimmungen.
-14
 15
 16
 17
+18
 
 6
 
@@ -428,7 +433,7 @@ sich statutengemäss dem Konsumentenschutz widmen.
 
 3 Die Auskunftspflicht entfällt, wenn nach Artikel 42 des Bundesgesetzes über den
 
-Bundeszivilprozess18 die Aussage verweigert werden kann.
+Bundeszivilprozess19 die Aussage verweigert werden kann.
 4 Bestimmungen
 
 der Kantone über das Verwaltungs- und Strafverfahren bleiben
@@ -442,10 +447,10 @@ Vollzug
 2 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 2. Abschnitt: Ausverkäufe und ähnliche Veranstaltungen
-Art. 21–2219
+Art. 21–2220
 
-18
 19
+20
 
 SR 273
 Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1995 4086; BBl 1994 III 442).
@@ -494,13 +499,13 @@ den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe
 wird mit Haft oder Busse bis zu 20 000 Franken bestraft.
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
-Art. 2520
+Art. 2521
 Art. 26
 
 Widerhandlungen in Geschäftsbetrieben
 
 Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen
-sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes21 anwendbar.
+sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes22 anwendbar.
 Art. 27
 
 Strafverfolgung
@@ -508,11 +513,11 @@ Strafverfolgung
 1 Die Strafverfolgung ist Sache der Kantone.
 2 Die
 
-kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse aus dem Bereich der Preisbekanntgabe an Konsumenten unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft zuhanden des Eidgenössischen Volkswirtschaftsdepartements mit.22
+kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse aus dem Bereich der Preisbekanntgabe an Konsumenten unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft zuhanden des Eidgenössischen Volkswirtschaftsdepartements mit.23
 
-20
 21
 22
+23
 
 8
 
@@ -530,7 +535,7 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. September 194323 über den unlauteren Wettbewerb wird
+Das Bundesgesetz vom 30. September 194324 über den unlauteren Wettbewerb wird
 aufgehoben.
 Art. 29
 
@@ -539,10 +544,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 198824
+Datum des Inkrafttretens: 1. März 198825
 
-23
 24
+25
 
 [BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
 BRB vom 14. Dez. 1987 (AS 1988 231)
